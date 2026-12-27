@@ -1,29 +1,29 @@
 export const id = 140;
 export const ids = [140];
 export const modules = {
-  54687: tt => {
-    function rt(tt) {
-      var rt = new Error("Cannot find module '" + tt + "'");
-      throw rt.code = "MODULE_NOT_FOUND", rt
+  55201: ZZ => {
+    function fZ(ZZ) {
+      var fZ = new Error("Cannot find module '" + ZZ + "'");
+      throw fZ.code = "MODULE_NOT_FOUND", fZ
     }
-    rt.keys = () => [], rt.resolve = rt, rt.id = 54687, tt.exports = rt
+    fZ.keys = () => [], fZ.resolve = fZ, fZ.id = 55201, ZZ.exports = fZ
   },
-  54744: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => kt,
-      e: () => St
+  55259: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => aZ,
+      d: () => sZ
     });
-    const kt = "Sends one question to the AI",
-      St = {
-        title: kt,
+    const aZ = "Sends one question to the AI",
+      sZ = {
+        title: aZ,
         "data-asks-ai": !0
       }
   },
-  54657: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => kt
+  55166: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => aZ
     });
-    const kt = String.raw`
+    const aZ = String.raw`
 	/** The ID of the player running the code.
 	 *
 	 * Lobby code usually has nobody running it, so this is null.
@@ -162,17 +162,17 @@ getHealth(lifeformId: LifeformId): number
  */
 applyHealthChange(lifeformId: LifeformId, changeAmount: number, whoDidDamage?: LifeformId | { lifeformId: LifeformId; withItem: string }, broadcastLifeformHurt?: boolean): boolean
 /**
- * Set the current health of an entity.
+ * Set the current health of a lifeform (a player or mob).
  * If you want to set their health to more than their current max health, the optional increaseMaxHealthIfNeeded must be true.
  *
- * @param entityId
+ * @param lifeformId
  * @param newHealth Can be null to make the player not have health
  * @param whoDidDamage Optional
  * @param increaseMaxHealthIfNeeded Optional
  *
  * @return Whether this change in health killed the player
  */
-setHealth(entityId: EntityId, newHealth: number | null, whoDidDamage?: LifeformId | { lifeformId: LifeformId; withItem: string }, increaseMaxHealthIfNeeded?: boolean): boolean
+setHealth(lifeformId: LifeformId, newHealth: number | null, whoDidDamage?: LifeformId | { lifeformId: LifeformId; withItem: string }, increaseMaxHealthIfNeeded?: boolean): boolean
 /**
  * Make it as if hittingEId hit hitEId
  *
@@ -318,7 +318,7 @@ getClientOption<PassedOption extends ClientOption>(playerId: PlayerId, option: P
  * Will create a new category if it does not exist.
  * If the shop item already exists then it will be replaced.
  * If any per-player overrides exist under the same categoryKey and itemKey then they will be deleted.
- * A world's shop can hold 1,000 items in 12 categories, with up to 300 items in each.
+ * A world's shop can hold 1,000 items in 12 categories, with up to 300 items in each. Items created for one player don't count.
  *
  * @param categoryKey - The key of the category to create the item in
  * @param itemKey - The unique key for the item
@@ -355,7 +355,8 @@ configureShopCategory(categoryKey: ShopCategoryKey, config: ShopCategoryConfig):
  * Create a new shop item for a specific player.
  * Will create a new category if it does not exist.
  * Will replace any overrides this player already has for the same item.
- * A player's shop can hold 1,000 items, with up to 300 items in each category. The items everyone has count too.
+ * Throws an error if the player's shop already has 1,000 items, or 300 in the category, counting the items everyone has. The limit of 12 categories applies too.
+ * Items you create later with createShopItem can take a player past these limits.
  * Replacing an existing item is always allowed.
  *
  * @param playerId - The player to create the item for
@@ -487,7 +488,7 @@ playParticleEffect(opts: TempParticleSystemOpts | ParticlePresetOpts, clientPred
  */
 animateEntity(entityId: EntityId, animation: AnimationSchema | BlockbenchAnimationSchema | string | null, initialTimeFraction?: number, animationSpeed?: number): void
 /**
- * Get the in game name of an entity: a player's name, or "" for a mob nobody named. Use getEntityType for what kind of mob it is.
+ * Get the in game name of an entity: a player's name, or "" for a mob nobody named or a dropped item. Use getEntityType for what kind of mob it is, or getItemDropName for which item.
  * @param entityId
  */
 getEntityName(entityId: EntityId): string
@@ -1498,6 +1499,7 @@ deleteEntity(eId: EntityId): boolean
 deleteMeshEntity(eId: EntityId): boolean
 /**
  * Apply an impulse to an entity
+ * Throws an error if the entity doesn't have a physics body
  *
  * @param eId
  * @param xImpulse
@@ -1514,6 +1516,7 @@ applyImpulse(eId: EntityId, xImpulse: number, yImpulse: number, zImpulse: number
 getVelocity(eId: EntityId): Pos
 /**
  * Set the velocity of an entity
+ * Throws an error if the entity doesn't have a physics body
  *
  * @param eId
  * @param x
@@ -4448,106 +4451,106 @@ type OtherEntitySettings = {
 		nameColour: "default" | "yellow" | "lime" | "green" | "aqua" | "cyan" | "blue" | "purple" | "pink" | "red" | "orange"
 	}`
   },
-  8172: (tt, rt, Bt) => {
-    function kt(tt) {
+  8460: (ZZ, fZ, QZ) => {
+    function aZ(ZZ) {
       return {
-        notAfter: tt
+        notAfter: ZZ
       }
     }
-    Bt.d(rt, {
-      b: () => Yt,
-      d: () => Dt,
-      h: () => Lt,
-      l: () => kt,
-      m: () => St,
-      n: () => Nt,
-      p: () => gt,
-      q: () => dt,
-      r: () => xt
+    QZ.d(fZ, {
+      e: () => rZ,
+      h: () => NZ,
+      j: () => yZ,
+      k: () => aZ,
+      o: () => sZ,
+      p: () => GZ,
+      q: () => pZ,
+      s: () => gZ,
+      t: () => IZ
     });
-    const St = kt("\\w$."),
-      Nt = kt("\\w.,");
+    const sZ = aZ("\\w$."),
+      GZ = aZ("\\w.,");
 
-    function gt(tt) {
-      return rt => Yt(rt, tt)
+    function pZ(ZZ) {
+      return fZ => rZ(fZ, ZZ)
     }
 
-    function Lt(tt) {
-      return rt => !tt.test(rt.input.slice(0, rt.index))
+    function yZ(ZZ) {
+      return fZ => !ZZ.test(fZ.input.slice(0, fZ.index))
     }
 
-    function Yt(tt, rt) {
-      return tt.index > 0 && new RegExp(`[${rt}]`).test(tt.input[tt.index - 1])
+    function rZ(ZZ, fZ) {
+      return ZZ.index > 0 && new RegExp(`[${fZ}]`).test(ZZ.input[ZZ.index - 1])
     }
 
-    function Dt(tt, rt, Bt) {
-      return function(tt) {
-        return void 0 !== tt && "function" !== typeof tt
-      }(Bt) ? function(tt, rt, Bt) {
-        const kt = rt.flags.replace(/[gy]/g, ""),
-          St = new RegExp(`[^${Bt}](?:${rt.source})`, `${kt}g`),
-          Nt = [],
-          gt = Bt => {
-            const kt = Bt.index + Bt[0].length;
-            return ("" === Bt[0] ? nt(tt, rt, kt) : kt) - 1
+    function NZ(ZZ, fZ, QZ) {
+      return function(ZZ) {
+        return void 0 !== ZZ && "function" !== typeof ZZ
+      }(QZ) ? function(ZZ, fZ, QZ) {
+        const aZ = fZ.flags.replace(/[gy]/g, ""),
+          sZ = new RegExp(`[^${QZ}](?:${fZ.source})`, `${aZ}g`),
+          GZ = [],
+          pZ = QZ => {
+            const aZ = QZ.index + QZ[0].length;
+            return ("" === QZ[0] ? CZ(ZZ, fZ, aZ) : aZ) - 1
           },
-          Lt = new RegExp(`(?:${rt.source})`, `${kt}y`).exec(tt);
-        if (Lt) {
-          if (Nt.push(Lt), !rt.global) return Nt;
-          St.lastIndex = gt(Lt)
+          yZ = new RegExp(`(?:${fZ.source})`, `${aZ}y`).exec(ZZ);
+        if (yZ) {
+          if (GZ.push(yZ), !fZ.global) return GZ;
+          sZ.lastIndex = pZ(yZ)
         }
-        for (let Yt = St.exec(tt); Yt; Yt = St.exec(tt)) {
-          const Bt = nt(tt, rt, Yt.index) - Yt.index;
-          if (Yt[0] = Yt[0].slice(Bt), Yt.index += Bt, Nt.push(Yt), !rt.global) break;
-          St.lastIndex = gt(Yt)
+        for (let rZ = sZ.exec(ZZ); rZ; rZ = sZ.exec(ZZ)) {
+          const QZ = CZ(ZZ, fZ, rZ.index) - rZ.index;
+          if (rZ[0] = rZ[0].slice(QZ), rZ.index += QZ, GZ.push(rZ), !fZ.global) break;
+          sZ.lastIndex = pZ(rZ)
         }
-        return Nt
-      }(tt, rt, Bt.notAfter) : function(tt, rt, Bt) {
-        const kt = new RegExp(rt.source, `${rt.flags.replace(/[gy]/g,"")}g`),
-          St = [];
-        for (let Nt = kt.exec(tt); Nt; Nt = kt.exec(tt))
-          if (!Bt || Bt(Nt)) {
-            if (St.push(Nt), !rt.global) break;
-            "" === Nt[0] && (kt.lastIndex = nt(tt, rt, kt.lastIndex))
-          } else kt.lastIndex = nt(tt, rt, Nt.index);
-        return St
-      }(tt, rt, Bt)
+        return GZ
+      }(ZZ, fZ, QZ.notAfter) : function(ZZ, fZ, QZ) {
+        const aZ = new RegExp(fZ.source, `${fZ.flags.replace(/[gy]/g,"")}g`),
+          sZ = [];
+        for (let GZ = aZ.exec(ZZ); GZ; GZ = aZ.exec(ZZ))
+          if (!QZ || QZ(GZ)) {
+            if (sZ.push(GZ), !fZ.global) break;
+            "" === GZ[0] && (aZ.lastIndex = CZ(ZZ, fZ, aZ.lastIndex))
+          } else aZ.lastIndex = CZ(ZZ, fZ, GZ.index);
+        return sZ
+      }(ZZ, fZ, QZ)
     }
 
-    function dt(tt, rt, Bt, kt) {
-      let St = "",
-        Nt = 0;
-      for (const gt of Dt(tt, rt, Bt)) St += tt.slice(Nt, gt.index) + kt(gt), Nt = gt.index + gt[0].length;
-      return St + tt.slice(Nt)
+    function gZ(ZZ, fZ, QZ, aZ) {
+      let sZ = "",
+        GZ = 0;
+      for (const pZ of NZ(ZZ, fZ, QZ)) sZ += ZZ.slice(GZ, pZ.index) + aZ(pZ), GZ = pZ.index + pZ[0].length;
+      return sZ + ZZ.slice(GZ)
     }
 
-    function xt(tt, rt, Bt) {
-      const kt = [];
-      let St = 0;
-      for (const Nt of Dt(tt, rt, Bt)) kt.push(tt.slice(St, Nt.index)), St = Nt.index + Nt[0].length;
-      return [...kt, tt.slice(St)]
+    function IZ(ZZ, fZ, QZ) {
+      const aZ = [];
+      let sZ = 0;
+      for (const GZ of NZ(ZZ, fZ, QZ)) aZ.push(ZZ.slice(sZ, GZ.index)), sZ = GZ.index + GZ[0].length;
+      return [...aZ, ZZ.slice(sZ)]
     }
 
-    function nt(tt, rt, Bt) {
-      var kt;
-      return Bt + (rt.unicode && (null !== (kt = tt.codePointAt(Bt)) && void 0 !== kt ? kt : 0) > 65535 ? 2 : 1)
+    function CZ(ZZ, fZ, QZ) {
+      var aZ;
+      return QZ + (fZ.unicode && (null !== (aZ = ZZ.codePointAt(QZ)) && void 0 !== aZ ? aZ : 0) > 65535 ? 2 : 1)
     }
   },
-  54729: tt => {
-    function rt(tt) {
-      var rt = new Error("Cannot find module '" + tt + "'");
-      throw rt.code = "MODULE_NOT_FOUND", rt
+  55247: ZZ => {
+    function fZ(ZZ) {
+      var fZ = new Error("Cannot find module '" + ZZ + "'");
+      throw fZ.code = "MODULE_NOT_FOUND", fZ
     }
-    rt.keys = () => [], rt.resolve = rt, rt.id = 54729, tt.exports = rt
+    fZ.keys = () => [], fZ.resolve = fZ, fZ.id = 55247, ZZ.exports = fZ
   },
-  54681: () => {},
-  54718: () => {},
-  54700: () => {},
-  54731: () => {},
-  54710: () => {},
-  54704: () => {},
-  54692: () => {},
-  54720: () => {}
+  55192: () => {},
+  55230: () => {},
+  55216: () => {},
+  55251: () => {},
+  55222: () => {},
+  55220: () => {},
+  55209: () => {},
+  55239: () => {}
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

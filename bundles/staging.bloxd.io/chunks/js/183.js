@@ -1,689 +1,1009 @@
 export const id = 183;
 export const ids = [183];
 export const modules = {
-  39114: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      MetaInventoryTutorial: () => pt
+  10545: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => zZ
     });
-    Bt(10227);
-    var kt = Bt(69),
-      St = Bt(91),
-      Nt = Bt(1989),
-      gt = Bt(13),
-      Lt = Bt(13079),
-      Yt = Bt(1452),
-      Dt = Bt(1902),
-      dt = Bt(1787),
-      xt = Bt(39121),
-      nt = Bt(1366),
-      Ut = Bt(6787),
-      Mt = Bt(471),
-      it = Bt(1316),
-      Wt = Bt(1326),
-      ft = Bt(1781),
-      Kt = Bt(5387);
-
-    function Zt() {
-      const tt = (0, it.m)();
-      if (function() {
-          const [tt, rt] = (0, kt.useState)((() => ft.NotificationProvider.hasPopup()));
-          return (0, kt.useEffect)((() => {
-            const tt = () => {
-              rt(ft.NotificationProvider.hasPopup())
-            };
-            return tt(), ft.NotificationProvider.subscribePopupChanges(tt)
-          }), []), tt
-        }()) return "other";
-      if (0 === tt.length) return null;
-      if ((0, Wt.p)(tt)) return "hub";
-      const rt = (0, Wt.D)(tt);
-      return rt === Mt.j.SETTINGS ? "settings" : rt === Mt.j.SEASON_PASS && (0, Kt.A)() ? "blockPass" : "other"
-    }
-    var Xt = Bt(7769),
-      Qt = Bt(1338);
-    const wt = {
-        giftVoucher: "metaInventory:tutorialVoucher",
-        xpBoost: "metaInventory:tutorialBoost",
-        gameGold: "metaInventory:tutorialGold"
-      },
-      ht = ".OwnProfilePreviewCard, .HomeHeaderTopPortrait .MinimalAccountButton, .HomeHeaderAccountIdentity .PlayerNamePreview",
-      Ot = ".PauseMenuHub .PauseMenuSettings",
-      jt = ".EverythingMenuCloseButton",
-      Pt = ".AccountSettingsViewProfile",
-      ct = '[data-menu-tab="account"]',
-      bt = ".MenuBarTabsDropdown",
-      mt = "[data-meta-inventory-row]";
-    let yt = !1;
-
-    function Ft(tt) {
-      let rt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      for (const Bt of document.querySelectorAll(tt)) {
-        const tt = Bt.getBoundingClientRect(),
-          kt = tt.width > 0 && tt.height > 0 && (rt || tt.bottom > 0 && tt.right > 0 && tt.top < window.innerHeight && tt.left < window.innerWidth),
-          St = "function" !== typeof Bt.checkVisibility || Bt.checkVisibility({
-            opacityProperty: !0,
-            visibilityProperty: !0
-          });
-        if (kt && St) return Bt
-      }
-      return null
-    }
-
-    function pt() {
-      var tt;
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(74),
+      pZ = QZ(2780),
+      yZ = QZ(164),
+      rZ = QZ(2003),
+      NZ = QZ(10487),
+      gZ = QZ(1509),
+      IZ = QZ(1782),
+      CZ = QZ(1970),
+      KZ = QZ(8475),
+      vZ = QZ(1909),
+      uZ = QZ(10554),
+      qZ = QZ(1395);
+    const zZ = (0, GZ.memo)((function(ZZ) {
+      var fZ;
+      let {
+        delegation: QZ,
+        endsAt: aZ,
+        compact: zZ = !1
+      } = ZZ;
       const {
-        t: rt
-      } = (0, Yt.B)(), {
-        userContext: Bt
-      } = (0, nt.e)(), Mt = (0, Kt.y)(Bt), {
-        pathname: it
-      } = (0, Nt.q)(), {
-        gameState: Wt
-      } = (0, gt.j)(["gameState"]), ft = Zt(), [pt, st] = (0, kt.useState)(null), [Ct, Vt] = (0, kt.useState)(!1), Tt = (0, kt.useRef)(null), [ut, Jt] = (0, kt.useState)(yt), At = null !== (tt = null === Mt || void 0 === Mt ? void 0 : Mt.items[Mt.items.length - 1]) && void 0 !== tt ? tt : null, qt = !ut && null !== Mt && !Mt.tutorialSeen && null !== At && "landingPage" === Wt && it !== Xt.e && "other" !== ft;
-      (0, kt.useEffect)((() => {
-        if (st(null), Vt(!1), !qt) return;
-        let tt = 0;
-        const rt = () => {
-          const rt = function(tt) {
-            if ("blockPass" === tt) {
-              const tt = Ft(jt, !0);
-              return tt && {
-                element: tt,
-                step: "blockPassExit"
-              }
-            }
-            if ("hub" === tt) {
-              const tt = Ft(Ot, !0);
-              return tt && {
-                element: tt,
-                step: "hubSettings"
-              }
-            }
-            if ("settings" === tt) {
-              var rt;
-              const tt = Ft(Pt, !0);
-              if (tt) return {
-                element: tt,
-                step: "viewProfile"
-              };
-              const Bt = null !== (rt = Ft(ct, !0)) && void 0 !== rt ? rt : Ft(bt, !0);
-              return Bt && {
-                element: Bt,
-                step: "accountTab"
-              }
-            }
-            const Bt = Ft(mt, !0);
-            if (Bt) return {
-              element: Bt,
-              step: "row"
-            };
-            const kt = Ft(ht);
-            return kt && {
-              element: kt,
-              step: "opener"
-            }
-          }(ft);
-          st((tt => null !== tt && null !== rt && tt.element === rt.element && tt.step === rt.step ? tt : rt)), tt++, null === rt && tt >= 6 && Vt(!0)
-        };
-        rt();
-        const Bt = setInterval(rt, 500);
-        return () => {
-          clearInterval(Bt)
-        }
-      }), [qt, ft, it]);
-      const zt = qt && null !== At && (null !== pt || null === pt && Ct && null === ft),
-        lt = null === pt || "row" === pt.step,
-        ot = lt ? () => {
-          (0, Kt.j)(Bt, !0)
-        } : () => {
-          yt = !0, Jt(!0)
-        },
-        et = null !== pt && "blockPassExit" === pt.step;
-      if ((0, Lt.m)("popup", Tt, ot, zt && !et), !zt) return null;
-      let Ht;
-      Ht = null === pt ? `${rt(wt[At.kind])} ${rt("metaInventory:tutorialWhere")}` : "opener" === pt.step ? `${rt(wt[At.kind])} ${rt("metaInventory:tutorialOpener")}` : "blockPassExit" === pt.step ? `${rt(wt.xpBoost)} ${rt("metaInventory:tutorialOpener")}` : "hubSettings" === pt.step ? rt("metaInventory:tutorialOpener") : "accountTab" === pt.step ? rt("metaInventory:tutorialAccount") : "viewProfile" === pt.step ? rt("metaInventory:tutorialViewProfile") : rt("metaInventory:tutorialRow");
-      const vt = (0, Qt.jsxs)(Qt.Fragment, {
-        children: [(0, Qt.jsxs)("div", {
-          className: "TutorialStepText MetaInventoryTutorialText",
-          children: [null !== pt && (0, Qt.jsx)(Ut.b, {}), (0, Qt.jsx)("span", {
-            children: Ht
-          })]
-        }), (0, Qt.jsx)("div", {
-          className: "TutorialStepButtons",
-          children: (0, Qt.jsx)(Dt.j, {
-            className: "TutorialStepButton",
-            padDefaultFocus: !0,
-            onClick: ot,
-            children: rt(lt ? "tutorial:done" : "metaInventory:later")
-          })
-        })]
+        t: hZ,
+        selectedLanguage: oZ
+      } = (0, gZ.J)(), [nZ, JZ] = (0, GZ.useState)(!1), [cZ, bZ] = (0, GZ.useState)(null), {
+        delegationId: AZ,
+        game: WZ,
+        membershipName: SZ,
+        cores: LZ,
+        lockedUntil: eZ,
+        unlocked: MZ
+      } = QZ, XZ = null !== (fZ = null === WZ || void 0 === WZ ? void 0 : WZ.name) && void 0 !== fZ ? fZ : hZ("memberCores:unavailableGame"), dZ = (0, pZ.G)(LZ), EZ = MZ || Date.now() >= eZ, tZ = ZZ => hZ("memberCores:lockedUntil", {
+        date: (0, uZ.b)(oZ.code, "memberCores:lockedUntil", ZZ)
       });
-      return null === pt ? (0, St.createPortal)((0, Qt.jsx)("div", {
-        className: "TutorialCentreBackdrop",
-        children: (0, Qt.jsxs)("div", {
-          ref: Tt,
-          className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: [(0, Qt.jsx)(Ut.b, {
-            className: "MetaInventoryTutorialIcon"
-          }), vt]
-        })
-      }), (0, dt.l)()) : (0, Qt.jsx)(xt.e, {
-        target: pt.element,
-        placement: "row" === pt.step ? "top" : "accountTab" === pt.step ? "bottom-start" : "bottom",
-        boxRef: Tt,
-        spotlight: !et,
-        children: vt
-      })
-    }
-  },
-  39121: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => Ot,
-      e: () => wt,
-      i: () => ht,
-      m: () => Mt
-    });
-    var kt = Bt(1313),
-      St = Bt.n(kt),
-      Nt = Bt(69),
-      gt = Bt(91),
-      Lt = Bt(1793),
-      Yt = Bt(1902),
-      Dt = Bt(1787),
-      dt = Bt(1559),
-      xt = Bt(1452),
-      nt = Bt(39123),
-      Ut = Bt(1338);
-
-    function Mt(tt) {
-      const [rt, Bt] = (0, Nt.useState)((() => (0, nt.j)(tt)));
-      return (0, Nt.useEffect)((() => (Bt((0, nt.j)(tt)), (0, nt.F)((() => {
-        Bt((0, nt.j)(tt))
-      })))), [tt]), rt
-    }
-
-    function it(tt, rt) {
-      "function" === typeof tt ? tt(rt) : tt && (tt.current = rt)
-    }
-
-    function Wt(tt) {
-      let {
-        tutorial: rt,
-        step: Bt,
-        enabled: kt = !0
-      } = tt;
-      const St = Mt(rt);
-      return kt && St === Bt
-    }
-
-    function ft(tt, rt) {
-      const Bt = (0, nt.k)(tt),
-        kt = Bt.indexOf(rt);
-      return !Bt.slice(kt + 1).some((rt => (0, nt.s)(tt, rt)))
-    }
-
-    function Kt(tt, rt, Bt, kt) {
-      let {
-        tutorial: St,
-        step: Nt,
-        waitForClick: gt = !1,
-        onPrevious: Lt
-      } = tt;
-      const Yt = rt && (0, nt.q)(St, Nt),
-        Dt = rt && !ft(St, Nt),
-        xt = gt ? kt : Bt;
-      let Ut = null;
-      Yt ? Ut = () => {
-        null === Lt || void 0 === Lt || Lt(), (0, nt.m)(St, Nt)
-      } : Dt && (Ut = () => {
-        (0, nt.g)(St)
-      }), (0, dt.z)("popup", null !== xt && void 0 !== xt ? xt : Bt, Ut, rt && null !== xt, null, Yt ? void 0 : "controller:menusSkipTutorial")
-    }
-
-    function Zt(tt) {
-      let {
-        tutorial: rt,
-        step: Bt,
-        text: kt,
-        waitForClick: St = !1,
-        onPrevious: Nt
-      } = tt;
-      const {
-        t: gt
-      } = (0, xt.B)(), Lt = ft(rt, Bt);
-      return (0, Ut.jsxs)(Ut.Fragment, {
-        children: [(0, Ut.jsx)("div", {
-          className: "TutorialStepText",
-          children: kt
-        }), (0, Ut.jsxs)("div", {
-          className: "TutorialStepButtons",
-          children: [(0, nt.q)(rt, Bt) && (0, Ut.jsx)(Yt.j, {
-            className: "TutorialStepButton",
-            onClick: () => {
-              null === Nt || void 0 === Nt || Nt(), (0, nt.m)(rt, Bt)
-            },
-            children: gt("tutorial:back")
-          }), !St && (0, Ut.jsx)(Yt.g, {
-            className: "TutorialStepButton",
-            onClick: () => {
-              (0, nt.e)(Bt)
-            },
-            padDefaultFocus: !0,
-            children: gt(Lt ? "tutorial:done" : "tutorial:next")
-          }), !Lt && (0, Ut.jsx)(Yt.j, {
-            className: "TutorialStepButton",
-            onClick: () => {
-              (0, nt.g)(rt)
-            },
-            children: gt("tutorial:skip")
-          })]
-        })]
-      })
-    }
-    const Xt = 6;
-
-    function Qt(tt) {
-      let {
-        rect: rt,
-        margin: Bt
-      } = tt;
-      const kt = Math.max(0, rt.top - Bt),
-        St = rt.bottom + Bt,
-        Nt = Math.max(0, rt.left - Bt),
-        gt = rt.right + Bt;
-      return (0, Ut.jsxs)(Ut.Fragment, {
-        children: [(0, Ut.jsx)("div", {
-          className: "TutorialSpotlightBackdrop",
-          style: {
-            top: 0,
-            left: 0,
-            right: 0,
-            height: kt
+      let iZ = null;
+      null !== aZ ? iZ = hZ("memberCores:endsOn", {
+        date: (0, uZ.b)(oZ.code, "memberCores:endsOn", aZ)
+      }) : EZ || (iZ = tZ(eZ));
+      const HZ = async () => {
+        var ZZ;
+        if (await async function(ZZ, fZ, QZ) {
+            return !0 === await IZ.NotificationProvider.showPromptPopup({
+              title: null === fZ ? "memberCores:endTitle" : "memberCores:endTitleInGame",
+              subtitle: "memberCores:endSubtitle",
+              textOpts: {
+                title: {
+                  membership: ZZ,
+                  game: fZ
+                },
+                subtitle: {
+                  cores: QZ
+                },
+                cancelText: {
+                  membership: ZZ
+                }
+              },
+              confirmText: "memberCores:end",
+              confirmTooltip: "",
+              cancelText: "memberCores:keep",
+              cancelTooltip: "",
+              tone: "destructive",
+              unlockPointerKey: "memberCoreEnd"
+            }).getResult()
+          }(SZ, null !== (ZZ = null === WZ || void 0 === WZ ? void 0 : WZ.name) && void 0 !== ZZ ? ZZ : null, dZ)) {
+          JZ(!0), bZ(null);
+          try {
+            const ZZ = await NZ.c.end(AZ);
+            "locked" === ZZ.outcome && bZ(tZ(ZZ.lockedUntil))
+          } catch (fZ) {
+            console.error("MemberCores: ending a delegation failed:", fZ), bZ(hZ("memberCores:endFailed"))
+          } finally {
+            JZ(!1)
           }
-        }), (0, Ut.jsx)("div", {
-          className: "TutorialSpotlightBackdrop",
-          style: {
-            top: St,
-            left: 0,
-            right: 0,
-            bottom: 0
-          }
-        }), (0, Ut.jsx)("div", {
-          className: "TutorialSpotlightBackdrop",
-          style: {
-            top: kt,
-            left: 0,
-            width: Nt,
-            height: St - kt
-          }
-        }), (0, Ut.jsx)("div", {
-          className: "TutorialSpotlightBackdrop",
-          style: {
-            top: kt,
-            left: gt,
-            right: 0,
-            height: St - kt
-          }
-        })]
-      })
-    }
-
-    function wt(tt) {
-      let {
-        target: rt,
-        placement: Bt,
-        boxRef: kt,
-        className: Yt,
-        spotlight: dt = !0,
-        spotlightMargin: xt = Xt,
-        children: nt
-      } = tt;
-      const {
-        getArrowProps: Mt,
-        getTooltipProps: it,
-        setTooltipRef: Wt,
-        setTriggerRef: ft,
-        update: Kt
-      } = (0, Lt.c)({
-        placement: Bt,
-        trigger: null,
-        visible: !0,
-        interactive: !0,
-        closeOnOutsideClick: !1,
-        offset: [0, xt]
-      });
-      (0, Nt.useLayoutEffect)((() => {
-        ft(rt)
-      }), [rt, ft]);
-      const Zt = function(tt, rt) {
-        const [Bt, kt] = (0, Nt.useState)(null);
-        return (0, Nt.useEffect)((() => {
-          if (!rt || !tt) return void kt(null);
-          let Bt = 0,
-            St = null;
-          const Nt = () => {
-            const rt = tt.getBoundingClientRect();
-            St && rt.left === St.left && rt.top === St.top && rt.width === St.width && rt.height === St.height || (St = rt, kt(rt)), Bt = requestAnimationFrame(Nt)
-          };
-          return Nt(), () => {
-            cancelAnimationFrame(Bt)
-          }
-        }), [tt, rt]), Bt
-      }(rt, dt);
-      (0, Nt.useEffect)((() => {
-        null === Kt || void 0 === Kt || Kt()
-      }), [Zt, Kt]), (0, Nt.useEffect)((() => {
-        if (dt || !rt || !Kt) return;
-        const tt = new ResizeObserver((() => {
-          Kt()
-        }));
-        return tt.observe(rt), rt.parentElement && tt.observe(rt.parentElement), () => {
-          tt.disconnect()
         }
-      }), [rt, dt, Kt]), (0, Nt.useEffect)((() => {
-        dt && (null === rt || void 0 === rt || rt.scrollIntoView({
-          block: "nearest",
-          inline: "nearest"
-        }))
-      }), [rt, dt]);
-      const wt = (0, Nt.useCallback)((tt => {
-        Wt(tt), kt && (kt.current = tt)
-      }), [Wt, kt]);
-      return (0, gt.createPortal)((0, Ut.jsxs)(Ut.Fragment, {
-        children: [Zt && (0, Ut.jsx)(Qt, {
-          rect: Zt,
-          margin: xt
-        }), (0, Ut.jsxs)("div", {
-          ref: wt,
-          ...it({
-            className: St()("tooltip-container SmallTextLight TutorialStep", Yt)
+      };
+      return (0, qZ.jsxs)("div", {
+        className: sZ()("MemberCoreDelegation", {
+          MemberCoreDelegationCompact: zZ
+        }),
+        children: [!zZ && null !== WZ && (0, qZ.jsx)(CZ.LinkPreserveSearch, {
+          "aria-label": WZ.name,
+          to: (0, rZ.x)((0, yZ.A)(WZ.schematicId), null === WZ.urlId ? null : {
+            urlId: WZ.urlId,
+            name: WZ.name
           }),
-          children: [nt, (0, Ut.jsx)("div", {
-            ...Mt({
-              className: "tooltip-arrow"
+          children: (0, qZ.jsx)("div", {
+            className: "MemberCoreDelegationImage",
+            children: (0, qZ.jsx)(KZ.e, {
+              game: WZ
             })
-          })]
-        })]
-      }), (0, Dt.l)())
-    }
-    const ht = (0, Nt.forwardRef)((function(tt, rt) {
-      let {
-        placement: Bt = "right",
-        children: kt,
-        ...St
-      } = tt;
-      const gt = Wt(St),
-        Lt = (0, Nt.useRef)(null),
-        Yt = (0, Nt.useRef)(null);
-      Kt(St, gt, Lt, Yt);
-      const [Dt, dt] = (0, Nt.useState)(null), xt = kt.ref, nt = (0, Nt.useCallback)((tt => {
-        Yt.current = tt, dt(tt), it(rt, tt), it(xt, tt)
-      }), [rt, xt]);
-      return (0, Ut.jsxs)(Ut.Fragment, {
-        children: [(0, Nt.cloneElement)(kt, {
-          ref: nt
-        }), gt && (0, Ut.jsx)(wt, {
-          target: Dt,
-          placement: Bt,
-          boxRef: Lt,
-          children: (0, Ut.jsx)(Zt, {
-            ...St
           })
+        }), !zZ && null === WZ && (0, qZ.jsx)("div", {
+          className: "MemberCoreDelegationImage"
+        }), (0, qZ.jsxs)("div", {
+          className: "MemberCoreDelegationText",
+          children: [(0, qZ.jsx)("div", {
+            className: "MemberCoreDelegationName",
+            children: SZ
+          }), (0, qZ.jsx)("div", {
+            className: "MemberCoreDelegationGameName",
+            children: XZ
+          }), (0, qZ.jsx)("div", {
+            className: "MemberCoreDelegationStatus",
+            children: null === iZ ? dZ : `${dZ} \xb7 ${iZ}`
+          }), null !== cZ && (0, qZ.jsx)("div", {
+            className: "MemberCoreDelegationError",
+            children: cZ
+          })]
+        }), (0, qZ.jsxs)("div", {
+          className: "MemberCoreDelegationActions",
+          children: [EZ && (0, qZ.jsx)(vZ.M, {
+            className: "MemberCoreDelegationButton",
+            loading: nZ,
+            padDestructive: !0,
+            onClick: () => {
+              HZ()
+            },
+            children: hZ("memberCores:end")
+          }), !1]
+        })]
+      })
+    }))
+  },
+  10559: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => hZ,
+      h: () => nZ,
+      l: () => zZ
+    });
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(74),
+      pZ = QZ(2780),
+      yZ = QZ(5511),
+      rZ = QZ(10492),
+      NZ = QZ(1509),
+      gZ = QZ(5414),
+      IZ = QZ(5447),
+      CZ = QZ(4513),
+      KZ = QZ(5749),
+      vZ = QZ(1909),
+      uZ = QZ(5754),
+      qZ = QZ(1395);
+
+    function zZ(ZZ, fZ) {
+      var QZ, aZ, sZ;
+      let GZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      return null === ZZ ? null : null !== (QZ = null !== (aZ = null !== (sZ = ZZ.find((ZZ => ZZ.cores === fZ))) && void 0 !== sZ ? sZ : (0, rZ.n)(ZZ, GZ)) && void 0 !== aZ ? aZ : ZZ.at(-1)) && void 0 !== QZ ? QZ : null
+    }
+
+    function hZ(ZZ) {
+      var fZ;
+      let {
+        plans: QZ,
+        loadingLevels: aZ = pZ.y,
+        actionLabel: sZ,
+        busy: rZ,
+        paymentPending: CZ = !1,
+        notice: hZ,
+        closed: nZ = !1,
+        analyticsClick: JZ,
+        quiet: cZ = !1,
+        startOnCores: bZ = 0,
+        cv: AZ,
+        onChoose: WZ
+      } = ZZ;
+      const {
+        t: SZ
+      } = (0, NZ.J)(), LZ = cZ ? vZ.d : vZ.k, [eZ, MZ] = (0, GZ.useState)(null), XZ = void 0 === AZ ? eZ : AZ.cores, dZ = zZ(QZ, XZ, bZ), EZ = null === dZ ? "\u2026" : (0, yZ.f)(SZ, dZ.pkg, "short"), tZ = null !== (fZ = null === QZ || void 0 === QZ ? void 0 : QZ.map((ZZ => ({
+        cores: ZZ.cores,
+        pkg: ZZ.pkg
+      })))) && void 0 !== fZ ? fZ : aZ.map((ZZ => ({
+        cores: ZZ,
+        pkg: null
+      })));
+      return (0, qZ.jsxs)(qZ.Fragment, {
+        children: [(0, qZ.jsx)("div", {
+          className: "MemberCorePlans",
+          children: tZ.map((ZZ => {
+            let {
+              cores: fZ,
+              pkg: aZ
+            } = ZZ;
+            return (0, qZ.jsx)(oZ, {
+              cores: fZ,
+              pkg: aZ,
+              picked: !nZ && fZ === (null === dZ || void 0 === dZ ? void 0 : dZ.cores),
+              off: nZ,
+              disabled: null === QZ || rZ || CZ || nZ,
+              onPick: void 0 === AZ ? MZ : AZ.set
+            }, fZ)
+          }))
+        }), (0, qZ.jsx)(LZ, {
+          className: "MemberCoresButton MemberCorePlanAction",
+          disabled: null === dZ || CZ || nZ,
+          loading: rZ,
+          onClick: () => {
+            const ZZ = dZ;
+            MZ(ZZ.cores), WZ(ZZ)
+          },
+          analyticsClick: JZ,
+          children: (0, qZ.jsxs)("span", {
+            className: "MemberCorePlanActionLabel",
+            children: [(0, qZ.jsx)("span", {
+              children: (0, qZ.jsx)(uZ.e, {
+                label: sZ(EZ),
+                price: null === dZ ? EZ : (0, gZ.e)(dZ.pkg)
+              })
+            }), (0, qZ.jsx)("span", {
+              className: "MemberCorePlanRecurring",
+              children: SZ("payments:recurring")
+            })]
+          })
+        }), (0, qZ.jsx)(IZ.b, {
+          notice: hZ,
+          className: "SmallTextBold MemberCorePlansNotice"
+        }), (null === hZ || void 0 === hZ ? void 0 : hZ.offersRestore) && (0, qZ.jsx)(KZ.g, {})]
+      })
+    }
+    const oZ = (0, GZ.memo)((function(ZZ) {
+      let {
+        cores: fZ,
+        pkg: QZ,
+        picked: aZ,
+        off: GZ,
+        disabled: rZ,
+        onPick: IZ
+      } = ZZ;
+      const {
+        t: KZ
+      } = (0, NZ.J)(), vZ = null === QZ ? null : {
+        price: (0, gZ.e)(QZ),
+        label: (0, yZ.f)(KZ, QZ, "short")
+      };
+      return (0, qZ.jsxs)("button", {
+        type: "button",
+        className: sZ()("MemberCorePlan", {
+          Selected: aZ,
+          Off: GZ
+        }),
+        "aria-pressed": aZ,
+        "aria-label": null === vZ ? (0, pZ.G)(fZ) : `${(0,pZ.G)(fZ)}, ${vZ.label}`,
+        disabled: rZ,
+        onClick: () => {
+          IZ(fZ)
+        },
+        children: [(0, qZ.jsx)(CZ.c, {
+          amount: fZ,
+          className: "MemberCorePlanCount"
+        }), (0, qZ.jsxs)("span", {
+          className: "MemberCorePlanPrice",
+          children: [null === vZ && "\u2026", null !== vZ && (0, qZ.jsx)(uZ.e, {
+            ...vZ
+          })]
         })]
       })
     }));
 
-    function Ot(tt) {
-      const rt = Wt(tt),
-        Bt = (0, Nt.useRef)(null);
-      return Kt(tt, rt, Bt, null), rt ? (0, gt.createPortal)((0, Ut.jsx)("div", {
-        className: "TutorialCentreBackdrop",
-        children: (0, Ut.jsx)("div", {
-          ref: Bt,
-          className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, Ut.jsx)(Zt, {
-            ...tt
-          })
+    function nZ(ZZ) {
+      let {
+        retry: fZ
+      } = ZZ;
+      return (0, qZ.jsx)("section", {
+        className: "MemberCoresSection",
+        children: (0, qZ.jsx)(IZ.c, {
+          messageKey: "memberCores:plansLoadFailed",
+          retry: fZ,
+          unwrapped: !0,
+          noticeClassName: "MemberCoresError",
+          buttonClassName: "MemberCoresButton MemberCorePlansRetry"
         })
-      }), (0, Dt.l)()) : null
+      })
     }
   },
-  13079: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => Ut,
-      d: () => nt,
-      f: () => St.n,
-      h: () => St.r,
-      i: () => St.v,
-      m: () => St.z
+  10570: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => IZ
     });
-    var kt = Bt(3129),
-      St = Bt(1559);
-    const Nt = tt => {
-        const rt = [];
-        let Bt = tt;
-        for (; Bt && Bt !== document.body;) {
-          const tt = getComputedStyle(Bt).zIndex;
-          "auto" !== tt && rt.push(Number(tt) || 0), Bt = Bt.parentElement
-        }
-        return rt.reverse()
-      },
-      gt = (tt, rt) => {
-        const Bt = ((tt, rt) => {
-          const Bt = Math.max(tt.length, rt.length);
-          for (let Nt = 0; Nt < Bt; Nt++) {
-            var kt, St;
-            const Bt = (null !== (kt = tt[Nt]) && void 0 !== kt ? kt : 0) - (null !== (St = rt[Nt]) && void 0 !== St ? St : 0);
-            if (0 !== Bt) return Bt
-          }
-          return 0
-        })(Nt(tt), Nt(rt));
-        if (0 !== Bt) return Bt > 0;
-        if (tt.contains(rt)) return !1;
-        if (rt.contains(tt)) return !0;
-        const kt = tt.compareDocumentPosition(rt);
-        return !!(kt & Node.DOCUMENT_POSITION_PRECEDING) || !(kt & Node.DOCUMENT_POSITION_FOLLOWING) && null
-      },
-      Lt = (tt, rt) => {
-        var Bt;
-        return null !== (Bt = gt(tt.root, rt.root)) && void 0 !== Bt ? Bt : tt.order > rt.order
-      },
-      Yt = (tt, rt) => rt.some((rt => !rt.contains(tt) && !tt.contains(rt) && !0 === gt(rt, tt)));
-    let Dt = null,
-      dt = null,
-      xt = -1;
-    const nt = () => {
-        var tt;
-        const rt = null === (tt = document.timeline) || void 0 === tt ? void 0 : tt.currentTime,
-          Bt = "number" === typeof rt ? rt : null;
-        if (null !== Bt && Bt === dt && xt === (0, St.d)()) return Dt;
-        let Nt = null;
-        const gt = [],
-          nt = [...document.querySelectorAll("[data-pad-covers]")].filter(kt.t);
-        for (const Dt of (0, St.g)()) {
-          const tt = Dt.getRoot(),
-            rt = !!tt && (0, kt.t)(tt) && !Yt(tt, nt);
-          if (Dt.shown && !rt && gt.push(Dt), Dt.shown = rt, !tt || !rt) continue;
-          const Bt = {
-            layer: Dt,
-            root: tt,
-            order: Dt.order
-          };
-          Nt && !Lt(Bt, Nt) || (Nt = Bt)
-        }
-        Dt = Nt, dt = Bt, xt = (0, St.d)();
-        for (const kt of gt)(0, St.k)(kt);
-        return Dt
-      },
-      Ut = () => {
-        const tt = nt();
-        return !(null === tt || void 0 === tt || !tt.layer.close) && (tt.layer.close(), dt = null, !0)
-      }
-  },
-  39123: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      C: () => st,
-      F: () => ut,
-      d: () => Yt,
-      e: () => bt,
-      f: () => Lt,
-      g: () => pt,
-      j: () => Pt,
-      k: () => wt,
-      m: () => Ft,
-      q: () => yt,
-      s: () => jt,
-      t: () => Ct,
-      u: () => Vt,
-      y: () => Tt
-    });
-    var kt = Bt(31);
-    const St = {
-        codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
-        worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
-      },
-      Nt = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      gt = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      Lt = Nt.filter((tt => "docsButton" !== tt)),
-      Yt = gt.filter((tt => "aiHelperButton" !== tt)),
-      Dt = "codeEditorTutorials",
-      dt = {
-        codeBlockIntro: "codeBlockIntroShown",
-        worldCodeIntro: "worldCodeIntroShown"
-      },
-      xt = {
-        welcome: "welcomeComplete",
-        docsOverview: "docsOverviewComplete",
-        aiHelperOverview: "aiHelperOverviewComplete"
-      };
-    let nt = null,
-      Ut = null;
-    const Mt = new Set,
-      it = new Set;
-    let Wt = null;
-    const ft = new Set,
-      Kt = new Set;
+    var aZ = QZ(2737),
+      sZ = QZ(10492),
+      GZ = QZ(5231),
+      pZ = QZ(5320),
+      yZ = QZ(10503),
+      rZ = QZ(1509),
+      NZ = QZ(10559),
+      gZ = QZ(1395);
 
-    function Zt() {
-      Kt.forEach((tt => {
-        tt()
+    function IZ(ZZ) {
+      let {
+        upgrading: fZ,
+        quiet: QZ = !1,
+        cv: IZ,
+        startOnCores: CZ = 0,
+        saysWhyClosed: KZ = !0
+      } = ZZ;
+      const {
+        t: vZ
+      } = (0, rZ.J)(), {
+        plans: uZ,
+        loadFailed: qZ,
+        retry: zZ,
+        purchaseUnderWay: hZ,
+        subscribeHeld: oZ,
+        notice: nZ,
+        changePlan: JZ
+      } = (0, yZ.c)(pZ.e), cZ = null === uZ ? null : (0, sZ.f)(uZ, fZ.levels), bZ = fZ.subscription.actions.planChangedToday;
+      return qZ ? (0, gZ.jsx)(NZ.h, {
+        retry: zZ
+      }) : 0 === (null === cZ || void 0 === cZ ? void 0 : cZ.length) ? null : (0, gZ.jsxs)("section", {
+        className: "MemberCoresSection",
+        children: [(0, gZ.jsx)("h2", {
+          className: "MemberCoresSectionTitle",
+          children: vZ("memberCores:biggerPlans")
+        }), (0, gZ.jsx)("div", {
+          className: "MemberCoresNote",
+          children: vZ((AZ = (0, aZ.getBillingStore)(), "googlePlay" === AZ ? "memberCores:upgradeKeepsRenewalDate" : "appStore" === AZ ? "memberCores:upgradeRefundsUnused" : "memberCores:upgradeStartsToday"))
+        }), (0, gZ.jsx)(NZ.e, {
+          plans: cZ,
+          loadingLevels: fZ.levels,
+          quiet: QZ,
+          cv: IZ,
+          startOnCores: !0 === (null === cZ || void 0 === cZ ? void 0 : cZ.some((ZZ => ZZ.cores >= CZ))) ? CZ : 0,
+          actionLabel: ZZ => vZ("payments:upgrade", {
+            price: ZZ
+          }),
+          busy: hZ,
+          paymentPending: oZ,
+          notice: null !== nZ && void 0 !== nZ ? nZ : bZ && KZ ? {
+            kind: "info",
+            key: GZ.g
+          } : null,
+          closed: bZ,
+          analyticsClick: {
+            id: "store.buy",
+            value: "memberCores_upgrade"
+          },
+          onChoose: ZZ => {
+            JZ(fZ, ZZ, "memberCores").then((ZZ => {
+              "failed" === (null === ZZ || void 0 === ZZ ? void 0 : ZZ.kind) && ZZ.errorKey === GZ.c && fZ.reload()
+            }))
+          }
+        })]
+      });
+      var AZ
+    }
+  },
+  10557: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => pZ
+    });
+    var aZ = QZ(1509),
+      sZ = QZ(4513),
+      GZ = QZ(1395);
+
+    function pZ(ZZ) {
+      let {
+        mine: fZ,
+        amountClassName: QZ
+      } = ZZ;
+      const {
+        t: pZ
+      } = (0, aZ.J)();
+      return (0, GZ.jsxs)(GZ.Fragment, {
+        children: [(0, GZ.jsx)(sZ.c, {
+          amount: fZ.freeCores,
+          className: QZ
+        }), pZ(1 === fZ.ownedCores ? "memberCores:freeOf_one" : "memberCores:freeOf_other", {
+          owned: String(fZ.ownedCores)
+        })]
+      })
+    }
+  },
+  10517: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => IZ
+    });
+    var aZ = QZ(2780),
+      sZ = QZ(2737),
+      GZ = QZ(1509),
+      pZ = QZ(5566),
+      yZ = QZ(1395);
+    const rZ = {
+        keepsUntil: "memberCores:cancelKeepsUntil",
+        endsNow: "memberCores:cancelEndsNow"
+      },
+      NZ = {
+        appStore: {
+          manage: "memberCores:changeOrCancelInStore"
+        },
+        googlePlay: {
+          renewingNote: "memberCores:newPlanAfterCancel"
+        }
+      };
+
+    function gZ(ZZ) {
+      let {
+        subscription: fZ
+      } = ZZ;
+      if ("googlePlay" !== (0, sZ.getBillingStore)() || null === fZ || 0 === fZ.actions.changeTo.length || !(0, sZ.storeChangesPlansHere)()) return NZ;
+      const QZ = (0, aZ.K)(fZ.info.productId) === aZ.y[0];
+      return {
+        ...NZ,
+        googlePlay: QZ ? {} : {
+          renewingNote: "memberCores:smallerPlanAfterCancel"
+        }
+      }
+    }
+
+    function IZ(ZZ) {
+      let {
+        management: fZ,
+        backsMemberships: QZ
+      } = ZZ;
+      const {
+        t: aZ
+      } = (0, GZ.J)();
+      return (0, yZ.jsx)(pZ.g, {
+        management: fZ,
+        name: aZ("memberCores:planName"),
+        cancelSubtitleKeys: QZ ? rZ : void 0,
+        storePageKeys: gZ(fZ)
+      })
+    }
+  },
+  10554: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => sZ
+    });
+    var aZ = QZ(1509);
+
+    function sZ(ZZ, fZ, QZ) {
+      return (0, aZ.i)(ZZ, fZ, function(ZZ) {
+        return 6e4 * Math.ceil(ZZ / 6e4)
+      }(QZ), {
+        month: "short",
+        day: "numeric"
+      })
+    }
+  },
+  10523: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => KZ
+    });
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(74),
+      pZ = QZ(164),
+      yZ = QZ(2003),
+      rZ = QZ(1937),
+      NZ = QZ(1970),
+      gZ = QZ(8475),
+      IZ = QZ(1395);
+    const CZ = (0, GZ.memo)((function(ZZ) {
+      let {
+        entry: {
+          game: fZ
+        },
+        lit: QZ,
+        analyticsValue: aZ,
+        onClick: GZ
+      } = ZZ;
+      const {
+        schematicId: CZ,
+        name: KZ
+      } = fZ;
+      return (0, IZ.jsx)("li", {
+        className: sZ()("MemberCoresGameTile", {
+          MemberCoresGameTileLit: QZ
+        }),
+        children: (0, IZ.jsxs)(NZ.LinkPreserveSearch, {
+          className: "MemberCoresGameTileLink",
+          to: (0, yZ.x)((0, pZ.A)(CZ), fZ),
+          showPress: !0,
+          title: KZ,
+          ...(0, rZ.getAnalyticsClickAttributes)({
+            id: "store.member_cores",
+            value: aZ
+          }),
+          onClick: GZ,
+          children: [(0, IZ.jsx)("span", {
+            className: "MemberCoresGameTileImage",
+            children: (0, IZ.jsx)(gZ.e, {
+              game: fZ
+            })
+          }), (0, IZ.jsx)("span", {
+            className: "MemberCoresGameTileName",
+            children: KZ
+          })]
+        })
+      })
+    }));
+
+    function KZ(ZZ) {
+      let {
+        games: fZ,
+        layout: QZ,
+        joinable: aZ,
+        analyticsValue: GZ,
+        onClick: pZ
+      } = ZZ;
+      return (0, IZ.jsx)("ul", {
+        className: sZ()("MemberCoresGameTiles", {
+          MemberCoresGameTilesPage: "page" === QZ,
+          MemberCoresGameTilesFew: "card" === QZ && fZ.length <= 3
+        }),
+        children: fZ.map((ZZ => {
+          var fZ;
+          return (0, IZ.jsx)(CZ, {
+            entry: ZZ,
+            lit: null !== (fZ = null === aZ || void 0 === aZ ? void 0 : aZ(ZZ)) && void 0 !== fZ && fZ,
+            analyticsValue: GZ,
+            onClick: pZ
+          }, ZZ.game.schematicId)
+        }))
+      })
+    }
+  },
+  10536: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => vZ,
+      g: () => zZ,
+      h: () => qZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(2780),
+      GZ = QZ(2737),
+      pZ = QZ(10487),
+      yZ = QZ(10492),
+      rZ = QZ(5137),
+      NZ = QZ(1957),
+      gZ = QZ(1428),
+      IZ = QZ(2771);
+
+    function CZ(ZZ, fZ) {
+      var QZ;
+      const aZ = null !== (QZ = ZZ.settledGames) && void 0 !== QZ ? QZ : null;
+      if (null === aZ) return null;
+      if (!fZ) return ZZ.gamesOnly ??= {
+        games: aZ,
+        plans: []
+      }, ZZ.gamesOnly;
+      const sZ = ZZ.settledPlans;
+      return void 0 === sZ ? null : (ZZ.withPlans ??= {
+        games: aZ,
+        plans: sZ
+      }, ZZ.withPlans)
+    }
+    const KZ = new class {
+      constructor(ZZ, fZ) {
+        let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
+        this.fetchGames = ZZ, this.fetchPlans = fZ, this.now = QZ, this.current = null
+      }
+      peek(ZZ) {
+        const fZ = this.fresh();
+        return null === fZ ? null : CZ(fZ, ZZ)
+      }
+      async load(ZZ) {
+        var fZ;
+        const QZ = null !== (fZ = this.fresh()) && void 0 !== fZ ? fZ : this.start();
+        return ZZ && (QZ.plans ??= this.fetchPlans().then((ZZ => (QZ.settledPlans = ZZ, ZZ)))), await Promise.all([QZ.games, ZZ ? QZ.plans : null]), CZ(QZ, ZZ)
+      }
+      fresh() {
+        return null !== this.current && this.now() < this.current.staleAt ? this.current : null
+      }
+      start() {
+        const ZZ = {
+          staleAt: this.now() + IZ.d,
+          games: this.fetchGames().then((fZ => {
+            let {
+              games: QZ
+            } = fZ;
+            return ZZ.settledGames = QZ, QZ
+          }), (fZ => (console.error("MemberCores: loading the games to spend MemberCores in failed:", fZ), ZZ.settledGames = null, ZZ.staleAt = this.now() + 6e4, null)))
+        };
+        return this.current = ZZ, ZZ
+      }
+    }((async () => await NZ.c.makeSocialApiRequest("/social/membercore-games", await gZ.userContextManager.getCurrentUserContext(), {}, {
+      retries: 1,
+      minTimeout: 3e3
+    })), (async () => (0, yZ.h)(await (0, rZ.g)(sZ.O))));
+
+    function vZ() {
+      if (!(0, GZ.memberCorePlansSold)()) return;
+      KZ.load(!0);
+      const {
+        data: ZZ,
+        failed: fZ
+      } = pZ.c.getState();
+      null !== ZZ || fZ || pZ.c.refreshUnlessFetching()
+    }
+
+    function uZ(ZZ, fZ) {
+      const [QZ, sZ] = (0, aZ.useState)((() => ZZ ? KZ.peek(fZ) : null));
+      return (0, aZ.useEffect)((() => {
+        if (!ZZ) return;
+        let QZ = !1;
+        return KZ.load(fZ).then((ZZ => {
+          QZ || sZ(ZZ)
+        })), () => {
+          QZ = !0
+        }
+      }), [ZZ, fZ]), ZZ ? QZ : null
+    }
+
+    function qZ() {
+      let ZZ = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      const fZ = (0, GZ.useMemberCorePlansSold)(),
+        QZ = uZ(ZZ && fZ, !0);
+      return (0, aZ.useMemo)((() => null === QZ ? null : function(ZZ, fZ) {
+        const [QZ] = fZ;
+        return void 0 === QZ ? null : {
+          games: ZZ,
+          levels: fZ.map((ZZ => {
+            let {
+              cores: fZ
+            } = ZZ;
+            return fZ
+          })),
+          smallestPlan: QZ.pkg
+        }
+      }(QZ.games, QZ.plans)), [QZ])
+    }
+
+    function zZ() {
+      var ZZ, fZ;
+      return null !== (ZZ = null === (fZ = uZ(!0, !1)) || void 0 === fZ ? void 0 : fZ.games) && void 0 !== ZZ ? ZZ : null
+    }
+  },
+  10487: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => gZ,
+      d: () => CZ,
+      e: () => IZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(4997),
+      GZ = QZ(1957),
+      pZ = QZ(2143),
+      yZ = QZ(1422),
+      rZ = QZ(1428);
+    class NZ extends sZ.e {
+      constructor() {
+        super("MemberCore delegations", ((ZZ, fZ) => GZ.c.makeSocialApiRequest("/social/membercores/mine", ZZ, {}, {
+          retries: fZ ? 0 : 1,
+          minTimeout: 3e3
+        })))
+      }
+      refetchWhileShown() {
+        return this.watchAccount(), this.refreshOnPush(pZ.e, "memberships")
+      }
+      async end(ZZ) {
+        const fZ = {
+            delegationId: ZZ
+          },
+          QZ = await this.send("/social/membercores/end", fZ);
+        return "ended" === QZ.outcome && this.refresh(), QZ
+      }
+      async endLockNow(ZZ) {
+        const fZ = {
+          delegationId: ZZ
+        };
+        await this.send("/social/membercores/end-lock-now", fZ), this.refresh()
+      }
+      async send(ZZ, fZ) {
+        return await GZ.c.makeSocialApiRequest(ZZ, await rZ.userContextManager.getCurrentUserContext(), fZ, {
+          retries: 0,
+          minTimeout: 3e3
+        })
+      }
+    }
+    const gZ = new NZ;
+
+    function IZ() {
+      const {
+        userContext: ZZ
+      } = (0, yZ.d)();
+      (0, aZ.useEffect)((() => gZ.refetchWhileShown()), []);
+      const fZ = (0, sZ.i)(gZ, !0);
+      return fZ.accountId === ZZ.whamm ? fZ : {
+        ...fZ,
+        data: null
+      }
+    }
+
+    function CZ(ZZ, fZ) {
+      return null !== ZZ && 0 === ZZ.ownedCores && fZ.loaded && null === fZ.subscription
+    }
+  },
+  10492: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => rZ,
+      f: () => NZ,
+      h: () => pZ,
+      j: () => gZ,
+      m: () => yZ,
+      n: () => GZ
+    });
+    var aZ = QZ(2780),
+      sZ = QZ(10501);
+
+    function GZ(ZZ, fZ) {
+      var QZ;
+      return null !== (QZ = ZZ.find((ZZ => ZZ.cores >= fZ))) && void 0 !== QZ ? QZ : null
+    }
+
+    function pZ(ZZ) {
+      return ZZ.flatMap((ZZ => {
+        const fZ = (0, aZ.K)(ZZ.productId);
+        return null === fZ ? (console.warn(`Billing: the MemberCores placement sells ${ZZ.productId}, which is no MemberCore plan`), []) : [{
+          cores: fZ,
+          pkg: ZZ
+        }]
+      })).sort(((ZZ, fZ) => ZZ.cores - fZ.cores))
+    }
+    const yZ = {
+      entitlementId: aZ.E,
+      placementId: aZ.O
+    };
+
+    function rZ(ZZ) {
+      return ZZ.flatMap((ZZ => {
+        const fZ = (0, aZ.K)(ZZ);
+        return null === fZ ? (console.warn(`Billing: a MemberCore subscription can change to ${ZZ}, which is no MemberCore plan`), []) : [fZ]
       }))
     }
 
-    function Xt() {
-      if (!nt) {
-        const tt = kt.i.getItem(Dt);
-        nt = {
-          codeBlockIntroShown: !1,
-          worldCodeIntroShown: !1,
-          welcomeComplete: !1,
-          docsOverviewComplete: !1,
-          aiHelperOverviewComplete: !1,
-          ..."object" === typeof tt && null !== tt ? tt : {}
-        }
+    function NZ(ZZ, fZ) {
+      return ZZ.filter((ZZ => fZ.includes(ZZ.cores)))
+    }
+
+    function gZ(ZZ, fZ, QZ) {
+      if (null === ZZ) return new Map;
+      let aZ = [];
+      return ZZ.date.renews ? null !== fZ && (aZ = (0, sZ.b)(QZ, fZ)) : aZ = QZ, new Map(aZ.map((fZ => {
+        let {
+          delegationId: QZ
+        } = fZ;
+        return [QZ, ZZ.date.at]
+      })))
+    }
+  },
+  10503: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => uZ,
+      f: () => KZ,
+      g: () => CZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(2780),
+      GZ = QZ(5502),
+      pZ = QZ(2737),
+      yZ = QZ(10487),
+      rZ = QZ(10492),
+      NZ = QZ(5742);
+
+    function gZ(ZZ) {
+      return null !== ZZ && ZZ.info.store === (0, pZ.getBillingStore)()
+    }
+
+    function IZ(ZZ) {
+      return (0, aZ.useMemo)((() => null === ZZ ? [] : (0, rZ.d)(ZZ)), [ZZ])
+    }
+
+    function CZ(ZZ) {
+      let {
+        subscription: fZ,
+        reload: QZ
+      } = ZZ;
+      const aZ = IZ(gZ(fZ) && (0, pZ.storeChangesPlansHere)() ? fZ.actions.changeTo : null);
+      return null === fZ || 0 === aZ.length ? null : {
+        subscription: fZ,
+        levels: aZ,
+        reload: QZ
       }
-      return nt
     }
 
-    function Qt(tt) {
-      const rt = Xt();
-      rt[tt] || (nt = {
-        ...rt,
-        [tt]: !0
-      }, kt.i.setItem(Dt, nt))
+    function KZ(ZZ) {
+      let {
+        subscription: fZ
+      } = ZZ;
+      const QZ = gZ(fZ),
+        aZ = IZ(QZ ? fZ.actions.changeAtRenewalTo : null),
+        GZ = QZ ? fZ.info.pendingProductId : null,
+        pZ = null === GZ ? null : (0, sZ.K)(GZ);
+      return null === fZ || 0 === aZ.length && null === pZ ? null : {
+        subscription: fZ,
+        levels: aZ,
+        movingTo: pZ
+      }
     }
+    const vZ = {
+      placementId: sZ.O,
+      plan: {
+        item: sZ.O
+      },
+      loadPreview: null
+    };
 
-    function wt(tt) {
-      return "docsOverview" === tt ? Nt : "aiHelperOverview" === tt ? gt : Ut ? St[Ut] : []
-    }
-
-    function ht(tt) {
-      return ("worldCodeButton" !== tt || !Xt().worldCodeIntroShown) && !ft.has(tt)
-    }
-
-    function Ot(tt) {
-      var rt;
-      return (null === (rt = Wt) || void 0 === rt ? void 0 : rt.name) === tt ? Wt.stepsDone : Mt
-    }
-
-    function jt(tt, rt) {
-      if (! function(tt) {
-          return Wt ? Wt.name === tt : "welcome" === tt
-        }(tt) || !ht(rt) || Ot(tt).has(rt)) return !1;
-      if (Wt) return !0;
-      const Bt = dt[rt];
-      return Bt ? !Xt()[Bt] || it.has(rt) : !Xt()[xt[tt]]
-    }
-
-    function Pt(tt) {
-      var rt;
-      return null !== (rt = wt(tt).find((rt => jt(tt, rt)))) && void 0 !== rt ? rt : null
-    }
-
-    function ct(tt) {
-      var rt;
-      Qt(xt[tt]), (null === (rt = Wt) || void 0 === rt ? void 0 : rt.name) === tt && (Wt = null)
-    }
-
-    function bt(tt) {
-      const rt = (Wt ? [Wt.name] : ["welcome", "docsOverview"]).find((rt => Pt(rt) === tt));
-      if (!rt) return;
-      Ot(rt).add(tt);
-      const Bt = dt[tt];
-      Bt && (Qt(Bt), Wt || it.add(tt)), null === Pt(rt) && ct(rt), Zt()
-    }
-
-    function mt(tt, rt) {
-      const Bt = wt(tt),
-        kt = Ot(tt);
-      for (let St = Bt.indexOf(rt) - 1; St >= 0; St--)
-        if (kt.has(Bt[St]) && ht(Bt[St])) return Bt[St];
-      return null
-    }
-
-    function yt(tt, rt) {
-      return null !== mt(tt, rt)
-    }
-
-    function Ft(tt, rt) {
-      const Bt = mt(tt, rt);
-      Bt && (Ot(tt).delete(Bt), Zt())
-    }
-
-    function pt(tt) {
-      ct(tt), "welcome" === tt && wt("welcome").forEach((tt => {
-        const rt = dt[tt];
-        rt && Qt(rt)
-      })), Zt()
-    }
-
-    function st(tt) {
-      Wt = {
-        name: tt,
-        stepsDone: new Set
-      }, Zt()
-    }
-
-    function Ct() {
-      (Wt || 0 !== Mt.size || 0 !== it.size) && (Wt = null, Mt.clear(), it.clear(), Zt())
-    }
-
-    function Vt(tt, rt) {
-      const Bt = rt ? tt : Ut === tt ? null : Ut;
-      Bt !== Ut && (Ut = Bt, Zt())
-    }
-
-    function Tt(tt, rt) {
-      ft.has(tt) === rt && (rt ? ft.delete(tt) : ft.add(tt), Zt())
-    }
-
-    function ut(tt) {
-      return Kt.add(tt), () => {
-        Kt.delete(tt)
+    function uZ(ZZ) {
+      let {
+        inPopup: fZ = !1
+      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const QZ = (0, pZ.useMemberCorePlansSold)(),
+        {
+          offer: gZ,
+          purchaseUnderWay: IZ,
+          notice: CZ,
+          subscribeHeld: KZ,
+          mountedRef: uZ,
+          checkOut: qZ,
+          retry: zZ
+        } = (0, NZ.g)(vZ, ZZ),
+        [hZ, oZ] = (0, aZ.useState)(!1);
+      let nZ = null;
+      async function JZ(ZZ) {
+        if (!(0, GZ.d)() || fZ) return !0;
+        oZ(!0);
+        const QZ = await (0, GZ.f)((0, sZ.G)(ZZ.cores), ZZ.pkg);
+        return uZ.current && oZ(!1), QZ && uZ.current
+      }
+      return QZ && "unavailable" !== (null === gZ || void 0 === gZ ? void 0 : gZ.kind) ? "loaded" === (null === gZ || void 0 === gZ ? void 0 : gZ.kind) && (nZ = (0, rZ.h)(gZ.packages)) : nZ = [], {
+        plans: nZ,
+        loadFailed: QZ && "loadFailed" === (null === gZ || void 0 === gZ ? void 0 : gZ.kind),
+        retry: zZ,
+        purchaseUnderWay: IZ || hZ,
+        subscribeHeld: KZ,
+        notice: CZ,
+        subscribePlan: async function(ZZ, fZ) {
+          if (!await JZ(ZZ)) return null;
+          const QZ = await qZ(ZZ.pkg, fZ);
+          return "completed" === (null === QZ || void 0 === QZ ? void 0 : QZ.kind) && yZ.c.refresh(), QZ
+        },
+        changePlan: async function(ZZ, fZ, QZ) {
+          if (!await JZ(fZ)) return null;
+          const aZ = await qZ(fZ.pkg, QZ, ZZ.subscription.key);
+          return "completed" === (null === aZ || void 0 === aZ ? void 0 : aZ.kind) && (yZ.c.refresh(), uZ.current && ZZ.reload()), aZ
+        }
       }
     }
   },
-  10227: () => {}
+  10508: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => zZ,
+      e: () => hZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(5159),
+      GZ = QZ(5154),
+      pZ = QZ(155),
+      yZ = QZ(1422),
+      rZ = QZ(2143),
+      NZ = QZ(2737),
+      gZ = QZ(5219),
+      IZ = QZ(5551),
+      CZ = QZ(5557),
+      KZ = QZ(5528),
+      vZ = QZ(5137),
+      uZ = QZ(5141);
+
+    function qZ(ZZ, fZ) {
+      let {
+        customerInfo: QZ
+      } = ZZ;
+      const aZ = (0, pZ.e)(QZ.entitlements, fZ);
+      if (void 0 !== aZ) return Object.entries(QZ.subscriptions).find((ZZ => {
+        let [, fZ] = ZZ;
+        return fZ.productId === aZ.productId && fZ.store === aZ.store && !(0, sZ.k)(fZ.status)
+      }))
+    }
+
+    function zZ(ZZ) {
+      var fZ;
+      return null !== (fZ = ZZ.pendingProductId) && void 0 !== fZ ? fZ : ZZ.productId
+    }
+
+    function hZ(ZZ, fZ) {
+      var QZ;
+      const {
+        userContext: sZ
+      } = (0, yZ.d)(), hZ = (0, NZ.usePurchasesAllowed)(), oZ = fZ && hZ, nZ = null !== (QZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.placementId) && void 0 !== QZ ? QZ : null, JZ = (0, aZ.useRef)(ZZ);
+      JZ.current = ZZ;
+      const [cZ, bZ] = (0, aZ.useState)(null), [AZ, WZ] = (0, aZ.useState)(!1), [SZ, LZ] = (0, aZ.useState)(!1), [eZ, MZ] = (0, aZ.useState)(null), [XZ, dZ] = (0, aZ.useState)(0);
+      (0, aZ.useEffect)((() => {
+        if (!oZ) return;
+        let ZZ = !1;
+        const fZ = () => {
+          (async function(ZZ) {
+            var fZ, QZ;
+            const [aZ, sZ] = await Promise.all([(0, uZ.getBillingClient)().getSubscriptions(), null === ZZ ? [] : (0, vZ.g)(ZZ.placementId)]), GZ = void 0 === (null === ZZ || void 0 === ZZ ? void 0 : ZZ.renewalPlacementIdOf) ? void 0 : qZ(aZ, ZZ.entitlementId), pZ = void 0 === GZ ? null : null !== (fZ = null === ZZ || void 0 === ZZ || null === (QZ = ZZ.renewalPlacementIdOf) || void 0 === QZ ? void 0 : QZ.call(ZZ, zZ(GZ[1]))) && void 0 !== fZ ? fZ : null;
+            return [aZ, null === pZ ? sZ : await (0, vZ.g)(pZ)]
+          })(JZ.current).then((fZ => {
+            let [QZ, aZ] = fZ;
+            ZZ || (bZ({
+              for: sZ,
+              answer: QZ,
+              packages: aZ
+            }), WZ(!1))
+          }), (fZ => {
+            console.error("Billing: loading the player's subscriptions failed:", fZ), ZZ || WZ(!0)
+          }))
+        };
+        fZ();
+        const QZ = rZ.e.addRefetchListener("billing", fZ);
+        return () => {
+          ZZ = !0, QZ()
+        }
+      }), [oZ, sZ, nZ, XZ]);
+      const EZ = oZ && null !== ZZ && null !== cZ && cZ.for === sZ,
+        tZ = EZ ? function(ZZ, fZ, QZ, aZ) {
+          var sZ, yZ;
+          const rZ = (0, KZ.b)(ZZ.customerInfo, fZ, aZ),
+            gZ = null === rZ ? void 0 : qZ(ZZ, fZ);
+          if (null === rZ || void 0 === gZ) return null;
+          const [CZ, vZ] = gZ, uZ = (0, NZ.getBillingStore)(), hZ = (0, NZ.getBillingSurface)(), oZ = zZ(vZ), nZ = vZ.store === uZ && null !== (sZ = QZ.find((ZZ => ZZ.productId === oZ))) && void 0 !== sZ ? sZ : null;
+          return {
+            key: CZ,
+            info: vZ,
+            actions: (0, IZ.n)(null !== (yZ = (0, pZ.e)(ZZ.actions, CZ)) && void 0 !== yZ ? yZ : GZ.u, vZ, hZ),
+            date: rZ,
+            pkg: nZ,
+            storePage: (0, IZ.g)(vZ, hZ)
+          }
+        }(cZ.answer, ZZ.entitlementId, cZ.packages, Date.now()) : null;
+      const iZ = oZ && null !== ZZ && AZ;
+      return {
+        subscription: tZ,
+        loaded: EZ,
+        loading: oZ && null !== ZZ && !EZ && !iZ,
+        loadFailed: iZ,
+        busy: SZ,
+        errorKey: eZ,
+        change: async function(ZZ, fZ) {
+          if (null === tZ || SZ || (0, CZ.e)(sZ)) return !1;
+          if (void 0 !== fZ && !await fZ()) return !1;
+          LZ(!0), MZ(null);
+          try {
+            const fZ = await
+            function(ZZ, fZ) {
+              const QZ = (0, uZ.getBillingClient)();
+              switch (fZ) {
+                case "cancel":
+                  return QZ.cancelSubscription(ZZ);
+                case "resume":
+                  return QZ.resumeSubscription(ZZ);
+                default:
+                  return QZ.changeSubscriptionAtRenewal(ZZ, fZ.changeAtRenewalTo)
+              }
+            }(tZ.key, ZZ);
+            return bZ((ZZ => null === ZZ ? null : {
+              ...ZZ,
+              for: sZ,
+              answer: fZ
+            })), (0, gZ.h)(), !1
+          } catch (QZ) {
+            return (0, CZ.k)(QZ, MZ), !0
+          } finally {
+            LZ(!1)
+          }
+        },
+        openManagePage: async function() {
+          if (null !== tZ && !SZ && !(0, CZ.e)(sZ)) {
+            LZ(!0), MZ(null);
+            try {
+              await (0, CZ.h)(tZ.key)
+            } catch (ZZ) {
+              (0, CZ.k)(ZZ, MZ)
+            } finally {
+              LZ(!1)
+            }
+          }
+        },
+        reload: function() {
+          WZ(!1), dZ((ZZ => ZZ + 1))
+        }
+      }
+    }
+  },
+  10501: (ZZ, fZ, QZ) => {
+    function aZ(ZZ, fZ) {
+      let QZ = function(ZZ) {
+        let fZ = 0;
+        for (const {
+            cores: QZ
+          }
+          of ZZ) fZ += QZ;
+        return fZ
+      }(ZZ);
+      const aZ = [],
+        sZ = [...ZZ].sort(((ZZ, fZ) => fZ.startedAt - ZZ.startedAt));
+      for (const GZ of sZ) {
+        if (QZ <= fZ) break;
+        aZ.push(GZ), QZ -= GZ.cores
+      }
+      return aZ
+    }
+    QZ.d(fZ, {
+      b: () => aZ
+    })
+  }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

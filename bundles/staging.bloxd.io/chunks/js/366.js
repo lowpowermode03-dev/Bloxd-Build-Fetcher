@@ -1,87 +1,88 @@
 export const id = 366;
 export const ids = [366];
 export const modules = {
-  54974: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      handleLobbyPromoMessage: () => Wt
+  55478: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      handleLobbyPromoMessage: () => zZ
     });
-    var kt = Bt(1739),
-      St = Bt(42590),
-      Nt = Bt(2662),
-      gt = Bt(2571),
-      Lt = Bt(1704),
-      Yt = Bt(1761),
-      Dt = Bt(3269),
-      dt = Bt(831);
-    let xt = null;
+    var aZ = QZ(1736),
+      sZ = QZ(43037),
+      GZ = QZ(965),
+      pZ = QZ(2737),
+      yZ = QZ(2637),
+      rZ = QZ(1698),
+      NZ = QZ(1762),
+      gZ = QZ(3373),
+      IZ = QZ(806);
+    let CZ = null;
 
-    function nt() {
-      var tt;
-      null === (tt = xt) || void 0 === tt || tt(), xt = null
+    function KZ() {
+      var ZZ;
+      null === (ZZ = CZ) || void 0 === ZZ || ZZ(), CZ = null
     }
-    const Ut = 6e5;
+    const vZ = 6e5;
 
-    function Mt(tt) {
-      if (null === (0, St.o)(tt)) return;
-      const rt = function() {
-        nt();
-        let tt = !1,
-          rt = null;
+    function uZ(ZZ) {
+      if (null === (0, sZ.l)(ZZ)) return;
+      const fZ = function() {
+        KZ();
+        let ZZ = !1,
+          fZ = null;
         const {
-          websocketUrl: Bt,
-          lobbyName: kt
-        } = gt.gameBridge.latest("connectedGame"), St = gt.gameBridge.subscribe("connectedGame", (tt => {
-          tt.websocketUrl === Bt && tt.lobbyName === kt || Nt()
+          websocketUrl: QZ,
+          lobbyName: aZ
+        } = yZ.gameBridge.latest("connectedGame"), sZ = yZ.gameBridge.subscribe("connectedGame", (ZZ => {
+          ZZ.websocketUrl === QZ && ZZ.lobbyName === aZ || GZ()
         }));
 
-        function Nt() {
-          var Bt;
-          tt = !0, null === (Bt = rt) || void 0 === Bt || Bt(), St()
+        function GZ() {
+          var QZ;
+          ZZ = !0, null === (QZ = fZ) || void 0 === QZ || QZ(), sZ()
         }
-        return xt = Nt, () => {
-          if (tt) return;
-          (0, dt.l)("lobby_promo_v1"), (0, Dt.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.exposure");
-          const Bt = performance.now();
-          rt = (0, Yt.v)((tt => {
+        return CZ = GZ, () => {
+          if (ZZ) return;
+          (0, IZ.k)("lobby_promo_v1"), (0, gZ.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.exposure");
+          const QZ = performance.now();
+          fZ = (0, NZ.r)((ZZ => {
             let {
-              fps: rt,
-              startMs: kt
-            } = tt;
-            kt >= Bt && (Nt(), (0, Dt.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.fps", rt.toFixed(1)))
+              fps: fZ,
+              startMs: aZ
+            } = ZZ;
+            aZ >= QZ && (GZ(), (0, gZ.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.fps", fZ.toFixed(1)))
           }))
         }
       }();
-      (0, Lt.y)(kt.C, {
-        maxAgeMs: Ut
-      }).catch((() => null)).then((tt => {
-        if (null === tt) return;
-        const Bt = tt && (0, Nt.purchasesAllowed)();
-        gt.gameBridge.send("setLobbyPromoShown", Bt && "display" === dt.d.lobby_promo_v1), Bt && rt()
+      (0, rZ.v)(aZ.L, {
+        maxAgeMs: vZ
+      }).catch((() => null)).then((ZZ => {
+        if (null === ZZ) return;
+        const QZ = ZZ && (0, pZ.purchasesAllowed)() && "powervr_rogue" !== (0, GZ.x)();
+        yZ.gameBridge.send("setLobbyPromoShown", QZ && "display" === IZ.c.lobby_promo_v1), QZ && fZ()
       }))
     }
-    let it = !1;
+    let qZ = !1;
 
-    function Wt(tt, rt) {
-      tt === St.f ? Mt(rt) : tt === St.i ? function(tt) {
-        const rt = (0, St.o)(tt);
-        null !== rt && (it = !0, Bt.e(265).then((() => Bt(65938))).then((tt => {
+    function zZ(ZZ, fZ) {
+      ZZ === sZ.f ? uZ(fZ) : ZZ === sZ.g ? function(ZZ) {
+        const fZ = (0, sZ.l)(ZZ);
+        null !== fZ && (qZ = !0, QZ.e(266).then((() => QZ(66847))).then((ZZ => {
           let {
-            openLobbyPromoPopup: Bt
-          } = tt;
-          Bt(rt.pack)
-        })).catch((tt => {
-          console.error("Lobby promo popup failed to load", tt)
+            openLobbyPromoPopup: QZ
+          } = ZZ;
+          QZ(fZ.pack)
+        })).catch((ZZ => {
+          console.error("Lobby promo popup failed to load", ZZ)
         })))
-      }(rt) : tt === St.c && (nt(), it && Bt.e(265).then((() => Bt(65938))).then((tt => {
+      }(fZ) : ZZ === sZ.e && (KZ(), qZ && QZ.e(266).then((() => QZ(66847))).then((ZZ => {
         let {
-          closeLobbyPromoPopup: rt
-        } = tt;
-        rt()
-      })).catch((tt => {
-        console.error("Lobby promo popup failed to load", tt)
+          closeLobbyPromoPopup: fZ
+        } = ZZ;
+        fZ()
+      })).catch((ZZ => {
+        console.error("Lobby promo popup failed to load", ZZ)
       })))
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

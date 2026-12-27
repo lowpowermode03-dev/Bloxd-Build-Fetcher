@@ -13,6 +13,10 @@
   }
 }
 
+.StudioGamePage>.CreatorViewBar {
+  margin-bottom: 1.5rem
+}
+
 .StudioGamePage .SchematicPage .SchematicPageBody {
   padding: 2rem
 }
@@ -24,7 +28,8 @@
   font-size: 2rem;
   gap: .75rem;
   justify-content: center;
-  min-height: 50vh
+  min-height: 50vh;
+  text-align: center
 }
 
 .StudioGamePage .StudioGamePageCentredMessage.StudioGamePageError .svg-inline--fa {
@@ -3442,6 +3447,135 @@ button.StudioAiStatChip:hover {
   font-size: .8rem
 }
 
+.StudioMonetise .StudioMonetiseSectionTitle {
+  align-items: center;
+  display: flex;
+  font-size: max(1.5rem, 16px);
+  gap: .5em;
+  margin: 0
+}
+
+.StudioMonetise .StudioMonetiseSectionTitle .svg-inline--fa {
+  color: #ffb914
+}
+
+.StudioMonetise .StudioMonetiseSection {
+  display: flex;
+  flex-direction: column;
+  gap: .8rem
+}
+
+.StudioMonetise .StudioMonetiseSection .StudioMonetiseSectionIntro,
+.StudioMonetise .StudioMonetiseSection .StudioMonetiseSectionNone {
+  color: #d2d2d2;
+  font-size: max(1.05rem, 12px)
+}
+
+.StudioMonetise .StudioMonetiseSection .StudioMonetiseSectionIntro {
+  margin: 0
+}
+
+.StudioMonetise .StudioMonetiseDevNote {
+  color: #adadad
+}
+
+.StudioMonetise .StudioMonetiseNotice {
+  align-items: center;
+  color: #ffd572;
+  display: flex;
+  font-size: max(1.05rem, 12px);
+  gap: .6rem
+}
+
+.StudioMonetise .StudioMonetiseNotice.StudioMonetiseNoticeSuccess {
+  color: #1dd06d
+}
+
+.StudioPage.StudioMonetise .StudioMonetiseSection {
+  padding: 1.4rem
+}
+
+.StudioMonetiseLink {
+  color: #82b3f5;
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .StudioMonetiseLink:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.StudioMonetiseLink.StudioMonetiseLinkOff {
+  color: #adadad
+}
+
+.StudioMonetiseLink:is(button) {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  color: #82b3f5;
+  cursor: pointer;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+.StudioMonetiseLink.StudioMonetiseArrowLink {
+  align-items: center;
+  align-self: flex-start;
+  display: inline-flex;
+  font-size: max(1.05rem, 12px);
+  gap: .4rem
+}
+
+.CreatorViewBar {
+  align-items: center;
+  background: #394980;
+  border: 1px solid #ffb914;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: max(1.05rem, 13px);
+  gap: .4rem 1.5rem;
+  justify-content: space-between;
+  padding: .8rem 1rem;
+  position: sticky;
+  top: calc(var(--studio-content-padding-top)*-1);
+  z-index: 2
+}
+
+.CreatorViewBar .CreatorViewBarText {
+  align-items: center;
+  display: flex;
+  gap: .5rem;
+  min-width: 0;
+  overflow-wrap: anywhere
+}
+
+.CreatorViewBar .CreatorViewBarText .svg-inline--fa {
+  color: #ffb914
+}
+
+.CreatorViewAgreement {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1rem
+}
+
+.CreatorViewAgreement .CreatorViewNote {
+  color: #d2d2d2;
+  font-size: max(1.05rem, 12px)
+}
+
 .StudioPage {
   display: flex;
   flex-direction: column;
@@ -3587,6 +3721,12 @@ button.StudioAiStatChip:hover {
   .StudioMonetise.StudioGameMonetise {
     padding: 1rem
   }
+}
+
+.StudioMonetise.StudioGameMonetise .StudioGameMonetiseCreatorLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .8rem 2rem
 }
 
 .StudioMonetise.StudioGameMonetise .StudioGameMonetiseEnable {

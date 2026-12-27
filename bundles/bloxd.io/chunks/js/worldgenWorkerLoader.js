@@ -1,41 +1,41 @@
 export const id = 98;
 export const ids = [98];
 export const modules = {
-  55451: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      createWorldgenWorker: () => dt,
-      prefetchWorldgenWorker: () => Lt,
-      stopWorldgenWorkerPrefetch: () => Yt,
-      worldgenWorkerReady: () => gt,
-      worldgenWorkerScriptUrl: () => Dt
+  55979: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      createWorldgenWorker: () => gZ,
+      prefetchWorldgenWorker: () => yZ,
+      stopWorldgenWorkerPrefetch: () => rZ,
+      worldgenWorkerReady: () => pZ,
+      worldgenWorkerScriptUrl: () => NZ
     });
-    const kt = new(Bt(41667).e)(new URL(Bt.p + Bt.u(97), Bt.b), {
+    const aZ = new(QZ(42108).d)(new URL(QZ.p + QZ.u(97), QZ.b), {
       name: "worldgenWorker",
       type: "module"
     });
-    let St = !1,
-      Nt = !1;
+    let sZ = !1,
+      GZ = !1;
 
-    function gt() {
-      return St = !0, kt.ready()
+    function pZ() {
+      return sZ = !0, aZ.ready()
     }
 
-    function Lt() {
-      kt.ready()
+    function yZ() {
+      aZ.ready()
     }
 
-    function Yt() {
-      St || Nt || (Nt = !0, kt.cancel())
+    function rZ() {
+      sZ || GZ || (GZ = !0, aZ.cancel())
     }
 
-    function Dt() {
-      return kt.href
+    function NZ() {
+      return aZ.href
     }
 
-    function dt() {
-      return kt.start()
+    function gZ() {
+      return aZ.start()
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

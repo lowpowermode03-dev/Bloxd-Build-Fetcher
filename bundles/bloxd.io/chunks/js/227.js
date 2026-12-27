@@ -1,574 +1,608 @@
 export const id = 227;
 export const ids = [227];
 export const modules = {
-  42447: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => Wt,
-      i: () => Kt,
-      m: () => Ut,
-      n: () => Xt,
-      r: () => nt,
-      v: () => Zt,
-      w: () => ft
+  42900: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => qZ,
+      e: () => hZ,
+      g: () => KZ,
+      i: () => nZ,
+      l: () => CZ,
+      o: () => oZ,
+      q: () => zZ
     });
-    var kt = Bt(39339),
-      St = Bt(4453),
-      Nt = Bt(4461),
-      gt = Bt(13063),
-      Lt = Bt(1895),
-      Yt = Bt(6778),
-      Dt = Bt(69),
-      dt = Bt(91),
-      xt = Bt(1338);
+    var aZ = QZ(39794),
+      sZ = QZ(4607),
+      GZ = QZ(4610),
+      pZ = QZ(13327),
+      yZ = QZ(1900),
+      rZ = QZ(7099),
+      NZ = QZ(74),
+      gZ = QZ(92),
+      IZ = QZ(1395);
 
-    function nt() {
-      var tt;
-      return (0, Lt.g)(St.f, (0, St.E)()), (0, xt.jsx)(xt.Fragment, {
-        children: null === (tt = (0, St.E)()) || void 0 === tt ? void 0 : tt.content
+    function CZ() {
+      var ZZ;
+      return (0, yZ.k)(sZ.d, (0, sZ.u)()), (0, IZ.jsx)(IZ.Fragment, {
+        children: null === (ZZ = (0, sZ.u)()) || void 0 === ZZ ? void 0 : ZZ.content
       })
     }
 
-    function Ut(tt) {
-      var rt;
+    function KZ(ZZ) {
+      var fZ;
       let {
-        show: Bt
-      } = tt;
-      (0, Lt.g)(St.f, (0, St.E)());
-      const Yt = null === (rt = (0, St.E)()) || void 0 === rt ? void 0 : rt.menu;
-      return (0, Dt.useEffect)((() => {
-        var tt;
-        Bt || (null === Yt || void 0 === Yt || null === (tt = Yt.onClose) || void 0 === tt || tt.call(Yt), (0, Nt.p)())
-      }), [Bt, Yt]), (0, Dt.useEffect)((() => Bt ? (0, gt.g)(Nt.z, Nt.f) : void 0), [Bt]), (0, xt.jsx)(kt.d, {
-        showing: Bt,
+        show: QZ
+      } = ZZ;
+      (0, yZ.k)(sZ.d, (0, sZ.u)());
+      const rZ = null === (fZ = (0, sZ.u)()) || void 0 === fZ ? void 0 : fZ.menu;
+      return (0, NZ.useEffect)((() => {
+        var ZZ;
+        QZ || (null === rZ || void 0 === rZ || null === (ZZ = rZ.onClose) || void 0 === ZZ || ZZ.call(rZ), (0, GZ.o)())
+      }), [QZ, rZ]), (0, NZ.useEffect)((() => QZ ? (0, pZ.e)(GZ.v, GZ.e) : void 0), [QZ]), (0, IZ.jsx)(aZ.b, {
+        showing: QZ,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Yt || void 0 === Yt ? void 0 : Yt.content
+        children: null === rZ || void 0 === rZ ? void 0 : rZ.content
       })
     }
-    const Mt = new Map;
+    const vZ = new Map;
 
-    function it(tt) {
-      let rt = Mt.get(tt);
-      return rt || (rt = new Yt.e, Mt.set(tt, rt)), rt
+    function uZ(ZZ) {
+      let fZ = vZ.get(ZZ);
+      return fZ || (fZ = new rZ.c, vZ.set(ZZ, fZ)), fZ
     }
 
-    function Wt(tt) {
+    function qZ(ZZ) {
       let {
-        placement: rt = "bottom"
-      } = tt;
-      const Bt = (0, Dt.useRef)(null);
-      return (0, Dt.useLayoutEffect)((() => it(rt).claim(Bt.current)), [rt]), (0, xt.jsx)("div", {
-        ref: Bt,
-        id: `clientGameHud-${rt}`,
+        placement: fZ = "bottom"
+      } = ZZ;
+      const QZ = (0, NZ.useRef)(null);
+      return (0, NZ.useLayoutEffect)((() => uZ(fZ).claim(QZ.current)), [fZ]), (0, IZ.jsx)("div", {
+        ref: QZ,
+        id: `clientGameHud-${fZ}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function ft(tt) {
-      return (0, Yt.i)(it(tt))
+    function zZ(ZZ) {
+      return (0, rZ.d)(uZ(ZZ))
     }
 
-    function Kt(tt) {
+    function hZ(ZZ) {
       let {
-        children: rt,
-        placement: Bt = "bottom"
-      } = tt;
-      const kt = ft(Bt);
-      return kt ? (0, dt.createPortal)(rt, kt) : null
+        children: fZ,
+        placement: QZ = "bottom"
+      } = ZZ;
+      const aZ = zZ(QZ);
+      return aZ ? (0, gZ.createPortal)(fZ, aZ) : null
     }
-    const Zt = new Yt.e;
+    const oZ = new rZ.c;
 
-    function Xt() {
-      const tt = (0, Yt.i)(Zt);
-      return (0, xt.jsx)("div", {
+    function nZ() {
+      const ZZ = (0, rZ.d)(oZ);
+      return (0, IZ.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === tt ? void 0 : {
-          "--top-hud-floor": `${tt}px`
+        style: null === ZZ ? void 0 : {
+          "--top-hud-floor": `${ZZ}px`
         },
-        children: (0, xt.jsx)(Wt, {
+        children: (0, IZ.jsx)(qZ, {
           placement: "topCentre"
         })
       })
     }
   },
-  39339: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => Nt
+  39794: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => GZ
     });
-    var kt = Bt(7143),
-      St = Bt(7127);
+    var aZ = QZ(7458),
+      sZ = QZ(7450);
 
-    function Nt(tt) {
+    function GZ(ZZ) {
       let {
-        children: rt,
-        showing: Bt,
-        globallyUniqueKey: Nt,
-        alwaysMountChildren: gt = !1,
-        doGameplayStartStopOnShow: Lt = !0,
-        keepsMovement: Yt = !1
-      } = tt;
-      return (0, St.d)(!0, Bt, Nt, Yt), (0, kt.b)(Lt, Bt), Bt || gt ? rt : null
+        children: fZ,
+        showing: QZ,
+        globallyUniqueKey: GZ,
+        alwaysMountChildren: pZ = !1,
+        doGameplayStartStopOnShow: yZ = !0,
+        keepsMovement: rZ = !1
+      } = ZZ;
+      return (0, sZ.b)(!0, QZ, GZ, rZ), (0, aZ.c)(yZ, QZ), QZ || pZ ? fZ : null
     }
   },
-  13063: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => Nt,
-      g: () => St
+  42908: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => pZ,
+      f: () => sZ,
+      h: () => GZ
     });
-    let kt = null;
-    const St = function(tt) {
-        const rt = {
-          cycle: tt,
+    var aZ = QZ(74);
+
+    function sZ(ZZ) {
+      return yZ(ZZ, rZ)
+    }
+
+    function GZ(ZZ) {
+      return yZ(ZZ, NZ)
+    }
+
+    function pZ(ZZ) {
+      return `${Math.floor(ZZ/60)}:${String(ZZ%60).padStart(2,"0")}`
+    }
+
+    function yZ(ZZ, fZ) {
+      const [, QZ] = (0, aZ.useState)(null);
+      return (0, aZ.useEffect)((() => {
+        if (0 === ZZ) return;
+        const aZ = window.setInterval((() => {
+          const aZ = fZ(ZZ);
+          QZ((fZ => (null === fZ || void 0 === fZ ? void 0 : fZ.endsAt) === ZZ && fZ.value === aZ ? fZ : {
+            endsAt: ZZ,
+            value: aZ
+          }))
+        }), 250);
+        return () => {
+          window.clearInterval(aZ)
+        }
+      }), [ZZ, fZ]), fZ(ZZ)
+    }
+
+    function rZ(ZZ) {
+      return (ZZ - performance.now()) / 1e3
+    }
+
+    function NZ(ZZ) {
+      return Math.max(0, Math.ceil(rZ(ZZ)))
+    }
+  },
+  13327: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => GZ,
+      e: () => sZ
+    });
+    let aZ = null;
+    const sZ = function(ZZ) {
+        const fZ = {
+          cycle: ZZ,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return kt = rt, () => {
-          kt === rt && (kt = null)
+        return aZ = fZ, () => {
+          aZ === fZ && (aZ = null)
         }
       },
-      Nt = () => {
-        var tt;
-        return null !== (tt = kt) && void 0 !== tt && tt.canCycle() ? kt.cycle : null
+      GZ = () => {
+        var ZZ;
+        return null !== (ZZ = aZ) && void 0 !== ZZ && ZZ.canCycle() ? aZ.cycle : null
       }
   },
-  65157: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => Yt,
-      f: () => gt,
-      j: () => Lt,
-      m: () => Dt,
-      o: () => xt,
-      q: () => nt,
-      r: () => dt
+  66083: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => sZ
     });
-    const kt = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      St = [0, 1, 2, 0, 2, 3],
-      Nt = [4, 5];
+    const aZ = 1e3;
 
-    function gt(tt, rt, Bt, kt, St) {
-      for (let gt = 0; gt < 6; gt++) Nt.includes(gt) === St && Ut(tt, rt, Bt, kt, gt)
-    }
-
-    function Lt(tt, rt, Bt, kt) {
-      for (let St = 0; St < 6; St++) Ut(tt, rt, Bt, kt, St)
-    }
-
-    function Yt(tt, rt, Bt, kt, St) {
-      for (let Nt = 0; Nt < 3; Nt++) {
-        const [gt, Yt] = [(Nt + 1) % 3, (Nt + 2) % 3];
-        for (const Dt of [-1, 1])
-          for (const dt of [-1, 1]) {
-            const xt = [Bt[0], Bt[1], Bt[2]];
-            xt[gt] += Dt * kt[gt] / 2, xt[Yt] += dt * kt[Yt] / 2;
-            const nt = [St, St, St];
-            nt[Nt] = kt[Nt] + St, Lt(tt, rt, xt, nt)
-          }
-      }
-    }
-
-    function Dt(tt, rt, Bt, Nt, gt) {
-      for (let Lt = 0; Lt < 6; Lt++)
-        for (const Yt of [0, 1]) {
-          const [Dt, dt, xt] = [Yt + 2, Yt + 1, (Yt + 3) % 4], nt = tt.length / 3;
-          for (const [rt, St] of [
-              [Yt, dt],
-              [Dt, dt],
-              [Dt, xt],
-              [Yt, xt]
-            ])
-            for (let Yt = 0; Yt < 3; Yt++) {
-              const Dt = kt[3 * (4 * Lt + rt) + Yt],
-                dt = kt[3 * (4 * Lt + St) + Yt];
-              tt.push((Dt + (dt - Dt) * gt) * Nt / 2 + Bt[Yt])
-            }
-          for (const tt of St) rt.push(nt + tt)
-        }
-    }
-
-    function dt(tt, rt, Bt) {
-      const kt = [rt[0] - tt[0], rt[1] - tt[1], rt[2] - tt[2]],
-        St = [(tt[0] + rt[0]) / 2, (tt[1] + rt[1]) / 2, (tt[2] + rt[2]) / 2],
-        Nt = [];
-      for (let gt = 0; gt < 3; gt++) {
-        const Lt = (gt + 1) % 3,
-          Yt = (gt + 2) % 3;
-        for (const Dt of [tt[Lt], rt[Lt]])
-          for (const dt of [tt[Yt], rt[Yt]]) {
-            const tt = [0, 0, 0],
-              rt = [Bt, Bt, Bt];
-            tt[gt] = St[gt], rt[gt] = kt[gt] + Bt, tt[Lt] = Dt, tt[Yt] = dt, Nt.push([tt, rt])
-          }
-      }
-      return Nt
-    }
-
-    function xt(tt, rt, Bt) {
-      const kt = rt[0][0],
-        St = [],
-        Nt = [];
-      for (const [gt, Yt] of rt) Lt(St, Nt, [gt[0] - kt[0], gt[1] - kt[1], gt[2] - kt[2]], Yt);
-      return tt.createGameMesh({
-        positions: St,
-        indices: Nt
-      }, Bt, kt)
-    }
-
-    function nt(tt, rt, Bt, kt) {
-      const St = [],
-        Nt = [];
-      for (const [gt, Yt, Dt, dt, xt, nt] of rt) Lt(St, Nt, [dt + .5, xt + .5, nt + .5], [gt, Yt, Dt]);
-      return tt.createGameMesh({
-        positions: St,
-        indices: Nt
-      }, Bt, kt)
-    }
-
-    function Ut(tt, rt, Bt, Nt, gt) {
-      let [Lt, Yt, Dt] = Bt, [dt, xt, nt] = Nt;
-      const Ut = tt.length / 3;
-      for (let St = 4 * gt; St < 4 * gt + 4; St++) tt.push(kt[3 * St] * dt / 2 + Lt, kt[3 * St + 1] * xt / 2 + Yt, kt[3 * St + 2] * nt / 2 + Dt);
-      for (const kt of St) rt.push(Ut + kt)
+    function sZ(ZZ, fZ) {
+      const QZ = performance.now() + ZZ;
+      return 0 !== fZ && Math.abs(QZ - fZ) < aZ ? fZ : QZ
     }
   },
-  65364: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => Lt
+  66087: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => pZ
     });
-    var kt = Bt(65358);
-    const St = 5,
-      Nt = [0, 0, 0],
-      gt = {
-        x: 0,
-        y: 0,
-        distSq: 0
-      };
+    var aZ = QZ(2696),
+      sZ = QZ(66072),
+      GZ = QZ(1395);
 
-    function Lt(tt, rt, Bt, Lt, Yt, Dt) {
-      let [dt, xt, nt] = Lt;
-      const Ut = (dt + .5 - Bt[0]) ** 2 + (xt - Bt[1]) ** 2 + (nt + .5 - Bt[2]) ** 2;
-      let Mt = null;
-      Ut <= Dt ** 2 && (Nt[0] = dt + .5, Nt[1] = xt + Yt, Nt[2] = nt + .5, Mt = rt.projectWorldPosToViewport(Nt));
-      const it = null !== Mt && Mt.x > -St && Mt.x < 100 + St && Mt.y > -St && Mt.y < 100 + St;
-      return (0, kt.e)(tt, !it), it ? (gt.x = Mt.x, gt.y = Mt.y, gt.distSq = Ut, gt) : null
+    function pZ(ZZ) {
+      let {
+        status: fZ,
+        cards: QZ
+      } = ZZ;
+      const pZ = (0, aZ.i)("localPlayerAlive");
+      return (0, sZ.p)() ? null : (0, GZ.jsxs)(GZ.Fragment, {
+        children: [fZ, pZ && QZ]
+      })
     }
   },
-  65358: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => gt,
-      e: () => Nt
+  66091: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => JZ,
+      h: () => bZ,
+      i: () => oZ,
+      m: () => cZ
     });
-    const kt = new WeakMap;
+    var aZ = QZ(74),
+      sZ = QZ(1360),
+      GZ = QZ.n(sZ),
+      pZ = QZ(1829),
+      yZ = QZ(1581),
+      rZ = QZ(7076),
+      NZ = QZ(1415),
+      gZ = QZ(42908),
+      IZ = QZ(1167),
+      CZ = QZ(20),
+      KZ = QZ(1509),
+      vZ = QZ(23),
+      uZ = QZ(66098),
+      qZ = QZ(66116),
+      zZ = QZ(1395);
+    const hZ = 10;
 
-    function St(tt) {
-      let rt = kt.get(tt);
-      return rt || (rt = {
-        hidden: tt.hidden,
-        x: NaN,
-        y: NaN
-      }, kt.set(tt, rt)), rt
-    }
-
-    function Nt(tt, rt) {
-      const Bt = St(tt);
-      Bt.hidden !== rt && (Bt.hidden = rt, tt.hidden = rt)
-    }
-
-    function gt(tt, rt, Bt) {
-      const kt = St(tt);
-      kt.x === rt && kt.y === Bt || (kt.x = rt, kt.y = Bt, tt.style.translate = `${rt}vw ${Bt}vh`)
-    }
-  },
-  65355: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      B: () => wt,
-      E: () => ht,
-      G: () => Qt,
-      J: () => Xt,
-      M: () => nt,
-      P: () => it,
-      Q: () => ft,
-      T: () => St,
-      e: () => dt,
-      i: () => Yt,
-      k: () => Zt,
-      m: () => Dt,
-      q: () => Lt,
-      s: () => gt,
-      u: () => Nt,
-      y: () => Ut
-    });
-    var kt = Bt(10076);
-
-    function St(tt) {
-      return Math.floor(tt).toLocaleString("en-US")
-    }
-    const Nt = 2e3,
-      gt = .005,
-      Lt = .001,
-      Yt = 2,
-      Dt = "Fluid Tank",
-      dt = "Coolant Mixer",
-      xt = 144;
-
-    function nt(tt) {
-      const rt = tt.split("|")[0];
-      return (0, kt.j)(rt) ? rt === kt.c ? "cryo" : "water" : null
-    }
-    const Ut = [
-        [1, 0, 0],
-        [-1, 0, 0],
-        [0, 1, 0],
-        [0, -1, 0],
-        [0, 0, 1],
-        [0, 0, -1]
-      ],
-      Mt = 63;
-
-    function it(tt) {
-      let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const Bt = rt ? function(tt, rt, Bt) {
-        const kt = Ut.findIndex((kt => {
-          let [St, Nt, gt] = kt;
-          return St === tt && Nt === rt && gt === Bt
-        }));
-        return kt < 0 ? 0 : 1 << kt
-      }(rt[0], rt[1], rt[2]) : 0;
-      return "maker" === tt ? {
-        kind: tt,
-        faces: Bt
-      } : "user" === tt ? {
-        kind: tt,
-        faces: Mt & ~Bt
-      } : {
-        kind: tt,
-        faces: Mt
-      }
-    }
-
-    function Wt(tt) {
-      return "pipe" === tt || "tank" === tt || "maker" === tt
-    }
-
-    function ft(tt, rt, Bt) {
-      return 0 !== (tt.faces & 1 << Bt) && 0 !== (rt.faces & 1 << (1 ^ Bt)) && (Wt(tt.kind) || Wt(rt.kind))
-    }
-    const Kt = (tt, rt, Bt, kt) => ({
-        input: tt,
-        inputAmount: kt,
-        output: rt,
-        outputAmount: Bt
-      }),
-      Zt = {
-        Condenser: {
-          kind: "Condenser",
-          opMs: 2e3,
-          inputSlot: null,
-          fuelSlot: null,
-          outputSlots: [],
-          recipes: [],
-          powerPerOp: 60,
-          fluidMade: 12,
-          couplable: !0,
-          couplerSlot: 0
+    function oZ(ZZ) {
+      let {
+        waiting: fZ,
+        waitingFor: QZ,
+        startsAt: sZ,
+        lead: GZ,
+        children: pZ
+      } = ZZ;
+      const [gZ, KZ] = (0, aZ.useState)(null), [hZ, oZ] = (0, aZ.useState)(null), {
+        isTouchScreen: JZ
+      } = (0, CZ.p)(["isTouchScreen"]), cZ = (0, IZ.o)(NZ.r) && JZ, {
+        top: bZ,
+        belowToasts: AZ
+      } = (0, rZ.$)(gZ, hZ, !1, cZ);
+      (0, uZ.d)(cZ ? null : gZ, bZ);
+      const WZ = null === AZ ? bZ : Math.max(null !== bZ && void 0 !== bZ ? bZ : 0, AZ);
+      return (0, aZ.useLayoutEffect)((() => {
+        vZ.l.jI(qZ.c)
+      }), [WZ]), (0, zZ.jsx)("div", {
+        ref: oZ,
+        className: "LobbyStatusContainer",
+        style: null === WZ ? void 0 : {
+          top: WZ
         },
-        Centrifuge: {
-          kind: "Centrifuge",
-          opMs: 12e3,
-          inputSlot: 0,
-          fuelSlot: null,
-          outputSlots: [1, 2, 3],
-          recipes: [Kt("Uranium Grit", "Uranium Pellet", 1, 12), Kt("Spent Pellet", "Plutonium Pellet", 1, 4)],
-          powerPerOp: 600,
-          waterPerOp: 24
-        },
-        Synthesizer: {
-          kind: "Synthesizer",
-          opMs: 6e3,
-          inputSlot: 0,
-          fuelSlot: null,
-          outputSlots: [1, 2, 3],
-          recipes: [],
-          powerPerOp: 120,
-          waterPerOp: 12,
-          synth: !0
-        },
-        "Coolant Mixer": {
-          kind: "Coolant Mixer",
-          opMs: 12e3,
-          inputSlot: 0,
-          fuelSlot: null,
-          outputSlots: [],
-          recipes: [Kt("Biomass", "", 0, 1)],
-          powerPerOp: 720,
-          waterPerOp: 144,
-          cryoMade: xt,
-          couplable: !0,
-          couplerSlot: 1
-        }
-      };
-
-    function Xt(tt, rt) {
-      return 1e3 * (null !== rt && void 0 !== rt ? rt : 0) / tt.opMs
+        children: (0, zZ.jsxs)("div", {
+          ref: KZ,
+          className: "LobbyStatus",
+          children: [(0, zZ.jsx)(nZ, {
+            waiting: fZ,
+            waitingFor: QZ,
+            startsAt: sZ,
+            lead: GZ
+          }), void 0 !== pZ && (0, zZ.jsx)(yZ.d, {
+            level: 3,
+            surface: "hud",
+            className: "LobbyStatusRow",
+            children: pZ
+          })]
+        })
+      })
     }
 
-    function Qt(tt) {
-      let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const Bt = Xt(Zt["Coolant Mixer"], xt) * rt;
-      return tt <= 0 ? 0 : Math.ceil(tt / Bt - 1e-9)
-    }
-    const wt = "baf2Water",
-      ht = "baf2WaterRequest"
-  },
-  65383: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => jt,
-      c: () => Xt,
-      d: () => Zt
-    });
-    var kt = Bt(9997),
-      St = Bt(10017),
-      Nt = Bt(10076),
-      gt = Bt(65355),
-      Lt = Bt(10065);
-    const Yt = (0, gt.P)("pipe"),
-      Dt = (0, gt.P)("tank"),
-      dt = (0, gt.P)("port"),
-      xt = "Reactor Port";
-
-    function nt(tt, rt, Bt) {
-      const kt = new Set([Nt.g, Nt.c, xt, ...rt, ...Bt, ...tt ? [gt.m] : []]);
-      return {
-        makers: new Set(rt),
-        roots: kt
-      }
-    }
-    const Ut = {
-        water: nt(!0, ["Condenser"], ["Centrifuge", "Synthesizer", gt.e]),
-        cryo: nt(!1, [gt.e], [])
-      },
-      Mt = new Set([...Ut.water.roots, ...Ut.cryo.roots]),
-      it = {
-        nx: [-1, 0, 0],
-        ny: [0, -1, 0],
-        nz: [0, 0, -1],
-        px: [1, 0, 0],
-        py: [0, 1, 0],
-        pz: [0, 0, 1]
-      },
-      Wt = St.f.map((tt => it[tt])),
-      ft = Wt.map((tt => {
-        let [rt, Bt, kt] = tt;
-        return gt.y.findIndex((tt => {
-          let [St, Nt, gt] = tt;
-          return St === rt && Nt === Bt && gt === kt
-        }))
-      }));
-
-    function Kt(tt) {
-      let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const Bt = kt.k[tt],
-        St = null === Bt || void 0 === Bt ? void 0 : Bt.meta.rootName,
-        nt = Ut[rt];
-      if (!St || !nt.roots.has(St)) return null;
-      if ((0, Nt.j)(St)) return (0, gt.M)(Bt.name) === rt ? Yt : null;
-      if (St === gt.m) return Dt;
-      if (St === xt) return Bt.name.endsWith("|Water") ? dt : null;
-      const [Mt, it] = Lt.e[(Bt.meta.rot || 1) - 1];
-      return (0, gt.P)(nt.makers.has(St) ? "maker" : "user", [-Mt, 0, -it])
-    }
-
-    function Zt(tt, rt, Bt, St) {
-      let Nt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function nZ(ZZ) {
+      let {
+        waiting: fZ,
+        waitingFor: QZ,
+        startsAt: aZ,
+        lead: sZ
+      } = ZZ;
       const {
-        makers: Lt
-      } = Ut[Nt];
-      return Wt.some(((Dt, dt) => {
-        var xt, nt;
-        let [Ut, Mt, it] = Dt;
-        const Wt = tt(rt + Ut, Bt + Mt, St + it),
-          Zt = Kt(Wt, Nt);
-        return null !== Zt && Lt.has(null !== (xt = null === (nt = kt.k[Wt]) || void 0 === nt ? void 0 : nt.meta.rootName) && void 0 !== xt ? xt : "") && !(0, gt.Q)(Yt, Zt, ft[dt])
+        t: pZ
+      } = (0, KZ.J)(), rZ = (0, gZ.h)(fZ ? 0 : aZ);
+      return (0, zZ.jsxs)(yZ.d, {
+        level: 3,
+        surface: "hud",
+        className: "LobbyCountdown",
+        children: [void 0 !== sZ && (0, zZ.jsx)("span", {
+          className: "LobbyCountdownLead",
+          children: sZ
+        }), fZ && (0, zZ.jsx)("span", {
+          className: "LobbyCountdownLabel",
+          children: void 0 === QZ ? pZ("clientGameLobby:waiting") : pZ(1 === QZ ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
+            count: QZ
+          })
+        }), !fZ && (0, zZ.jsxs)(zZ.Fragment, {
+          children: [(0, zZ.jsx)("span", {
+            className: "LobbyCountdownLabel",
+            children: pZ("clientGameLobby:startingIn")
+          }), (0, zZ.jsx)("span", {
+            className: GZ()("LobbyCountdownTime", {
+              Soon: rZ < hZ
+            }),
+            children: (0, gZ.d)(rZ)
+          })]
+        })]
+      })
+    }
+
+    function JZ(ZZ) {
+      let {
+        count: fZ,
+        cap: QZ,
+        mine: aZ,
+        style: sZ,
+        label: pZ,
+        className: yZ,
+        title: rZ
+      } = ZZ;
+      const {
+        t: NZ
+      } = (0, KZ.J)();
+      return (0, zZ.jsxs)("span", {
+        className: GZ()("LobbyPad", yZ, {
+          Mine: aZ,
+          Full: fZ >= QZ
+        }),
+        style: sZ,
+        title: rZ,
+        children: [pZ, (0, zZ.jsx)("span", {
+          className: "LobbyPadCount",
+          children: NZ("clientGameLobby:teamCount", {
+            count: fZ,
+            cap: QZ
+          })
+        })]
+      })
+    }
+
+    function cZ(ZZ) {
+      let {
+        onPad: fZ
+      } = ZZ;
+      const {
+        t: QZ
+      } = (0, KZ.J)(), {
+        isTouchScreen: aZ
+      } = (0, CZ.p)(["isTouchScreen"]);
+      return (0, zZ.jsx)("span", {
+        className: "LobbyTeamHint",
+        children: QZ(aZ ? "clientGameLobby:teamHintTouch" : fZ ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
+      })
+    }
+
+    function bZ(ZZ) {
+      let {
+        count: fZ,
+        max: QZ
+      } = ZZ;
+      const {
+        t: aZ
+      } = (0, KZ.J)();
+      return (0, zZ.jsxs)("span", {
+        className: "LobbyPlayers",
+        children: [(0, zZ.jsx)(pZ.d, {
+          name: "user-group"
+        }), aZ("clientGameLobby:players", {
+          count: fZ,
+          max: QZ
+        })]
+      })
+    }
+  },
+  66116: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => gZ,
+      d: () => hZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(4719),
+      GZ = QZ(2828),
+      pZ = QZ(6829),
+      yZ = QZ(7076),
+      rZ = QZ(1415),
+      NZ = QZ(23);
+    const gZ = "lobbyStatusMoved",
+      IZ = 4,
+      CZ = 1e3,
+      KZ = [".LobbyStatus"],
+      vZ = [...KZ, ".ChatIconWrapper", ".ChatInputWrapper"],
+      uZ = [...vZ, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      qZ = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
+      zZ = [...qZ, ".HotBarContainer.Touch .TouchInventoryKey"];
+
+    function hZ(ZZ, fZ) {
+      const [QZ, hZ] = (0, aZ.useState)(null), oZ = (0, aZ.useRef)(!1);
+      oZ.current = null !== QZ;
+      const nZ = (0, aZ.useRef)(null);
+      return (0, aZ.useLayoutEffect)((() => {
+        if (!ZZ) return;
+        let QZ = !1;
+        const aZ = () => {
+          const fZ = document.querySelector(yZ.n);
+          return oZ.current && null !== fZ && (0, yZ.R)(fZ, ZZ.getBoundingClientRect(), IZ)
+        };
+        let JZ = [];
+        const cZ = () => {
+          var sZ;
+          JZ = (0, yZ.J)(WZ, JZ, [...document.querySelectorAll(`${yZ.m}, ${yZ.n}`)]);
+          const pZ = ZZ.getBoundingClientRect(),
+            NZ = ZZ => [...document.querySelectorAll(ZZ.join(","))].flatMap((ZZ => {
+              const fZ = ZZ.getBoundingClientRect(),
+                QZ = (fZ.left + fZ.right) / 2,
+                aZ = (0, GZ.c)(ZZ) && !ZZ.closest(".HudPreviewStage");
+              return fZ.width > 0 && fZ.height > 0 && QZ > pZ.left && QZ < pZ.right && aZ ? [fZ] : []
+            })),
+            gZ = fZ && matchMedia("(orientation: portrait)").matches,
+            CZ = fZ && ((0, rZ.r)(window.innerWidth, window.innerHeight) || matchMedia(rZ.d).matches);
+          let oZ = gZ ? vZ : KZ;
+          CZ && (oZ = uZ);
+          let nZ = null !== (sZ = (() => {
+            const ZZ = document.querySelector(yZ.n),
+              fZ = ZZ && (0, yZ.P)(ZZ);
+            return QZ = null !== fZ && (QZ || aZ()), QZ ? fZ : null
+          })()) && void 0 !== sZ ? sZ : 0;
+          for (const ZZ of NZ(oZ)) nZ = Math.max(nZ, ZZ.bottom);
+          let cZ = gZ && !CZ ? window.innerHeight / 2 : window.innerHeight;
+          for (const ZZ of NZ(CZ ? qZ : zZ)) cZ = Math.min(cZ, ZZ.top);
+          const bZ = {
+            top: nZ + IZ,
+            bottom: Math.max(nZ + IZ, cZ - IZ)
+          };
+          hZ((ZZ => (null === ZZ || void 0 === ZZ ? void 0 : ZZ.top) === bZ.top && ZZ.bottom === bZ.bottom ? ZZ : bZ))
+        };
+        let bZ = 0;
+        const AZ = () => {
+            cancelAnimationFrame(bZ), bZ = requestAnimationFrame(cZ)
+          },
+          WZ = new ResizeObserver(AZ);
+        cZ(), nZ.current = () => {
+          !QZ && aZ() && cZ()
+        };
+        const SZ = setInterval(cZ, CZ);
+        window.addEventListener("resize", AZ);
+        const LZ = [(0, NZ.p)(sZ.f, AZ), (0, NZ.p)(pZ.c, AZ), (0, NZ.p)(gZ, AZ), (0, NZ.p)(yZ.h, AZ)];
+        return () => {
+          nZ.current = null, WZ.disconnect(), clearInterval(SZ), cancelAnimationFrame(bZ), window.removeEventListener("resize", AZ);
+          for (const ZZ of LZ) ZZ()
+        }
+      }), [ZZ, fZ]), (0, aZ.useLayoutEffect)((() => {
+        var ZZ;
+        null === (ZZ = nZ.current) || void 0 === ZZ || ZZ.call(nZ)
+      }), [QZ]), QZ
+    }
+  },
+  66072: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => CZ,
+      f: () => qZ,
+      i: () => uZ,
+      l: () => KZ,
+      p: () => vZ,
+      q: () => IZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(1360),
+      GZ = QZ.n(sZ),
+      pZ = QZ(2696),
+      yZ = QZ(4500),
+      rZ = QZ(1581),
+      NZ = QZ(1571),
+      gZ = QZ(1395);
+
+    function IZ() {
+      const ZZ = (0, pZ.i)("hiddenPlayerNames");
+      return (0, aZ.useCallback)((fZ => "" === fZ ? "" : (0, NZ.h)(fZ, ZZ)), [ZZ])
+    }
+
+    function CZ(ZZ) {
+      var fZ;
+      let {
+        playerId: QZ
+      } = ZZ;
+      const aZ = null === (fZ = (0, pZ.i)("players").byId[QZ]) || void 0 === fZ ? void 0 : fZ.cosmetics;
+      return (0, gZ.jsx)(yZ.d, {
+        cosmetics: null !== aZ && void 0 !== aZ ? aZ : {}
+      })
+    }
+
+    function KZ() {
+      return (0, pZ.f)("players", (ZZ => ZZ.localId))
+    }
+
+    function vZ() {
+      return (0, pZ.f)("connectedGame", (ZZ => ZZ.replay))
+    }
+
+    function uZ(ZZ) {
+      let {
+        icon: fZ,
+        value: QZ,
+        label: aZ,
+        gold: sZ = !1,
+        surface: pZ
+      } = ZZ;
+      return (0, gZ.jsxs)(rZ.d, {
+        level: 2,
+        surface: pZ,
+        className: "MatchStat",
+        children: [(0, gZ.jsxs)("b", {
+          className: GZ()("FullyFancyText", {
+            Gold: sZ
+          }),
+          children: [fZ, QZ]
+        }), (0, gZ.jsx)("span", {
+          className: "SmallTextBold",
+          children: aZ
+        })]
+      })
+    }
+
+    function qZ(ZZ) {
+      let {
+        children: fZ
+      } = ZZ;
+      return (0, gZ.jsx)("div", {
+        className: "MatchResultsTitle FullyFancyText",
+        children: fZ
+      })
+    }
+  },
+  66107: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => yZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(7076),
+      GZ = QZ(23),
+      pZ = QZ(2333);
+
+    function yZ(ZZ, fZ, QZ, yZ) {
+      const rZ = (0, aZ.useRef)(yZ);
+      rZ.current = yZ, (0, aZ.useLayoutEffect)((() => {
+        if (!ZZ) return;
+        const {
+          offsetVar: fZ,
+          gapRem: aZ,
+          find: yZ,
+          watch: NZ
+        } = QZ, gZ = ZZ => {
+          const QZ = null === ZZ ? "" : `${ZZ}px`;
+          document.body.style.getPropertyValue(fZ) !== QZ && (document.body.style.setProperty(fZ, QZ), GZ.l.jI(sZ.h))
+        }, IZ = new ResizeObserver((() => {
+          KZ()
+        }));
+        IZ.observe(ZZ);
+        let CZ = [];
+        const KZ = () => {
+          var fZ;
+          (() => {
+            const ZZ = [sZ.m, ...void 0 === NZ ? [] : [NZ]].map((ZZ => document.querySelector(ZZ))).filter((ZZ => null !== ZZ));
+            CZ = (0, sZ.J)(IZ, CZ, ZZ)
+          })();
+          const QZ = ZZ.getBoundingClientRect(),
+            GZ = yZ(QZ);
+          if (null === (fZ = rZ.current) || void 0 === fZ || fZ.call(rZ, GZ ? {
+              part: GZ,
+              rect: QZ
+            } : null), !GZ) return void gZ(null);
+          const KZ = aZ * (0, pZ.getRemInPx)(),
+            vZ = GZ.getBoundingClientRect().top - parseFloat(getComputedStyle(GZ).marginTop);
+          gZ(Math.max(Math.ceil(KZ), Math.ceil(QZ.bottom + sZ.u - vZ)))
+        };
+        KZ(), window.addEventListener("resize", KZ);
+        const vZ = setInterval(KZ, sZ.e);
+        return () => {
+          var ZZ;
+          clearInterval(vZ), IZ.disconnect(), window.removeEventListener("resize", KZ), gZ(null), null === (ZZ = rZ.current) || void 0 === ZZ || ZZ.call(rZ, null)
+        }
+      }), [ZZ, fZ, QZ])
+    }
+  },
+  66098: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => pZ
+    });
+    var aZ = QZ(7076),
+      sZ = QZ(66107);
+    const GZ = {
+      offsetVar: "--clientGameToastsOffset",
+      gapRem: .6,
+      find: ZZ => {
+        const fZ = document.querySelector(aZ.n);
+        return fZ && (0, aZ.N)(fZ, ZZ) ? fZ : null
+      },
+      watch: aZ.n
+    };
+
+    function pZ(ZZ, fZ, QZ) {
+      (0, sZ.c)(ZZ, fZ, GZ, QZ && (ZZ => {
+        QZ(null !== ZZ && (0, aZ.V)(ZZ.part, ZZ.rect))
       }))
-    }
-
-    function Xt(tt) {
-      const rt = kt.k[tt];
-      return rt ? (0, gt.M)(rt.name) : null
-    }
-    let Qt = null;
-
-    function wt(tt) {
-      if (!Qt) {
-        Qt = new Map;
-        for (const tt of ["water", "cryo"])
-          for (let rt = 0; rt < 64; rt++)
-            for (const Bt of [!1, !0]) Qt.set((0, Nt.n)(tt, rt, Bt), {
-              Mn: tt,
-              mask: rt,
-              full: Bt
-            })
-      }
-      return Qt.get(tt)
-    }
-    const ht = new Map(Array.from({
-      length: Nt.i + 1
-    }, ((tt, rt) => [(0, Nt.p)(rt), rt])));
-
-    function Ot(tt, rt, Bt, St, Nt, gt) {
-      return Wt.some(((Lt, Yt) => {
-        var Dt, dt, xt;
-        let [nt, Ut, Mt] = Lt;
-        if (0 === (gt >> Yt & 1)) return !1;
-        const it = null !== (Dt = null === (dt = kt.k[tt(rt + nt, Bt + Ut, St + Mt)]) || void 0 === dt ? void 0 : dt.name) && void 0 !== Dt ? Dt : "",
-          Wt = wt(it);
-        return Wt ? Wt.Mn === Nt && Wt.full : (null !== (xt = function(tt) {
-          var rt;
-          return null !== (rt = ht.get(tt)) && void 0 !== rt ? rt : null
-        }(it)) && void 0 !== xt ? xt : 0) > 0
-      }))
-    }
-    class jt {
-      constructor() {
-        this.reshapeOffsets = Wt
-      }
-      handles(tt) {
-        return null !== Xt(tt)
-      }
-      affects(tt) {
-        var rt, Bt;
-        return Mt.has(null !== (rt = null === (Bt = kt.k[tt]) || void 0 === Bt ? void 0 : Bt.meta.rootName) && void 0 !== rt ? rt : "")
-      }
-      placedBy(tt) {
-        var rt;
-        return (null === (rt = kt.k[tt]) || void 0 === rt ? void 0 : rt.meta.rootName) === Nt.c ? Nt.g : null
-      }
-      shape(tt, rt, Bt, St, Lt, Dt) {
-        var dt, xt, nt;
-        const Ut = null !== (dt = null === (xt = kt.k[Lt]) || void 0 === xt ? void 0 : xt.name) && void 0 !== dt ? dt : "",
-          Mt = Dt || Ut !== Nt.g ? null !== (nt = (0, gt.M)(Ut)) && void 0 !== nt ? nt : "water" : function(tt, rt, Bt, kt) {
-            return Wt.some(((St, Nt) => {
-              let [Lt, Dt, dt] = St;
-              const xt = Kt(tt(rt + Lt, Bt + Dt, kt + dt), "cryo");
-              return null !== xt && "port" !== xt.kind && (0, gt.Q)(Yt, xt, ft[Nt])
-            })) ? "cryo" : "water"
-          }(tt, rt, Bt, St),
-          it = function(tt, rt, Bt, kt) {
-            let St = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              Nt = 0;
-            return Wt.forEach(((Lt, Dt) => {
-              let [dt, xt, nt] = Lt;
-              const Ut = Kt(tt(rt + dt, Bt + xt, kt + nt), St);
-              Ut && (0, gt.Q)(Yt, Ut, ft[Dt]) && (Nt |= 1 << Dt)
-            })), Nt
-          }(tt, rt, Bt, St, Mt),
-          Zt = Dt ? function(tt) {
-            var rt;
-            return !0 === (null === (rt = wt(tt)) || void 0 === rt ? void 0 : rt.full)
-          }(Ut) : Ot(tt, rt, Bt, St, Mt, it);
-        return (0, kt.o)((0, Nt.n)(Mt, it, Zt))
-      }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

@@ -1,416 +1,414 @@
 export const id = 164;
-export const ids = [164, 167, 204];
+export const ids = [164, 166, 205, 206, 209];
 export const modules = {
-  8330: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => kt.g,
-      f: () => St,
-      i: () => kt.l
+  8598: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => aZ.h,
+      h: () => sZ,
+      k: () => aZ.q
     });
-    var kt = Bt(8334);
-    const St = [!1, !0].flatMap((tt => ["terrain", "liquid", "model", "sky"].map((rt => ({
-      strict: tt,
-      program: rt
+    var aZ = QZ(8604);
+    const sZ = [!1, !0].flatMap((ZZ => ["terrain", "liquid", "model", "sky"].map((fZ => ({
+      strict: ZZ,
+      program: fZ
     })))))
   },
-  43911: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => Ut,
-      installListedShaderPack: () => nt
+  10893: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      forgetOwnShaderPack: () => JZ,
+      forgetShaderPackActiveHint: () => tZ,
+      isOtherApiVersion: () => MZ,
+      isShaderPackActive: () => LZ,
+      loadOwnShaderPack: () => nZ,
+      pageShaderPackValidationVersion: () => XZ,
+      reconcileStoredShaderPackHint: () => EZ,
+      removeShaderPack: () => WZ,
+      removeShaderPackIf: () => SZ,
+      replaceShaderPack: () => cZ,
+      restoreOwnShaderPack: () => oZ,
+      saveShaderPack: () => zZ,
+      shaderPackNeedsCheck: () => dZ,
+      storedPackOutcome: () => eZ,
+      storedShaderPackFiles: () => vZ,
+      switchShaderPack: () => hZ,
+      toStoredShaderPack: () => KZ
     });
-    var kt = Bt(8179),
-      St = Bt(8334),
-      Nt = Bt(1465),
-      gt = Bt(10617),
-      Lt = Bt(8330),
-      Yt = Bt(6014),
-      Dt = Bt(6027),
-      dt = Bt(10652),
-      xt = Bt(10647);
-    async function nt(tt) {
-      const rt = await (0, gt.loadPageShaderPackCompiler)();
-      if (null === rt) return {
-        kind: "failed",
-        reason: "compiler"
-      };
-      const Bt = await Ut(tt, rt);
-      return "failed" === Bt.kind ? Bt : await (0, dt.saveShaderPack)(Bt.stored, rt) ? ((0, Yt.d)(), (0, Dt.noteShaderPackPresetV2Changed)(), Bt) : {
-        kind: "failed",
-        reason: "save"
-      }
-    }
-    async function Ut(tt, rt) {
-      const Bt = await async function(tt) {
-        let {
-          packId: rt,
-          sourceHash: Bt
-        } = tt;
-        try {
-          const tt = await fetch(`${Nt.clientSideServerUrls.s3Url}/${(0,kt.R)(rt,Bt)}`, {
-            headers: {
-              Accept: "application/json"
-            }
-          });
-          if (!tt.ok) return console.error(`Failed to download shader pack ${rt} (${tt.status})`), null;
-          const St = await tt.json();
-          return "object" !== typeof St || null === St ? (console.error(`Shader pack ${rt}'s source isn't an object`), null) : St
-        } catch (St) {
-          return console.error(`Failed to download shader pack ${rt}`, St), null
-        }
-      }(tt);
-      if (null === Bt) return {
-        kind: "failed",
-        reason: "download"
-      };
-      const {
-        apiVersion: gt,
-        keepCircleShadows: Yt
-      } = Bt;
-      if (!(0, Lt.i)(gt)) return {
-        kind: "failed",
-        reason: "apiVersion"
-      };
-      const Dt = (0, St.o)(Bt.files);
-      if ("string" === typeof Dt) return console.error(`A listed shader pack breaks the pack rules: ${Dt}`), {
-        kind: "failed",
-        reason: "invalid"
-      };
-      const nt = await (0, xt.i)(rt, Dt);
-      if (!1 === (null === nt || void 0 === nt ? void 0 : nt.ok)) return {
-        kind: "failed",
-        reason: "errors"
-      };
-      const Ut = {
-        manifest: (0, kt.l)(tt, {
-          apiVersion: gt,
-          keepCircleShadows: Yt
-        }),
-        files: Dt
-      };
+    var aZ = QZ(8604),
+      sZ = QZ(8598),
+      GZ = QZ(34),
+      pZ = QZ(6268),
+      yZ = QZ(1093),
+      rZ = QZ(6233),
+      NZ = QZ(10897),
+      gZ = QZ(10859);
+    const IZ = "shaderPackOwn";
+    let CZ = null;
+
+    function KZ(ZZ, fZ, QZ) {
       return {
-        kind: "loaded",
-        stored: (0, dt.toStoredShaderPack)(Ut, nt, {
-          packId: tt.packId,
-          sourceHash: tt.sourceHash
-        })
+        manifest: ZZ.manifest,
+        files: (0, aZ.y)(ZZ.files),
+        validation: fZ,
+        ...QZ && {
+          listing: QZ
+        }
       }
     }
-  },
-  10638: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => gt,
-      shaderPackTextures: () => Lt
-    });
-    var kt = Bt(8334);
-    let St = null,
-      Nt = null;
 
-    function gt() {
-      return Nt ??= Promise.all([Bt.e(101), Bt.e(178)]).then((() => Bt(43893))).then((tt => {
-        let {
-          FORMER_BLOCK_IMAGE_NAMES: rt,
-          textureNameToIndex: Bt,
-          textureAnimationData: Nt
-        } = tt;
-        return St ??= (0, kt.h)(Bt, Nt, rt), St
-      })), Nt
+    function vZ(ZZ) {
+      return Object.keys(ZZ.files).map((fZ => ({
+        path: fZ,
+        source: ZZ.files[fZ]
+      })))
+    }
+    let uZ = Promise.resolve();
+
+    function qZ(ZZ) {
+      const fZ = uZ.then(ZZ);
+      return uZ = fZ.catch((() => {})), fZ
     }
 
-    function Lt() {
-      if (null === St) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return St
+    function zZ(ZZ, fZ) {
+      return qZ((async () => {
+        const QZ = await bZ(ZZ, fZ);
+        return QZ && void 0 === ZZ.preset && await GZ.g.removeItem(IZ), QZ
+      }))
     }
-  },
-  10647: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => dt,
-      f: () => Ut,
-      i: () => xt
-    });
-    var kt = Bt(6035),
-      St = Bt(10649),
-      Nt = Bt(10652),
-      gt = Bt(10638),
-      Lt = Bt(814);
-    const Yt = 100,
-      Dt = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function dt(tt) {
-      var rt;
-      const Bt = null !== (rt = tt.warnings) && void 0 !== rt ? rt : [],
-        kt = tt.errors.length > 0 && 0 === tt.moreErrors && tt.errors.every((tt => null !== tt.file && Dt.some((rt => tt.message.includes(rt))) && Bt.some((rt => rt.file === tt.file && rt.line === tt.line))));
-      return kt ? {
-        forWarnings: kt,
-        errors: Bt,
-        warnings: []
+    function hZ(ZZ, fZ) {
+      return qZ((async () => {
+        const QZ = await (0, NZ.c)(!0);
+        return !(null !== QZ && void 0 === QZ.preset && !await GZ.g.setItem(IZ, QZ)) && (null === ZZ ? (await AZ(), !0) : bZ(ZZ, fZ))
+      }))
+    }
+
+    function oZ(ZZ) {
+      return qZ((async () => {
+        var fZ;
+        const QZ = null !== (fZ = await GZ.g.getItem(IZ)) && void 0 !== fZ ? fZ : null;
+        return null !== QZ && await bZ(QZ, ZZ) ? (await GZ.g.removeItem(IZ), QZ) : null
+      }))
+    }
+    async function nZ() {
+      var ZZ;
+      return null !== (ZZ = await GZ.g.getItem(IZ)) && void 0 !== ZZ ? ZZ : null
+    }
+
+    function JZ() {
+      return qZ((async () => {
+        await GZ.g.removeItem(IZ)
+      }))
+    }
+
+    function cZ(ZZ, fZ, QZ) {
+      return qZ((async () => JSON.stringify(await (0, NZ.c)()) === JSON.stringify(ZZ) && (null === fZ ? (await AZ(), !0) : bZ(fZ, QZ))))
+    }
+    async function bZ(ZZ, fZ) {
+      const QZ = await GZ.g.setItem(NZ.b, ZZ);
+      return QZ && iZ(ZZ, fZ), QZ
+    }
+    async function AZ() {
+      await GZ.g.removeItem(NZ.b), (0, yZ.h)(null)
+    }
+
+    function WZ() {
+      return qZ(AZ)
+    }
+
+    function SZ(ZZ) {
+      return qZ((async () => {
+        const fZ = await (0, NZ.c)(!0);
+        return !(null === fZ || !ZZ(fZ)) && (await AZ(), !0)
+      }))
+    }
+
+    function LZ(ZZ, fZ) {
+      return "active" === eZ(ZZ, fZ).kind
+    }
+
+    function eZ(ZZ, fZ) {
+      var QZ;
+      if (null === ZZ) return {
+        kind: "none",
+        reason: "nothingStored"
+      };
+      if ((0, pZ.j)(ZZ)) return {
+        kind: "active"
+      };
+      if (MZ(ZZ)) return {
+        kind: "none",
+        reason: "otherApiVersion"
+      };
+      if (!1 === (null === (QZ = ZZ.validation) || void 0 === QZ ? void 0 : QZ.ok) && (ZZ.validation.failedInGame || !ZZ.validation.fromRecheck)) return {
+        kind: "none",
+        reason: "failedWhenLoaded"
+      };
+      if (null === fZ) return {
+        kind: "none",
+        reason: "noCompiler"
+      };
+      const aZ = dZ(ZZ, fZ);
+      return !aZ && ZZ.validation.ok ? {
+        kind: "active"
+      } : void 0 !== ZZ.preset ? {
+        kind: "none",
+        reason: "presetOff"
       } : {
-        forWarnings: kt,
-        errors: tt.errors,
-        warnings: Bt
+        kind: "blocked",
+        messageKey: aZ ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function xt(tt, rt, Bt) {
-      let kt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Lt.y)();
-      return nt(tt, tt.RJ(rt, (0, gt.shaderPackTextures)()), Bt, kt)
-    }
-    async function nt(tt, rt, Bt, St) {
-      if (rt.errors.length > 0) return Mt(tt, rt.errors, rt);
-      const Nt = await
-      function(tt) {
-        return (0, Lt.e)(tt, "validate the shader pack")
-      }(St);
-      if (!Nt) return null;
-      if (void 0 !== Bt && (0, kt.z)(Bt)) return Mt(tt, [], rt);
-      const gt = await async function(tt) {
-        try {
-          return await tt.requestDevice()
-        } catch (rt) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", rt), null
-        }
-      }(Nt);
-      if (!gt) return null;
-      let Yt = !1;
-      gt.lost.then((() => {
-        Yt = !0
-      }));
-      try {
-        const Bt = await Promise.all(rt.validationModules.map((rt => async function(tt, rt, Bt) {
-          rt.pushErrorScope("validation");
-          const kt = rt.createShaderModule({
-              code: Bt.code
-            }),
-            St = rt.popErrorScope(),
-            {
-              messages: Nt
-            } = await kt.getCompilationInfo(),
-            gt = Nt.filter((tt => "error" === tt.type)).map((rt => tt.mapValidationMessage(Bt, rt))),
-            Lt = await St;
-          Lt && 0 === gt.length && gt.push({
-            file: null,
-            line: 0,
-            message: Lt.message,
-            variants: [Bt.key]
-          });
-          return gt
-        }(tt, gt, rt))));
-        return Yt ? null : Mt(tt, tt.Yq(Bt.flat()), rt)
-      } catch (Dt) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", Dt), null
-      } finally {
-        gt.destroy()
-      }
-    }
-    async function Ut(tt, rt) {
-      var Bt, kt;
-      let Yt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => rt.RJ((0, Nt.storedShaderPackFiles)(tt), (0, gt.shaderPackTextures)());
-      if (!(0, Nt.shaderPackNeedsCheck)(tt, rt) || (0, Nt.isOtherApiVersion)(tt) || null !== (Bt = tt.validation) && void 0 !== Bt && Bt.failedInGame) return tt;
-      const Dt = await nt(rt, Yt(), (0, St.shippedPresetOf)(tt), (0, Lt.y)());
-      if (!Dt) return tt;
-      const dt = !1 === (null === (kt = tt.validation) || void 0 === kt ? void 0 : kt.ok) && !tt.validation.fromRecheck,
-        xt = {
-          ...tt,
-          validation: dt ? Dt : {
-            ...Dt,
-            fromRecheck: !0
-          }
-        };
-      return await (0, Nt.replaceShaderPack)(tt, xt, rt) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), xt
+    function MZ(ZZ) {
+      return !(0, sZ.k)(ZZ.manifest.apiVersion)
     }
 
-    function Mt(tt, rt, Bt) {
-      return {
-        headerVersion: (0, Nt.pageShaderPackValidationVersion)(tt),
-        ok: 0 === rt.length,
-        errors: rt.slice(0, Yt),
-        moreErrors: Math.max(0, rt.length - Yt),
-        offInStrict: Bt.offInStrict,
-        warnings: Bt.warnings
-      }
+    function XZ(ZZ) {
+      return CZ ??= ZZ.GV((0, gZ.shaderPackTextures)()), CZ
+    }
+
+    function dZ(ZZ, fZ) {
+      var QZ;
+      return (null === (QZ = ZZ.validation) || void 0 === QZ ? void 0 : QZ.headerVersion) !== XZ(fZ)
+    }
+
+    function EZ(ZZ) {
+      return qZ((async () => {
+        const fZ = await (0, NZ.c)(!0);
+        (null !== ZZ || null !== fZ && null !== (0, pZ.k)(fZ)) && iZ(fZ, ZZ)
+      }))
+    }
+
+    function tZ() {
+      return qZ((async () => {
+        (0, yZ.h)(null)
+      }))
+    }
+
+    function iZ(ZZ, fZ) {
+      null !== ZZ && LZ(ZZ, fZ) && !(0, rZ.shaderPackPresetTestStopsForcing)(ZZ) ? (0, yZ.h)(null !== (0, pZ.k)(ZZ) ? "builtIn" : "active") : (0, yZ.h)(null)
     }
   },
-  8334: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => Lt,
-      e: () => gt,
-      g: () => kt,
-      h: () => it,
-      k: () => xt,
-      l: () => St,
-      m: () => Nt,
-      o: () => Dt,
-      p: () => dt,
-      q: () => nt
+  10897: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => sZ,
+      c: () => GZ
     });
-    const kt = 5;
+    var aZ = QZ(34);
+    const sZ = "shaderPack";
+    async function GZ() {
+      var ZZ;
+      let fZ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+      return null !== (ZZ = await aZ.g.getItem(sZ, fZ)) && void 0 !== ZZ ? ZZ : null
+    }
+  },
+  10859: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => pZ,
+      shaderPackTextures: () => yZ
+    });
+    var aZ = QZ(8604);
+    let sZ = null,
+      GZ = null;
 
-    function St(tt) {
-      return tt === kt
+    function pZ() {
+      return GZ ??= Promise.all([QZ.e(101), QZ.e(177)]).then((() => QZ(44392))).then((ZZ => {
+        let {
+          FORMER_BLOCK_IMAGE_NAMES: fZ,
+          textureNameToIndex: QZ,
+          textureAnimationData: GZ
+        } = ZZ;
+        return sZ ??= (0, aZ.l)(QZ, GZ, fZ), sZ
+      })), GZ
     }
 
-    function Nt(tt) {
-      return [...tt.features]
+    function yZ() {
+      if (null === sZ) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return sZ
     }
-    const gt = 262144,
-      Lt = 256,
-      Yt = 256;
+  },
+  8604: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => yZ,
+      e: () => pZ,
+      h: () => aZ,
+      l: () => uZ,
+      m: () => IZ,
+      q: () => sZ,
+      s: () => GZ,
+      v: () => NZ,
+      y: () => gZ,
+      z: () => CZ
+    });
+    const aZ = 5;
 
-    function Dt(tt) {
-      if ("object" !== typeof tt || null === tt || Array.isArray(tt)) return "The pack has no files.";
-      const rt = [];
-      for (const [Bt, kt] of Object.entries(tt)) {
-        if ("string" !== typeof kt) return `${Bt} isn't text.`;
-        rt.push({
-          path: Bt,
-          source: kt
+    function sZ(ZZ) {
+      return ZZ === aZ
+    }
+
+    function GZ(ZZ) {
+      return [...ZZ.features]
+    }
+    const pZ = 262144,
+      yZ = 256,
+      rZ = 256;
+
+    function NZ(ZZ) {
+      if ("object" !== typeof ZZ || null === ZZ || Array.isArray(ZZ)) return "The pack has no files.";
+      const fZ = [];
+      for (const [QZ, aZ] of Object.entries(ZZ)) {
+        if ("string" !== typeof aZ) return `${QZ} isn't text.`;
+        fZ.push({
+          path: QZ,
+          source: aZ
         })
       }
-      return rt.sort(((tt, rt) => xt(tt.path, rt.path))),
-        function(tt) {
-          if (0 === tt.length) return "The pack has no .wgsl files.";
-          if (tt.length > Lt) return `The pack has more than ${Lt} .wgsl files.`;
-          const rt = new Set;
+      return fZ.sort(((ZZ, fZ) => IZ(ZZ.path, fZ.path))),
+        function(ZZ) {
+          if (0 === ZZ.length) return "The pack has no .wgsl files.";
+          if (ZZ.length > yZ) return `The pack has more than ${yZ} .wgsl files.`;
+          const fZ = new Set;
           for (const {
-              path: Bt
+              path: QZ
             }
-            of tt) {
-            const tt = Ut(Bt);
-            if (null !== tt) return tt;
-            if (rt.has(Bt)) return `The pack has two files at ${Bt}.`;
-            rt.add(Bt)
+            of ZZ) {
+            const ZZ = KZ(QZ);
+            if (null !== ZZ) return ZZ;
+            if (fZ.has(QZ)) return `The pack has two files at ${QZ}.`;
+            fZ.add(QZ)
           }
-          return nt(tt) > gt ? `The pack's .wgsl files are over ${gt/1024} KB in total.` : null
-        }(rt) ?? rt
+          return CZ(ZZ) > pZ ? `The pack's .wgsl files are over ${pZ/1024} KB in total.` : null
+        }(fZ) ?? fZ
     }
 
-    function dt(tt) {
-      const rt = {};
-      for (const Bt of tt) rt[Bt.path] = Bt.source;
-      return rt
+    function gZ(ZZ) {
+      const fZ = {};
+      for (const QZ of ZZ) fZ[QZ.path] = QZ.source;
+      return fZ
     }
 
-    function xt(tt, rt) {
-      return tt < rt ? -1 : tt > rt ? 1 : 0
+    function IZ(ZZ, fZ) {
+      return ZZ < fZ ? -1 : ZZ > fZ ? 1 : 0
     }
 
-    function nt(tt) {
-      const rt = new TextEncoder;
-      let Bt = 0;
+    function CZ(ZZ) {
+      const fZ = new TextEncoder;
+      let QZ = 0;
       for (const {
-          source: kt
+          source: aZ
         }
-        of tt) Bt += rt.encode(kt).byteLength;
-      return Bt
+        of ZZ) QZ += fZ.encode(aZ).byteLength;
+      return QZ
     }
 
-    function Ut(tt) {
-      if (!tt.toLowerCase().endsWith(".wgsl")) return `${tt} isn't a .wgsl file.`;
-      if (tt.length > Yt) return `A file path is over ${Yt} characters.`;
-      if (tt.includes("\\") || /[\u0000-\u001f]/.test(tt)) return `${tt} isn't a valid file path.`;
-      return tt.split("/").some((tt => "" === tt || "." === tt || ".." === tt)) ? `${tt} isn't a valid file path.` : null
+    function KZ(ZZ) {
+      if (!ZZ.toLowerCase().endsWith(".wgsl")) return `${ZZ} isn't a .wgsl file.`;
+      if (ZZ.length > rZ) return `A file path is over ${rZ} characters.`;
+      if (ZZ.includes("\\") || /[\u0000-\u001f]/.test(ZZ)) return `${ZZ} isn't a valid file path.`;
+      return ZZ.split("/").some((ZZ => "" === ZZ || "." === ZZ || ".." === ZZ)) ? `${ZZ} isn't a valid file path.` : null
     }
-    const Mt = /^(.*)\[rot\[([1-4])$/;
+    const vZ = /^(.*)\[rot\[([1-4])$/;
 
-    function it(tt, rt) {
-      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const kt = new Map;
-      rt.forEach(((tt, rt) => {
+    function uZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const aZ = new Map;
+      fZ.forEach(((ZZ, fZ) => {
         let {
-          numAnimStates: Bt,
-          animStartIdx: St
-        } = tt;
-        for (let Nt = 1; Nt < Bt; Nt++) kt.set(St + Nt - 1, rt)
+          numAnimStates: QZ,
+          animStartIdx: sZ
+        } = ZZ;
+        for (let GZ = 1; GZ < QZ; GZ++) aZ.set(sZ + GZ - 1, fZ)
       }));
-      const St = Object.entries(tt),
-        Nt = new Map;
-      for (const [it, Wt] of St) {
-        const tt = Mt.exec(it);
-        "1" === tt?.[2] && Nt.set(tt[1], Wt + 1)
+      const sZ = Object.entries(ZZ),
+        GZ = new Map;
+      for (const [uZ, qZ] of sZ) {
+        const ZZ = vZ.exec(uZ);
+        "1" === ZZ?.[2] && GZ.set(ZZ[1], qZ + 1)
       }
-      const gt = tt => {
-          const rt = Mt.exec(tt);
-          return rt && Nt.has(rt[1]) ? {
-            root: rt[1],
-            rotation: Number(rt[2]) - 1
+      const pZ = ZZ => {
+          const fZ = vZ.exec(ZZ);
+          return fZ && GZ.has(fZ[1]) ? {
+            root: fZ[1],
+            rotation: Number(fZ[2]) - 1
           } : null
         },
-        Lt = new Set(St.map((tt => {
-          let [rt] = tt;
-          return gt(rt)?.root ?? rt
+        yZ = new Set(sZ.map((ZZ => {
+          let [fZ] = ZZ;
+          return pZ(fZ)?.root ?? fZ
         }))),
-        Yt = (tt, Bt) => {
-          const kt = tt.replace(/_?0$/, "");
-          return (rt[Bt]?.numAnimStates ?? 0) > 1 && !Lt.has(kt) ? kt : tt
+        rZ = (ZZ, QZ) => {
+          const aZ = ZZ.replace(/_?0$/, "");
+          return (fZ[QZ]?.numAnimStates ?? 0) > 1 && !yZ.has(aZ) ? aZ : ZZ
         },
-        Dt = new Map;
-      for (const [Mt, it] of St) Dt.set(it, Yt(gt(Mt)?.root ?? Mt, it));
-      const dt = St.reduce(((tt, rt) => {
-          let [, Bt] = rt;
-          return Math.max(tt, Bt + 1)
+        NZ = new Map;
+      for (const [vZ, uZ] of sZ) NZ.set(uZ, rZ(pZ(vZ)?.root ?? vZ, uZ));
+      const gZ = sZ.reduce(((ZZ, fZ) => {
+          let [, QZ] = fZ;
+          return Math.max(ZZ, QZ + 1)
         }), 0),
-        xt = Array.from({
-          length: dt
-        }, ((tt, rt) => ({
-          id: rt + 1,
+        IZ = Array.from({
+          length: gZ
+        }, ((ZZ, fZ) => ({
+          id: fZ + 1,
           rotation: 0
         }))),
-        nt = new Map,
-        Ut = new Map;
-      for (const [Mt, it] of St) {
-        const tt = gt(Mt),
-          rt = kt.get(it);
-        if (void 0 !== rt) {
-          const Bt = Dt.get(rt);
-          Ut.set(Mt, {
-            name: Mt,
-            texture: Bt,
+        CZ = new Map,
+        KZ = new Map;
+      for (const [vZ, uZ] of sZ) {
+        const ZZ = pZ(vZ),
+          fZ = aZ.get(uZ);
+        if (void 0 !== fZ) {
+          const QZ = NZ.get(fZ);
+          KZ.set(vZ, {
+            name: vZ,
+            texture: QZ,
             kind: "frame"
-          }), tt && !Ut.has(tt.root) && Ut.set(tt.root, {
-            name: tt.root,
-            texture: Bt,
+          }), ZZ && !KZ.has(ZZ.root) && KZ.set(ZZ.root, {
+            name: ZZ.root,
+            texture: QZ,
             kind: "frame"
           });
           continue
         }
-        const Bt = Dt.get(it),
-          St = tt?.root ?? Mt;
-        if (Bt !== St && Ut.set(St, {
-            name: St,
-            texture: Bt,
+        const QZ = NZ.get(uZ),
+          sZ = ZZ?.root ?? vZ;
+        if (QZ !== sZ && KZ.set(sZ, {
+            name: sZ,
+            texture: QZ,
             kind: "frame"
-          }), tt) {
-          const rt = Nt.get(tt.root);
-          xt[it] = {
-            id: rt,
-            rotation: tt.rotation
-          }, nt.set(Bt, rt), Ut.set(Mt, {
-            name: Mt,
-            texture: Bt,
+          }), ZZ) {
+          const fZ = GZ.get(ZZ.root);
+          IZ[uZ] = {
+            id: fZ,
+            rotation: ZZ.rotation
+          }, CZ.set(QZ, fZ), KZ.set(vZ, {
+            name: vZ,
+            texture: QZ,
             kind: "rotation"
           })
-        } else nt.set(Bt, it + 1)
+        } else CZ.set(QZ, uZ + 1)
       }
-      for (const Mt of nt.keys()) Ut.delete(Mt);
-      for (const [Mt, it] of Bt) {
-        const tt = nt.get(it);
-        void 0 === tt || nt.has(Mt) || (nt.set(Mt, tt), Ut.delete(Mt))
+      for (const vZ of CZ.keys()) KZ.delete(vZ);
+      for (const [vZ, uZ] of QZ) {
+        const ZZ = CZ.get(uZ);
+        void 0 === ZZ || CZ.has(vZ) || (CZ.set(vZ, ZZ), KZ.delete(vZ))
       }
       return {
-        named: [...nt].sort(((tt, rt) => {
-          let [Bt] = tt, [kt] = rt;
-          return Bt < kt ? -1 : Bt > kt ? 1 : 0
-        })).map((tt => {
-          let [rt, Bt] = tt;
+        named: [...CZ].sort(((ZZ, fZ) => {
+          let [QZ] = ZZ, [aZ] = fZ;
+          return QZ < aZ ? -1 : QZ > aZ ? 1 : 0
+        })).map((ZZ => {
+          let [fZ, QZ] = ZZ;
           return {
-            name: rt,
-            id: Bt
+            name: fZ,
+            id: QZ
           }
         })),
-        aliases: [...Ut.values()],
-        layers: xt
+        aliases: [...KZ.values()],
+        layers: IZ
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

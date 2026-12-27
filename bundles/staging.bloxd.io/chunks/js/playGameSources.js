@@ -1,237 +1,253 @@
 export const id = 64;
 export const ids = [64];
 export const modules = {
-  44369: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => Yt,
-      e: () => Nt,
-      f: () => St
+  44904: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => rZ,
+      g: () => GZ,
+      k: () => sZ
     });
-    const kt = 6e3;
+    const aZ = 6e3;
 
-    function St(tt, rt) {
-      return [Math.floor(tt[0] / rt) * rt, Math.floor(tt[1] / rt) * rt, Math.floor(tt[2] / rt) * rt]
+    function sZ(ZZ, fZ) {
+      return [Math.floor(ZZ[0] / fZ) * fZ, Math.floor(ZZ[1] / fZ) * fZ, Math.floor(ZZ[2] / fZ) * fZ]
     }
 
-    function Nt(tt) {
-      const rt = (null !== tt && void 0 !== tt ? tt : "").match(/-?\d+(?:\.\d+)?/g);
-      return rt && rt.length >= 3 ? [Number(rt[0]), Number(rt[1]), Number(rt[2])] : null
+    function GZ(ZZ) {
+      const fZ = (null !== ZZ && void 0 !== ZZ ? ZZ : "").match(/-?\d+(?:\.\d+)?/g);
+      return fZ && fZ.length >= 3 ? [Number(fZ[0]), Number(fZ[1]), Number(fZ[2])] : null
     }
 
-    function gt(tt, rt) {
-      return tt === rt ? String(tt) : `${tt}-${rt}`
+    function pZ(ZZ, fZ) {
+      return ZZ === fZ ? String(ZZ) : `${ZZ}-${fZ}`
     }
 
-    function Lt(tt, rt, Bt, kt) {
-      const St = [];
-      let Nt = new Map;
-      for (let gt = tt[2]; gt < tt[2] + rt; gt++) {
-        const Lt = new Map;
-        let Yt = tt[0];
-        for (; Yt < tt[0] + rt;) {
-          const St = kt(Yt, Bt, gt);
-          let Dt = Yt;
-          for (; Dt + 1 < tt[0] + rt && kt(Dt + 1, Bt, gt) === St;) Dt++;
-          if (null !== St) {
-            const tt = `${Yt} ${Dt} ${St}`,
-              rt = Nt.get(tt);
-            rt ? (rt.z1 = gt, Nt.delete(tt), Lt.set(tt, rt)) : Lt.set(tt, {
-              x0: Yt,
-              x1: Dt,
-              z0: gt,
-              z1: gt,
-              name: St
+    function yZ(ZZ, fZ, QZ, aZ) {
+      const sZ = [];
+      let GZ = new Map;
+      for (let pZ = ZZ[2]; pZ < ZZ[2] + fZ; pZ++) {
+        const yZ = new Map;
+        let rZ = ZZ[0];
+        for (; rZ < ZZ[0] + fZ;) {
+          const sZ = aZ(rZ, QZ, pZ);
+          let NZ = rZ;
+          for (; NZ + 1 < ZZ[0] + fZ && aZ(NZ + 1, QZ, pZ) === sZ;) NZ++;
+          if (null !== sZ) {
+            const ZZ = `${rZ} ${NZ} ${sZ}`,
+              fZ = GZ.get(ZZ);
+            fZ ? (fZ.z1 = pZ, GZ.delete(ZZ), yZ.set(ZZ, fZ)) : yZ.set(ZZ, {
+              x0: rZ,
+              x1: NZ,
+              z0: pZ,
+              z1: pZ,
+              name: sZ
             })
           }
-          Yt = Dt + 1
+          rZ = NZ + 1
         }
-        St.push(...Nt.values()), Nt = Lt
+        sZ.push(...GZ.values()), GZ = yZ
       }
-      return St.push(...Nt.values()), St.sort(((tt, rt) => tt.z0 - rt.z0 || tt.x0 - rt.x0)).map((tt => `x${gt(tt.x0,tt.x1)} z${gt(tt.z0,tt.z1)} ${tt.name}`))
+      return sZ.push(...GZ.values()), sZ.sort(((ZZ, fZ) => ZZ.z0 - fZ.z0 || ZZ.x0 - fZ.x0)).map((ZZ => `x${pZ(ZZ.x0,ZZ.x1)} z${pZ(ZZ.z0,ZZ.z1)} ${ZZ.name}`))
     }
 
-    function Yt(tt, rt, Bt, St) {
-      let Nt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : kt;
-      const Yt = [tt[0] + rt - 1, tt[1] + rt - 1, tt[2] + rt - 1],
-        Dt = null !== St && St.every(((rt, Bt) => Math.floor(rt) >= tt[Bt] && Math.floor(rt) <= Yt[Bt])),
-        dt = [`The chunk from ${tt.join(" ")} to ${Yt.join(" ")}. Each line is one layer (y), with boxes of one block: x from-to, z from-to, then the block. Air is left out.`];
-      null !== St && dt.push(`The player's feet are at ${St.map(Math.floor).join(" ")}, ${Dt?"in this chunk":"outside this chunk"}.`);
-      const xt = [];
-      for (let kt = tt[1]; kt <= Yt[1]; kt++) {
-        const St = Lt(tt, rt, kt, Bt).join("; "),
-          Nt = xt[xt.length - 1];
-        (null === Nt || void 0 === Nt ? void 0 : Nt.boxes) === St ? Nt.to = kt : xt.push({
-          from: kt,
-          to: kt,
-          boxes: St
+    function rZ(ZZ, fZ, QZ, sZ) {
+      let GZ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : aZ;
+      const rZ = [ZZ[0] + fZ - 1, ZZ[1] + fZ - 1, ZZ[2] + fZ - 1],
+        NZ = null !== sZ && sZ.every(((fZ, QZ) => Math.floor(fZ) >= ZZ[QZ] && Math.floor(fZ) <= rZ[QZ])),
+        gZ = [`The chunk from ${ZZ.join(" ")} to ${rZ.join(" ")}. Each line is one layer (y), with boxes of one block: x from-to, z from-to, then the block. Air is left out.`];
+      null !== sZ && gZ.push(`The player's feet are at ${sZ.map(Math.floor).join(" ")}, ${NZ?"in this chunk":"outside this chunk"}.`);
+      const IZ = [];
+      for (let aZ = ZZ[1]; aZ <= rZ[1]; aZ++) {
+        const sZ = yZ(ZZ, fZ, aZ, QZ).join("; "),
+          GZ = IZ[IZ.length - 1];
+        (null === GZ || void 0 === GZ ? void 0 : GZ.boxes) === sZ ? GZ.to = aZ : IZ.push({
+          from: aZ,
+          to: aZ,
+          boxes: sZ
         })
       }
-      const nt = xt.filter((tt => "" !== tt.boxes));
-      0 === nt.length && dt.push("It is all air.");
-      let Ut = dt.join("\n").length;
-      for (const kt of nt) {
-        const tt = `y${gt(kt.from,kt.to)}: ${kt.boxes}`;
-        if (Ut += tt.length + 1, Ut > Nt) {
-          dt.push(`Cut short: the layers from y${kt.from} up aren't shown, as there are too many blocks.`);
+      const CZ = IZ.filter((ZZ => "" !== ZZ.boxes));
+      0 === CZ.length && gZ.push("It is all air.");
+      let KZ = gZ.join("\n").length;
+      for (const aZ of CZ) {
+        const ZZ = `y${pZ(aZ.from,aZ.to)}: ${aZ.boxes}`;
+        if (KZ += ZZ.length + 1, KZ > GZ) {
+          gZ.push(`Cut short: the layers from y${aZ.from} up aren't shown, as there are too many blocks.`);
           break
         }
-        dt.push(tt)
+        gZ.push(ZZ)
       }
-      return dt.join("\n")
+      return gZ.join("\n")
     }
   },
-  13192: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => St
+  13432: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => sZ
     });
-    var kt = Bt(13);
+    var aZ = QZ(20);
 
-    function St() {
-      return !kt.e.get("isTouchScreen") && null !== document.pointerLockElement
+    function sZ() {
+      return !aZ.e.get("isTouchScreen") && null !== document.pointerLockElement
     }
   },
-  42726: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => gt,
-      d: () => Nt,
-      e: () => St
+  43195: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => pZ,
+      d: () => GZ,
+      g: () => sZ
     });
-    const kt = [.25, .5, 1, 2, 4, 8, 16];
+    const aZ = [.25, .5, 1, 2, 4, 8, 16];
 
-    function St(tt, rt) {
-      const Bt = kt;
-      let St = Bt.indexOf(tt);
-      return -1 === St && (St = Bt.findIndex((rt => rt >= tt)), -1 === St && (St = Bt.length - 1)), "up" === rt ? Bt[Math.min(St + 1, Bt.length - 1)] : Bt[Math.max(St - 1, 0)]
+    function sZ(ZZ, fZ) {
+      const QZ = aZ;
+      let sZ = QZ.indexOf(ZZ);
+      return -1 === sZ && (sZ = QZ.findIndex((fZ => fZ >= ZZ)), -1 === sZ && (sZ = QZ.length - 1)), "up" === fZ ? QZ[Math.min(sZ + 1, QZ.length - 1)] : QZ[Math.max(sZ - 1, 0)]
     }
 
-    function Nt(tt) {
-      return tt <= kt[0]
+    function GZ(ZZ) {
+      return ZZ <= aZ[0]
     }
 
-    function gt(tt) {
-      return tt >= kt[kt.length - 1]
+    function pZ(ZZ) {
+      return ZZ >= aZ[aZ.length - 1]
     }
   },
-  13083: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => Lt,
-      f: () => Nt,
-      h: () => gt,
-      i: () => Yt
+  13345: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => yZ,
+      i: () => gZ,
+      m: () => pZ,
+      q: () => rZ,
+      u: () => NZ,
+      x: () => IZ
     });
-    var kt = Bt(2600);
+    var aZ = QZ(23),
+      sZ = QZ(2671);
 
-    function St() {
-      var tt, rt;
-      return null !== (tt = null === (rt = kt.c.get("_spectatorHud")) || void 0 === rt ? void 0 : rt.watchingId) && void 0 !== tt ? tt : null
+    function GZ() {
+      var ZZ, fZ;
+      return null !== (ZZ = null === (fZ = sZ.c.get("_spectatorHud")) || void 0 === fZ ? void 0 : fZ.watchingId) && void 0 !== ZZ ? ZZ : null
     }
 
-    function Nt() {
-      return null !== St()
+    function pZ() {
+      return null !== GZ()
     }
 
-    function gt(tt) {
+    function yZ() {
+      var ZZ;
+      return null !== (null !== (ZZ = sZ.c.get("_spectatorHud")) && void 0 !== ZZ ? ZZ : null)
+    }
+
+    function rZ(ZZ) {
       return function() {
-        Nt() || tt(...arguments)
+        pZ() || ZZ(...arguments)
       }
     }
 
-    function Lt(tt, rt) {
-      if (null === tt || void 0 === tt) return !1;
-      const Bt = St();
-      return null === Bt ? rt(tt) : `${tt}` === `${Bt}`
+    function NZ(ZZ) {
+      const fZ = rZ(ZZ),
+        QZ = [(0, aZ.p)("yourAttackHit", fZ), (0, aZ.p)("damagedByOtherPlayer", fZ), (0, aZ.p)("localGunHitmarker", ZZ)];
+      return () => {
+        for (const ZZ of QZ) ZZ()
+      }
     }
 
-    function Yt(tt) {
-      let rt = St();
-      return kt.c.subscribe("_spectatorHud", (() => {
-        const Bt = St();
-        Bt !== rt && (rt = Bt, tt(Bt))
+    function gZ(ZZ, fZ) {
+      if (null === ZZ || void 0 === ZZ) return !1;
+      const QZ = GZ();
+      return null === QZ ? fZ(ZZ) : `${ZZ}` === `${QZ}`
+    }
+
+    function IZ(ZZ) {
+      let fZ = GZ();
+      return sZ.c.subscribe("_spectatorHud", (() => {
+        const QZ = GZ();
+        QZ !== fZ && (fZ = QZ, ZZ(QZ))
       }))
     }
   },
-  41799: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => Lt,
-      d: () => gt
+  42244: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => yZ,
+      h: () => pZ
     });
-    var kt = Bt(6444);
-    let St = null,
-      Nt = null;
+    var aZ = QZ(6711);
+    let sZ = null,
+      GZ = null;
 
-    function gt() {
-      return Nt ??= Bt.e(304).then((() => Bt(41632))).then((tt => {
+    function pZ() {
+      return GZ ??= QZ.e(305).then((() => QZ(42071))).then((ZZ => {
         let {
-          ITEM_SPRITES: rt,
-          ITEM_SPRITES_WITHOUT_FILE: Bt,
-          ITEM_FILES_WITHOUT_SPRITE: Nt
-        } = tt;
-        St = function(tt, rt, Bt) {
-          const St = new Set,
-            Nt = (0, kt.z)(rt);
-          let gt = 0;
-          for (const [kt, Lt] of tt.entries()) kt === Nt[gt] ? gt++ : St.add(Lt);
-          if ("" !== Bt)
-            for (const Lt of Bt.split(kt.t)) St.add(Lt);
-          return St
-        }(rt.split(kt.t), Bt, Nt)
-      }), (tt => {
-        throw Nt = null, tt
-      })), Nt
+          ITEM_SPRITES: fZ,
+          ITEM_SPRITES_WITHOUT_FILE: QZ,
+          ITEM_FILES_WITHOUT_SPRITE: GZ
+        } = ZZ;
+        sZ = function(ZZ, fZ, QZ) {
+          const sZ = new Set,
+            GZ = (0, aZ.z)(fZ);
+          let pZ = 0;
+          for (const [aZ, yZ] of ZZ.entries()) aZ === GZ[pZ] ? pZ++ : sZ.add(yZ);
+          if ("" !== QZ)
+            for (const yZ of QZ.split(aZ.t)) sZ.add(yZ);
+          return sZ
+        }(fZ.split(aZ.t), QZ, GZ)
+      }), (ZZ => {
+        throw GZ = null, ZZ
+      })), GZ
     }
 
-    function Lt(tt) {
-      var rt, Bt;
-      return null !== (rt = null === (Bt = St) || void 0 === Bt ? void 0 : Bt.has(tt)) && void 0 !== rt && rt
+    function yZ(ZZ) {
+      var fZ, QZ;
+      return null !== (fZ = null === (QZ = sZ) || void 0 === QZ ? void 0 : QZ.has(ZZ)) && void 0 !== fZ && fZ
     }
   },
-  8070: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => Xt,
-      i: () => ft
+  8359: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => nZ,
+      d: () => zZ
     });
-    var kt = Bt(1730),
-      St = Bt(19);
-    var Nt = Bt(155);
-    var gt = Bt(467);
-    var Lt = Bt(4381),
-      Yt = Bt(8079),
-      Dt = Bt(8100),
-      dt = Bt(7870);
-    class xt {
-      constructor(tt, rt, Bt, kt, St, Nt) {
-        this.id = tt, this.type = rt, this.parameters = Bt, this.tearDownNotification = kt, this.onDonePromise = St, this.resolveRequest = Nt
+    var aZ = QZ(1732),
+      sZ = QZ(23);
+    var GZ = QZ(167);
+    var pZ = QZ(472);
+    var yZ = QZ(4543),
+      rZ = QZ(8367),
+      NZ = QZ(8389),
+      gZ = QZ(8169);
+    class IZ {
+      constructor(ZZ, fZ, QZ, aZ, sZ, GZ) {
+        this.id = ZZ, this.type = fZ, this.parameters = QZ, this.tearDownNotification = aZ, this.onDonePromise = sZ, this.resolveRequest = GZ
       }
     }
-    const nt = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
-    class Ut {
-      constructor(tt, rt, Bt, kt, St, Nt) {
-        this.id = tt, this.type = rt, this.parameters = Bt, this.resolveRequest = kt, this.onDonePromise = St, this.tearDownNotification = Nt, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
-        const gt = ft[rt];
-        if (!gt) throw console.error(`No QTE implementation registered for type: ${rt}`), new Error(`No QTE implementation registered for type: ${rt}`);
-        this.implementation = new gt(Bt, (tt => {
-          this.isCompleted = !0, this.resolveRequest(tt)
+    const CZ = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
+    class KZ {
+      constructor(ZZ, fZ, QZ, aZ, sZ, GZ) {
+        this.id = ZZ, this.type = fZ, this.parameters = QZ, this.resolveRequest = aZ, this.onDonePromise = sZ, this.tearDownNotification = GZ, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
+        const pZ = zZ[fZ];
+        if (!pZ) throw console.error(`No QTE implementation registered for type: ${fZ}`), new Error(`No QTE implementation registered for type: ${fZ}`);
+        this.implementation = new pZ(QZ, (ZZ => {
+          this.isCompleted = !0, this.resolveRequest(ZZ)
         }), this.tearDownNotification), this.setupInputHandlers()
       }
       setupInputHandlers() {
-        this.mouseSub = St.g.subscribe("QTEMouseState", (tt => {
+        this.mouseSub = sZ.l.subscribe("QTEMouseState", (ZZ => {
           let {
-            isDown: rt
-          } = tt;
-          this.isCompleted || this.implementation.handleMouseInput(rt)
-        })), this.stopInputActions = (0, Dt.g)((tt => {
-          this.isCompleted || !nt.has(tt.action) && !(0, Dt.f)(tt) || this.implementation.handleMouseInput(tt.down)
-        })), this.tickSub = St.g.subscribe("noaTick", (tt => {
+            isDown: fZ
+          } = ZZ;
+          this.isCompleted || this.implementation.handleMouseInput(fZ)
+        })), this.stopInputActions = (0, NZ.h)((ZZ => {
+          this.isCompleted || !CZ.has(ZZ.action) && !(0, NZ.d)(ZZ) || this.implementation.handleMouseInput(ZZ.down)
+        })), this.tickSub = sZ.l.subscribe("noaTick", (ZZ => {
           if (this.isCompleted) return;
-          const rt = tt / 1e3;
-          this.implementation.handleTick(rt)
-        })), this.stopShellTicks = (0, Yt.u)((() => {
-          this.isCompleted || this.implementation.handleTick(Lt.n / 1e3)
+          const fZ = ZZ / 1e3;
+          this.implementation.handleTick(fZ)
+        })), this.stopShellTicks = (0, rZ.x)((() => {
+          this.isCompleted || this.implementation.handleTick(yZ.u / 1e3)
         }))
       }
       cleanup() {
-        var tt, rt;
-        this.mouseSub && (St.g.unsubscribe(this.mouseSub), this.mouseSub = null), null === (tt = this.stopInputActions) || void 0 === tt || tt.call(this), this.stopInputActions = null, null === (rt = this.stopShellTicks) || void 0 === rt || rt.call(this), this.stopShellTicks = null, this.tickSub && (St.g.unsubscribe(this.tickSub), this.tickSub = null)
+        var ZZ, fZ;
+        this.mouseSub && (sZ.l.unsubscribe(this.mouseSub), this.mouseSub = null), null === (ZZ = this.stopInputActions) || void 0 === ZZ || ZZ.call(this), this.stopInputActions = null, null === (fZ = this.stopShellTicks) || void 0 === fZ || fZ.call(this), this.stopShellTicks = null, this.tickSub && (sZ.l.unsubscribe(this.tickSub), this.tickSub = null)
       }
       async waitUntilDone() {
         await this.onDonePromise
@@ -243,28 +259,28 @@ export const modules = {
         this.isCompleted = !0, this.cleanup(), this.implementation.tearDown()
       }
     }
-    const Mt = new kt.c,
-      it = new Map;
-    let Wt = null;
-    const ft = {
+    const vZ = new aZ.d,
+      uZ = new Map;
+    let qZ = null;
+    const zZ = {
       progressBar: class {
-        constructor(tt, rt, Bt) {
-          var kt, St, Nt, gt;
-          this.resolveRequest = rt, this.tearDownNotification = Bt, this.progress = 0, this.zN = void 0, this.lN = void 0, this.oN = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
-          const Lt = tt;
-          this.zN = null !== (kt = Lt.zN) && void 0 !== kt ? kt : .075, this.lN = null !== (St = Lt.lN) && void 0 !== St ? St : 1, this.progress = null !== (Nt = Lt.qN) && void 0 !== Nt ? Nt : 30, this.oN = null !== (gt = Lt.oN) && void 0 !== gt && gt, this.parameters = Lt
+        constructor(ZZ, fZ, QZ) {
+          var aZ, sZ, GZ, pZ;
+          this.resolveRequest = fZ, this.tearDownNotification = QZ, this.progress = 0, this.JQ = void 0, this.cQ = void 0, this.bQ = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
+          const yZ = ZZ;
+          this.JQ = null !== (aZ = yZ.JQ) && void 0 !== aZ ? aZ : .075, this.cQ = null !== (sZ = yZ.cQ) && void 0 !== sZ ? sZ : 1, this.progress = null !== (GZ = yZ.nQ) && void 0 !== GZ ? GZ : 30, this.bQ = null !== (pZ = yZ.bQ) && void 0 !== pZ && pZ, this.parameters = yZ
         }
-        handleMouseInput(tt) {
-          tt && !this.isCompleted && (this.clickCount++, this.progress += this.lN, this.progress >= 100 && this.complete(!0))
+        handleMouseInput(ZZ) {
+          ZZ && !this.isCompleted && (this.clickCount++, this.progress += this.cQ, this.progress >= 100 && this.complete(!0))
         }
         handleTick() {
           if (!this.isCompleted)
-            if (this.progress -= this.zN, this.oN && this.progress <= 0) this.complete(!1);
+            if (this.progress -= this.JQ, this.bQ && this.progress <= 0) this.complete(!1);
             else if (this.progress <= 0) this.progress = 0;
           else if (this.progress >= 100) return void this.complete(!0)
         }
-        complete(tt) {
-          this.isCompleted = !0, this.resolveRequest(tt)
+        complete(ZZ) {
+          this.isCompleted = !0, this.resolveRequest(ZZ)
         }
         getState() {
           return {
@@ -282,30 +298,30 @@ export const modules = {
         }
       },
       timedClick: class {
-        constructor(tt, rt, Bt) {
-          var kt;
-          this.resolveRequest = rt, this.tearDownNotification = Bt, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = tt, this.timeWindowMs = null !== (kt = this.parameters.vN) && void 0 !== kt ? kt : 3e3, this.startTime = Date.now()
+        constructor(ZZ, fZ, QZ) {
+          var aZ;
+          this.resolveRequest = fZ, this.tearDownNotification = QZ, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = ZZ, this.timeWindowMs = null !== (aZ = this.parameters.SQ) && void 0 !== aZ ? aZ : 3e3, this.startTime = Date.now()
         }
-        handleMouseInput(tt) {
-          if (!tt || this.isCompleted) return;
+        handleMouseInput(ZZ) {
+          if (!ZZ || this.isCompleted) return;
           Date.now() - this.startTime <= this.timeWindowMs && this.complete(!0)
         }
         handleTick() {
           if (this.isCompleted) return;
           Date.now() - this.startTime > this.timeWindowMs && this.complete(!1)
         }
-        complete(tt) {
-          this.isCompleted = !0, this.resolveRequest(tt)
+        complete(ZZ) {
+          this.isCompleted = !0, this.resolveRequest(ZZ)
         }
         getState() {
-          const tt = Date.now() - this.startTime,
-            rt = Math.max(0, this.timeWindowMs - tt);
+          const ZZ = Date.now() - this.startTime,
+            fZ = Math.max(0, this.timeWindowMs - ZZ);
           return {
             type: this.type,
             parameters: this.parameters,
             state: {
-              timeRemaining: rt,
-              vN: this.timeWindowMs
+              timeRemaining: fZ,
+              SQ: this.timeWindowMs
             },
             isActive: !0
           }
@@ -315,49 +331,49 @@ export const modules = {
         }
       },
       gravityBar: class {
-        constructor(tt, rt, Bt) {
-          var kt;
-          this.resolveRequest = rt, this.tearDownNotification = Bt, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
-          const St = tt;
+        constructor(ZZ, fZ, QZ) {
+          var aZ;
+          this.resolveRequest = fZ, this.tearDownNotification = QZ, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
+          const sZ = ZZ;
           this.parameters = {
-            ...St,
-            tg: Nt.c.clamp(St.tg, .05, 1)
-          }, this.progress = null !== (kt = St.qN) && void 0 !== kt ? kt : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+            ...sZ,
+            dQ: GZ.d.clamp(sZ.dQ, .05, 1)
+          }, this.progress = null !== (aZ = sZ.nQ) && void 0 !== aZ ? aZ : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
-        handleMouseInput(tt) {
-          this.isMouseDown = tt
+        handleMouseInput(ZZ) {
+          this.isMouseDown = ZZ
         }
-        handleTick(tt) {
-          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(tt))
+        handleTick(ZZ) {
+          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(ZZ))
         }
         updateMover() {
           this.ticksUntilDirectionChange--, (this.ticksUntilDirectionChange <= 0 || Math.abs(this.moverPosition - this.moverTarget) < .02) && this.pickNewMoverTarget();
-          const tt = Math.sign(this.moverTarget - this.moverPosition);
-          this.moverPosition += tt * this.parameters.rg * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
+          const ZZ = Math.sign(this.moverTarget - this.moverPosition);
+          this.moverPosition += ZZ * this.parameters.EQ * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
         }
         pickNewMoverTarget() {
           this.moverTarget = Math.random(), this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
         randomNumTicksUntilDirectionChange() {
-          const tt = Nt.c.clamp(1 - .7 * this.parameters.Bg, 0, 1.4);
-          return Math.floor(60 * tt + 40 * Math.random())
+          const ZZ = GZ.d.clamp(1 - .7 * this.parameters.tQ, 0, 1.4);
+          return Math.floor(60 * ZZ + 40 * Math.random())
         }
         updateCatchZone() {
-          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.kg : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = Nt.c.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
-          const tt = this.parameters.tg / 2,
-            rt = tt,
-            Bt = 1 - tt;
-          this.catchZonePosition <= rt ? (this.catchZonePosition = rt, this.catchZoneVelocity = 0) : this.catchZonePosition >= Bt && (this.catchZonePosition = Bt, this.catchZoneVelocity = 0)
+          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.iQ : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = GZ.d.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
+          const ZZ = this.parameters.dQ / 2,
+            fZ = ZZ,
+            QZ = 1 - ZZ;
+          this.catchZonePosition <= fZ ? (this.catchZonePosition = fZ, this.catchZoneVelocity = 0) : this.catchZonePosition >= QZ && (this.catchZonePosition = QZ, this.catchZoneVelocity = 0)
         }
         isMoverInCatchZone() {
-          const tt = this.parameters.tg / 2;
-          return this.moverPosition >= this.catchZonePosition - tt && this.moverPosition <= this.catchZonePosition + tt
+          const ZZ = this.parameters.dQ / 2;
+          return this.moverPosition >= this.catchZonePosition - ZZ && this.moverPosition <= this.catchZonePosition + ZZ
         }
-        updateProgress(tt) {
-          this.isMoverInCatchZone() ? this.progress += this.parameters.Sg * tt : this.progress -= this.parameters.Ng * tt, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.oN && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
+        updateProgress(ZZ) {
+          this.isMoverInCatchZone() ? this.progress += this.parameters.UQ * ZZ : this.progress -= this.parameters.kQ * ZZ, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.bQ && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
         }
-        complete(tt) {
-          this.isCompleted = !0, this.resolveRequest(tt)
+        complete(ZZ) {
+          this.isCompleted = !0, this.resolveRequest(ZZ)
         }
         getState() {
           return {
@@ -365,7 +381,7 @@ export const modules = {
             parameters: this.parameters,
             state: {
               catchZonePosition: this.catchZonePosition,
-              tg: this.parameters.tg,
+              dQ: this.parameters.dQ,
               moverPosition: this.moverPosition,
               progress: this.progress,
               isCatching: this.isMoverInCatchZone()
@@ -378,38 +394,38 @@ export const modules = {
         }
       },
       precisionBar: class {
-        constructor(tt, rt, Bt) {
-          var kt, St, gt, Lt, Yt;
-          this.resolveRequest = rt, this.tearDownNotification = Bt, this.startTime = void 0, this.speed = void 0, this.Lg = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
-          const Dt = tt;
+        constructor(ZZ, fZ, QZ) {
+          var aZ, sZ, pZ, yZ, rZ;
+          this.resolveRequest = fZ, this.tearDownNotification = QZ, this.startTime = void 0, this.speed = void 0, this.DQ = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
+          const NZ = ZZ;
           this.parameters = {
-            ...Dt,
-            speed: null !== (kt = Dt.speed) && void 0 !== kt ? kt : .5,
-            Lg: Nt.c.clamp(Dt.Lg, .05, 1),
-            label: null !== (St = Dt.label) && void 0 !== St ? St : [{
+            ...NZ,
+            speed: null !== (aZ = NZ.speed) && void 0 !== aZ ? aZ : .5,
+            DQ: GZ.d.clamp(NZ.DQ, .05, 1),
+            label: null !== (sZ = NZ.label) && void 0 !== sZ ? sZ : [{
               str: "Click when the marker is within the green zone."
             }],
-            icon: null !== (gt = Dt.icon) && void 0 !== gt ? gt : null,
-            scale: null !== (Lt = Dt.scale) && void 0 !== Lt ? Lt : 1,
-            rotation: null !== (Yt = Dt.rotation) && void 0 !== Yt ? Yt : 0
-          }, this.speed = this.parameters.speed, this.Lg = this.parameters.Lg, this.startTime = Date.now()
+            icon: null !== (pZ = NZ.icon) && void 0 !== pZ ? pZ : null,
+            scale: null !== (yZ = NZ.scale) && void 0 !== yZ ? yZ : 1,
+            rotation: null !== (rZ = NZ.rotation) && void 0 !== rZ ? rZ : 0
+          }, this.speed = this.parameters.speed, this.DQ = this.parameters.DQ, this.startTime = Date.now()
         }
-        handleMouseInput(tt) {
-          if (tt) {
+        handleMouseInput(ZZ) {
+          if (ZZ) {
             this.updateMarkerPosition();
-            const tt = Math.abs(this.markerPosition - .5) <= this.Lg / 2;
-            this.complete(tt)
+            const ZZ = Math.abs(this.markerPosition - .5) <= this.DQ / 2;
+            this.complete(ZZ)
           }
         }
         handleTick() {
           this.isCompleted || this.updateMarkerPosition()
         }
         updateMarkerPosition() {
-          const tt = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
-          this.markerPosition = tt <= .5 ? 2 * tt : 2 - 2 * tt
+          const ZZ = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
+          this.markerPosition = ZZ <= .5 ? 2 * ZZ : 2 - 2 * ZZ
         }
-        complete(tt) {
-          this.isCompleted = !0, this.resolveRequest(tt)
+        complete(ZZ) {
+          this.isCompleted = !0, this.resolveRequest(ZZ)
         }
         getState() {
           return this.updateMarkerPosition(), {
@@ -426,29 +442,29 @@ export const modules = {
         }
       },
       rhythmClick: class {
-        constructor(tt, rt, Bt) {
-          this.resolveRequest = rt, this.tearDownNotification = Bt, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = tt, this.shrinkStartTime = Date.now()
+        constructor(ZZ, fZ, QZ) {
+          this.resolveRequest = fZ, this.tearDownNotification = QZ, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = ZZ, this.shrinkStartTime = Date.now()
         }
-        handleMouseInput(tt) {
-          if (!tt || this.isCompleted) return;
-          const rt = this.getOuterCircleProgress();
-          if (rt <= this.parameters.xg && rt >= -this.parameters.xg) {
-            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.Dg) return void this.complete(!0)
+        handleMouseInput(ZZ) {
+          if (!ZZ || this.isCompleted) return;
+          const fZ = this.getOuterCircleProgress();
+          if (fZ <= this.parameters.TQ && fZ >= -this.parameters.TQ) {
+            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.OQ) return void this.complete(!0)
           } else this.handleMiss();
           this.shrinkStartTime = Date.now()
         }
         handleMiss() {
-          this.misses++, this.lastClickResult = !1, !(0, gt.D)(this.parameters.ng) && this.misses > this.parameters.ng ? this.complete(!1) : this.shrinkStartTime = Date.now()
+          this.misses++, this.lastClickResult = !1, !(0, pZ.I)(this.parameters.RQ) && this.misses > this.parameters.RQ ? this.complete(!1) : this.shrinkStartTime = Date.now()
         }
         handleTick() {
           if (this.isCompleted) return;
-          this.getOuterCircleProgress() < -this.parameters.xg && this.handleMiss()
+          this.getOuterCircleProgress() < -this.parameters.TQ && this.handleMiss()
         }
         getOuterCircleProgress() {
-          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.dg
+          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.FQ
         }
-        complete(tt) {
-          this.isCompleted = !0, this.resolveRequest(tt)
+        complete(ZZ) {
+          this.isCompleted = !0, this.resolveRequest(ZZ)
         }
         getState() {
           return {
@@ -457,7 +473,7 @@ export const modules = {
             state: {
               outerCircleProgress: this.getOuterCircleProgress(),
               successes: this.successes,
-              Dg: this.parameters.Dg,
+              OQ: this.parameters.OQ,
               misses: this.misses,
               lastClickResult: this.lastClickResult
             },
@@ -470,61 +486,61 @@ export const modules = {
       }
     };
 
-    function Kt() {
-      (0, dt.g)(Lt.r.Qte, Wt ? Lt.r.Qte : 0), Wt ? St.g.Fx("qteStateUpdated", Wt.getState()) : St.g.Fx("qteStateUpdated", {
+    function hZ() {
+      (0, gZ.e)(yZ.B.Qte, qZ ? yZ.B.Qte : 0), qZ ? sZ.l.jI("qteStateUpdated", qZ.getState()) : sZ.l.jI("qteStateUpdated", {
         type: null,
         typeSpecificParameters: null,
         isActive: !1
       })
     }
-    class Zt {
-      constructor(tt, rt) {
-        this.resultPromise = tt, this.tearDownQTE = rt
+    class oZ {
+      constructor(ZZ, fZ) {
+        this.resultPromise = ZZ, this.tearDownQTE = fZ
       }
-      static create(tt, rt, Bt) {
-        const kt = Promise.race([tt, rt]);
-        return new Zt(kt, Bt)
+      static create(ZZ, fZ, QZ) {
+        const aZ = Promise.race([ZZ, fZ]);
+        return new oZ(aZ, QZ)
       }
       async getResult() {
         return await this.resultPromise
       }
     }
-    class Xt {
-      static queueQTE(tt, rt, Bt) {
-        let kt, St;
-        const Nt = new Promise((tt => {
-            kt = tt
+    class nZ {
+      static queueQTE(ZZ, fZ, QZ) {
+        let aZ, sZ;
+        const GZ = new Promise((ZZ => {
+            aZ = ZZ
           })),
-          gt = new Promise((tt => {
-            St = () => {
-              tt("qteTornDown")
+          pZ = new Promise((ZZ => {
+            sZ = () => {
+              ZZ("qteTornDown")
             }
           })),
-          Lt = Promise.race([Nt, gt]).then((() => {})),
-          Yt = new xt(tt, rt, Bt, St, Lt, kt);
-        return it.set(tt, Yt), Mt.enqueue(Yt), Wt || this.processNextQTE(), Zt.create(Nt, gt, St)
+          yZ = Promise.race([GZ, pZ]).then((() => {})),
+          rZ = new IZ(ZZ, fZ, QZ, sZ, yZ, aZ);
+        return uZ.set(ZZ, rZ), vZ.enqueue(rZ), qZ || this.processNextQTE(), oZ.create(GZ, pZ, sZ)
       }
       static async processNextQTE() {
-        if (Wt || Mt.isEmpty()) return void(Mt.isEmpty() && Wt && (Wt = null, Kt()));
-        const tt = await Mt.dequeue();
-        if (!it.has(tt.id)) return void await this.processNextQTE();
-        it.delete(tt.id);
-        const rt = new Ut(tt.id, tt.type, tt.parameters, tt.resolveRequest, tt.onDonePromise, tt.tearDownNotification);
-        Wt = rt, Kt();
+        if (qZ || vZ.isEmpty()) return void(vZ.isEmpty() && qZ && (qZ = null, hZ()));
+        const ZZ = await vZ.dequeue();
+        if (!uZ.has(ZZ.id)) return void await this.processNextQTE();
+        uZ.delete(ZZ.id);
+        const fZ = new KZ(ZZ.id, ZZ.type, ZZ.parameters, ZZ.resolveRequest, ZZ.onDonePromise, ZZ.tearDownNotification);
+        qZ = fZ, hZ();
         try {
-          await rt.waitUntilDone()
-        } catch (Bt) {
-          console.error("Error while waiting for QTE to resolve:", Bt.stack)
+          await fZ.waitUntilDone()
+        } catch (QZ) {
+          console.error("Error while waiting for QTE to resolve:", QZ.stack)
         }
-        Wt === rt && (Wt.cleanup(), Wt = null, Kt()), await this.processNextQTE()
+        qZ === fZ && (qZ.cleanup(), qZ = null, hZ()), await this.processNextQTE()
       }
-      static cancelQTE(tt) {
-        if (Wt && Wt.id === tt) return Wt.tearDown(), Wt = null, Kt(), void this.processNextQTE();
-        const rt = it.get(tt);
-        rt && (it.delete(tt), rt.tearDownNotification())
+      static cancelQTE(ZZ) {
+        if (qZ && qZ.id === ZZ) return qZ.tearDown(), qZ = null, hZ(), void this.processNextQTE();
+        const fZ = uZ.get(ZZ);
+        fZ && (uZ.delete(ZZ), fZ.tearDownNotification())
       }
       static getCurrentState() {
-        return Wt ? Wt.getState() : {
+        return qZ ? qZ.getState() : {
           type: null,
           parameters: null,
           state: null,
@@ -532,72 +548,72 @@ export const modules = {
         }
       }
       static reset() {
-        Wt && (Wt.tearDown(), Wt = null), it.forEach(((tt, rt) => {
-          this.cancelQTE(rt)
-        })), Mt.emptyQueue(), it.clear(), Kt()
+        qZ && (qZ.tearDown(), qZ = null), uZ.forEach(((ZZ, fZ) => {
+          this.cancelQTE(fZ)
+        })), vZ.emptyQueue(), uZ.clear(), hZ()
       }
     }
   },
-  13519: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => Nt
+  13785: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => GZ
     });
-    let kt = null,
-      St = null;
+    let aZ = null,
+      sZ = null;
 
-    function Nt() {
-      return kt ??= Promise.all([Bt.e(307), Bt.e(1)]).then((() => Bt(44480))).then((tt => (St = tt, tt)), (tt => {
-        throw kt = null, tt
-      })), kt
+    function GZ() {
+      return aZ ??= Promise.all([QZ.e(308), QZ.e(1)]).then((() => QZ(45027))).then((ZZ => (sZ = ZZ, ZZ)), (ZZ => {
+        throw aZ = null, ZZ
+      })), aZ
     }
   },
-  13071: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => St
+  13329: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => sZ
     });
-    var kt = Bt(1512);
+    var aZ = QZ(1565);
 
-    function St(tt, rt) {
-      var Bt, St;
+    function sZ(ZZ, fZ) {
+      var QZ, sZ;
       try {
-        const Bt = (0, kt.c)();
-        if ("function" === typeof Bt) {
-          const kt = new Bt(tt, rt);
-          if (kt.type === tt) return kt
+        const QZ = (0, aZ.d)();
+        if ("function" === typeof QZ) {
+          const aZ = new QZ(ZZ, fZ);
+          if (aZ.type === ZZ) return aZ
         }
       } catch {}
-      const Nt = document.createEvent("Event");
-      return Nt.initEvent(tt, null !== (Bt = null === rt || void 0 === rt ? void 0 : rt.bubbles) && void 0 !== Bt && Bt, null !== (St = null === rt || void 0 === rt ? void 0 : rt.cancelable) && void 0 !== St && St), Nt
+      const GZ = document.createEvent("Event");
+      return GZ.initEvent(ZZ, null !== (QZ = null === fZ || void 0 === fZ ? void 0 : fZ.bubbles) && void 0 !== QZ && QZ, null !== (sZ = null === fZ || void 0 === fZ ? void 0 : fZ.cancelable) && void 0 !== sZ && sZ), GZ
     }
   },
-  44347: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      attachPlayGameSources: () => aS,
-      playGameSources: () => pS
+  44851: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      attachPlayGameSources: () => Hs,
+      playGameSources: () => ts
     });
-    var kt = Bt(2571),
-      St = Bt(42907),
-      Nt = Bt(8079),
-      gt = Bt(41968),
-      Lt = Bt(44326),
-      Yt = Bt(4429),
-      Dt = Bt(2600);
+    var aZ = QZ(2637),
+      sZ = QZ(43382),
+      GZ = QZ(8367),
+      pZ = QZ(42445),
+      yZ = QZ(44822),
+      rZ = QZ(4588),
+      NZ = QZ(2671);
 
-    function dt(tt) {
-      return (0, Yt.e)(Dt.c.get("_spectatorHud"), tt, Dt.c.get(tt))
+    function gZ(ZZ) {
+      return (0, rZ.d)(NZ.c.get("_spectatorHud"), ZZ, NZ.c.get(ZZ))
     }
-    var xt = Bt(19),
-      nt = Bt(2610);
-    const Ut = (0, nt.n)((function() {
-        var tt, rt, Bt, kt;
+    var IZ = QZ(23),
+      CZ = QZ(2683);
+    const KZ = (0, CZ.l)((function() {
+        var ZZ, fZ, QZ, aZ;
         return {
-          health: null !== (tt = dt("_health")) && void 0 !== tt ? tt : null,
-          maxHealth: null !== (rt = dt("_totalMaxHealth")) && void 0 !== rt ? rt : null,
-          shield: null !== (Bt = dt("_shield")) && void 0 !== Bt ? Bt : null,
-          maxShield: null !== (kt = dt("maxShield")) && void 0 !== kt ? kt : null
+          health: null !== (ZZ = gZ("_health")) && void 0 !== ZZ ? ZZ : null,
+          maxHealth: null !== (fZ = gZ("_totalMaxHealth")) && void 0 !== fZ ? fZ : null,
+          shield: null !== (QZ = gZ("_shield")) && void 0 !== QZ ? QZ : null,
+          maxShield: null !== (aZ = gZ("maxShield")) && void 0 !== aZ ? aZ : null
         }
-      }), [], (0, nt.k)("_health", "_totalMaxHealth", "_shield", "maxShield", "_spectatorHud")),
-      Mt = [{
+      }), [], (0, CZ.i)("_health", "_totalMaxHealth", "_shield", "maxShield", "_spectatorHud")),
+      vZ = [{
         canFly: !1,
         flying: !1
       }, {
@@ -611,291 +627,291 @@ export const modules = {
         flying: !0
       }];
 
-    function it(tt, rt) {
-      return Mt[(tt ? 2 : 0) + (rt ? 1 : 0)]
+    function uZ(ZZ, fZ) {
+      return vZ[(ZZ ? 2 : 0) + (fZ ? 1 : 0)]
     }
-    const Wt = (0, nt.n)((function() {
-      var tt;
-      return null !== (tt = dt("_aura")) && void 0 !== tt ? tt : null
-    }), [], (0, nt.k)("_aura", "_spectatorHud"));
-    const ft = (0, nt.e)("chatRemoved");
-    class Kt {
+    const qZ = (0, CZ.l)((function() {
+      var ZZ;
+      return null !== (ZZ = gZ("_aura")) && void 0 !== ZZ ? ZZ : null
+    }), [], (0, CZ.i)("_aura", "_spectatorHud"));
+    const zZ = (0, CZ.c)("chatRemoved");
+    class hZ {
       constructor() {
         this.shown = null, this.needed = null, this.neededSince = 0
       }
-      update(tt) {
-        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const Bt = this.shown;
-        return tt !== this.needed && (this.needed = tt, this.neededSince = rt, null === tt && (this.shown = null)), this.shown !== this.needed && rt - this.neededSince > 200 && (this.shown = this.needed), this.shown !== Bt
+      update(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const QZ = this.shown;
+        return ZZ !== this.needed && (this.needed = ZZ, this.neededSince = fZ, null === ZZ && (this.shown = null)), this.shown !== this.needed && fZ - this.neededSince > 200 && (this.shown = this.needed), this.shown !== QZ
       }
     }
 
-    function Zt(tt) {
+    function oZ(ZZ) {
       return [{
-        translationKey: `touchKeys:${tt}`
+        translationKey: `touchKeys:${ZZ}`
       }]
     }
-    const Xt = {
-      open: Zt("open"),
-      close: Zt("close"),
-      milk: Zt("milk"),
-      shear: Zt("shear"),
-      tame: Zt("tame"),
-      feed: Zt("feed"),
-      ride: Zt("ride")
+    const nZ = {
+      open: oZ("open"),
+      close: oZ("close"),
+      milk: oZ("milk"),
+      shear: oZ("shear"),
+      tame: oZ("tame"),
+      feed: oZ("feed"),
+      ride: oZ("ride")
     };
-    var Qt = Bt(8095),
-      wt = Bt(8087),
-      ht = Bt(44007),
-      Ot = Bt(44031),
-      jt = Bt(44349),
-      Pt = Bt(44019);
-    (0, Pt.h)(Qt.Pc.Chat, (tt => {
-      if (tt.payloadKind !== wt.oc.Msgpack) return;
-      const rt = function(tt) {
-        if (null === tt || "object" !== typeof tt || !("content" in tt)) return null;
+    var JZ = QZ(8385),
+      cZ = QZ(8383),
+      bZ = QZ(44488),
+      AZ = QZ(44513),
+      WZ = QZ(44857),
+      SZ = QZ(44501);
+    (0, SZ.n)(JZ.Nc.Chat, (ZZ => {
+      if (ZZ.payloadKind !== cZ.Rc.Msgpack) return;
+      const fZ = function(ZZ) {
+        if (null === ZZ || "object" !== typeof ZZ || !("content" in ZZ)) return null;
         const {
-          chatMsgId: rt,
-          worldCodeLineId: Bt,
-          content: kt,
-          chatterEId: St,
-          chatterObjectsToReplay: Nt,
-          worldCodeOutput: gt
-        } = tt;
+          chatMsgId: fZ,
+          worldCodeLineId: QZ,
+          content: aZ,
+          chatterEId: sZ,
+          chatterObjectsToReplay: GZ,
+          worldCodeOutput: pZ
+        } = ZZ;
         return {
-          serverChatMsgId: null !== rt && void 0 !== rt ? rt : void 0,
-          worldCodeLineId: null !== Bt && void 0 !== Bt ? Bt : void 0,
-          content: kt,
-          chatterEId: void 0 === St || null === St ? void 0 : String(St),
-          chatterObjectsToReplay: Nt,
-          worldCodeOutput: null !== gt && void 0 !== gt ? gt : void 0
+          serverChatMsgId: null !== fZ && void 0 !== fZ ? fZ : void 0,
+          worldCodeLineId: null !== QZ && void 0 !== QZ ? QZ : void 0,
+          content: aZ,
+          chatterEId: void 0 === sZ || null === sZ ? void 0 : String(sZ),
+          chatterObjectsToReplay: GZ,
+          worldCodeOutput: null !== pZ && void 0 !== pZ ? pZ : void 0
         }
-      }((0, ht.c)(tt.payload));
-      null !== rt && xt.g.Fx("chat", rt, !0)
-    })), (0, Pt.h)(Qt.Pc.ChatRemoved, (tt => {
-      if (tt.payloadKind === wt.oc.Msgpack) {
+      }((0, bZ.d)(ZZ.payload));
+      null !== fZ && IZ.l.jI("chat", fZ, !0)
+    })), (0, SZ.n)(JZ.Nc.ChatRemoved, (ZZ => {
+      if (ZZ.payloadKind === cZ.Rc.Msgpack) {
         const {
-          chatMsgId: rt
-        } = (0, ht.c)(tt.payload);
-        xt.g.Fx("chatRemoved", rt, !0)
+          chatMsgId: fZ
+        } = (0, bZ.d)(ZZ.payload);
+        IZ.l.jI("chatRemoved", fZ, !0)
       }
     }));
-    const ct = {
-      chatReceived: (bt = function(tt) {
-        var rt, Bt, kt;
+    const LZ = {
+      chatReceived: (eZ = function(ZZ) {
+        var fZ, QZ, aZ;
         return {
-          id: tt,
-          name: null !== (rt = jt.g.getName(tt)) && void 0 !== rt ? rt : null,
-          local: (0, Ot.e)() === tt,
-          profileEffect: null !== (Bt = null === (kt = (0, jt.j)(tt)) || void 0 === kt ? void 0 : kt.profileEffect) && void 0 !== Bt ? Bt : null
+          id: ZZ,
+          name: null !== (fZ = WZ.f.getName(ZZ)) && void 0 !== fZ ? fZ : null,
+          local: (0, AZ.e)() === ZZ,
+          profileEffect: null !== (QZ = null === (aZ = (0, WZ.g)(ZZ)) || void 0 === aZ ? void 0 : aZ.profileEffect) && void 0 !== QZ ? QZ : null
         }
       }, {
-        watch: tt => (0, xt.j)("chat", (rt => {
+        watch: ZZ => (0, IZ.p)("chat", (fZ => {
           let {
-            serverChatMsgId: Bt,
-            worldCodeLineId: kt,
-            content: St,
-            chatterEId: Nt,
-            chatterObjectsToReplay: gt,
-            worldCodeOutput: Lt
-          } = rt;
-          null !== Lt && void 0 !== Lt && Lt.consoleOnly || tt({
-            serverChatMsgId: null !== Bt && void 0 !== Bt ? Bt : null,
-            worldCodeLineId: null !== kt && void 0 !== kt ? kt : null,
-            content: St,
-            author: Nt ? bt(Nt) : null,
-            hiddenFromReplay: !0 === gt
+            serverChatMsgId: QZ,
+            worldCodeLineId: aZ,
+            content: sZ,
+            chatterEId: GZ,
+            chatterObjectsToReplay: pZ,
+            worldCodeOutput: yZ
+          } = fZ;
+          null !== yZ && void 0 !== yZ && yZ.consoleOnly || ZZ({
+            serverChatMsgId: null !== QZ && void 0 !== QZ ? QZ : null,
+            worldCodeLineId: null !== aZ && void 0 !== aZ ? aZ : null,
+            content: sZ,
+            author: GZ ? eZ(GZ) : null,
+            hiddenFromReplay: !0 === pZ
           })
         }))
       }),
-      chatRemoved: ft
+      chatRemoved: zZ
     };
-    var bt;
-    const mt = {
-      sendChatMessage(tt) {
-        var rt, Bt;
+    var eZ;
+    const MZ = {
+      sendChatMessage(ZZ) {
+        var fZ, QZ;
         let {
-          Lx: kt,
-          channelName: St
-        } = tt;
-        return null !== (rt = null === (Bt = (0, gt.l)()) || void 0 === Bt ? void 0 : Bt.clientApi.sendChat(kt, St)) && void 0 !== rt && rt
+          hg: aZ,
+          channelName: sZ
+        } = ZZ;
+        return null !== (fZ = null === (QZ = (0, pZ.h)()) || void 0 === QZ ? void 0 : QZ.clientApi.sendChat(aZ, sZ)) && void 0 !== fZ && fZ
       }
     };
-    var yt = Bt(931),
-      Ft = Bt(43977),
-      pt = Bt(2525);
-    const st = [0, 0, 0],
-      Ct = {
-        codeBlockClickable(tt) {
-          var rt;
-          const Bt = (0, gt.l)();
-          if (null === Bt || void 0 === Bt || !Bt.isSessionLive) return !1;
-          const kt = Bt.api;
-          if (0 !== (Ft.u.playerFlags(kt.apiView, 0) & Ft.Hd.Crouching)) return !1;
-          const St = kt.queries.directorEntity(kt.localId) >= Ft.sb.BYTES ? kt.memoryData(kt.scratch(), Ft.sb.BYTES, 8, "the local player's DirectorEntity") : null;
-          if (null === St) return !1;
-          for (let Nt = 0; Nt < 3; Nt++) st[Nt] = Ft.sb.feet(St, 0, Nt);
-          return st[1] += Ft.sb.eyeHeight(St, 0),
-            function(tt, rt, Bt) {
-              return (0, pt.l)(tt, rt) < Bt
-            }(st, tt, null !== (rt = Dt.c.get("blockReach")) && void 0 !== rt ? rt : yt.h.YM)
+    var XZ = QZ(913),
+      dZ = QZ(44456),
+      EZ = QZ(2586);
+    const tZ = [0, 0, 0],
+      iZ = {
+        codeBlockClickable(ZZ) {
+          var fZ;
+          const QZ = (0, pZ.h)();
+          if (null === QZ || void 0 === QZ || !QZ.isSessionLive) return !1;
+          const aZ = QZ.api;
+          if (0 !== (dZ.t.playerFlags(aZ.apiView, 0) & dZ.Bd.Crouching)) return !1;
+          const sZ = aZ.queries.directorEntity(aZ.localId) >= dZ.sb.BYTES ? aZ.memoryData(aZ.scratch(), dZ.sb.BYTES, 8, "the local player's DirectorEntity") : null;
+          if (null === sZ) return !1;
+          for (let GZ = 0; GZ < 3; GZ++) tZ[GZ] = dZ.sb.feet(sZ, 0, GZ);
+          return tZ[1] += dZ.sb.eyeHeight(sZ, 0),
+            function(ZZ, fZ, QZ) {
+              return (0, EZ.n)(ZZ, fZ) < QZ
+            }(tZ, ZZ, null !== (fZ = NZ.c.get("blockReach")) && void 0 !== fZ ? fZ : XZ.h.hv)
         }
       },
-      Vt = {
-        clickCodeBlock(tt) {
-          var rt;
-          null === (rt = (0, gt.l)()) || void 0 === rt || rt.clickCodeBlock(tt)
+      HZ = {
+        clickCodeBlock(ZZ) {
+          var fZ;
+          null === (fZ = (0, pZ.h)()) || void 0 === fZ || fZ.clickCodeBlock(ZZ)
         }
       };
-    var Tt = Bt(43988),
-      ut = Bt(44352),
-      Jt = Bt(153);
-    const At = ["description", "label"];
-    var qt = Bt(8070),
-      zt = Bt(44e3),
-      lt = Bt(43985),
-      ot = Bt(44005);
+    var PZ = QZ(44468),
+      UZ = QZ(44864),
+      kZ = QZ(164);
+    const VZ = ["description", "label"];
+    var DZ = QZ(8359),
+      YZ = QZ(44476),
+      OZ = QZ(44466),
+      FZ = QZ(44481);
 
-    function et(tt) {
-      if (null === tt) return null;
-      const rt = [];
-      for (const Bt of tt) {
-        const tt = Object.keys(Bt)[0];
-        if ("ck" === tt) {
+    function TZ(ZZ) {
+      if (null === ZZ) return null;
+      const fZ = [];
+      for (const QZ of ZZ) {
+        const ZZ = Object.keys(QZ)[0];
+        if ("uf" === ZZ) {
           const {
-            str: tt,
-            style: kt,
-            clickableUrl: St
-          } = Bt.ck, Nt = Object.keys(tt)[0], gt = tt[Nt];
-          "string" !== Nt && "styledEntityName" !== Nt && "styledTranslatedText" !== Nt || rt.push({
-            str: gt,
-            style: kt,
-            clickableUrl: St
+            str: ZZ,
+            style: aZ,
+            clickableUrl: sZ
+          } = QZ.uf, GZ = Object.keys(ZZ)[0], pZ = ZZ[GZ];
+          "string" !== GZ && "styledEntityName" !== GZ && "styledTranslatedText" !== GZ || fZ.push({
+            str: pZ,
+            style: aZ,
+            clickableUrl: sZ
           })
-        } else rt.push(Bt[tt])
+        } else fZ.push(QZ[ZZ])
       }
-      return rt
+      return fZ
     }
-    const Ht = {
-      screenPos(tt) {
-        var rt, Bt;
-        return null !== (rt = null === (Bt = (0, gt.l)()) || void 0 === Bt ? void 0 : Bt.renderFrame.projectWorldPosToScreenPos(tt)) && void 0 !== rt ? rt : {
+    const RZ = {
+      screenPos(ZZ) {
+        var fZ, QZ;
+        return null !== (fZ = null === (QZ = (0, pZ.h)()) || void 0 === QZ ? void 0 : QZ.renderFrame.projectWorldPosToScreenPos(ZZ)) && void 0 !== fZ ? fZ : {
           x: 0,
           y: 0
         }
       }
     };
-    let vt = !1;
+    let mZ = !1;
 
-    function It() {
-      vt || (vt = !0, (0, Pt.h)(Qt.Pc.ProgressBarUpdate, (tt => {
-        const rt = (0, ot.f)(tt);
-        (0, ot.c)(rt) && xt.g.Fx("progressBarUpdate", rt, !0)
-      })), (0, Pt.h)(zt.A, (tt => {
-        const rt = (0, ot.e)(zt.A, tt);
-        rt && xt.g.Fx("middleScreenBarInitiate", {
-          duration: rt.QS,
-          wS: rt.wS,
-          horizBarRemOffset: rt.hS
+    function lZ() {
+      mZ || (mZ = !0, (0, SZ.n)(JZ.Nc.ProgressBarUpdate, (ZZ => {
+        const fZ = (0, FZ.i)(ZZ);
+        (0, FZ.d)(fZ) && IZ.l.jI("progressBarUpdate", fZ, !0)
+      })), (0, SZ.n)(YZ.t, (ZZ => {
+        const fZ = (0, FZ.g)(YZ.t, ZZ);
+        fZ && IZ.l.jI("middleScreenBarInitiate", {
+          duration: fZ.Qa,
+          aa: fZ.aa,
+          horizBarRemOffset: fZ.sa
         }, !0)
-      })), (0, Pt.h)(Qt.Pc.RemoveMiddleScreenBar, (() => {
-        xt.g.Fx("middleScreenBarRemove")
-      })), (0, Pt.h)(zt.fb, (tt => {
-        const rt = (0, ot.e)(zt.fb, tt);
-        if (rt) {
-          var Bt;
-          const tt = rt.Rr ? null === (Bt = (0, gt.l)()) || void 0 === Bt ? void 0 : Bt.renderFrame.projectDirectionToScreenPos(rt.Rr) : void 0;
-          xt.g.Fx("sendHitmarker", {
-            mS: rt.mS,
-            screenPos: tt
+      })), (0, SZ.n)(JZ.Nc.RemoveMiddleScreenBar, (() => {
+        IZ.l.jI("middleScreenBarRemove")
+      })), (0, SZ.n)(YZ.ab, (ZZ => {
+        const fZ = (0, FZ.g)(YZ.ab, ZZ);
+        if (fZ) {
+          var QZ;
+          const ZZ = fZ.za ? null === (QZ = (0, pZ.h)()) || void 0 === QZ ? void 0 : QZ.renderFrame.projectDirectionToScreenPos(fZ.za) : void 0;
+          IZ.l.jI("sendHitmarker", {
+            qa: fZ.qa,
+            screenPos: ZZ
           }, !0)
         }
-      })), (0, Pt.h)(zt.nb, (tt => {
-        const rt = (0, ot.e)(zt.nb, tt);
-        if (rt) {
+      })), (0, SZ.n)(YZ.fb, (ZZ => {
+        const fZ = (0, FZ.g)(YZ.fb, ZZ);
+        if (fZ) {
           const {
-            id: tt,
-            position: Bt,
-            style: kt,
-            Pk: St,
-            yk: Nt
-          } = rt;
-          xt.g.Fx("setDirectionArrow", {
-            id: tt,
-            position: Bt,
-            style: kt,
-            text: et(St),
-            yk: Nt
+            id: ZZ,
+            position: QZ,
+            style: aZ,
+            vf: sZ,
+            hf: GZ
+          } = fZ;
+          IZ.l.jI("setDirectionArrow", {
+            id: ZZ,
+            position: QZ,
+            style: aZ,
+            text: TZ(sZ),
+            hf: GZ
           }, !0)
         }
-      })), (0, Pt.h)(zt.i, (tt => {
-        const rt = (0, ot.e)(zt.i, tt);
-        rt && xt.g.Fx("clearDirectionArrow", {
-          id: rt.id
+      })), (0, SZ.n)(YZ.c, (ZZ => {
+        const fZ = (0, FZ.g)(YZ.c, ZZ);
+        fZ && IZ.l.jI("clearDirectionArrow", {
+          id: fZ.id
         }, !0)
-      })), (0, Pt.h)(zt.s, (tt => {
-        const rt = (0, ot.e)(zt.s, tt);
-        rt && xt.g.Fx("flyingMiddleMessage", {
-          content: et(rt.aS),
-          sS: rt.sS,
-          CS: rt.CS
+      })), (0, SZ.n)(YZ.m, (ZZ => {
+        const fZ = (0, FZ.g)(YZ.m, ZZ);
+        fZ && IZ.l.jI("flyingMiddleMessage", {
+          content: TZ(fZ.mQ),
+          lQ: fZ.lQ,
+          xQ: fZ.xQ
         }, !0)
-      })), (0, Pt.h)(Qt.Pc.WorldVariation, (tt => {
-        const rt = (0, ot.f)(tt);
-        if ("string" === typeof rt) {
-          const tt = rt === Jt.f ? null : {
-            message: `Currently loaded as variation: ${rt}`,
+      })), (0, SZ.n)(JZ.Nc.WorldVariation, (ZZ => {
+        const fZ = (0, FZ.i)(ZZ);
+        if ("string" === typeof fZ) {
+          const ZZ = fZ === kZ.f ? null : {
+            message: `Currently loaded as variation: ${fZ}`,
             type: "Warning"
           };
-          xt.g.Fx("showPermanentBottomMessage", tt, !0)
+          IZ.l.jI("showPermanentBottomMessage", ZZ, !0)
         }
-      })), (0, Pt.h)(zt.L, (tt => {
-        const rt = (0, ot.e)(zt.L, tt);
-        rt && function(tt, rt) {
+      })), (0, SZ.n)(YZ.F, (ZZ => {
+        const fZ = (0, FZ.g)(YZ.F, ZZ);
+        fZ && function(ZZ, fZ) {
           const {
-            type: Bt,
-            params: kt
-          } = function(tt) {
-            const rt = tt.type;
+            type: QZ,
+            params: aZ
+          } = function(ZZ) {
+            const fZ = ZZ.type;
             return {
-              type: rt,
-              params: tt[rt]
+              type: fZ,
+              params: ZZ[fZ]
             }
-          }(rt), St = {
-            ...kt
+          }(fZ), sZ = {
+            ...aZ
           };
-          for (const Nt of At) St[Nt] && (St[Nt] = et(St[Nt]));
-          qt.e.queueQTE(tt, Bt, St).getResult().then((rt => {
-            var Bt;
-            "boolean" === typeof rt && (null === (Bt = (0, gt.l)()) || void 0 === Bt || Bt.send(lt.e.QteResponse, {
-              qteId: tt,
-              qteResponse: rt
+          for (const GZ of VZ) sZ[GZ] && (sZ[GZ] = TZ(sZ[GZ]));
+          DZ.b.queueQTE(ZZ, QZ, sZ).getResult().then((fZ => {
+            var QZ;
+            "boolean" === typeof fZ && (null === (QZ = (0, pZ.h)()) || void 0 === QZ || QZ.send(OZ.b.QteResponse, {
+              qteId: ZZ,
+              qteResponse: fZ
             }))
           }))
-        }(rt.id, rt.VN)
-      })), (0, Pt.h)(zt.bb, (tt => {
-        const rt = (0, ot.e)(zt.bb, tt);
-        "number" === typeof rt && qt.e.cancelQTE(rt)
-      })), (0, Pt.c)((() => {
-        qt.e.reset()
-      })), (0, Pt.e)((() => {
-        qt.e.reset()
-      })), (0, Pt.h)(Qt.Pc.EditItemCraftingRecipes, (tt => {
-        const rt = (0, ot.f)(tt);
-        (0, ot.c)(rt) && xt.g.Fx("craftingRecipesEdited", {
-          itemName: rt.craftingRecipeItemName,
-          recipesForItem: rt.recipesForItem
+        }(fZ.id, fZ.qQ)
+      })), (0, SZ.n)(YZ.T, (ZZ => {
+        const fZ = (0, FZ.g)(YZ.T, ZZ);
+        "number" === typeof fZ && DZ.b.cancelQTE(fZ)
+      })), (0, SZ.g)((() => {
+        DZ.b.reset()
+      })), (0, SZ.k)((() => {
+        DZ.b.reset()
+      })), (0, SZ.n)(JZ.Nc.EditItemCraftingRecipes, (ZZ => {
+        const fZ = (0, FZ.i)(ZZ);
+        (0, FZ.d)(fZ) && IZ.l.jI("craftingRecipesEdited", {
+          itemName: fZ.craftingRecipeItemName,
+          recipesForItem: fZ.recipesForItem
         })
-      })), (0, Pt.h)(zt._, (tt => {
-        const rt = (0, ot.e)(zt._, tt);
-        rt && xt.g.Fx("craftingRecipesEdited", {
-          itemName: rt.Ug,
+      })), (0, SZ.n)(YZ.S, (ZZ => {
+        const fZ = (0, FZ.g)(YZ.S, ZZ);
+        fZ && IZ.l.jI("craftingRecipesEdited", {
+          itemName: fZ.Ep,
           recipesForItem: []
         })
       })))
     }
-    var Gt = Bt(13);
-    const Rt = [{
+    var xZ = QZ(20);
+    const wZ = [{
       allowed: !1,
       movesFly: !1
     }, {
@@ -909,1919 +925,1919 @@ export const modules = {
       movesFly: !0
     }];
 
-    function Et(tt) {
-      return Ft.u.playerFlags(tt.api.apiView, 0)
+    function jZ(ZZ) {
+      return dZ.t.playerFlags(ZZ.api.apiView, 0)
     }
-    const tr = {
-        freeCamera: (0, Ot.d)((tt => () => {
-          const rt = tt.isSessionLive && 0 !== (Et(tt) & Ft.Hd.FreeCamMoves),
-            Bt = tt.freeCameraAllowed() && null === Gt.e.get("scriptedCameraFacing");
-          return Rt[(Bt ? 2 : 0) + (rt ? 1 : 0)]
-        }), Rt[0], (tt => (0, Nt.r)(tt)))
+    const BZ = {
+        freeCamera: (0, AZ.d)((ZZ => () => {
+          const fZ = ZZ.isSessionLive && 0 !== (jZ(ZZ) & dZ.Bd.FreeCamMoves),
+            QZ = ZZ.freeCameraAllowed() && null === xZ.e.get("scriptedCameraFacing");
+          return wZ[(QZ ? 2 : 0) + (fZ ? 1 : 0)]
+        }), wZ[0], (ZZ => (0, GZ.t)(ZZ)))
       },
-      rr = {
-        setFreeCameraMovesFly: tt => {
-          var rt;
-          null === (rt = (0, gt.l)()) || void 0 === rt || rt.setFreeCameraMovesFly(tt)
+      Zf = {
+        setFreeCameraMovesFly: ZZ => {
+          var fZ;
+          null === (fZ = (0, pZ.h)()) || void 0 === fZ || fZ.setFreeCameraMovesFly(ZZ)
         }
       },
-      Br = {
+      ff = {
         freeCameraPos: () => {
-          const tt = (0, gt.l)();
-          return null !== tt && void 0 !== tt && tt.isSessionLive && tt.renderFrame.hasView && 0 !== (Et(tt) & Ft.Hd.FreeCam) ? tt.renderFrame.cameraPosition : null
+          const ZZ = (0, pZ.h)();
+          return null !== ZZ && void 0 !== ZZ && ZZ.isSessionLive && ZZ.renderFrame.hasView && 0 !== (jZ(ZZ) & dZ.Bd.FreeCam) ? ZZ.renderFrame.cameraPosition : null
         }
       };
-    var kr = Bt(2542);
-    let Sr = !1,
-      Nr = !1;
+    var Qf = QZ(2611);
+    let af = !1,
+      sf = !1;
 
-    function gr() {
-      const tt = (0, gt.l)();
-      if (null === tt || void 0 === tt || !tt.isSessionLive) return void(Sr = !1);
-      const rt = 0 !== (Ft.u.playerFlags(tt.api.apiView, 0) & Ft.Hd.FreeCam);
-      rt !== Sr && (Sr = rt, function(tt) {
-        var rt, Bt;
-        const kt = (0, kr.j)(null !== (rt = null === (Bt = kr.t.toggleFreeCam) || void 0 === Bt ? void 0 : Bt[0]) && void 0 !== rt ? rt : null);
-        xt.g.Fx("showBottomMessage", {
-          message: `Free Camera ${tt?"Enabled":"Disabled"}${kt?` - Press ${kt} to toggle`:""}`,
+    function Gf() {
+      const ZZ = (0, pZ.h)();
+      if (null === ZZ || void 0 === ZZ || !ZZ.isSessionLive) return void(af = !1);
+      const fZ = 0 !== (dZ.t.playerFlags(ZZ.api.apiView, 0) & dZ.Bd.FreeCam);
+      fZ !== af && (af = fZ, function(ZZ) {
+        var fZ, QZ;
+        const aZ = (0, Qf.l)(null !== (fZ = null === (QZ = Qf.s.toggleFreeCam) || void 0 === QZ ? void 0 : QZ[0]) && void 0 !== fZ ? fZ : null);
+        IZ.l.jI("showBottomMessage", {
+          message: `Free Camera ${ZZ?"Enabled":"Disabled"}${aZ?` - Press ${aZ} to toggle`:""}`,
           timeoutLength: 2e3,
           type: "Warning"
         })
-      }(rt))
+      }(fZ))
     }
-    var Lr = Bt(155),
-      Yr = Bt(9991);
-    var Dr = Bt(44356),
-      dr = Bt(44027);
-    const xr = {
+    var pf = QZ(167),
+      yf = QZ(10260);
+    var rf = QZ(44878),
+      Nf = QZ(44504);
+    const gf = {
       interactPrompt: null,
       blockText: null,
       neededTool: null
     };
-    let nr = "off";
+    let If = "off";
 
-    function Ur(tt) {
-      var rt;
-      return null === tt ? null : {
-        label: null !== (rt = (0, Dr.e)(tt, "interactionPrompt")) && void 0 !== rt ? rt : null
+    function Cf(ZZ) {
+      var fZ;
+      return null === ZZ ? null : {
+        label: null !== (fZ = (0, rf.e)(ZZ, "interactionPrompt")) && void 0 !== fZ ? fZ : null
       }
     }
-    const Mr = new Map([
-      [Ft.wc.Open, {
-        label: Xt.open
+    const Kf = new Map([
+      [dZ.nc.Open, {
+        label: nZ.open
       }],
-      [Ft.wc.Close, {
-        label: Xt.close
+      [dZ.nc.Close, {
+        label: nZ.close
       }],
-      [Ft.wc.Milk, {
-        label: Xt.milk
+      [dZ.nc.Milk, {
+        label: nZ.milk
       }],
-      [Ft.wc.Shear, {
-        label: Xt.shear
+      [dZ.nc.Shear, {
+        label: nZ.shear
       }],
-      [Ft.wc.Tame, {
-        label: Xt.tame
+      [dZ.nc.Tame, {
+        label: nZ.tame
       }],
-      [Ft.wc.Feed, {
-        label: Xt.feed
+      [dZ.nc.Feed, {
+        label: nZ.feed
       }],
-      [Ft.wc.Ride, {
-        label: Xt.ride
+      [dZ.nc.Ride, {
+        label: nZ.ride
       }]
     ]);
-    class ir {
+    class vf {
       constructor() {
-        this.target = xr, this.Id = Ft.cd, this.optionName = null, this.pickaxe = new Kt
+        this.target = gf, this.ZI = dZ.Xc, this.optionName = null, this.pickaxe = new hZ
       }
-      read(tt) {
-        var rt;
-        const Bt = Ft.u.targetBlockId(tt.api.apiView, 0);
-        Bt !== this.Id && (this.Id = Bt, this.optionName = Bt === Ft.cd ? null : `${tt.tables.getMetaInfo(Bt).rootName}CrosshairText`);
-        const kt = null === this.optionName ? null : null !== (rt = tt.tables.getClientOption(this.optionName)) && void 0 !== rt ? rt : null;
-        this.pickaxe.update(function(tt, rt) {
-          var Bt, kt, St;
-          if (0 === (Ft.u.playerFlags(tt.api.apiView, 0) & Ft.Hd.Breaking) || rt === Ft.cd || 0 === rt) return null;
+      read(ZZ) {
+        var fZ;
+        const QZ = dZ.t.targetBlockId(ZZ.api.apiView, 0);
+        QZ !== this.ZI && (this.ZI = QZ, this.optionName = QZ === dZ.Xc ? null : `${ZZ.tables.getMetaInfo(QZ).rootName}CrosshairText`);
+        const aZ = null === this.optionName ? null : null !== (fZ = ZZ.tables.getClientOption(this.optionName)) && void 0 !== fZ ? fZ : null;
+        this.pickaxe.update(function(ZZ, fZ) {
+          var QZ, aZ, sZ;
+          if (0 === (dZ.t.playerFlags(ZZ.api.apiView, 0) & dZ.Bd.Breaking) || fZ === dZ.Xc || 0 === fZ) return null;
           const {
-            tables: Nt
-          } = tt;
-          if (!0 === Nt.getClientOption("creative")) return null;
-          const gt = Nt.nameOfId(rt),
-            Lt = null === (Bt = tt.items.held()) || void 0 === Bt ? void 0 : Bt.name,
-            Yt = null !== (kt = Nt.getItemStat(gt, "harvestLevel")) && void 0 !== kt ? kt : 0;
-          return (0, Lr.mc)({
-            blockHarvestType: Nt.getDefaultItemStat(gt, "harvestType"),
-            blockHarvestLevel: Nt.getDefaultItemStat(gt, "harvestLevel"),
-            harvestLevel: Yt,
-            heldToolType: void 0 === Lt ? void 0 : Nt.getDefaultItemStat(Lt, "harvests"),
-            heldToolLevel: void 0 === Lt ? void 0 : Nt.getDefaultItemStat(Lt, "level")
-          }) && null !== (St = Yr.h[Yt]) && void 0 !== St ? St : null
-        }(tt, Bt)), tt.watchPromptPick(nr);
-        const St = "touch" === nr ? function(tt) {
-          var rt;
-          const Bt = tt.interactLabel;
-          return Bt === Ft.wc.Entity ? Ur(tt.promptEntity) : Bt === Ft.wc.TameWith ? {
-            label: (kt = tt.tables.nameOfId(tt.interactIcon), [{
+            tables: GZ
+          } = ZZ;
+          if (!0 === GZ.getClientOption("creative")) return null;
+          const pZ = GZ.nameOfId(fZ),
+            yZ = null === (QZ = ZZ.items.held()) || void 0 === QZ ? void 0 : QZ.name,
+            rZ = null !== (aZ = GZ.getItemStat(pZ, "harvestLevel")) && void 0 !== aZ ? aZ : 0;
+          return (0, pf.uc)({
+            blockHarvestType: GZ.getDefaultItemStat(pZ, "harvestType"),
+            blockHarvestLevel: GZ.getDefaultItemStat(pZ, "harvestLevel"),
+            harvestLevel: rZ,
+            heldToolType: void 0 === yZ ? void 0 : GZ.getDefaultItemStat(yZ, "harvests"),
+            heldToolLevel: void 0 === yZ ? void 0 : GZ.getDefaultItemStat(yZ, "level")
+          }) && null !== (sZ = yf.h[rZ]) && void 0 !== sZ ? sZ : null
+        }(ZZ, QZ)), ZZ.watchPromptPick(If);
+        const sZ = "touch" === If ? function(ZZ) {
+          var fZ;
+          const QZ = ZZ.interactLabel;
+          return QZ === dZ.nc.Entity ? Cf(ZZ.promptEntity) : QZ === dZ.nc.TameWith ? {
+            label: (aZ = ZZ.tables.nameOfId(ZZ.interactIcon), [{
               translationKey: "touchKeys:tameWith"
             }, " ", {
-              icon: kt
+              icon: aZ
             }])
-          } : null !== (rt = Mr.get(Bt)) && void 0 !== rt ? rt : null;
-          var kt
-        }(tt) : Ur(tt.promptEntity);
-        return this.target = (0, nt.q)(this.target, {
-          interactPrompt: St,
-          blockText: kt,
+          } : null !== (fZ = Kf.get(QZ)) && void 0 !== fZ ? fZ : null;
+          var aZ
+        }(ZZ) : Cf(ZZ.promptEntity);
+        return this.target = (0, CZ.o)(this.target, {
+          interactPrompt: sZ,
+          blockText: aZ,
           neededTool: this.pickaxe.shown
         }), this.target
       }
     }
-    let Wr = null;
-    const fr = {
+    let uf = null;
+    const qf = {
         current: () => {
-          var tt, rt;
-          return null !== (tt = null === (rt = Wr) || void 0 === rt ? void 0 : rt.target) && void 0 !== tt ? tt : xr
+          var ZZ, fZ;
+          return null !== (ZZ = null === (fZ = uf) || void 0 === fZ ? void 0 : fZ.target) && void 0 !== ZZ ? ZZ : gf
         },
-        watch: tt => {
-          let rt = null;
-          const Bt = (0, Ot.g)((Bt => {
-            const kt = new ir;
-            rt = kt, Wr = kt;
-            let St = kt.read(Bt);
-            tt(St);
-            const gt = (0, Nt.u)((() => {
-              const rt = kt.read(Bt);
-              rt !== St && (St = rt, tt(rt))
+        watch: ZZ => {
+          let fZ = null;
+          const QZ = (0, AZ.g)((QZ => {
+            const aZ = new vf;
+            fZ = aZ, uf = aZ;
+            let sZ = aZ.read(QZ);
+            ZZ(sZ);
+            const pZ = (0, GZ.x)((() => {
+              const fZ = aZ.read(QZ);
+              fZ !== sZ && (sZ = fZ, ZZ(fZ))
             }));
             return () => {
-              gt(), Bt.watchPromptPick("off")
+              pZ(), QZ.watchPromptPick("off")
             }
           }));
           return () => {
-            Bt(), Wr === rt && (Wr = null)
+            QZ(), uf === fZ && (uf = null)
           }
         }
       },
-      Kr = new class {
+      zf = new class {
         constructor() {
-          let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-          this.shown = 0, this.lastReadAt = 0, this.breakingSince = 0, this.lastBreakingAt = Number.NEGATIVE_INFINITY, this.settleMs = void 0, this.settleMs = tt
+          let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+          this.shown = 0, this.lastReadAt = 0, this.breakingSince = 0, this.lastBreakingAt = Number.NEGATIVE_INFINITY, this.settleMs = void 0, this.settleMs = ZZ
         }
-        read(tt, rt, Bt) {
-          const kt = Math.max(this.lastReadAt, this.lastBreakingAt + 200),
-            St = Math.max(0, this.shown - Math.max(0, tt - kt) / 1500);
-          if (rt) {
-            tt - this.lastBreakingAt > 200 && (this.breakingSince = tt), this.lastBreakingAt = tt;
-            const rt = Math.min(1, Math.max(0, Bt));
-            this.shown = tt - this.breakingSince < this.settleMs ? Math.min(St, rt) : rt
-          } else this.shown = St;
-          return this.lastReadAt = tt, this.shown
+        read(ZZ, fZ, QZ) {
+          const aZ = Math.max(this.lastReadAt, this.lastBreakingAt + 200),
+            sZ = Math.max(0, this.shown - Math.max(0, ZZ - aZ) / 1500);
+          if (fZ) {
+            ZZ - this.lastBreakingAt > 200 && (this.breakingSince = ZZ), this.lastBreakingAt = ZZ;
+            const fZ = Math.min(1, Math.max(0, QZ));
+            this.shown = ZZ - this.breakingSince < this.settleMs ? Math.min(sZ, fZ) : fZ
+          } else this.shown = sZ;
+          return this.lastReadAt = ZZ, this.shown
         }
         reset() {
           this.shown = 0, this.lastBreakingAt = Number.NEGATIVE_INFINITY
         }
       }(100);
-    const Zr = {
-        health: Ut,
-        aura: Wt,
-        hotbar: dr.d.states.hotbar,
-        heldItemAim: dr.d.states.heldItemAim,
-        crouching: (0, Ot.d)((tt => function(tt) {
-          const rt = () => 0 !== (Ft.u.playerFlags(tt.apiView, 0) & Ft.Hd.Crouching);
+    const hf = {
+        health: KZ,
+        aura: qZ,
+        hotbar: Nf.c.states.hotbar,
+        heldItemAim: Nf.c.states.heldItemAim,
+        crouching: (0, AZ.d)((ZZ => function(ZZ) {
+          const fZ = () => 0 !== (dZ.t.playerFlags(ZZ.apiView, 0) & dZ.Bd.Crouching);
           return {
-            current: rt,
-            watch(tt) {
-              let Bt = rt();
-              return (0, Nt.r)((() => {
-                const kt = rt();
-                kt !== Bt && (Bt = kt, tt(kt))
+            current: fZ,
+            watch(ZZ) {
+              let QZ = fZ();
+              return (0, GZ.t)((() => {
+                const aZ = fZ();
+                aZ !== QZ && (QZ = aZ, ZZ(aZ))
               }))
             }
           }
-        }(tt.api).current), !1, (tt => (0, Nt.r)(tt))),
-        flight: (0, Ot.d)((tt => () => function(tt) {
-          const rt = Ft.u.playerFlags(tt.apiView, 0);
-          return it(0 !== (rt & Ft.Hd.CanFly), 0 !== (rt & Ft.Hd.Flying))
-        }(tt.api)), it(!1, !1), (tt => (0, Nt.r)(tt))),
-        gliderBoostFuel: (0, Ot.d)((tt => () => Ft.u.gliderBoostFuel(tt.api.apiView, 0)), 0, (tt => (0, Nt.r)(tt))),
-        crosshairTarget: fr
+        }(ZZ.api).current), !1, (ZZ => (0, GZ.t)(ZZ))),
+        flight: (0, AZ.d)((ZZ => () => function(ZZ) {
+          const fZ = dZ.t.playerFlags(ZZ.apiView, 0);
+          return uZ(0 !== (fZ & dZ.Bd.CanFly), 0 !== (fZ & dZ.Bd.Flying))
+        }(ZZ.api)), uZ(!1, !1), (ZZ => (0, GZ.t)(ZZ))),
+        gliderBoostFuel: (0, AZ.d)((ZZ => () => dZ.t.gliderBoostFuel(ZZ.api.apiView, 0)), 0, (ZZ => (0, GZ.t)(ZZ))),
+        crosshairTarget: qf
       },
-      Xr = {
-        hotbarSlotRequested: dr.d.events.hotbarSlotRequested,
-        hotbarScrolled: dr.d.events.hotbarScrolled,
-        numberKeyPressed: dr.d.events.numberKeyPressed,
-        shotDamageToShow: (Qr = tt => !0 === (0, Dr.e)(tt, "showDamageAmounts"), {
-          watch: tt => (0, xt.j)("shotPlayer", (rt => {
+      of = {
+        hotbarSlotRequested: Nf.c.events.hotbarSlotRequested,
+        hotbarScrolled: Nf.c.events.hotbarScrolled,
+        numberKeyPressed: Nf.c.events.numberKeyPressed,
+        shotDamageToShow: (nf = ZZ => !0 === (0, rf.e)(ZZ, "showDamageAmounts"), {
+          watch: ZZ => (0, IZ.p)("shotPlayer", (fZ => {
             let {
-              playerId: Bt,
-              damage: kt,
-              wasCrit: St,
-              distance: Nt
-            } = rt;
-            Qr(Bt) && tt({
-              damage: kt,
-              wasCrit: St,
-              distance: Nt
+              playerId: QZ,
+              damage: aZ,
+              wasCrit: sZ,
+              distance: GZ
+            } = fZ;
+            nf(QZ) && ZZ({
+              damage: aZ,
+              wasCrit: sZ,
+              distance: GZ
             })
           }))
         })
       };
-    var Qr;
-    const wr = {
-        selectHotbarSlot: dr.d.commands.selectHotbarSlot,
-        setCrosshairInteractPrompt: tt => {
-          nr = tt
+    var nf;
+    const Jf = {
+        selectHotbarSlot: Nf.c.commands.selectHotbarSlot,
+        setCrosshairInteractPrompt: ZZ => {
+          If = ZZ
         }
       },
-      hr = {
+      bf = {
         momentumFrac: function() {
-          var tt, rt, Bt;
-          const kt = (0, gt.l)(),
-            St = null === kt || void 0 === kt || null === (tt = kt.items.held()) || void 0 === tt || null === (rt = tt.attributes) || void 0 === rt || null === (Bt = rt.customAttributes) || void 0 === Bt ? void 0 : Bt.enchantments;
-          if (null === kt || null === St || void 0 === St || !St.Momentum) return Kr.reset(), 0;
-          const Nt = kt.api.apiView,
-            Lt = 0 !== (Ft.u.playerFlags(Nt, 0) & Ft.Hd.Breaking);
-          return Kr.read(performance.now(), Lt, Ft.u.momentumFrac(Nt, 0))
+          var ZZ, fZ, QZ;
+          const aZ = (0, pZ.h)(),
+            sZ = null === aZ || void 0 === aZ || null === (ZZ = aZ.items.held()) || void 0 === ZZ || null === (fZ = ZZ.attributes) || void 0 === fZ || null === (QZ = fZ.customAttributes) || void 0 === QZ ? void 0 : QZ.enchantments;
+          if (null === aZ || null === sZ || void 0 === sZ || !sZ.Momentum) return zf.reset(), 0;
+          const GZ = aZ.api.apiView,
+            yZ = 0 !== (dZ.t.playerFlags(GZ, 0) & dZ.Bd.Breaking);
+          return zf.read(performance.now(), yZ, dZ.t.momentumFrac(GZ, 0))
         }
       };
-    var Or = Bt(43982);
-    const jr = {
-      lobbyManage(tt) {
-        var rt;
-        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.LobbyManage, tt)
+    var Af = QZ(44460);
+    const Wf = {
+      lobbyManage(ZZ) {
+        var fZ;
+        null === (fZ = (0, pZ.h)()) || void 0 === fZ || fZ.send(OZ.b.LobbyManage, ZZ)
       }
     };
-    var Pr = Bt(799),
-      cr = Bt(42306),
-      br = Bt(13192),
-      mr = Bt(2127),
-      yr = Bt(4381),
-      Fr = Bt(8100);
-    let pr = !1;
+    var Sf = QZ(764),
+      Lf = QZ(42760),
+      ef = QZ(13432),
+      Mf = QZ(2126),
+      Xf = QZ(4543),
+      df = QZ(8389);
+    let Ef = !1;
 
-    function ar(tt) {
-      pr = tt
+    function tf(ZZ) {
+      Ef = ZZ
     }
 
-    function sr() {
-      "inGame" !== Gt.e.get("gameState") || (0, mr.s)() || xt.g.Fx("ctrlCrouchWithoutFullscreen")
+    function Hf() {
+      "inGame" !== xZ.e.get("gameState") || (0, Mf.o)() || IZ.l.jI("ctrlCrouchWithoutFullscreen")
     }
-    let Cr = !1;
-    const Vr = {
+    let Pf = !1;
+    const Uf = {
         OpenEmoteWheel: () => {
-          ar(!0), Cr = !0, queueMicrotask((() => {
-            Cr && (Cr = !1, xt.g.Fx("requestEmoteWheelHoldOpen"))
+          tf(!0), Pf = !0, queueMicrotask((() => {
+            Pf && (Pf = !1, IZ.l.jI("requestEmoteWheelHoldOpen"))
           }))
         },
         ToggleFullCoordinateOverlay: () => {
-          xt.g.Fx("toggleFullCoordinateOverlay")
+          IZ.l.jI("toggleFullCoordinateOverlay")
         },
         KeyYPressed: () => {
-          (0, cr.c)() || xt.g.Fx("YKeyPressed")
+          (0, Lf.d)() || IZ.l.jI("YKeyPressed")
         },
         KeyXPressed: () => {
-          (0, cr.c)() || xt.g.Fx("XKeyPressed")
+          (0, Lf.d)() || IZ.l.jI("XKeyPressed")
         },
-        CtrlCrouch: sr,
+        CtrlCrouch: Hf,
         "primary-fire": () => {
-          xt.g.Fx("mouseState", {
-            nd: Pr.d.DownFirePrimary,
+          IZ.l.jI("mouseState", {
+            UI: Sf.e.DownFirePrimary,
             isDown: !0
           })
         },
         "alt-fire": () => {
-          xt.g.Fx("mouseState", {
-            nd: Pr.d.DownFireSecondary,
+          IZ.l.jI("mouseState", {
+            UI: Sf.e.DownFireSecondary,
             isDown: !0
           })
         },
         TouchHold: () => {
-          xt.g.Fx("mouseState", {
-            nd: Pr.d.TouchDownLong,
+          IZ.l.jI("mouseState", {
+            UI: Sf.e.TouchDownLong,
             isDown: !0
           })
         }
       },
-      Tr = {
+      kf = {
         OpenEmoteWheel: () => {
-          ar(!1), Cr ? (Cr = !1, (0, br.c)() || xt.g.Fx("requestEmoteWheelHoldOpen")) : xt.g.Fx("requestEmoteWheelHoldRelease")
+          tf(!1), Pf ? (Pf = !1, (0, ef.e)() || IZ.l.jI("requestEmoteWheelHoldOpen")) : IZ.l.jI("requestEmoteWheelHoldRelease")
         },
-        CtrlCrouch: sr,
+        CtrlCrouch: Hf,
         "primary-fire": () => {
-          xt.g.Fx("mouseState", {
-            nd: Pr.d.UpFirePrimary,
+          IZ.l.jI("mouseState", {
+            UI: Sf.e.UpFirePrimary,
             isDown: !1
           })
         },
         "alt-fire": () => {
-          xt.g.Fx("mouseState", {
-            nd: Pr.d.UpFireSecondary,
+          IZ.l.jI("mouseState", {
+            UI: Sf.e.UpFireSecondary,
             isDown: !1
           })
         },
         TouchDig: () => {
-          xt.g.Fx("mouseState", {
-            nd: Pr.d.UpFirePrimary,
+          IZ.l.jI("mouseState", {
+            UI: Sf.e.UpFirePrimary,
             isDown: !1
           })
         }
       };
-    let ur = !1;
+    let Vf = !1;
 
-    function Jr() {
-      ur || (ur = !0, (0, Fr.g)((tt => {
-        if ((0, St.d)()) return;
-        const rt = (0, Fr.f)(tt) ? "primary-fire" : tt.action;
-        var Bt;
-        if (tt.down) {
-          if (0 === (tt.flags & yr.e.Synthetic)) {
-            var kt;
-            null === (kt = Vr[rt]) || void 0 === kt || kt.call(Vr)
+    function Df() {
+      Vf || (Vf = !0, (0, df.h)((ZZ => {
+        if ((0, sZ.c)()) return;
+        const fZ = (0, df.d)(ZZ) ? "primary-fire" : ZZ.action;
+        var QZ;
+        if (ZZ.down) {
+          if (0 === (ZZ.flags & Xf.e.Synthetic)) {
+            var aZ;
+            null === (aZ = Uf[fZ]) || void 0 === aZ || aZ.call(Uf)
           }
-        } else null === (Bt = Tr[rt]) || void 0 === Bt || Bt.call(Tr)
+        } else null === (QZ = kf[fZ]) || void 0 === QZ || QZ.call(kf)
       })))
     }
-    var Ar = Bt(471),
-      qr = Bt(1316),
-      zr = Bt(112),
-      lr = Bt(4468),
-      or = Bt(31),
-      er = Bt(44170),
-      Hr = Bt(44358),
-      vr = Bt(1759),
-      Ir = Bt(4403);
-    let Gr = !1;
-    const Rr = {
-      sendCodeCollab(tt) {
-        var rt;
-        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.CodeCollab, (0, lt.q)(tt), (0, Ir.h)(tt))
+    var Yf = QZ(481),
+      Of = QZ(1364),
+      Ff = QZ(116),
+      Tf = QZ(4618),
+      Rf = QZ(34),
+      mf = QZ(44646),
+      lf = QZ(44882),
+      xf = QZ(1756),
+      wf = QZ(4565);
+    let jf = !1;
+    const Bf = {
+      sendCodeCollab(ZZ) {
+        var fZ;
+        null === (fZ = (0, pZ.h)()) || void 0 === fZ || fZ.send(OZ.b.CodeCollab, (0, OZ.n)(ZZ), (0, wf.h)(ZZ))
       }
     };
-    var Er = Bt(4481),
-      tB = Bt(13071);
-    let rB = null,
-      BB = !1,
-      kB = null;
+    var ZQ = QZ(4636),
+      fQ = QZ(13329);
+    let QQ = null,
+      aQ = !1,
+      sQ = null;
 
-    function SB() {
-      return "inGame" === Gt.e.get("gameState") && !(0, cr.c)()
+    function GQ() {
+      return "inGame" === xZ.e.get("gameState") && !(0, Lf.d)()
     }
-    const NB = {
-        OpenInventory: tt => {
-          (0, mr.H)(tt, "inventory", (0, Or.n)())
+    const pQ = {
+        OpenInventory: ZZ => {
+          (0, Mf.C)(ZZ, "inventory", (0, Af.k)())
         },
-        OpenShop: tt => {
-          rB && SB() && (0, mr.O)(tt, Ar.j.SHOP, !rB.shopIsEmpty(Dt.c.get("shopInfo")))
+        OpenShop: ZZ => {
+          QQ && GQ() && (0, Mf.H)(ZZ, Yf.s.SHOP, !QQ.shopIsEmpty(NZ.c.get("shopInfo")))
         },
-        OpenLobbyLeaderboard: tt => {
-          var rt, Bt;
-          SB() && (0, mr.S)(tt, (0, Er.e)({
-            lobbyLeaderboardInfo: Dt.c.get("lobbyLeaderboardInfo"),
-            lobbyManage: Dt.c.get("lobbyManage")
-          }), null !== (rt = null === (Bt = rB) || void 0 === Bt ? void 0 : Bt.getClientGameLeaderboardKey()) && void 0 !== rt ? rt : null)
+        OpenLobbyLeaderboard: ZZ => {
+          var fZ, QZ;
+          GQ() && (0, Mf.K)(ZZ, (0, ZQ.b)({
+            lobbyLeaderboardInfo: NZ.c.get("lobbyLeaderboardInfo"),
+            lobbyManage: NZ.c.get("lobbyManage")
+          }), null !== (fZ = null === (QZ = QQ) || void 0 === QZ ? void 0 : QZ.getClientGameLeaderboardKey()) && void 0 !== fZ ? fZ : null)
         },
-        OpenTasksAndLeaderboard: tt => {
-          var rt;
-          const Bt = null === (rt = rB) || void 0 === rt ? void 0 : rt.getClientGameMapKey();
-          Bt ? (0, mr.W)(tt, !0, Bt) : (0, mr.H)(tt, "retentionFeatures", !(!Dt.c.get("_tasks") && !Dt.c.get("_availableLeaderboards")))
+        OpenTasksAndLeaderboard: ZZ => {
+          var fZ;
+          const QZ = null === (fZ = QQ) || void 0 === fZ ? void 0 : fZ.getClientGameMapKey();
+          QZ ? (0, Mf.N)(ZZ, !0, QZ) : (0, Mf.C)(ZZ, "retentionFeatures", !(!NZ.c.get("_tasks") && !NZ.c.get("_availableLeaderboards")))
         },
-        OpenInviteLink: lr.f,
-        OpenCodeEditor: tt => {
-          SB() && function(tt) {
-            const rt = (0, gt.l)(),
-              Bt = null !== rt && void 0 !== rt && rt.isSessionLive ? rt.api : null,
-              kt = Bt ? Bt.wZ(Bt.localId) : null;
-            (0, mr.X)(tt, null !== kt && (0, Ir.f)((0, vr.b)()), (() => {
-              (0, Ir.l)(kt, "key")
+        OpenInviteLink: Tf.d,
+        OpenCodeEditor: ZZ => {
+          GQ() && function(ZZ) {
+            const fZ = (0, pZ.h)(),
+              QZ = null !== fZ && void 0 !== fZ && fZ.isSessionLive ? fZ.api : null,
+              aZ = QZ ? QZ.eW(QZ.localId) : null;
+            (0, Mf.Q)(ZZ, null !== aZ && (0, wf.d)((0, xf.e)()), (() => {
+              (0, wf.r)(aZ, "key")
             }))
-          }(tt)
+          }(ZZ)
         },
         HideUi: () => {
-          xt.g.Fx("showUi", !1)
+          IZ.l.jI("showUi", !1)
         }
       },
-      gB = {
+      yQ = {
         HideUi: () => {
-          xt.g.Fx("showUi", !0)
+          IZ.l.jI("showUi", !0)
         }
       };
 
-    function LB() {
-      BB || (BB = !0, Bt.e(229).then((() => Bt(65081))).then((tt => {
-        rB = tt
-      }), (tt => {
-        console.error("[bloxd-wasm-client] the menu keys' checks did not load", tt)
-      })), (0, er.F)((tt => {
-        tt || !(0, er.k)() || (0, zr.isMobile)() || !or.i.getItem("disableFullscreen") || (0, mr.s)() || (qr.g.openEscMenu(), (0, Hr.g)())
-      })), (0, Fr.g)((tt => {
+    function rQ() {
+      aQ || (aQ = !0, QZ.e(230).then((() => QZ(65924))).then((ZZ => {
+        QQ = ZZ
+      }), (ZZ => {
+        console.error("[bloxd-wasm-client] the menu keys' checks did not load", ZZ)
+      })), (0, mf.L)((ZZ => {
+        ZZ || !(0, mf.l)() || (0, Ff.isMobile)() || !Rf.j.getItem("disableFullscreen") || (0, Mf.o)() || (Of.f.openEscMenu(), (0, lf.i)())
+      })), (0, df.h)((ZZ => {
         let {
-          action: rt,
-          down: Bt,
-          press: kt
-        } = tt;
-        var Nt, gt;
-        (0, St.d)() || (Bt ? null === (Nt = NB[rt]) || void 0 === Nt || Nt.call(NB, function(tt) {
-          var rt;
-          if (0 === tt || (null === (rt = kB) || void 0 === rt ? void 0 : rt.press) !== tt) {
-            const rt = {
-              press: tt,
-              event: (0, tB.b)("inputAction")
+          action: fZ,
+          down: QZ,
+          press: aZ
+        } = ZZ;
+        var GZ, pZ;
+        (0, sZ.c)() || (QZ ? null === (GZ = pQ[fZ]) || void 0 === GZ || GZ.call(pQ, function(ZZ) {
+          var fZ;
+          if (0 === ZZ || (null === (fZ = sQ) || void 0 === fZ ? void 0 : fZ.press) !== ZZ) {
+            const fZ = {
+              press: ZZ,
+              event: (0, fQ.e)("inputAction")
             };
-            kB = rt, queueMicrotask((() => {
-              kB === rt && (kB = null)
+            sQ = fZ, queueMicrotask((() => {
+              sQ === fZ && (sQ = null)
             }))
           }
-          return kB.event
-        }(kt)) : null === (gt = gB[rt]) || void 0 === gt || gt.call(gB))
+          return sQ.event
+        }(aZ)) : null === (pZ = yQ[fZ]) || void 0 === pZ || pZ.call(yQ))
       })))
     }
 
-    function YB(tt) {
+    function NQ(ZZ) {
       let {
-        taskId: rt,
-        progress: Bt
-      } = tt;
-      const kt = Dt.c.get("_tasks");
-      null !== kt && void 0 !== kt && kt[rt] && Dt.c.apply({
+        taskId: fZ,
+        progress: QZ
+      } = ZZ;
+      const aZ = NZ.c.get("_tasks");
+      null !== aZ && void 0 !== aZ && aZ[fZ] && NZ.c.apply({
         _tasks: {
-          ...kt,
-          [rt]: {
-            ...kt[rt],
-            progress: Bt
+          ...aZ,
+          [fZ]: {
+            ...aZ[fZ],
+            progress: QZ
           }
         }
       })
     }
-    xt.g.subscribe("clientTaskProgress", (tt => {
-      YB(tt)
+    IZ.l.subscribe("clientTaskProgress", (ZZ => {
+      NQ(ZZ)
     }));
-    var DB = Bt(778),
-      dB = Bt(131),
-      xB = Bt(1745),
-      nB = Bt(1977),
-      UB = Bt(42292);
-    var MB = Bt(1781),
-      iB = Bt(1518);
-    const WB = new Map;
+    var gQ = QZ(746),
+      IQ = QZ(137),
+      CQ = QZ(1743),
+      KQ = QZ(1970),
+      vQ = QZ(42741);
+    var uQ = QZ(1782),
+      qQ = QZ(1571);
+    const zQ = new Map;
 
-    function fB() {
-      xt.g.Fx("clearUiRequests");
-      for (const tt of WB.values()) tt.tearDownNotification();
-      WB.clear()
+    function hQ() {
+      IZ.l.jI("clearUiRequests");
+      for (const ZZ of zQ.values()) ZZ.tearDownNotification();
+      zQ.clear()
     }
-    const KB = {
-      completeTask(tt) {
-        var rt;
-        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.CompleteTask, (0, lt.r)(tt))
+    const oQ = {
+      completeTask(ZZ) {
+        var fZ;
+        null === (fZ = (0, pZ.h)()) || void 0 === fZ || fZ.send(OZ.b.CompleteTask, (0, OZ.r)(ZZ))
       },
-      setServerCookie(tt) {
-        var rt;
+      setServerCookie(ZZ) {
+        var fZ;
         let {
-          key: Bt,
-          value: kt
-        } = tt;
-        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.GeneralCookieSet, (0, lt.z)({
-          RY: Bt,
-          EY: kt
+          key: QZ,
+          value: aZ
+        } = ZZ;
+        null === (fZ = (0, pZ.h)()) || void 0 === fZ || fZ.send(OZ.b.GeneralCookieSet, (0, OZ.C)({
+          YI: QZ,
+          OI: aZ
         }))
       },
-      achievementRequest(tt) {
-        var rt;
-        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.AchievementRequest, (0, lt.g)(JSON.stringify(tt)))
+      achievementRequest(ZZ) {
+        var fZ;
+        null === (fZ = (0, pZ.h)()) || void 0 === fZ || fZ.send(OZ.b.AchievementRequest, (0, OZ.c)(JSON.stringify(ZZ)))
       },
-      answerUiRequest(tt) {
-        var rt;
+      answerUiRequest(ZZ) {
+        var fZ;
         let {
-          id: Bt,
-          accepted: kt
-        } = tt;
-        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.UiRequestResp, (0, lt.eb)({
-          hd: Bt,
-          Od: kt,
-          jd: 5
+          id: QZ,
+          accepted: aZ
+        } = ZZ;
+        null === (fZ = (0, pZ.h)()) || void 0 === fZ || fZ.send(OZ.b.UiRequestResp, (0, OZ.X)({
+          fI: QZ,
+          QI: aZ,
+          aI: 5
         }))
       },
-      chooseRewardedAd(tt) {
-        var rt;
+      chooseRewardedAd(ZZ) {
+        var fZ;
         let {
-          id: Bt,
-          accepted: kt
-        } = tt;
-        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.UiRequestResponded, (0, lt.ab)({
-          id: Bt,
-          accepted: kt
+          id: QZ,
+          accepted: aZ
+        } = ZZ;
+        null === (fZ = (0, pZ.h)()) || void 0 === fZ || fZ.send(OZ.b.UiRequestResponded, (0, OZ.V)({
+          id: QZ,
+          accepted: aZ
         }))
       },
-      answerCreatorPurchase(tt) {
-        var rt;
-        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.CreatorPurchaseAnswer, (0, lt.t)(tt))
+      answerCreatorPurchase(ZZ) {
+        var fZ;
+        null === (fZ = (0, pZ.h)()) || void 0 === fZ || fZ.send(OZ.b.CreatorPurchaseAnswer, (0, OZ.t)(ZZ))
       },
-      requestLeaderboard(tt) {
-        var rt;
+      requestLeaderboard(ZZ) {
+        var fZ;
         let {
-          category: Bt,
-          timeframe: kt,
-          seeTop: St
-        } = tt;
-        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.LeaderboardRequest, {
-          category: Bt,
-          timeframe: kt,
-          seeTop: St
+          category: QZ,
+          timeframe: aZ,
+          seeTop: sZ
+        } = ZZ;
+        null === (fZ = (0, pZ.h)()) || void 0 === fZ || fZ.send(OZ.b.LeaderboardRequest, {
+          category: QZ,
+          timeframe: aZ,
+          seeTop: sZ
         })
       }
     };
-    let ZB = !1;
+    let nQ = !1;
 
-    function XB() {
-      ZB || (ZB = !0, (0, Pt.h)(zt.q, (tt => {
-        const rt = (0, ot.e)(zt.q, tt);
-        "string" === typeof rt && Promise.resolve().then((() => Bt(5375))).then((tt => {
+    function JQ() {
+      nQ || (nQ = !0, (0, SZ.n)(YZ.g, (ZZ => {
+        const fZ = (0, FZ.g)(YZ.g, ZZ);
+        "string" === typeof fZ && Promise.resolve().then((() => QZ(5071))).then((ZZ => {
           let {
-            onCosmeticPackGranted: Bt
-          } = tt;
-          Bt(rt)
+            onCosmeticPackGranted: QZ
+          } = ZZ;
+          QZ(fZ)
         }))
-      })), (0, Pt.h)(zt.jb, (tt => {
-        const rt = (0, ot.e)(zt.jb, tt);
-        "number" === typeof rt && xt.g.Fx("serverUpdating", Date.now() + rt, !0)
-      })), (0, Pt.h)(zt.K, (tt => {
-        const rt = (0, ot.e)(zt.K, tt);
-        if ((0, ot.c)(rt)) {
+      })), (0, SZ.n)(YZ.eb, (ZZ => {
+        const fZ = (0, FZ.g)(YZ.eb, ZZ);
+        "number" === typeof fZ && IZ.l.jI("serverUpdating", Date.now() + fZ, !0)
+      })), (0, SZ.n)(YZ.D, (ZZ => {
+        const fZ = (0, FZ.g)(YZ.D, ZZ);
+        if ((0, FZ.d)(fZ)) {
           const {
-            Ot: tt,
-            jt: Bt
-          } = rt;
-          ! function(tt) {
+            HG: ZZ,
+            PG: QZ
+          } = fZ;
+          ! function(ZZ) {
             let {
-              Ot: rt,
-              jt: Bt
-            } = tt;
-            const kt = null !== rt && void 0 !== rt ? rt : (0, vr.b)().gameNameWithVariation;
-            (0, DB.y)(kt) && ((0, UB.k)(), (0, xB.nb)((() => {
-              console.log("Received matchmaking order from game server to game", rt), (0, Gt.i)("inGameReplay"), (0, nB.navigatePreserveSearch)((0, dB.c)(kt, null !== Bt && void 0 !== Bt ? Bt : void 0))
+              HG: fZ,
+              PG: QZ
+            } = ZZ;
+            const aZ = null !== fZ && void 0 !== fZ ? fZ : (0, xf.e)().gameNameWithVariation;
+            (0, gQ.C)(aZ) && ((0, vQ.m)(), (0, CQ.db)((() => {
+              console.log("Received matchmaking order from game server to game", fZ), (0, xZ.m)("inGameReplay"), (0, KQ.navigatePreserveSearch)((0, IQ.d)(aZ, null !== QZ && void 0 !== QZ ? QZ : void 0))
             }), "video_start"))
           }({
-            Ot: "string" === typeof tt ? tt : null,
-            jt: "string" === typeof Bt ? Bt : null
+            HG: "string" === typeof ZZ ? ZZ : null,
+            PG: "string" === typeof QZ ? QZ : null
           })
         }
-      })), (0, Pt.h)(Qt.Pc.NewUiRequest, (tt => {
-        const rt = (0, ot.f)(tt);
-        (0, ot.c)(rt) && "number" === typeof rt.id && (0, ot.c)(rt.clientParameters) && function(tt, rt) {
-          xt.g.Fx("newUiRequest", {
-            id: tt,
-            clientParameters: rt
+      })), (0, SZ.n)(JZ.Nc.NewUiRequest, (ZZ => {
+        const fZ = (0, FZ.i)(ZZ);
+        (0, FZ.d)(fZ) && "number" === typeof fZ.id && (0, FZ.d)(fZ.clientParameters) && function(ZZ, fZ) {
+          IZ.l.jI("newUiRequest", {
+            id: ZZ,
+            clientParameters: fZ
           }, !0)
-        }(rt.id, rt.clientParameters)
-      })), (0, Pt.h)(zt.cb, (tt => {
-        const rt = (0, ot.e)(zt.cb, tt);
-        "number" === typeof rt && function(tt) {
-          xt.g.Fx("removeUiRequest", tt, !0);
-          const rt = WB.get(tt);
-          rt && (rt.tearDownNotification(), WB.delete(tt))
-        }(rt)
-      })), (0, Pt.e)(fB), (0, Pt.h)(Qt.Pc.UiRequestPopup, (tt => {
-        const rt = (0, ot.f)(tt);
-        if ((0, ot.c)(rt) && "number" === typeof rt.id && ("string" === typeof rt.text || (0, ot.c)(rt.text) && "string" === typeof rt.text.translationKey)) {
-          const tt = rt.id;
-          ! function(tt, rt, Bt, St) {
-            const Nt = "string" === typeof rt ? {
-                translationKey: rt
-              } : rt,
-              gt = MB.NotificationProvider.showPromptPopup({
-                title: Nt.translationKey,
+        }(fZ.id, fZ.clientParameters)
+      })), (0, SZ.n)(YZ.X, (ZZ => {
+        const fZ = (0, FZ.g)(YZ.X, ZZ);
+        "number" === typeof fZ && function(ZZ) {
+          IZ.l.jI("removeUiRequest", ZZ, !0);
+          const fZ = zQ.get(ZZ);
+          fZ && (fZ.tearDownNotification(), zQ.delete(ZZ))
+        }(fZ)
+      })), (0, SZ.k)(hQ), (0, SZ.n)(JZ.Nc.UiRequestPopup, (ZZ => {
+        const fZ = (0, FZ.i)(ZZ);
+        if ((0, FZ.d)(fZ) && "number" === typeof fZ.id && ("string" === typeof fZ.text || (0, FZ.d)(fZ.text) && "string" === typeof fZ.text.translationKey)) {
+          const ZZ = fZ.id;
+          ! function(ZZ, fZ, QZ, sZ) {
+            const GZ = "string" === typeof fZ ? {
+                translationKey: fZ
+              } : fZ,
+              pZ = uQ.NotificationProvider.showPromptPopup({
+                title: GZ.translationKey,
                 textOpts: {
-                  title: (0, iB.i)(Nt.params, kt.gameBridge.latest("hiddenPlayerNames"))
+                  title: (0, qQ.k)(GZ.params, aZ.gameBridge.latest("hiddenPlayerNames"))
                 },
                 confirmText: "general:yes",
                 cancelText: "general:no",
-                tone: Bt ? "destructive" : "default",
+                tone: QZ ? "destructive" : "default",
                 unlockPointerKey: "uiRequestPopup"
               });
-            WB.set(tt, gt), gt.getResult().then((rt => {
-              WB.delete(tt), "notificationTornDown" !== rt && St(rt)
+            zQ.set(ZZ, pZ), pZ.getResult().then((fZ => {
+              zQ.delete(ZZ), "notificationTornDown" !== fZ && sZ(fZ)
             }))
-          }(tt, rt.text, !0 === rt.destructive, (rt => {
-            KB.answerUiRequest({
-              id: tt,
-              accepted: rt
+          }(ZZ, fZ.text, !0 === fZ.destructive, (fZ => {
+            oQ.answerUiRequest({
+              id: ZZ,
+              accepted: fZ
             })
           }))
         }
-      })), (0, Pt.h)(Qt.Pc.TopRightHelper, (tt => {
-        const rt = (0, ot.f)(tt);
-        void 0 !== rt && xt.g.Fx("TopRightHelper", rt, !0)
-      })), (0, Pt.h)(Qt.Pc.TaskProgress, (tt => {
-        const rt = (0, ot.f)(tt);
-        (0, ot.c)(rt) && "string" === typeof rt.taskId && "number" === typeof rt.progress && YB({
-          taskId: rt.taskId,
-          progress: rt.progress
+      })), (0, SZ.n)(JZ.Nc.TopRightHelper, (ZZ => {
+        const fZ = (0, FZ.i)(ZZ);
+        void 0 !== fZ && IZ.l.jI("TopRightHelper", fZ, !0)
+      })), (0, SZ.n)(JZ.Nc.TaskProgress, (ZZ => {
+        const fZ = (0, FZ.i)(ZZ);
+        (0, FZ.d)(fZ) && "string" === typeof fZ.taskId && "number" === typeof fZ.progress && NQ({
+          taskId: fZ.taskId,
+          progress: fZ.progress
         })
       })))
     }
-    const QB = yt.h.NM / 2,
-      wB = [QB, -QB, -QB, -QB, QB, QB, -QB, QB],
-      hB = [0, 0, 0];
+    const cQ = XZ.h.uv / 2,
+      bQ = [cQ, -cQ, -cQ, -cQ, cQ, cQ, -cQ, cQ],
+      AQ = [0, 0, 0];
 
-    function OB(tt, rt, Bt) {
-      for (let kt = 0; kt < tt.length; kt += 2)
-        if (tt[kt] === rt && tt[kt + 1] === Bt) return !0;
+    function WQ(ZZ, fZ, QZ) {
+      for (let aZ = 0; aZ < ZZ.length; aZ += 2)
+        if (ZZ[aZ] === fZ && ZZ[aZ + 1] === QZ) return !0;
       return !1
     }
-    const jB = {
+    const SQ = {
       blocksStandingOn: function() {
-        const tt = (0, gt.l)();
-        if (null === tt) return [];
+        const ZZ = (0, pZ.h)();
+        if (null === ZZ) return [];
         const {
-          api: rt,
-          chunks: Bt,
-          tables: kt
-        } = tt;
-        if (!rt.readPosition(rt.localId, hB)) return [];
-        const [St, Nt, Lt] = hB, Yt = Math.ceil(Nt) - 1, Dt = [], dt = [];
-        for (let gt = 0; gt < wB.length; gt += 2) {
-          const tt = St + wB[gt],
-            rt = Lt + wB[gt + 1];
-          if (Number.isInteger(tt) || Number.isInteger(rt)) continue;
-          const Nt = Math.floor(tt),
-            xt = Math.floor(rt);
-          if (OB(dt, Nt, xt)) continue;
-          const nt = Bt.Id(Nt, Yt, xt);
-          kt.isSolidBlockId(nt) && (dt.push(Nt, xt), Dt.push(kt.nameOfId(nt)))
+          api: fZ,
+          chunks: QZ,
+          tables: aZ
+        } = ZZ;
+        if (!fZ.readPosition(fZ.localId, AQ)) return [];
+        const [sZ, GZ, yZ] = AQ, rZ = Math.ceil(GZ) - 1, NZ = [], gZ = [];
+        for (let pZ = 0; pZ < bQ.length; pZ += 2) {
+          const ZZ = sZ + bQ[pZ],
+            fZ = yZ + bQ[pZ + 1];
+          if (Number.isInteger(ZZ) || Number.isInteger(fZ)) continue;
+          const GZ = Math.floor(ZZ),
+            IZ = Math.floor(fZ);
+          if (WQ(gZ, GZ, IZ)) continue;
+          const CZ = QZ.ZI(GZ, rZ, IZ);
+          aZ.isSolidBlockId(CZ) && (gZ.push(GZ, IZ), NZ.push(aZ.nameOfId(CZ)))
         }
-        return Dt
+        return NZ
       },
       dropAhead: function() {
-        const tt = (0, gt.l)();
-        return null !== tt && 0 !== (Ft.u.playerFlags(tt.api.apiView, 0) & Ft.Hd.DropAhead)
+        const ZZ = (0, pZ.h)();
+        return null !== ZZ && 0 !== (dZ.t.playerFlags(ZZ.api.apiView, 0) & dZ.Bd.DropAhead)
       }
     };
-    var PB = Bt(42726),
-      cB = Bt(44124),
-      bB = Bt(10473),
-      mB = Bt(44037);
-    const yB = new Set(["replayLoad", "replaySave", "replaySaveAs", "replayTimelineZoomIn", "replayTimelineZoomOut"]),
-      FB = new Set(["replaySkipBack", "replaySkipForward", "replaySpeedUp", "replaySpeedDown", "replayRecordKeyframe"]);
+    var LQ = QZ(43195),
+      eQ = QZ(44601),
+      MQ = QZ(10698),
+      XQ = QZ(44516);
+    const dQ = new Set(["replayLoad", "replaySave", "replaySaveAs", "replayTimelineZoomIn", "replayTimelineZoomOut"]),
+      EQ = new Set(["replaySkipBack", "replaySkipForward", "replaySpeedUp", "replaySpeedDown", "replayRecordKeyframe"]);
 
-    function pB() {
-      const tt = new Set;
+    function tQ() {
+      const ZZ = new Set;
       return {
-        add: rt => (tt.add(rt), () => {
-          tt.delete(rt)
+        add: fZ => (ZZ.add(fZ), () => {
+          ZZ.delete(fZ)
         }),
         fire() {
-          for (const rt of tt) rt()
+          for (const fZ of ZZ) fZ()
         }
       }
     }
-    const aB = Object.freeze([]);
+    const iQ = Object.freeze([]);
 
-    function sB(tt, rt) {
-      let Bt, {
-        rereads: kt,
-        followLocalId: St
-      } = rt;
-      const gt = () => (Bt = (0, nt.q)(Bt, tt()), Bt);
+    function HQ(ZZ, fZ) {
+      let QZ, {
+        rereads: aZ,
+        followLocalId: sZ
+      } = fZ;
+      const pZ = () => (QZ = (0, CZ.o)(QZ, ZZ()), QZ);
       return {
-        current: gt,
-        watch(tt) {
-          const rt = (0, jt.d)((rt => {
-            kt(rt) && tt(gt())
+        current: pZ,
+        watch(ZZ) {
+          const fZ = (0, WZ.b)((fZ => {
+            aZ(fZ) && ZZ(pZ())
           }));
-          if (!St) return rt;
-          let Bt = (0, Ot.e)();
-          const Lt = (0, Nt.u)((() => {
-            const rt = (0, Ot.e)();
-            rt !== Bt && (Bt = rt, tt(gt()))
+          if (!sZ) return fZ;
+          let QZ = (0, AZ.e)();
+          const yZ = (0, GZ.x)((() => {
+            const fZ = (0, AZ.e)();
+            fZ !== QZ && (QZ = fZ, ZZ(pZ()))
           }));
           return () => {
-            rt(), Lt()
+            fZ(), yZ()
           }
         }
       }
     }
-    const CB = {
-        players: sB((function() {
-          const tt = jt.g.ids(),
-            rt = {};
-          for (const Nt of tt) {
-            var Bt, kt, St;
-            rt[Nt] = {
-              name: null !== (Bt = jt.g.getName(Nt)) && void 0 !== Bt ? Bt : null,
-              ranks: null !== (kt = jt.g.getSetting(Nt, "ranks")) && void 0 !== kt ? kt : aB,
-              cosmetics: null !== (St = (0, jt.j)(Nt)) && void 0 !== St ? St : null
+    const PQ = {
+        players: HQ((function() {
+          const ZZ = WZ.f.ids(),
+            fZ = {};
+          for (const GZ of ZZ) {
+            var QZ, aZ, sZ;
+            fZ[GZ] = {
+              name: null !== (QZ = WZ.f.getName(GZ)) && void 0 !== QZ ? QZ : null,
+              ranks: null !== (aZ = WZ.f.getSetting(GZ, "ranks")) && void 0 !== aZ ? aZ : iQ,
+              cosmetics: null !== (sZ = (0, WZ.g)(GZ)) && void 0 !== sZ ? sZ : null
             }
           }
           return {
-            ids: tt,
-            byId: rt,
-            localId: (0, Ot.e)()
+            ids: ZZ,
+            byId: fZ,
+            localId: (0, AZ.e)()
           }
         }), {
-          rereads: tt => "roster" !== tt.kind || tt.members || tt.settings.has("ranks"),
+          rereads: ZZ => "roster" !== ZZ.kind || ZZ.members || ZZ.settings.has("ranks"),
           followLocalId: !0
         }),
-        lobbyLeaderboardRows: sB((function() {
-          const tt = {};
-          for (const St of jt.g.ids()) {
-            var rt, Bt, kt;
-            tt[St] = {
-              colour: null !== (rt = jt.g.getSetting(St, "colorInLobbyLeaderboard")) && void 0 !== rt ? rt : null,
-              values: null !== (Bt = jt.g.getSetting(St, "lobbyLeaderboardValues")) && void 0 !== Bt ? Bt : null,
-              tags: null !== (kt = jt.g.getSetting(St, "lobbyLeaderboardTags")) && void 0 !== kt ? kt : null
+        lobbyLeaderboardRows: HQ((function() {
+          const ZZ = {};
+          for (const sZ of WZ.f.ids()) {
+            var fZ, QZ, aZ;
+            ZZ[sZ] = {
+              colour: null !== (fZ = WZ.f.getSetting(sZ, "colorInLobbyLeaderboard")) && void 0 !== fZ ? fZ : null,
+              values: null !== (QZ = WZ.f.getSetting(sZ, "lobbyLeaderboardValues")) && void 0 !== QZ ? QZ : null,
+              tags: null !== (aZ = WZ.f.getSetting(sZ, "lobbyLeaderboardTags")) && void 0 !== aZ ? aZ : null
             }
           }
-          return tt
+          return ZZ
         }), {
-          rereads: function(tt) {
-            if ("roster" !== tt.kind) return "reset" === tt.kind;
+          rereads: function(ZZ) {
+            if ("roster" !== ZZ.kind) return "reset" === ZZ.kind;
             const {
-              members: rt,
-              settings: Bt
-            } = tt;
-            return rt || Bt.has("colorInLobbyLeaderboard") || Bt.has("lobbyLeaderboardValues") || Bt.has("lobbyLeaderboardTags")
+              members: fZ,
+              settings: QZ
+            } = ZZ;
+            return fZ || QZ.has("colorInLobbyLeaderboard") || QZ.has("lobbyLeaderboardValues") || QZ.has("lobbyLeaderboardTags")
           },
           followLocalId: !1
         })
       },
-      VB = {
+      UQ = {
         cosmeticsUpdated: {
-          watch: tt => (0, jt.d)((rt => {
-            if ("cosmetics" !== rt.kind) return;
-            const Bt = (0, Ot.e)();
-            tt(rt.updates.map((tt => {
+          watch: ZZ => (0, WZ.b)((fZ => {
+            if ("cosmetics" !== fZ.kind) return;
+            const QZ = (0, AZ.e)();
+            ZZ(fZ.updates.map((ZZ => {
               let {
-                nB: rt,
-                UB: kt,
-                iB: St
-              } = tt;
+                nZ: fZ,
+                JZ: aZ,
+                cZ: sZ
+              } = ZZ;
               return {
-                local: rt === Bt,
-                UB: kt,
-                iB: St
+                local: fZ === QZ,
+                JZ: aZ,
+                cZ: sZ
               }
             })))
           }))
         }
       };
-    var TB = Bt(5939),
-      uB = Bt(2320),
-      JB = Bt(1187),
-      AB = Bt(44232);
-    let qB = !1,
-      zB = null;
-    var lB = Bt(39383),
-      oB = Bt(42590);
-    const eB = {
-      setShopOpen(tt) {
-        var rt;
-        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.ShopMenuChanged, (0, lt.X)(tt))
+    var kQ = QZ(6186),
+      VQ = QZ(2333),
+      DQ = QZ(1230),
+      YQ = QZ(44724);
+    let OQ = !1,
+      FQ = null;
+    var TQ = QZ(39848),
+      RQ = QZ(43037);
+    const mQ = {
+      setShopOpen(ZZ) {
+        var fZ;
+        null === (fZ = (0, pZ.h)()) || void 0 === fZ || fZ.send(OZ.b.ShopMenuChanged, (0, OZ.R)(ZZ))
       },
-      buyShopItem(tt) {
-        var rt;
+      buyShopItem(ZZ) {
+        var fZ;
         let {
-          categoryKey: Bt,
-          itemKey: kt,
-          userInput: St
-        } = tt;
-        null === (rt = (0, gt.l)()) || void 0 === rt || rt.send(lt.e.ItemBought, {
-          categoryKey: Bt,
-          itemKey: kt,
-          shopVersion: Dt.c.get("_shopVersion"),
-          userInput: St
+          categoryKey: QZ,
+          itemKey: aZ,
+          userInput: sZ
+        } = ZZ;
+        null === (fZ = (0, pZ.h)()) || void 0 === fZ || fZ.send(OZ.b.ItemBought, {
+          categoryKey: QZ,
+          itemKey: aZ,
+          shopVersion: NZ.c.get("_shopVersion"),
+          userInput: sZ
         })
       },
-      saveBedwarsQuickBuy(tt) {
-        var rt;
+      saveBedwarsQuickBuy(ZZ) {
+        var fZ;
         let {
-          pins: Bt
-        } = tt;
-        null === (rt = (0, gt.l)()) || void 0 === rt || rt.clientApi.sendMessageToServer(lB.b, {
-          bedwarsQuickBuyPins: Bt
+          pins: QZ
+        } = ZZ;
+        null === (fZ = (0, pZ.h)()) || void 0 === fZ || fZ.clientApi.sendMessageToServer(TQ.d, {
+          bedwarsQuickBuyPins: QZ
         })
       },
-      setLobbyPromoShown(tt) {
-        var rt;
-        null === (rt = (0, gt.l)()) || void 0 === rt || rt.clientApi.sendMessageToServer(oB.k, {
-          shown: tt
+      setLobbyPromoShown(ZZ) {
+        var fZ;
+        null === (fZ = (0, pZ.h)()) || void 0 === fZ || fZ.clientApi.sendMessageToServer(RQ.j, {
+          shown: ZZ
         })
       }
     };
-    let HB = !1;
-    var vB = Bt(7870);
-    const IB = yr.r.LookFrozen | yr.r.ClicksSuppressed;
+    let lQ = !1;
+    var xQ = QZ(8169);
+    const wQ = Xf.B.LookFrozen | Xf.B.ClicksSuppressed;
 
-    function GB(tt, rt) {
-      var Bt;
-      null !== (Bt = (0, gt.l)()) && void 0 !== Bt && Bt.send(tt, rt) || console.warn(`[bloxd-wasm-client] message ${tt} not sent: no live game or the core's command ring is full`)
-    }(0, Pt.h)(zt.qb, (tt => {
-      const rt = (0, ot.e)(zt.qb, tt);
-      void 0 !== rt && xt.g.Fx("setDiscordReportKey", rt)
+    function jQ(ZZ, fZ) {
+      var QZ;
+      null !== (QZ = (0, pZ.h)()) && void 0 !== QZ && QZ.send(ZZ, fZ) || console.warn(`[bloxd-wasm-client] message ${ZZ} not sent: no live game or the core's command ring is full`)
+    }(0, SZ.n)(YZ.jb, (ZZ => {
+      const fZ = (0, FZ.g)(YZ.jb, ZZ);
+      void 0 !== fZ && IZ.l.jI("setDiscordReportKey", fZ)
     }));
-    const RB = {
-      ignorePlayer(tt) {
-        GB(lt.e.IgnoreUser, (0, lt.C)({
-          kD: tt
+    const BQ = {
+      ignorePlayer(ZZ) {
+        jQ(OZ.b.IgnoreUser, (0, OZ.D)({
+          wI: ZZ
         }))
       },
-      reportPlayer(tt) {
+      reportPlayer(ZZ) {
         let {
-          playerId: rt,
-          chatMsgId: Bt,
-          contextChatMsgIds: kt,
-          policy: St,
-          details: Nt
-        } = tt;
-        GB(lt.e.UserReport, (0, lt.sb)({
-          Rd: rt,
-          Ed: Bt,
-          policy: St,
-          dD: Nt,
-          Bx: kt
+          playerId: fZ,
+          chatMsgId: QZ,
+          contextChatMsgIds: aZ,
+          policy: sZ,
+          details: GZ
+        } = ZZ;
+        jQ(OZ.b.UserReport, (0, OZ.bb)({
+          jp: fZ,
+          Bp: QZ,
+          policy: sZ,
+          Fp: GZ,
+          Zy: aZ
         }))
       },
-      reportWorldCodeChat(tt) {
+      reportWorldCodeChat(ZZ) {
         let {
-          chatMsgId: rt,
-          policy: Bt,
-          details: kt
-        } = tt;
-        GB(lt.e.UserReport, (0, lt.sb)({
-          Rd: "",
-          Ed: rt,
-          policy: Bt,
-          dD: kt,
-          Bx: []
+          chatMsgId: fZ,
+          policy: QZ,
+          details: aZ
+        } = ZZ;
+        jQ(OZ.b.UserReport, (0, OZ.bb)({
+          jp: "",
+          Bp: fZ,
+          policy: QZ,
+          Fp: aZ,
+          Zy: []
         }))
       },
-      requestDiscordReportKey(tt) {
-        GB(lt.e.ReqDiscordReportKey, (0, lt.Q)(tt))
+      requestDiscordReportKey(ZZ) {
+        jQ(OZ.b.ReqDiscordReportKey, (0, OZ.L)(ZZ))
       },
-      reportLobbyOrGame(tt) {
+      reportLobbyOrGame(ZZ) {
         let {
-          target: rt,
-          policy: Bt,
-          details: kt
-        } = tt;
-        "customGame" === rt ? GB(lt.e.CustomGameReport, (0, lt.u)({
-          policy: Bt,
-          dD: kt
-        })) : GB(lt.e.LobbyReport, (0, lt.E)({
-          policy: Bt,
-          dD: kt
+          target: fZ,
+          policy: QZ,
+          details: aZ
+        } = ZZ;
+        "customGame" === fZ ? jQ(OZ.b.CustomGameReport, (0, OZ.w)({
+          policy: QZ,
+          Fp: aZ
+        })) : jQ(OZ.b.LobbyReport, (0, OZ.H)({
+          policy: QZ,
+          Fp: aZ
         }))
       },
-      updateMyCosmetic(tt) {
-        GB(lt.e.UpdateMyCosmetic, (0, lt.ob)(tt))
+      updateMyCosmetic(ZZ) {
+        jQ(OZ.b.UpdateMyCosmetic, (0, OZ.$)(ZZ))
       },
-      holdEmoteWheel(tt) {
-        !tt || pr ? (0, vB.g)(IB, tt ? IB : 0) : xt.g.Fx("requestEmoteWheelHoldRelease")
+      holdEmoteWheel(ZZ) {
+        !ZZ || Ef ? (0, xQ.e)(wQ, ZZ ? wQ : 0) : IZ.l.jI("requestEmoteWheelHoldRelease")
       }
     };
-    var EB = Bt(44360),
-      tk = Bt(9997);
-    const rk = [0, 0, 0],
-      Bk = [0, 0, 0],
-      kk = [0, 0, 0],
-      Sk = {
-        blockAtViewPoint(tt) {
+    var Za = QZ(44886),
+      fa = QZ(10264);
+    const Qa = [0, 0, 0],
+      aa = [0, 0, 0],
+      sa = [0, 0, 0],
+      Ga = {
+        blockAtViewPoint(ZZ) {
           let {
-            x: rt,
-            y: Bt
-          } = tt;
-          const kt = (0, gt.l)();
-          if (null === kt || void 0 === kt || !kt.renderFrame.hasView) return null;
+            x: fZ,
+            y: QZ
+          } = ZZ;
+          const aZ = (0, pZ.h)();
+          if (null === aZ || void 0 === aZ || !aZ.renderFrame.hasView) return null;
           const {
-            renderFrame: St,
-            clientApi: Nt,
-            api: Lt
-          } = kt;
-          let Yt = 0;
-          return function(tt, rt, Bt, kt, St, Nt) {
-            const gt = [Math.floor(rt[0]), Math.floor(rt[1]), Math.floor(rt[2])],
-              Lt = [0, 0, 0],
-              Yt = [1 / 0, 1 / 0, 1 / 0],
-              Dt = [1 / 0, 1 / 0, 1 / 0];
-            for (let nt = 0; nt < 3; nt++) Lt[nt] = Math.sign(Bt[nt]), 0 !== Lt[nt] && (Dt[nt] = Math.abs(1 / Bt[nt]), Yt[nt] = (gt[nt] + (Lt[nt] > 0 ? 1 : 0) - rt[nt]) / Bt[nt]);
-            let dt = 0,
-              xt = Math.abs(Bt[0]) > Math.abs(Bt[1]) ? 0 : 1;
-            for (Math.abs(Bt[2]) > Math.abs(Bt[xt]) && (xt = 2); dt <= kt;) {
-              if (tt(gt[0], gt[1], gt[2])) return St[0] = gt[0], St[1] = gt[1], St[2] = gt[2], Nt[0] = 0, Nt[1] = 0, Nt[2] = 0, Nt[xt] = -Lt[xt], !0;
-              xt = Yt[0] < Yt[1] ? 0 : 1, Yt[2] < Yt[xt] && (xt = 2), dt = Yt[xt], gt[xt] += Lt[xt], Yt[xt] += Dt[xt]
+            renderFrame: sZ,
+            clientApi: GZ,
+            api: yZ
+          } = aZ;
+          let rZ = 0;
+          return function(ZZ, fZ, QZ, aZ, sZ, GZ) {
+            const pZ = [Math.floor(fZ[0]), Math.floor(fZ[1]), Math.floor(fZ[2])],
+              yZ = [0, 0, 0],
+              rZ = [1 / 0, 1 / 0, 1 / 0],
+              NZ = [1 / 0, 1 / 0, 1 / 0];
+            for (let CZ = 0; CZ < 3; CZ++) yZ[CZ] = Math.sign(QZ[CZ]), 0 !== yZ[CZ] && (NZ[CZ] = Math.abs(1 / QZ[CZ]), rZ[CZ] = (pZ[CZ] + (yZ[CZ] > 0 ? 1 : 0) - fZ[CZ]) / QZ[CZ]);
+            let gZ = 0,
+              IZ = Math.abs(QZ[0]) > Math.abs(QZ[1]) ? 0 : 1;
+            for (Math.abs(QZ[2]) > Math.abs(QZ[IZ]) && (IZ = 2); gZ <= aZ;) {
+              if (ZZ(pZ[0], pZ[1], pZ[2])) return sZ[0] = pZ[0], sZ[1] = pZ[1], sZ[2] = pZ[2], GZ[0] = 0, GZ[1] = 0, GZ[2] = 0, GZ[IZ] = -yZ[IZ], !0;
+              IZ = rZ[0] < rZ[1] ? 0 : 1, rZ[2] < rZ[IZ] && (IZ = 2), gZ = rZ[IZ], pZ[IZ] += yZ[IZ], rZ[IZ] += NZ[IZ]
             }
             return !1
-          }(((tt, rt, Bt) => (Yt = Nt.getBlockId(tt, rt, Bt), 0 !== Yt)), St.cameraPosition, function(tt, rt, Bt, kt) {
-            const St = 2 * rt - 1,
-              Nt = 1 - 2 * Bt,
-              gt = tt(0) - St * tt(3),
-              Lt = tt(4) - St * tt(7),
-              Yt = tt(8) - St * tt(11),
-              Dt = tt(1) - Nt * tt(3),
-              dt = tt(5) - Nt * tt(7),
-              xt = tt(9) - Nt * tt(11);
-            kt[0] = Lt * xt - Yt * dt, kt[1] = Yt * Dt - gt * xt, kt[2] = gt * dt - Lt * Dt;
-            const nt = kt[0] * tt(3) + kt[1] * tt(7) + kt[2] * tt(11) < 0 ? -1 : 1,
-              Ut = Math.hypot(kt[0], kt[1], kt[2]) * nt;
-            return kt[0] /= Ut, kt[1] /= Ut, kt[2] /= Ut, kt
-          }((tt => Ft.u.viewProj(Lt.apiView, 0, tt)), rt, Bt, rk), 128, Bk, kk) ? {
-            pos: [Bk[0], Bk[1], Bk[2]],
-            normal: [kk[0], kk[1], kk[2]],
-            name: (0, tk.h)(Yt)
+          }(((ZZ, fZ, QZ) => (rZ = GZ.getBlockId(ZZ, fZ, QZ), 0 !== rZ)), sZ.cameraPosition, function(ZZ, fZ, QZ, aZ) {
+            const sZ = 2 * fZ - 1,
+              GZ = 1 - 2 * QZ,
+              pZ = ZZ(0) - sZ * ZZ(3),
+              yZ = ZZ(4) - sZ * ZZ(7),
+              rZ = ZZ(8) - sZ * ZZ(11),
+              NZ = ZZ(1) - GZ * ZZ(3),
+              gZ = ZZ(5) - GZ * ZZ(7),
+              IZ = ZZ(9) - GZ * ZZ(11);
+            aZ[0] = yZ * IZ - rZ * gZ, aZ[1] = rZ * NZ - pZ * IZ, aZ[2] = pZ * gZ - yZ * NZ;
+            const CZ = aZ[0] * ZZ(3) + aZ[1] * ZZ(7) + aZ[2] * ZZ(11) < 0 ? -1 : 1,
+              KZ = Math.hypot(aZ[0], aZ[1], aZ[2]) * CZ;
+            return aZ[0] /= KZ, aZ[1] /= KZ, aZ[2] /= KZ, aZ
+          }((ZZ => dZ.t.viewProj(yZ.apiView, 0, ZZ)), fZ, QZ, Qa), 128, aa, sa) ? {
+            pos: [aa[0], aa[1], aa[2]],
+            normal: [sa[0], sa[1], sa[2]],
+            name: (0, fa.g)(rZ)
           } : null
         }
       },
-      Nk = {
-        setBlockHighlight(tt) {
-          var rt;
-          null === (rt = (0, gt.l)()) || void 0 === rt || rt.setBlockHighlight(tt)
+      pa = {
+        setBlockHighlight(ZZ) {
+          var fZ;
+          null === (fZ = (0, pZ.h)()) || void 0 === fZ || fZ.setBlockHighlight(ZZ)
         }
       };
-    var gk = Bt(2582),
-      Lk = Bt(44262),
-      Yk = Bt(44209),
-      Dk = Bt(44362),
-      dk = Bt(2764),
-      xk = Bt(956);
-    const nk = {
+    var ya = QZ(2648),
+      ra = QZ(44742),
+      Na = QZ(44703),
+      ga = QZ(44893),
+      Ia = QZ(2824),
+      Ca = QZ(944);
+    const Ka = {
         icon: ".EntireInventoryWrapper .InvenBodyRight .InvenItem .DrawnBlockIcon",
         fallbackRem: 4,
         asked: new Set
       },
-      Uk = {
+      va = {
         icon: ".EntireInventoryWrapper .LazyLoadedItemWrapper .InvenItem .DrawnBlockIcon",
-        fallbackRem: .9 * nk.fallbackRem,
+        fallbackRem: .9 * Ka.fallbackRem,
         asked: new Set
       },
-      Mk = 2e3,
-      ik = 4;
-    let Wk = [],
-      fk = !1,
-      Kk = !1,
-      Zk = !1;
-    const Xk = new Set,
-      Qk = [];
-    let wk = 0,
-      hk = null;
+      ua = 2e3,
+      qa = 4;
+    let za = [],
+      ha = !1,
+      oa = !1,
+      na = !1;
+    const Ja = new Set,
+      ca = [];
+    let ba = 0,
+      Aa = null;
 
-    function Ok() {
-      return fk && (0, Lk.j)()
+    function Wa() {
+      return ha && (0, ra.h)()
     }
 
-    function jk() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : kt.gameBridge.latest("inventory");
-      if (Zk && !Kk) {
-        for (const Bt of tt.player) {
-          var rt;
-          if (null !== Bt) Pk(null !== (rt = Bt.icon) && void 0 !== rt ? rt : Bt.name, nk)
+    function Sa() {
+      let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : aZ.gameBridge.latest("inventory");
+      if (na && !oa) {
+        for (const QZ of ZZ.player) {
+          var fZ;
+          if (null !== QZ) La(null !== (fZ = QZ.icon) && void 0 !== fZ ? fZ : QZ.name, Ka)
         }
-        for (const tt of [...Ft.I, ...Wk]) Pk(tt, Uk);
-        bk()
+        for (const ZZ of [...dZ.I, ...za]) La(ZZ, va);
+        Ma()
       }
     }
 
-    function Pk(tt, rt) {
-      rt.asked.has(tt) || Xk.has(tt) || ("model" === kt.gameBridge.lookup("itemIcon", tt).kind ? (rt.asked.add(tt), Qk.push({
-        name: tt,
-        slot: rt
-      })) : Xk.add(tt))
+    function La(ZZ, fZ) {
+      fZ.asked.has(ZZ) || Ja.has(ZZ) || ("model" === aZ.gameBridge.lookup("itemIcon", ZZ).kind ? (fZ.asked.add(ZZ), ca.push({
+        name: ZZ,
+        slot: fZ
+      })) : Ja.add(ZZ))
     }
 
-    function ck(tt) {
-      Wk = tt, jk()
+    function ea(ZZ) {
+      za = ZZ, Sa()
     }
 
-    function bk() {
-      !Zk || Kk || null !== hk || 0 === Qk.length || wk >= ik || (hk = (0, xk.c)((() => {
-        hk = null;
-        const tt = Qk.shift();
-        void 0 !== tt && Zk && (wk++, async function(tt, rt) {
-          var Bt, St;
-          if (await (0, Lk.w)(), !Zk) return void rt.asked.delete(tt);
-          if (!(0, Lk.j)()) return void(Kk = !0);
-          const Nt = window.devicePixelRatio,
-            gt = null !== (Bt = null === (St = document.querySelector(rt.icon)) || void 0 === St ? void 0 : St.getBoundingClientRect().width) && void 0 !== Bt ? Bt : 0,
-            Lt = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
-            Yt = Math.round((gt > 0 ? gt : rt.fallbackRem * Lt) * Nt);
+    function Ma() {
+      !na || oa || null !== Aa || 0 === ca.length || ba >= qa || (Aa = (0, Ca.i)((() => {
+        Aa = null;
+        const ZZ = ca.shift();
+        void 0 !== ZZ && na && (ba++, async function(ZZ, fZ) {
+          var QZ, sZ;
+          if (await (0, ra.o)(), !na) return void fZ.asked.delete(ZZ);
+          if (!(0, ra.h)()) return void(oa = !0);
+          const GZ = window.devicePixelRatio,
+            pZ = null !== (QZ = null === (sZ = document.querySelector(fZ.icon)) || void 0 === sZ ? void 0 : sZ.getBoundingClientRect().width) && void 0 !== QZ ? QZ : 0,
+            yZ = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
+            rZ = Math.round((pZ > 0 ? pZ : fZ.fallbackRem * yZ) * GZ);
           try {
-            await kt.gameBridge.query("blockIcon", {
-              name: tt,
-              size: Yt,
-              lineWidth: (0, dk.b)(Nt)
-            }) || rt.asked.delete(tt)
+            await aZ.gameBridge.query("blockIcon", {
+              name: ZZ,
+              size: rZ,
+              lineWidth: (0, Ia.c)(GZ)
+            }) || fZ.asked.delete(ZZ)
           } catch {
-            rt.asked.delete(tt)
+            fZ.asked.delete(ZZ)
           }
-        }(tt.name, tt.slot).finally((() => {
-          wk--, bk()
-        })), bk())
+        }(ZZ.name, ZZ.slot).finally((() => {
+          ba--, Ma()
+        })), Ma())
       }), {
-        timeoutMs: Mk
+        timeoutMs: ua
       }))
     }
-    var mk = Bt(9987),
-      yk = Bt(8128);
-    const Fk = "particle-",
-      pk = new Set(yk.c);
+    var Xa = QZ(10258),
+      da = QZ(8407);
+    const Ea = "particle-",
+      ta = new Set(da.b);
 
-    function ak(tt) {
-      return pk.has(tt)
+    function ia(ZZ) {
+      return ta.has(ZZ)
     }
-    var sk = Bt(44365),
-      Ck = Bt(6439),
-      Vk = Bt(6444);
-    let Tk = null,
-      uk = null;
+    var Ha = QZ(44896),
+      Pa = QZ(6709),
+      Ua = QZ(6711);
+    let ka = null,
+      Va = null;
 
-    function Jk(tt) {
-      const rt = tt.startsWith(Vk.i),
-        Bt = tt.startsWith(Vk.k),
-        [kt, St = kt, Nt = kt] = (rt ? tt.slice(Vk.i.length) : Bt ? tt.slice(Vk.k.length) : tt).split(Vk.h);
+    function Da(ZZ) {
+      const fZ = ZZ.startsWith(Ua.j),
+        QZ = ZZ.startsWith(Ua.l),
+        [aZ, sZ = aZ, GZ = aZ] = (fZ ? ZZ.slice(Ua.j.length) : QZ ? ZZ.slice(Ua.l.length) : ZZ).split(Ua.g);
       return {
-        top: kt,
-        left: St,
-        right: Nt,
-        half: rt,
-        pane: Bt
+        top: aZ,
+        left: sZ,
+        right: GZ,
+        half: fZ,
+        pane: QZ
       }
     }
 
-    function Ak(tt) {
-      const rt = null === Tk ? void 0 : (0, Ck.b)(tt),
-        Bt = void 0 === rt ? 0 : Tk.codes[rt];
-      return 0 === Bt ? void 0 : Tk.pool[Bt - 1]
+    function Ya(ZZ) {
+      const fZ = null === ka ? void 0 : (0, Pa.d)(ZZ),
+        QZ = void 0 === fZ ? 0 : ka.codes[fZ];
+      return 0 === QZ ? void 0 : ka.pool[QZ - 1]
     }
-    var qk = Bt(6435),
-      zk = Bt(13519);
-    let lk = null,
-      ek = null;
+    var Oa = QZ(6704),
+      Fa = QZ(13785);
+    let Ta = null,
+      Ra = null;
 
-    function Hk(tt) {
-      var rt, Bt;
-      return null !== (rt = null === (Bt = ek) || void 0 === Bt ? void 0 : Bt.drawnBlockModelIconUrl(tt)) && void 0 !== rt ? rt : null
+    function ma(ZZ) {
+      var fZ, QZ;
+      return null !== (fZ = null === (QZ = Ra) || void 0 === QZ ? void 0 : QZ.drawnBlockModelIconUrl(ZZ)) && void 0 !== fZ ? fZ : null
     }
-    var vk = Bt(44164),
-      Ik = Bt(44268);
-    let Gk = null,
-      Rk = !1,
-      Ek = null,
-      tS = null,
-      rS = null;
+    var la = QZ(44638),
+      xa = QZ(44747);
+    let wa = null,
+      ja = !1,
+      Ba = null,
+      Zs = null,
+      fs = null;
 
-    function BS() {
-      return Gk ??= Bt.e(9).then((() => Bt(39609))).then((tt => (Rk && (Rk = !1, (0, gk.c)()), {
-        rotated: tt.rotatedBlockTextures,
-        animated: tt.animatedBlockTextures,
-        layout: tt
-      })), (tt => (Gk = null, Rk = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so block icons with no file of their own stay blank", tt), null))), Gk
+    function Qs() {
+      return wa ??= QZ.e(9).then((() => QZ(40079))).then((ZZ => (ja && (ja = !1, (0, ya.d)()), {
+        rotated: ZZ.rotatedBlockTextures,
+        animated: ZZ.animatedBlockTextures,
+        layout: ZZ
+      })), (ZZ => (wa = null, ja = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so block icons with no file of their own stay blank", ZZ), null))), wa
     }
-    async function kS() {
-      if (null === Ek) {
-        tS ??= async function() {
+    async function as() {
+      if (null === Ba) {
+        Zs ??= async function() {
           try {
-            const [tt, rt] = await Promise.all([BS(), (0, vk.b)()]);
-            null !== tt && (Ek = new Ik.b(rt, tt.layout))
-          } catch (tt) {
-            console.warn("[blockIcon] icons draw from texture files: the built atlas's texture names did not load", tt)
+            const [ZZ, fZ] = await Promise.all([Qs(), (0, la.b)()]);
+            null !== ZZ && (Ba = new xa.b(fZ, ZZ.layout))
+          } catch (ZZ) {
+            console.warn("[blockIcon] icons draw from texture files: the built atlas's texture names did not load", ZZ)
           }
         }();
-        const tt = tS;
-        rS ??= new Promise((rt => {
-          const Bt = setTimeout(rt, 250);
-          tt.then((() => {
-            clearTimeout(Bt), rt()
+        const ZZ = Zs;
+        fs ??= new Promise((fZ => {
+          const QZ = setTimeout(fZ, 250);
+          ZZ.then((() => {
+            clearTimeout(QZ), fZ()
           }))
-        })), await rS
+        })), await fs
       }
-      return Ek
+      return Ba
     }
-    var SS = Bt(41774),
-      NS = Bt(41794);
-    const gS = "item:";
-    let LS = null,
-      YS = null,
-      DS = null,
-      dS = !1;
+    var ss = QZ(42208),
+      Gs = QZ(42237);
+    const ps = "item:";
+    let ys = null,
+      rs = null,
+      Ns = null,
+      gs = !1;
 
-    function xS() {
-      return dS || (dS = !0, (lk ??= Bt.e(3).then((() => Bt(65114))).then((tt => (ek = tt, !0)), (tt => (console.warn("Block model icons failed to load, so model blocks show their flat sprite", tt), !1))), lk).then((tt => {
-        tt && (0, gk.c)()
-      }))), DS ??= Promise.all([(0, qk.g)(), (uk ??= Bt.e(0).then((() => Bt(65105))).then((tt => {
+    function Is() {
+      return gs || (gs = !0, (Ta ??= QZ.e(3).then((() => QZ(65953))).then((ZZ => (Ra = ZZ, !0)), (ZZ => (console.warn("Block model icons failed to load, so model blocks show their flat sprite", ZZ), !1))), Ta).then((ZZ => {
+        ZZ && (0, ya.d)()
+      }))), Ns ??= Promise.all([(0, Oa.g)(), (Va ??= QZ.e(0).then((() => QZ(65946))).then((ZZ => {
         let {
-          BLOCK_FACE_RUNS: rt,
-          BLOCK_FACES: Bt,
-          MAX_FACE_ITEM_ID: kt
-        } = tt;
-        Tk = {
-          codes: (0, Vk.A)(rt, kt + 1),
-          pool: Bt.split(Vk.t).map(Jk)
+          BLOCK_FACE_RUNS: fZ,
+          BLOCK_FACES: QZ,
+          MAX_FACE_ITEM_ID: aZ
+        } = ZZ;
+        ka = {
+          codes: (0, Ua.D)(fZ, aZ + 1),
+          pool: QZ.split(Ua.t).map(Da)
         }
-      }), (tt => {
-        throw uk = null, tt
-      })), uk), (0, NS.g)(), Bt.e(288).then((() => Bt(39372)))]).then((tt => {
-        let [, , rt, Bt] = tt;
-        rt.followBundledTextures(), LS = rt, YS = Bt, (0, gk.c)()
-      }), (tt => {
-        DS = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", tt)
-      })), DS
+      }), (ZZ => {
+        throw Va = null, ZZ
+      })), Va), (0, Gs.f)(), QZ.e(289).then((() => QZ(39836)))]).then((ZZ => {
+        let [, , fZ, QZ] = ZZ;
+        fZ.followBundledTextures(), ys = fZ, rs = QZ, (0, ya.d)()
+      }), (ZZ => {
+        Ns = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", ZZ)
+      })), Ns
     }
 
-    function nS(tt) {
-      var rt, Bt;
-      return null !== (rt = null === (Bt = (0, SS.j)()) || void 0 === Bt ? void 0 : Bt.textureUrl(tt)) && void 0 !== rt ? rt : LS.itemSpriteUrl(tt)
+    function Cs(ZZ) {
+      var fZ, QZ;
+      return null !== (fZ = null === (QZ = (0, ss.i)()) || void 0 === QZ ? void 0 : QZ.textureUrl(ZZ)) && void 0 !== fZ ? fZ : ys.itemSpriteUrl(ZZ)
     }
 
-    function US(tt) {
-      var rt, Bt;
-      return null !== (rt = null === (Bt = (0, SS.j)()) || void 0 === Bt ? void 0 : Bt.textureUrl(tt)) && void 0 !== rt ? rt : null
+    function Ks(ZZ) {
+      var fZ, QZ;
+      return null !== (fZ = null === (QZ = (0, ss.i)()) || void 0 === QZ ? void 0 : QZ.textureUrl(ZZ)) && void 0 !== fZ ? fZ : null
     }
 
-    function MS(tt) {
-      var rt;
-      return null !== (rt = US(tt)) && void 0 !== rt ? rt : LS.blockTextureUrl(tt)
+    function vs(ZZ) {
+      var fZ;
+      return null !== (fZ = Ks(ZZ)) && void 0 !== fZ ? fZ : ys.blockTextureUrl(ZZ)
     }
 
-    function iS(tt) {
-      var rt;
-      return null !== (rt = (0, qk.d)(tt)) && void 0 !== rt ? rt : tt
+    function us(ZZ) {
+      var fZ;
+      return null !== (fZ = (0, Oa.e)(ZZ)) && void 0 !== fZ ? fZ : ZZ
     }
 
-    function WS(tt) {
-      const rt = (0, SS.j)();
-      return null !== rt && (null !== rt.textureUrl(iS(tt)) || function(tt) {
-        var rt, Bt;
-        return null !== (rt = null === (Bt = ek) || void 0 === Bt ? void 0 : Bt.blockModelIconModels(tt)) && void 0 !== rt ? rt : [tt]
-      }(tt).some((tt => null !== rt.modelUrl(tt))))
+    function qs(ZZ) {
+      const fZ = (0, ss.i)();
+      return null !== fZ && (null !== fZ.textureUrl(us(ZZ)) || function(ZZ) {
+        var fZ, QZ;
+        return null !== (fZ = null === (QZ = Ra) || void 0 === QZ ? void 0 : QZ.blockModelIconModels(ZZ)) && void 0 !== fZ ? fZ : [ZZ]
+      }(ZZ).some((ZZ => null !== fZ.modelUrl(ZZ))))
     }
 
-    function fS(tt) {
-      return void 0 !== (0, Ck.b)(tt) ? tt : /^[1-9][0-9]*$/.test(tt) ? (0, Ck.d)(Number(tt)) : void 0
+    function zs(ZZ) {
+      return void 0 !== (0, Pa.d)(ZZ) ? ZZ : /^[1-9][0-9]*$/.test(ZZ) ? (0, Pa.g)(Number(ZZ)) : void 0
     }
 
-    function KS(tt) {
-      var rt;
-      if (tt.startsWith(gS)) {
-        var Bt;
-        const rt = (0, qk.d)(tt.slice(5));
-        return null !== (Bt = void 0 === rt ? null : nS(rt)) && void 0 !== Bt ? Bt : LS.notFoundUrl()
+    function hs(ZZ) {
+      var fZ;
+      if (ZZ.startsWith(ps)) {
+        var QZ;
+        const fZ = (0, Oa.e)(ZZ.slice(5));
+        return null !== (QZ = void 0 === fZ ? null : Cs(fZ)) && void 0 !== QZ ? QZ : ys.notFoundUrl()
       }
-      return null !== (rt = LS.particleUrl(tt)) && void 0 !== rt ? rt : LS.notFoundUrl()
+      return null !== (fZ = ys.particleUrl(ZZ)) && void 0 !== fZ ? fZ : ys.notFoundUrl()
     }
 
-    function ZS(tt, rt) {
+    function os(ZZ, fZ) {
       let {
-        half: Bt,
-        pane: kt
-      } = rt;
-      return kt ? "PaneBlock" : "StairsBlock" === tt ? tt : Bt ? "SlabBlock" : "CubeBlock"
+        half: QZ,
+        pane: aZ
+      } = fZ;
+      return aZ ? "PaneBlock" : "StairsBlock" === ZZ ? ZZ : QZ ? "SlabBlock" : "CubeBlock"
     }
-    const XS = {
-        async blockIcon(tt) {
-          var rt;
+    const ns = {
+        async blockIcon(ZZ) {
+          var fZ;
           let {
-            name: Bt,
-            size: kt,
-            lineWidth: St
-          } = tt;
-          await xS();
-          const Nt = null !== (rt = fS(Bt)) && void 0 !== rt ? rt : Bt,
-            gt = function(tt, rt, Bt) {
-              return null !== ek && ek.hasBlockModelIcon(tt) ? ek.getBlockModelIconUrl(tt, rt, Bt) : null
-            }(Nt, kt, St);
-          if (null !== gt) return gt;
-          const Lt = Ak(Nt),
-            Yt = (0, Ck.b)(Nt),
-            Dt = void 0 === Yt || null === YS ? void 0 : YS.itemTypeNameOf(Yt);
-          if (null === LS || void 0 === Lt) return "";
-          const dt = await kS(),
-            xt = [Lt.top, Lt.left, Lt.right].some((tt => null === MS(tt))),
-            nt = xt ? await BS() : null;
-          if (xt && null === nt) return "";
-          const Ut = tt => {
-              var rt;
-              const Bt = US(tt);
-              if (null !== Bt) return Bt;
-              const kt = function(tt, rt) {
-                var Bt, kt, St;
-                return null !== (Bt = null !== (kt = null !== (St = MS(tt)) && void 0 !== St ? St : null === rt || void 0 === rt ? void 0 : rt.rotated[tt]) && void 0 !== kt ? kt : null === rt || void 0 === rt ? void 0 : rt.animated[tt]) && void 0 !== Bt ? Bt : LS.notFoundUrl()
-              }(tt, nt);
-              return null !== (rt = null === dt || void 0 === dt ? void 0 : dt.cell(tt, kt)) && void 0 !== rt ? rt : kt
+            name: QZ,
+            size: aZ,
+            lineWidth: sZ
+          } = ZZ;
+          await Is();
+          const GZ = null !== (fZ = zs(QZ)) && void 0 !== fZ ? fZ : QZ,
+            pZ = function(ZZ, fZ, QZ) {
+              return null !== Ra && Ra.hasBlockModelIcon(ZZ) ? Ra.getBlockModelIconUrl(ZZ, fZ, QZ) : null
+            }(GZ, aZ, sZ);
+          if (null !== pZ) return pZ;
+          const yZ = Ya(GZ),
+            rZ = (0, Pa.d)(GZ),
+            NZ = void 0 === rZ || null === rs ? void 0 : rs.itemTypeNameOf(rZ);
+          if (null === ys || void 0 === yZ) return "";
+          const gZ = await as(),
+            IZ = [yZ.top, yZ.left, yZ.right].some((ZZ => null === vs(ZZ))),
+            CZ = IZ ? await Qs() : null;
+          if (IZ && null === CZ) return "";
+          const KZ = ZZ => {
+              var fZ;
+              const QZ = Ks(ZZ);
+              if (null !== QZ) return QZ;
+              const aZ = function(ZZ, fZ) {
+                var QZ, aZ, sZ;
+                return null !== (QZ = null !== (aZ = null !== (sZ = vs(ZZ)) && void 0 !== sZ ? sZ : null === fZ || void 0 === fZ ? void 0 : fZ.rotated[ZZ]) && void 0 !== aZ ? aZ : null === fZ || void 0 === fZ ? void 0 : fZ.animated[ZZ]) && void 0 !== QZ ? QZ : ys.notFoundUrl()
+              }(ZZ, CZ);
+              return null !== (fZ = null === gZ || void 0 === gZ ? void 0 : gZ.cell(ZZ, aZ)) && void 0 !== fZ ? fZ : aZ
             },
-            Mt = {
-              top: Ut(Lt.top),
-              left: Ut(Lt.left),
-              right: Ut(Lt.right),
-              itemType: ZS(Dt, Lt)
+            vZ = {
+              top: KZ(yZ.top),
+              left: KZ(yZ.left),
+              right: KZ(yZ.right),
+              itemType: os(NZ, yZ)
             },
-            it = (0, SS.f)(),
-            Wt = 0 === it ? Nt : `${Nt}#${it}`;
-          return (await (0, zk.d)()).drawBlockIconUrl(Wt, kt, St, (() => Mt))
+            uZ = (0, ss.f)(),
+            qZ = 0 === uZ ? GZ : `${GZ}#${uZ}`;
+          return (await (0, Fa.e)()).drawBlockIconUrl(qZ, aZ, sZ, (() => vZ))
         }
       },
-      QS = {
-        itemIcon: function(tt) {
-          var rt, Bt, St, Nt;
-          if (null === LS) return xS(), kt.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(tt);
-          if (ak(tt)) return {
+      cs = {
+        itemIcon: function(ZZ) {
+          var fZ, QZ, sZ, GZ;
+          if (null === ys) return Is(), aZ.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(ZZ);
+          if (ia(ZZ)) return {
             kind: "icon",
-            url: null !== (Bt = null !== (St = null === (Nt = (0, SS.j)()) || void 0 === Nt ? void 0 : Nt.textureUrl(tt)) && void 0 !== St ? St : LS.ingameIconUrl(tt)) && void 0 !== Bt ? Bt : LS.notFoundUrl()
+            url: null !== (QZ = null !== (sZ = null === (GZ = (0, ss.i)()) || void 0 === GZ ? void 0 : GZ.textureUrl(ZZ)) && void 0 !== sZ ? sZ : ys.ingameIconUrl(ZZ)) && void 0 !== QZ ? QZ : ys.notFoundUrl()
           };
-          if (tt.startsWith(Fk)) return {
+          if (ZZ.startsWith(Ea)) return {
             kind: "icon",
-            url: KS(tt.slice(9))
+            url: hs(ZZ.slice(9))
           };
-          if (0 === (0, Ck.e)()) return (0, sk.e)(), kt.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(tt);
-          const gt = null !== (rt = fS(tt)) && void 0 !== rt ? rt : tt,
-            Lt = (0, Ck.b)(gt),
-            Yt = void 0 === Lt ? void 0 : YS.itemTypeNameOf(Lt);
-          if (void 0 !== Ak(gt)) return {
+          if (0 === (0, Pa.h)()) return (0, Ha.b)(), aZ.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(ZZ);
+          const pZ = null !== (fZ = zs(ZZ)) && void 0 !== fZ ? fZ : ZZ,
+            yZ = (0, Pa.d)(pZ),
+            rZ = void 0 === yZ ? void 0 : rs.itemTypeNameOf(yZ);
+          if (void 0 !== Ya(pZ)) return {
             kind: "drawnBlock"
           };
-          const Dt = function(tt) {
-            var rt;
-            return null !== (rt = nS(iS(tt))) && void 0 !== rt ? rt : LS.notFoundUrl()
-          }(gt);
-          if (function(tt) {
-              return null !== ek && ek.hasBlockModelIcon(tt)
-            }(gt) && !WS(gt)) return {
+          const NZ = function(ZZ) {
+            var fZ;
+            return null !== (fZ = Cs(us(ZZ))) && void 0 !== fZ ? fZ : ys.notFoundUrl()
+          }(pZ);
+          if (function(ZZ) {
+              return null !== Ra && Ra.hasBlockModelIcon(ZZ)
+            }(pZ) && !qs(pZ)) return {
             kind: "model",
-            url: Dt,
-            drawn: Hk(gt)
+            url: NZ,
+            drawn: ma(pZ)
           };
-          if ("Gun" === Yt) return {
+          if ("Gun" === rZ) return {
             kind: "gun",
-            url: Dt
+            url: NZ
           };
-          if (void 0 !== Lt && "GrayscaleArmour" === YS.itemTypeOf(Lt) || Object.hasOwn(mk.e, gt)) {
-            var dt;
-            const rt = null !== (dt = (0, mk.g)(tt)) && void 0 !== dt ? dt : (0, mk.g)(gt);
-            if (rt) return {
+          if (void 0 !== yZ && "GrayscaleArmour" === rs.itemTypeOf(yZ) || Object.hasOwn(Xa.e, pZ)) {
+            var gZ;
+            const fZ = null !== (gZ = (0, Xa.i)(ZZ)) && void 0 !== gZ ? gZ : (0, Xa.i)(pZ);
+            if (fZ) return {
               kind: "item",
-              url: Dt,
-              tint: rt
+              url: NZ,
+              tint: fZ
             }
           }
           return {
             kind: "item",
-            url: Dt
+            url: NZ
           }
         },
-        hasIcon: function(tt) {
-          return void 0 !== fS(tt) || ak(tt) || tt.startsWith(Fk)
+        hasIcon: function(ZZ) {
+          return void 0 !== zs(ZZ) || ia(ZZ) || ZZ.startsWith(Ea)
         },
-        isItemName: function(tt) {
-          return void 0 !== fS(tt)
+        isItemName: function(ZZ) {
+          return void 0 !== zs(ZZ)
         }
       };
 
-    function wS() {
-      (0, kt.installPageSources)({
+    function bs() {
+      (0, aZ.installPageSources)({
         commands: {
-          ...kt.DEFAULT_CLIENT_PAGE_SOURCES.commands,
-          setChunkAddDistance: Yk.r,
-          prewarmCreativeIcons: ck
+          ...aZ.DEFAULT_CLIENT_PAGE_SOURCES.commands,
+          setChunkAddDistance: Na.m,
+          prewarmCreativeIcons: ea
         },
-        queries: XS,
+        queries: ns,
         lookups: {
-          ...kt.DEFAULT_CLIENT_PAGE_SOURCES.lookups,
-          ...QS,
-          eZ: Yk.h,
-          drawCallStats: Dk.g,
-          iconsDrawAhead: Ok
+          ...aZ.DEFAULT_CLIENT_PAGE_SOURCES.lookups,
+          ...cs,
+          DW: Na.f,
+          drawCallStats: ga.k,
+          iconsDrawAhead: Wa
         }
-      }), (0, gk.c)(), xS(), (0, zr.isWebKit)() || (0, Lk.w)(), fk || (fk = !0, xt.g.subscribe("gameJoined", (() => {
-        var tt;
-        Zk = !1, null === (tt = hk) || void 0 === tt || tt(), hk = null;
+      }), (0, ya.d)(), Is(), (0, Ff.isWebKit)() || (0, ra.o)(), ha || (ha = !0, IZ.l.subscribe("gameJoined", (() => {
+        var ZZ;
+        na = !1, null === (ZZ = Aa) || void 0 === ZZ || ZZ(), Aa = null;
         for (const {
-            name: rt,
-            slot: Bt
+            name: fZ,
+            slot: QZ
           }
-          of Qk.splice(0)) Bt.asked.delete(rt)
-      })), xt.g.subscribe("gamePlayable", (() => {
-        Zk = !0, jk()
-      })), kt.gameBridge.subscribe("inventory", jk), kt.gameBridge.subscribe("itemIconsVersion", (() => {
-        Xk.clear(), jk()
+          of ca.splice(0)) QZ.asked.delete(fZ)
+      })), IZ.l.subscribe("gamePlayable", (() => {
+        na = !0, Sa()
+      })), aZ.gameBridge.subscribe("inventory", Sa), aZ.gameBridge.subscribe("itemIconsVersion", (() => {
+        Ja.clear(), Sa()
       })))
     }
-    var hS = Bt(461),
-      OS = Bt(44369);
+    var As = QZ(461),
+      Ws = QZ(44904);
 
-    function jS(tt) {
-      return tt.map(Math.floor).join(" ")
+    function Ss(ZZ) {
+      return ZZ.map(Math.floor).join(" ")
     }
 
-    function PS(tt) {
-      return null === tt.amount || 1 === tt.amount ? tt.name : `${tt.amount} ${tt.name}`
+    function Ls(ZZ) {
+      return null === ZZ.amount || 1 === ZZ.amount ? ZZ.name : `${ZZ.amount} ${ZZ.name}`
     }
-    var cS = Bt(44046);
+    var es = QZ(44519);
 
-    function bS(tt) {
-      var rt, Bt, kt;
-      if (!tt) return cS.e;
-      const St = tt.playerFeet();
-      if (!St) return "The player isn't in the world yet, so nothing in it can be seen.";
+    function Ms(ZZ) {
+      var fZ, QZ, aZ;
+      if (!ZZ) return es.g;
+      const sZ = ZZ.playerFeet();
+      if (!sZ) return "The player isn't in the world yet, so nothing in it can be seen.";
       const {
-        slots: Nt,
-        heldSlot: gt
-      } = tt.inventory();
-      return function(tt) {
-        const rt = [];
-        null !== tt.game && rt.push(`Game: ${tt.game}.`);
-        const Bt = null === tt.health ? "" : `, health ${Math.round(tt.health)}${null===tt.maxHealth?"":` of ${Math.round(tt.maxHealth)}`}`;
-        rt.push(`The player (the creator) stands at ${jS(tt.position)}${Bt}, ${tt.creative?"in":"not in"} creative mode.`);
-        const kt = tt.slots[tt.heldSlot];
-        rt.push(kt ? `Holding (slot ${tt.heldSlot}): ${PS(kt)}.` : `Holding nothing (slot ${tt.heldSlot} is empty).`);
-        const St = tt.slots.flatMap(((tt, rt) => tt ? [`slot ${rt}: ${PS(tt)}`] : []));
-        rt.push(St.length > 0 ? `Inventory: ${St.join(", ")}.` : "Inventory: empty.");
-        const Nt = rt => Math.hypot(rt.position[0] - tt.position[0], rt.position[1] - tt.position[1], rt.position[2] - tt.position[2]),
-          gt = [...tt.nearby].sort(((tt, rt) => Nt(tt) - Nt(rt)));
-        if (0 === gt.length) rt.push("No other players or mobs are near enough to see.");
+        slots: GZ,
+        heldSlot: pZ
+      } = ZZ.inventory();
+      return function(ZZ) {
+        const fZ = [];
+        null !== ZZ.game && fZ.push(`Game: ${ZZ.game}.`);
+        const QZ = null === ZZ.health ? "" : `, health ${Math.round(ZZ.health)}${null===ZZ.maxHealth?"":` of ${Math.round(ZZ.maxHealth)}`}`;
+        fZ.push(`The player (the creator) stands at ${Ss(ZZ.position)}${QZ}, ${ZZ.creative?"in":"not in"} creative mode.`);
+        const aZ = ZZ.slots[ZZ.heldSlot];
+        fZ.push(aZ ? `Holding (slot ${ZZ.heldSlot}): ${Ls(aZ)}.` : `Holding nothing (slot ${ZZ.heldSlot} is empty).`);
+        const sZ = ZZ.slots.flatMap(((ZZ, fZ) => ZZ ? [`slot ${fZ}: ${Ls(ZZ)}`] : []));
+        fZ.push(sZ.length > 0 ? `Inventory: ${sZ.join(", ")}.` : "Inventory: empty.");
+        const GZ = fZ => Math.hypot(fZ.position[0] - ZZ.position[0], fZ.position[1] - ZZ.position[1], fZ.position[2] - ZZ.position[2]),
+          pZ = [...ZZ.nearby].sort(((ZZ, fZ) => GZ(ZZ) - GZ(fZ)));
+        if (0 === pZ.length) fZ.push("No other players or mobs are near enough to see.");
         else {
-          rt.push("Near them, nearest first:");
-          for (const tt of gt.slice(0, 20)) {
-            const Bt = "player" === tt.kind ? `player "${tt.name||"?"}"` : tt.name && tt.name !== tt.kind ? `${tt.kind} "${tt.name}"` : tt.kind,
-              kt = Math.round(Nt(tt));
-            rt.push(`- ${Bt} at ${jS(tt.position)}, ${kt} block${1===kt?"":"s"} away`)
+          fZ.push("Near them, nearest first:");
+          for (const ZZ of pZ.slice(0, 20)) {
+            const QZ = "player" === ZZ.kind ? `player "${ZZ.name||"?"}"` : ZZ.name && ZZ.name !== ZZ.kind ? `${ZZ.kind} "${ZZ.name}"` : ZZ.kind,
+              aZ = Math.round(GZ(ZZ));
+            fZ.push(`- ${QZ} at ${Ss(ZZ.position)}, ${aZ} block${1===aZ?"":"s"} away`)
           }
-          gt.length > 20 && rt.push(`- and ${gt.length-20} more further away`)
+          pZ.length > 20 && fZ.push(`- and ${pZ.length-20} more further away`)
         }
-        return tt.droppedItems > 0 && rt.push(`${tt.droppedItems} dropped item${1===tt.droppedItems?" is":"s are"} on the ground nearby.`), rt.join("\n")
+        return ZZ.droppedItems > 0 && fZ.push(`${ZZ.droppedItems} dropped item${1===ZZ.droppedItems?" is":"s are"} on the ground nearby.`), fZ.join("\n")
       }({
-        game: null !== (rt = (0, vr.b)().gameNameWithVariation) && void 0 !== rt ? rt : null,
-        position: St,
-        health: null !== (Bt = Dt.c.get("_health")) && void 0 !== Bt ? Bt : null,
-        maxHealth: null !== (kt = Dt.c.get("_totalMaxHealth")) && void 0 !== kt ? kt : null,
-        creative: !0 === Dt.c.get("creative"),
-        heldSlot: gt,
-        slots: Nt,
-        nearby: tt.nearby(),
-        droppedItems: tt.droppedItems()
+        game: null !== (fZ = (0, xf.e)().gameNameWithVariation) && void 0 !== fZ ? fZ : null,
+        position: sZ,
+        health: null !== (QZ = NZ.c.get("_health")) && void 0 !== QZ ? QZ : null,
+        maxHealth: null !== (aZ = NZ.c.get("_totalMaxHealth")) && void 0 !== aZ ? aZ : null,
+        creative: !0 === NZ.c.get("creative"),
+        heldSlot: pZ,
+        slots: GZ,
+        nearby: ZZ.nearby(),
+        droppedItems: ZZ.droppedItems()
       })
     }
 
-    function mS(tt) {
-      if (null === tt || void 0 === tt || !tt.isCoreRunning) return null;
+    function Xs(ZZ) {
+      if (null === ZZ || void 0 === ZZ || !ZZ.isCoreRunning) return null;
       const {
-        api: rt,
-        chunks: Bt,
-        items: kt,
-        tables: St
-      } = tt;
+        api: fZ,
+        chunks: QZ,
+        items: aZ,
+        tables: sZ
+      } = ZZ;
       return {
         playerFeet() {
-          const tt = rt.wZ(rt.localId);
-          return null !== tt && void 0 !== tt && tt.every(Number.isFinite) ? tt : null
+          const ZZ = fZ.eW(fZ.localId);
+          return null !== ZZ && void 0 !== ZZ && ZZ.every(Number.isFinite) ? ZZ : null
         },
-        chunkBlocks: tt => Bt.isLoaded(tt[0], tt[1], tt[2]) ? (tt, rt, kt) => Bt.Id(tt, rt, kt) : null,
-        blockName: tt => St.nameOfId(tt),
+        chunkBlocks: ZZ => QZ.isLoaded(ZZ[0], ZZ[1], ZZ[2]) ? (ZZ, fZ, aZ) => QZ.ZI(ZZ, fZ, aZ) : null,
+        blockName: ZZ => sZ.nameOfId(ZZ),
         inventory: () => ({
-          slots: kt.playerItems().map((tt => tt ? {
-            name: tt.name,
-            amount: tt.amount
+          slots: aZ.playerItems().map((ZZ => ZZ ? {
+            name: ZZ.name,
+            amount: ZZ.amount
           } : null)),
-          heldSlot: kt.selectedSlot
+          heldSlot: aZ.selectedSlot
         }),
         nearby() {
-          const Bt = [];
-          for (let St = 0; St < rt.idStr.length; St++) {
-            var kt;
-            const Nt = rt.idStr[St],
-              gt = rt.serverIds[St],
-              Lt = rt.kinds[St];
-            if (null === Nt || rt.isLocal(gt) || Lt >>> Ft.d !== Ft.s.Lifeform) continue;
-            const Yt = rt.wZ(gt),
-              Dt = hS.g[Lt & Ft.e];
-            Yt && void 0 !== Dt && Bt.push({
-              kind: "Player" === Dt ? "player" : Dt,
-              name: null !== (kt = tt.clientApi.getEntityName(Nt)) && void 0 !== kt ? kt : null,
-              position: Yt
+          const QZ = [];
+          for (let sZ = 0; sZ < fZ.idStr.length; sZ++) {
+            var aZ;
+            const GZ = fZ.idStr[sZ],
+              pZ = fZ.serverIds[sZ],
+              yZ = fZ.kinds[sZ];
+            if (null === GZ || fZ.isLocal(pZ) || yZ >>> dZ.c !== dZ.q.Lifeform) continue;
+            const rZ = fZ.eW(pZ),
+              NZ = As.h[yZ & dZ.e];
+            rZ && void 0 !== NZ && QZ.push({
+              kind: "Player" === NZ ? "player" : NZ,
+              name: null !== (aZ = ZZ.clientApi.getEntityName(GZ)) && void 0 !== aZ ? aZ : null,
+              position: rZ
             })
           }
-          return Bt
+          return QZ
         },
         droppedItems() {
-          let tt = 0;
-          for (let Bt = 0; Bt < rt.idStr.length; Bt++) null !== rt.idStr[Bt] && rt.kinds[Bt] >>> Ft.d === Ft.s.Item && tt++;
-          return tt
+          let ZZ = 0;
+          for (let QZ = 0; QZ < fZ.idStr.length; QZ++) null !== fZ.idStr[QZ] && fZ.kinds[QZ] >>> dZ.c === dZ.q.Item && ZZ++;
+          return ZZ
         }
       }
     }
-    const yS = {
-        worldCodeAiChunk: tt => Promise.resolve(function(tt, rt) {
-          if (!tt) return cS.b;
-          const Bt = tt.playerFeet();
-          if (!Bt) return "The player isn't in the world yet, so no blocks can be seen.";
-          const kt = yt.h.vx,
-            St = (0, OS.f)(null !== rt && void 0 !== rt ? rt : Bt, kt),
-            Nt = tt.chunkBlocks(St);
-          return Nt ? (0, OS.c)(St, kt, ((rt, Bt, kt) => {
-            const St = Nt(rt, Bt, kt);
-            return 0 === St ? null : tt.blockName(St).split("|")[0]
-          }), Bt) : `The chunk from ${St.join(" ")} isn't loaded: only chunks near the player are. The player's feet are at ${Bt.map(Math.floor).join(" ")}.`
-        }(mS((0, gt.l)()), tt)),
-        worldCodeAiGameState: () => Promise.resolve(bS(mS((0, gt.l)())))
+    const ds = {
+        worldCodeAiChunk: ZZ => Promise.resolve(function(ZZ, fZ) {
+          if (!ZZ) return es.e;
+          const QZ = ZZ.playerFeet();
+          if (!QZ) return "The player isn't in the world yet, so no blocks can be seen.";
+          const aZ = XZ.h.IC,
+            sZ = (0, Ws.k)(null !== fZ && void 0 !== fZ ? fZ : QZ, aZ),
+            GZ = ZZ.chunkBlocks(sZ);
+          return GZ ? (0, Ws.e)(sZ, aZ, ((fZ, QZ, aZ) => {
+            const sZ = GZ(fZ, QZ, aZ);
+            return 0 === sZ ? null : ZZ.blockName(sZ).split("|")[0]
+          }), QZ) : `The chunk from ${sZ.join(" ")} isn't loaded: only chunks near the player are. The player's feet are at ${QZ.map(Math.floor).join(" ")}.`
+        }(Xs((0, pZ.h)()), ZZ)),
+        worldCodeAiGameState: () => Promise.resolve(Ms(Xs((0, pZ.h)())))
       },
-      FS = function(tt) {
-        const rt = pB(),
-          kt = pB(),
-          St = new Set,
-          Nt = new Set,
-          gt = () => {
-            var rt, Bt;
-            return null !== (rt = null === (Bt = tt.runtime()) || void 0 === Bt ? void 0 : Bt.currentViewer) && void 0 !== rt ? rt : null
+      Es = function(ZZ) {
+        const fZ = tQ(),
+          aZ = tQ(),
+          sZ = new Set,
+          GZ = new Set,
+          pZ = () => {
+            var fZ, QZ;
+            return null !== (fZ = null === (QZ = ZZ.runtime()) || void 0 === QZ ? void 0 : QZ.currentViewer) && void 0 !== fZ ? fZ : null
           };
-        let Lt = null,
-          Yt = null;
-        const Dt = (tt, rt) => ({
-            current: tt,
-            watch(Bt) {
-              let kt = tt();
-              return rt.add((() => {
-                const rt = tt();
-                rt !== kt && (kt = rt, Bt(rt))
+        let yZ = null,
+          rZ = null;
+        const NZ = (ZZ, fZ) => ({
+            current: ZZ,
+            watch(QZ) {
+              let aZ = ZZ();
+              return fZ.add((() => {
+                const fZ = ZZ();
+                fZ !== aZ && (aZ = fZ, QZ(fZ))
               }))
             }
           }),
-          dt = tt => ({
-            watch: rt => (tt.add(rt), () => {
-              tt.delete(rt)
+          gZ = ZZ => ({
+            watch: fZ => (ZZ.add(fZ), () => {
+              ZZ.delete(fZ)
             })
           }),
-          Ut = tt => {
-            const rt = gt(),
-              Bt = null === rt || void 0 === rt ? void 0 : rt.view;
-            rt && Bt && rt.seek(Math.max(0, Math.min(Bt.totalTicks - 1, Bt.kn + tt * wt.Gd)))
+          KZ = ZZ => {
+            const fZ = pZ(),
+              QZ = null === fZ || void 0 === fZ ? void 0 : fZ.view;
+            fZ && QZ && fZ.seek(Math.max(0, Math.min(QZ.totalTicks - 1, QZ.oC + ZZ * cZ.Ud)))
           },
-          Mt = {
-            replay: Dt((() => {
-              var tt;
-              const rt = gt(),
-                Bt = null !== (tt = null === rt || void 0 === rt ? void 0 : rt.view) && void 0 !== tt ? tt : null;
-              return null === rt || null === Bt || Bt.state === wt.rd.None ? (Lt = null, null) : (Lt = (0, nt.q)(Lt, {
-                id: rt.id,
-                kn: Bt.kn,
-                totalTicks: Bt.totalTicks,
-                hn: wt.Gd,
-                playing: Bt.state === wt.rd.Playing,
-                speed: Bt.speed,
-                cameraMode: Bt.cameraMode,
-                freecam: "freecam" === Bt.cameraMode
-              }), Lt)
-            }), rt),
-            replayEdits: Dt((() => {
-              var tt;
-              const rt = gt(),
-                Bt = null !== (tt = null === rt || void 0 === rt ? void 0 : rt.view) && void 0 !== tt ? tt : null;
-              return null === rt || null === Bt || Bt.state === wt.rd.None ? (Yt = null, null) : (Yt = (0, nt.q)(Yt, {
-                cameraKeyframes: [...rt.keyframes],
-                playbackMark: Bt.mark,
-                fileName: rt.fileName,
-                unsavedChanges: rt.unsavedChanges,
-                suggestSaveAs: rt.suggestSaveAs
-              }), Yt)
-            }), rt),
-            replayRecorder: Dt((() => {
-              var rt, Bt;
-              return null !== (rt = null === (Bt = tt.runtime()) || void 0 === Bt ? void 0 : Bt.recorder.current) && void 0 !== rt ? rt : mB.b.states.replayRecorder.current()
-            }), kt),
+          vZ = {
+            replay: NZ((() => {
+              var ZZ;
+              const fZ = pZ(),
+                QZ = null !== (ZZ = null === fZ || void 0 === fZ ? void 0 : fZ.view) && void 0 !== ZZ ? ZZ : null;
+              return null === fZ || null === QZ || QZ.state === cZ.Hd.None ? (yZ = null, null) : (yZ = (0, CZ.o)(yZ, {
+                id: fZ.id,
+                oC: QZ.oC,
+                totalTicks: QZ.totalTicks,
+                YC: cZ.Ud,
+                playing: QZ.state === cZ.Hd.Playing,
+                speed: QZ.speed,
+                cameraMode: QZ.cameraMode,
+                freecam: "freecam" === QZ.cameraMode
+              }), yZ)
+            }), fZ),
+            replayEdits: NZ((() => {
+              var ZZ;
+              const fZ = pZ(),
+                QZ = null !== (ZZ = null === fZ || void 0 === fZ ? void 0 : fZ.view) && void 0 !== ZZ ? ZZ : null;
+              return null === fZ || null === QZ || QZ.state === cZ.Hd.None ? (rZ = null, null) : (rZ = (0, CZ.o)(rZ, {
+                cameraKeyframes: [...fZ.keyframes],
+                playbackMark: QZ.mark,
+                fileName: fZ.fileName,
+                unsavedChanges: fZ.unsavedChanges,
+                suggestSaveAs: fZ.suggestSaveAs
+              }), rZ)
+            }), fZ),
+            replayRecorder: NZ((() => {
+              var fZ, QZ;
+              return null !== (fZ = null === (QZ = ZZ.runtime()) || void 0 === QZ ? void 0 : QZ.recorder.current) && void 0 !== fZ ? fZ : XQ.c.states.replayRecorder.current()
+            }), aZ),
             replayVideoExporting: {
-              current: cB.b,
-              watch: tt => (0, xt.j)("replayViewer|videoExportChanged", (() => {
-                tt((0, cB.b)())
+              current: eQ.d,
+              watch: ZZ => (0, IZ.p)("replayViewer|videoExportChanged", (() => {
+                ZZ((0, eQ.d)())
               }))
             }
           },
-          it = {
-            replayUiActionRequested: dt(Nt),
-            replayViewerRequested: dt(St)
+          uZ = {
+            replayUiActionRequested: gZ(GZ),
+            replayViewerRequested: gZ(sZ)
           },
-          Wt = tt => {
-            for (const rt of St) rt(tt)
+          qZ = ZZ => {
+            for (const fZ of sZ) fZ(ZZ)
           },
-          ft = () => {
-            var kt;
-            !0 === (null === (kt = gt()) || void 0 === kt ? void 0 : kt.isOpen) && Promise.all([Bt.e(138), Bt.e(93)]).then((() => Bt(65090))).then((Bt => {
+          zZ = () => {
+            var aZ;
+            !0 === (null === (aZ = pZ()) || void 0 === aZ ? void 0 : aZ.isOpen) && Promise.all([QZ.e(138), QZ.e(93)]).then((() => QZ(65932))).then((QZ => {
               let {
-                startWasmReplayVideoExport: kt
-              } = Bt;
-              return kt({
-                viewer: gt,
+                startWasmReplayVideoExport: aZ
+              } = QZ;
+              return aZ({
+                viewer: pZ,
                 canvas: () => {
-                  var rt, Bt;
-                  return null !== (rt = null === (Bt = tt.canvas) || void 0 === Bt ? void 0 : Bt.call(tt)) && void 0 !== rt ? rt : null
+                  var fZ, QZ;
+                  return null !== (fZ = null === (QZ = ZZ.canvas) || void 0 === QZ ? void 0 : QZ.call(ZZ)) && void 0 !== fZ ? fZ : null
                 },
-                watchViewer: rt.add,
-                requestViewer: Wt
+                watchViewer: fZ.add,
+                requestViewer: qZ
               })
-            }), (tt => {
-              console.error("Couldn't load the video export", tt), MB.NotificationProvider.showAlertPopup({
+            }), (ZZ => {
+              console.error("Couldn't load the video export", ZZ), uQ.NotificationProvider.showAlertPopup({
                 title: "Video export failed",
                 subtitle: "Check your connection, then try again."
               })
-            })).catch((tt => {
-              console.error("The video export failed", tt)
+            })).catch((ZZ => {
+              console.error("The video export failed", ZZ)
             }))
           },
-          Kt = {
-            replayAction(tt) {
-              if ((0, cB.b)()) return;
-              const rt = gt();
-              switch (tt) {
+          hZ = {
+            replayAction(ZZ) {
+              if ((0, eQ.d)()) return;
+              const fZ = pZ();
+              switch (ZZ) {
                 case "replaySkipBack":
-                  Ut(-1);
+                  KZ(-1);
                   break;
                 case "replaySkipForward":
-                  Ut(1);
+                  KZ(1);
                   break;
                 case "replaySpeedUp":
                 case "replaySpeedDown":
-                  null !== rt && void 0 !== rt && rt.view && rt.setSpeed((0, PB.e)(rt.view.speed, "replaySpeedUp" === tt ? "up" : "down"));
+                  null !== fZ && void 0 !== fZ && fZ.view && fZ.setSpeed((0, LQ.g)(fZ.view.speed, "replaySpeedUp" === ZZ ? "up" : "down"));
                   break;
                 case "replayRecordKeyframe":
-                  null === rt || void 0 === rt || rt.addKeyframe()
+                  null === fZ || void 0 === fZ || fZ.addKeyframe()
               }
             },
-            setReplayPlaying(tt) {
-              var rt, Bt;
-              (0, cB.b)() || (tt ? null === (rt = gt()) || void 0 === rt || rt.play() : null === (Bt = gt()) || void 0 === Bt || Bt.pause())
+            setReplayPlaying(ZZ) {
+              var fZ, QZ;
+              (0, eQ.d)() || (ZZ ? null === (fZ = pZ()) || void 0 === fZ || fZ.play() : null === (QZ = pZ()) || void 0 === QZ || QZ.pause())
             },
-            seekReplay(tt) {
-              var rt;
+            seekReplay(ZZ) {
+              var fZ;
               let {
-                kn: Bt,
-                ignorePlaybackMark: kt
-              } = tt;
-              null === (rt = gt()) || void 0 === rt || rt.seek(Bt, null !== kt && void 0 !== kt && kt)
+                oC: QZ,
+                ignorePlaybackMark: aZ
+              } = ZZ;
+              null === (fZ = pZ()) || void 0 === fZ || fZ.seek(QZ, null !== aZ && void 0 !== aZ && aZ)
             },
-            setReplayCameraMode(tt) {
-              var rt;
-              null === (rt = gt()) || void 0 === rt || rt.setCameraMode(tt)
+            setReplayCameraMode(ZZ) {
+              var fZ;
+              null === (fZ = pZ()) || void 0 === fZ || fZ.setCameraMode(ZZ)
             },
             syncReplayCameraMode() {},
-            setReplayCameraKeyframe(tt) {
-              var rt;
-              null === (rt = gt()) || void 0 === rt || rt.setKeyframe(tt)
+            setReplayCameraKeyframe(ZZ) {
+              var fZ;
+              null === (fZ = pZ()) || void 0 === fZ || fZ.setKeyframe(ZZ)
             },
-            moveReplayCameraKeyframe(tt) {
-              var rt;
+            moveReplayCameraKeyframe(ZZ) {
+              var fZ;
               let {
-                from: Bt,
-                to: kt
-              } = tt;
-              null === (rt = gt()) || void 0 === rt || rt.moveKeyframe(Bt, kt)
+                from: QZ,
+                to: aZ
+              } = ZZ;
+              null === (fZ = pZ()) || void 0 === fZ || fZ.moveKeyframe(QZ, aZ)
             },
-            deleteReplayCameraKeyframes(tt) {
-              var rt;
+            deleteReplayCameraKeyframes(ZZ) {
+              var fZ;
               let {
-                start: Bt,
-                end: kt
-              } = tt;
-              null === (rt = gt()) || void 0 === rt || rt.deleteKeyframes(Bt, kt)
+                start: QZ,
+                end: aZ
+              } = ZZ;
+              null === (fZ = pZ()) || void 0 === fZ || fZ.deleteKeyframes(QZ, aZ)
             },
-            setReplayPlaybackMark(tt) {
-              var rt;
-              null === (rt = gt()) || void 0 === rt || rt.setMark(tt)
+            setReplayPlaybackMark(ZZ) {
+              var fZ;
+              null === (fZ = pZ()) || void 0 === fZ || fZ.setMark(ZZ)
             },
             playReplayFromStart() {
-              var tt;
-              null === (tt = gt()) || void 0 === tt || tt.playFromStart()
+              var ZZ;
+              null === (ZZ = pZ()) || void 0 === ZZ || ZZ.playFromStart()
             },
-            cropReplay(tt) {
-              var rt, Bt;
+            cropReplay(ZZ) {
+              var fZ, QZ;
               let {
-                start: kt,
-                end: St
-              } = tt;
-              return !(0, cB.b)() && (null !== (rt = null === (Bt = gt()) || void 0 === Bt ? void 0 : Bt.crop(kt, St)) && void 0 !== rt && rt)
+                start: aZ,
+                end: sZ
+              } = ZZ;
+              return !(0, eQ.d)() && (null !== (fZ = null === (QZ = pZ()) || void 0 === QZ ? void 0 : QZ.crop(aZ, sZ)) && void 0 !== fZ && fZ)
             },
-            holdReplayForShaderPackFailure(tt) {
-              const rt = gt();
-              rt && (rt.holdForShaderPackFailure(), function(tt) {
-                Bt.e(166).then((() => Bt(42281))).then((rt => {
+            holdReplayForShaderPackFailure(ZZ) {
+              const fZ = pZ();
+              fZ && (fZ.holdForShaderPackFailure(), function(ZZ) {
+                QZ.e(165).then((() => QZ(42725))).then((fZ => {
                   let {
-                    shaderPackPage: Bt
-                  } = rt;
-                  Bt.block(tt)
-                })).catch((tt => {
-                  console.warn("[bloxd-wasm-client] the shader pack could not be blocked", tt)
+                    shaderPackPage: QZ
+                  } = fZ;
+                  QZ.block(ZZ)
+                })).catch((ZZ => {
+                  console.warn("[bloxd-wasm-client] the shader pack could not be blocked", ZZ)
                 }))
-              }(tt))
+              }(ZZ))
             },
             exportReplayVideo() {
-              ft()
+              zZ()
             },
             toggleRecording() {
-              var rt;
-              null === (rt = tt.runtime()) || void 0 === rt || rt.recorder.toggleRecording()
+              var fZ;
+              null === (fZ = ZZ.runtime()) || void 0 === fZ || fZ.recorder.toggleRecording()
             },
             saveClip() {
-              var rt;
-              null === (rt = tt.runtime()) || void 0 === rt || rt.recorder.saveClip()
+              var fZ;
+              null === (fZ = ZZ.runtime()) || void 0 === fZ || fZ.recorder.saveClip()
             },
-            setRecorderPrefs(rt) {
-              var Bt;
+            setRecorderPrefs(fZ) {
+              var QZ;
               let {
-                clipping: kt,
-                clipSeconds: St
-              } = rt;
-              null === (Bt = tt.runtime()) || void 0 === Bt || Bt.recorder.setPrefs(kt, St)
+                clipping: aZ,
+                clipSeconds: sZ
+              } = fZ;
+              null === (QZ = ZZ.runtime()) || void 0 === QZ || QZ.recorder.setPrefs(aZ, sZ)
             },
-            setReplayViewerOpen(rt) {
-              var Bt;
-              (0, cr.g)(rt) && (null === (Bt = tt.runtime()) || void 0 === Bt || Bt.recorder.viewerShown(rt))
+            setReplayViewerOpen(fZ) {
+              var QZ;
+              (0, Lf.h)(fZ) && (null === (QZ = ZZ.runtime()) || void 0 === QZ || QZ.recorder.viewerShown(fZ))
             },
-            recordFlyingMiddleText(rt) {
-              var Bt;
+            recordFlyingMiddleText(fZ) {
+              var QZ;
               let {
-                content: kt,
-                sS: St,
-                angle: Nt,
-                CS: gt
-              } = rt;
-              null === (Bt = tt.runtime()) || void 0 === Bt || Bt.recorder.recordFlyingText(JSON.stringify(kt), St, Nt, gt)
+                content: aZ,
+                lQ: sZ,
+                angle: GZ,
+                xQ: pZ
+              } = fZ;
+              null === (QZ = ZZ.runtime()) || void 0 === QZ || QZ.recorder.recordFlyingText(JSON.stringify(aZ), sZ, GZ, pZ)
             },
-            dragReplayCamera(rt) {
-              var Bt;
+            dragReplayCamera(fZ) {
+              var QZ;
               let {
-                dx: kt,
-                dy: St
-              } = rt;
-              null === (Bt = tt.freecam()) || void 0 === Bt || Bt.drag(kt, St)
+                dx: aZ,
+                dy: sZ
+              } = fZ;
+              null === (QZ = ZZ.freecam()) || void 0 === QZ || QZ.drag(aZ, sZ)
             },
-            moveReplayFreecam(rt) {
-              var Bt;
-              null === (Bt = tt.freecam()) || void 0 === Bt || Bt.move(rt)
+            moveReplayFreecam(fZ) {
+              var QZ;
+              null === (QZ = ZZ.freecam()) || void 0 === QZ || QZ.move(fZ)
             },
-            holdReplayFreecamVertical(rt) {
-              var Bt;
+            holdReplayFreecamVertical(fZ) {
+              var QZ;
               let {
-                action: kt,
-                held: St
-              } = rt;
-              null === (Bt = tt.freecam()) || void 0 === Bt || Bt.holdVertical(kt, St)
+                action: aZ,
+                held: sZ
+              } = fZ;
+              null === (QZ = ZZ.freecam()) || void 0 === QZ || QZ.holdVertical(aZ, sZ)
             }
           },
-          Zt = tt => {
-            var rt;
-            const Bt = gt(),
-              kt = null !== (rt = null === Bt || void 0 === Bt ? void 0 : Bt.view) && void 0 !== rt ? rt : null;
-            yB.has(tt) ? (tt => {
-              for (const rt of Nt) rt(tt)
-            })(tt) : FB.has(tt) ? Kt.replayAction(tt) : "replayPlayPause" === tt ? Bt && kt && kt.state !== wt.rd.None && Kt.setReplayPlaying(kt.state !== wt.rd.Playing) : "replayChangeCameraMode" === tt ? null === Bt || void 0 === Bt || Bt.cycleCameraMode() : "replayExit" === tt ? !0 === (null === Bt || void 0 === Bt ? void 0 : Bt.inPlayback) && (0, vr.m)((0, bB.e)()) : "replayExportVideo" === tt && ft()
+          oZ = ZZ => {
+            var fZ;
+            const QZ = pZ(),
+              aZ = null !== (fZ = null === QZ || void 0 === QZ ? void 0 : QZ.view) && void 0 !== fZ ? fZ : null;
+            dQ.has(ZZ) ? (ZZ => {
+              for (const fZ of GZ) fZ(ZZ)
+            })(ZZ) : EQ.has(ZZ) ? hZ.replayAction(ZZ) : "replayPlayPause" === ZZ ? QZ && aZ && aZ.state !== cZ.Hd.None && hZ.setReplayPlaying(aZ.state !== cZ.Hd.Playing) : "replayChangeCameraMode" === ZZ ? null === QZ || void 0 === QZ || QZ.cycleCameraMode() : "replayExit" === ZZ ? !0 === (null === QZ || void 0 === QZ ? void 0 : QZ.inPlayback) && (0, xf.l)((0, MQ.c)()) : "replayExportVideo" === ZZ && zZ()
           };
-        let Xt = !1;
+        let nZ = !1;
         return {
-          states: Mt,
-          events: it,
-          commands: Kt,
+          states: vZ,
+          events: uZ,
+          commands: hZ,
           lookups: {
             replayCamera() {
-              var rt, Bt, kt;
-              return !0 !== (null === (rt = gt()) || void 0 === rt ? void 0 : rt.isOpen) ? null : null !== (Bt = null === (kt = tt.cameraView) || void 0 === kt ? void 0 : kt.call(tt)) && void 0 !== Bt ? Bt : null
+              var fZ, QZ, aZ;
+              return !0 !== (null === (fZ = pZ()) || void 0 === fZ ? void 0 : fZ.isOpen) ? null : null !== (QZ = null === (aZ = ZZ.cameraView) || void 0 === aZ ? void 0 : aZ.call(ZZ)) && void 0 !== QZ ? QZ : null
             },
             leaveGameReloadsPage() {
-              var tt;
-              return !0 === (null === (tt = gt()) || void 0 === tt ? void 0 : tt.inPlayback)
+              var ZZ;
+              return !0 === (null === (ZZ = pZ()) || void 0 === ZZ ? void 0 : ZZ.inPlayback)
             }
           },
           feed: {
             viewerChanged: () => {
-              var tt;
-              const Bt = !0 === (null === (tt = gt()) || void 0 === tt ? void 0 : tt.inPlayback);
-              Bt !== Xt && (Xt = Bt, xt.g.Fx("connectedGameChanged")), rt.fire()
+              var ZZ;
+              const QZ = !0 === (null === (ZZ = pZ()) || void 0 === ZZ ? void 0 : ZZ.inPlayback);
+              QZ !== nZ && (nZ = QZ, IZ.l.jI("connectedGameChanged")), fZ.fire()
             },
-            recorderChanged: kt.fire,
-            keyDown: tt => {
-              var rt;
-              switch (tt) {
+            recorderChanged: aZ.fire,
+            keyDown: ZZ => {
+              var fZ;
+              switch (ZZ) {
                 case "recordGame":
-                  return void Kt.toggleRecording();
+                  return void hZ.toggleRecording();
                 case "recordClip":
-                  return void((0, cr.c)() || Kt.saveClip())
-              }(0, cB.b)() || ("replayViewerOpen" !== tt ? tt.startsWith("replay") && ((0, cr.c)() || !0 === (null === (rt = gt()) || void 0 === rt ? void 0 : rt.inPlayback)) && Zt(tt) : Wt("toggle"))
+                  return void((0, Lf.d)() || hZ.saveClip())
+              }(0, eQ.d)() || ("replayViewerOpen" !== ZZ ? ZZ.startsWith("replay") && ((0, Lf.d)() || !0 === (null === (fZ = pZ()) || void 0 === fZ ? void 0 : fZ.inPlayback)) && oZ(ZZ) : qZ("toggle"))
             }
           }
         }
       }({
-        runtime: St.o,
+        runtime: sZ.r,
         cameraView: () => {
-          var tt;
-          const rt = null === (tt = (0, gt.l)()) || void 0 === tt ? void 0 : tt.renderFrame;
-          if (!rt) return null;
-          const [Bt, kt, St] = rt.cameraPosition, [Nt, Lt, Yt] = rt.cameraDirection;
+          var ZZ;
+          const fZ = null === (ZZ = (0, pZ.h)()) || void 0 === ZZ ? void 0 : ZZ.renderFrame;
+          if (!fZ) return null;
+          const [QZ, aZ, sZ] = fZ.cameraPosition, [GZ, yZ, rZ] = fZ.cameraDirection;
           return {
-            position: [Bt, kt, St],
-            direction: [Nt, Lt, Yt]
+            position: [QZ, aZ, sZ],
+            direction: [GZ, yZ, rZ]
           }
         },
         canvas: () => {
-          var tt, rt, Bt;
-          return null !== (tt = null === (rt = (Bt = (0, Nt.G)()).canvas) || void 0 === rt ? void 0 : rt.call(Bt)) && void 0 !== tt ? tt : null
+          var ZZ, fZ, QZ;
+          return null !== (ZZ = null === (fZ = (QZ = (0, GZ.N)()).canvas) || void 0 === fZ ? void 0 : fZ.call(QZ)) && void 0 !== ZZ ? ZZ : null
         },
-        freecam: St.l
+        freecam: sZ.n
       }),
-      pS = {
+      ts = {
         states: {
-          ...Zr,
-          ...Or.j,
-          ...FS.states,
-          ...CB,
-          ...tr
+          ...hf,
+          ...Af.i,
+          ...Es.states,
+          ...PQ,
+          ...BZ
         },
         events: {
-          ...Xr,
-          ...ct,
-          ...Or.f,
-          ...ut.e,
-          ...EB.j,
-          ...FS.events,
-          ...VB,
-          ...Tt.k
+          ...of,
+          ...LZ,
+          ...Af.e,
+          ...UZ.e,
+          ...Za.g,
+          ...Es.events,
+          ...UQ,
+          ...PZ.j
         },
         commands: {
-          ...Vt,
-          ...wr,
-          ...mt,
-          ...Or.c,
-          ...KB,
-          ...RB,
-          ...Tt.i,
-          ...Rr,
-          ...FS.commands,
-          ...eB,
-          ...rr,
-          ...Nk,
-          ...jr
+          ...HZ,
+          ...Jf,
+          ...MZ,
+          ...Af.b,
+          ...oQ,
+          ...BQ,
+          ...PZ.f,
+          ...Bf,
+          ...Es.commands,
+          ...mQ,
+          ...Zf,
+          ...pa,
+          ...Wf
         },
         queries: {
-          ...Or.h,
-          ...yS
+          ...Af.g,
+          ...ds
         },
         lookups: {
-          ...hr,
-          ...Ht,
-          ...EB.k,
-          ...FS.lookups,
-          ...Ct,
-          ...jB,
-          ...Sk,
-          ...Br
+          ...bf,
+          ...RZ,
+          ...Za.i,
+          ...Es.lookups,
+          ...iZ,
+          ...SQ,
+          ...Ga,
+          ...ff
         }
       };
 
-    function aS() {
-      (0, Lt.f)(Pt.i), (0, St.s)(FS.feed), (0, ut.g)(), XB(), HB || (HB = !0, (0, Pt.h)(zt.w, (tt => {
-        const rt = (0, ot.e)(zt.w, tt);
-        (0, ot.c)(rt) && xt.g.Fx("showShopFromServer", {
-          toggle: rt.sN,
-          CN: rt.CN
+    function Hs() {
+      (0, yZ.f)(SZ.o), (0, sZ.u)(Es.feed), (0, UZ.f)(), JQ(), lQ || (lQ = !0, (0, SZ.n)(YZ.n, (ZZ => {
+        const fZ = (0, FZ.g)(YZ.n, ZZ);
+        (0, FZ.d)(fZ) && IZ.l.jI("showShopFromServer", {
+          toggle: fZ.yf,
+          rf: fZ.rf
         }, !0)
-      })), (0, Pt.h)(Qt.Pc.OverShopInfo, (tt => {
-        const rt = (0, ot.f)(tt);
-        (0, ot.c)(rt) && xt.g.Fx("overShopInfo", rt.info, !0)
-      })), (0, Pt.h)(Qt.Pc.ShowShopTutorial, (() => {
-        xt.g.Fx("showShopTutorial", null, !0)
-      }))), qB || (qB = !0, (0, Pt.c)((() => {
-        var tt;
-        (0, TB.resetLeaveEvents)(), null === (tt = zB) || void 0 === tt || tt(), zB = (0, Pt.b)() ? (0, JB.onVisitSessionGameServerConnected)(Pt.b) : null, (0, Pt.b)() || xt.g.jW()
-      })), (0, Pt.h)(Qt.Pc.SetCookie, (tt => {
-        const rt = (0, ot.f)(tt),
-          Bt = (0, vr.b)().gameNameWithVariation;
-        (0, ot.c)(rt) && "string" === typeof rt.key && null !== Bt && (0, uB.setCookie)(Bt, rt.key, rt.value)
-      })), (0, Pt.h)(Qt.Pc.LeaveValues, (tt => {
-        const rt = (0, ot.f)(tt);
-        if ((0, ot.c)(rt) && "string" === typeof rt.leaveEventType) {
+      })), (0, SZ.n)(JZ.Nc.OverShopInfo, (ZZ => {
+        const fZ = (0, FZ.i)(ZZ);
+        (0, FZ.d)(fZ) && IZ.l.jI("overShopInfo", fZ.info, !0)
+      })), (0, SZ.n)(JZ.Nc.ShowShopTutorial, (() => {
+        IZ.l.jI("showShopTutorial", null, !0)
+      }))), OQ || (OQ = !0, (0, SZ.g)((() => {
+        var ZZ;
+        (0, kQ.resetLeaveEvents)(), null === (ZZ = FQ) || void 0 === ZZ || ZZ(), FQ = (0, SZ.c)() ? (0, DQ.onVisitSessionGameServerConnected)(SZ.c) : null, (0, SZ.c)() || IZ.l.QJ()
+      })), (0, SZ.n)(JZ.Nc.SetCookie, (ZZ => {
+        const fZ = (0, FZ.i)(ZZ),
+          QZ = (0, xf.e)().gameNameWithVariation;
+        (0, FZ.d)(fZ) && "string" === typeof fZ.key && null !== QZ && (0, VQ.setCookie)(QZ, fZ.key, fZ.value)
+      })), (0, SZ.n)(JZ.Nc.LeaveValues, (ZZ => {
+        const fZ = (0, FZ.i)(ZZ);
+        if ((0, FZ.d)(fZ) && "string" === typeof fZ.leaveEventType) {
           const {
-            leaveEventType: tt,
-            category: Bt,
-            subCategory: kt,
-            value: St
-          } = rt;
-          (0, TB.updateLeaveValue)({
-            leaveEventType: tt,
-            category: Bt,
-            subCategory: kt,
-            value: St
+            leaveEventType: ZZ,
+            category: QZ,
+            subCategory: aZ,
+            value: sZ
+          } = fZ;
+          (0, kQ.updateLeaveValue)({
+            leaveEventType: ZZ,
+            category: QZ,
+            subCategory: aZ,
+            value: sZ
           })
         }
-      })), (0, Pt.h)(Qt.Pc.CustomAnalyticsEvent, (tt => {
-        const rt = (0, ot.f)(tt);
-        if ((0, ot.c)(rt) && "string" === typeof rt.cat1) {
+      })), (0, SZ.n)(JZ.Nc.CustomAnalyticsEvent, (ZZ => {
+        const fZ = (0, FZ.i)(ZZ);
+        if ((0, FZ.d)(fZ) && "string" === typeof fZ.cat1) {
           const {
-            cat1: tt,
-            cat2: Bt,
-            cat3: kt,
-            value: St
-          } = rt;
-          (0, TB.logCustomAnalyticsEvent)({
-            cat1: tt,
-            cat2: Bt,
-            cat3: kt,
-            value: St
+            cat1: ZZ,
+            cat2: QZ,
+            cat3: aZ,
+            value: sZ
+          } = fZ;
+          (0, kQ.logCustomAnalyticsEvent)({
+            cat1: ZZ,
+            cat2: QZ,
+            cat3: aZ,
+            value: sZ
           })
         }
-      })), (0, Pt.h)(Qt.Pc.ProgressionEvent, (tt => {
-        const rt = (0, ot.f)(tt);
-        if ((0, ot.c)(rt)) {
+      })), (0, SZ.n)(JZ.Nc.ProgressionEvent, (ZZ => {
+        const fZ = (0, FZ.i)(ZZ);
+        if ((0, FZ.d)(fZ)) {
           const {
-            type: tt,
-            location1: Bt,
-            location2: kt,
-            location3: St,
-            score: Nt
-          } = rt;
-          (0, TB.logProgressionEvent)({
-            type: tt,
-            location1: Bt,
-            location2: kt,
-            location3: St,
-            score: Nt
+            type: ZZ,
+            location1: QZ,
+            location2: aZ,
+            location3: sZ,
+            score: GZ
+          } = fZ;
+          (0, kQ.logProgressionEvent)({
+            type: ZZ,
+            location1: QZ,
+            location2: aZ,
+            location3: sZ,
+            score: GZ
           })
         }
-      })), (0, Pt.h)(Qt.Pc.ResourceEvent, (tt => {
-        const rt = (0, ot.f)(tt);
-        if ((0, ot.c)(rt)) {
+      })), (0, SZ.n)(JZ.Nc.ResourceEvent, (ZZ => {
+        const fZ = (0, FZ.i)(ZZ);
+        if ((0, FZ.d)(fZ)) {
           const {
-            type: tt,
-            resourceType: Bt,
-            amount: kt,
-            category: St,
-            itemName: Nt
-          } = rt;
-          (0, TB.logResourceEvent)({
-            type: tt,
-            resourceType: Bt,
-            amount: kt,
-            category: St,
-            itemName: Nt
+            type: ZZ,
+            resourceType: QZ,
+            amount: aZ,
+            category: sZ,
+            itemName: GZ
+          } = fZ;
+          (0, kQ.logResourceEvent)({
+            type: ZZ,
+            resourceType: QZ,
+            amount: aZ,
+            category: sZ,
+            itemName: GZ
           })
         }
-      })), (0, Pt.h)(Qt.Pc.LeaderboardResponse, (tt => {
-        const rt = (0, ot.f)(tt);
-        if ((0, ot.c)(rt)) {
+      })), (0, SZ.n)(JZ.Nc.LeaderboardResponse, (ZZ => {
+        const fZ = (0, FZ.i)(ZZ);
+        if ((0, FZ.d)(fZ)) {
           const {
-            category: tt,
-            timeframe: Bt,
-            seeTop: kt,
-            data: St
-          } = rt;
-          xt.g.Fx("leaderboardResponse", {
-            category: tt,
-            timeframe: Bt,
-            seeTop: kt,
-            data: St
+            category: ZZ,
+            timeframe: QZ,
+            seeTop: aZ,
+            data: sZ
+          } = fZ;
+          IZ.l.jI("leaderboardResponse", {
+            category: ZZ,
+            timeframe: QZ,
+            seeTop: aZ,
+            data: sZ
           })
         }
-      })), (0, Pt.h)(zt.E, (tt => {
-        const rt = (0, ot.e)(zt.E, tt);
-        "string" === typeof rt && (0, AB.c)(tt.conn, rt)
-      })), (0, Pt.h)(zt.F, (tt => {
-        const rt = (0, ot.e)(zt.F, tt);
-        "string" === typeof rt && console.error(`[logErrorToConsole]: ${rt}`)
-      }))), It(), (0, EB.e)(), Gr || (Gr = !0, (0, Pt.h)(zt.m, (tt => {
-        const rt = (0, ot.e)(zt.m, tt);
-        void 0 !== rt && (0, Ir.n)(rt)
-      }))), LB(), Jr(), Nr || (Nr = !0, (0, Nt.r)(gr)), kt.gameBridge.attach(pS), wS()
+      })), (0, SZ.n)(YZ.w, (ZZ => {
+        const fZ = (0, FZ.g)(YZ.w, ZZ);
+        "string" === typeof fZ && (0, YQ.d)(ZZ.conn, fZ)
+      })), (0, SZ.n)(YZ.z, (ZZ => {
+        const fZ = (0, FZ.g)(YZ.z, ZZ);
+        "string" === typeof fZ && console.error(`[logErrorToConsole]: ${fZ}`)
+      }))), lZ(), (0, Za.b)(), jf || (jf = !0, (0, SZ.n)(YZ.d, (ZZ => {
+        const fZ = (0, FZ.g)(YZ.d, ZZ);
+        void 0 !== fZ && (0, wf.v)(fZ)
+      }))), rQ(), Df(), sf || (sf = !0, (0, GZ.t)(Gf)), aZ.gameBridge.attach(ts), bs()
     }
   },
-  41794: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => gt,
-      g: () => Lt
+  42237: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => pZ,
+      f: () => yZ
     });
-    var kt = Bt(41799);
-    let St = null,
-      Nt = null;
+    var aZ = QZ(42244);
+    let sZ = null,
+      GZ = null;
 
-    function gt() {
-      return St ??= Bt.e(86).then((() => Bt(44592))).catch((tt => {
-        throw St = null, tt
-      })), St
+    function pZ() {
+      return sZ ??= QZ.e(86).then((() => QZ(45146))).catch((ZZ => {
+        throw sZ = null, ZZ
+      })), sZ
     }
 
-    function Lt() {
-      return Nt ??= Promise.all([gt(), (0, kt.d)()]).then((tt => {
-        let [rt] = tt;
-        return rt
-      }), (tt => {
-        throw Nt = null, tt
-      })), Nt
+    function yZ() {
+      return GZ ??= Promise.all([pZ(), (0, aZ.h)()]).then((ZZ => {
+        let [fZ] = ZZ;
+        return fZ
+      }), (ZZ => {
+        throw GZ = null, ZZ
+      })), GZ
     }
   },
-  9987: (tt, rt, Bt) => {
-    function kt(tt) {
-      let rt = Nt[tt];
-      const Bt = tt.split(" ");
-      if (Bt.splice(Bt.length - 2, 2), Bt.length > 0) {
-        const tt = Bt.join(" "),
-          kt = St[tt];
-        kt && (rt = kt)
+  10258: (ZZ, fZ, QZ) => {
+    function aZ(ZZ) {
+      let fZ = GZ[ZZ];
+      const QZ = ZZ.split(" ");
+      if (QZ.splice(QZ.length - 2, 2), QZ.length > 0) {
+        const ZZ = QZ.join(" "),
+          aZ = sZ[ZZ];
+        aZ && (fZ = aZ)
       }
-      return rt
+      return fZ
     }
-    Bt.d(rt, {
-      e: () => Nt,
-      g: () => kt
+    QZ.d(fZ, {
+      e: () => GZ,
+      i: () => aZ
     });
-    const St = {
+    const sZ = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -2839,7 +2855,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      Nt = {
+      GZ = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -2847,33 +2863,33 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  42590: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => gt,
-      f: () => St,
-      i: () => Nt,
-      k: () => Lt,
-      o: () => Yt
+  43037: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => pZ,
+      f: () => sZ,
+      g: () => GZ,
+      j: () => yZ,
+      l: () => rZ
     });
-    var kt = Bt(799);
-    const St = "Plugin|LobbyPromo|Offer",
-      Nt = "Plugin|LobbyPromo|Open",
-      gt = "Plugin|LobbyPromo|Close",
-      Lt = "lobbyPromoShown";
+    var aZ = QZ(764);
+    const sZ = "Plugin|LobbyPromo|Offer",
+      GZ = "Plugin|LobbyPromo|Open",
+      pZ = "Plugin|LobbyPromo|Close",
+      yZ = "lobbyPromoShown";
 
-    function Yt(tt) {
-      if (null === tt || "object" !== typeof tt) return null;
-      const rt = tt.pack;
-      return (0, kt.C)(rt) ? {
-        pack: rt
+    function rZ(ZZ) {
+      if (null === ZZ || "object" !== typeof ZZ) return null;
+      const fZ = ZZ.pack;
+      return (0, aZ.B)(fZ) ? {
+        pack: fZ
       } : null
     }
   },
-  10144: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => kt
+  10393: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => aZ
     });
-    const kt = {
+    const aZ = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -3033,20 +3049,20 @@ export const modules = {
       }
     }
   },
-  39383: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => kt,
-      f: () => St
+  39848: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => aZ,
+      f: () => sZ
     });
-    const kt = "bedwarsQuickBuy",
-      St = ["damage", "protection", "generator"]
+    const aZ = "bedwarsQuickBuy",
+      sZ = ["damage", "protection", "generator"]
   },
-  8128: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => kt
+  8407: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => aZ
     });
-    const kt = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
+    const aZ = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

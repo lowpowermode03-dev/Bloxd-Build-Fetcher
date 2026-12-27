@@ -1,293 +1,293 @@
 export const id = 62;
-export const ids = [62, 298];
+export const ids = [62, 299];
 export const modules = {
-  39605: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      packDisplayName: () => it,
-      packModelMessage: () => Wt,
-      packModelSummary: () => Kt,
-      refusedPackModels: () => ft
+  40076: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      packDisplayName: () => uZ,
+      packModelMessage: () => qZ,
+      packModelSummary: () => hZ,
+      refusedPackModels: () => zZ
     });
-    var kt = Bt(6344),
-      St = Bt(6348);
-    const Nt = "DRACO",
-      gt = 0,
-      Lt = 1,
-      Yt = 0,
-      Dt = 1,
-      dt = 32768;
+    var aZ = QZ(6615),
+      sZ = QZ(6619);
+    const GZ = "DRACO",
+      pZ = 0,
+      yZ = 1,
+      rZ = 0,
+      NZ = 1,
+      gZ = 32768;
 
-    function xt(tt) {
-      const rt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
-      let Bt = 0;
-      const kt = () => {
-          if (Bt >= tt.byteLength) throw new RangeError("past the stream");
-          return tt[Bt++]
+    function IZ(ZZ) {
+      const fZ = new DataView(ZZ.buffer, ZZ.byteOffset, ZZ.byteLength);
+      let QZ = 0;
+      const aZ = () => {
+          if (QZ >= ZZ.byteLength) throw new RangeError("past the stream");
+          return ZZ[QZ++]
         },
-        St = () => {
-          if (Bt + 4 > tt.byteLength) throw new RangeError("past the stream");
-          const kt = rt.getUint32(Bt, !0);
-          return Bt += 4, kt
+        sZ = () => {
+          if (QZ + 4 > ZZ.byteLength) throw new RangeError("past the stream");
+          const aZ = fZ.getUint32(QZ, !0);
+          return QZ += 4, aZ
         },
-        xt = () => {
-          let tt = 0;
-          for (let rt = 0; rt < 35; rt += 7) {
-            const Bt = kt();
-            if (tt += (127 & Bt) * 2 ** rt, 0 === (128 & Bt)) return tt
+        IZ = () => {
+          let ZZ = 0;
+          for (let fZ = 0; fZ < 35; fZ += 7) {
+            const QZ = aZ();
+            if (ZZ += (127 & QZ) * 2 ** fZ, 0 === (128 & QZ)) return ZZ
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let tt = 0; tt < Nt.length; tt++)
-          if (kt() !== Nt.charCodeAt(tt)) return null;
-        const rt = kt(),
-          nt = kt(),
-          Ut = kt(),
-          Mt = kt(),
-          it = kt() | kt() << 8;
-        if (2 !== rt) return null;
-        0 !== (it & dt) && function(tt, rt, Bt) {
-          const kt = () => {
-              rt(Bt())
+        for (let ZZ = 0; ZZ < GZ.length; ZZ++)
+          if (aZ() !== GZ.charCodeAt(ZZ)) return null;
+        const fZ = aZ(),
+          CZ = aZ(),
+          KZ = aZ(),
+          vZ = aZ(),
+          uZ = aZ() | aZ() << 8;
+        if (2 !== fZ) return null;
+        0 !== (uZ & gZ) && function(ZZ, fZ, QZ) {
+          const aZ = () => {
+              fZ(QZ())
             },
-            St = () => {
-              let Bt = 1,
-                St = !0;
-              for (; Bt > 0;) {
-                Bt--, St || kt(), St = !1;
-                const Nt = tt();
-                for (let Bt = 0; Bt < Nt; Bt++) kt(), rt(tt());
-                Bt += tt()
+            sZ = () => {
+              let QZ = 1,
+                sZ = !0;
+              for (; QZ > 0;) {
+                QZ--, sZ || aZ(), sZ = !1;
+                const GZ = ZZ();
+                for (let QZ = 0; QZ < GZ; QZ++) aZ(), fZ(ZZ());
+                QZ += ZZ()
               }
             },
-            Nt = tt();
-          for (let gt = 0; gt < Nt; gt++) tt(), St();
-          St()
-        }(xt, (rt => {
-          if (Bt + rt > tt.byteLength) throw new RangeError("past the stream");
-          Bt += rt
-        }), kt);
-        const Wt = nt < 2 ? St : xt;
-        if (Ut === gt) return {
+            GZ = ZZ();
+          for (let pZ = 0; pZ < GZ; pZ++) ZZ(), sZ();
+          sZ()
+        }(IZ, (fZ => {
+          if (QZ + fZ > ZZ.byteLength) throw new RangeError("past the stream");
+          QZ += fZ
+        }), aZ);
+        const qZ = CZ < 2 ? sZ : IZ;
+        if (KZ === pZ) return {
           faces: 0,
-          vertices: St(),
-          minor: nt
+          vertices: sZ(),
+          minor: CZ
         };
-        if (Ut !== Lt) return null;
-        if (Mt === Yt) {
+        if (KZ !== yZ) return null;
+        if (vZ === rZ) {
           return {
-            faces: Wt(),
-            vertices: Wt(),
-            minor: nt
+            faces: qZ(),
+            vertices: qZ(),
+            minor: CZ
           }
         }
-        if (Mt !== Dt) return null;
-        kt(), nt < 2 && xt();
-        const ft = xt();
+        if (vZ !== NZ) return null;
+        aZ(), CZ < 2 && IZ();
+        const zZ = IZ();
         return {
-          faces: xt(),
-          vertices: ft,
-          minor: nt
+          faces: IZ(),
+          vertices: zZ,
+          minor: CZ
         }
       } catch {
         return null
       }
     }
 
-    function nt(tt, rt, Bt) {
-      var kt, St;
-      if (null === (kt = null === (St = tt.extensionsUsed) || void 0 === St ? void 0 : St.includes("KHR_draco_mesh_compression")) || void 0 === kt || !kt) return null;
-      for (const it of null !== (Nt = tt.meshes) && void 0 !== Nt ? Nt : []) {
-        var Nt;
-        for (const kt of it.primitives) {
-          var gt, Lt, Yt, Dt, dt, nt;
-          const St = null === (gt = kt.extensions) || void 0 === gt ? void 0 : gt.KHR_draco_mesh_compression;
-          if ("object" !== typeof St || null === St) continue;
-          const Nt = null === (Lt = tt.bufferViews) || void 0 === Lt ? void 0 : Lt[St.bufferView];
-          if (null === rt || void 0 === Nt) return Ut;
-          const it = null !== (Yt = Nt.byteOffset) && void 0 !== Yt ? Yt : 0,
-            Wt = xt(rt.subarray(it, it + Nt.byteLength));
-          if (null === Wt && !Bt) continue;
-          const ft = null !== (Dt = tt.accessors) && void 0 !== Dt ? Dt : [],
-            Kt = null === (dt = ft[kt.attributes.POSITION]) || void 0 === dt ? void 0 : dt.count,
-            Zt = void 0 === kt.indices ? 0 : null === (nt = ft[kt.indices]) || void 0 === nt ? void 0 : nt.count;
-          if (null === Wt || void 0 === Kt || void 0 === Zt || 3 * Wt.faces !== Zt || Wt.vertices > Kt) return Ut;
-          if (Bt && Wt.minor < 2) return Mt
+    function CZ(ZZ, fZ, QZ) {
+      var aZ, sZ;
+      if (null === (aZ = null === (sZ = ZZ.extensionsUsed) || void 0 === sZ ? void 0 : sZ.includes("KHR_draco_mesh_compression")) || void 0 === aZ || !aZ) return null;
+      for (const uZ of null !== (GZ = ZZ.meshes) && void 0 !== GZ ? GZ : []) {
+        var GZ;
+        for (const aZ of uZ.primitives) {
+          var pZ, yZ, rZ, NZ, gZ, CZ;
+          const sZ = null === (pZ = aZ.extensions) || void 0 === pZ ? void 0 : pZ.KHR_draco_mesh_compression;
+          if ("object" !== typeof sZ || null === sZ) continue;
+          const GZ = null === (yZ = ZZ.bufferViews) || void 0 === yZ ? void 0 : yZ[sZ.bufferView];
+          if (null === fZ || void 0 === GZ) return KZ;
+          const uZ = null !== (rZ = GZ.byteOffset) && void 0 !== rZ ? rZ : 0,
+            qZ = IZ(fZ.subarray(uZ, uZ + GZ.byteLength));
+          if (null === qZ && !QZ) continue;
+          const zZ = null !== (NZ = ZZ.accessors) && void 0 !== NZ ? NZ : [],
+            hZ = null === (gZ = zZ[aZ.attributes.POSITION]) || void 0 === gZ ? void 0 : gZ.count,
+            oZ = void 0 === aZ.indices ? 0 : null === (CZ = zZ[aZ.indices]) || void 0 === CZ ? void 0 : CZ.count;
+          if (null === qZ || void 0 === hZ || void 0 === oZ || 3 * qZ.faces !== oZ || qZ.vertices > hZ) return KZ;
+          if (QZ && qZ.minor < 2) return vZ
         }
       }
       return null
     }
-    const Ut = "has a Draco stream whose counts don't match its accessors",
-      Mt = "has a Draco stream too old to decode: export it again";
+    const KZ = "has a Draco stream whose counts don't match its accessors",
+      vZ = "has a Draco stream too old to decode: export it again";
 
-    function it(tt) {
-      var rt;
-      return null !== (rt = tt.name) && void 0 !== rt ? rt : tt.fromFolderName || tt.id
+    function uZ(ZZ) {
+      var fZ;
+      return null !== (fZ = ZZ.name) && void 0 !== fZ ? fZ : ZZ.fromFolderName || ZZ.id
     }
 
-    function Wt(tt, rt, Bt) {
-      return `Texture pack "${tt}": model "${rt}" was not loaded because it ${Bt}. The default model is used instead.`
+    function qZ(ZZ, fZ, QZ) {
+      return `Texture pack "${ZZ}": model "${fZ}" was not loaded because it ${QZ}. The default model is used instead.`
     }
 
-    function ft(tt, rt, Bt) {
+    function zZ(ZZ, fZ, QZ) {
       let {
-        strictDraco: Nt = !1
+        strictDraco: GZ = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const gt = {};
-      for (const [Lt, Yt] of Object.entries(rt)) {
-        let rt;
-        if (Yt.startsWith("data:")) try {
-          const tt = new Uint8Array((0, St.s)(Yt));
-          if (rt = (0, kt.d)(tt), null === rt) {
+      const pZ = {};
+      for (const [yZ, rZ] of Object.entries(fZ)) {
+        let fZ;
+        if (rZ.startsWith("data:")) try {
+          const ZZ = new Uint8Array((0, sZ.p)(rZ));
+          if (fZ = (0, aZ.c)(ZZ), null === fZ) {
             const {
-              json: Bt,
-              bin: kt
-            } = (0, St.z)(tt);
-            rt = nt(Bt, kt, Nt)
+              json: QZ,
+              bin: aZ
+            } = (0, sZ.u)(ZZ);
+            fZ = CZ(QZ, aZ, GZ)
           }
         } catch {
-          rt = "is not a binary glTF 2.0 file"
-        } else rt = "loads data from outside the file";
-        rt && (gt[Lt] = rt, Bt && console.warn(Wt(tt, Lt, rt)))
+          fZ = "is not a binary glTF 2.0 file"
+        } else fZ = "loads data from outside the file";
+        fZ && (pZ[yZ] = fZ, QZ && console.warn(qZ(ZZ, yZ, fZ)))
       }
-      return gt
+      return pZ
     }
 
-    function Kt(tt, rt) {
-      const Bt = Object.keys(rt);
-      if (0 === Bt.length) return null;
-      if (1 === Bt.length) return Wt(tt, Bt[0], rt[Bt[0]]);
-      const kt = Bt.map((tt => `"${tt}" ${rt[tt]}`)).join("; ");
-      return `Texture pack "${tt}": ${Bt.length} models were not loaded (${kt}). The default models are used instead.`
+    function hZ(ZZ, fZ) {
+      const QZ = Object.keys(fZ);
+      if (0 === QZ.length) return null;
+      if (1 === QZ.length) return qZ(ZZ, QZ[0], fZ[QZ[0]]);
+      const aZ = QZ.map((ZZ => `"${ZZ}" ${fZ[ZZ]}`)).join("; ");
+      return `Texture pack "${ZZ}": ${QZ.length} models were not loaded (${aZ}). The default models are used instead.`
     }
   },
-  66206: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      packAssets: () => Kt
+  67091: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      packAssets: () => hZ
     });
-    var kt = Bt(3013),
-      St = Bt(2998),
-      Nt = Bt(6339),
-      gt = Bt(39605),
-      Lt = Bt(6380),
-      Yt = Bt(6406);
+    var aZ = QZ(3085),
+      sZ = QZ(3064),
+      GZ = QZ(6606),
+      pZ = QZ(40076),
+      yZ = QZ(6646),
+      rZ = QZ(6675);
 
-    function Dt(tt, rt, Bt, kt) {
-      const St = `${(0,Lt.d)(tt,rt)}|sheets${Bt}`;
-      return kt === Yt.e ? St : `${St}|layers${kt}`
+    function NZ(ZZ, fZ, QZ, aZ) {
+      const sZ = `${(0,yZ.b)(ZZ,fZ)}|sheets${QZ}`;
+      return aZ === rZ.c ? sZ : `${sZ}|layers${aZ}`
     }
-    var dt = Bt(6413),
-      xt = Bt(6325),
-      nt = Bt(6317),
-      Ut = Bt(6389);
-    var Mt = Bt(55430);
-    const it = 256;
-    let Wt = null,
-      ft = null;
+    var gZ = QZ(6684),
+      IZ = QZ(6591),
+      CZ = QZ(6580),
+      KZ = QZ(6651);
+    var vZ = QZ(55961);
+    const uZ = 256;
+    let qZ = null,
+      zZ = null;
 
-    function Kt(tt) {
-      var rt;
-      let Bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Yt.e;
-      if ((null === (rt = Wt) || void 0 === rt ? void 0 : rt.pack) === tt.pack && Wt.maxLayerWidth === Bt) return Wt.assets;
-      const Kt = (0, Mt.f)(tt.pack, (0, Mt.k)(tt));
-      if (null === Kt || !(0, St.j)(Kt)) return Promise.resolve(null);
-      const Xt = async function(tt, rt, Bt) {
-        var Mt;
-        const Wt = null !== (Mt = tt.textureOverrides) && void 0 !== Mt ? Mt : {},
+    function hZ(ZZ) {
+      var fZ;
+      let QZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rZ.c;
+      if ((null === (fZ = qZ) || void 0 === fZ ? void 0 : fZ.pack) === ZZ.pack && qZ.maxLayerWidth === QZ) return qZ.assets;
+      const hZ = (0, vZ.e)(ZZ.pack, (0, vZ.h)(ZZ));
+      if (null === hZ || !(0, sZ.k)(hZ)) return Promise.resolve(null);
+      const nZ = async function(ZZ, fZ, QZ) {
+        var vZ;
+        const qZ = null !== (vZ = ZZ.textureOverrides) && void 0 !== vZ ? vZ : {},
           {
-            id: Kt,
-            version: Xt
-          } = tt.metaData,
-          Qt = rt && Kt !== kt.t.CUSTOM,
-          wt = {};
-        Qt && (ft = wt);
-        let ht, Ot, jt = Qt ? await async function(tt, rt, Bt, kt) {
-          const St = Dt(tt, rt, Bt, Yt.e),
-            Nt = Dt(tt, rt, Bt, kt),
-            gt = await (0, Lt.h)((tt => tt === St || tt === Nt));
-          return null !== gt && (kt === Yt.e || gt.blockAtlasWidth <= kt) ? gt : null
-        }(Kt, Xt, it, Bt): null;
-        if (null === jt) {
+            id: hZ,
+            version: nZ
+          } = ZZ.metaData,
+          JZ = fZ && hZ !== aZ.r.CUSTOM,
+          cZ = {};
+        JZ && (zZ = cZ);
+        let bZ, AZ, WZ = JZ ? await async function(ZZ, fZ, QZ, aZ) {
+          const sZ = NZ(ZZ, fZ, QZ, rZ.c),
+            GZ = NZ(ZZ, fZ, QZ, aZ),
+            pZ = await (0, yZ.h)((ZZ => ZZ === sZ || ZZ === GZ));
+          return null !== pZ && (aZ === rZ.c || pZ.blockAtlasWidth <= aZ) ? pZ : null
+        }(hZ, nZ, uZ, QZ): null;
+        if (null === WZ) {
           const {
-            blockMetadata: tt,
-            getDefaultTexture: rt,
-            textureNameToIndex: Nt
-          } = await (0, St.o)(), gt = (0, xt.b)(tt, ((tt, Bt) => ({
-            url: Zt(Wt, rt, tt, "block" === Bt ? nt.f.BLOCK : nt.f.ITEM)
-          }))), Yt = await
-          function(tt, rt, Bt, kt, St, Nt) {
-            return (0, Ut.c)((gt => gt.WasmTextureWorker.generateRequired(tt, rt, Bt, kt, St, Nt)))
-          }(tt, Nt, gt, Kt === kt.d, Bt, it), dt = Yt.assets;
-          jt = {
-            ...dt,
+            blockMetadata: ZZ,
+            getDefaultTexture: fZ,
+            textureNameToIndex: GZ
+          } = await (0, sZ.q)(), pZ = (0, IZ.e)(ZZ, ((ZZ, QZ) => ({
+            url: oZ(qZ, fZ, ZZ, "block" === QZ ? CZ.e.BLOCK : CZ.e.ITEM)
+          }))), rZ = await
+          function(ZZ, fZ, QZ, aZ, sZ, GZ) {
+            return (0, KZ.c)((pZ => pZ.WasmTextureWorker.generateRequired(ZZ, fZ, QZ, aZ, sZ, GZ)))
+          }(ZZ, GZ, pZ, hZ === aZ.e, QZ, uZ), gZ = rZ.assets;
+          WZ = {
+            ...gZ,
             averageColors: {}
-          }, ht = Yt.averageColors(), Qt && (Ot = ht.then((async tt => {
-            null !== tt && ft === wt && await
-            function(tt, rt, Bt, kt, St) {
-              return (0, Lt.j)(Dt(tt, rt, kt, St), Bt)
-            }(Kt, Xt, {
-              ...dt,
-              averageColors: tt
-            }, it, Yt.layerCap)
+          }, bZ = rZ.averageColors(), JZ && (AZ = bZ.then((async ZZ => {
+            null !== ZZ && zZ === cZ && await
+            function(ZZ, fZ, QZ, aZ, sZ) {
+              return (0, yZ.o)(NZ(ZZ, fZ, aZ, sZ), QZ)
+            }(hZ, nZ, {
+              ...gZ,
+              averageColors: ZZ
+            }, uZ, rZ.layerCap)
           })))
         }
-        return function(tt, rt) {
-          var Bt, kt;
-          let St = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((Yt = tt.averageColors, 0 === Object.keys(null !== Yt && void 0 !== Yt ? Yt : {}).length ? null : tt.averageColors)),
-            Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var Yt;
-          const Dt = null !== (Bt = rt.textureOverrides) && void 0 !== Bt ? Bt : {},
-            xt = null !== (kt = rt.modelOverrides) && void 0 !== kt ? kt : {},
-            nt = 0 === Object.keys(xt).length ? {} : (0, gt.refusedPackModels)((0, gt.packDisplayName)(rt.metaData), xt, !0, {
+        return function(ZZ, fZ) {
+          var QZ, aZ;
+          let sZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((rZ = ZZ.averageColors, 0 === Object.keys(null !== rZ && void 0 !== rZ ? rZ : {}).length ? null : ZZ.averageColors)),
+            yZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var rZ;
+          const NZ = null !== (QZ = fZ.textureOverrides) && void 0 !== QZ ? QZ : {},
+            IZ = null !== (aZ = fZ.modelOverrides) && void 0 !== aZ ? aZ : {},
+            CZ = 0 === Object.keys(IZ).length ? {} : (0, pZ.refusedPackModels)((0, pZ.packDisplayName)(fZ.metaData), IZ, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: Ut,
-              rotatedBlockTextures: Mt
-            } = tt,
-            it = (0, Nt.b)((tt => void 0 === nt[tt] && xt[tt] || null)),
-            Wt = tt => {
-              var rt, Bt;
-              return null !== (rt = null !== (Bt = Ut[tt]) && void 0 !== Bt ? Bt : Mt[tt]) && void 0 !== rt ? rt : null
+              animatedBlockTextures: KZ,
+              rotatedBlockTextures: vZ
+            } = ZZ,
+            uZ = (0, GZ.e)((ZZ => void 0 === CZ[ZZ] && IZ[ZZ] || null)),
+            qZ = ZZ => {
+              var fZ, QZ;
+              return null !== (fZ = null !== (QZ = KZ[ZZ]) && void 0 !== QZ ? QZ : vZ[ZZ]) && void 0 !== fZ ? fZ : null
             };
           return {
             terrain: {
-              atlasSheets: tt.blockAtlasArr,
-              texture: Wt
+              atlasSheets: ZZ.blockAtlasArr,
+              texture: qZ
             },
-            sheetPixels: [...tt.blockAtlasPixels],
-            heldUntil: Lt,
-            sheetLayout: tt.imagesPerAtlas,
-            sheetWidth: tt.blockAtlasWidth,
-            armourAtlasUrl: tt.armourAtlas,
-            texture: tt => {
-              var rt, Bt;
-              return null !== (rt = null !== (Bt = Wt(tt)) && void 0 !== Bt ? Bt : (0, dt.f)(Dt, tt)) && void 0 !== rt ? rt : null
+            sheetPixels: [...ZZ.blockAtlasPixels],
+            heldUntil: yZ,
+            sheetLayout: ZZ.imagesPerAtlas,
+            sheetWidth: ZZ.blockAtlasWidth,
+            armourAtlasUrl: ZZ.armourAtlas,
+            texture: ZZ => {
+              var fZ, QZ;
+              return null !== (fZ = null !== (QZ = qZ(ZZ)) && void 0 !== QZ ? QZ : (0, gZ.d)(NZ, ZZ)) && void 0 !== fZ ? fZ : null
             },
-            model: it,
-            averageColours: St
+            model: uZ,
+            averageColours: sZ
           }
-        }(jt, tt, ht, Ot)
-      }(Kt, null === tt.gameSource, Bt), Qt = {
-        pack: tt.pack,
-        maxLayerWidth: Bt,
-        assets: Xt
+        }(WZ, ZZ, bZ, AZ)
+      }(hZ, null === ZZ.gameSource, QZ), JZ = {
+        pack: ZZ.pack,
+        maxLayerWidth: QZ,
+        assets: nZ
       };
-      return Wt = Qt, Xt.catch((() => {
-        Wt === Qt && (Wt = null)
-      })), Xt
+      return qZ = JZ, nZ.catch((() => {
+        qZ === JZ && (qZ = null)
+      })), nZ
     }
 
-    function Zt(tt, rt, kt, St) {
-      const Nt = (0, dt.b)(tt, kt);
-      if (Nt) return Nt;
+    function oZ(ZZ, fZ, aZ, sZ) {
+      const GZ = (0, gZ.c)(ZZ, aZ);
+      if (GZ) return GZ;
       try {
-        return rt(kt, St).url
+        return fZ(aZ, sZ).url
       } catch {
-        return Bt(6459)
+        return QZ(6729)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

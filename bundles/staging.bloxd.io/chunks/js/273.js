@@ -1,587 +1,427 @@
 export const id = 273;
-export const ids = [272, 273];
+export const ids = [273];
 export const modules = {
-  39236: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => Yt
+  39488: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      encode: () => iZ
     });
-    var kt = Bt(5585),
-      St = Bt(1452),
-      Nt = Bt(5620),
-      gt = Bt(1902),
-      Lt = Bt(1338);
-
-    function Yt(tt) {
-      let {
-        text: rt,
-        shareLabel: Bt
-      } = tt;
-      const {
-        t: Yt
-      } = (0, St.B)(), [Dt, dt] = (0, Nt.l)(), xt = void 0 !== Bt && (0, Nt.f)();
-      return (0, Lt.jsxs)("div", {
-        className: "CopyTextRow",
-        children: [(0, Lt.jsx)("div", {
-          className: "CopyTextRowText",
-          children: rt
-        }), (0, Lt.jsx)(gt.g, {
-          className: "CopyTextRowButton",
-          onClick: () => {
-            xt ? (0, Nt.h)(rt, {
-              useShareSheet: !0,
-              onOutcome: tt => {
-                "copied" === tt && dt()
-              }
-            }) : ((0, kt.l)(rt).catch((tt => {
-              console.error("Failed to copy text:", tt)
-            })), dt())
-          },
-          disabled: Dt,
-          children: Dt ? Yt("general:copied") : xt ? Bt : Yt("general:copy")
-        })]
-      })
-    }
-  },
-  39577: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      DevPhoneTestOverlay: () => Wt
-    });
-    var kt = Bt(69),
-      St = Bt(39008),
-      Nt = Bt(899),
-      gt = Bt(758),
-      Lt = Bt(39236),
-      Yt = Bt(6239),
-      Dt = Bt(1582),
-      dt = Bt(6282),
-      xt = Bt(6287),
-      nt = Bt(1338);
-    const Ut = "DevPhoneTest";
-
-    function Mt() {
-      const [tt, rt] = (0, kt.useState)((() => {
-        if ((0, xt.h)(window.location.hostname, (0, dt.k)())) return window.location.href;
-        const tt = (0, dt.r)();
-        return null !== tt ? (0, xt.s)(window.location.href, tt) : void 0
-      }));
-      return (0, kt.useEffect)((() => {
-        if (void 0 !== tt) return;
-        let Bt = !0;
-        return async function() {
-          if ((0, Nt.p)(gt.c.localDomain)) return gt.c.localDomain;
-          try {
-            const tt = await fetch(Nt.e, {
-                cache: "no-store"
-              }),
-              {
-                addresses: rt
-              } = await tt.json();
-            return Array.isArray(rt) && "string" === typeof rt[0] ? rt[0] : null
-          } catch (tt) {
-            return console.warn("The dev server gave no LAN address for the phone link", tt), null
-          }
-        }().then((tt => {
-          Bt && rt((0, xt.l)(window.location.href, tt, (0, dt.k)()))
-        })), () => {
-          Bt = !1
-        }
-      }), [tt]), tt
-    }
-
-    function it(tt) {
-      let {
-        text: rt
-      } = tt;
-      const {
-        data: Bt,
-        size: Nt
-      } = (0, kt.useMemo)((() => (0, St.encode)(rt, {
-        ecc: "M",
-        border: 4
-      })), [rt]), gt = Bt.flatMap(((tt, rt) => tt.map(((tt, Bt) => tt ? `M${Bt} ${rt}h1v1h-1z` : "")))).join("");
-      return (0, nt.jsxs)("svg", {
-        className: "DevPhoneTestQr",
-        viewBox: `0 0 ${Nt} ${Nt}`,
-        shapeRendering: "crispEdges",
-        role: "img",
-        "aria-label": rt,
-        children: [(0, nt.jsx)("rect", {
-          width: Nt,
-          height: Nt,
-          fill: "white"
-        }), (0, nt.jsx)("path", {
-          d: gt,
-          fill: "black"
-        })]
-      })
-    }
-
-    function Wt(tt) {
-      let {
-        onDismiss: rt
-      } = tt;
-      const Bt = Mt(),
-        St = (0, kt.useRef)({
-          run: 0,
-          at: -1 / 0
-        });
-      (0, Yt.e)("skipped"), (0, kt.useEffect)((() => ((0, Dt.A)(Ut, {
-        overridesPause: !0
-      }), () => {
-        (0, Dt.z)(Ut)
-      })), []);
-      return (0, nt.jsxs)("div", {
-        className: "DevPhoneTestOverlay",
-        children: [(0, nt.jsxs)("h1", {
-          className: "DevPhoneTestTitle",
-          children: ["Test on your ", (0, nt.jsx)("span", {
-            onClick: () => {
-              const tt = performance.now();
-              St.current = {
-                run: (0, xt.g)(St.current.run, St.current.at, tt),
-                at: tt
-              }, St.current.run >= xt.b && ((0, dt.c)(), rt())
-            },
-            children: "p"
-          }), "hone"]
-        }), null === Bt && (0, nt.jsx)("p", {
-          className: "DevPhoneTestBody",
-          children: "Set localDomain in packages/shared/src/localConfigValues.ts to this computer's network address (e.g. 192.168.1.100), or for a build reached through a tunnel, open the link npm run dev:phone-forward prints."
-        }), null !== Bt && void 0 !== Bt && (0, nt.jsxs)(nt.Fragment, {
-          children: [(0, nt.jsx)("p", {
-            className: "DevPhoneTestBody",
-            children: "Scan to open this page."
-          }), (0, nt.jsx)(it, {
-            text: Bt
-          }), (0, nt.jsx)(Lt.c, {
-            text: Bt,
-            shareLabel: "Send to phone"
-          })]
-        })]
-      })
-    }
-  },
-  39008: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      encode: () => Ct
-    });
-    var kt = (tt => (tt[tt.Border = -1] = "Border", tt[tt.Data = 0] = "Data", tt[tt.Function = 1] = "Function", tt[tt.Position = 2] = "Position", tt[tt.Timing = 3] = "Timing", tt[tt.Alignment = 4] = "Alignment", tt))(kt || {});
-    const St = [1, 0],
-      Nt = [2, 3],
-      gt = [3, 2],
-      Lt = {
+    var aZ = (ZZ => (ZZ[ZZ.Border = -1] = "Border", ZZ[ZZ.Data = 0] = "Data", ZZ[ZZ.Function = 1] = "Function", ZZ[ZZ.Position = 2] = "Position", ZZ[ZZ.Timing = 3] = "Timing", ZZ[ZZ.Alignment = 4] = "Alignment", ZZ))(aZ || {});
+    const sZ = [1, 0],
+      GZ = [2, 3],
+      pZ = [3, 2],
+      yZ = {
         L: [0, 1],
-        M: St,
-        Q: Nt,
-        H: gt
+        M: sZ,
+        Q: GZ,
+        H: pZ
       },
-      Yt = /^\d*$/,
-      Dt = /^[A-Z0-9 $%*+./:-]*$/,
-      dt = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      xt = 1,
-      nt = 40,
-      Ut = [
+      rZ = /^\d*$/,
+      NZ = /^[A-Z0-9 $%*+./:-]*$/,
+      gZ = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
+      IZ = 1,
+      CZ = 40,
+      KZ = [
         [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
         [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
       ],
-      Mt = [
+      vZ = [
         [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
         [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
         [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
         [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
       ];
-    class it {
-      constructor(tt, rt, Bt, kt) {
-        if (this.version = tt, this.ecc = rt, tt < xt || tt > nt) throw new RangeError("Version value out of range");
-        if (kt < -1 || kt > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * tt + 17;
-        const St = Array.from({
+    class uZ {
+      constructor(ZZ, fZ, QZ, aZ) {
+        if (this.version = ZZ, this.ecc = fZ, ZZ < IZ || ZZ > CZ) throw new RangeError("Version value out of range");
+        if (aZ < -1 || aZ > 7) throw new RangeError("Mask value out of range");
+        this.size = 4 * ZZ + 17;
+        const sZ = Array.from({
           length: this.size
         }).fill(!1);
-        for (let gt = 0; gt < this.size; gt++) this.modules.push(St.slice()), this.types.push(St.map((() => 0)));
+        for (let pZ = 0; pZ < this.size; pZ++) this.modules.push(sZ.slice()), this.types.push(sZ.map((() => 0)));
         this.drawFunctionPatterns();
-        const Nt = this.addEccAndInterleave(Bt);
-        if (this.drawCodewords(Nt), -1 === kt) {
-          let tt = 1e9;
-          for (let rt = 0; rt < 8; rt++) {
-            this.applyMask(rt), this.drawFormatBits(rt);
-            const Bt = this.getPenaltyScore();
-            Bt < tt && (kt = rt, tt = Bt), this.applyMask(rt)
+        const GZ = this.addEccAndInterleave(QZ);
+        if (this.drawCodewords(GZ), -1 === aZ) {
+          let ZZ = 1e9;
+          for (let fZ = 0; fZ < 8; fZ++) {
+            this.applyMask(fZ), this.drawFormatBits(fZ);
+            const QZ = this.getPenaltyScore();
+            QZ < ZZ && (aZ = fZ, ZZ = QZ), this.applyMask(fZ)
           }
         }
-        this.mask = kt, this.applyMask(kt), this.drawFormatBits(kt)
+        this.mask = aZ, this.applyMask(aZ), this.drawFormatBits(aZ)
       }
       size;
       mask;
       modules = [];
       types = [];
-      getModule(tt, rt) {
-        return tt >= 0 && tt < this.size && rt >= 0 && rt < this.size && this.modules[rt][tt]
+      getModule(ZZ, fZ) {
+        return ZZ >= 0 && ZZ < this.size && fZ >= 0 && fZ < this.size && this.modules[fZ][ZZ]
       }
       drawFunctionPatterns() {
-        for (let Bt = 0; Bt < this.size; Bt++) this.setFunctionModule(6, Bt, Bt % 2 === 0, kt.Timing), this.setFunctionModule(Bt, 6, Bt % 2 === 0, kt.Timing);
+        for (let QZ = 0; QZ < this.size; QZ++) this.setFunctionModule(6, QZ, QZ % 2 === 0, aZ.Timing), this.setFunctionModule(QZ, 6, QZ % 2 === 0, aZ.Timing);
         this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const tt = this.getAlignmentPatternPositions(),
-          rt = tt.length;
-        for (let Bt = 0; Bt < rt; Bt++)
-          for (let kt = 0; kt < rt; kt++) 0 === Bt && 0 === kt || 0 === Bt && kt === rt - 1 || Bt === rt - 1 && 0 === kt || this.drawAlignmentPattern(tt[Bt], tt[kt]);
+        const ZZ = this.getAlignmentPatternPositions(),
+          fZ = ZZ.length;
+        for (let QZ = 0; QZ < fZ; QZ++)
+          for (let aZ = 0; aZ < fZ; aZ++) 0 === QZ && 0 === aZ || 0 === QZ && aZ === fZ - 1 || QZ === fZ - 1 && 0 === aZ || this.drawAlignmentPattern(ZZ[QZ], ZZ[aZ]);
         this.drawFormatBits(0), this.drawVersion()
       }
-      drawFormatBits(tt) {
-        const rt = this.ecc[1] << 3 | tt;
-        let Bt = rt;
-        for (let St = 0; St < 10; St++) Bt = Bt << 1 ^ 1335 * (Bt >>> 9);
-        const kt = 21522 ^ (rt << 10 | Bt);
-        for (let St = 0; St <= 5; St++) this.setFunctionModule(8, St, ft(kt, St));
-        this.setFunctionModule(8, 7, ft(kt, 6)), this.setFunctionModule(8, 8, ft(kt, 7)), this.setFunctionModule(7, 8, ft(kt, 8));
-        for (let St = 9; St < 15; St++) this.setFunctionModule(14 - St, 8, ft(kt, St));
-        for (let St = 0; St < 8; St++) this.setFunctionModule(this.size - 1 - St, 8, ft(kt, St));
-        for (let St = 8; St < 15; St++) this.setFunctionModule(8, this.size - 15 + St, ft(kt, St));
+      drawFormatBits(ZZ) {
+        const fZ = this.ecc[1] << 3 | ZZ;
+        let QZ = fZ;
+        for (let sZ = 0; sZ < 10; sZ++) QZ = QZ << 1 ^ 1335 * (QZ >>> 9);
+        const aZ = 21522 ^ (fZ << 10 | QZ);
+        for (let sZ = 0; sZ <= 5; sZ++) this.setFunctionModule(8, sZ, zZ(aZ, sZ));
+        this.setFunctionModule(8, 7, zZ(aZ, 6)), this.setFunctionModule(8, 8, zZ(aZ, 7)), this.setFunctionModule(7, 8, zZ(aZ, 8));
+        for (let sZ = 9; sZ < 15; sZ++) this.setFunctionModule(14 - sZ, 8, zZ(aZ, sZ));
+        for (let sZ = 0; sZ < 8; sZ++) this.setFunctionModule(this.size - 1 - sZ, 8, zZ(aZ, sZ));
+        for (let sZ = 8; sZ < 15; sZ++) this.setFunctionModule(8, this.size - 15 + sZ, zZ(aZ, sZ));
         this.setFunctionModule(8, this.size - 8, !0)
       }
       drawVersion() {
         if (this.version < 7) return;
-        let tt = this.version;
-        for (let Bt = 0; Bt < 12; Bt++) tt = tt << 1 ^ 7973 * (tt >>> 11);
-        const rt = this.version << 12 | tt;
-        for (let Bt = 0; Bt < 18; Bt++) {
-          const tt = ft(rt, Bt),
-            kt = this.size - 11 + Bt % 3,
-            St = Math.floor(Bt / 3);
-          this.setFunctionModule(kt, St, tt), this.setFunctionModule(St, kt, tt)
+        let ZZ = this.version;
+        for (let QZ = 0; QZ < 12; QZ++) ZZ = ZZ << 1 ^ 7973 * (ZZ >>> 11);
+        const fZ = this.version << 12 | ZZ;
+        for (let QZ = 0; QZ < 18; QZ++) {
+          const ZZ = zZ(fZ, QZ),
+            aZ = this.size - 11 + QZ % 3,
+            sZ = Math.floor(QZ / 3);
+          this.setFunctionModule(aZ, sZ, ZZ), this.setFunctionModule(sZ, aZ, ZZ)
         }
       }
-      drawFinderPattern(tt, rt) {
-        for (let Bt = -4; Bt <= 4; Bt++)
-          for (let St = -4; St <= 4; St++) {
-            const Nt = Math.max(Math.abs(St), Math.abs(Bt)),
-              gt = tt + St,
-              Lt = rt + Bt;
-            gt >= 0 && gt < this.size && Lt >= 0 && Lt < this.size && this.setFunctionModule(gt, Lt, 2 !== Nt && 4 !== Nt, kt.Position)
+      drawFinderPattern(ZZ, fZ) {
+        for (let QZ = -4; QZ <= 4; QZ++)
+          for (let sZ = -4; sZ <= 4; sZ++) {
+            const GZ = Math.max(Math.abs(sZ), Math.abs(QZ)),
+              pZ = ZZ + sZ,
+              yZ = fZ + QZ;
+            pZ >= 0 && pZ < this.size && yZ >= 0 && yZ < this.size && this.setFunctionModule(pZ, yZ, 2 !== GZ && 4 !== GZ, aZ.Position)
           }
       }
-      drawAlignmentPattern(tt, rt) {
-        for (let Bt = -2; Bt <= 2; Bt++)
-          for (let St = -2; St <= 2; St++) this.setFunctionModule(tt + St, rt + Bt, 1 !== Math.max(Math.abs(St), Math.abs(Bt)), kt.Alignment)
+      drawAlignmentPattern(ZZ, fZ) {
+        for (let QZ = -2; QZ <= 2; QZ++)
+          for (let sZ = -2; sZ <= 2; sZ++) this.setFunctionModule(ZZ + sZ, fZ + QZ, 1 !== Math.max(Math.abs(sZ), Math.abs(QZ)), aZ.Alignment)
       }
-      setFunctionModule(tt, rt, Bt) {
-        let St = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : kt.Function;
-        this.modules[rt][tt] = Bt, this.types[rt][tt] = St
+      setFunctionModule(ZZ, fZ, QZ) {
+        let sZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : aZ.Function;
+        this.modules[fZ][ZZ] = QZ, this.types[fZ][ZZ] = sZ
       }
-      addEccAndInterleave(tt) {
-        const rt = this.version,
-          Bt = this.ecc;
-        if (tt.length !== Ft(rt, Bt)) throw new RangeError("Invalid argument");
-        const kt = Mt[Bt[0]][rt],
-          St = Ut[Bt[0]][rt],
-          Nt = Math.floor(yt(rt) / 8),
-          gt = kt - Nt % kt,
-          Lt = Math.floor(Nt / kt),
-          Yt = [],
-          Dt = function(tt) {
-            if (tt < 1 || tt > 255) throw new RangeError("Degree out of range");
-            const rt = [];
-            for (let kt = 0; kt < tt - 1; kt++) rt.push(0);
-            rt.push(1);
-            let Bt = 1;
-            for (let kt = 0; kt < tt; kt++) {
-              for (let tt = 0; tt < rt.length; tt++) rt[tt] = st(rt[tt], Bt), tt + 1 < rt.length && (rt[tt] ^= rt[tt + 1]);
-              Bt = st(Bt, 2)
+      addEccAndInterleave(ZZ) {
+        const fZ = this.version,
+          QZ = this.ecc;
+        if (ZZ.length !== dZ(fZ, QZ)) throw new RangeError("Invalid argument");
+        const aZ = vZ[QZ[0]][fZ],
+          sZ = KZ[QZ[0]][fZ],
+          GZ = Math.floor(XZ(fZ) / 8),
+          pZ = aZ - GZ % aZ,
+          yZ = Math.floor(GZ / aZ),
+          rZ = [],
+          NZ = function(ZZ) {
+            if (ZZ < 1 || ZZ > 255) throw new RangeError("Degree out of range");
+            const fZ = [];
+            for (let aZ = 0; aZ < ZZ - 1; aZ++) fZ.push(0);
+            fZ.push(1);
+            let QZ = 1;
+            for (let aZ = 0; aZ < ZZ; aZ++) {
+              for (let ZZ = 0; ZZ < fZ.length; ZZ++) fZ[ZZ] = tZ(fZ[ZZ], QZ), ZZ + 1 < fZ.length && (fZ[ZZ] ^= fZ[ZZ + 1]);
+              QZ = tZ(QZ, 2)
             }
-            return rt
-          }(St);
-        for (let xt = 0, nt = 0; xt < kt; xt++) {
-          const rt = tt.slice(nt, nt + Lt - St + (xt < gt ? 0 : 1));
-          nt += rt.length;
-          const Bt = pt(rt, Dt);
-          xt < gt && rt.push(0), Yt.push(rt.concat(Bt))
+            return fZ
+          }(sZ);
+        for (let IZ = 0, CZ = 0; IZ < aZ; IZ++) {
+          const fZ = ZZ.slice(CZ, CZ + yZ - sZ + (IZ < pZ ? 0 : 1));
+          CZ += fZ.length;
+          const QZ = EZ(fZ, NZ);
+          IZ < pZ && fZ.push(0), rZ.push(fZ.concat(QZ))
         }
-        const dt = [];
-        for (let xt = 0; xt < Yt[0].length; xt++) Yt.forEach(((tt, rt) => {
-          (xt !== Lt - St || rt >= gt) && dt.push(tt[xt])
+        const gZ = [];
+        for (let IZ = 0; IZ < rZ[0].length; IZ++) rZ.forEach(((ZZ, fZ) => {
+          (IZ !== yZ - sZ || fZ >= pZ) && gZ.push(ZZ[IZ])
         }));
-        return dt
+        return gZ
       }
-      drawCodewords(tt) {
-        if (tt.length !== Math.floor(yt(this.version) / 8)) throw new RangeError("Invalid argument");
-        let rt = 0;
-        for (let Bt = this.size - 1; Bt >= 1; Bt -= 2) {
-          6 === Bt && (Bt = 5);
-          for (let kt = 0; kt < this.size; kt++)
-            for (let St = 0; St < 2; St++) {
-              const Nt = Bt - St,
-                gt = 0 === (Bt + 1 & 2) ? this.size - 1 - kt : kt;
-              !this.types[gt][Nt] && rt < 8 * tt.length && (this.modules[gt][Nt] = ft(tt[rt >>> 3], 7 - (7 & rt)), rt++)
+      drawCodewords(ZZ) {
+        if (ZZ.length !== Math.floor(XZ(this.version) / 8)) throw new RangeError("Invalid argument");
+        let fZ = 0;
+        for (let QZ = this.size - 1; QZ >= 1; QZ -= 2) {
+          6 === QZ && (QZ = 5);
+          for (let aZ = 0; aZ < this.size; aZ++)
+            for (let sZ = 0; sZ < 2; sZ++) {
+              const GZ = QZ - sZ,
+                pZ = 0 === (QZ + 1 & 2) ? this.size - 1 - aZ : aZ;
+              !this.types[pZ][GZ] && fZ < 8 * ZZ.length && (this.modules[pZ][GZ] = zZ(ZZ[fZ >>> 3], 7 - (7 & fZ)), fZ++)
             }
         }
       }
-      applyMask(tt) {
-        if (tt < 0 || tt > 7) throw new RangeError("Mask value out of range");
-        for (let rt = 0; rt < this.size; rt++)
-          for (let Bt = 0; Bt < this.size; Bt++) {
-            let kt;
-            switch (tt) {
+      applyMask(ZZ) {
+        if (ZZ < 0 || ZZ > 7) throw new RangeError("Mask value out of range");
+        for (let fZ = 0; fZ < this.size; fZ++)
+          for (let QZ = 0; QZ < this.size; QZ++) {
+            let aZ;
+            switch (ZZ) {
               case 0:
-                kt = (Bt + rt) % 2 === 0;
+                aZ = (QZ + fZ) % 2 === 0;
                 break;
               case 1:
-                kt = rt % 2 === 0;
+                aZ = fZ % 2 === 0;
                 break;
               case 2:
-                kt = Bt % 3 === 0;
+                aZ = QZ % 3 === 0;
                 break;
               case 3:
-                kt = (Bt + rt) % 3 === 0;
+                aZ = (QZ + fZ) % 3 === 0;
                 break;
               case 4:
-                kt = (Math.floor(Bt / 3) + Math.floor(rt / 2)) % 2 === 0;
+                aZ = (Math.floor(QZ / 3) + Math.floor(fZ / 2)) % 2 === 0;
                 break;
               case 5:
-                kt = Bt * rt % 2 + Bt * rt % 3 === 0;
+                aZ = QZ * fZ % 2 + QZ * fZ % 3 === 0;
                 break;
               case 6:
-                kt = (Bt * rt % 2 + Bt * rt % 3) % 2 === 0;
+                aZ = (QZ * fZ % 2 + QZ * fZ % 3) % 2 === 0;
                 break;
               case 7:
-                kt = ((Bt + rt) % 2 + Bt * rt % 3) % 2 === 0;
+                aZ = ((QZ + fZ) % 2 + QZ * fZ % 3) % 2 === 0;
                 break;
               default:
                 throw new Error("Unreachable")
-            }!this.types[rt][Bt] && kt && (this.modules[rt][Bt] = !this.modules[rt][Bt])
+            }!this.types[fZ][QZ] && aZ && (this.modules[fZ][QZ] = !this.modules[fZ][QZ])
           }
       }
       getPenaltyScore() {
-        let tt = 0;
-        for (let kt = 0; kt < this.size; kt++) {
-          let rt = !1,
-            Bt = 0;
-          const St = [0, 0, 0, 0, 0, 0, 0];
-          for (let Nt = 0; Nt < this.size; Nt++) this.modules[kt][Nt] === rt ? (Bt++, 5 === Bt ? tt += 3 : Bt > 5 && tt++) : (this.finderPenaltyAddHistory(Bt, St), rt || (tt += 40 * this.finderPenaltyCountPatterns(St)), rt = this.modules[kt][Nt], Bt = 1);
-          tt += 40 * this.finderPenaltyTerminateAndCount(rt, Bt, St)
+        let ZZ = 0;
+        for (let aZ = 0; aZ < this.size; aZ++) {
+          let fZ = !1,
+            QZ = 0;
+          const sZ = [0, 0, 0, 0, 0, 0, 0];
+          for (let GZ = 0; GZ < this.size; GZ++) this.modules[aZ][GZ] === fZ ? (QZ++, 5 === QZ ? ZZ += 3 : QZ > 5 && ZZ++) : (this.finderPenaltyAddHistory(QZ, sZ), fZ || (ZZ += 40 * this.finderPenaltyCountPatterns(sZ)), fZ = this.modules[aZ][GZ], QZ = 1);
+          ZZ += 40 * this.finderPenaltyTerminateAndCount(fZ, QZ, sZ)
         }
-        for (let kt = 0; kt < this.size; kt++) {
-          let rt = !1,
-            Bt = 0;
-          const St = [0, 0, 0, 0, 0, 0, 0];
-          for (let Nt = 0; Nt < this.size; Nt++) this.modules[Nt][kt] === rt ? (Bt++, 5 === Bt ? tt += 3 : Bt > 5 && tt++) : (this.finderPenaltyAddHistory(Bt, St), rt || (tt += 40 * this.finderPenaltyCountPatterns(St)), rt = this.modules[Nt][kt], Bt = 1);
-          tt += 40 * this.finderPenaltyTerminateAndCount(rt, Bt, St)
+        for (let aZ = 0; aZ < this.size; aZ++) {
+          let fZ = !1,
+            QZ = 0;
+          const sZ = [0, 0, 0, 0, 0, 0, 0];
+          for (let GZ = 0; GZ < this.size; GZ++) this.modules[GZ][aZ] === fZ ? (QZ++, 5 === QZ ? ZZ += 3 : QZ > 5 && ZZ++) : (this.finderPenaltyAddHistory(QZ, sZ), fZ || (ZZ += 40 * this.finderPenaltyCountPatterns(sZ)), fZ = this.modules[GZ][aZ], QZ = 1);
+          ZZ += 40 * this.finderPenaltyTerminateAndCount(fZ, QZ, sZ)
         }
-        for (let kt = 0; kt < this.size - 1; kt++)
-          for (let rt = 0; rt < this.size - 1; rt++) {
-            const Bt = this.modules[kt][rt];
-            Bt === this.modules[kt][rt + 1] && Bt === this.modules[kt + 1][rt] && Bt === this.modules[kt + 1][rt + 1] && (tt += 3)
+        for (let aZ = 0; aZ < this.size - 1; aZ++)
+          for (let fZ = 0; fZ < this.size - 1; fZ++) {
+            const QZ = this.modules[aZ][fZ];
+            QZ === this.modules[aZ][fZ + 1] && QZ === this.modules[aZ + 1][fZ] && QZ === this.modules[aZ + 1][fZ + 1] && (ZZ += 3)
           }
-        let rt = 0;
-        for (const kt of this.modules) rt = kt.reduce(((tt, rt) => tt + (rt ? 1 : 0)), rt);
-        const Bt = this.size * this.size;
-        return tt += 10 * (Math.ceil(Math.abs(20 * rt - 10 * Bt) / Bt) - 1), tt
+        let fZ = 0;
+        for (const aZ of this.modules) fZ = aZ.reduce(((ZZ, fZ) => ZZ + (fZ ? 1 : 0)), fZ);
+        const QZ = this.size * this.size;
+        return ZZ += 10 * (Math.ceil(Math.abs(20 * fZ - 10 * QZ) / QZ) - 1), ZZ
       }
       getAlignmentPatternPositions() {
         if (1 === this.version) return [];
         {
-          const tt = Math.floor(this.version / 7) + 2,
-            rt = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * tt - 2)),
-            Bt = [6];
-          for (let kt = this.size - 7; Bt.length < tt; kt -= rt) Bt.splice(1, 0, kt);
-          return Bt
+          const ZZ = Math.floor(this.version / 7) + 2,
+            fZ = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * ZZ - 2)),
+            QZ = [6];
+          for (let aZ = this.size - 7; QZ.length < ZZ; aZ -= fZ) QZ.splice(1, 0, aZ);
+          return QZ
         }
       }
-      finderPenaltyCountPatterns(tt) {
-        const rt = tt[1],
-          Bt = rt > 0 && tt[2] === rt && tt[3] === 3 * rt && tt[4] === rt && tt[5] === rt;
-        return (Bt && tt[0] >= 4 * rt && tt[6] >= rt ? 1 : 0) + (Bt && tt[6] >= 4 * rt && tt[0] >= rt ? 1 : 0)
+      finderPenaltyCountPatterns(ZZ) {
+        const fZ = ZZ[1],
+          QZ = fZ > 0 && ZZ[2] === fZ && ZZ[3] === 3 * fZ && ZZ[4] === fZ && ZZ[5] === fZ;
+        return (QZ && ZZ[0] >= 4 * fZ && ZZ[6] >= fZ ? 1 : 0) + (QZ && ZZ[6] >= 4 * fZ && ZZ[0] >= fZ ? 1 : 0)
       }
-      finderPenaltyTerminateAndCount(tt, rt, Bt) {
-        return tt && (this.finderPenaltyAddHistory(rt, Bt), rt = 0), rt += this.size, this.finderPenaltyAddHistory(rt, Bt), this.finderPenaltyCountPatterns(Bt)
+      finderPenaltyTerminateAndCount(ZZ, fZ, QZ) {
+        return ZZ && (this.finderPenaltyAddHistory(fZ, QZ), fZ = 0), fZ += this.size, this.finderPenaltyAddHistory(fZ, QZ), this.finderPenaltyCountPatterns(QZ)
       }
-      finderPenaltyAddHistory(tt, rt) {
-        0 === rt[0] && (tt += this.size), rt.pop(), rt.unshift(tt)
+      finderPenaltyAddHistory(ZZ, fZ) {
+        0 === fZ[0] && (ZZ += this.size), fZ.pop(), fZ.unshift(ZZ)
       }
     }
 
-    function Wt(tt, rt, Bt) {
-      if (rt < 0 || rt > 31 || tt >>> rt !== 0) throw new RangeError("Value out of range");
-      for (let kt = rt - 1; kt >= 0; kt--) Bt.push(tt >>> kt & 1)
+    function qZ(ZZ, fZ, QZ) {
+      if (fZ < 0 || fZ > 31 || ZZ >>> fZ !== 0) throw new RangeError("Value out of range");
+      for (let aZ = fZ - 1; aZ >= 0; aZ--) QZ.push(ZZ >>> aZ & 1)
     }
 
-    function ft(tt, rt) {
-      return 0 !== (tt >>> rt & 1)
+    function zZ(ZZ, fZ) {
+      return 0 !== (ZZ >>> fZ & 1)
     }
-    class Kt {
-      constructor(tt, rt, Bt) {
-        if (this.mode = tt, this.numChars = rt, this.bitData = Bt, rt < 0) throw new RangeError("Invalid argument");
-        this.bitData = Bt.slice()
+    class hZ {
+      constructor(ZZ, fZ, QZ) {
+        if (this.mode = ZZ, this.numChars = fZ, this.bitData = QZ, fZ < 0) throw new RangeError("Invalid argument");
+        this.bitData = QZ.slice()
       }
       getData() {
         return this.bitData.slice()
       }
     }
-    const Zt = [1, 10, 12, 14],
-      Xt = [2, 9, 11, 13],
-      Qt = [4, 8, 16, 16];
+    const oZ = [1, 10, 12, 14],
+      nZ = [2, 9, 11, 13],
+      JZ = [4, 8, 16, 16];
 
-    function wt(tt, rt) {
-      return tt[Math.floor((rt + 7) / 17) + 1]
+    function cZ(ZZ, fZ) {
+      return ZZ[Math.floor((fZ + 7) / 17) + 1]
     }
 
-    function ht(tt) {
-      const rt = [];
-      for (const Bt of tt) Wt(Bt, 8, rt);
-      return new Kt(Qt, tt.length, rt)
+    function bZ(ZZ) {
+      const fZ = [];
+      for (const QZ of ZZ) qZ(QZ, 8, fZ);
+      return new hZ(JZ, ZZ.length, fZ)
     }
 
-    function Ot(tt) {
-      if (!Pt(tt)) throw new RangeError("String contains non-numeric characters");
-      const rt = [];
-      for (let Bt = 0; Bt < tt.length;) {
-        const kt = Math.min(tt.length - Bt, 3);
-        Wt(Number.parseInt(tt.substring(Bt, Bt + kt), 10), 3 * kt + 1, rt), Bt += kt
+    function AZ(ZZ) {
+      if (!SZ(ZZ)) throw new RangeError("String contains non-numeric characters");
+      const fZ = [];
+      for (let QZ = 0; QZ < ZZ.length;) {
+        const aZ = Math.min(ZZ.length - QZ, 3);
+        qZ(Number.parseInt(ZZ.substring(QZ, QZ + aZ), 10), 3 * aZ + 1, fZ), QZ += aZ
       }
-      return new Kt(Zt, tt.length, rt)
+      return new hZ(oZ, ZZ.length, fZ)
     }
 
-    function jt(tt) {
-      if (!ct(tt)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const rt = [];
-      let Bt;
-      for (Bt = 0; Bt + 2 <= tt.length; Bt += 2) {
-        let kt = 45 * dt.indexOf(tt.charAt(Bt));
-        kt += dt.indexOf(tt.charAt(Bt + 1)), Wt(kt, 11, rt)
+    function WZ(ZZ) {
+      if (!LZ(ZZ)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
+      const fZ = [];
+      let QZ;
+      for (QZ = 0; QZ + 2 <= ZZ.length; QZ += 2) {
+        let aZ = 45 * gZ.indexOf(ZZ.charAt(QZ));
+        aZ += gZ.indexOf(ZZ.charAt(QZ + 1)), qZ(aZ, 11, fZ)
       }
-      return Bt < tt.length && Wt(dt.indexOf(tt.charAt(Bt)), 6, rt), new Kt(Xt, tt.length, rt)
+      return QZ < ZZ.length && qZ(gZ.indexOf(ZZ.charAt(QZ)), 6, fZ), new hZ(nZ, ZZ.length, fZ)
     }
 
-    function Pt(tt) {
-      return Yt.test(tt)
+    function SZ(ZZ) {
+      return rZ.test(ZZ)
     }
 
-    function ct(tt) {
-      return Dt.test(tt)
+    function LZ(ZZ) {
+      return NZ.test(ZZ)
     }
 
-    function bt(tt, rt) {
-      let Bt = 0;
-      for (const kt of tt) {
-        const tt = wt(kt.mode, rt);
-        if (kt.numChars >= 1 << tt) return Number.POSITIVE_INFINITY;
-        Bt += 4 + tt + kt.bitData.length
+    function eZ(ZZ, fZ) {
+      let QZ = 0;
+      for (const aZ of ZZ) {
+        const ZZ = cZ(aZ.mode, fZ);
+        if (aZ.numChars >= 1 << ZZ) return Number.POSITIVE_INFINITY;
+        QZ += 4 + ZZ + aZ.bitData.length
       }
-      return Bt
+      return QZ
     }
 
-    function mt(tt) {
-      tt = encodeURI(tt);
-      const rt = [];
-      for (let Bt = 0; Bt < tt.length; Bt++) "%" !== tt.charAt(Bt) ? rt.push(tt.charCodeAt(Bt)) : (rt.push(Number.parseInt(tt.substring(Bt + 1, Bt + 3), 16)), Bt += 2);
-      return rt
+    function MZ(ZZ) {
+      ZZ = encodeURI(ZZ);
+      const fZ = [];
+      for (let QZ = 0; QZ < ZZ.length; QZ++) "%" !== ZZ.charAt(QZ) ? fZ.push(ZZ.charCodeAt(QZ)) : (fZ.push(Number.parseInt(ZZ.substring(QZ + 1, QZ + 3), 16)), QZ += 2);
+      return fZ
     }
 
-    function yt(tt) {
-      if (tt < xt || tt > nt) throw new RangeError("Version number out of range");
-      let rt = (16 * tt + 128) * tt + 64;
-      if (tt >= 2) {
-        const Bt = Math.floor(tt / 7) + 2;
-        rt -= (25 * Bt - 10) * Bt - 55, tt >= 7 && (rt -= 36)
+    function XZ(ZZ) {
+      if (ZZ < IZ || ZZ > CZ) throw new RangeError("Version number out of range");
+      let fZ = (16 * ZZ + 128) * ZZ + 64;
+      if (ZZ >= 2) {
+        const QZ = Math.floor(ZZ / 7) + 2;
+        fZ -= (25 * QZ - 10) * QZ - 55, ZZ >= 7 && (fZ -= 36)
       }
-      return rt
+      return fZ
     }
 
-    function Ft(tt, rt) {
-      return Math.floor(yt(tt) / 8) - Ut[rt[0]][tt] * Mt[rt[0]][tt]
+    function dZ(ZZ, fZ) {
+      return Math.floor(XZ(ZZ) / 8) - KZ[fZ[0]][ZZ] * vZ[fZ[0]][ZZ]
     }
 
-    function pt(tt, rt) {
-      const Bt = rt.map((tt => 0));
-      for (const kt of tt) {
-        const tt = kt ^ Bt.shift();
-        Bt.push(0), rt.forEach(((rt, kt) => Bt[kt] ^= st(rt, tt)))
+    function EZ(ZZ, fZ) {
+      const QZ = fZ.map((ZZ => 0));
+      for (const aZ of ZZ) {
+        const ZZ = aZ ^ QZ.shift();
+        QZ.push(0), fZ.forEach(((fZ, aZ) => QZ[aZ] ^= tZ(fZ, ZZ)))
       }
-      return Bt
+      return QZ
     }
 
-    function st(tt, rt) {
-      if (tt >>> 8 !== 0 || rt >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let Bt = 0;
-      for (let kt = 7; kt >= 0; kt--) Bt = Bt << 1 ^ 285 * (Bt >>> 7), Bt ^= (rt >>> kt & 1) * tt;
-      return Bt
+    function tZ(ZZ, fZ) {
+      if (ZZ >>> 8 !== 0 || fZ >>> 8 !== 0) throw new RangeError("Byte out of range");
+      let QZ = 0;
+      for (let aZ = 7; aZ >= 0; aZ--) QZ = QZ << 1 ^ 285 * (QZ >>> 7), QZ ^= (fZ >>> aZ & 1) * ZZ;
+      return QZ
     }
 
-    function Ct(tt, rt) {
+    function iZ(ZZ, fZ) {
       const {
-        ecc: Bt = "L",
-        boostEcc: Yt = !1,
-        minVersion: Dt = 1,
-        maxVersion: dt = 40,
-        maskPattern: Ut = -1,
-        border: Mt = 1
-      } = rt || {}, ft = "string" === typeof tt ? "" === (Kt = tt) ? [] : Pt(Kt) ? [Ot(Kt)] : ct(Kt) ? [jt(Kt)] : [ht(mt(Kt))] : Array.isArray(tt) ? [ht(tt)] : void 0;
-      var Kt;
-      if (!ft) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof tt);
-      const Zt = function(tt, rt) {
-          let Bt, kt, Lt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            Yt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            Dt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            dt = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(xt <= Lt && Lt <= Yt && Yt <= nt) || Dt < -1 || Dt > 7) throw new RangeError("Invalid value");
-          for (Bt = Lt;; Bt++) {
-            const St = 8 * Ft(Bt, rt),
-              Nt = bt(tt, Bt);
-            if (Nt <= St) {
-              kt = Nt;
+        ecc: QZ = "L",
+        boostEcc: rZ = !1,
+        minVersion: NZ = 1,
+        maxVersion: gZ = 40,
+        maskPattern: KZ = -1,
+        border: vZ = 1
+      } = fZ || {}, zZ = "string" === typeof ZZ ? "" === (hZ = ZZ) ? [] : SZ(hZ) ? [AZ(hZ)] : LZ(hZ) ? [WZ(hZ)] : [bZ(MZ(hZ))] : Array.isArray(ZZ) ? [bZ(ZZ)] : void 0;
+      var hZ;
+      if (!zZ) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof ZZ);
+      const oZ = function(ZZ, fZ) {
+          let QZ, aZ, yZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            rZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
+            NZ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+            gZ = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+          if (!(IZ <= yZ && yZ <= rZ && rZ <= CZ) || NZ < -1 || NZ > 7) throw new RangeError("Invalid value");
+          for (QZ = yZ;; QZ++) {
+            const sZ = 8 * dZ(QZ, fZ),
+              GZ = eZ(ZZ, QZ);
+            if (GZ <= sZ) {
+              aZ = GZ;
               break
             }
-            if (Bt >= Yt) throw new RangeError("Data too long")
+            if (QZ >= rZ) throw new RangeError("Data too long")
           }
-          for (const xt of [St, Nt, gt]) dt && kt <= 8 * Ft(Bt, xt) && (rt = xt);
-          const Ut = [];
-          for (const St of tt) {
-            Wt(St.mode[0], 4, Ut), Wt(St.numChars, wt(St.mode, Bt), Ut);
-            for (const tt of St.getData()) Ut.push(tt)
+          for (const IZ of [sZ, GZ, pZ]) gZ && aZ <= 8 * dZ(QZ, IZ) && (fZ = IZ);
+          const KZ = [];
+          for (const sZ of ZZ) {
+            qZ(sZ.mode[0], 4, KZ), qZ(sZ.numChars, cZ(sZ.mode, QZ), KZ);
+            for (const ZZ of sZ.getData()) KZ.push(ZZ)
           }
-          const Mt = 8 * Ft(Bt, rt);
-          Wt(0, Math.min(4, Mt - Ut.length), Ut), Wt(0, (8 - Ut.length % 8) % 8, Ut);
-          for (let St = 236; Ut.length < Mt; St ^= 253) Wt(St, 8, Ut);
-          const ft = Array.from({
-            length: Math.ceil(Ut.length / 8)
+          const vZ = 8 * dZ(QZ, fZ);
+          qZ(0, Math.min(4, vZ - KZ.length), KZ), qZ(0, (8 - KZ.length % 8) % 8, KZ);
+          for (let sZ = 236; KZ.length < vZ; sZ ^= 253) qZ(sZ, 8, KZ);
+          const zZ = Array.from({
+            length: Math.ceil(KZ.length / 8)
           }, (() => 0));
-          return Ut.forEach(((tt, rt) => ft[rt >>> 3] |= tt << 7 - (7 & rt))), new it(Bt, rt, ft, Dt)
-        }(ft, Lt[Bt], Dt, dt, Ut, Yt),
-        Xt = function(tt) {
-          let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!rt) return tt;
+          return KZ.forEach(((ZZ, fZ) => zZ[fZ >>> 3] |= ZZ << 7 - (7 & fZ))), new uZ(QZ, fZ, zZ, NZ)
+        }(zZ, yZ[QZ], NZ, gZ, KZ, rZ),
+        nZ = function(ZZ) {
+          let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+          if (!fZ) return ZZ;
           const {
-            size: Bt
-          } = tt, St = Bt + 2 * rt;
-          tt.size = St, tt.data.forEach((tt => {
-            for (let Bt = 0; Bt < rt; Bt++) tt.unshift(!1), tt.push(!1)
+            size: QZ
+          } = ZZ, sZ = QZ + 2 * fZ;
+          ZZ.size = sZ, ZZ.data.forEach((ZZ => {
+            for (let QZ = 0; QZ < fZ; QZ++) ZZ.unshift(!1), ZZ.push(!1)
           }));
-          for (let kt = 0; kt < rt; kt++) tt.data.unshift(Array.from({
-            length: St
-          }, (tt => !1))), tt.data.push(Array.from({
-            length: St
-          }, (tt => !1)));
-          const Nt = kt.Border;
-          tt.types.forEach((tt => {
-            for (let Bt = 0; Bt < rt; Bt++) tt.unshift(Nt), tt.push(Nt)
+          for (let aZ = 0; aZ < fZ; aZ++) ZZ.data.unshift(Array.from({
+            length: sZ
+          }, (ZZ => !1))), ZZ.data.push(Array.from({
+            length: sZ
+          }, (ZZ => !1)));
+          const GZ = aZ.Border;
+          ZZ.types.forEach((ZZ => {
+            for (let QZ = 0; QZ < fZ; QZ++) ZZ.unshift(GZ), ZZ.push(GZ)
           }));
-          for (let kt = 0; kt < rt; kt++) tt.types.unshift(Array.from({
-            length: St
-          }, (tt => Nt))), tt.types.push(Array.from({
-            length: St
-          }, (tt => Nt)));
-          return tt
+          for (let aZ = 0; aZ < fZ; aZ++) ZZ.types.unshift(Array.from({
+            length: sZ
+          }, (ZZ => GZ))), ZZ.types.push(Array.from({
+            length: sZ
+          }, (ZZ => GZ)));
+          return ZZ
         }({
-          version: Zt.version,
-          maskPattern: Zt.mask,
-          size: Zt.size,
-          data: Zt.modules,
-          types: Zt.types
-        }, Mt);
-      return rt?.invert && (Xt.data = Xt.data.map((tt => tt.map((tt => !tt))))), rt?.onEncoded?.(Xt), Xt
+          version: oZ.version,
+          maskPattern: oZ.mask,
+          size: oZ.size,
+          data: oZ.modules,
+          types: oZ.types
+        }, vZ);
+      return fZ?.invert && (nZ.data = nZ.data.map((ZZ => ZZ.map((ZZ => !ZZ))))), fZ?.onEncoded?.(nZ), nZ
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

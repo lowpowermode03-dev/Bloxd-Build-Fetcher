@@ -1,130 +1,84 @@
 export const id = 324;
 export const ids = [324];
 export const modules = {
-  44130: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      reportLowDroppedToClassic: () => Ut,
-      reportShaderPackCouldntRun: () => xt,
-      reportShaderPackFailedInGame: () => nt,
-      reportShaderPackSession: () => Mt
+  42716: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      settleGuestBackupConflict: () => KZ
     });
-    var kt = Bt(459),
-      St = Bt(928),
-      Nt = Bt(1951),
-      gt = Bt(2362),
-      Lt = Bt(1960),
-      Yt = Bt(42292),
-      Dt = Bt(1187),
-      dt = Bt(42281);
-
-    function xt(tt) {
-      (0, gt.reportClientError)("matchmake_failed", tt, kt.n[kt.n.SHADER_PACK])
-    }
-
-    function nt() {
-      xt("shaderPack:failedToCompile"), dt.shaderPackPage.loadActivePreset().then((async tt => {
-        if (null !== tt && void 0 !== tt && tt.presetCopy) {
-          const {
-            turnOffFailedPreset: rt
-          } = await Bt.e(200).then((() => Bt(10649)));
-          await rt(tt.presetCopy)
-        } else if (null !== tt && void 0 !== tt && tt.fromTestArm) {
-          const {
-            noteShaderPackPresetV2LowFailed: tt
-          } = await Promise.resolve().then((() => Bt(6027)));
-          tt()
+    var aZ = QZ(1203),
+      sZ = QZ(2559),
+      GZ = QZ(1621),
+      pZ = QZ(2497),
+      yZ = QZ(20),
+      rZ = QZ(3020),
+      NZ = QZ(1514),
+      gZ = QZ(1138),
+      IZ = QZ(1428),
+      CZ = QZ(3031);
+    async function KZ() {
+      try {
+        await pZ.b;
+        const fZ = await IZ.userContextManager.getCurrentUserContext(),
+          QZ = gZ.b.heldConflict();
+        if (null === QZ) return;
+        if (!vZ(fZ, QZ)) return void uZ("held", QZ);
+        let aZ;
+        try {
+          aZ = await (0, IZ.postJsonWithMetricsCookiesAndJsonResponse)(`${NZ.clientSideServerUrls.indexUrl}/index/guest-backup/yield`, {
+            token: QZ.backup.token,
+            unread: QZ.unread
+          }, {
+            retries: 2
+          }, fZ.getMetricsCookies())
+        } catch (ZZ) {
+          return console.error("Couldn't ask whether the page's guest gives way to the app's guest backup's:", ZZ), void uZ("held", QZ)
         }
-      })).catch((tt => {
-        console.error("Failed to turn off the shader pack preset", tt)
-      }))
+        await async function(ZZ, fZ) {
+          if ("reason" in fZ) {
+            var QZ;
+            return "hasProgress" === fZ.reason && (null === (QZ = gZ.b.heldConflict()) || void 0 === QZ ? void 0 : QZ.pageAccountId) !== ZZ.pageAccountId ? void uZ("held", ZZ) : (await gZ.b.settle(), void uZ("hasProgress" === fZ.reason ? "ZC" : fZ.reason, ZZ))
+          }
+          if (!vZ(await IZ.userContextManager.getCurrentUserContext(), ZZ)) return void uZ("held", ZZ);
+          const {
+            backup: aZ
+          } = ZZ;
+          uZ("yielded", ZZ);
+          const {
+            gameAccountReleased: sZ
+          } = fZ, GZ = await (0, CZ.g)(aZ, {
+            leftKeepsGameAccount: !sZ,
+            gameAccountReleased: sZ
+          });
+          if (GZ !== aZ.accountId) return void console.error(`The app's guest backup gave the device ${aZ.accountId}, but it signed in as ${GZ}`);
+          (0, rZ.i)(await IZ.userContextManager.getCurrentUserContext(), "welcomeBack")
+        }(QZ, aZ)
+      } catch (ZZ) {
+        console.error("Failed to settle the app's guest backup's conflict:", ZZ)
+      }
     }
 
-    function Ut() {
-      xt("shaderPack:lowDroppedToClassic"), dt.shaderPackPage.loadActivePreset().then((async tt => {
-        if (null !== tt && void 0 !== tt && tt.presetCopy) {
-          const {
-            turnOffFailedPreset: rt
-          } = await Bt.e(200).then((() => Bt(10649)));
-          await rt(tt.presetCopy)
-        } else if (null !== tt && void 0 !== tt && tt.fromTestArm) {
-          const {
-            noteShaderPackPresetV2LowDroppedOnGl: tt
-          } = await Promise.resolve().then((() => Bt(6027)));
-          tt()
-        }
-      })).catch((tt => {
-        console.error("Failed to turn off the Low WebGL2 dropped", tt)
-      }))
+    function vZ(ZZ, fZ) {
+      let {
+        whamm: QZ,
+        type: GZ
+      } = ZZ;
+      return QZ === fZ.pageAccountId && null !== GZ && (GZ === aZ.e.ANONYMOUS || (0, sZ.e)(GZ)) && !(0, yZ.h)(yZ.e.get("gameState"))
     }
-    async function Mt(tt, rt) {
-      var Bt;
-      const kt = null === (Bt = await dt.shaderPackPage.preload()) || void 0 === Bt ? void 0 : Bt.listing,
-        gt = (0, Yt.c)();
-      kt && null !== gt && await Lt.e.reportShaderPackSession(tt, {
-        packId: kt.packId,
-        sourceHash: kt.sourceHash,
-        game: (0, Nt.f)(rt, St.D, "other"),
-        playSessionId: gt,
-        visitSessionId: (0, Dt.getVisitSessionId)()
+
+    function uZ(ZZ, fZ) {
+      let {
+        unread: QZ,
+        pageAccountId: aZ,
+        backup: sZ
+      } = fZ;
+      (0, GZ.logClientLineFromEveryPage)("guest_backup_conflict", {
+        outcome: ZZ,
+        unread: QZ ? "1" : "0",
+        page: aZ,
+        backup: sZ.accountId
       })
-    }
-  },
-  42292: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => nt,
-      f: () => dt,
-      g: () => Ut,
-      k: () => xt
-    });
-    var kt = Bt(155),
-      St = Bt(1108),
-      Nt = Bt(1196),
-      gt = Bt(31);
-    const Lt = {
-        idStorageKey: "playSessionId",
-        lastActivityStorageKey: "playSessionLastActivityMs",
-        expiryMs: 3e5
-      },
-      Yt = "playSessionGameNameWithVariation",
-      Dt = "wasMatchmakePlayer";
-
-    function dt() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gt.m;
-      (0, Nt.g)(tt, Lt)
-    }
-
-    function xt() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gt.m).setItem(Dt, !0)
-    }
-
-    function nt() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gt.m;
-      return (0, Nt.d)(tt, Lt)
-    }
-
-    function Ut(tt) {
-      let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : gt.m;
-      const Bt = (0, Nt.d)(rt, Lt),
-        dt = function(tt) {
-          const rt = tt.getItem(Yt);
-          return "string" !== typeof rt ? null : rt
-        }(rt),
-        xt = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gt.m).getItem(Dt)
-        }(rt);
-      let nt;
-      return nt = null !== Bt && null !== dt && (0, Nt.f)(rt, Lt) && function(tt, rt, Bt) {
-          const St = (0, kt.Ab)(tt),
-            Nt = (0, kt.Ab)(rt),
-            gt = (0, kt.ub)(tt),
-            Lt = (0, kt.ub)(rt);
-          return !(St !== Nt || !Bt) || St === Nt && gt === Lt
-        }(dt, tt, xt) ? Bt : (0, St.e)(), (0, Nt.j)(rt, Lt, nt), rt.setItem(Yt, tt),
-        function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gt.m).removeItem(Dt)
-        }(rt), nt
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

@@ -1,2148 +1,2518 @@
 export const id = 152;
-export const ids = [152];
+export const ids = [149, 152];
 export const modules = {
-  8228: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => nt,
-      g: () => xt,
-      j: () => Ut
+  45140: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      LobbyManageView: () => Jf
     });
-    var kt = Bt(1540),
-      St = (Bt(8237), Bt(1452)),
-      Nt = Bt(1313),
-      gt = Bt.n(Nt),
-      Lt = Bt(1787),
-      Yt = (Bt(69), Bt(6920)),
-      Dt = Bt(1815),
-      dt = Bt(1338);
+    var aZ = QZ(74),
+      sZ = QZ(1937),
+      GZ = QZ(43255),
+      pZ = QZ(4594),
+      yZ = QZ(4598),
+      rZ = QZ(43081),
+      NZ = QZ(1360),
+      gZ = QZ.n(NZ),
+      IZ = QZ(1509),
+      CZ = QZ(39865),
+      KZ = QZ(1829),
+      vZ = QZ(1923),
+      uZ = QZ(1173);
+    var qZ = QZ(2696),
+      zZ = QZ(5978),
+      hZ = QZ(1909),
+      oZ = QZ(42843),
+      nZ = QZ(5824),
+      JZ = QZ(5987),
+      cZ = QZ(2694),
+      bZ = QZ(42976),
+      AZ = QZ(2143),
+      WZ = QZ(5697),
+      SZ = QZ(43246),
+      LZ = QZ(2593),
+      eZ = QZ(2253),
+      MZ = QZ(1395);
 
-    function xt(tt) {
+    function XZ(ZZ) {
       let {
-        children: rt,
-        label: Bt,
-        className: Nt,
-        circleInfoText: Yt,
-        disabled: xt,
-        onLabelClick: nt
-      } = tt;
-      const {
-        t: Ut
-      } = (0, St.B)(), Mt = (0, dt.jsxs)(kt.d, {
-        level: 2,
-        surface: "panel",
-        className: gt()("Label", {
-          ClickableLabel: void 0 !== nt
+        status: fZ
+      } = ZZ;
+      return (0, MZ.jsx)("span", {
+        className: gZ()("LobbyManageStatus", {
+          LobbyManageStatusRefused: !fZ.ok
         }),
-        onClick: nt,
-        children: [Ut(Bt), Yt && (0, dt.jsx)(Dt.b, {
-          name: "circle-info"
-        })]
-      });
-      return (0, dt.jsxs)("div", {
-        className: gt()("LabeledInput", {
-          [Nt]: Nt,
-          DisabledLabelInput: xt
-        }),
-        children: [Yt && (0, dt.jsx)(Lt.h, {
-          tooltipInner: (0, dt.jsx)("div", {
-            className: "LabeledInputTooltip",
-            children: Ut(Yt)
-          }),
-          children: Mt
-        }), !Yt && Mt, rt]
-      })
-    }
-
-    function nt(tt) {
-      let {
-        checked: rt,
-        setChecked: Bt,
-        disabled: St = !1,
-        ariaLabel: Nt
-      } = tt;
-      return (0, dt.jsx)(kt.d, {
-        level: 2,
-        surface: "panel",
-        className: "OtherInput ClickableOtherInput",
-        "data-pad-focusable": !0,
-        "aria-disabled": St || void 0,
-        onClick: tt => {
-          St || Bt(!rt)
-        },
-        children: (0, dt.jsx)(Yt.e, {
-          checked: rt,
-          onChange: tt => {
-            Bt(tt.target.checked)
-          },
-          disabled: St,
-          ariaLabel: Nt
+        children: (0, MZ.jsx)(LZ.c, {
+          text: fZ.text
         })
       })
     }
 
-    function Ut(tt) {
+    function dZ(ZZ) {
       let {
-        checked: rt,
-        setChecked: Bt,
-        disabled: kt
-      } = tt;
-      return (0, dt.jsx)("div", {
-        className: gt()("SwitchContainer", {
-          SwitchContainerDisabled: kt
-        }),
-        onClick: () => {
-          kt || Bt(!rt)
-        },
-        children: (0, dt.jsx)(Yt.e, {
-          checked: rt,
-          onChange: tt => {
-            Bt(tt.target.checked)
-          },
-          disabled: !!kt
-        })
-      })
-    }
-  },
-  8241: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => dt
-    });
-    var kt = Bt(1313),
-      St = Bt.n(kt),
-      Nt = Bt(7251),
-      gt = Bt(1452),
-      Lt = Bt(1540),
-      Yt = Bt(1338);
-    const Dt = [...Nt.l, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
-
-    function dt(tt) {
+        names: fZ,
+        cap: QZ,
+        filterFrom: sZ,
+        moreLabel: GZ,
+        reveal: pZ = null,
+        renderRow: yZ
+      } = ZZ;
       const {
-        disabled: rt,
-        hideWrapper: Bt
-      } = tt, {
-        t: kt
-      } = (0, gt.B)(), St = (tt.advancedMode ? Dt.map((rt => [rt, tt.callbacks[rt]])) : Nt.l.map((rt => [rt, tt.callbacks[rt]]))).map((tt => {
-        let [Bt, kt] = tt;
-        return (0, Yt.jsx)(xt, {
-          plugin: Bt,
-          callbacks: kt,
-          disabled: rt
-        }, Bt)
-      }));
-      return Bt ? (0, Yt.jsx)("div", {
-        className: "PluginsGrid",
-        children: St
-      }) : (0, Yt.jsxs)("div", {
-        className: "BloxdForm",
-        children: [(0, Yt.jsx)("div", {
-          className: "SectionTitle",
-          children: kt("worldBuilder:pluginsSection")
-        }), (0, Yt.jsx)(Lt.d, {
-          level: 2,
-          className: "PluginsGrid SectionBody",
-          children: St
-        })]
-      })
-    }
-
-    function xt(tt) {
-      let {
-        plugin: rt,
-        callbacks: {
-          isEnabled: Bt,
-          Wy: kt
-        },
-        disabled: Nt
-      } = tt;
-      const {
-        t: Dt
-      } = (0, gt.B)(), dt = Bt();
-      return (0, Yt.jsxs)(Lt.d, {
-        level: 2,
-        className: St()("PluginCard", {
-          PluginCardEnabled: dt,
-          PluginCardDisabledForm: Nt
-        }),
-        "data-pad-focusable": !0,
-        "aria-disabled": Nt || void 0,
-        onClick: () => {
-          Nt || kt(!dt)
-        },
-        children: [(0, Yt.jsx)("div", {
-          className: "PluginCardIcon",
-          children: (0, Yt.jsx)("img", {
-            src: `/textures/games/classic/customGames/${rt}.png`,
-            alt: rt
-          })
-        }), (0, Yt.jsxs)("div", {
-          className: "PluginCardBody",
-          children: [(0, Yt.jsx)("div", {
-            className: "PluginCardTitle",
-            children: Dt(nt[rt])
-          }), (0, Yt.jsx)("div", {
-            className: "PluginCardDescription",
-            children: Dt(Ut[rt])
-          })]
-        }), (0, Yt.jsx)("span", {
-          className: "PluginCardToggleLabel",
-          children: Dt(dt ? "general:on" : "general:off")
-        })]
-      })
-    }
-    const nt = {
-        fallDamage: "classic:enableFallDamage",
-        tpRequests: "classic:enableTpRequests",
-        spawnProtection: "classic:enableSpawnProtection",
-        spawnReset: "classic:enableSpawnReset",
-        smpMarketplace: "classic:enableSmpMarketplace",
-        survivalGuns: "classic:enableSurvivalGuns",
-        dayNight: "classic:enableDayNight"
-      },
-      Ut = {
-        fallDamage: "classic:enableFallDamageDescription",
-        tpRequests: "classic:enableTpRequestsDescription",
-        spawnProtection: "classic:enableSpawnProtectionDescription",
-        spawnReset: "classic:enableSpawnResetDescription",
-        smpMarketplace: "classic:enableSmpMarketplaceDescription",
-        survivalGuns: "classic:enableSurvivalGunsDescription",
-        dayNight: "classic:enableDayNightDescription"
-      }
-  },
-  8259: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => Dt
-    });
-    var kt = Bt(1313),
-      St = Bt.n(kt),
-      Nt = Bt(1452),
-      gt = Bt(1815),
-      Lt = Bt(1338);
-
-    function Yt(tt) {
-      let {
-        textKey: rt,
-        allowed: Bt
-      } = tt;
-      const {
-        t: kt
-      } = (0, Nt.B)();
-      return (0, Lt.jsxs)("li", {
-        className: St()("PolicyListItem", Bt ? "Allowed" : "NotAllowed"),
-        children: [(0, Lt.jsx)(gt.b, {
-          name: Bt ? "check" : "x"
-        }), (0, Lt.jsx)("span", {
-          children: kt(rt)
-        })]
-      })
-    }
-
-    function Dt(tt) {
-      let {
-        allowed: rt,
-        notAllowed: Bt
-      } = tt;
-      return (0, Lt.jsxs)("ul", {
-        className: "PolicyList",
-        children: [rt.map((tt => (0, Lt.jsx)(Yt, {
-          textKey: tt,
-          allowed: !0
-        }, tt))), Bt.map((tt => (0, Lt.jsx)(Yt, {
-          textKey: tt,
-          allowed: !1
-        }, tt)))]
-      })
-    }
-  },
-  8253: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => Wt,
-      c: () => ft
-    });
-    var kt = Bt(69),
-      St = Bt(3856),
-      Nt = Bt(1452),
-      gt = Bt(8228),
-      Lt = Bt(1815),
-      Yt = Bt(1784),
-      Dt = Bt(1902),
-      dt = Bt(8256),
-      xt = Bt(8259),
-      nt = Bt(1338);
-    const Ut = St.G.map((tt => `worldBuilder:publishingPolicy_${tt}`)),
-      Mt = Object.keys(St.I).map((tt => `worldBuilder:publishingPolicy_${tt}`));
-
-    function it(tt) {
-      let {
-        onScrolledToEnd: rt
-      } = tt;
-      return (0, nt.jsx)(dt.c, {
-        className: "PublishingPolicyRows",
-        onScrolledToEnd: rt,
-        children: (0, nt.jsx)(xt.e, {
-          allowed: Ut,
-          notAllowed: Mt
-        })
-      })
-    }
-
-    function Wt(tt) {
-      let {
-        onAnswer: rt
-      } = tt;
-      const [Bt, St] = (0, kt.useState)(!1), [Nt, Lt] = (0, kt.useState)(!1), Dt = (0, kt.useCallback)((() => {
-        Lt(!0)
-      }), []);
-      return (0, nt.jsxs)(Yt.g, {
-        close: () => {
-          rt(!1)
-        },
-        className: "PublishingPolicyPopup",
-        title: "worldBuilder:publishingPolicy",
-        padStartsOn: "content",
-        confirm: {
-          text: "worldBuilder:publishAsGame",
-          disabled: !Bt,
-          onClick: () => {
-            rt(!0)
+        t: rZ
+      } = (0, IZ.J)(), [NZ, gZ] = (0, aZ.useState)(!1), [CZ, vZ] = (0, aZ.useState)(""), uZ = NZ || null !== pZ && fZ.indexOf(pZ) >= QZ, qZ = (uZ || fZ.length <= QZ) && null !== sZ && fZ.length > sZ, hZ = CZ.trim().toLowerCase();
+      let oZ = uZ ? fZ : fZ.slice(0, QZ);
+      return qZ && "" !== hZ && (oZ = oZ.filter((ZZ => ZZ.toLowerCase().includes(hZ)))), (0, MZ.jsxs)(MZ.Fragment, {
+        children: [qZ && (0, MZ.jsx)(eZ.e, {
+          className: "LobbyManageFilter",
+          placeholderText: rZ("lobbyManage:findName"),
+          ariaLabel: rZ("lobbyManage:findName"),
+          onValueChange: ZZ => {
+            vZ(ZZ)
           }
-        },
-        cancel: {
-          text: "general:cancel",
-          onClick: () => {
-            rt(!1)
-          }
-        },
-        children: [(0, nt.jsx)(it, {
-          onScrolledToEnd: Dt
-        }), (0, nt.jsx)(gt.g, {
-          className: "PublishingPolicyAgree",
-          label: Nt ? "worldBuilder:agreeToPublishingPolicy" : "worldBuilder:scrollToAgreeToPublishingPolicy",
-          disabled: !Nt,
-          onLabelClick: () => {
-            St(!Bt)
-          },
-          children: (0, nt.jsx)(gt.c, {
-            checked: Bt,
-            setChecked: St,
-            disabled: !Nt
-          })
-        })]
-      })
-    }
-
-    function ft() {
-      const {
-        t: tt
-      } = (0, Nt.B)(), [rt, Bt] = (0, kt.useState)(!1);
-      return (0, nt.jsxs)(nt.Fragment, {
-        children: [(0, nt.jsxs)(Dt.X, {
-          className: "PublishingPolicyLink",
-          onClick: () => {
-            Bt(!0)
-          },
-          children: [(0, nt.jsx)(Lt.b, {
-            name: "shield-halved"
-          }), " ", tt("worldBuilder:publishingPolicy")]
-        }), rt && (0, nt.jsx)(Yt.g, {
-          close: () => {
-            Bt(!1)
-          },
-          exitButton: !0,
-          className: "PublishingPolicyPopup",
-          title: "worldBuilder:publishingPolicy",
-          children: (0, nt.jsx)(it, {})
-        })]
-      })
-    }
-  },
-  8223: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => it,
-      g: () => Wt,
-      h: () => Kt
-    });
-    Bt(69);
-    var kt = Bt(1313),
-      St = Bt.n(kt),
-      Nt = Bt(471),
-      gt = Bt(7251),
-      Lt = Bt(799),
-      Yt = Bt(8228),
-      Dt = Bt(5453),
-      dt = Bt(1815),
-      xt = Bt(1452),
-      nt = Bt(8241),
-      Ut = Bt(1540),
-      Mt = Bt(1338);
-
-    function it(tt) {
-      let {
-        icon: rt,
-        title: Bt,
-        disabled: kt,
-        children: Nt
-      } = tt;
-      return (0, Mt.jsxs)(Ut.d, {
-        level: 3,
-        surface: "control",
-        className: St()("ManageCard", {
-          ManageCardDisabled: kt
-        }),
-        children: [(0, Mt.jsxs)("div", {
-          className: "ManageCardHead",
-          children: [(0, Mt.jsx)("div", {
-            className: "ManageCardIcon",
-            children: (0, Mt.jsx)(dt.b, {
-              name: rt
-            })
-          }), (0, Mt.jsx)("div", {
-            children: (0, Mt.jsx)("h2", {
-              className: "ManageCardTitle",
-              children: Bt
-            })
-          })]
-        }), (0, Mt.jsxs)("div", {
-          className: "ManageCardBody",
-          children: [Nt, kt && (0, Mt.jsx)("div", {
-            className: "ManageCardDisabledOverlay"
-          })]
-        })]
-      })
-    }
-
-    function Wt(tt) {
-      let {
-        label: rt,
-        caption: Bt,
-        problem: kt,
-        children: St
-      } = tt;
-      return (0, Mt.jsxs)("div", {
-        className: "ManageStackedField",
-        children: [void 0 !== rt && (0, Mt.jsx)("div", {
-          className: "ManageStackedFieldLabel",
-          children: rt
-        }), St, kt && (0, Mt.jsx)("div", {
-          className: "ManageStackedFieldProblem",
-          children: kt
-        }), !kt && Bt && (0, Mt.jsx)("div", {
-          className: "ManageStackedFieldCaption",
-          children: Bt
-        })]
-      })
-    }
-
-    function ft(tt) {
-      let {
-        label: rt,
-        caption: Bt,
-        disabled: kt,
-        children: Nt
-      } = tt;
-      return (0, Mt.jsxs)("div", {
-        className: St()("ManageField", {
-          ManageFieldDisabled: kt
-        }),
-        children: [(0, Mt.jsxs)("div", {
-          className: "ManageFieldText",
-          children: [(0, Mt.jsx)("div", {
-            className: "ManageFieldLabel",
-            children: rt
-          }), (0, Mt.jsx)("div", {
-            className: "ManageFieldCaption",
-            children: Bt
-          })]
-        }), (0, Mt.jsx)("div", {
-          className: "ManageFieldControl",
-          children: Nt
-        })]
-      })
-    }
-
-    function Kt(tt) {
-      var rt, Bt;
-      let {
-        schematicData: kt,
-        updateSchematicData: St,
-        publishFormEnabled: dt,
-        formEnabled: Ut
-      } = tt;
-      const {
-        t: Wt
-      } = (0, xt.B)(), Kt = !dt, Zt = {
-        tpRequests: {
-          isEnabled: () => !kt.disableTpRequests,
-          Wy: tt => St("disableTpRequests", !tt)
-        },
-        spawnProtection: {
-          isEnabled: () => !kt.disableSpawnProtection,
-          Wy: tt => St("disableSpawnProtection", !tt)
-        },
-        spawnReset: {
-          isEnabled: () => !!kt.enableSpawnReset,
-          Wy: tt => St("enableSpawnReset", tt)
-        },
-        smpMarketplace: {
-          isEnabled: () => !!kt.enableSmpMarketplace,
-          Wy: tt => St("enableSmpMarketplace", tt)
-        },
-        survivalGuns: {
-          isEnabled: () => !!kt.enableSurvivalGuns,
-          Wy: tt => St("enableSurvivalGuns", tt)
-        },
-        fallDamage: {
-          isEnabled: () => !kt.disableFallDamage,
-          Wy: tt => St("disableFallDamage", !tt)
-        },
-        dayNight: {
-          isEnabled: () => !!kt.enableDayNight,
-          Wy: tt => St("enableDayNight", tt)
-        }
-      };
-      return (0, Mt.jsxs)(Mt.Fragment, {
-        children: [!1 === kt.schematicContainsSpawnBlock && (0, Mt.jsx)("div", {
-          className: "ManageWarningBanner",
-          children: Wt("worldBuilder:mustContainSpawnBlock")
-        }), (0, Mt.jsxs)("div", {
-          className: "ManageSettingsGrid",
-          children: [(0, Mt.jsxs)(it, {
-            icon: "globe",
-            title: Wt("worldBuilder:worldRulesSection"),
-            disabled: !Ut,
-            children: [(0, Mt.jsx)(ft, {
-              label: Wt("classic:defaultGamemode"),
-              caption: Wt("classic:defaultGamemodeDescription"),
-              disabled: Kt,
-              children: (0, Mt.jsx)(Dt.e, {
-                controlClassName: "ManageDropdown",
-                options: gt.x.map((tt => ({
-                  value: tt,
-                  label: Nt.v[tt]
-                }))),
-                value: kt.defaultGamemode,
-                onChange: tt => St("defaultGamemode", tt.value)
-              })
-            }), (0, Mt.jsx)(ft, {
-              label: Wt("classic:voidDeathHeight"),
-              caption: Wt("classic:voidDeathHeightDescription"),
-              disabled: Kt,
-              children: (0, Mt.jsxs)("div", {
-                className: "ManageNumberField",
-                children: [(0, Mt.jsx)("input", {
-                  type: "number",
-                  max: Lt.F,
-                  value: null !== (rt = kt.voidDeathHeight) && void 0 !== rt ? rt : "",
-                  onChange: tt => {
-                    const rt = parseInt(tt.target.value);
-                    St("voidDeathHeight", rt)
-                  }
-                }), (0, Mt.jsx)("span", {
-                  className: "ManageFieldUnit",
-                  children: Wt("worldBuilder:blocksUnit")
-                })]
-              })
-            }), (0, Mt.jsx)(ft, {
-              label: Wt("classic:worldBorder"),
-              caption: Wt("classic:worldBorderDescription"),
-              disabled: Kt,
-              children: (0, Mt.jsxs)("div", {
-                className: "ManageNumberField",
-                children: [(0, Mt.jsx)("input", {
-                  type: "number",
-                  min: Lt.R,
-                  max: Lt.J,
-                  placeholder: Wt("worldBuilder:noWorldBorderLimit"),
-                  value: null !== (Bt = kt.worldBorder) && void 0 !== Bt ? Bt : "",
-                  onChange: tt => {
-                    const rt = parseInt(tt.target.value);
-                    St("worldBorder", isNaN(rt) ? null : rt)
-                  }
-                }), (0, Mt.jsx)("span", {
-                  className: "ManageFieldUnit",
-                  children: Wt("worldBuilder:blocksUnit")
-                })]
-              })
-            }), (0, Mt.jsx)(ft, {
-              label: Wt("classic:disableMobs"),
-              caption: Wt("classic:disableMobsDescription"),
-              disabled: Kt,
-              children: (0, Mt.jsx)(Yt.j, {
-                checked: kt.disableMobs,
-                setChecked: tt => St("disableMobs", tt),
-                disabled: Kt
-              })
-            })]
-          }), (0, Mt.jsxs)(it, {
-            icon: "user-group",
-            title: Wt("worldBuilder:playerAndLobbySection"),
-            disabled: !Ut,
-            children: [(0, Mt.jsx)(ft, {
-              label: Wt("classic:disableKeepInventory"),
-              caption: Wt("classic:disableKeepInventoryDescription"),
-              disabled: Kt,
-              children: (0, Mt.jsx)(Yt.j, {
-                checked: kt.disableKeepInventory,
-                setChecked: tt => St("disableKeepInventory", tt),
-                disabled: Kt
-              })
-            }), (0, Mt.jsx)(ft, {
-              label: Wt("classic:persistInventory"),
-              caption: Wt("classic:persistInventoryDescription"),
-              disabled: Kt,
-              children: (0, Mt.jsx)(Dt.e, {
-                controlClassName: "ManageDropdown",
-                options: gt.n.map((tt => ({
-                  value: tt,
-                  label: Nt.f[tt]
-                }))),
-                value: kt.persistInventory,
-                onChange: tt => St("persistInventory", tt.value)
-              })
-            }), (0, Mt.jsx)(ft, {
-              label: Wt("classic:persistWorld"),
-              caption: Wt("classic:persistWorldDescription"),
-              disabled: Kt,
-              children: (0, Mt.jsx)(Yt.j, {
-                checked: kt.persistWorld,
-                setChecked: tt => St("persistWorld", tt),
-                disabled: Kt
-              })
-            }), (0, Mt.jsx)(ft, {
-              label: Wt("classic:disableLobbySpawn"),
-              caption: Wt("classic:disableLobbySpawnDescription"),
-              disabled: Kt,
-              children: (0, Mt.jsx)(Yt.j, {
-                checked: kt.disableLobbySpawn,
-                setChecked: tt => St("disableLobbySpawn", tt),
-                disabled: Kt
-              })
-            }), (0, Mt.jsx)(ft, {
-              label: Wt("classic:hideLobbyCode"),
-              caption: Wt("classic:hideLobbyCodeDescription"),
-              disabled: Kt,
-              children: (0, Mt.jsx)(Yt.j, {
-                checked: kt.hideLobbyCode,
-                setChecked: tt => St("hideLobbyCode", tt),
-                disabled: Kt
-              })
-            })]
-          })]
-        }), (0, Mt.jsx)(it, {
-          icon: "layer-group",
-          title: Wt("worldBuilder:pluginsSection"),
-          disabled: !Ut,
-          children: (0, Mt.jsx)(nt.b, {
-            callbacks: Zt,
-            disabled: Kt,
-            advancedMode: !0,
-            hideWrapper: !0
-          })
-        })]
-      })
-    }
-  },
-  8220: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      j: () => fr,
-      c: () => Wr,
-      g: () => ir,
-      l: () => Kr
-    });
-    var kt = Bt(69),
-      St = Bt(1781),
-      Nt = Bt(1902),
-      gt = Bt(2241),
-      Lt = Bt(1452),
-      Yt = Bt(1912),
-      Dt = Bt(1787),
-      dt = Bt(1815),
-      xt = Bt(778),
-      nt = Bt(8223),
-      Ut = Bt(8247),
-      Mt = Bt(1313),
-      it = Bt.n(Mt),
-      Wt = Bt(2036),
-      ft = Bt(1960),
-      Kt = Bt(2976),
-      Zt = Bt(1366),
-      Xt = Bt(8199),
-      Qt = Bt(8263),
-      wt = Bt(6920),
-      ht = Bt(1908),
-      Ot = Bt(8261),
-      jt = Bt(8259),
-      Pt = Bt(1577),
-      ct = Bt(2362),
-      bt = Bt(459),
-      mt = Bt(2194);
-    const yt = 2048,
-      Ft = [".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp"],
-      pt = new Set(["image/png", "image/jpeg", "image/webp", "image/gif", "image/bmp"]);
-    class st extends Error {}
-    class Ct extends Error {}
-    class Vt extends Error {}
-    var Tt = Bt(1338);
-    const ut = 50,
-      Jt = .3;
-
-    function At(tt, rt) {
-      const Bt = document.createElement("canvas"),
-        {
-          width: kt,
-          height: St
-        } = function(tt, rt) {
-          const Bt = Math.min(1, yt / Math.max(tt, rt));
-          return {
-            width: Math.max(1, Math.round(tt * Bt)),
-            height: Math.max(1, Math.round(rt * Bt))
-          }
-        }(tt.naturalWidth, tt.naturalHeight);
-      Bt.width = kt, Bt.height = St;
-      const Nt = Bt.getContext("2d");
-      if (!Nt) throw new Error(`No 2d context for a ${kt}x${St} canvas`);
-      Nt.imageSmoothingQuality = "high", Nt.drawImage(tt, 0, 0, kt, St);
-      let gt = .92,
-        Lt = Bt.toDataURL("image/jpeg", gt);
-      for (; .75 * Lt.length > rt && gt > .05;) gt -= .05, Lt = Bt.toDataURL("image/jpeg", gt);
-      if (!Lt.startsWith("data:image/jpeg")) throw new Error(`No JPEG from a ${kt}x${St} canvas`);
-      return {
-        dataUrl: Lt,
-        finalQuality: gt
-      }
-    }
-    async function qt(tt) {
-      const rt = await
-      function(tt) {
-        return new Promise(((rt, Bt) => {
-          const kt = new FileReader;
-          kt.onload = () => rt(kt.result), kt.onerror = () => {
-            var tt;
-            return Bt(null !== (tt = kt.error) && void 0 !== tt ? tt : new Error("Couldn't read the file"))
-          }, kt.readAsDataURL(tt)
-        }))
-      }(tt), Bt = await
-      function(tt) {
-        return new Promise(((rt, Bt) => {
-          const kt = new Image;
-          kt.onload = () => rt(kt), kt.onerror = () => Bt(new Vt("Failed to load image")), kt.src = tt
-        }))
-      }(rt);
-      if (0 === Bt.naturalWidth || 0 === Bt.naturalHeight) throw new Vt(`Image has no size (${Bt.naturalWidth}x${Bt.naturalHeight})`);
-      if (Bt.naturalHeight > Bt.naturalWidth) throw new st;
-      const kt = 1024 * ut,
-        {
-          dataUrl: St,
-          finalQuality: Nt
-        } = At(Bt, kt);
-      if (Math.ceil(.75 * St.length) > kt) throw new Ct;
-      return {
-        base64Jpg: St,
-        heavilyCompressed: Nt < Jt
-      }
-    }
-
-    function zt(tt) {
-      var rt;
-      let {
-        schematicId: Bt,
-        hasReadUploadPolicy: St,
-        onPolicyValidationError: Yt,
-        onThumbnailReady: Dt
-      } = tt;
-      const {
-        t: nt
-      } = (0, Lt.B)(), [Ut, Mt] = (0, kt.useState)(null), [Wt, ft] = (0, kt.useState)(""), [Kt, Zt] = (0, kt.useState)(""), [Xt, ht] = (0, kt.useState)(!0), [Ot, jt] = (0, kt.useState)(!1), Pt = (0, kt.useRef)(!1), [yt, ut] = (0, kt.useState)(null), [Jt, At] = (0, kt.useState)(!1), [zt, lt] = (0, kt.useState)(!1), ot = (0, kt.useRef)(0), et = tt => (ut(null), At(!1), Mt(null), ft(tt), ++ot.current), {
-        getRootProps: Ht,
-        getInputProps: vt,
-        isDragActive: It
-      } = (0, Qt.b)({
-        accept: {
-          "image/*": Ft
-        },
-        multiple: !1,
-        onDropRejected: tt => {
-          tt.some((tt => tt.errors.some((tt => "file-invalid-type" === tt.code)))) && (et(""), ut(nt("feedback:fileTypeImages")))
-        },
-        onDrop: async tt => {
-          if (0 === tt.length) return;
-          const rt = tt[0],
-            Bt = et(rt.name);
-          try {
-            const tt = await qt(rt);
-            if (Bt !== ot.current) return;
-            Mt(tt), At(tt.heavilyCompressed)
-          } catch (kt) {
-            if (Bt !== ot.current) return;
-            const tt = function(tt, rt) {
-              if (tt instanceof st) return {
-                key: "thumbnail:portraitImagesNotAllowed",
-                reportCode: null
-              };
-              if (tt instanceof Ct) return {
-                key: "thumbnail:couldNotCompressImage",
-                reportCode: null
-              };
-              if (tt instanceof Vt) {
-                const tt = rt.name.toLowerCase();
-                return pt.has(rt.type) || Ft.some((rt => tt.endsWith(rt))) ? {
-                  key: "thumbnail:failedToUploadImage",
-                  reportCode: "thumbnail_decode"
-                } : {
-                  key: "feedback:fileTypeImages",
-                  reportCode: "thumbnail_decode_type"
-                }
-              }
-              return {
-                key: "thumbnail:failedToUploadImage",
-                reportCode: "thumbnail_process"
-              }
-            }(kt, rt);
-            null !== tt.reportCode && (0, ct.reportClientError)("uncaught", kt, tt.reportCode), ut(nt(tt.key, tt.params))
-          }
-        },
-        useFsAccessApi: !1
-      }), Gt = Wt.length <= 30 ? Wt : `${Wt.slice(0,27)}...`, Rt = null !== (rt = null === Ut || void 0 === Ut ? void 0 : Ut.base64Jpg) && void 0 !== rt ? rt : null, Et = Kt.trim(), tr = Et.length >= xt.h && Et.length <= xt.d, rr = zt && !Ut && !yt, Br = zt && !tr;
-      return (0, Tt.jsxs)("div", {
-        className: "ThumbnailUploadContainer",
-        children: [(0, Tt.jsxs)("div", {
-          ...Ht({
-            className: it()("ThumbnailUploadDropzone", {
-              ActiveDrag: It,
-              ValidationError: rr
-            })
-          }),
-          children: [(0, Tt.jsx)("input", {
-            ...vt()
-          }), !It && Rt ? (0, Tt.jsxs)(Tt.Fragment, {
-            children: [(0, Tt.jsxs)("div", {
-              className: "ThumbnailAspectPreviews",
-              children: [(0, Tt.jsxs)("div", {
-                className: "ThumbnailAspectPreview",
-                children: [(0, Tt.jsx)("div", {
-                  className: "ThumbnailAspectLabel",
-                  children: "1:1"
-                }), (0, Tt.jsx)("div", {
-                  className: "ThumbnailAspectFrame Square",
-                  children: (0, Tt.jsx)("img", {
-                    src: Rt,
-                    alt: "1:1 preview"
-                  })
-                })]
-              }), (0, Tt.jsxs)("div", {
-                className: "ThumbnailAspectPreview",
-                children: [(0, Tt.jsx)("div", {
-                  className: "ThumbnailAspectLabel",
-                  children: "16:9"
-                }), (0, Tt.jsx)("div", {
-                  className: "ThumbnailAspectFrame Wide",
-                  children: (0, Tt.jsx)("img", {
-                    src: Rt,
-                    alt: "16:9 preview"
-                  })
-                })]
+        }), oZ.length > 0 && (0, MZ.jsx)("div", {
+          className: "PlayerRows",
+          children: oZ.map(((ZZ, fZ) => yZ(ZZ, oZ.length - fZ)))
+        }), !uZ && fZ.length > QZ && (0, MZ.jsx)("div", {
+          className: "LobbyManageMore",
+          children: (0, MZ.jsx)(zZ.i, {
+            label: (0, MZ.jsxs)(MZ.Fragment, {
+              children: [GZ, " ", (0, MZ.jsx)(KZ.d, {
+                name: "angle-down"
               })]
-            }), (0, Tt.jsxs)("div", {
-              children: [(0, Tt.jsx)("div", {
-                className: "ThumbnailUploadInstructions Active",
-                children: Gt
-              }), (0, Tt.jsx)("div", {
-                className: "ThumbnailUploadInstructions Preview",
-                children: nt("thumbnail:preview")
-              })]
-            })]
-          }) : (0, Tt.jsxs)(Tt.Fragment, {
-            children: [(0, Tt.jsx)("div", {
-              className: "ThumbnailUploadIcon",
-              children: (0, Tt.jsx)(dt.b, {
-                name: "image"
-              })
-            }), (0, Tt.jsx)("div", {
-              className: "ThumbnailUploadInstructions",
-              children: nt("thumbnail:dragImageHere")
-            })]
-          })]
-        }), rr && (0, Tt.jsx)("div", {
-          className: "ThumbnailUploadError",
-          children: nt("thumbnail:imageRequired")
-        }), (0, Tt.jsx)(gt.e, {
-          className: it()("ThumbnailUploadNameInput", {
-            ValidationError: Br
-          }),
-          placeholderText: nt("thumbnail:thumbnailName"),
-          defaultValue: Kt,
-          onValueChange: tt => {
-            Zt(tt)
-          },
-          maxLength: xt.d
-        }), Br && (0, Tt.jsx)("div", {
-          className: "ThumbnailUploadError",
-          children: nt("thumbnail:nameRequired", {
-            min: xt.h,
-            max: xt.d
-          })
-        }), (0, Tt.jsxs)("label", {
-          className: "ThumbnailUploadCheckbox",
-          children: [(0, Tt.jsx)(wt.e, {
-            checked: Xt,
-            onChange: tt => {
-              ht(tt.target.checked)
+            }),
+            onClick: () => {
+              gZ(!0)
             }
-          }), nt("thumbnail:setAsThumbnailOnceApproved")]
-        }), Jt && (0, Tt.jsx)("div", {
-          className: "ThumbnailUploadWarning",
-          children: nt("thumbnail:heavyCompressionWarning")
-        }), yt && (0, Tt.jsx)("div", {
-          className: "ThumbnailUploadError",
-          children: yt
-        }), (0, Tt.jsx)(Nt.l, {
-          disabled: Ot,
-          className: "ThumbnailUploadButton",
-          onClick: async () => {
-            if (lt(!0), !Pt.current && Ut && tr && St) {
-              Pt.current = !0, jt(!0), ut(null);
-              try {
-                await Dt(Ut.base64Jpg, Et, Xt ? Bt : null)
-              } catch (tt) {
-                const rt = function(tt) {
-                  var rt;
-                  if (tt instanceof bt.c && tt.errorMessageForUser) return {
-                    key: tt.errorMessageForUser,
-                    params: null !== (rt = tt.errorMessageTranslationParams) && void 0 !== rt ? rt : void 0,
-                    reportCode: null
-                  };
-                  const Bt = `thumbnail_upload_${(0,mt.g)(tt)}`;
-                  return tt instanceof bt.c && 429 === tt.httpCode ? {
-                    key: "homePage:changeNameTooFast",
-                    reportCode: Bt
-                  } : (0, mt.d)(tt) ? {
-                    key: "homePage:onboardingNameNoAccount",
-                    reportCode: Bt
-                  } : {
-                    key: "thumbnail:failedToUploadImage",
-                    reportCode: Bt
-                  }
-                }(tt);
-                null !== rt.reportCode && (0, ct.reportClientError)("uncaught", tt, rt.reportCode), ut(nt(rt.key, rt.params))
-              } finally {
-                Pt.current = !1, jt(!1)
-              }
-            } else St || Yt()
-          },
-          children: nt(Ot ? "thumbnail:processing" : "thumbnail:uploadThumbnail")
+          })
         })]
       })
     }
-    const lt = 2e3;
 
-    function ot(tt) {
+    function EZ(ZZ) {
       let {
-        schematicId: rt,
-        ownedThumbnailCount: Bt,
-        onClose: St,
-        onThumbnailReady: Nt
-      } = tt;
+        value: fZ,
+        placeholder: QZ,
+        ariaLabel: sZ,
+        maxLength: GZ,
+        wide: pZ = !1,
+        onSave: yZ
+      } = ZZ;
+      const rZ = (0, aZ.useRef)(null),
+        [NZ, IZ] = (0, aZ.useState)(0),
+        CZ = (0, aZ.useRef)(!0),
+        KZ = (0, aZ.useRef)(null),
+        vZ = (0, aZ.useRef)({
+          value: fZ,
+          onSave: yZ
+        });
+      vZ.current = {
+        value: fZ,
+        onSave: yZ
+      };
+      const uZ = () => {
+        const ZZ = KZ.current;
+        KZ.current = null, null !== ZZ && ZZ !== vZ.current.value && vZ.current.onSave(ZZ).then((() => {
+          CZ.current && IZ((ZZ => ZZ + 1))
+        }))
+      };
+      return (0, aZ.useEffect)((() => {
+        null === KZ.current && rZ.current && (rZ.current.value = fZ)
+      }), [fZ, NZ]), (0, aZ.useEffect)((() => () => {
+        CZ.current = !1, uZ()
+      }), []), (0, MZ.jsx)("div", {
+        className: gZ()("LobbyManageRuleInput", {
+          LobbyManageRuleInputWide: pZ
+        }),
+        onBlur: uZ,
+        children: (0, MZ.jsx)(eZ.e, {
+          domRef: rZ,
+          defaultValue: fZ,
+          placeholderText: QZ,
+          ariaLabel: sZ,
+          maxLength: GZ,
+          onValueChange: ZZ => {
+            KZ.current = ZZ
+          },
+          onEnter: uZ
+        })
+      })
+    }
+    const tZ = ["mod", "coOwner"],
+      iZ = {
+        coOwner: "lobbyManage:roleCanCoOwner",
+        mod: "lobbyManage:roleCanMod",
+        coder: "lobbyManage:roleCanCoder",
+        builder: "lobbyManage:roleCanBuilder"
+      };
+
+    function HZ(ZZ) {
+      var fZ, QZ, GZ, pZ;
+      let {
+        name: yZ,
+        place: NZ,
+        openedIn: gZ,
+        isYou: CZ,
+        manage: vZ,
+        hiddenNames: uZ,
+        zIndex: qZ
+      } = ZZ;
       const {
-        t: gt
-      } = (0, Lt.B)(), {
-        userContext: Dt
-      } = (0, Zt.e)(), [nt, Ut] = (0, kt.useState)(!1), [Mt, Wt] = (0, kt.useState)(!1), [ft, Kt] = (0, kt.useState)(!1), Xt = (0, kt.useRef)(), {
-        loading: Qt,
-        eligibility: ct
-      } = (0, Ot.d)(), bt = (0, Ot.g)();
-      (0, kt.useEffect)((() => () => {
-        clearTimeout(Xt.current)
-      }), []);
-      const mt = [];
-      Dt.isLoggedIn() || mt.push(gt("thumbnail:mustBeLoggedInToUpload")), Bt >= xt.S && mt.push(gt("thumbnail:thumbnailLimitReachedPleaseDelete", {
-        max: xt.S
-      }));
-      const yt = null === ct || void 0 === ct ? void 0 : ct.thumbnailUploadWait;
-      if (yt && mt.push(bt("accountAge" === yt.reason ? "thumbnail:accountTooNewUntil" : "thumbnail:uploadCooldownUntil", yt.until)), !nt && mt.length > 0) return (0, Tt.jsxs)(Tt.Fragment, {
-        children: [(0, Tt.jsx)(Pt.e, {
-          role: "heading",
-          "aria-level": 1,
-          children: gt("thumbnail:cannotUploadThumbnail")
-        }), (0, Tt.jsx)("div", {
-          className: "ThumbnailUploaderInner",
-          children: mt.map((tt => (0, Tt.jsxs)("div", {
-            className: "CannotUploadThumbnailItem",
-            children: [(0, Tt.jsx)(dt.b, {
-              name: "triangle-exclamation"
-            }), (0, Tt.jsx)("span", {
-              children: tt
-            })]
-          }, tt)))
-        })]
+        t: zZ,
+        selectedLanguage: LZ
+      } = (0, IZ.J)(), [eZ, dZ] = (0, aZ.useState)(null), {
+        state: EZ
+      } = vZ, HZ = `player:${yZ}`, PZ = (0, oZ.h)(NZ, null !== EZ.gamemodes), UZ = vZ.statusOf(HZ), kZ = vZ.isPending(HZ), VZ = (0, rZ.g)(), DZ = Date.now(), YZ = ZZ => {
+        var fZ, QZ;
+        return null !== (fZ = null === (QZ = (ZZ => EZ.roles.find((fZ => fZ.role === ZZ)))(ZZ)) || void 0 === QZ ? void 0 : QZ.label) && void 0 !== fZ ? fZ : ZZ
+      }, OZ = ZZ => {
+        const fZ = iZ[ZZ];
+        return void 0 === fZ ? void 0 : zZ(fZ)
+      }, FZ = "here" === NZ.section || "away" === NZ.section ? NZ.player : null, TZ = null !== (fZ = VZ.get("role")) && void 0 !== fZ ? fZ : null === FZ || void 0 === FZ ? void 0 : FZ.role, RZ = "here" === NZ.section ? NZ.player.id : null, mZ = (0, cZ.b)(yZ), lZ = null === RZ ? null !== (QZ = (0, JZ.c)(yZ)) && void 0 !== QZ ? QZ : (0, bZ.g)(yZ, null) : (0, JZ.h)(RZ, yZ).playerSocialPreview, xZ = function() {
+        vZ.send(...arguments)
+      }, wZ = (ZZ, fZ) => {
+        VZ.hold("role", ZZ, vZ.send({
+          type: "setRole",
+          name: yZ,
+          role: ZZ
+        }, HZ, fZ))
+      };
+      let jZ = null;
+      if ("ban" === (null === eZ || void 0 === eZ ? void 0 : eZ.kind)) jZ = zZ("lobbyManageEntry:banConfirm", {
+        playerName: yZ
       });
-      if (Qt) return (0, Tt.jsxs)(Tt.Fragment, {
-        children: [(0, Tt.jsx)(Pt.e, {
-          role: "heading",
-          "aria-level": 1,
-          children: gt("thumbnail:uploadThumbnail")
-        }), (0, Tt.jsx)("div", {
-          className: "ThumbnailUploaderInner",
-          children: (0, Tt.jsx)(Yt.c, {})
-        })]
+      else if ("role" === (null === eZ || void 0 === eZ ? void 0 : eZ.kind)) {
+        var BZ;
+        jZ = `${zZ("lobbyManage:roleConfirm",{playerName:yZ,role:YZ(eZ.role)})} ${null!==(BZ=OZ(eZ.role))&&void 0!==BZ?BZ:""}`
+      } else if (UZ) jZ = (0, MZ.jsx)(XZ, {
+        status: UZ
       });
-      return (0, Tt.jsxs)(Tt.Fragment, {
-        children: [(0, Tt.jsx)(Pt.e, {
-          role: "heading",
-          "aria-level": 1,
-          children: gt("thumbnail:uploadThumbnail")
-        }), (0, Tt.jsxs)("div", {
-          className: it()("ThumbnailUploaderInner", {
-            ThumbnailUploaderSuccess: nt
-          }),
-          children: [nt && (0, Tt.jsxs)("div", {
-            className: "ThumbnailUploadSuccessOverlay",
-            children: [(0, Tt.jsxs)("div", {
-              className: "ThumbnailUploadSuccessIcon FullyFancyText AnimFadeInScaleUp",
-              children: [(0, Tt.jsx)(dt.b, {
-                name: "check"
-              }), (0, Tt.jsx)(ht.e, {})]
-            }), (0, Tt.jsx)("div", {
-              className: "ThumbnailUploadSuccessText AnimFadeInScaleUp",
-              children: gt("thumbnail:thumbnailUploaded")
+      else if (CZ) jZ = zZ("lobbyManage:you");
+      else if ("here" === NZ.section) "none" === NZ.player.role && DZ - NZ.player.at < 6e5 && (jZ = (0, SZ.f)(zZ, LZ.code, "lobbyManage:joinedAgo", NZ.player.at, DZ));
+      else if ("away" === NZ.section) {
+        if (NZ.player.at > 0) {
+          const ZZ = "kicked" === NZ.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
+          jZ = (0, SZ.f)(zZ, LZ.code, ZZ, NZ.player.at, DZ)
+        }
+      } else "banned" === NZ.section ? null !== NZ.bannedAt && (jZ = (0, SZ.f)(zZ, LZ.code, "lobbyManage:bannedAgo", NZ.bannedAt, DZ)) : "banned" === gZ && (jZ = zZ("lobbyManageEntry:unbanned"));
+      return (0, MZ.jsx)("div", {
+        className: "LobbyManagePlayerRow",
+        "data-lobby-manage-row": yZ,
+        children: (0, MZ.jsxs)(nZ.e, {
+          playerSocialPreview: lZ,
+          isFriend: mZ,
+          onFriendRemoved: ZZ => {
+            AZ.e.removeFriendFromState(ZZ)
+          },
+          status: jZ,
+          opensProfileCard: !CZ && (0, JZ.i)(!0, yZ, uZ),
+          zIndex: qZ,
+          children: [null !== eZ && (0, MZ.jsxs)("div", {
+            className: "LobbyManageButtons",
+            children: ["ban" === eZ.kind && (0, MZ.jsxs)(hZ.M, {
+              className: "LobbyManageIconButton SmallTextLight",
+              analyticsClick: {
+                id: "lobby_manage.ban",
+                value: "row"
+              },
+              onClick: () => {
+                dZ(null), xZ({
+                  type: "ban",
+                  name: yZ
+                }, HZ)
+              },
+              children: [(0, MZ.jsx)(KZ.d, {
+                name: "gavel"
+              }), (0, MZ.jsx)("span", {
+                className: "LobbyManageButtonLabel",
+                children: zZ("lobbyManageEntry:ban")
+              })]
+            }), "role" === eZ.kind && (0, MZ.jsx)(hZ.d, {
+              className: "LobbyManageIconButton SmallTextLight",
+              analyticsClick: {
+                id: "lobby_manage.set_role",
+                value: eZ.role
+              },
+              onClick: () => {
+                dZ(null), wZ(eZ.role)
+              },
+              children: zZ("lobbyManage:makeRole", {
+                role: YZ(eZ.role)
+              })
+            }), (0, MZ.jsx)(hZ.g, {
+              className: "LobbyManageIconButton SmallTextLight",
+              onClick: () => {
+                dZ(null)
+              },
+              children: zZ("general:cancel")
             })]
-          }), (0, Tt.jsxs)("div", {
-            className: "ThumbnailUploaderBody",
-            children: [(0, Tt.jsxs)("div", {
-              className: "ThumbnailUploaderLeft",
-              children: [(0, Tt.jsx)("h3", {
-                className: "SchematicPopupSubtitle",
-                children: gt("thumbnail:chooseImage", {
-                  maxSizeKb: ut
-                })
-              }), (0, Tt.jsx)(zt, {
-                schematicId: rt,
-                hasReadUploadPolicy: Mt,
-                onPolicyValidationError: () => {
-                  Kt(!0)
+          }), null === eZ && (0, MZ.jsxs)(MZ.Fragment, {
+            children: [(0, MZ.jsxs)("div", {
+              className: "LobbyManageChoices",
+              children: [PZ.gamemode && null !== FZ && (0, MZ.jsx)(WZ.c, {
+                options: (null !== (GZ = EZ.gamemodes) && void 0 !== GZ ? GZ : []).map((ZZ => ({
+                  value: ZZ.value,
+                  label: (0, SZ.b)(zZ, ZZ.label, uZ)
+                }))),
+                value: null !== (pZ = VZ.get("gamemode")) && void 0 !== pZ ? pZ : FZ.gamemode,
+                disabled: kZ,
+                revealOnOpen: !0,
+                onChange: ZZ => {
+                  (0, sZ.reportAnalyticsClick)({
+                    id: "lobby_manage.set_gamemode",
+                    value: ZZ.value
+                  }), VZ.hold("gamemode", ZZ.value, vZ.send({
+                    type: "setGamemode",
+                    name: yZ,
+                    gamemode: ZZ.value
+                  }, HZ))
+                }
+              }), PZ.roles.length > 0 && null !== FZ && (0, MZ.jsx)(WZ.c, {
+                options: [...EZ.roles].reverse().filter((ZZ => PZ.roles.includes(ZZ.role))).map((ZZ => ({
+                  value: ZZ.role,
+                  label: ZZ.label
+                }))),
+                value: "none" === TZ ? void 0 : TZ,
+                placeholder: zZ("lobbyManageEntry:giveRole"),
+                disabled: kZ,
+                revealOnOpen: !0,
+                onChange: ZZ => {
+                  var fZ;
+                  (fZ = ZZ.value) !== (null === FZ || void 0 === FZ ? void 0 : FZ.role) && (tZ.includes(fZ) ? dZ({
+                    kind: "role",
+                    role: fZ
+                  }) : ((0, sZ.reportAnalyticsClick)({
+                    id: "lobby_manage.set_role",
+                    value: fZ
+                  }), wZ(fZ, OZ(fZ))))
+                }
+              }), null !== PZ.fixedRole && (0, MZ.jsx)("div", {
+                className: "LobbyManageChoiceFixed",
+                children: YZ(PZ.fixedRole)
+              })]
+            }), (0, MZ.jsxs)("div", {
+              className: "LobbyManageButtons",
+              children: [PZ.kick && (0, MZ.jsxs)(hZ.g, {
+                className: "LobbyManageIconButton SmallTextLight",
+                ariaLabel: `${zZ("lobbyManageEntry:kick")} ${yZ}`,
+                disabled: kZ,
+                analyticsClick: {
+                  id: "lobby_manage.kick",
+                  value: "row"
                 },
-                onThumbnailReady: async (tt, rt, Bt) => {
-                  await Nt(tt, rt, Bt), Ut(!0), Xt.current = setTimeout(St, lt)
-                }
-              })]
-            }), (0, Tt.jsxs)("div", {
-              className: "ThumbnailUploadPolicy",
-              children: [(0, Tt.jsx)("h3", {
-                className: "ThumbnailUploadPolicyTitle",
-                children: gt("thumbnail:uploadPolicy")
-              }), (0, Tt.jsx)(jt.e, {
-                allowed: ["thumbnail:policyFollowGuidelines", "thumbnail:policyInGameAssets", "thumbnail:policyLimitText"],
-                notAllowed: ["thumbnail:policyCopyrightContent", "thumbnail:policyOutOfGameAssets", "thumbnail:policyBloxdTags", "thumbnail:policyMustReflectGame"]
-              }), (0, Tt.jsxs)("label", {
-                className: it()("ThumbnailUploadCheckbox Policy", {
-                  ValidationError: ft && !Mt
-                }),
-                children: [(0, Tt.jsx)(wt.e, {
-                  checked: Mt,
-                  onChange: tt => {
-                    Wt(tt.target.checked)
-                  }
-                }), gt("thumbnail:agreeToUploadPolicy")]
-              }), ft && !Mt && (0, Tt.jsx)("div", {
-                className: "ThumbnailPolicyError",
-                children: gt("thumbnail:policyRequired")
-              })]
-            })]
-          })]
-        })]
-      })
-    }
-    var et = Bt(1540);
-
-    function Ht(tt) {
-      let {
-        imageUrl: rt,
-        thumbnailName: Bt,
-        onClose: kt
-      } = tt;
-      const {
-        t: St
-      } = (0, Lt.B)();
-      return (0, Tt.jsxs)("div", {
-        className: "ThumbnailDeleteConfirm",
-        children: [(0, Tt.jsx)(Pt.e, {
-          children: St("thumbnail:deleteThumbnail")
-        }), (0, Tt.jsxs)(et.d, {
-          level: 3,
-          className: "ThumbnailDeleteConfirmImageContainer",
-          children: [null !== rt && (0, Tt.jsx)("img", {
-            className: "ThumbnailDeleteConfirmImage",
-            src: rt,
-            alt: Bt
-          }), (0, Tt.jsx)("div", {
-            className: "ThumbnailGridItemLabel",
-            children: Bt
-          })]
-        }), (0, Tt.jsx)("div", {
-          className: "ThumbnailDeleteConfirmSubtitle",
-          children: St("thumbnail:deleteThumbnailConfirmation")
-        }), (0, Tt.jsxs)("div", {
-          className: "ThumbnailDeleteConfirmButtons",
-          children: [(0, Tt.jsxs)(Nt.R, {
-            className: "ThumbnailDeleteConfirmButton",
-            onClick: () => kt(!0),
-            children: [(0, Tt.jsx)(dt.b, {
-              name: "trash-can"
-            }), " ", St("general:delete")]
-          }), (0, Tt.jsx)(Nt.j, {
-            className: "ThumbnailDeleteConfirmButton",
-            onClick: () => kt(!1),
-            children: St("general:cancel")
-          })]
-        })]
-      })
-    }
-    var vt = Bt(147);
-    const It = ["thumbnail:policyFollowGuidelines"],
-      Gt = {
-        "custom-game-bad-thumbnail": {
-          policyRows: ["thumbnail:rejectionBreaksUploadPolicy"],
-          example: null,
-          fix: "thumbnail:rejectionBadThumbnailFix"
-        },
-        "thumbnail-random-irrelevant-content": {
-          policyRows: ["thumbnail:policyMustReflectGame"],
-          example: "thumbnail:rejectionIrrelevantExample",
-          fix: "thumbnail:rejectionIrrelevantFix"
-        },
-        "thumbnail-copyright-content": {
-          policyRows: ["thumbnail:policyCopyrightContent"],
-          example: "thumbnail:rejectionCopyrightExample",
-          fix: "thumbnail:rejectionCopyrightFix"
-        },
-        "thumbnail-unauthorized-bloxd-branding": {
-          policyRows: ["thumbnail:policyOutOfGameAssets", "thumbnail:policyBloxdTags"],
-          example: "thumbnail:rejectionUnauthorisedBrandingExample",
-          fix: "thumbnail:rejectionUnauthorisedBrandingFix"
-        },
-        "thumbnail-sexual-content": {
-          policyRows: It,
-          example: "thumbnail:rejectionSexualExample",
-          fix: "thumbnail:rejectionSexualFix"
-        },
-        "thumbnail-substances-content": {
-          policyRows: It,
-          example: "thumbnail:rejectionSubstancesExample",
-          fix: "thumbnail:rejectionSubstancesFix"
-        },
-        "thumbnail-violent-gore-content": {
-          policyRows: It,
-          example: "thumbnail:rejectionViolenceExample",
-          fix: "thumbnail:rejectionViolenceFix"
-        }
-      };
-
-    function Rt(tt) {
-      let {
-        rejectedThumbnails: rt,
-        isAcknowledging: Bt,
-        onAcknowledge: kt
-      } = tt;
-      const {
-        t: St
-      } = (0, Lt.B)();
-      return (0, Tt.jsxs)("div", {
-        className: "ManageWarningBanner ThumbnailRejectionNotice",
-        children: [(0, Tt.jsx)("div", {
-          className: "ThumbnailRejectionNoticeTitle",
-          children: St("thumbnail:rejectedByModerators")
-        }), rt.map((tt => (0, Tt.jsx)(Et, {
-          rejected: tt
-        }, tt.thumbnail.id))), (0, Tt.jsx)(Nt.l, {
-          className: "ThumbnailRejectionNoticeButton",
-          onClick: kt,
-          disabled: Bt,
-          children: Bt ? (0, Tt.jsx)(Yt.c, {}) : St("thumbnail:gotIt")
-        })]
-      })
-    }
-
-    function Et(tt) {
-      var rt;
-      let {
-        rejected: {
-          thumbnail: Bt,
-          rejection: kt
-        }
-      } = tt;
-      const {
-        t: St
-      } = (0, Lt.B)(), Nt = null !== (rt = (0, vt.c)(Gt, kt.policyId)) && void 0 !== rt ? rt : Gt["custom-game-bad-thumbnail"], gt = new Date(kt.at).toLocaleDateString();
-      return (0, Tt.jsxs)("div", {
-        className: "RejectedThumbnail",
-        children: [(0, Tt.jsxs)("div", {
-          className: "RejectedThumbnailImage",
-          children: [null !== Bt.preview && (0, Tt.jsx)("img", {
-            src: Bt.preview,
-            alt: Bt.name
-          }), null === Bt.preview && (0, Tt.jsx)(dt.b, {
-            name: "image-slash"
-          })]
-        }), (0, Tt.jsxs)("div", {
-          className: "RejectedThumbnailDetails",
-          children: [(0, Tt.jsx)("div", {
-            className: "RejectedThumbnailName",
-            children: Bt.name
-          }), (0, Tt.jsx)("div", {
-            children: null !== kt.gameName ? St("thumbnail:rejectedGameAndDate", {
-              game: kt.gameName,
-              date: gt
-            }) : gt
-          }), null !== kt.reason && (0, Tt.jsx)("div", {
-            children: St("creatorModeration:moderatorNote", {
-              reason: kt.reason
-            })
-          }), Nt.policyRows.length > 0 && (0, Tt.jsx)("ul", {
-            className: "RejectedThumbnailPolicyRows",
-            children: Nt.policyRows.map((tt => (0, Tt.jsxs)("li", {
-              children: [(0, Tt.jsx)(dt.b, {
-                name: "x"
-              }), (0, Tt.jsx)("span", {
-                children: St(tt)
-              })]
-            }, tt)))
-          }), (0, Tt.jsxs)("div", {
-            children: [null !== Nt.example && null === kt.reason && `${St(Nt.example)} `, St(Nt.fix)]
-          })]
-        })]
-      })
-    }
-    var tr = Bt(1465);
-
-    function rr(tt) {
-      return null !== tt.preview ? tt.preview : tt.approved ? `${tr.clientSideServerUrls.s3Url}/${(0,Wt.h)(tt.id)}` : null
-    }
-
-    function Br(tt) {
-      return null !== tt.pendingKey ? {
-        pendingKey: tt.pendingKey
-      } : {
-        thumbnailId: tt.id
-      }
-    }
-
-    function kr(tt) {
-      var rt, Bt;
-      let {
-        schematicData: gt,
-        updateSchematicData: Dt,
-        publishFormEnabled: xt,
-        onClose: nt
-      } = tt;
-      const {
-        t: Ut
-      } = (0, Lt.B)(), {
-        userContext: Mt,
-        isUserContextUpdating: Wt
-      } = (0, Zt.e)(), Qt = (0, Kt.d)(), [wt, ht] = (0, kt.useState)([]), [Ot, jt] = (0, kt.useState)([]), [Pt, ct] = (0, kt.useState)(!0), [bt, mt] = (0, kt.useState)(!1), [yt, Ft] = (0, kt.useState)(null !== (rt = gt.customThumbnailId) && void 0 !== rt ? rt : null), [pt, st] = (0, kt.useState)(null), Ct = (0, kt.useRef)(null !== (Bt = gt.customThumbnailId) && void 0 !== Bt ? Bt : null), Vt = (0, kt.useRef)(0), ut = (0, kt.useRef)(null), Jt = (0, kt.useRef)(null), At = (0, kt.useRef)(null), qt = (0, kt.useRef)(!1);
-
-      function zt(tt, rt) {
-        At.current && (clearTimeout(At.current), At.current = null), st(tt), null !== tt && rt && (At.current = setTimeout((() => {
-          st(null), At.current = null
-        }), 5e3))
-      }(0, kt.useEffect)((() => () => {
-        clearTimeout(Jt.current), clearTimeout(At.current)
-      }), []);
-      const lt = (0, kt.useCallback)((() => {
-        ct(!0), ft.e.getOwnedThumbnails(Mt).then((tt => {
-          const rt = [],
-            Bt = [];
-          for (const kt of tt.thumbnails) kt.rejection ? rt.push({
-            thumbnail: kt,
-            rejection: kt.rejection
-          }) : Bt.push(kt);
-          rt.sort(((tt, rt) => rt.rejection.at - tt.rejection.at)), Bt.sort(((tt, rt) => {
-            const Bt = tt.approved ? 1 : 0,
-              kt = (rt.approved ? 1 : 0) - Bt;
-            return 0 !== kt ? kt : rt.lastUpdatedAt - tt.lastUpdatedAt
-          })), jt(rt), ht(Bt)
-        })).catch((tt => {
-          console.error("Failed to fetch thumbnails:", tt)
-        })).finally((() => {
-          ct(!1)
-        }))
-      }), [Mt]);
-      async function vt(tt, rt, Bt) {
-        return ft.e.uploadSchematicThumbnail(Mt, tt, rt, Bt).then((() => {
-          zt({
-            text: Ut("thumbnail:uploadedAwaitingModeration"),
-            type: "success"
-          }, !0), lt()
-        }))
-      }
-
-      function It() {
-        Vt.current = Date.now(), Jt.current = null;
-        const tt = ut.current;
-        ut.current = null, zt({
-          text: Ut("thumbnail:settingThumbnail"),
-          type: "info"
-        }, !1), ft.e.setSchematicThumbnail(Mt, gt.schematicId, tt).then((() => {
-          Qt.current && (zt({
-            text: Ut("thumbnail:thumbnailUpdated"),
-            type: "success"
-          }, !0), Ct.current = tt, Dt("customThumbnailId", tt), Dt("customThumbnailBlurhash", void 0), Dt("customThumbnailVariants", void 0))
-        })).catch((tt => {
-          Qt.current && (zt({
-            text: tt.errorMessageForUser ? Ut(tt.errorMessageForUser, tt.errorMessageTranslationParams) : Ut("thumbnail:failedToSetThumbnail"),
-            type: "error"
-          }, !0), Ft(Ct.current))
-        }))
-      }
-
-      function Gt(tt) {
-        Ft(tt), ut.current = tt;
-        const rt = Date.now() - Vt.current;
-        rt >= 1e3 ? It() : (zt({
-          text: Ut("thumbnail:settingThumbnail"),
-          type: "info"
-        }, !1), Jt.current || (Jt.current = setTimeout((() => {
-          It()
-        }), 1e3 - rt)))
-      }
-      return (0, kt.useEffect)((() => {
-        !1 === Wt && lt()
-      }), [Wt, lt]), (0, Tt.jsxs)("div", {
-        className: "BloxdForm ThumbnailSection",
-        children: [(0, Tt.jsxs)("div", {
-          className: "SectionTitle",
-          children: [Ut("thumbnail:gameThumbnail"), pt && (0, Tt.jsx)("span", {
-            className: it()("ThumbnailActionMsg", `ThumbnailActionMsg--${pt.type}`),
-            children: pt.text
-          })]
-        }), (0, Tt.jsxs)(et.d, {
-          level: 2,
-          className: "SectionBody",
-          children: [Ot.length > 0 && (0, Tt.jsx)(Rt, {
-            rejectedThumbnails: Ot,
-            isAcknowledging: bt,
-            onAcknowledge: async function() {
-              mt(!0);
-              const tt = await Promise.allSettled(Ot.map((tt => {
-                let {
-                  thumbnail: rt
-                } = tt;
-                return ft.e.deleteSchematicThumbnail(Mt, Br(rt))
-              })));
-              if (!Qt.current) return;
-              mt(!1);
-              const rt = tt.filter((tt => "rejected" === tt.status));
-              rt.length > 0 && (console.error("Failed to acknowledge some thumbnail rejections:", rt), zt({
-                text: Ut("thumbnail:failedToHideRejections"),
-                type: "error"
-              }, !0)), lt()
-            }
-          }), (0, Tt.jsxs)("div", {
-            className: "ThumbnailGrid",
-            children: [(0, Tt.jsxs)(et.d, {
-              level: 3,
-              surface: "raised",
-              className: it()("ThumbnailGridItem ThumbnailGridItemDefault", {
-                ThumbnailGridItemSelected: null === yt
-              }),
-              onClick: () => Gt(null),
-              children: [(0, Tt.jsx)(Xt.d, {
-                game: {
-                  schematicId: gt.schematicId,
-                  imageBlurhash: gt.imageBlurhash
-                }
-              }), (0, Tt.jsx)("div", {
-                className: "ThumbnailGridItemLabel ThumbnailDefaultLabel",
-                children: Ut("general:default")
-              })]
-            }), Pt && (0, Tt.jsx)(Yt.c, {}), wt.map((tt => {
-              var rt;
-              const Bt = rr(tt);
-              return (0, Tt.jsxs)(et.d, {
-                level: 3,
-                surface: "raised",
-                className: it()("ThumbnailGridItem", {
-                  ThumbnailGridItemSelected: tt.approved && yt === tt.id,
-                  ThumbnailGridItemPending: !tt.approved
-                }),
                 onClick: () => {
-                  tt.approved && Gt(tt.id)
+                  xZ({
+                    type: "kick",
+                    name: yZ
+                  }, HZ)
                 },
-                children: [null !== Bt && (0, Tt.jsx)("img", {
-                  src: Bt,
-                  alt: tt.name
-                }), (0, Tt.jsx)(Nt.R, {
-                  className: "ThumbnailDeleteButton",
-                  onClick: rt => async function(tt, rt) {
-                    tt.stopPropagation();
-                    const Bt = await St.NotificationProvider.showCustomPopup({
-                        body: tt => (0, Tt.jsx)(Ht, {
-                          imageUrl: rr(rt),
-                          thumbnailName: rt.name,
-                          onClose: rt => {
-                            rt && (qt.current = !0), tt()
-                          }
-                        }),
-                        middleScreenPopupClassName: "ThumbnailDeleteConfirmPopup",
-                        onClose: nt
-                      }).getResult(),
-                      kt = qt.current;
-                    qt.current = !1, kt && !0 === Bt && (Qt.current && zt({
-                      text: Ut("thumbnail:deletingThumbnail"),
-                      type: "info"
-                    }, !1), ft.e.deleteSchematicThumbnail(Mt, Br(rt)).then((() => {
-                      Qt.current && (zt({
-                        text: Ut("thumbnail:thumbnailDeleted"),
-                        type: "success"
-                      }, !0), null !== rt.id && Ct.current === rt.id && Gt(null), lt())
-                    })).catch((tt => {
-                      Qt.current && zt({
-                        text: tt.errorMessageForUser ? Ut(tt.errorMessageForUser, tt.errorMessageTranslationParams) : Ut("thumbnail:failedToDeleteThumbnail"),
-                        type: "error"
-                      }, !0)
-                    })))
-                  }(rt, tt),
-                  children: (0, Tt.jsx)(dt.b, {
-                    name: "trash-can"
-                  })
-                }), tt.approved && (0, Tt.jsx)("div", {
-                  className: "ThumbnailGridItemLabel",
-                  children: tt.name
-                }), !tt.approved && (0, Tt.jsx)("div", {
-                  className: "ThumbnailUnapprovedIcon",
-                  children: (0, Tt.jsx)(dt.b, {
-                    name: "hourglass-clock"
-                  })
-                }), !tt.approved && (0, Tt.jsxs)("div", {
-                  className: "ThumbnailGridItemLabel ThumbnailPendingLabel",
-                  children: [tt.name, (0, Tt.jsx)("br", {}), Ut("thumbnail:pendingApproval")]
+                children: [(0, MZ.jsx)(KZ.d, {
+                  name: "person-falling-burst"
+                }), (0, MZ.jsx)("span", {
+                  className: "LobbyManageButtonLabel",
+                  children: zZ("lobbyManageEntry:kick")
                 })]
-              }, null !== (rt = tt.id) && void 0 !== rt ? rt : tt.pendingKey)
-            })), (0, Tt.jsxs)("div", {
-              className: it()("ThumbnailGridItem ThumbnailUploadTile", {
-                ThumbnailUploadTileDisabled: !xt
-              }),
-              onClick: () => {
-                xt && function(tt) {
-                  let {
-                    schematicId: rt,
-                    ownedThumbnailCount: Bt,
-                    onThumbnailReady: kt,
-                    onClose: Nt
-                  } = tt;
-                  St.NotificationProvider.showCustomPopup({
-                    body: tt => (0, Tt.jsx)(ot, {
-                      schematicId: rt,
-                      ownedThumbnailCount: Bt,
-                      onClose: tt,
-                      onThumbnailReady: kt
-                    }),
-                    middleScreenPopupClassName: "SchematicThumbnailPopup",
-                    onClose: Nt,
-                    unlockPointerKey: "schematicThumbnailUploaderPopup"
+              }), PZ.ban && (0, MZ.jsxs)(hZ.P, {
+                className: "LobbyManageOutlineButton SmallTextLight",
+                ariaLabel: `${zZ("lobbyManageEntry:ban")} ${yZ}`,
+                disabled: kZ,
+                padDestructive: !0,
+                onClick: () => {
+                  dZ({
+                    kind: "ban"
                   })
-                }({
-                  schematicId: gt.schematicId,
-                  ownedThumbnailCount: wt.length,
-                  onThumbnailReady: vt,
-                  onClose: nt
-                })
-              },
-              children: [(0, Tt.jsx)(dt.b, {
-                name: "plus"
-              }), (0, Tt.jsx)("div", {
-                className: "ThumbnailGridItemLabel",
-                children: Ut("thumbnail:uploadThumbnail")
+                },
+                children: [(0, MZ.jsx)(KZ.d, {
+                  name: "gavel"
+                }), (0, MZ.jsx)("span", {
+                  className: "LobbyManageButtonLabel",
+                  children: zZ("lobbyManageEntry:ban")
+                })]
+              }), PZ.unban && (0, MZ.jsxs)(hZ.g, {
+                className: "LobbyManageIconButton SmallTextLight",
+                ariaLabel: `${zZ("lobbyManageEntry:unban")} ${yZ}`,
+                disabled: kZ,
+                analyticsClick: {
+                  id: "lobby_manage.unban"
+                },
+                onClick: () => {
+                  xZ({
+                    type: "unban",
+                    name: yZ
+                  }, HZ)
+                },
+                children: [(0, MZ.jsx)(KZ.d, {
+                  name: "user-unlock"
+                }), (0, MZ.jsx)("span", {
+                  className: "LobbyManageButtonLabel",
+                  children: zZ("lobbyManageEntry:unban")
+                })]
               })]
             })]
           })]
-        })]
+        })
       })
     }
-    var Sr = Bt(3013),
-      Nr = Bt(8299),
-      gr = Bt(8304),
-      Lr = Bt(8312);
+    var PZ = QZ(6073);
 
-    function Yr(tt) {
+    function UZ(ZZ) {
+      var fZ, QZ, sZ, GZ;
       let {
-        schematicData: rt,
-        setTexturePack: Bt,
-        initializeTexturePack: St,
-        publishFormEnabled: Nt
-      } = tt;
+        manage: pZ,
+        focusRequest: yZ,
+        onFocused: rZ
+      } = ZZ;
       const {
-        t: gt
-      } = (0, Lt.B)(), [Yt, Dt] = (0, kt.useState)(null), [dt, xt] = (0, kt.useState)(null), [nt, Ut] = (0, kt.useState)(!1), Mt = (0, Kt.d)(), Wt = Nt && !nt, ft = rt.customTexturePackKey;
-
-      function Zt(tt) {
-        var rt;
-        Dt(tt.metaData.id), xt(null !== (rt = tt.metaData.fromFolderName) && void 0 !== rt ? rt : null), (tt.metaData.id !== Sr.t.CUSTOM || tt.metaData.fromFolderName) && Bt(tt)
-      }
-      return (0, kt.useEffect)((() => {
-        ft && (Ut(!0), (0, Nr.c)(ft).then((tt => {
-          var rt;
-          Mt.current && (tt ? (Dt(tt.metaData.id), xt(null !== (rt = tt.metaData.fromFolderName) && void 0 !== rt ? rt : null), St(tt)) : console.error(`No texture pack at ${ft}`))
-        })).catch((tt => {
-          console.error("Error fetching texture pack: ", tt)
-        })).finally((() => {
-          Ut(!1)
-        })))
-      }), [ft, St, Mt]), (0, Tt.jsxs)("div", {
-        className: "BloxdForm TexturePackSection",
-        children: [(0, Tt.jsx)("div", {
-          className: "SectionTitle",
-          children: gt("customTexturePack:customTexturePack")
-        }), (0, Tt.jsxs)("div", {
-          className: "TexturePackList",
-          children: [(0, Tt.jsx)(et.d, {
-            level: 3,
-            className: it()("TexturePack", {
-              Selected: null === Yt && !nt,
-              Disabled: !Wt
-            }),
-            onClick: () => {
-              Wt && (Dt(null), Bt(null), xt(null))
-            },
-            children: (0, Tt.jsx)("div", {
-              className: "TexturePackName",
-              children: "No Override"
-            })
-          }), Object.values(Sr.t).map((tt => (0, Tt.jsx)(gr.f, {
-            id: tt,
-            isSelected: tt === Yt,
-            setSelected: Zt,
-            disabled: !Wt
-          }, tt)))]
-        }), Yt === Sr.t.CUSTOM && (0, Tt.jsx)(Lr.c, {
-          folderName: dt,
-          onTexturePackUpdated: Zt,
-          disabled: !Wt,
-          maxFileSizeMb: 25,
-          packOwner: "customGame"
-        })]
-      })
-    }
-    var Dr = Bt(8348),
-      dr = Bt(471),
-      xr = Bt(8228),
-      nr = Bt(5453);
-
-    function Ur(tt) {
-      var rt;
-      let {
-        gameCategory: Bt,
-        setGameCategory: kt,
-        disabled: St
-      } = tt;
-      const gt = null !== (rt = (0, dr.zb)(Bt)) && void 0 !== rt ? rt : "other";
-      return (0, Tt.jsxs)("div", {
-        className: "GameCategoryPicker",
-        children: [(0, Tt.jsx)(xr.g, {
-          label: "worldBuilder:gameCategoryGroup",
-          className: "GameCategoryGroup",
-          disabled: St,
-          children: (0, Tt.jsx)(nr.e, {
-            options: dr.kb.map((tt => ({
-              value: tt,
-              label: dr.jb[tt]
-            }))),
-            value: gt,
-            onChange: tt => {
-              tt.value !== gt && kt(dr.cb[tt.value][0])
-            }
-          })
-        }), (0, Tt.jsx)(xr.g, {
-          label: "worldBuilder:gameCategory",
-          className: "GameCategory",
-          disabled: St,
-          children: (0, Tt.jsx)(et.d, {
-            level: 2,
-            surface: "panel",
-            className: "GameCategoryOptions",
-            children: dr.cb[gt].map((tt => (0, Tt.jsx)(Nt.X, {
-              active: tt === Bt,
+        t: NZ
+      } = (0, IZ.J)(), gZ = (0, qZ.i)("players"), CZ = (0, qZ.i)("hiddenPlayerNames"), vZ = (0, aZ.useRef)(null), {
+        state: uZ
+      } = pZ, nZ = null === gZ.localId ? null : null !== (fZ = null === (QZ = gZ.byId[gZ.localId]) || void 0 === QZ ? void 0 : QZ.name) && void 0 !== fZ ? fZ : null, [JZ] = (0, aZ.useState)((() => (0, oZ.q)(uZ, nZ))), cZ = (0, oZ.m)(JZ, uZ, nZ), [bZ, AZ] = (0, aZ.useState)(!1), WZ = (0, oZ.e)(uZ, nZ), SZ = pZ.statusOf("kickAll");
+      (0, aZ.useEffect)((() => {
+        var ZZ, fZ;
+        if (null === yZ) return;
+        const QZ = null === (ZZ = vZ.current) || void 0 === ZZ ? void 0 : ZZ.querySelector(`[data-lobby-manage-row="${CSS.escape(yZ.name)}"]`);
+        null === QZ || void 0 === QZ || QZ.scrollIntoView({
+          block: "center"
+        }), null === QZ || void 0 === QZ || null === (fZ = QZ.querySelector(".ProfilePreview")) || void 0 === fZ || fZ.focus({
+          preventScroll: !0
+        }), rZ(yZ.seq)
+      }), [null === yZ || void 0 === yZ ? void 0 : yZ.seq]);
+      const LZ = ZZ => (fZ, QZ) => (0, MZ.jsx)(HZ, {
+        name: fZ,
+        place: (0, oZ.d)(uZ, fZ),
+        openedIn: ZZ,
+        isYou: fZ === nZ,
+        manage: pZ,
+        hiddenNames: CZ,
+        zIndex: QZ
+      }, fZ);
+      return (0, MZ.jsxs)("div", {
+        ref: vZ,
+        className: "LobbyManagePage LobbyManagePlayers",
+        children: [cZ.here.length > 0 && (0, MZ.jsxs)(PZ.e, {
+          className: "LobbyManageBox",
+          children: [(0, MZ.jsxs)("div", {
+            className: "LobbyManageBoxHeading",
+            children: [(0, MZ.jsx)(zZ.i, {
+              label: NZ("lobbyManage:here"),
+              meta: uZ.here.length
+            }), WZ >= oZ.o && !bZ && (0, MZ.jsxs)(hZ.P, {
+              className: "LobbyManageTitleAction SmallTextLight",
+              padDestructive: !0,
+              disabled: pZ.isPending("kickAll"),
               onClick: () => {
-                kt(tt)
+                AZ(!0)
               },
-              children: (0, dr.vb)(tt)
-            }, tt)))
-          })
-        })]
-      })
-    }
-    var Mr = Bt(8253);
-
-    function ir(tt) {
-      let {
-        editor: rt,
-        onClose: Bt
-      } = tt;
-      const {
-        t: kt
-      } = (0, Lt.B)(), {
-        schematicData: St,
-        updateSchematicData: Nt,
-        publishFormEnabled: Yt,
-        formEnabled: Dt
-      } = rt;
-      return (0, Tt.jsxs)(Tt.Fragment, {
-        children: [(0, Tt.jsxs)(nt.e, {
-          icon: "pen-to-square",
-          title: kt("worldBuilder:basicsSection"),
-          disabled: !Dt,
-          children: [(0, Tt.jsx)(nt.g, {
-            label: kt("general:name"),
-            caption: kt("worldBuilder:schematicNameTagsHint"),
-            children: (0, Tt.jsx)(gt.e, {
-              className: "SchematicPageName",
-              defaultValue: St.name,
-              onValueChange: tt => Nt("name", tt),
-              placeholderText: kt("worldBuilder:schematicNamePlaceholder"),
-              maxLength: xt.jb
-            })
-          }), (0, Tt.jsx)(nt.g, {
-            label: kt("general:description"),
-            children: (0, Tt.jsx)(gt.e, {
-              className: "SchematicPageDescription",
-              useTextarea: !0,
-              defaultValue: St.description,
-              onValueChange: tt => Nt("description", tt),
-              placeholderText: kt("worldBuilder:schematicDescriptionPlaceholder"),
-              maxLength: xt.hb
-            })
-          }), (0, Tt.jsx)(Ur, {
-            gameCategory: St.gameCategory,
-            setGameCategory: tt => Nt("gameCategory", tt),
-            disabled: !Yt
-          }), !0 === St.gamePublished && (0, Tt.jsx)(kr, {
-            schematicData: St,
-            updateSchematicData: Nt,
-            publishFormEnabled: Yt,
-            onClose: function() {
-              null === Bt || void 0 === Bt || Bt()
-            }
-          }), (0, Tt.jsx)(Mr.c, {})]
-        }), (0, Tt.jsx)(nt.h, {
-          schematicData: St,
-          updateSchematicData: Nt,
-          publishFormEnabled: Yt,
-          formEnabled: Dt
-        }), !0 === St.gamePublished && (0, Tt.jsx)(nt.e, {
-          icon: "palette",
-          title: kt("worldBuilder:texturePackSection"),
-          disabled: !Dt,
-          children: (0, Tt.jsx)(Yr, {
-            schematicData: St,
-            setTexturePack: rt.setTexturePack,
-            initializeTexturePack: rt.initializeTexturePack,
-            publishFormEnabled: Yt
-          })
-        })]
-      })
-    }
-
-    function Wr(tt) {
-      let {
-        editor: rt
-      } = tt;
-      const {
-        t: Bt
-      } = (0, Lt.B)(), {
-        schematicData: kt,
-        formEnabled: St,
-        hasUnsavedChanges: gt,
-        publishSuspendedUntil: xt
-      } = rt, nt = (0, Ot.j)(), Ut = !0 === kt.gamePublished ? xt : null, Mt = St && gt && null === Ut;
-      return (0, Tt.jsxs)("footer", {
-        className: "SchematicPageFooter",
-        children: [null !== Ut && (0, Tt.jsx)("div", {
-          className: "SchematicPageFooterNotice",
-          children: nt(Ut)
-        }), St && gt && null === Ut && (0, Tt.jsxs)("div", {
-          className: "SchematicPageFooterStatus",
-          children: [(0, Tt.jsx)("span", {
-            className: "SchematicPageFooterStatusDot"
-          }), Bt("worldBuilder:unsavedChanges")]
-        }), (0, Tt.jsx)(Dt.h, {
-          tooltipInner: (0, Tt.jsx)("div", {
-            className: "SaveButtonTooltip",
-            children: Bt(St && !gt ? "worldBuilder:saveChangesNoneDescription" : "worldBuilder:saveChangesDescription")
-          }),
-          children: (0, Tt.jsxs)(Nt.g, {
-            className: "SaveChangesButton",
-            onClick: () => rt.saveSchematic(kt.gamePublished),
-            disabled: !Mt,
-            children: [(0, Tt.jsxs)("span", {
-              className: St ? "" : "SaveChangesButtonBodyHidden",
-              children: [(0, Tt.jsx)(dt.b, {
-                name: "wrench"
-              }), " ", Bt("worldBuilder:saveChanges")]
-            }), !St && (0, Tt.jsx)(Yt.c, {})]
-          })
-        })]
-      })
-    }
-
-    function fr(tt) {
-      let {
-        schematic: rt,
-        onSchematicUpdate: Bt,
-        onClose: St,
-        inSourceWorld: gt,
-        presetGameCategory: Yt
-      } = tt;
-      const {
-        t: Dt
-      } = (0, Lt.B)();
-
-      function dt() {
-        null === St || void 0 === St || St()
-      }
-      const xt = (0, Dr.e)(rt, {
-        onNavigateAway: dt,
-        inSourceWorld: gt,
-        presetGameCategory: Yt
-      });
-      return (0, kt.useEffect)((() => {
-        null === Bt || void 0 === Bt || Bt(xt.schematicData)
-      }), [xt.schematicData, Bt]), (0, Tt.jsxs)("div", {
-        className: "SchematicPage SchematicPagePopupVariant",
-        children: [(0, Tt.jsxs)("div", {
-          className: "SchematicPageBody",
-          children: [(0, Tt.jsx)(Nt.e, {
-            onClick: dt,
-            children: Dt("worldBuilder:back")
-          }), (0, Tt.jsx)(nt.e, {
-            icon: "rocket-launch",
-            title: Dt("worldBuilder:actionsSection"),
-            disabled: !xt.formEnabled,
-            children: (0, Tt.jsx)(Ut.d, {
-              editor: xt
-            })
-          }), (0, Tt.jsx)(ir, {
-            editor: xt,
-            onClose: dt
-          })]
-        }), (0, Tt.jsx)(Wr, {
-          editor: xt
-        })]
-      })
-    }
-
-    function Kr(tt) {
-      let {
-        schematic: rt,
-        onSchematicUpdate: Bt,
-        onClose: kt,
-        inSourceWorld: Nt,
-        presetGameCategory: gt
-      } = tt;
-      St.NotificationProvider.showCustomPopup({
-        body: tt => (0, Tt.jsx)(fr, {
-          schematic: rt,
-          onSchematicUpdate: Bt,
-          onClose: tt,
-          inSourceWorld: Nt,
-          presetGameCategory: gt
-        }),
-        middleScreenPopupClassName: "SchematicPopup",
-        onClose: kt,
-        unlockPointerKey: "schematicPagePopup"
-      })
-    }
-  },
-  8247: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => it
-    });
-    var kt = Bt(69),
-      St = Bt(1313),
-      Nt = Bt.n(St),
-      gt = Bt(1452),
-      Lt = Bt(1815),
-      Yt = Bt(1902),
-      Dt = Bt(1787),
-      dt = Bt(1912),
-      xt = Bt(8253),
-      nt = Bt(1784),
-      Ut = Bt(8261),
-      Mt = Bt(1338);
-
-    function it(tt) {
-      let {
-        editor: rt,
-        className: Bt,
-        publishRefusal: St = null
-      } = tt;
-      const {
-        t: it
-      } = (0, gt.B)(), {
-        schematicData: Wt,
-        formEnabled: ft,
-        publishFormEnabled: Kt,
-        publishSuspendedUntil: Zt
-      } = rt, Xt = !ft || !Kt, Qt = (0, Ut.j)(), [wt, ht] = (0, kt.useState)(!1), Ot = () => {
-        ht(!1)
-      };
-      return (0, Mt.jsxs)("div", {
-        className: Nt()("PublishButtonContainer", Bt),
-        children: [rt.canEditSourceWorld && (0, Mt.jsxs)(Yt.g, {
-          onClick: rt.editSourceWorld,
-          disabled: !ft,
-          children: [(0, Mt.jsx)(Lt.b, {
-            name: "edit"
-          }), " ", it("worldBuilder:editSourceWorld")]
-        }), !Wt.gamePublished && (0, Mt.jsx)(Dt.h, {
-          tooltipInner: (0, Mt.jsx)("div", {
-            className: "PublishButtonTooltip",
-            children: null !== St && void 0 !== St ? St : it("worldBuilder:publishAsGameDescription")
-          }),
-          children: (0, Mt.jsxs)(Yt.l, {
-            onClick: () => {
-              if (!0 !== Wt.isStarterAutoExport) return rt.saveSchematic(!0);
-              ht(!0)
-            },
-            disabled: Xt || null !== St || null !== Zt,
-            children: [(0, Mt.jsx)(Lt.b, {
-              name: "rocket-launch"
-            }), " ", it("worldBuilder:publishAsGame"), " ", (0, Mt.jsx)(Lt.b, {
-              name: "info-circle"
+              children: [(0, MZ.jsx)(KZ.d, {
+                name: "person-falling-burst"
+              }), " ", NZ("lobbyManage:kickAll")]
             })]
-          })
-        }), !0 === Wt.gamePublished && (0, Mt.jsxs)(Mt.Fragment, {
-          children: [(0, Mt.jsx)(Dt.h, {
-            tooltipInner: (0, Mt.jsx)("div", {
-              className: "PublishButtonTooltip",
-              children: it("worldBuilder:unpublishAsGameDescription")
-            }),
-            children: (0, Mt.jsxs)(Yt.R, {
-              onClick: rt.unpublishSchematic,
-              disabled: Xt,
-              children: [(0, Mt.jsx)(Lt.b, {
-                name: "rocket-launch"
-              }), " ", it("worldBuilder:unpublishAsGame"), " ", (0, Mt.jsx)(Lt.b, {
-                name: "info-circle"
+          }), bZ && WZ >= oZ.o && (0, MZ.jsxs)("div", {
+            className: "LobbyManageConfirm",
+            children: [(0, MZ.jsx)("span", {
+              className: "LobbyManageConfirmText",
+              children: NZ("lobbyManage:kickAllConfirm", {
+                count: WZ
+              })
+            }), (0, MZ.jsxs)("div", {
+              className: "LobbyManageButtons",
+              children: [(0, MZ.jsx)(hZ.M, {
+                className: "LobbyManageIconButton SmallTextLight",
+                analyticsClick: {
+                  id: "lobby_manage.kick_all"
+                },
+                onClick: () => {
+                  AZ(!1), pZ.send({
+                    type: "kickAll"
+                  }, "kickAll")
+                },
+                children: NZ("lobbyManage:kickAll")
+              }), (0, MZ.jsx)(hZ.g, {
+                className: "LobbyManageIconButton SmallTextLight",
+                onClick: () => {
+                  AZ(!1)
+                },
+                children: NZ("general:cancel")
               })]
+            })]
+          }), SZ && (0, MZ.jsx)("div", {
+            className: "LobbyManageBoxStatus",
+            children: (0, MZ.jsx)(XZ, {
+              status: SZ
             })
-          }), (0, Mt.jsxs)(Yt.g, {
-            onClick: rt.playGame,
-            disabled: Xt,
-            children: [(0, Mt.jsx)(Lt.b, {
-              name: "joystick"
-            }), " ", it("general:playGame")]
+          }), (0, MZ.jsx)(dZ, {
+            names: cZ.here,
+            cap: cZ.here.length,
+            filterFrom: 20,
+            moreLabel: "",
+            renderRow: LZ("here")
           })]
-        }), !ft && (0, Mt.jsx)(dt.c, {
-          loaderType: "Secondary"
-        }), !Wt.gamePublished && null !== Zt && (0, Mt.jsx)("div", {
-          className: "PublishSuspendedNotice",
-          children: Qt(Zt)
-        }), rt.askingPublishingPolicy && (0, Mt.jsx)(xt.b, {
-          onAnswer: rt.answerPublishingPolicy
-        }), wt && (0, Mt.jsx)(nt.g, {
-          close: Ot,
-          title: "worldBuilder:exportBeforePublish",
-          confirm: {
-            text: "general:ok",
-            onClick: Ot
-          }
+        }), cZ.away.length > 0 && (0, MZ.jsxs)(PZ.e, {
+          className: "LobbyManageBox",
+          children: [(0, MZ.jsx)(zZ.i, {
+            label: NZ("lobbyManage:notHere"),
+            meta: cZ.away.length
+          }), (0, MZ.jsx)(dZ, {
+            names: cZ.away,
+            cap: 5,
+            filterFrom: null,
+            moreLabel: NZ("lobbyManage:allCount", {
+              count: cZ.away.length
+            }),
+            reveal: null !== (sZ = null === yZ || void 0 === yZ ? void 0 : yZ.name) && void 0 !== sZ ? sZ : null,
+            renderRow: LZ("away")
+          })]
+        }), cZ.banned.length > 0 && (0, MZ.jsxs)(PZ.e, {
+          className: "LobbyManageBox",
+          children: [(0, MZ.jsx)(zZ.i, {
+            label: NZ("lobbyManage:banned"),
+            meta: cZ.banned.length
+          }), (0, MZ.jsx)(dZ, {
+            names: cZ.banned,
+            cap: 5,
+            filterFrom: 20,
+            moreLabel: NZ("lobbyManage:allCount", {
+              count: cZ.banned.length
+            }),
+            reveal: null !== (GZ = null === yZ || void 0 === yZ ? void 0 : yZ.name) && void 0 !== GZ ? GZ : null,
+            renderRow: LZ("banned")
+          })]
         })]
       })
     }
-  },
-  8299: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => gt,
-      e: () => Nt
-    });
-    var kt = Bt(1465),
-      St = Bt(1960);
-    async function Nt(tt, rt) {
-      try {
-        return await St.e.getGame(tt, rt, !0)
-      } catch (Bt) {
-        if ((0, St.i)(Bt)) throw Bt;
-        return console.error("Failed to get game, asking again", Bt), await St.e.getGame(tt, rt, !0)
-      }
-    }
-    async function gt(tt) {
-      const rt = await fetch(`${kt.clientSideServerUrls.s3Url}/${tt}`, {
-        headers: {
-          Accept: "application/json"
-        }
-      });
-      if (404 === rt.status || 403 === rt.status) return null;
-      if (!rt.ok) throw new Error(`Failed to download the texture pack (${rt.status})`);
-      return await rt.json()
-    }
-  },
-  8261: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => Lt,
-      g: () => Yt,
-      j: () => Dt
-    });
-    var kt = Bt(69),
-      St = Bt(1960),
-      Nt = Bt(1452),
-      gt = Bt(1366);
+    var kZ = QZ(8518),
+      VZ = QZ(42946),
+      DZ = QZ(42967),
+      YZ = QZ(42958),
+      OZ = QZ(42951),
+      FZ = QZ(3115),
+      TZ = QZ(42979),
+      RZ = QZ(42984);
 
-    function Lt() {
-      let tt = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+    function mZ(ZZ) {
+      const fZ = new Set;
+      for (const QZ of ZZ) fZ.add(QZ.toLowerCase());
+      return fZ
+    }
+
+    function lZ(ZZ) {
+      var fZ, QZ;
+      let {
+        state: sZ,
+        lobbyName: GZ,
+        listed: pZ,
+        isListed: yZ,
+        zW: rZ,
+        qP: NZ,
+        statusOf: gZ
+      } = ZZ;
       const {
-        userContext: rt
-      } = (0, gt.e)(), [Bt, Nt] = (0, kt.useState)((() => ({
-        loading: tt && rt.isLoggedIn(),
-        eligibility: null
-      })));
-      if ((0, kt.useEffect)((() => {
-          if (!tt || !rt.isLoggedIn()) return void Nt({
-            loading: !1,
-            eligibility: null
-          });
-          let Bt = !1;
-          return St.e.getCreatorEligibility(rt).then((tt => {
-            Bt || Nt({
-              loading: !1,
-              eligibility: tt
-            })
-          })).catch((tt => {
-            console.warn("Failed to load creator eligibility", tt), Bt || Nt({
-              loading: !1,
-              eligibility: null
-            })
-          })), () => {
-            Bt = !0
+        t: CZ,
+        selectedLanguage: KZ
+      } = (0, IZ.J)(), vZ = (0, AZ.k)(), uZ = (0, qZ.i)("players"), hZ = null === uZ.localId ? null : null !== (fZ = null === (QZ = uZ.byId[uZ.localId]) || void 0 === QZ ? void 0 : QZ.name) && void 0 !== fZ ? fZ : null, oZ = (0, aZ.useMemo)((() => (0, OZ.l)(vZ.friends, GZ, sZ.here.map((ZZ => ZZ.name)))), [vZ.friends, GZ, sZ.here]), nZ = new Map(oZ.map((ZZ => [ZZ.friend.name.toLowerCase(), ZZ]))), cZ = function(ZZ) {
+        let {
+          refused: fZ,
+          listed: QZ,
+          here: aZ,
+          friends: sZ,
+          excluded: GZ
+        } = ZZ;
+        const pZ = mZ(GZ),
+          yZ = ZZ => ZZ.filter((ZZ => {
+            const fZ = ZZ.toLowerCase();
+            return !pZ.has(fZ) && (pZ.add(fZ), !0)
+          }));
+        return {
+          added: [],
+          refused: yZ(fZ),
+          listed: yZ(QZ),
+          suggested: yZ([...aZ, ...sZ])
+        }
+      }({
+        refused: sZ.refused.map((ZZ => ZZ.name)),
+        listed: pZ,
+        here: sZ.here.map((ZZ => ZZ.name)),
+        friends: oZ.flatMap((ZZ => "here" === ZZ.place ? [] : [ZZ.friend.name])),
+        excluded: [...null === hZ ? [] : [hZ], ...[...sZ.here, ...sZ.away].flatMap((ZZ => "none" === ZZ.role || (0, OZ.n)(pZ, ZZ.name) ? [] : [ZZ.name]))]
+      }), [WZ] = (0, aZ.useState)(cZ), [LZ, eZ] = (0, aZ.useState)([]), EZ = function(ZZ, fZ, QZ) {
+        const aZ = mZ(QZ),
+          sZ = mZ([...QZ, ...ZZ.refused, ...ZZ.listed, ...ZZ.suggested]),
+          GZ = QZ => [...ZZ[QZ].filter((ZZ => !aZ.has(ZZ.toLowerCase()))), ...fZ[QZ].filter((ZZ => {
+            const fZ = ZZ.toLowerCase();
+            return !sZ.has(fZ) && (sZ.add(fZ), !0)
+          }))];
+        return {
+          added: [...QZ],
+          refused: GZ("refused"),
+          listed: GZ("listed"),
+          suggested: GZ("suggested")
+        }
+      }(WZ, cZ, LZ), tZ = (ZZ, fZ) => {
+        var QZ, aZ;
+        const GZ = ZZ.toLowerCase(),
+          pZ = nZ.get(GZ),
+          NZ = sZ.here.find((ZZ => ZZ.name.toLowerCase() === GZ)),
+          IZ = sZ.refused.find((ZZ => ZZ.name.toLowerCase() === GZ)),
+          vZ = null !== (QZ = null === gZ || void 0 === gZ ? void 0 : gZ(ZZ)) && void 0 !== QZ ? QZ : null;
+        let uZ = null;
+        vZ ? uZ = (0, MZ.jsx)(XZ, {
+          status: vZ
+        }) : IZ ? uZ = (0, SZ.f)(CZ, KZ.code, "lobbyManage:triedToJoinAgo", IZ.at, Date.now()) : pZ && NZ ? uZ = CZ("lobbyManage:friendHere") : pZ ? uZ = "online" === pZ.place ? CZ("lobbyManage:friendOnline") : CZ("lobbyManage:friend") : NZ && (uZ = CZ("lobbyManage:hereStatus"));
+        let qZ = null !== (aZ = null === pZ || void 0 === pZ ? void 0 : pZ.friend) && void 0 !== aZ ? aZ : (0, bZ.g)(ZZ, null);
+        return !pZ && null !== NZ && void 0 !== NZ && NZ.id && (qZ = (0, JZ.h)(NZ.id, NZ.name).playerSocialPreview), (0, MZ.jsx)(TZ.e, {
+          playerSocialPreview: qZ,
+          isFriend: void 0 !== pZ,
+          hideFriendBadge: !0,
+          status: uZ,
+          zIndex: fZ,
+          oC: {
+            on: yZ(ZZ),
+            onChange: fZ => {
+              rZ(ZZ, fZ)
+            }
           }
-        }), [rt, tt]), null === Bt.eligibility) return Bt;
-      const Lt = Date.now(),
-        {
-          thumbnailUploadWait: Yt,
-          publishSuspendedUntil: Dt
-        } = Bt.eligibility;
-      return {
-        loading: Bt.loading,
-        eligibility: {
-          thumbnailUploadWait: null !== Yt && Yt.until > Lt ? Yt : null,
-          publishSuspendedUntil: null !== Dt && Dt > Lt ? Dt : null
-        }
-      }
+        }, GZ)
+      }, iZ = [...EZ.added, ...EZ.refused];
+      return (0, MZ.jsxs)(PZ.e, {
+        className: "LobbyManageBox",
+        children: [(0, MZ.jsx)(zZ.i, {
+          label: CZ("worldSocial:whitelist"),
+          meta: pZ.length
+        }), (0, MZ.jsx)(RZ.e, {
+          label: CZ("lobbyManage:add"),
+          icon: "user-check",
+          placeholder: CZ("socialBar:enterPlayerName"),
+          onSubmit: async ZZ => {
+            const fZ = await NZ(ZZ);
+            return fZ.ok && eZ((fZ => [ZZ, ...fZ])), fZ
+          }
+        }), iZ.length > 0 && (0, MZ.jsx)("div", {
+          className: "PlayerRows",
+          children: iZ.map(((ZZ, fZ) => tZ(ZZ, iZ.length - fZ)))
+        }), (0, MZ.jsx)(dZ, {
+          names: EZ.listed,
+          cap: 8,
+          filterFrom: 8,
+          moreLabel: CZ("lobbyManage:allOnWhitelist", {
+            count: EZ.listed.length
+          }),
+          renderRow: tZ
+        }), (0, MZ.jsx)(dZ, {
+          names: EZ.suggested,
+          cap: 8,
+          filterFrom: null,
+          moreLabel: CZ("lobbyManage:allCount", {
+            count: EZ.suggested.length
+          }),
+          renderRow: tZ
+        })]
+      })
     }
 
-    function Yt() {
+    function xZ(ZZ) {
+      let {
+        manage: fZ,
+        listing: QZ
+      } = ZZ;
       const {
-        t: tt,
-        selectedLanguage: rt
-      } = (0, Nt.B)();
-      return (Bt, kt) => tt(Bt, {
-        date: (0, Nt.e)(rt.code, Bt, kt, {
-          dateStyle: "medium",
-          timeStyle: "short"
+        t: aZ
+      } = (0, IZ.J)(), GZ = (ZZ, QZ) => ((0, sZ.reportAnalyticsClick)({
+        id: "lobby_manage.set_listing",
+        value: ZZ
+      }), fZ.send({
+        type: "setListing",
+        field: ZZ,
+        value: QZ
+      }, `listing:${ZZ}`)), pZ = ZZ => {
+        const QZ = fZ.statusOf(`listing:${ZZ}`);
+        return QZ && !QZ.ok && (0, MZ.jsx)("div", {
+          className: "LobbyManageFieldError",
+          children: (0, MZ.jsx)(XZ, {
+            status: QZ
+          })
+        })
+      };
+      return (0, MZ.jsxs)(PZ.e, {
+        className: "LobbyManageBox LobbyManageListing",
+        children: [(0, MZ.jsx)(zZ.i, {
+          label: aZ("lobbyManage:inWorldsList")
+        }), (0, MZ.jsxs)("div", {
+          className: "LobbyManageRuleRow",
+          children: [(0, MZ.jsx)("div", {
+            className: "SliderText",
+            children: aZ("lobbyManage:description")
+          }), (0, MZ.jsx)(EZ, {
+            value: QZ.description,
+            ariaLabel: aZ("lobbyManage:description"),
+            wide: !0,
+            onSave: ZZ => GZ("description", ZZ)
+          })]
+        }), pZ("description"), (0, MZ.jsxs)("div", {
+          className: "LobbyManageRuleRow",
+          children: [(0, MZ.jsx)("div", {
+            className: "SliderText",
+            children: aZ("lobbyManage:emojis")
+          }), (0, MZ.jsx)(EZ, {
+            value: QZ.emojis,
+            ariaLabel: aZ("lobbyManage:emojis"),
+            onSave: ZZ => GZ("emojis", ZZ)
+          })]
+        }), pZ("emojis"), (0, MZ.jsxs)("div", {
+          className: "LobbyManageRuleRow",
+          children: [(0, MZ.jsx)("div", {
+            className: "SliderText",
+            children: aZ("lobbyManage:colour")
+          }), (0, MZ.jsx)(wZ, {
+            value: QZ.colour,
+            ariaLabel: aZ("lobbyManage:colour"),
+            onSave: ZZ => {
+              GZ("colour", ZZ)
+            }
+          })]
+        }), pZ("colour")]
+      })
+    }
+
+    function wZ(ZZ) {
+      let {
+        value: fZ,
+        ariaLabel: QZ,
+        onSave: sZ
+      } = ZZ;
+      const GZ = (0, aZ.useRef)(null),
+        pZ = (0, aZ.useRef)({
+          value: fZ,
+          onSave: sZ
+        });
+      pZ.current = {
+        value: fZ,
+        onSave: sZ
+      };
+      const yZ = (0, aZ.useRef)(null),
+        rZ = (0, aZ.useRef)(!1),
+        NZ = ZZ => {
+          rZ.current && ZZ.value !== pZ.current.value && ZZ.value !== yZ.current && (yZ.current = ZZ.value, pZ.current.onSave(ZZ.value))
+        };
+      return (0, aZ.useEffect)((() => {
+        GZ.current && document.activeElement !== GZ.current && (GZ.current.value = fZ)
+      }), [fZ]), (0, aZ.useEffect)((() => {
+        const ZZ = GZ.current,
+          fZ = () => {
+            NZ(ZZ)
+          };
+        return ZZ.addEventListener("change", fZ), () => {
+          ZZ.removeEventListener("change", fZ), NZ(ZZ)
+        }
+      }), []), (0, MZ.jsx)("input", {
+        ref: GZ,
+        type: "color",
+        className: "LobbyManageColour",
+        defaultValue: fZ,
+        "aria-label": QZ,
+        onInput: () => {
+          rZ.current = !0
+        },
+        onBlur: ZZ => {
+          NZ(ZZ.currentTarget)
+        }
+      })
+    }
+
+    function jZ(ZZ) {
+      let {
+        manage: fZ
+      } = ZZ;
+      const {
+        lobbyName: QZ,
+        shownLobbyName: aZ
+      } = (0, qZ.i)("connectedGame");
+      return fZ.state.you.canSetVisibility && null !== QZ ? (0, MZ.jsx)(Zf, {
+        manage: fZ,
+        lobbyName: QZ,
+        worldCode: null !== aZ && void 0 !== aZ ? aZ : QZ
+      }, QZ) : (0, MZ.jsx)(ff, {
+        manage: fZ,
+        lobbyName: null !== QZ && void 0 !== QZ ? QZ : ""
+      })
+    }
+
+    function BZ(ZZ) {
+      return ZZ.map((ZZ => ZZ.toLowerCase())).sort().join(",")
+    }
+
+    function Zf(ZZ) {
+      var fZ;
+      let {
+        manage: QZ,
+        lobbyName: GZ,
+        worldCode: pZ
+      } = ZZ;
+      const {
+        t: yZ
+      } = (0, IZ.J)(), {
+        settings: rZ,
+        loading: NZ,
+        change: gZ,
+        retry: CZ,
+        refresh: KZ
+      } = (0, VZ.m)(GZ), uZ = (0, AZ.k)(), {
+        state: qZ
+      } = QZ, oZ = (0, aZ.useRef)(rZ);
+      oZ.current = rZ;
+      const nZ = BZ(null !== (fZ = qZ.whitelist) && void 0 !== fZ ? fZ : []),
+        JZ = null !== qZ.whitelist;
+      (0, aZ.useEffect)((() => {
+        const ZZ = oZ.current;
+        null !== ZZ && (ZZ.visibility !== qZ.visibility || JZ && BZ(ZZ.whitelist) !== nZ) && KZ()
+      }), [qZ.visibility, nZ, JZ, KZ]);
+      const cZ = async (ZZ, fZ) => {
+        let QZ = null;
+        return await gZ(ZZ, fZ, {
+          quiet: !0,
+          onAnswer: ZZ => {
+            QZ = ZZ
+          }
+        }), QZ
+      }, bZ = (ZZ, fZ) => {
+        null !== fZ && "error" in fZ && QZ.showStatus(ZZ, {
+          ok: !1,
+          text: [yZ(fZ.error)]
+        })
+      }, WZ = async ZZ => {
+        if (null === rZ || ZZ === rZ.visibility) return;
+        (0, sZ.reportAnalyticsClick)({
+          id: "lobby_manage.set_mode",
+          value: ZZ
+        });
+        const fZ = "whitelist" === ZZ ? (0, OZ.h)((0, OZ.l)(uZ.friends, GZ, qZ.here.map((ZZ => ZZ.name))), FZ.e.getRecentlyInvited(GZ), rZ.whitelist) : [],
+          QZ = await cZ({
+            setVisibility: ZZ
+          }, (fZ => ({
+            ...fZ,
+            visibility: ZZ
+          })));
+        bZ("mode", QZ), null === QZ || "error" in QZ || await (async ZZ => {
+          for (const fZ of (0, OZ.r)(ZZ, kZ.w))
+            if (!await gZ({
+                whitelistAdd: fZ
+              }, (ZZ => (0, OZ.x)(ZZ, fZ, !0)))) return !1;
+          return !0
+        })(fZ)
+      }, SZ = (0, aZ.useMemo)((() => {
+        var ZZ;
+        if (null === rZ) return [];
+        const fZ = null !== (ZZ = qZ.whitelist) && void 0 !== ZZ ? ZZ : [];
+        return [...fZ.filter((ZZ => (0, OZ.n)(rZ.whitelist, ZZ))), ...rZ.whitelist.filter((ZZ => !(0, OZ.n)(fZ, ZZ)))]
+      }), [rZ, qZ.whitelist]), LZ = QZ.statusOf("mode");
+      return (0, MZ.jsxs)("div", {
+        className: "LobbyManagePage",
+        children: [(0, MZ.jsxs)(PZ.e, {
+          className: "LobbyManageBox",
+          children: [(0, MZ.jsx)(zZ.i, {
+            label: yZ("worldSocial:whoCanJoin")
+          }), null === rZ && NZ && (0, MZ.jsx)("div", {
+            className: "LobbyManageLoading",
+            children: (0, MZ.jsx)(vZ.d, {})
+          }), null === rZ && !NZ && (0, MZ.jsx)(hZ.g, {
+            className: "SmallTextLight",
+            onClick: CZ,
+            children: yZ("worldSocial:loadFailed")
+          }), null !== rZ && (0, MZ.jsx)(DZ.d, {
+            visibility: rZ.visibility,
+            onPick: ZZ => {
+              WZ(ZZ)
+            }
+          }), LZ && (0, MZ.jsx)("div", {
+            className: "LobbyManageFieldError",
+            children: (0, MZ.jsx)(XZ, {
+              status: LZ
+            })
+          }), null !== rZ && "private" !== rZ.visibility && (0, MZ.jsx)(YZ.d, {
+            worldCode: pZ,
+            message: null,
+            discordInvite: !1,
+            pending: !1
+          })]
+        }), "whitelist" === (null === rZ || void 0 === rZ ? void 0 : rZ.visibility) && (0, MZ.jsx)(lZ, {
+          state: qZ,
+          lobbyName: GZ,
+          listed: SZ,
+          isListed: ZZ => (0, OZ.n)(rZ.whitelist, ZZ),
+          zW: (ZZ, fZ) => {
+            (0, sZ.reportAnalyticsClick)(fZ ? {
+              id: "lobby_manage.whitelist_add",
+              value: "oC"
+            } : {
+              id: "lobby_manage.whitelist_remove"
+            }), cZ(fZ ? {
+              whitelistAdd: [ZZ]
+            } : {
+              whitelistRemove: ZZ
+            }, (QZ => (0, OZ.x)(QZ, [ZZ], fZ))).then((fZ => {
+              bZ(`whitelist:${ZZ.toLowerCase()}`, fZ)
+            }))
+          },
+          qP: async ZZ => {
+            (0, sZ.reportAnalyticsClick)({
+              id: "lobby_manage.whitelist_add",
+              value: "field"
+            });
+            const fZ = await cZ({
+              whitelistAdd: [ZZ]
+            }, (fZ => (0, OZ.x)(fZ, [ZZ], !0)));
+            return null === fZ ? {
+              ok: !1,
+              error: yZ("worldSocial:changeFailed")
+            } : "error" in fZ ? {
+              ok: !1,
+              error: yZ(fZ.error)
+            } : (0, OZ.n)(fZ.notFound, ZZ) ? {
+              ok: !1,
+              error: yZ("lobbyManage:noPlayerCalled", {
+                playerName: ZZ
+              })
+            } : {
+              ok: !0
+            }
+          },
+          statusOf: ZZ => QZ.statusOf(`whitelist:${ZZ.toLowerCase()}`)
+        }), "public" === (null === rZ || void 0 === rZ ? void 0 : rZ.visibility) && null !== qZ.listing && (0, MZ.jsx)(xZ, {
+          manage: QZ,
+          listing: qZ.listing
+        })]
+      })
+    }
+
+    function ff(ZZ) {
+      var fZ;
+      let {
+        manage: QZ,
+        lobbyName: aZ
+      } = ZZ;
+      const {
+        t: GZ
+      } = (0, IZ.J)(), {
+        state: pZ
+      } = QZ, yZ = (0, rZ.g)(), NZ = null !== (fZ = pZ.whitelist) && void 0 !== fZ ? fZ : [];
+      return (0, MZ.jsxs)("div", {
+        className: "LobbyManagePage",
+        children: [(0, MZ.jsxs)(PZ.e, {
+          className: "LobbyManageBox",
+          children: [(0, MZ.jsx)(zZ.i, {
+            label: GZ("worldSocial:whoCanJoin")
+          }), (0, MZ.jsx)("div", {
+            className: "LobbyManageModeText",
+            children: GZ(`worldSocial:${pZ.visibility}`)
+          })]
+        }), "whitelist" === pZ.visibility && pZ.you.canEditWhitelist && (0, MZ.jsx)(lZ, {
+          state: pZ,
+          lobbyName: aZ,
+          listed: NZ,
+          isListed: ZZ => {
+            var fZ;
+            return null !== (fZ = yZ.get(ZZ.toLowerCase())) && void 0 !== fZ ? fZ : (0, OZ.n)(NZ, ZZ)
+          },
+          zW: (ZZ, fZ) => {
+            (0, sZ.reportAnalyticsClick)(fZ ? {
+              id: "lobby_manage.whitelist_add",
+              value: "oC"
+            } : {
+              id: "lobby_manage.whitelist_remove"
+            });
+            const aZ = ZZ.toLowerCase();
+            yZ.hold(aZ, fZ, QZ.send(fZ ? {
+              type: "whitelistAdd",
+              names: [ZZ]
+            } : {
+              type: "whitelistRemove",
+              name: ZZ
+            }, `whitelist:${aZ}`))
+          },
+          qP: async ZZ => {
+            (0, sZ.reportAnalyticsClick)({
+              id: "lobby_manage.whitelist_add",
+              value: "field"
+            });
+            const fZ = await QZ.send({
+              type: "whitelistAdd",
+              names: [ZZ]
+            }, "whitelist-field");
+            return fZ.ok ? {
+              ok: !0
+            } : {
+              ok: !1,
+              error: (0, MZ.jsx)(LZ.c, {
+                text: fZ.message
+              })
+            }
+          },
+          statusOf: ZZ => QZ.statusOf(`whitelist:${ZZ.toLowerCase()}`)
+        }), "public" === pZ.visibility && null !== pZ.listing && (0, MZ.jsx)(xZ, {
+          manage: QZ,
+          listing: pZ.listing
+        })]
+      })
+    }
+    var Qf = QZ(10927),
+      af = QZ(1794);
+    const sf = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
+    const Gf = (0, aZ.memo)((function(ZZ) {
+      var fZ;
+      let {
+        rule: QZ,
+        value: aZ,
+        status: sZ,
+        pending: GZ,
+        hiddenNames: pZ,
+        YF: yZ,
+        onAction: rZ
+      } = ZZ;
+      const {
+        t: NZ
+      } = (0, IZ.J)(), gZ = ZZ => yZ(QZ, ZZ), CZ = (ZZ, fZ) => {
+        rZ(QZ, ZZ, fZ)
+      }, KZ = (0, SZ.b)(NZ, QZ.label, pZ), vZ = QZ.info ? (0, SZ.b)(NZ, QZ.info, pZ) : void 0, uZ = QZ.placeholder ? (0, SZ.b)(NZ, QZ.placeholder, pZ) : void 0, qZ = (null !== (fZ = QZ.options) && void 0 !== fZ ? fZ : []).map((ZZ => ({
+        value: ZZ.value,
+        label: (0, SZ.b)(NZ, ZZ.label, pZ)
+      }))), zZ = Math.max(0, ...qZ.map((ZZ => function(ZZ) {
+        let fZ = 0;
+        for (const QZ of ZZ) fZ += sf.test(QZ) ? 2 : 1;
+        return fZ
+      }(ZZ.label)))), oZ = sZ && (0, MZ.jsx)("div", {
+        className: "LobbyManageRuleStatus",
+        children: (0, MZ.jsx)(XZ, {
+          status: sZ
+        })
+      }), nZ = (0, MZ.jsxs)("div", {
+        className: "SliderText",
+        children: [KZ, void 0 !== vZ && (0, MZ.jsx)(af.e, {
+          className: "SettingsTextInputCircleInfo",
+          hoverInfo: vZ
+        })]
+      });
+      return "toggle" === QZ.kind ? (0, MZ.jsxs)(MZ.Fragment, {
+        children: [(0, MZ.jsx)(Qf.b, {
+          label: KZ,
+          checked: !0 === aZ,
+          circleInfoText: vZ,
+          disabled: GZ,
+          onClick: gZ
+        }), oZ]
+      }) : "choice" === QZ.kind && qZ.length <= 3 ? (0, MZ.jsxs)(MZ.Fragment, {
+        children: [(0, MZ.jsx)(Qf.f, {
+          label: KZ,
+          options: qZ,
+          value: String(aZ),
+          circleInfoText: vZ,
+          onChange: gZ
+        }), oZ]
+      }) : (0, MZ.jsxs)("div", {
+        className: "SettingBox LobbyManageRuleRow",
+        children: [nZ, "choice" === QZ.kind && (0, MZ.jsx)("span", {
+          className: "LobbyManageRuleChoice",
+          style: {
+            "--lobby-choice-chars": zZ
+          },
+          children: (0, MZ.jsx)(WZ.c, {
+            options: qZ,
+            value: String(aZ),
+            disabled: GZ,
+            revealOnOpen: !0,
+            onChange: ZZ => {
+              gZ(ZZ.value)
+            }
+          })
+        }), ("number" === QZ.kind || "text" === QZ.kind) && (0, MZ.jsx)(EZ, {
+          value: null === aZ ? "" : String(aZ),
+          placeholder: uZ,
+          ariaLabel: KZ,
+          onSave: ZZ => {
+            const fZ = ZZ.trim(),
+              aZ = Number(fZ);
+            return gZ("number" === QZ.kind && "" !== fZ && Number.isFinite(aZ) ? aZ : fZ)
+          }
+        }), "action" === QZ.kind && (0, MZ.jsxs)("div", {
+          className: "LobbyManageRuleInput",
+          children: [qZ.length > 3 && (0, MZ.jsx)(WZ.c, {
+            options: qZ,
+            value: {
+              value: "",
+              label: null !== uZ && void 0 !== uZ ? uZ : KZ
+            },
+            disabled: GZ,
+            revealOnOpen: !0,
+            onChange: ZZ => {
+              CZ(ZZ.value)
+            }
+          }), qZ.length > 0 && qZ.length <= 3 && qZ.map((ZZ => (0, MZ.jsx)(hZ.g, {
+            className: "SmallTextLight",
+            disabled: GZ,
+            onClick: () => {
+              CZ(ZZ.value)
+            },
+            children: ZZ.label
+          }, ZZ.value))), 0 === qZ.length && (0, MZ.jsx)(hZ.g, {
+            className: "SmallTextLight",
+            disabled: GZ,
+            onClick: () => {
+              CZ()
+            },
+            children: null !== uZ && void 0 !== uZ ? uZ : KZ
+          })]
+        }), "names" === QZ.kind && (0, MZ.jsx)(pf, {
+          names: Array.isArray(aZ) ? aZ : [],
+          pending: GZ,
+          onAction: CZ
+        }), oZ]
+      })
+    }));
+
+    function pf(ZZ) {
+      let {
+        names: fZ,
+        pending: QZ,
+        onAction: sZ
+      } = ZZ;
+      const {
+        t: GZ
+      } = (0, IZ.J)(), pZ = (0, aZ.useRef)(null), [yZ, rZ] = (0, aZ.useState)(""), NZ = () => {
+        const ZZ = yZ.trim();
+        "" !== ZZ && (sZ(ZZ, "add"), pZ.current && (pZ.current.value = ""), rZ(""))
+      };
+      return (0, MZ.jsxs)("div", {
+        className: "LobbyManageNames",
+        children: [fZ.map((ZZ => (0, MZ.jsxs)("div", {
+          className: "LobbyManageName",
+          children: [(0, MZ.jsx)("span", {
+            className: "LobbyManageNameText",
+            children: ZZ
+          }), (0, MZ.jsx)(hZ.g, {
+            className: "LobbyManageIconButton SmallTextLight",
+            ariaLabel: GZ("lobbyManage:removeName", {
+              name: ZZ
+            }),
+            disabled: QZ,
+            onClick: () => {
+              sZ(ZZ, "remove")
+            },
+            children: (0, MZ.jsx)(KZ.d, {
+              name: "xmark"
+            })
+          })]
+        }, ZZ))), (0, MZ.jsxs)("div", {
+          className: "LobbyManageRuleInput",
+          children: [(0, MZ.jsx)(eZ.e, {
+            domRef: pZ,
+            placeholderText: GZ("lobbyManage:namePlaceholder"),
+            ariaLabel: GZ("lobbyManage:namePlaceholder"),
+            maxLength: 32,
+            onValueChange: ZZ => {
+              rZ(ZZ)
+            },
+            onEnter: NZ
+          }), (0, MZ.jsx)(hZ.g, {
+            className: "SmallTextLight",
+            disabled: QZ || "" === yZ.trim(),
+            onClick: NZ,
+            children: GZ("lobbyManage:addHere")
+          })]
+        })]
+      })
+    }
+    const yf = [{
+      group: "gameplay",
+      title: "lobbyManage:gameplay"
+    }, {
+      group: "world",
+      title: "lobbyManage:world"
+    }];
+
+    function rf(ZZ, fZ) {
+      return yf.map((QZ => {
+        let {
+          group: aZ,
+          title: sZ
+        } = QZ;
+        const GZ = ZZ.filter((ZZ => ZZ.group === aZ && void 0 === ZZ.parent)).map((QZ => {
+          const aZ = !0 === fZ(QZ) ? ZZ.filter((ZZ => ZZ.parent === QZ.key)) : [];
+          return {
+            rule: QZ,
+            children: aZ
+          }
+        }));
+        return {
+          group: aZ,
+          title: sZ,
+          items: GZ
+        }
+      }))
+    }
+
+    function Nf(ZZ) {
+      return ZZ.flatMap((ZZ => {
+        let {
+          items: fZ
+        } = ZZ;
+        return fZ.flatMap((ZZ => {
+          let {
+            rule: fZ,
+            children: QZ
+          } = ZZ;
+          return [fZ, ...QZ]
+        }))
+      }))
+    }
+
+    function gf(ZZ) {
+      let {
+        manage: fZ,
+        rowsShown: QZ
+      } = ZZ;
+      const {
+        t: GZ
+      } = (0, IZ.J)(), pZ = (0, qZ.i)("hiddenPlayerNames"), {
+        rules: yZ
+      } = fZ.state, NZ = (0, rZ.g)(), gZ = ZZ => {
+        const fZ = NZ.get(ZZ.key);
+        return void 0 === fZ ? ZZ.value : fZ
+      }, CZ = rf(yZ, gZ), [KZ] = (0, aZ.useState)((() => Nf(CZ).map((ZZ => ZZ.key)))), vZ = QZ === 1 / 0 ? null : new Set(KZ.slice(0, QZ)), uZ = ZZ => null === vZ || vZ.has(ZZ.key), {
+        hold: hZ
+      } = NZ, oZ = (0, aZ.useCallback)(((ZZ, QZ) => {
+        (0, sZ.reportAnalyticsClick)({
+          id: "lobby_manage.set_rule",
+          value: ZZ.key
+        });
+        const aZ = fZ.send({
+          type: "setRule",
+          key: ZZ.key,
+          value: QZ
+        }, `rule:${ZZ.key}`);
+        return hZ(ZZ.key, QZ, aZ), aZ
+      }), [fZ, hZ]), nZ = (0, aZ.useCallback)(((ZZ, QZ, aZ) => {
+        (0, sZ.reportAnalyticsClick)({
+          id: "lobby_manage.set_rule",
+          value: ZZ.key
+        }), fZ.send({
+          type: "ruleAction",
+          key: ZZ.key,
+          ...void 0 === QZ ? {} : {
+            arg: QZ
+          },
+          ...void 0 === aZ ? {} : {
+            op: aZ
+          }
+        }, `rule:${ZZ.key}`, void 0 === aZ ? GZ("lobbyManage:setJustNow") : void 0)
+      }), [fZ, GZ]), JZ = ZZ => {
+        const QZ = `rule:${ZZ.key}`;
+        return (0, MZ.jsx)(Gf, {
+          rule: ZZ,
+          value: gZ(ZZ),
+          status: fZ.statusOf(QZ),
+          pending: fZ.isPending(QZ),
+          hiddenNames: pZ,
+          YF: oZ,
+          onAction: nZ
+        }, ZZ.key)
+      };
+      return (0, MZ.jsx)("div", {
+        className: "LobbyManagePage LobbyManageRules",
+        children: CZ.map((ZZ => {
+          let {
+            group: fZ,
+            title: QZ,
+            items: sZ
+          } = ZZ;
+          const pZ = sZ.filter((ZZ => {
+            let {
+              rule: fZ
+            } = ZZ;
+            return uZ(fZ)
+          }));
+          return 0 === pZ.length ? null : (0, MZ.jsxs)(aZ.Fragment, {
+            children: [(0, MZ.jsx)(zZ.i, {
+              label: GZ(QZ)
+            }), pZ.map((ZZ => {
+              let {
+                rule: fZ,
+                children: QZ
+              } = ZZ;
+              return 0 === QZ.length ? JZ(fZ) : (0, MZ.jsxs)("div", {
+                className: "SettingBoxGroup",
+                children: [JZ(fZ), QZ.filter(uZ).map(JZ)]
+              }, fZ.key)
+            }))]
+          }, fZ)
+        }))
+      })
+    }
+    var If = QZ(39628),
+      Cf = QZ(39620);
+
+    function Kf(ZZ) {
+      let {
+        sectionRef: fZ,
+        held: QZ,
+        heading: aZ,
+        children: sZ
+      } = ZZ;
+      return (0, MZ.jsxs)("section", {
+        ref: fZ,
+        className: "ScrollSection",
+        "data-pad-initial-area": QZ || void 0,
+        children: [aZ && (0, MZ.jsx)("div", {
+          className: "ScrollSectionHeading",
+          "data-pad-focusable": QZ || void 0,
+          "data-pad-unavailable": QZ || void 0,
+          children: (0, MZ.jsx)(zZ.i, {
+            label: aZ
+          })
+        }), sZ]
+      })
+    }
+    var vf = QZ(45070);
+    const uf = {
+        players: {
+          icon: "user-group",
+          title: "lobbyManage:players"
+        },
+        joining: {
+          icon: "door-open",
+          title: "lobbyManage:joining"
+        },
+        rules: {
+          icon: "list",
+          title: "lobbyManage:rules"
+        },
+        leaderboard: {
+          icon: "trophy",
+          title: "lobbyManage:leaderboard"
+        }
+      },
+      qf = 5,
+      zf = (0, aZ.memo)((function(ZZ) {
+        let {
+          page: fZ,
+          manage: QZ,
+          leaderboard: sZ,
+          focusRequest: GZ,
+          onFocused: pZ,
+          ruleRowsShown: yZ
+        } = ZZ;
+        return "leaderboard" === fZ ? (0, MZ.jsx)(aZ.Suspense, {
+          fallback: (0, MZ.jsx)("div", {
+            className: "LobbyManageLoading",
+            children: (0, MZ.jsx)(vZ.d, {})
+          }),
+          children: sZ
+        }) : "joining" === fZ ? (0, MZ.jsx)(jZ, {
+          manage: QZ
+        }) : "rules" === fZ ? (0, MZ.jsx)(gf, {
+          manage: QZ,
+          rowsShown: yZ
+        }) : (0, MZ.jsx)(UZ, {
+          manage: QZ,
+          focusRequest: GZ,
+          onFocused: pZ
+        })
+      }));
+
+    function hf(ZZ) {
+      let {
+        page: fZ
+      } = ZZ;
+      const {
+        t: QZ
+      } = (0, IZ.J)(), aZ = uf[fZ];
+      return (0, MZ.jsxs)(MZ.Fragment, {
+        children: [(0, MZ.jsx)(KZ.d, {
+          name: aZ.icon
+        }), " ", QZ(aZ.title)]
+      })
+    }
+
+    function of(ZZ) {
+      var fZ;
+      const {
+        t: QZ
+      } = (0, IZ.J)(), {
+        pages: GZ,
+        landing: pZ
+      } = ZZ, yZ = (0, aZ.useRef)(null), rZ = (0, aZ.useRef)(null), NZ = (0, aZ.useRef)(null), [KZ] = (0, aZ.useState)(null !== (fZ = null === pZ || void 0 === pZ ? void 0 : pZ.page) && void 0 !== fZ ? fZ : null), vZ = null !== KZ && GZ.includes(KZ) ? [KZ, ...GZ.filter((ZZ => ZZ !== KZ))] : GZ, [qZ] = (0, aZ.useState)((() => {
+        const fZ = Nf(rf(ZZ.manage.state.rules, (ZZ => ZZ.value)));
+        return Math.max(1, Math.ceil(fZ.length / qf))
+      })), zZ = vZ.flatMap((ZZ => "rules" === ZZ ? Array(qZ).fill(ZZ) : [ZZ])), hZ = function(ZZ, fZ) {
+        const [QZ, sZ] = (0, aZ.useState)(ZZ), GZ = QZ >= fZ;
+        return GZ && QZ !== 1 / 0 && sZ(1 / 0), (0, aZ.useLayoutEffect)((() => {
+          if (GZ) return;
+          let ZZ = !0;
+          return (0, uZ.c)().then((() => {
+            ZZ && sZ((ZZ => ZZ + 1))
+          })), () => {
+            ZZ = !1
+          }
+        }), [QZ, GZ]), GZ ? 1 / 0 : QZ
+      }(1, zZ.length), oZ = zZ.slice(0, hZ), nZ = new Set(oZ), JZ = hZ < zZ.length, cZ = JZ ? oZ.filter((ZZ => "rules" === ZZ)).length * qf : 1 / 0, bZ = (0, aZ.useRef)(ZZ.focusRequest);
+      bZ.current = ZZ.focusRequest;
+      const AZ = (0, vf.e)({
+          pages: GZ,
+          bodyRef: yZ,
+          innerRef: rZ,
+          tabsRef: NZ,
+          mountedCount: hZ,
+          lastMounted: JZ ? zZ[hZ - 1] : null,
+          placeFocused: ZZ => {
+            const fZ = document.activeElement,
+              QZ = bZ.current,
+              aZ = null === QZ ? null : ZZ.querySelector(`[data-lobby-manage-row="${CSS.escape(QZ.name)}"]`);
+            return !!(fZ instanceof HTMLElement && null !== aZ && void 0 !== aZ && aZ.contains(fZ)) && (fZ.scrollIntoView({
+              block: "center"
+            }), !0)
+          }
+        }),
+        WZ = ZZ => {
+          (0, sZ.reportAnalyticsClick)({
+            id: "lobby_manage.page",
+            value: ZZ
+          }), AZ.jumpTo(ZZ)
+        };
+      (0, aZ.useLayoutEffect)((() => {
+        null !== pZ && GZ.includes(pZ.page) && WZ(pZ.page)
+      }), [null === pZ || void 0 === pZ ? void 0 : pZ.seq]);
+      const {
+        onFocused: SZ
+      } = ZZ, {
+        placeHeld: LZ
+      } = AZ, eZ = (0, aZ.useCallback)((ZZ => {
+        LZ(), SZ(ZZ)
+      }), [SZ]);
+      return (0, MZ.jsx)(Cf.e, {
+        children: (0, MZ.jsxs)("div", {
+          ref: yZ,
+          className: "LobbyManage",
+          ...AZ.scrollerProps,
+          children: [GZ.length > 1 && (0, MZ.jsx)(If.d, {
+            tabs: GZ.map((ZZ => ({
+              value: ZZ,
+              icon: uf[ZZ].icon,
+              label: QZ(uf[ZZ].title)
+            }))),
+            value: AZ.lit,
+            ariaLabel: QZ("lobbyManageEntry:manageLobby"),
+            reselectable: !0,
+            onChange: WZ,
+            rowRef: NZ
+          }), (0, MZ.jsx)(CZ.d, {}), (0, MZ.jsx)("div", {
+            ref: rZ,
+            className: gZ()("ScrollSections", {
+              Staging: JZ
+            }),
+            children: GZ.filter((ZZ => nZ.has(ZZ))).map((fZ => (0, MZ.jsx)(Kf, {
+              sectionRef: AZ.sectionRef(fZ),
+              held: fZ === AZ.held,
+              heading: GZ.length > 1 && (0, MZ.jsx)(hf, {
+                page: fZ
+              }),
+              children: (0, MZ.jsx)(zf, {
+                page: fZ,
+                manage: ZZ.manage,
+                leaderboard: ZZ.leaderboard,
+                focusRequest: ZZ.focusRequest,
+                onFocused: eZ,
+                ruleRowsShown: "rules" === fZ ? cZ : 1 / 0
+              })
+            }, fZ)))
+          })]
         })
       })
     }
 
-    function Dt() {
-      const {
-        t: tt,
-        selectedLanguage: rt
-      } = (0, Nt.B)();
-      return Bt => {
-        const kt = "worldBuilder:publishSuspended";
-        return tt(kt, {
-          date: (0, Nt.e)(rt.code, kt, Bt, {
-            dateStyle: "medium",
-            timeStyle: "short",
-            timeZone: "UTC"
-          })
-        })
+    function nf(ZZ) {
+      return void 0 === (null === ZZ || void 0 === ZZ ? void 0 : ZZ.page) ? null : {
+        page: ZZ.page,
+        seq: ZZ.seq
       }
+    }
+
+    function Jf(ZZ) {
+      let {
+        leaderboard: fZ
+      } = ZZ;
+      const QZ = (0, rZ.e)(),
+        NZ = (0, yZ.j)((0, GZ.d)()),
+        gZ = (0, pZ.k)(),
+        [IZ, CZ] = (0, aZ.useState)((() => nf(gZ))),
+        [KZ, vZ] = (0, aZ.useState)(null);
+      return (0, aZ.useEffect)((() => {
+        null === gZ && (0, sZ.reportAnalyticsClick)({
+          id: "lobby_manage.open",
+          value: "menu_tab"
+        })
+      }), []), (0, aZ.useEffect)((() => {
+        null !== gZ && (CZ((ZZ => (null === ZZ || void 0 === ZZ ? void 0 : ZZ.seq) === gZ.seq ? ZZ : nf(gZ))), void 0 !== gZ.focusName && "players" === gZ.page ? vZ({
+          name: gZ.focusName,
+          seq: gZ.seq
+        }) : (0, pZ.j)(gZ.seq))
+      }), [null === gZ || void 0 === gZ ? void 0 : gZ.seq]), null === QZ ? null : (0, MZ.jsx)(of, {
+        pages: (0, yZ.g)(QZ.state, NZ),
+        manage: QZ,
+        leaderboard: fZ,
+        focusRequest: KZ,
+        onFocused: pZ.j,
+        landing: IZ
+      })
     }
   },
-  8348: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => Zt
+  42838: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => gZ,
+      h: () => rZ
     });
-    var kt = Bt(69),
-      St = Bt(131),
-      Nt = Bt(153),
-      gt = Bt(459),
-      Lt = Bt(3856),
-      Yt = Bt(2005),
-      Dt = Bt(13),
-      dt = Bt(2571),
-      xt = Bt(1960),
-      nt = Bt(3063),
-      Ut = Bt(1781),
-      Mt = Bt(2153),
-      it = Bt(1366),
-      Wt = Bt(1977),
-      ft = Bt(8261);
+    var aZ = QZ(1937),
+      sZ = QZ(2671),
+      GZ = QZ(2637);
+    const pZ = 1e4;
+    let yZ = 0;
 
-    function Kt(tt, rt) {
-      return {
-        schematicId: tt.schematicId,
-        name: tt.name,
-        description: tt.description,
-        gamePublished: rt,
-        gameCategory: tt.gameCategory,
-        defaultGamemode: tt.defaultGamemode,
-        voidDeathHeight: tt.voidDeathHeight,
-        disableKeepInventory: tt.disableKeepInventory,
-        disableTpRequests: tt.disableTpRequests,
-        disableLobbySpawn: tt.disableLobbySpawn,
-        disableMobs: tt.disableMobs,
-        disableSpawnProtection: tt.disableSpawnProtection,
-        disableFallDamage: tt.disableFallDamage,
-        worldBorder: tt.worldBorder,
-        hideLobbyCode: tt.hideLobbyCode,
-        enableSmpMarketplace: tt.enableSmpMarketplace,
-        enableSurvivalGuns: tt.enableSurvivalGuns,
-        enableSpawnReset: tt.enableSpawnReset,
-        enableDayNight: tt.enableDayNight,
-        persistWorld: tt.persistWorld,
-        persistInventory: tt.persistInventory
-      }
+    function rZ(ZZ) {
+      const fZ = ++yZ;
+      return new Promise((QZ => {
+        const yZ = fZ => {
+            rZ(), clearTimeout(NZ), !1 === (null === fZ || void 0 === fZ ? void 0 : fZ.ok) && (0, aZ.reportAnalyticsClick)({
+              id: "lobby_manage.refused",
+              value: ZZ.type
+            }), QZ(fZ)
+          },
+          rZ = sZ.c.subscribe("lobbyManage", (ZZ => {
+            const QZ = function(ZZ, fZ) {
+              var QZ;
+              return null !== (QZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.results.find((ZZ => ZZ.requestId === fZ))) && void 0 !== QZ ? QZ : null
+            }(ZZ, fZ);
+            null !== QZ && yZ(QZ)
+          })),
+          NZ = setTimeout((() => {
+            yZ(null)
+          }), pZ);
+        GZ.gameBridge.send("lobbyManage", {
+          ...ZZ,
+          requestId: fZ
+        })
+      }))
     }
-
-    function Zt(tt) {
-      var rt, Bt;
-      let {
-        onNavigateAway: Zt,
-        inSourceWorld: Xt = !1,
-        canManage: Qt = !0,
-        presetGameCategory: wt = null
-      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const {
-        userContext: ht
-      } = (0, it.e)(), Ot = (0, Wt.useNavigatePreserveSearch)(), [jt, Pt] = (0, kt.useState)({
-        ...tt,
-        gameCategory: null !== wt && void 0 !== wt ? wt : tt.gameCategory
-      }), [ct, bt] = (0, kt.useState)("Enter"), [mt, yt] = (0, kt.useState)(void 0), [Ft, pt] = (0, kt.useState)(!1), st = (0, kt.useRef)(Kt(tt, tt.gamePublished)), Ct = (0, kt.useRef)(void 0), Vt = "Enter" === ct, Tt = null !== (rt = null === (Bt = (0, ft.d)(Qt).eligibility) || void 0 === Bt ? void 0 : Bt.publishSuspendedUntil) && void 0 !== rt ? rt : null, ut = ht.playerHasRank("developer") || ht.playerHasRank("admin") || "Enter" === ct && !1 !== jt.schematicContainsSpawnBlock, Jt = void 0 !== mt && mt !== Ct.current || JSON.stringify(Kt(jt, jt.gamePublished)) !== JSON.stringify(st.current);
-
-      function At(tt, rt) {
-        Pt((Bt => ({
-          ...Bt,
-          [tt]: rt
-        })))
+    const NZ = [{
+      translationKey: "lobbyManageEntry:noAnswer"
+    }];
+    class gZ {
+      constructor(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rZ;
+        this.onChange = ZZ, this.sendAction = fZ, this.pending = new Map, this.statuses = new Map
       }
-      const qt = (0, kt.useCallback)((tt => {
-        Ct.current = tt, yt(tt)
-      }), []);
-
-      function zt() {
-        return (0, Yt.w)((0, Nt.z)(jt.schematicId), jt)
-      }
-
-      function lt(tt, rt) {
-        bt("Loading");
-        const Bt = Kt(jt, tt),
-          kt = mt !== Ct.current ? mt : void 0;
-        xt.e.updateSchematic(ht, Bt, kt, rt).then((rt => {
-          let {
-            customTexturePackKey: kt
-          } = rt;
-          bt("Success"), At("customTexturePackKey", kt), st.current = Bt, Ct.current = void 0, yt(void 0), !tt || jt.gamePublished || Zt || Mt.m.showGamePublished(jt.name, zt()), setTimeout((() => {
-            At("gamePublished", tt), bt("Enter")
-          }), 1e3)
-        })).catch((tt => {
-          if (tt instanceof gt.c && tt.errorMessageForUser === Lt.K && void 0 === rt) return bt("Enter"), void pt(!0);
-          var Bt;
-          (console.error("Failed to save schematic:", tt), bt("Error"), tt instanceof gt.c && tt.errorMessageForUser) && Ut.NotificationProvider.showAlertPopup({
-            title: "worldBuilder:changesNotSaved",
-            subtitle: tt.errorMessageForUser,
-            textOpts: {
-              subtitle: null !== (Bt = tt.errorMessageTranslationParams) && void 0 !== Bt ? Bt : void 0
+      send(ZZ, fZ, QZ) {
+        var aZ;
+        return this.statuses.delete(fZ), this.pending.set(fZ, (null !== (aZ = this.pending.get(fZ)) && void 0 !== aZ ? aZ : 0) + 1), this.sendAction(ZZ).then((ZZ => {
+          var aZ;
+          const sZ = null !== ZZ && void 0 !== ZZ ? ZZ : {
+              requestId: -1,
+              ok: !1,
+              message: NZ
             },
-            confirmText: "general:ok"
-          });
-          setTimeout((() => {
-            bt("Enter")
-          }), 1e3)
+            GZ = (null !== (aZ = this.pending.get(fZ)) && void 0 !== aZ ? aZ : 1) - 1;
+          GZ > 0 ? this.pending.set(fZ, GZ) : this.pending.delete(fZ);
+          const pZ = !sZ.ok || sZ.message.length > 0 ? sZ.message : null === QZ ? null : [QZ];
+          return null !== pZ && this.statuses.set(fZ, {
+            ok: sZ.ok,
+            text: pZ,
+            until: Date.now() + 4e3
+          }), this.onChange(), sZ
         }))
       }
+      show(ZZ, fZ) {
+        this.statuses.set(ZZ, {
+          ...fZ,
+          until: Date.now() + 4e3
+        }), this.onChange()
+      }
+      expire(ZZ) {
+        for (const [fZ, QZ] of this.statuses) QZ.until <= ZZ && this.statuses.delete(fZ)
+      }
+      nextDeadline() {
+        let ZZ = null;
+        for (const QZ of this.statuses.values()) {
+          var fZ;
+          ZZ = Math.min(null !== (fZ = ZZ) && void 0 !== fZ ? fZ : 1 / 0, QZ.until)
+        }
+        return ZZ
+      }
+      statusOf(ZZ, fZ) {
+        const QZ = this.statuses.get(ZZ);
+        return !QZ || QZ.until <= fZ ? null : {
+          ok: QZ.ok,
+          text: QZ.text
+        }
+      }
+      isPending(ZZ) {
+        return this.pending.has(ZZ)
+      }
+    }
+  },
+  43246: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => GZ,
+      f: () => pZ
+    });
+    var aZ = QZ(167),
+      sZ = QZ(1509);
+
+    function GZ(ZZ, fZ, QZ) {
+      return fZ.map((fZ => {
+        if ("string" === typeof fZ) return fZ;
+        const aZ = "str" in fZ ? fZ.str : fZ;
+        return "string" === typeof aZ ? aZ : "entityName" in aZ ? aZ.entityName : "translationKey" in aZ ? ZZ(aZ.translationKey, (0, sZ.v)(aZ.params, QZ)) : ""
+      })).join("")
+    }
+
+    function pZ(ZZ, fZ, QZ, GZ, pZ) {
+      return pZ - GZ < 6e4 ? ZZ(`${QZ}JustNow`) : ZZ(QZ, {
+        time: (0, aZ.W)((0, sZ.r)(fZ, QZ), GZ, pZ)
+      })
+    }
+  },
+  42843: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => yZ,
+      e: () => IZ,
+      h: () => gZ,
+      k: () => NZ,
+      m: () => pZ,
+      o: () => aZ,
+      q: () => GZ
+    });
+    const aZ = 2;
+
+    function sZ(ZZ, fZ, QZ) {
+      const aZ = ZZ.filter((ZZ => ZZ.name !== fZ)),
+        sZ = aZ.filter((ZZ => "none" === ZZ.role)).sort(((ZZ, fZ) => fZ.at - ZZ.at)),
+        GZ = aZ.filter((ZZ => "none" !== ZZ.role)).sort(((ZZ, fZ) => QZ.indexOf(ZZ.role) - QZ.indexOf(fZ.role) || fZ.at - ZZ.at));
+      return [...ZZ.some((ZZ => ZZ.name === fZ)) && null !== fZ ? [fZ] : [], ...[...sZ, ...GZ].map((ZZ => ZZ.name))]
+    }
+
+    function GZ(ZZ, fZ) {
+      const QZ = ZZ.banned.map((ZZ => ZZ.name)),
+        aZ = new Set(QZ);
       return {
-        schematicData: jt,
-        updateSchematicData: At,
-        setTexturePack: yt,
-        initializeTexturePack: qt,
-        updateState: ct,
-        formEnabled: Vt,
-        publishFormEnabled: ut,
-        hasUnsavedChanges: Jt,
-        publishSuspendedUntil: Tt,
-        canEditSourceWorld: !Xt,
-        saveSchematic: lt,
-        unpublishSchematic: function() {
-          Ut.NotificationProvider.showPromptPopup({
-            icon: "rocket-launch",
-            title: "worldBuilder:unpublishAsGameConfirmTitle",
-            subtitle: "worldBuilder:unpublishAsGameConfirmSubtitle",
-            confirmText: "worldBuilder:unpublishAsGame",
-            cancelText: "general:cancel",
-            tone: "destructive",
-            unlockPointerKey: "unpublishGamePrompt"
-          }).getResult().then((tt => {
-            !0 === tt && lt(!1)
+        here: sZ(ZZ.here, fZ, ZZ.roles.map((ZZ => ZZ.role))),
+        away: ZZ.away.filter((ZZ => !aZ.has(ZZ.name))).map((ZZ => ZZ.name)),
+        banned: QZ
+      }
+    }
+
+    function pZ(ZZ, fZ, QZ) {
+      const aZ = new Set([...ZZ.here, ...ZZ.away, ...ZZ.banned]),
+        sZ = GZ(fZ, QZ),
+        pZ = fZ => {
+          const QZ = sZ[fZ].filter((ZZ => !aZ.has(ZZ)));
+          for (const ZZ of QZ) aZ.add(ZZ);
+          return [...ZZ[fZ], ...QZ]
+        };
+      return {
+        here: pZ("here"),
+        away: pZ("away"),
+        banned: pZ("banned")
+      }
+    }
+
+    function yZ(ZZ, fZ) {
+      const QZ = ZZ.here.find((ZZ => ZZ.name === fZ));
+      if (QZ) return {
+        section: "here",
+        player: QZ
+      };
+      const aZ = ZZ.banned.find((ZZ => ZZ.name === fZ));
+      if (aZ) return {
+        section: "banned",
+        bannedAt: aZ.at
+      };
+      const sZ = ZZ.away.find((ZZ => ZZ.name === fZ));
+      return sZ ? {
+        section: "away",
+        player: sZ
+      } : {
+        section: "gone"
+      }
+    }
+    const rZ = {
+      gamemode: !1,
+      roles: [],
+      fixedRole: null,
+      kick: !1,
+      ban: !1,
+      unban: !1
+    };
+
+    function NZ(ZZ) {
+      const fZ = ZZ.can.roles.filter((fZ => "none" !== fZ || "none" !== ZZ.role));
+      return fZ.some((fZ => fZ !== ZZ.role)) ? fZ : []
+    }
+
+    function gZ(ZZ, fZ) {
+      if ("banned" === ZZ.section) return {
+        ...rZ,
+        unban: !0
+      };
+      if ("gone" === ZZ.section) return rZ;
+      const {
+        player: QZ
+      } = ZZ, aZ = "here" === ZZ.section, sZ = NZ(QZ), GZ = aZ && fZ && null !== QZ.gamemode && QZ.can.gamemode;
+      return {
+        gamemode: GZ,
+        roles: sZ,
+        fixedRole: 0 !== sZ.length || "none" === QZ.role && !GZ ? null : QZ.role,
+        kick: aZ && QZ.can.kick,
+        ban: QZ.can.ban,
+        unban: !1
+      }
+    }
+
+    function IZ(ZZ, fZ) {
+      return ZZ.here.filter((ZZ => ZZ.name !== fZ && "none" === ZZ.role && ZZ.can.kick)).length
+    }
+  },
+  43081: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => pZ,
+      g: () => yZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(4573),
+      GZ = QZ(42838);
+
+    function pZ() {
+      const ZZ = (0, sZ.i)("lobbyManage"),
+        [fZ, QZ] = (0, aZ.useReducer)((ZZ => ZZ + 1), 0),
+        [pZ] = (0, aZ.useState)((() => new GZ.e(QZ)));
+      return (0, aZ.useEffect)((() => {
+        const ZZ = pZ.nextDeadline();
+        if (null === ZZ) return;
+        const fZ = setTimeout((() => {
+          pZ.expire(Date.now()), QZ()
+        }), Math.max(0, ZZ - Date.now()));
+        return () => {
+          clearTimeout(fZ)
+        }
+      })), (0, aZ.useMemo)((() => null === ZZ ? null : {
+        state: ZZ,
+        send: (ZZ, fZ, aZ) => {
+          const sZ = pZ.send(ZZ, fZ, null !== aZ && void 0 !== aZ ? aZ : null);
+          return QZ(), sZ
+        },
+        statusOf: ZZ => pZ.statusOf(ZZ, Date.now()),
+        showStatus: (ZZ, fZ) => {
+          pZ.show(ZZ, fZ)
+        },
+        isPending: ZZ => pZ.isPending(ZZ)
+      }), [ZZ, fZ, pZ])
+    }
+
+    function yZ() {
+      const [ZZ, fZ] = (0, aZ.useState)(new Map);
+      return {
+        get: fZ => ZZ.get(fZ),
+        hold: (0, aZ.useCallback)(((ZZ, QZ, aZ) => {
+          fZ((fZ => new Map(fZ).set(ZZ, QZ))), aZ.then((() => {
+            fZ((fZ => {
+              const QZ = new Map(fZ);
+              return QZ.delete(ZZ), QZ
+            }))
           }))
+        }), [])
+      }
+    }
+  },
+  45070: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => sZ
+    });
+    var aZ = QZ(74);
+
+    function sZ(ZZ) {
+      let {
+        pages: fZ,
+        bodyRef: QZ,
+        innerRef: sZ,
+        tabsRef: GZ,
+        mountedCount: pZ,
+        lastMounted: yZ,
+        placeFocused: rZ
+      } = ZZ;
+      const NZ = (0, aZ.useRef)(new Map),
+        [gZ, IZ] = (0, aZ.useState)(null),
+        CZ = (0, aZ.useRef)(gZ),
+        KZ = (0, aZ.useRef)(0),
+        [vZ, uZ] = (0, aZ.useState)(fZ[0]),
+        qZ = null !== gZ && void 0 !== gZ ? gZ : fZ.includes(vZ) ? vZ : fZ[0],
+        zZ = (0, aZ.useRef)(rZ);
+      zZ.current = rZ;
+      const hZ = ZZ => {
+          CZ.current = ZZ, IZ(ZZ)
         },
-        askingPublishingPolicy: Ft,
-        answerPublishingPolicy: function(tt) {
-          pt(!1), tt && lt(!0, Lt.L)
+        oZ = ZZ => {
+          var fZ;
+          const aZ = QZ.current,
+            sZ = NZ.current.get(ZZ);
+          void 0 !== sZ && (!0 !== (null === (fZ = zZ.current) || void 0 === fZ ? void 0 : fZ.call(zZ, sZ)) && (null === sZ.previousElementSibling ? aZ.scrollTop = 0 : sZ.scrollIntoView({
+            block: "start"
+          })), KZ.current = aZ.scrollTop)
         },
-        editSourceWorld: function() {
-          bt("Loading"), nt.d.getSourceWorld(jt.schematicId).then((tt => {
-            dt.gameBridge.send("leaveGame", {
-              reloadPath: "/"
-            }), (0, Dt.i)("other"), Ot((0, St.c)("classic", tt)), null === Zt || void 0 === Zt || Zt()
-          })).catch((tt => {
-            console.error("Failed to get source world:", tt), bt("Error"), setTimeout((() => {
-              bt("Enter")
-            }), 1e3)
-          }))
+        nZ = () => {
+          null !== CZ.current && oZ(CZ.current)
         },
-        playGame: function() {
-          dt.gameBridge.send("leaveGame", {
-            reloadPath: "/"
-          }), Ot(zt()), null === Zt || void 0 === Zt || Zt()
+        JZ = () => {
+          const ZZ = QZ.current,
+            aZ = ZZ.getBoundingClientRect().top,
+            sZ = fZ.map((ZZ => {
+              var fZ, QZ;
+              return (null !== (fZ = null === (QZ = NZ.current.get(ZZ)) || void 0 === QZ ? void 0 : QZ.getBoundingClientRect().top) && void 0 !== fZ ? fZ : 1 / 0) - aZ
+            })),
+            GZ = null === yZ && ZZ.scrollTop + ZZ.clientHeight >= ZZ.scrollHeight - 1;
+          uZ(fZ[function(ZZ, fZ) {
+            if (fZ) return ZZ.length - 1;
+            const QZ = ZZ.findLastIndex((ZZ => ZZ <= 1));
+            return Math.max(0, QZ)
+          }(sZ, GZ)])
+        },
+        cZ = () => {
+          null !== CZ.current && (hZ(null), JZ())
+        };
+      (0, aZ.useLayoutEffect)((() => {
+        null === CZ.current || fZ.includes(CZ.current) || cZ()
+      })), (0, aZ.useLayoutEffect)((() => {
+        const ZZ = CZ.current;
+        null !== ZZ && (null === yZ || fZ.indexOf(yZ) < fZ.indexOf(ZZ)) && oZ(ZZ)
+      }), [pZ]), (0, aZ.useEffect)((() => {
+        const ZZ = new ResizeObserver(nZ);
+        return ZZ.observe(QZ.current), ZZ.observe(sZ.current), () => {
+          ZZ.disconnect()
+        }
+      }), []);
+      const bZ = (0, aZ.useRef)(new Map);
+      return {
+        lit: qZ,
+        held: gZ,
+        jumpTo: ZZ => {
+          hZ(ZZ), oZ(ZZ)
+        },
+        placeHeld: nZ,
+        sectionRef: ZZ => {
+          let fZ = bZ.current.get(ZZ);
+          return void 0 === fZ && (fZ = fZ => {
+            fZ ? NZ.current.set(ZZ, fZ) : NZ.current.delete(ZZ)
+          }, bZ.current.set(ZZ, fZ)), fZ
+        },
+        scrollerProps: {
+          onScroll: () => {
+            null === CZ.current ? JZ() : Math.abs(QZ.current.scrollTop - KZ.current) > 1 && cZ()
+          },
+          onClick: ZZ => {
+            var fZ;
+            null !== (fZ = GZ.current) && void 0 !== fZ && fZ.contains(ZZ.target) || cZ()
+          },
+          onFocus: ZZ => {
+            var fZ;
+            const QZ = null === CZ.current ? null : NZ.current.get(CZ.current);
+            !QZ || QZ.contains(ZZ.target) || null !== (fZ = GZ.current) && void 0 !== fZ && fZ.contains(ZZ.target) || cZ()
+          }
         }
       }
     }
   },
-  8256: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => Yt
+  42984: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => IZ
     });
-    var kt = Bt(69),
-      St = Bt(1313),
-      Nt = Bt.n(St),
-      gt = Bt(7197),
-      Lt = Bt(1338);
+    var aZ = QZ(74),
+      sZ = QZ(1360),
+      GZ = QZ.n(sZ),
+      pZ = QZ(2253),
+      yZ = QZ(1909),
+      rZ = QZ(1923),
+      NZ = QZ(1829),
+      gZ = QZ(1395);
 
-    function Yt(tt) {
+    function IZ(ZZ) {
       let {
-        children: rt,
-        className: Bt,
-        padDefaultFocus: St = !1,
-        onScrolledToEnd: Yt
-      } = tt;
-      const Dt = (0, kt.useRef)(null),
-        {
-          after: dt
-        } = (0, gt.g)(Dt, "y");
-      return (0, kt.useEffect)((() => {
-        dt || null === Yt || void 0 === Yt || Yt()
-      }), [dt, Yt]), (0, Lt.jsx)("div", {
-        ref: Dt,
-        className: Nt()("ScrollToEndText", Bt, {
-          ScrollToEndTextMoreBelow: dt
-        }),
-        tabIndex: 0,
-        "data-pad-focusable": !0,
-        "data-pad-default-focus": St || void 0,
-        children: rt
+        label: fZ,
+        icon: QZ,
+        placeholder: sZ,
+        onSubmit: IZ
+      } = ZZ;
+      const CZ = (0, aZ.useRef)(null),
+        [KZ, vZ] = (0, aZ.useState)(""),
+        [uZ, qZ] = (0, aZ.useState)("Enter"),
+        [zZ, hZ] = (0, aZ.useState)(null);
+      (0, aZ.useEffect)((() => {
+        if ("Success" !== uZ && "Error" !== uZ) return;
+        const ZZ = setTimeout((() => {
+          "Success" === uZ && CZ.current && (CZ.current.value = "", vZ("")), qZ("Enter")
+        }), "Success" === uZ ? 1e3 : 4e3);
+        return () => {
+          clearTimeout(ZZ)
+        }
+      }), [uZ]);
+      const oZ = () => {
+        const ZZ = KZ.trim();
+        "" !== ZZ && "Enter" === uZ && (qZ("Loading"), IZ(ZZ).then((ZZ => {
+          CZ.current && ("error" in ZZ ? null === ZZ.error ? qZ("Enter") : (hZ(ZZ.error), qZ("Error")) : qZ("Success"))
+        })))
+      };
+      return (0, gZ.jsxs)("div", {
+        className: "PlayerNameField",
+        onKeyDown: ZZ => {
+          ZZ.target === CZ.current && "Escape" !== ZZ.key && ZZ.stopPropagation()
+        },
+        children: [(0, gZ.jsxs)("div", {
+          className: GZ()("AddFriendBodyOverlay", `AddFriendBodyOverlay${uZ}`),
+          children: ["Loading" === uZ && (0, gZ.jsx)(rZ.d, {}), "Success" === uZ && (0, gZ.jsx)(NZ.d, {
+            name: "check"
+          }), "Error" === uZ && zZ]
+        }), (0, gZ.jsxs)("div", {
+          className: "PlayerSearch",
+          children: [(0, gZ.jsx)(pZ.e, {
+            className: "PlayerSearchInput",
+            domRef: CZ,
+            maxLength: 32,
+            placeholderText: sZ,
+            ariaLabel: sZ,
+            stopPropagation: !1,
+            onValueChange: ZZ => {
+              vZ(ZZ)
+            },
+            onEnter: oZ
+          }), (0, gZ.jsxs)(yZ.d, {
+            className: "PlayerSearchInputButton SmallTextLight",
+            disabled: "Enter" !== uZ || "" === KZ.trim(),
+            onClick: oZ,
+            children: [(0, gZ.jsx)(NZ.d, {
+              name: QZ
+            }), " ", fZ]
+          })]
+        })]
       })
     }
   },
-  8237: () => {}
+  42967: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => IZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(1360),
+      GZ = QZ.n(sZ),
+      pZ = QZ(1509),
+      yZ = QZ(1829),
+      rZ = QZ(1395);
+    const NZ = {
+        unlisted: "link",
+        public: "globe",
+        whitelist: "user-check",
+        private: "lock"
+      },
+      gZ = ["unlisted", "public", "whitelist", "private"];
+
+    function IZ(ZZ) {
+      let {
+        visibility: fZ,
+        onPick: QZ
+      } = ZZ;
+      const {
+        t: sZ
+      } = (0, pZ.J)(), IZ = (0, aZ.useRef)([]);
+      return (0, rZ.jsx)("div", {
+        className: "WorldSocialTiles",
+        role: "group",
+        "aria-label": sZ("worldSocial:whoCanJoin"),
+        children: gZ.map(((ZZ, aZ) => {
+          const pZ = ZZ === fZ;
+          return (0, rZ.jsxs)("button", {
+            ref: ZZ => {
+              IZ.current[aZ] = ZZ
+            },
+            type: "button",
+            className: GZ()("WorldSocialTile", {
+              WorldSocialTileSelected: pZ
+            }),
+            "aria-pressed": pZ,
+            tabIndex: pZ ? 0 : -1,
+            onKeyDown: ZZ => {
+              ((ZZ, fZ) => {
+                const QZ = "ArrowRight" === ZZ.key || "ArrowDown" === ZZ.key ? 1 : "ArrowLeft" === ZZ.key || "ArrowUp" === ZZ.key ? -1 : 0;
+                var aZ;
+                0 !== QZ && (ZZ.preventDefault(), null === (aZ = IZ.current[(fZ + QZ + gZ.length) % gZ.length]) || void 0 === aZ || aZ.focus())
+              })(ZZ, aZ)
+            },
+            onClick: () => {
+              QZ(ZZ)
+            },
+            children: [(0, rZ.jsx)("span", {
+              className: "WorldSocialTileIcon",
+              children: (0, rZ.jsx)(yZ.d, {
+                name: NZ[ZZ]
+              })
+            }), (0, rZ.jsxs)("span", {
+              className: "WorldSocialTileText",
+              children: [(0, rZ.jsx)("span", {
+                className: "WorldSocialTileTitle",
+                children: sZ(`worldSocial:${ZZ}`)
+              }), (0, rZ.jsx)("span", {
+                className: "WorldSocialTileDescription",
+                children: sZ(`worldSocial:${ZZ}Description`)
+              })]
+            })]
+          }, ZZ)
+        }))
+      })
+    }
+  },
+  42979: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => yZ
+    });
+    var aZ = QZ(1509),
+      sZ = QZ(5824),
+      GZ = QZ(7242),
+      pZ = QZ(1395);
+
+    function yZ(ZZ) {
+      let {
+        oC: fZ,
+        children: QZ,
+        ...yZ
+      } = ZZ;
+      const {
+        t: rZ
+      } = (0, aZ.J)();
+      return (0, pZ.jsx)("div", {
+        className: "WhitelistTickRow",
+        onClick: () => {
+          fZ.onChange(!fZ.on)
+        },
+        children: (0, pZ.jsx)(sZ.e, {
+          ...yZ,
+          opensProfileCard: !1,
+          children: (0, pZ.jsxs)("div", {
+            className: "WhitelistTickRowActions",
+            onClick: ZZ => {
+              ZZ.stopPropagation()
+            },
+            children: [QZ, (0, pZ.jsx)("label", {
+              className: "WhitelistTickRowTick",
+              children: (0, pZ.jsx)(GZ.c, {
+                checked: fZ.on,
+                disabled: !1,
+                ariaLabel: rZ("worldSocial:letJoin", {
+                  playerName: yZ.playerSocialPreview.name
+                }),
+                onChange: ZZ => {
+                  fZ.onChange(ZZ.target.checked)
+                }
+              })
+            })]
+          })
+        })
+      })
+    }
+  },
+  42958: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => hZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(1360),
+      GZ = QZ.n(sZ),
+      pZ = QZ(1509),
+      yZ = QZ(2158),
+      rZ = QZ(116),
+      NZ = QZ(20),
+      gZ = QZ(1937),
+      IZ = QZ(5876),
+      CZ = QZ(7165),
+      KZ = QZ(39692),
+      vZ = QZ(1909),
+      uZ = QZ(1829),
+      qZ = QZ(1581),
+      zZ = QZ(1395);
+
+    function hZ(ZZ) {
+      let {
+        worldCode: fZ,
+        message: QZ,
+        discordInvite: sZ,
+        pending: hZ
+      } = ZZ;
+      const {
+        t: oZ
+      } = (0, pZ.J)(), {
+        isTouchScreen: nZ
+      } = (0, NZ.p)(["isTouchScreen"]), [JZ] = (0, aZ.useState)(nZ), cZ = rZ.featureFlags.canUseInviteLinks || (0, IZ.c)(), bZ = (0, KZ.i)(cZ && null === QZ), [AZ, WZ] = (0, IZ.l)(), SZ = (0, aZ.useRef)(null);
+      if (null !== QZ) return (0, zZ.jsxs)("div", {
+        className: "WorldSocialLinkRow WorldSocialLinkRowMessage",
+        children: [(0, zZ.jsx)(uZ.d, {
+          name: "lock"
+        }), (0, zZ.jsx)("span", {
+          children: QZ
+        })]
+      });
+      const LZ = cZ ? bZ : fZ,
+        eZ = JZ && cZ && (0, IZ.e)(),
+        MZ = ZZ => {
+          null !== LZ && (0, IZ.h)(LZ, {
+            useShareSheet: ZZ,
+            shareText: oZ("socialBar:worldLinkShareText"),
+            onOutcome: ZZ => {
+              if ((0, gZ.reportAnalyticsClick)({
+                  id: "world_social.copy_link",
+                  value: "copied" !== ZZ || cZ ? ZZ : "code"
+                }), "copied" === ZZ) WZ();
+              else if ("failed" === ZZ) {
+                var fZ;
+                null === (fZ = SZ.current) || void 0 === fZ || fZ.focus(), yZ.k.showMessage({
+                  translationKey: "partyBar:copyFailed"
+                })
+              }
+            }
+          })
+        };
+      return (0, zZ.jsxs)("div", {
+        className: GZ()("WorldSocialLinkRow", {
+          WorldSocialLinkRowShares: eZ
+        }),
+        children: [!cZ && (0, zZ.jsx)("span", {
+          className: "WorldSocialCodeLabel",
+          children: oZ("worldSocial:worldCode")
+        }), (0, zZ.jsx)(qZ.d, {
+          as: "input",
+          level: 2,
+          surface: "input",
+          ref: SZ,
+          className: "WorldSocialLink",
+          readOnly: !0,
+          value: null !== LZ && void 0 !== LZ ? LZ : "",
+          "aria-label": oZ(cZ ? "worldSocial:worldLink" : "worldSocial:worldCode"),
+          onFocus: ZZ => {
+            ZZ.currentTarget.select()
+          }
+        }), (0, zZ.jsxs)(vZ.d, {
+          className: "WorldSocialCopy",
+          disabled: hZ || null === LZ,
+          onClick: () => {
+            MZ(!1)
+          },
+          children: [(0, zZ.jsx)(uZ.d, {
+            name: AZ ? "check" : "copy"
+          }), " ", oZ(AZ ? "general:copied" : "general:copy")]
+        }), sZ && (0, zZ.jsxs)(vZ.d, {
+          className: "WorldSocialCopy",
+          disabled: hZ,
+          onClick: CZ.openDiscordInvite,
+          children: [(0, zZ.jsx)(uZ.d, {
+            name: "user-plus"
+          }), " ", oZ("general:invite")]
+        }), eZ && (0, zZ.jsxs)(vZ.d, {
+          className: "WorldSocialShare",
+          disabled: hZ || null === LZ,
+          onClick: () => {
+            MZ(!0)
+          },
+          children: [(0, zZ.jsx)(uZ.d, {
+            name: "up-from-bracket"
+          }), " ", oZ("worldSocial:share")]
+        })]
+      })
+    }
+  },
+  42976: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => KZ,
+      e: () => CZ,
+      g: () => IZ
+    });
+    var aZ = QZ(450),
+      sZ = QZ(1509),
+      GZ = QZ(2143),
+      pZ = QZ(5824),
+      yZ = QZ(5331),
+      rZ = QZ(1909),
+      NZ = QZ(42979),
+      gZ = QZ(1395);
+
+    function IZ(ZZ, fZ) {
+      var QZ;
+      return {
+        isError: !1,
+        name: ZZ,
+        ranks: [...arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : []],
+        cosmetics: null !== fZ && void 0 !== fZ ? fZ : {},
+        nameColour: null !== (QZ = null === fZ || void 0 === fZ ? void 0 : fZ.nameColour) && void 0 !== QZ ? QZ : aZ.e,
+        location: {
+          status: "offline"
+        }
+      }
+    }
+
+    function CZ(ZZ) {
+      let {
+        player: fZ,
+        isFriend: QZ = !1,
+        status: aZ,
+        showLocation: rZ = void 0 === aZ,
+        oC: IZ,
+        onSendFriendRequest: CZ,
+        actions: KZ,
+        zIndex: vZ
+      } = ZZ;
+      const {
+        t: uZ
+      } = (0, sZ.J)();
+      let qZ = aZ;
+      null !== IZ && void 0 !== IZ && IZ.on && (qZ = (0, gZ.jsxs)(gZ.Fragment, {
+        children: [null !== aZ && void 0 !== aZ ? aZ : (0, gZ.jsx)(yZ.e, {
+          socialPreview: fZ
+        }), (0, gZ.jsxs)("span", {
+          className: "WorldSocialCanJoin",
+          children: [" \xb7 ", uZ("worldSocial:canJoin")]
+        })]
+      }));
+      const zZ = {
+        playerSocialPreview: fZ,
+        isFriend: QZ,
+        hideFriendBadge: !0,
+        onFriendRemoved: QZ ? ZZ => {
+          GZ.e.removeFriendFromState(ZZ)
+        } : void 0,
+        status: qZ,
+        showLocation: rZ,
+        onSendFriendRequest: CZ,
+        zIndex: vZ
+      };
+      return IZ ? (0, gZ.jsx)(NZ.e, {
+        ...zZ,
+        oC: IZ,
+        children: KZ
+      }) : (0, gZ.jsx)(pZ.e, {
+        ...zZ,
+        opensProfileCard: !1,
+        children: KZ || void 0
+      })
+    }
+
+    function KZ(ZZ) {
+      let {
+        row: fZ,
+        oC: QZ,
+        canInvite: aZ,
+        pending: GZ,
+        invited: pZ,
+        onInvite: yZ,
+        zIndex: NZ
+      } = ZZ;
+      const {
+        t: IZ
+      } = (0, sZ.J)(), KZ = "online" === fZ.place ? rZ.d : rZ.g;
+      return (0, gZ.jsx)(CZ, {
+        player: fZ.friend,
+        isFriend: !0,
+        status: "here" === fZ.place ? IZ("worldSocial:inThisWorld") : void 0,
+        showLocation: !0,
+        oC: QZ,
+        zIndex: NZ,
+        actions: aZ && (0, gZ.jsx)(KZ, {
+          className: "WorldSocialInvite SmallTextLight",
+          disabled: GZ || pZ,
+          onClick: yZ,
+          ariaLabel: `${IZ("worldSocial:invite")} ${fZ.friend.name}`,
+          children: IZ(pZ ? "worldSocial:invited" : "worldSocial:invite")
+        })
+      })
+    }
+  },
+  42946: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => gZ,
+      i: () => rZ,
+      m: () => KZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(3127),
+      GZ = QZ(2671),
+      pZ = QZ(1428),
+      yZ = QZ(2158);
+
+    function rZ(ZZ) {
+      const fZ = {
+        lobbyName: ZZ,
+        answer: null,
+        response: sZ.c.getSocialSettings(ZZ)
+      };
+      return fZ.response.then((ZZ => {
+        fZ.answer = ZZ
+      })), fZ
+    }
+    const NZ = new Map;
+
+    function gZ(ZZ) {
+      NZ.set(ZZ.lobbyName, ZZ)
+    }
+    const IZ = new Map;
+
+    function CZ() {
+      var ZZ, fZ;
+      return null !== (ZZ = null === (fZ = pZ.userContextManager.peekCurrentUserContextOwner()) || void 0 === fZ ? void 0 : fZ.whamm) && void 0 !== ZZ ? ZZ : null
+    }
+
+    function KZ(ZZ) {
+      const [fZ] = (0, aZ.useState)((() => function(ZZ) {
+        var fZ;
+        const QZ = null !== (fZ = NZ.get(ZZ)) && void 0 !== fZ ? fZ : null;
+        return null !== QZ && void 0 !== QZ && QZ.answer && "error" in QZ.answer ? null : QZ
+      }(ZZ))), [QZ] = (0, aZ.useState)((() => function(ZZ, fZ) {
+        if (null !== fZ && void 0 !== fZ && fZ.answer && "settings" in fZ.answer) return {
+          settings: fZ.answer.settings,
+          cached: !1
+        };
+        const QZ = function(ZZ) {
+          var fZ;
+          if (!ZZ) return null;
+          const QZ = "owner" === ZZ.you.role || "coOwner" === ZZ.you.role;
+          return {
+            visibility: ZZ.visibility,
+            canManage: QZ,
+            whitelist: QZ ? [...null !== (fZ = ZZ.whitelist) && void 0 !== fZ ? fZ : []] : []
+          }
+        }(GZ.c.get("lobbyManage"));
+        if (QZ) return {
+          settings: QZ,
+          cached: !1
+        };
+        const aZ = IZ.get(ZZ),
+          sZ = CZ(),
+          pZ = aZ && null !== sZ && aZ.account === sZ && !aZ.settings.canManage ? aZ.settings : null;
+        return {
+          settings: pZ,
+          cached: null !== pZ
+        }
+      }(ZZ, fZ))), [pZ, rZ] = (0, aZ.useState)(QZ.settings), [gZ, KZ] = (0, aZ.useState)(null === QZ.settings || QZ.cached), [vZ, uZ] = (0, aZ.useState)(!0), qZ = (0, aZ.useRef)(pZ);
+      qZ.current = pZ;
+      const zZ = (0, aZ.useRef)(QZ.cached),
+        hZ = (0, aZ.useRef)(0),
+        oZ = (0, aZ.useRef)(0),
+        nZ = (0, aZ.useRef)(!1),
+        JZ = (0, aZ.useRef)(!0),
+        cZ = (0, aZ.useCallback)(((fZ, QZ) => {
+          zZ.current = !1, null !== QZ && QZ === CZ() && IZ.set(ZZ, {
+            account: QZ,
+            settings: fZ
+          })
+        }), [ZZ]),
+        bZ = (0, aZ.useCallback)((async fZ => {
+          const QZ = ++hZ.current,
+            aZ = CZ(),
+            GZ = await (null !== fZ && void 0 !== fZ ? fZ : sZ.c.getSocialSettings(ZZ));
+          JZ.current && QZ === hZ.current && (uZ(!1), KZ(!1), "error" in GZ ? zZ.current && (zZ.current = !1, IZ.delete(ZZ), qZ.current = null, rZ(null)) : (cZ(GZ.settings, aZ), rZ(GZ.settings)))
+        }), [ZZ, cZ]),
+        AZ = (0, aZ.useCallback)((() => {
+          uZ(!0), bZ()
+        }), [bZ]),
+        WZ = (0, aZ.useCallback)((() => {
+          oZ.current > 0 ? nZ.current = !0 : bZ()
+        }), [bZ]);
+      (0, aZ.useEffect)((() => (JZ.current = !0, NZ.delete(ZZ), uZ(!0), bZ(null === fZ || void 0 === fZ ? void 0 : fZ.response), () => {
+        JZ.current = !1
+      })), [bZ, ZZ, fZ]);
+      const SZ = ZZ => {
+        hZ.current++, zZ.current = !1, uZ(!1), KZ(!1), qZ.current = ZZ, rZ(ZZ)
+      };
+      return {
+        settings: pZ,
+        unconfirmed: gZ,
+        loading: vZ,
+        retry: AZ,
+        refresh: WZ,
+        change: async function(fZ, QZ) {
+          let {
+            quiet: aZ = !1,
+            onAnswer: GZ
+          } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+          const pZ = qZ.current;
+          if (null === pZ) return !1;
+          const rZ = CZ();
+          SZ(QZ(pZ)), oZ.current > 0 && (nZ.current = !0), oZ.current++;
+          const NZ = await sZ.c.setSocialSettings(ZZ, fZ);
+          oZ.current--;
+          const gZ = !("error" in NZ);
+          if (!JZ.current) return gZ;
+          if (null === GZ || void 0 === GZ || GZ(NZ), aZ);
+          else if ("error" in NZ) yZ.k.showMessage({
+            translationKey: NZ.error
+          });
+          else
+            for (const ZZ of NZ.notFound) yZ.k.showMessage({
+              translationKey: "worldSocial:notFound",
+              params: {
+                playerName: ZZ
+              }
+            });
+          if (oZ.current > 0) return gZ;
+          const IZ = nZ.current;
+          return nZ.current = !1, !IZ && "settings" in NZ ? (cZ(NZ.settings, rZ), SZ(NZ.settings)) : (IZ || SZ(pZ), bZ()), gZ
+        }
+      }
+    }
+  },
+  42951: (ZZ, fZ, QZ) => {
+    function aZ(ZZ, fZ) {
+      const QZ = fZ.toLowerCase();
+      for (const aZ of ZZ)
+        if (aZ.toLowerCase() === QZ) return !0;
+      return !1
+    }
+
+    function sZ(ZZ, fZ, QZ) {
+      const sZ = [],
+        GZ = [],
+        pZ = [];
+      for (const yZ of ZZ) !yZ.isError && yZ.name && ("inGame" === yZ.location.status && yZ.location.inLobbyName === fZ || aZ(QZ, yZ.name) ? GZ.push({
+        friend: yZ,
+        place: "here"
+      }) : "offline" === yZ.location.status ? pZ.push({
+        friend: yZ,
+        place: "offline"
+      }) : sZ.push({
+        friend: yZ,
+        place: "online"
+      }));
+      return [...sZ, ...GZ, ...pZ]
+    }
+
+    function GZ(ZZ, fZ, QZ) {
+      const sZ = [],
+        GZ = ZZ.flatMap((ZZ => "here" === ZZ.place ? [ZZ.friend.name] : []));
+      for (const pZ of [...GZ, ...fZ]) aZ(sZ, pZ) || aZ(QZ, pZ) || sZ.push(pZ);
+      return sZ
+    }
+
+    function pZ(ZZ, fZ) {
+      return null === ZZ || void 0 === ZZ || !ZZ.canManage || aZ(ZZ.whitelist, fZ) ? "none" : "whitelist" === ZZ.visibility ? "required" : "quiet"
+    }
+
+    function yZ(ZZ) {
+      if (null === ZZ) return !0;
+      const {
+        visibility: fZ
+      } = ZZ;
+      return "public" === fZ || "unlisted" === fZ || "whitelist" === fZ && ZZ.canManage
+    }
+
+    function rZ(ZZ, fZ, QZ) {
+      if (QZ) {
+        const QZ = fZ.filter((fZ => !aZ(ZZ.whitelist, fZ)));
+        return {
+          ...ZZ,
+          whitelist: [...ZZ.whitelist, ...QZ]
+        }
+      }
+      return {
+        ...ZZ,
+        whitelist: ZZ.whitelist.filter((ZZ => !aZ(fZ, ZZ)))
+      }
+    }
+
+    function NZ(ZZ, fZ) {
+      const QZ = [];
+      for (let aZ = 0; aZ < ZZ.length; aZ += fZ) QZ.push(ZZ.slice(aZ, aZ + fZ));
+      return QZ
+    }
+    QZ.d(fZ, {
+      d: () => yZ,
+      h: () => GZ,
+      l: () => sZ,
+      n: () => aZ,
+      r: () => NZ,
+      t: () => pZ,
+      x: () => rZ
+    })
+  },
+  43255: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => GZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(4573);
+
+    function GZ() {
+      const ZZ = (0, sZ.i)("lobbyLeaderboardInfo");
+      return (0, aZ.useMemo)((() => function(ZZ) {
+        if (null === ZZ) return null;
+        const fZ = Object.entries(ZZ),
+          QZ = fZ.filter((ZZ => {
+            let [, fZ] = ZZ;
+            return void 0 !== fZ
+          }));
+        if (QZ.length === fZ.length) return ZZ;
+        const aZ = Object.fromEntries(QZ),
+          sZ = Object.keys(ZZ).filter((ZZ => !Object.hasOwn(aZ, ZZ)));
+        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${sZ.join(", ")}`), aZ
+      }(ZZ)), [ZZ])
+    }
+  },
+  8518: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      B: () => NZ,
+      d: () => pZ,
+      e: () => sZ,
+      g: () => IZ,
+      i: () => CZ,
+      j: () => qZ,
+      m: () => rZ,
+      n: () => aZ,
+      p: () => KZ,
+      q: () => vZ,
+      s: () => uZ,
+      w: () => GZ,
+      x: () => yZ
+    });
+    const aZ = ["public", "unlisted", "private"],
+      sZ = {
+        public: "Public",
+        unlisted: "Unlisted",
+        private: "Private"
+      },
+      GZ = 20,
+      pZ = {
+        adminLocked: "Lobby was locked by a Bloxd admin.",
+        banned: "Banned from lobby.",
+        private: "Lobby was locked by owner.",
+        notWhitelisted: "Only players on this world's whitelist can join."
+      },
+      yZ = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
+      rZ = ["default", "customSchematic"],
+      NZ = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
+      gZ = ["survival", "peaceful", "creative"],
+      IZ = ["default", "flat", "twoDimensions", "skyGrid"],
+      CZ = ["dayNight", "fallDamage", "survivalGuns"],
+      KZ = {
+        defaultGamemode: "survival",
+        mapType: "default",
+        plugins: {
+          dayNight: !0,
+          fallDamage: !1,
+          survivalGuns: !1
+        }
+      };
+
+    function vZ(ZZ) {
+      return gZ.includes(ZZ)
+    }
+
+    function uZ(ZZ) {
+      return IZ.includes(ZZ)
+    }
+    const qZ = ["global", "perLobby", "none"]
+  }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

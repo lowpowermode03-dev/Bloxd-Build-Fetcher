@@ -1363,7 +1363,7 @@
   }
 
   .RankedStandings .RankedStanding {
-    font-size: 1.1rem;
+    font-size: max(1.1rem, 10px);
     height: 1.6rem
   }
 }

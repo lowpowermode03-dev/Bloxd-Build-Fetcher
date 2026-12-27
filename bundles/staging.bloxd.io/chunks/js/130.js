@@ -1,368 +1,368 @@
 export const id = 130;
 export const ids = [130];
 export const modules = {
-  10399: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => it,
-      h: () => Wt,
-      i: () => Zt,
-      k: () => Mt,
-      m: () => ft
+  10621: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => uZ,
+      e: () => qZ,
+      h: () => oZ,
+      i: () => vZ,
+      j: () => zZ
     });
-    var kt = Bt(1313),
-      St = Bt.n(kt),
-      Nt = Bt(1452),
-      gt = Bt(2625),
-      Lt = Bt(1815),
-      Yt = Bt(4343),
-      Dt = Bt(2532),
-      dt = Bt(10406),
-      xt = Bt(10409),
-      nt = Bt(10414),
-      Ut = Bt(1338);
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(1509),
+      pZ = QZ(2696),
+      yZ = QZ(1829),
+      rZ = QZ(4500),
+      NZ = QZ(2593),
+      gZ = QZ(10630),
+      IZ = QZ(10635),
+      CZ = QZ(10638),
+      KZ = QZ(1395);
 
-    function Mt(tt) {
-      var rt;
+    function vZ(ZZ) {
+      var fZ;
       let {
-        report: Bt,
-        group: kt
-      } = tt;
-      const St = null === (rt = Bt.teamLabels) || void 0 === rt ? void 0 : rt[kt.team];
-      return (0, Ut.jsxs)("span", {
+        report: QZ,
+        group: aZ
+      } = ZZ;
+      const sZ = null === (fZ = QZ.teamLabels) || void 0 === fZ ? void 0 : fZ[aZ.team];
+      return (0, KZ.jsxs)("span", {
         className: "PostMatchTeamName SmallTextBold",
         style: {
-          "--teamColour": null === kt.colour ? void 0 : (0, nt.e)(kt.colour)
+          "--teamColour": null === aZ.colour ? void 0 : (0, CZ.b)(aZ.colour)
         },
-        children: [void 0 !== St && (0, Ut.jsx)(Dt.c, {
-          text: St
-        }), void 0 === St && kt.team]
+        children: [void 0 !== sZ && (0, KZ.jsx)(NZ.c, {
+          text: sZ
+        }), void 0 === sZ && aZ.team]
       })
     }
 
-    function it(tt) {
+    function uZ(ZZ) {
       let {
-        row: rt
-      } = tt;
+        row: fZ
+      } = ZZ;
       const {
-        t: Bt
-      } = (0, Nt.B)();
-      return rt.isMvp || rt.isSvp ? (0, Ut.jsx)("span", {
-        className: St()("PostMatchTag", rt.isMvp ? "Tag-mvp" : "Tag-svp"),
-        children: Bt(rt.isMvp ? "postMatch:mvp" : "postMatch:svp")
+        t: QZ
+      } = (0, GZ.J)();
+      return fZ.isMvp || fZ.isSvp ? (0, KZ.jsx)("span", {
+        className: sZ()("PostMatchTag", fZ.isMvp ? "Tag-mvp" : "Tag-svp"),
+        children: QZ(fZ.isMvp ? "postMatch:mvp" : "postMatch:svp")
       }) : null
     }
 
-    function Wt(tt) {
+    function qZ(ZZ) {
       let {
-        row: rt
-      } = tt;
+        row: fZ
+      } = ZZ;
       const {
-        t: Bt
-      } = (0, Nt.B)();
-      return !0 !== rt.left ? null : (0, Ut.jsx)("span", {
+        t: QZ
+      } = (0, GZ.J)();
+      return !0 !== fZ.left ? null : (0, KZ.jsx)("span", {
         className: "PostMatchTag Tag-left",
-        children: Bt("postMatch:left")
+        children: QZ("postMatch:left")
       })
     }
 
-    function ft(tt) {
+    function zZ(ZZ) {
       let {
-        row: rt
-      } = tt;
+        row: fZ
+      } = ZZ;
       const {
-        t: Bt
-      } = (0, Nt.B)();
-      return rt.isViewer ? (0, Ut.jsx)("span", {
+        t: QZ
+      } = (0, GZ.J)();
+      return fZ.isViewer ? (0, KZ.jsx)("span", {
         className: "PostMatchTag Tag-you",
-        children: Bt("postMatch:you")
+        children: QZ("postMatch:you")
       }) : null
     }
-    const Kt = 6;
+    const hZ = 6;
 
-    function Zt(tt) {
+    function oZ(ZZ) {
       let {
-        view: rt,
-        lobbyOutfits: Bt
-      } = tt;
-      const kt = rt.groups.flatMap((tt => {
-        if (rt.report.teams || tt.rows.length <= Kt) return [{
-          key: tt.team,
-          group: tt
+        view: fZ,
+        lobbyOutfits: QZ
+      } = ZZ;
+      const aZ = fZ.groups.flatMap((ZZ => {
+        if (fZ.report.teams || ZZ.rows.length <= hZ) return [{
+          key: ZZ.team,
+          group: ZZ
         }];
-        const Bt = Math.ceil(tt.rows.length / 2);
+        const QZ = Math.ceil(ZZ.rows.length / 2);
         return [{
-          key: `${tt.team}-1`,
+          key: `${ZZ.team}-1`,
           group: {
-            ...tt,
-            rows: tt.rows.slice(0, Bt)
+            ...ZZ,
+            rows: ZZ.rows.slice(0, QZ)
           }
         }, {
-          key: `${tt.team}-2`,
+          key: `${ZZ.team}-2`,
           group: {
-            ...tt,
-            rows: tt.rows.slice(Bt)
+            ...ZZ,
+            rows: ZZ.rows.slice(QZ)
           }
         }]
       }));
-      return (0, Ut.jsx)("div", {
-        className: St()("PostMatchScoreboard", {
-          SingleTable: 1 === kt.length
+      return (0, KZ.jsx)("div", {
+        className: sZ()("PostMatchScoreboard", {
+          SingleTable: 1 === aZ.length
         }),
-        children: kt.map((tt => (0, Ut.jsx)(Xt, {
-          view: rt,
-          group: tt.group,
-          lobbyOutfits: Bt
-        }, tt.key)))
+        children: aZ.map((ZZ => (0, KZ.jsx)(nZ, {
+          view: fZ,
+          group: ZZ.group,
+          lobbyOutfits: QZ
+        }, ZZ.key)))
       })
     }
 
-    function Xt(tt) {
-      var rt;
+    function nZ(ZZ) {
+      var fZ;
       let {
-        view: Bt,
-        group: kt,
-        lobbyOutfits: Dt
-      } = tt;
+        view: QZ,
+        group: aZ,
+        lobbyOutfits: NZ
+      } = ZZ;
       const {
-        t: nt
-      } = (0, Nt.B)(), Kt = (0, gt.d)("players", dt.d), Zt = Dt ? Kt : dt.d, {
-        columns: Xt
-      } = Bt.report, Qt = !Bt.report.teams;
-      return (0, Ut.jsxs)("table", {
-        className: St()("PostMatchTable", {
-          Won: kt.won
+        t: CZ
+      } = (0, GZ.J)(), hZ = (0, pZ.d)("players", gZ.b), oZ = NZ ? hZ : gZ.b, {
+        columns: nZ
+      } = QZ.report, JZ = !QZ.report.teams;
+      return (0, KZ.jsxs)("table", {
+        className: sZ()("PostMatchTable", {
+          Won: aZ.won
         }),
         style: {
-          "--teamColour": null !== (rt = kt.colour) && void 0 !== rt ? rt : void 0
+          "--teamColour": null !== (fZ = aZ.colour) && void 0 !== fZ ? fZ : void 0
         },
-        children: [(0, Ut.jsx)("thead", {
-          children: (0, Ut.jsxs)("tr", {
-            children: [(0, Ut.jsxs)("th", {
+        children: [(0, KZ.jsx)("thead", {
+          children: (0, KZ.jsxs)("tr", {
+            children: [(0, KZ.jsxs)("th", {
               className: "PostMatchTableName",
-              children: [Qt && nt("postMatch:player"), !Qt && (0, Ut.jsxs)("span", {
+              children: [JZ && CZ("postMatch:player"), !JZ && (0, KZ.jsxs)("span", {
                 className: "PostMatchTableTeam",
-                children: [(0, Ut.jsx)(Mt, {
-                  report: Bt.report,
-                  group: kt
-                }), kt.won && (0, Ut.jsx)(Lt.b, {
+                children: [(0, KZ.jsx)(vZ, {
+                  report: QZ.report,
+                  group: aZ
+                }), aZ.won && (0, KZ.jsx)(yZ.d, {
                   name: "trophy"
                 })]
               })]
-            }), Xt.map((tt => (0, Ut.jsx)("th", {
-              children: (0, Ut.jsx)(xt.d, {
-                column: tt
+            }), nZ.map((ZZ => (0, KZ.jsx)("th", {
+              children: (0, KZ.jsx)(IZ.b, {
+                column: ZZ
               })
-            }, tt.key)))]
+            }, ZZ.key)))]
           })
-        }), (0, Ut.jsx)("tbody", {
-          children: kt.rows.map((tt => {
-            const rt = (0, dt.v)(tt, Zt.byId);
-            return (0, Ut.jsxs)("tr", {
-              className: St()({
-                IsLocal: tt.isLocal,
-                Won: tt.won,
-                Left: !0 === tt.left
+        }), (0, KZ.jsx)("tbody", {
+          children: aZ.rows.map((ZZ => {
+            const fZ = (0, gZ.n)(ZZ, oZ.byId);
+            return (0, KZ.jsxs)("tr", {
+              className: sZ()({
+                IsLocal: ZZ.isLocal,
+                Won: ZZ.won,
+                Left: !0 === ZZ.left
               }),
-              children: [(0, Ut.jsx)("td", {
+              children: [(0, KZ.jsx)("td", {
                 className: "PostMatchTableName",
-                children: (0, Ut.jsxs)("div", {
+                children: (0, KZ.jsxs)("div", {
                   className: "PostMatchTablePlayer",
-                  children: [Qt && (0, Ut.jsx)("span", {
+                  children: [JZ && (0, KZ.jsx)("span", {
                     className: "PostMatchTablePlace",
-                    children: (0, dt.r)(tt)
-                  }), (0, Ut.jsx)("span", {
+                    children: (0, gZ.l)(ZZ)
+                  }), (0, KZ.jsx)("span", {
                     className: "PostMatchTableAvatar",
-                    children: rt && (0, Ut.jsx)(Yt.c, {
-                      cosmetics: rt
+                    children: fZ && (0, KZ.jsx)(rZ.d, {
+                      cosmetics: fZ
                     })
-                  }), (0, Ut.jsx)("span", {
+                  }), (0, KZ.jsx)("span", {
                     className: "PostMatchTablePlayerName",
-                    children: tt.name
-                  }), (0, Ut.jsx)(ft, {
-                    row: tt
-                  }), (0, Ut.jsx)(it, {
-                    row: tt
-                  }), (0, Ut.jsx)(Wt, {
-                    row: tt
+                    children: ZZ.name
+                  }), (0, KZ.jsx)(zZ, {
+                    row: ZZ
+                  }), (0, KZ.jsx)(uZ, {
+                    row: ZZ
+                  }), (0, KZ.jsx)(qZ, {
+                    row: ZZ
                   })]
                 })
-              }), Xt.map((rt => {
-                var Bt;
-                return (0, Ut.jsx)("td", {
-                  children: null !== (Bt = tt.stats[rt.key]) && void 0 !== Bt ? Bt : 0
-                }, rt.key)
+              }), nZ.map((fZ => {
+                var QZ;
+                return (0, KZ.jsx)("td", {
+                  children: null !== (QZ = ZZ.stats[fZ.key]) && void 0 !== QZ ? QZ : 0
+                }, fZ.key)
               }))]
-            }, tt.index)
+            }, ZZ.index)
           }))
         })]
       })
     }
   },
-  10409: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => Yt
+  10635: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => rZ
     });
-    var kt = Bt(1815),
-      St = Bt(2755),
-      Nt = Bt(2532),
-      gt = Bt(1338);
+    var aZ = QZ(1829),
+      sZ = QZ(2820),
+      GZ = QZ(2593),
+      pZ = QZ(1395);
 
-    function Lt(tt) {
+    function yZ(ZZ) {
       let {
-        column: rt
-      } = tt;
-      const Bt = rt.icon;
-      return void 0 === Bt ? null : "item" in Bt ? (0, gt.jsx)("span", {
+        column: fZ
+      } = ZZ;
+      const QZ = fZ.icon;
+      return void 0 === QZ ? null : "item" in QZ ? (0, pZ.jsx)("span", {
         className: "PostMatchStatIcon PostMatchItemIcon",
-        children: (0, gt.jsx)(St.e, {
-          itemName: Bt.item,
+        children: (0, pZ.jsx)(sZ.d, {
+          itemName: QZ.item,
           amount: 0
         })
-      }) : (0, gt.jsx)(kt.b, {
+      }) : (0, pZ.jsx)(aZ.d, {
         className: "PostMatchStatIcon",
-        name: Bt.icon
+        name: QZ.icon
       })
     }
 
-    function Yt(tt) {
+    function rZ(ZZ) {
       let {
-        column: rt
-      } = tt;
-      return (0, gt.jsxs)("span", {
+        column: fZ
+      } = ZZ;
+      return (0, pZ.jsxs)("span", {
         className: "PostMatchStatLabel",
-        children: [(0, gt.jsx)(Lt, {
-          column: rt
-        }), (0, gt.jsx)("span", {
+        children: [(0, pZ.jsx)(yZ, {
+          column: fZ
+        }), (0, pZ.jsx)("span", {
           className: "PostMatchStatName",
-          children: (0, gt.jsx)(Nt.c, {
-            text: rt.label
+          children: (0, pZ.jsx)(GZ.c, {
+            text: fZ.label
           })
         })]
       })
     }
   },
-  10394: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => Wt,
-      f: () => ft
+  10618: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => qZ,
+      f: () => zZ
     });
-    var kt = Bt(10399),
-      St = Bt(69),
-      Nt = Bt(1313),
-      gt = Bt.n(Nt),
-      Lt = Bt(2625),
-      Yt = Bt(1815),
-      Dt = Bt(4343),
-      dt = Bt(2532),
-      xt = Bt(10406),
-      nt = Bt(10409),
-      Ut = Bt(7197),
-      Mt = Bt(1338);
+    var aZ = QZ(10621),
+      sZ = QZ(74),
+      GZ = QZ(1360),
+      pZ = QZ.n(GZ),
+      yZ = QZ(2696),
+      rZ = QZ(1829),
+      NZ = QZ(4500),
+      gZ = QZ(2593),
+      IZ = QZ(10630),
+      CZ = QZ(10635),
+      KZ = QZ(2269),
+      vZ = QZ(1395);
 
-    function it(tt) {
+    function uZ(ZZ) {
       let {
-        view: rt,
-        lobbyOutfits: Bt
-      } = tt;
-      const Nt = (0, Lt.d)("players", xt.d),
-        it = Bt ? Nt : xt.d,
-        Wt = rt.advanced,
-        [ft, Kt] = (0, St.useState)((() => new Set)),
-        Zt = rt.groups.flatMap((tt => tt.rows)),
-        Xt = (0, St.useRef)(null),
+        view: fZ,
+        lobbyOutfits: QZ
+      } = ZZ;
+      const GZ = (0, yZ.d)("players", IZ.b),
+        uZ = QZ ? GZ : IZ.b,
+        qZ = fZ.advanced,
+        [zZ, hZ] = (0, sZ.useState)((() => new Set)),
+        oZ = fZ.groups.flatMap((ZZ => ZZ.rows)),
+        nZ = (0, sZ.useRef)(null),
         {
-          after: Qt
-        } = (0, Ut.g)(Xt, "x");
-      return (0, Mt.jsx)("div", {
-        ref: Xt,
-        className: gt()("PostMatchAdvanced", {
-          MoreRight: Qt
+          after: JZ
+        } = (0, KZ.k)(nZ, "x");
+      return (0, vZ.jsx)("div", {
+        ref: nZ,
+        className: pZ()("PostMatchAdvanced", {
+          MoreRight: JZ
         }),
-        children: (0, Mt.jsxs)("table", {
+        children: (0, vZ.jsxs)("table", {
           className: "PostMatchAdvancedTable",
-          children: [(0, Mt.jsx)("thead", {
-            children: (0, Mt.jsxs)("tr", {
-              children: [(0, Mt.jsx)("th", {
+          children: [(0, vZ.jsx)("thead", {
+            children: (0, vZ.jsxs)("tr", {
+              children: [(0, vZ.jsx)("th", {
                 className: "PostMatchAdvancedCorner"
-              }), Zt.map((tt => {
-                var rt;
-                const Bt = (0, xt.v)(tt, it.byId);
-                return (0, Mt.jsxs)("th", {
-                  className: gt()("PostMatchAdvancedPlayer", {
-                    IsLocal: tt.isLocal,
-                    Left: !0 === tt.left
+              }), oZ.map((ZZ => {
+                var fZ;
+                const QZ = (0, IZ.n)(ZZ, uZ.byId);
+                return (0, vZ.jsxs)("th", {
+                  className: pZ()("PostMatchAdvancedPlayer", {
+                    IsLocal: ZZ.isLocal,
+                    Left: !0 === ZZ.left
                   }),
                   style: {
-                    "--teamColour": null !== (rt = tt.colour) && void 0 !== rt ? rt : void 0
+                    "--teamColour": null !== (fZ = ZZ.colour) && void 0 !== fZ ? fZ : void 0
                   },
-                  children: [(0, Mt.jsx)("span", {
+                  children: [(0, vZ.jsx)("span", {
                     className: "PostMatchAdvancedAvatar",
-                    children: Bt && (0, Mt.jsx)(Dt.c, {
-                      cosmetics: Bt
+                    children: QZ && (0, vZ.jsx)(NZ.d, {
+                      cosmetics: QZ
                     })
-                  }), (0, Mt.jsx)("span", {
+                  }), (0, vZ.jsx)("span", {
                     className: "PostMatchAdvancedName",
-                    children: tt.name
-                  }), (0, Mt.jsx)(kt.m, {
-                    row: tt
-                  }), (0, Mt.jsx)(kt.e, {
-                    row: tt
-                  }), (0, Mt.jsx)(kt.h, {
-                    row: tt
+                    children: ZZ.name
+                  }), (0, vZ.jsx)(aZ.j, {
+                    row: ZZ
+                  }), (0, vZ.jsx)(aZ.b, {
+                    row: ZZ
+                  }), (0, vZ.jsx)(aZ.e, {
+                    row: ZZ
                   })]
-                }, tt.index)
+                }, ZZ.index)
               }))]
             })
-          }), (0, Mt.jsx)("tbody", {
-            children: Wt.map((tt => {
-              const rt = ft.has(tt.key);
-              return (0, Mt.jsxs)(St.Fragment, {
-                children: [(0, Mt.jsx)("tr", {
+          }), (0, vZ.jsx)("tbody", {
+            children: qZ.map((ZZ => {
+              const fZ = zZ.has(ZZ.key);
+              return (0, vZ.jsxs)(sZ.Fragment, {
+                children: [(0, vZ.jsx)("tr", {
                   className: "PostMatchAdvancedSection",
-                  children: (0, Mt.jsx)("th", {
-                    colSpan: Zt.length + 1,
-                    children: (0, Mt.jsxs)("button", {
+                  children: (0, vZ.jsx)("th", {
+                    colSpan: oZ.length + 1,
+                    children: (0, vZ.jsxs)("button", {
                       type: "button",
                       className: "PostMatchAdvancedSectionToggle SmallTextBold",
-                      "aria-expanded": !rt,
+                      "aria-expanded": !fZ,
                       onClick: () => {
-                        const Bt = new Set(ft);
-                        rt ? Bt.delete(tt.key) : Bt.add(tt.key), Kt(Bt)
+                        const QZ = new Set(zZ);
+                        fZ ? QZ.delete(ZZ.key) : QZ.add(ZZ.key), hZ(QZ)
                       },
-                      children: [(0, Mt.jsx)(Yt.b, {
+                      children: [(0, vZ.jsx)(rZ.d, {
                         name: "angle-down",
-                        className: gt()("PostMatchAdvancedChevron", {
-                          Folded: rt
+                        className: pZ()("PostMatchAdvancedChevron", {
+                          Folded: fZ
                         })
-                      }), (0, Mt.jsx)(dt.c, {
-                        text: tt.label
+                      }), (0, vZ.jsx)(gZ.c, {
+                        text: ZZ.label
                       })]
                     })
                   })
-                }), !rt && tt.columns.map((tt => (0, Mt.jsxs)("tr", {
-                  children: [(0, Mt.jsx)("th", {
+                }), !fZ && ZZ.columns.map((ZZ => (0, vZ.jsxs)("tr", {
+                  children: [(0, vZ.jsx)("th", {
                     className: "PostMatchAdvancedStat",
-                    children: (0, Mt.jsx)(nt.d, {
-                      column: tt
+                    children: (0, vZ.jsx)(CZ.b, {
+                      column: ZZ
                     })
-                  }), Zt.map((rt => {
-                    var Bt;
-                    return (0, Mt.jsx)("td", {
-                      className: gt()({
-                        IsLocal: rt.isLocal,
-                        Left: !0 === rt.left
+                  }), oZ.map((fZ => {
+                    var QZ;
+                    return (0, vZ.jsx)("td", {
+                      className: pZ()({
+                        IsLocal: fZ.isLocal,
+                        Left: !0 === fZ.left
                       }),
-                      children: (null !== (Bt = rt.stats[tt.key]) && void 0 !== Bt ? Bt : 0).toLocaleString()
-                    }, rt.index)
+                      children: (null !== (QZ = fZ.stats[ZZ.key]) && void 0 !== QZ ? QZ : 0).toLocaleString()
+                    }, fZ.index)
                   }))]
-                }, tt.key)))]
-              }, tt.key)
+                }, ZZ.key)))]
+              }, ZZ.key)
             }))
           })]
         })
       })
     }
-    const Wt = {
+    const qZ = {
       victory: "postMatch:victory",
       defeat: "postMatch:defeat",
       draw: "postMatch:draw",
@@ -370,99 +370,99 @@ export const modules = {
       over: "postMatch:matchOver"
     };
 
-    function ft(tt) {
+    function zZ(ZZ) {
       let {
-        report: rt,
-        view: Bt,
-        advancedOpen: St,
-        lobbyOutfits: Nt = !0
-      } = tt;
-      return (0, Mt.jsxs)("div", {
+        report: fZ,
+        view: QZ,
+        advancedOpen: sZ,
+        lobbyOutfits: GZ = !0
+      } = ZZ;
+      return (0, vZ.jsxs)("div", {
         className: "PostMatchBody",
-        children: [St && (0, Mt.jsx)(it, {
-          view: Bt,
-          lobbyOutfits: Nt
-        }), !St && rt.columns.length > 0 && (0, Mt.jsx)(kt.i, {
-          view: Bt,
-          lobbyOutfits: Nt
+        children: [sZ && (0, vZ.jsx)(uZ, {
+          view: QZ,
+          lobbyOutfits: GZ
+        }), !sZ && fZ.columns.length > 0 && (0, vZ.jsx)(aZ.h, {
+          view: QZ,
+          lobbyOutfits: GZ
         })]
       })
     }
   },
-  10406: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      C: () => gt,
-      d: () => xt,
-      g: () => Wt,
-      i: () => nt,
-      m: () => Lt,
-      p: () => Dt,
-      r: () => dt,
-      v: () => Ut,
-      x: () => ft,
-      y: () => it
+  10630: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => IZ,
+      d: () => qZ,
+      f: () => CZ,
+      g: () => yZ,
+      h: () => NZ,
+      l: () => gZ,
+      n: () => KZ,
+      o: () => zZ,
+      q: () => uZ,
+      s: () => pZ
     });
-    var kt = Bt(155),
-      St = Bt(7341);
-    const Nt = 4;
+    var aZ = QZ(167),
+      sZ = QZ(7618);
+    const GZ = 4;
 
-    function gt(tt) {
-      return Math.min(tt.winners.length, Nt)
+    function pZ(ZZ) {
+      return Math.min(ZZ.winners.length, GZ)
     }
 
-    function Lt(tt, rt) {
-      var Bt;
-      let St = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Nt = new Set(tt.winnerIndices),
-        gt = new Set(tt.svpIndices),
-        Lt = tt.players.map(((Bt, Lt) => {
-          var Yt;
+    function yZ(ZZ, fZ) {
+      var QZ;
+      let sZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const GZ = new Set(ZZ.winnerIndices),
+        pZ = new Set(ZZ.svpIndices),
+        yZ = ZZ.players.map(((QZ, yZ) => {
+          var rZ;
           return {
-            ...Bt,
-            index: Lt,
-            isLocal: null !== rt && Bt.id === rt,
-            isViewer: null !== St && St !== rt && Bt.id === St,
-            won: Nt.has(Lt),
-            isMvp: tt.mvpIndex === Lt,
-            isSvp: gt.has(Lt),
-            colour: tt.teams && null !== Bt.team && null !== (Yt = (0, kt.bb)(Bt.team)) && void 0 !== Yt ? Yt : null
+            ...QZ,
+            index: yZ,
+            isLocal: null !== fZ && QZ.id === fZ,
+            isViewer: null !== sZ && sZ !== fZ && QZ.id === sZ,
+            won: GZ.has(yZ),
+            isMvp: ZZ.mvpIndex === yZ,
+            isSvp: pZ.has(yZ),
+            colour: ZZ.teams && null !== QZ.team && null !== (rZ = (0, aZ.mb)(QZ.team)) && void 0 !== rZ ? rZ : null
           }
         })),
-        Dt = null !== (Bt = Lt.find((tt => tt.isLocal))) && void 0 !== Bt ? Bt : null,
-        dt = tt.teams ? function(tt) {
-          const rt = new Map;
-          for (const kt of tt) {
-            var Bt;
-            const tt = null !== (Bt = kt.team) && void 0 !== Bt ? Bt : "";
-            let St = rt.get(tt);
-            void 0 === St && (St = {
-              team: tt,
-              colour: kt.colour,
+        NZ = null !== (QZ = yZ.find((ZZ => ZZ.isLocal))) && void 0 !== QZ ? QZ : null,
+        gZ = ZZ.teams ? function(ZZ) {
+          const fZ = new Map;
+          for (const aZ of ZZ) {
+            var QZ;
+            const ZZ = null !== (QZ = aZ.team) && void 0 !== QZ ? QZ : "";
+            let sZ = fZ.get(ZZ);
+            void 0 === sZ && (sZ = {
+              team: ZZ,
+              colour: aZ.colour,
               won: !1,
               rows: []
-            }, rt.set(tt, St)), St.won ||= kt.won, St.rows.push(kt)
+            }, fZ.set(ZZ, sZ)), sZ.won ||= aZ.won, sZ.rows.push(aZ)
           }
-          return [...rt.values()]
-        }(Lt) : [{
+          return [...fZ.values()]
+        }(yZ) : [{
           team: "",
           colour: null,
           won: !1,
-          rows: Lt
+          rows: yZ
         }];
       return {
-        report: tt,
-        result: Yt(tt, Dt),
-        rows: Lt,
-        local: Dt,
-        groups: dt,
-        winners: Lt.filter((tt => tt.won && !0 !== tt.left)),
-        winningGroup: tt.teams ? dt.find((tt => tt.won)) : void 0,
-        advanced: Mt(tt, Lt)
+        report: ZZ,
+        result: rZ(ZZ, NZ),
+        rows: yZ,
+        local: NZ,
+        groups: gZ,
+        winners: yZ.filter((ZZ => ZZ.won && !0 !== ZZ.left)),
+        winningGroup: ZZ.teams ? gZ.find((ZZ => ZZ.won)) : void 0,
+        advanced: vZ(ZZ, yZ)
       }
     }
 
-    function Yt(tt, rt) {
-      switch (tt.outcome) {
+    function rZ(ZZ, fZ) {
+      switch (ZZ.outcome) {
         case "coop":
           return "coop";
         case "draw":
@@ -470,108 +470,108 @@ export const modules = {
         case "noWinner":
           return "over";
         case "teamWin":
-          return null === rt ? "over" : rt.won ? "victory" : "defeat"
+          return null === fZ ? "over" : fZ.won ? "victory" : "defeat"
       }
     }
 
-    function Dt(tt) {
-      return tt.players.some((tt => null !== tt.place))
+    function NZ(ZZ) {
+      return ZZ.players.some((ZZ => null !== ZZ.place))
     }
 
-    function dt(tt) {
-      var rt;
-      return !0 === tt.left ? tt.index + 1 : null !== (rt = tt.place) && void 0 !== rt ? rt : tt.index + 1
+    function gZ(ZZ) {
+      var fZ;
+      return !0 === ZZ.left ? ZZ.index + 1 : null !== (fZ = ZZ.place) && void 0 !== fZ ? fZ : ZZ.index + 1
     }
-    const xt = {
+    const IZ = {
       ids: [],
       byId: {},
       localId: null
     };
 
-    function nt(tt, rt) {
-      var Bt, kt;
-      const Nt = null === (Bt = rt[tt.id]) || void 0 === Bt ? void 0 : Bt.cosmetics;
-      return Nt ? Object.entries((0, St.n)(Nt)) : null !== (kt = tt.cosmetics) && void 0 !== kt ? kt : []
+    function CZ(ZZ, fZ) {
+      var QZ, aZ;
+      const GZ = null === (QZ = fZ[ZZ.id]) || void 0 === QZ ? void 0 : QZ.cosmetics;
+      return GZ ? Object.entries((0, sZ.m)(GZ)) : null !== (aZ = ZZ.cosmetics) && void 0 !== aZ ? aZ : []
     }
 
-    function Ut(tt, rt) {
-      var Bt;
-      const kt = null === (Bt = rt[tt.id]) || void 0 === Bt ? void 0 : Bt.cosmetics;
-      return kt || (void 0 !== tt.cosmetics ? Object.fromEntries(tt.cosmetics) : void 0)
+    function KZ(ZZ, fZ) {
+      var QZ;
+      const aZ = null === (QZ = fZ[ZZ.id]) || void 0 === QZ ? void 0 : QZ.cosmetics;
+      return aZ || (void 0 !== ZZ.cosmetics ? Object.fromEntries(ZZ.cosmetics) : void 0)
     }
 
-    function Mt(tt, rt) {
-      return tt.advanced.map((tt => ({
-        ...tt,
-        columns: tt.columns.filter((tt => rt.some((rt => {
-          var Bt;
-          return 0 !== (null !== (Bt = rt.stats[tt.key]) && void 0 !== Bt ? Bt : 0)
+    function vZ(ZZ, fZ) {
+      return ZZ.advanced.map((ZZ => ({
+        ...ZZ,
+        columns: ZZ.columns.filter((ZZ => fZ.some((fZ => {
+          var QZ;
+          return 0 !== (null !== (QZ = fZ.stats[ZZ.key]) && void 0 !== QZ ? QZ : 0)
         }))))
-      }))).filter((tt => tt.columns.length > 0))
+      }))).filter((ZZ => ZZ.columns.length > 0))
     }
 
-    function it(tt) {
-      var rt;
-      const Bt = null === (rt = tt.winningGroup) || void 0 === rt ? void 0 : rt.rows;
-      return tt.groups.every((tt => 1 === tt.rows.length)) && 1 === (null === Bt || void 0 === Bt ? void 0 : Bt.length) && !0 !== Bt[0].left ? Bt[0] : void 0
+    function uZ(ZZ) {
+      var fZ;
+      const QZ = null === (fZ = ZZ.winningGroup) || void 0 === fZ ? void 0 : fZ.rows;
+      return ZZ.groups.every((ZZ => 1 === ZZ.rows.length)) && 1 === (null === QZ || void 0 === QZ ? void 0 : QZ.length) && !0 !== QZ[0].left ? QZ[0] : void 0
     }
-    const Wt = 3e3;
+    const qZ = 3e3;
 
-    function ft(tt) {
-      return "coop" !== tt.outcome
+    function zZ(ZZ) {
+      return "coop" !== ZZ.outcome
     }
   },
-  10414: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => Yt,
-      h: () => Dt
+  10638: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => rZ,
+      e: () => NZ
     });
-    var kt = Bt(8120);
-    const St = "#35436e",
-      Nt = 3,
-      gt = "#35436e",
-      Lt = 4.5;
+    var aZ = QZ(8405);
+    const sZ = "#35436e",
+      GZ = 3,
+      pZ = "#35436e",
+      yZ = 4.5;
 
-    function Yt(tt) {
-      return dt(tt, St, Nt)
+    function rZ(ZZ) {
+      return gZ(ZZ, sZ, GZ)
     }
 
-    function Dt(tt) {
-      return dt(tt, gt, Lt)
+    function NZ(ZZ) {
+      return gZ(ZZ, pZ, yZ)
     }
 
-    function dt(tt, rt, Bt) {
-      const St = xt((0, kt.c)(rt)),
-        Nt = tt => {
-          return rt = xt(tt), kt = St, (Math.max(rt, kt) + .05) / (Math.min(rt, kt) + .05) >= Bt;
-          var rt, kt
+    function gZ(ZZ, fZ, QZ) {
+      const sZ = IZ((0, aZ.b)(fZ)),
+        GZ = ZZ => {
+          return fZ = IZ(ZZ), aZ = sZ, (Math.max(fZ, aZ) + .05) / (Math.min(fZ, aZ) + .05) >= QZ;
+          var fZ, aZ
         },
-        gt = (0, kt.c)(tt);
-      if (Nt(gt)) return tt;
-      for (let Lt = 5; Lt < 100; Lt += 5) {
-        const tt = (0, kt.c)((0, kt.g)(gt.map((tt => tt + (255 - tt) * Lt / 100))));
-        if (Nt(tt)) return (0, kt.g)(tt)
+        pZ = (0, aZ.b)(ZZ);
+      if (GZ(pZ)) return ZZ;
+      for (let yZ = 5; yZ < 100; yZ += 5) {
+        const ZZ = (0, aZ.b)((0, aZ.d)(pZ.map((ZZ => ZZ + (255 - ZZ) * yZ / 100))));
+        if (GZ(ZZ)) return (0, aZ.d)(ZZ)
       }
       return "#ffffff"
     }
 
-    function xt(tt) {
-      const [rt, Bt, kt] = tt.map((tt => {
-        const rt = tt / 255;
-        return rt <= .03928 ? rt / 12.92 : ((rt + .055) / 1.055) ** 2.4
+    function IZ(ZZ) {
+      const [fZ, QZ, aZ] = ZZ.map((ZZ => {
+        const fZ = ZZ / 255;
+        return fZ <= .03928 ? fZ / 12.92 : ((fZ + .055) / 1.055) ** 2.4
       }));
-      return .2126 * rt + .7152 * Bt + .0722 * kt
+      return .2126 * fZ + .7152 * QZ + .0722 * aZ
     }
   },
-  10447: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => gt,
-      e: () => Nt
+  10671: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => pZ,
+      d: () => GZ
     });
-    var kt = Bt(10429);
-    let St = {
+    var aZ = QZ(10648);
+    let sZ = {
       open: async () => {
-        throw new Error(kt.c.viewerLoadFailed.text)
+        throw new Error(aZ.e.viewerLoadFailed.text)
       },
       replayKey: () => (console.warn("No game client has loaded to save a replay from"), null),
       encode: async () => null,
@@ -579,25 +579,25 @@ export const modules = {
       markSaved: () => {}
     };
 
-    function Nt(tt) {
-      St = tt
+    function GZ(ZZ) {
+      sZ = ZZ
     }
 
-    function gt() {
-      return St
+    function pZ() {
+      return sZ
     }
   },
-  10429: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => gt,
-      f: () => Dt,
-      h: () => dt,
-      i: () => Yt
+  10648: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => pZ,
+      i: () => NZ,
+      l: () => gZ,
+      n: () => rZ
     });
-    var kt = Bt(19);
-    const St = 1500,
-      Nt = 1e3,
-      gt = {
+    var aZ = QZ(23);
+    const sZ = 1500,
+      GZ = 1e3,
+      pZ = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -706,39 +706,39 @@ export const modules = {
           type: "Error"
         }
       },
-      Lt = new Set(Object.values(gt).filter((tt => "Error" === tt.type)).map((tt => tt.text)));
+      yZ = new Set(Object.values(pZ).filter((ZZ => "Error" === ZZ.type)).map((ZZ => ZZ.text)));
 
-    function Yt(tt) {
-      return tt instanceof Error && Lt.has(tt.message) ? tt.message : void 0
+    function rZ(ZZ) {
+      return ZZ instanceof Error && yZ.has(ZZ.message) ? ZZ.message : void 0
     }
 
-    function Dt(tt) {
-      kt.g.Fx("hideBottomMessage", tt.text)
+    function NZ(ZZ) {
+      aZ.l.jI("hideBottomMessage", ZZ.text)
     }
 
-    function dt(tt) {
-      var rt;
-      const Bt = null !== (rt = tt.timeoutMs) && void 0 !== rt ? rt : "Error" === tt.type ? St : Nt;
-      kt.g.Fx("showBottomMessage", {
-        message: tt.text,
-        timeoutLength: Bt,
-        type: tt.type
+    function gZ(ZZ) {
+      var fZ;
+      const QZ = null !== (fZ = ZZ.timeoutMs) && void 0 !== fZ ? fZ : "Error" === ZZ.type ? sZ : GZ;
+      aZ.l.jI("showBottomMessage", {
+        message: ZZ.text,
+        timeoutLength: QZ,
+        type: ZZ.type
       })
     }
   },
-  8120: (tt, rt, Bt) => {
-    function kt(tt) {
-      return `#${[0,1,2].map((rt=>Math.round(Math.min(255,Math.max(0,tt[rt]))).toString(16).padStart(2,"0"))).join("")}`
+  8405: (ZZ, fZ, QZ) => {
+    function aZ(ZZ) {
+      return `#${[0,1,2].map((fZ=>Math.round(Math.min(255,Math.max(0,ZZ[fZ]))).toString(16).padStart(2,"0"))).join("")}`
     }
 
-    function St(tt) {
-      return [parseInt(tt.slice(1, 3), 16), parseInt(tt.slice(3, 5), 16), parseInt(tt.slice(5, 7), 16)]
+    function sZ(ZZ) {
+      return [parseInt(ZZ.slice(1, 3), 16), parseInt(ZZ.slice(3, 5), 16), parseInt(ZZ.slice(5, 7), 16)]
     }
-    Bt.d(rt, {
-      c: () => St,
-      g: () => kt
+    QZ.d(fZ, {
+      b: () => sZ,
+      d: () => aZ
     })
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

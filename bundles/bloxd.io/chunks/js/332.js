@@ -1,297 +1,557 @@
 export const id = 332;
 export const ids = [332];
 export const modules = {
-  44170: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      $: () => Sr,
-      B: () => yt,
-      C: () => It,
-      D: () => Vt,
-      F: () => Jt,
-      I: () => ut,
-      J: () => Dr,
-      L: () => Ct,
-      P: () => qt,
-      T: () => At,
-      W: () => st,
-      Z: () => tr,
-      db: () => kr,
-      e: () => Nr,
-      fb: () => Tt,
-      g: () => Rt,
-      k: () => Ft,
-      m: () => gr,
-      o: () => lt,
-      p: () => ot,
-      s: () => Ht,
-      v: () => et,
-      w: () => pt,
-      z: () => zt
+  44519: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => aZ,
+      g: () => sZ
     });
-    var kt = Bt(1825),
-      St = Bt(1120),
-      Nt = Bt(19),
-      gt = Bt(1582),
-      Lt = Bt(4381),
-      Yt = Bt(7870),
-      Dt = Bt(8079),
-      dt = Bt(985),
-      xt = Bt(6573);
-    let nt, Ut = !1,
-      Mt = !1,
-      it = !1,
-      Wt = !1;
-    const ft = 1300,
-      Kt = 3e3;
-    let Zt = 0,
-      Xt = !1;
-    const Qt = new xt.b(kr);
-    let wt = !1,
-      ht = 0;
-    const Ot = 2;
-    let jt = !1,
-      Pt = !1,
-      ct = !1;
-    const bt = new Set,
-      mt = new Set;
+    const aZ = "The world isn't loaded, so no blocks can be seen.",
+      sZ = "The world isn't loaded, so nothing in it can be seen."
+  },
+  44646: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      A: () => XZ,
+      D: () => lZ,
+      H: () => HZ,
+      L: () => kZ,
+      M: () => UZ,
+      P: () => rf,
+      S: () => iZ,
+      U: () => DZ,
+      V: () => VZ,
+      W: () => tZ,
+      X: () => BZ,
+      _: () => af,
+      bb: () => Qf,
+      e: () => sf,
+      fb: () => PZ,
+      i: () => wZ,
+      l: () => dZ,
+      m: () => Gf,
+      q: () => OZ,
+      s: () => FZ,
+      w: () => RZ,
+      x: () => TZ,
+      y: () => EZ,
+      z: () => YZ
+    });
+    var aZ = QZ(1845),
+      sZ = QZ(1173),
+      GZ = QZ(23),
+      pZ = QZ(1608),
+      yZ = QZ(4543),
+      rZ = QZ(8169),
+      NZ = QZ(8367),
+      gZ = QZ(1e3),
+      IZ = QZ(6863);
+    let CZ, KZ = !1,
+      vZ = !1,
+      uZ = !1,
+      qZ = !1;
+    const zZ = 1300,
+      hZ = 3e3;
+    let oZ = 0,
+      nZ = !1;
+    const JZ = new IZ.e(Qf);
+    let cZ = !1,
+      bZ = 0;
+    const AZ = 2;
+    let WZ = !1,
+      SZ = !1,
+      LZ = !1;
+    const eZ = new Set,
+      MZ = new Set;
 
-    function yt() {
-      return Ut
+    function XZ() {
+      return KZ
     }
 
-    function Ft() {
-      return wt
+    function dZ() {
+      return cZ
     }
 
-    function pt() {
-      return ct
+    function EZ() {
+      return LZ
     }
 
-    function st() {
-      return (0, gt.D)() && !ct
+    function tZ() {
+      return (0, pZ.v)() && !LZ
     }
 
-    function Ct(tt) {
-      let rt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-      if (tt !== ct) {
-        ct = tt;
-        for (const tt of [...mt]) tt(ct);
-        rt && kr()
+    function iZ(ZZ) {
+      let fZ = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      if (ZZ !== LZ) {
+        LZ = ZZ;
+        for (const ZZ of [...MZ]) ZZ(LZ);
+        fZ && Qf()
       }
     }
 
-    function Vt(tt) {
-      return mt.add(tt), () => {
-        mt.delete(tt)
+    function HZ(ZZ) {
+      return MZ.add(ZZ), () => {
+        MZ.delete(ZZ)
       }
     }
 
-    function Tt() {
-      (0, Yt.g)(Lt.r.Menu, (0, gt.D)() ? 0 : Lt.r.Menu)
+    function PZ() {
+      (0, rZ.e)(yZ.B.Menu, (0, pZ.v)() ? 0 : yZ.B.Menu)
     }
 
-    function ut() {
-      wt = !1, ht = 0, Tt(), kr()
+    function UZ() {
+      cZ = !1, bZ = 0, PZ(), Qf()
     }
 
-    function Jt(tt) {
-      return bt.add(tt), () => {
-        bt.delete(tt)
+    function kZ(ZZ) {
+      return eZ.add(ZZ), () => {
+        eZ.delete(ZZ)
       }
     }
 
-    function At(tt) {
-      let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-      Mt = !1, tt !== Ut && (Ut = tt, Gt(), it = !Ut && jt, Ut ? (Ht(), wt = !1, ht = 0) : st() && !jt && (wt = !0), jt = !1, Ut && !st() && Yr(), dr(rt), it && kr())
+    function VZ(ZZ) {
+      let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+      vZ = !1, ZZ !== KZ && (KZ = ZZ, xZ(), uZ = !KZ && WZ, KZ ? (RZ(), cZ = !1, bZ = 0) : tZ() && !WZ && (cZ = !0), WZ = !1, KZ && !tZ() && yf(), Nf(fZ), uZ && Qf())
     }
 
-    function qt(tt) {
-      Pt = tt
+    function DZ(ZZ) {
+      SZ = ZZ
     }
 
-    function zt() {
-      return Pt
+    function YZ() {
+      return SZ
     }
 
-    function lt() {
-      Xt = !0
+    function OZ() {
+      nZ = !0
     }
 
-    function ot() {
-      Xt = !1, Qt.start()
+    function FZ() {
+      nZ = !1, JZ.start()
     }
 
-    function et() {
-      document.fullscreenElement ? (wt = !1, kr()) : Xt = !1
+    function TZ() {
+      document.fullscreenElement ? (cZ = !1, Qf()) : nZ = !1
     }
 
-    function Ht() {
-      Xt = !1, Qt.cancel()
+    function RZ() {
+      nZ = !1, JZ.cancel()
     }
 
-    function vt() {
-      return Xt || Qt.isPending()
+    function mZ() {
+      return nZ || JZ.isPending()
     }
 
-    function It() {
-      Mt = !1, Wt || !0 !== (0, xt.j)() || (Wt = !0, nt = setTimeout(Et, ft))
+    function lZ() {
+      vZ = !1, qZ || !0 !== (0, IZ.n)() || (qZ = !0, CZ = setTimeout(jZ, zZ))
     }
 
-    function Gt() {
-      Wt = !1, clearTimeout(nt), nt = void 0
+    function xZ() {
+      qZ = !1, clearTimeout(CZ), CZ = void 0
     }
 
-    function Rt() {
-      return (!Mt || performance.now() - Zt > Kt) && (Mt = (0, Dt.G)().lockPointer(), Zt = performance.now()), Mt
+    function wZ() {
+      return (!vZ || performance.now() - oZ > hZ) && (vZ = (0, NZ.N)().lockPointer(), oZ = performance.now()), vZ
     }
 
-    function Et() {
-      nt = void 0, rr() && Br() && Rt()
+    function jZ() {
+      CZ = void 0, Zf() && ff() && wZ()
     }
-    async function tr() {
-      if ((0, xt.i)()) return;
-      const tt = performance.now() + Kt;
+    async function BZ() {
+      if ((0, IZ.k)()) return;
+      const ZZ = performance.now() + hZ;
       for (;
-        (Mt || vt() || void 0 !== nt) && performance.now() < tt;) await (0, St.g)()
+        (vZ || mZ() || void 0 !== CZ) && performance.now() < ZZ;) await (0, sZ.c)()
     }
 
-    function rr() {
-      return st() && !Ut && !vt() && !Pt && !(0, kt.j)()
+    function Zf() {
+      return tZ() && !KZ && !mZ() && !SZ && !(0, aZ.k)()
     }
 
-    function Br() {
-      return ((0, dt.f)(navigator.userAgent) ? Boolean(document.fullscreenElement) : it) || (0, xt.e)()
+    function ff() {
+      return ((0, gZ.c)(navigator.userAgent) ? Boolean(document.fullscreenElement) : uZ) || (0, IZ.i)()
     }
 
-    function kr() {
-      st() ? rr() && !wt && Br() && Rt() : Ut && !jt && Yr()
+    function Qf() {
+      tZ() ? Zf() && !cZ && ff() && wZ() : KZ && !WZ && yf()
     }
 
-    function Sr() {
-      wt ? (0, xt.i)() ? Lr() : ht = Ot : kr()
+    function af() {
+      cZ ? (0, IZ.k)() ? pf() : bZ = AZ : Qf()
     }
 
-    function Nr() {
-      ht > 0 && 0 === --ht && Lr()
+    function sf() {
+      bZ > 0 && 0 === --bZ && pf()
     }
 
-    function gr() {
-      ht = 0
+    function Gf() {
+      bZ = 0
     }
 
-    function Lr() {
-      rr() && !0 === (0, xt.j)() && Rt()
+    function pf() {
+      Zf() && !0 === (0, IZ.n)() && wZ()
     }
 
-    function Yr() {
-      jt = !0, (0, Dt.G)().unlockPointer()
+    function yf() {
+      WZ = !0, (0, NZ.N)().unlockPointer()
     }
 
-    function Dr() {
-      Mt = !1, it = !1, Gt(), Ht(), Pt = !1, wt = !1, ht = 0, jt = !1;
-      const tt = Ut;
-      Ut = !1, tt && dr(performance.now())
+    function rf() {
+      vZ = !1, uZ = !1, xZ(), RZ(), SZ = !1, cZ = !1, bZ = 0, WZ = !1;
+      const ZZ = KZ;
+      KZ = !1, ZZ && Nf(performance.now())
     }
 
-    function dr(tt) {
-      for (const rt of [...bt]) rt(Ut, tt);
-      Nt.g.Fx("pointerLockUpdate", Ut)
+    function Nf(ZZ) {
+      for (const fZ of [...eZ]) fZ(KZ, ZZ);
+      GZ.l.jI("pointerLockUpdate", KZ)
     }
   },
-  42907: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => it,
-      f: () => Wt,
-      g: () => ft,
-      i: () => dt,
-      l: () => Mt,
-      o: () => nt,
-      s: () => Dt,
-      u: () => Ut,
-      x: () => xt
+  43382: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => uZ,
+      f: () => qZ,
+      i: () => zZ,
+      j: () => gZ,
+      n: () => vZ,
+      r: () => CZ,
+      u: () => NZ,
+      w: () => KZ,
+      z: () => IZ
     });
-    var kt = Bt(41610);
-    const St = {
+    var aZ = QZ(42048);
+    const sZ = {
       memoryBytes: () => 0,
       busy: () => !1
     };
-    let Nt = null,
-      gt = null,
-      Lt = null,
-      Yt = St;
+    let GZ = null,
+      pZ = null,
+      yZ = null,
+      rZ = sZ;
 
-    function Dt(tt) {
-      Nt = tt
+    function NZ(ZZ) {
+      GZ = ZZ
     }
 
-    function dt() {
-      return Nt
+    function gZ() {
+      return GZ
     }
 
-    function xt(tt) {
-      gt = tt, Yt = null === tt ? St : arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : St
+    function IZ(ZZ) {
+      pZ = ZZ, rZ = null === ZZ ? sZ : arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sZ
     }
 
-    function nt() {
-      return gt
+    function CZ() {
+      return pZ
     }
 
-    function Ut(tt) {
-      Lt = tt
+    function KZ(ZZ) {
+      yZ = ZZ
     }
 
-    function Mt() {
-      return Lt
+    function vZ() {
+      return yZ
     }
 
-    function it() {
-      var tt, rt;
-      return !0 === (null === (tt = gt) || void 0 === tt || null === (rt = tt.currentViewer) || void 0 === rt ? void 0 : rt.inPlayback)
+    function uZ() {
+      var ZZ, fZ;
+      return !0 === (null === (ZZ = pZ) || void 0 === ZZ || null === (fZ = ZZ.currentViewer) || void 0 === fZ ? void 0 : fZ.inPlayback)
     }
 
-    function Wt(tt, rt, Bt) {
-      let St = "off";
-      return !0 === (null === tt || void 0 === tt ? void 0 : tt.recording) ? St = "rec" : rt ? St = "busy" : !0 === (null === tt || void 0 === tt ? void 0 : tt.clipping) && (St = "clip"), "off" === St && 0 === Bt ? null : {
-        recState: St,
-        recorderMiB: Math.round(Bt / kt.f)
+    function qZ(ZZ, fZ, QZ) {
+      let sZ = "off";
+      return !0 === (null === ZZ || void 0 === ZZ ? void 0 : ZZ.recording) ? sZ = "rec" : fZ ? sZ = "busy" : !0 === (null === ZZ || void 0 === ZZ ? void 0 : ZZ.clipping) && (sZ = "clip"), "off" === sZ && 0 === QZ ? null : {
+        recState: sZ,
+        recorderMiB: Math.round(QZ / aZ.f)
       }
     }
 
-    function ft() {
-      var tt, rt;
-      return Wt(null !== (tt = null === (rt = gt) || void 0 === rt ? void 0 : rt.recorder.current) && void 0 !== tt ? tt : null, Yt.busy(), Yt.memoryBytes())
+    function zZ() {
+      var ZZ, fZ;
+      return qZ(null !== (ZZ = null === (fZ = pZ) || void 0 === fZ ? void 0 : fZ.recorder.current) && void 0 !== ZZ ? ZZ : null, rZ.busy(), rZ.memoryBytes())
     }
   },
-  43985: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      C: () => jt,
-      E: () => ht,
-      I: () => mt,
-      M: () => Xt,
-      Q: () => Qt,
-      U: () => Wt,
-      X: () => Pt,
-      Y: () => Ft,
-      ab: () => Mt,
-      e: () => St,
-      eb: () => Tt,
-      g: () => st,
-      gb: () => Kt,
-      i: () => pt,
-      k: () => yt,
-      kb: () => ft,
-      m: () => Ut,
-      ob: () => Zt,
-      q: () => it,
-      r: () => bt,
-      sb: () => wt,
-      t: () => Vt,
-      u: () => Ot,
-      w: () => Ct,
-      z: () => ct
+  44516: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => rZ
     });
-    var kt = Bt(3820);
-    const St = {
+    var aZ = QZ(44519),
+      sZ = QZ(42990);
+
+    function GZ(ZZ) {
+      return {
+        current: () => ZZ,
+        watch: () => () => {}
+      }
+    }
+
+    function pZ() {}
+    const yZ = Object.freeze([0, 0, 0]),
+      rZ = {
+        states: {
+          health: GZ({
+            health: null,
+            maxHealth: null,
+            shield: null,
+            maxShield: null
+          }),
+          inventory: GZ({
+            player: [],
+            chestOrCreative: [],
+            chest: null,
+            creative: !1,
+            selectedSlot: 0,
+            freeSlots: 0
+          }),
+          hotbar: GZ({
+            items: [],
+            ammo: 0,
+            selectedSlot: null
+          }),
+          stationItems: GZ({
+            enchantable: {},
+            salvageable: {}
+          }),
+          itemInfo: GZ({}),
+          creativeVisibility: GZ({
+            publicLobby: !1,
+            shownInGame: {}
+          }),
+          aura: GZ(null),
+          heldItemAim: GZ({
+            gun: !1,
+            aimable: !1,
+            chargeName: null,
+            dashName: null
+          }),
+          crouching: GZ(!1),
+          gliderBoostFuel: GZ(0),
+          flight: GZ({
+            canFly: !1,
+            flying: !1
+          }),
+          crafting: GZ({
+            focus: null,
+            recipes: [],
+            detail: null
+          }),
+          players: GZ({
+            ids: [],
+            byId: {},
+            localId: null
+          }),
+          lobbyLeaderboardRows: GZ({}),
+          fullInventory: GZ(!1),
+          crosshairTarget: GZ({
+            interactPrompt: null,
+            blockText: null,
+            neededTool: null
+          }),
+          localPlayerAlive: GZ(!0),
+          freeCamera: GZ({
+            allowed: !1,
+            movesFly: !1
+          }),
+          replay: GZ(null),
+          replayEdits: GZ(null),
+          replayRecorder: GZ(sZ.c),
+          replayVideoExporting: GZ(!1)
+        },
+        events: {
+          hotbarSlotRequested: {
+            watch: () => () => {}
+          },
+          hotbarScrolled: {
+            watch: () => () => {}
+          },
+          hotbarDropRequested: {
+            watch: () => () => {}
+          },
+          inventoryDropRequested: {
+            watch: () => () => {}
+          },
+          numberKeyPressed: {
+            watch: () => () => {}
+          },
+          chestToggled: {
+            watch: () => () => {}
+          },
+          chestRefreshed: {
+            watch: () => () => {}
+          },
+          inventorySynced: {
+            watch: () => () => {}
+          },
+          enchantingTableOpened: {
+            watch: () => () => {}
+          },
+          cosmeticsUpdated: {
+            watch: () => () => {}
+          },
+          shotDamageToShow: {
+            watch: () => () => {}
+          },
+          boardEditRequested: {
+            watch: () => () => {}
+          },
+          kill: {
+            watch: () => () => {}
+          },
+          chatReceived: {
+            watch: () => () => {}
+          },
+          chatRemoved: {
+            watch: () => () => {}
+          },
+          ironChestOpenRequested: {
+            watch: () => () => {}
+          },
+          localEffectUpdated: {
+            watch: () => () => {}
+          },
+          localPlayerAliveSet: {
+            watch: () => () => {}
+          },
+          replayUiActionRequested: {
+            watch: () => () => {}
+          },
+          replayViewerRequested: {
+            watch: () => () => {}
+          }
+        },
+        commands: {
+          selectHotbarSlot: pZ,
+          removeInventoryItem: () => !1,
+          swapInventorySlots: () => !1,
+          moveInventoryItem: () => !1,
+          quickMoveInventoryItem: () => null,
+          closeChest: pZ,
+          setInventoryOpen: pZ,
+          changeIronChestPasskey: pZ,
+          dragReplayCamera: pZ,
+          applyTemporaryThirdPerson: pZ,
+          holdEmoteWheel: pZ,
+          recordFlyingMiddleText: pZ,
+          focusCrafting: pZ,
+          craftRecipe: () => ({
+            pI: 0,
+            jN: null,
+            amountAddedToSlot: 0
+          }),
+          salvageItem: () => !1,
+          enchantItem: pZ,
+          setShopOpen: pZ,
+          buyShopItem: pZ,
+          saveBedwarsQuickBuy: pZ,
+          setLobbyPromoShown: pZ,
+          lobbyManage: pZ,
+          sendChatMessage: () => !1,
+          ignorePlayer: pZ,
+          reportPlayer: pZ,
+          reportWorldCodeChat: pZ,
+          requestDiscordReportKey: pZ,
+          reportLobbyOrGame: pZ,
+          playEmote: pZ,
+          updateMyCosmetic: pZ,
+          writeOnBoard: pZ,
+          writeBook: pZ,
+          writeNameTag: pZ,
+          setCustomLobbyBlock: pZ,
+          openIronChest: pZ,
+          sendCodeCollab: pZ,
+          clickCodeBlock: pZ,
+          bindCustomButtonKeys: pZ,
+          pressCustomButton: pZ,
+          moveReplayFreecam: pZ,
+          holdReplayFreecamVertical: pZ,
+          respawn: pZ,
+          wakeUp: pZ,
+          requestLeaderboard: pZ,
+          completeTask: pZ,
+          setServerCookie: pZ,
+          achievementRequest: pZ,
+          answerUiRequest: pZ,
+          chooseRewardedAd: pZ,
+          answerCreatorPurchase: pZ,
+          setCameraZoom: pZ,
+          setFreeCameraMovesFly: pZ,
+          setBlockHighlight: pZ,
+          setCrosshairInteractPrompt: pZ,
+          setLookSensitivity: pZ,
+          replayAction: pZ,
+          setReplayPlaying: pZ,
+          seekReplay: pZ,
+          setReplayCameraMode: pZ,
+          syncReplayCameraMode: pZ,
+          setReplayCameraKeyframe: pZ,
+          moveReplayCameraKeyframe: pZ,
+          deleteReplayCameraKeyframes: pZ,
+          setReplayPlaybackMark: pZ,
+          playReplayFromStart: pZ,
+          cropReplay: () => !1,
+          holdReplayForShaderPackFailure: pZ,
+          exportReplayVideo: pZ,
+          toggleRecording: pZ,
+          saveClip: pZ,
+          setRecorderPrefs: pZ,
+          setReplayViewerOpen: pZ
+        },
+        queries: {
+          enchantingOffer: () => ({
+            perks: [],
+            options: []
+          }),
+          worldCodeAiChunk: () => aZ.e,
+          worldCodeAiGameState: () => aZ.g
+        },
+        lookups: {
+          localPos: () => yZ,
+          targetedBlockPos: () => null,
+          blockAtViewPoint: () => null,
+          momentumFrac: () => 0,
+          screenPos: () => ({
+            x: 0,
+            y: 0
+          }),
+          cameraZoom: () => 0,
+          freeCameraPos: () => null,
+          blocksStandingOn: () => [],
+          dropAhead: () => !1,
+          replayCamera: () => null,
+          leaveGameReloadsPage: () => !1,
+          codeBlockClickable: () => !1
+        }
+      }
+  },
+  44466: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      $: () => oZ,
+      C: () => LZ,
+      D: () => WZ,
+      H: () => bZ,
+      J: () => MZ,
+      K: () => nZ,
+      L: () => JZ,
+      N: () => qZ,
+      R: () => SZ,
+      U: () => dZ,
+      V: () => vZ,
+      X: () => PZ,
+      Y: () => hZ,
+      _: () => zZ,
+      b: () => sZ,
+      bb: () => cZ,
+      c: () => tZ,
+      g: () => EZ,
+      j: () => XZ,
+      m: () => KZ,
+      n: () => uZ,
+      r: () => eZ,
+      t: () => HZ,
+      w: () => AZ,
+      z: () => iZ
+    });
+    var aZ = QZ(3957);
+    const sZ = {
       Chat: 49,
       UiRequestResponded: 91,
       CodeCollab: 89,
@@ -323,148 +583,148 @@ export const modules = {
       LobbyManage: 96
     };
 
-    function Nt(tt, rt) {
-      return !ArrayBuffer.isView(tt) || tt instanceof DataView ? Array.isArray(tt) ? tt.map((tt => rt(tt))) : tt : Array.from(tt, (tt => rt(tt)))
+    function GZ(ZZ, fZ) {
+      return !ArrayBuffer.isView(ZZ) || ZZ instanceof DataView ? Array.isArray(ZZ) ? ZZ.map((ZZ => fZ(ZZ))) : ZZ : Array.from(ZZ, (ZZ => fZ(ZZ)))
     }
 
-    function gt(tt) {
-      if ("string" !== typeof tt) return tt;
-      for (let rt = 0; rt < tt.length; rt++) {
-        const Bt = tt.charCodeAt(rt);
-        if (Bt >= 55296 && Bt <= 57343) return Yt.decode(Lt.encode(tt))
+    function pZ(ZZ) {
+      if ("string" !== typeof ZZ) return ZZ;
+      for (let fZ = 0; fZ < ZZ.length; fZ++) {
+        const QZ = ZZ.charCodeAt(fZ);
+        if (QZ >= 55296 && QZ <= 57343) return rZ.decode(yZ.encode(ZZ))
       }
-      return tt
+      return ZZ
     }
-    const Lt = new TextEncoder,
-      Yt = new TextDecoder;
+    const yZ = new TextEncoder,
+      rZ = new TextDecoder;
 
-    function Dt(tt) {
-      return tt
+    function NZ(ZZ) {
+      return ZZ
     }
-    let dt;
+    let gZ;
 
-    function xt(tt) {
-      return null === tt || "object" !== typeof tt ? tt : [gt(tt.policy), gt(tt.dD)]
-    }
-
-    function nt(tt) {
-      return null === tt || "object" !== typeof tt ? tt : [Nt(tt.dk, Dt), Nt(tt.BD, Dt)]
+    function IZ(ZZ) {
+      return null === ZZ || "object" !== typeof ZZ ? ZZ : [pZ(ZZ.policy), pZ(ZZ.Fp)]
     }
 
-    function Ut(tt) {
-      return null === (rt = tt) || "object" !== typeof rt ? rt : [gt(rt.Lx), gt(rt.Yx)];
-      var rt
+    function CZ(ZZ) {
+      return null === ZZ || "object" !== typeof ZZ ? ZZ : [GZ(ZZ.Ds, NZ), GZ(ZZ.ty, NZ)]
     }
 
-    function Mt(tt) {
-      return null === (rt = tt) || "object" !== typeof rt ? rt : [rt.id, rt.accepted];
-      var rt
+    function KZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [pZ(fZ.hg), pZ(fZ.og)];
+      var fZ
     }
 
-    function it(tt) {
-      return null === (rt = tt) || "object" !== typeof rt ? rt : [rt.VB, gt(rt.TB), rt.uB, gt(rt.qB), rt.eB, rt.HB, rt.Wx, gt(rt.Kx), gt(rt.Zx)];
-      var rt
+    function vZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [fZ.id, fZ.accepted];
+      var fZ
     }
 
-    function Wt(tt) {
-      return null === (rt = tt) || "object" !== typeof rt ? rt : [Nt(rt.vd, Dt), rt.Id];
-      var rt
+    function uZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [fZ.kf, pZ(fZ.Vf), fZ.Df, pZ(fZ.Ff), fZ.lf, fZ.wf, fZ.Mg, pZ(fZ.Xg), pZ(fZ.dg)];
+      var fZ
     }
 
-    function ft(tt) {
-      return null === (rt = tt) || "object" !== typeof rt ? rt : [Nt(rt.SD, (tt => gt(tt))), gt(rt.ND), rt.gD];
-      var rt
+    function qZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [GZ(fZ.Bg, NZ), fZ.ZI];
+      var fZ
     }
 
-    function Kt(tt) {
-      return null === (rt = tt) || "object" !== typeof rt ? rt : [Nt(rt.Ld, Dt), gt(rt.Yd), gt(rt.Dd), rt.dd];
-      var rt
+    function zZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [GZ(fZ.ag, (ZZ => pZ(ZZ))), pZ(fZ.sg), fZ.Gg];
+      var fZ
     }
 
-    function Zt(tt) {
-      return null === (rt = tt) || "object" !== typeof rt ? rt : [gt(rt.UB), gt(rt.iB)];
-      var rt
+    function hZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [GZ(fZ.Sy, NZ), pZ(fZ.Ly), pZ(fZ.ey), fZ.My];
+      var fZ
     }
 
-    function Xt(tt) {
-      return null === (rt = tt) || "object" !== typeof rt ? rt : [gt(rt.Gd)];
-      var rt
+    function oZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [pZ(fZ.JZ), pZ(fZ.cZ)];
+      var fZ
     }
 
-    function Qt(tt) {
-      return gt(tt)
+    function nZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [pZ(fZ.Xy)];
+      var fZ
     }
 
-    function wt(tt) {
-      return null === (rt = tt) || "object" !== typeof rt ? rt : [gt(rt.Rd), gt(rt.Ed), gt(rt.policy), gt(rt.dD), Nt(rt.Bx, (tt => gt(tt)))];
-      var rt
+    function JZ(ZZ) {
+      return pZ(ZZ)
     }
 
-    function ht(tt) {
-      return xt(tt)
+    function cZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [pZ(fZ.jp), pZ(fZ.Bp), pZ(fZ.policy), pZ(fZ.Fp), GZ(fZ.Zy, (ZZ => pZ(ZZ)))];
+      var fZ
     }
 
-    function Ot(tt) {
-      return xt(tt)
+    function bZ(ZZ) {
+      return IZ(ZZ)
     }
 
-    function jt(tt) {
-      return null === (rt = tt) || "object" !== typeof rt ? rt : [gt(rt.kD)];
-      var rt
+    function AZ(ZZ) {
+      return IZ(ZZ)
     }
 
-    function Pt(tt) {
-      return tt
+    function WZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [pZ(fZ.wI)];
+      var fZ
     }
 
-    function ct(tt) {
-      return null === (rt = tt) || "object" !== typeof rt ? rt : [gt(rt.RY), gt(rt.EY)];
-      var rt
+    function SZ(ZZ) {
+      return ZZ
     }
 
-    function bt(tt) {
-      return gt(tt)
+    function LZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [pZ(fZ.YI), pZ(fZ.OI)];
+      var fZ
     }
 
-    function mt(tt) {
-      return nt(tt)
+    function eZ(ZZ) {
+      return pZ(ZZ)
     }
 
-    function yt(tt) {
-      return nt(tt)
+    function MZ(ZZ) {
+      return CZ(ZZ)
     }
 
-    function Ft(tt) {
-      return null === (rt = tt) || "object" !== typeof rt ? rt : [gt(rt.kx)];
-      var rt
+    function XZ(ZZ) {
+      return CZ(ZZ)
     }
 
-    function pt(tt) {
-      return (dt ??= (0, kt.e)().map((tt => tt.name)), dt).map((rt => {
-        return "string" === typeof(Bt = tt[rt]) ? gt(Bt) : Nt(Bt, Dt);
-        var Bt
+    function dZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [pZ(fZ.Hy)];
+      var fZ
+    }
+
+    function EZ(ZZ) {
+      return (gZ ??= (0, aZ.g)().map((ZZ => ZZ.name)), gZ).map((fZ => {
+        return "string" === typeof(QZ = ZZ[fZ]) ? pZ(QZ) : GZ(QZ, NZ);
+        var QZ
       }))
     }
 
-    function st(tt) {
-      return gt(tt)
+    function tZ(ZZ) {
+      return pZ(ZZ)
     }
 
-    function Ct(tt) {
-      return null === (rt = tt) || "object" !== typeof rt ? rt : [gt(rt.YD), gt(rt.DD)];
-      var rt
+    function iZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [pZ(fZ.Py), pZ(fZ.Uy)];
+      var fZ
     }
 
-    function Vt(tt) {
-      return null === (rt = tt) || "object" !== typeof rt ? rt : [gt(rt.Dx), rt.accepted, rt.nx];
-      var rt
+    function HZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [pZ(fZ.tp), fZ.accepted, fZ.Hp];
+      var fZ
     }
 
-    function Tt(tt) {
-      return null === (rt = tt) || "object" !== typeof rt ? rt : [rt.hd, rt.Od, rt.jd];
-      var rt
+    function PZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [fZ.fI, fZ.QI, fZ.aI];
+      var fZ
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

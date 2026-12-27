@@ -1,220 +1,279 @@
 export const id = 347;
 export const ids = [347];
 export const modules = {
-  44190: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => gt
+  44857: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => CZ,
+      f: () => rZ,
+      g: () => gZ
     });
-    var kt = Bt(1857),
-      St = Bt(883);
-
-    function Nt() {
-      return Date.now() - performance.now()
-    }
-    class gt {
+    var aZ = QZ(2645),
+      sZ = QZ(1610),
+      GZ = QZ(44476),
+      pZ = QZ(44481),
+      yZ = QZ(44501);
+    const rZ = new class {
       constructor() {
-        this.rafs = 0, this.held = 0, this.heldAtRaf = -1, this.heldRunStartMs = 0, this.startMs = performance.now(), this.startClockOffsetMs = Nt(), this.focused = !0, this.blurred = !1, this.resumed = !1, this.viewChanges = [], this.viewObserver = null, this.viewSentinel = null, this.embedded = (0, St.h)(), this.webView = "undefined" !== typeof navigator && (0, kt.l)(navigator.userAgent), this.timers = 0, this.lastTimerMs = this.startMs, this.longestTimerGapMs = 0, this.heartbeat = null, this.watching = !1, this.onView = tt => {
-          for (const rt of tt) this.viewChanges.push([rt.time, rt.isIntersecting]);
-          this.viewChanges.length > 8 && this.viewChanges.splice(0, this.viewChanges.length - 8)
-        }, this.onHeartbeat = () => {
-          const tt = performance.now();
-          this.timers++, this.longestTimerGapMs = Math.max(this.longestTimerGapMs, tt - this.lastTimerMs), this.lastTimerMs = tt
-        }, this.onBlur = () => {
-          this.focused = !1, this.blurred = !0
-        }, this.onFocus = () => {
-          this.focused = !0
-        }, this.onLifecycle = () => {
-          this.resumed = !0
+        this.members = new Map
+      }
+      apply(ZZ) {
+        const fZ = {
+          added: [],
+          removed: [],
+          settingChanges: []
+        };
+        for (const aZ of ZZ.Ms) {
+          let ZZ = this.members.get(aZ.Xs);
+          if (ZZ || (ZZ = {
+              name: null,
+              settings: {}
+            }, this.members.set(aZ.Xs, ZZ), fZ.added.push(aZ.Xs)), null !== aZ.ds && (ZZ.name = aZ.ds), null !== aZ.Es || aZ.Hs.length > 0) {
+            const QZ = null === aZ.Es ? {} : JSON.parse(aZ.Es);
+            Object.assign(ZZ.settings, QZ);
+            for (const fZ of aZ.Hs) delete ZZ.settings[fZ], QZ[fZ] = void 0;
+            fZ.settingChanges.push({
+              playerId: aZ.Xs,
+              settings: QZ
+            })
+          }
         }
-      }
-      watch() {
-        if (!this.watching && (this.watching = !0, this.focused = document.hasFocus(), window.addEventListener("blur", this.onBlur), window.addEventListener("focus", this.onFocus), document.addEventListener("freeze", this.onLifecycle), document.addEventListener("resume", this.onLifecycle), "undefined" !== typeof IntersectionObserver)) {
-          const tt = document.createElement("div");
-          tt.style.cssText = "position:fixed;inset:0;visibility:hidden;pointer-events:none;z-index:-1", tt.setAttribute("aria-hidden", "true"), document.documentElement.appendChild(tt), this.viewSentinel = tt, this.viewObserver = new IntersectionObserver(this.onView), this.viewObserver.observe(tt)
+        for (const aZ of ZZ.Ps) {
+          const ZZ = this.members.get(aZ);
+          var QZ;
+          if (ZZ) this.members.delete(aZ), fZ.removed.push({
+            playerId: aZ,
+            name: null !== (QZ = ZZ.name) && void 0 !== QZ ? QZ : void 0
+          })
         }
+        return fZ
       }
-      animationFrame() {
-        this.rafs++
+      has(ZZ) {
+        return this.members.has(ZZ)
       }
-      paced() {
-        (0 === this.held || this.heldAtRaf < this.rafs - 1) && (this.heldRunStartMs = 1 === this.rafs ? this.startMs : performance.now()), this.held++, this.heldAtRaf = this.rafs
+      ids() {
+        return [...this.members.keys()]
       }
-      words(tt, rt) {
-        let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          kt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const St = tt ? this.rafs - 1 : this.rafs;
-        return function(tt) {
-          let rt = 0 === tt.rafs ? "raf:none" : "raf:some";
-          return rt += tt.longestTimerGapMs > 2e3 ? " timers:stopped" : " timers:ran", tt.held > 0 && (rt += " pace:held"), tt.heldRunMs > 1e4 && (rt += " pace:stalled"), tt.blurred && (rt += " blur"), tt.resumed && (rt += " resumed"), tt.embedded && (rt += " embedded"), tt.offscreen && (rt += " offscreen"), tt.clockGainMs > 2e3 && (rt += " clockjump"), tt.webView && (rt += " wv"), tt.linkRead && (rt += " links:read"), tt.joinEarly && (rt += " join:early"), rt
-        }({
-          clockGainMs: Nt() - this.startClockOffsetMs,
-          rafs: St,
-          longestTimerGapMs: this.seenTimers(rt).longestGapMs,
-          held: this.held,
-          heldRunMs: this.held > 0 && this.heldAtRaf === St ? performance.now() - this.heldRunStartMs : 0,
-          blurred: this.blurred,
-          resumed: this.resumed,
-          embedded: this.embedded,
-          offscreen: this.offscreenIn(rt),
-          webView: this.webView,
-          linkRead: Bt >= this.startMs && Bt <= rt,
-          joinEarly: kt
+      getName(ZZ) {
+        var fZ, QZ;
+        return null !== (fZ = null === (QZ = this.members.get(ZZ)) || void 0 === QZ ? void 0 : QZ.name) && void 0 !== fZ ? fZ : void 0
+      }
+      getSettings(ZZ) {
+        var fZ;
+        return null === (fZ = this.members.get(ZZ)) || void 0 === fZ ? void 0 : fZ.settings
+      }
+      getSetting(ZZ, fZ) {
+        var QZ;
+        return null === (QZ = this.members.get(ZZ)) || void 0 === QZ ? void 0 : QZ.settings[fZ]
+      }
+      clear() {
+        this.members.clear()
+      }
+    };
+    let NZ = {};
+
+    function gZ(ZZ) {
+      return NZ[ZZ]
+    }
+    const IZ = new sZ.b;
+
+    function CZ(ZZ) {
+      return IZ.add(ZZ)
+    }
+
+    function KZ(ZZ) {
+      IZ.callEach(ZZ, "a roster listener")
+    }(0, yZ.n)(GZ.Z, (ZZ => {
+      const fZ = (0, pZ.g)(GZ.Z, ZZ);
+      if (void 0 === fZ) return;
+      const QZ = fZ.Ms.some((ZZ => {
+          let {
+            Xs: fZ,
+            ds: QZ
+          } = ZZ;
+          return null !== QZ && rZ.has(fZ) && rZ.getName(fZ) !== QZ
+        })),
+        {
+          added: sZ,
+          removed: yZ,
+          settingChanges: NZ
+        } = rZ.apply(fZ),
+        gZ = new Set;
+      for (const aZ of NZ)
+        for (const ZZ in aZ.settings) gZ.add(ZZ);
+      const IZ = QZ || sZ.length > 0 || yZ.length > 0;
+      (IZ || gZ.has("hideNameSeed")) && function() {
+        const ZZ = new Map;
+        for (const fZ of rZ.ids()) {
+          const QZ = rZ.getName(fZ),
+            aZ = rZ.getSetting(fZ, "hideNameSeed");
+          void 0 !== QZ && void 0 !== aZ && null !== aZ && ZZ.set(QZ, aZ)
+        }
+        aZ.b.replaceAll(ZZ)
+      }(), KZ({
+        kind: "roster",
+        members: IZ,
+        settings: gZ
+      })
+    })), (0, yZ.n)(GZ.L, (ZZ => {
+      const fZ = (0, pZ.g)(GZ.L, ZZ);
+      if (void 0 !== fZ) {
+        for (const {
+            nZ: ZZ,
+            JZ: QZ,
+            cZ: aZ
+          }
+          of fZ) NZ[ZZ] = {
+          ...NZ[ZZ],
+          [QZ]: aZ
+        };
+        KZ({
+          kind: "cosmetics",
+          updates: fZ
         })
       }
-      seenTimers(tt) {
-        return {
-          timers: this.timers,
-          longestGapMs: Math.max(this.longestTimerGapMs, tt - this.lastTimerMs)
-        }
-      }
-      seen(tt) {
-        return {
-          spanMs: Math.max(tt - this.startMs, 0),
-          rafs: this.rafs,
-          ...this.seenTimers(tt)
-        }
-      }
-      restart(tt) {
-        this.watch(), this.rafs = 0, this.timers = 0, this.lastTimerMs = tt, this.longestTimerGapMs = 0, this.heartbeat ??= setInterval(this.onHeartbeat, 250), this.held = 0, this.heldAtRaf = -1, this.startMs = tt, this.startClockOffsetMs = Nt(), this.blurred = !this.focused, this.resumed = !1
-      }
-      pause() {
-        null !== this.heartbeat && (clearInterval(this.heartbeat), this.heartbeat = null)
-      }
-      stop() {
-        var tt, rt;
-        this.pause(), this.watching && (this.watching = !1, window.removeEventListener("blur", this.onBlur), window.removeEventListener("focus", this.onFocus), document.removeEventListener("freeze", this.onLifecycle), document.removeEventListener("resume", this.onLifecycle), null === (tt = this.viewObserver) || void 0 === tt || tt.disconnect(), this.viewObserver = null, null === (rt = this.viewSentinel) || void 0 === rt || rt.remove(), this.viewSentinel = null, this.viewChanges.length = 0)
-      }
-      offscreenIn(tt) {
-        let rt = !0;
-        for (const [Bt, kt] of this.viewChanges)
-          if (Bt <= this.startMs + 1e3) rt = kt;
-          else if (Bt <= tt - 1e3 && !kt) return !0;
-        return !rt
-      }
-    }
+    })), (0, yZ.g)((() => {
+      rZ.clear(), NZ = {}, aZ.b.clear(), KZ({
+        kind: "reset",
+        resume: !1
+      })
+    })), (0, yZ.k)((() => {
+      rZ.clear(), KZ({
+        kind: "reset",
+        resume: !0
+      })
+    }))
   },
-  44220: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => St,
-      g: () => Nt
+  55948: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      packetTapSource: () => CZ
     });
-    let kt = Number.NEGATIVE_INFINITY;
+    var aZ = QZ(2671),
+      sZ = QZ(44456),
+      GZ = QZ(8367),
+      pZ = QZ(44857),
+      yZ = QZ(42445),
+      rZ = QZ(20),
+      NZ = (QZ(1756), QZ(42878), QZ(8383));
 
-    function St() {
-      kt = performance.now()
-    }
-
-    function Nt(tt, rt) {
-      return rt - kt <= tt
-    }
-  },
-  44188: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => kt
-    });
-    const kt = {
-      stop: () => kt,
-      fade: () => kt,
-      rate: () => kt,
-      getVolume: () => 0,
-      getRelativeVolume: () => 0,
-      setRelativeVolume: () => kt,
-      setPannerAttr: () => kt,
-      setPosition: () => kt,
-      setMuffle: () => kt
-    }
-  },
-  44223: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => dt,
-      f: () => Dt,
-      i: () => Yt
-    });
-    var kt = Bt(8095),
-      St = Bt(4381),
-      Nt = Bt(7870);
-    let gt = !1,
-      Lt = !1;
-
-    function Yt(tt) {
-      gt = !0;
-      try {
-        tt()
-      } finally {
-        gt = !1
+    function gZ(ZZ) {
+      const fZ = ZZ.host(),
+        QZ = [],
+        aZ = [NaN, NaN, NaN];
+      let GZ = Number.MAX_SAFE_INTEGER,
+        pZ = !1;
+      if (null !== fZ && void 0 !== fZ && fZ.isCoreRunning)
+        if (fZ.api.readPosition(fZ.api.localId, aZ)) {
+          pZ = fZ.chunks.isLoaded(aZ[0], aZ[1], aZ[2]);
+          const ZZ = fZ.api.apiView;
+          GZ = Math.max(Math.abs(sZ.t.localVel(ZZ, 0, 0)), Math.abs(sZ.t.localVel(ZZ, 0, 1)), Math.abs(sZ.t.localVel(ZZ, 0, 2))), pZ || QZ.push("the player's chunk isn't stored")
+        } else QZ.push("the local player hasn't spawned");
+      else QZ.push("no game session");
+      const yZ = ZZ.header();
+      let gZ = !0;
+      if (ZZ.rendererBound()) {
+        var IZ, CZ;
+        const ZZ = null !== (IZ = null === yZ || void 0 === yZ ? void 0 : yZ.firstView) && void 0 !== IZ ? IZ : NZ.yb.NotYet,
+          fZ = null !== (CZ = null === yZ || void 0 === yZ ? void 0 : yZ.renderPending) && void 0 !== CZ ? CZ : 0;
+        ZZ === NZ.yb.NotYet && (gZ = !1, QZ.push("the first view hasn't drawn")), 0 !== fZ && (gZ = !1, QZ.push(`${fZ} renderer jobs pending`))
+      }
+      const KZ = pZ ? 0 : 1;
+      return {
+        gameState: rZ.e.get("gameState"),
+        playerChunkReady: pZ,
+        pendingChunks: KZ,
+        pendingByQueue: {
+          playerChunk: KZ
+        },
+        sceneReady: gZ,
+        notReady: QZ,
+        playerPosition: aZ,
+        playerSpeed: GZ
       }
     }
+    const IZ = [
+      [0, 0, 0],
+      [1, 0, 0],
+      [-1, 0, 0],
+      [0, 1, 0],
+      [0, -1, 0],
+      [0, 0, 1],
+      [0, 0, -1]
+    ];
 
-    function Dt(tt, rt) {
-      if (gt) return !1;
-      switch (tt) {
-        case kt.ab.MouseDown:
-        case kt.ab.MouseUp:
-        case kt.ab.TouchStart:
-        case kt.ab.TouchEnd:
-        case kt.ab.TouchCancel:
-        case kt.ab.TouchButton:
-          return !0;
-        case kt.ab.KeyDown:
-        case kt.ab.KeyUp:
-          return 0 === (rt & St.f.Repeat) && !(0, Nt.d)(document.activeElement);
-        default:
-          return !1
+    function CZ(ZZ) {
+      const fZ = () => {
+          const ZZ = (0, yZ.h)();
+          return null !== ZZ && void 0 !== ZZ && ZZ.isCoreRunning ? ZZ : null
+        },
+        QZ = [0, 0, 0];
+      return {
+        loadState: () => {
+          const QZ = gZ({
+              host: yZ.h,
+              ...ZZ
+            }),
+            aZ = fZ(),
+            [GZ, pZ, rZ] = QZ.playerPosition;
+          let NZ = 0;
+          if (aZ && Number.isFinite(GZ) && Number.isFinite(pZ) && Number.isFinite(rZ))
+            for (const [ZZ, fZ, yZ] of IZ) aZ.chunks.isLoaded(GZ + ZZ * sZ.F, pZ + fZ * sZ.F, rZ + yZ * sZ.F) || NZ++;
+          else NZ = 1;
+          return {
+            ...QZ,
+            pendingChunks: NZ,
+            pendingByQueue: {
+              ...QZ.pendingByQueue,
+              toRequest: NZ,
+              pending: 0
+            }
+          }
+        },
+        ticksRun: () => {
+          var fZ, QZ;
+          return null !== (fZ = null === (QZ = ZZ.header()) || void 0 === QZ ? void 0 : QZ.tickIndex) && void 0 !== fZ ? fZ : null
+        },
+        pose: () => {
+          const ZZ = fZ();
+          if (null === ZZ || void 0 === ZZ || !ZZ.api.readPosition(ZZ.api.localId, QZ)) return null;
+          const aZ = ZZ.api.apiView;
+          return {
+            p: [QZ[0], QZ[1], QZ[2]],
+            h: sZ.t.heading(aZ, 0),
+            pi: sZ.t.pitch(aZ, 0)
+          }
+        },
+        eye: () => {
+          const ZZ = fZ();
+          if (!ZZ) return null;
+          const QZ = ZZ.api.apiView;
+          return [sZ.t.tZZ(QZ, 0, 0), sZ.t.tZZ(QZ, 0, 1), sZ.t.tZZ(QZ, 0, 2)]
+        },
+        look: ZZ => {
+          const QZ = fZ();
+          return !!QZ && (QZ.clientApi.turnCamera([ZZ[0], ZZ[1], ZZ[2]], 0), !0)
+        },
+        move: ZZ => {
+          var QZ;
+          const aZ = fZ();
+          return null !== (QZ = null === aZ || void 0 === aZ ? void 0 : aZ.padMove(ZZ.x, ZZ.y, ZZ.speed, ZZ.headingOffset, ZZ.padBits, 0)) && void 0 !== QZ && QZ
+        },
+        blockAt: (ZZ, QZ, aZ) => {
+          const sZ = fZ();
+          return sZ ? sZ.chunks.ZI(ZZ, QZ, aZ) : null
+        },
+        roomPlayers: () => pZ.f.ids().length,
+        otherPlayerNames: () => {
+          var ZZ;
+          const QZ = null === (ZZ = fZ()) || void 0 === ZZ ? void 0 : ZZ.api.localId;
+          return pZ.f.ids().filter((ZZ => +ZZ !== QZ)).map((ZZ => pZ.f.getName(ZZ))).filter((ZZ => !!ZZ))
+        },
+        clientOption: ZZ => aZ.c.values[ZZ],
+        onTicks: ZZ => (0, GZ.B)((fZ => {
+          fZ > 0 && ZZ()
+        }))
       }
-    }
-
-    function dt(tt) {
-      Lt || (Lt = !0, queueMicrotask((() => {
-        Lt = !1, tt()
-      })))
-    }
-  },
-  44337: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => kt
-    });
-    const kt = 2e3
-  },
-  44345: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => gt,
-      e: () => Nt,
-      f: () => St
-    });
-    let kt = null;
-
-    function St(tt) {
-      kt = tt
-    }
-
-    function Nt(tt) {
-      kt === tt && (kt = null)
-    }
-
-    function gt() {
-      var tt;
-      null === (tt = kt) || void 0 === tt || tt()
-    }
-  },
-  44192: (tt, rt, Bt) => {
-    function kt(tt, rt) {
-      if (!Object.prototype.hasOwnProperty.call(tt, rt)) throw new TypeError("attempted to use private field on non-instance");
-      return tt
-    }
-    Bt.d(rt, {
-      d: () => kt
-    })
-  },
-  44199: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => St
-    });
-    var kt = 0;
-
-    function St(tt) {
-      return "__private_" + kt++ + "_" + tt
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

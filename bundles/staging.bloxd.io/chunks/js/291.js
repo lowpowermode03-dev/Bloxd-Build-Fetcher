@@ -1,175 +1,141 @@
 export const id = 291;
 export const ids = [291];
 export const modules = {
-  67906: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      MobPreview: () => xt
+  42698: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => GZ
     });
-    var kt = Bt(69),
-      St = Bt(1313),
-      Nt = Bt.n(St),
-      gt = Bt(42248),
-      Lt = Bt(39432),
-      Yt = Bt(42235),
-      Dt = Bt(1338);
+    var aZ = QZ(74),
+      sZ = QZ(6141);
 
-    function dt(tt) {
-      return Lt.h.openMob(tt)
-    }
-    const xt = (0, kt.memo)((function(tt) {
-      let {
-        mobType: rt,
-        variation: Bt = null,
-        animation: St = Yt.g,
-        className: Lt
-      } = tt;
-      const xt = (0, kt.useRef)(null),
-        nt = (0, kt.useMemo)((() => ({
-          mobType: rt,
-          variation: Bt,
-          animation: St
-        })), [rt, Bt, St]);
-      return (0, gt.e)(xt, dt, nt), (0, Dt.jsx)("div", {
-        className: Nt()("MobPreview", Lt),
-        ref: xt
-      })
-    }))
-  },
-  42248: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => Nt
-    });
-    var kt = Bt(69),
-      St = Bt(5898);
-
-    function Nt(tt, rt, Bt) {
-      const Nt = (0, kt.useRef)(null),
+    function GZ(ZZ, fZ, QZ) {
+      const GZ = (0, aZ.useRef)(null),
         {
-          width: gt,
-          height: Lt
-        } = (0, St.d)(tt);
-      (0, kt.useEffect)((() => {
-        const Bt = rt(tt.current);
-        return Nt.current = Bt, () => {
-          Bt.close(), Nt.current = null
+          width: pZ,
+          height: yZ
+        } = (0, sZ.b)(ZZ);
+      (0, aZ.useEffect)((() => {
+        const QZ = fZ(ZZ.current);
+        return GZ.current = QZ, () => {
+          QZ.close(), GZ.current = null
         }
-      }), [tt, rt]), (0, kt.useEffect)((() => {
-        gt <= 0 || Lt <= 0 || Nt.current.resize(gt, Lt)
-      }), [gt, Lt]), (0, kt.useEffect)((() => {
-        Nt.current.show(Bt)
-      }), [Bt])
+      }), [ZZ, fZ]), (0, aZ.useEffect)((() => {
+        pZ <= 0 || yZ <= 0 || GZ.current.resize(pZ, yZ)
+      }), [pZ, yZ]), (0, aZ.useEffect)((() => {
+        GZ.current.show(QZ)
+      }), [QZ])
     }
   },
-  42235: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => nt,
-      e: () => xt,
-      g: () => Yt
+  42682: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => CZ,
+      f: () => IZ,
+      g: () => rZ
     });
-    var kt = Bt(42243),
-      St = Bt(42239);
+    var aZ = QZ(42695),
+      sZ = QZ(42688);
 
-    function Nt(tt, rt) {
-      let [Bt, kt, St] = tt;
-      return [0, .5, 1].map((tt => ({
-        timeFraction: tt,
+    function GZ(ZZ, fZ) {
+      let [QZ, aZ, sZ] = ZZ;
+      return [0, .5, 1].map((ZZ => ({
+        timeFraction: ZZ,
         rotation: {
-          lk: "catmull-rom-spline",
-          point: [Bt, kt, St + (.5 === tt ? rt : 0)]
+          hG: "catmull-rom-spline",
+          point: [QZ, aZ, sZ + (.5 === ZZ ? fZ : 0)]
         }
       })))
     }
 
-    function gt(tt, rt, Bt) {
+    function pZ(ZZ, fZ, QZ) {
       return {
-        uk: 3200,
+        KG: 3200,
         loop: !0,
-        Ak: {
+        uG: {
           Root: {
-            timeline: [0, .5, 1].map((tt => ({
-              timeFraction: tt,
+            timeline: [0, .5, 1].map((ZZ => ({
+              timeFraction: ZZ,
               position: {
-                lk: "catmull-rom-spline",
-                point: [0, .5 === tt ? .18 : 0, 0]
+                hG: "catmull-rom-spline",
+                point: [0, .5 === ZZ ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((tt => ({
-              timeFraction: tt,
+            timeline: [0, .25, .75, 1].map((ZZ => ({
+              timeFraction: ZZ,
               rotation: {
-                lk: "catmull-rom-spline",
-                point: [0, .25 === tt ? .12 : .75 === tt ? -.12 : 0, 0]
+                hG: "catmull-rom-spline",
+                point: [0, .25 === ZZ ? .12 : .75 === ZZ ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: Nt(tt, Bt)
+            timeline: GZ(ZZ, QZ)
           },
           ArmRightMesh: {
-            timeline: Nt(rt, -Bt)
+            timeline: GZ(fZ, -QZ)
           }
         }
       }
     }
-    const Lt = gt([0, 0, 0], [0, 0, 0], .07),
-      Yt = (0, St.d)((0, kt.d)(Lt), "mobIdle"),
-      Dt = gt([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      dt = gt([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      xt = (0, St.d)((0, kt.d)(Dt), "gunReady"),
-      nt = (0, St.d)((0, kt.d)(dt), "gunAimed")
+    const yZ = pZ([0, 0, 0], [0, 0, 0], .07),
+      rZ = (0, sZ.c)((0, aZ.e)(yZ), "mobIdle"),
+      NZ = pZ([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      gZ = pZ([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      IZ = (0, sZ.c)((0, aZ.e)(NZ), "gunReady"),
+      CZ = (0, sZ.c)((0, aZ.e)(gZ), "gunAimed")
   },
-  39436: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => Nt,
-      i: () => Dt
+  39902: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => GZ,
+      h: () => NZ
     });
-    var kt = Bt(2018),
-      St = Bt(4675);
+    var aZ = QZ(2017),
+      sZ = QZ(4822);
 
-    function Nt(tt) {
-      var rt;
+    function GZ(ZZ) {
+      var fZ;
       return {
-        ...St.d.store,
-        yaw: St.d.store.yaw + (null !== (rt = kt.c[tt].previewYaw) && void 0 !== rt ? rt : 0)
+        ...sZ.c.store,
+        yaw: sZ.c.store.yaw + (null !== (fZ = aZ.e[ZZ].previewYaw) && void 0 !== fZ ? fZ : 0)
       }
     }
 
-    function gt(tt, rt) {
-      tt instanceof Promise ? tt.then(rt).catch((tt => {
-        console.error("Couldn't open the preview", tt)
-      })) : rt(tt)
+    function pZ(ZZ, fZ) {
+      ZZ instanceof Promise ? ZZ.then(fZ).catch((ZZ => {
+        console.error("Couldn't open the preview", ZZ)
+      })) : fZ(ZZ)
     }
-    class Lt {
-      constructor(tt) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, gt(tt, (tt => {
-          this.closed ? tt.close() : (this.opened = tt, null !== this.size && tt.resize(this.size.width, this.size.height), null !== this.view && tt.show(this.view))
+    class yZ {
+      constructor(ZZ) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, pZ(ZZ, (ZZ => {
+          this.closed ? ZZ.close() : (this.opened = ZZ, null !== this.size && ZZ.resize(this.size.width, this.size.height), null !== this.view && ZZ.show(this.view))
         }))
       }
-      show(tt) {
-        var rt;
-        this.view = tt, null === (rt = this.opened) || void 0 === rt || rt.show(tt)
+      show(ZZ) {
+        var fZ;
+        this.view = ZZ, null === (fZ = this.opened) || void 0 === fZ || fZ.show(ZZ)
       }
-      resize(tt, rt) {
-        var Bt;
+      resize(ZZ, fZ) {
+        var QZ;
         this.size = {
-          width: tt,
-          height: rt
-        }, null === (Bt = this.opened) || void 0 === Bt || Bt.resize(tt, rt)
+          width: ZZ,
+          height: fZ
+        }, null === (QZ = this.opened) || void 0 === QZ || QZ.resize(ZZ, fZ)
       }
       close() {
-        var tt;
-        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
+        var ZZ;
+        this.closed = !0, null === (ZZ = this.opened) || void 0 === ZZ || ZZ.close(), this.opened = null
       }
     }
-    class Yt {
-      constructor(tt) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(tt).then((tt => tt.ready)), gt(tt, (tt => {
-          if (this.closed) tt.close();
+    class rZ {
+      constructor(ZZ) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(ZZ).then((ZZ => ZZ.ready)), pZ(ZZ, (ZZ => {
+          if (this.closed) ZZ.close();
           else {
-            this.opened = tt, null !== this.size && tt.resize(...this.size);
-            for (const [rt, Bt] of this.cosmetics) tt.setCosmetic(rt, Bt);
-            null !== this.armour && tt.setArmour(this.armour), this.still && tt.setStill(!0), this.sceneShown && tt.showScene(!0), this.parked && tt.setParked(!0)
+            this.opened = ZZ, null !== this.size && ZZ.resize(...this.size);
+            for (const [fZ, QZ] of this.cosmetics) ZZ.setCosmetic(fZ, QZ);
+            null !== this.armour && ZZ.setArmour(this.armour), this.still && ZZ.setStill(!0), this.sceneShown && ZZ.showScene(!0), this.parked && ZZ.setParked(!0)
           }
         }))
       }
@@ -177,85 +143,89 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var tt, rt;
-        return null !== (tt = null === (rt = this.opened) || void 0 === rt ? void 0 : rt.isReady()) && void 0 !== tt && tt
+        var ZZ, fZ;
+        return null !== (ZZ = null === (fZ = this.opened) || void 0 === fZ ? void 0 : fZ.isReady()) && void 0 !== ZZ && ZZ
       }
-      setCosmetic(tt, rt) {
-        var Bt;
-        this.cosmetics.set(tt, rt), null === (Bt = this.opened) || void 0 === Bt || Bt.setCosmetic(tt, rt)
+      setCosmetic(ZZ, fZ) {
+        var QZ;
+        this.cosmetics.set(ZZ, fZ), null === (QZ = this.opened) || void 0 === QZ || QZ.setCosmetic(ZZ, fZ)
       }
-      setNametag(tt) {
-        var rt;
-        null === (rt = this.opened) || void 0 === rt || rt.setNametag(tt)
+      setNametag(ZZ) {
+        var fZ;
+        null === (fZ = this.opened) || void 0 === fZ || fZ.setNametag(ZZ)
       }
-      playEmote(tt) {
-        var rt;
-        null === (rt = this.opened) || void 0 === rt || rt.playEmote(tt)
+      playEmote(ZZ) {
+        var fZ;
+        null === (fZ = this.opened) || void 0 === fZ || fZ.playEmote(ZZ)
       }
-      setArmour(tt) {
-        var rt;
-        this.armour = tt, null === (rt = this.opened) || void 0 === rt || rt.setArmour(tt)
+      setArmour(ZZ) {
+        var fZ;
+        this.armour = ZZ, null === (fZ = this.opened) || void 0 === fZ || fZ.setArmour(ZZ)
       }
-      showScene(tt) {
-        var rt;
-        this.sceneShown = tt, null === (rt = this.opened) || void 0 === rt || rt.showScene(tt)
+      showScene(ZZ) {
+        var fZ;
+        this.sceneShown = ZZ, null === (fZ = this.opened) || void 0 === fZ || fZ.showScene(ZZ)
       }
-      setParked(tt) {
-        var rt;
-        this.parked = tt, null === (rt = this.opened) || void 0 === rt || rt.setParked(tt)
+      setParked(ZZ) {
+        var fZ;
+        this.parked = ZZ, null === (fZ = this.opened) || void 0 === fZ || fZ.setParked(ZZ)
       }
-      setStill(tt) {
-        var rt;
-        this.still = tt, null === (rt = this.opened) || void 0 === rt || rt.setStill(tt)
+      setStill(ZZ) {
+        var fZ;
+        this.still = ZZ, null === (fZ = this.opened) || void 0 === fZ || fZ.setStill(ZZ)
       }
-      setOrbit(tt) {
-        var rt;
-        null === (rt = this.opened) || void 0 === rt || rt.setOrbit(tt)
+      setOrbit(ZZ) {
+        var fZ;
+        null === (fZ = this.opened) || void 0 === fZ || fZ.setOrbit(ZZ)
       }
       resetCamera() {
-        var tt;
-        null === (tt = this.opened) || void 0 === tt || tt.resetCamera()
+        var ZZ;
+        null === (ZZ = this.opened) || void 0 === ZZ || ZZ.resetCamera()
       }
-      setZoom(tt) {
-        var rt;
-        null === (rt = this.opened) || void 0 === rt || rt.setZoom(tt)
+      setZoom(ZZ) {
+        var fZ;
+        null === (fZ = this.opened) || void 0 === fZ || fZ.setZoom(ZZ)
       }
-      async untilDrawn(tt) {
-        var rt;
-        await this.ready, await (null === (rt = this.opened) || void 0 === rt ? void 0 : rt.untilDrawn(tt))
+      async untilDrawn(ZZ) {
+        var fZ;
+        await this.ready, await (null === (fZ = this.opened) || void 0 === fZ ? void 0 : fZ.untilDrawn(ZZ))
       }
       async untilShown() {
-        var tt, rt;
-        await this.ready, await (null === (tt = this.opened) || void 0 === tt || null === (rt = tt.untilShown) || void 0 === rt ? void 0 : rt.call(tt))
+        var ZZ, fZ;
+        await this.ready, await (null === (ZZ = this.opened) || void 0 === ZZ || null === (fZ = ZZ.untilShown) || void 0 === fZ ? void 0 : fZ.call(ZZ))
+      }
+      lastShown() {
+        var ZZ, fZ;
+        return null !== (ZZ = null === (fZ = this.opened) || void 0 === fZ ? void 0 : fZ.lastShown()) && void 0 !== ZZ ? ZZ : null
       }
       drawWaitState() {
-        var tt, rt, Bt;
+        var ZZ, fZ, QZ;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (tt = null === (rt = (Bt = this.opened).drawWaitState) || void 0 === rt ? void 0 : rt.call(Bt)) && void 0 !== tt ? tt : {}
+        } : null !== (ZZ = null === (fZ = (QZ = this.opened).drawWaitState) || void 0 === fZ ? void 0 : fZ.call(QZ)) && void 0 !== ZZ ? ZZ : {}
       }
       cantDraw() {
-        var tt, rt, Bt;
-        return null !== (tt = null === (rt = this.opened) || void 0 === rt || null === (Bt = rt.cantDraw) || void 0 === Bt ? void 0 : Bt.call(rt)) && void 0 !== tt && tt
+        var ZZ, fZ, QZ;
+        return null !== (ZZ = null === (fZ = this.opened) || void 0 === fZ || null === (QZ = fZ.cantDraw) || void 0 === QZ ? void 0 : QZ.call(fZ)) && void 0 !== ZZ && ZZ
       }
       resize() {
-        for (var tt, rt = arguments.length, Bt = new Array(rt), kt = 0; kt < rt; kt++) Bt[kt] = arguments[kt];
-        this.size = Bt, null === (tt = this.opened) || void 0 === tt || tt.resize(...Bt)
+        for (var ZZ, fZ = arguments.length, QZ = new Array(fZ), aZ = 0; aZ < fZ; aZ++) QZ[aZ] = arguments[aZ];
+        this.size = QZ, null === (ZZ = this.opened) || void 0 === ZZ || ZZ.resize(...QZ)
       }
       close() {
-        var tt;
-        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
+        var ZZ;
+        this.closed = !0, null === (ZZ = this.opened) || void 0 === ZZ || ZZ.close(), this.opened = null
       }
     }
-    const Dt = new class {
+    const NZ = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(tt) {
-        this.host = tt
+      setHost(ZZ) {
+        this.host = ZZ
       }
-      setDefaultHost(tt) {
-        this.makeDefault = tt
+      setDefaultHost(ZZ) {
+        this.makeDefault = ZZ
       }
       hostNow() {
         return this.current()
@@ -267,60 +237,117 @@ export const modules = {
         }
         return this.host
       }
-      openMob(tt) {
-        return new Lt(this.current().openMob(tt))
+      openMob(ZZ) {
+        return new yZ(this.current().openMob(ZZ))
       }
-      openPet(tt) {
-        return new Lt(this.current().openPet(tt))
+      openPet(ZZ) {
+        return new yZ(this.current().openPet(ZZ))
       }
-      openMobLineup(tt) {
-        return new Lt(this.current().openMobLineup(tt))
+      openMobLineup(ZZ) {
+        return new yZ(this.current().openMobLineup(ZZ))
       }
       client() {
         return this.current().client
       }
-      openCharacter(tt, rt) {
-        return new Yt(this.current().openCharacter(tt, rt))
+      openCharacter(ZZ, fZ) {
+        return new rZ(this.current().openCharacter(ZZ, fZ))
       }
     }
   },
-  39432: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => kt.e,
-      e: () => Nt,
-      h: () => kt.i
+  39895: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => aZ.d,
+      g: () => GZ,
+      j: () => aZ.h
     });
-    var kt = Bt(39436);
-    class St {
+    var aZ = QZ(39902);
+    class sZ {
       constructor() {
         this.client = "wasm"
       }
-      open(tt) {
-        return Bt.e(231).then((() => Bt(13360))).then((tt => tt.loadWasmPreviews())).then((() => {
-          const rt = kt.i.hostNow();
-          if (rt === this) throw new Error("the wasm client's previews set no host");
-          return tt(rt)
+      open(ZZ) {
+        return QZ.e(232).then((() => QZ(13584))).then((ZZ => ZZ.loadWasmPreviews())).then((() => {
+          const fZ = aZ.h.hostNow();
+          if (fZ === this) throw new Error("the wasm client's previews set no host");
+          return ZZ(fZ)
         }))
       }
-      openMob(tt) {
-        return this.open((rt => rt.openMob(tt)))
+      openMob(ZZ) {
+        return this.open((fZ => fZ.openMob(ZZ)))
       }
-      openPet(tt) {
-        return this.open((rt => rt.openPet(tt)))
+      openPet(ZZ) {
+        return this.open((fZ => fZ.openPet(ZZ)))
       }
-      openMobLineup(tt) {
-        return this.open((rt => rt.openMobLineup(tt)))
+      openMobLineup(ZZ) {
+        return this.open((fZ => fZ.openMobLineup(ZZ)))
       }
-      openCharacter(tt, rt) {
-        return this.open((Bt => Bt.openCharacter(tt, rt)))
+      openCharacter(ZZ, fZ) {
+        return this.open((QZ => QZ.openCharacter(ZZ, fZ)))
       }
     }
 
-    function Nt(tt) {
-      return kt.i.openMobLineup(tt)
+    function GZ(ZZ) {
+      return aZ.h.openMobLineup(ZZ)
     }
-    kt.i.setDefaultHost((() => new St))
+    aZ.h.setDefaultHost((() => new sZ))
+  },
+  68812: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      FrontlineMvpLineup: () => gZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(1360),
+      GZ = QZ.n(sZ),
+      pZ = QZ(39895),
+      yZ = QZ(42682),
+      rZ = QZ(42698),
+      NZ = QZ(1395);
+    const gZ = (0, aZ.memo)((function(ZZ) {
+      let {
+        players: fZ,
+        className: QZ
+      } = ZZ;
+      const sZ = (0, aZ.useRef)(null),
+        gZ = (0, aZ.useMemo)((() => fZ.map((ZZ => {
+          let {
+            cosmetics: fZ,
+            size: QZ,
+            heldGun: aZ
+          } = ZZ;
+          return {
+            cosmetics: fZ,
+            size: QZ,
+            WH: aZ.name,
+            animation: aZ.aimed ? yZ.d : yZ.f
+          }
+        }))), [fZ]),
+        IZ = function(ZZ) {
+          const [fZ, QZ] = (0, aZ.useState)([]);
+          return (0, aZ.useEffect)((() => {
+            QZ(ZZ.map((() => !1)));
+            const fZ = ZZ.map(((ZZ, fZ) => {
+              let {
+                showAfterMs: aZ
+              } = ZZ;
+              return window.setTimeout((() => {
+                QZ((ZZ => ZZ.map(((ZZ, QZ) => ZZ || QZ === fZ))))
+              }), aZ)
+            }));
+            return () => {
+              for (const ZZ of fZ) window.clearTimeout(ZZ)
+            }
+          }), [ZZ]), fZ
+        }(fZ),
+        CZ = (0, aZ.useMemo)((() => ({
+          figures: gZ,
+          shown: IZ
+        })), [gZ, IZ]);
+      return (0, rZ.e)(sZ, pZ.g, CZ), (0, NZ.jsx)("div", {
+        className: GZ()("MobPreview", QZ),
+        ref: sZ
+      })
+    }))
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

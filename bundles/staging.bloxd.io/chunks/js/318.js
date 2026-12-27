@@ -1,376 +1,842 @@
 export const id = 318;
-export const ids = [318];
+export const ids = [317, 318];
 export const modules = {
-  42171: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => dt,
-      f: () => Lt,
-      i: () => Dt,
-      j: () => Yt,
-      k: () => Zt
+  44994: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => rZ,
+      f: () => yZ
     });
-    var kt = Bt(469),
-      St = Bt(2329),
-      Nt = Bt(8095);
-    class gt {
-      constructor(tt, rt) {
-        this.width = tt, this.capacity = rt, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(tt * rt)
-      }
-      push(tt) {
-        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const Bt = this.data,
-          kt = this.next * this.width;
-        for (let St = 0; St < this.width; St++) Bt[kt + St] = tt[rt + St];
-        this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
-      }
-      rows() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
-        const Bt = [],
-          kt = (this.next - this.size + this.capacity) % this.capacity;
-        for (let St = 0; St < this.size; St++) {
-          const Nt = (kt + St) % this.capacity * this.width;
-          this.data[Nt + tt] >= rt && Bt.push(Array.from(this.data.subarray(Nt, Nt + this.width)))
-        }
-        return Bt
-      }
-      lines() {
-        return this.rows().map((tt => tt.join(",")))
-      }
-    }
-    const Lt = 16,
-      Yt = {
-        idle: 0,
-        Vx: 1,
-        ott: 2,
-        ett: 3,
-        kM: 4
-      },
-      Dt = {
-        none: 0,
-        skipped: 1,
-        paced: 2,
-        drawn: 3
-      },
-      dt = {
-        lockGained: 1,
-        lockLost: 2,
-        lockError: 3,
-        visible: 4,
-        hidden: 5,
-        focus: 6,
-        blur: 7,
-        jsClient: 8,
-        wasmClient: 9,
-        droppedCopies: 10,
-        stepsLost: 11,
-        cameraSetsLost: 12
-      },
-      xt = 12e3,
-      nt = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
-      Ut = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
-      Mt = ["nowMs", "dtMs", "heading", "pitch", "kind"],
-      it = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
-      Wt = ["nowMs", "change", "count"];
+    var aZ = QZ(4775),
+      sZ = QZ(1509),
+      GZ = QZ(42598),
+      pZ = QZ(1395);
 
-    function ft(tt) {
-      return "js" === tt ? dt.jsClient : dt.wasmClient
+    function yZ(ZZ) {
+      return `AchievementDifficulty-${ZZ}`
     }
-    class Kt {
-      constructor() {
-        this.steps = new gt(Lt, xt), this.events = new gt(Ut.length, xt), this.frames = new gt(Mt.length, xt), this.cameraSets = new gt(Nt.s, 256), this.changes = new gt(Wt.length, 256)
-      }
+
+    function rZ(ZZ) {
+      let {
+        difficulty: fZ,
+        labelShown: QZ = !0
+      } = ZZ;
+      const {
+        t: rZ
+      } = (0, sZ.J)(), NZ = aZ.f.indexOf(fZ) + 1;
+      return (0, pZ.jsxs)("span", {
+        className: `AchievementDifficultyPips ${yZ(fZ)}`,
+        children: [(0, pZ.jsx)("span", {
+          className: "AchievementDifficultyPipRow",
+          "aria-hidden": !0,
+          children: aZ.f.map(((ZZ, fZ) => (0, pZ.jsx)("span", {
+            className: fZ < NZ ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
+          }, ZZ)))
+        }), (0, pZ.jsx)("span", {
+          className: QZ ? "AchievementDifficultyLabel" : "VisuallyHidden",
+          children: (0, GZ.n)(rZ, fZ)
+        })]
+      })
     }
-    const Zt = new class {
-      constructor() {
-        this.rings = null, this.sample = new Float64Array(Ut.length), this.startedClient = null, this.startedAtMs = 0
-      }
-      get client() {
-        return this.startedClient
-      }
-      start(tt, rt) {
-        this.startedClient = tt, this.startedAtMs = performance.now(), null !== this.rings ? this.change(ft(tt)) : rt && this.allocate()
-      }
-      lockGained() {
-        this.allocate(), this.change(dt.lockGained)
-      }
-      allocate() {
-        null === this.rings && (this.rings = new Kt, null !== this.startedClient && this.changeAt(this.startedAtMs, ft(this.startedClient), 1))
-      }
-      step(tt, rt) {
-        var Bt;
-        tt[rt + 6] !== Yt.kM && (null === (Bt = this.rings) || void 0 === Bt || Bt.steps.push(tt, rt))
-      }
-      cameraSet(tt, rt) {
-        var Bt;
-        null === (Bt = this.rings) || void 0 === Bt || Bt.cameraSets.push(tt, rt)
-      }
-      mouseMove(tt, rt) {
-        const Bt = this.rings;
-        if (null === Bt) return;
-        const kt = this.sample;
-        kt[0] = tt.timeStamp, kt[1] = performance.now(), kt[2] = tt.movementX, kt[3] = tt.movementY, kt[4] = rt ? 1 : 0, Bt.events.push(kt)
-      }
-      frame(tt, rt, Bt, kt) {
-        const St = this.rings;
-        if (null === St || kt === Dt.none) return;
-        const Nt = this.sample;
-        Nt[0] = performance.now(), Nt[1] = tt, Nt[2] = rt, Nt[3] = Bt, Nt[4] = kt, St.frames.push(Nt)
-      }
-      change(tt) {
-        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.changeAt(performance.now(), tt, rt)
-      }
-      changeAt(tt, rt, Bt) {
-        const kt = this.rings;
-        if (null === kt) return;
-        const St = this.sample;
-        St[0] = tt, St[1] = rt, St[2] = Bt, kt.changes.push(St)
-      }
-      dumpText() {
-        var tt, rt;
-        const Bt = this.rings;
-        return [`look records (${this.startedClient}): ${nt.join(",")}`, ...null !== (tt = null === Bt || void 0 === Bt ? void 0 : Bt.steps.lines()) && void 0 !== tt ? tt : [], `mousemove events: ${Ut.join(",")}`, ...null !== (rt = null === Bt || void 0 === Bt ? void 0 : Bt.events.lines()) && void 0 !== rt ? rt : []].join("\n")
-      }
-      toJson(tt, rt) {
-        var Bt;
-        const St = tt - 6e4,
-          Nt = this.rings,
-          gt = function(tt, rt) {
-            var Bt;
-            let kt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            const Nt = null !== (Bt = null === tt || void 0 === tt ? void 0 : tt.rows(kt, St)) && void 0 !== Bt ? Bt : [];
-            return {
-              columns: rt,
-              fromMs: 0 === Nt.length ? null : Nt[0][kt],
-              rows: Nt
+  },
+  44979: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => yZ
+    });
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(1509),
+      pZ = QZ(1395);
+
+    function yZ(ZZ) {
+      let {
+        value: fZ,
+        target: QZ,
+        compact: aZ = !1
+      } = ZZ;
+      const {
+        t: yZ,
+        selectedLanguage: rZ
+      } = (0, GZ.J)(), NZ = yZ("achievements:progress", {
+        value: fZ.toLocaleString(rZ.code),
+        target: QZ.toLocaleString(rZ.code)
+      });
+      return (0, pZ.jsxs)("div", {
+        className: sZ()("AchievementProgress", {
+          Compact: aZ
+        }),
+        children: [(0, pZ.jsx)("div", {
+          className: "AchievementProgressBar",
+          role: "progressbar",
+          "aria-valuemin": 0,
+          "aria-valuemax": QZ,
+          "aria-valuenow": fZ,
+          "aria-valuetext": NZ,
+          children: (0, pZ.jsx)("div", {
+            className: "AchievementProgressBarFill",
+            style: {
+              width: `${Math.min(100,100*fZ/QZ)}%`
             }
-          };
-        return {
-          version: kt.d,
-          client: null !== (Bt = this.startedClient) && void 0 !== Bt ? Bt : "not started",
-          savedAt: (new Date).toISOString(),
-          savedAtMs: tt,
-          keptMs: 6e4,
-          page: window.location.href,
-          userAgent: navigator.userAgent,
-          devicePixelRatio: window.devicePixelRatio,
-          screen: {
-            width: window.screen.width,
-            height: window.screen.height
-          },
-          IU: null !== document.pointerLockElement,
-          visibility: document.visibilityState,
-          ...rt,
-          outcomes: Yt,
-          frameKinds: Dt,
-          changes: dt,
-          lookSteps: gt(null === Nt || void 0 === Nt ? void 0 : Nt.steps, nt),
-          mouseMoves: gt(null === Nt || void 0 === Nt ? void 0 : Nt.events, Ut, 1),
-          frames: gt(null === Nt || void 0 === Nt ? void 0 : Nt.frames, Mt),
-          cameraSets: gt(null === Nt || void 0 === Nt ? void 0 : Nt.cameraSets, it),
-          pageChanges: gt(null === Nt || void 0 === Nt ? void 0 : Nt.changes, Wt)
+          })
+        }), (0, pZ.jsx)("span", {
+          className: "AchievementProgressLabel",
+          children: NZ
+        })]
+      })
+    }
+  },
+  45023: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => NZ
+    });
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(1509),
+      pZ = QZ(1829),
+      yZ = QZ(42598),
+      rZ = QZ(1395);
+
+    function NZ(ZZ) {
+      let {
+        rarity: fZ,
+        className: QZ
+      } = ZZ;
+      const {
+        t: aZ,
+        selectedLanguage: NZ
+      } = (0, GZ.J)();
+      return (0, rZ.jsxs)("span", {
+        className: sZ()("AchievementRarityLabel", `AchievementRarity-${fZ.tier}`, QZ),
+        children: [(0, rZ.jsx)(pZ.d, {
+          name: "gem"
+        }), (0, yZ.v)(aZ, NZ.code, fZ)]
+      })
+    }
+  },
+  45008: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => KZ,
+      g: () => IZ,
+      h: () => qZ,
+      l: () => yZ,
+      p: () => CZ,
+      q: () => zZ,
+      s: () => hZ,
+      t: () => uZ,
+      v: () => NZ,
+      x: () => vZ,
+      y: () => gZ
+    });
+    var aZ = QZ(4775),
+      sZ = QZ(44962),
+      GZ = QZ(45015);
+
+    function pZ(ZZ) {
+      var fZ, QZ;
+      const aZ = ZZ.filter((ZZ => null !== ZZ.unlockedAt)),
+        sZ = null !== (fZ = aZ.at(-1)) && void 0 !== fZ ? fZ : ZZ[0],
+        GZ = null !== (QZ = ZZ.slice(null === sZ.unlockedAt ? 0 : ZZ.indexOf(sZ) + 1).find((ZZ => null === ZZ.unlockedAt))) && void 0 !== QZ ? QZ : null,
+        pZ = aZ.filter((ZZ => ZZ.toClaim));
+      return {
+        key: ZZ[0].key,
+        tiers: ZZ,
+        face: sZ,
+        next: GZ,
+        toClaim: pZ
+      }
+    }
+
+    function yZ(ZZ) {
+      if (0 === ZZ.toClaim.length) return null;
+      const fZ = ZZ.toClaim.filter((ZZ => ZZ.claimableHere)),
+        QZ = fZ.length > 0 ? fZ : ZZ.toClaim;
+      let aZ = 0;
+      for (const sZ of QZ) aZ += sZ.xp;
+      return {
+        keys: fZ.map((ZZ => ZZ.key)),
+        xp: aZ,
+        rewards: (0, sZ.h)(QZ.map((ZZ => ZZ.reward))),
+        here: fZ.length > 0
+      }
+    }
+
+    function rZ(ZZ) {
+      let fZ = null;
+      for (const QZ of ZZ.toClaim) QZ.claimableHere && (null === fZ || QZ.unlockedAt > fZ) && (fZ = QZ.unlockedAt);
+      return fZ
+    }
+
+    function NZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return IZ((0, GZ.p)(ZZ, fZ, QZ).filter((ZZ => !(0, aZ.rb)(ZZ.definition, QZ))), (0, aZ.hb)(fZ))
+    }
+
+    function gZ(ZZ, fZ) {
+      return (0, aZ.lb)(ZZ, fZ).length > 0
+    }
+
+    function IZ(ZZ, fZ) {
+      const QZ = new Map(ZZ.map((ZZ => [ZZ.id, ZZ]))),
+        aZ = new Map;
+      for (const GZ of fZ) {
+        const ZZ = GZ.ids.flatMap((ZZ => {
+          var fZ;
+          return null !== (fZ = QZ.get(ZZ)) && void 0 !== fZ ? fZ : []
+        }));
+        for (const fZ of GZ.ids) aZ.set(fZ, ZZ)
+      }
+      const sZ = [];
+      for (const GZ of ZZ) {
+        const ZZ = aZ.get(GZ.id);
+        ZZ ? ZZ[0] === GZ && sZ.push(pZ(ZZ)) : sZ.push(pZ([GZ]))
+      }
+      return sZ
+    }
+
+    function CZ(ZZ) {
+      let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      const QZ = ZZ.scopes.filter((ZZ => ZZ !== aZ.pb)),
+        sZ = ZZ => {
+          if (ZZ.scope === aZ.pb) return QZ.length;
+          const fZ = QZ.indexOf(ZZ.scope);
+          return -1 === fZ ? QZ.length + 1 : fZ
+        };
+      return ZZ.shown.sets.filter((ZZ => gZ(ZZ, fZ))).sort(((ZZ, fZ) => sZ(ZZ) - sZ(fZ)))
+    }
+
+    function KZ(ZZ, fZ) {
+      return ZZ.tiers.some((ZZ => ZZ.key === fZ))
+    }
+
+    function vZ(ZZ, fZ) {
+      var QZ;
+      return null !== (QZ = ZZ.tiers.find((ZZ => ZZ.key === fZ))) && void 0 !== QZ ? QZ : ZZ.face
+    }
+
+    function uZ(ZZ, fZ) {
+      return ZZ.tiers.filter((ZZ => ZZ !== fZ))
+    }
+
+    function qZ(ZZ, fZ) {
+      var QZ;
+      return null !== (QZ = ZZ.find((ZZ => KZ(ZZ, fZ)))) && void 0 !== QZ ? QZ : null
+    }
+
+    function zZ(ZZ) {
+      var fZ, QZ;
+      let aZ = null;
+      for (const pZ of ZZ) {
+        var sZ;
+        const {
+          next: ZZ
+        } = pZ;
+        if (!ZZ || !(0, GZ.v)(ZZ)) continue;
+        const fZ = null === (sZ = aZ) || void 0 === sZ ? void 0 : sZ.next;
+        (!fZ || (0, GZ.g)(ZZ, fZ) < 0) && (aZ = pZ)
+      }
+      return null !== (fZ = null === (QZ = aZ) || void 0 === QZ ? void 0 : QZ.key) && void 0 !== fZ ? fZ : null
+    }
+
+    function hZ(ZZ, fZ) {
+      var QZ, aZ, sZ, pZ, yZ;
+      let NZ = null;
+      for (const GZ of fZ) {
+        const ZZ = rZ(GZ);
+        null !== ZZ && (null === NZ || ZZ > NZ.at) && (NZ = {
+          key: GZ.key,
+          at: ZZ
+        })
+      }
+      if (NZ) return NZ.key;
+      const gZ = null === (QZ = fZ[0]) || void 0 === QZ ? void 0 : QZ.face.scope,
+        IZ = void 0 !== gZ && ZZ.scopes.includes(gZ) ? zZ(fZ) : null;
+      if (null !== IZ) return IZ;
+      const CZ = null !== (aZ = null !== (sZ = null !== (pZ = fZ.find((ZZ => {
+        let {
+          next: fZ
+        } = ZZ;
+        return null !== fZ && (0, GZ.v)(fZ)
+      }))) && void 0 !== pZ ? pZ : fZ.find((ZZ => {
+        let {
+          next: fZ
+        } = ZZ;
+        return null !== fZ && !fZ.hidden
+      }))) && void 0 !== sZ ? sZ : fZ.find((ZZ => {
+        let {
+          next: fZ
+        } = ZZ;
+        return null !== fZ
+      }))) && void 0 !== aZ ? aZ : fZ[0];
+      return null !== (yZ = null === CZ || void 0 === CZ ? void 0 : CZ.key) && void 0 !== yZ ? yZ : null
+    }
+  },
+  44955: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => IZ,
+      e: () => NZ,
+      g: () => KZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(44959);
+
+    function GZ(ZZ) {
+      let {
+        achRarities: fZ
+      } = ZZ;
+      return new Map(Object.entries(fZ).map((ZZ => {
+        let [fZ, {
+          achPercent: QZ,
+          achTier: aZ
+        }] = ZZ;
+        return [fZ, {
+          percent: QZ,
+          tier: aZ
+        }]
+      })))
+    }
+    var pZ = QZ(1957),
+      yZ = QZ(1428),
+      rZ = QZ(20);
+
+    function NZ() {
+      const [ZZ, fZ] = (0, aZ.useState)((() => sZ.achievementClientState.getSnapshot()));
+      return (0, aZ.useEffect)((() => (fZ(sZ.achievementClientState.getSnapshot()), sZ.achievementClientState.subscribe((() => {
+        fZ(sZ.achievementClientState.getSnapshot())
+      })))), []), ZZ
+    }
+    const gZ = new class {
+      constructor(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.fetchRarities = ZZ, this.now = fZ, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
+      }
+      get() {
+        return this.rarities
+      }
+      subscribe(ZZ) {
+        return this.listeners.add(ZZ), () => {
+          this.listeners.delete(ZZ)
         }
       }
-      save(tt) {
-        const rt = JSON.stringify(this.toJson(performance.now(), tt));
-        (0, St.d)(new Blob([rt], {
-          type: "application/json"
-        }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
+      load() {
+        const ZZ = this.now();
+        this.mocked || this.fetching || null !== this.fetchedAtMs && ZZ - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = ZZ, this.fetchRarities().then((ZZ => {
+          this.mocked || this.set(GZ(ZZ))
+        }), (ZZ => {
+          console.error("Failed to load achievement rarities", ZZ)
+        })).finally((() => {
+          this.fetching = !1
+        })))
+      }
+      setMock(ZZ) {
+        this.mocked = !0, this.set(GZ(ZZ))
+      }
+      set(ZZ) {
+        this.rarities = ZZ;
+        for (const fZ of this.listeners) fZ()
+      }
+    }((async () => pZ.c.makeSocialApiRequest("/social/get-achievement-rarity", await yZ.userContextManager.getCurrentUserContext())));
+
+    function IZ() {
+      const [ZZ, fZ] = (0, aZ.useState)((() => gZ.get()));
+      return (0, aZ.useEffect)((() => (gZ.load(), fZ(gZ.get()), gZ.subscribe((() => {
+        fZ(gZ.get())
+      })))), []), ZZ
+    }
+    const CZ = (0, aZ.createContext)(null);
+
+    function KZ() {
+      const ZZ = (0, aZ.useContext)(CZ),
+        {
+          gameState: fZ
+        } = (0, rZ.p)(["gameState"]),
+        {
+          hasRecord: QZ
+        } = NZ();
+      return null !== ZZ && void 0 !== ZZ ? ZZ : "inGame" === fZ && QZ
+    }
+  },
+  44999: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => IZ,
+      f: () => uZ,
+      g: () => nZ,
+      i: () => hZ,
+      k: () => zZ,
+      o: () => qZ,
+      r: () => JZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(4775),
+      GZ = QZ(45008),
+      pZ = QZ(42598),
+      yZ = QZ(45015);
+    const rZ = 6e4,
+      NZ = 60 * rZ,
+      gZ = 24 * NZ;
+
+    function IZ(ZZ, fZ) {
+      const QZ = ZZ - fZ;
+      return QZ <= 0 ? null : QZ >= gZ ? {
+        unit: "days",
+        count: Math.floor(QZ / gZ)
+      } : QZ >= NZ ? {
+        unit: "hours",
+        count: Math.floor(QZ / NZ)
+      } : {
+        unit: "minutes",
+        count: Math.max(1, Math.floor(QZ / rZ))
+      }
+    }
+
+    function CZ(ZZ) {
+      let {
+        retiresAt: fZ
+      } = ZZ;
+      return void 0 === fZ ? null : Date.parse(fZ)
+    }
+
+    function KZ(ZZ) {
+      return ZZ.hidesCountdown ? null : CZ(ZZ)
+    }
+
+    function vZ(ZZ, fZ) {
+      return (0, sZ.rb)(ZZ, fZ) ? null : KZ(ZZ)
+    }
+
+    function uZ(ZZ, fZ) {
+      let QZ = null;
+      for (const aZ of ZZ.tiers) {
+        const ZZ = null === aZ.unlockedAt ? vZ(aZ.definition, fZ) : null;
+        null !== ZZ && (null === QZ || ZZ < QZ) && (QZ = ZZ)
+      }
+      return QZ
+    }
+
+    function qZ(ZZ) {
+      const fZ = Object.values(ZZ.achievements).map((ZZ => {
+        var fZ;
+        return null !== (fZ = KZ(ZZ)) && void 0 !== fZ ? fZ : Number.NaN
+      }));
+      return fZ.length > 0 && !Number.isNaN(fZ[0]) && fZ.every((ZZ => ZZ === fZ[0])) ? fZ[0] : null
+    }
+
+    function zZ(ZZ) {
+      if (void 0 === ZZ.retiresAt) return null;
+      const fZ = void 0 === ZZ.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(ZZ.addedAt);
+      return Math.max(fZ, Date.parse(ZZ.retiresAt) - gZ)
+    }
+
+    function hZ(ZZ, fZ, QZ, aZ) {
+      let {
+        definition: GZ,
+        unlockedAt: yZ
+      } = QZ;
+      const rZ = null === yZ ? vZ(GZ, aZ) : null,
+        NZ = null === rZ ? null : IZ(rZ, aZ);
+      if (null !== NZ) return (0, pZ.q)(ZZ, fZ, NZ);
+      if (!(0, sZ.rb)(GZ, aZ)) return null;
+      const gZ = zZ(GZ);
+      return null === gZ ? ZZ("achievements:limitedTime") : ZZ("achievements:limitedTimeOn", {
+        date: (0, pZ.g)(fZ, gZ)
+      })
+    }
+
+    function oZ(ZZ, fZ, QZ) {
+      const aZ = Object.keys(fZ.achievements).filter((ZZ => (0, sZ.rb)(fZ.achievements[ZZ], QZ))).map((QZ => (0, yZ.l)(ZZ, fZ, QZ))).filter((ZZ => null !== ZZ.unlockedAt)),
+        pZ = Object.keys(fZ.counters).map((ZZ => ({
+          counter: ZZ,
+          ids: (0, sZ.W)(fZ, ZZ)
+        })));
+      return (0, GZ.g)(aZ, pZ)
+    }
+
+    function nZ(ZZ, fZ) {
+      const QZ = [],
+        aZ = [];
+      for (const sZ of ZZ.shown.sets) {
+        const pZ = oZ(ZZ, sZ, fZ);
+        0 !== pZ.length && ((0, GZ.y)(sZ, fZ) ? QZ.push(...pZ) : aZ.push({
+          set: sZ,
+          badges: pZ
+        }))
+      }
+      return QZ.length > 0 ? [{
+        set: null,
+        badges: QZ
+      }, ...aZ] : aZ
+    }
+
+    function JZ(ZZ) {
+      const [fZ, QZ] = (0, aZ.useState)(Date.now);
+      let GZ = Number.POSITIVE_INFINITY;
+      for (const aZ of ZZ)
+        for (const ZZ of Object.values(aZ.achievements)) {
+          const QZ = (0, sZ.rb)(ZZ, fZ) ? null : CZ(ZZ);
+          GZ = Math.min(GZ, null !== QZ && void 0 !== QZ ? QZ : Number.POSITIVE_INFINITY)
+        }
+      return (0, aZ.useEffect)((() => {
+        if (GZ === Number.POSITIVE_INFINITY) return;
+        const ZZ = setTimeout((() => {
+          QZ(Date.now())
+        }), Math.min(rZ, GZ - fZ));
+        return () => {
+          clearTimeout(ZZ)
+        }
+      }), [fZ, GZ]), fZ
+    }
+  },
+  45015: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      A: () => WZ,
+      c: () => vZ,
+      g: () => bZ,
+      h: () => zZ,
+      l: () => KZ,
+      o: () => qZ,
+      p: () => oZ,
+      t: () => uZ,
+      v: () => cZ,
+      z: () => nZ
+    });
+    var aZ = QZ(155),
+      sZ = QZ(4775),
+      GZ = QZ(4768),
+      pZ = QZ(42574),
+      yZ = QZ(44939),
+      rZ = QZ(42144),
+      NZ = QZ(4753);
+    const gZ = new Map;
+
+    function IZ(ZZ) {
+      let fZ = gZ.get(ZZ);
+      if (!fZ) {
+        fZ = new Map;
+        for (const QZ of (0, sZ.hb)(ZZ)) QZ.ids.forEach(((ZZ, aZ) => {
+          fZ.set(ZZ, {
+            index: aZ + 1,
+            count: QZ.ids.length
+          })
+        }));
+        gZ.set(ZZ, fZ)
+      }
+      return fZ
+    }
+
+    function CZ(ZZ, fZ) {
+      var QZ;
+      const aZ = null === (QZ = fZ.progress) || void 0 === QZ ? void 0 : QZ.counter;
+      return ZZ.scope === sZ.pb && void 0 !== aZ && sZ.G.includes(aZ)
+    }
+
+    function KZ(ZZ, fZ, QZ) {
+      var yZ, rZ, NZ, gZ;
+      const KZ = fZ.achievements[QZ],
+        vZ = (0, GZ.e)(fZ.scope, QZ),
+        uZ = Object.hasOwn(ZZ.unlocks, vZ) ? ZZ.unlocks[vZ] : null,
+        qZ = ZZ.unclaimed.includes(vZ),
+        zZ = null !== (yZ = null === (rZ = KZ.progress) || void 0 === rZ ? void 0 : rZ.target) && void 0 !== yZ ? yZ : 0,
+        hZ = KZ.progress && (0, GZ.e)(fZ.scope, KZ.progress.counter),
+        oZ = hZ && Object.hasOwn(ZZ.counters, hZ) ? ZZ.counters[hZ] : 0,
+        nZ = void 0 !== ZZ.otherPlayer,
+        JZ = !nZ && null === uZ && void 0 !== KZ.progress && zZ > 1;
+      return {
+        key: vZ,
+        scope: fZ.scope,
+        id: QZ,
+        definition: KZ,
+        difficulty: (0, sZ.T)(KZ),
+        xp: (0, sZ.ib)(KZ),
+        unlockedAt: uZ,
+        undated: nZ && null !== uZ,
+        toClaim: qZ,
+        claimableHere: qZ && pZ.e.isClaimableIn(vZ, ZZ.rewardScopes),
+        reward: pZ.e.getReward(vZ),
+        progress: JZ ? {
+          value: Math.min(oZ, zZ),
+          target: zZ
+        } : null,
+        tier: null !== (NZ = IZ(fZ).get(QZ)) && void 0 !== NZ ? NZ : null,
+        hidden: null === uZ && !0 === KZ.secret,
+        meta: CZ(fZ, KZ),
+        progressLimit: (0, sZ.Z)(fZ, KZ),
+        companion: null === uZ ? null : null !== (gZ = (0, aZ.e)(ZZ.companions, vZ)) && void 0 !== gZ ? gZ : null,
+        countsIn: (0, sZ.P)(fZ, QZ),
+        countsInMaxPerMinute: (0, sZ._)(fZ, KZ)
+      }
+    }
+
+    function vZ(ZZ, fZ, QZ) {
+      var sZ, GZ;
+      const NZ = (0, aZ.j)();
+      for (const aZ of fZ.achUnlocked) NZ[aZ] = 0;
+      return {
+        hasRecord: !0,
+        releasedScopes: QZ,
+        shown: (0, yZ.d)(pZ.e, QZ).shown,
+        scopes: [],
+        rewardScopes: [],
+        unlocks: NZ,
+        claims: NZ,
+        counters: (0, aZ.j)(),
+        xp: null !== (sZ = ZZ.achXp) && void 0 !== sZ ? sZ : 0,
+        level: (0, rZ.m)(null !== (GZ = ZZ.achXp) && void 0 !== GZ ? GZ : 0),
+        unclaimed: [],
+        claimable: [],
+        showcase: ZZ.achShowcase,
+        creatorGames: [],
+        creatorSet: null,
+        companions: (0, aZ.j)(),
+        otherPlayer: {
+          secrets: fZ.achSecrets
+        }
+      }
+    }
+
+    function uZ(ZZ, fZ) {
+      var QZ, sZ, GZ;
+      return null !== (QZ = (0, aZ.e)(null !== (sZ = null === (GZ = ZZ.otherPlayer) || void 0 === GZ ? void 0 : GZ.secrets) && void 0 !== sZ ? sZ : {}, fZ)) && void 0 !== QZ ? QZ : 0
+    }
+
+    function qZ(ZZ) {
+      const fZ = new Map;
+      for (const {
+          definition: aZ
+        }
+        of ZZ) {
+        var QZ;
+        if (aZ.hint) fZ.set(aZ.hint, (null !== (QZ = fZ.get(aZ.hint)) && void 0 !== QZ ? QZ : 0) + 1)
+      }
+      return [...fZ]
+    }
+
+    function zZ(ZZ, fZ) {
+      const QZ = (0, GZ.i)(fZ),
+        aZ = QZ && ZZ.shown.getAchievementSet(QZ.scope);
+      return aZ && Object.hasOwn(aZ.achievements, QZ.name) ? KZ(ZZ, aZ, QZ.name) : null
+    }
+
+    function hZ(ZZ, fZ) {
+      return (0, NZ.d)(fZ) || Object.hasOwn(ZZ.unlocks, fZ)
+    }
+
+    function oZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return Object.keys(fZ.achievements).map((QZ => KZ(ZZ, fZ, QZ))).filter((fZ => hZ(ZZ, fZ.key) && (!(0, sZ.rb)(fZ.definition, QZ) || null !== fZ.unlockedAt)))
+    }
+
+    function nZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
+        aZ = 0,
+        pZ = 0,
+        yZ = 0;
+      const rZ = [];
+      for (const NZ of (0, sZ.lb)(fZ, QZ)) {
+        const QZ = (0, GZ.e)(fZ.scope, NZ);
+        if (!hZ(ZZ, QZ)) continue;
+        rZ.push(NZ);
+        const gZ = (0, sZ.ib)(fZ.achievements[NZ]);
+        yZ += gZ, Object.hasOwn(ZZ.unlocks, QZ) && (aZ++, pZ += Object.hasOwn(ZZ.claims, QZ) ? gZ : 0)
+      }
+      return aZ = Math.min(rZ.length, aZ + uZ(ZZ, fZ.scope)), {
+        scope: fZ.scope,
+        unlocked: aZ,
+        total: rZ.length,
+        toClaim: ZZ.unclaimed.filter((ZZ => {
+          const QZ = (0, GZ.i)(ZZ);
+          return (null === QZ || void 0 === QZ ? void 0 : QZ.scope) === fZ.scope && rZ.includes(QZ.name)
+        })).length,
+        earnedXp: pZ,
+        totalXp: yZ,
+        fraction: 0 === rZ.length ? 0 : aZ / rZ.length,
+        mastered: rZ.length > 0 && aZ === rZ.length
+      }
+    }
+
+    function JZ(ZZ) {
+      return null === ZZ.progress ? 0 : ZZ.progress.value / ZZ.progress.target
+    }
+
+    function cZ(ZZ) {
+      return null === ZZ.unlockedAt && !ZZ.hidden && !(0, sZ.rb)(ZZ.definition) && null !== ZZ.progress && ZZ.progress.value > 0
+    }
+
+    function bZ(ZZ, fZ) {
+      return JZ(fZ) - JZ(ZZ) || ZZ.xp - fZ.xp
+    }
+    const AZ = [
+      [10, "X"],
+      [9, "IX"],
+      [5, "V"],
+      [4, "IV"],
+      [1, "I"]
+    ];
+
+    function WZ(ZZ) {
+      let fZ = ZZ,
+        QZ = "";
+      for (const [aZ, sZ] of AZ)
+        for (; fZ >= aZ;) QZ += sZ, fZ -= aZ;
+      return QZ
+    }
+  },
+  42612: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      getPlayerAchievementsRequest: () => JZ,
+      invalidatePlayerAchievements: () => uZ,
+      prefetchPlayerAchievements: () => cZ,
+      usePlayerAchievements: () => bZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(2174),
+      GZ = QZ.n(sZ),
+      pZ = QZ(459),
+      yZ = QZ(472),
+      rZ = QZ(2379),
+      NZ = QZ(1957),
+      gZ = QZ(2195),
+      IZ = QZ(2188),
+      CZ = QZ(1422);
+    const KZ = new(GZ())({
+        ttl: 6e4,
+        max: 100
+      }),
+      vZ = new Set;
+
+    function uZ() {
+      KZ.clear();
+      for (const ZZ of vZ) ZZ()
+    }
+
+    function qZ(ZZ) {
+      var fZ, QZ, aZ;
+      return `${null!==(fZ=ZZ.playerUrlId)&&void 0!==fZ?fZ:""}|${null!==(QZ=ZZ.playerLowerCaseName)&&void 0!==QZ?QZ:""}|${null!==(aZ=ZZ.achScope)&&void 0!==aZ?aZ:""}|${!0===ZZ.achAll}`
+    }
+    const zZ = new Set([420, 435]),
+      hZ = new WeakSet;
+    const oZ = 1500;
+
+    function nZ(ZZ, fZ) {
+      const QZ = qZ(fZ),
+        aZ = KZ.get(QZ);
+      if ((null === aZ || void 0 === aZ ? void 0 : aZ.userContext) === ZZ) return aZ.response;
+      const sZ = async function(ZZ, fZ) {
+        try {
+          return await ZZ()
+        } catch (aZ) {
+          var QZ;
+          if (!(aZ instanceof pZ.e) || 429 !== aZ.httpCode) throw aZ;
+          if (await (0, yZ.N)((0, gZ.k)(Math.max(oZ, null !== (QZ = aZ.retryAfterMs) && void 0 !== QZ ? QZ : 0))), !fZ()) throw hZ.add(aZ), aZ;
+          return ZZ()
+        }
+      }((() => NZ.c.makeSocialApiRequest("/social/get-player-achievements", ZZ, fZ)), (() => {
+        var ZZ;
+        return (null === (ZZ = KZ.get(QZ)) || void 0 === ZZ ? void 0 : ZZ.response) === sZ
+      })).then((ZZ => function(ZZ) {
+        var fZ, QZ;
+        return null === ZZ.achView ? ZZ : {
+          ...ZZ,
+          achReleasedScopes: null !== (fZ = ZZ.achReleasedScopes) && void 0 !== fZ ? fZ : [],
+          achOwnAll: null !== (QZ = ZZ.achOwnAll) && void 0 !== QZ ? QZ : null
+        }
+      }(ZZ)));
+      return KZ.set(QZ, {
+        userContext: ZZ,
+        response: sZ
+      }), sZ.catch((ZZ => {
+        var fZ;
+        ! function(ZZ) {
+          ZZ instanceof pZ.e && zZ.has(ZZ.httpCode) || ZZ instanceof Error && hZ.has(ZZ) || (0, rZ.reportClientError)("uncaught", ZZ, `achievements_${(0,IZ.i)(ZZ)}`)
+        }(ZZ), (null === (fZ = KZ.get(QZ)) || void 0 === fZ ? void 0 : fZ.response) === sZ && KZ.delete(QZ)
+      })), sZ
+    }
+
+    function JZ(ZZ) {
+      return ZZ.urlId ? {
+        playerUrlId: ZZ.urlId
+      } : {
+        playerLowerCaseName: ZZ.name.toLowerCase()
+      }
+    }
+
+    function cZ(ZZ, fZ) {
+      nZ(ZZ, JZ(fZ))
+    }
+
+    function bZ(ZZ) {
+      const {
+        userContext: fZ,
+        isUserContextUpdating: QZ
+      } = (0, CZ.d)(), sZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.playerUrlId, GZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.playerLowerCaseName, pZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.achScope, yZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.achAll, rZ = ZZ && qZ(ZZ), [NZ, gZ] = (0, aZ.useState)({
+        key: null,
+        userContext: null,
+        state: {
+          status: "loading"
+        }
+      }), [IZ, KZ] = (0, aZ.useState)(0);
+      return (0, aZ.useEffect)((() => {
+        const ZZ = () => {
+          KZ((ZZ => ZZ + 1))
+        };
+        return vZ.add(ZZ), () => {
+          vZ.delete(ZZ)
+        }
+      }), []), (0, aZ.useEffect)((() => {
+        if (null === rZ || QZ) return;
+        let ZZ = !0;
+        return gZ((ZZ => ZZ.key === rZ && ZZ.userContext === fZ && "loaded" === ZZ.state.status ? ZZ : {
+          key: rZ,
+          userContext: fZ,
+          state: {
+            status: "loading"
+          }
+        })), nZ(fZ, {
+          playerUrlId: sZ,
+          playerLowerCaseName: GZ,
+          achScope: pZ,
+          achAll: yZ
+        }).then((QZ => {
+          ZZ && gZ({
+            key: rZ,
+            userContext: fZ,
+            state: {
+              status: "loaded",
+              response: QZ
+            }
+          })
+        })).catch((QZ => {
+          console.error("Failed to load player achievements", QZ), ZZ && gZ({
+            key: rZ,
+            userContext: fZ,
+            state: {
+              status: "failed"
+            }
+          })
+        })), () => {
+          ZZ = !1
+        }
+      }), [rZ, QZ, fZ, IZ]), NZ.key === rZ ? NZ.state : {
+        status: "loading"
       }
     }
   },
-  42163: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      LOOK_DEBUG_HEADER: () => xt,
-      endLookDebugTake: () => Kt,
-      saveLookCapture: () => Zt,
-      startLookDebug: () => ft
+  43044: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => sZ,
+      f: () => aZ,
+      j: () => yZ
     });
-    var kt = Bt(8095),
-      St = Bt(1652),
-      Nt = Bt(2525);
-    const gt = new Map(Object.entries(kt.A).map((tt => {
-      let [rt, Bt] = tt;
-      return [Bt, rt]
-    })));
+    const aZ = "Plugin|Achievements",
+      sZ = 8,
+      GZ = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
 
-    function Lt(tt) {
-      return (0, Nt.v)(tt).toFixed(1)
+    function pZ(ZZ) {
+      return "object" === typeof ZZ && null !== ZZ && !Array.isArray(ZZ)
     }
 
-    function Yt(tt, rt) {
-      return `camera set by ${gt.get(tt[rt+1])}: heading ${`${Lt(tt[rt+2])} -> ${Lt(tt[rt+4])}`} deg, pitch ${`${Lt(tt[rt+3])} -> ${Lt(tt[rt+5])}`} deg, at ${tt[rt].toFixed(1)} ms`
+    function yZ(ZZ) {
+      return pZ(ZZ) && GZ.includes(ZZ.achKind) ? ZZ : (console.warn("Ignored a malformed achievements message"), null)
     }
-    var Dt = Bt(42171),
-      dt = Bt(1198);
-    const xt = 2;
-
-    function nt(tt) {
-      return Number.isFinite(tt) ? String(Math.round(10 * tt) / 10) : String(tt)
-    }
-
-    function Ut(tt) {
-      return Number.isFinite(tt) ? tt.toFixed(1) : String(tt)
-    }
-    class Mt {
-      constructor() {
-        this.frames = 0, this.looked = 0, this.idle = 0, this.ott = 0, this.pastLimit = 0, this.lockSkips = 0, this.kM = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
-      }
-      moved() {
-        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.ott > 0 || this.dropped > 0 || this.cameraSets > 0
-      }
-      unlooked() {
-        return this.locklessFrames > 0 && this.pointerMoves >= 2 && 0 === this.rawFrames
-      }
-      inputWorthLogging() {
-        return this.locklessFrames > 0 || this.unpointedDrops > 0 || this.menuDrops > 0 || this.frozenDrops > 0
-      }
-      hasEvent() {
-        return this.ott > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
-      }
-    }
-    class it {
-      constructor() {
-        var tt = this;
-        this.topicOn = (0, St.p)("look"), this.remote = (0, St.q)(), this.tally = new Mt, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(rt) {
-          let Bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-          if (Dt.k.step(rt, Bt), !tt.topicOn) return;
-          const kt = rt[Bt],
-            St = rt[Bt + 1],
-            Nt = rt[Bt + 2],
-            gt = rt[Bt + 3],
-            Lt = rt[Bt + 4],
-            Yt = rt[Bt + 5],
-            dt = rt[Bt + 6],
-            xt = rt[Bt + 7],
-            Mt = rt[Bt + 8],
-            it = rt[Bt + 9],
-            Wt = tt.tally;
-          switch (Wt.frames++, Wt.menuFrames += rt[Bt + 10], Wt.frozenFrames += rt[Bt + 11], Wt.locklessFrames += rt[Bt + 12], Wt.unpointedDrops += rt[Bt + 13], Wt.menuDrops += rt[Bt + 14], Wt.frozenDrops += rt[Bt + 15], dt) {
-            case Dt.j.idle:
-              return void Wt.idle++;
-            case Dt.j.kM:
-              return void Wt.kM++;
-            case Dt.j.ett:
-              return Wt.lockSkips++, void(0 === Nt && 0 === gt || tt.outlier(`lock skip dropped raw (${nt(Nt)}, ${nt(gt)}) at ${Ut(kt)} ms`))
-          }
-          Wt.looked++, Number.isFinite(St) && (Wt.dtMin = Math.min(Wt.dtMin, St), Wt.dtMax = Math.max(Wt.dtMax, St), Wt.dtSum += St, St > 0 && (Wt.peakRate = Math.max(Wt.peakRate, Math.hypot(Lt, Yt) / St))), Wt.raw[0] += Nt, Wt.raw[1] += gt, 0 === Nt && 0 === gt || Wt.rawFrames++, Wt.turned[0] += Lt, Wt.turned[1] += Yt;
-          const ft = Math.abs(Nt) > it || Math.abs(gt) > it,
-            Kt = `raw (${nt(Nt)}, ${nt(gt)}) over ${Ut(St)} ms, limit ${nt(it)}, filter v (${xt.toFixed(3)}, ${Mt.toFixed(3)}) px/ms, at ${Ut(kt)} ms`;
-          dt === Dt.j.ott ? (Wt.ott++, tt.outlier(`spike put right: ${Kt} -> turned (${nt(Lt)}, ${nt(Yt)})`)) : ft ? (Wt.pastLimit++, tt.outlier(`kept past limit: ${Kt}`)) : St > 50 && (Wt.longFrames++, tt.remote || tt.outlier(`long frame: ${Kt}, turned in full`))
-        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = tt => {
-          this.pointerType = tt.pointerType, this.pointerMoved = "pointermove" === tt.type
-        }, this.onMouseMove = tt => {
-          var rt;
-          const Bt = null !== document.pointerLockElement;
-          if (Dt.k.mouseMove(tt, Bt), !this.topicOn) return;
-          const kt = this.tally,
-            {
-              movementX: St,
-              movementY: Nt
-            } = tt;
-          kt.events++, kt.pointers.set(this.pointerType, (null !== (rt = kt.pointers.get(this.pointerType)) && void 0 !== rt ? rt : 0) + 1);
-          const gt = Math.max(Math.abs(St), Math.abs(Nt));
-          kt.eventMax = Math.max(kt.eventMax, gt), gt > 0 && ("touch" !== this.pointerType || this.pointerMoved) && kt.pointerMoves++, gt >= 200 && (kt.bigEvents++, this.eventOutlier(`big mousemove (${St}, ${Nt}) at ${Ut(tt.timeStamp)} ms, lock ${Bt?"held":"free"}`))
-        }, this.onLockChange = () => {
-          const tt = document.pointerLockElement;
-          tt ? Dt.k.lockGained() : Dt.k.change(Dt.d.lockLost), this.topicOn && (0, St.l)("look", `pointer lock ${tt?`gained (${tt.tagName.toLowerCase()})`:"lost"} at ${Ut(performance.now())} ms`)
-        }, this.onLockError = () => {
-          Dt.k.change(Dt.d.lockError), this.topicOn && (0, St.l)("look", `pointer lock request failed at ${Ut(performance.now())} ms`)
-        }, this.onVisibility = () => {
-          Dt.k.change("hidden" === document.visibilityState ? Dt.d.hidden : Dt.d.visible), this.topicOn && (0, St.l)("look", `page ${document.visibilityState} at ${Ut(performance.now())} ms`)
-        }, this.onFocus = () => {
-          Dt.k.change(Dt.d.focus)
-        }, this.onBlur = () => {
-          Dt.k.change(Dt.d.blur)
-        }, this.flush = () => {
-          if (this.takeRecords(), !this.topicOn) return;
-          const tt = this.tally;
-          if (this.tally = new Mt, !tt.moved()) return;
-          if (this.remote && !tt.hasEvent()) {
-            const rt = performance.now();
-            if (!tt.unlooked() || rt - this.unlookedAtMs < 1e4) return;
-            this.unlookedAtMs = rt
-          }
-          const rt = tt.looked > 0 ? tt.dtSum / tt.looked : NaN,
-            Bt = [`${tt.frames} frames (${tt.looked} looked, ${tt.idle} idle${"wasm"===Dt.k.client?`, ${tt.kM} carried`:""})`, `dt avg ${Ut(rt)} min ${Ut(tt.dtMin)} max ${Ut(tt.dtMax)}, ${tt.longFrames} long`, `${tt.events} mousemoves (max ${nt(tt.eventMax)} px, ${tt.bigEvents} big)`, `raw (${nt(tt.raw[0])}, ${nt(tt.raw[1])}) turned (${nt(tt.turned[0])}, ${nt(tt.turned[1])})`, `peak ${tt.peakRate.toFixed(2)} px/ms`, `put right ${tt.ott}, past limit ${tt.pastLimit}, lock skips ${tt.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
-          tt.dropped > 0 && Bt.push(`${tt.dropped} doubled spike copies dropped`), tt.cameraSets > 0 && Bt.push(`${tt.cameraSets} camera sets`), tt.cameraSetsLost > 0 && Bt.push(`${tt.cameraSetsLost} camera set records lost`), tt.lost > 0 && Bt.push(`${tt.lost} records lost`), tt.suppressed > 0 && Bt.push(`${tt.suppressed} outlier lines not shown`), (0, St.l)("look", `1s: ${Bt.join("; ")}`);
-          const kt = [];
-          tt.events > 0 && kt.push(`moves by pointer: ${Array.from(tt.pointers,(tt=>{let[rt,Bt]=tt;return`${rt} ${Bt}`})).join(", ")}`), "wasm" === Dt.k.client && kt.push(`menu ${tt.menuFrames}, frozen ${tt.frozenFrames}, lockless ${tt.locklessFrames} frames`, `moves dropped: unpointed ${tt.unpointedDrops}, menu ${tt.menuDrops}, frozen ${tt.frozenDrops}`), kt.length > 0 && (!this.remote || tt.inputWorthLogging()) && (0, St.l)("look", `1s input: ${kt.join("; ")}`)
-        }
-      }
-      start(tt, rt) {
-        if (Dt.k.start(tt, null !== document.pointerLockElement), this.takes = rt, this.topicOn) {
-          const {
-            screen: rt
-          } = window;
-          (0, St.l)("look", `start: ${tt} client, dpr ${window.devicePixelRatio}, screen ${rt.width}x${rt.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
-        }
-        if (!this.started) {
-          if (this.started = !0, (0, dt.b)("mousemove", this.onMouseMove), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
-            for (const tt of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(tt, this.onPointer, {
-              capture: !0,
-              passive: !0
-            });
-          this.topicOn && !this.remote && (0, St.i)("look", (() => Dt.k.dumpText()))
-        }
-      }
-      outlier(tt) {
-        const rt = this.tally;
-        rt.outliers >= 20 ? rt.suppressed++ : (rt.outliers++, (0, St.l)("look", tt))
-      }
-      eventOutlier(tt) {
-        const rt = this.tally;
-        rt.eventLines >= 10 ? rt.suppressed++ : (rt.eventLines++, (0, St.l)("look", tt))
-      }
-      takeRecords() {
-        if (null === this.takes) return;
-        const tt = this.takes.look();
-        if (tt.length >= xt) {
-          this.counted(Dt.d.stepsLost, tt[0]), this.counted(Dt.d.droppedCopies, tt[1]);
-          for (let rt = xt; rt + Dt.f <= tt.length; rt += Dt.f) this.record(tt, rt)
-        }
-        const rt = this.takes.cameraSets();
-        if (rt.length >= kt.q) {
-          this.counted(Dt.d.cameraSetsLost, rt[0]);
-          for (let tt = kt.q; tt + kt.s <= rt.length; tt += kt.s) Dt.k.cameraSet(rt, tt), this.topicOn && (this.tally.cameraSets++, this.outlier(Yt(rt, tt)))
-        }
-      }
-      counted(tt, rt) {
-        if (0 === rt) return;
-        if (Dt.k.change(tt, rt), !this.topicOn) return;
-        const Bt = this.tally;
-        tt === Dt.d.droppedCopies ? Bt.dropped += rt : tt === Dt.d.stepsLost ? Bt.lost += rt : Bt.cameraSetsLost += rt
-      }
-      endTake() {
-        this.takeRecords(), this.takes = null
-      }
-    }
-    let Wt = null;
-
-    function ft(tt) {
-      let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      return Wt ??= new it, Wt.start(tt, rt), Wt.record
-    }
-
-    function Kt() {
-      var tt;
-      null === (tt = Wt) || void 0 === tt || tt.endTake()
-    }
-    async function Zt(tt) {
-      var rt;
-      null === (rt = Wt) || void 0 === rt || rt.takeRecords();
-      const {
-        clientHintsRead: kt,
-        debugDeviceLines: St
-      } = await Bt.e(38).then((() => Bt(10725)));
-      await kt, Dt.k.save({
-        ...tt,
-        device: St()
-      })
-    }
-  }
+  },
+  44987: () => {}
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

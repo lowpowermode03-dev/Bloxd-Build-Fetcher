@@ -1,407 +1,407 @@
 export const id = 346;
 export const ids = [346];
 export const modules = {
-  44277: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => St,
-      e: () => Kt,
-      g: () => ft,
-      i: () => Wt,
-      l: () => it,
-      m: () => Ut
+  44760: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => sZ,
+      e: () => hZ,
+      f: () => zZ,
+      j: () => qZ,
+      m: () => uZ,
+      n: () => KZ
     });
-    const kt = 4,
-      St = 1e4;
-    let Nt = 0,
-      gt = 0,
-      Lt = 0,
-      Yt = 0,
-      Dt = 0,
-      dt = 0,
-      xt = !1;
-    const nt = [];
+    const aZ = 4,
+      sZ = 1e4;
+    let GZ = 0,
+      pZ = 0,
+      yZ = 0,
+      rZ = 0,
+      NZ = 0,
+      gZ = 0,
+      IZ = !1;
+    const CZ = [];
 
-    function Ut(tt) {
-      nt.push(tt), Mt()
+    function KZ(ZZ) {
+      CZ.push(ZZ), vZ()
     }
 
-    function Mt() {
-      if (!xt) {
-        xt = !0;
+    function vZ() {
+      if (!IZ) {
+        IZ = !0;
         try {
-          for (; dt < kt && nt.length > 0;) {
-            const tt = nt.shift();
-            dt++;
-            let rt = !1;
-            const Bt = () => {
-                rt || (rt = !0, clearTimeout(kt), dt--, Mt())
+          for (; gZ < aZ && CZ.length > 0;) {
+            const ZZ = CZ.shift();
+            gZ++;
+            let fZ = !1;
+            const QZ = () => {
+                fZ || (fZ = !0, clearTimeout(aZ), gZ--, vZ())
               },
-              kt = setTimeout(Bt, St);
-            tt(Bt)
+              aZ = setTimeout(QZ, sZ);
+            ZZ(QZ)
           }
         } finally {
-          xt = !1
+          IZ = !1
         }
       }
     }
 
-    function it(tt, rt) {
-      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      Nt += Bt, gt += Bt * tt, Lt += Bt * rt
+    function uZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      GZ += QZ, pZ += QZ * ZZ, yZ += QZ * fZ
     }
 
-    function Wt() {
-      Yt++
+    function qZ() {
+      rZ++
     }
 
-    function ft() {
-      Dt++
+    function zZ() {
+      NZ++
     }
 
-    function Kt() {
+    function hZ() {
       return {
-        keptImages: Nt,
-        keptImageKiB: Math.round(gt / 1024),
-        keptDecodedKiB: Math.round(Lt / 1024),
-        imageRedecodes: Yt,
-        imageRedecodeFailures: Dt
+        keptImages: GZ,
+        keptImageKiB: Math.round(pZ / 1024),
+        keptDecodedKiB: Math.round(yZ / 1024),
+        imageRedecodes: rZ,
+        imageRedecodeFailures: NZ
       }
     }
   },
-  44181: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => wt,
-      h: () => nt,
-      j: () => Zt,
-      m: () => Qt,
-      n: () => Xt,
-      o: () => ht
+  44667: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => cZ,
+      f: () => CZ,
+      i: () => oZ,
+      j: () => JZ,
+      m: () => nZ,
+      q: () => bZ
     });
-    var kt = Bt(914),
-      St = Bt(13),
-      Nt = Bt(19),
-      gt = Bt(6178),
-      Lt = Bt(1590),
-      Yt = Bt(39267),
-      Dt = Bt(978),
-      dt = Bt(112),
-      xt = Bt(910);
+    var aZ = QZ(885),
+      sZ = QZ(20),
+      GZ = QZ(23),
+      pZ = QZ(6416),
+      yZ = QZ(1614),
+      rZ = QZ(39718),
+      NZ = QZ(979),
+      gZ = QZ(116),
+      IZ = QZ(877);
 
-    function nt() {
-      var tt;
-      const rt = (0, gt.G)(),
-        Bt = function(tt, rt) {
+    function CZ() {
+      var ZZ;
+      const fZ = (0, pZ.H)(),
+        QZ = function(ZZ, fZ) {
           return {
-            sampleCount: tt.antiAliasing ? 4 : 1,
-            n: (0, gt.z)(tt.pixelScale, rt),
-            pixelated: (0, gt.x)(tt.pixelSmoothing)
+            sampleCount: ZZ.antiAliasing ? 4 : 1,
+            n: (0, pZ.y)(ZZ.pixelScale, fZ),
+            pixelated: (0, pZ.u)(ZZ.pixelSmoothing)
           }
-        }(St.e.get("clientEscMenuOptions"), rt);
-      return Bt.sampleCount > 1 && (0, Yt.e)() && (Bt.sampleCount = 1), Bt.n = null !== (tt = (0, Yt.C)()) && void 0 !== tt ? tt : Bt.n, kt.e.includes((0, dt.getSoftwareRenderer)()) && (Bt.sampleCount = 1, Bt.n = Math.max(Bt.n, (0, gt.z)(xt.r.pixelScale, rt))), Bt
+        }(sZ.e.get("clientEscMenuOptions"), fZ);
+      return QZ.sampleCount > 1 && (0, rZ.d)() && (QZ.sampleCount = 1), QZ.n = null !== (ZZ = (0, rZ.v)()) && void 0 !== ZZ ? ZZ : QZ.n, aZ.h.includes((0, gZ.getSoftwareRenderer)()) && (QZ.sampleCount = 1, QZ.n = Math.max(QZ.n, (0, pZ.y)(IZ.s.pixelScale, fZ))), QZ
     }
-    let Ut = null,
-      Mt = null;
-    const it = new Set;
-    let Wt = null;
+    let KZ = null,
+      vZ = null;
+    const uZ = new Set;
+    let qZ = null;
 
-    function ft() {
-      for (const tt of it) tt()
+    function zZ() {
+      for (const ZZ of uZ) ZZ()
     }
 
-    function Kt() {
-      if (null === Ut) {
-        const tt = document.createElement("div");
-        tt.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", tt.setAttribute("aria-hidden", "true"), document.body.append(tt), Mt = tt, Ut = new gt.c(tt, ft)
+    function hZ() {
+      if (null === KZ) {
+        const ZZ = document.createElement("div");
+        ZZ.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", ZZ.setAttribute("aria-hidden", "true"), document.body.append(ZZ), vZ = ZZ, KZ = new pZ.d(ZZ, zZ)
       }
-      return Ut
+      return KZ
     }
 
-    function Zt(tt) {
-      const rt = (0, gt.l)(),
-        [Bt, kt] = Kt().size(rt);
-      return (0, gt.j)(Bt, kt, rt, tt.n)
+    function oZ(ZZ) {
+      const fZ = (0, pZ.l)(),
+        [QZ, aZ] = hZ().size(fZ);
+      return (0, pZ.j)(QZ, aZ, fZ, ZZ.n)
     }
 
-    function Xt(tt) {
-      var rt, Bt, kt, St;
-      const Nt = (0, gt.l)(),
-        [Yt, Dt] = Kt().size(Nt);
-      if (Yt <= 0 || Dt <= 0) return null;
-      const dt = (0, gt.j)(Yt, Dt, Nt, nt().n);
-      return (0, gt.f)(tt, dt), tt.style.left = `${null!==(rt=null===(Bt=Wt)||void 0===Bt?void 0:Bt.rect.left)&&void 0!==rt?rt:0}px`, tt.style.top = `${null!==(kt=null===(St=Wt)||void 0===St?void 0:St.rect.top)&&void 0!==kt?kt:0}px`, (0, Lt.Cb)(tt.style, Wt), dt
+    function nZ(ZZ) {
+      var fZ, QZ, aZ, sZ;
+      const GZ = (0, pZ.l)(),
+        [rZ, NZ] = hZ().size(GZ);
+      if (rZ <= 0 || NZ <= 0) return null;
+      const gZ = (0, pZ.j)(rZ, NZ, GZ, CZ().n);
+      return (0, pZ.h)(ZZ, gZ), ZZ.style.left = `${null!==(fZ=null===(QZ=qZ)||void 0===QZ?void 0:QZ.rect.left)&&void 0!==fZ?fZ:0}px`, ZZ.style.top = `${null!==(aZ=null===(sZ=qZ)||void 0===sZ?void 0:sZ.rect.top)&&void 0!==aZ?aZ:0}px`, (0, yZ.Fb)(ZZ.style, qZ), gZ
     }
 
-    function Qt(tt) {
-      Wt = tt, Kt(), (0, Lt.vb)(Mt.style, tt, ""), ft()
+    function JZ(ZZ) {
+      qZ = ZZ, hZ(), (0, yZ.wb)(vZ.style, ZZ, ""), zZ()
     }
 
-    function wt(tt, rt) {
-      tt.style.imageRendering = (0, gt.K)(rt.pixelated)
+    function cZ(ZZ, fZ) {
+      ZZ.style.imageRendering = (0, pZ.I)(fZ.pixelated)
     }
 
-    function ht(tt, rt) {
-      const Bt = (0, Nt.j)("appManagerUpdated|clientEscMenuOptions", (() => {
-          wt(tt, nt()), rt()
+    function bZ(ZZ, fZ) {
+      const QZ = (0, GZ.p)("appManagerUpdated|clientEscMenuOptions", (() => {
+          cZ(ZZ, CZ()), fZ()
         })),
-        kt = (0, Yt.N)(rt),
-        St = (0, Dt.s)(rt);
-      return Kt(), it.add(rt), () => {
-        Bt(), kt(), St(), it.delete(rt)
+        aZ = (0, rZ.H)(fZ),
+        sZ = (0, NZ.p)(fZ);
+      return hZ(), uZ.add(fZ), () => {
+        QZ(), aZ(), sZ(), uZ.delete(fZ)
       }
     }
   },
-  44257: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      C: () => Et,
-      E: () => tr,
-      I: () => Ht,
-      e: () => Kt,
-      f: () => Xt,
-      j: () => qt,
-      m: () => Qt,
-      q: () => Gt,
-      r: () => Ot,
-      u: () => Vt,
-      x: () => It,
-      z: () => vt
+  44739: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      A: () => mZ,
+      E: () => jZ,
+      G: () => BZ,
+      K: () => RZ,
+      b: () => hZ,
+      c: () => nZ,
+      g: () => DZ,
+      k: () => JZ,
+      n: () => xZ,
+      r: () => AZ,
+      t: () => HZ,
+      x: () => lZ
     });
-    var kt = Bt(3304),
-      St = Bt(1595),
-      Nt = Bt(44262),
-      gt = Bt(1203),
-      Lt = Bt(855),
-      Yt = Bt(6079),
-      Dt = Bt(6089),
-      dt = Bt(44277),
-      xt = Bt(39279);
-    const nt = 8388608,
-      Ut = 65536;
-    const Mt = 1e3,
-      it = 3e4,
-      Wt = dt.c,
-      ft = 2,
-      Kt = 6e4,
-      Zt = 2;
-    class Xt extends Error {
-      constructor(tt, rt, Bt) {
-        super(`${"fetch"===tt?"fetching":"decoding"} ${rt} failed`, Bt), this.stage = tt, this.source = rt, this.name = "ShellImageError"
+    var aZ = QZ(3420),
+      sZ = QZ(1621),
+      GZ = QZ(44742),
+      pZ = QZ(1247),
+      yZ = QZ(826),
+      rZ = QZ(6303),
+      NZ = QZ(6314),
+      gZ = QZ(44760),
+      IZ = QZ(39726);
+    const CZ = 8388608,
+      KZ = 65536;
+    const vZ = 1e3,
+      uZ = 3e4,
+      qZ = gZ.d,
+      zZ = 2,
+      hZ = 6e4,
+      oZ = 2;
+    class nZ extends Error {
+      constructor(ZZ, fZ, QZ) {
+        super(`${"fetch"===ZZ?"fetching":"decoding"} ${fZ} failed`, QZ), this.stage = ZZ, this.source = fZ, this.name = "ShellImageError"
       }
     }
-    async function Qt(tt) {
-      let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kt.I,
-        Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return jt(await wt(tt, rt), "string" === typeof tt ? tt : null, Bt)
+    async function JZ(ZZ) {
+      let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aZ.v,
+        QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return WZ(await cZ(ZZ, fZ), "string" === typeof ZZ ? ZZ : null, QZ)
     }
-    async function wt(tt, rt) {
-      if ("string" !== typeof tt) return tt;
+    async function cZ(ZZ, fZ) {
+      if ("string" !== typeof ZZ) return ZZ;
       try {
-        return await rt(tt)
-      } catch (Bt) {
-        throw new Xt("fetch", tt, {
-          cause: Bt
+        return await fZ(ZZ)
+      } catch (QZ) {
+        throw new nZ("fetch", ZZ, {
+          cause: QZ
         })
       }
     }
-    let ht = null;
+    let bZ = null;
 
-    function Ot(tt) {
-      ht = tt
+    function AZ(ZZ) {
+      bZ = ZZ
     }
-    async function jt(tt, rt, Bt) {
-      const kt = ht,
-        St = null === kt ? 0 : performance.now();
-      let Nt, gt = 0;
+    async function WZ(ZZ, fZ, QZ) {
+      const aZ = bZ,
+        sZ = null === aZ ? 0 : performance.now();
+      let GZ, pZ = 0;
       try {
-        const rt = new Blob([tt.slice()], {
+        const fZ = new Blob([ZZ.slice()], {
             type: "image/png"
           }),
-          St = createImageBitmap(rt, {
+          sZ = createImageBitmap(fZ, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none",
-            imageOrientation: Bt
+            imageOrientation: QZ
           });
-        gt = null === kt ? 0 : performance.now(), Nt = await St
-      } catch (Lt) {
-        throw new Xt("decode", null !== rt && void 0 !== rt ? rt : `${tt.byteLength} bytes`, {
-          cause: Lt
+        pZ = null === aZ ? 0 : performance.now(), GZ = await sZ
+      } catch (yZ) {
+        throw new nZ("decode", null !== fZ && void 0 !== fZ ? fZ : `${ZZ.byteLength} bytes`, {
+          cause: yZ
         })
       }
-      if (null !== kt) try {
-        kt({
-          url: rt,
-          bytes: tt.byteLength,
-          width: Nt.width,
-          height: Nt.height,
-          startMs: St,
-          returnedMs: gt,
+      if (null !== aZ) try {
+        aZ({
+          url: fZ,
+          bytes: ZZ.byteLength,
+          width: GZ.width,
+          height: GZ.height,
+          startMs: sZ,
+          returnedMs: pZ,
           resolvedMs: performance.now()
         })
-      } catch (Yt) {
-        console.warn("an image decode listener threw", Yt)
+      } catch (rZ) {
+        console.warn("an image decode listener threw", rZ)
       }
-      return Nt
+      return GZ
     }
-    async function Pt(tt, rt, Bt) {
-      const kt = URL.createObjectURL(new Blob([tt.slice()], {
+    async function SZ(ZZ, fZ, QZ) {
+      const aZ = URL.createObjectURL(new Blob([ZZ.slice()], {
         type: "image/png"
       }));
       try {
-        const tt = new Image;
-        return tt.src = kt, await tt.decode(), await createImageBitmap(tt, {
+        const ZZ = new Image;
+        return ZZ.src = aZ, await ZZ.decode(), await createImageBitmap(ZZ, {
           premultiplyAlpha: "none",
           colorSpaceConversion: "none",
-          imageOrientation: Bt
+          imageOrientation: QZ
         })
-      } catch (St) {
-        throw new Xt("decode", null !== rt && void 0 !== rt ? rt : `${tt.byteLength} bytes`, {
-          cause: St
+      } catch (sZ) {
+        throw new nZ("decode", null !== fZ && void 0 !== fZ ? fZ : `${ZZ.byteLength} bytes`, {
+          cause: sZ
         })
       } finally {
-        URL.revokeObjectURL(kt)
+        URL.revokeObjectURL(aZ)
       }
     }
-    let ct = null;
-    const bt = new Map;
-    let mt = 1;
-    const yt = new Map;
+    let LZ = null;
+    const eZ = new Map;
+    let MZ = 1;
+    const XZ = new Map;
 
-    function Ft(tt) {
+    function dZ(ZZ) {
       if ("undefined" === typeof window) return null;
-      const rt = new URLSearchParams(window.location.search).get(tt);
-      if (null !== rt) return rt;
+      const fZ = new URLSearchParams(window.location.search).get(ZZ);
+      if (null !== fZ) return fZ;
       try {
-        return window.localStorage.getItem(tt)
+        return window.localStorage.getItem(ZZ)
       } catch {
         return null
       }
     }
 
-    function pt() {
-      var tt;
-      if (void 0 === (null === (tt = ct) || void 0 === tt ? void 0 : tt.Jtt) || (0, Dt.i)()) return !1;
-      const rt = Ft("labImageLevels");
-      return "on" === rt || "off" === rt ? "on" === rt : (0, xt.h)()
+    function EZ() {
+      var ZZ;
+      if (void 0 === (null === (ZZ = LZ) || void 0 === ZZ ? void 0 : ZZ.SZZ) || (0, NZ.q)()) return !1;
+      const fZ = dZ("labImageLevels");
+      return "on" === fZ || "off" === fZ ? "on" === fZ : (0, IZ.c)()
     }
-    let st = !1;
-    async function Ct(tt, rt, Bt) {
-      if (!pt()) return null;
-      const kt = await (0, Nt.n)(tt, "flipY" === rt, Bt.bleed).catch((tt => (console.warn("[shellImages] an image's levels couldn't be asked for; it loads as a bitmap", tt), "not_sent")));
-      return "string" === typeof kt ? (Yt = kt, st || (st = !0, console.warn(`[shellImages] an image loads without its mip levels, which the GPU draws: ${Yt} (said once a page)`), (0, St.logClientLineFromEveryPage)("image_levels_missing", {
-        ...(0, gt.c)(),
-        why: Yt,
-        site: Lt.siteUsed
-      })), null) : Tt(kt);
-      var Yt
-    }
-
-    function Vt(tt) {
-      return pt() ? Tt(tt()) : null
+    let tZ = !1;
+    async function iZ(ZZ, fZ, QZ) {
+      if (!EZ()) return null;
+      const aZ = await (0, GZ.j)(ZZ, "flipY" === fZ, QZ.bleed).catch((ZZ => (console.warn("[shellImages] an image's levels couldn't be asked for; it loads as a bitmap", ZZ), "not_sent")));
+      return "string" === typeof aZ ? (rZ = aZ, tZ || (tZ = !0, console.warn(`[shellImages] an image loads without its mip levels, which the GPU draws: ${rZ} (said once a page)`), (0, sZ.logClientLineFromEveryPage)("image_levels_missing", {
+        ...(0, pZ.d)(),
+        why: rZ,
+        site: yZ.siteUsed
+      })), null) : PZ(aZ);
+      var rZ
     }
 
-    function Tt(tt) {
-      var rt;
+    function HZ(ZZ) {
+      return EZ() ? PZ(ZZ()) : null
+    }
+
+    function PZ(ZZ) {
+      var fZ;
       let {
-        width: Bt,
-        height: kt,
-        texels: St
-      } = tt;
-      if (void 0 === (null === (rt = ct) || void 0 === rt ? void 0 : rt.Jtt)) return null;
-      const Nt = mt++;
-      return ct.Jtt(Nt, Bt, kt, St), {
-        id: Nt,
-        width: Bt,
-        height: kt
+        width: QZ,
+        height: aZ,
+        texels: sZ
+      } = ZZ;
+      if (void 0 === (null === (fZ = LZ) || void 0 === fZ ? void 0 : fZ.SZZ)) return null;
+      const GZ = MZ++;
+      return LZ.SZZ(GZ, QZ, aZ, sZ), {
+        id: GZ,
+        width: QZ,
+        height: aZ
       }
     }
-    const ut = new Map,
-      Jt = new Map;
-    let At = null;
+    const UZ = new Map,
+      kZ = new Map;
+    let VZ = null;
 
-    function qt(tt) {
-      var rt;
-      if (ct = tt, null !== tt) {
-        null === (rt = tt.pI) || void 0 === rt || rt.call(tt, ot), pt() && (0, Nt.w)();
-        for (const [rt, Bt] of bt) zt(tt, rt, Bt);
-        bt.clear()
+    function DZ(ZZ) {
+      var fZ;
+      if (LZ = ZZ, null !== ZZ) {
+        null === (fZ = ZZ.pT) || void 0 === fZ || fZ.call(ZZ, FZ), EZ() && (0, GZ.o)();
+        for (const [fZ, QZ] of eZ) YZ(ZZ, fZ, QZ);
+        eZ.clear()
       }
     }
 
-    function zt(tt, rt, Bt) {
-      yt.has(rt) && void 0 !== tt.xG ? tt.xG(rt, Bt) : tt.zI(rt, Bt)
+    function YZ(ZZ, fZ, QZ) {
+      XZ.has(fZ) && void 0 !== ZZ.lT ? ZZ.lT(fZ, QZ) : ZZ.rT(fZ, QZ)
     }
 
-    function lt(tt, rt) {
-      ct ? zt(ct, tt, rt) : bt.set(tt, rt)
+    function OZ(ZZ, fZ) {
+      LZ ? YZ(LZ, ZZ, fZ) : eZ.set(ZZ, fZ)
     }
 
-    function ot(tt) {
-      const rt = yt.get(tt);
-      void 0 !== rt && (rt.wanted = !0, et(tt, rt))
+    function FZ(ZZ) {
+      const fZ = XZ.get(ZZ);
+      void 0 !== fZ && (fZ.wanted = !0, TZ(ZZ, fZ))
     }
 
-    function et(tt, rt) {
-      if (rt.trying || !rt.wanted || yt.get(tt) !== rt) return;
-      const Bt = function(tt) {
-        const rt = null === tt.rederive && "function" === typeof Image && "undefined" !== typeof URL && "function" === typeof URL.createObjectURL,
-          Bt = rt && tt.failures >= Zt && tt.failures % 2 === 0 ? "image" : "blob";
-        if (tt.unsettled[Bt] < ft) return Bt;
-        const kt = "image" === Bt ? "blob" : "image";
-        return ("blob" === kt || rt) && tt.unsettled[kt] < ft ? kt : null
-      }(rt);
-      null !== Bt ? (rt.trying = !0, (0, dt.m)((kt => {
-        yt.get(tt) === rt && rt.wanted ? function(tt, rt, Bt, kt) {
-          rt.unsettled[Bt]++;
-          let St = !1;
-          const Nt = setTimeout((() => {
-              Lt(new Error(`unsettled after ${Wt} ms`))
-            }), Wt),
-            gt = () => !St && (St = !0, clearTimeout(Nt), rt.trying = !1, kt(), !0),
-            Lt = Bt => {
-              gt() && yt.get(tt) === rt && rt.wanted && (rt.failures++, (0, dt.g)(), 1 === rt.failures && console.warn(`shellImages: decoding image ${tt} again failed; trying again until it decodes`, Bt), setTimeout((() => {
-                et(tt, rt)
-              }), Math.min(Mt * 2 ** (rt.failures - 1), it)))
+    function TZ(ZZ, fZ) {
+      if (fZ.trying || !fZ.wanted || XZ.get(ZZ) !== fZ) return;
+      const QZ = function(ZZ) {
+        const fZ = null === ZZ.rederive && "function" === typeof Image && "undefined" !== typeof URL && "function" === typeof URL.createObjectURL,
+          QZ = fZ && ZZ.failures >= oZ && ZZ.failures % 2 === 0 ? "image" : "blob";
+        if (ZZ.unsettled[QZ] < zZ) return QZ;
+        const aZ = "image" === QZ ? "blob" : "image";
+        return ("blob" === aZ || fZ) && ZZ.unsettled[aZ] < zZ ? aZ : null
+      }(fZ);
+      null !== QZ ? (fZ.trying = !0, (0, gZ.n)((aZ => {
+        XZ.get(ZZ) === fZ && fZ.wanted ? function(ZZ, fZ, QZ, aZ) {
+          fZ.unsettled[QZ]++;
+          let sZ = !1;
+          const GZ = setTimeout((() => {
+              yZ(new Error(`unsettled after ${qZ} ms`))
+            }), qZ),
+            pZ = () => !sZ && (sZ = !0, clearTimeout(GZ), fZ.trying = !1, aZ(), !0),
+            yZ = QZ => {
+              pZ() && XZ.get(ZZ) === fZ && fZ.wanted && (fZ.failures++, (0, gZ.f)(), 1 === fZ.failures && console.warn(`shellImages: decoding image ${ZZ} again failed; trying again until it decodes`, QZ), setTimeout((() => {
+                TZ(ZZ, fZ)
+              }), Math.min(vZ * 2 ** (fZ.failures - 1), uZ)))
             };
-          let Yt = !0;
-          const Dt = () => {
-              Yt && (Yt = !1, rt.unsettled[Bt]--, rt.blocked && (rt.blocked = !1, et(tt, rt)))
+          let rZ = !0;
+          const NZ = () => {
+              rZ && (rZ = !1, fZ.unsettled[QZ]--, fZ.blocked && (fZ.blocked = !1, TZ(ZZ, fZ)))
             },
-            xt = setTimeout(Dt, Kt),
-            nt = () => {
-              clearTimeout(xt), Dt()
+            IZ = setTimeout(NZ, hZ),
+            CZ = () => {
+              clearTimeout(IZ), NZ()
             };
-          (async function(tt, rt) {
-            if (null !== tt.rederive) return tt.rederive();
-            return ("image" === rt ? Pt : jt)(tt.bytes, tt.url, tt.orientation)
-          })(rt, Bt).then((Bt => {
-            gt(), yt.get(tt) === rt && rt.wanted ? (rt.wanted = !1, rt.failures = 0, (0, dt.i)(), lt(tt, Bt)) : Bt.close(), nt()
-          }), (tt => {
-            Lt(tt), nt()
+          (async function(ZZ, fZ) {
+            if (null !== ZZ.rederive) return ZZ.rederive();
+            return ("image" === fZ ? SZ : WZ)(ZZ.bytes, ZZ.url, ZZ.orientation)
+          })(fZ, QZ).then((QZ => {
+            pZ(), XZ.get(ZZ) === fZ && fZ.wanted ? (fZ.wanted = !1, fZ.failures = 0, (0, gZ.j)(), OZ(ZZ, QZ)) : QZ.close(), CZ()
+          }), (ZZ => {
+            yZ(ZZ), CZ()
           }))
-        }(tt, rt, Bt, kt) : (rt.trying = !1, kt())
-      }))) : rt.blocked = !0
+        }(ZZ, fZ, QZ, aZ) : (fZ.trying = !1, aZ())
+      }))) : fZ.blocked = !0
     }
 
-    function Ht() {
-      var tt;
-      return "function" === typeof(null === (tt = ct) || void 0 === tt ? void 0 : tt.Att)
+    function RZ() {
+      var ZZ;
+      return "function" === typeof(null === (ZZ = LZ) || void 0 === ZZ ? void 0 : ZZ.LZZ)
     }
 
-    function vt(tt, rt, Bt) {
-      const kt = ct;
-      if (void 0 === (null === kt || void 0 === kt ? void 0 : kt.Att)) return null;
-      const St = mt++;
-      return kt.Att(St, rt, Bt, tt), St
+    function mZ(ZZ, fZ, QZ) {
+      const aZ = LZ;
+      if (void 0 === (null === aZ || void 0 === aZ ? void 0 : aZ.LZZ)) return null;
+      const sZ = MZ++;
+      return aZ.LZZ(sZ, fZ, QZ, ZZ), sZ
     }
 
-    function It(tt, rt, Bt, kt) {
-      const St = mt++;
-      if ((0, Dt.i)()) {
-        const Nt = tt.width * tt.height * 4;
-        yt.set(St, {
-          bytes: rt,
-          rederive: Bt,
-          decodedBytes: Nt,
-          url: kt,
+    function lZ(ZZ, fZ, QZ, aZ) {
+      const sZ = MZ++;
+      if ((0, NZ.q)()) {
+        const GZ = ZZ.width * ZZ.height * 4;
+        XZ.set(sZ, {
+          bytes: fZ,
+          rederive: QZ,
+          decodedBytes: GZ,
+          url: aZ,
           orientation: "none",
           wanted: !1,
           trying: !1,
@@ -411,65 +411,65 @@ export const modules = {
           },
           blocked: !1,
           failures: 0
-        }), (0, dt.l)(rt.byteLength, Nt)
+        }), (0, gZ.m)(fZ.byteLength, GZ)
       }
-      return lt(St, tt), St
+      return OZ(sZ, ZZ), sZ
     }
-    async function Gt(tt, rt) {
-      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : kt.I,
-        St = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        Nt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        gt = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
-      if (Nt && "string" === typeof rt && function() {
-          if (null === At) {
+    async function xZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : aZ.v,
+        sZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        GZ = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+        pZ = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
+      if (GZ && "string" === typeof fZ && function() {
+          if (null === VZ) {
             if ("undefined" === typeof window) return !1;
-            At = "off" !== Ft("labAtlasReuse")
+            VZ = "off" !== dZ("labAtlasReuse")
           }
-          return At
+          return VZ
         }()) {
-        const kt = function(tt, rt, Bt, kt) {
-          const St = `${Bt} ${tt}`,
-            Nt = ut.get(St);
-          if (void 0 === Nt) {
-            const Nt = {
-              key: St,
-              holders: new Set([kt]),
-              loaded: Rt(tt, rt, Bt, !0)
+        const aZ = function(ZZ, fZ, QZ, aZ) {
+          const sZ = `${QZ} ${ZZ}`,
+            GZ = UZ.get(sZ);
+          if (void 0 === GZ) {
+            const GZ = {
+              key: sZ,
+              holders: new Set([aZ]),
+              loaded: wZ(ZZ, fZ, QZ, !0)
             };
-            return ut.set(St, Nt), Nt.loaded.then((tt => {
-              Jt.set(tt.id, Nt)
+            return UZ.set(sZ, GZ), GZ.loaded.then((ZZ => {
+              kZ.set(ZZ.id, GZ)
             }), (() => {
-              ut.get(St) === Nt && ut.delete(St)
-            })), Nt.loaded
+              UZ.get(sZ) === GZ && UZ.delete(sZ)
+            })), GZ.loaded
           }
-          if (Nt.holders.has(kt)) return null;
-          return Nt.holders.add(kt), Nt.loaded.catch((() => Rt(tt, rt, Bt, !0)))
-        }(rt, Bt, St, tt);
-        if (null !== kt) return kt
+          if (GZ.holders.has(aZ)) return null;
+          return GZ.holders.add(aZ), GZ.loaded.catch((() => wZ(ZZ, fZ, QZ, !0)))
+        }(fZ, QZ, sZ, ZZ);
+        if (null !== aZ) return aZ
       }
-      return Rt(rt, Bt, St, Nt, gt)
+      return wZ(fZ, QZ, sZ, GZ, pZ)
     }
-    async function Rt(tt, rt, Bt, kt) {
-      let St = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-      const Nt = "string" === typeof tt ? tt : null,
-        gt = await wt(tt, rt),
-        Lt = null === St ? null : await Ct(gt, Bt, St);
-      if (null !== Lt) return Lt;
-      const xt = await jt(gt, Nt, Bt),
+    async function wZ(ZZ, fZ, QZ, aZ) {
+      let sZ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+      const GZ = "string" === typeof ZZ ? ZZ : null,
+        pZ = await cZ(ZZ, fZ),
+        yZ = null === sZ ? null : await iZ(pZ, QZ, sZ);
+      if (null !== yZ) return yZ;
+      const IZ = await WZ(pZ, GZ, QZ),
         {
-          width: Mt,
-          height: it
-        } = xt,
-        Wt = mt++,
-        ft = Mt * it * 4;
-      if (kt && ft >= ((0, Yt.g)() ? Ut : nt) || (0, Dt.i)()) {
-        const tt = 0 === gt.byteOffset && gt.byteLength === gt.buffer.byteLength ? gt : gt.slice();
-        yt.set(Wt, {
-          bytes: tt,
+          width: vZ,
+          height: uZ
+        } = IZ,
+        qZ = MZ++,
+        zZ = vZ * uZ * 4;
+      if (aZ && zZ >= ((0, rZ.g)() ? KZ : CZ) || (0, NZ.q)()) {
+        const ZZ = 0 === pZ.byteOffset && pZ.byteLength === pZ.buffer.byteLength ? pZ : pZ.slice();
+        XZ.set(qZ, {
+          bytes: ZZ,
           rederive: null,
-          decodedBytes: ft,
-          url: Nt,
-          orientation: Bt,
+          decodedBytes: zZ,
+          url: GZ,
+          orientation: QZ,
           wanted: !1,
           trying: !1,
           unsettled: {
@@ -478,38 +478,38 @@ export const modules = {
           },
           blocked: !1,
           failures: 0
-        }), (0, dt.l)(tt.byteLength, ft)
+        }), (0, gZ.m)(ZZ.byteLength, zZ)
       }
-      return lt(Wt, xt), {
-        id: Wt,
-        width: Mt,
-        height: it
+      return OZ(qZ, IZ), {
+        id: qZ,
+        width: vZ,
+        height: uZ
       }
     }
 
-    function Et(tt, rt) {
-      const Bt = Jt.get(rt);
-      void 0 !== Bt && (!Bt.holders.delete(tt) || Bt.holders.size > 0) || rr(rt)
+    function jZ(ZZ, fZ) {
+      const QZ = kZ.get(fZ);
+      void 0 !== QZ && (!QZ.holders.delete(ZZ) || QZ.holders.size > 0) || Zf(fZ)
     }
 
-    function tr(tt) {
-      const rt = Jt.get(tt);
-      void 0 !== rt && rt.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${tt} is shared: releaseHeldImage releases it once its last holder does`) : rr(tt)
+    function BZ(ZZ) {
+      const fZ = kZ.get(ZZ);
+      void 0 !== fZ && fZ.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${ZZ} is shared: releaseHeldImage releases it once its last holder does`) : Zf(ZZ)
     }
 
-    function rr(tt) {
-      var rt;
-      const Bt = Jt.get(tt);
-      void 0 !== Bt && (Jt.delete(tt), ut.get(Bt.key) === Bt && ut.delete(Bt.key)),
-        function(tt) {
-          const rt = yt.get(tt);
-          void 0 !== rt && (yt.delete(tt), (0, dt.l)(rt.bytes.byteLength, rt.decodedBytes, -1))
-        }(tt);
-      const kt = bt.get(tt);
-      if (kt) return kt.close(), void bt.delete(tt);
-      null === (rt = ct) || void 0 === rt || rt.nG(tt)
+    function Zf(ZZ) {
+      var fZ;
+      const QZ = kZ.get(ZZ);
+      void 0 !== QZ && (kZ.delete(ZZ), UZ.get(QZ.key) === QZ && UZ.delete(QZ.key)),
+        function(ZZ) {
+          const fZ = XZ.get(ZZ);
+          void 0 !== fZ && (XZ.delete(ZZ), (0, gZ.m)(fZ.bytes.byteLength, fZ.decodedBytes, -1))
+        }(ZZ);
+      const aZ = eZ.get(ZZ);
+      if (aZ) return aZ.close(), void eZ.delete(ZZ);
+      null === (fZ = LZ) || void 0 === fZ || fZ.jT(ZZ)
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

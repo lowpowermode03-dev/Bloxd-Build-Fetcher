@@ -1,41 +1,8308 @@
+/*! For license information please see vulf6.300.f75eb1aa.chunk.js.LICENSE.txt */
 export const id = 300;
 export const ids = [300];
 export const modules = {
-  43891: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      default: () => Nt
-    });
-    var kt = Bt(41596),
-      St = Bt.n(kt);
+  43296: (ZZ, fZ, QZ) => {
+    function aZ() {
+      return "object" === typeof process && "object" === typeof process.versions && "undefined" !== typeof process.versions.node
+    }
 
-    function Nt() {
-      return St()('/*! For license information please see replayMoments.worker.8399804d.worker.js.LICENSE.txt */\n(()=>{var tt={14:(tt,rt,Bt)=>{var kt=Bt(16),St=Bt(29);tt.exports={Protocol:kt.Service,assemble:kt.assembleProtocol},St.copyOwnProperties(kt,tt.exports)},16:(tt,rt,Bt)=>{var kt=Bt(21),St=Bt(350),Nt=Bt(460),gt=Bt(29);tt.exports={Service:St.Service,assembleProtocol:Nt.assembleProtocol,discoverProtocol:St.discoverProtocol,parse:function(tt,rt){var Bt=Nt.read(tt);return Bt.protocol?St.Service.forProtocol(Bt,rt):kt.Type.forSchema(Bt,rt)},readProtocol:Nt.readProtocol,readSchema:Nt.readSchema},gt.copyOwnProperties(kt,tt.exports)},21:(tt,rt,Bt)=>{var kt=Bt(24);tt.exports={Type:kt.Type,parse:function(tt,rt){var Bt;if("string"==typeof tt)try{Bt=JSON.parse(tt)}catch(jB){Bt=tt}else Bt=tt;return kt.Type.forSchema(Bt,rt)},types:kt.builtins,combine:kt.Type.forTypes,infer:kt.Type.forValue}},51:(tt,rt,Bt)=>{var kt=Bt(35).Cx;function St(){this.data=void 0}function Nt(tt,rt){var Bt=tt[0],kt=tt[1],St=tt[2],Nt=tt[3];Bt=Lt(Bt,kt,St,Nt,rt[0],7,-680876936),Nt=Lt(Nt,Bt,kt,St,rt[1],12,-389564586),St=Lt(St,Nt,Bt,kt,rt[2],17,606105819),kt=Lt(kt,St,Nt,Bt,rt[3],22,-1044525330),Bt=Lt(Bt,kt,St,Nt,rt[4],7,-176418897),Nt=Lt(Nt,Bt,kt,St,rt[5],12,1200080426),St=Lt(St,Nt,Bt,kt,rt[6],17,-1473231341),kt=Lt(kt,St,Nt,Bt,rt[7],22,-45705983),Bt=Lt(Bt,kt,St,Nt,rt[8],7,1770035416),Nt=Lt(Nt,Bt,kt,St,rt[9],12,-1958414417),St=Lt(St,Nt,Bt,kt,rt[10],17,-42063),kt=Lt(kt,St,Nt,Bt,rt[11],22,-1990404162),Bt=Lt(Bt,kt,St,Nt,rt[12],7,1804603682),Nt=Lt(Nt,Bt,kt,St,rt[13],12,-40341101),St=Lt(St,Nt,Bt,kt,rt[14],17,-1502002290),Bt=Yt(Bt,kt=Lt(kt,St,Nt,Bt,rt[15],22,1236535329),St,Nt,rt[1],5,-165796510),Nt=Yt(Nt,Bt,kt,St,rt[6],9,-1069501632),St=Yt(St,Nt,Bt,kt,rt[11],14,643717713),kt=Yt(kt,St,Nt,Bt,rt[0],20,-373897302),Bt=Yt(Bt,kt,St,Nt,rt[5],5,-701558691),Nt=Yt(Nt,Bt,kt,St,rt[10],9,38016083),St=Yt(St,Nt,Bt,kt,rt[15],14,-660478335),kt=Yt(kt,St,Nt,Bt,rt[4],20,-405537848),Bt=Yt(Bt,kt,St,Nt,rt[9],5,568446438),Nt=Yt(Nt,Bt,kt,St,rt[14],9,-1019803690),St=Yt(St,Nt,Bt,kt,rt[3],14,-187363961),kt=Yt(kt,St,Nt,Bt,rt[8],20,1163531501),Bt=Yt(Bt,kt,St,Nt,rt[13],5,-1444681467),Nt=Yt(Nt,Bt,kt,St,rt[2],9,-51403784),St=Yt(St,Nt,Bt,kt,rt[7],14,1735328473),Bt=Dt(Bt,kt=Yt(kt,St,Nt,Bt,rt[12],20,-1926607734),St,Nt,rt[5],4,-378558),Nt=Dt(Nt,Bt,kt,St,rt[8],11,-2022574463),St=Dt(St,Nt,Bt,kt,rt[11],16,1839030562),kt=Dt(kt,St,Nt,Bt,rt[14],23,-35309556),Bt=Dt(Bt,kt,St,Nt,rt[1],4,-1530992060),Nt=Dt(Nt,Bt,kt,St,rt[4],11,1272893353),St=Dt(St,Nt,Bt,kt,rt[7],16,-155497632),kt=Dt(kt,St,Nt,Bt,rt[10],23,-1094730640),Bt=Dt(Bt,kt,St,Nt,rt[13],4,681279174),Nt=Dt(Nt,Bt,kt,St,rt[0],11,-358537222),St=Dt(St,Nt,Bt,kt,rt[3],16,-722521979),kt=Dt(kt,St,Nt,Bt,rt[6],23,76029189),Bt=Dt(Bt,kt,St,Nt,rt[9],4,-640364487),Nt=Dt(Nt,Bt,kt,St,rt[12],11,-421815835),St=Dt(St,Nt,Bt,kt,rt[15],16,530742520),Bt=dt(Bt,kt=Dt(kt,St,Nt,Bt,rt[2],23,-995338651),St,Nt,rt[0],6,-198630844),Nt=dt(Nt,Bt,kt,St,rt[7],10,1126891415),St=dt(St,Nt,Bt,kt,rt[14],15,-1416354905),kt=dt(kt,St,Nt,Bt,rt[5],21,-57434055),Bt=dt(Bt,kt,St,Nt,rt[12],6,1700485571),Nt=dt(Nt,Bt,kt,St,rt[3],10,-1894986606),St=dt(St,Nt,Bt,kt,rt[10],15,-1051523),kt=dt(kt,St,Nt,Bt,rt[1],21,-2054922799),Bt=dt(Bt,kt,St,Nt,rt[8],6,1873313359),Nt=dt(Nt,Bt,kt,St,rt[15],10,-30611744),St=dt(St,Nt,Bt,kt,rt[6],15,-1560198380),kt=dt(kt,St,Nt,Bt,rt[13],21,1309151649),Bt=dt(Bt,kt,St,Nt,rt[4],6,-145523070),Nt=dt(Nt,Bt,kt,St,rt[11],10,-1120210379),St=dt(St,Nt,Bt,kt,rt[2],15,718787259),kt=dt(kt,St,Nt,Bt,rt[9],21,-343485551),tt[0]=nt(Bt,tt[0]),tt[1]=nt(kt,tt[1]),tt[2]=nt(St,tt[2]),tt[3]=nt(Nt,tt[3])}function gt(tt,rt,Bt,kt,St,Nt){return rt=nt(nt(rt,tt),nt(kt,Nt)),nt(rt<<St|rt>>>32-St,Bt)}function Lt(tt,rt,Bt,kt,St,Nt,Lt){return gt(rt&Bt|~rt&kt,tt,rt,St,Nt,Lt)}function Yt(tt,rt,Bt,kt,St,Nt,Lt){return gt(rt&kt|Bt&~kt,tt,rt,St,Nt,Lt)}function Dt(tt,rt,Bt,kt,St,Nt,Lt){return gt(rt^Bt^kt,tt,rt,St,Nt,Lt)}function dt(tt,rt,Bt,kt,St,Nt,Lt){return gt(Bt^(rt|~kt),tt,rt,St,Nt,Lt)}function xt(tt){var rt,Bt=[];for(rt=0;rt<64;rt+=4)Bt[rt>>2]=tt.charCodeAt(rt)+(tt.charCodeAt(rt+1)<<8)+(tt.charCodeAt(rt+2)<<16)+(tt.charCodeAt(rt+3)<<24);return Bt}function nt(tt,rt){return tt+rt&4294967295}St.prototype.end=function(tt){this.data=tt},St.prototype.read=function(){return function(tt){var rt,Bt=function(tt){var rt,Bt=tt.length,kt=[1732584193,-271733879,-1732584194,271733878];for(rt=64;rt<=tt.length;rt+=64)Nt(kt,xt(tt.substring(rt-64,rt)));tt=tt.substring(rt-64);var St=[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0];for(rt=0;rt<tt.length;rt++)St[rt>>2]|=tt.charCodeAt(rt)<<(rt%4<<3);if(St[rt>>2]|=128<<(rt%4<<3),rt>55)for(Nt(kt,St),rt=0;rt<16;rt++)St[rt]=0;return St[14]=8*Bt,Nt(kt,St),kt}(tt),St=kt.alloc?kt.alloc(16):new kt(16);for(rt=0;rt<4;rt++)St.writeIntLE(Bt[rt],4*rt,4);return St}(this.data)},tt.exports={createHash:function(tt){if("md5"!==tt)throw new Error("only md5 is supported in the browser");return new St}}},465:tt=>{function rt(){return new Error("unsupported in the browser")}tt.exports={createImportHook:function(){return function(tt,Bt,kt){kt(rt())}},createSyncImportHook:function(){return function(){throw rt()}},existsSync:function(){return!1},readFileSync:function(){throw rt()}}},350:(tt,rt,Bt)=>{var kt=Bt(24),St=Bt(29),Nt=Bt(35),gt=Bt(352),Lt=Bt(354),Yt=Bt(55),Dt=Nt.Cx,dt=St.Tap,xt=kt.Type,nt=Yt.debuglog("avsc:services"),Ut=Yt.format,Mt={namespace:"org.apache.avro.ipc"},it=xt.forSchema("boolean",Mt),Wt=xt.forSchema({type:"map",values:"bytes"},Mt),ft=xt.forSchema("string",Mt),Kt=xt.forSchema({name:"HandshakeRequest",type:"record",fields:[{name:"clientHash",type:{name:"MD5",type:"fixed",size:16}},{name:"clientProtocol",type:["null","string"],default:null},{name:"serverHash",type:"MD5"},{name:"meta",type:["null",Wt],default:null}]},Mt),Zt=xt.forSchema({name:"HandshakeResponse",type:"record",fields:[{name:"match",type:{name:"HandshakeMatch",type:"enum",symbols:["BOTH","CLIENT","NONE"]}},{name:"serverProtocol",type:["null","string"],default:null},{name:"serverHash",type:["null","MD5"],default:null},{name:"meta",type:["null",Wt],default:null}]},Mt),Xt=new Qt("",xt.forSchema({name:"PingRequest",type:"record",fields:[]},Mt),xt.forSchema(["string"],Mt),xt.forSchema("null",Mt));function Qt(tt,rt,Bt,kt,St,Nt){if(this.name=tt,!xt.isType(rt,"record"))throw new Error("invalid request type");if(this.requestType=rt,!xt.isType(Bt,"union")||!xt.isType(Bt.getTypes()[0],"string"))throw new Error("invalid error type");if(this.errorType=Bt,St&&(!xt.isType(kt,"null")||Bt.getTypes().length>1))throw new Error("inapplicable one-way parameter");this.responseType=kt,this.oneWay=!!St,this.doc=void 0!==Nt?""+Nt:void 0,Object.freeze(this)}function wt(tt,rt,Bt,kt,Nt){if("string"!=typeof tt)return wt.forProtocol(tt,rt);this.name=tt,this._messagesByName=rt||{},this.messages=Object.freeze(St.objectValues(this._messagesByName)),this._typesByName=Bt||{},this.types=Object.freeze(St.objectValues(this._typesByName)),this.protocol=kt,this._hashStr=St.getHash(JSON.stringify(kt)).toString("binary"),this.doc=kt.doc?""+kt.doc:void 0,this._server=Nt||this.createServer({silent:!0}),Object.freeze(this)}function ht(tt,rt){rt=rt||{},gt.EventEmitter.call(this),this._svc$=tt,this._channels$=[],this._fns$=[],this._buffering$=!!rt.buffering,this._cache$=rt.cache||{},this._policy$=rt.channelPolicy,this._strict$=!!rt.strictTypes,this._timeout$=St.getOption(rt,"timeout",1e4),rt.remoteProtocols&&et(this._cache$,rt.remoteProtocols,tt,!0),this._svc$.messages.forEach((function(tt){this[tt.name]=this._createMessageHandler$(tt)}),this)}function Ot(tt,rt){rt=rt||{},gt.EventEmitter.call(this),this.service=tt,this._handlers={},this._fns=[],this._channels={},this._nextChannelId=1,this._cache=rt.cache||{},this._defaultHandler=rt.defaultHandler,this._sysErrFormatter=rt.systemErrorFormatter,this._silent=!!rt.silent,this._strict=!!rt.strictTypes,rt.remoteProtocols&&et(this._cache,rt.remoteProtocols,tt,!1),tt.messages.forEach((function(tt){var Bt=tt.name;rt.noCapitalize||(Bt=St.capitalize(Bt)),this["on"+Bt]=this._createMessageHandler(tt)}),this)}function jt(tt,rt){rt=rt||{},gt.EventEmitter.call(this),this.client=tt,this.timeout=St.getOption(rt,"timeout",tt._timeout$),this._endWritable=!!St.getOption(rt,"endWritable",!0),this._prefix=Et(rt.scope);var Bt=tt._cache$,kt=tt._svc$,Nt=rt.serverHash;Nt||(Nt=kt.hash);var Lt=Bt[Nt];Lt||(Lt=Bt[Nt=kt.hash]=new Vt(kt,kt,Nt)),this._adapter=Lt,this._registry=new Ct(this,16),this.pending=0,this.destroyed=!1,this.draining=!1,this.once("_eot",(function(tt,rt){nt("client channel EOT"),this.destroyed=!0,this.emit("eot",tt,rt)}))}function Pt(tt,rt,Bt){jt.call(this,tt,Bt),this._writableFactory=rt,Bt&&Bt.noPing||(nt("emitting ping request"),this.ping())}function ct(tt,rt,Bt,kt){jt.call(this,tt,kt),this._readable=rt,this._writable=Bt,this._connected=!(!kt||!kt.noPing),this._readable.on("end",Ut),this._writable.on("finish",Mt);var Nt,gt=this,Lt=null;function Yt(tt){if(!gt.destroyed){Nt=gt._createHandshakeRequest(gt._adapter,!tt);var rt=[Kt.toBuffer(Nt),St.bufferFrom([0,0])];gt._writable.write({id:gt._prefix,payload:rt})}}function dt(tt){if(gt._matchesPrefix(tt.id)){var rt=Dt.concat(tt.payload);try{var Bt=zt(Zt,rt).head;Bt.serverHash&&(gt._adapter=gt._getAdapter(Bt))}catch(St){return void gt.destroy(St)}var kt=Bt.match;nt("handshake match: %s",kt),gt.emit("handshake",Nt,Bt),"NONE"===kt?process.nextTick((function(){Yt(!0)})):(nt("successfully connected"),Lt&&(clearTimeout(Lt),Lt=null),gt._readable.removeListener("data",dt).on("data",xt),gt._connected=!0,gt.emit("_ready"),Nt=null)}else nt("discarding unscoped response %s (still connecting)",tt.id)}function xt(tt){var rt=tt.id;if(gt._matchesPrefix(rt)){var Bt=gt._registry.get(rt);Bt&&process.nextTick((function(){nt("received message %s",rt),Bt(null,Dt.concat(tt.payload),gt._adapter)}))}else nt("discarding unscoped message %s",rt)}function Ut(){gt.destroy(!0)}function Mt(){gt.destroy()}this.once("eot",(function(){Lt&&(clearTimeout(Lt),Lt=null),gt._connected||gt.emit("_ready"),this._writable.removeListener("finish",Mt),this._endWritable&&(nt("ending transport"),this._writable.end()),this._readable.removeListener("data",dt).removeListener("data",xt).removeListener("end",Ut)})),this._connected?this._readable.on("data",xt):(this._readable.on("data",dt),process.nextTick(Yt),gt.timeout&&(Lt=setTimeout((function(){gt.destroy(new Error("timeout"))}),gt.timeout)))}function bt(tt,rt){rt=rt||{},gt.EventEmitter.call(this),this.server=tt,this._endWritable=!!St.getOption(rt,"endWritable",!0),this._prefix=Et(rt.scope);var Bt=tt._cache,kt=tt.service,Nt=kt.hash;Bt[Nt]||(Bt[Nt]=new Vt(kt,kt,Nt)),this._adapter=null,this.destroyed=!1,this.draining=!1,this.pending=0,this.once("_eot",(function(tt,rt){nt("server channel EOT"),this.emit("eot",tt,rt)}))}function mt(tt,rt,Bt){bt.call(this,tt,Bt),this._writable=void 0;var kt,St=this;function Nt(tt){var rt,Bt=tt.id,kt=Dt.concat(tt.payload);try{var Nt=zt(Kt,kt),gt=Nt.head,Lt=St._getAdapter(gt)}catch(xt){rt=Gt("INVALID_HANDSHAKE_REQUEST",xt)}var Yt=St._createHandshakeResponse(rt,gt);function dt(tt){if(!St.destroyed){if(!St._writable)return void St.once("_writable",(function(){dt(tt)}));St._writable.write({id:Bt,payload:[Zt.toBuffer(Yt),tt]})}St._writable&&St._endWritable&&St._writable.end()}St.emit("handshake",gt,Yt),rt?dt(St._encodeSystemError(rt)):St._receive(Nt.tail,Lt,dt)}function gt(){St.destroy()}function Lt(tt){kt.removeListener("data",Nt).removeListener("end",gt),St.destroy(tt||!0)}process.nextTick((function(){kt=rt.call(St,(function(tt,rt){process.nextTick((function(){tt?Lt(tt):(St._writable=rt.on("finish",Lt),St.emit("_writable"))}))})).on("data",Nt).on("end",gt)}))}function yt(tt,rt,Bt,kt){bt.call(this,tt,kt),this._adapter=void 0,this._writable=Bt.on("finish",Yt),this._readable=rt.on("data",Nt).on("end",Lt),this.once("_drain",(function(){this._readable.removeListener("data",Nt).removeListener("data",gt).removeListener("end",Lt)})).once("eot",(function(){this._writable.removeListener("finish",Yt),this._endWritable&&this._writable.end()}));var St=this;function Nt(tt){var rt=tt.id;if(St._matchesPrefix(rt)){var Bt,kt=Dt.concat(tt.payload);try{var Lt=zt(Kt,kt),Yt=Lt.head;St._adapter=St._getAdapter(Yt)}catch(nt){Bt=Gt("INVALID_HANDSHAKE_REQUEST",nt)}var dt=St._createHandshakeResponse(Bt,Yt);St.emit("handshake",Yt,dt),Bt?xt(St._encodeSystemError(Bt)):(St._readable.removeListener("data",Nt).on("data",gt),St._receive(Lt.tail,St._adapter,xt))}function xt(tt){St.destroyed||St._writable.write({id:rt,payload:[Zt.toBuffer(dt),tt]})}}function gt(tt){var rt=tt.id;if(St._matchesPrefix(rt)){var Bt=Dt.concat(tt.payload);St._receive(Bt,St._adapter,(function(tt,Bt){St.destroyed||Bt||St._writable.write({id:rt,payload:[tt]})}))}}function Lt(){St.destroy()}function Yt(){St.destroy(!0)}}function Ft(tt,rt,Bt){this._msg=tt,this.headers=rt||{},this.request=Bt||{}}function pt(tt,rt,Bt,kt){this._msg=tt,this.headers=rt,this.error=Bt,this.response=kt}function st(tt,rt){this.channel=rt,this.locals={},this.message=tt,Object.freeze(this)}function Ct(tt,rt){this._ctx=tt,this._mask=-1>>>(0|rt),this._id=0,this._n=0,this._cbs={}}function Vt(tt,rt,Bt,kt){this._clientSvc=tt,this._serverSvc=rt,this._hash=Bt,this._isRemote=!!kt,this._readers=ot(tt,rt)}function Tt(){Lt.Transform.call(this,{readableObjectMode:!0}),this._id=void 0,this._buf=St.newBuffer(0),this._bufs=[],this.on("finish",(function(){this.push(null)}))}function ut(){Lt.Transform.call(this,{writableObjectMode:!0}),this.on("finish",(function(){this.push(null)}))}function Jt(){Lt.Transform.call(this,{readableObjectMode:!0}),this._id=void 0,this._frameCount=0,this._buf=St.newBuffer(0),this._bufs=[],this.on("finish",(function(){this.push(null)}))}function At(){Lt.Transform.call(this,{writableObjectMode:!0}),this.on("finish",(function(){this.push(null)}))}function qt(tt){var rt=St.newBuffer(4);return rt.writeInt32BE(tt),rt}function zt(tt,rt){var Bt=new dt(rt),kt=tt._read(Bt);if(!Bt.isValid())throw new Error(Ut("truncated %j",tt.schema()));return{head:kt,tail:Bt.buf.slice(Bt.pos)}}function lt(tt,rt){return tt.equals(rt)?tt:tt.createResolver(rt)}function ot(tt,rt){var Bt={};return tt.messages.forEach((function(tt){var kt=tt.name,St=rt.message(kt);try{if(!St)throw new Error(Ut("missing server message: %s",kt));if(St.oneWay!==tt.oneWay)throw new Error(Ut("inconsistent one-way message: %s",kt));Bt[kt+"?"]=lt(St.requestType,tt.requestType),Bt[kt+"*"]=lt(tt.errorType,St.errorType),Bt[kt+"!"]=lt(tt.responseType,St.responseType)}catch(Nt){throw Gt("INCOMPATIBLE_PROTOCOL",Nt)}})),Bt}function et(tt,rt,Bt,kt){Object.keys(rt).forEach((function(St){var Nt,gt,Lt=rt[St];kt?(Nt=Bt,gt=wt.forProtocol(Lt)):(Nt=wt.forProtocol(Lt),gt=Bt),tt[St]=new Vt(Nt,gt,St,!0)}))}function Ht(tt,rt){var Bt={};return Object.keys(tt).forEach((function(kt){var St=tt[kt];if(St._isRemote){var Nt=rt?St._serverSvc:St._clientSvc;Bt[kt]=Nt.protocol}})),Bt}function vt(tt){return!!tt&&"[object Error]"===Object.prototype.toString.call(tt)}function It(tt,rt){var Bt=new Error(tt);return Bt.cause=rt,Bt}function Gt(tt,rt){var Bt=It(tt.toLowerCase().replace(/_/g," "),rt);return Bt.rpcCode=rt&&rt.rpcCode?rt.rpcCode:tt,Bt}function Rt(tt,rt,Bt){var kt,St,Nt,gt=[];for(kt=0,St=Bt.length;kt<St;kt++)(Nt=Bt[kt]).type.isValid(rt[Nt.name],{errorHook:Dt});var Lt=gt.map((function(tt){return Ut("%s = %j but expected %s",tt.path,tt.value,tt.type)})).join(", "),Yt=new Error(Ut("%s (%s)",tt,Lt));return Yt.details=gt,Yt;function Dt(tt,rt,Bt){var kt,St,Lt,Yt=[];for(kt=0,St=tt.length;kt<St;kt++)Lt=tt[kt],isNaN(Lt)?Yt.push("."+Lt):Yt.push("["+Lt+"]");gt.push({path:Nt.name+Yt.join(""),value:rt,type:Bt})}}function Et(tt){return tt?St.getHash(tt).readInt16BE(0)<<16:0}function tr(tt,rt){return(tt^rt)>>16===0}function rr(tt){return!(!tt||!tt.pipe)}function Br(tt,rt){var Bt=tt.message(rt);if(!Bt)throw new Error(Ut("unknown message: %s",rt));return Bt}function kr(tt){var rt,Bt=[tt.wreq,tt.wres],kt=[];function St(){var Bt=kt.pop();if(Bt){var Nt=!1;Bt.call(tt.ctx,rt,(function(Bt){Nt?tt.onError(It("duplicate backward middleware call",Bt)):(rt=Bt,Nt=!0,St())}))}else tt.onCompletion.call(tt.ctx,rt)}!function Nt(gt){var Lt=!1;gt<tt.fns.length?tt.fns[gt].apply(tt.ctx,Bt.concat((function(Bt,Yt){if(Lt)tt.onError(It("duplicate forward middleware call",Bt));else{if(Lt=!0,Bt||tt.wres&&(void 0!==tt.wres.error||void 0!==tt.wres.response))return rt=Bt,void St();Yt&&kt.push(Yt),Nt(++gt)}}))):tt.onTransition.apply(tt.ctx,Bt.concat((function(Bt){Lt?tt.onError(It("duplicate handler call",Bt)):(Lt=!0,rt=Bt,process.nextTick(St))})))}(0)}Qt.forSchema=function(tt,rt,Bt){if(Bt=Bt||{},!St.isValidName(tt))throw new Error(Ut("invalid message name: %s",tt));if(!Array.isArray(rt.request))throw new Error(Ut("invalid message request: %s",tt));var kt=Ut("%s.%sRequest",Mt.namespace,St.capitalize(tt)),Nt=xt.forSchema({name:kt,type:"record",namespace:Bt.namespace||"",fields:rt.request},Bt);if(delete Bt.qx[kt],!rt.response)throw new Error(Ut("invalid message response: %s",tt));var gt=xt.forSchema(rt.response,Bt);if(void 0!==rt.errors&&!Array.isArray(rt.errors))throw new Error(Ut("invalid message errors: %s",tt));return new Qt(tt,Nt,xt.forSchema(["string"].concat(rt.errors||[]),Bt),gt,!!rt["one-way"],rt.doc)},Qt.prototype.schema=xt.prototype.getSchema,Qt.prototype._attrs=function(tt){var rt={request:this.requestType._attrs(tt).fields,response:this.responseType._attrs(tt)},Bt=this.doc;void 0!==Bt&&(rt.doc=Bt);var kt=this.errorType._attrs(tt);return kt.length>1&&(rt.errors=kt.slice(1)),this.oneWay&&(rt["one-way"]=!0),rt},St.addDeprecatedGetters(Qt,["name","errorType","requestType","responseType"]),Qt.prototype.isOneWay=Yt.deprecate((function(){return this.oneWay}),"use `.oneWay` directly instead of `.isOneWay()`"),wt.Client=ht,wt.Server=Ot,wt.compatible=function(tt,rt){try{ot(tt,rt)}catch(jB){return!1}return!0},wt.forProtocol=function(tt,rt){rt=rt||{};var Bt,kt=tt.protocol;if(!kt)throw new Error("missing protocol name");if(void 0!==tt.namespace)rt.namespace=tt.namespace;else{var Nt=/^(.*)\\.[^.]+$/.exec(kt);Nt&&(rt.namespace=Nt[1])}return kt=St.qualify(kt,rt.namespace),tt.types&&tt.types.forEach((function(tt){xt.forSchema(tt,rt)})),tt.messages&&(Bt={},Object.keys(tt.messages).forEach((function(kt){Bt[kt]=Qt.forSchema(kt,tt.messages[kt],rt)}))),new wt(kt,Bt,rt.qx,tt)},wt.isService=function(tt){return!!tt&&tt.hasOwnProperty("_hashStr")},wt.prototype.createClient=function(tt){var rt=new ht(this,tt);return process.nextTick((function(){if(tt&&tt.server){var Bt={objectMode:!0},kt=[new Lt.PassThrough(Bt),new Lt.PassThrough(Bt)];tt.server.createChannel({readable:kt[0],writable:kt[1]},Bt),rt.createChannel({readable:kt[1],writable:kt[0]},Bt)}else tt&&tt.transport&&rt.createChannel(tt.transport)})),rt},wt.prototype.createServer=function(tt){return new Ot(this,tt)},Object.defineProperty(wt.prototype,"hash",{enumerable:!0,get:function(){return St.bufferFrom(this._hashStr,"binary")}}),wt.prototype.message=function(tt){return this._messagesByName[tt]},wt.prototype.type=function(tt){return this._typesByName[tt]},wt.prototype.inspect=function(){return Ut("<Service %j>",this.name)},St.addDeprecatedGetters(wt,["message","messages","name","type","types"]),wt.prototype.createEmitter=Yt.deprecate((function(tt,rt){rt=rt||{};var Bt,kt,St=this.createClient({cache:rt.cache,buffering:!1,strictTypes:rt.strictErrors,timeout:rt.timeout}),Nt=St.createChannel(tt,rt);return kt=Nt,(Bt=St).on("error",(function(tt){kt.emit("error",tt,Bt)})),Nt}),"use `.createClient()` instead of `.createEmitter()`"),wt.prototype.createListener=Yt.deprecate((function(tt,rt){if(rt&&rt.strictErrors)throw new Error("use `.createServer()` to support strict errors");return this._server.createChannel(tt,rt)}),"use `.createServer().createChannel()` instead of `.createListener()`"),wt.prototype.emit=Yt.deprecate((function(tt,rt,Bt,kt){if(!Bt||!this.equals(Bt.client._svc$))throw new Error("invalid emitter");var St=Bt.client;return ht.prototype.emitMessage.call(St,tt,rt,kt&&kt.bind(this)),Bt.getPending()}),"create a client via `.createClient()` to emit messages instead of `.emit()`"),wt.prototype.equals=Yt.deprecate((function(tt){return wt.isService(tt)&&this.getFingerprint().equals(tt.getFingerprint())}),"equality testing is deprecated, compare the `.protocol`s instead"),wt.prototype.getFingerprint=Yt.deprecate((function(tt){return St.getHash(JSON.stringify(this.protocol),tt)}),"use `.hash` instead of `.getFingerprint()`"),wt.prototype.getSchema=Yt.deprecate(xt.prototype.getSchema,"use `.protocol` instead of `.getSchema()`"),wt.prototype.on=Yt.deprecate((function(tt,rt){var Bt=this;return this._server.Wn(tt,(function(tt,kt){return rt.call(Bt,tt,this.channel,kt)})),this}),"use `.createServer().onMessage()` instead of `.on()`"),wt.prototype.subprotocol=Yt.deprecate((function(){var tt=this._server,rt={strictTypes:tt._strict,cache:tt._cache},Bt=new Ot(tt.service,rt);return Bt._handlers=Object.create(tt._handlers),new wt(this.name,this._messagesByName,this._typesByName,this.protocol,Bt)}),"`.subprotocol()` will be removed in 5.1"),wt.prototype._attrs=function(tt){var rt={protocol:this.name},Bt=[];this.types.forEach((function(rt){if(void 0!==rt.getName()){var kt=rt._attrs(tt);"string"!=typeof kt&&Bt.push(kt)}})),Bt.length&&(rt.types=Bt);var kt=Object.keys(this._messagesByName);return kt.length&&(rt.messages={},kt.forEach((function(Bt){rt.messages[Bt]=this._messagesByName[Bt]._attrs(tt)}),this)),tt&&tt.exportAttrs&&void 0!==this.doc&&(rt.doc=this.doc),rt},Yt.inherits(ht,gt.EventEmitter),ht.prototype.activeChannels=function(){return this._channels$.slice()},ht.prototype.createChannel=function(tt,rt){var Bt,kt=rt&&rt.objectMode;if("function"==typeof tt){var St;St=kt?tt:function(rt){var kt=new ut,St=tt((function(tt,kt){if(tt)rt(tt);else{var St=(new Tt).once("error",(function(tt){Bt.destroy(tt)}));rt(null,kt.pipe(St))}}));if(St)return kt.pipe(St),kt},Bt=new Pt(this,St,rt)}else{var Nt,gt;if(rr(tt)?Nt=gt=tt:(Nt=tt.readable,gt=tt.writable),!kt){var Lt=new Jt;Nt=Nt.pipe(Lt);var Yt=new At;Yt.pipe(gt),gt=Yt}Bt=new ct(this,Nt,gt,rt),kt||(Bt.once("eot",(function(){Nt.unpipe(Lt),Yt.unpipe(gt)})),Lt.once("error",(function(tt){Bt.destroy(tt)})))}var Dt=this._channels$;return Dt.push(Bt),Bt.once("_drain",(function(){Dt.splice(Dt.indexOf(this),1)})),this._buffering$=!1,this.emit("channel",Bt),Bt},ht.prototype.destroyChannels=function(tt){this._channels$.forEach((function(rt){rt.destroy(tt&&tt.noWait)}))},ht.prototype.emitMessage=function(tt,rt,Bt,kt){var St=new Ft(Br(this._svc$,tt),{},rt);this._emitMessage$(St,Bt,kt)},ht.prototype.remoteProtocols=function(){return Ht(this._cache$,!0)},Object.defineProperty(ht.prototype,"service",{enumerable:!0,get:function(){return this._svc$}}),ht.prototype.use=function(){var tt,rt,Bt;for(tt=0,rt=arguments.length;tt<rt;tt++)Bt=arguments[tt],this._fns$.push(Bt.length<3?Bt(this):Bt);return this},ht.prototype._emitMessage$=function(tt,rt,Bt){Bt||"function"!==typeof rt||(Bt=rt,rt=void 0);var kt=this,St=this._channels$,Nt=St.length;if(Nt){var gt;if(void 0===(rt=rt||{}).timeout&&(rt.timeout=this._timeout$),1===Nt)gt=St[0];else if(this._policy$){if(!(gt=this._policy$(this._channels$.slice())))return void nt("policy returned no channel, skipping call")}else gt=St[Math.floor(Math.random()*Nt)];gt._emit(tt,rt,(function(tt,rt){var St=this,Nt=St.message.errorType;if(tt)return kt._strict$&&(tt=Nt.clone(tt.message,{wrapUnions:!0})),void gt(tt);function gt(tt,rt){Bt?Bt.call(St,tt,rt):tt&&kt.emit("error",tt)}rt?(tt=rt.error,kt._strict$||(void 0===tt?tt=null:xt.isType(Nt,"union:unwrapped")?"string"==typeof tt&&(tt=new Error(tt)):tt&&tt.string&&"string"==typeof tt.string&&(tt=new Error(tt.string))),gt(tt,rt.response)):gt()}))}else if(this._buffering$)nt("no active client channels, buffering call"),this.once("channel",(function(){this._emitMessage$(tt,rt,Bt)}));else{var Lt=new Error("no active channels");process.nextTick((function(){Bt?Bt.call(new st(tt._msg),Lt):kt.emit("error",Lt)}))}},ht.prototype._createMessageHandler$=function(tt){var rt=tt.requestType.getFields().map((function(tt){return tt.getName()})),Bt="return function "+tt.name+"(";return rt.length&&(Bt+=rt.join(", ")+", "),Bt+="opts, cb) {\\n",Bt+="  var req = {",Bt+=rt.map((function(tt){return tt+": "+tt})).join(", "),Bt+="};\\n",Bt+="  return this.emitMessage(\'"+tt.name+"\', req, opts, cb);\\n",Bt+="};",new Function(Bt)()},Yt.inherits(Ot,gt.EventEmitter),Ot.prototype.activeChannels=function(){return St.objectValues(this._channels)},Ot.prototype.createChannel=function(tt,rt){var Bt,kt=rt&&rt.objectMode;if("function"==typeof tt){var St;St=kt?tt:function(rt){var kt=(new Tt).once("error",(function(tt){Bt.destroy(tt)}));return tt((function(tt,Bt){if(tt)rt(tt);else{var kt=new ut;kt.pipe(Bt),rt(null,kt)}})).pipe(kt)},Bt=new mt(this,St,rt)}else{var Nt,gt;if(rr(tt)?Nt=gt=tt:(Nt=tt.readable,gt=tt.writable),!kt){var Lt=new Jt;Nt=Nt.pipe(Lt);var Yt=new At;Yt.pipe(gt),gt=Yt}Bt=new yt(this,Nt,gt,rt),kt||(Bt.once("eot",(function(){Nt.unpipe(Lt),Yt.unpipe(gt)})),Lt.once("error",(function(tt){Bt.destroy(tt)})))}this.listeners("error").length||this.on("error",this._onError);var Dt=this._nextChannelId++,dt=this._channels;return dt[Dt]=Bt.once("eot",(function(){delete dt[Dt]})),this.emit("channel",Bt),Bt},Ot.prototype.Wn=function(tt,rt){return Br(this.service,tt),this._handlers[tt]=rt,this},Ot.prototype.remoteProtocols=function(){return Ht(this._cache,!1)},Ot.prototype.use=function(){var tt,rt,Bt;for(tt=0,rt=arguments.length;tt<rt;tt++)Bt=arguments[tt],this._fns.push(Bt.length<3?Bt(this):Bt);return this},Ot.prototype._createMessageHandler=function(tt){var rt=tt.name,Bt=tt.requestType.fields,kt=Bt.length,St=Bt.length?", "+Bt.map((function(tt){return"req."+tt.name})).join(", "):"",Nt="return function (handler) {\\n";return Nt+="  if (handler.length > "+kt+") {\\n",Nt+="    return this.onMessage(\'"+rt+"\', function (req, cb) {\\n",Nt+="      return handler.call(this"+St+", cb);\\n",Nt+="    });\\n",Nt+="  } else {\\n",Nt+="    return this.onMessage(\'"+rt+"\', function (req) {\\n",Nt+="      return handler.call(this"+St+");\\n",Nt+="    });\\n",Nt+="  }\\n",Nt+="};\\n",new Function(Nt)()},Ot.prototype._onError=function(tt){this._silent||"UNKNOWN_PROTOCOL"===tt.rpcCode||(console.error(),tt.rpcCode?(console.error(tt.rpcCode),console.error(tt.cause)):(console.error("INTERNAL_SERVER_ERROR"),console.error(tt)))},Yt.inherits(jt,gt.EventEmitter),jt.prototype.destroy=function(tt){nt("destroying client channel"),this.draining||(this.draining=!0,this.emit("_drain"));var rt=this._registry,Bt=this.pending;tt&&rt.clear(),tt||!Bt?vt(tt)?(nt("fatal client channel error: %s",tt),this.emit("_eot",Bt,tt)):this.emit("_eot",Bt):nt("client channel entering drain mode (%s pending)",Bt)},jt.prototype.ping=function(tt,rt){rt||"function"!=typeof tt||(rt=tt,tt=void 0);var Bt=this,kt=new Ft(Xt);this._emit(kt,{timeout:tt},(function(tt){rt?rt.call(Bt,tt):tt&&Bt.destroy(tt)}))},jt.prototype._createHandshakeRequest=function(tt,rt){var Bt=this.client._svc$;return{clientHash:Bt.hash,clientProtocol:rt?null:JSON.stringify(Bt.protocol),serverHash:tt._hash}},jt.prototype._emit=function(tt,rt,Bt){var kt=tt._msg,St=kt.oneWay?void 0:new pt(kt,{}),Nt=new st(kt,this),gt=this;function Lt(tt,Bt,St){var Nt,Lt;if(gt.destroyed)Nt=new Error("channel destroyed");else try{Lt=tt.toBuffer()}catch(dt){Nt=Rt(Ut("invalid %j request",kt.name),tt,[{name:"headers",type:Wt},{name:"request",type:kt.requestType}])}if(Nt)St(Nt);else{var Yt=rt&&void 0!==rt.timeout?rt.timeout:gt.timeout,Dt=gt._registry.add(Yt,(function(tt,rt,Nt){if(!tt&&!kt.oneWay)try{Nt._decodeResponse(rt,Bt,kt)}catch(dt){tt=dt}St(tt)}));Dt|=gt._prefix,nt("sending message %s",Dt),gt._send(Dt,Lt,!!kt&&kt.oneWay)}}function Yt(tt){gt.pending--,Bt.call(Nt,tt,St),!gt.draining||gt.destroyed||gt.pending||gt.destroy()}function Dt(tt){gt.client.emit("error",tt,gt)}this.pending++,process.nextTick((function(){if(kt.name){gt.emit("outgoingCall",Nt,rt);var Bt=gt.client._fns$;nt("starting client middleware chain (%s middleware)",Bt.length),kr({fns:Bt,ctx:Nt,wreq:tt,wres:St,onTransition:Lt,onCompletion:Yt,onError:Dt})}else Lt(tt,St,Yt)}))},jt.prototype._getAdapter=function(tt){var rt=tt.serverHash,Bt=this.client._cache$,kt=Bt[rt];if(kt)return kt;var St=JSON.parse(tt.serverProtocol),Nt=wt.forProtocol(St);return kt=new Vt(this.client._svc$,Nt,rt,!0),Bt[rt]=kt},jt.prototype._matchesPrefix=function(tt){return tr(tt,this._prefix)},jt.prototype._send=St.abstractFunction,St.addDeprecatedGetters(jt,["pending","timeout"]),jt.prototype.getCache=Yt.deprecate((function(){return this.client._cache$}),"use `.remoteProtocols()` instead of `.getCache()`"),jt.prototype.getProtocol=Yt.deprecate((function(){return this.client._svc$}),"use `.service` instead or `.getProtocol()`"),jt.prototype.isDestroyed=Yt.deprecate((function(){return this.destroyed}),"use `.destroyed` instead of `.isDestroyed`"),Yt.inherits(Pt,jt),Pt.prototype._send=function(tt,rt){var Bt=this._registry.get(tt),kt=this._adapter,St=this;return process.nextTick((function Nt(gt){if(St.destroyed)return;var Lt=St._createHandshakeRequest(kt,!gt),Yt=St._writableFactory.call(St,(function(tt,rt){tt?Bt(tt):rt.on("data",(function(tt){nt("received response %s",tt.id);var rt=Dt.concat(tt.payload);try{var gt=zt(Zt,rt),Yt=gt.head;Yt.serverHash&&(kt=St._getAdapter(Yt))}catch(xt){return void Bt(xt)}var dt=Yt.match;nt("handshake match: %s",dt),St.emit("handshake",Lt,Yt),"NONE"===dt?process.nextTick((function(){Nt(!0)})):(St._adapter=kt,Bt(null,gt.tail,kt))}))}));if(!Yt)return void Bt(new Error("invalid writable stream"));Yt.write({id:tt,payload:[Kt.toBuffer(Lt),rt]}),St._endWritable&&Yt.end()})),!0},Yt.inherits(ct,jt),ct.prototype._emit=function(){if(this._connected||this.draining)jt.prototype._emit.apply(this,arguments);else{nt("queuing request");var tt,rt,Bt=[];for(tt=0,rt=arguments.length;tt<rt;tt++)Bt.push(arguments[tt]);this.once("_ready",(function(){this._emit.apply(this,Bt)}))}},ct.prototype._send=function(tt,rt,Bt){if(Bt){var kt=this;process.nextTick((function(){kt._registry.get(tt)(null,St.bufferFrom([0,0,0]),kt._adapter)}))}return this._writable.write({id:tt,payload:[rt]})},Yt.inherits(bt,gt.EventEmitter),bt.prototype.destroy=function(tt){this.draining||(this.draining=!0,this.emit("_drain")),!tt&&this.pending||(this.destroyed=!0,vt(tt)?(nt("fatal server channel error: %s",tt),this.emit("_eot",this.pending,tt)):this.emit("_eot",this.pending))},bt.prototype._createHandshakeResponse=function(tt,rt){var Bt=this.server.service,kt=Bt.hash,St=rt&&rt.serverHash.equals(kt);return{match:tt?"NONE":St?"BOTH":"CLIENT",serverProtocol:St?null:JSON.stringify(Bt.protocol),serverHash:St?null:kt}},bt.prototype._getAdapter=function(tt){var rt=tt.clientHash,Bt=this.server._cache[rt];if(Bt)return Bt;if(!tt.clientProtocol)throw Gt("UNKNOWN_PROTOCOL");var kt=JSON.parse(tt.clientProtocol);return Bt=new Vt(wt.forProtocol(kt),this.server.service,rt,!0),this.server._cache[rt]=Bt},bt.prototype._matchesPrefix=function(tt){return tr(tt,this._prefix)},bt.prototype._receive=function(tt,rt,Bt){var kt,St=this;try{kt=rt._decodeRequest(tt)}catch(dt){return void Bt(St._encodeSystemError(Gt("INVALID_REQUEST",dt)))}var Nt=kt._msg,gt=new pt(Nt,{});if(!Nt.name)return gt.response=null,void Bt(gt.toBuffer(),!1);var Lt=new st(Nt,this);St.emit("incomingCall",Lt);var Yt=this.server._fns;function Dt(tt){St.server.emit("error",tt,St)}nt("starting server middleware chain (%s middleware)",Yt.length),St.pending++,kr({fns:Yt,ctx:Lt,wreq:kt,wres:gt,onTransition:function(tt,rt,Bt){var kt=St.server._handlers[Nt.name];if(kt){var gt=!Nt.oneWay;try{gt?kt.call(Lt,tt.request,(function(tt,kt){gt=!1,rt.error=tt,rt.response=kt,Bt()})):(kt.call(Lt,tt.request),Bt())}catch(jB){gt?(gt=!1,Bt(jB)):Dt(jB)}}else{var Yt=St.server._defaultHandler;if(Yt)Yt.call(Lt,tt,rt,Bt);else{var dt=new Error(Ut("no handler for %s",Nt.name));Bt(Gt("NOT_IMPLEMENTED",dt))}}},onCompletion:function(tt){St.pending--;var rt,kt=St.server;if(!tt){var Lt=gt.error;kt._strict||(vt(Lt)?gt.error=Nt.errorType.clone(Lt.message,{wrapUnions:!0}):null===Lt&&(Lt=gt.error=void 0),void 0===Lt&&void 0===gt.response&&Nt.responseType.isValid(null)&&(gt.response=null));try{rt=gt.toBuffer()}catch(dt){tt=void 0!==gt.error?Rt(Ut("invalid %j error",Nt.name),gt,[{name:"headers",type:Wt},{name:"error",type:Nt.errorType}]):Rt(Ut("invalid %j response",Nt.name),gt,[{name:"headers",type:Wt},{name:"response",type:Nt.responseType}])}}rt?void 0!==Lt&&kt.emit("error",Gt("APPLICATION_ERROR",Lt)):rt=St._encodeSystemError(tt,gt.headers);Bt(rt,Nt.oneWay),St.draining&&!St.pending&&St.destroy()},onError:Dt})},St.addDeprecatedGetters(bt,["pending"]),bt.prototype.getCache=Yt.deprecate((function(){return this.server._cache}),"use `.remoteProtocols()` instead of `.getCache()`"),bt.prototype.getProtocol=Yt.deprecate((function(){return this.server.service}),"use `.service` instead of `.getProtocol()`"),bt.prototype.isDestroyed=Yt.deprecate((function(){return this.destroyed}),"use `.destroyed` instead of `.isDestroyed`"),bt.prototype._encodeSystemError=function(tt,rt){var Bt,kt,Nt=this.server;if(Nt.emit("error",tt,this),Nt._sysErrFormatter?Bt=Nt._sysErrFormatter.call(this,tt):tt.rpcCode&&(Bt=tt.message),rt)try{kt=Wt.toBuffer(rt)}catch(gt){Nt.emit("error",gt,this)}return Dt.concat([kt||St.bufferFrom([0]),St.bufferFrom([1,0]),ft.toBuffer(Bt||"internal server error")])},Yt.inherits(mt,bt),Yt.inherits(yt,bt),Ft.prototype.toBuffer=function(){var tt=this._msg;return Dt.concat([Wt.toBuffer(this.headers),ft.toBuffer(tt.name),tt.requestType.toBuffer(this.request)])},pt.prototype.toBuffer=function(){var tt=Wt.toBuffer(this.headers),rt=void 0!==this.error;return Dt.concat([tt,it.toBuffer(rt),rt?this._msg.errorType.toBuffer(this.error):this._msg.responseType.toBuffer(this.response)])},Ct.prototype.get=function(tt){return this._cbs[tt&this._mask]},Ct.prototype.add=function(tt,rt){this._id=this._id+1&this._mask;var Bt,kt=this,St=this._id;return tt>0&&(Bt=setTimeout((function(){Nt(new Error("timeout"))}),tt)),this._cbs[St]=Nt,this._n++,St;function Nt(){kt._cbs[St]&&(delete kt._cbs[St],kt._n--,Bt&&clearTimeout(Bt),rt.apply(kt._ctx,arguments))}},Ct.prototype.clear=function(){Object.keys(this._cbs).forEach((function(tt){this._cbs[tt](new Error("interrupted"))}),this)},Vt.prototype._decodeRequest=function(tt){var rt,Bt,kt=new dt(tt),St=Wt._read(kt),Nt=ft._read(kt);if(Nt?(rt=this._serverSvc.message(Nt),Bt=this._readers[Nt+"?"]._read(kt)):rt=Xt,!kt.isValid())throw new Error(Ut("truncated %s request",Nt||"ping$"));return new Ft(rt,St,Bt)},Vt.prototype._decodeResponse=function(tt,rt,Bt){var kt=new dt(tt);St.copyOwnProperties(Wt._read(kt),rt.headers,!0);var Nt=it._read(kt),gt=Bt.name;if(gt){var Lt=this._readers[gt+(Nt?"*":"!")];if(Bt=this._clientSvc.message(gt),Nt?rt.error=Lt._read(kt):rt.response=Lt._read(kt),!kt.isValid())throw new Error(Ut("truncated %s response",gt))}else Bt=Xt},Yt.inherits(Tt,Lt.Transform),Tt.prototype._transform=function(tt,rt,Bt){var kt;for(tt=Dt.concat([this._buf,tt]);tt.length>=4&&tt.length>=(kt=tt.readInt32BE(0))+4;){if(kt)this._bufs.push(tt.slice(4,kt+4));else{var St=this._bufs;this._bufs=[],this.push({id:null,payload:St})}tt=tt.slice(kt+4)}this._buf=tt,Bt()},Tt.prototype._flush=function(tt){if(this._buf.length||this._bufs.length){var rt=this._bufs.slice();rt.unshift(this._buf);var Bt=Gt("TRAILING_DATA");Bt.trailingData=Dt.concat(rt).toString(),this.emit("error",Bt)}tt()},Yt.inherits(ut,Lt.Transform),ut.prototype._transform=function(tt,rt,Bt){var kt,St,Nt,gt=tt.payload;for(kt=0,St=gt.length;kt<St;kt++)Nt=gt[kt],this.push(qt(Nt.length)),this.push(Nt);this.push(qt(0)),Bt()},Yt.inherits(Jt,Lt.Transform),Jt.prototype._transform=function(tt,rt,Bt){for(tt=Dt.concat([this._buf,tt]);;){if(void 0===this._id){if(tt.length<8)return this._buf=tt,void Bt();this._id=tt.readInt32BE(0),this._frameCount=tt.readInt32BE(4),tt=tt.slice(8)}for(var kt;this._frameCount&&tt.length>=4&&tt.length>=(kt=tt.readInt32BE(0))+4;)this._frameCount--,this._bufs.push(tt.slice(4,kt+4)),tt=tt.slice(kt+4);if(this._frameCount)return this._buf=tt,void Bt();var St={id:this._id,payload:this._bufs};this._bufs=[],this._id=void 0,this.push(St)}},Jt.prototype._flush=Tt.prototype._flush,Yt.inherits(At,Lt.Transform),At.prototype._transform=function(tt,rt,Bt){var kt,Nt,gt=tt.payload,Lt=gt.length;for((kt=St.newBuffer(8)).writeInt32BE(tt.id,0),kt.writeInt32BE(Lt,4),this.push(kt),Nt=0;Nt<Lt;Nt++)kt=gt[Nt],this.push(qt(kt.length)),this.push(kt);Bt()},tt.exports={Adapter:Vt,HANDSHAKE_REQUEST_TYPE:Kt,HANDSHAKE_RESPONSE_TYPE:Zt,Message:Qt,zx:Ct,Service:wt,discoverProtocol:function(tt,rt,Bt){var kt;void 0===Bt&&"function"==typeof rt&&(Bt=rt,rt=void 0),new wt({protocol:"Empty"},Mt).createClient({timeout:rt&&rt.timeout}).createChannel(tt,{scope:rt&&rt.scope,endWritable:"function"==typeof tt}).once("handshake",(function(tt,rt){kt=rt.serverProtocol,this.destroy(!0)})).once("eot",(function(tt,rt){rt&&!/interrupted/.test(rt)?Bt(rt):Bt(null,JSON.parse(kt))}))},streams:{FrameDecoder:Tt,FrameEncoder:ut,NettyDecoder:Jt,NettyEncoder:At}}},460:(tt,rt,Bt)=>{var kt=Bt(465),St=Bt(29),Nt=Bt(472),gt=Bt(55).format,Lt={date:{type:"int",logicalType:"date"},decimal:{type:"bytes",logicalType:"decimal"},time_ms:{type:"long",logicalType:"time-millis"},timestamp_ms:{type:"long",logicalType:"timestamp-millis"}};function Yt(tt,rt,Bt){function St(tt,Bt){rt.importHook(tt,"idl",(function(kt,Lt){if(kt)Bt(kt);else if(void 0!==Lt){try{var Yt=new Dt(Lt,rt)._readProtocol(Lt,rt)}catch(kt){return kt.path=tt,void Bt(kt)}!function(tt,Bt,Lt,Yt){var Dt=[];function dt(){var xt=Bt.shift();if(xt){var Ut=Nt.join(Lt,xt.name);"idl"===xt.kind?St(Ut,(function(tt,rt){tt?Yt(tt):(rt&&Dt.push(rt),dt())})):rt.importHook(Ut,xt.kind,(function(tt,rt){if(tt)Yt(tt);else switch(xt.kind){case"protocol":case"schema":if(void 0===rt)return void dt();try{var Bt=JSON.parse(rt)}catch(tt){return tt.path=Ut,void Yt(tt)}var kt="schema"===xt.kind?{types:[Bt]}:Bt;return Dt.push(kt),void dt();default:Yt(new Error(gt("invalid import kind: %s",xt.kind)))}}))}else{Dt.reverse();try{Dt.forEach((function(rt){!function(tt,rt){var Bt=rt.types||[];Bt.reverse(),Bt.forEach((function(Bt){tt.types||(tt.types=[]),void 0===Bt.namespace&&(Bt.namespace=nt(rt)||""),tt.types.unshift(Bt)})),Object.keys(rt.messages||{}).forEach((function(Bt){if(tt.messages||(tt.messages={}),tt.messages[Bt])throw new Error(gt("duplicate message: %s",Bt));tt.messages[Bt]=rt.messages[Bt]}))}(tt,rt)}))}catch(kt){return void Yt(kt)}Yt(null,tt)}}dt()}(Yt.protocol,Yt.imports,Nt.dirname(tt),Bt)}else Bt()}))}Bt||"function"!=typeof rt||(Bt=rt,rt=void 0),(rt=rt||{}).importHook||(rt.importHook=kt.createImportHook()),St(tt,(function(tt,rt){if(tt)Bt(tt);else if(rt){var kt=rt.types;if(kt){var St=nt(rt)||"";kt.forEach((function(tt){tt.namespace===St&&delete tt.namespace}))}Bt(null,rt)}else Bt(new Error("empty root import"))}))}function Dt(tt,rt){rt=rt||{},this._tk=new dt(tt),this._ackVoidMessages=!!rt.ackVoidMessages,this._implicitTags=!rt.delimitedCollections,this._typeRefs=rt.typeRefs||Lt}function dt(tt){this._str=tt,this.pos=0}function xt(tt){for(var rt=tt.replace(/^[ \\t]+|[ \\t]+$/g,"").split("\\n").map((function(tt,rt){return rt?tt.replace(/^\\s*\\*\\s?/,""):tt}));rt.length&&!rt[0];)rt.shift();for(;rt.length&&!rt[rt.length-1];)rt.pop();return rt.join("\\n")}function nt(tt){if(tt.namespace)return tt.namespace;var rt=/^(.*)\\.[^.]+$/.exec(tt.protocol);return rt?rt[1]:void 0}Dt.readProtocol=function(tt,rt){var Bt=new Dt(tt,rt)._readProtocol();if(Bt.imports.length)throw new Error("unresolvable import");return Bt.protocol},Dt.readSchema=function(tt,rt){var Bt=new Dt(tt,rt),kt=Bt._readJavadoc(),St=Bt._readType(void 0===kt?{}:{doc:kt},!0);return Bt._tk.next({id:"(eof)"}),St},Dt.prototype._readProtocol=function(){var tt,rt=this._tk,Bt=[],kt=[],St={};this._readImports(Bt);var Nt={},Lt=this._readJavadoc();for(void 0!==Lt&&(Nt.doc=Lt),this._readAnnotations(Nt),rt.next({val:"protocol"}),rt.next({val:"{",silent:!0})||(Nt.protocol=rt.next({id:"name"}).val,rt.next({val:"{"}));!rt.next({val:"}",silent:!0});)if(!this._readImports(Bt)){var Yt=this._readJavadoc(),Dt=this._readType({},!0),dt=this._readImports(Bt,!0),xt=void 0;if(tt=rt.pos,!dt&&(xt=this._readMessage(Dt))){void 0!==Yt&&void 0===xt.schema.doc&&(xt.schema.doc=Yt);var nt=!1;if("void"!==xt.schema.response&&"void"!==xt.schema.response.type||(nt=!this._ackVoidMessages&&!xt.schema.errors,"void"===xt.schema.response?xt.schema.response="null":xt.schema.response.type="null"),nt&&(xt.schema["one-way"]=!0),St[xt.name])throw new Error(gt("duplicate message: %s",xt.name));St[xt.name]=xt.schema}else Yt&&("string"==typeof Dt?Dt={doc:Yt,type:Dt}:void 0===Dt.doc&&(Dt.doc=Yt)),kt.push(Dt),rt.pos=tt,rt.next({val:";",silent:!0});Yt=void 0}return rt.next({id:"(eof)"}),kt.length&&(Nt.types=kt),Object.keys(St).length&&(Nt.messages=St),{protocol:Nt,imports:Bt}},Dt.prototype._readAnnotations=function(tt){for(var rt=this._tk;rt.next({val:"@",silent:!0});){for(var Bt=[];!rt.next({val:"(",silent:!0});)Bt.push(rt.next().val);tt[Bt.join("")]=rt.next({id:"json"}).val,rt.next({val:")"})}},Dt.prototype._readMessage=function(tt){var rt=this._tk,Bt={request:[],response:tt};this._readAnnotations(Bt);var kt=rt.next().val;if("("===rt.next().val){if(!rt.next({val:")",silent:!0}))do{Bt.request.push(this._readField())}while(!rt.next({val:")",silent:!0})&&rt.next({val:","}));var St=rt.next();switch(St.val){case"throws":Bt.errors=[];do{Bt.errors.push(this._readType())}while(!rt.next({val:";",silent:!0})&&rt.next({val:","}));break;case"oneway":Bt["one-way"]=!0,rt.next({val:";"});break;case";":break;default:throw rt.error("invalid message suffix",St)}return{name:kt,schema:Bt}}},Dt.prototype._readJavadoc=function(){var tt=this._tk.next({id:"javadoc",emitJavadoc:!0,silent:!0});if(tt)return tt.val},Dt.prototype._readField=function(){var tt=this._tk,rt=this._readJavadoc(),Bt={type:this._readType()};return void 0!==rt&&void 0===Bt.doc&&(Bt.doc=rt),this._readAnnotations(Bt),Bt.name=tt.next({id:"name"}).val,tt.next({val:"=",silent:!0})&&(Bt.default=tt.next({id:"json"}).val),Bt},Dt.prototype._readType=function(tt,rt){switch(tt=tt||{},this._readAnnotations(tt),tt.type=this._tk.next({id:"name"}).val,tt.type){case"record":case"error":return this._readRecord(tt);case"fixed":return this._readFixed(tt);case"enum":return this._readEnum(tt,rt);case"map":return this._readMap(tt);case"array":return this._readArray(tt);case"union":if(Object.keys(tt).length>1)throw new Error("union annotations are not supported");return this._readUnion();default:var Bt=this._typeRefs[tt.type];return Bt&&(delete tt.type,St.copyOwnProperties(Bt,tt)),Object.keys(tt).length>1?tt:tt.type}},Dt.prototype._readFixed=function(tt){var rt=this._tk;return rt.next({val:"(",silent:!0})||(tt.name=rt.next({id:"name"}).val,rt.next({val:"("})),tt.size=parseInt(rt.next({id:"number"}).val),rt.next({val:")"}),tt},Dt.prototype._readMap=function(tt){var rt=this._tk,Bt=this._implicitTags,kt=void 0===rt.next({val:"<",silent:Bt});return tt.values=this._readType(),rt.next({val:">",silent:kt}),tt},Dt.prototype._readArray=function(tt){var rt=this._tk,Bt=this._implicitTags,kt=void 0===rt.next({val:"<",silent:Bt});return tt.items=this._readType(),rt.next({val:">",silent:kt}),tt},Dt.prototype._readEnum=function(tt,rt){var Bt=this._tk;Bt.next({val:"{",silent:!0})||(tt.name=Bt.next({id:"name"}).val,Bt.next({val:"{"})),tt.symbols=[];do{tt.symbols.push(Bt.next().val)}while(!Bt.next({val:"}",silent:!0})&&Bt.next({val:","}));return rt&&Bt.next({val:"=",silent:!0})&&(tt.default=Bt.next().val,Bt.next({val:";"})),tt},Dt.prototype._readUnion=function(){var tt=this._tk,rt=[];tt.next({val:"{"});do{rt.push(this._readType())}while(!tt.next({val:"}",silent:!0})&&tt.next({val:","}));return rt},Dt.prototype._readRecord=function(tt){var rt=this._tk;for(rt.next({val:"{",silent:!0})||(tt.name=rt.next({id:"name"}).val,rt.next({val:"{"})),tt.fields=[];!rt.next({val:"}",silent:!0});)tt.fields.push(this._readField()),rt.next({val:";"});return tt},Dt.prototype._readImports=function(tt,rt){for(var Bt=this._tk,kt=0,St=Bt.pos;Bt.next({val:"import",silent:!0});){if(!kt&&rt&&Bt.next({val:"(",silent:!0}))return void(Bt.pos=St);var Nt=Bt.next({id:"name"}).val,gt=JSON.parse(Bt.next({id:"string"}).val);Bt.next({val:";"}),tt.push({kind:Nt,name:gt}),kt++}return kt},dt.prototype.next=function(tt){var rt,Bt={pos:this.pos,id:void 0,val:void 0},kt=this._skip(tt&&tt.emitJavadoc);if("string"==typeof kt)Bt.id="javadoc",Bt.val=kt;else{var St=this.pos,Nt=this._str,Lt=Nt.charAt(St);if(Lt)if(tt&&"json"===tt.id?(Bt.id="json",this.pos=this._endOfJson()):\'"\'===Lt?(Bt.id="string",this.pos=this._endOfString()):/[0-9]/.test(Lt)?(Bt.id="number",this.pos=this._endOf(/[0-9]/)):/[`A-Za-z_.]/.test(Lt)?(Bt.id="name",this.pos=this._endOf(/[`A-Za-z0-9_.]/)):(Bt.id="operator",this.pos=St+1),Bt.val=Nt.slice(St,this.pos),"json"===Bt.id)try{Bt.val=JSON.parse(Bt.val)}catch(rt){throw this.error("invalid JSON",Bt)}else"name"===Bt.id&&(Bt.val=Bt.val.replace(/`/g,""));else Bt.id="(eof)"}if(tt&&tt.id&&tt.id!==Bt.id?rt=this.error(gt("expected ID %s",tt.id),Bt):tt&&tt.val&&tt.val!==Bt.val&&(rt=this.error(gt("expected value %s",tt.val),Bt)),rt){if(tt&&tt.silent)return void(this.pos=Bt.pos);throw rt}return Bt},dt.prototype.error=function(tt,rt){var Bt,kt="number"!=typeof rt,St=kt?rt.pos:rt,Nt=this._str,Lt=1,Yt=0;for(Bt=0;Bt<St;Bt++)"\\n"===Nt.charAt(Bt)&&(Lt++,Yt=Bt);var Dt=kt?gt("invalid token %j: %s",rt,tt):tt,dt=new Error(Dt);return dt.token=kt?rt:void 0,dt.lineNum=Lt,dt.colNum=St-Yt,dt},dt.prototype._skip=function(tt){for(var rt,Bt,kt=this._str,St=!1;(Bt=kt.charAt(this.pos))&&/\\s/.test(Bt);)this.pos++;if(rt=this.pos,"/"===Bt)switch(kt.charAt(this.pos+1)){case"/":for(this.pos+=2;(Bt=kt.charAt(this.pos))&&"\\n"!==Bt;)this.pos++;return this._skip(tt);case"*":for(this.pos+=2,"*"===kt.charAt(this.pos)&&(St=!0);Bt=kt.charAt(this.pos++);)if("*"===Bt&&"/"===kt.charAt(this.pos))return this.pos++,St&&tt?xt(kt.slice(rt+3,this.pos-2)):this._skip(tt);throw this.error("unterminated comment",rt)}},dt.prototype._endOf=function(tt){for(var rt=this.pos,Bt=this._str;tt.test(Bt.charAt(rt));)rt++;return rt},dt.prototype._endOfString=function(){for(var tt,rt=this.pos+1,Bt=this._str;tt=Bt.charAt(rt);){if(\'"\'===tt)return rt+1;"\\\\"===tt?rt+=2:rt++}throw this.error("unterminated string",rt-1)},dt.prototype._endOfJson=function(){var tt=St.jsonEnd(this._str,this.pos);if(tt<0)throw this.error("invalid JSON",tt);return tt},tt.exports={Tokenizer:dt,assembleProtocol:Yt,read:function(tt){var rt;if("string"==typeof tt&&~tt.indexOf(Nt.sep)&&kt.existsSync(tt)){var Bt=kt.readFileSync(tt,{encoding:"utf8"});try{return JSON.parse(Bt)}catch(jB){Yt(tt,{importHook:kt.createSyncImportHook()},(function(tt,kt){rt=tt?Bt:kt}))}}else rt=tt;if("string"!=typeof rt||"null"===rt)return rt;try{return JSON.parse(rt)}catch(jB){try{return Dt.readProtocol(rt)}catch(jB){try{return Dt.readSchema(rt)}catch(jB){return rt}}}},readProtocol:Dt.readProtocol,readSchema:Dt.readSchema}},24:(tt,rt,Bt)=>{var kt=Bt(29),St=Bt(35),Nt=Bt(55),gt=St.Cx,Lt=kt.Tap,Yt=Nt.debuglog("avsc:types"),Dt=Nt.format,dt={array:Ft,boolean:Kt,bytes:Ot,double:wt,enum:bt,error:pt,fixed:mt,float:Qt,int:Zt,long:Xt,map:yt,null:ft,record:pt,string:ht},xt=new kt.Lcg,nt=new Lt(gt.allocUnsafeSlow(1024)),Ut=null,Mt=[];function it(tt,rt){var Bt;if(Ut?(Bt=Ut,Mt.push([Ut,this]),Ut=null):Bt=this,this._hash=new ut,this.name=void 0,this.aliases=void 0,this.doc=tt&&tt.doc?""+tt.doc:void 0,tt){var kt=tt.name,St=void 0===tt.namespace?rt&&rt.namespace:tt.namespace;if(void 0!==kt){if(zt(kt=It(kt,St)))throw new Error(Dt("cannot rename primitive type: %j",kt));var Nt=rt&&rt.qx;if(Nt){if(void 0!==Nt[kt])throw new Error(Dt("duplicate type name: %s",kt));Nt[kt]=Bt}}else if(rt&&rt.noAnonymousTypes)throw new Error(Dt("missing name property in schema: %j",tt));this.name=kt,this.aliases=tt.aliases?tt.aliases.map((function(tt){return It(tt,St)})):[]}}function Wt(tt){it.call(this),this._branchConstructor=this._createBranchConstructor(),tt||Object.freeze(this)}function ft(){Wt.call(this)}function Kt(){Wt.call(this)}function Zt(){Wt.call(this)}function Xt(){Wt.call(this)}function Qt(){Wt.call(this)}function wt(){Wt.call(this)}function ht(){Wt.call(this)}function Ot(){Wt.call(this)}function jt(tt,rt){if(it.call(this),!Array.isArray(tt))throw new Error(Dt("non-array union schema: %j",tt));if(!tt.length)throw new Error("empty union");this.types=Object.freeze(tt.map((function(tt){return it.forSchema(tt,rt)}))),this._branchIndices={},this.types.forEach((function(tt,rt){if(it.isType(tt,"union"))throw new Error("unions cannot be directly nested");var Bt=tt.branchName;if(void 0!==this._branchIndices[Bt])throw new Error(Dt("duplicate union branch name: %j",Bt));this._branchIndices[Bt]=rt}),this)}function Pt(tt,rt){jt.call(this,tt,rt),this._dynamicBranches=null,this._bucketIndices={},this.types.forEach((function(tt,rt){if(it.isType(tt,"abstract","logical"))this._dynamicBranches||(this._dynamicBranches=[]),this._dynamicBranches.push({index:rt,type:tt});else{var Bt=Gt(tt);if(void 0!==this._bucketIndices[Bt])throw new Error(Dt("ambiguous unwrapped union: %j",this));this._bucketIndices[Bt]=rt}}),this),Object.freeze(this)}function ct(tt,rt){jt.call(this,tt,rt),Object.freeze(this)}function bt(tt,rt){if(it.call(this,tt,rt),!Array.isArray(tt.symbols)||!tt.symbols.length)throw new Error(Dt("invalid enum symbols: %j",tt.symbols));if(this.symbols=Object.freeze(tt.symbols.slice()),this._indices={},this.symbols.forEach((function(tt,rt){if(!kt.isValidName(tt))throw new Error(Dt("invalid %s symbol: %j",this,tt));if(void 0!==this._indices[tt])throw new Error(Dt("duplicate %s symbol: %j",this,tt));this._indices[tt]=rt}),this),this.default=tt.default,void 0!==this.default&&void 0===this._indices[this.default])throw new Error(Dt("invalid %s default: %j",this,this.default));this._branchConstructor=this._createBranchConstructor(),Object.freeze(this)}function mt(tt,rt){if(it.call(this,tt,rt),tt.size!==(0|tt.size)||tt.size<0)throw new Error(Dt("invalid %s size",this.branchName));this.size=0|tt.size,this._branchConstructor=this._createBranchConstructor(),Object.freeze(this)}function yt(tt,rt){if(it.call(this),!tt.values)throw new Error(Dt("missing map values: %j",tt));this.valuesType=it.forSchema(tt.values,rt),this._branchConstructor=this._createBranchConstructor(),Object.freeze(this)}function Ft(tt,rt){if(it.call(this),!tt.items)throw new Error(Dt("missing array items: %j",tt));this.itemsType=it.forSchema(tt.items,rt),this._branchConstructor=this._createBranchConstructor(),Object.freeze(this)}function pt(tt,rt){var Bt=(rt=rt||{}).namespace;if(void 0!==tt.namespace)rt.namespace=tt.namespace;else if(tt.name){var St=kt.impliedNamespace(tt.name);void 0!==St&&(rt.namespace=St)}if(it.call(this,tt,rt),!Array.isArray(tt.fields))throw new Error(Dt("non-array record fields: %j",tt.fields));if(kt.hasDuplicates(tt.fields,(function(tt){return tt.name})))throw new Error(Dt("duplicate field name: %j",tt.fields));this._fieldsByName={},this.fields=Object.freeze(tt.fields.map((function(tt){var Bt=new Vt(tt,rt);return this._fieldsByName[Bt.name]=Bt,Bt}),this)),this._branchConstructor=this._createBranchConstructor(),this._isError="error"===tt.type,this.recordConstructor=this._createConstructor(rt.errorStackTraces,rt.omitRecordMethods),this._read=this._createReader(),this._skip=this._createSkipper(),this._write=this._createWriter(),this._check=this._createChecker(),rt.namespace=Bt,Object.freeze(this)}function st(tt,rt){this._logicalTypeName=tt.logicalType,it.call(this),Ut=this;try{this._underlyingType=it.forSchema(tt,rt)}finally{Ut=null;var Bt=Mt.length;Bt&&Mt[Bt-1][0]===this&&Mt.pop()}it.isType(this.underlyingType,"union")?this._branchConstructor=this.underlyingType._branchConstructor:this._branchConstructor=this.underlyingType._createBranchConstructor()}function Ct(tt){this._concreteTypeName="long",Wt.call(this,!0),this._noUnpack=!!tt}function Vt(tt,rt){var Bt=tt.name;if("string"!=typeof Bt||!kt.isValidName(Bt))throw new Error(Dt("invalid field name: %s",Bt));this.name=Bt,this.type=it.forSchema(tt.type,rt),this.aliases=tt.aliases||[],this.doc=void 0!==tt.doc?""+tt.doc:void 0,this._order=function(tt){switch(tt){case"ascending":return 1;case"descending":return-1;case"ignore":return 0;default:throw new Error(Dt("invalid order: %j",tt))}}(void 0===tt.order?"ascending":tt.order);var St=tt.default;if(void 0!==St){var Nt,gt=this.type;try{Nt=gt._copy(St,{coerce:2,wrap:2})}catch(jB){var Lt=Dt("incompatible field default %j (%s)",St,jB.message);throw it.isType(gt,"union")&&(Lt+=Dt(", union defaults must match the first branch\'s type (%j)",gt.types[0])),new Error(Lt)}zt(gt.typeName)&&"bytes"!==gt.typeName?this.defaultValue=function(){return Nt}:this.defaultValue=function(){return gt._copy(Nt)}}Object.freeze(this)}function Tt(tt){this._readerType=tt,this._read=null,this.itemsType=null,this.size=0,this.symbols=null,this.valuesType=null}function ut(){this.str=void 0}function Jt(tt,rt,Bt,kt){if(Bt){if(Bt._readerType!==tt)throw new Error("invalid resolver");return Bt._read(rt,kt)}return tt._read(rt)}function At(tt){var rt={};tt.name&&(rt[tt.name]=!0);var Bt,kt,St=tt.aliases;for(Bt=0,kt=St.length;Bt<kt;Bt++)rt[St[Bt]]=!0;return Object.keys(rt)}function qt(tt,rt,Bt){if(!rt.name)return!0;var St,Nt,gt,Lt=Bt?rt.name:kt.unqualify(rt.name),Yt=At(tt);for(St=0,Nt=Yt.length;St<Nt;St++)if(gt=Yt[St],Bt||(gt=kt.unqualify(gt)),gt===Lt)return!0;return!1}function zt(tt){var rt=dt[tt];return rt&&rt.prototype instanceof Wt}function lt(tt){if("error"===tt)tt="record";else{var rt=/^([^:]+):(.*)$/.exec(tt);rt&&(tt="union"===rt[1]?rt[2]+"Union":rt[1])}return kt.capitalize(tt)+"Type"}function ot(tt){var rt=tt.readLong();return rt<0&&(rt=-rt,tt.skipLong()),rt}function et(tt){return tt>=-9007199254740990&&tt<=9007199254740990}function Ht(tt){return tt&&"Cx"===tt.type&&Array.isArray(tt.data)}function vt(tt,rt){throw new Error(Dt("invalid %j: %j",rt.schema(),tt))}function It(tt,rt){var Bt=kt.unqualify(tt);return zt(Bt)?Bt:kt.qualify(tt,rt)}function Gt(tt){var rt=tt.typeName;switch(rt){case"double":case"float":case"int":case"long":return"number";case"bytes":case"fixed":return"buffer";case"enum":return"string";case"map":case"error":case"record":return"object";default:return rt}}function Rt(tt){if(null===tt)return"null";var rt=typeof tt;if("object"===rt){if(Array.isArray(tt))return"array";if(gt.isBuffer(tt))return"buffer"}return rt}it.forSchema=function(tt,rt){(rt=rt||{}).qx=rt.qx||{};var Bt,kt=function(tt){switch(!0===tt?tt="always":!1===tt?tt="never":void 0===tt?tt="auto":"string"==typeof tt&&(tt=tt.toLowerCase()),tt){case"always":return ct;case"never":return Pt;case"auto":return;default:throw new Error(Dt("invalid wrap unions option: %j",tt))}}(rt.wrapUnions);if(null===tt)throw new Error(\'invalid type: null (did you mean "null"?)\');if(it.isType(tt))return tt;if(rt.typeHook&&(Bt=rt.typeHook(tt,rt))){if(!it.isType(Bt))throw new Error(Dt("invalid typehook return value: %j",Bt));return Bt}if("string"==typeof tt){if(tt=It(tt,rt.namespace),Bt=rt.qx[tt])return Bt;if(zt(tt))return rt.qx[tt]=it.forSchema({type:tt},rt);throw new Error(Dt("undefined type name: %s",tt))}if(tt.logicalType&&rt.logicalTypes&&!Ut){var St=rt.logicalTypes[tt.logicalType];if(St){var Nt=rt.namespace,gt={};Object.keys(rt.qx).forEach((function(tt){gt[tt]=rt.qx[tt]}));try{return Yt("instantiating logical type for %s",tt.logicalType),new St(tt,rt)}catch(jB){if(Yt("failed to instantiate logical type for %s",tt.logicalType),rt.assertLogicalTypes)throw jB;Ut=null,rt.namespace=Nt,rt.qx=gt}}}if(Array.isArray(tt)){var Lt=Ut;Ut=null;var xt=tt.map((function(tt){return it.forSchema(tt,rt)}));kt||(kt=function(tt){var rt,Bt,kt,St,Nt={};for(rt=0,Bt=tt.length;rt<Bt;rt++)if(St=tt[rt],!it.isType(St,"logical")){if(Nt[kt=Gt(St)])return!0;Nt[kt]=!0}return!1}(xt)?ct:Pt),Ut=Lt,Bt=new kt(xt,rt)}else Bt=function(Bt){var kt=dt[Bt];if(void 0===kt)throw new Error(Dt("unknown type: %j",Bt));return new kt(tt,rt)}(tt.type);return Bt},it.forValue=function(tt,rt){if((rt=rt||{}).emptyArrayType=rt.emptyArrayType||it.forSchema({type:"array",items:"null"}),rt.valueHook){var Bt=rt.valueHook(tt,rt);if(void 0!==Bt){if(!it.isType(Bt))throw new Error(Dt("invalid value hook return value: %j",Bt));return Bt}}switch(typeof tt){case"string":return it.forSchema("string",rt);case"boolean":return it.forSchema("boolean",rt);case"number":return(0|tt)===tt?it.forSchema("int",rt):Math.abs(tt)<9007199254740991?it.forSchema("float",rt):it.forSchema("double",rt);case"object":if(null===tt)return it.forSchema("null",rt);if(Array.isArray(tt))return tt.length?it.forSchema({type:"array",items:it.forTypes(tt.map((function(tt){return it.forValue(tt,rt)})),rt)},rt):rt.emptyArrayType;if(gt.isBuffer(tt))return it.forSchema("bytes",rt);var St=Object.keys(tt);return St.some((function(tt){return!kt.isValidName(tt)}))?it.forSchema({type:"map",values:it.forTypes(St.map((function(Bt){return it.forValue(tt[Bt],rt)})),rt)},rt):it.forSchema({type:"record",fields:St.map((function(Bt){return{name:Bt,type:it.forValue(tt[Bt],rt)}}))},rt);default:throw new Error(Dt("cannot infer type from: %j",tt))}},it.forTypes=function(tt,rt){if(!tt.length)throw new Error("no types to combine");if(1===tt.length)return tt[0];rt=rt||{};var Bt=[],kt=0,St=!0;if(tt.forEach((function(tt){switch(tt.typeName){case"union:unwrapped":St=!1,Bt=Bt.concat(tt.types);break;case"union:wrapped":kt++,Bt=Bt.concat(tt.types);break;case"null":Bt.push(tt);break;default:St=!1,Bt.push(tt)}})),kt){if(!St)throw new Error("cannot combine wrapped union");var Nt={};Bt.forEach((function(tt){var rt=tt.branchName,Bt=Nt[rt];if(Bt){if(!tt.equals(Bt))throw new Error("inconsistent branch type")}else Nt[rt]=tt}));var gt,Lt=rt.wrapUnions;rt.wrapUnions=!0;try{gt=it.forSchema(Object.keys(Nt).map((function(tt){return Nt[tt]})),rt)}catch(jB){throw rt.wrapUnions=Lt,jB}return rt.wrapUnions=Lt,gt}var Yt={};Bt.forEach((function(tt){var rt=Gt(tt),Bt=Yt[rt];Bt||(Yt[rt]=Bt=[]),Bt.push(tt)}));var Dt=Object.keys(Yt).map((function(tt){var Bt=Yt[tt];if(1===Bt.length)return Bt[0];switch(tt){case"null":case"boolean":return Bt[0];case"number":return function(tt){var rt,Bt,kt,St,Nt=["int","long","float","double"],gt=-1,Lt=null;for(rt=0,Bt=tt.length;rt<Bt;rt++)kt=tt[rt],(St=Nt.indexOf(kt.typeName))>gt&&(gt=St,Lt=kt);return Lt}(Bt);case"string":return function(tt,rt){var Bt,kt,St,Nt,gt={};for(Bt=0,kt=tt.length;Bt<kt;Bt++){if("string"===(St=tt[Bt]).typeName)return St;var Lt,Yt;for(Lt=0,Yt=(Nt=St.symbols).length;Lt<Yt;Lt++)gt[Nt[Lt]]=!0}return it.forSchema({type:"enum",symbols:Object.keys(gt)},rt)}(Bt,rt);case"buffer":return function(tt,rt){var Bt,kt,St,Nt=-1;for(Bt=0,kt=tt.length;Bt<kt;Bt++){if("bytes"===(St=tt[Bt]).typeName)return St;-1===Nt?Nt=St.size:St.size!==Nt&&(Nt=-2)}return Nt<0?it.forSchema("bytes",rt):tt[0]}(Bt,rt);case"array":return(Bt=Bt.filter((function(tt){return tt!==rt.emptyArrayType}))).length?it.forSchema({type:"array",items:it.forTypes(Bt.map((function(tt){return tt.itemsType})),rt)},rt):rt.emptyArrayType;default:return function(tt,rt){var Bt,kt,St,Nt,gt,Lt=[],Yt={},Dt={},dt=!0;for(Bt=0,kt=tt.length;Bt<kt;Bt++){var xt,nt,Ut,Mt,Wt,ft;if("map"===(St=tt[Bt]).typeName)dt=!1,Lt.push(St.valuesType);else for(xt=0,nt=(Nt=St.fields).length;xt<nt;xt++)Wt=(Ut=Nt[xt]).name,ft=Ut.type,Lt.push(ft),dt&&(Yt[Wt]||(Yt[Wt]=[]),Yt[Wt].push(ft),void 0!==(Mt=Ut.defaultValue())&&(Dt[Wt]=Mt))}if(dt){var Kt=Object.keys(Yt);for(Bt=0,kt=Kt.length;Bt<kt;Bt++)Wt=Kt[Bt],Yt[Wt].length<tt.length&&void 0===Dt[Wt]&&(rt&&rt.strictDefaults?dt=!1:(Yt[Wt].unshift(it.forSchema("null",rt)),Dt[Wt]=null))}gt=dt?{type:"record",fields:Kt.map((function(tt){var Bt=it.forTypes(Yt[tt],rt),kt=Dt[tt];if(void 0!==kt&&~Bt.typeName.indexOf("union")){var St,Nt,gt=Bt.types.slice();for(St=0,Nt=gt.length;St<Nt&&!gt[St].isValid(kt);St++);if(St>0){var Lt=gt[0];gt[0]=gt[St],gt[St]=Lt,Bt=it.forSchema(gt,rt)}}return{name:tt,type:Bt,default:Dt[tt]}}))}:{type:"map",values:it.forTypes(Lt,rt)};return it.forSchema(gt,rt)}(Bt,rt)}}));return 1===Dt.length?Dt[0]:it.forSchema(Dt,rt)},it.isType=function(){var tt=arguments.length;if(!tt)return!1;var rt=arguments[0];if(!rt||"function"!=typeof rt._update||"function"!=typeof rt.fingerprint)return!1;if(1===tt)return!0;var Bt,kt=rt.typeName;for(Bt=1;Bt<tt;Bt++)if(0===kt.indexOf(arguments[Bt]))return!0;return!1},it.__reset=function(tt){Yt("resetting type buffer to %d",tt),nt.buf=gt.allocUnsafeSlow(tt)},Object.defineProperty(it.prototype,"branchName",{enumerable:!0,get:function(){var tt=it.isType(this,"logical")?this.underlyingType:this;return tt.name?tt.name:it.isType(tt,"abstract")?tt._concreteTypeName:it.isType(tt,"union")?void 0:tt.typeName}}),it.prototype.clone=function(tt,rt){return rt?(rt={coerce:0|!!rt.coerceBuffers,fieldHook:rt.fieldHook,qualifyNames:!!rt.qualifyNames,skip:!!rt.skipMissingFields,wrap:0|!!rt.wrapUnions},this._copy(tt,rt)):this.fromBuffer(this.toBuffer(tt))},it.prototype.compare=kt.abstractFunction,it.prototype.compareBuffers=function(tt,rt){return this._match(new Lt(tt),new Lt(rt))},it.prototype.createResolver=function(tt,rt){if(!it.isType(tt))throw new Error(Dt("not a type: %j",tt));if(!it.isType(this,"union","logical")&&it.isType(tt,"logical"))return this.createResolver(tt.underlyingType,rt);var Bt,kt;if((rt=rt||{}).qx=rt.qx||{},it.isType(this,"record","error")&&it.isType(tt,"record","error")&&(kt=this.name+":"+tt.name,Bt=rt.qx[kt]))return Bt;if(Bt=new Tt(this),kt&&(rt.qx[kt]=Bt),it.isType(tt,"union")){var St=tt.types.map((function(tt){return this.createResolver(tt,rt)}),this);Bt._read=function(tt){var rt=tt.readLong();if(void 0===St[rt])throw new Error(Dt("invalid union index: %s",rt));return St[rt]._read(tt)}}else this._update(Bt,tt,rt);if(!Bt._read)throw new Error(Dt("cannot read %s as %s",tt,this));return Object.freeze(Bt)},it.prototype.decode=function(tt,rt,Bt){var kt=new Lt(tt,rt),St=Jt(this,kt,Bt);return kt.isValid()?{value:St,offset:kt.pos}:{value:void 0,offset:-1}},it.prototype.encode=function(tt,rt,Bt){var kt=new Lt(rt,Bt);return this._write(kt,tt),kt.isValid()?kt.pos:rt.length-kt.pos},it.prototype.equals=function(tt,rt){var Bt=it.isType(tt)&&this.fingerprint().equals(tt.fingerprint());return Bt&&rt&&rt.strict?JSON.stringify(this.schema({exportAttrs:!0}))===JSON.stringify(tt.schema({exportAttrs:!0})):Bt},it.prototype.fingerprint=function(tt){if(tt)return kt.getHash(JSON.stringify(this.schema()),tt);if(!this._hash.str){var rt=JSON.stringify(this.schema());this._hash.str=kt.getHash(rt).toString("binary")}return kt.bufferFrom(this._hash.str,"binary")},it.prototype.fromBuffer=function(tt,rt,Bt){var kt=new Lt(tt),St=Jt(this,kt,rt,Bt);if(!kt.isValid())throw new Error("truncated buffer");if(!Bt&&kt.pos<tt.length)throw new Error("trailing data");return St},it.prototype.fromString=function(tt){return this._copy(JSON.parse(tt),{coerce:2})},it.prototype.inspect=function(){var tt=this.typeName,rt=lt(tt);if(zt(tt))return Dt("<%s>",rt);var Bt=this.schema({exportAttrs:!0,noDeref:!0});return"object"!=typeof Bt||it.isType(this,"logical")||(Bt.type=void 0),Dt("<%s %j>",rt,Bt)},it.prototype.isValid=function(tt,rt){var Bt,kt,St=0|(rt&&rt.noUndeclaredFields),Nt=rt&&rt.errorHook;return Nt&&(kt=[],Bt=function(rt,Bt){Nt.call(this,kt.slice(),rt,Bt,tt)}),this._check(tt,St,Bt,kt)},it.prototype.random=kt.abstractFunction,it.prototype.schema=function(tt){return this._attrs({exportAttrs:!(!tt||!tt.exportAttrs),noDeref:!(!tt||!tt.noDeref)})},it.prototype.toBuffer=function(tt){nt.pos=0,this._write(nt,tt);var rt=kt.newBuffer(nt.pos);return nt.isValid()?nt.buf.copy(rt,0,0,nt.pos):this._write(new Lt(rt),tt),rt},it.prototype.toJSON=function(){return this.schema({exportAttrs:!0})},it.prototype.toString=function(tt){return void 0===tt?JSON.stringify(this.schema({noDeref:!0})):JSON.stringify(this._copy(tt,{coerce:3}))},it.prototype.wrap=function(tt){var rt=this._branchConstructor;return null===rt?null:new rt(tt)},it.prototype._attrs=function(tt){tt.derefed=tt.derefed||{};var rt=this.name;if(void 0!==rt){if(tt.noDeref||tt.derefed[rt])return rt;tt.derefed[rt]=!0}var Bt={};void 0!==this.name&&(Bt.name=rt),Bt.type=this.typeName;var kt=this._deref(Bt,tt);return void 0!==kt&&(Bt=kt),tt.exportAttrs&&(this.aliases&&this.aliases.length&&(Bt.aliases=this.aliases),void 0!==this.doc&&(Bt.doc=this.doc)),Bt},it.prototype._createBranchConstructor=function(){var tt=this.branchName;if("null"===tt)return null;var rt=~tt.indexOf(".")?"this[\'"+tt+"\']":"this."+tt,Bt=new Function("return function Branch$(val) { "+rt+" = val; };")();return Bt.type=this,Bt.prototype.unwrap=new Function("return "+rt+";"),Bt.prototype.unwrapped=Bt.prototype.unwrap,Bt},it.prototype._peek=function(tt){var rt=tt.pos,Bt=this._read(tt);return tt.pos=rt,Bt},it.prototype._check=kt.abstractFunction,it.prototype._copy=kt.abstractFunction,it.prototype._deref=kt.abstractFunction,it.prototype._match=kt.abstractFunction,it.prototype._read=kt.abstractFunction,it.prototype._skip=kt.abstractFunction,it.prototype._update=kt.abstractFunction,it.prototype._write=kt.abstractFunction,it.prototype.getAliases=function(){return this.aliases},it.prototype.getFingerprint=it.prototype.fingerprint,it.prototype.getName=function(tt){return this.name||!tt?this.name:this.branchName},it.prototype.getSchema=it.prototype.schema,it.prototype.getTypeName=function(){return this.typeName},Nt.inherits(Wt,it),Wt.prototype._update=function(tt,rt){rt.typeName===this.typeName&&(tt._read=this._read)},Wt.prototype._copy=function(tt){return this._check(tt,void 0,vt),tt},Wt.prototype._deref=function(){return this.typeName},Wt.prototype.compare=kt.compare,Nt.inherits(ft,Wt),ft.prototype._check=function(tt,rt,Bt){var kt=null===tt;return!kt&&Bt&&Bt(tt,this),kt},ft.prototype._read=function(){return null},ft.prototype._skip=function(){},ft.prototype._write=function(tt,rt){null!==rt&&vt(rt,this)},ft.prototype._match=function(){return 0},ft.prototype.compare=ft.prototype._match,ft.prototype.typeName="null",ft.prototype.random=ft.prototype._read,Nt.inherits(Kt,Wt),Kt.prototype._check=function(tt,rt,Bt){var kt="boolean"==typeof tt;return!kt&&Bt&&Bt(tt,this),kt},Kt.prototype._read=function(tt){return tt.readBoolean()},Kt.prototype._skip=function(tt){tt.skipBoolean()},Kt.prototype._write=function(tt,rt){"boolean"!=typeof rt&&vt(rt,this),tt.writeBoolean(rt)},Kt.prototype._match=function(tt,rt){return tt.matchBoolean(rt)},Kt.prototype.typeName="boolean",Kt.prototype.random=function(){return xt.nextBoolean()},Nt.inherits(Zt,Wt),Zt.prototype._check=function(tt,rt,Bt){var kt=tt===(0|tt);return!kt&&Bt&&Bt(tt,this),kt},Zt.prototype._read=function(tt){return tt.readInt()},Zt.prototype._skip=function(tt){tt.skipInt()},Zt.prototype._write=function(tt,rt){rt!==(0|rt)&&vt(rt,this),tt.writeInt(rt)},Zt.prototype._match=function(tt,rt){return tt.matchInt(rt)},Zt.prototype.typeName="int",Zt.prototype.random=function(){return 0|xt.nextInt(1e3)},Nt.inherits(Xt,Wt),Xt.prototype._check=function(tt,rt,Bt){var kt="number"==typeof tt&&tt%1===0&&et(tt);return!kt&&Bt&&Bt(tt,this),kt},Xt.prototype._read=function(tt){var rt=tt.readLong();if(!et(rt))throw new Error("potential precision loss");return rt},Xt.prototype._skip=function(tt){tt.skipLong()},Xt.prototype._write=function(tt,rt){("number"!=typeof rt||rt%1||!et(rt))&&vt(rt,this),tt.writeLong(rt)},Xt.prototype._match=function(tt,rt){return tt.matchLong(rt)},Xt.prototype._update=function(tt,rt){switch(rt.typeName){case"int":tt._read=rt._read;break;case"abstract:long":case"long":tt._read=this._read}},Xt.prototype.typeName="long",Xt.prototype.random=function(){return xt.nextInt()},Xt.__with=function(tt,rt){tt=tt||{};var Bt={toBuffer:"_toBuffer",fromBuffer:"_fromBuffer",fromJSON:"_fromJSON",toJSON:"_toJSON",isValid:"_isValid",compare:"compare"},kt=new Ct(rt);return Object.keys(Bt).forEach((function(rt){if(void 0===tt[rt])throw new Error(Dt("missing method implementation: %s",rt));kt[Bt[rt]]=tt[rt]})),Object.freeze(kt)},Nt.inherits(Qt,Wt),Qt.prototype._check=function(tt,rt,Bt){var kt="number"==typeof tt;return!kt&&Bt&&Bt(tt,this),kt},Qt.prototype._read=function(tt){return tt.readFloat()},Qt.prototype._skip=function(tt){tt.skipFloat()},Qt.prototype._write=function(tt,rt){"number"!=typeof rt&&vt(rt,this),tt.writeFloat(rt)},Qt.prototype._match=function(tt,rt){return tt.matchFloat(rt)},Qt.prototype._update=function(tt,rt){switch(rt.typeName){case"float":case"int":tt._read=rt._read;break;case"abstract:long":case"long":tt._read=function(tt){return tt.readLong()}}},Qt.prototype.typeName="float",Qt.prototype.random=function(){return xt.nextFloat(1e3)},Nt.inherits(wt,Wt),wt.prototype._check=function(tt,rt,Bt){var kt="number"==typeof tt;return!kt&&Bt&&Bt(tt,this),kt},wt.prototype._read=function(tt){return tt.readDouble()},wt.prototype._skip=function(tt){tt.skipDouble()},wt.prototype._write=function(tt,rt){"number"!=typeof rt&&vt(rt,this),tt.writeDouble(rt)},wt.prototype._match=function(tt,rt){return tt.matchDouble(rt)},wt.prototype._update=function(tt,rt){switch(rt.typeName){case"double":case"float":case"int":tt._read=rt._read;break;case"abstract:long":case"long":tt._read=function(tt){return tt.readLong()}}},wt.prototype.typeName="double",wt.prototype.random=function(){return xt.nextFloat()},Nt.inherits(ht,Wt),ht.prototype._check=function(tt,rt,Bt){var kt="string"==typeof tt;return!kt&&Bt&&Bt(tt,this),kt},ht.prototype._read=function(tt){return tt.readString()},ht.prototype._skip=function(tt){tt.skipString()},ht.prototype._write=function(tt,rt){"string"!=typeof rt&&vt(rt,this),tt.writeString(rt)},ht.prototype._match=function(tt,rt){return tt.matchString(rt)},ht.prototype._update=function(tt,rt){switch(rt.typeName){case"bytes":case"string":tt._read=this._read}},ht.prototype.typeName="string",ht.prototype.random=function(){return xt.nextString(xt.nextInt(32))},Nt.inherits(Ot,Wt),Ot.prototype._check=function(tt,rt,Bt){var kt=gt.isBuffer(tt);return!kt&&Bt&&Bt(tt,this),kt},Ot.prototype._read=function(tt){return tt.readBytes()},Ot.prototype._skip=function(tt){tt.skipBytes()},Ot.prototype._write=function(tt,rt){gt.isBuffer(rt)||vt(rt,this),tt.writeBytes(rt)},Ot.prototype._match=function(tt,rt){return tt.matchBytes(rt)},Ot.prototype._update=ht.prototype._update,Ot.prototype._copy=function(tt,rt){var Bt;switch(0|(rt&&rt.coerce)){case 3:return this._check(tt,void 0,vt),tt.toString("binary");case 2:if("string"!=typeof tt)throw new Error(Dt("cannot coerce to buffer: %j",tt));return Bt=kt.bufferFrom(tt,"binary"),this._check(Bt,void 0,vt),Bt;case 1:if(!Ht(tt))throw new Error(Dt("cannot coerce to buffer: %j",tt));return Bt=kt.bufferFrom(tt.data),this._check(Bt,void 0,vt),Bt;default:return this._check(tt,void 0,vt),kt.bufferFrom(tt)}},Ot.prototype.compare=gt.compare,Ot.prototype.typeName="bytes",Ot.prototype.random=function(){return xt.nextBuffer(xt.nextInt(32))},Nt.inherits(jt,it),jt.prototype._branchConstructor=function(){throw new Error("unions cannot be directly wrapped")},jt.prototype._skip=function(tt){this.types[tt.readLong()]._skip(tt)},jt.prototype._match=function(tt,rt){var Bt=tt.readLong(),kt=rt.readLong();return Bt===kt?this.types[Bt]._match(tt,rt):Bt<kt?-1:1},jt.prototype._deref=function(tt,rt){return this.types.map((function(tt){return tt._attrs(rt)}))},jt.prototype.getTypes=function(){return this.types},Nt.inherits(Pt,jt),Pt.prototype._getIndex=function(tt){var rt=this._bucketIndices[Rt(tt)];return this._dynamicBranches&&(rt=this._getBranchIndex(tt,rt)),rt},Pt.prototype._getBranchIndex=function(tt,rt){var Bt,kt,St,Nt=this._dynamicBranches;for(Bt=0,kt=Nt.length;Bt<kt;Bt++)if((St=Nt[Bt]).type._check(tt)){if(void 0!==rt)throw new Error("ambiguous conversion");rt=St.index}return rt},Pt.prototype._check=function(tt,rt,Bt,kt){var St=this._getIndex(tt),Nt=void 0!==St;return Nt?this.types[St]._check(tt,rt,Bt,kt):(Bt&&Bt(tt,this),Nt)},Pt.prototype._read=function(tt){var rt=tt.readLong(),Bt=this.types[rt];if(Bt)return Bt._read(tt);throw new Error(Dt("invalid union index: %s",rt))},Pt.prototype._write=function(tt,rt){var Bt=this._getIndex(rt);void 0===Bt&&vt(rt,this),tt.writeLong(Bt),null!==rt&&this.types[Bt]._write(tt,rt)},Pt.prototype._update=function(tt,rt,Bt){var kt,St,Nt;for(kt=0,St=this.types.length;kt<St;kt++){try{Nt=this.types[kt].createResolver(rt,Bt)}catch(jB){continue}return void(tt._read=function(tt){return Nt._read(tt)})}},Pt.prototype._copy=function(tt,rt){var Bt,kt=rt&&0|rt.coerce,St=rt&&0|rt.wrap;if(2===St)Bt=0;else{switch(kt){case 1:Bt=Ht(tt)&&void 0!==this._bucketIndices.buffer?this._bucketIndices.buffer:this._getIndex(tt);break;case 2:if(null===tt)Bt=this._bucketIndices.null;else if("object"===typeof tt){var Nt=Object.keys(tt);1===Nt.length&&(Bt=this._branchIndices[Nt[0]],tt=tt[Nt[0]])}break;default:Bt=this._getIndex(tt)}void 0===Bt&&vt(tt,this)}var gt=this.types[Bt];if(null===tt||3===St)return gt._copy(tt,rt);if(3===kt){var Lt={};return Lt[gt.branchName]=gt._copy(tt,rt),Lt}return gt._copy(tt,rt)},Pt.prototype.compare=function(tt,rt){var Bt=this._getIndex(tt),St=this._getIndex(rt);if(void 0===Bt)vt(tt,this);else{if(void 0!==St)return Bt===St?this.types[Bt].compare(tt,rt):kt.compare(Bt,St);vt(rt,this)}},Pt.prototype.typeName="union:unwrapped",Pt.prototype.random=function(){var tt=xt.nextInt(this.types.length);return this.types[tt].random()},Nt.inherits(ct,jt),ct.prototype._check=function(tt,rt,Bt,kt){var St=!1;if(null===tt)St=void 0!==this._branchIndices.null;else if("object"==typeof tt){var Nt=Object.keys(tt);if(1===Nt.length){var gt=Nt[0],Lt=this._branchIndices[gt];if(void 0!==Lt)return Bt?(kt.push(gt),St=this.types[Lt]._check(tt[gt],rt,Bt,kt),kt.pop(),St):this.types[Lt]._check(tt[gt],rt)}}return!St&&Bt&&Bt(tt,this),St},ct.prototype._read=function(tt){var rt=this.types[tt.readLong()];if(!rt)throw new Error(Dt("invalid union index"));var Bt=rt._branchConstructor;return null===Bt?null:new Bt(rt._read(tt))},ct.prototype._write=function(tt,rt){var Bt,kt,St;null===rt?(void 0===(Bt=this._branchIndices.null)&&vt(rt,this),tt.writeLong(Bt)):(1===(kt=Object.keys(rt)).length&&(St=kt[0],Bt=this._branchIndices[St]),void 0===Bt&&vt(rt,this),tt.writeLong(Bt),this.types[Bt]._write(tt,rt[St]))},ct.prototype._update=function(tt,rt,Bt){var kt,St,Nt,gt;for(kt=0,St=this.types.length;kt<St;kt++){try{Nt=this.types[kt].createResolver(rt,Bt)}catch(jB){continue}return gt=this.types[kt]._branchConstructor,void(tt._read=gt?function(tt){return new gt(Nt._read(tt))}:function(){return null})}},ct.prototype._copy=function(tt,rt){var Bt,St,Nt,gt=rt&&0|rt.wrap;if(2===gt){var Lt=this.types[0];return null===tt&&"null"===Lt.typeName?null:new Lt._branchConstructor(Lt._copy(tt,rt))}if(null===tt&&void 0!==this._branchIndices.null)return null;if("object"==typeof tt){var Yt=Object.keys(tt);if(1===Yt.length){var Dt,dt,xt=Yt[0];if(void 0===(Bt=this._branchIndices[xt])&&rt.qualifyNames)for(Dt=0,St=this.types.length;Dt<St;Dt++)if((dt=this.types[Dt]).name&&xt===kt.unqualify(dt.name)){Bt=Dt;break}void 0!==Bt&&(Nt=this.types[Bt]._copy(tt[xt],rt))}}if(1===gt&&void 0===Nt)for(Bt=0,St=this.types.length;Bt<St&&void 0===Nt;)try{Nt=this.types[Bt]._copy(tt,rt)}catch(jB){Bt++}if(void 0!==Nt)return 3===gt?Nt:new this.types[Bt]._branchConstructor(Nt);vt(tt,this)},ct.prototype.compare=function(tt,rt){var Bt=null===tt?"null":Object.keys(tt)[0],St=null===rt?"null":Object.keys(rt)[0],Nt=this._branchIndices[Bt];return Bt===St?"null"===Bt?0:this.types[Nt].compare(tt[Bt],rt[Bt]):kt.compare(Nt,this._branchIndices[St])},ct.prototype.typeName="union:wrapped",ct.prototype.random=function(){var tt=xt.nextInt(this.types.length),rt=this.types[tt],Bt=rt._branchConstructor;return Bt?new Bt(rt.random()):null},Nt.inherits(bt,it),bt.prototype._check=function(tt,rt,Bt){var kt=void 0!==this._indices[tt];return!kt&&Bt&&Bt(tt,this),kt},bt.prototype._read=function(tt){var rt=tt.readLong(),Bt=this.symbols[rt];if(void 0===Bt)throw new Error(Dt("invalid %s enum index: %s",this.name,rt));return Bt},bt.prototype._skip=function(tt){tt.skipLong()},bt.prototype._write=function(tt,rt){var Bt=this._indices[rt];void 0===Bt&&vt(rt,this),tt.writeLong(Bt)},bt.prototype._match=function(tt,rt){return tt.matchLong(rt)},bt.prototype.compare=function(tt,rt){return kt.compare(this._indices[tt],this._indices[rt])},bt.prototype._update=function(tt,rt,Bt){var kt=this.symbols;"enum"===rt.typeName&&qt(this,rt,!Bt.ignoreNamespaces)&&(rt.symbols.every((function(tt){return~kt.indexOf(tt)}))||void 0!==this.default)&&(tt.symbols=rt.symbols.map((function(tt){return void 0===this._indices[tt]?this.default:tt}),this),tt._read=rt._read)},bt.prototype._copy=function(tt){return this._check(tt,void 0,vt),tt},bt.prototype._deref=function(tt){tt.symbols=this.symbols},bt.prototype.getSymbols=function(){return this.symbols},bt.prototype.typeName="enum",bt.prototype.random=function(){return xt.choice(this.symbols)},Nt.inherits(mt,it),mt.prototype._check=function(tt,rt,Bt){var kt=gt.isBuffer(tt)&&tt.length===this.size;return!kt&&Bt&&Bt(tt,this),kt},mt.prototype._read=function(tt){return tt.readFixed(this.size)},mt.prototype._skip=function(tt){tt.skipFixed(this.size)},mt.prototype._write=function(tt,rt){gt.isBuffer(rt)&&rt.length===this.size||vt(rt,this),tt.writeFixed(rt,this.size)},mt.prototype._match=function(tt,rt){return tt.matchFixed(rt,this.size)},mt.prototype.compare=gt.compare,mt.prototype._update=function(tt,rt,Bt){"fixed"===rt.typeName&&this.size===rt.size&&qt(this,rt,!Bt.ignoreNamespaces)&&(tt.size=this.size,tt._read=this._read)},mt.prototype._copy=Ot.prototype._copy,mt.prototype._deref=function(tt){tt.size=this.size},mt.prototype.getSize=function(){return this.size},mt.prototype.typeName="fixed",mt.prototype.random=function(){return xt.nextBuffer(this.size)},Nt.inherits(yt,it),yt.prototype._check=function(tt,rt,Bt,kt){if(!tt||"object"!=typeof tt||Array.isArray(tt))return Bt&&Bt(tt,this),!1;var St,Nt,gt,Lt,Yt=Object.keys(tt),Dt=!0;if(Bt){for(gt=kt.length,kt.push(""),St=0,Nt=Yt.length;St<Nt;St++)Lt=kt[gt]=Yt[St],this.valuesType._check(tt[Lt],rt,Bt,kt)||(Dt=!1);kt.pop()}else for(St=0,Nt=Yt.length;St<Nt;St++)if(!this.valuesType._check(tt[Yt[St]],rt))return!1;return Dt},yt.prototype._read=function(tt){for(var rt,Bt=this.valuesType,kt={};rt=ot(tt);)for(;rt--;){kt[tt.readString()]=Bt._read(tt)}return kt},yt.prototype._skip=function(tt){for(var rt,Bt,kt=this.valuesType;Bt=tt.readLong();)if(Bt<0)rt=tt.readLong(),tt.pos+=rt;else for(;Bt--;)tt.skipString(),kt._skip(tt)},yt.prototype._write=function(tt,rt){rt&&"object"==typeof rt&&!Array.isArray(rt)||vt(rt,this);var Bt,kt,St=this.valuesType,Nt=Object.keys(rt),gt=Nt.length;if(gt)for(tt.writeLong(gt),Bt=0;Bt<gt;Bt++)kt=Nt[Bt],tt.writeString(kt),St._write(tt,rt[kt]);tt.writeLong(0)},yt.prototype._match=function(){throw new Error("maps cannot be compared")},yt.prototype._update=function(tt,rt,Bt){"map"===rt.typeName&&(tt.valuesType=this.valuesType.createResolver(rt.valuesType,Bt),tt._read=this._read)},yt.prototype._copy=function(tt,rt){if(tt&&"object"==typeof tt&&!Array.isArray(tt)){var Bt,kt,St,Nt=this.valuesType,gt=Object.keys(tt),Lt={};for(Bt=0,kt=gt.length;Bt<kt;Bt++)Lt[St=gt[Bt]]=Nt._copy(tt[St],rt);return Lt}vt(tt,this)},yt.prototype.compare=yt.prototype._match,yt.prototype.typeName="map",yt.prototype.getValuesType=function(){return this.valuesType},yt.prototype.random=function(){var tt,rt,Bt={};for(tt=0,rt=xt.nextInt(10);tt<rt;tt++)Bt[xt.nextString(xt.nextInt(20))]=this.valuesType.random();return Bt},yt.prototype._deref=function(tt,rt){tt.values=this.valuesType._attrs(rt)},Nt.inherits(Ft,it),Ft.prototype._check=function(tt,rt,Bt,kt){if(!Array.isArray(tt))return Bt&&Bt(tt,this),!1;var St,Nt,gt,Lt=this.itemsType,Yt=!0;if(Bt){for(gt=kt.length,kt.push(""),St=0,Nt=tt.length;St<Nt;St++)kt[gt]=""+St,Lt._check(tt[St],rt,Bt,kt)||(Yt=!1);kt.pop()}else for(St=0,Nt=tt.length;St<Nt;St++)if(!Lt._check(tt[St],rt))return!1;return Yt},Ft.prototype._read=function(tt){for(var rt,Bt,kt=this.itemsType,St=0;Bt=tt.readLong();)for(Bt<0&&(Bt=-Bt,tt.skipLong()),rt=rt||new Array(Bt);Bt--;)rt[St++]=kt._read(tt);return rt||[]},Ft.prototype._skip=function(tt){for(var rt,Bt,kt=this.itemsType;Bt=tt.readLong();)if(Bt<0)rt=tt.readLong(),tt.pos+=rt;else for(;Bt--;)kt._skip(tt)},Ft.prototype._write=function(tt,rt){Array.isArray(rt)||vt(rt,this);var Bt,kt=this.itemsType,St=rt.length;if(St)for(tt.writeLong(St),Bt=0;Bt<St;Bt++)kt._write(tt,rt[Bt]);tt.writeLong(0)},Ft.prototype._match=function(tt,rt){for(var Bt,St=tt.readLong(),Nt=rt.readLong();St&&Nt;){if(Bt=this.itemsType._match(tt,rt))return Bt;--St||(St=ot(tt)),--Nt||(Nt=ot(rt))}return kt.compare(St,Nt)},Ft.prototype._update=function(tt,rt,Bt){"array"===rt.typeName&&(tt.itemsType=this.itemsType.createResolver(rt.itemsType,Bt),tt._read=this._read)},Ft.prototype._copy=function(tt,rt){Array.isArray(tt)||vt(tt,this);var Bt,kt,St=new Array(tt.length);for(Bt=0,kt=tt.length;Bt<kt;Bt++)St[Bt]=this.itemsType._copy(tt[Bt],rt);return St},Ft.prototype._deref=function(tt,rt){tt.items=this.itemsType._attrs(rt)},Ft.prototype.compare=function(tt,rt){var Bt,St,Nt,gt=tt.length,Lt=rt.length;for(Bt=0,St=Math.min(gt,Lt);Bt<St;Bt++)if(Nt=this.itemsType.compare(tt[Bt],rt[Bt]))return Nt;return kt.compare(gt,Lt)},Ft.prototype.getItemsType=function(){return this.itemsType},Ft.prototype.typeName="array",Ft.prototype.random=function(){var tt,rt,Bt=[];for(tt=0,rt=xt.nextInt(10);tt<rt;tt++)Bt.push(this.itemsType.random());return Bt},Nt.inherits(pt,it),pt.prototype._getConstructorName=function(){return this.name?kt.capitalize(kt.unqualify(this.name)):this._isError?"Error$":"Record$"},pt.prototype._createConstructor=function(tt,rt){var Bt,kt,St,gt,Lt,Yt,Dt,dt=[],xt=[],nt=[],Ut="";for(Bt=0,kt=this.fields.length;Bt<kt;Bt++)Yt=void 0!==(Lt=(St=this.fields[Bt]).defaultValue)(),gt=St.name,tt&&this._isError&&"stack"===gt&&it.isType(St.type,"string")&&!Yt&&(Dt=St),xt.push("v"+Bt),Ut+="  ",Yt?(Ut+="if (v"+Bt+" === undefined) { ",Ut+="this."+gt+" = d"+nt.length+"(); ",Ut+="} else { this."+gt+" = v"+Bt+"; }\\n",dt.push("d"+nt.length),nt.push(Lt)):Ut+="this."+gt+" = v"+Bt+";\\n";Dt&&(Ut+="  if (this.stack === undefined) { ","function"==typeof Error.captureStackTrace?Ut+="Error.captureStackTrace(this, this.constructor);":Ut+="this.stack = Error().stack;",Ut+=" }\\n");var Mt="return function "+this._getConstructorName()+"(";Mt+=xt.join()+") {\\n"+Ut+"};";var Wt=new Function(dt.join(),Mt).apply(void 0,nt);if(rt)return Wt;var ft=this;return Wt.getType=function(){return ft},Wt.type=ft,this._isError&&(Nt.inherits(Wt,Error),Wt.prototype.name=this._getConstructorName()),Wt.prototype.clone=function(tt){return ft.clone(this,tt)},Wt.prototype.compare=function(tt){return ft.compare(this,tt)},Wt.prototype.isValid=function(tt){return ft.isValid(this,tt)},Wt.prototype.toBuffer=function(){return ft.toBuffer(this)},Wt.prototype.toString=function(){return ft.toString(this)},Wt.prototype.wrap=function(){return ft.wrap(this)},Wt.prototype.wrapped=Wt.prototype.wrap,Wt},pt.prototype._createChecker=function(){var tt=[],rt=[],Bt="return function check"+this._getConstructorName()+"(v, f, h, p) {\\n";if(Bt+="  if (\\n",Bt+="    v === null ||\\n",Bt+="    typeof v != \'object\' ||\\n",Bt+="    (f && !this._checkFields(v))\\n",Bt+="  ) {\\n",Bt+="    if (h) { h(v, this); }\\n",Bt+="    return false;\\n",Bt+="  }\\n",this.fields.length){for(kt=0,St=this.fields.length;kt<St;kt++)Nt=this.fields[kt],tt.push("t"+kt),rt.push(Nt.type),void 0!==Nt.defaultValue()&&(Bt+="  var v"+kt+" = v."+Nt.name+";\\n");var kt,St,Nt;for(Bt+="  if (h) {\\n",Bt+="    var b = 1;\\n",Bt+="    var j = p.length;\\n",Bt+="    p.push(\'\');\\n",kt=0,St=this.fields.length;kt<St;kt++)Bt+="    p[j] = \'"+(Nt=this.fields[kt]).name+"\';\\n",Bt+="    b &= ",void 0===Nt.defaultValue()?Bt+="t"+kt+"._check(v."+Nt.name+", f, h, p);\\n":(Bt+="v"+kt+" === undefined || ",Bt+="t"+kt+"._check(v"+kt+", f, h, p);\\n");Bt+="    p.pop();\\n",Bt+="    return !!b;\\n",Bt+="  } else {\\n    return (\\n      ",Bt+=this.fields.map((function(tt,rt){return void 0===tt.defaultValue()?"t"+rt+"._check(v."+tt.name+", f)":"(v"+rt+" === undefined || t"+rt+"._check(v"+rt+", f))"})).join(" &&\\n      "),Bt+="\\n    );\\n  }\\n"}else Bt+="  return true;\\n";return Bt+="};",new Function(tt.join(),Bt).apply(void 0,rt)},pt.prototype._createReader=function(){var tt,rt,Bt=[],kt=[this.recordConstructor];for(tt=0,rt=this.fields.length;tt<rt;tt++)Bt.push("t"+tt),kt.push(this.fields[tt].type);var St=this._getConstructorName(),Nt="return function read"+St+"(t) {\\n";return Nt+="  return new "+St+"(\\n    ",Nt+=Bt.map((function(tt){return tt+"._read(t)"})).join(",\\n    "),Nt+="\\n  );\\n};",Bt.unshift(St),new Function(Bt.join(),Nt).apply(void 0,kt)},pt.prototype._createSkipper=function(){var tt,rt,Bt=[],kt="return function skip"+this._getConstructorName()+"(t) {\\n",St=[];for(tt=0,rt=this.fields.length;tt<rt;tt++)Bt.push("t"+tt),St.push(this.fields[tt].type),kt+="  t"+tt+"._skip(t);\\n";return kt+="}",new Function(Bt.join(),kt).apply(void 0,St)},pt.prototype._createWriter=function(){var tt,rt,Bt,kt,St=[],Nt="return function write"+this._getConstructorName()+"(t, v) {\\n",gt=[];for(tt=0,rt=this.fields.length;tt<rt;tt++)Bt=this.fields[tt],St.push("t"+tt),gt.push(Bt.type),Nt+="  ",void 0===Bt.defaultValue()?Nt+="t"+tt+"._write(t, v."+Bt.name+");\\n":(kt=Bt.type.toBuffer(Bt.defaultValue()).toString("binary"),St.push("d"+tt),gt.push(kt),Nt+="var v"+tt+" = v."+Bt.name+";\\n",Nt+="if (v"+tt+" === undefined) {\\n",Nt+="    t.writeBinary(d"+tt+", "+kt.length+");\\n",Nt+="  } else {\\n    t"+tt+"._write(t, v"+tt+");\\n  }\\n");return Nt+="}",new Function(St.join(),Nt).apply(void 0,gt)},pt.prototype._update=function(tt,rt,Bt){if(!qt(this,rt,!Bt.ignoreNamespaces))throw new Error(Dt("no alias found for %s",rt.name));var St,Nt,gt,Lt,Yt,dt,xt,nt=this.fields,Ut=rt.fields,Mt=kt.toMap(Ut,(function(tt){return tt.name})),it=[],Wt={};for(St=0;St<nt.length;St++){for(Yt=At(gt=nt[St]),dt=[],Nt=0;Nt<Yt.length;Nt++)Mt[Lt=Yt[Nt]]&&dt.push(Lt);if(dt.length>1)throw new Error(Dt("ambiguous aliasing for %s.%s (%s)",rt.name,gt.name,dt));if(dt.length)Lt=dt[0],xt={resolver:gt.type.createResolver(Mt[Lt].type,Bt),name:"_"+gt.name},Wt[Lt]?Wt[Lt].push(xt):Wt[Lt]=[xt],it.push(xt.name);else{if(void 0===gt.defaultValue())throw new Error(Dt("no matching field for default-less %s.%s",rt.name,gt.name));it.push("undefined")}}var ft=-1;for(St=Ut.length;St&&void 0===Wt[Ut[--St].name];)ft=St;var Kt=this._getConstructorName(),Zt=[Kt],Xt=[this.recordConstructor],Qt="  return function read"+Kt+"(t, b) {\\n";for(St=0;St<Ut.length;St++)if(St===ft&&(Qt+="  if (!b) {\\n"),void 0===Wt[Lt=(gt=rt.fields[St]).name])Qt+=~ft&&St>=ft?"    ":"  ",Zt.push("r"+St),Xt.push(gt.type),Qt+="r"+St+"._skip(t);\\n";else for(Nt=Wt[Lt].length;Nt--;)Qt+=~ft&&St>=ft?"    ":"  ",Zt.push("r"+St+"f"+Nt),xt=Wt[Lt][Nt],Xt.push(xt.resolver),Qt+="var "+xt.name+" = ",Qt+="r"+St+"f"+Nt+"._"+(Nt?"peek":"read")+"(t);\\n";~ft&&(Qt+="  }\\n"),Qt+="  return new "+Kt+"("+it.join()+");\\n};",tt._read=new Function(Zt.join(),Qt).apply(void 0,Xt)},pt.prototype._match=function(tt,rt){var Bt,kt,St,Nt,gt,Lt=this.fields;for(Bt=0,kt=Lt.length;Bt<kt;Bt++)if(Nt=(St=Lt[Bt])._order,gt=St.type,Nt){if(Nt*=gt._match(tt,rt))return Nt}else gt._skip(tt),gt._skip(rt);return 0},pt.prototype._checkFields=function(tt){var rt,Bt,kt=Object.keys(tt);for(rt=0,Bt=kt.length;rt<Bt;rt++)if(!this._fieldsByName[kt[rt]])return!1;return!0},pt.prototype._copy=function(tt,rt){var Bt,kt,St,Nt,gt=rt&&rt.fieldHook,Lt=[void 0];for(Bt=0,kt=this.fields.length;Bt<kt;Bt++)void 0===(Nt=tt[(St=this.fields[Bt]).name])&&St.hasOwnProperty("defaultValue")&&(Nt=St.defaultValue()),(rt&&!rt.skip||void 0!==Nt)&&(Nt=St.type._copy(Nt,rt)),gt&&(Nt=gt(St,Nt,this)),Lt.push(Nt);var Yt=this.recordConstructor;return new(Yt.bind.apply(Yt,Lt))},pt.prototype._deref=function(tt,rt){tt.fields=this.fields.map((function(tt){var Bt=tt.type,kt={name:tt.name,type:Bt._attrs(rt)};if(rt.exportAttrs){var St=tt.defaultValue();void 0!==St&&(kt.default=Bt._copy(St,{coerce:3,wrap:3}));var Nt=tt.order;"ascending"!==Nt&&(kt.order=Nt);var gt=tt.aliases;gt.length&&(kt.aliases=gt);var Lt=tt.doc;void 0!==Lt&&(kt.doc=Lt)}return kt}))},pt.prototype.compare=function(tt,rt){var Bt,kt,St,Nt,gt,Lt,Yt=this.fields;for(Bt=0,kt=Yt.length;Bt<kt;Bt++)if(Nt=(St=Yt[Bt]).name,gt=St._order,Lt=St.type,gt&&(gt*=Lt.compare(tt[Nt],rt[Nt])))return gt;return 0},pt.prototype.random=function(){var tt=this.fields.map((function(tt){return tt.type.random()}));tt.unshift(void 0);var rt=this.recordConstructor;return new(rt.bind.apply(rt,tt))},pt.prototype.field=function(tt){return this._fieldsByName[tt]},pt.prototype.getField=pt.prototype.field,pt.prototype.getFields=function(){return this.fields},pt.prototype.getRecordConstructor=function(){return this.recordConstructor},Object.defineProperty(pt.prototype,"typeName",{enumerable:!0,get:function(){return this._isError?"error":"record"}}),Nt.inherits(st,it),Object.defineProperty(st.prototype,"typeName",{enumerable:!0,get:function(){return"logical:"+this._logicalTypeName}}),Object.defineProperty(st.prototype,"underlyingType",{enumerable:!0,get:function(){if(this._underlyingType)return this._underlyingType;var tt,rt,Bt;for(tt=0,rt=Mt.length;tt<rt;tt++)if((Bt=Mt[tt])[0]===this)return Bt[1]}}),st.prototype.getUnderlyingType=function(){return this.underlyingType},st.prototype._read=function(tt){return this._fromValue(this.underlyingType._read(tt))},st.prototype._write=function(tt,rt){this.underlyingType._write(tt,this._toValue(rt))},st.prototype._check=function(tt,rt,Bt,kt){try{var St=this._toValue(tt)}catch(jB){}return void 0===St?(Bt&&Bt(tt,this),!1):this.underlyingType._check(St,rt,Bt,kt)},st.prototype._copy=function(tt,rt){var Bt=this.underlyingType;switch(rt&&rt.coerce){case 3:return Bt._copy(this._toValue(tt),rt);case 2:return this._fromValue(Bt._copy(tt,rt));default:return this._fromValue(Bt._copy(this._toValue(tt),rt))}},st.prototype._update=function(tt,rt,Bt){var kt=this._resolve(rt,Bt);kt&&(tt._read=function(tt){return kt(rt._read(tt))})},st.prototype.compare=function(tt,rt){var Bt=this._toValue(tt),kt=this._toValue(rt);return this.underlyingType.compare(Bt,kt)},st.prototype.random=function(){return this._fromValue(this.underlyingType.random())},st.prototype._deref=function(tt,rt){var Bt=this.underlyingType,kt=void 0!==Bt.name&&rt.derefed[Bt.name];return tt=Bt._attrs(rt),!kt&&rt.exportAttrs&&("string"==typeof tt&&(tt={type:tt}),tt.logicalType=this._logicalTypeName,this._export(tt)),tt},st.prototype._skip=function(tt){this.underlyingType._skip(tt)},st.prototype._export=function(){},st.prototype._fromValue=kt.abstractFunction,st.prototype._toValue=kt.abstractFunction,st.prototype._resolve=kt.abstractFunction,Nt.inherits(Ct,Xt),Ct.prototype.typeName="abstract:long",Ct.prototype._check=function(tt,rt,Bt){var kt=this._isValid(tt);return!kt&&Bt&&Bt(tt,this),kt},Ct.prototype._read=function(tt){var rt,Bt;if(this._noUnpack?(Bt=tt.pos,tt.skipLong(),rt=tt.buf.slice(Bt,tt.pos)):rt=tt.unpackLongBytes(tt),tt.isValid())return this._fromBuffer(rt)},Ct.prototype._write=function(tt,rt){this._isValid(rt)||vt(rt,this);var Bt=this._toBuffer(rt);this._noUnpack?tt.writeFixed(Bt):tt.packLongBytes(Bt)},Ct.prototype._copy=function(tt,rt){switch(rt&&rt.coerce){case 3:return this._toJSON(tt);case 2:return this._fromJSON(tt);default:return this._fromJSON(this._toJSON(tt))}},Ct.prototype._deref=function(){return"long"},Ct.prototype._update=function(tt,rt){var Bt=this;switch(rt.typeName){case"int":tt._read=function(tt){return Bt._fromJSON(rt._read(tt))};break;case"abstract:long":case"long":tt._read=function(tt){return Bt._read(tt)}}},Ct.prototype.random=function(){return this._fromJSON(Xt.prototype.random())},Ct.prototype._fromBuffer=kt.abstractFunction,Ct.prototype._toBuffer=kt.abstractFunction,Ct.prototype._fromJSON=kt.abstractFunction,Ct.prototype._toJSON=kt.abstractFunction,Ct.prototype._isValid=kt.abstractFunction,Ct.prototype.compare=kt.abstractFunction,Vt.prototype.defaultValue=function(){},Object.defineProperty(Vt.prototype,"order",{enumerable:!0,get:function(){return["descending","ignore","ascending"][this._order+1]}}),Vt.prototype.getAliases=function(){return this.aliases},Vt.prototype.getDefault=Vt.prototype.defaultValue,Vt.prototype.getName=function(){return this.name},Vt.prototype.getOrder=function(){return this.order},Vt.prototype.getType=function(){return this.type},Tt.prototype._peek=it.prototype._peek,Tt.prototype.inspect=function(){return"<Resolver>"},tt.exports={Type:it,getTypeBucket:Gt,getValueBucket:Rt,isPrimitive:zt,builtins:function(){var tt,rt,Bt,kt={LogicalType:st,UnwrappedUnionType:Pt,WrappedUnionType:ct},St=Object.keys(dt);for(tt=0,rt=St.length;tt<rt;tt++)kt[lt(Bt=St[tt])]=dt[Bt];return kt}()}},29:(tt,rt,Bt)=>{var kt=Bt(35),St=Bt(51),Nt=Bt(55),gt=kt.Cx,Lt=new Mt(4096),Yt=/^[A-Za-z_][A-Za-z0-9_]*$/,Dt=Nt.format;function dt(tt){return"function"==typeof gt.alloc?gt.alloc(tt):new gt(tt)}function xt(tt,rt){return"function"==typeof gt.from?gt.from(tt,rt):new gt(tt,rt)}function nt(tt){return tt.charAt(0).toUpperCase()+tt.slice(1)}function Ut(tt){return Yt.test(tt)}function Mt(tt){this._len=0|tt,this._pos=0,this._slab=dt(this._len)}function it(tt){var rt=Math.pow(2,31),Bt=Math.floor(tt||Math.random()*(rt-1));this._max=rt,this._nextInt=function(){return Bt=(1103515245*Bt+12345)%rt}}function Wt(){this._index=0,this._items=[]}function ft(tt,rt){if(this.buf=tt,this.pos=0|rt,this.pos<0)throw new Error("negative offset")}function Kt(tt,rt){for(;rt--;)tt[rt]=~tt[rt]}Mt.prototype.alloc=function(tt){if(tt<0)throw new Error("negative length");var rt=this._len;return tt>rt?dt(tt):(this._pos+tt>rt&&(this._slab=dt(rt),this._pos=0),this._slab.slice(this._pos,this._pos+=tt))},it.prototype.nextBoolean=function(){return!!(this._nextInt()%2)},it.prototype.nextInt=function(tt,rt){return void 0===rt&&(rt=tt,tt=0),rt=void 0===rt?this._max:rt,tt+Math.floor(this.nextFloat()*(rt-tt))},it.prototype.nextFloat=function(tt,rt){return void 0===rt&&(rt=tt,tt=0),tt+((rt=void 0===rt?1:rt)-tt)*this._nextInt()/this._max},it.prototype.nextString=function(tt,rt){tt|=0;var Bt="";(rt=rt||"aA").indexOf("a")>-1&&(Bt+="abcdefghijklmnopqrstuvwxyz"),rt.indexOf("A")>-1&&(Bt+="ABCDEFGHIJKLMNOPQRSTUVWXYZ"),rt.indexOf("#")>-1&&(Bt+="0123456789"),rt.indexOf("!")>-1&&(Bt+="~`!@#$%^&*()_+-={}[]:\\";\'<>?,./|\\\\");for(var kt=[],St=0;St<tt;St++)kt.push(this.choice(Bt));return kt.join("")},it.prototype.nextBuffer=function(tt){var rt,Bt=[];for(rt=0;rt<tt;rt++)Bt.push(this.nextInt(256));return xt(Bt)},it.prototype.choice=function(tt){var rt=tt.length;if(!rt)throw new Error("choosing from empty array");return tt[this.nextInt(rt)]},Wt.prototype.push=function(tt){var rt,Bt=this._items,kt=0|Bt.length;for(Bt.push(tt);kt>0&&Bt[kt].index<Bt[rt=kt-1>>1].index;)tt=Bt[kt],Bt[kt]=Bt[rt],Bt[rt]=tt,kt=rt},Wt.prototype.pop=function(){var tt=this._items,rt=tt.length-1|0,Bt=tt[0];if(!Bt||Bt.index>this._index)return null;if(this._index++,!rt)return tt.pop(),Bt;tt[0]=tt.pop();for(var kt,St,Nt,gt,Lt,Yt,Dt,dt=rt>>1,xt=0;xt<dt&&(gt=tt[xt],St=xt+1<<1,Yt=tt[kt=1+(xt<<1)],!(Dt=tt[St])||Yt.index<=Dt.index?(Lt=Yt,Nt=kt):(Lt=Dt,Nt=St),!(Lt.index>=gt.index));)tt[Nt]=gt,tt[xt]=Lt,xt=Nt;return Bt},ft.prototype.isValid=function(){return this.pos<=this.buf.length},ft.prototype._invalidate=function(){this.pos=this.buf.length+1},ft.prototype.readBoolean=function(){return!!this.buf[this.pos++]},ft.prototype.skipBoolean=function(){this.pos++},ft.prototype.writeBoolean=function(tt){this.buf[this.pos++]=!!tt},ft.prototype.readInt=ft.prototype.readLong=function(){var tt,rt,Bt,kt,St=0,Nt=0,gt=this.buf;do{rt=128&(tt=gt[this.pos++]),St|=(127&tt)<<Nt,Nt+=7}while(rt&&Nt<28);if(rt){Bt=St,kt=268435456;do{Bt+=(127&(tt=gt[this.pos++]))*kt,kt*=128}while(128&tt);return(Bt%2?-(Bt+1):Bt)/2}return St>>1^-(1&St)},ft.prototype.skipInt=ft.prototype.skipLong=function(){for(var tt=this.buf;128&tt[this.pos++];);},ft.prototype.writeInt=ft.prototype.writeLong=function(tt){var rt,Bt,kt=this.buf;if(tt>=-1073741824&&tt<1073741824){Bt=tt>=0?tt<<1:~tt<<1|1;do{kt[this.pos]=127&Bt,Bt>>=7}while(Bt&&(kt[this.pos++]|=128))}else{rt=tt>=0?2*tt:2*-tt-1;do{kt[this.pos]=127&rt,rt/=128}while(rt>=1&&(kt[this.pos++]|=128))}this.pos++},ft.prototype.readFloat=function(){var tt=this.buf,rt=this.pos;return this.pos+=4,this.pos>tt.length?0:this.buf.readFloatLE(rt)},ft.prototype.skipFloat=function(){this.pos+=4},ft.prototype.writeFloat=function(tt){var rt=this.buf,Bt=this.pos;if(this.pos+=4,!(this.pos>rt.length))return this.buf.writeFloatLE(tt,Bt)},ft.prototype.readDouble=function(){var tt=this.buf,rt=this.pos;return this.pos+=8,this.pos>tt.length?0:this.buf.readDoubleLE(rt)},ft.prototype.skipDouble=function(){this.pos+=8},ft.prototype.writeDouble=function(tt){var rt=this.buf,Bt=this.pos;if(this.pos+=8,!(this.pos>rt.length))return this.buf.writeDoubleLE(tt,Bt)},ft.prototype.readFixed=function(tt){var rt=this.pos;if(this.pos+=tt,!(this.pos>this.buf.length)){var Bt=Lt.alloc(tt);return this.buf.copy(Bt,0,rt,rt+tt),Bt}},ft.prototype.skipFixed=function(tt){this.pos+=tt},ft.prototype.writeFixed=function(tt,rt){rt=rt||tt.length;var Bt=this.pos;this.pos+=rt,this.pos>this.buf.length||tt.copy(this.buf,Bt,0,rt)},ft.prototype.readBytes=function(){var tt=this.readLong();if(!(tt<0))return this.readFixed(tt);this._invalidate()},ft.prototype.skipBytes=function(){var tt=this.readLong();tt<0?this._invalidate():this.pos+=tt},ft.prototype.writeBytes=function(tt){var rt=tt.length;this.writeLong(rt),this.writeFixed(tt,rt)},"function"==typeof gt.prototype.utf8Slice?ft.prototype.readString=function(){var tt=this.readLong();if(tt<0)return this._invalidate(),"";var rt=this.pos,Bt=this.buf;return this.pos+=tt,this.pos>Bt.length?void 0:this.buf.utf8Slice(rt,rt+tt)}:ft.prototype.readString=function(){var tt=this.readLong();if(tt<0)return this._invalidate(),"";var rt=this.pos,Bt=this.buf;return this.pos+=tt,this.pos>Bt.length?void 0:this.buf.slice(rt,rt+tt).toString()},ft.prototype.skipString=function(){var tt=this.readLong();tt<0?this._invalidate():this.pos+=tt},ft.prototype.writeString=function(tt){var rt=gt.byteLength(tt),Bt=this.buf;this.writeLong(rt);var kt,St,Nt,Lt,Yt=this.pos;if(this.pos+=rt,!(this.pos>Bt.length))if(rt>64&&"function"==typeof gt.prototype.utf8Write)Bt.utf8Write(tt,Yt,rt);else for(kt=0,St=rt;kt<St;kt++)(Nt=tt.charCodeAt(kt))<128?Bt[Yt++]=Nt:Nt<2048?(Bt[Yt++]=Nt>>6|192,Bt[Yt++]=63&Nt|128):55296===(64512&Nt)&&56320===(64512&(Lt=tt.charCodeAt(kt+1)))?(Nt=65536+((1023&Nt)<<10)+(1023&Lt),kt++,Bt[Yt++]=Nt>>18|240,Bt[Yt++]=Nt>>12&63|128,Bt[Yt++]=Nt>>6&63|128,Bt[Yt++]=63&Nt|128):(Bt[Yt++]=Nt>>12|224,Bt[Yt++]=Nt>>6&63|128,Bt[Yt++]=63&Nt|128)},"function"==typeof gt.prototype.latin1Write?ft.prototype.writeBinary=function(tt,rt){var Bt=this.pos;this.pos+=rt,this.pos>this.buf.length||this.buf.latin1Write(tt,Bt,rt)}:"function"==typeof gt.prototype.binaryWrite?ft.prototype.writeBinary=function(tt,rt){var Bt=this.pos;this.pos+=rt,this.pos>this.buf.length||this.buf.binaryWrite(tt,Bt,rt)}:ft.prototype.writeBinary=function(tt,rt){var Bt=this.pos;this.pos+=rt,this.pos>this.buf.length||this.buf.write(tt,Bt,rt,"binary")},ft.prototype.matchBoolean=function(tt){return this.buf[this.pos++]-tt.buf[tt.pos++]},ft.prototype.matchInt=ft.prototype.matchLong=function(tt){var rt=this.readLong(),Bt=tt.readLong();return rt===Bt?0:rt<Bt?-1:1},ft.prototype.matchFloat=function(tt){var rt=this.readFloat(),Bt=tt.readFloat();return rt===Bt?0:rt<Bt?-1:1},ft.prototype.matchDouble=function(tt){var rt=this.readDouble(),Bt=tt.readDouble();return rt===Bt?0:rt<Bt?-1:1},ft.prototype.matchFixed=function(tt,rt){return this.readFixed(rt).compare(tt.readFixed(rt))},ft.prototype.matchBytes=ft.prototype.matchString=function(tt){var rt=this.readLong(),Bt=this.pos;this.pos+=rt;var kt=tt.readLong(),St=tt.pos;tt.pos+=kt;var Nt=this.buf.slice(Bt,this.pos),gt=tt.buf.slice(St,tt.pos);return Nt.compare(gt)},ft.prototype.unpackLongBytes=function(){var tt,rt,Bt=dt(8),kt=0,St=0,Nt=6,gt=this.buf;for(rt=1&(tt=gt[this.pos++]),Bt.fill(0),kt|=(127&tt)>>1;128&tt;)kt|=(127&(tt=gt[this.pos++]))<<Nt,(Nt+=7)>=8&&(Nt-=8,Bt[St++]=kt,kt>>=8);return Bt[St]=kt,rt&&Kt(Bt,8),Bt},ft.prototype.packLongBytes=function(tt){var rt,Bt=(128&tt[7])>>7,kt=this.buf,St=1,Nt=0,gt=3;Bt?(Kt(tt,8),rt=1):rt=0;for(var Lt=[tt.readUIntLE(0,3),tt.readUIntLE(3,3),tt.readUIntLE(6,2)];gt&&!Lt[--gt];);for(;Nt<gt;)for(rt|=Lt[Nt++]<<St,St+=24;St>7;)kt[this.pos++]=127&rt|128,rt>>=7,St-=7;rt|=Lt[gt]<<St;do{kt[this.pos]=127&rt,rt>>=7}while(rt&&(kt[this.pos++]|=128));this.pos++,Bt&&Kt(tt,8)},tt.exports={abstractFunction:function(){throw new Error("abstract")},addDeprecatedGetters:function(tt,rt){var Bt,kt,St,gt,Lt=tt.prototype;for(Bt=0,kt=rt.length;Bt<kt;Bt++)Lt[gt="get"+nt(St=rt[Bt])]=Nt.deprecate(Yt(St),"use `."+St+"` instead of `."+gt+"()`");function Yt(tt){return function(){var rt=this[tt];return"function"==typeof rt?rt.apply(this,arguments):rt}}},bufferFrom:xt,capitalize:nt,copyOwnProperties:function(tt,rt,Bt){var kt,St,Nt,gt=Object.getOwnPropertyNames(tt);for(kt=0,St=gt.length;kt<St;kt++)if(Nt=gt[kt],!rt.hasOwnProperty(Nt)||Bt){var Lt=Object.getOwnPropertyDescriptor(tt,Nt);Object.defineProperty(rt,Nt,Lt)}return rt},getHash:function(tt,rt){rt=rt||"md5";var Bt=St.createHash(rt);return Bt.end(tt),Bt.read()},compare:function(tt,rt){return tt===rt?0:tt<rt?-1:1},getOption:function(tt,rt,Bt){var kt=tt[rt];return void 0===kt?Bt:kt},impliedNamespace:function(tt){var rt=/^(.*)\\.[^.]+$/.exec(tt);return rt?rt[1]:void 0},isValidName:Ut,jsonEnd:function(tt,rt){rt|=0;var Bt=tt.charAt(rt++);if(/[\\d-]/.test(Bt)){for(;/[eE\\d.+-]/.test(tt.charAt(rt));)rt++;return rt}if(/true|null/.test(tt.slice(rt-1,rt+3)))return rt+3;if(/false/.test(tt.slice(rt-1,rt+4)))return rt+4;var kt=0,St=!1;do{switch(Bt){case"{":case"[":St||kt++;break;case"}":case"]":if(!St&&! --kt)return rt;break;case\'"\':if(St=!St,!kt&&!St)return rt;break;case"\\\\":rt++}}while(Bt=tt.charAt(rt++));return-1},newBuffer:dt,objectValues:function(tt){return Object.keys(tt).map((function(rt){return tt[rt]}))},qualify:function(tt,rt){return~tt.indexOf(".")?tt=tt.replace(/^\\./,""):rt&&(tt=rt+"."+tt),tt.split(".").forEach((function(rt){if(!Ut(rt))throw new Error(Dt("invalid name: %j",tt))})),tt},toMap:function(tt,rt){var Bt,kt,St={};for(Bt=0;Bt<tt.length;Bt++)St[rt(kt=tt[Bt])]=kt;return St},singleIndexOf:function(tt,rt){var Bt,kt,St=-1;if(!tt)return-1;for(Bt=0,kt=tt.length;Bt<kt;Bt++)if(tt[Bt]===rt){if(St>=0)return-2;St=Bt}return St},hasDuplicates:function(tt,rt){var Bt,kt,St,Nt=Object.create(null);for(Bt=0,kt=tt.length;Bt<kt;Bt++){if(St=tt[Bt],rt&&(St=rt(St)),Nt[St])return!0;Nt[St]=!0}return!1},unqualify:function(tt){var rt=tt.split(".");return rt[rt.length-1]},BufferPool:Mt,Lcg:it,OrderedQueue:Wt,Tap:ft}},44:(tt,rt)=>{rt.byteLength=function(tt){var rt=Lt(tt),Bt=rt[0],kt=rt[1];return 3*(Bt+kt)/4-kt},rt.toByteArray=function(tt){var rt,Bt,Nt=Lt(tt),gt=Nt[0],Yt=Nt[1],Dt=new St(function(tt,rt,Bt){return 3*(rt+Bt)/4-Bt}(0,gt,Yt)),dt=0,xt=Yt>0?gt-4:gt;for(Bt=0;Bt<xt;Bt+=4)rt=kt[tt.charCodeAt(Bt)]<<18|kt[tt.charCodeAt(Bt+1)]<<12|kt[tt.charCodeAt(Bt+2)]<<6|kt[tt.charCodeAt(Bt+3)],Dt[dt++]=rt>>16&255,Dt[dt++]=rt>>8&255,Dt[dt++]=255&rt;2===Yt&&(rt=kt[tt.charCodeAt(Bt)]<<2|kt[tt.charCodeAt(Bt+1)]>>4,Dt[dt++]=255&rt);1===Yt&&(rt=kt[tt.charCodeAt(Bt)]<<10|kt[tt.charCodeAt(Bt+1)]<<4|kt[tt.charCodeAt(Bt+2)]>>2,Dt[dt++]=rt>>8&255,Dt[dt++]=255&rt);return Dt},rt.fromByteArray=function(tt){for(var rt,kt=tt.length,St=kt%3,Nt=[],gt=16383,Lt=0,Dt=kt-St;Lt<Dt;Lt+=gt)Nt.push(Yt(tt,Lt,Lt+gt>Dt?Dt:Lt+gt));1===St?(rt=tt[kt-1],Nt.push(Bt[rt>>2]+Bt[rt<<4&63]+"==")):2===St&&(rt=(tt[kt-2]<<8)+tt[kt-1],Nt.push(Bt[rt>>10]+Bt[rt>>4&63]+Bt[rt<<2&63]+"="));return Nt.join("")};for(var Bt=[],kt=[],St="undefined"!==typeof Uint8Array?Uint8Array:Array,Nt="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/",gt=0;gt<64;++gt)Bt[gt]=Nt[gt],kt[Nt.charCodeAt(gt)]=gt;function Lt(tt){var rt=tt.length;if(rt%4>0)throw new Error("Invalid string. Length must be a multiple of 4");var Bt=tt.indexOf("=");return-1===Bt&&(Bt=rt),[Bt,Bt===rt?0:4-Bt%4]}function Yt(tt,rt,kt){for(var St,Nt,gt=[],Lt=rt;Lt<kt;Lt+=3)St=(tt[Lt]<<16&16711680)+(tt[Lt+1]<<8&65280)+(255&tt[Lt+2]),gt.push(Bt[(Nt=St)>>18&63]+Bt[Nt>>12&63]+Bt[Nt>>6&63]+Bt[63&Nt]);return gt.join("")}kt["-".charCodeAt(0)]=62,kt["_".charCodeAt(0)]=63},35:(tt,rt,Bt)=>{const kt=Bt(44),St=Bt(48),Nt="function"===typeof Symbol&&"function"===typeof Symbol.for?Symbol.for("nodejs.util.inspect.custom"):null;rt.Cx=Yt,rt.SlowBuffer=function(tt){+tt!=tt&&(tt=0);return Yt.alloc(+tt)},rt.INSPECT_MAX_BYTES=50;const gt=2147483647;function Lt(tt){if(tt>gt)throw new RangeError(\'The value "\'+tt+\'" is invalid for option "size"\');const rt=new Uint8Array(tt);return Object.setPrototypeOf(rt,Yt.prototype),rt}function Yt(tt,rt,Bt){if("number"===typeof tt){if("string"===typeof rt)throw new TypeError(\'The "string" argument must be of type string. Received type number\');return xt(tt)}return Dt(tt,rt,Bt)}function Dt(tt,rt,Bt){if("string"===typeof tt)return function(tt,rt){"string"===typeof rt&&""!==rt||(rt="utf8");if(!Yt.isEncoding(rt))throw new TypeError("Unknown encoding: "+rt);const Bt=0|it(tt,rt);let kt=Lt(Bt);const St=kt.write(tt,rt);St!==Bt&&(kt=kt.slice(0,St));return kt}(tt,rt);if(ArrayBuffer.isView(tt))return function(tt){if(Rt(tt,Uint8Array)){const rt=new Uint8Array(tt);return Ut(rt.buffer,rt.byteOffset,rt.byteLength)}return nt(tt)}(tt);if(null==tt)throw new TypeError("The first argument must be one of type string, Buffer, ArrayBuffer, Array, or Array-like Object. Received type "+typeof tt);if(Rt(tt,ArrayBuffer)||tt&&Rt(tt.buffer,ArrayBuffer))return Ut(tt,rt,Bt);if("undefined"!==typeof SharedArrayBuffer&&(Rt(tt,SharedArrayBuffer)||tt&&Rt(tt.buffer,SharedArrayBuffer)))return Ut(tt,rt,Bt);if("number"===typeof tt)throw new TypeError(\'The "value" argument must not be of type number. Received type number\');const kt=tt.valueOf&&tt.valueOf();if(null!=kt&&kt!==tt)return Yt.from(kt,rt,Bt);const St=function(tt){if(Yt.isBuffer(tt)){const rt=0|Mt(tt.length),Bt=Lt(rt);return 0===Bt.length||tt.copy(Bt,0,0,rt),Bt}if(void 0!==tt.length)return"number"!==typeof tt.length||Et(tt.length)?Lt(0):nt(tt);if("Cx"===tt.type&&Array.isArray(tt.data))return nt(tt.data)}(tt);if(St)return St;if("undefined"!==typeof Symbol&&null!=Symbol.toPrimitive&&"function"===typeof tt[Symbol.toPrimitive])return Yt.from(tt[Symbol.toPrimitive]("string"),rt,Bt);throw new TypeError("The first argument must be one of type string, Buffer, ArrayBuffer, Array, or Array-like Object. Received type "+typeof tt)}function dt(tt){if("number"!==typeof tt)throw new TypeError(\'"size" argument must be of type number\');if(tt<0)throw new RangeError(\'The value "\'+tt+\'" is invalid for option "size"\')}function xt(tt){return dt(tt),Lt(tt<0?0:0|Mt(tt))}function nt(tt){const rt=tt.length<0?0:0|Mt(tt.length),Bt=Lt(rt);for(let kt=0;kt<rt;kt+=1)Bt[kt]=255&tt[kt];return Bt}function Ut(tt,rt,Bt){if(rt<0||tt.byteLength<rt)throw new RangeError(\'"offset" is outside of buffer bounds\');if(tt.byteLength<rt+(Bt||0))throw new RangeError(\'"length" is outside of buffer bounds\');let kt;return kt=void 0===rt&&void 0===Bt?new Uint8Array(tt):void 0===Bt?new Uint8Array(tt,rt):new Uint8Array(tt,rt,Bt),Object.setPrototypeOf(kt,Yt.prototype),kt}function Mt(tt){if(tt>=gt)throw new RangeError("Attempt to allocate Buffer larger than maximum size: 0x"+gt.toString(16)+" bytes");return 0|tt}function it(tt,rt){if(Yt.isBuffer(tt))return tt.length;if(ArrayBuffer.isView(tt)||Rt(tt,ArrayBuffer))return tt.byteLength;if("string"!==typeof tt)throw new TypeError(\'The "string" argument must be one of type string, Buffer, or ArrayBuffer. Received type \'+typeof tt);const Bt=tt.length,kt=arguments.length>2&&!0===arguments[2];if(!kt&&0===Bt)return 0;let St=!1;for(;;)switch(rt){case"ascii":case"latin1":case"binary":return Bt;case"utf8":case"utf-8":return vt(tt).length;case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":return 2*Bt;case"hex":return Bt>>>1;case"base64":return It(tt).length;default:if(St)return kt?-1:vt(tt).length;rt=(""+rt).toLowerCase(),St=!0}}function Wt(tt,rt,Bt){let kt=!1;if((void 0===rt||rt<0)&&(rt=0),rt>this.length)return"";if((void 0===Bt||Bt>this.length)&&(Bt=this.length),Bt<=0)return"";if((Bt>>>=0)<=(rt>>>=0))return"";for(tt||(tt="utf8");;)switch(tt){case"hex":return yt(this,rt,Bt);case"utf8":case"utf-8":return Pt(this,rt,Bt);case"ascii":return bt(this,rt,Bt);case"latin1":case"binary":return mt(this,rt,Bt);case"base64":return jt(this,rt,Bt);case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":return Ft(this,rt,Bt);default:if(kt)throw new TypeError("Unknown encoding: "+tt);tt=(tt+"").toLowerCase(),kt=!0}}function ft(tt,rt,Bt){const kt=tt[rt];tt[rt]=tt[Bt],tt[Bt]=kt}function Kt(tt,rt,Bt,kt,St){if(0===tt.length)return-1;if("string"===typeof Bt?(kt=Bt,Bt=0):Bt>2147483647?Bt=2147483647:Bt<-2147483648&&(Bt=-2147483648),Et(Bt=+Bt)&&(Bt=St?0:tt.length-1),Bt<0&&(Bt=tt.length+Bt),Bt>=tt.length){if(St)return-1;Bt=tt.length-1}else if(Bt<0){if(!St)return-1;Bt=0}if("string"===typeof rt&&(rt=Yt.from(rt,kt)),Yt.isBuffer(rt))return 0===rt.length?-1:Zt(tt,rt,Bt,kt,St);if("number"===typeof rt)return rt&=255,"function"===typeof Uint8Array.prototype.indexOf?St?Uint8Array.prototype.indexOf.call(tt,rt,Bt):Uint8Array.prototype.lastIndexOf.call(tt,rt,Bt):Zt(tt,[rt],Bt,kt,St);throw new TypeError("val must be string, number or Buffer")}function Zt(tt,rt,Bt,kt,St){let Nt,gt=1,Lt=tt.length,Yt=rt.length;if(void 0!==kt&&("ucs2"===(kt=String(kt).toLowerCase())||"ucs-2"===kt||"utf16le"===kt||"utf-16le"===kt)){if(tt.length<2||rt.length<2)return-1;gt=2,Lt/=2,Yt/=2,Bt/=2}function Dt(tt,rt){return 1===gt?tt[rt]:tt.readUInt16BE(rt*gt)}if(St){let kt=-1;for(Nt=Bt;Nt<Lt;Nt++)if(Dt(tt,Nt)===Dt(rt,-1===kt?0:Nt-kt)){if(-1===kt&&(kt=Nt),Nt-kt+1===Yt)return kt*gt}else-1!==kt&&(Nt-=Nt-kt),kt=-1}else for(Bt+Yt>Lt&&(Bt=Lt-Yt),Nt=Bt;Nt>=0;Nt--){let Bt=!0;for(let kt=0;kt<Yt;kt++)if(Dt(tt,Nt+kt)!==Dt(rt,kt)){Bt=!1;break}if(Bt)return Nt}return-1}function Xt(tt,rt,Bt,kt){Bt=Number(Bt)||0;const St=tt.length-Bt;kt?(kt=Number(kt))>St&&(kt=St):kt=St;const Nt=rt.length;let gt;for(kt>Nt/2&&(kt=Nt/2),gt=0;gt<kt;++gt){const kt=parseInt(rt.substr(2*gt,2),16);if(Et(kt))return gt;tt[Bt+gt]=kt}return gt}function Qt(tt,rt,Bt,kt){return Gt(vt(rt,tt.length-Bt),tt,Bt,kt)}function wt(tt,rt,Bt,kt){return Gt(function(tt){const rt=[];for(let Bt=0;Bt<tt.length;++Bt)rt.push(255&tt.charCodeAt(Bt));return rt}(rt),tt,Bt,kt)}function ht(tt,rt,Bt,kt){return Gt(It(rt),tt,Bt,kt)}function Ot(tt,rt,Bt,kt){return Gt(function(tt,rt){let Bt,kt,St;const Nt=[];for(let gt=0;gt<tt.length&&!((rt-=2)<0);++gt)Bt=tt.charCodeAt(gt),kt=Bt>>8,St=Bt%256,Nt.push(St),Nt.push(kt);return Nt}(rt,tt.length-Bt),tt,Bt,kt)}function jt(tt,rt,Bt){return 0===rt&&Bt===tt.length?kt.fromByteArray(tt):kt.fromByteArray(tt.slice(rt,Bt))}function Pt(tt,rt,Bt){Bt=Math.min(tt.length,Bt);const kt=[];let St=rt;for(;St<Bt;){const rt=tt[St];let Nt=null,gt=rt>239?4:rt>223?3:rt>191?2:1;if(St+gt<=Bt){let Bt,kt,Lt,Yt;switch(gt){case 1:rt<128&&(Nt=rt);break;case 2:Bt=tt[St+1],128===(192&Bt)&&(Yt=(31&rt)<<6|63&Bt,Yt>127&&(Nt=Yt));break;case 3:Bt=tt[St+1],kt=tt[St+2],128===(192&Bt)&&128===(192&kt)&&(Yt=(15&rt)<<12|(63&Bt)<<6|63&kt,Yt>2047&&(Yt<55296||Yt>57343)&&(Nt=Yt));break;case 4:Bt=tt[St+1],kt=tt[St+2],Lt=tt[St+3],128===(192&Bt)&&128===(192&kt)&&128===(192&Lt)&&(Yt=(15&rt)<<18|(63&Bt)<<12|(63&kt)<<6|63&Lt,Yt>65535&&Yt<1114112&&(Nt=Yt))}}null===Nt?(Nt=65533,gt=1):Nt>65535&&(Nt-=65536,kt.push(Nt>>>10&1023|55296),Nt=56320|1023&Nt),kt.push(Nt),St+=gt}return function(tt){const rt=tt.length;if(rt<=ct)return String.fromCharCode.apply(String,tt);let Bt="",kt=0;for(;kt<rt;)Bt+=String.fromCharCode.apply(String,tt.slice(kt,kt+=ct));return Bt}(kt)}rt.kMaxLength=gt,Yt.TYPED_ARRAY_SUPPORT=function(){try{const tt=new Uint8Array(1),rt={foo:function(){return 42}};return Object.setPrototypeOf(rt,Uint8Array.prototype),Object.setPrototypeOf(tt,rt),42===tt.foo()}catch(tt){return!1}}(),Yt.TYPED_ARRAY_SUPPORT||"undefined"===typeof console||"function"!==typeof console.error||console.error("This browser lacks typed array (Uint8Array) support which is required by `buffer` v5.x. Use `buffer` v4.x if you require old browser support."),Object.defineProperty(Yt.prototype,"parent",{enumerable:!0,get:function(){if(Yt.isBuffer(this))return this.buffer}}),Object.defineProperty(Yt.prototype,"offset",{enumerable:!0,get:function(){if(Yt.isBuffer(this))return this.byteOffset}}),Yt.poolSize=8192,Yt.from=function(tt,rt,Bt){return Dt(tt,rt,Bt)},Object.setPrototypeOf(Yt.prototype,Uint8Array.prototype),Object.setPrototypeOf(Yt,Uint8Array),Yt.alloc=function(tt,rt,Bt){return function(tt,rt,Bt){return dt(tt),tt<=0?Lt(tt):void 0!==rt?"string"===typeof Bt?Lt(tt).fill(rt,Bt):Lt(tt).fill(rt):Lt(tt)}(tt,rt,Bt)},Yt.allocUnsafe=function(tt){return xt(tt)},Yt.allocUnsafeSlow=function(tt){return xt(tt)},Yt.isBuffer=function(tt){return null!=tt&&!0===tt._isBuffer&&tt!==Yt.prototype},Yt.compare=function(tt,rt){if(Rt(tt,Uint8Array)&&(tt=Yt.from(tt,tt.offset,tt.byteLength)),Rt(rt,Uint8Array)&&(rt=Yt.from(rt,rt.offset,rt.byteLength)),!Yt.isBuffer(tt)||!Yt.isBuffer(rt))throw new TypeError(\'The "buf1", "buf2" arguments must be one of type Buffer or Uint8Array\');if(tt===rt)return 0;let Bt=tt.length,kt=rt.length;for(let St=0,Nt=Math.min(Bt,kt);St<Nt;++St)if(tt[St]!==rt[St]){Bt=tt[St],kt=rt[St];break}return Bt<kt?-1:kt<Bt?1:0},Yt.isEncoding=function(tt){switch(String(tt).toLowerCase()){case"hex":case"utf8":case"utf-8":case"ascii":case"latin1":case"binary":case"base64":case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":return!0;default:return!1}},Yt.concat=function(tt,rt){if(!Array.isArray(tt))throw new TypeError(\'"list" argument must be an Array of Buffers\');if(0===tt.length)return Yt.alloc(0);let Bt;if(void 0===rt)for(rt=0,Bt=0;Bt<tt.length;++Bt)rt+=tt[Bt].length;const kt=Yt.allocUnsafe(rt);let St=0;for(Bt=0;Bt<tt.length;++Bt){let rt=tt[Bt];if(Rt(rt,Uint8Array))St+rt.length>kt.length?(Yt.isBuffer(rt)||(rt=Yt.from(rt)),rt.copy(kt,St)):Uint8Array.prototype.set.call(kt,rt,St);else{if(!Yt.isBuffer(rt))throw new TypeError(\'"list" argument must be an Array of Buffers\');rt.copy(kt,St)}St+=rt.length}return kt},Yt.byteLength=it,Yt.prototype._isBuffer=!0,Yt.prototype.swap16=function(){const tt=this.length;if(tt%2!==0)throw new RangeError("Buffer size must be a multiple of 16-bits");for(let rt=0;rt<tt;rt+=2)ft(this,rt,rt+1);return this},Yt.prototype.swap32=function(){const tt=this.length;if(tt%4!==0)throw new RangeError("Buffer size must be a multiple of 32-bits");for(let rt=0;rt<tt;rt+=4)ft(this,rt,rt+3),ft(this,rt+1,rt+2);return this},Yt.prototype.swap64=function(){const tt=this.length;if(tt%8!==0)throw new RangeError("Buffer size must be a multiple of 64-bits");for(let rt=0;rt<tt;rt+=8)ft(this,rt,rt+7),ft(this,rt+1,rt+6),ft(this,rt+2,rt+5),ft(this,rt+3,rt+4);return this},Yt.prototype.toString=function(){const tt=this.length;return 0===tt?"":0===arguments.length?Pt(this,0,tt):Wt.apply(this,arguments)},Yt.prototype.toLocaleString=Yt.prototype.toString,Yt.prototype.equals=function(tt){if(!Yt.isBuffer(tt))throw new TypeError("Argument must be a Buffer");return this===tt||0===Yt.compare(this,tt)},Yt.prototype.inspect=function(){let tt="";const Bt=rt.INSPECT_MAX_BYTES;return tt=this.toString("hex",0,Bt).replace(/(.{2})/g,"$1 ").trim(),this.length>Bt&&(tt+=" ... "),"<Buffer "+tt+">"},Nt&&(Yt.prototype[Nt]=Yt.prototype.inspect),Yt.prototype.compare=function(tt,rt,Bt,kt,St){if(Rt(tt,Uint8Array)&&(tt=Yt.from(tt,tt.offset,tt.byteLength)),!Yt.isBuffer(tt))throw new TypeError(\'The "target" argument must be one of type Buffer or Uint8Array. Received type \'+typeof tt);if(void 0===rt&&(rt=0),void 0===Bt&&(Bt=tt?tt.length:0),void 0===kt&&(kt=0),void 0===St&&(St=this.length),rt<0||Bt>tt.length||kt<0||St>this.length)throw new RangeError("out of range index");if(kt>=St&&rt>=Bt)return 0;if(kt>=St)return-1;if(rt>=Bt)return 1;if(this===tt)return 0;let Nt=(St>>>=0)-(kt>>>=0),gt=(Bt>>>=0)-(rt>>>=0);const Lt=Math.min(Nt,gt),Dt=this.slice(kt,St),dt=tt.slice(rt,Bt);for(let Yt=0;Yt<Lt;++Yt)if(Dt[Yt]!==dt[Yt]){Nt=Dt[Yt],gt=dt[Yt];break}return Nt<gt?-1:gt<Nt?1:0},Yt.prototype.includes=function(tt,rt,Bt){return-1!==this.indexOf(tt,rt,Bt)},Yt.prototype.indexOf=function(tt,rt,Bt){return Kt(this,tt,rt,Bt,!0)},Yt.prototype.lastIndexOf=function(tt,rt,Bt){return Kt(this,tt,rt,Bt,!1)},Yt.prototype.write=function(tt,rt,Bt,kt){if(void 0===rt)kt="utf8",Bt=this.length,rt=0;else if(void 0===Bt&&"string"===typeof rt)kt=rt,Bt=this.length,rt=0;else{if(!isFinite(rt))throw new Error("Buffer.write(string, encoding, offset[, length]) is no longer supported");rt>>>=0,isFinite(Bt)?(Bt>>>=0,void 0===kt&&(kt="utf8")):(kt=Bt,Bt=void 0)}const St=this.length-rt;if((void 0===Bt||Bt>St)&&(Bt=St),tt.length>0&&(Bt<0||rt<0)||rt>this.length)throw new RangeError("Attempt to write outside buffer bounds");kt||(kt="utf8");let Nt=!1;for(;;)switch(kt){case"hex":return Xt(this,tt,rt,Bt);case"utf8":case"utf-8":return Qt(this,tt,rt,Bt);case"ascii":case"latin1":case"binary":return wt(this,tt,rt,Bt);case"base64":return ht(this,tt,rt,Bt);case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":return Ot(this,tt,rt,Bt);default:if(Nt)throw new TypeError("Unknown encoding: "+kt);kt=(""+kt).toLowerCase(),Nt=!0}},Yt.prototype.toJSON=function(){return{type:"Cx",data:Array.prototype.slice.call(this._arr||this,0)}};const ct=4096;function bt(tt,rt,Bt){let kt="";Bt=Math.min(tt.length,Bt);for(let St=rt;St<Bt;++St)kt+=String.fromCharCode(127&tt[St]);return kt}function mt(tt,rt,Bt){let kt="";Bt=Math.min(tt.length,Bt);for(let St=rt;St<Bt;++St)kt+=String.fromCharCode(tt[St]);return kt}function yt(tt,rt,Bt){const kt=tt.length;(!rt||rt<0)&&(rt=0),(!Bt||Bt<0||Bt>kt)&&(Bt=kt);let St="";for(let Nt=rt;Nt<Bt;++Nt)St+=tr[tt[Nt]];return St}function Ft(tt,rt,Bt){const kt=tt.slice(rt,Bt);let St="";for(let Nt=0;Nt<kt.length-1;Nt+=2)St+=String.fromCharCode(kt[Nt]+256*kt[Nt+1]);return St}function pt(tt,rt,Bt){if(tt%1!==0||tt<0)throw new RangeError("offset is not uint");if(tt+rt>Bt)throw new RangeError("Trying to access beyond buffer length")}function st(tt,rt,Bt,kt,St,Nt){if(!Yt.isBuffer(tt))throw new TypeError(\'"buffer" argument must be a Buffer instance\');if(rt>St||rt<Nt)throw new RangeError(\'"value" argument is out of bounds\');if(Bt+kt>tt.length)throw new RangeError("Index out of range")}function Ct(tt,rt,Bt,kt,St){lt(rt,kt,St,tt,Bt,7);let Nt=Number(rt&BigInt(4294967295));tt[Bt++]=Nt,Nt>>=8,tt[Bt++]=Nt,Nt>>=8,tt[Bt++]=Nt,Nt>>=8,tt[Bt++]=Nt;let gt=Number(rt>>BigInt(32)&BigInt(4294967295));return tt[Bt++]=gt,gt>>=8,tt[Bt++]=gt,gt>>=8,tt[Bt++]=gt,gt>>=8,tt[Bt++]=gt,Bt}function Vt(tt,rt,Bt,kt,St){lt(rt,kt,St,tt,Bt,7);let Nt=Number(rt&BigInt(4294967295));tt[Bt+7]=Nt,Nt>>=8,tt[Bt+6]=Nt,Nt>>=8,tt[Bt+5]=Nt,Nt>>=8,tt[Bt+4]=Nt;let gt=Number(rt>>BigInt(32)&BigInt(4294967295));return tt[Bt+3]=gt,gt>>=8,tt[Bt+2]=gt,gt>>=8,tt[Bt+1]=gt,gt>>=8,tt[Bt]=gt,Bt+8}function Tt(tt,rt,Bt,kt,St,Nt){if(Bt+kt>tt.length)throw new RangeError("Index out of range");if(Bt<0)throw new RangeError("Index out of range")}function ut(tt,rt,Bt,kt,Nt){return rt=+rt,Bt>>>=0,Nt||Tt(tt,0,Bt,4),St.write(tt,rt,Bt,kt,23,4),Bt+4}function Jt(tt,rt,Bt,kt,Nt){return rt=+rt,Bt>>>=0,Nt||Tt(tt,0,Bt,8),St.write(tt,rt,Bt,kt,52,8),Bt+8}Yt.prototype.slice=function(tt,rt){const Bt=this.length;(tt=~~tt)<0?(tt+=Bt)<0&&(tt=0):tt>Bt&&(tt=Bt),(rt=void 0===rt?Bt:~~rt)<0?(rt+=Bt)<0&&(rt=0):rt>Bt&&(rt=Bt),rt<tt&&(rt=tt);const kt=this.subarray(tt,rt);return Object.setPrototypeOf(kt,Yt.prototype),kt},Yt.prototype.readUintLE=Yt.prototype.readUIntLE=function(tt,rt,Bt){tt>>>=0,rt>>>=0,Bt||pt(tt,rt,this.length);let kt=this[tt],St=1,Nt=0;for(;++Nt<rt&&(St*=256);)kt+=this[tt+Nt]*St;return kt},Yt.prototype.readUintBE=Yt.prototype.readUIntBE=function(tt,rt,Bt){tt>>>=0,rt>>>=0,Bt||pt(tt,rt,this.length);let kt=this[tt+--rt],St=1;for(;rt>0&&(St*=256);)kt+=this[tt+--rt]*St;return kt},Yt.prototype.readUint8=Yt.prototype.readUInt8=function(tt,rt){return tt>>>=0,rt||pt(tt,1,this.length),this[tt]},Yt.prototype.readUint16LE=Yt.prototype.readUInt16LE=function(tt,rt){return tt>>>=0,rt||pt(tt,2,this.length),this[tt]|this[tt+1]<<8},Yt.prototype.readUint16BE=Yt.prototype.readUInt16BE=function(tt,rt){return tt>>>=0,rt||pt(tt,2,this.length),this[tt]<<8|this[tt+1]},Yt.prototype.readUint32LE=Yt.prototype.readUInt32LE=function(tt,rt){return tt>>>=0,rt||pt(tt,4,this.length),(this[tt]|this[tt+1]<<8|this[tt+2]<<16)+16777216*this[tt+3]},Yt.prototype.readUint32BE=Yt.prototype.readUInt32BE=function(tt,rt){return tt>>>=0,rt||pt(tt,4,this.length),16777216*this[tt]+(this[tt+1]<<16|this[tt+2]<<8|this[tt+3])},Yt.prototype.readBigUInt64LE=rr((function(tt){ot(tt>>>=0,"offset");const rt=this[tt],Bt=this[tt+7];void 0!==rt&&void 0!==Bt||et(tt,this.length-8);const kt=rt+256*this[++tt]+65536*this[++tt]+this[++tt]*2**24,St=this[++tt]+256*this[++tt]+65536*this[++tt]+Bt*2**24;return BigInt(kt)+(BigInt(St)<<BigInt(32))})),Yt.prototype.readBigUInt64BE=rr((function(tt){ot(tt>>>=0,"offset");const rt=this[tt],Bt=this[tt+7];void 0!==rt&&void 0!==Bt||et(tt,this.length-8);const kt=rt*2**24+65536*this[++tt]+256*this[++tt]+this[++tt],St=this[++tt]*2**24+65536*this[++tt]+256*this[++tt]+Bt;return(BigInt(kt)<<BigInt(32))+BigInt(St)})),Yt.prototype.readIntLE=function(tt,rt,Bt){tt>>>=0,rt>>>=0,Bt||pt(tt,rt,this.length);let kt=this[tt],St=1,Nt=0;for(;++Nt<rt&&(St*=256);)kt+=this[tt+Nt]*St;return St*=128,kt>=St&&(kt-=Math.pow(2,8*rt)),kt},Yt.prototype.readIntBE=function(tt,rt,Bt){tt>>>=0,rt>>>=0,Bt||pt(tt,rt,this.length);let kt=rt,St=1,Nt=this[tt+--kt];for(;kt>0&&(St*=256);)Nt+=this[tt+--kt]*St;return St*=128,Nt>=St&&(Nt-=Math.pow(2,8*rt)),Nt},Yt.prototype.readInt8=function(tt,rt){return tt>>>=0,rt||pt(tt,1,this.length),128&this[tt]?-1*(255-this[tt]+1):this[tt]},Yt.prototype.readInt16LE=function(tt,rt){tt>>>=0,rt||pt(tt,2,this.length);const Bt=this[tt]|this[tt+1]<<8;return 32768&Bt?4294901760|Bt:Bt},Yt.prototype.readInt16BE=function(tt,rt){tt>>>=0,rt||pt(tt,2,this.length);const Bt=this[tt+1]|this[tt]<<8;return 32768&Bt?4294901760|Bt:Bt},Yt.prototype.readInt32LE=function(tt,rt){return tt>>>=0,rt||pt(tt,4,this.length),this[tt]|this[tt+1]<<8|this[tt+2]<<16|this[tt+3]<<24},Yt.prototype.readInt32BE=function(tt,rt){return tt>>>=0,rt||pt(tt,4,this.length),this[tt]<<24|this[tt+1]<<16|this[tt+2]<<8|this[tt+3]},Yt.prototype.readBigInt64LE=rr((function(tt){ot(tt>>>=0,"offset");const rt=this[tt],Bt=this[tt+7];void 0!==rt&&void 0!==Bt||et(tt,this.length-8);const kt=this[tt+4]+256*this[tt+5]+65536*this[tt+6]+(Bt<<24);return(BigInt(kt)<<BigInt(32))+BigInt(rt+256*this[++tt]+65536*this[++tt]+this[++tt]*2**24)})),Yt.prototype.readBigInt64BE=rr((function(tt){ot(tt>>>=0,"offset");const rt=this[tt],Bt=this[tt+7];void 0!==rt&&void 0!==Bt||et(tt,this.length-8);const kt=(rt<<24)+65536*this[++tt]+256*this[++tt]+this[++tt];return(BigInt(kt)<<BigInt(32))+BigInt(this[++tt]*2**24+65536*this[++tt]+256*this[++tt]+Bt)})),Yt.prototype.readFloatLE=function(tt,rt){return tt>>>=0,rt||pt(tt,4,this.length),St.read(this,tt,!0,23,4)},Yt.prototype.readFloatBE=function(tt,rt){return tt>>>=0,rt||pt(tt,4,this.length),St.read(this,tt,!1,23,4)},Yt.prototype.readDoubleLE=function(tt,rt){return tt>>>=0,rt||pt(tt,8,this.length),St.read(this,tt,!0,52,8)},Yt.prototype.readDoubleBE=function(tt,rt){return tt>>>=0,rt||pt(tt,8,this.length),St.read(this,tt,!1,52,8)},Yt.prototype.writeUintLE=Yt.prototype.writeUIntLE=function(tt,rt,Bt,kt){if(tt=+tt,rt>>>=0,Bt>>>=0,!kt){st(this,tt,rt,Bt,Math.pow(2,8*Bt)-1,0)}let St=1,Nt=0;for(this[rt]=255&tt;++Nt<Bt&&(St*=256);)this[rt+Nt]=tt/St&255;return rt+Bt},Yt.prototype.writeUintBE=Yt.prototype.writeUIntBE=function(tt,rt,Bt,kt){if(tt=+tt,rt>>>=0,Bt>>>=0,!kt){st(this,tt,rt,Bt,Math.pow(2,8*Bt)-1,0)}let St=Bt-1,Nt=1;for(this[rt+St]=255&tt;--St>=0&&(Nt*=256);)this[rt+St]=tt/Nt&255;return rt+Bt},Yt.prototype.writeUint8=Yt.prototype.writeUInt8=function(tt,rt,Bt){return tt=+tt,rt>>>=0,Bt||st(this,tt,rt,1,255,0),this[rt]=255&tt,rt+1},Yt.prototype.writeUint16LE=Yt.prototype.writeUInt16LE=function(tt,rt,Bt){return tt=+tt,rt>>>=0,Bt||st(this,tt,rt,2,65535,0),this[rt]=255&tt,this[rt+1]=tt>>>8,rt+2},Yt.prototype.writeUint16BE=Yt.prototype.writeUInt16BE=function(tt,rt,Bt){return tt=+tt,rt>>>=0,Bt||st(this,tt,rt,2,65535,0),this[rt]=tt>>>8,this[rt+1]=255&tt,rt+2},Yt.prototype.writeUint32LE=Yt.prototype.writeUInt32LE=function(tt,rt,Bt){return tt=+tt,rt>>>=0,Bt||st(this,tt,rt,4,4294967295,0),this[rt+3]=tt>>>24,this[rt+2]=tt>>>16,this[rt+1]=tt>>>8,this[rt]=255&tt,rt+4},Yt.prototype.writeUint32BE=Yt.prototype.writeUInt32BE=function(tt,rt,Bt){return tt=+tt,rt>>>=0,Bt||st(this,tt,rt,4,4294967295,0),this[rt]=tt>>>24,this[rt+1]=tt>>>16,this[rt+2]=tt>>>8,this[rt+3]=255&tt,rt+4},Yt.prototype.writeBigUInt64LE=rr((function(tt){return Ct(this,tt,arguments.length>1&&void 0!==arguments[1]?arguments[1]:0,BigInt(0),BigInt("0xffffffffffffffff"))})),Yt.prototype.writeBigUInt64BE=rr((function(tt){return Vt(this,tt,arguments.length>1&&void 0!==arguments[1]?arguments[1]:0,BigInt(0),BigInt("0xffffffffffffffff"))})),Yt.prototype.writeIntLE=function(tt,rt,Bt,kt){if(tt=+tt,rt>>>=0,!kt){const kt=Math.pow(2,8*Bt-1);st(this,tt,rt,Bt,kt-1,-kt)}let St=0,Nt=1,gt=0;for(this[rt]=255&tt;++St<Bt&&(Nt*=256);)tt<0&&0===gt&&0!==this[rt+St-1]&&(gt=1),this[rt+St]=(tt/Nt|0)-gt&255;return rt+Bt},Yt.prototype.writeIntBE=function(tt,rt,Bt,kt){if(tt=+tt,rt>>>=0,!kt){const kt=Math.pow(2,8*Bt-1);st(this,tt,rt,Bt,kt-1,-kt)}let St=Bt-1,Nt=1,gt=0;for(this[rt+St]=255&tt;--St>=0&&(Nt*=256);)tt<0&&0===gt&&0!==this[rt+St+1]&&(gt=1),this[rt+St]=(tt/Nt|0)-gt&255;return rt+Bt},Yt.prototype.writeInt8=function(tt,rt,Bt){return tt=+tt,rt>>>=0,Bt||st(this,tt,rt,1,127,-128),tt<0&&(tt=255+tt+1),this[rt]=255&tt,rt+1},Yt.prototype.writeInt16LE=function(tt,rt,Bt){return tt=+tt,rt>>>=0,Bt||st(this,tt,rt,2,32767,-32768),this[rt]=255&tt,this[rt+1]=tt>>>8,rt+2},Yt.prototype.writeInt16BE=function(tt,rt,Bt){return tt=+tt,rt>>>=0,Bt||st(this,tt,rt,2,32767,-32768),this[rt]=tt>>>8,this[rt+1]=255&tt,rt+2},Yt.prototype.writeInt32LE=function(tt,rt,Bt){return tt=+tt,rt>>>=0,Bt||st(this,tt,rt,4,2147483647,-2147483648),this[rt]=255&tt,this[rt+1]=tt>>>8,this[rt+2]=tt>>>16,this[rt+3]=tt>>>24,rt+4},Yt.prototype.writeInt32BE=function(tt,rt,Bt){return tt=+tt,rt>>>=0,Bt||st(this,tt,rt,4,2147483647,-2147483648),tt<0&&(tt=4294967295+tt+1),this[rt]=tt>>>24,this[rt+1]=tt>>>16,this[rt+2]=tt>>>8,this[rt+3]=255&tt,rt+4},Yt.prototype.writeBigInt64LE=rr((function(tt){return Ct(this,tt,arguments.length>1&&void 0!==arguments[1]?arguments[1]:0,-BigInt("0x8000000000000000"),BigInt("0x7fffffffffffffff"))})),Yt.prototype.writeBigInt64BE=rr((function(tt){return Vt(this,tt,arguments.length>1&&void 0!==arguments[1]?arguments[1]:0,-BigInt("0x8000000000000000"),BigInt("0x7fffffffffffffff"))})),Yt.prototype.writeFloatLE=function(tt,rt,Bt){return ut(this,tt,rt,!0,Bt)},Yt.prototype.writeFloatBE=function(tt,rt,Bt){return ut(this,tt,rt,!1,Bt)},Yt.prototype.writeDoubleLE=function(tt,rt,Bt){return Jt(this,tt,rt,!0,Bt)},Yt.prototype.writeDoubleBE=function(tt,rt,Bt){return Jt(this,tt,rt,!1,Bt)},Yt.prototype.copy=function(tt,rt,Bt,kt){if(!Yt.isBuffer(tt))throw new TypeError("argument should be a Buffer");if(Bt||(Bt=0),kt||0===kt||(kt=this.length),rt>=tt.length&&(rt=tt.length),rt||(rt=0),kt>0&&kt<Bt&&(kt=Bt),kt===Bt)return 0;if(0===tt.length||0===this.length)return 0;if(rt<0)throw new RangeError("targetStart out of bounds");if(Bt<0||Bt>=this.length)throw new RangeError("Index out of range");if(kt<0)throw new RangeError("sourceEnd out of bounds");kt>this.length&&(kt=this.length),tt.length-rt<kt-Bt&&(kt=tt.length-rt+Bt);const St=kt-Bt;return this===tt&&"function"===typeof Uint8Array.prototype.copyWithin?this.copyWithin(rt,Bt,kt):Uint8Array.prototype.set.call(tt,this.subarray(Bt,kt),rt),St},Yt.prototype.fill=function(tt,rt,Bt,kt){if("string"===typeof tt){if("string"===typeof rt?(kt=rt,rt=0,Bt=this.length):"string"===typeof Bt&&(kt=Bt,Bt=this.length),void 0!==kt&&"string"!==typeof kt)throw new TypeError("encoding must be a string");if("string"===typeof kt&&!Yt.isEncoding(kt))throw new TypeError("Unknown encoding: "+kt);if(1===tt.length){const rt=tt.charCodeAt(0);("utf8"===kt&&rt<128||"latin1"===kt)&&(tt=rt)}}else"number"===typeof tt?tt&=255:"boolean"===typeof tt&&(tt=Number(tt));if(rt<0||this.length<rt||this.length<Bt)throw new RangeError("Out of range index");if(Bt<=rt)return this;let St;if(rt>>>=0,Bt=void 0===Bt?this.length:Bt>>>0,tt||(tt=0),"number"===typeof tt)for(St=rt;St<Bt;++St)this[St]=tt;else{const Nt=Yt.isBuffer(tt)?tt:Yt.from(tt,kt),gt=Nt.length;if(0===gt)throw new TypeError(\'The value "\'+tt+\'" is invalid for argument "value"\');for(St=0;St<Bt-rt;++St)this[St+rt]=Nt[St%gt]}return this};const At={};function qt(tt,rt,Bt){At[tt]=class extends Bt{constructor(){super(),Object.defineProperty(this,"message",{value:rt.apply(this,arguments),writable:!0,configurable:!0}),this.name=`${this.name} [${tt}]`,this.stack,delete this.name}get code(){return tt}set code(tt){Object.defineProperty(this,"code",{configurable:!0,enumerable:!0,value:tt,writable:!0})}toString(){return`${this.name} [${tt}]: ${this.message}`}}}function zt(tt){let rt="",Bt=tt.length;const kt="-"===tt[0]?1:0;for(;Bt>=kt+4;Bt-=3)rt=`_${tt.slice(Bt-3,Bt)}${rt}`;return`${tt.slice(0,Bt)}${rt}`}function lt(tt,rt,Bt,kt,St,Nt){if(tt>Bt||tt<rt){const kt="bigint"===typeof rt?"n":"";let St;throw St=Nt>3?0===rt||rt===BigInt(0)?`>= 0${kt} and < 2${kt} ** ${8*(Nt+1)}${kt}`:`>= -(2${kt} ** ${8*(Nt+1)-1}${kt}) and < 2 ** ${8*(Nt+1)-1}${kt}`:`>= ${rt}${kt} and <= ${Bt}${kt}`,new At.ERR_OUT_OF_RANGE("value",St,tt)}!function(tt,rt,Bt){ot(rt,"offset"),void 0!==tt[rt]&&void 0!==tt[rt+Bt]||et(rt,tt.length-(Bt+1))}(kt,St,Nt)}function ot(tt,rt){if("number"!==typeof tt)throw new At.ERR_INVALID_ARG_TYPE(rt,"number",tt)}function et(tt,rt,Bt){if(Math.floor(tt)!==tt)throw ot(tt,Bt),new At.ERR_OUT_OF_RANGE(Bt||"offset","an integer",tt);if(rt<0)throw new At.ERR_BUFFER_OUT_OF_BOUNDS;throw new At.ERR_OUT_OF_RANGE(Bt||"offset",`>= ${Bt?1:0} and <= ${rt}`,tt)}qt("ERR_BUFFER_OUT_OF_BOUNDS",(function(tt){return tt?`${tt} is outside of buffer bounds`:"Attempt to access memory outside buffer bounds"}),RangeError),qt("ERR_INVALID_ARG_TYPE",(function(tt,rt){return`The "${tt}" argument must be of type number. Received type ${typeof rt}`}),TypeError),qt("ERR_OUT_OF_RANGE",(function(tt,rt,Bt){let kt=`The value of "${tt}" is out of range.`,St=Bt;return Number.isInteger(Bt)&&Math.abs(Bt)>2**32?St=zt(String(Bt)):"bigint"===typeof Bt&&(St=String(Bt),(Bt>BigInt(2)**BigInt(32)||Bt<-(BigInt(2)**BigInt(32)))&&(St=zt(St)),St+="n"),kt+=` It must be ${rt}. Received ${St}`,kt}),RangeError);const Ht=/[^+/0-9A-Za-z-_]/g;function vt(tt,rt){let Bt;rt=rt||1/0;const kt=tt.length;let St=null;const Nt=[];for(let gt=0;gt<kt;++gt){if(Bt=tt.charCodeAt(gt),Bt>55295&&Bt<57344){if(!St){if(Bt>56319){(rt-=3)>-1&&Nt.push(239,191,189);continue}if(gt+1===kt){(rt-=3)>-1&&Nt.push(239,191,189);continue}St=Bt;continue}if(Bt<56320){(rt-=3)>-1&&Nt.push(239,191,189),St=Bt;continue}Bt=65536+(St-55296<<10|Bt-56320)}else St&&(rt-=3)>-1&&Nt.push(239,191,189);if(St=null,Bt<128){if((rt-=1)<0)break;Nt.push(Bt)}else if(Bt<2048){if((rt-=2)<0)break;Nt.push(Bt>>6|192,63&Bt|128)}else if(Bt<65536){if((rt-=3)<0)break;Nt.push(Bt>>12|224,Bt>>6&63|128,63&Bt|128)}else{if(!(Bt<1114112))throw new Error("Invalid code point");if((rt-=4)<0)break;Nt.push(Bt>>18|240,Bt>>12&63|128,Bt>>6&63|128,63&Bt|128)}}return Nt}function It(tt){return kt.toByteArray(function(tt){if((tt=(tt=tt.split("=")[0]).trim().replace(Ht,"")).length<2)return"";for(;tt.length%4!==0;)tt+="=";return tt}(tt))}function Gt(tt,rt,Bt,kt){let St;for(St=0;St<kt&&!(St+Bt>=rt.length||St>=tt.length);++St)rt[St+Bt]=tt[St];return St}function Rt(tt,rt){return tt instanceof rt||null!=tt&&null!=tt.constructor&&null!=tt.constructor.name&&tt.constructor.name===rt.name}function Et(tt){return tt!==tt}const tr=function(){const tt="0123456789abcdef",rt=new Array(256);for(let Bt=0;Bt<16;++Bt){const kt=16*Bt;for(let St=0;St<16;++St)rt[kt+St]=tt[Bt]+tt[St]}return rt}();function rr(tt){return"undefined"===typeof BigInt?Br:tt}function Br(){throw new Error("BigInt not supported")}},239:(tt,rt,Bt)=>{var kt=Bt(223),St=Bt(245),Nt=Bt(235),gt=Bt(249);tt.exports=gt||kt.call(Nt,St)},280:(tt,rt,Bt)=>{var kt=Bt(223),St=Bt(245),Nt=Bt(239);tt.exports=function(){return Nt(kt,St,arguments)}},245:tt=>{tt.exports=Function.prototype.apply},235:tt=>{tt.exports=Function.prototype.call},220:(tt,rt,Bt)=>{var kt=Bt(223),St=Bt(133),Nt=Bt(235),gt=Bt(239);tt.exports=function(tt){if(tt.length<1||"function"!==typeof tt[0])throw new St("a function is required");return gt(kt,Nt,tt)}},249:tt=>{tt.exports="undefined"!==typeof Reflect&&Reflect&&Reflect.apply},86:(tt,rt,Bt)=>{var kt=Bt(90),St=Bt(259),Nt=St(kt("String.prototype.indexOf"));tt.exports=function(tt,rt){var Bt=kt(tt,!!rt);return"function"===typeof Bt&&Nt(tt,".prototype.")>-1?St(Bt):Bt}},259:(tt,rt,Bt)=>{var kt=Bt(267),St=Bt(194),Nt=Bt(220),gt=Bt(280);tt.exports=function(tt){var rt=Nt(arguments),Bt=1+tt.length-(arguments.length-1);return kt(rt,Bt>0?Bt:0,!0)},St?St(tt.exports,"apply",{value:gt}):tt.exports.apply=gt},319:(tt,rt,Bt)=>{var kt=Bt(90),St=Bt(220),Nt=St([kt("%String.prototype.indexOf%")]);tt.exports=function(tt,rt){var Bt=kt(tt,!!rt);return"function"===typeof Bt&&Nt(tt,".prototype.")>-1?St([Bt]):Bt}},269:(tt,rt,Bt)=>{var kt=Bt(194),St=Bt(126),Nt=Bt(133),gt=Bt(178);tt.exports=function(tt,rt,Bt){if(!tt||"object"!==typeof tt&&"function"!==typeof tt)throw new Nt("`obj` must be an object or a function`");if("string"!==typeof rt&&"symbol"!==typeof rt)throw new Nt("`property` must be a string or a symbol`");if(arguments.length>3&&"boolean"!==typeof arguments[3]&&null!==arguments[3])throw new Nt("`nonEnumerable`, if provided, must be a boolean or null");if(arguments.length>4&&"boolean"!==typeof arguments[4]&&null!==arguments[4])throw new Nt("`nonWritable`, if provided, must be a boolean or null");if(arguments.length>5&&"boolean"!==typeof arguments[5]&&null!==arguments[5])throw new Nt("`nonConfigurable`, if provided, must be a boolean or null");if(arguments.length>6&&"boolean"!==typeof arguments[6])throw new Nt("`loose`, if provided, must be a boolean");var Lt=arguments.length>3?arguments[3]:null,Yt=arguments.length>4?arguments[4]:null,Dt=arguments.length>5?arguments[5]:null,dt=arguments.length>6&&arguments[6],xt=!!gt&&gt(tt,rt);if(kt)kt(tt,rt,{configurable:null===Dt&&xt?xt.configurable:!Dt,enumerable:null===Lt&&xt?xt.enumerable:!Lt,value:Bt,writable:null===Yt&&xt?xt.writable:!Yt});else{if(!dt&&(Lt||Yt||Dt))throw new St("This environment does not support defining a property as non-configurable, non-writable, or non-enumerable.");tt[rt]=Bt}}},217:(tt,rt,Bt)=>{var kt,St=Bt(220),Nt=Bt(178);try{kt=[].__proto__===Array.prototype}catch(Dt){if(!Dt||"object"!==typeof Dt||!("code"in Dt)||"ERR_PROTO_ACCESS"!==Dt.code)throw Dt}var gt=!!kt&&Nt&&Nt(Object.prototype,"__proto__"),Lt=Object,Yt=Lt.getPrototypeOf;tt.exports=gt&&"function"===typeof gt.get?St([gt.get]):"function"===typeof Yt&&function(tt){return Yt(null==tt?tt:Lt(tt))}},194:tt=>{var rt=Object.defineProperty||!1;if(rt)try{rt({},"a",{value:1})}catch(Bt){rt=!1}tt.exports=rt},105:tt=>{tt.exports=EvalError},102:tt=>{tt.exports=Error},114:tt=>{tt.exports=RangeError},117:tt=>{tt.exports=ReferenceError},126:tt=>{tt.exports=SyntaxError},133:tt=>{tt.exports=TypeError},139:tt=>{tt.exports=URIError},96:tt=>{tt.exports=Object},352:tt=>{var rt,Bt="object"===typeof Reflect?Reflect:null,kt=function(tt,rt,Bt){return Function.prototype.apply.call(tt,rt,Bt)};rt=Bt&&"function"===typeof Bt.ownKeys?Bt.ownKeys:Object.getOwnPropertySymbols?function(tt){return Object.getOwnPropertyNames(tt).concat(Object.getOwnPropertySymbols(tt))}:function(tt){return Object.getOwnPropertyNames(tt)};var St=Number.isNaN||function(tt){return tt!==tt};function Nt(){Nt.init.call(this)}tt.exports=Nt,tt.exports.once=function(tt,rt){return new Promise((function(Bt,kt){function St(Bt){tt.removeListener(rt,Nt),kt(Bt)}function Nt(){"function"===typeof tt.removeListener&&tt.removeListener("error",St),Bt([].slice.call(arguments))}it(tt,rt,Nt,{once:!0}),"error"!==rt&&function(tt,rt,Bt){"function"===typeof tt.on&&it(tt,"error",rt,Bt)}(tt,St,{once:!0})}))},Nt.EventEmitter=Nt,Nt.prototype._events=void 0,Nt.prototype._eventsCount=0,Nt.prototype._maxListeners=void 0;var gt=10;function Lt(tt){if("function"!==typeof tt)throw new TypeError(\'The "listener" argument must be of type Function. Received type \'+typeof tt)}function Yt(tt){return void 0===tt._maxListeners?Nt.defaultMaxListeners:tt._maxListeners}function Dt(tt,rt,Bt,kt){var St,Nt,gt,Dt;if(Lt(Bt),void 0===(Nt=tt._events)?(Nt=tt._events=Object.create(null),tt._eventsCount=0):(void 0!==Nt.newListener&&(tt.emit("newListener",rt,Bt.listener?Bt.listener:Bt),Nt=tt._events),gt=Nt[rt]),void 0===gt)gt=Nt[rt]=Bt,++tt._eventsCount;else if("function"===typeof gt?gt=Nt[rt]=kt?[Bt,gt]:[gt,Bt]:kt?gt.unshift(Bt):gt.push(Bt),(St=Yt(tt))>0&&gt.length>St&&!gt.warned){gt.warned=!0;var dt=new Error("Possible EventEmitter memory leak detected. "+gt.length+" "+String(rt)+" listeners added. Use emitter.setMaxListeners() to increase limit");dt.name="MaxListenersExceededWarning",dt.emitter=tt,dt.type=rt,dt.count=gt.length,Dt=dt,console&&console.warn&&console.warn(Dt)}return tt}function dt(){if(!this.fired)return this.target.removeListener(this.type,this.wrapFn),this.fired=!0,0===arguments.length?this.listener.call(this.target):this.listener.apply(this.target,arguments)}function xt(tt,rt,Bt){var kt={fired:!1,wrapFn:void 0,target:tt,type:rt,listener:Bt},St=dt.bind(kt);return St.listener=Bt,kt.wrapFn=St,St}function nt(tt,rt,Bt){var kt=tt._events;if(void 0===kt)return[];var St=kt[rt];return void 0===St?[]:"function"===typeof St?Bt?[St.listener||St]:[St]:Bt?function(tt){for(var rt=new Array(tt.length),Bt=0;Bt<rt.length;++Bt)rt[Bt]=tt[Bt].listener||tt[Bt];return rt}(St):Mt(St,St.length)}function Ut(tt){var rt=this._events;if(void 0!==rt){var Bt=rt[tt];if("function"===typeof Bt)return 1;if(void 0!==Bt)return Bt.length}return 0}function Mt(tt,rt){for(var Bt=new Array(rt),kt=0;kt<rt;++kt)Bt[kt]=tt[kt];return Bt}function it(tt,rt,Bt,kt){if("function"===typeof tt.on)kt.once?tt.once(rt,Bt):tt.on(rt,Bt);else{if("function"!==typeof tt.addEventListener)throw new TypeError(\'The "emitter" argument must be of type EventEmitter. Received type \'+typeof tt);tt.addEventListener(rt,(function St(Nt){kt.once&&tt.removeEventListener(rt,St),Bt(Nt)}))}}Object.defineProperty(Nt,"defaultMaxListeners",{enumerable:!0,get:function(){return gt},set:function(tt){if("number"!==typeof tt||tt<0||St(tt))throw new RangeError(\'The value of "defaultMaxListeners" is out of range. It must be a non-negative number. Received \'+tt+".");gt=tt}}),Nt.init=function(){void 0!==this._events&&this._events!==Object.getPrototypeOf(this)._events||(this._events=Object.create(null),this._eventsCount=0),this._maxListeners=this._maxListeners||void 0},Nt.prototype.setMaxListeners=function(tt){if("number"!==typeof tt||tt<0||St(tt))throw new RangeError(\'The value of "n" is out of range. It must be a non-negative number. Received \'+tt+".");return this._maxListeners=tt,this},Nt.prototype.getMaxListeners=function(){return Yt(this)},Nt.prototype.emit=function(tt){for(var rt=[],Bt=1;Bt<arguments.length;Bt++)rt.push(arguments[Bt]);var St="error"===tt,Nt=this._events;if(void 0!==Nt)St=St&&void 0===Nt.error;else if(!St)return!1;if(St){var gt;if(rt.length>0&&(gt=rt[0]),gt instanceof Error)throw gt;var Lt=new Error("Unhandled error."+(gt?" ("+gt.message+")":""));throw Lt.context=gt,Lt}var Yt=Nt[tt];if(void 0===Yt)return!1;if("function"===typeof Yt)kt(Yt,this,rt);else{var Dt=Yt.length,dt=Mt(Yt,Dt);for(Bt=0;Bt<Dt;++Bt)kt(dt[Bt],this,rt)}return!0},Nt.prototype.addListener=function(tt,rt){return Dt(this,tt,rt,!1)},Nt.prototype.on=Nt.prototype.addListener,Nt.prototype.prependListener=function(tt,rt){return Dt(this,tt,rt,!0)},Nt.prototype.once=function(tt,rt){return Lt(rt),this.on(tt,xt(this,tt,rt)),this},Nt.prototype.prependOnceListener=function(tt,rt){return Lt(rt),this.prependListener(tt,xt(this,tt,rt)),this},Nt.prototype.removeListener=function(tt,rt){var Bt,kt,St,Nt,gt;if(Lt(rt),void 0===(kt=this._events))return this;if(void 0===(Bt=kt[tt]))return this;if(Bt===rt||Bt.listener===rt)0===--this._eventsCount?this._events=Object.create(null):(delete kt[tt],kt.removeListener&&this.emit("removeListener",tt,Bt.listener||rt));else if("function"!==typeof Bt){for(St=-1,Nt=Bt.length-1;Nt>=0;Nt--)if(Bt[Nt]===rt||Bt[Nt].listener===rt){gt=Bt[Nt].listener,St=Nt;break}if(St<0)return this;0===St?Bt.shift():function(tt,rt){for(;rt+1<tt.length;rt++)tt[rt]=tt[rt+1];tt.pop()}(Bt,St),1===Bt.length&&(kt[tt]=Bt[0]),void 0!==kt.removeListener&&this.emit("removeListener",tt,gt||rt)}return this},Nt.prototype.off=Nt.prototype.removeListener,Nt.prototype.Zn=function(tt){var rt,Bt,kt;if(void 0===(Bt=this._events))return this;if(void 0===Bt.removeListener)return 0===arguments.length?(this._events=Object.create(null),this._eventsCount=0):void 0!==Bt[tt]&&(0===--this._eventsCount?this._events=Object.create(null):delete Bt[tt]),this;if(0===arguments.length){var St,Nt=Object.keys(Bt);for(kt=0;kt<Nt.length;++kt)"removeListener"!==(St=Nt[kt])&&this.Zn(St);return this.Zn("removeListener"),this._events=Object.create(null),this._eventsCount=0,this}if("function"===typeof(rt=Bt[tt]))this.removeListener(tt,rt);else if(void 0!==rt)for(kt=rt.length-1;kt>=0;kt--)this.removeListener(tt,rt[kt]);return this},Nt.prototype.listeners=function(tt){return nt(this,tt,!0)},Nt.prototype.rawListeners=function(tt){return nt(this,tt,!1)},Nt.listenerCount=function(tt,rt){return"function"===typeof tt.listenerCount?tt.listenerCount(rt):Ut.call(tt,rt)},Nt.prototype.listenerCount=Ut,Nt.prototype.eventNames=function(){return this._eventsCount>0?rt(this._events):[]}},299:(tt,rt,Bt)=>{var kt=Bt(305),St=Object.prototype.toString,Nt=Object.prototype.hasOwnProperty;tt.exports=function(tt,rt,Bt){if(!kt(rt))throw new TypeError("iterator must be a function");var gt,Lt;arguments.length>=3&&(gt=Bt),Lt=tt,"[object Array]"===St.call(Lt)?function(tt,rt,Bt){for(var kt=0,St=tt.length;kt<St;kt++)Nt.call(tt,kt)&&(null==Bt?rt(tt[kt],kt,tt):rt.call(Bt,tt[kt],kt,tt))}(tt,rt,gt):"string"===typeof tt?function(tt,rt,Bt){for(var kt=0,St=tt.length;kt<St;kt++)null==Bt?rt(tt.charAt(kt),kt,tt):rt.call(Bt,tt.charAt(kt),kt,tt)}(tt,rt,gt):function(tt,rt,Bt){for(var kt in tt)Nt.call(tt,kt)&&(null==Bt?rt(tt[kt],kt,tt):rt.call(Bt,tt[kt],kt,tt))}(tt,rt,gt)}},231:tt=>{var rt=Object.prototype.toString,Bt=Math.max,kt=function(tt,rt){for(var Bt=[],kt=0;kt<tt.length;kt+=1)Bt[kt]=tt[kt];for(var St=0;St<rt.length;St+=1)Bt[St+tt.length]=rt[St];return Bt};tt.exports=function(tt){var St=this;if("function"!==typeof St||"[object Function]"!==rt.apply(St))throw new TypeError("Function.prototype.bind called on incompatible "+St);for(var Nt,gt=function(tt,rt){for(var Bt=[],kt=rt||0,St=0;kt<tt.length;kt+=1,St+=1)Bt[St]=tt[kt];return Bt}(arguments,1),Lt=Bt(0,St.length-gt.length),Yt=[],Dt=0;Dt<Lt;Dt++)Yt[Dt]="$"+Dt;if(Nt=Function("binder","return function ("+function(tt,rt){for(var Bt="",kt=0;kt<tt.length;kt+=1)Bt+=tt[kt],kt+1<tt.length&&(Bt+=rt);return Bt}(Yt,",")+"){ return binder.apply(this,arguments); }")((function(){if(this instanceof Nt){var rt=St.apply(this,kt(gt,arguments));return Object(rt)===rt?rt:this}return St.apply(tt,kt(gt,arguments))})),St.prototype){var dt=function(){};dt.prototype=St.prototype,Nt.prototype=new dt,dt.prototype=null}return Nt}},223:(tt,rt,Bt)=>{var kt=Bt(231);tt.exports=Function.prototype.bind||kt},90:(tt,rt,Bt)=>{var kt,St=Bt(96),Nt=Bt(102),gt=Bt(105),Lt=Bt(114),Yt=Bt(117),Dt=Bt(126),dt=Bt(133),xt=Bt(139),nt=Bt(144),Ut=Bt(148),Mt=Bt(150),it=Bt(155),Wt=Bt(158),ft=Bt(165),Kt=Bt(172),Zt=Function,Xt=function(tt){try{return Zt(\'"use strict"; return (\'+tt+").constructor;")()}catch(rt){}},Qt=Bt(178),wt=Bt(194),ht=function(){throw new dt},Ot=Qt?function(){try{return ht}catch(tt){try{return Qt(arguments,"callee").get}catch(rt){return ht}}}():ht,jt=Bt(198)(),Pt=Bt(200),ct=Bt(209),bt=Bt(203),mt=Bt(245),yt=Bt(235),Ft={},pt="undefined"!==typeof Uint8Array&&Pt?Pt(Uint8Array):kt,st={__proto__:null,"%AggregateError%":"undefined"===typeof AggregateError?kt:AggregateError,"%Array%":Array,"%ArrayBuffer%":"undefined"===typeof ArrayBuffer?kt:ArrayBuffer,"%ArrayIteratorPrototype%":jt&&Pt?Pt([][Symbol.iterator]()):kt,"%AsyncFromSyncIteratorPrototype%":kt,"%AsyncFunction%":Ft,"%AsyncGenerator%":Ft,"%AsyncGeneratorFunction%":Ft,"%AsyncIteratorPrototype%":Ft,"%Atomics%":"undefined"===typeof Atomics?kt:Atomics,"%BigInt%":"undefined"===typeof BigInt?kt:BigInt,"%BigInt64Array%":"undefined"===typeof BigInt64Array?kt:BigInt64Array,"%BigUint64Array%":"undefined"===typeof BigUint64Array?kt:BigUint64Array,"%Boolean%":Boolean,"%DataView%":"undefined"===typeof DataView?kt:DataView,"%Date%":Date,"%decodeURI%":decodeURI,"%decodeURIComponent%":decodeURIComponent,"%encodeURI%":encodeURI,"%encodeURIComponent%":encodeURIComponent,"%Error%":Nt,"%eval%":eval,"%EvalError%":gt,"%Float16Array%":"undefined"===typeof Float16Array?kt:Float16Array,"%Float32Array%":"undefined"===typeof Float32Array?kt:Float32Array,"%Float64Array%":"undefined"===typeof Float64Array?kt:Float64Array,"%FinalizationRegistry%":"undefined"===typeof FinalizationRegistry?kt:FinalizationRegistry,"%Function%":Zt,"%GeneratorFunction%":Ft,"%Int8Array%":"undefined"===typeof Int8Array?kt:Int8Array,"%Int16Array%":"undefined"===typeof Int16Array?kt:Int16Array,"%Int32Array%":"undefined"===typeof Int32Array?kt:Int32Array,"%isFinite%":isFinite,"%isNaN%":isNaN,"%IteratorPrototype%":jt&&Pt?Pt(Pt([][Symbol.iterator]())):kt,"%JSON%":"object"===typeof JSON?JSON:kt,"%Map%":"undefined"===typeof Map?kt:Map,"%MapIteratorPrototype%":"undefined"!==typeof Map&&jt&&Pt?Pt((new Map)[Symbol.iterator]()):kt,"%Math%":Math,"%Number%":Number,"%Object%":St,"%Object.getOwnPropertyDescriptor%":Qt,"%parseFloat%":parseFloat,"%parseInt%":parseInt,"%Promise%":"undefined"===typeof Promise?kt:Promise,"%Proxy%":"undefined"===typeof Proxy?kt:Proxy,"%RangeError%":Lt,"%ReferenceError%":Yt,"%Reflect%":"undefined"===typeof Reflect?kt:Reflect,"%RegExp%":RegExp,"%Set%":"undefined"===typeof Set?kt:Set,"%SetIteratorPrototype%":"undefined"!==typeof Set&&jt&&Pt?Pt((new Set)[Symbol.iterator]()):kt,"%SharedArrayBuffer%":"undefined"===typeof SharedArrayBuffer?kt:SharedArrayBuffer,"%String%":String,"%StringIteratorPrototype%":jt&&Pt?Pt(""[Symbol.iterator]()):kt,"%Symbol%":jt?Symbol:kt,"%SyntaxError%":Dt,"%ThrowTypeError%":Ot,"%TypedArray%":pt,"%TypeError%":dt,"%Uint8Array%":"undefined"===typeof Uint8Array?kt:Uint8Array,"%Uint8ClampedArray%":"undefined"===typeof Uint8ClampedArray?kt:Uint8ClampedArray,"%Uint16Array%":"undefined"===typeof Uint16Array?kt:Uint16Array,"%Uint32Array%":"undefined"===typeof Uint32Array?kt:Uint32Array,"%URIError%":xt,"%WeakMap%":"undefined"===typeof WeakMap?kt:WeakMap,"%WeakRef%":"undefined"===typeof WeakRef?kt:WeakRef,"%WeakSet%":"undefined"===typeof WeakSet?kt:WeakSet,"%Function.prototype.call%":yt,"%Function.prototype.apply%":mt,"%Object.defineProperty%":wt,"%Object.getPrototypeOf%":ct,"%Math.abs%":nt,"%Math.floor%":Ut,"%Math.max%":Mt,"%Math.min%":it,"%Math.pow%":Wt,"%Math.round%":ft,"%Math.sign%":Kt,"%Reflect.getPrototypeOf%":bt};if(Pt)try{null.error}catch(It){var Ct=Pt(Pt(It));st["%Error.prototype%"]=Ct}var Vt=function tt(rt){var Bt;if("%AsyncFunction%"===rt)Bt=Xt("async function () {}");else if("%GeneratorFunction%"===rt)Bt=Xt("function* () {}");else if("%AsyncGeneratorFunction%"===rt)Bt=Xt("async function* () {}");else if("%AsyncGenerator%"===rt){var kt=tt("%AsyncGeneratorFunction%");kt&&(Bt=kt.prototype)}else if("%AsyncIteratorPrototype%"===rt){var St=tt("%AsyncGenerator%");St&&Pt&&(Bt=Pt(St.prototype))}return st[rt]=Bt,Bt},Tt={__proto__:null,"%ArrayBufferPrototype%":["ArrayBuffer","prototype"],"%ArrayPrototype%":["Array","prototype"],"%ArrayProto_entries%":["Array","prototype","entries"],"%ArrayProto_forEach%":["Array","prototype","forEach"],"%ArrayProto_keys%":["Array","prototype","keys"],"%ArrayProto_values%":["Array","prototype","values"],"%AsyncFunctionPrototype%":["AsyncFunction","prototype"],"%AsyncGenerator%":["AsyncGeneratorFunction","prototype"],"%AsyncGeneratorPrototype%":["AsyncGeneratorFunction","prototype","prototype"],"%BooleanPrototype%":["Boolean","prototype"],"%DataViewPrototype%":["DataView","prototype"],"%DatePrototype%":["Date","prototype"],"%ErrorPrototype%":["Error","prototype"],"%EvalErrorPrototype%":["EvalError","prototype"],"%Float32ArrayPrototype%":["Float32Array","prototype"],"%Float64ArrayPrototype%":["Float64Array","prototype"],"%FunctionPrototype%":["Function","prototype"],"%Generator%":["GeneratorFunction","prototype"],"%GeneratorPrototype%":["GeneratorFunction","prototype","prototype"],"%Int8ArrayPrototype%":["Int8Array","prototype"],"%Int16ArrayPrototype%":["Int16Array","prototype"],"%Int32ArrayPrototype%":["Int32Array","prototype"],"%JSONParse%":["JSON","parse"],"%JSONStringify%":["JSON","stringify"],"%MapPrototype%":["Map","prototype"],"%NumberPrototype%":["Number","prototype"],"%ObjectPrototype%":["Object","prototype"],"%ObjProto_toString%":["Object","prototype","toString"],"%ObjProto_valueOf%":["Object","prototype","valueOf"],"%PromisePrototype%":["Promise","prototype"],"%PromiseProto_then%":["Promise","prototype","then"],"%Promise_all%":["Promise","all"],"%Promise_reject%":["Promise","reject"],"%Promise_resolve%":["Promise","resolve"],"%RangeErrorPrototype%":["RangeError","prototype"],"%ReferenceErrorPrototype%":["ReferenceError","prototype"],"%RegExpPrototype%":["RegExp","prototype"],"%SetPrototype%":["Set","prototype"],"%SharedArrayBufferPrototype%":["SharedArrayBuffer","prototype"],"%StringPrototype%":["String","prototype"],"%SymbolPrototype%":["Symbol","prototype"],"%SyntaxErrorPrototype%":["SyntaxError","prototype"],"%TypedArrayPrototype%":["TypedArray","prototype"],"%TypeErrorPrototype%":["TypeError","prototype"],"%Uint8ArrayPrototype%":["Uint8Array","prototype"],"%Uint8ClampedArrayPrototype%":["Uint8ClampedArray","prototype"],"%Uint16ArrayPrototype%":["Uint16Array","prototype"],"%Uint32ArrayPrototype%":["Uint32Array","prototype"],"%URIErrorPrototype%":["URIError","prototype"],"%WeakMapPrototype%":["WeakMap","prototype"],"%WeakSetPrototype%":["WeakSet","prototype"]},ut=Bt(223),Jt=Bt(254),At=ut.call(yt,Array.prototype.concat),qt=ut.call(mt,Array.prototype.splice),zt=ut.call(yt,String.prototype.replace),lt=ut.call(yt,String.prototype.slice),ot=ut.call(yt,RegExp.prototype.exec),et=/[^%.[\\]]+|\\[(?:(-?\\d+(?:\\.\\d+)?)|(["\'])((?:(?!\\2)[^\\\\]|\\\\.)*?)\\2)\\]|(?=(?:\\.|\\[\\])(?:\\.|\\[\\]|%$))/g,Ht=/\\\\(\\\\)?/g,vt=function(tt,rt){var Bt,kt=tt;if(Jt(Tt,kt)&&(kt="%"+(Bt=Tt[kt])[0]+"%"),Jt(st,kt)){var St=st[kt];if(St===Ft&&(St=Vt(kt)),"undefined"===typeof St&&!rt)throw new dt("intrinsic "+tt+" exists, but is not available. Please file an issue!");return{alias:Bt,name:kt,value:St}}throw new Dt("intrinsic "+tt+" does not exist!")};tt.exports=function(tt,rt){if("string"!==typeof tt||0===tt.length)throw new dt("intrinsic name must be a non-empty string");if(arguments.length>1&&"boolean"!==typeof rt)throw new dt(\'"allowMissing" argument must be a boolean\');if(null===ot(/^%?[^%]*%?$/,tt))throw new Dt("`%` may not be present anywhere but at the beginning and end of the intrinsic name");var Bt=function(tt){var rt=lt(tt,0,1),Bt=lt(tt,-1);if("%"===rt&&"%"!==Bt)throw new Dt("invalid intrinsic syntax, expected closing `%`");if("%"===Bt&&"%"!==rt)throw new Dt("invalid intrinsic syntax, expected opening `%`");var kt=[];return zt(tt,et,(function(tt,rt,Bt,St){kt[kt.length]=Bt?zt(St,Ht,"$1"):rt||tt})),kt}(tt),kt=Bt.length>0?Bt[0]:"",St=vt("%"+kt+"%",rt),Nt=St.name,gt=St.value,Lt=!1,Yt=St.alias;Yt&&(kt=Yt[0],qt(Bt,At([0,1],Yt)));for(var xt=1,nt=!0;xt<Bt.length;xt+=1){var Ut=Bt[xt],Mt=lt(Ut,0,1),it=lt(Ut,-1);if((\'"\'===Mt||"\'"===Mt||"`"===Mt||\'"\'===it||"\'"===it||"`"===it)&&Mt!==it)throw new Dt("property names with quotes must have matching quotes");if("constructor"!==Ut&&nt||(Lt=!0),Jt(st,Nt="%"+(kt+="."+Ut)+"%"))gt=st[Nt];else if(null!=gt){if(!(Ut in gt)){if(!rt)throw new dt("base intrinsic for "+tt+" exists, but the property is not available.");return}if(Qt&&xt+1>=Bt.length){var Wt=Qt(gt,Ut);gt=(nt=!!Wt)&&"get"in Wt&&!("originalValue"in Wt.get)?Wt.get:gt[Ut]}else nt=Jt(gt,Ut),gt=gt[Ut];nt&&!Lt&&(st[Nt]=gt)}}return gt}},209:(tt,rt,Bt)=>{var kt=Bt(96);tt.exports=kt.getPrototypeOf||null},203:tt=>{tt.exports="undefined"!==typeof Reflect&&Reflect.getPrototypeOf||null},200:(tt,rt,Bt)=>{var kt=Bt(203),St=Bt(209),Nt=Bt(217);tt.exports=kt?function(tt){return kt(tt)}:St?function(tt){if(!tt||"object"!==typeof tt&&"function"!==typeof tt)throw new TypeError("getProto: not an object");return St(tt)}:Nt?function(tt){return Nt(tt)}:null},185:tt=>{tt.exports=Object.getOwnPropertyDescriptor},178:(tt,rt,Bt)=>{var kt=Bt(185);if(kt)try{kt([],"length")}catch(St){kt=null}tt.exports=kt},275:(tt,rt,Bt)=>{var kt=Bt(194),St=function(){return!!kt};St.hasArrayLengthDefineBug=function(){if(!kt)return null;try{return 1!==kt([],"length",{value:1}).length}catch(tt){return!0}},tt.exports=St},198:(tt,rt,Bt)=>{var kt="undefined"!==typeof Symbol&&Symbol,St=Bt(80);tt.exports=function(){return"function"===typeof kt&&("function"===typeof Symbol&&("symbol"===typeof kt("foo")&&("symbol"===typeof Symbol("bar")&&St())))}},80:tt=>{tt.exports=function(){if("function"!==typeof Symbol||"function"!==typeof Object.getOwnPropertySymbols)return!1;if("symbol"===typeof Symbol.iterator)return!0;var tt={},rt=Symbol("test"),Bt=Object(rt);if("string"===typeof rt)return!1;if("[object Symbol]"!==Object.prototype.toString.call(rt))return!1;if("[object Symbol]"!==Object.prototype.toString.call(Bt))return!1;for(var kt in tt[rt]=42,tt)return!1;if("function"===typeof Object.keys&&0!==Object.keys(tt).length)return!1;if("function"===typeof Object.getOwnPropertyNames&&0!==Object.getOwnPropertyNames(tt).length)return!1;var St=Object.getOwnPropertySymbols(tt);if(1!==St.length||St[0]!==rt)return!1;if(!Object.prototype.propertyIsEnumerable.call(tt,rt))return!1;if("function"===typeof Object.getOwnPropertyDescriptor){var Nt=Object.getOwnPropertyDescriptor(tt,rt);if(42!==Nt.value||!0!==Nt.enumerable)return!1}return!0}},72:(tt,rt,Bt)=>{var kt=Bt(80);tt.exports=function(){return kt()&&!!Symbol.toStringTag}},254:(tt,rt,Bt)=>{var kt=Function.prototype.call,St=Object.prototype.hasOwnProperty,Nt=Bt(223);tt.exports=Nt.call(kt,St)},48:(tt,rt)=>{rt.read=function(tt,rt,Bt,kt,St){var Nt,gt,Lt=8*St-kt-1,Yt=(1<<Lt)-1,Dt=Yt>>1,dt=-7,xt=Bt?St-1:0,nt=Bt?-1:1,Ut=tt[rt+xt];for(xt+=nt,Nt=Ut&(1<<-dt)-1,Ut>>=-dt,dt+=Lt;dt>0;Nt=256*Nt+tt[rt+xt],xt+=nt,dt-=8);for(gt=Nt&(1<<-dt)-1,Nt>>=-dt,dt+=kt;dt>0;gt=256*gt+tt[rt+xt],xt+=nt,dt-=8);if(0===Nt)Nt=1-Dt;else{if(Nt===Yt)return gt?NaN:1/0*(Ut?-1:1);gt+=Math.pow(2,kt),Nt-=Dt}return(Ut?-1:1)*gt*Math.pow(2,Nt-kt)},rt.write=function(tt,rt,Bt,kt,St,Nt){var gt,Lt,Yt,Dt=8*Nt-St-1,dt=(1<<Dt)-1,xt=dt>>1,nt=23===St?Math.pow(2,-24)-Math.pow(2,-77):0,Ut=kt?0:Nt-1,Mt=kt?1:-1,it=rt<0||0===rt&&1/rt<0?1:0;for(rt=Math.abs(rt),isNaN(rt)||rt===1/0?(Lt=isNaN(rt)?1:0,gt=dt):(gt=Math.floor(Math.log(rt)/Math.LN2),rt*(Yt=Math.pow(2,-gt))<1&&(gt--,Yt*=2),(rt+=gt+xt>=1?nt/Yt:nt*Math.pow(2,1-xt))*Yt>=2&&(gt++,Yt/=2),gt+xt>=dt?(Lt=0,gt=dt):gt+xt>=1?(Lt=(rt*Yt-1)*Math.pow(2,St),gt+=xt):(Lt=rt*Math.pow(2,xt-1)*Math.pow(2,St),gt=0));St>=8;tt[Bt+Ut]=255&Lt,Ut+=Mt,Lt/=256,St-=8);for(gt=gt<<St|Lt,Dt+=St;Dt>0;tt[Bt+Ut]=255&gt,Ut+=Mt,gt/=256,Dt-=8);tt[Bt+Ut-Mt]|=128*it}},343:tt=>{"function"===typeof Object.create?tt.exports=function(tt,rt){rt&&(tt.super_=rt,tt.prototype=Object.create(rt.prototype,{constructor:{value:tt,enumerable:!1,writable:!0,configurable:!0}}))}:tt.exports=function(tt,rt){if(rt){tt.super_=rt;var Bt=function(){};Bt.prototype=rt.prototype,tt.prototype=new Bt,tt.prototype.constructor=tt}}},65:(tt,rt,Bt)=>{var kt=Bt(72)(),St=Bt(86)("Object.prototype.toString"),Nt=function(tt){return!(kt&&tt&&"object"===typeof tt&&Symbol.toStringTag in tt)&&"[object Arguments]"===St(tt)},gt=function(tt){return!!Nt(tt)||null!==tt&&"object"===typeof tt&&"number"===typeof tt.length&&tt.length>=0&&"[object Array]"!==St(tt)&&"[object Function]"===St(tt.callee)},Lt=function(){return Nt(arguments)}();Nt.isLegacyArguments=gt,tt.exports=Lt?Nt:gt},305:tt=>{var rt,Bt,kt=Function.prototype.toString,St="object"===typeof Reflect&&null!==Reflect&&Reflect.apply;if("function"===typeof St&&"function"===typeof Object.defineProperty)try{rt=Object.defineProperty({},"length",{get:function(){throw Bt}}),Bt={},St((function(){throw 42}),null,rt)}catch(Ut){Ut!==Bt&&(St=null)}else St=null;var Nt=/^\\s*class\\b/,gt=function(tt){try{var rt=kt.call(tt);return Nt.test(rt)}catch(Bt){return!1}},Lt=function(tt){try{return!gt(tt)&&(kt.call(tt),!0)}catch(rt){return!1}},Yt=Object.prototype.toString,Dt="function"===typeof Symbol&&!!Symbol.toStringTag,dt=!(0 in[,]),xt=function(){return!1};if("object"===typeof document){var nt=document.all;Yt.call(nt)===Yt.call(document.all)&&(xt=function(tt){if((dt||!tt)&&("undefined"===typeof tt||"object"===typeof tt))try{var rt=Yt.call(tt);return("[object HTMLAllCollection]"===rt||"[object HTML document.all class]"===rt||"[object HTMLCollection]"===rt||"[object Object]"===rt)&&null==tt("")}catch(Bt){}return!1})}tt.exports=St?function(tt){if(xt(tt))return!0;if(!tt)return!1;if("function"!==typeof tt&&"object"!==typeof tt)return!1;try{St(tt,null,rt)}catch(kt){if(kt!==Bt)return!1}return!gt(tt)&&Lt(tt)}:function(tt){if(xt(tt))return!0;if(!tt)return!1;if("function"!==typeof tt&&"object"!==typeof tt)return!1;if(Dt)return Lt(tt);if(gt(tt))return!1;var rt=Yt.call(tt);return!("[object Function]"!==rt&&"[object GeneratorFunction]"!==rt&&!/^\\[object HTML/.test(rt))&&Lt(tt)}},287:(tt,rt,Bt)=>{var kt,St=Object.prototype.toString,Nt=Function.prototype.toString,gt=/^\\s*(?:function)?\\*/,Lt=Bt(72)(),Yt=Object.getPrototypeOf;tt.exports=function(tt){if("function"!==typeof tt)return!1;if(gt.test(Nt.call(tt)))return!0;if(!Lt)return"[object GeneratorFunction]"===St.call(tt);if(!Yt)return!1;if("undefined"===typeof kt){var rt=function(){if(!Lt)return!1;try{return Function("return function*() {}")()}catch(tt){}}();kt=!!rt&&Yt(rt)}return Yt(tt)===kt}},326:(tt,rt,Bt)=>{var kt=Bt(290);tt.exports=function(tt){return!!kt(tt)}},144:tt=>{tt.exports=Math.abs},148:tt=>{tt.exports=Math.floor},175:tt=>{tt.exports=Number.isNaN||function(tt){return tt!==tt}},150:tt=>{tt.exports=Math.max},155:tt=>{tt.exports=Math.min},158:tt=>{tt.exports=Math.pow},165:tt=>{tt.exports=Math.round},172:(tt,rt,Bt)=>{var kt=Bt(175);tt.exports=function(tt){return kt(tt)||0===tt?tt:tt<0?-1:1}},472:tt=>{function rt(tt){if("string"!==typeof tt)throw new TypeError("Path must be a string. Received "+JSON.stringify(tt))}function Bt(tt,rt){for(var Bt,kt="",St=0,Nt=-1,gt=0,Lt=0;Lt<=tt.length;++Lt){if(Lt<tt.length)Bt=tt.charCodeAt(Lt);else{if(47===Bt)break;Bt=47}if(47===Bt){if(Nt===Lt-1||1===gt);else if(Nt!==Lt-1&&2===gt){if(kt.length<2||2!==St||46!==kt.charCodeAt(kt.length-1)||46!==kt.charCodeAt(kt.length-2))if(kt.length>2){var Yt=kt.lastIndexOf("/");if(Yt!==kt.length-1){-1===Yt?(kt="",St=0):St=(kt=kt.slice(0,Yt)).length-1-kt.lastIndexOf("/"),Nt=Lt,gt=0;continue}}else if(2===kt.length||1===kt.length){kt="",St=0,Nt=Lt,gt=0;continue}rt&&(kt.length>0?kt+="/..":kt="..",St=2)}else kt.length>0?kt+="/"+tt.slice(Nt+1,Lt):kt=tt.slice(Nt+1,Lt),St=Lt-Nt-1;Nt=Lt,gt=0}else 46===Bt&&-1!==gt?++gt:gt=-1}return kt}var kt={resolve:function(){for(var tt,kt="",St=!1,Nt=arguments.length-1;Nt>=-1&&!St;Nt--){var gt;Nt>=0?gt=arguments[Nt]:(void 0===tt&&(tt=process.cwd()),gt=tt),rt(gt),0!==gt.length&&(kt=gt+"/"+kt,St=47===gt.charCodeAt(0))}return kt=Bt(kt,!St),St?kt.length>0?"/"+kt:"/":kt.length>0?kt:"."},normalize:function(tt){if(rt(tt),0===tt.length)return".";var kt=47===tt.charCodeAt(0),St=47===tt.charCodeAt(tt.length-1);return 0!==(tt=Bt(tt,!kt)).length||kt||(tt="."),tt.length>0&&St&&(tt+="/"),kt?"/"+tt:tt},isAbsolute:function(tt){return rt(tt),tt.length>0&&47===tt.charCodeAt(0)},join:function(){if(0===arguments.length)return".";for(var tt,Bt=0;Bt<arguments.length;++Bt){var St=arguments[Bt];rt(St),St.length>0&&(void 0===tt?tt=St:tt+="/"+St)}return void 0===tt?".":kt.normalize(tt)},relative:function(tt,Bt){if(rt(tt),rt(Bt),tt===Bt)return"";if((tt=kt.resolve(tt))===(Bt=kt.resolve(Bt)))return"";for(var St=1;St<tt.length&&47===tt.charCodeAt(St);++St);for(var Nt=tt.length,gt=Nt-St,Lt=1;Lt<Bt.length&&47===Bt.charCodeAt(Lt);++Lt);for(var Yt=Bt.length-Lt,Dt=gt<Yt?gt:Yt,dt=-1,xt=0;xt<=Dt;++xt){if(xt===Dt){if(Yt>Dt){if(47===Bt.charCodeAt(Lt+xt))return Bt.slice(Lt+xt+1);if(0===xt)return Bt.slice(Lt+xt)}else gt>Dt&&(47===tt.charCodeAt(St+xt)?dt=xt:0===xt&&(dt=0));break}var nt=tt.charCodeAt(St+xt);if(nt!==Bt.charCodeAt(Lt+xt))break;47===nt&&(dt=xt)}var Ut="";for(xt=St+dt+1;xt<=Nt;++xt)xt!==Nt&&47!==tt.charCodeAt(xt)||(0===Ut.length?Ut+="..":Ut+="/..");return Ut.length>0?Ut+Bt.slice(Lt+dt):(Lt+=dt,47===Bt.charCodeAt(Lt)&&++Lt,Bt.slice(Lt))},_makeLong:function(tt){return tt},dirname:function(tt){if(rt(tt),0===tt.length)return".";for(var Bt=tt.charCodeAt(0),kt=47===Bt,St=-1,Nt=!0,gt=tt.length-1;gt>=1;--gt)if(47===(Bt=tt.charCodeAt(gt))){if(!Nt){St=gt;break}}else Nt=!1;return-1===St?kt?"/":".":kt&&1===St?"//":tt.slice(0,St)},basename:function(tt,Bt){if(void 0!==Bt&&"string"!==typeof Bt)throw new TypeError(\'"ext" argument must be a string\');rt(tt);var kt,St=0,Nt=-1,gt=!0;if(void 0!==Bt&&Bt.length>0&&Bt.length<=tt.length){if(Bt.length===tt.length&&Bt===tt)return"";var Lt=Bt.length-1,Yt=-1;for(kt=tt.length-1;kt>=0;--kt){var Dt=tt.charCodeAt(kt);if(47===Dt){if(!gt){St=kt+1;break}}else-1===Yt&&(gt=!1,Yt=kt+1),Lt>=0&&(Dt===Bt.charCodeAt(Lt)?-1===--Lt&&(Nt=kt):(Lt=-1,Nt=Yt))}return St===Nt?Nt=Yt:-1===Nt&&(Nt=tt.length),tt.slice(St,Nt)}for(kt=tt.length-1;kt>=0;--kt)if(47===tt.charCodeAt(kt)){if(!gt){St=kt+1;break}}else-1===Nt&&(gt=!1,Nt=kt+1);return-1===Nt?"":tt.slice(St,Nt)},extname:function(tt){rt(tt);for(var Bt=-1,kt=0,St=-1,Nt=!0,gt=0,Lt=tt.length-1;Lt>=0;--Lt){var Yt=tt.charCodeAt(Lt);if(47!==Yt)-1===St&&(Nt=!1,St=Lt+1),46===Yt?-1===Bt?Bt=Lt:1!==gt&&(gt=1):-1!==Bt&&(gt=-1);else if(!Nt){kt=Lt+1;break}}return-1===Bt||-1===St||0===gt||1===gt&&Bt===St-1&&Bt===kt+1?"":tt.slice(Bt,St)},format:function(tt){if(null===tt||"object"!==typeof tt)throw new TypeError(\'The "pathObject" argument must be of type Object. Received type \'+typeof tt);return function(tt,rt){var Bt=rt.dir||rt.root,kt=rt.base||(rt.name||"")+(rt.ext||"");return Bt?Bt===rt.root?Bt+kt:Bt+tt+kt:kt}("/",tt)},parse:function(tt){rt(tt);var Bt={root:"",dir:"",base:"",ext:"",name:""};if(0===tt.length)return Bt;var kt,St=tt.charCodeAt(0),Nt=47===St;Nt?(Bt.root="/",kt=1):kt=0;for(var gt=-1,Lt=0,Yt=-1,Dt=!0,dt=tt.length-1,xt=0;dt>=kt;--dt)if(47!==(St=tt.charCodeAt(dt)))-1===Yt&&(Dt=!1,Yt=dt+1),46===St?-1===gt?gt=dt:1!==xt&&(xt=1):-1!==gt&&(xt=-1);else if(!Dt){Lt=dt+1;break}return-1===gt||-1===Yt||0===xt||1===xt&&gt===Yt-1&&gt===Lt+1?-1!==Yt&&(Bt.base=Bt.name=0===Lt&&Nt?tt.slice(1,Yt):tt.slice(Lt,Yt)):(0===Lt&&Nt?(Bt.name=tt.slice(1,gt),Bt.base=tt.slice(1,Yt)):(Bt.name=tt.slice(Lt,gt),Bt.base=tt.slice(Lt,Yt)),Bt.ext=tt.slice(gt,Yt)),Lt>0?Bt.dir=tt.slice(0,Lt-1):Nt&&(Bt.dir="/"),Bt},sep:"/",delimiter:":",win32:null,posix:null};kt.posix=kt,tt.exports=kt},313:tt=>{tt.exports=["Float16Array","Float32Array","Float64Array","Int8Array","Int16Array","Int32Array","Uint8Array","Uint8ClampedArray","Uint16Array","Uint32Array","BigInt64Array","BigUint64Array"]},396:tt=>{var rt={};function Bt(tt,Bt,kt){kt||(kt=Error);var St=function(tt){var rt,kt;function St(rt,kt,St){return tt.call(this,function(tt,rt,kt){return"string"===typeof Bt?Bt:Bt(tt,rt,kt)}(rt,kt,St))||this}return kt=tt,(rt=St).prototype=Object.create(kt.prototype),rt.prototype.constructor=rt,rt.__proto__=kt,St}(kt);St.prototype.name=kt.name,St.prototype.code=tt,rt[tt]=St}function kt(tt,rt){if(Array.isArray(tt)){var Bt=tt.length;return tt=tt.map((function(tt){return String(tt)})),Bt>2?"one of ".concat(rt," ").concat(tt.slice(0,Bt-1).join(", "),", or ")+tt[Bt-1]:2===Bt?"one of ".concat(rt," ").concat(tt[0]," or ").concat(tt[1]):"of ".concat(rt," ").concat(tt[0])}return"of ".concat(rt," ").concat(String(tt))}Bt("ERR_INVALID_OPT_VALUE",(function(tt,rt){return\'The value "\'+rt+\'" is invalid for option "\'+tt+\'"\'}),TypeError),Bt("ERR_INVALID_ARG_TYPE",(function(tt,rt,Bt){var St,Nt,gt,Lt;if("string"===typeof rt&&(Nt="not ",rt.substr(!gt||gt<0?0:+gt,Nt.length)===Nt)?(St="must not be",rt=rt.replace(/^not /,"")):St="must be",function(tt,rt,Bt){return(void 0===Bt||Bt>tt.length)&&(Bt=tt.length),tt.substring(Bt-rt.length,Bt)===rt}(tt," argument"))Lt="The ".concat(tt," ").concat(St," ").concat(kt(rt,"type"));else{var Yt=function(tt,rt,Bt){return"number"!==typeof Bt&&(Bt=0),!(Bt+rt.length>tt.length)&&-1!==tt.indexOf(rt,Bt)}(tt,".")?"property":"argument";Lt=\'The "\'.concat(tt,\'" \').concat(Yt," ").concat(St," ").concat(kt(rt,"type"))}return Lt+=". Received type ".concat(typeof Bt)}),TypeError),Bt("ERR_STREAM_PUSH_AFTER_EOF","stream.push() after EOF"),Bt("ERR_METHOD_NOT_IMPLEMENTED",(function(tt){return"The "+tt+" method is not implemented"})),Bt("ERR_STREAM_PREMATURE_CLOSE","Premature close"),Bt("ERR_STREAM_DESTROYED",(function(tt){return"Cannot call "+tt+" after a stream was destroyed"})),Bt("ERR_MULTIPLE_CALLBACK","Callback called multiple times"),Bt("ERR_STREAM_CANNOT_PIPE","Cannot pipe, not readable"),Bt("ERR_STREAM_WRITE_AFTER_END","write after end"),Bt("ERR_STREAM_NULL_VALUES","May not write null values to stream",TypeError),Bt("ERR_UNKNOWN_ENCODING",(function(tt){return"Unknown encoding: "+tt}),TypeError),Bt("ERR_STREAM_UNSHIFT_AFTER_END_EVENT","stream.unshift() after end event"),tt.exports.b=rt},400:(tt,rt,Bt)=>{var kt=Object.keys||function(tt){var rt=[];for(var Bt in tt)rt.push(Bt);return rt};tt.exports=Dt;var St=Bt(360),Nt=Bt(408);Bt(343)(Dt,St);for(var gt=kt(Nt.prototype),Lt=0;Lt<gt.length;Lt++){var Yt=gt[Lt];Dt.prototype[Yt]||(Dt.prototype[Yt]=Nt.prototype[Yt])}function Dt(tt){if(!(this instanceof Dt))return new Dt(tt);St.call(this,tt),Nt.call(this,tt),this.allowHalfOpen=!0,tt&&(!1===tt.readable&&(this.readable=!1),!1===tt.writable&&(this.writable=!1),!1===tt.allowHalfOpen&&(this.allowHalfOpen=!1,this.once("end",dt)))}function dt(){this._writableState.ended||process.nextTick(xt,this)}function xt(tt){tt.end()}Object.defineProperty(Dt.prototype,"writableHighWaterMark",{enumerable:!1,get:function(){return this._writableState.highWaterMark}}),Object.defineProperty(Dt.prototype,"writableBuffer",{enumerable:!1,get:function(){return this._writableState&&this._writableState.getBuffer()}}),Object.defineProperty(Dt.prototype,"writableLength",{enumerable:!1,get:function(){return this._writableState.length}}),Object.defineProperty(Dt.prototype,"destroyed",{enumerable:!1,get:function(){return void 0!==this._readableState&&void 0!==this._writableState&&(this._readableState.destroyed&&this._writableState.destroyed)},set:function(tt){void 0!==this._readableState&&void 0!==this._writableState&&(this._readableState.destroyed=tt,this._writableState.destroyed=tt)}})},449:(tt,rt,Bt)=>{tt.exports=St;var kt=Bt(444);function St(tt){if(!(this instanceof St))return new St(tt);kt.call(this,tt)}Bt(343)(St,kt),St.prototype._transform=function(tt,rt,Bt){Bt(null,tt)}},360:(tt,rt,Bt)=>{var kt;tt.exports=Ot,Ot.ReadableState=ht;Bt(352).EventEmitter;var St=function(tt,rt){return tt.listeners(rt).length},Nt=Bt(364),gt=Bt(35).Cx,Lt=Bt.g.Uint8Array||function(){};var Yt,Dt=Bt(372);Yt=Dt&&Dt.debuglog?Dt.debuglog("stream"):function(){};var dt,xt,nt,Ut=Bt(376),Mt=Bt(381),it=Bt(387).getHighWaterMark,Wt=Bt(396).b,ft=Wt.ERR_INVALID_ARG_TYPE,Kt=Wt.ERR_STREAM_PUSH_AFTER_EOF,Zt=Wt.ERR_METHOD_NOT_IMPLEMENTED,Xt=Wt.ERR_STREAM_UNSHIFT_AFTER_END_EVENT;Bt(343)(Ot,Nt);var Qt=Mt.errorOrDestroy,wt=["error","close","destroy","pause","resume"];function ht(tt,rt,St){kt=kt||Bt(400),tt=tt||{},"boolean"!==typeof St&&(St=rt instanceof kt),this.objectMode=!!tt.objectMode,St&&(this.objectMode=this.objectMode||!!tt.readableObjectMode),this.highWaterMark=it(this,tt,"readableHighWaterMark",St),this.buffer=new Ut,this.length=0,this.pipes=null,this.pipesCount=0,this.flowing=null,this.ended=!1,this.endEmitted=!1,this.reading=!1,this.sync=!0,this.needReadable=!1,this.emittedReadable=!1,this.readableListening=!1,this.resumeScheduled=!1,this.paused=!0,this.emitClose=!1!==tt.emitClose,this.autoDestroy=!!tt.autoDestroy,this.destroyed=!1,this.defaultEncoding=tt.defaultEncoding||"utf8",this.awaitDrain=0,this.readingMore=!1,this.Ax=null,this.encoding=null,tt.encoding&&(dt||(dt=Bt(426).b),this.Ax=new dt(tt.encoding),this.encoding=tt.encoding)}function Ot(tt){if(kt=kt||Bt(400),!(this instanceof Ot))return new Ot(tt);var rt=this instanceof kt;this._readableState=new ht(tt,this,rt),this.readable=!0,tt&&("function"===typeof tt.read&&(this._read=tt.read),"function"===typeof tt.destroy&&(this._destroy=tt.destroy)),Nt.call(this)}function jt(tt,rt,Bt,kt,St){Yt("readableAddChunk",rt);var Nt,Dt=tt._readableState;if(null===rt)Dt.reading=!1,function(tt,rt){if(Yt("onEofChunk"),rt.ended)return;if(rt.Ax){var Bt=rt.Ax.end();Bt&&Bt.length&&(rt.buffer.push(Bt),rt.length+=rt.objectMode?1:Bt.length)}rt.ended=!0,rt.sync?mt(tt):(rt.needReadable=!1,rt.emittedReadable||(rt.emittedReadable=!0,yt(tt)))}(tt,Dt);else if(St||(Nt=function(tt,rt){var Bt;kt=rt,gt.isBuffer(kt)||kt instanceof Lt||"string"===typeof rt||void 0===rt||tt.objectMode||(Bt=new ft("chunk",["string","Cx","Uint8Array"],rt));var kt;return Bt}(Dt,rt)),Nt)Qt(tt,Nt);else if(Dt.objectMode||rt&&rt.length>0)if("string"===typeof rt||Dt.objectMode||Object.getPrototypeOf(rt)===gt.prototype||(rt=function(tt){return gt.from(tt)}(rt)),kt)Dt.endEmitted?Qt(tt,new Xt):Pt(tt,Dt,rt,!0);else if(Dt.ended)Qt(tt,new Kt);else{if(Dt.destroyed)return!1;Dt.reading=!1,Dt.Ax&&!Bt?(rt=Dt.Ax.write(rt),Dt.objectMode||0!==rt.length?Pt(tt,Dt,rt,!1):Ft(tt,Dt)):Pt(tt,Dt,rt,!1)}else kt||(Dt.reading=!1,Ft(tt,Dt));return!Dt.ended&&(Dt.length<Dt.highWaterMark||0===Dt.length)}function Pt(tt,rt,Bt,kt){rt.flowing&&0===rt.length&&!rt.sync?(rt.awaitDrain=0,tt.emit("data",Bt)):(rt.length+=rt.objectMode?1:Bt.length,kt?rt.buffer.unshift(Bt):rt.buffer.push(Bt),rt.needReadable&&mt(tt)),Ft(tt,rt)}Object.defineProperty(Ot.prototype,"destroyed",{enumerable:!1,get:function(){return void 0!==this._readableState&&this._readableState.destroyed},set:function(tt){this._readableState&&(this._readableState.destroyed=tt)}}),Ot.prototype.destroy=Mt.destroy,Ot.prototype._undestroy=Mt.undestroy,Ot.prototype._destroy=function(tt,rt){rt(tt)},Ot.prototype.push=function(tt,rt){var Bt,kt=this._readableState;return kt.objectMode?Bt=!0:"string"===typeof tt&&((rt=rt||kt.defaultEncoding)!==kt.encoding&&(tt=gt.from(tt,rt),rt=""),Bt=!0),jt(this,tt,rt,!1,Bt)},Ot.prototype.unshift=function(tt){return jt(this,tt,null,!0,!1)},Ot.prototype.isPaused=function(){return!1===this._readableState.flowing},Ot.prototype.setEncoding=function(tt){dt||(dt=Bt(426).b);var rt=new dt(tt);this._readableState.Ax=rt,this._readableState.encoding=this._readableState.Ax.encoding;for(var kt=this._readableState.buffer.head,St="";null!==kt;)St+=rt.write(kt.data),kt=kt.next;return this._readableState.buffer.clear(),""!==St&&this._readableState.buffer.push(St),this._readableState.length=St.length,this};var ct=1073741824;function bt(tt,rt){return tt<=0||0===rt.length&&rt.ended?0:rt.objectMode?1:tt!==tt?rt.flowing&&rt.length?rt.buffer.head.data.length:rt.length:(tt>rt.highWaterMark&&(rt.highWaterMark=function(tt){return tt>=ct?tt=ct:(tt--,tt|=tt>>>1,tt|=tt>>>2,tt|=tt>>>4,tt|=tt>>>8,tt|=tt>>>16,tt++),tt}(tt)),tt<=rt.length?tt:rt.ended?rt.length:(rt.needReadable=!0,0))}function mt(tt){var rt=tt._readableState;Yt("emitReadable",rt.needReadable,rt.emittedReadable),rt.needReadable=!1,rt.emittedReadable||(Yt("emitReadable",rt.flowing),rt.emittedReadable=!0,process.nextTick(yt,tt))}function yt(tt){var rt=tt._readableState;Yt("emitReadable_",rt.destroyed,rt.length,rt.ended),rt.destroyed||!rt.length&&!rt.ended||(tt.emit("readable"),rt.emittedReadable=!1),rt.needReadable=!rt.flowing&&!rt.ended&&rt.length<=rt.highWaterMark,Tt(tt)}function Ft(tt,rt){rt.readingMore||(rt.readingMore=!0,process.nextTick(pt,tt,rt))}function pt(tt,rt){for(;!rt.reading&&!rt.ended&&(rt.length<rt.highWaterMark||rt.flowing&&0===rt.length);){var Bt=rt.length;if(Yt("maybeReadMore read 0"),tt.read(0),Bt===rt.length)break}rt.readingMore=!1}function st(tt){var rt=tt._readableState;rt.readableListening=tt.listenerCount("readable")>0,rt.resumeScheduled&&!rt.paused?rt.flowing=!0:tt.listenerCount("data")>0&&tt.resume()}function Ct(tt){Yt("readable nexttick read 0"),tt.read(0)}function Vt(tt,rt){Yt("resume",rt.reading),rt.reading||tt.read(0),rt.resumeScheduled=!1,tt.emit("resume"),Tt(tt),rt.flowing&&!rt.reading&&tt.read(0)}function Tt(tt){var rt=tt._readableState;for(Yt("flow",rt.flowing);rt.flowing&&null!==tt.read(););}function ut(tt,rt){return 0===rt.length?null:(rt.objectMode?Bt=rt.buffer.shift():!tt||tt>=rt.length?(Bt=rt.Ax?rt.buffer.join(""):1===rt.buffer.length?rt.buffer.first():rt.buffer.concat(rt.length),rt.buffer.clear()):Bt=rt.buffer.consume(tt,rt.Ax),Bt);var Bt}function Jt(tt){var rt=tt._readableState;Yt("endReadable",rt.endEmitted),rt.endEmitted||(rt.ended=!0,process.nextTick(At,rt,tt))}function At(tt,rt){if(Yt("endReadableNT",tt.endEmitted,tt.length),!tt.endEmitted&&0===tt.length&&(tt.endEmitted=!0,rt.readable=!1,rt.emit("end"),tt.autoDestroy)){var Bt=rt._writableState;(!Bt||Bt.autoDestroy&&Bt.finished)&&rt.destroy()}}function qt(tt,rt){for(var Bt=0,kt=tt.length;Bt<kt;Bt++)if(tt[Bt]===rt)return Bt;return-1}Ot.prototype.read=function(tt){Yt("read",tt),tt=parseInt(tt,10);var rt=this._readableState,Bt=tt;if(0!==tt&&(rt.emittedReadable=!1),0===tt&&rt.needReadable&&((0!==rt.highWaterMark?rt.length>=rt.highWaterMark:rt.length>0)||rt.ended))return Yt("read: emitReadable",rt.length,rt.ended),0===rt.length&&rt.ended?Jt(this):mt(this),null;if(0===(tt=bt(tt,rt))&&rt.ended)return 0===rt.length&&Jt(this),null;var kt,St=rt.needReadable;return Yt("need readable",St),(0===rt.length||rt.length-tt<rt.highWaterMark)&&Yt("length less than watermark",St=!0),rt.ended||rt.reading?Yt("reading or ended",St=!1):St&&(Yt("do read"),rt.reading=!0,rt.sync=!0,0===rt.length&&(rt.needReadable=!0),this._read(rt.highWaterMark),rt.sync=!1,rt.reading||(tt=bt(Bt,rt))),null===(kt=tt>0?ut(tt,rt):null)?(rt.needReadable=rt.length<=rt.highWaterMark,tt=0):(rt.length-=tt,rt.awaitDrain=0),0===rt.length&&(rt.ended||(rt.needReadable=!0),Bt!==tt&&rt.ended&&Jt(this)),null!==kt&&this.emit("data",kt),kt},Ot.prototype._read=function(tt){Qt(this,new Zt("_read()"))},Ot.prototype.pipe=function(tt,rt){var Bt=this,kt=this._readableState;switch(kt.pipesCount){case 0:kt.pipes=tt;break;case 1:kt.pipes=[kt.pipes,tt];break;default:kt.pipes.push(tt)}kt.pipesCount+=1,Yt("pipe count=%d opts=%j",kt.pipesCount,rt);var Nt=(!rt||!1!==rt.end)&&tt!==process.stdout&&tt!==process.stderr?Lt:it;function gt(rt,St){Yt("onunpipe"),rt===Bt&&St&&!1===St.hasUnpiped&&(St.hasUnpiped=!0,Yt("cleanup"),tt.removeListener("close",Ut),tt.removeListener("finish",Mt),tt.removeListener("drain",Dt),tt.removeListener("error",nt),tt.removeListener("unpipe",gt),Bt.removeListener("end",Lt),Bt.removeListener("end",it),Bt.removeListener("data",xt),dt=!0,!kt.awaitDrain||tt._writableState&&!tt._writableState.needDrain||Dt())}function Lt(){Yt("onend"),tt.end()}kt.endEmitted?process.nextTick(Nt):Bt.once("end",Nt),tt.on("unpipe",gt);var Dt=function(tt){return function(){var rt=tt._readableState;Yt("pipeOnDrain",rt.awaitDrain),rt.awaitDrain&&rt.awaitDrain--,0===rt.awaitDrain&&St(tt,"data")&&(rt.flowing=!0,Tt(tt))}}(Bt);tt.on("drain",Dt);var dt=!1;function xt(rt){Yt("ondata");var St=tt.write(rt);Yt("dest.write",St),!1===St&&((1===kt.pipesCount&&kt.pipes===tt||kt.pipesCount>1&&-1!==qt(kt.pipes,tt))&&!dt&&(Yt("false write response, pause",kt.awaitDrain),kt.awaitDrain++),Bt.pause())}function nt(rt){Yt("onerror",rt),it(),tt.removeListener("error",nt),0===St(tt,"error")&&Qt(tt,rt)}function Ut(){tt.removeListener("finish",Mt),it()}function Mt(){Yt("onfinish"),tt.removeListener("close",Ut),it()}function it(){Yt("unpipe"),Bt.unpipe(tt)}return Bt.on("data",xt),function(tt,rt,Bt){if("function"===typeof tt.prependListener)return tt.prependListener(rt,Bt);tt._events&&tt._events[rt]?Array.isArray(tt._events[rt])?tt._events[rt].unshift(Bt):tt._events[rt]=[Bt,tt._events[rt]]:tt.on(rt,Bt)}(tt,"error",nt),tt.once("close",Ut),tt.once("finish",Mt),tt.emit("pipe",Bt),kt.flowing||(Yt("pipe resume"),Bt.resume()),tt},Ot.prototype.unpipe=function(tt){var rt=this._readableState,Bt={hasUnpiped:!1};if(0===rt.pipesCount)return this;if(1===rt.pipesCount)return tt&&tt!==rt.pipes||(tt||(tt=rt.pipes),rt.pipes=null,rt.pipesCount=0,rt.flowing=!1,tt&&tt.emit("unpipe",this,Bt)),this;if(!tt){var kt=rt.pipes,St=rt.pipesCount;rt.pipes=null,rt.pipesCount=0,rt.flowing=!1;for(var Nt=0;Nt<St;Nt++)kt[Nt].emit("unpipe",this,{hasUnpiped:!1});return this}var gt=qt(rt.pipes,tt);return-1===gt||(rt.pipes.splice(gt,1),rt.pipesCount-=1,1===rt.pipesCount&&(rt.pipes=rt.pipes[0]),tt.emit("unpipe",this,Bt)),this},Ot.prototype.on=function(tt,rt){var Bt=Nt.prototype.on.call(this,tt,rt),kt=this._readableState;return"data"===tt?(kt.readableListening=this.listenerCount("readable")>0,!1!==kt.flowing&&this.resume()):"readable"===tt&&(kt.endEmitted||kt.readableListening||(kt.readableListening=kt.needReadable=!0,kt.flowing=!1,kt.emittedReadable=!1,Yt("on readable",kt.length,kt.reading),kt.length?mt(this):kt.reading||process.nextTick(Ct,this))),Bt},Ot.prototype.addListener=Ot.prototype.on,Ot.prototype.removeListener=function(tt,rt){var Bt=Nt.prototype.removeListener.call(this,tt,rt);return"readable"===tt&&process.nextTick(st,this),Bt},Ot.prototype.Zn=function(tt){var rt=Nt.prototype.Zn.apply(this,arguments);return"readable"!==tt&&void 0!==tt||process.nextTick(st,this),rt},Ot.prototype.resume=function(){var tt=this._readableState;return tt.flowing||(Yt("resume"),tt.flowing=!tt.readableListening,function(tt,rt){rt.resumeScheduled||(rt.resumeScheduled=!0,process.nextTick(Vt,tt,rt))}(this,tt)),tt.paused=!1,this},Ot.prototype.pause=function(){return Yt("call pause flowing=%j",this._readableState.flowing),!1!==this._readableState.flowing&&(Yt("pause"),this._readableState.flowing=!1,this.emit("pause")),this._readableState.paused=!0,this},Ot.prototype.wrap=function(tt){var rt=this,Bt=this._readableState,kt=!1;for(var St in tt.on("end",(function(){if(Yt("wrapped end"),Bt.Ax&&!Bt.ended){var tt=Bt.Ax.end();tt&&tt.length&&rt.push(tt)}rt.push(null)})),tt.on("data",(function(St){(Yt("wrapped data"),Bt.Ax&&(St=Bt.Ax.write(St)),!Bt.objectMode||null!==St&&void 0!==St)&&((Bt.objectMode||St&&St.length)&&(rt.push(St)||(kt=!0,tt.pause())))})),tt)void 0===this[St]&&"function"===typeof tt[St]&&(this[St]=function(rt){return function(){return tt[rt].apply(tt,arguments)}}(St));for(var Nt=0;Nt<wt.length;Nt++)tt.on(wt[Nt],this.emit.bind(this,wt[Nt]));return this._read=function(rt){Yt("wrapped _read",rt),kt&&(kt=!1,tt.resume())},this},"function"===typeof Symbol&&(Ot.prototype[Symbol.asyncIterator]=function(){return void 0===xt&&(xt=Bt(432)),xt(this)}),Object.defineProperty(Ot.prototype,"readableHighWaterMark",{enumerable:!1,get:function(){return this._readableState.highWaterMark}}),Object.defineProperty(Ot.prototype,"readableBuffer",{enumerable:!1,get:function(){return this._readableState&&this._readableState.buffer}}),Object.defineProperty(Ot.prototype,"readableFlowing",{enumerable:!1,get:function(){return this._readableState.flowing},set:function(tt){this._readableState&&(this._readableState.flowing=tt)}}),Ot._fromList=ut,Object.defineProperty(Ot.prototype,"readableLength",{enumerable:!1,get:function(){return this._readableState.length}}),"function"===typeof Symbol&&(Ot.from=function(tt,rt){return void 0===nt&&(nt=Bt(442)),nt(Ot,tt,rt)})},444:(tt,rt,Bt)=>{tt.exports=dt;var kt=Bt(396).b,St=kt.ERR_METHOD_NOT_IMPLEMENTED,Nt=kt.ERR_MULTIPLE_CALLBACK,gt=kt.ERR_TRANSFORM_ALREADY_TRANSFORMING,Lt=kt.ERR_TRANSFORM_WITH_LENGTH_0,Yt=Bt(400);function Dt(tt,rt){var Bt=this._transformState;Bt.transforming=!1;var kt=Bt.writecb;if(null===kt)return this.emit("error",new Nt);Bt.writechunk=null,Bt.writecb=null,null!=rt&&this.push(rt),kt(tt);var St=this._readableState;St.reading=!1,(St.needReadable||St.length<St.highWaterMark)&&this._read(St.highWaterMark)}function dt(tt){if(!(this instanceof dt))return new dt(tt);Yt.call(this,tt),this._transformState={afterTransform:Dt.bind(this),needTransform:!1,transforming:!1,writecb:null,writechunk:null,writeencoding:null},this._readableState.needReadable=!0,this._readableState.sync=!1,tt&&("function"===typeof tt.transform&&(this._transform=tt.transform),"function"===typeof tt.flush&&(this._flush=tt.flush)),this.on("prefinish",xt)}function xt(){var tt=this;"function"!==typeof this._flush||this._readableState.destroyed?nt(this,null,null):this._flush((function(rt,Bt){nt(tt,rt,Bt)}))}function nt(tt,rt,Bt){if(rt)return tt.emit("error",rt);if(null!=Bt&&tt.push(Bt),tt._writableState.length)throw new Lt;if(tt._transformState.transforming)throw new gt;return tt.push(null)}Bt(343)(dt,Yt),dt.prototype.push=function(tt,rt){return this._transformState.needTransform=!1,Yt.prototype.push.call(this,tt,rt)},dt.prototype._transform=function(tt,rt,Bt){Bt(new St("_transform()"))},dt.prototype._write=function(tt,rt,Bt){var kt=this._transformState;if(kt.writecb=Bt,kt.writechunk=tt,kt.writeencoding=rt,!kt.transforming){var St=this._readableState;(kt.needTransform||St.needReadable||St.length<St.highWaterMark)&&this._read(St.highWaterMark)}},dt.prototype._read=function(tt){var rt=this._transformState;null===rt.writechunk||rt.transforming?rt.needTransform=!0:(rt.transforming=!0,this._transform(rt.writechunk,rt.writeencoding,rt.afterTransform))},dt.prototype._destroy=function(tt,rt){Yt.prototype._destroy.call(this,tt,(function(tt){rt(tt)}))}},408:(tt,rt,Bt)=>{function kt(tt){var rt=this;this.next=null,this.entry=null,this.finish=function(){!function(tt,rt,Bt){var kt=tt.entry;tt.entry=null;for(;kt;){var St=kt.callback;rt.pendingcb--,St(Bt),kt=kt.next}rt.corkedRequestsFree.next=tt}(rt,tt)}}var St;tt.exports=Ot,Ot.WritableState=ht;var Nt={deprecate:Bt(417)},gt=Bt(364),Lt=Bt(35).Cx,Yt=Bt.g.Uint8Array||function(){};var Dt,dt=Bt(381),xt=Bt(387).getHighWaterMark,nt=Bt(396).b,Ut=nt.ERR_INVALID_ARG_TYPE,Mt=nt.ERR_METHOD_NOT_IMPLEMENTED,it=nt.ERR_MULTIPLE_CALLBACK,Wt=nt.ERR_STREAM_CANNOT_PIPE,ft=nt.ERR_STREAM_DESTROYED,Kt=nt.ERR_STREAM_NULL_VALUES,Zt=nt.ERR_STREAM_WRITE_AFTER_END,Xt=nt.ERR_UNKNOWN_ENCODING,Qt=dt.errorOrDestroy;function wt(){}function ht(tt,rt,Nt){St=St||Bt(400),tt=tt||{},"boolean"!==typeof Nt&&(Nt=rt instanceof St),this.objectMode=!!tt.objectMode,Nt&&(this.objectMode=this.objectMode||!!tt.writableObjectMode),this.highWaterMark=xt(this,tt,"writableHighWaterMark",Nt),this.finalCalled=!1,this.needDrain=!1,this.ending=!1,this.ended=!1,this.finished=!1,this.destroyed=!1;var gt=!1===tt.decodeStrings;this.decodeStrings=!gt,this.defaultEncoding=tt.defaultEncoding||"utf8",this.length=0,this.writing=!1,this.corked=0,this.sync=!0,this.bufferProcessing=!1,this.onwrite=function(tt){!function(tt,rt){var Bt=tt._writableState,kt=Bt.sync,St=Bt.writecb;if("function"!==typeof St)throw new it;if(function(tt){tt.writing=!1,tt.writecb=null,tt.length-=tt.writelen,tt.writelen=0}(Bt),rt)!function(tt,rt,Bt,kt,St){--rt.pendingcb,Bt?(process.nextTick(St,kt),process.nextTick(yt,tt,rt),tt._writableState.errorEmitted=!0,Qt(tt,kt)):(St(kt),tt._writableState.errorEmitted=!0,Qt(tt,kt),yt(tt,rt))}(tt,Bt,kt,rt,St);else{var Nt=bt(Bt)||tt.destroyed;Nt||Bt.corked||Bt.bufferProcessing||!Bt.bufferedRequest||ct(tt,Bt),kt?process.nextTick(Pt,tt,Bt,Nt,St):Pt(tt,Bt,Nt,St)}}(rt,tt)},this.writecb=null,this.writelen=0,this.bufferedRequest=null,this.lastBufferedRequest=null,this.pendingcb=0,this.prefinished=!1,this.errorEmitted=!1,this.emitClose=!1!==tt.emitClose,this.autoDestroy=!!tt.autoDestroy,this.bufferedRequestCount=0,this.corkedRequestsFree=new kt(this)}function Ot(tt){var rt=this instanceof(St=St||Bt(400));if(!rt&&!Dt.call(Ot,this))return new Ot(tt);this._writableState=new ht(tt,this,rt),this.writable=!0,tt&&("function"===typeof tt.write&&(this._write=tt.write),"function"===typeof tt.writev&&(this._writev=tt.writev),"function"===typeof tt.destroy&&(this._destroy=tt.destroy),"function"===typeof tt.final&&(this._final=tt.final)),gt.call(this)}function jt(tt,rt,Bt,kt,St,Nt,gt){rt.writelen=kt,rt.writecb=gt,rt.writing=!0,rt.sync=!0,rt.destroyed?rt.onwrite(new ft("write")):Bt?tt._writev(St,rt.onwrite):tt._write(St,Nt,rt.onwrite),rt.sync=!1}function Pt(tt,rt,Bt,kt){Bt||function(tt,rt){0===rt.length&&rt.needDrain&&(rt.needDrain=!1,tt.emit("drain"))}(tt,rt),rt.pendingcb--,kt(),yt(tt,rt)}function ct(tt,rt){rt.bufferProcessing=!0;var Bt=rt.bufferedRequest;if(tt._writev&&Bt&&Bt.next){var St=rt.bufferedRequestCount,Nt=new Array(St),gt=rt.corkedRequestsFree;gt.entry=Bt;for(var Lt=0,Yt=!0;Bt;)Nt[Lt]=Bt,Bt.isBuf||(Yt=!1),Bt=Bt.next,Lt+=1;Nt.allBuffers=Yt,jt(tt,rt,!0,rt.length,Nt,"",gt.finish),rt.pendingcb++,rt.lastBufferedRequest=null,gt.next?(rt.corkedRequestsFree=gt.next,gt.next=null):rt.corkedRequestsFree=new kt(rt),rt.bufferedRequestCount=0}else{for(;Bt;){var Dt=Bt.chunk,dt=Bt.encoding,xt=Bt.callback;if(jt(tt,rt,!1,rt.objectMode?1:Dt.length,Dt,dt,xt),Bt=Bt.next,rt.bufferedRequestCount--,rt.writing)break}null===Bt&&(rt.lastBufferedRequest=null)}rt.bufferedRequest=Bt,rt.bufferProcessing=!1}function bt(tt){return tt.ending&&0===tt.length&&null===tt.bufferedRequest&&!tt.finished&&!tt.writing}function mt(tt,rt){tt._final((function(Bt){rt.pendingcb--,Bt&&Qt(tt,Bt),rt.prefinished=!0,tt.emit("prefinish"),yt(tt,rt)}))}function yt(tt,rt){var Bt=bt(rt);if(Bt&&(function(tt,rt){rt.prefinished||rt.finalCalled||("function"!==typeof tt._final||rt.destroyed?(rt.prefinished=!0,tt.emit("prefinish")):(rt.pendingcb++,rt.finalCalled=!0,process.nextTick(mt,tt,rt)))}(tt,rt),0===rt.pendingcb&&(rt.finished=!0,tt.emit("finish"),rt.autoDestroy))){var kt=tt._readableState;(!kt||kt.autoDestroy&&kt.endEmitted)&&tt.destroy()}return Bt}Bt(343)(Ot,gt),ht.prototype.getBuffer=function(){for(var tt=this.bufferedRequest,rt=[];tt;)rt.push(tt),tt=tt.next;return rt},function(){try{Object.defineProperty(ht.prototype,"buffer",{get:Nt.deprecate((function(){return this.getBuffer()}),"_writableState.buffer is deprecated. Use _writableState.getBuffer instead.","DEP0003")})}catch(tt){}}(),"function"===typeof Symbol&&Symbol.hasInstance&&"function"===typeof Function.prototype[Symbol.hasInstance]?(Dt=Function.prototype[Symbol.hasInstance],Object.defineProperty(Ot,Symbol.hasInstance,{value:function(tt){return!!Dt.call(this,tt)||this===Ot&&(tt&&tt._writableState instanceof ht)}})):Dt=function(tt){return tt instanceof this},Ot.prototype.pipe=function(){Qt(this,new Wt)},Ot.prototype.write=function(tt,rt,Bt){var kt,St=this._writableState,Nt=!1,gt=!St.objectMode&&(kt=tt,Lt.isBuffer(kt)||kt instanceof Yt);return gt&&!Lt.isBuffer(tt)&&(tt=function(tt){return Lt.from(tt)}(tt)),"function"===typeof rt&&(Bt=rt,rt=null),gt?rt="buffer":rt||(rt=St.defaultEncoding),"function"!==typeof Bt&&(Bt=wt),St.ending?function(tt,rt){var Bt=new Zt;Qt(tt,Bt),process.nextTick(rt,Bt)}(this,Bt):(gt||function(tt,rt,Bt,kt){var St;return null===Bt?St=new Kt:"string"===typeof Bt||rt.objectMode||(St=new Ut("chunk",["string","Cx"],Bt)),!St||(Qt(tt,St),process.nextTick(kt,St),!1)}(this,St,tt,Bt))&&(St.pendingcb++,Nt=function(tt,rt,Bt,kt,St,Nt){if(!Bt){var gt=function(tt,rt,Bt){tt.objectMode||!1===tt.decodeStrings||"string"!==typeof rt||(rt=Lt.from(rt,Bt));return rt}(rt,kt,St);kt!==gt&&(Bt=!0,St="buffer",kt=gt)}var Yt=rt.objectMode?1:kt.length;rt.length+=Yt;var Dt=rt.length<rt.highWaterMark;Dt||(rt.needDrain=!0);if(rt.writing||rt.corked){var dt=rt.lastBufferedRequest;rt.lastBufferedRequest={chunk:kt,encoding:St,isBuf:Bt,callback:Nt,next:null},dt?dt.next=rt.lastBufferedRequest:rt.bufferedRequest=rt.lastBufferedRequest,rt.bufferedRequestCount+=1}else jt(tt,rt,!1,Yt,kt,St,Nt);return Dt}(this,St,gt,tt,rt,Bt)),Nt},Ot.prototype.cork=function(){this._writableState.corked++},Ot.prototype.uncork=function(){var tt=this._writableState;tt.corked&&(tt.corked--,tt.writing||tt.corked||tt.bufferProcessing||!tt.bufferedRequest||ct(this,tt))},Ot.prototype.setDefaultEncoding=function(tt){if("string"===typeof tt&&(tt=tt.toLowerCase()),!(["hex","utf8","utf-8","ascii","binary","base64","ucs2","ucs-2","utf16le","utf-16le","raw"].indexOf((tt+"").toLowerCase())>-1))throw new Xt(tt);return this._writableState.defaultEncoding=tt,this},Object.defineProperty(Ot.prototype,"writableBuffer",{enumerable:!1,get:function(){return this._writableState&&this._writableState.getBuffer()}}),Object.defineProperty(Ot.prototype,"writableHighWaterMark",{enumerable:!1,get:function(){return this._writableState.highWaterMark}}),Ot.prototype._write=function(tt,rt,Bt){Bt(new Mt("_write()"))},Ot.prototype._writev=null,Ot.prototype.end=function(tt,rt,Bt){var kt=this._writableState;return"function"===typeof tt?(Bt=tt,tt=null,rt=null):"function"===typeof rt&&(Bt=rt,rt=null),null!==tt&&void 0!==tt&&this.write(tt,rt),kt.corked&&(kt.corked=1,this.uncork()),kt.ending||function(tt,rt,Bt){rt.ending=!0,yt(tt,rt),Bt&&(rt.finished?process.nextTick(Bt):tt.once("finish",Bt));rt.ended=!0,tt.writable=!1}(this,kt,Bt),this},Object.defineProperty(Ot.prototype,"writableLength",{enumerable:!1,get:function(){return this._writableState.length}}),Object.defineProperty(Ot.prototype,"destroyed",{enumerable:!1,get:function(){return void 0!==this._writableState&&this._writableState.destroyed},set:function(tt){this._writableState&&(this._writableState.destroyed=tt)}}),Ot.prototype.destroy=dt.destroy,Ot.prototype._undestroy=dt.undestroy,Ot.prototype._destroy=function(tt,rt){rt(tt)}},432:(tt,rt,Bt)=>{var kt;function St(tt,rt,Bt){return rt in tt?Object.defineProperty(tt,rt,{value:Bt,enumerable:!0,configurable:!0,writable:!0}):tt[rt]=Bt,tt}var Nt=Bt(435),gt=Symbol("lastResolve"),Lt=Symbol("lastReject"),Yt=Symbol("error"),Dt=Symbol("ended"),dt=Symbol("lastPromise"),xt=Symbol("handlePromise"),nt=Symbol("stream");function Ut(tt,rt){return{value:tt,done:rt}}function Mt(tt){var rt=tt[gt];if(null!==rt){var Bt=tt[nt].read();null!==Bt&&(tt[dt]=null,tt[gt]=null,tt[Lt]=null,rt(Ut(Bt,!1)))}}function it(tt){process.nextTick(Mt,tt)}var Wt=Object.getPrototypeOf((function(){})),ft=Object.setPrototypeOf((St(kt={get stream(){return this[nt]},next:function(){var tt=this,rt=this[Yt];if(null!==rt)return Promise.reject(rt);if(this[Dt])return Promise.resolve(Ut(void 0,!0));if(this[nt].destroyed)return new Promise((function(rt,Bt){process.nextTick((function(){tt[Yt]?Bt(tt[Yt]):rt(Ut(void 0,!0))}))}));var Bt,kt=this[dt];if(kt)Bt=new Promise(function(tt,rt){return function(Bt,kt){tt.then((function(){rt[Dt]?Bt(Ut(void 0,!0)):rt[xt](Bt,kt)}),kt)}}(kt,this));else{var St=this[nt].read();if(null!==St)return Promise.resolve(Ut(St,!1));Bt=new Promise(this[xt])}return this[dt]=Bt,Bt}},Symbol.asyncIterator,(function(){return this})),St(kt,"return",(function(){var tt=this;return new Promise((function(rt,Bt){tt[nt].destroy(null,(function(tt){tt?Bt(tt):rt(Ut(void 0,!0))}))}))})),kt),Wt);tt.exports=function(tt){var rt,Bt=Object.create(ft,(St(rt={},nt,{value:tt,writable:!0}),St(rt,gt,{value:null,writable:!0}),St(rt,Lt,{value:null,writable:!0}),St(rt,Yt,{value:null,writable:!0}),St(rt,Dt,{value:tt._readableState.endEmitted,writable:!0}),St(rt,xt,{value:function(tt,rt){var kt=Bt[nt].read();kt?(Bt[dt]=null,Bt[gt]=null,Bt[Lt]=null,tt(Ut(kt,!1))):(Bt[gt]=tt,Bt[Lt]=rt)},writable:!0}),rt));return Bt[dt]=null,Nt(tt,(function(tt){if(tt&&"ERR_STREAM_PREMATURE_CLOSE"!==tt.code){var rt=Bt[Lt];return null!==rt&&(Bt[dt]=null,Bt[gt]=null,Bt[Lt]=null,rt(tt)),void(Bt[Yt]=tt)}var kt=Bt[gt];null!==kt&&(Bt[dt]=null,Bt[gt]=null,Bt[Lt]=null,kt(Ut(void 0,!0))),Bt[Dt]=!0})),tt.on("readable",it.bind(null,Bt)),Bt}},376:(tt,rt,Bt)=>{function kt(tt,rt){var Bt=Object.keys(tt);if(Object.getOwnPropertySymbols){var kt=Object.getOwnPropertySymbols(tt);rt&&(kt=kt.filter((function(rt){return Object.getOwnPropertyDescriptor(tt,rt).enumerable}))),Bt.push.apply(Bt,kt)}return Bt}function St(tt,rt,Bt){return rt in tt?Object.defineProperty(tt,rt,{value:Bt,enumerable:!0,configurable:!0,writable:!0}):tt[rt]=Bt,tt}function Nt(tt,rt){for(var Bt=0;Bt<rt.length;Bt++){var kt=rt[Bt];kt.enumerable=kt.enumerable||!1,kt.configurable=!0,"value"in kt&&(kt.writable=!0),Object.defineProperty(tt,kt.key,kt)}}var gt=Bt(35).Cx,Lt=Bt(378).inspect,Yt=Lt&&Lt.custom||"inspect";tt.exports=function(){function tt(){!function(tt,rt){if(!(tt instanceof rt))throw new TypeError("Cannot call a class as a function")}(this,tt),this.head=null,this.tail=null,this.length=0}var rt,Bt,Dt;return rt=tt,Bt=[{key:"push",value:function(tt){var rt={data:tt,next:null};this.length>0?this.tail.next=rt:this.head=rt,this.tail=rt,++this.length}},{key:"unshift",value:function(tt){var rt={data:tt,next:this.head};0===this.length&&(this.tail=rt),this.head=rt,++this.length}},{key:"shift",value:function(){if(0!==this.length){var tt=this.head.data;return 1===this.length?this.head=this.tail=null:this.head=this.head.next,--this.length,tt}}},{key:"clear",value:function(){this.head=this.tail=null,this.length=0}},{key:"join",value:function(tt){if(0===this.length)return"";for(var rt=this.head,Bt=""+rt.data;rt=rt.next;)Bt+=tt+rt.data;return Bt}},{key:"concat",value:function(tt){if(0===this.length)return gt.alloc(0);for(var rt,Bt,kt,St=gt.allocUnsafe(tt>>>0),Nt=this.head,Lt=0;Nt;)rt=Nt.data,Bt=St,kt=Lt,gt.prototype.copy.call(rt,Bt,kt),Lt+=Nt.data.length,Nt=Nt.next;return St}},{key:"consume",value:function(tt,rt){var Bt;return tt<this.head.data.length?(Bt=this.head.data.slice(0,tt),this.head.data=this.head.data.slice(tt)):Bt=tt===this.head.data.length?this.shift():rt?this._getString(tt):this._getBuffer(tt),Bt}},{key:"first",value:function(){return this.head.data}},{key:"_getString",value:function(tt){var rt=this.head,Bt=1,kt=rt.data;for(tt-=kt.length;rt=rt.next;){var St=rt.data,Nt=tt>St.length?St.length:tt;if(Nt===St.length?kt+=St:kt+=St.slice(0,tt),0===(tt-=Nt)){Nt===St.length?(++Bt,rt.next?this.head=rt.next:this.head=this.tail=null):(this.head=rt,rt.data=St.slice(Nt));break}++Bt}return this.length-=Bt,kt}},{key:"_getBuffer",value:function(tt){var rt=gt.allocUnsafe(tt),Bt=this.head,kt=1;for(Bt.data.copy(rt),tt-=Bt.data.length;Bt=Bt.next;){var St=Bt.data,Nt=tt>St.length?St.length:tt;if(St.copy(rt,rt.length-tt,0,Nt),0===(tt-=Nt)){Nt===St.length?(++kt,Bt.next?this.head=Bt.next:this.head=this.tail=null):(this.head=Bt,Bt.data=St.slice(Nt));break}++kt}return this.length-=kt,rt}},{key:Yt,value:function(tt,rt){return Lt(this,function(tt){for(var rt=1;rt<arguments.length;rt++){var Bt=null!=arguments[rt]?arguments[rt]:{};rt%2?kt(Object(Bt),!0).forEach((function(rt){St(tt,rt,Bt[rt])})):Object.getOwnPropertyDescriptors?Object.defineProperties(tt,Object.getOwnPropertyDescriptors(Bt)):kt(Object(Bt)).forEach((function(rt){Object.defineProperty(tt,rt,Object.getOwnPropertyDescriptor(Bt,rt))}))}return tt}({},rt,{depth:0,customInspect:!1}))}}],Bt&&Nt(rt.prototype,Bt),Dt&&Nt(rt,Dt),tt}()},381:tt=>{function rt(tt,rt){kt(tt,rt),Bt(tt)}function Bt(tt){tt._writableState&&!tt._writableState.emitClose||tt._readableState&&!tt._readableState.emitClose||tt.emit("close")}function kt(tt,rt){tt.emit("error",rt)}tt.exports={destroy:function(tt,St){var Nt=this,gt=this._readableState&&this._readableState.destroyed,Lt=this._writableState&&this._writableState.destroyed;return gt||Lt?(St?St(tt):tt&&(this._writableState?this._writableState.errorEmitted||(this._writableState.errorEmitted=!0,process.nextTick(kt,this,tt)):process.nextTick(kt,this,tt)),this):(this._readableState&&(this._readableState.destroyed=!0),this._writableState&&(this._writableState.destroyed=!0),this._destroy(tt||null,(function(tt){!St&&tt?Nt._writableState?Nt._writableState.errorEmitted?process.nextTick(Bt,Nt):(Nt._writableState.errorEmitted=!0,process.nextTick(rt,Nt,tt)):process.nextTick(rt,Nt,tt):St?(process.nextTick(Bt,Nt),St(tt)):process.nextTick(Bt,Nt)})),this)},undestroy:function(){this._readableState&&(this._readableState.destroyed=!1,this._readableState.reading=!1,this._readableState.ended=!1,this._readableState.endEmitted=!1),this._writableState&&(this._writableState.destroyed=!1,this._writableState.ended=!1,this._writableState.ending=!1,this._writableState.finalCalled=!1,this._writableState.prefinished=!1,this._writableState.finished=!1,this._writableState.errorEmitted=!1)},errorOrDestroy:function(tt,rt){var Bt=tt._readableState,kt=tt._writableState;Bt&&Bt.autoDestroy||kt&&kt.autoDestroy?tt.destroy(rt):tt.emit("error",rt)}}},435:(tt,rt,Bt)=>{var kt=Bt(396).b.ERR_STREAM_PREMATURE_CLOSE;function St(){}tt.exports=function tt(rt,Bt,Nt){if("function"===typeof Bt)return tt(rt,null,Bt);Bt||(Bt={}),Nt=function(tt){var rt=!1;return function(){if(!rt){rt=!0;for(var Bt=arguments.length,kt=new Array(Bt),St=0;St<Bt;St++)kt[St]=arguments[St];tt.apply(this,kt)}}}(Nt||St);var gt=Bt.readable||!1!==Bt.readable&&rt.readable,Lt=Bt.writable||!1!==Bt.writable&&rt.writable,Yt=function(){rt.writable||dt()},Dt=rt._writableState&&rt._writableState.finished,dt=function(){Lt=!1,Dt=!0,gt||Nt.call(rt)},xt=rt._readableState&&rt._readableState.endEmitted,nt=function(){gt=!1,xt=!0,Lt||Nt.call(rt)},Ut=function(tt){Nt.call(rt,tt)},Mt=function(){var tt;return gt&&!xt?(rt._readableState&&rt._readableState.ended||(tt=new kt),Nt.call(rt,tt)):Lt&&!Dt?(rt._writableState&&rt._writableState.ended||(tt=new kt),Nt.call(rt,tt)):void 0},it=function(){rt.req.on("finish",dt)};return!function(tt){return tt.setHeader&&"function"===typeof tt.abort}(rt)?Lt&&!rt._writableState&&(rt.on("end",Yt),rt.on("close",Yt)):(rt.on("complete",dt),rt.on("abort",Mt),rt.req?it():rt.on("request",it)),rt.on("end",nt),rt.on("finish",dt),!1!==Bt.error&&rt.on("error",Ut),rt.on("close",Mt),function(){rt.removeListener("complete",dt),rt.removeListener("abort",Mt),rt.removeListener("request",it),rt.req&&rt.req.removeListener("finish",dt),rt.removeListener("end",Yt),rt.removeListener("close",Yt),rt.removeListener("finish",dt),rt.removeListener("end",nt),rt.removeListener("error",Ut),rt.removeListener("close",Mt)}}},442:tt=>{tt.exports=function(){throw new Error("Readable.from is not available in the browser")}},452:(tt,rt,Bt)=>{var kt;var St=Bt(396).b,Nt=St.ERR_MISSING_ARGS,gt=St.ERR_STREAM_DESTROYED;function Lt(tt){if(tt)throw tt}function Yt(tt){tt()}function Dt(tt,rt){return tt.pipe(rt)}tt.exports=function(){for(var tt=arguments.length,rt=new Array(tt),St=0;St<tt;St++)rt[St]=arguments[St];var dt,xt=function(tt){return tt.length?"function"!==typeof tt[tt.length-1]?Lt:tt.pop():Lt}(rt);if(Array.isArray(rt[0])&&(rt=rt[0]),rt.length<2)throw new Nt("streams");var nt=rt.map((function(tt,St){var Nt=St<rt.length-1;return function(tt,rt,St,Nt){Nt=function(tt){var rt=!1;return function(){rt||(rt=!0,tt.apply(void 0,arguments))}}(Nt);var Lt=!1;tt.on("close",(function(){Lt=!0})),void 0===kt&&(kt=Bt(435)),kt(tt,{readable:rt,writable:St},(function(tt){if(tt)return Nt(tt);Lt=!0,Nt()}));var Yt=!1;return function(rt){if(!Lt&&!Yt)return Yt=!0,function(tt){return tt.setHeader&&"function"===typeof tt.abort}(tt)?tt.abort():"function"===typeof tt.destroy?tt.destroy():void Nt(rt||new gt("pipe"))}}(tt,Nt,St>0,(function(tt){dt||(dt=tt),tt&&nt.forEach(Yt),Nt||(nt.forEach(Yt),xt(dt))}))}));return rt.reduce(Dt)}},387:(tt,rt,Bt)=>{var kt=Bt(396).b.ERR_INVALID_OPT_VALUE;tt.exports={getHighWaterMark:function(tt,rt,Bt,St){var Nt=function(tt,rt,Bt){return null!=tt.highWaterMark?tt.highWaterMark:rt?tt[Bt]:null}(rt,St,Bt);if(null!=Nt){if(!isFinite(Nt)||Math.floor(Nt)!==Nt||Nt<0)throw new kt(St?Bt:"highWaterMark",Nt);return Math.floor(Nt)}return tt.objectMode?16:16384}}},364:(tt,rt,Bt)=>{tt.exports=Bt(352).EventEmitter},267:(tt,rt,Bt)=>{var kt=Bt(90),St=Bt(269),Nt=Bt(275)(),gt=Bt(178),Lt=Bt(133),Yt=kt("%Math.floor%");tt.exports=function(tt,rt){if("function"!==typeof tt)throw new Lt("`fn` is not a function");if("number"!==typeof rt||rt<0||rt>4294967295||Yt(rt)!==rt)throw new Lt("`length` must be a positive 32-bit integer");var Bt=arguments.length>2&&!!arguments[2],kt=!0,Dt=!0;if("length"in tt&&gt){var dt=gt(tt,"length");dt&&!dt.configurable&&(kt=!1),dt&&!dt.writable&&(Dt=!1)}return(kt||Dt||!Bt)&&(Nt?St(tt,"length",rt,!0,!0):St(tt,"length",rt)),tt}},354:(tt,rt,Bt)=>{tt.exports=St;var kt=Bt(352).EventEmitter;function St(){kt.call(this)}Bt(343)(St,kt),St.Readable=Bt(360),St.Writable=Bt(408),St.Duplex=Bt(400),St.Transform=Bt(444),St.PassThrough=Bt(449),St.finished=Bt(435),St.pipeline=Bt(452),St.Stream=St,St.prototype.pipe=function(tt,rt){var Bt=this;function St(rt){tt.writable&&!1===tt.write(rt)&&Bt.pause&&Bt.pause()}function Nt(){Bt.readable&&Bt.resume&&Bt.resume()}Bt.on("data",St),tt.on("drain",Nt),tt._isStdio||rt&&!1===rt.end||(Bt.on("end",Lt),Bt.on("close",Yt));var gt=!1;function Lt(){gt||(gt=!0,tt.end())}function Yt(){gt||(gt=!0,"function"===typeof tt.destroy&&tt.destroy())}function Dt(tt){if(dt(),0===kt.listenerCount(this,"error"))throw tt}function dt(){Bt.removeListener("data",St),tt.removeListener("drain",Nt),Bt.removeListener("end",Lt),Bt.removeListener("close",Yt),Bt.removeListener("error",Dt),tt.removeListener("error",Dt),Bt.removeListener("end",dt),Bt.removeListener("close",dt),tt.removeListener("close",dt)}return Bt.on("error",Dt),tt.on("error",Dt),Bt.on("end",dt),Bt.on("close",dt),tt.on("close",dt),tt.emit("pipe",Bt),tt}},426:(tt,rt,Bt)=>{var kt=Bt(430).Cx,St=kt.isEncoding||function(tt){switch((tt=""+tt)&&tt.toLowerCase()){case"hex":case"utf8":case"utf-8":case"ascii":case"binary":case"base64":case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":case"raw":return!0;default:return!1}};function Nt(tt){var rt;switch(this.encoding=function(tt){var rt=function(tt){if(!tt)return"utf8";for(var rt;;)switch(tt){case"utf8":case"utf-8":return"utf8";case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":return"utf16le";case"latin1":case"binary":return"latin1";case"base64":case"ascii":case"hex":return tt;default:if(rt)return;tt=(""+tt).toLowerCase(),rt=!0}}(tt);if("string"!==typeof rt&&(kt.isEncoding===St||!St(tt)))throw new Error("Unknown encoding: "+tt);return rt||tt}(tt),this.encoding){case"utf16le":this.text=Yt,this.end=Dt,rt=4;break;case"utf8":this.fillLast=Lt,rt=4;break;case"base64":this.text=dt,this.end=xt,rt=3;break;default:return this.write=nt,void(this.end=Ut)}this.lastNeed=0,this.lastTotal=0,this.lastChar=kt.allocUnsafe(rt)}function gt(tt){return tt<=127?0:tt>>5===6?2:tt>>4===14?3:tt>>3===30?4:tt>>6===2?-1:-2}function Lt(tt){var rt=this.lastTotal-this.lastNeed,Bt=function(tt,rt){if(128!==(192&rt[0]))return tt.lastNeed=0,"\\ufffd";if(tt.lastNeed>1&&rt.length>1){if(128!==(192&rt[1]))return tt.lastNeed=1,"\\ufffd";if(tt.lastNeed>2&&rt.length>2&&128!==(192&rt[2]))return tt.lastNeed=2,"\\ufffd"}}(this,tt);return void 0!==Bt?Bt:this.lastNeed<=tt.length?(tt.copy(this.lastChar,rt,0,this.lastNeed),this.lastChar.toString(this.encoding,0,this.lastTotal)):(tt.copy(this.lastChar,rt,0,tt.length),void(this.lastNeed-=tt.length))}function Yt(tt,rt){if((tt.length-rt)%2===0){var Bt=tt.toString("utf16le",rt);if(Bt){var kt=Bt.charCodeAt(Bt.length-1);if(kt>=55296&&kt<=56319)return this.lastNeed=2,this.lastTotal=4,this.lastChar[0]=tt[tt.length-2],this.lastChar[1]=tt[tt.length-1],Bt.slice(0,-1)}return Bt}return this.lastNeed=1,this.lastTotal=2,this.lastChar[0]=tt[tt.length-1],tt.toString("utf16le",rt,tt.length-1)}function Dt(tt){var rt=tt&&tt.length?this.write(tt):"";if(this.lastNeed){var Bt=this.lastTotal-this.lastNeed;return rt+this.lastChar.toString("utf16le",0,Bt)}return rt}function dt(tt,rt){var Bt=(tt.length-rt)%3;return 0===Bt?tt.toString("base64",rt):(this.lastNeed=3-Bt,this.lastTotal=3,1===Bt?this.lastChar[0]=tt[tt.length-1]:(this.lastChar[0]=tt[tt.length-2],this.lastChar[1]=tt[tt.length-1]),tt.toString("base64",rt,tt.length-Bt))}function xt(tt){var rt=tt&&tt.length?this.write(tt):"";return this.lastNeed?rt+this.lastChar.toString("base64",0,3-this.lastNeed):rt}function nt(tt){return tt.toString(this.encoding)}function Ut(tt){return tt&&tt.length?this.write(tt):""}rt.b=Nt,Nt.prototype.write=function(tt){if(0===tt.length)return"";var rt,Bt;if(this.lastNeed){if(void 0===(rt=this.fillLast(tt)))return"";Bt=this.lastNeed,this.lastNeed=0}else Bt=0;return Bt<tt.length?rt?rt+this.text(tt,Bt):this.text(tt,Bt):rt||""},Nt.prototype.end=function(tt){var rt=tt&&tt.length?this.write(tt):"";return this.lastNeed?rt+"\\ufffd":rt},Nt.prototype.text=function(tt,rt){var Bt=function(tt,rt,Bt){var kt=rt.length-1;if(kt<Bt)return 0;var St=gt(rt[kt]);if(St>=0)return St>0&&(tt.lastNeed=St-1),St;if(--kt<Bt||-2===St)return 0;if(St=gt(rt[kt]),St>=0)return St>0&&(tt.lastNeed=St-2),St;if(--kt<Bt||-2===St)return 0;if(St=gt(rt[kt]),St>=0)return St>0&&(2===St?St=0:tt.lastNeed=St-3),St;return 0}(this,tt,rt);if(!this.lastNeed)return tt.toString("utf8",rt);this.lastTotal=Bt;var kt=tt.length-(Bt-this.lastNeed);return tt.copy(this.lastChar,0,kt),tt.toString("utf8",rt,kt)},Nt.prototype.fillLast=function(tt){if(this.lastNeed<=tt.length)return tt.copy(this.lastChar,this.lastTotal-this.lastNeed,0,this.lastNeed),this.lastChar.toString(this.encoding,0,this.lastTotal);tt.copy(this.lastChar,this.lastTotal-this.lastNeed,0,tt.length),this.lastNeed-=tt.length}},430:(tt,rt,Bt)=>{var kt=Bt(35),St=kt.Cx;function Nt(tt,rt){for(var Bt in tt)rt[Bt]=tt[Bt]}function gt(tt,rt,Bt){return St(tt,rt,Bt)}St.from&&St.alloc&&St.allocUnsafe&&St.allocUnsafeSlow?tt.exports=kt:(Nt(kt,rt),rt.Cx=gt),gt.prototype=Object.create(St.prototype),Nt(St,gt),gt.from=function(tt,rt,Bt){if("number"===typeof tt)throw new TypeError("Argument must not be a number");return St(tt,rt,Bt)},gt.alloc=function(tt,rt,Bt){if("number"!==typeof tt)throw new TypeError("Argument must be a number");var kt=St(tt);return void 0!==rt?"string"===typeof Bt?kt.fill(rt,Bt):kt.fill(rt):kt.fill(0),kt},gt.allocUnsafe=function(tt){if("number"!==typeof tt)throw new TypeError("Argument must be a number");return St(tt)},gt.allocUnsafeSlow=function(tt){if("number"!==typeof tt)throw new TypeError("Argument must be a number");return kt.SlowBuffer(tt)}},417:(tt,rt,Bt)=>{function kt(tt){try{if(!Bt.g.localStorage)return!1}catch(kt){return!1}var rt=Bt.g.localStorage[tt];return null!=rt&&"true"===String(rt).toLowerCase()}tt.exports=function(tt,rt){if(kt("noDeprecation"))return tt;var Bt=!1;return function(){if(!Bt){if(kt("throwDeprecation"))throw new Error(rt);kt("traceDeprecation")?console.trace(rt):console.warn(rt),Bt=!0}return tt.apply(this,arguments)}}},334:tt=>{tt.exports=function(tt){return tt&&"object"===typeof tt&&"function"===typeof tt.copy&&"function"===typeof tt.fill&&"function"===typeof tt.readUInt8}},62:(tt,rt,Bt)=>{var kt=Bt(65),St=Bt(287),Nt=Bt(290),gt=Bt(326);function Lt(tt){return tt.call.bind(tt)}var Yt="undefined"!==typeof BigInt,Dt="undefined"!==typeof Symbol,dt=Lt(Object.prototype.toString),xt=Lt(Number.prototype.valueOf),nt=Lt(String.prototype.valueOf),Ut=Lt(Boolean.prototype.valueOf);if(Yt)var Mt=Lt(BigInt.prototype.valueOf);if(Dt)var it=Lt(Symbol.prototype.valueOf);function Wt(tt,rt){if("object"!==typeof tt)return!1;try{return rt(tt),!0}catch(Bt){return!1}}function ft(tt){return"[object Map]"===dt(tt)}function Kt(tt){return"[object Set]"===dt(tt)}function Zt(tt){return"[object WeakMap]"===dt(tt)}function Xt(tt){return"[object WeakSet]"===dt(tt)}function Qt(tt){return"[object ArrayBuffer]"===dt(tt)}function wt(tt){return"undefined"!==typeof ArrayBuffer&&(Qt.working?Qt(tt):tt instanceof ArrayBuffer)}function ht(tt){return"[object DataView]"===dt(tt)}function Ot(tt){return"undefined"!==typeof DataView&&(ht.working?ht(tt):tt instanceof DataView)}rt.isArgumentsObject=kt,rt.isGeneratorFunction=St,rt.isTypedArray=gt,rt.isPromise=function(tt){return"undefined"!==typeof Promise&&tt instanceof Promise||null!==tt&&"object"===typeof tt&&"function"===typeof tt.then&&"function"===typeof tt.catch},rt.isArrayBufferView=function(tt){return"undefined"!==typeof ArrayBuffer&&ArrayBuffer.isView?ArrayBuffer.isView(tt):gt(tt)||Ot(tt)},rt.isUint8Array=function(tt){return"Uint8Array"===Nt(tt)},rt.isUint8ClampedArray=function(tt){return"Uint8ClampedArray"===Nt(tt)},rt.isUint16Array=function(tt){return"Uint16Array"===Nt(tt)},rt.isUint32Array=function(tt){return"Uint32Array"===Nt(tt)},rt.isInt8Array=function(tt){return"Int8Array"===Nt(tt)},rt.isInt16Array=function(tt){return"Int16Array"===Nt(tt)},rt.isInt32Array=function(tt){return"Int32Array"===Nt(tt)},rt.isFloat32Array=function(tt){return"Float32Array"===Nt(tt)},rt.isFloat64Array=function(tt){return"Float64Array"===Nt(tt)},rt.isBigInt64Array=function(tt){return"BigInt64Array"===Nt(tt)},rt.isBigUint64Array=function(tt){return"BigUint64Array"===Nt(tt)},ft.working="undefined"!==typeof Map&&ft(new Map),rt.isMap=function(tt){return"undefined"!==typeof Map&&(ft.working?ft(tt):tt instanceof Map)},Kt.working="undefined"!==typeof Set&&Kt(new Set),rt.isSet=function(tt){return"undefined"!==typeof Set&&(Kt.working?Kt(tt):tt instanceof Set)},Zt.working="undefined"!==typeof WeakMap&&Zt(new WeakMap),rt.isWeakMap=function(tt){return"undefined"!==typeof WeakMap&&(Zt.working?Zt(tt):tt instanceof WeakMap)},Xt.working="undefined"!==typeof WeakSet&&Xt(new WeakSet),rt.isWeakSet=function(tt){return Xt(tt)},Qt.working="undefined"!==typeof ArrayBuffer&&Qt(new ArrayBuffer),rt.isArrayBuffer=wt,ht.working="undefined"!==typeof ArrayBuffer&&"undefined"!==typeof DataView&&ht(new DataView(new ArrayBuffer(1),0,1)),rt.isDataView=Ot;var jt="undefined"!==typeof SharedArrayBuffer?SharedArrayBuffer:void 0;function Pt(tt){return"[object SharedArrayBuffer]"===dt(tt)}function ct(tt){return"undefined"!==typeof jt&&("undefined"===typeof Pt.working&&(Pt.working=Pt(new jt)),Pt.working?Pt(tt):tt instanceof jt)}function bt(tt){return Wt(tt,xt)}function mt(tt){return Wt(tt,nt)}function yt(tt){return Wt(tt,Ut)}function Ft(tt){return Yt&&Wt(tt,Mt)}function pt(tt){return Dt&&Wt(tt,it)}rt.isSharedArrayBuffer=ct,rt.isAsyncFunction=function(tt){return"[object AsyncFunction]"===dt(tt)},rt.isMapIterator=function(tt){return"[object Map Iterator]"===dt(tt)},rt.isSetIterator=function(tt){return"[object Set Iterator]"===dt(tt)},rt.isGeneratorObject=function(tt){return"[object Generator]"===dt(tt)},rt.isWebAssemblyCompiledModule=function(tt){return"[object WebAssembly.Module]"===dt(tt)},rt.isNumberObject=bt,rt.isStringObject=mt,rt.isBooleanObject=yt,rt.isBigIntObject=Ft,rt.isSymbolObject=pt,rt.isBoxedPrimitive=function(tt){return bt(tt)||mt(tt)||yt(tt)||Ft(tt)||pt(tt)},rt.isAnyArrayBuffer=function(tt){return"undefined"!==typeof Uint8Array&&(wt(tt)||ct(tt))},["isProxy","isExternal","isModuleNamespaceObject"].forEach((function(tt){Object.defineProperty(rt,tt,{enumerable:!1,value:function(){throw new Error(tt+" is not supported in userland")}})}))},55:(tt,rt,Bt)=>{var kt=Object.getOwnPropertyDescriptors||function(tt){for(var rt=Object.keys(tt),Bt={},kt=0;kt<rt.length;kt++)Bt[rt[kt]]=Object.getOwnPropertyDescriptor(tt,rt[kt]);return Bt},St=/%[sdj%]/g;rt.format=function(tt){if(!ft(tt)){for(var rt=[],Bt=0;Bt<arguments.length;Bt++)rt.push(Lt(arguments[Bt]));return rt.join(" ")}Bt=1;for(var kt=arguments,Nt=kt.length,gt=String(tt).replace(St,(function(tt){if("%%"===tt)return"%";if(Bt>=Nt)return tt;switch(tt){case"%s":return String(kt[Bt++]);case"%d":return Number(kt[Bt++]);case"%j":try{return JSON.stringify(kt[Bt++])}catch(rt){return"[Circular]"}default:return tt}})),Yt=kt[Bt];Bt<Nt;Yt=kt[++Bt])it(Yt)||!Xt(Yt)?gt+=" "+Yt:gt+=" "+Lt(Yt);return gt},rt.deprecate=function(tt,Bt){if("undefined"!==typeof process&&!0===process.noDeprecation)return tt;if("undefined"===typeof process)return function(){return rt.deprecate(tt,Bt).apply(this,arguments)};var kt=!1;return function(){if(!kt){if(process.throwDeprecation)throw new Error(Bt);process.traceDeprecation?console.trace(Bt):console.error(Bt),kt=!0}return tt.apply(this,arguments)}};var Nt={},gt=/^$/;function Lt(tt,Bt){var kt={seen:[],stylize:Dt};return arguments.length>=3&&(kt.depth=arguments[2]),arguments.length>=4&&(kt.colors=arguments[3]),Mt(Bt)?kt.showHidden=Bt:Bt&&rt._extend(kt,Bt),Kt(kt.showHidden)&&(kt.showHidden=!1),Kt(kt.depth)&&(kt.depth=2),Kt(kt.colors)&&(kt.colors=!1),Kt(kt.customInspect)&&(kt.customInspect=!0),kt.colors&&(kt.stylize=Yt),dt(kt,tt,kt.depth)}function Yt(tt,rt){var Bt=Lt.styles[rt];return Bt?"\\x1b["+Lt.colors[Bt][0]+"m"+tt+"\\x1b["+Lt.colors[Bt][1]+"m":tt}function Dt(tt,rt){return tt}function dt(tt,Bt,kt){if(tt.customInspect&&Bt&&ht(Bt.inspect)&&Bt.inspect!==rt.inspect&&(!Bt.constructor||Bt.constructor.prototype!==Bt)){var St=Bt.inspect(kt,tt);return ft(St)||(St=dt(tt,St,kt)),St}var Nt=function(tt,rt){if(Kt(rt))return tt.stylize("undefined","undefined");if(ft(rt)){var Bt="\'"+JSON.stringify(rt).replace(/^"|"$/g,"").replace(/\'/g,"\\\\\'").replace(/\\\\"/g,\'"\')+"\'";return tt.stylize(Bt,"string")}if(Wt(rt))return tt.stylize(""+rt,"number");if(Mt(rt))return tt.stylize(""+rt,"boolean");if(it(rt))return tt.stylize("null","null")}(tt,Bt);if(Nt)return Nt;var gt=Object.keys(Bt),Lt=function(tt){var rt={};return tt.forEach((function(tt,Bt){rt[tt]=!0})),rt}(gt);if(tt.showHidden&&(gt=Object.getOwnPropertyNames(Bt)),wt(Bt)&&(gt.indexOf("message")>=0||gt.indexOf("description")>=0))return xt(Bt);if(0===gt.length){if(ht(Bt)){var Yt=Bt.name?": "+Bt.name:"";return tt.stylize("[Function"+Yt+"]","special")}if(Zt(Bt))return tt.stylize(RegExp.prototype.toString.call(Bt),"regexp");if(Qt(Bt))return tt.stylize(Date.prototype.toString.call(Bt),"date");if(wt(Bt))return xt(Bt)}var Dt,Xt="",Ot=!1,jt=["{","}"];(Ut(Bt)&&(Ot=!0,jt=["[","]"]),ht(Bt))&&(Xt=" [Function"+(Bt.name?": "+Bt.name:"")+"]");return Zt(Bt)&&(Xt=" "+RegExp.prototype.toString.call(Bt)),Qt(Bt)&&(Xt=" "+Date.prototype.toUTCString.call(Bt)),wt(Bt)&&(Xt=" "+xt(Bt)),0!==gt.length||Ot&&0!=Bt.length?kt<0?Zt(Bt)?tt.stylize(RegExp.prototype.toString.call(Bt),"regexp"):tt.stylize("[Object]","special"):(tt.seen.push(Bt),Dt=Ot?function(tt,rt,Bt,kt,St){for(var Nt=[],gt=0,Lt=rt.length;gt<Lt;++gt)ct(rt,String(gt))?Nt.push(nt(tt,rt,Bt,kt,String(gt),!0)):Nt.push("");return St.forEach((function(St){St.match(/^\\d+$/)||Nt.push(nt(tt,rt,Bt,kt,St,!0))})),Nt}(tt,Bt,kt,Lt,gt):gt.map((function(rt){return nt(tt,Bt,kt,Lt,rt,Ot)})),tt.seen.pop(),function(tt,rt,Bt){var kt=tt.reduce((function(tt,rt){return rt.indexOf("\\n")>=0&&0,tt+rt.replace(/\\u001b\\[\\d\\d?m/g,"").length+1}),0);if(kt>60)return Bt[0]+(""===rt?"":rt+"\\n ")+" "+tt.join(",\\n  ")+" "+Bt[1];return Bt[0]+rt+" "+tt.join(", ")+" "+Bt[1]}(Dt,Xt,jt)):jt[0]+Xt+jt[1]}function xt(tt){return"["+Error.prototype.toString.call(tt)+"]"}function nt(tt,rt,Bt,kt,St,Nt){var gt,Lt,Yt;if((Yt=Object.getOwnPropertyDescriptor(rt,St)||{value:rt[St]}).get?Lt=Yt.set?tt.stylize("[Getter/Setter]","special"):tt.stylize("[Getter]","special"):Yt.set&&(Lt=tt.stylize("[Setter]","special")),ct(kt,St)||(gt="["+St+"]"),Lt||(tt.seen.indexOf(Yt.value)<0?(Lt=it(Bt)?dt(tt,Yt.value,null):dt(tt,Yt.value,Bt-1)).indexOf("\\n")>-1&&(Lt=Nt?Lt.split("\\n").map((function(tt){return"  "+tt})).join("\\n").slice(2):"\\n"+Lt.split("\\n").map((function(tt){return"   "+tt})).join("\\n")):Lt=tt.stylize("[Circular]","special")),Kt(gt)){if(Nt&&St.match(/^\\d+$/))return Lt;(gt=JSON.stringify(""+St)).match(/^"([a-zA-Z_][a-zA-Z_0-9]*)"$/)?(gt=gt.slice(1,-1),gt=tt.stylize(gt,"name")):(gt=gt.replace(/\'/g,"\\\\\'").replace(/\\\\"/g,\'"\').replace(/(^"|"$)/g,"\'"),gt=tt.stylize(gt,"string"))}return gt+": "+Lt}function Ut(tt){return Array.isArray(tt)}function Mt(tt){return"boolean"===typeof tt}function it(tt){return null===tt}function Wt(tt){return"number"===typeof tt}function ft(tt){return"string"===typeof tt}function Kt(tt){return void 0===tt}function Zt(tt){return Xt(tt)&&"[object RegExp]"===Ot(tt)}function Xt(tt){return"object"===typeof tt&&null!==tt}function Qt(tt){return Xt(tt)&&"[object Date]"===Ot(tt)}function wt(tt){return Xt(tt)&&("[object Error]"===Ot(tt)||tt instanceof Error)}function ht(tt){return"function"===typeof tt}function Ot(tt){return Object.prototype.toString.call(tt)}function jt(tt){return tt<10?"0"+tt.toString(10):tt.toString(10)}rt.debuglog=function(tt){if(tt=tt.toUpperCase(),!Nt[tt])if(gt.test(tt)){var Bt=process.pid;Nt[tt]=function(){var kt=rt.format.apply(rt,arguments);console.error("%s %d: %s",tt,Bt,kt)}}else Nt[tt]=function(){};return Nt[tt]},rt.inspect=Lt,Lt.colors={bold:[1,22],italic:[3,23],underline:[4,24],inverse:[7,27],white:[37,39],grey:[90,39],black:[30,39],blue:[34,39],cyan:[36,39],green:[32,39],magenta:[35,39],red:[31,39],yellow:[33,39]},Lt.styles={special:"cyan",number:"yellow",boolean:"yellow",undefined:"grey",null:"bold",string:"green",date:"magenta",regexp:"red"},rt.types=Bt(62),rt.isArray=Ut,rt.isBoolean=Mt,rt.isNull=it,rt.isNullOrUndefined=function(tt){return null==tt},rt.isNumber=Wt,rt.isString=ft,rt.isSymbol=function(tt){return"symbol"===typeof tt},rt.isUndefined=Kt,rt.isRegExp=Zt,rt.types.isRegExp=Zt,rt.isObject=Xt,rt.isDate=Qt,rt.types.isDate=Qt,rt.isError=wt,rt.types.isNativeError=wt,rt.isFunction=ht,rt.isPrimitive=function(tt){return null===tt||"boolean"===typeof tt||"number"===typeof tt||"string"===typeof tt||"symbol"===typeof tt||"undefined"===typeof tt},rt.isBuffer=Bt(334);var Pt=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];function ct(tt,rt){return Object.prototype.hasOwnProperty.call(tt,rt)}rt.log=function(){console.log("%s - %s",function(){var tt=new Date,rt=[jt(tt.getHours()),jt(tt.getMinutes()),jt(tt.getSeconds())].join(":");return[tt.getDate(),Pt[tt.getMonth()],rt].join(" ")}(),rt.format.apply(rt,arguments))},rt.inherits=Bt(343),rt._extend=function(tt,rt){if(!rt||!Xt(rt))return tt;for(var Bt=Object.keys(rt),kt=Bt.length;kt--;)tt[Bt[kt]]=rt[Bt[kt]];return tt};var bt="undefined"!==typeof Symbol?Symbol("util.promisify.custom"):void 0;function mt(tt,rt){if(!tt){var Bt=new Error("Promise was rejected with a falsy value");Bt.reason=tt,tt=Bt}return rt(tt)}rt.promisify=function(tt){if("function"!==typeof tt)throw new TypeError(\'The "original" argument must be of type Function\');if(bt&&tt[bt]){var rt;if("function"!==typeof(rt=tt[bt]))throw new TypeError(\'The "util.promisify.custom" argument must be of type Function\');return Object.defineProperty(rt,bt,{value:rt,enumerable:!1,writable:!1,configurable:!0}),rt}function rt(){for(var rt,Bt,kt=new Promise((function(tt,kt){rt=tt,Bt=kt})),St=[],Nt=0;Nt<arguments.length;Nt++)St.push(arguments[Nt]);St.push((function(tt,kt){tt?Bt(tt):rt(kt)}));try{tt.apply(this,St)}catch(jB){Bt(jB)}return kt}return Object.setPrototypeOf(rt,Object.getPrototypeOf(tt)),bt&&Object.defineProperty(rt,bt,{value:rt,enumerable:!1,writable:!1,configurable:!0}),Object.defineProperties(rt,kt(tt))},rt.promisify.custom=bt,rt.callbackify=function(tt){if("function"!==typeof tt)throw new TypeError(\'The "original" argument must be of type Function\');function rt(){for(var rt=[],Bt=0;Bt<arguments.length;Bt++)rt.push(arguments[Bt]);var kt=rt.pop();if("function"!==typeof kt)throw new TypeError("The last argument must be of type Function");var St=this,Nt=function(){return kt.apply(St,arguments)};tt.apply(this,rt).then((function(tt){process.nextTick(Nt.bind(null,null,tt))}),(function(tt){process.nextTick(mt.bind(null,tt,Nt))}))}return Object.setPrototypeOf(rt,Object.getPrototypeOf(tt)),Object.defineProperties(rt,kt(tt)),rt}},290:(tt,rt,Bt)=>{var kt=Bt(299),St=Bt(308),Nt=Bt(259),gt=Bt(319),Lt=Bt(178),Yt=Bt(200),Dt=gt("Object.prototype.toString"),dt=Bt(72)(),xt="undefined"===typeof globalThis?Bt.g:globalThis,nt=St(),Ut=gt("String.prototype.slice"),Mt=gt("Array.prototype.indexOf",!0)||function(tt,rt){for(var Bt=0;Bt<tt.length;Bt+=1)if(tt[Bt]===rt)return Bt;return-1},it={__proto__:null};kt(nt,dt&&Lt&&Yt?function(tt){var rt=new xt[tt];if(Symbol.toStringTag in rt&&Yt){var Bt=Yt(rt),kt=Lt(Bt,Symbol.toStringTag);if(!kt&&Bt){var St=Yt(Bt);kt=Lt(St,Symbol.toStringTag)}if(kt&&kt.get){var gt=Nt(kt.get);it["$"+tt]=gt}}}:function(tt){var rt=new xt[tt],Bt=rt.slice||rt.set;if(Bt){var kt=Nt(Bt);it["$"+tt]=kt}});tt.exports=function(tt){if(!tt||"object"!==typeof tt)return!1;if(!dt){var rt=Ut(Dt(tt),8,-1);return Mt(nt,rt)>-1?rt:"Object"===rt&&function(tt){var rt=!1;return kt(it,(function(Bt,kt){if(!rt)try{Bt(tt),rt=Ut(kt,1)}catch(St){}})),rt}(tt)}return Lt?function(tt){var rt=!1;return kt(it,(function(Bt,kt){if(!rt)try{"$"+Bt(tt)===kt&&(rt=Ut(kt,1))}catch(St){}})),rt}(tt):null}},378:()=>{},372:()=>{},308:(tt,rt,Bt)=>{var kt=Bt(313),St="undefined"===typeof globalThis?Bt.g:globalThis;tt.exports=function(){for(var tt=[],rt=0;rt<kt.length;rt++)"function"===typeof St[kt[rt]]&&(tt[tt.length]=kt[rt]);return tt}}},rt={};function Bt(kt){var St=rt[kt];if(void 0!==St)return St.exports;var Nt=rt[kt]={exports:{}};return tt[kt](Nt,Nt.exports,Bt),Nt.exports}Bt.n=tt=>{var rt=tt&&tt.__esModule?()=>tt.default:()=>tt;return Bt.d(rt,{a:rt}),rt},Bt.d=(tt,rt)=>{for(var kt in rt)Bt.o(rt,kt)&&!Bt.o(tt,kt)&&Object.defineProperty(tt,kt,{enumerable:!0,get:rt[kt]})},Bt.g=function(){if("object"===typeof globalThis)return globalThis;try{return this||new Function("return this")()}catch(tt){if("object"===typeof window)return window}}(),Bt.o=(tt,rt)=>Object.prototype.hasOwnProperty.call(tt,rt);var kt=Bt(14),St=Bt.n(kt);const Nt=/^(?!Black )(\\S+) Wood (?:Chestplate|Leggings)$/,gt=/(?:^| )Wood (?:Chestplate|Leggings)$/,Lt=/ Bed$/,Yt=/ Chestplate$/,Dt=/ Leggings$/;class dt{constructor(){this.moments=[],this.names=new Map,this.teams=new Map,this.brokenBeds=new Set,this.seen=new Set,this.materialsWorn=new Map,this.upgradeTiers=new Map,this.players=new Set}addTick(tt,rt,Bt){for(const kt of rt)"playerKilled"===kt.type?this.addKill(tt,kt.deadEId,kt.killerEId,kt.killstreak):this.addKillfeedLine(tt,kt.killer,kt.victim,kt.withItem);for(const kt of Bt){"Player"===kt.type&&this.players.add(kt.id),void 0!==kt.name&&this.names.set(kt.id,kt.name);const rt=!this.seen.has(kt.id);this.seen.add(kt.id),kt.armour&&this.addArmour(tt,kt.id,kt.armour,rt)}}found(tt,rt){return{me:tt,ownRecording:rt,names:this.names,teams:this.teams,moments:this.moments}}addKill(tt,rt,Bt,kt){if(Bt===rt||""===Bt)return void this.moments.push({kind:"death",kn:tt,victim:rt});const St=this.teams.get(rt);this.moments.push({kind:"kill",kn:tt,killer:Bt,victim:rt,streak:3===kt||5===kt?kt:0,finalKill:void 0!==St&&this.brokenBeds.has(St)})}addKillfeedLine(tt,rt,Bt,kt){if(Lt.test(kt)&&null===Bt.eId){const Bt=kt.replace(Lt,"");this.brokenBeds.add(Bt),this.moments.push({kind:"bed",kn:tt,breaker:rt.eId,breakerName:rt.name,team:Bt})}else{var St;const Nt=null!==(St=rt.eId)&&void 0!==St?St:this.playerNamed(rt.name);null!==Nt&&this.moments.push({kind:"feed",kn:tt,actor:Nt,targetId:Bt.eId,targetName:Bt.name,withItem:kt})}}playerNamed(tt){let rt=null;for(const Bt of this.players)if(null!==tt&&this.names.get(Bt)===tt){if(null!==rt)return null;rt=Bt}return rt}addArmour(tt,rt,Bt,kt){const St=Bt.find((tt=>Yt.test(tt.itemName))),Lt=Bt.find((tt=>Dt.test(tt.itemName))),dt=[St,Lt].find((tt=>void 0!==tt&&Nt.test(tt.itemName)));dt&&this.teams.set(rt,dt.itemName.replace(gt,""));const xt=this.teams.get(rt);if(void 0===xt)return;const nt=[Lt,St].find((tt=>void 0!==tt&&!gt.test(tt.itemName)));nt&&this.addMaterial(tt,rt,nt.itemName.replace(Dt,"").replace(Yt,""),kt);const Ut=void 0!==St&&St===dt?St.enchantmentTier:null;null!==Ut&&""!==Ut&&this.upgradeTiers.get(xt)!==Ut&&(this.upgradeTiers.set(xt,Ut),kt||this.moments.push({kind:"upgrade",kn:tt,team:xt,tier:Ut}))}addMaterial(tt,rt,Bt,kt){let St=this.materialsWorn.get(rt);St||(St=new Set,this.materialsWorn.set(rt,St)),St.has(Bt)||(St.add(Bt),kt||this.moments.push({kind:"armour",kn:tt,player:rt,material:Bt}))}}new Set(["nameTagInfo","multilineTextBox","animationScript","content","skyBox","opts","fromBlockData","toBlockData","sharedBlockData"]);const xt="EV_boolean",nt="EV_double",Ut="EV_string",Mt="EV_doubleArr",it="EV_armour",Wt="EV_other",ft="EV_cosmetics",Kt="OEV_boolean",Zt="OEV_int",Xt="OEV_double",Qt="OEV_string",wt="OEV_stringArr",ht="OEV_meshScaling",Ot="IV_int",jt="IV_string",Pt="IV_doubleArr",ct="IV_double",bt="HV_int",mt="HV_slots",yt="EnvV_string",Ft="EnvV_double",pt="EnvV_doubleArr",st="EnvV_boolean",Ct={type:"array",items:"double"},Vt={type:"array",items:"int"},Tt={type:"map",values:{type:"record",name:"RecordedArmourPiece",fields:[{name:"itemName",type:"string"},{name:"enchantmentTier",type:["null","string"],default:null}]}},ut={type:"map",values:Ct};function Jt(tt,rt){return{type:"record",name:tt,fields:[{name:"x",type:rt}]}}const At={type:"array",items:{type:"record",name:"OtherEntityDeltaEntry",fields:[{name:"i",type:"int"},{name:"v",type:["null",Jt(Kt,"boolean"),Jt(Zt,"int"),Jt(Xt,"double"),Jt(Qt,"string"),Jt(wt,{type:"array",items:"string"}),Jt(ht,ut)]}]}},qt={type:"array",items:{type:"record",name:"EntityDeltaEntry",fields:[{name:"i",type:"int"},{name:"v",type:["null",Jt(xt,"boolean"),Jt(nt,"double"),Jt(Ut,"string"),Jt(Mt,Ct),Jt(it,Tt),Jt(Wt,At),Jt(ft,{type:"map",values:"string"})]}]}},zt={type:"array",items:{type:"record",name:"ItemDeltaEntry",fields:[{name:"i",type:"int"},{name:"v",type:["null",Jt(Ot,"int"),Jt(jt,"string"),Jt(ct,"double"),Jt(Pt,Ct)]}]}},lt={type:"map",values:["null",{type:"record",name:"RecordedHotbarSlot",fields:[{name:"name",type:"string"},{name:"amount",type:["null","int"],default:null},{name:"attributes",type:"string"}]}]},ot={type:"record",name:"HotbarDeltaEntry",fields:[{name:"i",type:"int"},{name:"v",type:["null",Jt(bt,"int"),Jt(mt,lt)]}]},et={type:"array",items:{type:"record",name:"PlayerHudDeltaEntry",fields:[{name:"i",type:"int"},{name:"v",type:["null","int","double"]}]}},Ht={type:"array",items:{type:"record",name:"UiElementsDeltaEntry",fields:[{name:"i",type:"int"},{name:"v",type:["null","string"]}]}},vt={type:"array",items:{type:"record",name:"EnvironmentDeltaEntry",fields:[{name:"i",type:"int"},{name:"v",type:["null",Jt(yt,"string"),Jt(Ft,"double"),Jt(pt,Ct),Jt(st,"boolean")]}]}},It=[{name:"wn",type:"record",fields:[{name:"pos",type:Vt},{name:"fromBlockId",type:"int"},{name:"toBlockId",type:"int"},{name:"fromBlockData",type:["null","string"],default:null},{name:"toBlockData",type:["null","string"],default:null}]},{name:"setBlockData",type:"record",fields:[{name:"pos",type:Vt},{name:"fromBlockData",type:["null","string"],default:null},{name:"toBlockData",type:["null","string"],default:null}]},{name:"chunkAdded",type:"record",fields:[{name:"chunkX",type:"int"},{name:"chunkY",type:"int"},{name:"chunkZ",type:"int"},{name:"rle",type:"bytes"},{name:"sharedBlockData",type:"string"}]},{name:"chunkRemoved",type:"record",fields:[{name:"chunkX",type:"int"},{name:"chunkY",type:"int"},{name:"chunkZ",type:"int"},{name:"rle",type:"bytes"},{name:"sharedBlockData",type:"string"}]}],Gt=[{name:"playSound",type:"record",fields:[{name:"st",type:"string"},{name:"volume",type:"double"},{name:"rate",type:"double"},{name:"Tt",type:["null",{type:"record",name:"SoundPosSettings",fields:[{name:"ut",type:["null","string",Ct],default:null},{name:"Jt",type:["null","double"],default:null},{name:"zt",type:["null","double"],default:null}]}],default:null}]},{name:"animateEntity",type:"record",fields:[{name:"Fk",type:"string"},{name:"pk",type:"int"},{name:"animationScript",type:["null","string"]},{name:"ak",type:"double"},{name:"sk",type:"double"}]},{name:"bullet",type:"record",fields:[{name:"dB",type:"string"},{name:"bulletDirections",type:{type:"array",items:Ct}}]},{name:"lifeformHealth",type:"record",fields:[{name:"yB",type:"string"},{name:"BS",type:["null","double"],default:null},{name:"kS",type:["null","double"],default:null}]},{name:"particleEffectPlayed",type:"record",fields:[{name:"opts",type:"string"}]},{name:"flyingMiddleText",type:"record",fields:[{name:"content",type:"string"},{name:"sS",type:"double"},{name:"angle",type:"double"},{name:"CS",type:"int"}]},{name:"playerKilled",type:"record",fields:[{name:"deadEId",type:"string"},{name:"killerEId",type:"string"},{name:"withItem",type:"string"},{name:"killstreak",type:"int"}]},{name:"customKillfeed",type:"record",fields:[{name:"killer",type:{type:"record",name:"RecordedKillfeedParty",fields:[{name:"eId",type:["null","string"],default:null},{name:"name",type:["null","string"],default:null},{name:"colour",type:["null","string"],default:null}]}},{name:"victim",type:"RecordedKillfeedParty"},{name:"withItem",type:"string"}]}],Rt=[{name:"position",type:Ct},{name:"direction",type:Ct},{name:"firstPerson",type:"boolean"},{name:"aiming",type:"boolean"},{name:"reloading",type:"boolean"},{name:"charging",type:"boolean"}];function Et(){const tt=[{name:"entities",type:{type:"map",values:qt}},{name:"items",type:{type:"map",values:zt}},{name:"camera",type:{type:"record",name:"ReplayCameraState",fields:Rt}},{name:"hotbar",type:["null",{type:"record",name:"HotbarFieldDelta",fields:[{name:"fullSlotsArray",type:"boolean"},{name:"entries",type:{type:"array",items:ot}}]}],default:null},{name:"playerHud",type:["null",et],default:null}];return tt.push({name:"effects",type:["null",{type:"array",items:{type:"record",name:"ReplayActiveEffect",fields:[{name:"yB",type:"string"},{name:"name",type:"string"},{name:"icon",type:"string"},{name:"level",type:"float"},{name:"displayName",type:["null","string"],default:null},{name:"endTick",type:["null","int"],default:null},{name:"showInNametag",type:"boolean"}]}}],default:null}),tt.push({name:"uiElements",type:Ht},{name:"environment",type:vt},{name:"structuralEvents",type:{type:"array",items:It}},{name:"ephemeralEvents",type:{type:"array",items:Gt}}),tt}const tr={name:"editState",type:{type:"record",name:"ReplayEditState",fields:[{name:"cameraKeyframes",type:{type:"array",items:{type:"record",name:"ReplayCameraKeyframe",fields:[{name:"kn",type:"int"},{name:"position",type:Ct},{name:"direction",type:Ct},{name:"easing",type:Ct}]}}},{name:"playbackMark",type:["null",{type:"record",name:"ReplayPlaybackMark",fields:[{name:"inTick",type:"int"},{name:"outTick",type:"int"}]}],default:null}]}};let rr;function Br(tt){if(9===tt)return rr??=(rt=[{name:"meta",type:{type:"record",name:"RecordingMeta",fields:[{name:"formatVersion",type:"int"},{name:"recordedAt",type:"string"},{name:"hn",type:"int"},{name:"keyframeIntervalTicks",type:"int"},{name:"gameNameWithVariation",type:"string"},{name:"lobbyName",type:"string"},{name:"gameName",type:"string"},{name:"variation",type:["null","string"],default:null},{name:"lobbyType",type:"int"},{name:"localPlayerEntityId",type:"string"},{name:"serverPlayerEntityId",type:"string"}]}},{name:"initialChunks",type:{type:"array",items:{type:"record",name:"InitialChunk",fields:[{name:"chunkPos",type:Vt},{name:"rle",type:"bytes"},{name:"sharedBlockData",type:"string"}]}}},{name:"ticks",type:{type:"array",items:{type:"record",name:"RecordingTick",fields:Et()}}},tr],St().Type.forSchema({type:"record",name:"RecordingState",fields:rt},{qx:Object.create(null)})),rr;var rt}const kr=[9];Error;const Sr=["type","name","position","rotation","scale","speed","jumping","crouching","cameraPitch","armSwinging","heldItemName","heldItemEnchantmentTier","pose","followingEId","followingOffset","shouldMatchFollowingEntityRotation","meshOffset","baseRenderHeading","armour","Qn","playerCustomisations","variation","metaInfo","soundName","volume","refDistance","maxHearDist","rate","ridingVehicleEId","leaderboardTop","meshKind","meshOpts","aiState","meshAttachments","meshParticleSystems","breaking"];var Nr=Bt(35);function gr(tt){let rt=tt.length;for(;--rt>=0;)tt[rt]=0}const Lr=256,Yr=286,Dr=30,dr=15,xr=new Uint8Array([0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0]),nr=new Uint8Array([0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13]),Ur=new Uint8Array([0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,3,7]),Mr=new Uint8Array([16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15]),ir=new Array(576);gr(ir);const Wr=new Array(60);gr(Wr);const fr=new Array(512);gr(fr);const Kr=new Array(256);gr(Kr);const Zr=new Array(29);gr(Zr);const Xr=new Array(Dr);function Qr(tt,rt,Bt,kt,St){this.static_tree=tt,this.extra_bits=rt,this.extra_base=Bt,this.elems=kt,this.max_length=St,this.has_stree=tt&&tt.length}let wr,hr,Or;function jr(tt,rt){this.dyn_tree=tt,this.max_code=0,this.stat_desc=rt}gr(Xr);const Pr=tt=>tt<256?fr[tt]:fr[256+(tt>>>7)],cr=(tt,rt)=>{tt.pending_buf[tt.pending++]=255&rt,tt.pending_buf[tt.pending++]=rt>>>8&255},br=(tt,rt,Bt)=>{tt.bi_valid>16-Bt?(tt.bi_buf|=rt<<tt.bi_valid&65535,cr(tt,tt.bi_buf),tt.bi_buf=rt>>16-tt.bi_valid,tt.bi_valid+=Bt-16):(tt.bi_buf|=rt<<tt.bi_valid&65535,tt.bi_valid+=Bt)},mr=(tt,rt,Bt)=>{br(tt,Bt[2*rt],Bt[2*rt+1])},yr=(tt,rt)=>{let Bt=0;do{Bt|=1&tt,tt>>>=1,Bt<<=1}while(--rt>0);return Bt>>>1},Fr=(tt,rt,Bt)=>{const kt=new Array(16);let St,Nt,gt=0;for(St=1;St<=dr;St++)kt[St]=gt=gt+Bt[St-1]<<1;for(Nt=0;Nt<=rt;Nt++){let rt=tt[2*Nt+1];0!==rt&&(tt[2*Nt]=yr(kt[rt]++,rt))}},pr=tt=>{let rt;for(rt=0;rt<Yr;rt++)tt.dyn_ltree[2*rt]=0;for(rt=0;rt<Dr;rt++)tt.dyn_dtree[2*rt]=0;for(rt=0;rt<19;rt++)tt.bl_tree[2*rt]=0;tt.dyn_ltree[512]=1,tt.opt_len=tt.static_len=0,tt.last_lit=tt.matches=0},ar=tt=>{tt.bi_valid>8?cr(tt,tt.bi_buf):tt.bi_valid>0&&(tt.pending_buf[tt.pending++]=tt.bi_buf),tt.bi_buf=0,tt.bi_valid=0},sr=(tt,rt,Bt,kt)=>{const St=2*rt,Nt=2*Bt;return tt[St]<tt[Nt]||tt[St]===tt[Nt]&&kt[rt]<=kt[Bt]},Cr=(tt,rt,Bt)=>{const kt=tt.heap[Bt];let St=Bt<<1;for(;St<=tt.heap_len&&(St<tt.heap_len&&sr(rt,tt.heap[St+1],tt.heap[St],tt.depth)&&St++,!sr(rt,kt,tt.heap[St],tt.depth));)tt.heap[Bt]=tt.heap[St],Bt=St,St<<=1;tt.heap[Bt]=kt},Vr=(tt,rt,Bt)=>{let kt,St,Nt,gt,Lt=0;if(0!==tt.last_lit)do{kt=tt.pending_buf[tt.d_buf+2*Lt]<<8|tt.pending_buf[tt.d_buf+2*Lt+1],St=tt.pending_buf[tt.l_buf+Lt],Lt++,0===kt?mr(tt,St,rt):(Nt=Kr[St],mr(tt,Nt+Lr+1,rt),gt=xr[Nt],0!==gt&&(St-=Zr[Nt],br(tt,St,gt)),kt--,Nt=Pr(kt),mr(tt,Nt,Bt),gt=nr[Nt],0!==gt&&(kt-=Xr[Nt],br(tt,kt,gt)))}while(Lt<tt.last_lit);mr(tt,256,rt)},Tr=(tt,rt)=>{const Bt=rt.dyn_tree,kt=rt.stat_desc.static_tree,St=rt.stat_desc.has_stree,Nt=rt.stat_desc.elems;let gt,Lt,Yt,Dt=-1;for(tt.heap_len=0,tt.heap_max=573,gt=0;gt<Nt;gt++)0!==Bt[2*gt]?(tt.heap[++tt.heap_len]=Dt=gt,tt.depth[gt]=0):Bt[2*gt+1]=0;for(;tt.heap_len<2;)Yt=tt.heap[++tt.heap_len]=Dt<2?++Dt:0,Bt[2*Yt]=1,tt.depth[Yt]=0,tt.opt_len--,St&&(tt.static_len-=kt[2*Yt+1]);for(rt.max_code=Dt,gt=tt.heap_len>>1;gt>=1;gt--)Cr(tt,Bt,gt);Yt=Nt;do{gt=tt.heap[1],tt.heap[1]=tt.heap[tt.heap_len--],Cr(tt,Bt,1),Lt=tt.heap[1],tt.heap[--tt.heap_max]=gt,tt.heap[--tt.heap_max]=Lt,Bt[2*Yt]=Bt[2*gt]+Bt[2*Lt],tt.depth[Yt]=(tt.depth[gt]>=tt.depth[Lt]?tt.depth[gt]:tt.depth[Lt])+1,Bt[2*gt+1]=Bt[2*Lt+1]=Yt,tt.heap[1]=Yt++,Cr(tt,Bt,1)}while(tt.heap_len>=2);tt.heap[--tt.heap_max]=tt.heap[1],((tt,rt)=>{const Bt=rt.dyn_tree,kt=rt.max_code,St=rt.stat_desc.static_tree,Nt=rt.stat_desc.has_stree,gt=rt.stat_desc.extra_bits,Lt=rt.stat_desc.extra_base,Yt=rt.stat_desc.max_length;let Dt,dt,xt,nt,Ut,Mt,it=0;for(nt=0;nt<=dr;nt++)tt.bl_count[nt]=0;for(Bt[2*tt.heap[tt.heap_max]+1]=0,Dt=tt.heap_max+1;Dt<573;Dt++)dt=tt.heap[Dt],nt=Bt[2*Bt[2*dt+1]+1]+1,nt>Yt&&(nt=Yt,it++),Bt[2*dt+1]=nt,dt>kt||(tt.bl_count[nt]++,Ut=0,dt>=Lt&&(Ut=gt[dt-Lt]),Mt=Bt[2*dt],tt.opt_len+=Mt*(nt+Ut),Nt&&(tt.static_len+=Mt*(St[2*dt+1]+Ut)));if(0!==it){do{for(nt=Yt-1;0===tt.bl_count[nt];)nt--;tt.bl_count[nt]--,tt.bl_count[nt+1]+=2,tt.bl_count[Yt]--,it-=2}while(it>0);for(nt=Yt;0!==nt;nt--)for(dt=tt.bl_count[nt];0!==dt;)xt=tt.heap[--Dt],xt>kt||(Bt[2*xt+1]!==nt&&(tt.opt_len+=(nt-Bt[2*xt+1])*Bt[2*xt],Bt[2*xt+1]=nt),dt--)}})(tt,rt),Fr(Bt,Dt,tt.bl_count)},ur=(tt,rt,Bt)=>{let kt,St,Nt=-1,gt=rt[1],Lt=0,Yt=7,Dt=4;for(0===gt&&(Yt=138,Dt=3),rt[2*(Bt+1)+1]=65535,kt=0;kt<=Bt;kt++)St=gt,gt=rt[2*(kt+1)+1],++Lt<Yt&&St===gt||(Lt<Dt?tt.bl_tree[2*St]+=Lt:0!==St?(St!==Nt&&tt.bl_tree[2*St]++,tt.bl_tree[32]++):Lt<=10?tt.bl_tree[34]++:tt.bl_tree[36]++,Lt=0,Nt=St,0===gt?(Yt=138,Dt=3):St===gt?(Yt=6,Dt=3):(Yt=7,Dt=4))},Jr=(tt,rt,Bt)=>{let kt,St,Nt=-1,gt=rt[1],Lt=0,Yt=7,Dt=4;for(0===gt&&(Yt=138,Dt=3),kt=0;kt<=Bt;kt++)if(St=gt,gt=rt[2*(kt+1)+1],!(++Lt<Yt&&St===gt)){if(Lt<Dt)do{mr(tt,St,tt.bl_tree)}while(0!==--Lt);else 0!==St?(St!==Nt&&(mr(tt,St,tt.bl_tree),Lt--),mr(tt,16,tt.bl_tree),br(tt,Lt-3,2)):Lt<=10?(mr(tt,17,tt.bl_tree),br(tt,Lt-3,3)):(mr(tt,18,tt.bl_tree),br(tt,Lt-11,7));Lt=0,Nt=St,0===gt?(Yt=138,Dt=3):St===gt?(Yt=6,Dt=3):(Yt=7,Dt=4)}};let Ar=!1;const qr=(tt,rt,Bt,kt)=>{br(tt,0+(kt?1:0),3),((tt,rt,Bt,kt)=>{ar(tt),kt&&(cr(tt,Bt),cr(tt,~Bt)),tt.pending_buf.set(tt.window.subarray(rt,rt+Bt),tt.pending),tt.pending+=Bt})(tt,rt,Bt,!0)};var zr=(tt,rt,Bt,kt)=>{let St,Nt,gt=0;tt.level>0?(2===tt.strm.data_type&&(tt.strm.data_type=(tt=>{let rt,Bt=4093624447;for(rt=0;rt<=31;rt++,Bt>>>=1)if(1&Bt&&0!==tt.dyn_ltree[2*rt])return 0;if(0!==tt.dyn_ltree[18]||0!==tt.dyn_ltree[20]||0!==tt.dyn_ltree[26])return 1;for(rt=32;rt<Lr;rt++)if(0!==tt.dyn_ltree[2*rt])return 1;return 0})(tt)),Tr(tt,tt.l_desc),Tr(tt,tt.d_desc),gt=(tt=>{let rt;for(ur(tt,tt.dyn_ltree,tt.l_desc.max_code),ur(tt,tt.dyn_dtree,tt.d_desc.max_code),Tr(tt,tt.bl_desc),rt=18;rt>=3&&0===tt.bl_tree[2*Mr[rt]+1];rt--);return tt.opt_len+=3*(rt+1)+5+5+4,rt})(tt),St=tt.opt_len+3+7>>>3,Nt=tt.static_len+3+7>>>3,Nt<=St&&(St=Nt)):St=Nt=Bt+5,Bt+4<=St&&-1!==rt?qr(tt,rt,Bt,kt):4===tt.strategy||Nt===St?(br(tt,2+(kt?1:0),3),Vr(tt,ir,Wr)):(br(tt,4+(kt?1:0),3),((tt,rt,Bt,kt)=>{let St;for(br(tt,rt-257,5),br(tt,Bt-1,5),br(tt,kt-4,4),St=0;St<kt;St++)br(tt,tt.bl_tree[2*Mr[St]+1],3);Jr(tt,tt.dyn_ltree,rt-1),Jr(tt,tt.dyn_dtree,Bt-1)})(tt,tt.l_desc.max_code+1,tt.d_desc.max_code+1,gt+1),Vr(tt,tt.dyn_ltree,tt.dyn_dtree)),pr(tt),kt&&ar(tt)},lr={_tr_init:tt=>{Ar||((()=>{let tt,rt,Bt,kt,St;const Nt=new Array(16);for(Bt=0,kt=0;kt<28;kt++)for(Zr[kt]=Bt,tt=0;tt<1<<xr[kt];tt++)Kr[Bt++]=kt;for(Kr[Bt-1]=kt,St=0,kt=0;kt<16;kt++)for(Xr[kt]=St,tt=0;tt<1<<nr[kt];tt++)fr[St++]=kt;for(St>>=7;kt<Dr;kt++)for(Xr[kt]=St<<7,tt=0;tt<1<<nr[kt]-7;tt++)fr[256+St++]=kt;for(rt=0;rt<=dr;rt++)Nt[rt]=0;for(tt=0;tt<=143;)ir[2*tt+1]=8,tt++,Nt[8]++;for(;tt<=255;)ir[2*tt+1]=9,tt++,Nt[9]++;for(;tt<=279;)ir[2*tt+1]=7,tt++,Nt[7]++;for(;tt<=287;)ir[2*tt+1]=8,tt++,Nt[8]++;for(Fr(ir,287,Nt),tt=0;tt<Dr;tt++)Wr[2*tt+1]=5,Wr[2*tt]=yr(tt,5);wr=new Qr(ir,xr,257,Yr,dr),hr=new Qr(Wr,nr,0,Dr,dr),Or=new Qr(new Array(0),Ur,0,19,7)})(),Ar=!0),tt.l_desc=new jr(tt.dyn_ltree,wr),tt.d_desc=new jr(tt.dyn_dtree,hr),tt.bl_desc=new jr(tt.bl_tree,Or),tt.bi_buf=0,tt.bi_valid=0,pr(tt)},_tr_stored_block:qr,_tr_flush_block:zr,_tr_tally:(tt,rt,Bt)=>(tt.pending_buf[tt.d_buf+2*tt.last_lit]=rt>>>8&255,tt.pending_buf[tt.d_buf+2*tt.last_lit+1]=255&rt,tt.pending_buf[tt.l_buf+tt.last_lit]=255&Bt,tt.last_lit++,0===rt?tt.dyn_ltree[2*Bt]++:(tt.matches++,rt--,tt.dyn_ltree[2*(Kr[Bt]+Lr+1)]++,tt.dyn_dtree[2*Pr(rt)]++),tt.last_lit===tt.lit_bufsize-1),_tr_align:tt=>{br(tt,2,3),mr(tt,256,ir),(tt=>{16===tt.bi_valid?(cr(tt,tt.bi_buf),tt.bi_buf=0,tt.bi_valid=0):tt.bi_valid>=8&&(tt.pending_buf[tt.pending++]=255&tt.bi_buf,tt.bi_buf>>=8,tt.bi_valid-=8)})(tt)}};var or=(tt,rt,Bt,kt)=>{let St=65535&tt,Nt=tt>>>16&65535,gt=0;for(;0!==Bt;){gt=Bt>2e3?2e3:Bt,Bt-=gt;do{St=St+rt[kt++]|0,Nt=Nt+St|0}while(--gt);St%=65521,Nt%=65521}return St|Nt<<16};const er=new Uint32Array((()=>{let tt,rt=[];for(var Bt=0;Bt<256;Bt++){tt=Bt;for(var kt=0;kt<8;kt++)tt=1&tt?3988292384^tt>>>1:tt>>>1;rt[Bt]=tt}return rt})());var Hr=(tt,rt,Bt,kt)=>{const St=er,Nt=kt+Bt;tt^=-1;for(let gt=kt;gt<Nt;gt++)tt=tt>>>8^St[255&(tt^rt[gt])];return~tt},vr={2:"need dictionary",1:"stream end",0:"","-1":"file error","-2":"stream error","-3":"data error","-4":"insufficient memory","-5":"buffer error","-6":"incompatible version"},Ir={Z_NO_FLUSH:0,Z_PARTIAL_FLUSH:1,Z_SYNC_FLUSH:2,Z_FULL_FLUSH:3,Z_FINISH:4,Z_BLOCK:5,Z_TREES:6,Z_OK:0,Z_STREAM_END:1,Z_NEED_DICT:2,Z_ERRNO:-1,Z_STREAM_ERROR:-2,Z_DATA_ERROR:-3,Z_MEM_ERROR:-4,Z_BUF_ERROR:-5,Z_NO_COMPRESSION:0,Z_BEST_SPEED:1,Z_BEST_COMPRESSION:9,Z_DEFAULT_COMPRESSION:-1,Z_FILTERED:1,Z_HUFFMAN_ONLY:2,Z_RLE:3,Z_FIXED:4,Z_DEFAULT_STRATEGY:0,Z_BINARY:0,Z_TEXT:1,Z_UNKNOWN:2,Z_DEFLATED:8};const{_tr_init:Gr,_tr_stored_block:Rr,_tr_flush_block:Er,_tr_tally:tB,_tr_align:rB}=lr,{Z_NO_FLUSH:BB,Z_PARTIAL_FLUSH:kB,Z_FULL_FLUSH:SB,Z_FINISH:NB,Z_BLOCK:gB,Z_OK:LB,Z_STREAM_END:YB,Z_STREAM_ERROR:DB,Z_DATA_ERROR:dB,Z_BUF_ERROR:xB,Z_DEFAULT_COMPRESSION:nB,Z_FILTERED:UB,Z_HUFFMAN_ONLY:MB,Z_RLE:iB,Z_FIXED:WB,Z_DEFAULT_STRATEGY:fB,Z_UNKNOWN:KB,Z_DEFLATED:ZB}=Ir,XB=258,QB=262,wB=103,hB=113,OB=666,jB=(tt,rt)=>(tt.Lx=vr[rt],rt),PB=tt=>(tt<<1)-(tt>4?9:0),cB=tt=>{let rt=tt.length;for(;--rt>=0;)tt[rt]=0};let bB=(tt,rt,Bt)=>(rt<<tt.hash_shift^Bt)&tt.hash_mask;const mB=tt=>{const rt=tt.state;let Bt=rt.pending;Bt>tt.avail_out&&(Bt=tt.avail_out),0!==Bt&&(tt.output.set(rt.pending_buf.subarray(rt.pending_out,rt.pending_out+Bt),tt.next_out),tt.next_out+=Bt,rt.pending_out+=Bt,tt.total_out+=Bt,tt.avail_out-=Bt,rt.pending-=Bt,0===rt.pending&&(rt.pending_out=0))},yB=(tt,rt)=>{Er(tt,tt.block_start>=0?tt.block_start:-1,tt.strstart-tt.block_start,rt),tt.block_start=tt.strstart,mB(tt.strm)},FB=(tt,rt)=>{tt.pending_buf[tt.pending++]=rt},pB=(tt,rt)=>{tt.pending_buf[tt.pending++]=rt>>>8&255,tt.pending_buf[tt.pending++]=255&rt},aB=(tt,rt,Bt,kt)=>{let St=tt.avail_in;return St>kt&&(St=kt),0===St?0:(tt.avail_in-=St,rt.set(tt.input.subarray(tt.next_in,tt.next_in+St),Bt),1===tt.state.wrap?tt.adler=or(tt.adler,rt,St,Bt):2===tt.state.wrap&&(tt.adler=Hr(tt.adler,rt,St,Bt)),tt.next_in+=St,tt.total_in+=St,St)},sB=(tt,rt)=>{let Bt,kt,St=tt.max_chain_length,Nt=tt.strstart,gt=tt.prev_length,Lt=tt.nice_match;const Yt=tt.strstart>tt.w_size-QB?tt.strstart-(tt.w_size-QB):0,Dt=tt.window,dt=tt.w_mask,xt=tt.prev,nt=tt.strstart+XB;let Ut=Dt[Nt+gt-1],Mt=Dt[Nt+gt];tt.prev_length>=tt.good_match&&(St>>=2),Lt>tt.lookahead&&(Lt=tt.lookahead);do{if(Bt=rt,Dt[Bt+gt]===Mt&&Dt[Bt+gt-1]===Ut&&Dt[Bt]===Dt[Nt]&&Dt[++Bt]===Dt[Nt+1]){Nt+=2,Bt++;do{}while(Dt[++Nt]===Dt[++Bt]&&Dt[++Nt]===Dt[++Bt]&&Dt[++Nt]===Dt[++Bt]&&Dt[++Nt]===Dt[++Bt]&&Dt[++Nt]===Dt[++Bt]&&Dt[++Nt]===Dt[++Bt]&&Dt[++Nt]===Dt[++Bt]&&Dt[++Nt]===Dt[++Bt]&&Nt<nt);if(kt=XB-(nt-Nt),Nt=nt-XB,kt>gt){if(tt.match_start=rt,gt=kt,kt>=Lt)break;Ut=Dt[Nt+gt-1],Mt=Dt[Nt+gt]}}}while((rt=xt[rt&dt])>Yt&&0!==--St);return gt<=tt.lookahead?gt:tt.lookahead},CB=tt=>{const rt=tt.w_size;let Bt,kt,St,Nt,gt;do{if(Nt=tt.window_size-tt.lookahead-tt.strstart,tt.strstart>=rt+(rt-QB)){tt.window.set(tt.window.subarray(rt,rt+rt),0),tt.match_start-=rt,tt.strstart-=rt,tt.block_start-=rt,kt=tt.hash_size,Bt=kt;do{St=tt.head[--Bt],tt.head[Bt]=St>=rt?St-rt:0}while(--kt);kt=rt,Bt=kt;do{St=tt.prev[--Bt],tt.prev[Bt]=St>=rt?St-rt:0}while(--kt);Nt+=rt}if(0===tt.strm.avail_in)break;if(kt=aB(tt.strm,tt.window,tt.strstart+tt.lookahead,Nt),tt.lookahead+=kt,tt.lookahead+tt.insert>=3)for(gt=tt.strstart-tt.insert,tt.ins_h=tt.window[gt],tt.ins_h=bB(tt,tt.ins_h,tt.window[gt+1]);tt.insert&&(tt.ins_h=bB(tt,tt.ins_h,tt.window[gt+3-1]),tt.prev[gt&tt.w_mask]=tt.head[tt.ins_h],tt.head[tt.ins_h]=gt,gt++,tt.insert--,!(tt.lookahead+tt.insert<3)););}while(tt.lookahead<QB&&0!==tt.strm.avail_in)},VB=(tt,rt)=>{let Bt,kt;for(;;){if(tt.lookahead<QB){if(CB(tt),tt.lookahead<QB&&rt===BB)return 1;if(0===tt.lookahead)break}if(Bt=0,tt.lookahead>=3&&(tt.ins_h=bB(tt,tt.ins_h,tt.window[tt.strstart+3-1]),Bt=tt.prev[tt.strstart&tt.w_mask]=tt.head[tt.ins_h],tt.head[tt.ins_h]=tt.strstart),0!==Bt&&tt.strstart-Bt<=tt.w_size-QB&&(tt.match_length=sB(tt,Bt)),tt.match_length>=3)if(kt=tB(tt,tt.strstart-tt.match_start,tt.match_length-3),tt.lookahead-=tt.match_length,tt.match_length<=tt.max_lazy_match&&tt.lookahead>=3){tt.match_length--;do{tt.strstart++,tt.ins_h=bB(tt,tt.ins_h,tt.window[tt.strstart+3-1]),Bt=tt.prev[tt.strstart&tt.w_mask]=tt.head[tt.ins_h],tt.head[tt.ins_h]=tt.strstart}while(0!==--tt.match_length);tt.strstart++}else tt.strstart+=tt.match_length,tt.match_length=0,tt.ins_h=tt.window[tt.strstart],tt.ins_h=bB(tt,tt.ins_h,tt.window[tt.strstart+1]);else kt=tB(tt,0,tt.window[tt.strstart]),tt.lookahead--,tt.strstart++;if(kt&&(yB(tt,!1),0===tt.strm.avail_out))return 1}return tt.insert=tt.strstart<2?tt.strstart:2,rt===NB?(yB(tt,!0),0===tt.strm.avail_out?3:4):tt.last_lit&&(yB(tt,!1),0===tt.strm.avail_out)?1:2},TB=(tt,rt)=>{let Bt,kt,St;for(;;){if(tt.lookahead<QB){if(CB(tt),tt.lookahead<QB&&rt===BB)return 1;if(0===tt.lookahead)break}if(Bt=0,tt.lookahead>=3&&(tt.ins_h=bB(tt,tt.ins_h,tt.window[tt.strstart+3-1]),Bt=tt.prev[tt.strstart&tt.w_mask]=tt.head[tt.ins_h],tt.head[tt.ins_h]=tt.strstart),tt.prev_length=tt.match_length,tt.prev_match=tt.match_start,tt.match_length=2,0!==Bt&&tt.prev_length<tt.max_lazy_match&&tt.strstart-Bt<=tt.w_size-QB&&(tt.match_length=sB(tt,Bt),tt.match_length<=5&&(tt.strategy===UB||3===tt.match_length&&tt.strstart-tt.match_start>4096)&&(tt.match_length=2)),tt.prev_length>=3&&tt.match_length<=tt.prev_length){St=tt.strstart+tt.lookahead-3,kt=tB(tt,tt.strstart-1-tt.prev_match,tt.prev_length-3),tt.lookahead-=tt.prev_length-1,tt.prev_length-=2;do{++tt.strstart<=St&&(tt.ins_h=bB(tt,tt.ins_h,tt.window[tt.strstart+3-1]),Bt=tt.prev[tt.strstart&tt.w_mask]=tt.head[tt.ins_h],tt.head[tt.ins_h]=tt.strstart)}while(0!==--tt.prev_length);if(tt.match_available=0,tt.match_length=2,tt.strstart++,kt&&(yB(tt,!1),0===tt.strm.avail_out))return 1}else if(tt.match_available){if(kt=tB(tt,0,tt.window[tt.strstart-1]),kt&&yB(tt,!1),tt.strstart++,tt.lookahead--,0===tt.strm.avail_out)return 1}else tt.match_available=1,tt.strstart++,tt.lookahead--}return tt.match_available&&(kt=tB(tt,0,tt.window[tt.strstart-1]),tt.match_available=0),tt.insert=tt.strstart<2?tt.strstart:2,rt===NB?(yB(tt,!0),0===tt.strm.avail_out?3:4):tt.last_lit&&(yB(tt,!1),0===tt.strm.avail_out)?1:2};function uB(tt,rt,Bt,kt,St){this.good_length=tt,this.max_lazy=rt,this.nice_length=Bt,this.max_chain=kt,this.func=St}const JB=[new uB(0,0,0,0,((tt,rt)=>{let Bt=65535;for(Bt>tt.pending_buf_size-5&&(Bt=tt.pending_buf_size-5);;){if(tt.lookahead<=1){if(CB(tt),0===tt.lookahead&&rt===BB)return 1;if(0===tt.lookahead)break}tt.strstart+=tt.lookahead,tt.lookahead=0;const kt=tt.block_start+Bt;if((0===tt.strstart||tt.strstart>=kt)&&(tt.lookahead=tt.strstart-kt,tt.strstart=kt,yB(tt,!1),0===tt.strm.avail_out))return 1;if(tt.strstart-tt.block_start>=tt.w_size-QB&&(yB(tt,!1),0===tt.strm.avail_out))return 1}return tt.insert=0,rt===NB?(yB(tt,!0),0===tt.strm.avail_out?3:4):(tt.strstart>tt.block_start&&(yB(tt,!1),tt.strm.avail_out),1)})),new uB(4,4,8,4,VB),new uB(4,5,16,8,VB),new uB(4,6,32,32,VB),new uB(4,4,16,16,TB),new uB(8,16,32,32,TB),new uB(8,16,128,128,TB),new uB(8,32,128,256,TB),new uB(32,128,258,1024,TB),new uB(32,258,258,4096,TB)];function AB(){this.strm=null,this.status=0,this.pending_buf=null,this.pending_buf_size=0,this.pending_out=0,this.pending=0,this.wrap=0,this.gzhead=null,this.gzindex=0,this.method=ZB,this.last_flush=-1,this.w_size=0,this.w_bits=0,this.w_mask=0,this.window=null,this.window_size=0,this.prev=null,this.head=null,this.ins_h=0,this.hash_size=0,this.hash_bits=0,this.hash_mask=0,this.hash_shift=0,this.block_start=0,this.match_length=0,this.prev_match=0,this.match_available=0,this.strstart=0,this.match_start=0,this.lookahead=0,this.prev_length=0,this.max_chain_length=0,this.max_lazy_match=0,this.level=0,this.strategy=0,this.good_match=0,this.nice_match=0,this.dyn_ltree=new Uint16Array(1146),this.dyn_dtree=new Uint16Array(122),this.bl_tree=new Uint16Array(78),cB(this.dyn_ltree),cB(this.dyn_dtree),cB(this.bl_tree),this.l_desc=null,this.d_desc=null,this.bl_desc=null,this.bl_count=new Uint16Array(16),this.heap=new Uint16Array(573),cB(this.heap),this.heap_len=0,this.heap_max=0,this.depth=new Uint16Array(573),cB(this.depth),this.l_buf=0,this.lit_bufsize=0,this.last_lit=0,this.d_buf=0,this.opt_len=0,this.static_len=0,this.matches=0,this.insert=0,this.bi_buf=0,this.bi_valid=0}const qB=tt=>{if(!tt||!tt.state)return jB(tt,DB);tt.total_in=tt.total_out=0,tt.data_type=KB;const rt=tt.state;return rt.pending=0,rt.pending_out=0,rt.wrap<0&&(rt.wrap=-rt.wrap),rt.status=rt.wrap?42:hB,tt.adler=2===rt.wrap?0:1,rt.last_flush=BB,Gr(rt),LB},zB=tt=>{const rt=qB(tt);var Bt;return rt===LB&&((Bt=tt.state).window_size=2*Bt.w_size,cB(Bt.head),Bt.max_lazy_match=JB[Bt.level].max_lazy,Bt.good_match=JB[Bt.level].good_length,Bt.nice_match=JB[Bt.level].nice_length,Bt.max_chain_length=JB[Bt.level].max_chain,Bt.strstart=0,Bt.block_start=0,Bt.lookahead=0,Bt.insert=0,Bt.match_length=Bt.prev_length=2,Bt.match_available=0,Bt.ins_h=0),rt},lB=(tt,rt,Bt,kt,St,Nt)=>{if(!tt)return DB;let gt=1;if(rt===nB&&(rt=6),kt<0?(gt=0,kt=-kt):kt>15&&(gt=2,kt-=16),St<1||St>9||Bt!==ZB||kt<8||kt>15||rt<0||rt>9||Nt<0||Nt>WB)return jB(tt,DB);8===kt&&(kt=9);const Lt=new AB;return tt.state=Lt,Lt.strm=tt,Lt.wrap=gt,Lt.gzhead=null,Lt.w_bits=kt,Lt.w_size=1<<Lt.w_bits,Lt.w_mask=Lt.w_size-1,Lt.hash_bits=St+7,Lt.hash_size=1<<Lt.hash_bits,Lt.hash_mask=Lt.hash_size-1,Lt.hash_shift=~~((Lt.hash_bits+3-1)/3),Lt.window=new Uint8Array(2*Lt.w_size),Lt.head=new Uint16Array(Lt.hash_size),Lt.prev=new Uint16Array(Lt.w_size),Lt.lit_bufsize=1<<St+6,Lt.pending_buf_size=4*Lt.lit_bufsize,Lt.pending_buf=new Uint8Array(Lt.pending_buf_size),Lt.d_buf=1*Lt.lit_bufsize,Lt.l_buf=3*Lt.lit_bufsize,Lt.level=rt,Lt.strategy=Nt,Lt.method=Bt,zB(tt)};var oB=(tt,rt)=>{let Bt,kt;if(!tt||!tt.state||rt>gB||rt<0)return tt?jB(tt,DB):DB;const St=tt.state;if(!tt.output||!tt.input&&0!==tt.avail_in||St.status===OB&&rt!==NB)return jB(tt,0===tt.avail_out?xB:DB);St.strm=tt;const Nt=St.last_flush;if(St.last_flush=rt,42===St.status)if(2===St.wrap)tt.adler=0,FB(St,31),FB(St,139),FB(St,8),St.gzhead?(FB(St,(St.gzhead.text?1:0)+(St.gzhead.hcrc?2:0)+(St.gzhead.extra?4:0)+(St.gzhead.name?8:0)+(St.gzhead.comment?16:0)),FB(St,255&St.gzhead.time),FB(St,St.gzhead.time>>8&255),FB(St,St.gzhead.time>>16&255),FB(St,St.gzhead.time>>24&255),FB(St,9===St.level?2:St.strategy>=MB||St.level<2?4:0),FB(St,255&St.gzhead.os),St.gzhead.extra&&St.gzhead.extra.length&&(FB(St,255&St.gzhead.extra.length),FB(St,St.gzhead.extra.length>>8&255)),St.gzhead.hcrc&&(tt.adler=Hr(tt.adler,St.pending_buf,St.pending,0)),St.gzindex=0,St.status=69):(FB(St,0),FB(St,0),FB(St,0),FB(St,0),FB(St,0),FB(St,9===St.level?2:St.strategy>=MB||St.level<2?4:0),FB(St,3),St.status=hB);else{let rt=ZB+(St.w_bits-8<<4)<<8,Bt=-1;Bt=St.strategy>=MB||St.level<2?0:St.level<6?1:6===St.level?2:3,rt|=Bt<<6,0!==St.strstart&&(rt|=32),rt+=31-rt%31,St.status=hB,pB(St,rt),0!==St.strstart&&(pB(St,tt.adler>>>16),pB(St,65535&tt.adler)),tt.adler=1}if(69===St.status)if(St.gzhead.extra){for(Bt=St.pending;St.gzindex<(65535&St.gzhead.extra.length)&&(St.pending!==St.pending_buf_size||(St.gzhead.hcrc&&St.pending>Bt&&(tt.adler=Hr(tt.adler,St.pending_buf,St.pending-Bt,Bt)),mB(tt),Bt=St.pending,St.pending!==St.pending_buf_size));)FB(St,255&St.gzhead.extra[St.gzindex]),St.gzindex++;St.gzhead.hcrc&&St.pending>Bt&&(tt.adler=Hr(tt.adler,St.pending_buf,St.pending-Bt,Bt)),St.gzindex===St.gzhead.extra.length&&(St.gzindex=0,St.status=73)}else St.status=73;if(73===St.status)if(St.gzhead.name){Bt=St.pending;do{if(St.pending===St.pending_buf_size&&(St.gzhead.hcrc&&St.pending>Bt&&(tt.adler=Hr(tt.adler,St.pending_buf,St.pending-Bt,Bt)),mB(tt),Bt=St.pending,St.pending===St.pending_buf_size)){kt=1;break}kt=St.gzindex<St.gzhead.name.length?255&St.gzhead.name.charCodeAt(St.gzindex++):0,FB(St,kt)}while(0!==kt);St.gzhead.hcrc&&St.pending>Bt&&(tt.adler=Hr(tt.adler,St.pending_buf,St.pending-Bt,Bt)),0===kt&&(St.gzindex=0,St.status=91)}else St.status=91;if(91===St.status)if(St.gzhead.comment){Bt=St.pending;do{if(St.pending===St.pending_buf_size&&(St.gzhead.hcrc&&St.pending>Bt&&(tt.adler=Hr(tt.adler,St.pending_buf,St.pending-Bt,Bt)),mB(tt),Bt=St.pending,St.pending===St.pending_buf_size)){kt=1;break}kt=St.gzindex<St.gzhead.comment.length?255&St.gzhead.comment.charCodeAt(St.gzindex++):0,FB(St,kt)}while(0!==kt);St.gzhead.hcrc&&St.pending>Bt&&(tt.adler=Hr(tt.adler,St.pending_buf,St.pending-Bt,Bt)),0===kt&&(St.status=wB)}else St.status=wB;if(St.status===wB&&(St.gzhead.hcrc?(St.pending+2>St.pending_buf_size&&mB(tt),St.pending+2<=St.pending_buf_size&&(FB(St,255&tt.adler),FB(St,tt.adler>>8&255),tt.adler=0,St.status=hB)):St.status=hB),0!==St.pending){if(mB(tt),0===tt.avail_out)return St.last_flush=-1,LB}else if(0===tt.avail_in&&PB(rt)<=PB(Nt)&&rt!==NB)return jB(tt,xB);if(St.status===OB&&0!==tt.avail_in)return jB(tt,xB);if(0!==tt.avail_in||0!==St.lookahead||rt!==BB&&St.status!==OB){let Bt=St.strategy===MB?((tt,rt)=>{let Bt;for(;;){if(0===tt.lookahead&&(CB(tt),0===tt.lookahead)){if(rt===BB)return 1;break}if(tt.match_length=0,Bt=tB(tt,0,tt.window[tt.strstart]),tt.lookahead--,tt.strstart++,Bt&&(yB(tt,!1),0===tt.strm.avail_out))return 1}return tt.insert=0,rt===NB?(yB(tt,!0),0===tt.strm.avail_out?3:4):tt.last_lit&&(yB(tt,!1),0===tt.strm.avail_out)?1:2})(St,rt):St.strategy===iB?((tt,rt)=>{let Bt,kt,St,Nt;const gt=tt.window;for(;;){if(tt.lookahead<=XB){if(CB(tt),tt.lookahead<=XB&&rt===BB)return 1;if(0===tt.lookahead)break}if(tt.match_length=0,tt.lookahead>=3&&tt.strstart>0&&(St=tt.strstart-1,kt=gt[St],kt===gt[++St]&&kt===gt[++St]&&kt===gt[++St])){Nt=tt.strstart+XB;do{}while(kt===gt[++St]&&kt===gt[++St]&&kt===gt[++St]&&kt===gt[++St]&&kt===gt[++St]&&kt===gt[++St]&&kt===gt[++St]&&kt===gt[++St]&&St<Nt);tt.match_length=XB-(Nt-St),tt.match_length>tt.lookahead&&(tt.match_length=tt.lookahead)}if(tt.match_length>=3?(Bt=tB(tt,1,tt.match_length-3),tt.lookahead-=tt.match_length,tt.strstart+=tt.match_length,tt.match_length=0):(Bt=tB(tt,0,tt.window[tt.strstart]),tt.lookahead--,tt.strstart++),Bt&&(yB(tt,!1),0===tt.strm.avail_out))return 1}return tt.insert=0,rt===NB?(yB(tt,!0),0===tt.strm.avail_out?3:4):tt.last_lit&&(yB(tt,!1),0===tt.strm.avail_out)?1:2})(St,rt):JB[St.level].func(St,rt);if(3!==Bt&&4!==Bt||(St.status=OB),1===Bt||3===Bt)return 0===tt.avail_out&&(St.last_flush=-1),LB;if(2===Bt&&(rt===kB?rB(St):rt!==gB&&(Rr(St,0,0,!1),rt===SB&&(cB(St.head),0===St.lookahead&&(St.strstart=0,St.block_start=0,St.insert=0))),mB(tt),0===tt.avail_out))return St.last_flush=-1,LB}return rt!==NB?LB:St.wrap<=0?YB:(2===St.wrap?(FB(St,255&tt.adler),FB(St,tt.adler>>8&255),FB(St,tt.adler>>16&255),FB(St,tt.adler>>24&255),FB(St,255&tt.total_in),FB(St,tt.total_in>>8&255),FB(St,tt.total_in>>16&255),FB(St,tt.total_in>>24&255)):(pB(St,tt.adler>>>16),pB(St,65535&tt.adler)),mB(tt),St.wrap>0&&(St.wrap=-St.wrap),0!==St.pending?LB:YB)},eB=(tt,rt)=>{let Bt=rt.length;if(!tt||!tt.state)return DB;const kt=tt.state,St=kt.wrap;if(2===St||1===St&&42!==kt.status||kt.lookahead)return DB;if(1===St&&(tt.adler=or(tt.adler,rt,Bt,0)),kt.wrap=0,Bt>=kt.w_size){0===St&&(cB(kt.head),kt.strstart=0,kt.block_start=0,kt.insert=0);let tt=new Uint8Array(kt.w_size);tt.set(rt.subarray(Bt-kt.w_size,Bt),0),rt=tt,Bt=kt.w_size}const Nt=tt.avail_in,gt=tt.next_in,Lt=tt.input;for(tt.avail_in=Bt,tt.next_in=0,tt.input=rt,CB(kt);kt.lookahead>=3;){let tt=kt.strstart,rt=kt.lookahead-2;do{kt.ins_h=bB(kt,kt.ins_h,kt.window[tt+3-1]),kt.prev[tt&kt.w_mask]=kt.head[kt.ins_h],kt.head[kt.ins_h]=tt,tt++}while(--rt);kt.strstart=tt,kt.lookahead=2,CB(kt)}return kt.strstart+=kt.lookahead,kt.block_start=kt.strstart,kt.insert=kt.lookahead,kt.lookahead=0,kt.match_length=kt.prev_length=2,kt.match_available=0,tt.next_in=gt,tt.input=Lt,tt.avail_in=Nt,kt.wrap=St,LB},HB={deflateInit:(tt,rt)=>lB(tt,rt,ZB,15,8,fB),deflateInit2:lB,deflateReset:zB,deflateResetKeep:qB,deflateSetHeader:(tt,rt)=>tt&&tt.state?2!==tt.state.wrap?DB:(tt.state.gzhead=rt,LB):DB,deflate:oB,deflateEnd:tt=>{if(!tt||!tt.state)return DB;const rt=tt.state.status;return 42!==rt&&69!==rt&&73!==rt&&91!==rt&&rt!==wB&&rt!==hB&&rt!==OB?jB(tt,DB):(tt.state=null,rt===hB?jB(tt,dB):LB)},deflateSetDictionary:eB,deflateInfo:"pako deflate (from Nodeca project)"};const vB=(tt,rt)=>Object.prototype.hasOwnProperty.call(tt,rt);var IB=function(tt){const rt=Array.prototype.slice.call(arguments,1);for(;rt.length;){const Bt=rt.shift();if(Bt){if("object"!==typeof Bt)throw new TypeError(Bt+"must be non-object");for(const rt in Bt)vB(Bt,rt)&&(tt[rt]=Bt[rt])}}return tt},GB=tt=>{let rt=0;for(let kt=0,St=tt.length;kt<St;kt++)rt+=tt[kt].length;const Bt=new Uint8Array(rt);for(let kt=0,St=0,Nt=tt.length;kt<Nt;kt++){let rt=tt[kt];Bt.set(rt,St),St+=rt.length}return Bt};let RB=!0;try{String.fromCharCode.apply(null,new Uint8Array(1))}catch(UN){RB=!1}const EB=new Uint8Array(256);for(let MN=0;MN<256;MN++)EB[MN]=MN>=252?6:MN>=248?5:MN>=240?4:MN>=224?3:MN>=192?2:1;EB[254]=EB[254]=1;var tk=tt=>{if("function"===typeof TextEncoder&&TextEncoder.prototype.encode)return(new TextEncoder).encode(tt);let rt,Bt,kt,St,Nt,gt=tt.length,Lt=0;for(St=0;St<gt;St++)Bt=tt.charCodeAt(St),55296===(64512&Bt)&&St+1<gt&&(kt=tt.charCodeAt(St+1),56320===(64512&kt)&&(Bt=65536+(Bt-55296<<10)+(kt-56320),St++)),Lt+=Bt<128?1:Bt<2048?2:Bt<65536?3:4;for(rt=new Uint8Array(Lt),Nt=0,St=0;Nt<Lt;St++)Bt=tt.charCodeAt(St),55296===(64512&Bt)&&St+1<gt&&(kt=tt.charCodeAt(St+1),56320===(64512&kt)&&(Bt=65536+(Bt-55296<<10)+(kt-56320),St++)),Bt<128?rt[Nt++]=Bt:Bt<2048?(rt[Nt++]=192|Bt>>>6,rt[Nt++]=128|63&Bt):Bt<65536?(rt[Nt++]=224|Bt>>>12,rt[Nt++]=128|Bt>>>6&63,rt[Nt++]=128|63&Bt):(rt[Nt++]=240|Bt>>>18,rt[Nt++]=128|Bt>>>12&63,rt[Nt++]=128|Bt>>>6&63,rt[Nt++]=128|63&Bt);return rt},rk=(tt,rt)=>{const Bt=rt||tt.length;if("function"===typeof TextDecoder&&TextDecoder.prototype.decode)return(new TextDecoder).decode(tt.subarray(0,rt));let kt,St;const Nt=new Array(2*Bt);for(St=0,kt=0;kt<Bt;){let rt=tt[kt++];if(rt<128){Nt[St++]=rt;continue}let gt=EB[rt];if(gt>4)Nt[St++]=65533,kt+=gt-1;else{for(rt&=2===gt?31:3===gt?15:7;gt>1&&kt<Bt;)rt=rt<<6|63&tt[kt++],gt--;gt>1?Nt[St++]=65533:rt<65536?Nt[St++]=rt:(rt-=65536,Nt[St++]=55296|rt>>10&1023,Nt[St++]=56320|1023&rt)}}return((tt,rt)=>{if(rt<65534&&tt.subarray&&RB)return String.fromCharCode.apply(null,tt.length===rt?tt:tt.subarray(0,rt));let Bt="";for(let kt=0;kt<rt;kt++)Bt+=String.fromCharCode(tt[kt]);return Bt})(Nt,St)},Bk=(tt,rt)=>{(rt=rt||tt.length)>tt.length&&(rt=tt.length);let Bt=rt-1;for(;Bt>=0&&128===(192&tt[Bt]);)Bt--;return Bt<0||0===Bt?rt:Bt+EB[tt[Bt]]>rt?Bt:rt};var kk=function(){this.input=null,this.next_in=0,this.avail_in=0,this.total_in=0,this.output=null,this.next_out=0,this.avail_out=0,this.total_out=0,this.Lx="",this.state=null,this.data_type=2,this.adler=0};const Sk=Object.prototype.toString,{Z_NO_FLUSH:Nk,Z_SYNC_FLUSH:gk,Z_FULL_FLUSH:Lk,Z_FINISH:Yk,Z_OK:Dk,Z_STREAM_END:dk,Z_DEFAULT_COMPRESSION:xk,Z_DEFAULT_STRATEGY:nk,Z_DEFLATED:Uk}=Ir;function Mk(tt){this.options=IB({level:xk,method:Uk,vx:16384,windowBits:15,memLevel:8,strategy:nk},tt||{});let rt=this.options;rt.raw&&rt.windowBits>0?rt.windowBits=-rt.windowBits:rt.gzip&&rt.windowBits>0&&rt.windowBits<16&&(rt.windowBits+=16),this.err=0,this.Lx="",this.ended=!1,this.chunks=[],this.strm=new kk,this.strm.avail_out=0;let Bt=HB.deflateInit2(this.strm,rt.level,rt.method,rt.windowBits,rt.memLevel,rt.strategy);if(Bt!==Dk)throw new Error(vr[Bt]);if(rt.header&&HB.deflateSetHeader(this.strm,rt.header),rt.dictionary){let tt;if(tt="string"===typeof rt.dictionary?tk(rt.dictionary):"[object ArrayBuffer]"===Sk.call(rt.dictionary)?new Uint8Array(rt.dictionary):rt.dictionary,Bt=HB.deflateSetDictionary(this.strm,tt),Bt!==Dk)throw new Error(vr[Bt]);this._dict_set=!0}}function ik(tt,rt){const Bt=new Mk(rt);if(Bt.push(tt,!0),Bt.err)throw Bt.Lx||vr[Bt.err];return Bt.result}Mk.prototype.push=function(tt,rt){const Bt=this.strm,kt=this.options.vx;let St,Nt;if(this.ended)return!1;for(Nt=rt===~~rt?rt:!0===rt?Yk:Nk,"string"===typeof tt?Bt.input=tk(tt):"[object ArrayBuffer]"===Sk.call(tt)?Bt.input=new Uint8Array(tt):Bt.input=tt,Bt.next_in=0,Bt.avail_in=Bt.input.length;;)if(0===Bt.avail_out&&(Bt.output=new Uint8Array(kt),Bt.next_out=0,Bt.avail_out=kt),(Nt===gk||Nt===Lk)&&Bt.avail_out<=6)this.onData(Bt.output.subarray(0,Bt.next_out)),Bt.avail_out=0;else{if(St=HB.deflate(Bt,Nt),St===dk)return Bt.next_out>0&&this.onData(Bt.output.subarray(0,Bt.next_out)),St=HB.deflateEnd(this.strm),this.onEnd(St),this.ended=!0,St===Dk;if(0!==Bt.avail_out){if(Nt>0&&Bt.next_out>0)this.onData(Bt.output.subarray(0,Bt.next_out)),Bt.avail_out=0;else if(0===Bt.avail_in)break}else this.onData(Bt.output)}return!0},Mk.prototype.onData=function(tt){this.chunks.push(tt)},Mk.prototype.onEnd=function(tt){tt===Dk&&(this.result=GB(this.chunks)),this.chunks=[],this.err=tt,this.Lx=this.strm.Lx};var Wk={Deflate:Mk,deflate:ik,deflateRaw:function(tt,rt){return(rt=rt||{}).raw=!0,ik(tt,rt)},gzip:function(tt,rt){return(rt=rt||{}).gzip=!0,ik(tt,rt)},constants:Ir};var fk=function(tt,rt){let Bt,kt,St,Nt,gt,Lt,Yt,Dt,dt,xt,nt,Ut,Mt,it,Wt,ft,Kt,Zt,Xt,Qt,wt,ht,Ot,jt;const Pt=tt.state;Bt=tt.next_in,Ot=tt.input,kt=Bt+(tt.avail_in-5),St=tt.next_out,jt=tt.output,Nt=St-(rt-tt.avail_out),gt=St+(tt.avail_out-257),Lt=Pt.dmax,Yt=Pt.wsize,Dt=Pt.whave,dt=Pt.wnext,xt=Pt.window,nt=Pt.hold,Ut=Pt.bits,Mt=Pt.lencode,it=Pt.distcode,Wt=(1<<Pt.lenbits)-1,ft=(1<<Pt.distbits)-1;tt:do{Ut<15&&(nt+=Ot[Bt++]<<Ut,Ut+=8,nt+=Ot[Bt++]<<Ut,Ut+=8),Kt=Mt[nt&Wt];rt:for(;;){if(Zt=Kt>>>24,nt>>>=Zt,Ut-=Zt,Zt=Kt>>>16&255,0===Zt)jt[St++]=65535&Kt;else{if(!(16&Zt)){if(0===(64&Zt)){Kt=Mt[(65535&Kt)+(nt&(1<<Zt)-1)];continue rt}if(32&Zt){Pt.mode=12;break tt}tt.Lx="invalid literal/length code",Pt.mode=30;break tt}Xt=65535&Kt,Zt&=15,Zt&&(Ut<Zt&&(nt+=Ot[Bt++]<<Ut,Ut+=8),Xt+=nt&(1<<Zt)-1,nt>>>=Zt,Ut-=Zt),Ut<15&&(nt+=Ot[Bt++]<<Ut,Ut+=8,nt+=Ot[Bt++]<<Ut,Ut+=8),Kt=it[nt&ft];Bt:for(;;){if(Zt=Kt>>>24,nt>>>=Zt,Ut-=Zt,Zt=Kt>>>16&255,!(16&Zt)){if(0===(64&Zt)){Kt=it[(65535&Kt)+(nt&(1<<Zt)-1)];continue Bt}tt.Lx="invalid distance code",Pt.mode=30;break tt}if(Qt=65535&Kt,Zt&=15,Ut<Zt&&(nt+=Ot[Bt++]<<Ut,Ut+=8,Ut<Zt&&(nt+=Ot[Bt++]<<Ut,Ut+=8)),Qt+=nt&(1<<Zt)-1,Qt>Lt){tt.Lx="invalid distance too far back",Pt.mode=30;break tt}if(nt>>>=Zt,Ut-=Zt,Zt=St-Nt,Qt>Zt){if(Zt=Qt-Zt,Zt>Dt&&Pt.sane){tt.Lx="invalid distance too far back",Pt.mode=30;break tt}if(wt=0,ht=xt,0===dt){if(wt+=Yt-Zt,Zt<Xt){Xt-=Zt;do{jt[St++]=xt[wt++]}while(--Zt);wt=St-Qt,ht=jt}}else if(dt<Zt){if(wt+=Yt+dt-Zt,Zt-=dt,Zt<Xt){Xt-=Zt;do{jt[St++]=xt[wt++]}while(--Zt);if(wt=0,dt<Xt){Zt=dt,Xt-=Zt;do{jt[St++]=xt[wt++]}while(--Zt);wt=St-Qt,ht=jt}}}else if(wt+=dt-Zt,Zt<Xt){Xt-=Zt;do{jt[St++]=xt[wt++]}while(--Zt);wt=St-Qt,ht=jt}for(;Xt>2;)jt[St++]=ht[wt++],jt[St++]=ht[wt++],jt[St++]=ht[wt++],Xt-=3;Xt&&(jt[St++]=ht[wt++],Xt>1&&(jt[St++]=ht[wt++]))}else{wt=St-Qt;do{jt[St++]=jt[wt++],jt[St++]=jt[wt++],jt[St++]=jt[wt++],Xt-=3}while(Xt>2);Xt&&(jt[St++]=jt[wt++],Xt>1&&(jt[St++]=jt[wt++]))}break}}break}}while(Bt<kt&&St<gt);Xt=Ut>>3,Bt-=Xt,Ut-=Xt<<3,nt&=(1<<Ut)-1,tt.next_in=Bt,tt.next_out=St,tt.avail_in=Bt<kt?kt-Bt+5:5-(Bt-kt),tt.avail_out=St<gt?gt-St+257:257-(St-gt),Pt.hold=nt,Pt.bits=Ut};const Kk=15,Zk=new Uint16Array([3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258,0,0]),Xk=new Uint8Array([16,16,16,16,16,16,16,16,17,17,17,17,18,18,18,18,19,19,19,19,20,20,20,20,21,21,21,21,16,72,78]),Qk=new Uint16Array([1,2,3,4,5,7,9,13,17,25,33,49,65,97,129,193,257,385,513,769,1025,1537,2049,3073,4097,6145,8193,12289,16385,24577,0,0]),wk=new Uint8Array([16,16,16,16,17,17,18,18,19,19,20,20,21,21,22,22,23,23,24,24,25,25,26,26,27,27,28,28,29,29,64,64]);var hk=(tt,rt,Bt,kt,St,Nt,gt,Lt)=>{const Yt=Lt.bits;let Dt,dt,xt,nt,Ut,Mt,it=0,Wt=0,ft=0,Kt=0,Zt=0,Xt=0,Qt=0,wt=0,ht=0,Ot=0,jt=null,Pt=0;const ct=new Uint16Array(16),bt=new Uint16Array(16);let mt,yt,Ft,pt=null,st=0;for(it=0;it<=Kk;it++)ct[it]=0;for(Wt=0;Wt<kt;Wt++)ct[rt[Bt+Wt]]++;for(Zt=Yt,Kt=Kk;Kt>=1&&0===ct[Kt];Kt--);if(Zt>Kt&&(Zt=Kt),0===Kt)return St[Nt++]=20971520,St[Nt++]=20971520,Lt.bits=1,0;for(ft=1;ft<Kt&&0===ct[ft];ft++);for(Zt<ft&&(Zt=ft),wt=1,it=1;it<=Kk;it++)if(wt<<=1,wt-=ct[it],wt<0)return-1;if(wt>0&&(0===tt||1!==Kt))return-1;for(bt[1]=0,it=1;it<Kk;it++)bt[it+1]=bt[it]+ct[it];for(Wt=0;Wt<kt;Wt++)0!==rt[Bt+Wt]&&(gt[bt[rt[Bt+Wt]]++]=Wt);if(0===tt?(jt=pt=gt,Mt=19):1===tt?(jt=Zk,Pt-=257,pt=Xk,st-=257,Mt=256):(jt=Qk,pt=wk,Mt=-1),Ot=0,Wt=0,it=ft,Ut=Nt,Xt=Zt,Qt=0,xt=-1,ht=1<<Zt,nt=ht-1,1===tt&&ht>852||2===tt&&ht>592)return 1;for(;;){mt=it-Qt,gt[Wt]<Mt?(yt=0,Ft=gt[Wt]):gt[Wt]>Mt?(yt=pt[st+gt[Wt]],Ft=jt[Pt+gt[Wt]]):(yt=96,Ft=0),Dt=1<<it-Qt,dt=1<<Xt,ft=dt;do{dt-=Dt,St[Ut+(Ot>>Qt)+dt]=mt<<24|yt<<16|Ft}while(0!==dt);for(Dt=1<<it-1;Ot&Dt;)Dt>>=1;if(0!==Dt?(Ot&=Dt-1,Ot+=Dt):Ot=0,Wt++,0===--ct[it]){if(it===Kt)break;it=rt[Bt+gt[Wt]]}if(it>Zt&&(Ot&nt)!==xt){for(0===Qt&&(Qt=Zt),Ut+=ft,Xt=it-Qt,wt=1<<Xt;Xt+Qt<Kt&&(wt-=ct[Xt+Qt],!(wt<=0));)Xt++,wt<<=1;if(ht+=1<<Xt,1===tt&&ht>852||2===tt&&ht>592)return 1;xt=Ot&nt,St[xt]=Zt<<24|Xt<<16|Ut-Nt}}return 0!==Ot&&(St[Ut+Ot]=it-Qt<<24|64<<16),Lt.bits=Zt,0};const{Z_FINISH:Ok,Z_BLOCK:jk,Z_TREES:Pk,Z_OK:ck,Z_STREAM_END:bk,Z_NEED_DICT:mk,Z_STREAM_ERROR:yk,Z_DATA_ERROR:Fk,Z_MEM_ERROR:pk,Z_BUF_ERROR:ak,Z_DEFLATED:sk}=Ir,Ck=12,Vk=30,Tk=tt=>(tt>>>24&255)+(tt>>>8&65280)+((65280&tt)<<8)+((255&tt)<<24);function uk(){this.mode=0,this.last=!1,this.wrap=0,this.havedict=!1,this.flags=0,this.dmax=0,this.check=0,this.total=0,this.head=null,this.wbits=0,this.wsize=0,this.whave=0,this.wnext=0,this.window=null,this.hold=0,this.bits=0,this.length=0,this.offset=0,this.extra=0,this.lencode=null,this.distcode=null,this.lenbits=0,this.distbits=0,this.ncode=0,this.nlen=0,this.ndist=0,this.have=0,this.next=null,this.lens=new Uint16Array(320),this.work=new Uint16Array(288),this.lendyn=null,this.distdyn=null,this.sane=0,this.back=0,this.was=0}const Jk=tt=>{if(!tt||!tt.state)return yk;const rt=tt.state;return tt.total_in=tt.total_out=rt.total=0,tt.Lx="",rt.wrap&&(tt.adler=1&rt.wrap),rt.mode=1,rt.last=0,rt.havedict=0,rt.dmax=32768,rt.head=null,rt.hold=0,rt.bits=0,rt.lencode=rt.lendyn=new Int32Array(852),rt.distcode=rt.distdyn=new Int32Array(592),rt.sane=1,rt.back=-1,ck},Ak=tt=>{if(!tt||!tt.state)return yk;const rt=tt.state;return rt.wsize=0,rt.whave=0,rt.wnext=0,Jk(tt)},qk=(tt,rt)=>{let Bt;if(!tt||!tt.state)return yk;const kt=tt.state;return rt<0?(Bt=0,rt=-rt):(Bt=1+(rt>>4),rt<48&&(rt&=15)),rt&&(rt<8||rt>15)?yk:(null!==kt.window&&kt.wbits!==rt&&(kt.window=null),kt.wrap=Bt,kt.wbits=rt,Ak(tt))},zk=(tt,rt)=>{if(!tt)return yk;const Bt=new uk;tt.state=Bt,Bt.window=null;const kt=qk(tt,rt);return kt!==ck&&(tt.state=null),kt};let lk,ek,Hk=!0;const vk=tt=>{if(Hk){lk=new Int32Array(512),ek=new Int32Array(32);let rt=0;for(;rt<144;)tt.lens[rt++]=8;for(;rt<256;)tt.lens[rt++]=9;for(;rt<280;)tt.lens[rt++]=7;for(;rt<288;)tt.lens[rt++]=8;for(hk(1,tt.lens,0,288,lk,0,tt.work,{bits:9}),rt=0;rt<32;)tt.lens[rt++]=5;hk(2,tt.lens,0,32,ek,0,tt.work,{bits:5}),Hk=!1}tt.lencode=lk,tt.lenbits=9,tt.distcode=ek,tt.distbits=5},Ik=(tt,rt,Bt,kt)=>{let St;const Nt=tt.state;return null===Nt.window&&(Nt.wsize=1<<Nt.wbits,Nt.wnext=0,Nt.whave=0,Nt.window=new Uint8Array(Nt.wsize)),kt>=Nt.wsize?(Nt.window.set(rt.subarray(Bt-Nt.wsize,Bt),0),Nt.wnext=0,Nt.whave=Nt.wsize):(St=Nt.wsize-Nt.wnext,St>kt&&(St=kt),Nt.window.set(rt.subarray(Bt-kt,Bt-kt+St),Nt.wnext),(kt-=St)?(Nt.window.set(rt.subarray(Bt-kt,Bt),0),Nt.wnext=kt,Nt.whave=Nt.wsize):(Nt.wnext+=St,Nt.wnext===Nt.wsize&&(Nt.wnext=0),Nt.whave<Nt.wsize&&(Nt.whave+=St))),0};var Gk={inflateReset:Ak,inflateReset2:qk,inflateResetKeep:Jk,inflateInit:tt=>zk(tt,15),inflateInit2:zk,inflate:(tt,rt)=>{let Bt,kt,St,Nt,gt,Lt,Yt,Dt,dt,xt,nt,Ut,Mt,it,Wt,ft,Kt,Zt,Xt,Qt,wt,ht,Ot=0;const jt=new Uint8Array(4);let Pt,ct;const bt=new Uint8Array([16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15]);if(!tt||!tt.state||!tt.output||!tt.input&&0!==tt.avail_in)return yk;Bt=tt.state,Bt.mode===Ck&&(Bt.mode=13),gt=tt.next_out,St=tt.output,Yt=tt.avail_out,Nt=tt.next_in,kt=tt.input,Lt=tt.avail_in,Dt=Bt.hold,dt=Bt.bits,xt=Lt,nt=Yt,ht=ck;tt:for(;;)switch(Bt.mode){case 1:if(0===Bt.wrap){Bt.mode=13;break}for(;dt<16;){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}if(2&Bt.wrap&&35615===Dt){Bt.check=0,jt[0]=255&Dt,jt[1]=Dt>>>8&255,Bt.check=Hr(Bt.check,jt,2,0),Dt=0,dt=0,Bt.mode=2;break}if(Bt.flags=0,Bt.head&&(Bt.head.done=!1),!(1&Bt.wrap)||(((255&Dt)<<8)+(Dt>>8))%31){tt.Lx="incorrect header check",Bt.mode=Vk;break}if((15&Dt)!==sk){tt.Lx="unknown compression method",Bt.mode=Vk;break}if(Dt>>>=4,dt-=4,wt=8+(15&Dt),0===Bt.wbits)Bt.wbits=wt;else if(wt>Bt.wbits){tt.Lx="invalid window size",Bt.mode=Vk;break}Bt.dmax=1<<Bt.wbits,tt.adler=Bt.check=1,Bt.mode=512&Dt?10:Ck,Dt=0,dt=0;break;case 2:for(;dt<16;){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}if(Bt.flags=Dt,(255&Bt.flags)!==sk){tt.Lx="unknown compression method",Bt.mode=Vk;break}if(57344&Bt.flags){tt.Lx="unknown header flags set",Bt.mode=Vk;break}Bt.head&&(Bt.head.text=Dt>>8&1),512&Bt.flags&&(jt[0]=255&Dt,jt[1]=Dt>>>8&255,Bt.check=Hr(Bt.check,jt,2,0)),Dt=0,dt=0,Bt.mode=3;case 3:for(;dt<32;){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}Bt.head&&(Bt.head.time=Dt),512&Bt.flags&&(jt[0]=255&Dt,jt[1]=Dt>>>8&255,jt[2]=Dt>>>16&255,jt[3]=Dt>>>24&255,Bt.check=Hr(Bt.check,jt,4,0)),Dt=0,dt=0,Bt.mode=4;case 4:for(;dt<16;){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}Bt.head&&(Bt.head.xflags=255&Dt,Bt.head.os=Dt>>8),512&Bt.flags&&(jt[0]=255&Dt,jt[1]=Dt>>>8&255,Bt.check=Hr(Bt.check,jt,2,0)),Dt=0,dt=0,Bt.mode=5;case 5:if(1024&Bt.flags){for(;dt<16;){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}Bt.length=Dt,Bt.head&&(Bt.head.extra_len=Dt),512&Bt.flags&&(jt[0]=255&Dt,jt[1]=Dt>>>8&255,Bt.check=Hr(Bt.check,jt,2,0)),Dt=0,dt=0}else Bt.head&&(Bt.head.extra=null);Bt.mode=6;case 6:if(1024&Bt.flags&&(Ut=Bt.length,Ut>Lt&&(Ut=Lt),Ut&&(Bt.head&&(wt=Bt.head.extra_len-Bt.length,Bt.head.extra||(Bt.head.extra=new Uint8Array(Bt.head.extra_len)),Bt.head.extra.set(kt.subarray(Nt,Nt+Ut),wt)),512&Bt.flags&&(Bt.check=Hr(Bt.check,kt,Ut,Nt)),Lt-=Ut,Nt+=Ut,Bt.length-=Ut),Bt.length))break tt;Bt.length=0,Bt.mode=7;case 7:if(2048&Bt.flags){if(0===Lt)break tt;Ut=0;do{wt=kt[Nt+Ut++],Bt.head&&wt&&Bt.length<65536&&(Bt.head.name+=String.fromCharCode(wt))}while(wt&&Ut<Lt);if(512&Bt.flags&&(Bt.check=Hr(Bt.check,kt,Ut,Nt)),Lt-=Ut,Nt+=Ut,wt)break tt}else Bt.head&&(Bt.head.name=null);Bt.length=0,Bt.mode=8;case 8:if(4096&Bt.flags){if(0===Lt)break tt;Ut=0;do{wt=kt[Nt+Ut++],Bt.head&&wt&&Bt.length<65536&&(Bt.head.comment+=String.fromCharCode(wt))}while(wt&&Ut<Lt);if(512&Bt.flags&&(Bt.check=Hr(Bt.check,kt,Ut,Nt)),Lt-=Ut,Nt+=Ut,wt)break tt}else Bt.head&&(Bt.head.comment=null);Bt.mode=9;case 9:if(512&Bt.flags){for(;dt<16;){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}if(Dt!==(65535&Bt.check)){tt.Lx="header crc mismatch",Bt.mode=Vk;break}Dt=0,dt=0}Bt.head&&(Bt.head.hcrc=Bt.flags>>9&1,Bt.head.done=!0),tt.adler=Bt.check=0,Bt.mode=Ck;break;case 10:for(;dt<32;){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}tt.adler=Bt.check=Tk(Dt),Dt=0,dt=0,Bt.mode=11;case 11:if(0===Bt.havedict)return tt.next_out=gt,tt.avail_out=Yt,tt.next_in=Nt,tt.avail_in=Lt,Bt.hold=Dt,Bt.bits=dt,mk;tt.adler=Bt.check=1,Bt.mode=Ck;case Ck:if(rt===jk||rt===Pk)break tt;case 13:if(Bt.last){Dt>>>=7&dt,dt-=7&dt,Bt.mode=27;break}for(;dt<3;){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}switch(Bt.last=1&Dt,Dt>>>=1,dt-=1,3&Dt){case 0:Bt.mode=14;break;case 1:if(vk(Bt),Bt.mode=20,rt===Pk){Dt>>>=2,dt-=2;break tt}break;case 2:Bt.mode=17;break;case 3:tt.Lx="invalid block type",Bt.mode=Vk}Dt>>>=2,dt-=2;break;case 14:for(Dt>>>=7&dt,dt-=7&dt;dt<32;){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}if((65535&Dt)!==(Dt>>>16^65535)){tt.Lx="invalid stored block lengths",Bt.mode=Vk;break}if(Bt.length=65535&Dt,Dt=0,dt=0,Bt.mode=15,rt===Pk)break tt;case 15:Bt.mode=16;case 16:if(Ut=Bt.length,Ut){if(Ut>Lt&&(Ut=Lt),Ut>Yt&&(Ut=Yt),0===Ut)break tt;St.set(kt.subarray(Nt,Nt+Ut),gt),Lt-=Ut,Nt+=Ut,Yt-=Ut,gt+=Ut,Bt.length-=Ut;break}Bt.mode=Ck;break;case 17:for(;dt<14;){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}if(Bt.nlen=257+(31&Dt),Dt>>>=5,dt-=5,Bt.ndist=1+(31&Dt),Dt>>>=5,dt-=5,Bt.ncode=4+(15&Dt),Dt>>>=4,dt-=4,Bt.nlen>286||Bt.ndist>30){tt.Lx="too many length or distance symbols",Bt.mode=Vk;break}Bt.have=0,Bt.mode=18;case 18:for(;Bt.have<Bt.ncode;){for(;dt<3;){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}Bt.lens[bt[Bt.have++]]=7&Dt,Dt>>>=3,dt-=3}for(;Bt.have<19;)Bt.lens[bt[Bt.have++]]=0;if(Bt.lencode=Bt.lendyn,Bt.lenbits=7,Pt={bits:Bt.lenbits},ht=hk(0,Bt.lens,0,19,Bt.lencode,0,Bt.work,Pt),Bt.lenbits=Pt.bits,ht){tt.Lx="invalid code lengths set",Bt.mode=Vk;break}Bt.have=0,Bt.mode=19;case 19:for(;Bt.have<Bt.nlen+Bt.ndist;){for(;Ot=Bt.lencode[Dt&(1<<Bt.lenbits)-1],Wt=Ot>>>24,ft=Ot>>>16&255,Kt=65535&Ot,!(Wt<=dt);){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}if(Kt<16)Dt>>>=Wt,dt-=Wt,Bt.lens[Bt.have++]=Kt;else{if(16===Kt){for(ct=Wt+2;dt<ct;){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}if(Dt>>>=Wt,dt-=Wt,0===Bt.have){tt.Lx="invalid bit length repeat",Bt.mode=Vk;break}wt=Bt.lens[Bt.have-1],Ut=3+(3&Dt),Dt>>>=2,dt-=2}else if(17===Kt){for(ct=Wt+3;dt<ct;){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}Dt>>>=Wt,dt-=Wt,wt=0,Ut=3+(7&Dt),Dt>>>=3,dt-=3}else{for(ct=Wt+7;dt<ct;){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}Dt>>>=Wt,dt-=Wt,wt=0,Ut=11+(127&Dt),Dt>>>=7,dt-=7}if(Bt.have+Ut>Bt.nlen+Bt.ndist){tt.Lx="invalid bit length repeat",Bt.mode=Vk;break}for(;Ut--;)Bt.lens[Bt.have++]=wt}}if(Bt.mode===Vk)break;if(0===Bt.lens[256]){tt.Lx="invalid code -- missing end-of-block",Bt.mode=Vk;break}if(Bt.lenbits=9,Pt={bits:Bt.lenbits},ht=hk(1,Bt.lens,0,Bt.nlen,Bt.lencode,0,Bt.work,Pt),Bt.lenbits=Pt.bits,ht){tt.Lx="invalid literal/lengths set",Bt.mode=Vk;break}if(Bt.distbits=6,Bt.distcode=Bt.distdyn,Pt={bits:Bt.distbits},ht=hk(2,Bt.lens,Bt.nlen,Bt.ndist,Bt.distcode,0,Bt.work,Pt),Bt.distbits=Pt.bits,ht){tt.Lx="invalid distances set",Bt.mode=Vk;break}if(Bt.mode=20,rt===Pk)break tt;case 20:Bt.mode=21;case 21:if(Lt>=6&&Yt>=258){tt.next_out=gt,tt.avail_out=Yt,tt.next_in=Nt,tt.avail_in=Lt,Bt.hold=Dt,Bt.bits=dt,fk(tt,nt),gt=tt.next_out,St=tt.output,Yt=tt.avail_out,Nt=tt.next_in,kt=tt.input,Lt=tt.avail_in,Dt=Bt.hold,dt=Bt.bits,Bt.mode===Ck&&(Bt.back=-1);break}for(Bt.back=0;Ot=Bt.lencode[Dt&(1<<Bt.lenbits)-1],Wt=Ot>>>24,ft=Ot>>>16&255,Kt=65535&Ot,!(Wt<=dt);){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}if(ft&&0===(240&ft)){for(Zt=Wt,Xt=ft,Qt=Kt;Ot=Bt.lencode[Qt+((Dt&(1<<Zt+Xt)-1)>>Zt)],Wt=Ot>>>24,ft=Ot>>>16&255,Kt=65535&Ot,!(Zt+Wt<=dt);){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}Dt>>>=Zt,dt-=Zt,Bt.back+=Zt}if(Dt>>>=Wt,dt-=Wt,Bt.back+=Wt,Bt.length=Kt,0===ft){Bt.mode=26;break}if(32&ft){Bt.back=-1,Bt.mode=Ck;break}if(64&ft){tt.Lx="invalid literal/length code",Bt.mode=Vk;break}Bt.extra=15&ft,Bt.mode=22;case 22:if(Bt.extra){for(ct=Bt.extra;dt<ct;){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}Bt.length+=Dt&(1<<Bt.extra)-1,Dt>>>=Bt.extra,dt-=Bt.extra,Bt.back+=Bt.extra}Bt.was=Bt.length,Bt.mode=23;case 23:for(;Ot=Bt.distcode[Dt&(1<<Bt.distbits)-1],Wt=Ot>>>24,ft=Ot>>>16&255,Kt=65535&Ot,!(Wt<=dt);){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}if(0===(240&ft)){for(Zt=Wt,Xt=ft,Qt=Kt;Ot=Bt.distcode[Qt+((Dt&(1<<Zt+Xt)-1)>>Zt)],Wt=Ot>>>24,ft=Ot>>>16&255,Kt=65535&Ot,!(Zt+Wt<=dt);){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}Dt>>>=Zt,dt-=Zt,Bt.back+=Zt}if(Dt>>>=Wt,dt-=Wt,Bt.back+=Wt,64&ft){tt.Lx="invalid distance code",Bt.mode=Vk;break}Bt.offset=Kt,Bt.extra=15&ft,Bt.mode=24;case 24:if(Bt.extra){for(ct=Bt.extra;dt<ct;){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}Bt.offset+=Dt&(1<<Bt.extra)-1,Dt>>>=Bt.extra,dt-=Bt.extra,Bt.back+=Bt.extra}if(Bt.offset>Bt.dmax){tt.Lx="invalid distance too far back",Bt.mode=Vk;break}Bt.mode=25;case 25:if(0===Yt)break tt;if(Ut=nt-Yt,Bt.offset>Ut){if(Ut=Bt.offset-Ut,Ut>Bt.whave&&Bt.sane){tt.Lx="invalid distance too far back",Bt.mode=Vk;break}Ut>Bt.wnext?(Ut-=Bt.wnext,Mt=Bt.wsize-Ut):Mt=Bt.wnext-Ut,Ut>Bt.length&&(Ut=Bt.length),it=Bt.window}else it=St,Mt=gt-Bt.offset,Ut=Bt.length;Ut>Yt&&(Ut=Yt),Yt-=Ut,Bt.length-=Ut;do{St[gt++]=it[Mt++]}while(--Ut);0===Bt.length&&(Bt.mode=21);break;case 26:if(0===Yt)break tt;St[gt++]=Bt.length,Yt--,Bt.mode=21;break;case 27:if(Bt.wrap){for(;dt<32;){if(0===Lt)break tt;Lt--,Dt|=kt[Nt++]<<dt,dt+=8}if(nt-=Yt,tt.total_out+=nt,Bt.total+=nt,nt&&(tt.adler=Bt.check=Bt.flags?Hr(Bt.check,St,nt,gt-nt):or(Bt.check,St,nt,gt-nt)),nt=Yt,(Bt.flags?Dt:Tk(Dt))!==Bt.check){tt.Lx="incorrect data check",Bt.mode=Vk;break}Dt=0,dt=0}Bt.mode=28;case 28:if(Bt.wrap&&Bt.flags){for(;dt<32;){if(0===Lt)break tt;Lt--,Dt+=kt[Nt++]<<dt,dt+=8}if(Dt!==(4294967295&Bt.total)){tt.Lx="incorrect length check",Bt.mode=Vk;break}Dt=0,dt=0}Bt.mode=29;case 29:ht=bk;break tt;case Vk:ht=Fk;break tt;case 31:return pk;default:return yk}return tt.next_out=gt,tt.avail_out=Yt,tt.next_in=Nt,tt.avail_in=Lt,Bt.hold=Dt,Bt.bits=dt,(Bt.wsize||nt!==tt.avail_out&&Bt.mode<Vk&&(Bt.mode<27||rt!==Ok))&&Ik(tt,tt.output,tt.next_out,nt-tt.avail_out),xt-=tt.avail_in,nt-=tt.avail_out,tt.total_in+=xt,tt.total_out+=nt,Bt.total+=nt,Bt.wrap&&nt&&(tt.adler=Bt.check=Bt.flags?Hr(Bt.check,St,nt,tt.next_out-nt):or(Bt.check,St,nt,tt.next_out-nt)),tt.data_type=Bt.bits+(Bt.last?64:0)+(Bt.mode===Ck?128:0)+(20===Bt.mode||15===Bt.mode?256:0),(0===xt&&0===nt||rt===Ok)&&ht===ck&&(ht=ak),ht},inflateEnd:tt=>{if(!tt||!tt.state)return yk;let rt=tt.state;return rt.window&&(rt.window=null),tt.state=null,ck},inflateGetHeader:(tt,rt)=>{if(!tt||!tt.state)return yk;const Bt=tt.state;return 0===(2&Bt.wrap)?yk:(Bt.head=rt,rt.done=!1,ck)},inflateSetDictionary:(tt,rt)=>{const Bt=rt.length;let kt,St,Nt;return tt&&tt.state?(kt=tt.state,0!==kt.wrap&&11!==kt.mode?yk:11===kt.mode&&(St=1,St=or(St,rt,Bt,0),St!==kt.check)?Fk:(Nt=Ik(tt,rt,Bt,Bt),Nt?(kt.mode=31,pk):(kt.havedict=1,ck))):yk},inflateInfo:"pako inflate (from Nodeca project)"};var Rk=function(){this.text=0,this.time=0,this.xflags=0,this.os=0,this.extra=null,this.extra_len=0,this.name="",this.comment="",this.hcrc=0,this.done=!1};const Ek=Object.prototype.toString,{Z_NO_FLUSH:tS,Z_FINISH:rS,Z_OK:BS,Z_STREAM_END:kS,Z_NEED_DICT:SS,Z_STREAM_ERROR:NS,Z_DATA_ERROR:gS,Z_MEM_ERROR:LS}=Ir;function YS(tt){this.options=IB({vx:65536,windowBits:15,to:""},tt||{});const rt=this.options;rt.raw&&rt.windowBits>=0&&rt.windowBits<16&&(rt.windowBits=-rt.windowBits,0===rt.windowBits&&(rt.windowBits=-15)),!(rt.windowBits>=0&&rt.windowBits<16)||tt&&tt.windowBits||(rt.windowBits+=32),rt.windowBits>15&&rt.windowBits<48&&0===(15&rt.windowBits)&&(rt.windowBits|=15),this.err=0,this.Lx="",this.ended=!1,this.chunks=[],this.strm=new kk,this.strm.avail_out=0;let Bt=Gk.inflateInit2(this.strm,rt.windowBits);if(Bt!==BS)throw new Error(vr[Bt]);if(this.header=new Rk,Gk.inflateGetHeader(this.strm,this.header),rt.dictionary&&("string"===typeof rt.dictionary?rt.dictionary=tk(rt.dictionary):"[object ArrayBuffer]"===Ek.call(rt.dictionary)&&(rt.dictionary=new Uint8Array(rt.dictionary)),rt.raw&&(Bt=Gk.inflateSetDictionary(this.strm,rt.dictionary),Bt!==BS)))throw new Error(vr[Bt])}function DS(tt,rt){const Bt=new YS(rt);if(Bt.push(tt),Bt.err)throw Bt.Lx||vr[Bt.err];return Bt.result}YS.prototype.push=function(tt,rt){const Bt=this.strm,kt=this.options.vx,St=this.options.dictionary;let Nt,gt,Lt;if(this.ended)return!1;for(gt=rt===~~rt?rt:!0===rt?rS:tS,"[object ArrayBuffer]"===Ek.call(tt)?Bt.input=new Uint8Array(tt):Bt.input=tt,Bt.next_in=0,Bt.avail_in=Bt.input.length;;){for(0===Bt.avail_out&&(Bt.output=new Uint8Array(kt),Bt.next_out=0,Bt.avail_out=kt),Nt=Gk.inflate(Bt,gt),Nt===SS&&St&&(Nt=Gk.inflateSetDictionary(Bt,St),Nt===BS?Nt=Gk.inflate(Bt,gt):Nt===gS&&(Nt=SS));Bt.avail_in>0&&Nt===kS&&Bt.state.wrap>0&&0!==tt[Bt.next_in];)Gk.inflateReset(Bt),Nt=Gk.inflate(Bt,gt);switch(Nt){case NS:case gS:case SS:case LS:return this.onEnd(Nt),this.ended=!0,!1}if(Lt=Bt.avail_out,Bt.next_out&&(0===Bt.avail_out||Nt===kS))if("string"===this.options.to){let tt=Bk(Bt.output,Bt.next_out),rt=Bt.next_out-tt,St=rk(Bt.output,tt);Bt.next_out=rt,Bt.avail_out=kt-rt,rt&&Bt.output.set(Bt.output.subarray(tt,tt+rt),0),this.onData(St)}else this.onData(Bt.output.length===Bt.next_out?Bt.output:Bt.output.subarray(0,Bt.next_out));if(Nt!==BS||0!==Lt){if(Nt===kS)return Nt=Gk.inflateEnd(this.strm),this.onEnd(Nt),this.ended=!0,!0;if(0===Bt.avail_in)break}}return!0},YS.prototype.onData=function(tt){this.chunks.push(tt)},YS.prototype.onEnd=function(tt){tt===BS&&("string"===this.options.to?this.result=this.chunks.join(""):this.result=GB(this.chunks)),this.chunks=[],this.err=tt,this.Lx=this.strm.Lx};var dS={Inflate:YS,inflate:DS,inflateRaw:function(tt,rt){return(rt=rt||{}).raw=!0,DS(tt,rt)},ungzip:DS,constants:Ir};const{Deflate:xS,deflate:nS,deflateRaw:US,gzip:MS}=Wk,{Inflate:iS,inflate:WS,inflateRaw:fS,ungzip:KS}=dS;var ZS={Deflate:xS,deflate:nS,deflateRaw:US,gzip:MS,Inflate:iS,inflate:WS,inflateRaw:fS,ungzip:KS,constants:Ir};let XS,QS,wS,hS;const OS=12;var jS,PS;const cS=[0,1,8,255,"length","undefined",63,6,"fromCodePoint",7,12,"push",void 0,!1,!0,91,8191,88,13,14,3,2,100,1023,65536,10,55296,56320,16,128,31,15,18,192,224,240,127,512,256,4,56319,57343,65535,32,5,24,19,64,141,142,143,138,9,11,"Q"];function bS(tt){return typeof jS[tt]===cS[5]?jS[tt]=function(tt){var rt,Bt,kt,St,Nt,gt,Lt;for(FS(rt=""+(tt||""),Bt=rt.length,kt=[],St=cS[0],Nt=cS[0],gt=-cS[1]),Lt=cS[0];Lt<Bt;Lt++){var Yt=\'Aw=akS@^"O:Zx+QBr?7vCoiyH|Y;*m)9dNuD(p&!{qJe>lPR.6M`UE]sF5Wj20,ng<[GLV31zt#_T4~KIfb%8}/$hcX\'.indexOf(rt[Lt]);if(Yt!==-cS[1])if(gt<cS[0])gt=Yt;else{FS(gt+=Yt*cS[15],St|=gt<<Nt,Nt+=(gt&cS[16])>cS[17]?cS[18]:cS[19]);do{FS(kt.push(St&cS[3]),St>>=cS[2],Nt-=cS[2])}while(Nt>cS[9]);gt=-cS[1]}}return gt>-cS[1]&&kt.push((St|gt<<Nt)&cS[3]),mS(kt)}(PS[tt]):jS[tt]}function mS(tt){return typeof lS!==cS[5]&&lS?(new lS).decode(new oS(tt)):typeof eS!==cS[5]&&eS?eS.from(tt).toString("utf-8"):IS(tt)}function yS(){}function FS(){FS=function(){}}var pS,aS;FS(jS={},PS=[\'_ZFO.W:PkOL"o./i21a\',"Pxm^I#avGxPV*1(9#Fl*F!d(r5(z=3*Jey7`L2CW9BL4Fa}ijO&*m0A","jCo^=(H)Q7fSh1^pamV9Uz*U^+eHmzWJe<ism%~{JQ;.j&&|*pU#e3+w","K9FOz#3)lQM","[y~^fN`R1C}Snb^&%l*^","`.#S/UwD<7F3u=G)%a?)h1Zv[vVI1Y=Hqpi*.L1m%5A)iS4;Va4^y18/fO","0QTM_fow,BQ,S8(7tQg]F!`_WC","syWd|~W{(OmKCBZ","cZH@.nyvz+k@aMO9CPV#=Pyw",\')O&9Q(H"7BT4TkL)MY~*Yj_m)jjdwzO|On(s}%[Ikg}fw\',"@2gtqp$^+oD:c(RYdLbdMPSE(+mC0(suPxp:a,uguxh3SrP{72)O{nyDhW(","C{KTFP/Pt,SWY6wpNeq@x/CWZ?.*DMw?F.Y4fVmVZj>",\'qC,^$5Tu=OFZ8Dq9Fjw_64/L]WKnc."Y\',"D#sO#5}5c?",\'Ul"N@K=J2Q9Kz(I!^]xs|\',"i]S9B&#W@g4B8DBYSm|~NI./<5)UL;n(L`wz32A","q,V9Q(mVzWH",\'g9LSD~/PxjIi[|_vod{OF8XHVW=`{R,Hzl3^2.Cgq<]t*zL7Xa/U=fLPj"\',"OpZdKl7(Rnh3+Skp*w","Llvz,4t+{C{T3&DpaB=","Jpf]ML^+;<|V_YiqsOO@7TA","zZ@TFn15<7cwV(yqqe4^sufDGx::Ua{Y","l<xs)0iW@:[j$Y{v+64Tc~vm*jXgw","|e@s@.$Kg2v.42k&g*=",\'}QFt64(78gFQ;b%;:{/U8l=JGO"LLaJ!F{=\',"|yEs=ud=7OvaO.?Cz`m#`__+1g8#p|(&tLB~T%WH4QtDzBXJuyt`V2A","9ew~KsL@YjIkD3>vNLB)g!%DD2s|M|*),j=","CYO`DIf5)7#IjaG?fCosw/UP@",\'Xtq)S(P74E9aH%!7{1R6K,4+,"/($QFmU<Z:u0q5IB\',"_JsUu6l+[O_4A",\'c<KO#5OE0"5QOrx|%`v#:/.7t?o.W6>v?B_"^MlV<nLF"1[7?e=\',\'Q5p9j4:(HC(T1QN9/<;4|{(U#?<"yQt&lp(:FWER/v,n<k\',\'q5#"O24wgOw)_Y9)^5#daEA\',";#c]V(y^{WX4]|?C~A","SYsT22/{LvSy.jB!d{Jd}lA","_l{;}jx7Rxh(~|{v:6y@m0A","mm5@8M%}j?B,.%|q)Bt@","Il.6yT)=ag/3$=zv^1H_EzA","{xBTkuf`HW<Psbu?jOs*({Y(lQuK0|+","U1a4D~ZqZjZs{j>YG,V^}Mp5qWw`{%W*<{n6CTD+d7Za815DV@{@",\'V?K*Q(uIJQK2uS<y].4Tx.7(:j{HG&}{"1";(LDR^\',\'mB~*oV0Vd77z8B"\',\'@kLY<fN^0ZX3g%ruvnJd;1y^6[Q)qk<(F@w)9}eD~j"_33W*\',"/Qq@kP.71+isEkcy4L*:cU2Wfna_`&n?SeH)G#I{0,hv:S",\'C{q@;D"H85qVH()H(.OdY{RRh<99qzj?p]a\',"sl%ElLsw",\'3p"@SKG5/+"r,6^vWC+:=,)H9Bv:sb8;jLn]W44nMxC_/VN(v5O@\',",?TS%jqRhCr<4(*DXZnU63i=a","J#g]Ls5+bOrpVHu)=]H@/UvqgxCWI;Y*$Q5@_5cK7xdz)&|DBeY;|",\'9a.6BMRnN5lt>Rae1,Tm)RCPBx7_ubsDI9"N?\',")2!@GfH(YjFT9%7*na!T[P[H3vno9=|DB6DmMF*7.B~4rB1&W,4^P6)=","I|_mEniU_ZOzErq7zA","we+9){t`dB66}k{9*2&T;]*/ljT7S8M{EyBNzT`vJ<D","GL.t~&?Dl7=`/6Dp[J,*=/A","m#u;T,WHh<isFaz7FQd@L.}KFC(o13f{y<HN0!{7cQf7w","@6isMW~Pr5{D:fQYK`lk","pLB]c1>Hf7[to.A)gyh@G,5w",\'bjwz@V"75W:<$=a(q.x#nP9qRn!a}Ivq{Ls*ffmD~nwrT%9p0{w]({$KKB0\',\'qCu;@(s_p+"C8D[peL96X&R5]+BCd1Y*?n=\',"%taz@(0RovGDm.gJ9aLM[ujy67,*>aE;R5&sD]ER.2ZCH;@&",\'!,itn2yRn"~Emka(Ny")5ztm<xV4sB|DKZzt}5en:CuQ5r&p*2)s}%A\',"h!:zKfl}`Oj[g;39;B9UJ_nm)j&sorN(%.N)qpU)cC","c!%my&Jg,7q^w","sO:`pLE^$W]t8H#Y`C=zsuW=D]qQ?(^vpxw]E_t`pW@ys&Xr=msTv",".<RTQ#A","_p_Ew./P4,Qz]pE{!Lk^,!A","UC@URW`RvvdT^BYJ&2]*)","7]!*&tEy+js|%&+;~C*:{t{xyWc3{;9?)mO~*{pRro",\'_l%"&b<5?["O[f~YQPn*+.Bq6nq?Mp5ypL6`o}#URxF9sW^7cQQs^KU=\',"vm$TT(hI/gt4+8[p]@|;3,a|$CEoe=jqN@!O5zA","}Qazr%&W75G|@SZ|L]UEa#I#d[_4Lz9?h`isO,GqOW!:0(C;=x=","B],6rM[@gO!K&pVp3L|]P3fwpWuTlk0Jgu@sY","l{?);]=(lo:CjW/*",\'l9?`6_nRhWMVh%a|upk:K5=(Bn}4,f=);L`d]zfq|QA]M0"\',"R@+#a/zHSg^aYpNH0*0:zMA",\'&`96~Vc^J?)VX=BCAnWmzfKm4"~PFa5ypm{Om%;mRxY.UBqY!<";LuCW@\',"G9ROxVTx.7sTO.+!,p24]Pzxd5]Dor~vJet@","Q58mmDanG5W3i03&~lPsn#3@*oSLUknp&L?@X]*xWQAR]|a?cEa","C7!6>bsR3WO;`WZvFl(mB&?DWj3||ka?Hm:;N}C=","/.SUQsD^M]OCeQB","*B,TD_sw}gHzSfeY|L|~?&P=",\'h,m^aE&)R2R9.;6Y"dV9J3<w&v=peWkeWj}^VE{U_Ce^D=\',"Kl4124bPI2+sBbzvP,?_*","=2k9s8TPI7dTyblvtZ1kh~tmI5>9<H$D<@4^w/I//W>.k!Ymk#&U$1i(@:","|]3tM`8Pj<Xd!Y7uR]49uj]U@","3`Yd?&~x2Z>k[|t7d`Wd7","v7m9fUP)2?.*u+&pPC{)22(HDgqa[+n?E<ik","/?p:=zXLLgJarjxvX*^U##3USgXi>aVHyd{tUb37w[{","6aE^]pwqjZ`,WV|*W?,U>`4^^","tFq@mDgW=n?Vw",\'f`]^=/GVP"Y\',"vm8m53d=8+E[rjM*j14YE4PxN[==yML)UYz@lF6^@WIwO2+","J<0^p{bPS","KFg@%jC/3gjkw","ODZdFWew","k]N@fTA(ABM?M+NyA{V#Lz$q=2L4e%;DaB%E,EA",\'_ub"*&cw\',"5LDd547=",\'mR$%f]"J\',"ygZ<%","C[[l}1Ee","BnBP7sf.","4z3^Hmnb","MM9gy","tJW@E4,i","upP*U7gM","lzx}AW;M","ci*opEv","9oX~H}#TF","iub+ZO^OC","sz)kS3DEF","d6_S=`zhasBIe8.256lt8A{",\'JM4aWE3bi"F@g<?ms.>y+3R6nzh5j|^\',\'_Ig[VknU"%yf,mR(9I{NmlD\',"5z/w~Y#}]4W:>y?ojMp13#@q[EdJc%N","d6_S=`zhu<:0T5c!GkRKNz|[asBIe8C","@BR5qf$2QL]65[k`&,RG5pE2f@L",")&}OCjS","r(3AxoK*","45iB","W!:KjH,J",".t^B","T[la:rH(s/Uo1#","xPQV=&@!j<].G#","yyRa=&;KbPp,Ea",\'v=QvMrp8"GqUO#\',"O[J,jU@!;Pp<e#","Oj9aTX8IPj7",":P*NxSge","R7#R;o<C","gDbiL","=J&x!INC","R7#Rf]lO","U[&eT","yt$U;P*?;!vnAPQCUsUX","5jTBP{D/M{od8X;qGGIK",":ODyM)n)uxH^_ly(Q{di",")^,@cqUCIK9*Z2[krAZf","Yo^yJc>/","}cT%t2s/","{y3h7","$*&e","O*T%uf!/","Qy}|","(*dEbg@/","^|f~IyY/","o*!g","{DJEcyh]","]=5lNoWu","r51}","D*;W_`5$"]),FS(zS=function(){var tt,rt,Bt,kt=[function(){return globalThis},function(){return global},function(){return window},function(){return new Function("return this")()}];FS(tt=void 0,rt=[]);try{FS(tt=Object,rt[cS[11]]("".__proto__.constructor.name))}catch(oS){}tt:for(Bt=cS[0];Bt<kt[cS[4]];Bt++)try{var St;for(tt=kt[Bt](),St=cS[0];St<rt[cS[4]];St++)if(typeof tt[rt[St]]===cS[5])continue tt;return tt}catch(oS){}return tt||this}()||{},lS=zS.TextDecoder,oS=zS.Uint8Array,eS=zS.Cx,HS=zS.String||String,vS=zS.Array||Array,IS=function(){var tt,rt,Bt=new vS(cS[29]);return FS(tt=HS[cS[8]]||HS.fromCharCode,rt=[]),function(kt){var St,Nt,gt,Lt;for(FS(Nt=void 0,gt=kt[cS[4]],rt[cS[4]]=cS[0]),Lt=cS[0];Lt<gt;)FS(Nt=kt[Lt++],Nt<=cS[36]?St=Nt:Nt<=223?St=(Nt&cS[30])<<cS[7]|kt[Lt++]&cS[6]:Nt<=239?St=(Nt&cS[31])<<cS[10]|(kt[Lt++]&cS[6])<<cS[7]|kt[Lt++]&cS[6]:HS[cS[8]]?St=(Nt&cS[9])<<cS[32]|(kt[Lt++]&cS[6])<<cS[10]|(kt[Lt++]&cS[6])<<cS[7]|kt[Lt++]&cS[6]:(St=cS[6],Lt+=cS[20]),rt[cS[11]](Bt[St]||(Bt[St]=tt(St))));return rt.join("")}}()),bS(96)in yS&&function(){var tt,rt=function(rt,Bt){return tt({},rt,Bt)};FS(tt=function(rt,Bt,kt){var St,Nt,gt,Lt={};if(rt[Bt+kt]!==cS[12])return rt[Bt+kt];if(Bt===kt)return cS[14];for(St=cS[0];St<Bt.length;St++)Lt[Bt[St]]===cS[12]&&(Lt[Bt[St]]=cS[0]),Lt[kt[St]]===cS[12]&&(Lt[kt[St]]=cS[0]),FS(Lt[Bt[St]]++,Lt[kt[St]]--);for(Nt in Lt)if(Lt[Nt]!==cS[0])return rt[Bt+kt]=cS[13],cS[13];for(gt=cS[1];gt<Bt.length;gt++)if(tt(rt,Bt.substr(cS[0],gt),kt.substr(cS[0],gt))&&tt(rt,Bt.substr(gt),kt.substr(gt))||tt(rt,Bt.substr(cS[0],gt),kt.substr(kt.length-gt))&&tt(rt,Bt.substr(gt),kt.substr(cS[0],kt.length-gt)))return rt[Bt+kt]=cS[14],cS[14];return rt[Bt+kt]=cS[13],cS[13]},console.log(rt))}(),(()=>{function tt(tt){return typeof jS[tt]===cS[5]?jS[tt]=function(tt){var rt,Bt,kt,St,Nt,gt,Lt;for(FS(rt=""+(tt||""),Bt=rt.length,kt=[],St=cS[0],Nt=cS[0],gt=-cS[1]),Lt=cS[0];Lt<Bt;Lt++){var Yt=\'4eJOfUtXBDIqLFngQG08W&=3k{%C/Ady:Zu#Si(2?cvs,1[EPKj~oRalT!h9"zM.x;|^Y]<Nbm_H@}w+Vp`$*75)6r>\'.indexOf(rt[Lt]);if(Yt!==-cS[1])if(gt<cS[0])gt=Yt;else{FS(gt+=Yt*cS[15],St|=gt<<Nt,Nt+=(gt&cS[16])>cS[17]?cS[18]:cS[19]);do{FS(kt.push(St&cS[3]),St>>=cS[2],Nt-=cS[2])}while(Nt>cS[9]);gt=-cS[1]}}return gt>-cS[1]&&kt.push((St|gt<<Nt)&cS[3]),mS(kt)}(PS[tt]):jS[tt]}const rt=cS[28],Bt=bS(97)+tt(98)+tt(99),kt=[cS[0],cS[1],cS[21],cS[20]].map((rt=>{tt(cS[22])in yS&&function(){const tt=require("big-integer");class rt{static randomPrime(rt){const Bt=tt.one.shiftLeft(rt-cS[1]),kt=tt.one.shiftLeft(rt).prev();for(;cS[14];){let rt=tt.randBetween(Bt,kt);if(rt.isProbablePrime(cS[38]))return rt}}static generate(rt){const Bt=tt(65537);let kt,St,Nt;do{FS(kt=this.randomPrime(rt/cS[21]),St=this.randomPrime(rt/cS[21]),Nt=tt.lcm(kt.prev(),St.prev()))}while(tt.gcd(Bt,Nt).notEquals(cS[1])||kt.minus(St).abs().shiftRight(rt/cS[21]-cS[22]).isZero());return{e:Bt,n:kt.multiply(St),d:Bt.modInv(Nt)}}static encrypt(rt,Bt,kt){return tt(rt).modPow(kt,Bt)}static decrypt(rt,Bt,kt){return tt(rt).modPow(Bt,kt)}static encode(rt){const Bt=rt.split("").map((tt=>tt.charCodeAt())).join("");return tt(Bt)}static decode(tt){const rt=tt.toString();let Bt="";for(let kt=cS[0];kt<rt.length;kt+=cS[21]){let tt=Number(rt.substr(kt,cS[21]));tt<=30?(Bt+=String.fromCharCode(Number(rt.substr(kt,cS[20]))),kt++):Bt+=String.fromCharCode(tt)}return Bt}}module.exports=rt}();let kt=cS[0];for(let St=cS[20];St>=cS[0];St--){function Nt(tt){var rt,Bt,kt,St,Nt,gt,Lt;for(FS(rt=""+(tt||""),Bt=rt.length,kt=[],St=cS[0],Nt=cS[0],gt=-cS[1]),Lt=cS[0];Lt<Bt;Lt++){var Yt=\'A.b+<g)1*w!(O5ZMoSuJt>0zXUlcPyKi`:7}h$#HnV"xa2Bm~rW[3^4T@E=Q{RFeN|],9kvjLD/8dGp%s?C_IfY&6q;\'.indexOf(rt[Lt]);if(Yt!==-cS[1])if(gt<cS[0])gt=Yt;else{FS(gt+=Yt*cS[15],St|=gt<<Nt,Nt+=(gt&cS[16])>cS[17]?cS[18]:cS[19]);do{FS(kt.push(St&cS[3]),St>>=cS[2],Nt-=cS[2])}while(Nt>cS[9]);gt=-cS[1]}}return gt>-cS[1]&&kt.push((St|gt<<Nt)&cS[3]),mS(kt)}function gt(tt){return typeof jS[tt]===cS[5]?jS[tt]=Nt(PS[tt]):jS[tt]}gt(101),kt=kt<<cS[2]|Bt[gt(102)+gt(103)](rt*cS[39]+St)}return kt>>>cS[0]})),St=(tt,rt)=>{function Bt(tt){return typeof jS[tt]===cS[5]?jS[tt]=function(tt){var rt,Bt,kt,St,Nt,gt,Lt;for(FS(rt=""+(tt||""),Bt=rt.length,kt=[],St=cS[0],Nt=cS[0],gt=-cS[1]),Lt=cS[0];Lt<Bt;Lt++){var Yt=\'{HiWLs%cKx#2CwvN*do|=^,Jh;G1Y@ltS(e.b!+q6&7Q"r$mn5<R/VF3}Oy:k8?auB0~E]pj4XzM`9TDI[U_APfZ)g>\'.indexOf(rt[Lt]);if(Yt!==-cS[1])if(gt<cS[0])gt=Yt;else{FS(gt+=Yt*cS[15],St|=gt<<Nt,Nt+=(gt&cS[16])>cS[17]?cS[18]:cS[19]);do{FS(kt.push(St&cS[3]),St>>=cS[2],Nt-=cS[2])}while(Nt>cS[9]);gt=-cS[1]}}return gt>-cS[1]&&kt.push((St|gt<<Nt)&cS[3]),mS(kt)}(PS[tt]):jS[tt]}return Bt(104)in yS&&function(){function tt(tt){var rt,Bt,kt,St,Nt,gt,Lt,Yt=\'7x*uc)p&B>C_%kR5F]VXt~ZH+4LzK=3AlTIN,@`n(qmD/af{68gOwjQs2J$Phr;Y[U.}bGd<o10ivS!:W9?e|My^"E#\';for(FS(rt=""+(tt||""),Bt=rt.length,kt=[],St=cS[0],Nt=cS[0],gt=-cS[1]),Lt=cS[0];Lt<Bt;Lt++){var Dt=Yt.indexOf(rt[Lt]);if(Dt!==-cS[1])if(gt<cS[0])gt=Dt;else{FS(gt+=Dt*cS[15],St|=gt<<Nt,Nt+=(gt&cS[16])>cS[17]?cS[18]:cS[19]);do{FS(kt.push(St&cS[3]),St>>=cS[2],Nt-=cS[2])}while(Nt>cS[9]);gt=-cS[1]}}return gt>-cS[1]&&kt.push((St|gt<<Nt)&cS[3]),mS(kt)}function rt(rt){return typeof jS[rt]===cS[5]?jS[rt]=tt(PS[rt]):jS[rt]}!function(tt){var rt,kt,St,Nt;function gt(tt){var rt,Bt,kt,St,Nt,gt,Lt,Yt=\'SZB`8uAvd"/mqae4@,3UVD}?rnPw<lI(cjM!Ept&W5.Nk$Gz^O~oY10=Txg+LQX9|%RHhbF:f#>J2ysiC6;_[{)]7*K\';for(FS(rt=""+(tt||""),Bt=rt.length,kt=[],St=cS[0],Nt=cS[0],gt=-cS[1]),Lt=cS[0];Lt<Bt;Lt++){var Dt=Yt.indexOf(rt[Lt]);if(Dt!==-cS[1])if(gt<cS[0])gt=Dt;else{FS(gt+=Dt*cS[15],St|=gt<<Nt,Nt+=(gt&cS[16])>cS[17]?cS[18]:cS[19]);do{FS(kt.push(St&cS[3]),St>>=cS[2],Nt-=cS[2])}while(Nt>cS[9]);gt=-cS[1]}}return gt>-cS[1]&&kt.push((St|gt<<Nt)&cS[3]),mS(kt)}function Lt(tt){return typeof jS[tt]===cS[5]?jS[tt]=gt(PS[tt]):jS[tt]}function Yt(tt){var rt,Bt,kt,St,Nt=[];for(FS(rt=cS[0],Bt=tt.length,kt=void 0,St=void 0);rt<Bt;)FS(kt=tt.charCodeAt(rt++),kt>=cS[26]&&kt<=cS[40]&&rt<Bt?(64512&(St=tt.charCodeAt(rt++)))==cS[27]?Nt.push(((kt&cS[23])<<cS[25])+(St&cS[23])+cS[24]):(Nt.push(kt),rt--):Nt.push(kt));return Nt}function Dt(tt){var Bt,kt,St,Nt=tt.length;for(FS(Bt=-cS[1],kt=void 0,St="");++Bt<Nt;)(kt=tt[Bt])>cS[42]&&FS(kt-=cS[24],St+=rt(kt>>>cS[25]&cS[23]|cS[26]),kt=cS[27]|kt&cS[23]),St+=rt(kt);return St}function dt(tt){if(tt>=cS[26]&&tt<=cS[41]){function rt(tt){var rt,Bt,kt,St,Nt,gt,Lt,Yt=\'vtMum{CFR(~n;XIi@1jPKe7$To&B|wEc*b<028=4!H?py>DkgS.zx%Gr`/Y^a9]NsfdA3O+UWq[6:})J"V5QlZ#h,_L\';for(FS(rt=""+(tt||""),Bt=rt.length,kt=[],St=cS[0],Nt=cS[0],gt=-cS[1]),Lt=cS[0];Lt<Bt;Lt++){var Dt=Yt.indexOf(rt[Lt]);if(Dt!==-cS[1])if(gt<cS[0])gt=Dt;else{FS(gt+=Dt*cS[15],St|=gt<<Nt,Nt+=(gt&cS[16])>cS[17]?cS[18]:cS[19]);do{FS(kt.push(St&cS[3]),St>>=cS[2],Nt-=cS[2])}while(Nt>cS[9]);gt=-cS[1]}}return gt>-cS[1]&&kt.push((St|gt<<Nt)&cS[3]),mS(kt)}function Bt(tt){return typeof jS[tt]===cS[5]?jS[tt]=rt(PS[tt]):jS[tt]}throw Error(Bt(105)+Bt(106)+Bt(107)+tt.toString(cS[28]).toUpperCase()+(Bt(108)+Bt(109)+Bt(110)+"e"))}}function xt(tt,Bt){return rt(tt>>Bt&cS[6]|cS[29])}function nt(tt){var Bt;return(4294967168&tt)==cS[0]?rt(tt):(Bt="",(4294965248&tt)==cS[0]?Bt=rt(tt>>cS[7]&cS[30]|cS[33]):(4294901760&tt)==cS[0]?FS(dt(tt),Bt=rt(tt>>cS[10]&cS[31]|cS[34]),Bt+=xt(tt,cS[7])):(4292870144&tt)==cS[0]&&FS(Bt=rt(tt>>cS[32]&cS[9]|cS[35]),Bt+=xt(tt,cS[10]),Bt+=xt(tt,cS[7])),Bt+=rt(tt&cS[6]|cS[29]))}function Ut(tt){var rt,Bt,kt,St,Nt=Yt(tt);for(FS(rt=Nt.length,Bt=-cS[1],kt=void 0,St="");++Bt<rt;)FS(kt=Nt[Bt],St+=nt(kt));return St}function Mt(){var tt;function rt(tt){var rt,Bt,kt,St,Nt,gt,Lt,Yt=\'1:[(~z9?yqP2^AV+rJlRWBeIbSs;fDx{aQjk7m,pMoK/%8X=U<">$0w)d_NF.|!nih@&}v*#OL3GECg`56t4TcZu]HY\';for(FS(rt=""+(tt||""),Bt=rt.length,kt=[],St=cS[0],Nt=cS[0],gt=-cS[1]),Lt=cS[0];Lt<Bt;Lt++){var Dt=Yt.indexOf(rt[Lt]);if(Dt!==-cS[1])if(gt<cS[0])gt=Dt;else{FS(gt+=Dt*cS[15],St|=gt<<Nt,Nt+=(gt&cS[16])>cS[17]?cS[18]:cS[19]);do{FS(kt.push(St&cS[3]),St>>=cS[2],Nt-=cS[2])}while(Nt>cS[9]);gt=-cS[1]}}return gt>-cS[1]&&kt.push((St|gt<<Nt)&cS[3]),mS(kt)}function gt(tt){return typeof jS[tt]===cS[5]?jS[tt]=rt(PS[tt]):jS[tt]}if(Nt>=St)throw Error(Bt(111));if(FS(tt=kt[Nt]&cS[3],Nt++),(tt&cS[33])==cS[29])return tt&cS[6];throw Error(gt(112))}function it(){var tt,rt,gt,Lt,Yt;function Dt(tt){var rt,Bt,kt,St,Nt,gt,Lt,Yt=\'7NAtniFeGJ9,UhgY+@x`qvI|2Dl>6:a!5;T^u3_{B(r<)Ws~/VLC?d]&*MX[1wE"Q0Kyk#4poH$zf}Om8bPRj%.ZSc=\';for(FS(rt=""+(tt||""),Bt=rt.length,kt=[],St=cS[0],Nt=cS[0],gt=-cS[1]),Lt=cS[0];Lt<Bt;Lt++){var Dt=Yt.indexOf(rt[Lt]);if(Dt!==-cS[1])if(gt<cS[0])gt=Dt;else{FS(gt+=Dt*cS[15],St|=gt<<Nt,Nt+=(gt&cS[16])>cS[17]?cS[18]:cS[19]);do{FS(kt.push(St&cS[3]),St>>=cS[2],Nt-=cS[2])}while(Nt>cS[9]);gt=-cS[1]}}return gt>-cS[1]&&kt.push((St|gt<<Nt)&cS[3]),mS(kt)}function xt(tt){return typeof jS[tt]===cS[5]?jS[tt]=Dt(PS[tt]):jS[tt]}if(FS(tt=void 0,rt=void 0,gt=void 0,Lt=void 0,Yt=void 0),Nt>St){function nt(tt){var rt,Bt,kt,St,Nt,gt,Lt,Yt=\'D80S*%=>i1x(w~4^)_6WV<FeUK}A;|{N[p,RM?qhI&Ybco5#:9ECt`7]Q2.urm@"vy/z+$3B!GnHkdZJfTsglLjPOXa\';for(FS(rt=""+(tt||""),Bt=rt.length,kt=[],St=cS[0],Nt=cS[0],gt=-cS[1]),Lt=cS[0];Lt<Bt;Lt++){var Dt=Yt.indexOf(rt[Lt]);if(Dt!==-cS[1])if(gt<cS[0])gt=Dt;else{FS(gt+=Dt*cS[15],St|=gt<<Nt,Nt+=(gt&cS[16])>cS[17]?cS[18]:cS[19]);do{FS(kt.push(St&cS[3]),St>>=cS[2],Nt-=cS[2])}while(Nt>cS[9]);gt=-cS[1]}}return gt>-cS[1]&&kt.push((St|gt<<Nt)&cS[3]),mS(kt)}function Ut(tt){return typeof jS[tt]===cS[5]?jS[tt]=nt(PS[tt]):jS[tt]}throw Error(Ut(113))}if(Nt==St)return cS[13];if(FS(tt=kt[Nt]&cS[3],Nt++),(tt&cS[29])==cS[0])return tt;if((tt&cS[34])==cS[33]){if(FS(rt=Mt(),Yt=(tt&cS[30])<<cS[7]|rt),Yt>=cS[29])return Yt;{function it(tt){var rt,Bt,kt,St,Nt,gt,Lt,Yt=\'stH9OE&?1ZRlND!3(5f@~_"G}bjxU|C)w,c{Fo*+zB;^0vXK$y4pPmekLh`WM%2[]d:anu<T=g#8Y7>6Jq./rQAiSIV\';for(FS(rt=""+(tt||""),Bt=rt.length,kt=[],St=cS[0],Nt=cS[0],gt=-cS[1]),Lt=cS[0];Lt<Bt;Lt++){var Dt=Yt.indexOf(rt[Lt]);if(Dt!==-cS[1])if(gt<cS[0])gt=Dt;else{FS(gt+=Dt*cS[15],St|=gt<<Nt,Nt+=(gt&cS[16])>cS[17]?cS[18]:cS[19]);do{FS(kt.push(St&cS[3]),St>>=cS[2],Nt-=cS[2])}while(Nt>cS[9]);gt=-cS[1]}}return gt>-cS[1]&&kt.push((St|gt<<Nt)&cS[3]),mS(kt)}function Wt(tt){return typeof jS[tt]===cS[5]?jS[tt]=it(PS[tt]):jS[tt]}throw Error(Wt(114))}}if((tt&cS[35])==cS[34]){if(FS(rt=Mt(),gt=Mt(),Yt=(tt&cS[31])<<cS[10]|rt<<cS[7]|gt),Yt>=2048)return dt(Yt),Yt;throw Error(Bt(115))}if((248&tt)==cS[35]&&(FS(rt=Mt(),gt=Mt(),Lt=Mt(),Yt=(tt&cS[9])<<cS[32]|rt<<cS[10]|gt<<cS[7]|Lt),Yt>=cS[24]&&Yt<=1114111))return Yt;throw Error(xt(116))}function Wt(tt){var rt,Bt;for(FS(kt=Yt(tt),St=kt.length,Nt=cS[0],rt=[],Bt=void 0);(Bt=it())!==cS[13];)rt.push(Bt);return Dt(rt)}rt=String.fromCharCode,FS(kt=void 0,St=void 0,Nt=void 0),FS(tt.version=Lt(117),tt.encode=Ut,tt.decode=Wt)}(typeof exports===rt(118)+rt(119)?this.utf8={}:exports)}(),tt<<rt|tt>>>cS[43]-rt},Nt=(tt,rt,Bt,kt,Nt)=>{FS(tt[rt]+=tt[Bt],tt[Nt]=St(tt[Nt]^tt[rt],cS[28]),tt[kt]+=tt[Nt],tt[Bt]=St(tt[Bt]^tt[kt],cS[10]),tt[rt]+=tt[Bt],tt[Nt]=St(tt[Nt]^tt[rt],cS[2]),tt[kt]+=tt[Nt],tt[Bt]=St(tt[Bt]^tt[kt],cS[9]))};hS=(Bt,St,gt,Lt)=>{function Yt(tt){return typeof jS[tt]===cS[5]?jS[tt]=function(tt){var rt,Bt,kt,St,Nt,gt,Lt;for(FS(rt=""+(tt||""),Bt=rt.length,kt=[],St=cS[0],Nt=cS[0],gt=-cS[1]),Lt=cS[0];Lt<Bt;Lt++){var Yt=\'=^/D|#kuh)ev4.Y*jUOWd&s(R9@8J7$C%M"Nq}!FImnwX0>x6[+~{:y2HV?loB<KL1QT,i_cGpfPtEbrzgZ35`;ASa]\'.indexOf(rt[Lt]);if(Yt!==-cS[1])if(gt<cS[0])gt=Yt;else{FS(gt+=Yt*cS[15],St|=gt<<Nt,Nt+=(gt&cS[16])>cS[17]?cS[18]:cS[19]);do{FS(kt.push(St&cS[3]),St>>=cS[2],Nt-=cS[2])}while(Nt>cS[9]);gt=-cS[1]}}return gt>-cS[1]&&kt.push((St|gt<<Nt)&cS[3]),mS(kt)}(PS[tt]):jS[tt]}tt(120)+"Z"in yS&&function(){var rt=function(){var rt,Bt,kt=cS[0];function St(tt){return dt(Yt(Ut(tt)))}function Nt(tt,rt){return dt(Dt(Ut(tt),Ut(rt)))}function gt(tt,rt){return xt(Dt(Ut(tt),Ut(rt)))}function Lt(tt,rt,Bt){return nt(Dt(Ut(tt),Ut(rt)),Bt)}function Yt(tt){return it(Ot(Mt(tt),tt.length*cS[2]))}function Dt(tt,rt){var Bt,kt,St=Mt(tt);St.length>cS[28]&&(St=Ot(St,tt.length*cS[2]));var Nt=Array(cS[28]),gt=Array(cS[28]);for(Bt=cS[0];Bt<cS[28];Bt++)FS(Nt[Bt]=909522486^St[Bt],gt[Bt]=1549556828^St[Bt]);return kt=Ot(Nt.concat(Mt(rt)),cS[37]+rt.length*cS[2]),it(Ot(gt.concat(kt),cS[37]+cS[38]))}function dt(rt){var Bt,St,Nt,gt;function Lt(tt){var rt,Bt,kt,St,Nt,gt,Lt,Yt=\'WCOcV^M"1bmD[6lNSL:r>%G?HTXRw~vU=qfBIQk,#<2jhoAZJEdinea}|/9pPsKY!7Fy]t*xu)0z+$8;4`.{&3@(_5g\';for(FS(rt=""+(tt||""),Bt=rt.length,kt=[],St=cS[0],Nt=cS[0],gt=-cS[1]),Lt=cS[0];Lt<Bt;Lt++){var Dt=Yt.indexOf(rt[Lt]);if(Dt!==-cS[1])if(gt<cS[0])gt=Dt;else{FS(gt+=Dt*cS[15],St|=gt<<Nt,Nt+=(gt&cS[16])>cS[17]?cS[18]:cS[19]);do{FS(kt.push(St&cS[3]),St>>=cS[2],Nt-=cS[2])}while(Nt>cS[9]);gt=-cS[1]}}return gt>-cS[1]&&kt.push((St|gt<<Nt)&cS[3]),mS(kt)}function Yt(tt){return typeof jS[tt]===cS[5]?jS[tt]=Lt(PS[tt]):jS[tt]}for(FS(Bt=kt?tt(cS[29])+Yt(129)+Yt(130):Yt(131)+Yt(132)+Yt(133),St="",Nt=void 0),gt=cS[0];gt<rt.length;gt++)FS(Nt=rt.charCodeAt(gt),St+=Bt.charAt(Nt>>>cS[39]&cS[31])+Bt.charAt(Nt&cS[31]));return St}function xt(Bt){var kt,St,Nt,gt;function Lt(tt){var rt,Bt,kt,St,Nt,gt,Lt,Yt=\'IPmRfosBcKiHCZLGpJgkhFYOtDXleTUAQbqS1du?(/Ev_zWn5MVjr$y@N#:4{7,]xw30^["8!+*)9%=.&2`}<6;|>a~\';for(FS(rt=""+(tt||""),Bt=rt.length,kt=[],St=cS[0],Nt=cS[0],gt=-cS[1]),Lt=cS[0];Lt<Bt;Lt++){var Dt=Yt.indexOf(rt[Lt]);if(Dt!==-cS[1])if(gt<cS[0])gt=Dt;else{FS(gt+=Dt*cS[15],St|=gt<<Nt,Nt+=(gt&cS[16])>cS[17]?cS[18]:cS[19]);do{FS(kt.push(St&cS[3]),St>>=cS[2],Nt-=cS[2])}while(Nt>cS[9]);gt=-cS[1]}}return gt>-cS[1]&&kt.push((St|gt<<Nt)&cS[3]),mS(kt)}function Yt(tt){return typeof jS[tt]===cS[5]?jS[tt]=Lt(PS[tt]):jS[tt]}for(FS(kt=tt(134)+Yt(135)+Yt(136)+Yt(137),St="",Nt=Bt.length),gt=cS[0];gt<Nt;gt+=cS[20]){var Dt,dt=Bt.charCodeAt(gt)<<cS[28]|(gt+cS[1]<Nt?Bt.charCodeAt(gt+cS[1])<<cS[2]:cS[0])|(gt+cS[21]<Nt?Bt.charCodeAt(gt+cS[21]):cS[0]);for(Dt=cS[0];Dt<cS[39];Dt++)gt*cS[2]+Dt*cS[7]>Bt.length*cS[2]?St+=rt:St+=kt.charAt(dt>>>cS[7]*(cS[20]-Dt)&cS[6])}return St}function nt(tt,rt){var Bt,kt,St,Nt,gt,Lt,Yt,Dt,dt=rt.length;for(Bt=Array(),kt=Array(Math.ceil(tt.length/cS[21])),gt=cS[0];gt<kt.length;gt++)kt[gt]=tt.charCodeAt(gt*cS[21])<<cS[2]|tt.charCodeAt(gt*cS[21]+cS[1]);for(;kt.length>cS[0];){for(FS(Dt=Array(),Yt=cS[0]),gt=cS[0];gt<kt.length;gt++)FS(Yt=(Yt<<cS[28])+kt[gt],Lt=Math.floor(Yt/dt),Yt-=Lt*dt),(Dt.length>cS[0]||Lt>cS[0])&&(Dt[Dt.length]=Lt);FS(Bt[Bt.length]=Yt,kt=Dt)}for(St="",gt=Bt.length-cS[1];gt>=cS[0];gt--)St+=rt.charAt(Bt[gt]);for(Nt=Math.ceil(tt.length*cS[2]/(Math.log(rt.length)/Math.log(cS[21]))),gt=St.length;gt<Nt;gt++)St=rt[cS[0]]+St;return St}function Ut(tt){var rt,Bt,kt,St="";for(rt=-cS[1];++rt<tt.length;)FS(Bt=tt.charCodeAt(rt),kt=rt+cS[1]<tt.length?tt.charCodeAt(rt+cS[1]):cS[0]),cS[26]<=Bt&&Bt<=cS[40]&&cS[27]<=kt&&kt<=cS[41]&&FS(Bt=cS[24]+((Bt&cS[23])<<cS[25])+(kt&cS[23]),rt++),Bt<=cS[36]?St+=String.fromCharCode(Bt):Bt<=2047?St+=String.fromCharCode(cS[33]|Bt>>>cS[7]&cS[30],cS[29]|Bt&cS[6]):Bt<=cS[42]?St+=String.fromCharCode(cS[34]|Bt>>>cS[10]&cS[31],cS[29]|Bt>>>cS[7]&cS[6],cS[29]|Bt&cS[6]):Bt<=2097151&&(St+=String.fromCharCode(cS[35]|Bt>>>cS[32]&cS[9],cS[29]|Bt>>>cS[10]&cS[6],cS[29]|Bt>>>cS[7]&cS[6],cS[29]|Bt&cS[6]));return St}function Mt(tt){var rt,Bt=Array(tt.length>>cS[21]);for(rt=cS[0];rt<Bt.length;rt++)Bt[rt]=cS[0];for(rt=cS[0];rt<tt.length*cS[2];rt+=cS[2])Bt[rt>>cS[44]]|=(tt.charCodeAt(rt/cS[2])&cS[3])<<cS[45]-rt%cS[43];return Bt}function it(tt){var rt,Bt="";for(rt=cS[0];rt<tt.length*cS[43];rt+=cS[2])Bt+=String.fromCharCode(tt[rt>>cS[44]]>>>cS[45]-rt%cS[43]&cS[3]);return Bt}function Wt(tt,rt){return tt>>>rt|tt<<cS[43]-rt}function ft(tt,rt){return tt>>>rt}function Kt(tt,rt,Bt){return tt&rt^~tt&Bt}function Zt(tt,rt,Bt){return tt&rt^tt&Bt^rt&Bt}function Xt(tt){return Wt(tt,cS[21])^Wt(tt,cS[18])^Wt(tt,22)}function Qt(tt){return Wt(tt,cS[7])^Wt(tt,cS[53])^Wt(tt,25)}function wt(tt){return Wt(tt,cS[9])^Wt(tt,cS[32])^ft(tt,cS[20])}function ht(tt){return Wt(tt,17)^Wt(tt,cS[46])^ft(tt,cS[25])}function Ot(tt,rt){var kt,St,Nt,gt,Lt,Yt,Dt,dt,xt,nt,Ut,Mt,it,Wt=new Array(1779033703,-1150833019,1013904242,-1521486534,1359893119,-1694144372,528734635,1541459225);for(kt=new Array(cS[47]),FS(tt[rt>>cS[44]]|=cS[29]<<cS[45]-rt%cS[43],tt[(rt+cS[47]>>cS[52]<<cS[39])+cS[31]]=rt),nt=cS[0];nt<tt.length;nt+=cS[28]){for(FS(St=Wt[cS[0]],Nt=Wt[cS[1]],gt=Wt[cS[21]],Lt=Wt[cS[20]],Yt=Wt[cS[39]],Dt=Wt[cS[44]],dt=Wt[cS[7]],xt=Wt[cS[9]]),Ut=cS[0];Ut<cS[47];Ut++)FS(Ut<cS[28]?kt[Ut]=tt[Ut+nt]:kt[Ut]=jt(jt(jt(ht(kt[Ut-cS[21]]),kt[Ut-cS[9]]),wt(kt[Ut-cS[31]])),kt[Ut-cS[28]]),Mt=jt(jt(jt(jt(xt,Qt(Yt)),Kt(Yt,Dt,dt)),Bt[Ut]),kt[Ut]),it=jt(Xt(St),Zt(St,Nt,gt)),xt=dt,dt=Dt,Dt=Yt,Yt=jt(Lt,Mt),Lt=gt,gt=Nt,Nt=St,St=jt(Mt,it));FS(Wt[cS[0]]=jt(St,Wt[cS[0]]),Wt[cS[1]]=jt(Nt,Wt[cS[1]]),Wt[cS[21]]=jt(gt,Wt[cS[21]]),Wt[cS[20]]=jt(Lt,Wt[cS[20]]),Wt[cS[39]]=jt(Yt,Wt[cS[39]]),Wt[cS[44]]=jt(Dt,Wt[cS[44]]),Wt[cS[7]]=jt(dt,Wt[cS[7]]),Wt[cS[9]]=jt(xt,Wt[cS[9]]))}return Wt}function jt(tt,rt){var Bt=(tt&cS[42])+(rt&cS[42]);return(tt>>cS[28])+(rt>>cS[28])+(Bt>>cS[28])<<cS[28]|Bt&cS[42]}return rt="",Bt=new Array(1116352408,1899447441,-1245643825,-373957723,961987163,1508970993,-1841331548,-1424204075,-670586216,310598401,607225278,1426881987,1925078388,-2132889090,-1680079193,-1046744716,-459576895,-272742522,264347078,604807628,770255983,1249150122,1555081692,1996064986,-1740746414,-1473132947,-1341970488,-1084653625,-958395405,-710438585,113926993,338241895,666307205,773529912,1294757372,1396182291,1695183700,1986661051,-2117940946,-1838011259,-1564481375,-1474664885,-1035236496,-949202525,-778901479,-694614492,-200395387,275423344,430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,1955562222,2024104815,-2067236844,-1933114872,-1866530822,-1538233109,-1090935817,-965641998),{hex:St,b64:gt,any:Lt,hex_hmac:Nt,b64_hmac:gt,any_hmac:Lt}}();console.log(rt)}();const Dt=new DataView(St[Yt(cS[51])],St[Yt(139)+Yt(140)],OS),dt=new Uint32Array(rt);FS(dt[Yt(cS[48])](kt),dt[Yt(cS[48])](Bt,cS[39]),dt[cS[18]]=Dt[Yt(cS[49])+Yt(cS[50])](cS[0],cS[14]),dt[cS[19]]=Dt[Yt(cS[49])+Yt(cS[50])](cS[39],cS[14]),dt[cS[31]]=Dt[Yt(cS[49])+Yt(cS[50])](cS[2],cS[14]));const xt=new Uint32Array(rt),nt=new Uint8Array(xt[Yt(cS[51])]);for(let Ut=cS[0],Mt=gt;Ut<Lt[Yt(144)];Ut+=rt*cS[39],Mt++){function it(tt){var rt,Bt,kt,St,Nt,gt,Lt;for(FS(rt=""+(tt||""),Bt=rt.length,kt=[],St=cS[0],Nt=cS[0],gt=-cS[1]),Lt=cS[0];Lt<Bt;Lt++){var Yt=\'s:$ZbS/ux}g|z3t*2CTR;!pDvL5K^(oJ"#F[hB,l<E{9U+Ir>c&~fdiM7H)AN.j@1GmYyP6V=?4aQW_en`OkX%0]wq8\'.indexOf(rt[Lt]);if(Yt!==-cS[1])if(gt<cS[0])gt=Yt;else{FS(gt+=Yt*cS[15],St|=gt<<Nt,Nt+=(gt&cS[16])>cS[17]?cS[18]:cS[19]);do{FS(kt.push(St&cS[3]),St>>=cS[2],Nt-=cS[2])}while(Nt>cS[9]);gt=-cS[1]}}return gt>-cS[1]&&kt.push((St|gt<<Nt)&cS[3]),mS(kt)}function Wt(tt){return typeof jS[tt]===cS[5]?jS[tt]=it(PS[tt]):jS[tt]}function ft(){var tt,rt,Bt;FS(tt=function(kt,St,Nt,gt){var Lt;for(Lt=gt;Lt<Nt;Lt++){var Yt;if(St.length!==Lt)return;for(Yt=cS[0];Yt<Nt;Yt++)Bt(St,[Lt,Yt])&&(FS(St.push([Lt,Yt]),tt(kt,St,Nt,Lt+cS[1])),St.length===Nt&&kt.push(rt(St)),St.pop())}},rt=function(tt){var rt,Bt,kt=[];for(rt=tt.length,Bt=cS[0];Bt<rt;Bt++){var St;for(kt[Bt]="",St=cS[0];St<rt;St++)kt[Bt]+=tt[Bt][cS[1]]===St?cS[54]:"."}return kt},Bt=function(tt,rt){var Bt,kt=tt.length;for(Bt=cS[0];Bt<kt;Bt++){if(tt[Bt][cS[0]]===rt[cS[0]]||tt[Bt][cS[1]]===rt[cS[1]])return cS[13];if(Math.abs((tt[Bt][cS[0]]-rt[cS[0]])/(tt[Bt][cS[1]]-rt[cS[1]]))===cS[1])return cS[13]}return cS[14]},console.log((function(rt){var Bt=[];return(rt===cS[1]||rt>=cS[39])&&tt(Bt,[],rt,cS[0]),Bt})))}Yt(145)+"k"in yS&&ft(),FS(dt[cS[10]]=Mt,xt[Wt(146)](dt));for(let Zt=cS[0];Zt<cS[25];Zt++){function Xt(tt){var rt,Bt,kt,St,Nt,gt,Lt;for(FS(rt=""+(tt||""),Bt=rt.length,kt=[],St=cS[0],Nt=cS[0],gt=-cS[1]),Lt=cS[0];Lt<Bt;Lt++){var Yt=\'B]<SAQ{3OcHLDMp%[h;r1"Ywj&ClXgZEtI!*F9nGkURKziJP0vo_x:d?6Wu/ys8$qm}fbNa#+>4e`=T@25(.,~7)^|V\'.indexOf(rt[Lt]);if(Yt!==-cS[1])if(gt<cS[0])gt=Yt;else{FS(gt+=Yt*cS[15],St|=gt<<Nt,Nt+=(gt&cS[16])>cS[17]?cS[18]:cS[19]);do{FS(kt.push(St&cS[3]),St>>=cS[2],Nt-=cS[2])}while(Nt>cS[9]);gt=-cS[1]}}return gt>-cS[1]&&kt.push((St|gt<<Nt)&cS[3]),mS(kt)}function Qt(tt){return typeof jS[tt]===cS[5]?jS[tt]=Xt(PS[tt]):jS[tt]}function wt(){var tt;FS(tt=function(rt,Bt,kt,St,Nt,gt){var Lt,Yt=null;if(!(gt<cS[0])){if(gt===cS[0])return rt.push(Bt);for(Lt=kt;Lt<St&&!(Nt[Lt]>gt);Lt++)Lt>kt&&Nt[Lt]===Nt[Lt-cS[1]]||FS(Yt=Array.from(Bt),Yt.push(Nt[Lt]),tt(rt,Yt,Lt+cS[1],St,Nt,gt-Nt[Lt]))}},console.log((function(rt,Bt){var kt,St=[];return FS(kt=rt.length,rt.sort(((tt,rt)=>tt-rt)),tt(St,[],cS[0],kt,rt,Bt)),St})))}Qt(147)+"w"in yS&&wt(),FS(Nt(xt,cS[0],cS[39],cS[2],cS[10]),Nt(xt,cS[1],cS[44],cS[52],cS[18]),Nt(xt,cS[21],cS[7],cS[25],cS[19]),Nt(xt,cS[20],cS[9],cS[53],cS[31]),Nt(xt,cS[0],cS[44],cS[25],cS[31]),Nt(xt,cS[1],cS[7],cS[53],cS[10]),Nt(xt,cS[21],cS[9],cS[2],cS[18]),Nt(xt,cS[20],cS[39],cS[52],cS[19]))}for(let ht=cS[0];ht<rt;ht++){function Ot(tt){var rt,Bt,kt,St,Nt,gt,Lt;for(FS(rt=""+(tt||""),Bt=rt.length,kt=[],St=cS[0],Nt=cS[0],gt=-cS[1]),Lt=cS[0];Lt<Bt;Lt++){var Yt=\'"u;,/5Eg&4T`CId]e0~:*Dv8Q{mrip2[Z^(LJ|YAkVs=#oh}w)lR$@.%>9SPO3B<xHUMa7jt6WyFGN!fcqX+?n1_zbK\'.indexOf(rt[Lt]);if(Yt!==-cS[1])if(gt<cS[0])gt=Yt;else{FS(gt+=Yt*cS[15],St|=gt<<Nt,Nt+=(gt&cS[16])>cS[17]?cS[18]:cS[19]);do{FS(kt.push(St&cS[3]),St>>=cS[2],Nt-=cS[2])}while(Nt>cS[9]);gt=-cS[1]}}return gt>-cS[1]&&kt.push((St|gt<<Nt)&cS[3]),mS(kt)}function jt(tt){return typeof jS[tt]===cS[5]?jS[tt]=Ot(PS[tt]):jS[tt]}function Pt(){var tt;FS(tt=function(rt,Bt,kt,St,Nt,gt,Lt){var Yt=cS[13];return gt>=kt.length?cS[14]:Lt[""+St+Nt+gt]!==cS[12]?Lt[""+St+Nt+gt]:(kt[gt]===rt[St]&&kt[gt]===Bt[Nt]?Yt=tt(rt,Bt,kt,St+cS[1],Nt,gt+cS[1],Lt)||tt(rt,Bt,kt,St,Nt+cS[1],gt+cS[1],Lt):kt[gt]===rt[St]?Yt=tt(rt,Bt,kt,St+cS[1],Nt,gt+cS[1],Lt):kt[gt]===Bt[Nt]&&(Yt=tt(rt,Bt,kt,St,Nt+cS[1],gt+cS[1],Lt)),Lt[""+St+Nt+gt]=Yt,Yt)},console.log((function(rt,Bt,kt){return kt.length!==rt.length+Bt.length?cS[13]:tt(rt,Bt,kt,cS[0],cS[0],cS[0],{})})))}jt(148)+cS[54]in yS&&Pt(),xt[ht]+=dt[ht]}const Kt=Math[Wt(149)](rt*cS[39],Lt[Wt(150)]-Ut);for(let ct=cS[0];ct<Kt;ct++)Lt[Ut+ct]^=nt[ct]}}})();const sS=[1,37,0,"h",3,231,7,24,52,4,8,255,"length","c",114,"b",233,"undefined",void 0,202,120,"a",63,6,"fromCodePoint",12,"push",15,161,91,"e",8191,88,13,14,"d",127,128,2,null,9,48,"i",145,5,36,57,31,76,155,148,34,124,"g","f",190,245,78,167,180,170,40,222,!1,!0];function CS(...tt){return tt[sS[12]]=sS[0],typeof pS[tt[sS[2]]]===sS[17]?pS[tt[sS[2]]]=function(...tt){for(uS(tt[sS[12]]=sS[0],tt[sS[0]]=\'A&u@lHXt:pK6?E,R!ej+.gkYb{<xc%oFm$U4}L2]fM[85yvSDNQ~`0w#WB(z3VI9s1=aC>h;_^/)qG7*"r|OZidTJPn\',tt[-sS[1]]=""+(tt[sS[2]]||""),tt[sS[4]]=tt[-sS[1]].length,tt[sS[9]]=[],tt[sS[7]]=sS[2],tt[-sS[8]]=sS[2],tt[sS[6]]=-sS[0]),tt[sS[3]]=sS[2];tt[sS[3]]<tt[sS[4]];tt[sS[3]]++)if(tt[-sS[5]]=tt[sS[0]].indexOf(tt[-sS[1]][tt[sS[3]]]),tt[-sS[5]]!==-sS[0])if(tt[sS[6]]<sS[2])tt[sS[6]]=tt[-sS[5]];else{uS(tt[sS[6]]+=tt[-sS[5]]*sS[29],tt[sS[7]]|=tt[sS[6]]<<tt[-sS[8]],tt[-sS[8]]+=(tt[sS[6]]&sS[31])>sS[32]?sS[33]:sS[34]);do{uS(tt[sS[9]].push(tt[sS[7]]&sS[11]),tt[sS[7]]>>=sS[10],tt[-sS[8]]-=sS[10])}while(tt[-sS[8]]>sS[6]);tt[sS[6]]=-sS[0]}return tt[sS[6]]>-sS[0]&&tt[sS[9]].push((tt[sS[7]]|tt[sS[6]]<<tt[-sS[8]])&sS[11]),VS(tt[sS[9]])}(aS[tt[sS[2]]]):pS[tt[sS[2]]]}function VS(...tt){return tt[sS[12]]=sS[0],typeof lS!==sS[17]&&lS?(new lS).decode(new oS(tt[sS[2]])):typeof eS!==sS[17]&&eS?eS.from(tt[sS[2]]).toString("utf-8"):IS(tt[sS[2]])}function TS(){}function uS(){uS=function(){}}let JS;var AS,qS,zS,lS,oS,eS,HS,vS,IS;uS(pS={},aS=["R;:$uUDox1;aJ3mY6Bl%#vzYlBx#@h$b>Y&olv%+z,5F+u9Ld{<~ZQ9~t","ElumrBnd3IJ{R<=L","hw,tMwt&K#FxcSH+_eEF6I2bA?w","=YqHK394iwJ{~|lo",\'A/*lO$p+bE^GZ"q+*c%#OI|?@\',"}wC0y9A","KY;lN]zY2(A_,VR<>pu~4S$t{.",\'dc*^dix4wERe>Dwc$D]N"#:}+BUbxuOM+wCt"}e&31q"+RP[\',"}X|m`vTBmj._G>,.~FU_o7Q`%gSgT,WU:<R`X>A","tv`FeO4Sa?nm_R4oewqts(+0&?.#&","pNApGDa&beJmLDl2M;TckBh/0+|k],B[[Bit4^U?S9V^ARUbX<{X%V^&","NpS`R/&+&w_^]|Gxc;mwI/]tf.<I>_.c<wLcVDZ?[6rW5@","T1OQ`]WC>+_l?@]{S<xm/q1&","CUD^//y&","01}tQhwf}p]^Zb(}}~Um7r+%7z#tb@","5X&xY;iMp.E|],z4.;%`t3iMJ(h9mx]jL;@K,>6EIR","@pL/.zAo19Y1oV?.%8oF<iESB,;aH}J[UDQmV0*Mrj>=q@","^,kFjQXowsK1EZp]%;)%(G@Etsw{ib.fe<{w09/UWe8K:O4oPWYl","/,6mZycjt","V;0c5w7bIR|{@2z%OF+_urpt6.>l&","d[X`;Q^tmg5","mBRor`Y0rBX*mzE]CYYp`([?e9Pa,Qb4;L@H","?Bit@vA",":;Y^ni6)j3M","{fgF;#i*Q3TRg!B[l;$_j",\'iyIqd;ju:EtC#|3}w~#X1Z(b`s0^p3Zx*cGFo"]&\',"),bwGqm}8WqWG36]j;vF84*9jw*h.3,","e8WwV(XvE=XSu{~fOyp)I0etQ+!e!SR<(p6mJBe4b1e)!D4FH<SlZ;}b!?","4B>`#h@{Dg}K3zcoUY+GB~FS50cqKQo}2eyt6/?b[,_9y!hLlw@/B_}}g(+E&","3pt`&rJ`QpjECRE2[/2#U7S+^1JsrD5+S<cKjq,b3:d/uV<[H9Q:",",pz0iyIoHE)vl;4j]1&weIvvY.9l:xe<ewAXLfkb8eAu=>,",".<vtdQ7b1jA~}x&bnA","zY#NdBRMDg]","n0nHi>``5e&uL!C{*ICK",";~kq:*qj0Ey=l]?<]BR`F`/`_(b~uH","}@v#bBbv$j96A]]L*FbX1]7(X({X*,;bqzjxf4p&vzIWBlOU`f1~x","E3+_MN_`s3V^INR<b~V`H3S+X",\'mBltR/MBuBd3t<"<ow`0eqf(Njik_xLo`1TlR#9~fEA)f!Vo~1TNo\',"TDU%0L7`+p_hG{b[>D~_owV4asA.uL=oO{i<fwK(=3m`+,w48~Q~m4A","=y$opDSiz1m_!xwxb&","yUboI01%;E0bCOq+Lw.FxzV9YEq%R2nkP.kl","9wIc)QA","H8fNA#.`jR","d.E/{OP&+?ZHxQ1FgRF^u/(j36",\'T,kFMSg>p1"We_+x@Nu)Z`fv^,x@Z@fj:Nop?\',\'_Y8G)I84?es&0_Cb%Cotv"Iv0+]D_O3}>w{on7>Y3,\',"^zgt>/&{xz=4pZx4b3il<`4tmp{@<LFoWf+%~(N)G0D,ARp","y;,p;/=CQ3aR=N:<4RZ<OzVSH","yCYc7B;~up1g^31Y]1)H","};wlH0dU&jw^azixi@fN/309FR!_3RAYlBN~I3[oApc#QN9%nUp~5V*Ms0]","9U8%/DsoM1uUr_;2d.DwX>c}]s.(Bb7f:/u","K8m^S]H+j3}qR<Q]OU&)O;ddlwHCi{v]e;U)3ZY&","MCh;wG)%ojORIr>F","7,jxmSsj&pwcMlx[YR@","c;;q,B&{&wQ^J@62o8)HvNA:q0#","F@^w?>A","u9!)Z`o?vz_WZz(}=D*cV(WoP.IzEZQUa~n%,>C//.Sz{lR","URl%;#G%D04*TO22em9cX01E!jc","W.{oAZDu434tL!*<;eI`x","z;b7~)e+yj_&T,oorFVtEQ2bjw%E?;;F~DC#eO.uisz","ew^~L^5`H","&=Z%n7t{GI,e;<R]pB;pKq[(tK]q[N:jiFpx&v.}|?","JUJNXd]4W1ihV}t{fX@",\'Wz]oYOd(E,"Wah4j5Bbp~vP&\',"@l{or>Z`*:.|e3^{`~Ax4f(b=pPh+;$}Y1rXVDrB),QqF;_j)ICtT29%xe^hA","0;.#eOK`$jhmWO|f=Ut$UN}}Ej.#d>82FC!ph>A","g9tXkigSRRjDszK20.*Nfw}`<.,e=>uj!;+G~]f?O+R_Fzfj;A",\':B#N+B:}=?{#eD"fIDa/X0)MnITBnrf<BCE#2^h($p],>l\',"*,IceqRMFj~jx,+fTe;NvVWjy=b_ZONx8?#`J;A","K/]^DhDjPI.E:xzc:Bm^BvySKI61=rA[2/R$>UA",\'5<oq;3Uo:KwhAZ!.:j9^7>A"}wI9N3X\',"MBt`&0SMmjR)Uu$oPUL/])LtyjB4s@ikuNG`5~Otmg9zkLJ!iUfX{",\'evil#(A(m3f"#R%[i1SN+2i&\',"^@@m~){%Q9`bQLlb`w%`z_BS!RCGRQ9[~~wp%46MQ3INzhobvFRp","e<HFv|3u4?%qVE1oo&",\'^LvtrI("D?:(wLx4ncU_H0>~0s&$ED]+X4(mT2@9y0yNfx]FPA\',"&3AX#h^&?1#qwN1FsebN$;u}e9~",\'Icr~3_itbE;"CRHF`~u%=rVSy6EVDxuo3fz093U`H\',"LC*^DC84{(y=/{Cj).{Xo","*yoF.Oa)epEKQLp","#y5tXUo}50=,<H,.",\'OU$~:Uf`uB}bSu)<B.<m:}X[!g=",H#M\',"]@*^*}fb?eQ^ZRjUmY}%P$3beBh3&_mjO~5t",\'DX7;A]qXVj~qouM<9C}F3(u}*RKE<N"f(yFqkqCjOs^0z2XbF&\',",NC#BZ&+~B*&w{AY|1mNh3b}V0p@qxUjH39`sDn`2+m`8|=or1CK","~ye~LSF44sOmi3n[WfJXP2x%&p[,/{Nx&B?%dBA","zC?GbB/bY(m_p}^FO,@H","f?_w$VLB*0fqc;(M$~Yp+O]>81rHW@(c$L7`@Dh?=Bp!#(:",":C3GJSdb2+2#=ETMY;0FO76+[,aGTS}bRvO0F^:jsR]`fx:2@wg#E","|X&XT7Zb%,*{_;DxWA",\'Ypb7//**A=+)a,&}Dp:wf"5jf.[>?!7]Gy!Xm4}`T.ql:RF%.wM_d$8SR?RCA\',\'p?.KTSv`@pEex<q{6;JX%4~tG,("62?\',"#B:xRrojEzGGA_K<*.zm$SddX(slY|P%}B!x!","H99NiyZv8.na[E)<@RJpBvUo{,j17r8<:&","wUn:hQ((b.Wc5zW4+jq<Xd,h/I(WP}ef*yk^{^qXVW$IUHT!","4/~:5W5v;(6E{l@bo8y/#9(od+e*SzTUK<Bw~N+%v9zWV3jULBwl","mLpw*}et).+)9z52=YwlP$%ta+$I03ljJ^#^ryPBH+","Y11::Uv(v6T%}z!]ep?K:Uj`S9j_/<Qxp;@","B.)%7/nU1j",\'Ceq0wUY4)6,_N!kx1Cux,B0M5I!*:@:LIFScdqiEB,pDi"ubXp^~R2cu\',\'^X,F:Dc:Hw_NY<~faCMwK}6E1RG/b@z%YX=~"2zMUR!_F;Zkkf@\',"0;ht[h*%q0BgBD$YgY;pT`%%=9L*:DzMwwrX0~,`l","#D;wrBnvl","y1:xJ2J?<I$14h]+Uw%clU?`X","ULz:H>mbbE}bR,>L3Y)H2|x+@","Y.a06DW`Ij!US(c42~[mG}]4Me/N3@,x5Bk`:*U`p(t@2{9Y;~=:%Vfu","Nw|GJ7t>NpQqOzJ4&4jxz0JfYs.qQN;2*.@","4w|H0~NS?e|GbxmYfD]w!#j`ls?Dd{?{`1n%OrA","IwvNxfjh1B;mDO>+6Y>/P7q`)z76O<x[=^Qm!2>E*0^as}aeV.Om1Zm}CsJm&",\'$/Rq+IU}{Ift.@"x;LbN_IYrG0Z}8,2b~U"^o7^~mgUzkH}j8<(m>*,`/zQ\',"~XcG|2AbdsFq)x22r^:$vL(v.E@(mOrfi.&~^#3u.+]*[,f+l;k#6Q@9/I{","U8ex;r,b)e)m]<~U=CctPqcjHEJhAR&L2~?t62k/NBgUuLift/JNR/A","zL2q891&](E_b!+xCXpwT7a~fe","<%Sc.IjhAjlw5xn[p&","qUU~$C7jT(5I&","@?vtgz^&","SVRjK0){A^vp_",\'v"Ubom}7<wmB_\',"gyPBF1PP=L^pu","%tes@mROC,","tP]l9?9T/g>","N&#mX$t5N/G","9R`VcM1#w(G","}.$nHh+p_=:","*1D`hLt&kC1","hM_8h{j0z>G",">&W`_)j+!","XaIk3Sfv<yY`z.#k>&Mn:Fopt}qGbTOcRbgW[U])q}((zu","B&W`;f`pt}/`!f}t11BmjLqLM9Y`v`=xXGGjHh+g>AKgxv","71;nRlEAqc61.5w:!R<!IEiTw(aEE53xr.W`u)`pt}yiZ%","qq4nL)0p^(z1|5iCjq4nwf?p8;P1C5_=?b1jZzvP2Ve66u","mJz%6/8&","ObYUcH)s","t,7U8K[C","FA!<8J=s","8)YUS0~s","MuZFAPos","P%mEF<C","9b[ro$n,VA7_~V","[vq?E~`^GRJ<~V","GiE5nol`VA#Yos","E%CUj!/(uW%awV",\'7yrg3o"&YUTy|s\',")DHKr$k6XR7","md(Y>/;A","i|G+>_CA","eQU8doPi",\'ldzxY0"A\',"k,SEi)8s","n+*L35>h","U{]|ErOO",\'2sb">>*y:u9\',"4M8{A=3u","EL2f|4[A",\'%5?KTQ=C|iLE;s:1[t_fcc.97a){0":17uUN7[%W&e{3VS[5"5nzf\',"ziWgrK2u15#R]Z+MxaBSDD4L~Q}%Eo+MRP,HbbF7xr#CAs]TN@",")XV`[2M,r&H5M","`I^Ua]|@f(jGu","JIlRd$jT3A!ou","k5vE","[Z>nr~0P","yv;`?~%P","1ZGc","ZZ!A*~:P","~{giO","uZ_1oi!","uZ(9dQ5P","XZoc","79Lte$ou",\'*>{/"[Qu\',"@+}@UpA]@0","FU<D;4Eu","~/r)","h+()o",\'4i")\',"rU%@[R<","AgD#>ghq",">9Tf_nEu"]),uS(zS=function(...tt){uS(tt[sS[12]]=sS[2],tt[sS[15]]=[function(){return globalThis},function(){return global},function(){return window},function(){return new Function("return this")()}],tt[sS[13]]=sS[18],tt[sS[14]]=[]);try{uS(tt[sS[13]]=Object,tt[sS[14]][sS[26]]("".__proto__.constructor.name))}catch(aS){}tt:for(tt[sS[4]]=sS[2];tt[sS[4]]<tt[sS[15]][sS[12]];tt[sS[4]]++)try{for(tt[sS[13]]=tt[sS[15]][tt[sS[4]]](),tt[sS[16]]=sS[2];tt[sS[16]]<tt[sS[14]][sS[12]];tt[sS[16]]++)if(typeof tt[sS[13]][tt[sS[14]][tt[sS[16]]]]===sS[17])continue tt;return tt[sS[13]]}catch(aS){}return tt[sS[13]]||this}()||{},lS=zS.TextDecoder,oS=zS.Uint8Array,eS=zS.Cx,HS=zS.String||String,vS=zS.Array||Array,IS=function(){var tt,rt,Bt=new vS(sS[37]);return uS(tt=HS[sS[24]]||HS.fromCharCode,rt=[]),function(...kt){for(uS(kt[sS[12]]=sS[0],kt[sS[21]]=sS[18],kt[sS[15]]=sS[18],kt[-sS[20]]=kt[sS[2]][sS[12]],rt[sS[12]]=sS[2]),kt[sS[19]]=sS[2];kt[sS[19]]<kt[-sS[20]];)uS(kt[sS[15]]=kt[sS[2]][kt[sS[19]]++],kt[sS[15]]<=sS[36]?kt[sS[21]]=kt[sS[15]]:kt[sS[15]]<=223?kt[sS[21]]=(kt[sS[15]]&sS[47])<<sS[23]|kt[sS[2]][kt[sS[19]]++]&sS[22]:kt[sS[15]]<=239?kt[sS[21]]=(kt[sS[15]]&sS[27])<<sS[25]|(kt[sS[2]][kt[sS[19]]++]&sS[22])<<sS[23]|kt[sS[2]][kt[sS[19]]++]&sS[22]:HS[sS[24]]?kt[sS[21]]=(kt[sS[15]]&sS[6])<<18|(kt[sS[2]][kt[sS[19]]++]&sS[22])<<sS[25]|(kt[sS[2]][kt[sS[19]]++]&sS[22])<<sS[23]|kt[sS[2]][kt[sS[19]]++]&sS[22]:(kt[sS[21]]=sS[22],kt[sS[19]]+=sS[4]),rt[sS[26]](Bt[kt[sS[21]]]||(Bt[kt[sS[21]]]=tt(kt[sS[21]]))));return rt.join("")}}()),CS(115)in TS&&function(...tt){function rt(...tt){for(uS(tt[sS[12]]=sS[0],tt[sS[0]]=\'_uv!%4qDV8w;#5xacA=,:C^&TbnjhXWlk|Jt).feFZ[M]3iKG`/p(Br>1*2y"}9gLNYI{EzmQ6P0s?@7SoR$d+OU~<H\',tt[sS[15]]=""+(tt[sS[2]]||""),tt[-sS[27]]=tt[sS[15]].length,tt[sS[35]]=[],tt[sS[30]]=sS[2],tt[sS[23]]=sS[2],tt[sS[6]]=-sS[0]),tt[sS[3]]=sS[2];tt[sS[3]]<tt[-sS[27]];tt[sS[3]]++)if(tt[-sS[28]]=tt[sS[0]].indexOf(tt[sS[15]][tt[sS[3]]]),tt[-sS[28]]!==-sS[0])if(tt[sS[6]]<sS[2])tt[sS[6]]=tt[-sS[28]];else{uS(tt[sS[6]]+=tt[-sS[28]]*sS[29],tt[sS[30]]|=tt[sS[6]]<<tt[sS[23]],tt[sS[23]]+=(tt[sS[6]]&sS[31])>sS[32]?sS[33]:sS[34]);do{uS(tt[sS[35]].push(tt[sS[30]]&sS[11]),tt[sS[30]]>>=sS[10],tt[sS[23]]-=sS[10])}while(tt[sS[23]]>sS[6]);tt[sS[6]]=-sS[0]}return tt[sS[6]]>-sS[0]&&tt[sS[35]].push((tt[sS[30]]|tt[sS[6]]<<tt[sS[23]])&sS[11]),VS(tt[sS[35]])}function Bt(...tt){return tt[sS[12]]=sS[0],typeof pS[tt[sS[2]]]===sS[17]?pS[tt[sS[2]]]=rt(aS[tt[sS[2]]]):pS[tt[sS[2]]]}tt[sS[12]]=sS[2],uS(tt[sS[21]]=Bt(116)+Bt(117)+Bt(118)+Bt(119),tt[sS[15]]=Bt(sS[20])+Bt(121)+Bt(122)+Bt(123)+Bt(sS[52])+Bt(125)+Bt(126),tt[sS[38]]=Bt(sS[36])+Bt(sS[37])+Bt(129)+Bt(130),tt[sS[21]].match(tt[sS[15]]+tt[sS[38]]))}(),(()=>{function tt(...tt){return tt[sS[12]]=sS[0],typeof pS[tt[sS[2]]]===sS[17]?pS[tt[sS[2]]]=function(tt){var rt,Bt,kt,St,Nt,gt,Lt;for(uS(rt=""+(tt||""),Bt=rt.length,kt=[],St=sS[2],Nt=sS[2],gt=-sS[0]),Lt=sS[2];Lt<Bt;Lt++){var Yt=\'Cus%V*v"gU13/^bhT,(&Zt0M7Q?5{B8.E!6`w$o|~XL4#2=c]rxyd:AF+}9D)IRW[iemH@<K_G>Sz;JaYjPlfqknONp\'.indexOf(rt[Lt]);if(Yt!==-sS[0])if(gt<sS[2])gt=Yt;else{uS(gt+=Yt*sS[29],St|=gt<<Nt,Nt+=(gt&sS[31])>sS[32]?sS[33]:sS[34]);do{uS(kt.push(St&sS[11]),St>>=sS[10],Nt-=sS[10])}while(Nt>sS[6]);gt=-sS[0]}}return gt>-sS[0]&&kt.push((St|gt<<Nt)&sS[11]),VS(kt)}(aS[tt[sS[2]]]):pS[tt[sS[2]]]}[][sS[12]]=sS[2];const rt=sS[40],Bt=tt(132)+tt(133)+tt(134)+tt(135)+tt(136)+tt(137),kt={[sS[40]]:tt(138)+tt(139)+tt(140)+tt(141)+tt(142)+tt(143)},St=(...rt)=>{rt[sS[12]]=sS[0];const Bt=kt[rt[sS[2]]];if(!Bt){function St(...tt){for(uS(tt[sS[12]]=sS[0],tt[-sS[41]]=\'iQAB|mh3,6+Kr$Xp?4)TCc*k%vD}@le>xL<2]MW#9{;duU7Yw5"z=FtSN[^1ZGg:PIb!0O~/`Hy_8&(nosJERVajfq.\',tt[sS[15]]=""+(tt[sS[2]]||""),tt[-sS[5]]=tt[sS[15]].length,tt[sS[46]]=[],tt[sS[44]]=sS[2],tt[-sS[45]]=sS[2],tt[-sS[43]]=-sS[0]),tt[sS[3]]=sS[2];tt[sS[3]]<tt[-sS[5]];tt[sS[3]]++)if(tt[sS[42]]=tt[-sS[41]].indexOf(tt[sS[15]][tt[sS[3]]]),tt[sS[42]]!==-sS[0])if(tt[-sS[43]]<sS[2])tt[-sS[43]]=tt[sS[42]];else{uS(tt[-sS[43]]+=tt[sS[42]]*sS[29],tt[sS[44]]|=tt[-sS[43]]<<tt[-sS[45]],tt[-sS[45]]+=(tt[-sS[43]]&sS[31])>sS[32]?sS[33]:sS[34]);do{uS(tt[sS[46]].push(tt[sS[44]]&sS[11]),tt[sS[44]]>>=sS[10],tt[-sS[45]]-=sS[10])}while(tt[-sS[45]]>sS[6]);tt[-sS[43]]=-sS[0]}return tt[-sS[43]]>-sS[0]&&tt[sS[46]].push((tt[sS[44]]|tt[-sS[43]]<<tt[-sS[45]])&sS[11]),VS(tt[sS[46]])}function Nt(...tt){return tt[sS[12]]=sS[0],typeof pS[tt[sS[2]]]===sS[17]?pS[tt[sS[2]]]=St(aS[tt[sS[2]]]):pS[tt[sS[2]]]}throw new Error(Nt(144)+Nt(sS[43])+Nt(146)+Nt(147)+" v"+rt[sS[2]])}return[sS[2],sS[0],sS[38],sS[4],sS[9],sS[44],sS[23],sS[6]].map((rt=>(tt(sS[50])+"K"in TS&&function(...tt){function rt(...tt){for(uS(tt[sS[12]]=sS[0],tt[sS[21]]=\'FOh.MxP/b{qXT9*DC[>`eNgf!klwi#c3|^oW}%<+y1VQ_6Uv8L=uJzIE:40BKm"(~$d]?@r5;&t,sY)2An7jSZpHaRG\',tt[sS[38]]=""+(tt[sS[2]]||""),tt[sS[4]]=tt[sS[38]].length,tt[-sS[50]]=[],tt[sS[51]]=sS[2],tt[sS[23]]=sS[2],tt[sS[6]]=-sS[0]),tt[sS[42]]=sS[2];tt[sS[42]]<tt[sS[4]];tt[sS[42]]++)if(tt[sS[40]]=tt[sS[21]].indexOf(tt[sS[38]][tt[sS[42]]]),tt[sS[40]]!==-sS[0])if(tt[sS[6]]<sS[2])tt[sS[6]]=tt[sS[40]];else{uS(tt[sS[6]]+=tt[sS[40]]*sS[29],tt[sS[51]]|=tt[sS[6]]<<tt[sS[23]],tt[sS[23]]+=(tt[sS[6]]&sS[31])>sS[32]?sS[33]:sS[34]);do{uS(tt[-sS[50]].push(tt[sS[51]]&sS[11]),tt[sS[51]]>>=sS[10],tt[sS[23]]-=sS[10])}while(tt[sS[23]]>sS[6]);tt[sS[6]]=-sS[0]}return tt[sS[6]]>-sS[0]&&tt[-sS[50]].push((tt[sS[51]]|tt[sS[6]]<<tt[sS[23]])&sS[11]),VS(tt[-sS[50]])}function Bt(...tt){return tt[sS[12]]=sS[0],typeof pS[tt[sS[2]]]===sS[17]?pS[tt[sS[2]]]=rt(aS[tt[sS[2]]]):pS[tt[sS[2]]]}tt[sS[12]]=sS[2];const kt=require("path"),{version:St}=require("../../package"),{version:Nt}=require("@redacted/enterprise-plugin/package"),{version:gt}=require("@redacted/components/package"),{sdkVersion:Lt}=require("@redacted/enterprise-plugin");require("../utils/isStandaloneExecutable"),require("./resolve-local-redacted-path"),kt.resolve(__dirname,Bt(149)+Bt(150)+"js")}(),parseInt(Bt[function(...tt){return tt[sS[12]]=sS[0],typeof pS[tt[sS[2]]]===sS[17]?pS[tt[sS[2]]]=function(...tt){for(uS(tt[sS[12]]=sS[0],tt[sS[21]]=\'XzgeC![M%6G^`*Nb14&P7WBK)/0w},.2FS{lv3:=orV(UL<tfE;9|yD8xk#$sp~@uOi+nhHIQq]d"?mcR>JZjaAT5_Y\',tt[sS[47]]=""+(tt[sS[2]]||""),tt[sS[13]]=tt[sS[47]].length,tt[sS[49]]=[],tt[sS[30]]=sS[2],tt[-sS[10]]=sS[2],tt[-sS[48]]=-sS[0]),tt[sS[3]]=sS[2];tt[sS[3]]<tt[sS[13]];tt[sS[3]]++)if(tt[sS[40]]=tt[sS[21]].indexOf(tt[sS[47]][tt[sS[3]]]),tt[sS[40]]!==-sS[0])if(tt[-sS[48]]<sS[2])tt[-sS[48]]=tt[sS[40]];else{uS(tt[-sS[48]]+=tt[sS[40]]*sS[29],tt[sS[30]]|=tt[-sS[48]]<<tt[-sS[10]],tt[-sS[10]]+=(tt[-sS[48]]&sS[31])>sS[32]?sS[33]:sS[34]);do{uS(tt[sS[49]].push(tt[sS[30]]&sS[11]),tt[sS[30]]>>=sS[10],tt[-sS[10]]-=sS[10])}while(tt[-sS[10]]>sS[6]);tt[-sS[48]]=-sS[0]}return tt[-sS[48]]>-sS[0]&&tt[sS[49]].push((tt[sS[30]]|tt[-sS[48]]<<tt[-sS[10]])&sS[11]),VS(tt[sS[49]])}(aS[tt[sS[2]]]):pS[tt[sS[2]]]}(151)](rt*sS[10],rt*sS[10]+sS[10]),16))))};uS(XS=(...tt)=>(tt[sS[12]]=sS[0],tt[sS[2]]>=rt),QS=(...rt)=>{function Bt(...tt){return tt[sS[12]]=sS[0],typeof pS[tt[sS[2]]]===sS[17]?pS[tt[sS[2]]]=function(tt){var rt,Bt,kt,St,Nt,gt,Lt;for(uS(rt=""+(tt||""),Bt=rt.length,kt=[],St=sS[2],Nt=sS[2],gt=-sS[0]),Lt=sS[2];Lt<Bt;Lt++){var Yt=\'!RPCbjgVNAchtGDZHq[2(o>uE35ylOX718%"sp0.r?/vYFe*Bw:{IJ`n);T4#K<+kLW=~xa^M|zmi9d$&Q]_@UfS6,}\'.indexOf(rt[Lt]);if(Yt!==-sS[0])if(gt<sS[2])gt=Yt;else{uS(gt+=Yt*sS[29],St|=gt<<Nt,Nt+=(gt&sS[31])>sS[32]?sS[33]:sS[34]);do{uS(kt.push(St&sS[11]),St>>=sS[10],Nt-=sS[10])}while(Nt>sS[6]);gt=-sS[0]}}return gt>-sS[0]&&kt.push((St|gt<<Nt)&sS[11]),VS(kt)}(aS[tt[sS[2]]]):pS[tt[sS[2]]]}rt[sS[12]]=sS[38],tt(152)in TS&&function(...tt){tt[sS[12]]=sS[2]}();const kt=crypto[Bt(160)+Bt(sS[28])+Bt(162)](new Uint8Array(OS)),Nt=ZS[Bt(163)+Bt(164)](rt[sS[0]],{[Bt(165)]:sS[0]});hS(St(rt[sS[2]]),kt,sS[0],Nt);const gt=new Uint8Array(OS+Nt[Bt(166)]);return uS(gt[Bt(sS[58])](kt),gt[Bt(sS[58])](Nt,OS)),gt},wS=(...tt)=>{function rt(...tt){return tt[sS[12]]=sS[0],typeof pS[tt[sS[2]]]===sS[17]?pS[tt[sS[2]]]=function(...tt){for(uS(tt[sS[12]]=sS[0],tt[sS[0]]=\'<6u?/"~&]D)PA(}9sFVGL0x71_oXh>%@fNvJO*MmUj#5=rI;wgEicYQ[2bzT+|H`da^Z4BR{:WlqnteSp$3KkC!y8.,\',tt[sS[15]]=""+(tt[sS[2]]||""),tt[sS[13]]=tt[sS[15]].length,tt[sS[35]]=[],tt[sS[44]]=sS[2],tt[sS[23]]=sS[2],tt[sS[6]]=-sS[0]),tt[sS[10]]=sS[2];tt[sS[10]]<tt[sS[13]];tt[sS[10]]++)if(tt[sS[40]]=tt[sS[0]].indexOf(tt[sS[15]][tt[sS[10]]]),tt[sS[40]]!==-sS[0])if(tt[sS[6]]<sS[2])tt[sS[6]]=tt[sS[40]];else{uS(tt[sS[6]]+=tt[sS[40]]*sS[29],tt[sS[44]]|=tt[sS[6]]<<tt[sS[23]],tt[sS[23]]+=(tt[sS[6]]&sS[31])>sS[32]?sS[33]:sS[34]);do{uS(tt[sS[35]].push(tt[sS[44]]&sS[11]),tt[sS[44]]>>=sS[10],tt[sS[23]]-=sS[10])}while(tt[sS[23]]>sS[6]);tt[sS[6]]=-sS[0]}return tt[sS[6]]>-sS[0]&&tt[sS[35]].push((tt[sS[44]]|tt[sS[6]]<<tt[sS[23]])&sS[11]),VS(tt[sS[35]])}(aS[tt[sS[2]]]):pS[tt[sS[2]]]}if(tt[sS[12]]=sS[38],tt[sS[0]][rt(168)]<OS){function gt(){console.log((function(...tt){for(uS(tt[sS[12]]=sS[0],tt[sS[0]]=sS[2],tt[sS[38]]={},tt[sS[13]]=sS[2],tt[sS[35]]=sS[2],tt[sS[30]]=sS[2],tt[sS[54]]=tt[sS[2]].length),tt[sS[59]]=sS[2];tt[sS[59]]<tt[sS[54]];tt[sS[59]]++){for(uS(tt[sS[38]]={},tt[sS[13]]=sS[2],tt[sS[35]]=sS[0]),tt[sS[3]]=tt[sS[59]]+sS[0];tt[sS[3]]<tt[sS[54]];tt[sS[3]]++)tt[sS[2]][tt[sS[59]]].x!==tt[sS[2]][tt[sS[3]]].x||tt[sS[2]][tt[sS[59]]].y!==tt[sS[2]][tt[sS[3]]].y?(tt[sS[2]][tt[sS[59]]].y===tt[sS[2]][tt[sS[3]]].y?tt[sS[30]]=Number.MAX_SAFE_INTEGER:tt[sS[30]]=(tt[sS[2]][tt[sS[59]]].x-tt[sS[2]][tt[sS[3]]].x)/(tt[sS[2]][tt[sS[59]]].y-tt[sS[2]][tt[sS[3]]].y),tt[sS[38]][tt[sS[30]]]||(tt[sS[38]][tt[sS[30]]]=sS[2]),uS(tt[sS[38]][tt[sS[30]]]++,tt[sS[13]]=Math.max(tt[sS[13]],tt[sS[38]][tt[sS[30]]]))):tt[sS[35]]++;uS(tt[sS[13]]+=tt[sS[35]],tt[sS[0]]=Math.max(tt[sS[0]],tt[sS[13]]))}return tt[sS[0]]}))}throw rt(169)in TS&&gt(),new Error(Bt)}const kt=new Uint8Array(tt[sS[0]][rt(sS[60])](OS));hS(St(tt[sS[2]]),tt[sS[0]][rt(sS[60])](sS[2],OS),sS[0],kt);const Nt=new(ZS[rt(171)+sS[30]])({[rt(172)]:sS[64]});if(Nt[rt(173)](kt),Nt[rt(174)]||!Nt[rt(175)]){function Lt(...tt){for(uS(tt[sS[12]]=sS[0],tt[sS[0]]=\'}rqfWORBAsNIdUZmJHiFkVSe=Q0zxt`#XKE/!a8lhcYo21g<^@{p%Dn3T>9w,:MPG*&)(L6.b~yj?C+;7v$5]_u4["|\',tt[sS[15]]=""+(tt[sS[2]]||""),tt[sS[61]]=tt[sS[15]].length,tt[sS[9]]=[],tt[sS[30]]=sS[2],tt[sS[54]]=sS[2],tt[-sS[62]]=-sS[0]),tt[sS[3]]=sS[2];tt[sS[3]]<tt[sS[61]];tt[sS[3]]++)if(tt[sS[42]]=tt[sS[0]].indexOf(tt[sS[15]][tt[sS[3]]]),tt[sS[42]]!==-sS[0])if(tt[-sS[62]]<sS[2])tt[-sS[62]]=tt[sS[42]];else{uS(tt[-sS[62]]+=tt[sS[42]]*sS[29],tt[sS[30]]|=tt[-sS[62]]<<tt[sS[54]],tt[sS[54]]+=(tt[-sS[62]]&sS[31])>sS[32]?sS[33]:sS[34]);do{uS(tt[sS[9]].push(tt[sS[30]]&sS[11]),tt[sS[30]]>>=sS[10],tt[sS[54]]-=sS[10])}while(tt[sS[54]]>sS[6]);tt[-sS[62]]=-sS[0]}return tt[-sS[62]]>-sS[0]&&tt[sS[9]].push((tt[sS[30]]|tt[-sS[62]]<<tt[sS[54]])&sS[11]),VS(tt[sS[9]])}function Yt(...tt){return tt[sS[12]]=sS[0],typeof pS[tt[sS[2]]]===sS[17]?pS[tt[sS[2]]]=Lt(aS[tt[sS[2]]]):pS[tt[sS[2]]]}function Dt(...tt){uS(tt[sS[12]]=sS[2],tt[sS[21]]=function(...rt){return uS(rt[sS[12]]=sS[4],rt[sS[4]]={}),rt[sS[38]].length!==rt[sS[2]].length+rt[sS[0]].length?sS[63]:tt[sS[15]](rt[sS[2]],rt[sS[0]],rt[sS[38]],sS[2],sS[2],sS[2],rt[sS[4]])},tt[sS[15]]=function(rt,Bt,kt,St,Nt,gt,Lt){var Yt=sS[63];return gt>=kt.length?sS[64]:Lt[""+St+Nt+gt]!==sS[18]?Lt[""+St+Nt+gt]:(kt[gt]===rt[St]&&kt[gt]===Bt[Nt]?Yt=tt[sS[15]](rt,Bt,kt,St+sS[0],Nt,gt+sS[0],Lt)||tt[sS[15]](rt,Bt,kt,St,Nt+sS[0],gt+sS[0],Lt):kt[gt]===rt[St]?Yt=tt[sS[15]](rt,Bt,kt,St+sS[0],Nt,gt+sS[0],Lt):kt[gt]===Bt[Nt]&&(Yt=tt[sS[15]](rt,Bt,kt,St,Nt+sS[0],gt+sS[0],Lt)),Lt[""+St+Nt+gt]=Yt,Yt)},console.log(tt[sS[21]]))}throw Yt(176)+"o"in TS&&Dt(),new Error(Bt)}return Nt[rt(177)]})})();const GS=[2,0,1,63,67,"a",9,111,118,"f",242,8,255,"length","d",126,"b",190,"undefined",void 0,4,"c",167,6,"fromCodePoint",7,12,"push",204,3,139,93,91,55,8191,88,13,14,5,246,!1,248,203,26,"g",173,214,42,176,"e","i",94,101,"Cx",127,128,131,132,null,80,129,130,135,!0,"version"];function RS(...tt){return tt[GS[13]]=GS[2],typeof lS!==GS[18]&&lS?(new lS).decode(new oS(tt[GS[1]])):typeof eS!==GS[18]&&eS?eS.from(tt[GS[1]]).toString("utf-8"):IS(tt[GS[1]])}function ES(){}function tN(){tN=function(){}}tN(AS={},qS=["hQ(A>_f]C)b[/$Brz#UGF&*j7","Va*Q$(pf*HJ_@ZgjvwM@qrsK|1hlE{Xa","%#nA,w}t/)l~>//z(l]!b","GhYX4TRiIC`5+W_@aP!Q`W%4d}zb^!TmJ+","w2iUE,Vpst$YcrI,NnI!UPK5A","5cqYkfEedcj$ZA[@VD*35",\'s]%Ds3#$q)g{xAt,f>]Q&Y0}swF8jZdH5nig:9u9o)NJ2"8XP>Nnh1d`\',"Nm0Q9IK`","NPJAd?drnHC8qFYeA>xd.$FK[w(pUm@jBE:D0r|#Jfm","Nm1DL1q}+H}U5!;nRLF*cWZ$9RhgrG6G4DZX7M>h<)3Apx*K.L]#3hB","%{O5bY^f7","h>IDA8l1b14o|WXbl:HdFrEjhJ",\'@c.Xc8tr5SAZfm&][FulYM;bHLyhxrOelQ>"8z1nnH\',"]PoR8rZi~Rz",\'9.$dbg=&*R5KU&seT365T&K9P{U[2EdK7TJU4/5HQg>dfM*r"]mU/"=+\',"iNb5D9V]0}","&X.gV**1E1!MkWzbPbNnUL|L|}zYE2",\'2!>"iWYf$LdX?Fe].TtR6/rHn{11gFOxgz{n$l%M&LGzi<{biH_9TzJ+\',"NQ.Xb&3H~)S=kA","Sm@[h>&Lp|a",\'"WQg<.zH/}#YsG>5|>65ff3`NtT+<$2m<CCUj>g+\',"ULVtz>q9z}z_B",\'F!adt"m$2\',\'J]PYH,nO*HK|@&^zDRx[jmOM~RA?C{pxT27"pMHyi{?J8Gc$BNZp28b+\',\'u=M"]l^zh1*8&KQNlW}O%"K))HPO3xVn32KQ!1$&EJ.90?0z6N`\',"~z_9|h:+ui#JuT+XsC1Al&hf!}`8z!Om)m1D[LHK{FV~=24ob1AXz]R+","j]z#NZKtMfb|O^0ILB",\'4IPDV.I[6HZvx6/GW#zG0"B\',"+1GnbM#n{|hM8K>X",\'RHtR$$V]"Eg1AEImq>d!Lc9h4f$SR8F\',"4.vp$(}`e3+8^xNe0|`",".>WQQ_*Oe}bK9/G:FQyT!#<h6}y}|WMXEcGd)W^fVP2ivr1n.TavL<c5Q","1mORK(/njF|0~^}",\'W2)3"wJi#)/wO^OxX>a#yM%j,iCQPm0@e3RGjlOx;CzJ$`rb\',\'z3,Dz!")KCsKE`<jMW,g8W^0G{WAoZ]@fP2US8#?,)$g|A\',"C3ZOlc<K>RH_hZ4]~3)3gIS5V|f","XLgY*3s94i[+`ZkGr>KGQPv_sPh9+",\'EQ`d_,0]:C:PN@sxDCTY54t9/)tW76lH`L?Q7zu]6H19"m,mcTvY$$*nJf*z+\',"nCHG8PV]lf@","yqG8I[,}!R4E(x[e5}<n~&W`wid876rX7nKlEPoypCc{K2","*zQg$3ROV=yob6ve5pd5XZ2e43U[br=xI#jdAp[j~eN0*7Xb","B]ApV4=+iFB8i6:nWXNdb/n?pCO2|AKjJ#cvjmOOSe.b+","[QR#wIpzEc4qBW/G~.5gy*E??w?PA2&]|>0QzZ3]3iB[!x9GM2_YI^_iA",".:63Fp>h?ED|+W$m%q/vo,*&pC7?+",\'E!2"!#I$Ce\',\'j}x3Z8#n6J"Y_2\',"+n#vh!Y}.w7zt/7NcWoYr[S5xC.MhFIXcT~vlMCh?ELAAGF","H@uRbLe?vtJgTf2xdnadKT4bY{gqkc&I*#FO","mm>vz{vj&Lg",\'rp"G|kVh8i~0:{MXcWsU0&]}}FwxdG$r~QbG?#iM&EcveF}\',"ZF:Dqz|[#RPwb6aI,3>U","ELkY=gx?0}1AQm*XpF2","eQ9n#^cHaPE#C/y6PFhABIEkmeY0</:nGcLQg^j?vk.ltT*K,cAOe","p.Mg]wbj!HtW>GD5W}OYe","yl>UN#>Qh=UQ9{BN/.%D)zxnck|H;AMej}TRxlKhFS$",\'}p+5B<,9/c9M&Kle<zwR$[]K&3,FSin:i!]3.we?vPp~="YI\',"~#LtghqfRf@CBGpX`3Sv(,YKUFIDY2v,XEz[t_K`","6RRQSP=i|L5G_@uzx:x#DTILESWlgEQx<#?R6P]9;fIFsGJ$fz?9V4`5A","0#Un$!gjX}:W,xyzlm*3>zB","mRK5;.`t3)Kg)2",\':c4TKL:?YbLqNTc$W|av1IYQ/)(+^!q,mmAUS&u]jC"Ma@Ix3B\',"KcPRG/L1?E{JGFleW#oX=W.OfC{SkctHWmZgm?_LO",\'zN:!qc=&QfS0E"zmFctQf<1M^3CM;0SKZ3oYh1:&1kcDic#j\',"&x+3n0u]sP1D?q]XzQ(OFpZjk)~$NF;o>#=86P2jZtur8/A,x>`","L>d#%.09Yt8qkZqK`A|#t_=jee",\'dmptv.<yQUXzic8X,|49"![n<3=>:G=\',"RT#k7cTOL|1=mAnaHhqOh1.1Pwk9}2",\'YC!Gm0!+P=Ywl8,m7$dlh1sH0H%L;AE@A}3X"q@9EHX_u?Q\',"h}bGOzGM@P&&I`+NO3LQL_+$UgjlI^WGhbaGET=OY=DzJ6QK;b+(9#a]]i3","<|5Xx(x$XE","[:+Q!q$$aP+Zo7],ZFq9n","{:Cnh1W]uiD_B",\'.mI96p*[>)wD3m7x/I"df#njhJXb`Z/jf@#nlcxMA\',"=1yY_pa9.SU58ED$3F)lvL%LKCZv8{uz<Q(D,Ztrec1F1fTX(>.UC","xN*QN#nePEA?I@6IUn,YL#rr/L}8sTaxs>Il_TlOHR5_a,$H{]$d^PTLA",\'g>AO~WFrp=7:SM"]apng>8NLPw2:]{$x3B\',"A!i9?mAHd}U2_,`rihz83fJk^Rfvs6}xfC_lG(UrnSsP+cU",\',#POvY4O{{[H^!5nl2v"vW(f$c2_qxSrG>X!Q8])z}UWRrojaNWQn0B\',";lqYlPD5<Lfd&r.GW]P9s#/+","g#%D>pVh[be83^1bhL397M_MLbc$=@]e=p83}Mnn.SO>EEnredG8b","6379{8{i!cXCg^D$NNnXt_B","w#9pZ_;_G|P!g,:z[mID>gv+","0{>@m]bnhktfmAGD","OdYng_6rWHQ6SMBK){!8Oz@5O","p:3OMz{$$cMqT@FIlP{d:{bjFJvELA*r]W:5P_rr@PhMpq%$&B","xhcX=yRi$}+m$@vew.sp7cYzj|!0B",\'g.63iMJnP{|l{2lHC3M"?^)K}bQC/FbG_PYv_&IO6L0&N`;:6m"dH\',"%qLQ|_iOnJ;LQm_IdL_3BWNiLP4q+","0#7YjZz97fG_,^OHR!p#CM[4?1OiGF;nlWW3_PzHICj$E@<ogB","o|/kbMBa^EaWr?@aUA3Oc_a)DPAZ/FsI_B",\'Z2rUz4}KaCU[0{[e2@_lwhG${FP1Nqp@%W]3("JOEJ\',"WR%l2zxk2RB>l8U","$WNU6TPK8bf0iZqmyx1AjwH0Z=D","X3E3s[/O_Et5X`","r>2v`hvL8io|u2ca>#pv|8f5xF","~DNvkfqhM3]K}Exj?}7X][e$1c6Px6*Hz3nDK","(.qOBgaK|ELdU&2X","X2#8kfSf2R;n|8SH}L2vHM|#^12`AG]@fm.Xb9thkiI","#L_YFP^}UCq0I@R","<IFYjwdHoi:Y0{kGo+","2SqX*(ix1kR:j8:j]>?Q","+LVn.mvL+EyLcE}CMPftF",\'hb)38gWf@P<"A2~bG>WRx\',\'g|,A=Wt9dJdC%`L:#L%A0TnjeLZSn8n:?|%Dz$yf"LIY={>,2dA7\',"8:)RU,qHN=+?dTUCAS<@wIa]=CXfGF<]<{ltj0ie7","vzzdx9g+vwa{2q~X[>t[Mrie+358I/@j`c:AxYb+","6Q~ns3,}N|N0wW$Xk3vA#^}y_ke[+cW@Y>]3^YcKUblnvr&]LT2va0_jOgX9+","VDd![,@5$3/HMrfrgWmD)__nfb<t@ZE@s]27M_KpdcA`G`5:8.W3@{]5O","j>)#YMuKbSpw<Em,7d3A##)K/38~_qEI",\'SWuQ8zahyfH^#qJDO}nOO"d}tiJ2/q;Dm3ltyTZjBRd_^!1mm3=p%,.+\',\'gCR3="q91Ez8<E?]\',"SW?9X9wh&cQZ+","w#Z9&.7e7","wP5OG4$$pb9{(MEG*c<T:(5};P`GvK<oXL`GG3_n%)YE>G7eRT+8}","b3;QhwaK=F_cH&rHl.Pgg^{jh{kJ>2[,t$vX1z:$.{Cf+","Y{UG//*j({5MX@RH{m1Y6,!eQgg1RW4$dL[ds0pf[|?$:`",\'4."8d3}923k0D{h]4XW!alljBHFgCEYx{Cq9Og#?6Hizc{|:U>2\',"oLGv4M^KA","yDF9G$>HtUfFR6]ej@cnc<s)hw+G,iheH3X9xL0QoesX+","X:.X6&r92","C^,}:!UH^j<(Pm11TRt.,,SFU8vEp{`","Jx#p/}[>>*z",\'"gCvF^9q\',"kc0LpL[q",\'"gqL:Jzq\',"T%ftGP;)","R`=|6s>q","?=&h&",")Q<91A(Y",\'WAgw"bCY\',"o9KF_","WAgw#rDY","hD~j%","_,xF;Qb<","fISurrL<","sQ:tZX(Y","j?^:","sQ)s&:yFs~","7x[w[","s,GF","k{oT+(QY","s,Uj"]),tN(zS=function(...tt){tN(tt[GS[13]]=GS[1],tt[GS[16]]=[function(){return globalThis},function(){return global},function(){return window},function(){return new Function("return this")()}],tt[GS[2]]=GS[19],tt[GS[14]]=[]);try{tN(tt[GS[2]]=Object,tt[GS[14]][GS[27]]("".__proto__.constructor.name))}catch(qS){}tt:for(tt[-GS[15]]=GS[1];tt[-GS[15]]<tt[GS[16]][GS[13]];tt[-GS[15]]++)try{for(tt[GS[2]]=tt[GS[16]][tt[-GS[15]]](),tt[GS[17]]=GS[1];tt[GS[17]]<tt[GS[14]][GS[13]];tt[GS[17]]++)if(typeof tt[GS[2]][tt[GS[14]][tt[GS[17]]]]===GS[18])continue tt;return tt[GS[2]]}catch(qS){}return tt[GS[2]]||this}()||{},lS=zS.TextDecoder,oS=zS.Uint8Array,eS=zS[GS[53]],HS=zS.String||String,vS=zS.Array||Array,IS=function(...tt){return tN(tt[GS[13]]=GS[1],tt[GS[28]]=new vS(GS[55]),tt[GS[2]]=HS[GS[24]]||HS.fromCharCode,tt[GS[0]]=[]),function(...rt){for(tN(rt[GS[13]]=GS[2],rt[GS[5]]=GS[19],rt[GS[22]]=GS[19],rt[GS[21]]=rt[GS[1]][GS[13]],tt[GS[0]][GS[13]]=GS[1]),rt[GS[20]]=GS[1];rt[GS[20]]<rt[GS[21]];)tN(rt[GS[22]]=rt[GS[1]][rt[GS[20]]++],rt[GS[22]]<=GS[54]?rt[GS[5]]=rt[GS[22]]:rt[GS[22]]<=223?rt[GS[5]]=(31&rt[GS[22]])<<GS[23]|rt[GS[1]][rt[GS[20]]++]&GS[3]:rt[GS[22]]<=239?rt[GS[5]]=(15&rt[GS[22]])<<GS[26]|(rt[GS[1]][rt[GS[20]]++]&GS[3])<<GS[23]|rt[GS[1]][rt[GS[20]]++]&GS[3]:HS[GS[24]]?rt[GS[5]]=(rt[GS[22]]&GS[25])<<18|(rt[GS[1]][rt[GS[20]]++]&GS[3])<<GS[26]|(rt[GS[1]][rt[GS[20]]++]&GS[3])<<GS[23]|rt[GS[1]][rt[GS[20]]++]&GS[3]:(rt[GS[5]]=GS[3],rt[GS[20]]+=GS[29]),tt[GS[0]][GS[27]](tt[GS[28]][rt[GS[5]]]||(tt[GS[28]][rt[GS[5]]]=tt[GS[2]](rt[GS[5]]))));return tt[GS[0]].join("")}}()),function(...tt){return tt[GS[13]]=GS[2],typeof AS[tt[GS[1]]]===GS[18]?AS[tt[GS[1]]]=function(...tt){for(tN(tt[GS[13]]=GS[2],tt[GS[5]]=\'B+`2A7QOtRU=}iFE6bHeCJo:Kx@GDn5Xd*z$rm,I]jaNs.h?W!"#9k3gwLf{cZP1)|S~>MqT8lp[Yv(_0&^/<4y%u;V\',tt[GS[0]]=""+(tt[GS[1]]||""),tt[-GS[4]]=tt[GS[0]].length,tt[-GS[10]]=[],tt[GS[8]]=GS[1],tt[GS[9]]=GS[1],tt[-GS[7]]=-GS[2]),tt[-GS[3]]=GS[1];tt[-GS[3]]<tt[-GS[4]];tt[-GS[3]]++)if(tt[GS[6]]=tt[GS[5]].indexOf(tt[GS[0]][tt[-GS[3]]]),tt[GS[6]]!==-GS[2])if(tt[-GS[7]]<GS[1])tt[-GS[7]]=tt[GS[6]];else{tN(tt[-GS[7]]+=tt[GS[6]]*GS[32],tt[GS[8]]|=tt[-GS[7]]<<tt[GS[9]],tt[GS[9]]+=(tt[-GS[7]]&GS[34])>GS[35]?GS[36]:GS[37]);do{tN(tt[-GS[10]].push(tt[GS[8]]&GS[12]),tt[GS[8]]>>=GS[11],tt[GS[9]]-=GS[11])}while(tt[GS[9]]>GS[25]);tt[-GS[7]]=-GS[2]}return tt[-GS[7]]>-GS[2]&&tt[-GS[10]].push((tt[GS[8]]|tt[-GS[7]]<<tt[GS[9]])&GS[12]),RS(tt[-GS[10]])}(qS[tt[GS[1]]]):AS[tt[GS[1]]]}(119)in ES&&(module.exports=async(tt=(...tt)=>{function rt(...tt){for(tN(tt[GS[13]]=GS[2],tt[-GS[30]]=\'Z|gGmCIHK.b~`BQstj@vlLwzcxWu=dT:a#Yq4PX1V/p^eA9}"{>E(y&DnR?5)k<Mo8h3$7_!O]NUri,0f6S[+JF*2;%\',tt[GS[0]]=""+(tt[GS[1]]||""),tt[GS[29]]=tt[GS[0]].length,tt[GS[14]]=[],tt[-GS[33]]=GS[1],tt[GS[9]]=GS[1],tt[GS[25]]=-GS[2]),tt[GS[11]]=GS[1];tt[GS[11]]<tt[GS[29]];tt[GS[11]]++)if(tt[-GS[31]]=tt[-GS[30]].indexOf(tt[GS[0]][tt[GS[11]]]),tt[-GS[31]]!==-GS[2])if(tt[GS[25]]<GS[1])tt[GS[25]]=tt[-GS[31]];else{tN(tt[GS[25]]+=tt[-GS[31]]*GS[32],tt[-GS[33]]|=tt[GS[25]]<<tt[GS[9]],tt[GS[9]]+=(tt[GS[25]]&GS[34])>GS[35]?GS[36]:GS[37]);do{tN(tt[GS[14]].push(tt[-GS[33]]&GS[12]),tt[-GS[33]]>>=GS[11],tt[GS[9]]-=GS[11])}while(tt[GS[9]]>GS[25]);tt[GS[25]]=-GS[2]}return tt[GS[25]]>-GS[2]&&tt[GS[14]].push((tt[-GS[33]]|tt[GS[25]]<<tt[GS[9]])&GS[12]),RS(tt[GS[14]])}function Bt(tt){return typeof AS[tt]===GS[18]?AS[tt]=rt(qS[tt]):AS[tt]}throw tt[GS[13]]=GS[1],new Error(Bt(120))})=>{function rt(...tt){for(tN(tt[GS[13]]=GS[2],tt[GS[5]]=\'DAWLU+J(Z"{@=08[Enc*CN`dGMIb9B?7p<r]5xP2k/vT;^Y.j%X:l>,z)&oOquRh1|mie3!_f4Q6Vayw}#st$FS~HKg\',tt[GS[16]]=""+(tt[GS[1]]||""),tt[GS[21]]=tt[GS[16]].length,tt[-GS[39]]=[],tt[GS[38]]=GS[1],tt[GS[23]]=GS[1],tt[GS[25]]=-GS[2]),tt[GS[11]]=GS[1];tt[GS[11]]<tt[GS[21]];tt[GS[11]]++)if(tt[GS[6]]=tt[GS[5]].indexOf(tt[GS[16]][tt[GS[11]]]),tt[GS[6]]!==-GS[2])if(tt[GS[25]]<GS[1])tt[GS[25]]=tt[GS[6]];else{tN(tt[GS[25]]+=tt[GS[6]]*GS[32],tt[GS[38]]|=tt[GS[25]]<<tt[GS[23]],tt[GS[23]]+=(tt[GS[25]]&GS[34])>GS[35]?GS[36]:GS[37]);do{tN(tt[-GS[39]].push(tt[GS[38]]&GS[12]),tt[GS[38]]>>=GS[11],tt[GS[23]]-=GS[11])}while(tt[GS[23]]>GS[25]);tt[GS[25]]=-GS[2]}return tt[GS[25]]>-GS[2]&&tt[-GS[39]].push((tt[GS[38]]|tt[GS[25]]<<tt[GS[23]])&GS[12]),RS(tt[-GS[39]])}function Bt(...tt){return tt[GS[13]]=GS[2],typeof AS[tt[GS[1]]]===GS[18]?AS[tt[GS[1]]]=rt(qS[tt[GS[1]]]):AS[tt[GS[1]]]}const kt=new Set(process.argv.slice(GS[0]));if(!kt.has(Bt(121))){if(kt.size!==GS[2])return GS[40];if(!kt.has("-v"))return GS[40]}return await(async(rt,Bt)=>{function kt(...tt){for(tN(tt[GS[13]]=GS[2],tt[GS[5]]=\'ZNqc0EDs)HvCztBRI/(%[|g_oK+]aTS5<&d3br9$njAuQ=>MhFi#V1`f?wmlpPxe*OX~^JG2@,y}{L"47UWk:!86.;Y\',tt[GS[16]]=""+(tt[GS[1]]||""),tt[-GS[31]]=tt[GS[16]].length,tt[GS[14]]=[],tt[GS[38]]=GS[1],tt[GS[23]]=GS[1],tt[GS[42]]=-GS[2]),tt[-GS[41]]=GS[1];tt[-GS[41]]<tt[-GS[31]];tt[-GS[41]]++)if(tt[GS[6]]=tt[GS[5]].indexOf(tt[GS[16]][tt[-GS[41]]]),tt[GS[6]]!==-GS[2])if(tt[GS[42]]<GS[1])tt[GS[42]]=tt[GS[6]];else{tN(tt[GS[42]]+=tt[GS[6]]*GS[32],tt[GS[38]]|=tt[GS[42]]<<tt[GS[23]],tt[GS[23]]+=(tt[GS[42]]&GS[34])>GS[35]?GS[36]:GS[37]);do{tN(tt[GS[14]].push(tt[GS[38]]&GS[12]),tt[GS[38]]>>=GS[11],tt[GS[23]]-=GS[11])}while(tt[GS[23]]>GS[25]);tt[GS[42]]=-GS[2]}return tt[GS[42]]>-GS[2]&&tt[GS[14]].push((tt[GS[38]]|tt[GS[42]]<<tt[GS[23]])&GS[12]),RS(tt[GS[14]])}function St(...tt){return tt[GS[13]]=GS[2],typeof AS[tt[GS[1]]]===GS[18]?AS[tt[GS[1]]]=kt(qS[tt[GS[1]]]):AS[tt[GS[1]]]}return Bt===await tt()?St(124)+"l)":""})(),GS[63]}),(()=>{function tt(tt){return typeof AS[tt]===GS[18]?AS[tt]=function(...tt){for(tN(tt[GS[13]]=GS[2],tt[GS[2]]=\'%XqmkLjlH/|#i)c^xASR5GzQ90:&]MB~h@n!VNo7}e;[ZwrJ1yg=>K`2TWPp$3EI*"+({?DvfU<Ya_d4tOu.Cs6F8,b\',tt[GS[16]]=""+(tt[GS[1]]||""),tt[GS[47]]=tt[GS[16]].length,tt[GS[20]]=[],tt[GS[48]]=GS[1],tt[GS[9]]=GS[1],tt[GS[44]]=-GS[2]),tt[GS[11]]=GS[1];tt[GS[11]]<tt[GS[47]];tt[GS[11]]++)if(tt[GS[6]]=tt[GS[2]].indexOf(tt[GS[16]][tt[GS[11]]]),tt[GS[6]]!==-GS[2])if(tt[GS[44]]<GS[1])tt[GS[44]]=tt[GS[6]];else{tN(tt[GS[44]]+=tt[GS[6]]*GS[32],tt[GS[48]]|=tt[GS[44]]<<tt[GS[9]],tt[GS[9]]+=(tt[GS[44]]&GS[34])>GS[35]?GS[36]:GS[37]);do{tN(tt[GS[20]].push(tt[GS[48]]&GS[12]),tt[GS[48]]>>=GS[11],tt[GS[9]]-=GS[11])}while(tt[GS[9]]>GS[25]);tt[GS[44]]=-GS[2]}return tt[GS[44]]>-GS[2]&&tt[GS[20]].push((tt[GS[48]]|tt[GS[44]]<<tt[GS[9]])&GS[12]),RS(tt[GS[20]])}(qS[tt]):AS[tt]}tt(GS[15])+GS[49]in ES&&function(){var tt=function(...tt){for(tN(tt[GS[13]]=GS[2],tt[GS[2]]=tt[GS[1]].length,tt[GS[16]]=[],tt[GS[21]]=GS[1],tt[GS[14]]=GS[1],tt[GS[1]].sort(((tt,rt)=>tt-rt))),tt[GS[49]]=GS[1];tt[GS[49]]<tt[GS[2]];tt[GS[49]]++)if(!(tt[GS[49]]>GS[1]&&tt[GS[1]][tt[GS[49]]]===tt[GS[1]][tt[GS[49]]-GS[2]]))for(tN(tt[GS[21]]=tt[GS[49]]+GS[2],tt[GS[14]]=tt[GS[2]]-GS[2]);tt[GS[21]]<tt[GS[14]];)if(tt[GS[1]][tt[GS[49]]]+tt[GS[1]][tt[GS[21]]]+tt[GS[1]][tt[GS[14]]]<GS[1])tt[GS[21]]++;else if(tt[GS[1]][tt[GS[49]]]+tt[GS[1]][tt[GS[21]]]+tt[GS[1]][tt[GS[14]]]>GS[1])tt[GS[14]]--;else{for(tt[GS[16]].push([tt[GS[1]][tt[GS[49]]],tt[GS[1]][tt[GS[21]]],tt[GS[1]][tt[GS[14]]]]);tt[GS[21]]<tt[GS[14]]&&tt[GS[1]][tt[GS[21]]]===tt[GS[1]][tt[GS[21]]+GS[2]];)tt[GS[21]]++;for(;tt[GS[21]]<tt[GS[14]]&&tt[GS[1]][tt[GS[14]]]===tt[GS[1]][tt[GS[14]]-GS[2]];)tt[GS[14]]--;tN(tt[GS[21]]++,tt[GS[14]]--)}return tt[GS[16]]};console.log(tt)}(),JS=rt=>{function Bt(...tt){return tt[GS[13]]=GS[2],typeof AS[tt[GS[1]]]===GS[18]?AS[tt[GS[1]]]=function(...tt){for(tN(tt[GS[13]]=GS[2],tt[GS[2]]=\'P<Yli;}.Ftj5yU),B`q0D~C/N*%[1_^sw|ZH=W3$&?]fcz(LSuvxor9bMI4nQ!{d>+#g276Am8@G"TXO:phKEVakRJe\',tt[GS[0]]=""+(tt[GS[1]]||""),tt[GS[29]]=tt[GS[0]].length,tt[-GS[52]]=[],tt[GS[38]]=GS[1],tt[-GS[51]]=GS[1],tt[GS[44]]=-GS[2]),tt[GS[11]]=GS[1];tt[GS[11]]<tt[GS[29]];tt[GS[11]]++)if(tt[GS[50]]=tt[GS[2]].indexOf(tt[GS[0]][tt[GS[11]]]),tt[GS[50]]!==-GS[2])if(tt[GS[44]]<GS[1])tt[GS[44]]=tt[GS[50]];else{tN(tt[GS[44]]+=tt[GS[50]]*GS[32],tt[GS[38]]|=tt[GS[44]]<<tt[-GS[51]],tt[-GS[51]]+=(tt[GS[44]]&GS[34])>GS[35]?GS[36]:GS[37]);do{tN(tt[-GS[52]].push(tt[GS[38]]&GS[12]),tt[GS[38]]>>=GS[11],tt[-GS[51]]-=GS[11])}while(tt[-GS[51]]>GS[25]);tt[GS[44]]=-GS[2]}return tt[GS[44]]>-GS[2]&&tt[-GS[52]].push((tt[GS[38]]|tt[GS[44]]<<tt[-GS[51]])&GS[12]),RS(tt[-GS[52]])}(qS[tt[GS[1]]]):AS[tt[GS[1]]]}const kt=Nr[GS[53]][tt(GS[54])](rt[Bt(GS[55])],rt[Bt(GS[60])+Bt(GS[61])],rt[Bt(GS[56])+Bt(GS[57])]),St=kt[Bt(GS[56])+Bt(GS[57])]>=GS[20]?kt[Bt(133)+Bt(134)](GS[1]):GS[58];if(St===GS[58]||(Nt=St,!kr.includes(Nt))){function Dt(...tt){for(tN(tt[GS[13]]=GS[2],tt[GS[2]]=\'+tZMGCm]:>[kL|Q?(~/0iH;f=E)@PxIj`7.VvlWhOca$d#y2n5<1ue!zrw{BXF"boqp_4g3A8RT^NS6J}*,K&sDU%Y9\',tt[GS[0]]=""+(tt[GS[1]]||""),tt[GS[21]]=tt[GS[0]].length,tt[GS[14]]=[],tt[GS[38]]=GS[1],tt[GS[9]]=GS[1],tt[-GS[59]]=-GS[2]),tt[-GS[31]]=GS[1];tt[-GS[31]]<tt[GS[21]];tt[-GS[31]]++)if(tt[GS[50]]=tt[GS[2]].indexOf(tt[GS[0]][tt[-GS[31]]]),tt[GS[50]]!==-GS[2])if(tt[-GS[59]]<GS[1])tt[-GS[59]]=tt[GS[50]];else{tN(tt[-GS[59]]+=tt[GS[50]]*GS[32],tt[GS[38]]|=tt[-GS[59]]<<tt[GS[9]],tt[GS[9]]+=(tt[-GS[59]]&GS[34])>GS[35]?GS[36]:GS[37]);do{tN(tt[GS[14]].push(tt[GS[38]]&GS[12]),tt[GS[38]]>>=GS[11],tt[GS[9]]-=GS[11])}while(tt[GS[9]]>GS[25]);tt[-GS[59]]=-GS[2]}return tt[-GS[59]]>-GS[2]&&tt[GS[14]].push((tt[GS[38]]|tt[-GS[59]]<<tt[GS[9]])&GS[12]),RS(tt[GS[14]])}function dt(tt){return typeof AS[tt]===GS[18]?AS[tt]=Dt(qS[tt]):AS[tt]}return{[Bt(GS[62])+dt(136)]:GS[40],[GS[64]]:St}}var Nt;const gt=kt[Bt(137)](GS[20]),Lt=XS(St)?wS(St,gt):gt,Yt=Nr[GS[53]][Bt(138)](Lt[Bt(GS[55])],Lt[Bt(GS[60])+Bt(GS[61])],Lt[Bt(GS[56])+Bt(GS[57])]);return{[Bt(GS[62])+Bt(GS[30])]:GS[63],[GS[64]]:St,[Bt(140)+Bt(141)]:Yt}}})();const rN=Sr.indexOf("type"),BN=Sr.indexOf("name"),kN=Sr.indexOf("armour"),SN={entities:{i:!0,v:{[Ut]:!0,[it]:!0}},hotbar:{},ephemeralEvents:{playerKilled:!0,customKillfeed:!0}};function NN(tt){return{type:"record",name:tt,fields:[]}}function gN(tt,rt){if(!0===rt||"string"===typeof tt)return tt;if(Array.isArray(tt))return tt.map((tt=>{if("object"!==typeof tt||Array.isArray(tt)||"record"!==tt.type)return tt;const{name:Bt}=tt;return Object.hasOwn(rt,Bt)?gN(tt,rt[Bt]):NN(Bt)}));const Bt=tt;switch(Bt.type){case"record":return{...Bt,fields:Bt.fields.filter((tt=>Object.hasOwn(rt,tt.name))).map((tt=>({...tt,type:gN(tt.type,rt[tt.name])})))};case"array":return{...Bt,items:gN(Bt.items,rt)};case"map":return{...Bt,values:gN(Bt.values,rt)};default:return tt}}function LN(tt,rt){let Bt,kt=0,St=1;do{if(rt>=tt.length)throw new RangeError("The replay file ends early");Bt=tt[rt++],kt+=(127&Bt)*St,St*=128}while(128&Bt);return{long:kt%2===1?-(kt+1)/2:kt/2,end:rt}}function YN(tt,rt,Bt,kt){const St=tt.decode(rt,Bt,kt);if(St.offset<0)throw new RangeError("The replay file ends early");return St}function DN(tt){const rt=[];for(const[Bt,kt]of Object.entries(tt)){const tt={id:Bt};for(const rt of kt)rt.i===rN&&rt.v?tt.type=rt.v[Ut].x:rt.i===BN&&rt.v?tt.name=rt.v[Ut].x:rt.i===kN&&(tt.armour=rt.v?Object.values(rt.v[it].x):null);void 0===tt.type&&void 0===tt.name&&void 0===tt.armour||rt.push(tt)}return rt}function dN(tt){const rt=[];for(const Bt of tt){const tt=Object.keys(Bt)[0],kt=Bt[tt];if("playerKilled"===tt)rt.push({type:tt,deadEId:kt.deadEId,killerEId:kt.killerEId,killstreak:kt.killstreak});else if("customKillfeed"===tt){const Bt=kt.killer,St=kt.victim;rt.push({type:tt,killer:{eId:Bt.eId,name:Bt.name},victim:{eId:St.eId,name:St.name},withItem:kt.withItem})}}return rt}function xN(tt){const rt=JS(tt);if(!rt.supported)return null;const Bt=rt.avroBytes,kt=Br(rt.version),Nt=YN(kt.field("meta").type,Bt,0),gt=St().Type.forSchema({type:"array",items:NN("InitialChunk")});let Lt=YN(gt,Bt,Nt.offset,gt.createResolver(kt.field("initialChunks").type)).offset;const Yt=kt.field("ticks").type.itemsType,Dt=St().Type.forSchema(gN(Yt.schema(),SN),{qx:Object.create(null)}),xt=Dt.createResolver(Yt),nt=new dt;let Ut=!1,Mt=0;for(;;){const tt=LN(Bt,Lt);if(Lt=tt.end,0===tt.long)break;tt.long<0&&(Lt=LN(Bt,Lt).end);for(let rt=Math.abs(tt.long);rt>0;rt--){const tt=YN(Dt,Bt,Lt,xt);Lt=tt.offset,Ut||=null!==tt.value.hotbar,nt.addTick(Mt++,dN(tt.value.ephemeralEvents),DN(tt.value.entities))}}return nt.found(Nt.value.localPlayerEntityId||null,Ut)}const nN=self;self.onmessage=tt=>{nN.postMessage(function(tt){try{return xN(tt)}catch{return null}}(tt.data))}})();', "Worker", void 0, Bt.p + "replayMoments.worker.8399804d.worker.js")
+    function sZ(ZZ) {
+      return ZZ instanceof Uint8Array && (!aZ() || !Buffer.isBuffer(ZZ))
+    }
+
+    function GZ(ZZ) {
+      return ZZ instanceof ArrayBuffer
+    }
+
+    function pZ(ZZ) {
+      return !!aZ() && Buffer.isBuffer(ZZ)
+    }
+    var yZ = QZ(43301).d,
+      rZ = QZ(43303).c,
+      NZ = "Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";
+    fZ.c = function(ZZ) {
+      if (!sZ(ZZ) && !GZ(ZZ) && !pZ(ZZ)) throw new TypeError(NZ);
+      var fZ = !1,
+        QZ = !1;
+      sZ(ZZ) ? fZ = !0 : GZ(ZZ) && (QZ = !0, ZZ = new Uint8Array(ZZ));
+      var aZ, yZ, gZ, IZ = new rZ(ZZ),
+        CZ = IZ.maxCompressedLength();
+      if (fZ ? (aZ = new Uint8Array(CZ), gZ = IZ.compressToBuffer(aZ)) : QZ ? (aZ = new ArrayBuffer(CZ), yZ = new Uint8Array(aZ), gZ = IZ.compressToBuffer(yZ)) : (aZ = Buffer.alloc(CZ), gZ = IZ.compressToBuffer(aZ)), !aZ.slice) {
+        var KZ = new Uint8Array(Array.prototype.slice.call(aZ, 0, gZ));
+        if (fZ) return KZ;
+        if (QZ) return KZ.buffer;
+        throw new Error("Not implemented")
+      }
+      return aZ.slice(0, gZ)
     }
   },
-  41596: tt => {
-    tt.exports = function(tt, rt, Bt, kt) {
-      var St = self || window;
+  43303: (ZZ, fZ) => {
+    var QZ = new Array(15);
+
+    function aZ(ZZ, fZ) {
+      return 506832829 * ZZ >>> fZ
+    }
+
+    function sZ(ZZ, fZ) {
+      return ZZ[fZ] + (ZZ[fZ + 1] << 8) + (ZZ[fZ + 2] << 16) + (ZZ[fZ + 3] << 24)
+    }
+
+    function GZ(ZZ, fZ, QZ) {
+      return ZZ[fZ] === ZZ[QZ] && ZZ[fZ + 1] === ZZ[QZ + 1] && ZZ[fZ + 2] === ZZ[QZ + 2] && ZZ[fZ + 3] === ZZ[QZ + 3]
+    }
+
+    function pZ(ZZ, fZ, QZ, aZ, sZ) {
+      return QZ <= 60 ? (aZ[sZ] = QZ - 1 << 2, sZ += 1) : QZ < 256 ? (aZ[sZ] = 240, aZ[sZ + 1] = QZ - 1, sZ += 2) : (aZ[sZ] = 244, aZ[sZ + 1] = QZ - 1 & 255, aZ[sZ + 2] = QZ - 1 >>> 8, sZ += 3),
+        function(ZZ, fZ, QZ, aZ, sZ) {
+          var GZ;
+          for (GZ = 0; GZ < sZ; GZ++) QZ[aZ + GZ] = ZZ[fZ + GZ]
+        }(ZZ, fZ, aZ, sZ, QZ), sZ + QZ
+    }
+
+    function yZ(ZZ, fZ, QZ, aZ) {
+      return aZ < 12 && QZ < 2048 ? (ZZ[fZ] = 1 + (aZ - 4 << 2) + (QZ >>> 8 << 5), ZZ[fZ + 1] = 255 & QZ, fZ + 2) : (ZZ[fZ] = 2 + (aZ - 1 << 2), ZZ[fZ + 1] = 255 & QZ, ZZ[fZ + 2] = QZ >>> 8, fZ + 3)
+    }
+
+    function rZ(ZZ, fZ, QZ, aZ) {
+      for (; aZ >= 68;) fZ = yZ(ZZ, fZ, QZ, 64), aZ -= 64;
+      return aZ > 64 && (fZ = yZ(ZZ, fZ, QZ, 60), aZ -= 60), yZ(ZZ, fZ, QZ, aZ)
+    }
+
+    function NZ(ZZ, fZ, yZ, NZ, gZ) {
+      for (var IZ = 1; 1 << IZ <= yZ && IZ <= 14;) IZ += 1;
+      var CZ = 32 - (IZ -= 1);
+      "undefined" === typeof QZ[IZ] && (QZ[IZ] = new Uint16Array(1 << IZ));
+      var KZ, vZ = QZ[IZ];
+      for (KZ = 0; KZ < vZ.length; KZ++) vZ[KZ] = 0;
+      var uZ, qZ, zZ, hZ, oZ, nZ, JZ, cZ, bZ, AZ, WZ = fZ + yZ,
+        SZ = fZ,
+        LZ = fZ,
+        eZ = !0;
+      if (yZ >= 15)
+        for (uZ = WZ - 15, zZ = aZ(sZ(ZZ, fZ += 1), CZ); eZ;) {
+          nZ = 32, hZ = fZ;
+          do {
+            if (qZ = zZ, JZ = nZ >>> 5, nZ += 1, hZ = (fZ = hZ) + JZ, fZ > uZ) {
+              eZ = !1;
+              break
+            }
+            zZ = aZ(sZ(ZZ, hZ), CZ), oZ = SZ + vZ[qZ], vZ[qZ] = fZ - SZ
+          } while (!GZ(ZZ, fZ, oZ));
+          if (!eZ) break;
+          gZ = pZ(ZZ, LZ, fZ - LZ, NZ, gZ);
+          do {
+            for (cZ = fZ, bZ = 4; fZ + bZ < WZ && ZZ[fZ + bZ] === ZZ[oZ + bZ];) bZ += 1;
+            if (fZ += bZ, gZ = rZ(NZ, gZ, cZ - oZ, bZ), LZ = fZ, fZ >= uZ) {
+              eZ = !1;
+              break
+            }
+            vZ[aZ(sZ(ZZ, fZ - 1), CZ)] = fZ - 1 - SZ, oZ = SZ + vZ[AZ = aZ(sZ(ZZ, fZ), CZ)], vZ[AZ] = fZ - SZ
+          } while (GZ(ZZ, fZ, oZ));
+          if (!eZ) break;
+          zZ = aZ(sZ(ZZ, fZ += 1), CZ)
+        }
+      return LZ < WZ && (gZ = pZ(ZZ, LZ, WZ - LZ, NZ, gZ)), gZ
+    }
+
+    function gZ(ZZ) {
+      this.array = ZZ
+    }
+    gZ.prototype.maxCompressedLength = function() {
+      var ZZ = this.array.length;
+      return 32 + ZZ + Math.floor(ZZ / 6)
+    }, gZ.prototype.compressToBuffer = function(ZZ) {
+      var fZ, QZ = this.array,
+        aZ = QZ.length,
+        sZ = 0,
+        GZ = 0;
+      for (GZ = function(ZZ, fZ, QZ) {
+          do {
+            fZ[QZ] = 127 & ZZ, (ZZ >>>= 7) > 0 && (fZ[QZ] += 128), QZ += 1
+          } while (ZZ > 0);
+          return QZ
+        }(aZ, ZZ, GZ); sZ < aZ;) GZ = NZ(QZ, sZ, fZ = Math.min(aZ - sZ, 65536), ZZ, GZ), sZ += fZ;
+      return GZ
+    }, fZ.c = gZ
+  },
+  43301: (ZZ, fZ) => {
+    var QZ = [0, 255, 65535, 16777215, 4294967295];
+
+    function aZ(ZZ, fZ, QZ, aZ, sZ) {
+      var GZ;
+      for (GZ = 0; GZ < sZ; GZ++) QZ[aZ + GZ] = ZZ[fZ + GZ]
+    }
+
+    function sZ(ZZ, fZ, QZ, aZ) {
+      var sZ;
+      for (sZ = 0; sZ < aZ; sZ++) ZZ[fZ + sZ] = ZZ[fZ - QZ + sZ]
+    }
+
+    function GZ(ZZ) {
+      this.array = ZZ, this.pos = 0
+    }
+    GZ.prototype.readUncompressedLength = function() {
+      for (var ZZ, fZ, QZ = 0, aZ = 0; aZ < 32 && this.pos < this.array.length;) {
+        if (ZZ = this.array[this.pos], this.pos += 1, (fZ = 127 & ZZ) << aZ >>> aZ !== fZ) return -1;
+        if (QZ |= fZ << aZ, ZZ < 128) return QZ;
+        aZ += 7
+      }
+      return -1
+    }, GZ.prototype.uncompressToBuffer = function(ZZ) {
+      for (var fZ, GZ, pZ, yZ, rZ = this.array, NZ = rZ.length, gZ = this.pos, IZ = 0; gZ < rZ.length;)
+        if (fZ = rZ[gZ], gZ += 1, 0 === (3 & fZ)) {
+          if ((GZ = 1 + (fZ >>> 2)) > 60) {
+            if (gZ + 3 >= NZ) return !1;
+            pZ = GZ - 60, GZ = 1 + ((GZ = rZ[gZ] + (rZ[gZ + 1] << 8) + (rZ[gZ + 2] << 16) + (rZ[gZ + 3] << 24)) & QZ[pZ]), gZ += pZ
+          }
+          if (gZ + GZ > NZ) return !1;
+          aZ(rZ, gZ, ZZ, IZ, GZ), gZ += GZ, IZ += GZ
+        } else {
+          switch (3 & fZ) {
+            case 1:
+              GZ = 4 + (fZ >>> 2 & 7), yZ = rZ[gZ] + (fZ >>> 5 << 8), gZ += 1;
+              break;
+            case 2:
+              if (gZ + 1 >= NZ) return !1;
+              GZ = 1 + (fZ >>> 2), yZ = rZ[gZ] + (rZ[gZ + 1] << 8), gZ += 2;
+              break;
+            case 3:
+              if (gZ + 3 >= NZ) return !1;
+              GZ = 1 + (fZ >>> 2), yZ = rZ[gZ] + (rZ[gZ + 1] << 8) + (rZ[gZ + 2] << 16) + (rZ[gZ + 3] << 24), gZ += 4
+          }
+          if (0 === yZ || yZ > IZ) return !1;
+          sZ(ZZ, IZ, yZ, GZ), IZ += GZ
+        } return !0
+    }, fZ.d = GZ
+  },
+  42033: ZZ => {
+    ZZ.exports = function(ZZ, fZ, QZ, aZ) {
+      var sZ = self || window;
       try {
         try {
-          var Nt;
+          var GZ;
           try {
-            Nt = new St.Blob([tt])
-          } catch (Dt) {
-            (Nt = new(St.BlobBuilder || St.WebKitBlobBuilder || St.MozBlobBuilder || St.MSBlobBuilder)).append(tt), Nt = Nt.getBlob()
+            GZ = new sZ.Blob([ZZ])
+          } catch (NZ) {
+            (GZ = new(sZ.BlobBuilder || sZ.WebKitBlobBuilder || sZ.MozBlobBuilder || sZ.MSBlobBuilder)).append(ZZ), GZ = GZ.getBlob()
           }
-          var gt = St.URL || St.webkitURL,
-            Lt = gt.createObjectURL(Nt),
-            Yt = new St[rt](Lt, Bt);
-          return gt.revokeObjectURL(Lt), Yt
-        } catch (Dt) {
-          return new St[rt]("data:application/javascript,".concat(encodeURIComponent(tt)), Bt)
+          var pZ = sZ.URL || sZ.webkitURL,
+            yZ = pZ.createObjectURL(GZ),
+            rZ = new sZ[fZ](yZ, QZ);
+          return pZ.revokeObjectURL(yZ), rZ
+        } catch (NZ) {
+          return new sZ[fZ]("data:application/javascript,".concat(encodeURIComponent(ZZ)), QZ)
         }
-      } catch (Dt) {
-        if (!kt) throw Error("Inline worker is not supported");
-        return new St[rt](kt, Bt)
+      } catch (NZ) {
+        if (!aZ) throw Error("Inline worker is not supported");
+        return new sZ[fZ](aZ, QZ)
+      }
+    }
+  },
+  43439: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => GZ,
+      h: () => sZ,
+      j: () => NZ,
+      k: () => KZ,
+      m: () => pZ,
+      p: () => vZ
+    });
+    var aZ = QZ(43445);
+    const sZ = [96e3, 88200, 64e3, 48e3, 44100, 32e3, 24e3, 22050, 16e3, 12e3, 11025, 8e3, 7350],
+      GZ = [-1, 1, 2, 3, 4, 5, 6, 8],
+      pZ = ZZ => {
+        if (!ZZ || ZZ.byteLength < 2) throw new TypeError("AAC description must be at least 2 bytes long.");
+        const fZ = new aZ.e(ZZ),
+          QZ = yZ(fZ),
+          {
+            frequencyIndex: sZ,
+            sampleRate: pZ
+          } = rZ(fZ),
+          NZ = fZ.readBits(4);
+        let gZ = null;
+        NZ >= 1 && NZ <= 7 && (gZ = GZ[NZ]);
+        let IZ = QZ,
+          CZ = !1,
+          KZ = pZ;
+        if (5 === QZ || 29 === QZ) CZ = 29 === QZ, KZ = rZ(fZ).sampleRate, IZ = yZ(fZ), 22 === IZ && fZ.skipBits(4);
+        else
+          for (; fZ.getBitsLeft() > 15;) {
+            const ZZ = fZ.pos;
+            if (695 === fZ.readBits(11)) {
+              5 === yZ(fZ) && fZ.readBits(1) && (KZ = rZ(fZ).sampleRate, fZ.getBitsLeft() > 11 && 1352 === fZ.readBits(11) && (CZ = !!fZ.readBits(1)));
+              break
+            }
+            fZ.pos = ZZ + 1
+          }
+        return null !== gZ && gZ > 1 && (CZ = !1), {
+          objectType: QZ,
+          coreObjectType: IZ,
+          frequencyIndex: sZ,
+          channelConfiguration: NZ,
+          outputSampleRate: KZ,
+          outputNumberOfChannels: CZ && 1 === gZ ? 2 : gZ
+        }
+      },
+      yZ = ZZ => {
+        const fZ = ZZ.readBits(5);
+        return 31 === fZ ? 32 + ZZ.readBits(6) : fZ
+      },
+      rZ = ZZ => {
+        const fZ = ZZ.readBits(4);
+        return 15 === fZ ? {
+          frequencyIndex: fZ,
+          sampleRate: ZZ.readBits(24)
+        } : {
+          frequencyIndex: fZ,
+          sampleRate: fZ < sZ.length ? sZ[fZ] : null
+        }
+      },
+      NZ = ZZ => {
+        const fZ = 5 === ZZ.objectType || 29 === ZZ.objectType,
+          QZ = 29 === ZZ.objectType,
+          sZ = fZ ? ZZ.outputSampleRate / 2 : ZZ.outputSampleRate,
+          pZ = QZ ? 1 : ZZ.outputNumberOfChannels,
+          yZ = GZ.indexOf(pZ);
+        if (-1 === yZ) throw new TypeError(`Unsupported number of channels: ${ZZ.outputNumberOfChannels}`);
+        let rZ = 16;
+        ZZ.objectType >= 32 && (rZ += 6), 15 === CZ(sZ) && (rZ += 24), fZ && (rZ += 9, 15 === CZ(ZZ.outputSampleRate) && (rZ += 24));
+        const NZ = Math.ceil(rZ / 8),
+          KZ = new Uint8Array(NZ),
+          vZ = new aZ.e(KZ);
+        return gZ(vZ, ZZ.objectType), IZ(vZ, sZ), vZ.writeBits(4, yZ), fZ && (IZ(vZ, ZZ.outputSampleRate), gZ(vZ, 2)), vZ.writeBits(3, 0), KZ
+      },
+      gZ = (ZZ, fZ) => {
+        fZ < 32 ? ZZ.writeBits(5, fZ) : (ZZ.writeBits(5, 31), ZZ.writeBits(6, fZ - 32))
+      },
+      IZ = (ZZ, fZ) => {
+        const QZ = CZ(fZ);
+        ZZ.writeBits(4, QZ), 15 === QZ && ZZ.writeBits(24, fZ)
+      },
+      CZ = ZZ => {
+        const fZ = sZ.indexOf(ZZ);
+        return -1 === fZ ? 15 : fZ
+      },
+      KZ = ZZ => {
+        const fZ = new Uint8Array(7),
+          QZ = new aZ.e(fZ),
+          {
+            coreObjectType: sZ,
+            frequencyIndex: GZ,
+            channelConfiguration: pZ
+          } = ZZ,
+          yZ = sZ - 1;
+        return QZ.writeBits(12, 4095), QZ.writeBits(1, 0), QZ.writeBits(2, 0), QZ.writeBits(1, 1), QZ.writeBits(2, yZ), QZ.writeBits(4, GZ), QZ.writeBits(1, 0), QZ.writeBits(3, pZ), QZ.writeBits(1, 0), QZ.writeBits(1, 0), QZ.writeBits(1, 0), QZ.writeBits(1, 0), QZ.skipBits(13), QZ.writeBits(11, 2047), QZ.writeBits(2, 0), {
+          header: fZ,
+          bitstream: QZ
+        }
+      },
+      vZ = (ZZ, fZ) => {
+        ZZ.pos = 30, ZZ.writeBits(13, fZ)
+      }
+  },
+  43445: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => aZ
+    });
+    class aZ {
+      constructor(ZZ) {
+        this.bytes = ZZ, this.pos = 0
+      }
+      seekToByte(ZZ) {
+        this.pos = 8 * ZZ
+      }
+      readBit() {
+        const ZZ = Math.floor(this.pos / 8),
+          fZ = this.bytes[ZZ] ?? 0,
+          QZ = 7 - (7 & this.pos),
+          aZ = (fZ & 1 << QZ) >> QZ;
+        return this.pos++, aZ
+      }
+      readBits(ZZ) {
+        if (1 === ZZ) return this.readBit();
+        let fZ = 0;
+        for (let QZ = 0; QZ < ZZ; QZ++) fZ <<= 1, fZ |= this.readBit();
+        return fZ
+      }
+      writeBits(ZZ, fZ) {
+        const QZ = this.pos + ZZ;
+        for (let aZ = this.pos; aZ < QZ; aZ++) {
+          const ZZ = Math.floor(aZ / 8);
+          let sZ = this.bytes[ZZ];
+          const GZ = 7 - (7 & aZ);
+          sZ &= ~(1 << GZ), sZ |= (fZ & 1 << QZ - aZ - 1) >> QZ - aZ - 1 << GZ, this.bytes[ZZ] = sZ
+        }
+        this.pos = QZ
+      }
+      copyBits(ZZ, fZ) {
+        let QZ = 0;
+        for (; QZ < ZZ - 7; QZ += 8) this.writeBits(8, fZ.readBits(8));
+        const aZ = ZZ - QZ;
+        aZ > 0 && this.writeBits(aZ, fZ.readBits(aZ))
+      }
+      readAlignedByte() {
+        if (this.pos % 8 !== 0) throw new Error("Bitstream is not byte-aligned.");
+        const ZZ = this.pos / 8,
+          fZ = this.bytes[ZZ] ?? 0;
+        return this.pos += 8, fZ
+      }
+      skipBits(ZZ) {
+        this.pos += ZZ
+      }
+      getBitsLeft() {
+        return 8 * this.bytes.length - this.pos
+      }
+      clone() {
+        const ZZ = new aZ(this.bytes);
+        return ZZ.pos = this.pos, ZZ
+      }
+    }
+  },
+  43460: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => BZ,
+      h: () => rZ,
+      j: () => Zf,
+      m: () => xZ,
+      q: () => NZ,
+      u: () => OZ,
+      x: () => vf,
+      A: () => zZ,
+      E: () => hZ,
+      I: () => wZ,
+      M: () => JZ,
+      Q: () => PZ,
+      R: () => lZ,
+      U: () => YZ,
+      T: () => oZ,
+      V: () => LZ,
+      X: () => vZ,
+      Y: () => SZ,
+      _: () => VZ,
+      ab: () => CZ,
+      eb: () => KZ,
+      gb: () => jZ,
+      jb: () => If,
+      kb: () => Qf,
+      mb: () => mZ,
+      ob: () => FZ,
+      rb: () => RZ,
+      vb: () => nZ,
+      yb: () => HZ
+    });
+    var aZ = QZ(43452),
+      sZ = QZ(43415),
+      GZ = QZ(43464);
+    const pZ = [48e3, 44100, 32e3],
+      yZ = [24e3, 22050, 16e3];
+    var rZ, NZ, gZ = QZ(43445),
+      IZ = QZ(43469);
+    ! function(ZZ) {
+      ZZ[ZZ.NON_IDR_SLICE = 1] = "NON_IDR_SLICE", ZZ[ZZ.SLICE_DPA = 2] = "SLICE_DPA", ZZ[ZZ.SLICE_DPB = 3] = "SLICE_DPB", ZZ[ZZ.SLICE_DPC = 4] = "SLICE_DPC", ZZ[ZZ.IDR = 5] = "IDR", ZZ[ZZ.SEI = 6] = "SEI", ZZ[ZZ.SPS = 7] = "SPS", ZZ[ZZ.PPS = 8] = "PPS", ZZ[ZZ.AUD = 9] = "AUD", ZZ[ZZ.SPS_EXT = 13] = "SPS_EXT"
+    }(rZ || (rZ = {})),
+    function(ZZ) {
+      ZZ[ZZ.RASL_N = 8] = "RASL_N", ZZ[ZZ.RASL_R = 9] = "RASL_R", ZZ[ZZ.BLA_W_LP = 16] = "BLA_W_LP", ZZ[ZZ.RSV_IRAP_VCL23 = 23] = "RSV_IRAP_VCL23", ZZ[ZZ.VPS_NUT = 32] = "VPS_NUT", ZZ[ZZ.SPS_NUT = 33] = "SPS_NUT", ZZ[ZZ.PPS_NUT = 34] = "PPS_NUT", ZZ[ZZ.AUD_NUT = 35] = "AUD_NUT", ZZ[ZZ.PREFIX_SEI_NUT = 39] = "PREFIX_SEI_NUT", ZZ[ZZ.SUFFIX_SEI_NUT = 40] = "SUFFIX_SEI_NUT"
+    }(NZ || (NZ = {}));
+    const CZ = function*(ZZ) {
+        let fZ = 0,
+          QZ = -1;
+        for (; fZ < ZZ.length - 2;) {
+          const aZ = ZZ.indexOf(0, fZ);
+          if (-1 === aZ || aZ >= ZZ.length - 2) break;
+          fZ = aZ;
+          let sZ = 0;
+          fZ + 3 < ZZ.length && 0 === ZZ[fZ + 1] && 0 === ZZ[fZ + 2] && 1 === ZZ[fZ + 3] ? sZ = 4 : 0 === ZZ[fZ + 1] && 1 === ZZ[fZ + 2] && (sZ = 3), 0 !== sZ ? (-1 !== QZ && fZ > QZ && (yield {
+            offset: QZ,
+            length: fZ - QZ
+          }), QZ = fZ + sZ, fZ = QZ) : fZ++
+        } - 1 !== QZ && QZ < ZZ.length && (yield {
+          offset: QZ,
+          length: ZZ.length - QZ
+        })
+      },
+      KZ = function*(ZZ, fZ) {
+        let QZ = 0;
+        const aZ = new DataView(ZZ.buffer, ZZ.byteOffset, ZZ.byteLength);
+        for (; QZ + fZ <= ZZ.length;) {
+          let ZZ;
+          1 === fZ ? ZZ = aZ.getUint8(QZ) : 2 === fZ ? ZZ = aZ.getUint16(QZ, !1) : 3 === fZ ? ZZ = (0, sZ.Eb)(aZ, QZ, !1) : ((0, sZ.V)(4 === fZ), ZZ = aZ.getUint32(QZ, !1)), QZ += fZ, yield {
+            offset: QZ,
+            length: ZZ
+          }, QZ += ZZ
+        }
+      },
+      vZ = ZZ => 31 & ZZ,
+      uZ = ZZ => {
+        const fZ = [],
+          QZ = ZZ.length;
+        for (let aZ = 0; aZ < QZ; aZ++) aZ + 2 < QZ && 0 === ZZ[aZ] && 0 === ZZ[aZ + 1] && 3 === ZZ[aZ + 2] ? (fZ.push(0, 0), aZ += 2) : fZ.push(ZZ[aZ]);
+        return new Uint8Array(fZ)
+      },
+      qZ = new Uint8Array([0, 0, 0, 1]),
+      zZ = ZZ => {
+        const fZ = ZZ.reduce(((ZZ, fZ) => ZZ + qZ.byteLength + fZ.byteLength), 0),
+          QZ = new Uint8Array(fZ);
+        let aZ = 0;
+        for (const sZ of ZZ) QZ.set(qZ, aZ), aZ += qZ.byteLength, QZ.set(sZ, aZ), aZ += sZ.byteLength;
+        return QZ
+      },
+      hZ = (ZZ, fZ) => {
+        const QZ = ZZ.reduce(((ZZ, QZ) => ZZ + fZ + QZ.byteLength), 0),
+          aZ = new Uint8Array(QZ);
+        let GZ = 0;
+        for (const pZ of ZZ) {
+          const ZZ = new DataView(aZ.buffer, aZ.byteOffset, aZ.byteLength);
+          switch (fZ) {
+            case 1:
+              ZZ.setUint8(GZ, pZ.byteLength);
+              break;
+            case 2:
+              ZZ.setUint16(GZ, pZ.byteLength, !1);
+              break;
+            case 3:
+              (0, sZ.md)(ZZ, GZ, pZ.byteLength, !1);
+              break;
+            case 4:
+              ZZ.setUint32(GZ, pZ.byteLength, !1)
+          }
+          GZ += fZ, aZ.set(pZ, GZ), GZ += pZ.byteLength
+        }
+        return aZ
+      },
+      oZ = ZZ => {
+        try {
+          const fZ = [],
+            QZ = [],
+            aZ = [];
+          for (const sZ of CZ(ZZ)) {
+            const GZ = ZZ.subarray(sZ.offset, sZ.offset + sZ.length),
+              pZ = vZ(GZ[0]);
+            pZ === rZ.SPS ? fZ.push(GZ) : pZ === rZ.PPS ? QZ.push(GZ) : pZ === rZ.SPS_EXT && aZ.push(GZ)
+          }
+          if (0 === fZ.length) return null;
+          if (0 === QZ.length) return null;
+          const GZ = fZ[0],
+            pZ = bZ(GZ);
+          (0, sZ.V)(null !== pZ);
+          const yZ = 100 === pZ.profileIdc || 110 === pZ.profileIdc || 122 === pZ.profileIdc || 144 === pZ.profileIdc;
+          return {
+            configurationVersion: 1,
+            avcProfileIndication: pZ.profileIdc,
+            profileCompatibility: pZ.constraintFlags,
+            avcLevelIndication: pZ.levelIdc,
+            lengthSizeMinusOne: 3,
+            sequenceParameterSets: fZ,
+            pictureParameterSets: QZ,
+            chromaFormat: yZ ? pZ.chromaFormatIdc : null,
+            bitDepthLumaMinus8: yZ ? pZ.bitDepthLumaMinus8 : null,
+            bitDepthChromaMinus8: yZ ? pZ.bitDepthChromaMinus8 : null,
+            sequenceParameterSetExt: yZ ? aZ : null
+          }
+        } catch (fZ) {
+          return GZ.b._error("Error building AVC Decoder Configuration Record:", fZ), null
+        }
+      },
+      nZ = ZZ => {
+        const fZ = [];
+        fZ.push(ZZ.configurationVersion), fZ.push(ZZ.avcProfileIndication), fZ.push(ZZ.profileCompatibility), fZ.push(ZZ.avcLevelIndication), fZ.push(252 | 3 & ZZ.lengthSizeMinusOne), fZ.push(224 | 31 & ZZ.sequenceParameterSets.length);
+        for (const QZ of ZZ.sequenceParameterSets) {
+          const ZZ = QZ.byteLength;
+          fZ.push(ZZ >> 8), fZ.push(255 & ZZ);
+          for (let aZ = 0; aZ < ZZ; aZ++) fZ.push(QZ[aZ])
+        }
+        fZ.push(ZZ.pictureParameterSets.length);
+        for (const QZ of ZZ.pictureParameterSets) {
+          const ZZ = QZ.byteLength;
+          fZ.push(ZZ >> 8), fZ.push(255 & ZZ);
+          for (let aZ = 0; aZ < ZZ; aZ++) fZ.push(QZ[aZ])
+        }
+        if ((100 === ZZ.avcProfileIndication || 110 === ZZ.avcProfileIndication || 122 === ZZ.avcProfileIndication || 144 === ZZ.avcProfileIndication) && null !== ZZ.chromaFormat) {
+          (0, sZ.V)(null !== ZZ.bitDepthLumaMinus8), (0, sZ.V)(null !== ZZ.bitDepthChromaMinus8), (0, sZ.V)(null !== ZZ.sequenceParameterSetExt), fZ.push(252 | 3 & ZZ.chromaFormat), fZ.push(248 | 7 & ZZ.bitDepthLumaMinus8), fZ.push(248 | 7 & ZZ.bitDepthChromaMinus8), fZ.push(ZZ.sequenceParameterSetExt.length);
+          for (const QZ of ZZ.sequenceParameterSetExt) {
+            const ZZ = QZ.byteLength;
+            fZ.push(ZZ >> 8), fZ.push(255 & ZZ);
+            for (let aZ = 0; aZ < ZZ; aZ++) fZ.push(QZ[aZ])
+          }
+        }
+        return new Uint8Array(fZ)
+      },
+      JZ = ZZ => {
+        try {
+          const fZ = (0, sZ.xd)(ZZ);
+          let QZ = 0;
+          const aZ = fZ.getUint8(QZ++),
+            GZ = fZ.getUint8(QZ++),
+            pZ = fZ.getUint8(QZ++),
+            yZ = fZ.getUint8(QZ++),
+            rZ = 3 & fZ.getUint8(QZ++),
+            NZ = 31 & fZ.getUint8(QZ++),
+            gZ = [];
+          for (let sZ = 0; sZ < NZ; sZ++) {
+            const aZ = fZ.getUint16(QZ, !1);
+            QZ += 2, gZ.push(ZZ.subarray(QZ, QZ + aZ)), QZ += aZ
+          }
+          const IZ = fZ.getUint8(QZ++),
+            CZ = [];
+          for (let sZ = 0; sZ < IZ; sZ++) {
+            const aZ = fZ.getUint16(QZ, !1);
+            QZ += 2, CZ.push(ZZ.subarray(QZ, QZ + aZ)), QZ += aZ
+          }
+          const KZ = {
+            configurationVersion: aZ,
+            avcProfileIndication: GZ,
+            profileCompatibility: pZ,
+            avcLevelIndication: yZ,
+            lengthSizeMinusOne: rZ,
+            sequenceParameterSets: gZ,
+            pictureParameterSets: CZ,
+            chromaFormat: null,
+            bitDepthLumaMinus8: null,
+            bitDepthChromaMinus8: null,
+            sequenceParameterSetExt: null
+          };
+          if ((100 === GZ || 110 === GZ || 122 === GZ || 144 === GZ) && QZ + 4 <= ZZ.length) {
+            const aZ = 3 & fZ.getUint8(QZ++),
+              sZ = 7 & fZ.getUint8(QZ++),
+              GZ = 7 & fZ.getUint8(QZ++),
+              pZ = fZ.getUint8(QZ++);
+            KZ.chromaFormat = aZ, KZ.bitDepthLumaMinus8 = sZ, KZ.bitDepthChromaMinus8 = GZ;
+            const yZ = [];
+            for (let rZ = 0; rZ < pZ; rZ++) {
+              const aZ = fZ.getUint16(QZ, !1);
+              QZ += 2, yZ.push(ZZ.subarray(QZ, QZ + aZ)), QZ += aZ
+            }
+            KZ.sequenceParameterSetExt = yZ
+          }
+          return KZ
+        } catch (fZ) {
+          return GZ.b._error("Error deserializing AVC Decoder Configuration Record:", fZ), null
+        }
+      },
+      cZ = {
+        1: {
+          num: 1,
+          den: 1
+        },
+        2: {
+          num: 12,
+          den: 11
+        },
+        3: {
+          num: 10,
+          den: 11
+        },
+        4: {
+          num: 16,
+          den: 11
+        },
+        5: {
+          num: 40,
+          den: 33
+        },
+        6: {
+          num: 24,
+          den: 11
+        },
+        7: {
+          num: 20,
+          den: 11
+        },
+        8: {
+          num: 32,
+          den: 11
+        },
+        9: {
+          num: 80,
+          den: 33
+        },
+        10: {
+          num: 18,
+          den: 11
+        },
+        11: {
+          num: 15,
+          den: 11
+        },
+        12: {
+          num: 64,
+          den: 33
+        },
+        13: {
+          num: 160,
+          den: 99
+        },
+        14: {
+          num: 4,
+          den: 3
+        },
+        15: {
+          num: 3,
+          den: 2
+        },
+        16: {
+          num: 2,
+          den: 1
+        }
+      },
+      bZ = ZZ => {
+        try {
+          const fZ = uZ(ZZ),
+            QZ = new gZ.e(fZ);
+          QZ.skipBits(1), QZ.skipBits(2);
+          if (7 !== QZ.readBits(5)) return null;
+          const GZ = QZ.readAlignedByte(),
+            pZ = QZ.readAlignedByte(),
+            yZ = QZ.readAlignedByte();
+          (0, sZ.Pc)(QZ);
+          let rZ = 1,
+            NZ = 0,
+            IZ = 0,
+            CZ = 0;
+          if (100 === GZ || 110 === GZ || 122 === GZ || 244 === GZ || 44 === GZ || 83 === GZ || 86 === GZ || 118 === GZ || 128 === GZ) {
+            rZ = (0, sZ.Pc)(QZ), 3 === rZ && (CZ = QZ.readBits(1)), NZ = (0, sZ.Pc)(QZ), IZ = (0, sZ.Pc)(QZ), QZ.skipBits(1);
+            if (QZ.readBits(1))
+              for (let ZZ = 0; ZZ < (3 !== rZ ? 8 : 12); ZZ++) {
+                if (QZ.readBits(1)) {
+                  const fZ = ZZ < 6 ? 16 : 64;
+                  let aZ = 8,
+                    GZ = 8;
+                  for (let ZZ = 0; ZZ < fZ; ZZ++) {
+                    if (0 !== GZ) {
+                      GZ = (aZ + (0, sZ.Rc)(QZ) + 256) % 256
+                    }
+                    aZ = 0 === GZ ? aZ : GZ
+                  }
+                }
+              }
+          }(0, sZ.Pc)(QZ);
+          const KZ = (0, sZ.Pc)(QZ);
+          if (0 === KZ)(0, sZ.Pc)(QZ);
+          else if (1 === KZ) {
+            QZ.skipBits(1), (0, sZ.Rc)(QZ), (0, sZ.Rc)(QZ);
+            const ZZ = (0, sZ.Pc)(QZ);
+            for (let fZ = 0; fZ < ZZ; fZ++)(0, sZ.Rc)(QZ)
+          }(0, sZ.Pc)(QZ), QZ.skipBits(1);
+          const vZ = (0, sZ.Pc)(QZ),
+            qZ = (0, sZ.Pc)(QZ),
+            zZ = 16 * (vZ + 1),
+            hZ = 16 * (qZ + 1);
+          let oZ = zZ,
+            nZ = hZ;
+          const JZ = QZ.readBits(1);
+          JZ || QZ.skipBits(1), QZ.skipBits(1);
+          if (QZ.readBits(1)) {
+            const ZZ = (0, sZ.Pc)(QZ),
+              fZ = (0, sZ.Pc)(QZ),
+              aZ = (0, sZ.Pc)(QZ),
+              GZ = (0, sZ.Pc)(QZ);
+            let pZ, yZ;
+            if (0 === (0 === CZ ? rZ : 0)) pZ = 1, yZ = 2 - JZ;
+            else {
+              pZ = 3 === rZ ? 1 : 2, yZ = (1 === rZ ? 2 : 1) * (2 - JZ)
+            }
+            oZ -= pZ * (ZZ + fZ), nZ -= yZ * (aZ + GZ)
+          }
+          let bZ = 2,
+            WZ = 2,
+            SZ = 2,
+            LZ = 0,
+            eZ = {
+              num: 1,
+              den: 1
+            },
+            MZ = null,
+            XZ = null,
+            dZ = null,
+            EZ = null;
+          const tZ = QZ.pos;
+          if (QZ.readBits(1)) {
+            if (QZ.readBits(1)) {
+              const ZZ = QZ.readBits(8);
+              if (255 === ZZ) eZ = {
+                num: QZ.readBits(16),
+                den: QZ.readBits(16)
+              };
+              else {
+                const fZ = cZ[ZZ];
+                fZ && (eZ = fZ)
+              }
+            }
+            QZ.readBits(1) && QZ.skipBits(1);
+            if (QZ.readBits(1)) {
+              QZ.skipBits(3), LZ = QZ.readBits(1);
+              QZ.readBits(1) && (bZ = QZ.readBits(8), WZ = QZ.readBits(8), SZ = QZ.readBits(8))
+            }
+            QZ.readBits(1) && ((0, sZ.Pc)(QZ), (0, sZ.Pc)(QZ));
+            QZ.readBits(1) && (QZ.skipBits(32), QZ.skipBits(32), QZ.skipBits(1));
+            const ZZ = QZ.readBits(1);
+            ZZ && AZ(QZ);
+            const fZ = QZ.readBits(1);
+            fZ && AZ(QZ), (ZZ || fZ) && QZ.skipBits(1), QZ.skipBits(1), dZ = QZ.pos, EZ = QZ.readBits(1), EZ && (QZ.skipBits(1), (0, sZ.Pc)(QZ), (0, sZ.Pc)(QZ), (0, sZ.Pc)(QZ), (0, sZ.Pc)(QZ), MZ = (0, sZ.Pc)(QZ), XZ = (0, sZ.Pc)(QZ))
+          }
+          if (null === MZ) {
+            (0, sZ.V)(null === XZ);
+            if (44 !== GZ && 86 !== GZ && 100 !== GZ && 110 !== GZ && 122 !== GZ && 244 !== GZ || !(16 & pZ)) {
+              const ZZ = vZ + 1,
+                fZ = (2 - JZ) * (qZ + 1),
+                QZ = aZ.h.find((ZZ => ZZ.level >= yZ)) ?? (0, sZ.uc)(aZ.h),
+                GZ = Math.min(Math.floor(QZ.maxDpbMbs / (ZZ * fZ)), 16);
+              MZ = GZ, XZ = GZ
+            } else MZ = 0, XZ = 0
+          }
+          return (0, sZ.V)(null !== XZ), {
+            emulationUnpreventedBytes: fZ,
+            profileIdc: GZ,
+            constraintFlags: pZ,
+            levelIdc: yZ,
+            frameMbsOnlyFlag: JZ,
+            chromaFormatIdc: rZ,
+            bitDepthLumaMinus8: NZ,
+            bitDepthChromaMinus8: IZ,
+            codedWidth: zZ,
+            codedHeight: hZ,
+            displayWidth: oZ,
+            displayHeight: nZ,
+            pixelAspectRatio: eZ,
+            colourPrimaries: bZ,
+            matrixCoefficients: SZ,
+            transferCharacteristics: WZ,
+            fullRangeFlag: LZ,
+            numReorderFrames: MZ,
+            maxDecFrameBuffering: XZ,
+            vuiParametersFlagBitOffset: tZ,
+            bitstreamRestrictionFlagBitOffset: dZ,
+            bitstreamRestrictionFlag: EZ
+          }
+        } catch (fZ) {
+          return GZ.b._error("Error parsing AVC SPS:", fZ), null
+        }
+      },
+      AZ = ZZ => {
+        const fZ = (0, sZ.Pc)(ZZ);
+        ZZ.skipBits(4), ZZ.skipBits(4);
+        for (let QZ = 0; QZ <= fZ; QZ++)(0, sZ.Pc)(ZZ), (0, sZ.Pc)(ZZ), ZZ.skipBits(1);
+        ZZ.skipBits(5), ZZ.skipBits(5), ZZ.skipBits(5), ZZ.skipBits(5)
+      },
+      WZ = (ZZ, fZ) => {
+        if (fZ.description) {
+          const QZ = 3 & (0, sZ.yd)(fZ.description)[21];
+          return KZ(ZZ, QZ + 1)
+        }
+        return CZ(ZZ)
+      },
+      SZ = ZZ => ZZ >> 1 & 63,
+      LZ = ZZ => {
+        try {
+          const fZ = [],
+            QZ = [],
+            aZ = [],
+            pZ = [];
+          for (const sZ of CZ(ZZ)) {
+            const GZ = ZZ.subarray(sZ.offset, sZ.offset + sZ.length),
+              yZ = SZ(GZ[0]);
+            yZ === NZ.VPS_NUT ? fZ.push(GZ) : yZ === NZ.SPS_NUT ? QZ.push(GZ) : yZ === NZ.PPS_NUT ? aZ.push(GZ) : yZ !== NZ.PREFIX_SEI_NUT && yZ !== NZ.SUFFIX_SEI_NUT || pZ.push(GZ)
+          }
+          if (0 === QZ.length || 0 === aZ.length) return null;
+          const yZ = (ZZ => {
+            try {
+              const fZ = new gZ.e(uZ(ZZ));
+              fZ.skipBits(16), fZ.readBits(4);
+              const QZ = fZ.readBits(3),
+                aZ = fZ.readBits(1),
+                {
+                  general_profile_space: GZ,
+                  general_tier_flag: pZ,
+                  general_profile_idc: yZ,
+                  general_profile_compatibility_flags: rZ,
+                  general_constraint_indicator_flags: NZ,
+                  general_level_idc: IZ
+                } = eZ(fZ, QZ);
+              (0, sZ.Pc)(fZ);
+              const CZ = (0, sZ.Pc)(fZ);
+              let KZ = 0;
+              3 === CZ && (KZ = fZ.readBits(1));
+              const vZ = (0, sZ.Pc)(fZ),
+                qZ = (0, sZ.Pc)(fZ);
+              let zZ = vZ,
+                hZ = qZ;
+              if (fZ.readBits(1)) {
+                const ZZ = (0, sZ.Pc)(fZ),
+                  QZ = (0, sZ.Pc)(fZ),
+                  aZ = (0, sZ.Pc)(fZ),
+                  GZ = (0, sZ.Pc)(fZ);
+                let pZ = 1,
+                  yZ = 1;
+                const rZ = 0 === KZ ? CZ : 0;
+                1 === rZ ? (pZ = 2, yZ = 2) : 2 === rZ && (pZ = 2, yZ = 1), zZ -= (ZZ + QZ) * pZ, hZ -= (aZ + GZ) * yZ
+              }
+              const oZ = (0, sZ.Pc)(fZ),
+                nZ = (0, sZ.Pc)(fZ);
+              (0, sZ.Pc)(fZ);
+              const JZ = fZ.readBits(1);
+              let cZ = 0;
+              for (let ZZ = JZ ? 0 : QZ; ZZ <= QZ; ZZ++)(0, sZ.Pc)(fZ), cZ = (0, sZ.Pc)(fZ), (0, sZ.Pc)(fZ);
+              (0, sZ.Pc)(fZ), (0, sZ.Pc)(fZ), (0, sZ.Pc)(fZ), (0, sZ.Pc)(fZ), (0, sZ.Pc)(fZ), (0, sZ.Pc)(fZ), fZ.readBits(1) && fZ.readBits(1) && MZ(fZ), fZ.skipBits(1), fZ.skipBits(1), fZ.readBits(1) && (fZ.skipBits(4), fZ.skipBits(4), (0, sZ.Pc)(fZ), (0, sZ.Pc)(fZ), fZ.skipBits(1));
+              const bZ = (0, sZ.Pc)(fZ);
+              if (XZ(fZ, bZ), fZ.readBits(1)) {
+                const ZZ = (0, sZ.Pc)(fZ);
+                for (let QZ = 0; QZ < ZZ; QZ++)(0, sZ.Pc)(fZ), fZ.skipBits(1)
+              }
+              fZ.skipBits(1), fZ.skipBits(1);
+              let AZ = 2,
+                WZ = 2,
+                SZ = 2,
+                LZ = 0,
+                dZ = 0,
+                tZ = {
+                  num: 1,
+                  den: 1
+                };
+              if (fZ.readBits(1)) {
+                const ZZ = EZ(fZ, QZ);
+                tZ = ZZ.pixelAspectRatio, AZ = ZZ.colourPrimaries, WZ = ZZ.transferCharacteristics, SZ = ZZ.matrixCoefficients, LZ = ZZ.fullRangeFlag, dZ = ZZ.minSpatialSegmentationIdc
+              }
+              return {
+                displayWidth: zZ,
+                displayHeight: hZ,
+                pixelAspectRatio: tZ,
+                colourPrimaries: AZ,
+                transferCharacteristics: WZ,
+                matrixCoefficients: SZ,
+                fullRangeFlag: LZ,
+                maxDecFrameBuffering: cZ + 1,
+                spsMaxSubLayersMinus1: QZ,
+                spsTemporalIdNestingFlag: aZ,
+                generalProfileSpace: GZ,
+                generalTierFlag: pZ,
+                generalProfileIdc: yZ,
+                generalProfileCompatibilityFlags: rZ,
+                generalConstraintIndicatorFlags: NZ,
+                generalLevelIdc: IZ,
+                chromaFormatIdc: CZ,
+                bitDepthLumaMinus8: oZ,
+                bitDepthChromaMinus8: nZ,
+                minSpatialSegmentationIdc: dZ
+              }
+            } catch (fZ) {
+              return GZ.b._error("Error parsing HEVC SPS:", fZ), null
+            }
+          })(QZ[0]);
+          if (!yZ) return null;
+          let rZ = 0;
+          if (aZ.length > 0) {
+            const ZZ = aZ[0],
+              fZ = new gZ.e(uZ(ZZ));
+            fZ.skipBits(16), (0, sZ.Pc)(fZ), (0, sZ.Pc)(fZ), fZ.skipBits(1), fZ.skipBits(1), fZ.skipBits(3), fZ.skipBits(1), fZ.skipBits(1), (0, sZ.Pc)(fZ), (0, sZ.Pc)(fZ), (0, sZ.Rc)(fZ), fZ.skipBits(1), fZ.skipBits(1), fZ.readBits(1) && (0, sZ.Pc)(fZ), (0, sZ.Rc)(fZ), (0, sZ.Rc)(fZ), fZ.skipBits(1), fZ.skipBits(1), fZ.skipBits(1), fZ.skipBits(1);
+            const QZ = fZ.readBits(1),
+              GZ = fZ.readBits(1);
+            rZ = QZ || GZ ? QZ && !GZ ? 2 : !QZ && GZ ? 3 : 0 : 0
+          }
+          const IZ = [...fZ.length ? [{
+            arrayCompleteness: 1,
+            nalUnitType: NZ.VPS_NUT,
+            nalUnits: fZ
+          }] : [], ...QZ.length ? [{
+            arrayCompleteness: 1,
+            nalUnitType: NZ.SPS_NUT,
+            nalUnits: QZ
+          }] : [], ...aZ.length ? [{
+            arrayCompleteness: 1,
+            nalUnitType: NZ.PPS_NUT,
+            nalUnits: aZ
+          }] : [], ...pZ.length ? [{
+            arrayCompleteness: 1,
+            nalUnitType: SZ(pZ[0][0]),
+            nalUnits: pZ
+          }] : []];
+          return {
+            configurationVersion: 1,
+            generalProfileSpace: yZ.generalProfileSpace,
+            generalTierFlag: yZ.generalTierFlag,
+            generalProfileIdc: yZ.generalProfileIdc,
+            generalProfileCompatibilityFlags: yZ.generalProfileCompatibilityFlags,
+            generalConstraintIndicatorFlags: yZ.generalConstraintIndicatorFlags,
+            generalLevelIdc: yZ.generalLevelIdc,
+            minSpatialSegmentationIdc: yZ.minSpatialSegmentationIdc,
+            parallelismType: rZ,
+            chromaFormatIdc: yZ.chromaFormatIdc,
+            bitDepthLumaMinus8: yZ.bitDepthLumaMinus8,
+            bitDepthChromaMinus8: yZ.bitDepthChromaMinus8,
+            avgFrameRate: 0,
+            constantFrameRate: 0,
+            numTemporalLayers: yZ.spsMaxSubLayersMinus1 + 1,
+            temporalIdNested: yZ.spsTemporalIdNestingFlag,
+            lengthSizeMinusOne: 3,
+            arrays: IZ
+          }
+        } catch (fZ) {
+          return GZ.b._error("Error building HEVC Decoder Configuration Record:", fZ), null
+        }
+      },
+      eZ = (ZZ, fZ) => {
+        const QZ = ZZ.readBits(2),
+          aZ = ZZ.readBits(1),
+          sZ = ZZ.readBits(5);
+        let GZ = 0;
+        for (let gZ = 0; gZ < 32; gZ++) GZ = GZ << 1 | ZZ.readBits(1);
+        const pZ = new Uint8Array(6);
+        for (let gZ = 0; gZ < 6; gZ++) pZ[gZ] = ZZ.readBits(8);
+        const yZ = ZZ.readBits(8),
+          rZ = [],
+          NZ = [];
+        for (let gZ = 0; gZ < fZ; gZ++) rZ.push(ZZ.readBits(1)), NZ.push(ZZ.readBits(1));
+        if (fZ > 0)
+          for (let gZ = fZ; gZ < 8; gZ++) ZZ.skipBits(2);
+        for (let gZ = 0; gZ < fZ; gZ++) rZ[gZ] && ZZ.skipBits(88), NZ[gZ] && ZZ.skipBits(8);
+        return {
+          general_profile_space: QZ,
+          general_tier_flag: aZ,
+          general_profile_idc: sZ,
+          general_profile_compatibility_flags: GZ,
+          general_constraint_indicator_flags: pZ,
+          general_level_idc: yZ
+        }
+      },
+      MZ = ZZ => {
+        for (let fZ = 0; fZ < 4; fZ++)
+          for (let QZ = 0; QZ < (3 === fZ ? 2 : 6); QZ++) {
+            if (ZZ.readBits(1)) {
+              const QZ = Math.min(64, 1 << 4 + (fZ << 1));
+              fZ > 1 && (0, sZ.Rc)(ZZ);
+              for (let fZ = 0; fZ < QZ; fZ++)(0, sZ.Rc)(ZZ)
+            } else(0, sZ.Pc)(ZZ)
+          }
+      },
+      XZ = (ZZ, fZ) => {
+        const QZ = [];
+        for (let aZ = 0; aZ < fZ; aZ++) QZ[aZ] = dZ(ZZ, aZ, fZ, QZ)
+      },
+      dZ = (ZZ, fZ, QZ, aZ) => {
+        let GZ = 0,
+          pZ = 0,
+          yZ = 0;
+        if (0 !== fZ && (pZ = ZZ.readBits(1)), pZ) {
+          if (fZ === QZ) {
+            yZ = fZ - ((0, sZ.Pc)(ZZ) + 1)
+          } else yZ = fZ - 1;
+          ZZ.readBits(1), (0, sZ.Pc)(ZZ);
+          const pZ = aZ[yZ] ?? 0;
+          for (let fZ = 0; fZ <= pZ; fZ++) {
+            ZZ.readBits(1) || ZZ.readBits(1)
+          }
+          GZ = aZ[yZ]
+        } else {
+          const fZ = (0, sZ.Pc)(ZZ),
+            QZ = (0, sZ.Pc)(ZZ);
+          for (let aZ = 0; aZ < fZ; aZ++)(0, sZ.Pc)(ZZ), ZZ.readBits(1);
+          for (let aZ = 0; aZ < QZ; aZ++)(0, sZ.Pc)(ZZ), ZZ.readBits(1);
+          GZ = fZ + QZ
+        }
+        return GZ
+      },
+      EZ = (ZZ, fZ) => {
+        let QZ = 2,
+          aZ = 2,
+          GZ = 2,
+          pZ = 0,
+          yZ = 0,
+          rZ = {
+            num: 1,
+            den: 1
+          };
+        if (ZZ.readBits(1)) {
+          const fZ = ZZ.readBits(8);
+          if (255 === fZ) rZ = {
+            num: ZZ.readBits(16),
+            den: ZZ.readBits(16)
+          };
+          else {
+            const ZZ = cZ[fZ];
+            ZZ && (rZ = ZZ)
+          }
+        }
+        return ZZ.readBits(1) && ZZ.readBits(1), ZZ.readBits(1) && (ZZ.readBits(3), pZ = ZZ.readBits(1), ZZ.readBits(1) && (QZ = ZZ.readBits(8), aZ = ZZ.readBits(8), GZ = ZZ.readBits(8))), ZZ.readBits(1) && ((0, sZ.Pc)(ZZ), (0, sZ.Pc)(ZZ)), ZZ.readBits(1), ZZ.readBits(1), ZZ.readBits(1), ZZ.readBits(1) && ((0, sZ.Pc)(ZZ), (0, sZ.Pc)(ZZ), (0, sZ.Pc)(ZZ), (0, sZ.Pc)(ZZ)), ZZ.readBits(1) && (ZZ.readBits(32), ZZ.readBits(32), ZZ.readBits(1) && (0, sZ.Pc)(ZZ), ZZ.readBits(1) && tZ(ZZ, !0, fZ)), ZZ.readBits(1) && (ZZ.readBits(1), ZZ.readBits(1), ZZ.readBits(1), yZ = (0, sZ.Pc)(ZZ), (0, sZ.Pc)(ZZ), (0, sZ.Pc)(ZZ), (0, sZ.Pc)(ZZ), (0, sZ.Pc)(ZZ)), {
+          pixelAspectRatio: rZ,
+          colourPrimaries: QZ,
+          transferCharacteristics: aZ,
+          matrixCoefficients: GZ,
+          fullRangeFlag: pZ,
+          minSpatialSegmentationIdc: yZ
+        }
+      },
+      tZ = (ZZ, fZ, QZ) => {
+        let aZ = !1,
+          GZ = !1,
+          pZ = !1;
+        fZ && (aZ = 1 === ZZ.readBits(1), GZ = 1 === ZZ.readBits(1), (aZ || GZ) && (pZ = 1 === ZZ.readBits(1), pZ && (ZZ.readBits(8), ZZ.readBits(5), ZZ.readBits(1), ZZ.readBits(5)), ZZ.readBits(4), ZZ.readBits(4), pZ && ZZ.readBits(4), ZZ.readBits(5), ZZ.readBits(5), ZZ.readBits(5)));
+        for (let yZ = 0; yZ <= QZ; yZ++) {
+          let fZ = !0;
+          1 === ZZ.readBits(1) || (fZ = 1 === ZZ.readBits(1));
+          let QZ = !1;
+          fZ ? (0, sZ.Pc)(ZZ) : QZ = 1 === ZZ.readBits(1);
+          let yZ = 1;
+          if (!QZ) {
+            yZ = (0, sZ.Pc)(ZZ) + 1
+          }
+          aZ && iZ(ZZ, yZ, pZ), GZ && iZ(ZZ, yZ, pZ)
+        }
+      },
+      iZ = (ZZ, fZ, QZ) => {
+        for (let aZ = 0; aZ < fZ; aZ++)(0, sZ.Pc)(ZZ), (0, sZ.Pc)(ZZ), QZ && ((0, sZ.Pc)(ZZ), (0, sZ.Pc)(ZZ)), ZZ.readBits(1)
+      },
+      HZ = ZZ => {
+        const fZ = [];
+        fZ.push(ZZ.configurationVersion), fZ.push((3 & ZZ.generalProfileSpace) << 6 | (1 & ZZ.generalTierFlag) << 5 | 31 & ZZ.generalProfileIdc), fZ.push(ZZ.generalProfileCompatibilityFlags >>> 24 & 255), fZ.push(ZZ.generalProfileCompatibilityFlags >>> 16 & 255), fZ.push(ZZ.generalProfileCompatibilityFlags >>> 8 & 255), fZ.push(255 & ZZ.generalProfileCompatibilityFlags), fZ.push(...ZZ.generalConstraintIndicatorFlags), fZ.push(255 & ZZ.generalLevelIdc), fZ.push(240 | ZZ.minSpatialSegmentationIdc >> 8 & 15), fZ.push(255 & ZZ.minSpatialSegmentationIdc), fZ.push(252 | 3 & ZZ.parallelismType), fZ.push(252 | 3 & ZZ.chromaFormatIdc), fZ.push(248 | 7 & ZZ.bitDepthLumaMinus8), fZ.push(248 | 7 & ZZ.bitDepthChromaMinus8), fZ.push(ZZ.avgFrameRate >> 8 & 255), fZ.push(255 & ZZ.avgFrameRate), fZ.push((3 & ZZ.constantFrameRate) << 6 | (7 & ZZ.numTemporalLayers) << 3 | (1 & ZZ.temporalIdNested) << 2 | 3 & ZZ.lengthSizeMinusOne), fZ.push(255 & ZZ.arrays.length);
+        for (const QZ of ZZ.arrays) {
+          fZ.push((1 & QZ.arrayCompleteness) << 7 | 63 & QZ.nalUnitType), fZ.push(QZ.nalUnits.length >> 8 & 255), fZ.push(255 & QZ.nalUnits.length);
+          for (const ZZ of QZ.nalUnits) {
+            fZ.push(ZZ.length >> 8 & 255), fZ.push(255 & ZZ.length);
+            for (let QZ = 0; QZ < ZZ.length; QZ++) fZ.push(ZZ[QZ])
+          }
+        }
+        return new Uint8Array(fZ)
+      },
+      PZ = ZZ => {
+        try {
+          const fZ = (0, sZ.xd)(ZZ);
+          let QZ = 0;
+          const aZ = fZ.getUint8(QZ++),
+            GZ = fZ.getUint8(QZ++),
+            pZ = GZ >> 6 & 3,
+            yZ = GZ >> 5 & 1,
+            rZ = 31 & GZ,
+            NZ = fZ.getUint32(QZ, !1);
+          QZ += 4;
+          const gZ = ZZ.subarray(QZ, QZ + 6);
+          QZ += 6;
+          const IZ = fZ.getUint8(QZ++),
+            CZ = (15 & fZ.getUint8(QZ++)) << 8 | fZ.getUint8(QZ++),
+            KZ = 3 & fZ.getUint8(QZ++),
+            vZ = 3 & fZ.getUint8(QZ++),
+            uZ = 7 & fZ.getUint8(QZ++),
+            qZ = 7 & fZ.getUint8(QZ++),
+            zZ = fZ.getUint16(QZ, !1);
+          QZ += 2;
+          const hZ = fZ.getUint8(QZ++),
+            oZ = hZ >> 6 & 3,
+            nZ = hZ >> 3 & 7,
+            JZ = hZ >> 2 & 1,
+            cZ = 3 & hZ,
+            bZ = fZ.getUint8(QZ++),
+            AZ = [];
+          for (let sZ = 0; sZ < bZ; sZ++) {
+            const aZ = fZ.getUint8(QZ++),
+              sZ = aZ >> 7 & 1,
+              GZ = 63 & aZ,
+              pZ = fZ.getUint16(QZ, !1);
+            QZ += 2;
+            const yZ = [];
+            for (let rZ = 0; rZ < pZ; rZ++) {
+              const aZ = fZ.getUint16(QZ, !1);
+              QZ += 2, yZ.push(ZZ.subarray(QZ, QZ + aZ)), QZ += aZ
+            }
+            AZ.push({
+              arrayCompleteness: sZ,
+              nalUnitType: GZ,
+              nalUnits: yZ
+            })
+          }
+          return {
+            configurationVersion: aZ,
+            generalProfileSpace: pZ,
+            generalTierFlag: yZ,
+            generalProfileIdc: rZ,
+            generalProfileCompatibilityFlags: NZ,
+            generalConstraintIndicatorFlags: gZ,
+            generalLevelIdc: IZ,
+            minSpatialSegmentationIdc: CZ,
+            parallelismType: KZ,
+            chromaFormatIdc: vZ,
+            bitDepthLumaMinus8: uZ,
+            bitDepthChromaMinus8: qZ,
+            avgFrameRate: zZ,
+            constantFrameRate: oZ,
+            numTemporalLayers: nZ,
+            temporalIdNested: JZ,
+            lengthSizeMinusOne: cZ,
+            arrays: AZ
+          }
+        } catch (fZ) {
+          return GZ.b._error("Error deserializing HEVC Decoder Configuration Record:", fZ), null
+        }
+      };
+    var UZ;
+    ! function(ZZ) {
+      ZZ[ZZ.audAllowed = 0] = "audAllowed", ZZ[ZZ.beforeFirstVcl = 1] = "beforeFirstVcl", ZZ[ZZ.afterFirstVcl = 2] = "afterFirstVcl", ZZ[ZZ.eoBitstreamAllowed = 3] = "eoBitstreamAllowed", ZZ[ZZ.noMoreDataAllowed = 4] = "noMoreDataAllowed"
+    }(UZ || (UZ = {}));
+    const kZ = {
+        1: {
+          colourPrimaries: 5,
+          transferCharacteristics: 6,
+          matrixCoefficients: 5
+        },
+        2: {
+          colourPrimaries: 1,
+          transferCharacteristics: 1,
+          matrixCoefficients: 1
+        },
+        3: {
+          colourPrimaries: 6,
+          transferCharacteristics: 6,
+          matrixCoefficients: 6
+        },
+        4: {
+          colourPrimaries: 7,
+          transferCharacteristics: 7,
+          matrixCoefficients: 7
+        },
+        5: {
+          colourPrimaries: 9,
+          transferCharacteristics: 14,
+          matrixCoefficients: 9
+        },
+        7: {
+          colourPrimaries: 1,
+          transferCharacteristics: 13,
+          matrixCoefficients: 0
+        }
+      },
+      VZ = ZZ => {
+        const fZ = new gZ.e(ZZ);
+        if (2 !== fZ.readBits(2)) return null;
+        const QZ = fZ.readBits(1),
+          GZ = (fZ.readBits(1) << 1) + QZ;
+        3 === GZ && fZ.skipBits(1);
+        if (1 === fZ.readBits(1)) return null;
+        if (0 !== fZ.readBits(1)) return null;
+        fZ.skipBits(2);
+        if (4817730 !== fZ.readBits(24)) return null;
+        let pZ = 8;
+        if (GZ >= 2) {
+          pZ = fZ.readBits(1) ? 12 : 10
+        }
+        const yZ = fZ.readBits(3);
+        let rZ = 0,
+          NZ = 0;
+        if (7 !== yZ) {
+          if (NZ = fZ.readBits(1), 1 === GZ || 3 === GZ) {
+            const ZZ = fZ.readBits(1),
+              QZ = fZ.readBits(1);
+            rZ = ZZ || QZ ? ZZ && !QZ ? 2 : 1 : 3, fZ.skipBits(1)
+          } else rZ = 1
+        } else rZ = 3, NZ = 1;
+        const IZ = (fZ.readBits(16) + 1) * (fZ.readBits(16) + 1);
+        let CZ = (0, sZ.uc)(aZ.w).level;
+        for (const sZ of aZ.w)
+          if (IZ <= sZ.maxPictureSize) {
+            CZ = sZ.level;
+            break
+          } const KZ = kZ[yZ];
+        return {
+          profile: GZ,
+          level: CZ,
+          bitDepth: pZ,
+          chromaSubsampling: rZ,
+          videoFullRangeFlag: NZ,
+          colourPrimaries: KZ?.colourPrimaries ?? 2,
+          transferCharacteristics: KZ?.transferCharacteristics ?? 2,
+          matrixCoefficients: KZ?.matrixCoefficients ?? 2
+        }
+      },
+      DZ = function*(ZZ) {
+        const fZ = new gZ.e(ZZ),
+          QZ = () => {
+            let ZZ = 0;
+            for (let QZ = 0; QZ < 8; QZ++) {
+              const aZ = fZ.readAlignedByte();
+              if (ZZ += (127 & aZ) * 2 ** (7 * QZ), !(128 & aZ)) break;
+              if (7 === QZ && 128 & aZ) return null
+            }
+            return ZZ > 2 ** 32 - 1 ? null : ZZ
+          };
+        for (; fZ.getBitsLeft() >= 8;) {
+          fZ.skipBits(1);
+          const aZ = fZ.readBits(4),
+            GZ = fZ.readBits(1),
+            pZ = fZ.readBits(1);
+          let yZ;
+          if (fZ.skipBits(1), GZ && fZ.skipBits(8), pZ) {
+            const ZZ = QZ();
+            if (null === ZZ) return;
+            yZ = ZZ
+          } else yZ = Math.floor(fZ.getBitsLeft() / 8);
+          (0, sZ.V)(fZ.pos % 8 === 0), yield {
+            type: aZ,
+            data: ZZ.subarray(fZ.pos / 8, fZ.pos / 8 + yZ)
+          }, fZ.skipBits(8 * yZ)
+        }
+      },
+      YZ = ZZ => {
+        for (const {
+            type: fZ,
+            data: QZ
+          }
+          of DZ(ZZ)) {
+          if (1 !== fZ) continue;
+          const ZZ = new gZ.e(QZ),
+            aZ = ZZ.readBits(3),
+            sZ = (ZZ.readBits(1), ZZ.readBits(1));
+          let GZ = 0,
+            pZ = 0,
+            yZ = 0;
+          if (sZ) GZ = ZZ.readBits(5);
+          else {
+            let fZ = 0;
+            if (ZZ.readBits(1)) {
+              ZZ.skipBits(32), ZZ.skipBits(32);
+              if (ZZ.readBits(1)) {
+                let fZ = 0;
+                for (; fZ < 32 && !ZZ.readBits(1);) fZ++;
+                fZ < 32 && ZZ.skipBits(fZ)
+              }
+              fZ = ZZ.readBits(1), fZ && (yZ = ZZ.readBits(5), ZZ.skipBits(32), ZZ.skipBits(5), ZZ.skipBits(5))
+            }
+            const QZ = ZZ.readBits(1),
+              aZ = ZZ.readBits(5);
+            for (let sZ = 0; sZ <= aZ; sZ++) {
+              ZZ.skipBits(12);
+              const aZ = ZZ.readBits(5);
+              if (0 === sZ && (GZ = aZ), aZ > 7) {
+                const fZ = ZZ.readBits(1);
+                0 === sZ && (pZ = fZ)
+              }
+              if (fZ) {
+                if (ZZ.readBits(1)) {
+                  const fZ = yZ + 1;
+                  ZZ.skipBits(fZ), ZZ.skipBits(fZ), ZZ.skipBits(1)
+                }
+              }
+              if (QZ) {
+                ZZ.readBits(1) && ZZ.skipBits(4)
+              }
+            }
+          }
+          const rZ = ZZ.readBits(4),
+            NZ = ZZ.readBits(4),
+            IZ = rZ + 1;
+          ZZ.skipBits(IZ);
+          const CZ = NZ + 1;
+          ZZ.skipBits(CZ);
+          let KZ = 0;
+          if (KZ = sZ ? 0 : ZZ.readBits(1), KZ && (ZZ.skipBits(4), ZZ.skipBits(3)), ZZ.skipBits(1), ZZ.skipBits(1), ZZ.skipBits(1), !sZ) {
+            ZZ.skipBits(1), ZZ.skipBits(1), ZZ.skipBits(1), ZZ.skipBits(1);
+            const fZ = ZZ.readBits(1);
+            fZ && (ZZ.skipBits(1), ZZ.skipBits(1));
+            let QZ = 0;
+            if (QZ = ZZ.readBits(1) ? 2 : ZZ.readBits(1), QZ > 0) {
+              ZZ.readBits(1) || ZZ.skipBits(1)
+            }
+            fZ && ZZ.skipBits(3)
+          }
+          ZZ.skipBits(1), ZZ.skipBits(1), ZZ.skipBits(1);
+          const vZ = ZZ.readBits(1);
+          let uZ = 8;
+          if (2 === aZ && vZ) {
+            uZ = ZZ.readBits(1) ? 12 : 10
+          } else aZ <= 2 && (uZ = vZ ? 10 : 8);
+          let qZ = 0;
+          1 !== aZ && (qZ = ZZ.readBits(1));
+          let zZ = 2,
+            hZ = 2,
+            oZ = 2;
+          ZZ.readBits(1) && (zZ = ZZ.readBits(8), hZ = ZZ.readBits(8), oZ = ZZ.readBits(8));
+          let nZ = 0,
+            JZ = 1,
+            cZ = 1,
+            bZ = 0;
+          return qZ ? nZ = ZZ.readBits(1) : 1 === zZ && 13 === hZ && 0 === oZ ? (nZ = 1, JZ = 0, cZ = 0) : (nZ = ZZ.readBits(1), 0 === aZ ? (JZ = 1, cZ = 1) : 1 === aZ ? (JZ = 0, cZ = 0) : 12 === uZ ? (JZ = ZZ.readBits(1), cZ = JZ ? ZZ.readBits(1) : 0) : (JZ = 1, cZ = 0), JZ && cZ && (bZ = ZZ.readBits(2))), {
+            profile: aZ,
+            level: GZ,
+            tier: pZ,
+            bitDepth: uZ,
+            monochrome: qZ,
+            chromaSubsamplingX: JZ,
+            chromaSubsamplingY: cZ,
+            chromaSamplePosition: bZ,
+            videoFullRangeFlag: nZ,
+            colourPrimaries: zZ,
+            transferCharacteristics: hZ,
+            matrixCoefficients: oZ
+          }
+        }
+        return null
+      },
+      OZ = ZZ => 2 !== ZZ.colourPrimaries || 2 !== ZZ.transferCharacteristics || 2 !== ZZ.matrixCoefficients,
+      FZ = ZZ => {
+        const fZ = (0, sZ.xd)(ZZ),
+          QZ = fZ.getUint8(9),
+          aZ = fZ.getUint16(10, !0),
+          GZ = fZ.getUint32(12, !0),
+          pZ = fZ.getInt16(16, !0),
+          yZ = fZ.getUint8(18);
+        let rZ = null;
+        return yZ && (rZ = ZZ.subarray(19, 21 + QZ)), {
+          outputChannelCount: QZ,
+          preSkip: aZ,
+          inputSampleRate: GZ,
+          outputGain: pZ,
+          channelMappingFamily: yZ,
+          channelMappingTable: rZ
+        }
+      },
+      TZ = [480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960],
+      RZ = ZZ => {
+        const fZ = ZZ[0] >> 3,
+          QZ = 3 & ZZ[0];
+        let aZ;
+        return aZ = 0 === QZ ? 1 : 1 === QZ || 2 === QZ ? 2 : 63 & ZZ[1], {
+          durationInSamples: TZ[fZ] * aZ
+        }
+      },
+      mZ = ZZ => {
+        if (ZZ.length < 7) throw new Error("Setup header is too short.");
+        if (5 !== ZZ[0]) throw new Error("Wrong packet type in Setup header.");
+        if ("vorbis" !== String.fromCharCode(...ZZ.slice(1, 7))) throw new Error("Invalid packet signature in Setup header.");
+        const fZ = ZZ.length,
+          QZ = new Uint8Array(fZ);
+        for (let gZ = 0; gZ < fZ; gZ++) QZ[gZ] = ZZ[fZ - 1 - gZ];
+        const aZ = new gZ.e(QZ);
+        let sZ = 0;
+        for (; aZ.getBitsLeft() > 97;)
+          if (1 === aZ.readBits(1)) {
+            sZ = aZ.pos;
+            break
+          } if (0 === sZ) throw new Error("Invalid Setup header: framing bit not found.");
+        let GZ = 0,
+          pZ = !1,
+          yZ = 0;
+        for (; aZ.getBitsLeft() >= 97;) {
+          const ZZ = aZ.pos,
+            fZ = aZ.readBits(8),
+            QZ = aZ.readBits(16),
+            sZ = aZ.readBits(16);
+          if (fZ > 63 || 0 !== QZ || 0 !== sZ) {
+            aZ.pos = ZZ;
+            break
+          }
+          if (aZ.skipBits(1), GZ++, GZ > 64) break;
+          aZ.clone().readBits(6) + 1 === GZ && (pZ = !0, yZ = GZ)
+        }
+        if (!pZ) throw new Error("Invalid Setup header: mode header not found.");
+        if (yZ > 63) throw new Error(`Unsupported mode count: ${yZ}.`);
+        const rZ = yZ;
+        aZ.pos = 0, aZ.skipBits(sZ);
+        const NZ = Array(rZ).fill(0);
+        for (let gZ = rZ - 1; gZ >= 0; gZ--) aZ.skipBits(40), NZ[gZ] = aZ.readBits(1);
+        return {
+          modeBlockflags: NZ
+        }
+      },
+      lZ = (ZZ, fZ, QZ) => {
+        switch (ZZ) {
+          case "avc":
+            for (const ZZ of ((ZZ, fZ) => {
+                if (fZ.description) {
+                  const QZ = 3 & (0, sZ.yd)(fZ.description)[4];
+                  return KZ(ZZ, QZ + 1)
+                }
+                return CZ(ZZ)
+              })(QZ, fZ)) {
+              const fZ = QZ[ZZ.offset],
+                aZ = vZ(fZ);
+              if (aZ >= rZ.NON_IDR_SLICE && aZ <= rZ.SLICE_DPC) return "delta";
+              if (aZ === rZ.IDR) return "key";
+              if (aZ === rZ.SEI && !(0, sZ.Rb)()) {
+                const fZ = QZ.subarray(ZZ.offset, ZZ.offset + ZZ.length),
+                  aZ = uZ(fZ);
+                let GZ = 1;
+                do {
+                  let ZZ = 0;
+                  for (;;) {
+                    const fZ = aZ[GZ++];
+                    if (void 0 === fZ) break;
+                    if (ZZ += fZ, fZ < 255) break
+                  }
+                  let fZ = 0;
+                  for (;;) {
+                    const ZZ = aZ[GZ++];
+                    if (void 0 === ZZ) break;
+                    if (fZ += ZZ, ZZ < 255) break
+                  }
+                  if (ZZ === 6) {
+                    const ZZ = new gZ.e(aZ);
+                    ZZ.pos = 8 * GZ;
+                    const fZ = (0, sZ.Pc)(ZZ),
+                      QZ = ZZ.readBits(1);
+                    if (0 === fZ && 1 === QZ) return "key"
+                  }
+                  GZ += fZ
+                } while (GZ < aZ.length - 1)
+              }
+            }
+            return "delta";
+          case "hevc":
+            for (const ZZ of WZ(QZ, fZ)) {
+              const fZ = SZ(QZ[ZZ.offset]);
+              if (fZ < NZ.BLA_W_LP) return "delta";
+              if (fZ <= NZ.RSV_IRAP_VCL23) return "key"
+            }
+            return "delta";
+          case "vp8":
+            return 0 === (1 & QZ[0]) ? "key" : "delta";
+          case "vp9": {
+            const ZZ = new gZ.e(QZ);
+            if (2 !== ZZ.readBits(2)) return null;
+            const fZ = ZZ.readBits(1);
+            3 === (ZZ.readBits(1) << 1) + fZ && ZZ.skipBits(1);
+            if (ZZ.readBits(1)) return null;
+            return 0 === ZZ.readBits(1) ? "key" : "delta"
+          }
+          case "av1": {
+            let ZZ = !1;
+            for (const {
+                type: fZ,
+                data: aZ
+              }
+              of DZ(QZ))
+              if (1 === fZ) {
+                const fZ = new gZ.e(aZ);
+                fZ.skipBits(4), ZZ = !!fZ.readBits(1)
+              } else if (3 === fZ || 6 === fZ || 7 === fZ) {
+              if (ZZ) return "key";
+              const fZ = new gZ.e(aZ);
+              if (fZ.readBits(1)) return null;
+              return 0 === fZ.readBits(2) ? "key" : "delta"
+            }
+            return null
+          }
+          case "prores":
+            return "key";
+          default:
+            (0, sZ.U)(ZZ), (0, sZ.V)(!1)
+        }
+      };
+    var xZ;
+    ! function(ZZ) {
+      ZZ[ZZ.STREAMINFO = 0] = "STREAMINFO", ZZ[ZZ.VORBIS_COMMENT = 4] = "VORBIS_COMMENT", ZZ[ZZ.PICTURE = 6] = "PICTURE"
+    }(xZ || (xZ = {}));
+    const wZ = (ZZ, fZ, QZ) => {
+        const aZ = [ZZ],
+          GZ = sZ.td.encode(IZ.c);
+        let pZ = new Uint8Array(4 + GZ.length),
+          yZ = new DataView(pZ.buffer);
+        yZ.setUint32(0, GZ.length, !0), pZ.set(GZ, 4), aZ.push(pZ);
+        const rZ = [],
+          NZ = (ZZ, fZ) => {
+            const QZ = `${ZZ}=${fZ}`,
+              GZ = sZ.td.encode(QZ);
+            pZ = new Uint8Array(4 + GZ.length), yZ = new DataView(pZ.buffer), yZ.setUint32(0, GZ.length, !0), pZ.set(GZ, 4), aZ.push(pZ), rZ.push(ZZ)
+          };
+        for (const {
+            key: IZ,
+            value: uZ
+          }
+          of(0, sZ.tc)(fZ)) switch (IZ) {
+          case "title":
+            NZ("TITLE", uZ);
+            break;
+          case "description":
+            NZ("DESCRIPTION", uZ);
+            break;
+          case "artist":
+            NZ("ARTIST", uZ);
+            break;
+          case "album":
+            NZ("ALBUM", uZ);
+            break;
+          case "albumArtist":
+            NZ("ALBUMARTIST", uZ);
+            break;
+          case "genre":
+            NZ("GENRE", uZ);
+            break;
+          case "date":
+            NZ("DATE", uZ.toISOString().slice(0, 10));
+            break;
+          case "comment":
+            NZ("COMMENT", uZ);
+            break;
+          case "lyrics":
+            NZ("LYRICS", uZ);
+            break;
+          case "trackNumber":
+            NZ("TRACKNUMBER", uZ.toString());
+            break;
+          case "tracksTotal":
+            NZ("TRACKTOTAL", uZ.toString());
+            break;
+          case "discNumber":
+            NZ("DISCNUMBER", uZ.toString());
+            break;
+          case "discsTotal":
+            NZ("DISCTOTAL", uZ.toString());
+            break;
+          case "beatsPerMinute":
+            NZ("BPM", uZ.toString());
+            break;
+          case "images":
+            if (!QZ) break;
+            for (const ZZ of uZ) {
+              const fZ = "coverFront" === ZZ.kind ? 3 : "coverBack" === ZZ.kind ? 4 : 0,
+                QZ = new Uint8Array(ZZ.mimeType.length);
+              for (let sZ = 0; sZ < ZZ.mimeType.length; sZ++) QZ[sZ] = ZZ.mimeType.charCodeAt(sZ);
+              const aZ = sZ.td.encode(ZZ.description ?? ""),
+                GZ = new Uint8Array(8 + QZ.length + 4 + aZ.length + 16 + 4 + ZZ.data.length),
+                pZ = (0, sZ.xd)(GZ);
+              pZ.setUint32(0, fZ, !1), pZ.setUint32(4, QZ.length, !1), GZ.set(QZ, 8), pZ.setUint32(8 + QZ.length, aZ.length, !1), GZ.set(aZ, 12 + QZ.length), pZ.setUint32(28 + QZ.length + aZ.length, ZZ.data.length, !1), GZ.set(ZZ.data, 32 + QZ.length + aZ.length);
+              NZ("METADATA_BLOCK_PICTURE", (0, sZ._)(GZ))
+            }
+            break;
+          case "raw":
+            break;
+          default:
+            (0, sZ.U)(IZ)
+        }
+        if (fZ.raw)
+          for (const sZ in fZ.raw) {
+            const ZZ = fZ.raw[sZ] ?? fZ.raw[sZ.toLowerCase()];
+            if ("vendor" !== sZ && null != ZZ && !rZ.includes(sZ))
+              if ("string" === typeof ZZ) NZ(sZ, ZZ);
+              else if (Array.isArray(ZZ)) {
+              if (ZZ.every((ZZ => "string" === typeof ZZ)))
+                for (const fZ of ZZ) NZ(sZ, fZ)
+            }
+          }
+        const gZ = new Uint8Array(4);
+        (0, sZ.xd)(gZ).setUint32(0, rZ.length, !0), aZ.splice(2, 0, gZ);
+        const CZ = aZ.reduce(((ZZ, fZ) => ZZ + fZ.length), 0),
+          KZ = new Uint8Array(CZ);
+        let vZ = 0;
+        for (const sZ of aZ) KZ.set(sZ, vZ), vZ += sZ.length;
+        return KZ
+      },
+      jZ = ZZ => {
+        if (ZZ.length < 7) return null;
+        if (11 !== ZZ[0] || 119 !== ZZ[1]) return null;
+        const fZ = new gZ.e(ZZ);
+        fZ.skipBits(16), fZ.skipBits(16);
+        const QZ = fZ.readBits(2);
+        if (3 === QZ) return null;
+        const aZ = fZ.readBits(6),
+          sZ = fZ.readBits(5);
+        if (sZ > 8) return null;
+        const GZ = fZ.readBits(3),
+          pZ = fZ.readBits(3);
+        0 !== (1 & pZ) && 1 !== pZ && fZ.skipBits(2), 0 !== (4 & pZ) && fZ.skipBits(2), 2 === pZ && fZ.skipBits(2);
+        return {
+          fscod: QZ,
+          bsid: sZ,
+          bsmod: GZ,
+          acmod: pZ,
+          lfeon: fZ.readBits(1),
+          bitRateCode: Math.floor(aZ / 2)
+        }
+      },
+      BZ = new Uint8Array([5, 4, 65, 67, 45, 51]),
+      Zf = new Uint8Array([5, 4, 69, 65, 67, 51]),
+      ff = [1, 2, 3, 6],
+      Qf = ZZ => {
+        if (ZZ.length < 6) return null;
+        if (11 !== ZZ[0] || 119 !== ZZ[1]) return null;
+        const fZ = new gZ.e(ZZ);
+        fZ.skipBits(16);
+        const QZ = fZ.readBits(2);
+        if (fZ.skipBits(3), 0 !== QZ && 2 !== QZ) return null;
+        const aZ = fZ.readBits(11),
+          sZ = fZ.readBits(2);
+        let GZ, rZ = 0;
+        3 === sZ ? (rZ = fZ.readBits(2), GZ = 3) : GZ = fZ.readBits(2);
+        const NZ = fZ.readBits(3),
+          IZ = fZ.readBits(1),
+          CZ = fZ.readBits(5);
+        if (CZ < 11 || CZ > 16) return null;
+        const KZ = ff[GZ];
+        let vZ;
+        vZ = sZ < 3 ? pZ[sZ] / 1e3 : yZ[rZ] / 1e3;
+        return {
+          dataRate: Math.round((aZ + 1) * vZ / (16 * KZ)),
+          substreams: [{
+            fscod: sZ,
+            fscod2: rZ,
+            bsid: CZ,
+            bsmod: 0,
+            acmod: NZ,
+            lfeon: IZ,
+            numDepSub: 0,
+            chanLoc: 0
+          }]
+        }
+      },
+      af = [0, 8e3, 16e3, 32e3, 0, 0, 11025, 22050, 44100, 0, 0, 12e3, 24e3, 48e3, 96e3, 192e3],
+      sf = [32e3, 56e3, 64e3, 96e3, 112e3, 128e3, 192e3, 224e3, 256e3, 32e4, 384e3, 448e3, 512e3, 576e3, 64e4, 768e3, 96e4, 1024e3, 1152e3, 128e4, 1344e3, 1408e3, 1411200, 1472e3, 1536e3, 192e4, 2048e3, 3072e3, 384e4, 0, 0, 0],
+      Gf = [16, 16, 20, 20, 0, 24, 24, 0],
+      pf = [1, 2, 2, 2, 2, 3, 3, 4, 4, 5, 6, 6, 6, 7, 8, 8],
+      yf = [1, 2, 2, 2, 2, 3, 18, 19, 6, 7, 518, 323, 83, 519, 582, 535],
+      rf = [32e3, 44100, 48e3, 0],
+      Nf = [8e3, 16e3, 32e3, 64e3, 128e3, 22050, 44100, 88200, 176400, 352800, 12e3, 24e3, 48e3, 96e3, 192e3, 384e3],
+      gf = [512, 1024, 2048, 4096],
+      If = ZZ => {
+        const fZ = Cf(ZZ),
+          QZ = (0, sZ.xd)(ZZ);
+        let aZ = fZ ? 4 * Math.ceil(fZ.frameSize / 4) : 0,
+          GZ = null;
+        for (; aZ + 4 <= ZZ.length && 1683496997 === QZ.getUint32(aZ);) {
+          const fZ = Kf(ZZ.subarray(aZ));
+          if (!fZ) break;
+          GZ ??= fZ, aZ += fZ.frameSize
+        }
+        if (fZ) return {
+          frameSize: GZ ? aZ : fZ.frameSize,
+          sampleRate: fZ.sampleRate,
+          numberOfChannels: fZ.numberOfChannels,
+          sampleCount: fZ.sampleCount,
+          channelLayout: fZ.channelLayout,
+          pcmResolution: fZ.pcmResolution,
+          bitRate: fZ.bitRate,
+          core: fZ,
+          hasExtensions: null !== GZ
+        };
+        if (!GZ?.asset) return null;
+        const {
+          asset: pZ
+        } = GZ;
+        return {
+          frameSize: aZ,
+          sampleRate: pZ.sampleRate,
+          numberOfChannels: pZ.numberOfChannels,
+          sampleCount: pZ.sampleCount,
+          channelLayout: pZ.channelLayout,
+          pcmResolution: pZ.pcmResolution,
+          bitRate: 0,
+          core: null,
+          hasExtensions: !0
+        }
+      },
+      Cf = ZZ => {
+        if (ZZ.length < 18) return null;
+        if (127 !== ZZ[0] || 254 !== ZZ[1] || 128 !== ZZ[2] || 1 !== ZZ[3]) return null;
+        const fZ = new gZ.e(ZZ);
+        if (fZ.skipBits(32), fZ.skipBits(1), 31 !== fZ.readBits(5)) return null;
+        const QZ = fZ.readBits(1),
+          aZ = fZ.readBits(7) + 1;
+        if (aZ % 8 !== 0) return null;
+        const sZ = fZ.readBits(14) + 1;
+        if (sZ < 96) return null;
+        const GZ = fZ.readBits(6);
+        if (GZ >= pf.length) return null;
+        const pZ = af[fZ.readBits(4)];
+        if (0 === pZ) return null;
+        const yZ = sf[fZ.readBits(5)];
+        if (0 !== fZ.readBits(1)) return null;
+        fZ.skipBits(4), fZ.skipBits(5);
+        const rZ = fZ.readBits(2);
+        if (3 === rZ) return null;
+        fZ.skipBits(1), QZ && fZ.skipBits(16), fZ.skipBits(7);
+        const NZ = Gf[fZ.readBits(3)];
+        if (0 === NZ) return null;
+        const IZ = 0 !== rZ;
+        return {
+          frameSize: sZ,
+          sampleRate: pZ,
+          numberOfChannels: pf[GZ] + (IZ ? 1 : 0),
+          sampleCount: 32 * aZ,
+          channelLayout: yf[GZ] | (IZ ? 8 : 0),
+          amode: GZ,
+          lfePresent: IZ,
+          bitRate: yZ,
+          pcmResolution: NZ
+        }
+      },
+      Kf = ZZ => {
+        if (ZZ.length < 10) return null;
+        if (100 !== ZZ[0] || 88 !== ZZ[1] || 32 !== ZZ[2] || 37 !== ZZ[3]) return null;
+        const fZ = new gZ.e(ZZ);
+        fZ.skipBits(32), fZ.skipBits(8);
+        const QZ = fZ.readBits(2),
+          aZ = fZ.readBits(1),
+          GZ = 8 + 4 * aZ,
+          pZ = 16 + 4 * aZ;
+        fZ.skipBits(GZ);
+        const yZ = fZ.readBits(pZ) + 1,
+          rZ = {
+            frameSize: yZ,
+            asset: null
+          };
+        if (!fZ.readBits(1)) return rZ;
+        const NZ = rf[fZ.readBits(2)],
+          IZ = 512 * (fZ.readBits(3) + 1);
+        fZ.readBits(1) && fZ.skipBits(36);
+        const CZ = fZ.readBits(3) + 1,
+          KZ = fZ.readBits(3) + 1,
+          vZ = [];
+        for (let sZ = 0; sZ < CZ; sZ++) vZ.push(fZ.readBits(QZ + 1));
+        for (const gZ of vZ) fZ.skipBits(8 * (0, sZ.Lc)(gZ));
+        if (fZ.readBits(1)) {
+          fZ.skipBits(2);
+          const ZZ = fZ.readBits(2) + 1 << 2,
+            QZ = fZ.readBits(2) + 1;
+          fZ.skipBits(QZ * ZZ)
+        }
+        for (let sZ = 0; sZ < KZ; sZ++) fZ.skipBits(pZ);
+        fZ.skipBits(9), fZ.skipBits(3), fZ.readBits(1) && fZ.skipBits(4), fZ.readBits(1) && fZ.skipBits(24), fZ.readBits(1) && fZ.skipBits(8 * (fZ.readBits(10) + 1));
+        const uZ = fZ.readBits(5) + 1,
+          qZ = Nf[fZ.readBits(4)],
+          zZ = fZ.readBits(8) + 1;
+        let hZ = 0;
+        if (fZ.readBits(1) && (zZ > 2 && fZ.skipBits(1), zZ > 6 && fZ.skipBits(1), fZ.readBits(1))) {
+          const ZZ = fZ.readBits(2) + 1 << 2;
+          hZ = fZ.readBits(ZZ)
+        }
+        return 0 === NZ || fZ.getBitsLeft() < 0 ? rZ : {
+          frameSize: yZ,
+          asset: {
+            sampleRate: qZ,
+            numberOfChannels: zZ,
+            sampleCount: Math.round(IZ * qZ / NZ),
+            channelLayout: hZ,
+            pcmResolution: uZ
+          }
+        }
+      },
+      vf = ZZ => {
+        const fZ = new Uint8Array(20),
+          QZ = (0, sZ.xd)(fZ);
+        QZ.setUint32(0, ZZ.sampleRate), QZ.setUint32(4, ZZ.bitRate), QZ.setUint32(8, ZZ.bitRate), fZ[12] = ZZ.pcmResolution;
+        const aZ = ZZ.core && !ZZ.hasExtensions ? 1 : 0,
+          GZ = new gZ.e(fZ);
+        return GZ.seekToByte(13), GZ.writeBits(2, Math.max(gf.indexOf(ZZ.sampleCount), 0)), GZ.writeBits(5, aZ), GZ.writeBits(1, ZZ.core?.lfePresent ? 1 : 0), GZ.writeBits(6, ZZ.core?.amode ?? 0), GZ.writeBits(14, ZZ.core ? ZZ.core.frameSize - 1 : 0), GZ.writeBits(1, 0), GZ.writeBits(3, 0), GZ.writeBits(16, ZZ.channelLayout), GZ.writeBits(1, 0), GZ.writeBits(1, 0), GZ.writeBits(1, 0), GZ.writeBits(5, 0), fZ
+      }
+  },
+  43452: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      D: () => cZ,
+      F: () => JZ,
+      J: () => nZ,
+      K: () => MZ,
+      M: () => eZ,
+      N: () => LZ,
+      O: () => SZ,
+      S: () => UZ,
+      T: () => kZ,
+      U: () => HZ,
+      e: () => rZ,
+      h: () => gZ,
+      i: () => yZ,
+      j: () => AZ,
+      n: () => pZ,
+      r: () => NZ,
+      v: () => GZ,
+      w: () => CZ,
+      y: () => bZ,
+      z: () => oZ
+    });
+    var aZ = QZ(43460),
+      sZ = QZ(43415);
+    const GZ = ["avc", "hevc", "vp9", "av1", "vp8", "prores"],
+      pZ = ["pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", "pcm-u8", "pcm-s8", "ulaw", "alaw"],
+      yZ = ["aac", "opus", "mp3", "vorbis", "flac", "ac3", "eac3", "dts"],
+      rZ = [...yZ, ...pZ],
+      NZ = ["webvtt"],
+      gZ = [{
+        maxMacroblocks: 99,
+        maxBitrate: 64e3,
+        maxDpbMbs: 396,
+        level: 10
+      }, {
+        maxMacroblocks: 396,
+        maxBitrate: 192e3,
+        maxDpbMbs: 900,
+        level: 11
+      }, {
+        maxMacroblocks: 396,
+        maxBitrate: 384e3,
+        maxDpbMbs: 2376,
+        level: 12
+      }, {
+        maxMacroblocks: 396,
+        maxBitrate: 768e3,
+        maxDpbMbs: 2376,
+        level: 13
+      }, {
+        maxMacroblocks: 396,
+        maxBitrate: 2e6,
+        maxDpbMbs: 2376,
+        level: 20
+      }, {
+        maxMacroblocks: 792,
+        maxBitrate: 4e6,
+        maxDpbMbs: 4752,
+        level: 21
+      }, {
+        maxMacroblocks: 1620,
+        maxBitrate: 4e6,
+        maxDpbMbs: 8100,
+        level: 22
+      }, {
+        maxMacroblocks: 1620,
+        maxBitrate: 1e7,
+        maxDpbMbs: 8100,
+        level: 30
+      }, {
+        maxMacroblocks: 3600,
+        maxBitrate: 14e6,
+        maxDpbMbs: 18e3,
+        level: 31
+      }, {
+        maxMacroblocks: 5120,
+        maxBitrate: 2e7,
+        maxDpbMbs: 20480,
+        level: 32
+      }, {
+        maxMacroblocks: 8192,
+        maxBitrate: 2e7,
+        maxDpbMbs: 32768,
+        level: 40
+      }, {
+        maxMacroblocks: 8192,
+        maxBitrate: 5e7,
+        maxDpbMbs: 32768,
+        level: 41
+      }, {
+        maxMacroblocks: 8704,
+        maxBitrate: 5e7,
+        maxDpbMbs: 34816,
+        level: 42
+      }, {
+        maxMacroblocks: 22080,
+        maxBitrate: 135e6,
+        maxDpbMbs: 110400,
+        level: 50
+      }, {
+        maxMacroblocks: 36864,
+        maxBitrate: 24e7,
+        maxDpbMbs: 184320,
+        level: 51
+      }, {
+        maxMacroblocks: 36864,
+        maxBitrate: 24e7,
+        maxDpbMbs: 184320,
+        level: 52
+      }, {
+        maxMacroblocks: 139264,
+        maxBitrate: 24e7,
+        maxDpbMbs: 696320,
+        level: 60
+      }, {
+        maxMacroblocks: 139264,
+        maxBitrate: 48e7,
+        maxDpbMbs: 696320,
+        level: 61
+      }, {
+        maxMacroblocks: 139264,
+        maxBitrate: 8e8,
+        maxDpbMbs: 696320,
+        level: 62
+      }],
+      IZ = [{
+        maxPictureSize: 36864,
+        maxBitrate: 128e3,
+        tier: "L",
+        level: 30
+      }, {
+        maxPictureSize: 122880,
+        maxBitrate: 15e5,
+        tier: "L",
+        level: 60
+      }, {
+        maxPictureSize: 245760,
+        maxBitrate: 3e6,
+        tier: "L",
+        level: 63
+      }, {
+        maxPictureSize: 552960,
+        maxBitrate: 6e6,
+        tier: "L",
+        level: 90
+      }, {
+        maxPictureSize: 983040,
+        maxBitrate: 1e7,
+        tier: "L",
+        level: 93
+      }, {
+        maxPictureSize: 2228224,
+        maxBitrate: 12e6,
+        tier: "L",
+        level: 120
+      }, {
+        maxPictureSize: 2228224,
+        maxBitrate: 3e7,
+        tier: "H",
+        level: 120
+      }, {
+        maxPictureSize: 2228224,
+        maxBitrate: 2e7,
+        tier: "L",
+        level: 123
+      }, {
+        maxPictureSize: 2228224,
+        maxBitrate: 5e7,
+        tier: "H",
+        level: 123
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 25e6,
+        tier: "L",
+        level: 150
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 1e8,
+        tier: "H",
+        level: 150
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 4e7,
+        tier: "L",
+        level: 153
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 16e7,
+        tier: "H",
+        level: 153
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 6e7,
+        tier: "L",
+        level: 156
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 24e7,
+        tier: "H",
+        level: 156
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 6e7,
+        tier: "L",
+        level: 180
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 24e7,
+        tier: "H",
+        level: 180
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 12e7,
+        tier: "L",
+        level: 183
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 48e7,
+        tier: "H",
+        level: 183
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 24e7,
+        tier: "L",
+        level: 186
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 8e8,
+        tier: "H",
+        level: 186
+      }],
+      CZ = [{
+        maxPictureSize: 36864,
+        maxBitrate: 2e5,
+        level: 10
+      }, {
+        maxPictureSize: 73728,
+        maxBitrate: 8e5,
+        level: 11
+      }, {
+        maxPictureSize: 122880,
+        maxBitrate: 18e5,
+        level: 20
+      }, {
+        maxPictureSize: 245760,
+        maxBitrate: 36e5,
+        level: 21
+      }, {
+        maxPictureSize: 552960,
+        maxBitrate: 72e5,
+        level: 30
+      }, {
+        maxPictureSize: 983040,
+        maxBitrate: 12e6,
+        level: 31
+      }, {
+        maxPictureSize: 2228224,
+        maxBitrate: 18e6,
+        level: 40
+      }, {
+        maxPictureSize: 2228224,
+        maxBitrate: 3e7,
+        level: 41
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 6e7,
+        level: 50
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 12e7,
+        level: 51
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 18e7,
+        level: 52
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 18e7,
+        level: 60
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 24e7,
+        level: 61
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 48e7,
+        level: 62
+      }],
+      KZ = [{
+        maxPictureSize: 147456,
+        maxBitrate: 15e5,
+        tier: "M",
+        level: 0
+      }, {
+        maxPictureSize: 278784,
+        maxBitrate: 3e6,
+        tier: "M",
+        level: 1
+      }, {
+        maxPictureSize: 665856,
+        maxBitrate: 6e6,
+        tier: "M",
+        level: 4
+      }, {
+        maxPictureSize: 1065024,
+        maxBitrate: 1e7,
+        tier: "M",
+        level: 5
+      }, {
+        maxPictureSize: 2359296,
+        maxBitrate: 12e6,
+        tier: "M",
+        level: 8
+      }, {
+        maxPictureSize: 2359296,
+        maxBitrate: 3e7,
+        tier: "H",
+        level: 8
+      }, {
+        maxPictureSize: 2359296,
+        maxBitrate: 2e7,
+        tier: "M",
+        level: 9
+      }, {
+        maxPictureSize: 2359296,
+        maxBitrate: 5e7,
+        tier: "H",
+        level: 9
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 3e7,
+        tier: "M",
+        level: 12
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 1e8,
+        tier: "H",
+        level: 12
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 4e7,
+        tier: "M",
+        level: 13
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 16e7,
+        tier: "H",
+        level: 13
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 6e7,
+        tier: "M",
+        level: 14
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 24e7,
+        tier: "H",
+        level: 14
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 6e7,
+        tier: "M",
+        level: 15
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 24e7,
+        tier: "H",
+        level: 15
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 6e7,
+        tier: "M",
+        level: 16
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 24e7,
+        tier: "H",
+        level: 16
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 1e8,
+        tier: "M",
+        level: 17
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 48e7,
+        tier: "H",
+        level: 17
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 16e7,
+        tier: "M",
+        level: 18
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 8e8,
+        tier: "H",
+        level: 18
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 16e7,
+        tier: "M",
+        level: 19
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 8e8,
+        tier: "H",
+        level: 19
+      }],
+      vZ = ".01.01.01.01.00",
+      uZ = ".0.110.01.01.01.0",
+      qZ = ["ap4x", "ap4h", "apch", "apcn", "apcs", "apco"],
+      zZ = ["dtsc", "dtsh", "dtsl", "dtse"],
+      hZ = [{
+        fourCc: "apco",
+        bitrate: 45e6,
+        alpha: !1
+      }, {
+        fourCc: "apcs",
+        bitrate: 102e6,
+        alpha: !1
+      }, {
+        fourCc: "apcn",
+        bitrate: 147e6,
+        alpha: !1
+      }, {
+        fourCc: "apch",
+        bitrate: 22e7,
+        alpha: !1
+      }, {
+        fourCc: "ap4h",
+        bitrate: 33e7,
+        alpha: !0
+      }, {
+        fourCc: "ap4x",
+        bitrate: 5e8,
+        alpha: !0
+      }],
+      oZ = (ZZ, fZ, QZ, aZ, GZ) => {
+        if ("avc" === ZZ) {
+          const ZZ = 100,
+            GZ = Math.ceil(fZ / 16) * Math.ceil(QZ / 16),
+            pZ = gZ.find((ZZ => GZ <= ZZ.maxMacroblocks && aZ <= ZZ.maxBitrate)) ?? (0, sZ.uc)(gZ),
+            yZ = pZ ? pZ.level : 0;
+          return `avc1.${ZZ.toString(16).padStart(2,"0")}${"00"}${yZ.toString(16).padStart(2,"0")}`
+        }
+        if ("hevc" === ZZ) {
+          const ZZ = "",
+            GZ = 1,
+            pZ = "6",
+            yZ = fZ * QZ,
+            rZ = IZ.find((ZZ => yZ <= ZZ.maxPictureSize && aZ <= ZZ.maxBitrate)) ?? (0, sZ.uc)(IZ),
+            NZ = "B0";
+          return `hev1.${ZZ}${GZ}.${pZ}.${rZ.tier}${rZ.level}.${NZ}`
+        }
+        if ("vp8" === ZZ) return "vp8";
+        if ("vp9" === ZZ) {
+          const ZZ = fZ * QZ,
+            GZ = "08";
+          return `vp09.${"00"}.${(CZ.find((fZ=>ZZ<=fZ.maxPictureSize&&aZ<=fZ.maxBitrate))??(0,sZ.uc)(CZ)).level.toString().padStart(2,"0")}.${GZ}`
+        }
+        if ("av1" === ZZ) {
+          const ZZ = 0,
+            GZ = fZ * QZ,
+            pZ = KZ.find((ZZ => GZ <= ZZ.maxPictureSize && aZ <= ZZ.maxBitrate)) ?? (0, sZ.uc)(KZ),
+            yZ = "08";
+          return `av01.${ZZ}.${pZ.level.toString().padStart(2,"0")}${pZ.tier}.${yZ}`
+        }
+        if ("prores" === ZZ) {
+          const ZZ = 2073600,
+            sZ = Math.pow(fZ * QZ / ZZ, .95),
+            pZ = hZ.filter((ZZ => ZZ.alpha === GZ));
+          let yZ = pZ[0].fourCc,
+            rZ = 1 / 0;
+          for (const {
+              fourCc: fZ,
+              bitrate: QZ
+            }
+            of pZ) {
+            const ZZ = Math.abs(QZ * sZ - aZ);
+            ZZ < rZ && (rZ = ZZ, yZ = fZ)
+          }
+          return yZ
+        }
+        throw (0, sZ.U)(ZZ), new TypeError(`Unhandled codec '${String(ZZ)}'.`)
+      },
+      nZ = ZZ => {
+        const fZ = ZZ.split(".");
+        return [1, 1, Number(fZ[1]), 2, 1, Number(fZ[2]), 3, 1, Number(fZ[3]), 4, 1, fZ[4] ? Number(fZ[4]) : 1]
+      },
+      JZ = ZZ => {
+        const fZ = ZZ.split("."),
+          QZ = Number(fZ[1]),
+          aZ = fZ[2],
+          sZ = (QZ << 5) + Number(aZ.slice(0, -1)),
+          GZ = "H" === aZ.slice(-1) ? 1 : 0,
+          pZ = Number(fZ[3]);
+        return [129, sZ, (GZ << 7) + ((8 === pZ ? 0 : 1) << 6) + ((12 === pZ ? 1 : 0) << 5) + ((fZ[4] ? Number(fZ[4]) : 0) << 4) + ((fZ[5] ? Number(fZ[5][0]) : 1) << 3) + ((fZ[5] ? Number(fZ[5][1]) : 1) << 2) + (fZ[5] ? Number(fZ[5][2]) : 0), 0]
+      },
+      cZ = ZZ => {
+        const {
+          codec: fZ,
+          codecDescription: QZ,
+          colorSpace: GZ,
+          avcCodecInfo: pZ,
+          hevcCodecInfo: yZ,
+          vp9CodecInfo: rZ,
+          av1CodecInfo: NZ,
+          proresFormat: gZ
+        } = ZZ;
+        if ("avc" === fZ) {
+          if ((0, sZ.V)(null !== ZZ.avcType), pZ) {
+            const fZ = new Uint8Array([pZ.avcProfileIndication, pZ.profileCompatibility, pZ.avcLevelIndication]);
+            return `avc${ZZ.avcType}.${(0,sZ.cb)(fZ)}`
+          }
+          if (!QZ || QZ.byteLength < 4) throw new TypeError("AVC decoder description is not provided or is not at least 4 bytes long.");
+          return `avc${ZZ.avcType}.${(0,sZ.cb)(QZ.subarray(1,4))}`
+        }
+        if ("hevc" === fZ) {
+          let ZZ, fZ, aZ, GZ, pZ, rZ;
+          if (yZ) ZZ = yZ.generalProfileSpace, fZ = yZ.generalProfileIdc, aZ = (0, sZ.Uc)(yZ.generalProfileCompatibilityFlags), GZ = yZ.generalTierFlag, pZ = yZ.generalLevelIdc, rZ = [...yZ.generalConstraintIndicatorFlags];
+          else {
+            if (!QZ || QZ.byteLength < 23) throw new TypeError("HEVC decoder description is not provided or is not at least 23 bytes long.");
+            const yZ = (0, sZ.xd)(QZ),
+              NZ = yZ.getUint8(1);
+            ZZ = NZ >> 6 & 3, fZ = 31 & NZ, aZ = (0, sZ.Uc)(yZ.getUint32(2)), GZ = NZ >> 5 & 1, pZ = yZ.getUint8(12), rZ = [];
+            for (let ZZ = 0; ZZ < 6; ZZ++) rZ.push(yZ.getUint8(6 + ZZ))
+          }
+          let NZ = "hev1.";
+          for (NZ += ["", "A", "B", "C"][ZZ] + fZ, NZ += ".", NZ += aZ.toString(16).toUpperCase(), NZ += ".", NZ += 0 === GZ ? "L" : "H", NZ += pZ; rZ.length > 0 && 0 === rZ[rZ.length - 1];) rZ.pop();
+          return rZ.length > 0 && (NZ += ".", NZ += rZ.map((ZZ => ZZ.toString(16).toUpperCase())).join(".")), NZ
+        }
+        if ("vp8" === fZ) return "vp8";
+        if ("vp9" === fZ) {
+          if (!rZ) {
+            const fZ = ZZ.width * ZZ.height;
+            let QZ = (0, sZ.uc)(CZ).level;
+            for (const ZZ of CZ)
+              if (fZ <= ZZ.maxPictureSize) {
+                QZ = ZZ.level;
+                break
+              } return `vp09.00.${QZ.toString().padStart(2,"0")}.08`
+          }
+          let fZ = `vp09.${rZ.profile.toString().padStart(2,"0")}.${rZ.level.toString().padStart(2,"0")}.${rZ.bitDepth.toString().padStart(2,"0")}.${rZ.chromaSubsampling.toString().padStart(2,"0")}`;
+          return fZ += `.${rZ.colourPrimaries.toString().padStart(2,"0")}.${rZ.transferCharacteristics.toString().padStart(2,"0")}.${rZ.matrixCoefficients.toString().padStart(2,"0")}.${rZ.videoFullRangeFlag.toString().padStart(2,"0")}`, fZ.endsWith(vZ) && (fZ = fZ.slice(0, -15)), fZ
+        }
+        if ("av1" === fZ) {
+          if (!NZ) {
+            const fZ = ZZ.width * ZZ.height;
+            let QZ = (0, sZ.uc)(CZ).level;
+            for (const ZZ of CZ)
+              if (fZ <= ZZ.maxPictureSize) {
+                QZ = ZZ.level;
+                break
+              } return `av01.0.${QZ.toString().padStart(2,"0")}M.08`
+          }
+          const fZ = NZ.profile,
+            QZ = NZ.level.toString().padStart(2, "0"),
+            pZ = NZ.tier ? "H" : "M",
+            yZ = NZ.bitDepth.toString().padStart(2, "0"),
+            rZ = NZ.monochrome ? "1" : "0",
+            gZ = 100 * NZ.chromaSubsamplingX + 10 * NZ.chromaSubsamplingY + 1 * (NZ.chromaSubsamplingX && NZ.chromaSubsamplingY ? NZ.chromaSamplePosition : 0);
+          let IZ, KZ, vZ, qZ;
+          (0, aZ.u)(NZ) ? (IZ = NZ.colourPrimaries, KZ = NZ.transferCharacteristics, vZ = NZ.matrixCoefficients, qZ = NZ.videoFullRangeFlag) : (IZ = GZ?.primaries ? sZ.g[GZ.primaries] : 1, KZ = GZ?.transfer ? sZ.C[GZ.transfer] : 1, vZ = GZ?.matrix ? sZ.u[GZ.matrix] : 1, qZ = GZ?.fullRange ? 1 : 0);
+          let zZ = `av01.${fZ}.${QZ}${pZ}.${yZ}`;
+          return zZ += `.${rZ}.${gZ.toString().padStart(3,"0")}`, zZ += `.${IZ.toString().padStart(2,"0")}`, zZ += `.${KZ.toString().padStart(2,"0")}`, zZ += `.${vZ.toString().padStart(2,"0")}`, zZ += `.${qZ}`, zZ.endsWith(uZ) && (zZ = zZ.slice(0, -17)), zZ
+        }
+        if ("prores" === fZ) return gZ ?? "apch";
+        throw null !== fZ && (0, sZ.U)(fZ), new TypeError(`Unhandled codec '${fZ}'.`)
+      },
+      bZ = (ZZ, fZ, QZ) => {
+        if ("aac" === ZZ) return fZ >= 2 && QZ <= 24e3 ? "mp4a.40.29" : QZ <= 24e3 ? "mp4a.40.5" : "mp4a.40.2";
+        if ("mp3" === ZZ) return "mp3";
+        if ("opus" === ZZ) return "opus";
+        if ("vorbis" === ZZ) return "vorbis";
+        if ("flac" === ZZ) return "flac";
+        if ("ac3" === ZZ) return "ac-3";
+        if ("eac3" === ZZ) return "ec-3";
+        if ("dts" === ZZ) return "dtsc";
+        if (pZ.includes(ZZ)) return ZZ;
+        throw new TypeError(`Unhandled codec '${ZZ}'.`)
+      },
+      AZ = 48e3,
+      WZ = /^pcm-([usf])(\d+)(be)?$/,
+      SZ = ZZ => {
+        if ((0, sZ.V)(pZ.includes(ZZ)), "ulaw" === ZZ) return {
+          dataType: "ulaw",
+          sampleSize: 1,
+          littleEndian: !0,
+          silentValue: 255
+        };
+        if ("alaw" === ZZ) return {
+          dataType: "alaw",
+          sampleSize: 1,
+          littleEndian: !0,
+          silentValue: 213
+        };
+        const fZ = WZ.exec(ZZ);
+        let QZ;
+        (0, sZ.V)(fZ), QZ = "u" === fZ[1] ? "unsigned" : "s" === fZ[1] ? "signed" : "float";
+        return {
+          dataType: QZ,
+          sampleSize: Number(fZ[2]) / 8,
+          littleEndian: "be" !== fZ[3],
+          silentValue: "pcm-u8" === ZZ ? 128 : 0
+        }
+      },
+      LZ = ZZ => ZZ.startsWith("avc1") || ZZ.startsWith("avc3") ? "avc" : ZZ.startsWith("hev1") || ZZ.startsWith("hvc1") ? "hevc" : "vp8" === ZZ ? "vp8" : ZZ.startsWith("vp09") ? "vp9" : ZZ.startsWith("av01") ? "av1" : qZ.includes(ZZ) ? "prores" : "mp3" === ZZ || "mp4a.69" === ZZ || "mp4a.6B" === ZZ || "mp4a.6b" === ZZ || "mp4a.40.34" === ZZ ? "mp3" : ZZ.startsWith("mp4a.40.") || "mp4a.67" === ZZ ? "aac" : "opus" === ZZ || "Opus" === ZZ ? "opus" : "vorbis" === ZZ ? "vorbis" : "flac" === ZZ ? "flac" : "ac-3" === ZZ || "ac3" === ZZ ? "ac3" : "ec-3" === ZZ || "eac3" === ZZ ? "eac3" : zZ.includes(ZZ) ? "dts" : "ulaw" === ZZ ? "ulaw" : "alaw" === ZZ ? "alaw" : WZ.test(ZZ) ? ZZ : "webvtt" === ZZ ? "webvtt" : null,
+      eZ = ZZ => "avc" === ZZ ? {
+        avc: {
+          format: "avc"
+        }
+      } : "hevc" === ZZ ? {
+        hevc: {
+          format: "hevc"
+        }
+      } : {},
+      MZ = ZZ => "aac" === ZZ ? {
+        aac: {
+          format: "aac"
+        }
+      } : "opus" === ZZ ? {
+        opus: {
+          format: "opus"
+        }
+      } : {},
+      XZ = ["avc1", "avc3", "hev1", "hvc1", "vp8", "vp09", "av01", ...qZ],
+      dZ = /^(avc1|avc3)\.[0-9a-fA-F]{6}$/,
+      EZ = /^(hev1|hvc1)\.(?:[ABC]?\d+)\.[0-9a-fA-F]{1,8}\.[LH]\d+(?:\.[0-9a-fA-F]{1,2}){0,6}$/,
+      tZ = /^vp09(?:\.\d{2}){3}(?:(?:\.\d{2}){5})?$/,
+      iZ = /^av01\.\d\.\d{2}[MH]\.\d{2}(?:\.\d\.\d{3}\.\d{2}\.\d{2}\.\d{2}\.\d)?$/,
+      HZ = (ZZ, fZ) => {
+        if (!ZZ) throw new TypeError("Video chunk metadata must be provided.");
+        if ("object" !== typeof ZZ) throw new TypeError("Video chunk metadata must be an object.");
+        if (!ZZ.decoderConfig) throw new TypeError("Video chunk metadata must include a decoder configuration.");
+        if ("object" !== typeof ZZ.decoderConfig) throw new TypeError("Video chunk metadata decoder configuration must be an object.");
+        if ("string" !== typeof ZZ.decoderConfig.codec) throw new TypeError("Video chunk metadata decoder configuration must specify a codec string.");
+        if (!XZ.some((fZ => ZZ.decoderConfig.codec.startsWith(fZ)))) throw new TypeError("Video chunk metadata decoder configuration codec string must be a valid video codec string as specified in the Mediabunny Codec Registry.");
+        if (!Number.isInteger(ZZ.decoderConfig.codedWidth) || ZZ.decoderConfig.codedWidth <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedWidth (positive integer).");
+        if (!Number.isInteger(ZZ.decoderConfig.codedHeight) || ZZ.decoderConfig.codedHeight <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedHeight (positive integer).");
+        if (void 0 !== ZZ.decoderConfig.displayAspectWidth && (!Number.isInteger(ZZ.decoderConfig.displayAspectWidth) || ZZ.decoderConfig.displayAspectWidth <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectWidth, when defined, must be a positive integer.");
+        if (void 0 !== ZZ.decoderConfig.displayAspectHeight && (!Number.isInteger(ZZ.decoderConfig.displayAspectHeight) || ZZ.decoderConfig.displayAspectHeight <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectHeight, when defined, must be a positive integer.");
+        if (void 0 !== ZZ.decoderConfig.displayAspectWidth !== (void 0 !== ZZ.decoderConfig.displayAspectHeight)) throw new TypeError("Video chunk metadata decoder configuration must specify both displayAspectWidth and displayAspectHeight, or neither.");
+        if (void 0 !== ZZ.decoderConfig.description && !(0, sZ.Nb)(ZZ.decoderConfig.description)) throw new TypeError("Video chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
+        if (void 0 !== ZZ.decoderConfig.colorSpace) {
+          const {
+            colorSpace: fZ
+          } = ZZ.decoderConfig;
+          if ("object" !== typeof fZ) throw new TypeError("Video chunk metadata decoder configuration colorSpace, when provided, must be an object.");
+          const QZ = Object.keys(sZ.g);
+          if (null != fZ.primaries && !QZ.includes(fZ.primaries)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace primaries, when defined, must be one of ${QZ.join(", ")}.`);
+          const aZ = Object.keys(sZ.C);
+          if (null != fZ.transfer && !aZ.includes(fZ.transfer)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace transfer, when defined, must be one of ${aZ.join(", ")}.`);
+          const GZ = Object.keys(sZ.u);
+          if (null != fZ.matrix && !GZ.includes(fZ.matrix)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace matrix, when defined, must be one of ${GZ.join(", ")}.`);
+          if (null != fZ.fullRange && "boolean" !== typeof fZ.fullRange) throw new TypeError("Video chunk metadata decoder configuration colorSpace fullRange, when defined, must be a boolean.")
+        }
+        if (ZZ.decoderConfig.codec.startsWith("avc1") || ZZ.decoderConfig.codec.startsWith("avc3")) {
+          if (!dZ.test(ZZ.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for AVC must be a valid AVC codec string as specified in Section 3.4 of RFC 6381.")
+        } else if (ZZ.decoderConfig.codec.startsWith("hev1") || ZZ.decoderConfig.codec.startsWith("hvc1")) {
+          if (!EZ.test(ZZ.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for HEVC must be a valid HEVC codec string as specified in Section E.3 of ISO 14496-15.")
+        } else if (ZZ.decoderConfig.codec.startsWith("vp8")) {
+          if ("vp8" !== ZZ.decoderConfig.codec) throw new TypeError('Video chunk metadata decoder configuration codec string for VP8 must be "vp8".')
+        } else if (ZZ.decoderConfig.codec.startsWith("vp09")) {
+          if (!tZ.test(ZZ.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for VP9 must be a valid VP9 codec string as specified in Section "Codecs Parameter String" of https://www.webmproject.org/vp9/mp4/.')
+        } else if (ZZ.decoderConfig.codec.startsWith("av01")) {
+          if (!iZ.test(ZZ.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for AV1 must be a valid AV1 codec string as specified in Section "Codecs Parameter String" of https://aomediacodec.github.io/av1-isobmff/.')
+        } else if (qZ.some((fZ => ZZ.decoderConfig.codec.startsWith(fZ))) && !qZ.some((fZ => ZZ.decoderConfig.codec === fZ))) throw new TypeError(`Video chunk metadata decoder configuration codec string for ProRes must be one of the valid ProRes four-character codes: ${qZ.join(", ")}.`);
+        if (null !== fZ && LZ(ZZ.decoderConfig.codec) !== fZ) throw new TypeError(`Video chunk metadata decoder configuration codec string '${ZZ.decoderConfig.codec}' does not fit to the track codec '${fZ}'.`)
+      },
+      PZ = ["mp4a", "mp3", "opus", "vorbis", "flac", "ulaw", "alaw", "pcm", "ac-3", "ec-3", "dts"],
+      UZ = (ZZ, fZ) => {
+        if (!ZZ) throw new TypeError("Audio chunk metadata must be provided.");
+        if ("object" !== typeof ZZ) throw new TypeError("Audio chunk metadata must be an object.");
+        if (!ZZ.decoderConfig) throw new TypeError("Audio chunk metadata must include a decoder configuration.");
+        if ("object" !== typeof ZZ.decoderConfig) throw new TypeError("Audio chunk metadata decoder configuration must be an object.");
+        if ("string" !== typeof ZZ.decoderConfig.codec) throw new TypeError("Audio chunk metadata decoder configuration must specify a codec string.");
+        if (!PZ.some((fZ => ZZ.decoderConfig.codec.startsWith(fZ)))) throw new TypeError("Audio chunk metadata decoder configuration codec string must be a valid audio codec string as specified in the Mediabunny Codec Registry.");
+        if (!Number.isInteger(ZZ.decoderConfig.sampleRate) || ZZ.decoderConfig.sampleRate <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid sampleRate (positive integer).");
+        if (!Number.isInteger(ZZ.decoderConfig.numberOfChannels) || ZZ.decoderConfig.numberOfChannels <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid numberOfChannels (positive integer).");
+        if (void 0 !== ZZ.decoderConfig.description && !(0, sZ.Nb)(ZZ.decoderConfig.description)) throw new TypeError("Audio chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
+        if (ZZ.decoderConfig.codec.startsWith("mp4a") && "mp4a.69" !== ZZ.decoderConfig.codec && "mp4a.6B" !== ZZ.decoderConfig.codec && "mp4a.6b" !== ZZ.decoderConfig.codec) {
+          if (!["mp4a.40.2", "mp4a.40.02", "mp4a.40.5", "mp4a.40.05", "mp4a.40.29", "mp4a.67"].includes(ZZ.decoderConfig.codec)) throw new TypeError("Audio chunk metadata decoder configuration codec string for AAC must be a valid AAC codec string as specified in https://www.w3.org/TR/webcodecs-aac-codec-registration/.")
+        } else if (ZZ.decoderConfig.codec.startsWith("mp3") || ZZ.decoderConfig.codec.startsWith("mp4a")) {
+          if ("mp3" !== ZZ.decoderConfig.codec && "mp4a.69" !== ZZ.decoderConfig.codec && "mp4a.6B" !== ZZ.decoderConfig.codec && "mp4a.6b" !== ZZ.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for MP3 must be "mp3", "mp4a.69" or "mp4a.6B".')
+        } else if (ZZ.decoderConfig.codec.startsWith("opus")) {
+          if ("opus" !== ZZ.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Opus must be "opus".');
+          if (ZZ.decoderConfig.description && ZZ.decoderConfig.description.byteLength < 18) throw new TypeError("Audio chunk metadata decoder configuration description, when specified, is expected to be an Identification Header as specified in Section 5.1 of RFC 7845.")
+        } else if (ZZ.decoderConfig.codec.startsWith("vorbis")) {
+          if ("vorbis" !== ZZ.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Vorbis must be "vorbis".');
+          if (!ZZ.decoderConfig.description) throw new TypeError("Audio chunk metadata decoder configuration for Vorbis must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-vorbis-codec-registration/.")
+        } else if (ZZ.decoderConfig.codec.startsWith("flac")) {
+          if ("flac" !== ZZ.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for FLAC must be "flac".');
+          const fZ = 42;
+          if (!ZZ.decoderConfig.description || ZZ.decoderConfig.description.byteLength < fZ) throw new TypeError("Audio chunk metadata decoder configuration for FLAC must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-flac-codec-registration/.")
+        } else if (ZZ.decoderConfig.codec.startsWith("ac-3") || ZZ.decoderConfig.codec.startsWith("ac3")) {
+          if ("ac-3" !== ZZ.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for AC-3 must be "ac-3".')
+        } else if (ZZ.decoderConfig.codec.startsWith("ec-3") || ZZ.decoderConfig.codec.startsWith("eac3")) {
+          if ("ec-3" !== ZZ.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for EC-3 must be "ec-3".')
+        } else if (ZZ.decoderConfig.codec.startsWith("dts")) {
+          if (!zZ.includes(ZZ.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for DTS must be one of the following four-character codes: ${zZ.join(", ")}.`)
+        } else if ((ZZ.decoderConfig.codec.startsWith("pcm") || ZZ.decoderConfig.codec.startsWith("ulaw") || ZZ.decoderConfig.codec.startsWith("alaw")) && !pZ.includes(ZZ.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for PCM must be one of the supported PCM codecs (${pZ.join(", ")}).`);
+        if (null !== fZ && LZ(ZZ.decoderConfig.codec) !== fZ) throw new TypeError(`Audio chunk metadata decoder configuration codec string '${ZZ.decoderConfig.codec}' does not fit to the track codec '${fZ}'.`)
+      },
+      kZ = ZZ => {
+        if (!ZZ) throw new TypeError("Subtitle metadata must be provided.");
+        if ("object" !== typeof ZZ) throw new TypeError("Subtitle metadata must be an object.");
+        if (!ZZ.config) throw new TypeError("Subtitle metadata must include a config object.");
+        if ("object" !== typeof ZZ.config) throw new TypeError("Subtitle metadata config must be an object.");
+        if ("string" !== typeof ZZ.config.description) throw new TypeError("Subtitle metadata config description must be a string.")
+      }
+  },
+  43502: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => CZ,
+      d: () => IZ,
+      g: () => zZ,
+      k: () => rZ,
+      m: () => hZ,
+      n: () => NZ,
+      q: () => pZ
+    });
+    var aZ = QZ(43452),
+      sZ = QZ(43415),
+      GZ = QZ(43509);
+    new Map, new Map;
+    const pZ = ZZ => {
+        if (!ZZ || "object" !== typeof ZZ) throw new TypeError("Encoding config must be an object.");
+        if (!aZ.v.includes(ZZ.codec)) throw new TypeError(`Invalid video codec '${ZZ.codec}'. Must be one of: ${aZ.v.join(", ")}.`);
+        const fZ = ZZ.bitrate;
+        if (void 0 === ZZ.quality && void 0 === fZ) throw new TypeError("config.quality must be provided.");
+        if (void 0 !== ZZ.quality && void 0 !== fZ) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
+        if (void 0 !== ZZ.quality && !(ZZ.quality instanceof CZ)) throw new TypeError("config.quality, when provided, must be a Quality.");
+        if (void 0 !== fZ && !(fZ instanceof CZ) && (!Number.isInteger(fZ) || fZ <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
+        if (void 0 !== ZZ.keyFrameInterval && (!Number.isFinite(ZZ.keyFrameInterval) || ZZ.keyFrameInterval < 0)) throw new TypeError("config.keyFrameInterval, when provided, must be a non-negative number.");
+        if (void 0 !== ZZ.sizeChangeBehavior && !["deny", "passThrough", "fill", "contain", "cover"].includes(ZZ.sizeChangeBehavior)) throw new TypeError("config.sizeChangeBehavior, when provided, must be 'deny', 'passThrough', 'fill', 'contain' or 'cover'.");
+        if (void 0 !== ZZ.transform) {
+          if ("object" !== typeof ZZ.transform || !ZZ.transform) throw new TypeError("config.transform, when provided, must be an object.");
+          if (void 0 !== ZZ.transform.width && (!Number.isInteger(ZZ.transform.width) || ZZ.transform.width <= 0)) throw new TypeError("config.transform.width, when provided, must be a positive integer.");
+          if (void 0 !== ZZ.transform.height && (!Number.isInteger(ZZ.transform.height) || ZZ.transform.height <= 0)) throw new TypeError("config.transform.height, when provided, must be a positive integer.");
+          if (void 0 !== ZZ.transform.fit && !["fill", "contain", "cover"].includes(ZZ.transform.fit)) throw new TypeError('config.transform.fit, when provided, must be one of "fill", "contain", or "cover".');
+          if (void 0 !== ZZ.transform.width && void 0 !== ZZ.transform.height && void 0 === ZZ.transform.fit && !["fill", "contain", "cover"].includes(ZZ.sizeChangeBehavior)) throw new TypeError("When both config.transform.width and config.transform.height are provided, config.transform.fit must also be provided.");
+          if (void 0 !== ZZ.transform.fit && ["fill", "contain", "cover"].includes(ZZ.sizeChangeBehavior) && ZZ.transform.fit !== ZZ.sizeChangeBehavior) throw new TypeError("config.transform.fit, when provided, cannot differ from config.sizeChangeBehavior when config.sizeChangeBehavior is 'fill', 'contain' or 'cover', as sizeChangeBehavior already determines the fitting algorithm.");
+          if (void 0 !== ZZ.transform.rotate && ![0, 90, 180, 270].includes(ZZ.transform.rotate)) throw new TypeError("config.transform.rotate, when provided, must be 0, 90, 180 or 270.");
+          if (void 0 !== ZZ.transform.flip && "boolean" !== typeof ZZ.transform.flip) throw new TypeError("config.transform.flip, when provided, must be a boolean.");
+          if (void 0 !== ZZ.transform.crop && (0, GZ.o)(ZZ.transform.crop, "config.transform."), void 0 !== ZZ.transform.process && "function" !== typeof ZZ.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.");
+          if (void 0 !== ZZ.transform.frameRate && (!Number.isFinite(ZZ.transform.frameRate) || ZZ.transform.frameRate <= 0)) throw new TypeError("config.transform.frameRate, when provided, must be a finite positive number.");
+          if (void 0 !== ZZ.transform.force && "boolean" !== typeof ZZ.transform.force) throw new TypeError("config.transform.force, when provided, must be a boolean.")
+        }
+        if (void 0 !== ZZ.onEncodedPacket && "function" !== typeof ZZ.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
+        if (void 0 !== ZZ.onEncoderConfig && "function" !== typeof ZZ.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
+        if (void 0 !== ZZ.onEncodedSample && "function" !== typeof ZZ.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
+        yZ(ZZ.codec, ZZ)
+      },
+      yZ = (ZZ, fZ) => {
+        if (!fZ || "object" !== typeof fZ) throw new TypeError("Encoding options must be an object.");
+        if (void 0 !== fZ.alpha && !["discard", "keep"].includes(fZ.alpha)) throw new TypeError("options.alpha, when provided, must be 'discard' or 'keep'.");
+        const QZ = fZ.bitrateMode;
+        if (void 0 !== QZ && !["constant", "variable"].includes(QZ)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if (void 0 !== fZ.latencyMode && !["quality", "realtime"].includes(fZ.latencyMode)) throw new TypeError("latencyMode, when provided, must be 'quality' or 'realtime'.");
+        if (void 0 !== fZ.fullCodecString && "string" !== typeof fZ.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
+        if (void 0 !== fZ.fullCodecString && (0, aZ.N)(fZ.fullCodecString) !== ZZ) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${ZZ}).`);
+        if (void 0 !== fZ.hardwareAcceleration && !["no-preference", "prefer-hardware", "prefer-software"].includes(fZ.hardwareAcceleration)) throw new TypeError("hardwareAcceleration, when provided, must be 'no-preference', 'prefer-hardware' or 'prefer-software'.");
+        if (void 0 !== fZ.scalabilityMode && "string" !== typeof fZ.scalabilityMode) throw new TypeError("scalabilityMode, when provided, must be a string.");
+        if (void 0 !== fZ.contentHint && "string" !== typeof fZ.contentHint) throw new TypeError("contentHint, when provided, must be a string.")
+      },
+      rZ = ZZ => {
+        const fZ = ZZ.bitrateMode,
+          QZ = ZZ.quality._toVideoRateControl(ZZ.codec, ZZ.width, ZZ.height, fZ),
+          GZ = (fZ, QZ, sZ) => ({
+            codec: ZZ.fullCodecString ?? (0, aZ.z)(ZZ.codec, ZZ.width, ZZ.height, sZ, "keep" === ZZ.alpha),
+            width: ZZ.width,
+            height: ZZ.height,
+            displayWidth: ZZ.squarePixelWidth,
+            displayHeight: ZZ.squarePixelHeight,
+            bitrate: fZ,
+            bitrateMode: QZ,
+            alpha: ZZ.alpha ?? "discard",
+            framerate: ZZ.framerate,
+            latencyMode: ZZ.latencyMode,
+            hardwareAcceleration: ZZ.hardwareAcceleration,
+            scalabilityMode: ZZ.scalabilityMode,
+            contentHint: ZZ.contentHint,
+            ...(0, aZ.M)(ZZ.codec)
+          }),
+          pZ = [];
+        return null !== QZ.quantizer && pZ.push({
+          config: GZ(void 0, "quantizer", QZ.bitrate),
+          quantizer: QZ.quantizer
+        }), "quantizer" !== QZ.bitrateMode && pZ.push({
+          config: GZ(QZ.bitrate, QZ.bitrateMode, QZ.bitrate),
+          quantizer: null
+        }), (0, sZ.V)(pZ.length > 0), pZ
+      },
+      NZ = ZZ => {
+        if (!ZZ || "object" !== typeof ZZ) throw new TypeError("Encoding config must be an object.");
+        if (!aZ.e.includes(ZZ.codec)) throw new TypeError(`Invalid audio codec '${ZZ.codec}'. Must be one of: ${aZ.e.join(", ")}.`);
+        const fZ = ZZ.bitrate;
+        if (void 0 === ZZ.quality && void 0 === fZ && !aZ.n.includes(ZZ.codec) && "flac" !== ZZ.codec) throw new TypeError("config.quality must be provided for compressed audio codecs.");
+        if (void 0 !== ZZ.quality && void 0 !== fZ) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
+        if (void 0 !== ZZ.quality && !(ZZ.quality instanceof CZ)) throw new TypeError("config.quality, when provided, must be a Quality.");
+        if (void 0 !== fZ && !(fZ instanceof CZ) && (!Number.isInteger(fZ) || fZ <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
+        if (void 0 !== ZZ.transform) {
+          if ("object" !== typeof ZZ.transform || !ZZ.transform) throw new TypeError("config.transform, when provided, must be an object.");
+          if (void 0 !== ZZ.transform.numberOfChannels && (!Number.isInteger(ZZ.transform.numberOfChannels) || ZZ.transform.numberOfChannels <= 0)) throw new TypeError("config.transform.numberOfChannels, when provided, must be a positive integer.");
+          if (void 0 !== ZZ.transform.sampleRate && (!Number.isInteger(ZZ.transform.sampleRate) || ZZ.transform.sampleRate <= 0)) throw new TypeError("config.transform.sampleRate, when provided, must be a positive integer.");
+          if (void 0 !== ZZ.transform.sampleFormat && !["u8", "s16", "s32", "f32"].includes(ZZ.transform.sampleFormat)) throw new TypeError("config.transform.sampleFormat, when provided, must be one of: u8, s16, s32, f32.");
+          if (void 0 !== ZZ.transform.process && "function" !== typeof ZZ.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.")
+        }
+        if (void 0 !== ZZ.onEncodedPacket && "function" !== typeof ZZ.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
+        if (void 0 !== ZZ.onEncoderConfig && "function" !== typeof ZZ.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
+        if (void 0 !== ZZ.onEncodedSample && "function" !== typeof ZZ.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
+        gZ(ZZ.codec, ZZ)
+      },
+      gZ = (ZZ, fZ) => {
+        if (!fZ || "object" !== typeof fZ) throw new TypeError("Encoding options must be an object.");
+        const QZ = fZ.bitrateMode;
+        if (void 0 !== QZ && !["constant", "variable"].includes(QZ)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if (void 0 !== fZ.fullCodecString && "string" !== typeof fZ.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
+        if (void 0 !== fZ.fullCodecString && (0, aZ.N)(fZ.fullCodecString) !== ZZ) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${ZZ}).`)
+      },
+      IZ = ZZ => {
+        const fZ = ZZ.bitrateMode;
+        return {
+          codec: ZZ.fullCodecString ?? (0, aZ.y)(ZZ.codec, ZZ.numberOfChannels, ZZ.sampleRate),
+          numberOfChannels: ZZ.numberOfChannels,
+          sampleRate: ZZ.sampleRate,
+          bitrate: ZZ.quality?._toAudioBitrate(ZZ.codec),
+          bitrateMode: ZZ.quality?._bitrateMode ?? fZ,
+          ...(0, aZ.K)(ZZ.codec)
+        }
+      };
+    class CZ {
+      constructor(ZZ) {
+        if ("number" !== typeof ZZ && "string" !== typeof ZZ || (ZZ = {
+            quality: ZZ
+          }), !ZZ || "object" !== typeof ZZ) throw new TypeError("options must be an object.");
+        if (void 0 !== ZZ.bitrateMode && !["constant", "variable"].includes(ZZ.bitrateMode)) throw new TypeError("options.bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if ("quality" in ZZ) {
+          if ("string" === typeof ZZ.quality ? !(ZZ.quality in KZ) : "number" !== typeof ZZ.quality || Number.isNaN(ZZ.quality)) throw new TypeError("options.quality must be a number, or one of 'very-low', 'low', 'medium', 'high' or 'very-high'.");
+          if (void 0 !== ZZ.preferBitrate && "boolean" !== typeof ZZ.preferBitrate) throw new TypeError("options.preferBitrate, when provided, must be a boolean.");
+          if ("bitrate" in ZZ || "quantizer" in ZZ) throw new TypeError("options.quality cannot be combined with options.bitrate or options.quantizer.");
+          this._quality = "string" === typeof ZZ.quality ? KZ[ZZ.quality] : ZZ.quality, this._preferBitrate = ZZ.preferBitrate ?? !1, this._bitrate = void 0, this._quantizer = void 0
+        } else {
+          if (void 0 !== ZZ.bitrate && (!Number.isInteger(ZZ.bitrate) || ZZ.bitrate <= 0)) throw new TypeError("options.bitrate, when provided, must be a positive integer.");
+          if (void 0 !== ZZ.quantizer && (!Number.isInteger(ZZ.quantizer) || ZZ.quantizer < 0)) throw new TypeError("options.quantizer, when provided, must be a non-negative integer.");
+          if (void 0 === ZZ.bitrate && void 0 === ZZ.quantizer) throw new TypeError("At least one of options.bitrate or options.quantizer must be set.");
+          if ("preferBitrate" in ZZ) throw new TypeError("options.preferBitrate can only be combined with options.quality.");
+          this._quality = void 0, this._preferBitrate = !1, this._bitrate = ZZ.bitrate, this._quantizer = ZZ.quantizer
+        }
+        this._bitrateMode = ZZ.bitrateMode
+      }
+      _toVideoRateControl(ZZ, fZ, QZ, aZ) {
+        const GZ = vZ[ZZ];
+        let pZ, yZ = null,
+          rZ = this._bitrateMode ?? aZ ?? "variable";
+        if (void 0 !== this._quantizer) {
+          if (GZ)
+            if (this._quantizer < GZ.min || this._quantizer > GZ.max) {
+              if (void 0 === this._bitrate) throw new Error(`Quantizer ${this._quantizer} is out of range for codec '${ZZ}'; must be between ${GZ.min} and ${GZ.max}.`)
+            } else yZ = this._quantizer, void 0 === this._bitrate && (rZ = "quantizer");
+          else if (void 0 === this._bitrate) throw new Error(`Codec '${ZZ}' does not support quantizer-based encoding. Provide a bitrate in the Quality to define a fallback.`)
+        } else void 0 === this._bitrate && GZ && !this._preferBitrate && ((0, sZ.V)(void 0 !== this._quality), yZ = (0, sZ.hb)(Math.round((0, sZ.vc)(GZ.worst, GZ.best, this._quality)), GZ.min, GZ.max));
+        if (void 0 !== this._bitrate) pZ = this._bitrate;
+        else {
+          let aZ = this._quality;
+          void 0 === aZ && ((0, sZ.V)(null !== yZ && GZ), aZ = (0, sZ.hb)((yZ - GZ.worst) / (GZ.best - GZ.worst), 0, 1)), pZ = qZ(ZZ, fZ, QZ, uZ(aZ))
+        }
+        return {
+          quantizer: yZ,
+          bitrate: pZ,
+          bitrateMode: rZ
+        }
+      }
+      _toVideoBitrate(ZZ, fZ, QZ) {
+        return void 0 !== this._bitrate ? this._bitrate : ((0, sZ.V)(void 0 !== this._quality), qZ(ZZ, fZ, QZ, uZ(this._quality)))
+      }
+      _toAudioBitrate(ZZ) {
+        if (aZ.n.includes(ZZ) || "flac" === ZZ) return;
+        if (void 0 !== this._bitrate) return this._bitrate;
+        if (void 0 === this._quality) throw new Error("This Quality defines neither a quality level nor a bitrate and therefore cannot be used for audio encoding.");
+        const fZ = uZ(this._quality),
+          QZ = {
+            aac: 128e3,
+            opus: 64e3,
+            mp3: 16e4,
+            vorbis: 64e3,
+            ac3: 384e3,
+            eac3: 192e3,
+            dts: 768e3
+          } [ZZ];
+        if (!QZ) throw new Error(`Unhandled codec: ${ZZ}`);
+        let sZ = QZ * fZ;
+        if ("aac" === ZZ) {
+          sZ = [96e3, 128e3, 16e4, 192e3].reduce(((ZZ, fZ) => Math.abs(fZ - sZ) < Math.abs(ZZ - sZ) ? fZ : ZZ))
+        } else if ("opus" === ZZ || "vorbis" === ZZ) sZ = Math.max(6e3, sZ);
+        else if ("mp3" === ZZ) {
+          sZ = [8e3, 16e3, 24e3, 32e3, 4e4, 48e3, 64e3, 8e4, 96e3, 112e3, 128e3, 16e4, 192e3, 224e3, 256e3, 32e4].reduce(((ZZ, fZ) => Math.abs(fZ - sZ) < Math.abs(ZZ - sZ) ? fZ : ZZ))
+        }
+        return 1e3 * Math.round(sZ / 1e3)
+      }
+    }
+    const KZ = {
+        "very-low": 0,
+        low: .25,
+        medium: .5,
+        high: .75,
+        "very-high": 1
+      },
+      vZ = {
+        avc: {
+          min: 0,
+          max: 51,
+          worst: 41,
+          best: 16
+        },
+        hevc: {
+          min: 0,
+          max: 51,
+          worst: 41,
+          best: 16
+        },
+        vp9: {
+          min: 0,
+          max: 63,
+          worst: 52,
+          best: 20
+        },
+        av1: {
+          min: 0,
+          max: 255,
+          worst: 208,
+          best: 80
+        }
+      },
+      uZ = ZZ => .3 * Math.exp(2.5538 * ZZ),
+      qZ = (ZZ, fZ, QZ, aZ) => {
+        const sZ = fZ * QZ,
+          GZ = 3e6,
+          pZ = GZ * Math.pow(sZ / 2073600, .95) * {
+            avc: 1,
+            hevc: .6,
+            vp9: .6,
+            av1: .4,
+            vp8: 1.2,
+            prores: 73.33333333333333
+          } [ZZ] * aZ;
+        return 1e3 * Math.ceil(pZ / 1e3)
+      },
+      zZ = (ZZ, fZ) => "avc" === ZZ ? {
+        avc: {
+          quantizer: fZ
+        }
+      } : "hevc" === ZZ ? {
+        hevc: {
+          quantizer: fZ
+        }
+      } : "vp9" === ZZ ? {
+        vp9: {
+          quantizer: fZ
+        }
+      } : "av1" === ZZ ? {
+        av1: {
+          quantizer: fZ
+        }
+      } : void(0, sZ.V)(!1),
+      hZ = (ZZ, fZ) => void 0 !== ZZ ? ZZ : void 0 !== fZ ? fZ instanceof CZ ? fZ : new CZ({
+        bitrate: fZ
+      }) : void 0
+  },
+  43464: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => GZ
+    });
+    var aZ, sZ = QZ(43415);
+    ! function(ZZ) {
+      ZZ[ZZ.Silent = 0] = "Silent", ZZ[ZZ.Errors = 1] = "Errors", ZZ[ZZ.Warnings = 2] = "Warnings", ZZ[ZZ.Info = 3] = "Info"
+    }(aZ || (aZ = {}));
+    class GZ {
+      constructor() {}
+      static get level() {
+        return GZ._level
+      }
+      static set level(ZZ) {
+        if (ZZ !== aZ.Silent && ZZ !== aZ.Errors && ZZ !== aZ.Warnings && ZZ !== aZ.Info) throw new TypeError("Invalid log level. Use one of the values of the LogLevel enum.");
+        GZ._level = ZZ
+      }
+      static get _emitter() {
+        return GZ._emitterInstance ??= new sZ.n
+      }
+      static on(ZZ, fZ, QZ) {
+        return GZ._emitter.on(ZZ, fZ, QZ)
+      }
+      static _error() {
+        for (var ZZ = arguments.length, fZ = new Array(ZZ), QZ = 0; QZ < ZZ; QZ++) fZ[QZ] = arguments[QZ];
+        GZ._emitter._emit("error", fZ), GZ._level >= aZ.Errors && console.error(...fZ)
+      }
+      static _warn() {
+        for (var ZZ = arguments.length, fZ = new Array(ZZ), QZ = 0; QZ < ZZ; QZ++) fZ[QZ] = arguments[QZ];
+        GZ._emitter._emit("warn", fZ), GZ._level >= aZ.Warnings && console.warn(...fZ)
+      }
+      static _info() {
+        for (var ZZ = arguments.length, fZ = new Array(ZZ), QZ = 0; QZ < ZZ; QZ++) fZ[QZ] = arguments[QZ];
+        GZ._emitter._emit("info", fZ), GZ._level >= aZ.Info && console.info(...fZ)
+      }
+    }
+    GZ._level = aZ.Info, GZ._emitterInstance = null
+  },
+  43513: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => NZ,
+      g: () => gZ,
+      k: () => rZ,
+      m: () => IZ,
+      p: () => pZ
+    });
+    QZ(43439);
+    var aZ = QZ(43452);
+    QZ(43415), QZ(43472);
+    var sZ = QZ(43494);
+    QZ(43509), QZ(43502);
+    QZ(43460), QZ(43464), "function" === typeof SuppressedError && SuppressedError;
+    class GZ {
+      constructor() {
+        this._connectedTrack = null, this._closingPromise = null, this._closed = !1, this._nominalBitrate = null
+      }
+      _ensureValidAdd() {
+        if (!this._connectedTrack) throw new Error("Source is not connected to an output track.");
+        if ("canceled" === this._connectedTrack.output.state) throw new Error("Output has been canceled.");
+        if ("finalizing" === this._connectedTrack.output.state || "finalized" === this._connectedTrack.output.state) throw new Error("Output has been finalized.");
+        if ("pending" === this._connectedTrack.output.state) throw new Error("Output has not started.");
+        if (this._closed) throw new Error("Source is closed.")
+      }
+      async _start() {}
+      async _flushAndClose(ZZ) {}
+      close() {
+        if (this._closingPromise) return;
+        const ZZ = this._connectedTrack;
+        if (!ZZ) throw new Error("Cannot call close without connecting the source to an output track.");
+        if ("pending" === ZZ.output.state) throw new Error("Cannot call close before output has been started.");
+        this._closingPromise = (async () => {
+          await this._flushAndClose(!1), this._closed = !0, "finalizing" !== ZZ.output.state && "finalized" !== ZZ.output.state && ZZ.output._muxer.onTrackClose(ZZ)
+        })()
+      }
+      async _flushOrWaitForOngoingClose(ZZ) {
+        return this._closingPromise ??= (async () => {
+          await this._flushAndClose(ZZ), this._closed = !0
+        })()
+      }
+    }
+    class pZ extends GZ {
+      constructor(ZZ) {
+        if (super(), !aZ.v.includes(ZZ)) throw new TypeError(`Invalid video codec '${ZZ}'. Must be one of: ${aZ.v.join(", ")}.`);
+        this._codec = ZZ
+      }
+    }
+    const yZ = (ZZ, fZ) => {
+      if (ZZ.metadata.hasOnlyKeyPackets && "key" !== fZ.type) throw new Error("Cannot add non-key packets to a hasOnlyKeyPackets video track.")
+    };
+    class rZ extends pZ {
+      constructor(ZZ) {
+        super(ZZ)
+      }
+      add(ZZ, fZ) {
+        if (!(ZZ instanceof sZ.e)) throw new TypeError("packet must be an EncodedPacket.");
+        if (ZZ.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
+        if (void 0 !== fZ && (!fZ || "object" !== typeof fZ)) throw new TypeError("meta, when provided, must be an object.");
+        return this._ensureValidAdd(), yZ(this._connectedTrack, ZZ), this._connectedTrack.output._muxer.addEncodedVideoPacket(this._connectedTrack, ZZ, fZ)
+      }
+    }
+    class NZ extends GZ {
+      constructor(ZZ) {
+        if (super(), !aZ.e.includes(ZZ)) throw new TypeError(`Invalid audio codec '${ZZ}'. Must be one of: ${aZ.e.join(", ")}.`);
+        this._codec = ZZ
+      }
+    }
+    class gZ extends NZ {
+      constructor(ZZ) {
+        super(ZZ)
+      }
+      add(ZZ, fZ) {
+        if (!(ZZ instanceof sZ.e)) throw new TypeError("packet must be an EncodedPacket.");
+        if (ZZ.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
+        if (void 0 !== fZ && (!fZ || "object" !== typeof fZ)) throw new TypeError("meta, when provided, must be an object.");
+        return this._ensureValidAdd(), this._connectedTrack.output._muxer.addEncodedAudioPacket(this._connectedTrack, ZZ, fZ)
+      }
+    }
+    class IZ extends GZ {
+      constructor(ZZ) {
+        if (super(), !aZ.r.includes(ZZ)) throw new TypeError(`Invalid subtitle codec '${ZZ}'. Must be one of: ${aZ.r.join(", ")}.`);
+        this._codec = ZZ
+      }
+    }
+  },
+  43423: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => GZ,
+      d: () => rZ,
+      e: () => sZ,
+      h: () => yZ,
+      i: () => pZ,
+      l: () => NZ
+    });
+    var aZ = QZ(43415);
+    class sZ {
+      constructor(ZZ, fZ) {
+        if (this.data = ZZ, this.mimeType = fZ, !(ZZ instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if ("string" !== typeof fZ) throw new TypeError("mimeType must be a string.")
+      }
+    }
+    class GZ {
+      constructor(ZZ, fZ, QZ, aZ) {
+        if (this.data = ZZ, this.mimeType = fZ, this.name = QZ, this.description = aZ, !(ZZ instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if (void 0 !== fZ && "string" !== typeof fZ) throw new TypeError("mimeType, when provided, must be a string.");
+        if (void 0 !== QZ && "string" !== typeof QZ) throw new TypeError("name, when provided, must be a string.");
+        if (void 0 !== aZ && "string" !== typeof aZ) throw new TypeError("description, when provided, must be a string.")
+      }
+    }
+    const pZ = ZZ => {
+        if (!ZZ || "object" !== typeof ZZ) throw new TypeError("tags must be an object.");
+        if (void 0 !== ZZ.title && "string" !== typeof ZZ.title) throw new TypeError("tags.title, when provided, must be a string.");
+        if (void 0 !== ZZ.description && "string" !== typeof ZZ.description) throw new TypeError("tags.description, when provided, must be a string.");
+        if (void 0 !== ZZ.artist && "string" !== typeof ZZ.artist) throw new TypeError("tags.artist, when provided, must be a string.");
+        if (void 0 !== ZZ.album && "string" !== typeof ZZ.album) throw new TypeError("tags.album, when provided, must be a string.");
+        if (void 0 !== ZZ.albumArtist && "string" !== typeof ZZ.albumArtist) throw new TypeError("tags.albumArtist, when provided, must be a string.");
+        if (void 0 !== ZZ.trackNumber && (!Number.isInteger(ZZ.trackNumber) || ZZ.trackNumber <= 0)) throw new TypeError("tags.trackNumber, when provided, must be a positive integer.");
+        if (void 0 !== ZZ.tracksTotal && (!Number.isInteger(ZZ.tracksTotal) || ZZ.tracksTotal <= 0)) throw new TypeError("tags.tracksTotal, when provided, must be a positive integer.");
+        if (void 0 !== ZZ.discNumber && (!Number.isInteger(ZZ.discNumber) || ZZ.discNumber <= 0)) throw new TypeError("tags.discNumber, when provided, must be a positive integer.");
+        if (void 0 !== ZZ.discsTotal && (!Number.isInteger(ZZ.discsTotal) || ZZ.discsTotal <= 0)) throw new TypeError("tags.discsTotal, when provided, must be a positive integer.");
+        if (void 0 !== ZZ.genre && "string" !== typeof ZZ.genre) throw new TypeError("tags.genre, when provided, must be a string.");
+        if (void 0 !== ZZ.date && (!(ZZ.date instanceof Date) || Number.isNaN(ZZ.date.getTime()))) throw new TypeError("tags.date, when provided, must be a valid Date.");
+        if (void 0 !== ZZ.beatsPerMinute && (!Number.isInteger(ZZ.beatsPerMinute) || ZZ.beatsPerMinute <= 0)) throw new TypeError("tags.beatsPerMinute, when provided, must be a positive integer.");
+        if (void 0 !== ZZ.lyrics && "string" !== typeof ZZ.lyrics) throw new TypeError("tags.lyrics, when provided, must be a string.");
+        if (void 0 !== ZZ.images) {
+          if (!Array.isArray(ZZ.images)) throw new TypeError("tags.images, when provided, must be an array.");
+          for (const fZ of ZZ.images) {
+            if (!fZ || "object" !== typeof fZ) throw new TypeError("Each image in tags.images must be an object.");
+            if (!(fZ.data instanceof Uint8Array)) throw new TypeError("Each image.data must be a Uint8Array.");
+            if ("string" !== typeof fZ.mimeType) throw new TypeError("Each image.mimeType must be a string.");
+            if (!["coverFront", "coverBack", "unknown"].includes(fZ.kind)) throw new TypeError("Each image.kind must be 'coverFront', 'coverBack', or 'unknown'.")
+          }
+        }
+        if (void 0 !== ZZ.comment && "string" !== typeof ZZ.comment) throw new TypeError("tags.comment, when provided, must be a string.");
+        if (void 0 !== ZZ.raw) {
+          if (!ZZ.raw || "object" !== typeof ZZ.raw) throw new TypeError("tags.raw, when provided, must be an object.");
+          for (const fZ of Object.values(ZZ.raw))
+            if (null !== fZ && "string" !== typeof fZ && (!Array.isArray(fZ) || !fZ.every((ZZ => "string" === typeof ZZ))) && !(fZ instanceof Uint8Array) && !(fZ instanceof sZ) && !(fZ instanceof GZ) && !(0, aZ.kc)(fZ)) throw new TypeError("Each value in tags.raw must be a string, string array, Uint8Array, RichImageData, AttachedFile, Record<string, string>, or null.")
+        }
+      },
+      yZ = ZZ => void 0 === ZZ.title && void 0 === ZZ.description && void 0 === ZZ.artist && void 0 === ZZ.album && void 0 === ZZ.albumArtist && void 0 === ZZ.trackNumber && void 0 === ZZ.tracksTotal && void 0 === ZZ.discNumber && void 0 === ZZ.discsTotal && void 0 === ZZ.genre && void 0 === ZZ.beatsPerMinute && void 0 === ZZ.date && void 0 === ZZ.lyrics && (!ZZ.images || 0 === ZZ.images.length) && void 0 === ZZ.comment && (void 0 === ZZ.raw || 0 === Object.keys(ZZ.raw).length),
+      rZ = {
+        default: !0,
+        primary: !0,
+        forced: !1,
+        original: !1,
+        commentary: !1,
+        hearingImpaired: !1,
+        visuallyImpaired: !1
+      },
+      NZ = ZZ => {
+        if (!ZZ || "object" !== typeof ZZ) throw new TypeError("disposition must be an object.");
+        if (void 0 !== ZZ.default && "boolean" !== typeof ZZ.default) throw new TypeError("disposition.default must be a boolean.");
+        if (void 0 !== ZZ.primary && "boolean" !== typeof ZZ.primary) throw new TypeError("disposition.primary must be a boolean.");
+        if (void 0 !== ZZ.forced && "boolean" !== typeof ZZ.forced) throw new TypeError("disposition.forced must be a boolean.");
+        if (void 0 !== ZZ.original && "boolean" !== typeof ZZ.original) throw new TypeError("disposition.original must be a boolean.");
+        if (void 0 !== ZZ.commentary && "boolean" !== typeof ZZ.commentary) throw new TypeError("disposition.commentary must be a boolean.");
+        if (void 0 !== ZZ.hearingImpaired && "boolean" !== typeof ZZ.hearingImpaired) throw new TypeError("disposition.hearingImpaired must be a boolean.");
+        if (void 0 !== ZZ.visuallyImpaired && "boolean" !== typeof ZZ.visuallyImpaired) throw new TypeError("disposition.visuallyImpaired must be a boolean.")
+      }
+  },
+  43415: (ZZ, fZ, QZ) => {
+    function aZ(ZZ) {
+      if (!ZZ) throw new Error("Assertion failed.")
+    }
+    QZ.d(fZ, {
+      $c: () => jZ,
+      Bb: () => BZ,
+      Bc: () => vZ,
+      Bd: () => Jf,
+      C: () => XZ,
+      Eb: () => YZ,
+      Ed: () => Mf,
+      Fc: () => pZ,
+      G: () => WZ,
+      Gd: () => Df,
+      Hb: () => Zf,
+      Hd: () => JZ,
+      Ic: () => bf,
+      K: () => xZ,
+      Kb: () => of,
+      Lc: () => ff,
+      Nb: () => tZ,
+      O: () => Lf,
+      Oc: () => kZ,
+      Pc: () => oZ,
+      Rb: () => Cf,
+      Rc: () => nZ,
+      S: () => Sf,
+      U: () => DZ,
+      Ub: () => vf,
+      Uc: () => PZ,
+      V: () => aZ,
+      W: () => UZ,
+      Wb: () => gf,
+      Xc: () => IZ,
+      _: () => nf,
+      _b: () => af,
+      ac: () => eZ,
+      c: () => iZ,
+      cb: () => HZ,
+      cc: () => hZ,
+      cd: () => wZ,
+      db: () => rZ,
+      ed: () => KZ,
+      g: () => MZ,
+      gc: () => Af,
+      hb: () => RZ,
+      hd: () => kf,
+      j: () => pf,
+      jd: () => FZ,
+      kb: () => Vf,
+      kc: () => Ff,
+      ld: () => TZ,
+      mc: () => qf,
+      md: () => OZ,
+      n: () => Of,
+      nb: () => zf,
+      oc: () => zZ,
+      pc: () => rf,
+      pd: () => ef,
+      q: () => yZ,
+      qb: () => EZ,
+      qc: () => Wf,
+      rd: () => SZ,
+      tb: () => uZ,
+      tc: () => hf,
+      td: () => LZ,
+      u: () => dZ,
+      uc: () => qZ,
+      ud: () => Yf,
+      vc: () => mZ,
+      wc: () => Kf,
+      x: () => GZ,
+      xb: () => Gf,
+      xc: () => lZ,
+      xd: () => bZ,
+      y: () => sf,
+      yb: () => NZ,
+      yd: () => cZ,
+      zb: () => VZ
+    });
+    const sZ = Math.PI / 180,
+      GZ = 180 / Math.PI,
+      pZ = ZZ => {
+        const fZ = (ZZ % 360 + 360) % 360;
+        if (0 === fZ || 90 === fZ || 180 === fZ || 270 === fZ) return fZ;
+        throw new Error(`Invalid rotation ${ZZ}.`)
+      },
+      yZ = [1, 0, 0, 0, 1, 0, 0, 0, 1],
+      rZ = (ZZ, fZ, QZ) => {
+        const [aZ, sZ, , GZ, pZ] = ZZ, yZ = Math.abs(aZ) * fZ + Math.abs(GZ) * QZ, rZ = Math.abs(sZ) * fZ + Math.abs(pZ) * QZ;
+        return vZ(vZ(CZ(-fZ / 2, -QZ / 2), ZZ), CZ(yZ / 2, rZ / 2))
+      },
+      NZ = ZZ => {
+        const [fZ, QZ] = ZZ, aZ = Math.atan2(QZ, gZ(ZZ) ? -fZ : fZ);
+        return pZ(wZ(aZ * GZ, 90))
+      },
+      gZ = ZZ => {
+        const [fZ, QZ, , aZ, sZ] = ZZ;
+        return fZ * sZ - QZ * aZ < 0
+      },
+      IZ = ZZ => {
+        const fZ = ZZ * sZ,
+          QZ = Math.round(Math.cos(fZ)),
+          aZ = Math.round(Math.sin(fZ));
+        return [QZ, aZ, 0, -aZ, QZ, 0, 0, 0, 1]
+      },
+      CZ = (ZZ, fZ) => [1, 0, 0, 0, 1, 0, ZZ, fZ, 1],
+      KZ = (ZZ, fZ) => [ZZ, 0, 0, 0, fZ, 0, 0, 0, 1],
+      vZ = (ZZ, fZ) => {
+        const QZ = new Array(9);
+        for (let aZ = 0; aZ < 3; aZ++)
+          for (let sZ = 0; sZ < 3; sZ++) QZ[3 * aZ + sZ] = ZZ[3 * aZ] * fZ[sZ] + ZZ[3 * aZ + 1] * fZ[3 + sZ] + ZZ[3 * aZ + 2] * fZ[6 + sZ];
+        return QZ
+      },
+      uZ = (ZZ, fZ, QZ, aZ) => ({
+        rotation: pZ(ZZ + (fZ ? -QZ : QZ)),
+        flip: fZ !== aZ
+      }),
+      qZ = ZZ => ZZ && ZZ[ZZ.length - 1],
+      zZ = ZZ => ZZ >= 0 && ZZ < 2 ** 32,
+      hZ = ZZ => ZZ >= -(2 ** 31) && ZZ < 2 ** 31,
+      oZ = ZZ => {
+        let fZ = 0;
+        for (; 0 === ZZ.readBits(1) && fZ < 32;) fZ++;
+        if (fZ >= 32) throw new Error("Invalid exponential-Golomb code.");
+        return (1 << fZ) - 1 + ZZ.readBits(fZ)
+      },
+      nZ = ZZ => {
+        const fZ = oZ(ZZ);
+        return 0 === (1 & fZ) ? -(fZ >> 1) : fZ + 1 >> 1
+      },
+      JZ = (ZZ, fZ, QZ, aZ) => {
+        for (let sZ = fZ; sZ < QZ; sZ++) {
+          const fZ = Math.floor(sZ / 8);
+          let GZ = ZZ[fZ];
+          const pZ = 7 - (7 & sZ);
+          GZ &= ~(1 << pZ), GZ |= (aZ & 1 << QZ - sZ - 1) >> QZ - sZ - 1 << pZ, ZZ[fZ] = GZ
+        }
+      },
+      cZ = ZZ => ZZ.constructor === Uint8Array ? ZZ : ArrayBuffer.isView(ZZ) ? new Uint8Array(ZZ.buffer, ZZ.byteOffset, ZZ.byteLength) : new Uint8Array(ZZ),
+      bZ = ZZ => ZZ.constructor === DataView ? ZZ : ArrayBuffer.isView(ZZ) ? new DataView(ZZ.buffer, ZZ.byteOffset, ZZ.byteLength) : new DataView(ZZ),
+      AZ = "undefined" !== typeof globalThis.TextEncoder ? globalThis.TextEncoder : class {
+        constructor() {
+          this.encoding = "utf-8"
+        }
+        encode() {
+          let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+          const fZ = new Uint8Array(3 * ZZ.length);
+          let QZ = 0;
+          for (let aZ = 0; aZ < ZZ.length; aZ++) {
+            let sZ = ZZ.charCodeAt(aZ);
+            if (sZ < 128) fZ[QZ++] = sZ;
+            else if (sZ < 2048) fZ[QZ++] = 192 | sZ >> 6, fZ[QZ++] = 128 | 63 & sZ;
+            else if (sZ < 55296 || sZ > 57343) fZ[QZ++] = 224 | sZ >> 12, fZ[QZ++] = 128 | sZ >> 6 & 63, fZ[QZ++] = 128 | 63 & sZ;
+            else {
+              const GZ = aZ + 1 < ZZ.length ? ZZ.charCodeAt(aZ + 1) : 0;
+              sZ < 56320 && GZ >= 56320 && GZ <= 57343 ? (sZ = 65536 + (sZ - 55296 << 10) + (GZ - 56320), aZ++, fZ[QZ++] = 240 | sZ >> 18, fZ[QZ++] = 128 | sZ >> 12 & 63, fZ[QZ++] = 128 | sZ >> 6 & 63, fZ[QZ++] = 128 | 63 & sZ) : (fZ[QZ++] = 239, fZ[QZ++] = 191, fZ[QZ++] = 189)
+            }
+          }
+          return fZ.slice(0, QZ)
+        }
+      },
+      WZ = "undefined" !== typeof globalThis.TextDecoder ? globalThis.TextDecoder : class {
+        constructor() {
+          let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "utf-8";
+          const fZ = ZZ.trim().toLowerCase();
+          if ("utf-8" === fZ || "utf8" === fZ || "unicode-1-1-utf-8" === fZ) this.encoding = "utf-8";
+          else if ("utf-16le" === fZ || "utf-16" === fZ) this.encoding = "utf-16le";
+          else {
+            if ("utf-16be" !== fZ) throw new RangeError(`The encoding label provided ('${ZZ}') is invalid.`);
+            this.encoding = "utf-16be"
+          }
+        }
+        decode(ZZ) {
+          const fZ = ZZ ? cZ(ZZ) : new Uint8Array(0),
+            QZ = [];
+          if ("utf-8" === this.encoding) {
+            let ZZ = fZ.length >= 3 && 239 === fZ[0] && 187 === fZ[1] && 191 === fZ[2] ? 3 : 0;
+            for (; ZZ < fZ.length;) {
+              const aZ = fZ[ZZ];
+              if (aZ < 128) {
+                QZ.push(aZ), ZZ++;
+                continue
+              }
+              let sZ, GZ;
+              if (aZ >= 194 && aZ < 224) sZ = 1, GZ = 31 & aZ;
+              else if (aZ >= 224 && aZ < 240) sZ = 2, GZ = 15 & aZ;
+              else {
+                if (!(aZ >= 240 && aZ < 245)) {
+                  QZ.push(65533), ZZ++;
+                  continue
+                }
+                sZ = 3, GZ = 7 & aZ
+              }
+              let pZ = 224 === aZ ? 160 : 240 === aZ ? 144 : 128,
+                yZ = 237 === aZ ? 159 : 244 === aZ ? 143 : 191,
+                rZ = 1;
+              for (; rZ <= sZ; rZ++) {
+                const QZ = ZZ + rZ < fZ.length ? fZ[ZZ + rZ] : 0;
+                if (QZ < pZ || QZ > yZ) break;
+                GZ = GZ << 6 | 63 & QZ, pZ = 128, yZ = 191
+              }
+              ZZ += rZ, rZ <= sZ ? QZ.push(65533) : GZ >= 65536 ? (GZ -= 65536, QZ.push(55296 | GZ >> 10, 56320 | 1023 & GZ)) : QZ.push(GZ)
+            }
+          } else {
+            const ZZ = "utf-16le" === this.encoding,
+              aZ = ZZ ? 255 : 254,
+              sZ = ZZ ? 254 : 255;
+            let GZ = fZ.length >= 2 && fZ[0] === aZ && fZ[1] === sZ ? 2 : 0;
+            for (; GZ + 1 < fZ.length;) {
+              const aZ = ZZ ? fZ[GZ] | fZ[GZ + 1] << 8 : fZ[GZ] << 8 | fZ[GZ + 1];
+              if (GZ += 2, aZ >= 55296 && aZ <= 56319) {
+                const sZ = GZ + 1 < fZ.length ? ZZ ? fZ[GZ] | fZ[GZ + 1] << 8 : fZ[GZ] << 8 | fZ[GZ + 1] : -1;
+                sZ >= 56320 && sZ <= 57343 ? (QZ.push(aZ, sZ), GZ += 2) : QZ.push(65533)
+              } else aZ >= 56320 && aZ <= 57343 ? QZ.push(65533) : QZ.push(aZ)
+            }
+            GZ < fZ.length && QZ.push(65533)
+          }
+          let aZ = "";
+          for (let sZ = 0; sZ < QZ.length; sZ += 8192) aZ += String.fromCharCode(...QZ.slice(sZ, sZ + 8192));
+          return aZ
+        }
+      },
+      SZ = new WZ,
+      LZ = new AZ,
+      eZ = ZZ => {
+        for (let fZ = 0; fZ < ZZ.length; fZ++) {
+          if (ZZ.charCodeAt(fZ) > 255) return !1
+        }
+        return !0
+      },
+      MZ = {
+        bt709: 1,
+        bt470bg: 5,
+        smpte170m: 6,
+        bt2020: 9,
+        smpte432: 12
+      },
+      XZ = {
+        bt709: 1,
+        smpte170m: 6,
+        linear: 8,
+        "iec61966-2-1": 13,
+        pq: 16,
+        hlg: 18
+      },
+      dZ = {
+        rgb: 0,
+        bt709: 1,
+        bt470bg: 5,
+        smpte170m: 6,
+        "bt2020-ncl": 9
+      },
+      EZ = ZZ => !ZZ || null == ZZ.primaries && null == ZZ.transfer && null == ZZ.matrix && null == ZZ.fullRange,
+      tZ = ZZ => ZZ instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && ZZ instanceof SharedArrayBuffer || ArrayBuffer.isView(ZZ);
+    class iZ {
+      constructor() {
+        this.currentPromise = Promise.resolve(), this.pending = 0
+      }
+      async acquire() {
+        let ZZ;
+        const fZ = new Promise((fZ => {
+            let QZ = !1;
+            ZZ = () => {
+              QZ || (fZ(), this.pending--, QZ = !0)
+            }
+          })),
+          QZ = this.currentPromise;
+        return this.currentPromise = fZ, this.pending++, await QZ, ZZ
+      }
+    }
+    const HZ = ZZ => [...ZZ].map((ZZ => ZZ.toString(16).padStart(2, "0"))).join(""),
+      PZ = ZZ => (ZZ = (ZZ = (ZZ = (ZZ = (ZZ = ZZ >> 1 & 1431655765 | (1431655765 & ZZ) << 1) >> 2 & 858993459 | (858993459 & ZZ) << 2) >> 4 & 252645135 | (252645135 & ZZ) << 4) >> 8 & 16711935 | (16711935 & ZZ) << 8) >> 16 & 65535 | (65535 & ZZ) << 16) >>> 0,
+      UZ = (ZZ, fZ, QZ) => {
+        let aZ = 0,
+          sZ = ZZ.length - 1,
+          GZ = -1;
+        for (; aZ <= sZ;) {
+          const pZ = aZ + (sZ - aZ + 1) / 2 | 0;
+          QZ(ZZ[pZ]) <= fZ ? (GZ = pZ, aZ = pZ + 1) : sZ = pZ - 1
+        }
+        return GZ
+      },
+      kZ = () => {
+        let ZZ, fZ;
+        return {
+          promise: new Promise(((QZ, aZ) => {
+            ZZ = QZ, fZ = aZ
+          })),
+          resolve: ZZ,
+          reject: fZ
+        }
+      },
+      VZ = (ZZ, fZ) => {
+        for (let QZ = ZZ.length - 1; QZ >= 0; QZ--)
+          if (fZ(ZZ[QZ])) return QZ;
+        return -1
+      },
+      DZ = ZZ => {
+        throw new Error(`Unexpected value: ${ZZ}`)
+      },
+      YZ = (ZZ, fZ, QZ) => {
+        const aZ = ZZ.getUint8(fZ),
+          sZ = ZZ.getUint8(fZ + 1),
+          GZ = ZZ.getUint8(fZ + 2);
+        return QZ ? aZ | sZ << 8 | GZ << 16 : aZ << 16 | sZ << 8 | GZ
+      },
+      OZ = (ZZ, fZ, QZ, aZ) => {
+        QZ >>>= 0, QZ &= 16777215, aZ ? (ZZ.setUint8(fZ, 255 & QZ), ZZ.setUint8(fZ + 1, QZ >>> 8 & 255), ZZ.setUint8(fZ + 2, QZ >>> 16 & 255)) : (ZZ.setUint8(fZ, QZ >>> 16 & 255), ZZ.setUint8(fZ + 1, QZ >>> 8 & 255), ZZ.setUint8(fZ + 2, 255 & QZ))
+      },
+      FZ = (ZZ, fZ, QZ, aZ) => {
+        (QZ = RZ(QZ, -8388608, 8388607)) < 0 && (QZ = QZ + 16777216 & 16777215), OZ(ZZ, fZ, QZ, aZ)
+      },
+      TZ = (ZZ, fZ, QZ, aZ) => {
+        aZ ? (ZZ.setUint32(fZ + 0, QZ, !0), ZZ.setInt32(fZ + 4, Math.floor(QZ / 2 ** 32), !0)) : (ZZ.setInt32(fZ + 0, Math.floor(QZ / 2 ** 32), !0), ZZ.setUint32(fZ + 4, QZ, !0))
+      },
+      RZ = (ZZ, fZ, QZ) => Math.max(fZ, Math.min(QZ, ZZ)),
+      mZ = (ZZ, fZ, QZ) => ZZ + (fZ - ZZ) * QZ,
+      lZ = (ZZ, fZ) => ZZ - Math.floor(ZZ / fZ) * fZ,
+      xZ = "und",
+      wZ = (ZZ, fZ) => Math.round(ZZ / fZ) * fZ,
+      jZ = (ZZ, fZ) => Math.round(ZZ * fZ) / fZ,
+      BZ = (ZZ, fZ) => Math.floor(ZZ * fZ) / fZ,
+      Zf = ZZ => {
+        let fZ = 0;
+        for (; ZZ;) fZ++, ZZ >>= 1;
+        return fZ
+      },
+      ff = ZZ => {
+        let fZ = 0;
+        for (; 0 !== ZZ;) ZZ &= ZZ - 1, fZ++;
+        return fZ
+      },
+      Qf = /^[a-z]{3}$/,
+      af = ZZ => Qf.test(ZZ),
+      sf = 1e6 * (1 + Number.EPSILON),
+      Gf = (ZZ, fZ) => {
+        const QZ = ZZ < 0 ? -1 : 1;
+        let aZ = 0,
+          sZ = 1,
+          GZ = 1,
+          pZ = 0,
+          yZ = ZZ = Math.abs(ZZ);
+        for (;;) {
+          const ZZ = Math.floor(yZ),
+            rZ = ZZ * GZ + aZ,
+            NZ = ZZ * pZ + sZ;
+          if (NZ > fZ) return {
+            num: QZ * GZ,
+            den: pZ
+          };
+          if (aZ = GZ, sZ = pZ, GZ = rZ, pZ = NZ, yZ = 1 / (yZ - ZZ), !isFinite(yZ)) break
+        }
+        return {
+          num: QZ * GZ,
+          den: pZ
+        }
+      };
+    class pf {
+      constructor() {
+        this.currentPromise = Promise.resolve()
+      }
+      call(ZZ) {
+        return this.currentPromise = this.currentPromise.then(ZZ)
+      }
+    }
+    let yf = null;
+    const rf = () => null !== yf ? yf : yf = !("undefined" === typeof navigator || !(navigator.vendor?.match(/apple/i) || /AppleWebKit/.test(navigator.userAgent) && !/Chrome/.test(navigator.userAgent) || /\b(iPad|iPhone|iPod)\b/.test(navigator.userAgent)));
+    let Nf = null;
+    const gf = () => null !== Nf ? Nf : Nf = "undefined" !== typeof navigator && navigator.userAgent?.includes("Firefox");
+    let If = null;
+    const Cf = () => null !== If ? If : If = !("undefined" === typeof navigator || !navigator.vendor?.includes("Google Inc") && !/Chrome/.test(navigator.userAgent));
+    const Kf = ZZ => "undefined" === typeof globalThis.isSecureContext || globalThis.isSecureContext ? `${ZZ} is not available in this environment.` : `${ZZ} is not available in this environment; this may be because this page is running in an insecure context. Try serving your page over HTTPS or use localhost.`,
+      vf = ZZ => ZZ instanceof DOMException && "QuotaExceededError" === ZZ.name && /reclaimed/i.test(ZZ.message),
+      uf = (async () => {})().constructor,
+      qf = ZZ => ZZ instanceof uf || ZZ instanceof Promise || "function" === typeof ZZ?.then,
+      zf = (ZZ, fZ) => -1 !== ZZ ? ZZ : fZ,
+      hf = function*(ZZ) {
+        for (const fZ in ZZ) {
+          const QZ = ZZ[fZ];
+          void 0 !== QZ && (yield {
+            key: fZ,
+            value: QZ
+          })
+        }
+      },
+      of = ZZ => {
+        switch (ZZ.toLowerCase()) {
+          case "image/jpeg":
+          case "image/jpg":
+            return ".jpg";
+          case "image/png":
+            return ".png";
+          case "image/gif":
+            return ".gif";
+          case "image/webp":
+            return ".webp";
+          case "image/bmp":
+            return ".bmp";
+          case "image/svg+xml":
+            return ".svg";
+          case "image/tiff":
+            return ".tiff";
+          case "image/avif":
+            return ".avif";
+          case "image/x-icon":
+          case "image/vnd.microsoft.icon":
+            return ".ico";
+          default:
+            return null
+        }
+      },
+      nf = ZZ => {
+        let fZ = "";
+        for (let QZ = 0; QZ < ZZ.length; QZ++) fZ += String.fromCharCode(ZZ[QZ]);
+        return btoa(fZ)
+      },
+      Jf = (ZZ, fZ) => {
+        if (ZZ.length !== fZ.length) return !1;
+        for (let QZ = 0; QZ < ZZ.length; QZ++)
+          if (ZZ[QZ] !== fZ[QZ]) return !1;
+        return !0
+      },
+      bf = () => {
+        Symbol.dispose ??= Symbol("Symbol.dispose")
+      },
+      Af = ZZ => "number" === typeof ZZ && !Number.isNaN(ZZ),
+      Wf = (ZZ, fZ) => {
+        if (fZ.includes("://")) return fZ;
+        if (ZZ.includes("://")) {
+          const fZ = ZZ.indexOf("?"); - 1 !== fZ && (ZZ = ZZ.slice(0, fZ))
+        }
+        let QZ;
+        if (fZ.startsWith("/")) {
+          const aZ = ZZ.indexOf("://");
+          if (-1 === aZ) QZ = fZ;
+          else {
+            const sZ = ZZ.indexOf("/", aZ + 3);
+            QZ = -1 === sZ ? ZZ + fZ : ZZ.slice(0, sZ) + fZ
+          }
+        } else {
+          const aZ = ZZ.lastIndexOf("/");
+          QZ = -1 === aZ ? fZ : ZZ.slice(0, aZ + 1) + fZ
+        }
+        let aZ = "";
+        const sZ = QZ.indexOf("://");
+        if (-1 !== sZ) {
+          const ZZ = QZ.indexOf("/", sZ + 3); - 1 !== ZZ && (aZ = QZ.slice(0, ZZ), QZ = QZ.slice(ZZ))
+        }
+        const GZ = QZ.split("/"),
+          pZ = [];
+        for (const yZ of GZ) ".." === yZ ? pZ.pop() : "." !== yZ && pZ.push(yZ);
+        return aZ + pZ.join("/")
+      },
+      Sf = (ZZ, fZ) => {
+        let QZ = -1,
+          aZ = 1 / 0;
+        for (let sZ = 0; sZ < ZZ.length; sZ++) {
+          const GZ = fZ(ZZ[sZ]);
+          GZ < aZ && (aZ = GZ, QZ = sZ)
+        }
+        return QZ
+      },
+      Lf = (ZZ, fZ) => {
+        let QZ = -1,
+          aZ = -1 / 0;
+        for (let sZ = 0; sZ < ZZ.length; sZ++) {
+          const GZ = fZ(ZZ[sZ]);
+          GZ > aZ && (aZ = GZ, QZ = sZ)
+        }
+        return QZ
+      },
+      ef = ZZ => {
+        aZ(Number.isInteger(ZZ.num)), aZ(Number.isInteger(ZZ.den)), aZ(0 !== ZZ.den);
+        let fZ = Math.abs(ZZ.num),
+          QZ = Math.abs(ZZ.den);
+        for (; 0 !== QZ;) {
+          const ZZ = fZ % QZ;
+          fZ = QZ, QZ = ZZ
+        }
+        const sZ = fZ || 1;
+        return {
+          num: ZZ.num / sZ,
+          den: ZZ.den / sZ
+        }
+      },
+      Mf = (ZZ, fZ) => {
+        if ("object" !== typeof ZZ || !ZZ) throw new TypeError(`${fZ} must be an object.`);
+        if (!Number.isInteger(ZZ.left) || ZZ.left < 0) throw new TypeError(`${fZ}.left must be a non-negative integer.`);
+        if (!Number.isInteger(ZZ.top) || ZZ.top < 0) throw new TypeError(`${fZ}.top must be a non-negative integer.`);
+        if (!Number.isInteger(ZZ.width) || ZZ.width < 0) throw new TypeError(`${fZ}.width must be a non-negative integer.`);
+        if (!Number.isInteger(ZZ.height) || ZZ.height < 0) throw new TypeError(`${fZ}.height must be a non-negative integer.`)
+      };
+    let Xf, df = 1;
+    const Ef = new Map,
+      tf = new Map,
+      Hf = () => "undefined" === typeof window,
+      Pf = () => {
+        const ZZ = new Map,
+          fZ = new Map;
+        self.onmessage = QZ => {
+          const aZ = QZ.data;
+          switch (aZ.type) {
+            case "set-timeout": {
+              const fZ = setTimeout((() => {
+                ZZ.delete(aZ.timerId), self.postMessage({
+                  type: "fire",
+                  timerId: aZ.timerId
+                })
+              }), aZ.delay);
+              ZZ.set(aZ.timerId, fZ)
+            }
+            break;
+            case "set-interval": {
+              const ZZ = setInterval((() => {
+                self.postMessage({
+                  type: "fire",
+                  timerId: aZ.timerId
+                })
+              }), aZ.delay);
+              fZ.set(aZ.timerId, ZZ)
+            }
+            break;
+            case "clear-timeout": {
+              const fZ = ZZ.get(aZ.timerId);
+              void 0 !== fZ && (clearTimeout(fZ), ZZ.delete(aZ.timerId))
+            }
+            break;
+            case "clear-interval": {
+              const ZZ = fZ.get(aZ.timerId);
+              void 0 !== ZZ && (clearInterval(ZZ), fZ.delete(aZ.timerId))
+            }
+          }
+        }
+      },
+      Uf = () => {
+        if (Xf) return Xf;
+        const ZZ = `(${Pf.toString()})();`,
+          fZ = URL.createObjectURL(new Blob([ZZ], {
+            type: "text/javascript"
+          }));
+        return Xf = new Worker(fZ), URL.revokeObjectURL(fZ), Xf.onmessage = ZZ => {
+          const fZ = ZZ.data,
+            QZ = Ef.get(fZ.timerId);
+          if (QZ) return Ef.delete(fZ.timerId), void QZ();
+          const aZ = tf.get(fZ.timerId);
+          aZ && aZ()
+        }, Xf
+      },
+      kf = (ZZ, fZ) => {
+        if (Hf()) return {
+          id: setInterval(ZZ, fZ)
+        };
+        const QZ = df++;
+        return tf.set(QZ, (() => {
+          ZZ()
+        })), Uf().postMessage({
+          type: "set-interval",
+          timerId: QZ,
+          delay: fZ
+        }), {
+          id: QZ
+        }
+      },
+      Vf = ZZ => {
+        Hf() ? clearInterval(ZZ.id) : (aZ("number" === typeof ZZ.id), tf.delete(ZZ.id), Uf().postMessage({
+          type: "clear-interval",
+          timerId: ZZ.id
+        }))
+      },
+      Df = ZZ => new Promise((fZ => setTimeout(fZ, ZZ))),
+      Yf = ZZ => Array.isArray(ZZ) ? ZZ : [ZZ];
+    class Of {
+      constructor() {
+        this._listeners = new Map
+      }
+      on(ZZ, fZ, QZ) {
+        this._listeners.has(ZZ) || this._listeners.set(ZZ, new Set);
+        const aZ = {
+          fn: fZ,
+          once: QZ?.once ?? !1
+        };
+        return this._listeners.get(ZZ).add(aZ), () => {
+          this._listeners.get(ZZ)?.delete(aZ)
+        }
+      }
+      _emit() {
+        for (var ZZ = arguments.length, fZ = new Array(ZZ), QZ = 0; QZ < ZZ; QZ++) fZ[QZ] = arguments[QZ];
+        const [aZ, sZ] = fZ, GZ = this._listeners.get(aZ);
+        if (GZ)
+          for (const yZ of GZ) {
+            try {
+              yZ.fn(sZ)
+            } catch (pZ) {
+              console.error(pZ)
+            }
+            yZ.once && GZ.delete(yZ)
+          }
+      }
+    }
+    const Ff = ZZ => null !== ZZ && "object" === typeof ZZ && Object.getPrototypeOf(ZZ) === Object.prototype && Object.values(ZZ).every((ZZ => "string" === typeof ZZ))
+  },
+  43432: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => UQ,
+      g: () => kQ,
+      h: () => PQ,
+      l: () => iQ,
+      p: () => DQ
+    });
+    var aZ = QZ(43439),
+      sZ = QZ(43452);
+    var GZ;
+    ! function(ZZ) {
+      ZZ[ZZ.FrameCount = 1] = "FrameCount", ZZ[ZZ.FileSize = 2] = "FileSize", ZZ[ZZ.Toc = 4] = "Toc"
+    }(GZ || (GZ = {}));
+    var pZ = QZ(43464),
+      yZ = QZ(43415);
+    class rZ {
+      constructor(ZZ, fZ, QZ, aZ, sZ) {
+        this.bytes = ZZ, this.view = fZ, this.offset = QZ, this.start = aZ, this.end = sZ, this.bufferPos = aZ - QZ
+      }
+      static tempFromBytes(ZZ) {
+        return new rZ(ZZ, (0, yZ.xd)(ZZ), 0, 0, ZZ.length)
+      }
+      get length() {
+        return this.end - this.start
+      }
+      get filePos() {
+        return this.offset + this.bufferPos
+      }
+      set filePos(ZZ) {
+        this.bufferPos = ZZ - this.offset
+      }
+      get remainingLength() {
+        return Math.max(this.end - this.filePos, 0)
+      }
+      skip(ZZ) {
+        this.bufferPos += ZZ
+      }
+      slice(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.end - ZZ;
+        if (ZZ < this.start || ZZ + fZ > this.end) throw new RangeError("Slicing outside of original slice.");
+        return new rZ(this.bytes, this.view, this.offset, ZZ, ZZ + fZ)
+      }
+    }
+    const NZ = (ZZ, fZ) => {
+        if (ZZ.filePos < ZZ.start || ZZ.filePos + fZ > ZZ.end) throw new RangeError(`Tried reading [${ZZ.filePos}, ${ZZ.filePos+fZ}), but slice is [${ZZ.start}, ${ZZ.end}). This is likely an internal error, please report it alongside the file that caused it.`)
+      },
+      gZ = (ZZ, fZ) => {
+        NZ(ZZ, fZ);
+        const QZ = ZZ.bytes.subarray(ZZ.bufferPos, ZZ.bufferPos + fZ);
+        return ZZ.bufferPos += fZ, QZ
+      };
+    var IZ, CZ;
+    ! function(ZZ) {
+      ZZ[ZZ.Unsynchronisation = 128] = "Unsynchronisation", ZZ[ZZ.ExtendedHeader = 64] = "ExtendedHeader", ZZ[ZZ.ExperimentalIndicator = 32] = "ExperimentalIndicator", ZZ[ZZ.Footer = 16] = "Footer"
+    }(IZ || (IZ = {})),
+    function(ZZ) {
+      ZZ[ZZ.ISO_8859_1 = 0] = "ISO_8859_1", ZZ[ZZ.UTF_16_WITH_BOM = 1] = "UTF_16_WITH_BOM", ZZ[ZZ.UTF_16_BE_NO_BOM = 2] = "UTF_16_BE_NO_BOM", ZZ[ZZ.UTF_8 = 3] = "UTF_8"
+    }(CZ || (CZ = {}));
+    var KZ = QZ(43423);
+    class vZ {
+      constructor(ZZ) {
+        this.mutex = new yZ.c, this.trackTimestampInfo = new WeakMap, this.output = ZZ
+      }
+      onTrackClose(ZZ) {}
+      validateTimestamp(ZZ, fZ, QZ) {
+        let aZ = this.trackTimestampInfo.get(ZZ);
+        if (aZ) {
+          if (QZ && (aZ.maxTimestampBeforeLastKeyPacket = aZ.maxTimestamp), null !== aZ.maxTimestampBeforeLastKeyPacket && fZ < aZ.maxTimestampBeforeLastKeyPacket) throw new Error(`Timestamps cannot be smaller than the largest timestamp of the previous GOP (a GOP begins with a key packet and ends right before the next key packet). Got ${fZ}s, but largest timestamp is ${aZ.maxTimestampBeforeLastKeyPacket}s.`);
+          aZ.maxTimestamp = Math.max(aZ.maxTimestamp, fZ)
+        } else {
+          if (!QZ) throw new Error("First packet must be a key packet.");
+          aZ = {
+            maxTimestamp: fZ,
+            maxTimestampBeforeLastKeyPacket: null
+          }, this.trackTimestampInfo.set(ZZ, aZ)
+        }
+      }
+    }
+    var uZ = QZ(43460),
+      qZ = QZ(43445);
+    var zZ = QZ(43472),
+      hZ = QZ(43469);
+    class oZ {
+      constructor(ZZ) {
+        this.writer = ZZ, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap
+      }
+      writeU32(ZZ) {
+        this.helperView.setUint32(0, ZZ, !1), this.writer.write(this.helper.subarray(0, 4))
+      }
+      writeU64(ZZ) {
+        this.helperView.setUint32(0, Math.floor(ZZ / 2 ** 32), !1), this.helperView.setUint32(4, ZZ, !1), this.writer.write(this.helper.subarray(0, 8))
+      }
+      writeAscii(ZZ) {
+        for (let fZ = 0; fZ < ZZ.length; fZ++) this.helperView.setUint8(fZ % 8, ZZ.charCodeAt(fZ)), fZ % 8 === 7 && this.writer.write(this.helper);
+        ZZ.length % 8 !== 0 && this.writer.write(this.helper.subarray(0, ZZ.length % 8))
+      }
+      writeBox(ZZ) {
+        if (this.offsets.set(ZZ, this.writer.getPos()), ZZ.contents && !ZZ.children) this.writeBoxHeader(ZZ, ZZ.size ?? ZZ.contents.byteLength + 8), this.writer.write(ZZ.contents);
+        else {
+          const fZ = this.writer.getPos();
+          if (this.writeBoxHeader(ZZ, 0), ZZ.contents && this.writer.write(ZZ.contents), ZZ.children)
+            for (const sZ of ZZ.children) sZ && this.writeBox(sZ);
+          const QZ = this.writer.getPos(),
+            aZ = ZZ.size ?? QZ - fZ;
+          this.writer.seek(fZ), this.writeBoxHeader(ZZ, aZ), this.writer.seek(QZ)
+        }
+      }
+      writeBoxHeader(ZZ, fZ) {
+        this.writeU32(ZZ.largeSize ? 1 : fZ), this.writeAscii(ZZ.type), ZZ.largeSize && this.writeU64(fZ)
+      }
+      measureBoxHeader(ZZ) {
+        return 8 + (ZZ.largeSize ? 8 : 0)
+      }
+      patchBox(ZZ) {
+        const fZ = this.offsets.get(ZZ);
+        (0, yZ.V)(void 0 !== fZ);
+        const QZ = this.writer.getPos();
+        this.writer.seek(fZ), this.writeBox(ZZ), this.writer.seek(QZ)
+      }
+      measureBox(ZZ) {
+        if (ZZ.contents && !ZZ.children) {
+          return this.measureBoxHeader(ZZ) + ZZ.contents.byteLength
+        } {
+          let fZ = this.measureBoxHeader(ZZ);
+          if (ZZ.contents && (fZ += ZZ.contents.byteLength), ZZ.children)
+            for (const QZ of ZZ.children) QZ && (fZ += this.measureBox(QZ));
+          return fZ
+        }
+      }
+    }
+    const nZ = new Uint8Array(8),
+      JZ = new DataView(nZ.buffer),
+      cZ = ZZ => [(ZZ % 256 + 256) % 256],
+      bZ = ZZ => (JZ.setUint16(0, ZZ, !1), [nZ[0], nZ[1]]),
+      AZ = ZZ => (JZ.setInt16(0, ZZ, !1), [nZ[0], nZ[1]]),
+      WZ = ZZ => (JZ.setUint32(0, ZZ, !1), [nZ[1], nZ[2], nZ[3]]),
+      SZ = ZZ => (JZ.setUint32(0, ZZ, !1), [nZ[0], nZ[1], nZ[2], nZ[3]]),
+      LZ = ZZ => (JZ.setInt32(0, ZZ, !1), [nZ[0], nZ[1], nZ[2], nZ[3]]),
+      eZ = ZZ => (JZ.setUint32(0, Math.floor(ZZ / 2 ** 32), !1), JZ.setUint32(4, ZZ, !1), [nZ[0], nZ[1], nZ[2], nZ[3], nZ[4], nZ[5], nZ[6], nZ[7]]),
+      MZ = ZZ => (JZ.setInt32(0, Math.floor(ZZ / 2 ** 32), !1), JZ.setUint32(4, ZZ, !1), [nZ[0], nZ[1], nZ[2], nZ[3], nZ[4], nZ[5], nZ[6], nZ[7]]),
+      XZ = ZZ => (JZ.setInt16(0, 256 * ZZ, !1), [nZ[0], nZ[1]]),
+      dZ = ZZ => (JZ.setInt32(0, 65536 * ZZ, !1), [nZ[0], nZ[1], nZ[2], nZ[3]]),
+      EZ = ZZ => (JZ.setInt32(0, 2 ** 30 * ZZ, !1), [nZ[0], nZ[1], nZ[2], nZ[3]]),
+      tZ = (ZZ, fZ) => {
+        const QZ = [];
+        let aZ = ZZ;
+        do {
+          let ZZ = 127 & aZ;
+          aZ >>= 7, QZ.length > 0 && (ZZ |= 128), QZ.push(ZZ), void 0 !== fZ && fZ--
+        } while (aZ > 0 || fZ);
+        return QZ.reverse()
+      },
+      iZ = function(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const QZ = Array(ZZ.length).fill(null).map(((fZ, QZ) => ZZ.charCodeAt(QZ)));
+        return fZ && QZ.push(0), QZ
+      },
+      HZ = ZZ => [dZ(ZZ[0]), dZ(ZZ[1]), EZ(ZZ[2]), dZ(ZZ[3]), dZ(ZZ[4]), EZ(ZZ[5]), dZ(ZZ[6]), dZ(ZZ[7]), EZ(ZZ[8])],
+      PZ = (ZZ, fZ, QZ) => ({
+        type: ZZ,
+        contents: fZ && new Uint8Array(fZ.flat(10)),
+        children: QZ
+      }),
+      UZ = (ZZ, fZ, QZ, aZ, sZ) => PZ(ZZ, [cZ(fZ), WZ(QZ), aZ ?? []], sZ),
+      kZ = () => PZ("styp", [iZ("iso5"), SZ(0), iZ("iso5"), iZ("iso6"), iZ("mp41"), iZ("cmfc"), iZ("dash")]),
+      VZ = (ZZ, fZ) => {
+        const QZ = Math.max(0, ZZ.minWrittenTimestamp);
+        let aZ = Math.max(0, ZZ.maxWrittenEndTimestamp - QZ);
+        return Number.isFinite(aZ) || (aZ = 0), UZ("sidx", 1, 0, [SZ(1), SZ(CQ), eZ(vQ(QZ, CQ)), eZ(0), bZ(0), bZ(1), SZ(2147483647 & fZ), SZ(vQ(aZ, CQ)), SZ(0)])
+      },
+      DZ = ZZ => ({
+        type: "mdat",
+        largeSize: ZZ
+      }),
+      YZ = ZZ => PZ("moov", void 0, [OZ(ZZ.creationTime, ZZ.trackDatas), ...ZZ.trackDatas.map((fZ => FZ(fZ, ZZ.creationTime))), ZZ.isFragmented ? df(ZZ.trackDatas) : null, mf(ZZ)]),
+      OZ = (ZZ, fZ) => {
+        const QZ = Math.max(0, ...fZ.map((ZZ => Math.max(0, vQ(uQ(ZZ), CQ) + vQ(ZZ.startTimestampOffset ?? 0, CQ))))),
+          aZ = Math.max(0, ...fZ.map((ZZ => ZZ.track.id))) + 1,
+          sZ = !(0, yZ.oc)(ZZ) || !(0, yZ.oc)(QZ),
+          GZ = sZ ? eZ : SZ;
+        return UZ("mvhd", +sZ, 0, [GZ(ZZ), GZ(ZZ), SZ(CQ), GZ(QZ), dZ(1), XZ(1), Array(10).fill(0), HZ(yZ.q), Array(24).fill(0), SZ(aZ)])
+      },
+      FZ = (ZZ, fZ) => {
+        const QZ = KQ(ZZ),
+          aZ = null !== ZZ.startTimestampOffset && 0 !== ZZ.startTimestampOffset;
+        return PZ("trak", void 0, [TZ(ZZ, fZ), aZ ? RZ(ZZ) : null, mZ(ZZ, fZ), void 0 !== QZ.name ? PZ("udta", void 0, [PZ("name", [...yZ.td.encode(QZ.name)])]) : null])
+      },
+      TZ = (ZZ, fZ) => {
+        const QZ = Math.max(0, vQ(uQ(ZZ), CQ) + vQ(ZZ.startTimestampOffset ?? 0, CQ)),
+          aZ = !(0, yZ.oc)(fZ) || !(0, yZ.oc)(QZ),
+          sZ = aZ ? eZ : SZ;
+        let GZ;
+        if ("video" === ZZ.type && ZZ.track.metadata.transformationMatrix) GZ = ZZ.track.metadata.transformationMatrix;
+        else if ("video" === ZZ.type) {
+          const {
+            rotation: fZ,
+            flip: QZ
+          } = ZZ.track.metadata, aZ = (0, yZ.Bc)((0, yZ.Xc)(fZ ?? 0), (0, yZ.ed)(QZ ? -1 : 1, 1));
+          GZ = (0, yZ.db)(aZ, ZZ.info.width, ZZ.info.height)
+        } else GZ = yZ.q;
+        let pZ = 2;
+        !1 !== ZZ.track.metadata.disposition?.default && (pZ |= 1);
+        const rZ = "video" === ZZ.type ? 0 : "audio" === ZZ.type ? 1 : "subtitle" === ZZ.type ? 2 : (0, yZ.U)(ZZ);
+        return UZ("tkhd", +aZ, pZ, [sZ(fZ), sZ(fZ), SZ(ZZ.track.id), SZ(0), sZ(QZ), Array(8).fill(0), bZ(0), bZ(rZ), XZ("audio" === ZZ.type ? 1 : 0), bZ(0), HZ(GZ), dZ("video" === ZZ.type ? ZZ.info.width : 0), dZ("video" === ZZ.type ? ZZ.info.height : 0)])
+      },
+      RZ = ZZ => {
+        const fZ = ZZ.startTimestampOffset;
+        if ((0, yZ.V)(null !== fZ), fZ > 0) {
+          const QZ = vQ(fZ, CQ),
+            aZ = vQ(uQ(ZZ), CQ),
+            sZ = !(0, yZ.oc)(QZ) || !(0, yZ.oc)(aZ),
+            GZ = sZ ? eZ : SZ,
+            pZ = sZ ? MZ : LZ;
+          return PZ("edts", void 0, [UZ("elst", sZ ? 1 : 0, 0, [SZ(2), GZ(QZ), pZ(-1), dZ(1), GZ(aZ), pZ(0), dZ(1)])])
+        } {
+          const QZ = vQ(-fZ, ZZ.timescale),
+            aZ = Math.max(0, vQ(uQ(ZZ), CQ) + vQ(fZ, CQ)),
+            sZ = !(0, yZ.cc)(QZ) || !(0, yZ.oc)(aZ),
+            GZ = sZ ? eZ : SZ,
+            pZ = sZ ? MZ : LZ;
+          return PZ("edts", void 0, [UZ("elst", sZ ? 1 : 0, 0, [SZ(1), GZ(aZ), pZ(QZ), dZ(1)])])
+        }
+      },
+      mZ = (ZZ, fZ) => PZ("mdia", void 0, [lZ(ZZ, fZ), jZ(!0, xZ[ZZ.type], wZ[ZZ.type]), BZ(ZZ)]),
+      lZ = (ZZ, fZ) => {
+        const QZ = vQ(uQ(ZZ), ZZ.timescale),
+          aZ = !(0, yZ.oc)(fZ) || !(0, yZ.oc)(QZ),
+          sZ = aZ ? eZ : SZ;
+        return UZ("mdhd", +aZ, 0, [sZ(fZ), sZ(fZ), SZ(ZZ.timescale), sZ(QZ), bZ(rQ(ZZ.track.metadata.languageCode ?? yZ.K)), bZ(0)])
+      },
+      xZ = {
+        video: "vide",
+        audio: "soun",
+        subtitle: "text"
+      },
+      wZ = {
+        video: "MediabunnyVideoHandler",
+        audio: "MediabunnySoundHandler",
+        subtitle: "MediabunnyTextHandler"
+      },
+      jZ = function(ZZ, fZ, QZ) {
+        let aZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "\0\0\0\0";
+        return UZ("hdlr", 0, 0, [ZZ ? iZ("mhlr") : SZ(0), iZ(fZ), iZ(aZ), SZ(0), SZ(0), iZ(QZ, !0)])
+      },
+      BZ = ZZ => PZ("minf", void 0, [Zf[ZZ.type](), ff(), sf(ZZ)]),
+      Zf = {
+        video: () => UZ("vmhd", 0, 1, [bZ(0), bZ(0), bZ(0), bZ(0)]),
+        audio: () => UZ("smhd", 0, 0, [bZ(0), bZ(0)]),
+        subtitle: () => UZ("nmhd", 0, 0)
+      },
+      ff = () => PZ("dinf", void 0, [Qf()]),
+      Qf = () => UZ("dref", 0, 0, [SZ(1)], [af()]),
+      af = () => UZ("url ", 0, 1),
+      sf = ZZ => {
+        const fZ = ZZ.compositionTimeOffsetTable.length > 1 || ZZ.compositionTimeOffsetTable.some((ZZ => 0 !== ZZ.sampleCompositionTimeOffset));
+        return PZ("stbl", void 0, [Gf(ZZ), Af(ZZ), fZ ? Mf(ZZ) : null, fZ ? Xf(ZZ) : null, Sf(ZZ), Lf(ZZ), ef(ZZ), Wf(ZZ)])
+      },
+      Gf = ZZ => {
+        let fZ;
+        if ("video" === ZZ.type) fZ = pf(QQ(ZZ.track.source._codec, ZZ.info.decoderConfig.codec), ZZ);
+        else if ("audio" === ZZ.type) {
+          const QZ = sQ(ZZ.track.source._codec, ZZ.info.decoderConfig.codec, ZZ.muxer.isQuickTime);
+          (0, yZ.V)(QZ), fZ = If(QZ, ZZ)
+        } else "subtitle" === ZZ.type && (fZ = bf(pQ[ZZ.track.source._codec], ZZ));
+        return (0, yZ.V)(fZ), UZ("stsd", 0, 0, [SZ(1)], [fZ])
+      },
+      pf = (ZZ, fZ) => PZ(ZZ, [Array(6).fill(0), bZ(1), bZ(0), bZ(0), Array(12).fill(0), bZ(fZ.info.width), bZ(fZ.info.height), SZ(4718592), SZ(4718592), SZ(0), bZ(1), cZ(hZ.c.length), iZ(hZ.c), Array(31 - hZ.c.length).fill(0), bZ(fZ.info.hasAlphaChannel ? 32 : 24), AZ(65535)], [aQ[fZ.track.source._codec]?.(fZ) ?? null, rf(fZ), (0, yZ.qb)(fZ.info.decoderConfig.colorSpace) ? null : Nf(fZ), yf(fZ)]),
+      yf = ZZ => 0 === ZZ.avgBitrate && 0 === ZZ.maxBitrate ? null : PZ("btrt", [SZ(0), SZ(ZZ.maxBitrate), SZ(ZZ.avgBitrate)]),
+      rf = ZZ => ZZ.info.pixelAspectRatio.num === ZZ.info.pixelAspectRatio.den ? null : PZ("pasp", [SZ(ZZ.info.pixelAspectRatio.num), SZ(ZZ.info.pixelAspectRatio.den)]),
+      Nf = ZZ => {
+        const fZ = ZZ.info.decoderConfig.colorSpace;
+        return PZ("colr", [iZ(ZZ.muxer.isQuickTime ? "nclc" : "nclx"), bZ(null != fZ?.primaries ? yZ.g[fZ.primaries] : 2), bZ(null != fZ?.transfer ? yZ.C[fZ.transfer] : 2), bZ(null != fZ?.matrix ? yZ.u[fZ.matrix] : 2), ZZ.muxer.isQuickTime ? [] : cZ((fZ?.fullRange ? 1 : 0) << 7)])
+      },
+      gf = ZZ => {
+        if (!ZZ.info.decoderConfig) return null;
+        const fZ = ZZ.info.decoderConfig,
+          QZ = fZ.codec.split("."),
+          aZ = Number(QZ[1]),
+          sZ = Number(QZ[2]),
+          GZ = (Number(QZ[3]) << 4) + ((QZ[4] ? Number(QZ[4]) : 1) << 1) + (QZ[8] ? Number(QZ[8]) : Number(fZ.colorSpace?.fullRange ?? 0)),
+          pZ = QZ[5] ? Number(QZ[5]) : fZ.colorSpace?.primaries ? yZ.g[fZ.colorSpace.primaries] : 1,
+          rZ = QZ[6] ? Number(QZ[6]) : fZ.colorSpace?.transfer ? yZ.C[fZ.colorSpace.transfer] : 1,
+          NZ = QZ[7] ? Number(QZ[7]) : fZ.colorSpace?.matrix ? yZ.u[fZ.colorSpace.matrix] : 1;
+        return UZ("vpcC", 1, 0, [cZ(aZ), cZ(sZ), cZ(GZ), cZ(pZ), cZ(rZ), cZ(NZ), bZ(0)])
+      },
+      If = (ZZ, fZ) => {
+        let QZ, aZ = 0,
+          GZ = 16;
+        const pZ = sZ.n.includes(fZ.track.source._codec);
+        if (pZ) {
+          const ZZ = fZ.track.source._codec,
+            {
+              sampleSize: QZ
+            } = (0, sZ.O)(ZZ);
+          GZ = 8 * QZ, GZ > 16 && (aZ = 1)
+        }
+        if (fZ.muxer.isQuickTime && (aZ = 1), 0 === aZ) QZ = [Array(6).fill(0), bZ(1), bZ(aZ), bZ(0), SZ(0), bZ(fZ.info.numberOfChannels), bZ(GZ), bZ(0), bZ(0), bZ(fZ.info.sampleRate < 65536 ? fZ.info.sampleRate : 0), bZ(0)];
+        else {
+          const ZZ = pZ ? 0 : -2;
+          QZ = [Array(6).fill(0), bZ(1), bZ(aZ), bZ(0), SZ(0), bZ(fZ.info.numberOfChannels), bZ(Math.min(GZ, 16)), AZ(ZZ), bZ(0), bZ(fZ.info.sampleRate < 65536 ? fZ.info.sampleRate : 0), bZ(0), pZ ? [SZ(1), SZ(GZ / 8), SZ(fZ.info.numberOfChannels * GZ / 8)] : [SZ(0), SZ(0), SZ(0)], SZ(2)]
+        }
+        return PZ(ZZ, QZ, [GQ(fZ.track.source._codec, fZ.muxer.isQuickTime)?.(fZ) ?? null, yf(fZ)])
+      },
+      Cf = ZZ => {
+        let fZ;
+        switch (ZZ.track.source._codec) {
+          case "aac":
+            fZ = 64;
+            break;
+          case "mp3":
+            fZ = 107;
+            break;
+          case "vorbis":
+            fZ = 221;
+            break;
+          default:
+            throw new Error(`Unhandled audio codec: ${ZZ.track.source._codec}`)
+        }
+        let QZ = [...cZ(fZ), ...cZ(21), ...WZ(0), ...SZ(ZZ.maxBitrate), ...SZ(ZZ.avgBitrate)];
+        if (ZZ.info.decoderConfig.description) {
+          const fZ = (0, yZ.yd)(ZZ.info.decoderConfig.description);
+          QZ = [...QZ, ...cZ(5), ...tZ(fZ.byteLength), ...fZ]
+        }
+        return QZ = [...bZ(1), ...cZ(0), ...cZ(4), ...tZ(QZ.length), ...QZ, ...cZ(6), ...cZ(1), ...cZ(2)], QZ = [...cZ(3), ...tZ(QZ.length), ...QZ], UZ("esds", 0, 0, QZ)
+      },
+      Kf = ZZ => PZ("wave", void 0, [vf(ZZ), uf(ZZ), PZ("\0\0\0\0")]),
+      vf = ZZ => PZ("frma", [iZ(sQ(ZZ.track.source._codec, ZZ.info.decoderConfig.codec, ZZ.muxer.isQuickTime))]),
+      uf = ZZ => {
+        const {
+          littleEndian: fZ
+        } = (0, sZ.O)(ZZ.track.source._codec);
+        return PZ("enda", [bZ(+fZ)])
+      },
+      qf = ZZ => {
+        let fZ = ZZ.info.numberOfChannels,
+          QZ = 3840,
+          aZ = ZZ.info.sampleRate,
+          sZ = 0,
+          GZ = 0,
+          pZ = new Uint8Array(0);
+        const rZ = ZZ.info.decoderConfig?.description;
+        if (rZ) {
+          (0, yZ.V)(rZ.byteLength >= 18);
+          const ZZ = (0, yZ.yd)(rZ),
+            NZ = (0, uZ.ob)(ZZ);
+          fZ = NZ.outputChannelCount, QZ = NZ.preSkip, aZ = NZ.inputSampleRate, sZ = NZ.outputGain, GZ = NZ.channelMappingFamily, NZ.channelMappingTable && (pZ = NZ.channelMappingTable)
+        }
+        return PZ("dOps", [cZ(0), cZ(fZ), bZ(QZ), SZ(aZ), AZ(sZ), cZ(GZ), ...pZ])
+      },
+      zf = ZZ => {
+        const fZ = ZZ.info.decoderConfig?.description;
+        (0, yZ.V)(fZ);
+        const QZ = (0, yZ.yd)(fZ);
+        return UZ("dfLa", 0, 0, [...QZ.subarray(4)])
+      },
+      hf = ZZ => {
+        const {
+          littleEndian: fZ,
+          sampleSize: QZ
+        } = (0, sZ.O)(ZZ.track.source._codec);
+        return UZ("pcmC", 0, 0, [cZ(+fZ), cZ(8 * QZ)])
+      },
+      of = ZZ => {
+        (0, yZ.V)(ZZ.info.primingPacket);
+        const fZ = (0, uZ.gb)(ZZ.info.primingPacket.data);
+        if (!fZ) throw new Error("Couldn't extract AC-3 frame info from the audio packet. Ensure the packets contain valid AC-3 sync frames (as specified in ETSI TS 102 366).");
+        const QZ = new Uint8Array(3),
+          aZ = new qZ.e(QZ);
+        return aZ.writeBits(2, fZ.fscod), aZ.writeBits(5, fZ.bsid), aZ.writeBits(3, fZ.bsmod), aZ.writeBits(3, fZ.acmod), aZ.writeBits(1, fZ.lfeon), aZ.writeBits(5, fZ.bitRateCode), aZ.writeBits(5, 0), PZ("dac3", [...QZ])
+      },
+      nf = ZZ => {
+        (0, yZ.V)(ZZ.info.primingPacket);
+        const fZ = (0, uZ.kb)(ZZ.info.primingPacket.data);
+        if (!fZ) throw new Error("Couldn't extract E-AC-3 frame info from the audio packet. Ensure the packets contain valid E-AC-3 sync frames (as specified in ETSI TS 102 366).");
+        let QZ = 16;
+        for (const pZ of fZ.substreams) QZ += 23, pZ.numDepSub > 0 ? QZ += 9 : QZ += 1;
+        const aZ = Math.ceil(QZ / 8),
+          sZ = new Uint8Array(aZ),
+          GZ = new qZ.e(sZ);
+        GZ.writeBits(13, fZ.dataRate), GZ.writeBits(3, fZ.substreams.length - 1);
+        for (const pZ of fZ.substreams) GZ.writeBits(2, pZ.fscod), GZ.writeBits(5, pZ.bsid), GZ.writeBits(1, 0), GZ.writeBits(1, 0), GZ.writeBits(3, pZ.bsmod), GZ.writeBits(3, pZ.acmod), GZ.writeBits(1, pZ.lfeon), GZ.writeBits(3, 0), GZ.writeBits(4, pZ.numDepSub), pZ.numDepSub > 0 ? GZ.writeBits(9, pZ.chanLoc) : GZ.writeBits(1, 0);
+        return PZ("dec3", [...sZ])
+      },
+      Jf = ZZ => {
+        (0, yZ.V)(ZZ.info.primingPacket);
+        const fZ = (0, uZ.jb)(ZZ.info.primingPacket.data);
+        if (!fZ) throw new Error("Couldn't extract DTS frame info from the audio packet. Ensure the packets contain valid DTS frames as specified in ETSI TS 102 114.");
+        return PZ("ddts", [...(0, uZ.x)(fZ)])
+      },
+      bf = (ZZ, fZ) => PZ(ZZ, [Array(6).fill(0), bZ(1)], [yQ[fZ.track.source._codec](fZ), yf(fZ)]),
+      Af = ZZ => UZ("stts", 0, 0, [SZ(ZZ.timeToSampleTable.length), ZZ.timeToSampleTable.map((ZZ => [SZ(ZZ.sampleCount), SZ(ZZ.sampleDelta)]))]),
+      Wf = ZZ => {
+        if (ZZ.samples.every((ZZ => "key" === ZZ.type))) return null;
+        const fZ = [...ZZ.samples.entries()].filter((ZZ => {
+          let [, fZ] = ZZ;
+          return "key" === fZ.type
+        }));
+        return UZ("stss", 0, 0, [SZ(fZ.length), fZ.map((ZZ => {
+          let [fZ] = ZZ;
+          return SZ(fZ + 1)
+        }))])
+      },
+      Sf = ZZ => UZ("stsc", 0, 0, [SZ(ZZ.compactlyCodedChunkTable.length), ZZ.compactlyCodedChunkTable.map((ZZ => [SZ(ZZ.firstChunk), SZ(ZZ.samplesPerChunk), SZ(1)]))]),
+      Lf = ZZ => {
+        if ("audio" === ZZ.type && ZZ.info.requiresPcmTransformation) {
+          const {
+            sampleSize: fZ
+          } = (0, sZ.O)(ZZ.track.source._codec);
+          return UZ("stsz", 0, 0, [SZ(fZ * ZZ.info.numberOfChannels), SZ(ZZ.samples.reduce(((fZ, QZ) => fZ + vQ(QZ.duration, ZZ.timescale)), 0))])
+        }
+        return UZ("stsz", 0, 0, [SZ(0), SZ(ZZ.samples.length), ZZ.samples.map((ZZ => SZ(ZZ.size)))])
+      },
+      ef = ZZ => ZZ.finalizedChunks.length > 0 && (0, yZ.uc)(ZZ.finalizedChunks).offset >= 2 ** 32 ? UZ("co64", 0, 0, [SZ(ZZ.finalizedChunks.length), ZZ.finalizedChunks.map((ZZ => eZ(ZZ.offset)))]) : UZ("stco", 0, 0, [SZ(ZZ.finalizedChunks.length), ZZ.finalizedChunks.map((ZZ => SZ(ZZ.offset)))]),
+      Mf = ZZ => UZ("ctts", 1, 0, [SZ(ZZ.compositionTimeOffsetTable.length), ZZ.compositionTimeOffsetTable.map((ZZ => [SZ(ZZ.sampleCount), LZ(ZZ.sampleCompositionTimeOffset)]))]),
+      Xf = ZZ => {
+        let fZ = 1 / 0,
+          QZ = -1 / 0,
+          aZ = 1 / 0,
+          sZ = -1 / 0;
+        (0, yZ.V)(ZZ.compositionTimeOffsetTable.length > 0), (0, yZ.V)(ZZ.samples.length > 0);
+        for (let pZ = 0; pZ < ZZ.compositionTimeOffsetTable.length; pZ++) {
+          const aZ = ZZ.compositionTimeOffsetTable[pZ];
+          fZ = Math.min(fZ, aZ.sampleCompositionTimeOffset), QZ = Math.max(QZ, aZ.sampleCompositionTimeOffset)
+        }
+        for (let pZ = 0; pZ < ZZ.samples.length; pZ++) {
+          const fZ = ZZ.samples[pZ];
+          aZ = Math.min(aZ, vQ(fZ.timestamp, ZZ.timescale)), sZ = Math.max(sZ, vQ(fZ.timestamp + fZ.duration, ZZ.timescale))
+        }
+        const GZ = Math.max(-fZ, 0);
+        return sZ >= 2 ** 31 ? null : UZ("cslg", 0, 0, [LZ(GZ), LZ(fZ), LZ(QZ), LZ(aZ), LZ(sZ)])
+      },
+      df = ZZ => PZ("mvex", void 0, ZZ.map(Ef)),
+      Ef = ZZ => UZ("trex", 0, 0, [SZ(ZZ.track.id), SZ(1), SZ(0), SZ(0), SZ(0)]),
+      tf = (ZZ, fZ) => PZ("moof", void 0, [Hf(ZZ), ...fZ.map(Uf)]),
+      Hf = ZZ => UZ("mfhd", 0, 0, [SZ(ZZ)]),
+      Pf = ZZ => {
+        let fZ = 0,
+          QZ = 0;
+        const aZ = "delta" === ZZ.type;
+        return QZ |= +aZ, fZ |= aZ ? 1 : 2, fZ << 24 | QZ << 16
+      },
+      Uf = ZZ => PZ("traf", void 0, [kf(ZZ), Vf(ZZ), Df(ZZ)]),
+      kf = ZZ => {
+        (0, yZ.V)(ZZ.currentChunk);
+        let fZ = 0;
+        fZ |= 8, fZ |= 16, fZ |= 32, fZ |= 131072;
+        const QZ = ZZ.currentChunk.samples[1] ?? ZZ.currentChunk.samples[0],
+          aZ = {
+            duration: QZ.timescaleUnitsToNextSample,
+            size: QZ.size,
+            flags: Pf(QZ)
+          };
+        return UZ("tfhd", 0, 131128, [SZ(ZZ.track.id), SZ(aZ.duration), SZ(aZ.size), SZ(aZ.flags)])
+      },
+      Vf = ZZ => ((0, yZ.V)(ZZ.currentChunk), UZ("tfdt", 1, 0, [eZ(vQ(ZZ.currentChunk.startTimestamp, ZZ.timescale))])),
+      Df = ZZ => {
+        (0, yZ.V)(ZZ.currentChunk);
+        const fZ = ZZ.currentChunk.samples.map((ZZ => ZZ.timescaleUnitsToNextSample)),
+          QZ = ZZ.currentChunk.samples.map((ZZ => ZZ.size)),
+          aZ = ZZ.currentChunk.samples.map(Pf),
+          sZ = ZZ.currentChunk.samples.map((fZ => vQ(fZ.timestamp - fZ.decodeTimestamp, ZZ.timescale))),
+          GZ = new Set(fZ),
+          pZ = new Set(QZ),
+          rZ = new Set(aZ),
+          NZ = new Set(sZ),
+          gZ = 2 === rZ.size && aZ[0] !== aZ[1],
+          IZ = GZ.size > 1,
+          CZ = pZ.size > 1,
+          KZ = !gZ && rZ.size > 1,
+          vZ = NZ.size > 1 || [...NZ].some((ZZ => 0 !== ZZ));
+        let uZ = 0;
+        return uZ |= 1, uZ |= 4 * +gZ, uZ |= 256 * +IZ, uZ |= 512 * +CZ, uZ |= 1024 * +KZ, uZ |= 2048 * +vZ, UZ("trun", 1, uZ, [SZ(ZZ.currentChunk.samples.length), SZ(ZZ.currentChunk.offset - ZZ.currentChunk.moofOffset || 0), gZ ? SZ(aZ[0]) : [], ZZ.currentChunk.samples.map(((ZZ, GZ) => [IZ ? SZ(fZ[GZ]) : [], CZ ? SZ(QZ[GZ]) : [], KZ ? SZ(aZ[GZ]) : [], vZ ? LZ(sZ[GZ]) : []]))])
+      },
+      Yf = ZZ => UZ("tfra", 1, 0, [SZ(ZZ.track.id), SZ(63), SZ(ZZ.finalizedChunks.length), ZZ.finalizedChunks.map((fZ => [eZ(vQ(fZ.samples[0].timestamp, ZZ.timescale)), eZ(fZ.moofOffset), SZ(fZ.trafIndex + 1), SZ(1), SZ(1)]))]),
+      Of = () => UZ("mfro", 0, 0, [SZ(0)]),
+      Ff = () => PZ("vtte"),
+      Tf = (ZZ, fZ, QZ, aZ, sZ) => PZ("vttc", void 0, [null !== sZ ? PZ("vsid", [LZ(sZ)]) : null, null !== QZ ? PZ("iden", [...yZ.td.encode(QZ)]) : null, null !== fZ ? PZ("ctim", [...yZ.td.encode((0, zZ.e)(fZ))]) : null, null !== aZ ? PZ("sttg", [...yZ.td.encode(aZ)]) : null, PZ("payl", [...yZ.td.encode(ZZ)])]),
+      Rf = ZZ => PZ("vtta", [...yZ.td.encode(ZZ)]),
+      mf = ZZ => {
+        const fZ = [],
+          QZ = ZZ.format._options.metadataFormat ?? "auto",
+          aZ = ZZ.output._metadataTags;
+        if ("mdir" === QZ || "auto" === QZ && !ZZ.isQuickTime) {
+          const ZZ = Bf(aZ);
+          ZZ && fZ.push(ZZ)
+        } else if ("mdta" === QZ) {
+          const ZZ = ZQ(aZ);
+          ZZ && fZ.push(ZZ)
+        } else("udta" === QZ || "auto" === QZ && ZZ.isQuickTime) && lf(fZ, ZZ.output._metadataTags);
+        return 0 === fZ.length ? null : PZ("udta", void 0, fZ)
+      },
+      lf = (ZZ, fZ) => {
+        for (const {
+            key: QZ,
+            value: aZ
+          }
+          of(0, yZ.tc)(fZ)) switch (QZ) {
+          case "title":
+            ZZ.push(xf("\xa9nam", aZ));
+            break;
+          case "description":
+            ZZ.push(xf("\xa9des", aZ));
+            break;
+          case "artist":
+            ZZ.push(xf("\xa9ART", aZ));
+            break;
+          case "album":
+            ZZ.push(xf("\xa9alb", aZ));
+            break;
+          case "albumArtist":
+            ZZ.push(xf("albr", aZ));
+            break;
+          case "genre":
+            ZZ.push(xf("\xa9gen", aZ));
+            break;
+          case "date":
+            ZZ.push(xf("\xa9day", aZ.toISOString().slice(0, 10)));
+            break;
+          case "comment":
+            ZZ.push(xf("\xa9cmt", aZ));
+            break;
+          case "lyrics":
+            ZZ.push(xf("\xa9lyr", aZ));
+            break;
+          case "raw":
+          case "discNumber":
+          case "discsTotal":
+          case "trackNumber":
+          case "tracksTotal":
+          case "beatsPerMinute":
+          case "images":
+            break;
+          default:
+            (0, yZ.U)(QZ)
+        }
+        if (fZ.raw)
+          for (const QZ in fZ.raw) {
+            const aZ = fZ.raw[QZ];
+            null == aZ || 4 !== QZ.length || ZZ.some((ZZ => ZZ.type === QZ)) || ("string" === typeof aZ ? ZZ.push(xf(QZ, aZ)) : aZ instanceof Uint8Array && ZZ.push(PZ(QZ, Array.from(aZ))))
+          }
+      },
+      xf = (ZZ, fZ) => {
+        const QZ = yZ.td.encode(fZ);
+        return PZ(ZZ, [bZ(QZ.length), bZ(rQ("und")), Array.from(QZ)])
+      },
+      wf = {
+        "image/jpeg": 13,
+        "image/png": 14,
+        "image/bmp": 27
+      },
+      jf = (ZZ, fZ) => {
+        const QZ = [];
+        for (const {
+            key: aZ,
+            value: sZ
+          }
+          of(0, yZ.tc)(ZZ)) switch (aZ) {
+          case "title":
+            QZ.push({
+              key: fZ ? "title" : "\xa9nam",
+              value: fQ(sZ)
+            });
+            break;
+          case "description":
+            QZ.push({
+              key: fZ ? "description" : "\xa9des",
+              value: fQ(sZ)
+            });
+            break;
+          case "artist":
+            QZ.push({
+              key: fZ ? "artist" : "\xa9ART",
+              value: fQ(sZ)
+            });
+            break;
+          case "album":
+            QZ.push({
+              key: fZ ? "album" : "\xa9alb",
+              value: fQ(sZ)
+            });
+            break;
+          case "albumArtist":
+            QZ.push({
+              key: fZ ? "album_artist" : "aART",
+              value: fQ(sZ)
+            });
+            break;
+          case "comment":
+            QZ.push({
+              key: fZ ? "comment" : "\xa9cmt",
+              value: fQ(sZ)
+            });
+            break;
+          case "genre":
+            QZ.push({
+              key: fZ ? "genre" : "\xa9gen",
+              value: fQ(sZ)
+            });
+            break;
+          case "beatsPerMinute":
+            fZ || QZ.push({
+              key: "tmpo",
+              value: PZ("data", [SZ(21), SZ(0), bZ(sZ)])
+            });
+            break;
+          case "lyrics":
+            QZ.push({
+              key: fZ ? "lyrics" : "\xa9lyr",
+              value: fQ(sZ)
+            });
+            break;
+          case "date":
+            QZ.push({
+              key: fZ ? "date" : "\xa9day",
+              value: fQ(sZ.toISOString().slice(0, 10))
+            });
+            break;
+          case "images":
+            for (const ZZ of sZ) "coverFront" === ZZ.kind && QZ.push({
+              key: "covr",
+              value: PZ("data", [SZ(wf[ZZ.mimeType] ?? 0), SZ(0), Array.from(ZZ.data)])
+            });
+            break;
+          case "trackNumber":
+            if (fZ) {
+              const fZ = void 0 !== ZZ.tracksTotal ? `${sZ}/${ZZ.tracksTotal}` : sZ.toString();
+              QZ.push({
+                key: "track",
+                value: fQ(fZ)
+              })
+            } else QZ.push({
+              key: "trkn",
+              value: PZ("data", [SZ(0), SZ(0), bZ(0), bZ(sZ), bZ(ZZ.tracksTotal ?? 0), bZ(0)])
+            });
+            break;
+          case "discNumber":
+            fZ || QZ.push({
+              key: "disc",
+              value: PZ("data", [SZ(0), SZ(0), bZ(0), bZ(sZ), bZ(ZZ.discsTotal ?? 0), bZ(0)])
+            });
+            break;
+          case "tracksTotal":
+          case "discsTotal":
+          case "raw":
+            break;
+          default:
+            (0, yZ.U)(aZ)
+        }
+        if (ZZ.raw)
+          for (const aZ in ZZ.raw) {
+            const sZ = ZZ.raw[aZ];
+            null == sZ || !fZ && 4 !== aZ.length || QZ.some((ZZ => ZZ.key === aZ)) || ("string" === typeof sZ ? QZ.push({
+              key: aZ,
+              value: fQ(sZ)
+            }) : sZ instanceof Uint8Array ? QZ.push({
+              key: aZ,
+              value: PZ("data", [SZ(0), SZ(0), Array.from(sZ)])
+            }) : sZ instanceof KZ.e && QZ.push({
+              key: aZ,
+              value: PZ("data", [SZ(wf[sZ.mimeType] ?? 0), SZ(0), Array.from(sZ.data)])
+            }))
+          }
+        return QZ
+      },
+      Bf = ZZ => {
+        const fZ = jf(ZZ, !1);
+        return 0 === fZ.length ? null : UZ("meta", 0, 0, void 0, [jZ(!1, "mdir", "", "appl"), PZ("ilst", void 0, fZ.map((ZZ => PZ(ZZ.key, void 0, [ZZ.value]))))])
+      },
+      ZQ = ZZ => {
+        const fZ = jf(ZZ, !0);
+        return 0 === fZ.length ? null : PZ("meta", void 0, [jZ(!1, "mdta", ""), UZ("keys", 0, 0, [SZ(fZ.length)], fZ.map((ZZ => PZ("mdta", [...yZ.td.encode(ZZ.key)])))), PZ("ilst", void 0, fZ.map(((ZZ, fZ) => {
+          const QZ = String.fromCharCode(...SZ(fZ + 1));
+          return PZ(QZ, void 0, [ZZ.value])
+        })))])
+      },
+      fQ = ZZ => PZ("data", [SZ(1), SZ(0), ...yZ.td.encode(ZZ)]),
+      QQ = (ZZ, fZ) => {
+        switch (ZZ) {
+          case "avc":
+            return fZ.startsWith("avc3") ? "avc3" : "avc1";
+          case "hevc":
+            return "hvc1";
+          case "vp8":
+            return "vp08";
+          case "vp9":
+            return "vp09";
+          case "av1":
+            return "av01";
+          case "prores":
+            return fZ
+        }
+      },
+      aQ = {
+        avc: ZZ => ZZ.info.decoderConfig && PZ("avcC", [...(0, yZ.yd)(ZZ.info.decoderConfig.description)]),
+        hevc: ZZ => ZZ.info.decoderConfig && PZ("hvcC", [...(0, yZ.yd)(ZZ.info.decoderConfig.description)]),
+        vp8: gf,
+        vp9: gf,
+        av1: ZZ => PZ("av1C", (0, sZ.F)(ZZ.info.decoderConfig.codec)),
+        prores: null
+      },
+      sQ = (ZZ, fZ, QZ) => {
+        switch (ZZ) {
+          case "aac":
+          case "mp3":
+          case "vorbis":
+            return "mp4a";
+          case "opus":
+            return "Opus";
+          case "flac":
+            return "fLaC";
+          case "ulaw":
+            return "ulaw";
+          case "alaw":
+            return "alaw";
+          case "pcm-u8":
+            return "raw ";
+          case "pcm-s8":
+            return "sowt";
+          case "ac3":
+            return "ac-3";
+          case "eac3":
+            return "ec-3";
+          case "dts":
+            return fZ
+        }
+        if (QZ) switch (ZZ) {
+          case "pcm-s16":
+            return "sowt";
+          case "pcm-s16be":
+            return "twos";
+          case "pcm-s24":
+          case "pcm-s24be":
+            return "in24";
+          case "pcm-s32":
+          case "pcm-s32be":
+            return "in32";
+          case "pcm-f32":
+          case "pcm-f32be":
+            return "fl32";
+          case "pcm-f64":
+          case "pcm-f64be":
+            return "fl64"
+        } else switch (ZZ) {
+          case "pcm-s16":
+          case "pcm-s16be":
+          case "pcm-s24":
+          case "pcm-s24be":
+          case "pcm-s32":
+          case "pcm-s32be":
+            return "ipcm";
+          case "pcm-f32":
+          case "pcm-f32be":
+          case "pcm-f64":
+          case "pcm-f64be":
+            return "fpcm"
+        }
+      },
+      GQ = (ZZ, fZ) => {
+        switch (ZZ) {
+          case "aac":
+          case "mp3":
+          case "vorbis":
+            return Cf;
+          case "opus":
+            return qf;
+          case "flac":
+            return zf;
+          case "ac3":
+            return of;
+          case "eac3":
+            return nf;
+          case "dts":
+            return Jf
+        }
+        if (fZ) switch (ZZ) {
+          case "pcm-s24":
+          case "pcm-s24be":
+          case "pcm-s32":
+          case "pcm-s32be":
+          case "pcm-f32":
+          case "pcm-f32be":
+          case "pcm-f64":
+          case "pcm-f64be":
+            return Kf
+        } else switch (ZZ) {
+          case "pcm-s16":
+          case "pcm-s16be":
+          case "pcm-s24":
+          case "pcm-s24be":
+          case "pcm-s32":
+          case "pcm-s32be":
+          case "pcm-f32":
+          case "pcm-f32be":
+          case "pcm-f64":
+          case "pcm-f64be":
+            return hf
+        }
+        return null
+      },
+      pQ = {
+        webvtt: "wvtt"
+      },
+      yQ = {
+        webvtt: ZZ => PZ("vttC", [...yZ.td.encode(ZZ.info.config.description)])
+      },
+      rQ = ZZ => {
+        (0, yZ.V)(3 === ZZ.length);
+        let fZ = 0;
+        for (let QZ = 0; QZ < 3; QZ++) fZ <<= 5, fZ += ZZ.charCodeAt(QZ) - 96;
+        return fZ
+      };
+    var NQ = QZ(43474),
+      gQ = QZ(43480);
+    const IQ = ZZ => {
+        const fZ = ZZ.filePos,
+          QZ = gZ(ZZ, 9),
+          aZ = new qZ.e(QZ);
+        if (4095 !== aZ.readBits(12)) return null;
+        aZ.skipBits(1);
+        if (0 !== aZ.readBits(2)) return null;
+        const sZ = aZ.readBits(1),
+          GZ = aZ.readBits(2) + 1,
+          pZ = aZ.readBits(4);
+        if (15 === pZ) return null;
+        aZ.skipBits(1);
+        const yZ = aZ.readBits(3);
+        if (0 === yZ) throw new Error("ADTS frames with channel configuration 0 are not supported.");
+        aZ.skipBits(1), aZ.skipBits(1), aZ.skipBits(1), aZ.skipBits(1);
+        const rZ = aZ.readBits(13);
+        aZ.skipBits(11);
+        const NZ = aZ.readBits(2) + 1;
+        if (1 !== NZ) throw new Error("ADTS frames with more than one AAC frame are not supported.");
+        let IZ = null;
+        return 1 === sZ ? ZZ.filePos -= 2 : IZ = aZ.readBits(16), {
+          objectType: GZ,
+          samplingFrequencyIndex: pZ,
+          channelConfiguration: yZ,
+          frameLength: rZ,
+          numberOfAacFrames: NZ,
+          crcCheck: IZ,
+          startPos: fZ
+        }
+      },
+      CQ = 57600,
+      KQ = ZZ => {
+        const fZ = {},
+          QZ = ZZ.track;
+        return void 0 !== QZ.metadata.name && (fZ.name = QZ.metadata.name), fZ
+      },
+      vQ = function(ZZ, fZ) {
+        const QZ = ZZ * fZ;
+        return !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? Math.round(QZ) : QZ
+      },
+      uQ = ZZ => {
+        if (0 === ZZ.samples.length) return 0;
+        let fZ = 1 / 0,
+          QZ = -1 / 0;
+        for (let aZ = 0; aZ < ZZ.samples.length; aZ++) {
+          const sZ = ZZ.samples[aZ];
+          sZ.timestamp < fZ && (fZ = sZ.timestamp), sZ.timestamp + sZ.duration > QZ && (QZ = sZ.timestamp + sZ.duration)
+        }
+        return fZ === 1 / 0 ? 0 : QZ - fZ
+      };
+    class qQ extends vZ {
+      constructor(ZZ, fZ) {
+        super(ZZ), this.writer = null, this.boxWriter = null, this.initWriter = null, this.initBoxWriter = null, this.auxTarget = new gQ.b, this.auxWriter = new NQ.e(this.auxTarget, !1), this.auxBoxWriter = new oZ(this.auxWriter), this.mdat = null, this.ftypSize = null, this.trackDatas = [], this.allTracksKnown = (0, yZ.Oc)(), this.creationTime = Math.floor(Date.now() / 1e3) + 2082844800, this.finalizedChunks = [], this.wroteFragmentedHeader = !1, this.nextFragmentNumber = 1, this.maxWrittenTimestamp = -1 / 0, this.minWrittenTimestamp = 1 / 0, this.maxWrittenEndTimestamp = -1 / 0, this.segmentHeaderSize = null, this.format = fZ, this.formatOptions = {
+          ...fZ._options
+        }, this.isQuickTime = fZ instanceof kQ, this.isCmaf = fZ instanceof UQ, this.minimumFragmentDuration = this.formatOptions.minimumFragmentDuration ?? (fZ instanceof UQ ? 1 / 0 : 1), this.auxWriter.start()
+      }
+      async start() {
+        const ZZ = await this.mutex.acquire();
+        if (this.isCmaf ? (this.fastStart = "fragmented", this.isFragmented = !0) : (this.writer = await this.output._getRootWriter((ZZ => void 0 !== this.formatOptions.fastStart ? "fragmented" === this.formatOptions.fastStart : ZZ instanceof gQ.b)), this.boxWriter = new oZ(this.writer), this.fastStart = this.formatOptions.fastStart ?? (this.writer.target instanceof gQ.b && "in-memory"), this.isFragmented = "fragmented" === this.fastStart), this.isCmaf) {
+          if (!this.output._hasInitTarget()) throw new Error("CMAF outputs require the initTarget field in OutputOptions to be set; the init segment will be written to it.");
+          const ZZ = await this.output._getInitTarget(),
+            fZ = new NQ.e(ZZ, !0);
+          fZ.start(), this.initWriter = fZ, this.initBoxWriter = new oZ(fZ)
+        }
+        const fZ = this.output.tracks.some((ZZ => ZZ.isVideoTrack() && "avc" === ZZ.source._codec));
+        {
+          const ZZ = this.initBoxWriter ?? this.boxWriter;
+          if ((0, yZ.V)(ZZ), this.formatOptions.onFtyp && ZZ.writer.startTrackingWrites(), ZZ.writeBox((ZZ => {
+              const fZ = 512;
+              return ZZ.isQuickTime ? PZ("ftyp", [iZ("qt  "), SZ(fZ), iZ("qt  ")]) : ZZ.fragmented ? ZZ.cmaf ? PZ("ftyp", [iZ("iso5"), SZ(fZ), iZ("iso5"), iZ("iso6"), iZ("mp41"), iZ("cmfc"), iZ("dash")]) : PZ("ftyp", [iZ("iso5"), SZ(fZ), iZ("iso5"), iZ("iso6"), iZ("mp41")]) : PZ("ftyp", [iZ("isom"), SZ(fZ), iZ("isom"), ZZ.holdsAvc ? iZ("avc1") : [], iZ("mp41")])
+            })({
+              isQuickTime: this.isQuickTime,
+              holdsAvc: fZ,
+              fragmented: this.isFragmented,
+              cmaf: this.isCmaf
+            })), this.formatOptions.onFtyp) {
+            const {
+              data: fZ,
+              start: QZ
+            } = ZZ.writer.stopTrackingWrites();
+            this.formatOptions.onFtyp(fZ, QZ)
+          }
+          this.ftypSize = ZZ.writer.getPos(), this.isCmaf && await this.initWriter.flush()
+        }
+        if ("in-memory" === this.fastStart);
+        else if ("reserve" === this.fastStart) {
+          for (const QZ of this.output.tracks)
+            if (void 0 === QZ.metadata.maximumPacketCount) throw new Error("All tracks must specify maximumPacketCount in their metadata when using fastStart: 'reserve'.")
+        } else this.isFragmented || ((0, yZ.V)(this.writer), (0, yZ.V)(this.boxWriter), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = DZ(!0), this.boxWriter.writeBox(this.mdat));
+        await (this.writer?.flush());
+        for (const QZ of this.output.tracks) QZ.isVideoTrack() && QZ.metadata.decoderConfig ? this.getVideoTrackData(QZ, QZ.metadata.primingPacket ?? null, {
+          decoderConfig: QZ.metadata.decoderConfig
+        }) : QZ.isAudioTrack() && QZ.metadata.decoderConfig && this.getAudioTrackData(QZ, QZ.metadata.primingPacket ?? null, {
+          decoderConfig: QZ.metadata.decoderConfig
+        });
+        ZZ()
+      }
+      allTracksAreKnown() {
+        for (const ZZ of this.output.tracks)
+          if (!ZZ.source._closed && !this.trackDatas.some((fZ => fZ.track === ZZ))) return !1;
+        return !0
+      }
+      async getMimeType() {
+        await this.allTracksKnown.promise;
+        const ZZ = this.trackDatas.map((ZZ => {
+          if ("video" === ZZ.type) return ZZ.info.decoderConfig.codec;
+          if ("audio" === ZZ.type) return ZZ.info.decoderConfig.codec;
+          return {
+            webvtt: "wvtt"
+          } [ZZ.track.source._codec]
+        }));
+        return (ZZ => {
+          let fZ = (ZZ.hasVideo ? "video/" : ZZ.hasAudio ? "audio/" : "application/") + (ZZ.isQuickTime ? "quicktime" : "mp4");
+          ZZ.codecStrings.length > 0 && (fZ += `; codecs="${[...new Set(ZZ.codecStrings)].join(", ")}"`);
+          return fZ
+        })({
+          isQuickTime: this.isQuickTime,
+          hasVideo: this.trackDatas.some((ZZ => "video" === ZZ.type)),
+          hasAudio: this.trackDatas.some((ZZ => "audio" === ZZ.type)),
+          codecStrings: ZZ
+        })
+      }
+      getVideoTrackData(ZZ, fZ, QZ) {
+        const aZ = this.trackDatas.find((fZ => fZ.track === ZZ));
+        if (aZ) return aZ;
+        (0, sZ.U)(QZ, ZZ.source._codec), (0, yZ.V)(QZ), (0, yZ.V)(QZ.decoderConfig);
+        const GZ = {
+          ...QZ.decoderConfig
+        };
+        (0, yZ.V)(void 0 !== GZ.codedWidth), (0, yZ.V)(void 0 !== GZ.codedHeight);
+        let pZ = !1;
+        if ("avc" !== ZZ.source._codec || GZ.description) {
+          if ("hevc" === ZZ.source._codec && !GZ.description) {
+            if (!fZ) throw new Error("No HEVC description provided; you must therefore provide a priming packet.");
+            const ZZ = (0, uZ.V)(fZ.data);
+            if (!ZZ) throw new Error("Couldn't extract an HEVCDecoderConfigurationRecord from the HEVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.265) when not providing a description, or provide a description (must be an HEVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in HEVC format.");
+            GZ.description = (0, uZ.yb)(ZZ), pZ = !0
+          }
+        } else {
+          if (!fZ) throw new Error("No AVC description provided; you must therefore provide a priming packet.");
+          const ZZ = (0, uZ.T)(fZ.data);
+          if (!ZZ) throw new Error("Couldn't extract an AVCDecoderConfigurationRecord from the AVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.264) when not providing a description, or provide a description (must be an AVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in AVCC format.");
+          GZ.description = (0, uZ.vb)(ZZ), pZ = !0
+        }
+        const rZ = (0, yZ.xb)(1 / (ZZ.metadata.frameRate ?? CQ), 1e6).den,
+          NZ = GZ.displayAspectWidth,
+          gZ = GZ.displayAspectHeight,
+          IZ = void 0 === NZ || void 0 === gZ ? {
+            num: 1,
+            den: 1
+          } : (0, yZ.pd)({
+            num: NZ * GZ.codedHeight,
+            den: gZ * GZ.codedWidth
+          }),
+          CZ = "ap4h" === GZ.codec || "ap4x" === GZ.codec,
+          KZ = {
+            muxer: this,
+            track: ZZ,
+            type: "video",
+            info: {
+              width: GZ.codedWidth,
+              height: GZ.codedHeight,
+              pixelAspectRatio: IZ,
+              decoderConfig: GZ,
+              requiresAnnexBTransformation: pZ,
+              hasAlphaChannel: CZ
+            },
+            timescale: rZ,
+            samples: [],
+            sampleQueue: [],
+            timestampProcessingQueue: [],
+            timeToSampleTable: [],
+            compositionTimeOffsetTable: [],
+            lastTimescaleUnits: null,
+            lastSample: null,
+            startTimestampOffset: null,
+            finalizedChunks: [],
+            currentChunk: null,
+            compactlyCodedChunkTable: [],
+            closed: !1,
+            avgBitrate: ZZ.source._nominalBitrate ?? ZZ.metadata.averageBitrate ?? 0,
+            maxBitrate: ZZ.source._nominalBitrate ?? ZZ.metadata.bitrate ?? 0
+          };
+        return this.trackDatas.push(KZ), this.trackDatas.sort(((ZZ, fZ) => ZZ.track.id - fZ.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), KZ
+      }
+      getAudioTrackData(ZZ, fZ, QZ) {
+        const GZ = this.trackDatas.find((fZ => fZ.track === ZZ));
+        if (GZ) return GZ;
+        (0, sZ.S)(QZ, ZZ.source._codec), (0, yZ.V)(QZ), (0, yZ.V)(QZ.decoderConfig);
+        const pZ = {
+          ...QZ.decoderConfig
+        };
+        let NZ = !1;
+        if ("aac" === ZZ.source._codec && !pZ.description) {
+          if (!fZ) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
+          const ZZ = IQ(rZ.tempFromBytes(fZ.data));
+          if (!ZZ) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
+          const QZ = aZ.h[ZZ.samplingFrequencyIndex],
+            sZ = aZ.d[ZZ.channelConfiguration];
+          if (void 0 === QZ || void 0 === sZ) throw new Error("Invalid ADTS frame header.");
+          pZ.description = (0, aZ.j)({
+            objectType: ZZ.objectType,
+            outputSampleRate: QZ,
+            outputNumberOfChannels: sZ
+          }), NZ = !0
+        }
+        if (!fZ) {
+          if ("ac3" === ZZ.source._codec || "eac3" === ZZ.source._codec) throw new Error("AC-3/E-AC-3 require a priming packet.");
+          if ("dts" === ZZ.source._codec) throw new Error("DTS requires a priming packet.")
+        }
+        const gZ = {
+          muxer: this,
+          track: ZZ,
+          type: "audio",
+          info: {
+            numberOfChannels: QZ.decoderConfig.numberOfChannels,
+            sampleRate: QZ.decoderConfig.sampleRate,
+            decoderConfig: pZ,
+            requiresPcmTransformation: !this.isFragmented && sZ.n.includes(ZZ.source._codec),
+            expectedNextPcmPacketTimestamp: null,
+            requiresAdtsStripping: NZ,
+            primingPacket: fZ
+          },
+          timescale: pZ.sampleRate,
+          samples: [],
+          sampleQueue: [],
+          timestampProcessingQueue: [],
+          timeToSampleTable: [],
+          compositionTimeOffsetTable: [],
+          lastTimescaleUnits: null,
+          lastSample: null,
+          startTimestampOffset: null,
+          finalizedChunks: [],
+          currentChunk: null,
+          compactlyCodedChunkTable: [],
+          closed: !1,
+          avgBitrate: ZZ.source._nominalBitrate ?? ZZ.metadata.averageBitrate ?? 0,
+          maxBitrate: ZZ.source._nominalBitrate ?? ZZ.metadata.bitrate ?? 0
+        };
+        return this.trackDatas.push(gZ), this.trackDatas.sort(((ZZ, fZ) => ZZ.track.id - fZ.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), gZ
+      }
+      getSubtitleTrackData(ZZ, fZ) {
+        const QZ = this.trackDatas.find((fZ => fZ.track === ZZ));
+        if (QZ) return QZ;
+        (0, sZ.T)(fZ), (0, yZ.V)(fZ), (0, yZ.V)(fZ.config);
+        const aZ = {
+          muxer: this,
+          track: ZZ,
+          type: "subtitle",
+          info: {
+            config: fZ.config
+          },
+          timescale: 1e3,
+          samples: [],
+          sampleQueue: [],
+          timestampProcessingQueue: [],
+          timeToSampleTable: [],
+          compositionTimeOffsetTable: [],
+          lastTimescaleUnits: null,
+          lastSample: null,
+          startTimestampOffset: null,
+          finalizedChunks: [],
+          currentChunk: null,
+          compactlyCodedChunkTable: [],
+          closed: !1,
+          avgBitrate: ZZ.source._nominalBitrate ?? ZZ.metadata.averageBitrate ?? 0,
+          maxBitrate: ZZ.source._nominalBitrate ?? ZZ.metadata.bitrate ?? 0,
+          lastCueEndTimestamp: null,
+          cueQueue: [],
+          nextSourceId: 0,
+          cueToSourceId: new WeakMap
+        };
+        return this.trackDatas.push(aZ), this.trackDatas.sort(((ZZ, fZ) => ZZ.track.id - fZ.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), aZ
+      }
+      async addEncodedVideoPacket(ZZ, fZ, QZ) {
+        const aZ = await this.mutex.acquire();
+        try {
+          const aZ = this.getVideoTrackData(ZZ, fZ, QZ);
+          let sZ = fZ.data;
+          if (aZ.info.requiresAnnexBTransformation) {
+            const ZZ = [...(0, uZ.ab)(sZ)].map((ZZ => sZ.subarray(ZZ.offset, ZZ.offset + ZZ.length)));
+            if (0 === ZZ.length) throw new Error("Failed to transform packet data. Make sure all packets are provided in Annex B format, as specified in ITU-T-REC-H.264 and ITU-T-REC-H.265.");
+            sZ = (0, uZ.E)(ZZ, 4)
+          }
+          this.validateTimestamp(aZ.track, fZ.timestamp, "key" === fZ.type);
+          const GZ = this.createSampleForTrack(aZ, sZ, fZ.timestamp, fZ.duration, fZ.type);
+          await this.registerSample(aZ, GZ)
+        } finally {
+          aZ()
+        }
+      }
+      async addEncodedAudioPacket(ZZ, fZ, QZ) {
+        const aZ = await this.mutex.acquire();
+        try {
+          const aZ = this.getAudioTrackData(ZZ, fZ, QZ);
+          let GZ = fZ.data;
+          if (aZ.info.requiresAdtsStripping) {
+            const ZZ = IQ(rZ.tempFromBytes(GZ));
+            if (!ZZ) throw new Error("Expected ADTS frame, didn't get one.");
+            const fZ = null === ZZ.crcCheck ? 7 : 9;
+            GZ = GZ.subarray(fZ)
+          }
+          this.validateTimestamp(aZ.track, fZ.timestamp, "key" === fZ.type);
+          let pZ = fZ.timestamp,
+            yZ = fZ.duration;
+          if (aZ.info.requiresPcmTransformation) {
+            const ZZ = (0, sZ.O)(aZ.info.decoderConfig.codec).sampleSize * aZ.info.numberOfChannels;
+            if (yZ = GZ.byteLength / ZZ / aZ.info.sampleRate, null !== aZ.info.expectedNextPcmPacketTimestamp) {
+              const ZZ = pZ - aZ.info.expectedNextPcmPacketTimestamp;
+              if (ZZ < .01) pZ = aZ.info.expectedNextPcmPacketTimestamp;
+              else {
+                const fZ = await this.padWithSilence(aZ, aZ.info.expectedNextPcmPacketTimestamp, ZZ);
+                pZ = aZ.info.expectedNextPcmPacketTimestamp + fZ
+              }
+            }
+            aZ.info.expectedNextPcmPacketTimestamp = pZ + yZ
+          }
+          const NZ = this.createSampleForTrack(aZ, GZ, pZ, yZ, fZ.type);
+          await this.registerSample(aZ, NZ)
+        } finally {
+          aZ()
+        }
+      }
+      async padWithSilence(ZZ, fZ, QZ) {
+        const aZ = vQ(QZ, ZZ.timescale);
+        if (QZ = aZ / ZZ.timescale, aZ > 0) {
+          const {
+            sampleSize: GZ,
+            silentValue: pZ
+          } = (0, sZ.O)(ZZ.info.decoderConfig.codec), yZ = aZ * ZZ.info.numberOfChannels, rZ = new Uint8Array(GZ * yZ).fill(pZ), NZ = this.createSampleForTrack(ZZ, new Uint8Array(rZ.buffer), fZ, QZ, "key");
+          await this.registerSample(ZZ, NZ)
+        }
+        return QZ
+      }
+      async addSubtitleCue(ZZ, fZ, QZ) {
+        const aZ = await this.mutex.acquire();
+        try {
+          const aZ = this.getSubtitleTrackData(ZZ, QZ);
+          this.validateTimestamp(aZ.track, fZ.timestamp, !0), "webvtt" === ZZ.source._codec && (aZ.cueQueue.push(fZ), await this.processWebVTTCues(aZ, fZ.timestamp))
+        } finally {
+          aZ()
+        }
+      }
+      async processWebVTTCues(ZZ, fZ) {
+        for (; ZZ.cueQueue.length > 0;) {
+          ZZ.lastCueEndTimestamp ??= Math.min(0, ZZ.cueQueue[0].timestamp);
+          const QZ = new Set([]);
+          for (const NZ of ZZ.cueQueue)(0, yZ.V)(NZ.timestamp <= fZ), (0, yZ.V)(ZZ.lastCueEndTimestamp <= NZ.timestamp + NZ.duration), QZ.add(Math.max(NZ.timestamp, ZZ.lastCueEndTimestamp)), QZ.add(NZ.timestamp + NZ.duration);
+          const aZ = [...QZ].sort(((ZZ, fZ) => ZZ - fZ)),
+            sZ = aZ[0],
+            GZ = aZ[1] ?? sZ;
+          if (fZ < GZ) break;
+          if (ZZ.lastCueEndTimestamp < sZ) {
+            this.auxWriter.seek(0);
+            const fZ = Ff();
+            this.auxBoxWriter.writeBox(fZ);
+            const QZ = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
+              aZ = this.createSampleForTrack(ZZ, QZ, ZZ.lastCueEndTimestamp, sZ - ZZ.lastCueEndTimestamp, "key");
+            await this.registerSample(ZZ, aZ), ZZ.lastCueEndTimestamp = sZ
+          }
+          this.auxWriter.seek(0);
+          for (let fZ = 0; fZ < ZZ.cueQueue.length; fZ++) {
+            const QZ = ZZ.cueQueue[fZ];
+            if (QZ.timestamp >= GZ) break;
+            zZ.i.lastIndex = 0;
+            const aZ = zZ.i.test(QZ.text),
+              pZ = QZ.timestamp + QZ.duration;
+            let yZ = ZZ.cueToSourceId.get(QZ);
+            if (void 0 === yZ && GZ < pZ && (yZ = ZZ.nextSourceId++, ZZ.cueToSourceId.set(QZ, yZ)), QZ.notes) {
+              const ZZ = Rf(QZ.notes);
+              this.auxBoxWriter.writeBox(ZZ)
+            }
+            const rZ = Tf(QZ.text, aZ ? sZ : null, QZ.identifier ?? null, QZ.settings ?? null, yZ ?? null);
+            this.auxBoxWriter.writeBox(rZ), pZ === GZ && ZZ.cueQueue.splice(fZ--, 1)
+          }
+          const pZ = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
+            rZ = this.createSampleForTrack(ZZ, pZ, sZ, GZ - sZ, "key");
+          await this.registerSample(ZZ, rZ), ZZ.lastCueEndTimestamp = GZ
+        }
+      }
+      createSampleForTrack(ZZ, fZ, QZ, aZ, sZ) {
+        return {
+          timestamp: QZ,
+          decodeTimestamp: QZ,
+          duration: aZ,
+          data: fZ,
+          size: fZ.byteLength,
+          type: sZ,
+          timescaleUnitsToNextSample: vQ(aZ, ZZ.timescale)
+        }
+      }
+      processTimestamps(ZZ, fZ) {
+        if (0 === ZZ.timestampProcessingQueue.length) return;
+        if ("audio" === ZZ.type && ZZ.info.requiresPcmTransformation) {
+          (0, yZ.V)(!this.isFragmented), ZZ.startTimestampOffset ??= ZZ.timestampProcessingQueue[0].timestamp;
+          let fZ = 0;
+          for (let QZ = 0; QZ < ZZ.timestampProcessingQueue.length; QZ++) {
+            const aZ = ZZ.timestampProcessingQueue[QZ];
+            fZ += vQ(aZ.duration, ZZ.timescale)
+          }
+          if (0 === ZZ.timeToSampleTable.length) ZZ.timeToSampleTable.push({
+            sampleCount: fZ,
+            sampleDelta: 1
+          });
+          else {
+            (0, yZ.uc)(ZZ.timeToSampleTable).sampleCount += fZ
+          }
+          return void(ZZ.timestampProcessingQueue.length = 0)
+        }
+        const QZ = ZZ.timestampProcessingQueue.map((ZZ => ZZ.timestamp)).sort(((ZZ, fZ) => ZZ - fZ));
+        this.isFragmented ? ZZ.startTimestampOffset ??= Math.min(QZ[0], 0) : ZZ.startTimestampOffset ??= QZ[0];
+        for (let aZ = 0; aZ < ZZ.timestampProcessingQueue.length; aZ++) {
+          const fZ = ZZ.timestampProcessingQueue[aZ];
+          fZ.decodeTimestamp = QZ[aZ];
+          const sZ = vQ(fZ.timestamp - fZ.decodeTimestamp, ZZ.timescale),
+            GZ = vQ(fZ.duration, ZZ.timescale);
+          if (null !== ZZ.lastTimescaleUnits) {
+            (0, yZ.V)(ZZ.lastSample);
+            const QZ = vQ(fZ.decodeTimestamp, ZZ.timescale, !1),
+              aZ = Math.round(QZ - ZZ.lastTimescaleUnits);
+            if ((0, yZ.V)(aZ >= 0), ZZ.lastTimescaleUnits += aZ, ZZ.lastSample.timescaleUnitsToNextSample = aZ, !this.isFragmented) {
+              let fZ = (0, yZ.uc)(ZZ.timeToSampleTable);
+              if ((0, yZ.V)(fZ), 1 === fZ.sampleCount) {
+                fZ.sampleDelta = aZ;
+                const QZ = ZZ.timeToSampleTable[ZZ.timeToSampleTable.length - 2];
+                QZ && QZ.sampleDelta === aZ && (QZ.sampleCount++, ZZ.timeToSampleTable.pop(), fZ = QZ)
+              } else fZ.sampleDelta !== aZ && (fZ.sampleCount--, ZZ.timeToSampleTable.push(fZ = {
+                sampleCount: 1,
+                sampleDelta: aZ
+              }));
+              fZ.sampleDelta === GZ ? fZ.sampleCount++ : ZZ.timeToSampleTable.push({
+                sampleCount: 1,
+                sampleDelta: GZ
+              });
+              const QZ = (0, yZ.uc)(ZZ.compositionTimeOffsetTable);
+              (0, yZ.V)(QZ), QZ.sampleCompositionTimeOffset === sZ ? QZ.sampleCount++ : ZZ.compositionTimeOffsetTable.push({
+                sampleCount: 1,
+                sampleCompositionTimeOffset: sZ
+              })
+            }
+          } else ZZ.lastTimescaleUnits = vQ(fZ.decodeTimestamp, ZZ.timescale, !1), this.isFragmented || (ZZ.timeToSampleTable.push({
+            sampleCount: 1,
+            sampleDelta: GZ
+          }), ZZ.compositionTimeOffsetTable.push({
+            sampleCount: 1,
+            sampleCompositionTimeOffset: sZ
+          }));
+          ZZ.lastSample = fZ
+        }
+        if (ZZ.timestampProcessingQueue.length = 0, (0, yZ.V)(ZZ.lastSample), (0, yZ.V)(null !== ZZ.lastTimescaleUnits), void 0 !== fZ && 0 === ZZ.lastSample.timescaleUnitsToNextSample) {
+          (0, yZ.V)("key" === fZ.type);
+          const QZ = vQ(fZ.timestamp, ZZ.timescale, !1),
+            aZ = Math.round(QZ - ZZ.lastTimescaleUnits);
+          ZZ.lastSample.timescaleUnitsToNextSample = aZ
+        }
+      }
+      async registerSample(ZZ, fZ) {
+        "key" === fZ.type && this.processTimestamps(ZZ, fZ), ZZ.timestampProcessingQueue.push(fZ), this.isFragmented ? (ZZ.sampleQueue.push(fZ), await this.interleaveSamples()) : "reserve" === this.fastStart ? await this.registerSampleFastStartReserve(ZZ, fZ) : await this.addSampleToTrack(ZZ, fZ)
+      }
+      async addSampleToTrack(ZZ, fZ) {
+        if (!this.isFragmented && (ZZ.samples.push(fZ), "reserve" === this.fastStart)) {
+          const fZ = ZZ.track.metadata.maximumPacketCount;
+          if ((0, yZ.V)(void 0 !== fZ), ZZ.samples.length > fZ) throw new Error(`Track #${ZZ.track.id} has already reached the maximum packet count (${fZ}). Either add less packets or increase the maximum packet count.`)
+        }
+        let QZ = !1;
+        if (ZZ.currentChunk) {
+          ZZ.currentChunk.startTimestamp = Math.min(ZZ.currentChunk.startTimestamp, fZ.timestamp);
+          const aZ = fZ.timestamp - ZZ.currentChunk.startTimestamp;
+          if (this.isFragmented) {
+            const sZ = this.trackDatas.every((QZ => {
+              if (ZZ === QZ) return "key" === fZ.type;
+              const aZ = QZ.sampleQueue[0];
+              return aZ ? "key" === aZ.type : QZ.closed
+            }));
+            aZ >= this.minimumFragmentDuration && sZ && fZ.timestamp > this.maxWrittenTimestamp && (QZ = !0, await this.finalizeFragment())
+          } else QZ = aZ >= .5
+        } else QZ = !0;
+        QZ && (ZZ.currentChunk && await this.finalizeCurrentChunk(ZZ), ZZ.currentChunk = {
+          startTimestamp: fZ.timestamp,
+          samples: [],
+          offset: null,
+          moofOffset: null,
+          trafIndex: null
+        }), (0, yZ.V)(ZZ.currentChunk), ZZ.currentChunk.samples.push(fZ), this.isFragmented && (this.maxWrittenTimestamp = Math.max(this.maxWrittenTimestamp, fZ.timestamp), this.maxWrittenEndTimestamp = Math.max(this.maxWrittenEndTimestamp, fZ.timestamp + fZ.duration), this.minWrittenTimestamp = Math.min(this.minWrittenTimestamp, fZ.timestamp))
+      }
+      async finalizeCurrentChunk(ZZ) {
+        if ((0, yZ.V)(!this.isFragmented), (0, yZ.V)(this.writer), !ZZ.currentChunk) return;
+        ZZ.finalizedChunks.push(ZZ.currentChunk), this.finalizedChunks.push(ZZ.currentChunk);
+        let fZ = ZZ.currentChunk.samples.length;
+        if ("audio" === ZZ.type && ZZ.info.requiresPcmTransformation && (fZ = ZZ.currentChunk.samples.reduce(((fZ, QZ) => fZ + vQ(QZ.duration, ZZ.timescale)), 0)), 0 !== ZZ.compactlyCodedChunkTable.length && (0, yZ.uc)(ZZ.compactlyCodedChunkTable).samplesPerChunk === fZ || ZZ.compactlyCodedChunkTable.push({
+            firstChunk: ZZ.finalizedChunks.length,
+            samplesPerChunk: fZ
+          }), "in-memory" !== this.fastStart) {
+          ZZ.currentChunk.offset = this.writer.getPos();
+          for (const fZ of ZZ.currentChunk.samples)(0, yZ.V)(fZ.data), this.writer.write(fZ.data), fZ.data = null;
+          await this.writer.flush()
+        } else ZZ.currentChunk.offset = 0
+      }
+      async interleaveSamples() {
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if ((0, yZ.V)(this.isFragmented), ZZ || this.allTracksAreKnown()) ZZ: for (;;) {
+          let fZ = null,
+            QZ = 1 / 0;
+          for (const sZ of this.trackDatas) {
+            if (!ZZ && 0 === sZ.sampleQueue.length && !sZ.closed) break ZZ;
+            sZ.sampleQueue.length > 0 && sZ.sampleQueue[0].timestamp < QZ && (fZ = sZ, QZ = sZ.sampleQueue[0].timestamp)
+          }
+          if (!fZ) break;
+          const aZ = fZ.sampleQueue.shift();
+          await this.addSampleToTrack(fZ, aZ)
+        }
+      }
+      async finalizeFragment() {
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : !this.isCmaf;
+        if ((0, yZ.V)(this.isFragmented), !this.wroteFragmentedHeader) {
+          this.wroteFragmentedHeader = !0;
+          const ZZ = this.initBoxWriter ?? this.boxWriter;
+          (0, yZ.V)(ZZ), this.formatOptions.onMoov && ZZ.writer.startTrackingWrites(), this.ensureOneEnabledTrack();
+          const fZ = YZ(this);
+          if (ZZ.writeBox(fZ), this.formatOptions.onMoov) {
+            const {
+              data: fZ,
+              start: QZ
+            } = ZZ.writer.stopTrackingWrites();
+            this.formatOptions.onMoov(fZ, QZ)
+          }
+          if (this.isCmaf) {
+            (0, yZ.V)(this.initWriter), await this.initWriter.flush(), await this.initWriter.finalize(), this.writer = await this.output._getRootWriter(!0), this.boxWriter = new oZ(this.writer);
+            const ZZ = this.boxWriter.measureBox(kZ()),
+              fZ = this.boxWriter.measureBox(VZ(this, 0));
+            this.segmentHeaderSize = ZZ + fZ, this.writer.seek(this.segmentHeaderSize)
+          }
+        }(0, yZ.V)(this.writer), (0, yZ.V)(this.boxWriter);
+        const fZ = this.trackDatas.filter((ZZ => ZZ.currentChunk));
+        if (0 === fZ.length) return void(ZZ && await this.writer.flush());
+        const QZ = this.nextFragmentNumber++,
+          aZ = tf(QZ, fZ),
+          sZ = this.writer.getPos(),
+          GZ = sZ + this.boxWriter.measureBox(aZ);
+        let pZ = GZ + 8,
+          rZ = 1 / 0;
+        for (let KZ = 0; KZ < fZ.length; KZ++) {
+          const ZZ = fZ[KZ];
+          (0, yZ.V)(ZZ.currentChunk), (0, yZ.V)(null !== ZZ.startTimestampOffset), ZZ.currentChunk.offset = pZ, ZZ.currentChunk.moofOffset = sZ, ZZ.currentChunk.trafIndex = KZ, ZZ.currentChunk.startTimestamp -= ZZ.startTimestampOffset;
+          for (const fZ of ZZ.currentChunk.samples) pZ += fZ.size, fZ.timestamp -= ZZ.startTimestampOffset, fZ.decodeTimestamp -= ZZ.startTimestampOffset;
+          rZ = Math.min(rZ, ZZ.currentChunk.startTimestamp)
+        }
+        const NZ = pZ - GZ,
+          gZ = NZ >= 2 ** 32;
+        if (gZ)
+          for (const yZ of fZ) yZ.currentChunk.offset += 8;
+        this.formatOptions.onMoof && this.writer.startTrackingWrites();
+        const IZ = tf(QZ, fZ);
+        if (this.boxWriter.writeBox(IZ), this.formatOptions.onMoof) {
+          const {
+            data: ZZ,
+            start: fZ
+          } = this.writer.stopTrackingWrites();
+          this.formatOptions.onMoof(ZZ, fZ, rZ)
+        }(0, yZ.V)(this.writer.getPos() === GZ), this.formatOptions.onMdat && this.writer.startTrackingWrites();
+        const CZ = DZ(gZ);
+        CZ.size = NZ, this.boxWriter.writeBox(CZ), this.writer.seek(GZ + (gZ ? 16 : 8));
+        for (const yZ of fZ)
+          for (const ZZ of yZ.currentChunk.samples) this.writer.write(ZZ.data), ZZ.data = null;
+        if (this.formatOptions.onMdat) {
+          const {
+            data: ZZ,
+            start: fZ
+          } = this.writer.stopTrackingWrites();
+          this.formatOptions.onMdat(ZZ, fZ)
+        }
+        for (const yZ of fZ) yZ.finalizedChunks.push(yZ.currentChunk), this.finalizedChunks.push(yZ.currentChunk), yZ.currentChunk = null;
+        ZZ && await this.writer.flush()
+      }
+      async registerSampleFastStartReserve(ZZ, fZ) {
+        this.allTracksAreKnown() ? (this.mdat || await this.createFastStartReserveMdat(), await this.addSampleToTrack(ZZ, fZ)) : ZZ.sampleQueue.push(fZ)
+      }
+      async createFastStartReserveMdat() {
+        (0, yZ.V)(this.writer), (0, yZ.V)(this.boxWriter), this.ensureOneEnabledTrack();
+        const ZZ = YZ(this),
+          fZ = this.boxWriter.measureBox(ZZ) + this.computeSampleTableSizeUpperBound() + 4096;
+        (0, yZ.V)(null !== this.ftypSize), this.writer.seek(this.ftypSize + fZ), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = DZ(!0), this.boxWriter.writeBox(this.mdat);
+        for (const QZ of this.trackDatas) {
+          for (const ZZ of QZ.sampleQueue) await this.addSampleToTrack(QZ, ZZ);
+          QZ.sampleQueue.length = 0
+        }
+      }
+      computeSampleTableSizeUpperBound() {
+        (0, yZ.V)("reserve" === this.fastStart);
+        let ZZ = 0;
+        for (const fZ of this.trackDatas) {
+          const QZ = fZ.track.metadata.maximumPacketCount;
+          (0, yZ.V)(void 0 !== QZ), ZZ += 8 * Math.ceil(2 / 3 * QZ), ZZ += 4 * QZ, ZZ += 8 * Math.ceil(2 / 3 * QZ), ZZ += 12 * Math.ceil(2 / 3 * QZ), ZZ += 4 * QZ, ZZ += 8 * QZ
+        }
+        return ZZ
+      }
+      async onTrackClose(ZZ) {
+        const fZ = await this.mutex.acquire(),
+          QZ = this.trackDatas.find((fZ => fZ.track === ZZ));
+        QZ && (QZ.closed = !0, "subtitle" === QZ.type && "webvtt" === ZZ.source._codec && await this.processWebVTTCues(QZ, 1 / 0), this.processTimestamps(QZ)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), this.isFragmented && await this.interleaveSamples(), fZ()
+      }
+      ensureOneEnabledTrack() {
+        for (const ZZ of ["video", "audio", "subtitle"]) {
+          const fZ = this.trackDatas.filter((fZ => fZ.type === ZZ));
+          if (0 === fZ.length) continue;
+          if (!fZ.some((ZZ => !1 !== ZZ.track.metadata.disposition?.default))) {
+            const ZZ = fZ[0];
+            ZZ.track.metadata.disposition = {
+              ...ZZ.track.metadata.disposition,
+              default: !0
+            }
+          }
+        }
+      }
+      async forceFragmentFinalization() {
+        (0, yZ.V)(this.isFragmented);
+        const ZZ = await this.mutex.acquire();
+        try {
+          for (const ZZ of this.trackDatas) "subtitle" === ZZ.type && "webvtt" === ZZ.track.source._codec && await this.processWebVTTCues(ZZ, 1 / 0), this.processTimestamps(ZZ);
+          await this.interleaveSamples(!0), await this.finalizeFragment()
+        } finally {
+          ZZ()
+        }
+      }
+      async finalize() {
+        const ZZ = await this.mutex.acquire();
+        this.allTracksKnown.resolve(), this.ensureOneEnabledTrack(), this.mdat || "reserve" !== this.fastStart || await this.createFastStartReserveMdat();
+        for (const QZ of this.trackDatas) QZ.closed = !0, "subtitle" === QZ.type && "webvtt" === QZ.track.source._codec && await this.processWebVTTCues(QZ, 1 / 0), this.processTimestamps(QZ);
+        if (this.isFragmented) await this.interleaveSamples(!0), await this.finalizeFragment(!1);
+        else
+          for (const QZ of this.trackDatas) {
+            await this.finalizeCurrentChunk(QZ);
+            const ZZ = uQ(QZ);
+            if (ZZ > 0) {
+              let fZ = 0;
+              for (const ZZ of QZ.samples) fZ += ZZ.size;
+              QZ.avgBitrate = Math.round(8 * fZ / ZZ)
+            } else QZ.avgBitrate = 0;
+            let fZ = 0,
+              aZ = 0,
+              sZ = 0;
+            for (let GZ = 0; GZ < QZ.samples.length; GZ++) {
+              const ZZ = QZ.samples[GZ];
+              for (aZ += ZZ.size; ZZ.decodeTimestamp - QZ.samples[fZ].decodeTimestamp >= 1;) aZ -= QZ.samples[fZ].size, fZ++;
+              sZ = Math.max(sZ, aZ)
+            }
+            if (QZ.maxBitrate = 8 * sZ, null !== QZ.startTimestampOffset)
+              for (let GZ = 0; GZ < QZ.samples.length; GZ++) {
+                const ZZ = QZ.samples[GZ];
+                ZZ.timestamp -= QZ.startTimestampOffset, ZZ.decodeTimestamp -= QZ.startTimestampOffset
+              }
+          }
+        if ((0, yZ.V)(this.writer), (0, yZ.V)(this.boxWriter), "in-memory" === this.fastStart) {
+          let ZZ;
+          this.mdat = DZ(!1);
+          for (let QZ = 0; QZ < 2; QZ++) {
+            const fZ = YZ(this),
+              QZ = this.boxWriter.measureBox(fZ);
+            ZZ = this.boxWriter.measureBox(this.mdat);
+            let aZ = this.writer.getPos() + QZ + ZZ;
+            for (const sZ of this.finalizedChunks) {
+              sZ.offset = aZ;
+              for (const {
+                  data: fZ
+                }
+                of sZ.samples)(0, yZ.V)(fZ), aZ += fZ.byteLength, ZZ += fZ.byteLength
+            }
+            if (aZ < 2 ** 32) break;
+            ZZ >= 2 ** 32 && (this.mdat.largeSize = !0)
+          }
+          this.formatOptions.onMoov && this.writer.startTrackingWrites();
+          const fZ = YZ(this);
+          if (this.boxWriter.writeBox(fZ), this.formatOptions.onMoov) {
+            const {
+              data: ZZ,
+              start: fZ
+            } = this.writer.stopTrackingWrites();
+            this.formatOptions.onMoov(ZZ, fZ)
+          }
+          this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat.size = ZZ, this.boxWriter.writeBox(this.mdat);
+          for (const QZ of this.finalizedChunks)
+            for (const ZZ of QZ.samples)(0, yZ.V)(ZZ.data), this.writer.write(ZZ.data), ZZ.data = null;
+          if (this.formatOptions.onMdat) {
+            const {
+              data: ZZ,
+              start: fZ
+            } = this.writer.stopTrackingWrites();
+            this.formatOptions.onMdat(ZZ, fZ)
+          }
+        } else if (this.isFragmented)
+          if (this.isCmaf) {
+            const ZZ = null !== this.segmentHeaderSize ? this.writer.getPos() - this.segmentHeaderSize : 0;
+            this.writer.seek(0), this.boxWriter.writeBox(kZ()), this.boxWriter.writeBox(VZ(this, ZZ))
+          } else {
+            const ZZ = this.writer.getPos(),
+              QZ = (fZ = this.trackDatas, PZ("mfra", void 0, [...fZ.map(Yf), Of()]));
+            this.boxWriter.writeBox(QZ);
+            const aZ = this.writer.getPos() - ZZ;
+            this.writer.seek(this.writer.getPos() - 4), this.boxWriter.writeU32(aZ)
+          }
+        else {
+          (0, yZ.V)(this.mdat);
+          const ZZ = this.boxWriter.offsets.get(this.mdat);
+          (0, yZ.V)(void 0 !== ZZ);
+          const fZ = this.writer.getPos() - ZZ;
+          if (this.mdat.size = fZ, this.mdat.largeSize = fZ >= 2 ** 32, this.boxWriter.patchBox(this.mdat), this.formatOptions.onMdat) {
+            const {
+              data: ZZ,
+              start: fZ
+            } = this.writer.stopTrackingWrites();
+            this.formatOptions.onMdat(ZZ, fZ)
+          }
+          const QZ = YZ(this);
+          if ("reserve" === this.fastStart) {
+            (0, yZ.V)(null !== this.ftypSize), this.writer.seek(this.ftypSize), this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(QZ);
+            const ZZ = this.boxWriter.offsets.get(this.mdat) - this.writer.getPos();
+            this.boxWriter.writeBox({
+              type: "free",
+              size: ZZ
+            })
+          } else this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(QZ);
+          if (this.formatOptions.onMoov) {
+            const {
+              data: ZZ,
+              start: fZ
+            } = this.writer.stopTrackingWrites();
+            this.formatOptions.onMoov(ZZ, fZ)
+          }
+        }
+        var fZ;
+        ZZ()
+      }
+    }
+    class zQ {
+      constructor(ZZ) {
+        this.value = ZZ
+      }
+    }
+    class hQ {
+      constructor(ZZ) {
+        this.value = ZZ
+      }
+    }
+    class oQ {
+      constructor(ZZ) {
+        this.value = ZZ
+      }
+    }
+    class nQ {
+      constructor(ZZ) {
+        this.value = ZZ
+      }
+    }
+    var JQ;
+    ! function(ZZ) {
+      ZZ[ZZ.EBML = 440786851] = "EBML", ZZ[ZZ.EBMLVersion = 17030] = "EBMLVersion", ZZ[ZZ.EBMLReadVersion = 17143] = "EBMLReadVersion", ZZ[ZZ.EBMLMaxIDLength = 17138] = "EBMLMaxIDLength", ZZ[ZZ.EBMLMaxSizeLength = 17139] = "EBMLMaxSizeLength", ZZ[ZZ.DocType = 17026] = "DocType", ZZ[ZZ.DocTypeVersion = 17031] = "DocTypeVersion", ZZ[ZZ.DocTypeReadVersion = 17029] = "DocTypeReadVersion", ZZ[ZZ.Void = 236] = "Void", ZZ[ZZ.Segment = 408125543] = "Segment", ZZ[ZZ.SeekHead = 290298740] = "SeekHead", ZZ[ZZ.Seek = 19899] = "Seek", ZZ[ZZ.SeekID = 21419] = "SeekID", ZZ[ZZ.SeekPosition = 21420] = "SeekPosition", ZZ[ZZ.Duration = 17545] = "Duration", ZZ[ZZ.Info = 357149030] = "Info", ZZ[ZZ.TimestampScale = 2807729] = "TimestampScale", ZZ[ZZ.MuxingApp = 19840] = "MuxingApp", ZZ[ZZ.WritingApp = 22337] = "WritingApp", ZZ[ZZ.Tracks = 374648427] = "Tracks", ZZ[ZZ.TrackEntry = 174] = "TrackEntry", ZZ[ZZ.TrackNumber = 215] = "TrackNumber", ZZ[ZZ.TrackUID = 29637] = "TrackUID", ZZ[ZZ.TrackType = 131] = "TrackType", ZZ[ZZ.FlagEnabled = 185] = "FlagEnabled", ZZ[ZZ.FlagDefault = 136] = "FlagDefault", ZZ[ZZ.FlagForced = 21930] = "FlagForced", ZZ[ZZ.FlagOriginal = 21934] = "FlagOriginal", ZZ[ZZ.FlagHearingImpaired = 21931] = "FlagHearingImpaired", ZZ[ZZ.FlagVisualImpaired = 21932] = "FlagVisualImpaired", ZZ[ZZ.FlagCommentary = 21935] = "FlagCommentary", ZZ[ZZ.FlagLacing = 156] = "FlagLacing", ZZ[ZZ.Name = 21358] = "Name", ZZ[ZZ.Language = 2274716] = "Language", ZZ[ZZ.LanguageBCP47 = 2274717] = "LanguageBCP47", ZZ[ZZ.CodecID = 134] = "CodecID", ZZ[ZZ.CodecPrivate = 25506] = "CodecPrivate", ZZ[ZZ.CodecDelay = 22186] = "CodecDelay", ZZ[ZZ.SeekPreRoll = 22203] = "SeekPreRoll", ZZ[ZZ.DefaultDuration = 2352003] = "DefaultDuration", ZZ[ZZ.Video = 224] = "Video", ZZ[ZZ.PixelWidth = 176] = "PixelWidth", ZZ[ZZ.PixelHeight = 186] = "PixelHeight", ZZ[ZZ.DisplayWidth = 21680] = "DisplayWidth", ZZ[ZZ.DisplayHeight = 21690] = "DisplayHeight", ZZ[ZZ.DisplayUnit = 21682] = "DisplayUnit", ZZ[ZZ.AlphaMode = 21440] = "AlphaMode", ZZ[ZZ.Audio = 225] = "Audio", ZZ[ZZ.SamplingFrequency = 181] = "SamplingFrequency", ZZ[ZZ.Channels = 159] = "Channels", ZZ[ZZ.BitDepth = 25188] = "BitDepth", ZZ[ZZ.SimpleBlock = 163] = "SimpleBlock", ZZ[ZZ.BlockGroup = 160] = "BlockGroup", ZZ[ZZ.Block = 161] = "Block", ZZ[ZZ.BlockAdditions = 30113] = "BlockAdditions", ZZ[ZZ.BlockMore = 166] = "BlockMore", ZZ[ZZ.BlockAdditional = 165] = "BlockAdditional", ZZ[ZZ.BlockAddID = 238] = "BlockAddID", ZZ[ZZ.BlockDuration = 155] = "BlockDuration", ZZ[ZZ.ReferenceBlock = 251] = "ReferenceBlock", ZZ[ZZ.Cluster = 524531317] = "Cluster", ZZ[ZZ.Timestamp = 231] = "Timestamp", ZZ[ZZ.Cues = 475249515] = "Cues", ZZ[ZZ.CuePoint = 187] = "CuePoint", ZZ[ZZ.CueTime = 179] = "CueTime", ZZ[ZZ.CueTrackPositions = 183] = "CueTrackPositions", ZZ[ZZ.CueTrack = 247] = "CueTrack", ZZ[ZZ.CueClusterPosition = 241] = "CueClusterPosition", ZZ[ZZ.Colour = 21936] = "Colour", ZZ[ZZ.MatrixCoefficients = 21937] = "MatrixCoefficients", ZZ[ZZ.TransferCharacteristics = 21946] = "TransferCharacteristics", ZZ[ZZ.Primaries = 21947] = "Primaries", ZZ[ZZ.Range = 21945] = "Range", ZZ[ZZ.Projection = 30320] = "Projection", ZZ[ZZ.ProjectionType = 30321] = "ProjectionType", ZZ[ZZ.ProjectionPoseYaw = 30323] = "ProjectionPoseYaw", ZZ[ZZ.ProjectionPosePitch = 30324] = "ProjectionPosePitch", ZZ[ZZ.ProjectionPoseRoll = 30325] = "ProjectionPoseRoll", ZZ[ZZ.Attachments = 423732329] = "Attachments", ZZ[ZZ.AttachedFile = 24999] = "AttachedFile", ZZ[ZZ.FileDescription = 18046] = "FileDescription", ZZ[ZZ.FileName = 18030] = "FileName", ZZ[ZZ.FileMediaType = 18016] = "FileMediaType", ZZ[ZZ.FileData = 18012] = "FileData", ZZ[ZZ.FileUID = 18094] = "FileUID", ZZ[ZZ.Chapters = 272869232] = "Chapters", ZZ[ZZ.Tags = 307544935] = "Tags", ZZ[ZZ.Tag = 29555] = "Tag", ZZ[ZZ.Targets = 25536] = "Targets", ZZ[ZZ.TargetTypeValue = 26826] = "TargetTypeValue", ZZ[ZZ.TargetType = 25546] = "TargetType", ZZ[ZZ.TagTrackUID = 25541] = "TagTrackUID", ZZ[ZZ.TagEditionUID = 25545] = "TagEditionUID", ZZ[ZZ.TagChapterUID = 25540] = "TagChapterUID", ZZ[ZZ.TagAttachmentUID = 25542] = "TagAttachmentUID", ZZ[ZZ.SimpleTag = 26568] = "SimpleTag", ZZ[ZZ.TagName = 17827] = "TagName", ZZ[ZZ.TagLanguage = 17530] = "TagLanguage", ZZ[ZZ.TagString = 17543] = "TagString", ZZ[ZZ.TagBinary = 17541] = "TagBinary", ZZ[ZZ.ContentEncodings = 28032] = "ContentEncodings", ZZ[ZZ.ContentEncoding = 25152] = "ContentEncoding", ZZ[ZZ.ContentEncodingOrder = 20529] = "ContentEncodingOrder", ZZ[ZZ.ContentEncodingScope = 20530] = "ContentEncodingScope", ZZ[ZZ.ContentCompression = 20532] = "ContentCompression", ZZ[ZZ.ContentCompAlgo = 16980] = "ContentCompAlgo", ZZ[ZZ.ContentCompSettings = 16981] = "ContentCompSettings", ZZ[ZZ.ContentEncryption = 20533] = "ContentEncryption"
+    }(JQ || (JQ = {}));
+    JQ.EBML, JQ.Segment, JQ.SeekHead, JQ.Info, JQ.Cluster, JQ.Tracks, JQ.Cues, JQ.Attachments, JQ.Chapters, JQ.Tags;
+    const cQ = ZZ => ZZ < 256 ? 1 : ZZ < 65536 ? 2 : ZZ < 1 << 24 ? 3 : ZZ < 2 ** 32 ? 4 : ZZ < 2 ** 40 ? 5 : 6,
+      bQ = ZZ => ZZ < 256n ? 1 : ZZ < 65536n ? 2 : ZZ < 1n << 24n ? 3 : ZZ < 1n << 32n ? 4 : ZZ < 1n << 40n ? 5 : ZZ < 1n << 48n ? 6 : ZZ < 1n << 56n ? 7 : 8,
+      AQ = ZZ => ZZ >= -64 && ZZ < 64 ? 1 : ZZ >= -8192 && ZZ < 8192 ? 2 : ZZ >= -1048576 && ZZ < 1 << 20 ? 3 : ZZ >= -(1 << 27) && ZZ < 1 << 27 ? 4 : ZZ >= -(2 ** 34) && ZZ < 2 ** 34 ? 5 : 6;
+    class WQ {
+      constructor(ZZ) {
+        this.writer = ZZ, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap, this.dataOffsets = new WeakMap
+      }
+      writeByte(ZZ) {
+        this.helperView.setUint8(0, ZZ), this.writer.write(this.helper.subarray(0, 1))
+      }
+      writeFloat32(ZZ) {
+        this.helperView.setFloat32(0, ZZ, !1), this.writer.write(this.helper.subarray(0, 4))
+      }
+      writeFloat64(ZZ) {
+        this.helperView.setFloat64(0, ZZ, !1), this.writer.write(this.helper)
+      }
+      writeUnsignedInt(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : cQ(ZZ),
+          QZ = 0;
+        switch (fZ) {
+          case 6:
+            this.helperView.setUint8(QZ++, ZZ / 2 ** 40 | 0);
+          case 5:
+            this.helperView.setUint8(QZ++, ZZ / 2 ** 32 | 0);
+          case 4:
+            this.helperView.setUint8(QZ++, ZZ >> 24);
+          case 3:
+            this.helperView.setUint8(QZ++, ZZ >> 16);
+          case 2:
+            this.helperView.setUint8(QZ++, ZZ >> 8);
+          case 1:
+            this.helperView.setUint8(QZ++, ZZ);
+            break;
+          default:
+            throw new Error("Bad unsigned int size " + fZ)
+        }
+        this.writer.write(this.helper.subarray(0, QZ))
+      }
+      writeUnsignedBigInt(ZZ) {
+        let fZ = 0;
+        for (let QZ = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bQ(ZZ)) - 1; QZ >= 0; QZ--) this.helperView.setUint8(fZ++, Number(ZZ >> BigInt(8 * QZ) & 0xffn));
+        this.writer.write(this.helper.subarray(0, fZ))
+      }
+      writeSignedInt(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AQ(ZZ);
+        ZZ < 0 && (ZZ += 2 ** (8 * fZ)), this.writeUnsignedInt(ZZ, fZ)
+      }
+      writeVarInt(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (ZZ => {
+            if (ZZ < 127) return 1;
+            if (ZZ < 16383) return 2;
+            if (ZZ < 2097151) return 3;
+            if (ZZ < 268435455) return 4;
+            if (ZZ < 2 ** 35 - 1) return 5;
+            if (ZZ < 2 ** 42 - 1) return 6;
+            throw new Error("EBML varint size not supported " + ZZ)
+          })(ZZ),
+          QZ = 0;
+        switch (fZ) {
+          case 1:
+            this.helperView.setUint8(QZ++, 128 | ZZ);
+            break;
+          case 2:
+            this.helperView.setUint8(QZ++, 64 | ZZ >> 8), this.helperView.setUint8(QZ++, ZZ);
+            break;
+          case 3:
+            this.helperView.setUint8(QZ++, 32 | ZZ >> 16), this.helperView.setUint8(QZ++, ZZ >> 8), this.helperView.setUint8(QZ++, ZZ);
+            break;
+          case 4:
+            this.helperView.setUint8(QZ++, 16 | ZZ >> 24), this.helperView.setUint8(QZ++, ZZ >> 16), this.helperView.setUint8(QZ++, ZZ >> 8), this.helperView.setUint8(QZ++, ZZ);
+            break;
+          case 5:
+            this.helperView.setUint8(QZ++, 8 | ZZ / 2 ** 32 & 7), this.helperView.setUint8(QZ++, ZZ >> 24), this.helperView.setUint8(QZ++, ZZ >> 16), this.helperView.setUint8(QZ++, ZZ >> 8), this.helperView.setUint8(QZ++, ZZ);
+            break;
+          case 6:
+            this.helperView.setUint8(QZ++, 4 | ZZ / 2 ** 40 & 3), this.helperView.setUint8(QZ++, ZZ / 2 ** 32 | 0), this.helperView.setUint8(QZ++, ZZ >> 24), this.helperView.setUint8(QZ++, ZZ >> 16), this.helperView.setUint8(QZ++, ZZ >> 8), this.helperView.setUint8(QZ++, ZZ);
+            break;
+          default:
+            throw new Error("Bad EBML varint size " + fZ)
+        }
+        this.writer.write(this.helper.subarray(0, QZ))
+      }
+      writeAsciiString(ZZ) {
+        this.writer.write(new Uint8Array(ZZ.split("").map((ZZ => ZZ.charCodeAt(0)))))
+      }
+      writeEBML(ZZ) {
+        if (null !== ZZ)
+          if (ZZ instanceof Uint8Array) this.writer.write(ZZ);
+          else if (Array.isArray(ZZ))
+          for (const fZ of ZZ) this.writeEBML(fZ);
+        else if (this.offsets.set(ZZ, this.writer.getPos()), this.writeUnsignedInt(ZZ.id), Array.isArray(ZZ.data)) {
+          const fZ = this.writer.getPos(),
+            QZ = -1 === ZZ.size ? 1 : ZZ.size ?? 4; - 1 === ZZ.size ? this.writeByte(255) : this.writer.seek(this.writer.getPos() + QZ);
+          const aZ = this.writer.getPos();
+          if (this.dataOffsets.set(ZZ, aZ), this.writeEBML(ZZ.data), -1 !== ZZ.size) {
+            const ZZ = this.writer.getPos() - aZ,
+              sZ = this.writer.getPos();
+            this.writer.seek(fZ), this.writeVarInt(ZZ, QZ), this.writer.seek(sZ)
+          }
+        } else if ("number" === typeof ZZ.data) {
+          const fZ = ZZ.size ?? cQ(ZZ.data);
+          this.writeVarInt(fZ), this.writeUnsignedInt(ZZ.data, fZ)
+        } else if ("bigint" === typeof ZZ.data) {
+          const fZ = ZZ.size ?? bQ(ZZ.data);
+          this.writeVarInt(fZ), this.writeUnsignedBigInt(ZZ.data, fZ)
+        } else if ("string" === typeof ZZ.data) this.writeVarInt(ZZ.data.length), this.writeAsciiString(ZZ.data);
+        else if (ZZ.data instanceof Uint8Array) this.writeVarInt(ZZ.data.byteLength, ZZ.size), this.writer.write(ZZ.data);
+        else if (ZZ.data instanceof zQ) this.writeVarInt(4), this.writeFloat32(ZZ.data.value);
+        else if (ZZ.data instanceof hQ) this.writeVarInt(8), this.writeFloat64(ZZ.data.value);
+        else if (ZZ.data instanceof oQ) {
+          const fZ = ZZ.size ?? AQ(ZZ.data.value);
+          this.writeVarInt(fZ), this.writeSignedInt(ZZ.data.value, fZ)
+        } else if (ZZ.data instanceof nQ) {
+          const fZ = yZ.td.encode(ZZ.data.value);
+          this.writeVarInt(fZ.length), this.writer.write(fZ)
+        } else(0, yZ.U)(ZZ.data)
+      }
+    }
+    const SQ = {
+      avc: "V_MPEG4/ISO/AVC",
+      hevc: "V_MPEGH/ISO/HEVC",
+      vp8: "V_VP8",
+      vp9: "V_VP9",
+      av1: "V_AV1",
+      prores: "V_PRORES",
+      aac: "A_AAC",
+      mp3: "A_MPEG/L3",
+      opus: "A_OPUS",
+      vorbis: "A_VORBIS",
+      flac: "A_FLAC",
+      ac3: "A_AC3",
+      eac3: "A_EAC3",
+      dts: "A_DTS",
+      "pcm-u8": "A_PCM/INT/LIT",
+      "pcm-s16": "A_PCM/INT/LIT",
+      "pcm-s16be": "A_PCM/INT/BIG",
+      "pcm-s24": "A_PCM/INT/LIT",
+      "pcm-s24be": "A_PCM/INT/BIG",
+      "pcm-s32": "A_PCM/INT/LIT",
+      "pcm-s32be": "A_PCM/INT/BIG",
+      "pcm-f32": "A_PCM/FLOAT/IEEE",
+      "pcm-f64": "A_PCM/FLOAT/IEEE",
+      webvtt: "S_TEXT/WEBVTT"
+    };
+    const LQ = {
+      video: 1,
+      audio: 2,
+      subtitle: 17
+    };
+    class eQ extends vZ {
+      constructor(ZZ, fZ) {
+        super(ZZ), this.trackDatas = [], this.allTracksKnown = (0, yZ.Oc)(), this.segment = null, this.segmentInfo = null, this.seekHead = null, this.tracksElement = null, this.tagsElement = null, this.attachmentsElement = null, this.segmentDuration = null, this.cues = null, this.currentCluster = null, this.currentClusterStartMsTimestamp = null, this.currentClusterMaxMsTimestamp = null, this.trackDatasInCurrentCluster = new Map, this.startTimestamp = 1 / 0, this.endTimestamp = -1 / 0, this.warnedAboutTooNegativeTimestamp = !1, this.format = fZ
+      }
+      async start() {
+        const ZZ = await this.mutex.acquire();
+        this.writer = await this.output._getRootWriter(!!this.format._options.appendOnly), this.ebmlWriter = new WQ(this.writer), this.writeEBMLHeader(), this.createSegmentInfo(), this.createCues(), await this.writer.flush();
+        for (const fZ of this.output.tracks) fZ.isVideoTrack() && fZ.metadata.decoderConfig ? this.getVideoTrackData(fZ, fZ.metadata.primingPacket ?? null, {
+          decoderConfig: fZ.metadata.decoderConfig
+        }) : fZ.isAudioTrack() && fZ.metadata.decoderConfig && this.getAudioTrackData(fZ, fZ.metadata.primingPacket ?? null, {
+          decoderConfig: fZ.metadata.decoderConfig
+        });
+        ZZ()
+      }
+      writeEBMLHeader() {
+        this.format._options.onEbmlHeader && this.writer.startTrackingWrites();
+        const ZZ = {
+          id: JQ.EBML,
+          data: [{
+            id: JQ.EBMLVersion,
+            data: 1
+          }, {
+            id: JQ.EBMLReadVersion,
+            data: 1
+          }, {
+            id: JQ.EBMLMaxIDLength,
+            data: 4
+          }, {
+            id: JQ.EBMLMaxSizeLength,
+            data: 8
+          }, {
+            id: JQ.DocType,
+            data: this.format instanceof DQ ? "webm" : "matroska"
+          }, {
+            id: JQ.DocTypeVersion,
+            data: 4
+          }, {
+            id: JQ.DocTypeReadVersion,
+            data: 2
+          }]
+        };
+        if (this.ebmlWriter.writeEBML(ZZ), this.format._options.onEbmlHeader) {
+          const {
+            data: ZZ,
+            start: fZ
+          } = this.writer.stopTrackingWrites();
+          this.format._options.onEbmlHeader(ZZ, fZ)
+        }
+      }
+      maybeCreateSeekHead(ZZ) {
+        if (this.format._options.appendOnly) return;
+        const fZ = new Uint8Array([28, 83, 187, 107]),
+          QZ = new Uint8Array([21, 73, 169, 102]),
+          aZ = new Uint8Array([22, 84, 174, 107]),
+          sZ = new Uint8Array([25, 65, 164, 105]),
+          GZ = new Uint8Array([18, 84, 195, 103]),
+          pZ = {
+            id: JQ.SeekHead,
+            data: [{
+              id: JQ.Seek,
+              data: [{
+                id: JQ.SeekID,
+                data: QZ
+              }, {
+                id: JQ.SeekPosition,
+                size: 5,
+                data: ZZ ? this.ebmlWriter.offsets.get(this.segmentInfo) - this.segmentDataOffset : 0
+              }]
+            }, {
+              id: JQ.Seek,
+              data: [{
+                id: JQ.SeekID,
+                data: aZ
+              }, {
+                id: JQ.SeekPosition,
+                size: 5,
+                data: ZZ ? this.ebmlWriter.offsets.get(this.tracksElement) - this.segmentDataOffset : 0
+              }]
+            }, this.attachmentsElement ? {
+              id: JQ.Seek,
+              data: [{
+                id: JQ.SeekID,
+                data: sZ
+              }, {
+                id: JQ.SeekPosition,
+                size: 5,
+                data: ZZ ? this.ebmlWriter.offsets.get(this.attachmentsElement) - this.segmentDataOffset : 0
+              }]
+            } : null, this.tagsElement ? {
+              id: JQ.Seek,
+              data: [{
+                id: JQ.SeekID,
+                data: GZ
+              }, {
+                id: JQ.SeekPosition,
+                size: 5,
+                data: ZZ ? this.ebmlWriter.offsets.get(this.tagsElement) - this.segmentDataOffset : 0
+              }]
+            } : null, {
+              id: JQ.Seek,
+              data: [{
+                id: JQ.SeekID,
+                data: fZ
+              }, {
+                id: JQ.SeekPosition,
+                size: 5,
+                data: ZZ ? this.ebmlWriter.offsets.get(this.cues) - this.segmentDataOffset : 0
+              }]
+            }]
+          };
+        this.seekHead = pZ
+      }
+      createSegmentInfo() {
+        const ZZ = {
+          id: JQ.Duration,
+          data: new hQ(0)
+        };
+        this.segmentDuration = ZZ;
+        const fZ = {
+          id: JQ.Info,
+          data: [{
+            id: JQ.TimestampScale,
+            data: 1e6
+          }, {
+            id: JQ.MuxingApp,
+            data: hZ.c
+          }, {
+            id: JQ.WritingApp,
+            data: hZ.c
+          }, this.format._options.appendOnly ? null : ZZ]
+        };
+        this.segmentInfo = fZ
+      }
+      createTracks() {
+        const ZZ = {
+          id: JQ.Tracks,
+          data: []
+        };
+        this.tracksElement = ZZ;
+        for (const fZ of this.trackDatas) {
+          let QZ = SQ[fZ.track.source._codec];
+          (0, yZ.V)(QZ), "audio" === fZ.type && "dts" === fZ.track.source._codec && ("dtse" === fZ.info.decoderConfig.codec ? QZ = "A_DTS/EXPRESS" : "dtsl" === fZ.info.decoderConfig.codec && (QZ = "A_DTS/LOSSLESS"));
+          let aZ = 0;
+          if ("audio" === fZ.type && "opus" === fZ.track.source._codec) {
+            aZ = 8e7;
+            const ZZ = fZ.info.decoderConfig.description;
+            if (ZZ) {
+              const fZ = (0, yZ.yd)(ZZ),
+                QZ = (0, uZ.ob)(fZ);
+              aZ = Math.round(QZ.preSkip / sZ.j * 1e9)
+            }
+          }
+          ZZ.data.push({
+            id: JQ.TrackEntry,
+            data: [{
+              id: JQ.TrackNumber,
+              data: fZ.track.id
+            }, {
+              id: JQ.TrackUID,
+              data: fZ.track.id
+            }, {
+              id: JQ.TrackType,
+              data: LQ[fZ.type]
+            }, !1 === fZ.track.metadata.disposition?.default ? {
+              id: JQ.FlagDefault,
+              data: 0
+            } : null, fZ.track.metadata.disposition?.forced ? {
+              id: JQ.FlagForced,
+              data: 1
+            } : null, fZ.track.metadata.disposition?.hearingImpaired ? {
+              id: JQ.FlagHearingImpaired,
+              data: 1
+            } : null, fZ.track.metadata.disposition?.visuallyImpaired ? {
+              id: JQ.FlagVisualImpaired,
+              data: 1
+            } : null, fZ.track.metadata.disposition?.original ? {
+              id: JQ.FlagOriginal,
+              data: 1
+            } : null, fZ.track.metadata.disposition?.commentary ? {
+              id: JQ.FlagCommentary,
+              data: 1
+            } : null, {
+              id: JQ.FlagLacing,
+              data: 0
+            }, {
+              id: JQ.Language,
+              data: fZ.track.metadata.languageCode ?? yZ.K
+            }, {
+              id: JQ.CodecID,
+              data: QZ
+            }, fZ.codecPrivate ? {
+              id: JQ.CodecPrivate,
+              data: (0, yZ.yd)(fZ.codecPrivate)
+            } : null, aZ > 0 ? {
+              id: JQ.SeekPreRoll,
+              data: aZ
+            } : null, void 0 !== fZ.track.metadata.name ? {
+              id: JQ.Name,
+              data: new nQ(fZ.track.metadata.name)
+            } : null, "video" === fZ.type ? this.videoSpecificTrackInfo(fZ) : null, "audio" === fZ.type ? this.audioSpecificTrackInfo(fZ) : null, "subtitle" === fZ.type ? this.subtitleSpecificTrackInfo(fZ) : null]
+          })
+        }
+      }
+      videoSpecificTrackInfo(ZZ) {
+        const {
+          frameRate: fZ,
+          transformationMatrix: QZ
+        } = ZZ.track.metadata, aZ = [fZ ? {
+          id: JQ.DefaultDuration,
+          data: 1e9 / fZ
+        } : null];
+        let sZ, GZ, pZ;
+        if (QZ) {
+          sZ = (0, yZ.yb)(QZ);
+          const ZZ = (0, yZ.Bc)((0, yZ.Xc)(-sZ), QZ);
+          GZ = Math.sign(ZZ[0]), pZ = Math.sign(ZZ[4]), -1 === pZ && (pZ = 1, GZ = -GZ, sZ = (0, yZ.Fc)(sZ + 180))
+        } else sZ = ZZ.track.metadata.rotation ?? 0, GZ = ZZ.track.metadata.flip ? -1 : 1, pZ = 1;
+        const rZ = sZ ? (0, yZ.Fc)(-1 === GZ ? sZ : -sZ) : 0,
+          NZ = Math.round(Math.acos(GZ) * yZ.x),
+          gZ = Math.round(Math.acos(pZ) * yZ.x),
+          IZ = !!ZZ.info.aspectRatio && ZZ.info.aspectRatio.num * ZZ.info.height !== ZZ.info.aspectRatio.den * ZZ.info.width,
+          CZ = ZZ.info.decoderConfig.colorSpace,
+          KZ = {
+            id: JQ.Video,
+            data: [{
+              id: JQ.PixelWidth,
+              data: ZZ.info.width
+            }, {
+              id: JQ.PixelHeight,
+              data: ZZ.info.height
+            }, IZ ? {
+              id: JQ.DisplayWidth,
+              data: ZZ.info.aspectRatio.num
+            } : null, IZ ? {
+              id: JQ.DisplayHeight,
+              data: ZZ.info.aspectRatio.den
+            } : null, IZ ? {
+              id: JQ.DisplayUnit,
+              data: 3
+            } : null, ZZ.info.alphaMode ? {
+              id: JQ.AlphaMode,
+              data: 1
+            } : null, (0, yZ.qb)(CZ) ? null : {
+              id: JQ.Colour,
+              data: [{
+                id: JQ.MatrixCoefficients,
+                data: null != CZ?.matrix ? yZ.u[CZ.matrix] : 2
+              }, {
+                id: JQ.TransferCharacteristics,
+                data: null != CZ?.transfer ? yZ.C[CZ.transfer] : 2
+              }, {
+                id: JQ.Primaries,
+                data: null != CZ?.primaries ? yZ.g[CZ.primaries] : 2
+              }, {
+                id: JQ.Range,
+                data: null != CZ?.fullRange ? CZ.fullRange ? 2 : 1 : 0
+              }]
+            }, rZ || NZ || gZ ? {
+              id: JQ.Projection,
+              data: [{
+                id: JQ.ProjectionType,
+                data: 0
+              }, NZ ? {
+                id: JQ.ProjectionPoseYaw,
+                data: new zQ(NZ)
+              } : null, gZ ? {
+                id: JQ.ProjectionPosePitch,
+                data: new zQ(gZ)
+              } : null, rZ ? {
+                id: JQ.ProjectionPoseRoll,
+                data: new zQ((rZ + 180) % 360 - 180)
+              } : null]
+            } : null]
+          };
+        return aZ.push(KZ), aZ
+      }
+      audioSpecificTrackInfo(ZZ) {
+        const fZ = sZ.n.includes(ZZ.track.source._codec) ? (0, sZ.O)(ZZ.track.source._codec) : null;
+        return [{
+          id: JQ.Audio,
+          data: [{
+            id: JQ.SamplingFrequency,
+            data: new zQ(ZZ.info.sampleRate)
+          }, {
+            id: JQ.Channels,
+            data: ZZ.info.numberOfChannels
+          }, fZ ? {
+            id: JQ.BitDepth,
+            data: 8 * fZ.sampleSize
+          } : null]
+        }]
+      }
+      subtitleSpecificTrackInfo(ZZ) {
+        return []
+      }
+      maybeCreateTags() {
+        const ZZ = [],
+          fZ = (fZ, QZ) => {
+            ZZ.push({
+              id: JQ.SimpleTag,
+              data: [{
+                id: JQ.TagName,
+                data: new nQ(fZ)
+              }, "string" === typeof QZ ? {
+                id: JQ.TagString,
+                data: new nQ(QZ)
+              } : {
+                id: JQ.TagBinary,
+                data: QZ
+              }]
+            })
+          },
+          QZ = this.output._metadataTags,
+          aZ = new Set;
+        for (const {
+            key: sZ,
+            value: GZ
+          }
+          of(0, yZ.tc)(QZ)) switch (sZ) {
+          case "title":
+            fZ("TITLE", GZ), aZ.add("TITLE");
+            break;
+          case "description":
+            fZ("DESCRIPTION", GZ), aZ.add("DESCRIPTION");
+            break;
+          case "artist":
+            fZ("ARTIST", GZ), aZ.add("ARTIST");
+            break;
+          case "album":
+            fZ("ALBUM", GZ), aZ.add("ALBUM");
+            break;
+          case "albumArtist":
+            fZ("ALBUM_ARTIST", GZ), aZ.add("ALBUM_ARTIST");
+            break;
+          case "genre":
+            fZ("GENRE", GZ), aZ.add("GENRE");
+            break;
+          case "beatsPerMinute":
+            fZ("BPM", GZ.toString()), aZ.add("BPM");
+            break;
+          case "comment":
+            fZ("COMMENT", GZ), aZ.add("COMMENT");
+            break;
+          case "lyrics":
+            fZ("LYRICS", GZ), aZ.add("LYRICS");
+            break;
+          case "date":
+            fZ("DATE", GZ.toISOString().slice(0, 10)), aZ.add("DATE");
+            break;
+          case "trackNumber":
+            fZ("PART_NUMBER", void 0 !== QZ.tracksTotal ? `${GZ}/${QZ.tracksTotal}` : GZ.toString()), aZ.add("PART_NUMBER");
+            break;
+          case "discNumber":
+            fZ("DISC", void 0 !== QZ.discsTotal ? `${GZ}/${QZ.discsTotal}` : GZ.toString()), aZ.add("DISC");
+            break;
+          case "tracksTotal":
+          case "discsTotal":
+          case "images":
+          case "raw":
+            break;
+          default:
+            (0, yZ.U)(sZ)
+        }
+        if (QZ.raw)
+          for (const sZ in QZ.raw) {
+            const ZZ = QZ.raw[sZ];
+            null == ZZ || aZ.has(sZ) || ("string" === typeof ZZ || ZZ instanceof Uint8Array) && fZ(sZ, ZZ)
+          }
+        0 !== ZZ.length && (this.tagsElement = {
+          id: JQ.Tags,
+          data: [{
+            id: JQ.Tag,
+            data: [{
+              id: JQ.Targets,
+              data: [{
+                id: JQ.TargetTypeValue,
+                data: 50
+              }, {
+                id: JQ.TargetType,
+                data: "MOVIE"
+              }]
+            }, ...ZZ]
+          }]
+        })
+      }
+      maybeCreateAttachments() {
+        const ZZ = this.output._metadataTags,
+          fZ = [],
+          QZ = new Set,
+          aZ = ZZ.images ?? [];
+        for (const sZ of aZ) {
+          let ZZ, aZ = sZ.name;
+          if (void 0 === aZ) {
+            aZ = ("coverFront" === sZ.kind ? "cover" : "coverBack" === sZ.kind ? "back" : "image") + ((0, yZ.Kb)(sZ.mimeType) ?? "")
+          }
+          for (;;) {
+            ZZ = 0n;
+            for (let fZ = 0; fZ < 8; fZ++) ZZ <<= 8n, ZZ |= BigInt(Math.floor(256 * Math.random()));
+            if (0n !== ZZ && !QZ.has(ZZ)) break
+          }
+          QZ.add(ZZ), fZ.push({
+            id: JQ.AttachedFile,
+            data: [void 0 !== sZ.description ? {
+              id: JQ.FileDescription,
+              data: new nQ(sZ.description)
+            } : null, {
+              id: JQ.FileName,
+              data: new nQ(aZ)
+            }, {
+              id: JQ.FileMediaType,
+              data: sZ.mimeType
+            }, {
+              id: JQ.FileData,
+              data: sZ.data
+            }, {
+              id: JQ.FileUID,
+              data: ZZ
+            }]
+          })
+        }
+        for (const [sZ, GZ] of Object.entries(ZZ.raw ?? {})) {
+          if (!(GZ instanceof KZ.c)) continue;
+          /^\d+$/.test(sZ) && (aZ.find((ZZ => ZZ.mimeType === GZ.mimeType && (0, yZ.Bd)(ZZ.data, GZ.data))) || fZ.push({
+            id: JQ.AttachedFile,
+            data: [void 0 !== GZ.description ? {
+              id: JQ.FileDescription,
+              data: new nQ(GZ.description)
+            } : null, {
+              id: JQ.FileName,
+              data: new nQ(GZ.name ?? "")
+            }, {
+              id: JQ.FileMediaType,
+              data: GZ.mimeType ?? ""
+            }, {
+              id: JQ.FileData,
+              data: GZ.data
+            }, {
+              id: JQ.FileUID,
+              data: BigInt(sZ)
+            }]
+          }))
+        }
+        0 !== fZ.length && (this.attachmentsElement = {
+          id: JQ.Attachments,
+          data: fZ
+        })
+      }
+      createSegment() {
+        this.createTracks(), this.maybeCreateTags(), this.maybeCreateAttachments(), this.maybeCreateSeekHead(!1);
+        const ZZ = {
+          id: JQ.Segment,
+          size: this.format._options.appendOnly ? -1 : 6,
+          data: [this.seekHead, this.segmentInfo, this.tracksElement, this.attachmentsElement, this.tagsElement]
+        };
+        if (this.segment = ZZ, this.format._options.onSegmentHeader && this.writer.startTrackingWrites(), this.ebmlWriter.writeEBML(ZZ), this.format._options.onSegmentHeader) {
+          const {
+            data: ZZ,
+            start: fZ
+          } = this.writer.stopTrackingWrites();
+          this.format._options.onSegmentHeader(ZZ, fZ)
+        }
+      }
+      createCues() {
+        this.cues = {
+          id: JQ.Cues,
+          data: []
+        }
+      }
+      get segmentDataOffset() {
+        return (0, yZ.V)(this.segment), this.ebmlWriter.dataOffsets.get(this.segment)
+      }
+      allTracksAreKnown() {
+        for (const ZZ of this.output.tracks)
+          if (!ZZ.source._closed && !this.trackDatas.some((fZ => fZ.track === ZZ))) return !1;
+        return !0
+      }
+      async getMimeType() {
+        await this.allTracksKnown.promise;
+        const ZZ = this.trackDatas.map((ZZ => {
+          if ("video" === ZZ.type) return ZZ.info.decoderConfig.codec;
+          if ("audio" === ZZ.type) return ZZ.info.decoderConfig.codec;
+          return {
+            webvtt: "wvtt"
+          } [ZZ.track.source._codec]
+        }));
+        return (ZZ => {
+          let fZ = (ZZ.hasVideo ? "video/" : ZZ.hasAudio ? "audio/" : "application/") + (ZZ.isWebM ? "webm" : "x-matroska");
+          ZZ.codecStrings.length > 0 && (fZ += `; codecs="${[...new Set(ZZ.codecStrings.filter(Boolean))].join(", ")}"`);
+          return fZ
+        })({
+          isWebM: this.format instanceof DQ,
+          hasVideo: this.trackDatas.some((ZZ => "video" === ZZ.type)),
+          hasAudio: this.trackDatas.some((ZZ => "audio" === ZZ.type)),
+          codecStrings: ZZ
+        })
+      }
+      getVideoTrackData(ZZ, fZ, QZ) {
+        const aZ = this.trackDatas.find((fZ => fZ.track === ZZ));
+        if (aZ) return aZ;
+        (0, sZ.U)(QZ, ZZ.source._codec), (0, yZ.V)(QZ), (0, yZ.V)(QZ.decoderConfig), (0, yZ.V)(void 0 !== QZ.decoderConfig.codedWidth), (0, yZ.V)(void 0 !== QZ.decoderConfig.codedHeight);
+        const GZ = QZ.decoderConfig.displayAspectWidth,
+          pZ = QZ.decoderConfig.displayAspectHeight,
+          rZ = void 0 === GZ || void 0 === pZ ? null : (0, yZ.pd)({
+            num: GZ,
+            den: pZ
+          }),
+          NZ = {
+            track: ZZ,
+            type: "video",
+            info: {
+              width: QZ.decoderConfig.codedWidth,
+              height: QZ.decoderConfig.codedHeight,
+              aspectRatio: rZ,
+              decoderConfig: QZ.decoderConfig,
+              alphaMode: ZZ.metadata.canBeTransparent || (fZ ? !!fZ.sideData.alpha : null)
+            },
+            chunkQueue: [],
+            lastWrittenMsTimestamp: null,
+            codecPrivate: QZ.decoderConfig.description ?? null,
+            closed: !1
+          };
+        return "vp9" === ZZ.source._codec ? NZ.codecPrivate = new Uint8Array((0, sZ.J)(NZ.info.decoderConfig.codec)) : "av1" === ZZ.source._codec ? NZ.codecPrivate = new Uint8Array((0, sZ.F)(NZ.info.decoderConfig.codec)) : "prores" === ZZ.source._codec && (NZ.codecPrivate = yZ.td.encode(QZ.decoderConfig.codec)), this.trackDatas.push(NZ), this.trackDatas.sort(((ZZ, fZ) => ZZ.track.id - fZ.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), NZ
+      }
+      getAudioTrackData(ZZ, fZ, QZ) {
+        const GZ = this.trackDatas.find((fZ => fZ.track === ZZ));
+        if (GZ) return GZ;
+        (0, sZ.S)(QZ, ZZ.source._codec), (0, yZ.V)(QZ), (0, yZ.V)(QZ.decoderConfig);
+        const pZ = {
+          ...QZ.decoderConfig
+        };
+        let NZ = !1;
+        if ("aac" === ZZ.source._codec && !pZ.description) {
+          if (!fZ) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
+          const ZZ = IQ(rZ.tempFromBytes(fZ.data));
+          if (!ZZ) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
+          const QZ = aZ.h[ZZ.samplingFrequencyIndex],
+            sZ = aZ.d[ZZ.channelConfiguration];
+          if (void 0 === QZ || void 0 === sZ) throw new Error("Invalid ADTS frame header.");
+          pZ.description = (0, aZ.j)({
+            objectType: ZZ.objectType,
+            outputSampleRate: QZ,
+            outputNumberOfChannels: sZ
+          }), NZ = !0
+        }
+        const gZ = {
+          track: ZZ,
+          type: "audio",
+          info: {
+            numberOfChannels: QZ.decoderConfig.numberOfChannels,
+            sampleRate: QZ.decoderConfig.sampleRate,
+            decoderConfig: pZ,
+            requiresAdtsStripping: NZ
+          },
+          chunkQueue: [],
+          lastWrittenMsTimestamp: null,
+          codecPrivate: pZ.description ?? null,
+          closed: !1
+        };
+        return this.trackDatas.push(gZ), this.trackDatas.sort(((ZZ, fZ) => ZZ.track.id - fZ.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), gZ
+      }
+      getSubtitleTrackData(ZZ, fZ) {
+        const QZ = this.trackDatas.find((fZ => fZ.track === ZZ));
+        if (QZ) return QZ;
+        (0, sZ.T)(fZ), (0, yZ.V)(fZ), (0, yZ.V)(fZ.config);
+        const aZ = {
+          track: ZZ,
+          type: "subtitle",
+          info: {
+            config: fZ.config
+          },
+          chunkQueue: [],
+          lastWrittenMsTimestamp: null,
+          codecPrivate: yZ.td.encode(fZ.config.description),
+          closed: !1
+        };
+        return this.trackDatas.push(aZ), this.trackDatas.sort(((ZZ, fZ) => ZZ.track.id - fZ.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), aZ
+      }
+      async addEncodedVideoPacket(ZZ, fZ, QZ) {
+        const aZ = await this.mutex.acquire();
+        try {
+          const aZ = this.getVideoTrackData(ZZ, fZ, QZ);
+          aZ.info.alphaMode ??= !!fZ.sideData.alpha;
+          let sZ = fZ.data;
+          if ("prores" === ZZ.source._codec) {
+            if (sZ.byteLength < 8) throw new Error("ProRes packet too small, expected at least 8 bytes.");
+            sZ = sZ.subarray(8)
+          }
+          const GZ = "key" === fZ.type;
+          this.validateTimestamp(aZ.track, fZ.timestamp, GZ);
+          let pZ = fZ.timestamp,
+            rZ = fZ.duration;
+          void 0 !== ZZ.metadata.frameRate && (pZ = (0, yZ.$c)(pZ, ZZ.metadata.frameRate), rZ = (0, yZ.$c)(rZ, ZZ.metadata.frameRate));
+          const NZ = aZ.info.alphaMode ? fZ.sideData.alpha ?? null : null,
+            gZ = this.createInternalChunk(sZ, pZ, rZ, fZ.type, NZ);
+          "vp9" === ZZ.source._codec && this.fixVP9ColorSpace(aZ, gZ), aZ.chunkQueue.push(gZ), await this.interleaveChunks()
+        } finally {
+          aZ()
+        }
+      }
+      async addEncodedAudioPacket(ZZ, fZ, QZ) {
+        const aZ = await this.mutex.acquire();
+        try {
+          const aZ = this.getAudioTrackData(ZZ, fZ, QZ);
+          let sZ = fZ.data;
+          if (aZ.info.requiresAdtsStripping) {
+            const ZZ = IQ(rZ.tempFromBytes(sZ));
+            if (!ZZ) throw new Error("Expected ADTS frame, didn't get one.");
+            const fZ = null === ZZ.crcCheck ? 7 : 9;
+            sZ = sZ.subarray(fZ)
+          }
+          const GZ = "key" === fZ.type;
+          this.validateTimestamp(aZ.track, fZ.timestamp, GZ);
+          const pZ = this.createInternalChunk(sZ, fZ.timestamp, fZ.duration, fZ.type);
+          aZ.chunkQueue.push(pZ), await this.interleaveChunks()
+        } finally {
+          aZ()
+        }
+      }
+      async addSubtitleCue(ZZ, fZ, QZ) {
+        const aZ = await this.mutex.acquire();
+        try {
+          const aZ = this.getSubtitleTrackData(ZZ, QZ);
+          this.validateTimestamp(aZ.track, fZ.timestamp, !0);
+          let sZ = fZ.text;
+          const GZ = Math.round(1e3 * fZ.timestamp);
+          zZ.i.lastIndex = 0, sZ = sZ.replace(zZ.i, (ZZ => {
+            const fZ = (0, zZ.j)(ZZ.slice(1, -1)) - GZ;
+            return `<${(0,zZ.e)(fZ)}>`
+          }));
+          const pZ = yZ.td.encode(sZ),
+            rZ = `${fZ.settings??""}\n${fZ.identifier??""}\n${fZ.notes??""}`,
+            NZ = this.createInternalChunk(pZ, fZ.timestamp, fZ.duration, "key", rZ.trim() ? yZ.td.encode(rZ) : null);
+          aZ.chunkQueue.push(NZ), await this.interleaveChunks()
+        } finally {
+          aZ()
+        }
+      }
+      async interleaveChunks() {
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if (ZZ || this.allTracksAreKnown()) {
+          ZZ: for (;;) {
+            let fZ = null,
+              QZ = 1 / 0;
+            for (const sZ of this.trackDatas) {
+              if (!ZZ && 0 === sZ.chunkQueue.length && !sZ.closed) break ZZ;
+              sZ.chunkQueue.length > 0 && sZ.chunkQueue[0].timestamp < QZ && (fZ = sZ, QZ = sZ.chunkQueue[0].timestamp)
+            }
+            if (!fZ) break;
+            const aZ = fZ.chunkQueue.shift();
+            this.writeBlock(fZ, aZ)
+          }
+          ZZ || await this.writer.flush()
+        }
+      }
+      fixVP9ColorSpace(ZZ, fZ) {
+        if ("key" !== fZ.type) return;
+        if (!ZZ.info.decoderConfig.colorSpace || !ZZ.info.decoderConfig.colorSpace.matrix) return;
+        const QZ = new qZ.e(fZ.data);
+        QZ.skipBits(2);
+        const aZ = QZ.readBits(1),
+          sZ = (QZ.readBits(1) << 1) + aZ;
+        3 === sZ && QZ.skipBits(1);
+        if (QZ.readBits(1)) return;
+        if (0 !== QZ.readBits(1)) return;
+        QZ.skipBits(2);
+        if (4817730 !== QZ.readBits(24)) return;
+        sZ >= 2 && QZ.skipBits(1);
+        const GZ = {
+          rgb: 7,
+          bt709: 2,
+          bt470bg: 1,
+          smpte170m: 3
+        } [ZZ.info.decoderConfig.colorSpace.matrix];
+        (0, yZ.Hd)(fZ.data, QZ.pos, QZ.pos + 3, GZ)
+      }
+      createInternalChunk(ZZ, fZ, QZ, aZ) {
+        return {
+          data: ZZ,
+          type: aZ,
+          timestamp: fZ,
+          duration: QZ,
+          additions: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
+        }
+      }
+      writeBlock(ZZ, fZ) {
+        this.segment || this.createSegment();
+        const QZ = Math.round(1e3 * fZ.timestamp),
+          aZ = this.trackDatas.every((QZ => {
+            if (ZZ === QZ) return "key" === fZ.type;
+            const aZ = QZ.chunkQueue[0];
+            return aZ ? "key" === aZ.type : QZ.closed
+          }));
+        let sZ = !1;
+        if (this.currentCluster) {
+          (0, yZ.V)(null !== this.currentClusterStartMsTimestamp), (0, yZ.V)(null !== this.currentClusterMaxMsTimestamp);
+          const ZZ = QZ - this.currentClusterStartMsTimestamp;
+          sZ = aZ && QZ > this.currentClusterMaxMsTimestamp && ZZ >= 1e3 * (this.format._options.minimumClusterDuration ?? 1) || ZZ > 32767
+        } else sZ = !0;
+        sZ && this.createNewCluster(QZ);
+        const GZ = QZ - this.currentClusterStartMsTimestamp;
+        if (GZ < -32768) {
+          if (!this.warnedAboutTooNegativeTimestamp) {
+            const ZZ = this.format instanceof DQ ? "WebM" : "Matroska";
+            pZ.b._warn(`Packets had to be discarded because their timestamp is too negative to represent in ${ZZ}.`), this.warnedAboutTooNegativeTimestamp = !0
+          }
+          return
+        }
+        const rZ = new Uint8Array(4),
+          NZ = new DataView(rZ.buffer);
+        NZ.setUint8(0, 128 | ZZ.track.id), NZ.setInt16(1, GZ, !1);
+        const gZ = Math.round(1e3 * fZ.duration);
+        if (!!fZ.additions || "subtitle" === ZZ.type) {
+          const aZ = {
+            id: JQ.BlockGroup,
+            data: [{
+              id: JQ.Block,
+              data: [rZ, fZ.data]
+            }, "delta" === fZ.type ? {
+              id: JQ.ReferenceBlock,
+              data: new oQ(ZZ.lastWrittenMsTimestamp - QZ)
+            } : null, fZ.additions ? {
+              id: JQ.BlockAdditions,
+              data: [{
+                id: JQ.BlockMore,
+                data: [{
+                  id: JQ.BlockAddID,
+                  data: 1
+                }, {
+                  id: JQ.BlockAdditional,
+                  data: fZ.additions
+                }]
+              }]
+            } : null, gZ > 0 ? {
+              id: JQ.BlockDuration,
+              data: gZ
+            } : null]
+          };
+          this.ebmlWriter.writeEBML(aZ)
+        } else {
+          NZ.setUint8(3, Number("key" === fZ.type) << 7);
+          const ZZ = {
+            id: JQ.SimpleBlock,
+            data: [rZ, fZ.data]
+          };
+          this.ebmlWriter.writeEBML(ZZ)
+        }
+        this.startTimestamp = Math.min(this.startTimestamp, QZ), this.endTimestamp = Math.max(this.endTimestamp, QZ + gZ), ZZ.lastWrittenMsTimestamp = QZ, this.trackDatasInCurrentCluster.has(ZZ) || this.trackDatasInCurrentCluster.set(ZZ, {
+          firstMsTimestamp: QZ
+        }), this.currentClusterMaxMsTimestamp = Math.max(this.currentClusterMaxMsTimestamp, QZ)
+      }
+      createNewCluster(ZZ) {
+        ZZ = Math.max(0, ZZ), this.currentCluster && this.finalizeCurrentCluster(), this.format._options.onCluster && this.writer.startTrackingWrites(), this.currentCluster = {
+          id: JQ.Cluster,
+          size: this.format._options.appendOnly ? -1 : 5,
+          data: [{
+            id: JQ.Timestamp,
+            data: ZZ
+          }]
+        }, this.ebmlWriter.writeEBML(this.currentCluster), this.currentClusterStartMsTimestamp = ZZ, this.currentClusterMaxMsTimestamp = ZZ, this.trackDatasInCurrentCluster.clear()
+      }
+      finalizeCurrentCluster() {
+        if ((0, yZ.V)(this.currentCluster), !this.format._options.appendOnly) {
+          const ZZ = this.writer.getPos() - this.ebmlWriter.dataOffsets.get(this.currentCluster),
+            fZ = this.writer.getPos();
+          this.writer.seek(this.ebmlWriter.offsets.get(this.currentCluster) + 4), this.ebmlWriter.writeVarInt(ZZ, 5), this.writer.seek(fZ)
+        }
+        if (this.format._options.onCluster) {
+          (0, yZ.V)(null !== this.currentClusterStartMsTimestamp);
+          const {
+            data: ZZ,
+            start: fZ
+          } = this.writer.stopTrackingWrites();
+          this.format._options.onCluster(ZZ, fZ, this.currentClusterStartMsTimestamp / 1e3)
+        }
+        const ZZ = this.ebmlWriter.offsets.get(this.currentCluster) - this.segmentDataOffset,
+          fZ = new Map;
+        for (const [aZ, {
+            firstMsTimestamp: sZ
+          }] of this.trackDatasInCurrentCluster) fZ.has(sZ) || fZ.set(sZ, []), fZ.get(sZ).push(aZ);
+        const QZ = [...fZ.entries()].sort(((ZZ, fZ) => ZZ[0] - fZ[0]));
+        for (const [aZ, sZ] of QZ)(0, yZ.V)(this.cues), this.cues.data.push({
+          id: JQ.CuePoint,
+          data: [{
+            id: JQ.CueTime,
+            data: Math.max(0, aZ)
+          }, ...sZ.map((fZ => ({
+            id: JQ.CueTrackPositions,
+            data: [{
+              id: JQ.CueTrack,
+              data: fZ.track.id
+            }, {
+              id: JQ.CueClusterPosition,
+              data: ZZ
+            }]
+          })))]
+        })
+      }
+      async onTrackClose(ZZ) {
+        const fZ = await this.mutex.acquire(),
+          QZ = this.trackDatas.find((fZ => fZ.track === ZZ));
+        QZ && (QZ.closed = !0), this.allTracksAreKnown() && this.allTracksKnown.resolve(), await this.interleaveChunks(), fZ()
+      }
+      async finalize() {
+        const ZZ = await this.mutex.acquire();
+        this.allTracksKnown.resolve();
+        for (const fZ of this.trackDatas) fZ.closed = !0;
+        if (this.segment || this.createSegment(), await this.interleaveChunks(!0), this.currentCluster && this.finalizeCurrentCluster(), (0, yZ.V)(this.cues), this.ebmlWriter.writeEBML(this.cues), !this.format._options.appendOnly) {
+          const ZZ = this.writer.getPos() - this.segmentDataOffset;
+          this.writer.seek(this.ebmlWriter.offsets.get(this.segment) + 4), this.ebmlWriter.writeVarInt(ZZ, 6);
+          const fZ = this.startTimestamp === 1 / 0 ? 0 : this.endTimestamp;
+          this.segmentDuration.data = new hQ(fZ), this.writer.seek(this.ebmlWriter.offsets.get(this.segmentDuration)), this.ebmlWriter.writeEBML(this.segmentDuration), (0, yZ.V)(this.seekHead), this.writer.seek(this.ebmlWriter.offsets.get(this.seekHead)), this.maybeCreateSeekHead(!0), this.ebmlWriter.writeEBML(this.seekHead)
+        }
+        ZZ()
+      }
+    }
+    const MQ = new Uint32Array(256);
+    for (let YQ = 0; YQ < 256; YQ++) {
+      let ZZ = YQ << 24;
+      for (let fZ = 0; fZ < 8; fZ++) ZZ = 2147483648 & ZZ ? ZZ << 1 ^ 79764919 : ZZ << 1;
+      MQ[YQ] = ZZ >>> 0 & 4294967295
+    }
+    new Uint8Array([9, 240]), new Uint8Array([70, 1]);
+    const XQ = new Uint32Array(256);
+    for (let YQ = 0; YQ < 256; YQ++) {
+      let ZZ = YQ << 24;
+      for (let fZ = 0; fZ < 8; fZ++) ZZ = 2147483648 & ZZ ? ZZ << 1 ^ 79764919 : ZZ << 1;
+      XQ[YQ] = ZZ >>> 0 & 4294967295
+    }
+    const dQ = ZZ => {
+        let fZ = 4294967295;
+        for (let QZ = 0; QZ < ZZ.length; QZ++) {
+          const aZ = ZZ[QZ];
+          fZ = (fZ << 8 ^ XQ[fZ >>> 24 ^ aZ]) >>> 0
+        }
+        return fZ
+      },
+      EQ = new Uint8Array(16);
+    {
+      const ZZ = (0, yZ.xd)(EQ);
+      EQ[0] = 0, ZZ.setUint16(1, 45069, !1), ZZ.setUint16(3, 1, !1), EQ[5] = 193, EQ[6] = 0, EQ[7] = 0, ZZ.setUint16(8, 1, !1), ZZ.setUint16(10, 61440, !1), ZZ.setUint32(12, dQ(EQ.subarray(0, 12)), !1)
+    }
+    var tQ;
+    QZ(43494);
+    ! function(ZZ) {
+      ZZ[ZZ.PCM = 1] = "PCM", ZZ[ZZ.IEEE_FLOAT = 3] = "IEEE_FLOAT", ZZ[ZZ.ALAW = 6] = "ALAW", ZZ[ZZ.MULAW = 7] = "MULAW", ZZ[ZZ.EXTENSIBLE = 65534] = "EXTENSIBLE"
+    }(tQ || (tQ = {}));
+    QZ(43502), QZ(43513), QZ(43412);
+    class iQ {
+      get supportsVideoRotationMetadata() {
+        return this.supportsVideoTransformationMetadata
+      }
+      getSupportedVideoCodecs() {
+        return this.getSupportedCodecs().filter((ZZ => sZ.v.includes(ZZ)))
+      }
+      getSupportedAudioCodecs() {
+        return this.getSupportedCodecs().filter((ZZ => sZ.e.includes(ZZ)))
+      }
+      getSupportedSubtitleCodecs() {
+        return this.getSupportedCodecs().filter((ZZ => sZ.r.includes(ZZ)))
+      }
+      _codecUnsupportedHint(ZZ) {
+        return ""
+      }
+      _isFragmentedIsobmff() {
+        return !1
+      }
+    }
+    class HQ extends iQ {
+      constructor() {
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (!ZZ || "object" !== typeof ZZ) throw new TypeError("options must be an object.");
+        if (void 0 !== ZZ.fastStart && ![!1, "in-memory", "reserve", "fragmented"].includes(ZZ.fastStart)) throw new TypeError("options.fastStart, when provided, must be false, 'in-memory', 'reserve', or 'fragmented'.");
+        if (void 0 !== ZZ.minimumFragmentDuration && (!(0, yZ.gc)(ZZ.minimumFragmentDuration) || ZZ.minimumFragmentDuration < 0)) throw new TypeError("options.minimumFragmentDuration, when provided, must be a non-negative number.");
+        if (void 0 !== ZZ.onFtyp && "function" !== typeof ZZ.onFtyp) throw new TypeError("options.onFtyp, when provided, must be a function.");
+        if (void 0 !== ZZ.onMoov && "function" !== typeof ZZ.onMoov) throw new TypeError("options.onMoov, when provided, must be a function.");
+        if (void 0 !== ZZ.onMdat && "function" !== typeof ZZ.onMdat) throw new TypeError("options.onMdat, when provided, must be a function.");
+        if (void 0 !== ZZ.onMoof && "function" !== typeof ZZ.onMoof) throw new TypeError("options.onMoof, when provided, must be a function.");
+        if (void 0 !== ZZ.metadataFormat && !["mdir", "mdta", "udta", "auto"].includes(ZZ.metadataFormat)) throw new TypeError("options.metadataFormat, when provided, must be either 'auto', 'mdir', 'mdta', or 'udta'.");
+        super(), this._options = ZZ
+      }
+      getSupportedTrackCounts() {
+        const ZZ = 2 ** 32 - 1;
+        return {
+          video: {
+            min: 0,
+            max: ZZ
+          },
+          audio: {
+            min: 0,
+            max: ZZ
+          },
+          subtitle: {
+            min: 0,
+            max: ZZ
+          },
+          total: {
+            min: 0,
+            max: ZZ
+          }
+        }
+      }
+      get supportsVideoTransformationMetadata() {
+        return !0
+      }
+      get supportsTimestampedMediaData() {
+        return !0
+      }
+      get negativeTimestampSupport() {
+        return "full"
+      }
+      _createMuxer(ZZ) {
+        return new qQ(ZZ, this)
+      }
+      _isFragmentedIsobmff() {
+        return "fragmented" === this._options.fastStart
+      }
+    }
+    class PQ extends HQ {
+      constructor(ZZ) {
+        super(ZZ)
+      }
+      get _name() {
+        return "MP4"
+      }
+      get fileExtension() {
+        return ".mp4"
+      }
+      get mimeType() {
+        return "video/mp4"
+      }
+      getSupportedCodecs() {
+        return [...sZ.v, ...sZ.i, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...sZ.r]
+      }
+      _codecUnsupportedHint(ZZ) {
+        return (new kQ).getSupportedCodecs().includes(ZZ) ? " Switching to MOV will grant support for this codec." : ""
+      }
+    }
+    class UQ extends HQ {
+      constructor(ZZ) {
+        super(ZZ)
+      }
+      get _name() {
+        return "CMAF"
+      }
+      get fileExtension() {
+        return ".m4s"
+      }
+      get mimeType() {
+        return "video/mp4"
+      }
+      getSupportedCodecs() {
+        return [...sZ.v, ...sZ.i, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...sZ.r]
+      }
+    }
+    class kQ extends HQ {
+      constructor(ZZ) {
+        super(ZZ)
+      }
+      get _name() {
+        return "MOV"
+      }
+      get fileExtension() {
+        return ".mov"
+      }
+      get mimeType() {
+        return "video/quicktime"
+      }
+      getSupportedCodecs() {
+        return [...sZ.v, ...sZ.e]
+      }
+      _codecUnsupportedHint(ZZ) {
+        return (new PQ).getSupportedCodecs().includes(ZZ) ? " Switching to MP4 will grant support for this codec." : ""
+      }
+    }
+    class VQ extends iQ {
+      constructor() {
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (!ZZ || "object" !== typeof ZZ) throw new TypeError("options must be an object.");
+        if (void 0 !== ZZ.appendOnly && "boolean" !== typeof ZZ.appendOnly) throw new TypeError("options.appendOnly, when provided, must be a boolean.");
+        if (void 0 !== ZZ.minimumClusterDuration && (!(0, yZ.gc)(ZZ.minimumClusterDuration) || ZZ.minimumClusterDuration < 0)) throw new TypeError("options.minimumClusterDuration, when provided, must be a non-negative number.");
+        if (void 0 !== ZZ.onEbmlHeader && "function" !== typeof ZZ.onEbmlHeader) throw new TypeError("options.onEbmlHeader, when provided, must be a function.");
+        if (void 0 !== ZZ.onSegmentHeader && "function" !== typeof ZZ.onSegmentHeader) throw new TypeError("options.onHeader, when provided, must be a function.");
+        if (void 0 !== ZZ.onCluster && "function" !== typeof ZZ.onCluster) throw new TypeError("options.onCluster, when provided, must be a function.");
+        super(), this._options = ZZ
+      }
+      _createMuxer(ZZ) {
+        return new eQ(ZZ, this)
+      }
+      get _name() {
+        return "Matroska"
+      }
+      getSupportedTrackCounts() {
+        const ZZ = 127;
+        return {
+          video: {
+            min: 0,
+            max: ZZ
+          },
+          audio: {
+            min: 0,
+            max: ZZ
+          },
+          subtitle: {
+            min: 0,
+            max: ZZ
+          },
+          total: {
+            min: 0,
+            max: ZZ
+          }
+        }
+      }
+      get fileExtension() {
+        return ".mkv"
+      }
+      get mimeType() {
+        return "video/x-matroska"
+      }
+      getSupportedCodecs() {
+        return [...sZ.v, ...sZ.i, ...sZ.n.filter((ZZ => !["pcm-s8", "pcm-f32be", "pcm-f64be", "ulaw", "alaw"].includes(ZZ))), ...sZ.r]
+      }
+      get supportsVideoTransformationMetadata() {
+        return !1
+      }
+      get supportsTimestampedMediaData() {
+        return !0
+      }
+      get negativeTimestampSupport() {
+        return "prefer-non-negative"
+      }
+    }
+    class DQ extends VQ {
+      constructor(ZZ) {
+        super(ZZ)
+      }
+      getSupportedCodecs() {
+        return [...sZ.v.filter((ZZ => ["vp8", "vp9", "av1"].includes(ZZ))), ...sZ.e.filter((ZZ => ["opus", "vorbis"].includes(ZZ))), ...sZ.r]
+      }
+      get _name() {
+        return "WebM"
+      }
+      get fileExtension() {
+        return ".webm"
+      }
+      get mimeType() {
+        return "video/webm"
+      }
+      _codecUnsupportedHint(ZZ) {
+        return (new VQ).getSupportedCodecs().includes(ZZ) ? " Switching to MKV will grant support for this codec." : ""
+      }
+    }
+  },
+  43412: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => oZ
+    });
+    var aZ = QZ(43415),
+      sZ = QZ(43423),
+      GZ = QZ(43432),
+      pZ = QZ(43513),
+      yZ = QZ(43480),
+      rZ = QZ(43474),
+      NZ = QZ(43464),
+      gZ = QZ(43494),
+      IZ = QZ(43452);
+    const CZ = ["video", "audio", "subtitle"];
+    class KZ {
+      constructor(ZZ, fZ, QZ, aZ, sZ) {
+        this.id = ZZ, this.output = fZ, this.type = QZ, this.source = aZ, this.metadata = sZ
+      }
+      isVideoTrack() {
+        return "video" === this.type
+      }
+      isAudioTrack() {
+        return "audio" === this.type
+      }
+      isSubtitleTrack() {
+        return "subtitle" === this.type
+      }
+      canBePairedWith(ZZ) {
+        if (!(ZZ instanceof KZ)) throw new TypeError("other must be an OutputTrack.");
+        if (this === ZZ) return !1;
+        const fZ = (0, aZ.ud)(this.metadata.group),
+          QZ = (0, aZ.ud)(ZZ.metadata.group);
+        for (const aZ of fZ) {
+          if (this.type !== ZZ.type && QZ.some((ZZ => aZ === ZZ))) return !0;
+          if (QZ.some((ZZ => aZ._pairedGroups.has(ZZ)))) return !0
+        }
+        return !1
+      }
+    }
+    class vZ extends KZ {
+      constructor(ZZ, fZ, QZ, aZ) {
+        super(ZZ, fZ, "video", QZ, aZ)
+      }
+    }
+    class uZ extends KZ {
+      constructor(ZZ, fZ, QZ, aZ) {
+        super(ZZ, fZ, "audio", QZ, aZ)
+      }
+    }
+    class qZ extends KZ {
+      constructor(ZZ, fZ, QZ, aZ) {
+        super(ZZ, fZ, "subtitle", QZ, aZ)
+      }
+    }
+    class zZ {
+      constructor() {
+        this._pairedGroups = new Set
+      }
+      pairWith(ZZ) {
+        if (!(ZZ instanceof zZ)) throw new TypeError("other must be an OutputTrackGroup.");
+        if (this === ZZ) throw new TypeError("Cannot pair a group with itself.");
+        this._pairedGroups.add(ZZ), ZZ._pairedGroups.add(this)
+      }
+    }
+    const hZ = ZZ => {
+      if (!ZZ || "object" !== typeof ZZ) throw new TypeError("metadata must be an object.");
+      if (void 0 !== ZZ.languageCode && !(0, aZ._b)(ZZ.languageCode)) throw new TypeError("metadata.languageCode, when provided, must be a three-letter, ISO 639-2/T language code.");
+      if (void 0 !== ZZ.name && "string" !== typeof ZZ.name) throw new TypeError("metadata.name, when provided, must be a string.");
+      if (void 0 !== ZZ.disposition && (0, sZ.l)(ZZ.disposition), void 0 !== ZZ.maximumPacketCount && (!Number.isInteger(ZZ.maximumPacketCount) || ZZ.maximumPacketCount < 0)) throw new TypeError("metadata.maximumPacketCount, when provided, must be a non-negative integer.");
+      if (void 0 !== ZZ.bitrate && (!Number.isFinite(ZZ.bitrate) || ZZ.bitrate < 0)) throw new TypeError("metadata.bitrate, when provided, must be a non-negative number.");
+      if (void 0 !== ZZ.averageBitrate && (!Number.isFinite(ZZ.averageBitrate) || ZZ.averageBitrate < 0)) throw new TypeError("metadata.averageBitrate, when provided, must be a non-negative number.");
+      if (void 0 !== ZZ.group && !(ZZ.group instanceof zZ) && (!Array.isArray(ZZ.group) || ZZ.group.some((ZZ => !(ZZ instanceof zZ))))) throw new TypeError("metadata.group, when provided, must be an OutputTrackGroup instance or an array of OutputTrackGroup instances.")
+    };
+    class oZ extends aZ.n {
+      get target() {
+        const ZZ = "Output.target cannot be used when using PathedTarget with an async callback. Use the 'target' event instead.";
+        if (this._rootTargetPromise) throw new TypeError(ZZ);
+        const fZ = this._getRootTarget();
+        if ((0, aZ.mc)(fZ)) throw new TypeError(ZZ);
+        return fZ
+      }
+      constructor(ZZ) {
+        if (super(), this.state = "pending", this.defaultTrackGroup = new zZ, this.tracks = [], this._onFinalize = null, this._unfinalizedTargets = new Set, this._rootWriterPromise = null, this._startPromise = null, this._cancelPromise = null, this._finalizePromise = null, this._mutex = new aZ.c, this._metadataTags = {}, this._rootTarget = null, this._rootTargetPromise = null, this._firstMediaStreamTimestamp = null, !ZZ || "object" !== typeof ZZ) throw new TypeError("options must be an object.");
+        if (!(ZZ.format instanceof GZ.l)) throw new TypeError("options.format must be an OutputFormat.");
+        if (!(ZZ.target instanceof yZ.k || ZZ.target instanceof yZ.h)) throw new TypeError("options.target must be a Target or a PathedTarget.");
+        if (ZZ.target instanceof yZ.k && this._rememberTarget(ZZ.target), void 0 !== ZZ.initTarget && !(ZZ.initTarget instanceof yZ.k) && "function" !== typeof ZZ.initTarget) throw new Error("options.initTarget, when provided, must be a Target or a function that returns or resolves to a Target.");
+        if (void 0 !== ZZ.onFinalize && "function" !== typeof ZZ.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
+        this.format = ZZ.format, this._target = ZZ.target, this._onFinalize = ZZ.onFinalize ?? null, this._initTarget = ZZ.initTarget ?? null, this._initTarget instanceof yZ.k && this._rememberTarget(this._initTarget), this._muxer = ZZ.format._createMuxer(this)
+      }
+      _getTargetValidated(ZZ) {
+        (0, aZ.V)(this._target instanceof yZ.h);
+        const fZ = this._target.getTarget(ZZ),
+          QZ = ZZ => {
+            if (!(ZZ instanceof yZ.k)) throw new TypeError("getTarget must return a Target.");
+            return ZZ
+          };
+        return (0, aZ.mc)(fZ) ? fZ.then(QZ) : QZ(fZ)
+      }
+      async _getTarget(ZZ) {
+        (0, aZ.V)(this._target instanceof yZ.h);
+        const fZ = await this._getTargetValidated(ZZ);
+        return this._emit("target", {
+          target: fZ,
+          request: ZZ,
+          isRoot: ZZ.isRoot
+        }), "canceled" === this.state ? await fZ._close() : this._rememberTarget(fZ), fZ
+      }
+      _rememberTarget(ZZ) {
+        this._unfinalizedTargets.add(ZZ), ZZ.on("finalized", (() => this._unfinalizedTargets.delete(ZZ)), {
+          once: !0
+        })
+      }
+      async _getInitTarget() {
+        if ((0, aZ.V)(null !== this._initTarget), this._initTarget instanceof yZ.k) return this._initTarget;
+        const ZZ = await this._initTarget();
+        return "canceled" === this.state ? await ZZ._close() : this._rememberTarget(ZZ), ZZ
+      }
+      _hasInitTarget() {
+        return null !== this._initTarget
+      }
+      _getRootTarget() {
+        if (this._rootTarget) return this._rootTarget;
+        if (this._rootTargetPromise) return this._rootTargetPromise;
+        if (this._target instanceof yZ.k) return this._emit("target", {
+          target: this._target,
+          request: null,
+          isRoot: !0
+        }), this._rootTarget = this._target, this._target;
+        const ZZ = {
+            path: this._target.rootPath,
+            isRoot: !0,
+            mimeType: this.format.mimeType
+          },
+          fZ = this._getTargetValidated(ZZ),
+          QZ = fZ => ("canceled" === this.state ? fZ._close() : this._rememberTarget(fZ), this._emit("target", {
+            target: fZ,
+            request: ZZ,
+            isRoot: !0
+          }), this._rootTarget = fZ, fZ);
+        return (0, aZ.mc)(fZ) ? this._rootTargetPromise = fZ.then(QZ) : QZ(fZ)
+      }
+      _getRootWriter(ZZ) {
+        return this._rootWriterPromise ??= (async () => {
+          const fZ = await this._getRootTarget(),
+            QZ = new rZ.e(fZ, "boolean" === typeof ZZ ? ZZ : ZZ(fZ));
+          return QZ.start(), QZ
+        })()
+      }
+      addVideoTrack(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(ZZ instanceof pZ.p)) throw new TypeError("source must be a VideoSource.");
+        if (hZ(fZ), void 0 !== fZ.rotation && ![0, 90, 180, 270].includes(fZ.rotation)) throw new TypeError(`Invalid video rotation: ${fZ.rotation}. Has to be 0, 90, 180 or 270.`);
+        if (void 0 !== fZ.flip && "boolean" !== typeof fZ.flip) throw new TypeError("metadata.flip, when provided, must be a boolean.");
+        if (void 0 !== fZ.transformationMatrix && (!Array.isArray(fZ.transformationMatrix) || 9 !== fZ.transformationMatrix.length || !fZ.transformationMatrix.every((ZZ => Number.isFinite(ZZ))))) throw new TypeError("metadata.transformationMatrix, when provided, must be an array of 9 finite numbers.");
+        if (void 0 !== fZ.frameRate && (!Number.isFinite(fZ.frameRate) || fZ.frameRate <= 0)) throw new TypeError(`Invalid video frame rate: ${fZ.frameRate}. Must be a positive number.`);
+        if (void 0 !== fZ.hasOnlyKeyPackets && "boolean" !== typeof fZ.hasOnlyKeyPackets) throw new TypeError("metadata.hasOnlyKeyPackets, when provided, must be a boolean.");
+        if (void 0 !== fZ.canBeTransparent && "boolean" !== typeof fZ.canBeTransparent) throw new TypeError("metadata.canBeTransparent, when provided, must be a boolean.");
+        if (void 0 !== fZ.decoderConfig && (0, IZ.U)({
+            decoderConfig: fZ.decoderConfig
+          }, ZZ._codec), void 0 !== fZ.primingPacket) {
+          if (!(fZ.primingPacket instanceof gZ.e)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
+          if (void 0 === fZ.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
+        }
+        const QZ = {
+          ...fZ
+        };
+        return QZ.group ??= this.defaultTrackGroup, this._addTrack(new vZ(this.tracks.length + 1, this, ZZ, QZ))
+      }
+      addAudioTrack(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(ZZ instanceof pZ.c)) throw new TypeError("source must be an AudioSource.");
+        if (hZ(fZ), void 0 !== fZ.decoderConfig && (0, IZ.S)({
+            decoderConfig: fZ.decoderConfig
+          }, ZZ._codec), void 0 !== fZ.primingPacket) {
+          if (!(fZ.primingPacket instanceof gZ.e)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
+          if (void 0 === fZ.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
+        }
+        const QZ = {
+          ...fZ
+        };
+        return QZ.group ??= this.defaultTrackGroup, this._addTrack(new uZ(this.tracks.length + 1, this, ZZ, QZ))
+      }
+      addSubtitleTrack(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(ZZ instanceof pZ.m)) throw new TypeError("source must be a SubtitleSource.");
+        hZ(fZ);
+        const QZ = {
+          ...fZ
+        };
+        return QZ.group ??= this.defaultTrackGroup, this._addTrack(new qZ(this.tracks.length + 1, this, ZZ, QZ))
+      }
+      setMetadataTags(ZZ) {
+        if ((0, sZ.i)(ZZ), "pending" !== this.state) throw new Error("Cannot set metadata tags after output has been started or canceled.");
+        this._metadataTags = ZZ
+      }
+      _addTrack(ZZ) {
+        if ("pending" !== this.state) throw new Error("Cannot add track after output has been started or canceled.");
+        if (ZZ.source._connectedTrack) throw new Error("Source is already used for a track.");
+        const fZ = this.format.getSupportedTrackCounts(),
+          QZ = this.tracks.reduce(((fZ, QZ) => fZ + (QZ.type === ZZ.type ? 1 : 0)), 0),
+          aZ = fZ[ZZ.type].max;
+        if (QZ === aZ) throw new Error(0 === aZ ? `${this.format._name} does not support ${ZZ.type} tracks.` : `${this.format._name} does not support more than ${aZ} ${ZZ.type} track` + (1 === aZ ? "" : "s") + ".");
+        const sZ = fZ.total.max;
+        if (this.tracks.length === sZ) throw new Error(`${this.format._name} does not support more than ${sZ} tracks` + (1 === sZ ? "" : "s") + " in total.");
+        if (ZZ.isVideoTrack()) {
+          const fZ = this.format.getSupportedVideoCodecs();
+          if (0 === fZ.length) throw new Error(`${this.format._name} does not support video tracks.` + this.format._codecUnsupportedHint(ZZ.source._codec));
+          if (!fZ.includes(ZZ.source._codec)) throw new Error(`Codec '${ZZ.source._codec}' cannot be contained within ${this.format._name}. Supported video codecs are: ${fZ.map((ZZ=>`'${ZZ}'`)).join(", ")}.` + this.format._codecUnsupportedHint(ZZ.source._codec))
+        } else if (ZZ.isAudioTrack()) {
+          const fZ = this.format.getSupportedAudioCodecs();
+          if (0 === fZ.length) throw new Error(`${this.format._name} does not support audio tracks.` + this.format._codecUnsupportedHint(ZZ.source._codec));
+          if (!fZ.includes(ZZ.source._codec)) throw new Error(`Codec '${ZZ.source._codec}' cannot be contained within ${this.format._name}. Supported audio codecs are: ${fZ.map((ZZ=>`'${ZZ}'`)).join(", ")}.` + this.format._codecUnsupportedHint(ZZ.source._codec))
+        } else if (ZZ.isSubtitleTrack()) {
+          const fZ = this.format.getSupportedSubtitleCodecs();
+          if (0 === fZ.length) throw new Error(`${this.format._name} does not support subtitle tracks.` + this.format._codecUnsupportedHint(ZZ.source._codec));
+          if (!fZ.includes(ZZ.source._codec)) throw new Error(`Codec '${ZZ.source._codec}' cannot be contained within ${this.format._name}. Supported subtitle codecs are: ${fZ.map((ZZ=>`'${ZZ}'`)).join(", ")}.` + this.format._codecUnsupportedHint(ZZ.source._codec))
+        }
+        return this.tracks.push(ZZ), ZZ.source._connectedTrack = ZZ, ZZ
+      }
+      hasEnoughTracks() {
+        const ZZ = this.format.getSupportedTrackCounts();
+        for (const QZ of CZ) {
+          if (this.tracks.reduce(((ZZ, fZ) => ZZ + (fZ.type === QZ ? 1 : 0)), 0) < ZZ[QZ].min) return !1
+        }
+        const fZ = ZZ.total.min;
+        return !(this.tracks.length < fZ)
+      }
+      async start() {
+        const ZZ = this.format.getSupportedTrackCounts();
+        for (const QZ of CZ) {
+          const fZ = this.tracks.reduce(((ZZ, fZ) => ZZ + (fZ.type === QZ ? 1 : 0)), 0),
+            aZ = ZZ[QZ].min;
+          if (fZ < aZ) throw new Error(aZ === ZZ[QZ].max ? `${this.format._name} requires exactly ${aZ} ${QZ} track${1===aZ?"":"s"}.` : `${this.format._name} requires at least ${aZ} ${QZ} track${1===aZ?"":"s"}.`)
+        }
+        const fZ = ZZ.total.min;
+        if (this.tracks.length < fZ) throw new Error(fZ === ZZ.total.max ? `${this.format._name} requires exactly ${fZ} track` + (1 === fZ ? "" : "s") + "." : `${this.format._name} requires at least ${fZ} track` + (1 === fZ ? "" : "s") + ".");
+        if ("canceled" === this.state) throw new Error("Output has been canceled.");
+        return this._startPromise ? (NZ.b._warn("Output has already been started."), this._startPromise) : this._startPromise = (async () => {
+          this.state = "started";
+          const ZZ = this._mutex.acquire();
+          try {
+            await this._muxer.start();
+            const ZZ = this.tracks.map((ZZ => ZZ.source._start()));
+            await Promise.all(ZZ)
+          } finally {
+            (await ZZ)()
+          }
+        })()
+      }
+      getMimeType() {
+        return this._muxer.getMimeType()
+      }
+      async cancel() {
+        return "canceled" === this.state ? this._cancelPromise ?? void 0 : "finalizing" !== this.state && "finalized" !== this.state ? this._cancelPromise = (async () => {
+          this.state = "canceled";
+          const ZZ = await this._mutex.acquire();
+          try {
+            const ZZ = this.tracks.map((ZZ => ZZ.source._flushOrWaitForOngoingClose(!0)));
+            await Promise.all(ZZ), await Promise.all([...this._unfinalizedTargets].map((ZZ => ZZ._close()))), this._unfinalizedTargets.clear()
+          } finally {
+            ZZ()
+          }
+        })() : void("finalized" === this.state && NZ.b._warn("Output has already been finalized."))
+      }
+      async finalize() {
+        if ("pending" === this.state) throw new Error("Cannot finalize before starting.");
+        if ("canceled" === this.state) throw new Error("Cannot finalize after canceling.");
+        return this._finalizePromise ? (NZ.b._warn("Output has already been finalized."), this._finalizePromise) : this._finalizePromise = (async () => {
+          this.state = "finalizing";
+          const ZZ = await this._mutex.acquire();
+          try {
+            const ZZ = this.tracks.map((ZZ => ZZ.source._flushOrWaitForOngoingClose(!1)));
+            if (await Promise.all(ZZ), await this._muxer.finalize(), this._rootWriterPromise) {
+              const ZZ = await this._rootWriterPromise;
+              ZZ.finalized || (await ZZ.flush(), await ZZ.finalize())
+            }
+            this._onFinalize && await this._onFinalize(), this.state = "finalized"
+          } catch (fZ) {
+            throw this.state = "canceled", fZ
+          } finally {
+            await Promise.all([...this._unfinalizedTargets].map((ZZ => ZZ._close().catch((() => {}))))), this._unfinalizedTargets.clear(), ZZ()
+          }
+        })()
+      }
+    }
+  },
+  43494: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => GZ,
+      i: () => sZ
+    });
+    var aZ = QZ(43415);
+    const sZ = new Uint8Array(0);
+    class GZ {
+      constructor(ZZ, fZ, QZ, aZ) {
+        let GZ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+          pZ = arguments.length > 5 ? arguments[5] : void 0,
+          yZ = arguments.length > 6 ? arguments[6] : void 0;
+        if (this.data = ZZ, this.type = fZ, this.timestamp = QZ, this.duration = aZ, this.sequenceNumber = GZ, ZZ === sZ && void 0 === pZ) throw new Error("Internal error: byteLength must be explicitly provided when constructing metadata-only packets.");
+        if (void 0 === pZ && (pZ = ZZ.byteLength), !(ZZ instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if ("key" !== fZ && "delta" !== fZ) throw new TypeError('type must be either "key" or "delta".');
+        if (!Number.isFinite(QZ)) throw new TypeError("timestamp must be a number.");
+        if (!Number.isFinite(aZ) || aZ < 0) throw new TypeError("duration must be a non-negative number.");
+        if (!Number.isFinite(GZ)) throw new TypeError("sequenceNumber must be a number.");
+        if (!Number.isInteger(pZ) || pZ < 0) throw new TypeError("byteLength must be a non-negative integer.");
+        if (void 0 !== yZ && ("object" !== typeof yZ || !yZ)) throw new TypeError("sideData, when provided, must be an object.");
+        if (void 0 !== yZ?.alpha && !(yZ.alpha instanceof Uint8Array)) throw new TypeError("sideData.alpha, when provided, must be a Uint8Array.");
+        if (void 0 !== yZ?.alphaByteLength && (!Number.isInteger(yZ.alphaByteLength) || yZ.alphaByteLength < 0)) throw new TypeError("sideData.alphaByteLength, when provided, must be a non-negative integer.");
+        this.byteLength = pZ, this.sideData = yZ ?? {}, this.sideData.alpha && void 0 === this.sideData.alphaByteLength && (this.sideData.alphaByteLength = this.sideData.alpha.byteLength)
+      }
+      get isMetadataOnly() {
+        return this.data === sZ
+      }
+      get microsecondTimestamp() {
+        return Math.trunc(aZ.y * this.timestamp)
+      }
+      get microsecondDuration() {
+        return Math.trunc(aZ.y * this.duration)
+      }
+      toEncodedVideoChunk() {
+        if (this.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be converted to a video chunk.");
+        if ("undefined" === typeof EncodedVideoChunk) throw new Error("EncodedVideoChunk is not available in this environment.");
+        return new EncodedVideoChunk({
+          data: this.data,
+          type: this.type,
+          timestamp: this.microsecondTimestamp,
+          duration: this.microsecondDuration
+        })
+      }
+      alphaToEncodedVideoChunk() {
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.type;
+        if (!this.sideData.alpha) throw new TypeError("This packet does not contain alpha side data.");
+        if (this.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be converted to a video chunk.");
+        if ("undefined" === typeof EncodedVideoChunk) throw new Error("EncodedVideoChunk is not available in this environment.");
+        return new EncodedVideoChunk({
+          data: this.sideData.alpha,
+          type: ZZ,
+          timestamp: this.microsecondTimestamp,
+          duration: this.microsecondDuration
+        })
+      }
+      toEncodedAudioChunk() {
+        if (this.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be converted to an audio chunk.");
+        if ("undefined" === typeof EncodedAudioChunk) throw new Error("EncodedAudioChunk is not available in this environment.");
+        return new EncodedAudioChunk({
+          data: this.data,
+          type: this.type,
+          timestamp: this.microsecondTimestamp,
+          duration: this.microsecondDuration
+        })
+      }
+      static fromEncodedChunk(ZZ, fZ) {
+        if (!(ZZ instanceof EncodedVideoChunk || ZZ instanceof EncodedAudioChunk)) throw new TypeError("chunk must be an EncodedVideoChunk or EncodedAudioChunk.");
+        const QZ = new Uint8Array(ZZ.byteLength);
+        return ZZ.copyTo(QZ), new GZ(QZ, ZZ.type, ZZ.timestamp / 1e6, (ZZ.duration ?? 0) / 1e6, void 0, void 0, fZ)
+      }
+      clone(ZZ) {
+        if (void 0 !== ZZ && ("object" !== typeof ZZ || null === ZZ)) throw new TypeError("options, when provided, must be an object.");
+        if (void 0 !== ZZ?.data && !(ZZ.data instanceof Uint8Array)) throw new TypeError("options.data, when provided, must be a Uint8Array.");
+        if (void 0 !== ZZ?.type && "key" !== ZZ.type && "delta" !== ZZ.type) throw new TypeError('options.type, when provided, must be either "key" or "delta".');
+        if (void 0 !== ZZ?.timestamp && !Number.isFinite(ZZ.timestamp)) throw new TypeError("options.timestamp, when provided, must be a number.");
+        if (void 0 !== ZZ?.duration && !Number.isFinite(ZZ.duration)) throw new TypeError("options.duration, when provided, must be a number.");
+        if (void 0 !== ZZ?.sequenceNumber && !Number.isFinite(ZZ.sequenceNumber)) throw new TypeError("options.sequenceNumber, when provided, must be a number.");
+        if (void 0 !== ZZ?.sideData && ("object" !== typeof ZZ.sideData || null === ZZ.sideData)) throw new TypeError("options.sideData, when provided, must be an object.");
+        return new GZ(ZZ?.data ?? this.data, ZZ?.type ?? this.type, ZZ?.timestamp ?? this.timestamp, ZZ?.duration ?? this.duration, ZZ?.sequenceNumber ?? this.sequenceNumber, this.byteLength, ZZ?.sideData ?? this.sideData)
+      }
+    }
+  },
+  43509: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => dZ,
+      g: () => KZ,
+      j: () => VZ,
+      k: () => UZ,
+      o: () => JZ
+    });
+    var aZ = QZ(43415),
+      sZ = QZ(43464),
+      GZ = function(ZZ, fZ, QZ) {
+        if (null !== fZ && void 0 !== fZ) {
+          if ("object" !== typeof fZ && "function" !== typeof fZ) throw new TypeError("Object expected.");
+          var aZ, sZ;
+          if (QZ) {
+            if (!Symbol.asyncDispose) throw new TypeError("Symbol.asyncDispose is not defined.");
+            aZ = fZ[Symbol.asyncDispose]
+          }
+          if (void 0 === aZ) {
+            if (!Symbol.dispose) throw new TypeError("Symbol.dispose is not defined.");
+            aZ = fZ[Symbol.dispose], QZ && (sZ = aZ)
+          }
+          if ("function" !== typeof aZ) throw new TypeError("Object not disposable.");
+          sZ && (aZ = function() {
+            try {
+              sZ.call(this)
+            } catch (ZZ) {
+              return Promise.reject(ZZ)
+            }
+          }), ZZ.stack.push({
+            value: fZ,
+            dispose: aZ,
+            async: QZ
+          })
+        } else QZ && ZZ.stack.push({
+          async: !0
+        });
+        return fZ
+      },
+      pZ = function(ZZ) {
+        return function(fZ) {
+          function QZ(QZ) {
+            fZ.error = fZ.hasError ? new ZZ(QZ, fZ.error, "An error was suppressed during disposal.") : QZ, fZ.hasError = !0
+          }
+          var aZ, sZ = 0;
+          return function ZZ() {
+            for (; aZ = fZ.stack.pop();) try {
+              if (!aZ.async && 1 === sZ) return sZ = 0, fZ.stack.push(aZ), Promise.resolve().then(ZZ);
+              if (aZ.dispose) {
+                var GZ = aZ.dispose.call(aZ.value);
+                if (aZ.async) return sZ |= 2, Promise.resolve(GZ).then(ZZ, (function(fZ) {
+                  return QZ(fZ), ZZ()
+                }))
+              } else sZ |= 1
+            } catch (pZ) {
+              QZ(pZ)
+            }
+            if (1 === sZ) return fZ.hasError ? Promise.reject(fZ.error) : Promise.resolve();
+            if (fZ.hasError) throw fZ.error
+          }()
+        }
+      }("function" === typeof SuppressedError ? SuppressedError : function(ZZ, fZ, QZ) {
+        var aZ = new Error(QZ);
+        return aZ.name = "SuppressedError", aZ.error = ZZ, aZ.suppressed = fZ, aZ
+      });
+    (0, aZ.Ic)();
+    let yZ = -1 / 0,
+      rZ = -1 / 0,
+      NZ = null;
+    "undefined" !== typeof FinalizationRegistry && (NZ = new FinalizationRegistry((ZZ => {
+      const fZ = performance.now();
+      "video" === ZZ.type ? (fZ - yZ >= 1e3 && (sZ.b._error("A VideoSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your VideoSamples as soon as you're done using them."), yZ = fZ), "undefined" !== typeof VideoFrame && ZZ.data instanceof VideoFrame && ZZ.data.close()) : (fZ - rZ >= 1e3 && (sZ.b._error("An AudioSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your AudioSamples as soon as you're done using them."), rZ = fZ), "undefined" !== typeof AudioData && ZZ.data instanceof AudioData && ZZ.data.close())
+    })));
+    class gZ {
+      constructor() {
+        this._referenceCount = 0, this._lastAllocationBuffer = null
+      }
+    }
+    const IZ = ["I420", "I420P10", "I420P12", "I420A", "I420AP10", "I420AP12", "I422", "I422P10", "I422P12", "I422A", "I422AP10", "I422AP12", "I444", "I444P10", "I444P12", "I444A", "I444AP10", "I444AP12", "NV12", "RGBA", "RGBX", "BGRA", "BGRX"],
+      CZ = new Set(IZ);
+    class KZ {
+      get codedWidth() {
+        return this.visibleRect.width
+      }
+      get codedHeight() {
+        return this.visibleRect.height
+      }
+      get displayWidth() {
+        return this.rotation % 180 === 0 ? this.squarePixelWidth : this.squarePixelHeight
+      }
+      get displayHeight() {
+        return this.rotation % 180 === 0 ? this.squarePixelHeight : this.squarePixelWidth
+      }
+      get microsecondTimestamp() {
+        return Math.trunc(aZ.y * this.timestamp)
+      }
+      get microsecondDuration() {
+        return Math.trunc(aZ.y * this.duration)
+      }
+      get hasAlpha() {
+        return this.format && this.format.includes("A")
+      }
+      constructor(ZZ, fZ) {
+        if (this._closed = !1, ZZ instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && ZZ instanceof SharedArrayBuffer || ArrayBuffer.isView(ZZ)) {
+          if (!fZ || "object" !== typeof fZ) throw new TypeError("init must be an object.");
+          if (void 0 === fZ.format || !CZ.has(fZ.format)) throw new TypeError("init.format must be one of: " + IZ.join(", "));
+          if (!Number.isInteger(fZ.codedWidth) || fZ.codedWidth <= 0) throw new TypeError("init.codedWidth must be a positive integer.");
+          if (!Number.isInteger(fZ.codedHeight) || fZ.codedHeight <= 0) throw new TypeError("init.codedHeight must be a positive integer.");
+          if (void 0 !== fZ.rotation && ![0, 90, 180, 270].includes(fZ.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== fZ.flip && "boolean" !== typeof fZ.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(fZ.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== fZ.duration && (!Number.isFinite(fZ.duration) || fZ.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (void 0 !== fZ.layout) {
+            if (!Array.isArray(fZ.layout)) throw new TypeError("init.layout, when provided, must be an array.");
+            for (const ZZ of fZ.layout) {
+              if (!ZZ || "object" !== typeof ZZ || Array.isArray(ZZ)) throw new TypeError("Each entry in init.layout must be an object.");
+              if (!Number.isInteger(ZZ.offset) || ZZ.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
+              if (!Number.isInteger(ZZ.stride) || ZZ.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
+            }
+          }
+          if (void 0 !== fZ.visibleRect && (0, aZ.Ed)(fZ.visibleRect, "init.visibleRect"), void 0 !== fZ.displayWidth && (!Number.isInteger(fZ.displayWidth) || fZ.displayWidth <= 0)) throw new TypeError("init.displayWidth, when provided, must be a positive integer.");
+          if (void 0 !== fZ.displayHeight && (!Number.isInteger(fZ.displayHeight) || fZ.displayHeight <= 0)) throw new TypeError("init.displayHeight, when provided, must be a positive integer.");
+          if (void 0 !== fZ.displayWidth !== (void 0 !== fZ.displayHeight)) throw new TypeError("init.displayWidth and init.displayHeight must be either both provided or both omitted.");
+          this.format = fZ.format, this.rotation = fZ.rotation ?? 0, this.flip = fZ.flip ?? !1, this.timestamp = fZ.timestamp, this.duration = fZ.duration ?? 0;
+          const QZ = fZ.layout ?? bZ(fZ.format, fZ.codedWidth, fZ.codedHeight);
+          let sZ = fZ.colorSpace ?? null;
+          null === sZ && (sZ = "RGBA" === this.format || "RGBX" === this.format || "BGRA" === this.format || "BGRX" === this.format ? {
+            primaries: "bt709",
+            transfer: "iec61966-2-1",
+            matrix: "rgb",
+            fullRange: !0
+          } : {
+            primaries: "bt709",
+            transfer: "bt709",
+            matrix: "bt709",
+            fullRange: !1
+          }), this.visibleRect = {
+            left: fZ.visibleRect?.left ?? 0,
+            top: fZ.visibleRect?.top ?? 0,
+            width: fZ.visibleRect?.width ?? fZ.codedWidth,
+            height: fZ.visibleRect?.height ?? fZ.codedHeight
+          }, void 0 !== fZ.displayWidth ? (this.squarePixelWidth = this.rotation % 180 === 0 ? fZ.displayWidth : fZ.displayHeight, this.squarePixelHeight = this.rotation % 180 === 0 ? fZ.displayHeight : fZ.displayWidth) : (this.squarePixelWidth = this.visibleRect.width, this.squarePixelHeight = this.visibleRect.height), this._data = fZ._doNotCopy ? (0, aZ.yd)(ZZ) : (0, aZ.yd)(ZZ).slice(), this._layout = QZ, this.colorSpace = new hZ(sZ)
+        } else if ("undefined" !== typeof VideoFrame && ZZ instanceof VideoFrame) {
+          if (void 0 !== fZ?.rotation && ![0, 90, 180, 270].includes(fZ.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== fZ?.flip && "boolean" !== typeof fZ.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (void 0 !== fZ?.timestamp && !Number.isFinite(fZ?.timestamp)) throw new TypeError("init.timestamp, when provided, must be a number.");
+          if (void 0 !== fZ?.duration && (!Number.isFinite(fZ.duration) || fZ.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          void 0 !== fZ?.visibleRect && (0, aZ.Ed)(fZ.visibleRect, "init.visibleRect"), this._data = ZZ, this._layout = null, this.format = ZZ.format, this.visibleRect = {
+            left: ZZ.visibleRect?.x ?? 0,
+            top: ZZ.visibleRect?.y ?? 0,
+            width: ZZ.visibleRect?.width ?? ZZ.codedWidth,
+            height: ZZ.visibleRect?.height ?? ZZ.codedHeight
+          }, this.rotation = fZ?.rotation ?? 0, this.flip = fZ?.flip ?? !1, this.squarePixelWidth = ZZ.displayWidth, this.squarePixelHeight = ZZ.displayHeight, this.timestamp = fZ?.timestamp ?? ZZ.timestamp / 1e6, this.duration = fZ?.duration ?? (ZZ.duration ?? 0) / 1e6, this.colorSpace = new hZ(ZZ.colorSpace)
+        } else if ("undefined" !== typeof HTMLImageElement && ZZ instanceof HTMLImageElement || "undefined" !== typeof SVGImageElement && ZZ instanceof SVGImageElement || "undefined" !== typeof ImageBitmap && ZZ instanceof ImageBitmap || "undefined" !== typeof HTMLVideoElement && ZZ instanceof HTMLVideoElement || "undefined" !== typeof HTMLCanvasElement && ZZ instanceof HTMLCanvasElement || "undefined" !== typeof OffscreenCanvas && ZZ instanceof OffscreenCanvas) {
+          if (!fZ || "object" !== typeof fZ) throw new TypeError("init must be an object.");
+          if (void 0 !== fZ.rotation && ![0, 90, 180, 270].includes(fZ.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== fZ.flip && "boolean" !== typeof fZ.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(fZ.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== fZ.duration && (!Number.isFinite(fZ.duration) || fZ.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (void 0 !== fZ.visibleRect && (0, aZ.Ed)(fZ.visibleRect, "init.visibleRect"), "undefined" !== typeof VideoFrame) return new KZ(new VideoFrame(ZZ, {
+            timestamp: Math.trunc(fZ.timestamp * aZ.y),
+            duration: Math.trunc((fZ.duration ?? 0) * aZ.y) || void 0,
+            visibleRect: fZ.visibleRect && {
+              x: fZ.visibleRect.left,
+              y: fZ.visibleRect.top,
+              width: fZ.visibleRect.width,
+              height: fZ.visibleRect.height
+            }
+          }), fZ);
+          let QZ = 0,
+            sZ = 0;
+          if ("naturalWidth" in ZZ ? (QZ = ZZ.naturalWidth, sZ = ZZ.naturalHeight) : "videoWidth" in ZZ ? (QZ = ZZ.videoWidth, sZ = ZZ.videoHeight) : "width" in ZZ && (QZ = Number(ZZ.width), sZ = Number(ZZ.height)), !QZ || !sZ) throw new TypeError("Could not determine dimensions.");
+          const GZ = fZ.visibleRect ?? {
+              left: 0,
+              top: 0,
+              width: QZ,
+              height: sZ
+            },
+            pZ = new OffscreenCanvas(GZ.width, GZ.height),
+            yZ = pZ.getContext("2d", {
+              alpha: (0, aZ.Wb)(),
+              willReadFrequently: !0
+            });
+          if (!yZ) throw new Error("OffscreenCanvas must have support for the '2d' context in order to create a VideoSample from this data.");
+          yZ.drawImage(ZZ, -GZ.left, -GZ.top), this._data = pZ, this._layout = null, this.format = "RGBX", this.visibleRect = {
+            left: 0,
+            top: 0,
+            width: GZ.width,
+            height: GZ.height
+          }, this.squarePixelWidth = GZ.width, this.squarePixelHeight = GZ.height, this.rotation = fZ.rotation ?? 0, this.flip = fZ.flip ?? !1, this.timestamp = fZ.timestamp, this.duration = fZ.duration ?? 0, this.colorSpace = new hZ({
+            matrix: "rgb",
+            primaries: "bt709",
+            transfer: "iec61966-2-1",
+            fullRange: !0
+          })
+        } else {
+          if (!(ZZ instanceof gZ)) throw new TypeError("Invalid data type: Must be a BufferSource, CanvasImageSource, or VideoSampleResource.");
+          if (!fZ || "object" !== typeof fZ) throw new TypeError("init must be an object.");
+          if (void 0 !== fZ.rotation && ![0, 90, 180, 270].includes(fZ.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== fZ.flip && "boolean" !== typeof fZ.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(fZ.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== fZ.duration && (!Number.isFinite(fZ.duration) || fZ.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (this._data = ZZ, ZZ._referenceCount++, this.format = ZZ.getFormat(), null !== this.format && !IZ.includes(this.format)) throw new TypeError("getFormat() must return a VideoSamplePixelFormat or null.");
+          if (this.visibleRect = {
+              left: 0,
+              top: 0,
+              width: ZZ.getCodedWidth(),
+              height: ZZ.getCodedHeight()
+            }, !Number.isInteger(this.visibleRect.width) || this.visibleRect.width <= 0) throw new TypeError("getCodedWidth() must return a positive integer.");
+          if (!Number.isInteger(this.visibleRect.height) || this.visibleRect.height <= 0) throw new TypeError("getCodedHeight() must return a positive integer.");
+          if (this.squarePixelWidth = ZZ.getSquarePixelWidth(), !Number.isInteger(this.squarePixelWidth) || this.squarePixelWidth <= 0) throw new TypeError("getSquarePixelWidth() must return a positive integer.");
+          if (this.squarePixelHeight = ZZ.getSquarePixelHeight(), !Number.isInteger(this.squarePixelHeight) || this.squarePixelHeight <= 0) throw new TypeError("getSquarePixelHeight() must return a positive integer.");
+          this.rotation = fZ.rotation ?? 0, this.flip = fZ.flip ?? !1, this.timestamp = fZ.timestamp, this.duration = fZ.duration ?? 0, this.colorSpace = ZZ.getColorSpace()
+        }
+        this.encodeOptions = fZ?.encodeOptions ?? {}, this.pixelAspectRatio = (0, aZ.pd)({
+          num: this.squarePixelWidth * this.codedHeight,
+          den: this.squarePixelHeight * this.codedWidth
+        }), NZ?.register(this, {
+          type: "video",
+          data: this._data
+        }, this)
+      }
+      clone() {
+        if (this._closed) throw new Error("VideoSample is closed.");
+        return (0, aZ.V)(null !== this._data), this._data instanceof gZ ? new KZ(this._data, {
+          timestamp: this.timestamp,
+          duration: this.duration,
+          rotation: this.rotation,
+          flip: this.flip,
+          encodeOptions: this.encodeOptions
+        }) : oZ(this._data) ? new KZ(this._data.clone(), {
+          timestamp: this.timestamp,
+          duration: this.duration,
+          rotation: this.rotation,
+          flip: this.flip,
+          encodeOptions: this.encodeOptions
+        }) : this._data instanceof Uint8Array ? ((0, aZ.V)(this._layout), new KZ(this._data, {
+          format: this.format,
+          layout: this._layout,
+          codedWidth: this.codedWidth,
+          codedHeight: this.codedHeight,
+          timestamp: this.timestamp,
+          duration: this.duration,
+          colorSpace: this.colorSpace,
+          rotation: this.rotation,
+          flip: this.flip,
+          visibleRect: this.visibleRect,
+          displayWidth: this.displayWidth,
+          displayHeight: this.displayHeight,
+          encodeOptions: this.encodeOptions,
+          _doNotCopy: !0
+        })) : new KZ(this._data, {
+          format: this.format,
+          codedWidth: this.codedWidth,
+          codedHeight: this.codedHeight,
+          timestamp: this.timestamp,
+          duration: this.duration,
+          colorSpace: this.colorSpace,
+          rotation: this.rotation,
+          flip: this.flip,
+          visibleRect: this.visibleRect,
+          displayWidth: this.displayWidth,
+          displayHeight: this.displayHeight,
+          encodeOptions: this.encodeOptions
+        })
+      }
+      close() {
+        this._closed || (NZ?.unregister(this), this._data instanceof gZ ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : oZ(this._data) ? this._data.close() : this._data = null, this._closed = !0)
+      }
+      allocationSize() {
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (cZ(ZZ), this._closed) throw new Error("VideoSample is closed.");
+        if (null == (ZZ.format ?? this.format)) throw new Error("Cannot get allocation size when format is null.");
+        if (oZ(this._data)) return this._data.allocationSize(ZZ);
+        return WZ(this, ZZ).allocationSize
+      }
+      async copyTo(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(0, aZ.Nb)(ZZ)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
+        if (cZ(fZ), this._closed) throw new Error("VideoSample is closed.");
+        if (null == (fZ.format ?? this.format)) throw new Error("Cannot copy video sample data when format is null.");
+        if ((0, aZ.V)(null !== this._data), oZ(this._data)) return this._data.copyTo(ZZ, fZ);
+        if (fZ.format && !["RGBA", "RGBX", "BGRA", "BGRX"].includes(this.format) && ["RGBA", "RGBX", "BGRA", "BGRX"].includes(fZ.format)) {
+          if (!(this._data instanceof gZ)) {
+            if ("undefined" === typeof VideoFrame) throw new Error("For this sample, converting from a non-RGB to an RGB format requires VideoFrame to be defined.");
+            const QZ = this.toVideoFrame(),
+              aZ = await QZ.copyTo(ZZ, fZ);
+            return QZ.close(), aZ
+          } {
+            const QZ = {
+              stack: [],
+              error: void 0,
+              hasError: !1
+            };
+            try {
+              const aZ = GZ(QZ, await this._data.toRgbSample({
+                timestamp: this.timestamp,
+                duration: this.duration,
+                rotation: this.rotation,
+                flip: this.flip
+              }, fZ.colorSpace ?? "srgb"), !1);
+              if (!(aZ instanceof KZ)) throw new TypeError("toRgbSample() must return a VideoSample.");
+              if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(aZ.format)) throw new Error(`Sample returned by toRgbSample was expected to have an RGB format, got '${aZ.format}' instead.`);
+              return await aZ.copyTo(ZZ, fZ)
+            } catch (CZ) {
+              QZ.error = CZ, QZ.hasError = !0
+            } finally {
+              pZ(QZ)
+            }
+          }
+        }
+        const QZ = WZ(this, fZ);
+        (0, aZ.V)(this.format);
+        const sZ = (0, aZ.yd)(ZZ);
+        if (sZ.byteLength < QZ.allocationSize) throw new TypeError(`Destination buffer too small. Required: ${QZ.allocationSize}, Available: ${sZ.byteLength}`);
+        const yZ = AZ(this.format);
+        let rZ;
+        if (this._data instanceof gZ) {
+          let ZZ = this._data.getDataPlanes();
+          if ((0, aZ.mc)(ZZ) && (ZZ = await ZZ), !Array.isArray(ZZ) || ZZ.some((ZZ => !(ZZ.data instanceof Uint8Array) || !Number.isInteger(ZZ.stride) || ZZ.stride < 0))) throw new TypeError('getDataPlanes() must return an array of objects with a Uint8Array "data" property and a non-negative integer "stride" property.');
+          rZ = ZZ
+        } else if (this._data instanceof Uint8Array)(0, aZ.V)(this._layout), (0, aZ.V)(this._layout.length === yZ.length), rZ = this._layout.map(((ZZ, fZ) => {
+          const QZ = Math.ceil(this.codedHeight / yZ[fZ].heightDivisor);
+          return {
+            data: this._data.subarray(ZZ.offset, ZZ.offset + ZZ.stride * QZ),
+            stride: ZZ.stride
+          }
+        }));
+        else {
+          const ZZ = this._data.getContext("2d");
+          (0, aZ.V)(ZZ);
+          const fZ = ZZ.getImageData(0, 0, this.codedWidth, this.codedHeight);
+          rZ = [{
+            data: (0, aZ.yd)(fZ.data),
+            stride: 4 * this.codedWidth
+          }]
+        }
+        const NZ = [],
+          IZ = yZ.length;
+        for (let aZ = 0; aZ < IZ; aZ++) {
+          const ZZ = QZ.computedLayouts[aZ],
+            fZ = rZ[aZ].stride,
+            GZ = rZ[aZ].data;
+          let pZ = ZZ.sourceTop * fZ;
+          pZ += ZZ.sourceLeftBytes;
+          let yZ = ZZ.destinationOffset;
+          const gZ = ZZ.sourceWidthBytes,
+            IZ = {
+              offset: yZ,
+              stride: ZZ.destinationStride
+            };
+          for (let QZ = 0; QZ < ZZ.sourceHeight; QZ++) {
+            if (pZ + gZ > GZ.byteLength) throw new Error("Source buffer OOB read.");
+            if (yZ + gZ > sZ.byteLength) throw new Error("Destination buffer OOB write.");
+            const QZ = GZ.subarray(pZ, pZ + gZ);
+            sZ.set(QZ, yZ), pZ += fZ, yZ += ZZ.destinationStride
+          }
+          NZ.push(IZ)
+        }
+        if (void 0 !== fZ.format) {
+          const ZZ = this.format.startsWith("RGB") !== fZ.format.startsWith("RGB"),
+            aZ = this.format.includes("X") && fZ.format.includes("A");
+          if (ZZ || aZ)
+            for (let fZ = 0; fZ < QZ.allocationSize; fZ += 4) {
+              if (ZZ) {
+                const ZZ = sZ[fZ],
+                  QZ = sZ[fZ + 2];
+                sZ[fZ] = QZ, sZ[fZ + 2] = ZZ
+              }
+              aZ && (sZ[fZ + 3] = 255)
+            }
+        }
+        return NZ
+      }
+      toVideoFrame() {
+        if (this._closed) throw new Error("VideoSample is closed.");
+        if ((0, aZ.V)(null !== this._data), this._data instanceof gZ) {
+          if (null === this.format) throw new Error("Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if format is null.");
+          const ZZ = this._data.getDataPlanes();
+          if ((0, aZ.mc)(ZZ)) throw new Error("Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if getDataPlanes() returns a promise.");
+          const fZ = ZZ.reduce(((ZZ, fZ) => ZZ + fZ.data.byteLength), 0),
+            QZ = new Uint8Array(fZ);
+          let sZ = 0;
+          const GZ = [];
+          for (const aZ of ZZ) QZ.set(aZ.data, sZ), GZ.push(sZ), sZ += aZ.data.byteLength;
+          return new VideoFrame(QZ, {
+            format: this.format,
+            layout: ZZ.map(((ZZ, fZ) => ({
+              offset: GZ[fZ],
+              stride: ZZ.stride
+            }))),
+            codedWidth: this.codedWidth,
+            codedHeight: this.codedHeight,
+            timestamp: this.microsecondTimestamp,
+            duration: this.microsecondDuration,
+            colorSpace: this.colorSpace,
+            visibleRect: this.visibleRect,
+            displayWidth: this.squarePixelWidth,
+            displayHeight: this.squarePixelHeight
+          })
+        }
+        return oZ(this._data) ? new VideoFrame(this._data, {
+          timestamp: this.microsecondTimestamp,
+          duration: this.microsecondDuration || void 0
+        }) : this._data instanceof Uint8Array ? ((0, aZ.V)(this._layout), new VideoFrame(this._data, {
+          format: this.format,
+          codedWidth: this.codedWidth,
+          codedHeight: this.codedHeight,
+          layout: this._layout,
+          timestamp: this.microsecondTimestamp,
+          duration: this.microsecondDuration || void 0,
+          colorSpace: this.colorSpace,
+          visibleRect: this.visibleRect,
+          displayWidth: this.squarePixelWidth,
+          displayHeight: this.squarePixelHeight
+        })) : new VideoFrame(this._data, {
+          timestamp: this.microsecondTimestamp,
+          duration: this.microsecondDuration || void 0
+        })
+      }
+      draw(ZZ, fZ, QZ, aZ, sZ, GZ, pZ, yZ, rZ) {
+        let NZ = 0,
+          gZ = 0,
+          IZ = this.displayWidth,
+          CZ = this.displayHeight,
+          KZ = 0,
+          vZ = 0,
+          uZ = this.displayWidth,
+          qZ = this.displayHeight;
+        if (void 0 !== GZ ? (NZ = fZ, gZ = QZ, IZ = aZ, CZ = sZ, KZ = GZ, vZ = pZ, void 0 !== yZ ? (uZ = yZ, qZ = rZ) : (uZ = IZ, qZ = CZ)) : (KZ = fZ, vZ = QZ, void 0 !== aZ && (uZ = aZ, qZ = sZ)), !("undefined" !== typeof CanvasRenderingContext2D && ZZ instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && ZZ instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
+        if (!Number.isFinite(NZ)) throw new TypeError("sx must be a number.");
+        if (!Number.isFinite(gZ)) throw new TypeError("sy must be a number.");
+        if (!Number.isFinite(IZ) || IZ < 0) throw new TypeError("sWidth must be a non-negative number.");
+        if (!Number.isFinite(CZ) || CZ < 0) throw new TypeError("sHeight must be a non-negative number.");
+        if (!Number.isFinite(KZ)) throw new TypeError("dx must be a number.");
+        if (!Number.isFinite(vZ)) throw new TypeError("dy must be a number.");
+        if (!Number.isFinite(uZ) || uZ < 0) throw new TypeError("dWidth must be a non-negative number.");
+        if (!Number.isFinite(qZ) || qZ < 0) throw new TypeError("dHeight must be a non-negative number.");
+        if (this._closed) throw new Error("VideoSample is closed.");
+        ({
+          sx: NZ,
+          sy: gZ,
+          sWidth: IZ,
+          sHeight: CZ
+        } = this._unmapSourceRegion(NZ, gZ, IZ, CZ, this.rotation, this.flip));
+        const zZ = this.toCanvasImageSource();
+        ZZ.save();
+        const hZ = KZ + uZ / 2,
+          oZ = vZ + qZ / 2;
+        ZZ.translate(hZ, oZ), this.flip && ZZ.scale(-1, 1), ZZ.rotate(this.rotation * Math.PI / 180);
+        const nZ = this.rotation % 180 === 0 ? 1 : uZ / qZ;
+        ZZ.scale(1 / nZ, nZ), ZZ.drawImage(zZ, NZ, gZ, IZ, CZ, -uZ / 2, -qZ / 2, uZ, qZ), ZZ.restore()
+      }
+      drawWithFit(ZZ, fZ) {
+        if (!("undefined" !== typeof CanvasRenderingContext2D && ZZ instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && ZZ instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
+        if (!fZ || "object" !== typeof fZ) throw new TypeError("options must be an object.");
+        if (!["fill", "contain", "cover"].includes(fZ.fit)) throw new TypeError("options.fit must be 'fill', 'contain', or 'cover'.");
+        if (void 0 !== fZ.rotation && ![0, 90, 180, 270].includes(fZ.rotation)) throw new TypeError("options.rotation, when provided, must be 0, 90, 180, or 270.");
+        if (void 0 !== fZ.flip && "boolean" !== typeof fZ.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
+        void 0 !== fZ.crop && JZ(fZ.crop, "options.");
+        const QZ = ZZ.canvas.width,
+          aZ = ZZ.canvas.height,
+          sZ = fZ.rotation ?? this.rotation,
+          GZ = fZ.flip ?? this.flip,
+          [pZ, yZ] = sZ % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
+        let rZ, NZ, gZ, IZ, CZ = fZ.crop;
+        CZ && (CZ = nZ(CZ, pZ, yZ));
+        const {
+          sx: KZ,
+          sy: vZ,
+          sWidth: uZ,
+          sHeight: qZ
+        } = this._unmapSourceRegion(fZ.crop?.left ?? 0, fZ.crop?.top ?? 0, fZ.crop?.width ?? pZ, fZ.crop?.height ?? yZ, sZ, GZ);
+        if ("fill" === fZ.fit) rZ = 0, NZ = 0, gZ = QZ, IZ = aZ;
+        else {
+          const [ZZ, sZ] = fZ.crop ? [fZ.crop.width, fZ.crop.height] : [pZ, yZ], GZ = "contain" === fZ.fit ? Math.min(QZ / ZZ, aZ / sZ) : Math.max(QZ / ZZ, aZ / sZ);
+          gZ = ZZ * GZ, IZ = sZ * GZ, rZ = (QZ - gZ) / 2, NZ = (aZ - IZ) / 2
+        }
+        ZZ.save();
+        const zZ = sZ % 180 === 0 ? 1 : gZ / IZ;
+        ZZ.translate(QZ / 2, aZ / 2), GZ && ZZ.scale(-1, 1), ZZ.rotate(sZ * Math.PI / 180), ZZ.scale(1 / zZ, zZ), ZZ.translate(-QZ / 2, -aZ / 2), ZZ.drawImage(this.toCanvasImageSource(), KZ, vZ, uZ, qZ, rZ, NZ, gZ, IZ), ZZ.restore()
+      }
+      _unmapSourceRegion(ZZ, fZ, QZ, aZ, sZ, GZ) {
+        if (GZ) {
+          ZZ = (sZ % 180 === 0 ? this.squarePixelWidth : this.squarePixelHeight) - ZZ - QZ
+        }
+        return 90 === sZ ? [ZZ, fZ, QZ, aZ] = [fZ, this.squarePixelHeight - ZZ - QZ, aZ, QZ] : 180 === sZ ? [ZZ, fZ] = [this.squarePixelWidth - ZZ - QZ, this.squarePixelHeight - fZ - aZ] : 270 === sZ && ([ZZ, fZ, QZ, aZ] = [this.squarePixelWidth - fZ - aZ, ZZ, aZ, QZ]), {
+          sx: ZZ,
+          sy: fZ,
+          sWidth: QZ,
+          sHeight: aZ
+        }
+      }
+      _drawWithFitAndMipmapping(ZZ, fZ, QZ) {
+        const aZ = ZZ.width,
+          sZ = ZZ.height,
+          [GZ, pZ] = QZ.rotation % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth],
+          yZ = QZ.crop ? QZ.crop.width : GZ,
+          rZ = QZ.crop ? QZ.crop.height : pZ;
+        let NZ = 0;
+        2 * aZ < yZ && 2 * sZ < rZ && (NZ = Math.floor(Math.log2(Math.min(yZ / aZ, rZ / sZ))));
+        const gZ = aZ * 2 ** NZ,
+          IZ = sZ * 2 ** NZ,
+          {
+            canvas: CZ,
+            context: KZ,
+            isNew: vZ
+          } = NZ > 0 ? zZ(gZ, IZ) : {
+            canvas: ZZ,
+            context: fZ,
+            isNew: QZ.targetIsFresh
+          };
+        KZ.imageSmoothingQuality = "high", QZ.fillBlack ? (KZ.fillStyle = "black", KZ.fillRect(0, 0, gZ, IZ)) : vZ || KZ.clearRect(0, 0, gZ, IZ), this.drawWithFit(KZ, {
+          fit: QZ.fit,
+          rotation: QZ.rotation,
+          flip: QZ.flip,
+          crop: QZ.crop
+        }), KZ.globalCompositeOperation = "copy";
+        for (let uZ = NZ; uZ > 1; uZ--) {
+          const ZZ = aZ * 2 ** uZ,
+            fZ = sZ * 2 ** uZ;
+          KZ.drawImage(CZ, 0, 0, ZZ, fZ, 0, 0, ZZ / 2, fZ / 2)
+        }
+        KZ.globalCompositeOperation = "source-over", NZ > 0 && (fZ.imageSmoothingQuality = "high", fZ.globalCompositeOperation = "copy", fZ.drawImage(CZ, 0, 0, 2 * aZ, 2 * sZ, 0, 0, aZ, sZ), fZ.globalCompositeOperation = "source-over")
+      }
+      toCanvasImageSource() {
+        if (this._closed) throw new Error("VideoSample is closed.");
+        if ((0, aZ.V)(null !== this._data), this._data instanceof gZ || this._data instanceof Uint8Array) {
+          const ZZ = this.toVideoFrame();
+          return queueMicrotask((() => ZZ.close())), ZZ
+        }
+        return this._data
+      }
+      async transform(ZZ) {
+        if (!ZZ || "object" !== typeof ZZ) throw new TypeError("options must be an object.");
+        if (void 0 !== ZZ.width && (!Number.isInteger(ZZ.width) || ZZ.width <= 0)) throw new TypeError("options.width, when provided, must be a positive integer.");
+        if (void 0 !== ZZ.height && (!Number.isInteger(ZZ.height) || ZZ.height <= 0)) throw new TypeError("options.height, when provided, must be a positive integer.");
+        if (void 0 !== ZZ.roundDimensionsTo && (!Number.isInteger(ZZ.roundDimensionsTo) || ZZ.roundDimensionsTo <= 0)) throw new TypeError("options.roundDimensionsTo, when provided, must be a positive integer.");
+        if (void 0 !== ZZ.fit && !["fill", "contain", "cover"].includes(ZZ.fit)) throw new TypeError('options.fit, when provided, must be one of "fill", "contain", or "cover".');
+        if (void 0 !== ZZ.width && void 0 !== ZZ.height && void 0 === ZZ.fit) throw new TypeError("When both options.width and options.height are provided, options.fit must also be provided.");
+        if (void 0 !== ZZ.rotate && ![0, 90, 180, 270].includes(ZZ.rotate)) throw new TypeError("options.rotate, when provided, must be 0, 90, 180 or 270.");
+        if (void 0 !== ZZ.flip && "boolean" !== typeof ZZ.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
+        if (void 0 !== ZZ.crop && JZ(ZZ.crop, "options."), void 0 !== ZZ.alpha && !["keep", "discard"].includes(ZZ.alpha)) throw new TypeError("options.alpha, when provided, must be 'keep' or 'discard'.");
+        const {
+          rotation: fZ,
+          flip: QZ
+        } = (0, aZ.tb)(this.rotation, this.flip, ZZ.rotate ?? 0, ZZ.flip ?? !1), [sZ, GZ] = fZ % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
+        let pZ = ZZ.crop;
+        pZ && (pZ = nZ(pZ, sZ, GZ));
+        const yZ = pZ ? pZ.width : sZ,
+          rZ = pZ ? pZ.height : GZ,
+          NZ = yZ / rZ;
+        let gZ, IZ;
+        void 0 !== ZZ.width && void 0 === ZZ.height ? (gZ = ZZ.width, IZ = gZ / NZ) : void 0 === ZZ.width && void 0 !== ZZ.height ? (IZ = ZZ.height, gZ = IZ * NZ) : void 0 !== ZZ.width && void 0 !== ZZ.height ? (gZ = ZZ.width, IZ = ZZ.height) : (gZ = yZ, IZ = rZ), gZ = (0, aZ.cd)(gZ, ZZ.roundDimensionsTo ?? 1), IZ = (0, aZ.cd)(IZ, ZZ.roundDimensionsTo ?? 1);
+        const CZ = {
+          width: gZ,
+          height: IZ,
+          fit: ZZ.fit ?? "fill",
+          rotation: fZ,
+          flip: QZ,
+          crop: pZ ?? {
+            left: 0,
+            top: 0,
+            width: sZ,
+            height: GZ
+          },
+          alpha: ZZ.alpha ?? "keep"
+        };
+        for (const KZ of vZ) {
+          let ZZ = KZ(this, CZ);
+          if ((0, aZ.mc)(ZZ) && (ZZ = await ZZ), null !== ZZ) return ZZ
+        }
+        const {
+          canvas: uZ,
+          context: qZ,
+          isNew: hZ
+        } = zZ(CZ.width, CZ.height);
+        return this._drawWithFitAndMipmapping(uZ, qZ, {
+          fit: CZ.fit,
+          rotation: CZ.rotation,
+          flip: CZ.flip,
+          crop: CZ.crop,
+          targetIsFresh: hZ,
+          fillBlack: "discard" === CZ.alpha
+        }), new KZ(uZ, {
+          timestamp: this.timestamp,
+          duration: this.duration,
+          rotation: 0,
+          flip: !1
+        })
+      }
+      setRotation(ZZ) {
+        if (![0, 90, 180, 270].includes(ZZ)) throw new TypeError("newRotation must be 0, 90, 180, or 270.");
+        this.rotation = ZZ
+      }
+      setFlip(ZZ) {
+        if ("boolean" !== typeof ZZ) throw new TypeError("newFlip must be a boolean.");
+        this.flip = ZZ
+      }
+      setTimestamp(ZZ) {
+        if (!Number.isFinite(ZZ)) throw new TypeError("newTimestamp must be a number.");
+        this.timestamp = ZZ
+      }
+      setDuration(ZZ) {
+        if (!Number.isFinite(ZZ) || ZZ < 0) throw new TypeError("newDuration must be a non-negative number.");
+        this.duration = ZZ
+      }
+      setEncodeOptions(ZZ) {
+        if (!ZZ || "object" !== typeof ZZ) throw new TypeError("newEncodeOptions must be an object.");
+        this.encodeOptions = ZZ
+      } [Symbol.dispose]() {
+        this.close()
+      }
+    }
+    const vZ = [],
+      uZ = [];
+    let qZ = 0;
+    const zZ = (ZZ, fZ) => {
+      for (const aZ of uZ)
+        if (aZ.canvas.width === ZZ && aZ.canvas.height === fZ) return aZ.age = qZ++, {
+          canvas: aZ.canvas,
+          context: aZ.context,
+          isNew: !1
+        };
+      let QZ;
+      if ("undefined" !== typeof OffscreenCanvas) QZ = new OffscreenCanvas(ZZ, fZ);
+      else {
+        if ("undefined" === typeof window || "undefined" === typeof document) throw new Error("Cannot transform VideoSamples in this environment. Either run in an environment with OffscreenCanvas or HTMLCanvasElement, or supply a custom VideoSample transformer using registerVideoSampleTransformer().");
+        QZ = document.createElement("canvas"), QZ.width = ZZ, QZ.height = fZ
+      }
+      const sZ = QZ.getContext("2d", {
+        alpha: !0,
+        willReadFrequently: !1
+      });
+      if (!sZ) throw new Error("The '2d' canvas context is required to transform VideoSamples. Register a custom transformer using registerVideoSampleTransformer to work around this limitation.");
+      return uZ.length >= 3 && uZ.splice((0, aZ.S)(uZ, (ZZ => ZZ.age)), 1), uZ.push({
+        canvas: QZ,
+        context: sZ,
+        age: qZ++
+      }), {
+        canvas: QZ,
+        context: sZ,
+        isNew: !0
+      }
+    };
+    class hZ {
+      constructor(ZZ) {
+        if (void 0 !== ZZ) {
+          if (!ZZ || "object" !== typeof ZZ) throw new TypeError("init.colorSpace, when provided, must be an object.");
+          const fZ = Object.keys(aZ.g);
+          if (null != ZZ.primaries && !fZ.includes(ZZ.primaries)) throw new TypeError(`init.colorSpace.primaries, when provided, must be one of ${fZ.join(", ")}.`);
+          const QZ = Object.keys(aZ.C);
+          if (null != ZZ.transfer && !QZ.includes(ZZ.transfer)) throw new TypeError(`init.colorSpace.transfer, when provided, must be one of ${QZ.join(", ")}.`);
+          const sZ = Object.keys(aZ.u);
+          if (null != ZZ.matrix && !sZ.includes(ZZ.matrix)) throw new TypeError(`init.colorSpace.matrix, when provided, must be one of ${sZ.join(", ")}.`);
+          if (null != ZZ.fullRange && "boolean" !== typeof ZZ.fullRange) throw new TypeError("init.colorSpace.fullRange, when provided, must be a boolean.")
+        }
+        this.primaries = ZZ?.primaries ?? null, this.transfer = ZZ?.transfer ?? null, this.matrix = ZZ?.matrix ?? null, this.fullRange = ZZ?.fullRange ?? null
+      }
+      toJSON() {
+        return {
+          primaries: this.primaries,
+          transfer: this.transfer,
+          matrix: this.matrix,
+          fullRange: this.fullRange
+        }
+      }
+    }
+    const oZ = ZZ => "undefined" !== typeof VideoFrame && ZZ instanceof VideoFrame,
+      nZ = (ZZ, fZ, QZ) => {
+        const sZ = Math.min(ZZ.left, fZ),
+          GZ = Math.min(ZZ.top, QZ),
+          pZ = Math.min(ZZ.width, fZ - sZ),
+          yZ = Math.min(ZZ.height, QZ - GZ);
+        return (0, aZ.V)(pZ >= 0), (0, aZ.V)(yZ >= 0), {
+          left: sZ,
+          top: GZ,
+          width: pZ,
+          height: yZ
+        }
+      },
+      JZ = (ZZ, fZ) => {
+        if (!ZZ || "object" !== typeof ZZ) throw new TypeError(fZ + "crop, when provided, must be an object.");
+        if (!Number.isInteger(ZZ.left) || ZZ.left < 0) throw new TypeError(fZ + "crop.left must be a non-negative integer.");
+        if (!Number.isInteger(ZZ.top) || ZZ.top < 0) throw new TypeError(fZ + "crop.top must be a non-negative integer.");
+        if (!Number.isInteger(ZZ.width) || ZZ.width < 0) throw new TypeError(fZ + "crop.width must be a non-negative integer.");
+        if (!Number.isInteger(ZZ.height) || ZZ.height < 0) throw new TypeError(fZ + "crop.height must be a non-negative integer.")
+      },
+      cZ = ZZ => {
+        if (!ZZ || "object" !== typeof ZZ) throw new TypeError("options must be an object.");
+        if (void 0 !== ZZ.colorSpace && !["display-p3", "srgb"].includes(ZZ.colorSpace)) throw new TypeError("options.colorSpace, when provided, must be 'display-p3' or 'srgb'.");
+        if (void 0 !== ZZ.format && "string" !== typeof ZZ.format) throw new TypeError("options.format, when provided, must be a string.");
+        if (void 0 !== ZZ.layout) {
+          if (!Array.isArray(ZZ.layout)) throw new TypeError("options.layout, when provided, must be an array.");
+          for (const fZ of ZZ.layout) {
+            if (!fZ || "object" !== typeof fZ) throw new TypeError("Each entry in options.layout must be an object.");
+            if (!Number.isInteger(fZ.offset) || fZ.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
+            if (!Number.isInteger(fZ.stride) || fZ.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
+          }
+        }
+        if (void 0 !== ZZ.rect) {
+          if (!ZZ.rect || "object" !== typeof ZZ.rect) throw new TypeError("options.rect, when provided, must be an object.");
+          if (void 0 !== ZZ.rect.x && (!Number.isInteger(ZZ.rect.x) || ZZ.rect.x < 0)) throw new TypeError("options.rect.x, when provided, must be a non-negative integer.");
+          if (void 0 !== ZZ.rect.y && (!Number.isInteger(ZZ.rect.y) || ZZ.rect.y < 0)) throw new TypeError("options.rect.y, when provided, must be a non-negative integer.");
+          if (void 0 !== ZZ.rect.width && (!Number.isInteger(ZZ.rect.width) || ZZ.rect.width < 0)) throw new TypeError("options.rect.width, when provided, must be a non-negative integer.");
+          if (void 0 !== ZZ.rect.height && (!Number.isInteger(ZZ.rect.height) || ZZ.rect.height < 0)) throw new TypeError("options.rect.height, when provided, must be a non-negative integer.")
+        }
+      },
+      bZ = (ZZ, fZ, QZ) => {
+        const aZ = AZ(ZZ),
+          sZ = [];
+        let GZ = 0;
+        for (const pZ of aZ) {
+          const ZZ = Math.ceil(fZ / pZ.widthDivisor),
+            aZ = Math.ceil(QZ / pZ.heightDivisor),
+            yZ = ZZ * pZ.sampleBytes,
+            rZ = yZ * aZ;
+          sZ.push({
+            offset: GZ,
+            stride: yZ
+          }), GZ += rZ
+        }
+        return sZ
+      },
+      AZ = ZZ => {
+        const fZ = (ZZ, fZ, QZ, aZ, sZ) => {
+          const GZ = [{
+            sampleBytes: ZZ,
+            widthDivisor: 1,
+            heightDivisor: 1
+          }, {
+            sampleBytes: fZ,
+            widthDivisor: QZ,
+            heightDivisor: aZ
+          }, {
+            sampleBytes: fZ,
+            widthDivisor: QZ,
+            heightDivisor: aZ
+          }];
+          return sZ && GZ.push({
+            sampleBytes: ZZ,
+            widthDivisor: 1,
+            heightDivisor: 1
+          }), GZ
+        };
+        switch (ZZ) {
+          case "I420":
+            return fZ(1, 1, 2, 2, !1);
+          case "I420P10":
+          case "I420P12":
+            return fZ(2, 2, 2, 2, !1);
+          case "I420A":
+            return fZ(1, 1, 2, 2, !0);
+          case "I420AP10":
+          case "I420AP12":
+            return fZ(2, 2, 2, 2, !0);
+          case "I422":
+            return fZ(1, 1, 2, 1, !1);
+          case "I422P10":
+          case "I422P12":
+            return fZ(2, 2, 2, 1, !1);
+          case "I422A":
+            return fZ(1, 1, 2, 1, !0);
+          case "I422AP10":
+          case "I422AP12":
+            return fZ(2, 2, 2, 1, !0);
+          case "I444":
+            return fZ(1, 1, 1, 1, !1);
+          case "I444P10":
+          case "I444P12":
+            return fZ(2, 2, 1, 1, !1);
+          case "I444A":
+            return fZ(1, 1, 1, 1, !0);
+          case "I444AP10":
+          case "I444AP12":
+            return fZ(2, 2, 1, 1, !0);
+          case "NV12":
+            return [{
+              sampleBytes: 1,
+              widthDivisor: 1,
+              heightDivisor: 1
+            }, {
+              sampleBytes: 2,
+              widthDivisor: 2,
+              heightDivisor: 2
+            }];
+          case "RGBA":
+          case "RGBX":
+          case "BGRA":
+          case "BGRX":
+            return [{
+              sampleBytes: 4,
+              widthDivisor: 1,
+              heightDivisor: 1
+            }];
+          default:
+            (0, aZ.U)(ZZ), (0, aZ.V)(!1)
+        }
+      },
+      WZ = (ZZ, fZ) => {
+        const QZ = {
+            left: 0,
+            top: 0,
+            width: ZZ.codedWidth,
+            height: ZZ.codedHeight
+          },
+          aZ = fZ.rect,
+          sZ = SZ(QZ, aZ, ZZ.codedWidth, ZZ.codedHeight, ZZ.format),
+          GZ = fZ.layout;
+        let pZ;
+        if (fZ.format && fZ.format !== ZZ.format) {
+          if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(fZ.format)) throw new Error("NotSupportedError: Invalid destination format.");
+          pZ = fZ.format
+        } else pZ = ZZ.format;
+        return eZ(sZ, pZ, GZ)
+      },
+      SZ = (ZZ, fZ, QZ, aZ, sZ) => {
+        const GZ = {
+          ...ZZ
+        };
+        if (void 0 !== fZ) {
+          if (0 === fZ.width || 0 === fZ.height) throw new TypeError("visibleRect dimensions cannot be zero.");
+          if ((fZ.x || 0) + (fZ.width || 0) > QZ) throw new TypeError("visibleRect exceeds codedWidth.");
+          if ((fZ.y || 0) + (fZ.height || 0) > aZ) throw new TypeError("visibleRect exceeds codedHeight.");
+          GZ.x = fZ.x || 0, GZ.y = fZ.y || 0, GZ.width = fZ.width || 0, GZ.height = fZ.height || 0
+        }
+        if (!LZ(sZ, GZ)) throw new TypeError("visibleRect alignment is invalid for the format.");
+        return GZ
+      },
+      LZ = (ZZ, fZ) => {
+        if (null === ZZ) return !0;
+        const QZ = AZ(ZZ);
+        for (let aZ = 0; aZ < QZ.length; aZ++) {
+          const ZZ = QZ[aZ],
+            sZ = ZZ.widthDivisor,
+            GZ = ZZ.heightDivisor;
+          if ((fZ.x || 0) % sZ !== 0) return !1;
+          if ((fZ.y || 0) % GZ !== 0) return !1
+        }
+        return !0
+      },
+      eZ = (ZZ, fZ, QZ) => {
+        const aZ = AZ(fZ),
+          sZ = aZ.length;
+        if (void 0 !== QZ && QZ.length !== sZ) throw new TypeError(`Layout must have ${sZ} planes.`);
+        let GZ = 0;
+        const pZ = [],
+          yZ = [];
+        for (let rZ = 0; rZ < sZ; rZ++) {
+          const fZ = aZ[rZ],
+            sZ = fZ.sampleBytes,
+            NZ = fZ.widthDivisor,
+            gZ = fZ.heightDivisor,
+            IZ = {
+              destinationOffset: 0,
+              destinationStride: 0,
+              sourceTop: 0,
+              sourceHeight: 0,
+              sourceLeftBytes: 0,
+              sourceWidthBytes: 0
+            };
+          if (IZ.sourceTop = Math.ceil(Math.trunc(ZZ.y || 0) / gZ), IZ.sourceHeight = Math.ceil(Math.trunc(ZZ.height || 0) / gZ), IZ.sourceLeftBytes = Math.floor(Math.trunc(ZZ.x || 0) / NZ) * sZ, IZ.sourceWidthBytes = Math.floor(Math.trunc(ZZ.width || 0) / NZ) * sZ, void 0 !== QZ) {
+            const ZZ = QZ[rZ];
+            if (ZZ.stride < IZ.sourceWidthBytes) throw new TypeError(`Stride for plane ${rZ} is too small.`);
+            IZ.destinationOffset = ZZ.offset, IZ.destinationStride = ZZ.stride
+          } else IZ.destinationOffset = GZ, IZ.destinationStride = IZ.sourceWidthBytes;
+          const CZ = IZ.destinationStride * IZ.sourceHeight + IZ.destinationOffset;
+          if (CZ > 4294967295) throw new TypeError("Allocation size exceeds limit.");
+          yZ.push(CZ), GZ = Math.max(GZ, CZ);
+          for (let ZZ = 0; ZZ < rZ; ZZ++) {
+            const fZ = pZ[ZZ];
+            if (!(yZ[rZ] <= fZ.destinationOffset || yZ[ZZ] <= IZ.destinationOffset)) throw new TypeError("Planes overlap.")
+          }
+          pZ.push(IZ)
+        }
+        return {
+          allocationSize: GZ,
+          computedLayouts: pZ
+        }
+      },
+      MZ = new Set(["f32", "f32-planar", "s16", "s16-planar", "s32", "s32-planar", "u8", "u8-planar"]);
+    class XZ {
+      constructor() {
+        this._referenceCount = 0
+      }
+    }
+    class dZ {
+      get microsecondTimestamp() {
+        return Math.trunc(aZ.y * this.timestamp)
+      }
+      get microsecondDuration() {
+        return Math.trunc(aZ.y * this.duration)
+      }
+      constructor(ZZ) {
+        if (this._closed = !1, PZ(ZZ)) {
+          if (null === ZZ.format) throw new TypeError("AudioData with null format is not supported.");
+          this._data = ZZ, this.format = ZZ.format, this.sampleRate = ZZ.sampleRate, this.numberOfFrames = ZZ.numberOfFrames, this.numberOfChannels = ZZ.numberOfChannels, this.timestamp = ZZ.timestamp / 1e6, this.duration = ZZ.numberOfFrames / ZZ.sampleRate
+        } else if (ZZ instanceof XZ) {
+          if (this._data = ZZ, ZZ._referenceCount++, this.format = ZZ.getFormat(), !MZ.has(this.format)) throw new TypeError("getFormat() must return an AudioSampleFormat.");
+          if (this.sampleRate = ZZ.getSampleRate(), !Number.isInteger(this.sampleRate) || this.sampleRate <= 0) throw new TypeError("getSampleRate() must return a positive integer.");
+          if (this.numberOfFrames = ZZ.getNumberOfFrames(), !Number.isInteger(this.numberOfFrames) || this.numberOfFrames < 0) throw new TypeError("getNumberOfFrames() must return a non-negative integer.");
+          if (this.numberOfChannels = ZZ.getNumberOfChannels(), !Number.isInteger(this.numberOfChannels) || this.numberOfChannels <= 0) throw new TypeError("getNumberOfChannels() must return a positive integer.");
+          if (this.timestamp = ZZ.getTimestamp(), !Number.isFinite(this.timestamp)) throw new TypeError("getTimestamp() must return a finite number.");
+          this.duration = this.numberOfFrames / this.sampleRate
+        } else {
+          if (!ZZ || "object" !== typeof ZZ) throw new TypeError("Invalid AudioDataInit: must be an object.");
+          if (!MZ.has(ZZ.format)) throw new TypeError("Invalid AudioDataInit: invalid format.");
+          if (!Number.isFinite(ZZ.sampleRate) || ZZ.sampleRate <= 0) throw new TypeError("Invalid AudioDataInit: sampleRate must be > 0.");
+          if (!Number.isInteger(ZZ.numberOfChannels) || 0 === ZZ.numberOfChannels) throw new TypeError("Invalid AudioDataInit: numberOfChannels must be an integer > 0.");
+          if (!Number.isFinite(ZZ?.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          const fZ = ZZ.data.byteLength / (EZ(ZZ.format) * ZZ.numberOfChannels);
+          if (!Number.isInteger(fZ)) throw new TypeError("Invalid AudioDataInit: data size is not a multiple of frame size.");
+          let QZ;
+          if (this.format = ZZ.format, this.sampleRate = ZZ.sampleRate, this.numberOfFrames = fZ, this.numberOfChannels = ZZ.numberOfChannels, this.timestamp = ZZ.timestamp, this.duration = fZ / ZZ.sampleRate, ZZ.data instanceof ArrayBuffer) QZ = new Uint8Array(ZZ.data);
+          else {
+            if (!ArrayBuffer.isView(ZZ.data)) throw new TypeError("Invalid AudioDataInit: data is not a BufferSource.");
+            QZ = new Uint8Array(ZZ.data.buffer, ZZ.data.byteOffset, ZZ.data.byteLength)
+          }
+          const aZ = this.numberOfFrames * this.numberOfChannels * EZ(this.format);
+          if (QZ.byteLength < aZ) throw new TypeError("Invalid AudioDataInit: insufficient data size.");
+          this._data = QZ
+        }
+        NZ?.register(this, {
+          type: "audio",
+          data: this._data
+        }, this)
+      }
+      allocationSize(ZZ) {
+        if (!ZZ || "object" !== typeof ZZ) throw new TypeError("options must be an object.");
+        if (!Number.isInteger(ZZ.planeIndex) || ZZ.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
+        if (void 0 !== ZZ.format && !MZ.has(ZZ.format)) throw new TypeError("Invalid format.");
+        if (void 0 !== ZZ.frameOffset && (!Number.isInteger(ZZ.frameOffset) || ZZ.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
+        if (void 0 !== ZZ.frameCount && (!Number.isInteger(ZZ.frameCount) || ZZ.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
+        if (this._closed) throw new Error("AudioSample is closed.");
+        const fZ = ZZ.format ?? this.format,
+          QZ = ZZ.frameOffset ?? 0;
+        if (QZ >= this.numberOfFrames) throw new RangeError("frameOffset out of range");
+        const aZ = void 0 !== ZZ.frameCount ? ZZ.frameCount : this.numberOfFrames - QZ;
+        if (aZ > this.numberOfFrames - QZ) throw new RangeError("frameCount out of range");
+        const sZ = EZ(fZ),
+          GZ = tZ(fZ);
+        if (GZ && ZZ.planeIndex >= this.numberOfChannels) throw new RangeError("planeIndex out of range");
+        if (!GZ && 0 !== ZZ.planeIndex) throw new RangeError("planeIndex out of range");
+        return (GZ ? aZ : aZ * this.numberOfChannels) * sZ
+      }
+      copyTo(ZZ, fZ) {
+        if (!(0, aZ.Nb)(ZZ)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
+        if (!fZ || "object" !== typeof fZ) throw new TypeError("options must be an object.");
+        if (!Number.isInteger(fZ.planeIndex) || fZ.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
+        if (void 0 !== fZ.format && !MZ.has(fZ.format)) throw new TypeError("Invalid format.");
+        if (void 0 !== fZ.frameOffset && (!Number.isInteger(fZ.frameOffset) || fZ.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
+        if (void 0 !== fZ.frameCount && (!Number.isInteger(fZ.frameCount) || fZ.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
+        if (this._closed) throw new Error("AudioSample is closed.");
+        const {
+          format: QZ,
+          frameCount: sZ,
+          frameOffset: GZ
+        } = fZ;
+        let {
+          planeIndex: pZ
+        } = fZ, yZ = this.format;
+        const rZ = QZ ?? this.format;
+        if (!rZ) throw new Error("Destination format not determined");
+        const NZ = this.numberOfFrames,
+          gZ = this.numberOfChannels,
+          IZ = GZ ?? 0;
+        if (IZ >= NZ) throw new RangeError("frameOffset out of range");
+        const CZ = void 0 !== sZ ? sZ : NZ - IZ;
+        if (CZ > NZ - IZ) throw new RangeError("frameCount out of range");
+        const KZ = EZ(rZ),
+          vZ = tZ(rZ);
+        if (vZ && pZ >= gZ) throw new RangeError("planeIndex out of range");
+        if (!vZ && 0 !== pZ) throw new RangeError("planeIndex out of range");
+        const uZ = (vZ ? CZ : CZ * gZ) * KZ;
+        if (ZZ.byteLength < uZ) throw new RangeError("Destination buffer is too small");
+        const qZ = (0, aZ.xd)(ZZ),
+          zZ = HZ(rZ);
+        if (PZ(this._data)) {
+          if ((0, aZ.pc)() && gZ > 2 && rZ !== yZ) return void kZ(this._data, qZ, yZ, rZ, gZ, pZ, IZ, CZ);
+          try {
+            return void this._data.copyTo(ZZ, {
+              planeIndex: pZ,
+              frameOffset: IZ,
+              frameCount: CZ,
+              format: rZ
+            })
+          } catch (bZ) {
+            if ("f32-planar" === rZ) throw bZ;
+            yZ = "f32-planar"
+          }
+        }
+        const hZ = iZ(yZ),
+          oZ = EZ(yZ),
+          nZ = tZ(yZ);
+        let JZ;
+        if (this._data instanceof XZ) {
+          const ZZ = ZZ => {
+            const fZ = this._data.getDataPlane(ZZ);
+            if (!(fZ instanceof Uint8Array)) throw new TypeError("getDataPlane() must return a Uint8Array.");
+            const QZ = NZ * oZ * (nZ ? 1 : gZ);
+            if (fZ.byteLength !== QZ) throw new TypeError(`Data plane ${ZZ} has invalid size. Expected exactly ${QZ} bytes, got ${fZ.byteLength} bytes.`);
+            return fZ
+          };
+          if (nZ)
+            if (vZ) JZ = ZZ(pZ), pZ = 0;
+            else {
+              JZ = new Uint8Array(NZ * oZ * gZ);
+              for (let fZ = 0; fZ < gZ; fZ++) {
+                const QZ = ZZ(fZ);
+                JZ.set(QZ, fZ * NZ * oZ)
+              }
+            }
+          else JZ = ZZ(0)
+        } else if (this._data instanceof Uint8Array) JZ = this._data;
+        else if ((0, aZ.V)("f32-planar" === yZ), vZ) JZ = new Uint8Array(this._data.allocationSize({
+          format: "f32-planar",
+          planeIndex: pZ
+        })), this._data.copyTo(JZ, {
+          format: "f32-planar",
+          planeIndex: pZ
+        }), pZ = 0;
+        else {
+          JZ = new Uint8Array(this._data.allocationSize({
+            format: "f32-planar",
+            planeIndex: 0
+          }) * gZ);
+          for (let ZZ = 0; ZZ < gZ; ZZ++) this._data.copyTo(JZ.subarray(ZZ * NZ * oZ, (ZZ + 1) * NZ * oZ), {
+            format: "f32-planar",
+            planeIndex: ZZ
+          })
+        }
+        const cZ = (0, aZ.xd)(JZ);
+        for (let aZ = 0; aZ < CZ; aZ++)
+          if (vZ) {
+            let ZZ;
+            ZZ = nZ ? (pZ * NZ + (aZ + IZ)) * oZ : ((aZ + IZ) * gZ + pZ) * oZ;
+            zZ(qZ, aZ * KZ, hZ(cZ, ZZ))
+          } else
+            for (let ZZ = 0; ZZ < gZ; ZZ++) {
+              let fZ;
+              fZ = nZ ? (ZZ * NZ + (aZ + IZ)) * oZ : ((aZ + IZ) * gZ + ZZ) * oZ;
+              zZ(qZ, (aZ * gZ + ZZ) * KZ, hZ(cZ, fZ))
+            }
+      }
+      clone() {
+        if (this._closed) throw new Error("AudioSample is closed.");
+        if (this._data instanceof XZ) {
+          const ZZ = new dZ(this._data);
+          return ZZ.setTimestamp(this.timestamp), ZZ
+        }
+        if (PZ(this._data)) {
+          const ZZ = new dZ(this._data.clone());
+          return ZZ.setTimestamp(this.timestamp), ZZ
+        }
+        return new dZ({
+          format: this.format,
+          sampleRate: this.sampleRate,
+          numberOfFrames: this.numberOfFrames,
+          numberOfChannels: this.numberOfChannels,
+          timestamp: this.timestamp,
+          data: this._data
+        })
+      }
+      trim(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.numberOfFrames;
+        if (!Number.isInteger(ZZ) || ZZ < 0) throw new TypeError("startFrame must be a non-negative integer.");
+        if (!Number.isInteger(fZ) || fZ < 0) throw new TypeError("endFrame must be a non-negative integer.");
+        if (ZZ > this.numberOfFrames) throw new RangeError("startFrame out of range.");
+        if (fZ > this.numberOfFrames) throw new RangeError("endFrame out of range.");
+        if (fZ < ZZ) throw new RangeError("endFrame must not be less than startFrame.");
+        if (this._closed) throw new Error("AudioSample is closed.");
+        const QZ = fZ - ZZ,
+          aZ = EZ(this.format);
+        let sZ;
+        if (tZ(this.format)) {
+          const fZ = QZ * aZ;
+          if (sZ = new Uint8Array(fZ * this.numberOfChannels), QZ > 0)
+            for (let aZ = 0; aZ < this.numberOfChannels; aZ++) this.copyTo(sZ.subarray(aZ * fZ, (aZ + 1) * fZ), {
+              planeIndex: aZ,
+              format: this.format,
+              frameOffset: ZZ,
+              frameCount: QZ
+            })
+        } else sZ = new Uint8Array(QZ * this.numberOfChannels * aZ), QZ > 0 && this.copyTo(sZ, {
+          planeIndex: 0,
+          format: this.format,
+          frameOffset: ZZ,
+          frameCount: QZ
+        });
+        return new dZ({
+          data: sZ,
+          format: this.format,
+          sampleRate: this.sampleRate,
+          numberOfChannels: this.numberOfChannels,
+          timestamp: this.timestamp + ZZ / this.sampleRate
+        })
+      }
+      close() {
+        this._closed || (NZ?.unregister(this), this._data instanceof XZ ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : PZ(this._data) ? this._data.close() : this._data = new Uint8Array(0), this._closed = !0)
+      }
+      toAudioData() {
+        if (this._closed) throw new Error("AudioSample is closed.");
+        return this._data instanceof XZ ? this._createAudioDataFromData() : PZ(this._data) ? this._data.timestamp === this.microsecondTimestamp ? this._data.clone() : this._createAudioDataFromData() : new AudioData({
+          format: this.format,
+          sampleRate: this.sampleRate,
+          numberOfFrames: this.numberOfFrames,
+          numberOfChannels: this.numberOfChannels,
+          timestamp: this.microsecondTimestamp,
+          data: this._data.buffer instanceof ArrayBuffer ? this._data.buffer : this._data.slice()
+        })
+      }
+      _createAudioDataFromData() {
+        if (tZ(this.format)) {
+          const ZZ = this.allocationSize({
+              planeIndex: 0,
+              format: this.format
+            }),
+            fZ = new ArrayBuffer(ZZ * this.numberOfChannels);
+          for (let QZ = 0; QZ < this.numberOfChannels; QZ++) this.copyTo(new Uint8Array(fZ, QZ * ZZ, ZZ), {
+            planeIndex: QZ,
+            format: this.format
+          });
+          return new AudioData({
+            format: this.format,
+            sampleRate: this.sampleRate,
+            numberOfFrames: this.numberOfFrames,
+            numberOfChannels: this.numberOfChannels,
+            timestamp: this.microsecondTimestamp,
+            data: fZ
+          })
+        } {
+          const ZZ = new ArrayBuffer(this.allocationSize({
+            planeIndex: 0,
+            format: this.format
+          }));
+          return this.copyTo(ZZ, {
+            planeIndex: 0,
+            format: this.format
+          }), new AudioData({
+            format: this.format,
+            sampleRate: this.sampleRate,
+            numberOfFrames: this.numberOfFrames,
+            numberOfChannels: this.numberOfChannels,
+            timestamp: this.microsecondTimestamp,
+            data: ZZ
+          })
+        }
+      }
+      toAudioBuffer() {
+        if (this._closed) throw new Error("AudioSample is closed.");
+        const ZZ = new AudioBuffer({
+            numberOfChannels: this.numberOfChannels,
+            length: this.numberOfFrames,
+            sampleRate: this.sampleRate
+          }),
+          fZ = new Float32Array(this.allocationSize({
+            planeIndex: 0,
+            format: "f32-planar"
+          }) / 4);
+        for (let QZ = 0; QZ < this.numberOfChannels; QZ++) this.copyTo(fZ, {
+          planeIndex: QZ,
+          format: "f32-planar"
+        }), ZZ.copyToChannel(fZ, QZ);
+        return ZZ
+      }
+      setTimestamp(ZZ) {
+        if (!Number.isFinite(ZZ)) throw new TypeError("newTimestamp must be a number.");
+        this.timestamp = ZZ
+      } [Symbol.dispose]() {
+        this.close()
+      }
+      static * _fromAudioBuffer(ZZ, fZ) {
+        if (!(ZZ instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
+        const QZ = ZZ.numberOfChannels,
+          aZ = ZZ.sampleRate,
+          sZ = ZZ.length,
+          GZ = Math.floor(24e4 / QZ);
+        let pZ = 0,
+          yZ = sZ;
+        for (; yZ > 0;) {
+          const sZ = Math.min(GZ, yZ),
+            rZ = new Float32Array(QZ * sZ);
+          for (let fZ = 0; fZ < QZ; fZ++) ZZ.copyFromChannel(rZ.subarray(fZ * sZ, (fZ + 1) * sZ), fZ, pZ);
+          yield new dZ({
+            format: "f32-planar",
+            sampleRate: aZ,
+            numberOfFrames: sZ,
+            numberOfChannels: QZ,
+            timestamp: fZ + pZ / aZ,
+            data: rZ
+          }), pZ += sZ, yZ -= sZ
+        }
+      }
+      static fromAudioBuffer(ZZ, fZ) {
+        if (!(ZZ instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
+        const QZ = ZZ.numberOfChannels,
+          aZ = ZZ.sampleRate,
+          sZ = ZZ.length,
+          GZ = Math.floor(24e4 / QZ);
+        let pZ = 0,
+          yZ = sZ;
+        const rZ = [];
+        for (; yZ > 0;) {
+          const sZ = Math.min(GZ, yZ),
+            NZ = new Float32Array(QZ * sZ);
+          for (let fZ = 0; fZ < QZ; fZ++) ZZ.copyFromChannel(NZ.subarray(fZ * sZ, (fZ + 1) * sZ), fZ, pZ);
+          const gZ = new dZ({
+            format: "f32-planar",
+            sampleRate: aZ,
+            numberOfFrames: sZ,
+            numberOfChannels: QZ,
+            timestamp: fZ + pZ / aZ,
+            data: NZ
+          });
+          rZ.push(gZ), pZ += sZ, yZ -= sZ
+        }
+        return rZ
+      }
+    }
+    const EZ = ZZ => {
+        switch (ZZ) {
+          case "u8":
+          case "u8-planar":
+            return 1;
+          case "s16":
+          case "s16-planar":
+            return 2;
+          case "s32":
+          case "s32-planar":
+          case "f32":
+          case "f32-planar":
+            return 4;
+          default:
+            throw new Error("Unknown AudioSampleFormat")
+        }
+      },
+      tZ = ZZ => {
+        switch (ZZ) {
+          case "u8-planar":
+          case "s16-planar":
+          case "s32-planar":
+          case "f32-planar":
+            return !0;
+          default:
+            return !1
+        }
+      },
+      iZ = ZZ => {
+        switch (ZZ) {
+          case "u8":
+          case "u8-planar":
+            return (ZZ, fZ) => (ZZ.getUint8(fZ) - 128) / 128;
+          case "s16":
+          case "s16-planar":
+            return (ZZ, fZ) => ZZ.getInt16(fZ, !0) / 32768;
+          case "s32":
+          case "s32-planar":
+            return (ZZ, fZ) => ZZ.getInt32(fZ, !0) / 2147483648;
+          case "f32":
+          case "f32-planar":
+            return (ZZ, fZ) => ZZ.getFloat32(fZ, !0)
+        }
+      },
+      HZ = ZZ => {
+        switch (ZZ) {
+          case "u8":
+          case "u8-planar":
+            return (ZZ, fZ, QZ) => ZZ.setUint8(fZ, (0, aZ.hb)(Math.round(128 * QZ) + 128, 0, 255));
+          case "s16":
+          case "s16-planar":
+            return (ZZ, fZ, QZ) => ZZ.setInt16(fZ, (0, aZ.hb)(Math.round(32768 * QZ), -32768, 32767), !0);
+          case "s32":
+          case "s32-planar":
+            return (ZZ, fZ, QZ) => ZZ.setInt32(fZ, (0, aZ.hb)(Math.round(2147483648 * QZ), -2147483648, 2147483647), !0);
+          case "f32":
+          case "f32-planar":
+            return (ZZ, fZ, QZ) => ZZ.setFloat32(fZ, QZ, !0)
+        }
+      },
+      PZ = ZZ => "undefined" !== typeof AudioData && ZZ instanceof AudioData,
+      UZ = ZZ => {
+        switch (ZZ) {
+          case "u8-planar":
+            return "u8";
+          case "s16-planar":
+            return "s16";
+          case "s32-planar":
+            return "s32";
+          case "f32-planar":
+            return "f32";
+          default:
+            return ZZ
+        }
+      },
+      kZ = (ZZ, fZ, QZ, sZ, GZ, pZ, yZ, rZ) => {
+        const NZ = iZ(QZ),
+          gZ = HZ(sZ),
+          IZ = EZ(QZ),
+          CZ = EZ(sZ),
+          KZ = tZ(QZ);
+        if (tZ(sZ))
+          if (KZ) {
+            const sZ = new ArrayBuffer(rZ * IZ),
+              GZ = (0, aZ.xd)(sZ);
+            ZZ.copyTo(sZ, {
+              planeIndex: pZ,
+              frameOffset: yZ,
+              frameCount: rZ,
+              format: QZ
+            });
+            for (let ZZ = 0; ZZ < rZ; ZZ++) {
+              gZ(fZ, ZZ * CZ, NZ(GZ, ZZ * IZ))
+            }
+          } else {
+            const sZ = new ArrayBuffer(rZ * GZ * IZ),
+              KZ = (0, aZ.xd)(sZ);
+            ZZ.copyTo(sZ, {
+              planeIndex: 0,
+              frameOffset: yZ,
+              frameCount: rZ,
+              format: QZ
+            });
+            for (let ZZ = 0; ZZ < rZ; ZZ++) {
+              gZ(fZ, ZZ * CZ, NZ(KZ, (ZZ * GZ + pZ) * IZ))
+            }
+          }
+        else if (KZ) {
+          const sZ = new ArrayBuffer(rZ * IZ),
+            pZ = (0, aZ.xd)(sZ);
+          for (let aZ = 0; aZ < GZ; aZ++) {
+            ZZ.copyTo(sZ, {
+              planeIndex: aZ,
+              frameOffset: yZ,
+              frameCount: rZ,
+              format: QZ
+            });
+            for (let ZZ = 0; ZZ < rZ; ZZ++) {
+              gZ(fZ, (ZZ * GZ + aZ) * CZ, NZ(pZ, ZZ * IZ))
+            }
+          }
+        } else {
+          const sZ = new ArrayBuffer(rZ * GZ * IZ),
+            pZ = (0, aZ.xd)(sZ);
+          ZZ.copyTo(sZ, {
+            planeIndex: 0,
+            frameOffset: yZ,
+            frameCount: rZ,
+            format: QZ
+          });
+          for (let ZZ = 0; ZZ < rZ; ZZ++)
+            for (let QZ = 0; QZ < GZ; QZ++) {
+              const aZ = ZZ * GZ + QZ;
+              gZ(fZ, aZ * CZ, NZ(pZ, aZ * IZ))
+            }
+        }
+      },
+      VZ = (ZZ, fZ) => {
+        const QZ = ZZ.allocationSize({
+            format: fZ,
+            planeIndex: 0
+          }),
+          aZ = new ArrayBuffer(QZ);
+        return ZZ.copyTo(aZ, {
+          format: fZ,
+          planeIndex: 0
+        }), new dZ({
+          data: aZ,
+          format: fZ,
+          numberOfChannels: ZZ.numberOfChannels,
+          sampleRate: ZZ.sampleRate,
+          timestamp: ZZ.timestamp,
+          duration: ZZ.duration
+        })
+      }
+  },
+  43472: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => pZ,
+      e: () => NZ,
+      i: () => GZ,
+      j: () => rZ
+    });
+    const aZ = /(?:(.+?)\n)?((?:\d{2}:)?\d{2}:\d{2}.\d{3})\s+-->\s+((?:\d{2}:)?\d{2}:\d{2}.\d{3})/g,
+      sZ = /^WEBVTT(.|\n)*?\n{2}/,
+      GZ = /<(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})>/g;
+    class pZ {
+      constructor(ZZ) {
+        this.preambleText = null, this.preambleEmitted = !1, this.options = ZZ
+      }
+      parse(ZZ) {
+        let fZ;
+        if (ZZ = ZZ.replaceAll("\r\n", "\n").replaceAll("\r", "\n"), aZ.lastIndex = 0, !this.preambleText) {
+          if (!sZ.test(ZZ)) throw new Error("WebVTT preamble incorrect.");
+          fZ = aZ.exec(ZZ);
+          const QZ = ZZ.slice(0, fZ?.index ?? ZZ.length).trimEnd();
+          if (!QZ) throw new Error("No WebVTT preamble provided.");
+          this.preambleText = QZ, fZ && (ZZ = ZZ.slice(fZ.index), aZ.lastIndex = 0)
+        }
+        for (; fZ = aZ.exec(ZZ);) {
+          const QZ = ZZ.slice(0, fZ.index),
+            sZ = fZ[1],
+            GZ = fZ.index + fZ[0].length,
+            pZ = ZZ.indexOf("\n", GZ) + 1,
+            yZ = ZZ.slice(GZ, pZ).trim();
+          let NZ = ZZ.indexOf("\n\n", GZ); - 1 === NZ && (NZ = ZZ.length);
+          const gZ = rZ(fZ[2]),
+            IZ = rZ(fZ[3]) - gZ,
+            CZ = ZZ.slice(pZ, NZ).trim();
+          ZZ = ZZ.slice(NZ).trimStart(), aZ.lastIndex = 0;
+          const KZ = {
+              timestamp: gZ / 1e3,
+              duration: IZ / 1e3,
+              text: CZ,
+              identifier: sZ,
+              settings: yZ,
+              notes: QZ
+            },
+            vZ = {};
+          this.preambleEmitted || (vZ.config = {
+            description: this.preambleText
+          }, this.preambleEmitted = !0), this.options.output(KZ, vZ)
+        }
+      }
+    }
+    const yZ = /(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})/,
+      rZ = ZZ => {
+        const fZ = yZ.exec(ZZ);
+        if (!fZ) throw new Error("Expected match.");
+        return 36e5 * Number(fZ[1] || "0") + 6e4 * Number(fZ[2]) + 1e3 * Number(fZ[3]) + Number(fZ[4])
+      },
+      NZ = ZZ => {
+        const fZ = Math.floor(ZZ / 36e5),
+          QZ = Math.floor(ZZ % 36e5 / 6e4),
+          aZ = Math.floor(ZZ % 6e4 / 1e3),
+          sZ = ZZ % 1e3;
+        return fZ.toString().padStart(2, "0") + ":" + QZ.toString().padStart(2, "0") + ":" + aZ.toString().padStart(2, "0") + "." + sZ.toString().padStart(3, "0")
+      }
+  },
+  43480: (ZZ, fZ, QZ) => {
+    var aZ;
+    QZ.d(fZ, {
+      b: () => NZ,
+      f: () => gZ,
+      h: () => CZ,
+      k: () => pZ
+    });
+    var sZ = QZ(43485),
+      GZ = QZ(43415);
+    "undefined" !== typeof(aZ || (aZ = QZ.t(sZ, 2))) && (aZ || (aZ = QZ.t(sZ, 2)));
+    class pZ extends GZ.n {
+      constructor() {
+        super(...arguments), this._writerAcquired = !1, this._monotonicity = null, this.onwrite = null
+      }
+      _setMonotonicity(ZZ) {
+        !1 !== this._monotonicity && (this._monotonicity = ZZ)
+      }
+      _dispatchWrite(ZZ, fZ) {
+        this.onwrite?.(ZZ, fZ), this._emit("write", {
+          start: ZZ,
+          end: fZ
+        })
+      }
+      slice(ZZ) {
+        if (!Number.isInteger(ZZ) || ZZ < 0) throw new TypeError("offset must be a non-negative integer.");
+        return new IZ(this, ZZ)
+      }
+    }
+    const yZ = 65536,
+      rZ = 2 ** 32;
+    class NZ extends pZ {
+      constructor() {
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (super(), this.buffer = null, this._maxPos = 0, !ZZ || "object" !== typeof ZZ) throw new TypeError("BufferTarget options, when provided, must be an object.");
+        if (void 0 !== ZZ.onFinalize && "function" !== typeof ZZ.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
+        if (this._options = ZZ, this._supportsResize = "resize" in new ArrayBuffer(0), this._supportsResize) try {
+          this._buffer = new ArrayBuffer(yZ, {
+            maxByteLength: rZ
+          })
+        } catch {
+          this._buffer = new ArrayBuffer(yZ), this._supportsResize = !1
+        } else this._buffer = new ArrayBuffer(yZ);
+        this._bytes = new Uint8Array(this._buffer)
+      }
+      _ensureSize(ZZ) {
+        let fZ = this._buffer.byteLength;
+        for (; fZ < ZZ;) fZ *= 2;
+        if (fZ !== this._buffer.byteLength) {
+          if (fZ > rZ) throw new Error("ArrayBuffer exceeded maximum size of 4294967296 bytes. Please consider using another target.");
+          if (this._supportsResize) this._buffer.resize(fZ);
+          else {
+            const ZZ = new ArrayBuffer(fZ),
+              QZ = new Uint8Array(ZZ);
+            QZ.set(this._bytes, 0), this._buffer = ZZ, this._bytes = QZ
+          }
+        }
+      }
+      _start() {}
+      _write(ZZ, fZ) {
+        this._ensureSize(fZ + ZZ.byteLength), this._bytes.set(ZZ, fZ), this._maxPos = Math.max(this._maxPos, fZ + ZZ.byteLength), this._dispatchWrite(fZ, fZ + ZZ.byteLength)
+      }
+      async _flush() {}
+      async _finalize() {
+        this.buffer = this._buffer.slice(0, this._maxPos), this._options.onFinalize && await this._options.onFinalize(this.buffer), this._emit("finalized")
+      }
+      async _close() {}
+      _getSlice(ZZ, fZ) {
+        return this._bytes.slice(ZZ, fZ)
+      }
+    }
+    class gZ extends pZ {
+      _start() {}
+      _write(ZZ, fZ) {
+        this._dispatchWrite(fZ, fZ + ZZ.byteLength)
+      }
+      async _flush() {}
+      async _finalize() {
+        this._emit("finalized")
+      }
+      async _close() {}
+    }
+    class IZ extends pZ {
+      constructor(ZZ, fZ) {
+        super(), this._baseTarget = ZZ, this._offset = fZ
+      }
+      _start() {}
+      _write(ZZ, fZ) {
+        this._baseTarget._write(ZZ, this._offset + fZ), this._dispatchWrite(fZ, fZ + ZZ.byteLength)
+      }
+      _flush() {
+        return this._baseTarget._flush()
+      }
+      async _finalize() {
+        this._emit("finalized")
+      }
+      async _close() {}
+      _setMonotonicity(ZZ) {
+        super._setMonotonicity(ZZ), this._baseTarget._setMonotonicity(ZZ)
+      }
+    }
+    class CZ {
+      constructor(ZZ, fZ) {
+        if (this.rootPath = ZZ, this.getTarget = fZ, "string" !== typeof ZZ) throw new TypeError("rootPath must be a string.");
+        if ("function" !== typeof fZ) throw new TypeError("getTarget must be a function.")
+      }
+    }
+  },
+  43469: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => aZ
+    });
+    const aZ = "Mediabunny v1.61.3"
+  },
+  43474: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => sZ
+    });
+    var aZ = QZ(43415);
+    class sZ {
+      constructor(ZZ, fZ) {
+        if (this.finalized = !1, this.started = !1, this.pos = 0, this.trackedWrites = null, this.trackedStart = -1, this.trackedEnd = -1, ZZ._writerAcquired) throw new Error("Can't have multiple Writers for the same Target.");
+        this.target = ZZ, ZZ._setMonotonicity(fZ), ZZ._writerAcquired = !0
+      }
+      start() {
+        (0, aZ.V)(!this.started), this.target._start(), this.started = !0
+      }
+      write(ZZ) {
+        (0, aZ.V)(this.started && !this.finalized), this.maybeTrackWrites(ZZ), this.target._write(ZZ, this.pos), this.pos += ZZ.byteLength
+      }
+      seek(ZZ) {
+        this.pos = ZZ
+      }
+      getPos() {
+        return this.pos
+      }
+      async flush() {
+        return (0, aZ.V)(this.started && !this.finalized), this.target._flush()
+      }
+      async finalize() {
+        (0, aZ.V)(this.started && !this.finalized), await this.target._finalize(), this.finalized = !0
+      }
+      maybeTrackWrites(ZZ) {
+        if (!this.trackedWrites) return;
+        let fZ = this.getPos();
+        if (fZ < this.trackedStart) {
+          if (fZ + ZZ.byteLength <= this.trackedStart) return;
+          ZZ = ZZ.subarray(this.trackedStart - fZ), fZ = 0
+        }
+        const QZ = fZ + ZZ.byteLength - this.trackedStart;
+        let aZ = this.trackedWrites.byteLength;
+        for (; aZ < QZ;) aZ *= 2;
+        if (aZ !== this.trackedWrites.byteLength) {
+          const ZZ = new Uint8Array(aZ);
+          ZZ.set(this.trackedWrites, 0), this.trackedWrites = ZZ
+        }
+        this.trackedWrites.set(ZZ, fZ - this.trackedStart), this.trackedEnd = Math.max(this.trackedEnd, fZ + ZZ.byteLength)
+      }
+      startTrackingWrites() {
+        this.trackedWrites = new Uint8Array(1024), this.trackedStart = this.getPos(), this.trackedEnd = this.trackedStart
+      }
+      stopTrackingWrites() {
+        if (!this.trackedWrites) throw new Error("Internal error: Can't get tracked writes since nothing was tracked.");
+        const ZZ = {
+          data: this.trackedWrites.subarray(0, this.trackedEnd - this.trackedStart),
+          start: this.trackedStart,
+          end: this.trackedEnd
+        };
+        return this.trackedWrites = null, ZZ
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

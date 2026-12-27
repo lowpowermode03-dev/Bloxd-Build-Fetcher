@@ -1,11 +1,11 @@
 export const id = 119;
 export const ids = [119];
 export const modules = {
-  8054: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      default: () => kt
+  8347: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      default: () => aZ
     });
-    const kt = String.raw`export interface GameApi {
+    const aZ = String.raw`export interface GameApi {
 		/** The ID of the player running the code.
 		 *
 		 * Lobby code usually has nobody running it, so this is null.
@@ -127,17 +127,17 @@ getHealth(lifeformId: LifeformId): number
  */
 applyHealthChange(lifeformId: LifeformId, changeAmount: number, whoDidDamage?: LifeformId | { lifeformId: LifeformId; withItem: string }, broadcastLifeformHurt?: boolean): boolean
 /**
- * Set the current health of an entity.
+ * Set the current health of a lifeform (a player or mob).
  * If you want to set their health to more than their current max health, the optional increaseMaxHealthIfNeeded must be true.
  *
- * @param entityId
+ * @param lifeformId
  * @param newHealth Can be null to make the player not have health
  * @param whoDidDamage Optional
  * @param increaseMaxHealthIfNeeded Optional
  *
  * @return Whether this change in health killed the player
  */
-setHealth(entityId: EntityId, newHealth: number | null, whoDidDamage?: LifeformId | { lifeformId: LifeformId; withItem: string }, increaseMaxHealthIfNeeded?: boolean): boolean
+setHealth(lifeformId: LifeformId, newHealth: number | null, whoDidDamage?: LifeformId | { lifeformId: LifeformId; withItem: string }, increaseMaxHealthIfNeeded?: boolean): boolean
 /**
  * Make it as if hittingEId hit hitEId
  *
@@ -283,7 +283,7 @@ getClientOption<PassedOption extends ClientOption>(playerId: PlayerId, option: P
  * Will create a new category if it does not exist.
  * If the shop item already exists then it will be replaced.
  * If any per-player overrides exist under the same categoryKey and itemKey then they will be deleted.
- * A world's shop can hold 1,000 items in 12 categories, with up to 300 items in each.
+ * A world's shop can hold 1,000 items in 12 categories, with up to 300 items in each. Items created for one player don't count.
  *
  * @param categoryKey - The key of the category to create the item in
  * @param itemKey - The unique key for the item
@@ -320,7 +320,8 @@ configureShopCategory(categoryKey: ShopCategoryKey, config: ShopCategoryConfig):
  * Create a new shop item for a specific player.
  * Will create a new category if it does not exist.
  * Will replace any overrides this player already has for the same item.
- * A player's shop can hold 1,000 items, with up to 300 items in each category. The items everyone has count too.
+ * Throws an error if the player's shop already has 1,000 items, or 300 in the category, counting the items everyone has. The limit of 12 categories applies too.
+ * Items you create later with createShopItem can take a player past these limits.
  * Replacing an existing item is always allowed.
  *
  * @param playerId - The player to create the item for
@@ -452,7 +453,7 @@ playParticleEffect(opts: TempParticleSystemOpts | ParticlePresetOpts, clientPred
  */
 animateEntity(entityId: EntityId, animation: AnimationSchema | BlockbenchAnimationSchema | string | null, initialTimeFraction?: number, animationSpeed?: number): void
 /**
- * Get the in game name of an entity: a player's name, or "" for a mob nobody named. Use getEntityType for what kind of mob it is.
+ * Get the in game name of an entity: a player's name, or "" for a mob nobody named or a dropped item. Use getEntityType for what kind of mob it is, or getItemDropName for which item.
  * @param entityId
  */
 getEntityName(entityId: EntityId): string
@@ -1463,6 +1464,7 @@ deleteEntity(eId: EntityId): boolean
 deleteMeshEntity(eId: EntityId): boolean
 /**
  * Apply an impulse to an entity
+ * Throws an error if the entity doesn't have a physics body
  *
  * @param eId
  * @param xImpulse
@@ -1479,6 +1481,7 @@ applyImpulse(eId: EntityId, xImpulse: number, yImpulse: number, zImpulse: number
 getVelocity(eId: EntityId): Pos
 /**
  * Set the velocity of an entity
+ * Throws an error if the entity doesn't have a physics body
  *
  * @param eId
  * @param x
@@ -4696,4 +4699,4 @@ export type OtherEntitySettings = {
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

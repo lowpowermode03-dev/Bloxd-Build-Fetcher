@@ -1,232 +1,232 @@
 export const id = 53;
-export const ids = [53, 349];
+export const ids = [53, 348];
 export const modules = {
-  44387: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      JS_HEAP_CUT_REPORT_AFTER_MS: () => it,
-      defaultPackChunkKib: () => Qt,
-      sendJsHeapCutReport: () => wt,
-      startJsHeapCutReport: () => Zt
+  44911: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      JS_HEAP_CUT_REPORT_AFTER_MS: () => uZ,
+      defaultPackChunkKib: () => JZ,
+      sendJsHeapCutReport: () => cZ,
+      startJsHeapCutReport: () => oZ
     });
-    var kt = Bt(928),
-      St = Bt(1947),
-      Nt = Bt(1957),
-      gt = Bt(1951),
-      Lt = Bt(1679),
-      Yt = Bt(1759),
-      Dt = Bt(2998),
-      dt = Bt(6111),
-      xt = Bt(19),
-      nt = Bt(41610),
-      Ut = Bt(44320),
-      Mt = Bt(44378);
-    const it = 9e4;
-    let Wt, ft = !1;
-    const Kt = new Map;
+    var aZ = QZ(904),
+      sZ = QZ(1940),
+      GZ = QZ(1951),
+      pZ = QZ(1946),
+      yZ = QZ(1683),
+      rZ = QZ(1756),
+      NZ = QZ(3064),
+      gZ = QZ(6349),
+      IZ = QZ(23),
+      CZ = QZ(42048),
+      KZ = QZ(44809),
+      vZ = QZ(44908);
+    const uZ = 9e4;
+    let qZ, zZ = !1;
+    const hZ = new Map;
 
-    function Zt() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-      ft || (ft = !0, (0, dt.i)() && ((0, Lt.b)("resource", (tt => {
-        Xt(tt.name, tt.decodedBodySize)
-      })), xt.g.subscribe("gameJoined", (() => {
-        clearTimeout(Wt)
-      })), xt.g.subscribe("gamePlayable", (() => {
-        clearTimeout(Wt), Wt = setTimeout(wt, it)
-      })), null !== tt && (Wt = setTimeout(wt, Math.max(0, it - (performance.now() - tt))))))
+    function oZ() {
+      let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+      zZ || (zZ = !0, (0, gZ.k)() && ((0, yZ.d)("resource", (ZZ => {
+        nZ(ZZ.name, ZZ.decodedBodySize)
+      })), IZ.l.subscribe("gameJoined", (() => {
+        clearTimeout(qZ)
+      })), IZ.l.subscribe("gamePlayable", (() => {
+        clearTimeout(qZ), qZ = setTimeout(cZ, uZ)
+      })), null !== ZZ && (qZ = setTimeout(cZ, Math.max(0, uZ - (performance.now() - ZZ))))))
     }
 
-    function Xt(tt, rt) {
-      const Bt = tt.split("?")[0];
-      var kt;
-      Bt.endsWith(".js") && void 0 !== rt && Number.isFinite(rt) && Kt.set(Bt, Math.max(null !== (kt = Kt.get(Bt)) && void 0 !== kt ? kt : 0, rt))
+    function nZ(ZZ, fZ) {
+      const QZ = ZZ.split("?")[0];
+      var aZ;
+      QZ.endsWith(".js") && void 0 !== fZ && Number.isFinite(fZ) && hZ.set(QZ, Math.max(null !== (aZ = hZ.get(QZ)) && void 0 !== aZ ? aZ : 0, fZ))
     }
 
-    function Qt() {
-      var tt;
-      if (null === (0, Dt.r)()) return 0;
-      for (const kt of performance.getEntriesByType("resource")) Xt(kt.name, kt.decodedBodySize);
-      const rt = (null !== (tt = (0, Dt.e)()) && void 0 !== tt ? tt : []).filter((tt => tt.endsWith(".js")));
-      let Bt = 0;
-      for (const [kt, St] of Kt) {
-        (rt.length > 0 ? rt.some((tt => kt.endsWith(tt))) : kt.includes("defaultTexturePack")) && (Bt += St)
+    function JZ() {
+      var ZZ;
+      if (null === (0, NZ.t)()) return 0;
+      for (const aZ of performance.getEntriesByType("resource")) nZ(aZ.name, aZ.decodedBodySize);
+      const fZ = (null !== (ZZ = (0, NZ.e)()) && void 0 !== ZZ ? ZZ : []).filter((ZZ => ZZ.endsWith(".js")));
+      let QZ = 0;
+      for (const [aZ, sZ] of hZ) {
+        (fZ.length > 0 ? fZ.some((ZZ => aZ.endsWith(ZZ))) : aZ.includes("defaultTexturePack")) && (QZ += sZ)
       }
-      return 0 === Bt ? null : Math.round(Bt / 1024)
+      return 0 === QZ ? null : Math.round(QZ / 1024)
     }
 
-    function wt() {
-      const tt = (0, Ut.g)();
-      if (null === tt || null === (0, Yt.b)().websocketUrl) return;
-      const rt = (0, St.d)(),
-        Bt = (tt, Bt) => {
-          (0, Nt.reportClientAnalyticsEvent)({
+    function cZ() {
+      const ZZ = (0, KZ.h)();
+      if (null === ZZ || null === (0, rZ.e)().websocketUrl) return;
+      const fZ = (0, sZ.b)(),
+        QZ = (ZZ, QZ) => {
+          (0, GZ.reportClientAnalyticsEvent)({
             type: "milestone",
-            milestone: tt,
-            durationMs: (0, gt.d)(Bt, kt.kb),
-            ...rt
+            milestone: ZZ,
+            durationMs: (0, pZ.d)(QZ, aZ.zb),
+            ...fZ
           })
         },
-        Lt = Qt();
-      null !== Lt && Bt("default_pack_chunk_kib", Lt), Bt("icon_pack_kib", (0, Mt.iconPackKib)()), Bt("footprint_estimate_mib", Math.round(tt / nt.f))
+        yZ = JZ();
+      null !== yZ && QZ("default_pack_chunk_kib", yZ), QZ("icon_pack_kib", (0, vZ.iconPackKib)()), QZ("footprint_estimate_mib", Math.round(ZZ / CZ.f))
     }
   },
-  39296: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => Lt,
-      f: () => Nt,
-      j: () => gt
+  39738: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => yZ,
+      g: () => GZ,
+      k: () => pZ
     });
-    var kt = Bt(39134);
-    let St = null;
+    var aZ = QZ(39603);
+    let sZ = null;
 
-    function Nt(tt) {
-      St = null === tt ? null : {
-        ...tt
+    function GZ(ZZ) {
+      sZ = null === ZZ ? null : {
+        ...ZZ
       }
     }
 
-    function gt(tt) {
-      return null === St ? tt : {
-        horizontal: Math.min(tt.horizontal, St.horizontal),
-        vertical: Math.min(tt.vertical, St.vertical)
+    function pZ(ZZ) {
+      return null === sZ ? ZZ : {
+        horizontal: Math.min(ZZ.horizontal, sZ.horizontal),
+        vertical: Math.min(ZZ.vertical, sZ.vertical)
       }
     }
 
-    function Lt(tt) {
-      const [rt, Bt] = (0, kt.c)(tt);
-      return null === St ? [rt, Bt] : [Math.max(tt[0], Math.min(rt, St.horizontal)), Math.max(tt[1], Math.min(Bt, St.vertical))]
+    function yZ(ZZ) {
+      const [fZ, QZ] = (0, aZ.d)(ZZ);
+      return null === sZ ? [fZ, QZ] : [Math.max(ZZ[0], Math.min(fZ, sZ.horizontal)), Math.max(ZZ[1], Math.min(QZ, sZ.vertical))]
     }
   },
-  41610: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => kt,
-      f: () => St,
-      g: () => Nt
+  42048: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => aZ,
+      f: () => sZ,
+      h: () => GZ
     });
-    const kt = 1024,
-      St = 1024 * kt;
+    const aZ = 1024,
+      sZ = 1024 * aZ;
 
-    function Nt(tt) {
-      return (tt / St).toFixed(1)
+    function GZ(ZZ) {
+      return (ZZ / sZ).toFixed(1)
     }
   },
-  44209: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => nt,
-      h: () => Lt,
-      k: () => dt,
-      o: () => gt,
-      r: () => Yt,
-      u: () => xt
+  44703: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => CZ,
+      f: () => yZ,
+      i: () => gZ,
+      l: () => pZ,
+      m: () => rZ,
+      n: () => IZ
     });
-    var kt = Bt(6079);
-    let St = null,
-      Nt = null;
+    var aZ = QZ(6303);
+    let sZ = null,
+      GZ = null;
 
-    function gt(tt, rt) {
-      return St = tt, Nt = null, Yt(rt), () => {
-        St === tt && (St = null, Nt = null)
+    function pZ(ZZ, fZ) {
+      return sZ = ZZ, GZ = null, rZ(fZ), () => {
+        sZ === ZZ && (sZ = null, GZ = null)
       }
     }
 
-    function Lt() {
-      return null === Nt ? null : {
-        ...Nt
+    function yZ() {
+      return null === GZ ? null : {
+        ...GZ
       }
     }
 
-    function Yt(tt) {
-      var rt;
-      null !== (rt = St) && void 0 !== rt && rt(tt) && (Nt = {
-        ...tt
+    function rZ(ZZ) {
+      var fZ;
+      null !== (fZ = sZ) && void 0 !== fZ && fZ(ZZ) && (GZ = {
+        ...ZZ
       })
     }
-    const Dt = 1;
+    const NZ = 1;
 
-    function dt() {
-      return function(tt, rt) {
-        return null === tt ? rt : null === rt ? tt : Math.min(tt, rt)
-      }("undefined" === typeof location ? null : function(tt) {
-        const rt = new URLSearchParams(tt).get("renderDistanceMax");
-        if (null === rt || !/^\d{1,2}$/.test(rt)) return null;
-        const Bt = Number(rt);
-        return Bt >= 1 && Bt <= 64 ? Bt : null
-      }(location.search), (0, kt.i)() ? Dt : null)
+    function gZ() {
+      return function(ZZ, fZ) {
+        return null === ZZ ? fZ : null === fZ ? ZZ : Math.min(ZZ, fZ)
+      }("undefined" === typeof location ? null : function(ZZ) {
+        const fZ = new URLSearchParams(ZZ).get("renderDistanceMax");
+        if (null === fZ || !/^\d{1,2}$/.test(fZ)) return null;
+        const QZ = Number(fZ);
+        return QZ >= 1 && QZ <= 64 ? QZ : null
+      }(location.search), (0, aZ.k)() ? NZ : null)
     }
 
-    function xt(tt, rt) {
-      return null === rt ? tt : {
-        horizontal: Math.min(tt.horizontal, rt),
-        vertical: tt.vertical
+    function IZ(ZZ, fZ) {
+      return null === fZ ? ZZ : {
+        horizontal: Math.min(ZZ.horizontal, fZ),
+        vertical: ZZ.vertical
       }
     }
 
-    function nt(tt, rt) {
-      return null === rt ? tt : xt(null !== tt && void 0 !== tt ? tt : {
+    function CZ(ZZ, fZ) {
+      return null === fZ ? ZZ : IZ(null !== ZZ && void 0 !== ZZ ? ZZ : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, rt)
+      }, fZ)
     }
   },
-  42030: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => Lt,
-      f: () => Nt,
-      g: () => gt
+  42499: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => yZ,
+      d: () => GZ,
+      h: () => pZ
     });
-    var kt = Bt(41610);
-    const St = {
+    var aZ = QZ(42048);
+    const sZ = {
       horizontal: 2,
       vertical: 2
     };
 
-    function Nt(tt) {
-      return tt()
+    function GZ(ZZ) {
+      return ZZ()
     }
 
-    function gt(tt, rt) {
-      return null === rt ? tt : {
-        horizontal: Math.min(tt.horizontal, rt.horizontal),
-        vertical: Math.min(tt.vertical, rt.vertical)
+    function pZ(ZZ, fZ) {
+      return null === fZ ? ZZ : {
+        horizontal: Math.min(ZZ.horizontal, fZ.horizontal),
+        vertical: Math.min(ZZ.vertical, fZ.vertical)
       }
     }
-    class Lt {
-      constructor(tt, rt, Bt, kt) {
-        let Nt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
-        this.on = tt, this.signals = rt, this.clock = Bt, this.onCeiling = kt, this.log = Nt, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = tt => this.pacing() || this.held ? new Promise(((rt, Bt) => {
+    class yZ {
+      constructor(ZZ, fZ, QZ, aZ) {
+        let GZ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
+        this.on = ZZ, this.signals = fZ, this.clock = QZ, this.onCeiling = aZ, this.log = GZ, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = ZZ => this.pacing() || this.held ? new Promise(((fZ, QZ) => {
           this.queue.push((() => {
-            let kt;
+            let aZ;
             try {
-              kt = tt()
-            } catch (St) {
-              kt = Promise.reject(St)
+              aZ = ZZ()
+            } catch (sZ) {
+              aZ = Promise.reject(sZ)
             }
-            return kt.then(rt, Bt)
+            return aZ.then(fZ, QZ)
           })), this.pump()
-        })) : tt(), this.ceiling = tt ? {
-          ...St
+        })) : ZZ(), this.ceiling = ZZ ? {
+          ...sZ
         } : null
       }
       join() {
         if (!this.on) return;
         this.end(), this.joinedAt = this.clock.now(), this.viewed = !1, this.loadsReleased = !1, this.lastStepAt = this.joinedAt, this.rings = 0, this.lastLogAt = this.joinedAt, this.shedsAtJoin = this.signals.sheds(), this.shedLogged = !1, this.signals.resetBaseline();
-        const tt = this.reachableTarget();
-        this.setCeiling(null !== tt && Yt(St, tt) ? null : {
-          ...St
+        const ZZ = this.reachableTarget();
+        this.setCeiling(null !== ZZ && rZ(sZ, ZZ) ? null : {
+          ...sZ
         }), this.scheduleCheck(), this.log("holding the render distance and pacing loads")
       }
       view() {
         null !== this.joinedAt && (this.viewed = !0)
       }
       leave() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        null !== this.joinedAt && (tt ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        null !== this.joinedAt && (ZZ ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
       }
       releaseHeld() {
         this.held && this.drainBacklog()
       }
-      setTarget(tt) {
+      setTarget(ZZ) {
         this.target = {
-          ...tt
+          ...ZZ
         }
       }
       distanceCeiling() {
@@ -245,78 +245,78 @@ export const modules = {
       }
       sessionPace() {
         const {
-          generation: tt
+          generation: ZZ
         } = this;
-        return rt => tt !== this.generation ? new Promise((() => {})) : this.pace(rt)
+        return fZ => ZZ !== this.generation ? new Promise((() => {})) : this.pace(fZ)
       }
       check() {
         if (null === this.joinedAt) return;
-        const tt = this.clock.now(),
-          rt = tt - this.joinedAt,
-          Bt = rt >= 36e4,
-          kt = Bt ? !this.gcHigh() : this.calm();
-        rt >= 3e4 && this.signals.markBaseline(), tt - this.lastLogAt >= 3e4 && (this.lastLogAt = tt, this.logState(rt)), !this.loadsReleased && rt >= 18e4 && kt && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(rt/1e3)} s after the join`), this.drainBacklog());
+        const ZZ = this.clock.now(),
+          fZ = ZZ - this.joinedAt,
+          QZ = fZ >= 36e4,
+          aZ = QZ ? !this.gcHigh() : this.calm();
+        fZ >= 3e4 && this.signals.markBaseline(), ZZ - this.lastLogAt >= 3e4 && (this.lastLogAt = ZZ, this.logState(fZ)), !this.loadsReleased && fZ >= 18e4 && aZ && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(fZ/1e3)} s after the join`), this.drainBacklog());
         const {
-          ceiling: St
-        } = this, Nt = this.reachableTarget(), gt = this.signals.sheds() > this.shedsAtJoin;
-        if (gt && null !== St && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(rt/1e3)} s after the join`)), null !== St && null !== Nt && !gt && kt && rt >= 9e4 && tt - this.lastStepAt >= 3e4) {
-          var Lt;
-          const kt = function(tt, rt) {
-            return tt.horizontal < rt.horizontal ? {
-              horizontal: tt.horizontal + 1,
-              vertical: tt.vertical
-            } : tt.vertical < rt.vertical ? {
-              horizontal: tt.horizontal,
-              vertical: tt.vertical + 1
+          ceiling: sZ
+        } = this, GZ = this.reachableTarget(), pZ = this.signals.sheds() > this.shedsAtJoin;
+        if (pZ && null !== sZ && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(fZ/1e3)} s after the join`)), null !== sZ && null !== GZ && !pZ && aZ && fZ >= 9e4 && ZZ - this.lastStepAt >= 3e4) {
+          var yZ;
+          const aZ = function(ZZ, fZ) {
+            return ZZ.horizontal < fZ.horizontal ? {
+              horizontal: ZZ.horizontal + 1,
+              vertical: ZZ.vertical
+            } : ZZ.vertical < fZ.vertical ? {
+              horizontal: ZZ.horizontal,
+              vertical: ZZ.vertical + 1
             } : null
-          }(St, Nt);
-          null === kt ? (this.lastStepAt = tt, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(rt/1e3)} s after the join`)) : (Bt || (null !== (Lt = this.signals.headroomBytes()) && void 0 !== Lt ? Lt : 1) > 0) && (this.lastStepAt = tt, this.rings++, this.setCeiling(Yt(kt, Nt) ? null : kt), this.log(`ring ${this.rings} up: render distance [${kt.horizontal}, ${kt.vertical}] of [${Nt.horizontal}, ${Nt.vertical}], ${Math.round(rt/1e3)} s after the join${Bt?" (backstop)":""}`))
+          }(sZ, GZ);
+          null === aZ ? (this.lastStepAt = ZZ, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(fZ/1e3)} s after the join`)) : (QZ || (null !== (yZ = this.signals.headroomBytes()) && void 0 !== yZ ? yZ : 1) > 0) && (this.lastStepAt = ZZ, this.rings++, this.setCeiling(rZ(aZ, GZ) ? null : aZ), this.log(`ring ${this.rings} up: render distance [${aZ.horizontal}, ${aZ.vertical}] of [${GZ.horizontal}, ${GZ.vertical}], ${Math.round(fZ/1e3)} s after the join${QZ?" (backstop)":""}`))
         }
-        var Dt;
-        if (this.loadsReleased && (null === this.ceiling || gt)) return this.log(`done ${Math.round(rt/1e3)} s after the join: rings ${this.rings}`), null === (Dt = this.stopCheck) || void 0 === Dt || Dt.call(this), void(this.stopCheck = null);
+        var NZ;
+        if (this.loadsReleased && (null === this.ceiling || pZ)) return this.log(`done ${Math.round(fZ/1e3)} s after the join: rings ${this.rings}`), null === (NZ = this.stopCheck) || void 0 === NZ || NZ.call(this), void(this.stopCheck = null);
         this.scheduleCheck()
       }
       scheduleCheck() {
-        var tt;
-        null === (tt = this.stopCheck) || void 0 === tt || tt.call(this), this.stopCheck = this.clock.after(1e3, (() => {
+        var ZZ;
+        null === (ZZ = this.stopCheck) || void 0 === ZZ || ZZ.call(this), this.stopCheck = this.clock.after(1e3, (() => {
           this.stopCheck = null, this.check()
         }))
       }
-      logState(tt) {
-        const rt = this.signals.gc(),
-          Bt = this.signals.headroomBytes(),
-          St = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
-        this.log(`${Math.round(tt/1e3)} s: rings ${this.rings}, ceiling ${St}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===rt?"-":rt.full30s}${!0===(null===rt||void 0===rt?void 0:rt.high)?" high":""}, headroom ` + (null === Bt ? "-" : `${Math.round(Bt/kt.f)} MiB`))
+      logState(ZZ) {
+        const fZ = this.signals.gc(),
+          QZ = this.signals.headroomBytes(),
+          sZ = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
+        this.log(`${Math.round(ZZ/1e3)} s: rings ${this.rings}, ceiling ${sZ}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===fZ?"-":fZ.full30s}${!0===(null===fZ||void 0===fZ?void 0:fZ.high)?" high":""}, headroom ` + (null === QZ ? "-" : `${Math.round(QZ/aZ.f)} MiB`))
       }
       snapshot() {
-        var tt, rt;
+        var ZZ, fZ;
         return null === this.joinedAt ? {} : {
           rampS: Math.round((this.clock.now() - this.joinedAt) / 1e3),
           rampRings: this.rings,
-          rampCeiling: null !== (tt = null === (rt = this.ceiling) || void 0 === rt ? void 0 : rt.horizontal) && void 0 !== tt ? tt : -1,
+          rampCeiling: null !== (ZZ = null === (fZ = this.ceiling) || void 0 === fZ ? void 0 : fZ.horizontal) && void 0 !== ZZ ? ZZ : -1,
           rampPaced: this.pacing()
         }
       }
       calm() {
-        const tt = this.signals.gc();
-        return null === tt || tt.full30s <= 1 && !tt.high
+        const ZZ = this.signals.gc();
+        return null === ZZ || ZZ.full30s <= 1 && !ZZ.high
       }
       gcHigh() {
-        var tt;
-        return !0 === (null === (tt = this.signals.gc()) || void 0 === tt ? void 0 : tt.high)
+        var ZZ;
+        return !0 === (null === (ZZ = this.signals.gc()) || void 0 === ZZ ? void 0 : ZZ.high)
       }
-      setCeiling(tt) {
-        this.ceiling = tt, this.onCeiling(null === tt ? null : {
-          ...tt
+      setCeiling(ZZ) {
+        this.ceiling = ZZ, this.onCeiling(null === ZZ ? null : {
+          ...ZZ
         })
       }
       end() {
         this.endPacing(), this.drainBacklog()
       }
       endPacing() {
-        var tt, rt, Bt;
-        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (tt = this.stopCheck) || void 0 === tt || tt.call(this), this.stopCheck = null, null !== this.ceiling && (rt = this.ceiling, Bt = St, rt.horizontal === Bt.horizontal && rt.vertical === Bt.vertical) || this.setCeiling({
-          ...St
+        var ZZ, fZ, QZ;
+        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (ZZ = this.stopCheck) || void 0 === ZZ || ZZ.call(this), this.stopCheck = null, null !== this.ceiling && (fZ = this.ceiling, QZ = sZ, fZ.horizontal === QZ.horizontal && fZ.vertical === QZ.vertical) || this.setCeiling({
+          ...sZ
         })
       }
       drainBacklog() {
@@ -327,190 +327,190 @@ export const modules = {
       }
       pump() {
         if (this.cancelPump(), this.held) return;
-        const tt = this.pacing() || this.draining;
-        for (; this.queue.length > 0 && (!tt || 0 === this.running);) {
+        const ZZ = this.pacing() || this.draining;
+        for (; this.queue.length > 0 && (!ZZ || 0 === this.running);) {
           if (this.pacing() && !this.calm()) {
-            const tt = this.clock.now();
-            if (this.pressureSince ??= tt, tt - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
+            const ZZ = this.clock.now();
+            if (this.pressureSince ??= ZZ, ZZ - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
               this.stopPump = null, this.pump()
             })))
           }
           this.pressureSince = null;
-          const tt = this.queue.shift();
-          if (void 0 === tt) return;
-          this.start(tt)
+          const ZZ = this.queue.shift();
+          if (void 0 === ZZ) return;
+          this.start(ZZ)
         }
         0 === this.queue.length && (this.draining = !1)
       }
       cancelPump() {
-        var tt;
-        null === (tt = this.stopPump) || void 0 === tt || tt.call(this), this.stopPump = null
+        var ZZ;
+        null === (ZZ = this.stopPump) || void 0 === ZZ || ZZ.call(this), this.stopPump = null
       }
-      start(tt) {
+      start(ZZ) {
         this.running++;
         const {
-          generation: rt
+          generation: fZ
         } = this;
-        let Bt = !1,
-          kt = null;
-        const St = () => {
-          var tt;
-          Bt || (Bt = !0, null === (tt = kt) || void 0 === tt || tt(), rt === this.generation && (this.running--, this.pump()))
+        let QZ = !1,
+          aZ = null;
+        const sZ = () => {
+          var ZZ;
+          QZ || (QZ = !0, null === (ZZ = aZ) || void 0 === ZZ || ZZ(), fZ === this.generation && (this.running--, this.pump()))
         };
-        kt = this.clock.after(1e4, St), tt().finally(St)
+        aZ = this.clock.after(1e4, sZ), ZZ().finally(sZ)
       }
     }
 
-    function Yt(tt, rt) {
-      return rt.horizontal <= tt.horizontal && rt.vertical <= tt.vertical
+    function rZ(ZZ, fZ) {
+      return fZ.horizontal <= ZZ.horizontal && fZ.vertical <= ZZ.vertical
     }
   },
-  44320: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => Mt,
-      g: () => nt,
-      h: () => xt,
-      l: () => Ut
+  44809: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => vZ,
+      h: () => CZ,
+      l: () => IZ,
+      n: () => KZ
     });
-    var kt = Bt(6155),
-      St = Bt(39296),
-      Nt = Bt(6127),
-      gt = Bt(44209),
-      Lt = Bt(42030);
-    let Yt = null,
-      Dt = null,
-      dt = null;
+    var aZ = QZ(6388),
+      sZ = QZ(39738),
+      GZ = QZ(6368),
+      pZ = QZ(44703),
+      yZ = QZ(42499);
+    let rZ = null,
+      NZ = null,
+      gZ = null;
 
-    function xt(tt) {
-      Yt = tt, Dt = null
+    function IZ(ZZ) {
+      rZ = ZZ, NZ = null
     }
 
-    function nt() {
-      var tt, rt;
-      return null !== (tt = null === (rt = Yt) || void 0 === rt ? void 0 : rt.footprint()) && void 0 !== tt ? tt : null
+    function CZ() {
+      var ZZ, fZ;
+      return null !== (ZZ = null === (fZ = rZ) || void 0 === fZ ? void 0 : fZ.footprint()) && void 0 !== ZZ ? ZZ : null
     }
 
-    function Ut() {
-      var tt;
-      Yt = null, Dt = null, null === (tt = dt) || void 0 === tt || tt.sessionStopped()
+    function KZ() {
+      var ZZ;
+      rZ = null, NZ = null, null === (ZZ = gZ) || void 0 === ZZ || ZZ.sessionStopped()
     }
 
-    function Mt() {
-      return dt ??= new Lt.e((0, Nt.j)(), {
+    function vZ() {
+      return gZ ??= new yZ.c((0, GZ.k)(), {
         gc: () => {
-          const tt = (0, kt.b)();
-          return null === tt ? null : {
-            full30s: tt.fullGcs30s(),
-            high: null !== tt.highEpisode()
+          const ZZ = (0, aZ.b)();
+          return null === ZZ ? null : {
+            full30s: ZZ.fullGcs30s(),
+            high: null !== ZZ.highEpisode()
           }
         },
         resetBaseline: () => {
-          Dt = null
+          NZ = null
         },
         markBaseline: () => {
-          Dt ??= nt()
+          NZ ??= CZ()
         },
         headroomBytes: () => {
-          const tt = nt();
-          return null === tt || null === Dt ? null : Dt + (0, Nt.f)() - tt
+          const ZZ = CZ();
+          return null === ZZ || null === NZ ? null : NZ + (0, GZ.i)() - ZZ
         },
         sheds: () => {
-          var tt, rt;
-          return null !== (tt = null === (rt = Yt) || void 0 === rt ? void 0 : rt.sheds()) && void 0 !== tt ? tt : 0
+          var ZZ, fZ;
+          return null !== (ZZ = null === (fZ = rZ) || void 0 === fZ ? void 0 : fZ.sheds()) && void 0 !== ZZ ? ZZ : 0
         },
-        reachable: St.j
+        reachable: sZ.k
       }, {
         now: () => performance.now(),
-        after: (tt, rt) => {
-          const Bt = setTimeout(rt, tt);
+        after: (ZZ, fZ) => {
+          const QZ = setTimeout(fZ, ZZ);
           return () => {
-            clearTimeout(Bt)
+            clearTimeout(QZ)
           }
         }
       }, (() => {
-        const tt = (0, gt.h)();
-        null !== tt && (0, gt.r)(tt)
-      }), (tt => {
-        console.info(`[bloxd-wasm-client] first-play ramp: ${tt}`)
-      })), dt
+        const ZZ = (0, pZ.f)();
+        null !== ZZ && (0, pZ.m)(ZZ)
+      }), (ZZ => {
+        console.info(`[bloxd-wasm-client] first-play ramp: ${ZZ}`)
+      })), gZ
     }
   },
-  44378: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      iconPackKib: () => nt,
-      loadIconPack: () => Yt,
-      packedBlockTexture: () => dt,
-      packedItemSprite: () => xt
+  44908: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      iconPackKib: () => CZ,
+      loadIconPack: () => rZ,
+      packedBlockTexture: () => gZ,
+      packedItemSprite: () => IZ
     });
-    let kt = null,
-      St = null,
-      Nt = null;
-    const gt = new Map,
-      Lt = new Set;
+    let aZ = null,
+      sZ = null,
+      GZ = null;
+    const pZ = new Map,
+      yZ = new Set;
 
-    function Yt() {
-      const tt = "static/media/iconpack.edc28d1e9c454a49.bin";
-      return Nt ??= (async () => {
-        const rt = await fetch(`${Bt.p}${tt}`, {
+    function rZ() {
+      const ZZ = "static/media/iconpack.edc28d1e9c454a49.bin";
+      return GZ ??= (async () => {
+        const fZ = await fetch(`${QZ.p}${ZZ}`, {
           priority: "low"
         });
-        if (!rt.ok) throw new Error(`HTTP ${rt.status}`);
-        const Nt = await rt.blob(),
-          gt = new DataView(await Nt.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          Lt = JSON.parse(await Nt.slice(4, 4 + gt).text());
-        let Yt = 4 + gt;
-        const Dt = tt => {
-            const rt = new Map;
-            for (const [Bt, kt] of tt) rt.set(Bt, {
-              start: Yt,
-              end: Yt + kt
-            }), Yt += kt;
-            return rt
+        if (!fZ.ok) throw new Error(`HTTP ${fZ.status}`);
+        const GZ = await fZ.blob(),
+          pZ = new DataView(await GZ.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          yZ = JSON.parse(await GZ.slice(4, 4 + pZ).text());
+        let rZ = 4 + pZ;
+        const NZ = ZZ => {
+            const fZ = new Map;
+            for (const [QZ, aZ] of ZZ) fZ.set(QZ, {
+              start: rZ,
+              end: rZ + aZ
+            }), rZ += aZ;
+            return fZ
           },
-          dt = Dt(Lt.blocks),
-          xt = Dt(Lt.items);
-        if (Yt !== Nt.size) throw new Error(`its header lists ${Yt} bytes of its ${Nt.size}`);
-        return kt = Nt, St = {
-          blocks: dt,
-          items: xt
+          gZ = NZ(yZ.blocks),
+          IZ = NZ(yZ.items);
+        if (rZ !== GZ.size) throw new Error(`its header lists ${rZ} bytes of its ${GZ.size}`);
+        return aZ = GZ, sZ = {
+          blocks: gZ,
+          items: IZ
         }, !0
-      })().catch((tt => (Nt = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", tt), !1))), Nt
+      })().catch((ZZ => (GZ = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", ZZ), !1))), GZ
     }
 
-    function Dt(tt, rt, Bt) {
-      if (null === Bt) return null;
-      const Nt = `${tt}/${rt}`;
-      if (null === kt || null === St) return Lt.add(Nt), Bt;
-      const Yt = gt.get(Nt);
-      if (void 0 !== Yt) return Yt;
-      const Dt = St[tt].get(rt);
-      if (void 0 === Dt || Lt.has(Nt)) return Bt;
-      const dt = URL.createObjectURL(kt.slice(Dt.start, Dt.end, "image/png"));
-      return gt.set(Nt, dt), dt
+    function NZ(ZZ, fZ, QZ) {
+      if (null === QZ) return null;
+      const GZ = `${ZZ}/${fZ}`;
+      if (null === aZ || null === sZ) return yZ.add(GZ), QZ;
+      const rZ = pZ.get(GZ);
+      if (void 0 !== rZ) return rZ;
+      const NZ = sZ[ZZ].get(fZ);
+      if (void 0 === NZ || yZ.has(GZ)) return QZ;
+      const gZ = URL.createObjectURL(aZ.slice(NZ.start, NZ.end, "image/png"));
+      return pZ.set(GZ, gZ), gZ
     }
 
-    function dt(tt, rt) {
-      return Dt("blocks", tt, rt)
+    function gZ(ZZ, fZ) {
+      return NZ("blocks", ZZ, fZ)
     }
 
-    function xt(tt, rt) {
-      return Dt("items", tt, rt)
+    function IZ(ZZ, fZ) {
+      return NZ("items", ZZ, fZ)
     }
 
-    function nt() {
-      return null === kt ? 0 : Math.round(kt.size / 1024)
+    function CZ() {
+      return null === aZ ? 0 : Math.round(aZ.size / 1024)
     }
   },
-  39134: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => St
+  39603: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => sZ
     });
-    var kt = Bt(931);
+    var aZ = QZ(913);
 
-    function St(tt) {
-      return [Math.max(kt.h.maxChunkHorizAddDistance, tt[0]), Math.max(kt.h.maxChunkVertAddDistance, tt[1])]
+    function sZ(ZZ) {
+      return [Math.max(aZ.h.maxChunkHorizAddDistance, ZZ[0]), Math.max(aZ.h.maxChunkVertAddDistance, ZZ[1])]
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

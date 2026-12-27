@@ -1,11 +1,11 @@
 export const id = 24;
 export const ids = [24];
 export const modules = {
-  65693: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      default: () => Br
+  66566: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      default: () => Qf
     });
-    const kt = {
+    const aZ = {
       trader: {
         name: "Lucky Trader",
         shopTab: "Lucky Blocks"
@@ -15,279 +15,280 @@ export const modules = {
         shopTab: "Team Upgrades"
       }
     };
-    var St = Bt(69),
-      Nt = Bt(65208),
-      gt = Bt(155);
-    const Lt = ["Basic", "Rare", "Super"];
+    var sZ = QZ(74),
+      GZ = QZ(66043),
+      pZ = QZ(167);
+    const yZ = ["Basic", "Rare", "Super"];
 
-    function Yt(tt, rt) {
-      return `${"Basic"===rt?"":`${rt} `}${"Simple"===tt?"":`${tt} `}Lucky Block`
+    function rZ(ZZ, fZ) {
+      return `${"Basic"===fZ?"":`${fZ} `}${"Simple"===ZZ?"":`${ZZ} `}Lucky Block`
     }
-    const Dt = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((tt => Lt.map((rt => [Yt(tt, rt), {
-      category: tt,
-      rarity: rt
+    const NZ = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((ZZ => yZ.map((fZ => [rZ(ZZ, fZ), {
+      category: ZZ,
+      rarity: fZ
     }])))));
-    Dt.keys();
+    NZ.keys();
 
-    function dt(tt) {
-      return Dt.get(tt)
+    function gZ(ZZ) {
+      return NZ.get(ZZ)
     }
-    const xt = "Obsidian",
-      nt = ["Cobweb"],
-      Ut = [...["Red", "Blue", "Green", "Yellow"].map((tt => `${(0,gt.H)(tt)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", xt, ...nt];
+    const IZ = "Obsidian",
+      CZ = ["Cobweb"],
+      KZ = [...["Red", "Blue", "Green", "Yellow"].map((ZZ => `${(0,pZ.J)(ZZ)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", IZ, ...CZ];
 
-    function Mt(tt) {
-      return Ut.includes(tt)
+    function vZ(ZZ) {
+      return KZ.includes(ZZ)
     }
-    var it = Bt(467);
+    var uZ = QZ(472);
 
-    function Wt(tt, rt) {
-      const Bt = dt(tt);
-      if (Bt) {
-        const tt = dt(rt);
-        if (!tt) return;
-        const kt = Lt.length - 1 - Lt.indexOf(tt.rarity);
-        return (tt.category === Bt.category ? 0 : 1) * Lt.length + kt
+    function qZ(ZZ, fZ) {
+      const QZ = gZ(ZZ);
+      if (QZ) {
+        const ZZ = gZ(fZ);
+        if (!ZZ) return;
+        const aZ = yZ.length - 1 - yZ.indexOf(ZZ.rarity);
+        return (ZZ.category === QZ.category ? 0 : 1) * yZ.length + aZ
       }
-      if (!Mt(tt)) return;
-      if (rt === tt) return 0;
-      const kt = tt => Mt(tt) && !nt.includes(tt) && tt !== xt;
-      return kt(tt) && kt(rt) ? 1 : void 0
+      if (!vZ(ZZ)) return;
+      if (fZ === ZZ) return 0;
+      const aZ = ZZ => vZ(ZZ) && !CZ.includes(ZZ) && ZZ !== IZ;
+      return aZ(ZZ) && aZ(fZ) ? 1 : void 0
     }
-    const ft = [...Array.from({
-      length: it.o - it.k
-    }, ((tt, rt) => it.k + rt)), ...Array.from({
-      length: it.k
-    }, ((tt, rt) => rt))];
-    class Kt {
-      constructor(tt) {
-        this.inventory = tt, this.pending = new Map
+    const zZ = [...Array.from({
+      length: uZ.q - uZ.m
+    }, ((ZZ, fZ) => uZ.m + fZ)), ...Array.from({
+      length: uZ.m
+    }, ((ZZ, fZ) => fZ))];
+    class hZ {
+      constructor(ZZ) {
+        this.inventory = ZZ, this.pending = new Map
       }
-      onPlace(tt) {
-        var rt;
-        const Bt = this.inventory.selectedSlot(),
-          kt = this.inventory.itemAt(Bt);
-        (null === kt || void 0 === kt ? void 0 : kt.name) === tt && (null !== (rt = kt.amount) && void 0 !== rt ? rt : 1) <= 1 && Zt(tt) && this.pending.set(Bt, tt)
+      onPlace(ZZ) {
+        var fZ;
+        const QZ = this.inventory.selectedSlot(),
+          aZ = this.inventory.itemAt(QZ);
+        (null === aZ || void 0 === aZ ? void 0 : aZ.name) === ZZ && (null !== (fZ = aZ.amount) && void 0 !== fZ ? fZ : 1) <= 1 && oZ(ZZ) && this.pending.set(QZ, ZZ)
       }
-      onDrop(tt, rt) {
-        rt < it.k && null === this.inventory.itemAt(rt) && Zt(tt) && this.refill(rt, tt)
+      onDrop(ZZ, fZ) {
+        fZ < uZ.m && null === this.inventory.itemAt(fZ) && oZ(ZZ) && this.refill(fZ, ZZ)
       }
-      kn() {
-        const tt = [...this.pending];
+      oC() {
+        const ZZ = [...this.pending];
         this.pending.clear();
-        for (const [rt, Bt] of tt) null === this.inventory.itemAt(rt) && this.refill(rt, Bt)
+        for (const [fZ, QZ] of ZZ) null === this.inventory.itemAt(fZ) && this.refill(fZ, QZ)
       }
-      refill(tt, rt) {
-        const Bt = function(tt, rt, Bt, kt) {
-          let St, Nt = 1 / 0;
-          for (const gt of ft) {
-            if (gt === rt) continue;
-            const Lt = kt(gt);
-            if (!Lt || gt < it.k && rt !== Bt) continue;
-            const Yt = Wt(tt, Lt.name);
-            void 0 !== Yt && Yt < Nt && (St = gt, Nt = Yt)
+      refill(ZZ, fZ) {
+        const QZ = function(ZZ, fZ, QZ, aZ) {
+          let sZ, GZ = 1 / 0;
+          for (const pZ of zZ) {
+            if (pZ === fZ) continue;
+            const yZ = aZ(pZ);
+            if (!yZ || pZ < uZ.m && fZ !== QZ) continue;
+            const rZ = qZ(ZZ, yZ.name);
+            void 0 !== rZ && rZ < GZ && (sZ = pZ, GZ = rZ)
           }
-          return St
-        }(rt, tt, this.inventory.selectedSlot(), this.inventory.itemAt);
-        void 0 !== Bt && this.inventory.swap(tt, Bt)
+          return sZ
+        }(fZ, ZZ, this.inventory.selectedSlot(), this.inventory.itemAt);
+        void 0 !== QZ && this.inventory.swap(ZZ, QZ)
       }
     }
 
-    function Zt(tt) {
-      return !!dt(tt) || Mt(tt)
+    function oZ(ZZ) {
+      return !!gZ(ZZ) || vZ(ZZ)
     }
-    var Xt = Bt(65216),
-      Qt = Bt(91),
-      wt = Bt(1313),
-      ht = Bt.n(wt);
-    const Ot = "Lucky Clover",
-      jt = {
+    var nZ = QZ(66047),
+      JZ = QZ(92),
+      cZ = QZ(1360),
+      bZ = QZ.n(cZ);
+    const AZ = "Lucky Clover",
+      WZ = {
         Basic: [35, 45],
         Rare: [100, 130],
         Super: [250, 330]
       };
 
-    function Pt(tt) {
-      return jt[tt][0]
+    function SZ(ZZ) {
+      return WZ[ZZ][0]
     }
 
-    function ct(tt) {
-      return Lt.filter((rt => tt >= Pt(rt)))
+    function LZ(ZZ) {
+      return yZ.filter((fZ => ZZ >= SZ(fZ)))
     }
-    var bt = Bt(471),
-      mt = Bt(4414),
-      yt = Bt(1316),
-      Ft = Bt(1326),
-      pt = Bt(5548),
-      st = Bt(2755),
-      Ct = Bt(42447),
-      Vt = Bt(1815);
-    var Tt = Bt(4688),
-      ut = Bt(1338);
-    const Jt = {
-      Basic: gt.w.whiteUiText,
-      Rare: gt.w.goldUiText,
-      Super: gt.w.cyanUiText
+    var eZ = QZ(481),
+      MZ = QZ(4573),
+      XZ = QZ(1364),
+      dZ = QZ(1381),
+      EZ = QZ(5803),
+      tZ = QZ(2820),
+      iZ = QZ(42900),
+      HZ = QZ(1829);
+    var PZ = QZ(4844),
+      UZ = QZ(1902),
+      kZ = QZ(1395);
+    const VZ = {
+      Basic: pZ.t.whiteUiText,
+      Rare: pZ.t.goldUiText,
+      Super: pZ.t.cyanUiText
     };
-    let At = 1;
+    let DZ = 1;
 
-    function qt() {
-      const tt = (0, mt.n)("currencyAmounts"),
-        rt = null === tt || void 0 === tt ? void 0 : tt.Clovers;
-      return !rt || rt.hidden ? null : (0, ut.jsx)(Ct.i, {
-        children: (0, ut.jsx)(zt, {
-          amount: rt.amount
+    function YZ() {
+      const ZZ = (0, MZ.i)("currencyAmounts"),
+        fZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.Clovers;
+      return !fZ || fZ.hidden ? null : (0, kZ.jsx)(iZ.e, {
+        children: (0, kZ.jsx)(OZ, {
+          amount: fZ.amount
         })
       })
     }
 
-    function zt(tt) {
-      var rt, Bt, kt;
+    function OZ(ZZ) {
+      var fZ, QZ, aZ;
       let {
-        amount: Nt
-      } = tt;
-      const Yt = (0, yt.m)(),
-        Dt = (0, pt.e)(),
-        [dt, xt] = (0, St.useState)(Nt),
-        [nt, Ut] = (0, St.useState)(null),
-        [Mt, it] = (0, St.useState)(0),
-        [Wt, ft] = (0, St.useState)([]),
-        Kt = (0, St.useRef)(Nt),
-        Zt = (0, St.useRef)(!1),
-        Xt = (0, St.useRef)(null),
-        wt = (0, Ft.j)(Yt, bt.j.SHOP);
-      (0, St.useEffect)((() => {
-        const tt = Kt.current;
-        if (Kt.current = Nt, Nt <= tt || wt) return void xt(Nt);
-        const rt = Dt || Wt.length > 0 || (0, Tt.d)() ? 0 : (Bt = Nt - tt, kt = !Zt.current, Bt <= 0 || !kt && Bt < 40 ? 0 : Math.min(4, Math.ceil(Bt / 30)));
-        var Bt, kt;
-        if (Zt.current = !0, ct(Nt).length > ct(tt).length && it(At++), rt > 0) {
-          const tt = [];
-          for (let Bt = 0; Bt < rt; Bt++) tt.push({
-            id: At++,
+        amount: GZ
+      } = ZZ;
+      const rZ = (0, XZ.p)(),
+        NZ = (0, EZ.d)(),
+        [gZ, IZ] = (0, sZ.useState)(GZ),
+        [CZ, KZ] = (0, sZ.useState)(null),
+        [vZ, uZ] = (0, sZ.useState)(0),
+        [qZ, zZ] = (0, sZ.useState)([]),
+        hZ = (0, sZ.useRef)(GZ),
+        oZ = (0, sZ.useRef)(!1),
+        nZ = (0, sZ.useRef)(null),
+        cZ = (0, dZ.m)(rZ, eZ.s.SHOP);
+      (0, sZ.useEffect)((() => {
+        const ZZ = hZ.current;
+        if (hZ.current = GZ, GZ <= ZZ || cZ) return void IZ(GZ);
+        const fZ = NZ || qZ.length > 0 || (0, PZ.b)() ? 0 : (QZ = GZ - ZZ, aZ = !oZ.current, QZ <= 0 || !aZ && QZ < 40 ? 0 : Math.min(4, Math.ceil(QZ / 30)));
+        var QZ, aZ;
+        if (oZ.current = !0, LZ(GZ).length > LZ(ZZ).length && uZ(DZ++), fZ > 0) {
+          const ZZ = [];
+          for (let QZ = 0; QZ < fZ; QZ++) ZZ.push({
+            id: DZ++,
             x: window.innerWidth / 2 + 60 * (Math.random() - .5),
             y: .58 * window.innerHeight + 30 * (Math.random() - .5),
-            delayMs: 70 * Bt
+            delayMs: 70 * QZ
           });
-          ft((rt => [...rt, ...tt]))
+          zZ((fZ => [...fZ, ...ZZ]))
         }
-        const St = rt > 0 ? 600 : 0;
-        Ut({
-          id: At++,
-          delayMs: St
+        const sZ = fZ > 0 ? 600 : 0;
+        KZ({
+          id: DZ++,
+          delayMs: sZ
         });
-        const Lt = performance.now() + St;
-        let Yt = 0;
-        const dt = rt => {
-          const Bt = gt.c.clamp((rt - Lt) / 600, 0, 1);
-          xt(Math.round(tt + (Nt - tt) * Bt)), Bt < 1 && (Yt = requestAnimationFrame(dt))
+        const yZ = performance.now() + sZ;
+        let rZ = 0;
+        const gZ = fZ => {
+          const QZ = pZ.d.clamp((fZ - yZ) / 600, 0, 1);
+          IZ(Math.round(ZZ + (GZ - ZZ) * QZ)), QZ < 1 && (rZ = requestAnimationFrame(gZ))
         };
-        return Yt = requestAnimationFrame(dt), () => {
-          cancelAnimationFrame(Yt)
+        return rZ = requestAnimationFrame(gZ), () => {
+          cancelAnimationFrame(rZ)
         }
-      }), [Nt, wt]);
-      const jt = function(tt) {
-          var rt;
-          const Bt = null !== (rt = Lt.find((rt => tt < Pt(rt)))) && void 0 !== rt ? rt : "Super";
+      }), [GZ, cZ]);
+      const WZ = function(ZZ) {
+          var fZ;
+          const QZ = null !== (fZ = yZ.find((fZ => ZZ < SZ(fZ)))) && void 0 !== fZ ? fZ : "Super";
           return {
-            rarity: Bt,
-            progress: gt.c.clamp(tt / Pt(Bt), 0, 1)
+            rarity: QZ,
+            progress: pZ.d.clamp(ZZ / SZ(QZ), 0, 1)
           }
-        }(dt),
-        mt = ct(dt).at(-1);
-      return (0, ut.jsxs)(ut.Fragment, {
-        children: [(0, ut.jsx)("div", {
+        }(gZ),
+        MZ = LZ(gZ).at(-1);
+      return (0, kZ.jsxs)(kZ.Fragment, {
+        children: [(0, kZ.jsx)("div", {
           className: "LuckyCloverWalletAnchor",
-          children: (0, ut.jsxs)("div", {
-            className: ht()("LuckyCloverWallet", {
-              Capped: mt && "Basic" !== mt
+          children: (0, kZ.jsxs)("div", {
+            className: bZ()("LuckyCloverWallet", {
+              Capped: MZ && "Basic" !== MZ
             }),
-            style: mt && {
-              "--luckyTierColour": Jt[mt]
+            style: MZ && {
+              "--luckyTierColour": VZ[MZ]
             },
-            children: [(0, ut.jsx)("div", {
+            children: [(0, kZ.jsx)("div", {
               className: "LuckyCloverWalletFill",
               style: {
-                transform: `scaleX(${jt.progress})`
+                transform: `scaleX(${WZ.progress})`
               }
-            }), Mt > 0 && (0, ut.jsx)("div", {
+            }), vZ > 0 && (0, kZ.jsx)("div", {
               className: "LuckyCloverWalletReached",
               style: {
-                animationDelay: `${null!==(rt=null===nt||void 0===nt?void 0:nt.delayMs)&&void 0!==rt?rt:0}ms`
+                animationDelay: `${null!==(fZ=null===CZ||void 0===CZ?void 0:CZ.delayMs)&&void 0!==fZ?fZ:0}ms`
               }
-            }, Mt), (0, ut.jsx)("div", {
-              ref: Xt,
-              className: ht()("LuckyCloverWalletIcon", nt && "Bounce"),
+            }, vZ), (0, kZ.jsx)("div", {
+              ref: nZ,
+              className: bZ()("LuckyCloverWalletIcon", CZ && "Bounce"),
               style: {
-                animationDelay: `${null!==(kt=null===nt||void 0===nt?void 0:nt.delayMs)&&void 0!==kt?kt:0}ms`
+                animationDelay: `${null!==(aZ=null===CZ||void 0===CZ?void 0:CZ.delayMs)&&void 0!==aZ?aZ:0}ms`
               },
-              children: (0, ut.jsx)(st.e, {
-                itemName: Ot,
+              children: (0, kZ.jsx)(tZ.d, {
+                itemName: AZ,
                 amount: 0
               })
-            }, null !== (Bt = null === nt || void 0 === nt ? void 0 : nt.id) && void 0 !== Bt ? Bt : 0), (0, ut.jsx)("span", {
+            }, null !== (QZ = null === CZ || void 0 === CZ ? void 0 : CZ.id) && void 0 !== QZ ? QZ : 0), (0, kZ.jsx)("span", {
               className: "LuckyCloverWalletAmount SmallTextBold",
-              children: dt
-            }), mt && (0, ut.jsx)(Vt.b, {
+              children: gZ
+            }), MZ && (0, kZ.jsx)(HZ.d, {
               className: "LuckyCloverWalletShop",
               name: "cart-shopping"
             })]
           })
-        }), (0, Qt.createPortal)(Wt.map((tt => (0, ut.jsx)(lt, {
-          flyer: tt,
-          target: Xt,
+        }), (0, JZ.createPortal)(qZ.map((ZZ => (0, kZ.jsx)(FZ, {
+          flyer: ZZ,
+          target: nZ,
           onDone: () => {
-            ft((rt => rt.filter((rt => rt.id !== tt.id))))
+            zZ((fZ => fZ.filter((fZ => fZ.id !== ZZ.id))))
           }
-        }, tt.id))), document.body)]
+        }, ZZ.id))), (0, UZ.f)())]
       })
     }
 
-    function lt(tt) {
+    function FZ(ZZ) {
       let {
-        flyer: rt,
-        target: Bt,
-        onDone: kt
-      } = tt;
-      const Nt = (0, St.useRef)(null);
-      return (0, St.useEffect)((() => {
-        var tt;
-        const St = null === (tt = Bt.current) || void 0 === tt ? void 0 : tt.getBoundingClientRect();
-        if (!Nt.current || !St) return void kt();
+        flyer: fZ,
+        target: QZ,
+        onDone: aZ
+      } = ZZ;
+      const GZ = (0, sZ.useRef)(null);
+      return (0, sZ.useEffect)((() => {
+        var ZZ;
+        const sZ = null === (ZZ = QZ.current) || void 0 === ZZ ? void 0 : ZZ.getBoundingClientRect();
+        if (!GZ.current || !sZ) return void aZ();
         const {
-          x: gt,
-          y: Lt
-        } = rt, Yt = gt + 140 * (Math.random() - .5), Dt = Lt - 30 - 40 * Math.random(), dt = Nt.current.offsetWidth || St.width, xt = St.left + (St.width - dt) / 2, nt = St.top + (St.height - dt) / 2, Ut = Nt.current.animate([{
-          transform: `translate(${gt}px, ${Lt}px) scale(0.3)`,
+          x: pZ,
+          y: yZ
+        } = fZ, rZ = pZ + 140 * (Math.random() - .5), NZ = yZ - 30 - 40 * Math.random(), gZ = GZ.current.offsetWidth || sZ.width, IZ = sZ.left + (sZ.width - gZ) / 2, CZ = sZ.top + (sZ.height - gZ) / 2, KZ = GZ.current.animate([{
+          transform: `translate(${pZ}px, ${yZ}px) scale(0.3)`,
           opacity: 0
         }, {
-          transform: `translate(${Yt}px, ${Dt}px) scale(1.3)`,
+          transform: `translate(${rZ}px, ${NZ}px) scale(1.3)`,
           opacity: 1,
           offset: .3
         }, {
-          transform: `translate(${xt}px, ${nt}px) scale(${St.width/dt})`,
+          transform: `translate(${IZ}px, ${CZ}px) scale(${sZ.width/gZ})`,
           opacity: .9
         }], {
           duration: 750,
           easing: "ease-in",
-          delay: rt.delayMs,
+          delay: fZ.delayMs,
           fill: "backwards"
         });
-        return Ut.onfinish = kt, () => {
-          Ut.cancel()
+        return KZ.onfinish = aZ, () => {
+          KZ.cancel()
         }
-      }), []), (0, ut.jsx)("div", {
-        ref: Nt,
+      }), []), (0, kZ.jsx)("div", {
+        ref: GZ,
         className: "LuckyCloverFlying",
-        children: (0, ut.jsx)(st.e, {
-          itemName: Ot,
+        children: (0, kZ.jsx)(tZ.d, {
+          itemName: AZ,
           amount: 0
         })
       })
     }
-    var ot = Bt(19);
-    const et = "luckyGearUpgradeView",
-      Ht = {
+    var TZ = QZ(23);
+    const RZ = "luckyGearUpgradeView",
+      mZ = {
         Wood: "#c8964f",
         Stone: "#b4b4b4",
         Iron: "#f2f2f2",
@@ -295,13 +296,13 @@ export const modules = {
         Diamond: "#5cf2ea"
       };
 
-    function vt(tt) {
-      var rt;
-      return null !== (rt = Ht[tt.split(" ")[0]]) && void 0 !== rt ? rt : "#e07bff"
+    function lZ(ZZ) {
+      var fZ;
+      return null !== (fZ = mZ[ZZ.split(" ")[0]]) && void 0 !== fZ ? fZ : "#e07bff"
     }
-    class It {
-      constructor(tt, rt) {
-        this.selectedSlot = tt, this.itemAt = rt, this.rings = [], this.unseen = new Map, this.view = {
+    class xZ {
+      constructor(ZZ, fZ) {
+        this.selectedSlot = ZZ, this.itemAt = fZ, this.rings = [], this.unseen = new Map, this.view = {
           rings: [],
           unseenSlots: []
         }, this.nextId = 0
@@ -309,167 +310,167 @@ export const modules = {
       getView() {
         return this.view
       }
-      rn(tt) {
-        let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        for (const [Bt, kt, St] of tt) this.rings.push({
+      zC(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        for (const [QZ, aZ, sZ] of ZZ) this.rings.push({
           id: this.nextId++,
-          slot: Bt,
-          colour: vt(St),
-          until: rt + 1200
-        }), Bt !== this.selectedSlot() && this.unseen.set(Bt, {
-          from: kt,
-          to: St
+          slot: QZ,
+          colour: lZ(sZ),
+          until: fZ + 1200
+        }), QZ !== this.selectedSlot() && this.unseen.set(QZ, {
+          from: aZ,
+          to: sZ
         });
-        this.Fx()
+        this.jI()
       }
-      kn() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
+      oC() {
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
         if (!this.rings.length && !this.unseen.size) return;
-        const rt = this.rings.filter((rt => rt.until > tt));
-        let Bt = rt.length !== this.rings.length;
-        this.rings = rt;
-        for (const [kt, {
-            from: St,
-            to: Nt
+        const fZ = this.rings.filter((fZ => fZ.until > ZZ));
+        let QZ = fZ.length !== this.rings.length;
+        this.rings = fZ;
+        for (const [aZ, {
+            from: sZ,
+            to: GZ
           }] of this.unseen) {
-          const tt = this.itemAt(kt);
-          (kt === this.selectedSlot() || tt !== Nt && tt !== St) && (this.unseen.delete(kt), Bt = !0)
+          const ZZ = this.itemAt(aZ);
+          (aZ === this.selectedSlot() || ZZ !== GZ && ZZ !== sZ) && (this.unseen.delete(aZ), QZ = !0)
         }
-        Bt && this.Fx()
+        QZ && this.jI()
       }
-      Fx() {
+      jI() {
         this.view = {
           rings: [...this.rings],
           unseenSlots: [...this.unseen.keys()]
-        }, ot.g.Fx(et, this.view)
+        }, TZ.l.jI(RZ, this.view)
       }
     }
-    var Gt = Bt(1895),
-      Rt = Bt(65604);
+    var wZ = QZ(1900),
+      jZ = QZ(66476);
 
-    function Et(tt) {
+    function BZ(ZZ) {
       let {
-        ring: rt
-      } = tt;
-      const [Bt, kt] = (0, St.useState)(null);
-      return (0, St.useLayoutEffect)((() => {
-        var tt, Bt;
-        kt(null !== (tt = null === (Bt = (0, Rt.b)(rt.slot)) || void 0 === Bt ? void 0 : Bt.getBoundingClientRect()) && void 0 !== tt ? tt : null)
-      }), [rt]), Bt ? (0, ut.jsx)("div", {
+        ring: fZ
+      } = ZZ;
+      const [QZ, aZ] = (0, sZ.useState)(null);
+      return (0, sZ.useLayoutEffect)((() => {
+        var ZZ, QZ;
+        aZ(null !== (ZZ = null === (QZ = (0, jZ.d)(fZ.slot)) || void 0 === QZ ? void 0 : QZ.getBoundingClientRect()) && void 0 !== ZZ ? ZZ : null)
+      }), [fZ]), QZ ? (0, kZ.jsx)("div", {
         className: "LuckyGearRing",
         style: {
-          left: Bt.left,
-          top: Bt.top,
-          width: Bt.width,
-          height: Bt.height,
-          "--ringColour": rt.colour,
+          left: QZ.left,
+          top: QZ.top,
+          width: QZ.width,
+          height: QZ.height,
+          "--ringColour": fZ.colour,
           "--ringMs": "1200ms"
         }
       }) : null
     }
 
-    function tr(tt) {
+    function Zf(ZZ) {
       let {
-        slot: rt
-      } = tt;
-      const [Bt, kt] = (0, St.useState)(null);
-      return (0, St.useLayoutEffect)((() => {
-        const tt = new MutationObserver((() => {
-          St()
+        slot: fZ
+      } = ZZ;
+      const [QZ, aZ] = (0, sZ.useState)(null);
+      return (0, sZ.useLayoutEffect)((() => {
+        const ZZ = new MutationObserver((() => {
+          sZ()
         }));
-        let Bt = null;
-        const St = () => {
-          var St, Nt;
-          const gt = null !== (St = null !== (Nt = document.querySelector(".BottomMiddleElements")) && void 0 !== Nt ? Nt : document.querySelector(".InGameUi")) && void 0 !== St ? St : document.body;
-          gt !== Bt && (tt.disconnect(), tt.observe(gt, {
+        let QZ = null;
+        const sZ = () => {
+          var sZ, GZ;
+          const pZ = null !== (sZ = null !== (GZ = document.querySelector(".BottomMiddleElements")) && void 0 !== GZ ? GZ : document.querySelector(".InGameUi")) && void 0 !== sZ ? sZ : document.body;
+          pZ !== QZ && (ZZ.disconnect(), ZZ.observe(pZ, {
             childList: !0,
             subtree: !0
-          }), Bt = gt), kt((0, Rt.b)(rt))
+          }), QZ = pZ), aZ((0, jZ.d)(fZ))
         };
-        return St(), () => {
-          tt.disconnect()
+        return sZ(), () => {
+          ZZ.disconnect()
         }
-      }), [rt]), Bt ? (0, Qt.createPortal)((0, ut.jsx)("div", {
+      }), [fZ]), QZ ? (0, JZ.createPortal)((0, kZ.jsx)("div", {
         className: "LuckyGearUnseen"
-      }), Bt) : null
+      }), QZ) : null
     }
 
-    function rr(tt) {
+    function ff(ZZ) {
       let {
-        controller: rt
-      } = tt;
-      const Bt = (0, Gt.g)(et, rt.getView());
-      return (0, ut.jsxs)(ut.Fragment, {
-        children: [Bt.rings.map((tt => (0, ut.jsx)(Et, {
-          ring: tt
-        }, tt.id))), Bt.unseenSlots.map((tt => (0, ut.jsx)(tr, {
-          slot: tt
-        }, tt)))]
+        controller: fZ
+      } = ZZ;
+      const QZ = (0, wZ.k)(RZ, fZ.getView());
+      return (0, kZ.jsxs)(kZ.Fragment, {
+        children: [QZ.rings.map((ZZ => (0, kZ.jsx)(BZ, {
+          ring: ZZ
+        }, ZZ.id))), QZ.unseenSlots.map((ZZ => (0, kZ.jsx)(Zf, {
+          slot: ZZ
+        }, ZZ)))]
       })
     }
-    const Br = function(tt, rt, Bt, gt) {
-      let Lt, {
-        localPlayerId: Yt
-      } = gt;
-      const Dt = new Xt.c({
+    const Qf = function(ZZ, fZ, QZ, pZ) {
+      let yZ, {
+        localPlayerId: rZ
+      } = pZ;
+      const NZ = new nZ.e({
           wallet: !1,
           mapImageDir: "luckyBedwars",
           boardTitleKey: "mode_lucky",
           noTierLossKey: "gearKeptItemsLost",
           matchEvents: !0
         }),
-        dt = new Kt({
-          itemAt: tt => Lt.getItemSlot(Yt, tt),
-          selectedSlot: () => Lt.getSelectedInventorySlotI(Yt),
-          swap: (tt, rt) => {
-            Lt.swapInventorySlots(tt, rt)
+        gZ = new hZ({
+          itemAt: ZZ => yZ.getItemSlot(rZ, ZZ),
+          selectedSlot: () => yZ.getSelectedInventorySlotI(rZ),
+          swap: (ZZ, fZ) => {
+            yZ.swapInventorySlots(ZZ, fZ)
           }
         }),
-        xt = new It((() => Lt.getSelectedInventorySlotI(Yt)), (tt => {
-          var rt;
-          return null === (rt = Lt.getItemSlot(Yt, tt)) || void 0 === rt ? void 0 : rt.name
+        IZ = new xZ((() => yZ.getSelectedInventorySlotI(rZ)), (ZZ => {
+          var fZ;
+          return null === (fZ = yZ.getItemSlot(rZ, ZZ)) || void 0 === fZ ? void 0 : fZ.name
         }));
       return {
         plugins: {
-          placeAgainstBeds: (0, Nt.d)()
+          placeAgainstBeds: (0, GZ.d)()
         },
-        onCreate: tt => {
-          Lt = tt, Dt.open(Lt, (0, St.createElement)(St.Fragment, null, (0, St.createElement)(qt), (0, St.createElement)(rr, {
-            controller: xt
+        onCreate: ZZ => {
+          yZ = ZZ, NZ.open(yZ, (0, sZ.createElement)(sZ.Fragment, null, (0, sZ.createElement)(YZ), (0, sZ.createElement)(ff, {
+            controller: IZ
           })))
         },
         onClose: () => {
-          Dt.close()
+          NZ.close()
         },
-        kn: () => {
-          dt.kn(), xt.kn()
+        oC: () => {
+          gZ.oC(), IZ.oC()
         },
-        onReceivedMessageFromServer: (tt, rt) => {
-          "luckyGearUpgrade" !== tt ? Dt.rn(tt, rt) : xt.rn(rt)
+        onReceivedMessageFromServer: (ZZ, fZ) => {
+          "luckyGearUpgrade" !== ZZ ? NZ.zC(ZZ, fZ) : IZ.zC(fZ)
         },
-        onPlayerChangeBlock: (tt, rt, Bt, kt, St, Nt) => {
-          "Air" !== Nt && dt.onPlace(Nt)
+        onPlayerChangeBlock: (ZZ, fZ, QZ, aZ, sZ, GZ) => {
+          "Air" !== GZ && gZ.onPlace(GZ)
         },
-        onPlayerDropItem: (tt, rt, Bt, kt) => {
-          dt.onDrop(rt, kt)
+        onPlayerDropItem: (ZZ, fZ, QZ, aZ) => {
+          gZ.onDrop(fZ, aZ)
         },
-        onPlayerAltAction: (tt, rt, Bt, St, Nt, gt) => {
-          if (!gt || "Mesh" !== Lt.getEntityType(gt)) return;
-          const Yt = Lt.getEntityName(gt),
-            Dt = Object.values(kt).find((tt => tt.name === Yt));
-          Dt && Lt.openShop(tt, !1, Dt.shopTab)
+        onPlayerAltAction: (ZZ, fZ, QZ, sZ, GZ, pZ) => {
+          if (!pZ || "Mesh" !== yZ.getEntityType(pZ)) return;
+          const rZ = yZ.getEntityName(pZ),
+            NZ = Object.values(aZ).find((ZZ => ZZ.name === rZ));
+          NZ && yZ.openShop(ZZ, !1, NZ.shopTab)
         }
       }
     }
   },
-  65604: (tt, rt, Bt) => {
-    function kt(tt) {
-      return document.querySelector(`.HotBar [data-inven-idx="${tt}"]`)
+  66476: (ZZ, fZ, QZ) => {
+    function aZ(ZZ) {
+      return document.querySelector(`.HotBar [data-inven-idx="${ZZ}"]`)
     }
-    Bt.d(rt, {
-      b: () => kt
+    QZ.d(fZ, {
+      d: () => aZ
     })
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

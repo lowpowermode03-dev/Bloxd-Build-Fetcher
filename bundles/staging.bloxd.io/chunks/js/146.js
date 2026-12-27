@@ -1,336 +1,501 @@
 export const id = 146;
 export const ids = [146];
 export const modules = {
-  8199: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => nt
-    });
-    var kt = Bt(1313),
-      St = Bt.n(kt),
-      Nt = Bt(1815),
-      gt = Bt(1912),
-      Lt = Bt(5407),
-      Yt = Bt(855),
-      Dt = Bt(5314),
-      dt = Bt(6635),
-      xt = Bt(1338);
+  10530: (ZZ, fZ, QZ) => {
+    function aZ(ZZ, fZ) {
+      return ZZ.active.reduce(((ZZ, fZ) => ZZ + fZ.cores), fZ)
+    }
 
-    function nt(tt) {
+    function sZ(ZZ, fZ, QZ) {
+      const sZ = fZ - ZZ.freeCores;
+      if (sZ <= 0) return null;
+      const GZ = aZ(ZZ, fZ);
+      if (ZZ.ownedCores < fZ) return {
+        shortBy: sZ,
+        kind: "ownTooFew",
+        owned: ZZ.ownedCores,
+        delegated: GZ - fZ,
+        upgradeTo: GZ
+      };
+      const pZ = GZ - ZZ.ownedCores;
+      let yZ = 0;
+      const rZ = [],
+        NZ = [];
+      for (const aZ of ZZ.active) aZ.unlocked || aZ.lockedUntil <= QZ ? (yZ += aZ.cores, rZ.push(aZ)) : NZ.push(aZ);
+      if (yZ >= pZ) return {
+        shortBy: sZ,
+        kind: "freeable",
+        upgradeTo: GZ
+      };
+      NZ.sort(((ZZ, fZ) => ZZ.lockedUntil - fZ.lockedUntil));
+      let gZ = QZ;
+      for (const aZ of NZ) {
+        if (yZ >= pZ && aZ.lockedUntil > gZ) break;
+        gZ = aZ.lockedUntil, rZ.push(aZ), yZ += aZ.cores
+      }
+      rZ.sort(((ZZ, fZ) => fZ.cores - ZZ.cores));
+      const IZ = [];
+      let CZ = 0,
+        KZ = 0;
+      for (const [aZ, qZ] of rZ.entries()) {
+        if (CZ >= pZ) break;
+        IZ.push(qZ), CZ += qZ.cores, KZ = aZ
+      }
+      const vZ = IZ[IZ.length - 1],
+        uZ = rZ.findLast(((ZZ, fZ) => fZ > KZ && CZ - vZ.cores + ZZ.cores >= pZ));
+      return void 0 !== uZ && (IZ[IZ.length - 1] = uZ), {
+        shortBy: sZ,
+        kind: "locked",
+        until: gZ,
+        toEnd: IZ,
+        upgradeTo: GZ
+      }
+    }
+
+    function GZ(ZZ, fZ) {
+      return fZ && "ownTooFew" === (null === ZZ || void 0 === ZZ ? void 0 : ZZ.kind) && 0 === ZZ.owned && 0 === ZZ.delegated
+    }
+
+    function pZ(ZZ) {
+      return "ownTooFew" === ZZ.kind && 0 === ZZ.owned && ZZ.delegated > 0
+    }
+    QZ.d(fZ, {
+      c: () => sZ,
+      d: () => pZ,
+      g: () => aZ,
+      i: () => GZ
+    })
+  },
+  10479: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      default: () => DZ
+    });
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(7695),
+      pZ = QZ(74),
+      yZ = QZ(10487),
+      rZ = QZ(10492),
+      NZ = QZ(10503),
+      gZ = QZ(10508),
+      IZ = QZ(7703),
+      CZ = QZ(1509),
+      KZ = QZ(1829),
+      vZ = QZ(1923),
+      uZ = QZ(10517),
+      qZ = QZ(1909),
+      zZ = QZ(7772),
+      hZ = QZ(1422),
+      oZ = QZ(5231),
+      nZ = QZ(10523),
+      JZ = QZ(10530),
+      cZ = QZ(10536),
+      bZ = QZ(10545),
+      AZ = QZ(10557),
+      WZ = QZ(5320),
+      SZ = QZ(10559),
+      LZ = QZ(1395);
+
+    function eZ(ZZ) {
       let {
-        game: rt
-      } = tt;
-      const Bt = (0, Yt.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        kt = (0, Dt.g)(rt, Bt),
-        nt = (0, Lt.c)(kt),
-        Ut = void 0 !== nt.blurhash;
-      return (0, xt.jsxs)("div", {
-        className: "SchematicImageContainer",
-        children: [nt.isLoading && !Ut && (0, xt.jsx)(gt.c, {
-          loaderType: "Secondary"
-        }), !nt.failed && (null !== nt.src || Ut) && (0, xt.jsx)("div", {
-          className: St()("SchematicImage", dt.h, {
-            SchematicImageFadeIn: nt.fadeIn && !Ut
+        noneSold: fZ,
+        startOnCores: QZ,
+        loadingLevels: aZ
+      } = ZZ;
+      const {
+        t: sZ
+      } = (0, CZ.J)(), {
+        plans: GZ,
+        loadFailed: pZ,
+        retry: yZ,
+        purchaseUnderWay: rZ,
+        subscribeHeld: gZ,
+        notice: IZ,
+        subscribePlan: KZ
+      } = (0, NZ.c)(WZ.e);
+      return pZ ? (0, LZ.jsx)(SZ.h, {
+        retry: yZ
+      }) : 0 === (null === GZ || void 0 === GZ ? void 0 : GZ.length) ? fZ : null === GZ && 0 === aZ.length ? null === fZ ? null : (0, LZ.jsx)("div", {
+        className: "MemberCoresPageMessage",
+        children: (0, LZ.jsx)(vZ.d, {})
+      }) : (0, LZ.jsxs)("section", {
+        className: "MemberCoresSection",
+        children: [(0, LZ.jsx)("div", {
+          className: "MemberCoresNote",
+          children: sZ("memberCores:getNote")
+        }), (0, LZ.jsx)(SZ.e, {
+          plans: GZ,
+          loadingLevels: aZ,
+          actionLabel: ZZ => sZ("payments:subscribe", {
+            price: ZZ
           }),
-          style: (0, dt.g)(nt),
-          children: (0, xt.jsx)(dt.c, {
-            image: nt
+          busy: rZ,
+          paymentPending: gZ,
+          notice: IZ,
+          analyticsClick: {
+            id: "store.buy",
+            value: "memberCores"
+          },
+          startOnCores: QZ,
+          onChoose: ZZ => {
+            KZ(ZZ, "memberCores")
+          }
+        })]
+      })
+    }
+    var MZ = QZ(2780),
+      XZ = QZ(10501),
+      dZ = QZ(5511),
+      EZ = QZ(1782),
+      tZ = QZ(3012),
+      iZ = QZ(10554),
+      HZ = QZ(10566);
+
+    function PZ(ZZ) {
+      let {
+        management: fZ,
+        renewalMoves: QZ,
+        ownedCores: aZ,
+        delegations: sZ
+      } = ZZ;
+      const {
+        t: GZ,
+        selectedLanguage: yZ
+      } = (0, CZ.J)(), [gZ, IZ] = (0, pZ.useState)(!1), {
+        plans: KZ,
+        loadFailed: vZ,
+        retry: uZ
+      } = (0, NZ.c)(WZ.e), {
+        subscription: qZ,
+        levels: zZ,
+        movingTo: hZ
+      } = QZ, {
+        busy: oZ,
+        change: nZ
+      } = fZ, JZ = ZZ => (0, iZ.b)(yZ.code, ZZ, qZ.info.currentPeriodEnd), cZ = null === KZ ? null : (0, rZ.f)(KZ, zZ), bZ = zZ.every((ZZ => ZZ < aZ)), AZ = qZ.actions.planChangedToday;
+      return (0, LZ.jsxs)("section", {
+        className: "MemberCoresSection",
+        children: [null !== hZ && (0, LZ.jsxs)("div", {
+          className: "MemberCoresNote",
+          children: [GZ("memberCores:movingTo", {
+            cores: (0, MZ.G)(hZ),
+            date: JZ("memberCores:movingTo")
+          }), qZ.actions.cancelChangeAtRenewal && (0, LZ.jsxs)(LZ.Fragment, {
+            children: [" ", (0, LZ.jsx)(tZ.b, {
+              disabled: oZ,
+              analyticsClick: {
+                id: "store.member_cores_renewal",
+                value: "keep"
+              },
+              onClick: () => {
+                nZ({
+                  changeAtRenewalTo: null
+                })
+              },
+              children: GZ("memberCores:keepPlan", {
+                cores: (0, MZ.G)(aZ)
+              })
+            })]
+          })]
+        }), !gZ && zZ.length > 0 && 0 !== (null === cZ || void 0 === cZ ? void 0 : cZ.length) && (0, LZ.jsx)(tZ.b, {
+          className: "MemberCoresRenewalLink",
+          disabled: oZ || AZ,
+          onClick: () => {
+            IZ(!0)
+          },
+          children: bZ ? GZ("memberCores:moveDown") : GZ("memberCores:changeAtRenewal", {
+            date: JZ("memberCores:changeAtRenewal")
           })
-        }), nt.failed && (0, xt.jsx)("div", {
+        }), gZ && vZ && (0, LZ.jsx)(SZ.h, {
+          retry: uZ
+        }), gZ && !vZ && (0, LZ.jsx)(SZ.e, {
+          plans: cZ,
+          loadingLevels: zZ,
+          actionLabel: () => GZ("memberCores:moveOn", {
+            date: JZ("memberCores:moveOn")
+          }),
+          busy: oZ,
+          notice: null,
+          closed: AZ,
+          analyticsClick: {
+            id: "store.member_cores_renewal",
+            value: "move"
+          },
+          quiet: !0,
+          startOnCores: Math.max(...zZ),
+          onChoose: ZZ => {
+            nZ({
+              changeAtRenewalTo: ZZ.pkg.productId
+            }, (() => async function(ZZ, fZ, QZ, aZ, sZ) {
+              const GZ = (0, MZ.G)(ZZ.cores),
+                pZ = (0, MZ.G)(fZ),
+                yZ = QZ.length > 0,
+                rZ = 1 === QZ.length ? "memberCores:moveEnds_one" : "memberCores:moveEnds_other",
+                NZ = (0, dZ.f)(((ZZ, fZ) => (0, CZ.C)(aZ, ZZ, fZ)), ZZ.pkg, "long");
+              return !0 === await EZ.NotificationProvider.showPromptPopup({
+                title: "memberCores:moveTitle",
+                subtitle: yZ ? rZ : "memberCores:moveKeeps",
+                textOpts: {
+                  title: {
+                    cores: GZ,
+                    date: (0, iZ.b)(aZ, "memberCores:moveTitle", sZ)
+                  },
+                  subtitle: yZ ? {
+                    owned: pZ,
+                    cores: GZ,
+                    price: NZ,
+                    memberships: (0, HZ.c)(aZ, rZ, QZ)
+                  } : {
+                    owned: pZ,
+                    cores: GZ,
+                    price: NZ
+                  },
+                  confirmText: {
+                    cores: GZ
+                  },
+                  cancelText: {
+                    cores: pZ
+                  }
+                },
+                confirmText: "memberCores:moveConfirm",
+                confirmTooltip: "",
+                cancelText: "memberCores:keepPlan",
+                cancelTooltip: "",
+                tone: yZ ? "destructive" : "neutral",
+                unlockPointerKey: "memberCoresRenewalMove"
+              }).getResult()
+            }(ZZ, aZ, (0, XZ.b)(sZ, ZZ.cores), yZ.code, qZ.info.currentPeriodEnd))).then((ZZ => {
+              IZ(ZZ)
+            }))
+          }
+        })]
+      })
+    }
+    var UZ = QZ(10570),
+      kZ = QZ(6082);
+
+    function VZ(ZZ) {
+      var fZ;
+      let {
+        whereToLook: QZ
+      } = ZZ;
+      const {
+        t: aZ
+      } = (0, CZ.J)(), sZ = null !== (fZ = (0, cZ.g)()) && void 0 !== fZ ? fZ : [];
+      return 0 !== sZ.length || QZ ? (0, LZ.jsxs)("section", {
+        className: "MemberCoresSection",
+        children: [0 === sZ.length && (0, LZ.jsx)("div", {
+          className: "MemberCoresNote",
+          children: aZ("memberCores:emptyNote")
+        }), sZ.length > 0 && (0, LZ.jsxs)(LZ.Fragment, {
+          children: [(0, LZ.jsx)("h2", {
+            className: "MemberCoresSectionTitle",
+            children: aZ("memberCores:storePitch")
+          }), (0, LZ.jsx)(nZ.d, {
+            games: sZ,
+            layout: "page",
+            analyticsValue: "page_game"
+          })]
+        })]
+      }) : null
+    }
+
+    function DZ() {
+      var ZZ, fZ, QZ, aZ, nZ;
+      const {
+        t: WZ
+      } = (0, CZ.J)(), {
+        isUserContextUpdating: SZ
+      } = (0, hZ.d)(), {
+        data: MZ,
+        failed: XZ
+      } = (0, yZ.e)(), dZ = (0, gZ.e)(rZ.m, !0), EZ = (0, NZ.g)(dZ), tZ = (0, NZ.f)(dZ), iZ = (0, kZ.g)(), HZ = (0, zZ.c)(null !== (ZZ = null === iZ || void 0 === iZ ? void 0 : iZ.gamePath) && void 0 !== ZZ ? ZZ : null), [DZ, YZ] = (0, pZ.useState)(!1), OZ = null !== (fZ = null === MZ || void 0 === MZ ? void 0 : MZ.active) && void 0 !== fZ ? fZ : [], FZ = (0, rZ.j)(dZ.subscription, null !== (QZ = null === tZ || void 0 === tZ ? void 0 : tZ.movingTo) && void 0 !== QZ ? QZ : null, OZ), TZ = dZ.loaded && null === dZ.subscription, RZ = (0, cZ.h)(TZ), mZ = (0, yZ.d)(MZ, dZ), lZ = null === MZ && (!XZ || SZ), xZ = null !== MZ && 0 === MZ.ownedCores && 0 === OZ.length, wZ = null !== iZ && null !== MZ && MZ.freeCores >= iZ.cores, jZ = null === iZ || null === MZ ? 0 : (0, JZ.g)(MZ, iZ.cores), BZ = (0, LZ.jsx)("div", {
+        className: "MemberCoresPageMessage",
+        children: (0, LZ.jsx)("div", {
+          className: "MemberCoresPageMessageText",
+          children: WZ("memberCores:noCores")
+        })
+      });
+      return (0, LZ.jsxs)("div", {
+        className: sZ()("MemberCoresPage", (0, GZ.n)()),
+        children: [(0, LZ.jsx)("div", {
+          className: "MemberCoresPageBackground",
+          children: (0, LZ.jsx)("div", {
+            className: "MemberCoresPageBackgroundTexture",
+            style: {
+              backgroundImage: `url(${IZ})`
+            }
+          })
+        }), (0, LZ.jsx)("div", {
+          className: "MemberCoresPageHeader",
+          children: (0, LZ.jsx)(qZ.b, {
+            onClick: HZ,
+            children: (0, kZ.f)()
+          })
+        }), (0, LZ.jsxs)("div", {
+          className: "MemberCoresPageBody",
+          children: [(0, LZ.jsx)("h1", {
+            className: "MemberCoresPageTitle FullyFancyText",
+            children: WZ("memberCores:title")
+          }), lZ && (0, LZ.jsx)("div", {
+            className: "MemberCoresPageMessage",
+            children: (0, LZ.jsx)(vZ.d, {})
+          }), null === MZ && !lZ && (0, LZ.jsxs)("div", {
+            className: "MemberCoresPageMessage",
+            children: [(0, LZ.jsx)(KZ.d, {
+              name: "face-dizzy"
+            }), (0, LZ.jsx)("div", {
+              className: "MemberCoresPageMessageText",
+              children: WZ("memberCores:loadFailed")
+            }), (0, LZ.jsx)(qZ.d, {
+              className: "MemberCoresButton",
+              loading: DZ,
+              onClick: () => {
+                YZ(!0), yZ.c.refresh().finally((() => {
+                  YZ(!1)
+                }))
+              },
+              children: WZ("general:tryAgain")
+            })]
+          }), null !== MZ && (0, LZ.jsxs)(LZ.Fragment, {
+            children: [(MZ.ownedCores > 0 || null !== dZ.subscription || dZ.loadFailed) && (0, LZ.jsxs)("section", {
+              className: "MemberCoresSummary",
+              children: [MZ.ownedCores > 0 && (0, LZ.jsx)("div", {
+                className: "MemberCoresCount",
+                children: (0, LZ.jsx)(AZ.e, {
+                  mine: MZ,
+                  amountClassName: "MemberCoresCountFree"
+                })
+              }), (0, LZ.jsx)(uZ.e, {
+                management: dZ,
+                backsMemberships: OZ.length > 0
+              }), (null === (aZ = null !== tZ && void 0 !== tZ ? tZ : EZ) || void 0 === aZ ? void 0 : aZ.subscription.actions.planChangedToday) && (0, LZ.jsx)("div", {
+                className: "MemberCoresNote",
+                children: WZ(oZ.g)
+              })]
+            }), wZ && (0, LZ.jsxs)("div", {
+              className: "MemberCoresReturn",
+              children: [(0, LZ.jsx)(qZ.k, {
+                className: "MemberCoresButton MemberCoresReturnToJoin",
+                analyticsClick: {
+                  id: "creator_purchase.back_to_join",
+                  value: iZ.sku
+                },
+                onClick: HZ,
+                children: WZ("memberCores:backToGame", {
+                  game: iZ.gameName
+                })
+              }), (0, LZ.jsx)("div", {
+                className: "MemberCoresNote",
+                children: WZ("memberCores:joinOnReturn", {
+                  membership: iZ.membership
+                })
+              })]
+            }), null !== tZ && (0, LZ.jsx)(PZ, {
+              management: dZ,
+              renewalMoves: tZ,
+              ownedCores: MZ.ownedCores,
+              delegations: OZ
+            }), OZ.length > 0 && (0, LZ.jsxs)("section", {
+              className: "MemberCoresSection",
+              children: [(0, LZ.jsx)("h2", {
+                className: "MemberCoresSectionTitle",
+                children: WZ("memberCores:memberships")
+              }), mZ && (0, LZ.jsx)("div", {
+                className: "MemberCoresNote",
+                children: WZ("memberCores:coresEnded")
+              }), (0, LZ.jsx)("div", {
+                className: "MemberCoresList",
+                children: OZ.map((ZZ => {
+                  var fZ;
+                  return (0, LZ.jsx)(bZ.b, {
+                    delegation: ZZ,
+                    endsAt: null !== (fZ = FZ.get(ZZ.delegationId)) && void 0 !== fZ ? fZ : null
+                  }, ZZ.delegationId)
+                }))
+              })]
+            }), null !== EZ && (0, LZ.jsx)(UZ.b, {
+              upgrading: EZ,
+              startOnCores: jZ,
+              saysWhyClosed: !1
+            }), TZ && (0, LZ.jsx)(eZ, {
+              noneSold: xZ ? BZ : null,
+              startOnCores: jZ,
+              loadingLevels: null !== (nZ = null === RZ || void 0 === RZ ? void 0 : RZ.levels) && void 0 !== nZ ? nZ : []
+            }), xZ && !TZ && BZ, (RZ || MZ.freeCores > 0) && !wZ && (0, LZ.jsx)(VZ, {
+              whereToLook: MZ.freeCores > 0
+            })]
+          })]
+        })]
+      })
+    }
+  },
+  10566: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => sZ
+    });
+    var aZ = QZ(1509);
+
+    function sZ(ZZ, fZ, QZ) {
+      const sZ = (0, aZ.r)(ZZ, fZ),
+        GZ = QZ.map((ZZ => {
+          let {
+            membershipName: fZ,
+            game: QZ
+          } = ZZ;
+          return null === QZ ? fZ : (0, aZ.C)(sZ, "memberCores:membershipInGame", {
+            membership: fZ,
+            game: QZ.name
+          })
+        }));
+      return new Intl.ListFormat(sZ, {
+        type: "conjunction"
+      }).format(GZ)
+    }
+  },
+  8475: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => CZ
+    });
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(1829),
+      pZ = QZ(1923),
+      yZ = QZ(5619),
+      rZ = QZ(826),
+      NZ = QZ(5596),
+      gZ = QZ(6945),
+      IZ = QZ(1395);
+
+    function CZ(ZZ) {
+      let {
+        game: fZ
+      } = ZZ;
+      const QZ = (0, rZ.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        aZ = (0, NZ.d)(fZ, QZ),
+        CZ = (0, yZ.g)(aZ),
+        KZ = void 0 !== CZ.blurhash;
+      return (0, IZ.jsxs)("div", {
+        className: "SchematicImageContainer",
+        children: [CZ.isLoading && !KZ && (0, IZ.jsx)(pZ.d, {
+          loaderType: "Secondary"
+        }), !CZ.failed && (null !== CZ.src || KZ) && (0, IZ.jsx)("div", {
+          className: sZ()("SchematicImage", gZ.i, {
+            SchematicImageFadeIn: CZ.fadeIn && !KZ
+          }),
+          style: (0, gZ.e)(CZ),
+          children: (0, IZ.jsx)(gZ.c, {
+            image: CZ
+          })
+        }), CZ.failed && (0, IZ.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, xt.jsx)(Nt.b, {
+          children: (0, IZ.jsx)(GZ.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
-  },
-  8195: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      default: () => jt
-    });
-    Bt(8197);
-    var kt = Bt(69),
-      St = Bt(1313),
-      Nt = Bt.n(St),
-      gt = Bt(471),
-      Lt = Bt(1289),
-      Yt = Bt(778),
-      Dt = Bt(1452),
-      dt = Bt(1366),
-      xt = Bt(1960),
-      nt = Bt(8199),
-      Ut = Bt(1902),
-      Mt = Bt(8204),
-      it = Bt(1912),
-      Wt = Bt(1977),
-      ft = Bt(3061),
-      Kt = Bt(1815),
-      Zt = Bt(1286),
-      Xt = Bt(4637),
-      Qt = Bt(8206),
-      wt = Bt(2002),
-      ht = Bt(1338);
-
-    function Ot() {
-      const {
-        t: tt
-      } = (0, Dt.B)(), rt = (0, Wt.useNavigatePreserveSearch)(), Bt = (0, Xt.l)(), St = (0, kt.useMemo)((() => [...Zt.e].sort(((rt, kt) => {
-        var St, Nt;
-        const gt = (null !== (St = (0, Xt.d)(kt, Bt)) && void 0 !== St ? St : 0) - (null !== (Nt = (0, Xt.d)(rt, Bt)) && void 0 !== Nt ? Nt : 0);
-        return 0 !== gt ? gt : (0, wt.n)(rt, tt).localeCompare((0, wt.n)(kt, tt))
-      }))), [Bt, tt]);
-      return (0, ht.jsxs)(ht.Fragment, {
-        children: [(0, ht.jsx)("div", {
-          className: "StudioPageHeader",
-          children: (0, ht.jsx)("h1", {
-            className: "StudioPageTitle",
-            children: tt("studio:firstPartyGames")
-          })
-        }), (0, ht.jsx)(Mt.c, {
-          className: "StudioTable AnimFadeIn",
-          columns: [{
-            key: "game",
-            header: tt("general:game")
-          }, {
-            key: "ccu",
-            header: tt("studio:metricCcu")
-          }],
-          rows: St,
-          getRowKey: tt => tt,
-          renderRow: kt => {
-            var St;
-            return (0, ht.jsxs)("tr", {
-              onClick: () => {
-                rt((0, wt.p)((0, Lt.g)(kt, !0)))
-              },
-              children: [(0, ht.jsx)("td", {
-                children: (0, ht.jsx)(Qt.i, {
-                  thumbnail: (0, ht.jsx)(Qt.e, {
-                    game: kt
-                  }),
-                  name: (0, wt.n)(kt, tt)
-                })
-              }), (0, ht.jsx)("td", {
-                children: (0, Yt.J)(null !== (St = (0, Xt.d)(kt, Bt)) && void 0 !== St ? St : 0)
-              })]
-            })
-          }
-        })]
-      })
-    }
-
-    function jt() {
-      const {
-        t: tt
-      } = (0, Dt.B)(), rt = (0, Wt.useNavigatePreserveSearch)(), {
-        userContext: Bt,
-        isUserContextUpdating: St
-      } = (0, dt.e)(), {
-        isCreating: Zt,
-        create: Xt
-      } = (0, ft.g)(), [jt, Pt] = (0, kt.useState)(null), [ct, bt] = (0, kt.useState)(null), [mt, yt] = (0, kt.useState)(!1);
-      (0, kt.useEffect)((() => {
-        St || (yt(!1), xt.e.getPublishedGamePreviews(Bt, {
-          searchQuery: null,
-          pageNumber: 1,
-          pageSize: 50,
-          onlyFavouriteGames: !1,
-          onlyOwnedGames: !0,
-          onlyApprovedGames: !1,
-          schematicIdsToExclude: [],
-          gameCategories: [],
-          upAndComing: !1
-        }).then((tt => {
-          Pt({
-            ...tt,
-            results: (0, gt.sb)(tt.results)
-          })
-        })).catch((tt => {
-          console.error("Failed to get owned published games", tt), yt(!0)
-        })), xt.e.getOwnedUnpublishedGames(Bt).then((tt => {
-          bt(tt)
-        })).catch((tt => {
-          console.error("Failed to get owned unpublished games", tt), yt(!0)
-        })))
-      }), [St, Bt]);
-      const Ft = null !== jt && null !== ct ? [...jt.results, ...ct] : [],
-        pt = !mt && (null === jt || null === ct),
-        st = !pt && !mt && 0 === Ft.length,
-        Ct = !St && Bt.playerHasRank("developer");
-      return (0, ht.jsxs)("div", {
-        className: "StudioPage StudioGameList",
-        children: [(0, ht.jsxs)("div", {
-          className: "StudioPageHeader",
-          children: [(0, ht.jsx)("h1", {
-            className: "StudioPageTitle",
-            children: tt("studio:myGames")
-          }), (0, ht.jsxs)(Ut.l, {
-            onClick: Xt,
-            loading: Zt,
-            children: [(0, ht.jsx)(Kt.b, {
-              name: "plus"
-            }), " ", tt("homePage:createCustomGame")]
-          })]
-        }), pt && (0, ht.jsx)("div", {
-          className: "StudioPageLoader AnimFadeIn",
-          children: (0, ht.jsx)(it.c, {})
-        }), mt && (0, ht.jsx)("div", {
-          className: "StudioPageMessage AnimFadeIn",
-          children: tt("studio:failedToLoadGames")
-        }), st && (0, ht.jsx)("div", {
-          className: "StudioPageMessage AnimFadeIn",
-          children: tt("studio:noGamesYet")
-        }), !pt && !mt && !st && (0, ht.jsx)(Mt.c, {
-          className: "StudioTable AnimFadeIn",
-          columns: [{
-            key: "game",
-            header: tt("general:game")
-          }, {
-            key: "status",
-            header: tt("general:status")
-          }, {
-            key: "ccu",
-            header: tt("studio:metricCcu")
-          }, {
-            key: "favourites",
-            header: tt("general:favourites")
-          }],
-          rows: Ft,
-          getRowKey: tt => tt.schematicId,
-          renderRow: Bt => {
-            const kt = function(tt) {
-              return (0, wt.h)(tt.gamePublished, "takenDown" in tt && tt.takenDown)
-            }(Bt);
-            return (0, ht.jsxs)("tr", {
-              onClick: () => {
-                var tt;
-                tt = Bt.schematicId, rt((0, wt.p)((0, Lt.e)(tt)))
-              },
-              children: [(0, ht.jsx)("td", {
-                children: (0, ht.jsx)(Qt.i, {
-                  thumbnail: (0, ht.jsx)(nt.d, {
-                    game: Bt
-                  }),
-                  name: Bt.name
-                })
-              }), (0, ht.jsx)("td", {
-                children: (0, ht.jsx)("span", {
-                  className: Nt()("StudioGameListStatusChip", {
-                    StudioGameListStatusChipPublished: "published" === kt,
-                    StudioGameListStatusChipTakenDown: "takenDown" === kt
-                  }),
-                  children: (0, wt.d)(tt, kt)
-                })
-              }), (0, ht.jsx)("td", {
-                children: (0, Yt.J)(Bt.ccu)
-              }), (0, ht.jsx)("td", {
-                children: (0, Yt.J)(Bt.favourites)
-              })]
-            })
-          }
-        }), Ct && (0, ht.jsx)(Ot, {})]
-      })
-    }
-  },
-  8206: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => dt,
-      i: () => Dt
-    });
-    var kt = Bt(778),
-      St = Bt(1452),
-      Nt = Bt(1787),
-      gt = Bt(2002),
-      Lt = Bt(1338);
-
-    function Yt(tt) {
-      let {
-        ccu: rt
-      } = tt;
-      const {
-        t: Bt
-      } = (0, St.B)(), gt = Bt("studio:liveCcu", {
-        players: (0, kt.J)(rt)
-      });
-      return (0, Lt.jsx)(Nt.h, {
-        tooltipInner: gt,
-        hoverOnly: !0,
-        children: (0, Lt.jsx)("span", {
-          className: "StudioTableThumbnailCcu SmallTextBold",
-          role: "img",
-          "aria-label": gt,
-          children: (0, kt.J)(rt)
-        })
-      })
-    }
-
-    function Dt(tt) {
-      let {
-        thumbnail: rt,
-        name: Bt,
-        ccu: kt = null
-      } = tt;
-      return (0, Lt.jsxs)("div", {
-        className: "StudioTableGameCell",
-        children: [(0, Lt.jsxs)("div", {
-          className: "StudioTableThumbnail",
-          children: [rt, null !== kt && (0, Lt.jsx)(Yt, {
-            ccu: kt
-          })]
-        }), (0, Lt.jsx)("span", {
-          className: "StudioTableGameName",
-          children: Bt
-        })]
-      })
-    }
-
-    function dt(tt) {
-      let {
-        game: rt
-      } = tt;
-      return (0, Lt.jsx)("img", {
-        className: "StudioTableThumbnailImage",
-        src: (0, gt.m)(rt),
-        alt: ""
-      })
-    }
-  },
-  8204: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => Lt
-    });
-    var kt = Bt(69),
-      St = Bt(1313),
-      Nt = Bt.n(St),
-      gt = Bt(1338);
-
-    function Lt(tt) {
-      let {
-        columns: rt,
-        rows: Bt,
-        getRowKey: St,
-        renderRow: Lt,
-        className: Yt,
-        style: Dt
-      } = tt;
-      return (0, gt.jsxs)("table", {
-        className: Nt()("Table", Yt),
-        style: Dt,
-        children: [(0, gt.jsx)("thead", {
-          children: (0, gt.jsx)("tr", {
-            children: rt.map((tt => (0, gt.jsx)("th", {
-              children: tt.header
-            }, tt.key)))
-          })
-        }), (0, gt.jsx)("tbody", {
-          children: Bt.map(((tt, rt) => (0, gt.jsx)(kt.Fragment, {
-            children: Lt(tt, rt)
-          }, St(tt))))
-        })]
-      })
-    }
-  },
-  8197: () => {}
+  }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

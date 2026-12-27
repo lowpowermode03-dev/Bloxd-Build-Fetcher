@@ -636,6 +636,19 @@
   gap: .75rem
 }
 
+@media(orientation:portrait)and (max-width:600px) {
+  .SegmentedSettingRow .SegmentedToggle:has(>.SegmentedToggleOption:nth-child(4)) {
+    flex: 1 1 100%;
+    min-width: 0
+  }
+
+  .SegmentedSettingRow .SegmentedToggle:has(>.SegmentedToggleOption:nth-child(4))>.SegmentedToggleOption {
+    flex: 1 1;
+    min-width: min-content;
+    padding-inline: .25em
+  }
+}
+
 .CheckboxContainer {
   color: #fff;
   cursor: pointer

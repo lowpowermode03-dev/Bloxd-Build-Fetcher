@@ -1,358 +1,358 @@
 export const id = 54;
 export const ids = [54];
 export const modules = {
-  7822: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      HOTBAR_SELECTOR: () => Ot,
-      POINTER_MARGIN_PX: () => wt,
-      RECHECK_MS: () => Qt,
-      iframeHost: () => Pt,
-      isNear: () => pt,
-      leaveCoverLine: () => mt,
-      overlaps: () => Ft,
-      resetLeaveCoverDebugForTest: () => Vt,
-      startLeaveCoverDebug: () => ut,
-      startLeaveCoverProbe: () => Tt,
-      whereIs: () => bt
+  8117: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      HOTBAR_SELECTOR: () => AZ,
+      POINTER_MARGIN_PX: () => cZ,
+      RECHECK_MS: () => JZ,
+      iframeHost: () => SZ,
+      isNear: () => EZ,
+      leaveCoverLine: () => MZ,
+      overlaps: () => dZ,
+      resetLeaveCoverDebugForTest: () => HZ,
+      startLeaveCoverDebug: () => UZ,
+      startLeaveCoverProbe: () => PZ,
+      whereIs: () => eZ
     });
-    var kt = Bt(7829),
-      St = Bt(1652),
-      Nt = Bt(7836),
-      gt = Bt(2304);
-    const Lt = 80;
+    var aZ = QZ(8123),
+      sZ = QZ(2275),
+      GZ = QZ(8131),
+      pZ = QZ(2319);
+    const yZ = 80;
 
-    function Yt(tt) {
-      const rt = tt.trim().replace(/[\s=]+/g, ".").slice(0, Lt);
-      return "" === rt ? "-" : rt
+    function rZ(ZZ) {
+      const fZ = ZZ.trim().replace(/[\s=]+/g, ".").slice(0, yZ);
+      return "" === fZ ? "-" : fZ
     }
 
-    function Dt(tt) {
-      const rt = Number.parseFloat(tt.opacity);
-      return Number.isNaN(rt) ? 1 : rt
+    function NZ(ZZ) {
+      const fZ = Number.parseFloat(ZZ.opacity);
+      return Number.isNaN(fZ) ? 1 : fZ
     }
 
-    function dt(tt, rt) {
-      return String(Number(tt.toFixed(rt)))
+    function gZ(ZZ, fZ) {
+      return String(Number(ZZ.toFixed(fZ)))
     }
-    const xt = {
+    const IZ = {
       opacity: "-",
       visibility: "-",
       display: "-"
     };
 
-    function nt(tt, rt) {
-      const Bt = rt.getComputedStyle(tt);
-      let kt = Dt(Bt);
-      for (let St = tt.parentElement; null !== St; St = St.parentElement) kt *= Dt(rt.getComputedStyle(St));
+    function CZ(ZZ, fZ) {
+      const QZ = fZ.getComputedStyle(ZZ);
+      let aZ = NZ(QZ);
+      for (let sZ = ZZ.parentElement; null !== sZ; sZ = sZ.parentElement) aZ *= NZ(fZ.getComputedStyle(sZ));
       return {
-        opacity: `${Yt(Bt.opacity)}/${dt(kt,2)}`,
-        visibility: Yt(Bt.visibility),
-        display: Yt(Bt.display)
+        opacity: `${rZ(QZ.opacity)}/${gZ(aZ,2)}`,
+        visibility: rZ(QZ.visibility),
+        display: rZ(QZ.display)
       }
     }
 
-    function Ut(tt) {
-      const rt = tt.getBoundingClientRect();
-      return `${Math.round(rt.width)}x${Math.round(rt.height)}`
+    function KZ(ZZ) {
+      const fZ = ZZ.getBoundingClientRect();
+      return `${Math.round(fZ.width)}x${Math.round(fZ.height)}`
     }
 
-    function Mt() {
-      if ((0, gt.e)()) return "showing";
-      const tt = (0, gt.b)();
-      return null === tt ? "-" : Wt(tt.endedAt)
+    function vZ() {
+      if ((0, pZ.f)()) return "showing";
+      const ZZ = (0, pZ.e)();
+      return null === ZZ ? "-" : qZ(ZZ.endedAt)
     }
 
-    function it() {
-      const tt = (0, gt.s)();
-      return null === tt ? "-" : dt(tt / 1e3, 1)
+    function uZ() {
+      const ZZ = (0, pZ.p)();
+      return null === ZZ ? "-" : gZ(ZZ / 1e3, 1)
     }
 
-    function Wt(tt) {
-      return dt(Math.max(0, performance.now() - tt) / 1e3, 1)
+    function qZ(ZZ) {
+      return gZ(Math.max(0, performance.now() - ZZ) / 1e3, 1)
     }
 
-    function ft() {
+    function zZ() {
       const {
-        waiting: tt,
-        newest: rt
-      } = (0, Nt.h)();
-      if (tt) return "waiting";
-      if (null === rt || null === rt.opened) return "-";
-      const Bt = `${rt.opened.why}.${Wt(rt.opened.at)}`;
-      return null === rt.shown ? Bt : `${Bt}>${rt.shown.why}.${Wt(rt.shown.at)}`
+        waiting: ZZ,
+        newest: fZ
+      } = (0, GZ.e)();
+      if (ZZ) return "waiting";
+      if (null === fZ || null === fZ.opened) return "-";
+      const QZ = `${fZ.opened.why}.${qZ(fZ.opened.at)}`;
+      return null === fZ.shown ? QZ : `${QZ}>${fZ.shown.why}.${qZ(fZ.shown.at)}`
     }
-    const Kt = 3;
+    const hZ = 3;
 
-    function Zt() {
-      const tt = (0, Nt.m)();
-      if (null === tt) return "-";
-      if (0 === tt.length) return "none";
-      const rt = tt.slice(0, Kt).map((tt => `${tt.width}x${tt.height}.${tt.state}.${dt(tt.playedS,1)}`)),
-        Bt = tt.length - rt.length;
-      return rt.join("+") + (Bt > 0 ? `+${Bt}more` : "")
+    function oZ() {
+      const ZZ = (0, GZ.k)();
+      if (null === ZZ) return "-";
+      if (0 === ZZ.length) return "none";
+      const fZ = ZZ.slice(0, hZ).map((ZZ => `${ZZ.width}x${ZZ.height}.${ZZ.state}.${gZ(ZZ.playedS,1)}`)),
+        QZ = ZZ.length - fZ.length;
+      return fZ.join("+") + (QZ > 0 ? `+${QZ}more` : "")
     }
 
-    function Xt(tt) {
-      const rt = tt.getElementById(Nt.j),
-        Bt = tt.defaultView;
-      if (null === rt || null === Bt) return "-";
-      const kt = nt(rt, Bt),
-        St = Yt(Bt.getComputedStyle(rt).pointerEvents || "auto"),
-        gt = rt.hasAttribute(Nt.n) ? ".waiting" : "";
-      return `${Ut(rt)}.${kt.display}.${kt.visibility}.${kt.opacity}.${St}${gt}`
+    function nZ(ZZ) {
+      const fZ = ZZ.getElementById(GZ.g),
+        QZ = ZZ.defaultView;
+      if (null === fZ || null === QZ) return "-";
+      const aZ = CZ(fZ, QZ),
+        sZ = rZ(QZ.getComputedStyle(fZ).pointerEvents || "auto"),
+        pZ = fZ.hasAttribute(GZ.l) ? ".waiting" : "";
+      return `${KZ(fZ)}.${aZ.display}.${aZ.visibility}.${aZ.opacity}.${sZ}${pZ}`
     }
-    const Qt = 2e3,
-      wt = 32,
-      ht = ".EverythingMenuBannerDiv, .InventoryAdOuter",
-      Ot = ".HotBarContainer",
-      jt = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
+    const JZ = 2e3,
+      cZ = 32,
+      bZ = ".EverythingMenuBannerDiv, .InventoryAdOuter",
+      AZ = ".HotBarContainer",
+      WZ = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
 
-    function Pt(tt, rt) {
-      const Bt = tt.getAttribute("src");
-      if (null === Bt || "" === Bt.trim()) return "none";
+    function SZ(ZZ, fZ) {
+      const QZ = ZZ.getAttribute("src");
+      if (null === QZ || "" === QZ.trim()) return "none";
       try {
-        const tt = new URL(Bt, rt);
-        return "http:" === tt.protocol || "https:" === tt.protocol ? tt.hostname : tt.protocol.replace(":", "")
+        const ZZ = new URL(QZ, fZ);
+        return "http:" === ZZ.protocol || "https:" === ZZ.protocol ? ZZ.hostname : ZZ.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function ct(tt) {
-      const rt = tt.closest(`#${Nt.j}`);
-      return null === rt ? "no" : rt === tt ? "self" : "inside"
+    function LZ(ZZ) {
+      const fZ = ZZ.closest(`#${GZ.g}`);
+      return null === fZ ? "no" : fZ === ZZ ? "self" : "inside"
     }
 
-    function bt(tt, rt) {
-      return null !== tt.closest(ht) ? "banner" : null !== rt && rt.contains(tt) ? "app" : "body"
+    function eZ(ZZ, fZ) {
+      return null !== ZZ.closest(bZ) ? "banner" : null !== fZ && fZ.contains(ZZ) ? "app" : "body"
     }
 
-    function mt(tt, rt, Bt, kt, St) {
-      var Nt, gt, Lt;
-      if (null === tt || function(tt, rt, Bt) {
-          return tt === rt || rt.contains(tt) || "hotbar" === Bt && null !== tt.closest(jt)
-        }(tt, rt, St)) return null;
-      const Dt = tt.ownerDocument.defaultView,
-        dt = null === Dt || void 0 === Dt ? void 0 : Dt.getComputedStyle(tt),
-        Wt = null === Dt ? xt : nt(tt, Dt),
-        Kt = "IFRAME" === tt.tagName ? tt : tt.contains(rt) ? null : tt.querySelector("iframe"),
-        Qt = null === Kt || null === Dt ? xt : nt(Kt, Dt);
-      var wt;
-      return `${St} covered ${[["trigger",kt],["where",bt(tt,Bt)],["tag",tt.tagName.toLowerCase()],["id",Yt(tt.id)],["class",Yt(null!==(Nt=tt.getAttribute("class"))&&void 0!==Nt?Nt:"")],["z",Yt(null!==(gt=null===dt||void 0===dt?void 0:dt.zIndex)&&void 0!==gt?gt:"")],["position",Yt(null!==(Lt=null===dt||void 0===dt?void 0:dt.position)&&void 0!==Lt?Lt:"")],["size",Ut(tt)],["iframe",null===Kt?"-":Yt(Pt(Kt,tt.ownerDocument.baseURI))],["preroll",ct(tt)],["opacity",Wt.opacity],["visibility",Wt.visibility],["display",Wt.display],["frameSize",null===Kt?"-":Ut(Kt)],["frameOpacity",Qt.opacity],["frameVisibility",Qt.visibility],["frameDisplay",Qt.display],...(wt=tt.ownerDocument,[["adEndedAgo",Mt()],["adRequestedAgo",it()],["gate",ft()],["adVideo",Zt()],["prerollLayer",Xt(wt)]])].map((tt=>{let[rt,Bt]=tt;return`${rt}=${Bt}`})).join(" ")}`
+    function MZ(ZZ, fZ, QZ, aZ, sZ) {
+      var GZ, pZ, yZ;
+      if (null === ZZ || function(ZZ, fZ, QZ) {
+          return ZZ === fZ || fZ.contains(ZZ) || "hotbar" === QZ && null !== ZZ.closest(WZ)
+        }(ZZ, fZ, sZ)) return null;
+      const NZ = ZZ.ownerDocument.defaultView,
+        gZ = null === NZ || void 0 === NZ ? void 0 : NZ.getComputedStyle(ZZ),
+        qZ = null === NZ ? IZ : CZ(ZZ, NZ),
+        hZ = "IFRAME" === ZZ.tagName ? ZZ : ZZ.contains(fZ) ? null : ZZ.querySelector("iframe"),
+        JZ = null === hZ || null === NZ ? IZ : CZ(hZ, NZ);
+      var cZ;
+      return `${sZ} covered ${[["trigger",aZ],["where",eZ(ZZ,QZ)],["tag",ZZ.tagName.toLowerCase()],["id",rZ(ZZ.id)],["class",rZ(null!==(GZ=ZZ.getAttribute("class"))&&void 0!==GZ?GZ:"")],["z",rZ(null!==(pZ=null===gZ||void 0===gZ?void 0:gZ.zIndex)&&void 0!==pZ?pZ:"")],["position",rZ(null!==(yZ=null===gZ||void 0===gZ?void 0:gZ.position)&&void 0!==yZ?yZ:"")],["size",KZ(ZZ)],["iframe",null===hZ?"-":rZ(SZ(hZ,ZZ.ownerDocument.baseURI))],["preroll",LZ(ZZ)],["opacity",qZ.opacity],["visibility",qZ.visibility],["display",qZ.display],["frameSize",null===hZ?"-":KZ(hZ)],["frameOpacity",JZ.opacity],["frameVisibility",JZ.visibility],["frameDisplay",JZ.display],...(cZ=ZZ.ownerDocument,[["adEndedAgo",vZ()],["adRequestedAgo",uZ()],["gate",zZ()],["adVideo",oZ()],["prerollLayer",nZ(cZ)]])].map((ZZ=>{let[fZ,QZ]=ZZ;return`${fZ}=${QZ}`})).join(" ")}`
     }
 
-    function yt(tt) {
-      const rt = tt.getBoundingClientRect();
-      return 0 === rt.width || 0 === rt.height ? null : {
-        x: rt.left + rt.width / 2,
-        y: rt.top + rt.height / 2
+    function XZ(ZZ) {
+      const fZ = ZZ.getBoundingClientRect();
+      return 0 === fZ.width || 0 === fZ.height ? null : {
+        x: fZ.left + fZ.width / 2,
+        y: fZ.top + fZ.height / 2
       }
     }
 
-    function Ft(tt, rt) {
-      const Bt = tt.getBoundingClientRect(),
-        kt = rt.getBoundingClientRect();
-      return Math.max(Bt.left, kt.left) < Math.min(Bt.right, kt.right) && Math.max(Bt.top, kt.top) < Math.min(Bt.bottom, kt.bottom)
+    function dZ(ZZ, fZ) {
+      const QZ = ZZ.getBoundingClientRect(),
+        aZ = fZ.getBoundingClientRect();
+      return Math.max(QZ.left, aZ.left) < Math.min(QZ.right, aZ.right) && Math.max(QZ.top, aZ.top) < Math.min(QZ.bottom, aZ.bottom)
     }
 
-    function pt(tt, rt, Bt, kt) {
-      const St = tt.getBoundingClientRect();
-      return rt >= St.left - kt && rt <= St.right + kt && Bt >= St.top - kt && Bt <= St.bottom + kt
+    function EZ(ZZ, fZ, QZ, aZ) {
+      const sZ = ZZ.getBoundingClientRect();
+      return fZ >= sZ.left - aZ && fZ <= sZ.right + aZ && QZ >= sZ.top - aZ && QZ <= sZ.bottom + aZ
     }
 
-    function st(tt) {
-      (0, St.l)("leavecover", tt)
+    function tZ(ZZ) {
+      (0, sZ.i)("leavecover", ZZ)
     }
-    const Ct = new Set;
+    const iZ = new Set;
 
-    function Vt() {
-      Ct.clear()
+    function HZ() {
+      iZ.clear()
     }
 
-    function Tt(tt, rt) {
-      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : st;
-      const kt = tt.ownerDocument,
-        St = kt.defaultView;
-      if (null === St) return () => {};
-      const Nt = (tt, rt, St, Nt) => {
-          if (null === tt) return;
-          const gt = kt.getElementById("root"),
-            Lt = `${Nt}.${bt(tt,gt)}`,
-            Yt = mt(tt, rt, gt, St, Nt);
-          null === Yt || Ct.has(Lt) || (Ct.add(Lt), Bt(Yt))
+    function PZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tZ;
+      const aZ = ZZ.ownerDocument,
+        sZ = aZ.defaultView;
+      if (null === sZ) return () => {};
+      const GZ = (ZZ, fZ, sZ, GZ) => {
+          if (null === ZZ) return;
+          const pZ = aZ.getElementById("root"),
+            yZ = `${GZ}.${eZ(ZZ,pZ)}`,
+            rZ = MZ(ZZ, fZ, pZ, sZ, GZ);
+          null === rZ || iZ.has(yZ) || (iZ.add(yZ), QZ(rZ))
         },
-        gt = Bt => {
-          const St = tt.isConnected ? yt(tt) : null;
-          null !== St && Nt(kt.elementFromPoint(St.x, St.y), tt, Bt, rt)
+        pZ = QZ => {
+          const sZ = ZZ.isConnected ? XZ(ZZ) : null;
+          null !== sZ && GZ(aZ.elementFromPoint(sZ.x, sZ.y), ZZ, QZ, fZ)
         };
-      let Lt = null;
-      const Yt = tt => {
-          Lt = {
-            x: tt.clientX,
-            y: tt.clientY
+      let yZ = null;
+      const rZ = ZZ => {
+          yZ = {
+            x: ZZ.clientX,
+            y: ZZ.clientY
           }
         },
-        Dt = "inventory" === rt || "chest" === rt,
-        dt = (tt, rt, Bt) => {
-          const kt = yt(rt),
-            St = null !== kt && pt(tt, kt.x, kt.y, 0),
-            gt = Lt,
-            Yt = null !== gt && pt(rt, gt.x, gt.y, wt);
-          Ft(tt, rt) && (St || Yt) && Nt(tt, rt, "blurIframe", Bt)
+        NZ = "inventory" === fZ || "chest" === fZ,
+        gZ = (ZZ, fZ, QZ) => {
+          const aZ = XZ(fZ),
+            sZ = null !== aZ && EZ(ZZ, aZ.x, aZ.y, 0),
+            pZ = yZ,
+            rZ = null !== pZ && EZ(fZ, pZ.x, pZ.y, cZ);
+          dZ(ZZ, fZ) && (sZ || rZ) && GZ(ZZ, fZ, "blurIframe", QZ)
         };
-      let xt = null;
-      const nt = () => {
-          xt = setTimeout((() => {
-            xt = null;
-            const Bt = kt.activeElement;
-            if ("IFRAME" !== (null === Bt || void 0 === Bt ? void 0 : Bt.tagName) || !tt.isConnected) return;
-            dt(Bt, tt, rt);
-            const St = Dt ? kt.querySelector(Ot) : null;
-            null !== St && dt(Bt, St, "hotbar")
+      let IZ = null;
+      const CZ = () => {
+          IZ = setTimeout((() => {
+            IZ = null;
+            const QZ = aZ.activeElement;
+            if ("IFRAME" !== (null === QZ || void 0 === QZ ? void 0 : QZ.tagName) || !ZZ.isConnected) return;
+            gZ(QZ, ZZ, fZ);
+            const sZ = NZ ? aZ.querySelector(AZ) : null;
+            null !== sZ && gZ(QZ, sZ, "hotbar")
           }), 0)
         },
-        Ut = St.requestAnimationFrame((() => {
-          gt("open")
+        KZ = sZ.requestAnimationFrame((() => {
+          pZ("open")
         })),
-        Mt = setTimeout((() => {
-          gt("recheck")
-        }), Qt),
-        it = Dt ? tt => {
-          Yt(tt);
-          const rt = kt.querySelector(Ot);
-          null !== rt && pt(rt, tt.clientX, tt.clientY, 0) && Nt(kt.elementFromPoint(tt.clientX, tt.clientY), rt, "pointerup" === tt.type ? "pointerup" : "pointerdown", "hotbar")
-        } : Yt;
-      return St.addEventListener("pointermove", Yt, {
+        vZ = setTimeout((() => {
+          pZ("recheck")
+        }), JZ),
+        uZ = NZ ? ZZ => {
+          rZ(ZZ);
+          const fZ = aZ.querySelector(AZ);
+          null !== fZ && EZ(fZ, ZZ.clientX, ZZ.clientY, 0) && GZ(aZ.elementFromPoint(ZZ.clientX, ZZ.clientY), fZ, "pointerup" === ZZ.type ? "pointerup" : "pointerdown", "hotbar")
+        } : rZ;
+      return sZ.addEventListener("pointermove", rZ, {
         capture: !0,
         passive: !0
-      }), St.addEventListener("pointerdown", it, {
+      }), sZ.addEventListener("pointerdown", uZ, {
         capture: !0,
         passive: !0
-      }), St.addEventListener("pointerup", it, {
+      }), sZ.addEventListener("pointerup", uZ, {
         capture: !0,
         passive: !0
-      }), St.addEventListener("blur", nt), () => {
-        St.cancelAnimationFrame(Ut), clearTimeout(Mt), null !== xt && clearTimeout(xt), St.removeEventListener("pointermove", Yt, {
+      }), sZ.addEventListener("blur", CZ), () => {
+        sZ.cancelAnimationFrame(KZ), clearTimeout(vZ), null !== IZ && clearTimeout(IZ), sZ.removeEventListener("pointermove", rZ, {
           capture: !0
-        }), St.removeEventListener("pointerdown", it, {
+        }), sZ.removeEventListener("pointerdown", uZ, {
           capture: !0
-        }), St.removeEventListener("pointerup", it, {
+        }), sZ.removeEventListener("pointerup", uZ, {
           capture: !0
-        }), St.removeEventListener("blur", nt)
+        }), sZ.removeEventListener("blur", CZ)
       }
     }
 
-    function ut() {
-      (0, kt.h)(((tt, rt) => Tt(tt, rt)))
+    function UZ() {
+      (0, aZ.d)(((ZZ, fZ) => PZ(ZZ, fZ)))
     }
   },
-  7829: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => Nt,
-      h: () => St
+  8123: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => GZ,
+      d: () => sZ
     });
-    let kt = null;
+    let aZ = null;
 
-    function St(tt) {
-      kt = tt
+    function sZ(ZZ) {
+      aZ = ZZ
     }
 
-    function Nt() {
-      return kt
+    function GZ() {
+      return aZ
     }
   },
-  7836: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => Zt,
-      h: () => xt,
-      j: () => St,
-      m: () => nt,
-      n: () => Nt,
-      r: () => Wt
+  8131: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => oZ,
+      e: () => IZ,
+      g: () => sZ,
+      k: () => CZ,
+      l: () => GZ,
+      o: () => qZ
     });
-    var kt = Bt(7838);
-    const St = "preroll",
-      Nt = "data-preroll-waiting",
-      gt = 1e4,
-      Lt = /click the play icon/i,
-      Yt = 200;
-    let Dt = 0,
-      dt = null;
+    var aZ = QZ(8136);
+    const sZ = "preroll",
+      GZ = "data-preroll-waiting",
+      pZ = 1e4,
+      yZ = /click the play icon/i,
+      rZ = 200;
+    let NZ = 0,
+      gZ = null;
 
-    function xt() {
+    function IZ() {
       return {
-        waiting: Dt > 0,
-        newest: dt
+        waiting: NZ > 0,
+        newest: gZ
       }
     }
 
-    function nt() {
-      const tt = document.getElementById(St);
-      return null === tt ? null : Ut(tt).filter(Mt).map((tt => ({
-        width: tt.clientWidth,
-        height: tt.clientHeight,
-        state: tt.ended ? "ended" : it(tt) ? "playing" : "paused",
-        playedS: tt.currentTime
+    function CZ() {
+      const ZZ = document.getElementById(sZ);
+      return null === ZZ ? null : KZ(ZZ).filter(vZ).map((ZZ => ({
+        width: ZZ.clientWidth,
+        height: ZZ.clientHeight,
+        state: ZZ.ended ? "ended" : uZ(ZZ) ? "playing" : "paused",
+        playedS: ZZ.currentTime
       })))
     }
 
-    function Ut(tt) {
-      const rt = [...tt.querySelectorAll("video")];
-      for (const Bt of tt.querySelectorAll("iframe")) {
-        let tt = null;
+    function KZ(ZZ) {
+      const fZ = [...ZZ.querySelectorAll("video")];
+      for (const QZ of ZZ.querySelectorAll("iframe")) {
+        let ZZ = null;
         try {
-          tt = Bt.contentDocument
+          ZZ = QZ.contentDocument
         } catch {}
-        null !== tt && rt.push(...Ut(tt))
+        null !== ZZ && fZ.push(...KZ(ZZ))
       }
-      return rt
+      return fZ
     }
 
-    function Mt(tt) {
-      return tt.clientWidth > 1 && tt.clientHeight > 1
+    function vZ(ZZ) {
+      return ZZ.clientWidth > 1 && ZZ.clientHeight > 1
     }
 
-    function it(tt) {
-      return !tt.paused && tt.currentTime > 0
+    function uZ(ZZ) {
+      return !ZZ.paused && ZZ.currentTime > 0
     }
-    const Wt = 6e4,
-      ft = 1e3,
-      Kt = 5e3;
+    const qZ = 6e4,
+      zZ = 1e3,
+      hZ = 5e3;
 
-    function Zt(tt) {
-      let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : gt,
-        Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Wt;
-      const xt = document.getElementById(St);
-      if (null === xt) return tt(!0), () => {};
-      const nt = {
+    function oZ(ZZ) {
+      let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pZ,
+        QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : qZ;
+      const IZ = document.getElementById(sZ);
+      if (null === IZ) return ZZ(!0), () => {};
+      const CZ = {
         opened: null,
         shown: null
       };
-      dt = nt;
-      let Zt = !1;
-      const Xt = tt => {
-        Zt || (Zt = !0, nt.opened = {
-          why: tt,
+      gZ = CZ;
+      let oZ = !1;
+      const nZ = ZZ => {
+        oZ || (oZ = !0, CZ.opened = {
+          why: ZZ,
           at: performance.now()
-        }, clearTimeout(At), Dt--, 0 === Dt && xt.removeAttribute(Nt))
+        }, clearTimeout(VZ), NZ--, 0 === NZ && IZ.removeAttribute(GZ))
       };
-      let Qt = !1;
-      const wt = rt => {
-          if (Qt) return;
-          Qt = !0, clearInterval(pt), clearTimeout(qt), Ft.disconnect(), jt.clear();
-          for (const tt of Vt) tt.removeEventListener("resize", Ct);
-          window.removeEventListener("orientationchange", Ct), bt.abort();
-          const Bt = Zt;
-          Xt(rt), "ended" !== rt && (Bt && (nt.shown = {
-            why: rt,
+      let JZ = !1;
+      const cZ = fZ => {
+          if (JZ) return;
+          JZ = !0, clearInterval(EZ), clearTimeout(DZ), dZ.disconnect(), WZ.clear();
+          for (const ZZ of HZ) ZZ.removeEventListener("resize", iZ);
+          window.removeEventListener("orientationchange", iZ), eZ.abort();
+          const QZ = oZ;
+          nZ(fZ), "ended" !== fZ && (QZ && (CZ.shown = {
+            why: fZ,
             at: performance.now()
-          }), tt(!0))
+          }), ZZ(!0))
         },
-        ht = new WeakSet,
-        Ot = new WeakSet,
-        jt = new Set,
-        Pt = tt => {
-          Ft.observe(tt, {
+        bZ = new WeakSet,
+        AZ = new WeakSet,
+        WZ = new Set,
+        SZ = ZZ => {
+          dZ.observe(ZZ, {
             subtree: !0,
             childList: !0,
             characterData: !0,
@@ -360,107 +360,107 @@ export const modules = {
             attributeOldValue: !0
           })
         },
-        ct = new WeakSet,
-        bt = new AbortController,
-        mt = tt => {
-          if (Qt) return;
-          ct.has(tt) || (ct.add(tt), tt.addEventListener("load", (() => {
-            mt(tt)
+        LZ = new WeakSet,
+        eZ = new AbortController,
+        MZ = ZZ => {
+          if (JZ) return;
+          LZ.has(ZZ) || (LZ.add(ZZ), ZZ.addEventListener("load", (() => {
+            MZ(ZZ)
           }), {
-            signal: bt.signal
+            signal: eZ.signal
           }));
-          let rt = null;
+          let fZ = null;
           try {
-            rt = tt.contentDocument
+            fZ = ZZ.contentDocument
           } catch {}
-          if (null !== rt && !jt.has(rt)) {
-            jt.add(rt), Pt(rt);
-            for (const tt of rt.querySelectorAll("iframe")) mt(tt)
+          if (null !== fZ && !WZ.has(fZ)) {
+            WZ.add(fZ), SZ(fZ);
+            for (const ZZ of fZ.querySelectorAll("iframe")) MZ(ZZ)
           }
         },
-        yt = tt => {
-          let rt = !1;
-          for (const St of tt) {
-            var Bt;
-            "characterData" === St.type && Lt.test(null !== (Bt = St.target.textContent) && void 0 !== Bt ? Bt : "") && (rt = !0), "attributes" === St.type && (null === St.oldValue || St.target.hasAttribute("autoplay") || ht.add(St.target));
-            for (const tt of St.addedNodes) {
-              var kt;
-              if (Lt.test(null !== (kt = tt.textContent) && void 0 !== kt ? kt : "") && (rt = !0), "IFRAME" === tt.nodeName) mt(tt);
-              else if (tt.nodeType === Node.ELEMENT_NODE)
-                for (const rt of tt.querySelectorAll("iframe")) mt(rt)
+        XZ = ZZ => {
+          let fZ = !1;
+          for (const sZ of ZZ) {
+            var QZ;
+            "characterData" === sZ.type && yZ.test(null !== (QZ = sZ.target.textContent) && void 0 !== QZ ? QZ : "") && (fZ = !0), "attributes" === sZ.type && (null === sZ.oldValue || sZ.target.hasAttribute("autoplay") || bZ.add(sZ.target));
+            for (const ZZ of sZ.addedNodes) {
+              var aZ;
+              if (yZ.test(null !== (aZ = ZZ.textContent) && void 0 !== aZ ? aZ : "") && (fZ = !0), "IFRAME" === ZZ.nodeName) MZ(ZZ);
+              else if (ZZ.nodeType === Node.ELEMENT_NODE)
+                for (const fZ of ZZ.querySelectorAll("iframe")) MZ(fZ)
             }
           }
-          rt && wt("clickToPlay")
+          fZ && cZ("clickToPlay")
         },
-        Ft = new MutationObserver(yt);
-      Pt(xt);
-      for (const kt of xt.querySelectorAll("iframe")) mt(kt);
-      Dt++, xt.setAttribute(Nt, "");
-      const pt = setInterval((() => {
-        if (yt(Ft.takeRecords()), !Qt) {
-          for (const tt of xt.querySelectorAll("iframe")) mt(tt);
-          if ((0, kt.c)(xt)) wt("frame");
+        dZ = new MutationObserver(XZ);
+      SZ(IZ);
+      for (const aZ of IZ.querySelectorAll("iframe")) MZ(aZ);
+      NZ++, IZ.setAttribute(GZ, "");
+      const EZ = setInterval((() => {
+        if (XZ(dZ.takeRecords()), !JZ) {
+          for (const ZZ of IZ.querySelectorAll("iframe")) MZ(ZZ);
+          if ((0, aZ.c)(IZ)) cZ("frame");
           else
-            for (const tt of Ut(xt))
-              if (tt.autoplay ? Ot.add(tt) : Ot.has(tt) && ht.add(tt), Mt(tt) && (it(tt) || ht.has(tt) && !tt.autoplay)) return void wt("video")
+            for (const ZZ of KZ(IZ))
+              if (ZZ.autoplay ? AZ.add(ZZ) : AZ.has(ZZ) && bZ.add(ZZ), vZ(ZZ) && (uZ(ZZ) || bZ.has(ZZ) && !ZZ.autoplay)) return void cZ("video")
         }
-      }), Yt);
-      let st = -1 / 0;
-      const Ct = () => {
-          st = Date.now()
+      }), rZ);
+      let tZ = -1 / 0;
+      const iZ = () => {
+          tZ = Date.now()
         },
-        Vt = [window, ...window.visualViewport ? [window.visualViewport] : []];
-      for (const kt of Vt) kt.addEventListener("resize", Ct);
-      window.addEventListener("orientationchange", Ct);
-      const Tt = Date.now(),
-        ut = Tt + rt + Kt,
-        Jt = () => {
-          const rt = st + ft - Date.now();
-          rt > 0 && Date.now() < ut ? At = setTimeout(Jt, Math.min(rt, ut - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-Tt)/1e3}s, letting it take clicks`), Xt("bound"), tt(!1))
+        HZ = [window, ...window.visualViewport ? [window.visualViewport] : []];
+      for (const aZ of HZ) aZ.addEventListener("resize", iZ);
+      window.addEventListener("orientationchange", iZ);
+      const PZ = Date.now(),
+        UZ = PZ + fZ + hZ,
+        kZ = () => {
+          const fZ = tZ + zZ - Date.now();
+          fZ > 0 && Date.now() < UZ ? VZ = setTimeout(kZ, Math.min(fZ, UZ - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-PZ)/1e3}s, letting it take clicks`), nZ("bound"), ZZ(!1))
         };
-      let At = setTimeout(Jt, rt);
-      const qt = setTimeout((() => {
-        wt("ended")
-      }), Math.max(rt, Bt));
+      let VZ = setTimeout(kZ, fZ);
+      const DZ = setTimeout((() => {
+        cZ("ended")
+      }), Math.max(fZ, QZ));
       return () => {
-        wt("ended")
+        cZ("ended")
       }
     }
   },
-  7838: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => Lt,
-      g: () => Nt,
-      j: () => kt
+  8136: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => yZ,
+      d: () => GZ,
+      g: () => aZ
     });
-    const kt = .05,
-      St = .25;
+    const aZ = .05,
+      sZ = .25;
 
-    function Nt(tt, rt) {
-      const Bt = Number.parseFloat(rt.getComputedStyle(tt).opacity);
-      return Number.isNaN(Bt) ? 1 : Bt
+    function GZ(ZZ, fZ) {
+      const QZ = Number.parseFloat(fZ.getComputedStyle(ZZ).opacity);
+      return Number.isNaN(QZ) ? 1 : QZ
     }
 
-    function gt(tt, rt, Bt) {
-      let kt = 1,
-        St = tt;
-      for (; null !== St;) kt *= Nt(St, Bt), St = St === rt ? null : St.parentElement;
-      return kt
+    function pZ(ZZ, fZ, QZ) {
+      let aZ = 1,
+        sZ = ZZ;
+      for (; null !== sZ;) aZ *= GZ(sZ, QZ), sZ = sZ === fZ ? null : sZ.parentElement;
+      return aZ
     }
 
-    function Lt(tt) {
-      const rt = tt.ownerDocument.defaultView;
-      if (null === rt) return !1;
-      const Bt = rt.innerWidth * rt.innerHeight * St;
-      for (const St of tt.querySelectorAll("iframe")) {
-        var Nt;
-        if (!(St.clientWidth * St.clientHeight < Bt || !1 === (null === (Nt = St.checkVisibility) || void 0 === Nt ? void 0 : Nt.call(St, {
+    function yZ(ZZ) {
+      const fZ = ZZ.ownerDocument.defaultView;
+      if (null === fZ) return !1;
+      const QZ = fZ.innerWidth * fZ.innerHeight * sZ;
+      for (const sZ of ZZ.querySelectorAll("iframe")) {
+        var GZ;
+        if (!(sZ.clientWidth * sZ.clientHeight < QZ || !1 === (null === (GZ = sZ.checkVisibility) || void 0 === GZ ? void 0 : GZ.call(sZ, {
             visibilityProperty: !0
-          }))) && gt(St, tt, rt) >= kt) return !0
+          }))) && pZ(sZ, ZZ, fZ) >= aZ) return !0
       }
       return !1
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

@@ -1,26 +1,44 @@
 export const id = 270;
-export const ids = [270];
+export const ids = [270, 271];
 export const modules = {
-  39001: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      deviceLogFields: () => gt
+  39477: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      logProfilePictureLayerFailure: () => GZ
     });
-    var kt = Bt(3094),
-      St = Bt(969);
+    var aZ = QZ(1621),
+      sZ = QZ(39482);
 
-    function Nt(tt) {
-      return "number" === typeof tt && Number.isFinite(tt) && tt > 0 ? String(tt) : "unknown"
+    function GZ(ZZ, fZ, QZ, GZ) {
+      (0, aZ.logClientLineFromEveryPage)("profile picture layer failed to load", {
+        site: "profilePicture",
+        layer: ZZ,
+        src: fZ,
+        outcome: QZ,
+        failures: String(GZ),
+        ...(0, sZ.deviceLogFields)()
+      })
+    }
+  },
+  39482: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      deviceLogFields: () => pZ
+    });
+    var aZ = QZ(3174),
+      sZ = QZ(965);
+
+    function GZ(ZZ) {
+      return "number" === typeof ZZ && Number.isFinite(ZZ) && ZZ > 0 ? String(ZZ) : "unknown"
     }
 
-    function gt() {
-      var tt;
+    function pZ() {
+      var ZZ;
       return {
-        gpu: null !== (tt = (0, St.x)()) && void 0 !== tt ? tt : "unknown",
-        deviceMemory: Nt((0, kt.r)()),
-        cores: Nt(navigator.hardwareConcurrency)
+        gpu: null !== (ZZ = (0, sZ.y)()) && void 0 !== ZZ ? ZZ : "unknown",
+        deviceMemory: GZ((0, aZ.y)()),
+        cores: GZ(navigator.hardwareConcurrency)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

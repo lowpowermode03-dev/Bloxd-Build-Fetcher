@@ -1,303 +1,303 @@
 export const id = 80;
 export const ids = [80];
 export const modules = {
-  7841: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      startTouchAudit: () => Ot
+  8143: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      startTouchAudit: () => AZ
     });
-    var kt = Bt(13),
-      St = Bt(1582),
-      Nt = Bt(7846);
+    var aZ = QZ(20),
+      sZ = QZ(1608),
+      GZ = QZ(8147);
 
-    function gt(tt, rt) {
+    function pZ(ZZ, fZ) {
       return {
-        x: Math.round(.3 * tt),
-        y: Math.round(.2 * rt),
-        w: Math.round(.4 * tt),
-        h: Math.round(.55 * rt)
+        x: Math.round(.3 * ZZ),
+        y: Math.round(.2 * fZ),
+        w: Math.round(.4 * ZZ),
+        h: Math.round(.55 * fZ)
       }
     }
 
-    function Lt(tt, rt) {
-      const Bt = Math.max(tt.x - (rt.x + rt.w), rt.x - (tt.x + tt.w), 0),
-        kt = Math.max(tt.y - (rt.y + rt.h), rt.y - (tt.y + tt.h), 0);
-      return Math.hypot(Bt, kt)
+    function yZ(ZZ, fZ) {
+      const QZ = Math.max(ZZ.x - (fZ.x + fZ.w), fZ.x - (ZZ.x + ZZ.w), 0),
+        aZ = Math.max(ZZ.y - (fZ.y + fZ.h), fZ.y - (ZZ.y + ZZ.h), 0);
+      return Math.hypot(QZ, aZ)
     }
 
-    function Yt(tt, rt) {
-      const Bt = Math.min(tt.x + tt.w, rt.x + rt.w) - Math.max(tt.x, rt.x),
-        kt = Math.min(tt.y + tt.h, rt.y + rt.h) - Math.max(tt.y, rt.y);
-      return Bt > 0 && kt > 0 ? Bt * kt : 0
+    function rZ(ZZ, fZ) {
+      const QZ = Math.min(ZZ.x + ZZ.w, fZ.x + fZ.w) - Math.max(ZZ.x, fZ.x),
+        aZ = Math.min(ZZ.y + ZZ.h, fZ.y + fZ.h) - Math.max(ZZ.y, fZ.y);
+      return QZ > 0 && aZ > 0 ? QZ * aZ : 0
     }
 
-    function Dt(tt, rt) {
-      let Bt = "ok";
-      for (const kt of rt)
-        if (kt.id === tt) {
-          if ("error" === kt.severity) return "error";
-          Bt = "warn"
-        } return Bt
+    function NZ(ZZ, fZ) {
+      let QZ = "ok";
+      for (const aZ of fZ)
+        if (aZ.id === ZZ) {
+          if ("error" === aZ.severity) return "error";
+          QZ = "warn"
+        } return QZ
     }
-    var dt = Bt(2771);
-    const xt = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
-      nt = ".TouchKeyHit.CanvasZone",
-      Ut = ".JumpKey, .CrouchKey, .TouchActionKey",
-      Mt = "touchAuditLayer",
-      it = `#${Mt}, .HudPreviewInGameUi`;
+    var gZ = QZ(2828);
+    const IZ = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
+      CZ = ".TouchKeyHit.CanvasZone",
+      KZ = ".JumpKey, .CrouchKey, .TouchActionKey",
+      vZ = "touchAuditLayer",
+      uZ = `#${vZ}, .HudPreviewInGameUi`;
 
-    function Wt(tt) {
-      var rt, Bt;
-      const kt = [...tt.classList].slice(0, 2).map((tt => `.${tt}`)).join(""),
-        St = (null !== (rt = null !== (Bt = tt.getAttribute("aria-label")) && void 0 !== Bt ? Bt : tt.textContent) && void 0 !== rt ? rt : "").trim().replace(/\s+/g, " ").slice(0, 24);
-      return `${tt.tagName.toLowerCase()}${kt}${St?` "${St}"`:""}`
+    function qZ(ZZ) {
+      var fZ, QZ;
+      const aZ = [...ZZ.classList].slice(0, 2).map((ZZ => `.${ZZ}`)).join(""),
+        sZ = (null !== (fZ = null !== (QZ = ZZ.getAttribute("aria-label")) && void 0 !== QZ ? QZ : ZZ.textContent) && void 0 !== fZ ? fZ : "").trim().replace(/\s+/g, " ").slice(0, 24);
+      return `${ZZ.tagName.toLowerCase()}${aZ}${sZ?` "${sZ}"`:""}`
     }
 
-    function ft(tt) {
-      const rt = Math.round(tt.left),
-        Bt = Math.round(tt.top);
+    function zZ(ZZ) {
+      const fZ = Math.round(ZZ.left),
+        QZ = Math.round(ZZ.top);
       return {
-        x: rt,
-        y: Bt,
-        w: Math.round(tt.right) - rt,
-        h: Math.round(tt.bottom) - Bt
+        x: fZ,
+        y: QZ,
+        w: Math.round(ZZ.right) - fZ,
+        h: Math.round(ZZ.bottom) - QZ
       }
     }
 
-    function Kt(tt, rt, Bt) {
-      if (!(0, dt.e)(tt)) return null;
-      const kt = tt.getBoundingClientRect(),
-        St = kt.right <= 0 || kt.bottom <= 0 || kt.left >= rt || kt.top >= Bt;
-      return kt.width < 1 || kt.height < 1 || St ? null : function(tt, rt) {
-        const Bt = {
-          left: rt.left,
-          top: rt.top,
-          right: rt.right,
-          bottom: rt.bottom
+    function hZ(ZZ, fZ, QZ) {
+      if (!(0, gZ.c)(ZZ)) return null;
+      const aZ = ZZ.getBoundingClientRect(),
+        sZ = aZ.right <= 0 || aZ.bottom <= 0 || aZ.left >= fZ || aZ.top >= QZ;
+      return aZ.width < 1 || aZ.height < 1 || sZ ? null : function(ZZ, fZ) {
+        const QZ = {
+          left: fZ.left,
+          top: fZ.top,
+          right: fZ.right,
+          bottom: fZ.bottom
         };
-        for (let kt = tt.parentElement; kt && kt !== document.body; kt = kt.parentElement) {
-          const tt = getComputedStyle(kt);
-          if ("visible" === tt.overflowX && "visible" === tt.overflowY) continue;
-          const St = kt.getBoundingClientRect();
-          if ("auto" !== tt.overflowX && "scroll" !== tt.overflowX && "auto" !== tt.overflowY && "scroll" !== tt.overflowY) {
-            if (Bt.left = Math.max(Bt.left, St.left), Bt.top = Math.max(Bt.top, St.top), Bt.right = Math.min(Bt.right, St.right), Bt.bottom = Math.min(Bt.bottom, St.bottom), Bt.right - Bt.left < 1 || Bt.bottom - Bt.top < 1) return null
-          } else if (rt.left < St.left - 1 || rt.top < St.top - 1 || rt.right > St.right + 1 || rt.bottom > St.bottom + 1) return null
+        for (let aZ = ZZ.parentElement; aZ && aZ !== document.body; aZ = aZ.parentElement) {
+          const ZZ = getComputedStyle(aZ);
+          if ("visible" === ZZ.overflowX && "visible" === ZZ.overflowY) continue;
+          const sZ = aZ.getBoundingClientRect();
+          if ("auto" !== ZZ.overflowX && "scroll" !== ZZ.overflowX && "auto" !== ZZ.overflowY && "scroll" !== ZZ.overflowY) {
+            if (QZ.left = Math.max(QZ.left, sZ.left), QZ.top = Math.max(QZ.top, sZ.top), QZ.right = Math.min(QZ.right, sZ.right), QZ.bottom = Math.min(QZ.bottom, sZ.bottom), QZ.right - QZ.left < 1 || QZ.bottom - QZ.top < 1) return null
+          } else if (fZ.left < sZ.left - 1 || fZ.top < sZ.top - 1 || fZ.right > sZ.right + 1 || fZ.bottom > sZ.bottom + 1) return null
         }
-        return Bt
-      }(tt, kt)
+        return QZ
+      }(ZZ, aZ)
     }
 
-    function Zt(tt, rt, Bt) {
-      return document.elementFromPoint(Math.min(rt - 1, Math.max(0, tt.x + tt.w / 2)), Math.min(Bt - 1, Math.max(0, tt.y + tt.h / 2)))
+    function oZ(ZZ, fZ, QZ) {
+      return document.elementFromPoint(Math.min(fZ - 1, Math.max(0, ZZ.x + ZZ.w / 2)), Math.min(QZ - 1, Math.max(0, ZZ.y + ZZ.h / 2)))
     }
 
-    function Xt(tt, rt, Bt, kt) {
-      for (let St = tt; St && !St.contains(rt); St = St.parentElement) {
-        if ("none" === getComputedStyle(St).pointerEvents) continue;
-        const tt = St.getBoundingClientRect();
-        if (tt.width * tt.height > Bt * kt * .5) return !0
+    function nZ(ZZ, fZ, QZ, aZ) {
+      for (let sZ = ZZ; sZ && !sZ.contains(fZ); sZ = sZ.parentElement) {
+        if ("none" === getComputedStyle(sZ).pointerEvents) continue;
+        const ZZ = sZ.getBoundingClientRect();
+        if (ZZ.width * ZZ.height > QZ * aZ * .5) return !0
       }
       return !1
     }
 
-    function Qt(tt) {
-      const rt = document.createRange(),
-        Bt = [];
-      for (const St of tt.childNodes) {
-        var kt;
-        if (St.nodeType === Node.TEXT_NODE && null !== (kt = St.textContent) && void 0 !== kt && kt.trim()) {
-          rt.selectNodeContents(St);
-          for (const tt of rt.getClientRects()) tt.width >= 1 && tt.height >= 1 && Bt.push(ft(tt))
+    function JZ(ZZ) {
+      const fZ = document.createRange(),
+        QZ = [];
+      for (const sZ of ZZ.childNodes) {
+        var aZ;
+        if (sZ.nodeType === Node.TEXT_NODE && null !== (aZ = sZ.textContent) && void 0 !== aZ && aZ.trim()) {
+          fZ.selectNodeContents(sZ);
+          for (const ZZ of fZ.getClientRects()) ZZ.width >= 1 && ZZ.height >= 1 && QZ.push(zZ(ZZ))
         }
       }
-      return Bt
+      return QZ
     }
-    var wt = Bt(1652);
-    const ht = {
+    var cZ = QZ(2275);
+    const bZ = {
       error: "#ff3b30",
       warn: "#ffcc00",
       ok: "#34c759"
     };
 
-    function Ot() {
-      const tt = document.createElement("div");
-      tt.id = Mt, tt.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
-      const rt = document.createElement("div"),
-        Bt = document.createElement("pre");
-      Bt.id = "touchAuditReport", Bt.style.cssText = "position:fixed;left:-10000px;top:0", tt.append(rt, Bt), document.body.append(tt);
-      let dt = "";
-      (0, wt.i)("touch", (() => Bt.textContent));
-      const Ot = () => {
-        const tt = !(0, St.D)(),
-          Mt = function(tt) {
-            const rt = window.innerWidth,
-              Bt = window.innerHeight,
-              kt = new Set(document.querySelectorAll(xt)),
-              St = [],
-              Nt = [];
-            for (const xt of document.body.querySelectorAll("*")) {
-              if (xt.closest(it)) continue;
-              if ([...xt.childNodes].some((tt => {
-                  var rt;
-                  return tt.nodeType === Node.TEXT_NODE && (null === (rt = tt.textContent) || void 0 === rt ? void 0 : rt.trim())
-                })) && !xt.closest("input, textarea, select") && Nt.push(xt), xt.matches(nt)) {
-                St.push(xt);
+    function AZ() {
+      const ZZ = document.createElement("div");
+      ZZ.id = vZ, ZZ.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
+      const fZ = document.createElement("div"),
+        QZ = document.createElement("pre");
+      QZ.id = "touchAuditReport", QZ.style.cssText = "position:fixed;left:-10000px;top:0", ZZ.append(fZ, QZ), document.body.append(ZZ);
+      let gZ = "";
+      (0, cZ.g)("touch", (() => QZ.textContent));
+      const AZ = () => {
+        const ZZ = !(0, sZ.v)(),
+          vZ = function(ZZ) {
+            const fZ = window.innerWidth,
+              QZ = window.innerHeight,
+              aZ = new Set(document.querySelectorAll(IZ)),
+              sZ = [],
+              GZ = [];
+            for (const IZ of document.body.querySelectorAll("*")) {
+              if (IZ.closest(uZ)) continue;
+              if ([...IZ.childNodes].some((ZZ => {
+                  var fZ;
+                  return ZZ.nodeType === Node.TEXT_NODE && (null === (fZ = ZZ.textContent) || void 0 === fZ ? void 0 : fZ.trim())
+                })) && !IZ.closest("input, textarea, select") && GZ.push(IZ), IZ.matches(CZ)) {
+                sZ.push(IZ);
                 continue
               }
-              const tt = getComputedStyle(xt);
-              if ("none" === tt.pointerEvents) continue;
-              const rt = "pointer" === tt.cursor && (null === xt.parentElement || "pointer" !== getComputedStyle(xt.parentElement).cursor);
-              (kt.has(xt) || rt) && St.push(xt)
+              const ZZ = getComputedStyle(IZ);
+              if ("none" === ZZ.pointerEvents) continue;
+              const fZ = "pointer" === ZZ.cursor && (null === IZ.parentElement || "pointer" !== getComputedStyle(IZ.parentElement).cursor);
+              (aZ.has(IZ) || fZ) && sZ.push(IZ)
             }
-            const gt = [],
-              Lt = [],
-              Yt = new Map,
-              Dt = new Map;
-            for (const xt of St) {
-              const kt = Kt(xt, rt, Bt);
-              if (!kt) continue;
-              const Nt = ft(kt),
-                dt = Zt(Nt, rt, Bt);
-              let Mt = null;
-              const it = xt.matches(nt) && dt instanceof HTMLCanvasElement;
-              if (dt && !xt.contains(dt) && !it) {
-                const kt = St.find((tt => tt !== xt && tt.contains(dt) && !tt.contains(xt)));
-                if (tt && !kt || Xt(dt, xt, rt, Bt)) {
-                  Lt.push(`${Wt(xt)} under ${Wt(dt)}`);
+            const pZ = [],
+              yZ = [],
+              rZ = new Map,
+              NZ = new Map;
+            for (const IZ of sZ) {
+              const aZ = hZ(IZ, fZ, QZ);
+              if (!aZ) continue;
+              const GZ = zZ(aZ),
+                gZ = oZ(GZ, fZ, QZ);
+              let vZ = null;
+              const uZ = IZ.matches(CZ) && gZ instanceof HTMLCanvasElement;
+              if (gZ && !IZ.contains(gZ) && !uZ) {
+                const aZ = sZ.find((ZZ => ZZ !== IZ && ZZ.contains(gZ) && !ZZ.contains(IZ)));
+                if (ZZ && !aZ || nZ(gZ, IZ, fZ, QZ)) {
+                  yZ.push(`${qZ(IZ)} under ${qZ(gZ)}`);
                   continue
                 }
-                Mt = Wt(null !== kt && void 0 !== kt ? kt : dt)
+                vZ = qZ(null !== aZ && void 0 !== aZ ? aZ : gZ)
               }
-              let Qt = Dt.get(xt.parentElement);
-              void 0 === Qt && (Qt = Dt.size, Dt.set(xt.parentElement, Qt)), Yt.set(xt, gt.length), gt.push({
-                id: gt.length,
-                label: Wt(xt),
-                ...Nt,
-                frequent: xt.matches(Ut),
-                parent: Qt,
+              let JZ = NZ.get(IZ.parentElement);
+              void 0 === JZ && (JZ = NZ.size, NZ.set(IZ.parentElement, JZ)), rZ.set(IZ, pZ.length), pZ.push({
+                id: pZ.length,
+                label: qZ(IZ),
+                ...GZ,
+                frequent: IZ.matches(KZ),
+                parent: JZ,
                 ancestors: [],
-                coveredBy: Mt
+                coveredBy: vZ
               })
             }
-            for (const [xt, nt] of Yt)
-              for (let tt = xt.parentElement; tt; tt = tt.parentElement) {
-                const rt = Yt.get(tt);
-                void 0 !== rt && gt[nt].ancestors.push(rt)
+            for (const [IZ, CZ] of rZ)
+              for (let ZZ = IZ.parentElement; ZZ; ZZ = ZZ.parentElement) {
+                const fZ = rZ.get(ZZ);
+                void 0 !== fZ && pZ[CZ].ancestors.push(fZ)
               }
-            const dt = [];
-            for (const xt of Nt) {
-              if (!Kt(xt, rt, Bt)) continue;
-              const tt = Qt(xt);
-              if (0 === tt.length) continue;
-              const kt = Zt(tt[0], rt, Bt);
-              if (kt && !xt.contains(kt) && !(kt instanceof HTMLCanvasElement) && Xt(kt, xt, rt, Bt)) continue;
-              const St = [];
-              for (let rt = xt; rt; rt = rt.parentElement) {
-                const tt = Yt.get(rt);
-                void 0 !== tt && St.push(tt)
+            const gZ = [];
+            for (const IZ of GZ) {
+              if (!hZ(IZ, fZ, QZ)) continue;
+              const ZZ = JZ(IZ);
+              if (0 === ZZ.length) continue;
+              const aZ = oZ(ZZ[0], fZ, QZ);
+              if (aZ && !IZ.contains(aZ) && !(aZ instanceof HTMLCanvasElement) && nZ(aZ, IZ, fZ, QZ)) continue;
+              const sZ = [];
+              for (let fZ = IZ; fZ; fZ = fZ.parentElement) {
+                const ZZ = rZ.get(fZ);
+                void 0 !== ZZ && sZ.push(ZZ)
               }
-              const Nt = "currentCSSZoom" in xt ? xt.currentCSSZoom : 1,
-                gt = Math.round(parseFloat(getComputedStyle(xt).fontSize) * Nt * 10) / 10;
-              dt.push({
-                label: Wt(xt),
-                size: gt,
-                lines: tt,
-                within: St
+              const GZ = "currentCSSZoom" in IZ ? IZ.currentCSSZoom : 1,
+                pZ = Math.round(parseFloat(getComputedStyle(IZ).fontSize) * GZ * 10) / 10;
+              gZ.push({
+                label: qZ(IZ),
+                size: pZ,
+                lines: ZZ,
+                within: sZ
               })
             }
             return {
-              vw: rt,
-              vh: Bt,
-              targets: gt,
-              texts: dt,
-              underOverlay: Lt
+              vw: fZ,
+              vh: QZ,
+              targets: pZ,
+              texts: gZ,
+              underOverlay: yZ
             }
-          }(tt),
+          }(ZZ),
           {
-            vw: Ot,
-            vh: jt,
-            targets: Pt
-          } = Mt,
-          ct = "inGame" === kt.e.get("gameState") && !tt && Ot > jt,
-          bt = function(tt, rt) {
+            vw: AZ,
+            vh: WZ,
+            targets: SZ
+          } = vZ,
+          LZ = "inGame" === aZ.e.get("gameState") && !ZZ && AZ > WZ,
+          eZ = function(ZZ, fZ) {
             let {
-              vw: Bt,
-              vh: kt,
-              targets: St,
-              texts: Dt
-            } = tt;
-            const dt = [],
-              xt = (tt, rt, Bt, kt) => {
-                dt.push({
-                  rule: tt,
-                  severity: rt,
-                  label: Bt.label,
-                  id: Bt.id,
-                  detail: kt
+              vw: QZ,
+              vh: aZ,
+              targets: sZ,
+              texts: NZ
+            } = ZZ;
+            const gZ = [],
+              IZ = (ZZ, fZ, QZ, aZ) => {
+                gZ.push({
+                  rule: ZZ,
+                  severity: fZ,
+                  label: QZ.label,
+                  id: QZ.id,
+                  detail: aZ
                 })
               },
-              nt = gt(Bt, kt);
-            for (const gt of St) {
-              const tt = Math.min(gt.w, gt.h);
-              if ((gt.x < -1 || gt.y < -1 || gt.x + gt.w > Bt + 1 || gt.y + gt.h > kt + 1) && xt("off-screen", "error", gt, `${gt.w}\xd7${gt.h} at ${gt.x},${gt.y} runs off the ${Bt}\xd7${kt} screen`), null !== gt.coveredBy && xt("covered", "error", gt, `a tap on its centre lands on ${gt.coveredBy}`), tt < Nt.c.minTarget ? xt("too-small", gt.ancestors.length > 0 ? "warn" : "error", gt, `${gt.w}\xd7${gt.h}, under ${Nt.c.minTarget} px`) : gt.frequent && tt < Nt.c.minFrequent && xt("small-frequent", "warn", gt, `pressed constantly but ${gt.w}\xd7${gt.h}, under ${Nt.c.minFrequent} px`), rt && gt.frequent) {
-                const tt = gt.x + gt.w / 2,
-                  rt = gt.y + gt.h / 2,
-                  St = Math.min(Math.hypot(tt, kt - rt), Math.hypot(Bt - tt, kt - rt));
-                St > Nt.c.reachPx && xt("out-of-reach", "warn", gt, `centre ${Math.round(St)} px from the nearer thumb, beyond ${Nt.c.reachPx} px`)
+              CZ = pZ(QZ, aZ);
+            for (const pZ of sZ) {
+              const ZZ = Math.min(pZ.w, pZ.h);
+              if ((pZ.x < -1 || pZ.y < -1 || pZ.x + pZ.w > QZ + 1 || pZ.y + pZ.h > aZ + 1) && IZ("off-screen", "error", pZ, `${pZ.w}\xd7${pZ.h} at ${pZ.x},${pZ.y} runs off the ${QZ}\xd7${aZ} screen`), null !== pZ.coveredBy && IZ("covered", "error", pZ, `a tap on its centre lands on ${pZ.coveredBy}`), ZZ < GZ.b.minTarget ? IZ("too-small", pZ.ancestors.length > 0 ? "warn" : "error", pZ, `${pZ.w}\xd7${pZ.h}, under ${GZ.b.minTarget} px`) : pZ.frequent && ZZ < GZ.b.minFrequent && IZ("small-frequent", "warn", pZ, `pressed constantly but ${pZ.w}\xd7${pZ.h}, under ${GZ.b.minFrequent} px`), fZ && pZ.frequent) {
+                const ZZ = pZ.x + pZ.w / 2,
+                  fZ = pZ.y + pZ.h / 2,
+                  sZ = Math.min(Math.hypot(ZZ, aZ - fZ), Math.hypot(QZ - ZZ, aZ - fZ));
+                sZ > GZ.b.reachPx && IZ("out-of-reach", "warn", pZ, `centre ${Math.round(sZ)} px from the nearer thumb, beyond ${GZ.b.reachPx} px`)
               }
-              rt && Yt(gt, nt) > 0 && xt("in-play-area", "warn", gt, "in the middle of the screen, where players look and tap to play")
+              fZ && rZ(pZ, CZ) > 0 && IZ("in-play-area", "warn", pZ, "in the middle of the screen, where players look and tap to play")
             }
-            for (let gt = 0; gt < St.length; gt++)
-              for (let tt = gt + 1; tt < St.length; tt++) {
-                const rt = St[gt],
-                  Bt = St[tt];
-                if (rt.ancestors.includes(Bt.id) || Bt.ancestors.includes(rt.id)) continue;
-                const kt = Math.round(Lt(rt, Bt)),
-                  Dt = rt.parent === Bt.parent && (0 === kt || rt.w === Bt.w && rt.h === Bt.h);
-                Yt(rt, Bt) > 1 ? (xt("overlap", "error", rt, `overlaps ${Bt.label}: a tap there is ambiguous`), xt("overlap", "error", Bt, `overlaps ${rt.label}: a tap there is ambiguous`)) : !Dt && kt < Nt.c.minGap && (xt("crowded", "warn", rt, `${kt} px from ${Bt.label}, under ${Nt.c.minGap} px`), xt("crowded", "warn", Bt, `${kt} px from ${rt.label}, under ${Nt.c.minGap} px`))
+            for (let pZ = 0; pZ < sZ.length; pZ++)
+              for (let ZZ = pZ + 1; ZZ < sZ.length; ZZ++) {
+                const fZ = sZ[pZ],
+                  QZ = sZ[ZZ];
+                if (fZ.ancestors.includes(QZ.id) || QZ.ancestors.includes(fZ.id)) continue;
+                const aZ = Math.round(yZ(fZ, QZ)),
+                  NZ = fZ.parent === QZ.parent && (0 === aZ || fZ.w === QZ.w && fZ.h === QZ.h);
+                rZ(fZ, QZ) > 1 ? (IZ("overlap", "error", fZ, `overlaps ${QZ.label}: a tap there is ambiguous`), IZ("overlap", "error", QZ, `overlaps ${fZ.label}: a tap there is ambiguous`)) : !NZ && aZ < GZ.b.minGap && (IZ("crowded", "warn", fZ, `${aZ} px from ${QZ.label}, under ${GZ.b.minGap} px`), IZ("crowded", "warn", QZ, `${aZ} px from ${fZ.label}, under ${GZ.b.minGap} px`))
               }
-            for (const gt of Dt) {
-              gt.size < Nt.c.minText && dt.push({
+            for (const pZ of NZ) {
+              pZ.size < GZ.b.minText && gZ.push({
                 rule: "small-text",
                 severity: "warn",
-                label: gt.label,
+                label: pZ.label,
                 id: null,
-                detail: `${gt.size} px text, under ${Nt.c.minText} px`
+                detail: `${pZ.size} px text, under ${GZ.b.minText} px`
               });
-              for (const tt of St) {
-                const rt = gt.lines.some((rt => Yt(rt, tt) > 1));
-                !gt.within.includes(tt.id) && rt && xt("text-over-target", "warn", tt, `${gt.label} lies over it: a tap there may miss, and the text hides the control`)
+              for (const ZZ of sZ) {
+                const fZ = pZ.lines.some((fZ => rZ(fZ, ZZ) > 1));
+                !pZ.within.includes(ZZ.id) && fZ && IZ("text-over-target", "warn", ZZ, `${pZ.label} lies over it: a tap there may miss, and the text hides the control`)
               }
             }
-            return dt
-          }(Mt, ct);
-        let mt = `<svg width="${Ot}" height="${jt}" style="position:absolute;inset:0">`;
-        if (ct) {
-          for (const rt of [0, Ot]) mt += `<circle cx="${rt}" cy="${jt}" r="${Nt.c.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
-          const tt = gt(Ot, jt);
-          mt += `<rect x="${tt.x}" y="${tt.y}" width="${tt.w}" height="${tt.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
+            return gZ
+          }(vZ, LZ);
+        let MZ = `<svg width="${AZ}" height="${WZ}" style="position:absolute;inset:0">`;
+        if (LZ) {
+          for (const fZ of [0, AZ]) MZ += `<circle cx="${fZ}" cy="${WZ}" r="${GZ.b.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
+          const ZZ = pZ(AZ, WZ);
+          MZ += `<rect x="${ZZ.x}" y="${ZZ.y}" width="${ZZ.w}" height="${ZZ.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
         }
-        rt.innerHTML = `${mt}</svg>`;
-        for (const Bt of Pt) {
-          const tt = ht[Dt(Bt.id, bt)],
-            kt = document.createElement("div");
-          kt.style.cssText = `position:absolute;left:${Bt.x}px;top:${Bt.y}px;width:${Bt.w}px;height:${Bt.h}px;box-sizing:border-box;border:2px solid ${tt}`;
-          const St = document.createElement("span");
-          St.textContent = `${Bt.w}\xd7${Bt.h}`, St.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${tt};color:#000`, kt.append(St), rt.append(kt)
+        fZ.innerHTML = `${MZ}</svg>`;
+        for (const QZ of SZ) {
+          const ZZ = bZ[NZ(QZ.id, eZ)],
+            aZ = document.createElement("div");
+          aZ.style.cssText = `position:absolute;left:${QZ.x}px;top:${QZ.y}px;width:${QZ.w}px;height:${QZ.h}px;box-sizing:border-box;border:2px solid ${ZZ}`;
+          const sZ = document.createElement("span");
+          sZ.textContent = `${QZ.w}\xd7${QZ.h}`, sZ.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${ZZ};color:#000`, aZ.append(sZ), fZ.append(aZ)
         }
-        const yt = bt.filter((tt => "error" === tt.severity)),
-          Ft = bt.filter((tt => "warn" === tt.severity)),
-          pt = Pt.map((tt => Math.min(tt.w, tt.h))),
-          st = `touch audit ${Ot}\xd7${jt}${ct?", game HUD":""}: ${Pt.length} targets${pt.length>0?`, smallest ${Math.min(...pt)} px`:""}, ${yt.length} errors, ${Ft.length} warnings`;
-        Bt.textContent = [st, ...[...yt, ...Ft].map((tt => `${tt.severity} ${tt.rule}: ${tt.label}: ${tt.detail}`)), ...Mt.underOverlay.map((tt => `left out: ${tt}`)), "targets:", ...Pt.map((tt => `${tt.label} ${tt.w}\xd7${tt.h} at ${tt.x},${tt.y}${tt.frequent?" (frequent)":""}`))].join("\n"), st !== dt && (dt = st, (0, wt.l)("touch", st))
+        const XZ = eZ.filter((ZZ => "error" === ZZ.severity)),
+          dZ = eZ.filter((ZZ => "warn" === ZZ.severity)),
+          EZ = SZ.map((ZZ => Math.min(ZZ.w, ZZ.h))),
+          tZ = `touch audit ${AZ}\xd7${WZ}${LZ?", game HUD":""}: ${SZ.length} targets${EZ.length>0?`, smallest ${Math.min(...EZ)} px`:""}, ${XZ.length} errors, ${dZ.length} warnings`;
+        QZ.textContent = [tZ, ...[...XZ, ...dZ].map((ZZ => `${ZZ.severity} ${ZZ.rule}: ${ZZ.label}: ${ZZ.detail}`)), ...vZ.underOverlay.map((ZZ => `left out: ${ZZ}`)), "targets:", ...SZ.map((ZZ => `${ZZ.label} ${ZZ.w}\xd7${ZZ.h} at ${ZZ.x},${ZZ.y}${ZZ.frequent?" (frequent)":""}`))].join("\n"), tZ !== gZ && (gZ = tZ, (0, cZ.i)("touch", tZ))
       };
-      Ot(), setInterval(Ot, 2e3)
+      AZ(), setInterval(AZ, 2e3)
     }
   },
-  7846: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => kt
+  8147: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => aZ
     });
-    const kt = {
+    const aZ = {
       minTarget: 44,
       minFrequent: 60,
       minGap: 8,
@@ -307,4 +307,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

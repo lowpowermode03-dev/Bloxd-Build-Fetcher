@@ -1,236 +1,236 @@
 export const id = 106;
-export const ids = [106, 283, 284];
+export const ids = [106, 284, 285];
 export const modules = {
-  39343: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => Yt,
-      e: () => gt,
-      h: () => Lt,
-      i: () => Nt
+  39800: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => rZ,
+      g: () => pZ,
+      i: () => yZ,
+      j: () => GZ
     });
-    var kt = Bt(155),
-      St = Bt(39348);
+    var aZ = QZ(167),
+      sZ = QZ(39803);
 
-    function Nt(tt) {
-      return Object.entries(tt).sort(((tt, rt) => rt[1] - tt[1]))
+    function GZ(ZZ) {
+      return Object.entries(ZZ).sort(((ZZ, fZ) => fZ[1] - ZZ[1]))
     }
 
-    function gt(tt, rt) {
-      var Bt, kt;
-      return null !== (Bt = null === rt || void 0 === rt || null === (kt = rt[tt]) || void 0 === kt ? void 0 : kt.icon) && void 0 !== Bt ? Bt : `${tt} Enchantment`
+    function pZ(ZZ, fZ) {
+      var QZ, aZ;
+      return null !== (QZ = null === fZ || void 0 === fZ || null === (aZ = fZ[ZZ]) || void 0 === aZ ? void 0 : aZ.icon) && void 0 !== QZ ? QZ : `${ZZ} Enchantment`
     }
 
-    function Lt(tt, rt) {
-      var Bt;
-      return `${tt}\xa0${null!==(Bt=(0,kt.B)(rt))&&void 0!==Bt?Bt:rt}`
+    function yZ(ZZ, fZ) {
+      var QZ;
+      return `${ZZ}\xa0${null!==(QZ=(0,aZ.E)(fZ))&&void 0!==QZ?QZ:fZ}`
     }
 
-    function Yt(tt, rt, Bt) {
-      const Yt = Nt(rt),
-        Dt = (0, kt.hb)(tt);
-      Dt.push(tt ? "\n\n" : "\n");
-      for (const [kt, St] of Yt) Dt.push({
-        icon: gt(kt, Bt),
+    function rZ(ZZ, fZ, QZ) {
+      const rZ = GZ(fZ),
+        NZ = (0, aZ.qb)(ZZ);
+      NZ.push(ZZ ? "\n\n" : "\n");
+      for (const [aZ, sZ] of rZ) NZ.push({
+        icon: pZ(aZ, QZ),
         style: {
           fontSize: "1.5rem"
         }
-      }), Dt.push({
-        str: `${Lt(kt,St)}\n`
+      }), NZ.push({
+        str: `${yZ(aZ,sZ)}\n`
       });
-      Dt.push({
+      NZ.push({
         str: "\n"
       });
-      for (const [kt, Nt] of Yt) {
-        var dt, xt;
-        const tt = gt(kt, Bt),
-          rt = null !== (dt = null === Bt || void 0 === Bt || null === (xt = Bt[kt]) || void 0 === xt ? void 0 : xt.description) && void 0 !== dt ? dt : (0, St.f)(kt);
-        Dt.push({
-          icon: tt,
+      for (const [aZ, GZ] of rZ) {
+        var gZ, IZ;
+        const ZZ = pZ(aZ, QZ),
+          fZ = null !== (gZ = null === QZ || void 0 === QZ || null === (IZ = QZ[aZ]) || void 0 === IZ ? void 0 : IZ.description) && void 0 !== gZ ? gZ : (0, sZ.g)(aZ);
+        NZ.push({
+          icon: ZZ,
           style: {
             fontSize: "1.25rem",
             opacity: .75
           }
-        }), Dt.push({
-          str: rt,
+        }), NZ.push({
+          str: fZ,
           style: {
             fontSize: "0.8em",
             fontWeight: "normal",
             opacity: .75
           }
-        }), Dt.push({
+        }), NZ.push({
           str: "\n"
         })
       }
-      return Dt
+      return NZ
     }
   },
-  39402: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => it,
-      e: () => xt,
-      f: () => nt,
-      i: () => dt,
-      m: () => ft,
-      q: () => Mt,
-      s: () => Ut,
-      v: () => Wt,
-      y: () => Kt
+  39868: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      A: () => hZ,
+      b: () => uZ,
+      f: () => IZ,
+      j: () => CZ,
+      m: () => gZ,
+      n: () => zZ,
+      p: () => vZ,
+      s: () => KZ,
+      w: () => qZ
     });
-    var kt = Bt(461),
-      St = Bt(799),
-      Nt = Bt(3240),
-      gt = Bt(5133),
-      Lt = Bt(39409),
-      Yt = Bt(6592);
-    const Dt = 420,
-      dt = 200,
-      xt = .146,
-      nt = 16;
+    var aZ = QZ(461),
+      sZ = QZ(764),
+      GZ = QZ(3348),
+      pZ = QZ(5389),
+      yZ = QZ(39872),
+      rZ = QZ(6883);
+    const NZ = 420,
+      gZ = 200,
+      IZ = .146,
+      CZ = 16;
 
-    function Ut(tt, rt) {
-      const Bt = (tt - 2 * nt) / Yt.e,
-        kt = Math.floor(Math.min(rt, Dt, Bt));
-      return kt >= dt ? kt : 0
+    function KZ(ZZ, fZ) {
+      const QZ = (ZZ - 2 * CZ) / rZ.d,
+        aZ = Math.floor(Math.min(fZ, NZ, QZ));
+      return aZ >= gZ ? aZ : 0
     }
 
-    function Mt(tt, rt) {
-      const Bt = tt.slice(-kt.c.length),
-        St = new Uint32Array(kt.c.length);
-      for (let gt = 0; gt < kt.c.length; gt++) {
-        var Nt;
-        const tt = null !== (Nt = Bt[gt]) && void 0 !== Nt ? Nt : null,
-          kt = null === tt ? void 0 : rt(tt.name);
-        void 0 !== kt && (St[gt] = kt | Zt(tt) << 16)
+    function vZ(ZZ, fZ) {
+      const QZ = ZZ.slice(-aZ.b.length),
+        sZ = new Uint32Array(aZ.b.length);
+      for (let pZ = 0; pZ < aZ.b.length; pZ++) {
+        var GZ;
+        const ZZ = null !== (GZ = QZ[pZ]) && void 0 !== GZ ? GZ : null,
+          aZ = null === ZZ ? void 0 : fZ(ZZ.name);
+        void 0 !== aZ && (sZ[pZ] = aZ | oZ(ZZ) << 16)
       }
-      return St
+      return sZ
     }
-    const it = 15;
+    const uZ = 15;
 
-    function Wt(tt, rt, Bt) {
-      return Bt || !tt && !rt ? "still" : tt && rt ? "glint_animated" : tt ? "glint" : "animated"
-    }
-
-    function ft(tt) {
-      return tt.some((tt => tt >>> 16 > 0))
+    function qZ(ZZ, fZ, QZ) {
+      return QZ || !ZZ && !fZ ? "still" : ZZ && fZ ? "glint_animated" : ZZ ? "glint" : "animated"
     }
 
-    function Kt(tt) {
-      const rt = void 0 !== tt.pet && null !== (0, Lt.j)(tt.pet),
-        Bt = void 0 !== tt.aura && null !== (0, Lt.g)(tt.aura);
-      return !(!rt && !Bt) || St.s.some((rt => {
-        var Bt, kt;
-        const St = tt[rt],
-          Lt = void 0 === St || null === (Bt = (0, Nt.j)(rt, St)) || void 0 === Bt ? void 0 : Bt.attachments;
-        return null !== (kt = null === Lt || void 0 === Lt ? void 0 : Lt.some((tt => {
-          var rt;
-          return void 0 !== tt.animation || void 0 !== (0, gt.c)(null !== (rt = tt.texture) && void 0 !== rt ? rt : tt.modelGlb)
-        }))) && void 0 !== kt && kt
+    function zZ(ZZ) {
+      return ZZ.some((ZZ => ZZ >>> 16 > 0))
+    }
+
+    function hZ(ZZ) {
+      const fZ = void 0 !== ZZ.pet && null !== (0, yZ.i)(ZZ.pet),
+        QZ = void 0 !== ZZ.aura && null !== (0, yZ.f)(ZZ.aura);
+      return !(!fZ && !QZ) || sZ.p.some((fZ => {
+        var QZ, aZ;
+        const sZ = ZZ[fZ],
+          yZ = void 0 === sZ || null === (QZ = (0, GZ.i)(fZ, sZ)) || void 0 === QZ ? void 0 : QZ.attachments;
+        return null !== (aZ = null === yZ || void 0 === yZ ? void 0 : yZ.some((ZZ => {
+          var fZ;
+          return void 0 !== ZZ.animation || void 0 !== (0, pZ.c)(null !== (fZ = ZZ.texture) && void 0 !== fZ ? fZ : ZZ.modelGlb)
+        }))) && void 0 !== aZ && aZ
       }))
     }
 
-    function Zt(tt) {
-      var rt, Bt;
-      const kt = null === tt || void 0 === tt || null === (rt = tt.attributes) || void 0 === rt || null === (Bt = rt.customAttributes) || void 0 === Bt ? void 0 : Bt.enchantmentTier,
-        St = "string" === typeof kt ? /^Tier ([1-5])$/.exec(kt) : null;
-      return null === St ? 0 : Number(St[1])
+    function oZ(ZZ) {
+      var fZ, QZ;
+      const aZ = null === ZZ || void 0 === ZZ || null === (fZ = ZZ.attributes) || void 0 === fZ || null === (QZ = fZ.customAttributes) || void 0 === QZ ? void 0 : QZ.enchantmentTier,
+        sZ = "string" === typeof aZ ? /^Tier ([1-5])$/.exec(aZ) : null;
+      return null === sZ ? 0 : Number(sZ[1])
     }
   },
-  39354: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      A: () => Ut,
-      C: () => Wt,
-      c: () => Mt,
-      f: () => ht,
-      j: () => Qt,
-      n: () => xt,
-      q: () => nt,
-      t: () => wt,
-      u: () => it,
-      w: () => ft,
-      x: () => Xt
+  39809: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => vZ,
+      d: () => bZ,
+      h: () => JZ,
+      l: () => IZ,
+      m: () => CZ,
+      n: () => cZ,
+      p: () => uZ,
+      r: () => zZ,
+      s: () => nZ,
+      v: () => KZ,
+      x: () => qZ
     });
-    var kt = Bt(461),
-      St = Bt(471),
-      Nt = Bt(467),
-      gt = Bt(155),
-      Lt = Bt(3840),
-      Yt = Bt(39358),
-      Dt = Bt(5331),
-      dt = Bt(39343);
+    var aZ = QZ(461),
+      sZ = QZ(481),
+      GZ = QZ(472),
+      pZ = QZ(167),
+      yZ = QZ(3974),
+      rZ = QZ(39818),
+      NZ = QZ(5046),
+      gZ = QZ(39800);
 
-    function xt(tt, rt) {
-      var Bt;
+    function IZ(ZZ, fZ) {
+      var QZ;
       let {
-        player: kt,
-        chestOrCreative: St
-      } = tt;
-      var Nt;
-      return rt < kt.length ? null !== (Nt = kt[rt]) && void 0 !== Nt ? Nt : null : null !== (Bt = St[rt - kt.length]) && void 0 !== Bt ? Bt : null
+        player: aZ,
+        chestOrCreative: sZ
+      } = ZZ;
+      var GZ;
+      return fZ < aZ.length ? null !== (GZ = aZ[fZ]) && void 0 !== GZ ? GZ : null : null !== (QZ = sZ[fZ - aZ.length]) && void 0 !== QZ ? QZ : null
     }
 
-    function nt(tt, rt) {
-      return tt.creative && !tt.chest && rt >= tt.player.length
+    function CZ(ZZ, fZ) {
+      return ZZ.creative && !ZZ.chest && fZ >= ZZ.player.length
     }
 
-    function Ut(tt, rt) {
-      var Bt, St;
-      const Nt = tt.player.length;
-      if (rt >= Nt || !tt.chest) return [0, Nt - kt.c.length];
-      const [gt, Lt] = null !== (Bt = null === (St = (0, Yt.b)(tt.chest.type)) || void 0 === St ? void 0 : St.quickMoveRange) && void 0 !== Bt ? Bt : [0, tt.chest.numSlots];
-      return [Nt + gt, Nt + Lt]
+    function KZ(ZZ, fZ) {
+      var QZ, sZ;
+      const GZ = ZZ.player.length;
+      if (fZ >= GZ || !ZZ.chest) return [0, GZ - aZ.b.length];
+      const [pZ, yZ] = null !== (QZ = null === (sZ = (0, rZ.c)(ZZ.chest.type)) || void 0 === sZ ? void 0 : sZ.quickMoveRange) && void 0 !== QZ ? QZ : [0, ZZ.chest.numSlots];
+      return [GZ + pZ, GZ + yZ]
     }
 
-    function Mt(tt) {
-      var rt;
-      return null !== (rt = tt.amount) && void 0 !== rt ? rt : 0
+    function vZ(ZZ) {
+      var fZ;
+      return null !== (fZ = ZZ.amount) && void 0 !== fZ ? fZ : 0
     }
 
-    function it(tt) {
-      return 0 === tt.button || void 0 === tt.button
+    function uZ(ZZ) {
+      return 0 === ZZ.button || void 0 === ZZ.button
     }
 
-    function Wt(tt) {
-      return !!tt.shiftKey
+    function qZ(ZZ) {
+      return !!ZZ.shiftKey
     }
 
-    function ft(tt) {
-      return "touches" in tt || "touch" === tt.pointerType || "pen" === tt.pointerType
+    function zZ(ZZ) {
+      return "touches" in ZZ || "touch" === ZZ.pointerType || "pen" === ZZ.pointerType
     }
-    const Kt = new Set,
-      Zt = 50;
+    const hZ = new Set,
+      oZ = 50;
 
-    function Xt(tt, rt) {
-      var Bt;
-      const kt = null === (Bt = tt[rt]) || void 0 === Bt ? void 0 : Bt.displayName;
-      return (0, Nt.D)(kt) ? "string" !== typeof rt ? "" : (!Kt.has(rt) && Kt.size < Zt && (Kt.add(rt), console.warn(`No item called "${rt}", so its hover shows the name as given`)), rt) : kt
+    function nZ(ZZ, fZ) {
+      var QZ;
+      const aZ = null === (QZ = ZZ[fZ]) || void 0 === QZ ? void 0 : QZ.displayName;
+      return (0, GZ.I)(aZ) ? "string" !== typeof fZ ? "" : (!hZ.has(fZ) && hZ.size < oZ && (hZ.add(fZ), console.warn(`No item called "${fZ}", so its hover shows the name as given`)), fZ) : aZ
     }
 
-    function Qt(tt, rt, Bt) {
-      var kt, Yt, xt, nt, Ut, Mt, it, Wt, ft, Kt, Zt, Qt, wt, ht;
-      const Ot = tt.attributes,
-        jt = null !== (kt = null === (Yt = rt[tt.name]) || void 0 === Yt ? void 0 : Yt.rootName) && void 0 !== kt ? kt : tt.name,
-        Pt = null !== (xt = null !== (nt = Ot.customDisplayName) && void 0 !== nt ? nt : null === (Ut = rt[tt.name]) || void 0 === Ut ? void 0 : Ut.displayName) && void 0 !== xt ? xt : Xt(rt, jt);
-      let ct = Pt;
-      const bt = null === (Mt = Ot.customAttributes) || void 0 === Mt ? void 0 : Mt.enchantmentTier;
-      bt && (ct = (0, gt.hb)(Pt, {
-        colour: gt.Z[bt]
+    function JZ(ZZ, fZ, QZ) {
+      var aZ, rZ, IZ, CZ, KZ, vZ, uZ, qZ, zZ, hZ, oZ, JZ, cZ, bZ;
+      const AZ = ZZ.attributes,
+        WZ = null !== (aZ = null === (rZ = fZ[ZZ.name]) || void 0 === rZ ? void 0 : rZ.rootName) && void 0 !== aZ ? aZ : ZZ.name,
+        SZ = null !== (IZ = null !== (CZ = AZ.customDisplayName) && void 0 !== CZ ? CZ : null === (KZ = fZ[ZZ.name]) || void 0 === KZ ? void 0 : KZ.displayName) && void 0 !== IZ ? IZ : nZ(fZ, WZ);
+      let LZ = SZ;
+      const eZ = null === (vZ = AZ.customAttributes) || void 0 === vZ ? void 0 : vZ.enchantmentTier;
+      eZ && (LZ = (0, pZ.qb)(SZ, {
+        colour: pZ.ib[eZ]
       }));
-      const mt = null !== (it = null !== (Wt = null !== (ft = function(tt, rt) {
-        var Bt;
-        if (void 0 === tt || null !== (Bt = rt.customAttributes) && void 0 !== Bt && Bt.author) return tt;
-        const kt = (0, St.Lc)(tt);
-        return kt.every((tt => "string" === typeof tt)) ? tt : kt.map((tt => "string" === typeof tt ? tt : {
-          icon: tt.icon,
+      const MZ = null !== (uZ = null !== (qZ = null !== (zZ = function(ZZ, fZ) {
+        var QZ;
+        if (void 0 === ZZ || null !== (QZ = fZ.customAttributes) && void 0 !== QZ && QZ.author) return ZZ;
+        const aZ = (0, sZ.Bc)(ZZ);
+        return aZ.every((ZZ => "string" === typeof ZZ)) ? ZZ : aZ.map((ZZ => "string" === typeof ZZ ? ZZ : {
+          icon: ZZ.icon,
           style: {
             fontSize: "1.5em"
           }
         }))
-      }(Ot.customDescription, Ot)) && void 0 !== ft ? ft : null === (Kt = rt[tt.name]) || void 0 === Kt ? void 0 : Kt.description) && void 0 !== Wt ? Wt : null === (Zt = rt[jt]) || void 0 === Zt ? void 0 : Zt.description) && void 0 !== it ? it : "";
-      let yt = mt;
-      if (null !== (Qt = Ot.customAttributes) && void 0 !== Qt && Qt.enchantments) yt = (0, dt.b)(mt, Ot.customAttributes.enchantments, Ot.customAttributes.enchantmentData);
-      else if (Bt[jt]) yt = (0, gt.hb)(mt), yt.push({
+      }(AZ.customDescription, AZ)) && void 0 !== zZ ? zZ : null === (hZ = fZ[ZZ.name]) || void 0 === hZ ? void 0 : hZ.description) && void 0 !== qZ ? qZ : null === (oZ = fZ[WZ]) || void 0 === oZ ? void 0 : oZ.description) && void 0 !== uZ ? uZ : "";
+      let XZ = MZ;
+      if (null !== (JZ = AZ.customAttributes) && void 0 !== JZ && JZ.enchantments) XZ = (0, gZ.e)(MZ, AZ.customAttributes.enchantments, AZ.customAttributes.enchantmentData);
+      else if (QZ[WZ]) XZ = (0, pZ.qb)(MZ), XZ.push({
         str: "\n"
-      }), yt.push({
+      }), XZ.push({
         str: "Enchantable",
         style: {
           fontSize: "0.8em",
@@ -238,1081 +238,1081 @@ export const modules = {
           opacity: .75
         }
       });
-      else if (null !== (wt = Ot.customAttributes) && void 0 !== wt && wt.mobSettings) {
-        var Ft, pt;
-        const tt = Ot.customAttributes.mobSettings;
-        var st, Ct;
-        if (yt = [], (0, Nt.D)(Ot.customAttributes.health) || (yt.push({
+      else if (null !== (cZ = AZ.customAttributes) && void 0 !== cZ && cZ.mobSettings) {
+        var dZ, EZ;
+        const ZZ = AZ.customAttributes.mobSettings;
+        var tZ, iZ;
+        if (XZ = [], (0, GZ.I)(AZ.customAttributes.health) || (XZ.push({
             str: "\n"
-          }), yt.push({
+          }), XZ.push({
             icon: "Health",
             style: {
               fontSize: "1.5em"
             }
-          }), yt.push({
+          }), XZ.push({
             str: " "
-          }), yt.push({
-            str: Ot.customAttributes.health.toString()
-          }), (0, Nt.D)(tt.maxHealth) || (yt.push({
+          }), XZ.push({
+            str: AZ.customAttributes.health.toString()
+          }), (0, GZ.I)(ZZ.maxHealth) || (XZ.push({
             str: "/"
-          }), yt.push({
-            str: tt.maxHealth.toString()
-          }))), !(0, Nt.D)(tt.attackDamage) && tt.attackDamage > 0 && (yt.push({
+          }), XZ.push({
+            str: ZZ.maxHealth.toString()
+          }))), !(0, GZ.I)(ZZ.attackDamage) && ZZ.attackDamage > 0 && (XZ.push({
             str: "\n"
-          }), yt.push({
+          }), XZ.push({
             icon: "Iron Sword",
             style: {
               fontSize: "1.5em"
             }
-          }), yt.push({
+          }), XZ.push({
             str: " "
-          }), yt.push({
-            str: tt.attackDamage.toString()
-          })), !(0, Nt.D)(tt.secondaryAttackDamage) && tt.secondaryAttackDamage > 0 && (yt.push({
+          }), XZ.push({
+            str: ZZ.attackDamage.toString()
+          })), !(0, GZ.I)(ZZ.secondaryAttackDamage) && ZZ.secondaryAttackDamage > 0 && (XZ.push({
             str: "\n"
-          }), yt.push({
+          }), XZ.push({
             icon: "Stone Crossbow",
             style: {
               fontSize: "1.5em"
             }
-          }), yt.push({
+          }), XZ.push({
             str: " "
-          }), yt.push({
-            str: tt.secondaryAttackDamage.toString()
-          })), (0, Nt.D)(tt.baseRunningSpeed) || (yt.push({
+          }), XZ.push({
+            str: ZZ.secondaryAttackDamage.toString()
+          })), (0, GZ.I)(ZZ.baseRunningSpeed) || (XZ.push({
             str: "\n"
-          }), yt.push({
+          }), XZ.push({
             icon: "Speed",
             style: {
               fontSize: "1.5em"
             }
-          }), yt.push({
+          }), XZ.push({
             str: " "
-          }), yt.push({
-            str: tt.baseRunningSpeed.toFixed(2)
-          })), "Saddled" === tt.metaInfo) yt.push({
+          }), XZ.push({
+            str: ZZ.baseRunningSpeed.toFixed(2)
+          })), "Saddled" === ZZ.metaInfo) XZ.push({
           str: "\n"
-        }), yt.push({
+        }), XZ.push({
           str: {
             translationKey: "general:has"
           }
-        }), yt.push({
+        }), XZ.push({
           str: " "
-        }), yt.push({
-          icon: null !== (st = null === (Ct = tt.tameInfo) || void 0 === Ct ? void 0 : Ct.saddleItemName) && void 0 !== st ? st : "Saddle",
+        }), XZ.push({
+          icon: null !== (tZ = null === (iZ = ZZ.tameInfo) || void 0 === iZ ? void 0 : iZ.saddleItemName) && void 0 !== tZ ? tZ : "Saddle",
           style: {
             fontSize: "1.5em"
           }
         });
-        if (yt.push({
+        if (XZ.push({
             str: "\n"
-          }), yt.push({
+          }), XZ.push({
             str: "\n"
-          }), tt.petInfo && null !== (Ft = tt.tameInfo) && void 0 !== Ft && Ft.supportsFriendship) {
-          const rt = Lt.b.getIconsFromFriendshipPoints(tt.petInfo.friendshipPoints);
-          for (const tt of rt) yt.push({
-            icon: tt,
+          }), ZZ.petInfo && null !== (dZ = ZZ.tameInfo) && void 0 !== dZ && dZ.supportsFriendship) {
+          const fZ = yZ.c.getIconsFromFriendshipPoints(ZZ.petInfo.friendshipPoints);
+          for (const ZZ of fZ) XZ.push({
+            icon: ZZ,
             style: {
               fontSize: "1.5em"
             }
           });
-          yt.push({
+          XZ.push({
             str: "\n"
           });
-          const Bt = Lt.b.getMobHungerLevel(tt.petInfo.lastFedAt, (0, Dt.w)());
-          for (const tt of Lt.b.hungerLevelIcons[Bt]) yt.push({
-            icon: tt,
+          const QZ = yZ.c.getMobHungerLevel(ZZ.petInfo.lastFedAt, (0, NZ.x)());
+          for (const ZZ of yZ.c.hungerLevelIcons[QZ]) XZ.push({
+            icon: ZZ,
             style: {
               fontSize: "1.5em"
             }
           });
-          yt.push({
+          XZ.push({
             str: " "
-          }), yt.push({
-            str: Lt.b.hungerLevelTranslations[Bt],
+          }), XZ.push({
+            str: yZ.c.hungerLevelTranslations[QZ],
             style: {
               fontWeight: "bolder"
             }
           })
         }
-        if (tt.tameInfo && null !== (pt = tt.tameInfo) && void 0 !== pt && pt.supportsFriendship) {
-          var Vt, Tt;
-          let rt = null !== (Vt = tt.tameInfo.likedFoods) && void 0 !== Vt ? Vt : [];
-          yt.push({
+        if (ZZ.tameInfo && null !== (EZ = ZZ.tameInfo) && void 0 !== EZ && EZ.supportsFriendship) {
+          var HZ, PZ;
+          let fZ = null !== (HZ = ZZ.tameInfo.likedFoods) && void 0 !== HZ ? HZ : [];
+          XZ.push({
             str: "\n"
-          }), yt.push({
+          }), XZ.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Lt.b.feedTextColours[Lt.b.MobFoodType.Superliked]
+              color: yZ.c.feedTextColours[yZ.c.MobFoodType.Superliked]
             }
-          }), yt.push({
+          }), XZ.push({
             str: " "
-          }), null !== (Tt = tt.petInfo) && void 0 !== Tt && Tt.superlikedFoodKnown ? (yt.push({
-            icon: tt.petInfo.superlikedFood,
+          }), null !== (PZ = ZZ.petInfo) && void 0 !== PZ && PZ.superlikedFoodKnown ? (XZ.push({
+            icon: ZZ.petInfo.superlikedFood,
             style: {
               fontSize: "1.5em"
             }
-          }), rt = rt.filter((rt => rt !== tt.petInfo.superlikedFood))) : yt.push({
+          }), fZ = fZ.filter((fZ => fZ !== ZZ.petInfo.superlikedFood))) : XZ.push({
             icon: "Question Mark",
             style: {
               fontSize: "1.5em"
             }
-          }), yt.push({
+          }), XZ.push({
             str: "\n"
-          }), yt.push({
+          }), XZ.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Lt.b.feedTextColours[Lt.b.MobFoodType.Liked]
+              color: yZ.c.feedTextColours[yZ.c.MobFoodType.Liked]
             }
-          }), yt.push({
+          }), XZ.push({
             str: " "
           });
-          for (const tt of rt) yt.push({
-            icon: tt,
+          for (const ZZ of fZ) XZ.push({
+            icon: ZZ,
             style: {
               fontSize: "1.5em"
             }
           });
-          yt.push({
+          XZ.push({
             str: "\n"
-          }), yt.push({
+          }), XZ.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Lt.b.feedTextColours[Lt.b.MobFoodType.Neutral]
+              color: yZ.c.feedTextColours[yZ.c.MobFoodType.Neutral]
             }
-          }), yt.push({
+          }), XZ.push({
             str: " "
           });
-          for (const Bt of null !== (ut = tt.tameInfo.neutralFoods) && void 0 !== ut ? ut : []) {
-            var ut;
-            yt.push({
-              icon: Bt,
+          for (const QZ of null !== (UZ = ZZ.tameInfo.neutralFoods) && void 0 !== UZ ? UZ : []) {
+            var UZ;
+            XZ.push({
+              icon: QZ,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
-          yt.push({
+          XZ.push({
             str: "\n"
-          }), yt.push({
+          }), XZ.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Lt.b.feedTextColours[Lt.b.MobFoodType.Disliked]
+              color: yZ.c.feedTextColours[yZ.c.MobFoodType.Disliked]
             }
-          }), yt.push({
+          }), XZ.push({
             str: " "
           });
-          for (const Bt of null !== (Jt = tt.tameInfo.dislikedFoods) && void 0 !== Jt ? Jt : []) {
-            var Jt;
-            yt.push({
-              icon: Bt,
+          for (const QZ of null !== (kZ = ZZ.tameInfo.dislikedFoods) && void 0 !== kZ ? kZ : []) {
+            var kZ;
+            XZ.push({
+              icon: QZ,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
         }
-        yt.length > 0 ? (yt.shift(), yt.unshift(...(0, gt.hb)(mt))) : yt = (0, gt.hb)(mt)
+        XZ.length > 0 ? (XZ.shift(), XZ.unshift(...(0, pZ.qb)(MZ))) : XZ = (0, pZ.qb)(MZ)
       }
       return {
-        name: ct,
-        desc: yt,
-        fontStyle: null !== (ht = Ot.customAttributes) && void 0 !== ht && ht.author ? "italic" : "normal"
+        name: LZ,
+        desc: XZ,
+        fontStyle: null !== (bZ = AZ.customAttributes) && void 0 !== bZ && bZ.author ? "italic" : "normal"
       }
     }
 
-    function wt(tt, rt, Bt, kt) {
-      const St = xt(tt, Bt),
-        Nt = xt(tt, kt);
-      if (!St) return !1;
-      const gt = rt[St.name].armourReduction,
-        Lt = rt[Nt.name].armourReduction;
-      if (Lt === gt) {
-        var Yt, Dt, dt, nt;
-        const tt = null !== (Yt = null === (Dt = St.attributes.customAttributes) || void 0 === Dt ? void 0 : Dt.enchantmentTier) && void 0 !== Yt ? Yt : "Tier 0",
-          rt = null !== (dt = null === (nt = Nt.attributes.customAttributes) || void 0 === nt ? void 0 : nt.enchantmentTier) && void 0 !== dt ? dt : "Tier 0";
-        return parseInt(tt.replace("Tier ", "")) >= parseInt(rt.replace("Tier ", ""))
+    function cZ(ZZ, fZ, QZ, aZ) {
+      const sZ = IZ(ZZ, QZ),
+        GZ = IZ(ZZ, aZ);
+      if (!sZ) return !1;
+      const pZ = fZ[sZ.name].armourReduction,
+        yZ = fZ[GZ.name].armourReduction;
+      if (yZ === pZ) {
+        var rZ, NZ, gZ, CZ;
+        const ZZ = null !== (rZ = null === (NZ = sZ.attributes.customAttributes) || void 0 === NZ ? void 0 : NZ.enchantmentTier) && void 0 !== rZ ? rZ : "Tier 0",
+          fZ = null !== (gZ = null === (CZ = GZ.attributes.customAttributes) || void 0 === CZ ? void 0 : CZ.enchantmentTier) && void 0 !== gZ ? gZ : "Tier 0";
+        return parseInt(ZZ.replace("Tier ", "")) >= parseInt(fZ.replace("Tier ", ""))
       }
-      return gt > Lt
+      return pZ > yZ
     }
 
-    function ht(tt) {
-      let rt;
-      if ("number" === typeof tt) {
-        const Bt = document.querySelector(`[data-inven-idx="${tt}"]`);
-        if (!Bt) return null;
-        rt = Bt.getBoundingClientRect()
-      } else rt = tt.getBoundingClientRect();
+    function bZ(ZZ) {
+      let fZ;
+      if ("number" === typeof ZZ) {
+        const QZ = document.querySelector(`[data-inven-idx="${ZZ}"]`);
+        if (!QZ) return null;
+        fZ = QZ.getBoundingClientRect()
+      } else fZ = ZZ.getBoundingClientRect();
       return {
-        x: rt.left + rt.width / 2,
-        y: rt.top + rt.height / 2
+        x: fZ.left + fZ.width / 2,
+        y: fZ.top + fZ.height / 2
       }
     }
   },
-  39230: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => Ut,
-      h: () => Mt,
-      k: () => it
+  39692: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => KZ,
+      f: () => vZ,
+      i: () => uZ
     });
-    var kt = Bt(1540),
-      St = Bt(69),
-      Nt = Bt(39236),
-      gt = Bt(1745),
-      Lt = Bt(7135),
-      Yt = Bt(4338),
-      Dt = Bt(112),
-      dt = Bt(2625),
-      xt = Bt(1912),
-      nt = Bt(1338);
+    var aZ = QZ(1581),
+      sZ = QZ(74),
+      GZ = QZ(39697),
+      pZ = QZ(1743),
+      yZ = QZ(7453),
+      rZ = QZ(4493),
+      NZ = QZ(116),
+      gZ = QZ(2696),
+      IZ = QZ(1923),
+      CZ = QZ(1395);
 
-    function Ut(tt) {
+    function KZ(ZZ) {
       let {
-        show: rt,
-        onClose: Bt
-      } = tt;
+        show: fZ,
+        onClose: QZ
+      } = ZZ;
       const {
-        requestedGameNameWithVariation: St,
-        lobbyName: Nt,
-        shownLobbyName: gt
-      } = (0, dt.h)("connectedGame"), Ut = (0, Yt.e)(St, Nt, !1);
-      return Dt.featureFlags.canUseInviteLinks && (0, nt.jsx)(Lt.d, {
+        requestedGameNameWithVariation: sZ,
+        lobbyName: GZ,
+        shownLobbyName: pZ
+      } = (0, gZ.i)("connectedGame"), KZ = (0, rZ.b)(sZ, GZ, !1);
+      return NZ.featureFlags.canUseInviteLinks && (0, CZ.jsx)(yZ.e, {
         className: "InviteLinkBoxBackgroundScreen",
-        show: rt,
-        close: Bt,
+        show: fZ,
+        close: QZ,
         padShowsHud: !0,
         togglePointerLock: !1,
         globallyUniqueKey: "InviteLinkBox",
         doGameplayStartStopOnShow: !0,
-        children: (0, nt.jsxs)(kt.d, {
+        children: (0, CZ.jsxs)(aZ.d, {
           level: 3,
           surface: "page",
           className: "InviteLinkBox AnimFadeInScaleUp",
-          children: [(0, nt.jsx)("div", {
+          children: [(0, CZ.jsx)("div", {
             className: "InviteLinkBoxHeader SmallTextBold",
             children: "Invite Friends"
-          }), (0, nt.jsxs)("div", {
+          }), (0, CZ.jsxs)("div", {
             className: "InviteLinkBoxDescription SmallTextLight",
-            children: [(0, nt.jsx)("div", {
+            children: [(0, CZ.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: '"Join Lobby Name" Button Info'
-            }), "Game: ", null === Ut ? (0, nt.jsx)(xt.c, {}) : Ut, (0, nt.jsx)("br", {}), "Lobby Name: ", gt, (0, nt.jsx)("br", {}), (0, nt.jsx)("br", {}), (0, nt.jsx)("br", {}), (0, nt.jsx)("div", {
+            }), "Game: ", null === KZ ? (0, CZ.jsx)(IZ.d, {}) : KZ, (0, CZ.jsx)("br", {}), "Lobby Name: ", pZ, (0, CZ.jsx)("br", {}), (0, CZ.jsx)("br", {}), (0, CZ.jsx)("br", {}), (0, CZ.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: "Link"
             })]
-          }), (0, nt.jsx)(Mt, {})]
+          }), (0, CZ.jsx)(vZ, {})]
         })
       })
     }
 
-    function Mt() {
-      var tt;
-      const rt = null !== (tt = it(Dt.featureFlags.canUseInviteLinks)) && void 0 !== tt ? tt : "Loading Link...";
-      return Dt.featureFlags.canUseInviteLinks && (0, nt.jsx)(Nt.c, {
-        text: rt
+    function vZ() {
+      var ZZ;
+      const fZ = null !== (ZZ = uZ(NZ.featureFlags.canUseInviteLinks)) && void 0 !== ZZ ? ZZ : "Loading Link...";
+      return NZ.featureFlags.canUseInviteLinks && (0, CZ.jsx)(GZ.d, {
+        text: fZ
       })
     }
 
-    function it(tt) {
-      const [rt, Bt] = (0, St.useState)(null);
-      return (0, St.useEffect)((() => {
-        if (!tt) return;
-        let rt = !0;
-        return (0, gt.I)().then((tt => {
-          rt && Bt(tt)
-        })).catch((tt => {
-          console.error("Failed to get invite link:", tt)
+    function uZ(ZZ) {
+      const [fZ, QZ] = (0, sZ.useState)(null);
+      return (0, sZ.useEffect)((() => {
+        if (!ZZ) return;
+        let fZ = !0;
+        return (0, pZ.y)().then((ZZ => {
+          fZ && QZ(ZZ)
+        })).catch((ZZ => {
+          console.error("Failed to get invite link:", ZZ)
         })), () => {
-          rt = !1
+          fZ = !1
         }
-      }), [tt]), rt
+      }), [ZZ]), fZ
     }
   },
-  39160: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => ft
+  39628: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => zZ
     });
-    var kt = Bt(1313),
-      St = Bt.n(kt),
-      Nt = Bt(69),
-      gt = Bt(91),
-      Lt = Bt(39169),
-      Yt = Bt(39149),
-      Dt = Bt(10700),
-      dt = Bt(5453),
-      xt = Bt(5200),
-      nt = Bt(1357),
-      Ut = Bt(39177),
-      Mt = Bt(1117),
-      it = Bt(5468),
-      Wt = Bt(1338);
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(74),
+      pZ = QZ(92),
+      yZ = QZ(39633),
+      rZ = QZ(39617),
+      NZ = QZ(10958),
+      gZ = QZ(5697),
+      IZ = QZ(5467),
+      CZ = QZ(1415),
+      KZ = QZ(39635),
+      vZ = QZ(1167),
+      uZ = QZ(5703),
+      qZ = QZ(1395);
 
-    function ft(tt) {
+    function zZ(ZZ) {
       let {
-        tabs: rt,
-        value: Bt,
-        onChange: kt,
-        ariaLabel: ft,
-        reselectable: Kt,
-        rowRef: Zt,
-        swipeable: Xt = !1,
-        dropdown: Qt = !1
-      } = tt;
-      const wt = (0, Nt.useRef)(null),
-        ht = null !== Zt && void 0 !== Zt ? Zt : wt,
+        tabs: fZ,
+        value: QZ,
+        onChange: aZ,
+        ariaLabel: zZ,
+        reselectable: hZ,
+        rowRef: oZ,
+        swipeable: nZ = !1,
+        dropdown: JZ = !1
+      } = ZZ;
+      const cZ = (0, GZ.useRef)(null),
+        bZ = null !== oZ && void 0 !== oZ ? oZ : cZ,
         {
-          tabs: Ot,
-          body: jt,
-          pageTabs: Pt
-        } = (0, Nt.useContext)(Yt.k);
-      (0, Dt.d)(jt, Xt && null !== Ot, (tt => {
-        const St = rt.findIndex((tt => tt.value === Bt)),
-          Nt = rt[St + tt];
-        void 0 !== Nt && kt(Nt.value)
+          tabs: AZ,
+          body: WZ,
+          pageTabs: SZ
+        } = (0, GZ.useContext)(rZ.f);
+      (0, NZ.h)(WZ, nZ && null !== AZ, (ZZ => {
+        const sZ = fZ.findIndex((ZZ => ZZ.value === QZ)),
+          GZ = fZ[sZ + ZZ];
+        void 0 !== GZ && aZ(GZ.value)
       }));
-      const ct = (0, Mt.n)(nt.v),
-        bt = rt.length > 1 && (ct || Qt || Pt),
-        mt = Pt && rt.length < 2;
-      if ((0, Ut.c)(ht, {
-          attached: null !== Ot && !mt
-        }), (0, Nt.useLayoutEffect)((() => {
-          const tt = ht.current,
-            rt = null === tt || void 0 === tt ? void 0 : tt.querySelector(".SegmentedToggleOptionSelected");
-          tt && rt && (0, it.e)(tt, rt, "x")
-        }), [Bt, Ot, ht, bt]), null === Ot || mt) return null;
-      const yt = rt.map((tt => ({
-        value: tt.value,
-        label: (0, Wt.jsxs)("span", {
+      const LZ = (0, vZ.o)(CZ.r),
+        eZ = fZ.length > 1 && (LZ || JZ || SZ),
+        MZ = SZ && fZ.length < 2;
+      if ((0, KZ.d)(bZ, {
+          attached: null !== AZ && !MZ
+        }), (0, GZ.useLayoutEffect)((() => {
+          const ZZ = bZ.current,
+            fZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.querySelector(".SegmentedToggleOptionSelected");
+          ZZ && fZ && (0, uZ.c)(ZZ, fZ, "x")
+        }), [QZ, AZ, bZ, eZ]), null === AZ || MZ) return null;
+      const XZ = fZ.map((ZZ => ({
+        value: ZZ.value,
+        label: (0, qZ.jsxs)("span", {
           className: "MenuBarTab",
-          "data-menu-tab": tt.value,
-          children: [(0, Wt.jsx)("span", {
+          "data-menu-tab": ZZ.value,
+          children: [(0, qZ.jsx)("span", {
             className: "MenuBarTabIcon",
-            children: (0, Wt.jsx)(Lt.b, {
-              icon: tt.icon
+            children: (0, qZ.jsx)(yZ.d, {
+              icon: ZZ.icon
             })
-          }), (0, Wt.jsx)("span", {
+          }), (0, qZ.jsx)("span", {
             className: "MenuBarTabLabel",
-            children: tt.label
+            children: ZZ.label
           })]
         }),
-        ariaLabel: tt.label
+        ariaLabel: ZZ.label
       })));
-      return (0, gt.createPortal)((0, Wt.jsxs)("div", {
-        ref: ht,
-        className: St()({
-          MenuBarTabsDropdown: bt,
-          MenuBarTabs: !bt
+      return (0, pZ.createPortal)((0, qZ.jsxs)("div", {
+        ref: bZ,
+        className: sZ()({
+          MenuBarTabsDropdown: eZ,
+          MenuBarTabs: !eZ
         }),
-        children: [bt && (0, Wt.jsx)(dt.e, {
-          options: yt,
-          value: Bt,
+        children: [eZ && (0, qZ.jsx)(gZ.c, {
+          options: XZ,
+          value: QZ,
           menuClassName: "MenuBarTabsDropdownMenu",
           keyboard: !0,
-          onChange: tt => {
-            kt(tt.value)
+          onChange: ZZ => {
+            aZ(ZZ.value)
           }
-        }), !bt && (0, Wt.jsx)(xt.c, {
-          options: yt,
-          value: Bt,
+        }), !eZ && (0, qZ.jsx)(IZ.d, {
+          options: XZ,
+          value: QZ,
           padTabs: "2",
-          ariaLabel: ft,
-          reselectable: Kt,
-          onChange: kt
+          ariaLabel: zZ,
+          reselectable: hZ,
+          onChange: aZ
         })]
-      }), Ot)
+      }), AZ)
     }
   },
-  39155: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => Mt,
-      d: () => it
+  39620: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => vZ,
+      h: () => uZ
     });
-    var kt = Bt(1313),
-      St = Bt.n(kt),
-      Nt = Bt(69),
-      gt = Bt(39149),
-      Lt = Bt(39160),
-      Yt = Bt(39185),
-      Dt = Bt(39187),
-      dt = Bt(1357),
-      xt = Bt(1117),
-      nt = Bt(5468),
-      Ut = Bt(1338);
-    const Mt = (0, Nt.forwardRef)((function(tt, rt) {
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(74),
+      pZ = QZ(39617),
+      yZ = QZ(39628),
+      rZ = QZ(39644),
+      NZ = QZ(39647),
+      gZ = QZ(1415),
+      IZ = QZ(1167),
+      CZ = QZ(5703),
+      KZ = QZ(1395);
+    const vZ = (0, GZ.forwardRef)((function(ZZ, fZ) {
       let {
-        className: Bt,
-        bleed: kt = !1,
-        clearFoot: Nt = !1,
-        ...gt
-      } = tt;
-      return (0, Ut.jsx)("div", {
-        ref: rt,
-        className: St()("FullScreenMenu", {
-          FullScreenMenuBleed: kt,
-          FullScreenMenuClearFoot: Nt
-        }, Bt),
-        ...gt
+        className: QZ,
+        bleed: aZ = !1,
+        clearFoot: GZ = !1,
+        ...pZ
+      } = ZZ;
+      return (0, KZ.jsx)("div", {
+        ref: fZ,
+        className: sZ()("FullScreenMenu", {
+          FullScreenMenuBleed: aZ,
+          FullScreenMenuClearFoot: GZ
+        }, QZ),
+        ...pZ
       })
     }));
 
-    function it(tt) {
+    function uZ(ZZ) {
       let {
-        tabs: rt,
-        value: Bt,
-        onChange: kt,
-        ariaLabel: Mt,
-        reselectable: it = !1,
-        swipeable: Wt = !1,
-        tabsRef: ft,
-        tallTabs: Kt = !1,
-        children: Zt
-      } = tt;
-      const Xt = (0, xt.n)(dt.i),
+        tabs: fZ,
+        value: QZ,
+        onChange: aZ,
+        ariaLabel: vZ,
+        reselectable: uZ = !1,
+        swipeable: qZ = !1,
+        tabsRef: zZ,
+        tallTabs: hZ = !1,
+        children: oZ
+      } = ZZ;
+      const nZ = (0, IZ.o)(gZ.i),
         {
-          pageTabs: Qt
-        } = (0, Nt.useContext)(gt.k);
-      (0, gt.o)(!Xt && !Qt);
-      const wt = (0, Nt.useRef)(null),
-        ht = (0, Nt.useCallback)((tt => {
-          wt.current = tt, null === ft || void 0 === ft || ft(tt)
-        }), [ft]);
-      return (0, Nt.useLayoutEffect)((() => {
-        const tt = wt.current,
-          rt = null === tt || void 0 === tt ? void 0 : tt.querySelector(".ActiveMenuSideBarBodyTab");
-        tt && rt && (0, nt.e)(tt, rt, "y")
-      }), [Bt, Xt]), (0, Ut.jsxs)("div", {
-        className: St()("TabbedMenu", {
-          TabbedMenuTabsInBar: Xt,
-          TabbedMenuUnderBar: Qt && !Xt
+          pageTabs: JZ
+        } = (0, GZ.useContext)(pZ.f);
+      (0, pZ.j)(!nZ && !JZ);
+      const cZ = (0, GZ.useRef)(null),
+        bZ = (0, GZ.useCallback)((ZZ => {
+          cZ.current = ZZ, null === zZ || void 0 === zZ || zZ(ZZ)
+        }), [zZ]);
+      return (0, GZ.useLayoutEffect)((() => {
+        const ZZ = cZ.current,
+          fZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.querySelector(".ActiveMenuSideBarBodyTab");
+        ZZ && fZ && (0, CZ.c)(ZZ, fZ, "y")
+      }), [QZ, nZ]), (0, KZ.jsxs)("div", {
+        className: sZ()("TabbedMenu", {
+          TabbedMenuTabsInBar: nZ,
+          TabbedMenuUnderBar: JZ && !nZ
         }),
-        children: [Xt && (0, Ut.jsx)(Lt.d, {
-          tabs: rt,
-          value: Bt,
-          onChange: kt,
-          ariaLabel: Mt,
-          reselectable: it,
-          swipeable: Wt,
+        children: [nZ && (0, KZ.jsx)(yZ.d, {
+          tabs: fZ,
+          value: QZ,
+          onChange: aZ,
+          ariaLabel: vZ,
+          reselectable: uZ,
+          swipeable: qZ,
           dropdown: !0
-        }), !Xt && (0, Ut.jsxs)("div", {
+        }), !nZ && (0, KZ.jsxs)("div", {
           className: "TabbedMenuSide",
-          children: [!Qt && (0, Ut.jsx)(Yt.d, {
+          children: [!JZ && (0, KZ.jsx)(rZ.f, {
             place: "tabs"
-          }), (0, Ut.jsx)("div", {
-            ref: ht,
+          }), (0, KZ.jsx)("div", {
+            ref: bZ,
             className: "TabbedMenuTabs",
-            children: (0, Ut.jsx)(Dt.d, {
-              items: rt.map((tt => ({
-                id: tt.value,
-                title: tt.label,
-                icon: tt.icon,
+            children: (0, KZ.jsx)(NZ.b, {
+              items: fZ.map((ZZ => ({
+                id: ZZ.value,
+                title: ZZ.label,
+                icon: ZZ.icon,
                 redDot: !1
               }))),
-              selectedItemId: Bt,
-              ariaLabel: Mt,
-              onClick: tt => {
-                (tt !== Bt || it) && kt(tt)
+              selectedItemId: QZ,
+              ariaLabel: vZ,
+              onClick: ZZ => {
+                (ZZ !== QZ || uZ) && aZ(ZZ)
               },
-              tall: Kt
+              tall: hZ
             })
           })]
-        }), (0, Ut.jsx)("div", {
+        }), (0, KZ.jsx)("div", {
           className: "TabbedMenuContent",
           "data-pad-tab-panel": !0,
-          children: Zt
+          children: oZ
         })]
       })
     }
   },
-  39185: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => it,
-      d: () => Wt
+  39644: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => uZ,
+      f: () => qZ
     });
-    var kt = Bt(69),
-      St = Bt(1313),
-      Nt = Bt.n(St),
-      gt = Bt(13),
-      Lt = Bt(13272),
-      Yt = Bt(1316),
-      Dt = Bt(1330),
-      dt = Bt(1326),
-      xt = Bt(1452),
-      nt = Bt(1815),
-      Ut = Bt(1902),
-      Mt = Bt(1338);
+    var aZ = QZ(74),
+      sZ = QZ(1360),
+      GZ = QZ.n(sZ),
+      pZ = QZ(20),
+      yZ = QZ(13498),
+      rZ = QZ(1364),
+      NZ = QZ(1383),
+      gZ = QZ(1381),
+      IZ = QZ(1509),
+      CZ = QZ(1829),
+      KZ = QZ(1909),
+      vZ = QZ(1395);
 
-    function it(tt) {
+    function uZ(ZZ) {
       let {
-        className: rt,
-        labelClassName: Bt,
-        quiet: kt,
-        titled: St,
-        analyticsClick: Nt
-      } = tt;
+        className: fZ,
+        labelClassName: QZ,
+        quiet: aZ,
+        titled: sZ,
+        analyticsClick: GZ
+      } = ZZ;
       const {
-        t: gt
-      } = (0, xt.B)(), Yt = gt("settingsMenu:exitGame");
-      return (0, Mt.jsx)(Ut.R, {
-        quiet: kt,
-        className: rt,
-        analyticsClick: Nt,
-        title: St ? Yt : void 0,
+        t: pZ
+      } = (0, IZ.J)(), rZ = pZ("settingsMenu:exitGame");
+      return (0, vZ.jsx)(KZ.M, {
+        quiet: aZ,
+        className: fZ,
+        analyticsClick: GZ,
+        title: sZ ? rZ : void 0,
         touchPressOn: "pointerup",
         onClick: () => {
-          (0, Lt.d)()
+          (0, yZ.e)()
         },
-        children: (0, Mt.jsxs)("span", {
-          className: Bt,
-          children: [(0, Mt.jsx)(nt.b, {
+        children: (0, vZ.jsxs)("span", {
+          className: QZ,
+          children: [(0, vZ.jsx)(CZ.d, {
             name: "right-from-bracket"
-          }), (0, Mt.jsx)("span", {
+          }), (0, vZ.jsx)("span", {
             className: "LeaveLobbyText",
-            children: Yt
+            children: rZ
           })]
         })
       })
     }
-    const Wt = (0, kt.memo)((function(tt) {
+    const qZ = (0, aZ.memo)((function(ZZ) {
       let {
-        place: rt
-      } = tt;
+        place: fZ
+      } = ZZ;
       const {
-        gameState: Bt
-      } = (0, gt.j)(["gameState"]), kt = (0, dt.P)((0, Dt.b)((0, Yt.m)()));
-      return "inGame" !== Bt || "page" !== (null === kt || void 0 === kt ? void 0 : kt.kind) ? null : (0, Mt.jsx)(it, {
+        gameState: QZ
+      } = (0, pZ.p)(["gameState"]), aZ = (0, gZ.L)((0, NZ.d)((0, rZ.p)()));
+      return "inGame" !== QZ || "page" !== (null === aZ || void 0 === aZ ? void 0 : aZ.kind) ? null : (0, vZ.jsx)(uZ, {
         quiet: !0,
-        className: Nt()("MenuPageLeave", {
-          MenuPageLeaveInBar: "bar" === rt,
-          MenuPageLeaveOnTabs: "tabs" === rt
+        className: GZ()("MenuPageLeave", {
+          MenuPageLeaveInBar: "bar" === fZ,
+          MenuPageLeaveOnTabs: "tabs" === fZ
         }),
         labelClassName: "MenuPageLeaveLabel",
-        titled: "bar" === rt,
+        titled: "bar" === fZ,
         analyticsClick: {
           id: "menu.leave_lobby",
-          value: (0, dt.t)(kt)
+          value: (0, gZ.s)(aZ)
         }
       })
     }))
   },
-  39569: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => Wt,
-      h: () => ft,
-      j: () => Yt,
-      m: () => dt,
-      o: () => nt,
-      s: () => it
+  40045: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => qZ,
+      h: () => zZ,
+      l: () => rZ,
+      o: () => gZ,
+      p: () => CZ,
+      s: () => uZ
     });
-    var kt = Bt(69),
-      St = Bt(1588),
-      Nt = Bt(13);
-    let gt = !1;
-    const Lt = new St.d;
+    var aZ = QZ(74),
+      sZ = QZ(1610),
+      GZ = QZ(20);
+    let pZ = !1;
+    const yZ = new sZ.b;
 
-    function Yt() {
-      const [tt, rt] = (0, kt.useState)(gt);
-      return (0, kt.useEffect)((() => (rt(gt), Lt.add(rt))), []), tt
+    function rZ() {
+      const [ZZ, fZ] = (0, aZ.useState)(pZ);
+      return (0, aZ.useEffect)((() => (fZ(pZ), yZ.add(fZ))), []), ZZ
     }
-    const Dt = 800;
+    const NZ = 800;
 
-    function dt(tt) {
-      return Zt(tt + Dt)
+    function gZ(ZZ) {
+      return oZ(ZZ + NZ)
     }
-    const xt = 600;
+    const IZ = 600;
 
-    function nt(tt) {
-      return Zt(tt + xt)
+    function CZ(ZZ) {
+      return oZ(ZZ + IZ)
     }
-    let Ut = 0,
-      Mt = 0;
+    let KZ = 0,
+      vZ = 0;
 
-    function it(tt) {
-      (0, kt.useEffect)((() => {
-        if (tt) return Kt(Ut + 1, Mt), () => {
-          Kt(Ut - 1, Mt)
+    function uZ(ZZ) {
+      (0, aZ.useEffect)((() => {
+        if (ZZ) return hZ(KZ + 1, vZ), () => {
+          hZ(KZ - 1, vZ)
         }
-      }), [tt])
+      }), [ZZ])
     }
 
-    function Wt(tt) {
-      (0, kt.useEffect)((() => {
-        if (tt) return Nt.e.set({
+    function qZ(ZZ) {
+      (0, aZ.useEffect)((() => {
+        if (ZZ) return GZ.e.set({
           isChatFoldedByPostMatch: !0
         }), () => {
-          Nt.e.set({
+          GZ.e.set({
             isChatFoldedByPostMatch: !1
           })
         }
-      }), [tt])
+      }), [ZZ])
     }
 
-    function ft(tt) {
-      (0, kt.useEffect)((() => {
-        if (tt) return Kt(Ut, Mt + 1), () => {
-          Kt(Ut, Mt - 1)
+    function zZ(ZZ) {
+      (0, aZ.useEffect)((() => {
+        if (ZZ) return hZ(KZ, vZ + 1), () => {
+          hZ(KZ, vZ - 1)
         }
-      }), [tt])
+      }), [ZZ])
     }
 
-    function Kt(tt, rt) {
-      Ut = tt, Mt = rt, Nt.e.set({
-        isUiHiddenByPostMatch: tt > 0
+    function hZ(ZZ, fZ) {
+      KZ = ZZ, vZ = fZ, GZ.e.set({
+        isUiHiddenByPostMatch: ZZ > 0
       });
-      const Bt = tt + rt > 0;
-      Bt !== gt && (gt = Bt, Lt.forEach((tt => {
-        tt(Bt)
+      const QZ = ZZ + fZ > 0;
+      QZ !== pZ && (pZ = QZ, yZ.forEach((ZZ => {
+        ZZ(QZ)
       })))
     }
 
-    function Zt(tt) {
-      const [rt, Bt] = (0, kt.useState)(null);
-      return (0, kt.useEffect)((() => {
-        const rt = tt - performance.now();
-        if (rt <= 0) return void Bt(tt);
-        const kt = window.setTimeout((() => {
-          Bt(tt)
-        }), rt);
+    function oZ(ZZ) {
+      const [fZ, QZ] = (0, aZ.useState)(null);
+      return (0, aZ.useEffect)((() => {
+        const fZ = ZZ - performance.now();
+        if (fZ <= 0) return void QZ(ZZ);
+        const aZ = window.setTimeout((() => {
+          QZ(ZZ)
+        }), fZ);
         return () => {
-          window.clearTimeout(kt)
+          window.clearTimeout(aZ)
         }
-      }), [tt]), rt === tt || performance.now() >= tt
+      }), [ZZ]), fZ === ZZ || performance.now() >= ZZ
     }
   },
-  39320: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => Dt
+  39782: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => NZ
     });
-    var kt = Bt(69),
-      St = Bt(1313),
-      Nt = Bt.n(St),
-      gt = Bt(2625),
-      Lt = Bt(1338);
+    var aZ = QZ(74),
+      sZ = QZ(1360),
+      GZ = QZ.n(sZ),
+      pZ = QZ(2696),
+      yZ = QZ(1395);
 
-    function Yt(tt) {
-      const rt = Math.floor(tt / 3600),
-        Bt = Math.floor(tt % 3600 / 60),
-        kt = Math.floor(tt % 60),
-        St = `${Bt.toString().padStart(2,"0")}:${kt.toString().padStart(2,"0")}`;
-      return rt > 0 ? `${rt}:${St}` : St
+    function rZ(ZZ) {
+      const fZ = Math.floor(ZZ / 3600),
+        QZ = Math.floor(ZZ % 3600 / 60),
+        aZ = Math.floor(ZZ % 60),
+        sZ = `${QZ.toString().padStart(2,"0")}:${aZ.toString().padStart(2,"0")}`;
+      return fZ > 0 ? `${fZ}:${sZ}` : sZ
     }
-    const Dt = (0, kt.memo)((function(tt) {
+    const NZ = (0, aZ.memo)((function(ZZ) {
       let {
-        className: rt
-      } = tt;
+        className: fZ
+      } = ZZ;
       const {
-        recording: Bt,
-        seconds: kt
-      } = (0, gt.h)("replayRecorder");
-      return Bt ? (0, Lt.jsxs)("div", {
-        className: Nt()("RecordingIndicator", rt),
+        recording: QZ,
+        seconds: aZ
+      } = (0, pZ.i)("replayRecorder");
+      return QZ ? (0, yZ.jsxs)("div", {
+        className: GZ()("RecordingIndicator", fZ),
         "data-camera-keeper": "",
-        children: [(0, Lt.jsx)("span", {
+        children: [(0, yZ.jsx)("span", {
           className: "RecordingIndicatorDot"
-        }), (0, Lt.jsx)("span", {
+        }), (0, yZ.jsx)("span", {
           className: "RecordingIndicatorLabel",
           children: "REC"
-        }), (0, Lt.jsx)("span", {
+        }), (0, yZ.jsx)("span", {
           className: "RecordingIndicatorTime",
-          children: Yt(kt)
+          children: rZ(aZ)
         })]
       }) : null
     }))
   },
-  39567: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => Nt,
-      d: () => Lt,
-      f: () => gt
+  40040: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => GZ,
+      g: () => yZ,
+      h: () => pZ
     });
-    var kt = Bt(1781),
-      St = Bt(10429);
-    const Nt = "Failed to load recording";
+    var aZ = QZ(1782),
+      sZ = QZ(10648);
+    const GZ = "Failed to load recording";
 
-    function gt(tt, rt, Bt) {
-      var Nt;
-      console.error(rt), kt.NotificationProvider.showAlertPopup({
-        title: tt,
-        subtitle: null !== (Nt = (0, St.i)(rt)) && void 0 !== Nt ? Nt : Bt,
+    function pZ(ZZ, fZ, QZ) {
+      var GZ;
+      console.error(fZ), aZ.NotificationProvider.showAlertPopup({
+        title: ZZ,
+        subtitle: null !== (GZ = (0, sZ.n)(fZ)) && void 0 !== GZ ? GZ : QZ,
         confirmText: "OK"
       })
     }
 
-    function Lt(tt) {
-      gt(Nt, tt, St.c.cantOpen.text)
+    function yZ(ZZ) {
+      pZ(GZ, ZZ, sZ.e.cantOpen.text)
     }
   },
-  39561: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => Nt
+  40033: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => GZ
     });
-    var kt = Bt(2625),
-      St = Bt(6732);
+    var aZ = QZ(2696),
+      sZ = QZ(7055);
 
-    function Nt() {
-      const tt = (0, St.j)(),
-        rt = (0, kt.e)("replay", (tt => null !== tt));
-      return tt || rt
+    function GZ() {
+      const ZZ = (0, sZ.m)(),
+        fZ = (0, aZ.f)("replay", (ZZ => null !== ZZ));
+      return ZZ || fZ
     }
   },
-  8199: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => nt
+  8475: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => CZ
     });
-    var kt = Bt(1313),
-      St = Bt.n(kt),
-      Nt = Bt(1815),
-      gt = Bt(1912),
-      Lt = Bt(5407),
-      Yt = Bt(855),
-      Dt = Bt(5314),
-      dt = Bt(6635),
-      xt = Bt(1338);
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(1829),
+      pZ = QZ(1923),
+      yZ = QZ(5619),
+      rZ = QZ(826),
+      NZ = QZ(5596),
+      gZ = QZ(6945),
+      IZ = QZ(1395);
 
-    function nt(tt) {
+    function CZ(ZZ) {
       let {
-        game: rt
-      } = tt;
-      const Bt = (0, Yt.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        kt = (0, Dt.g)(rt, Bt),
-        nt = (0, Lt.c)(kt),
-        Ut = void 0 !== nt.blurhash;
-      return (0, xt.jsxs)("div", {
+        game: fZ
+      } = ZZ;
+      const QZ = (0, rZ.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        aZ = (0, NZ.d)(fZ, QZ),
+        CZ = (0, yZ.g)(aZ),
+        KZ = void 0 !== CZ.blurhash;
+      return (0, IZ.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [nt.isLoading && !Ut && (0, xt.jsx)(gt.c, {
+        children: [CZ.isLoading && !KZ && (0, IZ.jsx)(pZ.d, {
           loaderType: "Secondary"
-        }), !nt.failed && (null !== nt.src || Ut) && (0, xt.jsx)("div", {
-          className: St()("SchematicImage", dt.h, {
-            SchematicImageFadeIn: nt.fadeIn && !Ut
+        }), !CZ.failed && (null !== CZ.src || KZ) && (0, IZ.jsx)("div", {
+          className: sZ()("SchematicImage", gZ.i, {
+            SchematicImageFadeIn: CZ.fadeIn && !KZ
           }),
-          style: (0, dt.g)(nt),
-          children: (0, xt.jsx)(dt.c, {
-            image: nt
+          style: (0, gZ.e)(CZ),
+          children: (0, IZ.jsx)(gZ.c, {
+            image: CZ
           })
-        }), nt.failed && (0, xt.jsx)("div", {
+        }), CZ.failed && (0, IZ.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, xt.jsx)(Nt.b, {
+          children: (0, IZ.jsx)(GZ.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  39517: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => Yt
+  39988: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => rZ
     });
-    var kt = Bt(1313),
-      St = Bt.n(kt),
-      Nt = Bt(1338);
-    const gt = 21,
-      Lt = 2 * Math.PI * gt;
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(1395);
+    const pZ = 21,
+      yZ = 2 * Math.PI * pZ;
 
-    function Yt(tt) {
+    function rZ(ZZ) {
       let {
-        tier: rt,
-        state: Bt,
-        progress: kt,
-        size: Yt = "large"
-      } = tt;
-      const Dt = St()("SeasonPassTierNode", {
-        SeasonPassTierNodeSmall: "small" === Yt,
-        SeasonPassTierNodeLarge: "large" === Yt,
-        SeasonPassTierNodeReached: "reached" === Bt,
-        SeasonPassTierNodeEarning: "earning" === Bt
+        tier: fZ,
+        state: QZ,
+        progress: aZ,
+        size: rZ = "large"
+      } = ZZ;
+      const NZ = sZ()("SeasonPassTierNode", {
+        SeasonPassTierNodeSmall: "small" === rZ,
+        SeasonPassTierNodeLarge: "large" === rZ,
+        SeasonPassTierNodeReached: "reached" === QZ,
+        SeasonPassTierNodeEarning: "earning" === QZ
       });
-      if ("earning" !== Bt || "large" === Yt) return (0, Nt.jsx)("span", {
-        className: Dt,
-        children: (0, Nt.jsx)("span", {
+      if ("earning" !== QZ || "large" === rZ) return (0, GZ.jsx)("span", {
+        className: NZ,
+        children: (0, GZ.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: rt
+          children: fZ
         })
       });
-      const dt = Math.max(0, Math.min(1, kt));
-      return (0, Nt.jsxs)("span", {
-        className: Dt,
+      const gZ = Math.max(0, Math.min(1, aZ));
+      return (0, GZ.jsxs)("span", {
+        className: NZ,
         role: "progressbar",
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(100 * dt),
-        children: [(0, Nt.jsxs)("svg", {
+        "aria-valuenow": Math.round(100 * gZ),
+        children: [(0, GZ.jsxs)("svg", {
           className: "SeasonPassTierNodeRing",
           viewBox: "0 0 56 56",
           "aria-hidden": "true",
-          children: [(0, Nt.jsx)("circle", {
+          children: [(0, GZ.jsx)("circle", {
             className: "SeasonPassTierNodeRingEdge",
             cx: "28",
             cy: "28",
             r: "26"
-          }), (0, Nt.jsx)("circle", {
+          }), (0, GZ.jsx)("circle", {
             className: "SeasonPassTierNodeRingTrack",
             cx: "28",
             cy: "28",
-            r: gt
-          }), (0, Nt.jsx)("circle", {
+            r: pZ
+          }), (0, GZ.jsx)("circle", {
             className: "SeasonPassTierNodeRingFill",
             cx: "28",
             cy: "28",
-            r: gt,
-            strokeDasharray: `${dt*Lt} ${Lt}`,
+            r: pZ,
+            strokeDasharray: `${gZ*yZ} ${yZ}`,
             transform: "rotate(-90 28 28)"
-          }), (0, Nt.jsx)("circle", {
+          }), (0, GZ.jsx)("circle", {
             className: "SeasonPassTierNodeRingCore",
             cx: "28",
             cy: "28",
             r: "16"
           })]
-        }), (0, Nt.jsx)("span", {
+        }), (0, GZ.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: rt
+          children: fZ
         })]
       })
     }
   },
-  8312: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => Wt
+  8587: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => qZ
     });
-    var kt = Bt(69),
-      St = Bt(1313),
-      Nt = Bt.n(St),
-      gt = Bt(8263),
-      Lt = Bt(1912),
-      Yt = Bt(1452),
-      Dt = Bt(6307),
-      dt = Bt(6451),
-      xt = Bt(1815),
-      nt = Bt(6309),
-      Ut = Bt(8321),
-      Mt = Bt(8336),
-      it = Bt(1338);
+    var aZ = QZ(74),
+      sZ = QZ(1360),
+      GZ = QZ.n(sZ),
+      pZ = QZ(8552),
+      yZ = QZ(1923),
+      rZ = QZ(1509),
+      NZ = QZ(6565),
+      gZ = QZ(6719),
+      IZ = QZ(1829),
+      CZ = QZ(6574),
+      KZ = QZ(8596),
+      vZ = QZ(8610),
+      uZ = QZ(1395);
 
-    function Wt(tt) {
+    function qZ(ZZ) {
       let {
-        folderName: rt,
-        onTexturePackUpdated: St,
-        disabled: Wt = !1,
-        maxFileSizeMb: ft,
-        packOwner: Kt
-      } = tt;
+        folderName: fZ,
+        onTexturePackUpdated: sZ,
+        disabled: qZ = !1,
+        maxFileSizeMb: zZ,
+        packOwner: hZ
+      } = ZZ;
       const {
-        t: Zt
-      } = (0, Yt.B)(), [Xt, Qt] = (0, kt.useState)(!1), [wt, ht] = (0, kt.useState)(null), [Ot, jt] = (0, kt.useState)([]), Pt = (0, kt.useRef)(null);
-      async function ct(tt) {
-        Qt(!0), jt([]), Pt.current = null;
+        t: oZ
+      } = (0, rZ.J)(), [nZ, JZ] = (0, aZ.useState)(!1), [cZ, bZ] = (0, aZ.useState)(null), [AZ, WZ] = (0, aZ.useState)([]), SZ = (0, aZ.useRef)(null);
+      async function LZ(ZZ) {
+        JZ(!0), WZ([]), SZ.current = null;
         try {
           const {
-            texturePackJson: rt,
-            warnings: kt
-          } = await (0, Dt.j)(tt);
-          if ("customGame" === Kt && (0, dt.o)(rt)) return void ht(Zt(dt.e));
-          if (void 0 !== ft) {
-            const tt = JSON.stringify(rt).length / 1048576;
-            if (tt > ft) return void ht(Zt("customTexturePack:packTooBig", {
-              size: tt.toFixed(1),
-              max: ft
+            texturePackJson: fZ,
+            warnings: aZ
+          } = await (0, NZ.n)(ZZ);
+          if ("customGame" === hZ && (0, gZ.g)(fZ)) return void bZ(oZ(gZ.b));
+          if (void 0 !== zZ) {
+            const ZZ = JSON.stringify(fZ).length / 1048576;
+            if (ZZ > zZ) return void bZ(oZ("customTexturePack:packTooBig", {
+              size: ZZ.toFixed(1),
+              max: zZ
             }))
           }
-          ht(null);
-          const Nt = kt.map((tt => {
+          bZ(null);
+          const GZ = aZ.map((ZZ => {
             let {
-              translationKey: rt,
-              params: Bt
-            } = tt;
-            return (0, Ut.l)(Zt, rt, Bt)
+              translationKey: fZ,
+              params: QZ
+            } = ZZ;
+            return (0, KZ.h)(oZ, fZ, QZ)
           }));
-          jt(Nt), St(rt), Pt.current = rt,
-            function(tt, rt) {
-              const kt = tt.modelOverrides;
-              kt && Bt.e(298).then((() => Bt(39605))).then((Bt => {
+          WZ(GZ), sZ(fZ), SZ.current = fZ,
+            function(ZZ, fZ) {
+              const aZ = ZZ.modelOverrides;
+              aZ && QZ.e(299).then((() => QZ(40076))).then((QZ => {
                 let {
-                  packDisplayName: St,
-                  refusedPackModels: Nt,
-                  packModelSummary: gt
-                } = Bt;
-                const Lt = St(tt.metaData),
-                  Yt = gt(Lt, Nt(Lt, kt, !1));
-                Yt && rt(Yt)
-              })).catch((tt => {
-                console.error("Checking the texture pack's models failed:", tt)
+                  packDisplayName: sZ,
+                  refusedPackModels: GZ,
+                  packModelSummary: pZ
+                } = QZ;
+                const yZ = sZ(ZZ.metaData),
+                  rZ = pZ(yZ, GZ(yZ, aZ, !1));
+                rZ && fZ(rZ)
+              })).catch((ZZ => {
+                console.error("Checking the texture pack's models failed:", ZZ)
               }))
-            }(rt, (tt => {
-              Pt.current === rt && jt([...Nt, tt])
+            }(fZ, (ZZ => {
+              SZ.current === fZ && WZ([...GZ, ZZ])
             }))
-        } catch (rt) {
-          if (rt instanceof nt.e) {
-            const tt = "customTexturePack:invalidPack" !== rt.translationKey || (0, Mt.g)() ? rt.translationKey : "customTexturePack:invalidPackZip";
-            ht((0, Ut.l)(Zt, tt, rt.params))
-          } else console.error("Couldn't read the texture pack", rt), ht(Zt("customTexturePack:errorTitle"))
+        } catch (fZ) {
+          if (fZ instanceof CZ.e) {
+            const ZZ = "customTexturePack:invalidPack" !== fZ.translationKey || (0, vZ.e)() ? fZ.translationKey : "customTexturePack:invalidPackZip";
+            bZ((0, KZ.h)(oZ, ZZ, fZ.params))
+          } else console.error("Couldn't read the texture pack", fZ), bZ(oZ("customTexturePack:errorTitle"))
         } finally {
-          Qt(!1)
+          JZ(!1)
         }
       }
       const {
-        getRootProps: bt,
-        getInputProps: mt,
-        isDragActive: yt,
-        open: Ft
-      } = (0, gt.b)({
-        onDrop: ct,
+        getRootProps: eZ,
+        getInputProps: MZ,
+        isDragActive: XZ,
+        open: dZ
+      } = (0, pZ.c)({
+        onDrop: LZ,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: Wt
+        disabled: qZ
       });
-      return (0, it.jsxs)("div", {
+      return (0, uZ.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, it.jsxs)("div", {
+        children: [(0, uZ.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [Zt("settingsMenu:customTextureWarning"), ".", (0, it.jsx)("br", {}), Zt("settingsMenu:viewDocumentation"), ":", " ", (0, it.jsx)("a", {
+          children: [oZ("settingsMenu:customTextureWarning"), ".", (0, uZ.jsx)("br", {}), oZ("settingsMenu:viewDocumentation"), ":", " ", (0, uZ.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), wt && (0, it.jsxs)("div", {
+        }), cZ && (0, uZ.jsxs)("div", {
           className: "CustomTextureError",
-          children: [Zt("general:error"), ": ", wt]
-        }), Ot.length > 0 && (0, it.jsxs)("div", {
+          children: [oZ("general:error"), ": ", cZ]
+        }), AZ.length > 0 && (0, uZ.jsxs)("div", {
           className: "CustomTexturePackWarnings",
-          children: [(0, it.jsx)("div", {
-            children: Zt("customTexturePack:loadedWithSkips")
-          }), Ot.map((tt => (0, it.jsx)("div", {
-            children: tt
-          }, tt)))]
-        }), (0, it.jsxs)("div", {
-          ...bt({
-            className: Nt()("CustomTextureFolderUpload", {
-              ActiveDrag: yt,
-              Disabled: Wt
+          children: [(0, uZ.jsx)("div", {
+            children: oZ("customTexturePack:loadedWithSkips")
+          }), AZ.map((ZZ => (0, uZ.jsx)("div", {
+            children: ZZ
+          }, ZZ)))]
+        }), (0, uZ.jsxs)("div", {
+          ...eZ({
+            className: GZ()("CustomTextureFolderUpload", {
+              ActiveDrag: XZ,
+              Disabled: qZ
             })
           }),
-          children: [(0, it.jsx)("input", {
-            ...mt({
+          children: [(0, uZ.jsx)("input", {
+            ...MZ({
               webkitdirectory: "true"
             })
-          }), Xt && (0, it.jsx)("div", {
+          }), nZ && (0, uZ.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, it.jsx)(Lt.c, {})
-          }), !Xt && !yt && rt && (0, it.jsxs)(it.Fragment, {
-            children: [(0, it.jsx)("div", {
+            children: (0, uZ.jsx)(yZ.d, {})
+          }), !nZ && !XZ && fZ && (0, uZ.jsxs)(uZ.Fragment, {
+            children: [(0, uZ.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, it.jsx)(xt.b, {
+              children: (0, uZ.jsx)(IZ.d, {
                 name: "folder-image"
               })
-            }), (0, it.jsx)("div", {
+            }), (0, uZ.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: rt
+              children: fZ
             })]
-          }), !Xt && (yt || !rt) && (0, it.jsxs)(it.Fragment, {
-            children: [(0, it.jsx)("div", {
+          }), !nZ && (XZ || !fZ) && (0, uZ.jsxs)(uZ.Fragment, {
+            children: [(0, uZ.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, it.jsx)(xt.b, {
+              children: (0, uZ.jsx)(IZ.d, {
                 name: "up-from-bracket"
               })
-            }), (0, it.jsx)("div", {
+            }), (0, uZ.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: Zt((0, Mt.g)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: oZ((0, vZ.e)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !Xt && (0, it.jsx)(Mt.c, {
-            disabled: Wt,
-            openFolderPicker: Ft,
-            onFiles: tt => {
-              ct(tt)
+          }), !nZ && (0, uZ.jsx)(vZ.c, {
+            disabled: qZ,
+            openFolderPicker: dZ,
+            onFiles: ZZ => {
+              LZ(ZZ)
             }
           })]
         })]
       })
     }
   },
-  8336: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => dt,
-      g: () => Dt
+  8610: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => gZ,
+      e: () => NZ
     });
-    var kt = Bt(69),
-      St = Bt(1902),
-      Nt = Bt(1452),
-      gt = Bt(112),
-      Lt = Bt(6236),
-      Yt = Bt(1338);
+    var aZ = QZ(74),
+      sZ = QZ(1909),
+      GZ = QZ(1509),
+      pZ = QZ(116),
+      yZ = QZ(6489),
+      rZ = QZ(1395);
 
-    function Dt() {
-      return !(0, gt.isMobile)()
+    function NZ() {
+      return !(0, pZ.isMobile)()
     }
 
-    function dt(tt) {
+    function gZ(ZZ) {
       let {
-        disabled: rt,
-        openFolderPicker: Bt,
-        onFiles: gt
-      } = tt;
+        disabled: fZ,
+        openFolderPicker: QZ,
+        onFiles: pZ
+      } = ZZ;
       const {
-        t: dt
-      } = (0, Nt.B)(), xt = (0, kt.useRef)(null);
-      return (0, Yt.jsxs)("div", {
+        t: gZ
+      } = (0, GZ.J)(), IZ = (0, aZ.useRef)(null);
+      return (0, rZ.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, Yt.jsx)("input", {
-          ref: xt,
+        children: [(0, rZ.jsx)("input", {
+          ref: IZ,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(tt) {
-            const rt = Array.from(tt.target.files);
-            tt.target.value = "", gt(rt)
+          onChange: function(ZZ) {
+            const fZ = Array.from(ZZ.target.files);
+            ZZ.target.value = "", pZ(fZ)
           }
-        }), Dt() && (0, Yt.jsx)(St.g, {
-          disabled: rt,
-          onClick: Bt,
-          children: dt("general:chooseFolder")
-        }), (0, Yt.jsx)(St.g, {
-          disabled: rt,
+        }), NZ() && (0, rZ.jsx)(sZ.d, {
+          disabled: fZ,
+          onClick: QZ,
+          children: gZ("general:chooseFolder")
+        }), (0, rZ.jsx)(sZ.d, {
+          disabled: fZ,
           onClick: () => {
-            (0, Lt.e)(xt.current)
+            (0, yZ.d)(IZ.current)
           },
-          children: dt("general:chooseZip")
+          children: gZ("general:chooseZip")
         })]
       })
     }
   },
-  8304: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => it,
-      f: () => Wt
+  8585: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => uZ,
+      c: () => qZ
     });
-    var kt = Bt(6307),
-      St = Bt(3013),
-      Nt = Bt(69),
-      gt = Bt(1313),
-      Lt = Bt.n(gt),
-      Yt = Bt(1540),
-      Dt = Bt(1912),
-      dt = Bt(6299),
-      xt = Bt(1781),
-      nt = Bt(8312),
-      Ut = Bt(8341),
-      Mt = Bt(1338);
+    var aZ = QZ(6565),
+      sZ = QZ(3085),
+      GZ = QZ(74),
+      pZ = QZ(1360),
+      yZ = QZ.n(pZ),
+      rZ = QZ(1581),
+      NZ = QZ(1923),
+      gZ = QZ(6557),
+      IZ = QZ(1782),
+      CZ = QZ(8587),
+      KZ = QZ(8618),
+      vZ = QZ(1395);
 
-    function it() {
-      var tt;
-      const [, rt] = (0, Nt.useReducer)((tt => tt + 1), 0);
+    function uZ() {
+      var ZZ;
+      const [, fZ] = (0, GZ.useReducer)((ZZ => ZZ + 1), 0);
 
-      function Bt(tt) {
-        dt.b.setFromJson(tt, "player");
-        const Bt = dt.b.saveTexturePack(),
-          kt = dt.b.toJson();
-        Bt.then((tt => {
-          tt && (0, Ut.c)(kt)
-        })), rt()
+      function QZ(ZZ) {
+        gZ.e.setFromJson(ZZ, "player");
+        const QZ = gZ.e.saveTexturePack(),
+          aZ = gZ.e.toJson();
+        QZ.then((ZZ => {
+          ZZ && (0, KZ.d)(aZ)
+        })), fZ()
       }
-      async function gt(tt) {
-        if (dt.b.getId() !== tt.metaData.id) {
-          if (dt.b.getId() === St.t.CUSTOM && dt.b.getFromFolderName()) {
-            const tt = xt.NotificationProvider.showPromptPopup({
+      async function pZ(ZZ) {
+        if (gZ.e.getId() !== ZZ.metaData.id) {
+          if (gZ.e.getId() === sZ.r.CUSTOM && gZ.e.getFromFolderName()) {
+            const ZZ = IZ.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -1321,27 +1321,27 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await tt.getResult()) return
+            if (!0 !== await ZZ.getResult()) return
           }
-          Bt(tt)
+          QZ(ZZ)
         }
       }
-      const Lt = kt.b,
-        Yt = [Lt, ...Object.values(St.t).filter((tt => tt !== Lt))];
-      return (0, Mt.jsx)(Mt.Fragment, {
-        children: (0, Mt.jsxs)("div", {
+      const yZ = aZ.e,
+        rZ = [yZ, ...Object.values(sZ.r).filter((ZZ => ZZ !== yZ))];
+      return (0, vZ.jsx)(vZ.Fragment, {
+        children: (0, vZ.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, Mt.jsx)("div", {
+          children: [(0, vZ.jsx)("div", {
             className: "TexturePackList",
-            children: Yt.map((tt => (0, Mt.jsx)(Wt, {
-              id: tt,
-              isSelected: tt === dt.b.getId(),
-              setSelected: gt
-            }, tt)))
-          }), dt.b.getId() === St.t.CUSTOM && (0, Mt.jsx)(nt.c, {
-            folderName: null !== (tt = dt.b.getFromFolderName()) && void 0 !== tt ? tt : null,
-            onTexturePackUpdated: function(tt) {
-              Bt(tt)
+            children: rZ.map((ZZ => (0, vZ.jsx)(qZ, {
+              id: ZZ,
+              isSelected: ZZ === gZ.e.getId(),
+              setSelected: pZ
+            }, ZZ)))
+          }), gZ.e.getId() === sZ.r.CUSTOM && (0, vZ.jsx)(CZ.b, {
+            folderName: null !== (ZZ = gZ.e.getFromFolderName()) && void 0 !== ZZ ? ZZ : null,
+            onTexturePackUpdated: function(ZZ) {
+              QZ(ZZ)
             },
             packOwner: "player"
           })]
@@ -1349,238 +1349,238 @@ export const modules = {
       })
     }
 
-    function Wt(tt) {
+    function qZ(ZZ) {
       let {
-        id: rt,
-        isSelected: Bt,
-        setSelected: gt,
-        disabled: dt = !1
-      } = tt;
-      const [xt, nt] = (0, Nt.useState)(!0), [Ut, it] = (0, Nt.useState)(""), [Wt, ft] = (0, Nt.useState)(""), [Kt, Zt] = (0, Nt.useState)(""), Xt = (0, Nt.useRef)({});
-      return (0, Nt.useEffect)((() => {
-        (0, kt.g)(rt).then((tt => {
-          var rt;
-          tt && (Xt.current = tt, nt(!1), it(Xt.current.metaData.name), ft(Xt.current.metaData.author), Zt(null !== (rt = Xt.current.metaData.previewImage) && void 0 !== rt ? rt : ""))
-        })).catch((tt => {
-          console.warn(`Failed to fetch texture pack ${rt}`, tt)
+        id: fZ,
+        isSelected: QZ,
+        setSelected: pZ,
+        disabled: gZ = !1
+      } = ZZ;
+      const [IZ, CZ] = (0, GZ.useState)(!0), [KZ, uZ] = (0, GZ.useState)(""), [qZ, zZ] = (0, GZ.useState)(""), [hZ, oZ] = (0, GZ.useState)(""), nZ = (0, GZ.useRef)({});
+      return (0, GZ.useEffect)((() => {
+        (0, aZ.k)(fZ).then((ZZ => {
+          var fZ;
+          ZZ && (nZ.current = ZZ, CZ(!1), uZ(nZ.current.metaData.name), zZ(nZ.current.metaData.author), oZ(null !== (fZ = nZ.current.metaData.previewImage) && void 0 !== fZ ? fZ : ""))
+        })).catch((ZZ => {
+          console.warn(`Failed to fetch texture pack ${fZ}`, ZZ)
         }))
-      }), [rt]), (0, Mt.jsxs)(Yt.d, {
+      }), [fZ]), (0, vZ.jsxs)(rZ.d, {
         level: 3,
         "data-pad-focusable": !0,
-        "aria-disabled": dt || void 0,
-        className: Lt()("TexturePack", {
-          Selected: Bt,
-          Custom: rt === St.t.CUSTOM,
-          Disabled: dt
+        "aria-disabled": gZ || void 0,
+        className: yZ()("TexturePack", {
+          Selected: QZ,
+          Custom: fZ === sZ.r.CUSTOM,
+          Disabled: gZ
         }),
         onClick: () => {
-          xt || dt || gt(Xt.current)
+          IZ || gZ || pZ(nZ.current)
         },
-        children: [(0, Mt.jsx)("div", {
+        children: [(0, vZ.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: Kt ? `url(${Kt})` : void 0
+            backgroundImage: hZ ? `url(${hZ})` : void 0
           }
-        }), xt && (0, Mt.jsx)("div", {
+        }), IZ && (0, vZ.jsx)("div", {
           className: "TexturePackName",
-          children: (0, Mt.jsx)(Dt.c, {})
-        }), !xt && Ut && (0, Mt.jsx)("div", {
+          children: (0, vZ.jsx)(NZ.d, {})
+        }), !IZ && KZ && (0, vZ.jsx)("div", {
           className: "TexturePackName",
-          children: Ut
-        }), !xt && Wt && (0, Mt.jsx)("div", {
+          children: KZ
+        }), !IZ && qZ && (0, vZ.jsx)("div", {
           className: "TexturePackAuthor",
-          children: Wt
+          children: qZ
         })]
       })
     }
   },
-  8321: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => Lt,
-      i: () => gt,
-      l: () => Nt
+  8596: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => yZ,
+      e: () => pZ,
+      h: () => GZ
     });
-    var kt = Bt(8330);
-    const St = [tt => tt.strict ? "strict" : "nonStrict", tt => tt.program];
+    var aZ = QZ(8598);
+    const sZ = [ZZ => ZZ.strict ? "strict" : "nonStrict", ZZ => ZZ.program];
 
-    function Nt(tt, rt) {
-      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const kt = {};
-      for (const St in Bt) kt[St] = `\0${St}\0`;
-      return tt(rt, kt).replace(/\0(\w+)\0/g, ((tt, rt) => Bt[rt]))
+    function GZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const aZ = {};
+      for (const sZ in QZ) aZ[sZ] = `\0${sZ}\0`;
+      return ZZ(fZ, aZ).replace(/\0(\w+)\0/g, ((ZZ, fZ) => QZ[fZ]))
     }
 
-    function gt(tt) {
-      return null === tt.file ? null : tt.line > 0 ? `${tt.file}:${tt.line}` : tt.file
+    function pZ(ZZ) {
+      return null === ZZ.file ? null : ZZ.line > 0 ? `${ZZ.file}:${ZZ.line}` : ZZ.file
     }
 
-    function Lt(tt) {
-      const rt = new Map(tt.map((tt => [Yt(tt).join("."), tt])));
-      if (0 === rt.size) return [];
-      const Bt = dt([...rt.values()]);
-      return 0 === Bt[0].length ? [] : Bt
+    function yZ(ZZ) {
+      const fZ = new Map(ZZ.map((ZZ => [rZ(ZZ).join("."), ZZ])));
+      if (0 === fZ.size) return [];
+      const QZ = gZ([...fZ.values()]);
+      return 0 === QZ[0].length ? [] : QZ
     }
 
-    function Yt(tt) {
-      return St.map((rt => rt(tt)))
+    function rZ(ZZ) {
+      return sZ.map((fZ => fZ(ZZ)))
     }
-    const Dt = St.map((tt => new Set(kt.f.map(tt)).size));
+    const NZ = sZ.map((ZZ => new Set(aZ.h.map(ZZ)).size));
 
-    function dt(tt) {
-      const rt = St.map((rt => new Set(tt.map(rt)))),
-        Bt = rt.reduce(((tt, rt) => tt * rt.size), 1),
-        kt = rt.every(((tt, rt) => 1 === tt.size || tt.size === Dt[rt]));
-      if (Bt === tt.length && kt) return [St.filter(((tt, Bt) => 1 === rt[Bt].size)).map((rt => rt(tt[0])))];
-      let Nt = null;
-      for (let gt = 0; gt < St.length; gt++) {
-        if (1 === rt[gt].size) continue;
-        const Bt = xt(tt, St[gt]).flatMap(dt);
-        (null === Nt || Bt.length < Nt.length) && (Nt = Bt)
+    function gZ(ZZ) {
+      const fZ = sZ.map((fZ => new Set(ZZ.map(fZ)))),
+        QZ = fZ.reduce(((ZZ, fZ) => ZZ * fZ.size), 1),
+        aZ = fZ.every(((ZZ, fZ) => 1 === ZZ.size || ZZ.size === NZ[fZ]));
+      if (QZ === ZZ.length && aZ) return [sZ.filter(((ZZ, QZ) => 1 === fZ[QZ].size)).map((fZ => fZ(ZZ[0])))];
+      let GZ = null;
+      for (let pZ = 0; pZ < sZ.length; pZ++) {
+        if (1 === fZ[pZ].size) continue;
+        const QZ = IZ(ZZ, sZ[pZ]).flatMap(gZ);
+        (null === GZ || QZ.length < GZ.length) && (GZ = QZ)
       }
-      return Nt
+      return GZ
     }
 
-    function xt(tt, rt) {
-      const Bt = new Map;
-      for (const St of tt) {
-        var kt;
-        const tt = rt(St);
-        Bt.set(tt, [...null !== (kt = Bt.get(tt)) && void 0 !== kt ? kt : [], St])
+    function IZ(ZZ, fZ) {
+      const QZ = new Map;
+      for (const sZ of ZZ) {
+        var aZ;
+        const ZZ = fZ(sZ);
+        QZ.set(ZZ, [...null !== (aZ = QZ.get(ZZ)) && void 0 !== aZ ? aZ : [], sZ])
       }
-      return [...Bt.values()]
+      return [...QZ.values()]
     }
   },
-  39236: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => Yt
+  39697: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => rZ
     });
-    var kt = Bt(5585),
-      St = Bt(1452),
-      Nt = Bt(5620),
-      gt = Bt(1902),
-      Lt = Bt(1338);
+    var aZ = QZ(5822),
+      sZ = QZ(1509),
+      GZ = QZ(5876),
+      pZ = QZ(1909),
+      yZ = QZ(1395);
 
-    function Yt(tt) {
+    function rZ(ZZ) {
       let {
-        text: rt,
-        shareLabel: Bt
-      } = tt;
+        text: fZ,
+        shareLabel: QZ
+      } = ZZ;
       const {
-        t: Yt
-      } = (0, St.B)(), [Dt, dt] = (0, Nt.l)(), xt = void 0 !== Bt && (0, Nt.f)();
-      return (0, Lt.jsxs)("div", {
+        t: rZ
+      } = (0, sZ.J)(), [NZ, gZ] = (0, GZ.l)(), IZ = void 0 !== QZ && (0, GZ.e)();
+      return (0, yZ.jsxs)("div", {
         className: "CopyTextRow",
-        children: [(0, Lt.jsx)("div", {
+        children: [(0, yZ.jsx)("div", {
           className: "CopyTextRowText",
-          children: rt
-        }), (0, Lt.jsx)(gt.g, {
+          children: fZ
+        }), (0, yZ.jsx)(pZ.d, {
           className: "CopyTextRowButton",
           onClick: () => {
-            xt ? (0, Nt.h)(rt, {
+            IZ ? (0, GZ.h)(fZ, {
               useShareSheet: !0,
-              onOutcome: tt => {
-                "copied" === tt && dt()
+              onOutcome: ZZ => {
+                "copied" === ZZ && gZ()
               }
-            }) : ((0, kt.l)(rt).catch((tt => {
-              console.error("Failed to copy text:", tt)
-            })), dt())
+            }) : (0, aZ.h)(fZ).then(gZ, (ZZ => {
+              console.error("Failed to copy text:", ZZ)
+            }))
           },
-          disabled: Dt,
-          children: Dt ? Yt("general:copied") : xt ? Bt : Yt("general:copy")
+          disabled: NZ,
+          children: NZ ? rZ("general:copied") : IZ ? QZ : rZ("general:copy")
         })]
       })
     }
   },
-  39339: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => Nt
+  39794: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => GZ
     });
-    var kt = Bt(7143),
-      St = Bt(7127);
+    var aZ = QZ(7458),
+      sZ = QZ(7450);
 
-    function Nt(tt) {
+    function GZ(ZZ) {
       let {
-        children: rt,
-        showing: Bt,
-        globallyUniqueKey: Nt,
-        alwaysMountChildren: gt = !1,
-        doGameplayStartStopOnShow: Lt = !0,
-        keepsMovement: Yt = !1
-      } = tt;
-      return (0, St.d)(!0, Bt, Nt, Yt), (0, kt.b)(Lt, Bt), Bt || gt ? rt : null
+        children: fZ,
+        showing: QZ,
+        globallyUniqueKey: GZ,
+        alwaysMountChildren: pZ = !1,
+        doGameplayStartStopOnShow: yZ = !0,
+        keepsMovement: rZ = !1
+      } = ZZ;
+      return (0, sZ.b)(!0, QZ, GZ, rZ), (0, aZ.c)(yZ, QZ), QZ || pZ ? fZ : null
     }
   },
-  39187: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => dt
+  39647: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => gZ
     });
-    var kt = Bt(1313),
-      St = Bt.n(kt),
-      Nt = Bt(1815),
-      gt = Bt(2841),
-      Lt = Bt(1902),
-      Yt = Bt(39169),
-      Dt = Bt(1338);
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(1829),
+      pZ = QZ(2913),
+      yZ = QZ(1909),
+      rZ = QZ(39633),
+      NZ = QZ(1395);
 
-    function dt(tt) {
+    function gZ(ZZ) {
       let {
-        items: rt,
-        link: Bt,
-        onClick: kt,
-        selectedItemId: dt,
-        padStartsOnTab: xt = !0,
-        ariaLabel: nt,
-        tall: Ut = !1
-      } = tt;
-      return (0, Dt.jsxs)("div", {
-        className: St()("MenuSideBarBody", {
-          MenuSideBarBodyTall: Ut
+        items: fZ,
+        link: QZ,
+        onClick: aZ,
+        selectedItemId: gZ,
+        padStartsOnTab: IZ = !0,
+        ariaLabel: CZ,
+        tall: KZ = !1
+      } = ZZ;
+      return (0, NZ.jsxs)("div", {
+        className: sZ()("MenuSideBarBody", {
+          MenuSideBarBodyTall: KZ
         }),
         "data-pad-tabs": "2",
-        children: [(0, Dt.jsx)("div", {
+        children: [(0, NZ.jsx)("div", {
           className: "MenuSideBarTabs",
           role: "group",
-          "aria-label": nt,
-          children: rt.map((tt => (0, Dt.jsxs)("button", {
+          "aria-label": CZ,
+          children: fZ.map((ZZ => (0, NZ.jsxs)("button", {
             type: "button",
             "data-pad-tab": !0,
-            "data-menu-tab": tt.id,
-            "data-pad-selected": dt === tt.id ? "true" : void 0,
-            "data-pad-default-focus": xt && dt === tt.id || void 0,
-            "aria-pressed": dt === tt.id,
-            className: St()("MenuSideBarBodyTab", {
-              ActiveMenuSideBarBodyTab: dt === tt.id
+            "data-menu-tab": ZZ.id,
+            "data-pad-selected": gZ === ZZ.id ? "true" : void 0,
+            "data-pad-default-focus": IZ && gZ === ZZ.id || void 0,
+            "aria-pressed": gZ === ZZ.id,
+            className: sZ()("MenuSideBarBodyTab", {
+              ActiveMenuSideBarBodyTab: gZ === ZZ.id
             }),
-            onMouseDown: Lt.hb,
+            onMouseDown: yZ.bb,
             onClick: () => {
-              kt(tt.id)
+              aZ(ZZ.id)
             },
-            children: [void 0 !== tt.icon && (0, Dt.jsx)("div", {
+            children: [void 0 !== ZZ.icon && (0, NZ.jsx)("div", {
               className: "MenuSideBarBodyTabIcon",
-              children: (0, Dt.jsx)(Yt.b, {
-                icon: tt.icon
+              children: (0, NZ.jsx)(rZ.d, {
+                icon: ZZ.icon
               })
-            }), (0, Dt.jsx)("div", {
+            }), (0, NZ.jsx)("div", {
               className: "MenuSideBarBodyTabTitle",
-              children: tt.title
-            }), tt.redDot && (0, Dt.jsx)(gt.d, {
+              children: ZZ.title
+            }), ZZ.redDot && (0, NZ.jsx)(pZ.e, {
               top: "-0.2rem",
               right: "-1rem"
             })]
-          }, tt.id)))
-        }), Bt && (0, Dt.jsxs)("div", {
-          ...(0, Lt.jb)(),
+          }, ZZ.id)))
+        }), QZ && (0, NZ.jsxs)("div", {
+          ...(0, yZ.db)(),
           "data-pad-destructive": !0,
           className: "MenuSideBarBodyTab MenuSideBarLink",
-          onClick: Bt.onClick,
-          children: [(0, Dt.jsx)("div", {
+          onClick: QZ.onClick,
+          children: [(0, NZ.jsx)("div", {
             className: "MenuSideBarBodyTabIcon",
-            children: (0, Dt.jsx)(Nt.b, {
-              name: Bt.faIcon
+            children: (0, NZ.jsx)(GZ.d, {
+              name: QZ.faIcon
             })
-          }), (0, Dt.jsx)("div", {
-            children: Bt.title
-          }), (0, Dt.jsx)(Nt.b, {
+          }), (0, NZ.jsx)("div", {
+            children: QZ.title
+          }), (0, NZ.jsx)(GZ.d, {
             name: "arrow-right",
             className: "MenuSideBarLinkArrow"
           })]
@@ -1588,633 +1588,633 @@ export const modules = {
       })
     }
   },
-  39414: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => Lt
+  39875: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => yZ
     });
-    var kt = Bt(153),
-      St = Bt(2625),
-      Nt = Bt(4414),
-      gt = Bt(4338);
+    var aZ = QZ(164),
+      sZ = QZ(2696),
+      GZ = QZ(4573),
+      pZ = QZ(4493);
 
-    function Lt() {
+    function yZ() {
       const {
-        requestedGameNameWithVariation: tt,
-        gameNameWithVariation: rt,
-        lobbyName: Bt
-      } = (0, St.h)("connectedGame"), Lt = (0, gt.e)(tt, Bt, !1), Yt = (0, Nt.n)("customVariationTitle") || (0, kt.s)(rt || tt || "");
-      return null !== Lt && Yt ? `${Lt} ${Yt}` : Lt
+        requestedGameNameWithVariation: ZZ,
+        gameNameWithVariation: fZ,
+        lobbyName: QZ
+      } = (0, sZ.i)("connectedGame"), yZ = (0, pZ.b)(ZZ, QZ, !1), rZ = (0, GZ.i)("customVariationTitle") || (0, aZ.t)(fZ || ZZ || "");
+      return null !== yZ && rZ ? `${yZ} ${rZ}` : yZ
     }
   },
-  39536: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => gt
+  40005: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => pZ
     });
-    var kt = Bt(69),
-      St = Bt(13),
-      Nt = Bt(1895);
+    var aZ = QZ(74),
+      sZ = QZ(20),
+      GZ = QZ(1900);
 
-    function gt(tt) {
-      const [rt, Bt] = (0, kt.useState)((() => St.e.get("clientEscMenuOptions")[tt]));
-      return (0, Nt.e)("appManagerUpdated|clientEscMenuOptions", (rt => {
-        Bt(rt[tt])
-      })), rt
+    function pZ(ZZ) {
+      const [fZ, QZ] = (0, aZ.useState)((() => sZ.e.get("clientEscMenuOptions")[ZZ]));
+      return (0, GZ.i)("appManagerUpdated|clientEscMenuOptions", (fZ => {
+        QZ(fZ[ZZ])
+      })), fZ
     }
   },
-  10572: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => Nt
+  10808: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => GZ
     });
-    var kt = Bt(69),
-      St = Bt(31);
+    var aZ = QZ(74),
+      sZ = QZ(34);
 
-    function Nt(tt, rt) {
-      var Bt;
-      const [Nt, gt] = (0, kt.useState)(null !== (Bt = St.i.getItem(tt)) && void 0 !== Bt ? Bt : rt);
-      return [Nt, rt => {
-        St.i.setItem(tt, rt), gt(rt)
+    function GZ(ZZ, fZ) {
+      var QZ;
+      const [GZ, pZ] = (0, aZ.useState)(null !== (QZ = sZ.j.getItem(ZZ)) && void 0 !== QZ ? QZ : fZ);
+      return [GZ, fZ => {
+        sZ.j.setItem(ZZ, fZ), pZ(fZ)
       }]
     }
   },
-  39419: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => Lt
+  39883: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => yZ
     });
-    var kt = Bt(69),
-      St = Bt(956);
-    const Nt = 2e3,
-      gt = 1e3;
+    var aZ = QZ(74),
+      sZ = QZ(944);
+    const GZ = 2e3,
+      pZ = 1e3;
 
-    function Lt(tt) {
+    function yZ(ZZ) {
       let {
-        idleOnly: rt = !1
+        idleOnly: fZ = !1
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const [Bt, Lt] = (0, kt.useState)(tt);
-      return tt && !Bt && Lt(!0), (0, kt.useEffect)((() => {
-        if (Bt) return;
-        if (rt) return (0, St.b)() ? (0, St.c)((() => {
-          Lt(!0)
+      const [QZ, yZ] = (0, aZ.useState)(ZZ);
+      return ZZ && !QZ && yZ(!0), (0, aZ.useEffect)((() => {
+        if (QZ) return;
+        if (fZ) return (0, sZ.e)() ? (0, sZ.i)((() => {
+          yZ(!0)
         })) : void 0;
-        let tt = !0;
-        const kt = () => {
-            tt && (tt = !1, Lt(!0))
+        let ZZ = !0;
+        const aZ = () => {
+            ZZ && (ZZ = !1, yZ(!0))
           },
-          Yt = "function" === typeof window.requestIdleCallback,
-          Dt = Yt ? window.requestIdleCallback(kt, {
-            timeout: Nt
+          rZ = "function" === typeof window.requestIdleCallback,
+          NZ = rZ ? window.requestIdleCallback(aZ, {
+            timeout: GZ
           }) : void 0,
-          dt = setTimeout(kt, Yt ? Nt : gt);
+          gZ = setTimeout(aZ, rZ ? GZ : pZ);
         return () => {
-          tt = !1, clearTimeout(dt), void 0 !== Dt && window.cancelIdleCallback(Dt)
+          ZZ = !1, clearTimeout(gZ), void 0 !== NZ && window.cancelIdleCallback(NZ)
         }
-      }), [Bt, rt]), Bt
+      }), [QZ, fZ]), QZ
     }
   },
-  39546: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => St
+  40020: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => sZ
     });
-    var kt = Bt(69);
+    var aZ = QZ(74);
 
-    function St(tt, rt) {
-      (0, kt.useLayoutEffect)((() => {
-        if (!rt) return;
-        const Bt = document.documentElement.classList;
-        return Bt.add(tt), () => {
-          Bt.remove(tt)
+    function sZ(ZZ, fZ) {
+      (0, aZ.useLayoutEffect)((() => {
+        if (!fZ) return;
+        const QZ = document.documentElement.classList;
+        return QZ.add(ZZ), () => {
+          QZ.remove(ZZ)
         }
-      }), [tt, rt])
+      }), [ZZ, fZ])
     }
   },
-  39177: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => St
+  39635: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => sZ
     });
-    var kt = Bt(69);
+    var aZ = QZ(74);
 
-    function St(tt) {
+    function sZ(ZZ) {
       let {
-        attached: rt = !0,
-        onWheel: Bt
+        attached: fZ = !0,
+        onWheel: QZ
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const St = (0, kt.useRef)(Bt);
-      St.current = Bt, (0, kt.useEffect)((() => {
-        if (!rt) return;
-        const Bt = tt.current;
+      const sZ = (0, aZ.useRef)(QZ);
+      sZ.current = QZ, (0, aZ.useEffect)((() => {
+        if (!fZ) return;
+        const QZ = ZZ.current;
 
-        function kt(tt) {
-          var rt;
-          null === (rt = St.current) || void 0 === rt || rt.call(St), Math.abs(tt.deltaY) <= Math.abs(tt.deltaX) || Bt.scrollWidth <= Bt.clientWidth || (tt.preventDefault(), Bt.scrollLeft += tt.deltaY)
+        function aZ(ZZ) {
+          var fZ;
+          null === (fZ = sZ.current) || void 0 === fZ || fZ.call(sZ), Math.abs(ZZ.deltaY) <= Math.abs(ZZ.deltaX) || QZ.scrollWidth <= QZ.clientWidth || (ZZ.preventDefault(), QZ.scrollLeft += ZZ.deltaY)
         }
-        return Bt.addEventListener("wheel", kt, {
+        return QZ.addEventListener("wheel", aZ, {
           passive: !1
         }), () => {
-          Bt.removeEventListener("wheel", kt)
+          QZ.removeEventListener("wheel", aZ)
         }
-      }), [tt, rt])
+      }), [ZZ, fZ])
     }
   },
-  39388: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => dt,
-      d: () => xt
+  39851: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => gZ,
+      g: () => IZ
     });
-    var kt = Bt(13146),
-      St = Bt(19),
-      Nt = Bt(1895),
-      gt = Bt(39367),
-      Lt = Bt(39377);
-    const Yt = "bedwarsShopKey";
-    let Dt = null;
+    var aZ = QZ(13401),
+      sZ = QZ(23),
+      GZ = QZ(1900),
+      pZ = QZ(39829),
+      yZ = QZ(39841);
+    const rZ = "bedwarsShopKey";
+    let NZ = null;
 
-    function dt(tt, rt) {
-      const Bt = (0, Lt.I)(tt, (tt => (0, gt.c)(rt, tt, (0, kt.b)(tt, null))));
-      JSON.stringify(Bt) !== JSON.stringify(Dt) && (Dt = Bt, St.g.Fx(Yt, Bt, !0))
+    function gZ(ZZ, fZ) {
+      const QZ = (0, yZ.I)(ZZ, (ZZ => (0, pZ.f)(fZ, ZZ, (0, aZ.b)(ZZ, null))));
+      JSON.stringify(QZ) !== JSON.stringify(NZ) && (NZ = QZ, sZ.l.jI(rZ, QZ, !0))
     }
 
-    function xt() {
-      return (0, Nt.g)(Yt, Dt)
+    function IZ() {
+      return (0, GZ.k)(rZ, NZ)
     }
   },
-  39377: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      B: () => dt,
-      E: () => ct,
-      G: () => ft,
-      I: () => yt,
-      K: () => Ot,
-      O: () => ht,
-      P: () => Qt,
-      R: () => Zt,
-      d: () => Wt,
-      g: () => Yt,
-      k: () => nt,
-      o: () => jt,
-      p: () => Ut,
-      q: () => wt,
-      u: () => xt,
-      y: () => Dt
+  39841: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      A: () => gZ,
+      B: () => LZ,
+      F: () => zZ,
+      I: () => XZ,
+      K: () => AZ,
+      N: () => bZ,
+      R: () => JZ,
+      T: () => oZ,
+      e: () => qZ,
+      i: () => rZ,
+      j: () => CZ,
+      l: () => WZ,
+      p: () => KZ,
+      r: () => cZ,
+      s: () => IZ,
+      w: () => NZ
     });
-    var kt = Bt(39383),
-      St = Bt(39367),
-      Nt = Bt(1357);
-    const gt = {
+    var aZ = QZ(39848),
+      sZ = QZ(39829),
+      GZ = QZ(1415);
+    const pZ = {
         columns: 6,
         maxRows: 3,
         minTileWidth: 64,
         fullTiles: !1
       },
-      Lt = {
+      yZ = {
         columns: 4,
         maxRows: 4,
         minTileWidth: 64,
         fullTiles: !1
       };
 
-    function Yt(tt, rt) {
-      return (0, Nt.v)(tt, rt) ? "upright" : (0, Nt.m)(tt, rt) ? "phone" : "wide"
+    function rZ(ZZ, fZ) {
+      return (0, GZ.r)(ZZ, fZ) ? "upright" : (0, GZ.k)(ZZ, fZ) ? "phone" : "wide"
     }
 
-    function Dt(tt) {
-      return null === tt || "recycle" === tt
+    function NZ(ZZ) {
+      return null === ZZ || "recycle" === ZZ
     }
 
-    function dt(tt) {
-      return "done" === tt || "lost" === tt
+    function gZ(ZZ) {
+      return "done" === ZZ || "lost" === ZZ
     }
 
-    function xt(tt) {
-      return Object.keys(tt).some((rt => !!tt[rt].bedwars))
+    function IZ(ZZ) {
+      return Object.keys(ZZ).some((fZ => !!ZZ[fZ].bedwars))
     }
 
-    function nt(tt) {
-      const rt = [],
-        Bt = [];
-      for (const kt of (0, St.j)(tt)) {
-        const St = tt[kt].bedwars;
-        St ? rt.push({
-          categoryKey: kt,
-          tab: St.tab
-        }) : Bt.push({
-          categoryKey: kt,
+    function CZ(ZZ) {
+      const fZ = [],
+        QZ = [];
+      for (const aZ of (0, sZ.m)(ZZ)) {
+        const sZ = ZZ[aZ].bedwars;
+        sZ ? fZ.push({
+          categoryKey: aZ,
+          tab: sZ.tab
+        }) : QZ.push({
+          categoryKey: aZ,
           tab: null
         })
       }
-      return [...rt, ...Bt]
+      return [...fZ, ...QZ]
     }
 
-    function Ut(tt) {
-      return nt(tt).map((tt => {
+    function KZ(ZZ) {
+      return CZ(ZZ).map((ZZ => {
         let {
-          categoryKey: rt
-        } = tt;
-        return rt
+          categoryKey: fZ
+        } = ZZ;
+        return fZ
       }))
     }
 
-    function Mt(tt, rt) {
-      var Bt, kt;
-      return null !== (Bt = null === (kt = nt(tt).find((tt => {
+    function vZ(ZZ, fZ) {
+      var QZ, aZ;
+      return null !== (QZ = null === (aZ = CZ(ZZ).find((ZZ => {
         let {
-          tab: Bt
-        } = tt;
-        return rt(Bt)
-      }))) || void 0 === kt ? void 0 : kt.categoryKey) && void 0 !== Bt ? Bt : null
+          tab: QZ
+        } = ZZ;
+        return fZ(QZ)
+      }))) || void 0 === aZ ? void 0 : aZ.categoryKey) && void 0 !== QZ ? QZ : null
     }
 
-    function it(tt) {
-      for (const Bt in tt) {
-        var rt;
-        const kt = null === (rt = tt[Bt].bedwars) || void 0 === rt ? void 0 : rt.grid;
-        if (kt) return kt
+    function uZ(ZZ) {
+      for (const QZ in ZZ) {
+        var fZ;
+        const aZ = null === (fZ = ZZ[QZ].bedwars) || void 0 === fZ ? void 0 : fZ.grid;
+        if (aZ) return aZ
       }
       return null
     }
 
-    function Wt(tt, rt) {
-      const Bt = it(tt);
-      return Bt ? "upright" === rt ? {
-        ...Lt,
-        columns: Bt.uprightColumns,
+    function qZ(ZZ, fZ) {
+      const QZ = uZ(ZZ);
+      return QZ ? "upright" === fZ ? {
+        ...yZ,
+        columns: QZ.uprightColumns,
         fullTiles: !0
-      } : "phone" === rt ? {
-        columns: Bt.columns,
+      } : "phone" === fZ ? {
+        columns: QZ.columns,
         maxRows: 2,
         minTileWidth: 60,
         fullTiles: !0
       } : {
-        ...gt,
-        columns: Bt.columns
-      } : "upright" === rt ? Lt : gt
+        ...pZ,
+        columns: QZ.columns
+      } : "upright" === fZ ? yZ : pZ
     }
 
-    function ft(tt, rt) {
-      return it(tt) ? rt.maxRows : Math.min(rt.maxRows, function(tt, rt) {
+    function zZ(ZZ, fZ) {
+      return uZ(ZZ) ? fZ.maxRows : Math.min(fZ.maxRows, function(ZZ, fZ) {
         let {
-          columns: Bt
-        } = rt, kt = 1;
+          columns: QZ
+        } = fZ, aZ = 1;
         for (const {
-            categoryKey: St,
-            tab: Nt
+            categoryKey: sZ,
+            tab: GZ
           }
-          of nt(tt)) Dt(Nt) || (kt = Math.max(kt, Xt(tt[St].items, Bt)));
-        return kt
-      }(tt, rt))
+          of CZ(ZZ)) NZ(GZ) || (aZ = Math.max(aZ, nZ(ZZ[sZ].items, QZ)));
+        return aZ
+      }(ZZ, fZ))
     }
 
-    function Kt(tt, rt, Bt) {
-      const kt = new Map;
+    function hZ(ZZ, fZ, QZ) {
+      const aZ = new Map;
       for (const {
-          categoryKey: St,
-          tab: Nt
+          categoryKey: sZ,
+          tab: GZ
         }
-        of nt(tt)) {
-        if (Dt(Nt)) continue;
-        const gt = tt[St].items,
-          Lt = Math.max(1, Xt(gt, rt.columns, Qt(tt, St, Bt))),
-          Yt = wt(gt) ? Lt : 0;
-        kt.set(`${Lt}:${Yt}`, {
-          rows: Lt,
-          chipRows: Yt
+        of CZ(ZZ)) {
+        if (NZ(GZ)) continue;
+        const pZ = ZZ[sZ].items,
+          yZ = Math.max(1, nZ(pZ, fZ.columns, JZ(ZZ, sZ, QZ))),
+          rZ = cZ(pZ) ? yZ : 0;
+        aZ.set(`${yZ}:${rZ}`, {
+          rows: yZ,
+          chipRows: rZ
         })
       }
-      return [...kt.values()]
+      return [...aZ.values()]
     }
 
-    function Zt(tt, rt, Bt) {
-      return `max(${[{rows:ft(tt,rt),chipRows:0},...Kt(tt,rt,Bt)].map((tt=>{let{rows:rt,chipRows:Bt}=tt;return`
+    function oZ(ZZ, fZ, QZ) {
+      return `max(${[{rows:zZ(ZZ,fZ),chipRows:0},...hZ(ZZ,fZ,QZ)].map((ZZ=>{let{rows:fZ,chipRows:QZ}=ZZ;return`
       $ {
-        rt
+        fZ
       }*
       var (--bwTileH) + $ {
-        Bt
+        QZ
       }*
       var (--bwChipH) + $ {
-        rt - 1
+        fZ - 1
       }*
       var (--bwGap)`})).join(", ")})`
     }
 
-    function Xt(tt, rt) {
-      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const kt = null !== Bt && void 0 !== Bt ? Bt : Math.ceil(Ot(tt).length / rt);
-      return jt(tt).length > 0 ? kt + 1 : kt
+    function nZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const aZ = null !== QZ && void 0 !== QZ ? QZ : Math.ceil(AZ(ZZ).length / fZ);
+      return WZ(ZZ).length > 0 ? aZ + 1 : aZ
     }
 
-    function Qt(tt, rt, Bt) {
-      var kt;
-      const St = it(tt);
-      return "upright" === Bt && St && null !== (kt = tt[rt].bedwars) && void 0 !== kt && kt.transposeUpright ? St.columns : null
+    function JZ(ZZ, fZ, QZ) {
+      var aZ;
+      const sZ = uZ(ZZ);
+      return "upright" === QZ && sZ && null !== (aZ = ZZ[fZ].bedwars) && void 0 !== aZ && aZ.transposeUpright ? sZ.columns : null
     }
 
-    function wt(tt) {
-      return Object.values(tt).some((tt => {
-        var rt;
-        return void 0 !== (null === (rt = tt.bedwars) || void 0 === rt ? void 0 : rt.chipIn)
+    function cZ(ZZ) {
+      return Object.values(ZZ).some((ZZ => {
+        var fZ;
+        return void 0 !== (null === (fZ = ZZ.bedwars) || void 0 === fZ ? void 0 : fZ.chipIn)
       }))
     }
 
-    function ht(tt, rt) {
-      const Bt = tt.bedwars;
-      return null !== Bt && void 0 !== Bt && Bt.lost ? "lost" : !1 === tt.canBuy || null !== Bt && void 0 !== Bt && Bt.tiers && Bt.tiers.owned >= Bt.tiers.total ? "done" : rt ? "buy" : "short"
+    function bZ(ZZ, fZ) {
+      const QZ = ZZ.bedwars;
+      return null !== QZ && void 0 !== QZ && QZ.lost ? "lost" : !1 === ZZ.canBuy || null !== QZ && void 0 !== QZ && QZ.tiers && QZ.tiers.owned >= QZ.tiers.total ? "done" : fZ ? "buy" : "short"
     }
 
-    function Ot(tt) {
-      return (0, St.j)(tt).filter((rt => {
-        var Bt;
-        return !(null !== (Bt = tt[rt].bedwars) && void 0 !== Bt && Bt.board)
+    function AZ(ZZ) {
+      return (0, sZ.m)(ZZ).filter((fZ => {
+        var QZ;
+        return !(null !== (QZ = ZZ[fZ].bedwars) && void 0 !== QZ && QZ.board)
       }))
     }
 
-    function jt(tt) {
-      const rt = [];
-      for (const St of kt.f)
-        for (const kt in tt) {
-          var Bt;
-          (null === (Bt = tt[kt].bedwars) || void 0 === Bt ? void 0 : Bt.board) === St && rt.push({
-            stat: St,
-            itemKey: kt
+    function WZ(ZZ) {
+      const fZ = [];
+      for (const sZ of aZ.f)
+        for (const aZ in ZZ) {
+          var QZ;
+          (null === (QZ = ZZ[aZ].bedwars) || void 0 === QZ ? void 0 : QZ.board) === sZ && fZ.push({
+            stat: sZ,
+            itemKey: aZ
           })
         }
-      return rt
+      return fZ
     }
-    const Pt = ["quickBuy", "luckyBlocks"];
+    const SZ = ["quickBuy", "luckyBlocks"];
 
-    function ct(tt) {
-      return null !== tt && Pt.includes(tt)
-    }
-
-    function bt(tt) {
-      var rt;
-      return null !== (rt = Mt(tt, ct)) && void 0 !== rt ? rt : Mt(tt, (tt => "upgrades" === tt))
+    function LZ(ZZ) {
+      return null !== ZZ && SZ.includes(ZZ)
     }
 
-    function mt(tt, rt) {
-      const Bt = Mt(tt, ct);
-      return null !== Bt && Object.values(tt[Bt].items).some(rt)
+    function eZ(ZZ) {
+      var fZ;
+      return null !== (fZ = vZ(ZZ, LZ)) && void 0 !== fZ ? fZ : vZ(ZZ, (ZZ => "upgrades" === ZZ))
     }
 
-    function yt(tt, rt) {
-      return xt(tt) ? {
-        opens: bt(tt),
-        goldDot: mt(tt, rt)
+    function MZ(ZZ, fZ) {
+      const QZ = vZ(ZZ, LZ);
+      return null !== QZ && Object.values(ZZ[QZ].items).some(fZ)
+    }
+
+    function XZ(ZZ, fZ) {
+      return IZ(ZZ) ? {
+        opens: eZ(ZZ),
+        goldDot: MZ(ZZ, fZ)
       } : null
     }
   },
-  39306: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => ft
+  39762: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => zZ
     });
-    Bt(39308);
-    var kt = Bt(1313),
-      St = Bt.n(kt),
-      Nt = Bt(69),
-      gt = Bt(39304);
+    QZ(39768);
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(74),
+      pZ = QZ(39756);
 
-    function Lt(tt, rt) {
-      return Math.max(1, Math.round(tt * rt))
+    function yZ(ZZ, fZ) {
+      return Math.max(1, Math.round(ZZ * fZ))
     }
 
-    function Yt(tt, rt) {
-      const Bt = rt * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        kt = function(tt, rt) {
-          if (tt.lines) return Lt(tt.lineThickness, rt) % 2;
-          if (tt.dot) return Lt(tt.dotSize, rt) % 2;
-          return Dt(tt, rt) % 2
-        }(tt, rt),
-        St = dt(tt.lineThickness * Bt, kt),
-        Nt = Lt(tt.lineLength, Bt),
-        gt = Math.round(tt.gap * Bt),
-        Yt = tt.outline > 0 ? Lt(tt.outline, Bt) : 0,
-        nt = [];
-      if (tt.lines && (nt.push({
-          x: St + gt,
+    function rZ(ZZ, fZ) {
+      const QZ = fZ * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        aZ = function(ZZ, fZ) {
+          if (ZZ.lines) return yZ(ZZ.lineThickness, fZ) % 2;
+          if (ZZ.dot) return yZ(ZZ.dotSize, fZ) % 2;
+          return NZ(ZZ, fZ) % 2
+        }(ZZ, fZ),
+        sZ = gZ(ZZ.lineThickness * QZ, aZ),
+        GZ = yZ(ZZ.lineLength, QZ),
+        pZ = Math.round(ZZ.gap * QZ),
+        rZ = ZZ.outline > 0 ? yZ(ZZ.outline, QZ) : 0,
+        CZ = [];
+      if (ZZ.lines && (CZ.push({
+          x: sZ + pZ,
           y: 0,
-          w: Nt,
-          h: St,
+          w: GZ,
+          h: sZ,
           arm: "right"
-        }), nt.push({
-          x: -gt - Nt,
+        }), CZ.push({
+          x: -pZ - GZ,
           y: 0,
-          w: Nt,
-          h: St,
+          w: GZ,
+          h: sZ,
           arm: "left"
-        }), nt.push({
+        }), CZ.push({
           x: 0,
-          y: St + gt,
-          w: St,
-          h: Nt,
+          y: sZ + pZ,
+          w: sZ,
+          h: GZ,
           arm: "down"
-        }), tt.tStyle || nt.push({
+        }), ZZ.tStyle || CZ.push({
           x: 0,
-          y: -gt - Nt,
-          w: St,
-          h: Nt,
+          y: -pZ - GZ,
+          w: sZ,
+          h: GZ,
           arm: "up"
-        }), 0 === gt && nt.push({
+        }), 0 === pZ && CZ.push({
           x: 0,
           y: 0,
-          w: St,
-          h: St
-        })), tt.dot) {
-        const rt = dt(tt.dotSize * Bt, kt),
-          Nt = tt.lines && 0 === gt && tt.dotSize > tt.lineThickness ? Math.max(rt, St + 2) : rt,
-          Lt = (St - Nt) / 2;
-        nt.push({
-          x: Lt,
-          y: Lt,
-          w: Nt,
-          h: Nt
+          w: sZ,
+          h: sZ
+        })), ZZ.dot) {
+        const fZ = gZ(ZZ.dotSize * QZ, aZ),
+          GZ = ZZ.lines && 0 === pZ && ZZ.dotSize > ZZ.lineThickness ? Math.max(fZ, sZ + 2) : fZ,
+          yZ = (sZ - GZ) / 2;
+        CZ.push({
+          x: yZ,
+          y: yZ,
+          w: GZ,
+          h: GZ
         })
       }
-      const Ut = nt.map((tt => ({
-        ...tt,
-        x: tt.x - Yt,
-        y: tt.y - Yt,
-        w: tt.w + 2 * Yt,
-        h: tt.h + 2 * Yt
+      const KZ = CZ.map((ZZ => ({
+        ...ZZ,
+        x: ZZ.x - rZ,
+        y: ZZ.y - rZ,
+        w: ZZ.w + 2 * rZ,
+        h: ZZ.h + 2 * rZ
       })));
-      let Mt = null,
-        it = null;
-      if (tt.circle) {
-        const rt = Lt(tt.circleThickness, Bt),
-          Nt = function(tt, rt) {
-            return tt + (tt % 2 === rt ? 0 : 1)
-          }(Dt(tt, Bt), kt),
-          gt = (St - Nt) / 2;
-        Mt = xt(gt, Nt, rt), Yt > 0 && (it = xt(gt - Yt, Nt + 2 * Yt, rt + 2 * Yt))
+      let vZ = null,
+        uZ = null;
+      if (ZZ.circle) {
+        const fZ = yZ(ZZ.circleThickness, QZ),
+          GZ = function(ZZ, fZ) {
+            return ZZ + (ZZ % 2 === fZ ? 0 : 1)
+          }(NZ(ZZ, QZ), aZ),
+          pZ = (sZ - GZ) / 2;
+        vZ = IZ(pZ, GZ, fZ), rZ > 0 && (uZ = IZ(pZ - rZ, GZ + 2 * rZ, fZ + 2 * rZ))
       }
       return {
-        cell: St,
-        fills: nt,
-        outlines: Yt > 0 ? Ut : [],
-        ring: Mt,
-        ringOutline: it
+        cell: sZ,
+        fills: CZ,
+        outlines: rZ > 0 ? KZ : [],
+        ring: vZ,
+        ringOutline: uZ
       }
     }
 
-    function Dt(tt, rt) {
-      return Math.round(tt.circleRadius * rt * 2 + Lt(tt.circleThickness, rt))
+    function NZ(ZZ, fZ) {
+      return Math.round(ZZ.circleRadius * fZ * 2 + yZ(ZZ.circleThickness, fZ))
     }
 
-    function dt(tt, rt) {
-      return Math.max(2 - rt, 2 * Math.round((tt - rt) / 2) + rt)
+    function gZ(ZZ, fZ) {
+      return Math.max(2 - fZ, 2 * Math.round((ZZ - fZ) / 2) + fZ)
     }
 
-    function xt(tt, rt, Bt) {
-      const kt = 2 * Bt >= rt - 1;
+    function IZ(ZZ, fZ, QZ) {
+      const aZ = 2 * QZ >= fZ - 1;
       return {
-        x: tt,
-        y: tt,
-        size: rt,
-        border: Math.min(Bt, Math.floor(rt / 2)),
-        filled: kt
+        x: ZZ,
+        y: ZZ,
+        size: fZ,
+        border: Math.min(QZ, Math.floor(fZ / 2)),
+        filled: aZ
       }
     }
-    var nt = Bt(1338);
-    const Ut = 1.4,
-      Mt = .999,
-      it = .001;
+    var CZ = QZ(1395);
+    const KZ = 1.4,
+      vZ = .999,
+      uZ = .001;
 
-    function Wt(tt) {
-      return String(tt ? Mt : it)
+    function qZ(ZZ) {
+      return String(ZZ ? vZ : uZ)
     }
 
-    function ft(tt) {
-      return "classic" === tt.settings.style ? (0, nt.jsx)(Xt, {
-        ...tt
-      }) : (0, nt.jsx)(ct, {
-        ...tt
+    function zZ(ZZ) {
+      return "classic" === ZZ.settings.style ? (0, CZ.jsx)(nZ, {
+        ...ZZ
+      }) : (0, CZ.jsx)(LZ, {
+        ...ZZ
       })
     }
-    const Kt = .125;
+    const hZ = .125;
 
-    function Zt(tt, rt) {
-      const Bt = {};
-      if (tt.color !== gt.f.color && (Bt.color = (0, gt.i)(tt.color)), tt.opacity !== gt.f.opacity && (Bt.opacity = tt.opacity / 100), tt.outline !== gt.f.outline || tt.outlineColor !== gt.f.outlineColor) {
-        const rt = tt.outline,
-          kt = (0, gt.i)(tt.outlineColor);
-        Bt.textShadow = rt > 0 ? `-${rt}px 0 ${kt}, 0 ${rt}px ${kt}, ${rt}px 0 ${kt}, 0 -${rt}px ${kt}` : "none"
+    function oZ(ZZ, fZ) {
+      const QZ = {};
+      if (ZZ.color !== pZ.g.color && (QZ.color = (0, pZ.l)(ZZ.color)), ZZ.opacity !== pZ.g.opacity && (QZ.opacity = ZZ.opacity / 100), ZZ.outline !== pZ.g.outline || ZZ.outlineColor !== pZ.g.outlineColor) {
+        const fZ = ZZ.outline,
+          aZ = (0, pZ.l)(ZZ.outlineColor);
+        QZ.textShadow = fZ > 0 ? `-${fZ}px 0 ${aZ}, 0 ${fZ}px ${aZ}, ${fZ}px 0 ${aZ}, 0 -${fZ}px ${aZ}` : "none"
       }
-      if (tt.size !== gt.f.size) {
-        const kt = tt.size / 100;
-        Bt.fontSize = rt ? `calc(max(1.3rem, 18px) * ${kt})` : `calc(1.3rem * ${kt})`, Bt.marginTop = `-${Kt}em`, Bt.transformOrigin = `50% calc(50% + ${Kt}em)`
+      if (ZZ.size !== pZ.g.size) {
+        const aZ = ZZ.size / 100;
+        QZ.fontSize = fZ ? `calc(max(1.3rem, 18px) * ${aZ})` : `calc(1.3rem * ${aZ})`, QZ.marginTop = `-${hZ}em`, QZ.transformOrigin = `50% calc(50% + ${hZ}em)`
       }
-      return Bt
+      return QZ
     }
 
-    function Xt(tt) {
+    function nZ(ZZ) {
       let {
-        settings: rt,
-        touch: Bt,
-        inPreview: kt,
-        inEditor: gt,
-        pressed: Lt = !1,
-        pressRef: Yt
-      } = tt;
-      const Dt = (0, Nt.useRef)(null),
-        dt = (0, Nt.useRef)(null),
-        xt = void 0 !== Yt && rt.growOnClick;
-      (0, Nt.useLayoutEffect)((() => {
-        if (Yt && xt) return Yt.current = tt => {
-          Dt.current && dt.current && (Dt.current.style.opacity = Wt(!tt), dt.current.style.opacity = Wt(tt))
+        settings: fZ,
+        touch: QZ,
+        inPreview: aZ,
+        inEditor: pZ,
+        pressed: yZ = !1,
+        pressRef: rZ
+      } = ZZ;
+      const NZ = (0, GZ.useRef)(null),
+        gZ = (0, GZ.useRef)(null),
+        IZ = void 0 !== rZ && fZ.growOnClick;
+      (0, GZ.useLayoutEffect)((() => {
+        if (rZ && IZ) return rZ.current = ZZ => {
+          NZ.current && gZ.current && (NZ.current.style.opacity = qZ(!ZZ), gZ.current.style.opacity = qZ(ZZ))
         }, () => {
-          Yt.current = null
+          rZ.current = null
         }
-      }), [Yt, xt]);
-      const Mt = tt => (0, nt.jsx)("div", {
-        className: St()("Crosshair", {
-          Touch: Bt,
-          CrosshairInPreview: kt,
-          CrosshairInEditor: gt || kt
+      }), [rZ, IZ]);
+      const vZ = ZZ => (0, CZ.jsx)("div", {
+        className: sZ()("Crosshair", {
+          Touch: QZ,
+          CrosshairInPreview: aZ,
+          CrosshairInEditor: pZ || aZ
         }),
         style: {
-          transform: tt ? `scale(${Ut})` : "scale(1)",
-          ...Zt(rt, Bt)
+          transform: ZZ ? `scale(${KZ})` : "scale(1)",
+          ...oZ(fZ, QZ)
         },
         children: "+"
       });
-      return xt ? (0, nt.jsxs)(nt.Fragment, {
-        children: [(0, nt.jsx)("div", {
+      return IZ ? (0, CZ.jsxs)(CZ.Fragment, {
+        children: [(0, CZ.jsx)("div", {
           className: "CrosshairPressSwap",
-          ref: Dt,
+          ref: NZ,
           style: {
-            opacity: Wt(!Lt)
+            opacity: qZ(!yZ)
           },
-          children: Mt(!1)
-        }), (0, nt.jsx)("div", {
+          children: vZ(!1)
+        }), (0, CZ.jsx)("div", {
           className: "CrosshairPressSwap",
-          ref: dt,
+          ref: gZ,
           style: {
-            opacity: Wt(Lt)
+            opacity: qZ(yZ)
           },
-          children: Mt(!0)
+          children: vZ(!0)
         })]
-      }) : Mt(Lt && rt.growOnClick)
+      }) : vZ(yZ && fZ.growOnClick)
     }
 
-    function Qt(tt, rt) {
-      return tt / rt + "px"
+    function JZ(ZZ, fZ) {
+      return ZZ / fZ + "px"
     }
 
-    function wt(tt, rt, Bt, kt) {
+    function cZ(ZZ, fZ, QZ, aZ) {
       return {
-        ...jt(tt, rt, Bt),
-        width: Qt(tt.w, Bt),
-        height: Qt(tt.h, Bt),
-        background: kt
+        ...WZ(ZZ, fZ, QZ),
+        width: JZ(ZZ.w, QZ),
+        height: JZ(ZZ.h, QZ),
+        background: aZ
       }
     }
 
-    function ht(tt, rt, Bt) {
+    function bZ(ZZ, fZ, QZ) {
       return {
-        left: Qt(tt.x, rt),
-        top: Qt(tt.y, rt),
-        width: Qt(tt.size, rt),
-        height: Qt(tt.size, rt),
-        borderWidth: Qt(tt.border, rt),
-        borderColor: Bt,
-        background: tt.filled ? Bt : void 0
+        left: JZ(ZZ.x, fZ),
+        top: JZ(ZZ.y, fZ),
+        width: JZ(ZZ.size, fZ),
+        height: JZ(ZZ.size, fZ),
+        borderWidth: JZ(ZZ.border, fZ),
+        borderColor: QZ,
+        background: ZZ.filled ? QZ : void 0
       }
     }
-    const Ot = {
+    const AZ = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function jt(tt, rt, Bt) {
-      const [kt, St] = tt.arm ? Ot[tt.arm] : [0, 0], Nt = Math.round(rt * Bt);
+    function WZ(ZZ, fZ, QZ) {
+      const [aZ, sZ] = ZZ.arm ? AZ[ZZ.arm] : [0, 0], GZ = Math.round(fZ * QZ);
       return {
-        left: Qt(tt.x + kt * Nt, Bt),
-        top: Qt(tt.y + St * Nt, Bt)
+        left: JZ(ZZ.x + aZ * GZ, QZ),
+        top: JZ(ZZ.y + sZ * GZ, QZ)
       }
     }
 
-    function Pt(tt) {
-      return tt.arm ? {
-        "data-arm": tt.arm,
-        "data-x": tt.x,
-        "data-y": tt.y
+    function SZ(ZZ) {
+      return ZZ.arm ? {
+        "data-arm": ZZ.arm,
+        "data-x": ZZ.x,
+        "data-y": ZZ.y
       } : {}
     }
 
-    function ct(tt) {
+    function LZ(ZZ) {
       let {
-        settings: rt,
-        inPreview: Bt,
-        inEditor: kt,
-        pressed: Lt = !1,
-        spread: Dt,
-        spreadRef: dt
-      } = tt;
-      const xt = (0, Nt.useRef)(null),
+        settings: fZ,
+        inPreview: QZ,
+        inEditor: aZ,
+        pressed: yZ = !1,
+        spread: NZ,
+        spreadRef: gZ
+      } = ZZ;
+      const IZ = (0, GZ.useRef)(null),
         {
-          box: Mt,
-          dpr: it
-        } = function(tt) {
-          const [rt, Bt] = (0, Nt.useState)({
+          box: vZ,
+          dpr: uZ
+        } = function(ZZ) {
+          const [fZ, QZ] = (0, GZ.useState)({
             box: {
               left: 0,
               top: 0,
@@ -2223,200 +2223,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, Nt.useLayoutEffect)((() => {
-            const rt = tt.current;
-            if (!rt) return;
-            const kt = () => {
-              const tt = rt.getBoundingClientRect(),
-                kt = window.devicePixelRatio || 1;
-              Bt((rt => rt.dpr === kt && rt.box.left === tt.left && rt.box.top === tt.top && rt.box.width === tt.width && rt.box.height === tt.height ? rt : {
+          return (0, GZ.useLayoutEffect)((() => {
+            const fZ = ZZ.current;
+            if (!fZ) return;
+            const aZ = () => {
+              const ZZ = fZ.getBoundingClientRect(),
+                aZ = window.devicePixelRatio || 1;
+              QZ((fZ => fZ.dpr === aZ && fZ.box.left === ZZ.left && fZ.box.top === ZZ.top && fZ.box.width === ZZ.width && fZ.box.height === ZZ.height ? fZ : {
                 box: {
-                  left: tt.left,
-                  top: tt.top,
-                  width: tt.width,
-                  height: tt.height
+                  left: ZZ.left,
+                  top: ZZ.top,
+                  width: ZZ.width,
+                  height: ZZ.height
                 },
-                dpr: kt
+                dpr: aZ
               }))
             };
-            kt();
-            const St = new ResizeObserver(kt);
-            return St.observe(rt), window.addEventListener("resize", kt), window.addEventListener("scroll", kt, !0), () => {
-              St.disconnect(), window.removeEventListener("resize", kt), window.removeEventListener("scroll", kt, !0)
+            aZ();
+            const sZ = new ResizeObserver(aZ);
+            return sZ.observe(fZ), window.addEventListener("resize", aZ), window.addEventListener("scroll", aZ, !0), () => {
+              sZ.disconnect(), window.removeEventListener("resize", aZ), window.removeEventListener("scroll", aZ, !0)
             }
-          }), [tt]), rt
-        }(xt),
-        Wt = (0, Nt.useRef)(it);
-      Wt.current = it;
-      const ft = Yt(rt, it, Lt && rt.growOnClick ? Ut : 1),
-        Kt = function(tt, rt, Bt) {
-          const kt = Math.round((tt.left + tt.width / 2) * Bt - rt / 2),
-            St = Math.round((tt.top + tt.height / 2) * Bt - rt / 2);
+          }), [ZZ]), fZ
+        }(IZ),
+        qZ = (0, GZ.useRef)(uZ);
+      qZ.current = uZ;
+      const zZ = rZ(fZ, uZ, yZ && fZ.growOnClick ? KZ : 1),
+        hZ = function(ZZ, fZ, QZ) {
+          const aZ = Math.round((ZZ.left + ZZ.width / 2) * QZ - fZ / 2),
+            sZ = Math.round((ZZ.top + ZZ.height / 2) * QZ - fZ / 2);
           return {
-            x: kt / Bt - tt.left,
-            y: St / Bt - tt.top
+            x: aZ / QZ - ZZ.left,
+            y: sZ / QZ - ZZ.top
           }
-        }(Mt, ft.cell, it),
-        Zt = (0, gt.i)(rt.color),
-        Xt = (0, gt.i)(rt.outlineColor),
-        Qt = (0, Nt.useRef)(0);
-      (0, Nt.useLayoutEffect)((() => {
-        if (dt) return dt.current = tt => {
-          var rt;
-          Qt.current = tt, null === (rt = xt.current) || void 0 === rt || rt.querySelectorAll("[data-arm]").forEach((rt => {
-            Object.assign(rt.style, jt(function(tt) {
+        }(vZ, zZ.cell, uZ),
+        oZ = (0, pZ.l)(fZ.color),
+        nZ = (0, pZ.l)(fZ.outlineColor),
+        JZ = (0, GZ.useRef)(0);
+      (0, GZ.useLayoutEffect)((() => {
+        if (gZ) return gZ.current = ZZ => {
+          var fZ;
+          JZ.current = ZZ, null === (fZ = IZ.current) || void 0 === fZ || fZ.querySelectorAll("[data-arm]").forEach((fZ => {
+            Object.assign(fZ.style, WZ(function(ZZ) {
               return {
-                x: Number(tt.dataset.x),
-                y: Number(tt.dataset.y),
-                arm: tt.dataset.arm
+                x: Number(ZZ.dataset.x),
+                y: Number(ZZ.dataset.y),
+                arm: ZZ.dataset.arm
               }
-            }(rt), tt, Wt.current))
+            }(fZ), ZZ, qZ.current))
           }))
         }, () => {
-          dt.current = null
+          gZ.current = null
         }
-      }), [dt]);
-      const Ot = null !== Dt && void 0 !== Dt ? Dt : Qt.current;
-      return (0, nt.jsx)("div", {
-        ref: xt,
-        className: St()("CrosshairShapes", {
-          CrosshairInPreview: Bt,
-          CrosshairInEditor: kt || Bt,
-          CrosshairSpreads: void 0 !== dt
+      }), [gZ]);
+      const AZ = null !== NZ && void 0 !== NZ ? NZ : JZ.current;
+      return (0, CZ.jsx)("div", {
+        ref: IZ,
+        className: sZ()("CrosshairShapes", {
+          CrosshairInPreview: QZ,
+          CrosshairInEditor: aZ || QZ,
+          CrosshairSpreads: void 0 !== gZ
         }),
-        children: (0, nt.jsx)("div", {
+        children: (0, CZ.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: Kt.x,
-            top: Kt.y,
-            opacity: rt.opacity / 100
+            left: hZ.x,
+            top: hZ.y,
+            opacity: fZ.opacity / 100
           },
-          children: (0, nt.jsxs)("div", {
+          children: (0, CZ.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [ft.ringOutline && (0, nt.jsx)("div", {
+            children: [zZ.ringOutline && (0, CZ.jsx)("div", {
               className: "CrosshairRing",
-              style: ht(ft.ringOutline, it, Xt)
-            }), ft.outlines.map(((tt, rt) => (0, nt.jsx)("div", {
+              style: bZ(zZ.ringOutline, uZ, nZ)
+            }), zZ.outlines.map(((ZZ, fZ) => (0, CZ.jsx)("div", {
               className: "CrosshairPart",
-              ...Pt(tt),
-              style: wt(tt, Ot, it, Xt)
-            }, `o${rt}`))), ft.ring && (0, nt.jsx)("div", {
+              ...SZ(ZZ),
+              style: cZ(ZZ, AZ, uZ, nZ)
+            }, `o${fZ}`))), zZ.ring && (0, CZ.jsx)("div", {
               className: "CrosshairRing",
-              style: ht(ft.ring, it, Zt)
-            }), ft.fills.map(((tt, rt) => (0, nt.jsx)("div", {
+              style: bZ(zZ.ring, uZ, oZ)
+            }), zZ.fills.map(((ZZ, fZ) => (0, CZ.jsx)("div", {
               className: "CrosshairPart",
-              ...Pt(tt),
-              style: wt(tt, Ot, it, Zt)
-            }, `f${rt}`)))]
+              ...SZ(ZZ),
+              style: cZ(ZZ, AZ, uZ, oZ)
+            }, `f${fZ}`)))]
           })
         })
       })
     }
   },
-  39311: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => dt,
-      d: () => Wt,
-      f: () => it
+  39774: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => gZ,
+      g: () => qZ,
+      i: () => uZ
     });
-    var kt = Bt(39304);
-    const St = "XH1-",
-      Nt = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      gt = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      Lt = ["color", "outlineColor"],
-      Yt = 1 + 3 * Lt.length + gt.length + 1,
-      Dt = Math.ceil(8 * Yt / Math.log2(62)),
-      dt = St.length + Dt;
+    var aZ = QZ(39756);
+    const sZ = "XH1-",
+      GZ = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      pZ = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      yZ = ["color", "outlineColor"],
+      rZ = 1 + 3 * yZ.length + pZ.length + 1,
+      NZ = Math.ceil(8 * rZ / Math.log2(62)),
+      gZ = sZ.length + NZ;
 
-    function xt(tt) {
-      let rt = 90;
-      for (const Bt of tt) rt = 31 * rt + Bt & 255;
-      return rt
+    function IZ(ZZ) {
+      let fZ = 90;
+      for (const QZ of ZZ) fZ = 31 * fZ + QZ & 255;
+      return fZ
     }
-    const nt = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      Ut = BigInt(nt.length);
+    const CZ = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      KZ = BigInt(CZ.length);
 
-    function Mt(tt, rt) {
-      let Bt = 0n;
-      for (const St of tt) {
-        const tt = nt.indexOf(St);
-        if (tt < 0) return null;
-        Bt = Bt * Ut + BigInt(tt)
+    function vZ(ZZ, fZ) {
+      let QZ = 0n;
+      for (const sZ of ZZ) {
+        const ZZ = CZ.indexOf(sZ);
+        if (ZZ < 0) return null;
+        QZ = QZ * KZ + BigInt(ZZ)
       }
-      if (Bt >> BigInt(8 * rt) !== 0n) return null;
-      const kt = [];
-      for (let St = 0; St < rt; St++) kt.unshift(Number(0xffn & Bt)), Bt >>= 8n;
-      return kt
+      if (QZ >> BigInt(8 * fZ) !== 0n) return null;
+      const aZ = [];
+      for (let sZ = 0; sZ < fZ; sZ++) aZ.unshift(Number(0xffn & QZ)), QZ >>= 8n;
+      return aZ
     }
 
-    function it(tt) {
-      let rt = "shapes" === tt.style ? 1 : 0;
-      Nt.forEach(((Bt, kt) => {
-        tt[Bt] && (rt |= 1 << kt + 1)
+    function uZ(ZZ) {
+      let fZ = "shapes" === ZZ.style ? 1 : 0;
+      GZ.forEach(((QZ, aZ) => {
+        ZZ[QZ] && (fZ |= 1 << aZ + 1)
       }));
-      const Bt = [rt];
-      for (const St of Lt) {
-        const rt = (0, kt.g)(St, tt[St]);
-        Bt.push(rt >> 16 & 255, rt >> 8 & 255, 255 & rt)
+      const QZ = [fZ];
+      for (const sZ of yZ) {
+        const fZ = (0, aZ.i)(sZ, ZZ[sZ]);
+        QZ.push(fZ >> 16 & 255, fZ >> 8 & 255, 255 & fZ)
       }
-      for (const St of gt) {
+      for (const sZ of pZ) {
         const {
-          min: rt,
-          step: Nt
-        } = kt.c[St];
-        Bt.push(Math.round(((0, kt.g)(St, tt[St]) - rt) / Nt))
+          min: fZ,
+          step: GZ
+        } = aZ.d[sZ];
+        QZ.push(Math.round(((0, aZ.i)(sZ, ZZ[sZ]) - fZ) / GZ))
       }
-      return Bt.push(xt(Bt)), St + function(tt, rt) {
-        let Bt = 0n;
-        for (const St of tt) Bt = Bt << 8n | BigInt(St);
-        let kt = "";
-        for (let St = 0; St < rt; St++) kt = nt[Number(Bt % Ut)] + kt, Bt /= Ut;
-        return kt
-      }(Bt, Dt)
+      return QZ.push(IZ(QZ)), sZ + function(ZZ, fZ) {
+        let QZ = 0n;
+        for (const sZ of ZZ) QZ = QZ << 8n | BigInt(sZ);
+        let aZ = "";
+        for (let sZ = 0; sZ < fZ; sZ++) aZ = CZ[Number(QZ % KZ)] + aZ, QZ /= KZ;
+        return aZ
+      }(QZ, NZ)
     }
 
-    function Wt(tt) {
-      for (const rt of tt.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${Dt}})`, "gi"))) {
-        const tt = ft(Mt(rt[1], Yt));
-        if (tt) return tt
+    function qZ(ZZ) {
+      for (const fZ of ZZ.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${NZ}})`, "gi"))) {
+        const ZZ = zZ(vZ(fZ[1], rZ));
+        if (ZZ) return ZZ
       }
       return null
     }
 
-    function ft(tt) {
-      if (!tt || tt.length !== Yt || xt(tt.slice(0, -1)) !== tt[tt.length - 1]) return null;
-      const rt = tt[0],
-        Bt = {
-          ...kt.f,
-          style: 1 & rt ? "shapes" : "classic"
+    function zZ(ZZ) {
+      if (!ZZ || ZZ.length !== rZ || IZ(ZZ.slice(0, -1)) !== ZZ[ZZ.length - 1]) return null;
+      const fZ = ZZ[0],
+        QZ = {
+          ...aZ.g,
+          style: 1 & fZ ? "shapes" : "classic"
         };
-      Nt.forEach(((tt, kt) => {
-        Bt[tt] = 0 !== (rt & 1 << kt + 1)
+      GZ.forEach(((ZZ, aZ) => {
+        QZ[ZZ] = 0 !== (fZ & 1 << aZ + 1)
       }));
-      let St = 1;
-      for (const kt of Lt) Bt[kt] = tt[St] << 16 | tt[St + 1] << 8 | tt[St + 2], St += 3;
-      for (const Nt of gt) {
+      let sZ = 1;
+      for (const aZ of yZ) QZ[aZ] = ZZ[sZ] << 16 | ZZ[sZ + 1] << 8 | ZZ[sZ + 2], sZ += 3;
+      for (const GZ of pZ) {
         const {
-          min: rt,
-          step: gt
-        } = kt.c[Nt];
-        Bt[Nt] = (0, kt.g)(Nt, rt + tt[St] * gt), St++
+          min: fZ,
+          step: pZ
+        } = aZ.d[GZ];
+        QZ[GZ] = (0, aZ.i)(GZ, fZ + ZZ[sZ] * pZ), sZ++
       }
-      return Bt
+      return QZ
     }
   },
-  39304: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => kt,
-      f: () => St,
-      g: () => Nt,
-      i: () => Dt,
-      j: () => Yt,
-      l: () => dt,
-      o: () => Lt,
-      q: () => gt
+  39756: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => aZ,
+      g: () => sZ,
+      i: () => GZ,
+      l: () => NZ,
+      n: () => rZ,
+      r: () => gZ,
+      s: () => yZ,
+      u: () => pZ
     });
-    const kt = {
+    const aZ = {
         opacity: {
           min: 5,
           max: 100,
@@ -2473,7 +2473,7 @@ export const modules = {
           step: 1
         }
       },
-      St = Object.freeze({
+      sZ = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -2494,114 +2494,114 @@ export const modules = {
         forGuns: !1
       });
 
-    function Nt(tt, rt) {
-      var Bt;
+    function GZ(ZZ, fZ) {
+      var QZ;
       const {
-        min: Nt,
-        max: gt,
-        step: Lt
-      } = kt[tt];
-      if (!Number.isFinite(rt)) return St[tt];
-      const Yt = (null !== (Bt = String(Lt).split(".")[1]) && void 0 !== Bt ? Bt : "").length,
-        Dt = Number((Math.round(rt / Lt) * Lt).toFixed(Yt));
-      return Math.min(gt, Math.max(Nt, Dt))
+        min: GZ,
+        max: pZ,
+        step: yZ
+      } = aZ[ZZ];
+      if (!Number.isFinite(fZ)) return sZ[ZZ];
+      const rZ = (null !== (QZ = String(yZ).split(".")[1]) && void 0 !== QZ ? QZ : "").length,
+        NZ = Number((Math.round(fZ / yZ) * yZ).toFixed(rZ));
+      return Math.min(pZ, Math.max(GZ, NZ))
     }
 
-    function gt(tt, rt, Bt) {
-      const kt = "number" === typeof Bt ? Nt(rt, Bt) : Bt;
+    function pZ(ZZ, fZ, QZ) {
+      const aZ = "number" === typeof QZ ? GZ(fZ, QZ) : QZ;
       return {
-        ...tt,
-        [rt]: kt
+        ...ZZ,
+        [fZ]: aZ
       }
     }
 
-    function Lt(tt, rt) {
-      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(St).every((kt => Bt.includes(kt) || tt[kt] === rt[kt]))
+    function yZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(sZ).every((aZ => QZ.includes(aZ) || ZZ[aZ] === fZ[aZ]))
     }
 
-    function Yt(tt) {
-      return Lt(tt, St)
+    function rZ(ZZ) {
+      return yZ(ZZ, sZ)
     }
 
-    function Dt(tt) {
-      return `#${tt.toString(16).padStart(6,"0")}`
+    function NZ(ZZ) {
+      return `#${ZZ.toString(16).padStart(6,"0")}`
     }
 
-    function dt(tt) {
-      const rt = /^#?([0-9a-f]{6})$/i.exec(tt.trim());
-      return rt ? parseInt(rt[1], 16) : null
+    function gZ(ZZ) {
+      const fZ = /^#?([0-9a-f]{6})$/i.exec(ZZ.trim());
+      return fZ ? parseInt(fZ[1], 16) : null
     }
   },
-  39313: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => dt,
-      f: () => xt,
-      g: () => nt,
-      i: () => Ut
+  39779: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => gZ,
+      g: () => IZ,
+      k: () => CZ,
+      n: () => KZ
     });
-    var kt = Bt(69),
-      St = Bt(31),
-      Nt = Bt(39311),
-      gt = Bt(39304);
-    const Lt = "crosshairCode";
-    let Yt = null;
-    const Dt = new Set;
+    var aZ = QZ(74),
+      sZ = QZ(34),
+      GZ = QZ(39774),
+      pZ = QZ(39756);
+    const yZ = "crosshairCode";
+    let rZ = null;
+    const NZ = new Set;
 
-    function dt() {
-      if (null === Yt) {
-        var tt;
-        const rt = St.i.getItem(Lt);
-        Yt = null !== (tt = "string" === typeof rt ? (0, Nt.d)(rt) : null) && void 0 !== tt ? tt : gt.f
+    function gZ() {
+      if (null === rZ) {
+        var ZZ;
+        const fZ = sZ.j.getItem(yZ);
+        rZ = null !== (ZZ = "string" === typeof fZ ? (0, GZ.g)(fZ) : null) && void 0 !== ZZ ? ZZ : pZ.g
       }
-      return Yt
+      return rZ
     }
 
-    function xt(tt) {
-      Yt = tt, (0, gt.j)(tt) ? St.i.removeItem(Lt) : St.i.setItem(Lt, (0, Nt.f)(tt));
-      for (const rt of Dt) rt()
+    function IZ(ZZ) {
+      rZ = ZZ, (0, pZ.n)(ZZ) ? sZ.j.removeItem(yZ) : sZ.j.setItem(yZ, (0, GZ.i)(ZZ));
+      for (const fZ of NZ) fZ()
     }
 
-    function nt(tt) {
-      return Dt.add(tt), () => {
-        Dt.delete(tt)
+    function CZ(ZZ) {
+      return NZ.add(ZZ), () => {
+        NZ.delete(ZZ)
       }
     }
 
-    function Ut() {
-      const [tt, rt] = (0, kt.useState)(dt);
-      return (0, kt.useEffect)((() => {
-        const tt = () => {
-          rt(dt())
+    function KZ() {
+      const [ZZ, fZ] = (0, aZ.useState)(gZ);
+      return (0, aZ.useEffect)((() => {
+        const ZZ = () => {
+          fZ(gZ())
         };
-        return tt(), nt(tt)
-      }), []), tt
+        return ZZ(), CZ(ZZ)
+      }), []), ZZ
     }
   },
-  39265: (tt, rt, Bt) => {
-    function kt(tt, rt) {
-      return rt || "hotbar" !== tt
+  39716: (ZZ, fZ, QZ) => {
+    function aZ(ZZ, fZ) {
+      return fZ || "hotbar" !== ZZ
     }
 
-    function St(tt, rt) {
-      const Bt = tt.hudInfoPosition;
-      return null !== Bt && kt(Bt, rt) ? Bt : "bottomLeft"
+    function sZ(ZZ, fZ) {
+      const QZ = ZZ.hudInfoPosition;
+      return null !== QZ && aZ(QZ, fZ) ? QZ : "bottomLeft"
     }
-    Bt.d(rt, {
-      c: () => kt,
-      e: () => St
+    QZ.d(fZ, {
+      d: () => aZ,
+      f: () => sZ
     })
   },
-  39149: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => gt,
-      h: () => Lt,
-      k: () => Nt,
-      o: () => Yt
+  39617: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => pZ,
+      e: () => yZ,
+      f: () => GZ,
+      j: () => rZ
     });
-    var kt = Bt(69),
-      St = Bt(91);
-    const Nt = (0, kt.createContext)({
+    var aZ = QZ(74),
+      sZ = QZ(92);
+    const GZ = (0, aZ.createContext)({
         page: null,
         tabs: null,
         body: {
@@ -2609,420 +2609,420 @@ export const modules = {
         },
         pageTabs: !1
       }),
-      gt = (0, kt.createContext)((() => {
+      pZ = (0, aZ.createContext)((() => {
         console.warn("useMenuBarHidden outside EverythingMenu")
       }));
 
-    function Lt(tt) {
+    function yZ(ZZ) {
       let {
-        children: rt
-      } = tt;
-      const Bt = (0, kt.useContext)(Nt).page;
-      return null === Bt ? null : (0, St.createPortal)(rt, Bt)
+        children: fZ
+      } = ZZ;
+      const QZ = (0, aZ.useContext)(GZ).page;
+      return null === QZ ? null : (0, sZ.createPortal)(fZ, QZ)
     }
 
-    function Yt(tt) {
-      const rt = (0, kt.useContext)(gt);
-      (0, kt.useLayoutEffect)((() => {
-        if (tt) return rt((tt => tt + 1)), () => {
-          rt((tt => tt - 1))
+    function rZ(ZZ) {
+      const fZ = (0, aZ.useContext)(pZ);
+      (0, aZ.useLayoutEffect)((() => {
+        if (ZZ) return fZ((ZZ => ZZ + 1)), () => {
+          fZ((ZZ => ZZ - 1))
         }
-      }), [tt, rt])
+      }), [ZZ, fZ])
     }
   },
-  39169: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => Nt
+  39633: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => GZ
     });
-    var kt = Bt(1815),
-      St = Bt(1338);
+    var aZ = QZ(1829),
+      sZ = QZ(1395);
 
-    function Nt(tt) {
+    function GZ(ZZ) {
       let {
-        icon: rt
-      } = tt;
-      return "string" === typeof rt ? (0, St.jsx)(kt.b, {
-        name: rt
-      }) : (0, St.jsx)(rt, {})
+        icon: fZ
+      } = ZZ;
+      return "string" === typeof fZ ? (0, sZ.jsx)(aZ.d, {
+        name: fZ
+      }) : (0, sZ.jsx)(fZ, {})
     }
   },
-  10700: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => Nt,
-      d: () => xt
+  10958: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => GZ,
+      h: () => IZ
     });
-    var kt = Bt(69);
-    const St = "data-tab-swipe-ignore",
-      Nt = {
-        [St]: ""
+    var aZ = QZ(74);
+    const sZ = "data-tab-swipe-ignore",
+      GZ = {
+        [sZ]: ""
       },
-      gt = 60,
-      Lt = 2.5,
-      Yt = 700,
-      Dt = 24,
-      dt = `input, textarea, select, [contenteditable], [${St}]`;
+      pZ = 60,
+      yZ = 2.5,
+      rZ = 700,
+      NZ = 24,
+      gZ = `input, textarea, select, [contenteditable], [${sZ}]`;
 
-    function xt(tt, rt, Bt) {
-      const St = (0, kt.useRef)(Bt);
-      St.current = Bt, (0, kt.useEffect)((() => {
-        const Bt = tt.current;
-        if (!rt || null === Bt) return;
-        let kt = null;
-        const Nt = tt => {
-            kt = null;
-            const rt = tt.touches[0];
-            1 !== tt.touches.length || !(tt.target instanceof Element) || rt.clientX < Dt || rt.clientX > window.innerWidth - Dt || null !== tt.target.closest(dt) || (kt = {
-              x: rt.clientX,
-              y: rt.clientY,
-              time: tt.timeStamp,
-              target: tt.target
+    function IZ(ZZ, fZ, QZ) {
+      const sZ = (0, aZ.useRef)(QZ);
+      sZ.current = QZ, (0, aZ.useEffect)((() => {
+        const QZ = ZZ.current;
+        if (!fZ || null === QZ) return;
+        let aZ = null;
+        const GZ = ZZ => {
+            aZ = null;
+            const fZ = ZZ.touches[0];
+            1 !== ZZ.touches.length || !(ZZ.target instanceof Element) || fZ.clientX < NZ || fZ.clientX > window.innerWidth - NZ || null !== ZZ.target.closest(gZ) || (aZ = {
+              x: fZ.clientX,
+              y: fZ.clientY,
+              time: ZZ.timeStamp,
+              target: ZZ.target
             })
           },
-          xt = tt => {
-            const rt = kt;
-            if (kt = null, null === rt || tt.touches.length > 0 || tt.timeStamp - rt.time > Yt) return;
-            const Nt = tt.changedTouches[0],
-              Dt = Nt.clientX - rt.x,
-              dt = Nt.clientY - rt.y;
-            Math.abs(Dt) >= gt && Math.abs(Dt) >= Lt * Math.abs(dt) && ! function(tt, rt) {
-              for (let Bt = tt; null !== Bt && Bt !== rt; Bt = Bt.parentElement)
-                if (Bt.scrollWidth > Bt.clientWidth + 1) {
-                  const tt = getComputedStyle(Bt).overflowX;
-                  if ("auto" === tt || "scroll" === tt) return !0
+          IZ = ZZ => {
+            const fZ = aZ;
+            if (aZ = null, null === fZ || ZZ.touches.length > 0 || ZZ.timeStamp - fZ.time > rZ) return;
+            const GZ = ZZ.changedTouches[0],
+              NZ = GZ.clientX - fZ.x,
+              gZ = GZ.clientY - fZ.y;
+            Math.abs(NZ) >= pZ && Math.abs(NZ) >= yZ * Math.abs(gZ) && ! function(ZZ, fZ) {
+              for (let QZ = ZZ; null !== QZ && QZ !== fZ; QZ = QZ.parentElement)
+                if (QZ.scrollWidth > QZ.clientWidth + 1) {
+                  const ZZ = getComputedStyle(QZ).overflowX;
+                  if ("auto" === ZZ || "scroll" === ZZ) return !0
                 } return !1
-            }(rt.target, Bt) && St.current(Dt < 0 ? 1 : -1)
+            }(fZ.target, QZ) && sZ.current(NZ < 0 ? 1 : -1)
           },
-          nt = () => {
-            kt = null
+          CZ = () => {
+            aZ = null
           };
-        return Bt.addEventListener("touchstart", Nt, {
+        return QZ.addEventListener("touchstart", GZ, {
           passive: !0
-        }), Bt.addEventListener("touchend", xt, {
+        }), QZ.addEventListener("touchend", IZ, {
           passive: !0
-        }), Bt.addEventListener("touchcancel", nt, {
+        }), QZ.addEventListener("touchcancel", CZ, {
           passive: !0
         }), () => {
-          Bt.removeEventListener("touchstart", Nt), Bt.removeEventListener("touchend", xt), Bt.removeEventListener("touchcancel", nt)
+          QZ.removeEventListener("touchstart", GZ), QZ.removeEventListener("touchend", IZ), QZ.removeEventListener("touchcancel", CZ)
         }
-      }), [tt, rt])
+      }), [ZZ, fZ])
     }
   },
-  39254: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => St,
-      d: () => kt
+  39703: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => sZ,
+      e: () => aZ
     });
-    const kt = "image/jpeg",
-      St = "jpg"
+    const aZ = "image/jpeg",
+      sZ = "jpg"
   },
-  39263: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => Yt,
-      e: () => Dt,
-      i: () => dt
+  39711: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => rZ,
+      f: () => NZ,
+      i: () => gZ
     });
-    var kt = Bt(2256),
-      St = Bt(6360),
-      Nt = Bt(112),
-      gt = Bt(2329),
-      Lt = Bt(39254);
+    var aZ = QZ(2282),
+      sZ = QZ(6634),
+      GZ = QZ(116),
+      pZ = QZ(2341),
+      yZ = QZ(39703);
 
-    function Yt() {
-      return !(0, Nt.isMobileApp)() || kt.appBridge.supports("photos")
+    function rZ() {
+      return !(0, GZ.isMobileApp)() || aZ.appBridge.supports("photos")
     }
-    async function Dt(tt) {
-      var rt, Bt;
-      if ((0, Nt.isMobileApp)()) {
+    async function NZ(ZZ) {
+      var fZ, QZ;
+      if ((0, GZ.isMobileApp)()) {
         const {
-          saved: rt
-        } = await kt.appBridge.request("photos.save", {
-          data: await (0, St.i)(tt),
-          mimeType: Lt.d
+          saved: fZ
+        } = await aZ.appBridge.request("photos.save", {
+          data: await (0, sZ.e)(ZZ),
+          mimeType: yZ.e
         });
-        return rt ? "saved" : "denied"
+        return fZ ? "saved" : "denied"
       }
-      return (0, Nt.isIOS)() && null !== (rt = (Bt = navigator).canShare) && void 0 !== rt && rt.call(Bt, {
-        files: [tt]
-      }) ? dt(tt) : ((0, gt.d)(tt, tt.name), "saved")
+      return (0, GZ.isIOS)() && null !== (fZ = (QZ = navigator).canShare) && void 0 !== fZ && fZ.call(QZ, {
+        files: [ZZ]
+      }) ? gZ(ZZ) : ((0, pZ.c)(ZZ, ZZ.name), "saved")
     }
-    async function dt(tt) {
+    async function gZ(ZZ) {
       try {
         return await navigator.share({
-          files: [tt]
+          files: [ZZ]
         }), "shared"
-      } catch (rt) {
-        if (rt instanceof DOMException && "AbortError" === rt.name) return "PB";
-        if (rt instanceof DOMException && "NotAllowedError" === rt.name) return "needsTap";
-        throw rt
+      } catch (fZ) {
+        if (fZ instanceof DOMException && "AbortError" === fZ.name) return "GZ";
+        if (fZ instanceof DOMException && "NotAllowedError" === fZ.name) return "needsTap";
+        throw fZ
       }
     }
   },
-  39250: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => Mt,
-      f: () => it,
-      i: () => Wt,
-      m: () => ft
+  39701: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => vZ,
+      e: () => uZ,
+      h: () => qZ,
+      i: () => zZ
     });
-    var kt = Bt(13),
-      St = Bt(39191),
-      Nt = Bt(2127),
-      gt = Bt(13226);
-    const Lt = 64,
-      Yt = 8;
-    async function Dt(tt) {
+    var aZ = QZ(20),
+      sZ = QZ(39653),
+      GZ = QZ(2126),
+      pZ = QZ(13466);
+    const yZ = 64,
+      rZ = 8;
+    async function NZ(ZZ) {
       try {
-        const rt = await createImageBitmap(tt, {
-          resizeWidth: Lt,
-          resizeHeight: Lt,
+        const fZ = await createImageBitmap(ZZ, {
+          resizeWidth: yZ,
+          resizeHeight: yZ,
           resizeQuality: "high"
         });
         try {
-          const tt = document.createElement("canvas");
-          tt.width = Lt, tt.height = Lt;
-          const Bt = tt.getContext("2d", {
+          const ZZ = document.createElement("canvas");
+          ZZ.width = yZ, ZZ.height = yZ;
+          const QZ = ZZ.getContext("2d", {
             willReadFrequently: !0
           });
-          return Bt.drawImage(rt, 0, 0, Lt, Lt),
-            function(tt) {
-              for (let rt = 0; rt < tt.length; rt += 4)
-                if (tt[rt] > Yt || tt[rt + 1] > Yt || tt[rt + 2] > Yt) return !1;
+          return QZ.drawImage(fZ, 0, 0, yZ, yZ),
+            function(ZZ) {
+              for (let fZ = 0; fZ < ZZ.length; fZ += 4)
+                if (ZZ[fZ] > rZ || ZZ[fZ + 1] > rZ || ZZ[fZ + 2] > rZ) return !1;
               return !0
-            }(Bt.getImageData(0, 0, Lt, Lt).data)
+            }(QZ.getImageData(0, 0, yZ, yZ).data)
         } finally {
-          rt.close()
+          fZ.close()
         }
-      } catch (rt) {
-        return console.warn("Screenshot mode: couldn't check whether a photo is blank", rt), !1
+      } catch (fZ) {
+        return console.warn("Screenshot mode: couldn't check whether a photo is blank", fZ), !1
       }
     }
-    var dt = Bt(39254);
-    const xt = 8294400,
-      nt = .92,
-      Ut = 3;
-    class Mt extends Error {
-      constructor(tt) {
-        super(`The photo came out blank ${tt} times`), this.name = "BlankPhotoError"
+    var gZ = QZ(39703);
+    const IZ = 8294400,
+      CZ = .92,
+      KZ = 3;
+    class vZ extends Error {
+      constructor(ZZ) {
+        super(`The photo came out blank ${ZZ} times`), this.name = "BlankPhotoError"
       }
     }
 
-    function it() {
-      (0, Nt.f)(), kt.e.set({
+    function uZ() {
+      (0, GZ.g)(), aZ.e.set({
         screenshotMode: !0
       })
     }
 
-    function Wt() {
-      kt.e.set({
+    function qZ() {
+      aZ.e.set({
         screenshotMode: !1
       })
     }
-    async function ft() {
-      const tt = performance.now(),
-        rt = await async function(tt, rt) {
-          let Bt = 0;
-          for (; Bt < Ut;) {
-            let St;
+    async function zZ() {
+      const ZZ = performance.now(),
+        fZ = await async function(ZZ, fZ) {
+          let QZ = 0;
+          for (; QZ < KZ;) {
+            let sZ;
             try {
-              St = await tt()
-            } catch (kt) {
-              if (0 === Bt) throw kt;
+              sZ = await ZZ()
+            } catch (aZ) {
+              if (0 === QZ) throw aZ;
               return {
                 outcome: "failed",
-                error: kt,
-                blanks: Bt
+                error: aZ,
+                blanks: QZ
               }
             }
-            if (!await rt(St)) return {
+            if (!await fZ(sZ)) return {
               outcome: "saved",
-              blob: St,
-              blanks: Bt
+              blob: sZ,
+              blanks: QZ
             };
-            Bt++
+            QZ++
           }
           return {
             outcome: "refused",
-            blanks: Bt
+            blanks: QZ
           }
         }((async () => {
           const {
-            width: tt,
-            height: rt,
-            scale: Bt
-          } = function(tt, rt, Bt) {
-            const kt = Math.max(1, tt),
-              St = Math.max(1, rt),
-              Nt = Math.min(Math.max(1, Bt), Math.sqrt(xt / (kt * St)));
+            width: ZZ,
+            height: fZ,
+            scale: QZ
+          } = function(ZZ, fZ, QZ) {
+            const aZ = Math.max(1, ZZ),
+              sZ = Math.max(1, fZ),
+              GZ = Math.min(Math.max(1, QZ), Math.sqrt(IZ / (aZ * sZ)));
             return {
-              width: Math.round(kt * Nt),
-              height: Math.round(St * Nt),
-              scale: Nt
+              width: Math.round(aZ * GZ),
+              height: Math.round(sZ * GZ),
+              scale: GZ
             }
           }(window.innerWidth, window.innerHeight, window.devicePixelRatio);
-          return (await St.devTools.capturePhoto(tt, rt, {
-            scale: Bt,
-            type: dt.d,
-            quality: nt
+          return (await sZ.devTools.capturePhoto(ZZ, fZ, {
+            scale: QZ,
+            type: gZ.e,
+            quality: CZ
           })).blob
-        }), Dt);
-      if (rt.blanks > 0) {
-        const kt = (0, gt.d)();
-        Bt.e(353).then((() => Bt(44571))).then((Bt => {
+        }), NZ);
+      if (fZ.blanks > 0) {
+        const aZ = (0, pZ.b)();
+        QZ.e(352).then((() => QZ(45128))).then((QZ => {
           let {
-            reportBlankPhoto: St
-          } = Bt;
-          St(rt.blanks, rt.outcome, tt, kt)
-        })).catch((tt => {
-          console.warn("Screenshot mode: couldn't report a blank photo", tt)
+            reportBlankPhoto: sZ
+          } = QZ;
+          sZ(fZ.blanks, fZ.outcome, ZZ, aZ)
+        })).catch((ZZ => {
+          console.warn("Screenshot mode: couldn't report a blank photo", ZZ)
         }))
       }
-      switch (rt.outcome) {
+      switch (fZ.outcome) {
         case "saved":
-          return new File([rt.blob], function(tt) {
-            const rt = tt => String(tt).padStart(2, "0"),
-              Bt = `${tt.getFullYear()}${rt(tt.getMonth()+1)}${rt(tt.getDate())}`,
-              kt = `${rt(tt.getHours())}${rt(tt.getMinutes())}${rt(tt.getSeconds())}`;
-            return `bloxd-${Bt}-${kt}.${dt.b}`
+          return new File([fZ.blob], function(ZZ) {
+            const fZ = ZZ => String(ZZ).padStart(2, "0"),
+              QZ = `${ZZ.getFullYear()}${fZ(ZZ.getMonth()+1)}${fZ(ZZ.getDate())}`,
+              aZ = `${fZ(ZZ.getHours())}${fZ(ZZ.getMinutes())}${fZ(ZZ.getSeconds())}`;
+            return `bloxd-${QZ}-${aZ}.${gZ.c}`
           }(new Date), {
-            type: dt.d
+            type: gZ.e
           });
         case "refused":
-          throw new Mt(rt.blanks);
+          throw new vZ(fZ.blanks);
         case "failed":
-          throw rt.error
+          throw fZ.error
       }
     }
   },
-  39367: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => Lt,
-      c: () => Nt,
-      d: () => St,
-      f: () => Yt,
-      j: () => gt
+  39829: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => yZ,
+      f: () => GZ,
+      i: () => sZ,
+      j: () => rZ,
+      m: () => pZ
     });
-    var kt = Bt(467);
+    var aZ = QZ(472);
 
-    function St(tt, rt) {
-      return !(0, kt.D)(rt) && !(0, kt.D)(tt) && rt in tt
+    function sZ(ZZ, fZ) {
+      return !(0, aZ.I)(fZ) && !(0, aZ.I)(ZZ) && fZ in ZZ
     }
 
-    function Nt(tt, rt, Bt) {
-      var St, Nt;
-      return (isNaN(Bt) || (0, kt.D)(rt.currency) || !(0, kt.D)(tt) && rt.currency in tt && Bt <= tt[rt.currency].amount) && (null === (St = rt.canBuy) || void 0 === St || St) && !(null !== (Nt = rt.hidden) && void 0 !== Nt && Nt)
+    function GZ(ZZ, fZ, QZ) {
+      var sZ, GZ;
+      return (isNaN(QZ) || (0, aZ.I)(fZ.currency) || !(0, aZ.I)(ZZ) && fZ.currency in ZZ && QZ <= ZZ[fZ.currency].amount) && (null === (sZ = fZ.canBuy) || void 0 === sZ || sZ) && !(null !== (GZ = fZ.hidden) && void 0 !== GZ && GZ)
     }
 
-    function gt(tt) {
-      return tt ? Object.keys(tt).sort(((rt, Bt) => {
-        var kt, St, Nt, gt;
-        const Lt = (null !== (kt = null === (St = tt[Bt]) || void 0 === St ? void 0 : St.sortPriority) && void 0 !== kt ? kt : 0) - (null !== (Nt = null === (gt = tt[rt]) || void 0 === gt ? void 0 : gt.sortPriority) && void 0 !== Nt ? Nt : 0);
-        return 0 !== Lt ? Lt : rt.localeCompare(Bt)
+    function pZ(ZZ) {
+      return ZZ ? Object.keys(ZZ).sort(((fZ, QZ) => {
+        var aZ, sZ, GZ, pZ;
+        const yZ = (null !== (aZ = null === (sZ = ZZ[QZ]) || void 0 === sZ ? void 0 : sZ.sortPriority) && void 0 !== aZ ? aZ : 0) - (null !== (GZ = null === (pZ = ZZ[fZ]) || void 0 === pZ ? void 0 : pZ.sortPriority) && void 0 !== GZ ? GZ : 0);
+        return 0 !== yZ ? yZ : fZ.localeCompare(QZ)
       })) : []
     }
-    const Lt = 3e3,
-      Yt = "openShopOnCategory"
+    const yZ = 3e3,
+      rZ = "openShopOnCategory"
   },
-  39244: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => xt,
-      g: () => nt,
-      k: () => dt,
-      o: () => Mt
+  39699: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => IZ,
+      e: () => CZ,
+      h: () => gZ,
+      j: () => vZ
     });
-    var kt = Bt(69),
-      St = Bt(5806),
-      Nt = Bt(13),
-      gt = Bt(2571),
-      Lt = Bt(1745),
-      Yt = Bt(1776),
-      Dt = Bt(1895);
+    var aZ = QZ(74),
+      sZ = QZ(6058),
+      GZ = QZ(20),
+      pZ = QZ(2637),
+      yZ = QZ(1743),
+      rZ = QZ(1768),
+      NZ = QZ(1900);
 
-    function dt() {
-      const [tt, rt] = (0, kt.useState)(Lt.E);
-      return (0, kt.useEffect)((() => {
-        const tt = () => {
-          rt((0, Lt.E)())
+    function gZ() {
+      const [ZZ, fZ] = (0, aZ.useState)(yZ.w);
+      return (0, aZ.useEffect)((() => {
+        const ZZ = () => {
+          fZ((0, yZ.w)())
         };
-        return tt(), (0, Yt.h)(tt)
-      }), []), tt
+        return ZZ(), (0, rZ.f)(ZZ)
+      }), []), ZZ
     }
 
-    function xt() {
-      return null === (0, Lt.E)() && Nt.e.get("clientEscMenuOptions").showChat
+    function IZ() {
+      return null === (0, yZ.w)() && GZ.e.get("clientEscMenuOptions").showChat
     }
 
-    function nt() {
-      return (0, Nt.j)(["clientEscMenuOptions"]), dt(), xt()
+    function CZ() {
+      return (0, GZ.p)(["clientEscMenuOptions"]), gZ(), IZ()
     }
 
-    function Ut(tt) {
-      gt.gameBridge.send("setServerCookie", {
-        key: St.e,
-        value: String(tt)
+    function KZ(ZZ) {
+      pZ.gameBridge.send("setServerCookie", {
+        key: sZ.c,
+        value: String(ZZ)
       })
     }
 
-    function Mt() {
-      const tt = !nt();
-      (0, kt.useEffect)((() => {
-        Ut(tt)
-      }), [tt]), (0, Dt.e)("gameConnectionResumed", (() => {
-        Ut(tt)
+    function vZ() {
+      const ZZ = !CZ();
+      (0, aZ.useEffect)((() => {
+        KZ(ZZ)
+      }), [ZZ]), (0, NZ.i)("gameConnectionResumed", (() => {
+        KZ(ZZ)
       }))
     }
   },
-  39539: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => Yt,
-      f: () => Lt
+  40012: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => rZ,
+      f: () => yZ
     });
-    var kt = Bt(69),
-      St = Bt(7829),
-      Nt = Bt(112),
-      gt = Bt(2625);
+    var aZ = QZ(74),
+      sZ = QZ(8123),
+      GZ = QZ(116),
+      pZ = QZ(2696);
 
-    function Lt(tt, rt, Bt, gt) {
-      (0, kt.useEffect)((() => {
-        var kt;
-        const Lt = (0, St.d)();
-        if (!rt || null === Lt || (0, Nt.isMobileApp)()) return;
-        const Yt = null === (kt = tt.current) || void 0 === kt ? void 0 : kt.querySelector(Bt);
-        return Yt ? Lt(Yt, gt) : void 0
-      }), [tt, rt, Bt, gt])
+    function yZ(ZZ, fZ, QZ, pZ) {
+      (0, aZ.useEffect)((() => {
+        var aZ;
+        const yZ = (0, sZ.b)();
+        if (!fZ || null === yZ || (0, GZ.isMobileApp)()) return;
+        const rZ = null === (aZ = ZZ.current) || void 0 === aZ ? void 0 : aZ.querySelector(QZ);
+        return rZ ? yZ(rZ, pZ) : void 0
+      }), [ZZ, fZ, QZ, pZ])
     }
 
-    function Yt(tt) {
-      const rt = (0, kt.useRef)(null);
-      return Lt(rt, tt, ".InvenBody", (0, gt.e)("inventory", (tt => null !== tt.chest)) ? "chest" : "inventory"), rt
+    function rZ(ZZ) {
+      const fZ = (0, aZ.useRef)(null);
+      return yZ(fZ, ZZ, ".InvenBody", (0, pZ.f)("inventory", (ZZ => null !== ZZ.chest)) ? "chest" : "inventory"), fZ
     }
   },
-  13010: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => St,
-      e: () => kt
+  13274: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => sZ,
+      h: () => aZ
     });
-    const kt = "controllerOpenKeyboard",
-      St = "controllerKeyboardVisible"
+    const aZ = "controllerOpenKeyboard",
+      sZ = "controllerKeyboardVisible"
   },
-  13164: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => ft,
-      c: () => Qt,
-      e: () => Xt,
-      i: () => Zt,
-      j: () => wt,
-      l: () => ht
+  13411: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => zZ,
+      f: () => JZ,
+      j: () => nZ,
+      l: () => oZ,
+      n: () => cZ,
+      r: () => bZ
     });
-    var kt = Bt(155),
-      St = Bt(69),
-      Nt = Bt(1895),
-      gt = Bt(1452),
-      Lt = Bt(19),
-      Yt = Bt(31),
-      Dt = Bt(13155);
-    const dt = "quickChatPhrases",
-      xt = "quickChatCustomPhrasesChanged",
-      nt = {
+    var aZ = QZ(167),
+      sZ = QZ(74),
+      GZ = QZ(1900),
+      pZ = QZ(1509),
+      yZ = QZ(23),
+      rZ = QZ(34),
+      NZ = QZ(13408);
+    const gZ = "quickChatPhrases",
+      IZ = "quickChatCustomPhrasesChanged",
+      CZ = {
         "quickChat:gg": "gg",
         "quickChat:hi": "hi",
         "quickChat:thanks": "thanks",
@@ -3032,148 +3032,148 @@ export const modules = {
         "quickChat:no": "no",
         "quickChat:help": "help"
       },
-      Ut = tt => {
-        if ("string" !== typeof tt) return null;
-        const rt = tt.trim().slice(0, kt.Dc).trim();
-        return "" === rt || rt.startsWith("/") ? null : rt
+      KZ = ZZ => {
+        if ("string" !== typeof ZZ) return null;
+        const fZ = ZZ.trim().slice(0, aZ.Jc).trim();
+        return "" === fZ || fZ.startsWith("/") ? null : fZ
       },
-      Mt = tt => {
-        const rt = {};
-        if (!Array.isArray(tt)) return rt;
-        for (const Bt of tt) {
-          if (!Array.isArray(Bt)) continue;
-          const tt = Dt.f.find((tt => nt[tt] === Bt[0])),
-            kt = Ut(Bt[1]);
-          void 0 !== tt && null !== kt && (rt[tt] = kt)
+      vZ = ZZ => {
+        const fZ = {};
+        if (!Array.isArray(ZZ)) return fZ;
+        for (const QZ of ZZ) {
+          if (!Array.isArray(QZ)) continue;
+          const ZZ = NZ.g.find((ZZ => CZ[ZZ] === QZ[0])),
+            aZ = KZ(QZ[1]);
+          void 0 !== ZZ && null !== aZ && (fZ[ZZ] = aZ)
         }
-        return rt
+        return fZ
       };
-    let it = Mt(Yt.i.getItem(dt));
-    const Wt = () => {
-      it = Mt(Yt.i.getItem(dt))
+    let uZ = vZ(rZ.j.getItem(gZ));
+    const qZ = () => {
+      uZ = vZ(rZ.j.getItem(gZ))
     };
-    "undefined" !== typeof window && window.addEventListener("storage", (tt => {
-      tt.key !== Yt.i.userKeyToStorageKey(dt) && null !== tt.key || (Wt(), Lt.g.Fx(xt, it))
+    "undefined" !== typeof window && window.addEventListener("storage", (ZZ => {
+      ZZ.key !== rZ.j.userKeyToStorageKey(gZ) && null !== ZZ.key || (qZ(), yZ.l.jI(IZ, uZ))
     }));
-    const ft = () => it,
-      Kt = tt => {
-        it = tt;
-        const rt = (tt => Dt.f.flatMap((rt => {
-          const Bt = tt[rt];
-          return void 0 === Bt ? [] : [
-            [nt[rt], Bt]
+    const zZ = () => uZ,
+      hZ = ZZ => {
+        uZ = ZZ;
+        const fZ = (ZZ => NZ.g.flatMap((fZ => {
+          const QZ = ZZ[fZ];
+          return void 0 === QZ ? [] : [
+            [CZ[fZ], QZ]
           ]
-        })))(tt);
-        0 === rt.length ? Yt.i.removeItem(dt) : Yt.i.setItem(dt, rt), Lt.g.Fx(xt, tt)
+        })))(ZZ);
+        0 === fZ.length ? rZ.j.removeItem(gZ) : rZ.j.setItem(gZ, fZ), yZ.l.jI(IZ, ZZ)
       },
-      Zt = (tt, rt, Bt) => {
-        const kt = Ut(rt),
-          St = {
-            ...it
+      oZ = (ZZ, fZ, QZ) => {
+        const aZ = KZ(fZ),
+          sZ = {
+            ...uZ
           };
-        null === kt || kt === Bt ? delete St[tt] : St[tt] = kt, St[tt] !== it[tt] && Kt(St)
+        null === aZ || aZ === QZ ? delete sZ[ZZ] : sZ[ZZ] = aZ, sZ[ZZ] !== uZ[ZZ] && hZ(sZ)
       },
-      Xt = tt => {
-        if (void 0 !== it[tt]) {
-          const rt = {
-            ...it
+      nZ = ZZ => {
+        if (void 0 !== uZ[ZZ]) {
+          const fZ = {
+            ...uZ
           };
-          delete rt[tt], Kt(rt)
+          delete fZ[ZZ], hZ(fZ)
         }
       },
-      Qt = () => {
-        Object.keys(it).length > 0 && Kt({})
+      JZ = () => {
+        Object.keys(uZ).length > 0 && hZ({})
       },
-      wt = () => (0, Nt.g)(xt, it),
-      ht = () => {
+      cZ = () => (0, GZ.k)(IZ, uZ),
+      bZ = () => {
         const {
-          t: tt
-        } = (0, gt.B)(), rt = wt();
-        return (0, St.useMemo)((() => Dt.f.map((Bt => {
-          var kt;
-          return null !== (kt = rt[Bt]) && void 0 !== kt ? kt : tt(Bt)
-        }))), [tt, rt])
+          t: ZZ
+        } = (0, pZ.J)(), fZ = cZ();
+        return (0, sZ.useMemo)((() => NZ.g.map((QZ => {
+          var aZ;
+          return null !== (aZ = fZ[QZ]) && void 0 !== aZ ? aZ : ZZ(QZ)
+        }))), [ZZ, fZ])
       }
   },
-  13155: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => Nt,
-      f: () => kt,
-      h: () => St
+  13408: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => GZ,
+      g: () => aZ,
+      i: () => sZ
     });
-    const kt = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
-    const St = new class {
+    const aZ = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
+    const sZ = new class {
         constructor() {
           this.lastSendMs = -1 / 0
         }
-        claim(tt) {
-          return !(tt - this.lastSendMs < 2e3) && (this.lastSendMs = tt, !0)
+        claim(ZZ) {
+          return !(ZZ - this.lastSendMs < 2e3) && (this.lastSendMs = ZZ, !0)
         }
         nextClaimMs() {
           return this.lastSendMs + 2e3
         }
       },
-      Nt = (tt, rt, Bt) => {
-        if (!tt.startsWith("/")) return [];
-        const kt = [];
-        for (let St = rt.length - 1; St >= 0 && kt.length < Bt; St--) {
-          const Bt = rt[St].trim();
-          Bt.startsWith(tt) && Bt !== tt && !kt.includes(Bt) && kt.push(Bt)
+      GZ = (ZZ, fZ, QZ) => {
+        if (!ZZ.startsWith("/")) return [];
+        const aZ = [];
+        for (let sZ = fZ.length - 1; sZ >= 0 && aZ.length < QZ; sZ--) {
+          const QZ = fZ[sZ].trim();
+          QZ.startsWith(ZZ) && QZ !== ZZ && !aZ.includes(QZ) && aZ.push(QZ)
         }
-        return kt
+        return aZ
       }
   },
-  13272: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => Yt
+  13498: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => rZ
     });
-    var kt = Bt(13),
-      St = Bt(2991),
-      Nt = Bt(1781),
-      gt = Bt(1825),
-      Lt = Bt(6799);
-    const Yt = async () => {
-      if ((0, gt.j)()) {
-        if (!0 !== await Nt.NotificationProvider.showPromptPopup({
+    var aZ = QZ(20),
+      sZ = QZ(3058),
+      GZ = QZ(1782),
+      pZ = QZ(1845),
+      yZ = QZ(7125);
+    const rZ = async () => {
+      if ((0, pZ.k)()) {
+        if (!0 !== await GZ.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             tone: "destructive"
-          }).getResult() || "inGame" !== kt.e.get("gameState")) return
+          }).getResult() || "inGame" !== aZ.e.get("gameState")) return
       }
-      const tt = await (0, Lt.d)();
-      "stay" !== tt && "inGame" === kt.e.get("gameState") && ("save" === tt && (0, Lt.i)(), (0, St.h)())
+      const ZZ = await (0, yZ.c)();
+      "stay" !== ZZ && "inGame" === aZ.e.get("gameState") && ("save" === ZZ && (0, yZ.h)(), (0, sZ.h)())
     }
   },
-  7829: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => Nt,
-      h: () => St
+  8123: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => GZ,
+      d: () => sZ
     });
-    let kt = null;
+    let aZ = null;
 
-    function St(tt) {
-      kt = tt
+    function sZ(ZZ) {
+      aZ = ZZ
     }
 
-    function Nt() {
-      return kt
+    function GZ() {
+      return aZ
     }
   },
-  39197: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => kt
+  39658: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => aZ
     });
-    const kt = new Set(["chunkBorders"])
+    const aZ = new Set(["chunkBorders"])
   },
-  39191: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      coreDevTools: () => St,
-      devTools: () => Nt
+  39653: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      coreDevTools: () => sZ,
+      devTools: () => GZ
     });
-    var kt = Bt(1590);
-    const St = {
-      tools: Bt(39197).b,
+    var aZ = QZ(1614);
+    const sZ = {
+      tools: QZ(39658).c,
       downloadScene: async () => {
         throw new Error("This client can't download the scene")
       },
@@ -3187,84 +3187,84 @@ export const modules = {
         throw new Error("No game is drawing yet")
       }
     };
-    const Nt = new class {
+    const GZ = new class {
       constructor() {
-        this.host = St
+        this.host = sZ
       }
-      setHost(tt) {
-        this.host = null !== tt && void 0 !== tt ? tt : St
+      setHost(ZZ) {
+        this.host = null !== ZZ && void 0 !== ZZ ? ZZ : sZ
       }
-      supports(tt) {
-        return this.host.tools.has(tt)
+      supports(ZZ) {
+        return this.host.tools.has(ZZ)
       }
-      downloadScene(tt, rt) {
-        return this.host.downloadScene(tt, rt)
+      downloadScene(ZZ, fZ) {
+        return this.host.downloadScene(ZZ, fZ)
       }
-      setAmbientLightIntensity(tt) {
-        return this.host.setAmbientLightIntensity(tt)
+      setAmbientLightIntensity(ZZ) {
+        return this.host.setAmbientLightIntensity(ZZ)
       }
-      capturePhoto(tt, rt, Bt) {
-        return this.host.capturePhoto(tt, rt, Bt)
+      capturePhoto(ZZ, fZ, QZ) {
+        return this.host.capturePhoto(ZZ, fZ, QZ)
       }
       snapshotNextFrame() {
         return this.host.snapshotNextFrame()
       }
     };
-    (0, kt.jb)((() => {
-      Nt.setHost(St)
+    (0, aZ.ib)((() => {
+      GZ.setHost(sZ)
     }))
   },
-  39436: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => Nt,
-      i: () => Dt
+  39902: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => GZ,
+      h: () => NZ
     });
-    var kt = Bt(2018),
-      St = Bt(4675);
+    var aZ = QZ(2017),
+      sZ = QZ(4822);
 
-    function Nt(tt) {
-      var rt;
+    function GZ(ZZ) {
+      var fZ;
       return {
-        ...St.d.store,
-        yaw: St.d.store.yaw + (null !== (rt = kt.c[tt].previewYaw) && void 0 !== rt ? rt : 0)
+        ...sZ.c.store,
+        yaw: sZ.c.store.yaw + (null !== (fZ = aZ.e[ZZ].previewYaw) && void 0 !== fZ ? fZ : 0)
       }
     }
 
-    function gt(tt, rt) {
-      tt instanceof Promise ? tt.then(rt).catch((tt => {
-        console.error("Couldn't open the preview", tt)
-      })) : rt(tt)
+    function pZ(ZZ, fZ) {
+      ZZ instanceof Promise ? ZZ.then(fZ).catch((ZZ => {
+        console.error("Couldn't open the preview", ZZ)
+      })) : fZ(ZZ)
     }
-    class Lt {
-      constructor(tt) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, gt(tt, (tt => {
-          this.closed ? tt.close() : (this.opened = tt, null !== this.size && tt.resize(this.size.width, this.size.height), null !== this.view && tt.show(this.view))
+    class yZ {
+      constructor(ZZ) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, pZ(ZZ, (ZZ => {
+          this.closed ? ZZ.close() : (this.opened = ZZ, null !== this.size && ZZ.resize(this.size.width, this.size.height), null !== this.view && ZZ.show(this.view))
         }))
       }
-      show(tt) {
-        var rt;
-        this.view = tt, null === (rt = this.opened) || void 0 === rt || rt.show(tt)
+      show(ZZ) {
+        var fZ;
+        this.view = ZZ, null === (fZ = this.opened) || void 0 === fZ || fZ.show(ZZ)
       }
-      resize(tt, rt) {
-        var Bt;
+      resize(ZZ, fZ) {
+        var QZ;
         this.size = {
-          width: tt,
-          height: rt
-        }, null === (Bt = this.opened) || void 0 === Bt || Bt.resize(tt, rt)
+          width: ZZ,
+          height: fZ
+        }, null === (QZ = this.opened) || void 0 === QZ || QZ.resize(ZZ, fZ)
       }
       close() {
-        var tt;
-        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
+        var ZZ;
+        this.closed = !0, null === (ZZ = this.opened) || void 0 === ZZ || ZZ.close(), this.opened = null
       }
     }
-    class Yt {
-      constructor(tt) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(tt).then((tt => tt.ready)), gt(tt, (tt => {
-          if (this.closed) tt.close();
+    class rZ {
+      constructor(ZZ) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(ZZ).then((ZZ => ZZ.ready)), pZ(ZZ, (ZZ => {
+          if (this.closed) ZZ.close();
           else {
-            this.opened = tt, null !== this.size && tt.resize(...this.size);
-            for (const [rt, Bt] of this.cosmetics) tt.setCosmetic(rt, Bt);
-            null !== this.armour && tt.setArmour(this.armour), this.still && tt.setStill(!0), this.sceneShown && tt.showScene(!0), this.parked && tt.setParked(!0)
+            this.opened = ZZ, null !== this.size && ZZ.resize(...this.size);
+            for (const [fZ, QZ] of this.cosmetics) ZZ.setCosmetic(fZ, QZ);
+            null !== this.armour && ZZ.setArmour(this.armour), this.still && ZZ.setStill(!0), this.sceneShown && ZZ.showScene(!0), this.parked && ZZ.setParked(!0)
           }
         }))
       }
@@ -3272,85 +3272,89 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var tt, rt;
-        return null !== (tt = null === (rt = this.opened) || void 0 === rt ? void 0 : rt.isReady()) && void 0 !== tt && tt
+        var ZZ, fZ;
+        return null !== (ZZ = null === (fZ = this.opened) || void 0 === fZ ? void 0 : fZ.isReady()) && void 0 !== ZZ && ZZ
       }
-      setCosmetic(tt, rt) {
-        var Bt;
-        this.cosmetics.set(tt, rt), null === (Bt = this.opened) || void 0 === Bt || Bt.setCosmetic(tt, rt)
+      setCosmetic(ZZ, fZ) {
+        var QZ;
+        this.cosmetics.set(ZZ, fZ), null === (QZ = this.opened) || void 0 === QZ || QZ.setCosmetic(ZZ, fZ)
       }
-      setNametag(tt) {
-        var rt;
-        null === (rt = this.opened) || void 0 === rt || rt.setNametag(tt)
+      setNametag(ZZ) {
+        var fZ;
+        null === (fZ = this.opened) || void 0 === fZ || fZ.setNametag(ZZ)
       }
-      playEmote(tt) {
-        var rt;
-        null === (rt = this.opened) || void 0 === rt || rt.playEmote(tt)
+      playEmote(ZZ) {
+        var fZ;
+        null === (fZ = this.opened) || void 0 === fZ || fZ.playEmote(ZZ)
       }
-      setArmour(tt) {
-        var rt;
-        this.armour = tt, null === (rt = this.opened) || void 0 === rt || rt.setArmour(tt)
+      setArmour(ZZ) {
+        var fZ;
+        this.armour = ZZ, null === (fZ = this.opened) || void 0 === fZ || fZ.setArmour(ZZ)
       }
-      showScene(tt) {
-        var rt;
-        this.sceneShown = tt, null === (rt = this.opened) || void 0 === rt || rt.showScene(tt)
+      showScene(ZZ) {
+        var fZ;
+        this.sceneShown = ZZ, null === (fZ = this.opened) || void 0 === fZ || fZ.showScene(ZZ)
       }
-      setParked(tt) {
-        var rt;
-        this.parked = tt, null === (rt = this.opened) || void 0 === rt || rt.setParked(tt)
+      setParked(ZZ) {
+        var fZ;
+        this.parked = ZZ, null === (fZ = this.opened) || void 0 === fZ || fZ.setParked(ZZ)
       }
-      setStill(tt) {
-        var rt;
-        this.still = tt, null === (rt = this.opened) || void 0 === rt || rt.setStill(tt)
+      setStill(ZZ) {
+        var fZ;
+        this.still = ZZ, null === (fZ = this.opened) || void 0 === fZ || fZ.setStill(ZZ)
       }
-      setOrbit(tt) {
-        var rt;
-        null === (rt = this.opened) || void 0 === rt || rt.setOrbit(tt)
+      setOrbit(ZZ) {
+        var fZ;
+        null === (fZ = this.opened) || void 0 === fZ || fZ.setOrbit(ZZ)
       }
       resetCamera() {
-        var tt;
-        null === (tt = this.opened) || void 0 === tt || tt.resetCamera()
+        var ZZ;
+        null === (ZZ = this.opened) || void 0 === ZZ || ZZ.resetCamera()
       }
-      setZoom(tt) {
-        var rt;
-        null === (rt = this.opened) || void 0 === rt || rt.setZoom(tt)
+      setZoom(ZZ) {
+        var fZ;
+        null === (fZ = this.opened) || void 0 === fZ || fZ.setZoom(ZZ)
       }
-      async untilDrawn(tt) {
-        var rt;
-        await this.ready, await (null === (rt = this.opened) || void 0 === rt ? void 0 : rt.untilDrawn(tt))
+      async untilDrawn(ZZ) {
+        var fZ;
+        await this.ready, await (null === (fZ = this.opened) || void 0 === fZ ? void 0 : fZ.untilDrawn(ZZ))
       }
       async untilShown() {
-        var tt, rt;
-        await this.ready, await (null === (tt = this.opened) || void 0 === tt || null === (rt = tt.untilShown) || void 0 === rt ? void 0 : rt.call(tt))
+        var ZZ, fZ;
+        await this.ready, await (null === (ZZ = this.opened) || void 0 === ZZ || null === (fZ = ZZ.untilShown) || void 0 === fZ ? void 0 : fZ.call(ZZ))
+      }
+      lastShown() {
+        var ZZ, fZ;
+        return null !== (ZZ = null === (fZ = this.opened) || void 0 === fZ ? void 0 : fZ.lastShown()) && void 0 !== ZZ ? ZZ : null
       }
       drawWaitState() {
-        var tt, rt, Bt;
+        var ZZ, fZ, QZ;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (tt = null === (rt = (Bt = this.opened).drawWaitState) || void 0 === rt ? void 0 : rt.call(Bt)) && void 0 !== tt ? tt : {}
+        } : null !== (ZZ = null === (fZ = (QZ = this.opened).drawWaitState) || void 0 === fZ ? void 0 : fZ.call(QZ)) && void 0 !== ZZ ? ZZ : {}
       }
       cantDraw() {
-        var tt, rt, Bt;
-        return null !== (tt = null === (rt = this.opened) || void 0 === rt || null === (Bt = rt.cantDraw) || void 0 === Bt ? void 0 : Bt.call(rt)) && void 0 !== tt && tt
+        var ZZ, fZ, QZ;
+        return null !== (ZZ = null === (fZ = this.opened) || void 0 === fZ || null === (QZ = fZ.cantDraw) || void 0 === QZ ? void 0 : QZ.call(fZ)) && void 0 !== ZZ && ZZ
       }
       resize() {
-        for (var tt, rt = arguments.length, Bt = new Array(rt), kt = 0; kt < rt; kt++) Bt[kt] = arguments[kt];
-        this.size = Bt, null === (tt = this.opened) || void 0 === tt || tt.resize(...Bt)
+        for (var ZZ, fZ = arguments.length, QZ = new Array(fZ), aZ = 0; aZ < fZ; aZ++) QZ[aZ] = arguments[aZ];
+        this.size = QZ, null === (ZZ = this.opened) || void 0 === ZZ || ZZ.resize(...QZ)
       }
       close() {
-        var tt;
-        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
+        var ZZ;
+        this.closed = !0, null === (ZZ = this.opened) || void 0 === ZZ || ZZ.close(), this.opened = null
       }
     }
-    const Dt = new class {
+    const NZ = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(tt) {
-        this.host = tt
+      setHost(ZZ) {
+        this.host = ZZ
       }
-      setDefaultHost(tt) {
-        this.makeDefault = tt
+      setDefaultHost(ZZ) {
+        this.makeDefault = ZZ
       }
       hostNow() {
         return this.current()
@@ -3362,87 +3366,87 @@ export const modules = {
         }
         return this.host
       }
-      openMob(tt) {
-        return new Lt(this.current().openMob(tt))
+      openMob(ZZ) {
+        return new yZ(this.current().openMob(ZZ))
       }
-      openPet(tt) {
-        return new Lt(this.current().openPet(tt))
+      openPet(ZZ) {
+        return new yZ(this.current().openPet(ZZ))
       }
-      openMobLineup(tt) {
-        return new Lt(this.current().openMobLineup(tt))
+      openMobLineup(ZZ) {
+        return new yZ(this.current().openMobLineup(ZZ))
       }
       client() {
         return this.current().client
       }
-      openCharacter(tt, rt) {
-        return new Yt(this.current().openCharacter(tt, rt))
+      openCharacter(ZZ, fZ) {
+        return new rZ(this.current().openCharacter(ZZ, fZ))
       }
     }
   },
-  39432: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => kt.e,
-      e: () => Nt,
-      h: () => kt.i
+  39895: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => aZ.d,
+      g: () => GZ,
+      j: () => aZ.h
     });
-    var kt = Bt(39436);
-    class St {
+    var aZ = QZ(39902);
+    class sZ {
       constructor() {
         this.client = "wasm"
       }
-      open(tt) {
-        return Bt.e(231).then((() => Bt(13360))).then((tt => tt.loadWasmPreviews())).then((() => {
-          const rt = kt.i.hostNow();
-          if (rt === this) throw new Error("the wasm client's previews set no host");
-          return tt(rt)
+      open(ZZ) {
+        return QZ.e(232).then((() => QZ(13584))).then((ZZ => ZZ.loadWasmPreviews())).then((() => {
+          const fZ = aZ.h.hostNow();
+          if (fZ === this) throw new Error("the wasm client's previews set no host");
+          return ZZ(fZ)
         }))
       }
-      openMob(tt) {
-        return this.open((rt => rt.openMob(tt)))
+      openMob(ZZ) {
+        return this.open((fZ => fZ.openMob(ZZ)))
       }
-      openPet(tt) {
-        return this.open((rt => rt.openPet(tt)))
+      openPet(ZZ) {
+        return this.open((fZ => fZ.openPet(ZZ)))
       }
-      openMobLineup(tt) {
-        return this.open((rt => rt.openMobLineup(tt)))
+      openMobLineup(ZZ) {
+        return this.open((fZ => fZ.openMobLineup(ZZ)))
       }
-      openCharacter(tt, rt) {
-        return this.open((Bt => Bt.openCharacter(tt, rt)))
+      openCharacter(ZZ, fZ) {
+        return this.open((QZ => QZ.openCharacter(ZZ, fZ)))
       }
     }
 
-    function Nt(tt) {
-      return kt.i.openMobLineup(tt)
+    function GZ(ZZ) {
+      return aZ.h.openMobLineup(ZZ)
     }
-    kt.i.setDefaultHost((() => new St))
+    aZ.h.setDefaultHost((() => new sZ))
   },
-  39358: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => St,
-      e: () => Nt
+  39818: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => sZ,
+      f: () => GZ
     });
-    const kt = new Map;
+    const aZ = new Map;
 
-    function St(tt) {
-      var rt;
-      return null === tt ? null : null !== (rt = kt.get(tt)) && void 0 !== rt ? rt : null
+    function sZ(ZZ) {
+      var fZ;
+      return null === ZZ ? null : null !== (fZ = aZ.get(ZZ)) && void 0 !== fZ ? fZ : null
     }
 
-    function Nt(tt, rt) {
-      return kt.set(tt, rt), () => {
-        kt.get(tt) === rt && kt.delete(tt)
+    function GZ(ZZ, fZ) {
+      return aZ.set(ZZ, fZ), () => {
+        aZ.get(ZZ) === fZ && aZ.delete(ZZ)
       }
     }
   },
-  13329: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => Lt,
-      f: () => Yt
+  13541: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => yZ,
+      f: () => rZ
     });
-    var kt = Bt(13),
-      St = Bt(1759),
-      Nt = Bt(112);
-    const gt = {
+    var aZ = QZ(20),
+      sZ = QZ(1756),
+      GZ = QZ(116);
+    const pZ = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -3490,140 +3494,125 @@ export const modules = {
       }
     };
 
-    function Lt() {
-      return (0, Nt.isMobile)() && "function" === typeof navigator.vibrate
+    function yZ() {
+      return (0, GZ.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const Yt = new class {
-      constructor(tt) {
-        this.deps = tt, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const rZ = new class {
+      constructor(ZZ) {
+        this.deps = ZZ, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(tt, rt) {
-        var Bt;
+      play(ZZ, fZ) {
+        var QZ;
         if (!this.deps.enabled()) return;
-        const kt = gt[tt],
-          St = null !== rt && void 0 !== rt ? rt : kt.pattern;
-        if (null === St) return void console.warn("No vibration pattern for", tt);
-        const Nt = this.deps.now();
-        Nt - this.lastAnyAt < 40 && kt.priority < this.playingPriority || Nt - (null !== (Bt = this.lastAt.get(tt)) && void 0 !== Bt ? Bt : -1 / 0) < kt.minGapMs || Nt < this.playingUntil && kt.priority < this.playingPriority || (this.lastAt.set(tt, Nt), this.lastAnyAt = Nt, this.playingUntil = Nt + St.reduce(((tt, rt) => tt + rt), 0), this.playingPriority = kt.priority, this.deps.vibrate(St))
+        const aZ = pZ[ZZ],
+          sZ = null !== fZ && void 0 !== fZ ? fZ : aZ.pattern;
+        if (null === sZ) return void console.warn("No vibration pattern for", ZZ);
+        const GZ = this.deps.now();
+        GZ - this.lastAnyAt < 40 && aZ.priority < this.playingPriority || GZ - (null !== (QZ = this.lastAt.get(ZZ)) && void 0 !== QZ ? QZ : -1 / 0) < aZ.minGapMs || GZ < this.playingUntil && aZ.priority < this.playingPriority || (this.lastAt.set(ZZ, GZ), this.lastAnyAt = GZ, this.playingUntil = GZ + sZ.reduce(((ZZ, fZ) => ZZ + fZ), 0), this.playingPriority = aZ.priority, this.deps.vibrate(sZ))
       }
     }({
-      vibrate: tt => {
-        navigator.vibrate([...tt])
+      vibrate: ZZ => {
+        navigator.vibrate([...ZZ])
       },
       now: () => performance.now(),
-      enabled: () => Lt() && kt.e.get("isTouchScreen") && kt.e.get("clientEscMenuOptions").vibration && !(0, St.e)()
+      enabled: () => yZ() && aZ.e.get("isTouchScreen") && aZ.e.get("clientEscMenuOptions").vibration && !(0, sZ.f)()
     })
   },
-  13226: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => Nt,
-      g: () => St
-    });
-    let kt = null;
-
-    function St() {
-      kt = performance.now()
+  8626: (ZZ, fZ, QZ) => {
+    function aZ(ZZ, fZ) {
+      return pZ(ZZ, fZ)
     }
 
-    function Nt() {
-      return kt
-    }
-  },
-  8344: (tt, rt, Bt) => {
-    function kt(tt, rt) {
-      return gt(tt, rt)
+    function sZ(ZZ, fZ) {
+      return pZ(GZ(ZZ), GZ(fZ))
     }
 
-    function St(tt, rt) {
-      return gt(Nt(tt), Nt(rt))
-    }
-
-    function Nt(tt) {
-      var rt, Bt, kt, St, Nt;
+    function GZ(ZZ) {
+      var fZ, QZ, aZ, sZ, GZ;
       return {
-        textureOverrides: null !== (rt = tt.textureOverrides) && void 0 !== rt ? rt : {},
-        modelOverrides: null !== (Bt = tt.modelOverrides) && void 0 !== Bt ? Bt : {},
-        skyBoxes: null !== (kt = tt.skyBoxes) && void 0 !== kt ? kt : {},
-        customCss: null !== (St = tt.customCss) && void 0 !== St ? St : {
+        textureOverrides: null !== (fZ = ZZ.textureOverrides) && void 0 !== fZ ? fZ : {},
+        modelOverrides: null !== (QZ = ZZ.modelOverrides) && void 0 !== QZ ? QZ : {},
+        skyBoxes: null !== (aZ = ZZ.skyBoxes) && void 0 !== aZ ? aZ : {},
+        customCss: null !== (sZ = ZZ.customCss) && void 0 !== sZ ? sZ : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (Nt = tt.animations) && void 0 !== Nt ? Nt : {}
+        animations: null !== (GZ = ZZ.animations) && void 0 !== GZ ? GZ : {}
       }
     }
 
-    function gt(tt, rt) {
-      if (tt === rt) return !0;
-      if ("object" !== typeof tt || "object" !== typeof rt || null === tt || null === rt || Array.isArray(tt) !== Array.isArray(rt)) return !1;
-      const Bt = tt,
-        kt = rt,
-        St = Object.keys(Bt);
-      return St.length === Object.keys(kt).length && St.every((tt => Object.prototype.hasOwnProperty.call(kt, tt) && gt(Bt[tt], kt[tt])))
+    function pZ(ZZ, fZ) {
+      if (ZZ === fZ) return !0;
+      if ("object" !== typeof ZZ || "object" !== typeof fZ || null === ZZ || null === fZ || Array.isArray(ZZ) !== Array.isArray(fZ)) return !1;
+      const QZ = ZZ,
+        aZ = fZ,
+        sZ = Object.keys(QZ);
+      return sZ.length === Object.keys(aZ).length && sZ.every((ZZ => Object.prototype.hasOwnProperty.call(aZ, ZZ) && pZ(QZ[ZZ], aZ[ZZ])))
     }
-    Bt.d(rt, {
-      b: () => St,
-      f: () => kt
+    QZ.d(fZ, {
+      d: () => sZ,
+      e: () => aZ
     })
   },
-  8341: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => gt,
-      d: () => Lt
+  8618: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => pZ,
+      f: () => yZ
     });
-    var kt = Bt(3013),
-      St = Bt(8344);
-    let Nt = null;
+    var aZ = QZ(3085),
+      sZ = QZ(8626);
+    let GZ = null;
 
-    function gt(tt) {
-      Nt = {
-        pack: tt.metaData.id === kt.d ? null : tt
+    function pZ(ZZ) {
+      GZ = {
+        pack: ZZ.metaData.id === aZ.e ? null : ZZ
       }
     }
 
-    function Lt(tt) {
-      return !(null === Nt || !(0, St.f)(Nt.pack, tt)) && (Nt = null, !0)
+    function yZ(ZZ) {
+      return !(null === GZ || !(0, sZ.e)(GZ.pack, ZZ)) && (GZ = null, !0)
     }
   },
-  13146: (tt, rt, Bt) => {
-    function kt(tt, rt) {
-      return !tt.hidden && (rt || !tt.isRewardedAd)
+  13401: (ZZ, fZ, QZ) => {
+    function aZ(ZZ, fZ) {
+      return !ZZ.hidden && (fZ || !ZZ.isRewardedAd)
     }
 
-    function St(tt) {
-      return "object" === typeof tt ? tt.option : tt
+    function sZ(ZZ) {
+      return "object" === typeof ZZ ? ZZ.option : ZZ
     }
 
-    function Nt(tt, rt) {
-      var Bt;
-      if ("dropdown" === (null === (Bt = tt.userInput) || void 0 === Bt ? void 0 : Bt.type) && "object" === typeof tt.userInput.dropdownOptions[0]) {
-        for (const Bt of tt.userInput.dropdownOptions)
-          if (St(Bt) === rt) return "object" === typeof Bt ? Bt.cost : tt.cost;
-        console.error("Didn't find matching option for dropdown item. Item:", tt, "input:", rt)
+    function GZ(ZZ, fZ) {
+      var QZ;
+      if ("dropdown" === (null === (QZ = ZZ.userInput) || void 0 === QZ ? void 0 : QZ.type) && "object" === typeof ZZ.userInput.dropdownOptions[0]) {
+        for (const QZ of ZZ.userInput.dropdownOptions)
+          if (sZ(QZ) === fZ) return "object" === typeof QZ ? QZ.cost : ZZ.cost;
+        console.error("Didn't find matching option for dropdown item. Item:", ZZ, "input:", fZ)
       }
-      return tt.cost
+      return ZZ.cost
     }
 
-    function gt(tt, rt, Bt) {
-      var kt;
-      const St = null !== (kt = Bt.excludedPlayers) && void 0 !== kt ? kt : [rt];
-      return tt.filter((tt => !St.includes(tt)))
+    function pZ(ZZ, fZ, QZ) {
+      var aZ;
+      const sZ = null !== (aZ = QZ.excludedPlayers) && void 0 !== aZ ? aZ : [fZ];
+      return ZZ.filter((ZZ => !sZ.includes(ZZ)))
     }
-    Bt.d(rt, {
-      b: () => Nt,
-      f: () => St,
-      i: () => gt,
-      j: () => kt
+    QZ.d(fZ, {
+      b: () => GZ,
+      d: () => sZ,
+      f: () => pZ,
+      g: () => aZ
     })
   },
-  39383: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => kt,
-      f: () => St
+  39848: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => aZ,
+      f: () => sZ
     });
-    const kt = "bedwarsQuickBuy",
-      St = ["damage", "protection", "generator"]
+    const aZ = "bedwarsQuickBuy",
+      sZ = ["damage", "protection", "generator"]
   },
-  39308: () => {}
+  39768: () => {}
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

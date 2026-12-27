@@ -324,6 +324,7 @@
 
 .MiddleScreenPopupBackground .MiddleScreenPopup.MatchHistoryPopup {
   box-sizing: border-box;
+  gap: .75rem;
   height: min(46rem, 92vh);
   height: min(46rem, 92dvh);
   max-width: none;
@@ -343,11 +344,6 @@
   white-space: normal
 }
 
-.MatchHistoryOverlay .MatchHistoryOverlayList[hidden] {
-  display: none
-}
-
-.MatchHistoryOverlay .MatchHistoryOverlayList,
 .MatchListPaged {
   display: flex;
   flex-direction: column;

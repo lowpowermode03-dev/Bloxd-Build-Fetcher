@@ -1,78 +1,78 @@
 export const id = 334;
 export const ids = [334];
 export const modules = {
-  43051: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      playDocsSound: () => Yt
+  43529: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      playDocsSound: () => rZ
     });
-    var kt = Bt(8159),
-      St = Bt(13672),
-      Nt = Bt(1465),
-      gt = Bt(13665);
-    const Lt = new Map;
+    var aZ = QZ(8451),
+      sZ = QZ(13968),
+      GZ = QZ(1514),
+      pZ = QZ(13962);
+    const yZ = new Map;
 
-    function Yt(tt, rt, Bt, Yt, Dt) {
-      let dt, xt = 0;
-      if (rt) dt = new kt.Howl({
-        src: [`${Nt.clientSideServerUrls.staticUrl}/sounds/music/${tt}.mp3`],
+    function rZ(ZZ, fZ, QZ, rZ, NZ) {
+      let gZ, IZ = 0;
+      if (fZ) gZ = new aZ.Howl({
+        src: [`${GZ.clientSideServerUrls.staticUrl}/sounds/music/${ZZ}.mp3`],
         html5: !0,
-        volume: Bt
+        volume: QZ
       });
       else {
-        const rt = (0, St.v)(tt);
-        xt = rt.ms / 1e3, dt = Lt.get(tt), dt || (dt = new kt.Howl({
-          src: [...rt.src],
+        const fZ = (0, sZ.q)(ZZ);
+        IZ = fZ.ms / 1e3, gZ = yZ.get(ZZ), gZ || (gZ = new aZ.Howl({
+          src: [...fZ.src],
           volume: 1
-        }), Lt.set(tt, dt))
+        }), yZ.set(ZZ, gZ))
       }
-      const nt = rt ? dt.play() : dt.play(gt.e);
-      (0, gt.f)(dt, Bt, nt), Yt > 0 && dt.seek(Yt, nt);
-      const Ut = () => {
-        const tt = dt.duration();
-        return rt || tt > 0 ? tt : xt
+      const CZ = fZ ? gZ.play() : gZ.play(pZ.b);
+      (0, pZ.f)(gZ, QZ, CZ), rZ > 0 && gZ.seek(rZ, CZ);
+      const KZ = () => {
+        const ZZ = gZ.duration();
+        return fZ || ZZ > 0 ? ZZ : IZ
       };
-      let Mt = !1;
-      const it = tt => {
-          Mt || (Mt = !0, dt.off("play", Wt, nt), dt.off("end", ft, nt), dt.off("loaderror", Zt), dt.off("playerror", Kt, nt), rt && dt.unload(), Dt.onEnd(tt))
+      let vZ = !1;
+      const uZ = ZZ => {
+          vZ || (vZ = !0, gZ.off("play", qZ, CZ), gZ.off("end", zZ, CZ), gZ.off("loaderror", oZ), gZ.off("playerror", hZ, CZ), fZ && gZ.unload(), NZ.onEnd(ZZ))
         },
-        Wt = () => {
-          Dt.onPlay(Ut())
+        qZ = () => {
+          NZ.onPlay(KZ())
         },
-        ft = () => {
-          it(!1)
+        zZ = () => {
+          uZ(!1)
         },
-        Kt = (rt, Bt) => {
-          console.error(`Could not play docs sound ${tt}`, Bt), it(!0)
+        hZ = (fZ, QZ) => {
+          console.error(`Could not play docs sound ${ZZ}`, QZ), uZ(!0)
         },
-        Zt = (Bt, kt) => {
-          rt || Lt.get(tt) !== dt || (Lt.delete(tt), dt.unload()), Kt(Bt, kt)
+        oZ = (QZ, aZ) => {
+          fZ || yZ.get(ZZ) !== gZ || (yZ.delete(ZZ), gZ.unload()), hZ(QZ, aZ)
         };
-      return dt.on("play", Wt, nt), dt.once("end", ft, nt), dt.once("loaderror", Zt), dt.once("playerror", Kt, nt), {
+      return gZ.on("play", qZ, CZ), gZ.once("end", zZ, CZ), gZ.once("loaderror", oZ), gZ.once("playerror", hZ, CZ), {
         pause: () => {
-          dt.pause(nt)
+          gZ.pause(CZ)
         },
         resume: () => {
-          dt.play(nt)
+          gZ.play(CZ)
         },
-        seek: tt => {
-          const rt = Ut(),
-            Bt = Math.max(tt, 0);
-          dt.seek(rt > 0 ? Math.min(Bt, rt) : Bt, nt)
+        seek: ZZ => {
+          const fZ = KZ(),
+            QZ = Math.max(ZZ, 0);
+          gZ.seek(fZ > 0 ? Math.min(QZ, fZ) : QZ, CZ)
         },
-        wZ: () => {
-          const tt = dt.seek(nt);
-          return "number" === typeof tt ? Math.max(0, tt) : 0
+        eW: () => {
+          const ZZ = gZ.seek(CZ);
+          return "number" === typeof ZZ ? Math.max(0, ZZ) : 0
         },
-        getDuration: Ut,
-        setVolume: tt => {
-          (0, gt.f)(dt, tt, nt)
+        getDuration: KZ,
+        setVolume: ZZ => {
+          (0, pZ.f)(gZ, ZZ, CZ)
         },
         stop: () => {
-          Mt || (dt.stop(nt), it(!1))
+          vZ || (gZ.stop(CZ), uZ(!1))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

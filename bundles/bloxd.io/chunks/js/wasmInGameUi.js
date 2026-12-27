@@ -1,216 +1,216 @@
 export const id = 87;
 export const ids = [87];
 export const modules = {
-  8330: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => kt.g,
-      f: () => St,
-      i: () => kt.l
+  8598: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => aZ.h,
+      h: () => sZ,
+      k: () => aZ.q
     });
-    var kt = Bt(8334);
-    const St = [!1, !0].flatMap((tt => ["terrain", "liquid", "model", "sky"].map((rt => ({
-      strict: tt,
-      program: rt
+    var aZ = QZ(8604);
+    const sZ = [!1, !0].flatMap((ZZ => ["terrain", "liquid", "model", "sky"].map((fZ => ({
+      strict: ZZ,
+      program: fZ
     })))))
   },
-  42320: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      evaluateInGameUi: () => St
+  42771: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      evaluateInGameUi: () => sZ
     });
-    const kt = [() => Bt(42329)];
-    async function St(tt) {
-      for (const Bt of kt) await tt(), Bt();
-      await tt();
-      const rt = Bt(42332).c;
-      return await tt(), {
-        InGameUi: rt,
-        LobbyLeaderboard: Bt(42765).b,
-        JoinWaitPrewarm: Bt(42778).d
+    const aZ = [() => QZ(42780)];
+    async function sZ(ZZ) {
+      for (const QZ of aZ) await ZZ(), QZ();
+      await ZZ();
+      const fZ = QZ(42784).c;
+      return await ZZ(), {
+        InGameUi: fZ,
+        LobbyLeaderboard: QZ(43242).d,
+        JoinWaitPrewarm: QZ(43261).d
       }
     }
   },
-  8334: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => Lt,
-      e: () => gt,
-      g: () => kt,
-      h: () => it,
-      k: () => xt,
-      l: () => St,
-      m: () => Nt,
-      o: () => Dt,
-      p: () => dt,
-      q: () => nt
+  8604: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => yZ,
+      e: () => pZ,
+      h: () => aZ,
+      l: () => uZ,
+      m: () => IZ,
+      q: () => sZ,
+      s: () => GZ,
+      v: () => NZ,
+      y: () => gZ,
+      z: () => CZ
     });
-    const kt = 5;
+    const aZ = 5;
 
-    function St(tt) {
-      return tt === kt
+    function sZ(ZZ) {
+      return ZZ === aZ
     }
 
-    function Nt(tt) {
-      return [...tt.features]
+    function GZ(ZZ) {
+      return [...ZZ.features]
     }
-    const gt = 262144,
-      Lt = 256,
-      Yt = 256;
+    const pZ = 262144,
+      yZ = 256,
+      rZ = 256;
 
-    function Dt(tt) {
-      if ("object" !== typeof tt || null === tt || Array.isArray(tt)) return "The pack has no files.";
-      const rt = [];
-      for (const [Bt, kt] of Object.entries(tt)) {
-        if ("string" !== typeof kt) return `${Bt} isn't text.`;
-        rt.push({
-          path: Bt,
-          source: kt
+    function NZ(ZZ) {
+      if ("object" !== typeof ZZ || null === ZZ || Array.isArray(ZZ)) return "The pack has no files.";
+      const fZ = [];
+      for (const [QZ, aZ] of Object.entries(ZZ)) {
+        if ("string" !== typeof aZ) return `${QZ} isn't text.`;
+        fZ.push({
+          path: QZ,
+          source: aZ
         })
       }
-      return rt.sort(((tt, rt) => xt(tt.path, rt.path))),
-        function(tt) {
-          if (0 === tt.length) return "The pack has no .wgsl files.";
-          if (tt.length > Lt) return `The pack has more than ${Lt} .wgsl files.`;
-          const rt = new Set;
+      return fZ.sort(((ZZ, fZ) => IZ(ZZ.path, fZ.path))),
+        function(ZZ) {
+          if (0 === ZZ.length) return "The pack has no .wgsl files.";
+          if (ZZ.length > yZ) return `The pack has more than ${yZ} .wgsl files.`;
+          const fZ = new Set;
           for (const {
-              path: Bt
+              path: QZ
             }
-            of tt) {
-            const tt = Ut(Bt);
-            if (null !== tt) return tt;
-            if (rt.has(Bt)) return `The pack has two files at ${Bt}.`;
-            rt.add(Bt)
+            of ZZ) {
+            const ZZ = KZ(QZ);
+            if (null !== ZZ) return ZZ;
+            if (fZ.has(QZ)) return `The pack has two files at ${QZ}.`;
+            fZ.add(QZ)
           }
-          return nt(tt) > gt ? `The pack's .wgsl files are over ${gt/1024} KB in total.` : null
-        }(rt) ?? rt
+          return CZ(ZZ) > pZ ? `The pack's .wgsl files are over ${pZ/1024} KB in total.` : null
+        }(fZ) ?? fZ
     }
 
-    function dt(tt) {
-      const rt = {};
-      for (const Bt of tt) rt[Bt.path] = Bt.source;
-      return rt
+    function gZ(ZZ) {
+      const fZ = {};
+      for (const QZ of ZZ) fZ[QZ.path] = QZ.source;
+      return fZ
     }
 
-    function xt(tt, rt) {
-      return tt < rt ? -1 : tt > rt ? 1 : 0
+    function IZ(ZZ, fZ) {
+      return ZZ < fZ ? -1 : ZZ > fZ ? 1 : 0
     }
 
-    function nt(tt) {
-      const rt = new TextEncoder;
-      let Bt = 0;
+    function CZ(ZZ) {
+      const fZ = new TextEncoder;
+      let QZ = 0;
       for (const {
-          source: kt
+          source: aZ
         }
-        of tt) Bt += rt.encode(kt).byteLength;
-      return Bt
+        of ZZ) QZ += fZ.encode(aZ).byteLength;
+      return QZ
     }
 
-    function Ut(tt) {
-      if (!tt.toLowerCase().endsWith(".wgsl")) return `${tt} isn't a .wgsl file.`;
-      if (tt.length > Yt) return `A file path is over ${Yt} characters.`;
-      if (tt.includes("\\") || /[\u0000-\u001f]/.test(tt)) return `${tt} isn't a valid file path.`;
-      return tt.split("/").some((tt => "" === tt || "." === tt || ".." === tt)) ? `${tt} isn't a valid file path.` : null
+    function KZ(ZZ) {
+      if (!ZZ.toLowerCase().endsWith(".wgsl")) return `${ZZ} isn't a .wgsl file.`;
+      if (ZZ.length > rZ) return `A file path is over ${rZ} characters.`;
+      if (ZZ.includes("\\") || /[\u0000-\u001f]/.test(ZZ)) return `${ZZ} isn't a valid file path.`;
+      return ZZ.split("/").some((ZZ => "" === ZZ || "." === ZZ || ".." === ZZ)) ? `${ZZ} isn't a valid file path.` : null
     }
-    const Mt = /^(.*)\[rot\[([1-4])$/;
+    const vZ = /^(.*)\[rot\[([1-4])$/;
 
-    function it(tt, rt) {
-      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const kt = new Map;
-      rt.forEach(((tt, rt) => {
+    function uZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const aZ = new Map;
+      fZ.forEach(((ZZ, fZ) => {
         let {
-          numAnimStates: Bt,
-          animStartIdx: St
-        } = tt;
-        for (let Nt = 1; Nt < Bt; Nt++) kt.set(St + Nt - 1, rt)
+          numAnimStates: QZ,
+          animStartIdx: sZ
+        } = ZZ;
+        for (let GZ = 1; GZ < QZ; GZ++) aZ.set(sZ + GZ - 1, fZ)
       }));
-      const St = Object.entries(tt),
-        Nt = new Map;
-      for (const [it, Wt] of St) {
-        const tt = Mt.exec(it);
-        "1" === tt?.[2] && Nt.set(tt[1], Wt + 1)
+      const sZ = Object.entries(ZZ),
+        GZ = new Map;
+      for (const [uZ, qZ] of sZ) {
+        const ZZ = vZ.exec(uZ);
+        "1" === ZZ?.[2] && GZ.set(ZZ[1], qZ + 1)
       }
-      const gt = tt => {
-          const rt = Mt.exec(tt);
-          return rt && Nt.has(rt[1]) ? {
-            root: rt[1],
-            rotation: Number(rt[2]) - 1
+      const pZ = ZZ => {
+          const fZ = vZ.exec(ZZ);
+          return fZ && GZ.has(fZ[1]) ? {
+            root: fZ[1],
+            rotation: Number(fZ[2]) - 1
           } : null
         },
-        Lt = new Set(St.map((tt => {
-          let [rt] = tt;
-          return gt(rt)?.root ?? rt
+        yZ = new Set(sZ.map((ZZ => {
+          let [fZ] = ZZ;
+          return pZ(fZ)?.root ?? fZ
         }))),
-        Yt = (tt, Bt) => {
-          const kt = tt.replace(/_?0$/, "");
-          return (rt[Bt]?.numAnimStates ?? 0) > 1 && !Lt.has(kt) ? kt : tt
+        rZ = (ZZ, QZ) => {
+          const aZ = ZZ.replace(/_?0$/, "");
+          return (fZ[QZ]?.numAnimStates ?? 0) > 1 && !yZ.has(aZ) ? aZ : ZZ
         },
-        Dt = new Map;
-      for (const [Mt, it] of St) Dt.set(it, Yt(gt(Mt)?.root ?? Mt, it));
-      const dt = St.reduce(((tt, rt) => {
-          let [, Bt] = rt;
-          return Math.max(tt, Bt + 1)
+        NZ = new Map;
+      for (const [vZ, uZ] of sZ) NZ.set(uZ, rZ(pZ(vZ)?.root ?? vZ, uZ));
+      const gZ = sZ.reduce(((ZZ, fZ) => {
+          let [, QZ] = fZ;
+          return Math.max(ZZ, QZ + 1)
         }), 0),
-        xt = Array.from({
-          length: dt
-        }, ((tt, rt) => ({
-          id: rt + 1,
+        IZ = Array.from({
+          length: gZ
+        }, ((ZZ, fZ) => ({
+          id: fZ + 1,
           rotation: 0
         }))),
-        nt = new Map,
-        Ut = new Map;
-      for (const [Mt, it] of St) {
-        const tt = gt(Mt),
-          rt = kt.get(it);
-        if (void 0 !== rt) {
-          const Bt = Dt.get(rt);
-          Ut.set(Mt, {
-            name: Mt,
-            texture: Bt,
+        CZ = new Map,
+        KZ = new Map;
+      for (const [vZ, uZ] of sZ) {
+        const ZZ = pZ(vZ),
+          fZ = aZ.get(uZ);
+        if (void 0 !== fZ) {
+          const QZ = NZ.get(fZ);
+          KZ.set(vZ, {
+            name: vZ,
+            texture: QZ,
             kind: "frame"
-          }), tt && !Ut.has(tt.root) && Ut.set(tt.root, {
-            name: tt.root,
-            texture: Bt,
+          }), ZZ && !KZ.has(ZZ.root) && KZ.set(ZZ.root, {
+            name: ZZ.root,
+            texture: QZ,
             kind: "frame"
           });
           continue
         }
-        const Bt = Dt.get(it),
-          St = tt?.root ?? Mt;
-        if (Bt !== St && Ut.set(St, {
-            name: St,
-            texture: Bt,
+        const QZ = NZ.get(uZ),
+          sZ = ZZ?.root ?? vZ;
+        if (QZ !== sZ && KZ.set(sZ, {
+            name: sZ,
+            texture: QZ,
             kind: "frame"
-          }), tt) {
-          const rt = Nt.get(tt.root);
-          xt[it] = {
-            id: rt,
-            rotation: tt.rotation
-          }, nt.set(Bt, rt), Ut.set(Mt, {
-            name: Mt,
-            texture: Bt,
+          }), ZZ) {
+          const fZ = GZ.get(ZZ.root);
+          IZ[uZ] = {
+            id: fZ,
+            rotation: ZZ.rotation
+          }, CZ.set(QZ, fZ), KZ.set(vZ, {
+            name: vZ,
+            texture: QZ,
             kind: "rotation"
           })
-        } else nt.set(Bt, it + 1)
+        } else CZ.set(QZ, uZ + 1)
       }
-      for (const Mt of nt.keys()) Ut.delete(Mt);
-      for (const [Mt, it] of Bt) {
-        const tt = nt.get(it);
-        void 0 === tt || nt.has(Mt) || (nt.set(Mt, tt), Ut.delete(Mt))
+      for (const vZ of CZ.keys()) KZ.delete(vZ);
+      for (const [vZ, uZ] of QZ) {
+        const ZZ = CZ.get(uZ);
+        void 0 === ZZ || CZ.has(vZ) || (CZ.set(vZ, ZZ), KZ.delete(vZ))
       }
       return {
-        named: [...nt].sort(((tt, rt) => {
-          let [Bt] = tt, [kt] = rt;
-          return Bt < kt ? -1 : Bt > kt ? 1 : 0
-        })).map((tt => {
-          let [rt, Bt] = tt;
+        named: [...CZ].sort(((ZZ, fZ) => {
+          let [QZ] = ZZ, [aZ] = fZ;
+          return QZ < aZ ? -1 : QZ > aZ ? 1 : 0
+        })).map((ZZ => {
+          let [fZ, QZ] = ZZ;
           return {
-            name: rt,
-            id: Bt
+            name: fZ,
+            id: QZ
           }
         })),
-        aliases: [...Ut.values()],
-        layers: xt
+        aliases: [...KZ.values()],
+        layers: IZ
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

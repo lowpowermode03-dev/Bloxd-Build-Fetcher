@@ -1,331 +1,180 @@
 export const id = 266;
 export const ids = [266];
 export const modules = {
-  42386: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => Yt,
-      d: () => it,
-      e: () => dt,
-      g: () => Lt,
-      i: () => xt,
-      m: () => Mt,
-      n: () => gt,
-      p: () => Ut
+  66847: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      closeLobbyPromoPopup: () => WZ,
+      openLobbyPromoPopup: () => AZ
     });
-    var kt = Bt(7030);
-    let St = !1;
-    const Nt = new Set;
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(2010),
+      pZ = QZ(4440),
+      yZ = QZ(3344),
+      rZ = QZ(1937),
+      NZ = QZ(5320),
+      gZ = QZ(1509),
+      IZ = QZ(1782),
+      CZ = QZ(1829),
+      KZ = QZ(4513),
+      vZ = QZ(1909),
+      uZ = QZ(1422),
+      qZ = QZ(5381),
+      zZ = QZ(3289),
+      hZ = QZ(13999),
+      oZ = QZ(3283),
+      nZ = QZ(5378),
+      JZ = QZ(1395);
+    let cZ = null;
 
-    function gt(tt) {
-      if (tt !== St) {
-        St = tt;
-        for (const tt of Nt) tt()
-      }
-    }
-
-    function Lt(tt) {
-      return Nt.add(tt), () => {
-        Nt.delete(tt)
-      }
-    }
-
-    function Yt() {
-      return St
-    }
-    const Dt = new Set;
-
-    function dt() {
-      for (const tt of Dt) tt()
-    }
-
-    function xt(tt) {
-      return Dt.add(tt), () => {
-        Dt.delete(tt)
-      }
-    }
-    let nt = null;
-
-    function Ut(tt) {
-      nt = tt
-    }
-
-    function Mt() {
-      null !== nt ? nt() : console.warn("Chat button tapped with no chat box mounted")
-    }
-
-    function it() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
-      return St || (0, kt.i)(tt)
-    }
-  },
-  42338: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => St,
-      f: () => Nt
-    });
-    let kt = [];
-
-    function St(tt) {
-      kt.push(tt)
-    }
-
-    function Nt() {
-      for (let rt = 0; rt < kt.length; rt++) try {
-        kt[rt]()
-      } catch (tt) {
-        console.error("Error in a game reset callback:", tt)
-      }
-      kt = []
-    }
-  },
-  42579: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => Zt,
-      e: () => Kt,
-      h: () => Wt,
-      j: () => ft
-    });
-    var kt = Bt(42586),
-      St = Bt(42590);
-    const Nt = "Plugin|SeasonPass|RewardsCredited",
-      gt = 40;
-    const Lt = "Plugin|CreatorPurchases";
-    var Yt = Bt(13688),
-      Dt = Bt(42593),
-      dt = Bt(4617),
-      xt = Bt(2571),
-      nt = Bt(1759),
-      Ut = Bt(42338),
-      Mt = Bt(19);
-    let it = null;
-
-    function Wt(tt) {
-      it = tt
-    }
-
-    function ft() {
-      const tt = it;
-      return it = null, tt
-    }
-
-    function Kt(tt) {
-      return "refetchCode" === tt || tt === kt.f || tt === kt.b || "devDownloadJson" === tt || tt.startsWith("Plugin")
-    }
-
-    function Zt(tt, rt) {
-      if ("refetchCode" !== tt)
-        if (tt !== kt.f)
-          if (tt !== kt.b)
-            if ("Plugin|WorldBuilder|WorldLinked" !== tt)
-              if ("Plugin|MobAiPlugin|ShowPetUi" !== tt)
-                if (tt !== St.f && tt !== St.i && tt !== St.c)
-                  if (tt !== Dt.f)
-                    if (tt !== Nt) {
-                      if (tt === Lt) {
-                        if (null === (0, nt.b)().websocketUrl) return;
-                        let kt = !1;
-                        return (0, Ut.b)((() => {
-                          kt = !0
-                        })), void Promise.all([Bt.e(103), Bt.e(102), Bt.e(104), Bt.e(100), Bt.e(176)]).then((() => Bt(54987))).then((tt => {
-                          let {
-                            onCreatorPurchaseGameMessage: Bt
-                          } = tt;
-                          kt || Bt(rt)
-                        })).catch((Bt => {
-                          console.error(`Game message ${tt} failed`, Bt);
-                          const St = rt;
-                          kt || "prompt" !== St.cpMsg || xt.gameBridge.send("answerCreatorPurchase", {
-                            Dx: St.cpPromptId,
-                            accepted: !1,
-                            nx: 0
-                          })
-                        }))
-                      }
-                      if (tt !== Yt.k) Promise.all([Bt.e(155), Bt.e(152), Bt.e(150)]).then((() => Bt(54996))).then((Bt => {
-                        let {
-                          runClientGameMessage: kt
-                        } = Bt;
-                        kt(tt, rt)
-                      })).catch((rt => {
-                        console.error(`Game message ${tt} failed`, rt)
-                      }));
-                      else {
-                        const kt = (0, Yt.d)(rt);
-                        if (null === kt) return;
-                        Bt.e(264).then((() => Bt(13677))).then((tt => {
-                          let {
-                            openRankBenefitPopup: rt
-                          } = tt;
-                          rt(kt)
-                        })).catch((rt => {
-                          console.error(`Game message ${tt} failed`, rt)
-                        }))
-                      }
-                    } else {
-                      const kt = function(tt) {
-                        if (!Array.isArray(tt)) return null;
-                        const rt = tt.filter((tt => "string" === typeof(null === tt || void 0 === tt ? void 0 : tt.name) && "number" === typeof(null === tt || void 0 === tt ? void 0 : tt.amount))).slice(0, gt).map((tt => {
-                          let {
-                            name: rt,
-                            amount: Bt
-                          } = tt;
-                          return {
-                            name: rt,
-                            amount: Bt
-                          }
-                        }));
-                        return rt.length > 0 ? rt : null
-                      }(rt);
-                      if (null === kt) return;
-                      Bt.e(367).then((() => Bt(54983))).then((tt => {
-                        let {
-                          openSeasonPassRewardsCreditedPopup: rt
-                        } = tt;
-                        rt(kt)
-                      })).catch((rt => {
-                        console.error(`Game message ${tt} failed`, rt)
-                      }))
-                    }
-      else(0, dt.b)() && Promise.all([Bt.e(315), Bt.e(309), Bt.e(293)]).then((() => Bt(44427))).then((tt => {
-        let {
-          achievementClientState: Bt
-        } = tt;
-        Bt.applyServerMessage(rt)
-      })).catch((tt => {
-        console.error("Achievements message failed", tt)
-      }));
-      else Bt.e(366).then((() => Bt(54974))).then((Bt => {
-        let {
-          handleLobbyPromoMessage: kt
-        } = Bt;
-        kt(tt, rt)
-      })).catch((rt => {
-        console.error(`Game message ${tt} failed`, rt)
-      }));
-      else Mt.g.Fx("showPetUi", rt);
-      else Mt.g.Fx("WorldLinkedSchematic", rt);
-      else Mt.g.Fx("codeBlockRun", rt);
-      else Mt.g.Fx("worldCodeCallbackActivity", rt);
-      else Mt.g.Fx("refetchCode")
-    }
-  },
-  42590: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => gt,
-      f: () => St,
-      i: () => Nt,
-      k: () => Lt,
-      o: () => Yt
-    });
-    var kt = Bt(799);
-    const St = "Plugin|LobbyPromo|Offer",
-      Nt = "Plugin|LobbyPromo|Open",
-      gt = "Plugin|LobbyPromo|Close",
-      Lt = "lobbyPromoShown";
-
-    function Yt(tt) {
-      if (null === tt || "object" !== typeof tt) return null;
-      const rt = tt.pack;
-      return (0, kt.C)(rt) ? {
-        pack: rt
-      } : null
-    }
-  },
-  42593: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => St,
-      f: () => kt,
-      h: () => Lt
-    });
-    const kt = "Plugin|Achievements",
-      St = 8,
-      Nt = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
-
-    function gt(tt) {
-      return "object" === typeof tt && null !== tt && !Array.isArray(tt)
-    }
-
-    function Lt(tt) {
-      return gt(tt) && Nt.includes(tt.achKind) ? tt : (console.warn("Ignored a malformed achievements message"), null)
-    }
-  },
-  13688: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => Yt,
-      h: () => gt,
-      k: () => kt
-    });
-    const kt = "Plugin|RankBenefits|Popup",
-      St = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
-      Nt = 32,
-      gt = 4e3,
-      Lt = 200;
-
-    function Yt(tt) {
-      if ("object" !== typeof tt || null === tt) return null;
+    function bZ(ZZ) {
+      var fZ, QZ;
+      let {
+        pack: aZ,
+        close: IZ
+      } = ZZ;
       const {
-        benefit: rt,
-        titleKey: Bt,
-        textKey: kt,
-        params: gt,
-        lapsed: Yt,
-        textKeyNoPurchase: Dt,
-        details: dt,
-        noteKey: xt,
-        onlyWhereSold: nt,
-        limitLine: Ut
-      } = tt;
-      if (Mt = rt, !St.includes(Mt) || "string" !== typeof Bt || "string" !== typeof kt || "boolean" !== typeof Yt) return null;
-      var Mt;
-      const it = {};
-      if ("object" === typeof gt && null !== gt)
-        for (const [St, Nt] of Object.entries(gt)) "string" !== typeof Nt && "number" !== typeof Nt || (it[St] = Nt);
-      const Wt = Array.isArray(dt) ? dt.filter((tt => "string" === typeof tt)).slice(0, Nt) : [];
-      return {
-        benefit: rt,
-        titleKey: Bt,
-        textKey: kt,
-        params: it,
-        lapsed: Yt,
-        ..."string" === typeof Dt ? {
-          textKeyNoPurchase: Dt
-        } : {},
-        ...Wt.length > 0 ? {
-          details: Wt
-        } : {},
-        ..."string" === typeof xt ? {
-          noteKey: xt
-        } : {},
-        ...!0 === nt ? {
-          onlyWhereSold: nt
-        } : {},
-        ..."string" === typeof Ut && "" !== Ut ? {
-          limitLine: Ut.slice(0, Lt)
-        } : {}
-      }
+        t: cZ
+      } = (0, gZ.J)(), {
+        userContext: bZ
+      } = (0, uZ.d)(), AZ = GZ.e[aZ], WZ = null !== (fZ = null === (QZ = (0, pZ.h)((0, pZ.c)(aZ))) || void 0 === QZ ? void 0 : QZ.price) && void 0 !== fZ ? fZ : null, SZ = (0, yZ.s)(aZ, bZ.getOwnedCosmeticPacks()), LZ = (0, zZ.n)(aZ);
+      return (0, JZ.jsxs)("div", {
+        className: sZ()("LobbyPromo", `LobbyPromo-${AZ.tier}`),
+        children: [(0, JZ.jsx)(vZ.h, {
+          className: "LobbyPromoExit",
+          onClick: IZ
+        }), (0, JZ.jsxs)("div", {
+          className: "LobbyPromoArt",
+          children: [(0, JZ.jsx)("div", {
+            className: "LobbyPromoGlow"
+          }), LZ && (0, JZ.jsx)("img", {
+            className: "LobbyPromoFigure",
+            src: LZ,
+            alt: AZ.displayName,
+            draggable: !1
+          })]
+        }), (0, JZ.jsxs)("div", {
+          className: "LobbyPromoInfo",
+          children: [(0, JZ.jsx)(nZ.c, {
+            tier: AZ.tier,
+            className: "LobbyPromoTier"
+          }), (0, JZ.jsx)("h2", {
+            className: "LobbyPromoName",
+            children: AZ.displayName
+          }), (0, JZ.jsx)(qZ.g, {
+            pack: aZ,
+            className: "LobbyPromoPerks",
+            withAura: !0
+          }), SZ ? (0, JZ.jsxs)("div", {
+            className: "LobbyPromoOwned",
+            children: [(0, JZ.jsx)(CZ.d, {
+              name: "check"
+            }), " ", cZ("general:owned")]
+          }) : null !== WZ && (0, JZ.jsx)("div", {
+            className: "LobbyPromoBuy",
+            children: (0, JZ.jsxs)(vZ.k, {
+              padDefaultFocus: !0,
+              touchPressOn: "pointerup",
+              onClick: function() {
+                (0, rZ.reportAnalyticsClick)({
+                  id: "lobby_promo.buy",
+                  value: aZ
+                }), (0, hZ.e)(IZ, {
+                  productId: (0, pZ.c)(aZ),
+                  logIn: (ZZ, fZ) => {
+                    (0, oZ.t)({
+                      mode: "self",
+                      source: "lobbyPromo",
+                      openItem: aZ,
+                      highlight: aZ
+                    }), (0, NZ.i)(ZZ, fZ)
+                  },
+                  source: "lobbyPromo",
+                  doneValue: `self:${aZ}`,
+                  pointerKey: "lobbyPromoBuy",
+                  failedPointerKey: "lobbyPromoBuyFailed"
+                })
+              },
+              children: [(0, JZ.jsxs)("span", {
+                className: "LobbyPromoBuyLabel",
+                children: [cZ("general:buy"), " \xb7"]
+              }), (0, JZ.jsx)(KZ.f, {
+                amount: WZ
+              })]
+            })
+          })]
+        })]
+      })
+    }
+
+    function AZ(ZZ) {
+      if (null !== cZ) return;
+      (0, rZ.reportAnalyticsClick)({
+        id: "lobby_promo.shown",
+        value: ZZ
+      });
+      const fZ = IZ.NotificationProvider.showCustomPopup({
+        body: fZ => (0, JZ.jsx)(bZ, {
+          pack: ZZ,
+          close: fZ
+        }),
+        middleScreenPopupClassName: "LobbyPromoPanel",
+        disableExitButton: !0,
+        unlockPointerKey: "lobbyPromo"
+      });
+      cZ = fZ, fZ.getResult().finally((() => {
+        cZ === fZ && (cZ = null)
+      }))
+    }
+
+    function WZ() {
+      var ZZ;
+      null === (ZZ = cZ) || void 0 === ZZ || ZZ.tearDownNotification()
     }
   },
-  42586: (tt, rt, Bt) => {
-    function kt(tt) {
-      return "error" === tt || "notStarted" === tt
-    }
-    Bt.d(rt, {
-      b: () => Yt,
-      f: () => Lt,
-      j: () => Nt,
-      k: () => gt,
-      m: () => kt,
-      q: () => St
+  13999: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => gZ
     });
-    const St = {
-        logs: "worldCodeLogsInChat",
-        errors: "worldCodeErrorsInChat"
-      },
-      Nt = "init";
-    const gt = /^(?:Logging too many errors\n)?(?:First|Last) error of \d+ errors:\n/,
-      Lt = "worldCodeCallbackActivity",
-      Yt = "codeBlockRun"
+    var aZ = QZ(1937),
+      sZ = QZ(1608),
+      GZ = QZ(1782),
+      pZ = QZ(4988),
+      yZ = QZ(5125),
+      rZ = QZ(5313);
+    let NZ = !1;
+
+    function gZ(ZZ, fZ) {
+      NZ ? ZZ() : ((0, sZ.u)(fZ.pointerKey), ZZ(), async function(ZZ) {
+        let {
+          productId: fZ,
+          logIn: QZ,
+          source: gZ,
+          doneValue: IZ,
+          pointerKey: CZ,
+          failedPointerKey: KZ,
+          onRefused: vZ
+        } = ZZ;
+        NZ = !0;
+        try {
+          const ZZ = await (0, yZ.f)(fZ, null, QZ, gZ);
+          if (!ZZ) return;
+          const sZ = await pZ.premiumCurrencyWalletStore.purchase(fZ, null, ZZ, gZ);
+          if (null !== sZ) return null === vZ || void 0 === vZ || vZ(sZ), void GZ.NotificationProvider.showAlertPopup({
+            title: sZ,
+            confirmText: "general:ok",
+            unlockPointerKey: KZ
+          });
+          (0, aZ.reportAnalyticsClick)({
+            id: "store.purchase_done",
+            value: IZ
+          }), (0, rZ.e)(fZ)
+        } finally {
+          NZ = !1, (0, sZ.r)(CZ)
+        }
+      }(fZ))
+    }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

@@ -1,349 +1,301 @@
 export const id = 313;
 export const ids = [313];
 export const modules = {
-  42105: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => it
+  42321: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => MZ,
+      e: () => mZ,
+      i: () => RZ,
+      j: () => TZ,
+      k: () => UZ,
+      l: () => FZ,
+      m: () => YZ
     });
-    var kt = Bt(69),
-      St = Bt(1313),
-      Nt = Bt.n(St),
-      gt = Bt(42123),
-      Lt = Bt(4607),
-      Yt = Bt(42114),
-      Dt = Bt(1815),
-      dt = Bt(1338);
-    const xt = new Map;
-    const nt = 128;
-    let Ut = 0;
+    var aZ = QZ(913),
+      sZ = QZ(116),
+      GZ = QZ(826),
+      pZ = QZ(977),
+      yZ = QZ(6341),
+      rZ = QZ(7295),
+      NZ = QZ(1224),
+      gZ = QZ(1631),
+      IZ = QZ(7301),
+      CZ = QZ(3180),
+      KZ = QZ(7313),
+      vZ = QZ(42326),
+      uZ = QZ(42335),
+      qZ = QZ(42338);
+    const zZ = 1048576,
+      hZ = 1024 * zZ,
+      oZ = 400 * zZ,
+      nZ = 147456,
+      JZ = .5,
+      cZ = 2048,
+      bZ = 1.5 * hZ,
+      AZ = 768 * zZ,
+      WZ = 560 * zZ;
 
-    function Mt(tt) {
-      let {
-        src: rt,
-        silhouette: Bt
-      } = tt;
-      const [St] = (0, kt.useState)((() => Ut++)), [Nt, gt] = (0, kt.useState)(!1);
-      if (Nt) return null;
-      const Lt = `AchievementArtOutline${St}${Bt?"Silhouette":""}`;
-      return (0, dt.jsxs)("svg", {
-        className: "AchievementIconArt",
-        viewBox: "-8 -8 144 144",
-        children: [(0, dt.jsxs)("filter", {
-          id: Lt,
-          colorInterpolationFilters: "sRGB",
-          children: [(0, dt.jsx)("feComponentTransfer", {
-            in: Bt ? "SourceAlpha" : "SourceGraphic",
-            result: "art",
-            children: (0, dt.jsx)("feFuncA", {
-              type: "table",
-              tableValues: "0 1 1 1"
-            })
-          }), (0, dt.jsx)("feMorphology", {
-            in: "SourceAlpha",
-            operator: "dilate",
-            radius: 8,
-            result: "outline"
-          }), Bt ? (0, dt.jsxs)(dt.Fragment, {
-            children: [(0, dt.jsx)("feComposite", {
-              in: "outline",
-              in2: "art",
-              operator: "out",
-              result: "ring"
-            }), (0, dt.jsx)("feComponentTransfer", {
-              in: "art",
-              children: (0, dt.jsx)("feFuncA", {
-                type: "linear",
-                slope: .55
-              })
-            }), (0, dt.jsx)("feComposite", {
-              in2: "ring",
-              operator: "over"
-            })]
-          }) : (0, dt.jsx)("feComposite", {
-            in: "art",
-            in2: "outline",
-            operator: "over"
-          })]
-        }, Lt), (0, dt.jsx)("image", {
-          href: rt,
-          width: nt,
-          height: nt,
-          filter: `url(#${Lt})`,
-          onError: () => {
-            gt(!0)
+    function SZ(ZZ, fZ) {
+      const {
+        os: QZ,
+        deviceMemory: aZ
+      } = ZZ;
+      if (ZZ.oldIosLowMem) return {
+        footprintBytes: WZ,
+        basis: "ios-old",
+        namesLimit: !0
+      };
+      if ("ios" === QZ) switch ((0, pZ.i)(ZZ)) {
+        case "ipad_m":
+          return {
+            footprintBytes: eZ(vZ.c, fZ), basis: "ipad-m", namesLimit: !1
+          };
+        case "ipad":
+          return {
+            footprintBytes: AZ, basis: "ipad", namesLimit: !0
+          };
+        case "iphone_6gb":
+          return {
+            footprintBytes: bZ, basis: "iphone-6gb", namesLimit: !0
+          };
+        case "iphone":
+          return {
+            footprintBytes: AZ, basis: "iphone", namesLimit: !0
           }
-        })]
-      })
+      }
+      return "number" === typeof aZ && Number.isFinite(aZ) && aZ > 0 ? {
+        footprintBytes: aZ * hZ * JZ,
+        basis: `memory-${aZ}`,
+        namesLimit: !0
+      } : "android" === QZ ? {
+        footprintBytes: AZ,
+        basis: "android",
+        namesLimit: !0
+      } : {
+        footprintBytes: eZ(vZ.j, fZ),
+        basis: "unreported",
+        namesLimit: !1
+      }
     }
-    const it = (0, kt.memo)((function(tt) {
+
+    function LZ(ZZ) {
+      var fZ;
+      return oZ + (0, uZ.f)(null !== (fZ = ZZ.jsFloor) && void 0 !== fZ ? fZ : null) - uZ.e
+    }
+
+    function eZ(ZZ) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : oZ) + ZZ * nZ
+    }
+
+    function MZ() {
+      let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : HZ(),
+        fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : GZ.siteUsed;
+      if ("android" !== ZZ.os || "mobileAndroid" === fZ) return !0;
+      const {
+        footprintBytes: QZ,
+        basis: aZ
+      } = SZ(ZZ, LZ(ZZ));
+      return "android" === aZ || QZ > 2 * hZ
+    }
+
+    function XZ(ZZ, fZ) {
+      const QZ = Math.min(ZZ, eZ(vZ.c, fZ));
+      return fZ + Math.max(0, QZ - fZ) / 2
+    }
+
+    function dZ(ZZ, fZ, QZ) {
+      var sZ, GZ, pZ, rZ, NZ;
+      let gZ = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const CZ = LZ(ZZ);
       let {
-        scope: rt,
-        id: Bt,
-        locked: St,
-        hidden: nt = !1,
-        lockBadge: Ut = !0,
-        className: it
-      } = tt;
-      const Wt = function(tt) {
-          var rt;
-          const [Bt, St] = (0, kt.useState)(null);
-          return (0, kt.useEffect)((() => {
-            if (null === tt || xt.has(tt) || !(0, Yt.b)(tt)) return;
-            let rt = !0;
-            return (0, Yt.e)(tt).then((Bt => {
-              null !== Bt && (xt.set(tt, Bt), rt && St({
-                scope: tt,
-                art: Bt
-              }))
-            })), () => {
-              rt = !1
-            }
-          }), [tt]), null === tt ? null : (null === Bt || void 0 === Bt ? void 0 : Bt.scope) === tt ? Bt.art : null !== (rt = xt.get(tt)) && void 0 !== rt ? rt : null
-        }(nt ? null : rt),
-        ft = Wt && Object.hasOwn(Wt, Bt) ? Wt[Bt] : null,
-        Kt = nt ? null : function(tt, rt) {
-          var Bt, kt;
-          return null !== (Bt = null === (kt = gt.d.getDefinition((0, Lt.f)(tt, rt))) || void 0 === kt ? void 0 : kt.category) && void 0 !== Bt ? Bt : null
-        }(rt, Bt);
-      return (0, dt.jsxs)("span", {
-        className: Nt()("AchievementIcon", Kt && `AchievementTile-${Kt}`, it, {
-          AchievementIconLocked: St
-        }),
-        "aria-hidden": "true",
-        children: [(0, dt.jsxs)("span", {
-          className: "AchievementIconFace",
-          children: [nt && (0, dt.jsx)("span", {
-            className: "AchievementIconSecretMark",
-            children: "?"
-          }), null !== ft && (0, dt.jsx)(Mt, {
-            src: ft,
-            silhouette: St
-          }, ft)]
-        }), St && Ut && (0, dt.jsx)("span", {
-          className: "AchievementIconLockBadge",
-          children: (0, dt.jsx)(Dt.b, {
-            name: "lock"
-          })
-        })]
-      })
-    }))
+        footprintBytes: uZ,
+        basis: qZ,
+        namesLimit: zZ
+      } = SZ(ZZ, CZ);
+      QZ && (uZ = XZ(uZ, CZ), qZ += "+killed", zZ = !0), null !== fZ && eZ(fZ, CZ) < uZ && (uZ = eZ(fZ, CZ), qZ += "+learned", zZ = !0), qZ += (0, KZ.A)(null !== (sZ = ZZ.x32) && void 0 !== sZ ? sZ : null) + (0, IZ.j)(null !== (GZ = ZZ.lowRam) && void 0 !== GZ ? GZ : null) + (0, yZ.f)(null !== (pZ = ZZ.jsFloor) && void 0 !== pZ ? pZ : null), "fix" === ZZ.x32 && eZ(cZ, CZ) < uZ && (uZ = eZ(cZ, CZ), zZ = !0), gZ && (uZ = XZ(uZ, CZ), qZ += "+refused", zZ = !0);
+      const hZ = function(ZZ) {
+          let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : oZ;
+          const QZ = Math.floor((ZZ - fZ) / nZ);
+          return Math.min(vZ.c, Math.max(vZ.f, QZ))
+        }(uZ, CZ),
+        JZ = zZ && hZ < vZ.c ? Math.min(hZ, vZ.d) : hZ,
+        bZ = (0, vZ.o)(JZ);
+      return {
+        footprintBytes: uZ,
+        shedFootprintBytes: zZ ? Math.max(uZ, eZ(JZ, CZ)) : null,
+        chunkCap: JZ,
+        maxHorizDistance: null !== (rZ = null === bZ || void 0 === bZ ? void 0 : bZ.horizontal) && void 0 !== rZ ? rZ : aZ.h.maxChunkHorizAddDistance,
+        maxVertDistance: null !== (NZ = null === bZ || void 0 === bZ ? void 0 : bZ.vertical) && void 0 !== NZ ? NZ : aZ.h.maxChunkVertAddDistance,
+        basis: qZ
+      }
+    }
+    let EZ = null,
+      tZ = null,
+      iZ = null;
+
+    function HZ() {
+      var ZZ, fZ, QZ;
+      return EZ ??= {
+        os: (0, sZ.getOperatingSystem)(),
+        deviceMemory: navigator.deviceMemory,
+        ...(0, pZ.l)(),
+        oldIosLowMem: (0, CZ.l)()
+      }, {
+        ...EZ,
+        x32: null !== (ZZ = (0, KZ.z)()) && void 0 !== ZZ ? ZZ : void 0,
+        lowRam: null !== (fZ = (0, IZ.g)()) && void 0 !== fZ ? fZ : void 0,
+        jsFloor: null !== (QZ = (0, yZ.b)()) && void 0 !== QZ ? QZ : void 0
+      }
+    }
+
+    function PZ() {
+      return dZ(HZ(), (0, rZ.f)(), (0, NZ.Y)("wasm").length > 0, YZ())
+    }
+
+    function UZ() {
+      return iZ ??= (0, qZ.n)(dZ(HZ(), null, !1, YZ()).chunkCap), iZ
+    }
+    const kZ = "wasmMemoryRecord",
+      VZ = {
+        halvedAt: null,
+        reloadSpent: !1
+      };
+
+    function DZ() {
+      let ZZ = null;
+      try {
+        var fZ;
+        ZZ = JSON.parse(null !== (fZ = (0, gZ.p)((0, gZ.v)(), kZ)) && void 0 !== fZ ? fZ : "null")
+      } catch {
+        return VZ
+      }
+      if ("object" !== typeof ZZ || null === ZZ) return VZ;
+      const {
+        halvedAt: QZ,
+        reloadSpent: aZ
+      } = ZZ;
+      return {
+        halvedAt: "number" === typeof QZ && Number.isFinite(QZ) ? QZ : null,
+        reloadSpent: !0 === aZ
+      }
+    }
+
+    function YZ() {
+      return null !== DZ().halvedAt
+    }
+
+    function OZ(ZZ) {
+      const fZ = (0, gZ.v)(),
+        QZ = JSON.stringify(ZZ);
+      try {
+        null === fZ || void 0 === fZ || fZ.setItem(kZ, QZ)
+      } catch {
+        return !1
+      }
+      return (0, gZ.p)(fZ, kZ) === QZ
+    }
+
+    function FZ() {
+      let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
+        fZ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const QZ = DZ();
+      return null === QZ.halvedAt ? OZ({
+        halvedAt: ZZ,
+        reloadSpent: fZ
+      }) ? (iZ = null, tZ = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : QZ.reloadSpent ? "spent" : OZ({
+        ...QZ,
+        reloadSpent: !0
+      }) ? "reload" : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent")
+    }
+
+    function TZ() {
+      return tZ ??= PZ(), tZ
+    }
+
+    function RZ() {
+      var ZZ;
+      return (null !== (ZZ = tZ) && void 0 !== ZZ ? ZZ : PZ()).basis
+    }
+
+    function mZ(ZZ, fZ) {
+      return ZZ.setChunkCap(fZ.chunkCap)
+    }
   },
-  42114: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => Nt,
-      e: () => gt
+  42335: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => IZ,
+      e: () => pZ,
+      f: () => gZ,
+      h: () => NZ
     });
-    var kt = Bt(4610);
-    const St = new Map([
-      [kt.db, () => Bt.e(355).then((() => Bt(54198))).then((tt => tt.default))]
-    ]);
+    var aZ = QZ(42048);
+    const sZ = 216 * aZ.f,
+      GZ = 92 * aZ.e,
+      pZ = 64 * aZ.f,
+      yZ = 136 * aZ.f,
+      rZ = 16 * aZ.f;
 
-    function Nt(tt) {
-      return St.has(tt)
-    }
-    async function gt(tt) {
-      const rt = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : St).get(tt);
-      return rt ? rt().catch((rt => (console.error(`Failed to load achievement art for ${tt}`, rt), null))) : null
-    }
-  },
-  42139: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      A: () => ct,
-      B: () => Xt,
-      D: () => dt,
-      F: () => Wt,
-      J: () => Kt,
-      M: () => Ut,
-      P: () => ft,
-      Q: () => mt,
-      U: () => nt,
-      c: () => jt,
-      f: () => Pt,
-      h: () => Dt,
-      j: () => wt,
-      m: () => Zt,
-      p: () => bt,
-      q: () => ht,
-      r: () => Ot,
-      t: () => Lt,
-      w: () => Qt
-    });
-    var kt = Bt(4610),
-      St = Bt(4607),
-      Nt = Bt(42134),
-      gt = Bt(5331);
-
-    function Lt(tt, rt) {
-      return tt(`achievements:set_${rt}`)
-    }
-    const Yt = {
-      anyLobby: "achievements:countsInAnyLobby",
-      publicLobbies: "achievements:countsInPublicLobbies",
-      publicGames: "achievements:countsInPublicGames",
-      publicNonCreativeGames: "achievements:countsInPublicNonCreativeGames",
-      publicGameVisits: "achievements:countsInPublicGameVisits",
-      publicGamesPlayed: "achievements:countsInPublicGamesPlayed",
-      everywhere: "achievements:countsEverywhere"
-    };
-
-    function Dt(tt, rt, Bt) {
-      let St = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      const Nt = tt(Yt[rt], {
-        game: Lt(tt, Bt),
-        minutes: kt.j
-      });
-      return null === St ? Nt : tt("achievements:countsInWithMaxPerMinute", {
-        where: Nt,
-        max: St
-      })
+    function NZ() {
+      var ZZ, fZ;
+      return null !== (ZZ = null === (fZ = performance.memory) || void 0 === fZ ? void 0 : fZ.mJ) && void 0 !== ZZ ? ZZ : null
     }
 
-    function dt(tt, rt, Bt, Nt) {
-      const gt = Nt.filter((tt => {
-        var rt;
-        return (null === (rt = (0, St.l)(tt)) || void 0 === rt ? void 0 : rt.scope) === Bt
-      })).length;
-      if (Bt === kt.db) return 1 === gt ? tt("achievements:toastBackfillAccountOne") : tt("achievements:toastBackfillAccountMany", {
-        count: gt.toLocaleString(rt)
-      });
-      const Yt = Lt(tt, Bt);
-      return 1 === gt ? tt("achievements:toastBackfillOne", {
-        game: Yt
-      }) : tt("achievements:toastBackfillMany", {
-        count: gt.toLocaleString(rt),
-        game: Yt
-      })
+    function gZ(ZZ) {
+      return "floor" === ZZ ? yZ : pZ
     }
-
-    function xt(tt, rt, Bt) {
-      const kt = Bt.amount.toLocaleString(rt);
-      return 1 === Bt.amount ? tt(`achievements:reward_${Bt.currency}_one`, {
-        count: kt
-      }) : tt(`achievements:reward_${Bt.currency}_many`, {
-        count: kt
-      })
+    class IZ {
+      constructor(ZZ, fZ) {
+        this.budgetBytes = ZZ, this.reads = fZ, this.estimate = null, this.shedAt = null
+      }
+      read(ZZ) {
+        var fZ;
+        const QZ = this.reads.storedChunks(),
+          aZ = this.reads.gpuBytes(),
+          pZ = Math.max(null !== (fZ = this.reads.jsHeapBytes()) && void 0 !== fZ ? fZ : 0, this.reads.jsHeapFloorBytes),
+          yZ = sZ + ZZ + pZ + aZ + QZ * GZ;
+        this.estimate = {
+          wasmBytes: ZZ,
+          jsHeapBytes: pZ,
+          gpuBytes: aZ,
+          storedChunks: QZ,
+          totalBytes: yZ
+        }
+      }
+      last() {
+        return this.estimate
+      }
+      takeShed() {
+        const {
+          estimate: ZZ,
+          budgetBytes: fZ,
+          shedAt: QZ
+        } = this;
+        return !(null === ZZ || null === fZ || ZZ.totalBytes < fZ || null !== QZ && ZZ.totalBytes < QZ + rZ) && (this.shedAt = ZZ.totalBytes, !0)
+      }
+      describe() {
+        const {
+          estimate: ZZ,
+          budgetBytes: fZ
+        } = this;
+        return null === ZZ ? null : `estimate ${(0,aZ.h)(ZZ.totalBytes)} MiB of budget ${null===fZ?"none":(0,aZ.h)(fZ)}: wasm ${(0,aZ.h)(ZZ.wasmBytes)} js ${(0,aZ.h)(ZZ.jsHeapBytes)} gpu ${(0,aZ.h)(ZZ.gpuBytes)} chunks ${ZZ.storedChunks}`
+      }
+      snapshot() {
+        const {
+          estimate: ZZ,
+          budgetBytes: fZ
+        } = this;
+        return {
+          ...null === ZZ ? {} : {
+            footprintMiB: Number((0, aZ.h)(ZZ.totalBytes)),
+            footprintJsMiB: Number((0, aZ.h)(ZZ.jsHeapBytes)),
+            gpuMiB: Number((0, aZ.h)(ZZ.gpuBytes)),
+            storedChunks: ZZ.storedChunks
+          },
+          footprintBudgetMiB: null === fZ ? -1 : Number((0, aZ.h)(fZ))
+        }
+      }
     }
-
-    function nt() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now();
-      return (0, Nt.k)((0, gt.w)(tt))
-    }
-
-    function Ut(tt, rt, Bt) {
-      return nt(arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Date.now()) ? Mt(tt, rt, Bt) : null
-    }
-
-    function Mt(tt, rt, Bt) {
-      return Bt > 0 ? tt("achievements:seasonPassXp", {
-        xp: Bt.toLocaleString(rt)
-      }) : null
-    }
-
-    function it(tt, rt, Bt, kt) {
-      const St = null === Bt ? [] : [Bt];
-      for (const Nt of kt) St.push(xt(tt, rt, Nt));
-      return St
-    }
-
-    function Wt(tt, rt, Bt, kt) {
-      return it(tt, rt, Ut(tt, rt, Bt), kt)
-    }
-
-    function ft(tt, rt, Bt, kt) {
-      return it(tt, rt, Mt(tt, rt, Bt), kt)
-    }
-
-    function Kt(tt, rt, Bt, kt, St) {
-      const Nt = Wt(tt, rt, Bt, kt);
-      if (0 === Nt.length) return null;
-      const gt = 1 === Nt.length ? Nt[0] : tt("achievements:claimAnd", {
-        first: Nt.slice(0, -1).join(", "),
-        last: Nt.at(-1)
-      });
-      return null === St ? gt : tt("achievements:toastClaimIn", {
-        what: gt,
-        game: Lt(tt, St)
-      })
-    }
-
-    function Zt(tt, rt) {
-      return tt(`achievements:difficulty_${rt}`)
-    }
-
-    function Xt(tt, rt) {
-      return rt.hidden ? tt("achievements:secretTitle") : rt.definition.title
-    }
-
-    function Qt(tt, rt) {
-      return tt("achievements:tier", {
-        tier: `${rt.index}/${rt.count}`
-      })
-    }
-
-    function wt(tt, rt) {
-      return rt.hidden ? rt.definition.hint ? tt("achievements:secretHint", {
-        hint: rt.definition.hint
-      }) : "" : rt.definition.description
-    }
-
-    function ht(tt, rt) {
-      return null !== rt.unlockedAt || rt.hidden || null === rt.progressLimit ? null : tt(`achievements:progressLimit_${rt.progressLimit}`)
-    }
-
-    function Ot(tt, rt, Bt) {
-      const kt = tt(`achievements:rarity_${Bt.tier}`);
-      if (Bt.percent > 0 && Bt.percent < .1) return tt("achievements:rarityUnderTenth", {
-        tier: kt
-      });
-      const St = Bt.percent < 1 ? 1 : 0;
-      return tt("achievements:rarityLine", {
-        tier: kt,
-        percent: (Math.floor(Bt.percent * 10 ** St) / 10 ** St).toLocaleString(rt, {
-          maximumFractionDigits: St
-        })
-      })
-    }
-
-    function jt(tt, rt) {
-      return new Date(1e3 * rt).toLocaleDateString(tt, {
-        day: "numeric",
-        month: "short",
-        year: "numeric"
-      })
-    }
-
-    function Pt(tt, rt) {
-      return new Date(rt).toLocaleDateString(tt, {
-        month: "short",
-        year: "numeric",
-        timeZone: "UTC"
-      })
-    }
-
-    function ct(tt, rt, Bt) {
-      return tt(`achievements:timeLeft_${Bt.unit}`, {
-        count: Bt.count.toLocaleString(rt)
-      })
-    }
-
-    function bt(tt, rt, Bt) {
-      return tt("achievements:endsIn", {
-        time: ct(tt, rt, Bt)
-      })
-    }
-
-    function mt(tt, rt, Bt) {
-      return tt("achievements:levelProgress", {
-        value: Bt.xpIntoLevel.toLocaleString(rt),
-        target: Bt.xpForNextLevel.toLocaleString(rt),
-        next: (Bt.level + 1).toLocaleString(rt)
-      })
-    }
-  },
-  42091: (tt, rt, Bt) => {
-    const kt = JSON.parse('{"achievements":{"tab":"Achievements","tabShort":"Awards","accountLevel":"Account Level {{level}}","levelProgress":"{{value}}/{{target}} XP to Account Level {{next}}","xp":"{{xp}} XP","seasonPassXp":"+{{xp}} Block Pass XP","reward_coins_one":"{{count}} coin","reward_coins_many":"{{count}} coins","reward_diamonds_one":"{{count}} diamond","reward_diamonds_many":"{{count}} diamonds","claim":"Claim","claimIn":"Claim in {{game}}","claimAll":"Claim all ({{count}})","claimAnd":"{{first}} and {{last}}","claimFailed":"Couldn\'t claim. Try again.","toClaim":"{{count}} to claim","toClaimTag":"To claim","profileClaimOne":"Claim 1 achievement","profileClaimMany":"Claim {{count}} achievements","profileClaimInGame":"Claim {{count}} in {{game}}.","profileClaimMoreInGame":"Claim {{count}} more in {{game}}.","profileClaimInGames":"Claim {{count}} in their games.","profileClaimMoreInGames":"Claim {{count}} more in their games.","progress":"{{value}}/{{target}}","unlockedCount":"{{unlocked}}/{{total}}","difficulty_easy":"Easy","difficulty_medium":"Medium","difficulty_hard":"Hard","tier":"Tier {{tier}}","rarity_common":"Common","rarity_uncommon":"Uncommon","rarity_rare":"Rare","rarity_epic":"Epic","rarity_legendary":"Legendary","rarityLine":"{{tier}}: {{percent}}% of players","rarityUnderTenth":"{{tier}}: under 0.1% of players","secretTitle":"Secret achievement","secretCountOne":"1 secret achievement","secretCountMany":"{{count}} secret achievements","secretHint":"Hint: {{hint}}","secretHintShared":"Hint: {{hint}} (\xd7{{count}})","secretProgress":"Progress: ???","progressLimit_publicGames":"Public lobbies only","progressLimit_publicGamesNotCreative":"Public lobbies only, not creative","progressLimitDetail":"Counts in public lobbies of Bloxd\'s own games, not in private lobbies, your own worlds or custom games","countsInAnyLobby":"Any {{game}} lobby","countsInPublicLobbies":"Public {{game}} lobbies only","countsInPublicGames":"Public lobbies only, no custom games","countsInPublicNonCreativeGames":"Public lobbies only, no Creative, Plots, Doodle or custom games","countsInPublicGameVisits":"Public lobbies only, no custom games. A game counts after a match or {{minutes}} active minutes","countsInPublicGamesPlayed":"Public lobbies only, no custom games. Each match, or {{minutes}} active minutes in games without matches","countsEverywhere":"Everywhere","countsInWithMaxPerMinute":"{{where}}, up to {{max}} a minute over time","unlockedOn":"Unlocked {{date}}","showcaseLabel":"Your profile showcase","showcaseAdd":"Show on profile","showcaseRemove":"Remove from profile","showcaseFull":"Remove one from your profile to show this","showcaseFailed":"Couldn\'t save your profile. Try again.","readOnly":"Join a game to claim achievements.","noRecordYet":"Play a game to start earning achievements.","showcaseHint":"Pick badges to show here from See all achievements.","loadFailed":"Couldn\'t load achievements.","latest":"Latest","moreGames":"+{{count}} more","gameToEarn":"{{count}} to earn","showAll":"Show all {{count}}","showLess":"Show less","toastUnlocked":"Achievement unlocked","toastUnlockedWith":"Achievement unlocked with {{name}}","toastMoreUnlocked":"{{count}} more achievements unlocked","toastCreator":"Creator achievement","toastBackfillOne":"You already earned 1 achievement in {{game}}","toastBackfillMany":"You already earned {{count}} achievements in {{game}}","toastBackfillAccountOne":"You already earned 1 account achievement","toastBackfillAccountMany":"You already earned {{count}} account achievements","toastClaimIn":"Claim {{what}} in {{game}}","toastToClaim":"{{what}} to claim","toastShow":"Show","toastClaimedOne":"Achievement claimed","toastClaimedMany":"{{count}} achievements claimed","earnedWith":"with {{name}}","earned":"Earned","secretsEarnedOne":"+1 secret earned","secretsEarnedMany":"+{{count}} secrets earned","endsIn":"Ends in {{time}}","timeLeft_days":"{{count}}d","timeLeft_hours":"{{count}}h","timeLeft_minutes":"{{count}}m","limitedTime":"Limited time","limitedTimeOn":"Limited time, {{date}}","friendsHaveOne":"1 friend has this","friendsHaveMany":"{{count}} friends have this","otherFriendsHaveOne":"1 other friend has this","otherFriendsHaveMany":"{{count}} other friends have this","friendsMore":"+{{count}} more","friendsMoreFailed":"Couldn\'t load the rest of your friends. Try again in a moment.","seeAll":"See all achievements","playerAchievements":"{{name}}\'s achievements","creatorGames":"Creator games","setsBack":"Earlier games","setsMore":"More games","creatorGamesNotice":"Made by each game\'s creator. They aren\'t reviewed yet and give no XP.","creatorGamesNoticeNoXp":"Made by each game\'s creator. They aren\'t reviewed yet.","creatorGamesEmpty":"Play custom games to earn achievements their creators made.","creatorUnlockedCount":"{{count}} unlocked","unverified":"Unverified","unverifiedHint":"Made by the game\'s creator and not reviewed yet","set_account":"Account"}}');
-    (0, Bt(1452).b)(kt)
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

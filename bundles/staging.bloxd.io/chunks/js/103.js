@@ -1,18 +1,18 @@
 export const id = 103;
 export const ids = [103];
 export const modules = {
-  10137: (tt, rt, Bt) => {
-    if (Bt.d(rt, {
-        c: () => Yt,
-        f: () => St,
-        g: () => gt,
-        h: () => Nt,
-        l: () => Qt,
-        p: () => ft
-      }), 55 == Bt.j) var kt = Bt(10144);
-    const St = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
-      Nt = ["Blade", "Guard", "Handle"],
-      gt = {
+  10391: (ZZ, fZ, QZ) => {
+    if (QZ.d(fZ, {
+        c: () => rZ,
+        f: () => sZ,
+        j: () => pZ,
+        k: () => GZ,
+        l: () => JZ,
+        n: () => zZ
+      }), 55 == QZ.j) var aZ = QZ(10393);
+    const sZ = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
+      GZ = ["Blade", "Guard", "Handle"],
+      pZ = {
         Wood: {
           material: "Wood",
           baseSword: "Wood Sword",
@@ -131,59 +131,59 @@ export const modules = {
           handleReach: .5
         }
       },
-      Lt = 4,
-      Yt = "Coal",
-      Dt = {
+      yZ = 4,
+      rZ = "Coal",
+      NZ = {
         Blade: 1,
         Guard: .6,
         Handle: .4
       },
-      dt = 1.15,
-      xt = 1.35,
-      nt = .06,
-      Ut = {
+      gZ = 1.15,
+      IZ = 1.35,
+      CZ = .06,
+      KZ = {
         defence: {
           name: "Bulwark",
           amount: .06,
-          describe: tt => `${Ot(.06*tt)} less damage taken`
+          describe: ZZ => `${AZ(.06*ZZ)} less damage taken`
         },
         coins: {
           name: "Midas",
           amount: 4,
-          describe: tt => `Mobs you slay drop ${Math.round(4*tt)}+ extra coins`
+          describe: ZZ => `Mobs you slay drop ${Math.round(4*ZZ)}+ extra coins`
         },
         crit: {
           name: "Keen Edge",
           chance: .12,
           amount: .6,
-          describe: tt => `${Ot(.12*tt)} chance to strike for +60% damage`
+          describe: ZZ => `${AZ(.12*ZZ)} chance to strike for +60% damage`
         },
         bossBane: {
           name: "Bossbane",
           amount: .2,
-          describe: tt => `+${Ot(.2*tt)} damage to bosses`
+          describe: ZZ => `+${AZ(.2*ZZ)} damage to bosses`
         },
         firePool: {
           name: "Magma Pool",
           chance: .15,
           amount: .12,
           cooldownMs: 3e3,
-          describe: tt => `${Ot(.15*tt)} chance to leave a fire pool under the mob that burns for 3s`
+          describe: ZZ => `${AZ(.15*ZZ)} chance to leave a fire pool under the mob that burns for 3s`
         },
         lifesteal: {
           name: "Bloodthirst",
           amount: .06,
-          describe: tt => `Heal ${Ot(.06*tt)} of the damage you deal`
+          describe: ZZ => `Heal ${AZ(.06*ZZ)} of the damage you deal`
         },
         starfall: {
           name: "Starfall",
           chance: .1,
           amount: .6,
           cooldownMs: 4e3,
-          describe: tt => `${Ot(.1*tt)} chance to call a falling star that hits nearby mobs and slows them`
+          describe: ZZ => `${AZ(.1*ZZ)} chance to call a falling star that hits nearby mobs and slows them`
         }
       },
-      Mt = {
+      vZ = {
         eclipseField: {
           name: "Eclipse Field",
           description: "Right-click: slow every mob within 6 blocks for 3s",
@@ -225,120 +225,120 @@ export const modules = {
           cooldownMs: 25e3
         }
       },
-      it = 55 == Bt.j ? kt.e : null,
-      Wt = "skyblock:forged:";
+      uZ = 55 == QZ.j ? aZ.b : null,
+      qZ = "skyblock:forged:";
 
-    function ft(tt, rt) {
-      return `${tt} ${rt}`
+    function zZ(ZZ, fZ) {
+      return `${ZZ} ${fZ}`
     }
-    St.flatMap((tt => Nt.map((rt => ft(tt, rt)))));
+    sZ.flatMap((ZZ => GZ.map((fZ => zZ(ZZ, fZ)))));
 
-    function Kt(tt) {
+    function hZ(ZZ) {
       let {
-        blade: rt,
-        guard: Bt,
-        handle: kt
-      } = tt;
-      return `${Wt}${rt.toLowerCase()}-${Bt.toLowerCase()}-${kt.toLowerCase()}`
+        blade: fZ,
+        guard: QZ,
+        handle: aZ
+      } = ZZ;
+      return `${qZ}${fZ.toLowerCase()}-${QZ.toLowerCase()}-${aZ.toLowerCase()}`
     }
 
-    function Zt(tt) {
-      if (! function(tt) {
-          return "string" === typeof tt && tt.startsWith(Wt)
-        }(tt)) return null;
-      const rt = tt.slice(Wt.length).split("-").map((tt => St.find((rt => rt.toLowerCase() === tt))));
-      return 3 !== rt.length || rt.includes(void 0) ? null : {
-        blade: rt[0],
-        guard: rt[1],
-        handle: rt[2]
+    function oZ(ZZ) {
+      if (! function(ZZ) {
+          return "string" === typeof ZZ && ZZ.startsWith(qZ)
+        }(ZZ)) return null;
+      const fZ = ZZ.slice(qZ.length).split("-").map((ZZ => sZ.find((fZ => fZ.toLowerCase() === ZZ))));
+      return 3 !== fZ.length || fZ.includes(void 0) ? null : {
+        blade: fZ[0],
+        guard: fZ[1],
+        handle: fZ[2]
       }
     }
-    const Xt = new Map;
+    const nZ = new Map;
 
-    function Qt(tt) {
-      var rt;
-      let Bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : it;
-      const kt = "string" === typeof tt ? Zt(tt) : tt;
-      if (null === kt) return null;
-      const St = Kt(kt),
-        Yt = Bt === it ? Xt.get(St) : void 0;
-      if (void 0 !== Yt) return Yt;
-      const Wt = function(tt, rt) {
-        var Bt, kt, St, Yt, it, Wt, ft, Zt, Xt;
+    function JZ(ZZ) {
+      var fZ;
+      let QZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uZ;
+      const aZ = "string" === typeof ZZ ? oZ(ZZ) : ZZ;
+      if (null === aZ) return null;
+      const sZ = hZ(aZ),
+        rZ = QZ === uZ ? nZ.get(sZ) : void 0;
+      if (void 0 !== rZ) return rZ;
+      const qZ = function(ZZ, fZ) {
+        var QZ, aZ, sZ, rZ, uZ, qZ, zZ, oZ, nZ;
         const {
-          blade: Qt,
-          guard: Pt,
-          handle: ct
-        } = tt, bt = gt, mt = Qt === Pt && Pt === ct, yt = ht((1 + bt[Qt].bladeDamage) * (mt ? 1 + nt : 1)), Ft = null !== (Bt = rt.damageMultiplier) && void 0 !== Bt ? Bt : yt, pt = null !== (kt = rt.cooldownMultiplier) && void 0 !== kt ? kt : bt[ct].handleCooldown, st = null !== (St = rt.knockbackMultiplier) && void 0 !== St ? St : ht(1 + bt[ct].handleKnockback), Ct = null !== (Yt = rt.reachBonus) && void 0 !== Yt ? Yt : bt[ct].handleReach, Vt = null !== (it = rt.damageReduction) && void 0 !== it ? it : bt[Pt].guardReduction, Tt = null !== (Wt = rt.traits) && void 0 !== Wt ? Wt : function(tt) {
-          const rt = {},
-            Bt = {};
-          for (const Lt of Nt) {
-            var kt, St;
-            const Nt = gt[wt(tt, Lt)].trait;
-            null !== Nt && (rt[Nt] = (null !== (kt = rt[Nt]) && void 0 !== kt ? kt : 0) + Dt[Lt], Bt[Nt] = (null !== (St = Bt[Nt]) && void 0 !== St ? St : 0) + 1)
+          blade: JZ,
+          guard: SZ,
+          handle: LZ
+        } = ZZ, eZ = pZ, MZ = JZ === SZ && SZ === LZ, XZ = bZ((1 + eZ[JZ].bladeDamage) * (MZ ? 1 + CZ : 1)), dZ = null !== (QZ = fZ.damageMultiplier) && void 0 !== QZ ? QZ : XZ, EZ = null !== (aZ = fZ.cooldownMultiplier) && void 0 !== aZ ? aZ : eZ[LZ].handleCooldown, tZ = null !== (sZ = fZ.knockbackMultiplier) && void 0 !== sZ ? sZ : bZ(1 + eZ[LZ].handleKnockback), iZ = null !== (rZ = fZ.reachBonus) && void 0 !== rZ ? rZ : eZ[LZ].handleReach, HZ = null !== (uZ = fZ.damageReduction) && void 0 !== uZ ? uZ : eZ[SZ].guardReduction, PZ = null !== (qZ = fZ.traits) && void 0 !== qZ ? qZ : function(ZZ) {
+          const fZ = {},
+            QZ = {};
+          for (const yZ of GZ) {
+            var aZ, sZ;
+            const GZ = pZ[cZ(ZZ, yZ)].trait;
+            null !== GZ && (fZ[GZ] = (null !== (aZ = fZ[GZ]) && void 0 !== aZ ? aZ : 0) + NZ[yZ], QZ[GZ] = (null !== (sZ = QZ[GZ]) && void 0 !== sZ ? sZ : 0) + 1)
           }
-          for (const Nt of Object.keys(rt)) {
-            const tt = 3 === Bt[Nt] ? xt : 2 === Bt[Nt] ? dt : 1;
-            rt[Nt] = ht(rt[Nt] * tt)
+          for (const GZ of Object.keys(fZ)) {
+            const ZZ = 3 === QZ[GZ] ? IZ : 2 === QZ[GZ] ? gZ : 1;
+            fZ[GZ] = bZ(fZ[GZ] * ZZ)
           }
-          return rt
-        }(tt), ut = null !== (ft = rt.ability) && void 0 !== ft ? ft : null, Jt = void 0 !== rt.name, At = null !== (Zt = rt.name) && void 0 !== Zt ? Zt : mt ? `Pure ${Qt} Sword` : `${bt[Pt].epithet} ${Qt} Sword`, qt = null !== (Xt = rt.lore) && void 0 !== Xt ? Xt : `Forged by the Forge Mother from a ${Qt.toLowerCase()} blade, ${Pt.toLowerCase()} guard and ${ct.toLowerCase()} handle.`, zt = function(tt) {
+          return fZ
+        }(ZZ), UZ = null !== (zZ = fZ.ability) && void 0 !== zZ ? zZ : null, kZ = void 0 !== fZ.name, VZ = null !== (oZ = fZ.name) && void 0 !== oZ ? oZ : MZ ? `Pure ${JZ} Sword` : `${eZ[SZ].epithet} ${JZ} Sword`, DZ = null !== (nZ = fZ.lore) && void 0 !== nZ ? nZ : `Forged by the Forge Mother from a ${JZ.toLowerCase()} blade, ${SZ.toLowerCase()} guard and ${LZ.toLowerCase()} handle.`, YZ = function(ZZ) {
           let {
-            blade: rt,
-            guard: Bt,
-            handle: kt
-          } = tt;
-          const St = gt;
-          return Lt * (St[rt].value + St[Bt].value + St[kt].value)
-        }(tt), lt = bt[Qt].value + bt[Pt].value + bt[ct].value, ot = Jt ? "Tier 5" : lt <= 4 ? "Tier 1" : lt <= 8 ? "Tier 2" : lt <= 14 ? "Tier 3" : lt <= 22 ? "Tier 4" : "Tier 5", et = [];
-        1 !== Ft && et.push(`${jt(Ft-1)} damage`);
-        1 !== pt && et.push(`${Ot(1/pt-1)} faster strikes`);
-        1 !== st && et.push(`${jt(st-1)} knockback`);
-        Ct > 0 && et.push(`+${Ct} reach`);
-        Vt > 0 && et.push(`${Ot(Vt)} less damage taken while held`);
-        const Ht = [];
-        for (const Nt of Object.keys(Tt)) Ht.push(`${Ut[Nt].name}: ${Ut[Nt].describe(Tt[Nt])}`);
-        null !== ut && Ht.push(`${Mt[ut].name}: ${Mt[ut].description}`);
-        return et.push(...Ht), {
-          id: Kt(tt),
-          parts: tt,
-          baseSword: bt[Qt].baseSword,
-          displayName: At,
-          lore: qt,
-          properties: et,
-          effects: Ht,
-          named: Jt,
-          damageMultiplier: Ft,
-          cooldownMultiplier: pt,
-          knockbackMultiplier: st,
-          reachBonus: Ct,
-          damageReduction: Vt,
-          traits: Tt,
-          ability: ut,
-          coalCost: zt,
-          enchantmentTier: ot,
-          powerMultiplier: ht(Ft / pt)
+            blade: fZ,
+            guard: QZ,
+            handle: aZ
+          } = ZZ;
+          const sZ = pZ;
+          return yZ * (sZ[fZ].value + sZ[QZ].value + sZ[aZ].value)
+        }(ZZ), OZ = eZ[JZ].value + eZ[SZ].value + eZ[LZ].value, FZ = kZ ? "Tier 5" : OZ <= 4 ? "Tier 1" : OZ <= 8 ? "Tier 2" : OZ <= 14 ? "Tier 3" : OZ <= 22 ? "Tier 4" : "Tier 5", TZ = [];
+        1 !== dZ && TZ.push(`${WZ(dZ-1)} damage`);
+        1 !== EZ && TZ.push(`${AZ(1/EZ-1)} faster strikes`);
+        1 !== tZ && TZ.push(`${WZ(tZ-1)} knockback`);
+        iZ > 0 && TZ.push(`+${iZ} reach`);
+        HZ > 0 && TZ.push(`${AZ(HZ)} less damage taken while held`);
+        const RZ = [];
+        for (const GZ of Object.keys(PZ)) RZ.push(`${KZ[GZ].name}: ${KZ[GZ].describe(PZ[GZ])}`);
+        null !== UZ && RZ.push(`${vZ[UZ].name}: ${vZ[UZ].description}`);
+        return TZ.push(...RZ), {
+          id: hZ(ZZ),
+          parts: ZZ,
+          baseSword: eZ[JZ].baseSword,
+          displayName: VZ,
+          lore: DZ,
+          properties: TZ,
+          effects: RZ,
+          named: kZ,
+          damageMultiplier: dZ,
+          cooldownMultiplier: EZ,
+          knockbackMultiplier: tZ,
+          reachBonus: iZ,
+          damageReduction: HZ,
+          traits: PZ,
+          ability: UZ,
+          coalCost: YZ,
+          enchantmentTier: FZ,
+          powerMultiplier: bZ(dZ / EZ)
         }
-      }(kt, null !== (rt = Bt[St]) && void 0 !== rt ? rt : {});
-      return Bt === it && Xt.set(St, Wt), Wt
+      }(aZ, null !== (fZ = QZ[sZ]) && void 0 !== fZ ? fZ : {});
+      return QZ === uZ && nZ.set(sZ, qZ), qZ
     }
 
-    function wt(tt, rt) {
-      return "Blade" === rt ? tt.blade : "Guard" === rt ? tt.guard : tt.handle
+    function cZ(ZZ, fZ) {
+      return "Blade" === fZ ? ZZ.blade : "Guard" === fZ ? ZZ.guard : ZZ.handle
     }
 
-    function ht(tt) {
-      return Math.round(100 * tt) / 100
+    function bZ(ZZ) {
+      return Math.round(100 * ZZ) / 100
     }
 
-    function Ot(tt) {
-      return `${Math.round(100*tt)}%`
+    function AZ(ZZ) {
+      return `${Math.round(100*ZZ)}%`
     }
 
-    function jt(tt) {
-      return `${tt>=0?"+":""}${Ot(tt)}`
+    function WZ(ZZ) {
+      return `${ZZ>=0?"+":""}${AZ(ZZ)}`
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

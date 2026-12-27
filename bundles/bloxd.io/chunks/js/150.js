@@ -1,1162 +1,1152 @@
 export const id = 150;
-export const ids = [150];
+export const ids = [149, 150];
 export const modules = {
-  38957: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => nt,
-      f: () => Mt
+  13561: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      default: () => Uf
     });
-    var kt = Bt(69),
-      St = Bt(1781),
-      Nt = Bt(1452),
-      gt = Bt(1912),
-      Lt = Bt(6609),
-      Yt = Bt(8220),
-      Dt = Bt(1540),
-      dt = Bt(1577),
-      xt = Bt(1338);
+    var aZ = QZ(1979),
+      sZ = QZ(20),
+      GZ = QZ(7661),
+      pZ = QZ(74),
+      yZ = QZ(1900);
+    var rZ = QZ(2637),
+      NZ = QZ(1970),
+      gZ = QZ(1782),
+      IZ = QZ(1509),
+      CZ = QZ(13564),
+      KZ = QZ(13572),
+      vZ = QZ(13577),
+      uZ = QZ(3127),
+      qZ = QZ(459),
+      zZ = QZ(1428),
+      hZ = QZ(1506),
+      oZ = QZ(23),
+      nZ = QZ(1552),
+      JZ = QZ(2333),
+      cZ = QZ(116),
+      bZ = QZ(826),
+      AZ = QZ(2987),
+      WZ = QZ(1743),
+      SZ = QZ(1888),
+      LZ = QZ(6526);
 
-    function nt(tt) {
-      let {
-        loading: rt,
-        schematics: Bt,
-        onSchematicPicked: kt,
-        selectedSchematicIdList: St = [],
-        disableAutoExport: Yt
-      } = tt;
-      const {
-        t: Dt
-      } = (0, Nt.B)();
-      return (0, xt.jsxs)("div", {
-        className: "SchematicList",
-        children: [rt && (0, xt.jsx)(gt.c, {}), !rt && 0 === Bt.length && (0, xt.jsx)("div", {
-          className: "NoSchematicsText",
-          children: Dt("worldBuilder:noSavedSchematic")
-        }), !rt && Bt.map((tt => (0, xt.jsx)(Lt.i, {
-          source: {
-            type: "schematic",
-            schematic: tt
-          },
-          gameWidth: "25%",
-          useLongRatio: !0,
-          onClick: () => {
-            kt(tt)
-          },
-          isSelected: St.includes(tt.schematicId),
-          hideCcu: !0,
-          hideFavourites: !0,
-          showPublishedChip: !0,
-          hideUnpublishedChip: !0,
-          disabled: tt.isAutoExported && Yt,
-          disabledReason: "worldBuilder:autoExportDisabled"
-        }, tt.schematicId)))]
-      })
-    }
-
-    function Ut(tt) {
-      let {
-        ownedSchematics: rt,
-        currentWorldSchematicId: Bt,
-        onClose: St
-      } = tt;
-      const {
-        t: gt
-      } = (0, Nt.B)(), [Lt, Ut] = (0, kt.useState)(null);
-      return (0, xt.jsxs)("div", {
-        className: "SchematicListWindow",
-        children: [null === Lt && (0, xt.jsxs)(xt.Fragment, {
-          children: [(0, xt.jsx)(dt.e, {
-            role: "heading",
-            "aria-level": 1,
-            children: gt("worldBuilder:schematicList")
-          }), (0, xt.jsxs)("div", {
-            className: "SchematicPopupBody",
-            children: [(0, xt.jsx)("h2", {
-              className: "SchematicPopupSubtitle",
-              children: gt("worldBuilder:clickSchematicForOptions")
-            }), (0, xt.jsx)(Dt.d, {
-              level: 2,
-              className: "SchematicPopupSchematicListContainer",
-              children: (0, xt.jsx)(nt, {
-                loading: !1,
-                schematics: rt,
-                onSchematicPicked: tt => {
-                  Ut(tt)
-                },
-                disableAutoExport: !1
-              })
-            })]
-          })]
-        }), null !== Lt && (0, xt.jsx)(Yt.j, {
-          schematic: Lt,
-          inSourceWorld: Lt.schematicId === Bt,
-          onSchematicUpdate: tt => {
-            Ut(tt)
-          },
-          onClose: () => {
-            Ut(null), St()
-          }
-        })]
-      })
-    }
-
-    function Mt(tt) {
-      let {
-        ownedSchematics: rt,
-        currentWorldSchematicId: Bt,
-        onClose: kt
-      } = tt;
-      St.NotificationProvider.showCustomPopup({
-        body: tt => (0, xt.jsx)(Ut, {
-          ownedSchematics: rt,
-          currentWorldSchematicId: Bt,
-          onClose: tt
-        }),
-        middleScreenPopupClassName: "SchematicPopup",
-        onClose: kt,
-        unlockPointerKey: "schematicListPopup"
-      })
-    }
-  },
-  8199: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => nt
-    });
-    var kt = Bt(1313),
-      St = Bt.n(kt),
-      Nt = Bt(1815),
-      gt = Bt(1912),
-      Lt = Bt(5407),
-      Yt = Bt(855),
-      Dt = Bt(5314),
-      dt = Bt(6635),
-      xt = Bt(1338);
-
-    function nt(tt) {
-      let {
-        game: rt
-      } = tt;
-      const Bt = (0, Yt.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        kt = (0, Dt.g)(rt, Bt),
-        nt = (0, Lt.c)(kt),
-        Ut = void 0 !== nt.blurhash;
-      return (0, xt.jsxs)("div", {
-        className: "SchematicImageContainer",
-        children: [nt.isLoading && !Ut && (0, xt.jsx)(gt.c, {
-          loaderType: "Secondary"
-        }), !nt.failed && (null !== nt.src || Ut) && (0, xt.jsx)("div", {
-          className: St()("SchematicImage", dt.h, {
-            SchematicImageFadeIn: nt.fadeIn && !Ut
-          }),
-          style: (0, dt.g)(nt),
-          children: (0, xt.jsx)(dt.c, {
-            image: nt
-          })
-        }), nt.failed && (0, xt.jsx)("div", {
-          className: "SchematicImageError",
-          children: (0, xt.jsx)(Nt.b, {
-            name: "face-dizzy"
-          })
-        })]
-      })
-    }
-  },
-  8312: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => Wt
-    });
-    var kt = Bt(69),
-      St = Bt(1313),
-      Nt = Bt.n(St),
-      gt = Bt(8263),
-      Lt = Bt(1912),
-      Yt = Bt(1452),
-      Dt = Bt(6307),
-      dt = Bt(6451),
-      xt = Bt(1815),
-      nt = Bt(6309),
-      Ut = Bt(8321),
-      Mt = Bt(8336),
-      it = Bt(1338);
-
-    function Wt(tt) {
-      let {
-        folderName: rt,
-        onTexturePackUpdated: St,
-        disabled: Wt = !1,
-        maxFileSizeMb: ft,
-        packOwner: Kt
-      } = tt;
-      const {
-        t: Zt
-      } = (0, Yt.B)(), [Xt, Qt] = (0, kt.useState)(!1), [wt, ht] = (0, kt.useState)(null), [Ot, jt] = (0, kt.useState)([]), Pt = (0, kt.useRef)(null);
-      async function ct(tt) {
-        Qt(!0), jt([]), Pt.current = null;
-        try {
-          const {
-            texturePackJson: rt,
-            warnings: kt
-          } = await (0, Dt.j)(tt);
-          if ("customGame" === Kt && (0, dt.o)(rt)) return void ht(Zt(dt.e));
-          if (void 0 !== ft) {
-            const tt = JSON.stringify(rt).length / 1048576;
-            if (tt > ft) return void ht(Zt("customTexturePack:packTooBig", {
-              size: tt.toFixed(1),
-              max: ft
-            }))
-          }
-          ht(null);
-          const Nt = kt.map((tt => {
-            let {
-              translationKey: rt,
-              params: Bt
-            } = tt;
-            return (0, Ut.l)(Zt, rt, Bt)
-          }));
-          jt(Nt), St(rt), Pt.current = rt,
-            function(tt, rt) {
-              const kt = tt.modelOverrides;
-              kt && Bt.e(298).then((() => Bt(39605))).then((Bt => {
-                let {
-                  packDisplayName: St,
-                  refusedPackModels: Nt,
-                  packModelSummary: gt
-                } = Bt;
-                const Lt = St(tt.metaData),
-                  Yt = gt(Lt, Nt(Lt, kt, !1));
-                Yt && rt(Yt)
-              })).catch((tt => {
-                console.error("Checking the texture pack's models failed:", tt)
-              }))
-            }(rt, (tt => {
-              Pt.current === rt && jt([...Nt, tt])
-            }))
-        } catch (rt) {
-          if (rt instanceof nt.e) {
-            const tt = "customTexturePack:invalidPack" !== rt.translationKey || (0, Mt.g)() ? rt.translationKey : "customTexturePack:invalidPackZip";
-            ht((0, Ut.l)(Zt, tt, rt.params))
-          } else console.error("Couldn't read the texture pack", rt), ht(Zt("customTexturePack:errorTitle"))
-        } finally {
-          Qt(!1)
-        }
-      }
-      const {
-        getRootProps: bt,
-        getInputProps: mt,
-        isDragActive: yt,
-        open: Ft
-      } = (0, gt.b)({
-        onDrop: ct,
-        noClick: !0,
-        noKeyboard: !0,
-        useFsAccessApi: !1,
-        disabled: Wt
-      });
-      return (0, it.jsxs)("div", {
-        className: "CustomTexturePackContainer",
-        children: [(0, it.jsxs)("div", {
-          className: "CustomTextureWarning",
-          children: [Zt("settingsMenu:customTextureWarning"), ".", (0, it.jsx)("br", {}), Zt("settingsMenu:viewDocumentation"), ":", " ", (0, it.jsx)("a", {
-            href: "https://github.com/Bloxdy/texturePacks",
-            target: "_blank",
-            rel: "noreferrer",
-            children: "github.com/Bloxdy/texturePacks"
-          })]
-        }), wt && (0, it.jsxs)("div", {
-          className: "CustomTextureError",
-          children: [Zt("general:error"), ": ", wt]
-        }), Ot.length > 0 && (0, it.jsxs)("div", {
-          className: "CustomTexturePackWarnings",
-          children: [(0, it.jsx)("div", {
-            children: Zt("customTexturePack:loadedWithSkips")
-          }), Ot.map((tt => (0, it.jsx)("div", {
-            children: tt
-          }, tt)))]
-        }), (0, it.jsxs)("div", {
-          ...bt({
-            className: Nt()("CustomTextureFolderUpload", {
-              ActiveDrag: yt,
-              Disabled: Wt
-            })
-          }),
-          children: [(0, it.jsx)("input", {
-            ...mt({
-              webkitdirectory: "true"
-            })
-          }), Xt && (0, it.jsx)("div", {
-            className: "CustomTextureFolderUploadLoading",
-            children: (0, it.jsx)(Lt.c, {})
-          }), !Xt && !yt && rt && (0, it.jsxs)(it.Fragment, {
-            children: [(0, it.jsx)("div", {
-              className: "CustomTextureFolderUploadIcon Active",
-              children: (0, it.jsx)(xt.b, {
-                name: "folder-image"
-              })
-            }), (0, it.jsx)("div", {
-              className: "CustomTextureFolderUploadInstructions Active",
-              children: rt
-            })]
-          }), !Xt && (yt || !rt) && (0, it.jsxs)(it.Fragment, {
-            children: [(0, it.jsx)("div", {
-              className: "CustomTextureFolderUploadIcon",
-              children: (0, it.jsx)(xt.b, {
-                name: "up-from-bracket"
-              })
-            }), (0, it.jsx)("div", {
-              className: "CustomTextureFolderUploadInstructions",
-              children: Zt((0, Mt.g)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
-            })]
-          }), !Xt && (0, it.jsx)(Mt.c, {
-            disabled: Wt,
-            openFolderPicker: Ft,
-            onFiles: tt => {
-              ct(tt)
-            }
-          })]
-        })]
-      })
-    }
-  },
-  8336: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => dt,
-      g: () => Dt
-    });
-    var kt = Bt(69),
-      St = Bt(1902),
-      Nt = Bt(1452),
-      gt = Bt(112),
-      Lt = Bt(6236),
-      Yt = Bt(1338);
-
-    function Dt() {
-      return !(0, gt.isMobile)()
-    }
-
-    function dt(tt) {
-      let {
-        disabled: rt,
-        openFolderPicker: Bt,
-        onFiles: gt
-      } = tt;
-      const {
-        t: dt
-      } = (0, Nt.B)(), xt = (0, kt.useRef)(null);
-      return (0, Yt.jsxs)("div", {
-        className: "PackPickButtons",
-        "data-pad-mouse-only": !0,
-        children: [(0, Yt.jsx)("input", {
-          ref: xt,
-          type: "file",
-          accept: ".zip,application/zip",
-          hidden: !0,
-          onChange: function(tt) {
-            const rt = Array.from(tt.target.files);
-            tt.target.value = "", gt(rt)
-          }
-        }), Dt() && (0, Yt.jsx)(St.g, {
-          disabled: rt,
-          onClick: Bt,
-          children: dt("general:chooseFolder")
-        }), (0, Yt.jsx)(St.g, {
-          disabled: rt,
-          onClick: () => {
-            (0, Lt.e)(xt.current)
-          },
-          children: dt("general:chooseZip")
-        })]
-      })
-    }
-  },
-  8304: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => it,
-      f: () => Wt
-    });
-    var kt = Bt(6307),
-      St = Bt(3013),
-      Nt = Bt(69),
-      gt = Bt(1313),
-      Lt = Bt.n(gt),
-      Yt = Bt(1540),
-      Dt = Bt(1912),
-      dt = Bt(6299),
-      xt = Bt(1781),
-      nt = Bt(8312),
-      Ut = Bt(8341),
-      Mt = Bt(1338);
-
-    function it() {
-      var tt;
-      const [, rt] = (0, Nt.useReducer)((tt => tt + 1), 0);
-
-      function Bt(tt) {
-        dt.b.setFromJson(tt, "player");
-        const Bt = dt.b.saveTexturePack(),
-          kt = dt.b.toJson();
-        Bt.then((tt => {
-          tt && (0, Ut.c)(kt)
-        })), rt()
-      }
-      async function gt(tt) {
-        if (dt.b.getId() !== tt.metaData.id) {
-          if (dt.b.getId() === St.t.CUSTOM && dt.b.getFromFolderName()) {
-            const tt = xt.NotificationProvider.showPromptPopup({
-              title: "settingsMenu:loseChangesTitle",
-              subtitle: "settingsMenu:loseChangesSubtitle",
-              confirmText: "general:continue",
-              tone: "destructive",
-              confirmTooltip: "",
-              cancelText: "general:cancel",
-              cancelTooltip: ""
-            });
-            if (!0 !== await tt.getResult()) return
-          }
-          Bt(tt)
-        }
-      }
-      const Lt = kt.b,
-        Yt = [Lt, ...Object.values(St.t).filter((tt => tt !== Lt))];
-      return (0, Mt.jsx)(Mt.Fragment, {
-        children: (0, Mt.jsxs)("div", {
-          className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, Mt.jsx)("div", {
-            className: "TexturePackList",
-            children: Yt.map((tt => (0, Mt.jsx)(Wt, {
-              id: tt,
-              isSelected: tt === dt.b.getId(),
-              setSelected: gt
-            }, tt)))
-          }), dt.b.getId() === St.t.CUSTOM && (0, Mt.jsx)(nt.c, {
-            folderName: null !== (tt = dt.b.getFromFolderName()) && void 0 !== tt ? tt : null,
-            onTexturePackUpdated: function(tt) {
-              Bt(tt)
-            },
-            packOwner: "player"
-          })]
-        })
-      })
-    }
-
-    function Wt(tt) {
-      let {
-        id: rt,
-        isSelected: Bt,
-        setSelected: gt,
-        disabled: dt = !1
-      } = tt;
-      const [xt, nt] = (0, Nt.useState)(!0), [Ut, it] = (0, Nt.useState)(""), [Wt, ft] = (0, Nt.useState)(""), [Kt, Zt] = (0, Nt.useState)(""), Xt = (0, Nt.useRef)({});
-      return (0, Nt.useEffect)((() => {
-        (0, kt.g)(rt).then((tt => {
-          var rt;
-          tt && (Xt.current = tt, nt(!1), it(Xt.current.metaData.name), ft(Xt.current.metaData.author), Zt(null !== (rt = Xt.current.metaData.previewImage) && void 0 !== rt ? rt : ""))
-        })).catch((tt => {
-          console.warn(`Failed to fetch texture pack ${rt}`, tt)
-        }))
-      }), [rt]), (0, Mt.jsxs)(Yt.d, {
-        level: 3,
-        "data-pad-focusable": !0,
-        "aria-disabled": dt || void 0,
-        className: Lt()("TexturePack", {
-          Selected: Bt,
-          Custom: rt === St.t.CUSTOM,
-          Disabled: dt
-        }),
-        onClick: () => {
-          xt || dt || gt(Xt.current)
+    function eZ() {
+      (0, SZ.g)();
+      const ZZ = () => {
+          setTimeout(SZ.q, 0)
         },
-        children: [(0, Mt.jsx)("div", {
-          className: "TexturePackBg",
-          style: {
-            backgroundImage: Kt ? `url(${Kt})` : void 0
-          }
-        }), xt && (0, Mt.jsx)("div", {
-          className: "TexturePackName",
-          children: (0, Mt.jsx)(Dt.c, {})
-        }), !xt && Ut && (0, Mt.jsx)("div", {
-          className: "TexturePackName",
-          children: Ut
-        }), !xt && Wt && (0, Mt.jsx)("div", {
-          className: "TexturePackAuthor",
-          children: Wt
-        })]
-      })
-    }
-  },
-  8321: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => Lt,
-      i: () => gt,
-      l: () => Nt
-    });
-    var kt = Bt(8330);
-    const St = [tt => tt.strict ? "strict" : "nonStrict", tt => tt.program];
-
-    function Nt(tt, rt) {
-      let Bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const kt = {};
-      for (const St in Bt) kt[St] = `\0${St}\0`;
-      return tt(rt, kt).replace(/\0(\w+)\0/g, ((tt, rt) => Bt[rt]))
-    }
-
-    function gt(tt) {
-      return null === tt.file ? null : tt.line > 0 ? `${tt.file}:${tt.line}` : tt.file
-    }
-
-    function Lt(tt) {
-      const rt = new Map(tt.map((tt => [Yt(tt).join("."), tt])));
-      if (0 === rt.size) return [];
-      const Bt = dt([...rt.values()]);
-      return 0 === Bt[0].length ? [] : Bt
-    }
-
-    function Yt(tt) {
-      return St.map((rt => rt(tt)))
-    }
-    const Dt = St.map((tt => new Set(kt.f.map(tt)).size));
-
-    function dt(tt) {
-      const rt = St.map((rt => new Set(tt.map(rt)))),
-        Bt = rt.reduce(((tt, rt) => tt * rt.size), 1),
-        kt = rt.every(((tt, rt) => 1 === tt.size || tt.size === Dt[rt]));
-      if (Bt === tt.length && kt) return [St.filter(((tt, Bt) => 1 === rt[Bt].size)).map((rt => rt(tt[0])))];
-      let Nt = null;
-      for (let gt = 0; gt < St.length; gt++) {
-        if (1 === rt[gt].size) continue;
-        const Bt = xt(tt, St[gt]).flatMap(dt);
-        (null === Nt || Bt.length < Nt.length) && (Nt = Bt)
-      }
-      return Nt
-    }
-
-    function xt(tt, rt) {
-      const Bt = new Map;
-      for (const St of tt) {
-        var kt;
-        const tt = rt(St);
-        Bt.set(tt, [...null !== (kt = Bt.get(tt)) && void 0 !== kt ? kt : [], St])
-      }
-      return [...Bt.values()]
-    }
-  },
-  54996: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      runClientGameMessage: () => Jt
-    });
-    var kt = Bt(3330),
-      St = Bt(153),
-      Nt = Bt(3371),
-      gt = Bt(1759),
-      Lt = Bt(38957),
-      Yt = Bt(8263),
-      Dt = Bt(1313),
-      dt = Bt.n(Dt),
-      xt = Bt(69),
-      nt = Bt(1781),
-      Ut = Bt(1902),
-      Mt = Bt(155),
-      it = Bt(1452),
-      Wt = Bt(1815),
-      ft = Bt(1540),
-      Kt = Bt(1577),
-      Zt = Bt(1338);
-
-    function Xt(tt) {
-      let {
-        onFilePicked: rt
-      } = tt;
-      const {
-        t: Bt
-      } = (0, it.B)(), [kt, St] = (0, xt.useState)(null), {
-        getRootProps: Nt,
-        getInputProps: gt,
-        isDragActive: Lt
-      } = (0, Yt.b)({
-        onDrop: tt => {
-          tt.length > 0 && St(tt[0])
-        },
-        useFsAccessApi: !1
-      }), Dt = kt && kt.size > 1024 * Mt.Gc;
-      return (0, Zt.jsxs)("div", {
-        className: "SchematicUploadContainer",
-        children: [(0, Zt.jsxs)("div", {
-          ...Nt({
-            className: dt()("SchematicUpload", {
-              ActiveDrag: Lt
-            })
-          }),
-          children: [(0, Zt.jsx)("input", {
-            ...gt({
-              accept: ".bloxdschem"
-            })
-          }), !Lt && kt ? (0, Zt.jsxs)(Zt.Fragment, {
-            children: [(0, Zt.jsx)("div", {
-              className: dt()("SchematicUploadIcon", "Active", {
-                TooBig: Dt
-              }),
-              children: (0, Zt.jsx)(Wt.b, {
-                name: "file-lines"
-              })
-            }), (0, Zt.jsx)("div", {
-              className: "SchematicUploadInstructions Active",
-              children: kt.name
-            })]
-          }) : (0, Zt.jsxs)(Zt.Fragment, {
-            children: [(0, Zt.jsx)("div", {
-              className: "SchematicUploadIcon",
-              children: (0, Zt.jsx)(Wt.b, {
-                name: "up-from-bracket"
-              })
-            }), (0, Zt.jsx)("div", {
-              className: "SchematicUploadInstructions",
-              children: Bt("worldBuilder:dragAFileHere")
-            })]
-          })]
-        }), (0, Zt.jsx)(Ut.l, {
-          disabled: Dt || !kt,
-          className: "SchematicUploadButton",
-          onClick: () => {
-            !Dt && kt && rt(kt)
-          },
-          children: Dt ? Bt("worldBuilder:fileTooBig", {
-            maxSizeKb: Mt.Gc
-          }) : Bt("worldBuilder:upload")
-        })]
-      })
-    }
-
-    function Qt(tt) {
-      let {
-        ownedSchematics: rt,
-        onClose: Bt,
-        onChosenPreset: kt,
-        onChosenFile: St
-      } = tt;
-      const {
-        t: Nt
-      } = (0, it.B)();
-      return (0, Zt.jsxs)(Zt.Fragment, {
-        children: [(0, Zt.jsx)(Kt.e, {
-          role: "heading",
-          "aria-level": 1,
-          children: Nt("worldBuilder:loadSchematic")
-        }), (0, Zt.jsxs)("div", {
-          className: "SchematicPopupBody",
-          children: [(0, Zt.jsx)("h2", {
-            className: "SchematicPopupSubtitle",
-            children: Nt("worldBuilder:chooseOneOfYourSchematics")
-          }), (0, Zt.jsx)(ft.d, {
-            level: 2,
-            className: "SchematicPopupSchematicListContainer",
-            children: (0, Zt.jsx)(Lt.d, {
-              schematics: rt,
-              onSchematicPicked: tt => {
-                kt(tt.schematicId), Bt()
-              },
-              loading: !1,
-              disableAutoExport: !0
-            })
-          }), (0, Zt.jsx)("h2", {
-            className: "SchematicPopupSubtitle",
-            children: Nt("worldBuilder:uploadNewSchematic")
-          }), (0, Zt.jsx)(Xt, {
-            onFilePicked: async tt => {
-              try {
-                await St(tt)
-              } catch (rt) {
-                console.warn("Schematic upload failed", rt)
-              } finally {
-                Bt()
-              }
-            }
-          })]
-        })]
-      })
-    }
-    var wt = Bt(8220),
-      ht = Bt(2241),
-      Ot = Bt(6920),
-      jt = Bt(778);
-
-    function Pt(tt) {
-      var rt;
-      let {
-        ownedSchematics: Bt,
-        onClose: kt,
-        onChosenEdit: St,
-        onChosenNew: Nt,
-        onChosenDownload: gt
-      } = tt;
-      const {
-        t: Yt
-      } = (0, it.B)(), [Dt, dt] = (0, xt.useState)("choose"), [nt, Mt] = (0, xt.useState)(null), [Wt, Xt] = (0, xt.useState)(null);
-      return (0, Zt.jsxs)(Zt.Fragment, {
-        children: [(0, Zt.jsx)(Kt.e, {
-          role: "heading",
-          "aria-level": 1,
-          children: Yt("worldBuilder:saveSchematic")
-        }), (0, Zt.jsxs)("div", {
-          className: "SchematicPopupBody",
-          children: ["choose" === Dt && (0, Zt.jsxs)(Zt.Fragment, {
-            children: [(0, Zt.jsx)("h2", {
-              className: "SchematicPopupSubtitle",
-              children: Yt("worldBuilder:overwriteOneOfYourSchematics")
-            }), (0, Zt.jsx)(ft.d, {
-              level: 2,
-              className: "SchematicPopupSchematicListContainer",
-              children: (0, Zt.jsx)(Lt.d, {
-                schematics: Bt,
-                onSchematicPicked: tt => {
-                  Mt(tt.schematicId), Xt("existing"), dt("save")
-                },
-                loading: !1,
-                disableAutoExport: !1
-              })
-            }), (0, Zt.jsx)("h2", {
-              className: "SchematicPopupSubtitle",
-              children: Yt("general:otherOptions")
-            }), (0, Zt.jsxs)("div", {
-              className: "OtherOptions",
-              children: [(0, Zt.jsx)(Ut.l, {
-                className: "ChooseUploadSchematicButton",
-                onClick: () => {
-                  Xt("new"), dt("save")
-                },
-                children: Yt("worldBuilder:saveAsNewSchematic")
-              }), (0, Zt.jsx)(Ut.g, {
-                className: "ChooseUploadSchematicButton",
-                onClick: () => {
-                  Xt("file"), dt("save")
-                },
-                children: Yt("worldBuilder:downloadSchematic")
-              })]
-            })]
-          }), "choose" !== Dt && (0, Zt.jsx)(ct, {
-            type: Wt,
-            ownedSchematics: Bt,
-            onSubmit: (tt, rt, Bt) => {
-              "file" === Wt ? gt(rt, tt) : "new" === Wt ? Nt(rt, Bt, tt) : St(nt, rt, Bt, tt), kt()
-            },
-            onBack: () => {
-              dt("choose")
-            },
-            prepopName: "existing" === Wt ? null === (rt = Bt.find((tt => tt.schematicId === nt))) || void 0 === rt ? void 0 : rt.name : null
-          })]
-        })]
-      })
-    }
-
-    function ct(tt) {
-      let {
-        type: rt,
-        prepopName: Bt,
-        ownedSchematics: kt,
-        onSubmit: St,
-        onBack: Nt
-      } = tt;
-      const {
-        t: gt
-      } = (0, it.B)(), [Lt, Yt] = (0, xt.useState)(""), [Dt, nt] = (0, xt.useState)(""), [Mt, Wt] = (0, xt.useState)(null), [ft, Kt] = (0, xt.useState)(!0), Xt = tt => {
-        var St;
-        tt = null !== (St = tt) && void 0 !== St ? St : Lt;
-        const Nt = (0, jt.tb)(tt, "new" === rt || "existing" === rt && tt !== Bt);
-        return Nt ? (Wt(gt(Nt.translationKey, Nt.params)), !1) : "new" === rt && kt.find((rt => rt.name === tt)) ? (Wt(gt("worldBuilder:schematicAlreadyExists")), !1) : (Wt(null), !0)
-      };
-      return (0, Zt.jsxs)("div", {
-        className: "SaveSchematicWindow",
-        children: [(0, Zt.jsx)("h2", {
-          className: "SchematicPopupSubtitle",
-          children: gt("general:name")
-        }), (0, Zt.jsx)(ht.e, {
-          className: dt()("SaveSchematicName", {
-            Error: Mt
-          }),
-          forcedText: Bt,
-          onValueChange: tt => {
-            Yt(tt), Xt(tt)
-          },
-          placeholderText: gt("worldBuilder:schematicNamePlaceholder"),
-          maxLength: jt.jb
-        }), (0, Zt.jsx)("h2", {
-          className: dt()("SaveSchematicError", {
-            Hidden: !Mt
-          }),
-          children: Mt
-        }), (0, Zt.jsx)("h2", {
-          className: dt()("SchematicPopupSubtitle", {
-            Hidden: "file" === rt
-          }),
-          children: gt("general:description")
-        }), (0, Zt.jsx)(ht.e, {
-          className: dt()("SaveSchematicDescription", {
-            Hidden: "file" === rt
-          }),
-          onValueChange: nt,
-          placeholderText: gt("worldBuilder:schematicDescriptionPlaceholder"),
-          maxLength: jt.hb,
-          useTextarea: !0
-        }), (0, Zt.jsxs)("div", {
-          className: dt()("SaveSchematicCheckboxContainer", {
-            WarningBorder: "existing" === rt
-          }),
-          children: [(0, Zt.jsx)(Ot.e, {
-            checked: ft,
-            onChange: tt => {
-              Kt(tt.target.checked)
-            },
-            disabled: !1,
-            className: "SaveSchematicCheckbox"
-          }), (0, Zt.jsx)("h1", {
-            className: "SchematicPopupSubtitle",
-            children: gt("existing" === rt ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
-          })]
-        }), "existing" === rt && (0, Zt.jsx)("div", {
-          className: "SaveSchematicLobbyCodeWarning",
-          children: gt("worldBuilder:lobbyCodeWarning")
-        }), (0, Zt.jsxs)("div", {
-          className: "SaveSchematicButtons",
-          children: [(0, Zt.jsx)(Ut.l, {
-            className: "SaveSchematicButton",
-            onClick: () => {
-              Xt() && St(ft, Lt, Dt)
-            },
-            children: gt("file" === rt ? "general:download" : "general:save")
-          }), (0, Zt.jsx)(Ut.R, {
-            className: "SaveSchematicButton",
-            onClick: Nt,
-            children: gt("general:cancel")
-          })]
-        })]
-      })
-    }
-    var bt = Bt(1960),
-      mt = Bt(1503),
-      yt = Bt(1375);
-    async function Ft(tt) {
-      var rt;
-      let Bt;
-      try {
-        const rt = await yt.userContextManager.getCurrentUserContext();
-        Bt = await bt.e.makeSocialApiRequest("/social/get-custom-game-live-counts", rt, {
-          schematicId: tt
-        })
-      } catch (Nt) {
-        return console.warn("Couldn't count a custom game's players before saving over it", Nt), !0
-      }
-      if (!((null === (rt = Bt) || void 0 === rt ? void 0 : rt.players) >= 1)) return !0;
-      const kt = function(tt) {
-          let {
-            lobbies: rt,
-            players: Bt
-          } = tt;
-          return rt > 1 ? "worldBuilder:gameUpdateRestartsLobbies" : Bt > 1 ? "worldBuilder:gameUpdateRestartsOneLobby" : "worldBuilder:gameUpdateRestartsOneLobbyOnePlayer"
-        }(Bt),
-        St = (0, it.m)(mt.d.get().getCurrentLanguageCode(), kt);
-      return !0 === await nt.NotificationProvider.showPromptPopup({
-        icon: "rocket-launch",
-        title: kt,
-        textOpts: {
-          title: {
-            lobbies: Bt.lobbies.toLocaleString(St),
-            players: Bt.players.toLocaleString(St)
-          }
-        },
-        confirmText: "general:save",
-        cancelText: "general:cancel",
-        tone: "destructive",
-        unlockPointerKey: "gameUpdatePrompt",
-        middleScreenPopupContainerClassName: "GameUpdatePrompt"
-      }).getResult()
-    }
-    var pt = Bt(2571),
-      st = Bt(1465),
-      Ct = Bt(2320),
-      Vt = Bt(42579);
-    let Tt = null;
-
-    function ut(tt) {
-      pt.gameBridge.send("sendChatMessage", {
-        Lx: `//export ${tt}`,
-        channelName: null
-      })
-    }
-
-    function Jt(tt, rt) {
-      if ("devDownloadJson" !== tt) ! function(tt, rt) {
-        const Bt = st.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, gt.b)().websocketUrl);
-        let Yt = !1;
-        const Dt = async (tt, rt) => {
-          if (Yt) return;
-          Yt = !0;
-          const {
-            gameNameWithVariation: kt,
-            lobbyName: St
-          } = (0, gt.b)(), Lt = {
-            gameNameWithVariation: kt,
-            lobbyName: St
-          };
-          return await (0, yt.postJsonWithMetricsCookiesAndJsonResponse)(`${Bt}/schematic/${tt}`, Nt.k[tt].toBuffer({
-            ...Lt,
-            ...rt
-          }), {
-            retries: 1
-          })
+        fZ = fZ => {
+          (function(ZZ) {
+            return !/^F\d+$/.test(ZZ.key) && (0, LZ.c)(ZZ)
+          })(fZ) && ZZ()
         };
-        if ("Plugin|WorldBuilder|SaveSchematic" === tt) {
-          let tt = !1;
-          ! function(tt) {
-            let {
-              ownedSchematics: rt,
-              onChosenDownload: Bt,
-              onChosenEdit: kt,
-              onChosenNew: St,
-              onClose: Nt
-            } = tt;
-            nt.NotificationProvider.showCustomPopup({
-              body: tt => (0, Zt.jsx)(Pt, {
-                ownedSchematics: rt,
-                onChosenDownload: Bt,
-                onChosenEdit: kt,
-                onChosenNew: St,
-                onClose: tt
-              }),
-              middleScreenPopupClassName: "SchematicPopup",
-              onClose: Nt,
-              unlockPointerKey: "schematicSaverPopup"
-            })
-          }({
-            ownedSchematics: rt,
-            onChosenDownload: (tt, rt) => {
-              Dt("download-schematic", {
-                name: tt,
-                includeLobbyCode: rt
-              }).then((rt => {
-                let {
-                  buffer: {
-                    data: Bt
-                  }
-                } = rt;
-                const St = kt.Cx.from(Bt);
-                (0, Ct.downloadBlob)(new Blob([St], {
-                  type: "application/octet-stream"
-                }), `${tt}.bloxdschem`)
-              }))
-            },
-            onClose: () => {
-              if (tt) return;
-              Dt("cancel", {})
-            },
-            onChosenEdit: (rt, Bt, kt, St) => {
-              const Nt = {
-                schematicId: rt,
-                name: Bt,
-                description: kt,
-                includeLobbyCode: St
-              };
-              tt = !0, Ft(rt).then((tt => {
-                if (tt) Dt("save-to-profile", Nt);
-                else {
-                  Dt("cancel", {})
-                }
-              }))
-            },
-            onChosenNew: (tt, rt, Bt) => {
-              Dt("save-to-profile", {
-                schematicId: null,
-                name: tt,
-                description: rt,
-                includeLobbyCode: Bt
-              })
-            }
-          })
-        } else if ("Plugin|WorldBuilder|LoadSchematic" === tt) ! function(tt) {
-          let {
-            ownedSchematics: rt,
-            onChosenFile: Bt,
-            onChosenPreset: kt,
-            onClose: St
-          } = tt;
-          nt.NotificationProvider.showCustomPopup({
-            body: tt => (0, Zt.jsx)(Qt, {
-              ownedSchematics: rt,
-              onChosenFile: Bt,
-              onChosenPreset: kt,
-              onClose: tt
-            }),
-            middleScreenPopupClassName: "SchematicPopup",
-            onClose: St,
-            unlockPointerKey: "schematicLoaderPopup"
-          })
-        }({
-          ownedSchematics: rt,
-          onChosenFile: async tt => {
-            const rt = kt.Cx.from(await tt.arrayBuffer()),
-              {
-                gameNameWithVariation: St,
-                lobbyName: Lt
-              } = (0, gt.b)();
-            await (0, yt.postBinaryWithMetricsCookiesAndCustomResponse)(`${Bt}/schematic/upload-schematic`, Nt.k["upload-schematic"].toBuffer({
-              gameNameWithVariation: St,
-              lobbyName: Lt,
-              schematic: rt
-            }), {
-              retries: 1
-            }, yt.HttpPayloadType.json)
-          },
-          onChosenPreset: tt => {
-            Dt("load-from-profile", {
-              schematicId: tt
-            })
-          },
-          onClose: () => {
-            Dt("cancel", {})
-          }
-        });
-        else if ("Plugin|WorldBuilder|ListSchematics" === tt)(0, Lt.f)({
-          ownedSchematics: Array.isArray(rt) ? rt : rt.schematics,
-          currentWorldSchematicId: Array.isArray(rt) ? null : rt.currentWorldSchematicId,
-          onClose: () => {
-            Dt("cancel", {})
-          }
-        });
-        else if ("Plugin|WorldBuilder|ExportWorld" === tt) {
-          var dt;
-          const tt = null !== (dt = rt.schematic) && void 0 !== dt ? dt : rt;
-          (0, wt.l)({
-            schematic: tt,
-            inSourceWorld: tt.schematicId === rt.currentWorldSchematicId,
-            presetGameCategory: (0, Vt.j)(),
-            onClose: () => {
-              Dt("cancel", {})
-            }
-          })
-        } else if ("Plugin|WorldBuilder|ConfirmGameUpdate" === tt) {
-          var xt;
-          if (!Array.isArray(rt) || "string" !== typeof rt[0] || "string" !== typeof rt[1]) return;
-          const [tt, Bt] = rt;
-          if ((null === (xt = Tt) || void 0 === xt ? void 0 : xt.token) === Bt) return void(null !== Tt.answer && ut(Tt.answer));
-          const kt = {
-            token: Bt,
-            answer: null
-          };
-          Tt = kt, Ft(tt).then((tt => {
-            kt.answer = `${tt?St.q:St.n}${Bt}`, ut(kt.answer)
-          }))
-        } else console.error(`Unknown plugin message type ${tt}`)
-      }(tt, rt);
-      else {
-        const tt = JSON.stringify(rt.data, null, 2);
-        (0, Ct.downloadBlob)(new Blob([tt], {
-          type: "application/json"
-        }), rt.filename)
+      return window.addEventListener("click", ZZ), window.addEventListener("keydown", fZ), () => {
+        window.removeEventListener("click", ZZ), window.removeEventListener("keydown", fZ)
       }
     }
-  },
-  8344: (tt, rt, Bt) => {
-    function kt(tt, rt) {
-      return gt(tt, rt)
+    var MZ = QZ(6857),
+      XZ = QZ(7447),
+      dZ = QZ(7234),
+      EZ = QZ(7150),
+      tZ = QZ(6675),
+      iZ = QZ(3146),
+      HZ = QZ(137),
+      PZ = QZ(10645),
+      UZ = QZ(143),
+      kZ = QZ(754),
+      VZ = QZ(164),
+      DZ = QZ(7175),
+      YZ = QZ(746),
+      OZ = QZ(1957),
+      FZ = QZ(1791),
+      TZ = QZ(13584),
+      RZ = QZ(6446),
+      mZ = QZ(1395);
+
+    function lZ() {
+      (0, pZ.useEffect)((() => {
+        RZ.g.skipPlayWait()
+      }), [])
     }
 
-    function St(tt, rt) {
-      return gt(Nt(tt), Nt(rt))
-    }
-
-    function Nt(tt) {
-      var rt, Bt, kt, St, Nt;
-      return {
-        textureOverrides: null !== (rt = tt.textureOverrides) && void 0 !== rt ? rt : {},
-        modelOverrides: null !== (Bt = tt.modelOverrides) && void 0 !== Bt ? Bt : {},
-        skyBoxes: null !== (kt = tt.skyBoxes) && void 0 !== kt ? kt : {},
-        customCss: null !== (St = tt.customCss) && void 0 !== St ? St : {
-          fontFaces: [],
-          classStyles: {}
+    function xZ(ZZ) {
+      let {
+        onApply: fZ,
+        onSkip: QZ
+      } = ZZ;
+      const {
+        t: aZ
+      } = (0, IZ.J)();
+      return lZ(), (0, mZ.jsx)(FZ.i, {
+        icon: "download",
+        title: "customTexturePack:downloadTitle",
+        subtitle: (0, mZ.jsxs)("div", {
+          className: "CustomTexturePackDownloaderSubtitleText",
+          children: [aZ("customTexturePack:downloadPrompt"), (0, mZ.jsx)("div", {
+            className: "CustomTexturePackDownloaderWarningText",
+            children: aZ("customTexturePack:authorWarning")
+          }), (0, mZ.jsx)("div", {
+            className: "CustomTexturePackDownloaderSecondaryText",
+            children: aZ("customTexturePack:existingPackSaved")
+          })]
+        }),
+        confirm: {
+          text: "general:apply",
+          onClick: fZ
         },
-        animations: null !== (Nt = tt.animations) && void 0 !== Nt ? Nt : {}
-      }
-    }
-
-    function gt(tt, rt) {
-      if (tt === rt) return !0;
-      if ("object" !== typeof tt || "object" !== typeof rt || null === tt || null === rt || Array.isArray(tt) !== Array.isArray(rt)) return !1;
-      const Bt = tt,
-        kt = rt,
-        St = Object.keys(Bt);
-      return St.length === Object.keys(kt).length && St.every((tt => Object.prototype.hasOwnProperty.call(kt, tt) && gt(Bt[tt], kt[tt])))
-    }
-    Bt.d(rt, {
-      b: () => St,
-      f: () => kt
-    })
-  },
-  8341: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => gt,
-      d: () => Lt
-    });
-    var kt = Bt(3013),
-      St = Bt(8344);
-    let Nt = null;
-
-    function gt(tt) {
-      Nt = {
-        pack: tt.metaData.id === kt.d ? null : tt
-      }
-    }
-
-    function Lt(tt) {
-      return !(null === Nt || !(0, St.f)(Nt.pack, tt)) && (Nt = null, !0)
-    }
-  },
-  8279: (tt, rt, Bt) => {
-    var kt = Bt(8287);
-
-    function St() {}
-
-    function Nt() {}
-    Nt.resetWarningCache = St, tt.exports = function() {
-      function tt(tt, rt, Bt, St, Nt, gt) {
-        if (gt !== kt) {
-          var Lt = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw Lt.name = "Invariant Violation", Lt
+        cancel: {
+          text: "customTexturePack:skip",
+          onClick: QZ
         }
-      }
+      })
+    }
 
-      function rt() {
-        return tt
+    function wZ(ZZ) {
+      let {
+        onRetry: fZ,
+        onSkip: QZ
+      } = ZZ;
+      return lZ(), (0, mZ.jsx)(FZ.i, {
+        icon: "face-worried",
+        title: "customTexturePack:errorTitle",
+        subtitle: "customTexturePack:checkFailed",
+        confirm: {
+          text: "general:tryAgain",
+          onClick: fZ
+        },
+        cancel: {
+          text: "customTexturePack:skip",
+          onClick: QZ
+        }
+      })
+    }
+    async function jZ(ZZ, fZ) {
+      let QZ = !1;
+      const aZ = gZ.NotificationProvider.showCustomPopup({
+          body: fZ => ZZ((() => {
+            QZ = !0, fZ()
+          }), fZ),
+          disableExitButton: !0,
+          disablePressBackgroundToClose: !0
+        }),
+        sZ = () => {
+          aZ.tearDownNotification()
+        };
+      return null === fZ || void 0 === fZ || fZ.addEventListener("abort", sZ, {
+        once: !0
+      }), await aZ.getResult(), null === fZ || void 0 === fZ || fZ.removeEventListener("abort", sZ), QZ && !(null !== fZ && void 0 !== fZ && fZ.aborted)
+    }
+
+    function BZ() {
+      return jZ(((ZZ, fZ) => (0, mZ.jsx)(xZ, {
+        onApply: ZZ,
+        onSkip: fZ
+      })))
+    }
+    BZ.failed = (ZZ, fZ) => {
+      return (0, OZ.e)(fZ) ? Promise.resolve(!1) : jZ(((ZZ, fZ) => (0, mZ.jsx)(wZ, {
+        onRetry: ZZ,
+        onSkip: fZ
+      })), QZ);
+      var QZ
+    };
+    let Zf = {
+      wanted: !1
+    };
+    let ff = null;
+
+    function Qf(ZZ) {
+      ZZ.setGamePackConfirm(BZ), ff = ZZ
+    }
+    var af = QZ(1216),
+      sf = QZ(2538),
+      Gf = QZ(2517),
+      pf = QZ(7139),
+      yf = QZ(2418),
+      rf = QZ(13593),
+      Nf = QZ(2379),
+      gf = QZ(13601),
+      If = QZ(3058),
+      Cf = QZ(13604),
+      Kf = QZ(6896);
+    class vf extends Error {
+      constructor() {
+        super("A later join started before matchmaking ahead could")
       }
-      tt.isRequired = tt;
-      var Bt = {
-        array: tt,
-        bigint: tt,
-        bool: tt,
-        func: tt,
-        number: tt,
-        object: tt,
-        string: tt,
-        symbol: tt,
-        any: tt,
-        arrayOf: rt,
-        element: tt,
-        elementType: tt,
-        instanceOf: rt,
-        node: tt,
-        objectOf: rt,
-        oneOf: rt,
-        oneOfType: rt,
-        shape: rt,
-        exact: rt,
-        checkPropTypes: Nt,
-        resetWarningCache: St
+    }
+    var uf = QZ(7791),
+      qf = QZ(13607),
+      zf = QZ(1614),
+      hf = QZ(2325),
+      of = QZ(13613),
+      nf = QZ(1158),
+      Jf = QZ(13622),
+      bf = QZ(1951),
+      Af = QZ(1184),
+      Wf = QZ(3373),
+      Sf = QZ(806);
+
+    function Lf() {
+      !(0, Sf.d)("portrait_fov_v1") && (0, Af.k)() && ((0, Sf.k)("portrait_fov_v1"), (0, Wf.reportAbTestClick)("portrait_fov_v1", "portrait_fov.start"), (0, bf.flushClientAnalyticsEvents)())
+    }
+    var ef = QZ(1149);
+
+    function Mf(ZZ, fZ, QZ) {
+      let aZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, PZ.k)();
+      const sZ = (0, PZ.i)((0, HZ.d)(ZZ, fZ), aZ);
+      return void 0 === QZ ? sZ : (0, HZ.r)(sZ, QZ)
+    }
+
+    function Xf() {
+      rZ.gameBridge.send("setLookSensitivity", (0, Jf.b)())
+    }
+    const df = 45e3;
+
+    function Ef(ZZ, fZ) {
+      return uZ.c.setupDiscordLobby(ZZ, "classic").then((() => ({
+        next: "matchmake",
+        discordContext: ZZ
+      }))).catch((async ZZ => {
+        if (console.error("Failed to setup discord lobby", ZZ), null !== sZ.e.get("discordContext") || !fZ()) return {
+          next: "back"
+        };
+        const QZ = await (0, Gf.b)();
+        return null === QZ ? {
+          next: "home"
+        } : Ef(QZ, fZ)
+      }))
+    }
+
+    function tf(ZZ) {
+      if (null === ZZ || void 0 === ZZ || !ZZ.isError()) return !1;
+      const fZ = ZZ.asError();
+      return fZ.code === qZ.n.REQUEST_TO_MATCHMAKING && !(0, hf.d)(fZ.debugResult.error)
+    }
+
+    function Hf(ZZ) {
+      return !0 === (null === ZZ || void 0 === ZZ ? void 0 : ZZ.isError()) && !0 === ZZ.asError().debugResult.serverWaitEnded
+    }
+    async function Pf(ZZ, fZ, QZ, aZ) {
+      const pZ = (0, uf.Q)(fZ);
+      async function yZ(ZZ, fZ, QZ, yZ) {
+        if (yZ.aborted) return null;
+        null === sZ.e.get("gameEntrySource") && (0, sZ.m)("directPlayUrl"), (0, TZ.loadWasmPlay)().catch((() => {})), sZ.e.set({
+          gameState: "findingLobby"
+        }), oZ.l.jI("loadingScreenState", "loadingPage:findingLobby");
+        const NZ = await zZ.userContextManager.getCurrentUserContext();
+        NZ.markTrafficCodeWanted(), NZ.playerHasRank("admin") || rZ.gameBridge.send("setRequestedReview", null), rZ.gameBridge.send("setRequestedGame", {
+          gameNameWithVariation: fZ,
+          discordContext: ZZ instanceof kZ.d ? ZZ.getSerialisableParams() : null
+        });
+        const gZ = RZ.g.playInputAt();
+        (0, yf.g)(null !== gZ && void 0 !== gZ ? gZ : performance.now()), aZ.fromTap = null !== gZ, aZ.mark("phase_join_started");
+        const IZ = await async function(ZZ, fZ, QZ, aZ, sZ, pZ, yZ) {
+          try {
+            await (0, ef.i)(GZ.reqLibsLoadedPromise, df, "Required libraries timed out")
+          } catch (rZ) {
+            const ZZ = rZ instanceof ef.f ? `Required libraries still loading after ${df/1e3} s: ${(0,GZ.requiredLibsPending)().join(", ")}` : rZ.toString();
+            return nZ.d.errorWithCode(ZZ, qZ.n.LOAD_REQUIRED_LIBS, {
+              error: rZ,
+              severity: "medium"
+            })
+          }
+          return oZ.l.jI("matchmakeAndPlayStepCompleted", {
+            step: qZ.n.LOAD_REQUIRED_LIBS,
+            totalSubSteps: 1
+          }), yZ.mark("phase_libs"), (0, GZ.matchmakeAndPlayMaybeUnloaded)(ZZ, fZ, QZ, aZ, sZ, pZ, yZ)
+        }(ZZ, fZ, QZ, NZ, yZ, pZ, aZ), CZ = IZ.isError() ? IZ.asError() : null;
+        if (yZ.aborted) return CZ && (0, gf.d)(IZ), rZ.gameBridge.send("leaveGame", {
+          reloadPath: null
+        }), null;
+        if (null !== CZ && void 0 !== CZ && CZ.debugResult.GZ) return console.log("Join cancelled:", CZ.message), null;
+        if (CZ) return IZ;
+        const {
+          gameNameWithVariation: KZ,
+          lobbyName: vZ
+        } = IZ.getValue();
+        return Xf(), (0, zf.ub)().setGameViewShown(!0), NZ.recordJoin(KZ, vZ), (0, DZ.g)(KZ), (0, WZ.Q)(), IZ
+      }
+      return pZ && (0, sZ.m)("updateRejoin"), (0, If.n)((async sZ => {
+        aZ.mark("phase_prepared");
+        const GZ = hZ.i.waitOnCheckFromPlay();
+        try {
+          var NZ;
+          let aZ = ZZ,
+            GZ = await yZ(aZ, fZ, QZ, sZ);
+          for (let ZZ = 0; pZ && ZZ < uf.n; ZZ++) {
+            if (Hf(GZ)) {
+              if ("string" !== typeof aZ || !(0, YZ.F)(aZ)) break;
+              ZZ = uf.n - 1, (0, qf.l)(sZ)
+            }
+            if (!tf(GZ) || !await (0, uf.T)((0, uf.x)(ZZ), sZ)) break;
+            aZ = (0, uf.A)(aZ, ZZ + 1, "string" === typeof aZ && (0, YZ.F)(aZ)), GZ = await yZ(aZ, fZ, QZ, sZ)
+          }
+          return null !== (NZ = GZ) && void 0 !== NZ && NZ.isError() && (0, gf.d)(GZ), GZ
+        } catch (gZ) {
+          if ((0, Nf.reportClientError)("matchmake_failed", gZ, "unexpected"), rZ.gameBridge.send("leaveGame", {
+              reloadPath: sZ.aborted ? null : "/"
+            }), sZ.aborted) return null;
+          throw gZ
+        } finally {
+          GZ()
+        }
+      }), (async ZZ => {
+        var QZ;
+        if (pZ) return;
+        const aZ = (0, WZ.F)();
+        null !== aZ && (await aZ, ZZ.aborted) || (null !== (QZ = UZ.e[fZ]) && void 0 !== QZ && QZ.playAdBeforeMatchmaking ? (RZ.g.skipPlayWait(), await new Promise((ZZ => {
+          (0, WZ.db)((() => {
+            ZZ(!0)
+          }), "video_start")
+        }))) : (0, WZ.db)((() => {}), "video_start"))
+      }))
+    }
+
+    function Uf() {
+      const {
+        t: ZZ
+      } = (0, IZ.J)(), fZ = (0, NZ.useNavigatePreserveSearch)(), QZ = (0, aZ.y)(), uZ = (0, aZ.H)(), hZ = (0, pZ.useRef)({
+        t: ZZ,
+        navigate: fZ
+      });
+      hZ.current = {
+        t: ZZ,
+        navigate: fZ
       };
-      return Bt.PropTypes = Bt, Bt
+      const LZ = (0, pZ.useRef)("");
+      LZ.current = QZ.pathname + QZ.search;
+      const {
+        gameState: HZ,
+        clientEscMenuOptions: kZ
+      } = (0, sZ.p)(["gameState", "clientEscMenuOptions"]), DZ = (0, pZ.useRef)(null), OZ = (0, pZ.useRef)(!1), FZ = (0, pZ.useRef)(!1), [lZ, xZ] = (0, pZ.useState)(0);
+      (0, yZ.i)(zf.b, (() => {
+        FZ.current = !0, xZ((ZZ => ZZ + 1))
+      })), (0, pZ.useEffect)((() => () => {
+        oZ.l.jI("leftPlayPage")
+      }), []), (0, If.p)(), (0, If.s)(), (0, pZ.useEffect)((() => {
+        let ZZ = !0;
+        return (0, TZ.loadWasmPlay)().then((fZ => {
+          ZZ && Qf(fZ)
+        })).catch((() => {})), () => {
+          var fZ;
+          ZZ = !1, Zf.wanted = !1, null === (fZ = ff) || void 0 === fZ || fZ.setGamePackConfirm(null), ff = null
+        }
+      }), []), (0, pZ.useEffect)((() => {
+        var ZZ, fZ, aZ, pZ;
+        const yZ = FZ.current;
+        FZ.current = !1;
+        const {
+          t: IZ,
+          navigate: SZ
+        } = hZ.current, eZ = (0, af.n)(uZ, QZ.search);
+        if (uZ.lobbyName && !new URLSearchParams(QZ.search).has("lobby")) return void SZ(Mf(eZ.gameNameWithVariation, eZ.lobbyName, eZ.review), {
+          replace: !0
+        });
+        let MZ = Promise.resolve({
+          next: "matchmake"
+        });
+        const HZ = (0, af.f)(QZ.pathname, eZ.lobbyName, sZ.e.get("discordContext"));
+        if (QZ.pathname === af.d) {
+          if (null === HZ) return void SZ("/")
+        } else if (!eZ.gameNameWithVariation || !(0, YZ.C)(eZ.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${eZ.gameNameWithVariation}`), void SZ(-1);
+        const kZ = DZ.current;
+        if (!yZ && null !== kZ && eZ.gameNameWithVariation === kZ.gameNameWithVariation && eZ.lobbyName === kZ.lobbyName) return;
+        if (rZ.gameBridge.latest("connectedGame").replay) return void(0, If.j)(null);
+        if ("releaseCountdown" === (null === (ZZ = (0, iZ.i)(eZ.gameNameWithVariation)) || void 0 === ZZ ? void 0 : ZZ.type)) return console.error(`Game hasn't been released yet: ${eZ.gameNameWithVariation}`), void SZ(-1);
+        let lZ = !1;
+        const xZ = QZ.pathname + QZ.search,
+          wZ = () => !lZ && LZ.current === xZ;
+        null !== HZ ? MZ = Ef(HZ, wZ) : (0, bZ.isDiscordClient)() && (0, af.g)(eZ.lobbyName) && (MZ = (0, af.k)(eZ.lobbyName, {
+          getActivitySdk: () => WZ.bloxdSdkManager.discordActivity(),
+          getUserContext: () => zZ.userContextManager.getCurrentUserContext(),
+          activityDiscordContextWithin: sf.b,
+          activityDiscordContextByLoggingInAgain: async () => wZ() ? await (0, Gf.b)() : null
+        }).then((ZZ => function(ZZ, fZ) {
+          switch (ZZ.next) {
+            case "joinWithContext":
+              return Ef(ZZ.discordContext, fZ);
+            case "discordLogin":
+            case "home":
+              return {
+                next: ZZ.next
+              };
+            case "joinByName":
+              return {
+                next: "matchmake"
+              }
+          }
+        }(ZZ, wZ)), (() => ({
+          next: "matchmake"
+        }))));
+        const jZ = OZ.current;
+        OZ.current = !1, (0, WZ.N)(), rZ.gameBridge.send("setRequestedReview", null !== (fZ = eZ.review) && void 0 !== fZ ? fZ : null), sZ.e.set({
+          gameState: "loadingScreen"
+        });
+        const BZ = function() {
+            Zf.wanted = !1;
+            const ZZ = {
+              wanted: !0
+            };
+            return Zf = ZZ, () => ZZ.wanted
+          }(),
+          ff = new rf.b,
+          Nf = eZ.gameNameWithVariation,
+          gf = void 0 !== Nf && (0, VZ.l)(Nf);
+        let uf = Promise.resolve();
+        if (Nf) {
+          const ZZ = Promise.all([(0, TZ.loadWasmPlay)(), zZ.userContextManager.getCurrentUserContext()]).then((ZZ => {
+            let [fZ, QZ] = ZZ;
+            if (ff.mark("phase_pack_begin"), BZ()) return (0, of.g)(), Qf(fZ), fZ.packForGame(Nf, QZ, BZ)
+          })).catch((ZZ => {
+            console.error("Failed to check for custom texture pack", ZZ)
+          })).then((() => {
+            ff.mark("phase_pack")
+          }));
+          uf = ZZ;
+          const fZ = gf ? ZZ : (0, TZ.loadWasmPlay)().catch((() => {})),
+            QZ = MZ;
+          MZ = fZ.then((() => QZ))
+        }(0, of.k)(uf);
+        const qf = {
+          game: eZ.gameNameWithVariation,
+          custom: gf,
+          lobbyName: null !== (aZ = eZ.lobbyName) && void 0 !== aZ ? aZ : null,
+          direct: null !== eZ.directJoinVmUrl && void 0 !== eZ.directJoinVmUrl,
+          discord: null !== HZ || (0, af.g)(eZ.lobbyName),
+          adBeforeMatchmaking: void 0 !== Nf && !0 === (null === (pZ = UZ.e[Nf]) || void 0 === pZ ? void 0 : pZ.playAdBeforeMatchmaking),
+          afterAnother: null !== DZ.current || (0, If.e)()
+        };
+        (0, Cf.m)(null), (0, Kf.e)();
+        const zf = void 0 === (nf = qf).game || nf.custom || nf.direct || nf.discord || nf.adBeforeMatchmaking || nf.afterAnother ? null : () => {
+          (0, yf.f)(function() {
+            var ZZ;
+            return null !== (ZZ = RZ.g.playInputAt()) && void 0 !== ZZ ? ZZ : performance.now()
+          }()),
+          function(ZZ, fZ, QZ, aZ) {
+            const sZ = (0, Cf.i)();
+            GZ.matchmakingLibrariesPromise.then((ZZ => {
+              ZZ.loadGameAheadOfCode(fZ, aZ)
+            })).catch((() => {})), (0, Cf.m)({
+              key: (0, Cf.f)(ZZ, fZ),
+              settled: Promise.all([GZ.matchmakingLibrariesPromise, zZ.userContextManager.getCurrentUserContext()]).then((aZ => {
+                let [GZ, pZ] = aZ;
+                if ((0, Cf.i)() !== sZ) throw new vf;
+                return QZ.mark("phase_ahead_sent"), GZ.matchmakeForAhead(ZZ, fZ, pZ).then((ZZ => (QZ.markAnswer("ahead", ZZ), ZZ)))
+              })).catch((ZZ => ({
+                result: ZZ instanceof vf ? nZ.d.errorWithCode(ZZ.message, qZ.n.REQUEST_TO_MATCHMAKING, {
+                  severity: "low",
+                  GZ: !0
+                }) : nZ.d.errorWithCode(String(ZZ), qZ.n.REQUEST_TO_MATCHMAKING, {
+                  error: ZZ,
+                  severity: "medium"
+                }),
+                at: performance.now()
+              })))
+            })
+          }(qf.lobbyName, qf.game, ff, wZ)
+        };
+        var nf;
+        const Jf = null !== DZ.current;
+        DZ.current = null, (0, If.j)(null);
+        const bf = () => {
+          jZ || rZ.gameBridge.latest("connectedGame").review ? (0, NZ.navigateToHomePage)() : (OZ.current = Jf, SZ(-1))
+        };
+        return (0, Cf.c)(MZ, zf, (ZZ => {
+          let {
+            next: fZ,
+            discordContext: QZ
+          } = ZZ;
+          wZ() && (ff.mark("phase_gate"), "matchmake" === fZ ? Pf(null !== QZ && void 0 !== QZ ? QZ : eZ.lobbyName, QZ ? "classic" : eZ.gameNameWithVariation, eZ.directJoinVmUrl, ff).then((ZZ => {
+            if (null !== ZZ && wZ())
+              if (ZZ.isError()) {
+                var fZ, QZ;
+                const aZ = ZZ.asError(),
+                  GZ = null !== (fZ = aZ.debugResult.severity) && void 0 !== fZ ? fZ : "high";
+                if (oZ.l.jI("joinFailed", {
+                    step: null !== (QZ = aZ.code) && void 0 !== QZ ? QZ : null,
+                    severity: GZ
+                  }), (0, hf.d)(aZ.debugResult.error)) return void hf.e.reload();
+                if (aZ.code === qZ.n.SHADER_PACK) return void(0, pf.b)(aZ.message, SZ);
+                const pZ = sZ.e.get("gameEntrySource"),
+                  yZ = (0, PZ.k)(),
+                  NZ = aZ.code === qZ.n.INITIALISE_WEBGL ? (0, dZ.b)() : null,
+                  {
+                    error: uZ
+                  } = aZ.debugResult;
+                let zZ;
+                if ((0, vZ.b)(IZ, aZ)) zZ = Promise.resolve(!1);
+                else if (null !== NZ) zZ = (0, dZ.i)(NZ);
+                else if (uZ instanceof tZ.k) zZ = (0, EZ.e)(uZ);
+                else {
+                  let ZZ;
+                  switch (GZ) {
+                    case "low":
+                      ZZ = "face-diagonal-mouth";
+                      break;
+                    case "medium":
+                      ZZ = "face-worried";
+                      break;
+                    case "high":
+                      ZZ = "face-dizzy"
+                  }
+                  const fZ = uZ instanceof ef.f;
+                  let QZ = (0, CZ.d)(aZ.message);
+                  fZ ? QZ = IZ("general:gameFilesStalled") : aZ.debugResult.gameServerUnreachable ? QZ = IZ((0, cZ.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable") : (0, KZ.d)(aZ.debugResult.joinFailure) && (QZ = IZ((0, KZ.i)()));
+                  zZ = gZ.NotificationProvider.showPromptPopup({
+                    icon: ZZ,
+                    title: qZ.M[aZ.code],
+                    subtitle: (0, mZ.jsxs)(mZ.Fragment, {
+                      children: [QZ, uZ instanceof Error && !fZ && (0, mZ.jsx)("div", {
+                        style: {
+                          fontSize: "0.9rem",
+                          paddingTop: "1rem"
+                        },
+                        children: (0, mZ.jsx)(XZ.b, {
+                          errorString: uZ.stack
+                        })
+                      })]
+                    }),
+                    confirmText: IZ("general:tryAgain"),
+                    cancelText: IZ("general:cancel")
+                  }).getResult().then((ZZ => !0 === ZZ))
+                }
+                zZ.then((ZZ => {
+                  if (ZZ) {
+                    (0, sZ.m)(pZ);
+                    const ZZ = Mf(eZ.gameNameWithVariation, eZ.lobbyName, eZ.review, yZ);
+                    "low" === GZ ? SZ(ZZ) : (0, JZ.reloadBloxd)(ZZ)
+                  }
+                })), rZ.gameBridge.send("leaveGame", {
+                  reloadPath: "/"
+                }), bf()
+              } else {
+                const {
+                  gameNameWithVariation: fZ,
+                  lobbyName: QZ
+                } = ZZ.getValue();
+                DZ.current = {
+                  gameNameWithVariation: fZ,
+                  lobbyName: QZ
+                };
+                const aZ = Mf(fZ, QZ, eZ.review);
+                SZ(aZ, {
+                  replace: !0
+                })
+              }
+          })).catch((ZZ => {
+            if (!wZ()) return;
+            oZ.l.jI("joinFailed", {
+              step: null,
+              severity: "unexpected"
+            });
+            const fZ = (0, PZ.k)();
+            gZ.NotificationProvider.showPromptPopup({
+              icon: "face-dizzy",
+              title: "Unexpected Error",
+              subtitle: (0, mZ.jsxs)(mZ.Fragment, {
+                children: [IZ("homePage:pleaseCopyError"), (0, mZ.jsx)("div", {
+                  style: {
+                    fontSize: "0.9rem",
+                    paddingTop: "1rem"
+                  },
+                  children: (0, mZ.jsx)(XZ.b, {
+                    errorString: ZZ.stack
+                  })
+                })]
+              }),
+              confirmText: IZ("general:tryAgain"),
+              cancelText: IZ("general:cancel")
+            }).getResult().then((ZZ => {
+              !0 === ZZ && (0, JZ.reloadBloxd)(Mf(eZ.gameNameWithVariation, eZ.lobbyName, eZ.review, fZ))
+            })), bf()
+          })) : "discordLogin" === fZ ? ((0, AZ.c)(), (0, NZ.navigateToHomePage)()) : "home" === fZ ? (0, NZ.navigateToHomePage)() : SZ(-1))
+        }), wZ), () => {
+          lZ = !0
+        }
+      }), [uZ, QZ.search, QZ.pathname, lZ]), (0, pZ.useEffect)((() => {
+        const ZZ = "inGame" === HZ && (0, MZ.j)();
+        kZ.disableFullscreen && (0, SZ.h)() ? (0, SZ.k)() : kZ.disableFullscreen || !(0, SZ.i)() || ZZ || (0, SZ.u)({
+          automatic: !0
+        })
+      }), [HZ, kZ]), (0, pZ.useEffect)((() => {
+        if ("inGame" === HZ && !kZ.disableFullscreen && !(0, cZ.isMobile)()) return eZ()
+      }), [HZ, kZ.disableFullscreen]), (0, pZ.useEffect)((() => {
+        "inGame" === HZ && Xf()
+      }), [HZ, kZ]), (0, pZ.useEffect)((() => {
+        if ("inGame" !== HZ) return;
+        const ZZ = (0, nf.u)(Xf),
+          fZ = (0, oZ.p)("appManagerUpdated|isTouchScreen", Xf),
+          QZ = ((0, nf.n)() && Lf(), (0, nf.u)((ZZ => {
+            ZZ && Lf()
+          })));
+        return () => {
+          ZZ(), fZ(), QZ()
+        }
+      }), [HZ]);
+      const wZ = function(ZZ) {
+          const fZ = (0, sZ.k)(ZZ),
+            [QZ, aZ] = (0, pZ.useState)(0),
+            [GZ, rZ] = (0, pZ.useState)(!1);
+          (0, yZ.i)("gameJoined", (() => {
+            (0, sZ.k)(sZ.e.get("gameState")) && (aZ((ZZ => ZZ + 1)), rZ(!0))
+          })), (0, pZ.useEffect)((() => {
+            fZ || rZ(!1)
+          }), [fZ]);
+          const NZ = "inGame" === ZZ;
+          return {
+            mounted: NZ || fZ && GZ,
+            shown: NZ,
+            key: QZ
+          }
+        }(HZ),
+        jZ = function() {
+          const [, ZZ] = (0, pZ.useState)(0);
+          return (0, pZ.useEffect)((() => {
+            if (void 0 !== GZ.JoinWaitPrewarm) return;
+            let fZ = !0;
+            return GZ.inGameUiLibrariesPromise.then((() => {
+              fZ && ZZ((ZZ => ZZ + 1))
+            }), (() => {})), () => {
+              fZ = !1
+            }
+          }), []), GZ.JoinWaitPrewarm
+        }();
+      return (0, mZ.jsxs)(mZ.Fragment, {
+        children: [(0, sZ.k)(HZ) && void 0 !== jZ && (0, mZ.jsx)(jZ, {}), wZ.mounted && (0, mZ.jsx)(GZ.InGameUi, {
+          shown: wZ.shown
+        }, wZ.key)]
+      })
     }
   },
-  8271: (tt, rt, Bt) => {
-    tt.exports = Bt(8279)()
+  13577: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => qZ,
+      c: () => zZ
+    });
+    var aZ = QZ(459),
+      sZ = QZ(913),
+      GZ = QZ(164),
+      pZ = QZ(1331),
+      yZ = QZ(746),
+      rZ = QZ(2637),
+      NZ = QZ(3146),
+      gZ = QZ(1957),
+      IZ = QZ(1782),
+      CZ = QZ(1428),
+      KZ = QZ(13572),
+      vZ = QZ(1970),
+      uZ = QZ(1994);
+
+    function qZ(ZZ, fZ) {
+      const QZ = !0 === fZ.debugResult.gameRefused,
+        GZ = QZ || fZ.code === aZ.n.REQUEST_TO_MATCHMAKING ? (0, KZ.m)(fZ.message) : null;
+      if (null !== GZ) return JZ(ZZ, ZZ((0, KZ.s)(GZ)), ZZ(KZ.p[GZ])), !0;
+      if (QZ) return async function(ZZ) {
+        const {
+          gameNameWithVariation: fZ,
+          lobbyName: QZ,
+          shownLobbyName: aZ
+        } = rZ.gameBridge.latest("connectedGame"), sZ = "classic" === fZ && (0, yZ.A)(QZ) ? aZ : await (0, NZ.g)(ZZ, fZ, QZ);
+        return "" !== sZ ? ZZ("general:cantJoinGame", {
+          game: sZ
+        }) : ZZ("general:cantJoinThisGame")
+      }(ZZ).then((QZ => {
+        JZ(ZZ, QZ, fZ.message)
+      })), !0;
+      const {
+        joinFailure: pZ
+      } = fZ.debugResult, gZ = "refused" === (null === pZ || void 0 === pZ ? void 0 : pZ.at) ? pZ.code : null;
+      return gZ === sZ.d.reviewLobbyEmpty.code ? (JZ(ZZ, ZZ("general:cantJoinThisGame"), sZ.d.reviewLobbyEmpty.text), !0) : gZ === sZ.d.schematicNotPublished.code ? (async function(ZZ, fZ) {
+        const QZ = hZ(),
+          aZ = await nZ(QZ);
+        if (null === aZ || aZ.gamePublished || !await async function(ZZ) {
+            const fZ = await CZ.userContextManager.getCurrentUserContext();
+            return !fZ.playerHasRank("developer") || fZ.getPlayerName() === ZZ.owner.name
+          }(aZ)) return void JZ(ZZ, ZZ("general:cantJoinThisGame"), fZ);
+        await oZ(ZZ, "rocket-launch", ZZ("studio:gameNotPublishedTitle", {
+          game: aZ.name
+        }), ZZ("studio:publishInStudio"), QZ)
+      }(ZZ, fZ.message), !0) : (gZ === sZ.d.schematicBanned.code || gZ === sZ.d.customGameTakenDown.code) && (nZ(hZ()).then((fZ => {
+        zZ(ZZ, fZ)
+      })), !0)
+    }
+
+    function zZ(ZZ, fZ) {
+      !0 !== (null === fZ || void 0 === fZ ? void 0 : fZ.takenDown) ? JZ(ZZ, ZZ("general:cantJoinThisGame"), sZ.d.customGameTakenDown.text) : oZ(ZZ, "lock", ZZ("studio:gameTakenDownTitle", {
+        game: fZ.name
+      }), ZZ("studio:viewInStudio"), fZ.schematicId)
+    }
+
+    function hZ() {
+      return (0, GZ.v)(rZ.gameBridge.latest("connectedGame").gameNameWithVariation)
+    }
+    async function oZ(ZZ, fZ, QZ, aZ, sZ) {
+      !0 === await IZ.NotificationProvider.showPromptPopup({
+        icon: fZ,
+        title: QZ,
+        confirmText: aZ,
+        cancelText: ZZ("general:cancel")
+      }).getResult() && (0, vZ.navigatePreserveSearch)((0, uZ.v)((0, pZ.c)(sZ), "manage"))
+    }
+    async function nZ(ZZ) {
+      try {
+        return await gZ.c.getGame(await CZ.userContextManager.getCurrentUserContext(), ZZ, !0)
+      } catch (fZ) {
+        return (0, gZ.e)(fZ) || console.error(`Failed to get game ${ZZ}`, fZ), null
+      }
+    }
+
+    function JZ(ZZ, fZ, QZ) {
+      IZ.NotificationProvider.showPromptPopup({
+        icon: "lock",
+        title: fZ,
+        subtitle: QZ,
+        confirmText: ZZ("general:ok"),
+        cancelText: ""
+      })
+    }
   },
-  8287: tt => {
-    tt.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  10645: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => uZ,
+      i: () => vZ,
+      k: () => KZ,
+      m: () => IZ,
+      n: () => CZ
+    });
+    var aZ = QZ(10654),
+      sZ = QZ(459),
+      GZ = QZ(1957),
+      pZ = QZ(128),
+      yZ = QZ(1428),
+      rZ = QZ(10648);
+    const NZ = "~potg",
+      gZ = "~start";
+
+    function IZ(ZZ, fZ) {
+      const {
+        from: QZ,
+        followEntityId: sZ
+      } = fZ, GZ = null !== sZ && aZ.d.test(sZ) ? `~${sZ}` : "";
+      return "start" === QZ ? "" === GZ ? ZZ : `${ZZ}${gZ}${GZ}` : `${ZZ}${NZ}${GZ}`
+    }
+
+    function CZ() {
+      const ZZ = pZ.currentUrl.getSearchParam(pZ.MATCH_REPLAY_PARAM);
+      return null === ZZ ? null : (pZ.currentUrl.removeSearchParam(pZ.MATCH_REPLAY_PARAM), function(ZZ) {
+        const fZ = ZZ.includes(gZ),
+          QZ = fZ ? gZ : NZ,
+          sZ = ZZ.indexOf(QZ),
+          GZ = sZ < 0 ? ZZ : ZZ.slice(0, sZ);
+        if (!(0, aZ.k)(GZ)) return null;
+        if (sZ < 0) return {
+          key: GZ,
+          start: {
+            from: "start",
+            followEntityId: null
+          }
+        };
+        const pZ = ZZ.slice(sZ + QZ.length);
+        return "" === pZ || pZ.startsWith("~") ? {
+          key: GZ,
+          start: {
+            from: fZ ? "start" : "playOfTheGame",
+            followEntityId: aZ.d.test(pZ.slice(1)) ? pZ.slice(1) : null
+          }
+        } : null
+      }(ZZ))
+    }
+
+    function KZ() {
+      return pZ.currentUrl.getSearchParam(pZ.MATCH_REPLAY_PARAM)
+    }
+
+    function vZ(ZZ) {
+      let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KZ();
+      if (null === fZ) return ZZ;
+      const QZ = new URL(ZZ, window.location.origin);
+      return QZ.searchParams.set(pZ.MATCH_REPLAY_PARAM, fZ), QZ.pathname + QZ.search + QZ.hash
+    }
+    async function uZ(ZZ) {
+      (0, rZ.l)(rZ.e.matchDownloading);
+      try {
+        return {
+          bytes: await GZ.c.getMatchReplay(await yZ.userContextManager.getCurrentUserContext(), ZZ),
+          source: {
+            fileName: ZZ.slice(ZZ.lastIndexOf("/") + 1),
+            matchKey: ZZ
+          }
+        }
+      } catch (fZ) {
+        const ZZ = fZ instanceof sZ.e && 435 === fZ.httpCode && (0, aZ.j)(fZ.responseBody) ? rZ.e.matchNotKept : rZ.e.matchDownloadFailed;
+        throw new Error(ZZ.text, {
+          cause: fZ
+        })
+      } finally {
+        (0, rZ.i)(rZ.e.matchDownloading)
+      }
+    }
+  },
+  10648: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => pZ,
+      i: () => NZ,
+      l: () => gZ,
+      n: () => rZ
+    });
+    var aZ = QZ(23);
+    const sZ = 1500,
+      GZ = 1e3,
+      pZ = {
+        recordingStarted: {
+          text: "Started recording",
+          type: "Success"
+        },
+        recordingStopped: {
+          text: "Stopped recording",
+          type: "Success"
+        },
+        recordingSaved: {
+          text: "Recording saved",
+          type: "Success"
+        },
+        clipSaved: {
+          text: "Clip saved",
+          type: "Success"
+        },
+        limitReached: {
+          text: "Your recording reached its size limit, so it was saved.",
+          type: "Warning"
+        },
+        recordingDiscarded: {
+          text: "Your recording stopped and couldn't be saved.",
+          type: "Error"
+        },
+        recordingTurnedOff: {
+          text: "This game turned off recording, so your recording was discarded",
+          type: "Error",
+          timeoutMs: 3e3
+        },
+        recordingFailed: {
+          text: "Your recording couldn't be saved, so try again.",
+          type: "Error"
+        },
+        clipFailed: {
+          text: "Your clip couldn't be saved, so try again.",
+          type: "Error"
+        },
+        clipEmpty: {
+          text: "Clip buffer is empty",
+          type: "Error"
+        },
+        clippingNotOn: {
+          text: "Clipping is not enabled",
+          type: "Error"
+        },
+        disallowed: {
+          text: "Recording is turned off in this game",
+          type: "Error"
+        },
+        closeViewerFirst: {
+          text: "Close Replay Mode to start recording",
+          type: "Error"
+        },
+        appCantSave: {
+          text: "Saving replays and videos isn't in the app yet, so use bloxd.io in a browser.",
+          type: "Error",
+          timeoutMs: 3e3
+        },
+        saveBusy: {
+          text: "Wait for the last save to finish, then try again.",
+          type: "Error"
+        },
+        saveClosed: {
+          text: "The replay closed or changed before it was saved, so save it again.",
+          type: "Error"
+        },
+        cantOpen: {
+          text: "This replay can't be opened, so try a different file.",
+          type: "Error"
+        },
+        replayTooOld: {
+          text: "This replay was made with an older version of Bloxd and can't be opened.",
+          type: "Error"
+        },
+        replayNotKept: {
+          text: "Bloxd updated as your replay opened, so open it again.",
+          type: "Error"
+        },
+        matchDownloading: {
+          text: "Loading the match's replay",
+          type: "Success",
+          timeoutMs: 12e4
+        },
+        matchNotKept: {
+          text: "This match's replay is no longer kept.",
+          type: "Error"
+        },
+        matchDownloadFailed: {
+          text: "The match's replay didn't load, so try again shortly.",
+          type: "Error"
+        },
+        cropFailed: {
+          text: "The crop didn't work, so try again.",
+          type: "Error"
+        },
+        cropBusy: {
+          text: "Wait for the crop to finish, then try again.",
+          type: "Error"
+        },
+        viewerLoadFailed: {
+          text: "The replay viewer didn't load, so try again.",
+          type: "Error"
+        },
+        coreStopped: {
+          text: "Reload the page to watch another replay.",
+          type: "Error"
+        }
+      },
+      yZ = new Set(Object.values(pZ).filter((ZZ => "Error" === ZZ.type)).map((ZZ => ZZ.text)));
+
+    function rZ(ZZ) {
+      return ZZ instanceof Error && yZ.has(ZZ.message) ? ZZ.message : void 0
+    }
+
+    function NZ(ZZ) {
+      aZ.l.jI("hideBottomMessage", ZZ.text)
+    }
+
+    function gZ(ZZ) {
+      var fZ;
+      const QZ = null !== (fZ = ZZ.timeoutMs) && void 0 !== fZ ? fZ : "Error" === ZZ.type ? sZ : GZ;
+      aZ.l.jI("showBottomMessage", {
+        message: ZZ.text,
+        timeoutLength: QZ,
+        type: ZZ.type
+      })
+    }
+  },
+  13613: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => rZ,
+      d: () => pZ,
+      g: () => yZ,
+      k: () => GZ
+    });
+    let aZ = Promise.resolve(),
+      sZ = !1;
+
+    function GZ(ZZ) {
+      aZ = ZZ, sZ = !1;
+      const fZ = () => {
+        aZ === ZZ && (sZ = !1)
+      };
+      ZZ.then(fZ, fZ)
+    }
+
+    function pZ() {
+      return aZ
+    }
+
+    function yZ() {
+      sZ = !0
+    }
+
+    function rZ() {
+      return sZ
+    }
+  },
+  13572: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => GZ,
+      d: () => rZ,
+      g: () => pZ,
+      i: () => gZ,
+      m: () => IZ,
+      p: () => KZ,
+      s: () => CZ
+    });
+    var aZ = QZ(913),
+      sZ = QZ(8518);
+
+    function GZ(ZZ) {
+      return pZ(ZZ) === aZ.d.gameOrPluginOnPlayerAuthRejected.code
+    }
+
+    function pZ(ZZ) {
+      return "object" === typeof ZZ && null !== ZZ ? ZZ.code : void 0
+    }
+    const yZ = new Set([aZ.d.failedConnectionArgs.code, aZ.d.failedConnectionArgs2.code, aZ.d.failedConnectionArgs4.code, aZ.d.failedConnectionArgs5.code]);
+
+    function rZ(ZZ) {
+      return "refused" === (null === ZZ || void 0 === ZZ ? void 0 : ZZ.at) && yZ.has(ZZ.code)
+    }
+    let NZ = 0;
+
+    function gZ() {
+      return NZ++, 1 === NZ ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
+    }
+
+    function IZ(ZZ) {
+      var fZ;
+      return null !== (fZ = Object.keys(sZ.d).find((fZ => sZ.d[fZ] === ZZ))) && void 0 !== fZ ? fZ : null
+    }
+
+    function CZ(ZZ) {
+      return "notWhitelisted" === ZZ ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const KZ = {
+      private: "customLobby:cantJoinPrivate",
+      notWhitelisted: "customLobby:cantJoinNotWhitelisted",
+      banned: "customLobby:cantJoinBanned",
+      adminLocked: "customLobby:cantJoinAdminLocked"
+    }
+  },
+  13622: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => pZ
+    });
+    var aZ = QZ(20),
+      sZ = QZ(1158),
+      GZ = QZ(116);
+
+    function pZ() {
+      const ZZ = aZ.e.get("clientEscMenuOptions");
+      return aZ.e.get("isTouchScreen") || (0, GZ.isMobile)() ? (0, sZ.r)(ZZ) : ZZ.mouseSensitivity
+    }
+  },
+  13564: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => NZ,
+      d: () => rZ
+    });
+    var aZ = QZ(167);
+
+    function sZ(ZZ) {
+      if (!ZZ.startsWith("{")) return ZZ;
+      let fZ;
+      try {
+        fZ = JSON.parse(ZZ)
+      } catch {
+        return ZZ
+      }
+      return function(ZZ) {
+        if (null === (0, aZ.zd)(ZZ)) return !1;
+        const {
+          params: fZ
+        } = ZZ;
+        return void 0 === fZ || "object" === typeof fZ && null !== fZ && Object.values(fZ).every((ZZ => "string" === typeof ZZ))
+      }(fZ) ? fZ : ZZ
+    }
+    var GZ = QZ(1509),
+      pZ = QZ(1559);
+
+    function yZ(ZZ) {
+      return (0, GZ.C)(pZ.f.get().getCurrentLanguageCode(), ZZ.translationKey, ZZ.params)
+    }
+
+    function rZ(ZZ) {
+      const fZ = sZ(ZZ);
+      return "string" === typeof fZ ? fZ : yZ(fZ)
+    }
+
+    function NZ(ZZ) {
+      const fZ = sZ(ZZ);
+      return "string" === typeof fZ ? fZ : yZ({
+        translationKey: "moderation:kicked",
+        params: {
+          reason: yZ(fZ)
+        }
+      })
+    }
+  },
+  10654: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => gZ,
+      f: () => pZ,
+      j: () => sZ,
+      k: () => CZ
+    });
+    const aZ = {
+      reason: "matchNotKept"
+    };
+
+    function sZ(ZZ) {
+      return "object" === typeof ZZ && null !== ZZ && ZZ.reason === aZ.reason
+    }
+    const GZ = "replays/m/",
+      pZ = 7776e6,
+      yZ = "A-Za-z0-9_",
+      rZ = new RegExp(`^${GZ.replace(/\//g,"\\/")}\\d{8}\\/[${yZ}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+
+    function NZ(ZZ) {
+      return "string" === typeof ZZ && rZ.test(ZZ)
+    }
+    const gZ = /^[0-9A-Za-z_-]{1,24}$/;
+    const IZ = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
+    new RegExp(`(${rZ.source})|(${IZ.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
+
+    function CZ(ZZ) {
+      return NZ(ZZ) || function(ZZ) {
+        return "string" === typeof ZZ && IZ.test(ZZ)
+      }(ZZ)
+    }
+  },
+  8518: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      B: () => NZ,
+      d: () => pZ,
+      e: () => sZ,
+      g: () => IZ,
+      i: () => CZ,
+      j: () => qZ,
+      m: () => rZ,
+      n: () => aZ,
+      p: () => KZ,
+      q: () => vZ,
+      s: () => uZ,
+      w: () => GZ,
+      x: () => yZ
+    });
+    const aZ = ["public", "unlisted", "private"],
+      sZ = {
+        public: "Public",
+        unlisted: "Unlisted",
+        private: "Private"
+      },
+      GZ = 20,
+      pZ = {
+        adminLocked: "Lobby was locked by a Bloxd admin.",
+        banned: "Banned from lobby.",
+        private: "Lobby was locked by owner.",
+        notWhitelisted: "Only players on this world's whitelist can join."
+      },
+      yZ = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
+      rZ = ["default", "customSchematic"],
+      NZ = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
+      gZ = ["survival", "peaceful", "creative"],
+      IZ = ["default", "flat", "twoDimensions", "skyGrid"],
+      CZ = ["dayNight", "fallDamage", "survivalGuns"],
+      KZ = {
+        defaultGamemode: "survival",
+        mapType: "default",
+        plugins: {
+          dayNight: !0,
+          fallDamage: !1,
+          survivalGuns: !1
+        }
+      };
+
+    function vZ(ZZ) {
+      return gZ.includes(ZZ)
+    }
+
+    function uZ(ZZ) {
+      return IZ.includes(ZZ)
+    }
+    const qZ = ["global", "perLobby", "none"]
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

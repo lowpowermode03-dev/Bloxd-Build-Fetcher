@@ -1,121 +1,121 @@
 export const id = 345;
 export const ids = [345];
 export const modules = {
-  44005: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => Yt,
-      e: () => Lt,
-      f: () => gt
+  44481: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => rZ,
+      g: () => yZ,
+      i: () => pZ
     });
-    var kt = Bt(44007),
-      St = Bt(8087),
-      Nt = Bt(44012);
+    var aZ = QZ(44488),
+      sZ = QZ(8383),
+      GZ = QZ(44497);
 
-    function gt(tt) {
-      return tt.payloadKind === St.oc.Msgpack ? (0, kt.c)(tt.payload) : void 0
+    function pZ(ZZ) {
+      return ZZ.payloadKind === sZ.Rc.Msgpack ? (0, aZ.d)(ZZ.payload) : void 0
     }
 
-    function Lt(tt, rt) {
-      if (rt.payloadKind === St.oc.Bytes || rt.payloadKind === St.oc.MsgpackBin) return (0, Nt.d)(tt, rt.payload)
+    function yZ(ZZ, fZ) {
+      if (fZ.payloadKind === sZ.Rc.Bytes || fZ.payloadKind === sZ.Rc.MsgpackBin) return (0, GZ.b)(ZZ, fZ.payload)
     }
 
-    function Yt(tt) {
-      return null !== tt && "object" === typeof tt
+    function rZ(ZZ) {
+      return null !== ZZ && "object" === typeof ZZ
     }
   },
-  44019: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => xt,
-      c: () => nt,
-      e: () => Ut,
-      h: () => dt,
-      i: () => Wt
+  44501: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => IZ,
+      g: () => CZ,
+      k: () => KZ,
+      n: () => gZ,
+      o: () => qZ
     });
-    var kt = Bt(8087),
-      St = Bt(41927);
-    const Nt = new Map,
-      gt = new Set,
-      Lt = new Set;
-    let Yt = 0,
-      Dt = 0;
+    var aZ = QZ(8383),
+      sZ = QZ(42407);
+    const GZ = new Map,
+      pZ = new Set,
+      yZ = new Set;
+    let rZ = 0,
+      NZ = 0;
 
-    function dt(tt, rt) {
-      let Bt = Nt.get(tt);
-      return Bt || (Bt = new Set, Nt.set(tt, Bt)), Bt.add(rt), () => {
-        Bt.delete(rt)
+    function gZ(ZZ, fZ) {
+      let QZ = GZ.get(ZZ);
+      return QZ || (QZ = new Set, GZ.set(ZZ, QZ)), QZ.add(fZ), () => {
+        QZ.delete(fZ)
       }
     }
 
-    function xt() {
-      return 0 !== Yt
+    function IZ() {
+      return 0 !== rZ
     }
 
-    function nt(tt) {
-      return gt.add(tt), () => {
-        gt.delete(tt)
+    function CZ(ZZ) {
+      return pZ.add(ZZ), () => {
+        pZ.delete(ZZ)
       }
     }
 
-    function Ut(tt) {
-      return Lt.add(tt), () => {
-        Lt.delete(tt)
+    function KZ(ZZ) {
+      return yZ.add(ZZ), () => {
+        yZ.delete(ZZ)
       }
     }
-    const Mt = "A raw message listener threw";
+    const vZ = "A raw message listener threw";
 
-    function it(tt) {
-      let rt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : gt;
-      for (const kt of rt) try {
-        kt()
-      } catch (Bt) {
-        tt ? (0, St.j)(Bt, Mt) : console.error(Mt, Bt)
+    function uZ(ZZ) {
+      let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pZ;
+      for (const aZ of fZ) try {
+        aZ()
+      } catch (QZ) {
+        ZZ ? (0, sZ.p)(QZ, vZ) : console.error(vZ, QZ)
       }
     }
-    const Wt = {
-      fire: function(tt) {
-        if ("connection" === tt.type) {
-          const rt = tt.phase === kt.O.Activated && tt.conn !== Yt && tt.conn > Dt,
-            Bt = (tt.phase === kt.O.Left || tt.phase === kt.O.Closed) && tt.conn === Yt;
-          return void(rt || Bt ? (Yt = rt ? tt.conn : 0, it(!0)) : tt.phase === kt.O.Resumed && 0 !== Yt && tt.conn > Dt && (Yt = tt.conn, it(!0, Lt)))
+    const qZ = {
+      fire: function(ZZ) {
+        if ("connection" === ZZ.type) {
+          const fZ = ZZ.phase === aZ.X.Activated && ZZ.conn !== rZ && ZZ.conn > NZ,
+            QZ = (ZZ.phase === aZ.X.Left || ZZ.phase === aZ.X.Closed) && ZZ.conn === rZ;
+          return void(fZ || QZ ? (rZ = fZ ? ZZ.conn : 0, uZ(!0)) : ZZ.phase === aZ.X.Resumed && 0 !== rZ && ZZ.conn > NZ && (rZ = ZZ.conn, uZ(!0, yZ)))
         }
-        const rt = Nt.get(tt.Lx);
-        if (rt && tt.conn === Yt && 0 !== Yt)
-          for (const kt of rt) try {
-            kt(tt)
-          } catch (Bt) {
-            (0, St.j)(Bt, Mt)
+        const fZ = GZ.get(ZZ.hg);
+        if (fZ && ZZ.conn === rZ && 0 !== rZ)
+          for (const aZ of fZ) try {
+            aZ(ZZ)
+          } catch (QZ) {
+            (0, sZ.p)(QZ, vZ)
           }
       },
-      close: function(tt) {
-        Dt = Math.max(Dt, tt, Yt), 0 !== Yt && (Yt = 0, it(!1))
+      close: function(ZZ) {
+        NZ = Math.max(NZ, ZZ, rZ), 0 !== rZ && (rZ = 0, uZ(!1))
       }
     }
   },
-  44007: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => St,
-      d: () => dt
+  44488: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => sZ,
+      h: () => gZ
     });
-    const kt = new TextDecoder;
+    const aZ = new TextDecoder;
 
-    function St(tt) {
-      const rt = new Nt(tt),
-        Bt = rt.value();
-      if (rt.at !== tt.length) throw new Error(`msgpack: ${tt.length-rt.at} bytes after the value`);
-      return Bt
+    function sZ(ZZ) {
+      const fZ = new GZ(ZZ),
+        QZ = fZ.value();
+      if (fZ.at !== ZZ.length) throw new Error(`msgpack: ${ZZ.length-fZ.at} bytes after the value`);
+      return QZ
     }
-    class Nt {
-      constructor(tt) {
-        this.bytes = tt, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(tt.buffer, tt.byteOffset, tt.byteLength)
+    class GZ {
+      constructor(ZZ) {
+        this.bytes = ZZ, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(ZZ.buffer, ZZ.byteOffset, ZZ.byteLength)
       }
       value() {
-        const tt = this.u8();
-        if (tt <= 127) return tt;
-        if (tt >= 224) return tt - 256;
-        if (tt >= 128 && tt <= 143) return this.map(15 & tt);
-        if (tt >= 144 && tt <= 159) return this.array(15 & tt);
-        if (tt >= 160 && tt <= 191) return this.str(31 & tt);
-        switch (tt) {
+        const ZZ = this.u8();
+        if (ZZ <= 127) return ZZ;
+        if (ZZ >= 224) return ZZ - 256;
+        if (ZZ >= 128 && ZZ <= 143) return this.map(15 & ZZ);
+        if (ZZ >= 144 && ZZ <= 159) return this.array(15 & ZZ);
+        if (ZZ >= 160 && ZZ <= 191) return this.str(31 & ZZ);
+        switch (ZZ) {
           case 192:
             return null;
           case 194:
@@ -179,13 +179,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${tt.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${ZZ.toString(16)} at ${this.at-1}`)
         }
       }
-      take(tt) {
-        const rt = this.at;
-        if (rt + tt > this.bytes.length) throw new Error(`msgpack: ${tt} bytes past the end at ${rt}`);
-        return this.at = rt + tt, rt
+      take(ZZ) {
+        const fZ = this.at;
+        if (fZ + ZZ > this.bytes.length) throw new Error(`msgpack: ${ZZ} bytes past the end at ${fZ}`);
+        return this.at = fZ + ZZ, fZ
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -196,932 +196,932 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(tt) {
-        const rt = this.take(8);
-        return tt ? this.view.getBigInt64(rt, !1) : this.view.getBigUint64(rt, !1)
+      int64(ZZ) {
+        const fZ = this.take(8);
+        return ZZ ? this.view.getBigInt64(fZ, !1) : this.view.getBigUint64(fZ, !1)
       }
-      str(tt) {
-        const rt = this.take(tt),
-          Bt = this.bytes;
-        if (tt < 16) {
-          let St = "";
-          for (let Nt = rt; Nt < rt + tt; Nt++) {
-            const gt = Bt[Nt];
-            if (gt >= 128) return kt.decode(Bt.subarray(rt, rt + tt));
-            St += String.fromCharCode(gt)
+      str(ZZ) {
+        const fZ = this.take(ZZ),
+          QZ = this.bytes;
+        if (ZZ < 16) {
+          let sZ = "";
+          for (let GZ = fZ; GZ < fZ + ZZ; GZ++) {
+            const pZ = QZ[GZ];
+            if (pZ >= 128) return aZ.decode(QZ.subarray(fZ, fZ + ZZ));
+            sZ += String.fromCharCode(pZ)
           }
-          return St
+          return sZ
         }
-        return kt.decode(Bt.subarray(rt, rt + tt))
+        return aZ.decode(QZ.subarray(fZ, fZ + ZZ))
       }
-      bin(tt) {
-        const rt = this.take(tt);
-        return this.bytes.subarray(rt, rt + tt)
+      bin(ZZ) {
+        const fZ = this.take(ZZ);
+        return this.bytes.subarray(fZ, fZ + ZZ)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(tt) {
+      array(ZZ) {
         this.enter();
-        const rt = [];
-        for (let Bt = 0; Bt < tt; Bt++) rt.push(this.value());
-        return this.depth--, rt
+        const fZ = [];
+        for (let QZ = 0; QZ < ZZ; QZ++) fZ.push(this.value());
+        return this.depth--, fZ
       }
-      map(tt) {
+      map(ZZ) {
         this.enter();
-        const rt = {};
-        for (let Bt = 0; Bt < tt; Bt++) {
-          const tt = this.value(),
-            Bt = this.value();
-          rt["__proto__" === tt ? "__proto_" : String(tt)] = Bt
+        const fZ = {};
+        for (let QZ = 0; QZ < ZZ; QZ++) {
+          const ZZ = this.value(),
+            QZ = this.value();
+          fZ["__proto__" === ZZ ? "__proto_" : String(ZZ)] = QZ
         }
-        return this.depth--, rt
+        return this.depth--, fZ
       }
-      ext(tt) {
-        const rt = this.view.getInt8(this.take(1)),
-          Bt = this.take(tt);
-        if (0 !== rt) {
-          if (-1 === rt) {
-            if (1 === tt) return new Date(NaN);
-            if (4 === tt) return new Date(1e3 * this.view.getUint32(Bt, !1));
-            if (8 === tt) {
-              const tt = this.view.getUint32(Bt, !1),
-                rt = tt >>> 2,
-                kt = 4294967296 * (3 & tt) + this.view.getUint32(Bt + 4, !1);
-              return new Date(1e3 * kt + rt / 1e6)
+      ext(ZZ) {
+        const fZ = this.view.getInt8(this.take(1)),
+          QZ = this.take(ZZ);
+        if (0 !== fZ) {
+          if (-1 === fZ) {
+            if (1 === ZZ) return new Date(NaN);
+            if (4 === ZZ) return new Date(1e3 * this.view.getUint32(QZ, !1));
+            if (8 === ZZ) {
+              const ZZ = this.view.getUint32(QZ, !1),
+                fZ = ZZ >>> 2,
+                aZ = 4294967296 * (3 & ZZ) + this.view.getUint32(QZ + 4, !1);
+              return new Date(1e3 * aZ + fZ / 1e6)
             }
-            if (12 === tt) {
-              const tt = this.view.getUint32(Bt, !1),
-                rt = 4294967296 * this.view.getInt32(Bt + 4, !1) + this.view.getUint32(Bt + 8, !1);
-              return new Date(1e3 * rt + tt / 1e6)
+            if (12 === ZZ) {
+              const ZZ = this.view.getUint32(QZ, !1),
+                fZ = 4294967296 * this.view.getInt32(QZ + 4, !1) + this.view.getUint32(QZ + 8, !1);
+              return new Date(1e3 * fZ + ZZ / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${rt} of ${tt} bytes`)
+          throw new Error(`msgpack: ext type ${fZ} of ${ZZ} bytes`)
         }
       }
     }
-    const gt = new TextEncoder,
-      Lt = -(2n ** 63n),
-      Yt = 2n ** 63n - 1n,
-      Dt = 2n ** 64n - 1n;
+    const pZ = new TextEncoder,
+      yZ = -(2n ** 63n),
+      rZ = 2n ** 63n - 1n,
+      NZ = 2n ** 64n - 1n;
 
-    function dt(tt) {
-      const rt = new xt;
-      return rt.value(tt, 0), rt.bytes()
+    function gZ(ZZ) {
+      const fZ = new IZ;
+      return fZ.value(ZZ, 0), fZ.bytes()
     }
-    class xt {
+    class IZ {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(tt, rt) {
-        if (rt > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof tt) {
+      value(ZZ, fZ) {
+        if (fZ > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof ZZ) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(tt ? 195 : 194);
+            return void this.u8(ZZ ? 195 : 194);
           case "number":
-            return void this.number(tt);
+            return void this.number(ZZ);
           case "bigint":
-            return void this.bigint(tt);
+            return void this.bigint(ZZ);
           case "string":
-            return void this.string(tt);
+            return void this.string(ZZ);
           case "object":
-            if (null === tt) this.u8(192);
-            else if (tt instanceof Uint8Array) this.head(tt.length, 196, -1, 197, 198), this.room(tt.length), this.buf.set(tt, this.at), this.at += tt.length;
-            else if (Array.isArray(tt)) {
-              this.head(tt.length, 220, 144, 220, 221);
-              for (const Bt of tt) this.value(Bt, rt + 1)
+            if (null === ZZ) this.u8(192);
+            else if (ZZ instanceof Uint8Array) this.head(ZZ.length, 196, -1, 197, 198), this.room(ZZ.length), this.buf.set(ZZ, this.at), this.at += ZZ.length;
+            else if (Array.isArray(ZZ)) {
+              this.head(ZZ.length, 220, 144, 220, 221);
+              for (const QZ of ZZ) this.value(QZ, fZ + 1)
             } else {
-              var Bt, kt;
-              if (Object.getPrototypeOf(tt) !== Object.prototype && null !== Object.getPrototypeOf(tt)) throw new Error(`msgpack: can't encode a ${null!==(Bt=null===(kt=tt.constructor)||void 0===kt?void 0:kt.name)&&void 0!==Bt?Bt:"object"}`);
+              var QZ, aZ;
+              if (Object.getPrototypeOf(ZZ) !== Object.prototype && null !== Object.getPrototypeOf(ZZ)) throw new Error(`msgpack: can't encode a ${null!==(QZ=null===(aZ=ZZ.constructor)||void 0===aZ?void 0:aZ.name)&&void 0!==QZ?QZ:"object"}`);
               {
-                const Bt = Object.keys(tt);
-                this.head(Bt.length, 222, 128, 222, 223);
-                for (const kt of Bt) this.string(kt), this.value(tt[kt], rt + 1)
+                const QZ = Object.keys(ZZ);
+                this.head(QZ.length, 222, 128, 222, 223);
+                for (const aZ of QZ) this.string(aZ), this.value(ZZ[aZ], fZ + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof tt)
+            throw new Error("msgpack: can't encode a " + typeof ZZ)
         }
       }
-      number(tt) {
-        Number.isInteger(tt) && tt >= -2147483648 && tt <= 4294967295 ? tt >= 0 ? tt < 128 ? this.u8(tt) : tt < 256 ? (this.u8(204), this.u8(tt)) : tt < 65536 ? (this.u8(205), this.u16(tt)) : (this.u8(206), this.u32(tt)) : tt >= -32 ? this.u8(tt + 256) : tt >= -128 ? (this.u8(208), this.u8(tt + 256)) : tt >= -32768 ? (this.u8(209), this.u16(tt + 65536)) : (this.u8(210), this.u32(tt >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, tt, !1), this.at += 8)
+      number(ZZ) {
+        Number.isInteger(ZZ) && ZZ >= -2147483648 && ZZ <= 4294967295 ? ZZ >= 0 ? ZZ < 128 ? this.u8(ZZ) : ZZ < 256 ? (this.u8(204), this.u8(ZZ)) : ZZ < 65536 ? (this.u8(205), this.u16(ZZ)) : (this.u8(206), this.u32(ZZ)) : ZZ >= -32 ? this.u8(ZZ + 256) : ZZ >= -128 ? (this.u8(208), this.u8(ZZ + 256)) : ZZ >= -32768 ? (this.u8(209), this.u16(ZZ + 65536)) : (this.u8(210), this.u32(ZZ >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, ZZ, !1), this.at += 8)
       }
-      bigint(tt) {
-        const rt = tt >= Lt && tt <= Yt;
-        if (!rt && (tt < 0n || tt > Dt)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(rt ? 211 : 207), this.room(8), rt ? this.view.setBigInt64(this.at, tt, !1) : this.view.setBigUint64(this.at, tt, !1), this.at += 8
+      bigint(ZZ) {
+        const fZ = ZZ >= yZ && ZZ <= rZ;
+        if (!fZ && (ZZ < 0n || ZZ > NZ)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(fZ ? 211 : 207), this.room(8), fZ ? this.view.setBigInt64(this.at, ZZ, !1) : this.view.setBigUint64(this.at, ZZ, !1), this.at += 8
       }
-      string(tt) {
-        const rt = gt.encode(tt);
-        this.head(rt.length, 217, 160, 218, 219), this.room(rt.length), this.buf.set(rt, this.at), this.at += rt.length
+      string(ZZ) {
+        const fZ = pZ.encode(ZZ);
+        this.head(fZ.length, 217, 160, 218, 219), this.room(fZ.length), this.buf.set(fZ, this.at), this.at += fZ.length
       }
-      head(tt, rt, Bt, kt, St) {
-        Bt >= 0 && tt < (160 === Bt ? 32 : 16) ? this.u8(Bt | tt) : rt !== kt && tt < 256 ? (this.u8(rt), this.u8(tt)) : tt < 65536 ? (this.u8(kt), this.u16(tt)) : (this.u8(St), this.u32(tt))
+      head(ZZ, fZ, QZ, aZ, sZ) {
+        QZ >= 0 && ZZ < (160 === QZ ? 32 : 16) ? this.u8(QZ | ZZ) : fZ !== aZ && ZZ < 256 ? (this.u8(fZ), this.u8(ZZ)) : ZZ < 65536 ? (this.u8(aZ), this.u16(ZZ)) : (this.u8(sZ), this.u32(ZZ))
       }
-      room(tt) {
-        if (this.at + tt <= this.buf.length) return;
-        let rt = 2 * this.buf.length;
-        for (; rt < this.at + tt;) rt *= 2;
-        const Bt = new Uint8Array(rt);
-        Bt.set(this.buf.subarray(0, this.at)), this.buf = Bt, this.view = new DataView(Bt.buffer)
+      room(ZZ) {
+        if (this.at + ZZ <= this.buf.length) return;
+        let fZ = 2 * this.buf.length;
+        for (; fZ < this.at + ZZ;) fZ *= 2;
+        const QZ = new Uint8Array(fZ);
+        QZ.set(this.buf.subarray(0, this.at)), this.buf = QZ, this.view = new DataView(QZ.buffer)
       }
-      u8(tt) {
-        this.room(1), this.buf[this.at++] = tt
+      u8(ZZ) {
+        this.room(1), this.buf[this.at++] = ZZ
       }
-      u16(tt) {
-        this.room(2), this.view.setUint16(this.at, tt, !1), this.at += 2
+      u16(ZZ) {
+        this.room(2), this.view.setUint16(this.at, ZZ, !1), this.at += 2
       }
-      u32(tt) {
-        this.room(4), this.view.setUint32(this.at, tt, !1), this.at += 4
+      u32(ZZ) {
+        this.room(4), this.view.setUint32(this.at, ZZ, !1), this.at += 4
       }
     }
   },
-  44012: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => gt
+  44497: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => pZ
     });
-    var kt = Bt(44e3);
-    const St = new TextDecoder("utf-8", {
+    var aZ = QZ(44476);
+    const sZ = new TextDecoder("utf-8", {
       ignoreBOM: !0
     });
-    class Nt {
-      constructor(tt) {
-        this.buf = tt, this.at = 0, this.view = null
+    class GZ {
+      constructor(ZZ) {
+        this.buf = ZZ, this.at = 0, this.view = null
       }
       bool() {
         return 0 !== this.u8()
       }
       long() {
-        let tt = this.u8(),
-          rt = 127 & tt,
-          Bt = 128;
-        for (; 128 & tt;) {
-          if (Bt > 2 ** 63) throw new RangeError("avro: varint too long");
-          tt = this.u8(), rt += (127 & tt) * Bt, Bt *= 128
+        let ZZ = this.u8(),
+          fZ = 127 & ZZ,
+          QZ = 128;
+        for (; 128 & ZZ;) {
+          if (QZ > 2 ** 63) throw new RangeError("avro: varint too long");
+          ZZ = this.u8(), fZ += (127 & ZZ) * QZ, QZ *= 128
         }
-        return rt % 2 === 1 ? -(rt + 1) / 2 : rt / 2
+        return fZ % 2 === 1 ? -(fZ + 1) / 2 : fZ / 2
       }
       float() {
-        const tt = this.take(4);
-        return this.floats().getFloat32(tt, !0)
+        const ZZ = this.take(4);
+        return this.floats().getFloat32(ZZ, !0)
       }
       double() {
-        const tt = this.take(8);
-        return this.floats().getFloat64(tt, !0)
+        const ZZ = this.take(8);
+        return this.floats().getFloat64(ZZ, !0)
       }
       str() {
-        const tt = this.size(),
-          rt = this.take(tt),
-          Bt = rt + tt;
-        if (tt <= 32) {
-          let tt = "";
-          for (let kt = rt; kt < Bt; kt++) {
-            const Nt = this.buf[kt];
-            if (Nt >= 128) return St.decode(this.buf.subarray(rt, Bt));
-            tt += String.fromCharCode(Nt)
+        const ZZ = this.size(),
+          fZ = this.take(ZZ),
+          QZ = fZ + ZZ;
+        if (ZZ <= 32) {
+          let ZZ = "";
+          for (let aZ = fZ; aZ < QZ; aZ++) {
+            const GZ = this.buf[aZ];
+            if (GZ >= 128) return sZ.decode(this.buf.subarray(fZ, QZ));
+            ZZ += String.fromCharCode(GZ)
           }
-          return tt
+          return ZZ
         }
-        return St.decode(this.buf.subarray(rt, Bt))
+        return sZ.decode(this.buf.subarray(fZ, QZ))
       }
       bytes() {
         return this.fixed(this.size())
       }
-      fixed(tt) {
-        const rt = this.take(tt);
-        return this.buf.slice(rt, rt + tt)
+      fixed(ZZ) {
+        const fZ = this.take(ZZ);
+        return this.buf.slice(fZ, fZ + ZZ)
       }
-      index(tt) {
-        const rt = this.long();
-        if (!(rt >= 0 && rt < tt)) throw new RangeError(`avro: index ${rt} of ${tt}`);
-        return rt
+      index(ZZ) {
+        const fZ = this.long();
+        if (!(fZ >= 0 && fZ < ZZ)) throw new RangeError(`avro: index ${fZ} of ${ZZ}`);
+        return fZ
       }
-      Jx(tt) {
-        const rt = [];
-        for (let Bt = this.long(); 0 !== Bt; Bt = this.long()) {
-          Bt = this.block(Bt);
-          for (let kt = 0; kt < Bt; kt++) rt.push(tt(this))
+      aC(ZZ) {
+        const fZ = [];
+        for (let QZ = this.long(); 0 !== QZ; QZ = this.long()) {
+          QZ = this.block(QZ);
+          for (let aZ = 0; aZ < QZ; aZ++) fZ.push(ZZ(this))
         }
-        return rt
+        return fZ
       }
-      map(tt) {
-        const rt = {};
-        for (let Bt = this.long(); 0 !== Bt; Bt = this.long()) {
-          Bt = this.block(Bt);
-          for (let kt = 0; kt < Bt; kt++) {
-            rt[this.str()] = tt(this)
+      map(ZZ) {
+        const fZ = {};
+        for (let QZ = this.long(); 0 !== QZ; QZ = this.long()) {
+          QZ = this.block(QZ);
+          for (let aZ = 0; aZ < QZ; aZ++) {
+            fZ[this.str()] = ZZ(this)
           }
         }
-        return rt
+        return fZ
       }
       end() {
         if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
       }
-      block(tt) {
-        let rt = tt;
-        if (rt < 0 && (rt = -rt, this.long()), rt > this.buf.length - this.at) throw new RangeError(`avro: block of ${rt} items in ${this.buf.length-this.at} bytes`);
-        return rt
+      block(ZZ) {
+        let fZ = ZZ;
+        if (fZ < 0 && (fZ = -fZ, this.long()), fZ > this.buf.length - this.at) throw new RangeError(`avro: block of ${fZ} items in ${this.buf.length-this.at} bytes`);
+        return fZ
       }
       floats() {
         return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
       }
       size() {
-        const tt = this.long();
-        if (tt < 0) throw new RangeError(`avro: length ${tt}`);
-        return tt
+        const ZZ = this.long();
+        if (ZZ < 0) throw new RangeError(`avro: length ${ZZ}`);
+        return ZZ
       }
       u8() {
-        const tt = this.buf[this.at];
-        if (void 0 === tt) throw new RangeError("avro: truncated");
-        return this.at++, tt
+        const ZZ = this.buf[this.at];
+        if (void 0 === ZZ) throw new RangeError("avro: truncated");
+        return this.at++, ZZ
       }
-      take(tt) {
-        const rt = this.at;
-        if (tt > this.buf.length - rt) throw new RangeError("avro: truncated");
-        return this.at = rt + tt, rt
+      take(ZZ) {
+        const fZ = this.at;
+        if (ZZ > this.buf.length - fZ) throw new RangeError("avro: truncated");
+        return this.at = fZ + ZZ, fZ
       }
     }
 
-    function gt(tt, rt) {
-      const Bt = new Nt(rt),
-        St = (0, kt.ub)(tt, Bt);
-      return Bt.end(), St
+    function pZ(ZZ, fZ) {
+      const QZ = new GZ(fZ),
+        sZ = (0, aZ.mb)(ZZ, QZ);
+      return QZ.end(), sZ
     }
   },
-  44e3: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      A: () => nt,
-      E: () => Dt,
-      F: () => gt,
-      H: () => ct,
-      K: () => St,
-      L: () => Lt,
-      P: () => Ut,
-      T: () => jt,
-      X: () => Ot,
-      _: () => wt,
-      bb: () => dt,
-      cb: () => xt,
-      e: () => Qt,
-      eb: () => Pt,
-      fb: () => Mt,
-      i: () => Wt,
-      jb: () => Zt,
-      m: () => ft,
-      nb: () => it,
-      q: () => Kt,
-      qb: () => Yt,
-      r: () => ht,
-      s: () => kt,
-      ub: () => bt,
-      w: () => Nt,
-      x: () => Xt
+  44476: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      A: () => LZ,
+      D: () => sZ,
+      F: () => yZ,
+      J: () => KZ,
+      L: () => WZ,
+      P: () => AZ,
+      S: () => cZ,
+      T: () => gZ,
+      X: () => IZ,
+      Z: () => SZ,
+      ab: () => vZ,
+      b: () => JZ,
+      c: () => qZ,
+      d: () => zZ,
+      eb: () => oZ,
+      fb: () => uZ,
+      g: () => hZ,
+      i: () => bZ,
+      jb: () => rZ,
+      m: () => aZ,
+      mb: () => eZ,
+      n: () => GZ,
+      r: () => nZ,
+      t: () => CZ,
+      w: () => NZ,
+      z: () => pZ
     });
-    const kt = 2,
-      St = 12,
-      Nt = 27,
-      gt = 40,
-      Lt = 52,
-      Yt = 59,
-      Dt = 63,
-      dt = 83,
-      xt = 84,
-      nt = 89,
-      Ut = 91,
-      Mt = 93,
-      it = 94,
-      Wt = 95,
-      ft = 97,
-      Kt = 101,
-      Zt = 102,
-      Xt = 73,
-      Qt = 16,
-      wt = 86,
-      ht = 60,
-      Ot = 17,
-      jt = 56,
-      Pt = 100,
-      ct = 81;
+    const aZ = 2,
+      sZ = 12,
+      GZ = 27,
+      pZ = 40,
+      yZ = 52,
+      rZ = 59,
+      NZ = 63,
+      gZ = 83,
+      IZ = 84,
+      CZ = 89,
+      KZ = 91,
+      vZ = 93,
+      uZ = 94,
+      qZ = 95,
+      zZ = 97,
+      hZ = 101,
+      oZ = 102,
+      nZ = 73,
+      JZ = 16,
+      cZ = 86,
+      bZ = 60,
+      AZ = 17,
+      WZ = 56,
+      SZ = 100,
+      LZ = 81;
 
-    function bt(tt, rt) {
-      switch (tt) {
-        case kt:
-          return function(tt) {
+    function eZ(ZZ, fZ) {
+      switch (ZZ) {
+        case aZ:
+          return function(ZZ) {
             return {
-              aS: It(tt),
-              sS: tt.float(),
-              CS: tt.long()
+              mQ: lZ(ZZ),
+              lQ: ZZ.float(),
+              xQ: ZZ.long()
             }
-          }(rt);
-        case St:
-          return function(tt) {
+          }(fZ);
+        case sZ:
+          return function(ZZ) {
             return {
-              Ot: st(tt),
-              jt: st(tt)
+              HG: tZ(ZZ),
+              PG: tZ(ZZ)
             }
-          }(rt);
-        case Nt:
-          return function(tt) {
+          }(fZ);
+        case GZ:
+          return function(ZZ) {
             return {
-              sN: tt.bool(),
-              CN: st(tt)
+              yf: ZZ.bool(),
+              rf: tZ(ZZ)
             }
-          }(rt);
-        case gt:
-          return rt.str();
-        case Lt:
-          return function(tt) {
+          }(fZ);
+        case pZ:
+          return fZ.str();
+        case yZ:
+          return function(ZZ) {
             return {
-              id: tt.long(),
-              VN: Lr(tt)
+              id: ZZ.long(),
+              qQ: pf(ZZ)
             }
-          }(rt);
-        case Yt:
-          return function(tt) {
+          }(fZ);
+        case rZ:
+          return function(ZZ) {
             return {
-              FN: st(tt),
-              pN: Dr(tt)
+              Ia: tZ(ZZ),
+              Ca: rf(ZZ)
             }
-          }(rt);
-        case Dt:
-          return rt.str();
-        case dt:
-        case xt:
-          return rt.long();
-        case nt:
-          return function(tt) {
+          }(fZ);
+        case NZ:
+          return fZ.str();
+        case gZ:
+        case IZ:
+          return fZ.long();
+        case CZ:
+          return function(ZZ) {
             return {
-              QS: tt.long(),
-              wS: tt.bool(),
-              hS: tt.float()
+              Qa: ZZ.long(),
+              aa: ZZ.bool(),
+              sa: ZZ.float()
             }
-          }(rt);
-        case Ut:
-          return rt.long();
-        case Mt:
-          return function(tt) {
+          }(fZ);
+        case KZ:
+          return fZ.long();
+        case vZ:
+          return function(ZZ) {
             return {
-              mS: tt.bool(),
-              Rr: nr(tt)
+              qa: ZZ.bool(),
+              za: If(ZZ)
             }
-          }(rt);
-        case it:
-          return function(tt) {
+          }(fZ);
+        case uZ:
+          return function(ZZ) {
             return {
-              id: tt.str(),
-              position: xr(tt),
-              Pk: Ur(tt),
-              style: At(tt),
-              yk: tt.bool()
+              id: ZZ.str(),
+              position: gf(ZZ),
+              vf: Cf(ZZ),
+              style: VZ(ZZ),
+              hf: ZZ.bool()
             }
-          }(rt);
-        case Wt:
-          return function(tt) {
+          }(fZ);
+        case qZ:
+          return function(ZZ) {
             return {
-              id: st(tt)
+              id: tZ(ZZ)
             }
-          }(rt);
-        case ft:
-          return function(tt) {
+          }(fZ);
+        case zZ:
+          return function(ZZ) {
             return {
-              VB: tt.long(),
-              TB: tt.str(),
-              uB: Nr(tt),
-              JB: Nr(tt),
-              AB: st(tt),
-              qB: st(tt),
-              zB: st(tt),
-              lB: st(tt),
-              oB: st(tt),
-              eB: Nr(tt),
-              HB: Nr(tt),
-              vB: st(tt),
-              IB: st(tt),
-              GB: st(tt)
+              kf: ZZ.long(),
+              Vf: ZZ.str(),
+              Df: sf(ZZ),
+              Yf: sf(ZZ),
+              Of: tZ(ZZ),
+              Ff: tZ(ZZ),
+              Tf: tZ(ZZ),
+              Rf: tZ(ZZ),
+              mf: tZ(ZZ),
+              lf: sf(ZZ),
+              wf: sf(ZZ),
+              jf: tZ(ZZ),
+              Bf: tZ(ZZ),
+              ZQ: tZ(ZZ)
             }
-          }(rt);
-        case Kt:
-          return rt.str();
-        case Zt:
-          return rt.long();
-        case Xt:
-          return function(tt) {
+          }(fZ);
+        case hZ:
+          return fZ.str();
+        case oZ:
+          return fZ.long();
+        case nZ:
+          return function(ZZ) {
             return {
-              DB: tt.long(),
-              dB: tt.str(),
-              xB: tt.float()
+              pQ: ZZ.long(),
+              yQ: ZZ.str(),
+              rQ: ZZ.float()
             }
-          }(rt);
-        case Qt:
-          return function(tt) {
+          }(fZ);
+        case JZ:
+          return function(ZZ) {
             return {
-              Lk: tt.bool(),
-              Yk: st(tt),
-              Dk: tt.str(),
-              dk: ir(tt),
-              xk: ir(tt),
-              nk: tt.bool(),
-              Uk: tt.long(),
-              Mk: Wr(tt)
+              Us: ZZ.bool(),
+              ks: tZ(ZZ),
+              Vs: ZZ.str(),
+              Ds: vf(ZZ),
+              Ys: vf(ZZ),
+              Os: ZZ.bool(),
+              Fs: ZZ.long(),
+              Ts: uf(ZZ)
             }
-          }(rt);
-        case wt:
-          return function(tt) {
+          }(fZ);
+        case cZ:
+          return function(ZZ) {
             return {
-              Ug: st(tt)
+              Ep: tZ(ZZ)
             }
-          }(rt);
-        case ht:
-          return function(tt) {
+          }(fZ);
+        case bZ:
+          return function(ZZ) {
             return {
-              yB: tt.str(),
-              FB: tt.str(),
-              pB: fr(tt),
-              aB: tt.str(),
-              sB: Et(tt),
-              CB: tt.float()
+              vZ: ZZ.str(),
+              uZ: ZZ.str(),
+              qZ: qf(ZZ),
+              zZ: ZZ.str(),
+              hZ: jZ(ZZ),
+              oZ: ZZ.float()
             }
-          }(rt);
-        case Ot:
-          return function(tt) {
+          }(fZ);
+        case AZ:
+          return function(ZZ) {
             return {
-              yB: tt.str(),
-              FB: tt.str(),
-              pB: fr(tt)
+              vZ: ZZ.str(),
+              uZ: ZZ.str(),
+              qZ: qf(ZZ)
             }
-          }(rt);
-        case jt:
-          return function(tt) {
-            return tt.Jx(Kr)
-          }(rt);
-        case Pt:
-          return function(tt) {
+          }(fZ);
+        case WZ:
+          return function(ZZ) {
+            return ZZ.aC(zf)
+          }(fZ);
+        case SZ:
+          return function(ZZ) {
             return {
-              qS: Xr(tt),
-              HS: lt(tt)
+              Ms: of(ZZ),
+              Ps: OZ(ZZ)
             }
-          }(rt);
-        case ct:
-          return function(tt) {
+          }(fZ);
+        case LZ:
+          return function(ZZ) {
             return {
-              vt: tt.bool(),
-              Gt: st(tt),
-              Rt: wr(tt),
-              tr: Tr(tt),
-              qr: tt.bool()
+              Ea: ZZ.bool(),
+              ta: tZ(ZZ),
+              ia: Jf(ZZ),
+              Pa: kf(ZZ),
+              es: ZZ.bool()
             }
-          }(rt);
+          }(fZ);
         default:
-          throw new Error(`no reader for to-client message ${tt}`)
+          throw new Error(`no reader for to-client message ${ZZ}`)
       }
     }
 
-    function mt(tt) {
+    function MZ(ZZ) {
       return {
-        entityName: tt.str()
+        entityName: ZZ.str()
       }
     }
 
-    function yt(tt) {
-      const rt = tt.index(4);
-      return 0 === rt ? tt.str() : 1 === rt ? tt.long() : 2 === rt ? tt.bool() : mt(tt)
+    function XZ(ZZ) {
+      const fZ = ZZ.index(4);
+      return 0 === fZ ? ZZ.str() : 1 === fZ ? ZZ.long() : 2 === fZ ? ZZ.bool() : MZ(ZZ)
     }
 
-    function Ft(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
-        return tt.map(yt)
-      }(tt)
+    function dZ(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
+        return ZZ.map(XZ)
+      }(ZZ)
     }
 
-    function pt(tt) {
+    function EZ(ZZ) {
       return {
-        translationKey: tt.str(),
-        params: Ft(tt)
+        translationKey: ZZ.str(),
+        params: dZ(ZZ)
       }
     }
 
-    function st(tt) {
-      return 0 === tt.index(2) ? null : tt.str()
+    function tZ(ZZ) {
+      return 0 === ZZ.index(2) ? null : ZZ.str()
     }
 
-    function Ct(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function iZ(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          color: st(tt),
-          colour: st(tt),
-          fontSize: st(tt)
+          color: tZ(ZZ),
+          colour: tZ(ZZ),
+          fontSize: tZ(ZZ)
         }
-      }(tt)
+      }(ZZ)
     }
 
-    function Vt(tt) {
+    function HZ(ZZ) {
       return {
-        icon: tt.str(),
-        style: Ct(tt)
+        icon: ZZ.str(),
+        style: iZ(ZZ)
       }
     }
 
-    function Tt(tt) {
-      const rt = tt.index(3);
-      return 0 === rt ? {
-        string: tt.str()
-      } : 1 === rt ? {
-        styledEntityName: mt(tt)
+    function PZ(ZZ) {
+      const fZ = ZZ.index(3);
+      return 0 === fZ ? {
+        string: ZZ.str()
+      } : 1 === fZ ? {
+        styledEntityName: MZ(ZZ)
       } : {
-        styledTranslatedText: pt(tt)
+        styledTranslatedText: EZ(ZZ)
       }
     }
 
-    function ut(tt) {
-      const rt = tt.index(3);
-      return 0 === rt ? null : 1 === rt ? tt.str() : tt.long()
+    function UZ(ZZ) {
+      const fZ = ZZ.index(3);
+      return 0 === fZ ? null : 1 === fZ ? ZZ.str() : ZZ.long()
     }
 
-    function Jt(tt) {
-      return 0 === tt.index(2) ? null : tt.float()
+    function kZ(ZZ) {
+      return 0 === ZZ.index(2) ? null : ZZ.float()
     }
 
-    function At(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function VZ(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          color: st(tt),
-          colour: st(tt),
-          fontWeight: ut(tt),
-          fontStyle: st(tt),
-          fontSize: st(tt),
-          opacity: Jt(tt)
+          color: tZ(ZZ),
+          colour: tZ(ZZ),
+          fontWeight: UZ(ZZ),
+          fontStyle: tZ(ZZ),
+          fontSize: tZ(ZZ),
+          opacity: kZ(ZZ)
         }
-      }(tt)
+      }(ZZ)
     }
 
-    function qt(tt) {
+    function DZ(ZZ) {
       return {
-        str: Tt(tt),
-        style: At(tt),
-        clickableUrl: st(tt)
+        str: PZ(ZZ),
+        style: VZ(ZZ),
+        clickableUrl: tZ(ZZ)
       }
     }
 
-    function zt(tt) {
-      return tt.str()
+    function YZ(ZZ) {
+      return ZZ.str()
     }
 
-    function lt(tt) {
-      return tt.Jx(zt)
+    function OZ(ZZ) {
+      return ZZ.aC(YZ)
     }
 
-    function ot(tt) {
-      return 0 === tt.index(2) ? null : lt(tt)
+    function FZ(ZZ) {
+      return 0 === ZZ.index(2) ? null : OZ(ZZ)
     }
 
-    function et(tt) {
+    function TZ(ZZ) {
       return {
-        type: tt.str(),
-        progress: tt.float(),
-        width: st(tt),
-        height: st(tt),
-        colours: ot(tt),
-        backgroundColour: st(tt)
+        type: ZZ.str(),
+        progress: ZZ.float(),
+        width: tZ(ZZ),
+        height: tZ(ZZ),
+        colours: FZ(ZZ),
+        backgroundColour: tZ(ZZ)
       }
     }
 
-    function Ht(tt) {
+    function RZ(ZZ) {
       return {
-        type: tt.str(),
-        action: tt.str(),
-        style: At(tt)
+        type: ZZ.str(),
+        action: ZZ.str(),
+        style: VZ(ZZ)
       }
     }
 
-    function vt(tt) {
-      const rt = tt.index(7);
-      return 0 === rt ? {
-        string: tt.str()
-      } : 1 === rt ? {
-        entityName: mt(tt)
-      } : 2 === rt ? {
-        translatedText: pt(tt)
-      } : 3 === rt ? {
-        styledIcon: Vt(tt)
-      } : 4 === rt ? {
-        ck: qt(tt)
-      } : 5 === rt ? {
-        styledProgressBar: et(tt)
+    function mZ(ZZ) {
+      const fZ = ZZ.index(7);
+      return 0 === fZ ? {
+        string: ZZ.str()
+      } : 1 === fZ ? {
+        entityName: MZ(ZZ)
+      } : 2 === fZ ? {
+        translatedText: EZ(ZZ)
+      } : 3 === fZ ? {
+        styledIcon: HZ(ZZ)
+      } : 4 === fZ ? {
+        uf: DZ(ZZ)
+      } : 5 === fZ ? {
+        styledProgressBar: TZ(ZZ)
       } : {
-        styledKeyBinding: Ht(tt)
+        styledKeyBinding: RZ(ZZ)
       }
     }
 
-    function It(tt) {
-      return tt.Jx(vt)
+    function lZ(ZZ) {
+      return ZZ.aC(mZ)
     }
-    const Gt = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
+    const xZ = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
 
-    function Rt(tt) {
-      return Gt[tt.index(5)]
-    }
-
-    function Et(tt) {
-      return 0 === tt.index(2) ? null : tt.double()
+    function wZ(ZZ) {
+      return xZ[ZZ.index(5)]
     }
 
-    function tr(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function jZ(ZZ) {
+      return 0 === ZZ.index(2) ? null : ZZ.double()
+    }
+
+    function BZ(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          qN: Et(tt),
-          zN: tt.double(),
-          lN: tt.double(),
-          oN: tt.bool(),
-          description: It(tt),
-          eN: tt.str(),
-          scale: Et(tt),
-          rotation: Et(tt)
+          nQ: jZ(ZZ),
+          JQ: ZZ.double(),
+          cQ: ZZ.double(),
+          bQ: ZZ.bool(),
+          description: lZ(ZZ),
+          AQ: ZZ.str(),
+          scale: jZ(ZZ),
+          rotation: jZ(ZZ)
         }
-      }(tt)
+      }(ZZ)
     }
 
-    function rr(tt) {
-      return 0 === tt.index(2) ? null : tt.bool()
+    function Zf(ZZ) {
+      return 0 === ZZ.index(2) ? null : ZZ.bool()
     }
 
-    function Br(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function ff(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          vN: tt.double(),
-          icon: tt.str(),
-          label: It(tt),
-          GN: tt.bool(),
-          scale: Et(tt),
-          rotation: Et(tt),
-          RN: rr(tt)
+          SQ: ZZ.double(),
+          icon: ZZ.str(),
+          label: lZ(ZZ),
+          LQ: ZZ.bool(),
+          scale: jZ(ZZ),
+          rotation: jZ(ZZ),
+          eQ: Zf(ZZ)
         }
-      }(tt)
+      }(ZZ)
     }
 
-    function kr(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function Qf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          qN: Et(tt),
-          tg: tt.double(),
-          rg: tt.double(),
-          Bg: tt.double(),
-          gravity: tt.double(),
-          kg: tt.double(),
-          Sg: tt.double(),
-          Ng: tt.double(),
-          oN: tt.bool(),
-          description: It(tt),
-          icon: st(tt)
+          nQ: jZ(ZZ),
+          dQ: ZZ.double(),
+          EQ: ZZ.double(),
+          tQ: ZZ.double(),
+          gravity: ZZ.double(),
+          iQ: ZZ.double(),
+          UQ: ZZ.double(),
+          kQ: ZZ.double(),
+          bQ: ZZ.bool(),
+          description: lZ(ZZ),
+          icon: tZ(ZZ)
         }
-      }(tt)
+      }(ZZ)
     }
 
-    function Sr(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function af(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          speed: tt.double(),
-          Lg: tt.double(),
-          label: It(tt),
-          icon: st(tt),
-          scale: Et(tt),
-          rotation: Et(tt)
+          speed: ZZ.double(),
+          DQ: ZZ.double(),
+          label: lZ(ZZ),
+          icon: tZ(ZZ),
+          scale: jZ(ZZ),
+          rotation: jZ(ZZ)
         }
-      }(tt)
+      }(ZZ)
     }
 
-    function Nr(tt) {
-      return 0 === tt.index(2) ? null : tt.long()
+    function sf(ZZ) {
+      return 0 === ZZ.index(2) ? null : ZZ.long()
     }
 
-    function gr(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function Gf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          Dg: tt.long(),
-          dg: tt.double(),
-          xg: tt.double(),
-          ng: Nr(tt),
-          label: It(tt),
-          icon: st(tt)
+          OQ: ZZ.long(),
+          FQ: ZZ.double(),
+          TQ: ZZ.double(),
+          RQ: sf(ZZ),
+          label: lZ(ZZ),
+          icon: tZ(ZZ)
         }
-      }(tt)
+      }(ZZ)
     }
 
-    function Lr(tt) {
+    function pf(ZZ) {
       return {
-        type: Rt(tt),
-        progressBar: tr(tt),
-        timedClick: Br(tt),
-        gravityBar: kr(tt),
-        precisionBar: Sr(tt),
-        rhythmClick: gr(tt)
+        type: wZ(ZZ),
+        progressBar: BZ(ZZ),
+        timedClick: ff(ZZ),
+        gravityBar: Qf(ZZ),
+        precisionBar: af(ZZ),
+        rhythmClick: Gf(ZZ)
       }
     }
-    const Yr = ["playerGone", "rateLimited"];
+    const yf = ["playerGone", "rateLimited"];
 
-    function Dr(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
-        return Yr[tt.index(2)]
-      }(tt)
+    function rf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
+        return yf[ZZ.index(2)]
+      }(ZZ)
     }
 
-    function dr(tt) {
-      return tt.float()
+    function Nf(ZZ) {
+      return ZZ.float()
     }
 
-    function xr(tt) {
-      return tt.Jx(dr)
+    function gf(ZZ) {
+      return ZZ.aC(Nf)
     }
 
-    function nr(tt) {
-      return 0 === tt.index(2) ? null : xr(tt)
+    function If(ZZ) {
+      return 0 === ZZ.index(2) ? null : gf(ZZ)
     }
 
-    function Ur(tt) {
-      return 0 === tt.index(2) ? null : It(tt)
+    function Cf(ZZ) {
+      return 0 === ZZ.index(2) ? null : lZ(ZZ)
     }
 
-    function Mr(tt) {
-      return tt.long()
+    function Kf(ZZ) {
+      return ZZ.long()
     }
 
-    function ir(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
-        return tt.Jx(Mr)
-      }(tt)
+    function vf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
+        return ZZ.aC(Kf)
+      }(ZZ)
     }
 
-    function Wr(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function uf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          Wk: tt.str(),
-          fk: tt.long()
+          yZ: ZZ.str(),
+          KZ: ZZ.long()
         }
-      }(tt)
+      }(ZZ)
     }
 
-    function fr(tt) {
-      const rt = tt.index(3);
-      return 0 === rt ? null : 1 === rt ? tt.str() : pt(tt)
+    function qf(ZZ) {
+      const fZ = ZZ.index(3);
+      return 0 === fZ ? null : 1 === fZ ? ZZ.str() : EZ(ZZ)
     }
 
-    function Kr(tt) {
+    function zf(ZZ) {
       return {
-        nB: tt.str(),
-        UB: tt.str(),
-        iB: tt.str()
+        nZ: ZZ.str(),
+        JZ: ZZ.str(),
+        cZ: ZZ.str()
       }
     }
 
-    function Zr(tt) {
+    function hf(ZZ) {
       return {
-        zS: tt.str(),
-        lS: st(tt),
-        oS: st(tt),
-        eS: lt(tt)
+        Xs: ZZ.str(),
+        ds: tZ(ZZ),
+        Es: tZ(ZZ),
+        Hs: OZ(ZZ)
       }
     }
 
-    function Xr(tt) {
-      return tt.Jx(Zr)
+    function of(ZZ) {
+      return ZZ.aC(hf)
     }
 
-    function Qr(tt) {
+    function nf(ZZ) {
       return {
-        Et: tt.str(),
-        x: tt.long(),
-        y: tt.long(),
-        z: tt.long()
+        Ha: ZZ.str(),
+        x: ZZ.long(),
+        y: ZZ.long(),
+        z: ZZ.long()
       }
     }
 
-    function wr(tt) {
-      return tt.Jx(Qr)
+    function Jf(ZZ) {
+      return ZZ.aC(nf)
     }
 
-    function hr(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function bf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          wr: tt.float(),
-          hr: tt.long(),
-          jr: tt.long()
+          ps: ZZ.float(),
+          ys: ZZ.long(),
+          rs: ZZ.long()
         }
-      }(tt)
+      }(ZZ)
     }
 
-    function Or(tt) {
+    function Af(ZZ) {
       return {
-        blockName: tt.str(),
-        Ur: tt.bool(),
-        Mr: tt.bool(),
-        ir: tt.bool(),
-        Wr: tt.float(),
-        Kr: tt.float(),
-        Zr: tt.long(),
-        Xr: hr(tt)
+        blockName: ZZ.str(),
+        xa: ZZ.bool(),
+        wa: ZZ.bool(),
+        ja: ZZ.bool(),
+        Ba: ZZ.float(),
+        Zs: ZZ.float(),
+        Qs: ZZ.long(),
+        ss: bf(ZZ)
       }
     }
 
-    function jr(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
-        return tt.Jx(Or)
-      }(tt)
+    function Wf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
+        return ZZ.aC(Af)
+      }(ZZ)
     }
 
-    function Pr(tt) {
+    function Sf(ZZ) {
       return {
-        Dr: tt.str(),
-        dr: jr(tt)
+        Ra: ZZ.str(),
+        ma: Wf(ZZ)
       }
     }
 
-    function cr(tt) {
+    function Lf(ZZ) {
       return {
-        blockName: tt.str(),
-        frequency: tt.float()
+        blockName: ZZ.str(),
+        frequency: ZZ.float()
       }
     }
 
-    function br(tt) {
-      return tt.Jx(cr)
+    function ef(ZZ) {
+      return ZZ.aC(Lf)
     }
 
-    function mr(tt) {
+    function Mf(ZZ) {
       return {
-        br: tt.str(),
-        mr: tt.str(),
-        frequency: tt.float(),
-        yr: br(tt)
+        Is: ZZ.str(),
+        Cs: ZZ.str(),
+        frequency: ZZ.float(),
+        Ks: ef(ZZ)
       }
     }
 
-    function yr(tt) {
-      return tt.Jx(mr)
+    function Xf(ZZ) {
+      return ZZ.aC(Mf)
     }
 
-    function Fr(tt) {
+    function df(ZZ) {
       return {
-        blockName: tt.str(),
-        radius: tt.long(),
-        sr: tt.long(),
-        kr: tt.long(),
-        Sr: tt.long(),
-        Cr: tt.float()
+        blockName: ZZ.str(),
+        radius: ZZ.long(),
+        hs: ZZ.long(),
+        Va: ZZ.long(),
+        Da: ZZ.long(),
+        os: ZZ.float()
       }
     }
 
-    function pr(tt) {
-      return tt.Jx(Fr)
+    function Ef(ZZ) {
+      return ZZ.aC(df)
     }
 
-    function ar(tt) {
+    function tf(ZZ) {
       return {
-        kr: tt.long(),
-        Sr: tt.long(),
-        Nr: tt.long(),
-        gr: tt.bool(),
-        Lr: Pr(tt),
-        Pr: yr(tt),
-        pr: pr(tt)
+        Va: ZZ.long(),
+        Da: ZZ.long(),
+        Ya: ZZ.long(),
+        Oa: ZZ.bool(),
+        Fa: Sf(ZZ),
+        Ns: Xf(ZZ),
+        qs: Ef(ZZ)
       }
     }
 
-    function sr(tt) {
-      return tt.Jx(ar)
+    function Hf(ZZ) {
+      return ZZ.aC(tf)
     }
 
-    function Cr(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function Pf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          name: tt.str(),
-          Jr: st(tt)
+          name: ZZ.str(),
+          Ss: tZ(ZZ)
         }
-      }(tt)
+      }(ZZ)
     }
 
-    function Vr(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function Uf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          terrain: Cr(tt),
-          Ar: pr(tt)
+          terrain: Pf(ZZ),
+          Ls: Ef(ZZ)
         }
-      }(tt)
+      }(ZZ)
     }
 
-    function Tr(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function kf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          layers: sr(tt),
-          Vr: Vr(tt)
+          layers: Hf(ZZ),
+          cs: Uf(ZZ)
         }
-      }(tt)
+      }(ZZ)
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

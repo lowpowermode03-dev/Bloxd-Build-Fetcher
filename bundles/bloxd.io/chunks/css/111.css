@@ -2818,6 +2818,10 @@ html.TouchHotbar .TouchComponentsButtons {
   z-index: 4
 }
 
+.RightElements.RightElementsTouchscreen .RightInfoDiv {
+  align-items: flex-start
+}
+
 .RightElements.RightElementsTouchscreen[data-panel-over-keys] .RightInfoDiv.Scrollable,
 .RightElements.RightElementsTouchscreen[data-panel-over-keys] .RightInfoDiv.Scrollable .RightInfoDivInner {
   pointer-events: none
@@ -2883,6 +2887,16 @@ html.TouchHotbar .TouchComponentsButtons {
   pointer-events: auto
 }
 
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-no-room] {
+  opacity: 0
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-no-room],
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-no-room] .ClickableIndividualText,
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-no-room] .RightInfoDivInner {
+  pointer-events: none
+}
+
 .RightElements .RightInfoDivContainer .RightInfoDiv .RightInfoDivInner {
   color: #fff;
   font-size: 1rem;
@@ -2890,6 +2904,87 @@ html.TouchHotbar .TouchComponentsButtons {
   padding: .5rem 1rem;
   pointer-events: none;
   white-space: pre-line
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv .RightInfoDivInner .TextFromServer.PlainText {
+  white-space: inherit
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-gaps] .RightInfoRow[data-row=gap] {
+  height: calc(.5em*var(--tight-line-height, 1.2));
+  overflow: hidden
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-gaps] .RightInfoRow[data-row=none] {
+  display: none
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-tight] {
+  --text-icon-size: 1.5em
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-tight] .RightInfoDivInner {
+  line-height: 0;
+  padding: .375rem .75rem
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-tight] .IndividualText,
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-tight] .TextFromServerEntityName,
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-tight] .TextFromServerTextIcon {
+  line-height: var(--tight-line-height)
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-tight] .TextFromServerKeyBinding {
+  line-height: normal
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-tight] .TextFromServerGameIcon,
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-tight] .TextFromServerIngameItem {
+  margin: -.2em 0
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-tight] .IndividualText:empty {
+  display: none
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-tight] .RightInfoRow[data-displaced] {
+  --text-icon-size: 1.2em
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-tight] .RightInfoRow[data-displaced] .TextFromServerGameIcon,
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-tight] .RightInfoRow[data-displaced] .TextFromServerIngameItem {
+  margin: -.05em .15em
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-scrolls] {
+  scrollbar-width: none
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-scrolls]::-webkit-scrollbar {
+  display: none
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-scrolls] {
+  border-bottom: .9rem solid transparent;
+  box-sizing: border-box
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-scrolls] .RightInfoRow[data-pinned] {
+  position: sticky;
+  z-index: 1
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-scrolls] .RightInfoRow[data-displaced] {
+  background-color: #28335a;
+  box-shadow: 1rem 0 #28335a, -1rem 0 #28335a
+}
+
+.RightElements:not([data-panel-over-keys]) .RightInfoDiv[data-scrolls].MoreBelow {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 22 11%27 fill=%27none%27 stroke=%27white%27 stroke-width=%272.6%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27><path d=%27M4 2l7 6 7-6%27/></svg>");
+  background-origin: border-box;
+  background-position: center bottom .175rem;
+  background-repeat: no-repeat;
+  background-size: 1.1rem .55rem
 }
 
 @media(orientation:portrait)and (max-width:600px) {
@@ -6072,6 +6167,12 @@ html[data-app-covered] .WholeAppWrapper .WorldSocialPopup .WorldSocialSection .W
   outline-offset: 2px
 }
 
+.GameBackgroundScreen.WriteOnBoardBg .WriteOnBoardTextSize {
+  align-items: center;
+  display: flex;
+  flex-direction: column
+}
+
 .GameBackgroundScreen.WriteOnBoardBg .WriteOnBoardTextSizeHeader {
   font-size: 2rem;
   margin-top: 2rem
@@ -6090,6 +6191,57 @@ html[data-app-covered] .WholeAppWrapper .WorldSocialPopup .WorldSocialSection .W
 
 .GameBackgroundScreen.WriteOnBoardBg .WriteOnBoardTextSizeButton .ButtonBody {
   padding: .7rem 1.4rem
+}
+
+@media(pointer:coarse) {
+  .GameBackgroundScreen.WriteOnBoardBg.WriteOnBoardWithTextSize {
+    justify-content: flex-start;
+    padding-top: calc(var(--hud-inset-top) + var(--InGameHeaderRowsHeight, 2.5rem) + .25rem)
+  }
+
+  .GameBackgroundScreen.WriteOnBoardBg .WriteOnBoardTextSize {
+    background: rgba(23, 29, 51, .9);
+    flex-flow: row wrap;
+    justify-content: center;
+    order: -1;
+    transform: translateY(max(0px, var(--visible-top, 0px) + var(--notchTop) - calc(var(--hud-inset-top) + var(--InGameHeaderRowsHeight, 2.5rem) + .25rem)))
+  }
+}
+
+@media(pointer:coarse)and (orientation:portrait)and (max-width:600px) {
+  .GameBackgroundScreen.WriteOnBoardBg .WriteOnBoardTextSize {
+    margin-right: calc(max(5rem, 44px) + .75rem + var(--hud-safe-right, var(--notchRight)))
+  }
+}
+
+@media(pointer:coarse) {
+  .GameBackgroundScreen.WriteOnBoardBg .WriteOnBoardTextSizeHeader {
+    font-size: 1.5rem;
+    margin: 0 .5rem;
+    white-space: nowrap
+  }
+
+  .GameBackgroundScreen.WriteOnBoardBg .WriteOnBoardTextSizeButtons {
+    flex-wrap: wrap
+  }
+
+  .GameBackgroundScreen.WriteOnBoardBg .WriteOnBoardTextSizeButton {
+    margin: .25rem .5rem
+  }
+}
+
+@media(pointer:coarse)and (pointer:coarse) {
+  .GameBackgroundScreen.WriteOnBoardBg .WriteOnBoardTextSizeButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@media(pointer:coarse) {
+  :root.WriteOnBoardOpen :is(.MiddleTextTopContainer, .PlotsPlotBannerContainer, .OBQuestCardContainer, .SkyblockCompass) {
+    visibility: hidden
+  }
 }
 
 .WriteOnNameTagCloseButton {
@@ -6579,10 +6731,11 @@ html[data-app-covered] .WholeAppWrapper .WorldSocialPopup .WorldSocialSection .W
     --inven-portrait-item-dim: clamp(1.5rem, max((var(--inven-portrait-room) - max(max(calc(6rem + min(3rem, var(--notchBottom))), var(--touch-hotbar-open-keys-reach, 0px) + 0.5rem), calc(var(--touch-hotbar-bars-reach, 0px) + 0.5rem)))/13, min((var(--inven-portrait-room) - max(calc(6rem + min(3rem, var(--notchBottom))), min(var(--touch-hotbar-open-keys-reach, 0px), var(--touch-hotbar-bars-reach, 0px) + 4px + clamp(40px, 5.5rem, 52px)) + 0.5rem, calc(var(--touch-hotbar-bars-reach, 0px) + 0.5rem)))/13, var(--inven-portrait-pair-cap) + 0.4rem)) - 0.4rem, 4rem);
     --inven-item-dim: var(--inven-portrait-item-dim);
     align-items: center;
-    align-self: safe center;
+    align-self: flex-start;
     flex-direction: column;
     gap: .5rem;
     margin-bottom: calc(-1*clamp(0px, calc(max(max(calc(6rem + min(3rem, var(--notchBottom))), var(--touch-hotbar-open-keys-reach, 0px) + .5rem), calc(var(--touch-hotbar-bars-reach, 0px) + .5rem)) - max(calc(6rem + min(3rem, var(--notchBottom))), min(var(--touch-hotbar-open-keys-reach, 0px), var(--touch-hotbar-bars-reach, 0px) + 4px + clamp(40px, 5.5rem, 52px)) + .5rem, calc(var(--touch-hotbar-bars-reach, 0px) + .5rem))) + (var(--inven-portrait-pair-cap) - var(--inven-portrait-item-dim))*1000, calc(max(max(calc(6rem + min(3rem, var(--notchBottom))), var(--touch-hotbar-open-keys-reach, 0px) + .5rem), calc(var(--touch-hotbar-bars-reach, 0px) + .5rem)) - max(calc(6rem + min(3rem, var(--notchBottom))), min(var(--touch-hotbar-open-keys-reach, 0px), var(--touch-hotbar-bars-reach, 0px) + 4px + clamp(40px, 5.5rem, 52px)) + .5rem, calc(var(--touch-hotbar-bars-reach, 0px) + .5rem)))));
+    margin-inline: auto;
     min-height: 0
   }
 
@@ -6600,10 +6753,11 @@ html[data-app-covered] .WholeAppWrapper .WorldSocialPopup .WorldSocialSection .W
       --inven-portrait-item-dim: clamp(1.5rem, max((var(--inven-portrait-room) - max(max(calc(6rem + min(3rem, var(--notchBottom))), var(--touch-hotbar-open-keys-reach, 0px) + 0.5rem), calc(var(--touch-hotbar-bars-reach, 0px) + 0.5rem)))/13, min((var(--inven-portrait-room) - max(calc(6rem + min(3rem, var(--notchBottom))), min(var(--touch-hotbar-open-keys-reach, 0px), var(--touch-hotbar-bars-reach, 0px) + 4px + clamp(40px, 5.5rem, 52px)) + 0.5rem, calc(var(--touch-hotbar-bars-reach, 0px) + 0.5rem)))/13, var(--inven-portrait-pair-cap) + 0.4rem)) - 0.4rem, 4rem);
       --inven-item-dim: var(--inven-portrait-item-dim);
       align-items: center;
-      align-self: safe center;
+      align-self: flex-start;
       flex-direction: column;
       gap: .5rem;
       margin-bottom: calc(-1*clamp(0px, calc(max(max(calc(6rem + min(3rem, var(--notchBottom))), var(--touch-hotbar-open-keys-reach, 0px) + .5rem), calc(var(--touch-hotbar-bars-reach, 0px) + .5rem)) - max(calc(6rem + min(3rem, var(--notchBottom))), min(var(--touch-hotbar-open-keys-reach, 0px), var(--touch-hotbar-bars-reach, 0px) + 4px + clamp(40px, 5.5rem, 52px)) + .5rem, calc(var(--touch-hotbar-bars-reach, 0px) + .5rem))) + (var(--inven-portrait-pair-cap) - var(--inven-portrait-item-dim))*1000, calc(max(max(calc(6rem + min(3rem, var(--notchBottom))), var(--touch-hotbar-open-keys-reach, 0px) + .5rem), calc(var(--touch-hotbar-bars-reach, 0px) + .5rem)) - max(calc(6rem + min(3rem, var(--notchBottom))), min(var(--touch-hotbar-open-keys-reach, 0px), var(--touch-hotbar-bars-reach, 0px) + 4px + clamp(40px, 5.5rem, 52px)) + .5rem, calc(var(--touch-hotbar-bars-reach, 0px) + .5rem)))));
+      margin-inline: auto;
       min-height: 0
     }
 
@@ -9117,19 +9271,43 @@ html:not(.SlotIconFillOff) .InvenItem .DrawnBlockIcon {
 }
 
 .SleepingOverlay .SleepingOverlayBody {
+  align-items: center;
   box-sizing: border-box;
+  display: flex;
   flex-direction: column;
-  padding: 0 1rem
+  gap: 1.5rem;
+  justify-content: center;
+  min-width: auto;
+  padding: 0 1rem;
+  width: 100%
 }
 
-.SleepingOverlay .SleepingOverlayBody,
+.SleepingOverlay .SleepingOverlayBody .SleepingOverlayChoosePerk {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-align: center
+}
+
 .SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkList {
-  align-items: center;
   display: flex;
   gap: 1.5rem;
   justify-content: center;
   min-width: auto;
   width: 100%
+}
+
+@media(orientation:portrait) {
+  .SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkList {
+    flex-wrap: wrap;
+    gap: .75rem;
+    max-width: 40rem
+  }
+
+  .SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkList>.NewButton {
+    flex: 1 1 40%;
+    max-width: calc(50% - .375rem)
+  }
 }
 
 .SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkList .ButtonBody {
@@ -9142,6 +9320,12 @@ html:not(.SlotIconFillOff) .InvenItem .DrawnBlockIcon {
   padding: .5rem 1rem
 }
 
+@media(orientation:portrait) {
+  .SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkList .ButtonBody {
+    padding: .5rem
+  }
+}
+
 .SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkList .ButtonBody .SleepingOverlayPerkTitle {
   align-items: center;
   display: flex;
@@ -9151,18 +9335,34 @@ html:not(.SlotIconFillOff) .InvenItem .DrawnBlockIcon {
   min-width: auto
 }
 
+@media(orientation:portrait) {
+  .SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkList .ButtonBody .SleepingOverlayPerkTitle {
+    font-size: min(1.5rem, 5.5vw);
+    overflow-wrap: anywhere;
+    white-space: normal
+  }
+
+  .SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkList .ButtonBody .SleepingOverlayPerkTitle>.TextFromServer {
+    flex-shrink: 0
+  }
+}
+
 .SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkList .ButtonBody .SleepingOverlayPerkDescription {
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
   color: #d2d2d2;
-  display: -webkit-box;
   font-size: 1.25rem;
   font-weight: 700;
-  overflow-x: hidden;
-  overflow-y: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
   white-space: normal
+}
+
+@media(orientation:portrait) {
+  .SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkList .ButtonBody .SleepingOverlayPerkDescription {
+    font-size: 1rem;
+    overflow-wrap: anywhere
+  }
+}
+
+.SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkList .GoldButton .SleepingOverlayPerkDescription {
+  color: var(--buttonTextColour)
 }
 
 .SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkBottom {
@@ -9172,11 +9372,28 @@ html:not(.SlotIconFillOff) .InvenItem .DrawnBlockIcon {
   width: 100%
 }
 
+@media(orientation:portrait) {
+  .SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkBottom {
+    flex-direction: column;
+    gap: 1rem
+  }
+}
+
 .SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkBottom .SleepingOverlayPerkBottomSide {
   display: flex;
   flex: 12rem 1 1;
   gap: .5rem;
   justify-content: flex-end
+}
+
+@media(orientation:portrait) {
+  .SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkBottom .SleepingOverlayPerkBottomSide {
+    flex: none
+  }
+
+  .SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkBottom .SleepingOverlayPerkBottomSide:empty {
+    display: none
+  }
 }
 
 .SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkBottom .SleepingOverlayPerkBottomSide .SleepingOverlayBedIcon {
@@ -9196,6 +9413,13 @@ html:not(.SlotIconFillOff) .InvenItem .DrawnBlockIcon {
   font-size: 2rem
 }
 
+@media(orientation:portrait) {
+  .SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkBottom .SleepingOverlayWakeUpButton {
+    font-size: 1.5rem;
+    max-width: 100%
+  }
+}
+
 .SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkBottom .SleepingOverlayWakeUpButton .ButtonBody {
   align-items: center;
   display: flex;
@@ -9203,6 +9427,12 @@ html:not(.SlotIconFillOff) .InvenItem .DrawnBlockIcon {
   justify-content: center;
   min-width: 15rem;
   padding: 1rem
+}
+
+@media(orientation:portrait) {
+  .SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkBottom .SleepingOverlayWakeUpButton .ButtonBody {
+    white-space: normal
+  }
 }
 
 .CrosshairText {

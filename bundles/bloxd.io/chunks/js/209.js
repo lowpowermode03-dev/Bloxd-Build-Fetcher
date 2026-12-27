@@ -1,182 +1,182 @@
 export const id = 209;
 export const ids = [209];
 export const modules = {
-  10652: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      forgetOwnShaderPack: () => Qt,
-      forgetShaderPackActiveHint: () => st,
-      isOtherApiVersion: () => mt,
-      isShaderPackActive: () => ct,
-      loadOwnShaderPack: () => Xt,
-      pageShaderPackValidationVersion: () => yt,
-      reconcileStoredShaderPackHint: () => pt,
-      removeShaderPack: () => jt,
-      removeShaderPackIf: () => Pt,
-      replaceShaderPack: () => wt,
-      restoreOwnShaderPack: () => Zt,
-      saveShaderPack: () => ft,
-      shaderPackNeedsCheck: () => Ft,
-      storedPackOutcome: () => bt,
-      storedShaderPackFiles: () => Mt,
-      switchShaderPack: () => Kt,
-      toStoredShaderPack: () => Ut
+  10893: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      forgetOwnShaderPack: () => JZ,
+      forgetShaderPackActiveHint: () => tZ,
+      isOtherApiVersion: () => MZ,
+      isShaderPackActive: () => LZ,
+      loadOwnShaderPack: () => nZ,
+      pageShaderPackValidationVersion: () => XZ,
+      reconcileStoredShaderPackHint: () => EZ,
+      removeShaderPack: () => WZ,
+      removeShaderPackIf: () => SZ,
+      replaceShaderPack: () => cZ,
+      restoreOwnShaderPack: () => oZ,
+      saveShaderPack: () => zZ,
+      shaderPackNeedsCheck: () => dZ,
+      storedPackOutcome: () => eZ,
+      storedShaderPackFiles: () => vZ,
+      switchShaderPack: () => hZ,
+      toStoredShaderPack: () => KZ
     });
-    var kt = Bt(8334),
-      St = Bt(8330),
-      Nt = Bt(31),
-      gt = Bt(6035),
-      Lt = Bt(1073),
-      Yt = Bt(5990),
-      Dt = Bt(10657),
-      dt = Bt(10638);
-    const xt = "shaderPackOwn";
-    let nt = null;
+    var aZ = QZ(8604),
+      sZ = QZ(8598),
+      GZ = QZ(34),
+      pZ = QZ(6268),
+      yZ = QZ(1093),
+      rZ = QZ(6233),
+      NZ = QZ(10897),
+      gZ = QZ(10859);
+    const IZ = "shaderPackOwn";
+    let CZ = null;
 
-    function Ut(tt, rt, Bt) {
+    function KZ(ZZ, fZ, QZ) {
       return {
-        manifest: tt.manifest,
-        files: (0, kt.p)(tt.files),
-        validation: rt,
-        ...Bt && {
-          listing: Bt
+        manifest: ZZ.manifest,
+        files: (0, aZ.y)(ZZ.files),
+        validation: fZ,
+        ...QZ && {
+          listing: QZ
         }
       }
     }
 
-    function Mt(tt) {
-      return Object.keys(tt.files).map((rt => ({
-        path: rt,
-        source: tt.files[rt]
+    function vZ(ZZ) {
+      return Object.keys(ZZ.files).map((fZ => ({
+        path: fZ,
+        source: ZZ.files[fZ]
       })))
     }
-    let it = Promise.resolve();
+    let uZ = Promise.resolve();
 
-    function Wt(tt) {
-      const rt = it.then(tt);
-      return it = rt.catch((() => {})), rt
+    function qZ(ZZ) {
+      const fZ = uZ.then(ZZ);
+      return uZ = fZ.catch((() => {})), fZ
     }
 
-    function ft(tt, rt) {
-      return Wt((async () => {
-        const Bt = await ht(tt, rt);
-        return Bt && void 0 === tt.preset && await Nt.e.removeItem(xt), Bt
+    function zZ(ZZ, fZ) {
+      return qZ((async () => {
+        const QZ = await bZ(ZZ, fZ);
+        return QZ && void 0 === ZZ.preset && await GZ.g.removeItem(IZ), QZ
       }))
     }
 
-    function Kt(tt, rt) {
-      return Wt((async () => {
-        const Bt = await (0, Dt.g)(!0);
-        return !(null !== Bt && void 0 === Bt.preset && !await Nt.e.setItem(xt, Bt)) && (null === tt ? (await Ot(), !0) : ht(tt, rt))
+    function hZ(ZZ, fZ) {
+      return qZ((async () => {
+        const QZ = await (0, NZ.c)(!0);
+        return !(null !== QZ && void 0 === QZ.preset && !await GZ.g.setItem(IZ, QZ)) && (null === ZZ ? (await AZ(), !0) : bZ(ZZ, fZ))
       }))
     }
 
-    function Zt(tt) {
-      return Wt((async () => {
-        var rt;
-        const Bt = null !== (rt = await Nt.e.getItem(xt)) && void 0 !== rt ? rt : null;
-        return null !== Bt && await ht(Bt, tt) ? (await Nt.e.removeItem(xt), Bt) : null
+    function oZ(ZZ) {
+      return qZ((async () => {
+        var fZ;
+        const QZ = null !== (fZ = await GZ.g.getItem(IZ)) && void 0 !== fZ ? fZ : null;
+        return null !== QZ && await bZ(QZ, ZZ) ? (await GZ.g.removeItem(IZ), QZ) : null
       }))
     }
-    async function Xt() {
-      var tt;
-      return null !== (tt = await Nt.e.getItem(xt)) && void 0 !== tt ? tt : null
+    async function nZ() {
+      var ZZ;
+      return null !== (ZZ = await GZ.g.getItem(IZ)) && void 0 !== ZZ ? ZZ : null
     }
 
-    function Qt() {
-      return Wt((async () => {
-        await Nt.e.removeItem(xt)
-      }))
-    }
-
-    function wt(tt, rt, Bt) {
-      return Wt((async () => JSON.stringify(await (0, Dt.g)()) === JSON.stringify(tt) && (null === rt ? (await Ot(), !0) : ht(rt, Bt))))
-    }
-    async function ht(tt, rt) {
-      const Bt = await Nt.e.setItem(Dt.c, tt);
-      return Bt && Ct(tt, rt), Bt
-    }
-    async function Ot() {
-      await Nt.e.removeItem(Dt.c), (0, Lt.f)(null)
-    }
-
-    function jt() {
-      return Wt(Ot)
-    }
-
-    function Pt(tt) {
-      return Wt((async () => {
-        const rt = await (0, Dt.g)(!0);
-        return !(null === rt || !tt(rt)) && (await Ot(), !0)
+    function JZ() {
+      return qZ((async () => {
+        await GZ.g.removeItem(IZ)
       }))
     }
 
-    function ct(tt, rt) {
-      return "active" === bt(tt, rt).kind
+    function cZ(ZZ, fZ, QZ) {
+      return qZ((async () => JSON.stringify(await (0, NZ.c)()) === JSON.stringify(ZZ) && (null === fZ ? (await AZ(), !0) : bZ(fZ, QZ))))
+    }
+    async function bZ(ZZ, fZ) {
+      const QZ = await GZ.g.setItem(NZ.b, ZZ);
+      return QZ && iZ(ZZ, fZ), QZ
+    }
+    async function AZ() {
+      await GZ.g.removeItem(NZ.b), (0, yZ.h)(null)
     }
 
-    function bt(tt, rt) {
-      var Bt;
-      if (null === tt) return {
+    function WZ() {
+      return qZ(AZ)
+    }
+
+    function SZ(ZZ) {
+      return qZ((async () => {
+        const fZ = await (0, NZ.c)(!0);
+        return !(null === fZ || !ZZ(fZ)) && (await AZ(), !0)
+      }))
+    }
+
+    function LZ(ZZ, fZ) {
+      return "active" === eZ(ZZ, fZ).kind
+    }
+
+    function eZ(ZZ, fZ) {
+      var QZ;
+      if (null === ZZ) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if ((0, gt.m)(tt)) return {
+      if ((0, pZ.j)(ZZ)) return {
         kind: "active"
       };
-      if (mt(tt)) return {
+      if (MZ(ZZ)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (Bt = tt.validation) || void 0 === Bt ? void 0 : Bt.ok) && (tt.validation.failedInGame || !tt.validation.fromRecheck)) return {
+      if (!1 === (null === (QZ = ZZ.validation) || void 0 === QZ ? void 0 : QZ.ok) && (ZZ.validation.failedInGame || !ZZ.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === rt) return {
+      if (null === fZ) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const kt = Ft(tt, rt);
-      return !kt && tt.validation.ok ? {
+      const aZ = dZ(ZZ, fZ);
+      return !aZ && ZZ.validation.ok ? {
         kind: "active"
-      } : void 0 !== tt.preset ? {
+      } : void 0 !== ZZ.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: kt ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: aZ ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function mt(tt) {
-      return !(0, St.i)(tt.manifest.apiVersion)
+    function MZ(ZZ) {
+      return !(0, sZ.k)(ZZ.manifest.apiVersion)
     }
 
-    function yt(tt) {
-      return nt ??= tt.YV((0, dt.shaderPackTextures)()), nt
+    function XZ(ZZ) {
+      return CZ ??= ZZ.GV((0, gZ.shaderPackTextures)()), CZ
     }
 
-    function Ft(tt, rt) {
-      var Bt;
-      return (null === (Bt = tt.validation) || void 0 === Bt ? void 0 : Bt.headerVersion) !== yt(rt)
+    function dZ(ZZ, fZ) {
+      var QZ;
+      return (null === (QZ = ZZ.validation) || void 0 === QZ ? void 0 : QZ.headerVersion) !== XZ(fZ)
     }
 
-    function pt(tt) {
-      return Wt((async () => {
-        const rt = await (0, Dt.g)(!0);
-        (null !== tt || null !== rt && null !== (0, gt.q)(rt)) && Ct(rt, tt)
+    function EZ(ZZ) {
+      return qZ((async () => {
+        const fZ = await (0, NZ.c)(!0);
+        (null !== ZZ || null !== fZ && null !== (0, pZ.k)(fZ)) && iZ(fZ, ZZ)
       }))
     }
 
-    function st() {
-      return Wt((async () => {
-        (0, Lt.f)(null)
+    function tZ() {
+      return qZ((async () => {
+        (0, yZ.h)(null)
       }))
     }
 
-    function Ct(tt, rt) {
-      null !== tt && ct(tt, rt) && !(0, Yt.shaderPackPresetTestStopsForcing)(tt) ? (0, Lt.f)(null !== (0, gt.q)(tt) ? "builtIn" : "active") : (0, Lt.f)(null)
+    function iZ(ZZ, fZ) {
+      null !== ZZ && LZ(ZZ, fZ) && !(0, rZ.shaderPackPresetTestStopsForcing)(ZZ) ? (0, yZ.h)(null !== (0, pZ.k)(ZZ) ? "builtIn" : "active") : (0, yZ.h)(null)
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

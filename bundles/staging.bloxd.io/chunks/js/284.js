@@ -1,20 +1,14 @@
 export const id = 284;
-export const ids = [283, 284];
+export const ids = [284];
 export const modules = {
-  39197: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => kt
+  39653: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      coreDevTools: () => sZ,
+      devTools: () => GZ
     });
-    const kt = new Set(["chunkBorders"])
-  },
-  39191: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      coreDevTools: () => St,
-      devTools: () => Nt
-    });
-    var kt = Bt(1590);
-    const St = {
-      tools: Bt(39197).b,
+    var aZ = QZ(1614);
+    const sZ = {
+      tools: QZ(39658).c,
       downloadScene: async () => {
         throw new Error("This client can't download the scene")
       },
@@ -28,33 +22,33 @@ export const modules = {
         throw new Error("No game is drawing yet")
       }
     };
-    const Nt = new class {
+    const GZ = new class {
       constructor() {
-        this.host = St
+        this.host = sZ
       }
-      setHost(tt) {
-        this.host = null !== tt && void 0 !== tt ? tt : St
+      setHost(ZZ) {
+        this.host = null !== ZZ && void 0 !== ZZ ? ZZ : sZ
       }
-      supports(tt) {
-        return this.host.tools.has(tt)
+      supports(ZZ) {
+        return this.host.tools.has(ZZ)
       }
-      downloadScene(tt, rt) {
-        return this.host.downloadScene(tt, rt)
+      downloadScene(ZZ, fZ) {
+        return this.host.downloadScene(ZZ, fZ)
       }
-      setAmbientLightIntensity(tt) {
-        return this.host.setAmbientLightIntensity(tt)
+      setAmbientLightIntensity(ZZ) {
+        return this.host.setAmbientLightIntensity(ZZ)
       }
-      capturePhoto(tt, rt, Bt) {
-        return this.host.capturePhoto(tt, rt, Bt)
+      capturePhoto(ZZ, fZ, QZ) {
+        return this.host.capturePhoto(ZZ, fZ, QZ)
       }
       snapshotNextFrame() {
         return this.host.snapshotNextFrame()
       }
     };
-    (0, kt.jb)((() => {
-      Nt.setHost(St)
+    (0, aZ.ib)((() => {
+      GZ.setHost(sZ)
     }))
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

@@ -1,72 +1,72 @@
 export const id = 79;
 export const ids = [79];
 export const modules = {
-  39584: (tt, rt, Bt) => {
-    Bt.r(rt), Bt.d(rt, {
-      announceStoredTexturePack: () => St.b,
-      takeOneShotTexturePack: () => kt.j
+  40063: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      announceStoredTexturePack: () => sZ.c,
+      takeOneShotTexturePack: () => aZ.i
     });
-    var kt = Bt(39592),
-      St = Bt(39597)
+    var aZ = QZ(40068),
+      sZ = QZ(40074)
   },
-  39597: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => St,
-      d: () => Nt
+  40074: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => sZ,
+      g: () => GZ
     });
-    var kt = Bt(6415);
+    var aZ = QZ(6689);
 
-    function St() {
+    function sZ() {
       if ("undefined" === typeof BroadcastChannel) return null;
-      const tt = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+      const ZZ = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
       try {
-        const rt = new BroadcastChannel(kt.n);
-        rt.postMessage({
-          stored: tt
-        }), rt.close()
+        const fZ = new BroadcastChannel(aZ.i);
+        fZ.postMessage({
+          stored: ZZ
+        }), fZ.close()
       } catch {
         return null
       }
-      return tt
+      return ZZ
     }
 
-    function Nt(tt) {
-      const rt = "object" === typeof tt && null !== tt ? tt.stored : null;
-      return "string" === typeof rt ? rt : null
+    function GZ(ZZ) {
+      const fZ = "object" === typeof ZZ && null !== ZZ ? ZZ.stored : null;
+      return "string" === typeof fZ ? fZ : null
     }
   },
-  39592: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => gt,
-      f: () => St,
-      j: () => Nt
+  40068: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => pZ,
+      e: () => sZ,
+      i: () => GZ
     });
-    var kt = Bt(6415);
-    async function St(tt, rt, Bt) {
-      let St = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const Nt = gt(await tt.getItem(kt.h, rt));
-      if (null === Nt || St()) return null;
-      const Lt = await tt.getItem(kt.l, rt);
-      return St() ? null : (await async function(tt) {
-        await Promise.all([tt.removeItem(kt.h), tt.removeItem(kt.l)])
-      }(tt).catch(Bt), {
-        pack: Nt,
-        source: "string" === typeof Lt ? Lt : null
+    var aZ = QZ(6689);
+    async function sZ(ZZ, fZ, QZ) {
+      let sZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
+      const GZ = pZ(await ZZ.getItem(aZ.d, fZ));
+      if (null === GZ || sZ()) return null;
+      const yZ = await ZZ.getItem(aZ.h, fZ);
+      return sZ() ? null : (await async function(ZZ) {
+        await Promise.all([ZZ.removeItem(aZ.d), ZZ.removeItem(aZ.h)])
+      }(ZZ).catch(QZ), {
+        pack: GZ,
+        source: "string" === typeof yZ ? yZ : null
       })
     }
 
-    function Nt(tt) {
-      return (0, kt.s)() ? Promise.resolve(null) : St(tt, !1, (tt => {
-        console.error("Error removing temporary texture pack: ", tt)
-      }), kt.s)
+    function GZ(ZZ) {
+      return (0, aZ.t)() ? Promise.resolve(null) : sZ(ZZ, !1, (ZZ => {
+        console.error("Error removing temporary texture pack: ", ZZ)
+      }), aZ.t)
     }
 
-    function gt(tt) {
-      if ("object" !== typeof tt || null === tt) return null;
-      const rt = tt.metaData;
-      return "object" !== typeof rt || null === rt || "string" !== typeof rt.id ? null : tt
+    function pZ(ZZ) {
+      if ("object" !== typeof ZZ || null === ZZ) return null;
+      const fZ = ZZ.metaData;
+      return "object" !== typeof fZ || null === fZ || "string" !== typeof fZ.id ? null : ZZ
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

@@ -1,163 +1,163 @@
 export const id = 65;
 export const ids = [65];
 export const modules = {
-  55411: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      startPlayerCountDebug: () => Lt
+  55937: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      startPlayerCountDebug: () => yZ
     });
-    var kt = Bt(44349),
-      St = Bt(1652);
-    let Nt = 0,
-      gt = !1;
+    var aZ = QZ(44857),
+      sZ = QZ(2275);
+    let GZ = 0,
+      pZ = !1;
 
-    function Lt() {
-      gt || (gt = !0, (0, kt.d)((tt => {
-        "reset" !== tt.kind || tt.resume || (Nt = 0), Yt()
-      })), Yt())
+    function yZ() {
+      pZ || (pZ = !0, (0, aZ.b)((ZZ => {
+        "reset" !== ZZ.kind || ZZ.resume || (GZ = 0), rZ()
+      })), rZ())
     }
 
-    function Yt() {
-      const tt = kt.g.ids().length;
-      0 !== tt && tt !== Nt && (Nt = tt, (0, St.l)("playercount", `players ${tt}`))
+    function rZ() {
+      const ZZ = aZ.f.ids().length;
+      0 !== ZZ && ZZ !== GZ && (GZ = ZZ, (0, sZ.i)("playercount", `players ${ZZ}`))
     }
   },
-  44349: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => nt,
-      g: () => Yt,
-      j: () => dt
+  44857: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => CZ,
+      f: () => rZ,
+      g: () => gZ
     });
-    var kt = Bt(2579),
-      St = Bt(1588),
-      Nt = Bt(44e3),
-      gt = Bt(44005),
-      Lt = Bt(44019);
-    const Yt = new class {
+    var aZ = QZ(2645),
+      sZ = QZ(1610),
+      GZ = QZ(44476),
+      pZ = QZ(44481),
+      yZ = QZ(44501);
+    const rZ = new class {
       constructor() {
         this.members = new Map
       }
-      apply(tt) {
-        const rt = {
+      apply(ZZ) {
+        const fZ = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const kt of tt.qS) {
-          let tt = this.members.get(kt.zS);
-          if (tt || (tt = {
+        for (const aZ of ZZ.Ms) {
+          let ZZ = this.members.get(aZ.Xs);
+          if (ZZ || (ZZ = {
               name: null,
               settings: {}
-            }, this.members.set(kt.zS, tt), rt.added.push(kt.zS)), null !== kt.lS && (tt.name = kt.lS), null !== kt.oS || kt.eS.length > 0) {
-            const Bt = null === kt.oS ? {} : JSON.parse(kt.oS);
-            Object.assign(tt.settings, Bt);
-            for (const rt of kt.eS) delete tt.settings[rt], Bt[rt] = void 0;
-            rt.settingChanges.push({
-              playerId: kt.zS,
-              settings: Bt
+            }, this.members.set(aZ.Xs, ZZ), fZ.added.push(aZ.Xs)), null !== aZ.ds && (ZZ.name = aZ.ds), null !== aZ.Es || aZ.Hs.length > 0) {
+            const QZ = null === aZ.Es ? {} : JSON.parse(aZ.Es);
+            Object.assign(ZZ.settings, QZ);
+            for (const fZ of aZ.Hs) delete ZZ.settings[fZ], QZ[fZ] = void 0;
+            fZ.settingChanges.push({
+              playerId: aZ.Xs,
+              settings: QZ
             })
           }
         }
-        for (const kt of tt.HS) {
-          const tt = this.members.get(kt);
-          var Bt;
-          if (tt) this.members.delete(kt), rt.removed.push({
-            playerId: kt,
-            name: null !== (Bt = tt.name) && void 0 !== Bt ? Bt : void 0
+        for (const aZ of ZZ.Ps) {
+          const ZZ = this.members.get(aZ);
+          var QZ;
+          if (ZZ) this.members.delete(aZ), fZ.removed.push({
+            playerId: aZ,
+            name: null !== (QZ = ZZ.name) && void 0 !== QZ ? QZ : void 0
           })
         }
-        return rt
+        return fZ
       }
-      has(tt) {
-        return this.members.has(tt)
+      has(ZZ) {
+        return this.members.has(ZZ)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(tt) {
-        var rt, Bt;
-        return null !== (rt = null === (Bt = this.members.get(tt)) || void 0 === Bt ? void 0 : Bt.name) && void 0 !== rt ? rt : void 0
+      getName(ZZ) {
+        var fZ, QZ;
+        return null !== (fZ = null === (QZ = this.members.get(ZZ)) || void 0 === QZ ? void 0 : QZ.name) && void 0 !== fZ ? fZ : void 0
       }
-      getSettings(tt) {
-        var rt;
-        return null === (rt = this.members.get(tt)) || void 0 === rt ? void 0 : rt.settings
+      getSettings(ZZ) {
+        var fZ;
+        return null === (fZ = this.members.get(ZZ)) || void 0 === fZ ? void 0 : fZ.settings
       }
-      getSetting(tt, rt) {
-        var Bt;
-        return null === (Bt = this.members.get(tt)) || void 0 === Bt ? void 0 : Bt.settings[rt]
+      getSetting(ZZ, fZ) {
+        var QZ;
+        return null === (QZ = this.members.get(ZZ)) || void 0 === QZ ? void 0 : QZ.settings[fZ]
       }
       clear() {
         this.members.clear()
       }
     };
-    let Dt = {};
+    let NZ = {};
 
-    function dt(tt) {
-      return Dt[tt]
+    function gZ(ZZ) {
+      return NZ[ZZ]
     }
-    const xt = new St.d;
+    const IZ = new sZ.b;
 
-    function nt(tt) {
-      return xt.add(tt)
+    function CZ(ZZ) {
+      return IZ.add(ZZ)
     }
 
-    function Ut(tt) {
-      xt.callEach(tt, "a roster listener")
-    }(0, Lt.h)(Nt.eb, (tt => {
-      const rt = (0, gt.e)(Nt.eb, tt);
-      if (void 0 === rt) return;
-      const Bt = rt.qS.some((tt => {
+    function KZ(ZZ) {
+      IZ.callEach(ZZ, "a roster listener")
+    }(0, yZ.n)(GZ.Z, (ZZ => {
+      const fZ = (0, pZ.g)(GZ.Z, ZZ);
+      if (void 0 === fZ) return;
+      const QZ = fZ.Ms.some((ZZ => {
           let {
-            zS: rt,
-            lS: Bt
-          } = tt;
-          return null !== Bt && Yt.has(rt) && Yt.getName(rt) !== Bt
+            Xs: fZ,
+            ds: QZ
+          } = ZZ;
+          return null !== QZ && rZ.has(fZ) && rZ.getName(fZ) !== QZ
         })),
         {
-          added: St,
-          removed: Lt,
-          settingChanges: Dt
-        } = Yt.apply(rt),
-        dt = new Set;
-      for (const kt of Dt)
-        for (const tt in kt.settings) dt.add(tt);
-      const xt = Bt || St.length > 0 || Lt.length > 0;
-      (xt || dt.has("hideNameSeed")) && function() {
-        const tt = new Map;
-        for (const rt of Yt.ids()) {
-          const Bt = Yt.getName(rt),
-            kt = Yt.getSetting(rt, "hideNameSeed");
-          void 0 !== Bt && void 0 !== kt && null !== kt && tt.set(Bt, kt)
+          added: sZ,
+          removed: yZ,
+          settingChanges: NZ
+        } = rZ.apply(fZ),
+        gZ = new Set;
+      for (const aZ of NZ)
+        for (const ZZ in aZ.settings) gZ.add(ZZ);
+      const IZ = QZ || sZ.length > 0 || yZ.length > 0;
+      (IZ || gZ.has("hideNameSeed")) && function() {
+        const ZZ = new Map;
+        for (const fZ of rZ.ids()) {
+          const QZ = rZ.getName(fZ),
+            aZ = rZ.getSetting(fZ, "hideNameSeed");
+          void 0 !== QZ && void 0 !== aZ && null !== aZ && ZZ.set(QZ, aZ)
         }
-        kt.c.replaceAll(tt)
-      }(), Ut({
+        aZ.b.replaceAll(ZZ)
+      }(), KZ({
         kind: "roster",
-        members: xt,
-        settings: dt
+        members: IZ,
+        settings: gZ
       })
-    })), (0, Lt.h)(Nt.T, (tt => {
-      const rt = (0, gt.e)(Nt.T, tt);
-      if (void 0 !== rt) {
+    })), (0, yZ.n)(GZ.L, (ZZ => {
+      const fZ = (0, pZ.g)(GZ.L, ZZ);
+      if (void 0 !== fZ) {
         for (const {
-            nB: tt,
-            UB: Bt,
-            iB: kt
+            nZ: ZZ,
+            JZ: QZ,
+            cZ: aZ
           }
-          of rt) Dt[tt] = {
-          ...Dt[tt],
-          [Bt]: kt
+          of fZ) NZ[ZZ] = {
+          ...NZ[ZZ],
+          [QZ]: aZ
         };
-        Ut({
+        KZ({
           kind: "cosmetics",
-          updates: rt
+          updates: fZ
         })
       }
-    })), (0, Lt.c)((() => {
-      Yt.clear(), Dt = {}, kt.c.clear(), Ut({
+    })), (0, yZ.g)((() => {
+      rZ.clear(), NZ = {}, aZ.b.clear(), KZ({
         kind: "reset",
         resume: !1
       })
-    })), (0, Lt.e)((() => {
-      Yt.clear(), Ut({
+    })), (0, yZ.k)((() => {
+      rZ.clear(), KZ({
         kind: "reset",
         resume: !0
       })
@@ -165,4 +165,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

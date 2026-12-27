@@ -1,79 +1,442 @@
 export const id = 124;
-export const ids = [122, 124];
+export const ids = [124];
 export const modules = {
-  44046: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => kt,
-      e: () => St
+  42628: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => gZ,
+      f: () => yZ,
+      h: () => NZ,
+      i: () => rZ,
+      j: () => oZ
     });
-    const kt = "The world isn't loaded, so no blocks can be seen.",
-      St = "The world isn't loaded, so nothing in it can be seen."
+    var aZ = QZ(475),
+      sZ = QZ(2341),
+      GZ = QZ(8385);
+    class pZ {
+      constructor(ZZ, fZ) {
+        this.width = ZZ, this.capacity = fZ, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(ZZ * fZ)
+      }
+      push(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const QZ = this.data,
+          aZ = this.next * this.width;
+        for (let sZ = 0; sZ < this.width; sZ++) QZ[aZ + sZ] = ZZ[fZ + sZ];
+        this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
+      }
+      rows() {
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const QZ = [],
+          aZ = (this.next - this.size + this.capacity) % this.capacity;
+        for (let sZ = 0; sZ < this.size; sZ++) {
+          const GZ = (aZ + sZ) % this.capacity * this.width;
+          this.data[GZ + ZZ] >= fZ && QZ.push(Array.from(this.data.subarray(GZ, GZ + this.width)))
+        }
+        return QZ
+      }
+      lines() {
+        return this.rows().map((ZZ => ZZ.join(",")))
+      }
+    }
+    const yZ = 16,
+      rZ = {
+        idle: 0,
+        ZC: 1,
+        YV: 2,
+        mV: 3,
+        vv: 4
+      },
+      NZ = {
+        none: 0,
+        skipped: 1,
+        paced: 2,
+        drawn: 3
+      },
+      gZ = {
+        lockGained: 1,
+        lockLost: 2,
+        lockError: 3,
+        visible: 4,
+        hidden: 5,
+        focus: 6,
+        blur: 7,
+        jsClient: 8,
+        wasmClient: 9,
+        droppedCopies: 10,
+        stepsLost: 11,
+        cameraSetsLost: 12
+      },
+      IZ = 12e3,
+      CZ = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
+      KZ = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      vZ = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      uZ = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      qZ = ["nowMs", "change", "count"];
+
+    function zZ(ZZ) {
+      return "js" === ZZ ? gZ.jsClient : gZ.wasmClient
+    }
+    class hZ {
+      constructor() {
+        this.steps = new pZ(yZ, IZ), this.events = new pZ(KZ.length, IZ), this.frames = new pZ(vZ.length, IZ), this.cameraSets = new pZ(GZ.t, 256), this.changes = new pZ(qZ.length, 256)
+      }
+    }
+    const oZ = new class {
+      constructor() {
+        this.rings = null, this.sample = new Float64Array(KZ.length), this.startedClient = null, this.startedAtMs = 0
+      }
+      get client() {
+        return this.startedClient
+      }
+      start(ZZ, fZ) {
+        this.startedClient = ZZ, this.startedAtMs = performance.now(), null !== this.rings ? this.change(zZ(ZZ)) : fZ && this.allocate()
+      }
+      lockGained() {
+        this.allocate(), this.change(gZ.lockGained)
+      }
+      allocate() {
+        null === this.rings && (this.rings = new hZ, null !== this.startedClient && this.changeAt(this.startedAtMs, zZ(this.startedClient), 1))
+      }
+      step(ZZ, fZ) {
+        var QZ;
+        ZZ[fZ + 6] !== rZ.vv && (null === (QZ = this.rings) || void 0 === QZ || QZ.steps.push(ZZ, fZ))
+      }
+      cameraSet(ZZ, fZ) {
+        var QZ;
+        null === (QZ = this.rings) || void 0 === QZ || QZ.cameraSets.push(ZZ, fZ)
+      }
+      mouseMove(ZZ, fZ) {
+        const QZ = this.rings;
+        if (null === QZ) return;
+        const aZ = this.sample;
+        aZ[0] = ZZ.timeStamp, aZ[1] = performance.now(), aZ[2] = ZZ.movementX, aZ[3] = ZZ.movementY, aZ[4] = fZ ? 1 : 0, QZ.events.push(aZ)
+      }
+      frame(ZZ, fZ, QZ, aZ) {
+        const sZ = this.rings;
+        if (null === sZ || aZ === NZ.none) return;
+        const GZ = this.sample;
+        GZ[0] = performance.now(), GZ[1] = ZZ, GZ[2] = fZ, GZ[3] = QZ, GZ[4] = aZ, sZ.frames.push(GZ)
+      }
+      change(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), ZZ, fZ)
+      }
+      changeAt(ZZ, fZ, QZ) {
+        const aZ = this.rings;
+        if (null === aZ) return;
+        const sZ = this.sample;
+        sZ[0] = ZZ, sZ[1] = fZ, sZ[2] = QZ, aZ.changes.push(sZ)
+      }
+      dumpText() {
+        var ZZ, fZ;
+        const QZ = this.rings;
+        return [`look records (${this.startedClient}): ${CZ.join(",")}`, ...null !== (ZZ = null === QZ || void 0 === QZ ? void 0 : QZ.steps.lines()) && void 0 !== ZZ ? ZZ : [], `mousemove events: ${KZ.join(",")}`, ...null !== (fZ = null === QZ || void 0 === QZ ? void 0 : QZ.events.lines()) && void 0 !== fZ ? fZ : []].join("\n")
+      }
+      toJson(ZZ, fZ) {
+        var QZ;
+        const sZ = ZZ - 6e4,
+          GZ = this.rings,
+          pZ = function(ZZ, fZ) {
+            var QZ;
+            let aZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const GZ = null !== (QZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.rows(aZ, sZ)) && void 0 !== QZ ? QZ : [];
+            return {
+              columns: fZ,
+              fromMs: 0 === GZ.length ? null : GZ[0][aZ],
+              rows: GZ
+            }
+          };
+        return {
+          version: aZ.d,
+          client: null !== (QZ = this.startedClient) && void 0 !== QZ ? QZ : "not started",
+          savedAt: (new Date).toISOString(),
+          savedAtMs: ZZ,
+          keptMs: 6e4,
+          page: window.location.href,
+          userAgent: navigator.userAgent,
+          devicePixelRatio: window.devicePixelRatio,
+          screen: {
+            width: window.screen.width,
+            height: window.screen.height
+          },
+          gv: null !== document.pointerLockElement,
+          visibility: document.visibilityState,
+          ...fZ,
+          outcomes: rZ,
+          frameKinds: NZ,
+          changes: gZ,
+          lookSteps: pZ(null === GZ || void 0 === GZ ? void 0 : GZ.steps, CZ),
+          mouseMoves: pZ(null === GZ || void 0 === GZ ? void 0 : GZ.events, KZ, 1),
+          frames: pZ(null === GZ || void 0 === GZ ? void 0 : GZ.frames, vZ),
+          cameraSets: pZ(null === GZ || void 0 === GZ ? void 0 : GZ.cameraSets, uZ),
+          pageChanges: pZ(null === GZ || void 0 === GZ ? void 0 : GZ.changes, qZ)
+        }
+      }
+      save(ZZ) {
+        const fZ = JSON.stringify(this.toJson(performance.now(), ZZ));
+        (0, sZ.c)(new Blob([fZ], {
+          type: "application/json"
+        }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
+      }
+    }
   },
-  8095: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      $b: () => Gt,
-      A: () => yt,
-      Bb: () => jt,
-      Bc: () => rr,
-      D: () => Lr,
-      Db: () => Ot,
-      Ec: () => Tt,
-      F: () => Mt,
-      G: () => Vt,
-      Gc: () => ut,
-      Hb: () => qt,
-      I: () => gr,
-      Jb: () => lt,
-      Kb: () => ot,
-      Kc: () => Nr,
-      L: () => Wt,
-      Mc: () => St,
-      Ob: () => zt,
-      P: () => Ct,
-      Pb: () => et,
-      Pc: () => Dr,
-      R: () => st,
-      Sb: () => Sr,
-      T: () => gt,
-      Tb: () => Br,
-      Ub: () => Et,
-      X: () => Lt,
-      Y: () => kt,
-      Yb: () => Ht,
-      Z: () => Nt,
-      ab: () => Ft,
-      b: () => ht,
-      bc: () => vt,
-      c: () => wt,
-      dc: () => Pt,
-      e: () => Qt,
-      eb: () => dr,
-      h: () => Zt,
-      hb: () => nt,
-      hc: () => ct,
-      jc: () => At,
-      kb: () => Ut,
-      l: () => Xt,
-      lb: () => xt,
-      m: () => it,
-      mc: () => Jt,
-      pb: () => dt,
-      q: () => mt,
-      qc: () => It,
-      rb: () => Yt,
-      s: () => bt,
-      ub: () => pt,
-      uc: () => kr,
-      w: () => Yr,
-      wc: () => Rt,
-      x: () => Kt,
-      xb: () => Dt,
-      y: () => ft,
-      yc: () => tr
+  42626: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      LOOK_DEBUG_HEADER: () => IZ,
+      endLookDebugTake: () => hZ,
+      saveLookCapture: () => oZ,
+      startLookDebug: () => zZ
     });
-    const kt = 38,
-      St = 33.333333333333336,
-      Nt = {
+    var aZ = QZ(8385),
+      sZ = QZ(2275),
+      GZ = QZ(2586);
+    const pZ = new Map(Object.entries(aZ.F).map((ZZ => {
+      let [fZ, QZ] = ZZ;
+      return [QZ, fZ]
+    })));
+
+    function yZ(ZZ) {
+      return (0, GZ.u)(ZZ).toFixed(1)
+    }
+
+    function rZ(ZZ, fZ) {
+      return `camera set by ${pZ.get(ZZ[fZ+1])}: heading ${`${yZ(ZZ[fZ+2])} -> ${yZ(ZZ[fZ+4])}`} deg, pitch ${`${yZ(ZZ[fZ+3])} -> ${yZ(ZZ[fZ+5])}`} deg, at ${ZZ[fZ].toFixed(1)} ms`
+    }
+    var NZ = QZ(42628),
+      gZ = QZ(1241);
+    const IZ = 2;
+
+    function CZ(ZZ) {
+      return Number.isFinite(ZZ) ? String(Math.round(10 * ZZ) / 10) : String(ZZ)
+    }
+
+    function KZ(ZZ) {
+      return Number.isFinite(ZZ) ? ZZ.toFixed(1) : String(ZZ)
+    }
+    class vZ {
+      constructor() {
+        this.frames = 0, this.looked = 0, this.idle = 0, this.YV = 0, this.pastLimit = 0, this.lockSkips = 0, this.vv = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
+      }
+      moved() {
+        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.YV > 0 || this.dropped > 0 || this.cameraSets > 0
+      }
+      unlooked() {
+        return this.locklessFrames > 0 && this.pointerMoves >= 2 && 0 === this.rawFrames
+      }
+      inputWorthLogging() {
+        return this.locklessFrames > 0 || this.unpointedDrops > 0 || this.menuDrops > 0 || this.frozenDrops > 0
+      }
+      hasEvent() {
+        return this.YV > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
+      }
+    }
+    class uZ {
+      constructor() {
+        var ZZ = this;
+        this.topicOn = (0, sZ.l)("look"), this.remote = (0, sZ.m)(), this.tally = new vZ, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(fZ) {
+          let QZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+          if (NZ.j.step(fZ, QZ), !ZZ.topicOn) return;
+          const aZ = fZ[QZ],
+            sZ = fZ[QZ + 1],
+            GZ = fZ[QZ + 2],
+            pZ = fZ[QZ + 3],
+            yZ = fZ[QZ + 4],
+            rZ = fZ[QZ + 5],
+            gZ = fZ[QZ + 6],
+            IZ = fZ[QZ + 7],
+            vZ = fZ[QZ + 8],
+            uZ = fZ[QZ + 9],
+            qZ = ZZ.tally;
+          switch (qZ.frames++, qZ.menuFrames += fZ[QZ + 10], qZ.frozenFrames += fZ[QZ + 11], qZ.locklessFrames += fZ[QZ + 12], qZ.unpointedDrops += fZ[QZ + 13], qZ.menuDrops += fZ[QZ + 14], qZ.frozenDrops += fZ[QZ + 15], gZ) {
+            case NZ.i.idle:
+              return void qZ.idle++;
+            case NZ.i.vv:
+              return void qZ.vv++;
+            case NZ.i.mV:
+              return qZ.lockSkips++, void(0 === GZ && 0 === pZ || ZZ.outlier(`lock skip dropped raw (${CZ(GZ)}, ${CZ(pZ)}) at ${KZ(aZ)} ms`))
+          }
+          qZ.looked++, Number.isFinite(sZ) && (qZ.dtMin = Math.min(qZ.dtMin, sZ), qZ.dtMax = Math.max(qZ.dtMax, sZ), qZ.dtSum += sZ, sZ > 0 && (qZ.peakRate = Math.max(qZ.peakRate, Math.hypot(yZ, rZ) / sZ))), qZ.raw[0] += GZ, qZ.raw[1] += pZ, 0 === GZ && 0 === pZ || qZ.rawFrames++, qZ.turned[0] += yZ, qZ.turned[1] += rZ;
+          const zZ = Math.abs(GZ) > uZ || Math.abs(pZ) > uZ,
+            hZ = `raw (${CZ(GZ)}, ${CZ(pZ)}) over ${KZ(sZ)} ms, limit ${CZ(uZ)}, filter v (${IZ.toFixed(3)}, ${vZ.toFixed(3)}) px/ms, at ${KZ(aZ)} ms`;
+          gZ === NZ.i.YV ? (qZ.YV++, ZZ.outlier(`spike put right: ${hZ} -> turned (${CZ(yZ)}, ${CZ(rZ)})`)) : zZ ? (qZ.pastLimit++, ZZ.outlier(`kept past limit: ${hZ}`)) : sZ > 50 && (qZ.longFrames++, ZZ.remote || ZZ.outlier(`long frame: ${hZ}, turned in full`))
+        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = ZZ => {
+          this.pointerType = ZZ.pointerType, this.pointerMoved = "pointermove" === ZZ.type
+        }, this.onMouseMove = ZZ => {
+          var fZ;
+          const QZ = null !== document.pointerLockElement;
+          if (NZ.j.mouseMove(ZZ, QZ), !this.topicOn) return;
+          const aZ = this.tally,
+            {
+              movementX: sZ,
+              movementY: GZ
+            } = ZZ;
+          aZ.events++, aZ.pointers.set(this.pointerType, (null !== (fZ = aZ.pointers.get(this.pointerType)) && void 0 !== fZ ? fZ : 0) + 1);
+          const pZ = Math.max(Math.abs(sZ), Math.abs(GZ));
+          aZ.eventMax = Math.max(aZ.eventMax, pZ), pZ > 0 && ("touch" !== this.pointerType || this.pointerMoved) && aZ.pointerMoves++, pZ >= 200 && (aZ.bigEvents++, this.eventOutlier(`big mousemove (${sZ}, ${GZ}) at ${KZ(ZZ.timeStamp)} ms, lock ${QZ?"held":"free"}`))
+        }, this.onLockChange = () => {
+          const ZZ = document.pointerLockElement;
+          ZZ ? NZ.j.lockGained() : NZ.j.change(NZ.c.lockLost), this.topicOn && (0, sZ.i)("look", `pointer lock ${ZZ?`gained (${ZZ.tagName.toLowerCase()})`:"lost"} at ${KZ(performance.now())} ms`)
+        }, this.onLockError = () => {
+          NZ.j.change(NZ.c.lockError), this.topicOn && (0, sZ.i)("look", `pointer lock request failed at ${KZ(performance.now())} ms`)
+        }, this.onVisibility = () => {
+          NZ.j.change("hidden" === document.visibilityState ? NZ.c.hidden : NZ.c.visible), this.topicOn && (0, sZ.i)("look", `page ${document.visibilityState} at ${KZ(performance.now())} ms`)
+        }, this.onFocus = () => {
+          NZ.j.change(NZ.c.focus)
+        }, this.onBlur = () => {
+          NZ.j.change(NZ.c.blur)
+        }, this.flush = () => {
+          if (this.takeRecords(), !this.topicOn) return;
+          const ZZ = this.tally;
+          if (this.tally = new vZ, !ZZ.moved()) return;
+          if (this.remote && !ZZ.hasEvent()) {
+            const fZ = performance.now();
+            if (!ZZ.unlooked() || fZ - this.unlookedAtMs < 1e4) return;
+            this.unlookedAtMs = fZ
+          }
+          const fZ = ZZ.looked > 0 ? ZZ.dtSum / ZZ.looked : NaN,
+            QZ = [`${ZZ.frames} frames (${ZZ.looked} looked, ${ZZ.idle} idle${"wasm"===NZ.j.client?`, ${ZZ.vv} carried`:""})`, `dt avg ${KZ(fZ)} min ${KZ(ZZ.dtMin)} max ${KZ(ZZ.dtMax)}, ${ZZ.longFrames} long`, `${ZZ.events} mousemoves (max ${CZ(ZZ.eventMax)} px, ${ZZ.bigEvents} big)`, `raw (${CZ(ZZ.raw[0])}, ${CZ(ZZ.raw[1])}) turned (${CZ(ZZ.turned[0])}, ${CZ(ZZ.turned[1])})`, `peak ${ZZ.peakRate.toFixed(2)} px/ms`, `put right ${ZZ.YV}, past limit ${ZZ.pastLimit}, lock skips ${ZZ.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
+          ZZ.dropped > 0 && QZ.push(`${ZZ.dropped} doubled spike copies dropped`), ZZ.cameraSets > 0 && QZ.push(`${ZZ.cameraSets} camera sets`), ZZ.cameraSetsLost > 0 && QZ.push(`${ZZ.cameraSetsLost} camera set records lost`), ZZ.lost > 0 && QZ.push(`${ZZ.lost} records lost`), ZZ.suppressed > 0 && QZ.push(`${ZZ.suppressed} outlier lines not shown`), (0, sZ.i)("look", `1s: ${QZ.join("; ")}`);
+          const aZ = [];
+          ZZ.events > 0 && aZ.push(`moves by pointer: ${Array.from(ZZ.pointers,(ZZ=>{let[fZ,QZ]=ZZ;return`${fZ} ${QZ}`})).join(", ")}`), "wasm" === NZ.j.client && aZ.push(`menu ${ZZ.menuFrames}, frozen ${ZZ.frozenFrames}, lockless ${ZZ.locklessFrames} frames`, `moves dropped: unpointed ${ZZ.unpointedDrops}, menu ${ZZ.menuDrops}, frozen ${ZZ.frozenDrops}`), aZ.length > 0 && (!this.remote || ZZ.inputWorthLogging()) && (0, sZ.i)("look", `1s input: ${aZ.join("; ")}`)
+        }
+      }
+      start(ZZ, fZ) {
+        if (NZ.j.start(ZZ, null !== document.pointerLockElement), this.takes = fZ, this.topicOn) {
+          const {
+            screen: fZ
+          } = window;
+          (0, sZ.i)("look", `start: ${ZZ} client, dpr ${window.devicePixelRatio}, screen ${fZ.width}x${fZ.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
+        }
+        if (!this.started) {
+          if (this.started = !0, (0, gZ.c)("mousemove", this.onMouseMove), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
+            for (const ZZ of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(ZZ, this.onPointer, {
+              capture: !0,
+              passive: !0
+            });
+          this.topicOn && !this.remote && (0, sZ.g)("look", (() => NZ.j.dumpText()))
+        }
+      }
+      outlier(ZZ) {
+        const fZ = this.tally;
+        fZ.outliers >= 20 ? fZ.suppressed++ : (fZ.outliers++, (0, sZ.i)("look", ZZ))
+      }
+      eventOutlier(ZZ) {
+        const fZ = this.tally;
+        fZ.eventLines >= 10 ? fZ.suppressed++ : (fZ.eventLines++, (0, sZ.i)("look", ZZ))
+      }
+      takeRecords() {
+        if (null === this.takes) return;
+        const ZZ = this.takes.look();
+        if (ZZ.length >= IZ) {
+          this.counted(NZ.c.stepsLost, ZZ[0]), this.counted(NZ.c.droppedCopies, ZZ[1]);
+          for (let fZ = IZ; fZ + NZ.f <= ZZ.length; fZ += NZ.f) this.record(ZZ, fZ)
+        }
+        const fZ = this.takes.cameraSets();
+        if (fZ.length >= aZ.q) {
+          this.counted(NZ.c.cameraSetsLost, fZ[0]);
+          for (let ZZ = aZ.q; ZZ + aZ.t <= fZ.length; ZZ += aZ.t) NZ.j.cameraSet(fZ, ZZ), this.topicOn && (this.tally.cameraSets++, this.outlier(rZ(fZ, ZZ)))
+        }
+      }
+      counted(ZZ, fZ) {
+        if (0 === fZ) return;
+        if (NZ.j.change(ZZ, fZ), !this.topicOn) return;
+        const QZ = this.tally;
+        ZZ === NZ.c.droppedCopies ? QZ.dropped += fZ : ZZ === NZ.c.stepsLost ? QZ.lost += fZ : QZ.cameraSetsLost += fZ
+      }
+      endTake() {
+        this.takeRecords(), this.takes = null
+      }
+    }
+    let qZ = null;
+
+    function zZ(ZZ) {
+      let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      return qZ ??= new uZ, qZ.start(ZZ, fZ), qZ.record
+    }
+
+    function hZ() {
+      var ZZ;
+      null === (ZZ = qZ) || void 0 === ZZ || ZZ.endTake()
+    }
+    async function oZ(ZZ) {
+      var fZ;
+      null === (fZ = qZ) || void 0 === fZ || fZ.takeRecords();
+      const {
+        clientHintsRead: aZ,
+        debugDeviceLines: sZ
+      } = await QZ.e(38).then((() => QZ(13972)));
+      await aZ, NZ.j.save({
+        ...ZZ,
+        device: sZ()
+      })
+    }
+  },
+  8385: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      $: () => yZ,
+      $b: () => wZ,
+      Ab: () => SZ,
+      Bc: () => UZ,
+      C: () => zZ,
+      Cb: () => WZ,
+      Dc: () => kZ,
+      Eb: () => YZ,
+      F: () => dZ,
+      H: () => yf,
+      Hb: () => FZ,
+      Hc: () => Gf,
+      Ib: () => TZ,
+      Kb: () => OZ,
+      Kc: () => sZ,
+      L: () => vZ,
+      Nb: () => RZ,
+      Nc: () => Nf,
+      P: () => PZ,
+      Qb: () => sf,
+      R: () => pf,
+      Sb: () => Qf,
+      U: () => qZ,
+      W: () => HZ,
+      Wb: () => BZ,
+      Y: () => iZ,
+      Yb: () => mZ,
+      _: () => pZ,
+      bb: () => aZ,
+      d: () => AZ,
+      dc: () => lZ,
+      e: () => bZ,
+      f: () => JZ,
+      fb: () => GZ,
+      g: () => cZ,
+      gc: () => LZ,
+      h: () => oZ,
+      hb: () => EZ,
+      ic: () => eZ,
+      kc: () => DZ,
+      l: () => nZ,
+      lb: () => gf,
+      mb: () => CZ,
+      mc: () => VZ,
+      nb: () => KZ,
+      o: () => uZ,
+      ob: () => IZ,
+      pc: () => xZ,
+      q: () => XZ,
+      rb: () => gZ,
+      sb: () => rZ,
+      sc: () => af,
+      t: () => MZ,
+      uc: () => jZ,
+      vb: () => tZ,
+      vc: () => Zf,
+      w: () => rf,
+      wb: () => NZ,
+      yc: () => ff,
+      z: () => hZ
+    });
+    const aZ = 38,
+      sZ = 33.333333333333336,
+      GZ = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -113,30 +476,30 @@ export const modules = {
         RenderDrawUs: 36,
         RenderEmitUs: 37
       },
-      gt = {
+      pZ = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      Lt = {
+      yZ = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      Yt = {
+      rZ = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      Dt = {
+      NZ = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      dt = {
+      gZ = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
@@ -148,12 +511,12 @@ export const modules = {
         PlacedLateNear: 1024,
         PlacedLateFar: 2048
       },
-      xt = {
+      IZ = {
         PlayerBound: 32,
         JoinPreload: 64
       },
-      nt = 18,
-      Ut = {
+      CZ = 20,
+      KZ = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -171,15 +534,17 @@ export const modules = {
         WorldgenResults: 14,
         WorldgenWorkerMs: 15,
         WorldgenKept: 16,
-        WorldgenReplaced: 17
+        WorldgenReplaced: 17,
+        RequestsWaiting: 18,
+        OldestRequestMs: 19
       },
-      Mt = {
+      vZ = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2,
         Break: 3
       },
-      it = {
+      uZ = {
         Block: 0,
         CanChange: 1,
         Rule: 2,
@@ -188,29 +553,31 @@ export const modules = {
         Capture: 12,
         Undos: 13,
         UndoAgeMs: 14,
-        Words: 15
+        AltHeld: 15,
+        BreakHeld: 16,
+        Words: 17
       },
-      Wt = {
+      qZ = {
         Default: 0,
         Cell: 1,
         Area: 2,
         Type: 3
       },
-      ft = {
+      zZ = {
         Length: 1,
         NotFinite: 2,
         ZeroDirection: 3,
         OutOfRange: 4,
         UnknownKind: 5
       },
-      Kt = {
+      hZ = {
         SetCamDir: 1,
         SetCameraZoom: 2,
         PlayerZoom: 3,
         ForcedDirection: 4,
         ScriptedPose: 449
       },
-      Zt = {
+      oZ = {
         Leaves: 1,
         SnowDrop: 2,
         SnowFlurry: 4,
@@ -221,17 +588,25 @@ export const modules = {
         CrystalGlint: 128,
         OreGlint: 256
       },
-      Xt = {
-        Low: 0,
+      nZ = {
+        LabLow: 0,
         Default: 1,
-        High: 2
+        High: 2,
+        LowPack: 3,
+        Phone: 4,
+        PhoneLowPack: 5
       },
-      Qt = 16,
-      wt = 262144,
-      ht = 524288,
-      Ot = 8,
-      jt = 1,
-      Pt = {
+      JZ = {
+        LowPack: 0,
+        Phone: 0,
+        PhoneLowPack: 0
+      },
+      cZ = 16,
+      bZ = 524288,
+      AZ = 1048576,
+      WZ = 8,
+      SZ = 1,
+      LZ = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -242,22 +617,22 @@ export const modules = {
         Stale: 7,
         Audit: 8
       },
-      ct = {
+      eZ = {
         Empty: 1,
         OldGeneration: 2,
         Waiting: 4,
         KeptLast: 8
       },
-      bt = 6,
-      mt = 1,
-      yt = {
+      MZ = 6,
+      XZ = 1,
+      dZ = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      Ft = {
+      EZ = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -285,12 +660,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      pt = {
+      tZ = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      st = {
+      iZ = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -344,7 +719,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      Ct = {
+      HZ = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -354,10 +729,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      Vt = 4,
-      Tt = 4,
-      ut = 65535,
-      Jt = {
+      PZ = 4,
+      UZ = 4,
+      kZ = 65535,
+      VZ = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -370,7 +745,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      At = {
+      DZ = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -378,12 +753,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      qt = 88,
-      zt = 0,
-      lt = 24,
-      ot = 48,
-      et = 80,
-      Ht = {
+      YZ = 88,
+      OZ = 0,
+      FZ = 24,
+      TZ = 48,
+      RZ = 80,
+      mZ = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -394,18 +769,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      vt = {
+      lZ = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      It = {
+      xZ = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      Gt = {
+      wZ = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -423,34 +798,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      Rt = {
+      jZ = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      Et = 65535,
-      tr = {
+      BZ = 65535,
+      Zf = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      rr = {
+      ff = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      Br = 2,
-      kr = {
+      Qf = 2,
+      af = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      Sr = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      Nr = {
+      sf = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      Gf = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -464,7 +839,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      gr = {
+      pf = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -491,7 +866,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      Lr = {
+      yf = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -649,8 +1024,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      Yr = 8,
-      Dr = {
+      rf = 8,
+      Nf = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -676,921 +1051,8 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      dr = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
-  },
-  43988: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      e: () => it,
-      i: () => Zt,
-      k: () => Kt,
-      m: () => Wt
-    });
-    var kt = Bt(19),
-      St = Bt(43997),
-      Nt = Bt(41968),
-      gt = Bt(44e3),
-      Lt = Bt(43985),
-      Yt = Bt(44005),
-      Dt = Bt(44019);
-
-    function dt(tt) {
-      var rt, Bt;
-      const kt = (0, Nt.l)();
-      return kt ? null === (rt = (0, St.d)(kt.api, tt[0], tt[1], tt[2])) || void 0 === rt || null === (Bt = rt.persisted) || void 0 === Bt ? void 0 : Bt.shared : void 0
-    }
-
-    function xt(tt) {
-      return `${tt[0]},${tt[1]},${tt[2]}`
-    }
-    const nt = new Map;
-    let Ut = null,
-      Mt = 0;
-
-    function it() {
-      return Mt
-    }
-
-    function Wt(tt) {
-      const rt = null !== Ut && Ut.key === xt(tt.pos) ? Ut.type : null;
-      if (null === rt) return tt;
-      let Bt = null;
-      if ("Iron" === rt) {
-        const {
-          cachedPasskey: rt,
-          ...kt
-        } = ft(tt.pos);
-        Bt = {
-          BD: null !== rt && void 0 !== rt ? rt : [0, 0, 0, 0],
-          ...kt
-        }
-      }
-      return {
-        ...tt,
-        type: rt,
-        ironChest: Bt
-      }
-    }
-
-    function ft(tt) {
-      const rt = dt(tt),
-        Bt = null === rt || void 0 === rt ? void 0 : rt.ownerDbId,
-        kt = function(tt) {
-          var rt;
-          let Bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dt(tt);
-          const kt = xt(tt),
-            St = nt.get(kt);
-          return St ? St.lastOpened < (null !== (rt = null === Bt || void 0 === Bt ? void 0 : Bt.passkeyLastUpdated) && void 0 !== rt ? rt : 0) ? (nt.delete(kt), null) : [...St.BD] : null
-        }(tt, rt);
-      return void 0 === Bt ? {
-        cachedPasskey: kt
-      } : {
-        ownerDbId: Bt,
-        cachedPasskey: kt
-      }
-    }(0, Dt.h)(gt.e, (tt => {
-      const rt = (0, Yt.e)(gt.e, tt);
-      if (!(0, Yt.c)(rt) || rt.nk) return;
-      if (Mt++, !rt.Lk || null === rt.dk) return void(Ut = null);
-      const Bt = xt(rt.dk);
-      Ut = {
-        key: Bt,
-        type: rt.Dk
-      }, null !== rt.xk && nt.set(Bt, {
-        BD: [...rt.xk],
-        lastOpened: Date.now()
-      })
-    })), (0, Dt.c)((() => {
-      nt.clear(), Ut = null, Mt++
-    })), (0, Dt.e)((() => {
-      kt.g.Fx("gameConnectionResumed"), null !== Ut && (Ut = null, Mt++, kt.g.Fx("chestToggleFromServer", !1, !0))
-    }));
-    const Kt = {
-        boardEditRequested: {
-          watch: tt => (0, kt.j)("EditBoard", (rt => {
-            let {
-              pos: Bt
-            } = rt;
-            if (null === Bt) return void tt(null);
-            const kt = (0, Nt.l)(),
-              St = (0, Nt.A)();
-            kt && St && tt(St.readBoardToEdit(kt.api, kt.chunks, Bt))
-          }))
-        },
-        ironChestOpenRequested: {
-          watch: tt => (0, kt.j)("OpenIronChest", (rt => {
-            let {
-              pos: Bt
-            } = rt;
-            tt(function(tt) {
-              return {
-                pos: tt,
-                ...ft(tt)
-              }
-            }(Bt))
-          }))
-        }
-      },
-      Zt = {
-        writeOnBoard(tt) {
-          var rt;
-          let {
-            pos: Bt,
-            text: kt,
-            Dd: St,
-            textSize: gt
-          } = tt;
-          null === (rt = (0, Nt.l)()) || void 0 === rt || rt.send(Lt.e.UpdateBoard, (0, Lt.gb)({
-            Ld: Bt,
-            Yd: kt,
-            Dd: St,
-            dd: gt
-          }))
-        },
-        writeBook(tt) {
-          var rt;
-          let {
-            pages: Bt,
-            title: kt,
-            published: St
-          } = tt;
-          null === (rt = (0, Nt.l)()) || void 0 === rt || rt.send(Lt.e.UpdateBook, (0, Lt.kb)({
-            SD: Bt,
-            ND: kt,
-            gD: St
-          }))
-        },
-        writeNameTag(tt) {
-          var rt;
-          null === (rt = (0, Nt.l)()) || void 0 === rt || rt.send(Lt.e.UpdateNameTag, tt)
-        },
-        setCustomLobbyBlock(tt) {
-          let {
-            pos: rt,
-            blockName: Bt
-          } = tt;
-          const kt = (0, Nt.A)(),
-            St = (0, Nt.l)();
-          kt && St && St.send(Lt.e.SetCustomLobbyBlock, (0, Lt.U)({
-            Id: kt.blockIdOf(Bt),
-            vd: rt
-          }))
-        }
-      }
-  },
-  44031: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => xt,
-      e: () => gt,
-      g: () => dt
-    });
-    var kt = Bt(43977),
-      St = Bt(8079),
-      Nt = Bt(41968);
-
-    function gt() {
-      var tt;
-      const rt = null === (tt = (0, Nt.l)()) || void 0 === tt ? void 0 : tt.api.localId;
-      return void 0 === rt || rt === kt.ad ? null : String(rt)
-    }
-    const Lt = new Set;
-    let Yt = null;
-
-    function Dt() {
-      const tt = (0, Nt.l)();
-      if (null === tt) return;
-      let rt = null;
-      for (const kt of Lt) try {
-        kt.follow(tt)
-      } catch (Bt) {
-        rt ??= {
-          error: Bt
-        }
-      }
-      if (null !== rt) throw rt.error
-    }
-
-    function dt(tt) {
-      let rt = null,
-        Bt = null,
-        kt = !1;
-      const gt = {
-        follow(St) {
-          if (kt || St === rt) return;
-          const Nt = Bt;
-          if (rt = St, Bt = null, null === Nt || void 0 === Nt || Nt(), kt) return;
-          const gt = tt(St);
-          kt ? gt() : Bt = gt
-        }
-      };
-      Lt.add(gt), Yt ??= (0, St.r)(Dt);
-      const dt = () => {
-          var tt;
-          (kt = !0, Lt.delete(gt), 0 === Lt.size) && (null === (tt = Yt) || void 0 === tt || tt(), Yt = null);
-          const St = Bt;
-          rt = null, Bt = null, null === St || void 0 === St || St()
-        },
-        xt = (0, Nt.l)();
-      if (null !== xt) try {
-        gt.follow(xt)
-      } catch (nt) {
-        throw dt(), nt
-      }
-      return dt
-    }
-
-    function xt(tt, rt, Bt) {
-      return {
-        current: () => {
-          const Bt = (0, Nt.l)();
-          return null === Bt ? rt : tt(Bt)()
-        },
-        watch: rt => dt((kt => {
-          const St = tt(kt);
-          let Nt = St();
-          return rt(Nt), Bt((() => {
-            const tt = St();
-            tt !== Nt && (Nt = tt, rt(tt))
-          }))
-        }))
-      }
-    }
-  },
-  44027: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => Dt
-    });
-    var kt = Bt(41968),
-      St = Bt(44031),
-      Nt = Bt(44037);
-
-    function gt() {
-      var tt, rt;
-      return null !== (tt = null === (rt = (0, kt.l)()) || void 0 === rt ? void 0 : rt.itemBridgeSources) && void 0 !== tt ? tt : Nt.b
-    }
-
-    function Lt(tt) {
-      return {
-        current: () => gt().states[tt].current(),
-        watch: rt => (0, St.g)((Bt => {
-          const kt = Bt.itemBridgeSources.states[tt];
-          return rt(kt.current()), kt.watch(rt)
-        }))
-      }
-    }
-
-    function Yt(tt) {
-      return {
-        watch: rt => (0, St.g)((Bt => Bt.itemBridgeSources.events[tt].watch(rt)))
-      }
-    }
-    const Dt = {
-      states: {
-        inventory: Lt("inventory"),
-        hotbar: Lt("hotbar"),
-        crafting: Lt("crafting"),
-        heldItemAim: Lt("heldItemAim")
-      },
-      events: {
-        hotbarSlotRequested: Yt("hotbarSlotRequested"),
-        hotbarScrolled: Yt("hotbarScrolled"),
-        numberKeyPressed: Yt("numberKeyPressed"),
-        inventoryDropRequested: Yt("inventoryDropRequested"),
-        chestToggled: Yt("chestToggled"),
-        chestRefreshed: Yt("chestRefreshed"),
-        inventorySynced: Yt("inventorySynced"),
-        enchantingTableOpened: Yt("enchantingTableOpened")
-      },
-      commands: {
-        selectHotbarSlot: tt => gt().commands.selectHotbarSlot(tt),
-        removeInventoryItem: tt => gt().commands.removeInventoryItem(tt),
-        swapInventorySlots: tt => gt().commands.swapInventorySlots(tt),
-        moveInventoryItem: tt => gt().commands.moveInventoryItem(tt),
-        quickMoveInventoryItem: tt => gt().commands.quickMoveInventoryItem(tt),
-        closeChest: tt => gt().commands.closeChest(tt),
-        focusCrafting: tt => gt().commands.focusCrafting(tt),
-        craftRecipe: tt => gt().commands.craftRecipe(tt),
-        salvageItem: tt => gt().commands.salvageItem(tt),
-        enchantItem: tt => gt().commands.enchantItem(tt)
-      },
-      queries: {
-        enchantingOffer: tt => gt().queries.enchantingOffer(tt)
-      }
-    }
-  },
-  44037: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => Yt
-    });
-    var kt = Bt(44046),
-      St = Bt(42542);
-
-    function Nt(tt) {
-      return {
-        current: () => tt,
-        watch: () => () => {}
-      }
-    }
-
-    function gt() {}
-    const Lt = Object.freeze([0, 0, 0]),
-      Yt = {
-        states: {
-          health: Nt({
-            health: null,
-            maxHealth: null,
-            shield: null,
-            maxShield: null
-          }),
-          inventory: Nt({
-            player: [],
-            chestOrCreative: [],
-            chest: null,
-            creative: !1,
-            selectedSlot: 0,
-            freeSlots: 0
-          }),
-          hotbar: Nt({
-            items: [],
-            ammo: 0,
-            selectedSlot: null
-          }),
-          stationItems: Nt({
-            enchantable: {},
-            salvageable: {}
-          }),
-          itemInfo: Nt({}),
-          creativeVisibility: Nt({
-            publicLobby: !1,
-            shownInGame: {}
-          }),
-          aura: Nt(null),
-          heldItemAim: Nt({
-            gun: !1,
-            aimable: !1,
-            chargeName: null,
-            dashName: null
-          }),
-          crouching: Nt(!1),
-          gliderBoostFuel: Nt(0),
-          flight: Nt({
-            canFly: !1,
-            flying: !1
-          }),
-          crafting: Nt({
-            focus: null,
-            recipes: [],
-            detail: null
-          }),
-          players: Nt({
-            ids: [],
-            byId: {},
-            localId: null
-          }),
-          lobbyLeaderboardRows: Nt({}),
-          fullInventory: Nt(!1),
-          crosshairTarget: Nt({
-            interactPrompt: null,
-            blockText: null,
-            neededTool: null
-          }),
-          localPlayerAlive: Nt(!0),
-          freeCamera: Nt({
-            allowed: !1,
-            movesFly: !1
-          }),
-          replay: Nt(null),
-          replayEdits: Nt(null),
-          replayRecorder: Nt(St.d),
-          replayVideoExporting: Nt(!1)
-        },
-        events: {
-          hotbarSlotRequested: {
-            watch: () => () => {}
-          },
-          hotbarScrolled: {
-            watch: () => () => {}
-          },
-          hotbarDropRequested: {
-            watch: () => () => {}
-          },
-          inventoryDropRequested: {
-            watch: () => () => {}
-          },
-          numberKeyPressed: {
-            watch: () => () => {}
-          },
-          chestToggled: {
-            watch: () => () => {}
-          },
-          chestRefreshed: {
-            watch: () => () => {}
-          },
-          inventorySynced: {
-            watch: () => () => {}
-          },
-          enchantingTableOpened: {
-            watch: () => () => {}
-          },
-          cosmeticsUpdated: {
-            watch: () => () => {}
-          },
-          shotDamageToShow: {
-            watch: () => () => {}
-          },
-          boardEditRequested: {
-            watch: () => () => {}
-          },
-          kill: {
-            watch: () => () => {}
-          },
-          chatReceived: {
-            watch: () => () => {}
-          },
-          chatRemoved: {
-            watch: () => () => {}
-          },
-          ironChestOpenRequested: {
-            watch: () => () => {}
-          },
-          localEffectUpdated: {
-            watch: () => () => {}
-          },
-          localPlayerAliveSet: {
-            watch: () => () => {}
-          },
-          replayUiActionRequested: {
-            watch: () => () => {}
-          },
-          replayViewerRequested: {
-            watch: () => () => {}
-          }
-        },
-        commands: {
-          selectHotbarSlot: gt,
-          removeInventoryItem: () => !1,
-          swapInventorySlots: () => !1,
-          moveInventoryItem: () => !1,
-          quickMoveInventoryItem: () => null,
-          closeChest: gt,
-          setInventoryOpen: gt,
-          changeIronChestPasskey: gt,
-          dragReplayCamera: gt,
-          applyTemporaryThirdPerson: gt,
-          holdEmoteWheel: gt,
-          recordFlyingMiddleText: gt,
-          focusCrafting: gt,
-          craftRecipe: () => ({
-            yx: 0,
-            mY: null,
-            amountAddedToSlot: 0
-          }),
-          salvageItem: () => !1,
-          enchantItem: gt,
-          setShopOpen: gt,
-          buyShopItem: gt,
-          saveBedwarsQuickBuy: gt,
-          setLobbyPromoShown: gt,
-          lobbyManage: gt,
-          sendChatMessage: () => !1,
-          ignorePlayer: gt,
-          reportPlayer: gt,
-          reportWorldCodeChat: gt,
-          requestDiscordReportKey: gt,
-          reportLobbyOrGame: gt,
-          playEmote: gt,
-          updateMyCosmetic: gt,
-          writeOnBoard: gt,
-          writeBook: gt,
-          writeNameTag: gt,
-          setCustomLobbyBlock: gt,
-          openIronChest: gt,
-          sendCodeCollab: gt,
-          clickCodeBlock: gt,
-          bindCustomButtonKeys: gt,
-          pressCustomButton: gt,
-          moveReplayFreecam: gt,
-          holdReplayFreecamVertical: gt,
-          respawn: gt,
-          wakeUp: gt,
-          requestLeaderboard: gt,
-          completeTask: gt,
-          setServerCookie: gt,
-          achievementRequest: gt,
-          answerUiRequest: gt,
-          chooseRewardedAd: gt,
-          answerCreatorPurchase: gt,
-          setCameraZoom: gt,
-          setFreeCameraMovesFly: gt,
-          setBlockHighlight: gt,
-          setCrosshairInteractPrompt: gt,
-          setLookSensitivity: gt,
-          replayAction: gt,
-          setReplayPlaying: gt,
-          seekReplay: gt,
-          setReplayCameraMode: gt,
-          syncReplayCameraMode: gt,
-          setReplayCameraKeyframe: gt,
-          moveReplayCameraKeyframe: gt,
-          deleteReplayCameraKeyframes: gt,
-          setReplayPlaybackMark: gt,
-          playReplayFromStart: gt,
-          cropReplay: () => !1,
-          holdReplayForShaderPackFailure: gt,
-          exportReplayVideo: gt,
-          toggleRecording: gt,
-          saveClip: gt,
-          setRecorderPrefs: gt,
-          setReplayViewerOpen: gt
-        },
-        queries: {
-          enchantingOffer: () => ({
-            perks: [],
-            options: []
-          }),
-          worldCodeAiChunk: () => kt.b,
-          worldCodeAiGameState: () => kt.e
-        },
-        lookups: {
-          localPos: () => Lt,
-          targetedBlockPos: () => null,
-          blockAtViewPoint: () => null,
-          momentumFrac: () => 0,
-          screenPos: () => ({
-            x: 0,
-            y: 0
-          }),
-          cameraZoom: () => 0,
-          freeCameraPos: () => null,
-          blocksStandingOn: () => [],
-          dropAhead: () => !1,
-          replayCamera: () => null,
-          leaveGameReloadsPage: () => !1,
-          codeBlockClickable: () => !1
-        }
-      }
-  },
-  43982: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      c: () => jt,
-      f: () => Ot,
-      h: () => Pt,
-      j: () => ht,
-      n: () => Qt
-    });
-    var kt = Bt(44054),
-      St = Bt(778),
-      Nt = Bt(2600),
-      gt = Bt(2610),
-      Lt = Bt(6439),
-      Yt = Bt(42548),
-      Dt = Bt(1759),
-      dt = Bt(41968),
-      xt = Bt(7870),
-      nt = Bt(4381),
-      Ut = Bt(43985),
-      Mt = Bt(43988),
-      it = Bt(44027);
-    let Wt = null;
-
-    function ft(tt) {
-      const rt = new Map,
-        Bt = Bt => {
-          if ("string" !== typeof Bt) return;
-          let kt = rt.get(Bt);
-          return void 0 === kt && (kt = tt(Bt), void 0 !== kt && rt.set(Bt, kt)), kt
-        };
-      return new Proxy({}, {
-        get: (tt, rt) => Bt(rt),
-        has: (tt, rt) => void 0 !== Bt(rt)
-      })
-    }
-
-    function Kt(tt) {
-      const rt = (0, Lt.b)(tt);
-      return void 0 !== rt && (0, Lt.d)(rt) === tt
-    }
-
-    function Zt(tt) {
-      var rt;
-      const Bt = null === (rt = (0, dt.l)()) || void 0 === rt ? void 0 : rt.tables;
-      if (void 0 === Bt || !Kt(tt)) return;
-      const kt = {
-          displayName: Bt.getDisplayName(tt)
-        },
-        St = Bt.getItemStat(tt, "description");
-      void 0 !== St && null !== St && (kt.description = St);
-      const {
-        rootName: Nt
-      } = Bt.getMetaInfo(tt);
-      Nt !== tt && (kt.rootName = Nt);
-      const gt = Bt.getItemStat(tt, "armourReduction");
-      return void 0 !== gt && null !== gt && (kt.armourReduction = gt), kt
-    }(0, dt.D)((tt => {
-      Wt = tt
-    }));
-    const Xt = (0, gt.h)("DisplayName", "Description");
-
-    function Qt() {
-      return Boolean(Nt.c.get("useInventory") && Nt.c.get("useFullInventory"))
-    }
-    let wt = null;
-    const ht = {
-        inventory: function() {
-          const tt = it.d.states.inventory;
-          let rt = null;
-          const Bt = tt => {
-            var Bt;
-            return null === tt.chest ? tt : ((null === (Bt = rt) || void 0 === Bt ? void 0 : Bt.from) === tt && rt.chestVersion === (0, Mt.e)() || (rt = {
-              from: tt,
-              chestVersion: (0, Mt.e)(),
-              view: {
-                ...tt,
-                chest: (0, Mt.m)(tt.chest)
-              }
-            }), rt.view)
-          };
-          return {
-            current: () => Bt(tt.current()),
-            watch: rt => tt.watch((tt => {
-              rt(Bt(tt))
-            }))
-          }
-        }(),
-        crafting: it.d.states.crafting,
-        stationItems: {
-          current() {
-            var tt;
-            return (null === (tt = wt) || void 0 === tt ? void 0 : tt.namesVersion) !== (0, Lt.e)() && (wt = {
-              namesVersion: (0, Lt.e)(),
-              items: {
-                enchantable: ft((tt => {
-                  const rt = (0, Lt.b)(tt);
-                  return void 0 !== rt && null !== Wt && Wt.enchantmentPerksOf(rt).length > 0 || void 0
-                })),
-                salvageable: ft((tt => !(!Kt(tt) || null === (0, Yt.b)(tt)) || void 0))
-              }
-            }), wt.items
-          },
-          watch: () => () => {}
-        },
-        itemInfo: function() {
-          let tt = null;
-          const rt = () => {
-            var rt;
-            return (null === (rt = tt) || void 0 === rt ? void 0 : rt.namesVersion) !== (0, Lt.e)() && (tt = {
-              namesVersion: (0, Lt.e)(),
-              infos: ft(Zt)
-            }), tt.infos
-          };
-          return {
-            current: rt,
-            watch: Bt => (0, gt.t)((kt => {
-              kt.some(Xt) && (tt = null, Bt(rt()))
-            }))
-          }
-        }(),
-        creativeVisibility: (0, gt.n)((function() {
-          const tt = {};
-          for (const St of null !== (rt = null === (Bt = Wt) || void 0 === Bt ? void 0 : Bt.creativeItemIds()) && void 0 !== rt ? rt : []) {
-            var rt, Bt, gt, Yt;
-            const Dt = (0, Lt.d)(St);
-            if (void 0 === Dt) continue;
-            const dt = null !== (gt = Nt.c.get((0, kt.c)(Dt, "showInCreativeInven"))) && void 0 !== gt ? gt : null === (Yt = Wt) || void 0 === Yt ? void 0 : Yt.showInCreativeInvenOf(St);
-            "boolean" === typeof dt && (tt[Dt] = dt)
-          }
-          return {
-            publicLobby: (0, St.A)((0, Dt.b)().lobbyName),
-            shownInGame: tt
-          }
-        }), ["connectedGameChanged"], (0, gt.h)("ShowInCreativeInven")),
-        fullInventory: (0, gt.n)(Qt, [], (0, gt.k)("useInventory", "useFullInventory"))
-      },
-      Ot = {
-        inventoryDropRequested: it.d.events.inventoryDropRequested,
-        chestToggled: it.d.events.chestToggled,
-        chestRefreshed: it.d.events.chestRefreshed,
-        inventorySynced: it.d.events.inventorySynced,
-        enchantingTableOpened: it.d.events.enchantingTableOpened
-      },
-      jt = {
-        removeInventoryItem: it.d.commands.removeInventoryItem,
-        swapInventorySlots: it.d.commands.swapInventorySlots,
-        moveInventoryItem: it.d.commands.moveInventoryItem,
-        quickMoveInventoryItem: it.d.commands.quickMoveInventoryItem,
-        closeChest: it.d.commands.closeChest,
-        setInventoryOpen(tt) {
-          (0, xt.g)(nt.r.InventoryOpen, tt ? nt.r.InventoryOpen : 0)
-        },
-        focusCrafting: it.d.commands.focusCrafting,
-        craftRecipe: it.d.commands.craftRecipe,
-        salvageItem: it.d.commands.salvageItem,
-        enchantItem: it.d.commands.enchantItem,
-        changeIronChestPasskey(tt) {
-          var rt;
-          let {
-            pos: Bt,
-            BD: kt
-          } = tt;
-          null === (rt = (0, dt.l)()) || void 0 === rt || rt.send(Ut.e.ChangeIronChestPasskey, (0, Ut.k)({
-            dk: Bt,
-            BD: kt
-          }))
-        },
-        openIronChest(tt) {
-          var rt;
-          let {
-            pos: Bt,
-            BD: kt
-          } = tt;
-          null === (rt = (0, dt.l)()) || void 0 === rt || rt.send(Ut.e.OpenIronChest, (0, Ut.I)({
-            dk: Bt,
-            BD: kt
-          }))
-        }
-      },
-      Pt = {
-        enchantingOffer: it.d.queries.enchantingOffer
-      }
-  },
-  43997: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      d: () => Dt,
-      g: () => Yt,
-      k: () => Lt
-    });
-    var kt = Bt(1525),
-      St = Bt(43977);
-    const Nt = new TextDecoder,
-      gt = new TextEncoder;
-
-    function Lt(tt, rt) {
-      const Bt = tt.queries.entityName(rt);
-      if (Bt === St.Jc) return;
-      const gt = tt.memoryData(tt.scratch(), 4 + Bt, 4, "entity_name's answer");
-      if (!gt) return;
-      const Lt = gt.getUint32(0, !0),
-        Yt = Nt.decode(new Uint8Array(gt.buffer, gt.byteOffset + 4, Bt));
-      return (0, kt.c)(Yt, !1, Lt === St.Yd ? null : Lt)
-    }
-
-    function Yt(tt, rt, Bt) {
-      const kt = gt.encode(Bt);
-      if (kt.length > St.Eb) return !1;
-      const Nt = tt.memoryView(Uint8Array, tt.scratch(), kt.length, "has_effect's name");
-      return !!Nt && (Nt.set(kt), 1 === tt.queries.hasEffect(rt, kt.length))
-    }
-
-    function Dt(tt, rt, Bt, kt) {
-      const gt = tt.queries.blockData(rt, Bt, kt);
-      if (gt === St.Jc) return;
-      const Lt = tt.memoryView(Uint8Array, tt.scratch(), gt, "block_data's answer");
-      return Lt ? JSON.parse(Nt.decode(Lt)) : void 0
-    }
-  },
-  41927: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => kt,
-      d: () => dt,
-      e: () => gt,
-      i: () => St,
-      j: () => Lt,
-      m: () => Dt
-    });
-    class kt extends Error {
-      constructor() {
-        super(...arguments), this.name = "CoreCorruption"
-      }
-    }
-
-    function St(tt) {
-      return tt instanceof RangeError && /call stack/i.test(tt.message) || tt instanceof Error && "InternalError" === tt.name && /recursion/i.test(tt.message)
-    }
-    const Nt = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
-
-    function gt(tt) {
-      var rt;
-      return tt instanceof WebAssembly.RuntimeError || tt instanceof kt || St(tt) && Nt.test(null !== (rt = tt.stack) && void 0 !== rt ? rt : "")
-    }
-
-    function Lt(tt, rt) {
-      if (gt(tt)) throw tt;
-      console.error(rt, tt)
-    }
-
-    function Yt(tt, rt, Bt, St, Nt) {
-      if (rt % St !== 0 || rt + Bt > tt.byteLength) throw new kt(`${Nt}: ${Bt} bytes at ${rt}, ${St}-aligned, outside ${tt.byteLength} bytes of memory`)
-    }
-
-    function Dt(tt, rt, Bt, kt, St) {
-      return 0 === Bt ? null : (Yt(rt, Bt, kt * tt.BYTES_PER_ELEMENT, tt.BYTES_PER_ELEMENT, St), new tt(rt, Bt, kt))
-    }
-
-    function dt(tt, rt, Bt, kt, St) {
-      return 0 === rt ? null : (Yt(tt, rt, Bt, kt, St), new DataView(tt, rt, Bt))
-    }
-  },
-  41968: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      A: () => dt,
-      D: () => xt,
-      F: () => Mt,
-      e: () => kt,
-      h: () => ft,
-      l: () => it,
-      p: () => Wt,
-      t: () => nt,
-      x: () => Ut
-    });
-    class kt extends Error {
-      constructor(tt) {
-        super(`the join's code did not load: ${tt instanceof Error?tt.message:String(tt)}`, {
-          cause: tt
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === tt || void 0 === tt ? void 0 : tt.request
-      }
-    }
-    let St = null,
-      Nt = null,
-      gt = null;
-    const Lt = [];
-    let Yt = null;
-
-    function Dt(tt, rt) {
-      try {
-        tt(rt)
-      } catch (Bt) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", Bt)
-      }
-    }
-
-    function dt() {
-      return Yt
-    }
-
-    function xt(tt) {
-      null === Yt ? Lt.push(tt) : Dt(tt, Yt)
-    }
-
-    function nt(tt) {
-      return St ??= Promise.all([Bt.e(101), Bt.e(138), Bt.e(224), Bt.e(105), Bt.e(262), Bt.e(166), Bt.e(303), Bt.e(288), Bt.e(136), Bt.e(344), Bt.e(345), Bt.e(307), Bt.e(110), Bt.e(112), Bt.e(287), Bt.e(170), Bt.e(266), Bt.e(59), Bt.e(126), Bt.e(346), Bt.e(332), Bt.e(302), Bt.e(347), Bt.e(81)]).then((() => Bt(45324))).then((rt => {
-        rt.loadAudio(tt), Yt = rt;
-        for (const tt of Lt.splice(0)) Dt(tt, rt);
-        return rt
-      })).catch((tt => {
-        throw St = null, tt
-      })), St
-    }
-    async function Ut(tt, rt) {
-      try {
-        const Bt = await nt(tt);
-        await Bt.loadClientGame(rt)
-      } catch (Bt) {
-        throw new kt(Bt)
-      }
-    }
-
-    function Mt(tt, rt) {
-      Nt = {
-        running: tt,
-        shell: rt
-      }
-    }
-
-    function it() {
-      return gt
-    }
-    async function Wt(tt) {
-      const rt = Nt;
-      if ((null === rt || void 0 === rt ? void 0 : rt.running) !== tt) throw new Error("the core's session has ended");
-      const Bt = await nt(rt.shell.audio).catch((tt => {
-        throw new kt(tt)
-      }));
-      if (null !== gt) return gt;
-      if (Nt !== rt || tt.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (gt = Bt.startGameHost(tt, rt.shell), null === gt) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return gt
-    }
-
-    function ft() {
-      null !== gt && (null !== Yt ? Yt.endGameHost(gt) : gt.closeGame()), gt = null, Nt = null
-    }
-  },
-  44054: (tt, rt, Bt) => {
-    Bt.d(rt, {
-      b: () => Nt,
-      c: () => Lt
-    });
-    var kt = Bt(155),
-      St = Bt(10072);
-    const Nt = new Set(St.m),
-      gt = new Map;
-
-    function Lt(tt, rt) {
-      let Bt = gt.get(rt);
-      void 0 === Bt && (Bt = new Map, gt.set(rt, Bt));
-      let St = Bt.get(tt);
-      return void 0 === St && (St = `${tt}${(0,kt.o)(rt)}`, Bt.set(tt, St)), St
-    }
+      gf = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);
