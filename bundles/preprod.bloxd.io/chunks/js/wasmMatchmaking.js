@@ -1,23 +1,23 @@
 export const id = 88;
 export const ids = [88];
 export const modules = {
-  42701: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      InGameUi: () => Ri.e,
-      JoinWaitPrewarm: () => Wi.d,
-      LobbyLeaderboard: () => mi.c,
-      loadCharacterCustomisationUI: () => ei.loadCharacterCustomisationUI,
-      loadCharacterPreview: () => ei.loadCharacterPreview,
-      loadGameAheadOfCode: () => ei.loadGameAheadOfCode,
-      matchmakeAndPlay: () => ei.matchmakeAndPlay,
-      matchmakeForAhead: () => ei.matchmakeForAhead,
-      setUpGame: () => ei.setUpGame
+  43265: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      InGameUi: () => sZ.c,
+      JoinWaitPrewarm: () => GZ.d,
+      LobbyLeaderboard: () => pZ.d,
+      loadCharacterCustomisationUI: () => aZ.loadCharacterCustomisationUI,
+      loadCharacterPreview: () => aZ.loadCharacterPreview,
+      loadGameAheadOfCode: () => aZ.loadGameAheadOfCode,
+      matchmakeAndPlay: () => aZ.matchmakeAndPlay,
+      matchmakeForAhead: () => aZ.matchmakeForAhead,
+      setUpGame: () => aZ.setUpGame
     });
-    var ei = Ui(42182),
-      Ri = Ui(42255),
-      Wi = Ui(42697),
-      mi = Ui(42676)
+    var aZ = QZ(42718),
+      sZ = QZ(42784),
+      GZ = QZ(43261),
+      pZ = QZ(43242)
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

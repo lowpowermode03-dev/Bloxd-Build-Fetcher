@@ -1,368 +1,368 @@
 export const id = 130;
 export const ids = [130];
 export const modules = {
-  10403: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Xi,
-      c: () => Qi,
-      f: () => di,
-      g: () => Zi,
-      h: () => zi
+  10621: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => uZ,
+      e: () => qZ,
+      h: () => oZ,
+      i: () => vZ,
+      j: () => zZ
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(1470),
-      mi = Ui(2659),
-      li = Ui(1845),
-      Gi = Ui(4460),
-      Ii = Ui(2579),
-      vi = Ui(10405),
-      Si = Ui(10410),
-      Pi = Ui(10417),
-      Di = Ui(1366);
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(1509),
+      pZ = QZ(2696),
+      yZ = QZ(1829),
+      rZ = QZ(4500),
+      NZ = QZ(2593),
+      gZ = QZ(10630),
+      IZ = QZ(10635),
+      CZ = QZ(10638),
+      KZ = QZ(1395);
 
-    function Zi(ii) {
-      var ui;
+    function vZ(ZZ) {
+      var fZ;
       let {
-        report: Ui,
-        group: ei
-      } = ii;
-      const Ri = null === (ui = Ui.teamLabels) || void 0 === ui ? void 0 : ui[ei.team];
-      return (0, Di.jsxs)("span", {
+        report: QZ,
+        group: aZ
+      } = ZZ;
+      const sZ = null === (fZ = QZ.teamLabels) || void 0 === fZ ? void 0 : fZ[aZ.team];
+      return (0, KZ.jsxs)("span", {
         className: "PostMatchTeamName SmallTextBold",
         style: {
-          "--teamColour": null === ei.colour ? void 0 : (0, Pi.e)(ei.colour)
+          "--teamColour": null === aZ.colour ? void 0 : (0, CZ.b)(aZ.colour)
         },
-        children: [void 0 !== Ri && (0, Di.jsx)(Ii.b, {
-          text: Ri
-        }), void 0 === Ri && ei.team]
+        children: [void 0 !== sZ && (0, KZ.jsx)(NZ.c, {
+          text: sZ
+        }), void 0 === sZ && aZ.team]
       })
     }
 
-    function Xi(ii) {
+    function uZ(ZZ) {
       let {
-        row: ui
-      } = ii;
+        row: fZ
+      } = ZZ;
       const {
-        t: Ui
-      } = (0, Wi.H)();
-      return ui.isMvp || ui.isSvp ? (0, Di.jsx)("span", {
-        className: Ri()("PostMatchTag", ui.isMvp ? "Tag-mvp" : "Tag-svp"),
-        children: Ui(ui.isMvp ? "postMatch:mvp" : "postMatch:svp")
+        t: QZ
+      } = (0, GZ.J)();
+      return fZ.isMvp || fZ.isSvp ? (0, KZ.jsx)("span", {
+        className: sZ()("PostMatchTag", fZ.isMvp ? "Tag-mvp" : "Tag-svp"),
+        children: QZ(fZ.isMvp ? "postMatch:mvp" : "postMatch:svp")
       }) : null
     }
 
-    function Qi(ii) {
+    function qZ(ZZ) {
       let {
-        row: ui
-      } = ii;
+        row: fZ
+      } = ZZ;
       const {
-        t: Ui
-      } = (0, Wi.H)();
-      return !0 !== ui.left ? null : (0, Di.jsx)("span", {
+        t: QZ
+      } = (0, GZ.J)();
+      return !0 !== fZ.left ? null : (0, KZ.jsx)("span", {
         className: "PostMatchTag Tag-left",
-        children: Ui("postMatch:left")
+        children: QZ("postMatch:left")
       })
     }
 
-    function zi(ii) {
+    function zZ(ZZ) {
       let {
-        row: ui
-      } = ii;
+        row: fZ
+      } = ZZ;
       const {
-        t: Ui
-      } = (0, Wi.H)();
-      return ui.isViewer ? (0, Di.jsx)("span", {
+        t: QZ
+      } = (0, GZ.J)();
+      return fZ.isViewer ? (0, KZ.jsx)("span", {
         className: "PostMatchTag Tag-you",
-        children: Ui("postMatch:you")
+        children: QZ("postMatch:you")
       }) : null
     }
-    const Yi = 6;
+    const hZ = 6;
 
-    function di(ii) {
+    function oZ(ZZ) {
       let {
-        view: ui,
-        lobbyOutfits: Ui
-      } = ii;
-      const ei = ui.groups.flatMap((ii => {
-        if (ui.report.teams || ii.rows.length <= Yi) return [{
-          key: ii.team,
-          group: ii
+        view: fZ,
+        lobbyOutfits: QZ
+      } = ZZ;
+      const aZ = fZ.groups.flatMap((ZZ => {
+        if (fZ.report.teams || ZZ.rows.length <= hZ) return [{
+          key: ZZ.team,
+          group: ZZ
         }];
-        const Ui = Math.ceil(ii.rows.length / 2);
+        const QZ = Math.ceil(ZZ.rows.length / 2);
         return [{
-          key: `${ii.team}-1`,
+          key: `${ZZ.team}-1`,
           group: {
-            ...ii,
-            rows: ii.rows.slice(0, Ui)
+            ...ZZ,
+            rows: ZZ.rows.slice(0, QZ)
           }
         }, {
-          key: `${ii.team}-2`,
+          key: `${ZZ.team}-2`,
           group: {
-            ...ii,
-            rows: ii.rows.slice(Ui)
+            ...ZZ,
+            rows: ZZ.rows.slice(QZ)
           }
         }]
       }));
-      return (0, Di.jsx)("div", {
-        className: Ri()("PostMatchScoreboard", {
-          SingleTable: 1 === ei.length
+      return (0, KZ.jsx)("div", {
+        className: sZ()("PostMatchScoreboard", {
+          SingleTable: 1 === aZ.length
         }),
-        children: ei.map((ii => (0, Di.jsx)(si, {
-          view: ui,
-          group: ii.group,
-          lobbyOutfits: Ui
-        }, ii.key)))
+        children: aZ.map((ZZ => (0, KZ.jsx)(nZ, {
+          view: fZ,
+          group: ZZ.group,
+          lobbyOutfits: QZ
+        }, ZZ.key)))
       })
     }
 
-    function si(ii) {
-      var ui;
+    function nZ(ZZ) {
+      var fZ;
       let {
-        view: Ui,
-        group: ei,
-        lobbyOutfits: Ii
-      } = ii;
+        view: QZ,
+        group: aZ,
+        lobbyOutfits: NZ
+      } = ZZ;
       const {
-        t: Pi
-      } = (0, Wi.H)(), Yi = (0, mi.f)("players", vi.b), di = Ii ? Yi : vi.b, {
-        columns: si
-      } = Ui.report, Oi = !Ui.report.teams;
-      return (0, Di.jsxs)("table", {
-        className: Ri()("PostMatchTable", {
-          Won: ei.won
+        t: CZ
+      } = (0, GZ.J)(), hZ = (0, pZ.d)("players", gZ.b), oZ = NZ ? hZ : gZ.b, {
+        columns: nZ
+      } = QZ.report, JZ = !QZ.report.teams;
+      return (0, KZ.jsxs)("table", {
+        className: sZ()("PostMatchTable", {
+          Won: aZ.won
         }),
         style: {
-          "--teamColour": null !== (ui = ei.colour) && void 0 !== ui ? ui : void 0
+          "--teamColour": null !== (fZ = aZ.colour) && void 0 !== fZ ? fZ : void 0
         },
-        children: [(0, Di.jsx)("thead", {
-          children: (0, Di.jsxs)("tr", {
-            children: [(0, Di.jsxs)("th", {
+        children: [(0, KZ.jsx)("thead", {
+          children: (0, KZ.jsxs)("tr", {
+            children: [(0, KZ.jsxs)("th", {
               className: "PostMatchTableName",
-              children: [Oi && Pi("postMatch:player"), !Oi && (0, Di.jsxs)("span", {
+              children: [JZ && CZ("postMatch:player"), !JZ && (0, KZ.jsxs)("span", {
                 className: "PostMatchTableTeam",
-                children: [(0, Di.jsx)(Zi, {
-                  report: Ui.report,
-                  group: ei
-                }), ei.won && (0, Di.jsx)(li.e, {
+                children: [(0, KZ.jsx)(vZ, {
+                  report: QZ.report,
+                  group: aZ
+                }), aZ.won && (0, KZ.jsx)(yZ.d, {
                   name: "trophy"
                 })]
               })]
-            }), si.map((ii => (0, Di.jsx)("th", {
-              children: (0, Di.jsx)(Si.b, {
-                column: ii
+            }), nZ.map((ZZ => (0, KZ.jsx)("th", {
+              children: (0, KZ.jsx)(IZ.b, {
+                column: ZZ
               })
-            }, ii.key)))]
+            }, ZZ.key)))]
           })
-        }), (0, Di.jsx)("tbody", {
-          children: ei.rows.map((ii => {
-            const ui = (0, vi.m)(ii, di.byId);
-            return (0, Di.jsxs)("tr", {
-              className: Ri()({
-                IsLocal: ii.isLocal,
-                Won: ii.won,
-                Left: !0 === ii.left
+        }), (0, KZ.jsx)("tbody", {
+          children: aZ.rows.map((ZZ => {
+            const fZ = (0, gZ.n)(ZZ, oZ.byId);
+            return (0, KZ.jsxs)("tr", {
+              className: sZ()({
+                IsLocal: ZZ.isLocal,
+                Won: ZZ.won,
+                Left: !0 === ZZ.left
               }),
-              children: [(0, Di.jsx)("td", {
+              children: [(0, KZ.jsx)("td", {
                 className: "PostMatchTableName",
-                children: (0, Di.jsxs)("div", {
+                children: (0, KZ.jsxs)("div", {
                   className: "PostMatchTablePlayer",
-                  children: [Oi && (0, Di.jsx)("span", {
+                  children: [JZ && (0, KZ.jsx)("span", {
                     className: "PostMatchTablePlace",
-                    children: (0, vi.j)(ii)
-                  }), (0, Di.jsx)("span", {
+                    children: (0, gZ.l)(ZZ)
+                  }), (0, KZ.jsx)("span", {
                     className: "PostMatchTableAvatar",
-                    children: ui && (0, Di.jsx)(Gi.b, {
-                      cosmetics: ui
+                    children: fZ && (0, KZ.jsx)(rZ.d, {
+                      cosmetics: fZ
                     })
-                  }), (0, Di.jsx)("span", {
+                  }), (0, KZ.jsx)("span", {
                     className: "PostMatchTablePlayerName",
-                    children: ii.name
-                  }), (0, Di.jsx)(zi, {
-                    row: ii
-                  }), (0, Di.jsx)(Xi, {
-                    row: ii
-                  }), (0, Di.jsx)(Qi, {
-                    row: ii
+                    children: ZZ.name
+                  }), (0, KZ.jsx)(zZ, {
+                    row: ZZ
+                  }), (0, KZ.jsx)(uZ, {
+                    row: ZZ
+                  }), (0, KZ.jsx)(qZ, {
+                    row: ZZ
                   })]
                 })
-              }), si.map((ui => {
-                var Ui;
-                return (0, Di.jsx)("td", {
-                  children: null !== (Ui = ii.stats[ui.key]) && void 0 !== Ui ? Ui : 0
-                }, ui.key)
+              }), nZ.map((fZ => {
+                var QZ;
+                return (0, KZ.jsx)("td", {
+                  children: null !== (QZ = ZZ.stats[fZ.key]) && void 0 !== QZ ? QZ : 0
+                }, fZ.key)
               }))]
-            }, ii.index)
+            }, ZZ.index)
           }))
         })]
       })
     }
   },
-  10410: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Gi
+  10635: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => rZ
     });
-    var ei = Ui(1845),
-      Ri = Ui(2778),
-      Wi = Ui(2579),
-      mi = Ui(1366);
+    var aZ = QZ(1829),
+      sZ = QZ(2820),
+      GZ = QZ(2593),
+      pZ = QZ(1395);
 
-    function li(ii) {
+    function yZ(ZZ) {
       let {
-        column: ui
-      } = ii;
-      const Ui = ui.icon;
-      return void 0 === Ui ? null : "item" in Ui ? (0, mi.jsx)("span", {
+        column: fZ
+      } = ZZ;
+      const QZ = fZ.icon;
+      return void 0 === QZ ? null : "item" in QZ ? (0, pZ.jsx)("span", {
         className: "PostMatchStatIcon PostMatchItemIcon",
-        children: (0, mi.jsx)(Ri.c, {
-          itemName: Ui.item,
+        children: (0, pZ.jsx)(sZ.d, {
+          itemName: QZ.item,
           amount: 0
         })
-      }) : (0, mi.jsx)(ei.e, {
+      }) : (0, pZ.jsx)(aZ.d, {
         className: "PostMatchStatIcon",
-        name: Ui.icon
+        name: QZ.icon
       })
     }
 
-    function Gi(ii) {
+    function rZ(ZZ) {
       let {
-        column: ui
-      } = ii;
-      return (0, mi.jsxs)("span", {
+        column: fZ
+      } = ZZ;
+      return (0, pZ.jsxs)("span", {
         className: "PostMatchStatLabel",
-        children: [(0, mi.jsx)(li, {
-          column: ui
-        }), (0, mi.jsx)("span", {
+        children: [(0, pZ.jsx)(yZ, {
+          column: fZ
+        }), (0, pZ.jsx)("span", {
           className: "PostMatchStatName",
-          children: (0, mi.jsx)(Wi.b, {
-            text: ui.label
+          children: (0, pZ.jsx)(GZ.c, {
+            text: fZ.label
           })
         })]
       })
     }
   },
-  10397: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Qi,
-      g: () => zi
+  10618: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => qZ,
+      f: () => zZ
     });
-    var ei = Ui(10403),
-      Ri = Ui(80),
-      Wi = Ui(1320),
-      mi = Ui.n(Wi),
-      li = Ui(2659),
-      Gi = Ui(1845),
-      Ii = Ui(4460),
-      vi = Ui(2579),
-      Si = Ui(10405),
-      Pi = Ui(10410),
-      Di = Ui(7335),
-      Zi = Ui(1366);
+    var aZ = QZ(10621),
+      sZ = QZ(74),
+      GZ = QZ(1360),
+      pZ = QZ.n(GZ),
+      yZ = QZ(2696),
+      rZ = QZ(1829),
+      NZ = QZ(4500),
+      gZ = QZ(2593),
+      IZ = QZ(10630),
+      CZ = QZ(10635),
+      KZ = QZ(2269),
+      vZ = QZ(1395);
 
-    function Xi(ii) {
+    function uZ(ZZ) {
       let {
-        view: ui,
-        lobbyOutfits: Ui
-      } = ii;
-      const Wi = (0, li.f)("players", Si.b),
-        Xi = Ui ? Wi : Si.b,
-        Qi = ui.advanced,
-        [zi, Yi] = (0, Ri.useState)((() => new Set)),
-        di = ui.groups.flatMap((ii => ii.rows)),
-        si = (0, Ri.useRef)(null),
+        view: fZ,
+        lobbyOutfits: QZ
+      } = ZZ;
+      const GZ = (0, yZ.d)("players", IZ.b),
+        uZ = QZ ? GZ : IZ.b,
+        qZ = fZ.advanced,
+        [zZ, hZ] = (0, sZ.useState)((() => new Set)),
+        oZ = fZ.groups.flatMap((ZZ => ZZ.rows)),
+        nZ = (0, sZ.useRef)(null),
         {
-          after: Oi
-        } = (0, Di.e)(si, "x");
-      return (0, Zi.jsx)("div", {
-        ref: si,
-        className: mi()("PostMatchAdvanced", {
-          MoreRight: Oi
+          after: JZ
+        } = (0, KZ.k)(nZ, "x");
+      return (0, vZ.jsx)("div", {
+        ref: nZ,
+        className: pZ()("PostMatchAdvanced", {
+          MoreRight: JZ
         }),
-        children: (0, Zi.jsxs)("table", {
+        children: (0, vZ.jsxs)("table", {
           className: "PostMatchAdvancedTable",
-          children: [(0, Zi.jsx)("thead", {
-            children: (0, Zi.jsxs)("tr", {
-              children: [(0, Zi.jsx)("th", {
+          children: [(0, vZ.jsx)("thead", {
+            children: (0, vZ.jsxs)("tr", {
+              children: [(0, vZ.jsx)("th", {
                 className: "PostMatchAdvancedCorner"
-              }), di.map((ii => {
-                var ui;
-                const Ui = (0, Si.m)(ii, Xi.byId);
-                return (0, Zi.jsxs)("th", {
-                  className: mi()("PostMatchAdvancedPlayer", {
-                    IsLocal: ii.isLocal,
-                    Left: !0 === ii.left
+              }), oZ.map((ZZ => {
+                var fZ;
+                const QZ = (0, IZ.n)(ZZ, uZ.byId);
+                return (0, vZ.jsxs)("th", {
+                  className: pZ()("PostMatchAdvancedPlayer", {
+                    IsLocal: ZZ.isLocal,
+                    Left: !0 === ZZ.left
                   }),
                   style: {
-                    "--teamColour": null !== (ui = ii.colour) && void 0 !== ui ? ui : void 0
+                    "--teamColour": null !== (fZ = ZZ.colour) && void 0 !== fZ ? fZ : void 0
                   },
-                  children: [(0, Zi.jsx)("span", {
+                  children: [(0, vZ.jsx)("span", {
                     className: "PostMatchAdvancedAvatar",
-                    children: Ui && (0, Zi.jsx)(Ii.b, {
-                      cosmetics: Ui
+                    children: QZ && (0, vZ.jsx)(NZ.d, {
+                      cosmetics: QZ
                     })
-                  }), (0, Zi.jsx)("span", {
+                  }), (0, vZ.jsx)("span", {
                     className: "PostMatchAdvancedName",
-                    children: ii.name
-                  }), (0, Zi.jsx)(ei.h, {
-                    row: ii
-                  }), (0, Zi.jsx)(ei.b, {
-                    row: ii
-                  }), (0, Zi.jsx)(ei.c, {
-                    row: ii
+                    children: ZZ.name
+                  }), (0, vZ.jsx)(aZ.j, {
+                    row: ZZ
+                  }), (0, vZ.jsx)(aZ.b, {
+                    row: ZZ
+                  }), (0, vZ.jsx)(aZ.e, {
+                    row: ZZ
                   })]
-                }, ii.index)
+                }, ZZ.index)
               }))]
             })
-          }), (0, Zi.jsx)("tbody", {
-            children: Qi.map((ii => {
-              const ui = zi.has(ii.key);
-              return (0, Zi.jsxs)(Ri.Fragment, {
-                children: [(0, Zi.jsx)("tr", {
+          }), (0, vZ.jsx)("tbody", {
+            children: qZ.map((ZZ => {
+              const fZ = zZ.has(ZZ.key);
+              return (0, vZ.jsxs)(sZ.Fragment, {
+                children: [(0, vZ.jsx)("tr", {
                   className: "PostMatchAdvancedSection",
-                  children: (0, Zi.jsx)("th", {
-                    colSpan: di.length + 1,
-                    children: (0, Zi.jsxs)("button", {
+                  children: (0, vZ.jsx)("th", {
+                    colSpan: oZ.length + 1,
+                    children: (0, vZ.jsxs)("button", {
                       type: "button",
                       className: "PostMatchAdvancedSectionToggle SmallTextBold",
-                      "aria-expanded": !ui,
+                      "aria-expanded": !fZ,
                       onClick: () => {
-                        const Ui = new Set(zi);
-                        ui ? Ui.delete(ii.key) : Ui.add(ii.key), Yi(Ui)
+                        const QZ = new Set(zZ);
+                        fZ ? QZ.delete(ZZ.key) : QZ.add(ZZ.key), hZ(QZ)
                       },
-                      children: [(0, Zi.jsx)(Gi.e, {
+                      children: [(0, vZ.jsx)(rZ.d, {
                         name: "angle-down",
-                        className: mi()("PostMatchAdvancedChevron", {
-                          Folded: ui
+                        className: pZ()("PostMatchAdvancedChevron", {
+                          Folded: fZ
                         })
-                      }), (0, Zi.jsx)(vi.b, {
-                        text: ii.label
+                      }), (0, vZ.jsx)(gZ.c, {
+                        text: ZZ.label
                       })]
                     })
                   })
-                }), !ui && ii.columns.map((ii => (0, Zi.jsxs)("tr", {
-                  children: [(0, Zi.jsx)("th", {
+                }), !fZ && ZZ.columns.map((ZZ => (0, vZ.jsxs)("tr", {
+                  children: [(0, vZ.jsx)("th", {
                     className: "PostMatchAdvancedStat",
-                    children: (0, Zi.jsx)(Pi.b, {
-                      column: ii
+                    children: (0, vZ.jsx)(CZ.b, {
+                      column: ZZ
                     })
-                  }), di.map((ui => {
-                    var Ui;
-                    return (0, Zi.jsx)("td", {
-                      className: mi()({
-                        IsLocal: ui.isLocal,
-                        Left: !0 === ui.left
+                  }), oZ.map((fZ => {
+                    var QZ;
+                    return (0, vZ.jsx)("td", {
+                      className: pZ()({
+                        IsLocal: fZ.isLocal,
+                        Left: !0 === fZ.left
                       }),
-                      children: (null !== (Ui = ui.stats[ii.key]) && void 0 !== Ui ? Ui : 0).toLocaleString()
-                    }, ui.index)
+                      children: (null !== (QZ = fZ.stats[ZZ.key]) && void 0 !== QZ ? QZ : 0).toLocaleString()
+                    }, fZ.index)
                   }))]
-                }, ii.key)))]
-              }, ii.key)
+                }, ZZ.key)))]
+              }, ZZ.key)
             }))
           })]
         })
       })
     }
-    const Qi = {
+    const qZ = {
       victory: "postMatch:victory",
       defeat: "postMatch:defeat",
       draw: "postMatch:draw",
@@ -370,99 +370,99 @@ export const modules = {
       over: "postMatch:matchOver"
     };
 
-    function zi(ii) {
+    function zZ(ZZ) {
       let {
-        report: ui,
-        view: Ui,
-        advancedOpen: Ri,
-        lobbyOutfits: Wi = !0
-      } = ii;
-      return (0, Zi.jsxs)("div", {
+        report: fZ,
+        view: QZ,
+        advancedOpen: sZ,
+        lobbyOutfits: GZ = !0
+      } = ZZ;
+      return (0, vZ.jsxs)("div", {
         className: "PostMatchBody",
-        children: [Ri && (0, Zi.jsx)(Xi, {
-          view: Ui,
-          lobbyOutfits: Wi
-        }), !Ri && ui.columns.length > 0 && (0, Zi.jsx)(ei.f, {
-          view: Ui,
-          lobbyOutfits: Wi
+        children: [sZ && (0, vZ.jsx)(uZ, {
+          view: QZ,
+          lobbyOutfits: GZ
+        }), !sZ && fZ.columns.length > 0 && (0, vZ.jsx)(aZ.h, {
+          view: QZ,
+          lobbyOutfits: GZ
         })]
       })
     }
   },
-  10405: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Si,
-      c: () => Qi,
-      d: () => Pi,
-      h: () => li,
-      i: () => Ii,
-      j: () => vi,
-      m: () => Di,
-      o: () => zi,
-      r: () => Xi,
-      s: () => mi
+  10630: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => IZ,
+      d: () => qZ,
+      f: () => CZ,
+      g: () => yZ,
+      h: () => NZ,
+      l: () => gZ,
+      n: () => KZ,
+      o: () => zZ,
+      q: () => uZ,
+      s: () => pZ
     });
-    var ei = Ui(171),
-      Ri = Ui(7465);
-    const Wi = 4;
+    var aZ = QZ(167),
+      sZ = QZ(7618);
+    const GZ = 4;
 
-    function mi(ii) {
-      return Math.min(ii.winners.length, Wi)
+    function pZ(ZZ) {
+      return Math.min(ZZ.winners.length, GZ)
     }
 
-    function li(ii, ui) {
-      var Ui;
-      let Ri = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Wi = new Set(ii.winnerIndices),
-        mi = new Set(ii.svpIndices),
-        li = ii.players.map(((Ui, li) => {
-          var Gi;
+    function yZ(ZZ, fZ) {
+      var QZ;
+      let sZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const GZ = new Set(ZZ.winnerIndices),
+        pZ = new Set(ZZ.svpIndices),
+        yZ = ZZ.players.map(((QZ, yZ) => {
+          var rZ;
           return {
-            ...Ui,
-            index: li,
-            isLocal: null !== ui && Ui.id === ui,
-            isViewer: null !== Ri && Ri !== ui && Ui.id === Ri,
-            won: Wi.has(li),
-            isMvp: ii.mvpIndex === li,
-            isSvp: mi.has(li),
-            colour: ii.teams && null !== Ui.team && null !== (Gi = (0, ei.lb)(Ui.team)) && void 0 !== Gi ? Gi : null
+            ...QZ,
+            index: yZ,
+            isLocal: null !== fZ && QZ.id === fZ,
+            isViewer: null !== sZ && sZ !== fZ && QZ.id === sZ,
+            won: GZ.has(yZ),
+            isMvp: ZZ.mvpIndex === yZ,
+            isSvp: pZ.has(yZ),
+            colour: ZZ.teams && null !== QZ.team && null !== (rZ = (0, aZ.mb)(QZ.team)) && void 0 !== rZ ? rZ : null
           }
         })),
-        Ii = null !== (Ui = li.find((ii => ii.isLocal))) && void 0 !== Ui ? Ui : null,
-        vi = ii.teams ? function(ii) {
-          const ui = new Map;
-          for (const ei of ii) {
-            var Ui;
-            const ii = null !== (Ui = ei.team) && void 0 !== Ui ? Ui : "";
-            let Ri = ui.get(ii);
-            void 0 === Ri && (Ri = {
-              team: ii,
-              colour: ei.colour,
+        NZ = null !== (QZ = yZ.find((ZZ => ZZ.isLocal))) && void 0 !== QZ ? QZ : null,
+        gZ = ZZ.teams ? function(ZZ) {
+          const fZ = new Map;
+          for (const aZ of ZZ) {
+            var QZ;
+            const ZZ = null !== (QZ = aZ.team) && void 0 !== QZ ? QZ : "";
+            let sZ = fZ.get(ZZ);
+            void 0 === sZ && (sZ = {
+              team: ZZ,
+              colour: aZ.colour,
               won: !1,
               rows: []
-            }, ui.set(ii, Ri)), Ri.won ||= ei.won, Ri.rows.push(ei)
+            }, fZ.set(ZZ, sZ)), sZ.won ||= aZ.won, sZ.rows.push(aZ)
           }
-          return [...ui.values()]
-        }(li) : [{
+          return [...fZ.values()]
+        }(yZ) : [{
           team: "",
           colour: null,
           won: !1,
-          rows: li
+          rows: yZ
         }];
       return {
-        report: ii,
-        result: Gi(ii, Ii),
-        rows: li,
-        local: Ii,
-        groups: vi,
-        winners: li.filter((ii => ii.won && !0 !== ii.left)),
-        winningGroup: ii.teams ? vi.find((ii => ii.won)) : void 0,
-        advanced: Zi(ii, li)
+        report: ZZ,
+        result: rZ(ZZ, NZ),
+        rows: yZ,
+        local: NZ,
+        groups: gZ,
+        winners: yZ.filter((ZZ => ZZ.won && !0 !== ZZ.left)),
+        winningGroup: ZZ.teams ? gZ.find((ZZ => ZZ.won)) : void 0,
+        advanced: vZ(ZZ, yZ)
       }
     }
 
-    function Gi(ii, ui) {
-      switch (ii.outcome) {
+    function rZ(ZZ, fZ) {
+      switch (ZZ.outcome) {
         case "coop":
           return "coop";
         case "draw":
@@ -470,108 +470,108 @@ export const modules = {
         case "noWinner":
           return "over";
         case "teamWin":
-          return null === ui ? "over" : ui.won ? "victory" : "defeat"
+          return null === fZ ? "over" : fZ.won ? "victory" : "defeat"
       }
     }
 
-    function Ii(ii) {
-      return ii.players.some((ii => null !== ii.place))
+    function NZ(ZZ) {
+      return ZZ.players.some((ZZ => null !== ZZ.place))
     }
 
-    function vi(ii) {
-      var ui;
-      return !0 === ii.left ? ii.index + 1 : null !== (ui = ii.place) && void 0 !== ui ? ui : ii.index + 1
+    function gZ(ZZ) {
+      var fZ;
+      return !0 === ZZ.left ? ZZ.index + 1 : null !== (fZ = ZZ.place) && void 0 !== fZ ? fZ : ZZ.index + 1
     }
-    const Si = {
+    const IZ = {
       ids: [],
       byId: {},
       localId: null
     };
 
-    function Pi(ii, ui) {
-      var Ui, ei;
-      const Wi = null === (Ui = ui[ii.id]) || void 0 === Ui ? void 0 : Ui.cosmetics;
-      return Wi ? Object.entries((0, Ri.l)(Wi)) : null !== (ei = ii.cosmetics) && void 0 !== ei ? ei : []
+    function CZ(ZZ, fZ) {
+      var QZ, aZ;
+      const GZ = null === (QZ = fZ[ZZ.id]) || void 0 === QZ ? void 0 : QZ.cosmetics;
+      return GZ ? Object.entries((0, sZ.m)(GZ)) : null !== (aZ = ZZ.cosmetics) && void 0 !== aZ ? aZ : []
     }
 
-    function Di(ii, ui) {
-      var Ui;
-      const ei = null === (Ui = ui[ii.id]) || void 0 === Ui ? void 0 : Ui.cosmetics;
-      return ei || (void 0 !== ii.cosmetics ? Object.fromEntries(ii.cosmetics) : void 0)
+    function KZ(ZZ, fZ) {
+      var QZ;
+      const aZ = null === (QZ = fZ[ZZ.id]) || void 0 === QZ ? void 0 : QZ.cosmetics;
+      return aZ || (void 0 !== ZZ.cosmetics ? Object.fromEntries(ZZ.cosmetics) : void 0)
     }
 
-    function Zi(ii, ui) {
-      return ii.advanced.map((ii => ({
-        ...ii,
-        columns: ii.columns.filter((ii => ui.some((ui => {
-          var Ui;
-          return 0 !== (null !== (Ui = ui.stats[ii.key]) && void 0 !== Ui ? Ui : 0)
+    function vZ(ZZ, fZ) {
+      return ZZ.advanced.map((ZZ => ({
+        ...ZZ,
+        columns: ZZ.columns.filter((ZZ => fZ.some((fZ => {
+          var QZ;
+          return 0 !== (null !== (QZ = fZ.stats[ZZ.key]) && void 0 !== QZ ? QZ : 0)
         }))))
-      }))).filter((ii => ii.columns.length > 0))
+      }))).filter((ZZ => ZZ.columns.length > 0))
     }
 
-    function Xi(ii) {
-      var ui;
-      const Ui = null === (ui = ii.winningGroup) || void 0 === ui ? void 0 : ui.rows;
-      return ii.groups.every((ii => 1 === ii.rows.length)) && 1 === (null === Ui || void 0 === Ui ? void 0 : Ui.length) && !0 !== Ui[0].left ? Ui[0] : void 0
+    function uZ(ZZ) {
+      var fZ;
+      const QZ = null === (fZ = ZZ.winningGroup) || void 0 === fZ ? void 0 : fZ.rows;
+      return ZZ.groups.every((ZZ => 1 === ZZ.rows.length)) && 1 === (null === QZ || void 0 === QZ ? void 0 : QZ.length) && !0 !== QZ[0].left ? QZ[0] : void 0
     }
-    const Qi = 3e3;
+    const qZ = 3e3;
 
-    function zi(ii) {
-      return "coop" !== ii.outcome
+    function zZ(ZZ) {
+      return "coop" !== ZZ.outcome
     }
   },
-  10417: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Gi,
-      f: () => Ii
+  10638: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => rZ,
+      e: () => NZ
     });
-    var ei = Ui(8154);
-    const Ri = "#35436e",
-      Wi = 3,
-      mi = "#35436e",
-      li = 4.5;
+    var aZ = QZ(8405);
+    const sZ = "#35436e",
+      GZ = 3,
+      pZ = "#35436e",
+      yZ = 4.5;
 
-    function Gi(ii) {
-      return vi(ii, Ri, Wi)
+    function rZ(ZZ) {
+      return gZ(ZZ, sZ, GZ)
     }
 
-    function Ii(ii) {
-      return vi(ii, mi, li)
+    function NZ(ZZ) {
+      return gZ(ZZ, pZ, yZ)
     }
 
-    function vi(ii, ui, Ui) {
-      const Ri = Si((0, ei.e)(ui)),
-        Wi = ii => {
-          return ui = Si(ii), ei = Ri, (Math.max(ui, ei) + .05) / (Math.min(ui, ei) + .05) >= Ui;
-          var ui, ei
+    function gZ(ZZ, fZ, QZ) {
+      const sZ = IZ((0, aZ.b)(fZ)),
+        GZ = ZZ => {
+          return fZ = IZ(ZZ), aZ = sZ, (Math.max(fZ, aZ) + .05) / (Math.min(fZ, aZ) + .05) >= QZ;
+          var fZ, aZ
         },
-        mi = (0, ei.e)(ii);
-      if (Wi(mi)) return ii;
-      for (let li = 5; li < 100; li += 5) {
-        const ii = (0, ei.e)((0, ei.f)(mi.map((ii => ii + (255 - ii) * li / 100))));
-        if (Wi(ii)) return (0, ei.f)(ii)
+        pZ = (0, aZ.b)(ZZ);
+      if (GZ(pZ)) return ZZ;
+      for (let yZ = 5; yZ < 100; yZ += 5) {
+        const ZZ = (0, aZ.b)((0, aZ.d)(pZ.map((ZZ => ZZ + (255 - ZZ) * yZ / 100))));
+        if (GZ(ZZ)) return (0, aZ.d)(ZZ)
       }
       return "#ffffff"
     }
 
-    function Si(ii) {
-      const [ui, Ui, ei] = ii.map((ii => {
-        const ui = ii / 255;
-        return ui <= .03928 ? ui / 12.92 : ((ui + .055) / 1.055) ** 2.4
+    function IZ(ZZ) {
+      const [fZ, QZ, aZ] = ZZ.map((ZZ => {
+        const fZ = ZZ / 255;
+        return fZ <= .03928 ? fZ / 12.92 : ((fZ + .055) / 1.055) ** 2.4
       }));
-      return .2126 * ui + .7152 * Ui + .0722 * ei
+      return .2126 * fZ + .7152 * QZ + .0722 * aZ
     }
   },
-  10450: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => mi,
-      h: () => Wi
+  10671: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => pZ,
+      d: () => GZ
     });
-    var ei = Ui(10435);
-    let Ri = {
+    var aZ = QZ(10648);
+    let sZ = {
       open: async () => {
-        throw new Error(ei.c.viewerLoadFailed.text)
+        throw new Error(aZ.e.viewerLoadFailed.text)
       },
       replayKey: () => (console.warn("No game client has loaded to save a replay from"), null),
       encode: async () => null,
@@ -579,25 +579,25 @@ export const modules = {
       markSaved: () => {}
     };
 
-    function Wi(ii) {
-      Ri = ii
+    function GZ(ZZ) {
+      sZ = ZZ
     }
 
-    function mi() {
-      return Ri
+    function pZ() {
+      return sZ
     }
   },
-  10435: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => mi,
-      d: () => Ii,
-      h: () => vi,
-      j: () => Gi
+  10648: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => pZ,
+      i: () => NZ,
+      l: () => gZ,
+      n: () => rZ
     });
-    var ei = Ui(31);
-    const Ri = 1500,
-      Wi = 1e3,
-      mi = {
+    var aZ = QZ(23);
+    const sZ = 1500,
+      GZ = 1e3,
+      pZ = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -706,39 +706,39 @@ export const modules = {
           type: "Error"
         }
       },
-      li = new Set(Object.values(mi).filter((ii => "Error" === ii.type)).map((ii => ii.text)));
+      yZ = new Set(Object.values(pZ).filter((ZZ => "Error" === ZZ.type)).map((ZZ => ZZ.text)));
 
-    function Gi(ii) {
-      return ii instanceof Error && li.has(ii.message) ? ii.message : void 0
+    function rZ(ZZ) {
+      return ZZ instanceof Error && yZ.has(ZZ.message) ? ZZ.message : void 0
     }
 
-    function Ii(ii) {
-      ei.h.dS("hideBottomMessage", ii.text)
+    function NZ(ZZ) {
+      aZ.l.jI("hideBottomMessage", ZZ.text)
     }
 
-    function vi(ii) {
-      var ui;
-      const Ui = null !== (ui = ii.timeoutMs) && void 0 !== ui ? ui : "Error" === ii.type ? Ri : Wi;
-      ei.h.dS("showBottomMessage", {
-        message: ii.text,
-        timeoutLength: Ui,
-        type: ii.type
+    function gZ(ZZ) {
+      var fZ;
+      const QZ = null !== (fZ = ZZ.timeoutMs) && void 0 !== fZ ? fZ : "Error" === ZZ.type ? sZ : GZ;
+      aZ.l.jI("showBottomMessage", {
+        message: ZZ.text,
+        timeoutLength: QZ,
+        type: ZZ.type
       })
     }
   },
-  8154: (ii, ui, Ui) => {
-    function ei(ii) {
-      return `#${[0,1,2].map((ui=>Math.round(Math.min(255,Math.max(0,ii[ui]))).toString(16).padStart(2,"0"))).join("")}`
+  8405: (ZZ, fZ, QZ) => {
+    function aZ(ZZ) {
+      return `#${[0,1,2].map((fZ=>Math.round(Math.min(255,Math.max(0,ZZ[fZ]))).toString(16).padStart(2,"0"))).join("")}`
     }
 
-    function Ri(ii) {
-      return [parseInt(ii.slice(1, 3), 16), parseInt(ii.slice(3, 5), 16), parseInt(ii.slice(5, 7), 16)]
+    function sZ(ZZ) {
+      return [parseInt(ZZ.slice(1, 3), 16), parseInt(ZZ.slice(3, 5), 16), parseInt(ZZ.slice(5, 7), 16)]
     }
-    Ui.d(ui, {
-      e: () => Ri,
-      f: () => ei
+    QZ.d(fZ, {
+      b: () => sZ,
+      d: () => aZ
     })
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

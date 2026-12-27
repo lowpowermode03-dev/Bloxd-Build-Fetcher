@@ -1,589 +1,623 @@
 export const id = 278;
-export const ids = [278, 279];
+export const ids = [278];
 export const modules = {
-  38999: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      GemsBought: () => Mi
+  39985: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => nZ,
+      g: () => JZ,
+      j: () => oZ
     });
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(1470),
-      li = Ui(4800),
-      Gi = Ui(39004),
-      Ii = Ui(7291),
-      vi = Ui(4469),
-      Si = Ui(5303),
-      Pi = Ui(3240),
-      Di = Ui(6420),
-      Zi = Ui(5059),
-      Xi = Ui(4943),
-      Qi = Ui(4941),
-      zi = Ui(4945),
-      Yi = Ui(1366);
-    const di = (0, ei.forwardRef)((function(ii, ui) {
-        var Ui, ei;
-        let {
-          counting: Ri
-        } = ii;
-        const Wi = null !== (Ui = null === (ei = (0, Xi.i)(Qi.premiumCurrencyWalletStore, !1).data) || void 0 === ei ? void 0 : ei.balance) && void 0 !== Ui ? Ui : null,
-          mi = (0, zi.h)(zi.c, null !== Wi && void 0 !== Wi ? Wi : 0, Ri);
-        return (0, Yi.jsx)("div", {
-          ref: ui,
-          className: "GemsBoughtWallet",
-          children: (0, Yi.jsx)(vi.h, {
-            className: "PremiumCurrencyAmountBalance",
-            amount: null === Wi ? null : mi
-          })
-        })
-      })),
-      si = 520,
-      Oi = 220,
-      ti = 100;
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(2021),
+      pZ = QZ(437),
+      yZ = QZ(4440),
+      rZ = QZ(1509),
+      NZ = QZ(2737),
+      gZ = QZ(1909),
+      IZ = QZ(2838),
+      CZ = QZ(3283),
+      KZ = QZ(3365),
+      vZ = QZ(5022),
+      uZ = QZ(4015),
+      qZ = QZ(5305),
+      zZ = QZ(5779),
+      hZ = QZ(1395);
 
-    function Ti(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      try {
-        const ei = Gi.soundManager.play(ii, ui);
-        1 !== Ui && ei.rate(Ui)
-      } catch (ei) {
-        console.warn("[gems-bought] a sound failed to play", ei)
-      }
+    function oZ(ZZ, fZ) {
+      (0, NZ.usePurchasesAllowed)(), (0, qZ.i)();
+      const QZ = fZ && (0, GZ.f)(pZ.d.id, Date.now());
+      return (0, uZ.h)() && (!ZZ || QZ)
     }
 
-    function qi(ii) {
-      const ui = ii.getBoundingClientRect();
-      if (0 === ui.width || 0 === ui.height) return !1;
-      for (const Ui of document.elementsFromPoint(ui.left + ui.width / 2, ui.top + ui.height / 2))
-        if (null === Ui.closest(".GemsBoughtScreen")) {
-          if (ii.contains(Ui)) return !0;
-          if (!ri(Ui)) return !1
-        } return !1
-    }
-    const gi = .9;
-
-    function ri(ii) {
-      return !(ii instanceof HTMLImageElement || ii instanceof HTMLCanvasElement || ii instanceof HTMLVideoElement || ii instanceof HTMLIFrameElement || ii instanceof SVGElement) && [null, "::before", "::after"].every((ui => function(ii) {
-        var ui;
-        if ("none" !== ii.backgroundImage) return !1;
-        const Ui = null === (ui = /rgba?\(([^)]*)\)/.exec(ii.backgroundColor)) || void 0 === ui ? void 0 : ui[1].split(/[\s,/]+/).filter(Boolean)[3];
-        return "transparent" === ii.backgroundColor || void 0 !== Ui && Number(Ui) < gi
-      }(getComputedStyle(ii, ui))))
-    }
-
-    function ki(ii) {
+    function nZ(ZZ) {
       let {
-        flight: ui,
-        count: Ui,
-        total: Ri,
-        endAfterMs: Wi = ti,
-        takeHeld: mi,
-        onDone: li
-      } = ii;
-      const Gi = (0, ei.useRef)([]),
-        Ii = (0, ei.useRef)(li);
-      Ii.current = li;
-      const Si = (0, ei.useRef)(mi);
-      Si.current = mi;
-      const Pi = (0, ei.useRef)(null);
-      return (0, ei.useEffect)((() => {
-        if (null === ui) return;
-        const {
-          landing: ii,
-          fromX: ei,
-          fromY: mi
-        } = ui, li = ii.getBoundingClientRect(), vi = li.left + li.width / 2, Di = li.top + li.height / 2, Zi = null === Pi.current;
-        Pi.current ??= Si.current();
-        const Xi = Pi.current > 0 ? Pi.current : Ri,
-          Qi = Math.floor(Xi / Ui);
-        let Yi, di = Xi;
-        zi.f.addInFlight(zi.c, Zi ? Xi - Pi.current : Xi);
-        const ti = Gi.current.slice(0, Ui).map(((ui, Ri) => {
-          const li = (120 * Ri / Math.max(1, Ui - 1) - 150) * Math.PI / 180,
-            Gi = 70 + 37 * Ri % 41,
-            Si = ei + Math.cos(li) * Gi,
-            Pi = mi + Math.sin(li) * Gi,
-            Zi = Ri === Ui - 1,
-            Xi = ui.animate([{
-              transform: `translate(${ei}px, ${mi}px) scale(0.6)`,
-              opacity: 0,
-              easing: "ease-out"
-            }, {
-              transform: `translate(${Si}px, ${Pi}px) scale(1.15)`,
-              opacity: 1,
-              offset: .18,
-              easing: "ease-out"
-            }, {
-              transform: `translate(${Si}px, ${Pi+4}px) scale(1)`,
-              opacity: 1,
-              offset: .4,
-              easing: "cubic-bezier(0.55, 0, 1, 0.45)"
-            }, {
-              transform: `translate(${vi}px, ${Di}px) scale(0.55)`,
-              opacity: 1
-            }], {
-              duration: si,
-              delay: Ui > 1 ? Oi * Ri / (Ui - 1) : 0,
-              fill: "both"
-            });
-          return Xi.onfinish = () => {
-            ui.style.visibility = "hidden";
-            const ei = Zi ? di : Qi;
-            di -= ei, zi.f.addInFlight(zi.c, -ei), ii.animate([{
-              scale: Zi ? "1.22" : "1.12"
-            }, {
-              scale: "1"
-            }], {
-              duration: Zi ? 380 : 140,
-              easing: "ease-out"
-            }), Ti(Zi ? "rpgHandleCoins1" : "pickUp", Zi ? .45 : .3, Zi ? 1 : 1 + .5 * Ri / Math.max(1, Ui - 1)), Zi && (Yi = setTimeout((() => {
-              Ii.current()
-            }), Wi))
-          }, Xi
-        }));
-        return () => {
-          clearTimeout(Yi);
-          for (const ii of ti) ii.onfinish = null, ii.cancel();
-          zi.f.addInFlight(zi.c, -di)
-        }
-      }), [ui, Ui, Ri, Wi]), (0, Yi.jsx)(Yi.Fragment, {
-        children: Array.from({
-          length: Ui
-        }, ((ii, ui) => (0, Yi.jsx)("div", {
-          ref: ii => {
-            Gi.current[ui] = ii
-          },
-          className: "GemsBoughtFlyingGem",
-          children: (0, Yi.jsx)(vi.k, {})
-        }, ui)))
+        waitingCount: fZ,
+        hasHyperRank: QZ,
+        accruing: aZ
+      } = ZZ;
+      const {
+        t: NZ
+      } = (0, rZ.J)(), CZ = oZ(QZ, aZ), uZ = aZ && (0, GZ.f)(pZ.d.id, Date.now()), qZ = (0, zZ.e)(CZ && uZ);
+      if (!CZ) return null;
+      const nZ = () => {
+          (0, vZ.e)({
+            productId: yZ.l.id,
+            start: "ask",
+            source: "seasonPassGift"
+          })
+        },
+        cZ = sZ()("SeasonPassHyperUpsell", {
+          SeasonPassHyperUpsellWithTierGift: qZ
+        });
+      return QZ ? (0, hZ.jsxs)("div", {
+        className: cZ,
+        children: [(0, hZ.jsxs)(gZ.q, {
+          className: "SeasonPassHyperUpsellButton",
+          onClick: nZ,
+          children: [KZ.d, " ", NZ("homePage:giftHyperRank")]
+        }), qZ && (0, hZ.jsx)(zZ.c, {
+          className: "SeasonPassHyperUpsellButtonTierGift",
+          source: "seasonPassTierGift"
+        })]
+      }) : (0, hZ.jsxs)("div", {
+        className: cZ,
+        children: [fZ > 0 && (0, hZ.jsx)("span", {
+          className: "SeasonPassHyperUpsellText",
+          children: 1 === fZ ? NZ("seasonPass:hyperRewardWaiting") : NZ("seasonPass:hyperRewardsWaiting", {
+            count: fZ
+          })
+        }), (0, hZ.jsxs)("span", {
+          className: "SeasonPassHyperUpsellButtonWrapper",
+          children: [(0, hZ.jsxs)(gZ.q, {
+            className: "SeasonPassHyperUpsellButton",
+            onClick: () => {
+              JZ("seasonPass")
+            },
+            children: [(0, hZ.jsx)(IZ.e, {}), " ", NZ("homePage:getHyperRank")]
+          }), fZ > 0 && (0, hZ.jsx)("span", {
+            className: "SeasonPassHyperUpsellCount",
+            children: fZ
+          })]
+        }), uZ && (0, hZ.jsxs)("span", {
+          className: "SeasonPassHyperUpsellGifts",
+          children: [(0, hZ.jsxs)(gZ.U, {
+            className: "SeasonPassHyperUpsellGift",
+            ariaLabel: NZ("homePage:giftHyperRank"),
+            onClick: nZ,
+            children: [KZ.d, qZ ? (0, hZ.jsxs)(hZ.Fragment, {
+              children: [(0, hZ.jsxs)("span", {
+                className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextFull",
+                children: [" ", NZ("homePage:giftHyperRank")]
+              }), (0, hZ.jsxs)("span", {
+                className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextShort",
+                children: [" ", NZ("general:gift")]
+              })]
+            }) : (0, hZ.jsxs)("span", {
+              className: "SeasonPassHyperUpsellGiftText",
+              children: [" ", NZ("general:gift")]
+            })]
+          }), qZ && (0, hZ.jsx)(zZ.c, {
+            className: "SeasonPassHyperUpsellTierGift",
+            source: "seasonPassTierGift"
+          })]
+        })]
       })
     }
-    var ji = Ui(5050);
-    const ni = 2600,
-      Vi = 1900,
-      Hi = 260,
-      Ei = 600,
-      fi = 600,
-      Ni = 600,
-      yi = new Set(["Escape", "Enter", " "]),
-      Ki = 240,
-      ci = 250,
-      oi = 580,
-      Fi = 920,
-      xi = 1200,
-      ai = [
-        [-90, 1],
-        [-150, .9],
-        [-30, .9],
-        [-120, 1],
-        [-60, 1],
-        [180, .85],
-        [0, .85],
-        [-165, .95],
-        [-15, .95],
-        [-105, .6],
-        [-75, .6],
-        [-135, .7],
-        [-45, .7],
-        [165, .8],
-        [15, .8],
-        [-90, .5]
-      ],
-      Ai = [{
-        shards: 6,
-        reach: .8,
-        stampFrom: 1.4,
-        sting: "exp_levelup",
-        big: !1,
-        walletGems: 5
-      }, {
-        shards: 8,
-        reach: .9,
-        stampFrom: 1.4,
-        sting: "exp_levelup",
-        big: !1,
-        walletGems: 6
-      }, {
-        shards: 10,
-        reach: 1,
-        stampFrom: 1.6,
-        sting: "trumpetFlare",
-        big: !1,
-        walletGems: 7
-      }, {
-        shards: 12,
-        reach: 1,
-        stampFrom: 1.6,
-        sting: "trumpetFlare",
-        big: !1,
-        walletGems: 8
-      }, {
-        shards: 14,
-        reach: 1.15,
-        stampFrom: 1.8,
-        sting: "trumpetFlare",
-        big: !0,
-        walletGems: 9
-      }, {
-        shards: 16,
-        reach: 1.15,
-        stampFrom: 1.8,
-        sting: "trumpetFlare",
-        big: !0,
-        walletGems: 10
-      }];
 
-    function Mi(ii) {
-      var ui;
+    function JZ(ZZ) {
+      (0, GZ.f)(pZ.d.id, Date.now()) ? (0, vZ.e)({
+        productId: yZ.l.id,
+        start: "me",
+        source: ZZ
+      }) : (0, CZ.t)({
+        mode: "self",
+        source: ZZ,
+        openItem: "superRank"
+      })
+    }
+  },
+  39969: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => xZ,
+      e: () => FZ,
+      i: () => OZ,
+      m: () => YZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(1360),
+      GZ = QZ.n(sZ),
+      pZ = QZ(5091),
+      yZ = QZ(4822),
+      rZ = QZ(450);
+    var NZ = QZ(1509),
+      gZ = QZ(1782),
+      IZ = QZ(5591),
+      CZ = QZ(5064),
+      KZ = QZ(5055),
+      vZ = QZ(5619),
+      uZ = QZ(1829),
+      qZ = QZ(1599),
+      zZ = QZ(4811),
+      hZ = QZ(5328),
+      oZ = QZ(1422),
+      nZ = QZ(5367),
+      JZ = QZ(2838),
+      cZ = QZ(5609),
+      bZ = QZ(2737),
+      AZ = QZ(2158),
+      WZ = QZ(4513),
+      SZ = QZ(1909),
+      LZ = QZ(3012),
+      eZ = QZ(7108),
+      MZ = QZ(39508),
+      XZ = QZ(4910),
+      dZ = QZ(4008),
+      EZ = QZ(1395);
+
+    function tZ(ZZ) {
       let {
-        bought: Ui
-      } = ii;
+        reward: fZ
+      } = ZZ;
       const {
-        t: Ri
-      } = (0, mi.H)(), [Xi, Qi] = (0, ei.useState)("load"), [si, Oi] = (0, ei.useState)(null), [ti, gi] = (0, ei.useState)(!1), [ri] = (0, ei.useState)(li.e), Mi = (0, ei.useRef)(null), bi = (0, ei.useRef)(null), Ji = (0, ei.useRef)(Xi);
-      Ji.current = Xi;
-      const wi = null !== (ui = Ai[Ui.tier]) && void 0 !== ui ? ui : Ai[0],
-        Bi = Pi.d[Ui.tier],
-        Li = Ui.bonus > 0 && null !== Ui.bonusTrack,
-        [Ci, iu] = (0, ei.useState)(ri);
-      (0, Di.g)(Ci ? "unseen" : null), (0, ei.useEffect)((() => {
-        const ii = setTimeout((() => {
-          iu(!0)
-        }), ci + 100);
-        return () => {
-          clearTimeout(ii)
-        }
-      }), []);
-      const uu = !ri && void 0 !== Ui.heldInWallet,
-        Uu = (0, ei.useRef)(null),
-        [eu, Ru] = (0, ei.useState)(!1);
+        t: QZ
+      } = (0, NZ.J)(), {
+        userContext: aZ
+      } = (0, oZ.d)(), sZ = (0, dZ.b)(), GZ = aZ.getOwnedCosmeticPacks(), pZ = (0, IZ.u)(fZ);
+      if ("cosmetic" !== fZ.kind || null === fZ.pack || !GZ.includes(fZ.pack) || null === pZ) return null;
+      const yZ = function(ZZ, fZ, QZ) {
+        if (0 === Object.keys(QZ.cosmetics).length) return null === QZ.emote ? null : (0, XZ.s)(ZZ).includes(QZ.emote) ? [] : [
+          ["emote", (0, XZ.h)(ZZ, QZ.emote)]
+        ];
+        return (0, XZ.p)(ZZ, QZ.cosmetics, fZ)
+      }(aZ, GZ, pZ);
+      if (null === yZ) return null;
+      const rZ = 0 === yZ.length;
+      return (0, EZ.jsxs)(SZ.d, {
+        className: "SeasonPassRewardPreviewEquip",
+        disabled: rZ,
+        onClick: () => {
+          (0, MZ.e)(aZ, yZ), sZ()
+        },
+        children: [rZ && (0, EZ.jsx)(uZ.d, {
+          name: "check"
+        }), QZ(rZ ? "seasonPass:equipped" : "seasonPass:equip")]
+      })
+    }
+    var iZ = QZ(39977),
+      HZ = QZ(39985),
+      PZ = QZ(5616);
 
-      function Wu() {
-        var ii;
-        let ui = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if ("show" !== Ji.current) return;
-        const Ui = uu ? function() {
-          for (const ii of zi.f.getLandings(zi.c))
-            if (qi(ii)) return ii;
-          return null
-        }() : null;
-        if (uu && null === Ui && null === Uu.current && !ui) return gi(!0), void setTimeout((() => {
-          Gu.current(!0)
-        }));
-        const ei = null !== Ui && void 0 !== Ui ? Ui : uu ? Uu.current : null,
-          Ri = null === (ii = Mi.current) || void 0 === ii ? void 0 : ii.getBoundingClientRect();
-        null !== ei && void 0 !== Ri ? (Ru(null === Ui), Oi({
-          landing: ei,
-          fromX: Ri.left + Ri.width / 2,
-          fromY: Ri.top + Ri.height / 2
-        }), Qi("fly")) : Qi("exit")
-      }
-
-      function mu() {
-        const ii = bi.current;
-        "fly" === Ji.current ? (0, Zi.h)(Ui) : "show" === Ji.current && null !== ii && performance.now() - ii >= Ni && Wu()
-      }
-      const lu = (0, ei.useRef)(mu);
-      lu.current = mu;
-      const Gu = (0, ei.useRef)(Wu);
-      Gu.current = Wu, (0, ei.useEffect)((() => {
-        const ii = document.activeElement;
-        ii instanceof HTMLElement && !ii.matches("input, textarea, [contenteditable]") && ii.blur();
-        const ui = ii => {
-          (yi.has(ii.key) || "Tab" === ii.key) && (ii.preventDefault(), ii.stopImmediatePropagation(), yi.has(ii.key) && !ii.repeat && lu.current())
-        };
-        return window.addEventListener("keydown", ui, {
-          capture: !0
-        }), () => {
-          window.removeEventListener("keydown", ui, {
-            capture: !0
+    function UZ(ZZ) {
+      let {
+        reward: fZ,
+        rewardKey: QZ,
+        tileState: sZ,
+        claiming: GZ,
+        hasHyperRank: pZ,
+        skipPrice: yZ,
+        confirmedSkipPrice: rZ,
+        boostChoice: gZ,
+        onClaim: IZ,
+        closePreview: CZ,
+        reopenPreview: KZ
+      } = ZZ;
+      const {
+        t: vZ,
+        selectedLanguage: qZ
+      } = (0, NZ.J)(), zZ = (0, bZ.usePurchasesAllowed)(), [hZ, oZ] = (0, aZ.useState)(!1), [nZ, cZ] = (0, aZ.useState)(null), MZ = (0, aZ.useRef)(!1), XZ = (0, aZ.useRef)(!0), dZ = (0, aZ.useRef)(QZ);
+      dZ.current = QZ;
+      const {
+        tier: UZ
+      } = QZ, kZ = (0, PZ.e)(fZ);
+      (0, aZ.useEffect)((() => (XZ.current = !0, () => {
+        XZ.current = !1
+      })), []), (0, aZ.useEffect)((() => {
+        null === rZ || MZ.current || (MZ.current = !0, oZ(!0), (0, iZ.f)(UZ, rZ).then((ZZ => {
+          XZ.current ? (oZ(!1), cZ(ZZ)) : null !== ZZ && AZ.k.showMessage({
+            translationKey: ZZ
           })
-        }
-      }), []);
-      const [Iu, vu] = (0, ei.useState)(!1);
-      (0, ei.useEffect)((() => {
-        let ii = !0;
-        const ui = () => {
-            ii && vu(!0)
-          },
-          Ui = setTimeout(ui, fi),
-          ei = Mi.current;
-        ei && ei.decode().then(ui, ui);
-        for (const Ri of ji.e) Gi.soundManager.preload(Ri);
-        return () => {
-          ii = !1, clearTimeout(Ui)
-        }
-      }), []), (0, ei.useEffect)((() => {
-        Iu && Ci && Qi((ii => "load" === ii ? "show" : ii))
-      }), [Iu, Ci]), (0, ei.useEffect)((() => {
-        if ("show" === Xi) {
-          bi.current = performance.now();
-          const ii = [setTimeout((() => {
-            Ti(wi.sting, .7)
-          }), Ki), setTimeout((() => {
-            Ti("exp_collect", .4)
-          }), oi), setTimeout((() => {
-            gi(!0)
-          }), xi), setTimeout((() => {
-            Li && Ti("harp_pling", .35)
-          }), Fi), setTimeout((() => {
-            uu && Gu.current()
-          }), Vi), setTimeout((() => {
-            Qi("exit")
-          }), ni)];
-          return () => {
-            for (const ui of ii) clearTimeout(ui)
-          }
-        }
-        if ("exit" === Xi) {
-          const ii = setTimeout((() => {
-            (0, Zi.h)(Ui)
-          }), ri ? 0 : Hi);
-          return () => {
-            clearTimeout(ii)
-          }
-        }
-      }), [Xi, wi, Li, Ui, ri, uu]);
-      const Su = Ui.amount + Ui.bonus;
-      return (0, Yi.jsx)(Ii.d, {
-        className: "GemsBoughtScreen",
-        close: mu,
-        togglePointerLock: !0,
-        forcePointerUnlock: !0,
-        globallyUniqueKey: "gemsBought",
-        closeOnPressBackground: !1,
-        escDoesExit: !1,
-        children: (0, Yi.jsxs)("div", {
-          className: Wi()("GemsBought", `GemsBought_${Xi}`, `GemsBought_tier${Ui.tier}`, {
-            GemsBoughtBig: wi.big,
-            GemsBoughtOwnWallet: eu
-          }),
-          style: {
-            "--reachScale": wi.reach,
-            "--stampFrom": wi.stampFrom
-          },
-          role: "dialog",
-          "aria-modal": "true",
-          "aria-label": Ri("gemsBought:label", {
-            amount: Su.toLocaleString()
-          }),
-          children: [(0, Yi.jsx)("div", {
-            className: "GemsBoughtBackdrop",
-            onAnimationEnd: ii => {
-              ii.target === ii.currentTarget && iu(!0)
-            }
-          }), (0, Yi.jsxs)("div", {
-            className: "GemsBoughtStage",
-            children: [(0, Yi.jsx)("div", {
-              className: "GemsBoughtRays"
-            }), (0, Yi.jsx)("div", {
-              className: "GemsBoughtGlow"
-            }), (0, Yi.jsx)("div", {
-              className: "GemsBoughtRing"
-            }), wi.big && (0, Yi.jsx)("div", {
-              className: "GemsBoughtRing GemsBoughtRingSecond"
-            }), (0, Yi.jsx)("div", {
-              className: "GemsBoughtShards",
-              children: ai.slice(0, wi.shards).map(((ii, ui) => {
-                let [Ui, ei] = ii;
-                return (0, Yi.jsx)("div", {
-                  className: "GemsBoughtShard",
-                  style: {
-                    "--angle": `${Ui}deg`,
-                    "--reach": ei,
-                    "--delay": ui % 4 * 25 + "ms"
-                  },
-                  children: (0, Yi.jsx)(vi.k, {})
-                }, ui)
-              }))
-            }), (0, Yi.jsx)("div", {
-              className: "GemsBoughtPileDrop",
-              children: (0, Yi.jsx)("img", {
-                ref: Mi,
-                className: "GemsBoughtPile",
-                src: Bi,
-                alt: "",
-                draggable: !1
-              })
-            })]
-          }), (0, Yi.jsxs)("div", {
-            className: "GemsBoughtText",
-            children: [(0, Yi.jsx)("div", {
-              className: "GemsBoughtTitle SmallTextBold",
-              children: Ri("gemsBought:title")
-            }), (0, Yi.jsxs)("div", {
-              className: "GemsBoughtAmount",
-              children: [(0, Yi.jsx)("div", {
-                className: "GemsBoughtAmountFlash"
-              }), (0, Yi.jsx)(vi.k, {}), (0, Yi.jsx)("span", {
-                children: Ui.amount.toLocaleString()
+        })))
+      }), [rZ, UZ]);
+      return (0, EZ.jsxs)(EZ.Fragment, {
+        children: [(0, EZ.jsxs)("div", {
+          className: "SeasonPassRewardPreviewActions",
+          children: ["claimed" === sZ && (0, EZ.jsx)(tZ, {
+            reward: fZ
+          }), "claimable" === sZ && (0, EZ.jsx)(SZ.k, {
+            loading: GZ,
+            padDefaultFocus: !0,
+            onClick: () => {
+              IZ(gZ ? "use" : void 0)
+            },
+            children: vZ(gZ ? "seasonPass:useNow" : "seasonPass:claimShort")
+          }), (null !== yZ || hZ) && (0, EZ.jsx)(SZ.k, {
+            className: "SeasonPassRewardPreviewSkip",
+            loading: hZ,
+            padDefaultFocus: !0,
+            onClick: () => {
+              null !== yZ && (async ZZ => {
+                CZ();
+                const QZ = await (0, iZ.c)(vZ, qZ.code, fZ, UZ, ZZ);
+                KZ(QZ ? ZZ : null)
+              })(yZ)
+            },
+            analyticsClick: {
+              id: "season_pass.skip",
+              value: `${UZ}:${yZ}`
+            },
+            children: (0, EZ.jsxs)("span", {
+              className: "SeasonPassRewardPreviewSkipLabel",
+              children: [vZ("seasonPass:skipToTier", {
+                tier: UZ
+              }), (0, EZ.jsx)("span", {
+                children: "\xb7"
+              }), (0, EZ.jsx)(WZ.f, {
+                amount: null !== yZ && void 0 !== yZ ? yZ : rZ
               })]
-            }), (0, Yi.jsx)("div", {
-              className: "GemsBoughtName SmallTextBold",
-              children: Ri("gemsBought:superGems")
-            }), Li && (0, Yi.jsx)("div", {
-              className: "GemsBoughtBonus",
-              children: (0, Yi.jsx)(Si.c, {
-                track: Ui.bonusTrack,
-                compact: !0,
-                kicker: Ri("seasonPass:title"),
-                name: Ri("superGemBonuses:bonus", {
-                  bonus: Ui.bonus.toLocaleString()
-                })
-              })
-            })]
-          }), uu && (ti || null !== si) && (0, Yi.jsxs)(Yi.Fragment, {
-            children: [(0, Yi.jsx)(di, {
-              ref: Uu,
-              counting: eu
-            }), (0, Yi.jsx)(ki, {
-              flight: si,
-              count: wi.walletGems,
-              total: Su,
-              endAfterMs: eu ? Ei : void 0,
-              takeHeld: () => (0, Zi.I)(Ui),
-              onDone: () => {
-                eu ? Qi("exit") : (0, Zi.h)(Ui)
-              }
-            })]
-          }), (0, Yi.jsx)("button", {
-            type: "button",
-            className: "GemsBoughtTap",
-            "data-pad-default-focus": !0,
-            "aria-label": Ri("gemsBought:tapToContinue"),
-            onClick: mu
+            })
+          }), !pZ && zZ && (0, EZ.jsxs)(SZ.q, {
+            className: "SeasonPassRewardPreviewHyper",
+            onClick: () => {
+              CZ(), (0, HZ.g)(`seasonPassLocked:${kZ}`)
+            },
+            analyticsClick: {
+              id: "season_pass.get_hyper",
+              value: kZ
+            },
+            children: [(0, EZ.jsx)(JZ.e, {}), " ", vZ("homePage:getHyperRank")]
           })]
+        }), "claimable" === sZ && gZ && (0, EZ.jsxs)(LZ.b, {
+          className: "SeasonPassRewardPreviewSaveForLater",
+          disabled: GZ,
+          onClick: () => {
+            const ZZ = QZ;
+            IZ("save").then((fZ => {
+              const QZ = dZ.current;
+              fZ && XZ.current && QZ.tier === ZZ.tier && QZ.track === ZZ.track && CZ()
+            }))
+          },
+          children: [(0, EZ.jsx)(eZ.d, {}), vZ("seasonPass:saveForLater")]
+        }), null !== nZ && (0, EZ.jsxs)("div", {
+          className: "SeasonPassRewardPreviewError SmallTextBold",
+          children: [(0, EZ.jsx)(uZ.d, {
+            name: "triangle-exclamation"
+          }), " ", vZ(nZ)]
+        })]
+      })
+    }
+    var kZ = QZ(5100),
+      VZ = QZ(5276);
+    let DZ = null;
+
+    function YZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      OZ((0, EZ.jsx)(RZ, {
+        reward: ZZ,
+        rewardKey: fZ,
+        confirmedSkipPrice: QZ
+      }))
+    }
+
+    function OZ(ZZ) {
+      const fZ = gZ.NotificationProvider.showCustomPopup({
+        body: ZZ
+      });
+      DZ = fZ, fZ.getResult().finally((() => {
+        DZ === fZ && (DZ = null)
+      }))
+    }
+
+    function FZ() {
+      var ZZ;
+      null === (ZZ = DZ) || void 0 === ZZ || ZZ.tearDownNotification()
+    }
+    const TZ = {
+      held: "gift",
+      claimed: "check",
+      claimable: "gift",
+      needsHyper: "lock",
+      locked: "lock"
+    };
+
+    function RZ(ZZ) {
+      var fZ;
+      let {
+        reward: QZ,
+        rewardKey: sZ,
+        confirmedSkipPrice: yZ
+      } = ZZ;
+      const {
+        t: rZ,
+        selectedLanguage: gZ
+      } = (0, NZ.J)(), {
+        userContext: zZ
+      } = (0, oZ.d)(), nZ = (0, KZ.k)("listen"), bZ = "loaded" === nZ.status ? nZ.view : null, AZ = (0, IZ.z)(QZ), WZ = (0, aZ.useMemo)((() => null === AZ ? (0, IZ.u)(QZ) : null), [QZ, AZ]), {
+        tier: SZ,
+        track: LZ
+      } = sZ, eZ = null !== bZ && SZ === bZ.config.tierCount, MZ = null !== (fZ = null === bZ || void 0 === bZ ? void 0 : bZ.tileState(sZ)) && void 0 !== fZ ? fZ : null, XZ = (0, vZ.g)((0, IZ.p)(QZ)), dZ = (0, kZ.z)(), tZ = "superGemBonus" === QZ.kind && "claimed" === MZ ? QZ.bundleSku : null, {
+        bonuses: iZ,
+        loading: HZ
+      } = (0, VZ.e)(null !== tZ), PZ = null === tZ ? void 0 : iZ.get(tZ), DZ = (null === PZ || void 0 === PZ ? void 0 : PZ.track) === LZ ? "held" : MZ;
+      return (0, EZ.jsxs)("div", {
+        className: GZ()("PromptGenericPopup SeasonPassRewardPreview", `SeasonPassRewardPreview-${LZ}`, {
+          SeasonPassRewardPreviewFinal: eZ
+        }),
+        children: [(0, EZ.jsx)(qZ.d, {
+          children: (0, IZ.o)(QZ, rZ, gZ.code)
+        }), (0, EZ.jsxs)("div", {
+          className: "SeasonPassRewardPreviewHeader",
+          children: [(0, EZ.jsx)("span", {
+            className: "SeasonPassRewardPreviewTier SmallTextBold",
+            children: rZ("seasonPass:previewTier", {
+              tier: SZ
+            })
+          }), (0, EZ.jsxs)("span", {
+            className: "SeasonPassRewardPreviewTrack SmallTextBold",
+            children: ["hyper" === LZ ? (0, EZ.jsx)(JZ.e, {}) : (0, EZ.jsx)(uZ.d, {
+              name: "star"
+            }), rZ("hyper" === LZ ? "seasonPass:hyperTrack" : "seasonPass:freeTrack")]
+          }), eZ && (0, EZ.jsx)("span", {
+            className: "SeasonPassRewardPreviewFinalTag SmallTextBold",
+            children: rZ("seasonPass:finalReward")
+          })]
+        }), (0, EZ.jsxs)("div", {
+          className: GZ()("SeasonPassRewardPreviewStage", {
+            SeasonPassRewardPreviewStageGameArt: null !== XZ.src
+          }),
+          style: null !== XZ.src ? {
+            "--previewGameArt": `url("${XZ.src}")`
+          } : void 0,
+          children: [null !== AZ && (0, EZ.jsx)("div", {
+            className: "SeasonPassRewardPreviewProfileEffect",
+            children: (0, EZ.jsx)(hZ.b, {
+              profileEffect: AZ,
+              name: zZ.getPlayerName(),
+              cosmetics: zZ.getPlayerCosmetics()
+            })
+          }), null !== WZ && (0, EZ.jsx)(xZ, {
+            outfit: WZ
+          }), null === AZ && null === WZ && (0, EZ.jsx)("div", {
+            className: "SeasonPassRewardPreviewIcon",
+            children: (0, EZ.jsx)(cZ.d, {
+              reward: QZ
+            })
+          })]
+        }), null !== bZ && null !== MZ && "empty" !== MZ && (0, EZ.jsxs)(EZ.Fragment, {
+          children: [!HZ && null !== DZ && "empty" !== DZ && (0, EZ.jsxs)("div", {
+            className: GZ()("SeasonPassRewardPreviewState SmallTextBold", `SeasonPassRewardPreviewState-${DZ}`),
+            children: [(0, EZ.jsx)(uZ.d, {
+              name: TZ[DZ]
+            }), mZ(rZ, bZ, sZ, DZ, QZ)]
+          }), (0, EZ.jsx)(UZ, {
+            reward: QZ,
+            rewardKey: sZ,
+            tileState: MZ,
+            claiming: "loaded" === nZ.status && nZ.claimingKeys.has((0, CZ.z)(sZ)),
+            hasHyperRank: bZ.state.hasHyperRank,
+            skipPrice: (0, CZ.u)(bZ) && ("free" === LZ || bZ.state.hasHyperRank) ? (0, pZ.l)(bZ.config, bZ.state.xp, SZ) : null,
+            confirmedSkipPrice: yZ,
+            boostChoice: (0, CZ.y)(QZ, bZ, dZ),
+            onClaim: ZZ => KZ.b.claim(sZ, ZZ),
+            closePreview: FZ,
+            reopenPreview: ZZ => {
+              YZ(QZ, sZ, ZZ)
+            }
+          })]
+        })]
+      })
+    }
+
+    function mZ(ZZ, fZ, QZ, aZ, sZ) {
+      let {
+        tier: GZ,
+        track: pZ
+      } = QZ;
+      const yZ = "hyper" === pZ && !fZ.state.hasHyperRank;
+      switch (aZ) {
+        case "held":
+          return "superGemBonus" === sZ.kind ? ZZ("superGemBonuses:previewHeld", {
+            bonus: sZ.bonusGems.toLocaleString()
+          }) : ZZ("seasonPass:claimed");
+        case "claimed":
+          return ZZ("seasonPass:claimed");
+        case "claimable":
+          return "superGemBonus" === sZ.kind ? ZZ("superGemBonuses:previewClaimable") : ZZ("seasonPass:previewClaimable");
+        case "needsHyper":
+          return ZZ("seasonPass:previewNeedsHyper");
+        default:
+          return (0, CZ.u)(fZ) ? ZZ(yZ ? "seasonPass:previewLockedHyper" : "seasonPass:previewLocked", {
+            tier: GZ
+          }) : ZZ("seasonPass:seasonOver")
+      }
+    }
+
+    function lZ(ZZ) {
+      return void 0 !== ZZ && !((fZ = ZZ).endsWith("_none") || fZ === rZ.f);
+      var fZ
+    }
+
+    function xZ(ZZ) {
+      let {
+        outfit: fZ,
+        fallback: QZ
+      } = ZZ;
+      const {
+        userContext: sZ
+      } = (0, oZ.d)(), GZ = (0, aZ.useRef)(null), {
+        previewEmote: pZ,
+        playEmote: rZ
+      } = (0, nZ.f)(), [NZ, gZ] = (0, aZ.useState)(!1), IZ = fZ.emote, CZ = lZ(fZ.cosmetics.cape) || lZ(fZ.cosmetics.back) ? yZ.c.showcase.yaw : null;
+      return NZ && void 0 !== QZ ? QZ : (0, EZ.jsx)("div", {
+        className: "SeasonPassRewardPreviewCharacter",
+        children: (0, EZ.jsx)(zZ.b, {
+          ref: GZ,
+          framing: "showcase",
+          forcedCosmetics: fZ.cosmetics,
+          turntableFromYaw: CZ,
+          Xy: pZ.id,
+          emotePlaySeq: pZ.seq,
+          onReady: () => {
+            var ZZ, fZ;
+            null === (ZZ = GZ.current) || void 0 === ZZ || ZZ.resetCamera(), null === (fZ = GZ.current) || void 0 === fZ || fZ.setAllCosmetics(sZ.getPlayerCosmetics())
+          },
+          onDrawn: () => {
+            null !== IZ && rZ(IZ)
+          },
+          onSetupFailed: () => {
+            gZ(!0)
+          }
         })
       })
     }
   },
-  39004: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      soundManager: () => zi,
-      soundVolumes: () => Xi
+  39977: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => CZ,
+      f: () => KZ
     });
-    var ei = Ui(13801),
-      Ri = Ui(8195),
-      Wi = Ui(13794),
-      mi = Ui(39007),
-      li = Ui(39046),
-      Gi = Ui(31),
-      Ii = Ui(22),
-      vi = Ui(39015),
-      Si = Ui(39018),
-      Pi = Ui(39022),
-      Di = Ui(39034),
-      Zi = Ui(39041);
-    const Xi = {
-      gunHeadshot: .96,
-      bulletShellBounce: .18,
-      firstPersonReload: .24,
-      thirdPersonReload: .08,
-      gunShot: .4
-    };
-    class Qi {
-      constructor(ii, ui) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._unloaded = !1, this._volumeMultiplier = new li.d, this._volumeMultiplier.setMultiplierType("globalVolume", ui), this._howl = (0, mi.countDecodesAs)(new Ri.Howl({
-          src: [...(0, ei.n)(ii).src],
-          pool: 15
-        }), "sound")
-      }
-      play() {
-        const ii = this._howl.play(Wi.b);
-        (0, Wi.c)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), ii);
-        const ui = {
-          stop: () => {
-            var Ui;
-            return null === (Ui = this.liveHowl()) || void 0 === Ui || Ui.stop(ii), ui
-          },
-          fade: (Ui, ei, Ri) => {
-            var Wi;
-            return null === (Wi = this.liveHowl()) || void 0 === Wi || Wi.fade(Ui, ei, Ri, ii), ui
-          },
-          rate: Ui => {
-            var ei;
-            return null === (ei = this.liveHowl()) || void 0 === ei || ei.rate(Ui, ii), ui
-          },
-          setRelativeVolume: Ui => {
-            if (Ui > 1) throw new Error("Volume should be <= 1");
-            const ei = Ii.c.get("soundOnFromAd") ? Ui : 0,
-              Ri = this.liveHowl();
-            return Ri && (0, Wi.c)(Ri, Math.min(1, ei * this._volumeMultiplier.getTotalMultipliedVal()), ii), ui
-          }
-        };
-        return ui
-      }
-      liveHowl() {
-        return this._unloaded ? null : this._howl
-      }
-      loaded() {
-        return "loaded" === this._howl.state()
-      }
-      unloadOnceIdle() {
-        (0, Wi.f)(this._howl, (() => {
-          this._unloaded = !0
-        }))
-      }
-      setGlobalVolume(ii) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", ii), this._howl.volume(ii)
-      }
+    QZ(5786);
+    var aZ = QZ(74),
+      sZ = QZ(1937),
+      GZ = QZ(4988),
+      pZ = QZ(5591),
+      yZ = QZ(5055),
+      rZ = QZ(5125),
+      NZ = QZ(5609),
+      gZ = QZ(1395);
+
+    function IZ(ZZ) {
+      let {
+        cancel: fZ
+      } = ZZ;
+      const QZ = null === (0, yZ.d)();
+      return (0, aZ.useEffect)((() => {
+        QZ && fZ()
+      }), [QZ]), null
     }
-    const zi = new class {
+
+    function CZ(ZZ, fZ, QZ, aZ, sZ) {
+      return (0, rZ.j)(ZZ("seasonPass:skipTitle"), (sZ => (0, gZ.jsxs)(gZ.Fragment, {
+        children: [(0, gZ.jsx)("div", {
+          className: "PremiumCurrencyPurchaseIcon SeasonPassSkipCardIcon",
+          children: (0, gZ.jsx)(NZ.d, {
+            reward: QZ
+          })
+        }), (0, gZ.jsxs)("div", {
+          className: "PremiumCurrencyPurchaseCardText",
+          children: [(0, gZ.jsx)("b", {
+            children: ZZ("seasonPass:skipCardTitle", {
+              tier: aZ
+            })
+          }), (0, gZ.jsx)("span", {
+            children: ZZ("seasonPass:skipCardDetail", {
+              reward: (0, pZ.o)(QZ, ZZ, fZ)
+            })
+          })]
+        }), (0, gZ.jsx)(IZ, {
+          cancel: sZ
+        })]
+      })), sZ, "seasonPassSkip")
+    }
+    async function KZ(ZZ, fZ) {
+      const QZ = await yZ.b.skipToTier(ZZ, fZ);
+      return GZ.premiumCurrencyWalletStore.refresh(), null === QZ && (0, sZ.reportAnalyticsClick)({
+        id: "season_pass.skip_done",
+        value: `${ZZ}:${fZ}`
+      }), QZ
+    }
+  },
+  39508: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => yZ,
+      i: () => pZ
+    });
+    var aZ = QZ(2637),
+      sZ = QZ(1957);
+    const GZ = new class {
       constructor() {
-        this.stereoSounds = {}, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Gi.h.subscribe("appManagerUpdated|soundVolume", (ii => {
-          for (const ui of Object.values(this.stereoSounds)) ui.setGlobalVolume(ii)
+        this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = [], this.sends = 0, this.latestSend = new Map, this.unsaved = new Map
+      }
+      save(ZZ, fZ) {
+        ZZ !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = ZZ;
+        for (const [aZ, sZ] of fZ) this.pending.set(aZ, sZ);
+        if (null !== this.timer) return;
+        const QZ = this.lastSentAt + 1100 - Date.now();
+        QZ <= 0 ? this.send(ZZ) : (this.timer = setTimeout((() => {
+          this.sendHeld()
+        }), QZ), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+          "hidden" === document.visibilityState && this.sendHeld()
+        }))))
+      }
+      sendHeld() {
+        null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
+      }
+      send(ZZ) {
+        const fZ = Array.from(this.pending, (ZZ => {
+          let [fZ, QZ] = ZZ;
+          return {
+            JZ: fZ,
+            cZ: QZ
+          }
+        }));
+        this.pending.clear(), this.lastSentAt = Date.now();
+        const QZ = ++this.sends;
+        for (const {
+            JZ: sZ
+          }
+          of fZ) this.latestSend.set(sZ, QZ);
+        const aZ = ZZ => {
+            for (const {
+                JZ: aZ
+              }
+              of fZ) this.latestSend.get(aZ) === QZ && (ZZ ? this.unsaved.delete(aZ) : this.unsaved.set(aZ, QZ))
+          },
+          GZ = this.heldWaiters;
+        this.heldWaiters = [];
+        const pZ = sZ.c.updateCosmetics(ZZ, fZ).then((() => (aZ(!0), !0)), (ZZ => (console.error("Failed to update cosmetics", ZZ), aZ(!1), !1))),
+          yZ = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
+        this.sendsInFlight++, this.inFlight = Promise.all([yZ, pZ]).then((ZZ => {
+          let [fZ, QZ] = ZZ;
+          return this.sendsInFlight--, fZ && QZ
+        })), this.inFlight.then((ZZ => {
+          for (const fZ of GZ) fZ(ZZ)
         }))
       }
-      play(ii, ui) {
-        const Ui = this.loadSound(this.stereoSounds, ii).play();
-        return Ui.setRelativeVolume(ui), Ui
+      get sendCount() {
+        return this.sends
       }
-      preload(ii) {
-        const ui = (0, ei.i)(ii) ? [ii] : (0, ei.r)(ii);
-        if (0 === ui.length) throw new Error(`Invalid sound name ${ii} (no sound has it or starts with it)`);
-        for (const Ui of ui) this.loadSound(this.stereoSounds, Ui)
+      failedSince(ZZ) {
+        return [...this.unsaved.values()].some((fZ => fZ > ZZ))
       }
-      preloadAtIdle(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Pi.f;
-        const Ui = ii.filter((ii => !this.idlePreloads.has(ii)));
-        for (const Ri of Ui) this.idlePreloads.add(Ri);
-        const ei = this.idlePreloadGeneration;
-        (0, Si.b)(Ui, {
-          ...ui,
-          YU: () => ei !== this.idlePreloadGeneration,
-          fetchFile: ii => {
-            this.idlePreloads.delete(ii);
-            try {
-              return this.preload(ii), Promise.resolve()
-            } catch (ui) {
-              return Promise.reject(ui)
-            }
-          }
-        })
+      whenSaved() {
+        return null === this.timer ? this.inFlight : new Promise((ZZ => {
+          this.heldWaiters.push(ZZ)
+        }))
       }
-      loadSound(ii, ui) {
-        const Ui = ii[ui];
-        if (Ui) return Ui;
-        const Ri = this.makeSound(ii, ui);
-        for (const mi of null !== (Wi = (0, ei.j)(ui)) && void 0 !== Wi ? Wi : []) {
-          var Wi;
-          ii[mi] || this.makeSound(ii, mi)
+    };
+
+    function pZ() {
+      const ZZ = GZ.sendCount;
+      return {
+        whenSaved: async () => {
+          const fZ = await GZ.whenSaved();
+          return GZ.failedSince(ZZ) ? "failed" : fZ ? "saved" : "unsaved"
         }
-        return Ri
-      }
-      makeSound(ii, ui) {
-        (0, Di.b)(ui);
-        const Ui = new Qi(ui, Ii.c.get("soundVolume"));
-        return ii[ui] = Ui, Ui
-      }
-      freeSoundsAfterGame() {
-        (0, Zi.e)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
-      }
-      freeSounds() {
-        for (const [ii, ui] of Object.entries(this.stereoSounds)) !vi.d.has((0, ei.e)(ii)) && ui.loaded() && (ui.unloadOnceIdle(), delete this.stereoSounds[ii])
       }
     }
-  }
+
+    function yZ(ZZ, fZ) {
+      for (const [QZ, aZ] of fZ) ZZ.setPlayerCosmetics(QZ, aZ);
+      if (null === aZ.gameBridge.latest("connectedGame").websocketUrl) GZ.save(ZZ, fZ);
+      else
+        for (const [QZ, sZ] of fZ) aZ.gameBridge.send("updateMyCosmetic", {
+          JZ: QZ,
+          cZ: sZ
+        })
+    }
+  },
+  39993: () => {},
+  39997: () => {}
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

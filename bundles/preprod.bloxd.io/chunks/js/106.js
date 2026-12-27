@@ -1,236 +1,236 @@
 export const id = 106;
-export const ids = [106, 283, 284];
+export const ids = [106, 284, 285];
 export const modules = {
-  39294: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Gi,
-      g: () => mi,
-      j: () => li,
-      m: () => Wi
+  39800: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => rZ,
+      g: () => pZ,
+      i: () => yZ,
+      j: () => GZ
     });
-    var ei = Ui(171),
-      Ri = Ui(39303);
+    var aZ = QZ(167),
+      sZ = QZ(39803);
 
-    function Wi(ii) {
-      return Object.entries(ii).sort(((ii, ui) => ui[1] - ii[1]))
+    function GZ(ZZ) {
+      return Object.entries(ZZ).sort(((ZZ, fZ) => fZ[1] - ZZ[1]))
     }
 
-    function mi(ii, ui) {
-      var Ui, ei;
-      return null !== (Ui = null === ui || void 0 === ui || null === (ei = ui[ii]) || void 0 === ei ? void 0 : ei.icon) && void 0 !== Ui ? Ui : `${ii} Enchantment`
+    function pZ(ZZ, fZ) {
+      var QZ, aZ;
+      return null !== (QZ = null === fZ || void 0 === fZ || null === (aZ = fZ[ZZ]) || void 0 === aZ ? void 0 : aZ.icon) && void 0 !== QZ ? QZ : `${ZZ} Enchantment`
     }
 
-    function li(ii, ui) {
-      var Ui;
-      return `${ii}\xa0${null!==(Ui=(0,ei.F)(ui))&&void 0!==Ui?Ui:ui}`
+    function yZ(ZZ, fZ) {
+      var QZ;
+      return `${ZZ}\xa0${null!==(QZ=(0,aZ.E)(fZ))&&void 0!==QZ?QZ:fZ}`
     }
 
-    function Gi(ii, ui, Ui) {
-      const Gi = Wi(ui),
-        Ii = (0, ei.tb)(ii);
-      Ii.push(ii ? "\n\n" : "\n");
-      for (const [ei, Ri] of Gi) Ii.push({
-        icon: mi(ei, Ui),
+    function rZ(ZZ, fZ, QZ) {
+      const rZ = GZ(fZ),
+        NZ = (0, aZ.qb)(ZZ);
+      NZ.push(ZZ ? "\n\n" : "\n");
+      for (const [aZ, sZ] of rZ) NZ.push({
+        icon: pZ(aZ, QZ),
         style: {
           fontSize: "1.5rem"
         }
-      }), Ii.push({
-        str: `${li(ei,Ri)}\n`
+      }), NZ.push({
+        str: `${yZ(aZ,sZ)}\n`
       });
-      Ii.push({
+      NZ.push({
         str: "\n"
       });
-      for (const [ei, Wi] of Gi) {
-        var vi, Si;
-        const ii = mi(ei, Ui),
-          ui = null !== (vi = null === Ui || void 0 === Ui || null === (Si = Ui[ei]) || void 0 === Si ? void 0 : Si.description) && void 0 !== vi ? vi : (0, Ri.f)(ei);
-        Ii.push({
-          icon: ii,
+      for (const [aZ, GZ] of rZ) {
+        var gZ, IZ;
+        const ZZ = pZ(aZ, QZ),
+          fZ = null !== (gZ = null === QZ || void 0 === QZ || null === (IZ = QZ[aZ]) || void 0 === IZ ? void 0 : IZ.description) && void 0 !== gZ ? gZ : (0, sZ.g)(aZ);
+        NZ.push({
+          icon: ZZ,
           style: {
             fontSize: "1.25rem",
             opacity: .75
           }
-        }), Ii.push({
-          str: ui,
+        }), NZ.push({
+          str: fZ,
           style: {
             fontSize: "0.8em",
             fontWeight: "normal",
             opacity: .75
           }
-        }), Ii.push({
+        }), NZ.push({
           str: "\n"
         })
       }
-      return Ii
+      return NZ
     }
   },
-  39369: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      A: () => Yi,
-      e: () => Xi,
-      h: () => Si,
-      l: () => Pi,
-      o: () => vi,
-      s: () => zi,
-      u: () => Zi,
-      x: () => Di,
-      z: () => Qi
+  39868: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      A: () => hZ,
+      b: () => uZ,
+      f: () => IZ,
+      j: () => CZ,
+      m: () => gZ,
+      n: () => zZ,
+      p: () => vZ,
+      s: () => KZ,
+      w: () => qZ
     });
-    var ei = Ui(442),
-      Ri = Ui(780),
-      Wi = Ui(3307),
-      mi = Ui(5254),
-      li = Ui(39371),
-      Gi = Ui(6763);
-    const Ii = 420,
-      vi = 200,
-      Si = .146,
-      Pi = 16;
+    var aZ = QZ(461),
+      sZ = QZ(764),
+      GZ = QZ(3348),
+      pZ = QZ(5389),
+      yZ = QZ(39872),
+      rZ = QZ(6883);
+    const NZ = 420,
+      gZ = 200,
+      IZ = .146,
+      CZ = 16;
 
-    function Di(ii, ui) {
-      const Ui = (ii - 2 * Pi) / Gi.d,
-        ei = Math.floor(Math.min(ui, Ii, Ui));
-      return ei >= vi ? ei : 0
+    function KZ(ZZ, fZ) {
+      const QZ = (ZZ - 2 * CZ) / rZ.d,
+        aZ = Math.floor(Math.min(fZ, NZ, QZ));
+      return aZ >= gZ ? aZ : 0
     }
 
-    function Zi(ii, ui) {
-      const Ui = ii.slice(-ei.b.length),
-        Ri = new Uint32Array(ei.b.length);
-      for (let mi = 0; mi < ei.b.length; mi++) {
-        var Wi;
-        const ii = null !== (Wi = Ui[mi]) && void 0 !== Wi ? Wi : null,
-          ei = null === ii ? void 0 : ui(ii.name);
-        void 0 !== ei && (Ri[mi] = ei | di(ii) << 16)
+    function vZ(ZZ, fZ) {
+      const QZ = ZZ.slice(-aZ.b.length),
+        sZ = new Uint32Array(aZ.b.length);
+      for (let pZ = 0; pZ < aZ.b.length; pZ++) {
+        var GZ;
+        const ZZ = null !== (GZ = QZ[pZ]) && void 0 !== GZ ? GZ : null,
+          aZ = null === ZZ ? void 0 : fZ(ZZ.name);
+        void 0 !== aZ && (sZ[pZ] = aZ | oZ(ZZ) << 16)
       }
-      return Ri
+      return sZ
     }
-    const Xi = 15;
+    const uZ = 15;
 
-    function Qi(ii, ui, Ui) {
-      return Ui || !ii && !ui ? "still" : ii && ui ? "glint_animated" : ii ? "glint" : "animated"
-    }
-
-    function zi(ii) {
-      return ii.some((ii => ii >>> 16 > 0))
+    function qZ(ZZ, fZ, QZ) {
+      return QZ || !ZZ && !fZ ? "still" : ZZ && fZ ? "glint_animated" : ZZ ? "glint" : "animated"
     }
 
-    function Yi(ii) {
-      const ui = void 0 !== ii.pet && null !== (0, li.i)(ii.pet),
-        Ui = void 0 !== ii.aura && null !== (0, li.h)(ii.aura);
-      return !(!ui && !Ui) || Ri.x.some((ui => {
-        var Ui, ei;
-        const Ri = ii[ui],
-          li = void 0 === Ri || null === (Ui = (0, Wi.i)(ui, Ri)) || void 0 === Ui ? void 0 : Ui.attachments;
-        return null !== (ei = null === li || void 0 === li ? void 0 : li.some((ii => {
-          var ui;
-          return void 0 !== ii.animation || void 0 !== (0, mi.e)(null !== (ui = ii.texture) && void 0 !== ui ? ui : ii.modelGlb)
-        }))) && void 0 !== ei && ei
+    function zZ(ZZ) {
+      return ZZ.some((ZZ => ZZ >>> 16 > 0))
+    }
+
+    function hZ(ZZ) {
+      const fZ = void 0 !== ZZ.pet && null !== (0, yZ.i)(ZZ.pet),
+        QZ = void 0 !== ZZ.aura && null !== (0, yZ.f)(ZZ.aura);
+      return !(!fZ && !QZ) || sZ.p.some((fZ => {
+        var QZ, aZ;
+        const sZ = ZZ[fZ],
+          yZ = void 0 === sZ || null === (QZ = (0, GZ.i)(fZ, sZ)) || void 0 === QZ ? void 0 : QZ.attachments;
+        return null !== (aZ = null === yZ || void 0 === yZ ? void 0 : yZ.some((ZZ => {
+          var fZ;
+          return void 0 !== ZZ.animation || void 0 !== (0, pZ.c)(null !== (fZ = ZZ.texture) && void 0 !== fZ ? fZ : ZZ.modelGlb)
+        }))) && void 0 !== aZ && aZ
       }))
     }
 
-    function di(ii) {
-      var ui, Ui;
-      const ei = null === ii || void 0 === ii || null === (ui = ii.attributes) || void 0 === ui || null === (Ui = ui.customAttributes) || void 0 === Ui ? void 0 : Ui.enchantmentTier,
-        Ri = "string" === typeof ei ? /^Tier ([1-5])$/.exec(ei) : null;
-      return null === Ri ? 0 : Number(Ri[1])
+    function oZ(ZZ) {
+      var fZ, QZ;
+      const aZ = null === ZZ || void 0 === ZZ || null === (fZ = ZZ.attributes) || void 0 === fZ || null === (QZ = fZ.customAttributes) || void 0 === QZ ? void 0 : QZ.enchantmentTier,
+        sZ = "string" === typeof aZ ? /^Tier ([1-5])$/.exec(aZ) : null;
+      return null === sZ ? 0 : Number(sZ[1])
     }
   },
-  39311: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Zi,
-      d: () => Ti,
-      e: () => Oi,
-      h: () => Si,
-      j: () => Pi,
-      l: () => ti,
-      m: () => Xi,
-      n: () => zi,
-      r: () => si,
-      v: () => Di,
-      z: () => Qi
+  39809: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => vZ,
+      d: () => bZ,
+      h: () => JZ,
+      l: () => IZ,
+      m: () => CZ,
+      n: () => cZ,
+      p: () => uZ,
+      r: () => zZ,
+      s: () => nZ,
+      v: () => KZ,
+      x: () => qZ
     });
-    var ei = Ui(442),
-      Ri = Ui(476),
-      Wi = Ui(458),
-      mi = Ui(171),
-      li = Ui(3968),
-      Gi = Ui(39313),
-      Ii = Ui(5450),
-      vi = Ui(39294);
+    var aZ = QZ(461),
+      sZ = QZ(481),
+      GZ = QZ(472),
+      pZ = QZ(167),
+      yZ = QZ(3974),
+      rZ = QZ(39818),
+      NZ = QZ(5046),
+      gZ = QZ(39800);
 
-    function Si(ii, ui) {
-      var Ui;
+    function IZ(ZZ, fZ) {
+      var QZ;
       let {
-        player: ei,
-        chestOrCreative: Ri
-      } = ii;
-      var Wi;
-      return ui < ei.length ? null !== (Wi = ei[ui]) && void 0 !== Wi ? Wi : null : null !== (Ui = Ri[ui - ei.length]) && void 0 !== Ui ? Ui : null
+        player: aZ,
+        chestOrCreative: sZ
+      } = ZZ;
+      var GZ;
+      return fZ < aZ.length ? null !== (GZ = aZ[fZ]) && void 0 !== GZ ? GZ : null : null !== (QZ = sZ[fZ - aZ.length]) && void 0 !== QZ ? QZ : null
     }
 
-    function Pi(ii, ui) {
-      return ii.creative && !ii.chest && ui >= ii.player.length
+    function CZ(ZZ, fZ) {
+      return ZZ.creative && !ZZ.chest && fZ >= ZZ.player.length
     }
 
-    function Di(ii, ui) {
-      var Ui, Ri;
-      const Wi = ii.player.length;
-      if (ui >= Wi || !ii.chest) return [0, Wi - ei.b.length];
-      const [mi, li] = null !== (Ui = null === (Ri = (0, Gi.e)(ii.chest.type)) || void 0 === Ri ? void 0 : Ri.quickMoveRange) && void 0 !== Ui ? Ui : [0, ii.chest.numSlots];
-      return [Wi + mi, Wi + li]
+    function KZ(ZZ, fZ) {
+      var QZ, sZ;
+      const GZ = ZZ.player.length;
+      if (fZ >= GZ || !ZZ.chest) return [0, GZ - aZ.b.length];
+      const [pZ, yZ] = null !== (QZ = null === (sZ = (0, rZ.c)(ZZ.chest.type)) || void 0 === sZ ? void 0 : sZ.quickMoveRange) && void 0 !== QZ ? QZ : [0, ZZ.chest.numSlots];
+      return [GZ + pZ, GZ + yZ]
     }
 
-    function Zi(ii) {
-      var ui;
-      return null !== (ui = ii.amount) && void 0 !== ui ? ui : 0
+    function vZ(ZZ) {
+      var fZ;
+      return null !== (fZ = ZZ.amount) && void 0 !== fZ ? fZ : 0
     }
 
-    function Xi(ii) {
-      return 0 === ii.button || void 0 === ii.button
+    function uZ(ZZ) {
+      return 0 === ZZ.button || void 0 === ZZ.button
     }
 
-    function Qi(ii) {
-      return !!ii.shiftKey
+    function qZ(ZZ) {
+      return !!ZZ.shiftKey
     }
 
-    function zi(ii) {
-      return "touches" in ii || "touch" === ii.pointerType || "pen" === ii.pointerType
+    function zZ(ZZ) {
+      return "touches" in ZZ || "touch" === ZZ.pointerType || "pen" === ZZ.pointerType
     }
-    const Yi = new Set,
-      di = 50;
+    const hZ = new Set,
+      oZ = 50;
 
-    function si(ii, ui) {
-      var Ui;
-      const ei = null === (Ui = ii[ui]) || void 0 === Ui ? void 0 : Ui.displayName;
-      return (0, Wi.C)(ei) ? "string" !== typeof ui ? "" : (!Yi.has(ui) && Yi.size < di && (Yi.add(ui), console.warn(`No item called "${ui}", so its hover shows the name as given`)), ui) : ei
+    function nZ(ZZ, fZ) {
+      var QZ;
+      const aZ = null === (QZ = ZZ[fZ]) || void 0 === QZ ? void 0 : QZ.displayName;
+      return (0, GZ.I)(aZ) ? "string" !== typeof fZ ? "" : (!hZ.has(fZ) && hZ.size < oZ && (hZ.add(fZ), console.warn(`No item called "${fZ}", so its hover shows the name as given`)), fZ) : aZ
     }
 
-    function Oi(ii, ui, Ui) {
-      var ei, Gi, Si, Pi, Di, Zi, Xi, Qi, zi, Yi, di, Oi, ti, Ti;
-      const qi = ii.attributes,
-        gi = null !== (ei = null === (Gi = ui[ii.name]) || void 0 === Gi ? void 0 : Gi.rootName) && void 0 !== ei ? ei : ii.name,
-        ri = null !== (Si = null !== (Pi = qi.customDisplayName) && void 0 !== Pi ? Pi : null === (Di = ui[ii.name]) || void 0 === Di ? void 0 : Di.displayName) && void 0 !== Si ? Si : si(ui, gi);
-      let ki = ri;
-      const ji = null === (Zi = qi.customAttributes) || void 0 === Zi ? void 0 : Zi.enchantmentTier;
-      ji && (ki = (0, mi.tb)(ri, {
-        colour: mi.hb[ji]
+    function JZ(ZZ, fZ, QZ) {
+      var aZ, rZ, IZ, CZ, KZ, vZ, uZ, qZ, zZ, hZ, oZ, JZ, cZ, bZ;
+      const AZ = ZZ.attributes,
+        WZ = null !== (aZ = null === (rZ = fZ[ZZ.name]) || void 0 === rZ ? void 0 : rZ.rootName) && void 0 !== aZ ? aZ : ZZ.name,
+        SZ = null !== (IZ = null !== (CZ = AZ.customDisplayName) && void 0 !== CZ ? CZ : null === (KZ = fZ[ZZ.name]) || void 0 === KZ ? void 0 : KZ.displayName) && void 0 !== IZ ? IZ : nZ(fZ, WZ);
+      let LZ = SZ;
+      const eZ = null === (vZ = AZ.customAttributes) || void 0 === vZ ? void 0 : vZ.enchantmentTier;
+      eZ && (LZ = (0, pZ.qb)(SZ, {
+        colour: pZ.ib[eZ]
       }));
-      const ni = null !== (Xi = null !== (Qi = null !== (zi = function(ii, ui) {
-        var Ui;
-        if (void 0 === ii || null !== (Ui = ui.customAttributes) && void 0 !== Ui && Ui.author) return ii;
-        const ei = (0, Ri.Qc)(ii);
-        return ei.every((ii => "string" === typeof ii)) ? ii : ei.map((ii => "string" === typeof ii ? ii : {
-          icon: ii.icon,
+      const MZ = null !== (uZ = null !== (qZ = null !== (zZ = function(ZZ, fZ) {
+        var QZ;
+        if (void 0 === ZZ || null !== (QZ = fZ.customAttributes) && void 0 !== QZ && QZ.author) return ZZ;
+        const aZ = (0, sZ.Bc)(ZZ);
+        return aZ.every((ZZ => "string" === typeof ZZ)) ? ZZ : aZ.map((ZZ => "string" === typeof ZZ ? ZZ : {
+          icon: ZZ.icon,
           style: {
             fontSize: "1.5em"
           }
         }))
-      }(qi.customDescription, qi)) && void 0 !== zi ? zi : null === (Yi = ui[ii.name]) || void 0 === Yi ? void 0 : Yi.description) && void 0 !== Qi ? Qi : null === (di = ui[gi]) || void 0 === di ? void 0 : di.description) && void 0 !== Xi ? Xi : "";
-      let Vi = ni;
-      if (null !== (Oi = qi.customAttributes) && void 0 !== Oi && Oi.enchantments) Vi = (0, vi.e)(ni, qi.customAttributes.enchantments, qi.customAttributes.enchantmentData);
-      else if (Ui[gi]) Vi = (0, mi.tb)(ni), Vi.push({
+      }(AZ.customDescription, AZ)) && void 0 !== zZ ? zZ : null === (hZ = fZ[ZZ.name]) || void 0 === hZ ? void 0 : hZ.description) && void 0 !== qZ ? qZ : null === (oZ = fZ[WZ]) || void 0 === oZ ? void 0 : oZ.description) && void 0 !== uZ ? uZ : "";
+      let XZ = MZ;
+      if (null !== (JZ = AZ.customAttributes) && void 0 !== JZ && JZ.enchantments) XZ = (0, gZ.e)(MZ, AZ.customAttributes.enchantments, AZ.customAttributes.enchantmentData);
+      else if (QZ[WZ]) XZ = (0, pZ.qb)(MZ), XZ.push({
         str: "\n"
-      }), Vi.push({
+      }), XZ.push({
         str: "Enchantable",
         style: {
           fontSize: "0.8em",
@@ -238,1081 +238,1081 @@ export const modules = {
           opacity: .75
         }
       });
-      else if (null !== (ti = qi.customAttributes) && void 0 !== ti && ti.mobSettings) {
-        var Hi, Ei;
-        const ii = qi.customAttributes.mobSettings;
-        var fi, Ni;
-        if (Vi = [], (0, Wi.C)(qi.customAttributes.health) || (Vi.push({
+      else if (null !== (cZ = AZ.customAttributes) && void 0 !== cZ && cZ.mobSettings) {
+        var dZ, EZ;
+        const ZZ = AZ.customAttributes.mobSettings;
+        var tZ, iZ;
+        if (XZ = [], (0, GZ.I)(AZ.customAttributes.health) || (XZ.push({
             str: "\n"
-          }), Vi.push({
+          }), XZ.push({
             icon: "Health",
             style: {
               fontSize: "1.5em"
             }
-          }), Vi.push({
+          }), XZ.push({
             str: " "
-          }), Vi.push({
-            str: qi.customAttributes.health.toString()
-          }), (0, Wi.C)(ii.maxHealth) || (Vi.push({
+          }), XZ.push({
+            str: AZ.customAttributes.health.toString()
+          }), (0, GZ.I)(ZZ.maxHealth) || (XZ.push({
             str: "/"
-          }), Vi.push({
-            str: ii.maxHealth.toString()
-          }))), !(0, Wi.C)(ii.attackDamage) && ii.attackDamage > 0 && (Vi.push({
+          }), XZ.push({
+            str: ZZ.maxHealth.toString()
+          }))), !(0, GZ.I)(ZZ.attackDamage) && ZZ.attackDamage > 0 && (XZ.push({
             str: "\n"
-          }), Vi.push({
+          }), XZ.push({
             icon: "Iron Sword",
             style: {
               fontSize: "1.5em"
             }
-          }), Vi.push({
+          }), XZ.push({
             str: " "
-          }), Vi.push({
-            str: ii.attackDamage.toString()
-          })), !(0, Wi.C)(ii.secondaryAttackDamage) && ii.secondaryAttackDamage > 0 && (Vi.push({
+          }), XZ.push({
+            str: ZZ.attackDamage.toString()
+          })), !(0, GZ.I)(ZZ.secondaryAttackDamage) && ZZ.secondaryAttackDamage > 0 && (XZ.push({
             str: "\n"
-          }), Vi.push({
+          }), XZ.push({
             icon: "Stone Crossbow",
             style: {
               fontSize: "1.5em"
             }
-          }), Vi.push({
+          }), XZ.push({
             str: " "
-          }), Vi.push({
-            str: ii.secondaryAttackDamage.toString()
-          })), (0, Wi.C)(ii.baseRunningSpeed) || (Vi.push({
+          }), XZ.push({
+            str: ZZ.secondaryAttackDamage.toString()
+          })), (0, GZ.I)(ZZ.baseRunningSpeed) || (XZ.push({
             str: "\n"
-          }), Vi.push({
+          }), XZ.push({
             icon: "Speed",
             style: {
               fontSize: "1.5em"
             }
-          }), Vi.push({
+          }), XZ.push({
             str: " "
-          }), Vi.push({
-            str: ii.baseRunningSpeed.toFixed(2)
-          })), "Saddled" === ii.metaInfo) Vi.push({
+          }), XZ.push({
+            str: ZZ.baseRunningSpeed.toFixed(2)
+          })), "Saddled" === ZZ.metaInfo) XZ.push({
           str: "\n"
-        }), Vi.push({
+        }), XZ.push({
           str: {
             translationKey: "general:has"
           }
-        }), Vi.push({
+        }), XZ.push({
           str: " "
-        }), Vi.push({
-          icon: null !== (fi = null === (Ni = ii.tameInfo) || void 0 === Ni ? void 0 : Ni.saddleItemName) && void 0 !== fi ? fi : "Saddle",
+        }), XZ.push({
+          icon: null !== (tZ = null === (iZ = ZZ.tameInfo) || void 0 === iZ ? void 0 : iZ.saddleItemName) && void 0 !== tZ ? tZ : "Saddle",
           style: {
             fontSize: "1.5em"
           }
         });
-        if (Vi.push({
+        if (XZ.push({
             str: "\n"
-          }), Vi.push({
+          }), XZ.push({
             str: "\n"
-          }), ii.petInfo && null !== (Hi = ii.tameInfo) && void 0 !== Hi && Hi.supportsFriendship) {
-          const ui = li.e.getIconsFromFriendshipPoints(ii.petInfo.friendshipPoints);
-          for (const ii of ui) Vi.push({
-            icon: ii,
+          }), ZZ.petInfo && null !== (dZ = ZZ.tameInfo) && void 0 !== dZ && dZ.supportsFriendship) {
+          const fZ = yZ.c.getIconsFromFriendshipPoints(ZZ.petInfo.friendshipPoints);
+          for (const ZZ of fZ) XZ.push({
+            icon: ZZ,
             style: {
               fontSize: "1.5em"
             }
           });
-          Vi.push({
+          XZ.push({
             str: "\n"
           });
-          const Ui = li.e.getMobHungerLevel(ii.petInfo.lastFedAt, (0, Ii.z)());
-          for (const ii of li.e.hungerLevelIcons[Ui]) Vi.push({
-            icon: ii,
+          const QZ = yZ.c.getMobHungerLevel(ZZ.petInfo.lastFedAt, (0, NZ.x)());
+          for (const ZZ of yZ.c.hungerLevelIcons[QZ]) XZ.push({
+            icon: ZZ,
             style: {
               fontSize: "1.5em"
             }
           });
-          Vi.push({
+          XZ.push({
             str: " "
-          }), Vi.push({
-            str: li.e.hungerLevelTranslations[Ui],
+          }), XZ.push({
+            str: yZ.c.hungerLevelTranslations[QZ],
             style: {
               fontWeight: "bolder"
             }
           })
         }
-        if (ii.tameInfo && null !== (Ei = ii.tameInfo) && void 0 !== Ei && Ei.supportsFriendship) {
-          var yi, Ki;
-          let ui = null !== (yi = ii.tameInfo.likedFoods) && void 0 !== yi ? yi : [];
-          Vi.push({
+        if (ZZ.tameInfo && null !== (EZ = ZZ.tameInfo) && void 0 !== EZ && EZ.supportsFriendship) {
+          var HZ, PZ;
+          let fZ = null !== (HZ = ZZ.tameInfo.likedFoods) && void 0 !== HZ ? HZ : [];
+          XZ.push({
             str: "\n"
-          }), Vi.push({
+          }), XZ.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: li.e.feedTextColours[li.e.MobFoodType.Superliked]
+              color: yZ.c.feedTextColours[yZ.c.MobFoodType.Superliked]
             }
-          }), Vi.push({
+          }), XZ.push({
             str: " "
-          }), null !== (Ki = ii.petInfo) && void 0 !== Ki && Ki.superlikedFoodKnown ? (Vi.push({
-            icon: ii.petInfo.superlikedFood,
+          }), null !== (PZ = ZZ.petInfo) && void 0 !== PZ && PZ.superlikedFoodKnown ? (XZ.push({
+            icon: ZZ.petInfo.superlikedFood,
             style: {
               fontSize: "1.5em"
             }
-          }), ui = ui.filter((ui => ui !== ii.petInfo.superlikedFood))) : Vi.push({
+          }), fZ = fZ.filter((fZ => fZ !== ZZ.petInfo.superlikedFood))) : XZ.push({
             icon: "Question Mark",
             style: {
               fontSize: "1.5em"
             }
-          }), Vi.push({
+          }), XZ.push({
             str: "\n"
-          }), Vi.push({
+          }), XZ.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: li.e.feedTextColours[li.e.MobFoodType.Liked]
+              color: yZ.c.feedTextColours[yZ.c.MobFoodType.Liked]
             }
-          }), Vi.push({
+          }), XZ.push({
             str: " "
           });
-          for (const ii of ui) Vi.push({
-            icon: ii,
+          for (const ZZ of fZ) XZ.push({
+            icon: ZZ,
             style: {
               fontSize: "1.5em"
             }
           });
-          Vi.push({
+          XZ.push({
             str: "\n"
-          }), Vi.push({
+          }), XZ.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: li.e.feedTextColours[li.e.MobFoodType.Neutral]
+              color: yZ.c.feedTextColours[yZ.c.MobFoodType.Neutral]
             }
-          }), Vi.push({
+          }), XZ.push({
             str: " "
           });
-          for (const Ui of null !== (ci = ii.tameInfo.neutralFoods) && void 0 !== ci ? ci : []) {
-            var ci;
-            Vi.push({
-              icon: Ui,
+          for (const QZ of null !== (UZ = ZZ.tameInfo.neutralFoods) && void 0 !== UZ ? UZ : []) {
+            var UZ;
+            XZ.push({
+              icon: QZ,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
-          Vi.push({
+          XZ.push({
             str: "\n"
-          }), Vi.push({
+          }), XZ.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: li.e.feedTextColours[li.e.MobFoodType.Disliked]
+              color: yZ.c.feedTextColours[yZ.c.MobFoodType.Disliked]
             }
-          }), Vi.push({
+          }), XZ.push({
             str: " "
           });
-          for (const Ui of null !== (oi = ii.tameInfo.dislikedFoods) && void 0 !== oi ? oi : []) {
-            var oi;
-            Vi.push({
-              icon: Ui,
+          for (const QZ of null !== (kZ = ZZ.tameInfo.dislikedFoods) && void 0 !== kZ ? kZ : []) {
+            var kZ;
+            XZ.push({
+              icon: QZ,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
         }
-        Vi.length > 0 ? (Vi.shift(), Vi.unshift(...(0, mi.tb)(ni))) : Vi = (0, mi.tb)(ni)
+        XZ.length > 0 ? (XZ.shift(), XZ.unshift(...(0, pZ.qb)(MZ))) : XZ = (0, pZ.qb)(MZ)
       }
       return {
-        name: ki,
-        desc: Vi,
-        fontStyle: null !== (Ti = qi.customAttributes) && void 0 !== Ti && Ti.author ? "italic" : "normal"
+        name: LZ,
+        desc: XZ,
+        fontStyle: null !== (bZ = AZ.customAttributes) && void 0 !== bZ && bZ.author ? "italic" : "normal"
       }
     }
 
-    function ti(ii, ui, Ui, ei) {
-      const Ri = Si(ii, Ui),
-        Wi = Si(ii, ei);
-      if (!Ri) return !1;
-      const mi = ui[Ri.name].armourReduction,
-        li = ui[Wi.name].armourReduction;
-      if (li === mi) {
-        var Gi, Ii, vi, Pi;
-        const ii = null !== (Gi = null === (Ii = Ri.attributes.customAttributes) || void 0 === Ii ? void 0 : Ii.enchantmentTier) && void 0 !== Gi ? Gi : "Tier 0",
-          ui = null !== (vi = null === (Pi = Wi.attributes.customAttributes) || void 0 === Pi ? void 0 : Pi.enchantmentTier) && void 0 !== vi ? vi : "Tier 0";
-        return parseInt(ii.replace("Tier ", "")) >= parseInt(ui.replace("Tier ", ""))
+    function cZ(ZZ, fZ, QZ, aZ) {
+      const sZ = IZ(ZZ, QZ),
+        GZ = IZ(ZZ, aZ);
+      if (!sZ) return !1;
+      const pZ = fZ[sZ.name].armourReduction,
+        yZ = fZ[GZ.name].armourReduction;
+      if (yZ === pZ) {
+        var rZ, NZ, gZ, CZ;
+        const ZZ = null !== (rZ = null === (NZ = sZ.attributes.customAttributes) || void 0 === NZ ? void 0 : NZ.enchantmentTier) && void 0 !== rZ ? rZ : "Tier 0",
+          fZ = null !== (gZ = null === (CZ = GZ.attributes.customAttributes) || void 0 === CZ ? void 0 : CZ.enchantmentTier) && void 0 !== gZ ? gZ : "Tier 0";
+        return parseInt(ZZ.replace("Tier ", "")) >= parseInt(fZ.replace("Tier ", ""))
       }
-      return mi > li
+      return pZ > yZ
     }
 
-    function Ti(ii) {
-      let ui;
-      if ("number" === typeof ii) {
-        const Ui = document.querySelector(`[data-inven-idx="${ii}"]`);
-        if (!Ui) return null;
-        ui = Ui.getBoundingClientRect()
-      } else ui = ii.getBoundingClientRect();
+    function bZ(ZZ) {
+      let fZ;
+      if ("number" === typeof ZZ) {
+        const QZ = document.querySelector(`[data-inven-idx="${ZZ}"]`);
+        if (!QZ) return null;
+        fZ = QZ.getBoundingClientRect()
+      } else fZ = ZZ.getBoundingClientRect();
       return {
-        x: ui.left + ui.width / 2,
-        y: ui.top + ui.height / 2
+        x: fZ.left + fZ.width / 2,
+        y: fZ.top + fZ.height / 2
       }
     }
   },
-  39172: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Di,
-      e: () => Zi,
-      f: () => Xi
+  39692: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => KZ,
+      f: () => vZ,
+      i: () => uZ
     });
-    var ei = Ui(1557),
-      Ri = Ui(80),
-      Wi = Ui(39175),
-      mi = Ui(1755),
-      li = Ui(7291),
-      Gi = Ui(4452),
-      Ii = Ui(121),
-      vi = Ui(2659),
-      Si = Ui(1956),
-      Pi = Ui(1366);
+    var aZ = QZ(1581),
+      sZ = QZ(74),
+      GZ = QZ(39697),
+      pZ = QZ(1743),
+      yZ = QZ(7453),
+      rZ = QZ(4493),
+      NZ = QZ(116),
+      gZ = QZ(2696),
+      IZ = QZ(1923),
+      CZ = QZ(1395);
 
-    function Di(ii) {
+    function KZ(ZZ) {
       let {
-        show: ui,
-        onClose: Ui
-      } = ii;
+        show: fZ,
+        onClose: QZ
+      } = ZZ;
       const {
-        requestedGameNameWithVariation: Ri,
-        lobbyName: Wi,
-        shownLobbyName: mi
-      } = (0, vi.j)("connectedGame"), Di = (0, Gi.d)(Ri, Wi, !1);
-      return Ii.featureFlags.canUseInviteLinks && (0, Pi.jsx)(li.d, {
+        requestedGameNameWithVariation: sZ,
+        lobbyName: GZ,
+        shownLobbyName: pZ
+      } = (0, gZ.i)("connectedGame"), KZ = (0, rZ.b)(sZ, GZ, !1);
+      return NZ.featureFlags.canUseInviteLinks && (0, CZ.jsx)(yZ.e, {
         className: "InviteLinkBoxBackgroundScreen",
-        show: ui,
-        close: Ui,
+        show: fZ,
+        close: QZ,
         padShowsHud: !0,
         togglePointerLock: !1,
         globallyUniqueKey: "InviteLinkBox",
         doGameplayStartStopOnShow: !0,
-        children: (0, Pi.jsxs)(ei.e, {
+        children: (0, CZ.jsxs)(aZ.d, {
           level: 3,
           surface: "page",
           className: "InviteLinkBox AnimFadeInScaleUp",
-          children: [(0, Pi.jsx)("div", {
+          children: [(0, CZ.jsx)("div", {
             className: "InviteLinkBoxHeader SmallTextBold",
             children: "Invite Friends"
-          }), (0, Pi.jsxs)("div", {
+          }), (0, CZ.jsxs)("div", {
             className: "InviteLinkBoxDescription SmallTextLight",
-            children: [(0, Pi.jsx)("div", {
+            children: [(0, CZ.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: '"Join Lobby Name" Button Info'
-            }), "Game: ", null === Di ? (0, Pi.jsx)(Si.e, {}) : Di, (0, Pi.jsx)("br", {}), "Lobby Name: ", mi, (0, Pi.jsx)("br", {}), (0, Pi.jsx)("br", {}), (0, Pi.jsx)("br", {}), (0, Pi.jsx)("div", {
+            }), "Game: ", null === KZ ? (0, CZ.jsx)(IZ.d, {}) : KZ, (0, CZ.jsx)("br", {}), "Lobby Name: ", pZ, (0, CZ.jsx)("br", {}), (0, CZ.jsx)("br", {}), (0, CZ.jsx)("br", {}), (0, CZ.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: "Link"
             })]
-          }), (0, Pi.jsx)(Zi, {})]
+          }), (0, CZ.jsx)(vZ, {})]
         })
       })
     }
 
-    function Zi() {
-      var ii;
-      const ui = null !== (ii = Xi(Ii.featureFlags.canUseInviteLinks)) && void 0 !== ii ? ii : "Loading Link...";
-      return Ii.featureFlags.canUseInviteLinks && (0, Pi.jsx)(Wi.c, {
-        text: ui
+    function vZ() {
+      var ZZ;
+      const fZ = null !== (ZZ = uZ(NZ.featureFlags.canUseInviteLinks)) && void 0 !== ZZ ? ZZ : "Loading Link...";
+      return NZ.featureFlags.canUseInviteLinks && (0, CZ.jsx)(GZ.d, {
+        text: fZ
       })
     }
 
-    function Xi(ii) {
-      const [ui, Ui] = (0, Ri.useState)(null);
-      return (0, Ri.useEffect)((() => {
-        if (!ii) return;
-        let ui = !0;
-        return (0, mi.x)().then((ii => {
-          ui && Ui(ii)
-        })).catch((ii => {
-          console.error("Failed to get invite link:", ii)
+    function uZ(ZZ) {
+      const [fZ, QZ] = (0, sZ.useState)(null);
+      return (0, sZ.useEffect)((() => {
+        if (!ZZ) return;
+        let fZ = !0;
+        return (0, pZ.y)().then((ZZ => {
+          fZ && QZ(ZZ)
+        })).catch((ZZ => {
+          console.error("Failed to get invite link:", ZZ)
         })), () => {
-          ui = !1
+          fZ = !1
         }
-      }), [ii]), ui
+      }), [ZZ]), fZ
     }
   },
-  39098: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => zi
+  39628: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => zZ
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(80),
-      mi = Ui(96),
-      li = Ui(39107),
-      Gi = Ui(39089),
-      Ii = Ui(10719),
-      vi = Ui(5583),
-      Si = Ui(5328),
-      Pi = Ui(1390),
-      Di = Ui(39110),
-      Zi = Ui(1148),
-      Xi = Ui(5591),
-      Qi = Ui(1366);
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(74),
+      pZ = QZ(92),
+      yZ = QZ(39633),
+      rZ = QZ(39617),
+      NZ = QZ(10958),
+      gZ = QZ(5697),
+      IZ = QZ(5467),
+      CZ = QZ(1415),
+      KZ = QZ(39635),
+      vZ = QZ(1167),
+      uZ = QZ(5703),
+      qZ = QZ(1395);
 
-    function zi(ii) {
+    function zZ(ZZ) {
       let {
-        tabs: ui,
-        value: Ui,
-        onChange: ei,
-        ariaLabel: zi,
-        reselectable: Yi,
-        rowRef: di,
-        swipeable: si = !1,
-        dropdown: Oi = !1
-      } = ii;
-      const ti = (0, Wi.useRef)(null),
-        Ti = null !== di && void 0 !== di ? di : ti,
+        tabs: fZ,
+        value: QZ,
+        onChange: aZ,
+        ariaLabel: zZ,
+        reselectable: hZ,
+        rowRef: oZ,
+        swipeable: nZ = !1,
+        dropdown: JZ = !1
+      } = ZZ;
+      const cZ = (0, GZ.useRef)(null),
+        bZ = null !== oZ && void 0 !== oZ ? oZ : cZ,
         {
-          tabs: qi,
-          body: gi,
-          pageTabs: ri
-        } = (0, Wi.useContext)(Gi.h);
-      (0, Ii.f)(gi, si && null !== qi, (ii => {
-        const Ri = ui.findIndex((ii => ii.value === Ui)),
-          Wi = ui[Ri + ii];
-        void 0 !== Wi && ei(Wi.value)
+          tabs: AZ,
+          body: WZ,
+          pageTabs: SZ
+        } = (0, GZ.useContext)(rZ.f);
+      (0, NZ.h)(WZ, nZ && null !== AZ, (ZZ => {
+        const sZ = fZ.findIndex((ZZ => ZZ.value === QZ)),
+          GZ = fZ[sZ + ZZ];
+        void 0 !== GZ && aZ(GZ.value)
       }));
-      const ki = (0, Zi.n)(Pi.v),
-        ji = ui.length > 1 && (ki || Oi || ri),
-        ni = ri && ui.length < 2;
-      if ((0, Di.e)(Ti, {
-          attached: null !== qi && !ni
-        }), (0, Wi.useLayoutEffect)((() => {
-          const ii = Ti.current,
-            ui = null === ii || void 0 === ii ? void 0 : ii.querySelector(".SegmentedToggleOptionSelected");
-          ii && ui && (0, Xi.c)(ii, ui, "x")
-        }), [Ui, qi, Ti, ji]), null === qi || ni) return null;
-      const Vi = ui.map((ii => ({
-        value: ii.value,
-        label: (0, Qi.jsxs)("span", {
+      const LZ = (0, vZ.o)(CZ.r),
+        eZ = fZ.length > 1 && (LZ || JZ || SZ),
+        MZ = SZ && fZ.length < 2;
+      if ((0, KZ.d)(bZ, {
+          attached: null !== AZ && !MZ
+        }), (0, GZ.useLayoutEffect)((() => {
+          const ZZ = bZ.current,
+            fZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.querySelector(".SegmentedToggleOptionSelected");
+          ZZ && fZ && (0, uZ.c)(ZZ, fZ, "x")
+        }), [QZ, AZ, bZ, eZ]), null === AZ || MZ) return null;
+      const XZ = fZ.map((ZZ => ({
+        value: ZZ.value,
+        label: (0, qZ.jsxs)("span", {
           className: "MenuBarTab",
-          "data-menu-tab": ii.value,
-          children: [(0, Qi.jsx)("span", {
+          "data-menu-tab": ZZ.value,
+          children: [(0, qZ.jsx)("span", {
             className: "MenuBarTabIcon",
-            children: (0, Qi.jsx)(li.b, {
-              icon: ii.icon
+            children: (0, qZ.jsx)(yZ.d, {
+              icon: ZZ.icon
             })
-          }), (0, Qi.jsx)("span", {
+          }), (0, qZ.jsx)("span", {
             className: "MenuBarTabLabel",
-            children: ii.label
+            children: ZZ.label
           })]
         }),
-        ariaLabel: ii.label
+        ariaLabel: ZZ.label
       })));
-      return (0, mi.createPortal)((0, Qi.jsxs)("div", {
-        ref: Ti,
-        className: Ri()({
-          MenuBarTabsDropdown: ji,
-          MenuBarTabs: !ji
+      return (0, pZ.createPortal)((0, qZ.jsxs)("div", {
+        ref: bZ,
+        className: sZ()({
+          MenuBarTabsDropdown: eZ,
+          MenuBarTabs: !eZ
         }),
-        children: [ji && (0, Qi.jsx)(vi.e, {
-          options: Vi,
-          value: Ui,
+        children: [eZ && (0, qZ.jsx)(gZ.c, {
+          options: XZ,
+          value: QZ,
           menuClassName: "MenuBarTabsDropdownMenu",
           keyboard: !0,
-          onChange: ii => {
-            ei(ii.value)
+          onChange: ZZ => {
+            aZ(ZZ.value)
           }
-        }), !ji && (0, Qi.jsx)(Si.e, {
-          options: Vi,
-          value: Ui,
+        }), !eZ && (0, qZ.jsx)(IZ.d, {
+          options: XZ,
+          value: QZ,
           padTabs: "2",
-          ariaLabel: zi,
-          reselectable: Yi,
-          onChange: ei
+          ariaLabel: zZ,
+          reselectable: hZ,
+          onChange: aZ
         })]
-      }), qi)
+      }), AZ)
     }
   },
-  39094: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Zi,
-      f: () => Xi
+  39620: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => vZ,
+      h: () => uZ
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(80),
-      mi = Ui(39089),
-      li = Ui(39098),
-      Gi = Ui(39119),
-      Ii = Ui(39127),
-      vi = Ui(1390),
-      Si = Ui(1148),
-      Pi = Ui(5591),
-      Di = Ui(1366);
-    const Zi = (0, Wi.forwardRef)((function(ii, ui) {
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(74),
+      pZ = QZ(39617),
+      yZ = QZ(39628),
+      rZ = QZ(39644),
+      NZ = QZ(39647),
+      gZ = QZ(1415),
+      IZ = QZ(1167),
+      CZ = QZ(5703),
+      KZ = QZ(1395);
+    const vZ = (0, GZ.forwardRef)((function(ZZ, fZ) {
       let {
-        className: Ui,
-        bleed: ei = !1,
-        clearFoot: Wi = !1,
-        ...mi
-      } = ii;
-      return (0, Di.jsx)("div", {
-        ref: ui,
-        className: Ri()("FullScreenMenu", {
-          FullScreenMenuBleed: ei,
-          FullScreenMenuClearFoot: Wi
-        }, Ui),
-        ...mi
+        className: QZ,
+        bleed: aZ = !1,
+        clearFoot: GZ = !1,
+        ...pZ
+      } = ZZ;
+      return (0, KZ.jsx)("div", {
+        ref: fZ,
+        className: sZ()("FullScreenMenu", {
+          FullScreenMenuBleed: aZ,
+          FullScreenMenuClearFoot: GZ
+        }, QZ),
+        ...pZ
       })
     }));
 
-    function Xi(ii) {
+    function uZ(ZZ) {
       let {
-        tabs: ui,
-        value: Ui,
-        onChange: ei,
-        ariaLabel: Zi,
-        reselectable: Xi = !1,
-        swipeable: Qi = !1,
-        tabsRef: zi,
-        tallTabs: Yi = !1,
-        children: di
-      } = ii;
-      const si = (0, Si.n)(vi.i),
+        tabs: fZ,
+        value: QZ,
+        onChange: aZ,
+        ariaLabel: vZ,
+        reselectable: uZ = !1,
+        swipeable: qZ = !1,
+        tabsRef: zZ,
+        tallTabs: hZ = !1,
+        children: oZ
+      } = ZZ;
+      const nZ = (0, IZ.o)(gZ.i),
         {
-          pageTabs: Oi
-        } = (0, Wi.useContext)(mi.h);
-      (0, mi.l)(!si && !Oi);
-      const ti = (0, Wi.useRef)(null),
-        Ti = (0, Wi.useCallback)((ii => {
-          ti.current = ii, null === zi || void 0 === zi || zi(ii)
-        }), [zi]);
-      return (0, Wi.useLayoutEffect)((() => {
-        const ii = ti.current,
-          ui = null === ii || void 0 === ii ? void 0 : ii.querySelector(".ActiveMenuSideBarBodyTab");
-        ii && ui && (0, Pi.c)(ii, ui, "y")
-      }), [Ui, si]), (0, Di.jsxs)("div", {
-        className: Ri()("TabbedMenu", {
-          TabbedMenuTabsInBar: si,
-          TabbedMenuUnderBar: Oi && !si
+          pageTabs: JZ
+        } = (0, GZ.useContext)(pZ.f);
+      (0, pZ.j)(!nZ && !JZ);
+      const cZ = (0, GZ.useRef)(null),
+        bZ = (0, GZ.useCallback)((ZZ => {
+          cZ.current = ZZ, null === zZ || void 0 === zZ || zZ(ZZ)
+        }), [zZ]);
+      return (0, GZ.useLayoutEffect)((() => {
+        const ZZ = cZ.current,
+          fZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.querySelector(".ActiveMenuSideBarBodyTab");
+        ZZ && fZ && (0, CZ.c)(ZZ, fZ, "y")
+      }), [QZ, nZ]), (0, KZ.jsxs)("div", {
+        className: sZ()("TabbedMenu", {
+          TabbedMenuTabsInBar: nZ,
+          TabbedMenuUnderBar: JZ && !nZ
         }),
-        children: [si && (0, Di.jsx)(li.d, {
-          tabs: ui,
-          value: Ui,
-          onChange: ei,
-          ariaLabel: Zi,
-          reselectable: Xi,
-          swipeable: Qi,
+        children: [nZ && (0, KZ.jsx)(yZ.d, {
+          tabs: fZ,
+          value: QZ,
+          onChange: aZ,
+          ariaLabel: vZ,
+          reselectable: uZ,
+          swipeable: qZ,
           dropdown: !0
-        }), !si && (0, Di.jsxs)("div", {
+        }), !nZ && (0, KZ.jsxs)("div", {
           className: "TabbedMenuSide",
-          children: [!Oi && (0, Di.jsx)(Gi.f, {
+          children: [!JZ && (0, KZ.jsx)(rZ.f, {
             place: "tabs"
-          }), (0, Di.jsx)("div", {
-            ref: Ti,
+          }), (0, KZ.jsx)("div", {
+            ref: bZ,
             className: "TabbedMenuTabs",
-            children: (0, Di.jsx)(Ii.c, {
-              items: ui.map((ii => ({
-                id: ii.value,
-                title: ii.label,
-                icon: ii.icon,
+            children: (0, KZ.jsx)(NZ.b, {
+              items: fZ.map((ZZ => ({
+                id: ZZ.value,
+                title: ZZ.label,
+                icon: ZZ.icon,
                 redDot: !1
               }))),
-              selectedItemId: Ui,
-              ariaLabel: Zi,
-              onClick: ii => {
-                (ii !== Ui || Xi) && ei(ii)
+              selectedItemId: QZ,
+              ariaLabel: vZ,
+              onClick: ZZ => {
+                (ZZ !== QZ || uZ) && aZ(ZZ)
               },
-              tall: Yi
+              tall: hZ
             })
           })]
-        }), (0, Di.jsx)("div", {
+        }), (0, KZ.jsx)("div", {
           className: "TabbedMenuContent",
           "data-pad-tab-panel": !0,
-          children: di
+          children: oZ
         })]
       })
     }
   },
-  39119: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Xi,
-      f: () => Qi
+  39644: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => uZ,
+      f: () => qZ
     });
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(22),
-      li = Ui(13363),
-      Gi = Ui(1329),
-      Ii = Ui(1351),
-      vi = Ui(1347),
-      Si = Ui(1470),
-      Pi = Ui(1845),
-      Di = Ui(1939),
-      Zi = Ui(1366);
+    var aZ = QZ(74),
+      sZ = QZ(1360),
+      GZ = QZ.n(sZ),
+      pZ = QZ(20),
+      yZ = QZ(13498),
+      rZ = QZ(1364),
+      NZ = QZ(1383),
+      gZ = QZ(1381),
+      IZ = QZ(1509),
+      CZ = QZ(1829),
+      KZ = QZ(1909),
+      vZ = QZ(1395);
 
-    function Xi(ii) {
+    function uZ(ZZ) {
       let {
-        className: ui,
-        labelClassName: Ui,
-        quiet: ei,
-        titled: Ri,
-        analyticsClick: Wi
-      } = ii;
+        className: fZ,
+        labelClassName: QZ,
+        quiet: aZ,
+        titled: sZ,
+        analyticsClick: GZ
+      } = ZZ;
       const {
-        t: mi
-      } = (0, Si.H)(), Gi = mi("settingsMenu:exitGame");
-      return (0, Zi.jsx)(Di.N, {
-        quiet: ei,
-        className: ui,
-        analyticsClick: Wi,
-        title: Ri ? Gi : void 0,
+        t: pZ
+      } = (0, IZ.J)(), rZ = pZ("settingsMenu:exitGame");
+      return (0, vZ.jsx)(KZ.M, {
+        quiet: aZ,
+        className: fZ,
+        analyticsClick: GZ,
+        title: sZ ? rZ : void 0,
         touchPressOn: "pointerup",
         onClick: () => {
-          (0, li.b)()
+          (0, yZ.e)()
         },
-        children: (0, Zi.jsxs)("span", {
-          className: Ui,
-          children: [(0, Zi.jsx)(Pi.e, {
+        children: (0, vZ.jsxs)("span", {
+          className: QZ,
+          children: [(0, vZ.jsx)(CZ.d, {
             name: "right-from-bracket"
-          }), (0, Zi.jsx)("span", {
+          }), (0, vZ.jsx)("span", {
             className: "LeaveLobbyText",
-            children: Gi
+            children: rZ
           })]
         })
       })
     }
-    const Qi = (0, ei.memo)((function(ii) {
+    const qZ = (0, aZ.memo)((function(ZZ) {
       let {
-        place: ui
-      } = ii;
+        place: fZ
+      } = ZZ;
       const {
-        gameState: Ui
-      } = (0, mi.j)(["gameState"]), ei = (0, vi.M)((0, Ii.e)((0, Gi.l)()));
-      return "inGame" !== Ui || "page" !== (null === ei || void 0 === ei ? void 0 : ei.kind) ? null : (0, Zi.jsx)(Xi, {
+        gameState: QZ
+      } = (0, pZ.p)(["gameState"]), aZ = (0, gZ.L)((0, NZ.d)((0, rZ.p)()));
+      return "inGame" !== QZ || "page" !== (null === aZ || void 0 === aZ ? void 0 : aZ.kind) ? null : (0, vZ.jsx)(uZ, {
         quiet: !0,
-        className: Wi()("MenuPageLeave", {
-          MenuPageLeaveInBar: "bar" === ui,
-          MenuPageLeaveOnTabs: "tabs" === ui
+        className: GZ()("MenuPageLeave", {
+          MenuPageLeaveInBar: "bar" === fZ,
+          MenuPageLeaveOnTabs: "tabs" === fZ
         }),
         labelClassName: "MenuPageLeaveLabel",
-        titled: "bar" === ui,
+        titled: "bar" === fZ,
         analyticsClick: {
           id: "menu.leave_lobby",
-          value: (0, vi.r)(ei)
+          value: (0, gZ.s)(aZ)
         }
       })
     }))
   },
-  39523: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Qi,
-      i: () => zi,
-      j: () => Gi,
-      n: () => vi,
-      o: () => Pi,
-      q: () => Xi
+  40045: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => qZ,
+      h: () => zZ,
+      l: () => rZ,
+      o: () => gZ,
+      p: () => CZ,
+      s: () => uZ
     });
-    var ei = Ui(80),
-      Ri = Ui(1605),
-      Wi = Ui(22);
-    let mi = !1;
-    const li = new Ri.b;
+    var aZ = QZ(74),
+      sZ = QZ(1610),
+      GZ = QZ(20);
+    let pZ = !1;
+    const yZ = new sZ.b;
 
-    function Gi() {
-      const [ii, ui] = (0, ei.useState)(mi);
-      return (0, ei.useEffect)((() => (ui(mi), li.add(ui))), []), ii
+    function rZ() {
+      const [ZZ, fZ] = (0, aZ.useState)(pZ);
+      return (0, aZ.useEffect)((() => (fZ(pZ), yZ.add(fZ))), []), ZZ
     }
-    const Ii = 800;
+    const NZ = 800;
 
-    function vi(ii) {
-      return di(ii + Ii)
+    function gZ(ZZ) {
+      return oZ(ZZ + NZ)
     }
-    const Si = 600;
+    const IZ = 600;
 
-    function Pi(ii) {
-      return di(ii + Si)
+    function CZ(ZZ) {
+      return oZ(ZZ + IZ)
     }
-    let Di = 0,
-      Zi = 0;
+    let KZ = 0,
+      vZ = 0;
 
-    function Xi(ii) {
-      (0, ei.useEffect)((() => {
-        if (ii) return Yi(Di + 1, Zi), () => {
-          Yi(Di - 1, Zi)
+    function uZ(ZZ) {
+      (0, aZ.useEffect)((() => {
+        if (ZZ) return hZ(KZ + 1, vZ), () => {
+          hZ(KZ - 1, vZ)
         }
-      }), [ii])
+      }), [ZZ])
     }
 
-    function Qi(ii) {
-      (0, ei.useEffect)((() => {
-        if (ii) return Wi.c.set({
+    function qZ(ZZ) {
+      (0, aZ.useEffect)((() => {
+        if (ZZ) return GZ.e.set({
           isChatFoldedByPostMatch: !0
         }), () => {
-          Wi.c.set({
+          GZ.e.set({
             isChatFoldedByPostMatch: !1
           })
         }
-      }), [ii])
+      }), [ZZ])
     }
 
-    function zi(ii) {
-      (0, ei.useEffect)((() => {
-        if (ii) return Yi(Di, Zi + 1), () => {
-          Yi(Di, Zi - 1)
+    function zZ(ZZ) {
+      (0, aZ.useEffect)((() => {
+        if (ZZ) return hZ(KZ, vZ + 1), () => {
+          hZ(KZ, vZ - 1)
         }
-      }), [ii])
+      }), [ZZ])
     }
 
-    function Yi(ii, ui) {
-      Di = ii, Zi = ui, Wi.c.set({
-        isUiHiddenByPostMatch: ii > 0
+    function hZ(ZZ, fZ) {
+      KZ = ZZ, vZ = fZ, GZ.e.set({
+        isUiHiddenByPostMatch: ZZ > 0
       });
-      const Ui = ii + ui > 0;
-      Ui !== mi && (mi = Ui, li.forEach((ii => {
-        ii(Ui)
+      const QZ = ZZ + fZ > 0;
+      QZ !== pZ && (pZ = QZ, yZ.forEach((ZZ => {
+        ZZ(QZ)
       })))
     }
 
-    function di(ii) {
-      const [ui, Ui] = (0, ei.useState)(null);
-      return (0, ei.useEffect)((() => {
-        const ui = ii - performance.now();
-        if (ui <= 0) return void Ui(ii);
-        const ei = window.setTimeout((() => {
-          Ui(ii)
-        }), ui);
+    function oZ(ZZ) {
+      const [fZ, QZ] = (0, aZ.useState)(null);
+      return (0, aZ.useEffect)((() => {
+        const fZ = ZZ - performance.now();
+        if (fZ <= 0) return void QZ(ZZ);
+        const aZ = window.setTimeout((() => {
+          QZ(ZZ)
+        }), fZ);
         return () => {
-          window.clearTimeout(ei)
+          window.clearTimeout(aZ)
         }
-      }), [ii]), ui === ii || performance.now() >= ii
+      }), [ZZ]), fZ === ZZ || performance.now() >= ZZ
     }
   },
-  39273: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Ii
+  39782: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => NZ
     });
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(2659),
-      li = Ui(1366);
+    var aZ = QZ(74),
+      sZ = QZ(1360),
+      GZ = QZ.n(sZ),
+      pZ = QZ(2696),
+      yZ = QZ(1395);
 
-    function Gi(ii) {
-      const ui = Math.floor(ii / 3600),
-        Ui = Math.floor(ii % 3600 / 60),
-        ei = Math.floor(ii % 60),
-        Ri = `${Ui.toString().padStart(2,"0")}:${ei.toString().padStart(2,"0")}`;
-      return ui > 0 ? `${ui}:${Ri}` : Ri
+    function rZ(ZZ) {
+      const fZ = Math.floor(ZZ / 3600),
+        QZ = Math.floor(ZZ % 3600 / 60),
+        aZ = Math.floor(ZZ % 60),
+        sZ = `${QZ.toString().padStart(2,"0")}:${aZ.toString().padStart(2,"0")}`;
+      return fZ > 0 ? `${fZ}:${sZ}` : sZ
     }
-    const Ii = (0, ei.memo)((function(ii) {
+    const NZ = (0, aZ.memo)((function(ZZ) {
       let {
-        className: ui
-      } = ii;
+        className: fZ
+      } = ZZ;
       const {
-        recording: Ui,
-        seconds: ei
-      } = (0, mi.j)("replayRecorder");
-      return Ui ? (0, li.jsxs)("div", {
-        className: Wi()("RecordingIndicator", ui),
+        recording: QZ,
+        seconds: aZ
+      } = (0, pZ.i)("replayRecorder");
+      return QZ ? (0, yZ.jsxs)("div", {
+        className: GZ()("RecordingIndicator", fZ),
         "data-camera-keeper": "",
-        children: [(0, li.jsx)("span", {
+        children: [(0, yZ.jsx)("span", {
           className: "RecordingIndicatorDot"
-        }), (0, li.jsx)("span", {
+        }), (0, yZ.jsx)("span", {
           className: "RecordingIndicatorLabel",
           children: "REC"
-        }), (0, li.jsx)("span", {
+        }), (0, yZ.jsx)("span", {
           className: "RecordingIndicatorTime",
-          children: Gi(ei)
+          children: rZ(aZ)
         })]
       }) : null
     }))
   },
-  39519: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Wi,
-      f: () => li,
-      g: () => mi
+  40040: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => GZ,
+      g: () => yZ,
+      h: () => pZ
     });
-    var ei = Ui(1803),
-      Ri = Ui(10435);
-    const Wi = "Failed to load recording";
+    var aZ = QZ(1782),
+      sZ = QZ(10648);
+    const GZ = "Failed to load recording";
 
-    function mi(ii, ui, Ui) {
-      var Wi;
-      console.error(ui), ei.NotificationProvider.showAlertPopup({
-        title: ii,
-        subtitle: null !== (Wi = (0, Ri.j)(ui)) && void 0 !== Wi ? Wi : Ui,
+    function pZ(ZZ, fZ, QZ) {
+      var GZ;
+      console.error(fZ), aZ.NotificationProvider.showAlertPopup({
+        title: ZZ,
+        subtitle: null !== (GZ = (0, sZ.n)(fZ)) && void 0 !== GZ ? GZ : QZ,
         confirmText: "OK"
       })
     }
 
-    function li(ii) {
-      mi(Wi, ii, Ri.c.cantOpen.text)
+    function yZ(ZZ) {
+      pZ(GZ, ZZ, sZ.e.cantOpen.text)
     }
   },
-  39517: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Wi
+  40033: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => GZ
     });
-    var ei = Ui(2659),
-      Ri = Ui(6901);
+    var aZ = QZ(2696),
+      sZ = QZ(7055);
 
-    function Wi() {
-      const ii = (0, Ri.k)(),
-        ui = (0, ei.i)("replay", (ii => null !== ii));
-      return ii || ui
+    function GZ() {
+      const ZZ = (0, sZ.m)(),
+        fZ = (0, aZ.f)("replay", (ZZ => null !== ZZ));
+      return ZZ || fZ
     }
   },
-  8251: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Pi
+  8475: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => CZ
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(1845),
-      mi = Ui(1956),
-      li = Ui(5526),
-      Gi = Ui(829),
-      Ii = Ui(5444),
-      vi = Ui(6831),
-      Si = Ui(1366);
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(1829),
+      pZ = QZ(1923),
+      yZ = QZ(5619),
+      rZ = QZ(826),
+      NZ = QZ(5596),
+      gZ = QZ(6945),
+      IZ = QZ(1395);
 
-    function Pi(ii) {
+    function CZ(ZZ) {
       let {
-        game: ui
-      } = ii;
-      const Ui = (0, Gi.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        ei = (0, Ii.c)(ui, Ui),
-        Pi = (0, li.f)(ei),
-        Di = void 0 !== Pi.blurhash;
-      return (0, Si.jsxs)("div", {
+        game: fZ
+      } = ZZ;
+      const QZ = (0, rZ.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        aZ = (0, NZ.d)(fZ, QZ),
+        CZ = (0, yZ.g)(aZ),
+        KZ = void 0 !== CZ.blurhash;
+      return (0, IZ.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Pi.isLoading && !Di && (0, Si.jsx)(mi.e, {
+        children: [CZ.isLoading && !KZ && (0, IZ.jsx)(pZ.d, {
           loaderType: "Secondary"
-        }), !Pi.failed && (null !== Pi.src || Di) && (0, Si.jsx)("div", {
-          className: Ri()("SchematicImage", vi.j, {
-            SchematicImageFadeIn: Pi.fadeIn && !Di
+        }), !CZ.failed && (null !== CZ.src || KZ) && (0, IZ.jsx)("div", {
+          className: sZ()("SchematicImage", gZ.i, {
+            SchematicImageFadeIn: CZ.fadeIn && !KZ
           }),
-          style: (0, vi.g)(Pi),
-          children: (0, Si.jsx)(vi.d, {
-            image: Pi
+          style: (0, gZ.e)(CZ),
+          children: (0, IZ.jsx)(gZ.c, {
+            image: CZ
           })
-        }), Pi.failed && (0, Si.jsx)("div", {
+        }), CZ.failed && (0, IZ.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, Si.jsx)(Wi.e, {
+          children: (0, IZ.jsx)(GZ.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  39488: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Gi
+  39988: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => rZ
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(1366);
-    const mi = 21,
-      li = 2 * Math.PI * mi;
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(1395);
+    const pZ = 21,
+      yZ = 2 * Math.PI * pZ;
 
-    function Gi(ii) {
+    function rZ(ZZ) {
       let {
-        tier: ui,
-        state: Ui,
-        progress: ei,
-        size: Gi = "large"
-      } = ii;
-      const Ii = Ri()("SeasonPassTierNode", {
-        SeasonPassTierNodeSmall: "small" === Gi,
-        SeasonPassTierNodeLarge: "large" === Gi,
-        SeasonPassTierNodeReached: "reached" === Ui,
-        SeasonPassTierNodeEarning: "earning" === Ui
+        tier: fZ,
+        state: QZ,
+        progress: aZ,
+        size: rZ = "large"
+      } = ZZ;
+      const NZ = sZ()("SeasonPassTierNode", {
+        SeasonPassTierNodeSmall: "small" === rZ,
+        SeasonPassTierNodeLarge: "large" === rZ,
+        SeasonPassTierNodeReached: "reached" === QZ,
+        SeasonPassTierNodeEarning: "earning" === QZ
       });
-      if ("earning" !== Ui || "large" === Gi) return (0, Wi.jsx)("span", {
-        className: Ii,
-        children: (0, Wi.jsx)("span", {
+      if ("earning" !== QZ || "large" === rZ) return (0, GZ.jsx)("span", {
+        className: NZ,
+        children: (0, GZ.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: ui
+          children: fZ
         })
       });
-      const vi = Math.max(0, Math.min(1, ei));
-      return (0, Wi.jsxs)("span", {
-        className: Ii,
+      const gZ = Math.max(0, Math.min(1, aZ));
+      return (0, GZ.jsxs)("span", {
+        className: NZ,
         role: "progressbar",
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(100 * vi),
-        children: [(0, Wi.jsxs)("svg", {
+        "aria-valuenow": Math.round(100 * gZ),
+        children: [(0, GZ.jsxs)("svg", {
           className: "SeasonPassTierNodeRing",
           viewBox: "0 0 56 56",
           "aria-hidden": "true",
-          children: [(0, Wi.jsx)("circle", {
+          children: [(0, GZ.jsx)("circle", {
             className: "SeasonPassTierNodeRingEdge",
             cx: "28",
             cy: "28",
             r: "26"
-          }), (0, Wi.jsx)("circle", {
+          }), (0, GZ.jsx)("circle", {
             className: "SeasonPassTierNodeRingTrack",
             cx: "28",
             cy: "28",
-            r: mi
-          }), (0, Wi.jsx)("circle", {
+            r: pZ
+          }), (0, GZ.jsx)("circle", {
             className: "SeasonPassTierNodeRingFill",
             cx: "28",
             cy: "28",
-            r: mi,
-            strokeDasharray: `${vi*li} ${li}`,
+            r: pZ,
+            strokeDasharray: `${gZ*yZ} ${yZ}`,
             transform: "rotate(-90 28 28)"
-          }), (0, Wi.jsx)("circle", {
+          }), (0, GZ.jsx)("circle", {
             className: "SeasonPassTierNodeRingCore",
             cx: "28",
             cy: "28",
             r: "16"
           })]
-        }), (0, Wi.jsx)("span", {
+        }), (0, GZ.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: ui
+          children: fZ
         })]
       })
     }
   },
-  8360: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Qi
+  8587: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => qZ
     });
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(8324),
-      li = Ui(1956),
-      Gi = Ui(1470),
-      Ii = Ui(6466),
-      vi = Ui(6608),
-      Si = Ui(1845),
-      Pi = Ui(6469),
-      Di = Ui(8369),
-      Zi = Ui(8386),
-      Xi = Ui(1366);
+    var aZ = QZ(74),
+      sZ = QZ(1360),
+      GZ = QZ.n(sZ),
+      pZ = QZ(8552),
+      yZ = QZ(1923),
+      rZ = QZ(1509),
+      NZ = QZ(6565),
+      gZ = QZ(6719),
+      IZ = QZ(1829),
+      CZ = QZ(6574),
+      KZ = QZ(8596),
+      vZ = QZ(8610),
+      uZ = QZ(1395);
 
-    function Qi(ii) {
+    function qZ(ZZ) {
       let {
-        folderName: ui,
-        onTexturePackUpdated: Ri,
-        disabled: Qi = !1,
-        maxFileSizeMb: zi,
-        packOwner: Yi
-      } = ii;
+        folderName: fZ,
+        onTexturePackUpdated: sZ,
+        disabled: qZ = !1,
+        maxFileSizeMb: zZ,
+        packOwner: hZ
+      } = ZZ;
       const {
-        t: di
-      } = (0, Gi.H)(), [si, Oi] = (0, ei.useState)(!1), [ti, Ti] = (0, ei.useState)(null), [qi, gi] = (0, ei.useState)([]), ri = (0, ei.useRef)(null);
-      async function ki(ii) {
-        Oi(!0), gi([]), ri.current = null;
+        t: oZ
+      } = (0, rZ.J)(), [nZ, JZ] = (0, aZ.useState)(!1), [cZ, bZ] = (0, aZ.useState)(null), [AZ, WZ] = (0, aZ.useState)([]), SZ = (0, aZ.useRef)(null);
+      async function LZ(ZZ) {
+        JZ(!0), WZ([]), SZ.current = null;
         try {
           const {
-            texturePackJson: ui,
-            warnings: ei
-          } = await (0, Ii.l)(ii);
-          if ("customGame" === Yi && (0, vi.l)(ui)) return void Ti(di(vi.e));
-          if (void 0 !== zi) {
-            const ii = JSON.stringify(ui).length / 1048576;
-            if (ii > zi) return void Ti(di("customTexturePack:packTooBig", {
-              size: ii.toFixed(1),
-              max: zi
+            texturePackJson: fZ,
+            warnings: aZ
+          } = await (0, NZ.n)(ZZ);
+          if ("customGame" === hZ && (0, gZ.g)(fZ)) return void bZ(oZ(gZ.b));
+          if (void 0 !== zZ) {
+            const ZZ = JSON.stringify(fZ).length / 1048576;
+            if (ZZ > zZ) return void bZ(oZ("customTexturePack:packTooBig", {
+              size: ZZ.toFixed(1),
+              max: zZ
             }))
           }
-          Ti(null);
-          const Wi = ei.map((ii => {
+          bZ(null);
+          const GZ = aZ.map((ZZ => {
             let {
-              translationKey: ui,
-              params: Ui
-            } = ii;
-            return (0, Di.i)(di, ui, Ui)
+              translationKey: fZ,
+              params: QZ
+            } = ZZ;
+            return (0, KZ.h)(oZ, fZ, QZ)
           }));
-          gi(Wi), Ri(ui), ri.current = ui,
-            function(ii, ui) {
-              const ei = ii.modelOverrides;
-              ei && Ui.e(298).then((() => Ui(39548))).then((Ui => {
+          WZ(GZ), sZ(fZ), SZ.current = fZ,
+            function(ZZ, fZ) {
+              const aZ = ZZ.modelOverrides;
+              aZ && QZ.e(299).then((() => QZ(40076))).then((QZ => {
                 let {
-                  packDisplayName: Ri,
-                  refusedPackModels: Wi,
-                  packModelSummary: mi
-                } = Ui;
-                const li = Ri(ii.metaData),
-                  Gi = mi(li, Wi(li, ei, !1));
-                Gi && ui(Gi)
-              })).catch((ii => {
-                console.error("Checking the texture pack's models failed:", ii)
+                  packDisplayName: sZ,
+                  refusedPackModels: GZ,
+                  packModelSummary: pZ
+                } = QZ;
+                const yZ = sZ(ZZ.metaData),
+                  rZ = pZ(yZ, GZ(yZ, aZ, !1));
+                rZ && fZ(rZ)
+              })).catch((ZZ => {
+                console.error("Checking the texture pack's models failed:", ZZ)
               }))
-            }(ui, (ii => {
-              ri.current === ui && gi([...Wi, ii])
+            }(fZ, (ZZ => {
+              SZ.current === fZ && WZ([...GZ, ZZ])
             }))
-        } catch (ui) {
-          if (ui instanceof Pi.e) {
-            const ii = "customTexturePack:invalidPack" !== ui.translationKey || (0, Zi.h)() ? ui.translationKey : "customTexturePack:invalidPackZip";
-            Ti((0, Di.i)(di, ii, ui.params))
-          } else console.error("Couldn't read the texture pack", ui), Ti(di("customTexturePack:errorTitle"))
+        } catch (fZ) {
+          if (fZ instanceof CZ.e) {
+            const ZZ = "customTexturePack:invalidPack" !== fZ.translationKey || (0, vZ.e)() ? fZ.translationKey : "customTexturePack:invalidPackZip";
+            bZ((0, KZ.h)(oZ, ZZ, fZ.params))
+          } else console.error("Couldn't read the texture pack", fZ), bZ(oZ("customTexturePack:errorTitle"))
         } finally {
-          Oi(!1)
+          JZ(!1)
         }
       }
       const {
-        getRootProps: ji,
-        getInputProps: ni,
-        isDragActive: Vi,
-        open: Hi
-      } = (0, mi.b)({
-        onDrop: ki,
+        getRootProps: eZ,
+        getInputProps: MZ,
+        isDragActive: XZ,
+        open: dZ
+      } = (0, pZ.c)({
+        onDrop: LZ,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: Qi
+        disabled: qZ
       });
-      return (0, Xi.jsxs)("div", {
+      return (0, uZ.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, Xi.jsxs)("div", {
+        children: [(0, uZ.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [di("settingsMenu:customTextureWarning"), ".", (0, Xi.jsx)("br", {}), di("settingsMenu:viewDocumentation"), ":", " ", (0, Xi.jsx)("a", {
+          children: [oZ("settingsMenu:customTextureWarning"), ".", (0, uZ.jsx)("br", {}), oZ("settingsMenu:viewDocumentation"), ":", " ", (0, uZ.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), ti && (0, Xi.jsxs)("div", {
+        }), cZ && (0, uZ.jsxs)("div", {
           className: "CustomTextureError",
-          children: [di("general:error"), ": ", ti]
-        }), qi.length > 0 && (0, Xi.jsxs)("div", {
+          children: [oZ("general:error"), ": ", cZ]
+        }), AZ.length > 0 && (0, uZ.jsxs)("div", {
           className: "CustomTexturePackWarnings",
-          children: [(0, Xi.jsx)("div", {
-            children: di("customTexturePack:loadedWithSkips")
-          }), qi.map((ii => (0, Xi.jsx)("div", {
-            children: ii
-          }, ii)))]
-        }), (0, Xi.jsxs)("div", {
-          ...ji({
-            className: Wi()("CustomTextureFolderUpload", {
-              ActiveDrag: Vi,
-              Disabled: Qi
+          children: [(0, uZ.jsx)("div", {
+            children: oZ("customTexturePack:loadedWithSkips")
+          }), AZ.map((ZZ => (0, uZ.jsx)("div", {
+            children: ZZ
+          }, ZZ)))]
+        }), (0, uZ.jsxs)("div", {
+          ...eZ({
+            className: GZ()("CustomTextureFolderUpload", {
+              ActiveDrag: XZ,
+              Disabled: qZ
             })
           }),
-          children: [(0, Xi.jsx)("input", {
-            ...ni({
+          children: [(0, uZ.jsx)("input", {
+            ...MZ({
               webkitdirectory: "true"
             })
-          }), si && (0, Xi.jsx)("div", {
+          }), nZ && (0, uZ.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, Xi.jsx)(li.e, {})
-          }), !si && !Vi && ui && (0, Xi.jsxs)(Xi.Fragment, {
-            children: [(0, Xi.jsx)("div", {
+            children: (0, uZ.jsx)(yZ.d, {})
+          }), !nZ && !XZ && fZ && (0, uZ.jsxs)(uZ.Fragment, {
+            children: [(0, uZ.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, Xi.jsx)(Si.e, {
+              children: (0, uZ.jsx)(IZ.d, {
                 name: "folder-image"
               })
-            }), (0, Xi.jsx)("div", {
+            }), (0, uZ.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: ui
+              children: fZ
             })]
-          }), !si && (Vi || !ui) && (0, Xi.jsxs)(Xi.Fragment, {
-            children: [(0, Xi.jsx)("div", {
+          }), !nZ && (XZ || !fZ) && (0, uZ.jsxs)(uZ.Fragment, {
+            children: [(0, uZ.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, Xi.jsx)(Si.e, {
+              children: (0, uZ.jsx)(IZ.d, {
                 name: "up-from-bracket"
               })
-            }), (0, Xi.jsx)("div", {
+            }), (0, uZ.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: di((0, Zi.h)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: oZ((0, vZ.e)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !si && (0, Xi.jsx)(Zi.e, {
-            disabled: Qi,
-            openFolderPicker: Hi,
-            onFiles: ii => {
-              ki(ii)
+          }), !nZ && (0, uZ.jsx)(vZ.c, {
+            disabled: qZ,
+            openFolderPicker: dZ,
+            onFiles: ZZ => {
+              LZ(ZZ)
             }
           })]
         })]
       })
     }
   },
-  8386: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => vi,
-      h: () => Ii
+  8610: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => gZ,
+      e: () => NZ
     });
-    var ei = Ui(80),
-      Ri = Ui(1939),
-      Wi = Ui(1470),
-      mi = Ui(121),
-      li = Ui(6413),
-      Gi = Ui(1366);
+    var aZ = QZ(74),
+      sZ = QZ(1909),
+      GZ = QZ(1509),
+      pZ = QZ(116),
+      yZ = QZ(6489),
+      rZ = QZ(1395);
 
-    function Ii() {
-      return !(0, mi.isMobile)()
+    function NZ() {
+      return !(0, pZ.isMobile)()
     }
 
-    function vi(ii) {
+    function gZ(ZZ) {
       let {
-        disabled: ui,
-        openFolderPicker: Ui,
-        onFiles: mi
-      } = ii;
+        disabled: fZ,
+        openFolderPicker: QZ,
+        onFiles: pZ
+      } = ZZ;
       const {
-        t: vi
-      } = (0, Wi.H)(), Si = (0, ei.useRef)(null);
-      return (0, Gi.jsxs)("div", {
+        t: gZ
+      } = (0, GZ.J)(), IZ = (0, aZ.useRef)(null);
+      return (0, rZ.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, Gi.jsx)("input", {
-          ref: Si,
+        children: [(0, rZ.jsx)("input", {
+          ref: IZ,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(ii) {
-            const ui = Array.from(ii.target.files);
-            ii.target.value = "", mi(ui)
+          onChange: function(ZZ) {
+            const fZ = Array.from(ZZ.target.files);
+            ZZ.target.value = "", pZ(fZ)
           }
-        }), Ii() && (0, Gi.jsx)(Ri.e, {
-          disabled: ui,
-          onClick: Ui,
-          children: vi("general:chooseFolder")
-        }), (0, Gi.jsx)(Ri.e, {
-          disabled: ui,
+        }), NZ() && (0, rZ.jsx)(sZ.d, {
+          disabled: fZ,
+          onClick: QZ,
+          children: gZ("general:chooseFolder")
+        }), (0, rZ.jsx)(sZ.d, {
+          disabled: fZ,
           onClick: () => {
-            (0, li.e)(Si.current)
+            (0, yZ.d)(IZ.current)
           },
-          children: vi("general:chooseZip")
+          children: gZ("general:chooseZip")
         })]
       })
     }
   },
-  8357: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Xi,
-      h: () => Qi
+  8585: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => uZ,
+      c: () => qZ
     });
-    var ei = Ui(6466),
-      Ri = Ui(3057),
-      Wi = Ui(80),
-      mi = Ui(1320),
-      li = Ui.n(mi),
-      Gi = Ui(1557),
-      Ii = Ui(1956),
-      vi = Ui(6464),
-      Si = Ui(1803),
-      Pi = Ui(8360),
-      Di = Ui(8391),
-      Zi = Ui(1366);
+    var aZ = QZ(6565),
+      sZ = QZ(3085),
+      GZ = QZ(74),
+      pZ = QZ(1360),
+      yZ = QZ.n(pZ),
+      rZ = QZ(1581),
+      NZ = QZ(1923),
+      gZ = QZ(6557),
+      IZ = QZ(1782),
+      CZ = QZ(8587),
+      KZ = QZ(8618),
+      vZ = QZ(1395);
 
-    function Xi() {
-      var ii;
-      const [, ui] = (0, Wi.useReducer)((ii => ii + 1), 0);
+    function uZ() {
+      var ZZ;
+      const [, fZ] = (0, GZ.useReducer)((ZZ => ZZ + 1), 0);
 
-      function Ui(ii) {
-        vi.b.setFromJson(ii, "player");
-        const Ui = vi.b.saveTexturePack(),
-          ei = vi.b.toJson();
-        Ui.then((ii => {
-          ii && (0, Di.b)(ei)
-        })), ui()
+      function QZ(ZZ) {
+        gZ.e.setFromJson(ZZ, "player");
+        const QZ = gZ.e.saveTexturePack(),
+          aZ = gZ.e.toJson();
+        QZ.then((ZZ => {
+          ZZ && (0, KZ.d)(aZ)
+        })), fZ()
       }
-      async function mi(ii) {
-        if (vi.b.getId() !== ii.metaData.id) {
-          if (vi.b.getId() === Ri.m.CUSTOM && vi.b.getFromFolderName()) {
-            const ii = Si.NotificationProvider.showPromptPopup({
+      async function pZ(ZZ) {
+        if (gZ.e.getId() !== ZZ.metaData.id) {
+          if (gZ.e.getId() === sZ.r.CUSTOM && gZ.e.getFromFolderName()) {
+            const ZZ = IZ.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -1321,27 +1321,27 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await ii.getResult()) return
+            if (!0 !== await ZZ.getResult()) return
           }
-          Ui(ii)
+          QZ(ZZ)
         }
       }
-      const li = ei.b,
-        Gi = [li, ...Object.values(Ri.m).filter((ii => ii !== li))];
-      return (0, Zi.jsx)(Zi.Fragment, {
-        children: (0, Zi.jsxs)("div", {
+      const yZ = aZ.e,
+        rZ = [yZ, ...Object.values(sZ.r).filter((ZZ => ZZ !== yZ))];
+      return (0, vZ.jsx)(vZ.Fragment, {
+        children: (0, vZ.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, Zi.jsx)("div", {
+          children: [(0, vZ.jsx)("div", {
             className: "TexturePackList",
-            children: Gi.map((ii => (0, Zi.jsx)(Qi, {
-              id: ii,
-              isSelected: ii === vi.b.getId(),
-              setSelected: mi
-            }, ii)))
-          }), vi.b.getId() === Ri.m.CUSTOM && (0, Zi.jsx)(Pi.c, {
-            folderName: null !== (ii = vi.b.getFromFolderName()) && void 0 !== ii ? ii : null,
-            onTexturePackUpdated: function(ii) {
-              Ui(ii)
+            children: rZ.map((ZZ => (0, vZ.jsx)(qZ, {
+              id: ZZ,
+              isSelected: ZZ === gZ.e.getId(),
+              setSelected: pZ
+            }, ZZ)))
+          }), gZ.e.getId() === sZ.r.CUSTOM && (0, vZ.jsx)(CZ.b, {
+            folderName: null !== (ZZ = gZ.e.getFromFolderName()) && void 0 !== ZZ ? ZZ : null,
+            onTexturePackUpdated: function(ZZ) {
+              QZ(ZZ)
             },
             packOwner: "player"
           })]
@@ -1349,238 +1349,238 @@ export const modules = {
       })
     }
 
-    function Qi(ii) {
+    function qZ(ZZ) {
       let {
-        id: ui,
-        isSelected: Ui,
-        setSelected: mi,
-        disabled: vi = !1
-      } = ii;
-      const [Si, Pi] = (0, Wi.useState)(!0), [Di, Xi] = (0, Wi.useState)(""), [Qi, zi] = (0, Wi.useState)(""), [Yi, di] = (0, Wi.useState)(""), si = (0, Wi.useRef)({});
-      return (0, Wi.useEffect)((() => {
-        (0, ei.j)(ui).then((ii => {
-          var ui;
-          ii && (si.current = ii, Pi(!1), Xi(si.current.metaData.name), zi(si.current.metaData.author), di(null !== (ui = si.current.metaData.previewImage) && void 0 !== ui ? ui : ""))
-        })).catch((ii => {
-          console.warn(`Failed to fetch texture pack ${ui}`, ii)
+        id: fZ,
+        isSelected: QZ,
+        setSelected: pZ,
+        disabled: gZ = !1
+      } = ZZ;
+      const [IZ, CZ] = (0, GZ.useState)(!0), [KZ, uZ] = (0, GZ.useState)(""), [qZ, zZ] = (0, GZ.useState)(""), [hZ, oZ] = (0, GZ.useState)(""), nZ = (0, GZ.useRef)({});
+      return (0, GZ.useEffect)((() => {
+        (0, aZ.k)(fZ).then((ZZ => {
+          var fZ;
+          ZZ && (nZ.current = ZZ, CZ(!1), uZ(nZ.current.metaData.name), zZ(nZ.current.metaData.author), oZ(null !== (fZ = nZ.current.metaData.previewImage) && void 0 !== fZ ? fZ : ""))
+        })).catch((ZZ => {
+          console.warn(`Failed to fetch texture pack ${fZ}`, ZZ)
         }))
-      }), [ui]), (0, Zi.jsxs)(Gi.e, {
+      }), [fZ]), (0, vZ.jsxs)(rZ.d, {
         level: 3,
         "data-pad-focusable": !0,
-        "aria-disabled": vi || void 0,
-        className: li()("TexturePack", {
-          Selected: Ui,
-          Custom: ui === Ri.m.CUSTOM,
-          Disabled: vi
+        "aria-disabled": gZ || void 0,
+        className: yZ()("TexturePack", {
+          Selected: QZ,
+          Custom: fZ === sZ.r.CUSTOM,
+          Disabled: gZ
         }),
         onClick: () => {
-          Si || vi || mi(si.current)
+          IZ || gZ || pZ(nZ.current)
         },
-        children: [(0, Zi.jsx)("div", {
+        children: [(0, vZ.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: Yi ? `url(${Yi})` : void 0
+            backgroundImage: hZ ? `url(${hZ})` : void 0
           }
-        }), Si && (0, Zi.jsx)("div", {
+        }), IZ && (0, vZ.jsx)("div", {
           className: "TexturePackName",
-          children: (0, Zi.jsx)(Ii.e, {})
-        }), !Si && Di && (0, Zi.jsx)("div", {
+          children: (0, vZ.jsx)(NZ.d, {})
+        }), !IZ && KZ && (0, vZ.jsx)("div", {
           className: "TexturePackName",
-          children: Di
-        }), !Si && Qi && (0, Zi.jsx)("div", {
+          children: KZ
+        }), !IZ && qZ && (0, vZ.jsx)("div", {
           className: "TexturePackAuthor",
-          children: Qi
+          children: qZ
         })]
       })
     }
   },
-  8369: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => li,
-      g: () => mi,
-      i: () => Wi
+  8596: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => yZ,
+      e: () => pZ,
+      h: () => GZ
     });
-    var ei = Ui(8378);
-    const Ri = [ii => ii.strict ? "strict" : "nonStrict", ii => ii.program];
+    var aZ = QZ(8598);
+    const sZ = [ZZ => ZZ.strict ? "strict" : "nonStrict", ZZ => ZZ.program];
 
-    function Wi(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const ei = {};
-      for (const Ri in Ui) ei[Ri] = `\0${Ri}\0`;
-      return ii(ui, ei).replace(/\0(\w+)\0/g, ((ii, ui) => Ui[ui]))
+    function GZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const aZ = {};
+      for (const sZ in QZ) aZ[sZ] = `\0${sZ}\0`;
+      return ZZ(fZ, aZ).replace(/\0(\w+)\0/g, ((ZZ, fZ) => QZ[fZ]))
     }
 
-    function mi(ii) {
-      return null === ii.file ? null : ii.line > 0 ? `${ii.file}:${ii.line}` : ii.file
+    function pZ(ZZ) {
+      return null === ZZ.file ? null : ZZ.line > 0 ? `${ZZ.file}:${ZZ.line}` : ZZ.file
     }
 
-    function li(ii) {
-      const ui = new Map(ii.map((ii => [Gi(ii).join("."), ii])));
-      if (0 === ui.size) return [];
-      const Ui = vi([...ui.values()]);
-      return 0 === Ui[0].length ? [] : Ui
+    function yZ(ZZ) {
+      const fZ = new Map(ZZ.map((ZZ => [rZ(ZZ).join("."), ZZ])));
+      if (0 === fZ.size) return [];
+      const QZ = gZ([...fZ.values()]);
+      return 0 === QZ[0].length ? [] : QZ
     }
 
-    function Gi(ii) {
-      return Ri.map((ui => ui(ii)))
+    function rZ(ZZ) {
+      return sZ.map((fZ => fZ(ZZ)))
     }
-    const Ii = Ri.map((ii => new Set(ei.e.map(ii)).size));
+    const NZ = sZ.map((ZZ => new Set(aZ.h.map(ZZ)).size));
 
-    function vi(ii) {
-      const ui = Ri.map((ui => new Set(ii.map(ui)))),
-        Ui = ui.reduce(((ii, ui) => ii * ui.size), 1),
-        ei = ui.every(((ii, ui) => 1 === ii.size || ii.size === Ii[ui]));
-      if (Ui === ii.length && ei) return [Ri.filter(((ii, Ui) => 1 === ui[Ui].size)).map((ui => ui(ii[0])))];
-      let Wi = null;
-      for (let mi = 0; mi < Ri.length; mi++) {
-        if (1 === ui[mi].size) continue;
-        const Ui = Si(ii, Ri[mi]).flatMap(vi);
-        (null === Wi || Ui.length < Wi.length) && (Wi = Ui)
+    function gZ(ZZ) {
+      const fZ = sZ.map((fZ => new Set(ZZ.map(fZ)))),
+        QZ = fZ.reduce(((ZZ, fZ) => ZZ * fZ.size), 1),
+        aZ = fZ.every(((ZZ, fZ) => 1 === ZZ.size || ZZ.size === NZ[fZ]));
+      if (QZ === ZZ.length && aZ) return [sZ.filter(((ZZ, QZ) => 1 === fZ[QZ].size)).map((fZ => fZ(ZZ[0])))];
+      let GZ = null;
+      for (let pZ = 0; pZ < sZ.length; pZ++) {
+        if (1 === fZ[pZ].size) continue;
+        const QZ = IZ(ZZ, sZ[pZ]).flatMap(gZ);
+        (null === GZ || QZ.length < GZ.length) && (GZ = QZ)
       }
-      return Wi
+      return GZ
     }
 
-    function Si(ii, ui) {
-      const Ui = new Map;
-      for (const Ri of ii) {
-        var ei;
-        const ii = ui(Ri);
-        Ui.set(ii, [...null !== (ei = Ui.get(ii)) && void 0 !== ei ? ei : [], Ri])
+    function IZ(ZZ, fZ) {
+      const QZ = new Map;
+      for (const sZ of ZZ) {
+        var aZ;
+        const ZZ = fZ(sZ);
+        QZ.set(ZZ, [...null !== (aZ = QZ.get(ZZ)) && void 0 !== aZ ? aZ : [], sZ])
       }
-      return [...Ui.values()]
+      return [...QZ.values()]
     }
   },
-  39175: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Gi
+  39697: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => rZ
     });
-    var ei = Ui(5711),
-      Ri = Ui(1470),
-      Wi = Ui(5753),
-      mi = Ui(1939),
-      li = Ui(1366);
+    var aZ = QZ(5822),
+      sZ = QZ(1509),
+      GZ = QZ(5876),
+      pZ = QZ(1909),
+      yZ = QZ(1395);
 
-    function Gi(ii) {
+    function rZ(ZZ) {
       let {
-        text: ui,
-        shareLabel: Ui
-      } = ii;
+        text: fZ,
+        shareLabel: QZ
+      } = ZZ;
       const {
-        t: Gi
-      } = (0, Ri.H)(), [Ii, vi] = (0, Wi.k)(), Si = void 0 !== Ui && (0, Wi.f)();
-      return (0, li.jsxs)("div", {
+        t: rZ
+      } = (0, sZ.J)(), [NZ, gZ] = (0, GZ.l)(), IZ = void 0 !== QZ && (0, GZ.e)();
+      return (0, yZ.jsxs)("div", {
         className: "CopyTextRow",
-        children: [(0, li.jsx)("div", {
+        children: [(0, yZ.jsx)("div", {
           className: "CopyTextRowText",
-          children: ui
-        }), (0, li.jsx)(mi.e, {
+          children: fZ
+        }), (0, yZ.jsx)(pZ.d, {
           className: "CopyTextRowButton",
           onClick: () => {
-            Si ? (0, Wi.j)(ui, {
+            IZ ? (0, GZ.h)(fZ, {
               useShareSheet: !0,
-              onOutcome: ii => {
-                "copied" === ii && vi()
+              onOutcome: ZZ => {
+                "copied" === ZZ && gZ()
               }
-            }) : ((0, ei.j)(ui).catch((ii => {
-              console.error("Failed to copy text:", ii)
-            })), vi())
+            }) : (0, aZ.h)(fZ).then(gZ, (ZZ => {
+              console.error("Failed to copy text:", ZZ)
+            }))
           },
-          disabled: Ii,
-          children: Ii ? Gi("general:copied") : Si ? Ui : Gi("general:copy")
+          disabled: NZ,
+          children: NZ ? rZ("general:copied") : IZ ? QZ : rZ("general:copy")
         })]
       })
     }
   },
-  39285: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Wi
+  39794: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => GZ
     });
-    var ei = Ui(7296),
-      Ri = Ui(7288);
+    var aZ = QZ(7458),
+      sZ = QZ(7450);
 
-    function Wi(ii) {
+    function GZ(ZZ) {
       let {
-        children: ui,
-        showing: Ui,
-        globallyUniqueKey: Wi,
-        alwaysMountChildren: mi = !1,
-        doGameplayStartStopOnShow: li = !0,
-        keepsMovement: Gi = !1
-      } = ii;
-      return (0, Ri.b)(!0, Ui, Wi, Gi), (0, ei.e)(li, Ui), Ui || mi ? ui : null
+        children: fZ,
+        showing: QZ,
+        globallyUniqueKey: GZ,
+        alwaysMountChildren: pZ = !1,
+        doGameplayStartStopOnShow: yZ = !0,
+        keepsMovement: rZ = !1
+      } = ZZ;
+      return (0, sZ.b)(!0, QZ, GZ, rZ), (0, aZ.c)(yZ, QZ), QZ || pZ ? fZ : null
     }
   },
-  39127: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => vi
+  39647: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => gZ
     });
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(1845),
-      mi = Ui(2873),
-      li = Ui(1939),
-      Gi = Ui(39107),
-      Ii = Ui(1366);
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(1829),
+      pZ = QZ(2913),
+      yZ = QZ(1909),
+      rZ = QZ(39633),
+      NZ = QZ(1395);
 
-    function vi(ii) {
+    function gZ(ZZ) {
       let {
-        items: ui,
-        link: Ui,
-        onClick: ei,
-        selectedItemId: vi,
-        padStartsOnTab: Si = !0,
-        ariaLabel: Pi,
-        tall: Di = !1
-      } = ii;
-      return (0, Ii.jsxs)("div", {
-        className: Ri()("MenuSideBarBody", {
-          MenuSideBarBodyTall: Di
+        items: fZ,
+        link: QZ,
+        onClick: aZ,
+        selectedItemId: gZ,
+        padStartsOnTab: IZ = !0,
+        ariaLabel: CZ,
+        tall: KZ = !1
+      } = ZZ;
+      return (0, NZ.jsxs)("div", {
+        className: sZ()("MenuSideBarBody", {
+          MenuSideBarBodyTall: KZ
         }),
         "data-pad-tabs": "2",
-        children: [(0, Ii.jsx)("div", {
+        children: [(0, NZ.jsx)("div", {
           className: "MenuSideBarTabs",
           role: "group",
-          "aria-label": Pi,
-          children: ui.map((ii => (0, Ii.jsxs)("button", {
+          "aria-label": CZ,
+          children: fZ.map((ZZ => (0, NZ.jsxs)("button", {
             type: "button",
             "data-pad-tab": !0,
-            "data-menu-tab": ii.id,
-            "data-pad-selected": vi === ii.id ? "true" : void 0,
-            "data-pad-default-focus": Si && vi === ii.id || void 0,
-            "aria-pressed": vi === ii.id,
-            className: Ri()("MenuSideBarBodyTab", {
-              ActiveMenuSideBarBodyTab: vi === ii.id
+            "data-menu-tab": ZZ.id,
+            "data-pad-selected": gZ === ZZ.id ? "true" : void 0,
+            "data-pad-default-focus": IZ && gZ === ZZ.id || void 0,
+            "aria-pressed": gZ === ZZ.id,
+            className: sZ()("MenuSideBarBodyTab", {
+              ActiveMenuSideBarBodyTab: gZ === ZZ.id
             }),
-            onMouseDown: li.$,
+            onMouseDown: yZ.bb,
             onClick: () => {
-              ei(ii.id)
+              aZ(ZZ.id)
             },
-            children: [void 0 !== ii.icon && (0, Ii.jsx)("div", {
+            children: [void 0 !== ZZ.icon && (0, NZ.jsx)("div", {
               className: "MenuSideBarBodyTabIcon",
-              children: (0, Ii.jsx)(Gi.b, {
-                icon: ii.icon
+              children: (0, NZ.jsx)(rZ.d, {
+                icon: ZZ.icon
               })
-            }), (0, Ii.jsx)("div", {
+            }), (0, NZ.jsx)("div", {
               className: "MenuSideBarBodyTabTitle",
-              children: ii.title
-            }), ii.redDot && (0, Ii.jsx)(mi.b, {
+              children: ZZ.title
+            }), ZZ.redDot && (0, NZ.jsx)(pZ.e, {
               top: "-0.2rem",
               right: "-1rem"
             })]
-          }, ii.id)))
-        }), Ui && (0, Ii.jsxs)("div", {
-          ...(0, li.cb)(),
+          }, ZZ.id)))
+        }), QZ && (0, NZ.jsxs)("div", {
+          ...(0, yZ.db)(),
           "data-pad-destructive": !0,
           className: "MenuSideBarBodyTab MenuSideBarLink",
-          onClick: Ui.onClick,
-          children: [(0, Ii.jsx)("div", {
+          onClick: QZ.onClick,
+          children: [(0, NZ.jsx)("div", {
             className: "MenuSideBarBodyTabIcon",
-            children: (0, Ii.jsx)(Wi.e, {
-              name: Ui.faIcon
+            children: (0, NZ.jsx)(GZ.d, {
+              name: QZ.faIcon
             })
-          }), (0, Ii.jsx)("div", {
-            children: Ui.title
-          }), (0, Ii.jsx)(Wi.e, {
+          }), (0, NZ.jsx)("div", {
+            children: QZ.title
+          }), (0, NZ.jsx)(GZ.d, {
             name: "arrow-right",
             className: "MenuSideBarLinkArrow"
           })]
@@ -1588,633 +1588,633 @@ export const modules = {
       })
     }
   },
-  39373: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => li
+  39875: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => yZ
     });
-    var ei = Ui(162),
-      Ri = Ui(2659),
-      Wi = Ui(4538),
-      mi = Ui(4452);
+    var aZ = QZ(164),
+      sZ = QZ(2696),
+      GZ = QZ(4573),
+      pZ = QZ(4493);
 
-    function li() {
+    function yZ() {
       const {
-        requestedGameNameWithVariation: ii,
-        gameNameWithVariation: ui,
-        lobbyName: Ui
-      } = (0, Ri.j)("connectedGame"), li = (0, mi.d)(ii, Ui, !1), Gi = (0, Wi.o)("customVariationTitle") || (0, ei.r)(ui || ii || "");
-      return null !== li && Gi ? `${li} ${Gi}` : li
+        requestedGameNameWithVariation: ZZ,
+        gameNameWithVariation: fZ,
+        lobbyName: QZ
+      } = (0, sZ.i)("connectedGame"), yZ = (0, pZ.b)(ZZ, QZ, !1), rZ = (0, GZ.i)("customVariationTitle") || (0, aZ.t)(fZ || ZZ || "");
+      return null !== yZ && rZ ? `${yZ} ${rZ}` : yZ
     }
   },
-  39501: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => mi
+  40005: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => pZ
     });
-    var ei = Ui(80),
-      Ri = Ui(22),
-      Wi = Ui(1928);
+    var aZ = QZ(74),
+      sZ = QZ(20),
+      GZ = QZ(1900);
 
-    function mi(ii) {
-      const [ui, Ui] = (0, ei.useState)((() => Ri.c.get("clientEscMenuOptions")[ii]));
-      return (0, Wi.h)("appManagerUpdated|clientEscMenuOptions", (ui => {
-        Ui(ui[ii])
-      })), ui
+    function pZ(ZZ) {
+      const [fZ, QZ] = (0, aZ.useState)((() => sZ.e.get("clientEscMenuOptions")[ZZ]));
+      return (0, GZ.i)("appManagerUpdated|clientEscMenuOptions", (fZ => {
+        QZ(fZ[ZZ])
+      })), fZ
     }
   },
-  10562: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Wi
+  10808: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => GZ
     });
-    var ei = Ui(80),
-      Ri = Ui(45);
+    var aZ = QZ(74),
+      sZ = QZ(34);
 
-    function Wi(ii, ui) {
-      var Ui;
-      const [Wi, mi] = (0, ei.useState)(null !== (Ui = Ri.i.getItem(ii)) && void 0 !== Ui ? Ui : ui);
-      return [Wi, ui => {
-        Ri.i.setItem(ii, ui), mi(ui)
+    function GZ(ZZ, fZ) {
+      var QZ;
+      const [GZ, pZ] = (0, aZ.useState)(null !== (QZ = sZ.j.getItem(ZZ)) && void 0 !== QZ ? QZ : fZ);
+      return [GZ, fZ => {
+        sZ.j.setItem(ZZ, fZ), pZ(fZ)
       }]
     }
   },
-  39376: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => li
+  39883: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => yZ
     });
-    var ei = Ui(80),
-      Ri = Ui(952);
-    const Wi = 2e3,
-      mi = 1e3;
+    var aZ = QZ(74),
+      sZ = QZ(944);
+    const GZ = 2e3,
+      pZ = 1e3;
 
-    function li(ii) {
+    function yZ(ZZ) {
       let {
-        idleOnly: ui = !1
+        idleOnly: fZ = !1
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const [Ui, li] = (0, ei.useState)(ii);
-      return ii && !Ui && li(!0), (0, ei.useEffect)((() => {
-        if (Ui) return;
-        if (ui) return (0, Ri.c)() ? (0, Ri.f)((() => {
-          li(!0)
+      const [QZ, yZ] = (0, aZ.useState)(ZZ);
+      return ZZ && !QZ && yZ(!0), (0, aZ.useEffect)((() => {
+        if (QZ) return;
+        if (fZ) return (0, sZ.e)() ? (0, sZ.i)((() => {
+          yZ(!0)
         })) : void 0;
-        let ii = !0;
-        const ei = () => {
-            ii && (ii = !1, li(!0))
+        let ZZ = !0;
+        const aZ = () => {
+            ZZ && (ZZ = !1, yZ(!0))
           },
-          Gi = "function" === typeof window.requestIdleCallback,
-          Ii = Gi ? window.requestIdleCallback(ei, {
-            timeout: Wi
+          rZ = "function" === typeof window.requestIdleCallback,
+          NZ = rZ ? window.requestIdleCallback(aZ, {
+            timeout: GZ
           }) : void 0,
-          vi = setTimeout(ei, Gi ? Wi : mi);
+          gZ = setTimeout(aZ, rZ ? GZ : pZ);
         return () => {
-          ii = !1, clearTimeout(vi), void 0 !== Ii && window.cancelIdleCallback(Ii)
+          ZZ = !1, clearTimeout(gZ), void 0 !== NZ && window.cancelIdleCallback(NZ)
         }
-      }), [Ui, ui]), Ui
+      }), [QZ, fZ]), QZ
     }
   },
-  39508: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Ri
+  40020: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => sZ
     });
-    var ei = Ui(80);
+    var aZ = QZ(74);
 
-    function Ri(ii, ui) {
-      (0, ei.useLayoutEffect)((() => {
-        if (!ui) return;
-        const Ui = document.documentElement.classList;
-        return Ui.add(ii), () => {
-          Ui.remove(ii)
+    function sZ(ZZ, fZ) {
+      (0, aZ.useLayoutEffect)((() => {
+        if (!fZ) return;
+        const QZ = document.documentElement.classList;
+        return QZ.add(ZZ), () => {
+          QZ.remove(ZZ)
         }
-      }), [ii, ui])
+      }), [ZZ, fZ])
     }
   },
-  39110: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Ri
+  39635: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => sZ
     });
-    var ei = Ui(80);
+    var aZ = QZ(74);
 
-    function Ri(ii) {
+    function sZ(ZZ) {
       let {
-        attached: ui = !0,
-        onWheel: Ui
+        attached: fZ = !0,
+        onWheel: QZ
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const Ri = (0, ei.useRef)(Ui);
-      Ri.current = Ui, (0, ei.useEffect)((() => {
-        if (!ui) return;
-        const Ui = ii.current;
+      const sZ = (0, aZ.useRef)(QZ);
+      sZ.current = QZ, (0, aZ.useEffect)((() => {
+        if (!fZ) return;
+        const QZ = ZZ.current;
 
-        function ei(ii) {
-          var ui;
-          null === (ui = Ri.current) || void 0 === ui || ui.call(Ri), Math.abs(ii.deltaY) <= Math.abs(ii.deltaX) || Ui.scrollWidth <= Ui.clientWidth || (ii.preventDefault(), Ui.scrollLeft += ii.deltaY)
+        function aZ(ZZ) {
+          var fZ;
+          null === (fZ = sZ.current) || void 0 === fZ || fZ.call(sZ), Math.abs(ZZ.deltaY) <= Math.abs(ZZ.deltaX) || QZ.scrollWidth <= QZ.clientWidth || (ZZ.preventDefault(), QZ.scrollLeft += ZZ.deltaY)
         }
-        return Ui.addEventListener("wheel", ei, {
+        return QZ.addEventListener("wheel", aZ, {
           passive: !1
         }), () => {
-          Ui.removeEventListener("wheel", ei)
+          QZ.removeEventListener("wheel", aZ)
         }
-      }), [ii, ui])
+      }), [ZZ, fZ])
     }
   },
-  39346: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => vi,
-      g: () => Si
+  39851: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => gZ,
+      g: () => IZ
     });
-    var ei = Ui(13250),
-      Ri = Ui(31),
-      Wi = Ui(1928),
-      mi = Ui(39322),
-      li = Ui(39332);
-    const Gi = "bedwarsShopKey";
-    let Ii = null;
+    var aZ = QZ(13401),
+      sZ = QZ(23),
+      GZ = QZ(1900),
+      pZ = QZ(39829),
+      yZ = QZ(39841);
+    const rZ = "bedwarsShopKey";
+    let NZ = null;
 
-    function vi(ii, ui) {
-      const Ui = (0, li.A)(ii, (ii => (0, mi.i)(ui, ii, (0, ei.c)(ii, null))));
-      JSON.stringify(Ui) !== JSON.stringify(Ii) && (Ii = Ui, Ri.h.dS(Gi, Ui, !0))
+    function gZ(ZZ, fZ) {
+      const QZ = (0, yZ.I)(ZZ, (ZZ => (0, pZ.f)(fZ, ZZ, (0, aZ.b)(ZZ, null))));
+      JSON.stringify(QZ) !== JSON.stringify(NZ) && (NZ = QZ, sZ.l.jI(rZ, QZ, !0))
     }
 
-    function Si() {
-      return (0, Wi.i)(Gi, Ii)
+    function IZ() {
+      return (0, GZ.k)(rZ, NZ)
     }
   },
-  39332: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      A: () => Vi,
-      B: () => qi,
-      D: () => Ti,
-      F: () => Oi,
-      J: () => di,
-      b: () => Qi,
-      c: () => Gi,
-      d: () => Pi,
-      f: () => gi,
-      i: () => Di,
-      l: () => ti,
-      n: () => Si,
-      q: () => Ii,
-      s: () => vi,
-      v: () => ki,
-      w: () => zi
+  39841: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      A: () => gZ,
+      B: () => LZ,
+      F: () => zZ,
+      I: () => XZ,
+      K: () => AZ,
+      N: () => bZ,
+      R: () => JZ,
+      T: () => oZ,
+      e: () => qZ,
+      i: () => rZ,
+      j: () => CZ,
+      l: () => WZ,
+      p: () => KZ,
+      r: () => cZ,
+      s: () => IZ,
+      w: () => NZ
     });
-    var ei = Ui(39341),
-      Ri = Ui(39322),
-      Wi = Ui(1390);
-    const mi = {
+    var aZ = QZ(39848),
+      sZ = QZ(39829),
+      GZ = QZ(1415);
+    const pZ = {
         columns: 6,
         maxRows: 3,
         minTileWidth: 64,
         fullTiles: !1
       },
-      li = {
+      yZ = {
         columns: 4,
         maxRows: 4,
         minTileWidth: 64,
         fullTiles: !1
       };
 
-    function Gi(ii, ui) {
-      return (0, Wi.v)(ii, ui) ? "upright" : (0, Wi.m)(ii, ui) ? "phone" : "wide"
+    function rZ(ZZ, fZ) {
+      return (0, GZ.r)(ZZ, fZ) ? "upright" : (0, GZ.k)(ZZ, fZ) ? "phone" : "wide"
     }
 
-    function Ii(ii) {
-      return null === ii || "recycle" === ii
+    function NZ(ZZ) {
+      return null === ZZ || "recycle" === ZZ
     }
 
-    function vi(ii) {
-      return "done" === ii || "lost" === ii
+    function gZ(ZZ) {
+      return "done" === ZZ || "lost" === ZZ
     }
 
-    function Si(ii) {
-      return Object.keys(ii).some((ui => !!ii[ui].bedwars))
+    function IZ(ZZ) {
+      return Object.keys(ZZ).some((fZ => !!ZZ[fZ].bedwars))
     }
 
-    function Pi(ii) {
-      const ui = [],
-        Ui = [];
-      for (const ei of (0, Ri.o)(ii)) {
-        const Ri = ii[ei].bedwars;
-        Ri ? ui.push({
-          categoryKey: ei,
-          tab: Ri.tab
-        }) : Ui.push({
-          categoryKey: ei,
+    function CZ(ZZ) {
+      const fZ = [],
+        QZ = [];
+      for (const aZ of (0, sZ.m)(ZZ)) {
+        const sZ = ZZ[aZ].bedwars;
+        sZ ? fZ.push({
+          categoryKey: aZ,
+          tab: sZ.tab
+        }) : QZ.push({
+          categoryKey: aZ,
           tab: null
         })
       }
-      return [...ui, ...Ui]
+      return [...fZ, ...QZ]
     }
 
-    function Di(ii) {
-      return Pi(ii).map((ii => {
+    function KZ(ZZ) {
+      return CZ(ZZ).map((ZZ => {
         let {
-          categoryKey: ui
-        } = ii;
-        return ui
+          categoryKey: fZ
+        } = ZZ;
+        return fZ
       }))
     }
 
-    function Zi(ii, ui) {
-      var Ui, ei;
-      return null !== (Ui = null === (ei = Pi(ii).find((ii => {
+    function vZ(ZZ, fZ) {
+      var QZ, aZ;
+      return null !== (QZ = null === (aZ = CZ(ZZ).find((ZZ => {
         let {
-          tab: Ui
-        } = ii;
-        return ui(Ui)
-      }))) || void 0 === ei ? void 0 : ei.categoryKey) && void 0 !== Ui ? Ui : null
+          tab: QZ
+        } = ZZ;
+        return fZ(QZ)
+      }))) || void 0 === aZ ? void 0 : aZ.categoryKey) && void 0 !== QZ ? QZ : null
     }
 
-    function Xi(ii) {
-      for (const Ui in ii) {
-        var ui;
-        const ei = null === (ui = ii[Ui].bedwars) || void 0 === ui ? void 0 : ui.grid;
-        if (ei) return ei
+    function uZ(ZZ) {
+      for (const QZ in ZZ) {
+        var fZ;
+        const aZ = null === (fZ = ZZ[QZ].bedwars) || void 0 === fZ ? void 0 : fZ.grid;
+        if (aZ) return aZ
       }
       return null
     }
 
-    function Qi(ii, ui) {
-      const Ui = Xi(ii);
-      return Ui ? "upright" === ui ? {
-        ...li,
-        columns: Ui.uprightColumns,
+    function qZ(ZZ, fZ) {
+      const QZ = uZ(ZZ);
+      return QZ ? "upright" === fZ ? {
+        ...yZ,
+        columns: QZ.uprightColumns,
         fullTiles: !0
-      } : "phone" === ui ? {
-        columns: Ui.columns,
+      } : "phone" === fZ ? {
+        columns: QZ.columns,
         maxRows: 2,
         minTileWidth: 60,
         fullTiles: !0
       } : {
-        ...mi,
-        columns: Ui.columns
-      } : "upright" === ui ? li : mi
+        ...pZ,
+        columns: QZ.columns
+      } : "upright" === fZ ? yZ : pZ
     }
 
-    function zi(ii, ui) {
-      return Xi(ii) ? ui.maxRows : Math.min(ui.maxRows, function(ii, ui) {
+    function zZ(ZZ, fZ) {
+      return uZ(ZZ) ? fZ.maxRows : Math.min(fZ.maxRows, function(ZZ, fZ) {
         let {
-          columns: Ui
-        } = ui, ei = 1;
+          columns: QZ
+        } = fZ, aZ = 1;
         for (const {
-            categoryKey: Ri,
-            tab: Wi
+            categoryKey: sZ,
+            tab: GZ
           }
-          of Pi(ii)) Ii(Wi) || (ei = Math.max(ei, si(ii[Ri].items, Ui)));
-        return ei
-      }(ii, ui))
+          of CZ(ZZ)) NZ(GZ) || (aZ = Math.max(aZ, nZ(ZZ[sZ].items, QZ)));
+        return aZ
+      }(ZZ, fZ))
     }
 
-    function Yi(ii, ui, Ui) {
-      const ei = new Map;
+    function hZ(ZZ, fZ, QZ) {
+      const aZ = new Map;
       for (const {
-          categoryKey: Ri,
-          tab: Wi
+          categoryKey: sZ,
+          tab: GZ
         }
-        of Pi(ii)) {
-        if (Ii(Wi)) continue;
-        const mi = ii[Ri].items,
-          li = Math.max(1, si(mi, ui.columns, Oi(ii, Ri, Ui))),
-          Gi = ti(mi) ? li : 0;
-        ei.set(`${li}:${Gi}`, {
-          rows: li,
-          chipRows: Gi
+        of CZ(ZZ)) {
+        if (NZ(GZ)) continue;
+        const pZ = ZZ[sZ].items,
+          yZ = Math.max(1, nZ(pZ, fZ.columns, JZ(ZZ, sZ, QZ))),
+          rZ = cZ(pZ) ? yZ : 0;
+        aZ.set(`${yZ}:${rZ}`, {
+          rows: yZ,
+          chipRows: rZ
         })
       }
-      return [...ei.values()]
+      return [...aZ.values()]
     }
 
-    function di(ii, ui, Ui) {
-      return `max(${[{rows:zi(ii,ui),chipRows:0},...Yi(ii,ui,Ui)].map((ii=>{let{rows:ui,chipRows:Ui}=ii;return`
+    function oZ(ZZ, fZ, QZ) {
+      return `max(${[{rows:zZ(ZZ,fZ),chipRows:0},...hZ(ZZ,fZ,QZ)].map((ZZ=>{let{rows:fZ,chipRows:QZ}=ZZ;return`
       $ {
-        ui
+        fZ
       }*
       var (--bwTileH) + $ {
-        Ui
+        QZ
       }*
       var (--bwChipH) + $ {
-        ui - 1
+        fZ - 1
       }*
       var (--bwGap)`})).join(", ")})`
     }
 
-    function si(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const ei = null !== Ui && void 0 !== Ui ? Ui : Math.ceil(qi(ii).length / ui);
-      return gi(ii).length > 0 ? ei + 1 : ei
+    function nZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const aZ = null !== QZ && void 0 !== QZ ? QZ : Math.ceil(AZ(ZZ).length / fZ);
+      return WZ(ZZ).length > 0 ? aZ + 1 : aZ
     }
 
-    function Oi(ii, ui, Ui) {
-      var ei;
-      const Ri = Xi(ii);
-      return "upright" === Ui && Ri && null !== (ei = ii[ui].bedwars) && void 0 !== ei && ei.transposeUpright ? Ri.columns : null
+    function JZ(ZZ, fZ, QZ) {
+      var aZ;
+      const sZ = uZ(ZZ);
+      return "upright" === QZ && sZ && null !== (aZ = ZZ[fZ].bedwars) && void 0 !== aZ && aZ.transposeUpright ? sZ.columns : null
     }
 
-    function ti(ii) {
-      return Object.values(ii).some((ii => {
-        var ui;
-        return void 0 !== (null === (ui = ii.bedwars) || void 0 === ui ? void 0 : ui.chipIn)
+    function cZ(ZZ) {
+      return Object.values(ZZ).some((ZZ => {
+        var fZ;
+        return void 0 !== (null === (fZ = ZZ.bedwars) || void 0 === fZ ? void 0 : fZ.chipIn)
       }))
     }
 
-    function Ti(ii, ui) {
-      const Ui = ii.bedwars;
-      return null !== Ui && void 0 !== Ui && Ui.lost ? "lost" : !1 === ii.canBuy || null !== Ui && void 0 !== Ui && Ui.tiers && Ui.tiers.owned >= Ui.tiers.total ? "done" : ui ? "buy" : "short"
+    function bZ(ZZ, fZ) {
+      const QZ = ZZ.bedwars;
+      return null !== QZ && void 0 !== QZ && QZ.lost ? "lost" : !1 === ZZ.canBuy || null !== QZ && void 0 !== QZ && QZ.tiers && QZ.tiers.owned >= QZ.tiers.total ? "done" : fZ ? "buy" : "short"
     }
 
-    function qi(ii) {
-      return (0, Ri.o)(ii).filter((ui => {
-        var Ui;
-        return !(null !== (Ui = ii[ui].bedwars) && void 0 !== Ui && Ui.board)
+    function AZ(ZZ) {
+      return (0, sZ.m)(ZZ).filter((fZ => {
+        var QZ;
+        return !(null !== (QZ = ZZ[fZ].bedwars) && void 0 !== QZ && QZ.board)
       }))
     }
 
-    function gi(ii) {
-      const ui = [];
-      for (const Ri of ei.g)
-        for (const ei in ii) {
-          var Ui;
-          (null === (Ui = ii[ei].bedwars) || void 0 === Ui ? void 0 : Ui.board) === Ri && ui.push({
-            stat: Ri,
-            itemKey: ei
+    function WZ(ZZ) {
+      const fZ = [];
+      for (const sZ of aZ.f)
+        for (const aZ in ZZ) {
+          var QZ;
+          (null === (QZ = ZZ[aZ].bedwars) || void 0 === QZ ? void 0 : QZ.board) === sZ && fZ.push({
+            stat: sZ,
+            itemKey: aZ
           })
         }
-      return ui
+      return fZ
     }
-    const ri = ["quickBuy", "luckyBlocks"];
+    const SZ = ["quickBuy", "luckyBlocks"];
 
-    function ki(ii) {
-      return null !== ii && ri.includes(ii)
-    }
-
-    function ji(ii) {
-      var ui;
-      return null !== (ui = Zi(ii, ki)) && void 0 !== ui ? ui : Zi(ii, (ii => "upgrades" === ii))
+    function LZ(ZZ) {
+      return null !== ZZ && SZ.includes(ZZ)
     }
 
-    function ni(ii, ui) {
-      const Ui = Zi(ii, ki);
-      return null !== Ui && Object.values(ii[Ui].items).some(ui)
+    function eZ(ZZ) {
+      var fZ;
+      return null !== (fZ = vZ(ZZ, LZ)) && void 0 !== fZ ? fZ : vZ(ZZ, (ZZ => "upgrades" === ZZ))
     }
 
-    function Vi(ii, ui) {
-      return Si(ii) ? {
-        opens: ji(ii),
-        goldDot: ni(ii, ui)
+    function MZ(ZZ, fZ) {
+      const QZ = vZ(ZZ, LZ);
+      return null !== QZ && Object.values(ZZ[QZ].items).some(fZ)
+    }
+
+    function XZ(ZZ, fZ) {
+      return IZ(ZZ) ? {
+        opens: eZ(ZZ),
+        goldDot: MZ(ZZ, fZ)
       } : null
     }
   },
-  39246: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => zi
+  39762: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => zZ
     });
-    Ui(39252);
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(80),
-      mi = Ui(39244);
+    QZ(39768);
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(74),
+      pZ = QZ(39756);
 
-    function li(ii, ui) {
-      return Math.max(1, Math.round(ii * ui))
+    function yZ(ZZ, fZ) {
+      return Math.max(1, Math.round(ZZ * fZ))
     }
 
-    function Gi(ii, ui) {
-      const Ui = ui * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        ei = function(ii, ui) {
-          if (ii.lines) return li(ii.lineThickness, ui) % 2;
-          if (ii.dot) return li(ii.dotSize, ui) % 2;
-          return Ii(ii, ui) % 2
-        }(ii, ui),
-        Ri = vi(ii.lineThickness * Ui, ei),
-        Wi = li(ii.lineLength, Ui),
-        mi = Math.round(ii.gap * Ui),
-        Gi = ii.outline > 0 ? li(ii.outline, Ui) : 0,
-        Pi = [];
-      if (ii.lines && (Pi.push({
-          x: Ri + mi,
+    function rZ(ZZ, fZ) {
+      const QZ = fZ * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        aZ = function(ZZ, fZ) {
+          if (ZZ.lines) return yZ(ZZ.lineThickness, fZ) % 2;
+          if (ZZ.dot) return yZ(ZZ.dotSize, fZ) % 2;
+          return NZ(ZZ, fZ) % 2
+        }(ZZ, fZ),
+        sZ = gZ(ZZ.lineThickness * QZ, aZ),
+        GZ = yZ(ZZ.lineLength, QZ),
+        pZ = Math.round(ZZ.gap * QZ),
+        rZ = ZZ.outline > 0 ? yZ(ZZ.outline, QZ) : 0,
+        CZ = [];
+      if (ZZ.lines && (CZ.push({
+          x: sZ + pZ,
           y: 0,
-          w: Wi,
-          h: Ri,
+          w: GZ,
+          h: sZ,
           arm: "right"
-        }), Pi.push({
-          x: -mi - Wi,
+        }), CZ.push({
+          x: -pZ - GZ,
           y: 0,
-          w: Wi,
-          h: Ri,
+          w: GZ,
+          h: sZ,
           arm: "left"
-        }), Pi.push({
+        }), CZ.push({
           x: 0,
-          y: Ri + mi,
-          w: Ri,
-          h: Wi,
+          y: sZ + pZ,
+          w: sZ,
+          h: GZ,
           arm: "down"
-        }), ii.tStyle || Pi.push({
+        }), ZZ.tStyle || CZ.push({
           x: 0,
-          y: -mi - Wi,
-          w: Ri,
-          h: Wi,
+          y: -pZ - GZ,
+          w: sZ,
+          h: GZ,
           arm: "up"
-        }), 0 === mi && Pi.push({
+        }), 0 === pZ && CZ.push({
           x: 0,
           y: 0,
-          w: Ri,
-          h: Ri
-        })), ii.dot) {
-        const ui = vi(ii.dotSize * Ui, ei),
-          Wi = ii.lines && 0 === mi && ii.dotSize > ii.lineThickness ? Math.max(ui, Ri + 2) : ui,
-          li = (Ri - Wi) / 2;
-        Pi.push({
-          x: li,
-          y: li,
-          w: Wi,
-          h: Wi
+          w: sZ,
+          h: sZ
+        })), ZZ.dot) {
+        const fZ = gZ(ZZ.dotSize * QZ, aZ),
+          GZ = ZZ.lines && 0 === pZ && ZZ.dotSize > ZZ.lineThickness ? Math.max(fZ, sZ + 2) : fZ,
+          yZ = (sZ - GZ) / 2;
+        CZ.push({
+          x: yZ,
+          y: yZ,
+          w: GZ,
+          h: GZ
         })
       }
-      const Di = Pi.map((ii => ({
-        ...ii,
-        x: ii.x - Gi,
-        y: ii.y - Gi,
-        w: ii.w + 2 * Gi,
-        h: ii.h + 2 * Gi
+      const KZ = CZ.map((ZZ => ({
+        ...ZZ,
+        x: ZZ.x - rZ,
+        y: ZZ.y - rZ,
+        w: ZZ.w + 2 * rZ,
+        h: ZZ.h + 2 * rZ
       })));
-      let Zi = null,
-        Xi = null;
-      if (ii.circle) {
-        const ui = li(ii.circleThickness, Ui),
-          Wi = function(ii, ui) {
-            return ii + (ii % 2 === ui ? 0 : 1)
-          }(Ii(ii, Ui), ei),
-          mi = (Ri - Wi) / 2;
-        Zi = Si(mi, Wi, ui), Gi > 0 && (Xi = Si(mi - Gi, Wi + 2 * Gi, ui + 2 * Gi))
+      let vZ = null,
+        uZ = null;
+      if (ZZ.circle) {
+        const fZ = yZ(ZZ.circleThickness, QZ),
+          GZ = function(ZZ, fZ) {
+            return ZZ + (ZZ % 2 === fZ ? 0 : 1)
+          }(NZ(ZZ, QZ), aZ),
+          pZ = (sZ - GZ) / 2;
+        vZ = IZ(pZ, GZ, fZ), rZ > 0 && (uZ = IZ(pZ - rZ, GZ + 2 * rZ, fZ + 2 * rZ))
       }
       return {
-        cell: Ri,
-        fills: Pi,
-        outlines: Gi > 0 ? Di : [],
-        ring: Zi,
-        ringOutline: Xi
+        cell: sZ,
+        fills: CZ,
+        outlines: rZ > 0 ? KZ : [],
+        ring: vZ,
+        ringOutline: uZ
       }
     }
 
-    function Ii(ii, ui) {
-      return Math.round(ii.circleRadius * ui * 2 + li(ii.circleThickness, ui))
+    function NZ(ZZ, fZ) {
+      return Math.round(ZZ.circleRadius * fZ * 2 + yZ(ZZ.circleThickness, fZ))
     }
 
-    function vi(ii, ui) {
-      return Math.max(2 - ui, 2 * Math.round((ii - ui) / 2) + ui)
+    function gZ(ZZ, fZ) {
+      return Math.max(2 - fZ, 2 * Math.round((ZZ - fZ) / 2) + fZ)
     }
 
-    function Si(ii, ui, Ui) {
-      const ei = 2 * Ui >= ui - 1;
+    function IZ(ZZ, fZ, QZ) {
+      const aZ = 2 * QZ >= fZ - 1;
       return {
-        x: ii,
-        y: ii,
-        size: ui,
-        border: Math.min(Ui, Math.floor(ui / 2)),
-        filled: ei
+        x: ZZ,
+        y: ZZ,
+        size: fZ,
+        border: Math.min(QZ, Math.floor(fZ / 2)),
+        filled: aZ
       }
     }
-    var Pi = Ui(1366);
-    const Di = 1.4,
-      Zi = .999,
-      Xi = .001;
+    var CZ = QZ(1395);
+    const KZ = 1.4,
+      vZ = .999,
+      uZ = .001;
 
-    function Qi(ii) {
-      return String(ii ? Zi : Xi)
+    function qZ(ZZ) {
+      return String(ZZ ? vZ : uZ)
     }
 
-    function zi(ii) {
-      return "classic" === ii.settings.style ? (0, Pi.jsx)(si, {
-        ...ii
-      }) : (0, Pi.jsx)(ki, {
-        ...ii
+    function zZ(ZZ) {
+      return "classic" === ZZ.settings.style ? (0, CZ.jsx)(nZ, {
+        ...ZZ
+      }) : (0, CZ.jsx)(LZ, {
+        ...ZZ
       })
     }
-    const Yi = .125;
+    const hZ = .125;
 
-    function di(ii, ui) {
-      const Ui = {};
-      if (ii.color !== mi.g.color && (Ui.color = (0, mi.m)(ii.color)), ii.opacity !== mi.g.opacity && (Ui.opacity = ii.opacity / 100), ii.outline !== mi.g.outline || ii.outlineColor !== mi.g.outlineColor) {
-        const ui = ii.outline,
-          ei = (0, mi.m)(ii.outlineColor);
-        Ui.textShadow = ui > 0 ? `-${ui}px 0 ${ei}, 0 ${ui}px ${ei}, ${ui}px 0 ${ei}, 0 -${ui}px ${ei}` : "none"
+    function oZ(ZZ, fZ) {
+      const QZ = {};
+      if (ZZ.color !== pZ.g.color && (QZ.color = (0, pZ.l)(ZZ.color)), ZZ.opacity !== pZ.g.opacity && (QZ.opacity = ZZ.opacity / 100), ZZ.outline !== pZ.g.outline || ZZ.outlineColor !== pZ.g.outlineColor) {
+        const fZ = ZZ.outline,
+          aZ = (0, pZ.l)(ZZ.outlineColor);
+        QZ.textShadow = fZ > 0 ? `-${fZ}px 0 ${aZ}, 0 ${fZ}px ${aZ}, ${fZ}px 0 ${aZ}, 0 -${fZ}px ${aZ}` : "none"
       }
-      if (ii.size !== mi.g.size) {
-        const ei = ii.size / 100;
-        Ui.fontSize = ui ? `calc(max(1.3rem, 18px) * ${ei})` : `calc(1.3rem * ${ei})`, Ui.marginTop = `-${Yi}em`, Ui.transformOrigin = `50% calc(50% + ${Yi}em)`
+      if (ZZ.size !== pZ.g.size) {
+        const aZ = ZZ.size / 100;
+        QZ.fontSize = fZ ? `calc(max(1.3rem, 18px) * ${aZ})` : `calc(1.3rem * ${aZ})`, QZ.marginTop = `-${hZ}em`, QZ.transformOrigin = `50% calc(50% + ${hZ}em)`
       }
-      return Ui
+      return QZ
     }
 
-    function si(ii) {
+    function nZ(ZZ) {
       let {
-        settings: ui,
-        touch: Ui,
-        inPreview: ei,
-        inEditor: mi,
-        pressed: li = !1,
-        pressRef: Gi
-      } = ii;
-      const Ii = (0, Wi.useRef)(null),
-        vi = (0, Wi.useRef)(null),
-        Si = void 0 !== Gi && ui.growOnClick;
-      (0, Wi.useLayoutEffect)((() => {
-        if (Gi && Si) return Gi.current = ii => {
-          Ii.current && vi.current && (Ii.current.style.opacity = Qi(!ii), vi.current.style.opacity = Qi(ii))
+        settings: fZ,
+        touch: QZ,
+        inPreview: aZ,
+        inEditor: pZ,
+        pressed: yZ = !1,
+        pressRef: rZ
+      } = ZZ;
+      const NZ = (0, GZ.useRef)(null),
+        gZ = (0, GZ.useRef)(null),
+        IZ = void 0 !== rZ && fZ.growOnClick;
+      (0, GZ.useLayoutEffect)((() => {
+        if (rZ && IZ) return rZ.current = ZZ => {
+          NZ.current && gZ.current && (NZ.current.style.opacity = qZ(!ZZ), gZ.current.style.opacity = qZ(ZZ))
         }, () => {
-          Gi.current = null
+          rZ.current = null
         }
-      }), [Gi, Si]);
-      const Zi = ii => (0, Pi.jsx)("div", {
-        className: Ri()("Crosshair", {
-          Touch: Ui,
-          CrosshairInPreview: ei,
-          CrosshairInEditor: mi || ei
+      }), [rZ, IZ]);
+      const vZ = ZZ => (0, CZ.jsx)("div", {
+        className: sZ()("Crosshair", {
+          Touch: QZ,
+          CrosshairInPreview: aZ,
+          CrosshairInEditor: pZ || aZ
         }),
         style: {
-          transform: ii ? `scale(${Di})` : "scale(1)",
-          ...di(ui, Ui)
+          transform: ZZ ? `scale(${KZ})` : "scale(1)",
+          ...oZ(fZ, QZ)
         },
         children: "+"
       });
-      return Si ? (0, Pi.jsxs)(Pi.Fragment, {
-        children: [(0, Pi.jsx)("div", {
+      return IZ ? (0, CZ.jsxs)(CZ.Fragment, {
+        children: [(0, CZ.jsx)("div", {
           className: "CrosshairPressSwap",
-          ref: Ii,
+          ref: NZ,
           style: {
-            opacity: Qi(!li)
+            opacity: qZ(!yZ)
           },
-          children: Zi(!1)
-        }), (0, Pi.jsx)("div", {
+          children: vZ(!1)
+        }), (0, CZ.jsx)("div", {
           className: "CrosshairPressSwap",
-          ref: vi,
+          ref: gZ,
           style: {
-            opacity: Qi(li)
+            opacity: qZ(yZ)
           },
-          children: Zi(!0)
+          children: vZ(!0)
         })]
-      }) : Zi(li && ui.growOnClick)
+      }) : vZ(yZ && fZ.growOnClick)
     }
 
-    function Oi(ii, ui) {
-      return ii / ui + "px"
+    function JZ(ZZ, fZ) {
+      return ZZ / fZ + "px"
     }
 
-    function ti(ii, ui, Ui, ei) {
+    function cZ(ZZ, fZ, QZ, aZ) {
       return {
-        ...gi(ii, ui, Ui),
-        width: Oi(ii.w, Ui),
-        height: Oi(ii.h, Ui),
-        background: ei
+        ...WZ(ZZ, fZ, QZ),
+        width: JZ(ZZ.w, QZ),
+        height: JZ(ZZ.h, QZ),
+        background: aZ
       }
     }
 
-    function Ti(ii, ui, Ui) {
+    function bZ(ZZ, fZ, QZ) {
       return {
-        left: Oi(ii.x, ui),
-        top: Oi(ii.y, ui),
-        width: Oi(ii.size, ui),
-        height: Oi(ii.size, ui),
-        borderWidth: Oi(ii.border, ui),
-        borderColor: Ui,
-        background: ii.filled ? Ui : void 0
+        left: JZ(ZZ.x, fZ),
+        top: JZ(ZZ.y, fZ),
+        width: JZ(ZZ.size, fZ),
+        height: JZ(ZZ.size, fZ),
+        borderWidth: JZ(ZZ.border, fZ),
+        borderColor: QZ,
+        background: ZZ.filled ? QZ : void 0
       }
     }
-    const qi = {
+    const AZ = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function gi(ii, ui, Ui) {
-      const [ei, Ri] = ii.arm ? qi[ii.arm] : [0, 0], Wi = Math.round(ui * Ui);
+    function WZ(ZZ, fZ, QZ) {
+      const [aZ, sZ] = ZZ.arm ? AZ[ZZ.arm] : [0, 0], GZ = Math.round(fZ * QZ);
       return {
-        left: Oi(ii.x + ei * Wi, Ui),
-        top: Oi(ii.y + Ri * Wi, Ui)
+        left: JZ(ZZ.x + aZ * GZ, QZ),
+        top: JZ(ZZ.y + sZ * GZ, QZ)
       }
     }
 
-    function ri(ii) {
-      return ii.arm ? {
-        "data-arm": ii.arm,
-        "data-x": ii.x,
-        "data-y": ii.y
+    function SZ(ZZ) {
+      return ZZ.arm ? {
+        "data-arm": ZZ.arm,
+        "data-x": ZZ.x,
+        "data-y": ZZ.y
       } : {}
     }
 
-    function ki(ii) {
+    function LZ(ZZ) {
       let {
-        settings: ui,
-        inPreview: Ui,
-        inEditor: ei,
-        pressed: li = !1,
-        spread: Ii,
-        spreadRef: vi
-      } = ii;
-      const Si = (0, Wi.useRef)(null),
+        settings: fZ,
+        inPreview: QZ,
+        inEditor: aZ,
+        pressed: yZ = !1,
+        spread: NZ,
+        spreadRef: gZ
+      } = ZZ;
+      const IZ = (0, GZ.useRef)(null),
         {
-          box: Zi,
-          dpr: Xi
-        } = function(ii) {
-          const [ui, Ui] = (0, Wi.useState)({
+          box: vZ,
+          dpr: uZ
+        } = function(ZZ) {
+          const [fZ, QZ] = (0, GZ.useState)({
             box: {
               left: 0,
               top: 0,
@@ -2223,200 +2223,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, Wi.useLayoutEffect)((() => {
-            const ui = ii.current;
-            if (!ui) return;
-            const ei = () => {
-              const ii = ui.getBoundingClientRect(),
-                ei = window.devicePixelRatio || 1;
-              Ui((ui => ui.dpr === ei && ui.box.left === ii.left && ui.box.top === ii.top && ui.box.width === ii.width && ui.box.height === ii.height ? ui : {
+          return (0, GZ.useLayoutEffect)((() => {
+            const fZ = ZZ.current;
+            if (!fZ) return;
+            const aZ = () => {
+              const ZZ = fZ.getBoundingClientRect(),
+                aZ = window.devicePixelRatio || 1;
+              QZ((fZ => fZ.dpr === aZ && fZ.box.left === ZZ.left && fZ.box.top === ZZ.top && fZ.box.width === ZZ.width && fZ.box.height === ZZ.height ? fZ : {
                 box: {
-                  left: ii.left,
-                  top: ii.top,
-                  width: ii.width,
-                  height: ii.height
+                  left: ZZ.left,
+                  top: ZZ.top,
+                  width: ZZ.width,
+                  height: ZZ.height
                 },
-                dpr: ei
+                dpr: aZ
               }))
             };
-            ei();
-            const Ri = new ResizeObserver(ei);
-            return Ri.observe(ui), window.addEventListener("resize", ei), window.addEventListener("scroll", ei, !0), () => {
-              Ri.disconnect(), window.removeEventListener("resize", ei), window.removeEventListener("scroll", ei, !0)
+            aZ();
+            const sZ = new ResizeObserver(aZ);
+            return sZ.observe(fZ), window.addEventListener("resize", aZ), window.addEventListener("scroll", aZ, !0), () => {
+              sZ.disconnect(), window.removeEventListener("resize", aZ), window.removeEventListener("scroll", aZ, !0)
             }
-          }), [ii]), ui
-        }(Si),
-        Qi = (0, Wi.useRef)(Xi);
-      Qi.current = Xi;
-      const zi = Gi(ui, Xi, li && ui.growOnClick ? Di : 1),
-        Yi = function(ii, ui, Ui) {
-          const ei = Math.round((ii.left + ii.width / 2) * Ui - ui / 2),
-            Ri = Math.round((ii.top + ii.height / 2) * Ui - ui / 2);
+          }), [ZZ]), fZ
+        }(IZ),
+        qZ = (0, GZ.useRef)(uZ);
+      qZ.current = uZ;
+      const zZ = rZ(fZ, uZ, yZ && fZ.growOnClick ? KZ : 1),
+        hZ = function(ZZ, fZ, QZ) {
+          const aZ = Math.round((ZZ.left + ZZ.width / 2) * QZ - fZ / 2),
+            sZ = Math.round((ZZ.top + ZZ.height / 2) * QZ - fZ / 2);
           return {
-            x: ei / Ui - ii.left,
-            y: Ri / Ui - ii.top
+            x: aZ / QZ - ZZ.left,
+            y: sZ / QZ - ZZ.top
           }
-        }(Zi, zi.cell, Xi),
-        di = (0, mi.m)(ui.color),
-        si = (0, mi.m)(ui.outlineColor),
-        Oi = (0, Wi.useRef)(0);
-      (0, Wi.useLayoutEffect)((() => {
-        if (vi) return vi.current = ii => {
-          var ui;
-          Oi.current = ii, null === (ui = Si.current) || void 0 === ui || ui.querySelectorAll("[data-arm]").forEach((ui => {
-            Object.assign(ui.style, gi(function(ii) {
+        }(vZ, zZ.cell, uZ),
+        oZ = (0, pZ.l)(fZ.color),
+        nZ = (0, pZ.l)(fZ.outlineColor),
+        JZ = (0, GZ.useRef)(0);
+      (0, GZ.useLayoutEffect)((() => {
+        if (gZ) return gZ.current = ZZ => {
+          var fZ;
+          JZ.current = ZZ, null === (fZ = IZ.current) || void 0 === fZ || fZ.querySelectorAll("[data-arm]").forEach((fZ => {
+            Object.assign(fZ.style, WZ(function(ZZ) {
               return {
-                x: Number(ii.dataset.x),
-                y: Number(ii.dataset.y),
-                arm: ii.dataset.arm
+                x: Number(ZZ.dataset.x),
+                y: Number(ZZ.dataset.y),
+                arm: ZZ.dataset.arm
               }
-            }(ui), ii, Qi.current))
+            }(fZ), ZZ, qZ.current))
           }))
         }, () => {
-          vi.current = null
+          gZ.current = null
         }
-      }), [vi]);
-      const qi = null !== Ii && void 0 !== Ii ? Ii : Oi.current;
-      return (0, Pi.jsx)("div", {
-        ref: Si,
-        className: Ri()("CrosshairShapes", {
-          CrosshairInPreview: Ui,
-          CrosshairInEditor: ei || Ui,
-          CrosshairSpreads: void 0 !== vi
+      }), [gZ]);
+      const AZ = null !== NZ && void 0 !== NZ ? NZ : JZ.current;
+      return (0, CZ.jsx)("div", {
+        ref: IZ,
+        className: sZ()("CrosshairShapes", {
+          CrosshairInPreview: QZ,
+          CrosshairInEditor: aZ || QZ,
+          CrosshairSpreads: void 0 !== gZ
         }),
-        children: (0, Pi.jsx)("div", {
+        children: (0, CZ.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: Yi.x,
-            top: Yi.y,
-            opacity: ui.opacity / 100
+            left: hZ.x,
+            top: hZ.y,
+            opacity: fZ.opacity / 100
           },
-          children: (0, Pi.jsxs)("div", {
+          children: (0, CZ.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [zi.ringOutline && (0, Pi.jsx)("div", {
+            children: [zZ.ringOutline && (0, CZ.jsx)("div", {
               className: "CrosshairRing",
-              style: Ti(zi.ringOutline, Xi, si)
-            }), zi.outlines.map(((ii, ui) => (0, Pi.jsx)("div", {
+              style: bZ(zZ.ringOutline, uZ, nZ)
+            }), zZ.outlines.map(((ZZ, fZ) => (0, CZ.jsx)("div", {
               className: "CrosshairPart",
-              ...ri(ii),
-              style: ti(ii, qi, Xi, si)
-            }, `o${ui}`))), zi.ring && (0, Pi.jsx)("div", {
+              ...SZ(ZZ),
+              style: cZ(ZZ, AZ, uZ, nZ)
+            }, `o${fZ}`))), zZ.ring && (0, CZ.jsx)("div", {
               className: "CrosshairRing",
-              style: Ti(zi.ring, Xi, di)
-            }), zi.fills.map(((ii, ui) => (0, Pi.jsx)("div", {
+              style: bZ(zZ.ring, uZ, oZ)
+            }), zZ.fills.map(((ZZ, fZ) => (0, CZ.jsx)("div", {
               className: "CrosshairPart",
-              ...ri(ii),
-              style: ti(ii, qi, Xi, di)
-            }, `f${ui}`)))]
+              ...SZ(ZZ),
+              style: cZ(ZZ, AZ, uZ, oZ)
+            }, `f${fZ}`)))]
           })
         })
       })
     }
   },
-  39258: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => vi,
-      e: () => Qi,
-      g: () => Xi
+  39774: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => gZ,
+      g: () => qZ,
+      i: () => uZ
     });
-    var ei = Ui(39244);
-    const Ri = "XH1-",
-      Wi = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      mi = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      li = ["color", "outlineColor"],
-      Gi = 1 + 3 * li.length + mi.length + 1,
-      Ii = Math.ceil(8 * Gi / Math.log2(62)),
-      vi = Ri.length + Ii;
+    var aZ = QZ(39756);
+    const sZ = "XH1-",
+      GZ = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      pZ = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      yZ = ["color", "outlineColor"],
+      rZ = 1 + 3 * yZ.length + pZ.length + 1,
+      NZ = Math.ceil(8 * rZ / Math.log2(62)),
+      gZ = sZ.length + NZ;
 
-    function Si(ii) {
-      let ui = 90;
-      for (const Ui of ii) ui = 31 * ui + Ui & 255;
-      return ui
+    function IZ(ZZ) {
+      let fZ = 90;
+      for (const QZ of ZZ) fZ = 31 * fZ + QZ & 255;
+      return fZ
     }
-    const Pi = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      Di = BigInt(Pi.length);
+    const CZ = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      KZ = BigInt(CZ.length);
 
-    function Zi(ii, ui) {
-      let Ui = 0n;
-      for (const Ri of ii) {
-        const ii = Pi.indexOf(Ri);
-        if (ii < 0) return null;
-        Ui = Ui * Di + BigInt(ii)
+    function vZ(ZZ, fZ) {
+      let QZ = 0n;
+      for (const sZ of ZZ) {
+        const ZZ = CZ.indexOf(sZ);
+        if (ZZ < 0) return null;
+        QZ = QZ * KZ + BigInt(ZZ)
       }
-      if (Ui >> BigInt(8 * ui) !== 0n) return null;
-      const ei = [];
-      for (let Ri = 0; Ri < ui; Ri++) ei.unshift(Number(0xffn & Ui)), Ui >>= 8n;
-      return ei
+      if (QZ >> BigInt(8 * fZ) !== 0n) return null;
+      const aZ = [];
+      for (let sZ = 0; sZ < fZ; sZ++) aZ.unshift(Number(0xffn & QZ)), QZ >>= 8n;
+      return aZ
     }
 
-    function Xi(ii) {
-      let ui = "shapes" === ii.style ? 1 : 0;
-      Wi.forEach(((Ui, ei) => {
-        ii[Ui] && (ui |= 1 << ei + 1)
+    function uZ(ZZ) {
+      let fZ = "shapes" === ZZ.style ? 1 : 0;
+      GZ.forEach(((QZ, aZ) => {
+        ZZ[QZ] && (fZ |= 1 << aZ + 1)
       }));
-      const Ui = [ui];
-      for (const Ri of li) {
-        const ui = (0, ei.i)(Ri, ii[Ri]);
-        Ui.push(ui >> 16 & 255, ui >> 8 & 255, 255 & ui)
+      const QZ = [fZ];
+      for (const sZ of yZ) {
+        const fZ = (0, aZ.i)(sZ, ZZ[sZ]);
+        QZ.push(fZ >> 16 & 255, fZ >> 8 & 255, 255 & fZ)
       }
-      for (const Ri of mi) {
+      for (const sZ of pZ) {
         const {
-          min: ui,
-          step: Wi
-        } = ei.d[Ri];
-        Ui.push(Math.round(((0, ei.i)(Ri, ii[Ri]) - ui) / Wi))
+          min: fZ,
+          step: GZ
+        } = aZ.d[sZ];
+        QZ.push(Math.round(((0, aZ.i)(sZ, ZZ[sZ]) - fZ) / GZ))
       }
-      return Ui.push(Si(Ui)), Ri + function(ii, ui) {
-        let Ui = 0n;
-        for (const Ri of ii) Ui = Ui << 8n | BigInt(Ri);
-        let ei = "";
-        for (let Ri = 0; Ri < ui; Ri++) ei = Pi[Number(Ui % Di)] + ei, Ui /= Di;
-        return ei
-      }(Ui, Ii)
+      return QZ.push(IZ(QZ)), sZ + function(ZZ, fZ) {
+        let QZ = 0n;
+        for (const sZ of ZZ) QZ = QZ << 8n | BigInt(sZ);
+        let aZ = "";
+        for (let sZ = 0; sZ < fZ; sZ++) aZ = CZ[Number(QZ % KZ)] + aZ, QZ /= KZ;
+        return aZ
+      }(QZ, NZ)
     }
 
-    function Qi(ii) {
-      for (const ui of ii.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${Ii}})`, "gi"))) {
-        const ii = zi(Zi(ui[1], Gi));
-        if (ii) return ii
+    function qZ(ZZ) {
+      for (const fZ of ZZ.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${NZ}})`, "gi"))) {
+        const ZZ = zZ(vZ(fZ[1], rZ));
+        if (ZZ) return ZZ
       }
       return null
     }
 
-    function zi(ii) {
-      if (!ii || ii.length !== Gi || Si(ii.slice(0, -1)) !== ii[ii.length - 1]) return null;
-      const ui = ii[0],
-        Ui = {
-          ...ei.g,
-          style: 1 & ui ? "shapes" : "classic"
+    function zZ(ZZ) {
+      if (!ZZ || ZZ.length !== rZ || IZ(ZZ.slice(0, -1)) !== ZZ[ZZ.length - 1]) return null;
+      const fZ = ZZ[0],
+        QZ = {
+          ...aZ.g,
+          style: 1 & fZ ? "shapes" : "classic"
         };
-      Wi.forEach(((ii, ei) => {
-        Ui[ii] = 0 !== (ui & 1 << ei + 1)
+      GZ.forEach(((ZZ, aZ) => {
+        QZ[ZZ] = 0 !== (fZ & 1 << aZ + 1)
       }));
-      let Ri = 1;
-      for (const ei of li) Ui[ei] = ii[Ri] << 16 | ii[Ri + 1] << 8 | ii[Ri + 2], Ri += 3;
-      for (const Wi of mi) {
+      let sZ = 1;
+      for (const aZ of yZ) QZ[aZ] = ZZ[sZ] << 16 | ZZ[sZ + 1] << 8 | ZZ[sZ + 2], sZ += 3;
+      for (const GZ of pZ) {
         const {
-          min: ui,
-          step: mi
-        } = ei.d[Wi];
-        Ui[Wi] = (0, ei.i)(Wi, ui + ii[Ri] * mi), Ri++
+          min: fZ,
+          step: pZ
+        } = aZ.d[GZ];
+        QZ[GZ] = (0, aZ.i)(GZ, fZ + ZZ[sZ] * pZ), sZ++
       }
-      return Ui
+      return QZ
     }
   },
-  39244: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ei,
-      g: () => Ri,
-      i: () => Wi,
-      m: () => Ii,
-      q: () => Gi,
-      s: () => vi,
-      u: () => li,
-      v: () => mi
+  39756: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => aZ,
+      g: () => sZ,
+      i: () => GZ,
+      l: () => NZ,
+      n: () => rZ,
+      r: () => gZ,
+      s: () => yZ,
+      u: () => pZ
     });
-    const ei = {
+    const aZ = {
         opacity: {
           min: 5,
           max: 100,
@@ -2473,7 +2473,7 @@ export const modules = {
           step: 1
         }
       },
-      Ri = Object.freeze({
+      sZ = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -2494,114 +2494,114 @@ export const modules = {
         forGuns: !1
       });
 
-    function Wi(ii, ui) {
-      var Ui;
+    function GZ(ZZ, fZ) {
+      var QZ;
       const {
-        min: Wi,
-        max: mi,
-        step: li
-      } = ei[ii];
-      if (!Number.isFinite(ui)) return Ri[ii];
-      const Gi = (null !== (Ui = String(li).split(".")[1]) && void 0 !== Ui ? Ui : "").length,
-        Ii = Number((Math.round(ui / li) * li).toFixed(Gi));
-      return Math.min(mi, Math.max(Wi, Ii))
+        min: GZ,
+        max: pZ,
+        step: yZ
+      } = aZ[ZZ];
+      if (!Number.isFinite(fZ)) return sZ[ZZ];
+      const rZ = (null !== (QZ = String(yZ).split(".")[1]) && void 0 !== QZ ? QZ : "").length,
+        NZ = Number((Math.round(fZ / yZ) * yZ).toFixed(rZ));
+      return Math.min(pZ, Math.max(GZ, NZ))
     }
 
-    function mi(ii, ui, Ui) {
-      const ei = "number" === typeof Ui ? Wi(ui, Ui) : Ui;
+    function pZ(ZZ, fZ, QZ) {
+      const aZ = "number" === typeof QZ ? GZ(fZ, QZ) : QZ;
       return {
-        ...ii,
-        [ui]: ei
+        ...ZZ,
+        [fZ]: aZ
       }
     }
 
-    function li(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(Ri).every((ei => Ui.includes(ei) || ii[ei] === ui[ei]))
+    function yZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(sZ).every((aZ => QZ.includes(aZ) || ZZ[aZ] === fZ[aZ]))
     }
 
-    function Gi(ii) {
-      return li(ii, Ri)
+    function rZ(ZZ) {
+      return yZ(ZZ, sZ)
     }
 
-    function Ii(ii) {
-      return `#${ii.toString(16).padStart(6,"0")}`
+    function NZ(ZZ) {
+      return `#${ZZ.toString(16).padStart(6,"0")}`
     }
 
-    function vi(ii) {
-      const ui = /^#?([0-9a-f]{6})$/i.exec(ii.trim());
-      return ui ? parseInt(ui[1], 16) : null
+    function gZ(ZZ) {
+      const fZ = /^#?([0-9a-f]{6})$/i.exec(ZZ.trim());
+      return fZ ? parseInt(fZ[1], 16) : null
     }
   },
-  39267: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => vi,
-      f: () => Si,
-      h: () => Pi,
-      k: () => Di
+  39779: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => gZ,
+      g: () => IZ,
+      k: () => CZ,
+      n: () => KZ
     });
-    var ei = Ui(80),
-      Ri = Ui(45),
-      Wi = Ui(39258),
-      mi = Ui(39244);
-    const li = "crosshairCode";
-    let Gi = null;
-    const Ii = new Set;
+    var aZ = QZ(74),
+      sZ = QZ(34),
+      GZ = QZ(39774),
+      pZ = QZ(39756);
+    const yZ = "crosshairCode";
+    let rZ = null;
+    const NZ = new Set;
 
-    function vi() {
-      if (null === Gi) {
-        var ii;
-        const ui = Ri.i.getItem(li);
-        Gi = null !== (ii = "string" === typeof ui ? (0, Wi.e)(ui) : null) && void 0 !== ii ? ii : mi.g
+    function gZ() {
+      if (null === rZ) {
+        var ZZ;
+        const fZ = sZ.j.getItem(yZ);
+        rZ = null !== (ZZ = "string" === typeof fZ ? (0, GZ.g)(fZ) : null) && void 0 !== ZZ ? ZZ : pZ.g
       }
-      return Gi
+      return rZ
     }
 
-    function Si(ii) {
-      Gi = ii, (0, mi.q)(ii) ? Ri.i.removeItem(li) : Ri.i.setItem(li, (0, Wi.g)(ii));
-      for (const ui of Ii) ui()
+    function IZ(ZZ) {
+      rZ = ZZ, (0, pZ.n)(ZZ) ? sZ.j.removeItem(yZ) : sZ.j.setItem(yZ, (0, GZ.i)(ZZ));
+      for (const fZ of NZ) fZ()
     }
 
-    function Pi(ii) {
-      return Ii.add(ii), () => {
-        Ii.delete(ii)
+    function CZ(ZZ) {
+      return NZ.add(ZZ), () => {
+        NZ.delete(ZZ)
       }
     }
 
-    function Di() {
-      const [ii, ui] = (0, ei.useState)(vi);
-      return (0, ei.useEffect)((() => {
-        const ii = () => {
-          ui(vi())
+    function KZ() {
+      const [ZZ, fZ] = (0, aZ.useState)(gZ);
+      return (0, aZ.useEffect)((() => {
+        const ZZ = () => {
+          fZ(gZ())
         };
-        return ii(), Pi(ii)
-      }), []), ii
+        return ZZ(), CZ(ZZ)
+      }), []), ZZ
     }
   },
-  39201: (ii, ui, Ui) => {
-    function ei(ii, ui) {
-      return ui || "hotbar" !== ii
+  39716: (ZZ, fZ, QZ) => {
+    function aZ(ZZ, fZ) {
+      return fZ || "hotbar" !== ZZ
     }
 
-    function Ri(ii, ui) {
-      const Ui = ii.hudInfoPosition;
-      return null !== Ui && ei(Ui, ui) ? Ui : "bottomLeft"
+    function sZ(ZZ, fZ) {
+      const QZ = ZZ.hudInfoPosition;
+      return null !== QZ && aZ(QZ, fZ) ? QZ : "bottomLeft"
     }
-    Ui.d(ui, {
-      b: () => ei,
-      c: () => Ri
+    QZ.d(fZ, {
+      d: () => aZ,
+      f: () => sZ
     })
   },
-  39089: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => mi,
-      f: () => li,
-      h: () => Wi,
-      l: () => Gi
+  39617: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => pZ,
+      e: () => yZ,
+      f: () => GZ,
+      j: () => rZ
     });
-    var ei = Ui(80),
-      Ri = Ui(96);
-    const Wi = (0, ei.createContext)({
+    var aZ = QZ(74),
+      sZ = QZ(92);
+    const GZ = (0, aZ.createContext)({
         page: null,
         tabs: null,
         body: {
@@ -2609,420 +2609,420 @@ export const modules = {
         },
         pageTabs: !1
       }),
-      mi = (0, ei.createContext)((() => {
+      pZ = (0, aZ.createContext)((() => {
         console.warn("useMenuBarHidden outside EverythingMenu")
       }));
 
-    function li(ii) {
+    function yZ(ZZ) {
       let {
-        children: ui
-      } = ii;
-      const Ui = (0, ei.useContext)(Wi).page;
-      return null === Ui ? null : (0, Ri.createPortal)(ui, Ui)
+        children: fZ
+      } = ZZ;
+      const QZ = (0, aZ.useContext)(GZ).page;
+      return null === QZ ? null : (0, sZ.createPortal)(fZ, QZ)
     }
 
-    function Gi(ii) {
-      const ui = (0, ei.useContext)(mi);
-      (0, ei.useLayoutEffect)((() => {
-        if (ii) return ui((ii => ii + 1)), () => {
-          ui((ii => ii - 1))
+    function rZ(ZZ) {
+      const fZ = (0, aZ.useContext)(pZ);
+      (0, aZ.useLayoutEffect)((() => {
+        if (ZZ) return fZ((ZZ => ZZ + 1)), () => {
+          fZ((ZZ => ZZ - 1))
         }
-      }), [ii, ui])
+      }), [ZZ, fZ])
     }
   },
-  39107: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Wi
+  39633: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => GZ
     });
-    var ei = Ui(1845),
-      Ri = Ui(1366);
+    var aZ = QZ(1829),
+      sZ = QZ(1395);
 
-    function Wi(ii) {
+    function GZ(ZZ) {
       let {
-        icon: ui
-      } = ii;
-      return "string" === typeof ui ? (0, Ri.jsx)(ei.e, {
-        name: ui
-      }) : (0, Ri.jsx)(ui, {})
+        icon: fZ
+      } = ZZ;
+      return "string" === typeof fZ ? (0, sZ.jsx)(aZ.d, {
+        name: fZ
+      }) : (0, sZ.jsx)(fZ, {})
     }
   },
-  10719: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Wi,
-      f: () => Si
+  10958: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => GZ,
+      h: () => IZ
     });
-    var ei = Ui(80);
-    const Ri = "data-tab-swipe-ignore",
-      Wi = {
-        [Ri]: ""
+    var aZ = QZ(74);
+    const sZ = "data-tab-swipe-ignore",
+      GZ = {
+        [sZ]: ""
       },
-      mi = 60,
-      li = 2.5,
-      Gi = 700,
-      Ii = 24,
-      vi = `input, textarea, select, [contenteditable], [${Ri}]`;
+      pZ = 60,
+      yZ = 2.5,
+      rZ = 700,
+      NZ = 24,
+      gZ = `input, textarea, select, [contenteditable], [${sZ}]`;
 
-    function Si(ii, ui, Ui) {
-      const Ri = (0, ei.useRef)(Ui);
-      Ri.current = Ui, (0, ei.useEffect)((() => {
-        const Ui = ii.current;
-        if (!ui || null === Ui) return;
-        let ei = null;
-        const Wi = ii => {
-            ei = null;
-            const ui = ii.touches[0];
-            1 !== ii.touches.length || !(ii.target instanceof Element) || ui.clientX < Ii || ui.clientX > window.innerWidth - Ii || null !== ii.target.closest(vi) || (ei = {
-              x: ui.clientX,
-              y: ui.clientY,
-              time: ii.timeStamp,
-              target: ii.target
+    function IZ(ZZ, fZ, QZ) {
+      const sZ = (0, aZ.useRef)(QZ);
+      sZ.current = QZ, (0, aZ.useEffect)((() => {
+        const QZ = ZZ.current;
+        if (!fZ || null === QZ) return;
+        let aZ = null;
+        const GZ = ZZ => {
+            aZ = null;
+            const fZ = ZZ.touches[0];
+            1 !== ZZ.touches.length || !(ZZ.target instanceof Element) || fZ.clientX < NZ || fZ.clientX > window.innerWidth - NZ || null !== ZZ.target.closest(gZ) || (aZ = {
+              x: fZ.clientX,
+              y: fZ.clientY,
+              time: ZZ.timeStamp,
+              target: ZZ.target
             })
           },
-          Si = ii => {
-            const ui = ei;
-            if (ei = null, null === ui || ii.touches.length > 0 || ii.timeStamp - ui.time > Gi) return;
-            const Wi = ii.changedTouches[0],
-              Ii = Wi.clientX - ui.x,
-              vi = Wi.clientY - ui.y;
-            Math.abs(Ii) >= mi && Math.abs(Ii) >= li * Math.abs(vi) && ! function(ii, ui) {
-              for (let Ui = ii; null !== Ui && Ui !== ui; Ui = Ui.parentElement)
-                if (Ui.scrollWidth > Ui.clientWidth + 1) {
-                  const ii = getComputedStyle(Ui).overflowX;
-                  if ("auto" === ii || "scroll" === ii) return !0
+          IZ = ZZ => {
+            const fZ = aZ;
+            if (aZ = null, null === fZ || ZZ.touches.length > 0 || ZZ.timeStamp - fZ.time > rZ) return;
+            const GZ = ZZ.changedTouches[0],
+              NZ = GZ.clientX - fZ.x,
+              gZ = GZ.clientY - fZ.y;
+            Math.abs(NZ) >= pZ && Math.abs(NZ) >= yZ * Math.abs(gZ) && ! function(ZZ, fZ) {
+              for (let QZ = ZZ; null !== QZ && QZ !== fZ; QZ = QZ.parentElement)
+                if (QZ.scrollWidth > QZ.clientWidth + 1) {
+                  const ZZ = getComputedStyle(QZ).overflowX;
+                  if ("auto" === ZZ || "scroll" === ZZ) return !0
                 } return !1
-            }(ui.target, Ui) && Ri.current(Ii < 0 ? 1 : -1)
+            }(fZ.target, QZ) && sZ.current(NZ < 0 ? 1 : -1)
           },
-          Pi = () => {
-            ei = null
+          CZ = () => {
+            aZ = null
           };
-        return Ui.addEventListener("touchstart", Wi, {
+        return QZ.addEventListener("touchstart", GZ, {
           passive: !0
-        }), Ui.addEventListener("touchend", Si, {
+        }), QZ.addEventListener("touchend", IZ, {
           passive: !0
-        }), Ui.addEventListener("touchcancel", Pi, {
+        }), QZ.addEventListener("touchcancel", CZ, {
           passive: !0
         }), () => {
-          Ui.removeEventListener("touchstart", Wi), Ui.removeEventListener("touchend", Si), Ui.removeEventListener("touchcancel", Pi)
+          QZ.removeEventListener("touchstart", GZ), QZ.removeEventListener("touchend", IZ), QZ.removeEventListener("touchcancel", CZ)
         }
-      }), [ii, ui])
+      }), [ZZ, fZ])
     }
   },
-  39190: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Ri,
-      g: () => ei
+  39703: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => sZ,
+      e: () => aZ
     });
-    const ei = "image/jpeg",
-      Ri = "jpg"
+    const aZ = "image/jpeg",
+      sZ = "jpg"
   },
-  39196: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Gi,
-      e: () => Ii,
-      h: () => vi
+  39711: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => rZ,
+      f: () => NZ,
+      i: () => gZ
     });
-    var ei = Ui(2319),
-      Ri = Ui(6521),
-      Wi = Ui(121),
-      mi = Ui(2373),
-      li = Ui(39190);
+    var aZ = QZ(2282),
+      sZ = QZ(6634),
+      GZ = QZ(116),
+      pZ = QZ(2341),
+      yZ = QZ(39703);
 
-    function Gi() {
-      return !(0, Wi.isMobileApp)() || ei.appBridge.supports("photos")
+    function rZ() {
+      return !(0, GZ.isMobileApp)() || aZ.appBridge.supports("photos")
     }
-    async function Ii(ii) {
-      var ui, Ui;
-      if ((0, Wi.isMobileApp)()) {
+    async function NZ(ZZ) {
+      var fZ, QZ;
+      if ((0, GZ.isMobileApp)()) {
         const {
-          saved: ui
-        } = await ei.appBridge.request("photos.save", {
-          data: await (0, Ri.f)(ii),
-          mimeType: li.g
+          saved: fZ
+        } = await aZ.appBridge.request("photos.save", {
+          data: await (0, sZ.e)(ZZ),
+          mimeType: yZ.e
         });
-        return ui ? "saved" : "denied"
+        return fZ ? "saved" : "denied"
       }
-      return (0, Wi.isIOS)() && null !== (ui = (Ui = navigator).canShare) && void 0 !== ui && ui.call(Ui, {
-        files: [ii]
-      }) ? vi(ii) : ((0, mi.c)(ii, ii.name), "saved")
+      return (0, GZ.isIOS)() && null !== (fZ = (QZ = navigator).canShare) && void 0 !== fZ && fZ.call(QZ, {
+        files: [ZZ]
+      }) ? gZ(ZZ) : ((0, pZ.c)(ZZ, ZZ.name), "saved")
     }
-    async function vi(ii) {
+    async function gZ(ZZ) {
       try {
         return await navigator.share({
-          files: [ii]
+          files: [ZZ]
         }), "shared"
-      } catch (ui) {
-        if (ui instanceof DOMException && "AbortError" === ui.name) return "YU";
-        if (ui instanceof DOMException && "NotAllowedError" === ui.name) return "needsTap";
-        throw ui
+      } catch (fZ) {
+        if (fZ instanceof DOMException && "AbortError" === fZ.name) return "GZ";
+        if (fZ instanceof DOMException && "NotAllowedError" === fZ.name) return "needsTap";
+        throw fZ
       }
     }
   },
-  39186: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Zi,
-      e: () => Xi,
-      h: () => Qi,
-      l: () => zi
+  39701: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => vZ,
+      e: () => uZ,
+      h: () => qZ,
+      i: () => zZ
     });
-    var ei = Ui(22),
-      Ri = Ui(39134),
-      Wi = Ui(2190),
-      mi = Ui(13329);
-    const li = 64,
-      Gi = 8;
-    async function Ii(ii) {
+    var aZ = QZ(20),
+      sZ = QZ(39653),
+      GZ = QZ(2126),
+      pZ = QZ(13466);
+    const yZ = 64,
+      rZ = 8;
+    async function NZ(ZZ) {
       try {
-        const ui = await createImageBitmap(ii, {
-          resizeWidth: li,
-          resizeHeight: li,
+        const fZ = await createImageBitmap(ZZ, {
+          resizeWidth: yZ,
+          resizeHeight: yZ,
           resizeQuality: "high"
         });
         try {
-          const ii = document.createElement("canvas");
-          ii.width = li, ii.height = li;
-          const Ui = ii.getContext("2d", {
+          const ZZ = document.createElement("canvas");
+          ZZ.width = yZ, ZZ.height = yZ;
+          const QZ = ZZ.getContext("2d", {
             willReadFrequently: !0
           });
-          return Ui.drawImage(ui, 0, 0, li, li),
-            function(ii) {
-              for (let ui = 0; ui < ii.length; ui += 4)
-                if (ii[ui] > Gi || ii[ui + 1] > Gi || ii[ui + 2] > Gi) return !1;
+          return QZ.drawImage(fZ, 0, 0, yZ, yZ),
+            function(ZZ) {
+              for (let fZ = 0; fZ < ZZ.length; fZ += 4)
+                if (ZZ[fZ] > rZ || ZZ[fZ + 1] > rZ || ZZ[fZ + 2] > rZ) return !1;
               return !0
-            }(Ui.getImageData(0, 0, li, li).data)
+            }(QZ.getImageData(0, 0, yZ, yZ).data)
         } finally {
-          ui.close()
+          fZ.close()
         }
-      } catch (ui) {
-        return console.warn("Screenshot mode: couldn't check whether a photo is blank", ui), !1
+      } catch (fZ) {
+        return console.warn("Screenshot mode: couldn't check whether a photo is blank", fZ), !1
       }
     }
-    var vi = Ui(39190);
-    const Si = 8294400,
-      Pi = .92,
-      Di = 3;
-    class Zi extends Error {
-      constructor(ii) {
-        super(`The photo came out blank ${ii} times`), this.name = "BlankPhotoError"
+    var gZ = QZ(39703);
+    const IZ = 8294400,
+      CZ = .92,
+      KZ = 3;
+    class vZ extends Error {
+      constructor(ZZ) {
+        super(`The photo came out blank ${ZZ} times`), this.name = "BlankPhotoError"
       }
     }
 
-    function Xi() {
-      (0, Wi.e)(), ei.c.set({
+    function uZ() {
+      (0, GZ.g)(), aZ.e.set({
         screenshotMode: !0
       })
     }
 
-    function Qi() {
-      ei.c.set({
+    function qZ() {
+      aZ.e.set({
         screenshotMode: !1
       })
     }
-    async function zi() {
-      const ii = performance.now(),
-        ui = await async function(ii, ui) {
-          let Ui = 0;
-          for (; Ui < Di;) {
-            let Ri;
+    async function zZ() {
+      const ZZ = performance.now(),
+        fZ = await async function(ZZ, fZ) {
+          let QZ = 0;
+          for (; QZ < KZ;) {
+            let sZ;
             try {
-              Ri = await ii()
-            } catch (ei) {
-              if (0 === Ui) throw ei;
+              sZ = await ZZ()
+            } catch (aZ) {
+              if (0 === QZ) throw aZ;
               return {
                 outcome: "failed",
-                error: ei,
-                blanks: Ui
+                error: aZ,
+                blanks: QZ
               }
             }
-            if (!await ui(Ri)) return {
+            if (!await fZ(sZ)) return {
               outcome: "saved",
-              blob: Ri,
-              blanks: Ui
+              blob: sZ,
+              blanks: QZ
             };
-            Ui++
+            QZ++
           }
           return {
             outcome: "refused",
-            blanks: Ui
+            blanks: QZ
           }
         }((async () => {
           const {
-            width: ii,
-            height: ui,
-            scale: Ui
-          } = function(ii, ui, Ui) {
-            const ei = Math.max(1, ii),
-              Ri = Math.max(1, ui),
-              Wi = Math.min(Math.max(1, Ui), Math.sqrt(Si / (ei * Ri)));
+            width: ZZ,
+            height: fZ,
+            scale: QZ
+          } = function(ZZ, fZ, QZ) {
+            const aZ = Math.max(1, ZZ),
+              sZ = Math.max(1, fZ),
+              GZ = Math.min(Math.max(1, QZ), Math.sqrt(IZ / (aZ * sZ)));
             return {
-              width: Math.round(ei * Wi),
-              height: Math.round(Ri * Wi),
-              scale: Wi
+              width: Math.round(aZ * GZ),
+              height: Math.round(sZ * GZ),
+              scale: GZ
             }
           }(window.innerWidth, window.innerHeight, window.devicePixelRatio);
-          return (await Ri.devTools.capturePhoto(ii, ui, {
-            scale: Ui,
-            type: vi.g,
-            quality: Pi
+          return (await sZ.devTools.capturePhoto(ZZ, fZ, {
+            scale: QZ,
+            type: gZ.e,
+            quality: CZ
           })).blob
-        }), Ii);
-      if (ui.blanks > 0) {
-        const ei = (0, mi.d)();
-        Ui.e(353).then((() => Ui(44543))).then((Ui => {
+        }), NZ);
+      if (fZ.blanks > 0) {
+        const aZ = (0, pZ.b)();
+        QZ.e(352).then((() => QZ(45128))).then((QZ => {
           let {
-            reportBlankPhoto: Ri
-          } = Ui;
-          Ri(ui.blanks, ui.outcome, ii, ei)
-        })).catch((ii => {
-          console.warn("Screenshot mode: couldn't report a blank photo", ii)
+            reportBlankPhoto: sZ
+          } = QZ;
+          sZ(fZ.blanks, fZ.outcome, ZZ, aZ)
+        })).catch((ZZ => {
+          console.warn("Screenshot mode: couldn't report a blank photo", ZZ)
         }))
       }
-      switch (ui.outcome) {
+      switch (fZ.outcome) {
         case "saved":
-          return new File([ui.blob], function(ii) {
-            const ui = ii => String(ii).padStart(2, "0"),
-              Ui = `${ii.getFullYear()}${ui(ii.getMonth()+1)}${ui(ii.getDate())}`,
-              ei = `${ui(ii.getHours())}${ui(ii.getMinutes())}${ui(ii.getSeconds())}`;
-            return `bloxd-${Ui}-${ei}.${vi.e}`
+          return new File([fZ.blob], function(ZZ) {
+            const fZ = ZZ => String(ZZ).padStart(2, "0"),
+              QZ = `${ZZ.getFullYear()}${fZ(ZZ.getMonth()+1)}${fZ(ZZ.getDate())}`,
+              aZ = `${fZ(ZZ.getHours())}${fZ(ZZ.getMinutes())}${fZ(ZZ.getSeconds())}`;
+            return `bloxd-${QZ}-${aZ}.${gZ.c}`
           }(new Date), {
-            type: vi.g
+            type: gZ.e
           });
         case "refused":
-          throw new Zi(ui.blanks);
+          throw new vZ(fZ.blanks);
         case "failed":
-          throw ui.error
+          throw fZ.error
       }
     }
   },
-  39322: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => li,
-      i: () => Wi,
-      l: () => Ri,
-      n: () => Gi,
-      o: () => mi
+  39829: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => yZ,
+      f: () => GZ,
+      i: () => sZ,
+      j: () => rZ,
+      m: () => pZ
     });
-    var ei = Ui(458);
+    var aZ = QZ(472);
 
-    function Ri(ii, ui) {
-      return !(0, ei.C)(ui) && !(0, ei.C)(ii) && ui in ii
+    function sZ(ZZ, fZ) {
+      return !(0, aZ.I)(fZ) && !(0, aZ.I)(ZZ) && fZ in ZZ
     }
 
-    function Wi(ii, ui, Ui) {
-      var Ri, Wi;
-      return (isNaN(Ui) || (0, ei.C)(ui.currency) || !(0, ei.C)(ii) && ui.currency in ii && Ui <= ii[ui.currency].amount) && (null === (Ri = ui.canBuy) || void 0 === Ri || Ri) && !(null !== (Wi = ui.hidden) && void 0 !== Wi && Wi)
+    function GZ(ZZ, fZ, QZ) {
+      var sZ, GZ;
+      return (isNaN(QZ) || (0, aZ.I)(fZ.currency) || !(0, aZ.I)(ZZ) && fZ.currency in ZZ && QZ <= ZZ[fZ.currency].amount) && (null === (sZ = fZ.canBuy) || void 0 === sZ || sZ) && !(null !== (GZ = fZ.hidden) && void 0 !== GZ && GZ)
     }
 
-    function mi(ii) {
-      return ii ? Object.keys(ii).sort(((ui, Ui) => {
-        var ei, Ri, Wi, mi;
-        const li = (null !== (ei = null === (Ri = ii[Ui]) || void 0 === Ri ? void 0 : Ri.sortPriority) && void 0 !== ei ? ei : 0) - (null !== (Wi = null === (mi = ii[ui]) || void 0 === mi ? void 0 : mi.sortPriority) && void 0 !== Wi ? Wi : 0);
-        return 0 !== li ? li : ui.localeCompare(Ui)
+    function pZ(ZZ) {
+      return ZZ ? Object.keys(ZZ).sort(((fZ, QZ) => {
+        var aZ, sZ, GZ, pZ;
+        const yZ = (null !== (aZ = null === (sZ = ZZ[QZ]) || void 0 === sZ ? void 0 : sZ.sortPriority) && void 0 !== aZ ? aZ : 0) - (null !== (GZ = null === (pZ = ZZ[fZ]) || void 0 === pZ ? void 0 : pZ.sortPriority) && void 0 !== GZ ? GZ : 0);
+        return 0 !== yZ ? yZ : fZ.localeCompare(QZ)
       })) : []
     }
-    const li = 3e3,
-      Gi = "openShopOnCategory"
+    const yZ = 3e3,
+      rZ = "openShopOnCategory"
   },
-  39181: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Si,
-      g: () => Pi,
-      i: () => vi,
-      l: () => Zi
+  39699: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => IZ,
+      e: () => CZ,
+      h: () => gZ,
+      j: () => vZ
     });
-    var ei = Ui(80),
-      Ri = Ui(5934),
-      Wi = Ui(22),
-      mi = Ui(2616),
-      li = Ui(1755),
-      Gi = Ui(1796),
-      Ii = Ui(1928);
+    var aZ = QZ(74),
+      sZ = QZ(6058),
+      GZ = QZ(20),
+      pZ = QZ(2637),
+      yZ = QZ(1743),
+      rZ = QZ(1768),
+      NZ = QZ(1900);
 
-    function vi() {
-      const [ii, ui] = (0, ei.useState)(li.v);
-      return (0, ei.useEffect)((() => {
-        const ii = () => {
-          ui((0, li.v)())
+    function gZ() {
+      const [ZZ, fZ] = (0, aZ.useState)(yZ.w);
+      return (0, aZ.useEffect)((() => {
+        const ZZ = () => {
+          fZ((0, yZ.w)())
         };
-        return ii(), (0, Gi.g)(ii)
-      }), []), ii
+        return ZZ(), (0, rZ.f)(ZZ)
+      }), []), ZZ
     }
 
-    function Si() {
-      return null === (0, li.v)() && Wi.c.get("clientEscMenuOptions").showChat
+    function IZ() {
+      return null === (0, yZ.w)() && GZ.e.get("clientEscMenuOptions").showChat
     }
 
-    function Pi() {
-      return (0, Wi.j)(["clientEscMenuOptions"]), vi(), Si()
+    function CZ() {
+      return (0, GZ.p)(["clientEscMenuOptions"]), gZ(), IZ()
     }
 
-    function Di(ii) {
-      mi.gameBridge.send("setServerCookie", {
-        key: Ri.e,
-        value: String(ii)
+    function KZ(ZZ) {
+      pZ.gameBridge.send("setServerCookie", {
+        key: sZ.c,
+        value: String(ZZ)
       })
     }
 
-    function Zi() {
-      const ii = !Pi();
-      (0, ei.useEffect)((() => {
-        Di(ii)
-      }), [ii]), (0, Ii.h)("gameConnectionResumed", (() => {
-        Di(ii)
+    function vZ() {
+      const ZZ = !CZ();
+      (0, aZ.useEffect)((() => {
+        KZ(ZZ)
+      }), [ZZ]), (0, NZ.i)("gameConnectionResumed", (() => {
+        KZ(ZZ)
       }))
     }
   },
-  39503: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Gi,
-      f: () => li
+  40012: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => rZ,
+      f: () => yZ
     });
-    var ei = Ui(80),
-      Ri = Ui(7877),
-      Wi = Ui(121),
-      mi = Ui(2659);
+    var aZ = QZ(74),
+      sZ = QZ(8123),
+      GZ = QZ(116),
+      pZ = QZ(2696);
 
-    function li(ii, ui, Ui, mi) {
-      (0, ei.useEffect)((() => {
-        var ei;
-        const li = (0, Ri.b)();
-        if (!ui || null === li || (0, Wi.isMobileApp)()) return;
-        const Gi = null === (ei = ii.current) || void 0 === ei ? void 0 : ei.querySelector(Ui);
-        return Gi ? li(Gi, mi) : void 0
-      }), [ii, ui, Ui, mi])
+    function yZ(ZZ, fZ, QZ, pZ) {
+      (0, aZ.useEffect)((() => {
+        var aZ;
+        const yZ = (0, sZ.b)();
+        if (!fZ || null === yZ || (0, GZ.isMobileApp)()) return;
+        const rZ = null === (aZ = ZZ.current) || void 0 === aZ ? void 0 : aZ.querySelector(QZ);
+        return rZ ? yZ(rZ, pZ) : void 0
+      }), [ZZ, fZ, QZ, pZ])
     }
 
-    function Gi(ii) {
-      const ui = (0, ei.useRef)(null);
-      return li(ui, ii, ".InvenBody", (0, mi.i)("inventory", (ii => null !== ii.chest)) ? "chest" : "inventory"), ui
+    function rZ(ZZ) {
+      const fZ = (0, aZ.useRef)(null);
+      return yZ(fZ, ZZ, ".InvenBody", (0, pZ.f)("inventory", (ZZ => null !== ZZ.chest)) ? "chest" : "inventory"), fZ
     }
   },
-  13130: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Ri,
-      e: () => ei
+  13274: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => sZ,
+      h: () => aZ
     });
-    const ei = "controllerOpenKeyboard",
-      Ri = "controllerKeyboardVisible"
+    const aZ = "controllerOpenKeyboard",
+      sZ = "controllerKeyboardVisible"
   },
-  13265: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => zi,
-      e: () => Oi,
-      i: () => si,
-      l: () => di,
-      m: () => ti,
-      n: () => Ti
+  13411: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => zZ,
+      f: () => JZ,
+      j: () => nZ,
+      l: () => oZ,
+      n: () => cZ,
+      r: () => bZ
     });
-    var ei = Ui(171),
-      Ri = Ui(80),
-      Wi = Ui(1928),
-      mi = Ui(1470),
-      li = Ui(31),
-      Gi = Ui(45),
-      Ii = Ui(13258);
-    const vi = "quickChatPhrases",
-      Si = "quickChatCustomPhrasesChanged",
-      Pi = {
+    var aZ = QZ(167),
+      sZ = QZ(74),
+      GZ = QZ(1900),
+      pZ = QZ(1509),
+      yZ = QZ(23),
+      rZ = QZ(34),
+      NZ = QZ(13408);
+    const gZ = "quickChatPhrases",
+      IZ = "quickChatCustomPhrasesChanged",
+      CZ = {
         "quickChat:gg": "gg",
         "quickChat:hi": "hi",
         "quickChat:thanks": "thanks",
@@ -3032,148 +3032,148 @@ export const modules = {
         "quickChat:no": "no",
         "quickChat:help": "help"
       },
-      Di = ii => {
-        if ("string" !== typeof ii) return null;
-        const ui = ii.trim().slice(0, ei.Pc).trim();
-        return "" === ui || ui.startsWith("/") ? null : ui
+      KZ = ZZ => {
+        if ("string" !== typeof ZZ) return null;
+        const fZ = ZZ.trim().slice(0, aZ.Jc).trim();
+        return "" === fZ || fZ.startsWith("/") ? null : fZ
       },
-      Zi = ii => {
-        const ui = {};
-        if (!Array.isArray(ii)) return ui;
-        for (const Ui of ii) {
-          if (!Array.isArray(Ui)) continue;
-          const ii = Ii.g.find((ii => Pi[ii] === Ui[0])),
-            ei = Di(Ui[1]);
-          void 0 !== ii && null !== ei && (ui[ii] = ei)
+      vZ = ZZ => {
+        const fZ = {};
+        if (!Array.isArray(ZZ)) return fZ;
+        for (const QZ of ZZ) {
+          if (!Array.isArray(QZ)) continue;
+          const ZZ = NZ.g.find((ZZ => CZ[ZZ] === QZ[0])),
+            aZ = KZ(QZ[1]);
+          void 0 !== ZZ && null !== aZ && (fZ[ZZ] = aZ)
         }
-        return ui
+        return fZ
       };
-    let Xi = Zi(Gi.i.getItem(vi));
-    const Qi = () => {
-      Xi = Zi(Gi.i.getItem(vi))
+    let uZ = vZ(rZ.j.getItem(gZ));
+    const qZ = () => {
+      uZ = vZ(rZ.j.getItem(gZ))
     };
-    "undefined" !== typeof window && window.addEventListener("storage", (ii => {
-      ii.key !== Gi.i.userKeyToStorageKey(vi) && null !== ii.key || (Qi(), li.h.dS(Si, Xi))
+    "undefined" !== typeof window && window.addEventListener("storage", (ZZ => {
+      ZZ.key !== rZ.j.userKeyToStorageKey(gZ) && null !== ZZ.key || (qZ(), yZ.l.jI(IZ, uZ))
     }));
-    const zi = () => Xi,
-      Yi = ii => {
-        Xi = ii;
-        const ui = (ii => Ii.g.flatMap((ui => {
-          const Ui = ii[ui];
-          return void 0 === Ui ? [] : [
-            [Pi[ui], Ui]
+    const zZ = () => uZ,
+      hZ = ZZ => {
+        uZ = ZZ;
+        const fZ = (ZZ => NZ.g.flatMap((fZ => {
+          const QZ = ZZ[fZ];
+          return void 0 === QZ ? [] : [
+            [CZ[fZ], QZ]
           ]
-        })))(ii);
-        0 === ui.length ? Gi.i.removeItem(vi) : Gi.i.setItem(vi, ui), li.h.dS(Si, ii)
+        })))(ZZ);
+        0 === fZ.length ? rZ.j.removeItem(gZ) : rZ.j.setItem(gZ, fZ), yZ.l.jI(IZ, ZZ)
       },
-      di = (ii, ui, Ui) => {
-        const ei = Di(ui),
-          Ri = {
-            ...Xi
+      oZ = (ZZ, fZ, QZ) => {
+        const aZ = KZ(fZ),
+          sZ = {
+            ...uZ
           };
-        null === ei || ei === Ui ? delete Ri[ii] : Ri[ii] = ei, Ri[ii] !== Xi[ii] && Yi(Ri)
+        null === aZ || aZ === QZ ? delete sZ[ZZ] : sZ[ZZ] = aZ, sZ[ZZ] !== uZ[ZZ] && hZ(sZ)
       },
-      si = ii => {
-        if (void 0 !== Xi[ii]) {
-          const ui = {
-            ...Xi
+      nZ = ZZ => {
+        if (void 0 !== uZ[ZZ]) {
+          const fZ = {
+            ...uZ
           };
-          delete ui[ii], Yi(ui)
+          delete fZ[ZZ], hZ(fZ)
         }
       },
-      Oi = () => {
-        Object.keys(Xi).length > 0 && Yi({})
+      JZ = () => {
+        Object.keys(uZ).length > 0 && hZ({})
       },
-      ti = () => (0, Wi.i)(Si, Xi),
-      Ti = () => {
+      cZ = () => (0, GZ.k)(IZ, uZ),
+      bZ = () => {
         const {
-          t: ii
-        } = (0, mi.H)(), ui = ti();
-        return (0, Ri.useMemo)((() => Ii.g.map((Ui => {
-          var ei;
-          return null !== (ei = ui[Ui]) && void 0 !== ei ? ei : ii(Ui)
-        }))), [ii, ui])
+          t: ZZ
+        } = (0, pZ.J)(), fZ = cZ();
+        return (0, sZ.useMemo)((() => NZ.g.map((QZ => {
+          var aZ;
+          return null !== (aZ = fZ[QZ]) && void 0 !== aZ ? aZ : ZZ(QZ)
+        }))), [ZZ, fZ])
       }
   },
-  13258: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Wi,
-      g: () => ei,
-      j: () => Ri
+  13408: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => GZ,
+      g: () => aZ,
+      i: () => sZ
     });
-    const ei = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
-    const Ri = new class {
+    const aZ = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
+    const sZ = new class {
         constructor() {
           this.lastSendMs = -1 / 0
         }
-        claim(ii) {
-          return !(ii - this.lastSendMs < 2e3) && (this.lastSendMs = ii, !0)
+        claim(ZZ) {
+          return !(ZZ - this.lastSendMs < 2e3) && (this.lastSendMs = ZZ, !0)
         }
         nextClaimMs() {
           return this.lastSendMs + 2e3
         }
       },
-      Wi = (ii, ui, Ui) => {
-        if (!ii.startsWith("/")) return [];
-        const ei = [];
-        for (let Ri = ui.length - 1; Ri >= 0 && ei.length < Ui; Ri--) {
-          const Ui = ui[Ri].trim();
-          Ui.startsWith(ii) && Ui !== ii && !ei.includes(Ui) && ei.push(Ui)
+      GZ = (ZZ, fZ, QZ) => {
+        if (!ZZ.startsWith("/")) return [];
+        const aZ = [];
+        for (let sZ = fZ.length - 1; sZ >= 0 && aZ.length < QZ; sZ--) {
+          const QZ = fZ[sZ].trim();
+          QZ.startsWith(ZZ) && QZ !== ZZ && !aZ.includes(QZ) && aZ.push(QZ)
         }
-        return ei
+        return aZ
       }
   },
-  13363: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Gi
+  13498: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => rZ
     });
-    var ei = Ui(22),
-      Ri = Ui(3043),
-      Wi = Ui(1803),
-      mi = Ui(1859),
-      li = Ui(6975);
-    const Gi = async () => {
-      if ((0, mi.l)()) {
-        if (!0 !== await Wi.NotificationProvider.showPromptPopup({
+    var aZ = QZ(20),
+      sZ = QZ(3058),
+      GZ = QZ(1782),
+      pZ = QZ(1845),
+      yZ = QZ(7125);
+    const rZ = async () => {
+      if ((0, pZ.k)()) {
+        if (!0 !== await GZ.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             tone: "destructive"
-          }).getResult() || "inGame" !== ei.c.get("gameState")) return
+          }).getResult() || "inGame" !== aZ.e.get("gameState")) return
       }
-      const ii = await (0, li.b)();
-      "stay" !== ii && "inGame" === ei.c.get("gameState") && ("save" === ii && (0, li.g)(), (0, Ri.e)())
+      const ZZ = await (0, yZ.c)();
+      "stay" !== ZZ && "inGame" === aZ.e.get("gameState") && ("save" === ZZ && (0, yZ.h)(), (0, sZ.h)())
     }
   },
-  7877: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Wi,
-      d: () => Ri
+  8123: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => GZ,
+      d: () => sZ
     });
-    let ei = null;
+    let aZ = null;
 
-    function Ri(ii) {
-      ei = ii
+    function sZ(ZZ) {
+      aZ = ZZ
     }
 
-    function Wi() {
-      return ei
+    function GZ() {
+      return aZ
     }
   },
-  39140: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => ei
+  39658: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => aZ
     });
-    const ei = new Set(["chunkBorders"])
+    const aZ = new Set(["chunkBorders"])
   },
-  39134: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      coreDevTools: () => Ri,
-      devTools: () => Wi
+  39653: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      coreDevTools: () => sZ,
+      devTools: () => GZ
     });
-    var ei = Ui(1609);
-    const Ri = {
-      tools: Ui(39140).e,
+    var aZ = QZ(1614);
+    const sZ = {
+      tools: QZ(39658).c,
       downloadScene: async () => {
         throw new Error("This client can't download the scene")
       },
@@ -3187,84 +3187,84 @@ export const modules = {
         throw new Error("No game is drawing yet")
       }
     };
-    const Wi = new class {
+    const GZ = new class {
       constructor() {
-        this.host = Ri
+        this.host = sZ
       }
-      setHost(ii) {
-        this.host = null !== ii && void 0 !== ii ? ii : Ri
+      setHost(ZZ) {
+        this.host = null !== ZZ && void 0 !== ZZ ? ZZ : sZ
       }
-      supports(ii) {
-        return this.host.tools.has(ii)
+      supports(ZZ) {
+        return this.host.tools.has(ZZ)
       }
-      downloadScene(ii, ui) {
-        return this.host.downloadScene(ii, ui)
+      downloadScene(ZZ, fZ) {
+        return this.host.downloadScene(ZZ, fZ)
       }
-      setAmbientLightIntensity(ii) {
-        return this.host.setAmbientLightIntensity(ii)
+      setAmbientLightIntensity(ZZ) {
+        return this.host.setAmbientLightIntensity(ZZ)
       }
-      capturePhoto(ii, ui, Ui) {
-        return this.host.capturePhoto(ii, ui, Ui)
+      capturePhoto(ZZ, fZ, QZ) {
+        return this.host.capturePhoto(ZZ, fZ, QZ)
       }
       snapshotNextFrame() {
         return this.host.snapshotNextFrame()
       }
     };
-    (0, ei.eb)((() => {
-      Wi.setHost(Ri)
+    (0, aZ.ib)((() => {
+      GZ.setHost(sZ)
     }))
   },
-  39391: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Wi,
-      e: () => Ii
+  39902: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => GZ,
+      h: () => NZ
     });
-    var ei = Ui(2067),
-      Ri = Ui(4785);
+    var aZ = QZ(2017),
+      sZ = QZ(4822);
 
-    function Wi(ii) {
-      var ui;
+    function GZ(ZZ) {
+      var fZ;
       return {
-        ...Ri.e.store,
-        yaw: Ri.e.store.yaw + (null !== (ui = ei.b[ii].previewYaw) && void 0 !== ui ? ui : 0)
+        ...sZ.c.store,
+        yaw: sZ.c.store.yaw + (null !== (fZ = aZ.e[ZZ].previewYaw) && void 0 !== fZ ? fZ : 0)
       }
     }
 
-    function mi(ii, ui) {
-      ii instanceof Promise ? ii.then(ui).catch((ii => {
-        console.error("Couldn't open the preview", ii)
-      })) : ui(ii)
+    function pZ(ZZ, fZ) {
+      ZZ instanceof Promise ? ZZ.then(fZ).catch((ZZ => {
+        console.error("Couldn't open the preview", ZZ)
+      })) : fZ(ZZ)
     }
-    class li {
-      constructor(ii) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, mi(ii, (ii => {
-          this.closed ? ii.close() : (this.opened = ii, null !== this.size && ii.resize(this.size.width, this.size.height), null !== this.view && ii.show(this.view))
+    class yZ {
+      constructor(ZZ) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, pZ(ZZ, (ZZ => {
+          this.closed ? ZZ.close() : (this.opened = ZZ, null !== this.size && ZZ.resize(this.size.width, this.size.height), null !== this.view && ZZ.show(this.view))
         }))
       }
-      show(ii) {
-        var ui;
-        this.view = ii, null === (ui = this.opened) || void 0 === ui || ui.show(ii)
+      show(ZZ) {
+        var fZ;
+        this.view = ZZ, null === (fZ = this.opened) || void 0 === fZ || fZ.show(ZZ)
       }
-      resize(ii, ui) {
-        var Ui;
+      resize(ZZ, fZ) {
+        var QZ;
         this.size = {
-          width: ii,
-          height: ui
-        }, null === (Ui = this.opened) || void 0 === Ui || Ui.resize(ii, ui)
+          width: ZZ,
+          height: fZ
+        }, null === (QZ = this.opened) || void 0 === QZ || QZ.resize(ZZ, fZ)
       }
       close() {
-        var ii;
-        this.closed = !0, null === (ii = this.opened) || void 0 === ii || ii.close(), this.opened = null
+        var ZZ;
+        this.closed = !0, null === (ZZ = this.opened) || void 0 === ZZ || ZZ.close(), this.opened = null
       }
     }
-    class Gi {
-      constructor(ii) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(ii).then((ii => ii.ready)), mi(ii, (ii => {
-          if (this.closed) ii.close();
+    class rZ {
+      constructor(ZZ) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(ZZ).then((ZZ => ZZ.ready)), pZ(ZZ, (ZZ => {
+          if (this.closed) ZZ.close();
           else {
-            this.opened = ii, null !== this.size && ii.resize(...this.size);
-            for (const [ui, Ui] of this.cosmetics) ii.setCosmetic(ui, Ui);
-            null !== this.armour && ii.setArmour(this.armour), this.still && ii.setStill(!0), this.sceneShown && ii.showScene(!0), this.parked && ii.setParked(!0)
+            this.opened = ZZ, null !== this.size && ZZ.resize(...this.size);
+            for (const [fZ, QZ] of this.cosmetics) ZZ.setCosmetic(fZ, QZ);
+            null !== this.armour && ZZ.setArmour(this.armour), this.still && ZZ.setStill(!0), this.sceneShown && ZZ.showScene(!0), this.parked && ZZ.setParked(!0)
           }
         }))
       }
@@ -3272,85 +3272,89 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var ii, ui;
-        return null !== (ii = null === (ui = this.opened) || void 0 === ui ? void 0 : ui.isReady()) && void 0 !== ii && ii
+        var ZZ, fZ;
+        return null !== (ZZ = null === (fZ = this.opened) || void 0 === fZ ? void 0 : fZ.isReady()) && void 0 !== ZZ && ZZ
       }
-      setCosmetic(ii, ui) {
-        var Ui;
-        this.cosmetics.set(ii, ui), null === (Ui = this.opened) || void 0 === Ui || Ui.setCosmetic(ii, ui)
+      setCosmetic(ZZ, fZ) {
+        var QZ;
+        this.cosmetics.set(ZZ, fZ), null === (QZ = this.opened) || void 0 === QZ || QZ.setCosmetic(ZZ, fZ)
       }
-      setNametag(ii) {
-        var ui;
-        null === (ui = this.opened) || void 0 === ui || ui.setNametag(ii)
+      setNametag(ZZ) {
+        var fZ;
+        null === (fZ = this.opened) || void 0 === fZ || fZ.setNametag(ZZ)
       }
-      playEmote(ii) {
-        var ui;
-        null === (ui = this.opened) || void 0 === ui || ui.playEmote(ii)
+      playEmote(ZZ) {
+        var fZ;
+        null === (fZ = this.opened) || void 0 === fZ || fZ.playEmote(ZZ)
       }
-      setArmour(ii) {
-        var ui;
-        this.armour = ii, null === (ui = this.opened) || void 0 === ui || ui.setArmour(ii)
+      setArmour(ZZ) {
+        var fZ;
+        this.armour = ZZ, null === (fZ = this.opened) || void 0 === fZ || fZ.setArmour(ZZ)
       }
-      showScene(ii) {
-        var ui;
-        this.sceneShown = ii, null === (ui = this.opened) || void 0 === ui || ui.showScene(ii)
+      showScene(ZZ) {
+        var fZ;
+        this.sceneShown = ZZ, null === (fZ = this.opened) || void 0 === fZ || fZ.showScene(ZZ)
       }
-      setParked(ii) {
-        var ui;
-        this.parked = ii, null === (ui = this.opened) || void 0 === ui || ui.setParked(ii)
+      setParked(ZZ) {
+        var fZ;
+        this.parked = ZZ, null === (fZ = this.opened) || void 0 === fZ || fZ.setParked(ZZ)
       }
-      setStill(ii) {
-        var ui;
-        this.still = ii, null === (ui = this.opened) || void 0 === ui || ui.setStill(ii)
+      setStill(ZZ) {
+        var fZ;
+        this.still = ZZ, null === (fZ = this.opened) || void 0 === fZ || fZ.setStill(ZZ)
       }
-      setOrbit(ii) {
-        var ui;
-        null === (ui = this.opened) || void 0 === ui || ui.setOrbit(ii)
+      setOrbit(ZZ) {
+        var fZ;
+        null === (fZ = this.opened) || void 0 === fZ || fZ.setOrbit(ZZ)
       }
       resetCamera() {
-        var ii;
-        null === (ii = this.opened) || void 0 === ii || ii.resetCamera()
+        var ZZ;
+        null === (ZZ = this.opened) || void 0 === ZZ || ZZ.resetCamera()
       }
-      setZoom(ii) {
-        var ui;
-        null === (ui = this.opened) || void 0 === ui || ui.setZoom(ii)
+      setZoom(ZZ) {
+        var fZ;
+        null === (fZ = this.opened) || void 0 === fZ || fZ.setZoom(ZZ)
       }
-      async untilDrawn(ii) {
-        var ui;
-        await this.ready, await (null === (ui = this.opened) || void 0 === ui ? void 0 : ui.untilDrawn(ii))
+      async untilDrawn(ZZ) {
+        var fZ;
+        await this.ready, await (null === (fZ = this.opened) || void 0 === fZ ? void 0 : fZ.untilDrawn(ZZ))
       }
       async untilShown() {
-        var ii, ui;
-        await this.ready, await (null === (ii = this.opened) || void 0 === ii || null === (ui = ii.untilShown) || void 0 === ui ? void 0 : ui.call(ii))
+        var ZZ, fZ;
+        await this.ready, await (null === (ZZ = this.opened) || void 0 === ZZ || null === (fZ = ZZ.untilShown) || void 0 === fZ ? void 0 : fZ.call(ZZ))
+      }
+      lastShown() {
+        var ZZ, fZ;
+        return null !== (ZZ = null === (fZ = this.opened) || void 0 === fZ ? void 0 : fZ.lastShown()) && void 0 !== ZZ ? ZZ : null
       }
       drawWaitState() {
-        var ii, ui, Ui;
+        var ZZ, fZ, QZ;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (ii = null === (ui = (Ui = this.opened).drawWaitState) || void 0 === ui ? void 0 : ui.call(Ui)) && void 0 !== ii ? ii : {}
+        } : null !== (ZZ = null === (fZ = (QZ = this.opened).drawWaitState) || void 0 === fZ ? void 0 : fZ.call(QZ)) && void 0 !== ZZ ? ZZ : {}
       }
       cantDraw() {
-        var ii, ui, Ui;
-        return null !== (ii = null === (ui = this.opened) || void 0 === ui || null === (Ui = ui.cantDraw) || void 0 === Ui ? void 0 : Ui.call(ui)) && void 0 !== ii && ii
+        var ZZ, fZ, QZ;
+        return null !== (ZZ = null === (fZ = this.opened) || void 0 === fZ || null === (QZ = fZ.cantDraw) || void 0 === QZ ? void 0 : QZ.call(fZ)) && void 0 !== ZZ && ZZ
       }
       resize() {
-        for (var ii, ui = arguments.length, Ui = new Array(ui), ei = 0; ei < ui; ei++) Ui[ei] = arguments[ei];
-        this.size = Ui, null === (ii = this.opened) || void 0 === ii || ii.resize(...Ui)
+        for (var ZZ, fZ = arguments.length, QZ = new Array(fZ), aZ = 0; aZ < fZ; aZ++) QZ[aZ] = arguments[aZ];
+        this.size = QZ, null === (ZZ = this.opened) || void 0 === ZZ || ZZ.resize(...QZ)
       }
       close() {
-        var ii;
-        this.closed = !0, null === (ii = this.opened) || void 0 === ii || ii.close(), this.opened = null
+        var ZZ;
+        this.closed = !0, null === (ZZ = this.opened) || void 0 === ZZ || ZZ.close(), this.opened = null
       }
     }
-    const Ii = new class {
+    const NZ = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(ii) {
-        this.host = ii
+      setHost(ZZ) {
+        this.host = ZZ
       }
-      setDefaultHost(ii) {
-        this.makeDefault = ii
+      setDefaultHost(ZZ) {
+        this.makeDefault = ZZ
       }
       hostNow() {
         return this.current()
@@ -3362,87 +3366,87 @@ export const modules = {
         }
         return this.host
       }
-      openMob(ii) {
-        return new li(this.current().openMob(ii))
+      openMob(ZZ) {
+        return new yZ(this.current().openMob(ZZ))
       }
-      openPet(ii) {
-        return new li(this.current().openPet(ii))
+      openPet(ZZ) {
+        return new yZ(this.current().openPet(ZZ))
       }
-      openMobLineup(ii) {
-        return new li(this.current().openMobLineup(ii))
+      openMobLineup(ZZ) {
+        return new yZ(this.current().openMobLineup(ZZ))
       }
       client() {
         return this.current().client
       }
-      openCharacter(ii, ui) {
-        return new Gi(this.current().openCharacter(ii, ui))
+      openCharacter(ZZ, fZ) {
+        return new rZ(this.current().openCharacter(ZZ, fZ))
       }
     }
   },
-  39387: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ei.c,
-      e: () => Wi,
-      i: () => ei.e
+  39895: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => aZ.d,
+      g: () => GZ,
+      j: () => aZ.h
     });
-    var ei = Ui(39391);
-    class Ri {
+    var aZ = QZ(39902);
+    class sZ {
       constructor() {
         this.client = "wasm"
       }
-      open(ii) {
-        return Ui.e(231).then((() => Ui(13439))).then((ii => ii.loadWasmPreviews())).then((() => {
-          const ui = ei.e.hostNow();
-          if (ui === this) throw new Error("the wasm client's previews set no host");
-          return ii(ui)
+      open(ZZ) {
+        return QZ.e(232).then((() => QZ(13584))).then((ZZ => ZZ.loadWasmPreviews())).then((() => {
+          const fZ = aZ.h.hostNow();
+          if (fZ === this) throw new Error("the wasm client's previews set no host");
+          return ZZ(fZ)
         }))
       }
-      openMob(ii) {
-        return this.open((ui => ui.openMob(ii)))
+      openMob(ZZ) {
+        return this.open((fZ => fZ.openMob(ZZ)))
       }
-      openPet(ii) {
-        return this.open((ui => ui.openPet(ii)))
+      openPet(ZZ) {
+        return this.open((fZ => fZ.openPet(ZZ)))
       }
-      openMobLineup(ii) {
-        return this.open((ui => ui.openMobLineup(ii)))
+      openMobLineup(ZZ) {
+        return this.open((fZ => fZ.openMobLineup(ZZ)))
       }
-      openCharacter(ii, ui) {
-        return this.open((Ui => Ui.openCharacter(ii, ui)))
+      openCharacter(ZZ, fZ) {
+        return this.open((QZ => QZ.openCharacter(ZZ, fZ)))
       }
     }
 
-    function Wi(ii) {
-      return ei.e.openMobLineup(ii)
+    function GZ(ZZ) {
+      return aZ.h.openMobLineup(ZZ)
     }
-    ei.e.setDefaultHost((() => new Ri))
+    aZ.h.setDefaultHost((() => new sZ))
   },
-  39313: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Ri,
-      f: () => Wi
+  39818: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => sZ,
+      f: () => GZ
     });
-    const ei = new Map;
+    const aZ = new Map;
 
-    function Ri(ii) {
-      var ui;
-      return null === ii ? null : null !== (ui = ei.get(ii)) && void 0 !== ui ? ui : null
+    function sZ(ZZ) {
+      var fZ;
+      return null === ZZ ? null : null !== (fZ = aZ.get(ZZ)) && void 0 !== fZ ? fZ : null
     }
 
-    function Wi(ii, ui) {
-      return ei.set(ii, ui), () => {
-        ei.get(ii) === ui && ei.delete(ii)
+    function GZ(ZZ, fZ) {
+      return aZ.set(ZZ, fZ), () => {
+        aZ.get(ZZ) === fZ && aZ.delete(ZZ)
       }
     }
   },
-  13405: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => li,
-      h: () => Gi
+  13541: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => yZ,
+      f: () => rZ
     });
-    var ei = Ui(22),
-      Ri = Ui(1771),
-      Wi = Ui(121);
-    const mi = {
+    var aZ = QZ(20),
+      sZ = QZ(1756),
+      GZ = QZ(116);
+    const pZ = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -3490,140 +3494,125 @@ export const modules = {
       }
     };
 
-    function li() {
-      return (0, Wi.isMobile)() && "function" === typeof navigator.vibrate
+    function yZ() {
+      return (0, GZ.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const Gi = new class {
-      constructor(ii) {
-        this.deps = ii, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const rZ = new class {
+      constructor(ZZ) {
+        this.deps = ZZ, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(ii, ui) {
-        var Ui;
+      play(ZZ, fZ) {
+        var QZ;
         if (!this.deps.enabled()) return;
-        const ei = mi[ii],
-          Ri = null !== ui && void 0 !== ui ? ui : ei.pattern;
-        if (null === Ri) return void console.warn("No vibration pattern for", ii);
-        const Wi = this.deps.now();
-        Wi - this.lastAnyAt < 40 && ei.priority < this.playingPriority || Wi - (null !== (Ui = this.lastAt.get(ii)) && void 0 !== Ui ? Ui : -1 / 0) < ei.minGapMs || Wi < this.playingUntil && ei.priority < this.playingPriority || (this.lastAt.set(ii, Wi), this.lastAnyAt = Wi, this.playingUntil = Wi + Ri.reduce(((ii, ui) => ii + ui), 0), this.playingPriority = ei.priority, this.deps.vibrate(Ri))
+        const aZ = pZ[ZZ],
+          sZ = null !== fZ && void 0 !== fZ ? fZ : aZ.pattern;
+        if (null === sZ) return void console.warn("No vibration pattern for", ZZ);
+        const GZ = this.deps.now();
+        GZ - this.lastAnyAt < 40 && aZ.priority < this.playingPriority || GZ - (null !== (QZ = this.lastAt.get(ZZ)) && void 0 !== QZ ? QZ : -1 / 0) < aZ.minGapMs || GZ < this.playingUntil && aZ.priority < this.playingPriority || (this.lastAt.set(ZZ, GZ), this.lastAnyAt = GZ, this.playingUntil = GZ + sZ.reduce(((ZZ, fZ) => ZZ + fZ), 0), this.playingPriority = aZ.priority, this.deps.vibrate(sZ))
       }
     }({
-      vibrate: ii => {
-        navigator.vibrate([...ii])
+      vibrate: ZZ => {
+        navigator.vibrate([...ZZ])
       },
       now: () => performance.now(),
-      enabled: () => li() && ei.c.get("isTouchScreen") && ei.c.get("clientEscMenuOptions").vibration && !(0, Ri.d)()
+      enabled: () => yZ() && aZ.e.get("isTouchScreen") && aZ.e.get("clientEscMenuOptions").vibration && !(0, sZ.f)()
     })
   },
-  13329: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Wi,
-      f: () => Ri
-    });
-    let ei = null;
-
-    function Ri() {
-      ei = performance.now()
+  8626: (ZZ, fZ, QZ) => {
+    function aZ(ZZ, fZ) {
+      return pZ(ZZ, fZ)
     }
 
-    function Wi() {
-      return ei
-    }
-  },
-  8393: (ii, ui, Ui) => {
-    function ei(ii, ui) {
-      return mi(ii, ui)
+    function sZ(ZZ, fZ) {
+      return pZ(GZ(ZZ), GZ(fZ))
     }
 
-    function Ri(ii, ui) {
-      return mi(Wi(ii), Wi(ui))
-    }
-
-    function Wi(ii) {
-      var ui, Ui, ei, Ri, Wi;
+    function GZ(ZZ) {
+      var fZ, QZ, aZ, sZ, GZ;
       return {
-        textureOverrides: null !== (ui = ii.textureOverrides) && void 0 !== ui ? ui : {},
-        modelOverrides: null !== (Ui = ii.modelOverrides) && void 0 !== Ui ? Ui : {},
-        skyBoxes: null !== (ei = ii.skyBoxes) && void 0 !== ei ? ei : {},
-        customCss: null !== (Ri = ii.customCss) && void 0 !== Ri ? Ri : {
+        textureOverrides: null !== (fZ = ZZ.textureOverrides) && void 0 !== fZ ? fZ : {},
+        modelOverrides: null !== (QZ = ZZ.modelOverrides) && void 0 !== QZ ? QZ : {},
+        skyBoxes: null !== (aZ = ZZ.skyBoxes) && void 0 !== aZ ? aZ : {},
+        customCss: null !== (sZ = ZZ.customCss) && void 0 !== sZ ? sZ : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (Wi = ii.animations) && void 0 !== Wi ? Wi : {}
+        animations: null !== (GZ = ZZ.animations) && void 0 !== GZ ? GZ : {}
       }
     }
 
-    function mi(ii, ui) {
-      if (ii === ui) return !0;
-      if ("object" !== typeof ii || "object" !== typeof ui || null === ii || null === ui || Array.isArray(ii) !== Array.isArray(ui)) return !1;
-      const Ui = ii,
-        ei = ui,
-        Ri = Object.keys(Ui);
-      return Ri.length === Object.keys(ei).length && Ri.every((ii => Object.prototype.hasOwnProperty.call(ei, ii) && mi(Ui[ii], ei[ii])))
+    function pZ(ZZ, fZ) {
+      if (ZZ === fZ) return !0;
+      if ("object" !== typeof ZZ || "object" !== typeof fZ || null === ZZ || null === fZ || Array.isArray(ZZ) !== Array.isArray(fZ)) return !1;
+      const QZ = ZZ,
+        aZ = fZ,
+        sZ = Object.keys(QZ);
+      return sZ.length === Object.keys(aZ).length && sZ.every((ZZ => Object.prototype.hasOwnProperty.call(aZ, ZZ) && pZ(QZ[ZZ], aZ[ZZ])))
     }
-    Ui.d(ui, {
-      d: () => Ri,
-      g: () => ei
+    QZ.d(fZ, {
+      d: () => sZ,
+      e: () => aZ
     })
   },
-  8391: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => mi,
-      e: () => li
+  8618: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => pZ,
+      f: () => yZ
     });
-    var ei = Ui(3057),
-      Ri = Ui(8393);
-    let Wi = null;
+    var aZ = QZ(3085),
+      sZ = QZ(8626);
+    let GZ = null;
 
-    function mi(ii) {
-      Wi = {
-        pack: ii.metaData.id === ei.c ? null : ii
+    function pZ(ZZ) {
+      GZ = {
+        pack: ZZ.metaData.id === aZ.e ? null : ZZ
       }
     }
 
-    function li(ii) {
-      return !(null === Wi || !(0, Ri.g)(Wi.pack, ii)) && (Wi = null, !0)
+    function yZ(ZZ) {
+      return !(null === GZ || !(0, sZ.e)(GZ.pack, ZZ)) && (GZ = null, !0)
     }
   },
-  13250: (ii, ui, Ui) => {
-    function ei(ii, ui) {
-      return !ii.hidden && (ui || !ii.isRewardedAd)
+  13401: (ZZ, fZ, QZ) => {
+    function aZ(ZZ, fZ) {
+      return !ZZ.hidden && (fZ || !ZZ.isRewardedAd)
     }
 
-    function Ri(ii) {
-      return "object" === typeof ii ? ii.option : ii
+    function sZ(ZZ) {
+      return "object" === typeof ZZ ? ZZ.option : ZZ
     }
 
-    function Wi(ii, ui) {
-      var Ui;
-      if ("dropdown" === (null === (Ui = ii.userInput) || void 0 === Ui ? void 0 : Ui.type) && "object" === typeof ii.userInput.dropdownOptions[0]) {
-        for (const Ui of ii.userInput.dropdownOptions)
-          if (Ri(Ui) === ui) return "object" === typeof Ui ? Ui.cost : ii.cost;
-        console.error("Didn't find matching option for dropdown item. Item:", ii, "input:", ui)
+    function GZ(ZZ, fZ) {
+      var QZ;
+      if ("dropdown" === (null === (QZ = ZZ.userInput) || void 0 === QZ ? void 0 : QZ.type) && "object" === typeof ZZ.userInput.dropdownOptions[0]) {
+        for (const QZ of ZZ.userInput.dropdownOptions)
+          if (sZ(QZ) === fZ) return "object" === typeof QZ ? QZ.cost : ZZ.cost;
+        console.error("Didn't find matching option for dropdown item. Item:", ZZ, "input:", fZ)
       }
-      return ii.cost
+      return ZZ.cost
     }
 
-    function mi(ii, ui, Ui) {
-      var ei;
-      const Ri = null !== (ei = Ui.excludedPlayers) && void 0 !== ei ? ei : [ui];
-      return ii.filter((ii => !Ri.includes(ii)))
+    function pZ(ZZ, fZ, QZ) {
+      var aZ;
+      const sZ = null !== (aZ = QZ.excludedPlayers) && void 0 !== aZ ? aZ : [fZ];
+      return ZZ.filter((ZZ => !sZ.includes(ZZ)))
     }
-    Ui.d(ui, {
-      c: () => Wi,
-      e: () => Ri,
-      h: () => mi,
-      i: () => ei
+    QZ.d(fZ, {
+      b: () => GZ,
+      d: () => sZ,
+      f: () => pZ,
+      g: () => aZ
     })
   },
-  39341: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => ei,
-      g: () => Ri
+  39848: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => aZ,
+      f: () => sZ
     });
-    const ei = "bedwarsQuickBuy",
-      Ri = ["damage", "protection", "generator"]
+    const aZ = "bedwarsQuickBuy",
+      sZ = ["damage", "protection", "generator"]
   },
-  39252: () => {}
+  39768: () => {}
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

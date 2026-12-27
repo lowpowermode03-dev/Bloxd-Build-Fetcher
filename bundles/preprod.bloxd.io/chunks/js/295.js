@@ -1,270 +1,506 @@
 export const id = 295;
-export const ids = [293, 295];
+export const ids = [294, 295, 317];
 export const modules = {
-  44344: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      GameAchievementsPanel: () => Vi,
-      default: () => ni
+  42557: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => qZ,
+      d: () => KZ,
+      g: () => uZ
     });
-    Ui(42023);
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(1294),
-      li = Ui(42039),
-      Gi = Ui(44367),
-      Ii = Ui(1470),
-      vi = Ui(44350),
-      Si = Ui(1557),
-      Pi = Ui(1939),
-      Di = Ui(1845),
-      Zi = Ui(44376),
-      Xi = Ui(44399),
-      Qi = (Ui(44408), Ui(4729)),
-      zi = Ui(42034),
-      Yi = Ui(44410),
-      di = Ui(44418),
-      si = Ui(44433),
-      Oi = Ui(42056),
-      ti = Ui(1366);
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(4768),
+      pZ = QZ(42574),
+      yZ = QZ(42606),
+      rZ = QZ(1509),
+      NZ = QZ(42560),
+      gZ = QZ(42598),
+      IZ = QZ(1395);
 
-    function Ti(ii) {
+    function CZ(ZZ) {
       let {
-        view: ui,
-        className: Ui
-      } = ii;
+        achievementKey: fZ,
+        unlockedAt: QZ
+      } = ZZ;
       const {
-        t: ei
-      } = (0, Ii.H)(), Ri = (0, Oi.v)(ei, ui);
-      return null !== Ri && (0, ti.jsx)("span", {
-        className: Wi()("AchievementProgressNote", Ui),
-        title: ei("achievements:progressLimitDetail"),
-        children: Ri
-      })
-    }
-    var qi = Ui(44425);
-
-    function gi(ii) {
-      let {
-        view: ui,
-        context: Ui
-      } = ii;
-      const {
-        t: ei,
-        selectedLanguage: Ri
-      } = (0, Ii.H)(), mi = null === ui.unlockedAt, li = (0, Oi.n)(ei, ui), Gi = mi || ui.toClaim ? (0, Oi.S)(ei, Ri.code, ui.xp) : null, vi = Ui.rarities.get(ui.key), Pi = (0, di.g)(ei, Ri.code, ui, Date.now()), Zi = null === Ui.claims && ui.scope !== Qi.mb ? ei("achievements:claimIn", {
-        game: (0, Oi.B)(ei, ui.scope)
-      }) : ei("achievements:toClaimTag");
-      return (0, ti.jsxs)(Si.e, {
-        level: 2,
-        surface: mi ? "panel" : "card",
-        className: Wi()("AchievementRow", (0, Yi.g)(ui.difficulty), {
-          Locked: mi
-        }),
-        children: [(0, ti.jsx)(zi.c, {
-          className: "AchievementRowIcon",
-          scope: ui.scope,
-          id: ui.id,
-          locked: mi,
-          hidden: ui.hidden
-        }), (0, ti.jsxs)("div", {
-          className: "AchievementRowBody",
-          children: [(0, ti.jsxs)("div", {
-            className: "AchievementRowHeading",
-            children: [(0, ti.jsxs)("span", {
-              className: "AchievementRowTitle",
-              children: [(0, Oi.I)(ei, ui), ui.tier && (0, ti.jsx)("span", {
-                className: "AchievementRowTier",
-                title: (0, Oi.F)(ei, ui.tier),
-                children: `${(0,qi.E)(ui.tier.index)}/${(0,qi.E)(ui.tier.count)}`
-              })]
-            }), null !== Gi && (0, ti.jsx)("span", {
-              className: "AchievementRowXp",
-              children: Gi
-            }), (0, ti.jsx)(Yi.e, {
-              difficulty: ui.difficulty
-            })]
-          }), li && (0, ti.jsx)("span", {
-            className: "AchievementRowDescription",
-            children: li
-          }), (0, ti.jsx)(Ti, {
-            view: ui
-          }), (0, ti.jsxs)("div", {
-            className: "AchievementRowMeta",
-            children: [ui.progress && (0, ti.jsx)(Xi.d, {
-              value: ui.progress.value,
-              target: ui.progress.target
-            }), !mi && (0, ti.jsx)("span", {
-              children: ei("achievements:unlockedOn", {
-                date: (0, Oi.e)(Ri.code, ui.unlockedAt)
-              })
-            }), ui.toClaim && (0, ti.jsx)("span", {
-              className: "AchievementRowToClaim",
-              children: Zi
-            }), null !== Pi && (0, ti.jsx)("span", {
-              children: Pi
-            }), vi && (0, ti.jsx)(si.c, {
-              rarity: vi
-            }), null !== ui.companion && (0, ti.jsxs)("span", {
-              className: "AchievementRowCompanion",
-              children: [(0, ti.jsx)(Di.e, {
-                name: "user-group"
-              }), ei("achievements:earnedWith", {
-                name: ui.companion
-              })]
-            })]
-          })]
-        })]
-      })
-    }
-
-    function ri(ii) {
-      let {
-        secrets: ui
-      } = ii;
-      const {
-        t: Ui,
-        selectedLanguage: ei
-      } = (0, Ii.H)();
-      return (0, ti.jsxs)(Si.e, {
-        level: 2,
-        surface: "panel",
-        className: "AchievementRow Locked AchievementSecretsRow",
-        children: [(0, ti.jsx)(zi.c, {
-          className: "AchievementRowIcon",
-          scope: ui[0].scope,
-          id: ui[0].id,
-          locked: !0,
-          hidden: !0
-        }), (0, ti.jsxs)("div", {
-          className: "AchievementRowBody",
-          children: [(0, ti.jsx)("span", {
-            className: "AchievementRowTitle",
-            children: 1 === ui.length ? Ui("achievements:secretCountOne") : Ui("achievements:secretCountMany", {
-              count: ui.length.toLocaleString(ei.code)
-            })
-          }), (0, qi.q)(ui).map((ii => {
-            let [ui, Ri] = ii;
-            return (0, ti.jsx)("span", {
-              className: "AchievementRowDescription",
-              children: 1 === Ri ? Ui("achievements:secretHint", {
-                hint: ui
-              }) : Ui("achievements:secretHintShared", {
-                hint: ui,
-                count: Ri.toLocaleString(ei.code)
-              })
-            }, ui)
-          }))]
-        })]
-      })
-    }
-    var ki = Ui(42068);
-    const ji = 6;
-
-    function ni(ii) {
-      var ui;
-      let {
-        gameNameWithVariation: Ui,
-        inEventPanel: ei
-      } = ii;
-      const Ri = function(ii) {
-          var ui;
-          return null !== (ui = li.g.getAchievementSetsForGame((0, mi.e)(ii, !0))[0]) && void 0 !== ui ? ui : null
-        }(Ui),
-        Wi = (0, ki.usePlayerAchievements)(Ri && {
-          achScope: Ri.scope
-        }),
-        Ii = "loaded" === Wi.status ? Wi.response : null;
-      return Ri && null !== (null === Ii || void 0 === Ii ? void 0 : Ii.achView) && (0, Gi.i)(null !== (ui = null === Ii || void 0 === Ii ? void 0 : Ii.achReleasedScopes) && void 0 !== ui ? ui : Gi.d.releasedSets, Ri.scope) ? (0, ti.jsx)(Vi, {
-        set: Ri,
-        response: Ii,
-        inEventPanel: ei
-      }) : null
-    }
-
-    function Vi(ii) {
-      let {
-        set: ui,
-        response: Ui,
-        inEventPanel: Ri
-      } = ii;
-      const {
-        t: mi,
-        selectedLanguage: li
-      } = (0, Ii.H)(), [Qi, zi] = (0, ei.useState)(!1), Yi = (0, ei.useMemo)((() => function(ii) {
-        var ui, Ui, ei, Ri, Wi, mi, li, Ii;
-        return (0, vi.e)({
-          hasRecord: null !== ii,
-          releasedScopes: null !== (ui = null === ii || void 0 === ii ? void 0 : ii.achReleasedScopes) && void 0 !== ui ? ui : Gi.d.releasedSets,
-          scopes: [],
-          rewardScopes: [],
-          unlocks: null !== (Ui = null === ii || void 0 === ii || null === (ei = ii.achOwnSet) || void 0 === ei ? void 0 : ei.achUnlocks) && void 0 !== Ui ? Ui : {},
-          claims: null !== (Ri = null === ii || void 0 === ii || null === (Wi = ii.achOwnSet) || void 0 === Wi ? void 0 : Wi.achClaims) && void 0 !== Ri ? Ri : {},
-          counters: null !== (mi = null === ii || void 0 === ii || null === (li = ii.achOwnSet) || void 0 === li ? void 0 : li.achCounters) && void 0 !== mi ? mi : {},
-          showcase: null !== (Ii = null === ii || void 0 === ii ? void 0 : ii.achView.achShowcase) && void 0 !== Ii ? Ii : [],
-          creatorGames: [],
-          creatorSet: null,
-          companions: {}
+        t: aZ,
+        selectedLanguage: sZ
+      } = (0, rZ.J)(), yZ = (0, GZ.i)(fZ), CZ = pZ.e.getDefinition(fZ);
+      if (!yZ || !CZ) return null;
+      const KZ = null === QZ ? CZ.title : `${CZ.title}\n${aZ("achievements:unlockedOn",{date:(0,gZ.c)(sZ.code,QZ)})}`;
+      return (0, IZ.jsx)("span", {
+        className: "UnlockedAchievementIcon",
+        title: KZ,
+        children: (0, IZ.jsx)(NZ.d, {
+          scope: yZ.scope,
+          id: yZ.name,
+          locked: !1
         })
-      }(Ui)), [Ui]), di = (0, qi.t)(Yi, ui), si = di.filter((ii => !ii.hidden)), Oi = di.filter((ii => ii.hidden)), Ti = (0, qi.A)(Yi, ui), ki = {
-        claims: null,
-        saveShowcase: null,
-        rarities: (0, Zi.e)(),
-        friends: null
-      }, ni = si.length > ji || Oi.length > 0;
-      return 0 === di.length ? null : (0, ti.jsx)("section", {
-        className: Wi()("GameAchievementsPanel", {
-          InEventPanel: Ri
+      })
+    }
+
+    function KZ(ZZ) {
+      var fZ;
+      let {
+        unlock: QZ,
+        onPick: aZ
+      } = ZZ;
+      const {
+        t: sZ
+      } = (0, rZ.J)(), GZ = null === QZ.achKey ? null : pZ.e.getDefinition(QZ.achKey);
+      if (null !== QZ.achKey && !GZ) return null;
+      const yZ = null !== QZ.achKey ? (0, IZ.jsx)(CZ, {
+        achievementKey: QZ.achKey,
+        unlockedAt: QZ.achUnlockedAt
+      }) : (0, IZ.jsx)("span", {
+        className: "UnlockedAchievementIcon",
+        title: sZ("achievements:secretTitle"),
+        children: (0, IZ.jsx)(vZ, {
+          scope: QZ.achScope
+        })
+      });
+      return aZ ? (0, IZ.jsx)("button", {
+        type: "button",
+        className: "RecentAchievementButton",
+        "aria-label": null !== (fZ = null === GZ || void 0 === GZ ? void 0 : GZ.title) && void 0 !== fZ ? fZ : sZ("achievements:secretTitle"),
+        onClick: aZ,
+        children: yZ
+      }) : yZ
+    }
+
+    function vZ(ZZ) {
+      let {
+        scope: fZ
+      } = ZZ;
+      return (0, IZ.jsx)(NZ.d, {
+        scope: fZ,
+        id: "",
+        locked: !1,
+        hidden: !0
+      })
+    }
+
+    function uZ(ZZ) {
+      return pZ.e.getKnownKeys(ZZ)
+    }
+
+    function qZ(ZZ) {
+      let {
+        showcase: fZ,
+        compact: QZ = !1,
+        showsEmptySlots: aZ = !1,
+        onPick: GZ
+      } = ZZ;
+      const rZ = uZ(fZ);
+      return (0, IZ.jsx)("div", {
+        className: sZ()("AchievementShowcaseBanner", {
+          Compact: QZ
         }),
-        children: (0, ti.jsxs)(Si.e, {
-          level: 3,
-          size: "medium",
-          surface: "panel",
-          className: "GameAchievementsPanelCard",
-          children: [(0, ti.jsxs)("div", {
-            className: "GameAchievementsPanelHeader",
-            children: [(0, ti.jsxs)("h2", {
-              className: "GameAchievementsPanelTitle",
-              children: [(0, ti.jsx)(Di.e, {
-                name: "trophy"
-              }), mi("achievements:tab")]
-            }), null !== Ui && Ti.total > 0 && (0, ti.jsx)(Xi.d, {
-              value: Ti.unlocked,
-              target: Ti.total,
-              compact: !0
-            }), null === Ui && Ti.total > 0 && (0, ti.jsx)("span", {
-              className: "GameAchievementsPanelCount",
-              children: mi("achievements:gameToEarn", {
-                count: Ti.total.toLocaleString(li.code)
-              })
-            })]
-          }), (0, ti.jsxs)("div", {
-            className: "GameAchievementsPanelList",
-            children: [(Qi ? si : si.slice(0, ji)).map((ii => (0, ti.jsx)(gi, {
-              view: ii,
-              context: ki
-            }, ii.key))), Qi && Oi.length > 0 && (0, ti.jsx)(ri, {
-              secrets: Oi
-            })]
-          }), ni && (0, ti.jsx)(Pi.U, {
-            className: "GameAchievementsPanelMore SmallTextLight",
+        children: Array.from({
+          length: aZ ? yZ.c : rZ.length
+        }, ((ZZ, fZ) => {
+          const aZ = fZ < rZ.length ? rZ[fZ] : null,
+            yZ = null === aZ ? null : pZ.e.getDefinition(aZ),
+            NZ = (0, IZ.jsxs)(IZ.Fragment, {
+              children: [null !== aZ && (0, IZ.jsx)(CZ, {
+                achievementKey: aZ,
+                unlockedAt: null
+              }), !QZ && yZ && (0, IZ.jsx)("span", {
+                className: "AchievementShowcaseSlotTitle",
+                children: yZ.title
+              })]
+            });
+          return GZ && null !== aZ && yZ ? (0, IZ.jsx)("button", {
+            type: "button",
+            className: "AchievementShowcaseSlot Pickable",
+            "aria-label": yZ.title,
             onClick: () => {
-              zi(!Qi)
+              GZ(aZ)
             },
-            children: Qi ? mi("achievements:showLess") : mi("achievements:showAll", {
-              count: di.length.toLocaleString(li.code)
-            })
-          })]
-        })
+            children: NZ
+          }, aZ) : (0, IZ.jsx)("div", {
+            className: sZ()("AchievementShowcaseSlot", {
+              Empty: null === yZ
+            }),
+            children: NZ
+          }, null !== aZ && void 0 !== aZ ? aZ : `empty${fZ}`)
+        }))
       })
     }
   },
-  39455: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ei
+  42551: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      ProfileCardAchievements: () => CZ,
+      default: () => IZ
     });
-    const ei = 10
+    QZ(42554);
+    var aZ = QZ(42144),
+      sZ = QZ(1509),
+      GZ = QZ(1829),
+      pZ = QZ(42557),
+      yZ = QZ(42598),
+      rZ = QZ(42612),
+      NZ = QZ(42620),
+      gZ = QZ(1395);
+
+    function IZ(ZZ) {
+      let {
+        player: fZ
+      } = ZZ;
+      const QZ = (0, rZ.usePlayerAchievements)((0, rZ.getPlayerAchievementsRequest)(fZ));
+      return "loaded" === QZ.status && null !== QZ.response.achView && (0, NZ.t)(QZ.response.achView, !1) ? (0, gZ.jsx)(CZ, {
+        view: QZ.response.achView
+      }) : null
+    }
+
+    function CZ(ZZ) {
+      var fZ;
+      let {
+        view: QZ
+      } = ZZ;
+      const {
+        t: rZ,
+        selectedLanguage: NZ
+      } = (0, sZ.J)();
+      if (!aZ.c && 0 === QZ.achShowcase.length) return null;
+      const IZ = (0, aZ.m)(null !== (fZ = QZ.achXp) && void 0 !== fZ ? fZ : 0);
+      return (0, gZ.jsxs)("div", {
+        className: "ProfileCardAchievements",
+        children: [aZ.c && (0, gZ.jsxs)("span", {
+          className: "ProfileCardAchievementsLevel SmallTextBold",
+          title: (0, yZ.R)(rZ, NZ.code, IZ),
+          style: {
+            color: (0, aZ.i)(IZ.level)
+          },
+          children: [(0, gZ.jsx)(GZ.d, {
+            name: "trophy"
+          }), rZ("achievements:accountLevel", {
+            level: IZ.level.toLocaleString(NZ.code)
+          })]
+        }), (0, gZ.jsx)(pZ.c, {
+          showcase: QZ.achShowcase,
+          compact: !0
+        })]
+      })
+    }
+  },
+  42612: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      getPlayerAchievementsRequest: () => JZ,
+      invalidatePlayerAchievements: () => uZ,
+      prefetchPlayerAchievements: () => cZ,
+      usePlayerAchievements: () => bZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(2174),
+      GZ = QZ.n(sZ),
+      pZ = QZ(459),
+      yZ = QZ(472),
+      rZ = QZ(2379),
+      NZ = QZ(1957),
+      gZ = QZ(2195),
+      IZ = QZ(2188),
+      CZ = QZ(1422);
+    const KZ = new(GZ())({
+        ttl: 6e4,
+        max: 100
+      }),
+      vZ = new Set;
+
+    function uZ() {
+      KZ.clear();
+      for (const ZZ of vZ) ZZ()
+    }
+
+    function qZ(ZZ) {
+      var fZ, QZ, aZ;
+      return `${null!==(fZ=ZZ.playerUrlId)&&void 0!==fZ?fZ:""}|${null!==(QZ=ZZ.playerLowerCaseName)&&void 0!==QZ?QZ:""}|${null!==(aZ=ZZ.achScope)&&void 0!==aZ?aZ:""}|${!0===ZZ.achAll}`
+    }
+    const zZ = new Set([420, 435]),
+      hZ = new WeakSet;
+    const oZ = 1500;
+
+    function nZ(ZZ, fZ) {
+      const QZ = qZ(fZ),
+        aZ = KZ.get(QZ);
+      if ((null === aZ || void 0 === aZ ? void 0 : aZ.userContext) === ZZ) return aZ.response;
+      const sZ = async function(ZZ, fZ) {
+        try {
+          return await ZZ()
+        } catch (aZ) {
+          var QZ;
+          if (!(aZ instanceof pZ.e) || 429 !== aZ.httpCode) throw aZ;
+          if (await (0, yZ.N)((0, gZ.k)(Math.max(oZ, null !== (QZ = aZ.retryAfterMs) && void 0 !== QZ ? QZ : 0))), !fZ()) throw hZ.add(aZ), aZ;
+          return ZZ()
+        }
+      }((() => NZ.c.makeSocialApiRequest("/social/get-player-achievements", ZZ, fZ)), (() => {
+        var ZZ;
+        return (null === (ZZ = KZ.get(QZ)) || void 0 === ZZ ? void 0 : ZZ.response) === sZ
+      })).then((ZZ => function(ZZ) {
+        var fZ, QZ;
+        return null === ZZ.achView ? ZZ : {
+          ...ZZ,
+          achReleasedScopes: null !== (fZ = ZZ.achReleasedScopes) && void 0 !== fZ ? fZ : [],
+          achOwnAll: null !== (QZ = ZZ.achOwnAll) && void 0 !== QZ ? QZ : null
+        }
+      }(ZZ)));
+      return KZ.set(QZ, {
+        userContext: ZZ,
+        response: sZ
+      }), sZ.catch((ZZ => {
+        var fZ;
+        ! function(ZZ) {
+          ZZ instanceof pZ.e && zZ.has(ZZ.httpCode) || ZZ instanceof Error && hZ.has(ZZ) || (0, rZ.reportClientError)("uncaught", ZZ, `achievements_${(0,IZ.i)(ZZ)}`)
+        }(ZZ), (null === (fZ = KZ.get(QZ)) || void 0 === fZ ? void 0 : fZ.response) === sZ && KZ.delete(QZ)
+      })), sZ
+    }
+
+    function JZ(ZZ) {
+      return ZZ.urlId ? {
+        playerUrlId: ZZ.urlId
+      } : {
+        playerLowerCaseName: ZZ.name.toLowerCase()
+      }
+    }
+
+    function cZ(ZZ, fZ) {
+      nZ(ZZ, JZ(fZ))
+    }
+
+    function bZ(ZZ) {
+      const {
+        userContext: fZ,
+        isUserContextUpdating: QZ
+      } = (0, CZ.d)(), sZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.playerUrlId, GZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.playerLowerCaseName, pZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.achScope, yZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.achAll, rZ = ZZ && qZ(ZZ), [NZ, gZ] = (0, aZ.useState)({
+        key: null,
+        userContext: null,
+        state: {
+          status: "loading"
+        }
+      }), [IZ, KZ] = (0, aZ.useState)(0);
+      return (0, aZ.useEffect)((() => {
+        const ZZ = () => {
+          KZ((ZZ => ZZ + 1))
+        };
+        return vZ.add(ZZ), () => {
+          vZ.delete(ZZ)
+        }
+      }), []), (0, aZ.useEffect)((() => {
+        if (null === rZ || QZ) return;
+        let ZZ = !0;
+        return gZ((ZZ => ZZ.key === rZ && ZZ.userContext === fZ && "loaded" === ZZ.state.status ? ZZ : {
+          key: rZ,
+          userContext: fZ,
+          state: {
+            status: "loading"
+          }
+        })), nZ(fZ, {
+          playerUrlId: sZ,
+          playerLowerCaseName: GZ,
+          achScope: pZ,
+          achAll: yZ
+        }).then((QZ => {
+          ZZ && gZ({
+            key: rZ,
+            userContext: fZ,
+            state: {
+              status: "loaded",
+              response: QZ
+            }
+          })
+        })).catch((QZ => {
+          console.error("Failed to load player achievements", QZ), ZZ && gZ({
+            key: rZ,
+            userContext: fZ,
+            state: {
+              status: "failed"
+            }
+          })
+        })), () => {
+          ZZ = !1
+        }
+      }), [rZ, QZ, fZ, IZ]), NZ.key === rZ ? NZ.state : {
+        status: "loading"
+      }
+    }
+  },
+  42620: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => CZ,
+      e: () => rZ,
+      h: () => IZ,
+      l: () => NZ,
+      p: () => pZ,
+      t: () => yZ
+    });
+    var aZ = QZ(42574),
+      sZ = QZ(4775),
+      GZ = QZ(4768);
+
+    function pZ(ZZ) {
+      return ZZ.achRecent.length > 0 || ZZ.achSets.some((ZZ => ZZ.achUnlocked > 0))
+    }
+
+    function yZ(ZZ, fZ) {
+      var QZ;
+      return fZ || (null !== (QZ = ZZ.achXp) && void 0 !== QZ ? QZ : 0) > 0 || pZ(ZZ)
+    }
+
+    function rZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : aZ.e;
+      const pZ = [],
+        yZ = [];
+      let rZ = 0;
+      for (const aZ of ZZ) {
+        const ZZ = QZ.getDefinition(aZ);
+        ZZ && QZ.givesClaimAt(aZ, fZ) && (QZ.isClaimableIn(aZ, []) ? (pZ.push(aZ), rZ += (0, sZ.ib)(ZZ)) : yZ.push((0, GZ.i)(aZ).scope))
+      }
+      if (0 === pZ.length && 0 === yZ.length) return null;
+      const NZ = new Set(yZ);
+      return {
+        keys: pZ,
+        xp: rZ,
+        inGames: yZ.length,
+        inGameScope: 1 === NZ.size ? [...NZ][0] : null
+      }
+    }
+
+    function NZ(ZZ) {
+      return ZZ.achSets.filter((ZZ => ZZ.achScope !== sZ.pb && ZZ.achUnlocked > 0)).sort(((ZZ, fZ) => fZ.achUnlocked - ZZ.achUnlocked || fZ.achUnlocked / fZ.achTotal - ZZ.achUnlocked / ZZ.achTotal))
+    }
+    const gZ = 4;
+
+    function IZ(ZZ) {
+      return ZZ > gZ + 1 ? gZ : ZZ
+    }
+
+    function CZ(ZZ) {
+      return ZZ.achRecent.filter((fZ => null === fZ.achKey || !ZZ.achShowcase.includes(fZ.achKey)))
+    }
+  },
+  42144: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => sZ,
+      f: () => uZ,
+      i: () => vZ,
+      m: () => IZ
+    });
+    var aZ = QZ(39965);
+    const sZ = !1,
+      GZ = 12e3,
+      pZ = 101,
+      yZ = aZ.b,
+      rZ = (() => {
+        const ZZ = (GZ / 1e3) ** (1 / (pZ - 2)),
+          fZ = 1e3 / yZ,
+          QZ = [0, 0];
+        for (let aZ = 2; aZ <= pZ; aZ++) QZ.push(QZ[aZ - 1] + Math.round(fZ * ZZ ** (aZ - 2)) * yZ);
+        return QZ
+      })();
+
+    function NZ(ZZ) {
+      return ZZ < pZ ? rZ[ZZ + 1] - rZ[ZZ] : GZ
+    }
+
+    function gZ(ZZ) {
+      return ZZ <= pZ ? rZ[Math.max(ZZ, 1)] : rZ[pZ] + (ZZ - pZ) * GZ
+    }
+
+    function IZ(ZZ) {
+      let fZ;
+      if (ZZ >= rZ[pZ]) fZ = pZ + Math.floor((ZZ - rZ[pZ]) / GZ);
+      else
+        for (fZ = 1; rZ[fZ + 1] <= ZZ;) fZ++;
+      return {
+        level: fZ,
+        xpIntoLevel: ZZ - gZ(fZ),
+        xpForNextLevel: NZ(fZ)
+      }
+    }
+    const CZ = [
+        ["plain", 1],
+        ["bronze", 10],
+        ["silver", 20],
+        ["gold", 30],
+        ["diamond", 40],
+        ["emerald", 60],
+        ["amethyst", 80],
+        ["ruby", 100]
+      ],
+      KZ = {
+        plain: "#959eab",
+        bronze: "#e3965a",
+        silver: "#aac6ea",
+        gold: "#f5d142",
+        diamond: "#66e6f5",
+        emerald: "#5fe08a",
+        amethyst: "#c79bff",
+        ruby: "#ff6b81"
+      };
+
+    function vZ(ZZ) {
+      return KZ[function(ZZ) {
+        var fZ;
+        return (null !== (fZ = CZ.findLast((fZ => {
+          let [, QZ] = fZ;
+          return ZZ >= QZ
+        }))) && void 0 !== fZ ? fZ : CZ[0])[0]
+      }(ZZ)]
+    }
+    const uZ = "trophy"
+  },
+  42606: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => rZ,
+      c: () => yZ,
+      e: () => CZ,
+      f: () => NZ,
+      j: () => KZ
+    });
+    var aZ = QZ(155),
+      sZ = QZ(4768),
+      GZ = QZ(4775),
+      pZ = QZ(4761);
+    const yZ = 3,
+      rZ = 64,
+      NZ = 20,
+      gZ = 64,
+      IZ = 1;
+    new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "allowanceFullAt", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
+
+    function CZ() {
+      return {
+        unlocks: (0, aZ.j)(),
+        claims: (0, aZ.j)(),
+        counters: (0, aZ.j)(),
+        modesPlayed: [],
+        showcase: [],
+        showcaseChosenAt: 0,
+        creatorGames: [],
+        seeds: (0, aZ.j)(),
+        companions: (0, aZ.j)(),
+        announcedOutOfGame: [],
+        allowanceFullAt: (0, aZ.j)(),
+        schema: IZ,
+        unknownFields: (0, aZ.j)()
+      }
+    }
+
+    function KZ(ZZ) {
+      const fZ = new Set(ZZ.filter((ZZ => {
+          var fZ;
+          return "string" === typeof ZZ && (null === (fZ = (0, sZ.i)(ZZ)) || void 0 === fZ ? void 0 : fZ.scope) === GZ.pb
+        }))),
+        QZ = pZ.g.filter((ZZ => fZ.has(ZZ)));
+      return [...new Set([...QZ, ...fZ])].slice(0, gZ)
+    }
+  },
+  39965: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => aZ
+    });
+    const aZ = 10
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

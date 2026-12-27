@@ -1,407 +1,407 @@
 export const id = 346;
 export const ids = [346];
 export const modules = {
-  44208: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Ri,
-      e: () => Yi,
-      g: () => zi,
-      j: () => Qi,
-      m: () => Xi,
-      p: () => Di
+  44760: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => sZ,
+      e: () => hZ,
+      f: () => zZ,
+      j: () => qZ,
+      m: () => uZ,
+      n: () => KZ
     });
-    const ei = 4,
-      Ri = 1e4;
-    let Wi = 0,
-      mi = 0,
-      li = 0,
-      Gi = 0,
-      Ii = 0,
-      vi = 0,
-      Si = !1;
-    const Pi = [];
+    const aZ = 4,
+      sZ = 1e4;
+    let GZ = 0,
+      pZ = 0,
+      yZ = 0,
+      rZ = 0,
+      NZ = 0,
+      gZ = 0,
+      IZ = !1;
+    const CZ = [];
 
-    function Di(ii) {
-      Pi.push(ii), Zi()
+    function KZ(ZZ) {
+      CZ.push(ZZ), vZ()
     }
 
-    function Zi() {
-      if (!Si) {
-        Si = !0;
+    function vZ() {
+      if (!IZ) {
+        IZ = !0;
         try {
-          for (; vi < ei && Pi.length > 0;) {
-            const ii = Pi.shift();
-            vi++;
-            let ui = !1;
-            const Ui = () => {
-                ui || (ui = !0, clearTimeout(ei), vi--, Zi())
+          for (; gZ < aZ && CZ.length > 0;) {
+            const ZZ = CZ.shift();
+            gZ++;
+            let fZ = !1;
+            const QZ = () => {
+                fZ || (fZ = !0, clearTimeout(aZ), gZ--, vZ())
               },
-              ei = setTimeout(Ui, Ri);
-            ii(Ui)
+              aZ = setTimeout(QZ, sZ);
+            ZZ(QZ)
           }
         } finally {
-          Si = !1
+          IZ = !1
         }
       }
     }
 
-    function Xi(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      Wi += Ui, mi += Ui * ii, li += Ui * ui
+    function uZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      GZ += QZ, pZ += QZ * ZZ, yZ += QZ * fZ
     }
 
-    function Qi() {
-      Gi++
+    function qZ() {
+      rZ++
     }
 
-    function zi() {
-      Ii++
+    function zZ() {
+      NZ++
     }
 
-    function Yi() {
+    function hZ() {
       return {
-        keptImages: Wi,
-        keptImageKiB: Math.round(mi / 1024),
-        keptDecodedKiB: Math.round(li / 1024),
-        imageRedecodes: Gi,
-        imageRedecodeFailures: Ii
+        keptImages: GZ,
+        keptImageKiB: Math.round(pZ / 1024),
+        keptDecodedKiB: Math.round(yZ / 1024),
+        imageRedecodes: rZ,
+        imageRedecodeFailures: NZ
       }
     }
   },
-  44107: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => ti,
-      f: () => Pi,
-      j: () => di,
-      k: () => Oi,
-      o: () => si,
-      r: () => Ti
+  44667: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => cZ,
+      f: () => CZ,
+      i: () => oZ,
+      j: () => JZ,
+      m: () => nZ,
+      q: () => bZ
     });
-    var ei = Ui(891),
-      Ri = Ui(22),
-      Wi = Ui(31),
-      mi = Ui(6343),
-      li = Ui(1609),
-      Gi = Ui(39203),
-      Ii = Ui(983),
-      vi = Ui(121),
-      Si = Ui(885);
+    var aZ = QZ(885),
+      sZ = QZ(20),
+      GZ = QZ(23),
+      pZ = QZ(6416),
+      yZ = QZ(1614),
+      rZ = QZ(39718),
+      NZ = QZ(979),
+      gZ = QZ(116),
+      IZ = QZ(877);
 
-    function Pi() {
-      var ii;
-      const ui = (0, mi.B)(),
-        Ui = function(ii, ui) {
+    function CZ() {
+      var ZZ;
+      const fZ = (0, pZ.H)(),
+        QZ = function(ZZ, fZ) {
           return {
-            sampleCount: ii.antiAliasing ? 4 : 1,
-            n: (0, mi.t)(ii.pixelScale, ui),
-            pixelated: (0, mi.r)(ii.pixelSmoothing)
+            sampleCount: ZZ.antiAliasing ? 4 : 1,
+            n: (0, pZ.y)(ZZ.pixelScale, fZ),
+            pixelated: (0, pZ.u)(ZZ.pixelSmoothing)
           }
-        }(Ri.c.get("clientEscMenuOptions"), ui);
-      return Ui.sampleCount > 1 && (0, Gi.e)() && (Ui.sampleCount = 1), Ui.n = null !== (ii = (0, Gi.C)()) && void 0 !== ii ? ii : Ui.n, ei.i.includes((0, vi.getSoftwareRenderer)()) && (Ui.sampleCount = 1, Ui.n = Math.max(Ui.n, (0, mi.t)(Si.n.pixelScale, ui))), Ui
+        }(sZ.e.get("clientEscMenuOptions"), fZ);
+      return QZ.sampleCount > 1 && (0, rZ.d)() && (QZ.sampleCount = 1), QZ.n = null !== (ZZ = (0, rZ.v)()) && void 0 !== ZZ ? ZZ : QZ.n, aZ.h.includes((0, gZ.getSoftwareRenderer)()) && (QZ.sampleCount = 1, QZ.n = Math.max(QZ.n, (0, pZ.y)(IZ.s.pixelScale, fZ))), QZ
     }
-    let Di = null,
-      Zi = null;
-    const Xi = new Set;
-    let Qi = null;
+    let KZ = null,
+      vZ = null;
+    const uZ = new Set;
+    let qZ = null;
 
-    function zi() {
-      for (const ii of Xi) ii()
+    function zZ() {
+      for (const ZZ of uZ) ZZ()
     }
 
-    function Yi() {
-      if (null === Di) {
-        const ii = document.createElement("div");
-        ii.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", ii.setAttribute("aria-hidden", "true"), document.body.append(ii), Zi = ii, Di = new mi.b(ii, zi)
+    function hZ() {
+      if (null === KZ) {
+        const ZZ = document.createElement("div");
+        ZZ.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", ZZ.setAttribute("aria-hidden", "true"), document.body.append(ZZ), vZ = ZZ, KZ = new pZ.d(ZZ, zZ)
       }
-      return Di
+      return KZ
     }
 
-    function di(ii) {
-      const ui = (0, mi.h)(),
-        [Ui, ei] = Yi().size(ui);
-      return (0, mi.e)(Ui, ei, ui, ii.n)
+    function oZ(ZZ) {
+      const fZ = (0, pZ.l)(),
+        [QZ, aZ] = hZ().size(fZ);
+      return (0, pZ.j)(QZ, aZ, fZ, ZZ.n)
     }
 
-    function si(ii) {
-      var ui, Ui, ei, Ri;
-      const Wi = (0, mi.h)(),
-        [Gi, Ii] = Yi().size(Wi);
-      if (Gi <= 0 || Ii <= 0) return null;
-      const vi = (0, mi.e)(Gi, Ii, Wi, Pi().n);
-      return (0, mi.c)(ii, vi), ii.style.left = `${null!==(ui=null===(Ui=Qi)||void 0===Ui?void 0:Ui.rect.left)&&void 0!==ui?ui:0}px`, ii.style.top = `${null!==(ei=null===(Ri=Qi)||void 0===Ri?void 0:Ri.rect.top)&&void 0!==ei?ei:0}px`, (0, li.tb)(ii.style, Qi), vi
+    function nZ(ZZ) {
+      var fZ, QZ, aZ, sZ;
+      const GZ = (0, pZ.l)(),
+        [rZ, NZ] = hZ().size(GZ);
+      if (rZ <= 0 || NZ <= 0) return null;
+      const gZ = (0, pZ.j)(rZ, NZ, GZ, CZ().n);
+      return (0, pZ.h)(ZZ, gZ), ZZ.style.left = `${null!==(fZ=null===(QZ=qZ)||void 0===QZ?void 0:QZ.rect.left)&&void 0!==fZ?fZ:0}px`, ZZ.style.top = `${null!==(aZ=null===(sZ=qZ)||void 0===sZ?void 0:sZ.rect.top)&&void 0!==aZ?aZ:0}px`, (0, yZ.Fb)(ZZ.style, qZ), gZ
     }
 
-    function Oi(ii) {
-      Qi = ii, Yi(), (0, li.mb)(Zi.style, ii, ""), zi()
+    function JZ(ZZ) {
+      qZ = ZZ, hZ(), (0, yZ.wb)(vZ.style, ZZ, ""), zZ()
     }
 
-    function ti(ii, ui) {
-      ii.style.imageRendering = (0, mi.E)(ui.pixelated)
+    function cZ(ZZ, fZ) {
+      ZZ.style.imageRendering = (0, pZ.I)(fZ.pixelated)
     }
 
-    function Ti(ii, ui) {
-      const Ui = (0, Wi.k)("appManagerUpdated|clientEscMenuOptions", (() => {
-          ti(ii, Pi()), ui()
+    function bZ(ZZ, fZ) {
+      const QZ = (0, GZ.p)("appManagerUpdated|clientEscMenuOptions", (() => {
+          cZ(ZZ, CZ()), fZ()
         })),
-        ei = (0, Gi.M)(ui),
-        Ri = (0, Ii.s)(ui);
-      return Yi(), Xi.add(ui), () => {
-        Ui(), ei(), Ri(), Xi.delete(ui)
+        aZ = (0, rZ.H)(fZ),
+        sZ = (0, NZ.p)(fZ);
+      return hZ(), uZ.add(fZ), () => {
+        QZ(), aZ(), sZ(), uZ.delete(fZ)
       }
     }
   },
-  44184: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      D: () => iu,
-      G: () => uu,
-      I: () => Ji,
-      e: () => Yi,
-      g: () => si,
-      k: () => xi,
-      l: () => Oi,
-      p: () => Li,
-      s: () => qi,
-      v: () => yi,
-      x: () => Bi,
-      z: () => wi
+  44739: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      A: () => mZ,
+      E: () => jZ,
+      G: () => BZ,
+      K: () => RZ,
+      b: () => hZ,
+      c: () => nZ,
+      g: () => DZ,
+      k: () => JZ,
+      n: () => xZ,
+      r: () => AZ,
+      t: () => HZ,
+      x: () => lZ
     });
-    var ei = Ui(3395),
-      Ri = Ui(1612),
-      Wi = Ui(44188),
-      mi = Ui(1208),
-      li = Ui(829),
-      Gi = Ui(6212),
-      Ii = Ui(6228),
-      vi = Ui(44208),
-      Si = Ui(39216);
-    const Pi = 8388608,
-      Di = 65536;
-    const Zi = 1e3,
-      Xi = 3e4,
-      Qi = vi.c,
-      zi = 2,
-      Yi = 6e4,
-      di = 2;
-    class si extends Error {
-      constructor(ii, ui, Ui) {
-        super(`${"fetch"===ii?"fetching":"decoding"} ${ui} failed`, Ui), this.stage = ii, this.source = ui, this.name = "ShellImageError"
+    var aZ = QZ(3420),
+      sZ = QZ(1621),
+      GZ = QZ(44742),
+      pZ = QZ(1247),
+      yZ = QZ(826),
+      rZ = QZ(6303),
+      NZ = QZ(6314),
+      gZ = QZ(44760),
+      IZ = QZ(39726);
+    const CZ = 8388608,
+      KZ = 65536;
+    const vZ = 1e3,
+      uZ = 3e4,
+      qZ = gZ.d,
+      zZ = 2,
+      hZ = 6e4,
+      oZ = 2;
+    class nZ extends Error {
+      constructor(ZZ, fZ, QZ) {
+        super(`${"fetch"===ZZ?"fetching":"decoding"} ${fZ} failed`, QZ), this.stage = ZZ, this.source = fZ, this.name = "ShellImageError"
       }
     }
-    async function Oi(ii) {
-      let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ei.I,
-        Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return gi(await ti(ii, ui), "string" === typeof ii ? ii : null, Ui)
+    async function JZ(ZZ) {
+      let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aZ.v,
+        QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return WZ(await cZ(ZZ, fZ), "string" === typeof ZZ ? ZZ : null, QZ)
     }
-    async function ti(ii, ui) {
-      if ("string" !== typeof ii) return ii;
+    async function cZ(ZZ, fZ) {
+      if ("string" !== typeof ZZ) return ZZ;
       try {
-        return await ui(ii)
-      } catch (Ui) {
-        throw new si("fetch", ii, {
-          cause: Ui
+        return await fZ(ZZ)
+      } catch (QZ) {
+        throw new nZ("fetch", ZZ, {
+          cause: QZ
         })
       }
     }
-    let Ti = null;
+    let bZ = null;
 
-    function qi(ii) {
-      Ti = ii
+    function AZ(ZZ) {
+      bZ = ZZ
     }
-    async function gi(ii, ui, Ui) {
-      const ei = Ti,
-        Ri = null === ei ? 0 : performance.now();
-      let Wi, mi = 0;
+    async function WZ(ZZ, fZ, QZ) {
+      const aZ = bZ,
+        sZ = null === aZ ? 0 : performance.now();
+      let GZ, pZ = 0;
       try {
-        const ui = new Blob([ii.slice()], {
+        const fZ = new Blob([ZZ.slice()], {
             type: "image/png"
           }),
-          Ri = createImageBitmap(ui, {
+          sZ = createImageBitmap(fZ, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none",
-            imageOrientation: Ui
+            imageOrientation: QZ
           });
-        mi = null === ei ? 0 : performance.now(), Wi = await Ri
-      } catch (li) {
-        throw new si("decode", null !== ui && void 0 !== ui ? ui : `${ii.byteLength} bytes`, {
-          cause: li
+        pZ = null === aZ ? 0 : performance.now(), GZ = await sZ
+      } catch (yZ) {
+        throw new nZ("decode", null !== fZ && void 0 !== fZ ? fZ : `${ZZ.byteLength} bytes`, {
+          cause: yZ
         })
       }
-      if (null !== ei) try {
-        ei({
-          url: ui,
-          bytes: ii.byteLength,
-          width: Wi.width,
-          height: Wi.height,
-          startMs: Ri,
-          returnedMs: mi,
+      if (null !== aZ) try {
+        aZ({
+          url: fZ,
+          bytes: ZZ.byteLength,
+          width: GZ.width,
+          height: GZ.height,
+          startMs: sZ,
+          returnedMs: pZ,
           resolvedMs: performance.now()
         })
-      } catch (Gi) {
-        console.warn("an image decode listener threw", Gi)
+      } catch (rZ) {
+        console.warn("an image decode listener threw", rZ)
       }
-      return Wi
+      return GZ
     }
-    async function ri(ii, ui, Ui) {
-      const ei = URL.createObjectURL(new Blob([ii.slice()], {
+    async function SZ(ZZ, fZ, QZ) {
+      const aZ = URL.createObjectURL(new Blob([ZZ.slice()], {
         type: "image/png"
       }));
       try {
-        const ii = new Image;
-        return ii.src = ei, await ii.decode(), await createImageBitmap(ii, {
+        const ZZ = new Image;
+        return ZZ.src = aZ, await ZZ.decode(), await createImageBitmap(ZZ, {
           premultiplyAlpha: "none",
           colorSpaceConversion: "none",
-          imageOrientation: Ui
+          imageOrientation: QZ
         })
-      } catch (Ri) {
-        throw new si("decode", null !== ui && void 0 !== ui ? ui : `${ii.byteLength} bytes`, {
-          cause: Ri
+      } catch (sZ) {
+        throw new nZ("decode", null !== fZ && void 0 !== fZ ? fZ : `${ZZ.byteLength} bytes`, {
+          cause: sZ
         })
       } finally {
-        URL.revokeObjectURL(ei)
+        URL.revokeObjectURL(aZ)
       }
     }
-    let ki = null;
-    const ji = new Map;
-    let ni = 1;
-    const Vi = new Map;
+    let LZ = null;
+    const eZ = new Map;
+    let MZ = 1;
+    const XZ = new Map;
 
-    function Hi(ii) {
+    function dZ(ZZ) {
       if ("undefined" === typeof window) return null;
-      const ui = new URLSearchParams(window.location.search).get(ii);
-      if (null !== ui) return ui;
+      const fZ = new URLSearchParams(window.location.search).get(ZZ);
+      if (null !== fZ) return fZ;
       try {
-        return window.localStorage.getItem(ii)
+        return window.localStorage.getItem(ZZ)
       } catch {
         return null
       }
     }
 
-    function Ei() {
-      var ii;
-      if (void 0 === (null === (ii = ki) || void 0 === ii ? void 0 : ii.yii) || (0, Ii.j)()) return !1;
-      const ui = Hi("labImageLevels");
-      return "on" === ui || "off" === ui ? "on" === ui : (0, Si.d)()
+    function EZ() {
+      var ZZ;
+      if (void 0 === (null === (ZZ = LZ) || void 0 === ZZ ? void 0 : ZZ.SZZ) || (0, NZ.q)()) return !1;
+      const fZ = dZ("labImageLevels");
+      return "on" === fZ || "off" === fZ ? "on" === fZ : (0, IZ.c)()
     }
-    let fi = !1;
-    async function Ni(ii, ui, Ui) {
-      if (!Ei()) return null;
-      const ei = await (0, Wi.l)(ii, "flipY" === ui, Ui.bleed).catch((ii => (console.warn("[shellImages] an image's levels couldn't be asked for; it loads as a bitmap", ii), "not_sent")));
-      return "string" === typeof ei ? (Gi = ei, fi || (fi = !0, console.warn(`[shellImages] an image loads without its mip levels, which the GPU draws: ${Gi} (said once a page)`), (0, Ri.logClientLineFromEveryPage)("image_levels_missing", {
-        ...(0, mi.e)(),
-        why: Gi,
-        site: li.siteUsed
-      })), null) : Ki(ei);
-      var Gi
-    }
-
-    function yi(ii) {
-      return Ei() ? Ki(ii()) : null
+    let tZ = !1;
+    async function iZ(ZZ, fZ, QZ) {
+      if (!EZ()) return null;
+      const aZ = await (0, GZ.j)(ZZ, "flipY" === fZ, QZ.bleed).catch((ZZ => (console.warn("[shellImages] an image's levels couldn't be asked for; it loads as a bitmap", ZZ), "not_sent")));
+      return "string" === typeof aZ ? (rZ = aZ, tZ || (tZ = !0, console.warn(`[shellImages] an image loads without its mip levels, which the GPU draws: ${rZ} (said once a page)`), (0, sZ.logClientLineFromEveryPage)("image_levels_missing", {
+        ...(0, pZ.d)(),
+        why: rZ,
+        site: yZ.siteUsed
+      })), null) : PZ(aZ);
+      var rZ
     }
 
-    function Ki(ii) {
-      var ui;
+    function HZ(ZZ) {
+      return EZ() ? PZ(ZZ()) : null
+    }
+
+    function PZ(ZZ) {
+      var fZ;
       let {
-        width: Ui,
-        height: ei,
-        texels: Ri
-      } = ii;
-      if (void 0 === (null === (ui = ki) || void 0 === ui ? void 0 : ui.yii)) return null;
-      const Wi = ni++;
-      return ki.yii(Wi, Ui, ei, Ri), {
-        id: Wi,
-        width: Ui,
-        height: ei
+        width: QZ,
+        height: aZ,
+        texels: sZ
+      } = ZZ;
+      if (void 0 === (null === (fZ = LZ) || void 0 === fZ ? void 0 : fZ.SZZ)) return null;
+      const GZ = MZ++;
+      return LZ.SZZ(GZ, QZ, aZ, sZ), {
+        id: GZ,
+        width: QZ,
+        height: aZ
       }
     }
-    const ci = new Map,
-      oi = new Map;
-    let Fi = null;
+    const UZ = new Map,
+      kZ = new Map;
+    let VZ = null;
 
-    function xi(ii) {
-      var ui;
-      if (ki = ii, null !== ii) {
-        null === (ui = ii.gJ) || void 0 === ui || ui.call(ii, Mi), Ei() && (0, Wi.t)();
-        for (const [ui, Ui] of ji) ai(ii, ui, Ui);
-        ji.clear()
+    function DZ(ZZ) {
+      var fZ;
+      if (LZ = ZZ, null !== ZZ) {
+        null === (fZ = ZZ.pT) || void 0 === fZ || fZ.call(ZZ, FZ), EZ() && (0, GZ.o)();
+        for (const [fZ, QZ] of eZ) YZ(ZZ, fZ, QZ);
+        eZ.clear()
       }
     }
 
-    function ai(ii, ui, Ui) {
-      Vi.has(ui) && void 0 !== ii.xJ ? ii.xJ(ui, Ui) : ii.HJ(ui, Ui)
+    function YZ(ZZ, fZ, QZ) {
+      XZ.has(fZ) && void 0 !== ZZ.lT ? ZZ.lT(fZ, QZ) : ZZ.rT(fZ, QZ)
     }
 
-    function Ai(ii, ui) {
-      ki ? ai(ki, ii, ui) : ji.set(ii, ui)
+    function OZ(ZZ, fZ) {
+      LZ ? YZ(LZ, ZZ, fZ) : eZ.set(ZZ, fZ)
     }
 
-    function Mi(ii) {
-      const ui = Vi.get(ii);
-      void 0 !== ui && (ui.wanted = !0, bi(ii, ui))
+    function FZ(ZZ) {
+      const fZ = XZ.get(ZZ);
+      void 0 !== fZ && (fZ.wanted = !0, TZ(ZZ, fZ))
     }
 
-    function bi(ii, ui) {
-      if (ui.trying || !ui.wanted || Vi.get(ii) !== ui) return;
-      const Ui = function(ii) {
-        const ui = null === ii.rederive && "function" === typeof Image && "undefined" !== typeof URL && "function" === typeof URL.createObjectURL,
-          Ui = ui && ii.failures >= di && ii.failures % 2 === 0 ? "image" : "blob";
-        if (ii.unsettled[Ui] < zi) return Ui;
-        const ei = "image" === Ui ? "blob" : "image";
-        return ("blob" === ei || ui) && ii.unsettled[ei] < zi ? ei : null
-      }(ui);
-      null !== Ui ? (ui.trying = !0, (0, vi.p)((ei => {
-        Vi.get(ii) === ui && ui.wanted ? function(ii, ui, Ui, ei) {
-          ui.unsettled[Ui]++;
-          let Ri = !1;
-          const Wi = setTimeout((() => {
-              li(new Error(`unsettled after ${Qi} ms`))
-            }), Qi),
-            mi = () => !Ri && (Ri = !0, clearTimeout(Wi), ui.trying = !1, ei(), !0),
-            li = Ui => {
-              mi() && Vi.get(ii) === ui && ui.wanted && (ui.failures++, (0, vi.g)(), 1 === ui.failures && console.warn(`shellImages: decoding image ${ii} again failed; trying again until it decodes`, Ui), setTimeout((() => {
-                bi(ii, ui)
-              }), Math.min(Zi * 2 ** (ui.failures - 1), Xi)))
+    function TZ(ZZ, fZ) {
+      if (fZ.trying || !fZ.wanted || XZ.get(ZZ) !== fZ) return;
+      const QZ = function(ZZ) {
+        const fZ = null === ZZ.rederive && "function" === typeof Image && "undefined" !== typeof URL && "function" === typeof URL.createObjectURL,
+          QZ = fZ && ZZ.failures >= oZ && ZZ.failures % 2 === 0 ? "image" : "blob";
+        if (ZZ.unsettled[QZ] < zZ) return QZ;
+        const aZ = "image" === QZ ? "blob" : "image";
+        return ("blob" === aZ || fZ) && ZZ.unsettled[aZ] < zZ ? aZ : null
+      }(fZ);
+      null !== QZ ? (fZ.trying = !0, (0, gZ.n)((aZ => {
+        XZ.get(ZZ) === fZ && fZ.wanted ? function(ZZ, fZ, QZ, aZ) {
+          fZ.unsettled[QZ]++;
+          let sZ = !1;
+          const GZ = setTimeout((() => {
+              yZ(new Error(`unsettled after ${qZ} ms`))
+            }), qZ),
+            pZ = () => !sZ && (sZ = !0, clearTimeout(GZ), fZ.trying = !1, aZ(), !0),
+            yZ = QZ => {
+              pZ() && XZ.get(ZZ) === fZ && fZ.wanted && (fZ.failures++, (0, gZ.f)(), 1 === fZ.failures && console.warn(`shellImages: decoding image ${ZZ} again failed; trying again until it decodes`, QZ), setTimeout((() => {
+                TZ(ZZ, fZ)
+              }), Math.min(vZ * 2 ** (fZ.failures - 1), uZ)))
             };
-          let Gi = !0;
-          const Ii = () => {
-              Gi && (Gi = !1, ui.unsettled[Ui]--, ui.blocked && (ui.blocked = !1, bi(ii, ui)))
+          let rZ = !0;
+          const NZ = () => {
+              rZ && (rZ = !1, fZ.unsettled[QZ]--, fZ.blocked && (fZ.blocked = !1, TZ(ZZ, fZ)))
             },
-            Si = setTimeout(Ii, Yi),
-            Pi = () => {
-              clearTimeout(Si), Ii()
+            IZ = setTimeout(NZ, hZ),
+            CZ = () => {
+              clearTimeout(IZ), NZ()
             };
-          (async function(ii, ui) {
-            if (null !== ii.rederive) return ii.rederive();
-            return ("image" === ui ? ri : gi)(ii.bytes, ii.url, ii.orientation)
-          })(ui, Ui).then((Ui => {
-            mi(), Vi.get(ii) === ui && ui.wanted ? (ui.wanted = !1, ui.failures = 0, (0, vi.j)(), Ai(ii, Ui)) : Ui.close(), Pi()
-          }), (ii => {
-            li(ii), Pi()
+          (async function(ZZ, fZ) {
+            if (null !== ZZ.rederive) return ZZ.rederive();
+            return ("image" === fZ ? SZ : WZ)(ZZ.bytes, ZZ.url, ZZ.orientation)
+          })(fZ, QZ).then((QZ => {
+            pZ(), XZ.get(ZZ) === fZ && fZ.wanted ? (fZ.wanted = !1, fZ.failures = 0, (0, gZ.j)(), OZ(ZZ, QZ)) : QZ.close(), CZ()
+          }), (ZZ => {
+            yZ(ZZ), CZ()
           }))
-        }(ii, ui, Ui, ei) : (ui.trying = !1, ei())
-      }))) : ui.blocked = !0
+        }(ZZ, fZ, QZ, aZ) : (fZ.trying = !1, aZ())
+      }))) : fZ.blocked = !0
     }
 
-    function Ji() {
-      var ii;
-      return "function" === typeof(null === (ii = ki) || void 0 === ii ? void 0 : ii.Kii)
+    function RZ() {
+      var ZZ;
+      return "function" === typeof(null === (ZZ = LZ) || void 0 === ZZ ? void 0 : ZZ.LZZ)
     }
 
-    function wi(ii, ui, Ui) {
-      const ei = ki;
-      if (void 0 === (null === ei || void 0 === ei ? void 0 : ei.Kii)) return null;
-      const Ri = ni++;
-      return ei.Kii(Ri, ui, Ui, ii), Ri
+    function mZ(ZZ, fZ, QZ) {
+      const aZ = LZ;
+      if (void 0 === (null === aZ || void 0 === aZ ? void 0 : aZ.LZZ)) return null;
+      const sZ = MZ++;
+      return aZ.LZZ(sZ, fZ, QZ, ZZ), sZ
     }
 
-    function Bi(ii, ui, Ui, ei) {
-      const Ri = ni++;
-      if ((0, Ii.j)()) {
-        const Wi = ii.width * ii.height * 4;
-        Vi.set(Ri, {
-          bytes: ui,
-          rederive: Ui,
-          decodedBytes: Wi,
-          url: ei,
+    function lZ(ZZ, fZ, QZ, aZ) {
+      const sZ = MZ++;
+      if ((0, NZ.q)()) {
+        const GZ = ZZ.width * ZZ.height * 4;
+        XZ.set(sZ, {
+          bytes: fZ,
+          rederive: QZ,
+          decodedBytes: GZ,
+          url: aZ,
           orientation: "none",
           wanted: !1,
           trying: !1,
@@ -411,65 +411,65 @@ export const modules = {
           },
           blocked: !1,
           failures: 0
-        }), (0, vi.m)(ui.byteLength, Wi)
+        }), (0, gZ.m)(fZ.byteLength, GZ)
       }
-      return Ai(Ri, ii), Ri
+      return OZ(sZ, ZZ), sZ
     }
-    async function Li(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ei.I,
-        Ri = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        Wi = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        mi = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
-      if (Wi && "string" === typeof ui && function() {
-          if (null === Fi) {
+    async function xZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : aZ.v,
+        sZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        GZ = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+        pZ = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
+      if (GZ && "string" === typeof fZ && function() {
+          if (null === VZ) {
             if ("undefined" === typeof window) return !1;
-            Fi = "off" !== Hi("labAtlasReuse")
+            VZ = "off" !== dZ("labAtlasReuse")
           }
-          return Fi
+          return VZ
         }()) {
-        const ei = function(ii, ui, Ui, ei) {
-          const Ri = `${Ui} ${ii}`,
-            Wi = ci.get(Ri);
-          if (void 0 === Wi) {
-            const Wi = {
-              key: Ri,
-              holders: new Set([ei]),
-              loaded: Ci(ii, ui, Ui, !0)
+        const aZ = function(ZZ, fZ, QZ, aZ) {
+          const sZ = `${QZ} ${ZZ}`,
+            GZ = UZ.get(sZ);
+          if (void 0 === GZ) {
+            const GZ = {
+              key: sZ,
+              holders: new Set([aZ]),
+              loaded: wZ(ZZ, fZ, QZ, !0)
             };
-            return ci.set(Ri, Wi), Wi.loaded.then((ii => {
-              oi.set(ii.id, Wi)
+            return UZ.set(sZ, GZ), GZ.loaded.then((ZZ => {
+              kZ.set(ZZ.id, GZ)
             }), (() => {
-              ci.get(Ri) === Wi && ci.delete(Ri)
-            })), Wi.loaded
+              UZ.get(sZ) === GZ && UZ.delete(sZ)
+            })), GZ.loaded
           }
-          if (Wi.holders.has(ei)) return null;
-          return Wi.holders.add(ei), Wi.loaded.catch((() => Ci(ii, ui, Ui, !0)))
-        }(ui, Ui, Ri, ii);
-        if (null !== ei) return ei
+          if (GZ.holders.has(aZ)) return null;
+          return GZ.holders.add(aZ), GZ.loaded.catch((() => wZ(ZZ, fZ, QZ, !0)))
+        }(fZ, QZ, sZ, ZZ);
+        if (null !== aZ) return aZ
       }
-      return Ci(ui, Ui, Ri, Wi, mi)
+      return wZ(fZ, QZ, sZ, GZ, pZ)
     }
-    async function Ci(ii, ui, Ui, ei) {
-      let Ri = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-      const Wi = "string" === typeof ii ? ii : null,
-        mi = await ti(ii, ui),
-        li = null === Ri ? null : await Ni(mi, Ui, Ri);
-      if (null !== li) return li;
-      const Si = await gi(mi, Wi, Ui),
+    async function wZ(ZZ, fZ, QZ, aZ) {
+      let sZ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+      const GZ = "string" === typeof ZZ ? ZZ : null,
+        pZ = await cZ(ZZ, fZ),
+        yZ = null === sZ ? null : await iZ(pZ, QZ, sZ);
+      if (null !== yZ) return yZ;
+      const IZ = await WZ(pZ, GZ, QZ),
         {
-          width: Zi,
-          height: Xi
-        } = Si,
-        Qi = ni++,
-        zi = Zi * Xi * 4;
-      if (ei && zi >= ((0, Gi.j)() ? Di : Pi) || (0, Ii.j)()) {
-        const ii = 0 === mi.byteOffset && mi.byteLength === mi.buffer.byteLength ? mi : mi.slice();
-        Vi.set(Qi, {
-          bytes: ii,
+          width: vZ,
+          height: uZ
+        } = IZ,
+        qZ = MZ++,
+        zZ = vZ * uZ * 4;
+      if (aZ && zZ >= ((0, rZ.g)() ? KZ : CZ) || (0, NZ.q)()) {
+        const ZZ = 0 === pZ.byteOffset && pZ.byteLength === pZ.buffer.byteLength ? pZ : pZ.slice();
+        XZ.set(qZ, {
+          bytes: ZZ,
           rederive: null,
-          decodedBytes: zi,
-          url: Wi,
-          orientation: Ui,
+          decodedBytes: zZ,
+          url: GZ,
+          orientation: QZ,
           wanted: !1,
           trying: !1,
           unsettled: {
@@ -478,38 +478,38 @@ export const modules = {
           },
           blocked: !1,
           failures: 0
-        }), (0, vi.m)(ii.byteLength, zi)
+        }), (0, gZ.m)(ZZ.byteLength, zZ)
       }
-      return Ai(Qi, Si), {
-        id: Qi,
-        width: Zi,
-        height: Xi
+      return OZ(qZ, IZ), {
+        id: qZ,
+        width: vZ,
+        height: uZ
       }
     }
 
-    function iu(ii, ui) {
-      const Ui = oi.get(ui);
-      void 0 !== Ui && (!Ui.holders.delete(ii) || Ui.holders.size > 0) || Uu(ui)
+    function jZ(ZZ, fZ) {
+      const QZ = kZ.get(fZ);
+      void 0 !== QZ && (!QZ.holders.delete(ZZ) || QZ.holders.size > 0) || Zf(fZ)
     }
 
-    function uu(ii) {
-      const ui = oi.get(ii);
-      void 0 !== ui && ui.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${ii} is shared: releaseHeldImage releases it once its last holder does`) : Uu(ii)
+    function BZ(ZZ) {
+      const fZ = kZ.get(ZZ);
+      void 0 !== fZ && fZ.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${ZZ} is shared: releaseHeldImage releases it once its last holder does`) : Zf(ZZ)
     }
 
-    function Uu(ii) {
-      var ui;
-      const Ui = oi.get(ii);
-      void 0 !== Ui && (oi.delete(ii), ci.get(Ui.key) === Ui && ci.delete(Ui.key)),
-        function(ii) {
-          const ui = Vi.get(ii);
-          void 0 !== ui && (Vi.delete(ii), (0, vi.m)(ui.bytes.byteLength, ui.decodedBytes, -1))
-        }(ii);
-      const ei = ji.get(ii);
-      if (ei) return ei.close(), void ji.delete(ii);
-      null === (ui = ki) || void 0 === ui || ui.bJ(ii)
+    function Zf(ZZ) {
+      var fZ;
+      const QZ = kZ.get(ZZ);
+      void 0 !== QZ && (kZ.delete(ZZ), UZ.get(QZ.key) === QZ && UZ.delete(QZ.key)),
+        function(ZZ) {
+          const fZ = XZ.get(ZZ);
+          void 0 !== fZ && (XZ.delete(ZZ), (0, gZ.m)(fZ.bytes.byteLength, fZ.decodedBytes, -1))
+        }(ZZ);
+      const aZ = eZ.get(ZZ);
+      if (aZ) return aZ.close(), void eZ.delete(ZZ);
+      null === (fZ = LZ) || void 0 === fZ || fZ.jT(ZZ)
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

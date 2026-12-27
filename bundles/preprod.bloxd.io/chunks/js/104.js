@@ -1,40 +1,40 @@
 export const id = 104;
 export const ids = [104];
 export const modules = {
-  10168: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Gi,
-      f: () => Ri,
-      j: () => ei,
-      k: () => Ii,
-      o: () => vi,
-      s: () => Wi,
-      v: () => mi
+  10402: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => rZ,
+      d: () => sZ,
+      e: () => aZ,
+      g: () => NZ,
+      j: () => gZ,
+      n: () => GZ,
+      r: () => pZ
     });
-    const ei = 55 == Ui.j ? [0, -.55, .15] : null,
-      Ri = ["Off Roader", "Hovercraft", "Armored Car", "Motorcycle", "Muscle Car", "Truck", "Monster Truck", "F1 Racer", "Police Interceptor", "Amphibious Buggy", "City Mini"];
+    const aZ = 55 == QZ.j ? [0, -.55, .15] : null,
+      sZ = ["Off Roader", "Hovercraft", "Armored Car", "Motorcycle", "Muscle Car", "Truck", "Monster Truck", "F1 Racer", "Police Interceptor", "Amphibious Buggy", "City Mini"];
 
-    function Wi(ii) {
-      return `Car Dash ${ii} Silhouette`
+    function GZ(ZZ) {
+      return `Car Dash ${ZZ} Silhouette`
     }
 
-    function mi(ii) {
-      return li(Wi(ii))
+    function pZ(ZZ) {
+      return yZ(GZ(ZZ))
     }
 
-    function li(ii) {
-      return `INTERNAL_MESH_Dash ${ii.replace(/^Car Dash /,"")}`
+    function yZ(ZZ) {
+      return `INTERNAL_MESH_Dash ${ZZ.replace(/^Car Dash /,"")}`
     }
-    const Gi = 5;
+    const rZ = 5;
 
-    function Ii(ii) {
-      return `Car Dash Driver ${ii}`
+    function NZ(ZZ) {
+      return `Car Dash Driver ${ZZ}`
     }
 
-    function vi(ii) {
-      return li(Ii(ii))
+    function gZ(ZZ) {
+      return yZ(NZ(ZZ))
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

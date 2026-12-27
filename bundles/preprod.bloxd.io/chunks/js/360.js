@@ -1,181 +1,181 @@
 export const id = 360;
 export const ids = [360];
 export const modules = {
-  54751: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => su,
-      e: () => Hi,
-      ChangeSet: () => Ei,
-      h: () => Vu,
-      k: () => xi,
-      n: () => Nu,
-      q: () => Mi,
-      r: () => Vi,
-      s: () => mu,
-      y: () => au,
-      w: () => Au,
-      z: () => Ku,
-      D: () => Tu,
-      G: () => iu,
-      J: () => Xi,
-      M: () => qu,
-      P: () => ri,
-      T: () => ji,
-      X: () => yu,
-      _: () => UU,
-      $: () => gi,
-      cb: () => eU,
-      eb: () => ki
+  55100: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => hf,
+      g: () => dZ,
+      ChangeSet: () => EZ,
+      h: () => Xf,
+      k: () => DZ,
+      n: () => Hf,
+      q: () => FZ,
+      u: () => XZ,
+      w: () => sf,
+      B: () => Of,
+      A: () => Ff,
+      C: () => Uf,
+      E: () => Jf,
+      G: () => jZ,
+      H: () => uZ,
+      K: () => bf,
+      L: () => SZ,
+      N: () => eZ,
+      O: () => Pf,
+      S: () => QQ,
+      T: () => WZ,
+      X: () => aQ,
+      $: () => LZ
     });
-    let ei = [],
-      Ri = [];
+    let aZ = [],
+      sZ = [];
 
-    function Wi(ii) {
-      if (ii < 768) return !1;
-      for (let ui = 0, Ui = ei.length;;) {
-        let Wi = ui + Ui >> 1;
-        if (ii < ei[Wi]) Ui = Wi;
+    function GZ(ZZ) {
+      if (ZZ < 768) return !1;
+      for (let fZ = 0, QZ = aZ.length;;) {
+        let GZ = fZ + QZ >> 1;
+        if (ZZ < aZ[GZ]) QZ = GZ;
         else {
-          if (!(ii >= Ri[Wi])) return !0;
-          ui = Wi + 1
+          if (!(ZZ >= sZ[GZ])) return !0;
+          fZ = GZ + 1
         }
-        if (ui == Ui) return !1
+        if (fZ == QZ) return !1
       }
     }
 
-    function mi(ii) {
-      return ii >= 127462 && ii <= 127487
+    function pZ(ZZ) {
+      return ZZ >= 127462 && ZZ <= 127487
     }(() => {
-      let ii = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((ii => ii ? parseInt(ii, 36) : 1));
-      for (let ui = 0, Ui = 0; ui < ii.length; ui++)(ui % 2 ? Ri : ei).push(Ui += ii[ui])
+      let ZZ = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((ZZ => ZZ ? parseInt(ZZ, 36) : 1));
+      for (let fZ = 0, QZ = 0; fZ < ZZ.length; fZ++)(fZ % 2 ? sZ : aZ).push(QZ += ZZ[fZ])
     })();
-    const li = 8205;
+    const yZ = 8205;
 
-    function Gi(ii, ui) {
-      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? Ii : vi)(ii, ui, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function rZ(ZZ, fZ) {
+      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? NZ : gZ)(ZZ, fZ, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function Ii(ii, ui, Ui) {
-      if (ui == ii.length) return ui;
-      ui && Pi(ii.charCodeAt(ui)) && Di(ii.charCodeAt(ui - 1)) && ui--;
-      let ei = Si(ii, ui);
-      for (ui += Zi(ei); ui < ii.length;) {
-        let Ri = Si(ii, ui);
-        if (ei == li || Ri == li || Ui && Wi(Ri)) ui += Zi(Ri), ei = Ri;
+    function NZ(ZZ, fZ, QZ) {
+      if (fZ == ZZ.length) return fZ;
+      fZ && CZ(ZZ.charCodeAt(fZ)) && KZ(ZZ.charCodeAt(fZ - 1)) && fZ--;
+      let aZ = IZ(ZZ, fZ);
+      for (fZ += vZ(aZ); fZ < ZZ.length;) {
+        let sZ = IZ(ZZ, fZ);
+        if (aZ == yZ || sZ == yZ || QZ && GZ(sZ)) fZ += vZ(sZ), aZ = sZ;
         else {
-          if (!mi(Ri)) break;
+          if (!pZ(sZ)) break;
           {
-            let Ui = 0,
-              ei = ui - 2;
-            for (; ei >= 0 && mi(Si(ii, ei));) Ui++, ei -= 2;
-            if (Ui % 2 == 0) break;
-            ui += 2
+            let QZ = 0,
+              aZ = fZ - 2;
+            for (; aZ >= 0 && pZ(IZ(ZZ, aZ));) QZ++, aZ -= 2;
+            if (QZ % 2 == 0) break;
+            fZ += 2
           }
         }
       }
-      return ui
+      return fZ
     }
 
-    function vi(ii, ui, Ui) {
-      for (; ui > 0;) {
-        let ei = Ii(ii, ui - 2, Ui);
-        if (ei < ui) return ei;
-        ui--
+    function gZ(ZZ, fZ, QZ) {
+      for (; fZ > 0;) {
+        let aZ = NZ(ZZ, fZ - 2, QZ);
+        if (aZ < fZ) return aZ;
+        fZ--
       }
       return 0
     }
 
-    function Si(ii, ui) {
-      let Ui = ii.charCodeAt(ui);
-      if (!Di(Ui) || ui + 1 == ii.length) return Ui;
-      let ei = ii.charCodeAt(ui + 1);
-      return Pi(ei) ? ei - 56320 + (Ui - 55296 << 10) + 65536 : Ui
+    function IZ(ZZ, fZ) {
+      let QZ = ZZ.charCodeAt(fZ);
+      if (!KZ(QZ) || fZ + 1 == ZZ.length) return QZ;
+      let aZ = ZZ.charCodeAt(fZ + 1);
+      return CZ(aZ) ? aZ - 56320 + (QZ - 55296 << 10) + 65536 : QZ
     }
 
-    function Pi(ii) {
-      return ii >= 56320 && ii < 57344
+    function CZ(ZZ) {
+      return ZZ >= 56320 && ZZ < 57344
     }
 
-    function Di(ii) {
-      return ii >= 55296 && ii < 56320
+    function KZ(ZZ) {
+      return ZZ >= 55296 && ZZ < 56320
     }
 
-    function Zi(ii) {
-      return ii < 65536 ? 1 : 2
+    function vZ(ZZ) {
+      return ZZ < 65536 ? 1 : 2
     }
-    class Xi {
-      lineAt(ii) {
-        if (ii < 0 || ii > this.length) throw new RangeError(`Invalid position ${ii} in document of length ${this.length}`);
-        return this.lineInner(ii, !1, 1, 0)
+    class uZ {
+      lineAt(ZZ) {
+        if (ZZ < 0 || ZZ > this.length) throw new RangeError(`Invalid position ${ZZ} in document of length ${this.length}`);
+        return this.lineInner(ZZ, !1, 1, 0)
       }
-      line(ii) {
-        if (ii < 1 || ii > this.lines) throw new RangeError(`Invalid line number ${ii} in ${this.lines}-line document`);
-        return this.lineInner(ii, !0, 1, 0)
+      line(ZZ) {
+        if (ZZ < 1 || ZZ > this.lines) throw new RangeError(`Invalid line number ${ZZ} in ${this.lines}-line document`);
+        return this.lineInner(ZZ, !0, 1, 0)
       }
-      replace(ii, ui, Ui) {
-        [ii, ui] = qi(this, ii, ui);
-        let ei = [];
-        return this.decompose(0, ii, ei, 2), Ui.length && Ui.decompose(0, Ui.length, ei, 3), this.decompose(ui, this.length, ei, 1), zi.from(ei, this.length - (ui - ii) + Ui.length)
+      replace(ZZ, fZ, QZ) {
+        [ZZ, fZ] = AZ(this, ZZ, fZ);
+        let aZ = [];
+        return this.decompose(0, ZZ, aZ, 2), QZ.length && QZ.decompose(0, QZ.length, aZ, 3), this.decompose(fZ, this.length, aZ, 1), zZ.from(aZ, this.length - (fZ - ZZ) + QZ.length)
       }
-      append(ii) {
-        return this.replace(this.length, this.length, ii)
+      append(ZZ) {
+        return this.replace(this.length, this.length, ZZ)
       }
-      slice(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        [ii, ui] = qi(this, ii, ui);
-        let Ui = [];
-        return this.decompose(ii, ui, Ui, 0), zi.from(Ui, ui - ii)
+      slice(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        [ZZ, fZ] = AZ(this, ZZ, fZ);
+        let QZ = [];
+        return this.decompose(ZZ, fZ, QZ, 0), zZ.from(QZ, fZ - ZZ)
       }
-      eq(ii) {
-        if (ii == this) return !0;
-        if (ii.length != this.length || ii.lines != this.lines) return !1;
-        let ui = this.scanIdentical(ii, 1),
-          Ui = this.length - this.scanIdentical(ii, -1),
-          ei = new si(this),
-          Ri = new si(ii);
-        for (let Wi = ui, mi = ui;;) {
-          if (ei.next(Wi), Ri.next(Wi), Wi = 0, ei.lineBreak != Ri.lineBreak || ei.done != Ri.done || ei.value != Ri.value) return !1;
-          if (mi += ei.value.length, ei.done || mi >= Ui) return !0
+      eq(ZZ) {
+        if (ZZ == this) return !0;
+        if (ZZ.length != this.length || ZZ.lines != this.lines) return !1;
+        let fZ = this.scanIdentical(ZZ, 1),
+          QZ = this.length - this.scanIdentical(ZZ, -1),
+          aZ = new nZ(this),
+          sZ = new nZ(ZZ);
+        for (let GZ = fZ, pZ = fZ;;) {
+          if (aZ.next(GZ), sZ.next(GZ), GZ = 0, aZ.lineBreak != sZ.lineBreak || aZ.done != sZ.done || aZ.value != sZ.value) return !1;
+          if (pZ += aZ.value.length, aZ.done || pZ >= QZ) return !0
         }
       }
       iter() {
-        return new si(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
+        return new nZ(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
       }
-      iterRange(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        return new Oi(this, ii, ui)
+      iterRange(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        return new JZ(this, ZZ, fZ)
       }
-      iterLines(ii, ui) {
-        let Ui;
-        if (null == ii) Ui = this.iter();
+      iterLines(ZZ, fZ) {
+        let QZ;
+        if (null == ZZ) QZ = this.iter();
         else {
-          null == ui && (ui = this.lines + 1);
-          let ei = this.line(ii).from;
-          Ui = this.iterRange(ei, Math.max(ei, ui == this.lines + 1 ? this.length : ui <= 1 ? 0 : this.line(ui - 1).to))
+          null == fZ && (fZ = this.lines + 1);
+          let aZ = this.line(ZZ).from;
+          QZ = this.iterRange(aZ, Math.max(aZ, fZ == this.lines + 1 ? this.length : fZ <= 1 ? 0 : this.line(fZ - 1).to))
         }
-        return new ti(Ui)
+        return new cZ(QZ)
       }
       toString() {
         return this.sliceString(0)
       }
       toJSON() {
-        let ii = [];
-        return this.flatten(ii), ii
+        let ZZ = [];
+        return this.flatten(ZZ), ZZ
       }
       constructor() {}
-      static of (ii) {
-        if (0 == ii.length) throw new RangeError("A document must have at least one line");
-        return 1 != ii.length || ii[0] ? ii.length <= 32 ? new Qi(ii) : zi.from(Qi.split(ii, [])) : Xi.empty
+      static of (ZZ) {
+        if (0 == ZZ.length) throw new RangeError("A document must have at least one line");
+        return 1 != ZZ.length || ZZ[0] ? ZZ.length <= 32 ? new qZ(ZZ) : zZ.from(qZ.split(ZZ, [])) : uZ.empty
       }
     }
-    class Qi extends Xi {
-      constructor(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(ii) {
-          let ui = -1;
-          for (let Ui of ii) ui += Ui.length + 1;
-          return ui
-        }(ii);
-        super(), this.text = ii, this.length = ui
+    class qZ extends uZ {
+      constructor(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(ZZ) {
+          let fZ = -1;
+          for (let QZ of ZZ) fZ += QZ.length + 1;
+          return fZ
+        }(ZZ);
+        super(), this.text = ZZ, this.length = fZ
       }
       get lines() {
         return this.text.length
@@ -183,629 +183,629 @@ export const modules = {
       get children() {
         return null
       }
-      lineInner(ii, ui, Ui, ei) {
-        for (let Ri = 0;; Ri++) {
-          let Wi = this.text[Ri],
-            mi = ei + Wi.length;
-          if ((ui ? Ui : mi) >= ii) return new Ti(ei, mi, Ui, Wi);
-          ei = mi + 1, Ui++
+      lineInner(ZZ, fZ, QZ, aZ) {
+        for (let sZ = 0;; sZ++) {
+          let GZ = this.text[sZ],
+            pZ = aZ + GZ.length;
+          if ((fZ ? QZ : pZ) >= ZZ) return new bZ(aZ, pZ, QZ, GZ);
+          aZ = pZ + 1, QZ++
         }
       }
-      decompose(ii, ui, Ui, ei) {
-        let Ri = ii <= 0 && ui >= this.length ? this : new Qi(di(this.text, ii, ui), Math.min(ui, this.length) - Math.max(0, ii));
-        if (1 & ei) {
-          let ii = Ui.pop(),
-            ui = Yi(Ri.text, ii.text.slice(), 0, Ri.length);
-          if (ui.length <= 32) Ui.push(new Qi(ui, ii.length + Ri.length));
+      decompose(ZZ, fZ, QZ, aZ) {
+        let sZ = ZZ <= 0 && fZ >= this.length ? this : new qZ(oZ(this.text, ZZ, fZ), Math.min(fZ, this.length) - Math.max(0, ZZ));
+        if (1 & aZ) {
+          let ZZ = QZ.pop(),
+            fZ = hZ(sZ.text, ZZ.text.slice(), 0, sZ.length);
+          if (fZ.length <= 32) QZ.push(new qZ(fZ, ZZ.length + sZ.length));
           else {
-            let ii = ui.length >> 1;
-            Ui.push(new Qi(ui.slice(0, ii)), new Qi(ui.slice(ii)))
+            let ZZ = fZ.length >> 1;
+            QZ.push(new qZ(fZ.slice(0, ZZ)), new qZ(fZ.slice(ZZ)))
           }
-        } else Ui.push(Ri)
+        } else QZ.push(sZ)
       }
-      replace(ii, ui, Ui) {
-        if (!(Ui instanceof Qi)) return super.replace(ii, ui, Ui);
-        [ii, ui] = qi(this, ii, ui);
-        let ei = Yi(this.text, Yi(Ui.text, di(this.text, 0, ii)), ui),
-          Ri = this.length + Ui.length - (ui - ii);
-        return ei.length <= 32 ? new Qi(ei, Ri) : zi.from(Qi.split(ei, []), Ri)
+      replace(ZZ, fZ, QZ) {
+        if (!(QZ instanceof qZ)) return super.replace(ZZ, fZ, QZ);
+        [ZZ, fZ] = AZ(this, ZZ, fZ);
+        let aZ = hZ(this.text, hZ(QZ.text, oZ(this.text, 0, ZZ)), fZ),
+          sZ = this.length + QZ.length - (fZ - ZZ);
+        return aZ.length <= 32 ? new qZ(aZ, sZ) : zZ.from(qZ.split(aZ, []), sZ)
       }
-      sliceString(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [ii, ui] = qi(this, ii, ui);
-        let ei = "";
-        for (let Ri = 0, Wi = 0; Ri <= ui && Wi < this.text.length; Wi++) {
-          let mi = this.text[Wi],
-            li = Ri + mi.length;
-          Ri > ii && Wi && (ei += Ui), ii < li && ui > Ri && (ei += mi.slice(Math.max(0, ii - Ri), ui - Ri)), Ri = li + 1
+      sliceString(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [ZZ, fZ] = AZ(this, ZZ, fZ);
+        let aZ = "";
+        for (let sZ = 0, GZ = 0; sZ <= fZ && GZ < this.text.length; GZ++) {
+          let pZ = this.text[GZ],
+            yZ = sZ + pZ.length;
+          sZ > ZZ && GZ && (aZ += QZ), ZZ < yZ && fZ > sZ && (aZ += pZ.slice(Math.max(0, ZZ - sZ), fZ - sZ)), sZ = yZ + 1
         }
-        return ei
+        return aZ
       }
-      flatten(ii) {
-        for (let ui of this.text) ii.push(ui)
+      flatten(ZZ) {
+        for (let fZ of this.text) ZZ.push(fZ)
       }
       scanIdentical() {
         return 0
       }
-      static split(ii, ui) {
-        let Ui = [],
-          ei = -1;
-        for (let Ri of ii) Ui.push(Ri), ei += Ri.length + 1, 32 == Ui.length && (ui.push(new Qi(Ui, ei)), Ui = [], ei = -1);
-        return ei > -1 && ui.push(new Qi(Ui, ei)), ui
+      static split(ZZ, fZ) {
+        let QZ = [],
+          aZ = -1;
+        for (let sZ of ZZ) QZ.push(sZ), aZ += sZ.length + 1, 32 == QZ.length && (fZ.push(new qZ(QZ, aZ)), QZ = [], aZ = -1);
+        return aZ > -1 && fZ.push(new qZ(QZ, aZ)), fZ
       }
     }
-    class zi extends Xi {
-      constructor(ii, ui) {
-        super(), this.children = ii, this.length = ui, this.lines = 0;
-        for (let Ui of ii) this.lines += Ui.lines
+    class zZ extends uZ {
+      constructor(ZZ, fZ) {
+        super(), this.children = ZZ, this.length = fZ, this.lines = 0;
+        for (let QZ of ZZ) this.lines += QZ.lines
       }
-      lineInner(ii, ui, Ui, ei) {
-        for (let Ri = 0;; Ri++) {
-          let Wi = this.children[Ri],
-            mi = ei + Wi.length,
-            li = Ui + Wi.lines - 1;
-          if ((ui ? li : mi) >= ii) return Wi.lineInner(ii, ui, Ui, ei);
-          ei = mi + 1, Ui = li + 1
+      lineInner(ZZ, fZ, QZ, aZ) {
+        for (let sZ = 0;; sZ++) {
+          let GZ = this.children[sZ],
+            pZ = aZ + GZ.length,
+            yZ = QZ + GZ.lines - 1;
+          if ((fZ ? yZ : pZ) >= ZZ) return GZ.lineInner(ZZ, fZ, QZ, aZ);
+          aZ = pZ + 1, QZ = yZ + 1
         }
       }
-      decompose(ii, ui, Ui, ei) {
-        for (let Ri = 0, Wi = 0; Wi <= ui && Ri < this.children.length; Ri++) {
-          let mi = this.children[Ri],
-            li = Wi + mi.length;
-          if (ii <= li && ui >= Wi) {
-            let Ri = ei & ((Wi <= ii ? 1 : 0) | (li >= ui ? 2 : 0));
-            Wi >= ii && li <= ui && !Ri ? Ui.push(mi) : mi.decompose(ii - Wi, ui - Wi, Ui, Ri)
+      decompose(ZZ, fZ, QZ, aZ) {
+        for (let sZ = 0, GZ = 0; GZ <= fZ && sZ < this.children.length; sZ++) {
+          let pZ = this.children[sZ],
+            yZ = GZ + pZ.length;
+          if (ZZ <= yZ && fZ >= GZ) {
+            let sZ = aZ & ((GZ <= ZZ ? 1 : 0) | (yZ >= fZ ? 2 : 0));
+            GZ >= ZZ && yZ <= fZ && !sZ ? QZ.push(pZ) : pZ.decompose(ZZ - GZ, fZ - GZ, QZ, sZ)
           }
-          Wi = li + 1
+          GZ = yZ + 1
         }
       }
-      replace(ii, ui, Ui) {
-        if ([ii, ui] = qi(this, ii, ui), Ui.lines < this.lines)
-          for (let ei = 0, Ri = 0; ei < this.children.length; ei++) {
-            let Wi = this.children[ei],
-              mi = Ri + Wi.length;
-            if (ii >= Ri && ui <= mi) {
-              let li = Wi.replace(ii - Ri, ui - Ri, Ui),
-                Gi = this.lines - Wi.lines + li.lines;
-              if (li.lines < Gi >> 4 && li.lines > Gi >> 6) {
-                let Ri = this.children.slice();
-                return Ri[ei] = li, new zi(Ri, this.length - (ui - ii) + Ui.length)
+      replace(ZZ, fZ, QZ) {
+        if ([ZZ, fZ] = AZ(this, ZZ, fZ), QZ.lines < this.lines)
+          for (let aZ = 0, sZ = 0; aZ < this.children.length; aZ++) {
+            let GZ = this.children[aZ],
+              pZ = sZ + GZ.length;
+            if (ZZ >= sZ && fZ <= pZ) {
+              let yZ = GZ.replace(ZZ - sZ, fZ - sZ, QZ),
+                rZ = this.lines - GZ.lines + yZ.lines;
+              if (yZ.lines < rZ >> 4 && yZ.lines > rZ >> 6) {
+                let sZ = this.children.slice();
+                return sZ[aZ] = yZ, new zZ(sZ, this.length - (fZ - ZZ) + QZ.length)
               }
-              return super.replace(Ri, mi, li)
+              return super.replace(sZ, pZ, yZ)
             }
-            Ri = mi + 1
+            sZ = pZ + 1
           }
-        return super.replace(ii, ui, Ui)
+        return super.replace(ZZ, fZ, QZ)
       }
-      sliceString(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [ii, ui] = qi(this, ii, ui);
-        let ei = "";
-        for (let Ri = 0, Wi = 0; Ri < this.children.length && Wi <= ui; Ri++) {
-          let mi = this.children[Ri],
-            li = Wi + mi.length;
-          Wi > ii && Ri && (ei += Ui), ii < li && ui > Wi && (ei += mi.sliceString(ii - Wi, ui - Wi, Ui)), Wi = li + 1
+      sliceString(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [ZZ, fZ] = AZ(this, ZZ, fZ);
+        let aZ = "";
+        for (let sZ = 0, GZ = 0; sZ < this.children.length && GZ <= fZ; sZ++) {
+          let pZ = this.children[sZ],
+            yZ = GZ + pZ.length;
+          GZ > ZZ && sZ && (aZ += QZ), ZZ < yZ && fZ > GZ && (aZ += pZ.sliceString(ZZ - GZ, fZ - GZ, QZ)), GZ = yZ + 1
         }
-        return ei
+        return aZ
       }
-      flatten(ii) {
-        for (let ui of this.children) ui.flatten(ii)
+      flatten(ZZ) {
+        for (let fZ of this.children) fZ.flatten(ZZ)
       }
-      scanIdentical(ii, ui) {
-        if (!(ii instanceof zi)) return 0;
-        let Ui = 0,
-          [ei, Ri, Wi, mi] = ui > 0 ? [0, 0, this.children.length, ii.children.length] : [this.children.length - 1, ii.children.length - 1, -1, -1];
-        for (;; ei += ui, Ri += ui) {
-          if (ei == Wi || Ri == mi) return Ui;
-          let li = this.children[ei],
-            Gi = ii.children[Ri];
-          if (li != Gi) return Ui + li.scanIdentical(Gi, ui);
-          Ui += li.length + 1
+      scanIdentical(ZZ, fZ) {
+        if (!(ZZ instanceof zZ)) return 0;
+        let QZ = 0,
+          [aZ, sZ, GZ, pZ] = fZ > 0 ? [0, 0, this.children.length, ZZ.children.length] : [this.children.length - 1, ZZ.children.length - 1, -1, -1];
+        for (;; aZ += fZ, sZ += fZ) {
+          if (aZ == GZ || sZ == pZ) return QZ;
+          let yZ = this.children[aZ],
+            rZ = ZZ.children[sZ];
+          if (yZ != rZ) return QZ + yZ.scanIdentical(rZ, fZ);
+          QZ += yZ.length + 1
         }
       }
-      static from(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ii.reduce(((ii, ui) => ii + ui.length + 1), -1),
-          Ui = 0;
-        for (let Pi of ii) Ui += Pi.lines;
-        if (Ui < 32) {
-          let Ui = [];
-          for (let ui of ii) ui.flatten(Ui);
-          return new Qi(Ui, ui)
+      static from(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ZZ.reduce(((ZZ, fZ) => ZZ + fZ.length + 1), -1),
+          QZ = 0;
+        for (let CZ of ZZ) QZ += CZ.lines;
+        if (QZ < 32) {
+          let QZ = [];
+          for (let fZ of ZZ) fZ.flatten(QZ);
+          return new qZ(QZ, fZ)
         }
-        let ei = Math.max(32, Ui >> 5),
-          Ri = ei << 1,
-          Wi = ei >> 1,
-          mi = [],
-          li = 0,
-          Gi = -1,
-          Ii = [];
+        let aZ = Math.max(32, QZ >> 5),
+          sZ = aZ << 1,
+          GZ = aZ >> 1,
+          pZ = [],
+          yZ = 0,
+          rZ = -1,
+          NZ = [];
 
-        function vi(ii) {
-          let ui;
-          if (ii.lines > Ri && ii instanceof zi)
-            for (let Ui of ii.children) vi(Ui);
-          else ii.lines > Wi && (li > Wi || !li) ? (Si(), mi.push(ii)) : ii instanceof Qi && li && (ui = Ii[Ii.length - 1]) instanceof Qi && ii.lines + ui.lines <= 32 ? (li += ii.lines, Gi += ii.length + 1, Ii[Ii.length - 1] = new Qi(ui.text.concat(ii.text), ui.length + 1 + ii.length)) : (li + ii.lines > ei && Si(), li += ii.lines, Gi += ii.length + 1, Ii.push(ii))
+        function gZ(ZZ) {
+          let fZ;
+          if (ZZ.lines > sZ && ZZ instanceof zZ)
+            for (let QZ of ZZ.children) gZ(QZ);
+          else ZZ.lines > GZ && (yZ > GZ || !yZ) ? (IZ(), pZ.push(ZZ)) : ZZ instanceof qZ && yZ && (fZ = NZ[NZ.length - 1]) instanceof qZ && ZZ.lines + fZ.lines <= 32 ? (yZ += ZZ.lines, rZ += ZZ.length + 1, NZ[NZ.length - 1] = new qZ(fZ.text.concat(ZZ.text), fZ.length + 1 + ZZ.length)) : (yZ + ZZ.lines > aZ && IZ(), yZ += ZZ.lines, rZ += ZZ.length + 1, NZ.push(ZZ))
         }
 
-        function Si() {
-          0 != li && (mi.push(1 == Ii.length ? Ii[0] : zi.from(Ii, Gi)), Gi = -1, li = Ii.length = 0)
+        function IZ() {
+          0 != yZ && (pZ.push(1 == NZ.length ? NZ[0] : zZ.from(NZ, rZ)), rZ = -1, yZ = NZ.length = 0)
         }
-        for (let Pi of ii) vi(Pi);
-        return Si(), 1 == mi.length ? mi[0] : new zi(mi, ui)
+        for (let CZ of ZZ) gZ(CZ);
+        return IZ(), 1 == pZ.length ? pZ[0] : new zZ(pZ, fZ)
       }
     }
 
-    function Yi(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        ei = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
-      for (let Ri = 0, Wi = 0, mi = !0; Wi < ii.length && Ri <= ei; Wi++) {
-        let li = ii[Wi],
-          Gi = Ri + li.length;
-        Gi >= Ui && (Gi > ei && (li = li.slice(0, ei - Ri)), Ri < Ui && (li = li.slice(Ui - Ri)), mi ? (ui[ui.length - 1] += li, mi = !1) : ui.push(li)), Ri = Gi + 1
+    function hZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        aZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
+      for (let sZ = 0, GZ = 0, pZ = !0; GZ < ZZ.length && sZ <= aZ; GZ++) {
+        let yZ = ZZ[GZ],
+          rZ = sZ + yZ.length;
+        rZ >= QZ && (rZ > aZ && (yZ = yZ.slice(0, aZ - sZ)), sZ < QZ && (yZ = yZ.slice(QZ - sZ)), pZ ? (fZ[fZ.length - 1] += yZ, pZ = !1) : fZ.push(yZ)), sZ = rZ + 1
       }
-      return ui
+      return fZ
     }
 
-    function di(ii, ui, Ui) {
-      return Yi(ii, [""], ui, Ui)
+    function oZ(ZZ, fZ, QZ) {
+      return hZ(ZZ, [""], fZ, QZ)
     }
-    Xi.empty = new Qi([""], 0);
-    class si {
-      constructor(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.dir = ui, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [ii], this.offsets = [ui > 0 ? 1 : (ii instanceof Qi ? ii.text.length : ii.children.length) << 1]
+    uZ.empty = new qZ([""], 0);
+    class nZ {
+      constructor(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.dir = fZ, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [ZZ], this.offsets = [fZ > 0 ? 1 : (ZZ instanceof qZ ? ZZ.text.length : ZZ.children.length) << 1]
       }
-      nextInner(ii, ui) {
+      nextInner(ZZ, fZ) {
         for (this.done = this.lineBreak = !1;;) {
-          let Ui = this.nodes.length - 1,
-            ei = this.nodes[Ui],
-            Ri = this.offsets[Ui],
-            Wi = Ri >> 1,
-            mi = ei instanceof Qi ? ei.text.length : ei.children.length;
-          if (Wi == (ui > 0 ? mi : 0)) {
-            if (0 == Ui) return this.done = !0, this.value = "", this;
-            ui > 0 && this.offsets[Ui - 1]++, this.nodes.pop(), this.offsets.pop()
-          } else if ((1 & Ri) == (ui > 0 ? 0 : 1)) {
-            if (this.offsets[Ui] += ui, 0 == ii) return this.lineBreak = !0, this.value = "\n", this;
-            ii--
-          } else if (ei instanceof Qi) {
-            let Ri = ei.text[Wi + (ui < 0 ? -1 : 0)];
-            if (this.offsets[Ui] += ui, Ri.length > Math.max(0, ii)) return this.value = 0 == ii ? Ri : ui > 0 ? Ri.slice(ii) : Ri.slice(0, Ri.length - ii), this;
-            ii -= Ri.length
+          let QZ = this.nodes.length - 1,
+            aZ = this.nodes[QZ],
+            sZ = this.offsets[QZ],
+            GZ = sZ >> 1,
+            pZ = aZ instanceof qZ ? aZ.text.length : aZ.children.length;
+          if (GZ == (fZ > 0 ? pZ : 0)) {
+            if (0 == QZ) return this.done = !0, this.value = "", this;
+            fZ > 0 && this.offsets[QZ - 1]++, this.nodes.pop(), this.offsets.pop()
+          } else if ((1 & sZ) == (fZ > 0 ? 0 : 1)) {
+            if (this.offsets[QZ] += fZ, 0 == ZZ) return this.lineBreak = !0, this.value = "\n", this;
+            ZZ--
+          } else if (aZ instanceof qZ) {
+            let sZ = aZ.text[GZ + (fZ < 0 ? -1 : 0)];
+            if (this.offsets[QZ] += fZ, sZ.length > Math.max(0, ZZ)) return this.value = 0 == ZZ ? sZ : fZ > 0 ? sZ.slice(ZZ) : sZ.slice(0, sZ.length - ZZ), this;
+            ZZ -= sZ.length
           } else {
-            let Ri = ei.children[Wi + (ui < 0 ? -1 : 0)];
-            ii > Ri.length ? (ii -= Ri.length, this.offsets[Ui] += ui) : (ui < 0 && this.offsets[Ui]--, this.nodes.push(Ri), this.offsets.push(ui > 0 ? 1 : (Ri instanceof Qi ? Ri.text.length : Ri.children.length) << 1))
+            let sZ = aZ.children[GZ + (fZ < 0 ? -1 : 0)];
+            ZZ > sZ.length ? (ZZ -= sZ.length, this.offsets[QZ] += fZ) : (fZ < 0 && this.offsets[QZ]--, this.nodes.push(sZ), this.offsets.push(fZ > 0 ? 1 : (sZ instanceof qZ ? sZ.text.length : sZ.children.length) << 1))
           }
         }
       }
       next() {
-        let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return ii < 0 && (this.nextInner(-ii, -this.dir), ii = this.value.length), this.nextInner(ii, this.dir)
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return ZZ < 0 && (this.nextInner(-ZZ, -this.dir), ZZ = this.value.length), this.nextInner(ZZ, this.dir)
       }
     }
-    class Oi {
-      constructor(ii, ui, Ui) {
-        this.value = "", this.done = !1, this.cursor = new si(ii, ui > Ui ? -1 : 1), this.pos = ui > Ui ? ii.length : 0, this.from = Math.min(ui, Ui), this.to = Math.max(ui, Ui)
+    class JZ {
+      constructor(ZZ, fZ, QZ) {
+        this.value = "", this.done = !1, this.cursor = new nZ(ZZ, fZ > QZ ? -1 : 1), this.pos = fZ > QZ ? ZZ.length : 0, this.from = Math.min(fZ, QZ), this.to = Math.max(fZ, QZ)
       }
-      nextInner(ii, ui) {
-        if (ui < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
-        ii += Math.max(0, ui < 0 ? this.pos - this.to : this.from - this.pos);
-        let Ui = ui < 0 ? this.pos - this.from : this.to - this.pos;
-        ii > Ui && (ii = Ui), Ui -= ii;
+      nextInner(ZZ, fZ) {
+        if (fZ < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
+        ZZ += Math.max(0, fZ < 0 ? this.pos - this.to : this.from - this.pos);
+        let QZ = fZ < 0 ? this.pos - this.from : this.to - this.pos;
+        ZZ > QZ && (ZZ = QZ), QZ -= ZZ;
         let {
-          value: ei
-        } = this.cursor.next(ii);
-        return this.pos += (ei.length + ii) * ui, this.value = ei.length <= Ui ? ei : ui < 0 ? ei.slice(ei.length - Ui) : ei.slice(0, Ui), this.done = !this.value, this
+          value: aZ
+        } = this.cursor.next(ZZ);
+        return this.pos += (aZ.length + ZZ) * fZ, this.value = aZ.length <= QZ ? aZ : fZ < 0 ? aZ.slice(aZ.length - QZ) : aZ.slice(0, QZ), this.done = !this.value, this
       }
       next() {
-        let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return ii < 0 ? ii = Math.max(ii, this.from - this.pos) : ii > 0 && (ii = Math.min(ii, this.to - this.pos)), this.nextInner(ii, this.cursor.dir)
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return ZZ < 0 ? ZZ = Math.max(ZZ, this.from - this.pos) : ZZ > 0 && (ZZ = Math.min(ZZ, this.to - this.pos)), this.nextInner(ZZ, this.cursor.dir)
       }
       get lineBreak() {
         return this.cursor.lineBreak && "" != this.value
       }
     }
-    class ti {
-      constructor(ii) {
-        this.inner = ii, this.afterBreak = !0, this.value = "", this.done = !1
+    class cZ {
+      constructor(ZZ) {
+        this.inner = ZZ, this.afterBreak = !0, this.value = "", this.done = !1
       }
       next() {
-        let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
           {
-            done: ui,
-            lineBreak: Ui,
-            value: ei
-          } = this.inner.next(ii);
-        return ui && this.afterBreak ? (this.value = "", this.afterBreak = !1) : ui ? (this.done = !0, this.value = "") : Ui ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = ei, this.afterBreak = !1), this
+            done: fZ,
+            lineBreak: QZ,
+            value: aZ
+          } = this.inner.next(ZZ);
+        return fZ && this.afterBreak ? (this.value = "", this.afterBreak = !1) : fZ ? (this.done = !0, this.value = "") : QZ ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = aZ, this.afterBreak = !1), this
       }
       get lineBreak() {
         return !1
       }
     }
-    "undefined" != typeof Symbol && (Xi.prototype[Symbol.iterator] = function() {
+    "undefined" != typeof Symbol && (uZ.prototype[Symbol.iterator] = function() {
       return this.iter()
-    }, si.prototype[Symbol.iterator] = Oi.prototype[Symbol.iterator] = ti.prototype[Symbol.iterator] = function() {
+    }, nZ.prototype[Symbol.iterator] = JZ.prototype[Symbol.iterator] = cZ.prototype[Symbol.iterator] = function() {
       return this
     });
-    class Ti {
-      constructor(ii, ui, Ui, ei) {
-        this.from = ii, this.to = ui, this.number = Ui, this.text = ei
+    class bZ {
+      constructor(ZZ, fZ, QZ, aZ) {
+        this.from = ZZ, this.to = fZ, this.number = QZ, this.text = aZ
       }
       get length() {
         return this.to - this.from
       }
     }
 
-    function qi(ii, ui, Ui) {
-      return [ui = Math.max(0, Math.min(ii.length, ui)), Math.max(ui, Math.min(ii.length, Ui))]
+    function AZ(ZZ, fZ, QZ) {
+      return [fZ = Math.max(0, Math.min(ZZ.length, fZ)), Math.max(fZ, Math.min(ZZ.length, QZ))]
     }
 
-    function gi(ii, ui) {
-      return Gi(ii, ui, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function WZ(ZZ, fZ) {
+      return rZ(ZZ, fZ, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function ri(ii, ui) {
-      let Ui = ii.charCodeAt(ui);
-      if (!((ei = Ui) >= 55296 && ei < 56320) || ui + 1 == ii.length) return Ui;
-      var ei;
-      let Ri = ii.charCodeAt(ui + 1);
-      return function(ii) {
-        return ii >= 56320 && ii < 57344
-      }(Ri) ? Ri - 56320 + (Ui - 55296 << 10) + 65536 : Ui
+    function SZ(ZZ, fZ) {
+      let QZ = ZZ.charCodeAt(fZ);
+      if (!((aZ = QZ) >= 55296 && aZ < 56320) || fZ + 1 == ZZ.length) return QZ;
+      var aZ;
+      let sZ = ZZ.charCodeAt(fZ + 1);
+      return function(ZZ) {
+        return ZZ >= 56320 && ZZ < 57344
+      }(sZ) ? sZ - 56320 + (QZ - 55296 << 10) + 65536 : QZ
     }
 
-    function ki(ii) {
-      return ii <= 65535 ? String.fromCharCode(ii) : (ii -= 65536, String.fromCharCode(55296 + (ii >> 10), 56320 + (1023 & ii)))
+    function LZ(ZZ) {
+      return ZZ <= 65535 ? String.fromCharCode(ZZ) : (ZZ -= 65536, String.fromCharCode(55296 + (ZZ >> 10), 56320 + (1023 & ZZ)))
     }
 
-    function ji(ii) {
-      return ii < 65536 ? 1 : 2
+    function eZ(ZZ) {
+      return ZZ < 65536 ? 1 : 2
     }
-    const ni = /\r\n?|\n/;
-    var Vi = function(ii) {
-      return ii[ii.Simple = 0] = "Simple", ii[ii.TrackDel = 1] = "TrackDel", ii[ii.TrackBefore = 2] = "TrackBefore", ii[ii.TrackAfter = 3] = "TrackAfter", ii
-    }(Vi || (Vi = {}));
-    class Hi {
-      constructor(ii) {
-        this.sections = ii
+    const MZ = /\r\n?|\n/;
+    var XZ = function(ZZ) {
+      return ZZ[ZZ.Simple = 0] = "Simple", ZZ[ZZ.TrackDel = 1] = "TrackDel", ZZ[ZZ.TrackBefore = 2] = "TrackBefore", ZZ[ZZ.TrackAfter = 3] = "TrackAfter", ZZ
+    }(XZ || (XZ = {}));
+    class dZ {
+      constructor(ZZ) {
+        this.sections = ZZ
       }
       get length() {
-        let ii = 0;
-        for (let ui = 0; ui < this.sections.length; ui += 2) ii += this.sections[ui];
-        return ii
+        let ZZ = 0;
+        for (let fZ = 0; fZ < this.sections.length; fZ += 2) ZZ += this.sections[fZ];
+        return ZZ
       }
       get newLength() {
-        let ii = 0;
-        for (let ui = 0; ui < this.sections.length; ui += 2) {
-          let Ui = this.sections[ui + 1];
-          ii += Ui < 0 ? this.sections[ui] : Ui
+        let ZZ = 0;
+        for (let fZ = 0; fZ < this.sections.length; fZ += 2) {
+          let QZ = this.sections[fZ + 1];
+          ZZ += QZ < 0 ? this.sections[fZ] : QZ
         }
-        return ii
+        return ZZ
       }
       get empty() {
         return 0 == this.sections.length || 2 == this.sections.length && this.sections[1] < 0
       }
-      iterGaps(ii) {
-        for (let ui = 0, Ui = 0, ei = 0; ui < this.sections.length;) {
-          let Ri = this.sections[ui++],
-            Wi = this.sections[ui++];
-          Wi < 0 ? (ii(Ui, ei, Ri), ei += Ri) : ei += Wi, Ui += Ri
+      iterGaps(ZZ) {
+        for (let fZ = 0, QZ = 0, aZ = 0; fZ < this.sections.length;) {
+          let sZ = this.sections[fZ++],
+            GZ = this.sections[fZ++];
+          GZ < 0 ? (ZZ(QZ, aZ, sZ), aZ += sZ) : aZ += GZ, QZ += sZ
         }
       }
-      iterChangedRanges(ii) {
-        yi(this, ii, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChangedRanges(ZZ) {
+        HZ(this, ZZ, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get invertedDesc() {
-        let ii = [];
-        for (let ui = 0; ui < this.sections.length;) {
-          let Ui = this.sections[ui++],
-            ei = this.sections[ui++];
-          ei < 0 ? ii.push(Ui, ei) : ii.push(ei, Ui)
+        let ZZ = [];
+        for (let fZ = 0; fZ < this.sections.length;) {
+          let QZ = this.sections[fZ++],
+            aZ = this.sections[fZ++];
+          aZ < 0 ? ZZ.push(QZ, aZ) : ZZ.push(aZ, QZ)
         }
-        return new Hi(ii)
+        return new dZ(ZZ)
       }
-      composeDesc(ii) {
-        return this.empty ? ii : ii.empty ? this : ci(this, ii)
+      composeDesc(ZZ) {
+        return this.empty ? ZZ : ZZ.empty ? this : UZ(this, ZZ)
       }
-      mapDesc(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return ii.empty ? this : Ki(this, ii, ui)
+      mapDesc(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return ZZ.empty ? this : PZ(this, ZZ, fZ)
       }
-      mapPos(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Vi.Simple,
-          ei = 0,
-          Ri = 0;
-        for (let Wi = 0; Wi < this.sections.length;) {
-          let mi = this.sections[Wi++],
-            li = this.sections[Wi++],
-            Gi = ei + mi;
-          if (li < 0) {
-            if (Gi > ii) return Ri + (ii - ei);
-            Ri += mi
+      mapPos(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : XZ.Simple,
+          aZ = 0,
+          sZ = 0;
+        for (let GZ = 0; GZ < this.sections.length;) {
+          let pZ = this.sections[GZ++],
+            yZ = this.sections[GZ++],
+            rZ = aZ + pZ;
+          if (yZ < 0) {
+            if (rZ > ZZ) return sZ + (ZZ - aZ);
+            sZ += pZ
           } else {
-            if (Ui != Vi.Simple && Gi >= ii && (Ui == Vi.TrackDel && ei < ii && Gi > ii || Ui == Vi.TrackBefore && ei < ii || Ui == Vi.TrackAfter && Gi > ii)) return null;
-            if (Gi > ii || Gi == ii && ui < 0 && !mi) return ii == ei || ui < 0 ? Ri : Ri + li;
-            Ri += li
+            if (QZ != XZ.Simple && rZ >= ZZ && (QZ == XZ.TrackDel && aZ < ZZ && rZ > ZZ || QZ == XZ.TrackBefore && aZ < ZZ || QZ == XZ.TrackAfter && rZ > ZZ)) return null;
+            if (rZ > ZZ || rZ == ZZ && fZ < 0 && !pZ) return ZZ == aZ || fZ < 0 ? sZ : sZ + yZ;
+            sZ += yZ
           }
-          ei = Gi
+          aZ = rZ
         }
-        if (ii > ei) throw new RangeError(`Position ${ii} is out of range for changeset of length ${ei}`);
-        return Ri
+        if (ZZ > aZ) throw new RangeError(`Position ${ZZ} is out of range for changeset of length ${aZ}`);
+        return sZ
       }
-      touchesRange(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ii;
-        for (let Ui = 0, ei = 0; Ui < this.sections.length && ei <= ui;) {
-          let Ri = ei + this.sections[Ui++];
-          if (this.sections[Ui++] >= 0 && ei <= ui && Ri >= ii) return !(ei < ii && Ri > ui) || "cover";
-          ei = Ri
+      touchesRange(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ZZ;
+        for (let QZ = 0, aZ = 0; QZ < this.sections.length && aZ <= fZ;) {
+          let sZ = aZ + this.sections[QZ++];
+          if (this.sections[QZ++] >= 0 && aZ <= fZ && sZ >= ZZ) return !(aZ < ZZ && sZ > fZ) || "cover";
+          aZ = sZ
         }
         return !1
       }
       toString() {
-        let ii = "";
-        for (let ui = 0; ui < this.sections.length;) {
-          let Ui = this.sections[ui++],
-            ei = this.sections[ui++];
-          ii += (ii ? " " : "") + Ui + (ei >= 0 ? ":" + ei : "")
+        let ZZ = "";
+        for (let fZ = 0; fZ < this.sections.length;) {
+          let QZ = this.sections[fZ++],
+            aZ = this.sections[fZ++];
+          ZZ += (ZZ ? " " : "") + QZ + (aZ >= 0 ? ":" + aZ : "")
         }
-        return ii
+        return ZZ
       }
       toJSON() {
         return this.sections
       }
-      static fromJSON(ii) {
-        if (!Array.isArray(ii) || ii.length % 2 || ii.some((ii => "number" != typeof ii))) throw new RangeError("Invalid JSON representation of ChangeDesc");
-        return new Hi(ii)
+      static fromJSON(ZZ) {
+        if (!Array.isArray(ZZ) || ZZ.length % 2 || ZZ.some((ZZ => "number" != typeof ZZ))) throw new RangeError("Invalid JSON representation of ChangeDesc");
+        return new dZ(ZZ)
       }
-      static create(ii) {
-        return new Hi(ii)
+      static create(ZZ) {
+        return new dZ(ZZ)
       }
     }
-    class Ei extends Hi {
-      constructor(ii, ui) {
-        super(ii), this.inserted = ui
+    class EZ extends dZ {
+      constructor(ZZ, fZ) {
+        super(ZZ), this.inserted = fZ
       }
-      apply(ii) {
-        if (this.length != ii.length) throw new RangeError("Applying change set to a document with the wrong length");
-        return yi(this, ((ui, Ui, ei, Ri, Wi) => ii = ii.replace(ei, ei + (Ui - ui), Wi)), !1), ii
+      apply(ZZ) {
+        if (this.length != ZZ.length) throw new RangeError("Applying change set to a document with the wrong length");
+        return HZ(this, ((fZ, QZ, aZ, sZ, GZ) => ZZ = ZZ.replace(aZ, aZ + (QZ - fZ), GZ)), !1), ZZ
       }
-      mapDesc(ii) {
-        return Ki(this, ii, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
+      mapDesc(ZZ) {
+        return PZ(this, ZZ, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
       }
-      invert(ii) {
-        let ui = this.sections.slice(),
-          Ui = [];
-        for (let ei = 0, Ri = 0; ei < ui.length; ei += 2) {
-          let Wi = ui[ei],
-            mi = ui[ei + 1];
-          if (mi >= 0) {
-            ui[ei] = mi, ui[ei + 1] = Wi;
-            let li = ei >> 1;
-            for (; Ui.length < li;) Ui.push(Xi.empty);
-            Ui.push(Wi ? ii.slice(Ri, Ri + Wi) : Xi.empty)
+      invert(ZZ) {
+        let fZ = this.sections.slice(),
+          QZ = [];
+        for (let aZ = 0, sZ = 0; aZ < fZ.length; aZ += 2) {
+          let GZ = fZ[aZ],
+            pZ = fZ[aZ + 1];
+          if (pZ >= 0) {
+            fZ[aZ] = pZ, fZ[aZ + 1] = GZ;
+            let yZ = aZ >> 1;
+            for (; QZ.length < yZ;) QZ.push(uZ.empty);
+            QZ.push(GZ ? ZZ.slice(sZ, sZ + GZ) : uZ.empty)
           }
-          Ri += Wi
+          sZ += GZ
         }
-        return new Ei(ui, Ui)
+        return new EZ(fZ, QZ)
       }
-      compose(ii) {
-        return this.empty ? ii : ii.empty ? this : ci(this, ii, !0)
+      compose(ZZ) {
+        return this.empty ? ZZ : ZZ.empty ? this : UZ(this, ZZ, !0)
       }
-      map(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return ii.empty ? this : Ki(this, ii, ui, !0)
+      map(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return ZZ.empty ? this : PZ(this, ZZ, fZ, !0)
       }
-      iterChanges(ii) {
-        yi(this, ii, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChanges(ZZ) {
+        HZ(this, ZZ, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get desc() {
-        return Hi.create(this.sections)
+        return dZ.create(this.sections)
       }
-      filter(ii) {
-        let ui = [],
-          Ui = [],
-          ei = [],
-          Ri = new oi(this);
-        ii: for (let Wi = 0, mi = 0;;) {
-          let li = Wi == ii.length ? 1e9 : ii[Wi++];
-          for (; mi < li || mi == li && 0 == Ri.len;) {
-            if (Ri.done) break ii;
-            let ii = Math.min(Ri.len, li - mi);
-            fi(ei, ii, -1);
-            let Wi = -1 == Ri.ins ? -1 : 0 == Ri.off ? Ri.ins : 0;
-            fi(ui, ii, Wi), Wi > 0 && Ni(Ui, ui, Ri.text), Ri.forward(ii), mi += ii
+      filter(ZZ) {
+        let fZ = [],
+          QZ = [],
+          aZ = [],
+          sZ = new kZ(this);
+        ZZ: for (let GZ = 0, pZ = 0;;) {
+          let yZ = GZ == ZZ.length ? 1e9 : ZZ[GZ++];
+          for (; pZ < yZ || pZ == yZ && 0 == sZ.len;) {
+            if (sZ.done) break ZZ;
+            let ZZ = Math.min(sZ.len, yZ - pZ);
+            tZ(aZ, ZZ, -1);
+            let GZ = -1 == sZ.ins ? -1 : 0 == sZ.off ? sZ.ins : 0;
+            tZ(fZ, ZZ, GZ), GZ > 0 && iZ(QZ, fZ, sZ.text), sZ.forward(ZZ), pZ += ZZ
           }
-          let Gi = ii[Wi++];
-          for (; mi < Gi;) {
-            if (Ri.done) break ii;
-            let ii = Math.min(Ri.len, Gi - mi);
-            fi(ui, ii, -1), fi(ei, ii, -1 == Ri.ins ? -1 : 0 == Ri.off ? Ri.ins : 0), Ri.forward(ii), mi += ii
+          let rZ = ZZ[GZ++];
+          for (; pZ < rZ;) {
+            if (sZ.done) break ZZ;
+            let ZZ = Math.min(sZ.len, rZ - pZ);
+            tZ(fZ, ZZ, -1), tZ(aZ, ZZ, -1 == sZ.ins ? -1 : 0 == sZ.off ? sZ.ins : 0), sZ.forward(ZZ), pZ += ZZ
           }
         }
         return {
-          changes: new Ei(ui, Ui),
-          filtered: Hi.create(ei)
+          changes: new EZ(fZ, QZ),
+          filtered: dZ.create(aZ)
         }
       }
       toJSON() {
-        let ii = [];
-        for (let ui = 0; ui < this.sections.length; ui += 2) {
-          let Ui = this.sections[ui],
-            ei = this.sections[ui + 1];
-          ei < 0 ? ii.push(Ui) : 0 == ei ? ii.push([Ui]) : ii.push([Ui].concat(this.inserted[ui >> 1].toJSON()))
+        let ZZ = [];
+        for (let fZ = 0; fZ < this.sections.length; fZ += 2) {
+          let QZ = this.sections[fZ],
+            aZ = this.sections[fZ + 1];
+          aZ < 0 ? ZZ.push(QZ) : 0 == aZ ? ZZ.push([QZ]) : ZZ.push([QZ].concat(this.inserted[fZ >> 1].toJSON()))
         }
-        return ii
+        return ZZ
       }
-      static of (ii, ui, Ui) {
-        let ei = [],
-          Ri = [],
-          Wi = 0,
-          mi = null;
+      static of (ZZ, fZ, QZ) {
+        let aZ = [],
+          sZ = [],
+          GZ = 0,
+          pZ = null;
 
-        function li() {
-          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !ei.length) return;
-          Wi < ui && fi(ei, ui - Wi, -1);
-          let ii = new Ei(ei, Ri);
-          mi = mi ? mi.compose(ii.map(mi)) : ii, ei = [], Ri = [], Wi = 0
+        function yZ() {
+          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !aZ.length) return;
+          GZ < fZ && tZ(aZ, fZ - GZ, -1);
+          let ZZ = new EZ(aZ, sZ);
+          pZ = pZ ? pZ.compose(ZZ.map(pZ)) : ZZ, aZ = [], sZ = [], GZ = 0
         }
-        return function ii(Gi) {
-          if (Array.isArray(Gi))
-            for (let ui of Gi) ii(ui);
-          else if (Gi instanceof Ei) {
-            if (Gi.length != ui) throw new RangeError(`Mismatched change set length (got ${Gi.length}, expected ${ui})`);
-            li(), mi = mi ? mi.compose(Gi.map(mi)) : Gi
+        return function ZZ(rZ) {
+          if (Array.isArray(rZ))
+            for (let fZ of rZ) ZZ(fZ);
+          else if (rZ instanceof EZ) {
+            if (rZ.length != fZ) throw new RangeError(`Mismatched change set length (got ${rZ.length}, expected ${fZ})`);
+            yZ(), pZ = pZ ? pZ.compose(rZ.map(pZ)) : rZ
           } else {
             let {
-              from: ii,
-              to: mi = ii,
-              insert: Ii
-            } = Gi;
-            if (ii > mi || ii < 0 || mi > ui) throw new RangeError(`Invalid change range ${ii} to ${mi} (in doc of length ${ui})`);
-            let vi = Ii ? "string" == typeof Ii ? Xi.of(Ii.split(Ui || ni)) : Ii : Xi.empty,
-              Si = vi.length;
-            if (ii == mi && 0 == Si) return;
-            ii < Wi && li(), ii > Wi && fi(ei, ii - Wi, -1), fi(ei, mi - ii, Si), Ni(Ri, ei, vi), Wi = mi
+              from: ZZ,
+              to: pZ = ZZ,
+              insert: NZ
+            } = rZ;
+            if (ZZ > pZ || ZZ < 0 || pZ > fZ) throw new RangeError(`Invalid change range ${ZZ} to ${pZ} (in doc of length ${fZ})`);
+            let gZ = NZ ? "string" == typeof NZ ? uZ.of(NZ.split(QZ || MZ)) : NZ : uZ.empty,
+              IZ = gZ.length;
+            if (ZZ == pZ && 0 == IZ) return;
+            ZZ < GZ && yZ(), ZZ > GZ && tZ(aZ, ZZ - GZ, -1), tZ(aZ, pZ - ZZ, IZ), iZ(sZ, aZ, gZ), GZ = pZ
           }
-        }(ii), li(!mi), mi
+        }(ZZ), yZ(!pZ), pZ
       }
-      static empty(ii) {
-        return new Ei(ii ? [ii, -1] : [], [])
+      static empty(ZZ) {
+        return new EZ(ZZ ? [ZZ, -1] : [], [])
       }
-      static fromJSON(ii) {
-        if (!Array.isArray(ii)) throw new RangeError("Invalid JSON representation of ChangeSet");
-        let ui = [],
-          Ui = [];
-        for (let ei = 0; ei < ii.length; ei++) {
-          let Ri = ii[ei];
-          if ("number" == typeof Ri) ui.push(Ri, -1);
+      static fromJSON(ZZ) {
+        if (!Array.isArray(ZZ)) throw new RangeError("Invalid JSON representation of ChangeSet");
+        let fZ = [],
+          QZ = [];
+        for (let aZ = 0; aZ < ZZ.length; aZ++) {
+          let sZ = ZZ[aZ];
+          if ("number" == typeof sZ) fZ.push(sZ, -1);
           else {
-            if (!Array.isArray(Ri) || "number" != typeof Ri[0] || Ri.some(((ii, ui) => ui && "string" != typeof ii))) throw new RangeError("Invalid JSON representation of ChangeSet");
-            if (1 == Ri.length) ui.push(Ri[0], 0);
+            if (!Array.isArray(sZ) || "number" != typeof sZ[0] || sZ.some(((ZZ, fZ) => fZ && "string" != typeof ZZ))) throw new RangeError("Invalid JSON representation of ChangeSet");
+            if (1 == sZ.length) fZ.push(sZ[0], 0);
             else {
-              for (; Ui.length < ei;) Ui.push(Xi.empty);
-              Ui[ei] = Xi.of(Ri.slice(1)), ui.push(Ri[0], Ui[ei].length)
+              for (; QZ.length < aZ;) QZ.push(uZ.empty);
+              QZ[aZ] = uZ.of(sZ.slice(1)), fZ.push(sZ[0], QZ[aZ].length)
             }
           }
         }
-        return new Ei(ui, Ui)
+        return new EZ(fZ, QZ)
       }
-      static createSet(ii, ui) {
-        return new Ei(ii, ui)
+      static createSet(ZZ, fZ) {
+        return new EZ(ZZ, fZ)
       }
     }
 
-    function fi(ii, ui, Ui) {
-      let ei = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      if (0 == ui && Ui <= 0) return;
-      let Ri = ii.length - 2;
-      Ri >= 0 && Ui <= 0 && Ui == ii[Ri + 1] ? ii[Ri] += ui : Ri >= 0 && 0 == ui && 0 == ii[Ri] ? ii[Ri + 1] += Ui : ei ? (ii[Ri] += ui, ii[Ri + 1] += Ui) : ii.push(ui, Ui)
+    function tZ(ZZ, fZ, QZ) {
+      let aZ = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      if (0 == fZ && QZ <= 0) return;
+      let sZ = ZZ.length - 2;
+      sZ >= 0 && QZ <= 0 && QZ == ZZ[sZ + 1] ? ZZ[sZ] += fZ : sZ >= 0 && 0 == fZ && 0 == ZZ[sZ] ? ZZ[sZ + 1] += QZ : aZ ? (ZZ[sZ] += fZ, ZZ[sZ + 1] += QZ) : ZZ.push(fZ, QZ)
     }
 
-    function Ni(ii, ui, Ui) {
-      if (0 == Ui.length) return;
-      let ei = ui.length - 2 >> 1;
-      if (ei < ii.length) ii[ii.length - 1] = ii[ii.length - 1].append(Ui);
+    function iZ(ZZ, fZ, QZ) {
+      if (0 == QZ.length) return;
+      let aZ = fZ.length - 2 >> 1;
+      if (aZ < ZZ.length) ZZ[ZZ.length - 1] = ZZ[ZZ.length - 1].append(QZ);
       else {
-        for (; ii.length < ei;) ii.push(Xi.empty);
-        ii.push(Ui)
+        for (; ZZ.length < aZ;) ZZ.push(uZ.empty);
+        ZZ.push(QZ)
       }
     }
 
-    function yi(ii, ui, Ui) {
-      let ei = ii.inserted;
-      for (let Ri = 0, Wi = 0, mi = 0; mi < ii.sections.length;) {
-        let li = ii.sections[mi++],
-          Gi = ii.sections[mi++];
-        if (Gi < 0) Ri += li, Wi += li;
+    function HZ(ZZ, fZ, QZ) {
+      let aZ = ZZ.inserted;
+      for (let sZ = 0, GZ = 0, pZ = 0; pZ < ZZ.sections.length;) {
+        let yZ = ZZ.sections[pZ++],
+          rZ = ZZ.sections[pZ++];
+        if (rZ < 0) sZ += yZ, GZ += yZ;
         else {
-          let Ii = Ri,
-            vi = Wi,
-            Si = Xi.empty;
-          for (; Ii += li, vi += Gi, Gi && ei && (Si = Si.append(ei[mi - 2 >> 1])), !(Ui || mi == ii.sections.length || ii.sections[mi + 1] < 0);) li = ii.sections[mi++], Gi = ii.sections[mi++];
-          ui(Ri, Ii, Wi, vi, Si), Ri = Ii, Wi = vi
+          let NZ = sZ,
+            gZ = GZ,
+            IZ = uZ.empty;
+          for (; NZ += yZ, gZ += rZ, rZ && aZ && (IZ = IZ.append(aZ[pZ - 2 >> 1])), !(QZ || pZ == ZZ.sections.length || ZZ.sections[pZ + 1] < 0);) yZ = ZZ.sections[pZ++], rZ = ZZ.sections[pZ++];
+          fZ(sZ, NZ, GZ, gZ, IZ), sZ = NZ, GZ = gZ
         }
       }
     }
 
-    function Ki(ii, ui, Ui) {
-      let ei = [],
-        Ri = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
-        Wi = new oi(ii),
-        mi = new oi(ui),
-        li = 0;
-      for (let Gi = -1;;) {
-        if (++li > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
-        if (Wi.done && mi.len || mi.done && Wi.len) throw new Error("Mismatched change set lengths");
-        if (-1 == Wi.ins && -1 == mi.ins) {
-          let ii = Math.min(Wi.len, mi.len);
-          fi(ei, ii, -1), Wi.forward(ii), mi.forward(ii)
-        } else if (mi.ins >= 0 && (Wi.ins < 0 || Gi == Wi.i || 0 == Wi.off && (mi.len < Wi.len || mi.len == Wi.len && !Ui))) {
-          let ii = mi.len;
-          for (fi(ei, mi.ins, -1); ii;) {
-            if (++li > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
-            let ui = Math.min(Wi.len, ii);
-            Wi.ins >= 0 && Gi < Wi.i && Wi.len <= ui && (fi(ei, 0, Wi.ins), Ri && Ni(Ri, ei, Wi.text), Gi = Wi.i), Wi.forward(ui), ii -= ui
+    function PZ(ZZ, fZ, QZ) {
+      let aZ = [],
+        sZ = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
+        GZ = new kZ(ZZ),
+        pZ = new kZ(fZ),
+        yZ = 0;
+      for (let rZ = -1;;) {
+        if (++yZ > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
+        if (GZ.done && pZ.len || pZ.done && GZ.len) throw new Error("Mismatched change set lengths");
+        if (-1 == GZ.ins && -1 == pZ.ins) {
+          let ZZ = Math.min(GZ.len, pZ.len);
+          tZ(aZ, ZZ, -1), GZ.forward(ZZ), pZ.forward(ZZ)
+        } else if (pZ.ins >= 0 && (GZ.ins < 0 || rZ == GZ.i || 0 == GZ.off && (pZ.len < GZ.len || pZ.len == GZ.len && !QZ))) {
+          let ZZ = pZ.len;
+          for (tZ(aZ, pZ.ins, -1); ZZ;) {
+            if (++yZ > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
+            let fZ = Math.min(GZ.len, ZZ);
+            GZ.ins >= 0 && rZ < GZ.i && GZ.len <= fZ && (tZ(aZ, 0, GZ.ins), sZ && iZ(sZ, aZ, GZ.text), rZ = GZ.i), GZ.forward(fZ), ZZ -= fZ
           }
-          mi.next()
+          pZ.next()
         } else {
-          if (!(Wi.ins >= 0)) {
-            if (Wi.done && mi.done) return Ri ? Ei.createSet(ei, Ri) : Hi.create(ei);
+          if (!(GZ.ins >= 0)) {
+            if (GZ.done && pZ.done) return sZ ? EZ.createSet(aZ, sZ) : dZ.create(aZ);
             throw new Error("Mismatched change set lengths")
           } {
-            let ii = 0,
-              ui = Wi.len;
-            for (; ui;) {
-              if (++li > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
-              if (-1 == mi.ins) {
-                let Ui = Math.min(ui, mi.len);
-                ii += Ui, ui -= Ui, mi.forward(Ui)
+            let ZZ = 0,
+              fZ = GZ.len;
+            for (; fZ;) {
+              if (++yZ > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
+              if (-1 == pZ.ins) {
+                let QZ = Math.min(fZ, pZ.len);
+                ZZ += QZ, fZ -= QZ, pZ.forward(QZ)
               } else {
-                if (!(0 == mi.ins && mi.len < ui)) break;
-                ui -= mi.len, mi.next()
+                if (!(0 == pZ.ins && pZ.len < fZ)) break;
+                fZ -= pZ.len, pZ.next()
               }
             }
-            fi(ei, ii, Gi < Wi.i ? Wi.ins : 0), Ri && Gi < Wi.i && Ni(Ri, ei, Wi.text), Gi = Wi.i, Wi.forward(Wi.len - ui)
+            tZ(aZ, ZZ, rZ < GZ.i ? GZ.ins : 0), sZ && rZ < GZ.i && iZ(sZ, aZ, GZ.text), rZ = GZ.i, GZ.forward(GZ.len - fZ)
           }
         }
       }
     }
 
-    function ci(ii, ui) {
-      let Ui = [],
-        ei = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
-        Ri = new oi(ii),
-        Wi = new oi(ui),
-        mi = 0;
-      for (let li = !1;;) {
-        if (++mi > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
-        if (Ri.done && Wi.done) return ei ? Ei.createSet(Ui, ei) : Hi.create(Ui);
-        if (0 == Ri.ins) fi(Ui, Ri.len, 0, li), Ri.next();
-        else if (0 != Wi.len || Wi.done) {
-          if (Ri.done || Wi.done) throw new Error("Mismatched change set lengths");
+    function UZ(ZZ, fZ) {
+      let QZ = [],
+        aZ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
+        sZ = new kZ(ZZ),
+        GZ = new kZ(fZ),
+        pZ = 0;
+      for (let yZ = !1;;) {
+        if (++pZ > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
+        if (sZ.done && GZ.done) return aZ ? EZ.createSet(QZ, aZ) : dZ.create(QZ);
+        if (0 == sZ.ins) tZ(QZ, sZ.len, 0, yZ), sZ.next();
+        else if (0 != GZ.len || GZ.done) {
+          if (sZ.done || GZ.done) throw new Error("Mismatched change set lengths");
           {
-            let ii = Math.min(Ri.len2, Wi.len),
-              ui = Ui.length;
-            if (-1 == Ri.ins) {
-              let ui = -1 == Wi.ins ? -1 : Wi.off ? 0 : Wi.ins;
-              fi(Ui, ii, ui, li), ei && ui && Ni(ei, Ui, Wi.text)
-            } else - 1 == Wi.ins ? (fi(Ui, Ri.off ? 0 : Ri.len, ii, li), ei && Ni(ei, Ui, Ri.textBit(ii))) : (fi(Ui, Ri.off ? 0 : Ri.len, Wi.off ? 0 : Wi.ins, li), ei && !Wi.off && Ni(ei, Ui, Wi.text));
-            li = (Ri.ins > ii || Wi.ins >= 0 && Wi.len > ii) && (li || Ui.length > ui), Ri.forward2(ii), Wi.forward(ii)
+            let ZZ = Math.min(sZ.len2, GZ.len),
+              fZ = QZ.length;
+            if (-1 == sZ.ins) {
+              let fZ = -1 == GZ.ins ? -1 : GZ.off ? 0 : GZ.ins;
+              tZ(QZ, ZZ, fZ, yZ), aZ && fZ && iZ(aZ, QZ, GZ.text)
+            } else - 1 == GZ.ins ? (tZ(QZ, sZ.off ? 0 : sZ.len, ZZ, yZ), aZ && iZ(aZ, QZ, sZ.textBit(ZZ))) : (tZ(QZ, sZ.off ? 0 : sZ.len, GZ.off ? 0 : GZ.ins, yZ), aZ && !GZ.off && iZ(aZ, QZ, GZ.text));
+            yZ = (sZ.ins > ZZ || GZ.ins >= 0 && GZ.len > ZZ) && (yZ || QZ.length > fZ), sZ.forward2(ZZ), GZ.forward(ZZ)
           }
-        } else fi(Ui, 0, Wi.ins, li), ei && Ni(ei, Ui, Wi.text), Wi.next()
+        } else tZ(QZ, 0, GZ.ins, yZ), aZ && iZ(aZ, QZ, GZ.text), GZ.next()
       }
     }
-    class oi {
-      constructor(ii) {
-        this.set = ii, this.i = 0, this.next()
+    class kZ {
+      constructor(ZZ) {
+        this.set = ZZ, this.i = 0, this.next()
       }
       next() {
         let {
-          sections: ii
+          sections: ZZ
         } = this.set;
-        this.i < ii.length ? (this.len = ii[this.i++], this.ins = ii[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
+        this.i < ZZ.length ? (this.len = ZZ[this.i++], this.ins = ZZ[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
       }
       get done() {
         return -2 == this.ins
@@ -815,26 +815,26 @@ export const modules = {
       }
       get text() {
         let {
-          inserted: ii
-        } = this.set, ui = this.i - 2 >> 1;
-        return ui >= ii.length ? Xi.empty : ii[ui]
+          inserted: ZZ
+        } = this.set, fZ = this.i - 2 >> 1;
+        return fZ >= ZZ.length ? uZ.empty : ZZ[fZ]
       }
-      textBit(ii) {
+      textBit(ZZ) {
         let {
-          inserted: ui
-        } = this.set, Ui = this.i - 2 >> 1;
-        return Ui >= ui.length && !ii ? Xi.empty : ui[Ui].slice(this.off, null == ii ? void 0 : this.off + ii)
+          inserted: fZ
+        } = this.set, QZ = this.i - 2 >> 1;
+        return QZ >= fZ.length && !ZZ ? uZ.empty : fZ[QZ].slice(this.off, null == ZZ ? void 0 : this.off + ZZ)
       }
-      forward(ii) {
-        ii == this.len ? this.next() : (this.len -= ii, this.off += ii)
+      forward(ZZ) {
+        ZZ == this.len ? this.next() : (this.len -= ZZ, this.off += ZZ)
       }
-      forward2(ii) {
-        -1 == this.ins ? this.forward(ii) : ii == this.ins ? this.next() : (this.ins -= ii, this.off += ii)
+      forward2(ZZ) {
+        -1 == this.ins ? this.forward(ZZ) : ZZ == this.ins ? this.next() : (this.ins -= ZZ, this.off += ZZ)
       }
     }
-    class Fi {
-      constructor(ii, ui, Ui) {
-        this.from = ii, this.to = ui, this.flags = Ui
+    class VZ {
+      constructor(ZZ, fZ, QZ) {
+        this.from = ZZ, this.to = fZ, this.flags = QZ
       }
       get anchor() {
         return 32 & this.flags ? this.to : this.from
@@ -849,27 +849,27 @@ export const modules = {
         return 8 & this.flags ? -1 : 16 & this.flags ? 1 : 0
       }
       get bidiLevel() {
-        let ii = 7 & this.flags;
-        return 7 == ii ? null : ii
+        let ZZ = 7 & this.flags;
+        return 7 == ZZ ? null : ZZ
       }
       get goalColumn() {
-        let ii = this.flags >> 6;
-        return 16777215 == ii ? void 0 : ii
+        let ZZ = this.flags >> 6;
+        return 16777215 == ZZ ? void 0 : ZZ
       }
-      map(ii) {
-        let ui, Ui, ei = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return this.empty ? ui = Ui = ii.mapPos(this.from, ei) : (ui = ii.mapPos(this.from, 1), Ui = ii.mapPos(this.to, -1)), ui == this.from && Ui == this.to ? this : new Fi(ui, Ui, this.flags)
+      map(ZZ) {
+        let fZ, QZ, aZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return this.empty ? fZ = QZ = ZZ.mapPos(this.from, aZ) : (fZ = ZZ.mapPos(this.from, 1), QZ = ZZ.mapPos(this.to, -1)), fZ == this.from && QZ == this.to ? this : new VZ(fZ, QZ, this.flags)
       }
-      extend(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ii,
-          Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        if (ii <= this.anchor && ui >= this.anchor) return xi.range(ii, ui, void 0, void 0, Ui);
-        let ei = Math.abs(ii - this.anchor) > Math.abs(ui - this.anchor) ? ii : ui;
-        return xi.range(this.anchor, ei, void 0, void 0, Ui)
+      extend(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ZZ,
+          QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        if (ZZ <= this.anchor && fZ >= this.anchor) return DZ.range(ZZ, fZ, void 0, void 0, QZ);
+        let aZ = Math.abs(ZZ - this.anchor) > Math.abs(fZ - this.anchor) ? ZZ : fZ;
+        return DZ.range(this.anchor, aZ, void 0, void 0, QZ)
       }
-      eq(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.anchor == ii.anchor && this.head == ii.head && this.goalColumn == ii.goalColumn && (!ui || !this.empty || this.assoc == ii.assoc)
+      eq(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.anchor == ZZ.anchor && this.head == ZZ.head && this.goalColumn == ZZ.goalColumn && (!fZ || !this.empty || this.assoc == ZZ.assoc)
       }
       toJSON() {
         return {
@@ -877,447 +877,447 @@ export const modules = {
           head: this.head
         }
       }
-      static fromJSON(ii) {
-        if (!ii || "number" != typeof ii.anchor || "number" != typeof ii.head) throw new RangeError("Invalid JSON representation for SelectionRange");
-        return xi.range(ii.anchor, ii.head)
+      static fromJSON(ZZ) {
+        if (!ZZ || "number" != typeof ZZ.anchor || "number" != typeof ZZ.head) throw new RangeError("Invalid JSON representation for SelectionRange");
+        return DZ.range(ZZ.anchor, ZZ.head)
       }
-      static create(ii, ui, Ui) {
-        return new Fi(ii, ui, Ui)
+      static create(ZZ, fZ, QZ) {
+        return new VZ(ZZ, fZ, QZ)
       }
     }
-    class xi {
-      constructor(ii, ui) {
-        this.IP = ii, this.mainIndex = ui
+    class DZ {
+      constructor(ZZ, fZ) {
+        this.PC = ZZ, this.mainIndex = fZ
       }
-      map(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return ii.empty ? this : xi.create(this.IP.map((Ui => Ui.map(ii, ui))), this.mainIndex)
+      map(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return ZZ.empty ? this : DZ.create(this.PC.map((QZ => QZ.map(ZZ, fZ))), this.mainIndex)
       }
-      eq(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (this.IP.length != ii.IP.length || this.mainIndex != ii.mainIndex) return !1;
-        for (let Ui = 0; Ui < this.IP.length; Ui++)
-          if (!this.IP[Ui].eq(ii.IP[Ui], ui)) return !1;
+      eq(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (this.PC.length != ZZ.PC.length || this.mainIndex != ZZ.mainIndex) return !1;
+        for (let QZ = 0; QZ < this.PC.length; QZ++)
+          if (!this.PC[QZ].eq(ZZ.PC[QZ], fZ)) return !1;
         return !0
       }
       get main() {
-        return this.IP[this.mainIndex]
+        return this.PC[this.mainIndex]
       }
       asSingle() {
-        return 1 == this.IP.length ? this : new xi([this.main], 0)
+        return 1 == this.PC.length ? this : new DZ([this.main], 0)
       }
-      addRange(ii) {
-        let ui = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        return xi.create([ii].concat(this.IP), ui ? 0 : this.mainIndex + 1)
+      addRange(ZZ) {
+        let fZ = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        return DZ.create([ZZ].concat(this.PC), fZ ? 0 : this.mainIndex + 1)
       }
-      replaceRange(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
-          Ui = this.IP.slice();
-        return Ui[ui] = ii, xi.create(Ui, this.mainIndex)
+      replaceRange(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
+          QZ = this.PC.slice();
+        return QZ[fZ] = ZZ, DZ.create(QZ, this.mainIndex)
       }
       toJSON() {
         return {
-          IP: this.IP.map((ii => ii.toJSON())),
+          PC: this.PC.map((ZZ => ZZ.toJSON())),
           main: this.mainIndex
         }
       }
-      static fromJSON(ii) {
-        if (!ii || !Array.isArray(ii.IP) || "number" != typeof ii.main || ii.main >= ii.IP.length) throw new RangeError("Invalid JSON representation for EditorSelection");
-        return new xi(ii.IP.map((ii => Fi.fromJSON(ii))), ii.main)
+      static fromJSON(ZZ) {
+        if (!ZZ || !Array.isArray(ZZ.PC) || "number" != typeof ZZ.main || ZZ.main >= ZZ.PC.length) throw new RangeError("Invalid JSON representation for EditorSelection");
+        return new DZ(ZZ.PC.map((ZZ => VZ.fromJSON(ZZ))), ZZ.main)
       }
-      static single(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ii;
-        return new xi([xi.range(ii, ui)], 0)
+      static single(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ZZ;
+        return new DZ([DZ.range(ZZ, fZ)], 0)
       }
-      static create(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (0 == ii.length) throw new RangeError("A selection needs at least one range");
-        for (let Ui = 0, ei = 0; ei < ii.length; ei++) {
-          let Ri = ii[ei];
-          if (Ri.empty ? Ri.from <= Ui : Ri.from < Ui) return xi.normalized(ii.slice(), ui);
-          Ui = Ri.to
+      static create(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if (0 == ZZ.length) throw new RangeError("A selection needs at least one range");
+        for (let QZ = 0, aZ = 0; aZ < ZZ.length; aZ++) {
+          let sZ = ZZ[aZ];
+          if (sZ.empty ? sZ.from <= QZ : sZ.from < QZ) return DZ.normalized(ZZ.slice(), fZ);
+          QZ = sZ.to
         }
-        return new xi(ii, ui)
+        return new DZ(ZZ, fZ)
       }
-      static cursor(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          Ui = arguments.length > 2 ? arguments[2] : void 0,
-          ei = arguments.length > 3 ? arguments[3] : void 0;
-        return Fi.create(ii, ii, (0 == ui ? 0 : ui < 0 ? 8 : 16) | (null == Ui ? 7 : Math.min(6, Ui)) | (null !== ei && void 0 !== ei ? ei : 16777215) << 6)
+      static cursor(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          QZ = arguments.length > 2 ? arguments[2] : void 0,
+          aZ = arguments.length > 3 ? arguments[3] : void 0;
+        return VZ.create(ZZ, ZZ, (0 == fZ ? 0 : fZ < 0 ? 8 : 16) | (null == QZ ? 7 : Math.min(6, QZ)) | (null !== aZ && void 0 !== aZ ? aZ : 16777215) << 6)
       }
-      static range(ii, ui, Ui, ei, Ri) {
-        let Wi = (null !== Ui && void 0 !== Ui ? Ui : 16777215) << 6 | (null == ei ? 7 : Math.min(6, ei));
-        return Ri || ii == ui || (Ri = ui < ii ? 1 : -1), ui < ii ? Fi.create(ui, ii, 48 | Wi) : Fi.create(ii, ui, (Ri ? Ri < 0 ? 8 : 16 : 0) | Wi)
+      static range(ZZ, fZ, QZ, aZ, sZ) {
+        let GZ = (null !== QZ && void 0 !== QZ ? QZ : 16777215) << 6 | (null == aZ ? 7 : Math.min(6, aZ));
+        return sZ || ZZ == fZ || (sZ = fZ < ZZ ? 1 : -1), fZ < ZZ ? VZ.create(fZ, ZZ, 48 | GZ) : VZ.create(ZZ, fZ, (sZ ? sZ < 0 ? 8 : 16 : 0) | GZ)
       }
-      static normalized(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          Ui = ii[ui];
-        ii.sort(((ii, ui) => ii.from - ui.from)), ui = ii.indexOf(Ui);
-        for (let ei = 1; ei < ii.length; ei++) {
-          let Ui = ii[ei],
-            Ri = ii[ei - 1];
-          if (Ui.empty ? Ui.from <= Ri.to : Ui.from < Ri.to) {
-            let Wi = Ri.from,
-              mi = Math.max(Ui.to, Ri.to);
-            ei <= ui && ui--, ii.splice(--ei, 2, Ui.anchor > Ui.head ? xi.range(mi, Wi) : xi.range(Wi, mi))
+      static normalized(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          QZ = ZZ[fZ];
+        ZZ.sort(((ZZ, fZ) => ZZ.from - fZ.from)), fZ = ZZ.indexOf(QZ);
+        for (let aZ = 1; aZ < ZZ.length; aZ++) {
+          let QZ = ZZ[aZ],
+            sZ = ZZ[aZ - 1];
+          if (QZ.empty ? QZ.from <= sZ.to : QZ.from < sZ.to) {
+            let GZ = sZ.from,
+              pZ = Math.max(QZ.to, sZ.to);
+            aZ <= fZ && fZ--, ZZ.splice(--aZ, 2, QZ.anchor > QZ.head ? DZ.range(pZ, GZ) : DZ.range(GZ, pZ))
           }
         }
-        return new xi(ii, ui)
+        return new DZ(ZZ, fZ)
       }
     }
 
-    function ai(ii, ui) {
-      for (let Ui of ii.IP)
-        if (Ui.to > ui) throw new RangeError("Selection points outside of document")
+    function YZ(ZZ, fZ) {
+      for (let QZ of ZZ.PC)
+        if (QZ.to > fZ) throw new RangeError("Selection points outside of document")
     }
-    let Ai = 0;
-    class Mi {
-      constructor(ii, ui, Ui, ei, Ri) {
-        this.combine = ii, this.compareInput = ui, this.compare = Ui, this.isStatic = ei, this.id = Ai++, this.default = ii([]), this.extensions = "function" == typeof Ri ? Ri(this) : Ri
+    let OZ = 0;
+    class FZ {
+      constructor(ZZ, fZ, QZ, aZ, sZ) {
+        this.combine = ZZ, this.compareInput = fZ, this.compare = QZ, this.isStatic = aZ, this.id = OZ++, this.default = ZZ([]), this.extensions = "function" == typeof sZ ? sZ(this) : sZ
       }
       get reader() {
         return this
       }
       static define() {
-        let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        return new Mi(ii.combine || (ii => ii), ii.compareInput || ((ii, ui) => ii === ui), ii.compare || (ii.combine ? (ii, ui) => ii === ui : bi), !!ii.static, ii.enables)
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        return new FZ(ZZ.combine || (ZZ => ZZ), ZZ.compareInput || ((ZZ, fZ) => ZZ === fZ), ZZ.compare || (ZZ.combine ? (ZZ, fZ) => ZZ === fZ : TZ), !!ZZ.static, ZZ.enables)
       }
-      of(ii) {
-        return new Ji([], this, 0, ii)
+      of(ZZ) {
+        return new RZ([], this, 0, ZZ)
       }
-      compute(ii, ui) {
+      compute(ZZ, fZ) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new Ji(ii, this, 1, ui)
+        return new RZ(ZZ, this, 1, fZ)
       }
-      computeN(ii, ui) {
+      computeN(ZZ, fZ) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new Ji(ii, this, 2, ui)
+        return new RZ(ZZ, this, 2, fZ)
       }
-      from(ii, ui) {
-        return ui || (ui = ii => ii), this.compute([ii], (Ui => ui(Ui.field(ii))))
+      from(ZZ, fZ) {
+        return fZ || (fZ = ZZ => ZZ), this.compute([ZZ], (QZ => fZ(QZ.field(ZZ))))
       }
     }
 
-    function bi(ii, ui) {
-      return ii == ui || ii.length == ui.length && ii.every(((ii, Ui) => ii === ui[Ui]))
+    function TZ(ZZ, fZ) {
+      return ZZ == fZ || ZZ.length == fZ.length && ZZ.every(((ZZ, QZ) => ZZ === fZ[QZ]))
     }
-    class Ji {
-      constructor(ii, ui, Ui, ei) {
-        this.dependencies = ii, this.facet = ui, this.type = Ui, this.value = ei, this.id = Ai++
+    class RZ {
+      constructor(ZZ, fZ, QZ, aZ) {
+        this.dependencies = ZZ, this.facet = fZ, this.type = QZ, this.value = aZ, this.id = OZ++
       }
-      dynamicSlot(ii) {
-        var ui;
-        let Ui = this.value,
-          ei = this.facet.compareInput,
-          Ri = this.id,
-          Wi = ii[Ri] >> 1,
-          mi = 2 == this.type,
-          li = !1,
-          Gi = !1,
-          Ii = [];
-        for (let vi of this.dependencies) "doc" == vi ? li = !0 : "selection" == vi ? Gi = !0 : 0 == (1 & (null !== (ui = ii[vi.id]) && void 0 !== ui ? ui : 1)) && Ii.push(ii[vi.id]);
+      dynamicSlot(ZZ) {
+        var fZ;
+        let QZ = this.value,
+          aZ = this.facet.compareInput,
+          sZ = this.id,
+          GZ = ZZ[sZ] >> 1,
+          pZ = 2 == this.type,
+          yZ = !1,
+          rZ = !1,
+          NZ = [];
+        for (let gZ of this.dependencies) "doc" == gZ ? yZ = !0 : "selection" == gZ ? rZ = !0 : 0 == (1 & (null !== (fZ = ZZ[gZ.id]) && void 0 !== fZ ? fZ : 1)) && NZ.push(ZZ[gZ.id]);
         return {
-          create: ii => (ii.values[Wi] = Ui(ii), 1),
-          update(ii, ui) {
-            if (li && ui.docChanged || Gi && (ui.docChanged || ui.selection) || Bi(ii, Ii)) {
-              let ui = Ui(ii);
-              if (mi ? !wi(ui, ii.values[Wi], ei) : !ei(ui, ii.values[Wi])) return ii.values[Wi] = ui, 1
+          create: ZZ => (ZZ.values[GZ] = QZ(ZZ), 1),
+          update(ZZ, fZ) {
+            if (yZ && fZ.docChanged || rZ && (fZ.docChanged || fZ.selection) || lZ(ZZ, NZ)) {
+              let fZ = QZ(ZZ);
+              if (pZ ? !mZ(fZ, ZZ.values[GZ], aZ) : !aZ(fZ, ZZ.values[GZ])) return ZZ.values[GZ] = fZ, 1
             }
             return 0
           },
-          reconfigure: (ii, ui) => {
-            let li, Gi = ui.config.address[Ri];
-            if (null != Gi) {
-              let Ri = Pu(ui, Gi);
-              if (this.dependencies.every((Ui => Ui instanceof Mi ? ui.facet(Ui) === ii.facet(Ui) : !(Ui instanceof iu) || ui.field(Ui, !1) == ii.field(Ui, !1))) || (mi ? wi(li = Ui(ii), Ri, ei) : ei(li = Ui(ii), Ri))) return ii.values[Wi] = Ri, 0
-            } else li = Ui(ii);
-            return ii.values[Wi] = li, 1
+          reconfigure: (ZZ, fZ) => {
+            let yZ, rZ = fZ.config.address[sZ];
+            if (null != rZ) {
+              let sZ = gf(fZ, rZ);
+              if (this.dependencies.every((QZ => QZ instanceof FZ ? fZ.facet(QZ) === ZZ.facet(QZ) : !(QZ instanceof jZ) || fZ.field(QZ, !1) == ZZ.field(QZ, !1))) || (pZ ? mZ(yZ = QZ(ZZ), sZ, aZ) : aZ(yZ = QZ(ZZ), sZ))) return ZZ.values[GZ] = sZ, 0
+            } else yZ = QZ(ZZ);
+            return ZZ.values[GZ] = yZ, 1
           }
         }
       }
     }
 
-    function wi(ii, ui, Ui) {
-      if (ii.length != ui.length) return !1;
-      for (let ei = 0; ei < ii.length; ei++)
-        if (!Ui(ii[ei], ui[ei])) return !1;
+    function mZ(ZZ, fZ, QZ) {
+      if (ZZ.length != fZ.length) return !1;
+      for (let aZ = 0; aZ < ZZ.length; aZ++)
+        if (!QZ(ZZ[aZ], fZ[aZ])) return !1;
       return !0
     }
 
-    function Bi(ii, ui) {
-      let Ui = !1;
-      for (let ei of ui) 1 & Su(ii, ei) && (Ui = !0);
-      return Ui
+    function lZ(ZZ, fZ) {
+      let QZ = !1;
+      for (let aZ of fZ) 1 & Nf(ZZ, aZ) && (QZ = !0);
+      return QZ
     }
 
-    function Li(ii, ui, Ui) {
-      let ei = Ui.map((ui => ii[ui.id])),
-        Ri = Ui.map((ii => ii.type)),
-        Wi = ei.filter((ii => !(1 & ii))),
-        mi = ii[ui.id] >> 1;
+    function xZ(ZZ, fZ, QZ) {
+      let aZ = QZ.map((fZ => ZZ[fZ.id])),
+        sZ = QZ.map((ZZ => ZZ.type)),
+        GZ = aZ.filter((ZZ => !(1 & ZZ))),
+        pZ = ZZ[fZ.id] >> 1;
 
-      function li(ii) {
-        let Ui = [];
-        for (let ui = 0; ui < ei.length; ui++) {
-          let Wi = Pu(ii, ei[ui]);
-          if (2 == Ri[ui])
-            for (let ii of Wi) Ui.push(ii);
-          else Ui.push(Wi)
+      function yZ(ZZ) {
+        let QZ = [];
+        for (let fZ = 0; fZ < aZ.length; fZ++) {
+          let GZ = gf(ZZ, aZ[fZ]);
+          if (2 == sZ[fZ])
+            for (let ZZ of GZ) QZ.push(ZZ);
+          else QZ.push(GZ)
         }
-        return ui.combine(Ui)
+        return fZ.combine(QZ)
       }
       return {
-        create(ii) {
-          for (let ui of ei) Su(ii, ui);
-          return ii.values[mi] = li(ii), 1
+        create(ZZ) {
+          for (let fZ of aZ) Nf(ZZ, fZ);
+          return ZZ.values[pZ] = yZ(ZZ), 1
         },
-        update(ii, Ui) {
-          if (!Bi(ii, Wi)) return 0;
-          let ei = li(ii);
-          return ui.compare(ei, ii.values[mi]) ? 0 : (ii.values[mi] = ei, 1)
+        update(ZZ, QZ) {
+          if (!lZ(ZZ, GZ)) return 0;
+          let aZ = yZ(ZZ);
+          return fZ.compare(aZ, ZZ.values[pZ]) ? 0 : (ZZ.values[pZ] = aZ, 1)
         },
-        reconfigure(ii, Ri) {
-          let Wi = Bi(ii, ei),
-            Gi = Ri.config.facets[ui.id],
-            Ii = Ri.facet(ui);
-          if (Gi && !Wi && bi(Ui, Gi)) return ii.values[mi] = Ii, 0;
-          let vi = li(ii);
-          return ui.compare(vi, Ii) ? (ii.values[mi] = Ii, 0) : (ii.values[mi] = vi, 1)
+        reconfigure(ZZ, sZ) {
+          let GZ = lZ(ZZ, aZ),
+            rZ = sZ.config.facets[fZ.id],
+            NZ = sZ.facet(fZ);
+          if (rZ && !GZ && TZ(QZ, rZ)) return ZZ.values[pZ] = NZ, 0;
+          let gZ = yZ(ZZ);
+          return fZ.compare(gZ, NZ) ? (ZZ.values[pZ] = NZ, 0) : (ZZ.values[pZ] = gZ, 1)
         }
       }
     }
-    const Ci = Mi.define({
+    const wZ = FZ.define({
       static: !0
     });
-    class iu {
-      constructor(ii, ui, Ui, ei, Ri) {
-        this.id = ii, this.createF = ui, this.updateF = Ui, this.compareF = ei, this.spec = Ri, this.provides = void 0
+    class jZ {
+      constructor(ZZ, fZ, QZ, aZ, sZ) {
+        this.id = ZZ, this.createF = fZ, this.updateF = QZ, this.compareF = aZ, this.spec = sZ, this.provides = void 0
       }
-      static define(ii) {
-        let ui = new iu(Ai++, ii.create, ii.update, ii.compare || ((ii, ui) => ii === ui), ii);
-        return ii.provide && (ui.provides = ii.provide(ui)), ui
+      static define(ZZ) {
+        let fZ = new jZ(OZ++, ZZ.create, ZZ.update, ZZ.compare || ((ZZ, fZ) => ZZ === fZ), ZZ);
+        return ZZ.provide && (fZ.provides = ZZ.provide(fZ)), fZ
       }
-      create(ii) {
-        let ui = ii.facet(Ci).find((ii => ii.field == this));
-        return ((null === ui || void 0 === ui ? void 0 : ui.create) || this.createF)(ii)
+      create(ZZ) {
+        let fZ = ZZ.facet(wZ).find((ZZ => ZZ.field == this));
+        return ((null === fZ || void 0 === fZ ? void 0 : fZ.create) || this.createF)(ZZ)
       }
-      slot(ii) {
-        let ui = ii[this.id] >> 1;
+      slot(ZZ) {
+        let fZ = ZZ[this.id] >> 1;
         return {
-          create: ii => (ii.values[ui] = this.create(ii), 1),
-          update: (ii, Ui) => {
-            let ei = ii.values[ui],
-              Ri = this.updateF(ei, Ui);
-            return this.compareF(ei, Ri) ? 0 : (ii.values[ui] = Ri, 1)
+          create: ZZ => (ZZ.values[fZ] = this.create(ZZ), 1),
+          update: (ZZ, QZ) => {
+            let aZ = ZZ.values[fZ],
+              sZ = this.updateF(aZ, QZ);
+            return this.compareF(aZ, sZ) ? 0 : (ZZ.values[fZ] = sZ, 1)
           },
-          reconfigure: (ii, Ui) => {
-            let ei, Ri = ii.facet(Ci),
-              Wi = Ui.facet(Ci);
-            return (ei = Ri.find((ii => ii.field == this))) && ei != Wi.find((ii => ii.field == this)) ? (ii.values[ui] = ei.create(ii), 1) : null != Ui.config.address[this.id] ? (ii.values[ui] = Ui.field(this), 0) : (ii.values[ui] = this.create(ii), 1)
+          reconfigure: (ZZ, QZ) => {
+            let aZ, sZ = ZZ.facet(wZ),
+              GZ = QZ.facet(wZ);
+            return (aZ = sZ.find((ZZ => ZZ.field == this))) && aZ != GZ.find((ZZ => ZZ.field == this)) ? (ZZ.values[fZ] = aZ.create(ZZ), 1) : null != QZ.config.address[this.id] ? (ZZ.values[fZ] = QZ.field(this), 0) : (ZZ.values[fZ] = this.create(ZZ), 1)
           }
         }
       }
-      init(ii) {
-        return [this, Ci.of({
+      init(ZZ) {
+        return [this, wZ.of({
           field: this,
-          create: ii
+          create: ZZ
         })]
       }
       get extension() {
         return this
       }
     }
-    const uu = 4,
-      Uu = 3,
-      eu = 2,
-      Ru = 1;
+    const BZ = 4,
+      Zf = 3,
+      ff = 2,
+      Qf = 1;
 
-    function Wu(ii) {
-      return ui => new lu(ui, ii)
+    function af(ZZ) {
+      return fZ => new Gf(fZ, ZZ)
     }
-    const mu = {
-      highest: Wu(0),
-      high: Wu(Ru),
-      default: Wu(eu),
-      low: Wu(Uu),
-      lowest: Wu(uu)
+    const sf = {
+      highest: af(0),
+      high: af(Qf),
+      default: af(ff),
+      low: af(Zf),
+      lowest: af(BZ)
     };
-    class lu {
-      constructor(ii, ui) {
-        this.inner = ii, this.prec = ui
+    class Gf {
+      constructor(ZZ, fZ) {
+        this.inner = ZZ, this.prec = fZ
       }
     }
-    class Gu {
-      of(ii) {
-        return new Iu(this, ii)
+    class pf {
+      of(ZZ) {
+        return new yf(this, ZZ)
       }
-      reconfigure(ii) {
-        return Gu.reconfigure.of({
+      reconfigure(ZZ) {
+        return pf.reconfigure.of({
           compartment: this,
-          extension: ii
+          extension: ZZ
         })
       }
-      get(ii) {
-        return ii.config.compartments.get(this)
+      get(ZZ) {
+        return ZZ.config.compartments.get(this)
       }
     }
-    class Iu {
-      constructor(ii, ui) {
-        this.compartment = ii, this.inner = ui
+    class yf {
+      constructor(ZZ, fZ) {
+        this.compartment = ZZ, this.inner = fZ
       }
     }
-    class vu {
-      constructor(ii, ui, Ui, ei, Ri, Wi) {
-        for (this.base = ii, this.compartments = ui, this.dynamicSlots = Ui, this.address = ei, this.staticValues = Ri, this.facets = Wi, this.statusTemplate = []; this.statusTemplate.length < Ui.length;) this.statusTemplate.push(0)
+    class rf {
+      constructor(ZZ, fZ, QZ, aZ, sZ, GZ) {
+        for (this.base = ZZ, this.compartments = fZ, this.dynamicSlots = QZ, this.address = aZ, this.staticValues = sZ, this.facets = GZ, this.statusTemplate = []; this.statusTemplate.length < QZ.length;) this.statusTemplate.push(0)
       }
-      staticFacet(ii) {
-        let ui = this.address[ii.id];
-        return null == ui ? ii.default : this.staticValues[ui >> 1]
+      staticFacet(ZZ) {
+        let fZ = this.address[ZZ.id];
+        return null == fZ ? ZZ.default : this.staticValues[fZ >> 1]
       }
-      static resolve(ii, ui, Ui) {
-        let ei = [],
-          Ri = Object.create(null),
-          Wi = new Map;
-        for (let Si of function(ii, ui, Ui) {
-            let ei = [
+      static resolve(ZZ, fZ, QZ) {
+        let aZ = [],
+          sZ = Object.create(null),
+          GZ = new Map;
+        for (let IZ of function(ZZ, fZ, QZ) {
+            let aZ = [
                 [],
                 [],
                 [],
                 [],
                 []
               ],
-              Ri = new Map;
+              sZ = new Map;
 
-            function Wi(ii, mi) {
-              let li = Ri.get(ii);
-              if (null != li) {
-                if (li <= mi) return;
-                let ui = ei[li].indexOf(ii);
-                ui > -1 && ei[li].splice(ui, 1), ii instanceof Iu && Ui.delete(ii.compartment)
+            function GZ(ZZ, pZ) {
+              let yZ = sZ.get(ZZ);
+              if (null != yZ) {
+                if (yZ <= pZ) return;
+                let fZ = aZ[yZ].indexOf(ZZ);
+                fZ > -1 && aZ[yZ].splice(fZ, 1), ZZ instanceof yf && QZ.delete(ZZ.compartment)
               }
-              if (Ri.set(ii, mi), Array.isArray(ii))
-                for (let ui of ii) Wi(ui, mi);
-              else if (ii instanceof Iu) {
-                if (Ui.has(ii.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
-                let ei = ui.get(ii.compartment) || ii.inner;
-                Ui.set(ii.compartment, ei), Wi(ei, mi)
-              } else if (ii instanceof lu) Wi(ii.inner, ii.prec);
-              else if (ii instanceof iu) ei[mi].push(ii), ii.provides && Wi(ii.provides, mi);
-              else if (ii instanceof Ji) ei[mi].push(ii), ii.facet.extensions && Wi(ii.facet.extensions, eu);
+              if (sZ.set(ZZ, pZ), Array.isArray(ZZ))
+                for (let fZ of ZZ) GZ(fZ, pZ);
+              else if (ZZ instanceof yf) {
+                if (QZ.has(ZZ.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
+                let aZ = fZ.get(ZZ.compartment) || ZZ.inner;
+                QZ.set(ZZ.compartment, aZ), GZ(aZ, pZ)
+              } else if (ZZ instanceof Gf) GZ(ZZ.inner, ZZ.prec);
+              else if (ZZ instanceof jZ) aZ[pZ].push(ZZ), ZZ.provides && GZ(ZZ.provides, pZ);
+              else if (ZZ instanceof RZ) aZ[pZ].push(ZZ), ZZ.facet.extensions && GZ(ZZ.facet.extensions, ff);
               else {
-                let ui = ii.extension;
-                if (!ui) throw new Error(`Unrecognized extension value in extension set (${ii}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
-                Wi(ui, mi)
+                let fZ = ZZ.extension;
+                if (!fZ) throw new Error(`Unrecognized extension value in extension set (${ZZ}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
+                GZ(fZ, pZ)
               }
             }
-            return Wi(ii, eu), ei.reduce(((ii, ui) => ii.concat(ui)))
-          }(ii, ui, Wi)) Si instanceof iu ? ei.push(Si) : (Ri[Si.facet.id] || (Ri[Si.facet.id] = [])).push(Si);
-        let mi = Object.create(null),
-          li = [],
-          Gi = [];
-        for (let Si of ei) mi[Si.id] = Gi.length << 1, Gi.push((ii => Si.slot(ii)));
-        let Ii = null === Ui || void 0 === Ui ? void 0 : Ui.config.facets;
-        for (let Si in Ri) {
-          let ii = Ri[Si],
-            ui = ii[0].facet,
-            ei = Ii && Ii[Si] || [];
-          if (ii.every((ii => 0 == ii.type)))
-            if (mi[ui.id] = li.length << 1 | 1, bi(ei, ii)) li.push(Ui.facet(ui));
+            return GZ(ZZ, ff), aZ.reduce(((ZZ, fZ) => ZZ.concat(fZ)))
+          }(ZZ, fZ, GZ)) IZ instanceof jZ ? aZ.push(IZ) : (sZ[IZ.facet.id] || (sZ[IZ.facet.id] = [])).push(IZ);
+        let pZ = Object.create(null),
+          yZ = [],
+          rZ = [];
+        for (let IZ of aZ) pZ[IZ.id] = rZ.length << 1, rZ.push((ZZ => IZ.slot(ZZ)));
+        let NZ = null === QZ || void 0 === QZ ? void 0 : QZ.config.facets;
+        for (let IZ in sZ) {
+          let ZZ = sZ[IZ],
+            fZ = ZZ[0].facet,
+            aZ = NZ && NZ[IZ] || [];
+          if (ZZ.every((ZZ => 0 == ZZ.type)))
+            if (pZ[fZ.id] = yZ.length << 1 | 1, TZ(aZ, ZZ)) yZ.push(QZ.facet(fZ));
             else {
-              let ei = ui.combine(ii.map((ii => ii.value)));
-              li.push(Ui && ui.compare(ei, Ui.facet(ui)) ? Ui.facet(ui) : ei)
+              let aZ = fZ.combine(ZZ.map((ZZ => ZZ.value)));
+              yZ.push(QZ && fZ.compare(aZ, QZ.facet(fZ)) ? QZ.facet(fZ) : aZ)
             }
           else {
-            for (let ui of ii) 0 == ui.type ? (mi[ui.id] = li.length << 1 | 1, li.push(ui.value)) : (mi[ui.id] = Gi.length << 1, Gi.push((ii => ui.dynamicSlot(ii))));
-            mi[ui.id] = Gi.length << 1, Gi.push((Ui => Li(Ui, ui, ii)))
+            for (let fZ of ZZ) 0 == fZ.type ? (pZ[fZ.id] = yZ.length << 1 | 1, yZ.push(fZ.value)) : (pZ[fZ.id] = rZ.length << 1, rZ.push((ZZ => fZ.dynamicSlot(ZZ))));
+            pZ[fZ.id] = rZ.length << 1, rZ.push((QZ => xZ(QZ, fZ, ZZ)))
           }
         }
-        let vi = Gi.map((ii => ii(mi)));
-        return new vu(ii, Wi, vi, mi, li, Ri)
+        let gZ = rZ.map((ZZ => ZZ(pZ)));
+        return new rf(ZZ, GZ, gZ, pZ, yZ, sZ)
       }
     }
 
-    function Su(ii, ui) {
-      if (1 & ui) return 2;
-      let Ui = ui >> 1,
-        ei = ii.status[Ui];
-      if (4 == ei) throw new Error("Cyclic dependency between fields and/or facets");
-      if (2 & ei) return ei;
-      ii.status[Ui] = 4;
-      let Ri = ii.computeSlot(ii, ii.config.dynamicSlots[Ui]);
-      return ii.status[Ui] = 2 | Ri
+    function Nf(ZZ, fZ) {
+      if (1 & fZ) return 2;
+      let QZ = fZ >> 1,
+        aZ = ZZ.status[QZ];
+      if (4 == aZ) throw new Error("Cyclic dependency between fields and/or facets");
+      if (2 & aZ) return aZ;
+      ZZ.status[QZ] = 4;
+      let sZ = ZZ.computeSlot(ZZ, ZZ.config.dynamicSlots[QZ]);
+      return ZZ.status[QZ] = 2 | sZ
     }
 
-    function Pu(ii, ui) {
-      return 1 & ui ? ii.config.staticValues[ui >> 1] : ii.values[ui >> 1]
+    function gf(ZZ, fZ) {
+      return 1 & fZ ? ZZ.config.staticValues[fZ >> 1] : ZZ.values[fZ >> 1]
     }
-    const Du = Mi.define(),
-      Zu = Mi.define({
-        combine: ii => ii.some((ii => ii)),
+    const If = FZ.define(),
+      Cf = FZ.define({
+        combine: ZZ => ZZ.some((ZZ => ZZ)),
         static: !0
       }),
-      Xu = Mi.define({
-        combine: ii => ii.length ? ii[0] : void 0,
+      Kf = FZ.define({
+        combine: ZZ => ZZ.length ? ZZ[0] : void 0,
         static: !0
       }),
-      Qu = Mi.define(),
-      zu = Mi.define(),
-      Yu = Mi.define(),
-      du = Mi.define({
-        combine: ii => !!ii.length && ii[0]
+      vf = FZ.define(),
+      uf = FZ.define(),
+      qf = FZ.define(),
+      zf = FZ.define({
+        combine: ZZ => !!ZZ.length && ZZ[0]
       });
-    class su {
-      constructor(ii, ui) {
-        this.type = ii, this.value = ui
+    class hf {
+      constructor(ZZ, fZ) {
+        this.type = ZZ, this.value = fZ
       }
       static define() {
-        return new Ou
+        return new of
       }
     }
-    class Ou {
-      of(ii) {
-        return new su(this, ii)
+    class of {
+      of(ZZ) {
+        return new hf(this, ZZ)
       }
     }
-    class tu {
-      constructor(ii) {
-        this.map = ii
+    class nf {
+      constructor(ZZ) {
+        this.map = ZZ
       }
-      of(ii) {
-        return new Tu(this, ii)
+      of(ZZ) {
+        return new Jf(this, ZZ)
       }
     }
-    class Tu {
-      constructor(ii, ui) {
-        this.type = ii, this.value = ui
+    class Jf {
+      constructor(ZZ, fZ) {
+        this.type = ZZ, this.value = fZ
       }
-      map(ii) {
-        let ui = this.type.map(this.value, ii);
-        return void 0 === ui ? void 0 : ui == this.value ? this : new Tu(this.type, ui)
+      map(ZZ) {
+        let fZ = this.type.map(this.value, ZZ);
+        return void 0 === fZ ? void 0 : fZ == this.value ? this : new Jf(this.type, fZ)
       }
-      is(ii) {
-        return this.type == ii
+      is(ZZ) {
+        return this.type == ZZ
       }
       static define() {
-        return new tu((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (ii => ii))
+        return new nf((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (ZZ => ZZ))
       }
-      static mapEffects(ii, ui) {
-        if (!ii.length) return ii;
-        let Ui = [];
-        for (let ei of ii) {
-          let ii = ei.map(ui);
-          ii && Ui.push(ii)
+      static mapEffects(ZZ, fZ) {
+        if (!ZZ.length) return ZZ;
+        let QZ = [];
+        for (let aZ of ZZ) {
+          let ZZ = aZ.map(fZ);
+          ZZ && QZ.push(ZZ)
         }
-        return Ui
+        return QZ
       }
     }
-    Tu.reconfigure = Tu.define(), Tu.appendConfig = Tu.define();
-    class qu {
-      constructor(ii, ui, Ui, ei, Ri, Wi) {
-        this.startState = ii, this.changes = ui, this.selection = Ui, this.effects = ei, this.annotations = Ri, this.scrollIntoView = Wi, this._doc = null, this._state = null, Ui && ai(Ui, ui.newLength), Ri.some((ii => ii.type == qu.time)) || (this.annotations = Ri.concat(qu.time.of(Date.now())))
+    Jf.reconfigure = Jf.define(), Jf.appendConfig = Jf.define();
+    class bf {
+      constructor(ZZ, fZ, QZ, aZ, sZ, GZ) {
+        this.startState = ZZ, this.changes = fZ, this.selection = QZ, this.effects = aZ, this.annotations = sZ, this.scrollIntoView = GZ, this._doc = null, this._state = null, QZ && YZ(QZ, fZ.newLength), sZ.some((ZZ => ZZ.type == bf.time)) || (this.annotations = sZ.concat(bf.time.of(Date.now())))
       }
-      static create(ii, ui, Ui, ei, Ri, Wi) {
-        return new qu(ii, ui, Ui, ei, Ri, Wi)
+      static create(ZZ, fZ, QZ, aZ, sZ, GZ) {
+        return new bf(ZZ, fZ, QZ, aZ, sZ, GZ)
       }
       get newDoc() {
         return this._doc || (this._doc = this.changes.apply(this.startState.doc))
@@ -1328,9 +1328,9 @@ export const modules = {
       get state() {
         return this._state || this.startState.applyTransaction(this), this._state
       }
-      annotation(ii) {
-        for (let ui of this.annotations)
-          if (ui.type == ii) return ui.value
+      annotation(ZZ) {
+        for (let fZ of this.annotations)
+          if (fZ.type == ZZ) return fZ.value
       }
       get docChanged() {
         return !this.changes.empty
@@ -1338,584 +1338,584 @@ export const modules = {
       get reconfigured() {
         return this.startState.config != this.state.config
       }
-      isUserEvent(ii) {
-        let ui = this.annotation(qu.userEvent);
-        return !(!ui || !(ui == ii || ui.length > ii.length && ui.slice(0, ii.length) == ii && "." == ui[ii.length]))
+      isUserEvent(ZZ) {
+        let fZ = this.annotation(bf.userEvent);
+        return !(!fZ || !(fZ == ZZ || fZ.length > ZZ.length && fZ.slice(0, ZZ.length) == ZZ && "." == fZ[ZZ.length]))
       }
     }
 
-    function hu(ii, ui) {
-      let Ui = [];
-      for (let ei = 0, Ri = 0;;) {
-        let Wi, mi;
-        if (ei < ii.length && (Ri == ui.length || ui[Ri] >= ii[ei])) Wi = ii[ei++], mi = ii[ei++];
+    function Af(ZZ, fZ) {
+      let QZ = [];
+      for (let aZ = 0, sZ = 0;;) {
+        let GZ, pZ;
+        if (aZ < ZZ.length && (sZ == fZ.length || fZ[sZ] >= ZZ[aZ])) GZ = ZZ[aZ++], pZ = ZZ[aZ++];
         else {
-          if (!(Ri < ui.length)) return Ui;
-          Wi = ui[Ri++], mi = ui[Ri++]
-        }!Ui.length || Ui[Ui.length - 1] < Wi ? Ui.push(Wi, mi) : Ui[Ui.length - 1] < mi && (Ui[Ui.length - 1] = mi)
+          if (!(sZ < fZ.length)) return QZ;
+          GZ = fZ[sZ++], pZ = fZ[sZ++]
+        }!QZ.length || QZ[QZ.length - 1] < GZ ? QZ.push(GZ, pZ) : QZ[QZ.length - 1] < pZ && (QZ[QZ.length - 1] = pZ)
       }
     }
 
-    function gu(ii, ui, Ui) {
-      var ei;
-      let Ri, Wi, mi;
-      return Ui ? (Ri = ui.changes, Wi = Ei.empty(ui.changes.length), mi = ii.changes.compose(ui.changes)) : (Ri = ui.changes.map(ii.changes), Wi = ii.changes.mapDesc(ui.changes, !0), mi = ii.changes.compose(Ri)), {
-        changes: mi,
-        selection: ui.selection ? ui.selection.map(Wi) : null === (ei = ii.selection) || void 0 === ei ? void 0 : ei.map(Ri),
-        effects: Tu.mapEffects(ii.effects, Ri).concat(Tu.mapEffects(ui.effects, Wi)),
-        annotations: ii.annotations.length ? ii.annotations.concat(ui.annotations) : ui.annotations,
-        scrollIntoView: ii.scrollIntoView || ui.scrollIntoView
+    function Wf(ZZ, fZ, QZ) {
+      var aZ;
+      let sZ, GZ, pZ;
+      return QZ ? (sZ = fZ.changes, GZ = EZ.empty(fZ.changes.length), pZ = ZZ.changes.compose(fZ.changes)) : (sZ = fZ.changes.map(ZZ.changes), GZ = ZZ.changes.mapDesc(fZ.changes, !0), pZ = ZZ.changes.compose(sZ)), {
+        changes: pZ,
+        selection: fZ.selection ? fZ.selection.map(GZ) : null === (aZ = ZZ.selection) || void 0 === aZ ? void 0 : aZ.map(sZ),
+        effects: Jf.mapEffects(ZZ.effects, sZ).concat(Jf.mapEffects(fZ.effects, GZ)),
+        annotations: ZZ.annotations.length ? ZZ.annotations.concat(fZ.annotations) : fZ.annotations,
+        scrollIntoView: ZZ.scrollIntoView || fZ.scrollIntoView
       }
     }
 
-    function ru(ii, ui, Ui) {
-      let ei = ui.selection,
-        Ri = nu(ui.annotations);
-      return ui.userEvent && (Ri = Ri.concat(qu.userEvent.of(ui.userEvent))), {
-        changes: ui.changes instanceof Ei ? ui.changes : Ei.of(ui.changes || [], Ui, ii.facet(Xu)),
-        selection: ei && (ei instanceof xi ? ei : xi.single(ei.anchor, ei.head)),
-        effects: nu(ui.effects),
-        annotations: Ri,
-        scrollIntoView: !!ui.scrollIntoView
+    function Sf(ZZ, fZ, QZ) {
+      let aZ = fZ.selection,
+        sZ = Mf(fZ.annotations);
+      return fZ.userEvent && (sZ = sZ.concat(bf.userEvent.of(fZ.userEvent))), {
+        changes: fZ.changes instanceof EZ ? fZ.changes : EZ.of(fZ.changes || [], QZ, ZZ.facet(Kf)),
+        selection: aZ && (aZ instanceof DZ ? aZ : DZ.single(aZ.anchor, aZ.head)),
+        effects: Mf(fZ.effects),
+        annotations: sZ,
+        scrollIntoView: !!fZ.scrollIntoView
       }
     }
 
-    function ku(ii, ui, Ui) {
-      let ei = ru(ii, ui.length ? ui[0] : {}, ii.doc.length);
-      ui.length && !1 === ui[0].filter && (Ui = !1);
-      for (let Wi = 1; Wi < ui.length; Wi++) {
-        !1 === ui[Wi].filter && (Ui = !1);
-        let Ri = !!ui[Wi].sequential;
-        ei = gu(ei, ru(ii, ui[Wi], Ri ? ei.changes.newLength : ii.doc.length), Ri)
+    function Lf(ZZ, fZ, QZ) {
+      let aZ = Sf(ZZ, fZ.length ? fZ[0] : {}, ZZ.doc.length);
+      fZ.length && !1 === fZ[0].filter && (QZ = !1);
+      for (let GZ = 1; GZ < fZ.length; GZ++) {
+        !1 === fZ[GZ].filter && (QZ = !1);
+        let sZ = !!fZ[GZ].sequential;
+        aZ = Wf(aZ, Sf(ZZ, fZ[GZ], sZ ? aZ.changes.newLength : ZZ.doc.length), sZ)
       }
-      let Ri = qu.create(ii, ei.changes, ei.selection, ei.effects, ei.annotations, ei.scrollIntoView);
-      return function(ii) {
-        let ui = ii.startState,
-          Ui = ui.facet(Yu),
-          ei = ii;
-        for (let Ri = Ui.length - 1; Ri >= 0; Ri--) {
-          let Wi = Ui[Ri](ii);
-          Wi && Object.keys(Wi).length && (ei = gu(ei, ru(ui, Wi, ii.changes.newLength), !0))
+      let sZ = bf.create(ZZ, aZ.changes, aZ.selection, aZ.effects, aZ.annotations, aZ.scrollIntoView);
+      return function(ZZ) {
+        let fZ = ZZ.startState,
+          QZ = fZ.facet(qf),
+          aZ = ZZ;
+        for (let sZ = QZ.length - 1; sZ >= 0; sZ--) {
+          let GZ = QZ[sZ](ZZ);
+          GZ && Object.keys(GZ).length && (aZ = Wf(aZ, Sf(fZ, GZ, ZZ.changes.newLength), !0))
         }
-        return ei == ii ? ii : qu.create(ui, ii.changes, ii.selection, ei.effects, ei.annotations, ei.scrollIntoView)
-      }(Ui ? function(ii) {
-        let ui = ii.startState,
-          Ui = !0;
-        for (let Ri of ui.facet(Qu)) {
-          let ui = Ri(ii);
-          if (!1 === ui) {
-            Ui = !1;
+        return aZ == ZZ ? ZZ : bf.create(fZ, ZZ.changes, ZZ.selection, aZ.effects, aZ.annotations, aZ.scrollIntoView)
+      }(QZ ? function(ZZ) {
+        let fZ = ZZ.startState,
+          QZ = !0;
+        for (let sZ of fZ.facet(vf)) {
+          let fZ = sZ(ZZ);
+          if (!1 === fZ) {
+            QZ = !1;
             break
           }
-          Array.isArray(ui) && (Ui = !0 === Ui ? ui : hu(Ui, ui))
+          Array.isArray(fZ) && (QZ = !0 === QZ ? fZ : Af(QZ, fZ))
         }
-        if (!0 !== Ui) {
-          let ei, Ri;
-          if (!1 === Ui) Ri = ii.changes.invertedDesc, ei = Ei.empty(ui.doc.length);
+        if (!0 !== QZ) {
+          let aZ, sZ;
+          if (!1 === QZ) sZ = ZZ.changes.invertedDesc, aZ = EZ.empty(fZ.doc.length);
           else {
-            let ui = ii.changes.filter(Ui);
-            ei = ui.changes, Ri = ui.filtered.mapDesc(ui.changes).invertedDesc
+            let fZ = ZZ.changes.filter(QZ);
+            aZ = fZ.changes, sZ = fZ.filtered.mapDesc(fZ.changes).invertedDesc
           }
-          ii = qu.create(ui, ei, ii.selection && ii.selection.map(Ri), Tu.mapEffects(ii.effects, Ri), ii.annotations, ii.scrollIntoView)
+          ZZ = bf.create(fZ, aZ, ZZ.selection && ZZ.selection.map(sZ), Jf.mapEffects(ZZ.effects, sZ), ZZ.annotations, ZZ.scrollIntoView)
         }
-        let ei = ui.facet(zu);
-        for (let Ri = ei.length - 1; Ri >= 0; Ri--) {
-          let Ui = ei[Ri](ii);
-          ii = Ui instanceof qu ? Ui : Array.isArray(Ui) && 1 == Ui.length && Ui[0] instanceof qu ? Ui[0] : ku(ui, nu(Ui), !1)
+        let aZ = fZ.facet(uf);
+        for (let sZ = aZ.length - 1; sZ >= 0; sZ--) {
+          let QZ = aZ[sZ](ZZ);
+          ZZ = QZ instanceof bf ? QZ : Array.isArray(QZ) && 1 == QZ.length && QZ[0] instanceof bf ? QZ[0] : Lf(fZ, Mf(QZ), !1)
         }
-        return ii
-      }(Ri) : Ri)
+        return ZZ
+      }(sZ) : sZ)
     }
-    qu.time = su.define(), qu.userEvent = su.define(), qu.addToHistory = su.define(), qu.remote = su.define();
-    const ju = [];
+    bf.time = hf.define(), bf.userEvent = hf.define(), bf.addToHistory = hf.define(), bf.remote = hf.define();
+    const ef = [];
 
-    function nu(ii) {
-      return null == ii ? ju : Array.isArray(ii) ? ii : [ii]
+    function Mf(ZZ) {
+      return null == ZZ ? ef : Array.isArray(ZZ) ? ZZ : [ZZ]
     }
-    var Vu = function(ii) {
-      return ii[ii.Word = 0] = "Word", ii[ii.Space = 1] = "Space", ii[ii.Other = 2] = "Other", ii
-    }(Vu || (Vu = {}));
-    const Hu = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
-    let Eu;
+    var Xf = function(ZZ) {
+      return ZZ[ZZ.Word = 0] = "Word", ZZ[ZZ.Space = 1] = "Space", ZZ[ZZ.Other = 2] = "Other", ZZ
+    }(Xf || (Xf = {}));
+    const df = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
+    let Ef;
     try {
-      Eu = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
-    } catch (RU) {}
+      Ef = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
+    } catch (sQ) {}
 
-    function fu(ii) {
-      return ui => {
-        if (!/\S/.test(ui)) return Vu.Space;
-        if (function(ii) {
-            if (Eu) return Eu.test(ii);
-            for (let ui = 0; ui < ii.length; ui++) {
-              let Ui = ii[ui];
-              if (/\w/.test(Ui) || Ui > "\x80" && (Ui.toUpperCase() != Ui.toLowerCase() || Hu.test(Ui))) return !0
+    function tf(ZZ) {
+      return fZ => {
+        if (!/\S/.test(fZ)) return Xf.Space;
+        if (function(ZZ) {
+            if (Ef) return Ef.test(ZZ);
+            for (let fZ = 0; fZ < ZZ.length; fZ++) {
+              let QZ = ZZ[fZ];
+              if (/\w/.test(QZ) || QZ > "\x80" && (QZ.toUpperCase() != QZ.toLowerCase() || df.test(QZ))) return !0
             }
             return !1
-          }(ui)) return Vu.Word;
-        for (let Ui = 0; Ui < ii.length; Ui++)
-          if (ui.indexOf(ii[Ui]) > -1) return Vu.Word;
-        return Vu.Other
+          }(fZ)) return Xf.Word;
+        for (let QZ = 0; QZ < ZZ.length; QZ++)
+          if (fZ.indexOf(ZZ[QZ]) > -1) return Xf.Word;
+        return Xf.Other
       }
     }
-    class Nu {
-      constructor(ii, ui, Ui, ei, Ri, Wi) {
-        this.config = ii, this.doc = ui, this.selection = Ui, this.values = ei, this.status = ii.statusTemplate.slice(), this.computeSlot = Ri, Wi && (Wi._state = this);
-        for (let mi = 0; mi < this.config.dynamicSlots.length; mi++) Su(this, mi << 1);
+    class Hf {
+      constructor(ZZ, fZ, QZ, aZ, sZ, GZ) {
+        this.config = ZZ, this.doc = fZ, this.selection = QZ, this.values = aZ, this.status = ZZ.statusTemplate.slice(), this.computeSlot = sZ, GZ && (GZ._state = this);
+        for (let pZ = 0; pZ < this.config.dynamicSlots.length; pZ++) Nf(this, pZ << 1);
         this.computeSlot = null
       }
-      field(ii) {
-        let ui = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          Ui = this.config.address[ii.id];
-        if (null != Ui) return Su(this, Ui), Pu(this, Ui);
-        if (ui) throw new RangeError("Field is not present in this state")
+      field(ZZ) {
+        let fZ = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          QZ = this.config.address[ZZ.id];
+        if (null != QZ) return Nf(this, QZ), gf(this, QZ);
+        if (fZ) throw new RangeError("Field is not present in this state")
       }
       update() {
-        for (var ii = arguments.length, ui = new Array(ii), Ui = 0; Ui < ii; Ui++) ui[Ui] = arguments[Ui];
-        return ku(this, ui, !0)
+        for (var ZZ = arguments.length, fZ = new Array(ZZ), QZ = 0; QZ < ZZ; QZ++) fZ[QZ] = arguments[QZ];
+        return Lf(this, fZ, !0)
       }
-      applyTransaction(ii) {
-        let ui, Ui = this.config,
+      applyTransaction(ZZ) {
+        let fZ, QZ = this.config,
           {
-            base: ei,
-            compartments: Ri
-          } = Ui;
-        for (let mi of ii.effects) mi.is(Gu.reconfigure) ? (Ui && (Ri = new Map, Ui.compartments.forEach(((ii, ui) => Ri.set(ui, ii))), Ui = null), Ri.set(mi.value.compartment, mi.value.extension)) : mi.is(Tu.reconfigure) ? (Ui = null, ei = mi.value) : mi.is(Tu.appendConfig) && (Ui = null, ei = nu(ei).concat(mi.value));
-        if (Ui) ui = ii.startState.values.slice();
+            base: aZ,
+            compartments: sZ
+          } = QZ;
+        for (let pZ of ZZ.effects) pZ.is(pf.reconfigure) ? (QZ && (sZ = new Map, QZ.compartments.forEach(((ZZ, fZ) => sZ.set(fZ, ZZ))), QZ = null), sZ.set(pZ.value.compartment, pZ.value.extension)) : pZ.is(Jf.reconfigure) ? (QZ = null, aZ = pZ.value) : pZ.is(Jf.appendConfig) && (QZ = null, aZ = Mf(aZ).concat(pZ.value));
+        if (QZ) fZ = ZZ.startState.values.slice();
         else {
-          Ui = vu.resolve(ei, Ri, this), ui = new Nu(Ui, this.doc, this.selection, Ui.dynamicSlots.map((() => null)), ((ii, ui) => ui.reconfigure(ii, this)), null).values
+          QZ = rf.resolve(aZ, sZ, this), fZ = new Hf(QZ, this.doc, this.selection, QZ.dynamicSlots.map((() => null)), ((ZZ, fZ) => fZ.reconfigure(ZZ, this)), null).values
         }
-        let Wi = ii.startState.facet(Zu) ? ii.newSelection : ii.newSelection.asSingle();
-        new Nu(Ui, ii.newDoc, Wi, ui, ((ui, Ui) => Ui.update(ui, ii)), ii)
+        let GZ = ZZ.startState.facet(Cf) ? ZZ.newSelection : ZZ.newSelection.asSingle();
+        new Hf(QZ, ZZ.newDoc, GZ, fZ, ((fZ, QZ) => QZ.update(fZ, ZZ)), ZZ)
       }
-      replaceSelection(ii) {
-        return "string" == typeof ii && (ii = this.toText(ii)), this.changeByRange((ui => ({
+      replaceSelection(ZZ) {
+        return "string" == typeof ZZ && (ZZ = this.toText(ZZ)), this.changeByRange((fZ => ({
           changes: {
-            from: ui.from,
-            to: ui.to,
-            insert: ii
+            from: fZ.from,
+            to: fZ.to,
+            insert: ZZ
           },
-          range: xi.cursor(ui.from + ii.length)
+          range: DZ.cursor(fZ.from + ZZ.length)
         })))
       }
-      changeByRange(ii) {
-        let ui = this.selection,
-          Ui = ii(ui.IP[0]),
-          ei = this.changes(Ui.changes),
-          Ri = [Ui.range],
-          Wi = nu(Ui.effects);
-        for (let mi = 1; mi < ui.IP.length; mi++) {
-          let Ui = ii(ui.IP[mi]),
-            li = this.changes(Ui.changes),
-            Gi = li.map(ei);
-          for (let ii = 0; ii < mi; ii++) Ri[ii] = Ri[ii].map(Gi);
-          let Ii = ei.mapDesc(li, !0);
-          Ri.push(Ui.range.map(Ii)), ei = ei.compose(Gi), Wi = Tu.mapEffects(Wi, Gi).concat(Tu.mapEffects(nu(Ui.effects), Ii))
+      changeByRange(ZZ) {
+        let fZ = this.selection,
+          QZ = ZZ(fZ.PC[0]),
+          aZ = this.changes(QZ.changes),
+          sZ = [QZ.range],
+          GZ = Mf(QZ.effects);
+        for (let pZ = 1; pZ < fZ.PC.length; pZ++) {
+          let QZ = ZZ(fZ.PC[pZ]),
+            yZ = this.changes(QZ.changes),
+            rZ = yZ.map(aZ);
+          for (let ZZ = 0; ZZ < pZ; ZZ++) sZ[ZZ] = sZ[ZZ].map(rZ);
+          let NZ = aZ.mapDesc(yZ, !0);
+          sZ.push(QZ.range.map(NZ)), aZ = aZ.compose(rZ), GZ = Jf.mapEffects(GZ, rZ).concat(Jf.mapEffects(Mf(QZ.effects), NZ))
         }
         return {
-          changes: ei,
-          selection: xi.create(Ri, ui.mainIndex),
-          effects: Wi
+          changes: aZ,
+          selection: DZ.create(sZ, fZ.mainIndex),
+          effects: GZ
         }
       }
       changes() {
-        let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        return ii instanceof Ei ? ii : Ei.of(ii, this.doc.length, this.facet(Nu.lineSeparator))
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        return ZZ instanceof EZ ? ZZ : EZ.of(ZZ, this.doc.length, this.facet(Hf.lineSeparator))
       }
-      toText(ii) {
-        return Xi.of(ii.split(this.facet(Nu.lineSeparator) || ni))
+      toText(ZZ) {
+        return uZ.of(ZZ.split(this.facet(Hf.lineSeparator) || MZ))
       }
       sliceDoc() {
-        let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
-        return this.doc.sliceString(ii, ui, this.lineBreak)
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
+        return this.doc.sliceString(ZZ, fZ, this.lineBreak)
       }
-      facet(ii) {
-        let ui = this.config.address[ii.id];
-        return null == ui ? ii.default : (Su(this, ui), Pu(this, ui))
+      facet(ZZ) {
+        let fZ = this.config.address[ZZ.id];
+        return null == fZ ? ZZ.default : (Nf(this, fZ), gf(this, fZ))
       }
-      toJSON(ii) {
-        let ui = {
+      toJSON(ZZ) {
+        let fZ = {
           doc: this.sliceDoc(),
           selection: this.selection.toJSON()
         };
-        if (ii)
-          for (let Ui in ii) {
-            let ei = ii[Ui];
-            ei instanceof iu && null != this.config.address[ei.id] && (ui[Ui] = ei.spec.toJSON(this.field(ii[Ui]), this))
+        if (ZZ)
+          for (let QZ in ZZ) {
+            let aZ = ZZ[QZ];
+            aZ instanceof jZ && null != this.config.address[aZ.id] && (fZ[QZ] = aZ.spec.toJSON(this.field(ZZ[QZ]), this))
           }
-        return ui
+        return fZ
       }
-      static fromJSON(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Ui = arguments.length > 2 ? arguments[2] : void 0;
-        if (!ii || "string" != typeof ii.doc) throw new RangeError("Invalid JSON representation for EditorState");
-        let ei = [];
-        if (Ui)
-          for (let Ri in Ui)
-            if (Object.prototype.hasOwnProperty.call(ii, Ri)) {
-              let ui = Ui[Ri],
-                Wi = ii[Ri];
-              ei.push(ui.init((ii => ui.spec.fromJSON(Wi, ii))))
-            } return Nu.create({
-          doc: ii.doc,
-          selection: xi.fromJSON(ii.selection),
-          extensions: ui.extensions ? ei.concat([ui.extensions]) : ei
+      static fromJSON(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          QZ = arguments.length > 2 ? arguments[2] : void 0;
+        if (!ZZ || "string" != typeof ZZ.doc) throw new RangeError("Invalid JSON representation for EditorState");
+        let aZ = [];
+        if (QZ)
+          for (let sZ in QZ)
+            if (Object.prototype.hasOwnProperty.call(ZZ, sZ)) {
+              let fZ = QZ[sZ],
+                GZ = ZZ[sZ];
+              aZ.push(fZ.init((ZZ => fZ.spec.fromJSON(GZ, ZZ))))
+            } return Hf.create({
+          doc: ZZ.doc,
+          selection: DZ.fromJSON(ZZ.selection),
+          extensions: fZ.extensions ? aZ.concat([fZ.extensions]) : aZ
         })
       }
       static create() {
-        let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          ui = vu.resolve(ii.extensions || [], new Map),
-          Ui = ii.doc instanceof Xi ? ii.doc : Xi.of((ii.doc || "").split(ui.staticFacet(Nu.lineSeparator) || ni)),
-          ei = ii.selection ? ii.selection instanceof xi ? ii.selection : xi.single(ii.selection.anchor, ii.selection.head) : xi.single(0);
-        return ai(ei, Ui.length), ui.staticFacet(Zu) || (ei = ei.asSingle()), new Nu(ui, Ui, ei, ui.dynamicSlots.map((() => null)), ((ii, ui) => ui.create(ii)), null)
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+          fZ = rf.resolve(ZZ.extensions || [], new Map),
+          QZ = ZZ.doc instanceof uZ ? ZZ.doc : uZ.of((ZZ.doc || "").split(fZ.staticFacet(Hf.lineSeparator) || MZ)),
+          aZ = ZZ.selection ? ZZ.selection instanceof DZ ? ZZ.selection : DZ.single(ZZ.selection.anchor, ZZ.selection.head) : DZ.single(0);
+        return YZ(aZ, QZ.length), fZ.staticFacet(Cf) || (aZ = aZ.asSingle()), new Hf(fZ, QZ, aZ, fZ.dynamicSlots.map((() => null)), ((ZZ, fZ) => fZ.create(ZZ)), null)
       }
       get tabSize() {
-        return this.facet(Nu.tabSize)
+        return this.facet(Hf.tabSize)
       }
       get lineBreak() {
-        return this.facet(Nu.lineSeparator) || "\n"
+        return this.facet(Hf.lineSeparator) || "\n"
       }
       get readOnly() {
-        return this.facet(du)
+        return this.facet(zf)
       }
-      phrase(ii) {
-        for (var ui = arguments.length, Ui = new Array(ui > 1 ? ui - 1 : 0), ei = 1; ei < ui; ei++) Ui[ei - 1] = arguments[ei];
-        for (let Ri of this.facet(Nu.phrases))
-          if (Object.prototype.hasOwnProperty.call(Ri, ii)) {
-            ii = Ri[ii];
+      phrase(ZZ) {
+        for (var fZ = arguments.length, QZ = new Array(fZ > 1 ? fZ - 1 : 0), aZ = 1; aZ < fZ; aZ++) QZ[aZ - 1] = arguments[aZ];
+        for (let sZ of this.facet(Hf.phrases))
+          if (Object.prototype.hasOwnProperty.call(sZ, ZZ)) {
+            ZZ = sZ[ZZ];
             break
-          } return Ui.length && (ii = ii.replace(/\$(\$|\d*)/g, ((ii, ui) => {
-          if ("$" == ui) return "$";
-          let ei = +(ui || 1);
-          return !ei || ei > Ui.length ? ii : Ui[ei - 1]
-        }))), ii
+          } return QZ.length && (ZZ = ZZ.replace(/\$(\$|\d*)/g, ((ZZ, fZ) => {
+          if ("$" == fZ) return "$";
+          let aZ = +(fZ || 1);
+          return !aZ || aZ > QZ.length ? ZZ : QZ[aZ - 1]
+        }))), ZZ
       }
-      languageDataAt(ii, ui) {
-        let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          ei = [];
-        for (let Ri of this.facet(Du))
-          for (let Wi of Ri(this, ui, Ui)) Object.prototype.hasOwnProperty.call(Wi, ii) && ei.push(Wi[ii]);
-        return ei
+      languageDataAt(ZZ, fZ) {
+        let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          aZ = [];
+        for (let sZ of this.facet(If))
+          for (let GZ of sZ(this, fZ, QZ)) Object.prototype.hasOwnProperty.call(GZ, ZZ) && aZ.push(GZ[ZZ]);
+        return aZ
       }
-      charCategorizer(ii) {
-        let ui = this.languageDataAt("wordChars", ii);
-        return fu(ui.length ? ui[0] : "")
+      charCategorizer(ZZ) {
+        let fZ = this.languageDataAt("wordChars", ZZ);
+        return tf(fZ.length ? fZ[0] : "")
       }
-      wordAt(ii) {
+      wordAt(ZZ) {
         let {
-          text: ui,
-          from: Ui,
-          length: ei
-        } = this.doc.lineAt(ii), Ri = this.charCategorizer(ii), Wi = ii - Ui, mi = ii - Ui;
-        for (; Wi > 0;) {
-          let ii = gi(ui, Wi, !1);
-          if (Ri(ui.slice(ii, Wi)) != Vu.Word) break;
-          Wi = ii
+          text: fZ,
+          from: QZ,
+          length: aZ
+        } = this.doc.lineAt(ZZ), sZ = this.charCategorizer(ZZ), GZ = ZZ - QZ, pZ = ZZ - QZ;
+        for (; GZ > 0;) {
+          let ZZ = WZ(fZ, GZ, !1);
+          if (sZ(fZ.slice(ZZ, GZ)) != Xf.Word) break;
+          GZ = ZZ
         }
-        for (; mi < ei;) {
-          let ii = gi(ui, mi);
-          if (Ri(ui.slice(mi, ii)) != Vu.Word) break;
-          mi = ii
+        for (; pZ < aZ;) {
+          let ZZ = WZ(fZ, pZ);
+          if (sZ(fZ.slice(pZ, ZZ)) != Xf.Word) break;
+          pZ = ZZ
         }
-        return Wi == mi ? null : xi.range(Wi + Ui, mi + Ui)
+        return GZ == pZ ? null : DZ.range(GZ + QZ, pZ + QZ)
       }
     }
 
-    function yu(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        ei = {};
-      for (let Ri of ii)
-        for (let ii of Object.keys(Ri)) {
-          let ui = Ri[ii],
-            Wi = ei[ii];
-          if (void 0 === Wi) ei[ii] = ui;
-          else if (Wi === ui || void 0 === ui);
+    function Pf(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        aZ = {};
+      for (let sZ of ZZ)
+        for (let ZZ of Object.keys(sZ)) {
+          let fZ = sZ[ZZ],
+            GZ = aZ[ZZ];
+          if (void 0 === GZ) aZ[ZZ] = fZ;
+          else if (GZ === fZ || void 0 === fZ);
           else {
-            if (!Object.hasOwnProperty.call(Ui, ii)) throw new Error("Config merge conflict for field " + ii);
-            ei[ii] = Ui[ii](Wi, ui)
+            if (!Object.hasOwnProperty.call(QZ, ZZ)) throw new Error("Config merge conflict for field " + ZZ);
+            aZ[ZZ] = QZ[ZZ](GZ, fZ)
           }
         }
-      for (let Ri in ui) void 0 === ei[Ri] && (ei[Ri] = ui[Ri]);
-      return ei
+      for (let sZ in fZ) void 0 === aZ[sZ] && (aZ[sZ] = fZ[sZ]);
+      return aZ
     }
-    Nu.allowMultipleSelections = Zu, Nu.tabSize = Mi.define({
-      combine: ii => ii.length ? ii[0] : 4
-    }), Nu.lineSeparator = Xu, Nu.readOnly = du, Nu.phrases = Mi.define({
-      compare(ii, ui) {
-        let Ui = Object.keys(ii),
-          ei = Object.keys(ui);
-        return Ui.length == ei.length && Ui.every((Ui => ii[Ui] == ui[Ui]))
+    Hf.allowMultipleSelections = Cf, Hf.tabSize = FZ.define({
+      combine: ZZ => ZZ.length ? ZZ[0] : 4
+    }), Hf.lineSeparator = Kf, Hf.readOnly = zf, Hf.phrases = FZ.define({
+      compare(ZZ, fZ) {
+        let QZ = Object.keys(ZZ),
+          aZ = Object.keys(fZ);
+        return QZ.length == aZ.length && QZ.every((QZ => ZZ[QZ] == fZ[QZ]))
       }
-    }), Nu.languageData = Du, Nu.changeFilter = Qu, Nu.transactionFilter = zu, Nu.transactionExtender = Yu, Gu.reconfigure = Tu.define();
-    class Ku {
-      eq(ii) {
-        return this == ii
+    }), Hf.languageData = If, Hf.changeFilter = vf, Hf.transactionFilter = uf, Hf.transactionExtender = qf, pf.reconfigure = Jf.define();
+    class Uf {
+      eq(ZZ) {
+        return this == ZZ
       }
-      range(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ii;
-        return ou.create(ii, ui, this)
-      }
-    }
-
-    function cu(ii, ui) {
-      return ii == ui || ii.constructor == ui.constructor && ii.eq(ui)
-    }
-    Ku.prototype.startSide = Ku.prototype.endSide = 0, Ku.prototype.point = !1, Ku.prototype.mapMode = Vi.TrackDel;
-    class ou {
-      constructor(ii, ui, Ui) {
-        this.from = ii, this.to = ui, this.value = Ui
-      }
-      static create(ii, ui, Ui) {
-        return new ou(ii, ui, Ui)
+      range(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ZZ;
+        return Vf.create(ZZ, fZ, this)
       }
     }
 
-    function Fu(ii, ui) {
-      return ii.from - ui.from || ii.value.startSide - ui.value.startSide
+    function kf(ZZ, fZ) {
+      return ZZ == fZ || ZZ.constructor == fZ.constructor && ZZ.eq(fZ)
     }
-    class xu {
-      constructor(ii, ui, Ui, ei) {
-        this.from = ii, this.to = ui, this.value = Ui, this.maxPoint = ei
+    Uf.prototype.startSide = Uf.prototype.endSide = 0, Uf.prototype.point = !1, Uf.prototype.mapMode = XZ.TrackDel;
+    class Vf {
+      constructor(ZZ, fZ, QZ) {
+        this.from = ZZ, this.to = fZ, this.value = QZ
+      }
+      static create(ZZ, fZ, QZ) {
+        return new Vf(ZZ, fZ, QZ)
+      }
+    }
+
+    function Df(ZZ, fZ) {
+      return ZZ.from - fZ.from || ZZ.value.startSide - fZ.value.startSide
+    }
+    class Yf {
+      constructor(ZZ, fZ, QZ, aZ) {
+        this.from = ZZ, this.to = fZ, this.value = QZ, this.maxPoint = aZ
       }
       get length() {
         return this.to[this.to.length - 1]
       }
-      findIndex(ii, ui, Ui) {
-        let ei = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          Ri = Ui ? this.to : this.from;
-        for (let Wi = ei, mi = Ri.length;;) {
-          if (Wi == mi) return Wi;
-          let ei = Wi + mi >> 1,
-            li = Ri[ei] - ii || (Ui ? this.value[ei].endSide : this.value[ei].startSide) - ui;
-          if (ei == Wi) return li >= 0 ? Wi : mi;
-          li >= 0 ? mi = ei : Wi = ei + 1
+      findIndex(ZZ, fZ, QZ) {
+        let aZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          sZ = QZ ? this.to : this.from;
+        for (let GZ = aZ, pZ = sZ.length;;) {
+          if (GZ == pZ) return GZ;
+          let aZ = GZ + pZ >> 1,
+            yZ = sZ[aZ] - ZZ || (QZ ? this.value[aZ].endSide : this.value[aZ].startSide) - fZ;
+          if (aZ == GZ) return yZ >= 0 ? GZ : pZ;
+          yZ >= 0 ? pZ = aZ : GZ = aZ + 1
         }
       }
-      between(ii, ui, Ui, ei) {
-        for (let Ri = this.findIndex(ui, -1e9, !0), Wi = this.findIndex(Ui, 1e9, !1, Ri); Ri < Wi; Ri++)
-          if (!1 === ei(this.from[Ri] + ii, this.to[Ri] + ii, this.value[Ri])) return !1
+      between(ZZ, fZ, QZ, aZ) {
+        for (let sZ = this.findIndex(fZ, -1e9, !0), GZ = this.findIndex(QZ, 1e9, !1, sZ); sZ < GZ; sZ++)
+          if (!1 === aZ(this.from[sZ] + ZZ, this.to[sZ] + ZZ, this.value[sZ])) return !1
       }
-      map(ii, ui) {
-        let Ui = [],
-          ei = [],
-          Ri = [],
-          Wi = -1,
-          mi = -1;
-        for (let li = 0; li < this.value.length; li++) {
-          let Gi, Ii, vi = this.value[li],
-            Si = this.from[li] + ii,
-            Pi = this.to[li] + ii;
-          if (Si == Pi) {
-            let ii = ui.mapPos(Si, vi.startSide, vi.mapMode);
-            if (null == ii) continue;
-            if (Gi = Ii = ii, vi.startSide != vi.endSide && (Ii = ui.mapPos(Si, vi.endSide), Ii < Gi)) continue
-          } else if (Gi = ui.mapPos(Si, vi.startSide), Ii = ui.mapPos(Pi, vi.endSide), Gi > Ii || Gi == Ii && vi.startSide > 0 && vi.endSide <= 0) continue;
-          (Ii - Gi || vi.endSide - vi.startSide) < 0 || (Wi < 0 && (Wi = Gi), vi.point && (mi = Math.max(mi, Ii - Gi)), Ui.push(vi), ei.push(Gi - Wi), Ri.push(Ii - Wi))
+      map(ZZ, fZ) {
+        let QZ = [],
+          aZ = [],
+          sZ = [],
+          GZ = -1,
+          pZ = -1;
+        for (let yZ = 0; yZ < this.value.length; yZ++) {
+          let rZ, NZ, gZ = this.value[yZ],
+            IZ = this.from[yZ] + ZZ,
+            CZ = this.to[yZ] + ZZ;
+          if (IZ == CZ) {
+            let ZZ = fZ.mapPos(IZ, gZ.startSide, gZ.mapMode);
+            if (null == ZZ) continue;
+            if (rZ = NZ = ZZ, gZ.startSide != gZ.endSide && (NZ = fZ.mapPos(IZ, gZ.endSide), NZ < rZ)) continue
+          } else if (rZ = fZ.mapPos(IZ, gZ.startSide), NZ = fZ.mapPos(CZ, gZ.endSide), rZ > NZ || rZ == NZ && gZ.startSide > 0 && gZ.endSide <= 0) continue;
+          (NZ - rZ || gZ.endSide - gZ.startSide) < 0 || (GZ < 0 && (GZ = rZ), gZ.point && (pZ = Math.max(pZ, NZ - rZ)), QZ.push(gZ), aZ.push(rZ - GZ), sZ.push(NZ - GZ))
         }
         return {
-          mapped: Ui.length ? new xu(ei, Ri, Ui, mi) : null,
-          pos: Wi
+          mapped: QZ.length ? new Yf(aZ, sZ, QZ, pZ) : null,
+          pos: GZ
         }
       }
     }
-    class au {
-      constructor(ii, ui, Ui, ei) {
-        this.chunkPos = ii, this.chunk = ui, this.nextLayer = Ui, this.maxPoint = ei
+    class Of {
+      constructor(ZZ, fZ, QZ, aZ) {
+        this.chunkPos = ZZ, this.chunk = fZ, this.nextLayer = QZ, this.maxPoint = aZ
       }
-      static create(ii, ui, Ui, ei) {
-        return new au(ii, ui, Ui, ei)
+      static create(ZZ, fZ, QZ, aZ) {
+        return new Of(ZZ, fZ, QZ, aZ)
       }
       get length() {
-        let ii = this.chunk.length - 1;
-        return ii < 0 ? 0 : Math.max(this.chunkEnd(ii), this.nextLayer.length)
+        let ZZ = this.chunk.length - 1;
+        return ZZ < 0 ? 0 : Math.max(this.chunkEnd(ZZ), this.nextLayer.length)
       }
       get size() {
         if (this.isEmpty) return 0;
-        let ii = this.nextLayer.size;
-        for (let ui of this.chunk) ii += ui.value.length;
-        return ii
+        let ZZ = this.nextLayer.size;
+        for (let fZ of this.chunk) ZZ += fZ.value.length;
+        return ZZ
       }
-      chunkEnd(ii) {
-        return this.chunkPos[ii] + this.chunk[ii].length
+      chunkEnd(ZZ) {
+        return this.chunkPos[ZZ] + this.chunk[ZZ].length
       }
-      update(ii) {
+      update(ZZ) {
         let {
-          add: ui = [],
-          sort: Ui = !1,
-          filterFrom: ei = 0,
-          filterTo: Ri = this.length
-        } = ii, Wi = ii.filter;
-        if (0 == ui.length && !Wi) return this;
-        if (Ui && (ui = ui.slice().sort(Fu)), this.isEmpty) return ui.length ? au.of(ui) : this;
-        let mi = new bu(this, null, -1).goto(0),
-          li = 0,
-          Gi = [],
-          Ii = new Au;
-        for (; mi.value || li < ui.length;)
-          if (li < ui.length && (mi.from - ui[li].from || mi.startSide - ui[li].value.startSide) >= 0) {
-            let ii = ui[li++];
-            Ii.addInner(ii.from, ii.to, ii.value) || Gi.push(ii)
-          } else 1 == mi.rangeIndex && mi.chunkIndex < this.chunk.length && (li == ui.length || this.chunkEnd(mi.chunkIndex) < ui[li].from) && (!Wi || ei > this.chunkEnd(mi.chunkIndex) || Ri < this.chunkPos[mi.chunkIndex]) && Ii.addChunk(this.chunkPos[mi.chunkIndex], this.chunk[mi.chunkIndex]) ? mi.nextChunk() : ((!Wi || ei > mi.to || Ri < mi.from || Wi(mi.from, mi.to, mi.value)) && (Ii.addInner(mi.from, mi.to, mi.value) || Gi.push(ou.create(mi.from, mi.to, mi.value))), mi.next());
-        return Ii.finishInner(this.nextLayer.isEmpty && !Gi.length ? au.empty : this.nextLayer.update({
-          add: Gi,
-          filter: Wi,
-          filterFrom: ei,
-          filterTo: Ri
+          add: fZ = [],
+          sort: QZ = !1,
+          filterFrom: aZ = 0,
+          filterTo: sZ = this.length
+        } = ZZ, GZ = ZZ.filter;
+        if (0 == fZ.length && !GZ) return this;
+        if (QZ && (fZ = fZ.slice().sort(Df)), this.isEmpty) return fZ.length ? Of.of(fZ) : this;
+        let pZ = new Rf(this, null, -1).goto(0),
+          yZ = 0,
+          rZ = [],
+          NZ = new Ff;
+        for (; pZ.value || yZ < fZ.length;)
+          if (yZ < fZ.length && (pZ.from - fZ[yZ].from || pZ.startSide - fZ[yZ].value.startSide) >= 0) {
+            let ZZ = fZ[yZ++];
+            NZ.addInner(ZZ.from, ZZ.to, ZZ.value) || rZ.push(ZZ)
+          } else 1 == pZ.rangeIndex && pZ.chunkIndex < this.chunk.length && (yZ == fZ.length || this.chunkEnd(pZ.chunkIndex) < fZ[yZ].from) && (!GZ || aZ > this.chunkEnd(pZ.chunkIndex) || sZ < this.chunkPos[pZ.chunkIndex]) && NZ.addChunk(this.chunkPos[pZ.chunkIndex], this.chunk[pZ.chunkIndex]) ? pZ.nextChunk() : ((!GZ || aZ > pZ.to || sZ < pZ.from || GZ(pZ.from, pZ.to, pZ.value)) && (NZ.addInner(pZ.from, pZ.to, pZ.value) || rZ.push(Vf.create(pZ.from, pZ.to, pZ.value))), pZ.next());
+        return NZ.finishInner(this.nextLayer.isEmpty && !rZ.length ? Of.empty : this.nextLayer.update({
+          add: rZ,
+          filter: GZ,
+          filterFrom: aZ,
+          filterTo: sZ
         }))
       }
-      map(ii) {
-        if (ii.empty || this.isEmpty) return this;
-        let ui = [],
-          Ui = [],
-          ei = -1;
-        for (let Wi = 0; Wi < this.chunk.length; Wi++) {
-          let Ri = this.chunkPos[Wi],
-            mi = this.chunk[Wi],
-            li = ii.touchesRange(Ri, Ri + mi.length);
-          if (!1 === li) ei = Math.max(ei, mi.maxPoint), ui.push(mi), Ui.push(ii.mapPos(Ri));
-          else if (!0 === li) {
+      map(ZZ) {
+        if (ZZ.empty || this.isEmpty) return this;
+        let fZ = [],
+          QZ = [],
+          aZ = -1;
+        for (let GZ = 0; GZ < this.chunk.length; GZ++) {
+          let sZ = this.chunkPos[GZ],
+            pZ = this.chunk[GZ],
+            yZ = ZZ.touchesRange(sZ, sZ + pZ.length);
+          if (!1 === yZ) aZ = Math.max(aZ, pZ.maxPoint), fZ.push(pZ), QZ.push(ZZ.mapPos(sZ));
+          else if (!0 === yZ) {
             let {
-              mapped: Wi,
-              pos: li
-            } = mi.map(Ri, ii);
-            Wi && (ei = Math.max(ei, Wi.maxPoint), ui.push(Wi), Ui.push(li))
+              mapped: GZ,
+              pos: yZ
+            } = pZ.map(sZ, ZZ);
+            GZ && (aZ = Math.max(aZ, GZ.maxPoint), fZ.push(GZ), QZ.push(yZ))
           }
         }
-        let Ri = this.nextLayer.map(ii);
-        return 0 == ui.length ? Ri : new au(Ui, ui, Ri || au.empty, ei)
+        let sZ = this.nextLayer.map(ZZ);
+        return 0 == fZ.length ? sZ : new Of(QZ, fZ, sZ || Of.empty, aZ)
       }
-      between(ii, ui, Ui) {
+      between(ZZ, fZ, QZ) {
         if (!this.isEmpty) {
-          for (let ei = 0; ei < this.chunk.length; ei++) {
-            let Ri = this.chunkPos[ei],
-              Wi = this.chunk[ei];
-            if (ui >= Ri && ii <= Ri + Wi.length && !1 === Wi.between(Ri, ii - Ri, ui - Ri, Ui)) return
+          for (let aZ = 0; aZ < this.chunk.length; aZ++) {
+            let sZ = this.chunkPos[aZ],
+              GZ = this.chunk[aZ];
+            if (fZ >= sZ && ZZ <= sZ + GZ.length && !1 === GZ.between(sZ, ZZ - sZ, fZ - sZ, QZ)) return
           }
-          this.nextLayer.between(ii, ui, Ui)
+          this.nextLayer.between(ZZ, fZ, QZ)
         }
       }
       iter() {
-        let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return Ju.from([this]).goto(ii)
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return mf.from([this]).goto(ZZ)
       }
       get isEmpty() {
         return this.nextLayer == this
       }
-      static iter(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return Ju.from(ii).goto(ui)
+      static iter(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return mf.from(ZZ).goto(fZ)
       }
-      static compare(ii, ui, Ui, ei) {
-        let Ri = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-          Wi = ii.filter((ii => ii.maxPoint > 0 || !ii.isEmpty && ii.maxPoint >= Ri)),
-          mi = ui.filter((ii => ii.maxPoint > 0 || !ii.isEmpty && ii.maxPoint >= Ri)),
-          li = Mu(Wi, mi, Ui),
-          Gi = new Bu(Wi, li, Ri),
-          Ii = new Bu(mi, li, Ri);
-        Ui.iterGaps(((ii, ui, Ui) => pu(Gi, ii, Ii, ui, Ui, ei))), Ui.empty && 0 == Ui.length && pu(Gi, 0, Ii, 0, 0, ei)
+      static compare(ZZ, fZ, QZ, aZ) {
+        let sZ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+          GZ = ZZ.filter((ZZ => ZZ.maxPoint > 0 || !ZZ.isEmpty && ZZ.maxPoint >= sZ)),
+          pZ = fZ.filter((ZZ => ZZ.maxPoint > 0 || !ZZ.isEmpty && ZZ.maxPoint >= sZ)),
+          yZ = Tf(GZ, pZ, QZ),
+          rZ = new xf(GZ, yZ, sZ),
+          NZ = new xf(pZ, yZ, sZ);
+        QZ.iterGaps(((ZZ, fZ, QZ) => wf(rZ, ZZ, NZ, fZ, QZ, aZ))), QZ.empty && 0 == QZ.length && wf(rZ, 0, NZ, 0, 0, aZ)
       }
-      static eq(ii, ui) {
-        let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          ei = arguments.length > 3 ? arguments[3] : void 0;
-        null == ei && (ei = 999999999);
-        let Ri = ii.filter((ii => !ii.isEmpty && ui.indexOf(ii) < 0)),
-          Wi = ui.filter((ui => !ui.isEmpty && ii.indexOf(ui) < 0));
-        if (Ri.length != Wi.length) return !1;
-        if (!Ri.length) return !0;
-        let mi = Mu(Ri, Wi),
-          li = new Bu(Ri, mi, 0).goto(Ui),
-          Gi = new Bu(Wi, mi, 0).goto(Ui);
+      static eq(ZZ, fZ) {
+        let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          aZ = arguments.length > 3 ? arguments[3] : void 0;
+        null == aZ && (aZ = 999999999);
+        let sZ = ZZ.filter((ZZ => !ZZ.isEmpty && fZ.indexOf(ZZ) < 0)),
+          GZ = fZ.filter((fZ => !fZ.isEmpty && ZZ.indexOf(fZ) < 0));
+        if (sZ.length != GZ.length) return !1;
+        if (!sZ.length) return !0;
+        let pZ = Tf(sZ, GZ),
+          yZ = new xf(sZ, pZ, 0).goto(QZ),
+          rZ = new xf(GZ, pZ, 0).goto(QZ);
         for (;;) {
-          if (li.to != Gi.to || !Lu(li.active, Gi.active) || li.point && (!Gi.point || !cu(li.point, Gi.point))) return !1;
-          if (li.to > ei) return !0;
-          li.next(), Gi.next()
+          if (yZ.to != rZ.to || !jf(yZ.active, rZ.active) || yZ.point && (!rZ.point || !kf(yZ.point, rZ.point))) return !1;
+          if (yZ.to > aZ) return !0;
+          yZ.next(), rZ.next()
         }
       }
-      static spans(ii, ui, Ui, ei) {
-        let Ri = new Bu(ii, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(ui),
-          Wi = ui,
-          mi = Ri.openStart;
+      static spans(ZZ, fZ, QZ, aZ) {
+        let sZ = new xf(ZZ, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(fZ),
+          GZ = fZ,
+          pZ = sZ.openStart;
         for (;;) {
-          let ii = Math.min(Ri.to, Ui);
-          if (Ri.point) {
-            let Ui = Ri.activeForPoint(Ri.to),
-              li = Ri.pointFrom < ui ? Ui.length + 1 : Ri.point.startSide < 0 ? Ui.length : Math.min(Ui.length, mi);
-            ei.point(Wi, ii, Ri.point, Ui, li, Ri.pointRank), mi = Math.min(Ri.openEnd(ii), Ui.length)
-          } else ii > Wi && (ei.span(Wi, ii, Ri.active, mi), mi = Ri.openEnd(ii));
-          if (Ri.to > Ui) return mi + (Ri.point && Ri.to > Ui ? 1 : 0);
-          Wi = Ri.to, Ri.next()
+          let ZZ = Math.min(sZ.to, QZ);
+          if (sZ.point) {
+            let QZ = sZ.activeForPoint(sZ.to),
+              yZ = sZ.pointFrom < fZ ? QZ.length + 1 : sZ.point.startSide < 0 ? QZ.length : Math.min(QZ.length, pZ);
+            aZ.point(GZ, ZZ, sZ.point, QZ, yZ, sZ.pointRank), pZ = Math.min(sZ.openEnd(ZZ), QZ.length)
+          } else ZZ > GZ && (aZ.span(GZ, ZZ, sZ.active, pZ), pZ = sZ.openEnd(ZZ));
+          if (sZ.to > QZ) return pZ + (sZ.point && sZ.to > QZ ? 1 : 0);
+          GZ = sZ.to, sZ.next()
         }
       }
-      static of (ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Ui = new Au;
-        for (let ei of ii instanceof ou ? [ii] : ui ? function(ii) {
-            if (ii.length > 1)
-              for (let ui = ii[0], Ui = 1; Ui < ii.length; Ui++) {
-                let ei = ii[Ui];
-                if (Fu(ui, ei) > 0) return ii.slice().sort(Fu);
-                ui = ei
+      static of (ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          QZ = new Ff;
+        for (let aZ of ZZ instanceof Vf ? [ZZ] : fZ ? function(ZZ) {
+            if (ZZ.length > 1)
+              for (let fZ = ZZ[0], QZ = 1; QZ < ZZ.length; QZ++) {
+                let aZ = ZZ[QZ];
+                if (Df(fZ, aZ) > 0) return ZZ.slice().sort(Df);
+                fZ = aZ
               }
-            return ii
-          }(ii) : ii) Ui.add(ei.from, ei.to, ei.value);
-        return Ui.finish()
+            return ZZ
+          }(ZZ) : ZZ) QZ.add(aZ.from, aZ.to, aZ.value);
+        return QZ.finish()
       }
-      static join(ii) {
-        if (!ii.length) return au.empty;
-        let ui = ii[ii.length - 1];
-        for (let Ui = ii.length - 2; Ui >= 0; Ui--)
-          for (let ei = ii[Ui]; ei != au.empty; ei = ei.nextLayer) ui = new au(ei.chunkPos, ei.chunk, ui, Math.max(ei.maxPoint, ui.maxPoint));
-        return ui
+      static join(ZZ) {
+        if (!ZZ.length) return Of.empty;
+        let fZ = ZZ[ZZ.length - 1];
+        for (let QZ = ZZ.length - 2; QZ >= 0; QZ--)
+          for (let aZ = ZZ[QZ]; aZ != Of.empty; aZ = aZ.nextLayer) fZ = new Of(aZ.chunkPos, aZ.chunk, fZ, Math.max(aZ.maxPoint, fZ.maxPoint));
+        return fZ
       }
     }
-    au.empty = new au([], [], null, -1), au.empty.nextLayer = au.empty;
-    class Au {
-      finishChunk(ii) {
-        this.chunks.push(new xu(this.from, this.to, this.value, this.maxPoint)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.maxPoint), this.maxPoint = -1, ii && (this.from = [], this.to = [], this.value = [])
+    Of.empty = new Of([], [], null, -1), Of.empty.nextLayer = Of.empty;
+    class Ff {
+      finishChunk(ZZ) {
+        this.chunks.push(new Yf(this.from, this.to, this.value, this.maxPoint)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.maxPoint), this.maxPoint = -1, ZZ && (this.from = [], this.to = [], this.value = [])
       }
       constructor() {
         this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.maxPoint = -1, this.setMaxPoint = -1, this.nextLayer = null
       }
-      add(ii, ui, Ui) {
-        this.addInner(ii, ui, Ui) || (this.nextLayer || (this.nextLayer = new Au)).add(ii, ui, Ui)
+      add(ZZ, fZ, QZ) {
+        this.addInner(ZZ, fZ, QZ) || (this.nextLayer || (this.nextLayer = new Ff)).add(ZZ, fZ, QZ)
       }
-      addInner(ii, ui, Ui) {
-        let ei = ii - this.lastTo || Ui.startSide - this.last.endSide;
-        if (ei <= 0 && (ii - this.lastFrom || Ui.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
-        return !(ei < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = ii), this.from.push(ii - this.chunkStart), this.to.push(ui - this.chunkStart), this.last = Ui, this.lastFrom = ii, this.lastTo = ui, this.value.push(Ui), Ui.point && (this.maxPoint = Math.max(this.maxPoint, ui - ii)), !0)
+      addInner(ZZ, fZ, QZ) {
+        let aZ = ZZ - this.lastTo || QZ.startSide - this.last.endSide;
+        if (aZ <= 0 && (ZZ - this.lastFrom || QZ.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
+        return !(aZ < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = ZZ), this.from.push(ZZ - this.chunkStart), this.to.push(fZ - this.chunkStart), this.last = QZ, this.lastFrom = ZZ, this.lastTo = fZ, this.value.push(QZ), QZ.point && (this.maxPoint = Math.max(this.maxPoint, fZ - ZZ)), !0)
       }
-      addChunk(ii, ui) {
-        if ((ii - this.lastTo || ui.value[0].startSide - this.last.endSide) < 0) return !1;
-        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, ui.maxPoint), this.chunks.push(ui), this.chunkPos.push(ii);
-        let Ui = ui.value.length - 1;
-        return this.last = ui.value[Ui], this.lastFrom = ui.from[Ui] + ii, this.lastTo = ui.to[Ui] + ii, !0
+      addChunk(ZZ, fZ) {
+        if ((ZZ - this.lastTo || fZ.value[0].startSide - this.last.endSide) < 0) return !1;
+        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, fZ.maxPoint), this.chunks.push(fZ), this.chunkPos.push(ZZ);
+        let QZ = fZ.value.length - 1;
+        return this.last = fZ.value[QZ], this.lastFrom = fZ.from[QZ] + ZZ, this.lastTo = fZ.to[QZ] + ZZ, !0
       }
       finish() {
-        return this.finishInner(au.empty)
+        return this.finishInner(Of.empty)
       }
-      finishInner(ii) {
-        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return ii;
-        let ui = au.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(ii) : ii, this.setMaxPoint);
-        return this.from = null, ui
+      finishInner(ZZ) {
+        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return ZZ;
+        let fZ = Of.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(ZZ) : ZZ, this.setMaxPoint);
+        return this.from = null, fZ
       }
     }
 
-    function Mu(ii, ui, Ui) {
-      let ei = new Map;
-      for (let Wi of ii)
-        for (let ii = 0; ii < Wi.chunk.length; ii++) Wi.chunk[ii].maxPoint <= 0 && ei.set(Wi.chunk[ii], Wi.chunkPos[ii]);
-      let Ri = new Set;
-      for (let Wi of ui)
-        for (let ii = 0; ii < Wi.chunk.length; ii++) {
-          let ui = ei.get(Wi.chunk[ii]);
-          null == ui || (Ui ? Ui.mapPos(ui) : ui) != Wi.chunkPos[ii] || (null === Ui || void 0 === Ui ? void 0 : Ui.touchesRange(ui, ui + Wi.chunk[ii].length)) || Ri.add(Wi.chunk[ii])
+    function Tf(ZZ, fZ, QZ) {
+      let aZ = new Map;
+      for (let GZ of ZZ)
+        for (let ZZ = 0; ZZ < GZ.chunk.length; ZZ++) GZ.chunk[ZZ].maxPoint <= 0 && aZ.set(GZ.chunk[ZZ], GZ.chunkPos[ZZ]);
+      let sZ = new Set;
+      for (let GZ of fZ)
+        for (let ZZ = 0; ZZ < GZ.chunk.length; ZZ++) {
+          let fZ = aZ.get(GZ.chunk[ZZ]);
+          null == fZ || (QZ ? QZ.mapPos(fZ) : fZ) != GZ.chunkPos[ZZ] || (null === QZ || void 0 === QZ ? void 0 : QZ.touchesRange(fZ, fZ + GZ.chunk[ZZ].length)) || sZ.add(GZ.chunk[ZZ])
         }
-      return Ri
+      return sZ
     }
-    class bu {
-      constructor(ii, ui, Ui) {
-        let ei = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.layer = ii, this.skip = ui, this.minPoint = Ui, this.rank = ei
+    class Rf {
+      constructor(ZZ, fZ, QZ) {
+        let aZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.layer = ZZ, this.skip = fZ, this.minPoint = QZ, this.rank = aZ
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
@@ -1923,24 +1923,24 @@ export const modules = {
       get endSide() {
         return this.value ? this.value.endSide : 0
       }
-      goto(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(ii, ui, !1), this
+      goto(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(ZZ, fZ, !1), this
       }
-      gotoInner(ii, ui, Ui) {
+      gotoInner(ZZ, fZ, QZ) {
         for (; this.chunkIndex < this.layer.chunk.length;) {
-          let ui = this.layer.chunk[this.chunkIndex];
-          if (!(this.skip && this.skip.has(ui) || this.layer.chunkEnd(this.chunkIndex) < ii || ui.maxPoint < this.minPoint)) break;
-          this.chunkIndex++, Ui = !1
+          let fZ = this.layer.chunk[this.chunkIndex];
+          if (!(this.skip && this.skip.has(fZ) || this.layer.chunkEnd(this.chunkIndex) < ZZ || fZ.maxPoint < this.minPoint)) break;
+          this.chunkIndex++, QZ = !1
         }
         if (this.chunkIndex < this.layer.chunk.length) {
-          let ei = this.layer.chunk[this.chunkIndex].findIndex(ii - this.layer.chunkPos[this.chunkIndex], ui, !0);
-          (!Ui || this.rangeIndex < ei) && this.setRangeIndex(ei)
+          let aZ = this.layer.chunk[this.chunkIndex].findIndex(ZZ - this.layer.chunkPos[this.chunkIndex], fZ, !0);
+          (!QZ || this.rangeIndex < aZ) && this.setRangeIndex(aZ)
         }
         this.next()
       }
-      forward(ii, ui) {
-        (this.to - ii || this.endSide - ui) < 0 && this.gotoInner(ii, ui, !0)
+      forward(ZZ, fZ) {
+        (this.to - ZZ || this.endSide - fZ) < 0 && this.gotoInner(ZZ, fZ, !0)
       }
       next() {
         for (;;) {
@@ -1948,203 +1948,203 @@ export const modules = {
             this.from = this.to = 1e9, this.value = null;
             break
           } {
-            let ii = this.layer.chunkPos[this.chunkIndex],
-              ui = this.layer.chunk[this.chunkIndex],
-              Ui = ii + ui.from[this.rangeIndex];
-            if (this.from = Ui, this.to = ii + ui.to[this.rangeIndex], this.value = ui.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.minPoint < 0 || this.value.point && this.to - this.from >= this.minPoint) break
+            let ZZ = this.layer.chunkPos[this.chunkIndex],
+              fZ = this.layer.chunk[this.chunkIndex],
+              QZ = ZZ + fZ.from[this.rangeIndex];
+            if (this.from = QZ, this.to = ZZ + fZ.to[this.rangeIndex], this.value = fZ.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.minPoint < 0 || this.value.point && this.to - this.from >= this.minPoint) break
           }
         }
       }
-      setRangeIndex(ii) {
-        if (ii == this.layer.chunk[this.chunkIndex].value.length) {
+      setRangeIndex(ZZ) {
+        if (ZZ == this.layer.chunk[this.chunkIndex].value.length) {
           if (this.chunkIndex++, this.skip)
             for (; this.chunkIndex < this.layer.chunk.length && this.skip.has(this.layer.chunk[this.chunkIndex]);) this.chunkIndex++;
           this.rangeIndex = 0
-        } else this.rangeIndex = ii
+        } else this.rangeIndex = ZZ
       }
       nextChunk() {
         this.chunkIndex++, this.rangeIndex = 0, this.next()
       }
-      compare(ii) {
-        return this.from - ii.from || this.startSide - ii.startSide || this.rank - ii.rank || this.to - ii.to || this.endSide - ii.endSide
+      compare(ZZ) {
+        return this.from - ZZ.from || this.startSide - ZZ.startSide || this.rank - ZZ.rank || this.to - ZZ.to || this.endSide - ZZ.endSide
       }
     }
-    class Ju {
-      constructor(ii) {
-        this.heap = ii
+    class mf {
+      constructor(ZZ) {
+        this.heap = ZZ
       }
-      static from(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          ei = [];
-        for (let Ri = 0; Ri < ii.length; Ri++)
-          for (let Wi = ii[Ri]; !Wi.isEmpty; Wi = Wi.nextLayer) Wi.maxPoint >= Ui && ei.push(new bu(Wi, ui, Ui, Ri));
-        return 1 == ei.length ? ei[0] : new Ju(ei)
+      static from(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          aZ = [];
+        for (let sZ = 0; sZ < ZZ.length; sZ++)
+          for (let GZ = ZZ[sZ]; !GZ.isEmpty; GZ = GZ.nextLayer) GZ.maxPoint >= QZ && aZ.push(new Rf(GZ, fZ, QZ, sZ));
+        return 1 == aZ.length ? aZ[0] : new mf(aZ)
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
       }
-      goto(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        for (let Ui of this.heap) Ui.goto(ii, ui);
-        for (let Ui = this.heap.length >> 1; Ui >= 0; Ui--) wu(this.heap, Ui);
+      goto(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        for (let QZ of this.heap) QZ.goto(ZZ, fZ);
+        for (let QZ = this.heap.length >> 1; QZ >= 0; QZ--) lf(this.heap, QZ);
         return this.next(), this
       }
-      forward(ii, ui) {
-        for (let Ui of this.heap) Ui.forward(ii, ui);
-        for (let Ui = this.heap.length >> 1; Ui >= 0; Ui--) wu(this.heap, Ui);
-        (this.to - ii || this.value.endSide - ui) < 0 && this.next()
+      forward(ZZ, fZ) {
+        for (let QZ of this.heap) QZ.forward(ZZ, fZ);
+        for (let QZ = this.heap.length >> 1; QZ >= 0; QZ--) lf(this.heap, QZ);
+        (this.to - ZZ || this.value.endSide - fZ) < 0 && this.next()
       }
       next() {
         if (0 == this.heap.length) this.from = this.to = 1e9, this.value = null, this.rank = -1;
         else {
-          let ii = this.heap[0];
-          this.from = ii.from, this.to = ii.to, this.value = ii.value, this.rank = ii.rank, ii.value && ii.next(), wu(this.heap, 0)
+          let ZZ = this.heap[0];
+          this.from = ZZ.from, this.to = ZZ.to, this.value = ZZ.value, this.rank = ZZ.rank, ZZ.value && ZZ.next(), lf(this.heap, 0)
         }
       }
     }
 
-    function wu(ii, ui) {
-      for (let Ui = ii[ui];;) {
-        let ei = 1 + (ui << 1);
-        if (ei >= ii.length) break;
-        let Ri = ii[ei];
-        if (ei + 1 < ii.length && Ri.compare(ii[ei + 1]) >= 0 && (Ri = ii[ei + 1], ei++), Ui.compare(Ri) < 0) break;
-        ii[ei] = Ui, ii[ui] = Ri, ui = ei
+    function lf(ZZ, fZ) {
+      for (let QZ = ZZ[fZ];;) {
+        let aZ = 1 + (fZ << 1);
+        if (aZ >= ZZ.length) break;
+        let sZ = ZZ[aZ];
+        if (aZ + 1 < ZZ.length && sZ.compare(ZZ[aZ + 1]) >= 0 && (sZ = ZZ[aZ + 1], aZ++), QZ.compare(sZ) < 0) break;
+        ZZ[aZ] = QZ, ZZ[fZ] = sZ, fZ = aZ
       }
     }
-    class Bu {
-      constructor(ii, ui, Ui) {
-        this.minPoint = Ui, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = Ju.from(ii, ui, Ui)
+    class xf {
+      constructor(ZZ, fZ, QZ) {
+        this.minPoint = QZ, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = mf.from(ZZ, fZ, QZ)
       }
-      goto(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.cursor.goto(ii, ui), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = ii, this.endSide = ui, this.openStart = -1, this.next(), this
+      goto(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.cursor.goto(ZZ, fZ), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = ZZ, this.endSide = fZ, this.openStart = -1, this.next(), this
       }
-      forward(ii, ui) {
-        for (; this.minActive > -1 && (this.activeTo[this.minActive] - ii || this.active[this.minActive].endSide - ui) < 0;) this.removeActive(this.minActive);
-        this.cursor.forward(ii, ui)
+      forward(ZZ, fZ) {
+        for (; this.minActive > -1 && (this.activeTo[this.minActive] - ZZ || this.active[this.minActive].endSide - fZ) < 0;) this.removeActive(this.minActive);
+        this.cursor.forward(ZZ, fZ)
       }
-      removeActive(ii) {
-        Cu(this.active, ii), Cu(this.activeTo, ii), Cu(this.activeRank, ii), this.minActive = uU(this.active, this.activeTo)
+      removeActive(ZZ) {
+        Bf(this.active, ZZ), Bf(this.activeTo, ZZ), Bf(this.activeRank, ZZ), this.minActive = fQ(this.active, this.activeTo)
       }
-      addActive(ii) {
-        let ui = 0,
+      addActive(ZZ) {
+        let fZ = 0,
           {
-            value: Ui,
-            to: ei,
-            rank: Ri
+            value: QZ,
+            to: aZ,
+            rank: sZ
           } = this.cursor;
-        for (; ui < this.activeRank.length && (Ri - this.activeRank[ui] || ei - this.activeTo[ui]) > 0;) ui++;
-        iU(this.active, ui, Ui), iU(this.activeTo, ui, ei), iU(this.activeRank, ui, Ri), ii && iU(ii, ui, this.cursor.from), this.minActive = uU(this.active, this.activeTo)
+        for (; fZ < this.activeRank.length && (sZ - this.activeRank[fZ] || aZ - this.activeTo[fZ]) > 0;) fZ++;
+        ZQ(this.active, fZ, QZ), ZQ(this.activeTo, fZ, aZ), ZQ(this.activeRank, fZ, sZ), ZZ && ZQ(ZZ, fZ, this.cursor.from), this.minActive = fQ(this.active, this.activeTo)
       }
       next() {
-        let ii = this.to,
-          ui = this.point;
+        let ZZ = this.to,
+          fZ = this.point;
         this.point = null;
-        let Ui = this.openStart < 0 ? [] : null;
+        let QZ = this.openStart < 0 ? [] : null;
         for (;;) {
-          let ei = this.minActive;
-          if (ei > -1 && (this.activeTo[ei] - this.cursor.from || this.active[ei].endSide - this.cursor.startSide) < 0) {
-            if (this.activeTo[ei] > ii) {
-              this.to = this.activeTo[ei], this.endSide = this.active[ei].endSide;
+          let aZ = this.minActive;
+          if (aZ > -1 && (this.activeTo[aZ] - this.cursor.from || this.active[aZ].endSide - this.cursor.startSide) < 0) {
+            if (this.activeTo[aZ] > ZZ) {
+              this.to = this.activeTo[aZ], this.endSide = this.active[aZ].endSide;
               break
             }
-            this.removeActive(ei), Ui && Cu(Ui, ei)
+            this.removeActive(aZ), QZ && Bf(QZ, aZ)
           } else {
             if (!this.cursor.value) {
               this.to = this.endSide = 1e9;
               break
             }
-            if (this.cursor.from > ii) {
+            if (this.cursor.from > ZZ) {
               this.to = this.cursor.from, this.endSide = this.cursor.startSide;
               break
             } {
-              let ii = this.cursor.value;
-              if (ii.point) {
-                if (!(ui && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
-                  this.point = ii, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = ii.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
+              let ZZ = this.cursor.value;
+              if (ZZ.point) {
+                if (!(fZ && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
+                  this.point = ZZ, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = ZZ.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
                   break
                 }
                 this.cursor.next()
-              } else this.addActive(Ui), this.cursor.next()
+              } else this.addActive(QZ), this.cursor.next()
             }
           }
         }
-        if (Ui) {
+        if (QZ) {
           this.openStart = 0;
-          for (let ui = Ui.length - 1; ui >= 0 && Ui[ui] < ii; ui--) this.openStart++
+          for (let fZ = QZ.length - 1; fZ >= 0 && QZ[fZ] < ZZ; fZ--) this.openStart++
         }
       }
-      activeForPoint(ii) {
+      activeForPoint(ZZ) {
         if (!this.active.length) return this.active;
-        let ui = [];
-        for (let Ui = this.active.length - 1; Ui >= 0 && !(this.activeRank[Ui] < this.pointRank); Ui--)(this.activeTo[Ui] > ii || this.activeTo[Ui] == ii && this.active[Ui].endSide >= this.point.endSide) && ui.push(this.active[Ui]);
-        return ui.reverse()
+        let fZ = [];
+        for (let QZ = this.active.length - 1; QZ >= 0 && !(this.activeRank[QZ] < this.pointRank); QZ--)(this.activeTo[QZ] > ZZ || this.activeTo[QZ] == ZZ && this.active[QZ].endSide >= this.point.endSide) && fZ.push(this.active[QZ]);
+        return fZ.reverse()
       }
-      openEnd(ii) {
-        let ui = 0;
-        for (let Ui = this.activeTo.length - 1; Ui >= 0 && this.activeTo[Ui] > ii; Ui--) ui++;
-        return ui
-      }
-    }
-
-    function pu(ii, ui, Ui, ei, Ri, Wi) {
-      ii.goto(ui), Ui.goto(ei);
-      let mi = ei + Ri,
-        li = ei,
-        Gi = ei - ui,
-        Ii = !!Wi.boundChange;
-      for (let vi = !1;;) {
-        let ui = ii.to + Gi - Ui.to,
-          ei = ui || ii.endSide - Ui.endSide,
-          Ri = ei < 0 ? ii.to + Gi : Ui.to,
-          Si = Math.min(Ri, mi);
-        if (ii.point || Ui.point ? (ii.point && Ui.point && cu(ii.point, Ui.point) && Lu(ii.activeForPoint(ii.to), Ui.activeForPoint(Ui.to)) || Wi.comparePoint(li, Si, ii.point, Ui.point), vi = !1) : (vi && Wi.boundChange(li), Si > li && !Lu(ii.active, Ui.active) && Wi.compareRange(li, Si, ii.active, Ui.active), Ii && Si < mi && (ui || ii.openEnd(Ri) != Ui.openEnd(Ri)) && (vi = !0)), Ri > mi) break;
-        li = Ri, ei <= 0 && ii.next(), ei >= 0 && Ui.next()
+      openEnd(ZZ) {
+        let fZ = 0;
+        for (let QZ = this.activeTo.length - 1; QZ >= 0 && this.activeTo[QZ] > ZZ; QZ--) fZ++;
+        return fZ
       }
     }
 
-    function Lu(ii, ui) {
-      if (ii.length != ui.length) return !1;
-      for (let Ui = 0; Ui < ii.length; Ui++)
-        if (ii[Ui] != ui[Ui] && !cu(ii[Ui], ui[Ui])) return !1;
+    function wf(ZZ, fZ, QZ, aZ, sZ, GZ) {
+      ZZ.goto(fZ), QZ.goto(aZ);
+      let pZ = aZ + sZ,
+        yZ = aZ,
+        rZ = aZ - fZ,
+        NZ = !!GZ.boundChange;
+      for (let gZ = !1;;) {
+        let fZ = ZZ.to + rZ - QZ.to,
+          aZ = fZ || ZZ.endSide - QZ.endSide,
+          sZ = aZ < 0 ? ZZ.to + rZ : QZ.to,
+          IZ = Math.min(sZ, pZ);
+        if (ZZ.point || QZ.point ? (ZZ.point && QZ.point && kf(ZZ.point, QZ.point) && jf(ZZ.activeForPoint(ZZ.to), QZ.activeForPoint(QZ.to)) || GZ.comparePoint(yZ, IZ, ZZ.point, QZ.point), gZ = !1) : (gZ && GZ.boundChange(yZ), IZ > yZ && !jf(ZZ.active, QZ.active) && GZ.compareRange(yZ, IZ, ZZ.active, QZ.active), NZ && IZ < pZ && (fZ || ZZ.openEnd(sZ) != QZ.openEnd(sZ)) && (gZ = !0)), sZ > pZ) break;
+        yZ = sZ, aZ <= 0 && ZZ.next(), aZ >= 0 && QZ.next()
+      }
+    }
+
+    function jf(ZZ, fZ) {
+      if (ZZ.length != fZ.length) return !1;
+      for (let QZ = 0; QZ < ZZ.length; QZ++)
+        if (ZZ[QZ] != fZ[QZ] && !kf(ZZ[QZ], fZ[QZ])) return !1;
       return !0
     }
 
-    function Cu(ii, ui) {
-      for (let Ui = ui, ei = ii.length - 1; Ui < ei; Ui++) ii[Ui] = ii[Ui + 1];
-      ii.pop()
+    function Bf(ZZ, fZ) {
+      for (let QZ = fZ, aZ = ZZ.length - 1; QZ < aZ; QZ++) ZZ[QZ] = ZZ[QZ + 1];
+      ZZ.pop()
     }
 
-    function iU(ii, ui, Ui) {
-      for (let ei = ii.length - 1; ei >= ui; ei--) ii[ei + 1] = ii[ei];
-      ii[ui] = Ui
+    function ZQ(ZZ, fZ, QZ) {
+      for (let aZ = ZZ.length - 1; aZ >= fZ; aZ--) ZZ[aZ + 1] = ZZ[aZ];
+      ZZ[fZ] = QZ
     }
 
-    function uU(ii, ui) {
-      let Ui = -1,
-        ei = 1e9;
-      for (let Ri = 0; Ri < ui.length; Ri++)(ui[Ri] - ei || ii[Ri].endSide - ii[Ui].endSide) < 0 && (Ui = Ri, ei = ui[Ri]);
-      return Ui
+    function fQ(ZZ, fZ) {
+      let QZ = -1,
+        aZ = 1e9;
+      for (let sZ = 0; sZ < fZ.length; sZ++)(fZ[sZ] - aZ || ZZ[sZ].endSide - ZZ[QZ].endSide) < 0 && (QZ = sZ, aZ = fZ[sZ]);
+      return QZ
     }
 
-    function UU(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ii.length,
-        ei = 0;
-      for (let Ri = 0; Ri < Ui && Ri < ii.length;) 9 == ii.charCodeAt(Ri) ? (ei += ui - ei % ui, Ri++) : (ei++, Ri = gi(ii, Ri));
-      return ei
+    function QQ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ZZ.length,
+        aZ = 0;
+      for (let sZ = 0; sZ < QZ && sZ < ZZ.length;) 9 == ZZ.charCodeAt(sZ) ? (aZ += fZ - aZ % fZ, sZ++) : (aZ++, sZ = WZ(ZZ, sZ));
+      return aZ
     }
 
-    function eU(ii, ui, Ui, ei) {
-      for (let Ri = 0, Wi = 0;;) {
-        if (Wi >= ui) return Ri;
-        if (Ri == ii.length) break;
-        Wi += 9 == ii.charCodeAt(Ri) ? Ui - Wi % Ui : 1, Ri = gi(ii, Ri)
+    function aQ(ZZ, fZ, QZ, aZ) {
+      for (let sZ = 0, GZ = 0;;) {
+        if (GZ >= fZ) return sZ;
+        if (sZ == ZZ.length) break;
+        GZ += 9 == ZZ.charCodeAt(sZ) ? QZ - GZ % QZ : 1, sZ = WZ(ZZ, sZ)
       }
-      return !0 === ei ? -1 : ii.length
+      return !0 === aZ ? -1 : ZZ.length
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

@@ -1,105 +1,105 @@
 export const id = 372;
 export const ids = [372];
 export const modules = {
-  55171: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      _IESTextureLoader: () => li
+  55523: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      _IESTextureLoader: () => yZ
     });
-    var ei = Ui(43429);
+    var aZ = QZ(43990);
 
-    function Ri(ii) {
-      return ii.split(" ").filter((ii => "" !== ii)).map((ii => parseFloat(ii)))
+    function sZ(ZZ) {
+      return ZZ.split(" ").filter((ZZ => "" !== ZZ)).map((ZZ => parseFloat(ZZ)))
     }
 
-    function Wi(ii, ui, Ui) {
-      for (; Ui.length !== ui;) {
-        const ui = Ri(ii.lines[ii.index++]);
-        Ui.push(...ui)
+    function GZ(ZZ, fZ, QZ) {
+      for (; QZ.length !== fZ;) {
+        const fZ = sZ(ZZ.lines[ZZ.index++]);
+        QZ.push(...fZ)
       }
     }
 
-    function mi(ii, ui, Ui) {
-      let Ri = 0,
-        Wi = 0,
-        mi = 0,
-        li = 0,
-        Gi = 0,
-        Ii = 0;
-      for (let ei = 0; ei < ii.numberOfHorizontalAngles - 1; ei++)
-        if (Ui < ii.horizontalAngles[ei + 1] || ei === ii.numberOfHorizontalAngles - 2) {
-          Wi = ei, mi = ii.horizontalAngles[ei], li = ii.horizontalAngles[ei + 1];
+    function pZ(ZZ, fZ, QZ) {
+      let sZ = 0,
+        GZ = 0,
+        pZ = 0,
+        yZ = 0,
+        rZ = 0,
+        NZ = 0;
+      for (let aZ = 0; aZ < ZZ.numberOfHorizontalAngles - 1; aZ++)
+        if (QZ < ZZ.horizontalAngles[aZ + 1] || aZ === ZZ.numberOfHorizontalAngles - 2) {
+          GZ = aZ, pZ = ZZ.horizontalAngles[aZ], yZ = ZZ.horizontalAngles[aZ + 1];
           break
-        } for (let ei = 0; ei < ii.numberOfVerticalAngles - 1; ei++)
-        if (ui < ii.verticalAngles[ei + 1] || ei === ii.numberOfVerticalAngles - 2) {
-          Ri = ei, Gi = ii.verticalAngles[ei], Ii = ii.verticalAngles[ei + 1];
+        } for (let aZ = 0; aZ < ZZ.numberOfVerticalAngles - 1; aZ++)
+        if (fZ < ZZ.verticalAngles[aZ + 1] || aZ === ZZ.numberOfVerticalAngles - 2) {
+          sZ = aZ, rZ = ZZ.verticalAngles[aZ], NZ = ZZ.verticalAngles[aZ + 1];
           break
-        } const vi = li - mi,
-        Si = Ii - Gi;
-      if (0 === Si) return 0;
-      const Pi = 0 === vi ? 0 : (Ui - mi) / vi,
-        Di = (ui - Gi) / Si,
-        Zi = 0 === vi ? Wi : Wi + 1,
-        Xi = (0, ei.g)(ii.candelaValues[Wi][Ri], ii.candelaValues[Zi][Ri], Pi),
-        Qi = (0, ei.g)(ii.candelaValues[Wi][Ri + 1], ii.candelaValues[Zi][Ri + 1], Pi);
-      return (0, ei.g)(Xi, Qi, Di)
+        } const gZ = yZ - pZ,
+        IZ = NZ - rZ;
+      if (0 === IZ) return 0;
+      const CZ = 0 === gZ ? 0 : (QZ - pZ) / gZ,
+        KZ = (fZ - rZ) / IZ,
+        vZ = 0 === gZ ? GZ : GZ + 1,
+        uZ = (0, aZ.g)(ZZ.candelaValues[GZ][sZ], ZZ.candelaValues[vZ][sZ], CZ),
+        qZ = (0, aZ.g)(ZZ.candelaValues[GZ][sZ + 1], ZZ.candelaValues[vZ][sZ + 1], CZ);
+      return (0, aZ.g)(uZ, qZ, KZ)
     }
-    class li {
+    class yZ {
       constructor() {
         this.supportCascades = !1
       }
       loadCubeData() {
         throw ".ies not supported in Cube."
       }
-      loadData(ii, ui, Ui) {
-        const ei = function(ii) {
-          const ui = {
-              lines: new TextDecoder("utf-8").decode(ii).split("\n"),
+      loadData(ZZ, fZ, QZ) {
+        const aZ = function(ZZ) {
+          const fZ = {
+              lines: new TextDecoder("utf-8").decode(ZZ).split("\n"),
               index: 0
             },
-            Ui = {
-              version: ui.lines[0],
+            QZ = {
+              version: fZ.lines[0],
               candelaValues: [],
               horizontalAngles: [],
               verticalAngles: [],
               numberOfHorizontalAngles: 0,
               numberOfVerticalAngles: 0
             };
-          for (ui.index = 1; ui.lines.length > 0 && !ui.lines[ui.index].includes("TILT=");) ui.index++;
-          ui.lines[ui.index].includes("INCLUDE"), ui.index++;
-          const ei = Ri(ui.lines[ui.index++]);
-          Ui.numberOfLights = ei[0], Ui.lumensPerLamp = ei[1], Ui.numberOfVerticalAngles = ei[3], Ui.numberOfHorizontalAngles = ei[4], Ui.photometricType = ei[5], Ui.unitsType = ei[6], Ui.width = ei[7], Ui.length = ei[8], Ui.height = ei[9], ui.index++;
-          for (let Ri = 0; Ri < Ui.numberOfHorizontalAngles; Ri++) Ui.candelaValues[Ri] = [];
-          Wi(ui, Ui.numberOfVerticalAngles, Ui.verticalAngles), Wi(ui, Ui.numberOfHorizontalAngles, Ui.horizontalAngles);
-          for (let Ri = 0; Ri < Ui.numberOfHorizontalAngles; Ri++) Wi(ui, Ui.numberOfVerticalAngles, Ui.candelaValues[Ri]);
-          let li = -1;
-          for (let Ri = 0; Ri < Ui.numberOfHorizontalAngles; Ri++)
-            for (let ii = 0; ii < Ui.numberOfVerticalAngles; ii++) li = Math.max(li, Ui.candelaValues[Ri][ii]);
-          if (li > 0)
-            for (let Ri = 0; Ri < Ui.numberOfHorizontalAngles; Ri++)
-              for (let ii = 0; ii < Ui.numberOfVerticalAngles; ii++) Ui.candelaValues[Ri][ii] /= li;
-          const Gi = 180,
-            Ii = 360,
-            vi = new Float32Array(64800),
-            Si = Ui.horizontalAngles[0],
-            Pi = Ui.horizontalAngles[Ui.numberOfHorizontalAngles - 1];
-          for (let Ri = 0; Ri < 64800; Ri++) {
-            let ii = Ri % Ii;
-            const ui = Math.floor(Ri / Ii);
-            Pi - Si !== 0 && (ii < Si || ii >= Pi) && (ii %= 2 * Pi, ii > Pi && (ii = 2 * Pi - ii)), vi[ui + ii * Gi] = mi(Ui, ui, ii)
+          for (fZ.index = 1; fZ.lines.length > 0 && !fZ.lines[fZ.index].includes("TILT=");) fZ.index++;
+          fZ.lines[fZ.index].includes("INCLUDE"), fZ.index++;
+          const aZ = sZ(fZ.lines[fZ.index++]);
+          QZ.numberOfLights = aZ[0], QZ.lumensPerLamp = aZ[1], QZ.numberOfVerticalAngles = aZ[3], QZ.numberOfHorizontalAngles = aZ[4], QZ.photometricType = aZ[5], QZ.unitsType = aZ[6], QZ.width = aZ[7], QZ.length = aZ[8], QZ.height = aZ[9], fZ.index++;
+          for (let sZ = 0; sZ < QZ.numberOfHorizontalAngles; sZ++) QZ.candelaValues[sZ] = [];
+          GZ(fZ, QZ.numberOfVerticalAngles, QZ.verticalAngles), GZ(fZ, QZ.numberOfHorizontalAngles, QZ.horizontalAngles);
+          for (let sZ = 0; sZ < QZ.numberOfHorizontalAngles; sZ++) GZ(fZ, QZ.numberOfVerticalAngles, QZ.candelaValues[sZ]);
+          let yZ = -1;
+          for (let sZ = 0; sZ < QZ.numberOfHorizontalAngles; sZ++)
+            for (let ZZ = 0; ZZ < QZ.numberOfVerticalAngles; ZZ++) yZ = Math.max(yZ, QZ.candelaValues[sZ][ZZ]);
+          if (yZ > 0)
+            for (let sZ = 0; sZ < QZ.numberOfHorizontalAngles; sZ++)
+              for (let ZZ = 0; ZZ < QZ.numberOfVerticalAngles; ZZ++) QZ.candelaValues[sZ][ZZ] /= yZ;
+          const rZ = 180,
+            NZ = 360,
+            gZ = new Float32Array(64800),
+            IZ = QZ.horizontalAngles[0],
+            CZ = QZ.horizontalAngles[QZ.numberOfHorizontalAngles - 1];
+          for (let sZ = 0; sZ < 64800; sZ++) {
+            let ZZ = sZ % NZ;
+            const fZ = Math.floor(sZ / NZ);
+            CZ - IZ !== 0 && (ZZ < IZ || ZZ >= CZ) && (ZZ %= 2 * CZ, ZZ > CZ && (ZZ = 2 * CZ - ZZ)), gZ[fZ + ZZ * rZ] = pZ(QZ, fZ, ZZ)
           }
           return {
             width: 180,
             height: 1,
-            data: vi
+            data: gZ
           }
-        }(new Uint8Array(ii.buffer, ii.byteOffset, ii.byteLength));
-        Ui(ei.width, ei.height, !!ui.useMipMaps, !1, (() => {
-          const ii = ui.FX();
-          ui.type = 1, ui.format = 6, ui._gammaSpace = !1, ii._uploadDataToTextureDirectly(ui, ei.data)
+        }(new Uint8Array(ZZ.buffer, ZZ.byteOffset, ZZ.byteLength));
+        QZ(aZ.width, aZ.height, !!fZ.useMipMaps, !1, (() => {
+          const ZZ = fZ.qJ();
+          fZ.type = 1, fZ.format = 6, fZ._gammaSpace = !1, ZZ._uploadDataToTextureDirectly(fZ, aZ.data)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

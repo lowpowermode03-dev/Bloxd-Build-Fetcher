@@ -1,349 +1,301 @@
 export const id = 313;
 export const ids = [313];
 export const modules = {
-  42034: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Xi
+  42321: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => MZ,
+      e: () => mZ,
+      i: () => RZ,
+      j: () => TZ,
+      k: () => UZ,
+      l: () => FZ,
+      m: () => YZ
     });
-    var ei = Ui(80),
-      Ri = Ui(1320),
-      Wi = Ui.n(Ri),
-      mi = Ui(42039),
-      li = Ui(4724),
-      Gi = Ui(42036),
-      Ii = Ui(1845),
-      vi = Ui(1366);
-    const Si = new Map;
-    const Pi = 128;
-    let Di = 0;
+    var aZ = QZ(913),
+      sZ = QZ(116),
+      GZ = QZ(826),
+      pZ = QZ(977),
+      yZ = QZ(6341),
+      rZ = QZ(7295),
+      NZ = QZ(1224),
+      gZ = QZ(1631),
+      IZ = QZ(7301),
+      CZ = QZ(3180),
+      KZ = QZ(7313),
+      vZ = QZ(42326),
+      uZ = QZ(42335),
+      qZ = QZ(42338);
+    const zZ = 1048576,
+      hZ = 1024 * zZ,
+      oZ = 400 * zZ,
+      nZ = 147456,
+      JZ = .5,
+      cZ = 2048,
+      bZ = 1.5 * hZ,
+      AZ = 768 * zZ,
+      WZ = 560 * zZ;
 
-    function Zi(ii) {
-      let {
-        src: ui,
-        silhouette: Ui
-      } = ii;
-      const [Ri] = (0, ei.useState)((() => Di++)), [Wi, mi] = (0, ei.useState)(!1);
-      if (Wi) return null;
-      const li = `AchievementArtOutline${Ri}${Ui?"Silhouette":""}`;
-      return (0, vi.jsxs)("svg", {
-        className: "AchievementIconArt",
-        viewBox: "-8 -8 144 144",
-        children: [(0, vi.jsxs)("filter", {
-          id: li,
-          colorInterpolationFilters: "sRGB",
-          children: [(0, vi.jsx)("feComponentTransfer", {
-            in: Ui ? "SourceAlpha" : "SourceGraphic",
-            result: "art",
-            children: (0, vi.jsx)("feFuncA", {
-              type: "table",
-              tableValues: "0 1 1 1"
-            })
-          }), (0, vi.jsx)("feMorphology", {
-            in: "SourceAlpha",
-            operator: "dilate",
-            radius: 8,
-            result: "outline"
-          }), Ui ? (0, vi.jsxs)(vi.Fragment, {
-            children: [(0, vi.jsx)("feComposite", {
-              in: "outline",
-              in2: "art",
-              operator: "out",
-              result: "ring"
-            }), (0, vi.jsx)("feComponentTransfer", {
-              in: "art",
-              children: (0, vi.jsx)("feFuncA", {
-                type: "linear",
-                slope: .55
-              })
-            }), (0, vi.jsx)("feComposite", {
-              in2: "ring",
-              operator: "over"
-            })]
-          }) : (0, vi.jsx)("feComposite", {
-            in: "art",
-            in2: "outline",
-            operator: "over"
-          })]
-        }, li), (0, vi.jsx)("image", {
-          href: ui,
-          width: Pi,
-          height: Pi,
-          filter: `url(#${li})`,
-          onError: () => {
-            mi(!0)
+    function SZ(ZZ, fZ) {
+      const {
+        os: QZ,
+        deviceMemory: aZ
+      } = ZZ;
+      if (ZZ.oldIosLowMem) return {
+        footprintBytes: WZ,
+        basis: "ios-old",
+        namesLimit: !0
+      };
+      if ("ios" === QZ) switch ((0, pZ.i)(ZZ)) {
+        case "ipad_m":
+          return {
+            footprintBytes: eZ(vZ.c, fZ), basis: "ipad-m", namesLimit: !1
+          };
+        case "ipad":
+          return {
+            footprintBytes: AZ, basis: "ipad", namesLimit: !0
+          };
+        case "iphone_6gb":
+          return {
+            footprintBytes: bZ, basis: "iphone-6gb", namesLimit: !0
+          };
+        case "iphone":
+          return {
+            footprintBytes: AZ, basis: "iphone", namesLimit: !0
           }
-        })]
-      })
+      }
+      return "number" === typeof aZ && Number.isFinite(aZ) && aZ > 0 ? {
+        footprintBytes: aZ * hZ * JZ,
+        basis: `memory-${aZ}`,
+        namesLimit: !0
+      } : "android" === QZ ? {
+        footprintBytes: AZ,
+        basis: "android",
+        namesLimit: !0
+      } : {
+        footprintBytes: eZ(vZ.j, fZ),
+        basis: "unreported",
+        namesLimit: !1
+      }
     }
-    const Xi = (0, ei.memo)((function(ii) {
+
+    function LZ(ZZ) {
+      var fZ;
+      return oZ + (0, uZ.f)(null !== (fZ = ZZ.jsFloor) && void 0 !== fZ ? fZ : null) - uZ.e
+    }
+
+    function eZ(ZZ) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : oZ) + ZZ * nZ
+    }
+
+    function MZ() {
+      let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : HZ(),
+        fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : GZ.siteUsed;
+      if ("android" !== ZZ.os || "mobileAndroid" === fZ) return !0;
+      const {
+        footprintBytes: QZ,
+        basis: aZ
+      } = SZ(ZZ, LZ(ZZ));
+      return "android" === aZ || QZ > 2 * hZ
+    }
+
+    function XZ(ZZ, fZ) {
+      const QZ = Math.min(ZZ, eZ(vZ.c, fZ));
+      return fZ + Math.max(0, QZ - fZ) / 2
+    }
+
+    function dZ(ZZ, fZ, QZ) {
+      var sZ, GZ, pZ, rZ, NZ;
+      let gZ = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const CZ = LZ(ZZ);
       let {
-        scope: ui,
-        id: Ui,
-        locked: Ri,
-        hidden: Pi = !1,
-        lockBadge: Di = !0,
-        className: Xi
-      } = ii;
-      const Qi = function(ii) {
-          var ui;
-          const [Ui, Ri] = (0, ei.useState)(null);
-          return (0, ei.useEffect)((() => {
-            if (null === ii || Si.has(ii) || !(0, Gi.d)(ii)) return;
-            let ui = !0;
-            return (0, Gi.e)(ii).then((Ui => {
-              null !== Ui && (Si.set(ii, Ui), ui && Ri({
-                scope: ii,
-                art: Ui
-              }))
-            })), () => {
-              ui = !1
-            }
-          }), [ii]), null === ii ? null : (null === Ui || void 0 === Ui ? void 0 : Ui.scope) === ii ? Ui.art : null !== (ui = Si.get(ii)) && void 0 !== ui ? ui : null
-        }(Pi ? null : ui),
-        zi = Qi && Object.hasOwn(Qi, Ui) ? Qi[Ui] : null,
-        Yi = Pi ? null : function(ii, ui) {
-          var Ui, ei;
-          return null !== (Ui = null === (ei = mi.g.getDefinition((0, li.c)(ii, ui))) || void 0 === ei ? void 0 : ei.category) && void 0 !== Ui ? Ui : null
-        }(ui, Ui);
-      return (0, vi.jsxs)("span", {
-        className: Wi()("AchievementIcon", Yi && `AchievementTile-${Yi}`, Xi, {
-          AchievementIconLocked: Ri
-        }),
-        "aria-hidden": "true",
-        children: [(0, vi.jsxs)("span", {
-          className: "AchievementIconFace",
-          children: [Pi && (0, vi.jsx)("span", {
-            className: "AchievementIconSecretMark",
-            children: "?"
-          }), null !== zi && (0, vi.jsx)(Zi, {
-            src: zi,
-            silhouette: Ri
-          }, zi)]
-        }), Ri && Di && (0, vi.jsx)("span", {
-          className: "AchievementIconLockBadge",
-          children: (0, vi.jsx)(Ii.e, {
-            name: "lock"
-          })
-        })]
-      })
-    }))
+        footprintBytes: uZ,
+        basis: qZ,
+        namesLimit: zZ
+      } = SZ(ZZ, CZ);
+      QZ && (uZ = XZ(uZ, CZ), qZ += "+killed", zZ = !0), null !== fZ && eZ(fZ, CZ) < uZ && (uZ = eZ(fZ, CZ), qZ += "+learned", zZ = !0), qZ += (0, KZ.A)(null !== (sZ = ZZ.x32) && void 0 !== sZ ? sZ : null) + (0, IZ.j)(null !== (GZ = ZZ.lowRam) && void 0 !== GZ ? GZ : null) + (0, yZ.f)(null !== (pZ = ZZ.jsFloor) && void 0 !== pZ ? pZ : null), "fix" === ZZ.x32 && eZ(cZ, CZ) < uZ && (uZ = eZ(cZ, CZ), zZ = !0), gZ && (uZ = XZ(uZ, CZ), qZ += "+refused", zZ = !0);
+      const hZ = function(ZZ) {
+          let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : oZ;
+          const QZ = Math.floor((ZZ - fZ) / nZ);
+          return Math.min(vZ.c, Math.max(vZ.f, QZ))
+        }(uZ, CZ),
+        JZ = zZ && hZ < vZ.c ? Math.min(hZ, vZ.d) : hZ,
+        bZ = (0, vZ.o)(JZ);
+      return {
+        footprintBytes: uZ,
+        shedFootprintBytes: zZ ? Math.max(uZ, eZ(JZ, CZ)) : null,
+        chunkCap: JZ,
+        maxHorizDistance: null !== (rZ = null === bZ || void 0 === bZ ? void 0 : bZ.horizontal) && void 0 !== rZ ? rZ : aZ.h.maxChunkHorizAddDistance,
+        maxVertDistance: null !== (NZ = null === bZ || void 0 === bZ ? void 0 : bZ.vertical) && void 0 !== NZ ? NZ : aZ.h.maxChunkVertAddDistance,
+        basis: qZ
+      }
+    }
+    let EZ = null,
+      tZ = null,
+      iZ = null;
+
+    function HZ() {
+      var ZZ, fZ, QZ;
+      return EZ ??= {
+        os: (0, sZ.getOperatingSystem)(),
+        deviceMemory: navigator.deviceMemory,
+        ...(0, pZ.l)(),
+        oldIosLowMem: (0, CZ.l)()
+      }, {
+        ...EZ,
+        x32: null !== (ZZ = (0, KZ.z)()) && void 0 !== ZZ ? ZZ : void 0,
+        lowRam: null !== (fZ = (0, IZ.g)()) && void 0 !== fZ ? fZ : void 0,
+        jsFloor: null !== (QZ = (0, yZ.b)()) && void 0 !== QZ ? QZ : void 0
+      }
+    }
+
+    function PZ() {
+      return dZ(HZ(), (0, rZ.f)(), (0, NZ.Y)("wasm").length > 0, YZ())
+    }
+
+    function UZ() {
+      return iZ ??= (0, qZ.n)(dZ(HZ(), null, !1, YZ()).chunkCap), iZ
+    }
+    const kZ = "wasmMemoryRecord",
+      VZ = {
+        halvedAt: null,
+        reloadSpent: !1
+      };
+
+    function DZ() {
+      let ZZ = null;
+      try {
+        var fZ;
+        ZZ = JSON.parse(null !== (fZ = (0, gZ.p)((0, gZ.v)(), kZ)) && void 0 !== fZ ? fZ : "null")
+      } catch {
+        return VZ
+      }
+      if ("object" !== typeof ZZ || null === ZZ) return VZ;
+      const {
+        halvedAt: QZ,
+        reloadSpent: aZ
+      } = ZZ;
+      return {
+        halvedAt: "number" === typeof QZ && Number.isFinite(QZ) ? QZ : null,
+        reloadSpent: !0 === aZ
+      }
+    }
+
+    function YZ() {
+      return null !== DZ().halvedAt
+    }
+
+    function OZ(ZZ) {
+      const fZ = (0, gZ.v)(),
+        QZ = JSON.stringify(ZZ);
+      try {
+        null === fZ || void 0 === fZ || fZ.setItem(kZ, QZ)
+      } catch {
+        return !1
+      }
+      return (0, gZ.p)(fZ, kZ) === QZ
+    }
+
+    function FZ() {
+      let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
+        fZ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const QZ = DZ();
+      return null === QZ.halvedAt ? OZ({
+        halvedAt: ZZ,
+        reloadSpent: fZ
+      }) ? (iZ = null, tZ = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : QZ.reloadSpent ? "spent" : OZ({
+        ...QZ,
+        reloadSpent: !0
+      }) ? "reload" : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent")
+    }
+
+    function TZ() {
+      return tZ ??= PZ(), tZ
+    }
+
+    function RZ() {
+      var ZZ;
+      return (null !== (ZZ = tZ) && void 0 !== ZZ ? ZZ : PZ()).basis
+    }
+
+    function mZ(ZZ, fZ) {
+      return ZZ.setChunkCap(fZ.chunkCap)
+    }
   },
-  42036: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Wi,
-      e: () => mi
+  42335: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => IZ,
+      e: () => pZ,
+      f: () => gZ,
+      h: () => NZ
     });
-    var ei = Ui(4729);
-    const Ri = new Map([
-      [ei.mb, () => Ui.e(355).then((() => Ui(54348))).then((ii => ii.default))]
-    ]);
+    var aZ = QZ(42048);
+    const sZ = 216 * aZ.f,
+      GZ = 92 * aZ.e,
+      pZ = 64 * aZ.f,
+      yZ = 136 * aZ.f,
+      rZ = 16 * aZ.f;
 
-    function Wi(ii) {
-      return Ri.has(ii)
-    }
-    async function mi(ii) {
-      const ui = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ri).get(ii);
-      return ui ? ui().catch((ui => (console.error(`Failed to load achievement art for ${ii}`, ui), null))) : null
-    }
-  },
-  42056: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      B: () => li,
-      F: () => Oi,
-      G: () => ki,
-      I: () => si,
-      L: () => vi,
-      O: () => Qi,
-      P: () => Yi,
-      S: () => Di,
-      V: () => zi,
-      Z: () => ni,
-      _: () => Pi,
-      e: () => gi,
-      g: () => ri,
-      j: () => Ii,
-      n: () => ti,
-      o: () => di,
-      s: () => ji,
-      v: () => Ti,
-      z: () => qi
-    });
-    var ei = Ui(4729),
-      Ri = Ui(4724),
-      Wi = Ui(42049),
-      mi = Ui(5450);
-
-    function li(ii, ui) {
-      return ii(`achievements:set_${ui}`)
-    }
-    const Gi = {
-      anyLobby: "achievements:countsInAnyLobby",
-      publicLobbies: "achievements:countsInPublicLobbies",
-      publicGames: "achievements:countsInPublicGames",
-      publicNonCreativeGames: "achievements:countsInPublicNonCreativeGames",
-      publicGameVisits: "achievements:countsInPublicGameVisits",
-      publicGamesPlayed: "achievements:countsInPublicGamesPlayed",
-      everywhere: "achievements:countsEverywhere"
-    };
-
-    function Ii(ii, ui, Ui) {
-      let Ri = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      const Wi = ii(Gi[ui], {
-        game: li(ii, Ui),
-        minutes: ei.n
-      });
-      return null === Ri ? Wi : ii("achievements:countsInWithMaxPerMinute", {
-        where: Wi,
-        max: Ri
-      })
+    function NZ() {
+      var ZZ, fZ;
+      return null !== (ZZ = null === (fZ = performance.memory) || void 0 === fZ ? void 0 : fZ.mJ) && void 0 !== ZZ ? ZZ : null
     }
 
-    function vi(ii, ui, Ui, Wi) {
-      const mi = Wi.filter((ii => {
-        var ui;
-        return (null === (ui = (0, Ri.k)(ii)) || void 0 === ui ? void 0 : ui.scope) === Ui
-      })).length;
-      if (Ui === ei.mb) return 1 === mi ? ii("achievements:toastBackfillAccountOne") : ii("achievements:toastBackfillAccountMany", {
-        count: mi.toLocaleString(ui)
-      });
-      const Gi = li(ii, Ui);
-      return 1 === mi ? ii("achievements:toastBackfillOne", {
-        game: Gi
-      }) : ii("achievements:toastBackfillMany", {
-        count: mi.toLocaleString(ui),
-        game: Gi
-      })
+    function gZ(ZZ) {
+      return "floor" === ZZ ? yZ : pZ
     }
-
-    function Si(ii, ui, Ui) {
-      const ei = Ui.amount.toLocaleString(ui);
-      return 1 === Ui.amount ? ii(`achievements:reward_${Ui.currency}_one`, {
-        count: ei
-      }) : ii(`achievements:reward_${Ui.currency}_many`, {
-        count: ei
-      })
+    class IZ {
+      constructor(ZZ, fZ) {
+        this.budgetBytes = ZZ, this.reads = fZ, this.estimate = null, this.shedAt = null
+      }
+      read(ZZ) {
+        var fZ;
+        const QZ = this.reads.storedChunks(),
+          aZ = this.reads.gpuBytes(),
+          pZ = Math.max(null !== (fZ = this.reads.jsHeapBytes()) && void 0 !== fZ ? fZ : 0, this.reads.jsHeapFloorBytes),
+          yZ = sZ + ZZ + pZ + aZ + QZ * GZ;
+        this.estimate = {
+          wasmBytes: ZZ,
+          jsHeapBytes: pZ,
+          gpuBytes: aZ,
+          storedChunks: QZ,
+          totalBytes: yZ
+        }
+      }
+      last() {
+        return this.estimate
+      }
+      takeShed() {
+        const {
+          estimate: ZZ,
+          budgetBytes: fZ,
+          shedAt: QZ
+        } = this;
+        return !(null === ZZ || null === fZ || ZZ.totalBytes < fZ || null !== QZ && ZZ.totalBytes < QZ + rZ) && (this.shedAt = ZZ.totalBytes, !0)
+      }
+      describe() {
+        const {
+          estimate: ZZ,
+          budgetBytes: fZ
+        } = this;
+        return null === ZZ ? null : `estimate ${(0,aZ.h)(ZZ.totalBytes)} MiB of budget ${null===fZ?"none":(0,aZ.h)(fZ)}: wasm ${(0,aZ.h)(ZZ.wasmBytes)} js ${(0,aZ.h)(ZZ.jsHeapBytes)} gpu ${(0,aZ.h)(ZZ.gpuBytes)} chunks ${ZZ.storedChunks}`
+      }
+      snapshot() {
+        const {
+          estimate: ZZ,
+          budgetBytes: fZ
+        } = this;
+        return {
+          ...null === ZZ ? {} : {
+            footprintMiB: Number((0, aZ.h)(ZZ.totalBytes)),
+            footprintJsMiB: Number((0, aZ.h)(ZZ.jsHeapBytes)),
+            gpuMiB: Number((0, aZ.h)(ZZ.gpuBytes)),
+            storedChunks: ZZ.storedChunks
+          },
+          footprintBudgetMiB: null === fZ ? -1 : Number((0, aZ.h)(fZ))
+        }
+      }
     }
-
-    function Pi() {
-      let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now();
-      return (0, Wi.j)((0, mi.z)(ii))
-    }
-
-    function Di(ii, ui, Ui) {
-      return Pi(arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Date.now()) ? Zi(ii, ui, Ui) : null
-    }
-
-    function Zi(ii, ui, Ui) {
-      return Ui > 0 ? ii("achievements:seasonPassXp", {
-        xp: Ui.toLocaleString(ui)
-      }) : null
-    }
-
-    function Xi(ii, ui, Ui, ei) {
-      const Ri = null === Ui ? [] : [Ui];
-      for (const Wi of ei) Ri.push(Si(ii, ui, Wi));
-      return Ri
-    }
-
-    function Qi(ii, ui, Ui, ei) {
-      return Xi(ii, ui, Di(ii, ui, Ui), ei)
-    }
-
-    function zi(ii, ui, Ui, ei) {
-      return Xi(ii, ui, Zi(ii, ui, Ui), ei)
-    }
-
-    function Yi(ii, ui, Ui, ei, Ri) {
-      const Wi = Qi(ii, ui, Ui, ei);
-      if (0 === Wi.length) return null;
-      const mi = 1 === Wi.length ? Wi[0] : ii("achievements:claimAnd", {
-        first: Wi.slice(0, -1).join(", "),
-        last: Wi.at(-1)
-      });
-      return null === Ri ? mi : ii("achievements:toastClaimIn", {
-        what: mi,
-        game: li(ii, Ri)
-      })
-    }
-
-    function di(ii, ui) {
-      return ii(`achievements:difficulty_${ui}`)
-    }
-
-    function si(ii, ui) {
-      return ui.hidden ? ii("achievements:secretTitle") : ui.definition.title
-    }
-
-    function Oi(ii, ui) {
-      return ii("achievements:tier", {
-        tier: `${ui.index}/${ui.count}`
-      })
-    }
-
-    function ti(ii, ui) {
-      return ui.hidden ? ui.definition.hint ? ii("achievements:secretHint", {
-        hint: ui.definition.hint
-      }) : "" : ui.definition.description
-    }
-
-    function Ti(ii, ui) {
-      return null !== ui.unlockedAt || ui.hidden || null === ui.progressLimit ? null : ii(`achievements:progressLimit_${ui.progressLimit}`)
-    }
-
-    function qi(ii, ui, Ui) {
-      const ei = ii(`achievements:rarity_${Ui.tier}`);
-      if (Ui.percent > 0 && Ui.percent < .1) return ii("achievements:rarityUnderTenth", {
-        tier: ei
-      });
-      const Ri = Ui.percent < 1 ? 1 : 0;
-      return ii("achievements:rarityLine", {
-        tier: ei,
-        percent: (Math.floor(Ui.percent * 10 ** Ri) / 10 ** Ri).toLocaleString(ui, {
-          maximumFractionDigits: Ri
-        })
-      })
-    }
-
-    function gi(ii, ui) {
-      return new Date(1e3 * ui).toLocaleDateString(ii, {
-        day: "numeric",
-        month: "short",
-        year: "numeric"
-      })
-    }
-
-    function ri(ii, ui) {
-      return new Date(ui).toLocaleDateString(ii, {
-        month: "short",
-        year: "numeric",
-        timeZone: "UTC"
-      })
-    }
-
-    function ki(ii, ui, Ui) {
-      return ii(`achievements:timeLeft_${Ui.unit}`, {
-        count: Ui.count.toLocaleString(ui)
-      })
-    }
-
-    function ji(ii, ui, Ui) {
-      return ii("achievements:endsIn", {
-        time: ki(ii, ui, Ui)
-      })
-    }
-
-    function ni(ii, ui, Ui) {
-      return ii("achievements:levelProgress", {
-        value: Ui.xpIntoLevel.toLocaleString(ui),
-        target: Ui.xpForNextLevel.toLocaleString(ui),
-        next: (Ui.level + 1).toLocaleString(ui)
-      })
-    }
-  },
-  42023: (ii, ui, Ui) => {
-    const ei = JSON.parse('{"achievements":{"tab":"Achievements","tabShort":"Awards","accountLevel":"Account Level {{level}}","levelProgress":"{{value}}/{{target}} XP to Account Level {{next}}","xp":"{{xp}} XP","seasonPassXp":"+{{xp}} Block Pass XP","reward_coins_one":"{{count}} coin","reward_coins_many":"{{count}} coins","reward_diamonds_one":"{{count}} diamond","reward_diamonds_many":"{{count}} diamonds","claim":"Claim","claimIn":"Claim in {{game}}","claimAll":"Claim all ({{count}})","claimAnd":"{{first}} and {{last}}","claimFailed":"Couldn\'t claim. Try again.","toClaim":"{{count}} to claim","toClaimTag":"To claim","profileClaimOne":"Claim 1 achievement","profileClaimMany":"Claim {{count}} achievements","profileClaimInGame":"Claim {{count}} in {{game}}.","profileClaimMoreInGame":"Claim {{count}} more in {{game}}.","profileClaimInGames":"Claim {{count}} in their games.","profileClaimMoreInGames":"Claim {{count}} more in their games.","progress":"{{value}}/{{target}}","unlockedCount":"{{unlocked}}/{{total}}","difficulty_easy":"Easy","difficulty_medium":"Medium","difficulty_hard":"Hard","tier":"Tier {{tier}}","rarity_common":"Common","rarity_uncommon":"Uncommon","rarity_rare":"Rare","rarity_epic":"Epic","rarity_legendary":"Legendary","rarityLine":"{{tier}}: {{percent}}% of players","rarityUnderTenth":"{{tier}}: under 0.1% of players","secretTitle":"Secret achievement","secretCountOne":"1 secret achievement","secretCountMany":"{{count}} secret achievements","secretHint":"Hint: {{hint}}","secretHintShared":"Hint: {{hint}} (\xd7{{count}})","secretProgress":"Progress: ???","progressLimit_publicGames":"Public lobbies only","progressLimit_publicGamesNotCreative":"Public lobbies only, not creative","progressLimitDetail":"Counts in public lobbies of Bloxd\'s own games, not in private lobbies, your own worlds or custom games","countsInAnyLobby":"Any {{game}} lobby","countsInPublicLobbies":"Public {{game}} lobbies only","countsInPublicGames":"Public lobbies only, no custom games","countsInPublicNonCreativeGames":"Public lobbies only, no Creative, Plots, Doodle or custom games","countsInPublicGameVisits":"Public lobbies only, no custom games. A game counts after a match or {{minutes}} active minutes","countsInPublicGamesPlayed":"Public lobbies only, no custom games. Each match, or {{minutes}} active minutes in games without matches","countsEverywhere":"Everywhere","countsInWithMaxPerMinute":"{{where}}, up to {{max}} a minute over time","unlockedOn":"Unlocked {{date}}","showcaseLabel":"Your profile showcase","showcaseAdd":"Show on profile","showcaseRemove":"Remove from profile","showcaseFull":"Remove one from your profile to show this","showcaseFailed":"Couldn\'t save your profile. Try again.","readOnly":"Join a game to claim achievements.","noRecordYet":"Play a game to start earning achievements.","showcaseHint":"Pick badges to show here from See all achievements.","loadFailed":"Couldn\'t load achievements.","latest":"Latest","moreGames":"+{{count}} more","gameToEarn":"{{count}} to earn","showAll":"Show all {{count}}","showLess":"Show less","toastUnlocked":"Achievement unlocked","toastUnlockedWith":"Achievement unlocked with {{name}}","toastMoreUnlocked":"{{count}} more achievements unlocked","toastCreator":"Creator achievement","toastBackfillOne":"You already earned 1 achievement in {{game}}","toastBackfillMany":"You already earned {{count}} achievements in {{game}}","toastBackfillAccountOne":"You already earned 1 account achievement","toastBackfillAccountMany":"You already earned {{count}} account achievements","toastClaimIn":"Claim {{what}} in {{game}}","toastToClaim":"{{what}} to claim","toastShow":"Show","toastClaimedOne":"Achievement claimed","toastClaimedMany":"{{count}} achievements claimed","earnedWith":"with {{name}}","earned":"Earned","secretsEarnedOne":"+1 secret earned","secretsEarnedMany":"+{{count}} secrets earned","endsIn":"Ends in {{time}}","timeLeft_days":"{{count}}d","timeLeft_hours":"{{count}}h","timeLeft_minutes":"{{count}}m","limitedTime":"Limited time","limitedTimeOn":"Limited time, {{date}}","friendsHaveOne":"1 friend has this","friendsHaveMany":"{{count}} friends have this","otherFriendsHaveOne":"1 other friend has this","otherFriendsHaveMany":"{{count}} other friends have this","friendsMore":"+{{count}} more","friendsMoreFailed":"Couldn\'t load the rest of your friends. Try again in a moment.","seeAll":"See all achievements","playerAchievements":"{{name}}\'s achievements","creatorGames":"Creator games","setsBack":"Earlier games","setsMore":"More games","creatorGamesNotice":"Made by each game\'s creator. They aren\'t reviewed yet and give no XP.","creatorGamesNoticeNoXp":"Made by each game\'s creator. They aren\'t reviewed yet.","creatorGamesEmpty":"Play custom games to earn achievements their creators made.","creatorUnlockedCount":"{{count}} unlocked","unverified":"Unverified","unverifiedHint":"Made by the game\'s creator and not reviewed yet","set_account":"Account"}}');
-    (0, Ui(1470).e)(ei)
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

@@ -1,19 +1,19 @@
 export const id = 402;
 export const ids = [402];
 export const modules = {
-  66321: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      passPixelShaderWGSL: () => mi
+  67065: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      passPixelShaderWGSL: () => pZ
     });
-    var ei = Ui(43295);
-    const Ri = "passPixelShader",
-      Wi = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_2d<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {fragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,input.vUV);}";
-    ei.b.ShadersStoreWGSL[Ri] || (ei.b.ShadersStoreWGSL[Ri] = Wi);
-    const mi = {
-      name: Ri,
-      shader: Wi
+    var aZ = QZ(43843);
+    const sZ = "passPixelShader",
+      GZ = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_2d<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {fragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,input.vUV);}";
+    aZ.c.ShadersStoreWGSL[sZ] || (aZ.c.ShadersStoreWGSL[sZ] = GZ);
+    const pZ = {
+      name: sZ,
+      shader: GZ
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

@@ -1917,6 +1917,11 @@
   display: none
 }
 
+.ChatMessages[data-at-scroll-origin]>.MessageWrapper:first-child:not(.Still) {
+  animation-fill-mode: both;
+  z-index: 1
+}
+
 .ChatMessages .MessageWrapper {
   animation-duration: .2s;
   animation-fill-mode: backwards;

@@ -1,163 +1,163 @@
 export const id = 65;
 export const ids = [65];
 export const modules = {
-  55540: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      startPlayerCountDebug: () => li
+  55937: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      startPlayerCountDebug: () => yZ
     });
-    var ei = Ui(44279),
-      Ri = Ui(1653);
-    let Wi = 0,
-      mi = !1;
+    var aZ = QZ(44857),
+      sZ = QZ(2275);
+    let GZ = 0,
+      pZ = !1;
 
-    function li() {
-      mi || (mi = !0, (0, ei.c)((ii => {
-        "reset" !== ii.kind || ii.resume || (Wi = 0), Gi()
-      })), Gi())
+    function yZ() {
+      pZ || (pZ = !0, (0, aZ.b)((ZZ => {
+        "reset" !== ZZ.kind || ZZ.resume || (GZ = 0), rZ()
+      })), rZ())
     }
 
-    function Gi() {
-      const ii = ei.f.ids().length;
-      0 !== ii && ii !== Wi && (Wi = ii, (0, Ri.m)("playercount", `players ${ii}`))
+    function rZ() {
+      const ZZ = aZ.f.ids().length;
+      0 !== ZZ && ZZ !== GZ && (GZ = ZZ, (0, sZ.i)("playercount", `players ${ZZ}`))
     }
   },
-  44279: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Pi,
-      f: () => Gi,
-      i: () => vi
+  44857: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => CZ,
+      f: () => rZ,
+      g: () => gZ
     });
-    var ei = Ui(2618),
-      Ri = Ui(1605),
-      Wi = Ui(43943),
-      mi = Ui(43950),
-      li = Ui(43964);
-    const Gi = new class {
+    var aZ = QZ(2645),
+      sZ = QZ(1610),
+      GZ = QZ(44476),
+      pZ = QZ(44481),
+      yZ = QZ(44501);
+    const rZ = new class {
       constructor() {
         this.members = new Map
       }
-      apply(ii) {
-        const ui = {
+      apply(ZZ) {
+        const fZ = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const ei of ii.KR) {
-          let ii = this.members.get(ei.cR);
-          if (ii || (ii = {
+        for (const aZ of ZZ.Ms) {
+          let ZZ = this.members.get(aZ.Xs);
+          if (ZZ || (ZZ = {
               name: null,
               settings: {}
-            }, this.members.set(ei.cR, ii), ui.added.push(ei.cR)), null !== ei.oR && (ii.name = ei.oR), null !== ei.FR || ei.xR.length > 0) {
-            const Ui = null === ei.FR ? {} : JSON.parse(ei.FR);
-            Object.assign(ii.settings, Ui);
-            for (const ui of ei.xR) delete ii.settings[ui], Ui[ui] = void 0;
-            ui.settingChanges.push({
-              playerId: ei.cR,
-              settings: Ui
+            }, this.members.set(aZ.Xs, ZZ), fZ.added.push(aZ.Xs)), null !== aZ.ds && (ZZ.name = aZ.ds), null !== aZ.Es || aZ.Hs.length > 0) {
+            const QZ = null === aZ.Es ? {} : JSON.parse(aZ.Es);
+            Object.assign(ZZ.settings, QZ);
+            for (const fZ of aZ.Hs) delete ZZ.settings[fZ], QZ[fZ] = void 0;
+            fZ.settingChanges.push({
+              playerId: aZ.Xs,
+              settings: QZ
             })
           }
         }
-        for (const ei of ii.aR) {
-          const ii = this.members.get(ei);
-          var Ui;
-          if (ii) this.members.delete(ei), ui.removed.push({
-            playerId: ei,
-            name: null !== (Ui = ii.name) && void 0 !== Ui ? Ui : void 0
+        for (const aZ of ZZ.Ps) {
+          const ZZ = this.members.get(aZ);
+          var QZ;
+          if (ZZ) this.members.delete(aZ), fZ.removed.push({
+            playerId: aZ,
+            name: null !== (QZ = ZZ.name) && void 0 !== QZ ? QZ : void 0
           })
         }
-        return ui
+        return fZ
       }
-      has(ii) {
-        return this.members.has(ii)
+      has(ZZ) {
+        return this.members.has(ZZ)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(ii) {
-        var ui, Ui;
-        return null !== (ui = null === (Ui = this.members.get(ii)) || void 0 === Ui ? void 0 : Ui.name) && void 0 !== ui ? ui : void 0
+      getName(ZZ) {
+        var fZ, QZ;
+        return null !== (fZ = null === (QZ = this.members.get(ZZ)) || void 0 === QZ ? void 0 : QZ.name) && void 0 !== fZ ? fZ : void 0
       }
-      getSettings(ii) {
-        var ui;
-        return null === (ui = this.members.get(ii)) || void 0 === ui ? void 0 : ui.settings
+      getSettings(ZZ) {
+        var fZ;
+        return null === (fZ = this.members.get(ZZ)) || void 0 === fZ ? void 0 : fZ.settings
       }
-      getSetting(ii, ui) {
-        var Ui;
-        return null === (Ui = this.members.get(ii)) || void 0 === Ui ? void 0 : Ui.settings[ui]
+      getSetting(ZZ, fZ) {
+        var QZ;
+        return null === (QZ = this.members.get(ZZ)) || void 0 === QZ ? void 0 : QZ.settings[fZ]
       }
       clear() {
         this.members.clear()
       }
     };
-    let Ii = {};
+    let NZ = {};
 
-    function vi(ii) {
-      return Ii[ii]
+    function gZ(ZZ) {
+      return NZ[ZZ]
     }
-    const Si = new Ri.b;
+    const IZ = new sZ.b;
 
-    function Pi(ii) {
-      return Si.add(ii)
+    function CZ(ZZ) {
+      return IZ.add(ZZ)
     }
 
-    function Di(ii) {
-      Si.callEach(ii, "a roster listener")
-    }(0, li.l)(Wi._, (ii => {
-      const ui = (0, mi.h)(Wi._, ii);
-      if (void 0 === ui) return;
-      const Ui = ui.KR.some((ii => {
+    function KZ(ZZ) {
+      IZ.callEach(ZZ, "a roster listener")
+    }(0, yZ.n)(GZ.Z, (ZZ => {
+      const fZ = (0, pZ.g)(GZ.Z, ZZ);
+      if (void 0 === fZ) return;
+      const QZ = fZ.Ms.some((ZZ => {
           let {
-            cR: ui,
-            oR: Ui
-          } = ii;
-          return null !== Ui && Gi.has(ui) && Gi.getName(ui) !== Ui
+            Xs: fZ,
+            ds: QZ
+          } = ZZ;
+          return null !== QZ && rZ.has(fZ) && rZ.getName(fZ) !== QZ
         })),
         {
-          added: Ri,
-          removed: li,
-          settingChanges: Ii
-        } = Gi.apply(ui),
-        vi = new Set;
-      for (const ei of Ii)
-        for (const ii in ei.settings) vi.add(ii);
-      const Si = Ui || Ri.length > 0 || li.length > 0;
-      (Si || vi.has("hideNameSeed")) && function() {
-        const ii = new Map;
-        for (const ui of Gi.ids()) {
-          const Ui = Gi.getName(ui),
-            ei = Gi.getSetting(ui, "hideNameSeed");
-          void 0 !== Ui && void 0 !== ei && null !== ei && ii.set(Ui, ei)
+          added: sZ,
+          removed: yZ,
+          settingChanges: NZ
+        } = rZ.apply(fZ),
+        gZ = new Set;
+      for (const aZ of NZ)
+        for (const ZZ in aZ.settings) gZ.add(ZZ);
+      const IZ = QZ || sZ.length > 0 || yZ.length > 0;
+      (IZ || gZ.has("hideNameSeed")) && function() {
+        const ZZ = new Map;
+        for (const fZ of rZ.ids()) {
+          const QZ = rZ.getName(fZ),
+            aZ = rZ.getSetting(fZ, "hideNameSeed");
+          void 0 !== QZ && void 0 !== aZ && null !== aZ && ZZ.set(QZ, aZ)
         }
-        ei.d.replaceAll(ii)
-      }(), Di({
+        aZ.b.replaceAll(ZZ)
+      }(), KZ({
         kind: "roster",
-        members: Si,
-        settings: vi
+        members: IZ,
+        settings: gZ
       })
-    })), (0, li.l)(Wi.M, (ii => {
-      const ui = (0, mi.h)(Wi.M, ii);
-      if (void 0 !== ui) {
+    })), (0, yZ.n)(GZ.L, (ZZ => {
+      const fZ = (0, pZ.g)(GZ.L, ZZ);
+      if (void 0 !== fZ) {
         for (const {
-            mU: ii,
-            lU: Ui,
-            GU: ei
+            nZ: ZZ,
+            JZ: QZ,
+            cZ: aZ
           }
-          of ui) Ii[ii] = {
-          ...Ii[ii],
-          [Ui]: ei
+          of fZ) NZ[ZZ] = {
+          ...NZ[ZZ],
+          [QZ]: aZ
         };
-        Di({
+        KZ({
           kind: "cosmetics",
-          updates: ui
+          updates: fZ
         })
       }
-    })), (0, li.f)((() => {
-      Gi.clear(), Ii = {}, ei.d.clear(), Di({
+    })), (0, yZ.g)((() => {
+      rZ.clear(), NZ = {}, aZ.b.clear(), KZ({
         kind: "reset",
         resume: !1
       })
-    })), (0, li.j)((() => {
-      Gi.clear(), Di({
+    })), (0, yZ.k)((() => {
+      rZ.clear(), KZ({
         kind: "reset",
         resume: !0
       })
@@ -165,4 +165,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

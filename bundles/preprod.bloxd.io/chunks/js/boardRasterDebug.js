@@ -1,25 +1,25 @@
 export const id = 8;
 export const ids = [8];
 export const modules = {
-  7989: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => li,
-      h: () => Gi,
-      j: () => Pi,
-      m: () => mi,
-      o: () => Di,
-      q: () => Zi
+  8263: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => yZ,
+      f: () => rZ,
+      g: () => CZ,
+      i: () => pZ,
+      l: () => KZ,
+      m: () => vZ
     });
-    var ei = Ui(1771),
-      Ri = Ui(7992);
-    const Wi = "skyblock_hub";
+    var aZ = QZ(1756),
+      sZ = QZ(8271);
+    const GZ = "skyblock_hub";
 
-    function mi() {
-      var ii;
-      const ui = (0, ei.b)();
-      return ui.gameNameWithVariation !== Wi || null === ui.websocketUrl ? null : `${ui.websocketUrl} ${null!==(ii=ui.lobbyName)&&void 0!==ii?ii:""}`
+    function pZ() {
+      var ZZ;
+      const fZ = (0, aZ.e)();
+      return fZ.gameNameWithVariation !== GZ || null === fZ.websocketUrl ? null : `${fZ.websocketUrl} ${null!==(ZZ=fZ.lobbyName)&&void 0!==ZZ?ZZ:""}`
     }
-    const li = new Map([
+    const yZ = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      Gi = "other",
-      Ii = new Map;
-    let vi = null,
-      Si = new Map;
+      rZ = "other",
+      NZ = new Map;
+    let gZ = null,
+      IZ = new Map;
 
-    function Pi() {
-      Ii.clear(), vi = null
+    function CZ() {
+      NZ.clear(), gZ = null
     }
 
-    function Di(ii, ui, Ui, ei) {
-      var Wi, Pi;
-      const Di = mi();
-      if (null === Di) return;
-      Di !== vi && (Ii.clear(), vi = Di);
-      const Zi = (0, Ri.n)(ii, {}),
-        Xi = "string" === typeof Zi.opts ? Zi.opts : null,
-        Qi = "string" === typeof Zi.top ? Zi.top : null,
-        zi = JSON.stringify(null !== (Wi = Zi.around) && void 0 !== Wi ? Wi : null),
-        Yi = function(ii) {
-          var ui;
-          const Ui = null === (ui = (0, Ri.n)(ii, null)) || void 0 === ui ? void 0 : ui.leaderboard;
-          return "string" === typeof Ui ? Ui : ""
-        }(Xi),
-        di = null !== (Pi = li.get(Yi)) && void 0 !== Pi ? Pi : Gi;
-      let si = Si.get(di);
-      void 0 === si && (si = {
+    function KZ(ZZ, fZ, QZ, aZ) {
+      var GZ, CZ;
+      const KZ = pZ();
+      if (null === KZ) return;
+      KZ !== gZ && (NZ.clear(), gZ = KZ);
+      const vZ = (0, sZ.i)(ZZ, {}),
+        uZ = "string" === typeof vZ.opts ? vZ.opts : null,
+        qZ = "string" === typeof vZ.top ? vZ.top : null,
+        zZ = JSON.stringify(null !== (GZ = vZ.around) && void 0 !== GZ ? GZ : null),
+        hZ = function(ZZ) {
+          var fZ;
+          const QZ = null === (fZ = (0, sZ.i)(ZZ, null)) || void 0 === fZ ? void 0 : fZ.leaderboard;
+          return "string" === typeof QZ ? QZ : ""
+        }(uZ),
+        oZ = null !== (CZ = yZ.get(hZ)) && void 0 !== CZ ? CZ : rZ;
+      let nZ = IZ.get(oZ);
+      void 0 === nZ && (nZ = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,258 +61,258 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, Si.set(di, si)), si.rasters++, si.pixels += ui * Ui, si.ms += ei;
-      const Oi = Ii.get(Yi);
-      void 0 === Oi ? si.first++ : Oi.text === ii ? si.same++ : Oi.top !== Qi ? si.top++ : Oi.around !== zi ? si.around++ : si.opts++, Ii.set(Yi, {
-        text: ii,
-        top: Qi,
-        around: zi
+      }, IZ.set(oZ, nZ)), nZ.rasters++, nZ.pixels += fZ * QZ, nZ.ms += aZ;
+      const JZ = NZ.get(hZ);
+      void 0 === JZ ? nZ.first++ : JZ.text === ZZ ? nZ.same++ : JZ.top !== qZ ? nZ.top++ : JZ.around !== zZ ? nZ.around++ : nZ.opts++, NZ.set(hZ, {
+        text: ZZ,
+        top: qZ,
+        around: zZ
       })
     }
 
-    function Zi() {
-      const ii = Si;
-      return Si = new Map, ii
+    function vZ() {
+      const ZZ = IZ;
+      return IZ = new Map, ZZ
     }
   },
-  7981: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      startBoardRasterDebug: () => Xi
+  8258: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      startBoardRasterDebug: () => uZ
     });
-    var ei = Ui(7989);
-    const Ri = 6e4,
-      Wi = 5,
-      mi = [...ei.e.values(), ei.h];
-    var li = Ui(1653);
-    const Gi = 1e3,
-      Ii = [];
-    let vi = 0,
-      Si = 0,
-      Pi = 0,
-      Di = 0,
-      Zi = !1;
+    var aZ = QZ(8263);
+    const sZ = 6e4,
+      GZ = 5,
+      pZ = [...aZ.b.values(), aZ.f];
+    var yZ = QZ(2275);
+    const rZ = 1e3,
+      NZ = [];
+    let gZ = 0,
+      IZ = 0,
+      CZ = 0,
+      KZ = 0,
+      vZ = !1;
 
-    function Xi() {
-      (0, li.u)() && (0, li.B)((() => {
-        zi(), Yi()
-      })), Di = Date.now(), document.addEventListener("visibilitychange", (() => {
-        Zi ||= document.hidden
-      })), setInterval(Qi, Gi)
+    function uZ() {
+      (0, yZ.m)() && (0, yZ.s)((() => {
+        zZ(), hZ()
+      })), KZ = Date.now(), document.addEventListener("visibilitychange", (() => {
+        vZ ||= document.hidden
+      })), setInterval(qZ, rZ)
     }
 
-    function Qi() {
-      const ii = Date.now(),
-        ui = Math.max(0, ii - Di);
-      Di = ii;
-      const Ui = Zi || document.hidden;
-      if (Zi = document.hidden, null === (0, ei.m)()) return zi(), void(0, ei.j)();
-      Si += ui, Ui && (Pi += ui), Si >= Ri && zi()
+    function qZ() {
+      const ZZ = Date.now(),
+        fZ = Math.max(0, ZZ - KZ);
+      KZ = ZZ;
+      const QZ = vZ || document.hidden;
+      if (vZ = document.hidden, null === (0, aZ.i)()) return zZ(), void(0, aZ.g)();
+      IZ += fZ, QZ && (CZ += fZ), IZ >= sZ && zZ()
     }
 
-    function zi() {
-      const ii = (0, ei.q)();
-      if (0 === ii.size && (0 === Si || Pi >= Si)) return Si = 0, void(Pi = 0);
-      const ui = function(ii) {
+    function zZ() {
+      const ZZ = (0, aZ.m)();
+      if (0 === ZZ.size && (0 === IZ || CZ >= IZ)) return IZ = 0, void(CZ = 0);
+      const fZ = function(ZZ) {
         let {
-          minute: ui,
-          hubMs: Ui,
-          hiddenMs: ei,
-          counts: Ri
-        } = ii;
-        const Wi = [`boards v1 min=${ui} hubS=${Math.round(Ui/1e3)} hidS=${Math.round(ei/1e3)}`];
-        for (const li of mi) {
-          const ii = Ri.get(li);
-          if (void 0 === ii || 0 === ii.rasters) continue;
-          const ui = (ii.pixels / 1e6).toFixed(1);
-          Wi.push(`${li}=${ii.rasters}/${ii.first}/${ii.same}/${ii.top}/${ii.around}/${ii.opts}/${ui}/${Math.round(ii.ms)}`)
+          minute: fZ,
+          hubMs: QZ,
+          hiddenMs: aZ,
+          counts: sZ
+        } = ZZ;
+        const GZ = [`boards v1 min=${fZ} hubS=${Math.round(QZ/1e3)} hidS=${Math.round(aZ/1e3)}`];
+        for (const yZ of pZ) {
+          const ZZ = sZ.get(yZ);
+          if (void 0 === ZZ || 0 === ZZ.rasters) continue;
+          const fZ = (ZZ.pixels / 1e6).toFixed(1);
+          GZ.push(`${yZ}=${ZZ.rasters}/${ZZ.first}/${ZZ.same}/${ZZ.top}/${ZZ.around}/${ZZ.opts}/${fZ}/${Math.round(ZZ.ms)}`)
         }
-        return 1 === Wi.length && Wi.push("none"), Wi.join(" ")
+        return 1 === GZ.length && GZ.push("none"), GZ.join(" ")
       }({
-        minute: vi,
-        hubMs: Si,
-        hiddenMs: Pi,
-        counts: ii
+        minute: gZ,
+        hubMs: IZ,
+        hiddenMs: CZ,
+        counts: ZZ
       });
-      vi++, Si = 0, Pi = 0, (0, li.u)() ? (Ii.push(ui), Ii.length >= Wi && Yi()) : (0, li.m)("boards", ui)
+      gZ++, IZ = 0, CZ = 0, (0, yZ.m)() ? (NZ.push(fZ), NZ.length >= GZ && hZ()) : (0, yZ.i)("boards", fZ)
     }
 
-    function Yi() {
-      for (const ii of Ii.splice(0))(0, li.m)("boards", ii)
+    function hZ() {
+      for (const ZZ of NZ.splice(0))(0, yZ.i)("boards", ZZ)
     }
   },
-  7992: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Xi,
-      i: () => Zi,
-      j: () => Pi,
-      n: () => vi,
-      q: () => Si
+  8271: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => uZ,
+      d: () => vZ,
+      h: () => CZ,
+      i: () => gZ,
+      m: () => IZ
     });
-    var ei = Ui(3983),
-      Ri = Ui(171);
-    const Wi = 1024,
-      mi = 1536,
-      li = 2 * ei.i + 1,
-      Gi = new Intl.NumberFormat("en", {
+    var aZ = QZ(3988),
+      sZ = QZ(167);
+    const GZ = 1024,
+      pZ = 1536,
+      yZ = 2 * aZ.h + 1,
+      rZ = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      Ii = 1.5;
+      NZ = 1.5;
 
-    function vi(ii, ui, Ui) {
-      if ("string" !== typeof ii) return ui;
+    function gZ(ZZ, fZ, QZ) {
+      if ("string" !== typeof ZZ) return fZ;
       try {
-        const Ui = JSON.parse(ii);
-        return Ui && "object" === typeof Ui ? Ui : ui
-      } catch (ei) {
-        return void 0 !== Ui && console.error(`Couldn't parse ${Ui}`, ei), ui
+        const QZ = JSON.parse(ZZ);
+        return QZ && "object" === typeof QZ ? QZ : fZ
+      } catch (aZ) {
+        return void 0 !== QZ && console.error(`Couldn't parse ${QZ}`, aZ), fZ
       }
     }
 
-    function Si(ii) {
-      return vi(ii, null, "a leaderboard's rows")
+    function IZ(ZZ) {
+      return gZ(ZZ, null, "a leaderboard's rows")
     }
 
-    function Pi(ii, ui) {
-      var Ui, ei;
-      return null !== ui && void 0 !== ui ? ui : {
-        status: null !== (Ui = ii.status) && void 0 !== Ui ? Ui : "loading",
-        entries: null !== (ei = ii.entries) && void 0 !== ei ? ei : []
+    function CZ(ZZ, fZ) {
+      var QZ, aZ;
+      return null !== fZ && void 0 !== fZ ? fZ : {
+        status: null !== (QZ = ZZ.status) && void 0 !== QZ ? QZ : "loading",
+        entries: null !== (aZ = ZZ.entries) && void 0 !== aZ ? aZ : []
       }
     }
 
-    function Di(ii, ui) {
-      return "number" === typeof ii && Number.isFinite(ii) && ii > 0 ? ii : ui
+    function KZ(ZZ, fZ) {
+      return "number" === typeof ZZ && Number.isFinite(ZZ) && ZZ > 0 ? ZZ : fZ
     }
 
-    function Zi(ii, ui) {
-      const Ui = Di(ii.size, 1);
-      let ei = Di(ii.width, Di(2.5 * Ui, 2.5)),
-        Ri = Di(ii.height, Di(3.75 * Ui, 3.75));
-      Number.isFinite(Wi * Ri / ei) && Number.isFinite(mi * ei / Ri) || (ei = 2.5, Ri = 3.75);
-      const li = Ri / ei,
-        Gi = Math.max(1, Math.min(Wi, ui / li));
+    function vZ(ZZ, fZ) {
+      const QZ = KZ(ZZ.size, 1);
+      let aZ = KZ(ZZ.width, KZ(2.5 * QZ, 2.5)),
+        sZ = KZ(ZZ.height, KZ(3.75 * QZ, 3.75));
+      Number.isFinite(GZ * sZ / aZ) && Number.isFinite(pZ * aZ / sZ) || (aZ = 2.5, sZ = 3.75);
+      const yZ = sZ / aZ,
+        rZ = Math.max(1, Math.min(GZ, fZ / yZ));
       return {
-        width: ei,
-        height: Ri,
-        layoutWidth: Math.max(Wi, mi / li),
-        layoutHeight: Math.max(mi, Wi * li),
-        pixelWidth: Math.round(Gi),
-        pixelHeight: Math.round(Math.max(1, Math.min(ui, Gi * li)))
+        width: aZ,
+        height: sZ,
+        layoutWidth: Math.max(GZ, pZ / yZ),
+        layoutHeight: Math.max(pZ, GZ * yZ),
+        pixelWidth: Math.round(rZ),
+        pixelHeight: Math.round(Math.max(1, Math.min(fZ, rZ * yZ)))
       }
     }
 
-    function Xi(ii, ui, Ui, mi, vi, Si) {
-      ii.setTransform(1, 0, 0, 1, 0, 0), ii.fillStyle = Ri.v.defaultNameTagBackground, ii.fillRect(0, 0, ui, Ui), ii.scale(ui / mi.layoutWidth, Ui / mi.layoutHeight), ii.translate((mi.layoutWidth - Wi) / 2, 0),
-        function(ii, ui, Ui, Wi) {
-          var mi, vi, Si, Pi;
+    function uZ(ZZ, fZ, QZ, pZ, gZ, IZ) {
+      ZZ.setTransform(1, 0, 0, 1, 0, 0), ZZ.fillStyle = sZ.t.defaultNameTagBackground, ZZ.fillRect(0, 0, fZ, QZ), ZZ.scale(fZ / pZ.layoutWidth, QZ / pZ.layoutHeight), ZZ.translate((pZ.layoutWidth - GZ) / 2, 0),
+        function(ZZ, fZ, QZ, GZ) {
+          var pZ, gZ, IZ, CZ;
           const {
-            top: Di,
-            around: Zi,
-            showPlayerText: Xi,
-            localPlayerDbId: Yi
-          } = Ui, {
-            whiteUiText: di,
-            grayUiText: si,
-            yellowUiText: Oi
-          } = Ri.v;
-          ii.textBaseline = "middle";
-          const ti = function(ui, Ui, ei, Ri, Wi, mi) {
-              let li = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              ii.font = `bold ${Ri}px 'Jetbrains Mono', monospace`, ii.fillStyle = Wi, ii.textAlign = li;
-              let Gi = ui.replace(/[\r\n\t]/g, " ");
-              if (ii.measureText(Gi).width > mi) {
-                for (; Gi.length > 0 && ii.measureText(`${Gi}\u2026`).width > mi;) Gi = Gi.slice(0, -1);
-                Gi += "\u2026"
+            top: KZ,
+            around: vZ,
+            showPlayerText: uZ,
+            localPlayerDbId: hZ
+          } = QZ, {
+            whiteUiText: oZ,
+            grayUiText: nZ,
+            yellowUiText: JZ
+          } = sZ.t;
+          ZZ.textBaseline = "middle";
+          const cZ = function(fZ, QZ, aZ, sZ, GZ, pZ) {
+              let yZ = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              ZZ.font = `bold ${sZ}px 'Jetbrains Mono', monospace`, ZZ.fillStyle = GZ, ZZ.textAlign = yZ;
+              let rZ = fZ.replace(/[\r\n\t]/g, " ");
+              if (ZZ.measureText(rZ).width > pZ) {
+                for (; rZ.length > 0 && ZZ.measureText(`${rZ}\u2026`).width > pZ;) rZ = rZ.slice(0, -1);
+                rZ += "\u2026"
               }
-              ii.fillText(Gi, Ui, ei)
+              ZZ.fillText(rZ, QZ, aZ)
             },
-            Ti = ui => {
-              ii.fillStyle = di, ii.globalAlpha = .15, ii.fillRect(24, ui, 976, 2), ii.globalAlpha = 1
+            bZ = fZ => {
+              ZZ.fillStyle = oZ, ZZ.globalAlpha = .15, ZZ.fillRect(24, fZ, 976, 2), ZZ.globalAlpha = 1
             },
-            qi = null === Yi ? null : (0, Ri.jc)(Yi),
-            gi = ii => null !== qi && ii.playerHash === qi,
-            ri = Qi(Di.entries, ei.l),
-            ki = "ready" === Di.status && ri.length > 0,
-            ji = null === Zi ? [] : Qi(Zi.entries, li),
-            ni = ri.some(gi),
-            Vi = null === Zi ? null : function(ii) {
-              const ui = ii;
-              if (!ui || !Number.isFinite(ui.rank) || !Number.isFinite(ui.tied) || !Number.isFinite(ui.total)) return null;
-              return ui
-            }(Zi.standing),
-            Hi = ji.find(gi),
-            Ei = ri.find(gi),
-            fi = null === Vi || void 0 === Hi ? null : {
-              value: Hi.value,
-              rank: Vi.rank
+            AZ = null === hZ ? null : (0, sZ.hc)(hZ),
+            WZ = ZZ => null !== AZ && ZZ.playerHash === AZ,
+            SZ = qZ(KZ.entries, aZ.k),
+            LZ = "ready" === KZ.status && SZ.length > 0,
+            eZ = null === vZ ? [] : qZ(vZ.entries, yZ),
+            MZ = SZ.some(WZ),
+            XZ = null === vZ ? null : function(ZZ) {
+              const fZ = ZZ;
+              if (!fZ || !Number.isFinite(fZ.rank) || !Number.isFinite(fZ.tied) || !Number.isFinite(fZ.total)) return null;
+              return fZ
+            }(vZ.standing),
+            dZ = eZ.find(WZ),
+            EZ = SZ.find(WZ),
+            tZ = null === XZ || void 0 === dZ ? null : {
+              value: dZ.value,
+              rank: XZ.rank
             },
-            Ni = zi(ri, void 0 === Ei || Ei.value === (null === fi || void 0 === fi ? void 0 : fi.value) ? fi : null),
-            yi = zi(ji, fi),
-            Ki = (ii, ui) => {
-              const Ui = ii.findIndex(gi);
-              return Ui >= 0 ? ui[Ui] : null
+            iZ = zZ(SZ, void 0 === EZ || EZ.value === (null === tZ || void 0 === tZ ? void 0 : tZ.value) ? tZ : null),
+            HZ = zZ(eZ, tZ),
+            PZ = (ZZ, fZ) => {
+              const QZ = ZZ.findIndex(WZ);
+              return QZ >= 0 ? fZ[QZ] : null
             },
-            ci = null !== (mi = null !== (vi = null === Vi || void 0 === Vi ? void 0 : Vi.rank) && void 0 !== vi ? vi : Ki(ji, yi)) && void 0 !== mi ? mi : Ki(ri, Ni);
-          ii.font = "bold 34px 'Jetbrains Mono', monospace";
-          const oi = [...ki ? Ni : [], ...ni ? [] : yi],
-            Fi = Math.min(280, Math.max(0, ...oi.map((ui => ii.measureText(Gi.format(ui)).width)))),
-            xi = Fi <= 80,
-            ai = xi ? 80 : 32 + Fi,
-            Ai = xi ? 148 : ai + 28,
-            Mi = 660 - Ai;
-          ti(`TOP ${ei.l}  /  ALL TIME`, 24, 52, 28, si, 976), ti(Xi ? String(null !== (Si = ui.title) && void 0 !== Si ? Si : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, di, 976), ti("RANK", 32, 174, 28, si, Ai - 40), ti("PLAYER", Ai, 174, 28, si, Mi), ti(Xi ? String(null !== (Pi = ui.scoreLabel) && void 0 !== Pi ? Pi : "Score").slice(0, 24) : "Score", 992, 174, 28, si, 304, "right"), Ti(202);
-          const bi = (Wi - 232) / (ei.l + Ii + li),
-            Ji = 208 + ei.l * bi,
-            wi = Ji + Ii * bi,
-            Bi = (ui, Ui, ei, Ri) => {
-              const Wi = gi(ui);
-              ii.fillStyle = Wi ? Oi : di, ii.globalAlpha = Wi ? .15 : Ri ? .035 : 0, ii.fillRect(24, ei - bi / 2 + 1, 976, bi - 2), ii.globalAlpha = 1;
-              const mi = Wi ? Oi : di;
-              ti(Gi.format(Ui), ai, ei, 34, mi, xi ? 80 : Fi, xi ? "center" : "right"), ti(Xi ? String(ui.name).slice(0, 64) : "Player", Ai, ei, 34, mi, Mi);
-              const li = Gi.format(ui.value);
-              ti(ii.measureText(li).width > 304 ? ui.value.toExponential(6) : li, 992, ei, 34, mi, 304, "right")
+            UZ = null !== (pZ = null !== (gZ = null === XZ || void 0 === XZ ? void 0 : XZ.rank) && void 0 !== gZ ? gZ : PZ(eZ, HZ)) && void 0 !== pZ ? pZ : PZ(SZ, iZ);
+          ZZ.font = "bold 34px 'Jetbrains Mono', monospace";
+          const kZ = [...LZ ? iZ : [], ...MZ ? [] : HZ],
+            VZ = Math.min(280, Math.max(0, ...kZ.map((fZ => ZZ.measureText(rZ.format(fZ)).width)))),
+            DZ = VZ <= 80,
+            YZ = DZ ? 80 : 32 + VZ,
+            OZ = DZ ? 148 : YZ + 28,
+            FZ = 660 - OZ;
+          cZ(`TOP ${aZ.k}  /  ALL TIME`, 24, 52, 28, nZ, 976), cZ(uZ ? String(null !== (IZ = fZ.title) && void 0 !== IZ ? IZ : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, oZ, 976), cZ("RANK", 32, 174, 28, nZ, OZ - 40), cZ("PLAYER", OZ, 174, 28, nZ, FZ), cZ(uZ ? String(null !== (CZ = fZ.scoreLabel) && void 0 !== CZ ? CZ : "Score").slice(0, 24) : "Score", 992, 174, 28, nZ, 304, "right"), bZ(202);
+          const TZ = (GZ - 232) / (aZ.k + NZ + yZ),
+            RZ = 208 + aZ.k * TZ,
+            mZ = RZ + NZ * TZ,
+            lZ = (fZ, QZ, aZ, sZ) => {
+              const GZ = WZ(fZ);
+              ZZ.fillStyle = GZ ? JZ : oZ, ZZ.globalAlpha = GZ ? .15 : sZ ? .035 : 0, ZZ.fillRect(24, aZ - TZ / 2 + 1, 976, TZ - 2), ZZ.globalAlpha = 1;
+              const pZ = GZ ? JZ : oZ;
+              cZ(rZ.format(QZ), YZ, aZ, 34, pZ, DZ ? 80 : VZ, DZ ? "center" : "right"), cZ(uZ ? String(fZ.name).slice(0, 64) : "Player", OZ, aZ, 34, pZ, FZ);
+              const yZ = rZ.format(fZ.value);
+              cZ(ZZ.measureText(yZ).width > 304 ? fZ.value.toExponential(6) : yZ, 992, aZ, 34, pZ, 304, "right")
             };
-          if (ki)
-            for (const [ei, Ri] of ri.entries()) Bi(Ri, Ni[ei], 208 + (ei + .5) * bi, ei % 2 === 0);
+          if (LZ)
+            for (const [aZ, sZ] of SZ.entries()) lZ(sZ, iZ[aZ], 208 + (aZ + .5) * TZ, aZ % 2 === 0);
           else {
-            const ii = "error" === Di.status,
-              ui = ii ? "Couldn't load leaderboard" : "ready" === Di.status ? "No scores yet" : "Loading leaderboard\u2026",
-              Ui = ii ? "Trying again shortly" : "ready" === Di.status ? "Be the first on the board!" : "Fetching the top players",
-              ei = (208 + Ji) / 2;
-            ti(ui, 512, ei - 28, 40, ii ? Ri.v.redUiText : di, 960, "center"), ti(Ui, 512, ei + 27, 30, si, 960, "center")
+            const ZZ = "error" === KZ.status,
+              fZ = ZZ ? "Couldn't load leaderboard" : "ready" === KZ.status ? "No scores yet" : "Loading leaderboard\u2026",
+              QZ = ZZ ? "Trying again shortly" : "ready" === KZ.status ? "Be the first on the board!" : "Fetching the top players",
+              aZ = (208 + RZ) / 2;
+            cZ(fZ, 512, aZ - 28, 40, ZZ ? sZ.t.redUiText : oZ, 960, "center"), cZ(QZ, 512, aZ + 27, 30, nZ, 960, "center")
           }
-          const Li = Ji + Ii * bi / 2;
-          if (null === ci) Ti(Li);
+          const xZ = RZ + NZ * TZ / 2;
+          if (null === UZ) bZ(xZ);
           else {
-            const ui = null === Vi ? 0 : Vi.tied - 1,
-              Ui = `YOUR RANK #${Gi.format(ci)}${null===Vi?"":` of ${Gi.format(Vi.total)}`}`;
-            ii.font = "bold 36px 'Jetbrains Mono', monospace";
-            const ei = Math.max(20, Math.min(36, Math.floor(34560 / ii.measureText(Ui).width)));
-            ti(Ui, 512, Li - (ui > 0 ? 15 : 0), ei, Oi, 960, "center"), ui > 0 && ti(`Tied with ${Gi.format(ui)} other${1===ui?"":"s"}`, 512, Li + 24, 24, si, 960, "center")
+            const fZ = null === XZ ? 0 : XZ.tied - 1,
+              QZ = `YOUR RANK #${rZ.format(UZ)}${null===XZ?"":` of ${rZ.format(XZ.total)}`}`;
+            ZZ.font = "bold 36px 'Jetbrains Mono', monospace";
+            const aZ = Math.max(20, Math.min(36, Math.floor(34560 / ZZ.measureText(QZ).width)));
+            cZ(QZ, 512, xZ - (fZ > 0 ? 15 : 0), aZ, JZ, 960, "center"), fZ > 0 && cZ(`Tied with ${rZ.format(fZ)} other${1===fZ?"":"s"}`, 512, xZ + 24, 24, nZ, 960, "center")
           }
-          if (null === Zi) return;
-          const Ci = wi + li * bi / 2;
-          if (ni) ti(`You're in the top ${ei.l}!`, 512, Ci, 40, Oi, 960, "center");
-          else if (0 === ji.length) ti("You're not on this board yet", 512, Ci, 34, si, 960, "center");
+          if (null === vZ) return;
+          const wZ = mZ + yZ * TZ / 2;
+          if (MZ) cZ(`You're in the top ${aZ.k}!`, 512, wZ, 40, JZ, 960, "center");
+          else if (0 === eZ.length) cZ("You're not on this board yet", 512, wZ, 34, nZ, 960, "center");
           else
-            for (const [ei, Ri] of ji.entries()) Bi(Ri, yi[ei], wi + (ei + .5) * bi, ei % 2 === 0)
-        }(ii, vi, Si, mi.layoutHeight)
+            for (const [aZ, sZ] of eZ.entries()) lZ(sZ, HZ[aZ], mZ + (aZ + .5) * TZ, aZ % 2 === 0)
+        }(ZZ, gZ, IZ, pZ.layoutHeight)
     }
 
-    function Qi(ii, ui) {
-      return Array.isArray(ii) ? ii.slice(0, ui).filter((ii => ii && Number.isFinite(ii.rank) && Number.isFinite(ii.value))) : []
+    function qZ(ZZ, fZ) {
+      return Array.isArray(ZZ) ? ZZ.slice(0, fZ).filter((ZZ => ZZ && Number.isFinite(ZZ.rank) && Number.isFinite(ZZ.value))) : []
     }
 
-    function zi(ii, ui) {
-      const Ui = [];
-      let ei = !1;
-      return ii.forEach(((Ri, Wi) => {
-        if (null !== ui && Ri.value === ui.value) return void Ui.push(ui.rank);
-        const mi = Wi > 0 && Ri.value === ii[Wi - 1].value;
-        mi || (ei = 0 === Wi && 1 !== Ri.rank), Ui.push(mi && !ei ? Ui[Wi - 1] : Ri.rank)
-      })), Ui
+    function zZ(ZZ, fZ) {
+      const QZ = [];
+      let aZ = !1;
+      return ZZ.forEach(((sZ, GZ) => {
+        if (null !== fZ && sZ.value === fZ.value) return void QZ.push(fZ.rank);
+        const pZ = GZ > 0 && sZ.value === ZZ[GZ - 1].value;
+        pZ || (aZ = 0 === GZ && 1 !== sZ.rank), QZ.push(pZ && !aZ ? QZ[GZ - 1] : sZ.rank)
+      })), QZ
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

@@ -1,587 +1,427 @@
 export const id = 273;
-export const ids = [272, 273];
+export const ids = [273];
 export const modules = {
-  39175: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Gi
+  39488: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      encode: () => iZ
     });
-    var ei = Ui(5711),
-      Ri = Ui(1470),
-      Wi = Ui(5753),
-      mi = Ui(1939),
-      li = Ui(1366);
-
-    function Gi(ii) {
-      let {
-        text: ui,
-        shareLabel: Ui
-      } = ii;
-      const {
-        t: Gi
-      } = (0, Ri.H)(), [Ii, vi] = (0, Wi.k)(), Si = void 0 !== Ui && (0, Wi.f)();
-      return (0, li.jsxs)("div", {
-        className: "CopyTextRow",
-        children: [(0, li.jsx)("div", {
-          className: "CopyTextRowText",
-          children: ui
-        }), (0, li.jsx)(mi.e, {
-          className: "CopyTextRowButton",
-          onClick: () => {
-            Si ? (0, Wi.j)(ui, {
-              useShareSheet: !0,
-              onOutcome: ii => {
-                "copied" === ii && vi()
-              }
-            }) : ((0, ei.j)(ui).catch((ii => {
-              console.error("Failed to copy text:", ii)
-            })), vi())
-          },
-          disabled: Ii,
-          children: Ii ? Gi("general:copied") : Si ? Ui : Gi("general:copy")
-        })]
-      })
-    }
-  },
-  39529: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      DevPhoneTestOverlay: () => Qi
-    });
-    var ei = Ui(80),
-      Ri = Ui(38946),
-      Wi = Ui(871),
-      mi = Ui(752),
-      li = Ui(39175),
-      Gi = Ui(6420),
-      Ii = Ui(1598),
-      vi = Ui(6453),
-      Si = Ui(6457),
-      Pi = Ui(1366);
-    const Di = "DevPhoneTest";
-
-    function Zi() {
-      const [ii, ui] = (0, ei.useState)((() => {
-        if ((0, Si.j)(window.location.hostname, (0, vi.m)())) return window.location.href;
-        const ii = (0, vi.s)();
-        return null !== ii ? (0, Si.r)(window.location.href, ii) : void 0
-      }));
-      return (0, ei.useEffect)((() => {
-        if (void 0 !== ii) return;
-        let Ui = !0;
-        return async function() {
-          if ((0, Wi.n)(mi.d.localDomain)) return mi.d.localDomain;
-          try {
-            const ii = await fetch(Wi.c, {
-                cache: "no-store"
-              }),
-              {
-                addresses: ui
-              } = await ii.json();
-            return Array.isArray(ui) && "string" === typeof ui[0] ? ui[0] : null
-          } catch (ii) {
-            return console.warn("The dev server gave no LAN address for the phone link", ii), null
-          }
-        }().then((ii => {
-          Ui && ui((0, Si.m)(window.location.href, ii, (0, vi.m)()))
-        })), () => {
-          Ui = !1
-        }
-      }), [ii]), ii
-    }
-
-    function Xi(ii) {
-      let {
-        text: ui
-      } = ii;
-      const {
-        data: Ui,
-        size: Wi
-      } = (0, ei.useMemo)((() => (0, Ri.encode)(ui, {
-        ecc: "M",
-        border: 4
-      })), [ui]), mi = Ui.flatMap(((ii, ui) => ii.map(((ii, Ui) => ii ? `M${Ui} ${ui}h1v1h-1z` : "")))).join("");
-      return (0, Pi.jsxs)("svg", {
-        className: "DevPhoneTestQr",
-        viewBox: `0 0 ${Wi} ${Wi}`,
-        shapeRendering: "crispEdges",
-        role: "img",
-        "aria-label": ui,
-        children: [(0, Pi.jsx)("rect", {
-          width: Wi,
-          height: Wi,
-          fill: "white"
-        }), (0, Pi.jsx)("path", {
-          d: mi,
-          fill: "black"
-        })]
-      })
-    }
-
-    function Qi(ii) {
-      let {
-        onDismiss: ui
-      } = ii;
-      const Ui = Zi(),
-        Ri = (0, ei.useRef)({
-          run: 0,
-          at: -1 / 0
-        });
-      (0, Gi.g)("skipped"), (0, ei.useEffect)((() => ((0, Ii.C)(Di, {
-        overridesPause: !0
-      }), () => {
-        (0, Ii.y)(Di)
-      })), []);
-      return (0, Pi.jsxs)("div", {
-        className: "DevPhoneTestOverlay",
-        children: [(0, Pi.jsxs)("h1", {
-          className: "DevPhoneTestTitle",
-          children: ["Test on your ", (0, Pi.jsx)("span", {
-            onClick: () => {
-              const ii = performance.now();
-              Ri.current = {
-                run: (0, Si.h)(Ri.current.run, Ri.current.at, ii),
-                at: ii
-              }, Ri.current.run >= Si.b && ((0, vi.e)(), ui())
-            },
-            children: "p"
-          }), "hone"]
-        }), null === Ui && (0, Pi.jsx)("p", {
-          className: "DevPhoneTestBody",
-          children: "Set localDomain in packages/shared/src/localConfigValues.ts to this computer's network address (e.g. 192.168.1.100), or for a build reached through a tunnel, open the link npm run dev:phone-forward prints."
-        }), null !== Ui && void 0 !== Ui && (0, Pi.jsxs)(Pi.Fragment, {
-          children: [(0, Pi.jsx)("p", {
-            className: "DevPhoneTestBody",
-            children: "Scan to open this page."
-          }), (0, Pi.jsx)(Xi, {
-            text: Ui
-          }), (0, Pi.jsx)(li.c, {
-            text: Ui,
-            shareLabel: "Send to phone"
-          })]
-        })]
-      })
-    }
-  },
-  38946: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      encode: () => Ni
-    });
-    var ei = (ii => (ii[ii.Border = -1] = "Border", ii[ii.Data = 0] = "Data", ii[ii.Function = 1] = "Function", ii[ii.Position = 2] = "Position", ii[ii.Timing = 3] = "Timing", ii[ii.Alignment = 4] = "Alignment", ii))(ei || {});
-    const Ri = [1, 0],
-      Wi = [2, 3],
-      mi = [3, 2],
-      li = {
+    var aZ = (ZZ => (ZZ[ZZ.Border = -1] = "Border", ZZ[ZZ.Data = 0] = "Data", ZZ[ZZ.Function = 1] = "Function", ZZ[ZZ.Position = 2] = "Position", ZZ[ZZ.Timing = 3] = "Timing", ZZ[ZZ.Alignment = 4] = "Alignment", ZZ))(aZ || {});
+    const sZ = [1, 0],
+      GZ = [2, 3],
+      pZ = [3, 2],
+      yZ = {
         L: [0, 1],
-        M: Ri,
-        Q: Wi,
-        H: mi
+        M: sZ,
+        Q: GZ,
+        H: pZ
       },
-      Gi = /^\d*$/,
-      Ii = /^[A-Z0-9 $%*+./:-]*$/,
-      vi = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      Si = 1,
-      Pi = 40,
-      Di = [
+      rZ = /^\d*$/,
+      NZ = /^[A-Z0-9 $%*+./:-]*$/,
+      gZ = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
+      IZ = 1,
+      CZ = 40,
+      KZ = [
         [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
         [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
       ],
-      Zi = [
+      vZ = [
         [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
         [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
         [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
         [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
       ];
-    class Xi {
-      constructor(ii, ui, Ui, ei) {
-        if (this.version = ii, this.ecc = ui, ii < Si || ii > Pi) throw new RangeError("Version value out of range");
-        if (ei < -1 || ei > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * ii + 17;
-        const Ri = Array.from({
+    class uZ {
+      constructor(ZZ, fZ, QZ, aZ) {
+        if (this.version = ZZ, this.ecc = fZ, ZZ < IZ || ZZ > CZ) throw new RangeError("Version value out of range");
+        if (aZ < -1 || aZ > 7) throw new RangeError("Mask value out of range");
+        this.size = 4 * ZZ + 17;
+        const sZ = Array.from({
           length: this.size
         }).fill(!1);
-        for (let mi = 0; mi < this.size; mi++) this.modules.push(Ri.slice()), this.types.push(Ri.map((() => 0)));
+        for (let pZ = 0; pZ < this.size; pZ++) this.modules.push(sZ.slice()), this.types.push(sZ.map((() => 0)));
         this.drawFunctionPatterns();
-        const Wi = this.addEccAndInterleave(Ui);
-        if (this.drawCodewords(Wi), -1 === ei) {
-          let ii = 1e9;
-          for (let ui = 0; ui < 8; ui++) {
-            this.applyMask(ui), this.drawFormatBits(ui);
-            const Ui = this.getPenaltyScore();
-            Ui < ii && (ei = ui, ii = Ui), this.applyMask(ui)
+        const GZ = this.addEccAndInterleave(QZ);
+        if (this.drawCodewords(GZ), -1 === aZ) {
+          let ZZ = 1e9;
+          for (let fZ = 0; fZ < 8; fZ++) {
+            this.applyMask(fZ), this.drawFormatBits(fZ);
+            const QZ = this.getPenaltyScore();
+            QZ < ZZ && (aZ = fZ, ZZ = QZ), this.applyMask(fZ)
           }
         }
-        this.mask = ei, this.applyMask(ei), this.drawFormatBits(ei)
+        this.mask = aZ, this.applyMask(aZ), this.drawFormatBits(aZ)
       }
       size;
       mask;
       modules = [];
       types = [];
-      getModule(ii, ui) {
-        return ii >= 0 && ii < this.size && ui >= 0 && ui < this.size && this.modules[ui][ii]
+      getModule(ZZ, fZ) {
+        return ZZ >= 0 && ZZ < this.size && fZ >= 0 && fZ < this.size && this.modules[fZ][ZZ]
       }
       drawFunctionPatterns() {
-        for (let Ui = 0; Ui < this.size; Ui++) this.setFunctionModule(6, Ui, Ui % 2 === 0, ei.Timing), this.setFunctionModule(Ui, 6, Ui % 2 === 0, ei.Timing);
+        for (let QZ = 0; QZ < this.size; QZ++) this.setFunctionModule(6, QZ, QZ % 2 === 0, aZ.Timing), this.setFunctionModule(QZ, 6, QZ % 2 === 0, aZ.Timing);
         this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const ii = this.getAlignmentPatternPositions(),
-          ui = ii.length;
-        for (let Ui = 0; Ui < ui; Ui++)
-          for (let ei = 0; ei < ui; ei++) 0 === Ui && 0 === ei || 0 === Ui && ei === ui - 1 || Ui === ui - 1 && 0 === ei || this.drawAlignmentPattern(ii[Ui], ii[ei]);
+        const ZZ = this.getAlignmentPatternPositions(),
+          fZ = ZZ.length;
+        for (let QZ = 0; QZ < fZ; QZ++)
+          for (let aZ = 0; aZ < fZ; aZ++) 0 === QZ && 0 === aZ || 0 === QZ && aZ === fZ - 1 || QZ === fZ - 1 && 0 === aZ || this.drawAlignmentPattern(ZZ[QZ], ZZ[aZ]);
         this.drawFormatBits(0), this.drawVersion()
       }
-      drawFormatBits(ii) {
-        const ui = this.ecc[1] << 3 | ii;
-        let Ui = ui;
-        for (let Ri = 0; Ri < 10; Ri++) Ui = Ui << 1 ^ 1335 * (Ui >>> 9);
-        const ei = 21522 ^ (ui << 10 | Ui);
-        for (let Ri = 0; Ri <= 5; Ri++) this.setFunctionModule(8, Ri, zi(ei, Ri));
-        this.setFunctionModule(8, 7, zi(ei, 6)), this.setFunctionModule(8, 8, zi(ei, 7)), this.setFunctionModule(7, 8, zi(ei, 8));
-        for (let Ri = 9; Ri < 15; Ri++) this.setFunctionModule(14 - Ri, 8, zi(ei, Ri));
-        for (let Ri = 0; Ri < 8; Ri++) this.setFunctionModule(this.size - 1 - Ri, 8, zi(ei, Ri));
-        for (let Ri = 8; Ri < 15; Ri++) this.setFunctionModule(8, this.size - 15 + Ri, zi(ei, Ri));
+      drawFormatBits(ZZ) {
+        const fZ = this.ecc[1] << 3 | ZZ;
+        let QZ = fZ;
+        for (let sZ = 0; sZ < 10; sZ++) QZ = QZ << 1 ^ 1335 * (QZ >>> 9);
+        const aZ = 21522 ^ (fZ << 10 | QZ);
+        for (let sZ = 0; sZ <= 5; sZ++) this.setFunctionModule(8, sZ, zZ(aZ, sZ));
+        this.setFunctionModule(8, 7, zZ(aZ, 6)), this.setFunctionModule(8, 8, zZ(aZ, 7)), this.setFunctionModule(7, 8, zZ(aZ, 8));
+        for (let sZ = 9; sZ < 15; sZ++) this.setFunctionModule(14 - sZ, 8, zZ(aZ, sZ));
+        for (let sZ = 0; sZ < 8; sZ++) this.setFunctionModule(this.size - 1 - sZ, 8, zZ(aZ, sZ));
+        for (let sZ = 8; sZ < 15; sZ++) this.setFunctionModule(8, this.size - 15 + sZ, zZ(aZ, sZ));
         this.setFunctionModule(8, this.size - 8, !0)
       }
       drawVersion() {
         if (this.version < 7) return;
-        let ii = this.version;
-        for (let Ui = 0; Ui < 12; Ui++) ii = ii << 1 ^ 7973 * (ii >>> 11);
-        const ui = this.version << 12 | ii;
-        for (let Ui = 0; Ui < 18; Ui++) {
-          const ii = zi(ui, Ui),
-            ei = this.size - 11 + Ui % 3,
-            Ri = Math.floor(Ui / 3);
-          this.setFunctionModule(ei, Ri, ii), this.setFunctionModule(Ri, ei, ii)
+        let ZZ = this.version;
+        for (let QZ = 0; QZ < 12; QZ++) ZZ = ZZ << 1 ^ 7973 * (ZZ >>> 11);
+        const fZ = this.version << 12 | ZZ;
+        for (let QZ = 0; QZ < 18; QZ++) {
+          const ZZ = zZ(fZ, QZ),
+            aZ = this.size - 11 + QZ % 3,
+            sZ = Math.floor(QZ / 3);
+          this.setFunctionModule(aZ, sZ, ZZ), this.setFunctionModule(sZ, aZ, ZZ)
         }
       }
-      drawFinderPattern(ii, ui) {
-        for (let Ui = -4; Ui <= 4; Ui++)
-          for (let Ri = -4; Ri <= 4; Ri++) {
-            const Wi = Math.max(Math.abs(Ri), Math.abs(Ui)),
-              mi = ii + Ri,
-              li = ui + Ui;
-            mi >= 0 && mi < this.size && li >= 0 && li < this.size && this.setFunctionModule(mi, li, 2 !== Wi && 4 !== Wi, ei.Position)
+      drawFinderPattern(ZZ, fZ) {
+        for (let QZ = -4; QZ <= 4; QZ++)
+          for (let sZ = -4; sZ <= 4; sZ++) {
+            const GZ = Math.max(Math.abs(sZ), Math.abs(QZ)),
+              pZ = ZZ + sZ,
+              yZ = fZ + QZ;
+            pZ >= 0 && pZ < this.size && yZ >= 0 && yZ < this.size && this.setFunctionModule(pZ, yZ, 2 !== GZ && 4 !== GZ, aZ.Position)
           }
       }
-      drawAlignmentPattern(ii, ui) {
-        for (let Ui = -2; Ui <= 2; Ui++)
-          for (let Ri = -2; Ri <= 2; Ri++) this.setFunctionModule(ii + Ri, ui + Ui, 1 !== Math.max(Math.abs(Ri), Math.abs(Ui)), ei.Alignment)
+      drawAlignmentPattern(ZZ, fZ) {
+        for (let QZ = -2; QZ <= 2; QZ++)
+          for (let sZ = -2; sZ <= 2; sZ++) this.setFunctionModule(ZZ + sZ, fZ + QZ, 1 !== Math.max(Math.abs(sZ), Math.abs(QZ)), aZ.Alignment)
       }
-      setFunctionModule(ii, ui, Ui) {
-        let Ri = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ei.Function;
-        this.modules[ui][ii] = Ui, this.types[ui][ii] = Ri
+      setFunctionModule(ZZ, fZ, QZ) {
+        let sZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : aZ.Function;
+        this.modules[fZ][ZZ] = QZ, this.types[fZ][ZZ] = sZ
       }
-      addEccAndInterleave(ii) {
-        const ui = this.version,
-          Ui = this.ecc;
-        if (ii.length !== Hi(ui, Ui)) throw new RangeError("Invalid argument");
-        const ei = Zi[Ui[0]][ui],
-          Ri = Di[Ui[0]][ui],
-          Wi = Math.floor(Vi(ui) / 8),
-          mi = ei - Wi % ei,
-          li = Math.floor(Wi / ei),
-          Gi = [],
-          Ii = function(ii) {
-            if (ii < 1 || ii > 255) throw new RangeError("Degree out of range");
-            const ui = [];
-            for (let ei = 0; ei < ii - 1; ei++) ui.push(0);
-            ui.push(1);
-            let Ui = 1;
-            for (let ei = 0; ei < ii; ei++) {
-              for (let ii = 0; ii < ui.length; ii++) ui[ii] = fi(ui[ii], Ui), ii + 1 < ui.length && (ui[ii] ^= ui[ii + 1]);
-              Ui = fi(Ui, 2)
+      addEccAndInterleave(ZZ) {
+        const fZ = this.version,
+          QZ = this.ecc;
+        if (ZZ.length !== dZ(fZ, QZ)) throw new RangeError("Invalid argument");
+        const aZ = vZ[QZ[0]][fZ],
+          sZ = KZ[QZ[0]][fZ],
+          GZ = Math.floor(XZ(fZ) / 8),
+          pZ = aZ - GZ % aZ,
+          yZ = Math.floor(GZ / aZ),
+          rZ = [],
+          NZ = function(ZZ) {
+            if (ZZ < 1 || ZZ > 255) throw new RangeError("Degree out of range");
+            const fZ = [];
+            for (let aZ = 0; aZ < ZZ - 1; aZ++) fZ.push(0);
+            fZ.push(1);
+            let QZ = 1;
+            for (let aZ = 0; aZ < ZZ; aZ++) {
+              for (let ZZ = 0; ZZ < fZ.length; ZZ++) fZ[ZZ] = tZ(fZ[ZZ], QZ), ZZ + 1 < fZ.length && (fZ[ZZ] ^= fZ[ZZ + 1]);
+              QZ = tZ(QZ, 2)
             }
-            return ui
-          }(Ri);
-        for (let Si = 0, Pi = 0; Si < ei; Si++) {
-          const ui = ii.slice(Pi, Pi + li - Ri + (Si < mi ? 0 : 1));
-          Pi += ui.length;
-          const Ui = Ei(ui, Ii);
-          Si < mi && ui.push(0), Gi.push(ui.concat(Ui))
+            return fZ
+          }(sZ);
+        for (let IZ = 0, CZ = 0; IZ < aZ; IZ++) {
+          const fZ = ZZ.slice(CZ, CZ + yZ - sZ + (IZ < pZ ? 0 : 1));
+          CZ += fZ.length;
+          const QZ = EZ(fZ, NZ);
+          IZ < pZ && fZ.push(0), rZ.push(fZ.concat(QZ))
         }
-        const vi = [];
-        for (let Si = 0; Si < Gi[0].length; Si++) Gi.forEach(((ii, ui) => {
-          (Si !== li - Ri || ui >= mi) && vi.push(ii[Si])
+        const gZ = [];
+        for (let IZ = 0; IZ < rZ[0].length; IZ++) rZ.forEach(((ZZ, fZ) => {
+          (IZ !== yZ - sZ || fZ >= pZ) && gZ.push(ZZ[IZ])
         }));
-        return vi
+        return gZ
       }
-      drawCodewords(ii) {
-        if (ii.length !== Math.floor(Vi(this.version) / 8)) throw new RangeError("Invalid argument");
-        let ui = 0;
-        for (let Ui = this.size - 1; Ui >= 1; Ui -= 2) {
-          6 === Ui && (Ui = 5);
-          for (let ei = 0; ei < this.size; ei++)
-            for (let Ri = 0; Ri < 2; Ri++) {
-              const Wi = Ui - Ri,
-                mi = 0 === (Ui + 1 & 2) ? this.size - 1 - ei : ei;
-              !this.types[mi][Wi] && ui < 8 * ii.length && (this.modules[mi][Wi] = zi(ii[ui >>> 3], 7 - (7 & ui)), ui++)
+      drawCodewords(ZZ) {
+        if (ZZ.length !== Math.floor(XZ(this.version) / 8)) throw new RangeError("Invalid argument");
+        let fZ = 0;
+        for (let QZ = this.size - 1; QZ >= 1; QZ -= 2) {
+          6 === QZ && (QZ = 5);
+          for (let aZ = 0; aZ < this.size; aZ++)
+            for (let sZ = 0; sZ < 2; sZ++) {
+              const GZ = QZ - sZ,
+                pZ = 0 === (QZ + 1 & 2) ? this.size - 1 - aZ : aZ;
+              !this.types[pZ][GZ] && fZ < 8 * ZZ.length && (this.modules[pZ][GZ] = zZ(ZZ[fZ >>> 3], 7 - (7 & fZ)), fZ++)
             }
         }
       }
-      applyMask(ii) {
-        if (ii < 0 || ii > 7) throw new RangeError("Mask value out of range");
-        for (let ui = 0; ui < this.size; ui++)
-          for (let Ui = 0; Ui < this.size; Ui++) {
-            let ei;
-            switch (ii) {
+      applyMask(ZZ) {
+        if (ZZ < 0 || ZZ > 7) throw new RangeError("Mask value out of range");
+        for (let fZ = 0; fZ < this.size; fZ++)
+          for (let QZ = 0; QZ < this.size; QZ++) {
+            let aZ;
+            switch (ZZ) {
               case 0:
-                ei = (Ui + ui) % 2 === 0;
+                aZ = (QZ + fZ) % 2 === 0;
                 break;
               case 1:
-                ei = ui % 2 === 0;
+                aZ = fZ % 2 === 0;
                 break;
               case 2:
-                ei = Ui % 3 === 0;
+                aZ = QZ % 3 === 0;
                 break;
               case 3:
-                ei = (Ui + ui) % 3 === 0;
+                aZ = (QZ + fZ) % 3 === 0;
                 break;
               case 4:
-                ei = (Math.floor(Ui / 3) + Math.floor(ui / 2)) % 2 === 0;
+                aZ = (Math.floor(QZ / 3) + Math.floor(fZ / 2)) % 2 === 0;
                 break;
               case 5:
-                ei = Ui * ui % 2 + Ui * ui % 3 === 0;
+                aZ = QZ * fZ % 2 + QZ * fZ % 3 === 0;
                 break;
               case 6:
-                ei = (Ui * ui % 2 + Ui * ui % 3) % 2 === 0;
+                aZ = (QZ * fZ % 2 + QZ * fZ % 3) % 2 === 0;
                 break;
               case 7:
-                ei = ((Ui + ui) % 2 + Ui * ui % 3) % 2 === 0;
+                aZ = ((QZ + fZ) % 2 + QZ * fZ % 3) % 2 === 0;
                 break;
               default:
                 throw new Error("Unreachable")
-            }!this.types[ui][Ui] && ei && (this.modules[ui][Ui] = !this.modules[ui][Ui])
+            }!this.types[fZ][QZ] && aZ && (this.modules[fZ][QZ] = !this.modules[fZ][QZ])
           }
       }
       getPenaltyScore() {
-        let ii = 0;
-        for (let ei = 0; ei < this.size; ei++) {
-          let ui = !1,
-            Ui = 0;
-          const Ri = [0, 0, 0, 0, 0, 0, 0];
-          for (let Wi = 0; Wi < this.size; Wi++) this.modules[ei][Wi] === ui ? (Ui++, 5 === Ui ? ii += 3 : Ui > 5 && ii++) : (this.finderPenaltyAddHistory(Ui, Ri), ui || (ii += 40 * this.finderPenaltyCountPatterns(Ri)), ui = this.modules[ei][Wi], Ui = 1);
-          ii += 40 * this.finderPenaltyTerminateAndCount(ui, Ui, Ri)
+        let ZZ = 0;
+        for (let aZ = 0; aZ < this.size; aZ++) {
+          let fZ = !1,
+            QZ = 0;
+          const sZ = [0, 0, 0, 0, 0, 0, 0];
+          for (let GZ = 0; GZ < this.size; GZ++) this.modules[aZ][GZ] === fZ ? (QZ++, 5 === QZ ? ZZ += 3 : QZ > 5 && ZZ++) : (this.finderPenaltyAddHistory(QZ, sZ), fZ || (ZZ += 40 * this.finderPenaltyCountPatterns(sZ)), fZ = this.modules[aZ][GZ], QZ = 1);
+          ZZ += 40 * this.finderPenaltyTerminateAndCount(fZ, QZ, sZ)
         }
-        for (let ei = 0; ei < this.size; ei++) {
-          let ui = !1,
-            Ui = 0;
-          const Ri = [0, 0, 0, 0, 0, 0, 0];
-          for (let Wi = 0; Wi < this.size; Wi++) this.modules[Wi][ei] === ui ? (Ui++, 5 === Ui ? ii += 3 : Ui > 5 && ii++) : (this.finderPenaltyAddHistory(Ui, Ri), ui || (ii += 40 * this.finderPenaltyCountPatterns(Ri)), ui = this.modules[Wi][ei], Ui = 1);
-          ii += 40 * this.finderPenaltyTerminateAndCount(ui, Ui, Ri)
+        for (let aZ = 0; aZ < this.size; aZ++) {
+          let fZ = !1,
+            QZ = 0;
+          const sZ = [0, 0, 0, 0, 0, 0, 0];
+          for (let GZ = 0; GZ < this.size; GZ++) this.modules[GZ][aZ] === fZ ? (QZ++, 5 === QZ ? ZZ += 3 : QZ > 5 && ZZ++) : (this.finderPenaltyAddHistory(QZ, sZ), fZ || (ZZ += 40 * this.finderPenaltyCountPatterns(sZ)), fZ = this.modules[GZ][aZ], QZ = 1);
+          ZZ += 40 * this.finderPenaltyTerminateAndCount(fZ, QZ, sZ)
         }
-        for (let ei = 0; ei < this.size - 1; ei++)
-          for (let ui = 0; ui < this.size - 1; ui++) {
-            const Ui = this.modules[ei][ui];
-            Ui === this.modules[ei][ui + 1] && Ui === this.modules[ei + 1][ui] && Ui === this.modules[ei + 1][ui + 1] && (ii += 3)
+        for (let aZ = 0; aZ < this.size - 1; aZ++)
+          for (let fZ = 0; fZ < this.size - 1; fZ++) {
+            const QZ = this.modules[aZ][fZ];
+            QZ === this.modules[aZ][fZ + 1] && QZ === this.modules[aZ + 1][fZ] && QZ === this.modules[aZ + 1][fZ + 1] && (ZZ += 3)
           }
-        let ui = 0;
-        for (const ei of this.modules) ui = ei.reduce(((ii, ui) => ii + (ui ? 1 : 0)), ui);
-        const Ui = this.size * this.size;
-        return ii += 10 * (Math.ceil(Math.abs(20 * ui - 10 * Ui) / Ui) - 1), ii
+        let fZ = 0;
+        for (const aZ of this.modules) fZ = aZ.reduce(((ZZ, fZ) => ZZ + (fZ ? 1 : 0)), fZ);
+        const QZ = this.size * this.size;
+        return ZZ += 10 * (Math.ceil(Math.abs(20 * fZ - 10 * QZ) / QZ) - 1), ZZ
       }
       getAlignmentPatternPositions() {
         if (1 === this.version) return [];
         {
-          const ii = Math.floor(this.version / 7) + 2,
-            ui = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * ii - 2)),
-            Ui = [6];
-          for (let ei = this.size - 7; Ui.length < ii; ei -= ui) Ui.splice(1, 0, ei);
-          return Ui
+          const ZZ = Math.floor(this.version / 7) + 2,
+            fZ = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * ZZ - 2)),
+            QZ = [6];
+          for (let aZ = this.size - 7; QZ.length < ZZ; aZ -= fZ) QZ.splice(1, 0, aZ);
+          return QZ
         }
       }
-      finderPenaltyCountPatterns(ii) {
-        const ui = ii[1],
-          Ui = ui > 0 && ii[2] === ui && ii[3] === 3 * ui && ii[4] === ui && ii[5] === ui;
-        return (Ui && ii[0] >= 4 * ui && ii[6] >= ui ? 1 : 0) + (Ui && ii[6] >= 4 * ui && ii[0] >= ui ? 1 : 0)
+      finderPenaltyCountPatterns(ZZ) {
+        const fZ = ZZ[1],
+          QZ = fZ > 0 && ZZ[2] === fZ && ZZ[3] === 3 * fZ && ZZ[4] === fZ && ZZ[5] === fZ;
+        return (QZ && ZZ[0] >= 4 * fZ && ZZ[6] >= fZ ? 1 : 0) + (QZ && ZZ[6] >= 4 * fZ && ZZ[0] >= fZ ? 1 : 0)
       }
-      finderPenaltyTerminateAndCount(ii, ui, Ui) {
-        return ii && (this.finderPenaltyAddHistory(ui, Ui), ui = 0), ui += this.size, this.finderPenaltyAddHistory(ui, Ui), this.finderPenaltyCountPatterns(Ui)
+      finderPenaltyTerminateAndCount(ZZ, fZ, QZ) {
+        return ZZ && (this.finderPenaltyAddHistory(fZ, QZ), fZ = 0), fZ += this.size, this.finderPenaltyAddHistory(fZ, QZ), this.finderPenaltyCountPatterns(QZ)
       }
-      finderPenaltyAddHistory(ii, ui) {
-        0 === ui[0] && (ii += this.size), ui.pop(), ui.unshift(ii)
+      finderPenaltyAddHistory(ZZ, fZ) {
+        0 === fZ[0] && (ZZ += this.size), fZ.pop(), fZ.unshift(ZZ)
       }
     }
 
-    function Qi(ii, ui, Ui) {
-      if (ui < 0 || ui > 31 || ii >>> ui !== 0) throw new RangeError("Value out of range");
-      for (let ei = ui - 1; ei >= 0; ei--) Ui.push(ii >>> ei & 1)
+    function qZ(ZZ, fZ, QZ) {
+      if (fZ < 0 || fZ > 31 || ZZ >>> fZ !== 0) throw new RangeError("Value out of range");
+      for (let aZ = fZ - 1; aZ >= 0; aZ--) QZ.push(ZZ >>> aZ & 1)
     }
 
-    function zi(ii, ui) {
-      return 0 !== (ii >>> ui & 1)
+    function zZ(ZZ, fZ) {
+      return 0 !== (ZZ >>> fZ & 1)
     }
-    class Yi {
-      constructor(ii, ui, Ui) {
-        if (this.mode = ii, this.numChars = ui, this.bitData = Ui, ui < 0) throw new RangeError("Invalid argument");
-        this.bitData = Ui.slice()
+    class hZ {
+      constructor(ZZ, fZ, QZ) {
+        if (this.mode = ZZ, this.numChars = fZ, this.bitData = QZ, fZ < 0) throw new RangeError("Invalid argument");
+        this.bitData = QZ.slice()
       }
       getData() {
         return this.bitData.slice()
       }
     }
-    const di = [1, 10, 12, 14],
-      si = [2, 9, 11, 13],
-      Oi = [4, 8, 16, 16];
+    const oZ = [1, 10, 12, 14],
+      nZ = [2, 9, 11, 13],
+      JZ = [4, 8, 16, 16];
 
-    function ti(ii, ui) {
-      return ii[Math.floor((ui + 7) / 17) + 1]
+    function cZ(ZZ, fZ) {
+      return ZZ[Math.floor((fZ + 7) / 17) + 1]
     }
 
-    function Ti(ii) {
-      const ui = [];
-      for (const Ui of ii) Qi(Ui, 8, ui);
-      return new Yi(Oi, ii.length, ui)
+    function bZ(ZZ) {
+      const fZ = [];
+      for (const QZ of ZZ) qZ(QZ, 8, fZ);
+      return new hZ(JZ, ZZ.length, fZ)
     }
 
-    function qi(ii) {
-      if (!ri(ii)) throw new RangeError("String contains non-numeric characters");
-      const ui = [];
-      for (let Ui = 0; Ui < ii.length;) {
-        const ei = Math.min(ii.length - Ui, 3);
-        Qi(Number.parseInt(ii.substring(Ui, Ui + ei), 10), 3 * ei + 1, ui), Ui += ei
+    function AZ(ZZ) {
+      if (!SZ(ZZ)) throw new RangeError("String contains non-numeric characters");
+      const fZ = [];
+      for (let QZ = 0; QZ < ZZ.length;) {
+        const aZ = Math.min(ZZ.length - QZ, 3);
+        qZ(Number.parseInt(ZZ.substring(QZ, QZ + aZ), 10), 3 * aZ + 1, fZ), QZ += aZ
       }
-      return new Yi(di, ii.length, ui)
+      return new hZ(oZ, ZZ.length, fZ)
     }
 
-    function gi(ii) {
-      if (!ki(ii)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const ui = [];
-      let Ui;
-      for (Ui = 0; Ui + 2 <= ii.length; Ui += 2) {
-        let ei = 45 * vi.indexOf(ii.charAt(Ui));
-        ei += vi.indexOf(ii.charAt(Ui + 1)), Qi(ei, 11, ui)
+    function WZ(ZZ) {
+      if (!LZ(ZZ)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
+      const fZ = [];
+      let QZ;
+      for (QZ = 0; QZ + 2 <= ZZ.length; QZ += 2) {
+        let aZ = 45 * gZ.indexOf(ZZ.charAt(QZ));
+        aZ += gZ.indexOf(ZZ.charAt(QZ + 1)), qZ(aZ, 11, fZ)
       }
-      return Ui < ii.length && Qi(vi.indexOf(ii.charAt(Ui)), 6, ui), new Yi(si, ii.length, ui)
+      return QZ < ZZ.length && qZ(gZ.indexOf(ZZ.charAt(QZ)), 6, fZ), new hZ(nZ, ZZ.length, fZ)
     }
 
-    function ri(ii) {
-      return Gi.test(ii)
+    function SZ(ZZ) {
+      return rZ.test(ZZ)
     }
 
-    function ki(ii) {
-      return Ii.test(ii)
+    function LZ(ZZ) {
+      return NZ.test(ZZ)
     }
 
-    function ji(ii, ui) {
-      let Ui = 0;
-      for (const ei of ii) {
-        const ii = ti(ei.mode, ui);
-        if (ei.numChars >= 1 << ii) return Number.POSITIVE_INFINITY;
-        Ui += 4 + ii + ei.bitData.length
+    function eZ(ZZ, fZ) {
+      let QZ = 0;
+      for (const aZ of ZZ) {
+        const ZZ = cZ(aZ.mode, fZ);
+        if (aZ.numChars >= 1 << ZZ) return Number.POSITIVE_INFINITY;
+        QZ += 4 + ZZ + aZ.bitData.length
       }
-      return Ui
+      return QZ
     }
 
-    function ni(ii) {
-      ii = encodeURI(ii);
-      const ui = [];
-      for (let Ui = 0; Ui < ii.length; Ui++) "%" !== ii.charAt(Ui) ? ui.push(ii.charCodeAt(Ui)) : (ui.push(Number.parseInt(ii.substring(Ui + 1, Ui + 3), 16)), Ui += 2);
-      return ui
+    function MZ(ZZ) {
+      ZZ = encodeURI(ZZ);
+      const fZ = [];
+      for (let QZ = 0; QZ < ZZ.length; QZ++) "%" !== ZZ.charAt(QZ) ? fZ.push(ZZ.charCodeAt(QZ)) : (fZ.push(Number.parseInt(ZZ.substring(QZ + 1, QZ + 3), 16)), QZ += 2);
+      return fZ
     }
 
-    function Vi(ii) {
-      if (ii < Si || ii > Pi) throw new RangeError("Version number out of range");
-      let ui = (16 * ii + 128) * ii + 64;
-      if (ii >= 2) {
-        const Ui = Math.floor(ii / 7) + 2;
-        ui -= (25 * Ui - 10) * Ui - 55, ii >= 7 && (ui -= 36)
+    function XZ(ZZ) {
+      if (ZZ < IZ || ZZ > CZ) throw new RangeError("Version number out of range");
+      let fZ = (16 * ZZ + 128) * ZZ + 64;
+      if (ZZ >= 2) {
+        const QZ = Math.floor(ZZ / 7) + 2;
+        fZ -= (25 * QZ - 10) * QZ - 55, ZZ >= 7 && (fZ -= 36)
       }
-      return ui
+      return fZ
     }
 
-    function Hi(ii, ui) {
-      return Math.floor(Vi(ii) / 8) - Di[ui[0]][ii] * Zi[ui[0]][ii]
+    function dZ(ZZ, fZ) {
+      return Math.floor(XZ(ZZ) / 8) - KZ[fZ[0]][ZZ] * vZ[fZ[0]][ZZ]
     }
 
-    function Ei(ii, ui) {
-      const Ui = ui.map((ii => 0));
-      for (const ei of ii) {
-        const ii = ei ^ Ui.shift();
-        Ui.push(0), ui.forEach(((ui, ei) => Ui[ei] ^= fi(ui, ii)))
+    function EZ(ZZ, fZ) {
+      const QZ = fZ.map((ZZ => 0));
+      for (const aZ of ZZ) {
+        const ZZ = aZ ^ QZ.shift();
+        QZ.push(0), fZ.forEach(((fZ, aZ) => QZ[aZ] ^= tZ(fZ, ZZ)))
       }
-      return Ui
+      return QZ
     }
 
-    function fi(ii, ui) {
-      if (ii >>> 8 !== 0 || ui >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let Ui = 0;
-      for (let ei = 7; ei >= 0; ei--) Ui = Ui << 1 ^ 285 * (Ui >>> 7), Ui ^= (ui >>> ei & 1) * ii;
-      return Ui
+    function tZ(ZZ, fZ) {
+      if (ZZ >>> 8 !== 0 || fZ >>> 8 !== 0) throw new RangeError("Byte out of range");
+      let QZ = 0;
+      for (let aZ = 7; aZ >= 0; aZ--) QZ = QZ << 1 ^ 285 * (QZ >>> 7), QZ ^= (fZ >>> aZ & 1) * ZZ;
+      return QZ
     }
 
-    function Ni(ii, ui) {
+    function iZ(ZZ, fZ) {
       const {
-        ecc: Ui = "L",
-        boostEcc: Gi = !1,
-        minVersion: Ii = 1,
-        maxVersion: vi = 40,
-        maskPattern: Di = -1,
-        border: Zi = 1
-      } = ui || {}, zi = "string" === typeof ii ? "" === (Yi = ii) ? [] : ri(Yi) ? [qi(Yi)] : ki(Yi) ? [gi(Yi)] : [Ti(ni(Yi))] : Array.isArray(ii) ? [Ti(ii)] : void 0;
-      var Yi;
-      if (!zi) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof ii);
-      const di = function(ii, ui) {
-          let Ui, ei, li = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            Gi = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            Ii = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            vi = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(Si <= li && li <= Gi && Gi <= Pi) || Ii < -1 || Ii > 7) throw new RangeError("Invalid value");
-          for (Ui = li;; Ui++) {
-            const Ri = 8 * Hi(Ui, ui),
-              Wi = ji(ii, Ui);
-            if (Wi <= Ri) {
-              ei = Wi;
+        ecc: QZ = "L",
+        boostEcc: rZ = !1,
+        minVersion: NZ = 1,
+        maxVersion: gZ = 40,
+        maskPattern: KZ = -1,
+        border: vZ = 1
+      } = fZ || {}, zZ = "string" === typeof ZZ ? "" === (hZ = ZZ) ? [] : SZ(hZ) ? [AZ(hZ)] : LZ(hZ) ? [WZ(hZ)] : [bZ(MZ(hZ))] : Array.isArray(ZZ) ? [bZ(ZZ)] : void 0;
+      var hZ;
+      if (!zZ) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof ZZ);
+      const oZ = function(ZZ, fZ) {
+          let QZ, aZ, yZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            rZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
+            NZ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+            gZ = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+          if (!(IZ <= yZ && yZ <= rZ && rZ <= CZ) || NZ < -1 || NZ > 7) throw new RangeError("Invalid value");
+          for (QZ = yZ;; QZ++) {
+            const sZ = 8 * dZ(QZ, fZ),
+              GZ = eZ(ZZ, QZ);
+            if (GZ <= sZ) {
+              aZ = GZ;
               break
             }
-            if (Ui >= Gi) throw new RangeError("Data too long")
+            if (QZ >= rZ) throw new RangeError("Data too long")
           }
-          for (const Si of [Ri, Wi, mi]) vi && ei <= 8 * Hi(Ui, Si) && (ui = Si);
-          const Di = [];
-          for (const Ri of ii) {
-            Qi(Ri.mode[0], 4, Di), Qi(Ri.numChars, ti(Ri.mode, Ui), Di);
-            for (const ii of Ri.getData()) Di.push(ii)
+          for (const IZ of [sZ, GZ, pZ]) gZ && aZ <= 8 * dZ(QZ, IZ) && (fZ = IZ);
+          const KZ = [];
+          for (const sZ of ZZ) {
+            qZ(sZ.mode[0], 4, KZ), qZ(sZ.numChars, cZ(sZ.mode, QZ), KZ);
+            for (const ZZ of sZ.getData()) KZ.push(ZZ)
           }
-          const Zi = 8 * Hi(Ui, ui);
-          Qi(0, Math.min(4, Zi - Di.length), Di), Qi(0, (8 - Di.length % 8) % 8, Di);
-          for (let Ri = 236; Di.length < Zi; Ri ^= 253) Qi(Ri, 8, Di);
-          const zi = Array.from({
-            length: Math.ceil(Di.length / 8)
+          const vZ = 8 * dZ(QZ, fZ);
+          qZ(0, Math.min(4, vZ - KZ.length), KZ), qZ(0, (8 - KZ.length % 8) % 8, KZ);
+          for (let sZ = 236; KZ.length < vZ; sZ ^= 253) qZ(sZ, 8, KZ);
+          const zZ = Array.from({
+            length: Math.ceil(KZ.length / 8)
           }, (() => 0));
-          return Di.forEach(((ii, ui) => zi[ui >>> 3] |= ii << 7 - (7 & ui))), new Xi(Ui, ui, zi, Ii)
-        }(zi, li[Ui], Ii, vi, Di, Gi),
-        si = function(ii) {
-          let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!ui) return ii;
+          return KZ.forEach(((ZZ, fZ) => zZ[fZ >>> 3] |= ZZ << 7 - (7 & fZ))), new uZ(QZ, fZ, zZ, NZ)
+        }(zZ, yZ[QZ], NZ, gZ, KZ, rZ),
+        nZ = function(ZZ) {
+          let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+          if (!fZ) return ZZ;
           const {
-            size: Ui
-          } = ii, Ri = Ui + 2 * ui;
-          ii.size = Ri, ii.data.forEach((ii => {
-            for (let Ui = 0; Ui < ui; Ui++) ii.unshift(!1), ii.push(!1)
+            size: QZ
+          } = ZZ, sZ = QZ + 2 * fZ;
+          ZZ.size = sZ, ZZ.data.forEach((ZZ => {
+            for (let QZ = 0; QZ < fZ; QZ++) ZZ.unshift(!1), ZZ.push(!1)
           }));
-          for (let ei = 0; ei < ui; ei++) ii.data.unshift(Array.from({
-            length: Ri
-          }, (ii => !1))), ii.data.push(Array.from({
-            length: Ri
-          }, (ii => !1)));
-          const Wi = ei.Border;
-          ii.types.forEach((ii => {
-            for (let Ui = 0; Ui < ui; Ui++) ii.unshift(Wi), ii.push(Wi)
+          for (let aZ = 0; aZ < fZ; aZ++) ZZ.data.unshift(Array.from({
+            length: sZ
+          }, (ZZ => !1))), ZZ.data.push(Array.from({
+            length: sZ
+          }, (ZZ => !1)));
+          const GZ = aZ.Border;
+          ZZ.types.forEach((ZZ => {
+            for (let QZ = 0; QZ < fZ; QZ++) ZZ.unshift(GZ), ZZ.push(GZ)
           }));
-          for (let ei = 0; ei < ui; ei++) ii.types.unshift(Array.from({
-            length: Ri
-          }, (ii => Wi))), ii.types.push(Array.from({
-            length: Ri
-          }, (ii => Wi)));
-          return ii
+          for (let aZ = 0; aZ < fZ; aZ++) ZZ.types.unshift(Array.from({
+            length: sZ
+          }, (ZZ => GZ))), ZZ.types.push(Array.from({
+            length: sZ
+          }, (ZZ => GZ)));
+          return ZZ
         }({
-          version: di.version,
-          maskPattern: di.mask,
-          size: di.size,
-          data: di.modules,
-          types: di.types
-        }, Zi);
-      return ui?.invert && (si.data = si.data.map((ii => ii.map((ii => !ii))))), ui?.onEncoded?.(si), si
+          version: oZ.version,
+          maskPattern: oZ.mask,
+          size: oZ.size,
+          data: oZ.modules,
+          types: oZ.types
+        }, vZ);
+      return fZ?.invert && (nZ.data = nZ.data.map((ZZ => ZZ.map((ZZ => !ZZ))))), fZ?.onEncoded?.(nZ), nZ
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

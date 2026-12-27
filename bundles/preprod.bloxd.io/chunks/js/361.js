@@ -1,11 +1,11 @@
 export const id = 361;
 export const ids = [361];
 export const modules = {
-  54818: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => ei
+  55178: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => aZ
     });
-    const ei = String.raw`interface Map<K, V> {
+    const aZ = String.raw`interface Map<K, V> {
     clear(): void;
     /**
      * @returns true if an element in the Map existed and has been removed, or false if the element does not exist.
@@ -6409,11 +6409,11 @@ interface Math {
     f16round(x: number): number;
 }`
   },
-  54814: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => ei
+  55169: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => aZ
     });
-    const ei = String.raw`import type {
+    const aZ = String.raw`import type {
 	GameApi,
 	Console,
 	EntityId,
@@ -7376,7 +7376,7 @@ declare global {
 	/**
 	 * Called when a player joins your game after some of their purchases of your products were refunded: take back what they bought here. When a store refunds or charges back money paid for SuperGems, Bloxd takes those SuperGems back. If the player has too few left, purchases they made with SuperGems, in your game or others, are refunded to cover them. You aren't paid for a refunded purchase. It's called only while you're in monetisation (joined from Studio's Monetise tab): refunds wait until then.
 	 *
-	 * Players can buy a product more than once, so \`productIds\` has one entry per refunded purchase: a product bought twice and refunded twice is in it twice. It is called after \`onPlayerJoin\` and the player's \`onPlayerMembershipChanged\` calls.
+	 * Players can buy a product more than once, so \`productIds\` has one entry per refunded purchase: a product bought twice and refunded twice is in it twice. It is called shortly after \`onPlayerJoin\` and the player's \`onPlayerMembershipChanged\` calls; other callbacks for the player, a purchase's included, may run first.
 	 *
 	 * Each refund is normally passed once, after this returns without throwing or running out of time. If it throws, runs out of time or isn't defined, or that join's \`onPlayerJoin\` threw or ran out of time, the same refunds come again at the player's next join, or when your code restarts while they're in your game. A refund made while the player is in your game comes at their next join. Rarely, such as when a server restarts just then, the same refund comes twice. Test purchases and memberships are never refunded here.
 	 *
@@ -7473,4 +7473,4 @@ export {}
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

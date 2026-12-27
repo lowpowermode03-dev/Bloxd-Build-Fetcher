@@ -1,462 +1,835 @@
 export const id = 297;
-export const ids = [297];
+export const ids = [294, 297];
 export const modules = {
-  39546: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Ri,
-      g: () => Wi
+  45096: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => uZ,
+      g: () => KZ
     });
-    var ei = Ui(6574);
+    QZ(44987);
+    var aZ = QZ(74),
+      sZ = QZ(1360),
+      GZ = QZ.n(sZ),
+      pZ = QZ(1509),
+      yZ = QZ(1581),
+      rZ = QZ(42560),
+      NZ = QZ(44979),
+      gZ = QZ(42598),
+      IZ = QZ(45099),
+      CZ = QZ(1395);
 
-    function Ri() {
-      if ("undefined" === typeof BroadcastChannel) return null;
-      const ii = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
-      try {
-        const ui = new BroadcastChannel(ei.h);
-        ui.postMessage({
-          stored: ii
-        }), ui.close()
-      } catch {
-        return null
-      }
-      return ii
-    }
-
-    function Wi(ii) {
-      const ui = "object" === typeof ii && null !== ii ? ii.stored : null;
-      return "string" === typeof ui ? ui : null
-    }
-  },
-  39539: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => mi,
-      f: () => Ri,
-      g: () => Wi
-    });
-    var ei = Ui(6574);
-    async function Ri(ii, ui, Ui) {
-      let Ri = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const Wi = mi(await ii.getItem(ei.c, ui));
-      if (null === Wi || Ri()) return null;
-      const li = await ii.getItem(ei.f, ui);
-      return Ri() ? null : (await async function(ii) {
-        await Promise.all([ii.removeItem(ei.c), ii.removeItem(ei.f)])
-      }(ii).catch(Ui), {
-        pack: Wi,
-        source: "string" === typeof li ? li : null
-      })
-    }
-
-    function Wi(ii) {
-      return (0, ei.l)() ? Promise.resolve(null) : Ri(ii, !1, (ii => {
-        console.error("Error removing temporary texture pack: ", ii)
-      }), ei.l)
-    }
-
-    function mi(ii) {
-      if ("object" !== typeof ii || null === ii) return null;
-      const ui = ii.metaData;
-      return "object" !== typeof ui || null === ui || "string" !== typeof ui.id ? null : ii
-    }
-  },
-  55555: (ii, ui, Ui) => {
-    function ei(ii) {
-      return null === ii.gameSource ? "player" : "customGame"
-    }
-    Ui.d(ui, {
-      b: () => Wi,
-      d: () => Xi,
-      f: () => Zi,
-      h: () => ei
-    });
-    const Ri = /^data:[\w.+/-]*;base64,[A-Za-z0-9+/]*={0,2}$/;
-
-    function Wi(ii) {
-      return "" === ii || "string" === typeof ii && Ri.test(ii)
-    }
-
-    function mi(ii) {
-      return "object" === typeof ii && null !== ii && ("earth" === ii.type || Object.entries(ii).every((ii => {
-        let [ui, Ui] = ii;
-        return "type" === ui || Wi(Ui)
-      })))
-    }
-    const li = /(?:src|image|image-set|cross-fade)\(/i,
-      Gi = /url\(\s*(?:"(?<doubleQuoted>[^"]*)"|'(?<singleQuoted>[^']*)'|(?<unquoted>[^"'()\s]*))\s*\)/gi,
-      Ii = /url\(/gi,
-      vi = ["https://bloxd.invalid/", "http://bloxd.invalid/"],
-      Si = new Set([...vi.map((ii => new URL(ii).origin)), "https://fonts.gstatic.com"]),
-      Pi = new Set(["https://i.imgur.com/MEcjBFQ.png"]);
-
-    function Di(ii) {
-      var ui, Ui;
-      if (ii.includes("\\") || li.test(ii)) return !0;
-      const ei = [...ii.matchAll(Gi)];
-      return ei.length !== (null !== (ui = null === (Ui = ii.match(Ii)) || void 0 === Ui ? void 0 : Ui.length) && void 0 !== ui ? ui : 0) || !ei.every((ii => {
-        var ui, Ui, ei;
-        let {
-          groups: Ri
-        } = ii;
-        return function(ii) {
-          try {
-            return vi.every((ui => {
-              const Ui = new URL(ii, ui);
-              return "data:" === Ui.protocol || Si.has(Ui.origin) || Pi.has(Ui.href)
-            }))
-          } catch {
-            return !1
-          }
-        }(null !== (ui = null !== (Ui = null !== (ei = null === Ri || void 0 === Ri ? void 0 : Ri.doubleQuoted) && void 0 !== ei ? ei : null === Ri || void 0 === Ri ? void 0 : Ri.singleQuoted) && void 0 !== Ui ? Ui : null === Ri || void 0 === Ri ? void 0 : Ri.unquoted) && void 0 !== ui ? ui : "")
-      }))
-    }
-
-    function Zi(ii) {
-      var ui, Ui, ei, Ri, li, Gi, Ii;
-      const vi = [...Object.values(null !== (ui = ii.textureOverrides) && void 0 !== ui ? ui : {}), ...Object.values(null !== (Ui = ii.modelOverrides) && void 0 !== Ui ? Ui : {})],
-        Si = [...Object.values(null !== (ei = null === (Ri = ii.customCss) || void 0 === Ri ? void 0 : Ri.fontFaces) && void 0 !== ei ? ei : {}), ...Object.values(null !== (li = null === (Gi = ii.customCss) || void 0 === Gi ? void 0 : Gi.classStyles) && void 0 !== li ? li : {})].flatMap((ii => Object.values(null !== ii && void 0 !== ii ? ii : {})));
-      return !vi.every(Wi) || !Object.values(null !== (Ii = ii.skyBoxes) && void 0 !== Ii ? Ii : {}).every(mi) || Si.some((ii => "string" === typeof ii && Di(ii)))
-    }
-
-    function Xi(ii, ui) {
-      if (null === ii || "player" === ui || !Zi(ii)) return ii;
-      const Ui = {
-        ...ii
-      };
-      return ii.textureOverrides && (Ui.textureOverrides = zi(ii.textureOverrides, Wi, "texture")), ii.modelOverrides && (Ui.modelOverrides = zi(ii.modelOverrides, Wi, "model")), ii.skyBoxes && (Ui.skyBoxes = zi(ii.skyBoxes, mi, "sky")), ii.customCss && (Ui.customCss = function(ii) {
-        const ui = ii => zi(ii, (ii => "string" === typeof ii && !Di(ii)), "CSS"),
-          {
-            fontFaces: Ui,
-            classStyles: ei
-          } = Qi(ii) ? ii : {},
-          Ri = {};
-        for (const [Wi, mi] of Object.entries(Qi(ei) ? ei : {})) Ri[Wi] = ui(mi);
-        return {
-          fontFaces: (Array.isArray(Ui) ? Ui : []).map(ui),
-          classStyles: Ri
-        }
-      }(ii.customCss)), Ui
-    }
-
-    function Qi(ii) {
-      return "object" === typeof ii && null !== ii && !Array.isArray(ii)
-    }
-
-    function zi(ii, ui, Ui) {
-      const ei = Object.entries(Qi(ii) ? ii : {}),
-        Ri = ei.filter((ii => {
-          let [, Ui] = ii;
-          return !ui(Ui)
-        }));
-      if (Ri.length > 0) {
-        const ii = Ri.map((ii => {
-          let [ui] = ii;
-          return ui
-        }));
-        console.warn(`Ignoring a custom game texture pack's ${Ui} files that name another site: ${ii.join(", ")}`)
-      }
-      return Object.fromEntries(ei.filter((ii => {
-        let [, Ui] = ii;
-        return ui(Ui)
-      })))
-    }
-  },
-  55557: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Zi,
-      i: () => di,
-      l: () => Yi
-    });
-    var ei = Ui(162),
-      Ri = Ui(3057),
-      Wi = Ui(6561),
-      mi = Ui(6574),
-      li = Ui(39546),
-      Gi = Ui(39539),
-      Ii = Ui(55555),
-      vi = Ui(44262),
-      Si = Ui(44244),
-      Pi = Ui(8393);
-    const Di = {
-      pack: null,
-      gameSource: null
-    };
-    class Zi {
-      constructor(ii) {
-        this.host = ii, this.ready = void 0, this.state = Di, this.playerPack = null, this.onGamePack = !1, this.confirmGamePack = null, this.skippedKey = null, this.ownAnnouncements = new Set, this.listeners = new Map, this.ownListeners = new Set, this.changes = 0, this.picks = 0, this.playerPicked = !1, this.ownChanges = 0, this.JD = !1, (0, mi.i)(), this.ready = this.readStored()
-      }
-      readyWithin(ii) {
-        return Promise.race([this.ready, new Promise((ui => {
-          setTimeout(ui, ii)
-        }))])
-      }
-      current() {
-        return this.state
-      }
-      playerState() {
-        return {
-          pack: this.playerPack,
-          gameSource: null
-        }
-      }
-      onPlayerPackChange(ii) {
-        return this.ownListeners.add(ii), () => {
-          this.ownListeners.delete(ii)
-        }
-      }
-      isUsingCustomGameTexturePack(ii) {
-        return (0, Si.d)(this.state, ii)
-      }
-      setGamePackConfirm(ii) {
-        this.confirmGamePack = ii
-      }
-      subscribe(ii) {
-        return this.listeners.set(ii, null), this.ready.then((() => {
-          this.deliver(ii)
-        })), () => {
-          this.listeners.delete(ii)
-        }
-      }
-      async setPlayerPack(ii) {
-        const ui = Qi(ii) ? null : ii;
-        this.picks++, this.playerPicked = !0, this.ownChanges++, this.setOwn(ui), this.change({
-          pack: ui,
-          gameSource: null
-        }, !1);
-        const Ui = await this.storePlayerPack(ui);
-        return Ui && this.announce(), Ui
-      }
-      async packForGame(ii, ui, Ui) {
-        let Ri = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !0;
-        await this.readyWithin(Math.max(0, (null !== Ui && void 0 !== Ui ? Ui : performance.now() + vi.e) - performance.now()));
-        const Wi = ++this.picks,
-          mi = () => this.JD || this.picks !== Wi || !Ri(),
-          li = () => {
-            this.JD || this.picks !== Wi || Ri() || this.usePlayerPack()
-          },
-          Gi = (0, ei.j)(ii) ? (0, ei.t)(ii) : null;
-        if (null === Gi) return void this.usePlayerPack();
-        let Si = null,
-          Di = null;
-        const Zi = function(ii) {
-          let ui;
-          const Ui = new Promise(((Ui, ei) => {
-            ui = setTimeout((() => {
-              ei(new Error(`no answer in ${ii} ms`))
-            }), ii)
-          }));
-          return Ui.catch((() => {})), {
-            passed: Ui,
-            clear: () => {
-              clearTimeout(ui)
-            }
-          }
-        }(2e4);
-        try {
-          const ii = await Promise.race([ui.packKey(Gi), Zi.passed]);
-          if (null !== ii && this.onGamePack && this.state.gameSource === ii) return void li();
-          if (null !== ii && ii === this.skippedKey) return void(this.JD || this.picks !== Wi || this.usePlayerPack());
-          Si = null === ii ? null : await Promise.race([Xi(Gi, ii, ui), Zi.passed])
-        } catch (Yi) {
-          const ii = !this.JD && this.picks === Wi && this.holdsOtherGamePack(Gi);
-          this.host.warn(`the texture pack of ${Gi} didn't load: ${ii?"the player's own shows":"the pack in play stays"}`, Yi), ii && this.usePlayerPack(), li(), Di = {
-            error: Yi
-          }
-        } finally {
-          Zi.clear()
-        }
-        if (null !== Di) return void(mi() || this.isUsingCustomGameTexturePack(Gi) || !await this.retryAfterFailure(Gi, Di.error) || mi() || await this.packForGame(ii, ui, void 0, Ri));
-        if (mi()) return void li();
-        null !== Si && (0, Ii.f)(Si.pack) && (this.host.warn(`the texture pack of ${Gi} names files on other sites: the player's own shows`, null), Si = null);
-        const Qi = null !== Si && null !== this.playerPack && (0, Pi.d)(Si.pack, this.playerPack),
-          zi = null === Si || Qi || await this.confirmed(Si.pack, Gi) ? null : Si.key;
-        mi() ? li() : (null !== zi && (this.skippedKey = zi, Si = null), null === Si ? this.usePlayerPack() : (this.onGamePack = !0, this.change({
-          pack: Si.pack,
-          gameSource: Si.key
-        }, !0)))
-      }
-      endGamePack() {
-        this.picks++, this.usePlayerPack()
-      }
-      holdsOtherGamePack(ii) {
-        return this.onGamePack && "" !== this.state.gameSource && !this.isUsingCustomGameTexturePack(ii)
-      }
-      async confirmed(ii, ui) {
-        const Ui = this.confirmGamePack;
-        if (null === Ui) return !0;
-        try {
-          return await Ui(ii, ui)
-        } catch (ei) {
-          return this.host.warn(`the texture pack prompt of ${ui} failed: the pack is skipped`, ei), !1
-        }
-      }
-      async retryAfterFailure(ii, ui) {
-        var Ui;
-        const ei = null === (Ui = this.confirmGamePack) || void 0 === Ui ? void 0 : Ui.failed;
-        if (void 0 === ei) return !1;
-        try {
-          return await ei(ii, ui)
-        } catch (ui) {
-          return this.host.warn(`the texture pack failure prompt of ${ii} failed: the pack is skipped`, ui), !1
-        }
-      }
-      async readPlayerPack() {
-        let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        if (null !== ii && this.ownAnnouncements.delete(ii)) return;
-        await this.ready;
-        const ui = this.ownChanges;
-        let Ui;
-        try {
-          Ui = await this.host.store.getItem(mi.b, !0)
-        } catch (Ri) {
-          return void this.host.warn("the stored texture pack didn't read again: the pack in play stays", Ri)
-        }
-        if (this.JD || this.ownChanges !== ui) return;
-        const ei = zi(Ui);
-        (0, Pi.g)(ei, this.playerPack) || (this.ownChanges++, this.setOwn(ei), this.onGamePack || this.change({
-          pack: ei,
-          gameSource: null
-        }, !1))
-      }
-      joinedWithout() {
-        this.picks++
-      }
-      dispose() {
-        this.JD = !0, this.listeners.clear()
-      }
-      async readStored() {
-        const {
-          store: ii,
-          warn: ui
-        } = this.host;
-        await Promise.all([!1 === this.host.oneShot ? void 0 : (0, Gi.f)(ii, !0, (ii => {
-          ui("the custom game's texture pack wasn't removed from storage", ii)
-        })).then((ii => {
-          this.takeOneShot(ii)
-        }), (ii => {
-          ui("the custom game's texture pack didn't read: the player's own shows", ii)
-        })), ii.getItem(mi.b, !0).then((ii => {
-          this.takeStoredOwn(ii)
-        }), (ii => {
-          ui("the stored texture pack didn't read: the default pack shows", ii), this.takeStoredOwn(null)
-        }))]), this.update()
-      }
-      takeOneShot(ii) {
-        var ui;
-        null === ii || this.JD || this.changes > 0 || this.picks > 0 || ((0, Ii.f)(ii.pack) ? this.host.warn("the custom game's texture pack names files on other sites: the player's own shows", null) : (this.onGamePack = !0, this.state = {
-          pack: ii.pack,
-          gameSource: null !== (ui = ii.source) && void 0 !== ui ? ui : ""
-        }))
-      }
-      takeStoredOwn(ii) {
-        if (this.playerPicked || this.JD) return;
-        if (this.ownChanges++, this.setOwn(zi(ii)), this.onGamePack) return;
-        const ui = {
-          pack: this.playerPack,
-          gameSource: null
-        };
-        0 === this.changes ? this.state = ui : this.change(ui, !1)
-      }
-      async update() {
-        const ii = this.playerPack,
-          ui = null === ii || void 0 === ii ? void 0 : ii.metaData.id;
-        if (!ii || !ui || !this.host.fetchLatest || ui === Ri.c || ui === Ri.m.CUSTOM) return;
-        const Ui = Ri.o[ui];
-        if (void 0 === Ui || ii.metaData.version >= Ui) return;
-        let ei;
-        try {
-          ei = zi(await this.host.fetchLatest(ui))
-        } catch (Wi) {
-          return void this.host.warn(`texture pack ${ui} didn't update to version ${Ui}`, Wi)
-        }
-        null === ei || this.JD || this.playerPack !== ii || (this.ownChanges++, this.setOwn(ei), this.onGamePack || this.change({
-          pack: ei,
-          gameSource: null
-        }, !1), await this.storePlayerPack(ei) && this.announce())
-      }
-      announce() {
-        const ii = (0, li.d)();
-        null !== ii && this.ownAnnouncements.add(ii)
-      }
-      setOwn(ii) {
-        this.playerPack = ii;
-        for (const Ui of [...this.ownListeners]) try {
-          Ui()
-        } catch (ui) {
-          this.host.warn("a texture pack listener threw", ui)
-        }
-      }
-      usePlayerPack() {
-        this.onGamePack && this.change({
-          pack: this.playerPack,
-          gameSource: null
-        }, !1)
-      }
-      async storePlayerPack(ii) {
-        try {
-          return null === ii ? (await this.host.store.removeItem(mi.b), !0) : await this.host.store.setItem(mi.b, ii)
-        } catch (ui) {
-          return this.host.warn("the texture pack wasn't stored: it shows until the page reloads", ui), !1
-        }
-      }
-      change(ii, ui) {
-        if (!this.JD) {
-          this.changes++, this.onGamePack = ui, this.state = ii;
-          for (const ii of [...this.listeners.keys()]) this.deliver(ii)
-        }
-      }
-      deliver(ii) {
-        if (!this.JD && this.listeners.has(ii) && this.listeners.get(ii) !== this.state) {
-          this.listeners.set(ii, this.state);
-          try {
-            ii(this.state)
-          } catch (ui) {
-            this.host.warn("a texture pack listener threw", ui)
-          }
-        }
-      }
-    }
-    async function Xi(ii, ui, Ui) {
-      const ei = (0, Gi.e)(await Ui.fetchPack(ui));
-      if (null !== ei) return {
-        pack: ei,
-        key: ui
-      };
-      const Ri = await Ui.packKey(ii);
-      if (null === Ri) return null;
-      const Wi = (0, Gi.e)(await Ui.fetchPack(Ri));
-      if (null === Wi) throw new Error(`no texture pack at ${Ri}`);
-      return {
-        pack: Wi,
-        key: Ri
-      }
-    }
-
-    function Qi(ii) {
-      return null === ii || ii.metaData.id === Ri.c
-    }
-
-    function zi(ii) {
-      const ui = (0, Gi.e)(ii);
-      return Qi(ui) ? null : ui
-    }
-    async function Yi(ii) {
-      let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Wi.e;
-      if (null === ii.pack) return null;
+    function KZ() {
       const {
-        packAssets: ei
-      } = await Ui.e(62).then((() => Ui(66351)));
-      return ei(ii, ui)
-    }
-
-    function di(ii) {
-      const ui = (0, mi.o)();
-      return null === ui ? () => {} : (ui.onmessage = ui => {
-        ii.readPlayerPack((0, li.g)(ui.data))
-      }, () => {
-        ui.close()
+        t: ZZ
+      } = (0, pZ.J)();
+      return (0, CZ.jsx)("span", {
+        className: "AchievementUnverifiedBadge",
+        title: ZZ("achievements:unverifiedHint"),
+        children: ZZ("achievements:unverified")
       })
     }
-  }
+
+    function vZ(ZZ) {
+      let {
+        snapshot: fZ
+      } = ZZ;
+      const {
+        t: QZ,
+        selectedLanguage: aZ
+      } = (0, pZ.J)(), sZ = aZ.code, yZ = (0, IZ.g)(fZ);
+      return (0, CZ.jsxs)("div", {
+        className: "AchievementCreatorGames",
+        children: [(0, CZ.jsx)("p", {
+          className: "AchievementCreatorGamesNotice",
+          children: 0 === yZ.length ? QZ("achievements:creatorGamesEmpty") : QZ((0, gZ.V)() ? "achievements:creatorGamesNotice" : "achievements:creatorGamesNoticeNoXp")
+        }), yZ.map((ZZ => (0, CZ.jsxs)("section", {
+          className: GZ()("AchievementCreatorGame", {
+            Current: ZZ.current
+          }),
+          children: [(0, CZ.jsxs)("div", {
+            className: "AchievementCreatorGameHeading",
+            children: [(0, CZ.jsx)("span", {
+              className: "AchievementCreatorGameName",
+              children: ZZ.name
+            }), (0, CZ.jsx)(KZ, {}), (0, CZ.jsx)("span", {
+              className: "AchievementCreatorGameCount",
+              children: null === ZZ.total ? QZ("achievements:creatorUnlockedCount", {
+                count: ZZ.unlocked.toLocaleString(sZ)
+              }) : QZ("achievements:unlockedCount", {
+                unlocked: ZZ.unlocked.toLocaleString(sZ),
+                total: ZZ.total.toLocaleString(sZ)
+              })
+            })]
+          }), ZZ.achievements.map((ZZ => (0, CZ.jsx)(qZ, {
+            view: ZZ
+          }, ZZ.key)))]
+        }, ZZ.scope)))]
+      })
+    }
+    const uZ = (0, aZ.memo)((function(ZZ) {
+      let {
+        snapshot: fZ
+      } = ZZ;
+      const {
+        t: QZ
+      } = (0, pZ.J)();
+      return 0 === (0, IZ.g)(fZ).length ? null : (0, CZ.jsxs)("section", {
+        className: "AchievementCreatorGamesSection",
+        children: [(0, CZ.jsx)("h3", {
+          className: "AchievementCreatorGamesSectionTitle",
+          children: QZ("achievements:creatorGames")
+        }), (0, CZ.jsx)(vZ, {
+          snapshot: fZ
+        })]
+      })
+    }));
+
+    function qZ(ZZ) {
+      let {
+        view: fZ
+      } = ZZ;
+      const {
+        t: QZ,
+        selectedLanguage: aZ
+      } = (0, pZ.J)(), sZ = null === fZ.unlockedAt;
+      return (0, CZ.jsxs)(yZ.d, {
+        level: 2,
+        surface: sZ ? "panel" : "card",
+        className: GZ()("AchievementRow", {
+          Locked: sZ
+        }),
+        children: [(0, CZ.jsx)(rZ.d, {
+          className: "AchievementRowIcon",
+          scope: fZ.scope,
+          id: fZ.id,
+          locked: sZ
+        }), (0, CZ.jsxs)("div", {
+          className: "AchievementRowBody",
+          children: [(0, CZ.jsx)("span", {
+            className: "AchievementRowTitle",
+            children: fZ.title
+          }), (0, CZ.jsx)("span", {
+            className: "AchievementRowDescription",
+            children: fZ.description
+          }), (0, CZ.jsxs)("div", {
+            className: "AchievementRowMeta",
+            children: [fZ.progress && (0, CZ.jsx)(NZ.c, {
+              value: fZ.progress.value,
+              target: fZ.progress.target
+            }), null !== fZ.unlockedAt && (0, CZ.jsx)("span", {
+              children: QZ("achievements:unlockedOn", {
+                date: (0, gZ.c)(aZ.code, fZ.unlockedAt)
+              })
+            })]
+          })]
+        })]
+      })
+    }
+  },
+  44994: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => rZ,
+      f: () => yZ
+    });
+    var aZ = QZ(4775),
+      sZ = QZ(1509),
+      GZ = QZ(42598),
+      pZ = QZ(1395);
+
+    function yZ(ZZ) {
+      return `AchievementDifficulty-${ZZ}`
+    }
+
+    function rZ(ZZ) {
+      let {
+        difficulty: fZ,
+        labelShown: QZ = !0
+      } = ZZ;
+      const {
+        t: rZ
+      } = (0, sZ.J)(), NZ = aZ.f.indexOf(fZ) + 1;
+      return (0, pZ.jsxs)("span", {
+        className: `AchievementDifficultyPips ${yZ(fZ)}`,
+        children: [(0, pZ.jsx)("span", {
+          className: "AchievementDifficultyPipRow",
+          "aria-hidden": !0,
+          children: aZ.f.map(((ZZ, fZ) => (0, pZ.jsx)("span", {
+            className: fZ < NZ ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
+          }, ZZ)))
+        }), (0, pZ.jsx)("span", {
+          className: QZ ? "AchievementDifficultyLabel" : "VisuallyHidden",
+          children: (0, GZ.n)(rZ, fZ)
+        })]
+      })
+    }
+  },
+  44979: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => yZ
+    });
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(1509),
+      pZ = QZ(1395);
+
+    function yZ(ZZ) {
+      let {
+        value: fZ,
+        target: QZ,
+        compact: aZ = !1
+      } = ZZ;
+      const {
+        t: yZ,
+        selectedLanguage: rZ
+      } = (0, GZ.J)(), NZ = yZ("achievements:progress", {
+        value: fZ.toLocaleString(rZ.code),
+        target: QZ.toLocaleString(rZ.code)
+      });
+      return (0, pZ.jsxs)("div", {
+        className: sZ()("AchievementProgress", {
+          Compact: aZ
+        }),
+        children: [(0, pZ.jsx)("div", {
+          className: "AchievementProgressBar",
+          role: "progressbar",
+          "aria-valuemin": 0,
+          "aria-valuemax": QZ,
+          "aria-valuenow": fZ,
+          "aria-valuetext": NZ,
+          children: (0, pZ.jsx)("div", {
+            className: "AchievementProgressBarFill",
+            style: {
+              width: `${Math.min(100,100*fZ/QZ)}%`
+            }
+          })
+        }), (0, pZ.jsx)("span", {
+          className: "AchievementProgressLabel",
+          children: NZ
+        })]
+      })
+    }
+  },
+  55086: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      default: () => FZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(481),
+      GZ = QZ(20),
+      pZ = QZ(1364),
+      yZ = QZ(1381),
+      rZ = QZ(44959),
+      NZ = QZ(2158),
+      gZ = QZ(44962);
+
+    function IZ(ZZ) {
+      switch (ZZ.kind) {
+        case "unlock":
+          return [ZZ.event.key];
+        case "moreUnlocks":
+          return ZZ.events.map((ZZ => ZZ.key));
+        case "backfill":
+          return ZZ.backfill.keys;
+        case "claimed":
+          return ZZ.claimed.keys
+      }
+    }
+
+    function CZ(ZZ, fZ) {
+      return "moreUnlocks" === ZZ.kind && "moreUnlocks" === fZ.kind ? {
+        kind: "moreUnlocks",
+        events: [...ZZ.events, ...fZ.events]
+      } : "claimed" === ZZ.kind && "claimed" === fZ.kind ? {
+        kind: "claimed",
+        claimed: (0, gZ.g)(ZZ.claimed, fZ.claimed)
+      } : null
+    }
+    var KZ = QZ(2168),
+      vZ = (QZ(42554), QZ(1360)),
+      uZ = QZ.n(vZ),
+      qZ = QZ(155),
+      zZ = QZ(4768),
+      hZ = QZ(42574),
+      oZ = QZ(4775),
+      nZ = QZ(1509),
+      JZ = QZ(3095),
+      cZ = QZ(3103),
+      bZ = QZ(44955),
+      AZ = QZ(45114),
+      WZ = QZ(45096),
+      SZ = QZ(42560),
+      LZ = QZ(44994),
+      eZ = QZ(42598),
+      MZ = QZ(45099),
+      XZ = QZ(4062),
+      dZ = QZ(1395);
+
+    function EZ(ZZ, fZ) {
+      var QZ;
+      const aZ = null !== (QZ = (0, qZ.e)(fZ.companions, ZZ)) && void 0 !== QZ ? QZ : null,
+        sZ = (0, MZ.d)(fZ, ZZ);
+      if (sZ) {
+        const {
+          scope: fZ,
+          id: QZ,
+          title: GZ,
+          description: pZ,
+          gameName: yZ
+        } = sZ;
+        return {
+          key: ZZ,
+          scope: fZ,
+          id: QZ,
+          title: GZ,
+          description: pZ,
+          difficulty: "easy",
+          claimXp: 0,
+          reward: null,
+          creatorGameName: yZ,
+          companion: aZ
+        }
+      }
+      const GZ = (0, zZ.i)(ZZ),
+        pZ = hZ.e.getDefinition(ZZ);
+      return GZ && pZ ? {
+        key: ZZ,
+        scope: GZ.scope,
+        id: GZ.name,
+        title: pZ.title,
+        description: pZ.description,
+        difficulty: (0, oZ.T)(pZ),
+        claimXp: (0, oZ.ib)(pZ),
+        reward: hZ.e.getReward(ZZ),
+        creatorGameName: null,
+        companion: aZ
+      } : (console.warn(`No achievement ${ZZ} to announce`), null)
+    }
+
+    function tZ(ZZ) {
+      return ZZ.reduce(((ZZ, fZ) => oZ.f.indexOf(fZ.difficulty) > oZ.f.indexOf(ZZ.difficulty) ? fZ : ZZ))
+    }
+
+    function iZ(ZZ) {
+      return ZZ.filter((ZZ => null !== ZZ && "" !== ZZ)).join(" \xb7 ")
+    }
+
+    function HZ(ZZ, fZ, QZ, aZ, sZ, GZ) {
+      const pZ = aZ.length.toLocaleString(fZ);
+      if ("claimed" === QZ.kind) {
+        const sZ = iZ((0, eZ.Q)(ZZ, fZ, QZ.claimed.xp, QZ.claimed.rewards)),
+          GZ = "" === sZ ? null : sZ;
+        return 1 === aZ.length ? {
+          name: aZ[0].title,
+          happened: ZZ("achievements:toastClaimedOne"),
+          gains: GZ,
+          description: null
+        } : {
+          name: ZZ("achievements:toastClaimedMany", {
+            count: pZ
+          }),
+          happened: null,
+          gains: GZ,
+          description: null
+        }
+      }
+      const yZ = function(ZZ, fZ, QZ, aZ) {
+          const sZ = QZ.filter((ZZ => aZ.unclaimed.includes(ZZ.key)));
+          let GZ = 0;
+          for (const NZ of sZ) GZ += NZ.claimXp;
+          const pZ = ZZ => aZ.rewardScopes.includes(ZZ.scope),
+            [yZ] = sZ;
+          if (1 === sZ.length && yZ.reward && !pZ(yZ)) return (0, eZ.L)(ZZ, fZ, GZ, [yZ.reward], yZ.scope);
+          const rZ = (0, gZ.h)(sZ.map((ZZ => pZ(ZZ) ? ZZ.reward : null)));
+          return (0, eZ.L)(ZZ, fZ, GZ, rZ, null)
+        }(ZZ, fZ, aZ, sZ),
+        rZ = GZ && null !== yZ ? ZZ("achievements:toastToClaim", {
+          what: yZ
+        }) : yZ;
+      if ("backfill" === QZ.kind) return {
+        name: (0, eZ.H)(ZZ, fZ, QZ.backfill.scope, QZ.backfill.keys),
+        happened: null,
+        gains: rZ,
+        description: null
+      };
+      if ("unlock" === QZ.kind || 1 === aZ.length) {
+        const [fZ] = aZ;
+        if (null !== fZ.creatorGameName) return {
+          name: fZ.title,
+          happened: (0, dZ.jsxs)(dZ.Fragment, {
+            children: [(0, dZ.jsx)(WZ.g, {}), iZ([ZZ("achievements:toastCreator"), fZ.creatorGameName])]
+          }),
+          gains: null,
+          description: fZ.description
+        };
+        const QZ = null === fZ.companion ? ZZ("achievements:toastUnlocked") : ZZ("achievements:toastUnlockedWith", {
+          name: fZ.companion
+        });
+        return {
+          name: fZ.title,
+          happened: (0, dZ.jsxs)(dZ.Fragment, {
+            children: [(0, dZ.jsx)(LZ.e, {
+              difficulty: fZ.difficulty,
+              labelShown: !1
+            }), QZ]
+          }),
+          gains: rZ,
+          description: `${(0,eZ.z)(ZZ,fZ.scope)} \xb7 ${fZ.description}`
+        }
+      }
+      return {
+        name: ZZ("achievements:toastMoreUnlocked", {
+          count: pZ
+        }),
+        happened: null,
+        gains: rZ,
+        description: null
+      }
+    }
+
+    function PZ(ZZ, fZ) {
+      return "claimed" !== ZZ.kind && IZ(ZZ).some((ZZ => fZ.claimable.includes(ZZ)))
+    }
+
+    function UZ(ZZ) {
+      const fZ = function(ZZ, fZ) {
+        const QZ = IZ(ZZ).flatMap((ZZ => {
+          var QZ;
+          return fZ.claimable.includes(ZZ) && null !== (QZ = EZ(ZZ, fZ)) && void 0 !== QZ ? QZ : []
+        }));
+        return QZ.length > 0 ? tZ(QZ).key : null
+      }(ZZ, rZ.achievementClientState.getSnapshot());
+      null !== fZ && (0, AZ.k)(fZ), pZ.f.openPageOver(sZ.D)
+    }
+    var kZ = QZ(1415),
+      VZ = QZ(1167),
+      DZ = QZ(4753);
+    (0, KZ.h)({
+      View: function(ZZ) {
+        let {
+          toastKey: fZ,
+          card: QZ,
+          showKeys: sZ,
+          hide: GZ
+        } = ZZ;
+        const {
+          t: pZ,
+          selectedLanguage: yZ
+        } = (0, nZ.J)(), rZ = (0, bZ.e)(), gZ = PZ(QZ, rZ);
+        (0, aZ.useEffect)((() => {
+          sZ && gZ && NZ.k.noteActionShown(fZ, cZ.z)
+        }), [fZ, QZ, sZ, gZ]);
+        const CZ = IZ(QZ).flatMap((ZZ => {
+          var fZ;
+          return null !== (fZ = EZ(ZZ, rZ)) && void 0 !== fZ ? fZ : []
+        }));
+        if (0 === CZ.length) return null;
+        const KZ = tZ(CZ),
+          {
+            name: vZ,
+            happened: qZ,
+            gains: zZ,
+            description: hZ
+          } = HZ(pZ, yZ.code, QZ, CZ, rZ, gZ);
+        return (0, dZ.jsxs)(XZ.d, {
+          className: uZ()("NotificationToastNamed AchievementNotificationToast", (0, LZ.f)(KZ.difficulty)),
+          children: [(0, dZ.jsx)("div", {
+            className: "NotificationToastIcon",
+            children: (0, dZ.jsx)(SZ.d, {
+              className: "AchievementNotificationToastIcon",
+              scope: KZ.scope,
+              id: KZ.id,
+              locked: !1
+            })
+          }), (0, dZ.jsxs)("div", {
+            className: "NotificationToastText",
+            title: null !== hZ && void 0 !== hZ ? hZ : void 0,
+            children: [(0, dZ.jsx)("div", {
+              className: "NotificationToastName",
+              children: vZ
+            }), [{
+              line: qZ,
+              phoneHidden: !1
+            }, {
+              line: zZ,
+              phoneHidden: null !== qZ
+            }].map(((ZZ, fZ) => {
+              let {
+                line: QZ,
+                phoneHidden: aZ
+              } = ZZ;
+              return QZ && (0, dZ.jsx)("div", {
+                className: uZ()("NotificationToastStatus", {
+                  AchievementNotificationToastPhoneHidden: aZ
+                }),
+                children: (0, dZ.jsx)("span", {
+                  children: QZ
+                })
+              }, fZ)
+            }))]
+          }), (0, dZ.jsx)(JZ.d, {
+            action: gZ ? {
+              label: pZ("achievements:toastShow"),
+              answersToY: !0,
+              analyticsClick: {
+                id: "achievements.toast_show",
+                value: "click"
+              },
+              onClick: () => {
+                UZ(QZ), GZ()
+              }
+            } : null,
+            showKeys: sZ,
+            hide: GZ
+          })]
+        })
+      },
+      isClaimable: ZZ => PZ(ZZ, rZ.achievementClientState.getSnapshot()),
+      show: UZ
+    });
+    const YZ = 5e3,
+      OZ = new class {
+        constructor(ZZ) {
+          this.options = ZZ, this.pending = [], this.flushTimeout = null, this.waiting = [], this.isHeld = !1, this.vv = [], this.isFeedScheduled = !1
+        }
+        attach(ZZ) {
+          var fZ = this;
+          const QZ = [ZZ.onUnlock((ZZ => {
+              this.push(ZZ)
+            })), ZZ.onBackfill((ZZ => {
+              this.pushBackfill(ZZ)
+            })), ZZ.onClaimed((ZZ => {
+              this.pushClaimed(ZZ)
+            })), ZZ.subscribe((() => {
+              !0 === ZZ.getSnapshot().hidden && this.clear()
+            })), NZ.k.addListener((() => {
+              this.scheduleFeed()
+            }))],
+            aZ = this.vv.splice(0);
+          if (!0 !== ZZ.getSnapshot().hidden)
+            for (const sZ of aZ) this.announceAgain(sZ);
+          return function() {
+            let ZZ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            for (const fZ of QZ) fZ();
+            const aZ = [...fZ.waiting, ...fZ.pending.map((ZZ => ({
+              kind: "unlock",
+              event: ZZ
+            })))];
+            fZ.clear(), fZ.vv = ZZ ? aZ : []
+          }
+        }
+        setHeld(ZZ) {
+          this.isHeld = ZZ, this.feed()
+        }
+        achievementsMenuOpened() {
+          this.pending = [], this.waiting = this.waiting.filter((ZZ => "claimed" === ZZ.kind)), NZ.k.hideAchievements((ZZ => "claimed" !== ZZ.kind))
+        }
+        push(ZZ) {
+          this.pending.push(ZZ), this.flushTimeout ??= setTimeout((() => {
+            this.flushTimeout = null, this.flush()
+          }), 250)
+        }
+        pushBackfill(ZZ) {
+          !this.options.isAchievementsMenuOpen() && ZZ.keys.some(this.options.isAnnounceable) && this.enqueue({
+            kind: "backfill",
+            backfill: ZZ
+          })
+        }
+        pushClaimed(ZZ) {
+          ZZ.keys.some(this.options.isAnnounceable) && this.enqueue({
+            kind: "claimed",
+            claimed: ZZ
+          })
+        }
+        announceAgain(ZZ) {
+          switch (ZZ.kind) {
+            case "unlock":
+              this.push(ZZ.event);
+              break;
+            case "moreUnlocks":
+              for (const fZ of ZZ.events) this.push(fZ);
+              break;
+            case "backfill":
+              this.pushBackfill(ZZ.backfill);
+              break;
+            case "claimed":
+              this.pushClaimed(ZZ.claimed)
+          }
+        }
+        clear() {
+          null !== this.flushTimeout && (clearTimeout(this.flushTimeout), this.flushTimeout = null), this.pending = [], this.waiting = [], NZ.k.hideAchievements((() => !0))
+        }
+        flush() {
+          const ZZ = this.pending.filter((ZZ => {
+            var fZ, QZ, aZ;
+            return this.options.isAnnounceable(ZZ.key) && (null === (fZ = null === (QZ = (aZ = this.options).announcesUnlock) || void 0 === QZ ? void 0 : QZ.call(aZ, ZZ.key)) || void 0 === fZ || fZ)
+          }));
+          if (this.pending = [], !this.options.isAchievementsMenuOpen())
+            for (const fZ of ZZ) {
+              const ZZ = this.getCards(),
+                QZ = ZZ.filter((ZZ => "unlock" === ZZ.kind)).length < 3 && !ZZ.some((ZZ => "moreUnlocks" === ZZ.kind));
+              this.enqueue(QZ ? {
+                kind: "unlock",
+                event: fZ
+              } : {
+                kind: "moreUnlocks",
+                events: [fZ]
+              })
+            }
+        }
+        getCards() {
+          return [...this.getShownCards(), ...this.waiting]
+        }
+        getShownCards() {
+          return NZ.k.getToasts().flatMap((ZZ => "achievement" === ZZ.kind ? [ZZ.card] : []))
+        }
+        enqueue(ZZ) {
+          for (const [fZ, QZ] of this.waiting.entries()) {
+            const aZ = CZ(QZ, ZZ);
+            if (aZ) return void(this.waiting[fZ] = aZ)
+          }
+          this.waiting.push(ZZ), this.feed()
+        }
+        scheduleFeed() {
+          this.isFeedScheduled || (this.isFeedScheduled = !0, queueMicrotask((() => {
+            this.isFeedScheduled = !1, this.feed()
+          })))
+        }
+        feed() {
+          if (!this.isHeld && (this.waiting = this.waiting.filter((ZZ => !!IZ(ZZ).some(this.options.isAnnounceable) && !NZ.k.joinAchievement((fZ => CZ(fZ, ZZ))))), !this.options.isAchievementsMenuOpen()))
+            for (; this.waiting.length > 0 && NZ.k.hasRoomForAchievement() && this.getShownCards().length < this.options.getShownLimit();) {
+              const [ZZ, ...fZ] = this.waiting;
+              this.waiting = fZ, NZ.k.showAchievement("moreUnlocks" === ZZ.kind && 1 === ZZ.events.length ? {
+                kind: "unlock",
+                event: ZZ.events[0]
+              } : ZZ)
+            }
+        }
+      }({
+        isAchievementsMenuOpen: () => (0, yZ.m)(pZ.f.stack(), sZ.D),
+        isAnnounceable: ZZ => null !== EZ(ZZ, rZ.achievementClientState.getSnapshot()),
+        announcesUnlock: DZ.d,
+        getShownLimit: () => GZ.e.get("isTouchScreen") ? 2 : 3
+      });
+
+    function FZ() {
+      const {
+        loadingOverlayVisible: ZZ,
+        menuStack: fZ,
+        deathScreenShown: QZ
+      } = (0, GZ.p)(["loadingOverlayVisible", "menuStack", "deathScreenShown"]), pZ = function(ZZ) {
+        const fZ = (0, VZ.o)(kZ.r) && ZZ,
+          [QZ, sZ] = (0, aZ.useState)(!1);
+        return (0, aZ.useEffect)((() => {
+          if (!fZ) return void sZ(!1);
+          const ZZ = setTimeout((() => {
+            sZ(!0)
+          }), YZ);
+          return () => {
+            clearTimeout(ZZ)
+          }
+        }), [fZ]), fZ && !QZ
+      }(QZ), NZ = (0, yZ.m)(fZ, sZ.D);
+      (0, aZ.useEffect)((() => {
+        OZ.setHeld(ZZ || NZ || pZ)
+      }), [ZZ, NZ, pZ]);
+      const gZ = (0, aZ.useRef)(pZ);
+      return gZ.current = pZ, (0, aZ.useEffect)((() => {
+        const ZZ = OZ.attach(rZ.achievementClientState);
+        return () => {
+          ZZ(gZ.current)
+        }
+      }), []), (0, aZ.useEffect)((() => {
+        NZ && OZ.achievementsMenuOpened()
+      }), [NZ]), null
+    }
+  },
+  44955: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => IZ,
+      e: () => NZ,
+      g: () => KZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(44959);
+
+    function GZ(ZZ) {
+      let {
+        achRarities: fZ
+      } = ZZ;
+      return new Map(Object.entries(fZ).map((ZZ => {
+        let [fZ, {
+          achPercent: QZ,
+          achTier: aZ
+        }] = ZZ;
+        return [fZ, {
+          percent: QZ,
+          tier: aZ
+        }]
+      })))
+    }
+    var pZ = QZ(1957),
+      yZ = QZ(1428),
+      rZ = QZ(20);
+
+    function NZ() {
+      const [ZZ, fZ] = (0, aZ.useState)((() => sZ.achievementClientState.getSnapshot()));
+      return (0, aZ.useEffect)((() => (fZ(sZ.achievementClientState.getSnapshot()), sZ.achievementClientState.subscribe((() => {
+        fZ(sZ.achievementClientState.getSnapshot())
+      })))), []), ZZ
+    }
+    const gZ = new class {
+      constructor(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.fetchRarities = ZZ, this.now = fZ, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
+      }
+      get() {
+        return this.rarities
+      }
+      subscribe(ZZ) {
+        return this.listeners.add(ZZ), () => {
+          this.listeners.delete(ZZ)
+        }
+      }
+      load() {
+        const ZZ = this.now();
+        this.mocked || this.fetching || null !== this.fetchedAtMs && ZZ - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = ZZ, this.fetchRarities().then((ZZ => {
+          this.mocked || this.set(GZ(ZZ))
+        }), (ZZ => {
+          console.error("Failed to load achievement rarities", ZZ)
+        })).finally((() => {
+          this.fetching = !1
+        })))
+      }
+      setMock(ZZ) {
+        this.mocked = !0, this.set(GZ(ZZ))
+      }
+      set(ZZ) {
+        this.rarities = ZZ;
+        for (const fZ of this.listeners) fZ()
+      }
+    }((async () => pZ.c.makeSocialApiRequest("/social/get-achievement-rarity", await yZ.userContextManager.getCurrentUserContext())));
+
+    function IZ() {
+      const [ZZ, fZ] = (0, aZ.useState)((() => gZ.get()));
+      return (0, aZ.useEffect)((() => (gZ.load(), fZ(gZ.get()), gZ.subscribe((() => {
+        fZ(gZ.get())
+      })))), []), ZZ
+    }
+    const CZ = (0, aZ.createContext)(null);
+
+    function KZ() {
+      const ZZ = (0, aZ.useContext)(CZ),
+        {
+          gameState: fZ
+        } = (0, rZ.p)(["gameState"]),
+        {
+          hasRecord: QZ
+        } = NZ();
+      return null !== ZZ && void 0 !== ZZ ? ZZ : "inGame" === fZ && QZ
+    }
+  },
+  45114: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => yZ,
+      i: () => pZ,
+      k: () => GZ
+    });
+    const aZ = 5e3;
+    let sZ = null;
+
+    function GZ(ZZ) {
+      sZ = {
+        key: ZZ,
+        atMs: performance.now()
+      }
+    }
+
+    function pZ() {
+      return sZ && performance.now() - sZ.atMs < aZ ? sZ.key : null
+    }
+
+    function yZ() {
+      sZ = null
+    }
+  },
+  45099: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => pZ,
+      g: () => GZ
+    });
+    var aZ = QZ(4768);
+
+    function sZ(ZZ, fZ) {
+      let QZ = 0;
+      for (const GZ in ZZ.unlocks) {
+        var sZ;
+        (null === (sZ = (0, aZ.i)(GZ)) || void 0 === sZ ? void 0 : sZ.scope) === fZ && QZ++
+      }
+      return QZ
+    }
+
+    function GZ(ZZ) {
+      const {
+        creatorSet: fZ
+      } = ZZ, QZ = [];
+      if (fZ) {
+        const {
+          scope: GZ,
+          name: pZ
+        } = fZ.game, yZ = fZ.achievements.map((fZ => {
+          const QZ = (0, aZ.e)(GZ, fZ.id),
+            sZ = Object.hasOwn(ZZ.unlocks, QZ) ? ZZ.unlocks[QZ] : null,
+            pZ = Object.hasOwn(ZZ.counters, QZ) ? ZZ.counters[QZ] : 0;
+          return {
+            key: QZ,
+            scope: GZ,
+            id: fZ.id,
+            title: fZ.title,
+            description: fZ.description,
+            unlockedAt: sZ,
+            progress: null === sZ && void 0 !== fZ.target ? {
+              value: Math.min(pZ, fZ.target),
+              target: fZ.target
+            } : null
+          }
+        }));
+        QZ.push({
+          scope: GZ,
+          name: pZ,
+          current: !0,
+          unlocked: sZ(ZZ, GZ),
+          total: yZ.length,
+          achievements: [...yZ.filter((ZZ => null !== ZZ.unlockedAt)), ...yZ.filter((ZZ => null === ZZ.unlockedAt))]
+        })
+      }
+      for (const aZ of ZZ.creatorGames) aZ.scope !== (null === fZ || void 0 === fZ ? void 0 : fZ.game.scope) && QZ.push({
+        scope: aZ.scope,
+        name: aZ.name,
+        current: !1,
+        unlocked: sZ(ZZ, aZ.scope),
+        total: null,
+        achievements: []
+      });
+      return QZ
+    }
+
+    function pZ(ZZ, fZ) {
+      const QZ = (0, aZ.i)(fZ);
+      if (!QZ || !(0, aZ.f)(QZ.scope)) return null;
+      const [sZ] = GZ(ZZ), pZ = null !== sZ && void 0 !== sZ && sZ.current && sZ.scope === QZ.scope ? sZ.achievements.find((ZZ => ZZ.key === fZ)) : void 0;
+      return pZ ? {
+        ...pZ,
+        gameName: sZ.name
+      } : null
+    }
+  },
+  39965: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => aZ
+    });
+    const aZ = 10
+  },
+  44987: () => {}
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

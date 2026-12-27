@@ -1,236 +1,236 @@
 export const id = 36;
 export const ids = [36];
 export const modules = {
-  42344: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => li,
-      e: () => Gi
+  42895: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => yZ,
+      g: () => rZ
     });
-    var ei = Ui(80),
-      Ri = Ui(31),
-      Wi = Ui(1928);
-    const mi = "crouchKeyHint";
+    var aZ = QZ(74),
+      sZ = QZ(23),
+      GZ = QZ(1900);
+    const pZ = "crouchKeyHint";
 
-    function li(ii) {
-      Ri.h.dS(mi, ii)
+    function yZ(ZZ) {
+      sZ.l.jI(pZ, ZZ)
     }
 
-    function Gi() {
-      const [ii, ui] = (0, ei.useState)(!1), Ui = (0, ei.useRef)(null);
-      return (0, Wi.h)("crouchKeyHint", (ii => {
-        null !== Ui.current && clearTimeout(Ui.current), ui(ii > 0), Ui.current = ii > 0 ? setTimeout((() => {
-          ui(!1)
-        }), ii) : null
-      })), (0, ei.useEffect)((() => () => {
-        null !== Ui.current && clearTimeout(Ui.current)
-      }), []), ii
+    function rZ() {
+      const [ZZ, fZ] = (0, aZ.useState)(!1), QZ = (0, aZ.useRef)(null);
+      return (0, GZ.i)("crouchKeyHint", (ZZ => {
+        null !== QZ.current && clearTimeout(QZ.current), fZ(ZZ > 0), QZ.current = ZZ > 0 ? setTimeout((() => {
+          fZ(!1)
+        }), ZZ) : null
+      })), (0, aZ.useEffect)((() => () => {
+        null !== QZ.current && clearTimeout(QZ.current)
+      }), []), ZZ
     }
   },
-  65265: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Ii,
-      e: () => ei,
-      f: () => li,
-      j: () => Ri,
-      m: () => mi
+  65992: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => NZ,
+      c: () => aZ,
+      g: () => yZ,
+      h: () => sZ,
+      i: () => pZ
     });
-    const ei = 1.001,
-      Ri = .501,
-      Wi = .025,
-      mi = .75;
-    const li = .08,
-      Gi = 4;
+    const aZ = 1.001,
+      sZ = .501,
+      GZ = .025,
+      pZ = .75;
+    const yZ = .08,
+      rZ = 4;
 
-    function Ii() {
-      const ii = Ri,
-        ui = Wi,
-        Ui = ii - ui / 2,
-        ei = (2 * ii - 2 * ui) / (2 * Gi - 1),
-        mi = [];
-      for (const Ri of [-Ui, Ui])
-        for (const Wi of [-Ui, Ui])
-          for (let Ui = 0; Ui < Gi; Ui++) {
-            const li = -ii + ui + ei * (2 * Ui + .5);
-            mi.push([ei, ui, ui, li, Ri, Wi]), mi.push([ui, ei, ui, Ri, li, Wi]), mi.push([ui, ui, ei, Ri, Wi, li])
+    function NZ() {
+      const ZZ = sZ,
+        fZ = GZ,
+        QZ = ZZ - fZ / 2,
+        aZ = (2 * ZZ - 2 * fZ) / (2 * rZ - 1),
+        pZ = [];
+      for (const sZ of [-QZ, QZ])
+        for (const GZ of [-QZ, QZ])
+          for (let QZ = 0; QZ < rZ; QZ++) {
+            const yZ = -ZZ + fZ + aZ * (2 * QZ + .5);
+            pZ.push([aZ, fZ, fZ, yZ, sZ, GZ]), pZ.push([fZ, aZ, fZ, sZ, yZ, GZ]), pZ.push([fZ, fZ, aZ, sZ, GZ, yZ])
           }
-      for (const Ri of [-Ui, Ui])
-        for (const ii of [-Ui, Ui])
-          for (const ei of [-Ui, Ui]) mi.push([ui, ui, ui, Ri, ii, ei]);
-      return mi
+      for (const sZ of [-QZ, QZ])
+        for (const ZZ of [-QZ, QZ])
+          for (const aZ of [-QZ, QZ]) pZ.push([fZ, fZ, fZ, sZ, ZZ, aZ]);
+      return pZ
     }
   },
-  54722: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Wi,
-      c: () => mi
+  55077: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => GZ,
+      i: () => pZ
     });
-    var ei = Ui(3983);
+    var aZ = QZ(3988);
 
-    function Ri(ii) {
-      return void 0 === ii ? void 0 : [ii[0], ii[1], ii[2]]
+    function sZ(ZZ) {
+      return void 0 === ZZ ? void 0 : [ZZ[0], ZZ[1], ZZ[2]]
     }
 
-    function Wi(ii) {
-      const ui = ii.particles;
+    function GZ(ZZ) {
+      const fZ = ZZ.particles;
       return {
         opts: {
-          texture: ui.texture,
-          capacity: ui.capacity,
-          minLifeTime: ui.minLifeTime,
-          maxLifeTime: ui.maxLifeTime,
-          minSize: ui.minSize,
-          maxSize: ui.maxSize,
-          minEmitPower: ui.minEmitPower,
-          maxEmitPower: ui.maxEmitPower,
-          emitRate: ui.emitRate,
-          gravity: Ri(ui.gravity),
-          dir1: Ri(ui.dir1),
-          dir2: Ri(ui.dir2),
-          colorGradients: ui.colorGradients,
-          blendMode: ui.blendMode
+          texture: fZ.texture,
+          capacity: fZ.capacity,
+          minLifeTime: fZ.minLifeTime,
+          maxLifeTime: fZ.maxLifeTime,
+          minSize: fZ.minSize,
+          maxSize: fZ.maxSize,
+          minEmitPower: fZ.minEmitPower,
+          maxEmitPower: fZ.maxEmitPower,
+          emitRate: fZ.emitRate,
+          gravity: sZ(fZ.gravity),
+          dir1: sZ(fZ.dir1),
+          dir2: sZ(fZ.dir2),
+          colorGradients: fZ.colorGradients,
+          blendMode: fZ.blendMode
         },
-        half: [ui.width / 2, ui.height / 2, ui.depth / 2]
+        half: [fZ.width / 2, fZ.height / 2, fZ.depth / 2]
       }
     }
 
-    function mi(ii, ui) {
-      const Ui = Ui => {
-        switch (ii.blendMode) {
-          case ei.d.OneOne:
-            return [Ui[0] * ui, Ui[1] * ui, Ui[2] * ui, Ui[3]];
-          case ei.d.Multiply:
-            return [255 - (255 - Ui[0]) * ui, 255 - (255 - Ui[1]) * ui, 255 - (255 - Ui[2]) * ui, Ui[3]];
+    function pZ(ZZ, fZ) {
+      const QZ = QZ => {
+        switch (ZZ.blendMode) {
+          case aZ.d.OneOne:
+            return [QZ[0] * fZ, QZ[1] * fZ, QZ[2] * fZ, QZ[3]];
+          case aZ.d.Multiply:
+            return [255 - (255 - QZ[0]) * fZ, 255 - (255 - QZ[1]) * fZ, 255 - (255 - QZ[2]) * fZ, QZ[3]];
           default:
-            return [Ui[0], Ui[1], Ui[2], Ui[3] * ui]
+            return [QZ[0], QZ[1], QZ[2], QZ[3] * fZ]
         }
       };
       return {
-        ...ii,
-        colorGradients: ii.colorGradients.map((ii => ({
-          ...ii,
-          minColor: Ui(ii.minColor),
-          ...ii.maxColor && {
-            maxColor: Ui(ii.maxColor)
+        ...ZZ,
+        colorGradients: ZZ.colorGradients.map((ZZ => ({
+          ...ZZ,
+          minColor: QZ(ZZ.minColor),
+          ...ZZ.maxColor && {
+            maxColor: QZ(ZZ.maxColor)
           }
         })))
       }
     }
   },
-  8190: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => vi,
-      g: () => Si
+  8443: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => gZ,
+      f: () => IZ
     });
-    var ei = Ui(8195),
-      Ri = Ui(22);
-    const Wi = .25,
-      mi = .85,
-      li = .02,
-      Gi = .01;
+    var aZ = QZ(8451),
+      sZ = QZ(20);
+    const GZ = .25,
+      pZ = .85,
+      yZ = .02,
+      rZ = .01;
 
-    function Ii(ii, ui, Ui, ei, Ri, Wi, li) {
+    function NZ(ZZ, fZ, QZ, aZ, sZ, GZ, yZ) {
       const {
-        waveform: Gi,
-        pitchHz: Ii,
-        attackMs: vi,
-        releaseMs: Si,
-        lowpassHz: Pi
-      } = Ui, Di = Ri + ei.durationMs / 1e3, Zi = Ii * 2 ** (ei.semitones / 12), Xi = ii.createOscillator();
-      Xi.type = Gi, Xi.frequency.setValueAtTime(Zi, Ri), Xi.frequency.exponentialRampToValueAtTime(Zi * 2 ** (ei.glideSemitones / 12), Di);
-      const Qi = Ri + Math.min(vi, ei.durationMs) / 1e3,
-        zi = ii.createGain();
-      zi.gain.setValueAtTime(0, Ri), zi.gain.linearRampToValueAtTime(Wi, Qi), zi.gain.linearRampToValueAtTime(Wi * mi, Math.max(Qi, Di - Si / 1e3)), zi.gain.linearRampToValueAtTime(0, Di);
-      const Yi = [Xi];
-      if (null !== Pi) {
-        const ui = ii.createBiquadFilter();
-        ui.type = "lowpass", ui.frequency.value = Pi, Yi.push(ui)
+        waveform: rZ,
+        pitchHz: NZ,
+        attackMs: gZ,
+        releaseMs: IZ,
+        lowpassHz: CZ
+      } = QZ, KZ = sZ + aZ.durationMs / 1e3, vZ = NZ * 2 ** (aZ.semitones / 12), uZ = ZZ.createOscillator();
+      uZ.type = rZ, uZ.frequency.setValueAtTime(vZ, sZ), uZ.frequency.exponentialRampToValueAtTime(vZ * 2 ** (aZ.glideSemitones / 12), KZ);
+      const qZ = sZ + Math.min(gZ, aZ.durationMs) / 1e3,
+        zZ = ZZ.createGain();
+      zZ.gain.setValueAtTime(0, sZ), zZ.gain.linearRampToValueAtTime(GZ, qZ), zZ.gain.linearRampToValueAtTime(GZ * pZ, Math.max(qZ, KZ - IZ / 1e3)), zZ.gain.linearRampToValueAtTime(0, KZ);
+      const hZ = [uZ];
+      if (null !== CZ) {
+        const fZ = ZZ.createBiquadFilter();
+        fZ.type = "lowpass", fZ.frequency.value = CZ, hZ.push(fZ)
       }
-      Yi.push(zi, ui);
-      for (let mi = 1; mi < Yi.length; mi++) Yi[mi - 1].connect(Yi[mi]);
-      return Xi.onended = () => {
-        for (const ii of Yi.slice(0, -1)) ii.disconnect();
-        li()
-      }, Xi.start(Ri), Xi.stop(Di), Xi
+      hZ.push(zZ, fZ);
+      for (let pZ = 1; pZ < hZ.length; pZ++) hZ[pZ - 1].connect(hZ[pZ]);
+      return uZ.onended = () => {
+        for (const ZZ of hZ.slice(0, -1)) ZZ.disconnect();
+        yZ()
+      }, uZ.start(sZ), uZ.stop(KZ), uZ
     }
 
-    function vi(ii, ui, Ui, ei, Ri, mi) {
-      if (0 === ei.length) return mi(), () => {};
-      const vi = Wi * Ui.volume * Ri,
-        Si = ii.createGain();
-      Si.connect(ui);
-      const Pi = ii.currentTime + li,
-        Di = new Set;
-      for (const Wi of ei) {
-        const ui = Ii(ii, Si, Ui, Wi, Pi + Wi.atMs / 1e3, vi * Wi.level, (() => {
-          Di.delete(ui), 0 === Di.size && (Si.disconnect(), mi())
+    function gZ(ZZ, fZ, QZ, aZ, sZ, pZ) {
+      if (0 === aZ.length) return pZ(), () => {};
+      const gZ = GZ * QZ.volume * sZ,
+        IZ = ZZ.createGain();
+      IZ.connect(fZ);
+      const CZ = ZZ.currentTime + yZ,
+        KZ = new Set;
+      for (const GZ of aZ) {
+        const fZ = NZ(ZZ, IZ, QZ, GZ, CZ + GZ.atMs / 1e3, gZ * GZ.level, (() => {
+          KZ.delete(fZ), 0 === KZ.size && (IZ.disconnect(), pZ())
         }));
-        Di.add(ui)
+        KZ.add(fZ)
       }
       return () => {
-        const ui = ii.currentTime;
-        Si.gain.setTargetAtTime(0, ui, Gi);
-        for (const ii of Di) try {
-          ii.stop(ui + 5 * Gi)
+        const fZ = ZZ.currentTime;
+        IZ.gain.setTargetAtTime(0, fZ, rZ);
+        for (const ZZ of KZ) try {
+          ZZ.stop(fZ + 5 * rZ)
         } catch {}
       }
     }
 
-    function Si(ii, ui) {
-      var Ui;
-      const Wi = ei.Howler.ctx,
-        mi = ei.Howler.masterGain;
-      if (!Wi || !mi || !Ri.c.get("soundOnFromAd")) return () => {};
-      const li = ei.Howler;
-      return null === (Ui = li._autoResume) || void 0 === Ui || Ui.call(li), vi(Wi, mi, ii, ui, Ri.c.get("soundVolume"), (() => {
-        var ii;
-        null === (ii = li._autoSuspend) || void 0 === ii || ii.call(li)
+    function IZ(ZZ, fZ) {
+      var QZ;
+      const GZ = aZ.Howler.ctx,
+        pZ = aZ.Howler.masterGain;
+      if (!GZ || !pZ || !sZ.e.get("soundOnFromAd")) return () => {};
+      const yZ = aZ.Howler;
+      return null === (QZ = yZ._autoResume) || void 0 === QZ || QZ.call(yZ), gZ(GZ, pZ, ZZ, fZ, sZ.e.get("soundVolume"), (() => {
+        var ZZ;
+        null === (ZZ = yZ._autoSuspend) || void 0 === ZZ || ZZ.call(yZ)
       }))
     }
   },
-  65243: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      closeClientGame: () => dU,
-      createDefaultClientPlugins: () => YU
+  65971: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      closeClientGame: () => oQ,
+      createDefaultClientPlugins: () => hQ
     });
-    var ei = Ui(171);
+    var aZ = QZ(167);
 
-    function Ri() {
-      let ii;
+    function sZ() {
+      let ZZ;
       return {
-        onCreate(ui) {
-          ii = ui
+        onCreate(fZ) {
+          ZZ = fZ
         },
         altVetoBlocks: ["Iron Chest"],
-        onPlayerAttemptAltAction(ui, Ui, Ri, Wi, mi, li) {
-          var Gi, Ii;
-          if ("Iron Chest" !== ii.getMetaInfo(mi).rootName) return;
-          if (!ii.hasEffect(ui, "Thief")) return;
-          const vi = ii.getBlockData(Ui, Ri, Wi);
-          return ii.getPlayerDbId(ui) !== (null === vi || void 0 === vi || null === (Gi = vi.persisted) || void 0 === Gi || null === (Ii = Gi.shared) || void 0 === Ii ? void 0 : Ii.ownerDbId) ? (ii.sendMessage(ui, [{
+        onPlayerAttemptAltAction(fZ, QZ, sZ, GZ, pZ, yZ) {
+          var rZ, NZ;
+          if ("Iron Chest" !== ZZ.getMetaInfo(pZ).rootName) return;
+          if (!ZZ.hasEffect(fZ, "Thief")) return;
+          const gZ = ZZ.getBlockData(QZ, sZ, GZ);
+          return ZZ.getPlayerDbId(fZ) !== (null === gZ || void 0 === gZ || null === (rZ = gZ.persisted) || void 0 === rZ || null === (NZ = rZ.shared) || void 0 === NZ ? void 0 : NZ.ownerDbId) ? (ZZ.sendMessage(fZ, [{
             str: {
               translationKey: "ironChest:thievesCannotOpen"
             },
             style: {
-              color: ei.v.redUiText
+              color: aZ.t.redUiText
             }
           }]), "preventAction") : void 0
         }
       }
     }
-    var Wi = Ui(3983),
-      mi = Ui(780);
-    const li = 8.4,
-      Gi = 1e-4,
-      Ii = .15,
-      vi = .04,
-      Si = [.12, .04, .12],
-      Pi = 26,
-      Di = {
+    var GZ = QZ(3988),
+      pZ = QZ(764);
+    const yZ = 8.4,
+      rZ = 1e-4,
+      NZ = .15,
+      gZ = .04,
+      IZ = [.12, .04, .12],
+      CZ = 26,
+      KZ = {
         texture: "fishingFishSilhouette",
         mipmaps: !1,
         capacity: 1,
-        minLifeTime: Gi,
-        maxLifeTime: Gi,
+        minLifeTime: rZ,
+        maxLifeTime: rZ,
         minSize: .55,
         maxSize: .55,
         minEmitPower: 0,
@@ -243,9 +243,9 @@ export const modules = {
           timeFraction: 1,
           minColor: [0, 0, 0, 1]
         }],
-        blendMode: Wi.d.Standard
+        blendMode: GZ.d.Standard
       },
-      Zi = {
+      vZ = {
         texture: "bubble",
         mipmaps: !1,
         capacity: 96,
@@ -255,7 +255,7 @@ export const modules = {
         maxSize: .19,
         minEmitPower: .2,
         maxEmitPower: .55,
-        emitRate: Pi,
+        emitRate: CZ,
         gravity: [0, .3, 0],
         dir1: [-.3, .3, -.3],
         dir2: [.3, .7, .3],
@@ -269,161 +269,161 @@ export const modules = {
           timeFraction: 1,
           minColor: [178.5, 229.5, 255, 0]
         }],
-        blendMode: Wi.d.Standard
+        blendMode: GZ.d.Standard
       },
-      Xi = [0, 0, 0],
-      Qi = [0, 0, 0];
+      uZ = [0, 0, 0],
+      qZ = [0, 0, 0];
 
-    function zi(ii) {
-      const ui = new Map;
-      let Ui = null;
+    function zZ(ZZ) {
+      const fZ = new Map;
+      let QZ = null;
 
-      function ei(ii) {
-        var ui, Ui;
-        null === (ui = ii.bubbles) || void 0 === ui || ui.stop(), null === (Ui = ii.fish) || void 0 === Ui || Ui.stop()
+      function aZ(ZZ) {
+        var fZ, QZ;
+        null === (fZ = ZZ.bubbles) || void 0 === fZ || fZ.stop(), null === (QZ = ZZ.fish) || void 0 === QZ || QZ.stop()
       }
 
-      function Ri(Ui) {
-        if (!Ui.readDrawnPosition(ii, Qi)) {
-          for (const ii of ui.values()) {
-            var ei;
-            null === (ei = ii.bubbles) || void 0 === ei || ei.setEmitRate(0)
+      function sZ(QZ) {
+        if (!QZ.readDrawnPosition(ZZ, qZ)) {
+          for (const ZZ of fZ.values()) {
+            var aZ;
+            null === (aZ = ZZ.bubbles) || void 0 === aZ || aZ.setEmitRate(0)
           }
           return
         }
-        const Ri = performance.now();
-        for (const [ii, mi] of ui) {
-          var Wi;
-          if (null === (Wi = mi.bubbles) || void 0 === Wi || Wi.setEmitRate(0), !Ui.readDrawnPosition(ii, Xi)) continue;
-          if (!((Xi[0] - Qi[0]) ** 2 + (Xi[1] - Qi[1]) ** 2 + (Xi[2] - Qi[2]) ** 2 < 900)) continue;
-          const ui = Math.max(0, mi.biteAt - Ri),
-            ei = mi.approachDurationMs > 0 ? Math.min(1, 1 - ui / mi.approachDurationMs) : 1,
-            Gi = (mi.approachDurationMs - ui) / 1e3,
-            zi = mi.phase + .25 * Math.sin(1.7 * Gi + mi.phase),
-            Yi = Math.min(mi.approachDurationMs / 3e3 * 2.8, li) * (1 - ei) * (1 + .15 * Math.sin(2.1 * Gi + mi.phase)),
-            di = Math.min(1, 4 * (1 - ei)),
-            si = (.45 * Math.sin(4.1 * Gi + mi.phase) + .18 * Math.sin(9.7 * Gi + 2 * mi.phase)) * di,
-            Oi = Xi[0] + Math.cos(zi) * Yi - Math.sin(zi) * si,
-            ti = Math.ceil(mi.surfaceY),
-            Ti = Xi[2] + Math.sin(zi) * Yi + Math.cos(zi) * si,
+        const sZ = performance.now();
+        for (const [ZZ, pZ] of fZ) {
+          var GZ;
+          if (null === (GZ = pZ.bubbles) || void 0 === GZ || GZ.setEmitRate(0), !QZ.readDrawnPosition(ZZ, uZ)) continue;
+          if (!((uZ[0] - qZ[0]) ** 2 + (uZ[1] - qZ[1]) ** 2 + (uZ[2] - qZ[2]) ** 2 < 900)) continue;
+          const fZ = Math.max(0, pZ.biteAt - sZ),
+            aZ = pZ.approachDurationMs > 0 ? Math.min(1, 1 - fZ / pZ.approachDurationMs) : 1,
+            rZ = (pZ.approachDurationMs - fZ) / 1e3,
+            zZ = pZ.phase + .25 * Math.sin(1.7 * rZ + pZ.phase),
+            hZ = Math.min(pZ.approachDurationMs / 3e3 * 2.8, yZ) * (1 - aZ) * (1 + .15 * Math.sin(2.1 * rZ + pZ.phase)),
+            oZ = Math.min(1, 4 * (1 - aZ)),
+            nZ = (.45 * Math.sin(4.1 * rZ + pZ.phase) + .18 * Math.sin(9.7 * rZ + 2 * pZ.phase)) * oZ,
+            JZ = uZ[0] + Math.cos(zZ) * hZ - Math.sin(zZ) * nZ,
+            cZ = Math.ceil(pZ.surfaceY),
+            bZ = uZ[2] + Math.sin(zZ) * hZ + Math.cos(zZ) * nZ,
             {
-              fishAt: qi,
-              bubblesAt: gi
-            } = mi;
-          qi[0] = gi[0] = Oi, qi[1] = ti + Ii, gi[1] = ti + vi, qi[2] = gi[2] = Ti, mi.fish ??= Ui.createParticles(Di, {
-            pos: qi
-          }), mi.fish.moveTo(qi), mi.fish.emit(1), mi.bubbles ??= Ui.createParticles(Zi, {
-            pos: gi,
-            half: Si
-          }), mi.bubbles.moveTo(gi), mi.bubbles.setEmitRate(Pi + 32 * (.5 + .5 * Math.sin(9 * Gi + mi.phase)) ** 4 + 13 * ei)
+              fishAt: AZ,
+              bubblesAt: WZ
+            } = pZ;
+          AZ[0] = WZ[0] = JZ, AZ[1] = cZ + NZ, WZ[1] = cZ + gZ, AZ[2] = WZ[2] = bZ, pZ.fish ??= QZ.createParticles(KZ, {
+            pos: AZ
+          }), pZ.fish.moveTo(AZ), pZ.fish.emit(1), pZ.bubbles ??= QZ.createParticles(vZ, {
+            pos: WZ,
+            half: IZ
+          }), pZ.bubbles.moveTo(WZ), pZ.bubbles.setEmitRate(CZ + 32 * (.5 + .5 * Math.sin(9 * rZ + pZ.phase)) ** 4 + 13 * aZ)
         }
       }
       return {
-        onCreate(ii) {
-          Ui = ii
+        onCreate(ZZ) {
+          QZ = ZZ
         },
         onAfterRender() {
-          Ui && Ri(Ui)
+          QZ && sZ(QZ)
         },
         onClose() {
-          for (const ii of ui.values()) ei(ii);
-          ui.clear(), Ui = null
+          for (const ZZ of fZ.values()) aZ(ZZ);
+          fZ.clear(), QZ = null
         },
-        onReceivedMessageFromServer(ii, Ui) {
-          if (ii !== mi.C) return;
+        onReceivedMessageFromServer(ZZ, QZ) {
+          if (ZZ !== pZ.w) return;
           const {
-            hookId: Ri,
-            waiting: Wi
-          } = Ui;
-          if (Wi) ui.has(Ri) || ui.set(Ri, {
+            hookId: sZ,
+            waiting: GZ
+          } = QZ;
+          if (GZ) fZ.has(sZ) || fZ.set(sZ, {
             bubbles: null,
             fish: null,
             fishAt: [0, 0, 0],
             bubblesAt: [0, 0, 0],
-            biteAt: performance.now() + Wi.remainingMs,
-            approachDurationMs: Wi.durationMs,
-            surfaceY: Wi.surfaceY,
+            biteAt: performance.now() + GZ.remainingMs,
+            approachDurationMs: GZ.durationMs,
+            surfaceY: GZ.surfaceY,
             phase: Math.random() * Math.PI * 2
           });
           else {
-            const ii = ui.get(Ri);
-            ii && ei(ii), ui.delete(Ri)
+            const ZZ = fZ.get(sZ);
+            ZZ && aZ(ZZ), fZ.delete(sZ)
           }
         }
       }
     }
-    var Yi = Ui(8190),
-      di = Ui(8176);
+    var hZ = QZ(8443),
+      oZ = QZ(8425);
 
-    function si(ii) {
-      let ui, Ui = null,
-        ei = null;
-      const Ri = () => {
-        var ii;
-        null === (ii = ei) || void 0 === ii || ii(), ei = null
+    function nZ(ZZ) {
+      let fZ, QZ = null,
+        aZ = null;
+      const sZ = () => {
+        var ZZ;
+        null === (ZZ = aZ) || void 0 === ZZ || ZZ(), aZ = null
       };
       return {
-        onCreate(ei) {
-          ui = ei, Ui = ui.getClientOption(ii, "dialogue")
+        onCreate(aZ) {
+          fZ = aZ, QZ = fZ.getClientOption(ZZ, "dialogue")
         },
         onAfterRender() {
-          if (!ui) return;
-          const Wi = ui.getClientOption(ii, "dialogue");
-          if (Wi === Ui) return;
-          if (Ui = Wi, Ri(), !Wi || !1 === Wi.animateIn) return;
+          if (!fZ) return;
+          const GZ = fZ.getClientOption(ZZ, "dialogue");
+          if (GZ === QZ) return;
+          if (QZ = GZ, sZ(), !GZ || !1 === GZ.animateIn) return;
           const {
-            plan: mi,
-            synth: li
-          } = (0, di.c)(Wi);
-          li && (ei = (0, Yi.g)(li, mi.blips))
+            plan: pZ,
+            synth: yZ
+          } = (0, oZ.h)(GZ);
+          yZ && (aZ = (0, hZ.f)(yZ, pZ.blips))
         },
-        onClose: Ri
+        onClose: sZ
       }
     }
-    var Oi = Ui(10123),
-      ti = Ui(65245);
-    const Ti = [
+    var JZ = QZ(10367),
+      cZ = QZ(65973);
+    const bZ = [
         [-.3125, -.25],
         [.3125, -.25],
         [.3125, .25],
         [-.3125, .25]
       ],
-      qi = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
-      gi = [0, 1, 2, 0, 2, 3];
+      AZ = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
+      WZ = [0, 1, 2, 0, 2, 3];
 
-    function ri(ii, ui, Ui) {
-      var ei;
-      let [Ri, Wi, mi] = ui;
-      if (ii.hasPackModel("Furnace")) return null;
-      const li = ((null !== (ei = ii.getMetaInfo(Ui).rot) && void 0 !== ei ? ei : 1) - 1) * Math.PI / 2,
-        Gi = Math.PI + li,
-        Ii = Math.cos(Gi),
-        vi = Math.sin(Gi),
-        Si = [];
-      for (const [Zi, Xi] of Ti) Si.push(Zi * Ii, Xi, -Zi * vi);
-      const Pi = {
-          positions: Si,
-          indices: gi,
-          uvs: qi
+    function SZ(ZZ, fZ, QZ) {
+      var aZ;
+      let [sZ, GZ, pZ] = fZ;
+      if (ZZ.hasPackModel("Furnace")) return null;
+      const yZ = ((null !== (aZ = ZZ.getMetaInfo(QZ).rot) && void 0 !== aZ ? aZ : 1) - 1) * Math.PI / 2,
+        rZ = Math.PI + yZ,
+        NZ = Math.cos(rZ),
+        gZ = Math.sin(rZ),
+        IZ = [];
+      for (const [vZ, uZ] of bZ) IZ.push(vZ * NZ, uZ, -vZ * gZ);
+      const CZ = {
+          positions: IZ,
+          indices: WZ,
+          uvs: AZ
         },
-        Di = [Ri + .5 + .51 * Math.sin(li), Wi + .375, mi + .5 + .51 * Math.cos(li)];
-      return ii.createGameMesh(Pi, {
+        KZ = [sZ + .5 + .51 * Math.sin(yZ), GZ + .375, pZ + .5 + .51 * Math.cos(yZ)];
+      return ZZ.createGameMesh(CZ, {
         kind: "furnaceFire"
-      }, Di)
+      }, KZ)
     }
 
-    function ki(ii) {
-      return Math.floor(ii / 200) % 3
+    function LZ(ZZ) {
+      return Math.floor(ZZ / 200) % 3
     }
 
-    function ji(ii, ui, Ui) {
-      ii.setGameMesh(ui, {
-        uvOffset: [0, Ui / 3]
+    function eZ(ZZ, fZ, QZ) {
+      ZZ.setGameMesh(fZ, {
+        uvOffset: [0, QZ / 3]
       })
     }
-    const ni = [.12, .025, .12],
-      Vi = Oi.b,
-      Hi = [{
+    const MZ = [.12, .025, .12],
+      XZ = JZ.d,
+      dZ = [{
         style: {
           colours: [
             [176, 176, 182],
@@ -436,7 +436,7 @@ export const modules = {
           lift: .12,
           spread: .12,
           count: 6,
-          blendMode: Wi.d.Standard,
+          blendMode: GZ.d.Standard,
           soft: !0
         },
         perSecond: 7
@@ -453,125 +453,125 @@ export const modules = {
           lift: -.6,
           spread: .35,
           count: 10,
-          blendMode: Wi.d.Add,
+          blendMode: GZ.d.Add,
           soft: !1
         },
         perSecond: 6
       }];
 
-    function Ei(ii, ui) {
-      var Ui;
-      const ei = ii.getMetaInfo(ui);
-      return "Furnace" === ei.rootName ? null !== (Ui = ei.rot) && void 0 !== Ui ? Ui : 1 : null
+    function EZ(ZZ, fZ) {
+      var QZ;
+      const aZ = ZZ.getMetaInfo(fZ);
+      return "Furnace" === aZ.rootName ? null !== (QZ = aZ.rot) && void 0 !== QZ ? QZ : 1 : null
     }
-    class fi {
+    class tZ {
       constructor() {
         this.puffers = null, this.smokes = [], this.renderFrame = 0, this.shownFireFrame = -1, this.centre = [0, 0, 0]
       }
-      start(ii, ui) {
-        const Ui = ii.getBlockId(ui[0], ui[1], ui[2]),
-          ei = Ei(ii, Ui);
-        if (null === ei) return;
-        const Ri = performance.now();
-        let Wi = this.smokes.find((ii => ii.pos[0] === ui[0] && ii.pos[1] === ui[1] && ii.pos[2] === ui[2] && ii.rot === ei));
-        if (Wi || (Wi = {
-            pos: [ui[0], ui[1], ui[2]],
-            rot: ei,
-            endMs: Ri,
+      start(ZZ, fZ) {
+        const QZ = ZZ.getBlockId(fZ[0], fZ[1], fZ[2]),
+          aZ = EZ(ZZ, QZ);
+        if (null === aZ) return;
+        const sZ = performance.now();
+        let GZ = this.smokes.find((ZZ => ZZ.pos[0] === fZ[0] && ZZ.pos[1] === fZ[1] && ZZ.pos[2] === fZ[2] && ZZ.rot === aZ));
+        if (GZ || (GZ = {
+            pos: [fZ[0], fZ[1], fZ[2]],
+            rot: aZ,
+            endMs: sZ,
             lastBurstMs: -1 / 0,
-            pending: new Array(Hi.length).fill(0),
-            fire: ri(ii, ui, Ui)
-          }, this.smokes.push(Wi), null !== Wi.fire && (ji(ii, Wi.fire, ki(Ri)), this.shownFireFrame = -1)), Wi.endMs = Ri + Vi, this.smokes.length > 4) {
-          const ui = this.smokes.reduce(((ii, ui) => ui.endMs < ii.endMs ? ui : ii));
-          Ni(ii, ui), this.smokes.splice(this.smokes.indexOf(ui), 1)
+            pending: new Array(dZ.length).fill(0),
+            fire: SZ(ZZ, fZ, QZ)
+          }, this.smokes.push(GZ), null !== GZ.fire && (eZ(ZZ, GZ.fire, LZ(sZ)), this.shownFireFrame = -1)), GZ.endMs = sZ + XZ, this.smokes.length > 4) {
+          const fZ = this.smokes.reduce(((ZZ, fZ) => fZ.endMs < ZZ.endMs ? fZ : ZZ));
+          iZ(ZZ, fZ), this.smokes.splice(this.smokes.indexOf(fZ), 1)
         }
-        Ri - Wi.lastBurstMs >= 300 && (Wi.lastBurstMs = Ri, Hi.forEach(((ii, ui) => {
-          Wi.pending[ui] += ii.style.count
+        sZ - GZ.lastBurstMs >= 300 && (GZ.lastBurstMs = sZ, dZ.forEach(((ZZ, fZ) => {
+          GZ.pending[fZ] += ZZ.style.count
         })))
       }
-      onAfterRender(ii, ui) {
+      onAfterRender(ZZ, fZ) {
         if (0 === this.smokes.length) return;
         this.renderFrame++;
-        const Ui = performance.now();
-        this.smokes = this.smokes.filter((ui => {
-          const [ei, Ri, Wi] = ui.pos, mi = Ui < ui.endMs && Ei(ii, ii.getBlockId(ei, Ri, Wi)) === ui.rot;
-          return mi || Ni(ii, ui), mi
+        const QZ = performance.now();
+        this.smokes = this.smokes.filter((fZ => {
+          const [aZ, sZ, GZ] = fZ.pos, pZ = QZ < fZ.endMs && EZ(ZZ, ZZ.getBlockId(aZ, sZ, GZ)) === fZ.rot;
+          return pZ || iZ(ZZ, fZ), pZ
         }));
-        const ei = ki(Ui);
-        if (ei !== this.shownFireFrame) {
-          this.shownFireFrame = ei;
-          for (const ui of this.smokes) null !== ui.fire && ji(ii, ui.fire, ei)
+        const aZ = LZ(QZ);
+        if (aZ !== this.shownFireFrame) {
+          this.shownFireFrame = aZ;
+          for (const fZ of this.smokes) null !== fZ.fire && eZ(ZZ, fZ.fire, aZ)
         }
-        if (!ii.particlesEnabled()) {
-          for (const ii of this.smokes) ii.pending.fill(0);
+        if (!ZZ.particlesEnabled()) {
+          for (const ZZ of this.smokes) ZZ.pending.fill(0);
           return
         }
-        const Ri = Math.min(ui, 250) / 1e3;
-        for (const Wi of this.smokes) {
-          const [ui, ei, mi] = Wi.pos;
-          if (0 !== ii.getBlockId(ui, ei + 1, mi)) {
-            Wi.pending.fill(0);
+        const sZ = Math.min(fZ, 250) / 1e3;
+        for (const GZ of this.smokes) {
+          const [fZ, aZ, pZ] = GZ.pos;
+          if (0 !== ZZ.getBlockId(fZ, aZ + 1, pZ)) {
+            GZ.pending.fill(0);
             continue
           }
-          const li = (Wi.endMs - Ui) / Vi,
-            Gi = this.centre;
-          Gi[0] = ui + .5, Gi[1] = ei + 1.275, Gi[2] = mi + .5, Hi.forEach(((ui, Ui) => {
-            Wi.pending[Ui] += ui.perSecond * li * Ri;
-            const ei = Math.floor(Wi.pending[Ui]);
-            ei > 0 && this.emit(ii, Ui, Gi, ei) && (Wi.pending[Ui] -= ei)
+          const yZ = (GZ.endMs - QZ) / XZ,
+            rZ = this.centre;
+          rZ[0] = fZ + .5, rZ[1] = aZ + 1.275, rZ[2] = pZ + .5, dZ.forEach(((fZ, QZ) => {
+            GZ.pending[QZ] += fZ.perSecond * yZ * sZ;
+            const aZ = Math.floor(GZ.pending[QZ]);
+            aZ > 0 && this.emit(ZZ, QZ, rZ, aZ) && (GZ.pending[QZ] -= aZ)
           }))
         }
       }
-      dispose(ii) {
-        for (const Ui of this.smokes) Ni(ii, Ui);
+      dispose(ZZ) {
+        for (const QZ of this.smokes) iZ(ZZ, QZ);
         this.smokes = [];
-        for (const Ui of null !== (ui = this.puffers) && void 0 !== ui ? ui : []) {
-          var ui;
-          Ui.dispose()
+        for (const QZ of null !== (fZ = this.puffers) && void 0 !== fZ ? fZ : []) {
+          var fZ;
+          QZ.dispose()
         }
         this.puffers = null
       }
-      emit(ii, ui, Ui, ei) {
-        return this.puffers ??= Hi.map((ii => {
+      emit(ZZ, fZ, QZ, aZ) {
+        return this.puffers ??= dZ.map((ZZ => {
           let {
-            style: ui,
-            perSecond: Ui
-          } = ii;
-          const ei = (ui.count / .3 + Ui) * ui.life[1];
-          return new ti.e(ui, Math.ceil(4 * ei), ni)
-        })), this.puffers[ui].emit(ii, Ui, this.renderFrame, ei)
+            style: fZ,
+            perSecond: QZ
+          } = ZZ;
+          const aZ = (fZ.count / .3 + QZ) * fZ.life[1];
+          return new cZ.i(fZ, Math.ceil(4 * aZ), MZ)
+        })), this.puffers[fZ].emit(ZZ, QZ, this.renderFrame, aZ)
       }
     }
 
-    function Ni(ii, ui) {
-      null !== ui.fire && (ii.disposeGameMesh(ui.fire), ui.fire = null)
+    function iZ(ZZ, fZ) {
+      null !== fZ.fire && (ZZ.disposeGameMesh(fZ.fire), fZ.fire = null)
     }
 
-    function yi() {
-      let ii;
-      const ui = new fi;
+    function HZ() {
+      let ZZ;
+      const fZ = new tZ;
       return {
-        onCreate(ui) {
-          ii = ui
+        onCreate(fZ) {
+          ZZ = fZ
         },
-        onReceivedMessageFromServer(Ui, ei) {
-          Ui === mi.D && ui.start(ii, ei)
+        onReceivedMessageFromServer(QZ, aZ) {
+          QZ === pZ.A && fZ.start(ZZ, aZ)
         },
-        onAfterRender(Ui) {
-          ui.onAfterRender(ii, Ui)
+        onAfterRender(QZ) {
+          fZ.onAfterRender(ZZ, QZ)
         },
         onClose() {
-          ui.dispose(ii)
+          fZ.dispose(ZZ)
         }
       }
     }
-    var Ki = Ui(914),
-      ci = Ui(54330),
-      oi = Ui(39371),
-      Fi = Ui(159),
-      xi = Ui(3307),
-      ai = Ui(4793);
-    const Ai = {
+    var PZ = QZ(913),
+      UZ = QZ(54703),
+      kZ = QZ(39872),
+      VZ = QZ(155),
+      DZ = QZ(3348),
+      YZ = QZ(4836);
+    const OZ = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -695,136 +695,136 @@ export const modules = {
           head_21_4: 131
         }
       },
-      Mi = ["hat", "head"];
-    class bi {
+      FZ = ["hat", "head"];
+    class TZ {
       constructor() {
-        let ii = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = ii, this.pose = {
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = ZZ, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.jH = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.DH = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(ii) {
-        var ui;
+      step(ZZ) {
+        var fZ;
         const {
-          feet: Ui,
-          heading: ei,
-          tuning: Ri
-        } = ii, Wi = Math.min(Math.max(ii.dt, 0), .1), {
-          pose: mi,
-          jH: li,
-          target: Gi
+          feet: QZ,
+          heading: aZ,
+          tuning: sZ
+        } = ZZ, GZ = Math.min(Math.max(ZZ.dt, 0), .1), {
+          pose: pZ,
+          DH: yZ,
+          target: rZ
         } = this;
-        if (this.started && Wi > 0) {
-          const ii = Math.hypot(Ui[0] - this.lastFeet[0], Ui[1] - this.lastFeet[1], Ui[2] - this.lastFeet[2]);
-          this.speed += (ii / Wi - this.speed) * Math.min(Wi / .15, 1)
+        if (this.started && GZ > 0) {
+          const ZZ = Math.hypot(QZ[0] - this.lastFeet[0], QZ[1] - this.lastFeet[1], QZ[2] - this.lastFeet[2]);
+          this.speed += (ZZ / GZ - this.speed) * Math.min(GZ / .15, 1)
         }
-        this.lastFeet[0] = Ui[0], this.lastFeet[1] = Ui[1], this.lastFeet[2] = Ui[2];
-        const Ii = this.speed > .3;
-        this.stillS = Ii ? 0 : this.stillS + Wi;
-        const vi = this.stillS >= .6 && !this.tricking(Ri) ? "perched" : "flying";
-        "flying" === vi && "perched" === mi.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += Wi, this.stepTrick(Ri, "flying" === vi && Ii && this.sinceTakeOffS >= .4, Wi), mi.mode = vi, mi.moving = Ii;
-        const Si = Math.sin(ei),
-          Pi = Math.cos(ei);
-        "perched" === vi ? (Bi(Gi, Ui, Ri.perchOffset, Si, Pi), Gi[1] += ii.headTopY - Ui[1]) : (Bi(Gi, Ui, Ri.followOffset, Si, Pi), Gi[1] += function(ii, ui) {
-          return ii.bobAmplitude * Math.sin(2 * Math.PI * ii.bobHz * ui)
-        }(Ri, ii.timeS));
+        this.lastFeet[0] = QZ[0], this.lastFeet[1] = QZ[1], this.lastFeet[2] = QZ[2];
+        const NZ = this.speed > .3;
+        this.stillS = NZ ? 0 : this.stillS + GZ;
+        const gZ = this.stillS >= .6 && !this.tricking(sZ) ? "perched" : "flying";
+        "flying" === gZ && "perched" === pZ.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += GZ, this.stepTrick(sZ, "flying" === gZ && NZ && this.sinceTakeOffS >= .4, GZ), pZ.mode = gZ, pZ.moving = NZ;
+        const IZ = Math.sin(aZ),
+          CZ = Math.cos(aZ);
+        "perched" === gZ ? (lZ(rZ, QZ, sZ.perchOffset, IZ, CZ), rZ[1] += ZZ.headTopY - QZ[1]) : (lZ(rZ, QZ, sZ.followOffset, IZ, CZ), rZ[1] += function(ZZ, fZ) {
+          return ZZ.bobAmplitude * Math.sin(2 * Math.PI * ZZ.bobHz * fZ)
+        }(sZ, ZZ.timeS));
         const {
-          pos: Di
-        } = mi, Zi = Math.hypot(Gi[0] - Di[0], Gi[1] - Di[1], Gi[2] - Di[2]);
-        if (!this.started || Zi > 8 || "perched" === vi && (this.perchLocked || Zi < .05)) this.perchLocked = this.started && "perched" === vi, Di[0] = Gi[0], Di[1] = Gi[1], Di[2] = Gi[2], li[0] = li[1] = li[2] = 0;
+          pos: KZ
+        } = pZ, vZ = Math.hypot(rZ[0] - KZ[0], rZ[1] - KZ[1], rZ[2] - KZ[2]);
+        if (!this.started || vZ > 8 || "perched" === gZ && (this.perchLocked || vZ < .05)) this.perchLocked = this.started && "perched" === gZ, KZ[0] = rZ[0], KZ[1] = rZ[1], KZ[2] = rZ[2], yZ[0] = yZ[1] = yZ[2] = 0;
         else {
-          const ii = Ri.followStiffness;
-          for (let ui = 0; ui < 3; ui++) li[ui] += (ii * ii * (Gi[ui] - Di[ui]) - 2 * ii * li[ui]) * Wi, Di[ui] += li[ui] * Wi
+          const ZZ = sZ.followStiffness;
+          for (let fZ = 0; fZ < 3; fZ++) yZ[fZ] += (ZZ * ZZ * (rZ[fZ] - KZ[fZ]) - 2 * ZZ * yZ[fZ]) * GZ, KZ[fZ] += yZ[fZ] * GZ
         }
-        const Xi = ei + Ri.yawOffset;
-        var Qi;
-        return this.started ? mi.yaw += ((Qi = Xi - mi.yaw) - 2 * Math.PI * Math.round(Qi / (2 * Math.PI))) * Math.min(8 * Wi, 1) : mi.yaw = Xi, this.started = !0, mi.seated = "perched" === vi && this.perchLocked, mi.clip = null === (ui = Ri.clips) || void 0 === ui ? void 0 : ui[this.He(vi, Ri)], mi
+        const uZ = aZ + sZ.yawOffset;
+        var qZ;
+        return this.started ? pZ.yaw += ((qZ = uZ - pZ.yaw) - 2 * Math.PI * Math.round(qZ / (2 * Math.PI))) * Math.min(8 * GZ, 1) : pZ.yaw = uZ, this.started = !0, pZ.seated = "perched" === gZ && this.perchLocked, pZ.clip = null === (fZ = sZ.clips) || void 0 === fZ ? void 0 : fZ[this.gG(gZ, sZ)], pZ
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(ii) {
-        return void 0 !== ii.trick && this.trickS < ii.trick.lengthS
+      tricking(ZZ) {
+        return void 0 !== ZZ.trick && this.trickS < ZZ.trick.lengthS
       }
-      stepTrick(ii, ui, Ui) {
-        var ei;
-        this.trickS += Ui;
+      stepTrick(ZZ, fZ, QZ) {
+        var aZ;
+        this.trickS += QZ;
         const {
-          trick: Ri
-        } = ii;
-        Ri && void 0 !== (null === (ei = ii.clips) || void 0 === ei ? void 0 : ei.trick) && ui && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(Ri)), this.untilTrickS -= Ui, this.untilTrickS <= 0 && !this.tricking(ii) && (this.trickS = 0, this.untilTrickS = this.trickGap(Ri)))
+          trick: sZ
+        } = ZZ;
+        sZ && void 0 !== (null === (aZ = ZZ.clips) || void 0 === aZ ? void 0 : aZ.trick) && fZ && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(sZ)), this.untilTrickS -= QZ, this.untilTrickS <= 0 && !this.tricking(ZZ) && (this.trickS = 0, this.untilTrickS = this.trickGap(sZ)))
       }
-      trickGap(ii) {
+      trickGap(ZZ) {
         let {
-          minGapS: ui,
-          maxGapS: Ui
-        } = ii;
-        return ui + (Ui - ui) * this.random()
+          minGapS: fZ,
+          maxGapS: QZ
+        } = ZZ;
+        return fZ + (QZ - fZ) * this.random()
       }
-      He(ii, ui) {
-        return "perched" === ii ? this.perchLocked ? "perch" : "land" : this.tricking(ui) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      gG(ZZ, fZ) {
+        return "perched" === ZZ ? this.perchLocked ? "perch" : "land" : this.tricking(fZ) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function Ji(ii, ui) {
-      let Ui = ai.f;
-      for (const ei of Mi) {
-        const Ri = ii[ei];
-        if (void 0 === Ri) continue;
-        const Wi = (0, Fi.e)(Ai[ei], Ri);
-        void 0 !== Wi && Wi > Ui && !wi((0, Fi.e)(xi.d[ei], Ri), ui) && (Ui = Wi)
+    function RZ(ZZ, fZ) {
+      let QZ = YZ.f;
+      for (const aZ of FZ) {
+        const sZ = ZZ[aZ];
+        if (void 0 === sZ) continue;
+        const GZ = (0, VZ.e)(OZ[aZ], sZ);
+        void 0 !== GZ && GZ > QZ && !mZ((0, VZ.e)(DZ.b[aZ], sZ), fZ) && (QZ = GZ)
       }
-      return (Ui - ai.f) / 64
+      return (QZ - YZ.f) / 64
     }
 
-    function wi(ii, ui) {
-      var Ui;
-      const ei = null !== (Ui = null === ii || void 0 === ii ? void 0 : ii.attachments) && void 0 !== Ui ? Ui : [];
-      return ei.length > 0 && ei.every((ii => {
-        var Ui, ei;
-        return null !== (Ui = null === (ei = ii.hideOnArmourPartsEquip) || void 0 === ei ? void 0 : ei.some(ui)) && void 0 !== Ui && Ui
+    function mZ(ZZ, fZ) {
+      var QZ;
+      const aZ = null !== (QZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.attachments) && void 0 !== QZ ? QZ : [];
+      return aZ.length > 0 && aZ.every((ZZ => {
+        var QZ, aZ;
+        return null !== (QZ = null === (aZ = ZZ.hideOnArmourPartsEquip) || void 0 === aZ ? void 0 : aZ.some(fZ)) && void 0 !== QZ && QZ
       }))
     }
 
-    function Bi(ii, ui, Ui, ei, Ri) {
-      const [Wi, mi, li] = Ui;
-      ii[0] = ui[0] + Wi * Ri + li * ei, ii[1] = ui[1] + mi, ii[2] = ui[2] - Wi * ei + li * Ri
+    function lZ(ZZ, fZ, QZ, aZ, sZ) {
+      const [GZ, pZ, yZ] = QZ;
+      ZZ[0] = fZ[0] + GZ * sZ + yZ * aZ, ZZ[1] = fZ[1] + pZ, ZZ[2] = fZ[2] - GZ * aZ + yZ * sZ
     }
-    var Li = Ui(54722);
-    class Ci {
-      constructor(ii, ui, Ui) {
-        this.api = ii, this.wearer = ui, this.name = Ui, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new bi, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new Uu(ii, {
+    var xZ = QZ(55077);
+    class wZ {
+      constructor(ZZ, fZ, QZ) {
+        this.api = ZZ, this.wearer = fZ, this.name = QZ, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new TZ, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new Zf(ZZ, {
           local: !1
         })
       }
-      update(ii) {
-        var ui;
-        const Ui = (0, oi.i)(this.name);
-        if (!Ui) return void this.dispose();
-        if (!this.madeFrom || this.madeFrom.model === Ui.model && this.madeFrom.scale === Ui.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(Ui.model, Ui.scale), this.madeFrom = Ui, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
-        if (this.model.setOpacity(ii.opacity), !ii.petShown) return this.trail.update(this.trailOf(Ui, ii.opacity), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
-        const ei = this.motion.step({
-          dt: ii.dt,
-          feet: ii.feet,
-          heading: ii.heading,
-          headTopY: ii.headTopY + this.rise,
-          tuning: Ui,
-          timeS: ii.timeS
+      update(ZZ) {
+        var fZ;
+        const QZ = (0, kZ.i)(this.name);
+        if (!QZ) return void this.dispose();
+        if (!this.madeFrom || this.madeFrom.model === QZ.model && this.madeFrom.scale === QZ.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(QZ.model, QZ.scale), this.madeFrom = QZ, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
+        if (this.model.setOpacity(ZZ.opacity), !ZZ.petShown) return this.trail.update(this.trailOf(QZ, ZZ.opacity), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
+        const aZ = this.motion.step({
+          dt: ZZ.dt,
+          feet: ZZ.feet,
+          heading: ZZ.heading,
+          headTopY: ZZ.headTopY + this.rise,
+          tuning: QZ,
+          timeS: ZZ.timeS
         });
-        this.model.setPose(ei.pos, ei.yaw + Math.PI), this.model.setClip(null !== (ui = ei.clip) && void 0 !== ui ? ui : null);
-        const Ri = ei.seated && ii.onDrawnHead ? Ui : null;
-        Ri !== this.perchedWith && (this.perchedWith = Ri, this.setPerch()), this.setShown(!0), this.raiseNametag(Ui.nametagRaise + this.rise), this.trail.update(this.trailOf(Ui, ii.opacity), "flying" === ei.mode && ei.moving ? ei.pos : null, ei.yaw)
+        this.model.setPose(aZ.pos, aZ.yaw + Math.PI), this.model.setClip(null !== (fZ = aZ.clip) && void 0 !== fZ ? fZ : null);
+        const sZ = aZ.seated && ZZ.onDrawnHead ? QZ : null;
+        sZ !== this.perchedWith && (this.perchedWith = sZ, this.setPerch()), this.setShown(!0), this.raiseNametag(QZ.nametagRaise + this.rise), this.trail.update(this.trailOf(QZ, ZZ.opacity), "flying" === aZ.mode && aZ.moving ? aZ.pos : null, aZ.yaw)
       }
-      allowTrail(ii) {
-        this.trailAllowed = ii
+      allowTrail(ZZ) {
+        this.trailAllowed = ZZ
       }
-      wearOver(ii) {
-        ii !== this.rise && (this.rise = ii, this.setPerch())
+      wearOver(ZZ) {
+        ZZ !== this.rise && (this.rise = ZZ, this.setPerch())
       }
       refreshNametag() {
         0 !== this.raised && this.api.setNametagOffset(this.wearer, this.raised)
@@ -832,115 +832,115 @@ export const modules = {
       dispose() {
         this.freeModel(), this.trail.stop(), this.raiseNametag(0)
       }
-      trailOf(ii, ui) {
-        return this.trailAllowed && ii.trail ? uu(ii.trail, ui) : null
+      trailOf(ZZ, fZ) {
+        return this.trailAllowed && ZZ.trail ? BZ(ZZ.trail, fZ) : null
       }
-      raiseNametag(ii) {
-        ii !== this.raised && (this.raised = ii, this.api.setNametagOffset(this.wearer, ii))
+      raiseNametag(ZZ) {
+        ZZ !== this.raised && (this.raised = ZZ, this.api.setNametagOffset(this.wearer, ZZ))
       }
       freeModel() {
-        var ii;
-        null === (ii = this.model) || void 0 === ii || ii.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
+        var ZZ;
+        null === (ZZ = this.model) || void 0 === ZZ || ZZ.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
       }
       setPerch() {
-        var ii;
-        const ui = this.perchedWith;
-        var Ui;
-        if (!ui) return void(null === (Ui = this.model) || void 0 === Ui || Ui.setPerch(null));
-        const [ei, Ri, Wi] = ui.perchOffset;
-        null === (ii = this.model) || void 0 === ii || ii.setPerch({
-          ke: this.wearer,
-          offset: [ei, Ri + this.rise, Wi],
-          yaw: ui.yawOffset
+        var ZZ;
+        const fZ = this.perchedWith;
+        var QZ;
+        if (!fZ) return void(null === (QZ = this.model) || void 0 === QZ || QZ.setPerch(null));
+        const [aZ, sZ, GZ] = fZ.perchOffset;
+        null === (ZZ = this.model) || void 0 === ZZ || ZZ.setPerch({
+          pG: this.wearer,
+          offset: [aZ, sZ + this.rise, GZ],
+          yaw: fZ.yawOffset
         })
       }
-      setShown(ii) {
-        this.model && ii !== this.shown && (this.shown = ii, this.model.setVisible(ii))
+      setShown(ZZ) {
+        this.model && ZZ !== this.shown && (this.shown = ZZ, this.model.setVisible(ZZ))
       }
     }
-    const iu = new WeakMap;
+    const jZ = new WeakMap;
 
-    function uu(ii, ui) {
-      if (ui >= 1) return ii;
-      let Ui = iu.get(ii);
-      Ui || (Ui = new Map, iu.set(ii, Ui));
-      let ei = Ui.get(ui);
-      return ei || (ei = {
-        particles: (0, Li.c)(ii.particles, ui),
-        offset: ii.offset
-      }, Ui.set(ui, ei)), ei
+    function BZ(ZZ, fZ) {
+      if (fZ >= 1) return ZZ;
+      let QZ = jZ.get(ZZ);
+      QZ || (QZ = new Map, jZ.set(ZZ, QZ));
+      let aZ = QZ.get(fZ);
+      return aZ || (aZ = {
+        particles: (0, xZ.i)(ZZ.particles, fZ),
+        offset: ZZ.offset
+      }, QZ.set(fZ, aZ)), aZ
     }
-    class Uu {
-      constructor(ii, ui) {
-        this.api = ii, this.opts = ui, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
+    class Zf {
+      constructor(ZZ, fZ) {
+        this.api = ZZ, this.opts = fZ, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
       }
-      update(ii, ui, Ui) {
-        let ei = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== ui;
-        if (ii !== this.madeFrom && this.stop(), !ii) return;
-        const Ri = ei && null !== ui;
-        if (ui) {
+      update(ZZ, fZ, QZ) {
+        let aZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== fZ;
+        if (ZZ !== this.madeFrom && this.stop(), !ZZ) return;
+        const sZ = aZ && null !== fZ;
+        if (fZ) {
           const {
-            centre: ei
+            centre: aZ
           } = this;
-          if (Bi(ei, ui, ii.offset, Math.sin(Ui), Math.cos(Ui)), this.particles) this.particles.moveTo(ei, this.half);
-          else if (Ri) {
-            const ui = (0, Li.b)(ii);
-            this.half = ui.half, this.particles = this.api.createParticles({
-              ...ui.opts,
+          if (lZ(aZ, fZ, ZZ.offset, Math.sin(QZ), Math.cos(QZ)), this.particles) this.particles.moveTo(aZ, this.half);
+          else if (sZ) {
+            const fZ = (0, xZ.e)(ZZ);
+            this.half = fZ.half, this.particles = this.api.createParticles({
+              ...fZ.opts,
               isLocal: this.opts.local
             }, {
-              pos: ei,
-              half: ui.half
-            }), this.madeFrom = ii, this.emitting = !0
+              pos: aZ,
+              half: fZ.half
+            }), this.madeFrom = ZZ, this.emitting = !0
           }
         }
-        this.particles && Ri !== this.emitting && (this.emitting = Ri, this.particles.setEmitRate(Ri ? ii.particles.emitRate : 0))
+        this.particles && sZ !== this.emitting && (this.emitting = sZ, this.particles.setEmitRate(sZ ? ZZ.particles.emitRate : 0))
       }
       stop() {
-        var ii;
-        null === (ii = this.particles) || void 0 === ii || ii.stop(), this.particles = null, this.madeFrom = null
+        var ZZ;
+        null === (ZZ = this.particles) || void 0 === ZZ || ZZ.stop(), this.particles = null, this.madeFrom = null
       }
     }
-    class eu {
-      constructor(ii, ui) {
-        this.name = ui, this.particles = void 0, this.particles = new Uu(ii, {
+    class ff {
+      constructor(ZZ, fZ) {
+        this.name = fZ, this.particles = void 0, this.particles = new Zf(ZZ, {
           local: !0
         })
       }
-      update(ii) {
-        const ui = (0, oi.h)(this.name),
-          Ui = null !== ui && ii.auraShown;
-        this.particles.update(ui && uu(ui, ii.opacity), ii.placed ? ii.feet : null, ii.heading, Ui)
+      update(ZZ) {
+        const fZ = (0, kZ.f)(this.name),
+          QZ = null !== fZ && ZZ.auraShown;
+        this.particles.update(fZ && BZ(fZ, ZZ.opacity), ZZ.placed ? ZZ.feet : null, ZZ.heading, QZ)
       }
       stop() {
         this.particles.stop()
       }
     }
-    const Ru = .25,
-      Wu = 48,
-      mu = 4,
-      lu = 24,
-      Gu = 12,
-      Iu = 12,
-      vu = .6,
-      Su = 1 / Ki.e.playerEyeToHeightRatio;
+    const Qf = .25,
+      af = 48,
+      sf = 4,
+      Gf = 24,
+      pf = 12,
+      yf = 12,
+      rf = .6,
+      Nf = 1 / PZ.h.playerEyeToHeightRatio;
 
-    function Pu(ii, ui, Ui) {
-      const ei = ii.filter((ii => ii[ui] <= Wu));
-      return ei.sort(((ii, Ui) => ii[ui] - Ui[ui])), new Set(ei.slice(0, Ui).map((ii => ii.id)))
+    function gf(ZZ, fZ, QZ) {
+      const aZ = ZZ.filter((ZZ => ZZ[fZ] <= af));
+      return aZ.sort(((ZZ, QZ) => ZZ[fZ] - QZ[fZ])), new Set(aZ.slice(0, QZ).map((ZZ => ZZ.id)))
     }
 
-    function Du() {
-      let ii;
-      const ui = new Map;
-      let Ui = 0,
-        ei = 0;
-      const Ri = [0, 0, 0],
-        Wi = (0, ci.f)();
-      let mi = !1,
-        li = 0;
-      const Gi = {
-        feet: Ri,
+    function If() {
+      let ZZ;
+      const fZ = new Map;
+      let QZ = 0,
+        aZ = 0;
+      const sZ = [0, 0, 0],
+        GZ = (0, UZ.i)();
+      let pZ = !1,
+        yZ = 0;
+      const rZ = {
+        feet: sZ,
         placed: !1,
         heading: 0,
         headTopY: 0,
@@ -952,218 +952,218 @@ export const modules = {
         timeS: 0
       };
 
-      function Ii(ii) {
-        var ui, Ui;
-        null === (ui = ii.pet) || void 0 === ui || ui.dispose(), null === (Ui = ii.aura) || void 0 === Ui || Ui.stop()
+      function NZ(ZZ) {
+        var fZ, QZ;
+        null === (fZ = ZZ.pet) || void 0 === fZ || fZ.dispose(), null === (QZ = ZZ.aura) || void 0 === QZ || QZ.stop()
       }
 
-      function vi(ui, Ui) {
-        var ei, Wi;
+      function gZ(fZ, QZ) {
+        var aZ, GZ;
         const {
-          id: mi
-        } = ui, Ii = ii.readDrawnPosition(mi, Ri) ? ii.getDrawnHeading(mi) : null, vi = null === Ii ? null : ii.getDrawnEyeHeight(mi);
-        Gi.placed = null !== Ii && null !== vi, Gi.petShown = !1, Gi.auraShown = !1;
-        let Si = !1;
-        if (null !== Ii && null !== vi) {
-          const ei = Ui.cameraPosition;
-          Gi.heading = Ii, Gi.headTopY = Ri[1] + vi * Su;
-          const Wi = ii.isAlive(mi);
-          if (Si = Wi && ii.isLocalPlayer(mi) && Math.hypot(ei[0] - Ri[0], ei[1] - Ri[1] - vi, ei[2] - Ri[2]) < vu, Gi.onDrawnHead = !Si, Si) Gi.heading = Ui.cameraHeading, Gi.petShown = null !== ui.pet && ii.showOwnInFirstPerson(ui.pet.name), Gi.auraShown = null !== ui.aura && ii.showOwnInFirstPerson(ui.aura.name);
+          id: pZ
+        } = fZ, NZ = ZZ.readDrawnPosition(pZ, sZ) ? ZZ.getDrawnHeading(pZ) : null, gZ = null === NZ ? null : ZZ.getDrawnEyeHeight(pZ);
+        rZ.placed = null !== NZ && null !== gZ, rZ.petShown = !1, rZ.auraShown = !1;
+        let IZ = !1;
+        if (null !== NZ && null !== gZ) {
+          const aZ = QZ.cameraPosition;
+          rZ.heading = NZ, rZ.headTopY = sZ[1] + gZ * Nf;
+          const GZ = ZZ.isAlive(pZ);
+          if (IZ = GZ && ZZ.isLocalPlayer(pZ) && Math.hypot(aZ[0] - sZ[0], aZ[1] - sZ[1] - gZ, aZ[2] - sZ[2]) < rf, rZ.onDrawnHead = !IZ, IZ) rZ.heading = QZ.cameraHeading, rZ.petShown = null !== fZ.pet && ZZ.showOwnInFirstPerson(fZ.pet.name), rZ.auraShown = null !== fZ.aura && ZZ.showOwnInFirstPerson(fZ.aura.name);
           else {
-            const Ui = Wi && ii.isEntityDrawn(mi);
-            Gi.petShown = Ui, Gi.auraShown = Ui, Ui && (ui.opacity = ii.getServerOpacity(mi))
+            const QZ = GZ && ZZ.isEntityDrawn(pZ);
+            rZ.petShown = QZ, rZ.auraShown = QZ, QZ && (fZ.opacity = ZZ.getServerOpacity(pZ))
           }
         }
-        Gi.opacity = Si ? 1 : ui.opacity, null === (ei = ui.pet) || void 0 === ei || ei.update(Gi), null === (Wi = ui.aura) || void 0 === Wi || Wi.update(Gi), li += (ui.pet && Gi.petShown ? 1 : 0) + (ui.aura && Gi.auraShown ? 1 : 0)
+        rZ.opacity = IZ ? 1 : fZ.opacity, null === (aZ = fZ.pet) || void 0 === aZ || aZ.update(rZ), null === (GZ = fZ.aura) || void 0 === GZ || GZ.update(rZ), yZ += (fZ.pet && rZ.petShown ? 1 : 0) + (fZ.aura && rZ.auraShown ? 1 : 0)
       }
       return {
-        onCreate(ui) {
-          ii = ui
+        onCreate(fZ) {
+          ZZ = fZ
         },
-        onAfterRender(Si, Pi) {
-          const Di = Si / 1e3;
-          ei += Di, Ui -= Di, Ui <= 0 && (Ui = Ru, function(Ui) {
-            const ei = [];
-            (0, ci.c)(Wi);
-            for (const mi of ii.getPlayerIds()) {
-              const li = ii.getPlayerCosmetics(mi);
-              if (!li || !ii.readDrawnPosition(mi, Ri)) continue;
-              const Gi = (0, oi.e)(li, "pet"),
-                Ii = (0, oi.e)(li, "aura"),
-                vi = Math.hypot(Ri[0] - Ui[0], Ri[1] - Ui[1], Ri[2] - Ui[2]);
-              if (vi <= Wu && ii.isAlive(mi) && (ii.isLocalPlayer(mi) || ii.isEntityDrawn(mi)) && (0, ci.o)(Wi, li, null !== Ii, null !== Gi), null === Gi && null === Ii) continue;
-              const Si = ui.get(mi);
-              ei.push({
-                id: mi,
-                pet: Gi,
-                aura: Ii,
-                rise: null === Gi ? 0 : Ji(li, (ui => ii.isArmourPartWorn(mi, ui))),
-                petDist: null === Gi ? 1 / 0 : vi - (null !== Si && void 0 !== Si && Si.pet ? mu : 0),
-                auraDist: null === Ii ? 1 / 0 : vi - (null !== Si && void 0 !== Si && Si.aura ? mu : 0)
+        onAfterRender(IZ, CZ) {
+          const KZ = IZ / 1e3;
+          aZ += KZ, QZ -= KZ, QZ <= 0 && (QZ = Qf, function(QZ) {
+            const aZ = [];
+            (0, UZ.e)(GZ);
+            for (const pZ of ZZ.getPlayerIds()) {
+              const yZ = ZZ.getPlayerCosmetics(pZ);
+              if (!yZ || !ZZ.readDrawnPosition(pZ, sZ)) continue;
+              const rZ = (0, kZ.d)(yZ, "pet"),
+                NZ = (0, kZ.d)(yZ, "aura"),
+                gZ = Math.hypot(sZ[0] - QZ[0], sZ[1] - QZ[1], sZ[2] - QZ[2]);
+              if (gZ <= af && ZZ.isAlive(pZ) && (ZZ.isLocalPlayer(pZ) || ZZ.isEntityDrawn(pZ)) && (0, UZ.t)(GZ, yZ, null !== NZ, null !== rZ), null === rZ && null === NZ) continue;
+              const IZ = fZ.get(pZ);
+              aZ.push({
+                id: pZ,
+                pet: rZ,
+                aura: NZ,
+                rise: null === rZ ? 0 : RZ(yZ, (fZ => ZZ.isArmourPartWorn(pZ, fZ))),
+                petDist: null === rZ ? 1 / 0 : gZ - (null !== IZ && void 0 !== IZ && IZ.pet ? sf : 0),
+                auraDist: null === NZ ? 1 / 0 : gZ - (null !== IZ && void 0 !== IZ && IZ.aura ? sf : 0)
               })
             }
-            const li = Pu(ei, "petDist", lu),
-              Gi = ii.particlesEnabled(),
-              vi = Gi ? Pu(ei, "auraDist", Gu) : new Set,
-              Si = Gi ? Pu(ei.filter((ii => {
-                var ui;
-                return null !== ii.pet && li.has(ii.id) && void 0 !== (null === (ui = (0, oi.i)(ii.pet)) || void 0 === ui ? void 0 : ui.trail)
-              })), "petDist", Iu) : new Set,
-              Pi = new Set;
+            const yZ = gf(aZ, "petDist", Gf),
+              rZ = ZZ.particlesEnabled(),
+              gZ = rZ ? gf(aZ, "auraDist", pf) : new Set,
+              IZ = rZ ? gf(aZ.filter((ZZ => {
+                var fZ;
+                return null !== ZZ.pet && yZ.has(ZZ.id) && void 0 !== (null === (fZ = (0, kZ.i)(ZZ.pet)) || void 0 === fZ ? void 0 : fZ.trail)
+              })), "petDist", yf) : new Set,
+              CZ = new Set;
             for (const {
-                id: Ri,
-                pet: Wi,
-                aura: mi,
-                rise: Ii
+                id: sZ,
+                pet: GZ,
+                aura: pZ,
+                rise: NZ
               }
-              of ei) {
-              var Di, Zi, Xi, Qi, zi;
-              const Ui = null !== (Di = ui.get(Ri)) && void 0 !== Di ? Di : {
-                  id: Ri,
+              of aZ) {
+              var KZ, vZ, uZ, qZ, zZ;
+              const QZ = null !== (KZ = fZ.get(sZ)) && void 0 !== KZ ? KZ : {
+                  id: sZ,
                   pet: null,
                   aura: null,
                   opacity: 1
                 },
-                ei = li.has(Ri) ? Wi : null,
-                Gi = vi.has(Ri) ? mi : null;
-              var Yi, di, si;
-              (null === (Zi = Ui.pet) || void 0 === Zi ? void 0 : Zi.name) !== ei ? (null === (Yi = Ui.pet) || void 0 === Yi || Yi.dispose(), Ui.pet = null === ei ? null : new Ci(ii, Ri, ei)) : null === (di = Ui.pet) || void 0 === di || di.refreshNametag(), null === (Xi = Ui.pet) || void 0 === Xi || Xi.wearOver(Ii), null === (Qi = Ui.pet) || void 0 === Qi || Qi.allowTrail(Si.has(Ri)), (null === (zi = Ui.aura) || void 0 === zi ? void 0 : zi.name) !== Gi && (null === (si = Ui.aura) || void 0 === si || si.stop(), Ui.aura = null === Gi ? null : new eu(ii, Gi)), (Ui.pet || Ui.aura) && (ui.set(Ri, Ui), Pi.add(Ri))
+                aZ = yZ.has(sZ) ? GZ : null,
+                rZ = gZ.has(sZ) ? pZ : null;
+              var hZ, oZ, nZ;
+              (null === (vZ = QZ.pet) || void 0 === vZ ? void 0 : vZ.name) !== aZ ? (null === (hZ = QZ.pet) || void 0 === hZ || hZ.dispose(), QZ.pet = null === aZ ? null : new wZ(ZZ, sZ, aZ)) : null === (oZ = QZ.pet) || void 0 === oZ || oZ.refreshNametag(), null === (uZ = QZ.pet) || void 0 === uZ || uZ.wearOver(NZ), null === (qZ = QZ.pet) || void 0 === qZ || qZ.allowTrail(IZ.has(sZ)), (null === (zZ = QZ.aura) || void 0 === zZ ? void 0 : zZ.name) !== rZ && (null === (nZ = QZ.aura) || void 0 === nZ || nZ.stop(), QZ.aura = null === rZ ? null : new ff(ZZ, rZ)), (QZ.pet || QZ.aura) && (fZ.set(sZ, QZ), CZ.add(sZ))
             }
-            for (const [ii, Ri] of ui) Pi.has(ii) || (Ii(Ri), ui.delete(ii));
-            mi = !0
-          }(Pi.cameraPosition)), Gi.dt = Di, Gi.timeS = ei, li = 0;
-          for (const ii of ui.values()) vi(ii, Pi);
-          mi && (mi = !1, (0, ci.i)(Wi, li))
+            for (const [ZZ, sZ] of fZ) CZ.has(ZZ) || (NZ(sZ), fZ.delete(ZZ));
+            pZ = !0
+          }(CZ.cameraPosition)), rZ.dt = KZ, rZ.timeS = aZ, yZ = 0;
+          for (const ZZ of fZ.values()) gZ(ZZ, CZ);
+          pZ && (pZ = !1, (0, UZ.m)(GZ, yZ))
         },
         onClose() {
-          for (const ii of ui.values()) Ii(ii);
-          ui.clear()
+          for (const ZZ of fZ.values()) NZ(ZZ);
+          fZ.clear()
         }
       }
     }
-    var Zu = Ui(13199),
-      Xu = Ui(10003),
-      Qu = Ui(65248),
-      zu = Ui(10103),
-      Yu = Ui(1746),
-      du = Ui(2593),
-      su = Ui(22),
-      Ou = Ui(2633),
-      tu = Ui(1859),
-      Tu = Ui(42344),
-      qu = Ui(2591),
-      hu = Ui(1708),
-      gu = Ui(31),
-      ru = Ui(45);
-    const ku = 10,
-      ju = "glassJoinCount",
-      nu = "glassCrouchTipSeen",
-      Vu = 5e3,
-      Hu = 2e3,
-      Eu = 3,
-      fu = 3e5;
-    let Nu = !1,
-      yu = null,
-      Ku = !1,
-      cu = 0;
+    var Cf = QZ(13353),
+      Kf = QZ(10264),
+      vf = QZ(65976),
+      uf = QZ(10352),
+      qf = QZ(1736),
+      zf = QZ(2619),
+      hf = QZ(20),
+      of = QZ(2671),
+      nf = QZ(1845),
+      Jf = QZ(42895),
+      bf = QZ(2611),
+      Af = QZ(1698),
+      Wf = QZ(23),
+      Sf = QZ(34);
+    const Lf = 10,
+      ef = "glassJoinCount",
+      Mf = "glassCrouchTipSeen",
+      Xf = 5e3,
+      df = 2e3,
+      Ef = 3,
+      tf = 3e5;
+    let Hf = !1,
+      Pf = null,
+      Uf = !1,
+      kf = 0;
 
-    function ou() {
-      return Nu || !0 !== ru.i.getItem(nu) || (Nu = !0), Nu
+    function Vf() {
+      return Hf || !0 !== Sf.j.getItem(Mf) || (Hf = !0), Hf
     }
 
-    function Fu() {
-      Nu = !0, ru.i.setItem(nu, !0)
+    function Df() {
+      Hf = !0, Sf.j.setItem(Mf, !0)
     }
 
-    function xu(ii) {
-      ou() || ("separate" !== ii ? (yu ??= Number(ru.i.getItem(ju)) || 0, yu < ku && (yu++, ru.i.setItem(ju, yu)), yu < ku || Ku || !1 === Ou.e.values.canCrouch || au() || (Ku = !0, (0, hu.l)(Yu.v, {
-        maxAgeMs: fu
-      }).then((ii => {
-        !0 !== ii || ou() || au() ? Ku = !1 : function() {
+    function Yf(ZZ) {
+      Vf() || ("separate" !== ZZ ? (Pf ??= Number(Sf.j.getItem(ef)) || 0, Pf < Lf && (Pf++, Sf.j.setItem(ef, Pf)), Pf < Lf || Uf || !1 === of.c.values.canCrouch || Of() || (Uf = !0, (0, Af.q)(qf.z, {
+        maxAgeMs: tf
+      }).then((ZZ => {
+        !0 !== ZZ || Vf() || Of() ? Uf = !1 : function() {
           if (function() {
-              if (su.c.get("isTouchScreen")) return gu.h.dS("showBottomMessage", {
+              if (hf.e.get("isTouchScreen")) return Wf.l.jI("showBottomMessage", {
                 message: [{
                   translationKey: "glassTip:crouchTouch"
                 }],
-                timeoutLength: Vu,
+                timeoutLength: Xf,
                 type: "Warning",
                 raised: !0
-              }), (0, Tu.c)(Vu), !0;
-              const ii = function() {
-                var ii;
-                if ((0, tu.l)()) return "";
-                const ui = null === (ii = qu.x.crouch) || void 0 === ii ? void 0 : ii.find((ii => !(0, du.g)(ii) && "ControlLeft" !== ii && "ControlRight" !== ii));
-                return (0, qu.m)(null !== ui && void 0 !== ui ? ui : (0, qu.q)("crouch"))
+              }), (0, Jf.d)(Xf), !0;
+              const ZZ = function() {
+                var ZZ;
+                if ((0, nf.k)()) return "";
+                const fZ = null === (ZZ = bf.s.crouch) || void 0 === ZZ ? void 0 : ZZ.find((ZZ => !(0, zf.c)(ZZ) && "ControlLeft" !== ZZ && "ControlRight" !== ZZ));
+                return (0, bf.l)(null !== fZ && void 0 !== fZ ? fZ : (0, bf.m)("crouch"))
               }();
-              return gu.h.dS("showBottomMessage", {
-                message: [ii ? {
+              return Wf.l.jI("showBottomMessage", {
+                message: [ZZ ? {
                   translationKey: "glassTip:crouchKey",
                   params: {
-                    key: ii
+                    key: ZZ
                   }
                 } : {
                   translationKey: "glassTip:crouch"
                 }],
-                timeoutLength: Vu,
+                timeoutLength: Xf,
                 type: "Warning"
               }), !1
             }()) {
-            const ii = (0, gu.k)("showBottomMessage", (() => {
-                clearTimeout(ui), ii(), (0, Tu.c)(0)
+            const ZZ = (0, Wf.p)("showBottomMessage", (() => {
+                clearTimeout(fZ), ZZ(), (0, Jf.d)(0)
               })),
-              ui = setTimeout(ii, Vu)
+              fZ = setTimeout(ZZ, Xf)
           }
-          const ii = (0, gu.k)("showBottomMessage", (() => {
-              clearTimeout(ui), ii(), cu++, cu >= Eu && Fu(), Ku = !1
+          const ZZ = (0, Wf.p)("showBottomMessage", (() => {
+              clearTimeout(fZ), ZZ(), kf++, kf >= Ef && Df(), Uf = !1
             })),
-            ui = setTimeout((() => {
-              ii(), au() || Fu(), Ku = !1
-            }), Hu)
+            fZ = setTimeout((() => {
+              ZZ(), Of() || Df(), Uf = !1
+            }), df)
         }()
-      })))) : Fu())
+      })))) : Df())
     }
 
-    function au() {
-      return su.c.get("isUiHiddenByCamera") || su.c.get("isUiHiddenByPostMatch")
+    function Of() {
+      return hf.e.get("isUiHiddenByCamera") || hf.e.get("isUiHiddenByPostMatch")
     }
 
-    function Au(ii) {
-      let ui;
+    function Ff(ZZ) {
+      let fZ;
       return {
-        onCreate(ii) {
-          ui = ii
+        onCreate(ZZ) {
+          fZ = ZZ
         },
-        onPlayerChangeBlock(Ui, ei, Ri, Wi, mi, li) {
-          if (Ui !== ii || !(li in Xu.n)) return;
-          const Gi = (0, Xu.q)(li);
-          if (void 0 === (0, Qu.C)(Gi) || 0 !== (0, Qu.m)(Gi)) return;
-          const Ii = (0, Qu.g)(Gi),
-            vi = (0, Qu.j)(Gi);
-          if (0 === (Ii & vi)) return void xu("separate");
-          zu.j.some(((ii, Ui) => {
-            let [mi, li, Si] = ii;
-            const Pi = ui.getBlockId(ei + mi, Ri + li, Wi + Si);
-            return 0 !== (Ii & vi & 1 << Ui) && (0, Qu.J)(Gi, Pi) && 0 !== ((0, Qu.g)(Pi) & 1 << (0, zu.q)(Ui))
-          })) && xu("joined")
+        onPlayerChangeBlock(QZ, aZ, sZ, GZ, pZ, yZ) {
+          if (QZ !== ZZ || !(yZ in Kf.j)) return;
+          const rZ = (0, Kf.k)(yZ);
+          if (void 0 === (0, vf.w)(rZ) || 0 !== (0, vf.k)(rZ)) return;
+          const NZ = (0, vf.h)(rZ),
+            gZ = (0, vf.j)(rZ);
+          if (0 === (NZ & gZ)) return void Yf("separate");
+          uf.j.some(((ZZ, QZ) => {
+            let [pZ, yZ, IZ] = ZZ;
+            const CZ = fZ.getBlockId(aZ + pZ, sZ + yZ, GZ + IZ);
+            return 0 !== (NZ & gZ & 1 << QZ) && (0, vf.C)(rZ, CZ) && 0 !== ((0, vf.h)(CZ) & 1 << (0, uf.t)(QZ))
+          })) && Yf("joined")
         }
       }
     }
-    const Mu = "skyblockLoot",
-      bu = "autoPickupClick";
-    var Ju = Ui(2277);
+    const Tf = "skyblockLoot",
+      Rf = "autoPickupClick";
+    var mf = QZ(2232);
 
-    function wu(ii, ui) {
+    function lf(ZZ, fZ) {
       return [{
         timeFraction: 0,
-        minColor: [255 * ii[0], 255 * ii[1], 255 * ii[2], 1],
-        maxColor: [255 * ui[0], 255 * ui[1], 255 * ui[2], 1]
+        minColor: [255 * ZZ[0], 255 * ZZ[1], 255 * ZZ[2], 1],
+        maxColor: [255 * fZ[0], 255 * fZ[1], 255 * fZ[2], 1]
       }, {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }]
     }
-    const Bu = [0, 0, 0],
-      pu = {
+    const xf = [0, 0, 0],
+      wf = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1174,20 +1174,20 @@ export const modules = {
         minEmitPower: 0,
         maxEmitPower: 0,
         emitRate: 12,
-        dir1: Bu,
-        dir2: Bu,
-        blendMode: Wi.d.OneOne
+        dir1: xf,
+        dir2: xf,
+        blendMode: GZ.d.OneOne
       },
-      Lu = {
-        ...pu,
-        colorGradients: wu([1, .88, .38], [1, .65, .15])
+      jf = {
+        ...wf,
+        colorGradients: lf([1, .88, .38], [1, .65, .15])
       },
-      Cu = {
-        ...pu,
-        colorGradients: wu([.55, .95, 1], [.9, 1, 1])
+      Bf = {
+        ...wf,
+        colorGradients: lf([.55, .95, 1], [.9, 1, 1])
       },
-      iU = [.5, .5, .5],
-      uU = {
+      ZQ = [.5, .5, .5],
+      fQ = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1198,24 +1198,24 @@ export const modules = {
         minEmitPower: .5,
         maxEmitPower: 1.5,
         emitRate: 0,
-        colorGradients: wu([1, .12, .12], [1, .35, .2]),
-        blendMode: Wi.d.OneOne
+        colorGradients: lf([1, .12, .12], [1, .35, .2]),
+        blendMode: GZ.d.OneOne
       };
-    class UU {
+    class QQ {
       constructor() {
         this.drops = new Map
       }
-      oS(ii, ui) {
-        if ("overflowFlash" === ui.kind) {
-          const [Ui, ei, Ri] = ui.position, Wi = ii.createParticles(uU, {
-            pos: [Ui, ei, Ri],
-            half: iU
+      zC(ZZ, fZ) {
+        if ("overflowFlash" === fZ.kind) {
+          const [QZ, aZ, sZ] = fZ.position, GZ = ZZ.createParticles(fQ, {
+            pos: [QZ, aZ, sZ],
+            half: ZQ
           });
-          return Wi.emit(18), void Wi.stop()
+          return GZ.emit(18), void GZ.stop()
         }
-        this.drops.has(ui.itemId) || this.drops.set(ui.itemId, {
-          owner: ui.owner,
-          cosmetic: ui.cosmetic,
+        this.drops.has(fZ.itemId) || this.drops.set(fZ.itemId, {
+          owner: fZ.owner,
+          cosmetic: fZ.cosmetic,
           pickupDelayCleared: !1,
           seen: !1,
           markedAt: performance.now(),
@@ -1224,437 +1224,437 @@ export const modules = {
           particles: null
         })
       }
-      xS(ii) {
+      oC(ZZ) {
         if (0 === this.drops.size) return;
-        const ui = performance.now(),
-          Ui = ii.getCameraPosition();
-        let ei = 0;
-        for (const Wi of this.drops.values()) null !== Wi.particles && ei++;
-        for (const [Wi, mi] of this.drops) {
-          const li = ii.getPositionView(Wi);
-          if (null === li) {
-            var Ri;
-            if (mi.seen || ui - mi.markedAt > 5e3) null !== mi.particles && ei--, null === (Ri = mi.particles) || void 0 === Ri || Ri.stop(), this.drops.delete(Wi);
+        const fZ = performance.now(),
+          QZ = ZZ.getCameraPosition();
+        let aZ = 0;
+        for (const GZ of this.drops.values()) null !== GZ.particles && aZ++;
+        for (const [GZ, pZ] of this.drops) {
+          const yZ = ZZ.getPositionView(GZ);
+          if (null === yZ) {
+            var sZ;
+            if (pZ.seen || fZ - pZ.markedAt > 5e3) null !== pZ.particles && aZ--, null === (sZ = pZ.particles) || void 0 === sZ || sZ.stop(), this.drops.delete(GZ);
             continue
           }
-          mi.cosmetic || !ii.isLocalPlayer(mi.owner) || mi.pickupDelayCleared || (ii.clearPickupDelay(Wi), mi.pickupDelayCleared = !0);
-          const Gi = mi.lastPosition,
-            Ii = mi.seen && (li[0] - Gi[0]) ** 2 + (li[1] - Gi[1]) ** 2 + (li[2] - Gi[2]) ** 2 > 4e-4,
-            vi = (li[0] - Ui[0]) ** 2 + (li[1] - Ui[1]) ** 2 + (li[2] - Ui[2]) ** 2 < 2025;
-          mi.seen = !0, Gi[0] = li[0], Gi[1] = li[1], Gi[2] = li[2], Ii && (mi.lastMovingAt = ui), null !== mi.particles && (!vi || ui - mi.lastMovingAt > 500) && (mi.particles.stop(), mi.particles = null, ei--), Ii && vi && null === mi.particles && ei < 32 && (mi.particles = ii.createParticles(mi.cosmetic ? Cu : Lu, {
-            pos: li
-          }), ei++), null !== mi.particles && (mi.particles.moveTo(li), mi.particles.setEmitRate(Ii ? 12 : 0)), !Ii && null === mi.particles && ui - Math.max(mi.lastMovingAt, mi.markedAt) > 2e3 && this.drops.delete(Wi)
+          pZ.cosmetic || !ZZ.isLocalPlayer(pZ.owner) || pZ.pickupDelayCleared || (ZZ.clearPickupDelay(GZ), pZ.pickupDelayCleared = !0);
+          const rZ = pZ.lastPosition,
+            NZ = pZ.seen && (yZ[0] - rZ[0]) ** 2 + (yZ[1] - rZ[1]) ** 2 + (yZ[2] - rZ[2]) ** 2 > 4e-4,
+            gZ = (yZ[0] - QZ[0]) ** 2 + (yZ[1] - QZ[1]) ** 2 + (yZ[2] - QZ[2]) ** 2 < 2025;
+          pZ.seen = !0, rZ[0] = yZ[0], rZ[1] = yZ[1], rZ[2] = yZ[2], NZ && (pZ.lastMovingAt = fZ), null !== pZ.particles && (!gZ || fZ - pZ.lastMovingAt > 500) && (pZ.particles.stop(), pZ.particles = null, aZ--), NZ && gZ && null === pZ.particles && aZ < 32 && (pZ.particles = ZZ.createParticles(pZ.cosmetic ? Bf : jf, {
+            pos: yZ
+          }), aZ++), null !== pZ.particles && (pZ.particles.moveTo(yZ), pZ.particles.setEmitRate(NZ ? 12 : 0)), !NZ && null === pZ.particles && fZ - Math.max(pZ.lastMovingAt, pZ.markedAt) > 2e3 && this.drops.delete(GZ)
         }
       }
       dispose() {
-        for (const ui of this.drops.values()) {
-          var ii;
-          null === (ii = ui.particles) || void 0 === ii || ii.stop()
+        for (const fZ of this.drops.values()) {
+          var ZZ;
+          null === (ZZ = fZ.particles) || void 0 === ZZ || ZZ.stop()
         }
         this.drops.clear()
       }
     }
-    const eU = new Set;
+    const aQ = new Set;
 
-    function RU() {
-      let ii;
-      const ui = new UU;
+    function sQ() {
+      let ZZ;
+      const fZ = new QQ;
       return {
-        onCreate(ui) {
-          ii = ui
+        onCreate(fZ) {
+          ZZ = fZ
         },
-        onReceivedMessageFromServer(Ui, ei) {
-          if (Ui === Mu) ui.oS(ii, ei);
-          else if (Ui === bu) {
-            const ii = ei,
-              ui = `${ii.id}|${ii.value}`;
-            eU.has(ui) || (eU.add(ui), (0, Ju.g)({
-              id: ii.id,
-              value: ii.value
+        onReceivedMessageFromServer(QZ, aZ) {
+          if (QZ === Tf) fZ.zC(ZZ, aZ);
+          else if (QZ === Rf) {
+            const ZZ = aZ,
+              fZ = `${ZZ.id}|${ZZ.value}`;
+            aQ.has(fZ) || (aQ.add(fZ), (0, mf.g)({
+              id: ZZ.id,
+              value: ZZ.value
             }))
           }
         },
-        xS() {
-          ui.xS(ii)
+        oC() {
+          fZ.oC(ZZ)
         },
         onClose() {
-          ui.dispose()
+          fZ.dispose()
         }
       }
     }
-    var WU = Ui(65253),
-      mU = Ui(42545);
-    const lU = "worldBuilderSelection";
-    var GU = Ui(65265),
-      IU = Ui(65270);
-    const vU = .06,
-      SU = .02,
-      PU = {
+    var GQ = QZ(65982),
+      pQ = QZ(43118);
+    const yQ = "worldBuilderSelection";
+    var rQ = QZ(65992),
+      NQ = QZ(66001);
+    const gQ = .06,
+      IQ = .02,
+      CQ = {
         rgb: [1, 1, 1],
         alpha: .8,
         onTop: !0
       },
-      DU = {
+      KQ = {
         rgb: [1, 1, 1],
         alpha: .06
       },
-      ZU = (GU.j + SU) / GU.j,
-      XU = (0, GU.b)().map((ii => {
-        let [ui, Ui, ei, Ri, Wi, mi] = ii;
-        return [ui * ZU, Ui * ZU, ei * ZU, Ri * ZU, Wi * ZU, mi * ZU]
+      vQ = (rQ.h + IQ) / rQ.h,
+      uQ = (0, rQ.b)().map((ZZ => {
+        let [fZ, QZ, aZ, sZ, GZ, pZ] = ZZ;
+        return [fZ * vQ, QZ * vQ, aZ * vQ, sZ * vQ, GZ * vQ, pZ * vQ]
       })),
-      QU = [{
+      qQ = [{
         rgb: [1, .45, .35],
-        alpha: GU.m
+        alpha: rQ.i
       }, {
         rgb: [.35, .65, 1],
-        alpha: GU.m
+        alpha: rQ.i
       }];
 
-    function zU() {
-      let ii, ui = [];
-      const Ui = [null, null];
+    function zQ() {
+      let ZZ, fZ = [];
+      const QZ = [null, null];
 
-      function Ri(ui, ei) {
-        const Ri = Ui[ui];
-        null !== Ri ? ii.setGameMesh(Ri, ei ? {
-          anchor: ei,
+      function sZ(fZ, aZ) {
+        const sZ = QZ[fZ];
+        null !== sZ ? ZZ.setGameMesh(sZ, aZ ? {
+          anchor: aZ,
           visible: !0
         } : {
           visible: !1
-        }) : ei && (Ui[ui] = (0, IU.p)(ii, XU, QU[ui], ei))
+        }) : aZ && (QZ[fZ] = (0, NQ.s)(ZZ, uQ, qQ[fZ], aZ))
       }
       return {
-        onCreate(ui) {
-          ii = ui
+        onCreate(fZ) {
+          ZZ = fZ
         },
-        onReceivedMessageFromServer(Ui, Wi) {
-          Ui === lU && function(Ui) {
-            let [Wi, mi] = Ui;
-            for (const ei of ui) ii.disposeGameMesh(ei);
-            if (ui = [], Wi && mi) {
+        onReceivedMessageFromServer(QZ, GZ) {
+          QZ === yQ && function(QZ) {
+            let [GZ, pZ] = QZ;
+            for (const aZ of fZ) ZZ.disposeGameMesh(aZ);
+            if (fZ = [], GZ && pZ) {
               const {
-                low: Ui,
-                high: Ri
-              } = (0, ei.Pb)(Wi, mi), li = [Ri[0] + 1, Ri[1] + 1, Ri[2] + 1], Gi = [(Ui[0] + li[0]) / 2, (Ui[1] + li[1]) / 2, (Ui[2] + li[2]) / 2], Ii = [li[0] - Ui[0] + 2 * SU, li[1] - Ui[1] + 2 * SU, li[2] - Ui[2] + 2 * SU];
-              ui = [(0, IU.m)(ii, [
-                [Gi, Ii]
-              ], DU), (0, IU.m)(ii, (0, IU.s)(Ui, li, vU), PU)]
+                low: QZ,
+                high: sZ
+              } = (0, aZ.Ob)(GZ, pZ), yZ = [sZ[0] + 1, sZ[1] + 1, sZ[2] + 1], rZ = [(QZ[0] + yZ[0]) / 2, (QZ[1] + yZ[1]) / 2, (QZ[2] + yZ[2]) / 2], NZ = [yZ[0] - QZ[0] + 2 * IQ, yZ[1] - QZ[1] + 2 * IQ, yZ[2] - QZ[2] + 2 * IQ];
+              fZ = [(0, NQ.p)(ZZ, [
+                [rZ, NZ]
+              ], KQ), (0, NQ.p)(ZZ, (0, NQ.u)(QZ, yZ, gQ), CQ)]
             }
-            Ri(0, Wi), Ri(1, (0, mU.g)(Wi, mi) ? null : mi)
-          }(Wi)
+            sZ(0, GZ), sZ(1, (0, pQ.g)(GZ, pZ) ? null : pZ)
+          }(GZ)
         }
       }
     }
 
-    function YU(ii, ui, Ui, ei) {
+    function hQ(ZZ, fZ, QZ, aZ) {
       return {
-        cosmeticCompanions: Du(),
-        dialogue: si(ei.localPlayerId),
-        fishing: zi(ei.localPlayerId),
-        furnaceSmoke: yi(),
-        glassCrouchTip: Au(ei.localPlayerId),
-        ironChest: Ri(),
-        lavaParticles: (0, WU.b)(ei.localPlayerId),
-        localBlockBroken: (0, Zu.c)(),
-        magnetLoot: RU(),
-        worldBuilderSelection: zU()
+        cosmeticCompanions: If(),
+        dialogue: nZ(aZ.localPlayerId),
+        fishing: zZ(aZ.localPlayerId),
+        furnaceSmoke: HZ(),
+        glassCrouchTip: Ff(aZ.localPlayerId),
+        ironChest: sZ(),
+        lavaParticles: (0, GQ.d)(aZ.localPlayerId),
+        localBlockBroken: (0, Cf.d)(),
+        magnetLoot: sQ(),
+        worldBuilderSelection: zQ()
       }
     }
 
-    function dU(ii, ui) {
-      for (const Ri of [ii, ...null !== ui && void 0 !== ui ? ui : []]) try {
-        var Ui;
-        null === Ri || void 0 === Ri || null === (Ui = Ri.onClose) || void 0 === Ui || Ui.call(Ri)
-      } catch (ei) {
-        console.error("Error in client onClose callback", ei)
+    function oQ(ZZ, fZ) {
+      for (const sZ of [ZZ, ...null !== fZ && void 0 !== fZ ? fZ : []]) try {
+        var QZ;
+        null === sZ || void 0 === sZ || null === (QZ = sZ.onClose) || void 0 === QZ || QZ.call(sZ)
+      } catch (aZ) {
+        console.error("Error in client onClose callback", aZ)
       }
     }
   },
-  65270: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Gi,
-      g: () => mi,
-      h: () => li,
-      k: () => Ii,
-      m: () => Si,
-      p: () => Pi,
-      s: () => vi
+  66001: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => rZ,
+      f: () => pZ,
+      h: () => yZ,
+      l: () => NZ,
+      p: () => IZ,
+      s: () => CZ,
+      u: () => gZ
     });
-    const ei = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      Ri = [0, 1, 2, 0, 2, 3],
-      Wi = [4, 5];
+    const aZ = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      sZ = [0, 1, 2, 0, 2, 3],
+      GZ = [4, 5];
 
-    function mi(ii, ui, Ui, ei, Ri) {
-      for (let mi = 0; mi < 6; mi++) Wi.includes(mi) === Ri && Di(ii, ui, Ui, ei, mi)
+    function pZ(ZZ, fZ, QZ, aZ, sZ) {
+      for (let pZ = 0; pZ < 6; pZ++) GZ.includes(pZ) === sZ && KZ(ZZ, fZ, QZ, aZ, pZ)
     }
 
-    function li(ii, ui, Ui, ei) {
-      for (let Ri = 0; Ri < 6; Ri++) Di(ii, ui, Ui, ei, Ri)
+    function yZ(ZZ, fZ, QZ, aZ) {
+      for (let sZ = 0; sZ < 6; sZ++) KZ(ZZ, fZ, QZ, aZ, sZ)
     }
 
-    function Gi(ii, ui, Ui, ei, Ri) {
-      for (let Wi = 0; Wi < 3; Wi++) {
-        const [mi, Gi] = [(Wi + 1) % 3, (Wi + 2) % 3];
-        for (const Ii of [-1, 1])
-          for (const vi of [-1, 1]) {
-            const Si = [Ui[0], Ui[1], Ui[2]];
-            Si[mi] += Ii * ei[mi] / 2, Si[Gi] += vi * ei[Gi] / 2;
-            const Pi = [Ri, Ri, Ri];
-            Pi[Wi] = ei[Wi] + Ri, li(ii, ui, Si, Pi)
+    function rZ(ZZ, fZ, QZ, aZ, sZ) {
+      for (let GZ = 0; GZ < 3; GZ++) {
+        const [pZ, rZ] = [(GZ + 1) % 3, (GZ + 2) % 3];
+        for (const NZ of [-1, 1])
+          for (const gZ of [-1, 1]) {
+            const IZ = [QZ[0], QZ[1], QZ[2]];
+            IZ[pZ] += NZ * aZ[pZ] / 2, IZ[rZ] += gZ * aZ[rZ] / 2;
+            const CZ = [sZ, sZ, sZ];
+            CZ[GZ] = aZ[GZ] + sZ, yZ(ZZ, fZ, IZ, CZ)
           }
       }
     }
 
-    function Ii(ii, ui, Ui, Wi, mi) {
-      for (let li = 0; li < 6; li++)
-        for (const Gi of [0, 1]) {
-          const [Ii, vi, Si] = [Gi + 2, Gi + 1, (Gi + 3) % 4], Pi = ii.length / 3;
-          for (const [ui, Ri] of [
-              [Gi, vi],
-              [Ii, vi],
-              [Ii, Si],
-              [Gi, Si]
+    function NZ(ZZ, fZ, QZ, GZ, pZ) {
+      for (let yZ = 0; yZ < 6; yZ++)
+        for (const rZ of [0, 1]) {
+          const [NZ, gZ, IZ] = [rZ + 2, rZ + 1, (rZ + 3) % 4], CZ = ZZ.length / 3;
+          for (const [fZ, sZ] of [
+              [rZ, gZ],
+              [NZ, gZ],
+              [NZ, IZ],
+              [rZ, IZ]
             ])
-            for (let Gi = 0; Gi < 3; Gi++) {
-              const Ii = ei[3 * (4 * li + ui) + Gi],
-                vi = ei[3 * (4 * li + Ri) + Gi];
-              ii.push((Ii + (vi - Ii) * mi) * Wi / 2 + Ui[Gi])
+            for (let rZ = 0; rZ < 3; rZ++) {
+              const NZ = aZ[3 * (4 * yZ + fZ) + rZ],
+                gZ = aZ[3 * (4 * yZ + sZ) + rZ];
+              ZZ.push((NZ + (gZ - NZ) * pZ) * GZ / 2 + QZ[rZ])
             }
-          for (const ii of Ri) ui.push(Pi + ii)
+          for (const ZZ of sZ) fZ.push(CZ + ZZ)
         }
     }
 
-    function vi(ii, ui, Ui) {
-      const ei = [ui[0] - ii[0], ui[1] - ii[1], ui[2] - ii[2]],
-        Ri = [(ii[0] + ui[0]) / 2, (ii[1] + ui[1]) / 2, (ii[2] + ui[2]) / 2],
-        Wi = [];
-      for (let mi = 0; mi < 3; mi++) {
-        const li = (mi + 1) % 3,
-          Gi = (mi + 2) % 3;
-        for (const Ii of [ii[li], ui[li]])
-          for (const vi of [ii[Gi], ui[Gi]]) {
-            const ii = [0, 0, 0],
-              ui = [Ui, Ui, Ui];
-            ii[mi] = Ri[mi], ui[mi] = ei[mi] + Ui, ii[li] = Ii, ii[Gi] = vi, Wi.push([ii, ui])
+    function gZ(ZZ, fZ, QZ) {
+      const aZ = [fZ[0] - ZZ[0], fZ[1] - ZZ[1], fZ[2] - ZZ[2]],
+        sZ = [(ZZ[0] + fZ[0]) / 2, (ZZ[1] + fZ[1]) / 2, (ZZ[2] + fZ[2]) / 2],
+        GZ = [];
+      for (let pZ = 0; pZ < 3; pZ++) {
+        const yZ = (pZ + 1) % 3,
+          rZ = (pZ + 2) % 3;
+        for (const NZ of [ZZ[yZ], fZ[yZ]])
+          for (const gZ of [ZZ[rZ], fZ[rZ]]) {
+            const ZZ = [0, 0, 0],
+              fZ = [QZ, QZ, QZ];
+            ZZ[pZ] = sZ[pZ], fZ[pZ] = aZ[pZ] + QZ, ZZ[yZ] = NZ, ZZ[rZ] = gZ, GZ.push([ZZ, fZ])
           }
       }
-      return Wi
+      return GZ
     }
 
-    function Si(ii, ui, Ui) {
-      const ei = ui[0][0],
-        Ri = [],
-        Wi = [];
-      for (const [mi, Gi] of ui) li(Ri, Wi, [mi[0] - ei[0], mi[1] - ei[1], mi[2] - ei[2]], Gi);
-      return ii.createGameMesh({
-        positions: Ri,
-        indices: Wi
-      }, Ui, ei)
+    function IZ(ZZ, fZ, QZ) {
+      const aZ = fZ[0][0],
+        sZ = [],
+        GZ = [];
+      for (const [pZ, rZ] of fZ) yZ(sZ, GZ, [pZ[0] - aZ[0], pZ[1] - aZ[1], pZ[2] - aZ[2]], rZ);
+      return ZZ.createGameMesh({
+        positions: sZ,
+        indices: GZ
+      }, QZ, aZ)
     }
 
-    function Pi(ii, ui, Ui, ei) {
-      const Ri = [],
-        Wi = [];
-      for (const [mi, Gi, Ii, vi, Si, Pi] of ui) li(Ri, Wi, [vi + .5, Si + .5, Pi + .5], [mi, Gi, Ii]);
-      return ii.createGameMesh({
-        positions: Ri,
-        indices: Wi
-      }, Ui, ei)
+    function CZ(ZZ, fZ, QZ, aZ) {
+      const sZ = [],
+        GZ = [];
+      for (const [pZ, rZ, NZ, gZ, IZ, CZ] of fZ) yZ(sZ, GZ, [gZ + .5, IZ + .5, CZ + .5], [pZ, rZ, NZ]);
+      return ZZ.createGameMesh({
+        positions: sZ,
+        indices: GZ
+      }, QZ, aZ)
     }
 
-    function Di(ii, ui, Ui, Wi, mi) {
-      let [li, Gi, Ii] = Ui, [vi, Si, Pi] = Wi;
-      const Di = ii.length / 3;
-      for (let Ri = 4 * mi; Ri < 4 * mi + 4; Ri++) ii.push(ei[3 * Ri] * vi / 2 + li, ei[3 * Ri + 1] * Si / 2 + Gi, ei[3 * Ri + 2] * Pi / 2 + Ii);
-      for (const ei of Ri) ui.push(Di + ei)
+    function KZ(ZZ, fZ, QZ, GZ, pZ) {
+      let [yZ, rZ, NZ] = QZ, [gZ, IZ, CZ] = GZ;
+      const KZ = ZZ.length / 3;
+      for (let sZ = 4 * pZ; sZ < 4 * pZ + 4; sZ++) ZZ.push(aZ[3 * sZ] * gZ / 2 + yZ, aZ[3 * sZ + 1] * IZ / 2 + rZ, aZ[3 * sZ + 2] * CZ / 2 + NZ);
+      for (const aZ of sZ) fZ.push(KZ + aZ)
     }
   },
-  13199: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Wi,
-      e: () => Ri
+  13353: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => GZ,
+      h: () => sZ
     });
-    var ei = Ui(31);
-    const Ri = "localBlockBroken";
+    var aZ = QZ(23);
+    const sZ = "localBlockBroken";
 
-    function Wi() {
+    function GZ() {
       return {
-        onPlayerChangeBlock(ii, ui, Ui, Wi, mi, li) {
-          "Air" === li && ei.h.dS(Ri)
+        onPlayerChangeBlock(ZZ, fZ, QZ, GZ, pZ, yZ) {
+          "Air" === yZ && aZ.l.jI(sZ)
         }
       }
     }
   },
-  42545: (ii, ui, Ui) => {
-    function ei(ii, ui) {
-      return null === ii || null === ui ? ii === ui : ii[0] === ui[0] && ii[1] === ui[1] && ii[2] === ui[2]
+  43118: (ZZ, fZ, QZ) => {
+    function aZ(ZZ, fZ) {
+      return null === ZZ || null === fZ ? ZZ === fZ : ZZ[0] === fZ[0] && ZZ[1] === fZ[1] && ZZ[2] === fZ[2]
     }
 
-    function Ri(ii) {
-      return [ii[0] + .5, ii[1] + .5, ii[2] + .5]
+    function sZ(ZZ) {
+      return [ZZ[0] + .5, ZZ[1] + .5, ZZ[2] + .5]
     }
-    Ui.d(ui, {
-      c: () => Ri,
-      g: () => ei
+    QZ.d(fZ, {
+      c: () => sZ,
+      g: () => aZ
     })
   },
-  65248: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      A: () => Yi,
-      C: () => vi,
-      G: () => di,
-      J: () => si,
-      c: () => Di,
-      g: () => Si,
-      j: () => Pi,
-      m: () => Zi,
-      p: () => Qi,
-      t: () => Xi,
-      w: () => zi
+  65976: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      C: () => nZ,
+      e: () => KZ,
+      h: () => IZ,
+      j: () => CZ,
+      k: () => vZ,
+      m: () => qZ,
+      p: () => uZ,
+      q: () => zZ,
+      u: () => hZ,
+      w: () => gZ,
+      z: () => oZ
     });
-    var ei = Ui(10003),
-      Ri = Ui(10103),
-      Wi = Ui(10108),
-      mi = Ui(10115);
-    let li;
+    var aZ = QZ(10264),
+      sZ = QZ(10352),
+      GZ = QZ(10360),
+      pZ = QZ(10365);
+    let yZ;
 
-    function Gi(ii, ui, Ui) {
-      return 64 * (ii - 1 + Number(ii === Wi.m && void 0 !== Ui && (0, Wi.db)(ui, Ui))) + ui
+    function rZ(ZZ, fZ, QZ) {
+      return 64 * (ZZ - 1 + Number(ZZ === GZ.o && void 0 !== QZ && (0, GZ.Z)(fZ, QZ))) + fZ
     }
 
-    function Ii() {
-      if (li) return li;
-      let ii = 0;
-      for (const Ri of Object.keys(ei.n)) ii = Math.max(ii, ei.n[Ri].id);
-      const ui = {
-          rootOf: new Uint16Array(ii + 1),
-          maskOf: new Int8Array(ii + 1).fill(-1),
+    function NZ() {
+      if (yZ) return yZ;
+      let ZZ = 0;
+      for (const sZ of Object.keys(aZ.j)) ZZ = Math.max(ZZ, aZ.j[sZ].id);
+      const fZ = {
+          rootOf: new Uint16Array(ZZ + 1),
+          maskOf: new Int8Array(ZZ + 1).fill(-1),
           variants: new Map,
-          joinableOf: new Uint8Array(ii + 1),
-          fixedOf: new Uint8Array(ii + 1),
-          paneAxisOf: new Uint8Array(ii + 1),
-          paneRootOf: new Uint16Array(ii + 1),
-          paneArmsOf: new Uint8Array(ii + 1),
-          paneSheetOf: new Uint8Array(ii + 1),
+          joinableOf: new Uint8Array(ZZ + 1),
+          fixedOf: new Uint8Array(ZZ + 1),
+          paneAxisOf: new Uint8Array(ZZ + 1),
+          paneRootOf: new Uint16Array(ZZ + 1),
+          paneArmsOf: new Uint8Array(ZZ + 1),
+          paneSheetOf: new Uint8Array(ZZ + 1),
           paneVariants: new Map,
-          lookOf: new Uint16Array(ii + 1)
+          lookOf: new Uint16Array(ZZ + 1)
         },
-        Ui = (ii, Ui, Ri, mi, li, Ii, vi) => {
-          const Si = (0, ei.q)(li);
-          ui.paneAxisOf[Si] = Ri, ui.paneRootOf[Si] = ii, Ri === Wi.m && (ui.paneArmsOf[Si] = mi & Wi.c), ui.paneSheetOf[Si] = null !== vi && void 0 !== vi ? vi : 0, ui.lookOf[Si] = Ui, Ii && (ui.rootOf[Si] = ii, ui.maskOf[Si] = mi, ui.joinableOf[Si] = Ri === Wi.m ? 0 : (0, Wi.K)(Ri));
-          let Pi = ui.paneVariants.get(ii);
-          Pi || (Pi = [], ui.paneVariants.set(ii, Pi)), Pi[Gi(Ri, mi, vi)] = Si
+        QZ = (ZZ, QZ, sZ, pZ, yZ, NZ, gZ) => {
+          const IZ = (0, aZ.k)(yZ);
+          fZ.paneAxisOf[IZ] = sZ, fZ.paneRootOf[IZ] = ZZ, sZ === GZ.o && (fZ.paneArmsOf[IZ] = pZ & GZ.d), fZ.paneSheetOf[IZ] = null !== gZ && void 0 !== gZ ? gZ : 0, fZ.lookOf[IZ] = QZ, NZ && (fZ.rootOf[IZ] = ZZ, fZ.maskOf[IZ] = pZ, fZ.joinableOf[IZ] = sZ === GZ.o ? 0 : (0, GZ.I)(sZ));
+          let CZ = fZ.paneVariants.get(ZZ);
+          CZ || (CZ = [], fZ.paneVariants.set(ZZ, CZ)), CZ[rZ(sZ, pZ, gZ)] = IZ
         },
-        Ii = (ii, ui, ei, Ri, mi) => {
-          const li = (0, Wi.O)(ei);
-          for (const Gi of (0, Wi.hb)(ei) ? [li, (0, Wi.mb)(li)] : [(0, Wi.I)(ei)]) Ui(ii, ui, Wi.m, ei, (0, Wi.$)(Ri, Wi.m, ei, Gi), mi, Gi)
+        NZ = (ZZ, fZ, aZ, sZ, pZ) => {
+          const yZ = (0, GZ.K)(aZ);
+          for (const rZ of (0, GZ.$)(aZ) ? [yZ, (0, GZ.db)(yZ)] : [(0, GZ.F)(aZ)]) QZ(ZZ, fZ, GZ.o, aZ, (0, GZ.W)(sZ, GZ.o, aZ, rZ), pZ, rZ)
         };
-      for (const mi of Object.keys(ei.n)) {
-        const ii = ei.n[mi];
-        if (Number.isNaN(Number(mi)) && "" === ii.meta.metaStr)
-          if ((0, Ri.t)(mi, ei.n)) {
-            const li = [];
-            for (let Ui = 0; Ui <= Ri.b; Ui++) {
-              const Wi = (0, ei.q)((0, Ri.s)(mi, Ui));
-              li.push(Wi), ui.rootOf[Wi] = ii.id, ui.maskOf[Wi] = Ui, ui.joinableOf[Wi] = Ri.b, Wi !== ii.id && 0 !== Ui && (ui.lookOf[Wi] = ii.id)
+      for (const pZ of Object.keys(aZ.j)) {
+        const ZZ = aZ.j[pZ];
+        if (Number.isNaN(Number(pZ)) && "" === ZZ.meta.metaStr)
+          if ((0, sZ.w)(pZ, aZ.j)) {
+            const yZ = [];
+            for (let QZ = 0; QZ <= sZ.e; QZ++) {
+              const GZ = (0, aZ.k)((0, sZ.v)(pZ, QZ));
+              yZ.push(GZ), fZ.rootOf[GZ] = ZZ.id, fZ.maskOf[GZ] = QZ, fZ.joinableOf[GZ] = sZ.e, GZ !== ZZ.id && 0 !== QZ && (fZ.lookOf[GZ] = ZZ.id)
             }
-            ui.variants.set(ii.id, li);
-            const Gi = (0, ei.q)((0, Wi.W)(mi), !0);
-            if (null !== Gi) {
-              for (const ui of [Wi.h, Wi.g])
-                for (const ei of (0, Wi.S)(ui)) Ui(Gi, ii.id, ui, ei, (0, Wi.$)((0, Wi.W)(mi), ui, ei), !0, ui);
-              for (const ui of Wi.l)
-                for (const Ui of Wi.r) Ii(Gi, ii.id, ui | Ui, (0, Wi.W)(mi), !0)
+            fZ.variants.set(ZZ.id, yZ);
+            const rZ = (0, aZ.k)((0, GZ.P)(pZ), !0);
+            if (null !== rZ) {
+              for (const fZ of [GZ.i, GZ.f])
+                for (const aZ of (0, GZ.O)(fZ)) QZ(rZ, ZZ.id, fZ, aZ, (0, GZ.W)((0, GZ.P)(pZ), fZ, aZ), !0, fZ);
+              for (const fZ of GZ.m)
+                for (const QZ of GZ.t) NZ(rZ, ZZ.id, fZ | QZ, (0, GZ.P)(pZ), !0)
             }
-          } else if ((0, Wi.jb)(mi)) {
-          const ui = (0, Wi.W)(mi),
-            Ri = (0, ei.q)(ui, !0);
-          if (null !== Ri) {
-            for (const ei of [Wi.h, Wi.g]) Ui(Ri, ii.id, ei, 0, (0, Wi.pb)(ui, ei), !1, ei);
-            for (const Ui of Wi.l) Ii(Ri, ii.id, Ui, ui, !1)
+          } else if ((0, GZ.cb)(pZ)) {
+          const fZ = (0, GZ.P)(pZ),
+            sZ = (0, aZ.k)(fZ, !0);
+          if (null !== sZ) {
+            for (const aZ of [GZ.i, GZ.f]) QZ(sZ, ZZ.id, aZ, 0, (0, GZ.hb)(fZ, aZ), !1, aZ);
+            for (const QZ of GZ.m) NZ(sZ, ZZ.id, QZ, fZ, !1)
           }
         }
       }
-      for (const Wi of Object.keys(ei.n)) {
-        var vi;
-        const ii = ei.n[Wi];
-        if (!Number.isNaN(Number(Wi)) || !0 !== ii.connectedTexture || !((0, mi.u)(Wi) in ei.n)) continue;
-        const Ui = (0, mi.r)(null !== (vi = ii.texturePerSide) && void 0 !== vi ? vi : []),
-          li = [];
-        for (let Gi = 0; Gi < 16; Gi++) {
-          const Ii = (0, mi.t)(Ui, Gi),
-            vi = (0, ei.q)((0, mi.v)(Wi, Ii, Ui));
-          li[Ii] = vi, ui.rootOf[vi] = ii.id, ui.maskOf[vi] = Ii, ui.joinableOf[vi] = Ri.b & ~Ui, ui.fixedOf[vi] = Ui
+      for (const GZ of Object.keys(aZ.j)) {
+        var gZ;
+        const ZZ = aZ.j[GZ];
+        if (!Number.isNaN(Number(GZ)) || !0 !== ZZ.connectedTexture || !((0, pZ.w)(GZ) in aZ.j)) continue;
+        const QZ = (0, pZ.p)(null !== (gZ = ZZ.texturePerSide) && void 0 !== gZ ? gZ : []),
+          yZ = [];
+        for (let rZ = 0; rZ < 16; rZ++) {
+          const NZ = (0, pZ.s)(QZ, rZ),
+            gZ = (0, aZ.k)((0, pZ.y)(GZ, NZ, QZ));
+          yZ[NZ] = gZ, fZ.rootOf[gZ] = ZZ.id, fZ.maskOf[gZ] = NZ, fZ.joinableOf[gZ] = sZ.e & ~QZ, fZ.fixedOf[gZ] = QZ
         }
-        ui.variants.set(ii.id, li)
+        fZ.variants.set(ZZ.id, yZ)
       }
-      return li = ui, ui
+      return yZ = fZ, fZ
     }
 
-    function vi(ii) {
-      return Ii().rootOf[ii] || void 0
+    function gZ(ZZ) {
+      return NZ().rootOf[ZZ] || void 0
     }
 
-    function Si(ii) {
-      var ui;
-      return null !== (ui = Ii().maskOf[ii]) && void 0 !== ui ? ui : -1
+    function IZ(ZZ) {
+      var fZ;
+      return null !== (fZ = NZ().maskOf[ZZ]) && void 0 !== fZ ? fZ : -1
     }
 
-    function Pi(ii) {
-      var ui;
-      return null !== (ui = Ii().joinableOf[ii]) && void 0 !== ui ? ui : 0
+    function CZ(ZZ) {
+      var fZ;
+      return null !== (fZ = NZ().joinableOf[ZZ]) && void 0 !== fZ ? fZ : 0
     }
 
-    function Di(ii) {
-      var ui;
-      return null !== (ui = Ii().fixedOf[ii]) && void 0 !== ui ? ui : 0
+    function KZ(ZZ) {
+      var fZ;
+      return null !== (fZ = NZ().fixedOf[ZZ]) && void 0 !== fZ ? fZ : 0
     }
 
-    function Zi(ii) {
-      var ui;
-      return null !== (ui = Ii().paneAxisOf[ii]) && void 0 !== ui ? ui : 0
+    function vZ(ZZ) {
+      var fZ;
+      return null !== (fZ = NZ().paneAxisOf[ZZ]) && void 0 !== fZ ? fZ : 0
     }
 
-    function Xi(ii) {
-      return Ii().paneRootOf[ii] || void 0
+    function uZ(ZZ) {
+      return NZ().paneRootOf[ZZ] || void 0
     }
 
-    function Qi(ii) {
-      var ui;
-      return null !== (ui = Ii().paneArmsOf[ii]) && void 0 !== ui ? ui : 0
+    function qZ(ZZ) {
+      var fZ;
+      return null !== (fZ = NZ().paneArmsOf[ZZ]) && void 0 !== fZ ? fZ : 0
     }
 
-    function zi(ii) {
-      return Ii().paneSheetOf[ii] || void 0
+    function zZ(ZZ) {
+      return NZ().paneSheetOf[ZZ] || void 0
     }
 
-    function Yi(ii, ui, Ui, ei) {
-      var Ri;
-      if (ui === Wi.m && (0, Wi.hb)(Ui) && void 0 === ei) throw new Error(`The L of ${ii} with joins ${Ui} needs its sheet`);
-      const mi = 0 === (Ui & ~(ui === Wi.m ? 63 : (0, Wi.K)(ui))) ? null === (Ri = Ii().paneVariants.get(ii)) || void 0 === Ri ? void 0 : Ri[Gi(ui, Ui, ei)] : void 0;
-      if (void 0 === mi) throw new Error(`No glass pane variant of ${ii} across ${ui} with joins ${Ui}`);
-      return mi
+    function hZ(ZZ, fZ, QZ, aZ) {
+      var sZ;
+      if (fZ === GZ.o && (0, GZ.$)(QZ) && void 0 === aZ) throw new Error(`The L of ${ZZ} with joins ${QZ} needs its sheet`);
+      const pZ = 0 === (QZ & ~(fZ === GZ.o ? 63 : (0, GZ.I)(fZ))) ? null === (sZ = NZ().paneVariants.get(ZZ)) || void 0 === sZ ? void 0 : sZ[rZ(fZ, QZ, aZ)] : void 0;
+      if (void 0 === pZ) throw new Error(`No glass pane variant of ${ZZ} across ${fZ} with joins ${QZ}`);
+      return pZ
     }
 
-    function di(ii, ui) {
-      const Ui = vi(ii),
-        ei = Zi(ii);
-      if (void 0 === Ui) throw new Error(`${ii} is no connected glass`);
-      return 0 === ei ? function(ii, ui) {
-        var Ui;
-        const ei = null === (Ui = Ii().variants.get(ii)) || void 0 === Ui ? void 0 : Ui[ui];
-        if (void 0 === ei) throw new Error(`No connected glass variant of ${ii} with joins ${ui}`);
-        return ei
-      }(Ui, ui) : Yi(Ui, ei, ui, zi(ii))
+    function oZ(ZZ, fZ) {
+      const QZ = gZ(ZZ),
+        aZ = vZ(ZZ);
+      if (void 0 === QZ) throw new Error(`${ZZ} is no connected glass`);
+      return 0 === aZ ? function(ZZ, fZ) {
+        var QZ;
+        const aZ = null === (QZ = NZ().variants.get(ZZ)) || void 0 === QZ ? void 0 : QZ[fZ];
+        if (void 0 === aZ) throw new Error(`No connected glass variant of ${ZZ} with joins ${fZ}`);
+        return aZ
+      }(QZ, fZ) : hZ(QZ, aZ, fZ, zZ(ZZ))
     }
 
-    function si(ii, ui) {
-      const Ui = vi(ii),
-        ei = Zi(ii);
-      return void 0 !== Ui && ei !== Wi.m && vi(ui) === Ui && Zi(ui) === ei
+    function nZ(ZZ, fZ) {
+      const QZ = gZ(ZZ),
+        aZ = vZ(ZZ);
+      return void 0 !== QZ && aZ !== GZ.o && gZ(fZ) === QZ && vZ(fZ) === aZ
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

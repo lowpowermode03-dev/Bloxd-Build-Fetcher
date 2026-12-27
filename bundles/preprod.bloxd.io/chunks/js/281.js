@@ -1,1393 +1,1205 @@
 export const id = 281;
-export const ids = [279, 281];
+export const ids = [280, 281];
 export const modules = {
-  42136: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      openTeamRace: () => hu,
-      showTeamRaceResult: () => gu
+  42649: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      GiftOpening: () => pf
     });
-    Ui(4977), Ui(39497), Ui(39499);
-    var ei = Ui(1320),
-      Ri = Ui.n(ei),
-      Wi = Ui(80),
-      mi = Ui(1470),
-      li = Ui(1803),
-      Gi = Ui(5434),
-      Ii = Ui(39004),
-      vi = Ui(38983),
-      Si = Ui(4864),
-      Pi = Ui(4359),
-      Di = Ui(1845),
-      Zi = Ui(3235),
-      Xi = Ui(1939),
-      Qi = Ui(1397),
-      zi = (Ui(5557), Ui(2696)),
-      Yi = Ui(4013),
-      di = Ui(5168),
-      si = Ui(2990),
-      Oi = Ui(2067),
-      ti = Ui(4492),
-      Ti = Ui(5259),
-      qi = Ui(4469),
-      gi = Ui(4054),
-      ri = Ui(39463),
-      ki = Ui(3240),
-      ji = Ui(4933),
-      ni = Ui(1960),
-      Vi = Ui(7432),
-      Hi = Ui(1366);
+    var aZ = QZ(74),
+      sZ = QZ(1360),
+      GZ = QZ.n(sZ),
+      pZ = QZ(1509),
+      yZ = QZ(20),
+      rZ = QZ(1937),
+      NZ = QZ(4822),
+      gZ = QZ(7453),
+      IZ = QZ(1909),
+      CZ = QZ(1829),
+      KZ = QZ(4513),
+      vZ = QZ(4811),
+      uZ = QZ(4500),
+      qZ = QZ(1422),
+      zZ = QZ(6494),
+      hZ = QZ(1395);
+    const oZ = {
+      festive: "\ud83c\udf84 \u26c4 \ud83c\udf81",
+      sweater: "\u2744"
+    };
 
-    function Ei(ii, ui) {
-      return ii(`teamRace:team_${ui}`)
-    }
-
-    function fi(ii) {
-      return `TeamRaceTeam-${ii}`
-    }
-
-    function Ni(ii) {
+    function nZ(ZZ) {
       let {
-        team: ui
-      } = ii;
-      const {
-        t: Ui
-      } = (0, mi.H)();
-      return (0, Hi.jsxs)("span", {
-        className: Ri()("TeamRaceTeamName", fi(ui)),
-        children: [(0, Hi.jsx)(Vi.b, {
-          team: ui
-        }), " ", Ei(Ui, ui)]
-      })
-    }
-
-    function yi(ii) {
-      const [ui, Ui] = ii.teams, ei = ui.superGems + Ui.superGems;
-      if (ei <= 0 || ui.superGems === Ui.superGems) return [50, 50];
-      const Ri = ui.superGems > Ui.superGems,
-        [Wi, mi] = Ri ? [ui.superGems, Ui.superGems] : [Ui.superGems, ui.superGems],
-        li = mi > 0 ? Math.min(Math.ceil(100 * Wi / ei), 99) : 100;
-      return Ri ? [li, 100 - li] : [100 - li, li]
-    }
-
-    function Ki(ii) {
-      let {
-        race: ui
-      } = ii;
-      const {
-        t: Ui
-      } = (0, mi.H)(), [ei, li] = ui.teams, Gi = yi(ui), Ii = Gi[0], [vi, Si] = (0, Wi.useState)(50);
-      return (0, Wi.useEffect)((() => {
-        const ii = requestAnimationFrame((() => {
-          Si(Ii)
-        }));
-        return () => {
-          cancelAnimationFrame(ii)
-        }
-      }), [Ii]), (0, Hi.jsxs)("div", {
-        className: "TeamRaceVersus",
-        children: [(0, Hi.jsx)("div", {
-          className: "TeamRaceVersusTeams",
-          children: ui.teams.map(((ii, ei) => {
-            let {
-              team: mi
-            } = ii;
-            return (0, Hi.jsxs)(Wi.Fragment, {
-              children: [1 === ei && (0, Hi.jsx)("div", {
-                className: "TeamRaceVs",
-                children: Ui("teamRace:vs")
-              }), (0, Hi.jsxs)("div", {
-                className: Ri()("TeamRaceCrest", fi(mi), {
-                  TeamRaceCrestOwn: mi === ui.own.team
-                }),
-                children: [(0, Hi.jsx)("div", {
-                  className: "TeamRaceCrestEmblem",
-                  children: (0, Hi.jsx)(Vi.b, {
-                    team: mi,
-                    large: !0
-                  })
-                }), (0, Hi.jsxs)("div", {
-                  className: "TeamRaceCrestText",
-                  children: [(0, Hi.jsx)("span", {
-                    className: "TeamRaceTeamName",
-                    children: Ei(Ui, mi)
-                  }), (0, Hi.jsx)("span", {
-                    className: "TeamRaceShare",
-                    children: Ui("teamRace:share", {
-                      share: Gi[ei]
-                    })
-                  })]
+        wrap: fZ,
+        className: QZ,
+        rootRef: aZ,
+        bodyRef: sZ,
+        lidRef: pZ,
+        seamRef: yZ
+      } = ZZ;
+      const rZ = oZ[fZ];
+      return (0, hZ.jsxs)("div", {
+        className: GZ()("GiftBox", `GiftBoxWrap_${fZ}`, QZ),
+        ref: aZ,
+        children: [(0, hZ.jsx)("div", {
+          className: "GiftBoxPlinth"
+        }), (0, hZ.jsxs)("div", {
+          className: "GiftBoxBody",
+          ref: sZ,
+          children: [(0, hZ.jsxs)("div", {
+            className: "GiftBoxCube",
+            children: [(0, hZ.jsxs)("div", {
+              className: "GiftBoxFace GiftBoxFront",
+              children: [rZ && (0, hZ.jsx)("span", {
+                className: "GiftBoxPrint",
+                children: rZ
+              }), "blocks" === fZ && (0, hZ.jsxs)("svg", {
+                className: "GiftBoxCracks",
+                viewBox: "0 0 100 80",
+                "aria-hidden": !0,
+                children: [(0, hZ.jsx)("polyline", {
+                  points: "50,0 44,18 56,30 47,48 58,62 52,80"
+                }), (0, hZ.jsx)("polyline", {
+                  points: "44,18 24,26 14,44"
+                }), (0, hZ.jsx)("polyline", {
+                  points: "56,30 78,36 90,58"
                 })]
               })]
-            }, mi)
-          }))
-        }), (0, Hi.jsxs)("div", {
-          className: Ri()("TeamRaceTugBar", fi(li.team)),
-          role: "img",
-          "aria-label": Ui("teamRace:sharesA11y", {
-            first: Ei(Ui, ei.team),
-            firstShare: Gi[0],
-            second: Ei(Ui, li.team),
-            secondShare: Gi[1]
-          }),
-          children: [(0, Hi.jsx)("div", {
-            className: Ri()("TeamRaceTugFill", fi(ei.team)),
-            style: {
-              transform: `scaleX(${vi/100})`
-            }
-          }), (0, Hi.jsx)("div", {
-            className: "TeamRaceTugEdge",
-            style: {
-              transform: `translateX(${vi}%)`
-            }
+            }), (0, hZ.jsx)("div", {
+              className: "GiftBoxFace GiftBoxSide"
+            }), (0, hZ.jsxs)("div", {
+              className: "GiftBoxLid",
+              ref: pZ,
+              children: [(0, hZ.jsx)("div", {
+                className: "GiftBoxFace GiftBoxLidFront"
+              }), (0, hZ.jsx)("div", {
+                className: "GiftBoxFace GiftBoxLidSide"
+              }), (0, hZ.jsx)("div", {
+                className: "GiftBoxFace GiftBoxLidTop"
+              }), (0, hZ.jsxs)("div", {
+                className: "GiftBoxBow",
+                children: [(0, hZ.jsx)("div", {
+                  className: "GiftBoxBowLoop GiftBoxBowLeft"
+                }), (0, hZ.jsx)("div", {
+                  className: "GiftBoxBowLoop GiftBoxBowRight"
+                }), (0, hZ.jsx)("div", {
+                  className: "GiftBoxBowKnot"
+                })]
+              })]
+            })]
+          }), (0, hZ.jsx)("div", {
+            className: "GiftBoxSeam",
+            ref: yZ
           })]
         })]
       })
     }
+    var JZ = QZ(7220),
+      cZ = QZ(5492),
+      bZ = QZ(4066);
 
-    function ci(ii) {
-      let {
-        race: ui
-      } = ii;
+    function AZ(ZZ, fZ) {
+      const [QZ] = fZ.cosmeticPacks;
+      return void 0 !== QZ ? (0, bZ.i)(QZ) : fZ.superDays > 0 ? ZZ("paymentHistory:superRankDays", {
+        count: fZ.superDays
+      }) : fZ.hyperDays > 0 ? ZZ("paymentHistory:hyperRankDays", {
+        count: fZ.hyperDays
+      }) : void 0 !== fZ.seasonPassLevel ? ZZ("paymentHistory:seasonPassLevel", {
+        level: fZ.seasonPassLevel
+      }) : ZZ("paymentHistory:premiumCurrency", {
+        count: fZ.premiumCurrency
+      })
+    }
+
+    function WZ(ZZ) {
+      var fZ, QZ;
       const {
-        t: Ui,
-        selectedLanguage: ei
-      } = (0, mi.H)();
-      if (Date.now() >= ui.endsAtMs) {
-        const ii = (0, mi.g)(ei.code, "teamRace:raceOver", ui.fixAtMs, {
-          day: "numeric",
-          month: "short"
+        t: aZ
+      } = (0, pZ.J)(), sZ = (0, cZ.h)(null !== (fZ = ZZ.message) && void 0 !== fZ ? fZ : "");
+      return null === sZ ? null : aZ(sZ.key, {
+        name: ZZ.recipientName,
+        tier: null !== (QZ = ZZ.tierLabel) && void 0 !== QZ ? QZ : ""
+      })
+    }
+
+    function SZ(ZZ) {
+      let {
+        gift: fZ,
+        shown: QZ
+      } = ZZ;
+      const {
+        t: aZ
+      } = (0, pZ.J)(), sZ = WZ(fZ);
+      return (0, hZ.jsxs)("div", {
+        className: GZ()("GiftOpeningCard", {
+          GiftOpeningCardShown: QZ
+        }),
+        children: [(0, hZ.jsx)("div", {
+          className: "GiftOpeningItem SmallTextBold",
+          children: AZ(aZ, fZ.items)
+        }), null !== sZ && (0, hZ.jsx)("div", {
+          className: "GiftOpeningCardMessage SmallTextLight",
+          children: sZ
+        }), (0, hZ.jsx)("div", {
+          className: "GiftOpeningFrom SmallTextLight",
+          children: fZ.senderName
+        })]
+      })
+    }
+
+    function LZ(ZZ) {
+      let {
+        gift: fZ
+      } = ZZ;
+      const QZ = WZ(fZ);
+      return null === QZ ? null : (0, hZ.jsx)("div", {
+        className: "GiftOpeningIntroMessage SmallTextLight",
+        children: `"${QZ}"`
+      })
+    }
+
+    function eZ(ZZ) {
+      let {
+        gift: fZ,
+        preview: QZ,
+        analyticsValue: aZ,
+        onReplay: sZ,
+        onClose: GZ
+      } = ZZ;
+      const {
+        t: NZ
+      } = (0, pZ.J)(), {
+        gameState: gZ
+      } = (0, yZ.p)(["gameState"]), KZ = !QZ && fZ.items.cosmeticPacks.length > 0 && !(0, yZ.h)(gZ);
+      return (0, hZ.jsxs)("div", {
+        className: "GiftOpeningButtons",
+        children: [QZ && (0, hZ.jsxs)(IZ.d, {
+          className: "GiftOpeningButton",
+          touchPressOn: "pointerup",
+          onClick: sZ,
+          children: [(0, hZ.jsx)(CZ.d, {
+            name: "rotate-right"
+          }), " ", NZ("giftOpening:replay")]
+        }), KZ && (0, hZ.jsx)(IZ.d, {
+          className: "GiftOpeningButton",
+          padDefaultFocus: !0,
+          touchPressOn: "pointerup",
+          onClick: () => {
+            (0, rZ.reportAnalyticsClick)({
+              id: "gift.open_customise",
+              value: aZ
+            }), (0, bZ.x)(), GZ()
+          },
+          children: NZ("general:customize")
+        }), (0, hZ.jsx)(IZ.d, {
+          className: "GiftOpeningButton",
+          padDefaultFocus: !KZ,
+          touchPressOn: "pointerup",
+          onClick: GZ,
+          children: NZ(QZ ? "giftOpening:back" : "giftOpening:done")
+        })]
+      })
+    }
+    var MZ = QZ(39528);
+    const XZ = {
+        1: "harp_pling",
+        2: "exp_levelup",
+        3: "trumpetFlare"
+      },
+      dZ = {
+        wobble: "chestClose",
+        pop: "chestOpen",
+        sparkle: "exp_collect"
+      },
+      EZ = {
+        wobble: .55,
+        pop: .8,
+        sparkle: .4,
+        sting: .7
+      };
+
+    function tZ(ZZ, fZ) {
+      return "sting" === ZZ ? XZ[fZ] : dZ[ZZ]
+    }
+
+    function iZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      try {
+        MZ.soundManager.play(tZ(ZZ, fZ), EZ[ZZ]).rate(Math.pow(2, 2 * QZ / 12))
+      } catch (aZ) {
+        console.warn("[gift-opening] a sound failed to play", aZ)
+      }
+    }
+    const HZ = "cubic-bezier(0.22, 1, 0.36, 1)";
+    class PZ {
+      constructor(ZZ, fZ) {
+        this.parts = ZZ, this.options = fZ, this.phase = "arrive", this.timers = [], this.animations = [], this.opened = !1, this.popped = !1
+      }
+      setPhase(ZZ) {
+        this.phase = ZZ, this.options.onPhase(ZZ)
+      }
+      at(ZZ, fZ) {
+        this.timers.push(setTimeout(fZ, ZZ))
+      }
+      animate(ZZ, fZ, QZ) {
+        this.animations.push(ZZ.animate(fZ, {
+          fill: "forwards",
+          ...QZ
+        }))
+      }
+      markOpened() {
+        this.opened || (this.opened = !0, this.options.onOpened())
+      }
+      arrive() {
+        const {
+          timeline: ZZ,
+          reducedMotion: fZ
+        } = this.options, QZ = fZ ? [{
+          opacity: 0
+        }, {
+          opacity: 1
+        }] : [{
+          transform: "translateY(-140%) scale(0.9)",
+          opacity: 0,
+          easing: "cubic-bezier(0.55, 0, 1, 0.45)"
+        }, {
+          transform: "translateY(0) scale(1.14, 0.86)",
+          opacity: 1,
+          offset: .68
+        }, {
+          transform: "scale(0.95, 1.07)",
+          offset: .84
+        }, {
+          transform: "none"
+        }];
+        this.animate(this.parts.body, QZ, {
+          duration: fZ ? 200 : ZZ.arriveMs,
+          fill: "none"
+        }), this.at(fZ ? 200 : ZZ.arriveMs, (() => {
+          this.setPhase("wait")
+        }))
+      }
+      tap() {
+        switch (this.phase) {
+          case "wait":
+            return void(this.options.reducedMotion ? this.openQuietly() : this.charge());
+          case "charge":
+            return this.clearTimers(), this.cancelAnimations(), void this.burst(this.options.timeline.burstAt);
+          case "reveal":
+          case "card":
+            return void this.skip()
+        }
+      }
+      openQuietly() {
+        this.setPhase("reveal"), this.markOpened(), this.animate(this.parts.body, [{
+          opacity: 1
+        }, {
+          opacity: 0
+        }], {
+          duration: 300
+        }), this.animate(this.parts.character, [{
+          opacity: 0,
+          transform: "scale(0.95)"
+        }, {
+          opacity: 1,
+          transform: "none"
+        }], {
+          duration: 300
+        }), iZ("sting", this.options.tier), this.at(300, (() => {
+          this.setPhase("done")
+        }))
+      }
+      charge() {
+        const {
+          timeline: ZZ,
+          tier: fZ,
+          fx: QZ
+        } = this.options;
+        this.setPhase("charge");
+        const aZ = ZZ.wobbles,
+          sZ = ZZ.burstAt,
+          GZ = (ZZ.chargeMs - 80) / aZ.length,
+          pZ = [{
+            transform: "none",
+            offset: 0
+          }, {
+            transform: "scale(1.06, 0.92)",
+            offset: 80 / sZ
+          }];
+        aZ.forEach(((ZZ, QZ) => {
+          const aZ = 80 + QZ * GZ;
+          pZ.push({
+            transform: `rotate(${ZZ}deg) translateX(${.3*ZZ}px)`,
+            offset: (aZ + .3 * GZ) / sZ
+          }), pZ.push({
+            transform: `rotate(${-ZZ}deg) translateX(${.3*-ZZ}px)`,
+            offset: (aZ + .75 * GZ) / sZ
+          }), this.at(aZ, (() => {
+            iZ("wobble", fZ, QZ)
+          }))
+        })), pZ.push({
+          transform: "rotate(0deg)",
+          offset: ZZ.chargeMs / sZ
+        }), pZ.push({
+          transform: "scale(1.12, 0.84)",
+          offset: (ZZ.chargeMs + 40) / sZ
+        }), pZ.push({
+          transform: "scale(1.12, 0.84)",
+          offset: 1
+        }), this.animate(this.parts.body, pZ, {
+          duration: sZ
         });
-        return (0, Hi.jsx)("span", {
-          className: "TeamRaceOver SmallTextBold",
-          children: Ui("teamRace:raceOver", {
-            date: ii
+        const yZ = [{
+          opacity: 0,
+          transform: "translate(-50%, -50%) scale(0.6)"
+        }];
+        aZ.forEach(((ZZ, fZ) => {
+          const QZ = (fZ + 1) / (aZ.length + .5);
+          yZ.push({
+            opacity: QZ,
+            transform: `translate(-50%, -50%) scale(${.7+.5*QZ})`,
+            offset: (80 + (fZ + 1) * GZ) / sZ
           })
-        })
+        })), yZ.push({
+          opacity: 1,
+          transform: "translate(-50%, -50%) scale(1.3)"
+        }), this.animate(this.parts.seam, yZ, {
+          duration: sZ,
+          easing: "linear"
+        });
+        const rZ = this.parts.box.querySelector(".GiftBoxCracks");
+        rZ && this.animate(rZ, [{
+          opacity: 0
+        }, {
+          opacity: 1
+        }], {
+          duration: sZ,
+          easing: "steps(3, end)"
+        });
+        const {
+          x: NZ,
+          y: gZ
+        } = this.boxCentre();
+        null === QZ || void 0 === QZ || QZ.charge(NZ, gZ, ZZ.chargeMs), this.at(sZ, (() => {
+          this.burst(sZ)
+        }))
       }
-      return (0, Hi.jsxs)("span", {
-        className: "TeamRaceClock",
-        children: [(0, Hi.jsx)(Di.e, {
-          name: "hourglass"
-        }), (0, Hi.jsx)(ji.e, {
-          toTime: ui.endsAtMs,
-          short: !0
-        })]
-      })
-    }
-    const oi = "nova",
-      Fi = "hands_0";
-
-    function xi(ii) {
-      var ui;
-      return null !== (ui = ii.hyperPack) && void 0 !== ui ? ui : null
-    }
-
-    function ai(ii, ui) {
-      return "gloves" === ui ? {
-        pack: xi(ii),
-        cut: !1
-      } : "boots" === ui && null !== ii.restPack ? {
-        pack: ii.restPack,
-        cut: !1
-      } : {
-        pack: ii.topPack,
-        cut: "boots" === ui
-      }
-    }
-
-    function Ai(ii, ui) {
-      return null === ai(ii, ui).pack
-    }
-
-    function Mi(ii, ui) {
-      var Ui, ei;
-      if ("gloves" === ui) {
-        var Ri, Wi;
-        const ui = xi(ii);
-        return null !== (Ri = null === ui ? null : null === (Wi = (0, Gi.m)(ui)) || void 0 === Wi ? void 0 : Wi.cosmetics) && void 0 !== Ri ? Ri : {
-          hands: Fi
+      boxCentre() {
+        const ZZ = this.parts.box.getBoundingClientRect();
+        return {
+          x: ZZ.left + ZZ.width / 2,
+          y: ZZ.top + .45 * ZZ.height,
+          floorY: ZZ.bottom
         }
       }
-      const {
-        pack: mi,
-        cut: li
-      } = ai(ii, ui), Ii = null !== (Ui = null === mi ? null : null === (ei = (0, Gi.m)(mi)) || void 0 === ei ? void 0 : ei.cosmetics) && void 0 !== Ui ? Ui : Oi.b[oi].cosmetics;
-      return li ? {
-        shoes: Ii.shoes
-      } : Ii
-    }
-
-    function bi(ii) {
-      var ui;
-      let {
-        prizes: Ui,
-        piece: ei,
-        className: Wi,
-        onOpen: li
-      } = ii;
-      const {
-        t: Gi
-      } = (0, mi.H)(), {
-        pack: Ii,
-        cut: vi
-      } = ai(Ui, ei), Si = "gloves" === ei ? function(ii) {
-        var ui, Ui;
-        const ei = xi(ii);
-        return null !== (ui = null !== (Ui = null === ei ? null : (0, Ti.c)(ei)) && void 0 !== Ui ? Ui : (0, Ti.d)("hands", Fi)) && void 0 !== ui ? ui : (0, ki.f)(oi)
-      }(Ui) : null !== (ui = null === Ii ? null : (0, Ti.c)(Ii)) && void 0 !== ui ? ui : (0, ki.f)(oi), Pi = Ri()("TeamRaceArt", Wi, {
-        TeamRaceArtFeet: vi
-      }), Zi = (0, Hi.jsx)("img", {
-        src: Si,
-        alt: "",
-        draggable: !1
-      });
-      return void 0 === li ? (0, Hi.jsx)("div", {
-        className: Pi,
-        children: Zi
-      }) : (0, Hi.jsxs)("button", {
-        type: "button",
-        className: Ri()(Pi, "TeamRaceArtButton"),
-        "aria-label": Gi("teamRace:seePrize"),
-        onClick: li,
-        children: [Zi, (0, Hi.jsx)(Di.e, {
-          className: "TeamRaceArtZoom",
-          name: "magnifying-glass-plus"
-        })]
-      })
-    }
-
-    function Ji(ii, ui) {
-      const {
-        topPack: Ui,
-        restPack: ei
-      } = ii, Ri = xi(ii);
-      return (0, Wi.useMemo)((() => ({
-        cosmetics: Mi({
-          topPack: Ui,
-          restPack: ei,
-          hyperPack: Ri
-        }, ui),
-        emote: null
-      })), [Ui, ei, Ri, ui])
-    }
-
-    function wi(ii) {
-      let {
-        prizes: ui,
-        piece: Ui,
-        name: ei
-      } = ii;
-      const Ri = Ji(ui, Ui);
-      return (0, Hi.jsx)("div", {
-        className: "TeamRaceArt TeamRaceHeroArt TeamRaceHeroWorn",
-        role: "img",
-        "aria-label": ei,
-        children: (0, Hi.jsx)(ri.e, {
-          outfit: Ri,
-          fallback: (0, Hi.jsx)(bi, {
-            prizes: ui,
-            piece: Ui,
-            className: "TeamRaceHeroWornFallback"
+      burst(ZZ) {
+        const {
+          timeline: fZ,
+          tier: QZ,
+          fx: aZ
+        } = this.options;
+        if (this.popped) return;
+        this.popped = !0, this.markOpened();
+        const sZ = fZ => Math.max(0, fZ - ZZ),
+          GZ = {
+            duration: 620,
+            easing: HZ
+          };
+        this.animate(this.parts.lid, [{
+          transform: "translateY(-0.36em)"
+        }, {
+          transform: "translate(0.35em, -2.2em) rotateZ(26deg) rotateX(24deg)",
+          offset: .55
+        }, {
+          transform: "translate(0.6em, -3.2em) rotateZ(40deg) rotateX(40deg)"
+        }], GZ);
+        for (const NZ of this.parts.lid.querySelectorAll(":scope > *")) this.animate(NZ, [{
+          opacity: 1
+        }, {
+          opacity: 1,
+          offset: .55
+        }, {
+          opacity: 0
+        }], GZ);
+        if (this.animate(this.parts.body, [{
+            transform: "scale(1.12, 0.84)"
+          }, {
+            transform: "scale(0.94, 1.1)",
+            offset: .35
+          }, {
+            transform: "none"
+          }], {
+            duration: 260,
+            easing: "cubic-bezier(0.34, 1.56, 0.64, 1)"
+          }), this.animate(this.parts.seam, [{
+            opacity: 1,
+            transform: "translate(-50%, -50%) scale(1.3)"
+          }, {
+            opacity: 0,
+            transform: "translate(-50%, -50%) scale(3)"
+          }], {
+            duration: 380,
+            easing: HZ
+          }), fZ.flashAlpha > 0 && this.animate(this.parts.flash, [{
+            opacity: 0
+          }, {
+            opacity: fZ.flashAlpha,
+            offset: .2
+          }, {
+            opacity: 0
+          }], {
+            duration: 320,
+            easing: "ease-out"
+          }), this.animate(this.parts.ring, [{
+            opacity: .9,
+            transform: "translate(-50%, -50%) scale(0.2)"
+          }, {
+            opacity: 0,
+            transform: "translate(-50%, -50%) scale(3.6)"
+          }], {
+            duration: 520,
+            easing: HZ
+          }), this.animate(this.parts.beam, [{
+            opacity: 0,
+            transform: "translateX(-50%) scaleY(0)"
+          }, {
+            opacity: 1,
+            transform: "translateX(-50%) scaleY(1)",
+            offset: .25
+          }, {
+            opacity: 0,
+            transform: "translateX(-50%) scaleY(1) scaleX(0.3)"
+          }], {
+            duration: 900,
+            easing: HZ
+          }), fZ.kickPx > 0) {
+          const ZZ = fZ.kickPx;
+          this.animate(this.parts.shake, [{
+            transform: "none"
+          }, {
+            transform: `translate(${ZZ}px, ${-ZZ}px)`
+          }, {
+            transform: `translate(${.7*-ZZ}px, ${.5*ZZ}px)`
+          }, {
+            transform: `translate(${.4*ZZ}px, ${.3*ZZ}px)`
+          }, {
+            transform: "none"
+          }], {
+            duration: 300,
+            easing: "linear",
+            fill: "none"
           })
-        })
-      })
-    }
-
-    function Bi(ii, ui) {
-      return "gloves" === ui || "boots" === ui && (null !== ii.restPack || null === ii.topPack)
-    }
-
-    function Li(ii) {
-      let {
-        prizes: ui,
-        piece: Ui,
-        reveal: ei = !1,
-        onOpen: li,
-        name: Gi = "",
-        children: Ii
-      } = ii;
-      const {
-        t: vi
-      } = (0, mi.H)(), Si = (0, Wi.useRef)(null);
-      return (0, ni.e)(Si), (0, Hi.jsxs)("div", {
-        className: Ri()("TeamRaceHero", {
-          TeamRaceHeroReveal: ei
-        }),
-        children: [(0, Hi.jsx)("div", {
-          ref: Si,
-          className: "TeamRaceRays",
-          "aria-hidden": !0
-        }), ei && (0, Hi.jsx)(Ci, {}), ei && Bi(ui, Ui) ? (0, Hi.jsx)(wi, {
-          prizes: ui,
-          piece: Ui,
-          name: Gi
-        }) : (0, Hi.jsx)(bi, {
-          prizes: ui,
-          piece: Ui,
-          className: "TeamRaceHeroArt",
-          onOpen: li
-        }), Ai(ui, Ui) && (0, Hi.jsx)("div", {
-          className: "TeamRaceArtComing SmallTextBold",
-          children: vi("teamRace:artComingSoon")
-        }), void 0 !== Ii && (0, Hi.jsx)("div", {
-          className: "TeamRaceHeroText",
-          children: Ii
-        })]
-      })
-    }
-
-    function Ci() {
-      return (0, Hi.jsx)("div", {
-        className: "TeamRaceBurst",
-        "aria-hidden": !0,
-        children: Array.from({
-          length: 8
-        }, ((ii, ui) => (0, Hi.jsx)("span", {
-          style: {
-            transform: `rotate(${45*ui}deg)`
-          }
-        }, ui)))
-      })
-    }
-
-    function iu(ii) {
-      let {
-        team: ui
-      } = ii;
-      const {
-        t: Ui
-      } = (0, mi.H)();
-      return (0, Hi.jsxs)("span", {
-        className: Ri()("TeamRaceBadge", fi(ui)),
-        children: [(0, Hi.jsx)(Di.e, {
-          name: "award"
-        }), Ui("teamRace:profileBadge")]
-      })
-    }
-
-    function uu(ii, ui) {
-      return "rest" !== ii && (0, ti.h)(ui) ? "skin" : "boots"
-    }
-
-    function Uu(ii, ui, Ui) {
-      return "gloves" === Ui ? function(ii, ui) {
-        return null === ui ? ii("teamRace:skinGloves") : (0, gi.k)(ui)
-      }(ii, xi(ui)) : "boots" === Ui ? function(ii, ui) {
-        return null === ui ? ii("teamRace:skinBoots") : (0, gi.k)(ui)
-      }(ii, ui.restPack) : function(ii, ui) {
-        return null === ui ? ii("teamRace:fullSkin") : (0, gi.k)(ui)
-      }(ii, ui.topPack)
-    }
-    const eu = "\0";
-
-    function Ru(ii) {
-      let {
-        labelKey: ui,
-        gems: Ui,
-        options: ei
-      } = ii;
-      const {
-        t: Ri
-      } = (0, mi.H)(), [Wi, li = ""] = Ri(ui, {
-        ...ei,
-        gems: eu
-      }).split(eu).map((ii => ii.replace(/^ | $/g, "\xa0")));
-      return (0, Hi.jsxs)(Hi.Fragment, {
-        children: [Wi, void 0 === Ui ? (0, Hi.jsx)(qi.k, {}) : (0, Hi.jsx)(qi.h, {
-          amount: Ui
-        }), li]
-      })
-    }
-
-    function Wu(ii, ui) {
-      return null !== ui && ui <= ii.topPlaces ? "top" : null !== ui && ui <= ii.prizePlaces ? "skin" : "rest"
-    }
-
-    function mu(ii) {
-      var ui, Ui;
-      let {
-        race: ei,
-        team: Ri,
-        openPrize: Wi
-      } = ii;
-      const {
-        t: li
-      } = (0, mi.H)(), Gi = ei.prizes[Ri], Ii = Ei(li, Ri), vi = null === ei.result && ei.own.team === Ri && ei.own.superGems > 0 ? uu(Wu(ei, ei.own.place), Gi) : null, Si = (0, ti.h)(Gi), Pi = Si ? [{
-        piece: "skin",
-        title: li("teamRace:topPlayers", {
-          places: ei.prizePlaces
-        })
-      }, {
-        piece: "boots",
-        title: li("teamRace:everyoneElse", {
-          places: ei.prizePlaces
-        })
-      }] : [{
-        piece: "boots",
-        title: li("teamRace:everyoneOnTeam", {
-          places: ei.prizePlaces
-        })
-      }];
-      return null !== (null !== (ui = ei.hyperBonus) && void 0 !== ui ? ui : null) && null !== (null !== (Ui = Gi.hyperPack) && void 0 !== Ui ? Ui : null) && Pi.push({
-        piece: "gloves",
-        title: Si ? li("teamRace:hyperRest") : li("teamRace:hyperRestNoSkin", {
-          places: ei.prizePlaces
-        })
-      }), (0, Hi.jsxs)("div", {
-        className: "TeamRacePrizeShow",
-        children: [(0, Hi.jsx)(Li, {
-          prizes: Gi,
-          piece: Si ? "skin" : "boots",
-          onOpen: () => {
-            Wi(Si ? "skin" : "boots")
-          },
-          children: (0, Hi.jsxs)("div", {
-            className: "TeamRaceHeroLabel SmallTextBold",
-            children: [(0, Hi.jsx)(Vi.b, {
-              team: Ri
-            }), " ", li("teamRace:ifTeamWins", {
-              team: Ii
-            })]
-          })
-        }), (0, Hi.jsx)("div", {
-          className: "TeamRaceTiers",
-          children: Pi.map((ii => {
-            let {
-              piece: ui,
-              title: Ui
-            } = ii;
-            return (0, Hi.jsx)(lu, {
-              prizes: Gi,
-              piece: ui,
-              title: Ui,
-              own: vi === ui,
-              onOpen: Wi
-            }, ui)
-          }))
-        })]
-      })
-    }
-
-    function lu(ii) {
-      let {
-        prizes: ui,
-        piece: Ui,
-        title: ei,
-        own: Wi = !1,
-        className: li,
-        onOpen: Gi
-      } = ii;
-      const {
-        t: Ii
-      } = (0, mi.H)(), vi = Uu(Ii, ui, Ui);
-      return (0, Hi.jsxs)("button", {
-        type: "button",
-        className: Ri()("TeamRaceTier", `TeamRaceTier-${Ui}`, li, {
-          TeamRaceTierOwn: Wi
-        }),
-        "aria-label": `${ei}: ${vi}. ${Ii("teamRace:seePrize")}`,
-        onClick: () => {
-          Gi(Ui)
-        },
-        children: [(0, Hi.jsx)(bi, {
-          prizes: ui,
-          piece: Ui
-        }), (0, Hi.jsxs)("div", {
-          className: "TeamRaceTierText",
-          children: [(0, Hi.jsx)("span", {
-            className: "TeamRaceTierRank SmallTextBold",
-            children: ei
-          }), (0, Hi.jsx)("span", {
-            className: "TeamRaceTierPrize",
-            children: vi
-          })]
-        }), (0, Hi.jsx)(Di.e, {
-          className: "TeamRaceTierZoom",
-          name: "magnifying-glass-plus"
-        }), Wi && (0, Hi.jsx)("span", {
-          className: "TeamRaceTierYou SmallTextBold",
-          children: Ii("teamRace:you")
-        })]
-      })
-    }
-
-    function Gu(ii) {
-      var ui;
-      let {
-        race: Ui,
-        close: ei
-      } = ii;
-      (0, zi.usePurchasesAllowed)(), (0, di.i)();
-      const Ri = null !== (ui = Ui.hyperBonus) && void 0 !== ui ? ui : null;
-      return null === Ri || Date.now() >= Ui.endsAtMs ? null : Ri.subscribed ? (0, Hi.jsx)("div", {
-        className: "TeamRaceHyperLine",
-        children: (0, Hi.jsx)(Ru, {
-          labelKey: "teamRace:hyperYours",
-          gems: Ri.dailySuperGems
-        })
-      }) : (0, Yi.j)() && (0, zi.subscriptionsSold)() ? (0, Hi.jsx)(si.d, {
-        className: "HyperRankOneOff TeamRaceHyperLine",
-        analyticsClick: {
-          id: "team_race.hyper_rank_subscribe"
-        },
-        onClick: () => {
-          ei(), (0, Yi.r)(void 0, "teamRaceHyperRank")
-        },
-        children: (0, Hi.jsx)(Ru, {
-          labelKey: "teamRace:hyperAdds",
-          gems: Ri.dailySuperGems
-        })
-      }) : null
-    }
-
-    function Iu(ii) {
-      let {
-        prizes: ui,
-        openPrize: Ui
-      } = ii;
-      const {
-        t: ei
-      } = (0, mi.H)();
-      return (0, Hi.jsx)(lu, {
-        prizes: ui,
-        piece: "gloves",
-        title: ei("teamRace:hyperPiece"),
-        className: "TeamRaceHyperPiece",
-        onOpen: Ui
-      })
-    }
-    var vu = Ui(1956),
-      Su = Ui(5191),
-      Pu = Ui(5328);
-
-    function Du(ii) {
-      let {
-        race: ui,
-        team: Ui,
-        piece: ei,
-        back: Wi
-      } = ii;
-      const {
-        t: li
-      } = (0, mi.H)(), Gi = ui.prizes[Ui], Ii = Ei(li, Ui), vi = Ji(Gi, ei), Si = (0, ti.h)(Gi), Pi = ei === (Si ? "skin" : "boots");
-      return (0, Hi.jsxs)("div", {
-        className: "PremiumCurrencyPurchase TeamRace TeamRacePrizeDetail",
-        children: [(0, Hi.jsx)("div", {
-          className: "PremiumCurrencyPurchaseTitle SmallTextBold",
-          children: Uu(li, Gi, ei)
-        }), (0, Hi.jsxs)("div", {
-          className: "TeamRacePrizeDetailStage",
-          children: [(0, Hi.jsx)(ri.e, {
-            outfit: vi
-          }), Ai(Gi, ei) && (0, Hi.jsx)("div", {
-            className: "TeamRaceArtComing SmallTextBold",
-            children: li("teamRace:artComingSoon")
-          })]
-        }), null === ui.result && (0, Hi.jsxs)("div", {
-          className: "TeamRacePrizeDetailWho SmallTextBold",
-          children: ["boots" === ei && li(Si ? "teamRace:bootsGoTo" : "teamRace:bootsGoToAll", {
-            team: Ii
-          }), "boots" === ei && (0, Hi.jsx)("span", {
-            children: li("teamRace:bootsLosingTop", {
-              team: Ii,
-              places: ui.prizePlaces
-            })
-          }), "skin" === ei && li("teamRace:skinGoesTo", {
-            team: Ii,
-            places: ui.prizePlaces
-          }), "gloves" === ei && li("teamRace:glovesGoTo", {
-            team: Ii,
-            places: ui.prizePlaces
-          }), Pi && (0, Hi.jsxs)("span", {
-            className: Ri()("TeamRacePrizeDetailBadge", fi(Ui)),
-            children: [(0, Hi.jsx)(Di.e, {
-              className: "TeamRacePrizeDetailBadgeIcon",
-              name: "award"
-            }), (0, Hi.jsxs)("span", {
-              className: "TeamRacePrizeDetailBadgeText",
-              children: [(0, Hi.jsx)("span", {
-                className: "TeamRacePrizeDetailBadgeName",
-                children: li("teamRace:profileBadge")
-              }), li("teamRace:badgeGoesTo", {
-                team: Ii,
-                places: ui.topPlaces
-              })]
-            })]
-          })]
-        }), (0, Hi.jsx)(Xi.U, {
-          className: "TeamRaceAction",
-          onClick: Wi,
-          children: li("teamRace:back")
-        })]
-      })
-    }
-
-    function Zu(ii, ui) {
-      const [Ui, ei] = (0, Wi.useState)(null);
-      return [null === Ui ? null : (0, Hi.jsx)(Du, {
-        race: ii,
-        team: Ui.team,
-        piece: Ui.piece,
-        back: () => {
-          ei(null)
         }
-      }), function(ii) {
-        ei({
-          team: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ui,
-          piece: ii
-        })
-      }]
+        iZ("pop", QZ), iZ("sparkle", QZ, 2);
+        const {
+          x: pZ,
+          y: yZ,
+          floorY: rZ
+        } = this.boxCentre();
+        null === aZ || void 0 === aZ || aZ.burst(pZ, yZ, fZ.burstParticles, rZ), this.at(sZ(fZ.revealAt), (() => {
+          this.reveal()
+        })), this.at(sZ(fZ.cardAt), (() => {
+          this.setPhase("card")
+        })), this.at(sZ(fZ.buttonsAt), (() => {
+          this.setPhase("done")
+        }))
+      }
+      reveal() {
+        const {
+          timeline: ZZ,
+          tier: fZ,
+          fx: QZ
+        } = this.options;
+        this.setPhase("reveal"), this.animate(this.parts.character, [{
+          opacity: 0,
+          transform: "translateY(30%) scale(0.5)"
+        }, {
+          opacity: 1,
+          transform: "translateY(-4%) scale(1.08)",
+          offset: .6
+        }, {
+          opacity: 1,
+          transform: "none"
+        }], {
+          duration: 520,
+          easing: HZ
+        }), this.animate(this.parts.body, [{
+          opacity: 1,
+          transform: "none"
+        }, {
+          opacity: 0,
+          transform: "translateY(25%) scale(0.85)"
+        }], {
+          duration: 420,
+          delay: 120,
+          easing: "ease-in"
+        }), iZ("sting", fZ), null === QZ || void 0 === QZ || QZ.linger(this.boxCentre().x, ZZ.buttonsAt - ZZ.revealAt + 1500, ZZ.rain)
+      }
+      skip() {
+        var ZZ;
+        (this.clearTimers(), this.cancelAnimations(), this.popped) || (null === (ZZ = this.options.fx) || void 0 === ZZ || ZZ.clear());
+        this.markOpened(), this.parts.body.style.opacity = "0", this.parts.character.style.opacity = "1", this.parts.character.style.transform = "none", this.setPhase("done")
+      }
+      cancelAnimations() {
+        for (const ZZ of this.animations) ZZ.cancel();
+        this.animations = []
+      }
+      clearTimers() {
+        for (const ZZ of this.timers) clearTimeout(ZZ);
+        this.timers = []
+      }
+      dispose() {
+        this.clearTimers(), this.cancelAnimations(), this.parts.body.style.removeProperty("opacity"), this.parts.character.style.removeProperty("opacity"), this.parts.character.style.removeProperty("transform")
+      }
+    }
+    var UZ = QZ(5494);
+    const kZ = {
+      2: 500,
+      3: 1200
+    };
+    const VZ = {
+      1: {
+        arriveMs: 450,
+        wobbles: [5, 9],
+        chargeMs: 500,
+        hitStopMs: 80,
+        revealAt: 700,
+        cardAt: 1050,
+        buttonsAt: 2400,
+        burstParticles: 50,
+        flashAlpha: .25,
+        kickPx: 0,
+        rain: !1
+      },
+      2: {
+        arriveMs: 450,
+        wobbles: [4, 7, 11],
+        chargeMs: 720,
+        hitStopMs: 100,
+        revealAt: 950,
+        cardAt: 1300,
+        buttonsAt: 3e3,
+        burstParticles: 90,
+        flashAlpha: .35,
+        kickPx: 0,
+        rain: !1
+      },
+      3: {
+        arriveMs: 450,
+        wobbles: [4, 8, 13],
+        chargeMs: 780,
+        hitStopMs: 140,
+        revealAt: 1050,
+        cardAt: 1450,
+        buttonsAt: 3400,
+        burstParticles: 140,
+        flashAlpha: .4,
+        kickPx: 4,
+        rain: !0
+      }
+    };
+
+    function DZ(ZZ) {
+      const fZ = VZ[ZZ];
+      return {
+        ...fZ,
+        burstAt: fZ.chargeMs + fZ.hitStopMs
+      }
+    }
+    const YZ = {
+      1: "#5ab8ff",
+      2: "#b673ff",
+      3: "#ffc83d"
+    };
+
+    function OZ(ZZ, fZ, QZ) {
+      const aZ = document.createElement("canvas"),
+        sZ = Math.ceil(ZZ * fZ);
+      aZ.width = sZ, aZ.height = sZ;
+      const GZ = aZ.getContext("2d");
+      return GZ && QZ(GZ, sZ), {
+        image: aZ
+      }
     }
 
-    function Xu(ii) {
-      let {
-        race: ui
-      } = ii;
-      const {
-        t: Ui
-      } = (0, mi.H)(), {
-        team: ei,
-        place: Ri,
-        prizeCutoff: Wi,
-        superGems: li
-      } = ui.own, Gi = Ei(Ui, ei);
-      if (null !== ui.result) return null;
-      if (li > 0 && "rest" !== Wu(ui, Ri) || null === Wi) return null;
-      const Ii = Math.max(Wi - li + 1, 1);
-      return (0, Hi.jsx)("span", {
-        className: "TeamRaceStanding",
-        children: (0, Hi.jsx)(Ru, {
-          labelKey: "teamRace:gemsToTopPlayers",
-          gems: Ii,
-          options: {
-            team: Gi,
-            places: ui.prizePlaces
+    function FZ(ZZ, fZ) {
+      return OZ(16, fZ, ((fZ, QZ) => {
+        fZ.fillStyle = ZZ, fZ.fillRect(.3 * QZ, 0, .4 * QZ, QZ)
+      }))
+    }
+
+    function TZ(ZZ, fZ, QZ) {
+      return OZ(14, QZ, ((QZ, aZ) => {
+        QZ.fillStyle = fZ, QZ.fillRect(0, 0, aZ, aZ), QZ.fillStyle = ZZ, QZ.fillRect(0, 0, aZ, .35 * aZ)
+      }))
+    }
+
+    function RZ(ZZ, fZ) {
+      return OZ(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 20, fZ, ((fZ, QZ) => {
+        const aZ = QZ / 2;
+        fZ.fillStyle = ZZ, fZ.beginPath();
+        for (let ZZ = 0; ZZ < 10; ZZ++) {
+          const QZ = ZZ % 2 === 0 ? aZ : .45 * aZ,
+            sZ = -Math.PI / 2 + ZZ * Math.PI / 5;
+          fZ.lineTo(aZ + Math.cos(sZ) * QZ, aZ + Math.sin(sZ) * QZ)
+        }
+        fZ.closePath(), fZ.fill()
+      }))
+    }
+
+    function mZ(ZZ, fZ) {
+      return OZ(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24, fZ, ((fZ, QZ) => {
+        const aZ = fZ.createRadialGradient(QZ / 2, QZ / 2, 0, QZ / 2, QZ / 2, QZ / 2);
+        aZ.addColorStop(0, "rgba(255,255,255,1)"), aZ.addColorStop(.25, ZZ), aZ.addColorStop(1, "rgba(0,0,0,0)"), fZ.fillStyle = aZ, fZ.fillRect(0, 0, QZ, QZ)
+      }))
+    }
+    const lZ = {
+      classic: ZZ => [FZ("#e63946", ZZ), FZ("#ffffff", ZZ), FZ("#ffd166", ZZ), FZ("#2a9d8f", ZZ), RZ("#ffd166", ZZ, 14)],
+      blocks: ZZ => [TZ("#6abe30", "#8a5a33", ZZ), TZ("#8a5a33", "#6d4426", ZZ), TZ("#9da3a6", "#7b8083", ZZ), TZ("#7ff3f0", "#3fb7c0", ZZ)],
+      sweater: ZZ => [mZ("#ffffff", ZZ, 18), mZ("#dff3ff", ZZ, 12), RZ("#ffffff", ZZ, 12)],
+      festive: ZZ => ["\ud83c\udf84", "\u26c4", "\ud83c\udf81", "\u2744\ufe0f", "\u2b50"].map((fZ => function(ZZ, fZ) {
+        return OZ(26, fZ, ((fZ, QZ) => {
+          fZ.font = `${Math.round(.8*QZ)}px sans-serif`, fZ.textAlign = "center", fZ.textBaseline = "middle", fZ.fillText(ZZ, QZ / 2, QZ / 2 + .05 * QZ)
+        }))
+      }(fZ, ZZ)))
+    };
+    const xZ = {
+      classic: {
+        gravity: 1e3,
+        speed: [380, 760],
+        lifeMs: [1e3, 1500],
+        drag: .35,
+        bounce: !1,
+        flutter: !0
+      },
+      blocks: {
+        gravity: 1500,
+        speed: [320, 700],
+        lifeMs: [1100, 1500],
+        drag: .6,
+        bounce: !0,
+        flutter: !1
+      },
+      sweater: {
+        gravity: 260,
+        speed: [200, 480],
+        lifeMs: [1600, 2200],
+        drag: .2,
+        bounce: !1,
+        flutter: !1
+      },
+      festive: {
+        gravity: 900,
+        speed: [360, 700],
+        lifeMs: [1100, 1500],
+        drag: .35,
+        bounce: !1,
+        flutter: !1
+      }
+    };
+
+    function wZ(ZZ) {
+      let [fZ, QZ] = ZZ;
+      return fZ + Math.random() * (QZ - fZ)
+    }
+
+    function jZ(ZZ) {
+      return ZZ[Math.floor(Math.random() * ZZ.length)]
+    }
+    class BZ {
+      constructor(ZZ, fZ) {
+        var QZ, aZ, sZ;
+        this.canvas = ZZ, this.options = fZ, this.context = void 0, this.sprites = void 0, this.particles = [], this.scale = void 0, this.frame = 0, this.lastAt = 0, this.embersUntil = 0, this.embersX = 0, this.rainUntil = 0, this.spawnCarry = 0, this.stopped = !1, this.frameMs = [], this.oC = ZZ => {
+          const fZ = Math.min(ZZ - this.lastAt, 50);
+          this.lastAt = ZZ, this.spawnLingering(fZ), this.step(fZ), this.draw();
+          const QZ = ZZ < this.embersUntil || ZZ < this.rainUntil;
+          this.frame = this.particles.length > 0 || QZ ? requestAnimationFrame(this.oC) : 0, 0 === this.frame && (this.canvas.style.visibility = "hidden")
+        }, this.context = ZZ.getContext("2d"), this.scale = Math.min(window.devicePixelRatio || 1, fZ.phone ? 1.5 : 2), this.sprites = (QZ = fZ.wrap, aZ = YZ[fZ.tier], sZ = this.scale, {
+          burst: lZ[QZ](sZ),
+          spark: mZ(aZ, sZ),
+          rain: [RZ("#ffc83d", sZ, 16), FZ("#ffc83d", sZ), FZ("#fff1b8", sZ)]
+        }), this.resize()
+      }
+      resize() {
+        const {
+          clientWidth: ZZ,
+          clientHeight: fZ
+        } = this.canvas;
+        this.canvas.width = Math.round(ZZ * this.scale), this.canvas.height = Math.round(fZ * this.scale)
+      }
+      count(ZZ) {
+        return Math.round(this.options.phone ? ZZ / 2 : ZZ)
+      }
+      add(ZZ) {
+        this.particles.push({
+          motion: "fall",
+          Zq: 0,
+          vy: 0,
+          gravity: 0,
+          drag: 0,
+          rotation: Math.random() * Math.PI * 2,
+          spin: 0,
+          flutterSpeed: 0,
+          fromX: ZZ.x,
+          fromY: ZZ.y,
+          toX: ZZ.x,
+          toY: ZZ.y,
+          floorY: 1 / 0,
+          additive: !1,
+          ...ZZ,
+          flutter: Math.random() * Math.PI * 2,
+          ageMs: 0
+        }), this.wake()
+      }
+      charge(ZZ, fZ, QZ) {
+        for (let aZ = 0; aZ < this.count(18 + 8 * this.options.tier); aZ++) {
+          const aZ = Math.random() * Math.PI * 2,
+            sZ = wZ([120, 240]);
+          this.add({
+            sprite: this.sprites.spark,
+            motion: "converge",
+            x: ZZ,
+            y: fZ,
+            fromX: ZZ + Math.cos(aZ) * sZ,
+            fromY: fZ + Math.sin(aZ) * sZ,
+            size: wZ([.5, 1]),
+            lifeMs: QZ * wZ([.55, 1]),
+            additive: !0
+          })
+        }
+      }
+      burst(ZZ, fZ, QZ, aZ) {
+        const sZ = xZ[this.options.wrap];
+        for (let GZ = 0; GZ < this.count(QZ); GZ++) {
+          const QZ = -Math.PI / 2 + (Math.random() - .5) * Math.PI * 1.5,
+            GZ = wZ(sZ.speed);
+          this.add({
+            sprite: jZ(this.sprites.burst),
+            x: ZZ + 30 * (Math.random() - .5),
+            y: fZ,
+            Zq: Math.cos(QZ) * GZ,
+            vy: Math.sin(QZ) * GZ,
+            gravity: sZ.gravity,
+            drag: sZ.drag,
+            spin: 14 * (Math.random() - .5),
+            flutterSpeed: sZ.flutter ? wZ([8, 16]) : 0,
+            size: wZ([.7, 1.15]),
+            lifeMs: wZ(sZ.lifeMs),
+            floorY: sZ.bounce ? aZ : 1 / 0
+          })
+        }
+        for (let GZ = 0; GZ < this.count(16 + 8 * this.options.tier); GZ++) {
+          const QZ = Math.random() * Math.PI * 2,
+            aZ = wZ([300, 900]);
+          this.add({
+            sprite: this.sprites.spark,
+            x: ZZ,
+            y: fZ,
+            Zq: Math.cos(QZ) * aZ,
+            vy: Math.sin(QZ) * aZ,
+            gravity: 200,
+            drag: .05,
+            size: wZ([.4, .9]),
+            lifeMs: wZ([350, 700]),
+            additive: !0
+          })
+        }
+      }
+      linger(ZZ, fZ, QZ) {
+        const aZ = performance.now();
+        this.embersX = ZZ, this.embersUntil = aZ + fZ, this.rainUntil = QZ ? aZ + Math.min(fZ, 1800) : 0, this.wake()
+      }
+      spawnLingering(ZZ) {
+        const {
+          clientWidth: fZ,
+          clientHeight: QZ
+        } = this.canvas, aZ = performance.now(), sZ = (aZ < this.embersUntil ? this.count(14) : 0) + (aZ < this.rainUntil ? this.count(50) : 0);
+        for (this.spawnCarry += sZ * ZZ / 1e3; this.spawnCarry >= 1;) this.spawnCarry--, aZ < this.rainUntil && Math.random() < .75 ? this.add({
+          sprite: jZ(this.sprites.rain),
+          x: Math.random() * fZ,
+          y: -20,
+          Zq: 60 * (Math.random() - .5),
+          vy: wZ([160, 320]),
+          gravity: 500,
+          drag: .2,
+          spin: 8 * (Math.random() - .5),
+          flutterSpeed: wZ([6, 12]),
+          size: wZ([.6, 1]),
+          lifeMs: 2200
+        }) : this.add({
+          sprite: this.sprites.spark,
+          motion: "float",
+          x: this.embersX + (Math.random() - .5) * Math.min(fZ, 420),
+          y: QZ * wZ([.55, .8]),
+          Zq: 20 * (Math.random() - .5),
+          vy: -wZ([30, 70]),
+          drag: .6,
+          size: wZ([.3, .6]),
+          lifeMs: wZ([1200, 2e3]),
+          additive: !0
+        })
+      }
+      clear() {
+        var ZZ;
+        this.particles.length = 0, this.embersUntil = 0, this.rainUntil = 0, null === (ZZ = this.context) || void 0 === ZZ || ZZ.clearRect(0, 0, this.canvas.width, this.canvas.height)
+      }
+      stop() {
+        this.stopped = !0, cancelAnimationFrame(this.frame), this.frame = 0, this.clear(), this.canvas.style.visibility = "hidden"
+      }
+      wake() {
+        0 !== this.frame || this.stopped || (this.lastAt = performance.now(), this.frame = requestAnimationFrame(this.oC), this.canvas.style.visibility = "visible")
+      }
+      step(ZZ) {
+        const fZ = ZZ / 1e3;
+        let QZ = 0;
+        for (const aZ of this.particles)
+          if (aZ.ageMs += ZZ, !(aZ.ageMs >= aZ.lifeMs)) {
+            if ("converge" === aZ.motion) {
+              const ZZ = aZ.ageMs / aZ.lifeMs,
+                fZ = ZZ * ZZ * ZZ;
+              aZ.x = aZ.fromX + (aZ.toX - aZ.fromX) * fZ, aZ.y = aZ.fromY + (aZ.toY - aZ.fromY) * fZ
+            } else {
+              const ZZ = Math.pow(1 - aZ.drag, fZ);
+              aZ.Zq *= ZZ, aZ.vy = aZ.vy * ZZ + aZ.gravity * fZ, aZ.x += aZ.Zq * fZ, aZ.y += aZ.vy * fZ, aZ.y > aZ.floorY && aZ.vy > 0 && (aZ.y = aZ.floorY, aZ.vy *= -.35, aZ.Zq *= .6, aZ.floorY = 1 / 0)
+            }
+            aZ.rotation += aZ.spin * fZ, aZ.flutter += aZ.flutterSpeed * fZ, this.particles[QZ++] = aZ
+          } this.particles.length = QZ
+      }
+      draw() {
+        const ZZ = this.context;
+        if (ZZ) {
+          ZZ.setTransform(1, 0, 0, 1, 0, 0), ZZ.clearRect(0, 0, this.canvas.width, this.canvas.height);
+          for (const fZ of this.particles) {
+            const QZ = fZ.ageMs / fZ.lifeMs,
+              aZ = "converge" === fZ.motion ? .35 + .65 * QZ : Math.min(1, 4 * (1 - QZ)),
+              sZ = fZ.size,
+              GZ = Math.cos(fZ.rotation) * sZ,
+              pZ = Math.sin(fZ.rotation) * sZ,
+              yZ = 0 === fZ.flutterSpeed ? 1 : Math.cos(fZ.flutter);
+            ZZ.globalAlpha = aZ, ZZ.globalCompositeOperation = fZ.additive ? "lighter" : "source-over", ZZ.setTransform(GZ * yZ, pZ * yZ, -pZ, GZ, fZ.x * this.scale, fZ.y * this.scale);
+            const {
+              image: rZ
+            } = fZ.sprite;
+            ZZ.drawImage(rZ, -rZ.width / 2, -rZ.height / 2)
           }
-        })
-      })
+          ZZ.globalAlpha = 1, ZZ.globalCompositeOperation = "source-over"
+        }
+      }
     }
-    const Qu = -1,
-      zu = ["gold", "silver", "bronze"];
+    var Zf = QZ(4446),
+      ff = QZ(2010),
+      Qf = QZ(2017),
+      af = QZ(3344);
+    var sf = QZ(4844);
+    const Gf = 5e3;
 
-    function Yu(ii) {
+    function pf(ZZ) {
       let {
-        race: ui,
-        team: Ui,
-        row: ei,
-        rowKey: Wi,
-        open: li,
-        toggle: Gi,
-        openPrize: Ii,
-        rowRef: vi
-      } = ii;
+        request: fZ
+      } = ZZ;
       const {
-        t: Si
-      } = (0, mi.H)(), {
-        place: Pi,
-        superGems: Zi,
-        isOwn: Xi,
-        player: Qi
-      } = ei, zi = Wu(ui, Pi), Yi = null !== Pi && Pi <= zu.length ? zu[Pi - 1] : null, di = null === ui.result, si = ui.prizes[Ui], Oi = uu(zi, si), ti = Ei(Si, Ui), Ti = Ri()("SeasonGiftingRow", {
-        SeasonGiftingRowOwn: Xi,
-        SeasonGiftingOwnRow: null === Qi
-      }), gi = (0, Hi.jsxs)(Hi.Fragment, {
-        children: [(0, Hi.jsx)("span", {
-          className: Ri()("SeasonGiftingRank", {
-            TeamRaceMedal: null !== Yi
-          }, null !== Yi && `TeamRaceMedal-${Yi}`),
-          children: null === Pi ? "-" : Pi.toLocaleString()
-        }), null === Qi ? (0, Hi.jsx)("span", {
-          className: "SeasonGiftingPlayer",
-          children: Si("teamRace:you")
-        }) : (0, Hi.jsx)("div", {
-          className: "SeasonGiftingPlayer",
-          children: (0, Hi.jsx)(Su.h, {
-            playerSocialPreview: {
-              ...Qi,
-              location: {
-                status: "offline"
-              }
+        t: QZ
+      } = (0, pZ.J)(), {
+        userContext: sZ
+      } = (0, qZ.d)(), {
+        gift: oZ,
+        preview: cZ
+      } = fZ, {
+        isTouchScreen: bZ
+      } = (0, yZ.p)(["isTouchScreen"]), AZ = function(ZZ) {
+        var fZ;
+        const QZ = UZ.g.find((fZ => fZ.id === ZZ));
+        return null !== (fZ = null === QZ || void 0 === QZ ? void 0 : QZ.id) && void 0 !== fZ ? fZ : "classic"
+      }(oZ.wrap), WZ = (XZ = oZ.gems) >= kZ[3] ? 3 : XZ >= kZ[2] ? 2 : 1;
+      var XZ;
+      const dZ = `${AZ}:t${WZ}`,
+        [EZ] = (0, aZ.useState)((() => function(ZZ, fZ) {
+          const [QZ] = ZZ.cosmeticPacks;
+          let aZ = null;
+          if ((0, Zf.g)(ZZ) ? aZ = "rank" : void 0 === QZ && ZZ.premiumCurrency > 0 && (aZ = "gems"), void 0 === QZ) return {
+            cosmetics: fZ,
+            badge: aZ
+          };
+          const sZ = (0, ff.f)(QZ),
+            GZ = void 0 === sZ ? void 0 : Qf.e[sZ];
+          if (void 0 !== GZ) return {
+            cosmetics: GZ.cosmetics,
+            badge: aZ
+          };
+          const pZ = {
+              ...fZ
             },
-            showLocation: !1,
-            opensProfileCard: !di
-          })
-        }), (0, Hi.jsx)(qi.h, {
-          className: "SeasonGiftingRowGems SmallTextBold",
-          amount: Zi
-        })]
-      });
-      return (0, Hi.jsxs)("li", {
-        ref: vi,
-        className: Ri()("TeamRaceRow", {
-          TeamRaceRowOpen: li,
-          TeamRaceRowBadgePlace: "top" === zi,
-          TeamRaceRowLastBadgePlace: Pi === ui.topPlaces
-        }),
-        children: [di ? (0, Hi.jsx)("button", {
-          type: "button",
-          className: Ri()(Ti, "TeamRaceRowButton"),
-          "aria-expanded": li,
-          onClick: () => {
-            Gi(Wi)
-          },
-          children: gi
-        }) : (0, Hi.jsx)("div", {
-          className: Ti,
-          children: gi
-        }), di && li && (0, Hi.jsxs)("div", {
-          className: "TeamRaceRowPrize",
-          children: [(0, Hi.jsx)(bi, {
-            prizes: si,
-            piece: Oi,
-            onOpen: () => {
-              Ii(Oi, Ui)
-            }
-          }), (0, Hi.jsxs)("div", {
-            className: "TeamRaceRowPrizeText",
-            children: [(0, Hi.jsx)("span", {
-              className: "TeamRaceRowPrizeName SmallTextBold",
-              children: Uu(Si, si, Oi)
-            }), "top" === zi && (0, Hi.jsxs)("span", {
-              className: "TeamRaceRowPrizeBadge SmallTextBold",
-              children: [(0, Hi.jsx)(Di.e, {
-                name: "award"
-              }), " ", Si("teamRace:profileBadge")]
-            }), (0, Hi.jsxs)("span", {
-              className: "TeamRaceRowPrizeWho",
-              children: ["rest" === zi && Si("teamRace:bootsGoTo", {
-                team: ti
-              }), "rest" !== zi && "skin" === Oi && Si("teamRace:skinGoesTo", {
-                team: ti,
-                places: ui.prizePlaces
-              }), "rest" !== zi && "boots" === Oi && Si("teamRace:bootsEitherWay", {
-                team: ti,
-                places: ui.prizePlaces
+            yZ = new Set;
+          for (const rZ of (0, af.j)(QZ)) {
+            const [ZZ, fZ] = rZ.split("|");
+            yZ.has(ZZ) || (yZ.add(ZZ), pZ[ZZ] = fZ)
+          }
+          return {
+            cosmetics: pZ,
+            badge: aZ
+          }
+        }(oZ.items, {
+          ...sZ.getPlayerCosmetics()
+        }))),
+        [iZ, HZ] = (0, aZ.useState)("arrive"),
+        [VZ, OZ] = (0, aZ.useState)(0),
+        [FZ, TZ] = (0, aZ.useState)(!1),
+        [RZ, mZ] = (0, aZ.useState)(!1),
+        [lZ, xZ] = (0, aZ.useState)(!1),
+        wZ = (0, aZ.useRef)(null),
+        jZ = (0, aZ.useRef)(null),
+        pf = {
+          box: (0, aZ.useRef)(null),
+          body: (0, aZ.useRef)(null),
+          lid: (0, aZ.useRef)(null),
+          seam: (0, aZ.useRef)(null),
+          character: (0, aZ.useRef)(null),
+          ring: (0, aZ.useRef)(null),
+          beam: (0, aZ.useRef)(null),
+          flash: (0, aZ.useRef)(null),
+          shake: (0, aZ.useRef)(null),
+          canvas: (0, aZ.useRef)(null)
+        };
+      (0, zZ.e)("paused"), (0, aZ.useEffect)((() => {
+        const ZZ = setTimeout((() => {
+          xZ(!0)
+        }), Gf);
+        return () => {
+          clearTimeout(ZZ)
+        }
+      }), []), (0, aZ.useEffect)((() => {
+        const ZZ = (0, sf.b)(),
+          QZ = pf.canvas.current,
+          aZ = QZ && !ZZ ? new BZ(QZ, {
+            wrap: AZ,
+            tier: WZ,
+            phone: bZ
+          }) : null,
+          sZ = () => {
+            null === aZ || void 0 === aZ || aZ.resize()
+          };
+        window.addEventListener("resize", sZ),
+          function(ZZ) {
+            for (const fZ of ["wobble", "pop", "sparkle", "sting"]) MZ.soundManager.preload(tZ(fZ, ZZ))
+          }(WZ), HZ("arrive");
+        const GZ = new PZ({
+          box: pf.box.current,
+          body: pf.body.current,
+          lid: pf.lid.current,
+          seam: pf.seam.current,
+          character: pf.character.current,
+          ring: pf.ring.current,
+          beam: pf.beam.current,
+          flash: pf.flash.current,
+          shake: pf.shake.current
+        }, {
+          tier: WZ,
+          timeline: DZ(WZ),
+          reducedMotion: ZZ,
+          fx: aZ,
+          onPhase: HZ,
+          onOpened: () => {
+            var ZZ;
+            cZ || ((0, rZ.reportAnalyticsClick)({
+              id: "gift.open_anim",
+              value: dZ
+            }), null === (ZZ = fZ.onOpened) || void 0 === ZZ || ZZ.call(fZ))
+          }
+        });
+        return jZ.current = GZ, GZ.arrive(), () => {
+          window.removeEventListener("resize", sZ), GZ.dispose(), aZ && (! function(ZZ) {
+            if (ZZ.frameMs.length < 10) return;
+            const fZ = [...ZZ.frameMs].sort(((ZZ, fZ) => ZZ - fZ)),
+              QZ = {
+                frames: fZ.length,
+                medianFps: Math.round(1e3 / Math.max(fZ[Math.floor(fZ.length / 2)], 1)),
+                p95FrameMs: Math.round(fZ[Math.floor(.95 * fZ.length)])
+              };
+            window.giftOpeningFrames = QZ, console.info("[gift-opening] frames", QZ)
+          }(aZ), aZ.stop())
+        }
+      }), [VZ]);
+      const yf = () => {
+          (0, JZ.b)(fZ)
+        },
+        rf = () => {
+          var ZZ;
+          cZ || (0, rZ.reportAnalyticsClick)({
+            id: "gift.open_skip",
+            value: `${dZ}:${iZ}`
+          }), null === (ZZ = jZ.current) || void 0 === ZZ || ZZ.skip()
+        },
+        Nf = FZ || lZ,
+        gf = "arrive" === iZ || "wait" === iZ || "charge" === iZ,
+        If = "charge" === iZ || "reveal" === iZ || "card" === iZ || "wait" === iZ && Nf,
+        Cf = {
+          "--gift-tier": YZ[WZ]
+        };
+      return (0, hZ.jsx)(gZ.e, {
+        className: "GiftOpeningScreen",
+        close: "done" === iZ ? yf : If ? rf : () => {},
+        togglePointerLock: !0,
+        forcePointerUnlock: !0,
+        globallyUniqueKey: "giftOpening",
+        closeOnPressBackground: !1,
+        children: (0, hZ.jsxs)("div", {
+          className: GZ()("GiftOpening", `GiftOpeningTier${WZ}`, `GiftOpeningPhase_${iZ}`),
+          style: Cf,
+          ref: pf.shake,
+          children: [(0, hZ.jsx)("div", {
+            className: "GiftOpeningBackdrop"
+          }), (0, hZ.jsx)("div", {
+            className: "GiftOpeningRays"
+          }), (0, hZ.jsxs)("div", {
+            className: "GiftOpeningStage",
+            children: [(0, hZ.jsx)("div", {
+              className: "GiftOpeningBeam",
+              ref: pf.beam
+            }), (0, hZ.jsxs)("div", {
+              className: "GiftOpeningCharacter",
+              ref: pf.character,
+              children: [(0, hZ.jsx)(vZ.b, {
+                ref: wZ,
+                framing: "store",
+                owner: "other",
+                turntableFromYaw: gf ? null : NZ.c.store.yaw,
+                onReady: () => {
+                  var ZZ, fZ;
+                  null === (ZZ = wZ.current) || void 0 === ZZ || ZZ.resetCamera(), null === (fZ = wZ.current) || void 0 === fZ || fZ.setAllCosmetics(EZ.cosmetics)
+                },
+                onDrawn: () => {
+                  TZ(!0)
+                },
+                onSetupFailed: () => {
+                  mZ(!0)
+                }
+              }), !gf && RZ && (0, hZ.jsx)("div", {
+                className: "GiftOpeningHead",
+                children: (0, hZ.jsx)(uZ.d, {
+                  cosmetics: EZ.cosmetics
+                })
+              }), EZ.badge && (0, hZ.jsx)("div", {
+                className: "GiftOpeningBadge",
+                children: "gems" === EZ.badge ? (0, hZ.jsx)(KZ.g, {}) : (0, hZ.jsx)(CZ.d, {
+                  name: "bolt"
+                })
               })]
-            }), "rest" !== zi && "skin" === Oi && (0, Hi.jsx)("span", {
-              className: "TeamRaceRowPrizeWho",
-              children: Si("teamRace:bootsInsteadIfLoses", {
-                team: ti,
-                places: ui.prizePlaces,
-                prize: Uu(Si, si, "boots")
+            }), (0, hZ.jsx)(nZ, {
+              wrap: AZ,
+              className: GZ()("GiftOpeningBox", {
+                GiftOpeningBoxIdle: "wait" === iZ
+              }),
+              rootRef: pf.box,
+              bodyRef: pf.body,
+              lidRef: pf.lid,
+              seamRef: pf.seam
+            }), (0, hZ.jsx)("div", {
+              className: "GiftOpeningRing",
+              ref: pf.ring
+            })]
+          }), (0, hZ.jsx)("canvas", {
+            className: "GiftOpeningFx",
+            ref: pf.canvas
+          }), (0, hZ.jsx)("div", {
+            className: "GiftOpeningFlash",
+            ref: pf.flash
+          }), gf && (0, hZ.jsxs)("div", {
+            className: "GiftOpeningTitle",
+            children: [(0, hZ.jsx)("div", {
+              className: "SmallTextBold",
+              children: QZ("giftOpening:sentYou", {
+                name: oZ.senderName
               })
-            }), "top" === zi && (0, Hi.jsx)("span", {
-              className: "TeamRaceRowPrizeWho",
-              children: Si("teamRace:badgeEitherWay", {
-                team: ti,
-                places: ui.topPlaces
-              })
+            }), (0, hZ.jsx)(LZ, {
+              gift: oZ
             })]
-          })]
-        })]
-      })
-    }
-
-    function du(ii) {
-      let {
-        race: ui,
-        teamState: Ui,
-        share: ei,
-        lists: li,
-        shown: Gi,
-        openPrize: Ii,
-        openKey: vi,
-        setOpenKey: Si,
-        scrollMemory: Pi
-      } = ii;
-      const {
-        t: Di
-      } = (0, mi.H)(), {
-        team: Zi,
-        top: Xi
-      } = Ui, Qi = ii => {
-        Si(Zi, vi === ii ? null : ii)
-      }, zi = "loaded" === li, Yi = zi && Xi.some((ii => ii.isOwn)), di = zi && ui.own.team === Zi && !Yi && ui.own.superGems > 0, si = (0, Wi.useRef)(null), Oi = (0, Wi.useRef)(null), ti = (0, Wi.useRef)(!1);
-      return (0, Wi.useEffect)((() => {
-        const ii = si.current,
-          ui = Oi.current;
-        if (ti.current || null === ii || 0 === ii.clientHeight) return;
-        const Ui = Pi[Zi];
-        null !== Ui ? (ii.scrollTop = Ui, ti.current = !0) : null !== ui && (ii.scrollTop = ui.offsetTop - ii.offsetTop - ii.clientHeight / 2, ti.current = !0)
-      }), [Yi, Gi, zi, Pi, Zi]), (0, Hi.jsxs)("section", {
-        className: Ri()("SeasonGiftingCard SeasonGiftingLeaderboard TeamRaceList", fi(Zi)),
-        children: [(0, Hi.jsxs)("h2", {
-          className: "SeasonGiftingCardTitle",
-          children: [(0, Hi.jsx)(Ni, {
-            team: Zi
-          }), (0, Hi.jsx)("span", {
-            className: "TeamRaceListShare",
-            children: Di("teamRace:share", {
-              share: ei
-            })
-          })]
-        }), !zi && (0, Hi.jsx)("div", {
-          className: "SeasonGiftingStatus",
-          children: "error" === li ? Di("teamRace:leaderboardError") : (0, Hi.jsx)(vu.e, {})
-        }), zi && 0 === Xi.length && !di && (0, Hi.jsx)("p", {
-          className: "SeasonGiftingLeaderboardEmpty",
-          children: Di("teamRace:noScoreYet")
-        }), zi && Xi.length > 0 && (0, Hi.jsx)("ol", {
-          ref: si,
-          className: "SeasonGiftingRows",
-          onScroll: ii => {
-            Pi[Zi] = ii.currentTarget.scrollTop
-          },
-          children: Xi.map((ii => (0, Hi.jsx)(Yu, {
-            race: ui,
-            team: Zi,
-            row: {
-              place: ii.place,
-              superGems: ii.superGems,
-              isOwn: ii.isOwn,
-              player: ii.player
-            },
-            rowKey: ii.place,
-            open: vi === ii.place,
-            toggle: Qi,
-            openPrize: Ii,
-            rowRef: ii.isOwn ? Oi : void 0
-          }, ii.place)))
-        }), di && (0, Hi.jsxs)("div", {
-          className: "TeamRaceOwnStanding",
-          children: [(0, Hi.jsx)("ol", {
-            className: "SeasonGiftingRows TeamRaceOwnRows",
-            children: (0, Hi.jsx)(Yu, {
-              race: ui,
-              team: Zi,
-              row: {
-                place: ui.own.place,
-                superGems: ui.own.superGems,
-                isOwn: !0,
-                player: null
-              },
-              rowKey: Qu,
-              open: vi === Qu,
-              toggle: Qi,
-              openPrize: Ii
-            })
-          }), (0, Hi.jsx)(Xu, {
-            race: ui
-          })]
-        })]
-      })
-    }
-
-    function su(ii) {
-      let {
-        race: ui,
-        lists: Ui
-      } = ii;
-      const {
-        t: ei
-      } = (0, mi.H)(), [li, Gi] = (0, Wi.useState)(ui.own.team), [Ii, vi] = Zu(ui, ui.own.team), [Si, Pi] = (0, Wi.useState)({
-        sun: null,
-        moon: null
-      }), Di = (ii, ui) => {
-        Pi((Ui => ({
-          ...Ui,
-          [ii]: ui
-        })))
-      }, Zi = (0, Wi.useRef)({
-        sun: null,
-        moon: null
-      }), Xi = yi(ui);
-      return null !== Ii ? Ii : (0, Hi.jsxs)("div", {
-        className: "PremiumCurrencyPurchase TeamRace TeamRaceLeaderboard",
-        children: [(0, Hi.jsxs)("div", {
-          className: "TeamRaceHead",
-          children: [(0, Hi.jsx)("div", {
-            className: "PremiumCurrencyPurchaseTitle SmallTextBold",
-            children: ei("teamRace:leaderboard")
-          }), null === ui.result && (0, Hi.jsx)(ci, {
-            race: ui
-          })]
-        }), (0, Hi.jsx)(Pu.e, {
-          className: "TeamRaceTabs",
-          ariaLabel: ei("teamRace:teamTabs"),
-          value: li,
-          onChange: Gi,
-          options: ui.teams.map(((ii, ui) => {
-            let {
-              team: Ui
-            } = ii;
-            return {
-              value: Ui,
-              label: (0, Hi.jsxs)(Hi.Fragment, {
-                children: [(0, Hi.jsx)(Ni, {
-                  team: Ui
-                }), " ", ei("teamRace:share", {
-                  share: Xi[ui]
-                })]
-              })
-            }
-          }))
-        }), (0, Hi.jsx)("div", {
-          className: "SeasonGifting TeamRaceLists",
-          children: ui.teams.map(((ii, ei) => (0, Hi.jsx)("div", {
-            className: Ri()("TeamRaceListSlot", {
-              TeamRaceListShown: ii.team === li
-            }),
-            children: (0, Hi.jsx)(du, {
-              race: ui,
-              teamState: ii,
-              share: Xi[ei],
-              lists: Ui,
-              shown: ii.team === li,
-              openPrize: vi,
-              openKey: Si[ii.team],
-              setOpenKey: Di,
-              scrollMemory: Zi.current
-            })
-          }, ii.team)))
-        })]
-      })
-    }
-    var Ou = Ui(7434),
-      tu = Ui(7438);
-
-    function Tu(ii) {
-      (0, Wi.useEffect)((() => {
-        ii && Ii.soundManager.play("exp_levelup", .6)
-      }), [ii])
-    }
-
-    function qu(ii) {
-      let ui = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      li.NotificationProvider.showCustomPopup({
-        body: ii,
-        middleScreenPopupClassName: Ri()("PremiumCurrencyPurchasePopup TeamRacePopup", {
-          TeamRacePopupWide: ui
-        }),
-        unlockPointerKey: "teamRace"
-      })
-    }
-
-    function hu(ii, ui) {
-      null !== ii.result ? ((0, Ou.f)("result", ii.raceId, ui), gu(ii, ii.result, !0)) : (0, Ou.d)("intro", ii.raceId, ui) ? ru(ii) : ((0, Ou.f)("intro", ii.raceId, ui), qu((ui => (0, Hi.jsx)(ju, {
-        race: ii,
-        close: ui
-      }))))
-    }
-
-    function gu(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      qu((ei => (0, Hi.jsx)(fu, {
-        race: ii,
-        result: ui,
-        close: ei,
-        sting: Ui
-      })))
-    }
-
-    function ru(ii) {
-      qu((ui => (0, Hi.jsx)(Hu, {
-        opened: ii,
-        close: ui
-      })))
-    }
-
-    function ku(ii) {
-      let {
-        opened: ui
-      } = ii;
-      const Ui = (0, tu.e)(!0, !0),
-        ei = "loaded" === Ui.status && Ui.race.raceId === ui.raceId;
-      return (0, Hi.jsx)(su, {
-        race: ei ? Ui.race : ui,
-        lists: ei ? "loaded" : "loading" === Ui.status ? "loading" : "error"
-      })
-    }
-
-    function ju(ii) {
-      let {
-        race: ui,
-        close: Ui
-      } = ii;
-      const {
-        t: ei,
-        selectedLanguage: Wi
-      } = (0, mi.H)(), li = ui.own.team, Gi = Ei(ei, li), [Ii, vi] = Zu(ui, li);
-      if (Tu(!0), null !== Ii) return Ii;
-      const Si = ii => (0, mi.g)(Wi.code, "teamRace:dates", ii, {
-        day: "numeric",
-        month: "short"
-      });
-      return (0, Hi.jsxs)("div", {
-        className: "PremiumCurrencyPurchase TeamRace",
-        children: [(0, Hi.jsx)("div", {
-          className: "TeamRaceKicker SmallTextBold",
-          children: ei("teamRace:dates", {
-            from: Si(ui.startsAtMs),
-            to: Si(ui.endsAtMs)
-          })
-        }), (0, Hi.jsxs)("div", {
-          className: Ri()("TeamRaceReveal", fi(li)),
-          children: [(0, Hi.jsxs)("div", {
-            className: "TeamRaceRevealEmblem",
-            children: [(0, Hi.jsx)(Ci, {}), (0, Hi.jsx)(Vi.b, {
-              team: li,
-              large: !0
-            })]
-          }), (0, Hi.jsx)("div", {
-            className: "PremiumCurrencyPurchaseTitle SmallTextBold TeamRaceOwnTeam",
-            children: ei("teamRace:yourTeam", {
-              team: Gi
-            })
-          })]
-        }), (0, Hi.jsx)(Ki, {
-          race: ui
-        }), (0, Hi.jsx)("div", {
-          className: "TeamRaceLine TeamRaceMostWins SmallTextBold",
-          children: (0, Hi.jsx)(Ru, {
-            labelKey: "teamRace:mostWins"
-          })
-        }), (0, Hi.jsx)("div", {
-          className: "TeamRaceLine",
-          children: ei("teamRace:howItScores", {
-            team: Gi
-          })
-        }), (0, Hi.jsx)(mu, {
-          race: ui,
-          team: li,
-          openPrize: vi
-        }), (0, Hi.jsx)(Xi.j, {
-          className: "TeamRaceAction",
-          onClick: () => {
-            Ui(), ru(ui)
-          },
-          children: ei("teamRace:letsGo")
-        })]
-      })
-    }
-
-    function nu(ii) {
-      let {
-        race: ui,
-        close: Ui,
-        from: ei
-      } = ii;
-      const {
-        t: Ri
-      } = (0, mi.H)();
-      return (0, Hi.jsxs)(Xi.U, {
-        className: "TeamRaceLeaderboardLink",
-        analyticsClick: {
-          id: "team_race.leaderboard",
-          value: ei
-        },
-        onClick: () => {
-          Ui(),
-            function(ii) {
-              qu((() => (0, Hi.jsx)(ku, {
-                opened: ii
-              })), !0)
-            }(ui)
-        },
-        children: [(0, Hi.jsx)(Di.e, {
-          name: "ranking-star"
-        }), " ", Ri("teamRace:leaderboard")]
-      })
-    }
-
-    function Vu(ii) {
-      let {
-        race: ui,
-        close: Ui
-      } = ii;
-      const {
-        t: ei
-      } = (0, mi.H)(), {
-        team: Wi,
-        superGems: li,
-        place: Gi
-      } = ui.own, Ii = Ei(ei, Wi);
-      return (0, Hi.jsxs)("div", {
-        className: Ri()("TeamRaceYou SmallTextBold", fi(Wi)),
-        children: [(0, Hi.jsxs)("span", {
-          className: "TeamRaceYouScore",
-          children: [(0, Hi.jsx)(Vi.b, {
-            team: Wi
-          }), 0 === li && ei("teamRace:yourTeam", {
-            team: Ii
-          }), li > 0 && (0, Hi.jsxs)(Hi.Fragment, {
-            children: [(0, Hi.jsx)(Ru, {
-              labelKey: "teamRace:yourScore",
-              gems: li
-            }), null !== Gi && (0, Hi.jsx)("span", {
-              className: "TeamRacePlace",
-              children: ei("teamRace:placeOnTeam", {
-                place: Gi.toLocaleString(),
-                team: Ii
-              })
-            })]
-          })]
-        }), (0, Hi.jsx)(nu, {
-          race: ui,
-          close: Ui,
-          from: "panel"
-        }), (0, Hi.jsx)(Xu, {
-          race: ui
-        })]
-      })
-    }
-
-    function Hu(ii) {
-      let {
-        opened: ui,
-        close: Ui
-      } = ii;
-      const {
-        t: ei
-      } = (0, mi.H)(), Ri = function(ii) {
-        const ui = (0, tu.e)(!0);
-        return "loaded" === ui.status && ui.race.raceId === ii.raceId ? ui.race : ii
-      }(ui), [Wi, li] = Zu(Ri, Ri.own.team);
-      return null !== Wi ? Wi : (0, Hi.jsxs)("div", {
-        className: "PremiumCurrencyPurchase TeamRace",
-        children: [(0, Hi.jsxs)("div", {
-          className: "TeamRaceHead",
-          children: [(0, Hi.jsx)("div", {
-            className: "PremiumCurrencyPurchaseTitle SmallTextBold",
-            children: ei("teamRace:title")
-          }), (0, Hi.jsx)(ci, {
-            race: Ri
-          })]
-        }), (0, Hi.jsx)(Ki, {
-          race: Ri
-        }), (0, Hi.jsx)("div", {
-          className: "TeamRaceLine TeamRaceMostWins SmallTextBold",
-          children: (0, Hi.jsx)(Ru, {
-            labelKey: "teamRace:mostWins"
-          })
-        }), (0, Hi.jsx)(Vu, {
-          race: Ri,
-          close: Ui
-        }), (0, Hi.jsx)(mu, {
-          race: Ri,
-          team: Ri.own.team,
-          openPrize: li
-        }), Date.now() < Ri.endsAtMs && (0, Hi.jsx)(Xi.j, {
-          className: "TeamRaceAction",
-          analyticsClick: {
-            id: "team_race.open_store"
-          },
-          onClick: () => {
-            Ui(), (0, Zi.s)({
-              mode: "self",
-              source: "teamRace"
-            })
-          },
-          children: ei("teamRace:openStore")
-        }), (0, Hi.jsx)(Gu, {
-          race: Ri,
-          close: Ui
-        })]
-      })
-    }
-
-    function Eu(ii) {
-      let {
-        race: ui,
-        result: Ui,
-        className: ei
-      } = ii;
-      const {
-        t: Wi
-      } = (0, mi.H)(), {
-        team: li,
-        superGems: Gi,
-        place: Ii
-      } = ui.own, vi = !(Ui.winningTeam === li ? "top" === Ui.ownPrize || "skin" === Ui.ownPrize : "rest" === Ui.ownPrize) && null !== Ii && Ii <= ui.prizePlaces, Si = null !== Ii && !vi;
-      return (0, Hi.jsxs)("span", {
-        className: Ri()("TeamRaceFinalScore", ei, fi(li)),
-        children: [(0, Hi.jsx)(Ru, {
-          labelKey: "teamRace:yourScore",
-          gems: Gi
-        }), Si && (0, Hi.jsx)("span", {
-          className: "TeamRacePlace",
-          children: Wi("teamRace:placeOnTeam", {
-            place: Ii.toLocaleString(),
-            team: Ei(Wi, li)
-          })
-        })]
-      })
-    }
-
-    function fu(ii) {
-      let {
-        race: ui,
-        result: Ui,
-        close: ei,
-        sting: Wi
-      } = ii;
-      const {
-        t: li
-      } = (0, mi.H)(), {
-        winningTeam: Ii,
-        ownPrize: Zi,
-        restPrizeTo: zi
-      } = Ui, {
-        team: Yi,
-        superGems: di
-      } = ui.own, si = Ii === Yi, Oi = ui.prizes[Yi], ti = Ei(li, Yi), Ti = uu(null !== Zi && void 0 !== Zi ? Zi : "skin", Oi), qi = Uu(li, Oi, Ti), gi = null === Zi ? null : "boots" === Ti ? Oi.restPack : Oi.topPack, ri = si && "rest" === Zi && !0 === Ui.ownHyperPiece, {
-        userContext: ki
-      } = (0, Qi.d)(), [ji, ni] = Zu(ui, Yi);
-      return Tu(Wi && null !== Zi), null !== ji ? ji : (0, Hi.jsxs)("div", {
-        className: Ri()("PremiumCurrencyPurchase TeamRace", {
-          TeamRaceLost: !si
-        }),
-        children: [(0, Hi.jsxs)("div", {
-          className: Ri()("PremiumCurrencyPurchaseTitle SmallTextBold TeamRaceOwnTeam TeamRaceResultTitle", fi(Ii)),
-          children: [si && (0, Hi.jsxs)(Hi.Fragment, {
-            children: [(0, Hi.jsx)(Di.e, {
-              name: "trophy"
-            }), " ", li("teamRace:won", {
-              team: ti
-            })]
-          }), !si && (0, Hi.jsxs)(Hi.Fragment, {
-            children: [(0, Hi.jsx)(Vi.b, {
-              team: Ii
-            }), " ", li("teamRace:otherTeamWon", {
-              team: Ei(li, Ii)
-            })]
-          })]
-        }), null !== Zi && (0, Hi.jsxs)(Li, {
-          prizes: Oi,
-          piece: Ti,
-          reveal: !0,
-          name: qi,
-          onOpen: () => {
-            ni(Ti)
-          },
-          children: [(0, Hi.jsx)("div", {
-            className: "TeamRaceHeroLabel SmallTextBold",
-            children: li("teamRace:youGot")
-          }), (0, Hi.jsx)("div", {
-            className: "TeamRaceHeroName",
-            children: qi
-          }), "top" === Zi && (0, Hi.jsx)(iu, {
-            team: Yi
-          }), di > 0 && (0, Hi.jsx)(Eu, {
-            className: "TeamRaceHeroScore",
-            race: ui,
-            result: Ui
-          })]
-        }), ri && (0, Hi.jsx)(Iu, {
-          prizes: Oi,
-          openPrize: ni
-        }), (0, Hi.jsx)(Ki, {
-          race: ui
-        }), si && null === Zi && (0, Hi.jsx)("div", {
-          className: "TeamRaceLine",
-          children: li("spentDuringRace" === zi ? "teamRace:notQualifiedScored" : "teamRace:notQualifiedOpened", {
-            team: ti
-          })
-        }), !si && (0, Hi.jsx)("div", {
-          className: "TeamRaceLine",
-          children: li("teamRace:lostThanks", {
-            team: ti
-          })
-        }), !si && null === Zi && di > 0 && (0, Hi.jsx)(Eu, {
-          className: "TeamRaceLine",
-          race: ui,
-          result: Ui
-        }), !si && null === Zi && (0, Hi.jsx)("div", {
-          className: "TeamRaceLine TeamRaceMuted",
-          children: li("teamRace:lostNoPrize")
-        }), !si && Ui.ownBadge && (0, Hi.jsxs)("div", {
-          className: "TeamRaceLine TeamRaceLostBadge",
-          children: [(0, Hi.jsx)(iu, {
-            team: Yi
-          }), li("teamRace:lostBadge", {
-            team: ti,
-            places: ui.topPlaces
-          })]
-        }), (0, Hi.jsxs)("div", {
-          className: "TeamRaceActions",
-          children: [(0, Hi.jsx)(nu, {
-            race: ui,
-            close: ei,
-            from: "result"
-          }), (0, Hi.jsx)(Xi.j, {
-            className: "TeamRaceAction",
-            analyticsClick: null !== gi ? {
-              id: "team_race.wear_it",
-              value: null !== Zi && void 0 !== Zi ? Zi : void 0
-            } : void 0,
+          }), "wait" === iZ && Nf && (0, hZ.jsx)("div", {
+            className: "GiftOpeningHint SmallTextBold",
+            children: QZ("giftOpening:tapToOpen")
+          }), (0, hZ.jsx)(SZ, {
+            gift: oZ,
+            shown: "card" === iZ || "done" === iZ
+          }), "done" !== iZ && (0, hZ.jsx)("button", {
+            type: "button",
+            className: "GiftOpeningTap",
+            "data-pad-default-focus": !0,
+            "aria-label": QZ("giftOpening:tapToOpen"),
             onClick: () => {
-              var ii;
-              (ei(), null !== gi) && (! function(ii, ui) {
-                for (const Wi of ui) null !== Wi && ii.addOwnedCosmeticPack(Wi);
-                const Ui = ii.getOwnedCosmeticPacks(),
-                  ei = Object.assign({}, ...ui.map((ii => {
-                    var ui, Ui;
-                    return null !== (ui = null === ii ? null : null === (Ui = (0, Gi.m)(ii)) || void 0 === Ui ? void 0 : Ui.cosmetics) && void 0 !== ui ? ui : {}
-                  }))),
-                  Ri = (0, Si.u)(ii, ei, Ui);
-                Ri.length > 0 && (0, vi.e)(ii, Ri)
-              }(ki, [gi, ri && null !== (ii = Oi.hyperPack) && void 0 !== ii ? ii : null]), (0, Pi.d)("packGranted"))
+              var ZZ;
+              ("wait" !== iZ || Nf) && (null === (ZZ = jZ.current) || void 0 === ZZ || ZZ.tap())
+            }
+          }), If && (0, hZ.jsxs)(IZ.g, {
+            className: "GiftOpeningSkip",
+            onClick: rf,
+            children: [QZ("giftOpening:skip"), " ", (0, hZ.jsx)(CZ.d, {
+              name: "arrow-right"
+            })]
+          }), "done" === iZ && (0, hZ.jsx)(eZ, {
+            gift: oZ,
+            preview: cZ,
+            analyticsValue: dZ,
+            onReplay: () => {
+              OZ(VZ + 1)
             },
-            children: li(null !== gi ? "teamRace:wearIt" : "general:ok")
+            onClose: yf
           })]
-        })]
+        })
       })
     }
   },
-  39004: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      soundManager: () => zi,
-      soundVolumes: () => Xi
+  39528: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      soundManager: () => zZ,
+      soundVolumes: () => uZ
     });
-    var ei = Ui(13801),
-      Ri = Ui(8195),
-      Wi = Ui(13794),
-      mi = Ui(39007),
-      li = Ui(39046),
-      Gi = Ui(31),
-      Ii = Ui(22),
-      vi = Ui(39015),
-      Si = Ui(39018),
-      Pi = Ui(39022),
-      Di = Ui(39034),
-      Zi = Ui(39041);
-    const Xi = {
+    var aZ = QZ(13968),
+      sZ = QZ(8451),
+      GZ = QZ(13962),
+      pZ = QZ(39533),
+      yZ = QZ(39577),
+      rZ = QZ(23),
+      NZ = QZ(20),
+      gZ = QZ(39538),
+      IZ = QZ(39545),
+      CZ = QZ(39554),
+      KZ = QZ(39564),
+      vZ = QZ(39569);
+    const uZ = {
       gunHeadshot: .96,
       bulletShellBounce: .18,
       firstPersonReload: .24,
       thirdPersonReload: .08,
       gunShot: .4
     };
-    class Qi {
-      constructor(ii, ui) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._unloaded = !1, this._volumeMultiplier = new li.d, this._volumeMultiplier.setMultiplierType("globalVolume", ui), this._howl = (0, mi.countDecodesAs)(new Ri.Howl({
-          src: [...(0, ei.n)(ii).src],
+    class qZ {
+      constructor(ZZ, fZ) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._unloaded = !1, this._volumeMultiplier = new yZ.e, this._volumeMultiplier.setMultiplierType("globalVolume", fZ), this._howl = (0, pZ.countDecodesAs)(new sZ.Howl({
+          src: [...(0, aZ.q)(ZZ).src],
           pool: 15
         }), "sound")
       }
       play() {
-        const ii = this._howl.play(Wi.b);
-        (0, Wi.c)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), ii);
-        const ui = {
+        const ZZ = this._howl.play(GZ.b);
+        (0, GZ.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), ZZ);
+        const fZ = {
           stop: () => {
-            var Ui;
-            return null === (Ui = this.liveHowl()) || void 0 === Ui || Ui.stop(ii), ui
+            var QZ;
+            return null === (QZ = this.liveHowl()) || void 0 === QZ || QZ.stop(ZZ), fZ
           },
-          fade: (Ui, ei, Ri) => {
-            var Wi;
-            return null === (Wi = this.liveHowl()) || void 0 === Wi || Wi.fade(Ui, ei, Ri, ii), ui
+          fade: (QZ, aZ, sZ) => {
+            var GZ;
+            return null === (GZ = this.liveHowl()) || void 0 === GZ || GZ.fade(QZ, aZ, sZ, ZZ), fZ
           },
-          rate: Ui => {
-            var ei;
-            return null === (ei = this.liveHowl()) || void 0 === ei || ei.rate(Ui, ii), ui
+          rate: QZ => {
+            var aZ;
+            return null === (aZ = this.liveHowl()) || void 0 === aZ || aZ.rate(QZ, ZZ), fZ
           },
-          setRelativeVolume: Ui => {
-            if (Ui > 1) throw new Error("Volume should be <= 1");
-            const ei = Ii.c.get("soundOnFromAd") ? Ui : 0,
-              Ri = this.liveHowl();
-            return Ri && (0, Wi.c)(Ri, Math.min(1, ei * this._volumeMultiplier.getTotalMultipliedVal()), ii), ui
+          setRelativeVolume: QZ => {
+            if (QZ > 1) throw new Error("Volume should be <= 1");
+            const aZ = NZ.e.get("soundOnFromAd") ? QZ : 0,
+              sZ = this.liveHowl();
+            return sZ && (0, GZ.f)(sZ, Math.min(1, aZ * this._volumeMultiplier.getTotalMultipliedVal()), ZZ), fZ
           }
         };
-        return ui
+        return fZ
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1396,70 +1208,70 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, Wi.f)(this._howl, (() => {
+        (0, GZ.g)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(ii) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", ii), this._howl.volume(ii)
+      setGlobalVolume(ZZ) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", ZZ), this._howl.volume(ZZ)
       }
     }
-    const zi = new class {
+    const zZ = new class {
       constructor() {
-        this.stereoSounds = {}, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Gi.h.subscribe("appManagerUpdated|soundVolume", (ii => {
-          for (const ui of Object.values(this.stereoSounds)) ui.setGlobalVolume(ii)
+        this.stereoSounds = {}, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, rZ.l.subscribe("appManagerUpdated|soundVolume", (ZZ => {
+          for (const fZ of Object.values(this.stereoSounds)) fZ.setGlobalVolume(ZZ)
         }))
       }
-      play(ii, ui) {
-        const Ui = this.loadSound(this.stereoSounds, ii).play();
-        return Ui.setRelativeVolume(ui), Ui
+      play(ZZ, fZ) {
+        const QZ = this.loadSound(this.stereoSounds, ZZ).play();
+        return QZ.setRelativeVolume(fZ), QZ
       }
-      preload(ii) {
-        const ui = (0, ei.i)(ii) ? [ii] : (0, ei.r)(ii);
-        if (0 === ui.length) throw new Error(`Invalid sound name ${ii} (no sound has it or starts with it)`);
-        for (const Ui of ui) this.loadSound(this.stereoSounds, Ui)
+      preload(ZZ) {
+        const fZ = (0, aZ.m)(ZZ) ? [ZZ] : (0, aZ.r)(ZZ);
+        if (0 === fZ.length) throw new Error(`Invalid sound name ${ZZ} (no sound has it or starts with it)`);
+        for (const QZ of fZ) this.loadSound(this.stereoSounds, QZ)
       }
-      preloadAtIdle(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Pi.f;
-        const Ui = ii.filter((ii => !this.idlePreloads.has(ii)));
-        for (const Ri of Ui) this.idlePreloads.add(Ri);
-        const ei = this.idlePreloadGeneration;
-        (0, Si.b)(Ui, {
-          ...ui,
-          YU: () => ei !== this.idlePreloadGeneration,
-          fetchFile: ii => {
-            this.idlePreloads.delete(ii);
+      preloadAtIdle(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CZ.f;
+        const QZ = ZZ.filter((ZZ => !this.idlePreloads.has(ZZ)));
+        for (const sZ of QZ) this.idlePreloads.add(sZ);
+        const aZ = this.idlePreloadGeneration;
+        (0, IZ.b)(QZ, {
+          ...fZ,
+          GZ: () => aZ !== this.idlePreloadGeneration,
+          fetchFile: ZZ => {
+            this.idlePreloads.delete(ZZ);
             try {
-              return this.preload(ii), Promise.resolve()
-            } catch (ui) {
-              return Promise.reject(ui)
+              return this.preload(ZZ), Promise.resolve()
+            } catch (fZ) {
+              return Promise.reject(fZ)
             }
           }
         })
       }
-      loadSound(ii, ui) {
-        const Ui = ii[ui];
-        if (Ui) return Ui;
-        const Ri = this.makeSound(ii, ui);
-        for (const mi of null !== (Wi = (0, ei.j)(ui)) && void 0 !== Wi ? Wi : []) {
-          var Wi;
-          ii[mi] || this.makeSound(ii, mi)
+      loadSound(ZZ, fZ) {
+        const QZ = ZZ[fZ];
+        if (QZ) return QZ;
+        const sZ = this.makeSound(ZZ, fZ);
+        for (const pZ of null !== (GZ = (0, aZ.n)(fZ)) && void 0 !== GZ ? GZ : []) {
+          var GZ;
+          ZZ[pZ] || this.makeSound(ZZ, pZ)
         }
-        return Ri
+        return sZ
       }
-      makeSound(ii, ui) {
-        (0, Di.b)(ui);
-        const Ui = new Qi(ui, Ii.c.get("soundVolume"));
-        return ii[ui] = Ui, Ui
+      makeSound(ZZ, fZ) {
+        (0, KZ.c)(fZ);
+        const QZ = new qZ(fZ, NZ.e.get("soundVolume"));
+        return ZZ[fZ] = QZ, QZ
       }
       freeSoundsAfterGame() {
-        (0, Zi.e)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, vZ.e)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const [ii, ui] of Object.entries(this.stereoSounds)) !vi.d.has((0, ei.e)(ii)) && ui.loaded() && (ui.unloadOnceIdle(), delete this.stereoSounds[ii])
+        for (const [ZZ, fZ] of Object.entries(this.stereoSounds)) !gZ.d.has((0, aZ.h)(ZZ)) && fZ.loaded() && (fZ.unloadOnceIdle(), delete this.stereoSounds[ZZ])
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

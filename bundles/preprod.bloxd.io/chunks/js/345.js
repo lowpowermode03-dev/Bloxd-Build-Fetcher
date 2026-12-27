@@ -1,121 +1,121 @@
 export const id = 345;
 export const ids = [345];
 export const modules = {
-  43950: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Gi,
-      h: () => li,
-      l: () => mi
+  44481: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => rZ,
+      g: () => yZ,
+      i: () => pZ
     });
-    var ei = Ui(43952),
-      Ri = Ui(8120),
-      Wi = Ui(43957);
+    var aZ = QZ(44488),
+      sZ = QZ(8383),
+      GZ = QZ(44497);
 
-    function mi(ii) {
-      return ii.payloadKind === Ri.Jc.Msgpack ? (0, ei.c)(ii.payload) : void 0
+    function pZ(ZZ) {
+      return ZZ.payloadKind === sZ.Rc.Msgpack ? (0, aZ.d)(ZZ.payload) : void 0
     }
 
-    function li(ii, ui) {
-      if (ui.payloadKind === Ri.Jc.Bytes || ui.payloadKind === Ri.Jc.MsgpackBin) return (0, Wi.e)(ii, ui.payload)
+    function yZ(ZZ, fZ) {
+      if (fZ.payloadKind === sZ.Rc.Bytes || fZ.payloadKind === sZ.Rc.MsgpackBin) return (0, GZ.b)(ZZ, fZ.payload)
     }
 
-    function Gi(ii) {
-      return null !== ii && "object" === typeof ii
+    function rZ(ZZ) {
+      return null !== ZZ && "object" === typeof ZZ
     }
   },
-  43964: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Si,
-      f: () => Pi,
-      j: () => Di,
-      l: () => vi,
-      n: () => Qi
+  44501: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => IZ,
+      g: () => CZ,
+      k: () => KZ,
+      n: () => gZ,
+      o: () => qZ
     });
-    var ei = Ui(8120),
-      Ri = Ui(41884);
-    const Wi = new Map,
-      mi = new Set,
-      li = new Set;
-    let Gi = 0,
-      Ii = 0;
+    var aZ = QZ(8383),
+      sZ = QZ(42407);
+    const GZ = new Map,
+      pZ = new Set,
+      yZ = new Set;
+    let rZ = 0,
+      NZ = 0;
 
-    function vi(ii, ui) {
-      let Ui = Wi.get(ii);
-      return Ui || (Ui = new Set, Wi.set(ii, Ui)), Ui.add(ui), () => {
-        Ui.delete(ui)
+    function gZ(ZZ, fZ) {
+      let QZ = GZ.get(ZZ);
+      return QZ || (QZ = new Set, GZ.set(ZZ, QZ)), QZ.add(fZ), () => {
+        QZ.delete(fZ)
       }
     }
 
-    function Si() {
-      return 0 !== Gi
+    function IZ() {
+      return 0 !== rZ
     }
 
-    function Pi(ii) {
-      return mi.add(ii), () => {
-        mi.delete(ii)
+    function CZ(ZZ) {
+      return pZ.add(ZZ), () => {
+        pZ.delete(ZZ)
       }
     }
 
-    function Di(ii) {
-      return li.add(ii), () => {
-        li.delete(ii)
+    function KZ(ZZ) {
+      return yZ.add(ZZ), () => {
+        yZ.delete(ZZ)
       }
     }
-    const Zi = "A raw message listener threw";
+    const vZ = "A raw message listener threw";
 
-    function Xi(ii) {
-      let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mi;
-      for (const ei of ui) try {
-        ei()
-      } catch (Ui) {
-        ii ? (0, Ri.l)(Ui, Zi) : console.error(Zi, Ui)
+    function uZ(ZZ) {
+      let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pZ;
+      for (const aZ of fZ) try {
+        aZ()
+      } catch (QZ) {
+        ZZ ? (0, sZ.p)(QZ, vZ) : console.error(vZ, QZ)
       }
     }
-    const Qi = {
-      fire: function(ii) {
-        if ("connection" === ii.type) {
-          const ui = ii.phase === ei.W.Activated && ii.conn !== Gi && ii.conn > Ii,
-            Ui = (ii.phase === ei.W.Left || ii.phase === ei.W.Closed) && ii.conn === Gi;
-          return void(ui || Ui ? (Gi = ui ? ii.conn : 0, Xi(!0)) : ii.phase === ei.W.Resumed && 0 !== Gi && ii.conn > Ii && (Gi = ii.conn, Xi(!0, li)))
+    const qZ = {
+      fire: function(ZZ) {
+        if ("connection" === ZZ.type) {
+          const fZ = ZZ.phase === aZ.X.Activated && ZZ.conn !== rZ && ZZ.conn > NZ,
+            QZ = (ZZ.phase === aZ.X.Left || ZZ.phase === aZ.X.Closed) && ZZ.conn === rZ;
+          return void(fZ || QZ ? (rZ = fZ ? ZZ.conn : 0, uZ(!0)) : ZZ.phase === aZ.X.Resumed && 0 !== rZ && ZZ.conn > NZ && (rZ = ZZ.conn, uZ(!0, yZ)))
         }
-        const ui = Wi.get(ii.Bv);
-        if (ui && ii.conn === Gi && 0 !== Gi)
-          for (const ei of ui) try {
-            ei(ii)
-          } catch (Ui) {
-            (0, Ri.l)(Ui, Zi)
+        const fZ = GZ.get(ZZ.hg);
+        if (fZ && ZZ.conn === rZ && 0 !== rZ)
+          for (const aZ of fZ) try {
+            aZ(ZZ)
+          } catch (QZ) {
+            (0, sZ.p)(QZ, vZ)
           }
       },
-      close: function(ii) {
-        Ii = Math.max(Ii, ii, Gi), 0 !== Gi && (Gi = 0, Xi(!1))
+      close: function(ZZ) {
+        NZ = Math.max(NZ, ZZ, rZ), 0 !== rZ && (rZ = 0, uZ(!1))
       }
     }
   },
-  43952: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Ri,
-      d: () => vi
+  44488: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => sZ,
+      h: () => gZ
     });
-    const ei = new TextDecoder;
+    const aZ = new TextDecoder;
 
-    function Ri(ii) {
-      const ui = new Wi(ii),
-        Ui = ui.value();
-      if (ui.at !== ii.length) throw new Error(`msgpack: ${ii.length-ui.at} bytes after the value`);
-      return Ui
+    function sZ(ZZ) {
+      const fZ = new GZ(ZZ),
+        QZ = fZ.value();
+      if (fZ.at !== ZZ.length) throw new Error(`msgpack: ${ZZ.length-fZ.at} bytes after the value`);
+      return QZ
     }
-    class Wi {
-      constructor(ii) {
-        this.bytes = ii, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(ii.buffer, ii.byteOffset, ii.byteLength)
+    class GZ {
+      constructor(ZZ) {
+        this.bytes = ZZ, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(ZZ.buffer, ZZ.byteOffset, ZZ.byteLength)
       }
       value() {
-        const ii = this.u8();
-        if (ii <= 127) return ii;
-        if (ii >= 224) return ii - 256;
-        if (ii >= 128 && ii <= 143) return this.map(15 & ii);
-        if (ii >= 144 && ii <= 159) return this.array(15 & ii);
-        if (ii >= 160 && ii <= 191) return this.str(31 & ii);
-        switch (ii) {
+        const ZZ = this.u8();
+        if (ZZ <= 127) return ZZ;
+        if (ZZ >= 224) return ZZ - 256;
+        if (ZZ >= 128 && ZZ <= 143) return this.map(15 & ZZ);
+        if (ZZ >= 144 && ZZ <= 159) return this.array(15 & ZZ);
+        if (ZZ >= 160 && ZZ <= 191) return this.str(31 & ZZ);
+        switch (ZZ) {
           case 192:
             return null;
           case 194:
@@ -179,13 +179,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${ii.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${ZZ.toString(16)} at ${this.at-1}`)
         }
       }
-      take(ii) {
-        const ui = this.at;
-        if (ui + ii > this.bytes.length) throw new Error(`msgpack: ${ii} bytes past the end at ${ui}`);
-        return this.at = ui + ii, ui
+      take(ZZ) {
+        const fZ = this.at;
+        if (fZ + ZZ > this.bytes.length) throw new Error(`msgpack: ${ZZ} bytes past the end at ${fZ}`);
+        return this.at = fZ + ZZ, fZ
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -196,932 +196,932 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(ii) {
-        const ui = this.take(8);
-        return ii ? this.view.getBigInt64(ui, !1) : this.view.getBigUint64(ui, !1)
+      int64(ZZ) {
+        const fZ = this.take(8);
+        return ZZ ? this.view.getBigInt64(fZ, !1) : this.view.getBigUint64(fZ, !1)
       }
-      str(ii) {
-        const ui = this.take(ii),
-          Ui = this.bytes;
-        if (ii < 16) {
-          let Ri = "";
-          for (let Wi = ui; Wi < ui + ii; Wi++) {
-            const mi = Ui[Wi];
-            if (mi >= 128) return ei.decode(Ui.subarray(ui, ui + ii));
-            Ri += String.fromCharCode(mi)
+      str(ZZ) {
+        const fZ = this.take(ZZ),
+          QZ = this.bytes;
+        if (ZZ < 16) {
+          let sZ = "";
+          for (let GZ = fZ; GZ < fZ + ZZ; GZ++) {
+            const pZ = QZ[GZ];
+            if (pZ >= 128) return aZ.decode(QZ.subarray(fZ, fZ + ZZ));
+            sZ += String.fromCharCode(pZ)
           }
-          return Ri
+          return sZ
         }
-        return ei.decode(Ui.subarray(ui, ui + ii))
+        return aZ.decode(QZ.subarray(fZ, fZ + ZZ))
       }
-      bin(ii) {
-        const ui = this.take(ii);
-        return this.bytes.subarray(ui, ui + ii)
+      bin(ZZ) {
+        const fZ = this.take(ZZ);
+        return this.bytes.subarray(fZ, fZ + ZZ)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(ii) {
+      array(ZZ) {
         this.enter();
-        const ui = [];
-        for (let Ui = 0; Ui < ii; Ui++) ui.push(this.value());
-        return this.depth--, ui
+        const fZ = [];
+        for (let QZ = 0; QZ < ZZ; QZ++) fZ.push(this.value());
+        return this.depth--, fZ
       }
-      map(ii) {
+      map(ZZ) {
         this.enter();
-        const ui = {};
-        for (let Ui = 0; Ui < ii; Ui++) {
-          const ii = this.value(),
-            Ui = this.value();
-          ui["__proto__" === ii ? "__proto_" : String(ii)] = Ui
+        const fZ = {};
+        for (let QZ = 0; QZ < ZZ; QZ++) {
+          const ZZ = this.value(),
+            QZ = this.value();
+          fZ["__proto__" === ZZ ? "__proto_" : String(ZZ)] = QZ
         }
-        return this.depth--, ui
+        return this.depth--, fZ
       }
-      ext(ii) {
-        const ui = this.view.getInt8(this.take(1)),
-          Ui = this.take(ii);
-        if (0 !== ui) {
-          if (-1 === ui) {
-            if (1 === ii) return new Date(NaN);
-            if (4 === ii) return new Date(1e3 * this.view.getUint32(Ui, !1));
-            if (8 === ii) {
-              const ii = this.view.getUint32(Ui, !1),
-                ui = ii >>> 2,
-                ei = 4294967296 * (3 & ii) + this.view.getUint32(Ui + 4, !1);
-              return new Date(1e3 * ei + ui / 1e6)
+      ext(ZZ) {
+        const fZ = this.view.getInt8(this.take(1)),
+          QZ = this.take(ZZ);
+        if (0 !== fZ) {
+          if (-1 === fZ) {
+            if (1 === ZZ) return new Date(NaN);
+            if (4 === ZZ) return new Date(1e3 * this.view.getUint32(QZ, !1));
+            if (8 === ZZ) {
+              const ZZ = this.view.getUint32(QZ, !1),
+                fZ = ZZ >>> 2,
+                aZ = 4294967296 * (3 & ZZ) + this.view.getUint32(QZ + 4, !1);
+              return new Date(1e3 * aZ + fZ / 1e6)
             }
-            if (12 === ii) {
-              const ii = this.view.getUint32(Ui, !1),
-                ui = 4294967296 * this.view.getInt32(Ui + 4, !1) + this.view.getUint32(Ui + 8, !1);
-              return new Date(1e3 * ui + ii / 1e6)
+            if (12 === ZZ) {
+              const ZZ = this.view.getUint32(QZ, !1),
+                fZ = 4294967296 * this.view.getInt32(QZ + 4, !1) + this.view.getUint32(QZ + 8, !1);
+              return new Date(1e3 * fZ + ZZ / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${ui} of ${ii} bytes`)
+          throw new Error(`msgpack: ext type ${fZ} of ${ZZ} bytes`)
         }
       }
     }
-    const mi = new TextEncoder,
-      li = -(2n ** 63n),
-      Gi = 2n ** 63n - 1n,
-      Ii = 2n ** 64n - 1n;
+    const pZ = new TextEncoder,
+      yZ = -(2n ** 63n),
+      rZ = 2n ** 63n - 1n,
+      NZ = 2n ** 64n - 1n;
 
-    function vi(ii) {
-      const ui = new Si;
-      return ui.value(ii, 0), ui.bytes()
+    function gZ(ZZ) {
+      const fZ = new IZ;
+      return fZ.value(ZZ, 0), fZ.bytes()
     }
-    class Si {
+    class IZ {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(ii, ui) {
-        if (ui > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof ii) {
+      value(ZZ, fZ) {
+        if (fZ > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof ZZ) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(ii ? 195 : 194);
+            return void this.u8(ZZ ? 195 : 194);
           case "number":
-            return void this.number(ii);
+            return void this.number(ZZ);
           case "bigint":
-            return void this.bigint(ii);
+            return void this.bigint(ZZ);
           case "string":
-            return void this.string(ii);
+            return void this.string(ZZ);
           case "object":
-            if (null === ii) this.u8(192);
-            else if (ii instanceof Uint8Array) this.head(ii.length, 196, -1, 197, 198), this.room(ii.length), this.buf.set(ii, this.at), this.at += ii.length;
-            else if (Array.isArray(ii)) {
-              this.head(ii.length, 220, 144, 220, 221);
-              for (const Ui of ii) this.value(Ui, ui + 1)
+            if (null === ZZ) this.u8(192);
+            else if (ZZ instanceof Uint8Array) this.head(ZZ.length, 196, -1, 197, 198), this.room(ZZ.length), this.buf.set(ZZ, this.at), this.at += ZZ.length;
+            else if (Array.isArray(ZZ)) {
+              this.head(ZZ.length, 220, 144, 220, 221);
+              for (const QZ of ZZ) this.value(QZ, fZ + 1)
             } else {
-              var Ui, ei;
-              if (Object.getPrototypeOf(ii) !== Object.prototype && null !== Object.getPrototypeOf(ii)) throw new Error(`msgpack: can't encode a ${null!==(Ui=null===(ei=ii.constructor)||void 0===ei?void 0:ei.name)&&void 0!==Ui?Ui:"object"}`);
+              var QZ, aZ;
+              if (Object.getPrototypeOf(ZZ) !== Object.prototype && null !== Object.getPrototypeOf(ZZ)) throw new Error(`msgpack: can't encode a ${null!==(QZ=null===(aZ=ZZ.constructor)||void 0===aZ?void 0:aZ.name)&&void 0!==QZ?QZ:"object"}`);
               {
-                const Ui = Object.keys(ii);
-                this.head(Ui.length, 222, 128, 222, 223);
-                for (const ei of Ui) this.string(ei), this.value(ii[ei], ui + 1)
+                const QZ = Object.keys(ZZ);
+                this.head(QZ.length, 222, 128, 222, 223);
+                for (const aZ of QZ) this.string(aZ), this.value(ZZ[aZ], fZ + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof ii)
+            throw new Error("msgpack: can't encode a " + typeof ZZ)
         }
       }
-      number(ii) {
-        Number.isInteger(ii) && ii >= -2147483648 && ii <= 4294967295 ? ii >= 0 ? ii < 128 ? this.u8(ii) : ii < 256 ? (this.u8(204), this.u8(ii)) : ii < 65536 ? (this.u8(205), this.u16(ii)) : (this.u8(206), this.u32(ii)) : ii >= -32 ? this.u8(ii + 256) : ii >= -128 ? (this.u8(208), this.u8(ii + 256)) : ii >= -32768 ? (this.u8(209), this.u16(ii + 65536)) : (this.u8(210), this.u32(ii >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, ii, !1), this.at += 8)
+      number(ZZ) {
+        Number.isInteger(ZZ) && ZZ >= -2147483648 && ZZ <= 4294967295 ? ZZ >= 0 ? ZZ < 128 ? this.u8(ZZ) : ZZ < 256 ? (this.u8(204), this.u8(ZZ)) : ZZ < 65536 ? (this.u8(205), this.u16(ZZ)) : (this.u8(206), this.u32(ZZ)) : ZZ >= -32 ? this.u8(ZZ + 256) : ZZ >= -128 ? (this.u8(208), this.u8(ZZ + 256)) : ZZ >= -32768 ? (this.u8(209), this.u16(ZZ + 65536)) : (this.u8(210), this.u32(ZZ >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, ZZ, !1), this.at += 8)
       }
-      bigint(ii) {
-        const ui = ii >= li && ii <= Gi;
-        if (!ui && (ii < 0n || ii > Ii)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(ui ? 211 : 207), this.room(8), ui ? this.view.setBigInt64(this.at, ii, !1) : this.view.setBigUint64(this.at, ii, !1), this.at += 8
+      bigint(ZZ) {
+        const fZ = ZZ >= yZ && ZZ <= rZ;
+        if (!fZ && (ZZ < 0n || ZZ > NZ)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(fZ ? 211 : 207), this.room(8), fZ ? this.view.setBigInt64(this.at, ZZ, !1) : this.view.setBigUint64(this.at, ZZ, !1), this.at += 8
       }
-      string(ii) {
-        const ui = mi.encode(ii);
-        this.head(ui.length, 217, 160, 218, 219), this.room(ui.length), this.buf.set(ui, this.at), this.at += ui.length
+      string(ZZ) {
+        const fZ = pZ.encode(ZZ);
+        this.head(fZ.length, 217, 160, 218, 219), this.room(fZ.length), this.buf.set(fZ, this.at), this.at += fZ.length
       }
-      head(ii, ui, Ui, ei, Ri) {
-        Ui >= 0 && ii < (160 === Ui ? 32 : 16) ? this.u8(Ui | ii) : ui !== ei && ii < 256 ? (this.u8(ui), this.u8(ii)) : ii < 65536 ? (this.u8(ei), this.u16(ii)) : (this.u8(Ri), this.u32(ii))
+      head(ZZ, fZ, QZ, aZ, sZ) {
+        QZ >= 0 && ZZ < (160 === QZ ? 32 : 16) ? this.u8(QZ | ZZ) : fZ !== aZ && ZZ < 256 ? (this.u8(fZ), this.u8(ZZ)) : ZZ < 65536 ? (this.u8(aZ), this.u16(ZZ)) : (this.u8(sZ), this.u32(ZZ))
       }
-      room(ii) {
-        if (this.at + ii <= this.buf.length) return;
-        let ui = 2 * this.buf.length;
-        for (; ui < this.at + ii;) ui *= 2;
-        const Ui = new Uint8Array(ui);
-        Ui.set(this.buf.subarray(0, this.at)), this.buf = Ui, this.view = new DataView(Ui.buffer)
+      room(ZZ) {
+        if (this.at + ZZ <= this.buf.length) return;
+        let fZ = 2 * this.buf.length;
+        for (; fZ < this.at + ZZ;) fZ *= 2;
+        const QZ = new Uint8Array(fZ);
+        QZ.set(this.buf.subarray(0, this.at)), this.buf = QZ, this.view = new DataView(QZ.buffer)
       }
-      u8(ii) {
-        this.room(1), this.buf[this.at++] = ii
+      u8(ZZ) {
+        this.room(1), this.buf[this.at++] = ZZ
       }
-      u16(ii) {
-        this.room(2), this.view.setUint16(this.at, ii, !1), this.at += 2
+      u16(ZZ) {
+        this.room(2), this.view.setUint16(this.at, ZZ, !1), this.at += 2
       }
-      u32(ii) {
-        this.room(4), this.view.setUint32(this.at, ii, !1), this.at += 4
+      u32(ZZ) {
+        this.room(4), this.view.setUint32(this.at, ZZ, !1), this.at += 4
       }
     }
   },
-  43957: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => mi
+  44497: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => pZ
     });
-    var ei = Ui(43943);
-    const Ri = new TextDecoder("utf-8", {
+    var aZ = QZ(44476);
+    const sZ = new TextDecoder("utf-8", {
       ignoreBOM: !0
     });
-    class Wi {
-      constructor(ii) {
-        this.buf = ii, this.at = 0, this.view = null
+    class GZ {
+      constructor(ZZ) {
+        this.buf = ZZ, this.at = 0, this.view = null
       }
       bool() {
         return 0 !== this.u8()
       }
       long() {
-        let ii = this.u8(),
-          ui = 127 & ii,
-          Ui = 128;
-        for (; 128 & ii;) {
-          if (Ui > 2 ** 63) throw new RangeError("avro: varint too long");
-          ii = this.u8(), ui += (127 & ii) * Ui, Ui *= 128
+        let ZZ = this.u8(),
+          fZ = 127 & ZZ,
+          QZ = 128;
+        for (; 128 & ZZ;) {
+          if (QZ > 2 ** 63) throw new RangeError("avro: varint too long");
+          ZZ = this.u8(), fZ += (127 & ZZ) * QZ, QZ *= 128
         }
-        return ui % 2 === 1 ? -(ui + 1) / 2 : ui / 2
+        return fZ % 2 === 1 ? -(fZ + 1) / 2 : fZ / 2
       }
       float() {
-        const ii = this.take(4);
-        return this.floats().getFloat32(ii, !0)
+        const ZZ = this.take(4);
+        return this.floats().getFloat32(ZZ, !0)
       }
       double() {
-        const ii = this.take(8);
-        return this.floats().getFloat64(ii, !0)
+        const ZZ = this.take(8);
+        return this.floats().getFloat64(ZZ, !0)
       }
       str() {
-        const ii = this.size(),
-          ui = this.take(ii),
-          Ui = ui + ii;
-        if (ii <= 32) {
-          let ii = "";
-          for (let ei = ui; ei < Ui; ei++) {
-            const Wi = this.buf[ei];
-            if (Wi >= 128) return Ri.decode(this.buf.subarray(ui, Ui));
-            ii += String.fromCharCode(Wi)
+        const ZZ = this.size(),
+          fZ = this.take(ZZ),
+          QZ = fZ + ZZ;
+        if (ZZ <= 32) {
+          let ZZ = "";
+          for (let aZ = fZ; aZ < QZ; aZ++) {
+            const GZ = this.buf[aZ];
+            if (GZ >= 128) return sZ.decode(this.buf.subarray(fZ, QZ));
+            ZZ += String.fromCharCode(GZ)
           }
-          return ii
+          return ZZ
         }
-        return Ri.decode(this.buf.subarray(ui, Ui))
+        return sZ.decode(this.buf.subarray(fZ, QZ))
       }
       bytes() {
         return this.fixed(this.size())
       }
-      fixed(ii) {
-        const ui = this.take(ii);
-        return this.buf.slice(ui, ui + ii)
+      fixed(ZZ) {
+        const fZ = this.take(ZZ);
+        return this.buf.slice(fZ, fZ + ZZ)
       }
-      index(ii) {
-        const ui = this.long();
-        if (!(ui >= 0 && ui < ii)) throw new RangeError(`avro: index ${ui} of ${ii}`);
-        return ui
+      index(ZZ) {
+        const fZ = this.long();
+        if (!(fZ >= 0 && fZ < ZZ)) throw new RangeError(`avro: index ${fZ} of ${ZZ}`);
+        return fZ
       }
-      hS(ii) {
-        const ui = [];
-        for (let Ui = this.long(); 0 !== Ui; Ui = this.long()) {
-          Ui = this.block(Ui);
-          for (let ei = 0; ei < Ui; ei++) ui.push(ii(this))
+      aC(ZZ) {
+        const fZ = [];
+        for (let QZ = this.long(); 0 !== QZ; QZ = this.long()) {
+          QZ = this.block(QZ);
+          for (let aZ = 0; aZ < QZ; aZ++) fZ.push(ZZ(this))
         }
-        return ui
+        return fZ
       }
-      map(ii) {
-        const ui = {};
-        for (let Ui = this.long(); 0 !== Ui; Ui = this.long()) {
-          Ui = this.block(Ui);
-          for (let ei = 0; ei < Ui; ei++) {
-            ui[this.str()] = ii(this)
+      map(ZZ) {
+        const fZ = {};
+        for (let QZ = this.long(); 0 !== QZ; QZ = this.long()) {
+          QZ = this.block(QZ);
+          for (let aZ = 0; aZ < QZ; aZ++) {
+            fZ[this.str()] = ZZ(this)
           }
         }
-        return ui
+        return fZ
       }
       end() {
         if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
       }
-      block(ii) {
-        let ui = ii;
-        if (ui < 0 && (ui = -ui, this.long()), ui > this.buf.length - this.at) throw new RangeError(`avro: block of ${ui} items in ${this.buf.length-this.at} bytes`);
-        return ui
+      block(ZZ) {
+        let fZ = ZZ;
+        if (fZ < 0 && (fZ = -fZ, this.long()), fZ > this.buf.length - this.at) throw new RangeError(`avro: block of ${fZ} items in ${this.buf.length-this.at} bytes`);
+        return fZ
       }
       floats() {
         return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
       }
       size() {
-        const ii = this.long();
-        if (ii < 0) throw new RangeError(`avro: length ${ii}`);
-        return ii
+        const ZZ = this.long();
+        if (ZZ < 0) throw new RangeError(`avro: length ${ZZ}`);
+        return ZZ
       }
       u8() {
-        const ii = this.buf[this.at];
-        if (void 0 === ii) throw new RangeError("avro: truncated");
-        return this.at++, ii
+        const ZZ = this.buf[this.at];
+        if (void 0 === ZZ) throw new RangeError("avro: truncated");
+        return this.at++, ZZ
       }
-      take(ii) {
-        const ui = this.at;
-        if (ii > this.buf.length - ui) throw new RangeError("avro: truncated");
-        return this.at = ui + ii, ui
+      take(ZZ) {
+        const fZ = this.at;
+        if (ZZ > this.buf.length - fZ) throw new RangeError("avro: truncated");
+        return this.at = fZ + ZZ, fZ
       }
     }
 
-    function mi(ii, ui) {
-      const Ui = new Wi(ui),
-        Ri = (0, ei.jb)(ii, Ui);
-      return Ui.end(), Ri
+    function pZ(ZZ, fZ) {
+      const QZ = new GZ(fZ),
+        sZ = (0, aZ.mb)(ZZ, QZ);
+      return QZ.end(), sZ
     }
   },
-  43943: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      A: () => mi,
-      D: () => ki,
-      F: () => Ri,
-      G: () => li,
-      I: () => Di,
-      M: () => gi,
-      O: () => qi,
-      S: () => ti,
-      W: () => vi,
-      Z: () => Si,
-      _: () => ri,
-      ab: () => Zi,
-      b: () => Oi,
-      d: () => Qi,
-      db: () => di,
-      fb: () => Xi,
-      gb: () => Gi,
-      h: () => zi,
-      j: () => Yi,
-      jb: () => ji,
-      n: () => Ti,
-      q: () => ei,
-      r: () => Wi,
-      t: () => si,
-      u: () => Pi,
-      x: () => Ii
+  44476: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      A: () => LZ,
+      D: () => sZ,
+      F: () => yZ,
+      J: () => KZ,
+      L: () => WZ,
+      P: () => AZ,
+      S: () => cZ,
+      T: () => gZ,
+      X: () => IZ,
+      Z: () => SZ,
+      ab: () => vZ,
+      b: () => JZ,
+      c: () => qZ,
+      d: () => zZ,
+      eb: () => oZ,
+      fb: () => uZ,
+      g: () => hZ,
+      i: () => bZ,
+      jb: () => rZ,
+      m: () => aZ,
+      mb: () => eZ,
+      n: () => GZ,
+      r: () => nZ,
+      t: () => CZ,
+      w: () => NZ,
+      z: () => pZ
     });
-    const ei = 2,
-      Ri = 12,
-      Wi = 27,
-      mi = 40,
-      li = 52,
-      Gi = 59,
-      Ii = 63,
-      vi = 83,
-      Si = 84,
-      Pi = 89,
-      Di = 91,
-      Zi = 93,
-      Xi = 94,
-      Qi = 95,
-      zi = 97,
-      Yi = 101,
-      di = 102,
-      si = 73,
-      Oi = 16,
-      ti = 86,
-      Ti = 60,
-      qi = 17,
-      gi = 56,
-      ri = 100,
-      ki = 81;
+    const aZ = 2,
+      sZ = 12,
+      GZ = 27,
+      pZ = 40,
+      yZ = 52,
+      rZ = 59,
+      NZ = 63,
+      gZ = 83,
+      IZ = 84,
+      CZ = 89,
+      KZ = 91,
+      vZ = 93,
+      uZ = 94,
+      qZ = 95,
+      zZ = 97,
+      hZ = 101,
+      oZ = 102,
+      nZ = 73,
+      JZ = 16,
+      cZ = 86,
+      bZ = 60,
+      AZ = 17,
+      WZ = 56,
+      SZ = 100,
+      LZ = 81;
 
-    function ji(ii, ui) {
-      switch (ii) {
-        case ei:
-          return function(ii) {
+    function eZ(ZZ, fZ) {
+      switch (ZZ) {
+        case aZ:
+          return function(ZZ) {
             return {
-              HR: Bi(ii),
-              ER: ii.float(),
-              fR: ii.long()
+              mQ: lZ(ZZ),
+              lQ: ZZ.float(),
+              xQ: ZZ.long()
             }
-          }(ui);
-        case Ri:
-          return function(ii) {
+          }(fZ);
+        case sZ:
+          return function(ZZ) {
             return {
-              qi: fi(ii),
-              gi: fi(ii)
+              HG: tZ(ZZ),
+              PG: tZ(ZZ)
             }
-          }(ui);
-        case Wi:
-          return function(ii) {
+          }(fZ);
+        case GZ:
+          return function(ZZ) {
             return {
-              kW: ii.bool(),
-              jW: fi(ii)
+              yf: ZZ.bool(),
+              rf: tZ(ZZ)
             }
-          }(ui);
-        case mi:
-          return ui.str();
-        case li:
-          return function(ii) {
+          }(fZ);
+        case pZ:
+          return fZ.str();
+        case yZ:
+          return function(ZZ) {
             return {
-              id: ii.long(),
-              nW: Gu(ii)
+              id: ZZ.long(),
+              qQ: pf(ZZ)
             }
-          }(ui);
-        case Gi:
-          return function(ii) {
+          }(fZ);
+        case rZ:
+          return function(ZZ) {
             return {
-              hW: fi(ii),
-              gW: vu(ii)
+              Ia: tZ(ZZ),
+              Ca: rf(ZZ)
             }
-          }(ui);
-        case Ii:
-          return ui.str();
-        case vi:
-        case Si:
-          return ui.long();
-        case Pi:
-          return function(ii) {
+          }(fZ);
+        case NZ:
+          return fZ.str();
+        case gZ:
+        case IZ:
+          return fZ.long();
+        case CZ:
+          return function(ZZ) {
             return {
-              dR: ii.long(),
-              sR: ii.bool(),
-              tR: ii.float()
+              Qa: ZZ.long(),
+              aa: ZZ.bool(),
+              sa: ZZ.float()
             }
-          }(ui);
-        case Di:
-          return ui.long();
-        case Zi:
-          return function(ii) {
+          }(fZ);
+        case KZ:
+          return fZ.long();
+        case vZ:
+          return function(ZZ) {
             return {
-              kR: ii.bool(),
-              Mu: Du(ii)
+              qa: ZZ.bool(),
+              za: If(ZZ)
             }
-          }(ui);
-        case Xi:
-          return function(ii) {
+          }(fZ);
+        case uZ:
+          return function(ZZ) {
             return {
-              id: ii.str(),
-              position: Pu(ii),
-              te: Zu(ii),
-              style: Fi(ii),
-              ge: ii.bool()
+              id: ZZ.str(),
+              position: gf(ZZ),
+              vf: Cf(ZZ),
+              style: VZ(ZZ),
+              hf: ZZ.bool()
             }
-          }(ui);
-        case Qi:
-          return function(ii) {
+          }(fZ);
+        case qZ:
+          return function(ZZ) {
             return {
-              id: fi(ii)
+              id: tZ(ZZ)
             }
-          }(ui);
-        case zi:
-          return function(ii) {
+          }(fZ);
+        case zZ:
+          return function(ZZ) {
             return {
-              kU: ii.long(),
-              jU: ii.str(),
-              nU: mu(ii),
-              VU: mu(ii),
-              HU: fi(ii),
-              EU: fi(ii),
-              fU: fi(ii),
-              NU: fi(ii),
-              yU: fi(ii),
-              KU: mu(ii),
-              cU: mu(ii),
-              oU: fi(ii),
-              FU: fi(ii),
-              xU: fi(ii)
+              kf: ZZ.long(),
+              Vf: ZZ.str(),
+              Df: sf(ZZ),
+              Yf: sf(ZZ),
+              Of: tZ(ZZ),
+              Ff: tZ(ZZ),
+              Tf: tZ(ZZ),
+              Rf: tZ(ZZ),
+              mf: tZ(ZZ),
+              lf: sf(ZZ),
+              wf: sf(ZZ),
+              jf: tZ(ZZ),
+              Bf: tZ(ZZ),
+              ZQ: tZ(ZZ)
             }
-          }(ui);
-        case Yi:
-          return ui.str();
-        case di:
-          return ui.long();
-        case si:
-          return function(ii) {
+          }(fZ);
+        case hZ:
+          return fZ.str();
+        case oZ:
+          return fZ.long();
+        case nZ:
+          return function(ZZ) {
             return {
-              eU: ii.long(),
-              RU: ii.str(),
-              WU: ii.float()
+              pQ: ZZ.long(),
+              yQ: ZZ.str(),
+              rQ: ZZ.float()
             }
-          }(ui);
-        case Oi:
-          return function(ii) {
+          }(fZ);
+        case JZ:
+          return function(ZZ) {
             return {
-              CU: ii.bool(),
-              ie: fi(ii),
-              ue: ii.str(),
-              Ue: Qu(ii),
-              ee: Qu(ii),
-              Re: ii.bool(),
-              Ge: ii.long(),
-              Ie: zu(ii)
+              Us: ZZ.bool(),
+              ks: tZ(ZZ),
+              Vs: ZZ.str(),
+              Ds: vf(ZZ),
+              Ys: vf(ZZ),
+              Os: ZZ.bool(),
+              Fs: ZZ.long(),
+              Ts: uf(ZZ)
             }
-          }(ui);
-        case ti:
-          return function(ii) {
+          }(fZ);
+        case cZ:
+          return function(ZZ) {
             return {
-              Gm: fi(ii)
+              Ep: tZ(ZZ)
             }
-          }(ui);
-        case Ti:
-          return function(ii) {
+          }(fZ);
+        case bZ:
+          return function(ZZ) {
             return {
-              tU: ii.str(),
-              TU: ii.str(),
-              qU: Yu(ii),
-              hU: ii.str(),
-              gU: iu(ii),
-              rU: ii.float()
+              vZ: ZZ.str(),
+              uZ: ZZ.str(),
+              qZ: qf(ZZ),
+              zZ: ZZ.str(),
+              hZ: jZ(ZZ),
+              oZ: ZZ.float()
             }
-          }(ui);
-        case qi:
-          return function(ii) {
+          }(fZ);
+        case AZ:
+          return function(ZZ) {
             return {
-              tU: ii.str(),
-              TU: ii.str(),
-              qU: Yu(ii)
+              vZ: ZZ.str(),
+              uZ: ZZ.str(),
+              qZ: qf(ZZ)
             }
-          }(ui);
-        case gi:
-          return function(ii) {
-            return ii.hS(du)
-          }(ui);
-        case ri:
-          return function(ii) {
+          }(fZ);
+        case WZ:
+          return function(ZZ) {
+            return ZZ.aC(zf)
+          }(fZ);
+        case SZ:
+          return function(ZZ) {
             return {
-              KR: Ou(ii),
-              aR: Ai(ii)
+              Ms: of(ZZ),
+              Ps: OZ(ZZ)
             }
-          }(ui);
-        case ki:
-          return function(ii) {
+          }(fZ);
+        case LZ:
+          return function(ZZ) {
             return {
-              Mi: ii.bool(),
-              bi: fi(ii),
-              Ji: Tu(ii),
-              Bi: cu(ii),
-              yu: ii.bool()
+              Ea: ZZ.bool(),
+              ta: tZ(ZZ),
+              ia: Jf(ZZ),
+              Pa: kf(ZZ),
+              es: ZZ.bool()
             }
-          }(ui);
+          }(fZ);
         default:
-          throw new Error(`no reader for to-client message ${ii}`)
+          throw new Error(`no reader for to-client message ${ZZ}`)
       }
     }
 
-    function ni(ii) {
+    function MZ(ZZ) {
       return {
-        entityName: ii.str()
+        entityName: ZZ.str()
       }
     }
 
-    function Vi(ii) {
-      const ui = ii.index(4);
-      return 0 === ui ? ii.str() : 1 === ui ? ii.long() : 2 === ui ? ii.bool() : ni(ii)
+    function XZ(ZZ) {
+      const fZ = ZZ.index(4);
+      return 0 === fZ ? ZZ.str() : 1 === fZ ? ZZ.long() : 2 === fZ ? ZZ.bool() : MZ(ZZ)
     }
 
-    function Hi(ii) {
-      return 0 === ii.index(2) ? null : function(ii) {
-        return ii.map(Vi)
-      }(ii)
+    function dZ(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
+        return ZZ.map(XZ)
+      }(ZZ)
     }
 
-    function Ei(ii) {
+    function EZ(ZZ) {
       return {
-        translationKey: ii.str(),
-        params: Hi(ii)
+        translationKey: ZZ.str(),
+        params: dZ(ZZ)
       }
     }
 
-    function fi(ii) {
-      return 0 === ii.index(2) ? null : ii.str()
+    function tZ(ZZ) {
+      return 0 === ZZ.index(2) ? null : ZZ.str()
     }
 
-    function Ni(ii) {
-      return 0 === ii.index(2) ? null : function(ii) {
+    function iZ(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          color: fi(ii),
-          colour: fi(ii),
-          fontSize: fi(ii)
+          color: tZ(ZZ),
+          colour: tZ(ZZ),
+          fontSize: tZ(ZZ)
         }
-      }(ii)
+      }(ZZ)
     }
 
-    function yi(ii) {
+    function HZ(ZZ) {
       return {
-        icon: ii.str(),
-        style: Ni(ii)
+        icon: ZZ.str(),
+        style: iZ(ZZ)
       }
     }
 
-    function Ki(ii) {
-      const ui = ii.index(3);
-      return 0 === ui ? {
-        string: ii.str()
-      } : 1 === ui ? {
-        styledEntityName: ni(ii)
+    function PZ(ZZ) {
+      const fZ = ZZ.index(3);
+      return 0 === fZ ? {
+        string: ZZ.str()
+      } : 1 === fZ ? {
+        styledEntityName: MZ(ZZ)
       } : {
-        styledTranslatedText: Ei(ii)
+        styledTranslatedText: EZ(ZZ)
       }
     }
 
-    function ci(ii) {
-      const ui = ii.index(3);
-      return 0 === ui ? null : 1 === ui ? ii.str() : ii.long()
+    function UZ(ZZ) {
+      const fZ = ZZ.index(3);
+      return 0 === fZ ? null : 1 === fZ ? ZZ.str() : ZZ.long()
     }
 
-    function oi(ii) {
-      return 0 === ii.index(2) ? null : ii.float()
+    function kZ(ZZ) {
+      return 0 === ZZ.index(2) ? null : ZZ.float()
     }
 
-    function Fi(ii) {
-      return 0 === ii.index(2) ? null : function(ii) {
+    function VZ(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          color: fi(ii),
-          colour: fi(ii),
-          fontWeight: ci(ii),
-          fontStyle: fi(ii),
-          fontSize: fi(ii),
-          opacity: oi(ii)
+          color: tZ(ZZ),
+          colour: tZ(ZZ),
+          fontWeight: UZ(ZZ),
+          fontStyle: tZ(ZZ),
+          fontSize: tZ(ZZ),
+          opacity: kZ(ZZ)
         }
-      }(ii)
+      }(ZZ)
     }
 
-    function xi(ii) {
+    function DZ(ZZ) {
       return {
-        str: Ki(ii),
-        style: Fi(ii),
-        clickableUrl: fi(ii)
+        str: PZ(ZZ),
+        style: VZ(ZZ),
+        clickableUrl: tZ(ZZ)
       }
     }
 
-    function ai(ii) {
-      return ii.str()
+    function YZ(ZZ) {
+      return ZZ.str()
     }
 
-    function Ai(ii) {
-      return ii.hS(ai)
+    function OZ(ZZ) {
+      return ZZ.aC(YZ)
     }
 
-    function Mi(ii) {
-      return 0 === ii.index(2) ? null : Ai(ii)
+    function FZ(ZZ) {
+      return 0 === ZZ.index(2) ? null : OZ(ZZ)
     }
 
-    function bi(ii) {
+    function TZ(ZZ) {
       return {
-        type: ii.str(),
-        progress: ii.float(),
-        width: fi(ii),
-        height: fi(ii),
-        colours: Mi(ii),
-        backgroundColour: fi(ii)
+        type: ZZ.str(),
+        progress: ZZ.float(),
+        width: tZ(ZZ),
+        height: tZ(ZZ),
+        colours: FZ(ZZ),
+        backgroundColour: tZ(ZZ)
       }
     }
 
-    function Ji(ii) {
+    function RZ(ZZ) {
       return {
-        type: ii.str(),
-        action: ii.str(),
-        style: Fi(ii)
+        type: ZZ.str(),
+        action: ZZ.str(),
+        style: VZ(ZZ)
       }
     }
 
-    function wi(ii) {
-      const ui = ii.index(7);
-      return 0 === ui ? {
-        string: ii.str()
-      } : 1 === ui ? {
-        entityName: ni(ii)
-      } : 2 === ui ? {
-        translatedText: Ei(ii)
-      } : 3 === ui ? {
-        styledIcon: yi(ii)
-      } : 4 === ui ? {
-        Te: xi(ii)
-      } : 5 === ui ? {
-        styledProgressBar: bi(ii)
+    function mZ(ZZ) {
+      const fZ = ZZ.index(7);
+      return 0 === fZ ? {
+        string: ZZ.str()
+      } : 1 === fZ ? {
+        entityName: MZ(ZZ)
+      } : 2 === fZ ? {
+        translatedText: EZ(ZZ)
+      } : 3 === fZ ? {
+        styledIcon: HZ(ZZ)
+      } : 4 === fZ ? {
+        uf: DZ(ZZ)
+      } : 5 === fZ ? {
+        styledProgressBar: TZ(ZZ)
       } : {
-        styledKeyBinding: Ji(ii)
+        styledKeyBinding: RZ(ZZ)
       }
     }
 
-    function Bi(ii) {
-      return ii.hS(wi)
+    function lZ(ZZ) {
+      return ZZ.aC(mZ)
     }
-    const Li = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
+    const xZ = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
 
-    function Ci(ii) {
-      return Li[ii.index(5)]
-    }
-
-    function iu(ii) {
-      return 0 === ii.index(2) ? null : ii.double()
+    function wZ(ZZ) {
+      return xZ[ZZ.index(5)]
     }
 
-    function uu(ii) {
-      return 0 === ii.index(2) ? null : function(ii) {
+    function jZ(ZZ) {
+      return 0 === ZZ.index(2) ? null : ZZ.double()
+    }
+
+    function BZ(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          fW: iu(ii),
-          NW: ii.double(),
-          yW: ii.double(),
-          KW: ii.bool(),
-          description: Bi(ii),
-          cW: ii.str(),
-          scale: iu(ii),
-          rotation: iu(ii)
+          nQ: jZ(ZZ),
+          JQ: ZZ.double(),
+          cQ: ZZ.double(),
+          bQ: ZZ.bool(),
+          description: lZ(ZZ),
+          AQ: ZZ.str(),
+          scale: jZ(ZZ),
+          rotation: jZ(ZZ)
         }
-      }(ii)
+      }(ZZ)
     }
 
-    function Uu(ii) {
-      return 0 === ii.index(2) ? null : ii.bool()
+    function Zf(ZZ) {
+      return 0 === ZZ.index(2) ? null : ZZ.bool()
     }
 
-    function eu(ii) {
-      return 0 === ii.index(2) ? null : function(ii) {
+    function ff(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          FW: ii.double(),
-          icon: ii.str(),
-          label: Bi(ii),
-          xW: ii.bool(),
-          scale: iu(ii),
-          rotation: iu(ii),
-          aW: Uu(ii)
+          SQ: ZZ.double(),
+          icon: ZZ.str(),
+          label: lZ(ZZ),
+          LQ: ZZ.bool(),
+          scale: jZ(ZZ),
+          rotation: jZ(ZZ),
+          eQ: Zf(ZZ)
         }
-      }(ii)
+      }(ZZ)
     }
 
-    function Ru(ii) {
-      return 0 === ii.index(2) ? null : function(ii) {
+    function Qf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          fW: iu(ii),
-          MW: ii.double(),
-          bW: ii.double(),
-          JW: ii.double(),
-          gravity: ii.double(),
-          wW: ii.double(),
-          BW: ii.double(),
-          pW: ii.double(),
-          KW: ii.bool(),
-          description: Bi(ii),
-          icon: fi(ii)
+          nQ: jZ(ZZ),
+          dQ: ZZ.double(),
+          EQ: ZZ.double(),
+          tQ: ZZ.double(),
+          gravity: ZZ.double(),
+          iQ: ZZ.double(),
+          UQ: ZZ.double(),
+          kQ: ZZ.double(),
+          bQ: ZZ.bool(),
+          description: lZ(ZZ),
+          icon: tZ(ZZ)
         }
-      }(ii)
+      }(ZZ)
     }
 
-    function Wu(ii) {
-      return 0 === ii.index(2) ? null : function(ii) {
+    function af(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          speed: ii.double(),
-          im: ii.double(),
-          label: Bi(ii),
-          icon: fi(ii),
-          scale: iu(ii),
-          rotation: iu(ii)
+          speed: ZZ.double(),
+          DQ: ZZ.double(),
+          label: lZ(ZZ),
+          icon: tZ(ZZ),
+          scale: jZ(ZZ),
+          rotation: jZ(ZZ)
         }
-      }(ii)
+      }(ZZ)
     }
 
-    function mu(ii) {
-      return 0 === ii.index(2) ? null : ii.long()
+    function sf(ZZ) {
+      return 0 === ZZ.index(2) ? null : ZZ.long()
     }
 
-    function lu(ii) {
-      return 0 === ii.index(2) ? null : function(ii) {
+    function Gf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          Um: ii.long(),
-          Rm: ii.double(),
-          Wm: ii.double(),
-          lm: mu(ii),
-          label: Bi(ii),
-          icon: fi(ii)
+          OQ: ZZ.long(),
+          FQ: ZZ.double(),
+          TQ: ZZ.double(),
+          RQ: sf(ZZ),
+          label: lZ(ZZ),
+          icon: tZ(ZZ)
         }
-      }(ii)
+      }(ZZ)
     }
 
-    function Gu(ii) {
+    function pf(ZZ) {
       return {
-        type: Ci(ii),
-        progressBar: uu(ii),
-        timedClick: eu(ii),
-        gravityBar: Ru(ii),
-        precisionBar: Wu(ii),
-        rhythmClick: lu(ii)
+        type: wZ(ZZ),
+        progressBar: BZ(ZZ),
+        timedClick: ff(ZZ),
+        gravityBar: Qf(ZZ),
+        precisionBar: af(ZZ),
+        rhythmClick: Gf(ZZ)
       }
     }
-    const Iu = ["playerGone", "rateLimited"];
+    const yf = ["playerGone", "rateLimited"];
 
-    function vu(ii) {
-      return 0 === ii.index(2) ? null : function(ii) {
-        return Iu[ii.index(2)]
-      }(ii)
+    function rf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
+        return yf[ZZ.index(2)]
+      }(ZZ)
     }
 
-    function Su(ii) {
-      return ii.float()
+    function Nf(ZZ) {
+      return ZZ.float()
     }
 
-    function Pu(ii) {
-      return ii.hS(Su)
+    function gf(ZZ) {
+      return ZZ.aC(Nf)
     }
 
-    function Du(ii) {
-      return 0 === ii.index(2) ? null : Pu(ii)
+    function If(ZZ) {
+      return 0 === ZZ.index(2) ? null : gf(ZZ)
     }
 
-    function Zu(ii) {
-      return 0 === ii.index(2) ? null : Bi(ii)
+    function Cf(ZZ) {
+      return 0 === ZZ.index(2) ? null : lZ(ZZ)
     }
 
-    function Xu(ii) {
-      return ii.long()
+    function Kf(ZZ) {
+      return ZZ.long()
     }
 
-    function Qu(ii) {
-      return 0 === ii.index(2) ? null : function(ii) {
-        return ii.hS(Xu)
-      }(ii)
+    function vf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
+        return ZZ.aC(Kf)
+      }(ZZ)
     }
 
-    function zu(ii) {
-      return 0 === ii.index(2) ? null : function(ii) {
+    function uf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          Pe: ii.str(),
-          De: ii.long()
+          yZ: ZZ.str(),
+          KZ: ZZ.long()
         }
-      }(ii)
+      }(ZZ)
     }
 
-    function Yu(ii) {
-      const ui = ii.index(3);
-      return 0 === ui ? null : 1 === ui ? ii.str() : Ei(ii)
+    function qf(ZZ) {
+      const fZ = ZZ.index(3);
+      return 0 === fZ ? null : 1 === fZ ? ZZ.str() : EZ(ZZ)
     }
 
-    function du(ii) {
+    function zf(ZZ) {
       return {
-        mU: ii.str(),
-        lU: ii.str(),
-        GU: ii.str()
+        nZ: ZZ.str(),
+        JZ: ZZ.str(),
+        cZ: ZZ.str()
       }
     }
 
-    function su(ii) {
+    function hf(ZZ) {
       return {
-        cR: ii.str(),
-        oR: fi(ii),
-        FR: fi(ii),
-        xR: Ai(ii)
+        Xs: ZZ.str(),
+        ds: tZ(ZZ),
+        Es: tZ(ZZ),
+        Hs: OZ(ZZ)
       }
     }
 
-    function Ou(ii) {
-      return ii.hS(su)
+    function of(ZZ) {
+      return ZZ.aC(hf)
     }
 
-    function tu(ii) {
+    function nf(ZZ) {
       return {
-        wi: ii.str(),
-        x: ii.long(),
-        y: ii.long(),
-        z: ii.long()
+        Ha: ZZ.str(),
+        x: ZZ.long(),
+        y: ZZ.long(),
+        z: ZZ.long()
       }
     }
 
-    function Tu(ii) {
-      return ii.hS(tu)
+    function Jf(ZZ) {
+      return ZZ.aC(nf)
     }
 
-    function qu(ii) {
-      return 0 === ii.index(2) ? null : function(ii) {
+    function bf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          zu: ii.float(),
-          Yu: ii.long(),
-          du: ii.long()
+          ps: ZZ.float(),
+          ys: ZZ.long(),
+          rs: ZZ.long()
         }
-      }(ii)
+      }(ZZ)
     }
 
-    function hu(ii) {
+    function Af(ZZ) {
       return {
-        blockName: ii.str(),
-        Iu: ii.bool(),
-        vu: ii.bool(),
-        Su: ii.bool(),
-        Pu: ii.float(),
-        Du: ii.float(),
-        Zu: ii.long(),
-        Xu: qu(ii)
+        blockName: ZZ.str(),
+        xa: ZZ.bool(),
+        wa: ZZ.bool(),
+        ja: ZZ.bool(),
+        Ba: ZZ.float(),
+        Zs: ZZ.float(),
+        Qs: ZZ.long(),
+        ss: bf(ZZ)
       }
     }
 
-    function gu(ii) {
-      return 0 === ii.index(2) ? null : function(ii) {
-        return ii.hS(hu)
-      }(ii)
+    function Wf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
+        return ZZ.aC(Af)
+      }(ZZ)
     }
 
-    function ru(ii) {
+    function Sf(ZZ) {
       return {
-        mu: ii.str(),
-        lu: gu(ii)
+        Ra: ZZ.str(),
+        ma: Wf(ZZ)
       }
     }
 
-    function ku(ii) {
+    function Lf(ZZ) {
       return {
-        blockName: ii.str(),
-        frequency: ii.float()
+        blockName: ZZ.str(),
+        frequency: ZZ.float()
       }
     }
 
-    function ju(ii) {
-      return ii.hS(ku)
+    function ef(ZZ) {
+      return ZZ.aC(Lf)
     }
 
-    function nu(ii) {
+    function Mf(ZZ) {
       return {
-        tu: ii.str(),
-        Tu: ii.str(),
-        frequency: ii.float(),
-        qu: ju(ii)
+        Is: ZZ.str(),
+        Cs: ZZ.str(),
+        frequency: ZZ.float(),
+        Ks: ef(ZZ)
       }
     }
 
-    function Vu(ii) {
-      return ii.hS(nu)
+    function Xf(ZZ) {
+      return ZZ.aC(Mf)
     }
 
-    function Hu(ii) {
+    function df(ZZ) {
       return {
-        blockName: ii.str(),
-        radius: ii.long(),
-        ku: ii.long(),
-        iu: ii.long(),
-        uu: ii.long(),
-        ju: ii.float()
+        blockName: ZZ.str(),
+        radius: ZZ.long(),
+        hs: ZZ.long(),
+        Va: ZZ.long(),
+        Da: ZZ.long(),
+        os: ZZ.float()
       }
     }
 
-    function Eu(ii) {
-      return ii.hS(Hu)
+    function Ef(ZZ) {
+      return ZZ.aC(df)
     }
 
-    function fu(ii) {
+    function tf(ZZ) {
       return {
-        iu: ii.long(),
-        uu: ii.long(),
-        Uu: ii.long(),
-        eu: ii.bool(),
-        Ru: ru(ii),
-        su: Vu(ii),
-        gu: Eu(ii)
+        Va: ZZ.long(),
+        Da: ZZ.long(),
+        Ya: ZZ.long(),
+        Oa: ZZ.bool(),
+        Fa: Sf(ZZ),
+        Ns: Xf(ZZ),
+        qs: Ef(ZZ)
       }
     }
 
-    function Nu(ii) {
-      return ii.hS(fu)
+    function Hf(ZZ) {
+      return ZZ.aC(tf)
     }
 
-    function yu(ii) {
-      return 0 === ii.index(2) ? null : function(ii) {
+    function Pf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          name: ii.str(),
-          Eu: fi(ii)
+          name: ZZ.str(),
+          Ss: tZ(ZZ)
         }
-      }(ii)
+      }(ZZ)
     }
 
-    function Ku(ii) {
-      return 0 === ii.index(2) ? null : function(ii) {
+    function Uf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          terrain: yu(ii),
-          fu: Eu(ii)
+          terrain: Pf(ZZ),
+          Ls: Ef(ZZ)
         }
-      }(ii)
+      }(ZZ)
     }
 
-    function cu(ii) {
-      return 0 === ii.index(2) ? null : function(ii) {
+    function kf(ZZ) {
+      return 0 === ZZ.index(2) ? null : function(ZZ) {
         return {
-          layers: Nu(ii),
-          nu: Ku(ii)
+          layers: Hf(ZZ),
+          cs: Uf(ZZ)
         }
-      }(ii)
+      }(ZZ)
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

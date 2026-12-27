@@ -426,6 +426,19 @@ html.EverythingMenuCoversPage>body {
   gap: .75rem
 }
 
+@media(orientation:portrait)and (max-width:600px) {
+  .SegmentedSettingRow .SegmentedToggle:has(>.SegmentedToggleOption:nth-child(4)) {
+    flex: 1 1 100%;
+    min-width: 0
+  }
+
+  .SegmentedSettingRow .SegmentedToggle:has(>.SegmentedToggleOption:nth-child(4))>.SegmentedToggleOption {
+    flex: 1 1;
+    min-width: min-content;
+    padding-inline: .25em
+  }
+}
+
 .CheckboxContainer {
   color: #fff;
   cursor: pointer
@@ -2424,6 +2437,10 @@ html.EverythingMenuCoversPage>body {
 
 .ShopBody .ShopOnBoughtInfo.ShopOnBoughtInfoShow {
   opacity: 1
+}
+
+.ShopBody.HidableBannerWrapperHidden .ShopOnBoughtInfo {
+  transition: none
 }
 
 .ShopBody .ShopMenuBody .ShopItemsWrapper {
@@ -6330,6 +6347,10 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   height: 22rem
 }
 
+.StoreSkeletonRank.StoreSkeletonHyperRank.StoreSkeletonRankEnding {
+  height: 25.75rem
+}
+
 .StoreSkeletonRank.StoreSkeletonRankHalf {
   height: auto;
   min-height: var(--storeCardRow)
@@ -6343,12 +6364,20 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   height: 19rem
 }
 
+.StoreCompact .StoreSkeletonRank:not(.StoreSkeletonRankHalf).StoreSkeletonHyperRank.StoreSkeletonRankEnding {
+  height: 24.7rem
+}
+
 .StorePortrait .StoreSkeletonRank:not(.StoreSkeletonRankHalf) {
   height: 22rem
 }
 
 .StorePortrait .StoreSkeletonRank:not(.StoreSkeletonRankHalf).StoreSkeletonHyperRank {
   height: 27rem
+}
+
+.StorePortrait .StoreSkeletonRank:not(.StoreSkeletonRankHalf).StoreSkeletonHyperRank.StoreSkeletonRankEnding {
+  height: 29.8rem
 }
 
 .StorePortrait .StoreSkeletonRankHalf {
@@ -6435,7 +6464,7 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   padding: .5rem 1.6rem
 }
 
-.StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreTileActions .StoreSubscribeCta.StoreSubscribeCtaGemSalientB .NewButton .ButtonBody {
+.StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileButtonsAside .StoreTileActions .StoreSubscribeCta.StoreSubscribeCtaGemSalientB .NewButton .ButtonBody {
   height: auto;
   min-height: calc(1.3em + 1.5rem)
 }
@@ -6503,11 +6532,11 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   width: max-content
 }
 
-.StorePortrait .StoreSuperRankTile.StoreHyperRankTile:not(.StoreHyperRankTileHalf) .StoreTileActions .StoreCta.StoreCtaGemSalientB .NewButton {
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile:not(.StoreHyperRankTileButtonsAside) .StoreTileActions .StoreCta.StoreCtaGemSalientB .NewButton {
   font-size: 1.85rem
 }
 
-.StorePortrait .StoreSuperRankTile.StoreHyperRankTile:not(.StoreHyperRankTileHalf) .StoreTileActions .StoreCta.StoreCtaGemSalientB .NewButton .ButtonBody {
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile:not(.StoreHyperRankTileButtonsAside) .StoreTileActions .StoreCta.StoreCtaGemSalientB .NewButton .ButtonBody {
   padding-inline: 1.6rem
 }
 
@@ -6547,6 +6576,15 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   padding-block: .4rem
 }
 
+.Store:not(.StorePortrait):not(.StoreCompact) .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileInGameAds .StoreTileContent {
+  container-type: inline-size
+}
+
+.Store:not(.StorePortrait):not(.StoreCompact) .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileInGameAds .HyperRankTilePerks {
+  font-size: 1.2rem;
+  font-size: min(1.4rem, (100cqi - .5rem)/15.2)
+}
+
 @media(orientation:portrait) {
   .Store:not(.StorePortrait) .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .HyperRankTilePerks {
     font-size: 1.4rem
@@ -6575,33 +6613,52 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   left: 0
 }
 
-.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreSubscribe .StoreSubscribeCta {
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileButtonsAside:not(.StoreHyperRankTileHalf) {
+  height: auto;
+  min-height: 27rem
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileButtonsAside:not(.StoreHyperRankTileHalf) .StoreHyperRankTileStage .HyperRankStageLive {
+  top: 3rem
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileButtonsAside:not(.StoreHyperRankTileHalf) .HyperRankTilePerks {
+  margin-bottom: .6rem
+}
+
+@media(pointer:coarse) {
+  .StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileButtonsAside:not(.StoreHyperRankTileHalf) .StoreSubscribeCta .NewButton {
+    min-height: 44px
+  }
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileButtonsAside .StoreSubscribe .StoreSubscribeCta {
   max-width: 100%;
   min-width: 0;
   width: 100%
 }
 
-.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreTileActions .StoreSubscribeCta.StoreSubscribeCtaGemSalientB .NewButton {
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileButtonsAside .StoreTileActions .StoreSubscribeCta.StoreSubscribeCtaGemSalientB .NewButton {
   font-size: min(1.85rem, 3.6vw);
   font-size: min(1.85rem, 3.8cqi)
 }
 
-.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreTileActions .StoreSubscribeCta .NewButton {
-  font-size: min(1.85rem, 4.7vw);
-  font-size: min(1.85rem, 5cqi)
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileButtonsAside .StoreTileActions .StoreSubscribeCta .NewButton {
+  font-size: min(1.85rem, 4.3vw);
+  font-size: min(1.85rem, 4.6cqi)
 }
 
-.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreTileActions .StoreSubscribeCta .NewButton .ButtonBody,
-.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreTileActions .StoreSubscribeCta .NewButton .StoreSubscribeLabel .StoreCtaLabel {
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileButtonsAside .StoreTileActions .StoreSubscribeCta .NewButton .ButtonBody,
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileButtonsAside .StoreTileActions .StoreSubscribeCta .NewButton .StoreSubscribeLabel .StoreCtaLabel {
   text-wrap: balance;
   white-space: normal
 }
 
-.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreTileActions .StoreSubscribeCta .NewButton .ButtonBody {
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileButtonsAside .StoreTileActions .StoreSubscribeCta .NewButton .ButtonBody {
   padding-inline: .8rem
 }
 
-.StorePortrait .StoreSuperRankTile.StoreHyperRankTile:not(.StoreHyperRankTileHalf) .StoreSubscribe .StoreSubscribeChoices {
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile:not(.StoreHyperRankTileButtonsAside) .StoreSubscribe .StoreSubscribeChoices {
   justify-content: flex-start;
   max-width: calc(94vw - 2rem);
   max-width: calc(100cqi - 2rem);
@@ -6609,22 +6666,25 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   width: max-content
 }
 
-.StorePortrait .StoreSuperRankTile.StoreHyperRankTile:not(.StoreHyperRankTileHalf) .StoreSubscribe .StoreSubscribeChoices .StoreSubscribeCta {
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile:not(.StoreHyperRankTileButtonsAside) .StoreSubscribe .StoreSubscribeChoices .StoreSubscribeCta {
   max-width: none;
   min-width: 0;
   width: auto
 }
 
-.StoreSuperRankTile.StoreHyperRankTile:not(.StoreHyperRankTileHalf).StoreHyperRankTileWeekly {
+.StoreSuperRankTile.StoreHyperRankTile:not(.StoreHyperRankTileHalf).StoreHyperRankTileWeekly,
+.StoreSuperRankTile.StoreHyperRankTile:not(.StoreHyperRankTileHalf).StoreSuperRankTileUrgent {
   height: auto;
   min-height: 22rem
 }
 
-.StoreCompact .StoreSuperRankTile.StoreHyperRankTile:not(.StoreHyperRankTileHalf).StoreHyperRankTileWeekly {
+.StoreCompact .StoreSuperRankTile.StoreHyperRankTile:not(.StoreHyperRankTileHalf).StoreHyperRankTileWeekly,
+.StoreCompact .StoreSuperRankTile.StoreHyperRankTile:not(.StoreHyperRankTileHalf).StoreSuperRankTileUrgent {
   min-height: 19rem
 }
 
-.StorePortrait .StoreSuperRankTile.StoreHyperRankTile:not(.StoreHyperRankTileHalf).StoreHyperRankTileWeekly {
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile:not(.StoreHyperRankTileHalf).StoreHyperRankTileWeekly,
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile:not(.StoreHyperRankTileHalf).StoreSuperRankTileUrgent {
   min-height: 27rem
 }
 
@@ -9245,8 +9305,11 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
 }
 
 .NewPlayerDealBanner .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText {
-  align-items: center;
-  align-items: safe center
+  align-items: flex-start
+}
+
+.NewPlayerDealBanner .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText>* {
+  margin-inline: auto
 }
 
 @media(orientation:portrait)and (max-width:600px) {
@@ -9275,6 +9338,10 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
   .NewPlayerDealBanner .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText {
     align-items: normal
   }
+
+  .NewPlayerDealBanner .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText>* {
+    margin-inline: 0
+  }
 }
 
 @container dealBannerSlot (max-width: 44rem) {
@@ -9302,6 +9369,10 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
 
   .NewPlayerDealBanner .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText {
     align-items: normal
+  }
+
+  .NewPlayerDealBanner .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText>* {
+    margin-inline: 0
   }
 }
 

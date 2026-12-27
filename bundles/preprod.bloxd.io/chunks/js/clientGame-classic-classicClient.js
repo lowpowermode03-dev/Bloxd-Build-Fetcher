@@ -1,35 +1,35 @@
 export const id = 14;
 export const ids = [14, 15];
 export const modules = {
-  65487: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => mi
+  66223: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => pZ
     });
-    var ei = Ui(45319);
-    const Ri = [0, 0, 0];
-    class Wi {
-      constructor(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ri;
-        this.pool = ii, this.origin = ui, this.count = 0, this.free = []
+    var aZ = QZ(45861);
+    const sZ = [0, 0, 0];
+    class GZ {
+      constructor(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sZ;
+        this.pool = ZZ, this.origin = fZ, this.count = 0, this.free = []
       }
       take() {
-        var ii;
-        const ui = null !== (ii = this.free.pop()) && void 0 !== ii ? ii : this.count++;
-        return ui >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, ui + 1)), this.hide(ui), ui
+        var ZZ;
+        const fZ = null !== (ZZ = this.free.pop()) && void 0 !== ZZ ? ZZ : this.count++;
+        return fZ >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, fZ + 1)), this.hide(fZ), fZ
       }
-      release(ii) {
-        this.hide(ii), this.free.push(ii)
+      release(ZZ) {
+        this.hide(ZZ), this.free.push(ZZ)
       }
-      write(ii, ui, Ui, Ri) {
+      write(ZZ, fZ, QZ, sZ) {
         const {
-          records: Wi
+          records: GZ
         } = this.pool, {
-          origin: mi
-        } = this, li = ii * ei.c;
-        Wi[li] = ui - mi[0], Wi[li + 1] = Ui - mi[1], Wi[li + 2] = Ri - mi[2], Wi[li + ei.d] = 0, this.pool.markDirty(ii)
+          origin: pZ
+        } = this, yZ = ZZ * aZ.b;
+        GZ[yZ] = fZ - pZ[0], GZ[yZ + 1] = QZ - pZ[1], GZ[yZ + 2] = sZ - pZ[2], GZ[yZ + aZ.e] = 0, this.pool.markDirty(ZZ)
       }
-      hide(ii) {
-        this.pool.records[ii * ei.c + ei.d] = 1, this.pool.markDirty(ii)
+      hide(ZZ) {
+        this.pool.records[ZZ * aZ.b + aZ.e] = 1, this.pool.markDirty(ZZ)
       }
       commit() {
         this.pool.commit(this.count)
@@ -38,172 +38,170 @@ export const modules = {
         this.pool.dispose()
       }
     }
-    class mi {
-      constructor(ii, ui, Ui) {
-        this.api = ii, this.model = ui, this.initialCapacity = Ui, this.kinds = new Map, this.origin = [0, 0, 0]
+    class pZ {
+      constructor(ZZ, fZ, QZ) {
+        this.api = ZZ, this.model = fZ, this.initialCapacity = QZ, this.kinds = new Map, this.origin = [0, 0, 0]
       }
-      kindOf(ii) {
-        let ui = this.kinds.get(ii);
-        if (void 0 === ui) {
-          const Ui = this.api.createInstancePool({
+      kindOf(ZZ) {
+        let fZ = this.kinds.get(ZZ);
+        if (void 0 === fZ) {
+          const QZ = this.api.createInstancePool({
             ...this.model,
-            item: ii
+            item: ZZ
           }, this.initialCapacity);
-          null === Ui || void 0 === Ui || Ui.setOrigin(this.origin[0], this.origin[1], this.origin[2]), ui = Ui && new Wi(Ui, this.origin), this.kinds.set(ii, ui)
+          null === QZ || void 0 === QZ || QZ.setOrigin(this.origin[0], this.origin[1], this.origin[2]), fZ = QZ && new GZ(QZ, this.origin), this.kinds.set(ZZ, fZ)
         }
-        return ui
+        return fZ
       }
-      follow(ii) {
+      follow(ZZ) {
         const {
-          origin: ui
+          origin: fZ
         } = this;
-        if (Math.abs(ii[0] - ui[0]) <= 512 && Math.abs(ii[1] - ui[1]) <= 512 && Math.abs(ii[2] - ui[2]) <= 512) return !1;
-        ui[0] = Math.floor(ii[0]), ui[1] = Math.floor(ii[1]), ui[2] = Math.floor(ii[2]);
-        for (const Ui of this.kinds.values()) null === Ui || void 0 === Ui || Ui.pool.setOrigin(ui[0], ui[1], ui[2]);
+        if (Math.abs(ZZ[0] - fZ[0]) <= 512 && Math.abs(ZZ[1] - fZ[1]) <= 512 && Math.abs(ZZ[2] - fZ[2]) <= 512) return !1;
+        fZ[0] = Math.floor(ZZ[0]), fZ[1] = Math.floor(ZZ[1]), fZ[2] = Math.floor(ZZ[2]);
+        for (const QZ of this.kinds.values()) null === QZ || void 0 === QZ || QZ.pool.setOrigin(fZ[0], fZ[1], fZ[2]);
         return !0
       }
       commit() {
-        for (const ii of this.kinds.values()) null === ii || void 0 === ii || ii.commit()
+        for (const ZZ of this.kinds.values()) null === ZZ || void 0 === ZZ || ZZ.commit()
       }
       dispose() {
-        for (const ii of this.kinds.values()) null === ii || void 0 === ii || ii.dispose();
+        for (const ZZ of this.kinds.values()) null === ZZ || void 0 === ZZ || ZZ.dispose();
         this.kinds.clear()
       }
     }
   },
-  65519: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      default: () => Pi
+  66241: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      default: () => KZ
     });
-    const ei = "Pipe",
-      Ri = "Extractor Pipe",
-      Wi = (new Set([ei, Ri]), new Set([ei, Ri, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
-    var mi = Ui(65487);
-    class li {
-      constructor(ii) {
-        this.api = ii, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new mi.e(ii, {
+    const aZ = "Pipe",
+      sZ = "Extractor Pipe",
+      GZ = (new Set([aZ, sZ]), new Set([aZ, sZ, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
+    var pZ = QZ(66223);
+
+    function yZ(ZZ) {
+      return (ZZ.waypoints.length - 1) / 2 * 1e3
+    }
+    class rZ {
+      constructor(ZZ) {
+        this.api = ZZ, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new pZ.d(ZZ, {
           scale: .3,
           yaw: 0
         }, 16)
       }
-      onSpawn(ii) {
-        if (ii.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${ii.id} with < 2 waypoints`);
-        const ui = this.kinds.kindOf(ii.itemName);
-        if (!ui) return void(this.unshown.has(ii.itemName) || (this.unshown.add(ii.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${ii.itemName}"`)));
-        this.remove(ii.id);
-        const Ui = function(ii) {
-          return (ii.waypoints.length - 1) / 2 * 1e3
-        }(ii);
-        if (Date.now() - ii.startTimeMs > Ui + 2e3) return;
-        const ei = ui.take();
-        this.items.set(ii.id, {
-          kind: ui,
-          slot: ei,
-          waypoints: ii.waypoints,
-          startTimeMs: ii.startTimeMs,
-          durationMs: Ui
+      onSpawn(ZZ) {
+        if (ZZ.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${ZZ.id} with < 2 waypoints`);
+        const fZ = this.kinds.kindOf(ZZ.itemName);
+        if (!fZ) return void(this.unshown.has(ZZ.itemName) || (this.unshown.add(ZZ.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${ZZ.itemName}"`)));
+        this.remove(ZZ.id);
+        const QZ = fZ.take();
+        this.items.set(ZZ.id, {
+          kind: fZ,
+          slot: QZ,
+          waypoints: ZZ.waypoints,
+          arrivedAtMs: performance.now(),
+          durationMs: yZ(ZZ)
         })
       }
-      onEnd(ii) {
-        this.remove(ii.id)
+      onEnd(ZZ) {
+        this.remove(ZZ.id)
       }
-      EY() {
+      zW() {
         if (0 === this.items.size) return void this.kinds.commit();
-        const ii = Date.now();
+        const ZZ = performance.now();
         this.kinds.follow(this.api.getCameraPosition());
-        for (const [ui, Ui] of this.items) ii - Ui.startTimeMs > Ui.durationMs + 2e3 ? this.remove(ui) : this.write(Ui, ii);
+        for (const [fZ, QZ] of this.items) ZZ - QZ.arrivedAtMs > QZ.durationMs + 2e3 ? this.remove(fZ) : this.write(QZ, ZZ);
         this.kinds.commit()
       }
       dispose() {
         this.kinds.dispose(), this.items.clear()
       }
-      remove(ii) {
-        const ui = this.items.get(ii);
-        ui && (ui.kind.release(ui.slot), this.items.delete(ii))
+      remove(ZZ) {
+        const fZ = this.items.get(ZZ);
+        fZ && (fZ.kind.release(fZ.slot), this.items.delete(ZZ))
       }
-      write(ii, ui) {
-        const Ui = ii.waypoints.length - 1;
-        let ei = (ui - ii.startTimeMs) / ii.durationMs;
-        ei < 0 ? ei = 0 : ei > 1 && (ei = 1);
-        const Ri = ei * Ui;
-        let Wi = Math.floor(Ri);
-        Wi >= Ui && (Wi = Ui - 1);
-        const mi = Ri - Wi,
-          [li, Gi, Ii] = ii.waypoints[Wi],
-          [vi, Si, Pi] = ii.waypoints[Wi + 1];
-        ii.kind.write(ii.slot, li + (vi - li) * mi + .5, Gi + (Si - Gi) * mi + .5, Ii + (Pi - Ii) * mi + .5)
+      write(ZZ, fZ) {
+        const QZ = ZZ.waypoints.length - 1,
+          aZ = Math.min(1, (fZ - ZZ.arrivedAtMs) / ZZ.durationMs) * QZ;
+        let sZ = Math.floor(aZ);
+        sZ >= QZ && (sZ = QZ - 1);
+        const GZ = aZ - sZ,
+          [pZ, yZ, rZ] = ZZ.waypoints[sZ],
+          [NZ, gZ, IZ] = ZZ.waypoints[sZ + 1];
+        ZZ.kind.write(ZZ.slot, pZ + (NZ - pZ) * GZ + .5, yZ + (gZ - yZ) * GZ + .5, rZ + (IZ - rZ) * GZ + .5)
       }
     }
-    const Gi = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
-      Ii = new Set(Gi);
-    class vi {
+    const NZ = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
+      gZ = new Set(NZ);
+    class IZ {
       constructor() {
         this.pipeVisualizer = null, this.api = void 0
       }
-      onCreate(ii) {
-        this.api = ii, this.pipeVisualizer = new li(ii)
+      onCreate(ZZ) {
+        this.api = ZZ, this.pipeVisualizer = new rZ(ZZ)
       }
       onClose() {
-        var ii;
-        null === (ii = this.pipeVisualizer) || void 0 === ii || ii.dispose(), this.pipeVisualizer = null
+        var ZZ;
+        null === (ZZ = this.pipeVisualizer) || void 0 === ZZ || ZZ.dispose(), this.pipeVisualizer = null
       }
-      onReceivedMessageFromServer(ii, ui) {
+      onReceivedMessageFromServer(ZZ, fZ) {
         const {
-          pipeVisualizer: Ui
+          pipeVisualizer: QZ
         } = this;
-        if (Ui)
-          if ("pipeItemSpawnBatch" === ii)
-            for (const ei of ui.items) Ui.onSpawn(ei);
-          else if ("pipeItemEndBatch" === ii)
-          for (const ei of ui.items) Ui.onEnd(ei)
+        if (QZ)
+          if ("pipeItemSpawnBatch" === ZZ)
+            for (const aZ of fZ.items) QZ.onSpawn(aZ);
+          else if ("pipeItemEndBatch" === ZZ)
+          for (const aZ of fZ.items) QZ.onEnd(aZ)
       }
-      EY() {
-        var ii;
-        null === (ii = this.pipeVisualizer) || void 0 === ii || ii.EY()
+      zW() {
+        var ZZ;
+        null === (ZZ = this.pipeVisualizer) || void 0 === ZZ || ZZ.zW()
       }
-      onPlayerAttemptAltAction(ii, ui, Ui, ei, Ri, mi) {
-        var li;
-        if (!Ii.has(this.api.getMetaInfo(Ri).rootName)) return;
-        const Gi = null === (li = this.api.jK(ii)) || void 0 === li ? void 0 : li.name;
-        return void 0 !== Gi && Wi.has(Gi) ? "preventAction" : void 0
+      onPlayerAttemptAltAction(ZZ, fZ, QZ, aZ, sZ, pZ) {
+        var yZ;
+        if (!gZ.has(this.api.getMetaInfo(sZ).rootName)) return;
+        const rZ = null === (yZ = this.api.dD(ZZ)) || void 0 === yZ ? void 0 : yZ.name;
+        return void 0 !== rZ && GZ.has(rZ) ? "preventAction" : void 0
       }
     }
-    var Si = Ui(65522);
-    const Pi = function(ii, ui, Ui) {
-      if ("smp2" === Ui) return (0, Si.makeSmp2ClientGame)();
-      if ("survivalFactory" !== Ui && "survivalFactoryPersistent" !== Ui) {
+    var CZ = QZ(66244);
+    const KZ = function(ZZ, fZ, QZ) {
+      if ("smp2" === QZ) return (0, CZ.makeSmp2ClientGame)();
+      if ("survivalFactory" !== QZ && "survivalFactoryPersistent" !== QZ) {
         return {}
       }
-      const ei = new vi;
+      const aZ = new IZ;
       return {
-        onCreate: ii => {
-          ei.onCreate(ii)
+        onCreate: ZZ => {
+          aZ.onCreate(ZZ)
         },
         onClose: () => {
-          ei.onClose()
+          aZ.onClose()
         },
-        onReceivedMessageFromServer: (ii, ui) => {
-          ei.onReceivedMessageFromServer(ii, ui)
+        onReceivedMessageFromServer: (ZZ, fZ) => {
+          aZ.onReceivedMessageFromServer(ZZ, fZ)
         },
-        xS: () => {
-          ei.EY()
+        oC: () => {
+          aZ.zW()
         },
-        altVetoBlocks: Gi,
-        onPlayerAttemptAltAction: (ii, ui, Ui, Ri, Wi, mi) => ei.onPlayerAttemptAltAction(ii, ui, Ui, Ri, Wi, mi)
+        altVetoBlocks: NZ,
+        onPlayerAttemptAltAction: (ZZ, fZ, QZ, sZ, GZ, pZ) => aZ.onPlayerAttemptAltAction(ZZ, fZ, QZ, sZ, GZ, pZ)
       }
     }
   },
-  65531: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Wi,
-      e: () => mi,
-      i: () => li
+  66250: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => GZ,
+      d: () => pZ,
+      g: () => yZ
     });
-    var ei = Ui(65537),
-      Ri = Ui(31);
-    const Wi = "smp2OnboardingView",
-      mi = 5e3;
-    class li {
+    var aZ = QZ(66254),
+      sZ = QZ(23);
+    const GZ = "smp2OnboardingView",
+      pZ = 5e3;
+    class yZ {
       constructor() {
         this.view = {
           path: null,
@@ -213,121 +211,121 @@ export const modules = {
       get() {
         return this.view
       }
-      receivePath(ii) {
-        let [ui, Ui, Ri] = ii;
-        const Wi = ei.d[ui];
-        if (void 0 === Wi) return;
+      receivePath(ZZ) {
+        let [fZ, QZ, sZ] = ZZ;
+        const GZ = aZ.f[fZ];
+        if (void 0 === GZ) return;
         const {
-          title: mi,
-          steps: li
-        } = ei.b[Wi];
-        this.dS({
+          title: pZ,
+          steps: yZ
+        } = aZ.d[GZ];
+        this.jI({
           ...this.view,
-          path: Ui < li.length ? {
-            title: mi,
-            steps: li,
-            step: Ui,
-            progress: Ri
+          path: QZ < yZ.length ? {
+            title: pZ,
+            steps: yZ,
+            step: QZ,
+            progress: sZ
           } : null
         })
       }
-      receiveReward(ii) {
-        let [ui, Ui] = ii;
-        const Ri = ei.g[ui];
-        if (void 0 !== Ri && !this.seenRewardIds.has(Ui)) {
-          var Wi;
-          if (this.seenRewardIds.add(Ui), this.queued.push({
-              ...Ri,
-              id: Ui
-            }), null === this.view.reward) this.dS({
+      receiveReward(ZZ) {
+        let [fZ, QZ] = ZZ;
+        const sZ = aZ.g[fZ];
+        if (void 0 !== sZ && !this.seenRewardIds.has(QZ)) {
+          var GZ;
+          if (this.seenRewardIds.add(QZ), this.queued.push({
+              ...sZ,
+              id: QZ
+            }), null === this.view.reward) this.jI({
             ...this.view,
-            reward: null !== (Wi = this.queued.shift()) && void 0 !== Wi ? Wi : null
+            reward: null !== (GZ = this.queued.shift()) && void 0 !== GZ ? GZ : null
           });
           this.runTimers()
         }
       }
-      setShowing(ii) {
-        this.showing = ii, this.runTimers()
+      setShowing(ZZ) {
+        this.showing = ZZ, this.runTimers()
       }
       dispose() {
         this.clearTimers()
       }
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
-          var ii;
-          this.rewardTimer = null, this.dS({
+          var ZZ;
+          this.rewardTimer = null, this.jI({
             ...this.view,
-            reward: null !== (ii = this.queued.shift()) && void 0 !== ii ? ii : null
+            reward: null !== (ZZ = this.queued.shift()) && void 0 !== ZZ ? ZZ : null
           }), this.runTimers()
-        }), mi)) : this.clearTimers()
+        }), pZ)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      dS(ii) {
-        this.view = ii, Ri.h.dS(Wi, ii)
+      jI(ZZ) {
+        this.view = ZZ, sZ.l.jI(GZ, ZZ)
       }
     }
   },
-  65522: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      makeSmp2ClientGame: () => Si
+  66244: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      makeSmp2ClientGame: () => IZ
     });
-    var ei = Ui(80);
-    const Ri = "smp2FirstSpawn",
-      Wi = "smp2Path",
-      mi = "smp2Reward";
-    var li = Ui(2277),
-      Gi = Ui(4815),
-      Ii = Ui(4573),
-      vi = Ui(65531);
+    var aZ = QZ(74);
+    const sZ = "smp2FirstSpawn",
+      GZ = "smp2Path",
+      pZ = "smp2Reward";
+    var yZ = QZ(2232),
+      rZ = QZ(1770),
+      NZ = QZ(4607),
+      gZ = QZ(66250);
 
-    function Si() {
-      let ii = !1,
-        ui = !1,
-        Si = "loading",
-        Pi = !1;
-      const Di = () => {
-          !ii || ui || Pi || "loading" === Si || (ui = !0, (0, li.g)({
+    function IZ() {
+      let ZZ = !1,
+        fZ = !1,
+        IZ = "loading",
+        CZ = !1;
+      const KZ = () => {
+          !ZZ || fZ || CZ || "loading" === IZ || (fZ = !0, (0, yZ.g)({
             id: "smp2.first_spawn",
-            value: Si
+            value: IZ
           }))
         },
-        Zi = new vi.i;
-      let Xi = null;
+        vZ = new gZ.g;
+      let uZ = null;
       return {
         onCreate: () => {
-          Ui.e(228).then((() => Ui(68054))).then((ii => {
+          QZ.e(229).then((() => QZ(68808))).then((ZZ => {
             let {
-              Smp2OnboardingUi: ui
-            } = ii;
-            Pi || (Xi = (0, Ii.J)((0, ei.createElement)(ui, {
-              store: Zi
-            })), Si = "cards")
-          })).catch((ii => {
-            Pi || (Si = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, Gi.g)(ii) ? " (chunk load failed)" : ""), ii))
-          })).finally(Di)
+              Smp2OnboardingUi: fZ
+            } = ZZ;
+            CZ || (uZ = (0, NZ.J)((0, aZ.createElement)(fZ, {
+              store: vZ
+            })), IZ = "cards")
+          })).catch((ZZ => {
+            CZ || (IZ = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, rZ.i)(ZZ) ? " (chunk load failed)" : ""), ZZ))
+          })).finally(KZ)
         },
         onClose: () => {
-          var ii;
-          "loading" === Si && (Si = "no_cards"), Di(), Pi = !0, null === (ii = Xi) || void 0 === ii || ii(), Zi.dispose()
+          var ZZ;
+          "loading" === IZ && (IZ = "no_cards"), KZ(), CZ = !0, null === (ZZ = uZ) || void 0 === ZZ || ZZ(), vZ.dispose()
         },
-        onReceivedMessageFromServer: (ui, Ui) => {
-          ui === Ri ? (ii = !0, Di()) : ui === Wi ? Zi.receivePath(Ui) : ui === mi && Zi.receiveReward(Ui)
+        onReceivedMessageFromServer: (fZ, QZ) => {
+          fZ === sZ ? (ZZ = !0, KZ()) : fZ === GZ ? vZ.receivePath(QZ) : fZ === pZ && vZ.receiveReward(QZ)
         }
       }
     }
   },
-  65537: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Wi,
-      d: () => ei,
-      g: () => li,
-      j: () => mi
+  66254: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => GZ,
+      f: () => aZ,
+      g: () => yZ,
+      i: () => pZ
     });
-    const ei = ["starter_path", "portal_first"],
-      Ri = "Iron Pickaxe",
-      Wi = {
+    const aZ = ["starter_path", "portal_first"],
+      sZ = "Iron Pickaxe",
+      GZ = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -377,10 +375,10 @@ export const modules = {
         }
       };
 
-    function mi(ii) {
-      return "logs" === ii.goal ? ii.amount : 1
+    function pZ(ZZ) {
+      return "logs" === ZZ.goal ? ZZ.amount : 1
     }
-    const li = [{
+    const yZ = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -390,19 +388,19 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${Ri} is waiting for you`,
-      icon: Ri
+      text: `A free ${sZ} is waiting for you`,
+      icon: sZ
     }, {
       title: "Welcome back!",
-      text: `Here's your ${Ri}`,
-      icon: Ri
+      text: `Here's your ${sZ}`,
+      icon: sZ
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    ei.flatMap((ii => [...Wi[ii].steps.map((ui => `${ii}:${ui.key}`)), `${ii}:done`]))
+    aZ.flatMap((ZZ => [...GZ[ZZ].steps.map((fZ => `${ZZ}:${fZ.key}`)), `${ZZ}:done`]))
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

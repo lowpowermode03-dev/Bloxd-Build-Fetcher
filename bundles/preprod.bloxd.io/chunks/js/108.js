@@ -1,17 +1,17 @@
 export const id = 108;
 export const ids = [108];
 export const modules = {
-  7956: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => vi,
-      f: () => Ii,
-      g: () => Zi,
-      k: () => Si
+  8229: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => gZ,
+      e: () => NZ,
+      f: () => vZ,
+      h: () => IZ
     });
-    var ei = Ui(7214),
-      Ri = Ui(7925),
-      Wi = Ui(4681);
-    const mi = [{
+    var aZ = QZ(7369),
+      sZ = QZ(8191),
+      GZ = QZ(4719);
+    const pZ = [{
         id: "shop",
         key: ".TouchInventoryKey.ShopKey",
         x: "--touch-shop-onscreen-x",
@@ -24,1178 +24,1178 @@ export const modules = {
         y: "--touch-bag-onscreen-y",
         on: null
       }],
-      li = ".HotBarContainer.Touch .TouchInventoryKeys";
+      yZ = ".HotBarContainer.Touch .TouchInventoryKeys";
 
-    function Gi(ii) {
-      return mi.find((ui => ii.matches(ui.key)))
+    function rZ(ZZ) {
+      return pZ.find((fZ => ZZ.matches(fZ.key)))
     }
 
-    function Ii(ii) {
-      var ui, Ui;
-      return null !== (ui = null === (Ui = Gi(ii)) || void 0 === Ui ? void 0 : Ui.id) && void 0 !== ui ? ui : null
+    function NZ(ZZ) {
+      var fZ, QZ;
+      return null !== (fZ = null === (QZ = rZ(ZZ)) || void 0 === QZ ? void 0 : QZ.id) && void 0 !== fZ ? fZ : null
     }
 
-    function vi(ii) {
-      const ui = ii.getBoundingClientRect(),
-        Ui = function(ii) {
-          var ui;
-          const Ui = Gi(ii),
-            ei = null === (ui = ii.parentElement) || void 0 === ui ? void 0 : ui.style;
-          return Ui && ei ? {
-            x: parseFloat(ei.getPropertyValue(Ui.x)) || 0,
-            y: parseFloat(ei.getPropertyValue(Ui.y)) || 0
+    function gZ(ZZ) {
+      const fZ = ZZ.getBoundingClientRect(),
+        QZ = function(ZZ) {
+          var fZ;
+          const QZ = rZ(ZZ),
+            aZ = null === (fZ = ZZ.parentElement) || void 0 === fZ ? void 0 : fZ.style;
+          return QZ && aZ ? {
+            x: parseFloat(aZ.getPropertyValue(QZ.x)) || 0,
+            y: parseFloat(aZ.getPropertyValue(QZ.y)) || 0
           } : {
             x: 0,
             y: 0
           }
-        }(ii);
+        }(ZZ);
       return {
-        left: ui.left - Ui.x,
-        top: ui.top - Ui.y,
-        right: ui.right - Ui.x,
-        bottom: ui.bottom - Ui.y,
-        width: ui.width,
-        height: ui.height,
-        move: Ui
+        left: fZ.left - QZ.x,
+        top: fZ.top - QZ.y,
+        right: fZ.right - QZ.x,
+        bottom: fZ.bottom - QZ.y,
+        width: fZ.width,
+        height: fZ.height,
+        move: QZ
       }
     }
 
-    function Si(ii, ui) {
-      return ii.classList.contains((0, Wi.F)(ui))
+    function IZ(ZZ, fZ) {
+      return ZZ.classList.contains((0, GZ.I)(fZ))
     }
 
-    function Pi(ii, ui) {
-      return ["hotbar", "inventory", ui].some((ui => ii.classList.contains((0, Wi.F)(ui)) || "" !== ii.style.getPropertyValue((0, Wi.M)(ui))))
+    function CZ(ZZ, fZ) {
+      return ["hotbar", "inventory", fZ].some((fZ => ZZ.classList.contains((0, GZ.I)(fZ)) || "" !== ZZ.style.getPropertyValue((0, GZ.R)(fZ))))
     }
 
-    function Di(ii) {
-      return Math.abs(ii) < 1 ? 0 : Math.round(ii)
+    function KZ(ZZ) {
+      return Math.abs(ZZ) < 1 ? 0 : Math.round(ZZ)
     }
 
-    function Zi(ii) {
-      var ui, Ui;
-      let Wi = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(ii) {
-        var ui;
-        const Ui = ii.defaultView;
-        if (!Ui || !ii.body) return null;
-        let ei = Xi.get(ii);
-        null !== (ui = ei) && void 0 !== ui && ui.isConnected || (ei = ii.createElement("div"), ei.setAttribute("aria-hidden", "true"), ei.style.cssText = "position: fixed; inset: var(--hud-inset-top) var(--hud-inset-right) var(--hud-inset-bottom) var(--hud-inset-left); visibility: hidden; pointer-events: none", ii.body.appendChild(ei), Xi.set(ii, ei));
-        const Ri = ei.getBoundingClientRect();
-        if (Ri.width <= 0 || Ri.height <= 0) return null;
+    function vZ(ZZ) {
+      var fZ, QZ;
+      let GZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(ZZ) {
+        var fZ;
+        const QZ = ZZ.defaultView;
+        if (!QZ || !ZZ.body) return null;
+        let aZ = uZ.get(ZZ);
+        null !== (fZ = aZ) && void 0 !== fZ && fZ.isConnected || (aZ = ZZ.createElement("div"), aZ.setAttribute("aria-hidden", "true"), aZ.style.cssText = "position: fixed; inset: var(--hud-inset-top) var(--hud-inset-right) var(--hud-inset-bottom) var(--hud-inset-left); visibility: hidden; pointer-events: none", ZZ.body.appendChild(aZ), uZ.set(ZZ, aZ));
+        const sZ = aZ.getBoundingClientRect();
+        if (sZ.width <= 0 || sZ.height <= 0) return null;
         return {
-          top: Ri.top,
-          right: Ui.innerWidth - Ri.right,
-          bottom: Ui.innerHeight - Ri.bottom,
-          left: Ri.left
+          top: sZ.top,
+          right: QZ.innerWidth - sZ.right,
+          bottom: QZ.innerHeight - sZ.bottom,
+          left: sZ.left
         }
-      }(ii);
-      const Gi = ii.querySelector(li),
-        Ii = ii.defaultView;
-      if (!Gi || !Ii || null === Wi || Gi.classList.contains("InventoryOpen") || Gi.closest(".TouchInventoryOpen") || Gi.querySelector("[data-pressing]")) return;
-      const Zi = ei.d.heldHudSize(),
-        Qi = (0, Ri.I)(null !== (ui = null === Zi || void 0 === Zi ? void 0 : Zi.width) && void 0 !== ui ? ui : Ii.innerWidth, null !== (Ui = null === Zi || void 0 === Zi ? void 0 : Zi.height) && void 0 !== Ui ? Ui : Ii.innerHeight, Wi),
-        zi = mi.map((ui => {
-          var Ui;
-          const ei = Gi.querySelector(ui.key),
-            Ri = ei ? vi(ei) : null;
+      }(ZZ);
+      const rZ = ZZ.querySelector(yZ),
+        NZ = ZZ.defaultView;
+      if (!rZ || !NZ || null === GZ || rZ.classList.contains("InventoryOpen") || rZ.closest(".TouchInventoryOpen") || rZ.querySelector("[data-pressing]")) return;
+      const vZ = aZ.b.heldHudSize(),
+        qZ = (0, sZ.z)(null !== (fZ = null === vZ || void 0 === vZ ? void 0 : vZ.width) && void 0 !== fZ ? fZ : NZ.innerWidth, null !== (QZ = null === vZ || void 0 === vZ ? void 0 : vZ.height) && void 0 !== QZ ? QZ : NZ.innerHeight, GZ),
+        zZ = pZ.map((fZ => {
+          var QZ;
+          const aZ = rZ.querySelector(fZ.key),
+            sZ = aZ ? gZ(aZ) : null;
           return {
-            vars: ui,
-            was: null !== (Ui = null === Ri || void 0 === Ri ? void 0 : Ri.move) && void 0 !== Ui ? Ui : {
+            vars: fZ,
+            was: null !== (QZ = null === sZ || void 0 === sZ ? void 0 : sZ.move) && void 0 !== QZ ? QZ : {
               x: 0,
               y: 0
             },
-            box: Ri && Ri.width > 0 && Ri.height > 0 ? Ri : null,
-            placed: Pi(ii.documentElement, ui.id),
-            ownMove: Si(ii.documentElement, ui.id)
+            box: sZ && sZ.width > 0 && sZ.height > 0 ? sZ : null,
+            placed: CZ(ZZ.documentElement, fZ.id),
+            ownMove: IZ(ZZ.documentElement, fZ.id)
           }
         })),
-        [Yi, di] = zi,
-        si = Yi.box && di.box && !Yi.ownMove && !di.ownMove && (Yi.placed || di.placed) && Yi.box.left < di.box.right && di.box.left < Yi.box.right ? (0, Ri.O)([Yi.box, di.box]) : null;
+        [hZ, oZ] = zZ,
+        nZ = hZ.box && oZ.box && !hZ.ownMove && !oZ.ownMove && (hZ.placed || oZ.placed) && hZ.box.left < oZ.box.right && oZ.box.left < hZ.box.right ? (0, sZ.E)([hZ.box, oZ.box]) : null;
       for (const {
-          vars: ei,
-          was: mi,
-          box: li,
-          placed: vi
+          vars: aZ,
+          was: pZ,
+          box: yZ,
+          placed: gZ
         }
-        of zi) {
-        let ii = {
+        of zZ) {
+        let ZZ = {
           x: 0,
           y: 0
         };
-        if (vi && !li) continue;
-        const ui = null !== si && void 0 !== si ? si : vi ? li : null;
-        if (ui) {
-          const Ui = (0, Ri.K)(ui, Qi);
-          ii = {
-            x: Di(Ui.x),
-            y: Di(Ui.y)
+        if (gZ && !yZ) continue;
+        const fZ = null !== nZ && void 0 !== nZ ? nZ : gZ ? yZ : null;
+        if (fZ) {
+          const QZ = (0, sZ.D)(fZ, qZ);
+          ZZ = {
+            x: KZ(QZ.x),
+            y: KZ(QZ.y)
           }
         }
-        ii.x === mi.x && ii.y === mi.y || (0 === ii.x && 0 === ii.y ? (Gi.style.removeProperty(ei.x), Gi.style.removeProperty(ei.y), ei.on && Gi.style.removeProperty(ei.on)) : (Gi.style.setProperty(ei.x, `${ii.x}px`), Gi.style.setProperty(ei.y, `${ii.y}px`), ei.on && Gi.style.setProperty(ei.on, "1")))
+        ZZ.x === pZ.x && ZZ.y === pZ.y || (0 === ZZ.x && 0 === ZZ.y ? (rZ.style.removeProperty(aZ.x), rZ.style.removeProperty(aZ.y), aZ.on && rZ.style.removeProperty(aZ.on)) : (rZ.style.setProperty(aZ.x, `${ZZ.x}px`), rZ.style.setProperty(aZ.y, `${ZZ.y}px`), aZ.on && rZ.style.setProperty(aZ.on, "1")))
       }
     }
-    const Xi = new WeakMap
+    const uZ = new WeakMap
   },
-  7950: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      A: () => Di,
-      D: () => Ii,
-      G: () => Zi,
-      I: () => Ti,
-      J: () => qi,
-      K: () => vi,
-      c: () => Ri,
-      e: () => Wi,
-      g: () => Qi,
-      j: () => li,
-      k: () => mi,
-      l: () => si,
-      m: () => Si,
-      q: () => ti,
-      u: () => Gi,
-      v: () => di,
-      x: () => Xi
+  8222: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      A: () => bZ,
+      D: () => AZ,
+      F: () => gZ,
+      b: () => sZ,
+      c: () => GZ,
+      e: () => qZ,
+      f: () => yZ,
+      g: () => pZ,
+      i: () => nZ,
+      j: () => IZ,
+      l: () => cZ,
+      m: () => rZ,
+      p: () => oZ,
+      q: () => uZ,
+      r: () => KZ,
+      v: () => NZ,
+      y: () => vZ
     });
-    var ei = Ui(7932);
-    const Ri = 6,
-      Wi = 4,
-      mi = ["HudMove-inventory", "HudLocked-inventory"],
-      li = ["HudMove-inventory", "HudMove-shop", "HudMove-bag"];
+    var aZ = QZ(8197);
+    const sZ = 6,
+      GZ = 4,
+      pZ = ["HudMove-inventory", "HudLocked-inventory"],
+      yZ = ["HudMove-inventory", "HudMove-shop", "HudMove-bag"];
 
-    function Gi(ii) {
-      return ii.contains("TouchHotbar") && !ii.contains("TouchHotbarKeysAbove") && !mi.some((ui => ii.contains(ui)))
+    function rZ(ZZ) {
+      return ZZ.contains("TouchHotbar") && !ZZ.contains("TouchHotbarKeysAbove") && !pZ.some((fZ => ZZ.contains(fZ)))
     }
 
-    function Ii(ii) {
+    function NZ(ZZ) {
       let {
-        left: ui,
-        right: Ui,
-        height: ei,
-        rowTop: mi,
-        besideBottom: li,
-        obstacles: Gi
-      } = ii;
-      const Ii = Gi.filter((ii => ii.left < Ui + Ri && ii.right > ui - Ri));
-      let vi = li;
-      for (let Ri = 0; Ri <= Ii.length; Ri++) {
-        const ii = Ii.filter((ii => ii.top < vi + Wi && ii.bottom > vi - ei - Wi));
-        if (0 === ii.length) break;
-        vi = Math.min(...ii.map((ii => ii.top))) - Wi
+        left: fZ,
+        right: QZ,
+        height: aZ,
+        rowTop: pZ,
+        besideBottom: yZ,
+        obstacles: rZ
+      } = ZZ;
+      const NZ = rZ.filter((ZZ => ZZ.left < QZ + sZ && ZZ.right > fZ - sZ));
+      let gZ = yZ;
+      for (let sZ = 0; sZ <= NZ.length; sZ++) {
+        const ZZ = NZ.filter((ZZ => ZZ.top < gZ + GZ && ZZ.bottom > gZ - aZ - GZ));
+        if (0 === ZZ.length) break;
+        gZ = Math.min(...ZZ.map((ZZ => ZZ.top))) - GZ
       }
-      return vi === li ? null : Math.ceil(mi - vi)
+      return gZ === yZ ? null : Math.ceil(pZ - gZ)
     }
 
-    function vi(ii) {
+    function gZ(ZZ) {
       let {
-        start: ui,
-        end: Ui,
-        width: ei,
-        zoneRight: Wi
-      } = ii;
-      const mi = Math.max(0, Math.floor(Ui - ui - ei));
-      return null === Wi ? 0 : Math.min(mi, Math.max(0, Math.ceil(Wi + Ri - ui)))
+        start: fZ,
+        end: QZ,
+        width: aZ,
+        zoneRight: GZ
+      } = ZZ;
+      const pZ = Math.max(0, Math.floor(QZ - fZ - aZ));
+      return null === GZ ? 0 : Math.min(pZ, Math.max(0, Math.ceil(GZ + sZ - fZ)))
     }
 
-    function Si(ii) {
-      var ui;
-      const Ui = ii.querySelector(".JoystickZone"),
-        ei = null === Ui || void 0 === Ui ? void 0 : Ui.getBoundingClientRect();
-      if (!Ui || !ei || 0 === ei.width) return null;
-      const Ri = null === (ui = Ui.parentElement) || void 0 === ui ? void 0 : ui.getBoundingClientRect();
-      return Ri && Ri.width > 0 ? Math.min(ei.right, Ri.left + Ri.width * Pi) : ei.right
+    function IZ(ZZ) {
+      var fZ;
+      const QZ = ZZ.querySelector(".JoystickZone"),
+        aZ = null === QZ || void 0 === QZ ? void 0 : QZ.getBoundingClientRect();
+      if (!QZ || !aZ || 0 === aZ.width) return null;
+      const sZ = null === (fZ = QZ.parentElement) || void 0 === fZ ? void 0 : fZ.getBoundingClientRect();
+      return sZ && sZ.width > 0 ? Math.min(aZ.right, sZ.left + sZ.width * CZ) : aZ.right
     }
-    const Pi = .35;
+    const CZ = .35;
 
-    function Di(ii) {
-      return Array.from(ii.children).filter((ii => !ii.classList.contains("HotBarRow")))
+    function KZ(ZZ) {
+      return Array.from(ZZ.children).filter((ZZ => !ZZ.classList.contains("HotBarRow")))
     }
 
-    function Zi(ii, ui, Ui, ei) {
-      let Ri = ii;
-      for (let Wi = 0; Wi < ui.length; Wi++) {
-        const ii = Ui(Ri),
-          Wi = ui.filter((ui => ui.left < ii.right && ui.right > ii.left && ui.top < ii.bottom && ui.bottom > ii.top));
-        if (0 === Wi.length) break;
-        Ri = ei(Math.min(...Wi.map((ii => ii.top))))
+    function vZ(ZZ, fZ, QZ, aZ) {
+      let sZ = ZZ;
+      for (let GZ = 0; GZ < fZ.length; GZ++) {
+        const ZZ = QZ(sZ),
+          GZ = fZ.filter((fZ => fZ.left < ZZ.right && fZ.right > ZZ.left && fZ.top < ZZ.bottom && fZ.bottom > ZZ.top));
+        if (0 === GZ.length) break;
+        sZ = aZ(Math.min(...GZ.map((ZZ => ZZ.top))))
       }
-      return Ri
+      return sZ
     }
 
-    function Xi(ii) {
-      return function(ii) {
-        const ui = [],
-          Ui = (ii, ei) => {
-            const Ri = ii.getBoundingClientRect();
-            if (Ri.width > 0 && Ri.height > 0) ui.push(ii);
-            else if (ei < 2)
-              for (const ui of Array.from(ii.children)) Ui(ui, ei + 1)
+    function uZ(ZZ) {
+      return function(ZZ) {
+        const fZ = [],
+          QZ = (ZZ, aZ) => {
+            const sZ = ZZ.getBoundingClientRect();
+            if (sZ.width > 0 && sZ.height > 0) fZ.push(ZZ);
+            else if (aZ < 2)
+              for (const fZ of Array.from(ZZ.children)) QZ(fZ, aZ + 1)
           };
-        for (const ei of ii) Ui(ei, 0);
-        return ui
-      }(Di(ii).flatMap((ii => ii.classList.contains("AuraBarWrapper") ? [] : ii.classList.contains("BottomScreenStatBarList") ? Array.from(ii.children) : [ii]))).filter((ii => !ii.matches(Qi)))
+        for (const aZ of ZZ) QZ(aZ, 0);
+        return fZ
+      }(KZ(ZZ).flatMap((ZZ => ZZ.classList.contains("AuraBarWrapper") ? [] : ZZ.classList.contains("BottomScreenStatBarList") ? Array.from(ZZ.children) : [ZZ]))).filter((ZZ => !ZZ.matches(qZ)))
     }
-    const Qi = "[data-over-keys]",
-      zi = 8;
+    const qZ = "[data-over-keys]",
+      zZ = 8;
 
-    function Yi(ii, ui, Ui) {
-      const ei = (ii.top + ii.bottom) / 2;
-      let Ri = ii.bottom;
-      for (let mi = 0; mi <= ui.length; mi++) {
-        const Ui = Ri - (ii.bottom - ii.top),
-          Wi = ui.filter((ui => ui.left < ii.right && ui.right > ii.left && ui.top < Ri + zi && ui.bottom > Ui));
-        if (0 === Wi.length) break;
-        const mi = Wi.reduce(((ii, ui) => ui.top < ii.top ? ui : ii));
-        if (mi.top < ei && mi.bottom < ii.bottom) return 0;
-        Ri = mi.top - zi
+    function hZ(ZZ, fZ, QZ) {
+      const aZ = (ZZ.top + ZZ.bottom) / 2;
+      let sZ = ZZ.bottom;
+      for (let pZ = 0; pZ <= fZ.length; pZ++) {
+        const QZ = sZ - (ZZ.bottom - ZZ.top),
+          GZ = fZ.filter((fZ => fZ.left < ZZ.right && fZ.right > ZZ.left && fZ.top < sZ + zZ && fZ.bottom > QZ));
+        if (0 === GZ.length) break;
+        const pZ = GZ.reduce(((ZZ, fZ) => fZ.top < ZZ.top ? fZ : ZZ));
+        if (pZ.top < aZ && pZ.bottom < ZZ.bottom) return 0;
+        sZ = pZ.top - zZ
       }
-      const Wi = Math.ceil(ii.bottom - Ri);
-      return ii.top - Wi < Ui ? 0 : Wi
+      const GZ = Math.ceil(ZZ.bottom - sZ);
+      return ZZ.top - GZ < QZ ? 0 : GZ
     }
 
-    function di(ii) {
-      const ui = ii.querySelector(".BottomMiddleElements"),
-        Ui = ui ? Array.from(ui.querySelectorAll(Qi)) : [];
-      if (0 === Ui.length || ii.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-      const Ri = Array.from(ii.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(ei.g).filter((ii => null !== ii));
-      for (const ei of Ui) {
-        const ii = ei.getBoundingClientRect(),
-          ui = parseFloat(ei.style.getPropertyValue("--over-keys-lift")) || 0,
-          Ui = ii.width > 0 ? Yi({
-            left: ii.left,
-            top: ii.top + ui,
-            right: ii.right,
-            bottom: ii.bottom + ui
-          }, Ri, 0) : 0;
-        Ui !== ui && (0 === Ui ? ei.style.removeProperty("--over-keys-lift") : ei.style.setProperty("--over-keys-lift", `${Ui}px`))
+    function oZ(ZZ) {
+      const fZ = ZZ.querySelector(".BottomMiddleElements"),
+        QZ = fZ ? Array.from(fZ.querySelectorAll(qZ)) : [];
+      if (0 === QZ.length || ZZ.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const sZ = Array.from(ZZ.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(aZ.f).filter((ZZ => null !== ZZ));
+      for (const aZ of QZ) {
+        const ZZ = aZ.getBoundingClientRect(),
+          fZ = parseFloat(aZ.style.getPropertyValue("--over-keys-lift")) || 0,
+          QZ = ZZ.width > 0 ? hZ({
+            left: ZZ.left,
+            top: ZZ.top + fZ,
+            right: ZZ.right,
+            bottom: ZZ.bottom + fZ
+          }, sZ, 0) : 0;
+        QZ !== fZ && (0 === QZ ? aZ.style.removeProperty("--over-keys-lift") : aZ.style.setProperty("--over-keys-lift", `${QZ}px`))
       }
     }
 
-    function si(ii, ui) {
-      var Ui;
-      const ei = null === (Ui = ii.querySelector(":scope > .AuraBarWrapper")) || void 0 === Ui ? void 0 : Ui.getBoundingClientRect();
-      return (ei && ei.height > 0 ? ei.top : ui) - Wi
+    function nZ(ZZ, fZ) {
+      var QZ;
+      const aZ = null === (QZ = ZZ.querySelector(":scope > .AuraBarWrapper")) || void 0 === QZ ? void 0 : QZ.getBoundingClientRect();
+      return (aZ && aZ.height > 0 ? aZ.top : fZ) - GZ
     }
-    const Oi = ".BottomScreenMessage, [data-passing-over-row]";
+    const JZ = ".BottomScreenMessage, [data-passing-over-row]";
 
-    function ti(ii, ui, Ui, ei, Ri) {
-      const Wi = ii => ii.map((ii => ii.getBoundingClientRect())),
-        mi = Ii({
-          ...Ui,
-          obstacles: Wi(Ui.obstacles.filter((ii => !ii.matches(Oi))))
+    function cZ(ZZ, fZ, QZ, aZ, sZ) {
+      const GZ = ZZ => ZZ.map((ZZ => ZZ.getBoundingClientRect())),
+        pZ = NZ({
+          ...QZ,
+          obstacles: GZ(QZ.obstacles.filter((ZZ => !ZZ.matches(JZ))))
         }),
-        li = ui.ownerDocument.defaultView,
-        Gi = `${null===li||void 0===li?void 0:li.innerWidth}x${null===li||void 0===li?void 0:li.innerHeight}:${ei}:${Math.round(Ui.rowTop)}`,
-        vi = ii.get(ui),
-        Si = (null === vi || void 0 === vi ? void 0 : vi.at) === Gi ? (Pi = vi.rise, Di = mi, null === Pi ? Di : null === Di ? Pi : Math.max(Pi, Di)) : mi;
-      var Pi, Di;
-      const Zi = Ii({
-        ...Ui,
-        besideBottom: null === Si ? Ui.besideBottom : Ui.rowTop - Si,
-        obstacles: Wi(Ui.obstacles)
+        yZ = fZ.ownerDocument.defaultView,
+        rZ = `${null===yZ||void 0===yZ?void 0:yZ.innerWidth}x${null===yZ||void 0===yZ?void 0:yZ.innerHeight}:${aZ}:${Math.round(QZ.rowTop)}`,
+        gZ = ZZ.get(fZ),
+        IZ = (null === gZ || void 0 === gZ ? void 0 : gZ.at) === rZ ? (CZ = gZ.rise, KZ = pZ, null === CZ ? KZ : null === KZ ? CZ : Math.max(CZ, KZ)) : pZ;
+      var CZ, KZ;
+      const vZ = NZ({
+        ...QZ,
+        besideBottom: null === IZ ? QZ.besideBottom : QZ.rowTop - IZ,
+        obstacles: GZ(QZ.obstacles)
       });
-      return Ri && ii.set(ui, {
-        at: Gi,
-        rise: Si
-      }), null !== Zi && void 0 !== Zi ? Zi : Si
+      return sZ && ZZ.set(fZ, {
+        at: rZ,
+        rise: IZ
+      }), null !== vZ && void 0 !== vZ ? vZ : IZ
     }
 
-    function Ti(ii, ui, Ui, ei) {
-      var Ri;
-      return (null === ui || void 0 === ui ? void 0 : ui.shift) !== Ui.shift && ii.style.setProperty(ei.shift, `${Ui.shift}px`), (null === ui || void 0 === ui ? void 0 : ui.rise) !== Ui.rise && qi(ii, ei.riseClass, ei.rise, Ui.rise), (null !== (Ri = null === ui || void 0 === ui ? void 0 : ui.shift) && void 0 !== Ri ? Ri : 0) !== Ui.shift
+    function bZ(ZZ, fZ, QZ, aZ) {
+      var sZ;
+      return (null === fZ || void 0 === fZ ? void 0 : fZ.shift) !== QZ.shift && ZZ.style.setProperty(aZ.shift, `${QZ.shift}px`), (null === fZ || void 0 === fZ ? void 0 : fZ.rise) !== QZ.rise && AZ(ZZ, aZ.riseClass, aZ.rise, QZ.rise), (null !== (sZ = null === fZ || void 0 === fZ ? void 0 : fZ.shift) && void 0 !== sZ ? sZ : 0) !== QZ.shift
     }
 
-    function qi(ii, ui, Ui, ei) {
-      ii.classList.toggle(ui, null !== ei), null === ei ? ii.style.removeProperty(Ui) : ii.style.setProperty(Ui, `${ei}px`)
+    function AZ(ZZ, fZ, QZ, aZ) {
+      ZZ.classList.toggle(fZ, null !== aZ), null === aZ ? ZZ.style.removeProperty(QZ) : ZZ.style.setProperty(QZ, `${aZ}px`)
     }
   },
-  7963: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Si
+  8238: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => IZ
     });
-    var ei = Ui(7950),
-      Ri = Ui(4681),
-      Wi = Ui(1390),
-      mi = Ui(7956);
-    const li = new WeakMap,
-      Gi = new WeakMap,
-      Ii = new WeakMap,
-      vi = 1.9;
+    var aZ = QZ(8222),
+      sZ = QZ(4719),
+      GZ = QZ(1415),
+      pZ = QZ(8229);
+    const yZ = new WeakMap,
+      rZ = new WeakMap,
+      NZ = new WeakMap,
+      gZ = 1.9;
 
-    function Si(ii) {
-      Pi(ii) && Pi(ii)
+    function IZ(ZZ) {
+      CZ(ZZ) && CZ(ZZ)
     }
 
-    function Pi(ii) {
-      var ui, Ui, Si;
-      const Pi = ii.documentElement,
-        Di = Pi.classList;
-      if (!Di.contains("TouchHotbar") || !Di.contains("TouchHotbarKeysAbove") || ei.k.some((ii => Di.contains(ii))) || !1 !== (null === (ui = ii.defaultView) || void 0 === ui || null === (Ui = ui.matchMedia) || void 0 === Ui ? void 0 : Ui.call(ui, Wi.g).matches)) return !1;
-      const Zi = ii.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
-        Xi = null === Zi || void 0 === Zi ? void 0 : Zi.closest(".BottomMiddleElements"),
-        Qi = null === Zi || void 0 === Zi ? void 0 : Zi.parentElement,
-        zi = null === Qi || void 0 === Qi ? void 0 : Qi.querySelector(".HotBarGameItemsContainer");
-      if (!Zi || !Xi || !Qi || !zi || Xi.classList.contains("TouchInventoryOpen") || Zi.querySelector("[data-pressing]")) return !1;
-      const Yi = function(ii, ui) {
-          const Ui = ii.getBoundingClientRect();
-          if (0 === Ui.width) return null;
-          const ei = [Ui, ...Array.from(ii.children).filter((ii => {
-            const Ui = (0, mi.f)(ii);
-            return null !== Ui && !(0, mi.k)(ui, Ui)
-          })).map((ii => (0, mi.b)(ii))).filter((ii => ii.width > 0))];
+    function CZ(ZZ) {
+      var fZ, QZ, IZ;
+      const CZ = ZZ.documentElement,
+        KZ = CZ.classList;
+      if (!KZ.contains("TouchHotbar") || !KZ.contains("TouchHotbarKeysAbove") || aZ.g.some((ZZ => KZ.contains(ZZ))) || !1 !== (null === (fZ = ZZ.defaultView) || void 0 === fZ || null === (QZ = fZ.matchMedia) || void 0 === QZ ? void 0 : QZ.call(fZ, GZ.g).matches)) return !1;
+      const vZ = ZZ.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
+        uZ = null === vZ || void 0 === vZ ? void 0 : vZ.closest(".BottomMiddleElements"),
+        qZ = null === vZ || void 0 === vZ ? void 0 : vZ.parentElement,
+        zZ = null === qZ || void 0 === qZ ? void 0 : qZ.querySelector(".HotBarGameItemsContainer");
+      if (!vZ || !uZ || !qZ || !zZ || uZ.classList.contains("TouchInventoryOpen") || vZ.querySelector("[data-pressing]")) return !1;
+      const hZ = function(ZZ, fZ) {
+          const QZ = ZZ.getBoundingClientRect();
+          if (0 === QZ.width) return null;
+          const aZ = [QZ, ...Array.from(ZZ.children).filter((ZZ => {
+            const QZ = (0, pZ.e)(ZZ);
+            return null !== QZ && !(0, pZ.h)(fZ, QZ)
+          })).map((ZZ => (0, pZ.d)(ZZ))).filter((ZZ => ZZ.width > 0))];
           return {
-            left: Math.min(...ei.map((ii => ii.left))),
-            top: Math.min(...ei.map((ii => ii.top))),
-            right: Math.max(...ei.map((ii => ii.right))),
-            bottom: Math.max(...ei.map((ii => ii.bottom)))
+            left: Math.min(...aZ.map((ZZ => ZZ.left))),
+            top: Math.min(...aZ.map((ZZ => ZZ.top))),
+            right: Math.max(...aZ.map((ZZ => ZZ.right))),
+            bottom: Math.max(...aZ.map((ZZ => ZZ.bottom)))
           }
-        }(Zi, Pi),
-        di = Gi.get(Xi),
-        si = {
+        }(vZ, CZ),
+        oZ = rZ.get(uZ),
+        nZ = {
           shift: 0,
           rise: null
         };
-      let Oi = 0;
-      if (Yi) {
-        var ti;
-        const ui = zi.getBoundingClientRect(),
-          Ui = Yi.right - Yi.left,
-          Wi = Yi.bottom - Yi.top;
-        si.shift = (0, ei.K)({
-          start: ui.left,
-          end: ui.right,
-          width: Ui,
-          zoneRight: (0, ei.m)(ii)
+      let JZ = 0;
+      if (hZ) {
+        var cZ;
+        const fZ = zZ.getBoundingClientRect(),
+          QZ = hZ.right - hZ.left,
+          GZ = hZ.bottom - hZ.top;
+        nZ.shift = (0, aZ.F)({
+          start: fZ.left,
+          end: fZ.right,
+          width: QZ,
+          zoneRight: (0, aZ.j)(ZZ)
         });
-        const Gi = Qi.getBoundingClientRect().top,
-          Ii = (0, ei.l)(Xi, Gi),
-          Si = (0, ei.x)(Xi).filter((ii => !ii.classList.contains("BottomScreenMessage"))),
-          Di = ui.left + si.shift;
-        if (si.rise = (0, ei.q)(li, Xi, {
-            left: Di,
-            right: Di + Ui,
-            height: Wi,
-            rowTop: Gi,
-            besideBottom: Ii,
-            obstacles: Si
-          }, `${Math.round(ui.left)}+${si.shift}:${Math.round(Ui)}x${Math.round(Wi)}`, (null !== (ti = null === di || void 0 === di ? void 0 : di.shift) && void 0 !== ti ? ti : 0) === si.shift), (0, mi.k)(Pi, "shop") || (0, mi.k)(Pi, "bag")) {
-          const ui = vi * (0, Ri.U)(ii),
-            Ui = null !== si.rise ? Gi - si.rise : Gi - ei.e - (Zi.classList.contains("NoAuraBar") ? 0 : ui);
-          Oi = Math.round(Gi - ei.e - ui - Ui)
+        const rZ = qZ.getBoundingClientRect().top,
+          NZ = (0, aZ.i)(uZ, rZ),
+          IZ = (0, aZ.q)(uZ).filter((ZZ => !ZZ.classList.contains("BottomScreenMessage"))),
+          KZ = fZ.left + nZ.shift;
+        if (nZ.rise = (0, aZ.l)(yZ, uZ, {
+            left: KZ,
+            right: KZ + QZ,
+            height: GZ,
+            rowTop: rZ,
+            besideBottom: NZ,
+            obstacles: IZ
+          }, `${Math.round(fZ.left)}+${nZ.shift}:${Math.round(QZ)}x${Math.round(GZ)}`, (null !== (cZ = null === oZ || void 0 === oZ ? void 0 : oZ.shift) && void 0 !== cZ ? cZ : 0) === nZ.shift), (0, pZ.h)(CZ, "shop") || (0, pZ.h)(CZ, "bag")) {
+          const fZ = gZ * (0, sZ.Z)(ZZ),
+            QZ = null !== nZ.rise ? rZ - nZ.rise : rZ - aZ.c - (vZ.classList.contains("NoAuraBar") ? 0 : fZ);
+          JZ = Math.round(rZ - aZ.c - fZ - QZ)
         }
       }
-      return Gi.set(Xi, si), (null !== (Si = Ii.get(Xi)) && void 0 !== Si ? Si : 0) !== Oi && (0 === Oi ? Xi.style.removeProperty("--touch-keys-above-moved-drop") : Xi.style.setProperty("--touch-keys-above-moved-drop", `${Oi}px`), Ii.set(Xi, Oi)), (0, ei.I)(Xi, di, si, {
+      return rZ.set(uZ, nZ), (null !== (IZ = NZ.get(uZ)) && void 0 !== IZ ? IZ : 0) !== JZ && (0 === JZ ? uZ.style.removeProperty("--touch-keys-above-moved-drop") : uZ.style.setProperty("--touch-keys-above-moved-drop", `${JZ}px`), NZ.set(uZ, JZ)), (0, aZ.A)(uZ, oZ, nZ, {
         shift: "--touch-keys-above-shift",
         riseClass: "KeysAboveUp",
         rise: "--touch-keys-above-rise"
       })
     }
   },
-  7922: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => ri,
-      g: () => ti
+  8185: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => SZ,
+      h: () => cZ
     });
-    var ei = Ui(7925),
-      Ri = Ui(7932),
-      Wi = Ui(1390),
-      mi = Ui(7950),
-      li = Ui(7956);
-    const Gi = 6;
-    var Ii = Ui(7963);
-    const vi = 8,
-      Si = 10,
-      Pi = 6.5;
+    var aZ = QZ(8191),
+      sZ = QZ(8197),
+      GZ = QZ(1415),
+      pZ = QZ(8222),
+      yZ = QZ(8229);
+    const rZ = 6;
+    var NZ = QZ(8238);
+    const gZ = 8,
+      IZ = 10,
+      CZ = 6.5;
 
-    function Di(ii) {
-      var ui, Ui, ei, Wi;
-      const li = ii.querySelector(".BottomMiddleElements"),
-        Gi = null === li || void 0 === li || null === (ui = li.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === ui ? void 0 : ui.getBoundingClientRect();
-      if (!li || !Gi || 0 === Gi.width || li.classList.contains("TouchInventoryOpen")) return;
-      const Ii = null === (Ui = li.querySelector(":scope > .AuraBarWrapper")) || void 0 === Ui ? void 0 : Ui.getBoundingClientRect(),
-        Di = parseFloat(null !== (ei = null === (Wi = ii.defaultView) || void 0 === Wi ? void 0 : Wi.getComputedStyle(ii.documentElement).fontSize) && void 0 !== ei ? ei : "") || 16,
-        Zi = [...(0, mi.x)(li), ...Array.from(li.querySelectorAll(mi.g)), ...Array.from(li.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((ii => ii.classList.contains("TouchInventoryKey") ? (0, Ri.g)(ii) : ii.getBoundingClientRect())).filter((ii => null !== ii && ii.right > ii.left && ii.bottom > ii.top)),
-        Xi = Ii && Ii.height > 0 ? null : function(ii) {
+    function KZ(ZZ) {
+      var fZ, QZ, aZ, GZ;
+      const yZ = ZZ.querySelector(".BottomMiddleElements"),
+        rZ = null === yZ || void 0 === yZ || null === (fZ = yZ.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === fZ ? void 0 : fZ.getBoundingClientRect();
+      if (!yZ || !rZ || 0 === rZ.width || yZ.classList.contains("TouchInventoryOpen")) return;
+      const NZ = null === (QZ = yZ.querySelector(":scope > .AuraBarWrapper")) || void 0 === QZ ? void 0 : QZ.getBoundingClientRect(),
+        KZ = parseFloat(null !== (aZ = null === (GZ = ZZ.defaultView) || void 0 === GZ ? void 0 : GZ.getComputedStyle(ZZ.documentElement).fontSize) && void 0 !== aZ ? aZ : "") || 16,
+        vZ = [...(0, pZ.q)(yZ), ...Array.from(yZ.querySelectorAll(pZ.e)), ...Array.from(yZ.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((ZZ => ZZ.classList.contains("TouchInventoryKey") ? (0, sZ.f)(ZZ) : ZZ.getBoundingClientRect())).filter((ZZ => null !== ZZ && ZZ.right > ZZ.left && ZZ.bottom > ZZ.top)),
+        uZ = NZ && NZ.height > 0 ? null : function(ZZ) {
           let {
-            slotsLeft: ui,
-            slotsRight: Ui,
-            slotsTop: ei,
-            reach: Ri,
-            minRoom: Wi,
-            boxes: mi
-          } = ii, li = Ui + vi;
-          for (const Ii of mi) Ii.left < Ui && Ii.right > ui && Ii.top < ei && Ii.bottom > ei - Ri && (li = Math.min(li, Ii.left));
-          const Gi = Math.floor(li - vi - ui);
-          return Gi >= Wi ? Gi : null
+            slotsLeft: fZ,
+            slotsRight: QZ,
+            slotsTop: aZ,
+            reach: sZ,
+            minRoom: GZ,
+            boxes: pZ
+          } = ZZ, yZ = QZ + gZ;
+          for (const NZ of pZ) NZ.left < QZ && NZ.right > fZ && NZ.top < aZ && NZ.bottom > aZ - sZ && (yZ = Math.min(yZ, NZ.left));
+          const rZ = Math.floor(yZ - gZ - fZ);
+          return rZ >= GZ ? rZ : null
         }({
-          slotsLeft: Gi.left,
-          slotsRight: Gi.right,
-          slotsTop: Gi.top,
-          reach: Pi * Di,
-          minRoom: Si * Di,
-          boxes: Zi
+          slotsLeft: rZ.left,
+          slotsRight: rZ.right,
+          slotsTop: rZ.top,
+          reach: CZ * KZ,
+          minRoom: IZ * KZ,
+          boxes: vZ
         }),
-        Qi = null === Xi ? "" : `${Xi}px`;
-      li.style.getPropertyValue("--selected-name-room") !== Qi && (0, mi.J)(li, "NameOverSlots", "--selected-name-room", Xi)
+        qZ = null === uZ ? "" : `${uZ}px`;
+      yZ.style.getPropertyValue("--selected-name-room") !== qZ && (0, pZ.D)(yZ, "NameOverSlots", "--selected-name-room", uZ)
     }
-    var Zi = Ui(7967);
+    var vZ = QZ(8247);
 
-    function Xi(ii) {
-      var ui, Ui, ei, Ri;
-      let Wi = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ui => (0, mi.D)({
-        ...ii,
-        ...ui
+    function uZ(ZZ) {
+      var fZ, QZ, aZ, sZ;
+      let GZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fZ => (0, pZ.v)({
+        ...ZZ,
+        ...fZ
       });
-      if (ii.shopMoved) return {
+      if (ZZ.shopMoved) return {
         overSlots: !0,
-        shift: (0, mi.K)({
-          start: ii.slotsLeft,
-          end: ii.slotsRight,
-          width: ii.width,
-          zoneRight: ii.zoneRight
+        shift: (0, pZ.F)({
+          start: ZZ.slotsLeft,
+          end: ZZ.slotsRight,
+          width: ZZ.width,
+          zoneRight: ZZ.zoneRight
         }),
         rise: null
       };
-      const li = null !== (ui = ii.endLift) && void 0 !== ui ? ui : 0,
-        Gi = Math.min(null !== (Ui = ii.roomWidth) && void 0 !== Ui ? Ui : ii.width, ii.width),
-        Ii = Math.min(null !== (ei = ii.roomHeight) && void 0 !== ei ? ei : ii.height, ii.height),
-        vi = li > 0 || Gi !== ii.width || Ii !== ii.height,
-        Si = {
-          left: ii.endRight - Gi,
-          right: ii.endRight,
-          height: Ii,
-          besideBottom: ii.endBottom,
-          judge: vi
+      const yZ = null !== (fZ = ZZ.endLift) && void 0 !== fZ ? fZ : 0,
+        rZ = Math.min(null !== (QZ = ZZ.roomWidth) && void 0 !== QZ ? QZ : ZZ.width, ZZ.width),
+        NZ = Math.min(null !== (aZ = ZZ.roomHeight) && void 0 !== aZ ? aZ : ZZ.height, ZZ.height),
+        gZ = yZ > 0 || rZ !== ZZ.width || NZ !== ZZ.height,
+        IZ = {
+          left: ZZ.endRight - rZ,
+          right: ZZ.endRight,
+          height: NZ,
+          besideBottom: ZZ.endBottom,
+          judge: gZ
         },
-        Pi = function(ii, ui, Ui, ei) {
-          const Ri = mi.c;
-          return Yi(ii, ui, Ui, ei, ii.touchKeys, Ri, (ii => ({
-            left: ui.left - Ri,
-            top: ii - ui.height - Ri,
-            right: ui.right + Ri,
-            bottom: ii + Ri
+        CZ = function(ZZ, fZ, QZ, aZ) {
+          const sZ = pZ.b;
+          return hZ(ZZ, fZ, QZ, aZ, ZZ.touchKeys, sZ, (ZZ => ({
+            left: fZ.left - sZ,
+            top: ZZ - fZ.height - sZ,
+            right: fZ.right + sZ,
+            bottom: ZZ + sZ
           })))
-        }(ii, Si, Wi(Si), Wi);
-      if (!vi) return {
+        }(ZZ, IZ, GZ(IZ), GZ);
+      if (!gZ) return {
         overSlots: !1,
         shift: 0,
-        rise: Qi(ii, zi(ii, Si, Pi, Wi))
+        rise: qZ(ZZ, zZ(ZZ, IZ, CZ, GZ))
       };
-      const Di = ii.endBottom - li,
-        Zi = null === Pi ? Di : Math.min(Di, ii.rowTop - Pi),
-        Xi = {
-          left: ii.endRight - ii.width,
-          right: ii.endRight,
-          height: ii.height,
-          besideBottom: Zi
+      const KZ = ZZ.endBottom - yZ,
+        vZ = null === CZ ? KZ : Math.min(KZ, ZZ.rowTop - CZ),
+        uZ = {
+          left: ZZ.endRight - ZZ.width,
+          right: ZZ.endRight,
+          height: ZZ.height,
+          besideBottom: vZ
         },
-        di = Zi === Di ? Wi(Xi) : null !== (Ri = Wi(Xi)) && void 0 !== Ri ? Ri : Math.ceil(ii.rowTop - Zi);
+        oZ = vZ === KZ ? GZ(uZ) : null !== (sZ = GZ(uZ)) && void 0 !== sZ ? sZ : Math.ceil(ZZ.rowTop - vZ);
       return {
         overSlots: !1,
         shift: 0,
-        rise: Qi(ii, zi(ii, Xi, di, Wi))
+        rise: qZ(ZZ, zZ(ZZ, uZ, oZ, GZ))
       }
     }
 
-    function Qi(ii, ui) {
-      return null === ui ? null : Math.min(ui, Math.max(0, Math.floor(ii.rowTop - ii.height)))
+    function qZ(ZZ, fZ) {
+      return null === fZ ? null : Math.min(fZ, Math.max(0, Math.floor(ZZ.rowTop - ZZ.height)))
     }
 
-    function zi(ii, ui, Ui, ei) {
-      var Ri;
-      const Wi = ui.right - Math.max(ii.width, di);
-      return Yi(ii, ui, Ui, ei, null !== (Ri = ii.keyFaces) && void 0 !== Ri ? Ri : [], mi.e, (Ui => ({
-        left: Wi,
-        top: Ui - Math.max(ii.height, di),
-        right: ui.right,
-        bottom: Ui
+    function zZ(ZZ, fZ, QZ, aZ) {
+      var sZ;
+      const GZ = fZ.right - Math.max(ZZ.width, oZ);
+      return hZ(ZZ, fZ, QZ, aZ, null !== (sZ = ZZ.keyFaces) && void 0 !== sZ ? sZ : [], pZ.c, (QZ => ({
+        left: GZ,
+        top: QZ - Math.max(ZZ.height, oZ),
+        right: fZ.right,
+        bottom: QZ
       })))
     }
 
-    function Yi(ii, ui, Ui, ei, Ri, Wi, li) {
-      return (0, mi.G)(Ui, Ri, (Ui => li(null === Ui ? ui.besideBottom : ii.rowTop - Ui)), (Ui => {
-        var Ri;
-        const mi = Ui - Wi;
-        return null !== (Ri = ei({
-          ...ui,
-          besideBottom: mi,
+    function hZ(ZZ, fZ, QZ, aZ, sZ, GZ, yZ) {
+      return (0, pZ.y)(QZ, sZ, (QZ => yZ(null === QZ ? fZ.besideBottom : ZZ.rowTop - QZ)), (QZ => {
+        var sZ;
+        const pZ = QZ - GZ;
+        return null !== (sZ = aZ({
+          ...fZ,
+          besideBottom: pZ,
           judge: !0
-        })) && void 0 !== Ri ? Ri : Math.ceil(ii.rowTop - mi)
+        })) && void 0 !== sZ ? sZ : Math.ceil(ZZ.rowTop - pZ)
       }))
     }
-    const di = 36,
-      si = new WeakMap,
-      Oi = new WeakMap;
+    const oZ = 36,
+      nZ = new WeakMap,
+      JZ = new WeakMap;
 
-    function ti(ii) {
+    function cZ(ZZ) {
       let {
-        inGame: ui = !0
+        inGame: fZ = !0
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      Ti(ii) && Ti(ii), (0, Ii.e)(ii), (0, Zi.l)(ii), ui && (0, li.g)(ii), (0, mi.v)(ii), Di(ii)
+      bZ(ZZ) && bZ(ZZ), (0, NZ.e)(ZZ), (0, vZ.o)(ZZ), fZ && (0, yZ.f)(ZZ), (0, pZ.p)(ZZ), KZ(ZZ)
     }
 
-    function Ti(ii) {
-      var ui, Ui;
-      const Ri = ii.documentElement.classList,
-        Ii = (0, li.k)(ii.documentElement, "shop"),
-        vi = ii.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        Si = null === vi || void 0 === vi ? void 0 : vi.parentElement,
-        Pi = null === vi || void 0 === vi ? void 0 : vi.closest(".BottomMiddleElements"),
-        Di = null === Pi || void 0 === Pi ? void 0 : Pi.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
-      if (!vi || !Si || !Pi || !Di || Pi.classList.contains("TouchInventoryOpen")) return !1;
-      const Zi = si.get(Pi);
-      if (function(ii, ui) {
-          var Ui;
-          return !(!ii.contains("TouchHotbar") || !ii.contains("TouchHotbarBagOnly")) && (mi.k.some((ui => ii.contains(ui))) || ii.contains("HudMove-shop") && !0 === (null === ui || void 0 === ui || null === (Ui = ui.matchMedia) || void 0 === Ui ? void 0 : Ui.call(ui, Wi.g).matches))
-        }(Ri, ii.defaultView)) return qi(Pi, Zi, {
+    function bZ(ZZ) {
+      var fZ, QZ;
+      const sZ = ZZ.documentElement.classList,
+        NZ = (0, yZ.h)(ZZ.documentElement, "shop"),
+        gZ = ZZ.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        IZ = null === gZ || void 0 === gZ ? void 0 : gZ.parentElement,
+        CZ = null === gZ || void 0 === gZ ? void 0 : gZ.closest(".BottomMiddleElements"),
+        KZ = null === CZ || void 0 === CZ ? void 0 : CZ.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
+      if (!gZ || !IZ || !CZ || !KZ || CZ.classList.contains("TouchInventoryOpen")) return !1;
+      const vZ = nZ.get(CZ);
+      if (function(ZZ, fZ) {
+          var QZ;
+          return !(!ZZ.contains("TouchHotbar") || !ZZ.contains("TouchHotbarBagOnly")) && (pZ.g.some((fZ => ZZ.contains(fZ))) || ZZ.contains("HudMove-shop") && !0 === (null === fZ || void 0 === fZ || null === (QZ = fZ.matchMedia) || void 0 === QZ ? void 0 : QZ.call(fZ, GZ.g).matches))
+        }(sZ, ZZ.defaultView)) return AZ(CZ, vZ, {
         shift: 0,
         rise: null,
         overSlots: !1
       });
-      if (!(0, mi.u)(Ri) || Ii && (null === (ui = ii.defaultView) || void 0 === ui || null === (Ui = ui.matchMedia) || void 0 === Ui || !Ui.call(ui, Wi.e).matches)) return !1;
-      const Qi = vi.getBoundingClientRect(),
-        zi = function(ii) {
-          const ui = ii.querySelector(".BagKey"),
-            Ui = ui.offsetHeight;
-          if (0 === Ui) return null;
-          const ei = ii.getBoundingClientRect(),
-            Ri = Math.max(0, ui.getBoundingClientRect().height - Ui);
+      if (!(0, pZ.m)(sZ) || NZ && (null === (fZ = ZZ.defaultView) || void 0 === fZ || null === (QZ = fZ.matchMedia) || void 0 === QZ || !QZ.call(fZ, GZ.d).matches)) return !1;
+      const qZ = gZ.getBoundingClientRect(),
+        zZ = function(ZZ) {
+          const fZ = ZZ.querySelector(".BagKey"),
+            QZ = fZ.offsetHeight;
+          if (0 === QZ) return null;
+          const aZ = ZZ.getBoundingClientRect(),
+            sZ = Math.max(0, fZ.getBoundingClientRect().height - QZ);
           return {
-            right: ei.right,
-            bottom: ei.bottom - Ui - Gi,
-            lift: Ri
+            right: aZ.right,
+            bottom: aZ.bottom - QZ - rZ,
+            lift: sZ
           }
-        }(Si);
-      if (0 === Qi.width || null === zi) return !1;
-      const Yi = Di.getBoundingClientRect(),
-        di = Si.getBoundingClientRect().top,
-        ti = (0, mi.x)(Pi),
-        Ti = Xi({
-          slotsLeft: Yi.left,
-          slotsRight: Yi.right,
-          width: Qi.width,
-          height: Qi.height,
-          roomWidth: vi.offsetWidth || Qi.width,
-          roomHeight: vi.offsetHeight || Qi.height,
-          zoneRight: (0, mi.m)(ii),
-          rowTop: di,
+        }(IZ);
+      if (0 === qZ.width || null === zZ) return !1;
+      const hZ = KZ.getBoundingClientRect(),
+        oZ = IZ.getBoundingClientRect().top,
+        cZ = (0, pZ.q)(CZ),
+        bZ = uZ({
+          slotsLeft: hZ.left,
+          slotsRight: hZ.right,
+          width: qZ.width,
+          height: qZ.height,
+          roomWidth: gZ.offsetWidth || qZ.width,
+          roomHeight: gZ.offsetHeight || qZ.height,
+          zoneRight: (0, pZ.j)(ZZ),
+          rowTop: oZ,
           obstacles: [],
-          endRight: zi.right,
-          endBottom: zi.bottom,
-          endLift: zi.lift,
-          touchKeys: (0, ei.v)(ii.querySelectorAll(ri)),
-          keyFaces: gi(ii),
-          shopMoved: Ii
-        }, (ii => {
-          var ui, Ui;
-          return (0, mi.q)(Oi, Pi, {
-            ...ii,
-            rowTop: di,
-            obstacles: ti
-          }, `end ${Math.round(zi.bottom-ii.besideBottom)}:${Math.round(ii.right-ii.left)}x${Math.round(ii.height)}`, !(null !== (ui = ii.judge) && void 0 !== ui && ui) && !(null !== (Ui = null === Zi || void 0 === Zi ? void 0 : Zi.overSlots) && void 0 !== Ui && Ui))
+          endRight: zZ.right,
+          endBottom: zZ.bottom,
+          endLift: zZ.lift,
+          touchKeys: (0, aZ.q)(ZZ.querySelectorAll(SZ)),
+          keyFaces: WZ(ZZ),
+          shopMoved: NZ
+        }, (ZZ => {
+          var fZ, QZ;
+          return (0, pZ.l)(JZ, CZ, {
+            ...ZZ,
+            rowTop: oZ,
+            obstacles: cZ
+          }, `end ${Math.round(zZ.bottom-ZZ.besideBottom)}:${Math.round(ZZ.right-ZZ.left)}x${Math.round(ZZ.height)}`, !(null !== (fZ = ZZ.judge) && void 0 !== fZ && fZ) && !(null !== (QZ = null === vZ || void 0 === vZ ? void 0 : vZ.overSlots) && void 0 !== QZ && QZ))
         }));
-      return qi(Pi, Zi, Ti)
+      return AZ(CZ, vZ, bZ)
     }
 
-    function qi(ii, ui, Ui) {
-      var ei;
-      si.set(ii, Ui), (null === ui || void 0 === ui ? void 0 : ui.overSlots) !== Ui.overSlots && ii.classList.toggle("ShopOverSlots", Ui.overSlots);
-      return (0, mi.I)(ii, ui, Ui, {
+    function AZ(ZZ, fZ, QZ) {
+      var aZ;
+      nZ.set(ZZ, QZ), (null === fZ || void 0 === fZ ? void 0 : fZ.overSlots) !== QZ.overSlots && ZZ.classList.toggle("ShopOverSlots", QZ.overSlots);
+      return (0, pZ.A)(ZZ, fZ, QZ, {
         shift: "--touch-shop-above-shift",
         riseClass: "ShopAboveUp",
         rise: "--touch-shop-above-rise"
-      }) || (null !== (ei = null === ui || void 0 === ui ? void 0 : ui.overSlots) && void 0 !== ei && ei) !== Ui.overSlots
+      }) || (null !== (aZ = null === fZ || void 0 === fZ ? void 0 : fZ.overSlots) && void 0 !== aZ && aZ) !== QZ.overSlots
     }
 
-    function gi(ii) {
-      return Array.from(ii.querySelectorAll(ri)).flatMap((ii => {
-        const ui = ii.firstElementChild ? (0, Ri.e)(ii) : null;
-        return ui && ui.right > ui.left && ui.bottom > ui.top ? [ui] : []
+    function WZ(ZZ) {
+      return Array.from(ZZ.querySelectorAll(SZ)).flatMap((ZZ => {
+        const fZ = ZZ.firstElementChild ? (0, sZ.b)(ZZ) : null;
+        return fZ && fZ.right > fZ.left && fZ.bottom > fZ.top ? [fZ] : []
       }))
     }
-    const ri = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)"
+    const SZ = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)"
   },
-  7967: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Yi,
-      f: () => di,
-      i: () => Xi,
-      j: () => Qi,
-      l: () => Oi,
-      n: () => si
+  8247: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => hZ,
+      f: () => oZ,
+      i: () => uZ,
+      k: () => qZ,
+      o: () => JZ,
+      q: () => nZ
     });
-    var ei = Ui(7925),
-      Ri = Ui(7950),
-      Wi = Ui(7956),
-      mi = Ui(1390),
-      li = Ui(7187),
-      Gi = Ui(7894);
-    const Ii = 36;
+    var aZ = QZ(8191),
+      sZ = QZ(8222),
+      GZ = QZ(8229),
+      pZ = QZ(1415),
+      yZ = QZ(7345),
+      rZ = QZ(8147);
+    const NZ = 36;
 
-    function vi(ii) {
+    function gZ(ZZ) {
       return {
-        box: ii,
-        gap: Gi.b.minGap
+        box: ZZ,
+        gap: rZ.b.minGap
       }
     }
-    const Si = new WeakMap,
-      Pi = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
+    const IZ = new WeakMap,
+      CZ = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
 
-    function Di(ii, ui) {
-      var Ui;
-      const ei = `${ui.x},${ui.y}`;
-      if ((null !== (Ui = Si.get(ii)) && void 0 !== Ui ? Ui : "0,0") !== ei) {
-        Si.set(ii, ei);
-        for (const [Ui, Ri] of [
-            [Pi[0], 0 === ui.x ? "" : `${ui.x}px`],
-            [Pi[1], 0 === ui.y ? "" : `${ui.y}px`],
-            [Pi[2], "0,0" === ei ? "" : "1"]
-          ]) "" === Ri ? ii.style.removeProperty(Ui) : ii.style.setProperty(Ui, Ri)
+    function KZ(ZZ, fZ) {
+      var QZ;
+      const aZ = `${fZ.x},${fZ.y}`;
+      if ((null !== (QZ = IZ.get(ZZ)) && void 0 !== QZ ? QZ : "0,0") !== aZ) {
+        IZ.set(ZZ, aZ);
+        for (const [QZ, sZ] of [
+            [CZ[0], 0 === fZ.x ? "" : `${fZ.x}px`],
+            [CZ[1], 0 === fZ.y ? "" : `${fZ.y}px`],
+            [CZ[2], "0,0" === aZ ? "" : "1"]
+          ]) "" === sZ ? ZZ.style.removeProperty(QZ) : ZZ.style.setProperty(QZ, sZ)
       }
     }
-    const Zi = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", "),
-      Xi = ".LeftCentre",
-      Qi = `${Xi} .CustomIcon`,
-      zi = ".ChatIconWrapper:not(.HudPreviewGhost), .QuickChatIconWrapper:not(.HudPreviewGhost)",
-      Yi = ".InGameHeaderAndChat",
-      di = `${Yi} > .Chat`;
+    const vZ = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", "),
+      uZ = ".LeftCentre",
+      qZ = `${uZ} .CustomIcon`,
+      zZ = ".ChatIconWrapper:not(.HudPreviewGhost), .QuickChatIconWrapper:not(.HudPreviewGhost)",
+      hZ = ".InGameHeaderAndChat",
+      oZ = `${hZ} > .Chat`;
 
-    function si(ii) {
+    function nZ(ZZ) {
       const {
-        classList: ui,
-        style: Ui
-      } = ii, ei = ui.contains("Resting") || ui.contains("AutorunHome");
-      return [ui.contains("Resting"), ei, Ui.display, Ui.width, ei ? Ui.transform : "" !== Ui.transform].join("|")
+        classList: fZ,
+        style: QZ
+      } = ZZ, aZ = fZ.contains("Resting") || fZ.contains("AutorunHome");
+      return [fZ.contains("Resting"), aZ, QZ.display, QZ.width, aZ ? QZ.transform : "" !== QZ.transform].join("|")
     }
 
-    function Oi(ii) {
-      var ui;
-      const Ui = ii.documentElement.classList,
-        Gi = ii.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        Si = null === Gi || void 0 === Gi ? void 0 : Gi.closest(".BottomMiddleElements"),
-        Pi = null !== Si && void 0 !== Si ? Si : ii.querySelector(".BottomMiddleElements"),
-        Xi = ii.defaultView,
-        Yi = (0, Wi.k)(ii.documentElement, "shop"),
-        di = (0, Ri.u)(Ui) && !Yi;
-      if (!Gi || !Si || !Xi || !Ui.contains("TouchHotbar") || Yi || !di && (!Ui.contains("TouchHotbarKeysAbove") || !0 !== (null === (ui = Xi.matchMedia) || void 0 === ui ? void 0 : ui.call(Xi, mi.g).matches)) || "hidden" === getComputedStyle(Gi).visibility) return void(Pi && Di(Pi, {
+    function JZ(ZZ) {
+      var fZ;
+      const QZ = ZZ.documentElement.classList,
+        rZ = ZZ.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        IZ = null === rZ || void 0 === rZ ? void 0 : rZ.closest(".BottomMiddleElements"),
+        CZ = null !== IZ && void 0 !== IZ ? IZ : ZZ.querySelector(".BottomMiddleElements"),
+        uZ = ZZ.defaultView,
+        hZ = (0, GZ.h)(ZZ.documentElement, "shop"),
+        oZ = (0, sZ.m)(QZ) && !hZ;
+      if (!rZ || !IZ || !uZ || !QZ.contains("TouchHotbar") || hZ || !oZ && (!QZ.contains("TouchHotbarKeysAbove") || !0 !== (null === (fZ = uZ.matchMedia) || void 0 === fZ ? void 0 : fZ.call(uZ, pZ.g).matches)) || "hidden" === getComputedStyle(rZ).visibility) return void(CZ && KZ(CZ, {
         x: 0,
         y: 0
       }));
-      if (Gi.closest(".InventoryOpen") || ii.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-      const si = function(ii, ui) {
-        const Ui = ii.querySelector(".JoystickZone .Joystick"),
-          Ri = null === Ui || void 0 === Ui ? void 0 : Ui.closest(".JoystickZone");
-        if (!Ui || !Ri) return null;
-        const Wi = Ui.classList.contains("Resting"),
-          mi = Wi && ii.documentElement.classList.contains(li.b),
-          Gi = function(ii) {
+      if (rZ.closest(".InventoryOpen") || ZZ.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const nZ = function(ZZ, fZ) {
+        const QZ = ZZ.querySelector(".JoystickZone .Joystick"),
+          sZ = null === QZ || void 0 === QZ ? void 0 : QZ.closest(".JoystickZone");
+        if (!QZ || !sZ) return null;
+        const GZ = QZ.classList.contains("Resting"),
+          pZ = GZ && ZZ.documentElement.classList.contains(yZ.d),
+          rZ = function(ZZ) {
             let {
-              resting: ui,
-              shown: Ui,
-              placed: ei
-            } = ii;
-            return ui ? Ui ? "drawn" : "none" : Ui ? ei ? "hold" : "drawn" : "placeholder"
+              resting: fZ,
+              shown: QZ,
+              placed: aZ
+            } = ZZ;
+            return fZ ? QZ ? "drawn" : "none" : QZ ? aZ ? "hold" : "drawn" : "placeholder"
           }({
-            resting: Wi || Ui.classList.contains("AutorunHome"),
-            shown: !mi && "none" !== ui.getComputedStyle(Ui).display,
-            placed: "" !== Ui.style.transform
+            resting: GZ || QZ.classList.contains("AutorunHome"),
+            shown: !pZ && "none" !== fZ.getComputedStyle(QZ).display,
+            placed: "" !== QZ.style.transform
           });
-        if ("hold" === Gi || "none" === Gi) return "hold" === Gi ? "hold" : null;
-        const Ii = Ri.getBoundingClientRect();
-        if (0 === Ii.width || 0 === Ii.height) return null;
-        const vi = "drawn" === Gi && (Wi || Ui.classList.contains("AutorunHome")) ? function(ii, ui) {
-          const Ui = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(ii.style.transform),
-            ei = parseFloat(ii.style.width);
-          if (!Ui || !(ei > 0)) return null;
-          const Ri = ui.left + Number(Ui[1]),
-            Wi = ui.top + Number(Ui[2]);
+        if ("hold" === rZ || "none" === rZ) return "hold" === rZ ? "hold" : null;
+        const NZ = sZ.getBoundingClientRect();
+        if (0 === NZ.width || 0 === NZ.height) return null;
+        const gZ = "drawn" === rZ && (GZ || QZ.classList.contains("AutorunHome")) ? function(ZZ, fZ) {
+          const QZ = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(ZZ.style.transform),
+            aZ = parseFloat(ZZ.style.width);
+          if (!QZ || !(aZ > 0)) return null;
+          const sZ = fZ.left + Number(QZ[1]),
+            GZ = fZ.top + Number(QZ[2]);
           return {
-            left: Ri,
-            top: Wi,
-            right: Ri + ei,
-            bottom: Wi + ei
+            left: sZ,
+            top: GZ,
+            right: sZ + aZ,
+            bottom: GZ + aZ
           }
-        }(Ui, Ii) : null;
-        if (vi) return vi;
-        if ("drawn" === Gi) {
-          var Si;
-          const ii = (null !== (Si = Ui.querySelector(".JoystickBase")) && void 0 !== Si ? Si : Ui).getBoundingClientRect();
-          return ii.width > 0 ? (0, ei.j)(ii) : null
+        }(QZ, NZ) : null;
+        if (gZ) return gZ;
+        if ("drawn" === rZ) {
+          var IZ;
+          const ZZ = (null !== (IZ = QZ.querySelector(".JoystickBase")) && void 0 !== IZ ? IZ : QZ).getBoundingClientRect();
+          return ZZ.width > 0 ? (0, aZ.h)(ZZ) : null
         }
-        const Pi = parseFloat(Ui.style.width);
-        if (!(Pi > 0)) return null;
-        const Di = Ii.left + .15 * ui.innerWidth,
-          Zi = Ii.top + .5 * ui.innerHeight;
+        const CZ = parseFloat(QZ.style.width);
+        if (!(CZ > 0)) return null;
+        const KZ = NZ.left + .15 * fZ.innerWidth,
+          vZ = NZ.top + .5 * fZ.innerHeight;
         return {
-          left: Di,
-          top: Zi,
-          right: Di + Pi,
-          bottom: Zi + Pi
+          left: KZ,
+          top: vZ,
+          right: KZ + CZ,
+          bottom: vZ + CZ
         }
-      }(ii, Xi);
-      if ("hold" === si) return;
-      Di(Si, {
+      }(ZZ, uZ);
+      if ("hold" === nZ) return;
+      KZ(IZ, {
         x: 0,
         y: 0
       });
-      const Oi = (0, Wi.b)(Gi);
-      if (0 === Oi.width) return;
-      const ti = {
-          left: Math.min(Oi.left, Oi.right - Ii),
-          top: Math.min(Oi.top, Oi.bottom - Ii),
-          right: Oi.right,
-          bottom: Oi.bottom
+      const JZ = (0, GZ.d)(rZ);
+      if (0 === JZ.width) return;
+      const cZ = {
+          left: Math.min(JZ.left, JZ.right - NZ),
+          top: Math.min(JZ.top, JZ.bottom - NZ),
+          right: JZ.right,
+          bottom: JZ.bottom
         },
-        Ti = ii.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
-        qi = Ti && "hidden" !== getComputedStyle(Ti).visibility ? (0, Wi.b)(Ti) : null,
-        gi = qi && qi.width > 0 && qi.height > 0 ? [{
-          left: qi.left,
-          top: Math.min(qi.top, qi.bottom - Ii),
-          right: Math.max(qi.right, qi.left + Ii),
-          bottom: qi.bottom
+        bZ = ZZ.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
+        AZ = bZ && "hidden" !== getComputedStyle(bZ).visibility ? (0, GZ.d)(bZ) : null,
+        WZ = AZ && AZ.width > 0 && AZ.height > 0 ? [{
+          left: AZ.left,
+          top: Math.min(AZ.top, AZ.bottom - NZ),
+          right: Math.max(AZ.right, AZ.left + NZ),
+          bottom: AZ.bottom
         }] : [],
-        ri = di ? (0, Ri.x)(Si) : [],
-        ki = (0, ei.v)([...ii.querySelectorAll(Zi), ...ri]),
-        ji = {
+        SZ = oZ ? (0, sZ.q)(IZ) : [],
+        LZ = (0, aZ.q)([...ZZ.querySelectorAll(vZ), ...SZ]),
+        eZ = {
           left: 0,
           top: 0,
-          right: Xi.innerWidth,
-          bottom: Xi.innerHeight
+          right: uZ.innerWidth,
+          bottom: uZ.innerHeight
         };
-      if (di) return void Di(Si, function(ii, ui, Ui, Wi) {
-        if (!ui || !(0, ei.o)(ii, (0, ei.A)(ui, Ri.c), 0)) return {
+      if (oZ) return void KZ(IZ, function(ZZ, fZ, QZ, GZ) {
+        if (!fZ || !(0, aZ.k)(ZZ, (0, aZ.u)(fZ, sZ.b), 0)) return {
           x: 0,
           y: 0
         };
-        const mi = (0, Ri.G)(Math.floor(ui.top - Ri.c - ii.bottom), Wi, (ui => ({
-          left: ii.left,
-          top: ii.top + ui,
-          right: ii.right,
-          bottom: ii.bottom + ui
-        })), (ui => Math.floor(ui - Ri.c - ii.bottom)));
-        return ii.top + mi >= Ui.top ? {
+        const pZ = (0, sZ.y)(Math.floor(fZ.top - sZ.b - ZZ.bottom), GZ, (fZ => ({
+          left: ZZ.left,
+          top: ZZ.top + fZ,
+          right: ZZ.right,
+          bottom: ZZ.bottom + fZ
+        })), (fZ => Math.floor(fZ - sZ.b - ZZ.bottom)));
+        return ZZ.top + pZ >= QZ.top ? {
           x: 0,
-          y: mi
+          y: pZ
         } : {
           x: 0,
           y: 0
         }
-      }(ti, si, ji, gi.concat(ki)));
-      var ni;
-      Di(Si, function(ii, ui, Ui, Ri, Wi) {
-        var mi, li, Gi;
-        const Ii = ui.map((ii => {
+      }(cZ, nZ, eZ, WZ.concat(LZ)));
+      var MZ;
+      KZ(IZ, function(ZZ, fZ, QZ, sZ, GZ) {
+        var pZ, yZ, rZ;
+        const NZ = fZ.map((ZZ => {
             let {
-              box: ui,
-              gap: Ui
-            } = ii;
-            return (0, ei.A)(ui, Ui)
+              box: fZ,
+              gap: QZ
+            } = ZZ;
+            return (0, aZ.u)(fZ, QZ)
           })),
-          vi = ui => ({
-            left: ii.left + ui.x,
-            top: ii.top + ui.y,
-            right: ii.right + ui.x,
-            bottom: ii.bottom + ui.y
+          gZ = fZ => ({
+            left: ZZ.left + fZ.x,
+            top: ZZ.top + fZ.y,
+            right: ZZ.right + fZ.x,
+            bottom: ZZ.bottom + fZ.y
           }),
-          Si = (ii, ui) => !ii.some((ii => (0, ei.o)(vi(ui), ii, 0)));
-        if (Si(Ii, {
+          IZ = (ZZ, fZ) => !ZZ.some((ZZ => (0, aZ.k)(gZ(fZ), ZZ, 0)));
+        if (IZ(NZ, {
             x: 0,
             y: 0
           })) return {
           x: 0,
           y: 0
         };
-        const Pi = Ii.flatMap((ui => [{
+        const CZ = NZ.flatMap((fZ => [{
             x: 0,
-            y: ui.top - ii.bottom
+            y: fZ.top - ZZ.bottom
           }, {
             x: 0,
-            y: ui.bottom - ii.top
+            y: fZ.bottom - ZZ.top
           }, {
-            x: ui.left - ii.right,
+            x: fZ.left - ZZ.right,
             y: 0
           }, {
-            x: ui.right - ii.left,
+            x: fZ.right - ZZ.left,
             y: 0
-          }])).sort(((ii, ui) => Math.abs(ii.x) + Math.abs(ii.y) - (Math.abs(ui.x) + Math.abs(ui.y)))),
-          Di = ii => {
-            const ui = vi(ii);
-            return ui.left >= Ui.left && ui.top >= Ui.top && ui.right <= Ui.right && ui.bottom <= Ui.bottom
+          }])).sort(((ZZ, fZ) => Math.abs(ZZ.x) + Math.abs(ZZ.y) - (Math.abs(fZ.x) + Math.abs(fZ.y)))),
+          KZ = ZZ => {
+            const fZ = gZ(ZZ);
+            return fZ.left >= QZ.left && fZ.top >= QZ.top && fZ.right <= QZ.right && fZ.bottom <= QZ.bottom
           },
-          Zi = null !== (mi = null !== (li = null !== (Gi = Pi.find((ii => Si(Ii, ii) && Di(ii) && Si(Ri, ii) && Si(Wi, ii)))) && void 0 !== Gi ? Gi : Pi.find((ii => Si(Ii, ii) && Di(ii) && Si(Ri, ii)))) && void 0 !== li ? li : Pi.find(Di)) && void 0 !== mi ? mi : Pi[0];
+          vZ = null !== (pZ = null !== (yZ = null !== (rZ = CZ.find((ZZ => IZ(NZ, ZZ) && KZ(ZZ) && IZ(sZ, ZZ) && IZ(GZ, ZZ)))) && void 0 !== rZ ? rZ : CZ.find((ZZ => IZ(NZ, ZZ) && KZ(ZZ) && IZ(sZ, ZZ)))) && void 0 !== yZ ? yZ : CZ.find(KZ)) && void 0 !== pZ ? pZ : CZ[0];
         return {
-          x: Math.round(Zi.x),
-          y: Math.round(Zi.y)
+          x: Math.round(vZ.x),
+          y: Math.round(vZ.y)
         }
-      }(ti, (si ? [(ni = si, {
-        box: ni,
-        gap: Ri.c
-      })] : []).concat((0, ei.v)(ii.querySelectorAll(Qi)).map(vi)), ji, gi, ki.concat((0, ei.v)(ii.querySelectorAll(zi)))))
+      }(cZ, (nZ ? [(MZ = nZ, {
+        box: MZ,
+        gap: sZ.b
+      })] : []).concat((0, aZ.q)(ZZ.querySelectorAll(qZ)).map(gZ)), eZ, WZ, LZ.concat((0, aZ.q)(ZZ.querySelectorAll(zZ)))))
     }
   },
-  7969: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Pi,
-      f: () => Di,
-      i: () => Zi,
-      j: () => di
+  8251: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => CZ,
+      f: () => KZ,
+      j: () => vZ,
+      l: () => oZ
     });
-    var ei = Ui(80),
-      Ri = Ui(22),
-      Wi = Ui(7214),
-      mi = Ui(1148),
-      li = Ui(1390),
-      Gi = Ui(1928),
-      Ii = Ui(4541),
-      vi = Ui(4604),
-      Si = Ui(4681);
-    const Pi = "--touch-hotbar-ends-spare";
+    var aZ = QZ(74),
+      sZ = QZ(20),
+      GZ = QZ(7369),
+      pZ = QZ(1167),
+      yZ = QZ(1415),
+      rZ = QZ(1900),
+      NZ = QZ(4579),
+      gZ = QZ(4645),
+      IZ = QZ(4719);
+    const CZ = "--touch-hotbar-ends-spare";
 
-    function Di(ii, ui) {
-      return parseFloat(getComputedStyle(ii.documentElement).getPropertyValue(ui))
+    function KZ(ZZ, fZ) {
+      return parseFloat(getComputedStyle(ZZ.documentElement).getPropertyValue(fZ))
     }
 
-    function Zi(ii) {
-      var ui, Ui;
-      if (Di(ii, Pi) >= 0) return "ends";
-      const ei = ii.defaultView;
-      return (!0 === (null === ei || void 0 === ei || null === (ui = ei.matchMedia) || void 0 === ui ? void 0 : ui.call(ei, li.e).matches) || !0 === (null === ei || void 0 === ei || null === (Ui = ei.matchMedia) || void 0 === Ui ? void 0 : Ui.call(ei, li.g).matches)) && !ii.documentElement.classList.contains(Si.j) && Di(ii, "--touch-hotbar-bag-only-spare") >= 0 ? "bagOnly" : "above"
+    function vZ(ZZ) {
+      var fZ, QZ;
+      if (KZ(ZZ, CZ) >= 0) return "ends";
+      const aZ = ZZ.defaultView;
+      return (!0 === (null === aZ || void 0 === aZ || null === (fZ = aZ.matchMedia) || void 0 === fZ ? void 0 : fZ.call(aZ, yZ.d).matches) || !0 === (null === aZ || void 0 === aZ || null === (QZ = aZ.matchMedia) || void 0 === QZ ? void 0 : QZ.call(aZ, yZ.g).matches)) && !ZZ.documentElement.classList.contains(IZ.k) && KZ(ZZ, "--touch-hotbar-bag-only-spare") >= 0 ? "bagOnly" : "above"
     }
-    const [, Xi, , Qi] = Si.J, zi = new WeakMap;
+    const [, uZ, , qZ] = IZ.O, zZ = new WeakMap;
 
-    function Yi(ii) {
-      var ui;
-      const Ui = Wi.d.isHeld(),
-        ei = (0, vi.w)(),
-        Gi = null !== (ui = zi.get(ei)) && void 0 !== ui ? ui : new Map,
-        Ii = function() {
+    function hZ(ZZ) {
+      var fZ;
+      const QZ = GZ.b.isHeld(),
+        aZ = (0, gZ.s)(),
+        rZ = null !== (fZ = zZ.get(aZ)) && void 0 !== fZ ? fZ : new Map,
+        NZ = function() {
           const {
-            left: ii,
-            right: ui
-          } = Ri.c.get("notchSize"), {
-            style: Ui,
-            classList: ei
+            left: ZZ,
+            right: fZ
+          } = sZ.e.get("notchSize"), {
+            style: QZ,
+            classList: aZ
           } = document.documentElement;
-          return [...(0, mi.g)(((ii, ui) => [ii, (0, li.i)(ii, ui), (0, li.s)(ii, ui)])), Ri.c.get("isTouchScreen"), Math.min(ii, ui), Math.max(ii, ui), Ui.getPropertyValue("--ui-size"), Ui.getPropertyValue(Qi), Ui.getPropertyValue(Xi), ei.contains(Si.j)].join("|")
+          return [...(0, pZ.f)(((ZZ, fZ) => [ZZ, (0, yZ.i)(ZZ, fZ), (0, yZ.p)(ZZ, fZ)])), sZ.e.get("isTouchScreen"), Math.min(ZZ, fZ), Math.max(ZZ, fZ), QZ.getPropertyValue("--ui-size"), QZ.getPropertyValue(qZ), QZ.getPropertyValue(uZ), aZ.contains(IZ.k)].join("|")
         }(),
-        Yi = Gi.get(Ii);
-      if (void 0 !== Yi && ("ends" !== Yi.place || Yi.join === ii)) return Yi.place;
-      const di = Zi(document);
-      return void 0 !== Yi ? (Yi.join = ii, Ui || "bagOnly" !== di || (Yi.place = di), Yi.place) : (Ui || Number.isNaN(Di(document, Pi)) || zi.set(ei, Gi.set(Ii, {
-        place: di,
-        join: ii
-      })), di)
+        hZ = rZ.get(NZ);
+      if (void 0 !== hZ && ("ends" !== hZ.place || hZ.join === ZZ)) return hZ.place;
+      const oZ = vZ(document);
+      return void 0 !== hZ ? (hZ.join = ZZ, QZ || "bagOnly" !== oZ || (hZ.place = oZ), hZ.place) : (QZ || Number.isNaN(KZ(document, CZ)) || zZ.set(aZ, rZ.set(NZ, {
+        place: oZ,
+        join: ZZ
+      })), oZ)
     }
 
-    function di() {
-      const ii = (0, mi.n)(((ii, ui) => `${ii}:${(0,li.i)(ii,ui)?"portrait":"landscape"}`)),
+    function oZ() {
+      const ZZ = (0, pZ.o)(((ZZ, fZ) => `${ZZ}:${(0,yZ.i)(ZZ,fZ)?"portrait":"landscape"}`)),
         {
-          left: ui,
-          right: Ui
-        } = (0, Ri.j)(["notchSize"]).notchSize,
-        vi = (0, Ii.j)(),
-        [Pi, Di] = (0, ei.useState)((() => Yi(vi))),
-        Zi = (0, ei.useCallback)((() => {
-          Wi.d.heldHudSize() || Di(Yi(vi))
-        }), [vi]);
-      return (0, ei.useLayoutEffect)(Zi, [Zi, ii, ui, Ui]), (0, Gi.h)(Si.f, Zi), (0, ei.useEffect)((() => Wi.d.onRelease(Zi)), [Zi]), Pi
+          left: fZ,
+          right: QZ
+        } = (0, sZ.p)(["notchSize"]).notchSize,
+        gZ = (0, NZ.k)(),
+        [CZ, KZ] = (0, aZ.useState)((() => hZ(gZ))),
+        vZ = (0, aZ.useCallback)((() => {
+          GZ.b.heldHudSize() || KZ(hZ(gZ))
+        }), [gZ]);
+      return (0, aZ.useLayoutEffect)(vZ, [vZ, ZZ, fZ, QZ]), (0, rZ.i)(IZ.f, vZ), (0, aZ.useEffect)((() => GZ.b.onRelease(vZ)), [vZ]), CZ
     }
   },
-  7932: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => Pi,
-      g: () => Si,
-      i: () => Xi
+  8197: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => CZ,
+      f: () => IZ,
+      i: () => uZ
     });
-    var ei = Ui(80),
-      Ri = Ui(31),
-      Wi = Ui(7925),
-      mi = Ui(4681),
-      li = Ui(7937),
-      Gi = Ui(7942),
-      Ii = Ui(6713);
+    var aZ = QZ(74),
+      sZ = QZ(23),
+      GZ = QZ(8191),
+      pZ = QZ(4719),
+      yZ = QZ(8204),
+      rZ = QZ(8208),
+      NZ = QZ(6829);
 
-    function vi(ii) {
-      const ui = ii.getBoundingClientRect();
-      return ui.width > 0 && ui.height > 0 ? (0, Wi.j)(ui) : null
+    function gZ(ZZ) {
+      const fZ = ZZ.getBoundingClientRect();
+      return fZ.width > 0 && fZ.height > 0 ? (0, GZ.h)(fZ) : null
     }
 
-    function Si(ii) {
-      if (ii.classList.contains("TouchInventoryKey") && ii.classList.contains("Hidden")) return null;
-      const ui = ii.ownerDocument.documentElement.classList,
-        Ui = ii.classList.contains("ShopKey") ? "HudHide-shop" : ii.classList.contains("BagKey") ? "HudHide-bag" : null;
-      return null !== Ui && (ui.contains(Ui) || ui.contains("HudHide-inventory")) ? null : vi(ii)
+    function IZ(ZZ) {
+      if (ZZ.classList.contains("TouchInventoryKey") && ZZ.classList.contains("Hidden")) return null;
+      const fZ = ZZ.ownerDocument.documentElement.classList,
+        QZ = ZZ.classList.contains("ShopKey") ? "HudHide-shop" : ZZ.classList.contains("BagKey") ? "HudHide-bag" : null;
+      return null !== QZ && (fZ.contains(QZ) || fZ.contains("HudHide-inventory")) ? null : gZ(ZZ)
     }
 
-    function Pi(ii) {
-      const ui = vi(ii),
-        Ui = ii.firstElementChild;
-      if (null === ui) return null;
+    function CZ(ZZ) {
+      const fZ = gZ(ZZ),
+        QZ = ZZ.firstElementChild;
+      if (null === fZ) return null;
       const {
-        x: ei,
-        y: Ri
-      } = (0, Wi.d)(ui), mi = Ui.offsetWidth / 2, li = Ui.offsetHeight / 2;
+        x: aZ,
+        y: sZ
+      } = (0, GZ.b)(fZ), pZ = QZ.offsetWidth / 2, yZ = QZ.offsetHeight / 2;
       return {
-        left: ei - mi,
-        top: Ri - li,
-        right: ei + mi,
-        bottom: Ri + li
+        left: aZ - pZ,
+        top: sZ - yZ,
+        right: aZ + pZ,
+        bottom: sZ + yZ
       }
     }
-    const Di = `.TouchInventoryKey, .TouchSprintKey, ${mi.d}`;
+    const KZ = `.TouchInventoryKey, .TouchSprintKey, ${pZ.d}`;
 
-    function Zi(ii, ui) {
-      const Ui = ui.map((ui => {
-        const Ui = ii.ownerDocument.createElement("div");
-        return Ui.className = `TouchSlotProbe TouchSlot${ui}`, {
-          slot: ui,
-          probe: Ui
+    function vZ(ZZ, fZ) {
+      const QZ = fZ.map((fZ => {
+        const QZ = ZZ.ownerDocument.createElement("div");
+        return QZ.className = `TouchSlotProbe TouchSlot${fZ}`, {
+          slot: fZ,
+          probe: QZ
         }
       }));
-      ii.append(...Ui.map((ii => {
+      ZZ.append(...QZ.map((ZZ => {
         let {
-          probe: ui
-        } = ii;
-        return ui
+          probe: fZ
+        } = ZZ;
+        return fZ
       })));
       try {
-        const ei = Ui.map((ii => {
+        const aZ = QZ.map((ZZ => {
           let {
-            slot: ui,
-            probe: Ui
-          } = ii;
+            slot: fZ,
+            probe: QZ
+          } = ZZ;
           return {
-            slot: ui,
-            face: vi(Ui)
+            slot: fZ,
+            face: gZ(QZ)
           }
         }));
-        if (ei.every((ii => {
+        if (aZ.every((ZZ => {
             let {
-              face: ui
-            } = ii;
-            return null === ui
+              face: fZ
+            } = ZZ;
+            return null === fZ
           }))) return null;
-        const Ri = [...ii.querySelectorAll(":scope > .TouchKeyHit")].filter((ii => ii.classList.contains("BoostKey") || !ui.some((ui => ii.classList.contains(`TouchSlot${ui}`))))).map(Pi),
-          mi = [...ii.ownerDocument.querySelectorAll(Di)].map(Si);
-        return function(ii, ui) {
-          const Ui = [...ui],
-            ei = [],
-            Ri = [];
+        const sZ = [...ZZ.querySelectorAll(":scope > .TouchKeyHit")].filter((ZZ => ZZ.classList.contains("BoostKey") || !fZ.some((fZ => ZZ.classList.contains(`TouchSlot${fZ}`))))).map(CZ),
+          pZ = [...ZZ.ownerDocument.querySelectorAll(KZ)].map(IZ);
+        return function(ZZ, fZ) {
+          const QZ = [...fZ],
+            aZ = [],
+            sZ = [];
           for (const {
-              face: li,
-              slot: Ii
+              face: yZ,
+              slot: NZ
             }
-            of ii) null !== li && (Ui.some((ii => (0, Wi.o)(li, ii, Gi.d))) ? Ri.push(Ii) : (ei.push(Ii), Ui.push(li)));
-          const mi = [...ei, ...Ri];
-          return ii.map((ii => {
+            of ZZ) null !== yZ && (QZ.some((ZZ => (0, GZ.k)(yZ, ZZ, rZ.e))) ? sZ.push(NZ) : (aZ.push(NZ), QZ.push(yZ)));
+          const pZ = [...aZ, ...sZ];
+          return ZZ.map((ZZ => {
             let {
-              slot: ui,
-              face: Ui
-            } = ii;
-            return null === Ui ? ui : mi.shift()
+              slot: fZ,
+              face: QZ
+            } = ZZ;
+            return null === QZ ? fZ : pZ.shift()
           }))
-        }(ei, [...Ri, ...mi].filter((ii => null !== ii)))
+        }(aZ, [...sZ, ...pZ].filter((ZZ => null !== ZZ)))
       } finally {
         for (const {
-            probe: ii
+            probe: ZZ
           }
-          of Ui) ii.remove()
+          of QZ) ZZ.remove()
       }
     }
 
-    function Xi(ii, ui) {
-      const [Ui, Wi] = (0, ei.useState)((() => (0, li.q)(ii)));
-      return (0, ei.useLayoutEffect)((() => {
-        var Ui;
-        const ei = ui.current;
-        if (!ei) return;
-        const Gi = (0, li.q)(ii),
-          vi = () => {
-            const ii = Zi(ei, Gi);
-            Wi((ui => {
-              const Ui = null !== ii && void 0 !== ii ? ii : ui.length === Gi.length ? ui : Gi;
-              return Ui.join() === ui.join() ? ui : Ui
+    function uZ(ZZ, fZ) {
+      const [QZ, GZ] = (0, aZ.useState)((() => (0, yZ.j)(ZZ)));
+      return (0, aZ.useLayoutEffect)((() => {
+        var QZ;
+        const aZ = fZ.current;
+        if (!aZ) return;
+        const rZ = (0, yZ.j)(ZZ),
+          gZ = () => {
+            const ZZ = vZ(aZ, rZ);
+            GZ((fZ => {
+              const QZ = null !== ZZ && void 0 !== ZZ ? ZZ : fZ.length === rZ.length ? fZ : rZ;
+              return QZ.join() === fZ.join() ? fZ : QZ
             }))
           };
-        vi(), window.addEventListener("resize", vi);
-        const Si = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(vi);
-        null === Si || void 0 === Si || Si.observe(null !== (Ui = ei.closest(".BottomRightElements")) && void 0 !== Ui ? Ui : ei);
-        const Pi = [(0, Ri.k)(mi.f, vi), (0, Ri.k)(Ii.d, vi), (0, Ri.k)(mi.s, vi)];
+        gZ(), window.addEventListener("resize", gZ);
+        const IZ = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(gZ);
+        null === IZ || void 0 === IZ || IZ.observe(null !== (QZ = aZ.closest(".BottomRightElements")) && void 0 !== QZ ? QZ : aZ);
+        const CZ = [(0, sZ.p)(pZ.f, gZ), (0, sZ.p)(NZ.c, gZ), (0, sZ.p)(pZ.w, gZ)];
         return () => {
-          window.removeEventListener("resize", vi), null === Si || void 0 === Si || Si.disconnect();
-          for (const ii of Pi) ii()
+          window.removeEventListener("resize", gZ), null === IZ || void 0 === IZ || IZ.disconnect();
+          for (const ZZ of CZ) ZZ()
         }
-      }), [ii, ui]), Ui.length === (0, li.q)(ii).length ? Ui : (0, li.q)(ii)
+      }), [ZZ, fZ]), QZ.length === (0, yZ.j)(ZZ).length ? QZ : (0, yZ.j)(ZZ)
     }
   },
-  7925: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      A: () => li,
-      E: () => vi,
-      H: () => Zi,
-      I: () => Si,
-      K: () => Qi,
-      O: () => Wi,
-      d: () => Ri,
-      g: () => Ii,
-      j: () => ei,
-      n: () => zi,
-      o: () => Xi,
-      q: () => Pi,
-      r: () => mi,
-      v: () => Gi,
-      y: () => Di
+  8191: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      D: () => qZ,
+      E: () => GZ,
+      b: () => sZ,
+      e: () => NZ,
+      h: () => aZ,
+      j: () => zZ,
+      k: () => uZ,
+      n: () => CZ,
+      o: () => pZ,
+      q: () => rZ,
+      s: () => KZ,
+      u: () => yZ,
+      w: () => gZ,
+      x: () => vZ,
+      z: () => IZ
     });
-    const ei = ii => ({
-      left: ii.left,
-      top: ii.top,
-      right: ii.right,
-      bottom: ii.bottom
+    const aZ = ZZ => ({
+      left: ZZ.left,
+      top: ZZ.top,
+      right: ZZ.right,
+      bottom: ZZ.bottom
     });
 
-    function Ri(ii) {
+    function sZ(ZZ) {
       return {
-        x: (ii.left + ii.right) / 2,
-        y: (ii.top + ii.bottom) / 2
+        x: (ZZ.left + ZZ.right) / 2,
+        y: (ZZ.top + ZZ.bottom) / 2
       }
     }
 
-    function Wi(ii) {
-      return 0 === ii.length ? null : ii.reduce(((ii, ui) => ({
-        left: Math.min(ii.left, ui.left),
-        top: Math.min(ii.top, ui.top),
-        right: Math.max(ii.right, ui.right),
-        bottom: Math.max(ii.bottom, ui.bottom)
+    function GZ(ZZ) {
+      return 0 === ZZ.length ? null : ZZ.reduce(((ZZ, fZ) => ({
+        left: Math.min(ZZ.left, fZ.left),
+        top: Math.min(ZZ.top, fZ.top),
+        right: Math.max(ZZ.right, fZ.right),
+        bottom: Math.max(ZZ.bottom, fZ.bottom)
       })))
     }
 
-    function mi(ii, ui) {
-      const Ui = Math.max(0, (ui - (ii.right - ii.left)) / 2),
-        ei = Math.max(0, (ui - (ii.bottom - ii.top)) / 2);
+    function pZ(ZZ, fZ) {
+      const QZ = Math.max(0, (fZ - (ZZ.right - ZZ.left)) / 2),
+        aZ = Math.max(0, (fZ - (ZZ.bottom - ZZ.top)) / 2);
       return {
-        left: ii.left - Ui,
-        top: ii.top - ei,
-        right: ii.right + Ui,
-        bottom: ii.bottom + ei
+        left: ZZ.left - QZ,
+        top: ZZ.top - aZ,
+        right: ZZ.right + QZ,
+        bottom: ZZ.bottom + aZ
       }
     }
 
-    function li(ii, ui) {
+    function yZ(ZZ, fZ) {
       return {
-        left: ii.left - ui,
-        top: ii.top - ui,
-        right: ii.right + ui,
-        bottom: ii.bottom + ui
+        left: ZZ.left - fZ,
+        top: ZZ.top - fZ,
+        right: ZZ.right + fZ,
+        bottom: ZZ.bottom + fZ
       }
     }
 
-    function Gi(ii) {
-      return Array.from(ii).flatMap((ii => {
-        const ui = ii.getBoundingClientRect();
-        return ui.width > 0 && ui.height > 0 ? [ei(ui)] : []
+    function rZ(ZZ) {
+      return Array.from(ZZ).flatMap((ZZ => {
+        const fZ = ZZ.getBoundingClientRect();
+        return fZ.width > 0 && fZ.height > 0 ? [aZ(fZ)] : []
       }))
     }
 
-    function Ii(ii, ui) {
-      return ui.x >= ii.left && ui.x <= ii.right && ui.y >= ii.top && ui.y <= ii.bottom
+    function NZ(ZZ, fZ) {
+      return fZ.x >= ZZ.left && fZ.x <= ZZ.right && fZ.y >= ZZ.top && fZ.y <= ZZ.bottom
     }
 
-    function vi(ii, ui, Ui) {
-      let ei = null,
-        Wi = 1 / 0;
+    function gZ(ZZ, fZ, QZ) {
+      let aZ = null,
+        GZ = 1 / 0;
       for (const {
-          id: Ri,
-          box: mi
+          id: sZ,
+          box: pZ
         }
-        of ui) {
-        const ui = (mi.right - mi.left) * (mi.bottom - mi.top);
-        Ii(mi, ii) && ui < Wi && (Wi = ui, ei = Ri)
+        of fZ) {
+        const fZ = (pZ.right - pZ.left) * (pZ.bottom - pZ.top);
+        NZ(pZ, ZZ) && fZ < GZ && (GZ = fZ, aZ = sZ)
       }
-      if (null !== ei) return ei;
-      let li = 1 / 0;
+      if (null !== aZ) return aZ;
+      let yZ = 1 / 0;
       for (const {
-          id: Gi,
-          box: vi
+          id: rZ,
+          box: gZ
         }
-        of ui) {
-        if (!Ii(mi(vi, Ui), ii)) continue;
-        const ui = Ri(vi),
-          Wi = Math.hypot(ii.x - ui.x, ii.y - ui.y);
-        Wi < li && (li = Wi, ei = Gi)
+        of fZ) {
+        if (!NZ(pZ(gZ, QZ), ZZ)) continue;
+        const fZ = sZ(gZ),
+          GZ = Math.hypot(ZZ.x - fZ.x, ZZ.y - fZ.y);
+        GZ < yZ && (yZ = GZ, aZ = rZ)
       }
-      return ei
+      return aZ
     }
 
-    function Si(ii, ui, Ui) {
+    function IZ(ZZ, fZ, QZ) {
       return {
-        left: Ui.left,
-        top: Ui.top,
-        right: ii - Ui.right,
-        bottom: ui - Ui.bottom
+        left: QZ.left,
+        top: QZ.top,
+        right: ZZ - QZ.right,
+        bottom: fZ - QZ.bottom
       }
     }
 
-    function Pi(ii, ui, Ui, ei) {
-      const Ri = (ii, ui, Ui) => Math.max(Math.min(ui, 0), Math.min(Math.max(Ui, 0), ii));
+    function CZ(ZZ, fZ, QZ, aZ) {
+      const sZ = (ZZ, fZ, QZ) => Math.max(Math.min(fZ, 0), Math.min(Math.max(QZ, 0), ZZ));
       return {
-        x: Ri(ui, ei.left - ii.left, ei.right - ii.right),
-        y: Ri(Ui, ei.top - ii.top, ei.bottom - ii.bottom)
+        x: sZ(fZ, aZ.left - ZZ.left, aZ.right - ZZ.right),
+        y: sZ(QZ, aZ.top - ZZ.top, aZ.bottom - ZZ.bottom)
       }
     }
 
-    function Di(ii, ui, Ui, ei, Ri) {
-      const Wi = ii.dx * ei + ui,
-        mi = ii.dy * Ri + Ui,
-        li = ii => Math.max(-1, Math.min(1, ii));
+    function KZ(ZZ, fZ, QZ, aZ, sZ) {
+      const GZ = ZZ.dx * aZ + fZ,
+        pZ = ZZ.dy * sZ + QZ,
+        yZ = ZZ => Math.max(-1, Math.min(1, ZZ));
       return {
-        dx: li(Wi / ei),
-        dy: li(mi / Ri)
+        dx: yZ(GZ / aZ),
+        dy: yZ(pZ / sZ)
       }
     }
 
-    function Zi(ii, ui, Ui, ei) {
-      return ui <= 0 || Ui <= 0 ? 1 : Math.max(.05, Math.min(1, ii / ui, ei / Ui))
+    function vZ(ZZ, fZ, QZ, aZ) {
+      return fZ <= 0 || QZ <= 0 ? 1 : Math.max(.05, Math.min(1, ZZ / fZ, aZ / QZ))
     }
 
-    function Xi(ii, ui, Ui) {
-      return Math.min(ii.right, ui.right) - Math.max(ii.left, ui.left) > Ui && Math.min(ii.bottom, ui.bottom) - Math.max(ii.top, ui.top) > Ui
+    function uZ(ZZ, fZ, QZ) {
+      return Math.min(ZZ.right, fZ.right) - Math.max(ZZ.left, fZ.left) > QZ && Math.min(ZZ.bottom, fZ.bottom) - Math.max(ZZ.top, fZ.top) > QZ
     }
 
-    function Qi(ii, ui) {
-      const Ui = (ii, ui, Ui, ei) => ui - ii > ei - Ui ? Ui - ii > ui - ei ? ei - ui : Ui - ii : ii < Ui ? Ui - ii : ui > ei ? ei - ui : 0;
+    function qZ(ZZ, fZ) {
+      const QZ = (ZZ, fZ, QZ, aZ) => fZ - ZZ > aZ - QZ ? QZ - ZZ > fZ - aZ ? aZ - fZ : QZ - ZZ : ZZ < QZ ? QZ - ZZ : fZ > aZ ? aZ - fZ : 0;
       return {
-        x: Ui(ii.left, ii.right, ui.left, ui.right),
-        y: Ui(ii.top, ii.bottom, ui.top, ui.bottom)
+        x: QZ(ZZ.left, ZZ.right, fZ.left, fZ.right),
+        y: QZ(ZZ.top, ZZ.bottom, fZ.top, fZ.bottom)
       }
     }
 
-    function zi(ii, ui, Ui) {
-      return Xi(ii, {
+    function zZ(ZZ, fZ, QZ) {
+      return uZ(ZZ, {
         left: 0,
         top: 0,
-        right: ui,
-        bottom: Ui
+        right: fZ,
+        bottom: QZ
       }, 0)
     }
   },
-  7947: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      B: () => zi,
-      C: () => Qi,
-      F: () => Xi,
-      b: () => Si,
-      d: () => ri,
-      f: () => gi,
-      i: () => Pi,
-      l: () => Yi,
-      m: () => Zi,
-      q: () => qi,
-      s: () => ji,
-      w: () => ki,
-      z: () => Di
+  8217: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      B: () => qZ,
+      F: () => uZ,
+      e: () => IZ,
+      i: () => SZ,
+      m: () => WZ,
+      n: () => CZ,
+      r: () => hZ,
+      t: () => vZ,
+      v: () => AZ,
+      w: () => eZ,
+      x: () => LZ,
+      y: () => KZ,
+      z: () => zZ
     });
-    var ei = Ui(7925),
-      Ri = Ui(4604);
-    const Wi = {
+    var aZ = QZ(8191),
+      sZ = QZ(4645);
+    const GZ = {
         sprint: "joystick",
         quickChat: "chat",
         jump: "cluster",
@@ -1209,111 +1209,111 @@ export const modules = {
         inventory: "hotbar",
         shop: "inventory",
         bag: "inventory",
-        ...Object.fromEntries(Ri.P.map((ii => [ii, "menu"])))
+        ...Object.fromEntries(sZ.L.map((ZZ => [ZZ, "menu"])))
       },
-      mi = {
-        ...Wi,
-        ...Object.fromEntries(Ri.bb.map((ii => [ii, "menuRow"])))
+      pZ = {
+        ...GZ,
+        ...Object.fromEntries(sZ.Z.map((ZZ => [ZZ, "menuRow"])))
       },
-      li = ["menuRow", "menuChat", "social"],
-      Gi = Ri.J.filter((ii => !li.includes(ii))),
-      Ii = Gi.filter((ii => !(0, Ri.Z)(ii, !0) && "chat" !== ii && "quickChat" !== ii)).flatMap((ii => "menu" === ii ? ["menuRow", ...Ri.bb] : [ii])),
-      vi = function(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const Ui = ui ? mi : Wi;
-        return (ui ? Ii : Gi).filter((ui => Ui[ui] === ii))
+      yZ = ["menuRow", "menuChat", "social"],
+      rZ = sZ.E.filter((ZZ => !yZ.includes(ZZ))),
+      NZ = rZ.filter((ZZ => !(0, sZ.S)(ZZ, !0) && "chat" !== ZZ && "quickChat" !== ZZ)).flatMap((ZZ => "menu" === ZZ ? ["menuRow", ...sZ.Z] : [ZZ])),
+      gZ = function(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const QZ = fZ ? pZ : GZ;
+        return (fZ ? NZ : rZ).filter((fZ => QZ[fZ] === ZZ))
       },
-      Si = new Set(vi("cluster")),
-      Pi = new Set(vi("inventory")),
-      Di = ii => "inventory" === ii || Pi.has(ii),
-      Zi = function(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const Ui = (ui ? mi : Wi)[ii];
-        return void 0 === Ui ? [] : [Ui, ...Zi(Ui, ui)]
+      IZ = new Set(gZ("cluster")),
+      CZ = new Set(gZ("inventory")),
+      KZ = ZZ => "inventory" === ZZ || CZ.has(ZZ),
+      vZ = function(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const QZ = (fZ ? pZ : GZ)[ZZ];
+        return void 0 === QZ ? [] : [QZ, ...vZ(QZ, fZ)]
       },
-      Xi = function(ii) {
-        return [ii, ...Zi(ii, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])]
+      uZ = function(ZZ) {
+        return [ZZ, ...vZ(ZZ, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])]
       },
-      Qi = (ii, ui, Ui) => "bag" === ii && ui ? Ui("inventory") ? ["inventory"] : Ui("shop") ? [ii, "shop"] : [ii] : [ii],
-      zi = (ii, ui, Ui, Ri) => {
-        const Wi = ii => {
-          const Wi = ui[ii],
+      qZ = (ZZ, fZ, QZ) => "bag" === ZZ && fZ ? QZ("inventory") ? ["inventory"] : QZ("shop") ? [ZZ, "shop"] : [ZZ] : [ZZ],
+      zZ = (ZZ, fZ, QZ, sZ) => {
+        const GZ = ZZ => {
+          const GZ = fZ[ZZ],
             {
-              x: mi,
-              y: li
-            } = Wi && Ri(ii) ? (0, ei.K)(Wi, Ui) : {
+              x: pZ,
+              y: yZ
+            } = GZ && sZ(ZZ) ? (0, aZ.D)(GZ, QZ) : {
               x: 0,
               y: 0
             };
-          return Wi && {
-            left: Wi.left + mi,
-            top: Wi.top + li,
-            right: Wi.right + mi,
-            bottom: Wi.bottom + li
+          return GZ && {
+            left: GZ.left + pZ,
+            top: GZ.top + yZ,
+            right: GZ.right + pZ,
+            bottom: GZ.bottom + yZ
           }
         };
-        return ii.flatMap((ii => {
-          const mi = ui[ii];
-          if ("inventory" !== ii || !mi || mi.right - mi.left <= Ui.right - Ui.left && mi.bottom - mi.top <= Ui.bottom - Ui.top) return [ii];
-          const [li, Gi] = [Wi("shop"), Wi("bag")];
-          return li && Gi && !(0, ei.o)(li, Gi, 0) ? ["shop", "bag"].filter(Ri) : [ii]
+        return ZZ.flatMap((ZZ => {
+          const pZ = fZ[ZZ];
+          if ("inventory" !== ZZ || !pZ || pZ.right - pZ.left <= QZ.right - QZ.left && pZ.bottom - pZ.top <= QZ.bottom - QZ.top) return [ZZ];
+          const [yZ, rZ] = [GZ("shop"), GZ("bag")];
+          return yZ && rZ && !(0, aZ.k)(yZ, rZ, 0) ? ["shop", "bag"].filter(sZ) : [ZZ]
         }))
       },
-      Yi = new Map([
-        ["cluster", Si],
-        ["inventory", Pi]
+      hZ = new Map([
+        ["cluster", IZ],
+        ["inventory", CZ]
       ]),
-      di = function(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      oZ = function(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
         return {
-          id: ii,
-          label: `hudLayout:${ii}`,
-          ...Ri.G[ii],
-          parent: (ui ? mi : Wi)[ii]
+          id: ZZ,
+          label: `hudLayout:${ZZ}`,
+          ...sZ.C[ZZ],
+          parent: (fZ ? pZ : GZ)[ZZ]
         }
       },
-      si = ["cluster"],
-      Oi = ii => {
-        const ui = ii ? mi : Wi,
-          Ui = ui => [ui, ...vi(ui, ii).flatMap(Ui)],
-          ei = [...si, ...(ii ? Ii : Gi).filter((ii => !si.includes(ii) && !ui[ii]))];
-        return ei.flatMap(Ui).map((ui => di(ui, ii)))
+      nZ = ["cluster"],
+      JZ = ZZ => {
+        const fZ = ZZ ? pZ : GZ,
+          QZ = fZ => [fZ, ...gZ(fZ, ZZ).flatMap(QZ)],
+          aZ = [...nZ, ...(ZZ ? NZ : rZ).filter((ZZ => !nZ.includes(ZZ) && !fZ[ZZ]))];
+        return aZ.flatMap(QZ).map((fZ => oZ(fZ, ZZ)))
       },
-      ti = Oi(!1),
-      Ti = Oi(!0),
-      qi = ii => ii ? Ti : ti,
-      gi = Object.fromEntries(Ri.J.map((ii => [ii, di(ii)]))),
-      ri = "data-hud-el";
+      cZ = JZ(!1),
+      bZ = JZ(!0),
+      AZ = ZZ => ZZ ? bZ : cZ,
+      WZ = Object.fromEntries(sZ.E.map((ZZ => [ZZ, oZ(ZZ)]))),
+      SZ = "data-hud-el";
 
-    function ki(ii, ui, Ui, ei) {
-      const Ri = Ui(function(ii, ui) {
-          return "attack" !== ii || ui ? gi[ii].label : "hudLayout:attackContext"
-        }(ii, ui)),
-        Wi = ei[ii];
-      return Wi ? Ui("hudLayout:slotWithKey", {
-        slot: Ri,
-        key: Wi
-      }) : Ri
+    function LZ(ZZ, fZ, QZ, aZ) {
+      const sZ = QZ(function(ZZ, fZ) {
+          return "attack" !== ZZ || fZ ? WZ[ZZ].label : "hudLayout:attackContext"
+        }(ZZ, fZ)),
+        GZ = aZ[ZZ];
+      return GZ ? QZ("hudLayout:slotWithKey", {
+        slot: sZ,
+        key: GZ
+      }) : sZ
     }
 
-    function ji(ii, ui, Ui, ei) {
-      return ii.map((ii => ki(ii, ui, Ui, ei))).join(", ")
+    function eZ(ZZ, fZ, QZ, aZ) {
+      return ZZ.map((ZZ => LZ(ZZ, fZ, QZ, aZ))).join(", ")
     }
   },
-  7937: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      C: () => li,
-      e: () => mi,
-      i: () => Ri,
-      m: () => ei,
-      q: () => Wi,
-      r: () => Si,
-      u: () => Gi,
-      v: () => vi,
-      y: () => Ii
+  8204: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => pZ,
+      f: () => sZ,
+      i: () => aZ,
+      j: () => GZ,
+      k: () => IZ,
+      l: () => rZ,
+      m: () => gZ,
+      p: () => NZ,
+      t: () => yZ
     });
-    const ei = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
-      Ri = {
+    const aZ = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
+      sZ = {
         J: "jump",
         C: "crouch",
         A: "attack",
@@ -1325,10 +1325,10 @@ export const modules = {
         D: "drop"
       };
 
-    function Wi(ii) {
-      return ii ? ["X"] : ["P", "X"]
+    function GZ(ZZ) {
+      return ZZ ? ["X"] : ["P", "X"]
     }
-    const mi = Object.freeze({
+    const pZ = Object.freeze({
       faces: null,
       names: Object.freeze({}),
       shop: !0,
@@ -1337,116 +1337,116 @@ export const modules = {
       items: null
     });
 
-    function li(ii) {
-      const ui = ii.querySelector(".InGameUi .TouchComponentsButtons");
-      if (!ui) return mi;
-      const Ui = {},
-        Ri = {};
-      for (const mi of ei) {
-        const ii = ui.querySelector(`.TouchSlot${mi} > .TouchKey`);
-        if (ii) {
-          var Wi, li;
-          Ui[mi] = ii.cloneNode(!0);
-          const ui = (null !== (Wi = null === (li = ii.querySelector(".TouchKeyLabel")) || void 0 === li ? void 0 : li.textContent) && void 0 !== Wi ? Wi : "").split(/\s+/).filter((ii => !/[\d\xd7]/.test(ii))).join(" ");
-          ui && (Ri[mi] = ui)
+    function yZ(ZZ) {
+      const fZ = ZZ.querySelector(".InGameUi .TouchComponentsButtons");
+      if (!fZ) return pZ;
+      const QZ = {},
+        sZ = {};
+      for (const pZ of aZ) {
+        const ZZ = fZ.querySelector(`.TouchSlot${pZ} > .TouchKey`);
+        if (ZZ) {
+          var GZ, yZ;
+          QZ[pZ] = ZZ.cloneNode(!0);
+          const fZ = (null !== (GZ = null === (yZ = ZZ.querySelector(".TouchKeyLabel")) || void 0 === yZ ? void 0 : yZ.textContent) && void 0 !== GZ ? GZ : "").split(/\s+/).filter((ZZ => !/[\d\xd7]/.test(ZZ))).join(" ");
+          fZ && (sZ[pZ] = fZ)
         }
       }
-      const Gi = ui => {
-          const Ui = ii.querySelector(`.InGameUi ${ui}`);
-          return null !== Ui && !Ui.classList.contains("Hidden")
+      const rZ = fZ => {
+          const QZ = ZZ.querySelector(`.InGameUi ${fZ}`);
+          return null !== QZ && !QZ.classList.contains("Hidden")
         },
-        Ii = [...ii.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((ii => ii.cloneNode(!0)));
+        NZ = [...ZZ.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((ZZ => ZZ.cloneNode(!0)));
       return {
-        faces: Object.keys(Ui).length > 0 ? Ui : null,
-        names: Ri,
-        shop: Gi(".TouchInventoryKey.ShopKey"),
-        bag: Gi(".TouchInventoryKey.BagKey"),
-        sprint: Gi(".TouchSprintHit"),
-        items: Ii.length > 0 ? Ii : null
+        faces: Object.keys(QZ).length > 0 ? QZ : null,
+        names: sZ,
+        shop: rZ(".TouchInventoryKey.ShopKey"),
+        bag: rZ(".TouchInventoryKey.BagKey"),
+        sprint: rZ(".TouchSprintHit"),
+        items: NZ.length > 0 ? NZ : null
       }
     }
 
-    function Gi(ii, ui) {
+    function rZ(ZZ, fZ) {
       const {
-        faces: Ui
-      } = ii;
-      return null === Ui || ei.some((ii => Ri[ii] === ui && void 0 !== Ui[ii]))
+        faces: QZ
+      } = ZZ;
+      return null === QZ || aZ.some((ZZ => sZ[ZZ] === fZ && void 0 !== QZ[ZZ]))
     }
 
-    function Ii(ii, ui) {
-      const Ui = {};
-      for (const ei of [...Wi(ui), "G"]) {
-        const ui = ii.names[ei];
-        ui && (Ui[Ri[ei]] = ui)
+    function NZ(ZZ, fZ) {
+      const QZ = {};
+      for (const aZ of [...GZ(fZ), "G"]) {
+        const fZ = ZZ.names[aZ];
+        fZ && (QZ[sZ[aZ]] = fZ)
       }
-      return Ui
+      return QZ
     }
 
-    function vi(ii, ui) {
+    function gZ(ZZ, fZ) {
       const {
-        faces: Ui
-      } = ii;
-      if (null === Ui) return [];
-      const ei = new Set(Object.keys(Ui).map((ii => Ri[ii])));
-      return Wi(ui).filter((ii => !ei.has(Ri[ii])))
+        faces: QZ
+      } = ZZ;
+      if (null === QZ) return [];
+      const aZ = new Set(Object.keys(QZ).map((ZZ => sZ[ZZ])));
+      return GZ(fZ).filter((ZZ => !aZ.has(sZ[ZZ])))
     }
 
-    function Si(ii, ui) {
-      ii.replaceChildren(...[...ui.childNodes].map((ii => ii.cloneNode(!0))))
+    function IZ(ZZ, fZ) {
+      ZZ.replaceChildren(...[...fZ.childNodes].map((ZZ => ZZ.cloneNode(!0))))
     }
   },
-  7942: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => li,
-      h: () => vi
+  8208: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => yZ,
+      h: () => gZ
     });
-    var ei = Ui(7925),
-      Ri = Ui(7947),
-      Wi = Ui(4604),
-      mi = Ui(4670);
-    const li = 2,
-      Gi = new Set(["effects"]),
-      Ii = (ii, ui, Ui, ei) => {
-        const li = (0, Ri.m)(ui, ei).includes(ii) ? ii : (0, Ri.m)(ii, ei).includes(ui) ? ui : null;
-        if (null === li || "joystick" === li || "chat" === li) return !1;
-        const Gi = li === ii ? ui : ii;
-        if ((0, Wi.$)(li)) return (0, mi.q)(Gi, Ui.hudElements[Gi], ei);
-        if ("hotbar" !== li || !(0, Ri.z)(Gi)) return !0;
-        if ((0, Wi.X)(Ui.hudElements[Gi]) || (0, Wi.X)(Ui.hudElements.inventory)) return !1;
-        return !(Ui.hudLocked.includes(Gi) || Ui.hudLocked.includes("inventory")) || (0, Wi.T)(Ui.hudElements.hotbar)
+    var aZ = QZ(8191),
+      sZ = QZ(8217),
+      GZ = QZ(4645),
+      pZ = QZ(4707);
+    const yZ = 2,
+      rZ = new Set(["effects"]),
+      NZ = (ZZ, fZ, QZ, aZ) => {
+        const yZ = (0, sZ.t)(fZ, aZ).includes(ZZ) ? ZZ : (0, sZ.t)(ZZ, aZ).includes(fZ) ? fZ : null;
+        if (null === yZ || "joystick" === yZ || "chat" === yZ) return !1;
+        const rZ = yZ === ZZ ? fZ : ZZ;
+        if ((0, GZ.V)(yZ)) return (0, pZ.t)(rZ, QZ.hudElements[rZ], aZ);
+        if ("hotbar" !== yZ || !(0, sZ.y)(rZ)) return !0;
+        if ((0, GZ.O)(QZ.hudElements[rZ]) || (0, GZ.O)(QZ.hudElements.inventory)) return !1;
+        return !(QZ.hudLocked.includes(rZ) || QZ.hudLocked.includes("inventory")) || (0, GZ.N)(QZ.hudElements.hotbar)
       };
 
-    function vi(ii, ui, Ui) {
-      let mi = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const vi = ii => (0, Ri.F)(ii, mi).some((ii => (0, Wi.E)(Ui.hudElements, ii)));
-      if (vi(ii) || Gi.has(ii)) return [];
-      const Si = ii => {
-          var ui, ei;
-          return "shop" === ii && 1 !== (null !== (ui = null === (ei = Ui.hudElements.bag) || void 0 === ei ? void 0 : ei[2]) && void 0 !== ui ? ui : 1) || (0, Ri.F)(ii, mi).some((ii => void 0 !== Ui.hudElements[ii]))
+    function gZ(ZZ, fZ, QZ) {
+      let pZ = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const gZ = ZZ => (0, sZ.F)(ZZ, pZ).some((ZZ => (0, GZ.y)(QZ.hudElements, ZZ)));
+      if (gZ(ZZ) || rZ.has(ZZ)) return [];
+      const IZ = ZZ => {
+          var fZ, aZ;
+          return "shop" === ZZ && 1 !== (null !== (fZ = null === (aZ = QZ.hudElements.bag) || void 0 === aZ ? void 0 : aZ[2]) && void 0 !== fZ ? fZ : 1) || (0, sZ.F)(ZZ, pZ).some((ZZ => void 0 !== QZ.hudElements[ZZ]))
         },
-        Pi = Ri.l.get(ii),
-        Di = ui.filter((ui => {
+        CZ = sZ.r.get(ZZ),
+        KZ = fZ.filter((fZ => {
           let {
-            id: Ui
-          } = ui;
-          return Pi ? Pi.has(Ui) && !vi(Ui) : Ui === ii
+            id: QZ
+          } = fZ;
+          return CZ ? CZ.has(QZ) && !gZ(QZ) : QZ === ZZ
         })),
-        Zi = new Set;
-      for (const Ri of ui) Ri.id === ii || null !== Pi && void 0 !== Pi && Pi.has(Ri.id) || Zi.has(Ri.id) || vi(Ri.id) || Gi.has(Ri.id) || Di.some((ii => {
+        vZ = new Set;
+      for (const sZ of fZ) sZ.id === ZZ || null !== CZ && void 0 !== CZ && CZ.has(sZ.id) || vZ.has(sZ.id) || gZ(sZ.id) || rZ.has(sZ.id) || KZ.some((ZZ => {
         let {
-          id: ui,
-          box: Wi
-        } = ii;
-        return !Ii(ui, Ri.id, Ui, mi) && (Si(ui) || Si(Ri.id)) && (0, ei.o)(Wi, Ri.box, li)
-      })) && Zi.add(Ri.id);
-      return [...Zi]
+          id: fZ,
+          box: GZ
+        } = ZZ;
+        return !NZ(fZ, sZ.id, QZ, pZ) && (IZ(fZ) || IZ(sZ.id)) && (0, aZ.k)(GZ, sZ.box, yZ)
+      })) && vZ.add(sZ.id);
+      return [...vZ]
     }
   },
-  7894: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => ei
+  8147: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => aZ
     });
-    const ei = {
+    const aZ = {
       minTarget: 44,
       minFrequent: 60,
       minGap: 8,
@@ -1456,4 +1456,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

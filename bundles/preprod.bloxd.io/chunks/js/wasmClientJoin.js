@@ -1,31 +1,31 @@
 export const id = 82;
 export const ids = [82];
 export const modules = {
-  43952: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Ri,
-      d: () => vi
+  44488: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => sZ,
+      h: () => gZ
     });
-    const ei = new TextDecoder;
+    const aZ = new TextDecoder;
 
-    function Ri(ii) {
-      const ui = new Wi(ii),
-        Ui = ui.value();
-      if (ui.at !== ii.length) throw new Error(`msgpack: ${ii.length-ui.at} bytes after the value`);
-      return Ui
+    function sZ(ZZ) {
+      const fZ = new GZ(ZZ),
+        QZ = fZ.value();
+      if (fZ.at !== ZZ.length) throw new Error(`msgpack: ${ZZ.length-fZ.at} bytes after the value`);
+      return QZ
     }
-    class Wi {
-      constructor(ii) {
-        this.bytes = ii, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(ii.buffer, ii.byteOffset, ii.byteLength)
+    class GZ {
+      constructor(ZZ) {
+        this.bytes = ZZ, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(ZZ.buffer, ZZ.byteOffset, ZZ.byteLength)
       }
       value() {
-        const ii = this.u8();
-        if (ii <= 127) return ii;
-        if (ii >= 224) return ii - 256;
-        if (ii >= 128 && ii <= 143) return this.map(15 & ii);
-        if (ii >= 144 && ii <= 159) return this.array(15 & ii);
-        if (ii >= 160 && ii <= 191) return this.str(31 & ii);
-        switch (ii) {
+        const ZZ = this.u8();
+        if (ZZ <= 127) return ZZ;
+        if (ZZ >= 224) return ZZ - 256;
+        if (ZZ >= 128 && ZZ <= 143) return this.map(15 & ZZ);
+        if (ZZ >= 144 && ZZ <= 159) return this.array(15 & ZZ);
+        if (ZZ >= 160 && ZZ <= 191) return this.str(31 & ZZ);
+        switch (ZZ) {
           case 192:
             return null;
           case 194:
@@ -89,13 +89,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${ii.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${ZZ.toString(16)} at ${this.at-1}`)
         }
       }
-      take(ii) {
-        const ui = this.at;
-        if (ui + ii > this.bytes.length) throw new Error(`msgpack: ${ii} bytes past the end at ${ui}`);
-        return this.at = ui + ii, ui
+      take(ZZ) {
+        const fZ = this.at;
+        if (fZ + ZZ > this.bytes.length) throw new Error(`msgpack: ${ZZ} bytes past the end at ${fZ}`);
+        return this.at = fZ + ZZ, fZ
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -106,323 +106,323 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(ii) {
-        const ui = this.take(8);
-        return ii ? this.view.getBigInt64(ui, !1) : this.view.getBigUint64(ui, !1)
+      int64(ZZ) {
+        const fZ = this.take(8);
+        return ZZ ? this.view.getBigInt64(fZ, !1) : this.view.getBigUint64(fZ, !1)
       }
-      str(ii) {
-        const ui = this.take(ii),
-          Ui = this.bytes;
-        if (ii < 16) {
-          let Ri = "";
-          for (let Wi = ui; Wi < ui + ii; Wi++) {
-            const mi = Ui[Wi];
-            if (mi >= 128) return ei.decode(Ui.subarray(ui, ui + ii));
-            Ri += String.fromCharCode(mi)
+      str(ZZ) {
+        const fZ = this.take(ZZ),
+          QZ = this.bytes;
+        if (ZZ < 16) {
+          let sZ = "";
+          for (let GZ = fZ; GZ < fZ + ZZ; GZ++) {
+            const pZ = QZ[GZ];
+            if (pZ >= 128) return aZ.decode(QZ.subarray(fZ, fZ + ZZ));
+            sZ += String.fromCharCode(pZ)
           }
-          return Ri
+          return sZ
         }
-        return ei.decode(Ui.subarray(ui, ui + ii))
+        return aZ.decode(QZ.subarray(fZ, fZ + ZZ))
       }
-      bin(ii) {
-        const ui = this.take(ii);
-        return this.bytes.subarray(ui, ui + ii)
+      bin(ZZ) {
+        const fZ = this.take(ZZ);
+        return this.bytes.subarray(fZ, fZ + ZZ)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(ii) {
+      array(ZZ) {
         this.enter();
-        const ui = [];
-        for (let Ui = 0; Ui < ii; Ui++) ui.push(this.value());
-        return this.depth--, ui
+        const fZ = [];
+        for (let QZ = 0; QZ < ZZ; QZ++) fZ.push(this.value());
+        return this.depth--, fZ
       }
-      map(ii) {
+      map(ZZ) {
         this.enter();
-        const ui = {};
-        for (let Ui = 0; Ui < ii; Ui++) {
-          const ii = this.value(),
-            Ui = this.value();
-          ui["__proto__" === ii ? "__proto_" : String(ii)] = Ui
+        const fZ = {};
+        for (let QZ = 0; QZ < ZZ; QZ++) {
+          const ZZ = this.value(),
+            QZ = this.value();
+          fZ["__proto__" === ZZ ? "__proto_" : String(ZZ)] = QZ
         }
-        return this.depth--, ui
+        return this.depth--, fZ
       }
-      ext(ii) {
-        const ui = this.view.getInt8(this.take(1)),
-          Ui = this.take(ii);
-        if (0 !== ui) {
-          if (-1 === ui) {
-            if (1 === ii) return new Date(NaN);
-            if (4 === ii) return new Date(1e3 * this.view.getUint32(Ui, !1));
-            if (8 === ii) {
-              const ii = this.view.getUint32(Ui, !1),
-                ui = ii >>> 2,
-                ei = 4294967296 * (3 & ii) + this.view.getUint32(Ui + 4, !1);
-              return new Date(1e3 * ei + ui / 1e6)
+      ext(ZZ) {
+        const fZ = this.view.getInt8(this.take(1)),
+          QZ = this.take(ZZ);
+        if (0 !== fZ) {
+          if (-1 === fZ) {
+            if (1 === ZZ) return new Date(NaN);
+            if (4 === ZZ) return new Date(1e3 * this.view.getUint32(QZ, !1));
+            if (8 === ZZ) {
+              const ZZ = this.view.getUint32(QZ, !1),
+                fZ = ZZ >>> 2,
+                aZ = 4294967296 * (3 & ZZ) + this.view.getUint32(QZ + 4, !1);
+              return new Date(1e3 * aZ + fZ / 1e6)
             }
-            if (12 === ii) {
-              const ii = this.view.getUint32(Ui, !1),
-                ui = 4294967296 * this.view.getInt32(Ui + 4, !1) + this.view.getUint32(Ui + 8, !1);
-              return new Date(1e3 * ui + ii / 1e6)
+            if (12 === ZZ) {
+              const ZZ = this.view.getUint32(QZ, !1),
+                fZ = 4294967296 * this.view.getInt32(QZ + 4, !1) + this.view.getUint32(QZ + 8, !1);
+              return new Date(1e3 * fZ + ZZ / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${ui} of ${ii} bytes`)
+          throw new Error(`msgpack: ext type ${fZ} of ${ZZ} bytes`)
         }
       }
     }
-    const mi = new TextEncoder,
-      li = -(2n ** 63n),
-      Gi = 2n ** 63n - 1n,
-      Ii = 2n ** 64n - 1n;
+    const pZ = new TextEncoder,
+      yZ = -(2n ** 63n),
+      rZ = 2n ** 63n - 1n,
+      NZ = 2n ** 64n - 1n;
 
-    function vi(ii) {
-      const ui = new Si;
-      return ui.value(ii, 0), ui.bytes()
+    function gZ(ZZ) {
+      const fZ = new IZ;
+      return fZ.value(ZZ, 0), fZ.bytes()
     }
-    class Si {
+    class IZ {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(ii, ui) {
-        if (ui > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof ii) {
+      value(ZZ, fZ) {
+        if (fZ > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof ZZ) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(ii ? 195 : 194);
+            return void this.u8(ZZ ? 195 : 194);
           case "number":
-            return void this.number(ii);
+            return void this.number(ZZ);
           case "bigint":
-            return void this.bigint(ii);
+            return void this.bigint(ZZ);
           case "string":
-            return void this.string(ii);
+            return void this.string(ZZ);
           case "object":
-            if (null === ii) this.u8(192);
-            else if (ii instanceof Uint8Array) this.head(ii.length, 196, -1, 197, 198), this.room(ii.length), this.buf.set(ii, this.at), this.at += ii.length;
-            else if (Array.isArray(ii)) {
-              this.head(ii.length, 220, 144, 220, 221);
-              for (const Ui of ii) this.value(Ui, ui + 1)
+            if (null === ZZ) this.u8(192);
+            else if (ZZ instanceof Uint8Array) this.head(ZZ.length, 196, -1, 197, 198), this.room(ZZ.length), this.buf.set(ZZ, this.at), this.at += ZZ.length;
+            else if (Array.isArray(ZZ)) {
+              this.head(ZZ.length, 220, 144, 220, 221);
+              for (const QZ of ZZ) this.value(QZ, fZ + 1)
             } else {
-              var Ui, ei;
-              if (Object.getPrototypeOf(ii) !== Object.prototype && null !== Object.getPrototypeOf(ii)) throw new Error(`msgpack: can't encode a ${null!==(Ui=null===(ei=ii.constructor)||void 0===ei?void 0:ei.name)&&void 0!==Ui?Ui:"object"}`);
+              var QZ, aZ;
+              if (Object.getPrototypeOf(ZZ) !== Object.prototype && null !== Object.getPrototypeOf(ZZ)) throw new Error(`msgpack: can't encode a ${null!==(QZ=null===(aZ=ZZ.constructor)||void 0===aZ?void 0:aZ.name)&&void 0!==QZ?QZ:"object"}`);
               {
-                const Ui = Object.keys(ii);
-                this.head(Ui.length, 222, 128, 222, 223);
-                for (const ei of Ui) this.string(ei), this.value(ii[ei], ui + 1)
+                const QZ = Object.keys(ZZ);
+                this.head(QZ.length, 222, 128, 222, 223);
+                for (const aZ of QZ) this.string(aZ), this.value(ZZ[aZ], fZ + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof ii)
+            throw new Error("msgpack: can't encode a " + typeof ZZ)
         }
       }
-      number(ii) {
-        Number.isInteger(ii) && ii >= -2147483648 && ii <= 4294967295 ? ii >= 0 ? ii < 128 ? this.u8(ii) : ii < 256 ? (this.u8(204), this.u8(ii)) : ii < 65536 ? (this.u8(205), this.u16(ii)) : (this.u8(206), this.u32(ii)) : ii >= -32 ? this.u8(ii + 256) : ii >= -128 ? (this.u8(208), this.u8(ii + 256)) : ii >= -32768 ? (this.u8(209), this.u16(ii + 65536)) : (this.u8(210), this.u32(ii >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, ii, !1), this.at += 8)
+      number(ZZ) {
+        Number.isInteger(ZZ) && ZZ >= -2147483648 && ZZ <= 4294967295 ? ZZ >= 0 ? ZZ < 128 ? this.u8(ZZ) : ZZ < 256 ? (this.u8(204), this.u8(ZZ)) : ZZ < 65536 ? (this.u8(205), this.u16(ZZ)) : (this.u8(206), this.u32(ZZ)) : ZZ >= -32 ? this.u8(ZZ + 256) : ZZ >= -128 ? (this.u8(208), this.u8(ZZ + 256)) : ZZ >= -32768 ? (this.u8(209), this.u16(ZZ + 65536)) : (this.u8(210), this.u32(ZZ >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, ZZ, !1), this.at += 8)
       }
-      bigint(ii) {
-        const ui = ii >= li && ii <= Gi;
-        if (!ui && (ii < 0n || ii > Ii)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(ui ? 211 : 207), this.room(8), ui ? this.view.setBigInt64(this.at, ii, !1) : this.view.setBigUint64(this.at, ii, !1), this.at += 8
+      bigint(ZZ) {
+        const fZ = ZZ >= yZ && ZZ <= rZ;
+        if (!fZ && (ZZ < 0n || ZZ > NZ)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(fZ ? 211 : 207), this.room(8), fZ ? this.view.setBigInt64(this.at, ZZ, !1) : this.view.setBigUint64(this.at, ZZ, !1), this.at += 8
       }
-      string(ii) {
-        const ui = mi.encode(ii);
-        this.head(ui.length, 217, 160, 218, 219), this.room(ui.length), this.buf.set(ui, this.at), this.at += ui.length
+      string(ZZ) {
+        const fZ = pZ.encode(ZZ);
+        this.head(fZ.length, 217, 160, 218, 219), this.room(fZ.length), this.buf.set(fZ, this.at), this.at += fZ.length
       }
-      head(ii, ui, Ui, ei, Ri) {
-        Ui >= 0 && ii < (160 === Ui ? 32 : 16) ? this.u8(Ui | ii) : ui !== ei && ii < 256 ? (this.u8(ui), this.u8(ii)) : ii < 65536 ? (this.u8(ei), this.u16(ii)) : (this.u8(Ri), this.u32(ii))
+      head(ZZ, fZ, QZ, aZ, sZ) {
+        QZ >= 0 && ZZ < (160 === QZ ? 32 : 16) ? this.u8(QZ | ZZ) : fZ !== aZ && ZZ < 256 ? (this.u8(fZ), this.u8(ZZ)) : ZZ < 65536 ? (this.u8(aZ), this.u16(ZZ)) : (this.u8(sZ), this.u32(ZZ))
       }
-      room(ii) {
-        if (this.at + ii <= this.buf.length) return;
-        let ui = 2 * this.buf.length;
-        for (; ui < this.at + ii;) ui *= 2;
-        const Ui = new Uint8Array(ui);
-        Ui.set(this.buf.subarray(0, this.at)), this.buf = Ui, this.view = new DataView(Ui.buffer)
+      room(ZZ) {
+        if (this.at + ZZ <= this.buf.length) return;
+        let fZ = 2 * this.buf.length;
+        for (; fZ < this.at + ZZ;) fZ *= 2;
+        const QZ = new Uint8Array(fZ);
+        QZ.set(this.buf.subarray(0, this.at)), this.buf = QZ, this.view = new DataView(QZ.buffer)
       }
-      u8(ii) {
-        this.room(1), this.buf[this.at++] = ii
+      u8(ZZ) {
+        this.room(1), this.buf[this.at++] = ZZ
       }
-      u16(ii) {
-        this.room(2), this.view.setUint16(this.at, ii, !1), this.at += 2
+      u16(ZZ) {
+        this.room(2), this.view.setUint16(this.at, ZZ, !1), this.at += 2
       }
-      u32(ii) {
-        this.room(4), this.view.setUint32(this.at, ii, !1), this.at += 4
+      u32(ZZ) {
+        this.room(4), this.view.setUint32(this.at, ZZ, !1), this.at += 4
       }
     }
   },
-  55508: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      joinRoom: () => Si,
-      leaveHeldSeat: () => zi,
-      resumeRoom: () => Di
+  55901: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      joinRoom: () => IZ,
+      leaveHeldSeat: () => zZ,
+      resumeRoom: () => KZ
     });
-    var ei = Ui(433),
-      Ri = Ui(1495),
-      Wi = Ui(9859),
-      mi = Ui(43952),
-      li = Ui(8120),
-      Gi = Ui(41921),
-      Ii = Ui(44137);
-    const vi = Uint8Array.of(13, ...(0, mi.d)(ei.e));
-    async function Si(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+    var aZ = QZ(459),
+      sZ = QZ(1532),
+      GZ = QZ(10131),
+      pZ = QZ(44488),
+      yZ = QZ(8383),
+      rZ = QZ(42456),
+      NZ = QZ(44697);
+    const gZ = Uint8Array.of(13, ...(0, pZ.h)(aZ.g));
+    async function IZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
       try {
-        return await Pi(ii, ui, Ui)
-      } catch (Ri) {
-        var ei;
-        const Wi = await (null === (ei = ui.optionsAfterRefusal) || void 0 === ei ? void 0 : ei.call(ui, Ri));
-        if (!Wi) throw Ri;
-        return Pi(ii, {
-          ...ui,
-          joinOptions: Wi
+        return await CZ(ZZ, fZ, QZ)
+      } catch (sZ) {
+        var aZ;
+        const GZ = await (null === (aZ = fZ.optionsAfterRefusal) || void 0 === aZ ? void 0 : aZ.call(fZ, sZ));
+        if (!GZ) throw sZ;
+        return CZ(ZZ, {
+          ...fZ,
+          joinOptions: GZ
         }, {
-          ...Ui,
+          ...QZ,
           early: void 0
         })
       }
     }
-    async function Pi(ii, ui, Ui) {
-      var ei, Wi;
+    async function CZ(ZZ, fZ, QZ) {
+      var aZ, GZ;
       const {
-        signal: mi
-      } = Ui, li = () => (0, Ii.j)(ui.endpoint, ui.roomName, ui.joinOptions, Ui), {
-        early: Gi
-      } = Ui, vi = Gi ? null !== (ei = await Gi.take(mi)) && void 0 !== ei ? ei : await Gi.reserveInstead(li, mi) : await li();
-      return (0, Ri.n)(mi), null === (Wi = ii.seatTaken) || void 0 === Wi || Wi.call(ii, vi), Qi(ii, ui.endpoint, vi, Ui, !1)
+        signal: pZ
+      } = QZ, yZ = () => (0, NZ.h)(fZ.endpoint, fZ.roomName, fZ.joinOptions, QZ), {
+        early: rZ
+      } = QZ, gZ = rZ ? null !== (aZ = await rZ.take(pZ)) && void 0 !== aZ ? aZ : await rZ.reserveInstead(yZ, pZ) : await yZ();
+      return (0, sZ.u)(pZ), null === (GZ = ZZ.seatTaken) || void 0 === GZ || GZ.call(ZZ, gZ), qZ(ZZ, fZ.endpoint, gZ, QZ, !1)
     }
-    async function Di(ii, ui, Ui, ei) {
-      let Wi = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      const mi = await (0, Ii.f)(ui, Ui, ei, Wi);
-      return (0, Ri.n)(Wi.signal), Qi(ii, ui, mi, Wi, !0)
-    }
-
-    function Zi(ii, ui, Ui) {
-      const ei = (0, Ii.l)(ii, ui);
-      return Ui.createSocket ? Ui.createSocket(ei) : new WebSocket(ei)
+    async function KZ(ZZ, fZ, QZ, aZ) {
+      let GZ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      const pZ = await (0, NZ.e)(fZ, QZ, aZ, GZ);
+      return (0, sZ.u)(GZ.signal), qZ(ZZ, fZ, pZ, GZ, !0)
     }
 
-    function Xi(ii, ui, Ui) {
-      var ei;
-      let Ri = !1;
-      return (null !== (ei = ii.setTimer) && void 0 !== ei ? ei : (ii, ui) => {
-        setTimeout(ii, ui)
+    function vZ(ZZ, fZ, QZ) {
+      const aZ = (0, NZ.i)(ZZ, fZ);
+      return QZ.createSocket ? QZ.createSocket(aZ) : new WebSocket(aZ)
+    }
+
+    function uZ(ZZ, fZ, QZ) {
+      var aZ;
+      let sZ = !1;
+      return (null !== (aZ = ZZ.setTimer) && void 0 !== aZ ? aZ : (ZZ, fZ) => {
+        setTimeout(ZZ, fZ)
       })((() => {
-        Ri || ui()
-      }), Ui), () => {
-        Ri = !0
+        sZ || fZ()
+      }), QZ), () => {
+        sZ = !0
       }
     }
-    async function Qi(ii, ui, Ui, ei, mi) {
+    async function qZ(ZZ, fZ, QZ, aZ, pZ) {
       const {
-        signal: Ii
-      } = ei, Si = Zi(ui, Ui, ei);
-      let Pi = !1,
-        Di = null,
-        Qi = null;
-      const zi = [];
-      let Yi = !1,
-        di = !1;
-      const si = ii => {
-        var ui;
-        di = !0, null === (ui = Qi) || void 0 === ui || ui.reject(new Gi.d("the room socket closed before the resume", "closed", ii.code))
+        signal: NZ
+      } = aZ, IZ = vZ(fZ, QZ, aZ);
+      let CZ = !1,
+        KZ = null,
+        qZ = null;
+      const zZ = [];
+      let hZ = !1,
+        oZ = !1;
+      const nZ = ZZ => {
+        var fZ;
+        oZ = !0, null === (fZ = qZ) || void 0 === fZ || fZ.reject(new rZ.c("the room socket closed before the resume", "closed", ZZ.code))
       };
-      mi && Si.addEventListener("close", si);
-      const Oi = (ii, ui) => {
-          var Ui;
-          if (ii === (mi ? li.W.Resumed : li.W.Activated)) Yi = !0, null === (Ui = Qi) || void 0 === Ui || Ui.resolve();
-          else if (!mi || ii !== li.W.ResumeRefused && ii !== li.W.Activated)
-            if (ii === li.W.Error) {
-              var ei;
-              null === (ei = Qi) || void 0 === ei || ei.reject(new Gi.d(`the room refused the join (code ${ui})`, "roomError", ui))
+      pZ && IZ.addEventListener("close", nZ);
+      const JZ = (ZZ, fZ) => {
+          var QZ;
+          if (ZZ === (pZ ? yZ.X.Resumed : yZ.X.Activated)) hZ = !0, null === (QZ = qZ) || void 0 === QZ || QZ.resolve();
+          else if (!pZ || ZZ !== yZ.X.ResumeRefused && ZZ !== yZ.X.Activated)
+            if (ZZ === yZ.X.Error) {
+              var aZ;
+              null === (aZ = qZ) || void 0 === aZ || aZ.reject(new rZ.c(`the room refused the join (code ${fZ})`, "roomError", fZ))
             } else {
-              var Ri;
-              null === (Ri = Qi) || void 0 === Ri || Ri.reject(new Gi.d("the room socket closed before the join", "closed", ui, null, Pi))
+              var sZ;
+              null === (sZ = qZ) || void 0 === sZ || sZ.reject(new rZ.c("the room socket closed before the join", "closed", fZ, null, CZ))
             }
           else {
-            var Wi;
-            null === (Wi = Qi) || void 0 === Wi || Wi.reject(new Gi.r("the core refused the resume: it held no game"))
+            var GZ;
+            null === (GZ = qZ) || void 0 === GZ || GZ.reject(new rZ.l("the core refused the resume: it held no game"))
           }
         },
-        ti = ii.onConnection(((ii, ui, Ui) => {
-          null === Di ? zi.push([ii, ui, Ui]) : ii === Di && Oi(ui, Ui)
+        cZ = ZZ.onConnection(((ZZ, fZ, QZ) => {
+          null === KZ ? zZ.push([ZZ, fZ, QZ]) : ZZ === KZ && JZ(fZ, QZ)
         })),
-        Ti = ii.attachSocket(Si);
-      if (null === Ti) throw ti(), new Gi.d("the core could not take the room socket", "attach");
-      var qi;
-      (Di = Ti, mi) && (null === (qi = ei.onAttached) || void 0 === qi || qi.call(ei));
-      const gi = mi ? null : new Wi.e((() => {
-        var ui, Ui;
-        null === (ui = ii.flushNet) || void 0 === ui || ui.call(ii), null === (Ui = Qi) || void 0 === Ui || Ui.reject(new Wi.g(Pi ? "socket" : "socket_unopened"))
+        bZ = ZZ.attachSocket(IZ);
+      if (null === bZ) throw cZ(), new rZ.c("the core could not take the room socket", "attach");
+      var AZ;
+      (KZ = bZ, pZ) && (null === (AZ = aZ.onAttached) || void 0 === AZ || AZ.call(aZ));
+      const WZ = pZ ? null : new GZ.d((() => {
+        var fZ, QZ;
+        null === (fZ = ZZ.flushNet) || void 0 === fZ || fZ.call(ZZ), null === (QZ = qZ) || void 0 === QZ || QZ.reject(new GZ.e(CZ ? "socket" : "socket_unopened"))
       }));
-      Si.addEventListener("open", (() => {
-        Pi = !0, null === gi || void 0 === gi || gi.socketOpened()
+      IZ.addEventListener("open", (() => {
+        CZ = !0, null === WZ || void 0 === WZ || WZ.socketOpened()
       }), {
         once: !0
       });
-      let ri = !1;
-      const ki = () => {
-        if (ri) return;
-        if (ri = !0, ti(), mi && (Si.removeEventListener("close", si), !Yi && !(null !== Ii && void 0 !== Ii && Ii.aborted && (0, Ri.f)(Ii) instanceof Gi.t))) return void(di || ii.closeSocket(Ti));
-        Yi && ii.leaveRoom(Ti) || ii.sendRaw(Ti, Gi.m) ? Xi(ei, (() => {
-          ii.closeSocket(Ti)
-        }), Gi.f) : ii.closeSocket(Ti)
+      let SZ = !1;
+      const LZ = () => {
+        if (SZ) return;
+        if (SZ = !0, cZ(), pZ && (IZ.removeEventListener("close", nZ), !hZ && !(null !== NZ && void 0 !== NZ && NZ.aborted && (0, sZ.h)(NZ) instanceof rZ.m))) return void(oZ || ZZ.closeSocket(bZ));
+        hZ && ZZ.leaveRoom(bZ) || ZZ.sendRaw(bZ, rZ.g) ? uZ(aZ, (() => {
+          ZZ.closeSocket(bZ)
+        }), rZ.d) : ZZ.closeSocket(bZ)
       };
       try {
-        await new Promise(((ui, Ui) => {
-          const ei = () => {
-            var ui;
-            mi && (null === (ui = ii.flushNet) || void 0 === ui || ui.call(ii));
-            Ui((0, Ri.f)(Ii))
+        await new Promise(((fZ, QZ) => {
+          const aZ = () => {
+            var fZ;
+            pZ && (null === (fZ = ZZ.flushNet) || void 0 === fZ || fZ.call(ZZ));
+            QZ((0, sZ.h)(NZ))
           };
-          null === Ii || void 0 === Ii || Ii.addEventListener("abort", ei, {
+          null === NZ || void 0 === NZ || NZ.addEventListener("abort", aZ, {
             once: !0
-          }), Qi = {
+          }), qZ = {
             resolve: () => {
-              null === Ii || void 0 === Ii || Ii.removeEventListener("abort", ei), ui()
+              null === NZ || void 0 === NZ || NZ.removeEventListener("abort", aZ), fZ()
             },
-            reject: ii => {
-              null === Ii || void 0 === Ii || Ii.removeEventListener("abort", ei), Ui(ii)
+            reject: ZZ => {
+              null === NZ || void 0 === NZ || NZ.removeEventListener("abort", aZ), QZ(ZZ)
             }
           };
-          for (const [ii, Ri, Wi] of zi.splice(0)) ii === Di && Oi(Ri, Wi)
-        })), null === gi || void 0 === gi || gi.answered()
-      } catch (ji) {
-        throw ki(), ji
+          for (const [ZZ, sZ, GZ] of zZ.splice(0)) ZZ === KZ && JZ(sZ, GZ)
+        })), null === WZ || void 0 === WZ || WZ.answered()
+      } catch (eZ) {
+        throw LZ(), eZ
       } finally {
-        null === gi || void 0 === gi || gi.stop()
+        null === WZ || void 0 === WZ || WZ.stop()
       }
-      mi && Si.removeEventListener("close", si);
+      pZ && IZ.removeEventListener("close", nZ);
       return {
-        conn: Ti,
-        seat: Ui,
-        leave: ki,
+        conn: bZ,
+        seat: QZ,
+        leave: LZ,
         detach: () => {
-          ri = !0, ti()
+          SZ = !0, cZ()
         },
-        endJoinAd: () => !ri && ii.sendRaw(Ti, vi)
+        endJoinAd: () => !SZ && ZZ.sendRaw(bZ, gZ)
       }
     }
-    async function zi(ii, ui, Ui) {
-      let ei = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    async function zZ(ZZ, fZ, QZ) {
+      let aZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       try {
-        const Ri = Zi(ii, await (0, Ii.f)(ii, ui, Ui, ei), ei);
-        Ri.binaryType = "arraybuffer", await new Promise((ii => {
-          const ui = Xi(ei, (() => {
-            Ri.close(), ii()
-          }), Gi.f);
-          Ri.addEventListener("open", (() => {
-            Ri.send(Gi.m)
-          })), Ri.addEventListener("close", (() => {
-            ui(), ii()
+        const sZ = vZ(ZZ, await (0, NZ.e)(ZZ, fZ, QZ, aZ), aZ);
+        sZ.binaryType = "arraybuffer", await new Promise((ZZ => {
+          const fZ = uZ(aZ, (() => {
+            sZ.close(), ZZ()
+          }), rZ.d);
+          sZ.addEventListener("open", (() => {
+            sZ.send(rZ.g)
+          })), sZ.addEventListener("close", (() => {
+            fZ(), ZZ()
           }))
         }))
-      } catch (Ri) {
-        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", Ri)
+      } catch (sZ) {
+        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", sZ)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

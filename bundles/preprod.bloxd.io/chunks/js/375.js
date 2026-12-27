@@ -1,176 +1,176 @@
 export const id = 375;
 export const ids = [375];
 export const modules = {
-  55214: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      _HDRTextureLoader: () => vi
+  55571: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      _HDRTextureLoader: () => gZ
     });
-    var ei = Ui(43414);
-    class Ri {
-      static ConvertPanoramaToCubemap(ii, ui, Ui, ei) {
-        let Ri, Wi = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          mi = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-        if (!ii) throw "ConvertPanoramaToCubemap: input cannot be null";
-        if (ii.length != ui * Ui * 3) {
-          if (ii.length != ui * Ui * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
-          Ri = 4
-        } else Ri = 3;
+    var aZ = QZ(43968);
+    class sZ {
+      static ConvertPanoramaToCubemap(ZZ, fZ, QZ, aZ) {
+        let sZ, GZ = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          pZ = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+        if (!ZZ) throw "ConvertPanoramaToCubemap: input cannot be null";
+        if (ZZ.length != fZ * QZ * 3) {
+          if (ZZ.length != fZ * QZ * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
+          sZ = 4
+        } else sZ = 3;
         return {
-          front: this.CreateCubemapTexture(ei, this.FACE_FRONT, ii, ui, Ui, Wi, mi, Ri),
-          back: this.CreateCubemapTexture(ei, this.FACE_BACK, ii, ui, Ui, Wi, mi, Ri),
-          left: this.CreateCubemapTexture(ei, this.FACE_LEFT, ii, ui, Ui, Wi, mi, Ri),
-          right: this.CreateCubemapTexture(ei, this.FACE_RIGHT, ii, ui, Ui, Wi, mi, Ri),
-          up: this.CreateCubemapTexture(ei, this.FACE_UP, ii, ui, Ui, Wi, mi, Ri),
-          down: this.CreateCubemapTexture(ei, this.FACE_DOWN, ii, ui, Ui, Wi, mi, Ri),
-          size: ei,
+          front: this.CreateCubemapTexture(aZ, this.FACE_FRONT, ZZ, fZ, QZ, GZ, pZ, sZ),
+          back: this.CreateCubemapTexture(aZ, this.FACE_BACK, ZZ, fZ, QZ, GZ, pZ, sZ),
+          left: this.CreateCubemapTexture(aZ, this.FACE_LEFT, ZZ, fZ, QZ, GZ, pZ, sZ),
+          right: this.CreateCubemapTexture(aZ, this.FACE_RIGHT, ZZ, fZ, QZ, GZ, pZ, sZ),
+          up: this.CreateCubemapTexture(aZ, this.FACE_UP, ZZ, fZ, QZ, GZ, pZ, sZ),
+          down: this.CreateCubemapTexture(aZ, this.FACE_DOWN, ZZ, fZ, QZ, GZ, pZ, sZ),
+          size: aZ,
           type: 1,
           format: 4,
           gammaSpace: !1
         }
       }
-      static CreateCubemapTexture(ii, ui, Ui, ei, Ri, Wi, mi, li) {
-        const Gi = new ArrayBuffer(ii * ii * 4 * 3),
-          Ii = new Float32Array(Gi),
-          vi = Wi ? Math.max(1, Math.round(ei / 4 / ii)) : 1,
-          Si = 1 / vi,
-          Pi = Si * Si,
-          Di = ui[1].subtract(ui[0]).scale(Si / ii),
-          Zi = ui[3].subtract(ui[2]).scale(Si / ii),
-          Xi = 1 / ii;
-        let Qi = 0;
-        for (let zi = 0; zi < ii; zi++)
-          for (let Wi = 0; Wi < vi; Wi++) {
-            let Wi = ui[0],
-              Gi = ui[2];
-            for (let ui = 0; ui < ii; ui++)
-              for (let Si = 0; Si < vi; Si++) {
-                const vi = Gi.subtract(Wi).scale(Qi).add(Wi);
-                vi.normalize();
-                const Si = this.CalcProjectionSpherical(vi, Ui, ei, Ri, li, mi);
-                Ii[zi * ii * 3 + 3 * ui + 0] += Si.r * Pi, Ii[zi * ii * 3 + 3 * ui + 1] += Si.g * Pi, Ii[zi * ii * 3 + 3 * ui + 2] += Si.b * Pi, Wi = Wi.add(Di), Gi = Gi.add(Zi)
+      static CreateCubemapTexture(ZZ, fZ, QZ, aZ, sZ, GZ, pZ, yZ) {
+        const rZ = new ArrayBuffer(ZZ * ZZ * 4 * 3),
+          NZ = new Float32Array(rZ),
+          gZ = GZ ? Math.max(1, Math.round(aZ / 4 / ZZ)) : 1,
+          IZ = 1 / gZ,
+          CZ = IZ * IZ,
+          KZ = fZ[1].subtract(fZ[0]).scale(IZ / ZZ),
+          vZ = fZ[3].subtract(fZ[2]).scale(IZ / ZZ),
+          uZ = 1 / ZZ;
+        let qZ = 0;
+        for (let zZ = 0; zZ < ZZ; zZ++)
+          for (let GZ = 0; GZ < gZ; GZ++) {
+            let GZ = fZ[0],
+              rZ = fZ[2];
+            for (let fZ = 0; fZ < ZZ; fZ++)
+              for (let IZ = 0; IZ < gZ; IZ++) {
+                const gZ = rZ.subtract(GZ).scale(qZ).add(GZ);
+                gZ.normalize();
+                const IZ = this.CalcProjectionSpherical(gZ, QZ, aZ, sZ, yZ, pZ);
+                NZ[zZ * ZZ * 3 + 3 * fZ + 0] += IZ.r * CZ, NZ[zZ * ZZ * 3 + 3 * fZ + 1] += IZ.g * CZ, NZ[zZ * ZZ * 3 + 3 * fZ + 2] += IZ.b * CZ, GZ = GZ.add(KZ), rZ = rZ.add(vZ)
               }
-            Qi += Xi * Si
+            qZ += uZ * IZ
           }
-        return Ii
+        return NZ
       }
-      static CalcProjectionSpherical(ii, ui, Ui, ei, Ri, Wi) {
-        let mi = Math.atan2(ii.z, ii.x);
-        const li = Math.acos(ii.y);
-        for (; mi < -Math.PI;) mi += 2 * Math.PI;
-        for (; mi > Math.PI;) mi -= 2 * Math.PI;
-        let Gi = mi / Math.PI;
-        const Ii = li / Math.PI;
-        Gi = .5 * Gi + .5;
-        let vi = Math.round(Gi * Ui);
-        vi < 0 ? vi = 0 : vi >= Ui && (vi = Ui - 1);
-        let Si = Math.round(Ii * ei);
-        Si < 0 ? Si = 0 : Si >= ei && (Si = ei - 1);
-        const Pi = Wi ? ei - Si - 1 : Si;
+      static CalcProjectionSpherical(ZZ, fZ, QZ, aZ, sZ, GZ) {
+        let pZ = Math.atan2(ZZ.z, ZZ.x);
+        const yZ = Math.acos(ZZ.y);
+        for (; pZ < -Math.PI;) pZ += 2 * Math.PI;
+        for (; pZ > Math.PI;) pZ -= 2 * Math.PI;
+        let rZ = pZ / Math.PI;
+        const NZ = yZ / Math.PI;
+        rZ = .5 * rZ + .5;
+        let gZ = Math.round(rZ * QZ);
+        gZ < 0 ? gZ = 0 : gZ >= QZ && (gZ = QZ - 1);
+        let IZ = Math.round(NZ * aZ);
+        IZ < 0 ? IZ = 0 : IZ >= aZ && (IZ = aZ - 1);
+        const CZ = GZ ? aZ - IZ - 1 : IZ;
         return {
-          r: ui[Pi * Ui * Ri + vi * Ri + 0],
-          g: ui[Pi * Ui * Ri + vi * Ri + 1],
-          b: ui[Pi * Ui * Ri + vi * Ri + 2]
+          r: fZ[CZ * QZ * sZ + gZ * sZ + 0],
+          g: fZ[CZ * QZ * sZ + gZ * sZ + 1],
+          b: fZ[CZ * QZ * sZ + gZ * sZ + 2]
         }
       }
     }
 
-    function Wi(ii, ui, Ui, ei, Ri, Wi) {
-      Ri > 0 ? (Ri = function(ii, ui) {
-        return ui > 1023 ? ii * Math.pow(2, 1023) * Math.pow(2, ui - 1023) : ui < -1074 ? ii * Math.pow(2, -1074) * Math.pow(2, ui + 1074) : ii * Math.pow(2, ui)
-      }(1, Ri - 136), ii[Wi + 0] = ui * Ri, ii[Wi + 1] = Ui * Ri, ii[Wi + 2] = ei * Ri) : (ii[Wi + 0] = 0, ii[Wi + 1] = 0, ii[Wi + 2] = 0)
+    function GZ(ZZ, fZ, QZ, aZ, sZ, GZ) {
+      sZ > 0 ? (sZ = function(ZZ, fZ) {
+        return fZ > 1023 ? ZZ * Math.pow(2, 1023) * Math.pow(2, fZ - 1023) : fZ < -1074 ? ZZ * Math.pow(2, -1074) * Math.pow(2, fZ + 1074) : ZZ * Math.pow(2, fZ)
+      }(1, sZ - 136), ZZ[GZ + 0] = fZ * sZ, ZZ[GZ + 1] = QZ * sZ, ZZ[GZ + 2] = aZ * sZ) : (ZZ[GZ + 0] = 0, ZZ[GZ + 1] = 0, ZZ[GZ + 2] = 0)
     }
 
-    function mi(ii, ui) {
-      let Ui, ei = "";
-      for (let Ri = ui; Ri < ii.length - ui && (Ui = String.fromCharCode(ii[Ri]), "\n" != Ui); Ri++) ei += Ui;
-      return ei
+    function pZ(ZZ, fZ) {
+      let QZ, aZ = "";
+      for (let sZ = fZ; sZ < ZZ.length - fZ && (QZ = String.fromCharCode(ZZ[sZ]), "\n" != QZ); sZ++) aZ += QZ;
+      return aZ
     }
 
-    function li(ii) {
-      let ui = mi(ii, 0);
-      if ("#" != ui[0] || "?" != ui[1]) throw "Bad HDR Format.";
-      let Ui = !1,
-        ei = !1,
-        Ri = 0;
+    function yZ(ZZ) {
+      let fZ = pZ(ZZ, 0);
+      if ("#" != fZ[0] || "?" != fZ[1]) throw "Bad HDR Format.";
+      let QZ = !1,
+        aZ = !1,
+        sZ = 0;
       do {
-        Ri += ui.length + 1, ui = mi(ii, Ri), "FORMAT=32-bit_rle_rgbe" == ui ? ei = !0 : 0 == ui.length && (Ui = !0)
-      } while (!Ui);
-      if (!ei) throw "HDR Bad header format, unsupported FORMAT";
-      Ri += ui.length + 1, ui = mi(ii, Ri);
-      const Wi = /^-Y (.*) \+X (.*)$/g.exec(ui);
-      if (!Wi || Wi.length < 3) throw "HDR Bad header format, no size";
-      const li = parseInt(Wi[2]),
-        Gi = parseInt(Wi[1]);
-      if (li < 8 || li > 32767) throw "HDR Bad header format, unsupported size";
-      return Ri += ui.length + 1, {
-        height: Gi,
-        width: li,
-        dataPosition: Ri
+        sZ += fZ.length + 1, fZ = pZ(ZZ, sZ), "FORMAT=32-bit_rle_rgbe" == fZ ? aZ = !0 : 0 == fZ.length && (QZ = !0)
+      } while (!QZ);
+      if (!aZ) throw "HDR Bad header format, unsupported FORMAT";
+      sZ += fZ.length + 1, fZ = pZ(ZZ, sZ);
+      const GZ = /^-Y (.*) \+X (.*)$/g.exec(fZ);
+      if (!GZ || GZ.length < 3) throw "HDR Bad header format, no size";
+      const yZ = parseInt(GZ[2]),
+        rZ = parseInt(GZ[1]);
+      if (yZ < 8 || yZ > 32767) throw "HDR Bad header format, unsupported size";
+      return sZ += fZ.length + 1, {
+        height: rZ,
+        width: yZ,
+        dataPosition: sZ
       }
     }
 
-    function Gi(ii, ui) {
-      return function(ii, ui) {
-        let Ui = ui.height;
-        const ei = ui.width;
-        let Ri, mi, li, Gi, vi, Si, Pi, Di, Zi = ui.dataPosition;
-        const Xi = new ArrayBuffer(4 * ei),
-          Qi = new Uint8Array(Xi),
-          zi = new ArrayBuffer(ui.width * ui.height * 4 * 3),
-          Yi = new Float32Array(zi);
-        for (; Ui > 0;) {
-          if (Ri = ii[Zi++], mi = ii[Zi++], li = ii[Zi++], Gi = ii[Zi++], 2 != Ri || 2 != mi || 128 & li || ui.width < 8 || ui.width > 32767) return Ii(ii, ui);
-          if ((li << 8 | Gi) != ei) throw "HDR Bad header format, wrong scan line width";
-          for (Si = 0, Di = 0; Di < 4; Di++)
-            for (Pi = (Di + 1) * ei; Si < Pi;)
-              if (Ri = ii[Zi++], mi = ii[Zi++], Ri > 128) {
-                if (vi = Ri - 128, 0 == vi || vi > Pi - Si) throw "HDR Bad Format, bad scanline data (run)";
-                for (; vi-- > 0;) Qi[Si++] = mi
+    function rZ(ZZ, fZ) {
+      return function(ZZ, fZ) {
+        let QZ = fZ.height;
+        const aZ = fZ.width;
+        let sZ, pZ, yZ, rZ, gZ, IZ, CZ, KZ, vZ = fZ.dataPosition;
+        const uZ = new ArrayBuffer(4 * aZ),
+          qZ = new Uint8Array(uZ),
+          zZ = new ArrayBuffer(fZ.width * fZ.height * 4 * 3),
+          hZ = new Float32Array(zZ);
+        for (; QZ > 0;) {
+          if (sZ = ZZ[vZ++], pZ = ZZ[vZ++], yZ = ZZ[vZ++], rZ = ZZ[vZ++], 2 != sZ || 2 != pZ || 128 & yZ || fZ.width < 8 || fZ.width > 32767) return NZ(ZZ, fZ);
+          if ((yZ << 8 | rZ) != aZ) throw "HDR Bad header format, wrong scan line width";
+          for (IZ = 0, KZ = 0; KZ < 4; KZ++)
+            for (CZ = (KZ + 1) * aZ; IZ < CZ;)
+              if (sZ = ZZ[vZ++], pZ = ZZ[vZ++], sZ > 128) {
+                if (gZ = sZ - 128, 0 == gZ || gZ > CZ - IZ) throw "HDR Bad Format, bad scanline data (run)";
+                for (; gZ-- > 0;) qZ[IZ++] = pZ
               } else {
-                if (vi = Ri, 0 == vi || vi > Pi - Si) throw "HDR Bad Format, bad scanline data (non-run)";
-                if (Qi[Si++] = mi, --vi > 0)
-                  for (let ui = 0; ui < vi; ui++) Qi[Si++] = ii[Zi++]
-              } for (Di = 0; Di < ei; Di++) Ri = Qi[Di], mi = Qi[Di + ei], li = Qi[Di + 2 * ei], Gi = Qi[Di + 3 * ei], Wi(Yi, Ri, mi, li, Gi, (ui.height - Ui) * ei * 3 + 3 * Di);
-          Ui--
+                if (gZ = sZ, 0 == gZ || gZ > CZ - IZ) throw "HDR Bad Format, bad scanline data (non-run)";
+                if (qZ[IZ++] = pZ, --gZ > 0)
+                  for (let fZ = 0; fZ < gZ; fZ++) qZ[IZ++] = ZZ[vZ++]
+              } for (KZ = 0; KZ < aZ; KZ++) sZ = qZ[KZ], pZ = qZ[KZ + aZ], yZ = qZ[KZ + 2 * aZ], rZ = qZ[KZ + 3 * aZ], GZ(hZ, sZ, pZ, yZ, rZ, (fZ.height - QZ) * aZ * 3 + 3 * KZ);
+          QZ--
         }
-        return Yi
-      }(ii, ui)
+        return hZ
+      }(ZZ, fZ)
     }
 
-    function Ii(ii, ui) {
-      let Ui = ui.height;
-      const ei = ui.width;
-      let Ri, mi, li, Gi, Ii, vi = ui.dataPosition;
-      const Si = new ArrayBuffer(ui.width * ui.height * 4 * 3),
-        Pi = new Float32Array(Si);
-      for (; Ui > 0;) {
-        for (Ii = 0; Ii < ui.width; Ii++) Ri = ii[vi++], mi = ii[vi++], li = ii[vi++], Gi = ii[vi++], Wi(Pi, Ri, mi, li, Gi, (ui.height - Ui) * ei * 3 + 3 * Ii);
-        Ui--
+    function NZ(ZZ, fZ) {
+      let QZ = fZ.height;
+      const aZ = fZ.width;
+      let sZ, pZ, yZ, rZ, NZ, gZ = fZ.dataPosition;
+      const IZ = new ArrayBuffer(fZ.width * fZ.height * 4 * 3),
+        CZ = new Float32Array(IZ);
+      for (; QZ > 0;) {
+        for (NZ = 0; NZ < fZ.width; NZ++) sZ = ZZ[gZ++], pZ = ZZ[gZ++], yZ = ZZ[gZ++], rZ = ZZ[gZ++], GZ(CZ, sZ, pZ, yZ, rZ, (fZ.height - QZ) * aZ * 3 + 3 * NZ);
+        QZ--
       }
-      return Pi
+      return CZ
     }
-    Ri.FACE_LEFT = [new ei.p(-1, -1, -1), new ei.p(1, -1, -1), new ei.p(-1, 1, -1), new ei.p(1, 1, -1)], Ri.FACE_RIGHT = [new ei.p(1, -1, 1), new ei.p(-1, -1, 1), new ei.p(1, 1, 1), new ei.p(-1, 1, 1)], Ri.FACE_FRONT = [new ei.p(1, -1, -1), new ei.p(1, -1, 1), new ei.p(1, 1, -1), new ei.p(1, 1, 1)], Ri.FACE_BACK = [new ei.p(-1, -1, 1), new ei.p(-1, -1, -1), new ei.p(-1, 1, 1), new ei.p(-1, 1, -1)], Ri.FACE_DOWN = [new ei.p(1, 1, -1), new ei.p(1, 1, 1), new ei.p(-1, 1, -1), new ei.p(-1, 1, 1)], Ri.FACE_UP = [new ei.p(-1, -1, -1), new ei.p(-1, -1, 1), new ei.p(1, -1, -1), new ei.p(1, -1, 1)];
-    class vi {
+    sZ.FACE_LEFT = [new aZ.l(-1, -1, -1), new aZ.l(1, -1, -1), new aZ.l(-1, 1, -1), new aZ.l(1, 1, -1)], sZ.FACE_RIGHT = [new aZ.l(1, -1, 1), new aZ.l(-1, -1, 1), new aZ.l(1, 1, 1), new aZ.l(-1, 1, 1)], sZ.FACE_FRONT = [new aZ.l(1, -1, -1), new aZ.l(1, -1, 1), new aZ.l(1, 1, -1), new aZ.l(1, 1, 1)], sZ.FACE_BACK = [new aZ.l(-1, -1, 1), new aZ.l(-1, -1, -1), new aZ.l(-1, 1, 1), new aZ.l(-1, 1, -1)], sZ.FACE_DOWN = [new aZ.l(1, 1, -1), new aZ.l(1, 1, 1), new aZ.l(-1, 1, -1), new aZ.l(-1, 1, 1)], sZ.FACE_UP = [new aZ.l(-1, -1, -1), new aZ.l(-1, -1, 1), new aZ.l(1, -1, -1), new aZ.l(1, -1, 1)];
+    class gZ {
       constructor() {
         this.supportCascades = !1
       }
       loadCubeData() {
         throw ".hdr not supported in Cube."
       }
-      loadData(ii, ui, Ui) {
-        const ei = new Uint8Array(ii.buffer, ii.byteOffset, ii.byteLength),
-          Ri = li(ei),
-          Wi = Gi(ei, Ri),
-          mi = Ri.width * Ri.height,
-          Ii = new Float32Array(4 * mi);
-        for (let li = 0; li < mi; li += 1) Ii[4 * li] = Wi[3 * li], Ii[4 * li + 1] = Wi[3 * li + 1], Ii[4 * li + 2] = Wi[3 * li + 2], Ii[4 * li + 3] = 1;
-        Ui(Ri.width, Ri.height, ui.generateMipMaps, !1, (() => {
-          const ii = ui.FX();
-          ui.type = 1, ui.format = 5, ui._gammaSpace = !1, ii._uploadDataToTextureDirectly(ui, Ii)
+      loadData(ZZ, fZ, QZ) {
+        const aZ = new Uint8Array(ZZ.buffer, ZZ.byteOffset, ZZ.byteLength),
+          sZ = yZ(aZ),
+          GZ = rZ(aZ, sZ),
+          pZ = sZ.width * sZ.height,
+          NZ = new Float32Array(4 * pZ);
+        for (let yZ = 0; yZ < pZ; yZ += 1) NZ[4 * yZ] = GZ[3 * yZ], NZ[4 * yZ + 1] = GZ[3 * yZ + 1], NZ[4 * yZ + 2] = GZ[3 * yZ + 2], NZ[4 * yZ + 3] = 1;
+        QZ(sZ.width, sZ.height, fZ.generateMipMaps, !1, (() => {
+          const ZZ = fZ.qJ();
+          fZ.type = 1, fZ.format = 5, fZ._gammaSpace = !1, ZZ._uploadDataToTextureDirectly(fZ, NZ)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

@@ -1,297 +1,557 @@
 export const id = 332;
 export const ids = [332];
 export const modules = {
-  44098: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      $: () => uu,
-      D: () => Vi,
-      H: () => Bi,
-      I: () => yi,
-      L: () => oi,
-      M: () => ci,
-      O: () => vu,
-      R: () => Ni,
-      T: () => xi,
-      W: () => Fi,
-      Z: () => fi,
-      b: () => mu,
-      bb: () => Wu,
-      db: () => Ru,
-      e: () => Ci,
-      fb: () => Ki,
-      i: () => Hi,
-      j: () => lu,
-      n: () => Ai,
-      q: () => Mi,
-      r: () => Ji,
-      s: () => bi,
-      w: () => Ei,
-      z: () => ai
+  44519: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => aZ,
+      g: () => sZ
     });
-    var ei = Ui(1859),
-      Ri = Ui(1153),
-      Wi = Ui(31),
-      mi = Ui(1598),
-      li = Ui(4500),
-      Gi = Ui(7912),
-      Ii = Ui(8104),
-      vi = Ui(1e3),
-      Si = Ui(6747);
-    let Pi, Di = !1,
-      Zi = !1,
-      Xi = !1,
-      Qi = !1;
-    const zi = 1300,
-      Yi = 3e3;
-    let di = 0,
-      si = !1;
-    const Oi = new Si.c(Ru);
-    let ti = !1,
-      Ti = 0;
-    const qi = 2;
-    let gi = !1,
-      ri = !1,
-      ki = !1;
-    const ji = new Set,
-      ni = new Set;
+    const aZ = "The world isn't loaded, so no blocks can be seen.",
+      sZ = "The world isn't loaded, so nothing in it can be seen."
+  },
+  44646: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      A: () => XZ,
+      D: () => lZ,
+      H: () => HZ,
+      L: () => kZ,
+      M: () => UZ,
+      P: () => rf,
+      S: () => iZ,
+      U: () => DZ,
+      V: () => VZ,
+      W: () => tZ,
+      X: () => BZ,
+      _: () => af,
+      bb: () => Qf,
+      e: () => sf,
+      fb: () => PZ,
+      i: () => wZ,
+      l: () => dZ,
+      m: () => Gf,
+      q: () => OZ,
+      s: () => FZ,
+      w: () => RZ,
+      x: () => TZ,
+      y: () => EZ,
+      z: () => YZ
+    });
+    var aZ = QZ(1845),
+      sZ = QZ(1173),
+      GZ = QZ(23),
+      pZ = QZ(1608),
+      yZ = QZ(4543),
+      rZ = QZ(8169),
+      NZ = QZ(8367),
+      gZ = QZ(1e3),
+      IZ = QZ(6863);
+    let CZ, KZ = !1,
+      vZ = !1,
+      uZ = !1,
+      qZ = !1;
+    const zZ = 1300,
+      hZ = 3e3;
+    let oZ = 0,
+      nZ = !1;
+    const JZ = new IZ.e(Qf);
+    let cZ = !1,
+      bZ = 0;
+    const AZ = 2;
+    let WZ = !1,
+      SZ = !1,
+      LZ = !1;
+    const eZ = new Set,
+      MZ = new Set;
 
-    function Vi() {
-      return Di
+    function XZ() {
+      return KZ
     }
 
-    function Hi() {
-      return ti
+    function dZ() {
+      return cZ
     }
 
-    function Ei() {
-      return ki
+    function EZ() {
+      return LZ
     }
 
-    function fi() {
-      return (0, mi.E)() && !ki
+    function tZ() {
+      return (0, pZ.v)() && !LZ
     }
 
-    function Ni(ii) {
-      let ui = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-      if (ii !== ki) {
-        ki = ii;
-        for (const ii of [...ni]) ii(ki);
-        ui && Ru()
+    function iZ(ZZ) {
+      let fZ = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      if (ZZ !== LZ) {
+        LZ = ZZ;
+        for (const ZZ of [...MZ]) ZZ(LZ);
+        fZ && Qf()
       }
     }
 
-    function yi(ii) {
-      return ni.add(ii), () => {
-        ni.delete(ii)
+    function HZ(ZZ) {
+      return MZ.add(ZZ), () => {
+        MZ.delete(ZZ)
       }
     }
 
-    function Ki() {
-      (0, Gi.g)(li.x.Menu, (0, mi.E)() ? 0 : li.x.Menu)
+    function PZ() {
+      (0, rZ.e)(yZ.B.Menu, (0, pZ.v)() ? 0 : yZ.B.Menu)
     }
 
-    function ci() {
-      ti = !1, Ti = 0, Ki(), Ru()
+    function UZ() {
+      cZ = !1, bZ = 0, PZ(), Qf()
     }
 
-    function oi(ii) {
-      return ji.add(ii), () => {
-        ji.delete(ii)
+    function kZ(ZZ) {
+      return eZ.add(ZZ), () => {
+        eZ.delete(ZZ)
       }
     }
 
-    function Fi(ii) {
-      let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-      Zi = !1, ii !== Di && (Di = ii, Li(), Xi = !Di && gi, Di ? (Ji(), ti = !1, Ti = 0) : fi() && !gi && (ti = !0), gi = !1, Di && !fi() && Iu(), Su(ui), Xi && Ru())
+    function VZ(ZZ) {
+      let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+      vZ = !1, ZZ !== KZ && (KZ = ZZ, xZ(), uZ = !KZ && WZ, KZ ? (RZ(), cZ = !1, bZ = 0) : tZ() && !WZ && (cZ = !0), WZ = !1, KZ && !tZ() && yf(), Nf(fZ), uZ && Qf())
     }
 
-    function xi(ii) {
-      ri = ii
+    function DZ(ZZ) {
+      SZ = ZZ
     }
 
-    function ai() {
-      return ri
+    function YZ() {
+      return SZ
     }
 
-    function Ai() {
-      si = !0
+    function OZ() {
+      nZ = !0
     }
 
-    function Mi() {
-      si = !1, Oi.start()
+    function FZ() {
+      nZ = !1, JZ.start()
     }
 
-    function bi() {
-      document.fullscreenElement ? (ti = !1, Ru()) : si = !1
+    function TZ() {
+      document.fullscreenElement ? (cZ = !1, Qf()) : nZ = !1
     }
 
-    function Ji() {
-      si = !1, Oi.cancel()
+    function RZ() {
+      nZ = !1, JZ.cancel()
     }
 
-    function wi() {
-      return si || Oi.isPending()
+    function mZ() {
+      return nZ || JZ.isPending()
     }
 
-    function Bi() {
-      Zi = !1, Qi || !0 !== (0, Si.m)() || (Qi = !0, Pi = setTimeout(iu, zi))
+    function lZ() {
+      vZ = !1, qZ || !0 !== (0, IZ.n)() || (qZ = !0, CZ = setTimeout(jZ, zZ))
     }
 
-    function Li() {
-      Qi = !1, clearTimeout(Pi), Pi = void 0
+    function xZ() {
+      qZ = !1, clearTimeout(CZ), CZ = void 0
     }
 
-    function Ci() {
-      return (!Zi || performance.now() - di > Yi) && (Zi = (0, Ii.N)().lockPointer(), di = performance.now()), Zi
+    function wZ() {
+      return (!vZ || performance.now() - oZ > hZ) && (vZ = (0, NZ.N)().lockPointer(), oZ = performance.now()), vZ
     }
 
-    function iu() {
-      Pi = void 0, Uu() && eu() && Ci()
+    function jZ() {
+      CZ = void 0, Zf() && ff() && wZ()
     }
-    async function uu() {
-      if ((0, Si.i)()) return;
-      const ii = performance.now() + Yi;
+    async function BZ() {
+      if ((0, IZ.k)()) return;
+      const ZZ = performance.now() + hZ;
       for (;
-        (Zi || wi() || void 0 !== Pi) && performance.now() < ii;) await (0, Ri.e)()
+        (vZ || mZ() || void 0 !== CZ) && performance.now() < ZZ;) await (0, sZ.c)()
     }
 
-    function Uu() {
-      return fi() && !Di && !wi() && !ri && !(0, ei.l)()
+    function Zf() {
+      return tZ() && !KZ && !mZ() && !SZ && !(0, aZ.k)()
     }
 
-    function eu() {
-      return ((0, vi.d)(navigator.userAgent) ? Boolean(document.fullscreenElement) : Xi) || (0, Si.f)()
+    function ff() {
+      return ((0, gZ.c)(navigator.userAgent) ? Boolean(document.fullscreenElement) : uZ) || (0, IZ.i)()
     }
 
-    function Ru() {
-      fi() ? Uu() && !ti && eu() && Ci() : Di && !gi && Iu()
+    function Qf() {
+      tZ() ? Zf() && !cZ && ff() && wZ() : KZ && !WZ && yf()
     }
 
-    function Wu() {
-      ti ? (0, Si.i)() ? Gu() : Ti = qi : Ru()
+    function af() {
+      cZ ? (0, IZ.k)() ? pf() : bZ = AZ : Qf()
     }
 
-    function mu() {
-      Ti > 0 && 0 === --Ti && Gu()
+    function sf() {
+      bZ > 0 && 0 === --bZ && pf()
     }
 
-    function lu() {
-      Ti = 0
+    function Gf() {
+      bZ = 0
     }
 
-    function Gu() {
-      Uu() && !0 === (0, Si.m)() && Ci()
+    function pf() {
+      Zf() && !0 === (0, IZ.n)() && wZ()
     }
 
-    function Iu() {
-      gi = !0, (0, Ii.N)().unlockPointer()
+    function yf() {
+      WZ = !0, (0, NZ.N)().unlockPointer()
     }
 
-    function vu() {
-      Zi = !1, Xi = !1, Li(), Ji(), ri = !1, ti = !1, Ti = 0, gi = !1;
-      const ii = Di;
-      Di = !1, ii && Su(performance.now())
+    function rf() {
+      vZ = !1, uZ = !1, xZ(), RZ(), SZ = !1, cZ = !1, bZ = 0, WZ = !1;
+      const ZZ = KZ;
+      KZ = !1, ZZ && Nf(performance.now())
     }
 
-    function Su(ii) {
-      for (const ui of [...ji]) ui(Di, ii);
-      Wi.h.dS("pointerLockUpdate", Di)
+    function Nf(ZZ) {
+      for (const fZ of [...eZ]) fZ(KZ, ZZ);
+      GZ.l.jI("pointerLockUpdate", KZ)
     }
   },
-  42813: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Xi,
-      c: () => Qi,
-      f: () => zi,
-      j: () => vi,
-      l: () => Zi,
-      p: () => Pi,
-      r: () => Ii,
-      s: () => Di,
-      w: () => Si
+  43382: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => uZ,
+      f: () => qZ,
+      i: () => zZ,
+      j: () => gZ,
+      n: () => vZ,
+      r: () => CZ,
+      u: () => NZ,
+      w: () => KZ,
+      z: () => IZ
     });
-    var ei = Ui(41550);
-    const Ri = {
+    var aZ = QZ(42048);
+    const sZ = {
       memoryBytes: () => 0,
       busy: () => !1
     };
-    let Wi = null,
-      mi = null,
-      li = null,
-      Gi = Ri;
+    let GZ = null,
+      pZ = null,
+      yZ = null,
+      rZ = sZ;
 
-    function Ii(ii) {
-      Wi = ii
+    function NZ(ZZ) {
+      GZ = ZZ
     }
 
-    function vi() {
-      return Wi
+    function gZ() {
+      return GZ
     }
 
-    function Si(ii) {
-      mi = ii, Gi = null === ii ? Ri : arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ri
+    function IZ(ZZ) {
+      pZ = ZZ, rZ = null === ZZ ? sZ : arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sZ
     }
 
-    function Pi() {
-      return mi
+    function CZ() {
+      return pZ
     }
 
-    function Di(ii) {
-      li = ii
+    function KZ(ZZ) {
+      yZ = ZZ
     }
 
-    function Zi() {
-      return li
+    function vZ() {
+      return yZ
     }
 
-    function Xi() {
-      var ii, ui;
-      return !0 === (null === (ii = mi) || void 0 === ii || null === (ui = ii.currentViewer) || void 0 === ui ? void 0 : ui.inPlayback)
+    function uZ() {
+      var ZZ, fZ;
+      return !0 === (null === (ZZ = pZ) || void 0 === ZZ || null === (fZ = ZZ.currentViewer) || void 0 === fZ ? void 0 : fZ.inPlayback)
     }
 
-    function Qi(ii, ui, Ui) {
-      let Ri = "off";
-      return !0 === (null === ii || void 0 === ii ? void 0 : ii.recording) ? Ri = "rec" : ui ? Ri = "busy" : !0 === (null === ii || void 0 === ii ? void 0 : ii.clipping) && (Ri = "clip"), "off" === Ri && 0 === Ui ? null : {
-        recState: Ri,
-        recorderMiB: Math.round(Ui / ei.h)
+    function qZ(ZZ, fZ, QZ) {
+      let sZ = "off";
+      return !0 === (null === ZZ || void 0 === ZZ ? void 0 : ZZ.recording) ? sZ = "rec" : fZ ? sZ = "busy" : !0 === (null === ZZ || void 0 === ZZ ? void 0 : ZZ.clipping) && (sZ = "clip"), "off" === sZ && 0 === QZ ? null : {
+        recState: sZ,
+        recorderMiB: Math.round(QZ / aZ.f)
       }
     }
 
-    function zi() {
-      var ii, ui;
-      return Qi(null !== (ii = null === (ui = mi) || void 0 === ui ? void 0 : ui.recorder.current) && void 0 !== ii ? ii : null, Gi.busy(), Gi.memoryBytes())
+    function zZ() {
+      var ZZ, fZ;
+      return qZ(null !== (ZZ = null === (fZ = pZ) || void 0 === fZ ? void 0 : fZ.recorder.current) && void 0 !== ZZ ? ZZ : null, rZ.busy(), rZ.memoryBytes())
     }
   },
-  43931: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      B: () => Ni,
-      C: () => ki,
-      G: () => gi,
-      K: () => Ti,
-      O: () => ni,
-      R: () => si,
-      S: () => Oi,
-      V: () => Qi,
-      Y: () => ri,
-      ab: () => Hi,
-      e: () => Ri,
-      eb: () => Zi,
-      g: () => fi,
-      hb: () => Ki,
-      j: () => Ei,
-      lb: () => Yi,
-      mb: () => zi,
-      n: () => Vi,
-      nb: () => di,
-      p: () => Di,
-      pb: () => ti,
-      r: () => Xi,
-      t: () => ji,
-      v: () => yi,
-      z: () => qi
+  44516: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => rZ
     });
-    var ei = Ui(3948);
-    const Ri = {
+    var aZ = QZ(44519),
+      sZ = QZ(42990);
+
+    function GZ(ZZ) {
+      return {
+        current: () => ZZ,
+        watch: () => () => {}
+      }
+    }
+
+    function pZ() {}
+    const yZ = Object.freeze([0, 0, 0]),
+      rZ = {
+        states: {
+          health: GZ({
+            health: null,
+            maxHealth: null,
+            shield: null,
+            maxShield: null
+          }),
+          inventory: GZ({
+            player: [],
+            chestOrCreative: [],
+            chest: null,
+            creative: !1,
+            selectedSlot: 0,
+            freeSlots: 0
+          }),
+          hotbar: GZ({
+            items: [],
+            ammo: 0,
+            selectedSlot: null
+          }),
+          stationItems: GZ({
+            enchantable: {},
+            salvageable: {}
+          }),
+          itemInfo: GZ({}),
+          creativeVisibility: GZ({
+            publicLobby: !1,
+            shownInGame: {}
+          }),
+          aura: GZ(null),
+          heldItemAim: GZ({
+            gun: !1,
+            aimable: !1,
+            chargeName: null,
+            dashName: null
+          }),
+          crouching: GZ(!1),
+          gliderBoostFuel: GZ(0),
+          flight: GZ({
+            canFly: !1,
+            flying: !1
+          }),
+          crafting: GZ({
+            focus: null,
+            recipes: [],
+            detail: null
+          }),
+          players: GZ({
+            ids: [],
+            byId: {},
+            localId: null
+          }),
+          lobbyLeaderboardRows: GZ({}),
+          fullInventory: GZ(!1),
+          crosshairTarget: GZ({
+            interactPrompt: null,
+            blockText: null,
+            neededTool: null
+          }),
+          localPlayerAlive: GZ(!0),
+          freeCamera: GZ({
+            allowed: !1,
+            movesFly: !1
+          }),
+          replay: GZ(null),
+          replayEdits: GZ(null),
+          replayRecorder: GZ(sZ.c),
+          replayVideoExporting: GZ(!1)
+        },
+        events: {
+          hotbarSlotRequested: {
+            watch: () => () => {}
+          },
+          hotbarScrolled: {
+            watch: () => () => {}
+          },
+          hotbarDropRequested: {
+            watch: () => () => {}
+          },
+          inventoryDropRequested: {
+            watch: () => () => {}
+          },
+          numberKeyPressed: {
+            watch: () => () => {}
+          },
+          chestToggled: {
+            watch: () => () => {}
+          },
+          chestRefreshed: {
+            watch: () => () => {}
+          },
+          inventorySynced: {
+            watch: () => () => {}
+          },
+          enchantingTableOpened: {
+            watch: () => () => {}
+          },
+          cosmeticsUpdated: {
+            watch: () => () => {}
+          },
+          shotDamageToShow: {
+            watch: () => () => {}
+          },
+          boardEditRequested: {
+            watch: () => () => {}
+          },
+          kill: {
+            watch: () => () => {}
+          },
+          chatReceived: {
+            watch: () => () => {}
+          },
+          chatRemoved: {
+            watch: () => () => {}
+          },
+          ironChestOpenRequested: {
+            watch: () => () => {}
+          },
+          localEffectUpdated: {
+            watch: () => () => {}
+          },
+          localPlayerAliveSet: {
+            watch: () => () => {}
+          },
+          replayUiActionRequested: {
+            watch: () => () => {}
+          },
+          replayViewerRequested: {
+            watch: () => () => {}
+          }
+        },
+        commands: {
+          selectHotbarSlot: pZ,
+          removeInventoryItem: () => !1,
+          swapInventorySlots: () => !1,
+          moveInventoryItem: () => !1,
+          quickMoveInventoryItem: () => null,
+          closeChest: pZ,
+          setInventoryOpen: pZ,
+          changeIronChestPasskey: pZ,
+          dragReplayCamera: pZ,
+          applyTemporaryThirdPerson: pZ,
+          holdEmoteWheel: pZ,
+          recordFlyingMiddleText: pZ,
+          focusCrafting: pZ,
+          craftRecipe: () => ({
+            pI: 0,
+            jN: null,
+            amountAddedToSlot: 0
+          }),
+          salvageItem: () => !1,
+          enchantItem: pZ,
+          setShopOpen: pZ,
+          buyShopItem: pZ,
+          saveBedwarsQuickBuy: pZ,
+          setLobbyPromoShown: pZ,
+          lobbyManage: pZ,
+          sendChatMessage: () => !1,
+          ignorePlayer: pZ,
+          reportPlayer: pZ,
+          reportWorldCodeChat: pZ,
+          requestDiscordReportKey: pZ,
+          reportLobbyOrGame: pZ,
+          playEmote: pZ,
+          updateMyCosmetic: pZ,
+          writeOnBoard: pZ,
+          writeBook: pZ,
+          writeNameTag: pZ,
+          setCustomLobbyBlock: pZ,
+          openIronChest: pZ,
+          sendCodeCollab: pZ,
+          clickCodeBlock: pZ,
+          bindCustomButtonKeys: pZ,
+          pressCustomButton: pZ,
+          moveReplayFreecam: pZ,
+          holdReplayFreecamVertical: pZ,
+          respawn: pZ,
+          wakeUp: pZ,
+          requestLeaderboard: pZ,
+          completeTask: pZ,
+          setServerCookie: pZ,
+          achievementRequest: pZ,
+          answerUiRequest: pZ,
+          chooseRewardedAd: pZ,
+          answerCreatorPurchase: pZ,
+          setCameraZoom: pZ,
+          setFreeCameraMovesFly: pZ,
+          setBlockHighlight: pZ,
+          setCrosshairInteractPrompt: pZ,
+          setLookSensitivity: pZ,
+          replayAction: pZ,
+          setReplayPlaying: pZ,
+          seekReplay: pZ,
+          setReplayCameraMode: pZ,
+          syncReplayCameraMode: pZ,
+          setReplayCameraKeyframe: pZ,
+          moveReplayCameraKeyframe: pZ,
+          deleteReplayCameraKeyframes: pZ,
+          setReplayPlaybackMark: pZ,
+          playReplayFromStart: pZ,
+          cropReplay: () => !1,
+          holdReplayForShaderPackFailure: pZ,
+          exportReplayVideo: pZ,
+          toggleRecording: pZ,
+          saveClip: pZ,
+          setRecorderPrefs: pZ,
+          setReplayViewerOpen: pZ
+        },
+        queries: {
+          enchantingOffer: () => ({
+            perks: [],
+            options: []
+          }),
+          worldCodeAiChunk: () => aZ.e,
+          worldCodeAiGameState: () => aZ.g
+        },
+        lookups: {
+          localPos: () => yZ,
+          targetedBlockPos: () => null,
+          blockAtViewPoint: () => null,
+          momentumFrac: () => 0,
+          screenPos: () => ({
+            x: 0,
+            y: 0
+          }),
+          cameraZoom: () => 0,
+          freeCameraPos: () => null,
+          blocksStandingOn: () => [],
+          dropAhead: () => !1,
+          replayCamera: () => null,
+          leaveGameReloadsPage: () => !1,
+          codeBlockClickable: () => !1
+        }
+      }
+  },
+  44466: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      $: () => oZ,
+      C: () => LZ,
+      D: () => WZ,
+      H: () => bZ,
+      J: () => MZ,
+      K: () => nZ,
+      L: () => JZ,
+      N: () => qZ,
+      R: () => SZ,
+      U: () => dZ,
+      V: () => vZ,
+      X: () => PZ,
+      Y: () => hZ,
+      _: () => zZ,
+      b: () => sZ,
+      bb: () => cZ,
+      c: () => tZ,
+      g: () => EZ,
+      j: () => XZ,
+      m: () => KZ,
+      n: () => uZ,
+      r: () => eZ,
+      t: () => HZ,
+      w: () => AZ,
+      z: () => iZ
+    });
+    var aZ = QZ(3957);
+    const sZ = {
       Chat: 49,
       UiRequestResponded: 91,
       CodeCollab: 89,
@@ -323,148 +583,148 @@ export const modules = {
       LobbyManage: 96
     };
 
-    function Wi(ii, ui) {
-      return !ArrayBuffer.isView(ii) || ii instanceof DataView ? Array.isArray(ii) ? ii.map((ii => ui(ii))) : ii : Array.from(ii, (ii => ui(ii)))
+    function GZ(ZZ, fZ) {
+      return !ArrayBuffer.isView(ZZ) || ZZ instanceof DataView ? Array.isArray(ZZ) ? ZZ.map((ZZ => fZ(ZZ))) : ZZ : Array.from(ZZ, (ZZ => fZ(ZZ)))
     }
 
-    function mi(ii) {
-      if ("string" !== typeof ii) return ii;
-      for (let ui = 0; ui < ii.length; ui++) {
-        const Ui = ii.charCodeAt(ui);
-        if (Ui >= 55296 && Ui <= 57343) return Gi.decode(li.encode(ii))
+    function pZ(ZZ) {
+      if ("string" !== typeof ZZ) return ZZ;
+      for (let fZ = 0; fZ < ZZ.length; fZ++) {
+        const QZ = ZZ.charCodeAt(fZ);
+        if (QZ >= 55296 && QZ <= 57343) return rZ.decode(yZ.encode(ZZ))
       }
-      return ii
+      return ZZ
     }
-    const li = new TextEncoder,
-      Gi = new TextDecoder;
+    const yZ = new TextEncoder,
+      rZ = new TextDecoder;
 
-    function Ii(ii) {
-      return ii
+    function NZ(ZZ) {
+      return ZZ
     }
-    let vi;
+    let gZ;
 
-    function Si(ii) {
-      return null === ii || "object" !== typeof ii ? ii : [mi(ii.policy), mi(ii.GI)]
-    }
-
-    function Pi(ii) {
-      return null === ii || "object" !== typeof ii ? ii : [Wi(ii.Ue, Ii), Wi(ii.iI, Ii)]
+    function IZ(ZZ) {
+      return null === ZZ || "object" !== typeof ZZ ? ZZ : [pZ(ZZ.policy), pZ(ZZ.Fp)]
     }
 
-    function Di(ii) {
-      return null === (ui = ii) || "object" !== typeof ui ? ui : [mi(ui.Bv), mi(ui.pv)];
-      var ui
+    function CZ(ZZ) {
+      return null === ZZ || "object" !== typeof ZZ ? ZZ : [GZ(ZZ.Ds, NZ), GZ(ZZ.ty, NZ)]
     }
 
-    function Zi(ii) {
-      return null === (ui = ii) || "object" !== typeof ui ? ui : [ui.id, ui.accepted];
-      var ui
+    function KZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [pZ(fZ.hg), pZ(fZ.og)];
+      var fZ
     }
 
-    function Xi(ii) {
-      return null === (ui = ii) || "object" !== typeof ui ? ui : [ui.kU, mi(ui.jU), ui.nU, mi(ui.EU), ui.KU, ui.cU, ui.RS, mi(ui.WS), mi(ui.mS)];
-      var ui
+    function vZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [fZ.id, fZ.accepted];
+      var fZ
     }
 
-    function Qi(ii) {
-      return null === (ui = ii) || "object" !== typeof ui ? ui : [Wi(ui.cv, Ii), ui.ov];
-      var ui
+    function uZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [fZ.kf, pZ(fZ.Vf), fZ.Df, pZ(fZ.Ff), fZ.lf, fZ.wf, fZ.Mg, pZ(fZ.Xg), pZ(fZ.dg)];
+      var fZ
     }
 
-    function zi(ii) {
-      return null === (ui = ii) || "object" !== typeof ui ? ui : [Wi(ui.UI, (ii => mi(ii))), mi(ui.eI), ui.RI];
-      var ui
+    function qZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [GZ(fZ.Bg, NZ), fZ.ZI];
+      var fZ
     }
 
-    function Yi(ii) {
-      return null === (ui = ii) || "object" !== typeof ui ? ui : [Wi(ui.Uv, Ii), mi(ui.ev), mi(ui.Rv), ui.Wv];
-      var ui
+    function zZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [GZ(fZ.ag, (ZZ => pZ(ZZ))), pZ(fZ.sg), fZ.Gg];
+      var fZ
     }
 
-    function di(ii) {
-      return null === (ui = ii) || "object" !== typeof ui ? ui : [mi(ui.lU), mi(ui.GU)];
-      var ui
+    function hZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [GZ(fZ.Sy, NZ), pZ(fZ.Ly), pZ(fZ.ey), fZ.My];
+      var fZ
     }
 
-    function si(ii) {
-      return null === (ui = ii) || "object" !== typeof ui ? ui : [mi(ui.Fv)];
-      var ui
+    function oZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [pZ(fZ.JZ), pZ(fZ.cZ)];
+      var fZ
     }
 
-    function Oi(ii) {
-      return mi(ii)
+    function nZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [pZ(fZ.Xy)];
+      var fZ
     }
 
-    function ti(ii) {
-      return null === (ui = ii) || "object" !== typeof ui ? ui : [mi(ui.xv), mi(ui.av), mi(ui.policy), mi(ui.GI), Wi(ui.Av, (ii => mi(ii)))];
-      var ui
+    function JZ(ZZ) {
+      return pZ(ZZ)
     }
 
-    function Ti(ii) {
-      return Si(ii)
+    function cZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [pZ(fZ.jp), pZ(fZ.Bp), pZ(fZ.policy), pZ(fZ.Fp), GZ(fZ.Zy, (ZZ => pZ(ZZ)))];
+      var fZ
     }
 
-    function qi(ii) {
-      return Si(ii)
+    function bZ(ZZ) {
+      return IZ(ZZ)
     }
 
-    function gi(ii) {
-      return null === (ui = ii) || "object" !== typeof ui ? ui : [mi(ui.uI)];
-      var ui
+    function AZ(ZZ) {
+      return IZ(ZZ)
     }
 
-    function ri(ii) {
-      return ii
+    function WZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [pZ(fZ.wI)];
+      var fZ
     }
 
-    function ki(ii) {
-      return null === (ui = ii) || "object" !== typeof ui ? ui : [mi(ui.wG), mi(ui.pG)];
-      var ui
+    function SZ(ZZ) {
+      return ZZ
     }
 
-    function ji(ii) {
-      return mi(ii)
+    function LZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [pZ(fZ.YI), pZ(fZ.OI)];
+      var fZ
     }
 
-    function ni(ii) {
-      return Pi(ii)
+    function eZ(ZZ) {
+      return pZ(ZZ)
     }
 
-    function Vi(ii) {
-      return Pi(ii)
+    function MZ(ZZ) {
+      return CZ(ZZ)
     }
 
-    function Hi(ii) {
-      return null === (ui = ii) || "object" !== typeof ui ? ui : [mi(ui.Mv)];
-      var ui
+    function XZ(ZZ) {
+      return CZ(ZZ)
     }
 
-    function Ei(ii) {
-      return (vi ??= (0, ei.d)().map((ii => ii.name)), vi).map((ui => {
-        return "string" === typeof(Ui = ii[ui]) ? mi(Ui) : Wi(Ui, Ii);
-        var Ui
+    function dZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [pZ(fZ.Hy)];
+      var fZ
+    }
+
+    function EZ(ZZ) {
+      return (gZ ??= (0, aZ.g)().map((ZZ => ZZ.name)), gZ).map((fZ => {
+        return "string" === typeof(QZ = ZZ[fZ]) ? pZ(QZ) : GZ(QZ, NZ);
+        var QZ
       }))
     }
 
-    function fi(ii) {
-      return mi(ii)
+    function tZ(ZZ) {
+      return pZ(ZZ)
     }
 
-    function Ni(ii) {
-      return null === (ui = ii) || "object" !== typeof ui ? ui : [mi(ui.mI), mi(ui.lI)];
-      var ui
+    function iZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [pZ(fZ.Py), pZ(fZ.Uy)];
+      var fZ
     }
 
-    function yi(ii) {
-      return null === (ui = ii) || "object" !== typeof ui ? ui : [mi(ui.Lv), ui.accepted, ui.Cv];
-      var ui
+    function HZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [pZ(fZ.tp), fZ.accepted, fZ.Hp];
+      var fZ
     }
 
-    function Ki(ii) {
-      return null === (ui = ii) || "object" !== typeof ui ? ui : [ui.zv, ui.Yv, ui.dv];
-      var ui
+    function PZ(ZZ) {
+      return null === (fZ = ZZ) || "object" !== typeof fZ ? fZ : [fZ.fI, fZ.QI, fZ.aI];
+      var fZ
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

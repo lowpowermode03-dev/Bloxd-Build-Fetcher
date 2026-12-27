@@ -1,17 +1,17 @@
 export const id = 71;
 export const ids = [71];
 export const modules = {
-  10753: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      e: () => vi,
-      g: () => Si,
-      k: () => li,
-      l: () => mi,
-      n: () => Gi
+  13985: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => gZ,
+      f: () => IZ,
+      j: () => yZ,
+      l: () => pZ,
+      m: () => rZ
     });
-    var ei = Ui(1058);
-    const Ri = new Set(["NT 10.0", "10", "10.15.7", "10.15"]),
-      Wi = {
+    var aZ = QZ(1065);
+    const sZ = new Set(["NT 10.0", "10", "10.15.7", "10.15"]),
+      GZ = {
         client_hints: "client hints",
         ios_app: "the iOS app's",
         in_app_browser: "the in-app browser's iOS token",
@@ -20,287 +20,287 @@ export const modules = {
         frozen_user_agent: "user agent, which may be frozen"
       };
 
-    function mi(ii) {
-      if ("ios" === ii.os) return function(ii) {
-        if (null !== ii.appIosVersion) return {
-          version: ii.appIosVersion,
+    function pZ(ZZ) {
+      if ("ios" === ZZ.os) return function(ZZ) {
+        if (null !== ZZ.appIosVersion) return {
+          version: ZZ.appIosVersion,
           source: "ios_app"
         };
-        const ui = (0, ei.c)(ii.userAgent);
-        if (null !== ui) return {
-          version: ui,
+        const fZ = (0, aZ.h)(ZZ.userAgent);
+        if (null !== fZ) return {
+          version: fZ,
           source: "in_app_browser"
         };
         const {
-          browser: Ui,
-          os: Ri
-        } = ii.agent;
-        if ("Safari" === Ui.name && Ui.version) return {
-          version: Ui.version,
+          browser: QZ,
+          os: sZ
+        } = ZZ.agent;
+        if ("Safari" === QZ.name && QZ.version) return {
+          version: QZ.version,
           source: "safari"
         };
-        const Wi = Ri.version;
-        if ("iOS" !== Ri.name || !Wi) return {
+        const GZ = sZ.version;
+        if ("iOS" !== sZ.name || !GZ) return {
           source: "none",
           why: "a desktop user agent"
         };
-        const [mi, li = 0] = Wi.split(".").map(Number);
-        return mi < 18 || 18 === mi && li < 6 ? {
-          version: Wi,
+        const [pZ, yZ = 0] = GZ.split(".").map(Number);
+        return pZ < 18 || 18 === pZ && yZ < 6 ? {
+          version: GZ,
           source: "user_agent"
         } : {
           source: "none",
-          why: `the user agent says ${Wi}, frozen from iOS 26`
+          why: `the user agent says ${GZ}, frozen from iOS 26`
         }
-      }(ii);
-      const ui = ii.hintsPlatformVersion;
-      if (ui) return {
-        version: ui,
+      }(ZZ);
+      const fZ = ZZ.hintsPlatformVersion;
+      if (fZ) return {
+        version: fZ,
         source: "client_hints"
       };
-      const Ui = ii.agent.os.version;
-      return Ui ? {
-        version: Ui,
-        source: Ri.has(Ui) ? "frozen_user_agent" : "user_agent"
+      const QZ = ZZ.agent.os.version;
+      return QZ ? {
+        version: QZ,
+        source: sZ.has(QZ) ? "frozen_user_agent" : "user_agent"
       } : {
         source: "none"
       }
     }
 
-    function li(ii) {
-      const ui = mi(ii);
-      if ("none" === ui.source) return ui.why ? `? (${ui.why})` : "?";
-      const Ui = "client_hints" === ui.source && "windows" === ii.os ? `${Gi(ui.version)}, ` : "";
-      return `${ui.version} (${Ui}${Wi[ui.source]})`
+    function yZ(ZZ) {
+      const fZ = pZ(ZZ);
+      if ("none" === fZ.source) return fZ.why ? `? (${fZ.why})` : "?";
+      const QZ = "client_hints" === fZ.source && "windows" === ZZ.os ? `${rZ(fZ.version)}, ` : "";
+      return `${fZ.version} (${QZ}${GZ[fZ.source]})`
     }
 
-    function Gi(ii) {
-      const ui = parseInt(ii, 10);
-      return ui >= 13 ? "Windows 11" : ui >= 1 ? "Windows 10" : "Windows 8.1 or older"
+    function rZ(ZZ) {
+      const fZ = parseInt(ZZ, 10);
+      return fZ >= 13 ? "Windows 11" : fZ >= 1 ? "Windows 10" : "Windows 8.1 or older"
     }
 
-    function Ii(ii) {
-      var ui;
-      return (null !== (ui = ii.fullVersionList) && void 0 !== ui ? ui : []).filter((ii => {
+    function NZ(ZZ) {
+      var fZ;
+      return (null !== (fZ = ZZ.fullVersionList) && void 0 !== fZ ? fZ : []).filter((ZZ => {
         let {
-          brand: ui
-        } = ii;
-        return !/not.a.brand/i.test(ui)
+          brand: fZ
+        } = ZZ;
+        return !/not.a.brand/i.test(fZ)
       }))
     }
 
-    function vi(ii) {
-      var ui;
-      const Ui = Ii(ii),
-        ei = null !== (ui = Ui.find((ii => {
+    function gZ(ZZ) {
+      var fZ;
+      const QZ = NZ(ZZ),
+        aZ = null !== (fZ = QZ.find((ZZ => {
           let {
-            brand: ui
-          } = ii;
-          return "Chromium" !== ui
-        }))) && void 0 !== ui ? ui : Ui[0];
-      return null !== ei && void 0 !== ei ? ei : null
+            brand: fZ
+          } = ZZ;
+          return "Chromium" !== fZ
+        }))) && void 0 !== fZ ? fZ : QZ[0];
+      return null !== aZ && void 0 !== aZ ? aZ : null
     }
 
-    function Si(ii) {
-      const ui = Ii(ii).map((ii => {
+    function IZ(ZZ) {
+      const fZ = NZ(ZZ).map((ZZ => {
         let {
-          brand: ui,
-          version: Ui
-        } = ii;
-        return `${ui} ${Ui}`
+          brand: fZ,
+          version: QZ
+        } = ZZ;
+        return `${fZ} ${QZ}`
       }));
-      return `${ii.platform} ${ii.platformVersion||"?"}, ${ui.join(", ")||"?"}, ${ii.architecture||"?"} ${ii.bitness||"?"}-bit, model ${ii.model||"?"}, mobile ${ii.mobile}`
+      return `${ZZ.platform} ${ZZ.platformVersion||"?"}, ${fZ.join(", ")||"?"}, ${ZZ.architecture||"?"} ${ZZ.bitness||"?"}-bit, model ${ZZ.model||"?"}, mobile ${ZZ.mobile}`
     }
   },
-  42834: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      ReplayPostHog: () => KU
+  43395: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      ReplayPostHog: () => UQ
     });
-    var ei = Ui(6019),
-      Ri = Ui(42838),
-      Wi = Ui(42823);
-    class mi {
-      constructor(ii) {
-        this.replay = ii, this.unsent = []
+    var aZ = QZ(6124),
+      sZ = QZ(43398),
+      GZ = QZ(43390);
+    class pZ {
+      constructor(ZZ) {
+        this.replay = ZZ, this.unsent = []
       }
-      add(ii, ui) {
+      add(ZZ, fZ) {
         this.unsent.push({
-          tag: ii,
-          payload: ui
+          tag: ZZ,
+          payload: fZ
         }), this.send()
       }
       send() {
         for (; this.unsent.length > 0 && this.replay.addReplayMarker(this.unsent[0].tag, this.unsent[0].payload, !0);) this.unsent.shift()
       }
     }
-    const li = new Set(["partycode", "lobby", "vm", "invite", "invitecode", "code", "token", "access_token", "id_token", "refresh_token", "auth", "key", "state", "ticket", "jointicket", "secret", "password", "sig", "signature"]),
-      Gi = new Set(["gclid", "gclsrc", "dclid", "gbraid", "wbraid", "fbclid", "msclkid", "twclid", "li_fat_id", "igshid", "ttclid", "rdt_cid", "epik", "qclid", "sccid", "oppref", "bfcid", "irclid", "_kx", "_gl", "yclid", "srsltid", "mc_eid", "s_kwcid", "ef_id", "_hsenc", "mkt_tok"]),
-      Ii = "redacted",
-      vi = /([?&#])([^=&#?\s"']+)=([^&#?\s"'<>\\]*)/g,
-      Si = /(\/play\/[^/?#\s"'<>\\]+\/)[^/?#\s"'<>\\]+/gi,
-      Pi = /\/play\//i,
-      Di = /lobby|party/i;
+    const yZ = new Set(["partycode", "lobby", "vm", "invite", "invitecode", "code", "token", "access_token", "id_token", "refresh_token", "auth", "key", "state", "ticket", "jointicket", "secret", "password", "sig", "signature"]),
+      rZ = new Set(["gclid", "gclsrc", "dclid", "gbraid", "wbraid", "fbclid", "msclkid", "twclid", "li_fat_id", "igshid", "ttclid", "rdt_cid", "epik", "qclid", "sccid", "oppref", "bfcid", "irclid", "_kx", "_gl", "yclid", "srsltid", "mc_eid", "s_kwcid", "ef_id", "_hsenc", "mkt_tok"]),
+      NZ = "redacted",
+      gZ = /([?&#])([^=&#?\s"']+)=([^&#?\s"'<>\\]*)/g,
+      IZ = /(\/play\/[^/?#\s"'<>\\]+\/)[^/?#\s"'<>\\]+/gi,
+      CZ = /\/play\//i,
+      KZ = /lobby|party/i;
 
-    function Zi(ii) {
+    function vZ(ZZ) {
       try {
-        return decodeURIComponent(ii)
+        return decodeURIComponent(ZZ)
       } catch {
         return null
       }
     }
 
-    function Xi(ii) {
-      const ui = ii.includes("%") ? Zi(ii) : null;
-      if (null === ui || ui === ii) return ii;
-      let Ui = Qi(`?${ui}`).slice(1);
-      return Ui === ui && (Ui = Xi(ui)), Ui === ui ? ii : encodeURIComponent(Ui)
+    function uZ(ZZ) {
+      const fZ = ZZ.includes("%") ? vZ(ZZ) : null;
+      if (null === fZ || fZ === ZZ) return ZZ;
+      let QZ = qZ(`?${fZ}`).slice(1);
+      return QZ === fZ && (QZ = uZ(fZ)), QZ === fZ ? ZZ : encodeURIComponent(QZ)
     }
 
-    function Qi(ii) {
-      return ii.includes("=") || Pi.test(ii) ? ii.replace(vi, ((ii, ui, Ui, ei) => {
-        var Ri;
-        const Wi = (null !== (Ri = Zi(Ui)) && void 0 !== Ri ? Ri : Ui).toLowerCase();
-        if (li.has(Wi)) return `${ui}${Ui}=${Ii}`;
-        if (Gi.has(Wi) && "" !== ei) return `${ui}${Ui}=<masked>`;
-        const mi = Xi(ei);
-        return mi === ei ? ii : `${ui}${Ui}=${mi}`
-      })).replace(Si, `$1${Ii}`) : ii
+    function qZ(ZZ) {
+      return ZZ.includes("=") || CZ.test(ZZ) ? ZZ.replace(gZ, ((ZZ, fZ, QZ, aZ) => {
+        var sZ;
+        const GZ = (null !== (sZ = vZ(QZ)) && void 0 !== sZ ? sZ : QZ).toLowerCase();
+        if (yZ.has(GZ)) return `${fZ}${QZ}=${NZ}`;
+        if (rZ.has(GZ) && "" !== aZ) return `${fZ}${QZ}=<masked>`;
+        const pZ = uZ(aZ);
+        return pZ === aZ ? ZZ : `${fZ}${QZ}=${pZ}`
+      })).replace(IZ, `$1${NZ}`) : ZZ
     }
-    const zi = new Set(["href", "src", "srcset", "action", "formaction", "poster", "xlink:href"]);
+    const zZ = new Set(["href", "src", "srcset", "action", "formaction", "poster", "xlink:href"]);
 
-    function Yi(ii, ui) {
-      return zi.has(ii.toLowerCase()) ? Qi(ui) : ui
-    }
-
-    function di(ii) {
-      return Di.test(ii) ? Ii : Qi(ii)
+    function hZ(ZZ, fZ) {
+      return zZ.has(ZZ.toLowerCase()) ? qZ(fZ) : fZ
     }
 
-    function si(ii) {
-      if (ii)
-        for (const [ui, Ui] of Object.entries(ii)) "string" === typeof Ui && (ii[ui] = Qi(Ui))
+    function oZ(ZZ) {
+      return KZ.test(ZZ) ? NZ : qZ(ZZ)
     }
 
-    function Oi(ii) {
-      var ui;
-      Array.isArray(ii.payload) && (ii.payload = (ui = ii.payload).some((ii => "string" === typeof ii && Di.test(ii))) ? [JSON.stringify(Ii)] : ui.map((ii => "string" === typeof ii ? Qi(ii) : ii))), Array.isArray(ii.trace) && (ii.trace = ii.trace.map((ii => "string" === typeof ii ? Qi(ii) : ii)))
+    function nZ(ZZ) {
+      if (ZZ)
+        for (const [fZ, QZ] of Object.entries(ZZ)) "string" === typeof QZ && (ZZ[fZ] = qZ(QZ))
     }
 
-    function ti(ii) {
-      if (null === ii) return null;
-      const ui = ii.properties.$snapshot_data;
-      return si(ii.properties), si(ii.properties.$set), si(ii.properties.$set_once), si(ii.$set), si(ii.$set_once),
-        function(ii) {
-          if (Array.isArray(ii))
-            for (const ui of ii) {
-              const ii = null === ui || void 0 === ui ? void 0 : ui.data;
-              if (!ii || "object" !== typeof ii) continue;
-              "string" === typeof ii.href && (ii.href = Qi(ii.href));
-              const Ui = ii.payload;
-              Ui && "object" === typeof Ui && (ui.type === ei.e.Plugin && "string" === typeof ii.plugin && ii.plugin.includes("console") ? Oi(Ui) : si(Ui))
+    function JZ(ZZ) {
+      var fZ;
+      Array.isArray(ZZ.payload) && (ZZ.payload = (fZ = ZZ.payload).some((ZZ => "string" === typeof ZZ && KZ.test(ZZ))) ? [JSON.stringify(NZ)] : fZ.map((ZZ => "string" === typeof ZZ ? qZ(ZZ) : ZZ))), Array.isArray(ZZ.trace) && (ZZ.trace = ZZ.trace.map((ZZ => "string" === typeof ZZ ? qZ(ZZ) : ZZ)))
+    }
+
+    function cZ(ZZ) {
+      if (null === ZZ) return null;
+      const fZ = ZZ.properties.$snapshot_data;
+      return nZ(ZZ.properties), nZ(ZZ.properties.$set), nZ(ZZ.properties.$set_once), nZ(ZZ.$set), nZ(ZZ.$set_once),
+        function(ZZ) {
+          if (Array.isArray(ZZ))
+            for (const fZ of ZZ) {
+              const ZZ = null === fZ || void 0 === fZ ? void 0 : fZ.data;
+              if (!ZZ || "object" !== typeof ZZ) continue;
+              "string" === typeof ZZ.href && (ZZ.href = qZ(ZZ.href));
+              const QZ = ZZ.payload;
+              QZ && "object" === typeof QZ && (fZ.type === aZ.e.Plugin && "string" === typeof ZZ.plugin && ZZ.plugin.includes("console") ? JZ(QZ) : nZ(QZ))
             }
-        }(ui), ii
+        }(fZ), ZZ
     }
-    const Ti = new Set(["class", "id", "rel", "type", "role", "tabindex", "width", "height", "dir", "lang", "disabled", "hidden", "checked", "selected", "readonly", "draggable", "media", "charset", "crossorigin", "aria-hidden", "aria-expanded", "aria-selected", "aria-pressed", "aria-checked", "aria-disabled", "xmlns", "viewbox", "d", "fill", "stroke", "stroke-width", "transform", "x", "y", "cx", "cy", "r", "points", "x1", "y1", "x2", "y2", "rx", "ry", "opacity", "fill-rule", "clip-rule", "stroke-linecap", "stroke-linejoin", "preserveaspectratio", "xmlns:xlink", "colspan", "rowspan"]),
-      qi = new Set(["_csstext", "rr_width", "rr_height", "rr_left", "rr_top", "rr_position", "rr_transform", "rr_display", "rr_scrollleft", "rr_scrolltop", "rr_mediastate", "rr_open_mode"]),
-      gi = new Set(["data-pad-key", "data-pad-repeat"]),
-      ri = new Set(["href", "src", "srcset", "xlink:href"]),
-      ki = new Set(["title", "$title", "message", "detail", "game_display_name"]),
-      ji = "img, picture, video";
+    const bZ = new Set(["class", "id", "rel", "type", "role", "tabindex", "width", "height", "dir", "lang", "disabled", "hidden", "checked", "selected", "readonly", "draggable", "media", "charset", "crossorigin", "aria-hidden", "aria-expanded", "aria-selected", "aria-pressed", "aria-checked", "aria-disabled", "xmlns", "viewbox", "d", "fill", "stroke", "stroke-width", "transform", "x", "y", "cx", "cy", "r", "points", "x1", "y1", "x2", "y2", "rx", "ry", "opacity", "fill-rule", "clip-rule", "stroke-linecap", "stroke-linejoin", "preserveaspectratio", "xmlns:xlink", "colspan", "rowspan"]),
+      AZ = new Set(["_csstext", "rr_width", "rr_height", "rr_left", "rr_top", "rr_position", "rr_transform", "rr_display", "rr_scrollleft", "rr_scrolltop", "rr_mediastate", "rr_open_mode"]),
+      WZ = new Set(["data-pad-key", "data-pad-repeat"]),
+      SZ = new Set(["href", "src", "srcset", "xlink:href"]),
+      LZ = new Set(["title", "$title", "message", "detail", "game_display_name"]),
+      eZ = "img, picture, video";
 
-    function ni(ii, ui, Ui) {
-      const ei = ii.toLowerCase();
-      return "style" === ei ? ui.replace(/url\((?:"[^"]*"|'[^']*'|[^)]*)\)/gi, "none") : ri.has(ei) && "A" !== Ui.tagName ? Yi(ii, ui) : Ti.has(ei) || qi.has(ei) || ei.startsWith("data-pad-") && !gi.has(ei) ? ui : ui.replace(/\S/g, "*")
+    function MZ(ZZ, fZ, QZ) {
+      const aZ = ZZ.toLowerCase();
+      return "style" === aZ ? fZ.replace(/url\((?:"[^"]*"|'[^']*'|[^)]*)\)/gi, "none") : SZ.has(aZ) && "A" !== QZ.tagName ? hZ(ZZ, fZ) : bZ.has(aZ) || AZ.has(aZ) || aZ.startsWith("data-pad-") && !WZ.has(aZ) ? fZ : fZ.replace(/\S/g, "*")
     }
 
-    function Vi(ii) {
-      if (!/^(https?:\/\/|\/)/i.test(ii)) return ii;
-      let ui;
+    function XZ(ZZ) {
+      if (!/^(https?:\/\/|\/)/i.test(ZZ)) return ZZ;
+      let fZ;
       try {
-        ui = new URL(ii, "https://bloxd.invalid")
+        fZ = new URL(ZZ, "https://bloxd.invalid")
       } catch {
-        return ii
+        return ZZ
       }
-      const [Ui = "", ...ei] = ui.pathname.split("/").slice(1), Ri = `/${Ui}${ei.some((ii=>""!==ii))?"/*":""}`;
-      return ii.startsWith("/") ? Ri : `${ui.origin}${Ri}`
+      const [QZ = "", ...aZ] = fZ.pathname.split("/").slice(1), sZ = `/${QZ}${aZ.some((ZZ=>""!==ZZ))?"/*":""}`;
+      return ZZ.startsWith("/") ? sZ : `${fZ.origin}${sZ}`
     }
 
-    function Hi(ii) {
-      if (ii)
-        for (const [ui, Ui] of Object.entries(ii)) ki.has(ui) ? delete ii[ui] : "string" === typeof Ui && (ii[ui] = Vi(Ui))
+    function dZ(ZZ) {
+      if (ZZ)
+        for (const [fZ, QZ] of Object.entries(ZZ)) LZ.has(fZ) ? delete ZZ[fZ] : "string" === typeof QZ && (ZZ[fZ] = XZ(QZ))
     }
 
-    function Ei(ii) {
-      ! function(ii) {
-        if (Array.isArray(ii))
-          for (const ui of ii) {
-            const ii = null === ui || void 0 === ui ? void 0 : ui.data;
-            ii && "object" === typeof ii && ("string" === typeof ii.href && (ii.href = Vi(ii.href)), ii.payload && "object" === typeof ii.payload && Hi(ii.payload))
+    function EZ(ZZ) {
+      ! function(ZZ) {
+        if (Array.isArray(ZZ))
+          for (const fZ of ZZ) {
+            const ZZ = null === fZ || void 0 === fZ ? void 0 : fZ.data;
+            ZZ && "object" === typeof ZZ && ("string" === typeof ZZ.href && (ZZ.href = XZ(ZZ.href)), ZZ.payload && "object" === typeof ZZ.payload && dZ(ZZ.payload))
           }
-      }(ii.properties.$snapshot_data), Hi(ii.properties), "$screen" === ii.event && String(ii.properties.$screen_name).startsWith("custom: ") && (ii.properties.$screen_name = `custom: ${String(ii.properties.game_analytics_id)}`), Hi(ii.properties.$set), Hi(ii.properties.$set_once), Hi(ii.$set), Hi(ii.$set_once)
+      }(ZZ.properties.$snapshot_data), dZ(ZZ.properties), "$screen" === ZZ.event && String(ZZ.properties.$screen_name).startsWith("custom: ") && (ZZ.properties.$screen_name = `custom: ${String(ZZ.properties.game_analytics_id)}`), dZ(ZZ.properties.$set), dZ(ZZ.properties.$set_once), dZ(ZZ.$set), dZ(ZZ.$set_once)
     }
-    const fi = ei.l.map((ii => `.${ii}`)).join(", "),
-      Ni = [".AccountRecoveryBody", ".GiftCardRedeemCode", ".GiftCardCodeList", ".GiftCardPrintFields", ".GiftCardPrintCard", ".PadKeyboardPreviewText", ".PadKeyboardPhraseRow", "[data-replay-mask-text]"].join(", "),
-      yi = new Set(["aria-label", "title", "alt", "placeholder", "value", "aria-valuetext"]),
-      Ki = ['[type="password" i]', "[data-rr-is-password]", '[autocomplete~="current-password" i]', '[autocomplete~="new-password" i]', '[autocomplete~="one-time-code" i]', '[autocomplete*="cc-" i]', "[data-replay-mask-input]", "[data-replay-redact]", fi, Ni].join(", ");
+    const tZ = aZ.k.map((ZZ => `.${ZZ}`)).join(", "),
+      iZ = [".AccountRecoveryBody", ".GiftCardRedeemCode", ".GiftCardCodeList", ".GiftCardPrintFields", ".GiftCardPrintCard", ".PadKeyboardPreviewText", ".PadKeyboardPhraseRow", "[data-replay-mask-text]"].join(", "),
+      HZ = new Set(["aria-label", "title", "alt", "placeholder", "value", "aria-valuetext"]),
+      PZ = ['[type="password" i]', "[data-rr-is-password]", '[autocomplete~="current-password" i]', '[autocomplete~="new-password" i]', '[autocomplete~="one-time-code" i]', '[autocomplete*="cc-" i]', "[data-replay-mask-input]", "[data-replay-redact]", tZ, iZ].join(", ");
 
-    function ci(ii, ui) {
+    function UZ(ZZ, fZ) {
       try {
-        if (ui && null === ui.closest(Ki)) return ii
+        if (fZ && null === fZ.closest(PZ)) return ZZ
       } catch {}
-      return "*".repeat(ii.length)
+      return "*".repeat(ZZ.length)
     }
 
-    function oi(ii, ui, Ui) {
-      if (yi.has(ii.toLowerCase())) try {
-        if (!Ui || null !== Ui.closest(Ni)) return "*".repeat(ui.length)
+    function kZ(ZZ, fZ, QZ) {
+      if (HZ.has(ZZ.toLowerCase())) try {
+        if (!QZ || null !== QZ.closest(iZ)) return "*".repeat(fZ.length)
       } catch {
-        return "*".repeat(ui.length)
+        return "*".repeat(fZ.length)
       }
-      return Yi(ii, ui)
+      return hZ(ZZ, fZ)
     }
-    const Fi = ["iframe", "script", 'link:not([rel~="stylesheet"])', ".AdBannerContainer > [id]", "#GenericVideoInner", "ins.adsbygoogle", '[id^="google_ads_"]', ".PartyInviteQr"];
+    const VZ = ["iframe", "script", 'link:not([rel~="stylesheet"])', ".AdBannerContainer > [id]", "#GenericVideoInner", "ins.adsbygoogle", '[id^="google_ads_"]', ".PartyInviteQr"];
 
-    function xi(ii, ui) {
-      return null !== ui && void 0 !== ui && ui.closest(fi) && !ui.closest(Ni) ? ii : ii.replace(/\S/g, "*")
+    function DZ(ZZ, fZ) {
+      return null !== fZ && void 0 !== fZ && fZ.closest(tZ) && !fZ.closest(iZ) ? ZZ : ZZ.replace(/\S/g, "*")
     }
 
-    function ai(ii) {
-      const ui = function(ii) {
-        return ii.anonymised ? {
+    function YZ(ZZ) {
+      const fZ = function(ZZ) {
+        return ZZ.anonymised ? {
           enable_recording_console_log: !1,
           session_recording: {
-            blockSelector: [...Fi, ji].join(", "),
+            blockSelector: [...VZ, eZ].join(", "),
             maskTextSelector: "*",
-            maskTextFn: ii.showsChat ? xi : null,
-            maskAttributeFn: ni,
+            maskTextFn: ZZ.showsChat ? DZ : null,
+            maskAttributeFn: MZ,
             maskInputFn: null
           }
         } : {
           enable_recording_console_log: !0,
           session_recording: {
-            blockSelector: [...Fi, (ui = ii.ownOrigins, `img[src^="http"]${ui.map((ii=>`:not([src^="${ii}/"])`)).join("")}`)].join(", "),
-            maskTextSelector: ii.showsChat ? Ni : `${Ni}, ${fi}`,
-            maskAttributeFn: oi,
-            maskInputFn: ii.showsInputs ? ci : null
+            blockSelector: [...VZ, (fZ = ZZ.ownOrigins, `img[src^="http"]${fZ.map((ZZ=>`:not([src^="${ZZ}/"])`)).join("")}`)].join(", "),
+            maskTextSelector: ZZ.showsChat ? iZ : `${iZ}, ${tZ}`,
+            maskAttributeFn: kZ,
+            maskInputFn: ZZ.showsInputs ? UZ : null
           }
         };
-        var ui
-      }(ii);
+        var fZ
+      }(ZZ);
       return {
-        api_host: ii.apiHost,
+        api_host: ZZ.apiHost,
         persistence: "memory",
         bootstrap: {
-          distinctID: ii.recordingId,
+          distinctID: ZZ.recordingId,
           isIdentifiedID: !1,
-          sessionID: ii.recordingId
+          sessionID: ZZ.recordingId
         },
         person_profiles: "always",
         mask_personal_data_properties: !0,
-        custom_personal_data_properties: [...Gi],
+        custom_personal_data_properties: [...rZ],
         session_idle_timeout_seconds: 36e3,
         disable_external_dependency_loading: !0,
-        opt_out_useragent_filter: ii.allowAutomatedBrowsers,
+        opt_out_useragent_filter: ZZ.allowAutomatedBrowsers,
         capture_pageview: !0,
         capture_pageleave: !0,
         autocapture: !1,
@@ -315,25 +315,25 @@ export const modules = {
         disable_web_experiments: !0,
         advanced_disable_feature_flags: !0,
         advanced_disable_flags: !0,
-        enable_recording_console_log: ui.enable_recording_console_log,
-        before_send: ui => {
-          const Ui = ti(ui);
-          return null === Ui || (ii.anonymised && Ei(Ui), "$snapshot" === Ui.event ? function(ii, ui) {
+        enable_recording_console_log: fZ.enable_recording_console_log,
+        before_send: fZ => {
+          const QZ = cZ(fZ);
+          return null === QZ || (ZZ.anonymised && EZ(QZ), "$snapshot" === QZ.event ? function(ZZ, fZ) {
             const {
-              $snapshot_data: Ui,
-              $window_id: ei
-            } = ii.properties;
+              $snapshot_data: QZ,
+              $window_id: aZ
+            } = ZZ.properties;
             try {
-              ui({
-                windowId: ei,
-                events: Ui
+              fZ({
+                windowId: aZ,
+                events: QZ
               })
-            } catch (Ri) {
-              console.error("Session replay couldn't take a page recording batch.", Ri)
+            } catch (sZ) {
+              console.error("Session replay couldn't take a page recording batch.", sZ)
             }
-          }(Ui, ii.onDomBatch) : ii.onTimelineEvent(Ui)), null
+          }(QZ, ZZ.onDomBatch) : ZZ.onTimelineEvent(QZ)), null
         },
-        disable_session_recording: !ii.recordDom,
+        disable_session_recording: !ZZ.recordDom,
         session_recording: {
           captureCanvas: {
             recordCanvas: !1
@@ -349,276 +349,276 @@ export const modules = {
           full_snapshot_interval_millis: 9e5,
           session_idle_threshold_ms: 18e5,
           sampleRate: 1,
-          ...ui.session_recording
+          ...fZ.session_recording
         }
       }
     }
 
-    function Ai() {
+    function OZ() {
       return window.__PosthogExtensions__
     }
-    var Mi = Ui(6116),
-      bi = Ui(7129),
-      Ji = Ui(7141),
-      wi = Ui(962),
-      Bi = Ui(966),
-      Li = Ui(6099),
-      Ci = Ui(2319),
-      iu = Ui(10753),
-      uu = Ui(10748),
-      Uu = Ui(121),
-      eu = Ui(978),
-      Ru = Ui(1070),
-      Wu = Ui(983),
-      mu = Ui(7160);
-    const lu = /^\d{1,10}$/,
-      Gu = /^\d{1,6}(\.\d{1,6}){0,3}$/;
+    var FZ = QZ(6211),
+      TZ = QZ(7273),
+      RZ = QZ(7288),
+      mZ = QZ(957),
+      lZ = QZ(965),
+      xZ = QZ(6195),
+      wZ = QZ(2282),
+      jZ = QZ(13985),
+      BZ = QZ(13979),
+      Zf = QZ(116),
+      ff = QZ(977),
+      Qf = QZ(1078),
+      af = QZ(979),
+      sf = QZ(7313);
+    const Gf = /^\d{1,10}$/,
+      pf = /^\d{1,6}(\.\d{1,6}){0,3}$/;
 
-    function Iu(ii) {
-      return Object.fromEntries(ii.filter((ii => null !== ii[1] && "" !== ii[1])))
+    function yf(ZZ) {
+      return Object.fromEntries(ZZ.filter((ZZ => null !== ZZ[1] && "" !== ZZ[1])))
     }
 
-    function vu() {
-      var ii;
-      const ui = (0, eu.e)();
-      return Iu([
-        ["device_pixel_ratio", Math.round(100 * (0, Wu.f)()) / 100],
+    function rf() {
+      var ZZ;
+      const fZ = (0, ff.e)();
+      return yf([
+        ["device_pixel_ratio", Math.round(100 * (0, af.f)()) / 100],
         ["max_touch_points", navigator.maxTouchPoints],
-        ["display_gamut", null !== (ii = ["rec2020", "p3"].find((ii => matchMedia(`(color-gamut: ${ii})`).matches))) && void 0 !== ii ? ii : "srgb"],
+        ["display_gamut", null !== (ZZ = ["rec2020", "p3"].find((ZZ => matchMedia(`(color-gamut: ${ZZ})`).matches))) && void 0 !== ZZ ? ZZ : "srgb"],
         ["display_hdr", matchMedia("(dynamic-range: high)").matches],
-        ["webgpu_supported", (0, Uu.getWebGpuSupported)()],
-        ["ios_device_class", "not_ios" === ui ? null : ui]
+        ["webgpu_supported", (0, Zf.getWebGpuSupported)()],
+        ["ios_device_class", "not_ios" === fZ ? null : fZ]
       ])
     }
 
-    function Su() {
-      const ii = (0, Uu.getGpuVendor)();
-      return Iu([
-        ["gpu_vendor", ii],
-        ["gpu_family", (0, Bi.p)()],
-        ["gpu_class", (0, wi.p)(ii)],
-        ["gpu_model", (0, Bi.t)()]
+    function Nf() {
+      const ZZ = (0, Zf.getGpuVendor)();
+      return yf([
+        ["gpu_vendor", ZZ],
+        ["gpu_family", (0, lZ.x)()],
+        ["gpu_class", (0, mZ.k)(ZZ)],
+        ["gpu_model", (0, lZ.y)()]
       ])
     }
 
-    function Pu(ii) {
-      return void 0 !== ii && Gu.test(ii) ? ii : null
+    function gf(ZZ) {
+      return void 0 !== ZZ && pf.test(ZZ) ? ZZ : null
     }
-    class Du {
-      constructor(ii) {
-        this.replay = ii, this.refreshHz = null
+    class If {
+      constructor(ZZ) {
+        this.replay = ZZ, this.refreshHz = null
       }
       start() {
-        Promise.all([(0, uu.b)(), (0, mu.r)()]).then((ii => {
-          let [ui] = ii;
-          this.tag(function(ii) {
-            var ui, Ui;
-            const ei = (0, Uu.getOperatingSystem)(),
-              Ri = Pu(null === ii || void 0 === ii ? void 0 : ii.platformVersion),
-              Wi = null === ii ? null : (0, iu.e)(ii),
-              mi = Pu(null === Wi || void 0 === Wi ? void 0 : Wi.version),
-              li = (0, iu.l)({
-                os: ei,
+        Promise.all([(0, BZ.c)(), (0, sf.u)()]).then((ZZ => {
+          let [fZ] = ZZ;
+          this.tag(function(ZZ) {
+            var fZ, QZ;
+            const aZ = (0, Zf.getOperatingSystem)(),
+              sZ = gf(null === ZZ || void 0 === ZZ ? void 0 : ZZ.platformVersion),
+              GZ = null === ZZ ? null : (0, jZ.e)(ZZ),
+              pZ = gf(null === GZ || void 0 === GZ ? void 0 : GZ.version),
+              yZ = (0, jZ.l)({
+                os: aZ,
                 userAgent: navigator.userAgent,
-                agent: (0, Uu.getUserAgentDetails)(),
-                appIosVersion: Ru.p,
-                hintsPlatformVersion: null !== Ri && void 0 !== Ri ? Ri : void 0
+                agent: (0, Zf.getUserAgentDetails)(),
+                appIosVersion: Qf.l,
+                hintsPlatformVersion: null !== sZ && void 0 !== sZ ? sZ : void 0
               }),
-              Gi = "none" === li.source || "frozen_user_agent" === li.source ? null : li;
-            return Iu([
-              ["android_model", (0, mu.d)()],
-              ["cpu_architecture", (0, mu.i)()],
-              ["os_bitness", "32" === (null === ii || void 0 === ii ? void 0 : ii.bitness) || "64" === (null === ii || void 0 === ii ? void 0 : ii.bitness) ? ii.bitness : null],
-              ["browser_full_version", null !== Wi && null !== mi ? `${Wi.brand.slice(0,40)} ${mi}` : null],
-              ["real_os_version", null !== (ui = null === Gi || void 0 === Gi ? void 0 : Gi.version) && void 0 !== ui ? ui : null],
-              ["real_os_version_source", null !== (Ui = null === Gi || void 0 === Gi ? void 0 : Gi.source) && void 0 !== Ui ? Ui : null],
-              ["windows_release", "windows" === ei && null !== Ri ? (0, iu.n)(Ri) : null]
+              rZ = "none" === yZ.source || "frozen_user_agent" === yZ.source ? null : yZ;
+            return yf([
+              ["android_model", (0, sf.e)()],
+              ["cpu_architecture", (0, sf.m)()],
+              ["os_bitness", "32" === (null === ZZ || void 0 === ZZ ? void 0 : ZZ.bitness) || "64" === (null === ZZ || void 0 === ZZ ? void 0 : ZZ.bitness) ? ZZ.bitness : null],
+              ["browser_full_version", null !== GZ && null !== pZ ? `${GZ.brand.slice(0,40)} ${pZ}` : null],
+              ["real_os_version", null !== (fZ = null === rZ || void 0 === rZ ? void 0 : rZ.version) && void 0 !== fZ ? fZ : null],
+              ["real_os_version_source", null !== (QZ = null === rZ || void 0 === rZ ? void 0 : rZ.source) && void 0 !== QZ ? QZ : null],
+              ["windows_release", "windows" === aZ && null !== sZ ? (0, jZ.m)(sZ) : null]
             ])
-          }("string" === typeof ui ? null : ui))
-        })), Ci.appBridge.ready.then((() => {
+          }("string" === typeof fZ ? null : fZ))
+        })), wZ.appBridge.ready.then((() => {
           this.tag(function() {
-            var ii, ui;
-            const Ui = null !== (ii = null === (ui = Ci.appBridge.appHello) || void 0 === ui ? void 0 : ui.build) && void 0 !== ii ? ii : "";
-            return Iu([
-              ["app_version", (0, bi.d)()],
-              ["app_build", lu.test(Ui) ? Ui : null]
+            var ZZ, fZ;
+            const QZ = null !== (ZZ = null === (fZ = wZ.appBridge.appHello) || void 0 === fZ ? void 0 : fZ.build) && void 0 !== ZZ ? ZZ : "";
+            return yf([
+              ["app_version", (0, TZ.c)()],
+              ["app_build", Gf.test(QZ) ? QZ : null]
             ])
           }())
-        })), (0, Li.j)((ii => {
-          this.onAnalyticsUpdate(ii)
+        })), (0, xZ.l)((ZZ => {
+          this.onAnalyticsUpdate(ZZ)
         }))
       }
-      onAnalyticsUpdate(ii) {
-        const ui = (0, Mi.g)(ii, "qm");
-        if (void 0 === ui) return;
-        const Ui = Math.round(ui);
-        Ui !== this.refreshHz && (this.refreshHz = Ui, this.tag(Iu([
-          ["refresh_hz", Ui],
-          ["refresh_hz_band", (0, Ji.j)(Ui)]
+      onAnalyticsUpdate(ZZ) {
+        const fZ = (0, FZ.h)(ZZ, "jy");
+        if (void 0 === fZ) return;
+        const QZ = Math.round(fZ);
+        QZ !== this.refreshHz && (this.refreshHz = QZ, this.tag(yf([
+          ["refresh_hz", QZ],
+          ["refresh_hz_band", (0, RZ.j)(QZ)]
         ])))
       }
-      tag(ii) {
-        Object.keys(ii).length > 0 && this.replay.setSessionProperties(ii)
+      tag(ZZ) {
+        Object.keys(ZZ).length > 0 && this.replay.setSessionProperties(ZZ)
       }
     }
-    var Zu = Ui(467),
-      Xu = Ui(829);
+    var Cf = QZ(475),
+      Kf = QZ(826);
 
-    function Qu() {
-      var ii;
-      const ui = navigator,
-        Ui = new Date;
+    function vf() {
+      var ZZ;
+      const fZ = navigator,
+        QZ = new Date;
       return {
-        local_hour: Ui.getHours(),
-        local_weekday: Ui.getDay(),
-        ...ui.hardwareConcurrency ? {
-          cpu_cores: ui.hardwareConcurrency
+        local_hour: QZ.getHours(),
+        local_weekday: QZ.getDay(),
+        ...fZ.hardwareConcurrency ? {
+          cpu_cores: fZ.hardwareConcurrency
         } : {},
-        ...ui.deviceMemory ? {
-          device_memory_gb: ui.deviceMemory
+        ...fZ.deviceMemory ? {
+          device_memory_gb: fZ.deviceMemory
         } : {},
-        ...null !== (ii = ui.connection) && void 0 !== ii && ii.effectiveType ? {
-          network_type: ui.connection.effectiveType
+        ...null !== (ZZ = fZ.connection) && void 0 !== ZZ && ZZ.effectiveType ? {
+          network_type: fZ.connection.effectiveType
         } : {},
-        ...vu()
+        ...rf()
       }
     }
 
-    function zu(ii) {
-      var ui;
-      const Ui = ii.tags;
+    function uf(ZZ) {
+      var fZ;
+      const QZ = ZZ.tags;
       return {
-        panel_entry_reason: null !== (ui = Ui.recording_reason) && void 0 !== ui ? ui : "unknown",
+        panel_entry_reason: null !== (fZ = QZ.recording_reason) && void 0 !== fZ ? fZ : "unknown",
         panel_entry_date: (new Date).toISOString().slice(0, 10),
-        ...void 0 === Ui.sample_rate ? {} : {
-          panel_entry_sample_rate: Ui.sample_rate
+        ...void 0 === QZ.sample_rate ? {} : {
+          panel_entry_sample_rate: QZ.sample_rate
         }
       }
     }
 
-    function Yu(ii, ui) {
+    function qf(ZZ, fZ) {
       return {
-        recording_id: ii.recordingId,
-        recording_scopes: ii.scopes.join(","),
-        dom_recorded: ui
+        recording_id: ZZ.recordingId,
+        recording_scopes: ZZ.scopes.join(","),
+        dom_recorded: fZ
       }
     }
 
-    function du(ii, ui) {
-      const Ui = {};
-      for (const [ei, Ri] of Object.entries(ui)) Ui[`${ii}${ei}`] = Ri;
-      return Ui
+    function zf(ZZ, fZ) {
+      const QZ = {};
+      for (const [aZ, sZ] of Object.entries(fZ)) QZ[`${ZZ}${aZ}`] = sZ;
+      return QZ
     }
-    var su = Ui(1198),
-      Ou = Ui(7564);
-    class tu {
-      constructor(ii) {
-        this.options = ii, this.buckets = new Map, this.lastEvictionMs = -1 / 0
+    var hf = QZ(1230),
+      of = QZ(7754);
+    class nf {
+      constructor(ZZ) {
+        this.options = ZZ, this.buckets = new Map, this.lastEvictionMs = -1 / 0
       }
-      allow(ii, ui) {
-        this.evictExpired(ii, ui);
-        let Ui = this.buckets.get(ii);
-        var ei, Ri;
-        (void 0 === Ui || ui - Ui.startMs >= this.options.windowMs) && (Ui = {
-          startMs: ui,
+      allow(ZZ, fZ) {
+        this.evictExpired(ZZ, fZ);
+        let QZ = this.buckets.get(ZZ);
+        var aZ, sZ;
+        (void 0 === QZ || fZ - QZ.startMs >= this.options.windowMs) && (QZ = {
+          startMs: fZ,
           count: 0,
-          suppressed: null !== (ei = null === (Ri = Ui) || void 0 === Ri ? void 0 : Ri.suppressed) && void 0 !== ei ? ei : 0
-        }, this.buckets.set(ii, Ui));
-        if (Ui.count >= this.options.maxPerWindow) return Ui.suppressed++, null;
-        Ui.count++;
-        const Wi = Ui.suppressed;
-        return Ui.suppressed = 0, Wi
+          suppressed: null !== (aZ = null === (sZ = QZ) || void 0 === sZ ? void 0 : sZ.suppressed) && void 0 !== aZ ? aZ : 0
+        }, this.buckets.set(ZZ, QZ));
+        if (QZ.count >= this.options.maxPerWindow) return QZ.suppressed++, null;
+        QZ.count++;
+        const GZ = QZ.suppressed;
+        return QZ.suppressed = 0, GZ
       }
-      evictExpired(ii, ui) {
-        if (!(ui - this.lastEvictionMs < this.options.windowMs)) {
-          this.lastEvictionMs = ui;
-          for (const [Ui, ei] of this.buckets) {
-            const Ri = (ui - ei.startMs) / this.options.windowMs;
-            Ui !== ii && Ri >= (0 === ei.suppressed ? 1 : 10) && this.buckets.delete(Ui)
+      evictExpired(ZZ, fZ) {
+        if (!(fZ - this.lastEvictionMs < this.options.windowMs)) {
+          this.lastEvictionMs = fZ;
+          for (const [QZ, aZ] of this.buckets) {
+            const sZ = (fZ - aZ.startMs) / this.options.windowMs;
+            QZ !== ZZ && sZ >= (0 === aZ.suppressed ? 1 : 10) && this.buckets.delete(QZ)
           }
         }
       }
     }
 
-    function Tu(ii, ui, Ui) {
-      const ei = new URL(ii);
-      return ei.pathname = `${ei.pathname.replace(/\/+$/,"")}/replay/${encodeURIComponent(ui)}`, ei.searchParams.set("timestamp", String(Math.round(Ui - 5e3))), ei.toString()
+    function Jf(ZZ, fZ, QZ) {
+      const aZ = new URL(ZZ);
+      return aZ.pathname = `${aZ.pathname.replace(/\/+$/,"")}/replay/${encodeURIComponent(fZ)}`, aZ.searchParams.set("timestamp", String(Math.round(QZ - 5e3))), aZ.toString()
     }
-    class qu {
-      constructor(ii) {
-        this.options = ii, this.throttle = new tu({
+    class bf {
+      constructor(ZZ) {
+        this.options = ZZ, this.throttle = new nf({
           maxPerWindow: 3,
           windowMs: 6e4
         })
       }
-      annotate(ii, ui) {
-        const Ui = Date.now(),
-          ei = this.throttle.allow("logged", Ui);
-        var Ri;
-        null !== ei && this.options.captureError(ii.message || ii.name, {
-          error_name: ii.name || null,
-          error_fingerprint: null !== (Ri = ui.fingerprint) && void 0 !== Ri ? Ri : null,
-          suppressed_since_last: ei
+      annotate(ZZ, fZ) {
+        const QZ = Date.now(),
+          aZ = this.throttle.allow("logged", QZ);
+        var sZ;
+        null !== aZ && this.options.captureError(ZZ.message || ZZ.name, {
+          error_name: ZZ.name || null,
+          error_fingerprint: null !== (sZ = fZ.fingerprint) && void 0 !== sZ ? sZ : null,
+          suppressed_since_last: aZ
         });
         return {
           replay_recording_id: this.options.recordingId,
           ...this.options.domRecorded ? {
-            replay_url: Tu(this.options.dashboardHost, this.options.getSessionId(), Ui)
+            replay_url: Jf(this.options.dashboardHost, this.options.getSessionId(), QZ)
           } : {}
         }
       }
     }
 
-    function hu(ii) {
-      return ii < 50 ? "<50" : ii < 100 ? "50-100" : ii < 200 ? "100-200" : ii < 400 ? "200-400" : "400+"
+    function Af(ZZ) {
+      return ZZ < 50 ? "<50" : ZZ < 100 ? "50-100" : ZZ < 200 ? "100-200" : ZZ < 400 ? "200-400" : "400+"
     }
-    class gu {
+    class Wf {
       constructor() {
         this.gamesJoined = [], this.flags = new Set, this.firstGame = null, this.fpsTags = null, this.maxHitchMs = 0, this.pingSumMs = 0, this.pingSamples = 0, this.maxPingMs = 0, this.unboundKeyPresses = new Map, this.pointerDevice = "unknown"
       }
-      gameJoined(ii, ui) {
-        this.gamesJoined.includes(ii) || this.gamesJoined.push(ii), null === this.firstGame && (this.firstGame = {
-          joinedAtMs: ui,
+      gameJoined(ZZ, fZ) {
+        this.gamesJoined.includes(ZZ) || this.gamesJoined.push(ZZ), null === this.firstGame && (this.firstGame = {
+          joinedAtMs: fZ,
           leftAtMs: null
         })
       }
-      gameLeft(ii) {
-        null !== this.firstGame && null === this.firstGame.leftAtMs && (this.firstGame.leftAtMs = ii)
+      gameLeft(ZZ) {
+        null !== this.firstGame && null === this.firstGame.leftAtMs && (this.firstGame.leftAtMs = ZZ)
       }
-      setFlag(ii) {
-        return !this.flags.has(ii) && (this.flags.add(ii), !0)
+      setFlag(ZZ) {
+        return !this.flags.has(ZZ) && (this.flags.add(ZZ), !0)
       }
-      setFpsTags(ii) {
-        this.fpsTags = ii
+      setFpsTags(ZZ) {
+        this.fpsTags = ZZ
       }
-      addHitch(ii) {
-        return !(ii <= this.maxHitchMs) && (this.maxHitchMs = ii, !0)
+      addHitch(ZZ) {
+        return !(ZZ <= this.maxHitchMs) && (this.maxHitchMs = ZZ, !0)
       }
-      addPingSample(ii) {
-        const ui = this.pingTags();
-        this.pingSumMs += ii, this.pingSamples++, this.maxPingMs = Math.max(this.maxPingMs, ii);
-        const Ui = this.pingTags();
-        return (null === ui || void 0 === ui ? void 0 : ui.ping_avg_bucket) !== (null === Ui || void 0 === Ui ? void 0 : Ui.ping_avg_bucket) || (null === ui || void 0 === ui ? void 0 : ui.ping_max_bucket) !== (null === Ui || void 0 === Ui ? void 0 : Ui.ping_max_bucket)
+      addPingSample(ZZ) {
+        const fZ = this.pingTags();
+        this.pingSumMs += ZZ, this.pingSamples++, this.maxPingMs = Math.max(this.maxPingMs, ZZ);
+        const QZ = this.pingTags();
+        return (null === fZ || void 0 === fZ ? void 0 : fZ.ping_avg_bucket) !== (null === QZ || void 0 === QZ ? void 0 : QZ.ping_avg_bucket) || (null === fZ || void 0 === fZ ? void 0 : fZ.ping_max_bucket) !== (null === QZ || void 0 === QZ ? void 0 : QZ.ping_max_bucket)
       }
-      addUnboundKeyPresses(ii) {
-        for (const [Ui, ei] of ii) {
-          var ui;
-          this.unboundKeyPresses.set(Ui, (null !== (ui = this.unboundKeyPresses.get(Ui)) && void 0 !== ui ? ui : 0) + ei)
+      addUnboundKeyPresses(ZZ) {
+        for (const [QZ, aZ] of ZZ) {
+          var fZ;
+          this.unboundKeyPresses.set(QZ, (null !== (fZ = this.unboundKeyPresses.get(QZ)) && void 0 !== fZ ? fZ : 0) + aZ)
         }
       }
-      setPointerDevice(ii) {
-        const ui = ii !== this.pointerDevice;
-        return this.pointerDevice = ii, ui
+      setPointerDevice(ZZ) {
+        const fZ = ZZ !== this.pointerDevice;
+        return this.pointerDevice = ZZ, fZ
       }
       toProperties() {
-        var ii;
-        let ui = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        var ZZ;
+        let fZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
         return {
           ...{
-            first_game: null !== (ii = this.gamesJoined[0]) && void 0 !== ii ? ii : "",
+            first_game: null !== (ZZ = this.gamesJoined[0]) && void 0 !== ZZ ? ZZ : "",
             games_joined: this.gamesJoined.join(","),
             games_joined_count: this.gamesJoined.length,
-            quick_quit: this.isQuickQuit(ui),
+            quick_quit: this.isQuickQuit(fZ),
             had_error: this.flags.has("had_error"),
             disconnected: this.flags.has("disconnected"),
             purchase_intent: this.flags.has("purchase_intent"),
@@ -632,150 +632,150 @@ export const modules = {
         }
       }
       unboundKeyTags() {
-        let ii = 0,
-          ui = "",
-          Ui = 0;
-        for (const [ei, Ri] of this.unboundKeyPresses) ii += Ri, (Ri > Ui || Ri === Ui && ei < ui) && (ui = ei, Ui = Ri);
+        let ZZ = 0,
+          fZ = "",
+          QZ = 0;
+        for (const [aZ, sZ] of this.unboundKeyPresses) ZZ += sZ, (sZ > QZ || sZ === QZ && aZ < fZ) && (fZ = aZ, QZ = sZ);
         return {
-          unbound_key_presses: ii,
-          top_unbound_key: ui
+          unbound_key_presses: ZZ,
+          top_unbound_key: fZ
         }
       }
       pingTags() {
         return 0 === this.pingSamples ? null : {
-          ping_avg_bucket: hu(this.pingSumMs / this.pingSamples),
-          ping_max_bucket: hu(this.maxPingMs)
+          ping_avg_bucket: Af(this.pingSumMs / this.pingSamples),
+          ping_max_bucket: Af(this.maxPingMs)
         }
       }
-      isQuickQuit(ii) {
-        var ui;
+      isQuickQuit(ZZ) {
+        var fZ;
         if (null === this.firstGame) return !1;
-        const Ui = null !== (ui = this.firstGame.leftAtMs) && void 0 !== ui ? ui : ii;
-        return null !== Ui && Ui - this.firstGame.joinedAtMs < ei.v
+        const QZ = null !== (fZ = this.firstGame.leftAtMs) && void 0 !== fZ ? fZ : ZZ;
+        return null !== QZ && QZ - this.firstGame.joinedAtMs < aZ.r
       }
     }
-    var ru = Ui(764),
-      ku = Ui(489),
-      ju = Ui(171),
-      nu = Ui(1294),
-      Vu = Ui(162),
-      Hu = Ui(22),
-      Eu = Ui(2616),
-      fu = Ui(1774),
-      Nu = Ui(31),
-      yu = Ui(1771),
-      Ku = Ui(1609),
-      cu = Ui(2005),
-      ou = Ui(3062),
-      Fu = Ui(2190),
-      xu = Ui(42809),
-      au = Ui(42804),
-      Au = Ui(1673);
-    class Mu {
-      constructor(ii, ui, Ui) {
-        this.replay = ii, this.quitContext = ui, this.flows = Ui, this.errorThrottle = new tu({
+    var Sf = QZ(746),
+      Lf = QZ(493),
+      ef = QZ(167),
+      Mf = QZ(1331),
+      Xf = QZ(164),
+      df = QZ(20),
+      Ef = QZ(2637),
+      tf = QZ(1762),
+      Hf = QZ(23),
+      Pf = QZ(1756),
+      Uf = QZ(1614),
+      kf = QZ(1959),
+      Vf = QZ(3093),
+      Df = QZ(2126),
+      Yf = QZ(43375),
+      Of = QZ(43368),
+      Ff = QZ(1678);
+    class Tf {
+      constructor(ZZ, fZ, QZ) {
+        this.replay = ZZ, this.quitContext = fZ, this.flows = QZ, this.errorThrottle = new nf({
           maxPerWindow: 3,
           windowMs: 6e4
-        }), this.hitchThrottle = new tu({
+        }), this.hitchThrottle = new nf({
           maxPerWindow: 5,
           windowMs: 6e4
         }), this.attachedToRender = !1
       }
       start() {
-        window.addEventListener("error", (ii => {
-            const ui = ii.error;
-            this.captureError("error", ii.message, ii.filename ? `${ii.filename}:${ii.lineno}:${ii.colno}` : null, ui instanceof Error ? ui.name : null, (0, au.c)(ii))
-          })), window.addEventListener("unhandledrejection", (ii => {
-            const ui = ii.reason;
-            this.captureError("unhandled_rejection", ui instanceof Error ? ui.message : String(ui), null, ui instanceof Error ? ui.name : null, (0, au.c)(ii))
-          })), Nu.h.subscribe("unrecoverableError", (ii => {
-            this.captureError("unrecoverable", ii, null, null, !0)
+        window.addEventListener("error", (ZZ => {
+            const fZ = ZZ.error;
+            this.captureError("error", ZZ.message, ZZ.filename ? `${ZZ.filename}:${ZZ.lineno}:${ZZ.colno}` : null, fZ instanceof Error ? fZ.name : null, (0, Of.c)(ZZ))
+          })), window.addEventListener("unhandledrejection", (ZZ => {
+            const fZ = ZZ.reason;
+            this.captureError("unhandled_rejection", fZ instanceof Error ? fZ.message : String(fZ), null, fZ instanceof Error ? fZ.name : null, (0, Of.c)(ZZ))
+          })), Hf.l.subscribe("unrecoverableError", (ZZ => {
+            this.captureError("unrecoverable", ZZ, null, null, !0)
           })),
-          function(ii) {
-            var ui, Ui;
-            if ("undefined" === typeof PerformanceObserver || null === (ui = null === (Ui = PerformanceObserver.supportedEntryTypes) || void 0 === Ui ? void 0 : Ui.includes("long-animation-frame")) || void 0 === ui || !ui) return;
-            let ei = null;
-            new PerformanceObserver((ui => {
-              for (const Wi of ui.getEntries()) {
-                var Ui, Ri;
-                const ui = Wi,
-                  mi = !(null !== ei && ui.startTime - ei.endMs < 50) || ui.duration >= 3 * (null !== (Ui = null === (Ri = ei) || void 0 === Ri ? void 0 : Ri.durationMs) && void 0 !== Ui ? Ui : 0);
-                ei = {
-                  endMs: ui.startTime + ui.duration,
-                  durationMs: ui.duration
-                }, !document.hidden && ui.duration >= 100 && mi && ii({
-                  frameMs: ui.duration,
-                  mainThreadMs: (0, Au.n)(ui)
+          function(ZZ) {
+            var fZ, QZ;
+            if ("undefined" === typeof PerformanceObserver || null === (fZ = null === (QZ = PerformanceObserver.supportedEntryTypes) || void 0 === QZ ? void 0 : QZ.includes("long-animation-frame")) || void 0 === fZ || !fZ) return;
+            let aZ = null;
+            new PerformanceObserver((fZ => {
+              for (const GZ of fZ.getEntries()) {
+                var QZ, sZ;
+                const fZ = GZ,
+                  pZ = !(null !== aZ && fZ.startTime - aZ.endMs < 50) || fZ.duration >= 3 * (null !== (QZ = null === (sZ = aZ) || void 0 === sZ ? void 0 : sZ.durationMs) && void 0 !== QZ ? QZ : 0);
+                aZ = {
+                  endMs: fZ.startTime + fZ.duration,
+                  durationMs: fZ.duration
+                }, !document.hidden && fZ.duration >= 100 && pZ && ZZ({
+                  frameMs: fZ.duration,
+                  mainThreadMs: (0, Ff.k)(fZ)
                 })
               }
             })).observe({
               type: "long-animation-frame"
             })
-          }((ii => {
-            this.onFrameHitch(ii)
+          }((ZZ => {
+            this.onFrameHitch(ZZ)
           }))
       }
       attachToRender() {
-        var ii;
+        var ZZ;
         if (this.attachedToRender) return;
-        const ui = (0, Ku.jb)().gameRender();
-        if (null === ui) return;
+        const fZ = (0, Uf.ub)().gameRender();
+        if (null === fZ) return;
         this.attachedToRender = !0, this.replay.setSessionProperties({
           ...Object.fromEntries([
-            ["renderer", ui.renderer]
+            ["renderer", fZ.renderer]
           ]),
-          ...Su()
+          ...Nf()
         });
-        const Ui = null !== (ii = ui.contextEvents) && void 0 !== ii ? ii : ui.canvas;
-        Ui.addEventListener("webglcontextlost", (() => {
+        const QZ = null !== (ZZ = fZ.contextEvents) && void 0 !== ZZ ? ZZ : fZ.canvas;
+        QZ.addEventListener("webglcontextlost", (() => {
           this.replay.setFlag("had_error"), this.replay.capture("webgl_context_lost")
-        })), Ui.addEventListener("webglcontextrestored", (() => {
+        })), QZ.addEventListener("webglcontextrestored", (() => {
           this.replay.capture("webgl_context_restored")
         }))
       }
-      captureError(ii, ui, Ui, Ri, Wi) {
-        const mi = di(ui).slice(0, 300);
-        Wi && null !== this.flows.stay && this.quitContext.noteError(performance.now());
-        const li = this.errorThrottle.allow(`${ii}:${mi}`, Date.now());
-        null !== li && (this.replay.captureClientError(ii, mi, {
-          source: Ui,
-          error_name: Ri,
-          suppressed_since_last: li
-        }), this.replay.addReplayMarker(ei.s.error, {
-          kind: ii,
-          message: mi
+      captureError(ZZ, fZ, QZ, sZ, GZ) {
+        const pZ = oZ(fZ).slice(0, 300);
+        GZ && null !== this.flows.stay && this.quitContext.noteError(performance.now());
+        const yZ = this.errorThrottle.allow(`${ZZ}:${pZ}`, Date.now());
+        null !== yZ && (this.replay.captureClientError(ZZ, pZ, {
+          source: QZ,
+          error_name: sZ,
+          suppressed_since_last: yZ
+        }), this.replay.addReplayMarker(aZ.p.error, {
+          kind: ZZ,
+          message: pZ
         }))
       }
-      onFrameHitch(ii) {
+      onFrameHitch(ZZ) {
         let {
-          frameMs: ui,
-          mainThreadMs: Ui
-        } = ii;
-        const ei = this.flows.stay;
-        if (null === ei || null === ei.playableAtMs || performance.now() - ei.playableAtMs < 2e3) return;
-        (0, Fu.q)() || this.quitContext.noteHitch(performance.now()), this.replay.addHitch(Math.round(ui));
-        const Ri = this.hitchThrottle.allow("frame_hitch", Date.now());
-        null !== Ri && this.replay.capture("frame_hitch", {
-          rm: Math.round(ui),
-          main_thread_ms: Math.round(Ui),
-          game_name_with_variation: ei.name,
-          suppressed_since_last: Ri
+          frameMs: fZ,
+          mainThreadMs: QZ
+        } = ZZ;
+        const aZ = this.flows.stay;
+        if (null === aZ || null === aZ.playableAtMs || performance.now() - aZ.playableAtMs < 2e3) return;
+        (0, Df.o)() || this.quitContext.noteHitch(performance.now()), this.replay.addHitch(Math.round(fZ));
+        const sZ = this.hitchThrottle.allow("frame_hitch", Date.now());
+        null !== sZ && this.replay.capture("frame_hitch", {
+          Qr: Math.round(fZ),
+          main_thread_ms: Math.round(QZ),
+          game_name_with_variation: aZ.name,
+          suppressed_since_last: sZ
         })
       }
     }
-    var bu = Ui(9887),
-      Ju = Ui(476),
-      wu = Ui(1347);
-    class Bu {
-      constructor(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        this.steps = ii, this.furthestIndex = -1, this.heldIndex = -1, this.gateIndex = void 0, this.gateIndex = null === ui ? 1 / 0 : ii.indexOf(ui)
+    var Rf = QZ(10155),
+      mf = QZ(481),
+      lf = QZ(1381);
+    class xf {
+      constructor(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        this.steps = ZZ, this.furthestIndex = -1, this.heldIndex = -1, this.gateIndex = void 0, this.gateIndex = null === fZ ? 1 / 0 : ZZ.indexOf(fZ)
       }
-      reach(ii) {
-        const ui = this.steps.indexOf(ii);
-        if (ui > this.gateIndex && this.furthestIndex < this.gateIndex) return this.heldIndex = Math.max(this.heldIndex, ui), null;
-        const Ui = ui === this.gateIndex ? Math.max(ui, this.heldIndex) : ui;
-        return Ui <= this.furthestIndex ? null : (this.furthestIndex = Ui, Ui)
+      reach(ZZ) {
+        const fZ = this.steps.indexOf(ZZ);
+        if (fZ > this.gateIndex && this.furthestIndex < this.gateIndex) return this.heldIndex = Math.max(this.heldIndex, fZ), null;
+        const QZ = fZ === this.gateIndex ? Math.max(fZ, this.heldIndex) : fZ;
+        return QZ <= this.furthestIndex ? null : (this.furthestIndex = QZ, QZ)
       }
       get furthest() {
         return -1 === this.furthestIndex ? null : this.steps[this.furthestIndex]
@@ -784,7 +784,7 @@ export const modules = {
         return this.furthestIndex
       }
     }
-    const pu = {
+    const wf = {
       unbound_key_burst: {
         count: 4,
         windowMs: 5e3
@@ -802,121 +802,121 @@ export const modules = {
         windowMs: 1e4
       }
     };
-    class Lu {
-      constructor(ii) {
-        this.threshold = ii, this.times = [], this.armed = !0, this.lastAtMs = -1 / 0
+    class jf {
+      constructor(ZZ) {
+        this.threshold = ZZ, this.times = [], this.armed = !0, this.lastAtMs = -1 / 0
       }
-      note(ii) {
+      note(ZZ) {
         const {
-          count: ui,
-          windowMs: Ui
+          count: fZ,
+          windowMs: QZ
         } = this.threshold;
-        if (!this.armed && ii - this.lastAtMs >= Ui && (this.armed = !0), this.lastAtMs = ii, !this.armed) return !1;
-        for (this.times.push(ii); this.times.length > 0 && ii - this.times[0] >= Ui;) this.times.shift();
-        return !(this.times.length < ui) && (this.times.length = 0, this.armed = !1, !0)
+        if (!this.armed && ZZ - this.lastAtMs >= QZ && (this.armed = !0), this.lastAtMs = ZZ, !this.armed) return !1;
+        for (this.times.push(ZZ); this.times.length > 0 && ZZ - this.times[0] >= QZ;) this.times.shift();
+        return !(this.times.length < fZ) && (this.times.length = 0, this.armed = !1, !0)
       }
     }
-    class Cu {
-      constructor(ii) {
-        this.onSignal = ii, this.bursts = new Map, this.seen = [], this.signalCount = 0, this.idleCounted = !1;
-        for (const [ui, Ui] of Object.entries(pu)) this.bursts.set(ui, new Lu(Ui))
+    class Bf {
+      constructor(ZZ) {
+        this.onSignal = ZZ, this.bursts = new Map, this.seen = [], this.signalCount = 0, this.idleCounted = !1;
+        for (const [fZ, QZ] of Object.entries(wf)) this.bursts.set(fZ, new jf(QZ))
       }
-      note(ii, ui) {
-        if (this.bursts.get(ii).note(ui)) {
+      note(ZZ, fZ) {
+        if (this.bursts.get(ZZ).note(fZ)) {
           const {
-            count: ui,
-            windowMs: Ui
-          } = pu[ii];
-          this.signal(ii, ui, Ui)
+            count: fZ,
+            windowMs: QZ
+          } = wf[ZZ];
+          this.signal(ZZ, fZ, QZ)
         }
       }
-      checkIdle(ii) {
+      checkIdle(ZZ) {
         let {
-          nowMs: ui,
-          lastInputAtMs: Ui,
-          pointerLocked: ei,
-          playable: Ri,
-          visible: Wi
-        } = ii;
-        ui - (null !== Ui && void 0 !== Ui ? Ui : 0) < 3e4 ? this.idleCounted = !1 : !this.idleCounted && ei && Ri && Wi && (this.idleCounted = !0, this.signal("idle_pointer_locked", 1, 3e4))
+          nowMs: fZ,
+          lastInputAtMs: QZ,
+          pointerLocked: aZ,
+          playable: sZ,
+          visible: GZ
+        } = ZZ;
+        fZ - (null !== QZ && void 0 !== QZ ? QZ : 0) < 3e4 ? this.idleCounted = !1 : !this.idleCounted && aZ && sZ && GZ && (this.idleCounted = !0, this.signal("idle_pointer_locked", 1, 3e4))
       }
       tags() {
-        let ii = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const ui = ii && !this.seen.includes("rage_quit") ? [...this.seen, "rage_quit"] : this.seen;
+        let ZZ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const fZ = ZZ && !this.seen.includes("rage_quit") ? [...this.seen, "rage_quit"] : this.seen;
         return {
-          frustration_score: this.signalCount + (ii ? 1 : 0),
-          frustration_signals: ui.join(",")
+          frustration_score: this.signalCount + (ZZ ? 1 : 0),
+          frustration_signals: fZ.join(",")
         }
       }
-      signal(ii, ui, Ui) {
-        this.signalCount++, this.seen.includes(ii) || this.seen.push(ii), this.onSignal(ii, ui, Ui)
+      signal(ZZ, fZ, QZ) {
+        this.signalCount++, this.seen.includes(ZZ) || this.seen.push(ZZ), this.onSignal(ZZ, fZ, QZ)
       }
     }
-    const iU = bu.j.indexOf("first_input"),
-      uU = bu.j.indexOf("first_move"),
-      UU = {
+    const ZQ = Rf.l.indexOf("first_input"),
+      fQ = Rf.l.indexOf("first_move"),
+      QQ = {
         keyboardMouse: "keyboard",
         touch: "touch",
         gamepad: "pad"
       };
-    class eU {
-      constructor(ii, ui, Ui) {
-        this.replay = ii, this.quitContext = ui, this.deps = Ui, this.ladder = new Bu(bu.e, "first_move"), this.frustration = void 0, this.frustrationThrottle = new tu({
+    class aQ {
+      constructor(ZZ, fZ, QZ) {
+        this.replay = ZZ, this.quitContext = fZ, this.deps = QZ, this.ladder = new xf(Rf.e, "first_move"), this.frustration = void 0, this.frustrationThrottle = new nf({
           maxPerWindow: 5,
           windowMs: 6e4
-        }), this.activations = new Set, this.currentStay = null, this.moveSubscriptions = [], this.everPlayable = !1, this.everPointerLocked = !1, this.pointerUnlockedAtMs = -1 / 0, this.menuStack = [], this.lastGameName = null, this.stepMarkers = void 0, this.stepMarkers = new mi(ii), this.frustration = new Cu(((ii, ui, Ui) => {
-          this.onFrustration(ii, ui, Ui)
-        })), ui.setFlowProperties((ii => this.quitProperties(ii)))
+        }), this.activations = new Set, this.currentStay = null, this.moveSubscriptions = [], this.everPlayable = !1, this.everPointerLocked = !1, this.pointerUnlockedAtMs = -1 / 0, this.menuStack = [], this.lastGameName = null, this.stepMarkers = void 0, this.stepMarkers = new pZ(ZZ), this.frustration = new Bf(((ZZ, fZ, QZ) => {
+          this.onFrustration(ZZ, fZ, QZ)
+        })), fZ.setFlowProperties((ZZ => this.quitProperties(ZZ)))
       }
       get stay() {
         return this.currentStay
       }
       start() {
-        var ii;
-        this.reachStep("page_loaded"), Nu.h.subscribe("sessionReplayStayOpened", (ii => {
-          this.resendStay(ii)
-        })), Nu.h.subscribe("pointerLockUpdate", (ii => {
-          this.pointerLockChanged(ii)
-        })), Nu.h.subscribe("localBlockMined", (() => {
+        var ZZ;
+        this.reachStep("page_loaded"), Hf.l.subscribe("sessionReplayStayOpened", (ZZ => {
+          this.resendStay(ZZ)
+        })), Hf.l.subscribe("pointerLockUpdate", (ZZ => {
+          this.pointerLockChanged(ZZ)
+        })), Hf.l.subscribe("localBlockMined", (() => {
           this.blockBroken()
-        })), Nu.h.subscribe("blockChangeRefused", (() => {
+        })), Hf.l.subscribe("blockChangeRefused", (() => {
           this.noteFrustration("block_change_refused")
-        })), Nu.h.subscribe("controlsTutorialShown", (ii => {
-          this.controlsTutorialShown(ii)
-        })), Nu.h.subscribe("showShopTouchTutorial", (() => {
+        })), Hf.l.subscribe("controlsTutorialShown", (ZZ => {
+          this.controlsTutorialShown(ZZ)
+        })), Hf.l.subscribe("showShopTouchTutorial", (() => {
           this.controlsTutorialShown("shop")
-        })), Nu.h.subscribe("appManagerUpdated|menuStack", (ii => {
-          this.menuStackChanged(ii)
+        })), Hf.l.subscribe("appManagerUpdated|menuStack", (ZZ => {
+          this.menuStackChanged(ZZ)
         })), document.addEventListener("pointerlockerror", (() => {
           this.pointerLockFailed()
-        })), null === (ii = (0, xu.c)()) || void 0 === ii || ii.onUnboundKey((() => {
+        })), null === (ZZ = (0, Yf.e)()) || void 0 === ZZ || ZZ.onUnboundKey((() => {
           this.unboundKeyPressed()
         }))
       }
       gameLoading() {
         this.reachStep("game_loading")
       }
-      gameJoined(ii, ui, Ui) {
-        const ei = Ui && ui === this.lastGameName;
-        this.lastGameName = ui, this.stopWatchingMoves();
-        const Ri = {
-          name: ui,
+      gameJoined(ZZ, fZ, QZ) {
+        const aZ = QZ && fZ === this.lastGameName;
+        this.lastGameName = fZ, this.stopWatchingMoves();
+        const sZ = {
+          name: fZ,
           joinedAtMs: Date.now(),
           playableAtMs: null,
           visiblePlayedMs: 0,
           deaths: 0,
-          ladder: new Bu(bu.j, "first_move"),
+          ladder: new xf(Rf.l, "first_move"),
           unboundKeyPresses: 0
         };
-        return this.currentStay = Ri, this.reachStayStep("joined"), ii >= 2 && !ei && this.reachStep("second_game"), Ri
+        return this.currentStay = sZ, this.reachStayStep("joined"), ZZ >= 2 && !aZ && this.reachStep("second_game"), sZ
       }
       gamePlayable() {
-        const ii = this.currentStay;
-        null !== ii && (ii.playableAtMs = this.deps.now(), this.everPlayable = !0, this.reachStep("game_playable"), this.reachStayStep("game_playable"), this.deps.isPointerLocked() && this.pointerLocked(), this.watchMoves())
+        const ZZ = this.currentStay;
+        null !== ZZ && (ZZ.playableAtMs = this.deps.now(), this.everPlayable = !0, this.reachStep("game_playable"), this.reachStayStep("game_playable"), this.deps.isPointerLocked() && this.pointerLocked(), this.watchMoves())
       }
       input() {
-        const ii = this.currentStay;
-        null === ii || null === ii.playableAtMs || ii.ladder.furthestStepIndex >= iU || (this.reachStep("first_input"), this.reachStayStep("first_input"))
+        const ZZ = this.currentStay;
+        null === ZZ || null === ZZ.playableAtMs || ZZ.ladder.furthestStepIndex >= ZQ || (this.reachStep("first_input"), this.reachStayStep("first_input"))
       }
       played60s() {
         this.reachStep("played_60s"), this.reachStayStep("played_60s")
@@ -924,11 +924,11 @@ export const modules = {
       gameLeft() {
         this.stopWatchingMoves(), this.currentStay = null
       }
-      xS() {
-        var ii, ui, Ui;
+      oC() {
+        var ZZ, fZ, QZ;
         this.stepMarkers.send(), this.frustration.checkIdle({
           nowMs: this.deps.now(),
-          lastInputAtMs: Math.max(null !== (ii = this.quitContext.getLastInputAtMs()) && void 0 !== ii ? ii : 0, null !== (ui = null === (Ui = this.currentStay) || void 0 === Ui ? void 0 : Ui.playableAtMs) && void 0 !== ui ? ui : 0),
+          lastInputAtMs: Math.max(null !== (ZZ = this.quitContext.getLastInputAtMs()) && void 0 !== ZZ ? ZZ : 0, null !== (fZ = null === (QZ = this.currentStay) || void 0 === QZ ? void 0 : QZ.playableAtMs) && void 0 !== fZ ? fZ : 0),
           pointerLocked: this.deps.isPointerLocked() && "gamepad" !== this.deps.getInputDevice(),
           playable: this.isPlayable(),
           visible: this.deps.isPageVisible()
@@ -942,45 +942,45 @@ export const modules = {
       }
       moved() {
         this.stopWatchingMoves(), this.activate("first_move", {
-          input: UU[this.deps.getInputDevice()]
+          input: QQ[this.deps.getInputDevice()]
         }), this.reachStep("first_move"), this.reachStayStep("first_move")
       }
       blockBroken() {
         this.isPlayable() && (this.activate("first_block_broken"), this.reachStep("first_block"), this.reachStayStep("first_block"))
       }
-      menuStackChanged(ii) {
-        const ui = this.menuStack;
-        this.menuStack = ii;
-        const Ui = (0, wu.M)(ii);
-        if (null === Ui || ui.includes(Ui)) return;
-        if ("dialog" === Ui.kind) return void this.menuOpened(Ui.menu, "inventory" === Ui.menu ? "first_inventory_open" : null);
-        const ei = "pause" === Ui.kind || Ui.page === Ju.r.SETTINGS;
-        this.menuOpened("pause" === Ui.kind ? "pause" : Ui.page, ei ? "first_settings_open" : null), ei && !(0, wu.h)(ui) && null !== this.currentStay && this.noteFrustration("menu_toggling")
+      menuStackChanged(ZZ) {
+        const fZ = this.menuStack;
+        this.menuStack = ZZ;
+        const QZ = (0, lf.L)(ZZ);
+        if (null === QZ || fZ.includes(QZ)) return;
+        if ("dialog" === QZ.kind) return void this.menuOpened(QZ.menu, "inventory" === QZ.menu ? "first_inventory_open" : null);
+        const aZ = "pause" === QZ.kind || QZ.page === mf.s.SETTINGS;
+        this.menuOpened("pause" === QZ.kind ? "pause" : QZ.page, aZ ? "first_settings_open" : null), aZ && !(0, lf.h)(fZ) && null !== this.currentStay && this.noteFrustration("menu_toggling")
       }
-      pointerLockChanged(ii) {
-        ii ? this.pointerLocked() : this.pointerUnlockedAtMs = this.deps.now()
+      pointerLockChanged(ZZ) {
+        ZZ ? this.pointerLocked() : this.pointerUnlockedAtMs = this.deps.now()
       }
-      controlsTutorialShown(ii) {
-        const ui = `controls_tutorial_${ii}`;
-        this.activations.has(ui) || (this.activations.add(ui), this.replay.capture("controls_tutorial_shown", {
-          tutorial: ii,
+      controlsTutorialShown(ZZ) {
+        const fZ = `controls_tutorial_${ZZ}`;
+        this.activations.has(fZ) || (this.activations.add(fZ), this.replay.capture("controls_tutorial_shown", {
+          tutorial: ZZ,
           ...this.timing()
         }))
       }
       unboundKeyPressed() {
         this.noteFrustration("unbound_key_burst");
-        const ii = this.currentStay;
-        null !== ii && ii.unboundKeyPresses < bu.m && (ii.unboundKeyPresses++, this.deps.publishStayProgress({
-          unboundKeyPresses: ii.unboundKeyPresses
+        const ZZ = this.currentStay;
+        null !== ZZ && ZZ.unboundKeyPresses < Rf.p && (ZZ.unboundKeyPresses++, this.deps.publishStayProgress({
+          unboundKeyPresses: ZZ.unboundKeyPresses
         }))
       }
-      noteFrustration(ii) {
-        this.frustration.note(ii, this.deps.now())
+      noteFrustration(ZZ) {
+        this.frustration.note(ZZ, this.deps.now())
       }
-      quitProperties(ii) {
+      quitProperties(ZZ) {
         return {
           ...this.ladderTags(),
-          ...this.frustration.tags(ii),
+          ...this.frustration.tags(ZZ),
           never_pointer_locked: this.everPlayable && !this.everPointerLocked && !this.deps.isTouchScreen() && "gamepad" !== this.deps.getInputDevice()
         }
       }
@@ -988,91 +988,91 @@ export const modules = {
         return null !== this.currentStay && null !== this.currentStay.playableAtMs
       }
       ladderTags() {
-        var ii;
+        var ZZ;
         return {
-          furthest_step: null !== (ii = this.ladder.furthest) && void 0 !== ii ? ii : "",
+          furthest_step: null !== (ZZ = this.ladder.furthest) && void 0 !== ZZ ? ZZ : "",
           furthest_step_index: this.ladder.furthestStepIndex
         }
       }
-      reachStep(ii) {
-        null !== this.ladder.reach(ii) && (this.replay.setSessionProperties(this.ladderTags(), !1), this.stepMarkers.add(ei.s.step, {
-          step: bu.e.indexOf(ii)
+      reachStep(ZZ) {
+        null !== this.ladder.reach(ZZ) && (this.replay.setSessionProperties(this.ladderTags(), !1), this.stepMarkers.add(aZ.p.step, {
+          step: Rf.e.indexOf(ZZ)
         }))
       }
-      resendStay(ii) {
-        const ui = this.currentStay;
-        var Ui;
-        null !== ui && ui.name === ii && this.deps.publishStayProgress({
-          furthestStep: null !== (Ui = ui.ladder.furthest) && void 0 !== Ui ? Ui : void 0,
-          unboundKeyPresses: ui.unboundKeyPresses
+      resendStay(ZZ) {
+        const fZ = this.currentStay;
+        var QZ;
+        null !== fZ && fZ.name === ZZ && this.deps.publishStayProgress({
+          furthestStep: null !== (QZ = fZ.ladder.furthest) && void 0 !== QZ ? QZ : void 0,
+          unboundKeyPresses: fZ.unboundKeyPresses
         })
       }
-      reachStayStep(ii) {
-        var ui;
-        const Ui = null === (ui = this.currentStay) || void 0 === ui ? void 0 : ui.ladder;
-        void 0 !== Ui && null !== Ui.reach(ii) && this.deps.publishStayProgress({
-          furthestStep: Ui.furthest
+      reachStayStep(ZZ) {
+        var fZ;
+        const QZ = null === (fZ = this.currentStay) || void 0 === fZ ? void 0 : fZ.ladder;
+        void 0 !== QZ && null !== QZ.reach(ZZ) && this.deps.publishStayProgress({
+          furthestStep: QZ.furthest
         })
       }
-      menuOpened(ii, ui) {
+      menuOpened(ZZ, fZ) {
         this.replay.capture("menu_opened", {
-          menu: ii
-        }), null !== ui && this.activate(ui)
+          menu: ZZ
+        }), null !== fZ && this.activate(fZ)
       }
-      activate(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.activations.has(ii) || (this.activations.add(ii), this.replay.capture(ii, {
-          ...ui,
+      activate(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.activations.has(ZZ) || (this.activations.add(ZZ), this.replay.capture(ZZ, {
+          ...fZ,
           ...this.timing()
         }))
       }
       timing() {
-        var ii, ui;
-        const Ui = this.deps.now(),
-          ei = null !== (ii = null === (ui = this.currentStay) || void 0 === ui ? void 0 : ui.playableAtMs) && void 0 !== ii ? ii : null;
+        var ZZ, fZ;
+        const QZ = this.deps.now(),
+          aZ = null !== (ZZ = null === (fZ = this.currentStay) || void 0 === fZ ? void 0 : fZ.playableAtMs) && void 0 !== ZZ ? ZZ : null;
         return {
-          ms_since_page_load: Math.round(Ui),
-          ms_since_playable: null === ei ? null : Math.round(Ui - ei)
+          ms_since_page_load: Math.round(QZ),
+          ms_since_playable: null === aZ ? null : Math.round(QZ - aZ)
         }
       }
-      onFrustration(ii, ui, Ui) {
-        this.replay.setSessionProperties(this.frustration.tags(), !1), this.replay.addReplayMarker(ei.s.frustration, {
-          signal: bu.g.indexOf(ii)
+      onFrustration(ZZ, fZ, QZ) {
+        this.replay.setSessionProperties(this.frustration.tags(), !1), this.replay.addReplayMarker(aZ.p.frustration, {
+          signal: Rf.i.indexOf(ZZ)
         });
-        const Ri = this.frustrationThrottle.allow(ii, Date.now());
-        null !== Ri && this.replay.capture("frustration_signal", {
-          signal: ii,
-          count: ui,
-          window_ms: Ui,
-          suppressed_since_last: Ri
+        const sZ = this.frustrationThrottle.allow(ZZ, Date.now());
+        null !== sZ && this.replay.capture("frustration_signal", {
+          signal: ZZ,
+          count: fZ,
+          window_ms: QZ,
+          suppressed_since_last: sZ
         })
       }
       watchMoves() {
-        var ii, ui;
-        if (0 === this.moveSubscriptions.length && (null !== (ii = null === (ui = this.currentStay) || void 0 === ui ? void 0 : ui.ladder.furthestStepIndex) && void 0 !== ii ? ii : 1 / 0) < uU) {
-          const ii = () => {
+        var ZZ, fZ;
+        if (0 === this.moveSubscriptions.length && (null !== (ZZ = null === (fZ = this.currentStay) || void 0 === fZ ? void 0 : fZ.ladder.furthestStepIndex) && void 0 !== ZZ ? ZZ : 1 / 0) < fQ) {
+          const ZZ = () => {
             this.moved()
           };
-          this.moveSubscriptions = [Nu.h.subscribe("usedKeyboard", ii), Nu.h.subscribe("stickMoved", ii)]
+          this.moveSubscriptions = [Hf.l.subscribe("usedKeyboard", ZZ), Hf.l.subscribe("stickMoved", ZZ)]
         }
       }
       stopWatchingMoves() {
-        for (const ii of this.moveSubscriptions) Nu.h.unsubscribe(ii);
+        for (const ZZ of this.moveSubscriptions) Hf.l.unsubscribe(ZZ);
         this.moveSubscriptions = []
       }
     }
-    const RU = ["quit_after_hitch", "quit_after_death", "quit_during_load", "quit_in_menu", "quit_idle", "quit_after_ad"],
-      WU = ["quit_during_load", "quit_after_ad", "quit_after_death", "quit_after_hitch", "quit_idle", "quit_in_menu"];
+    const sQ = ["quit_after_hitch", "quit_after_death", "quit_during_load", "quit_in_menu", "quit_idle", "quit_after_ad"],
+      GQ = ["quit_during_load", "quit_after_ad", "quit_after_death", "quit_after_hitch", "quit_idle", "quit_in_menu"];
 
-    function mU(ii) {
-      var ui;
-      return null !== (ui = WU.find((ui => ii.includes(ui)))) && void 0 !== ui ? ui : "none"
+    function pQ(ZZ) {
+      var fZ;
+      return null !== (fZ = GQ.find((fZ => ZZ.includes(fZ)))) && void 0 !== fZ ? fZ : "none"
     }
 
-    function lU(ii, ui, Ui) {
-      return null !== ii && ui - ii < Ui
+    function yQ(ZZ, fZ, QZ) {
+      return null !== ZZ && fZ - ZZ < QZ
     }
-    class GU {
+    class rQ {
       constructor() {
         this.history = {
           lastHitchAtMs: null,
@@ -1083,20 +1083,20 @@ export const modules = {
           adPlaying: !1
         }, this.lastLoadStep = null, this.flowProperties = () => ({})
       }
-      setFlowProperties(ii) {
-        this.flowProperties = ii
+      setFlowProperties(ZZ) {
+        this.flowProperties = ZZ
       }
-      noteInput(ii) {
-        this.history.lastInputAtMs = ii
+      noteInput(ZZ) {
+        this.history.lastInputAtMs = ZZ
       }
-      noteHitch(ii) {
-        this.history.lastHitchAtMs = ii
+      noteHitch(ZZ) {
+        this.history.lastHitchAtMs = ZZ
       }
-      noteDeath(ii) {
-        this.history.lastDeathAtMs = ii
+      noteDeath(ZZ) {
+        this.history.lastDeathAtMs = ZZ
       }
-      noteError(ii) {
-        this.history.lastErrorAtMs = ii
+      noteError(ZZ) {
+        this.history.lastErrorAtMs = ZZ
       }
       getLastInputAtMs() {
         return this.history.lastInputAtMs
@@ -1107,46 +1107,46 @@ export const modules = {
       noteAdStarted() {
         this.history.adPlaying = !0
       }
-      noteAdFinished(ii) {
-        this.history.adPlaying = !1, this.history.lastAdFinishedAtMs = ii
+      noteAdFinished(ZZ) {
+        this.history.adPlaying = !1, this.history.lastAdFinishedAtMs = ZZ
       }
-      noteLoadStep(ii) {
-        this.lastLoadStep = ii
+      noteLoadStep(ZZ) {
+        this.lastLoadStep = ZZ
       }
       getLastLoadStep() {
         return this.lastLoadStep
       }
-      quit(ii) {
-        const ui = function(ii, ui) {
-            var Ui, ei;
-            const Ri = [];
-            return lU(ui.lastHitchAtMs, ii.nowMs, 15e3) && Ri.push("quit_after_hitch"), lU(ui.lastDeathAtMs, ii.nowMs, 15e3) && Ri.push("quit_after_death"), ii.loading ? Ri.push("quit_during_load") : "page" !== ii.quitFrom || ii.inGame && !ii.menuOpen || Ri.push("quit_in_menu"), lU(null !== (Ui = ui.lastInputAtMs) && void 0 !== Ui ? Ui : 0, ii.nowMs, 6e4) || Ri.push("quit_idle"), (!0 === ui.adPlaying || lU(null !== (ei = ui.lastAdFinishedAtMs) && void 0 !== ei ? ei : null, ii.nowMs, 3e4)) && Ri.push("quit_after_ad"), Ri
-          }(ii, this.history),
-          Ui = function(ii, ui) {
-            var Ui;
-            return lU(ui.lastDeathAtMs, ii, 1e4) || lU(null !== (Ui = ui.lastErrorAtMs) && void 0 !== Ui ? Ui : null, ii, 1e4)
-          }(ii.nowMs, this.history),
-          ei = {
-            quit_from: ii.quitFrom,
-            in_game: ii.inGame,
-            quit_reasons: ui.join(","),
-            quit_reason: mU(ui),
-            rage_quit: Ui,
-            ...this.flowProperties(Ui)
+      quit(ZZ) {
+        const fZ = function(ZZ, fZ) {
+            var QZ, aZ;
+            const sZ = [];
+            return yQ(fZ.lastHitchAtMs, ZZ.nowMs, 15e3) && sZ.push("quit_after_hitch"), yQ(fZ.lastDeathAtMs, ZZ.nowMs, 15e3) && sZ.push("quit_after_death"), ZZ.loading ? sZ.push("quit_during_load") : "page" !== ZZ.quitFrom || ZZ.inGame && !ZZ.menuOpen || sZ.push("quit_in_menu"), yQ(null !== (QZ = fZ.lastInputAtMs) && void 0 !== QZ ? QZ : 0, ZZ.nowMs, 6e4) || sZ.push("quit_idle"), (!0 === fZ.adPlaying || yQ(null !== (aZ = fZ.lastAdFinishedAtMs) && void 0 !== aZ ? aZ : null, ZZ.nowMs, 3e4)) && sZ.push("quit_after_ad"), sZ
+          }(ZZ, this.history),
+          QZ = function(ZZ, fZ) {
+            var QZ;
+            return yQ(fZ.lastDeathAtMs, ZZ, 1e4) || yQ(null !== (QZ = fZ.lastErrorAtMs) && void 0 !== QZ ? QZ : null, ZZ, 1e4)
+          }(ZZ.nowMs, this.history),
+          aZ = {
+            quit_from: ZZ.quitFrom,
+            in_game: ZZ.inGame,
+            quit_reasons: fZ.join(","),
+            quit_reason: pQ(fZ),
+            rage_quit: QZ,
+            ...this.flowProperties(QZ)
           };
-        var Ri;
-        ui.includes("quit_during_load") && (ei.last_load_step = null !== (Ri = this.lastLoadStep) && void 0 !== Ri ? Ri : "none");
-        null !== ii.gameName && (ei.game_name_with_variation = ii.gameName, ei.game_name = (0, ju.Lb)(ii.gameName));
-        for (const Wi of RU) ei[Wi] = ui.includes(Wi);
+        var sZ;
+        fZ.includes("quit_during_load") && (aZ.last_load_step = null !== (sZ = this.lastLoadStep) && void 0 !== sZ ? sZ : "none");
+        null !== ZZ.gameName && (aZ.game_name_with_variation = ZZ.gameName, aZ.game_name = (0, ef.Lb)(ZZ.gameName));
+        for (const GZ of sQ) aZ[GZ] = fZ.includes(GZ);
         return {
-          reasons: ui,
-          properties: ei
+          reasons: fZ,
+          properties: aZ
         }
       }
     }
-    class IU {
-      constructor(ii) {
-        this.deps = ii, this.quitContext = new GU, this.loading = !1, this.inGame = !1, this.switching = !1, this.nextLeaveIsNotAQuit = !1, this.pendingQuit = null, this.exited = !1
+    class NQ {
+      constructor(ZZ) {
+        this.deps = ZZ, this.quitContext = new rQ, this.loading = !1, this.inGame = !1, this.switching = !1, this.nextLeaveIsNotAQuit = !1, this.pendingQuit = null, this.exited = !1
       }
       joinStarted() {
         this.loading = !0, this.nextLeaveIsNotAQuit = !1, this.inGame && (this.switching = !0), this.resolvePendingQuitAsSwitch()
@@ -1157,36 +1157,36 @@ export const modules = {
       gamePlayable() {
         this.loading = !1
       }
-      joinFailed(ii) {
-        this.loading = !1, this.nextLeaveIsNotAQuit = this.inGame, this.deps.capture("join_failed", ii)
+      joinFailed(ZZ) {
+        this.loading = !1, this.nextLeaveIsNotAQuit = this.inGame, this.deps.capture("join_failed", ZZ)
       }
       disconnected() {
         this.nextLeaveIsNotAQuit = !0
       }
-      kickedForAfk(ii) {
+      kickedForAfk(ZZ) {
         this.nextLeaveIsNotAQuit = !0, this.deps.capture("kicked_afk", {
-          game_name_with_variation: ii
+          game_name_with_variation: ZZ
         })
       }
-      gameLeft(ii) {
-        const ui = this.nextLeaveIsNotAQuit || this.deps.isJoinAbandoned(),
-          Ui = this.switching,
-          ei = this.loading;
-        if (this.nextLeaveIsNotAQuit = !1, this.switching = !1, this.inGame = !1, null === ii) return;
-        if (Ui || (this.loading = !1), ui) return void this.quitContext.forgetGame();
-        const Ri = this.quitContext.quit({
+      gameLeft(ZZ) {
+        const fZ = this.nextLeaveIsNotAQuit || this.deps.isJoinAbandoned(),
+          QZ = this.switching,
+          aZ = this.loading;
+        if (this.nextLeaveIsNotAQuit = !1, this.switching = !1, this.inGame = !1, null === ZZ) return;
+        if (QZ || (this.loading = !1), fZ) return void this.quitContext.forgetGame();
+        const sZ = this.quitContext.quit({
           quitFrom: "game",
-          gameName: ii,
+          gameName: ZZ,
           nowMs: this.deps.now(),
           inGame: !0,
-          loading: ei,
+          loading: aZ,
           menuOpen: !1
         });
-        this.quitContext.forgetGame(), Ui ? this.captureSwitch(Ri) : this.startPendingQuit(Ri)
+        this.quitContext.forgetGame(), QZ ? this.captureSwitch(sZ) : this.startPendingQuit(sZ)
       }
-      gameReplayOpened(ii) {
-        this.nextLeaveIsNotAQuit = !0, this.gameLeft(ii), this.deps.capture("game_replay_opened", {
-          from_game_name_with_variation: ii
+      gameReplayOpened(ZZ) {
+        this.nextLeaveIsNotAQuit = !0, this.gameLeft(ZZ), this.deps.capture("game_replay_opened", {
+          from_game_name_with_variation: ZZ
         })
       }
       playPageLeft() {
@@ -1199,12 +1199,12 @@ export const modules = {
           menuOpen: !1
         })))
       }
-      pageHidden(ii) {
+      pageHidden(ZZ) {
         if (this.exited) return;
         this.exited = !0;
-        const ui = this.pendingQuit;
-        null !== ui && (clearTimeout(ui.timer), this.pendingQuit = null, this.deps.onGameQuit(ui.quit), this.deps.captureOnExit("quit_context", ui.quit.properties, ui.atEpochMs));
-        const Ui = {
+        const fZ = this.pendingQuit;
+        null !== fZ && (clearTimeout(fZ.timer), this.pendingQuit = null, this.deps.onGameQuit(fZ.quit), this.deps.captureOnExit("quit_context", fZ.quit.properties, fZ.atEpochMs));
+        const QZ = {
             quitFrom: "page",
             gameName: null,
             nowMs: this.deps.now(),
@@ -1212,115 +1212,115 @@ export const modules = {
             loading: this.loading,
             menuOpen: this.deps.isMenuOpen()
           },
-          ei = this.quitContext.quit(Ui);
-        this.inGame && this.deps.onGameQuit(ei), this.deps.captureOnExit("quit_context", {
-          ...ii,
-          ...ei.properties
+          aZ = this.quitContext.quit(QZ);
+        this.inGame && this.deps.onGameQuit(aZ), this.deps.captureOnExit("quit_context", {
+          ...ZZ,
+          ...aZ.properties
         })
       }
       pageRestored() {
         this.exited = !1, this.deps.capture("page_restored", {})
       }
-      startPendingQuit(ii) {
+      startPendingQuit(ZZ) {
         this.resolvePendingQuitAsSwitch();
-        const ui = {
-          quit: ii,
+        const fZ = {
+          quit: ZZ,
           atEpochMs: Date.now(),
           timer: setTimeout((() => {
-            this.pendingQuit === ui && (this.pendingQuit = null, this.deps.onGameQuit(ii), this.deps.capture("quit_context", ii.properties, ui.atEpochMs))
+            this.pendingQuit === fZ && (this.pendingQuit = null, this.deps.onGameQuit(ZZ), this.deps.capture("quit_context", ZZ.properties, fZ.atEpochMs))
           }), 1e4)
         };
-        this.pendingQuit = ui
+        this.pendingQuit = fZ
       }
       resolvePendingQuitAsSwitch() {
-        const ii = this.pendingQuit;
-        null !== ii && (clearTimeout(ii.timer), this.pendingQuit = null, "string" === typeof ii.quit.properties.game_name_with_variation && this.captureSwitch(ii.quit))
+        const ZZ = this.pendingQuit;
+        null !== ZZ && (clearTimeout(ZZ.timer), this.pendingQuit = null, "string" === typeof ZZ.quit.properties.game_name_with_variation && this.captureSwitch(ZZ.quit))
       }
-      captureSwitch(ii) {
+      captureSwitch(ZZ) {
         this.deps.capture("game_switched", {
-          from_game_name_with_variation: ii.properties.game_name_with_variation,
-          from_game_name: ii.properties.game_name,
-          after_death: ii.reasons.includes("quit_after_death"),
-          after_hitch: ii.reasons.includes("quit_after_hitch")
+          from_game_name_with_variation: ZZ.properties.game_name_with_variation,
+          from_game_name: ZZ.properties.game_name,
+          after_death: ZZ.reasons.includes("quit_after_death"),
+          after_hitch: ZZ.reasons.includes("quit_after_hitch")
         })
       }
     }
-    var vU = Ui(9900);
-    class SU {
-      constructor(ii) {
-        this.replay = ii, this.pointerLockThrottle = new tu({
+    var gQ = QZ(10163);
+    class IQ {
+      constructor(ZZ) {
+        this.replay = ZZ, this.pointerLockThrottle = new nf({
           maxPerWindow: 10,
           windowMs: 6e4
         }), this.counts = new Map, this.game = null, this.timer = null
       }
-      start(ii) {
-        ii.onUnboundKey((ii => {
-          this.onUnboundKey(ii)
-        })), ii.onPointerLock((ii => {
-          const ui = this.pointerLockThrottle.allow("pointer_lock_changed", Date.now());
-          null !== ui && this.replay.capture("pointer_lock_changed", {
-            locked: ii,
-            in_game: "inGame" === Hu.c.get("gameState"),
-            menu_open: (0, Fu.q)(),
-            suppressed_since_last: ui
+      start(ZZ) {
+        ZZ.onUnboundKey((ZZ => {
+          this.onUnboundKey(ZZ)
+        })), ZZ.onPointerLock((ZZ => {
+          const fZ = this.pointerLockThrottle.allow("pointer_lock_changed", Date.now());
+          null !== fZ && this.replay.capture("pointer_lock_changed", {
+            locked: ZZ,
+            in_game: "inGame" === df.e.get("gameState"),
+            menu_open: (0, Df.o)(),
+            suppressed_since_last: fZ
           })
-        })), Nu.h.subscribe("leaveGame", (() => {
+        })), Hf.l.subscribe("leaveGame", (() => {
           this.flush(!1)
         })), document.addEventListener("visibilitychange", (() => {
           document.hidden && this.flush(!0)
         }))
       }
-      onUnboundKey(ii) {
-        var ui, Ui;
-        const ei = (0, yu.b)().gameNameWithVariation;
-        ei !== this.game && (this.flush(!1), this.game = ei);
-        const Ri = null !== (ui = (0, vU.i)(ii)) && void 0 !== ui ? ui : ii;
-        this.counts.set(Ri, (null !== (Ui = this.counts.get(Ri)) && void 0 !== Ui ? Ui : 0) + 1), this.timer ??= setTimeout((() => {
+      onUnboundKey(ZZ) {
+        var fZ, QZ;
+        const aZ = (0, Pf.e)().gameNameWithVariation;
+        aZ !== this.game && (this.flush(!1), this.game = aZ);
+        const sZ = null !== (fZ = (0, gQ.h)(ZZ)) && void 0 !== fZ ? fZ : ZZ;
+        this.counts.set(sZ, (null !== (QZ = this.counts.get(sZ)) && void 0 !== QZ ? QZ : 0) + 1), this.timer ??= setTimeout((() => {
           this.flush(!1)
         }), 1e4 - Date.now() % 1e4)
       }
-      flush(ii) {
+      flush(ZZ) {
         if (null !== this.timer && (clearTimeout(this.timer), this.timer = null), 0 === this.counts.size) return;
-        const ui = (Ui = this.counts, [...Ui].sort(((ii, ui) => ui[1] - ii[1] || (ii[0] < ui[0] ? -1 : 1))));
-        var Ui;
-        let ei = 0;
-        for (const [, Wi] of ui) ei += Wi;
-        const Ri = {
-          key_counts: Object.fromEntries(ui),
-          keys: ui.map((ii => {
-            let [ui] = ii;
-            return ui
+        const fZ = (QZ = this.counts, [...QZ].sort(((ZZ, fZ) => fZ[1] - ZZ[1] || (ZZ[0] < fZ[0] ? -1 : 1))));
+        var QZ;
+        let aZ = 0;
+        for (const [, GZ] of fZ) aZ += GZ;
+        const sZ = {
+          key_counts: Object.fromEntries(fZ),
+          keys: fZ.map((ZZ => {
+            let [fZ] = ZZ;
+            return fZ
           })).join(","),
-          top_key: ui[0][0],
-          presses: ei,
-          game_name: null === this.game ? null : (0, ju.Lb)(this.game),
+          top_key: fZ[0][0],
+          presses: aZ,
+          game_name: null === this.game ? null : (0, ef.Lb)(this.game),
           game_name_with_variation: this.game
         };
-        this.replay.addUnboundKeyPresses(this.counts), this.counts.clear(), ii ? this.replay.captureOnExit("unbound_keys", Ri) : this.replay.capture("unbound_keys", Ri)
+        this.replay.addUnboundKeyPresses(this.counts), this.counts.clear(), ZZ ? this.replay.captureOnExit("unbound_keys", sZ) : this.replay.capture("unbound_keys", sZ)
       }
     }
-    var PU = Ui(433);
+    var CQ = QZ(459);
 
-    function DU(ii) {
-      var ui, Ui;
-      return null !== (ui = null === (Ui = PU.i[ii]) || void 0 === Ui ? void 0 : Ui.toLowerCase()) && void 0 !== ui ? ui : String(ii)
+    function KQ(ZZ) {
+      var fZ, QZ;
+      return null !== (fZ = null === (QZ = CQ.n[ZZ]) || void 0 === QZ ? void 0 : QZ.toLowerCase()) && void 0 !== fZ ? fZ : String(ZZ)
     }
-    class ZU {
-      constructor(ii, ui) {
-        this.replay = ii, this.quitContext = ui, this.startedAtMs = null, this.steps = new Map, this.firstGamePlayable = !1
+    class vQ {
+      constructor(ZZ, fZ) {
+        this.replay = ZZ, this.quitContext = fZ, this.startedAtMs = null, this.steps = new Map, this.firstGamePlayable = !1
       }
       started() {
         this.startedAtMs = Date.now()
       }
-      stepCompleted(ii) {
-        if (this.steps.has(ii)) return;
-        const ui = performance.now();
-        this.steps.set(ii, ui);
-        const Ui = DU(ii);
-        this.quitContext.noteLoadStep(Ui), this.firstGamePlayable || this.replay.capture("game_load_step", {
-          load_step: Ui,
-          step_number: ii,
-          ms_since_page_load: Math.round(ui),
+      stepCompleted(ZZ) {
+        if (this.steps.has(ZZ)) return;
+        const fZ = performance.now();
+        this.steps.set(ZZ, fZ);
+        const QZ = KQ(ZZ);
+        this.quitContext.noteLoadStep(QZ), this.firstGamePlayable || this.replay.capture("game_load_step", {
+          load_step: QZ,
+          step_number: ZZ,
+          ms_since_page_load: Math.round(fZ),
           ms_since_load_start: null === this.startedAtMs ? null : Date.now() - this.startedAtMs
         })
       }
@@ -1331,219 +1331,219 @@ export const modules = {
         this.startedAtMs = null
       }
       playable() {
-        let ii = null,
-          ui = null;
-        for (const [ei, Ri] of [...this.steps].sort(((ii, ui) => ii[1] - ui[1]))) null !== ui && (null === ii || Ri - ui > ii.ms) && (ii = {
-          step: ei,
-          ms: Ri - ui
-        }), ui = Ri;
-        const Ui = null === this.startedAtMs ? null : Date.now() - this.startedAtMs;
+        let ZZ = null,
+          fZ = null;
+        for (const [aZ, sZ] of [...this.steps].sort(((ZZ, fZ) => ZZ[1] - fZ[1]))) null !== fZ && (null === ZZ || sZ - fZ > ZZ.ms) && (ZZ = {
+          step: aZ,
+          ms: sZ - fZ
+        }), fZ = sZ;
+        const QZ = null === this.startedAtMs ? null : Date.now() - this.startedAtMs;
         return this.firstGamePlayable = !0, this.ended(), {
-          load_ms: Ui,
-          slowest_load_step: null === ii ? null : DU(ii.step),
-          slowest_load_step_ms: null === ii ? null : Math.round(ii.ms)
+          load_ms: QZ,
+          slowest_load_step: null === ZZ ? null : KQ(ZZ.step),
+          slowest_load_step_ms: null === ZZ ? null : Math.round(ZZ.ms)
         }
       }
       resetSteps() {
         this.steps.clear(), this.quitContext.noteLoadStep(null)
       }
     }
-    var XU = Ui(785);
-    class QU {
+    var uQ = QZ(774);
+    class qQ {
       constructor() {
         this.events = 0, this.lineEvents = 0, this.diagonals = 0, this.sawPinchGesture = !1, this.pixelEvents = 0, this.mouseLikeEvents = 0, this.previousDelta = 0, this.notch = 0
       }
-      addWheel(ii) {
-        if (this.events++, 0 !== ii.deltaMode) this.lineEvents++;
+      addWheel(ZZ) {
+        if (this.events++, 0 !== ZZ.deltaMode) this.lineEvents++;
         else {
           const {
-            deltaX: ui,
-            deltaY: Ui
-          } = ii;
-          0 === ui || 0 === Ui || ii.shiftKey || this.diagonals++, 0 !== Ui && this.addPixelStep(Math.abs(Ui))
+            deltaX: fZ,
+            deltaY: QZ
+          } = ZZ;
+          0 === fZ || 0 === QZ || ZZ.shiftKey || this.diagonals++, 0 !== QZ && this.addPixelStep(Math.abs(QZ))
         }
         return this.decide()
       }
       addPinchGesture() {
         return this.sawPinchGesture = !0, this.decide()
       }
-      addPixelStep(ii) {
-        this.pixelEvents++, 0 === this.notch && ii >= 10 && (this.notch = ii), (ii >= 2 && ii === this.previousDelta || this.isWholeNotches(ii)) && this.mouseLikeEvents++, this.previousDelta = ii
+      addPixelStep(ZZ) {
+        this.pixelEvents++, 0 === this.notch && ZZ >= 10 && (this.notch = ZZ), (ZZ >= 2 && ZZ === this.previousDelta || this.isWholeNotches(ZZ)) && this.mouseLikeEvents++, this.previousDelta = ZZ
       }
-      isWholeNotches(ii) {
-        if (0 === this.notch || ii < 10) return !1;
-        const ui = ii > this.notch ? ii / this.notch : this.notch / ii;
-        return Math.abs(ui - Math.round(ui)) < .02
+      isWholeNotches(ZZ) {
+        if (0 === this.notch || ZZ < 10) return !1;
+        const fZ = ZZ > this.notch ? ZZ / this.notch : this.notch / ZZ;
+        return Math.abs(fZ - Math.round(fZ)) < .02
       }
       decide() {
-        const ii = this.pixelEvents >= 20,
-          ui = this.sawPinchGesture || this.diagonals > 0,
-          Ui = this.sawPinchGesture || this.diagonals >= 3 || ii && this.mouseLikeEvents <= .3 * this.pixelEvents,
-          ei = this.lineEvents >= 3 || ii && this.mouseLikeEvents >= .8 * this.pixelEvents;
-        return Ui && this.lineEvents > 0 || ei && ui ? "unknown" : Ui ? "touchpad" : ei ? "wheel_mouse" : this.events >= 300 ? "unknown" : null
+        const ZZ = this.pixelEvents >= 20,
+          fZ = this.sawPinchGesture || this.diagonals > 0,
+          QZ = this.sawPinchGesture || this.diagonals >= 3 || ZZ && this.mouseLikeEvents <= .3 * this.pixelEvents,
+          aZ = this.lineEvents >= 3 || ZZ && this.mouseLikeEvents >= .8 * this.pixelEvents;
+        return QZ && this.lineEvents > 0 || aZ && fZ ? "unknown" : QZ ? "touchpad" : aZ ? "wheel_mouse" : this.events >= 300 ? "unknown" : null
       }
     }
-    class zU {
-      constructor(ii) {
-        this.replay = ii, this.classifier = new QU, this.listening = new AbortController
+    class zQ {
+      constructor(ZZ) {
+        this.replay = ZZ, this.classifier = new qQ, this.listening = new AbortController
       }
       start() {
-        const ii = (0, XU.d)();
-        if ("touchOnly" === ii) return;
-        const ui = {
+        const ZZ = (0, uQ.c)();
+        if ("touchOnly" === ZZ) return;
+        const fZ = {
           passive: !0,
           signal: this.listening.signal
         };
-        window.addEventListener("wheel", (ii => {
-          this.settle(this.classifier.addWheel(ii))
-        }), ui), "mouseOnly" === ii && window.addEventListener("gesturestart", (() => {
+        window.addEventListener("wheel", (ZZ => {
+          this.settle(this.classifier.addWheel(ZZ))
+        }), fZ), "mouseOnly" === ZZ && window.addEventListener("gesturestart", (() => {
           this.settle(this.classifier.addPinchGesture())
-        }), ui)
+        }), fZ)
       }
-      settle(ii) {
-        null !== ii && (this.listening.abort(), this.replay.setPointerDevice(ii))
+      settle(ZZ) {
+        null !== ZZ && (this.listening.abort(), this.replay.setPointerDevice(ZZ))
       }
     }
-    const YU = ["keydown", "pointerdown", "touchstart"];
+    const hQ = ["keydown", "pointerdown", "touchstart"];
 
-    function dU() {
+    function oQ() {
       return performance.getEntriesByType("navigation")[0]
     }
-    class sU {
-      constructor(ii) {
-        this.replay = ii, this.firstInGameInputSent = !1
+    class nQ {
+      constructor(ZZ) {
+        this.replay = ZZ, this.firstInGameInputSent = !1
       }
       startFirstInputWatch() {
         setTimeout((() => {
-          ! function(ii) {
-            var ui;
-            let Ui = !1;
-            const ei = (ui, ei, Ri) => {
-              Ui || (Ui = !0, ii(ui, ei, Ri))
+          ! function(ZZ) {
+            var fZ;
+            let QZ = !1;
+            const aZ = (fZ, aZ, sZ) => {
+              QZ || (QZ = !0, ZZ(fZ, aZ, sZ))
             };
-            if ("undefined" !== typeof PerformanceObserver && null !== (ui = PerformanceObserver.supportedEntryTypes) && void 0 !== ui && ui.includes("first-input")) {
-              const ii = new PerformanceObserver((ui => {
-                const [Ui] = ui.getEntries();
-                ii.disconnect(), ei(Ui.name, Ui.startTime, !0)
+            if ("undefined" !== typeof PerformanceObserver && null !== (fZ = PerformanceObserver.supportedEntryTypes) && void 0 !== fZ && fZ.includes("first-input")) {
+              const ZZ = new PerformanceObserver((fZ => {
+                const [QZ] = fZ.getEntries();
+                ZZ.disconnect(), aZ(QZ.name, QZ.startTime, !0)
               }));
-              return void ii.observe({
+              return void ZZ.observe({
                 type: "first-input",
                 buffered: !0
               })
             }
-            const Ri = new AbortController,
-              Wi = ii => {
-                Ri.abort(), ei(ii.type, ii.timeStamp, !1)
+            const sZ = new AbortController,
+              GZ = ZZ => {
+                sZ.abort(), aZ(ZZ.type, ZZ.timeStamp, !1)
               };
-            for (const mi of YU) window.addEventListener(mi, Wi, {
+            for (const pZ of hQ) window.addEventListener(pZ, GZ, {
               capture: !0,
               passive: !0,
-              signal: Ri.signal
+              signal: sZ.signal
             })
-          }(((ii, ui, Ui) => {
+          }(((ZZ, fZ, QZ) => {
             this.replay.capture("first_input", Object.fromEntries([
-              ["input_type", ii],
-              ["ms_since_page_load", Math.round(ui)],
-              ["buffered", Ui]
+              ["input_type", ZZ],
+              ["ms_since_page_load", Math.round(fZ)],
+              ["buffered", QZ]
             ]))
           }))
         }), 100)
       }
-      onFirstInGameInput(ii, ui) {
+      onFirstInGameInput(ZZ, fZ) {
         this.firstInGameInputSent = !0, this.replay.capture("first_ingame_input", Object.fromEntries([
-          ["input_type", ii],
-          ["ms_since_playable", Math.round(performance.now() - ui)],
+          ["input_type", ZZ],
+          ["ms_since_playable", Math.round(performance.now() - fZ)],
           ["ms_since_page_load", Math.round(performance.now())]
         ]))
       }
       capturePageLoadTiming() {
-        const ii = dU(),
-          ui = performance.getEntriesByName("first-contentful-paint")[0];
+        const ZZ = oQ(),
+          fZ = performance.getEntriesByName("first-contentful-paint")[0];
         this.replay.capture("page_load_timing", {
-          ttfb_ms: ii ? Math.round(ii.responseStart) : null,
-          first_contentful_paint_ms: ui ? Math.round(ui.startTime) : null,
-          dom_content_loaded_ms: null !== ii && void 0 !== ii && ii.domContentLoadedEventEnd ? Math.round(ii.domContentLoadedEventEnd) : null,
-          transfer_kb: ii ? Math.round(ii.transferSize / 1024) : null,
+          ttfb_ms: ZZ ? Math.round(ZZ.responseStart) : null,
+          first_contentful_paint_ms: fZ ? Math.round(fZ.startTime) : null,
+          dom_content_loaded_ms: null !== ZZ && void 0 !== ZZ && ZZ.domContentLoadedEventEnd ? Math.round(ZZ.domContentLoadedEventEnd) : null,
+          transfer_kb: ZZ ? Math.round(ZZ.transferSize / 1024) : null,
           recording_started_ms: Math.round(performance.now())
         });
-        const Ui = () => {
-          var ii, ui;
+        const QZ = () => {
+          var ZZ, fZ;
           this.replay.capture("page_load_finished", {
-            load_ms: Math.round(null !== (ii = null === (ui = dU()) || void 0 === ui ? void 0 : ui.loadEventStart) && void 0 !== ii ? ii : performance.now())
+            load_ms: Math.round(null !== (ZZ = null === (fZ = oQ()) || void 0 === fZ ? void 0 : fZ.loadEventStart) && void 0 !== ZZ ? ZZ : performance.now())
           })
         };
-        "complete" === document.readyState ? Ui() : window.addEventListener("load", Ui, {
+        "complete" === document.readyState ? QZ() : window.addEventListener("load", QZ, {
           once: !0
         })
       }
     }
-    class OU {
-      constructor(ii, ui) {
-        this.replay = ii, this.quitContext = ui, this.settings = Hu.c.get("clientEscMenuOptions"), this.pendingSettings = {}, this.settingsTimer = null, this.adRequest = null, this.playingAd = null
+    class JQ {
+      constructor(ZZ, fZ) {
+        this.replay = ZZ, this.quitContext = fZ, this.settings = df.e.get("clientEscMenuOptions"), this.pendingSettings = {}, this.settingsTimer = null, this.adRequest = null, this.playingAd = null
       }
       start() {
-        Nu.h.subscribe("purchaseStarted", (ii => {
+        Hf.l.subscribe("purchaseStarted", (ZZ => {
           let {
-            product: ui
-          } = ii;
+            product: fZ
+          } = ZZ;
           this.replay.setFlag("purchase_intent"), this.replay.capture("purchase_started", {
-            product: ui
+            product: fZ
           })
-        })), Nu.h.subscribe("purchaseEnded", (ii => {
+        })), Hf.l.subscribe("purchaseEnded", (ZZ => {
           let {
-            outcome: ui
-          } = ii;
+            outcome: fZ
+          } = ZZ;
           this.replay.capture("purchase_ended", {
-            outcome: ui
+            outcome: fZ
           })
-        })), Nu.h.subscribe("adRequested", (ii => {
+        })), Hf.l.subscribe("adRequested", (ZZ => {
           let {
-            adKind: ui,
-            provider: Ui
-          } = ii;
+            adKind: fZ,
+            provider: QZ
+          } = ZZ;
           this.adRequest = {
-            adKind: ui,
-            provider: Ui,
+            adKind: fZ,
+            provider: QZ,
             atMs: performance.now()
           }
-        })), Nu.h.subscribe("appManagerUpdated|soundOnFromAd", (ii => {
-          ii && null !== this.playingAd ? this.onAdFinished() : ii || null !== this.playingAd || this.onAdStarted()
-        })), Nu.h.subscribe("appManagerUpdated|clientEscMenuOptions", (ii => {
-          Hu.c.isApplyingDefaults ? this.settings = ii : this.onSettingsChanged(ii)
+        })), Hf.l.subscribe("appManagerUpdated|soundOnFromAd", (ZZ => {
+          ZZ && null !== this.playingAd ? this.onAdFinished() : ZZ || null !== this.playingAd || this.onAdStarted()
+        })), Hf.l.subscribe("appManagerUpdated|clientEscMenuOptions", (ZZ => {
+          df.e.isApplyingDefaults ? this.settings = ZZ : this.onSettingsChanged(ZZ)
         }))
       }
       onAdStarted() {
-        var ii, ui;
-        const Ui = performance.now(),
-          ei = null !== this.adRequest && Ui - this.adRequest.atMs < 6e4 ? this.adRequest : null;
+        var ZZ, fZ;
+        const QZ = performance.now(),
+          aZ = null !== this.adRequest && QZ - this.adRequest.atMs < 6e4 ? this.adRequest : null;
         this.adRequest = null, this.playingAd = {
-          ad_kind: null !== (ii = null === ei || void 0 === ei ? void 0 : ei.adKind) && void 0 !== ii ? ii : "unknown",
-          provider: null !== (ui = null === ei || void 0 === ei ? void 0 : ei.provider) && void 0 !== ui ? ui : null,
-          startedAtMs: Ui
-        }, this.replay.setFlag("ad_shown"), this.quitContext.noteAdStarted(), this.replay.capture("ad_started", this.adProperties(this.playingAd, Ui))
+          ad_kind: null !== (ZZ = null === aZ || void 0 === aZ ? void 0 : aZ.adKind) && void 0 !== ZZ ? ZZ : "unknown",
+          provider: null !== (fZ = null === aZ || void 0 === aZ ? void 0 : aZ.provider) && void 0 !== fZ ? fZ : null,
+          startedAtMs: QZ
+        }, this.replay.setFlag("ad_shown"), this.quitContext.noteAdStarted(), this.replay.capture("ad_started", this.adProperties(this.playingAd, QZ))
       }
       onAdFinished() {
-        const ii = performance.now(),
-          ui = this.playingAd;
-        this.playingAd = null, this.quitContext.noteAdFinished(ii), this.replay.capture("ad_finished", {
-          ...this.adProperties(ui, ii),
-          ad_ms: Math.round(ii - ui.startedAtMs)
+        const ZZ = performance.now(),
+          fZ = this.playingAd;
+        this.playingAd = null, this.quitContext.noteAdFinished(ZZ), this.replay.capture("ad_finished", {
+          ...this.adProperties(fZ, ZZ),
+          ad_ms: Math.round(ZZ - fZ.startedAtMs)
         })
       }
-      adProperties(ii, ui) {
+      adProperties(ZZ, fZ) {
         return {
-          ad_kind: ii.ad_kind,
-          provider: ii.provider,
-          minutes_since_page_load: Math.floor(ui / 6e4),
-          in_game: "inGame" === Hu.c.get("gameState")
+          ad_kind: ZZ.ad_kind,
+          provider: ZZ.provider,
+          minutes_since_page_load: Math.floor(fZ / 6e4),
+          in_game: "inGame" === df.e.get("gameState")
         }
       }
-      onSettingsChanged(ii) {
-        Object.assign(this.pendingSettings, function(ii, ui) {
-          const Ui = {};
-          for (const ei of Object.keys(ui)) ii[ei] !== ui[ei] && (Ui[ei] = ui[ei]);
-          return Ui
-        }(this.settings, ii)), this.settings = ii, null !== this.settingsTimer && clearTimeout(this.settingsTimer), this.settingsTimer = setTimeout((() => {
+      onSettingsChanged(ZZ) {
+        Object.assign(this.pendingSettings, function(ZZ, fZ) {
+          const QZ = {};
+          for (const aZ of Object.keys(fZ)) ZZ[aZ] !== fZ[aZ] && (QZ[aZ] = fZ[aZ]);
+          return QZ
+        }(this.settings, ZZ)), this.settings = ZZ, null !== this.settingsTimer && clearTimeout(this.settingsTimer), this.settingsTimer = setTimeout((() => {
           this.settingsTimer = null, Object.keys(this.pendingSettings).length > 0 && (this.replay.capture("settings_changed", {
             changed_settings: Object.keys(this.pendingSettings),
             values: this.pendingSettings
@@ -1552,270 +1552,270 @@ export const modules = {
       }
     }
 
-    function tU(ii) {
-      switch ((0, ru.q)(ii)) {
-        case ku.e.DISCORD_GUILD:
+    function cQ(ZZ) {
+      switch ((0, Sf.r)(ZZ)) {
+        case Lf.d.DISCORD_GUILD:
           return "discord_guild";
-        case ku.e.DISCORD_DM:
+        case Lf.d.DISCORD_DM:
           return "discord_dm";
         default:
-          return (0, ru.G)(ii) ? "public" : "private"
+          return (0, Sf.F)(ZZ) ? "public" : "private"
       }
     }
-    class TU {
-      constructor(ii) {
-        this.replay = ii, this.framesThisTick = 0, this.lastTickMs = performance.now(), this.ticks = 0, this.gamesJoined = 0, this.pageEvents = void 0, this.flows = void 0, this.health = void 0, this.leaves = void 0, this.joinLoad = void 0, this.unsubscribeDeaths = () => {}, this.inputSinceActiveMarker = !1, this.firstMinutePlayedSent = !1, this.pageEvents = new sU(ii), this.leaves = new IU({
-          capture: (ui, Ui, ei) => {
-            void 0 === ei ? ii.capture(ui, Ui) : ii.captureAt(ui, Ui, ei)
+    class bQ {
+      constructor(ZZ) {
+        this.replay = ZZ, this.framesThisTick = 0, this.lastTickMs = performance.now(), this.ticks = 0, this.gamesJoined = 0, this.pageEvents = void 0, this.flows = void 0, this.health = void 0, this.leaves = void 0, this.joinLoad = void 0, this.unsubscribeDeaths = () => {}, this.inputSinceActiveMarker = !1, this.firstMinutePlayedSent = !1, this.pageEvents = new nQ(ZZ), this.leaves = new NQ({
+          capture: (fZ, QZ, aZ) => {
+            void 0 === aZ ? ZZ.capture(fZ, QZ) : ZZ.captureAt(fZ, QZ, aZ)
           },
-          captureOnExit: (ui, Ui, ei) => {
-            ii.captureOnExit(ui, Ui, ei)
+          captureOnExit: (fZ, QZ, aZ) => {
+            ZZ.captureOnExit(fZ, QZ, aZ)
           },
-          onGameQuit: ii => {
+          onGameQuit: ZZ => {
             let {
-              reasons: ui,
-              properties: Ui
-            } = ii;
-            const ei = Ui.game_name_with_variation;
-            Nu.h.dS("sessionReplayGameQuit", {
-              reasons: ui,
-              gameName: "string" === typeof ei ? ei : null
+              reasons: fZ,
+              properties: QZ
+            } = ZZ;
+            const aZ = QZ.game_name_with_variation;
+            Hf.l.jI("sessionReplayGameQuit", {
+              reasons: fZ,
+              gameName: "string" === typeof aZ ? aZ : null
             })
           },
-          isMenuOpen: Fu.q,
-          isJoinAbandoned: ou.c,
+          isMenuOpen: Df.o,
+          isJoinAbandoned: Vf.h,
           now: () => performance.now()
-        }), this.joinLoad = new ZU(ii, this.leaves.quitContext), this.flows = function(ii, ui) {
-          return new eU(ii, ui, {
+        }), this.joinLoad = new vQ(ZZ, this.leaves.quitContext), this.flows = function(ZZ, fZ) {
+          return new aQ(ZZ, fZ, {
             now: () => performance.now(),
-            isTouchScreen: () => Hu.c.get("isTouchScreen"),
-            getInputDevice: () => Hu.c.get("activeInputDevice"),
+            isTouchScreen: () => df.e.get("isTouchScreen"),
+            getInputDevice: () => df.e.get("activeInputDevice"),
             isPointerLocked: () => null !== document.pointerLockElement,
             isPageVisible: () => !document.hidden,
-            publishStayProgress: ii => {
-              Nu.h.dS("sessionReplayStayProgress", ii)
+            publishStayProgress: ZZ => {
+              Hf.l.jI("sessionReplayStayProgress", ZZ)
             }
           })
-        }(ii, this.leaves.quitContext), this.health = new Mu(ii, this.leaves.quitContext, this.flows)
+        }(ZZ, this.leaves.quitContext), this.health = new Tf(ZZ, this.leaves.quitContext, this.flows)
       }
       start() {
-        const ii = (0, xu.c)(),
-          ui = new SU(this.replay);
-        null !== ii && ui.start(ii), this.pageEvents.capturePageLoadTiming(), this.flows.start();
-        const Ui = Hu.c.get("gameState");
-        "inGame" === Ui ? this.joinConnectedGame() : "loadingScreen" !== Ui && "findingLobby" !== Ui || this.leaves.joinStarted(), this.subscribeToGameFlow(), new OU(this.replay, this.leaves.quitContext).start(), new zU(this.replay).start(), this.health.start(), this.trackInput(), this.pageEvents.startFirstInputWatch(), (0, Ku.cb)((() => {
+        const ZZ = (0, Yf.e)(),
+          fZ = new IQ(this.replay);
+        null !== ZZ && fZ.start(ZZ), this.pageEvents.capturePageLoadTiming(), this.flows.start();
+        const QZ = df.e.get("gameState");
+        "inGame" === QZ ? this.joinConnectedGame() : "loadingScreen" !== QZ && "findingLobby" !== QZ || this.leaves.joinStarted(), this.subscribeToGameFlow(), new JQ(this.replay, this.leaves.quitContext).start(), new zQ(this.replay).start(), this.health.start(), this.trackInput(), this.pageEvents.startFirstInputWatch(), (0, Uf.fb)((() => {
           this.framesThisTick++
         })), setInterval((() => {
-          this.EY()
+          this.zW()
         }), 1e3), window.addEventListener("pagehide", (() => {
-          ui.flush(!0), this.leaves.pageHidden(this.replay.finalTags())
-        })), window.addEventListener("pageshow", (ii => {
-          ii.persisted && this.leaves.pageRestored()
+          fZ.flush(!0), this.leaves.pageHidden(this.replay.finalTags())
+        })), window.addEventListener("pageshow", (ZZ => {
+          ZZ.persisted && this.leaves.pageRestored()
         }))
       }
       trackInput() {
-        const ii = ii => {
-          var ui, Ui;
-          this.inputSinceActiveMarker = !0, this.leaves.quitContext.noteInput(ii.timeStamp), this.flows.input();
-          const ei = null !== (ui = null === (Ui = this.flows.stay) || void 0 === Ui ? void 0 : Ui.playableAtMs) && void 0 !== ui ? ui : null;
-          this.pageEvents.firstInGameInputSent || null === ei || this.pageEvents.onFirstInGameInput(ii.type, ei)
+        const ZZ = ZZ => {
+          var fZ, QZ;
+          this.inputSinceActiveMarker = !0, this.leaves.quitContext.noteInput(ZZ.timeStamp), this.flows.input();
+          const aZ = null !== (fZ = null === (QZ = this.flows.stay) || void 0 === QZ ? void 0 : QZ.playableAtMs) && void 0 !== fZ ? fZ : null;
+          this.pageEvents.firstInGameInputSent || null === aZ || this.pageEvents.onFirstInGameInput(ZZ.type, aZ)
         };
-        for (const ui of ["keydown", "pointerdown", "pointermove", "wheel"]) window.addEventListener(ui, ii, {
+        for (const fZ of ["keydown", "pointerdown", "pointermove", "wheel"]) window.addEventListener(fZ, ZZ, {
           capture: !0,
           passive: !0
         })
       }
       subscribeToGameFlow() {
-        Nu.h.subscribe("joinedGame", (ii => {
+        Hf.l.subscribe("joinedGame", (ZZ => {
           let {
-            gameNameWithVariation: ui,
-            lobbyName: Ui
-          } = ii;
-          (0, ou.c)() || this.onJoinedGame(ui, Ui)
-        })), Nu.h.subscribe("leaveGame", (() => {
-          var ii, ui;
-          const Ui = null !== (ii = null === (ui = this.flows.stay) || void 0 === ui ? void 0 : ui.name) && void 0 !== ii ? ii : null;
-          this.onLeftGame(), this.leaves.gameLeft(Ui)
-        })), Nu.h.subscribe("replayViewer|replayLoaded", (() => {
-          const ii = this.flows.stay;
-          null !== ii && (this.onLeftGame(), this.leaves.gameReplayOpened(ii.name))
-        })), Nu.h.subscribe("matchmakeAndPlayStepCompleted", (ii => {
+            gameNameWithVariation: fZ,
+            lobbyName: QZ
+          } = ZZ;
+          (0, Vf.h)() || this.onJoinedGame(fZ, QZ)
+        })), Hf.l.subscribe("leaveGame", (() => {
+          var ZZ, fZ;
+          const QZ = null !== (ZZ = null === (fZ = this.flows.stay) || void 0 === fZ ? void 0 : fZ.name) && void 0 !== ZZ ? ZZ : null;
+          this.onLeftGame(), this.leaves.gameLeft(QZ)
+        })), Hf.l.subscribe("replayViewer|replayLoaded", (() => {
+          const ZZ = this.flows.stay;
+          null !== ZZ && (this.onLeftGame(), this.leaves.gameReplayOpened(ZZ.name))
+        })), Hf.l.subscribe("matchmakeAndPlayStepCompleted", (ZZ => {
           let {
-            step: ui
-          } = ii;
-          this.joinLoad.stepCompleted(ui)
-        })), Nu.h.subscribe("leftPlayPage", (() => {
+            step: fZ
+          } = ZZ;
+          this.joinLoad.stepCompleted(fZ)
+        })), Hf.l.subscribe("leftPlayPage", (() => {
           this.leaves.playPageLeft(), this.joinLoad.ended()
-        })), Nu.h.subscribe("joinFailed", (ii => {
+        })), Hf.l.subscribe("joinFailed", (ZZ => {
           let {
-            step: ui,
-            severity: Ui
-          } = ii;
+            step: fZ,
+            severity: QZ
+          } = ZZ;
           this.leaves.joinFailed({
-            step: ui,
-            severity: Ui,
-            game_name_with_variation: (0, yu.b)().requestedGameNameWithVariation,
+            step: fZ,
+            severity: QZ,
+            game_name_with_variation: (0, Pf.e)().requestedGameNameWithVariation,
             last_load_step: this.leaves.quitContext.getLastLoadStep()
           }), this.joinLoad.ended()
-        })), Nu.h.subscribe("kickedForAfk", (() => {
-          var ii, ui;
-          this.leaves.kickedForAfk(null !== (ii = null === (ui = this.flows.stay) || void 0 === ui ? void 0 : ui.name) && void 0 !== ii ? ii : null)
-        })), Nu.h.subscribe("unwantedLeftGame", (ii => {
+        })), Hf.l.subscribe("kickedForAfk", (() => {
+          var ZZ, fZ;
+          this.leaves.kickedForAfk(null !== (ZZ = null === (fZ = this.flows.stay) || void 0 === fZ ? void 0 : fZ.name) && void 0 !== ZZ ? ZZ : null)
+        })), Hf.l.subscribe("unwantedLeftGame", (ZZ => {
           this.leaves.disconnected(), this.replay.setFlag("disconnected"), this.replay.capture("disconnected", {
-            reason: ii.reason,
-            can_reconnect: ii.canReconnect,
-            automatically_reconnect: ii.automaticallyReconnect,
-            requires_refresh: ii.requiresRefresh
+            reason: ZZ.reason,
+            can_reconnect: ZZ.canReconnect,
+            automatically_reconnect: ZZ.automaticallyReconnect,
+            requires_refresh: ZZ.requiresRefresh
           })
-        })), Nu.h.subscribe("appManagerUpdated|gameState", (ii => {
-          "loadingScreen" === ii ? this.leaves.joinStarted() : "findingLobby" === ii ? (this.leaves.joinStarted(), this.joinLoad.started(), this.replay.capture("game_loading_started", {
-            entry_source: Hu.c.get("gameEntrySource")
-          }), this.flows.gameLoading()) : "inGame" === ii ? this.onPlayable() : "landingPage" === ii && (this.replay.capture("homepage_viewed"), this.replay.capture("$screen", {
+        })), Hf.l.subscribe("appManagerUpdated|gameState", (ZZ => {
+          "loadingScreen" === ZZ ? this.leaves.joinStarted() : "findingLobby" === ZZ ? (this.leaves.joinStarted(), this.joinLoad.started(), this.replay.capture("game_loading_started", {
+            entry_source: df.e.get("gameEntrySource")
+          }), this.flows.gameLoading()) : "inGame" === ZZ ? this.onPlayable() : "landingPage" === ZZ && (this.replay.capture("homepage_viewed"), this.replay.capture("$screen", {
             $screen_name: "homepage"
           }))
-        })), Nu.h.subscribe("appManagerUpdated|gameEntrySource", (ii => {
-          "autoReconnect" !== ii && "manualReconnect" !== ii || this.replay.capture("reconnect_attempted", {
-            automatic: "autoReconnect" === ii
+        })), Hf.l.subscribe("appManagerUpdated|gameEntrySource", (ZZ => {
+          "autoReconnect" !== ZZ && "manualReconnect" !== ZZ || this.replay.capture("reconnect_attempted", {
+            automatic: "autoReconnect" === ZZ
           })
-        })), Nu.h.subscribe("sessionReplayPlayerKill", (ii => {
+        })), Hf.l.subscribe("sessionReplayPlayerKill", (ZZ => {
           let {
-            killstreak: ui
-          } = ii;
+            killstreak: fZ
+          } = ZZ;
           this.replay.capture("player_kill", {
-            killstreak: ui
+            killstreak: fZ
           })
         }))
       }
       onPlayable() {
-        (0, ou.c)() || (0, yu.d)() || (null === this.flows.stay && this.joinConnectedGame(), this.replay.capture("game_playable", {
+        (0, Vf.h)() || (0, Pf.f)() || (null === this.flows.stay && this.joinConnectedGame(), this.replay.capture("game_playable", {
           ms_since_page_load: Math.round(performance.now()),
           ...this.joinLoad.playable()
         }), this.leaves.gamePlayable(), this.flows.gamePlayable())
       }
       joinConnectedGame() {
-        if ((0, yu.d)()) return;
+        if ((0, Pf.f)()) return;
         const {
-          gameNameWithVariation: ii,
-          lobbyName: ui
-        } = (0, yu.b)();
-        null !== ii && null !== ui ? this.onJoinedGame(ii, ui) : console.warn("Session replay found a game playable with no game joined; not labelling it")
+          gameNameWithVariation: ZZ,
+          lobbyName: fZ
+        } = (0, Pf.e)();
+        null !== ZZ && null !== fZ ? this.onJoinedGame(ZZ, fZ) : console.warn("Session replay found a game playable with no game joined; not labelling it")
       }
-      onJoinedGame(ii, ui) {
+      onJoinedGame(ZZ, fZ) {
         this.replay.takeFullSnapshot();
-        const Ui = (0, ru.G)(ui),
-          ei = Hu.c.get("gameEntrySource");
-        this.gamesJoined++, this.leaves.gameJoined(), this.flows.gameJoined(this.gamesJoined, ii, "autoReconnect" === ei || "manualReconnect" === ei), "inGame" === Hu.c.get("gameState") && this.flows.gamePlayable();
-        const Ri = cu.clientSidePartyStateManager.getPartyInformation(),
-          Wi = {
-            game_name: (0, ju.Lb)(ii),
-            game_name_with_variation: ii,
+        const QZ = (0, Sf.F)(fZ),
+          aZ = df.e.get("gameEntrySource");
+        this.gamesJoined++, this.leaves.gameJoined(), this.flows.gameJoined(this.gamesJoined, ZZ, "autoReconnect" === aZ || "manualReconnect" === aZ), "inGame" === df.e.get("gameState") && this.flows.gamePlayable();
+        const sZ = kf.clientSidePartyStateManager.getPartyInformation(),
+          GZ = {
+            game_name: (0, ef.Lb)(ZZ),
+            game_name_with_variation: ZZ,
             game_number: this.gamesJoined,
-            game_analytics_id: (0, nu.e)(ii, Ui),
-            is_custom_game: (0, Vu.j)(ii),
-            lobby_type: tU(ui),
-            in_party: null !== Ri,
-            party_size: null === Ri ? 0 : Ri.memberSocialPreviews.length + 1
+            game_analytics_id: (0, Mf.g)(ZZ, QZ),
+            is_custom_game: (0, Xf.l)(ZZ),
+            lobby_type: cQ(fZ),
+            in_party: null !== sZ,
+            party_size: null === sZ ? 0 : sZ.memberSocialPreviews.length + 1
           };
-        this.replay.gameJoined(ii, Wi), this.replay.capture("game_joined", {
-          ...Wi,
-          entry_source: ei
+        this.replay.gameJoined(ZZ, GZ), this.replay.capture("game_joined", {
+          ...GZ,
+          entry_source: aZ
         }), this.replay.capture("$screen", {
-          $screen_name: Wi.is_custom_game ? `custom: ${Wi.game_analytics_id}` : Wi.game_name
-        }), this.subscribeToDeaths(ii)
+          $screen_name: GZ.is_custom_game ? `custom: ${GZ.game_analytics_id}` : GZ.game_name
+        }), this.subscribeToDeaths(ZZ)
       }
       onLeftGame() {
         this.joinLoad.forgetStart();
-        const ii = this.flows.stay;
-        null !== ii && (this.replay.capture("game_left", {
-          game_name_with_variation: ii.name,
-          duration_ms: Date.now() - ii.joinedAtMs
+        const ZZ = this.flows.stay;
+        null !== ZZ && (this.replay.capture("game_left", {
+          game_name_with_variation: ZZ.name,
+          duration_ms: Date.now() - ZZ.joinedAtMs
         }), this.flows.gameLeft(), this.replay.gameLeft(), this.unsubscribeDeaths(), this.unsubscribeDeaths = () => {})
       }
-      subscribeToDeaths(ii) {
+      subscribeToDeaths(ZZ) {
         this.unsubscribeDeaths();
-        let ui = !0;
-        this.unsubscribeDeaths = Eu.gameBridge.subscribe("localPlayerAliveSet", (Ui => {
-          const Ri = ui && !Ui;
-          if (ui = Ui, Ri) {
+        let fZ = !0;
+        this.unsubscribeDeaths = Ef.gameBridge.subscribe("localPlayerAliveSet", (QZ => {
+          const sZ = fZ && !QZ;
+          if (fZ = QZ, sZ) {
             this.leaves.quitContext.noteDeath(performance.now());
-            const [ui, Ui, Ri] = Eu.gameBridge.lookup("localPos", null), Wi = {
-              x: Math.round(ui),
-              y: Math.round(Ui),
-              z: Math.round(Ri)
-            }, mi = this.flows.stay, li = null === mi ? {} : {
-              death_number: ++mi.deaths,
-              seconds_since_join: Math.round((Date.now() - mi.joinedAtMs) / 1e3)
+            const [fZ, QZ, sZ] = Ef.gameBridge.lookup("localPos", null), GZ = {
+              x: Math.round(fZ),
+              y: Math.round(QZ),
+              z: Math.round(sZ)
+            }, pZ = this.flows.stay, yZ = null === pZ ? {} : {
+              death_number: ++pZ.deaths,
+              seconds_since_join: Math.round((Date.now() - pZ.joinedAtMs) / 1e3)
             };
             this.replay.capture("player_died", {
-              ...Wi,
-              game_name_with_variation: ii,
-              ...li
-            }), this.replay.addReplayMarker(ei.s.death, Wi)
+              ...GZ,
+              game_name_with_variation: ZZ,
+              ...yZ
+            }), this.replay.addReplayMarker(aZ.p.death, GZ)
           }
         }))
       }
-      EY() {
+      zW() {
         this.health.attachToRender();
-        const ii = performance.now(),
-          ui = ii - this.lastTickMs,
-          Ui = ui <= 5e3,
-          Ri = this.flows.stay;
-        if (null !== Ri && null !== Ri.playableAtMs && !document.hidden && Ui && Ri.visiblePlayedMs < 6e4 && (Ri.visiblePlayedMs += ui, Ri.visiblePlayedMs >= 6e4)) {
-          const ui = Math.round(ii);
+        const ZZ = performance.now(),
+          fZ = ZZ - this.lastTickMs,
+          QZ = fZ <= 5e3,
+          sZ = this.flows.stay;
+        if (null !== sZ && null !== sZ.playableAtMs && !document.hidden && QZ && sZ.visiblePlayedMs < 6e4 && (sZ.visiblePlayedMs += fZ, sZ.visiblePlayedMs >= 6e4)) {
+          const fZ = Math.round(ZZ);
           this.replay.capture("game_played_60s", {
-            game_name_with_variation: Ri.name,
-            ms_since_page_load: ui,
+            game_name_with_variation: sZ.name,
+            ms_since_page_load: fZ,
             ...this.firstMinutePlayedSent ? {} : {
-              ttff_ms: ui
+              ttff_ms: fZ
             }
           }), this.firstMinutePlayedSent = !0, this.flows.played60s()
         }
-        this.flows.xS();
-        const Wi = null !== this.flows.stay && !document.hidden;
-        this.replay.addFpsSample(Wi && Ui && this.framesThisTick > 0 ? 1e3 * this.framesThisTick / ui : null);
-        const mi = Wi ? (0, fu.e)() : null;
-        var li;
-        (null !== mi && this.replay.addPingSample(mi), this.framesThisTick = 0, this.lastTickMs = ii, this.ticks++, this.ticks % 2 === 0) && (Wi && (this.inputSinceActiveMarker || !0 === (null === (li = (0, xu.c)()) || void 0 === li ? void 0 : li.isHeld())) && this.replay.addReplayMarker(ei.s.active), this.inputSinceActiveMarker = !1);
+        this.flows.oC();
+        const GZ = null !== this.flows.stay && !document.hidden;
+        this.replay.addFpsSample(GZ && QZ && this.framesThisTick > 0 ? 1e3 * this.framesThisTick / fZ : null);
+        const pZ = GZ ? (0, tf.e)() : null;
+        var yZ;
+        (null !== pZ && this.replay.addPingSample(pZ), this.framesThisTick = 0, this.lastTickMs = ZZ, this.ticks++, this.ticks % 2 === 0) && (GZ && (this.inputSinceActiveMarker || !0 === (null === (yZ = (0, Yf.e)()) || void 0 === yZ ? void 0 : yZ.isHeld())) && this.replay.addReplayMarker(aZ.p.active), this.inputSinceActiveMarker = !1);
         this.replay.sendDueMarkers(this.ticks, 30)
       }
     }
-    var qU = Ui(42769),
-      hU = Ui(1495),
-      gU = Ui(1478),
-      rU = Ui(42773),
-      kU = Ui(42841);
+    var AQ = QZ(43329),
+      WQ = QZ(1532),
+      SQ = QZ(1514),
+      LQ = QZ(43336),
+      eQ = QZ(43402);
 
-    function jU(ii) {
-      return ii.map((ii => {
+    function MQ(ZZ) {
+      return ZZ.map((ZZ => {
         let {
-          event: ui
-        } = ii;
-        return ui.uuid
+          event: fZ
+        } = ZZ;
+        return fZ.uuid
       }))
     }
 
-    function nU(ii) {
-      return ii.length + 64
+    function XQ(ZZ) {
+      return ZZ.length + 64
     }
-    async function VU() {
+    async function dQ() {
       return new Response("{}")
     }
 
-    function HU(ii, ui, Ui, ei) {
-      return rU.f.fetch(ii, {
+    function EQ(ZZ, fZ, QZ, aZ) {
+      return LQ.e.fetch(ZZ, {
         method: "POST",
         headers: {
           "Content-Type": "text/plain"
         },
-        body: ui,
-        signal: (0, hU.o)(3e4)
-      }, Ui, void 0, ei)
+        body: fZ,
+        signal: (0, WQ.v)(3e4)
+      }, QZ, void 0, aZ)
     }
-    class EU {
-      constructor(ii) {
-        var ui, Ui, ei, Ri;
-        let Wi = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.uploadToken = ii, this.url = void 0, this.post = void 0, this.isHidden = void 0, this.journal = void 0, this.queue = [], this.retries = [], this.refusedTokens = new Set, this.overflowWarned = !1, this.unloading = !1, this.sendScheduled = !1, this.url = null !== (ui = Wi.url) && void 0 !== ui ? ui : `${gU.clientSideServerUrls.indexUrl}${qU.i}`, this.post = null !== (Ui = Wi.post) && void 0 !== Ui ? Ui : HU, this.isHidden = null !== (ei = Wi.isHidden) && void 0 !== ei ? ei : () => "hidden" === document.visibilityState, this.journal = null !== (Ri = Wi.journal) && void 0 !== Ri ? Ri : null
+    class tQ {
+      constructor(ZZ) {
+        var fZ, QZ, aZ, sZ;
+        let GZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.uploadToken = ZZ, this.url = void 0, this.post = void 0, this.isHidden = void 0, this.journal = void 0, this.queue = [], this.retries = [], this.refusedTokens = new Set, this.overflowWarned = !1, this.unloading = !1, this.sendScheduled = !1, this.url = null !== (fZ = GZ.url) && void 0 !== fZ ? fZ : `${SQ.clientSideServerUrls.indexUrl}${AQ.m}`, this.post = null !== (QZ = GZ.post) && void 0 !== QZ ? QZ : EQ, this.isHidden = null !== (aZ = GZ.isHidden) && void 0 !== aZ ? aZ : () => "hidden" === document.visibilityState, this.journal = null !== (sZ = GZ.journal) && void 0 !== sZ ? sZ : null
       }
       start() {
         setInterval((() => {
@@ -1828,33 +1828,33 @@ export const modules = {
           this.unloading = !1
         }))
       }
-      add(ii) {
-        var ui;
+      add(ZZ) {
+        var fZ;
         if (this.refusedTokens.has(this.uploadToken)) return;
-        const Ui = function(ii) {
-            const ui = {
-              ...ii.properties
+        const QZ = function(ZZ) {
+            const fZ = {
+              ...ZZ.properties
             };
-            return void 0 !== ii.$set && (ui.$set = {
-              ...ii.properties.$set,
-              ...ii.$set
-            }), void 0 !== ii.$set_once && (ui.$set_once = {
-              ...ii.$set_once,
-              ...ii.properties.$set_once
-            }), void 0 !== ii.$unset && (ui.$unset = ii.$unset), {
-              uuid: ii.uuid,
-              event: ii.event,
-              timestampMs: ii.timestamp.getTime(),
-              properties: JSON.stringify(ui)
+            return void 0 !== ZZ.$set && (fZ.$set = {
+              ...ZZ.properties.$set,
+              ...ZZ.$set
+            }), void 0 !== ZZ.$set_once && (fZ.$set_once = {
+              ...ZZ.$set_once,
+              ...ZZ.properties.$set_once
+            }), void 0 !== ZZ.$unset && (fZ.$unset = ZZ.$unset), {
+              uuid: ZZ.uuid,
+              event: ZZ.event,
+              timestampMs: ZZ.timestamp.getTime(),
+              properties: JSON.stringify(fZ)
             }
-          }(ii),
-          ei = (0, rU.j)(JSON.stringify(Ui));
-        Ui.properties.length > qU.h || Ui.event.length > qU.f || nU(this.uploadToken) + ei > qU.d ? console.warn(`Session replay timeline event ${Ui.event.slice(0,qU.f)} is too large for index-server; dropped.`) : (this.queue.push({
+          }(ZZ),
+          aZ = (0, LQ.f)(JSON.stringify(QZ));
+        QZ.properties.length > AQ.i || QZ.event.length > AQ.h || XQ(this.uploadToken) + aZ > AQ.d ? console.warn(`Session replay timeline event ${QZ.event.slice(0,AQ.h)} is too large for index-server; dropped.`) : (this.queue.push({
           uploadToken: this.uploadToken,
-          event: Ui,
-          bytes: ei,
+          event: QZ,
+          bytes: aZ,
           attempts: 0
-        }), null === (ui = this.journal) || void 0 === ui || ui.timelineQueued(Ui), this.trimToCap(), this.queue.length >= 50 ? this.sendQueued() : (this.unloading || this.isHidden()) && this.sendSoon())
+        }), null === (fZ = this.journal) || void 0 === fZ || fZ.timelineQueued(QZ), this.trimToCap(), this.queue.length >= 50 ? this.sendQueued() : (this.unloading || this.isHidden()) && this.sendSoon())
       }
       sendSoon() {
         this.sendScheduled || (this.sendScheduled = !0, queueMicrotask((() => {
@@ -1862,98 +1862,98 @@ export const modules = {
         })))
       }
       flush() {
-        this.retries.length > 0 && (this.queue = [...this.retries, ...this.queue].sort(((ii, ui) => ii.event.timestampMs - ui.event.timestampMs)), this.retries = []), this.sendQueued()
+        this.retries.length > 0 && (this.queue = [...this.retries, ...this.queue].sort(((ZZ, fZ) => ZZ.event.timestampMs - fZ.event.timestampMs)), this.retries = []), this.sendQueued()
       }
       sendQueued() {
         for (; this.queue.length > 0;) {
-          const ii = this.takeBatch();
-          this.refusedTokens.has(ii.uploadToken) ? this.settle(ii, ii.events) : this.send(ii, this.unloading || this.isHidden())
+          const ZZ = this.takeBatch();
+          this.refusedTokens.has(ZZ.uploadToken) ? this.settle(ZZ, ZZ.events) : this.send(ZZ, this.unloading || this.isHidden())
         }
       }
-      settle(ii, ui) {
-        var Ui;
-        ii.journalled && ui.length > 0 && (null === (Ui = this.journal) || void 0 === Ui || Ui.timelineSettled(jU(ui)))
+      settle(ZZ, fZ) {
+        var QZ;
+        ZZ.journalled && fZ.length > 0 && (null === (QZ = this.journal) || void 0 === QZ || QZ.timelineSettled(MQ(fZ)))
       }
-      rejournal(ii, ui) {
-        if (!ii.journalled) {
-          ii.journalled = !0;
+      rejournal(ZZ, fZ) {
+        if (!ZZ.journalled) {
+          ZZ.journalled = !0;
           for (const {
-              event: ii
+              event: ZZ
             }
-            of ui) {
-            var Ui;
-            null === (Ui = this.journal) || void 0 === Ui || Ui.timelineQueued(ii)
+            of fZ) {
+            var QZ;
+            null === (QZ = this.journal) || void 0 === QZ || QZ.timelineQueued(ZZ)
           }
         }
       }
       trimToCap() {
-        var ii;
-        let ui = this.retries.length + this.queue.length - 1e3;
-        if (ui <= 0) return void(this.overflowWarned = !1);
-        const Ui = Math.min(ui, this.retries.length),
-          ei = this.retries.splice(0, Ui);
-        ui -= Ui, ei.push(...this.queue.splice(0, ui)), null === (ii = this.journal) || void 0 === ii || ii.timelineSettled(jU(ei)), this.overflowWarned || (this.overflowWarned = !0, console.warn("Session replay timeline queue is full; dropping its oldest events until it drains."))
+        var ZZ;
+        let fZ = this.retries.length + this.queue.length - 1e3;
+        if (fZ <= 0) return void(this.overflowWarned = !1);
+        const QZ = Math.min(fZ, this.retries.length),
+          aZ = this.retries.splice(0, QZ);
+        fZ -= QZ, aZ.push(...this.queue.splice(0, fZ)), null === (ZZ = this.journal) || void 0 === ZZ || ZZ.timelineSettled(MQ(aZ)), this.overflowWarned || (this.overflowWarned = !0, console.warn("Session replay timeline queue is full; dropping its oldest events until it drains."))
       }
       takeBatch() {
-        const ii = this.queue.shift(),
-          ui = [ii];
-        let Ui = nU(ii.uploadToken) + ii.bytes;
-        for (; this.queue.length > 0 && ui.length < qU.e && this.queue[0].uploadToken === ii.uploadToken && Ui + this.queue[0].bytes <= 32768;) {
-          const ii = this.queue.shift();
-          ui.push(ii), Ui += ii.bytes
+        const ZZ = this.queue.shift(),
+          fZ = [ZZ];
+        let QZ = XQ(ZZ.uploadToken) + ZZ.bytes;
+        for (; this.queue.length > 0 && fZ.length < AQ.g && this.queue[0].uploadToken === ZZ.uploadToken && QZ + this.queue[0].bytes <= 32768;) {
+          const ZZ = this.queue.shift();
+          fZ.push(ZZ), QZ += ZZ.bytes
         }
         return {
-          uploadToken: ii.uploadToken,
-          events: ui,
+          uploadToken: ZZ.uploadToken,
+          events: fZ,
           journalled: !0
         }
       }
-      async send(ii, ui) {
-        const Ui = await this.sendOnce(ii, ui ? ui => {
-          ui ? (this.settle(ii, ii.events), ii.journalled = !1) : this.rejournal(ii, ii.events)
+      async send(ZZ, fZ) {
+        const QZ = await this.sendOnce(ZZ, fZ ? fZ => {
+          fZ ? (this.settle(ZZ, ZZ.events), ZZ.journalled = !1) : this.rejournal(ZZ, ZZ.events)
         } : void 0);
-        if ("refused" === Ui && this.refusedTokens.add(ii.uploadToken), "retryLater" !== Ui) return void this.settle(ii, ii.events);
-        const ei = [],
-          Ri = [];
-        for (const Wi of ii.events)(++Wi.attempts < 3 ? ei : Ri).push(Wi);
-        Ri.length > 0 && (this.settle(ii, Ri), console.error(`Session replay timeline: dropped ${Ri.length} events after 3 attempts.`)), this.rejournal(ii, ei), this.retries.push(...ei), this.trimToCap()
+        if ("refused" === QZ && this.refusedTokens.add(ZZ.uploadToken), "retryLater" !== QZ) return void this.settle(ZZ, ZZ.events);
+        const aZ = [],
+          sZ = [];
+        for (const GZ of ZZ.events)(++GZ.attempts < 3 ? aZ : sZ).push(GZ);
+        sZ.length > 0 && (this.settle(ZZ, sZ), console.error(`Session replay timeline: dropped ${sZ.length} events after 3 attempts.`)), this.rejournal(ZZ, aZ), this.retries.push(...aZ), this.trimToCap()
       }
-      async sendOnce(ii, ui) {
-        const Ui = {
-            uploadToken: ii.uploadToken,
+      async sendOnce(ZZ, fZ) {
+        const QZ = {
+            uploadToken: ZZ.uploadToken,
             sentAtMs: Date.now(),
-            events: ii.events.map((ii => ii.event))
+            events: ZZ.events.map((ZZ => ZZ.event))
           },
-          ei = JSON.stringify(Ui);
-        let Ri, Wi;
+          aZ = JSON.stringify(QZ);
+        let sZ, GZ;
         try {
-          Ri = await this.post(this.url, ei, (0, rU.j)(ei), ui), Wi = await (0, kU.e)(Ri)
-        } catch (mi) {
-          return console.warn("Session replay timeline upload failed.", mi), "retryLater"
+          sZ = await this.post(this.url, aZ, (0, LQ.f)(aZ), fZ), GZ = await (0, eQ.e)(sZ)
+        } catch (pZ) {
+          return console.warn("Session replay timeline upload failed.", pZ), "retryLater"
         }
-        return "dropped" === Wi.outcome ? console.error(`Session replay timeline upload failed with ${Ri.status}; dropped ${ii.events.length} events.`) : "refused" === Wi.outcome && console.warn(`Session replay timeline refused: ${Wi.reason}; dropping this recording's events.`), Wi.outcome
+        return "dropped" === GZ.outcome ? console.error(`Session replay timeline upload failed with ${sZ.status}; dropped ${ZZ.events.length} events.`) : "refused" === GZ.outcome && console.warn(`Session replay timeline refused: ${GZ.reason}; dropping this recording's events.`), GZ.outcome
       }
     }
-    var fU = Ui(42757),
-      NU = Ui(7549),
-      yU = Ui(1612);
-    class KU {
-      constructor(ii) {
-        var ui;
-        this.tags = new gu, this.fpsMonitor = void 0, this.errorLogLink = void 0, this.lastTagsJson = "", this.clockMarked = !1, this.heldMarkers = new mi(this), this.personUpdateTimer = null, this.expectedSessionId = "", this.recorderPatched = !1, this.gameContextKeys = [], this.firstGameJoined = !1, this.timeline = void 0, this.onDomBatch = void 0;
+    var iQ = QZ(43311),
+      HQ = QZ(7721),
+      PQ = QZ(1621);
+    class UQ {
+      constructor(ZZ) {
+        var fZ;
+        this.tags = new Wf, this.fpsMonitor = void 0, this.errorLogLink = void 0, this.lastTagsJson = "", this.clockMarked = !1, this.heldMarkers = new pZ(this), this.personUpdateTimer = null, this.expectedSessionId = "", this.recorderPatched = !1, this.gameContextKeys = [], this.firstGameJoined = !1, this.timeline = void 0, this.onDomBatch = void 0;
         const {
-          recording: Ui
-        } = ii;
-        this.onDomBatch = ii.onDomBatch;
-        const li = null !== ii.onDomBatch;
-        li && this.patchRecorder(), this.timeline = new EU(Ui.uploadToken, ii.dryRun ? {
-            post: VU
+          recording: QZ
+        } = ZZ;
+        this.onDomBatch = ZZ.onDomBatch;
+        const yZ = null !== ZZ.onDomBatch;
+        yZ && this.patchRecorder(), this.timeline = new tQ(QZ.uploadToken, ZZ.dryRun ? {
+            post: dQ
           } : {
-            journal: ii.timelineJournal
+            journal: ZZ.timelineJournal
           }), this.timeline.start(),
-          function(ii) {
-            const ui = {
-                supportedCompression: [Ri.c.GZipJS],
+          function(ZZ) {
+            const fZ = {
+                supportedCompression: [sZ.e.GZipJS],
                 hasFeatureFlags: !1,
                 sessionRecording: {
                   endpoint: "/s/"
@@ -1963,406 +1963,406 @@ export const modules = {
                 toolbarVersion: "toolbar",
                 isAuthenticated: !1
               },
-              Ui = window;
-            Ui._POSTHOG_REMOTE_CONFIG = {
-              ...Ui._POSTHOG_REMOTE_CONFIG,
-              [ii]: {
-                config: ui
+              QZ = window;
+            QZ._POSTHOG_REMOTE_CONFIG = {
+              ...QZ._POSTHOG_REMOTE_CONFIG,
+              [ZZ]: {
+                config: fZ
               }
             }
-          }(ii.posthog.projectApiKey), Ri.e.init(ii.posthog.projectApiKey, ai({
-            apiHost: ii.posthog.apiHost,
-            recordingId: Ui.recordingId,
-            recordDom: li,
-            ownOrigins: [window.location.origin, new URL(gU.clientSideServerUrls.s3Url, window.location.href).origin],
-            anonymised: Ui.anonymised,
-            showsChat: (0, ei.G)(Ui),
-            showsInputs: (0, ei.H)(Ui),
-            allowAutomatedBrowsers: (0, NU.c)((0, NU.g)(), !1),
-            onTimelineEvent: ii => {
-              this.timeline.add(ii), "$pageview" === ii.event && ii.properties.$current_url && this.addReplayMarker("$pageview", {
-                href: ii.properties.$current_url
+          }(ZZ.posthog.projectApiKey), sZ.g.init(ZZ.posthog.projectApiKey, YZ({
+            apiHost: ZZ.posthog.apiHost,
+            recordingId: QZ.recordingId,
+            recordDom: yZ,
+            ownOrigins: [window.location.origin, new URL(SQ.clientSideServerUrls.s3Url, window.location.href).origin],
+            anonymised: QZ.anonymised,
+            showsChat: (0, aZ.H)(QZ),
+            showsInputs: (0, aZ.L)(QZ),
+            allowAutomatedBrowsers: (0, HQ.c)((0, HQ.i)(), !1),
+            onTimelineEvent: ZZ => {
+              this.timeline.add(ZZ), "$pageview" === ZZ.event && ZZ.properties.$current_url && this.addReplayMarker("$pageview", {
+                href: ZZ.properties.$current_url
               })
             },
-            onDomBatch: ii => {
-              this.takeDomBatch(ii)
+            onDomBatch: ZZ => {
+              this.takeDomBatch(ZZ)
             }
-          })), li && Ri.e.startSessionRecording({
+          })), yZ && sZ.g.startSessionRecording({
             sampling: !0
-          }), this.expectedSessionId = Ui.recordingId, Ri.e.onSessionId((ii => {
-            ii !== this.expectedSessionId && console.warn(`Session replay: PostHog session ${ii} differs from recording ${this.expectedSessionId}; events carry recording_id.`)
+          }), this.expectedSessionId = QZ.recordingId, sZ.g.onSessionId((ZZ => {
+            ZZ !== this.expectedSessionId && console.warn(`Session replay: PostHog session ${ZZ} differs from recording ${this.expectedSessionId}; events carry recording_id.`)
           })),
-          function(ii, ui) {
+          function(ZZ, fZ) {
             const {
-              recording: Ui
-            } = ii, ei = {
-              ...Ui.tags,
-              site_used: Xu.siteUsed,
-              subsite_used: null !== Xu.subsiteUsed && void 0 !== Xu.subsiteUsed ? Xu.subsiteUsed : "",
-              is_iframed: Xu.isIframed,
+              recording: QZ
+            } = ZZ, aZ = {
+              ...QZ.tags,
+              site_used: Kf.siteUsed,
+              subsite_used: null !== Kf.subsiteUsed && void 0 !== Kf.subsiteUsed ? Kf.subsiteUsed : "",
+              is_iframed: Kf.isIframed,
               entry_path: location.pathname,
-              ...Qu(),
-              ...Yu(Ui, ui),
-              client_build: Zu.b
+              ...vf(),
+              ...qf(QZ, fZ),
+              client_build: Cf.d
             };
-            Ri.e.register(ei), null !== ii.videoStatus && Ri.e.register({
-              replay_video_status: ii.videoStatus
-            }), Ri.e.setPersonProperties(ei, {
-              ...du("initial_", ei),
-              ...zu(Ui)
+            sZ.g.register(aZ), null !== ZZ.videoStatus && sZ.g.register({
+              replay_video_status: ZZ.videoStatus
+            }), sZ.g.setPersonProperties(aZ, {
+              ...zf("initial_", aZ),
+              ...uf(QZ)
             })
-          }(ii, li), new Du(this).start(),
-          function(ii) {
-            if (ii) return;
-            const ui = ii => {
-                Ri.e.register({
-                  replay_visit_key: (0, Ou.f)(ii)
+          }(ZZ, yZ), new If(this).start(),
+          function(ZZ) {
+            if (ZZ) return;
+            const fZ = ZZ => {
+                sZ.g.register({
+                  replay_visit_key: (0, of.g)(ZZ)
                 })
               },
-              Ui = (0, su.peekVisitSessionId)();
-            null !== Ui && ui(Ui), (0, su.onVisitStarted)(ui)
-          }(Ui.anonymised), this.fpsMonitor = new Wi.c({
-            onEpisodeStarted: ii => {
+              QZ = (0, hf.peekVisitSessionId)();
+            null !== QZ && fZ(QZ), (0, hf.onVisitStarted)(fZ)
+          }(QZ.anonymised), this.fpsMonitor = new GZ.d({
+            onEpisodeStarted: ZZ => {
               this.capture("low_fps_started", {
-                avg_fps: Math.round(ii)
-              }), Nu.h.dS("sessionReplayLowFps", {
+                avg_fps: Math.round(ZZ)
+              }), Hf.l.jI("sessionReplayLowFps", {
                 low: !0
               })
             },
-            onEpisodeEnded: ii => {
+            onEpisodeEnded: ZZ => {
               this.capture("low_fps_episode", {
-                duration_ms: ii.durationMs,
-                min_fps: ii.minFps,
-                avg_fps: ii.avgFps
-              }), Nu.h.dS("sessionReplayLowFps", {
+                duration_ms: ZZ.durationMs,
+                min_fps: ZZ.minFps,
+                avg_fps: ZZ.avgFps
+              }), Hf.l.jI("sessionReplayLowFps", {
                 low: !1
               })
             }
-          }), this.errorLogLink = new qu({
-            dashboardHost: null !== (ui = ii.posthog.dashboardHost) && void 0 !== ui ? ui : ii.posthog.apiHost,
-            recordingId: Ui.recordingId,
-            getSessionId: () => Ri.e.get_session_id(),
-            domRecorded: li,
-            captureError: (ii, ui) => {
-              this.captureClientError("logged", ii, ui)
+          }), this.errorLogLink = new bf({
+            dashboardHost: null !== (fZ = ZZ.posthog.dashboardHost) && void 0 !== fZ ? fZ : ZZ.posthog.apiHost,
+            recordingId: QZ.recordingId,
+            getSessionId: () => sZ.g.get_session_id(),
+            domRecorded: yZ,
+            captureError: (ZZ, fZ) => {
+              this.captureClientError("logged", ZZ, fZ)
             }
-          }), (0, yU.annotateLoggedErrors)(((ii, ui) => this.errorLogLink.annotate(ii, ui))), new TU(this).start()
+          }), (0, PQ.annotateLoggedErrors)(((ZZ, fZ) => this.errorLogLink.annotate(ZZ, fZ))), new bQ(this).start()
       }
-      capture(ii) {
-        let ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        Ri.e.capture(ii, ui)
+      capture(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        sZ.g.capture(ZZ, fZ)
       }
-      captureAt(ii, ui, Ui) {
-        Ri.e.capture(ii, ui, {
-          timestamp: new Date(Ui)
+      captureAt(ZZ, fZ, QZ) {
+        sZ.g.capture(ZZ, fZ, {
+          timestamp: new Date(QZ)
         })
       }
-      captureOnExit(ii, ui) {
-        let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-        Ri.e.capture(ii, ui, {
-          timestamp: new Date(Ui)
+      captureOnExit(ZZ, fZ) {
+        let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+        sZ.g.capture(ZZ, fZ, {
+          timestamp: new Date(QZ)
         })
       }
-      captureClientError(ii, ui, Ui) {
+      captureClientError(ZZ, fZ, QZ) {
         this.setFlag("had_error"), this.capture("client_error", {
-          kind: ii,
-          message: di(ui).slice(0, 300),
+          kind: ZZ,
+          message: oZ(fZ).slice(0, 300),
           source: null,
           error_name: null,
-          ...Ui
+          ...QZ
         })
       }
       takeFullSnapshot() {
         if (this.tryFullSnapshot()) return;
-        const ii = performance.now() + 1500,
-          ui = setInterval((() => {
-            (this.tryFullSnapshot() || performance.now() >= ii) && clearInterval(ui)
+        const ZZ = performance.now() + 1500,
+          fZ = setInterval((() => {
+            (this.tryFullSnapshot() || performance.now() >= ZZ) && clearInterval(fZ)
           }), 100)
       }
-      setVideoStatus(ii, ui) {
-        Ri.e.register({
-          replay_video_status: ii
+      setVideoStatus(ZZ, fZ) {
+        sZ.g.register({
+          replay_video_status: ZZ
         });
-        const Ui = "stopped_cellular" === ii ? "cellular" : "stopped_error" === ii ? "error" : null;
-        null !== Ui ? (this.capture("replay_video_stopped", {
-          reason: Ui,
-          detail: null === ui ? null : di(ui).slice(0, 300)
+        const QZ = "stopped_cellular" === ZZ ? "cellular" : "stopped_error" === ZZ ? "error" : null;
+        null !== QZ ? (this.capture("replay_video_stopped", {
+          reason: QZ,
+          detail: null === fZ ? null : oZ(fZ).slice(0, 300)
         }), this.addReplayMarker("replay_video_stopped", {
-          reason: Ui
+          reason: QZ
         })) : this.capture("replay_video_status_changed")
       }
-      setVideoPaused(ii, ui) {
-        this.heldMarkers.add(ei.s.videoPaused, {
-          paused: ii,
-          grabMs: Math.round(10 * ui) / 10
+      setVideoPaused(ZZ, fZ) {
+        this.heldMarkers.add(aZ.p.videoPaused, {
+          paused: ZZ,
+          grabMs: Math.round(10 * fZ) / 10
         })
       }
       stopDomRecording() {
-        Ri.e.stopSessionRecording(), Ri.e.register({
+        sZ.g.stopSessionRecording(), sZ.g.register({
           dom_recorded: !1
         })
       }
       optOut() {
-        this.stopDomRecording(), Ri.e.set_config({
+        this.stopDomRecording(), sZ.g.set_config({
           before_send: () => null
         })
       }
-      takeDomBatch(ii) {
-        null !== this.onDomBatch ? this.onDomBatch(ii) : console.warn("Session replay: posthog-js recorded the page of an events-only recording; dropped it")
+      takeDomBatch(ZZ) {
+        null !== this.onDomBatch ? this.onDomBatch(ZZ) : console.warn("Session replay: posthog-js recorded the page of an events-only recording; dropped it")
       }
       tryFullSnapshot() {
-        var ii;
-        return !(null === (ii = Ri.e.sessionRecording) || void 0 === ii || !ii.started) && (Ai().rrweb.record.takeFullSnapshot(), !0)
+        var ZZ;
+        return !(null === (ZZ = sZ.g.sessionRecording) || void 0 === ZZ || !ZZ.started) && (OZ().rrweb.record.takeFullSnapshot(), !0)
       }
       patchRecorder() {
         this.recorderPatched || (this.recorderPatched = !0, function() {
-          const ii = Ai().rrwebPlugins,
-            ui = ii.getRecordConsolePlugin;
-          ii.getRecordConsolePlugin = () => ui({
+          const ZZ = OZ().rrwebPlugins,
+            fZ = ZZ.getRecordConsolePlugin;
+          ZZ.getRecordConsolePlugin = () => fZ({
             level: ["warn", "error", "assert"]
           })
         }(), this.markClockOnFullSnapshots())
       }
       markClockOnFullSnapshots() {
-        const ii = Ai().rrweb.record,
-          ui = ii.takeFullSnapshot;
-        ii.takeFullSnapshot = ii => {
-          ui(ii), this.markClock()
+        const ZZ = OZ().rrweb.record,
+          fZ = ZZ.takeFullSnapshot;
+        ZZ.takeFullSnapshot = ZZ => {
+          fZ(ZZ), this.markClock()
         }
       }
       markClock() {
-        this.clockMarked = this.addReplayMarker(ei.s.clock, {
-          epochMs: (0, fU.d)(),
+        this.clockMarked = this.addReplayMarker(aZ.p.clock, {
+          epochMs: (0, iQ.e)(),
           perfNowMs: performance.now()
         }) || this.clockMarked
       }
-      sendDueMarkers(ii, ui) {
-        this.clockMarked && ii % ui !== 0 || this.markClock(), this.heldMarkers.send()
+      sendDueMarkers(ZZ, fZ) {
+        this.clockMarked && ZZ % fZ !== 0 || this.markClock(), this.heldMarkers.send()
       }
-      addReplayMarker(ii) {
-        var ui, Ui;
-        let ei = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return (!(arguments.length > 2 && void 0 !== arguments[2] && arguments[2]) || Ri.e.sessionRecordingStarted()) && null !== (ui = null === (Ui = Ri.e.sessionRecording) || void 0 === Ui ? void 0 : Ui.tryAddCustomEvent(ii, ei)) && void 0 !== ui && ui
+      addReplayMarker(ZZ) {
+        var fZ, QZ;
+        let aZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return (!(arguments.length > 2 && void 0 !== arguments[2] && arguments[2]) || sZ.g.sessionRecordingStarted()) && null !== (fZ = null === (QZ = sZ.g.sessionRecording) || void 0 === QZ ? void 0 : QZ.tryAddCustomEvent(ZZ, aZ)) && void 0 !== fZ && fZ
       }
-      gameJoined(ii, ui) {
-        this.unregisterGameContext(), this.gameContextKeys = Object.keys(ui), Ri.e.register(ui), this.firstGameJoined || (this.firstGameJoined = !0, Ri.e.setPersonProperties(void 0, {
-          first_game_ever: ui.game_name,
-          first_game_ever_with_variation: ui.game_name_with_variation,
-          first_game_ever_analytics_id: ui.game_analytics_id
-        })), this.tags.gameJoined(ii, Date.now()), this.updateTags()
+      gameJoined(ZZ, fZ) {
+        this.unregisterGameContext(), this.gameContextKeys = Object.keys(fZ), sZ.g.register(fZ), this.firstGameJoined || (this.firstGameJoined = !0, sZ.g.setPersonProperties(void 0, {
+          first_game_ever: fZ.game_name,
+          first_game_ever_with_variation: fZ.game_name_with_variation,
+          first_game_ever_analytics_id: fZ.game_analytics_id
+        })), this.tags.gameJoined(ZZ, Date.now()), this.updateTags()
       }
       gameLeft() {
         this.unregisterGameContext(), this.tags.gameLeft(Date.now()), this.fpsMonitor.endEpisode(Date.now()), this.updateTags()
       }
-      setFlag(ii) {
-        this.tags.setFlag(ii) && this.updateTags()
+      setFlag(ZZ) {
+        this.tags.setFlag(ZZ) && this.updateTags()
       }
-      addHitch(ii) {
-        this.tags.addHitch(ii) && this.updateTags()
+      addHitch(ZZ) {
+        this.tags.addHitch(ZZ) && this.updateTags()
       }
-      setSessionProperties(ii) {
-        let ui = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        Ri.e.register(ii), ui && Ri.e.setPersonProperties(ii)
+      setSessionProperties(ZZ) {
+        let fZ = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        sZ.g.register(ZZ), fZ && sZ.g.setPersonProperties(ZZ)
       }
-      addPingSample(ii) {
-        this.tags.addPingSample(ii) && this.updateTags()
+      addPingSample(ZZ) {
+        this.tags.addPingSample(ZZ) && this.updateTags()
       }
-      addFpsSample(ii) {
-        this.fpsMonitor.addSample(ii, Date.now());
-        const ui = this.fpsMonitor.getTags();
-        null !== ui && (this.tags.setFpsTags(ui), this.updateTags())
+      addFpsSample(ZZ) {
+        this.fpsMonitor.addSample(ZZ, Date.now());
+        const fZ = this.fpsMonitor.getTags();
+        null !== fZ && (this.tags.setFpsTags(fZ), this.updateTags())
       }
-      addUnboundKeyPresses(ii) {
-        this.tags.addUnboundKeyPresses(ii), this.updateTags()
+      addUnboundKeyPresses(ZZ) {
+        this.tags.addUnboundKeyPresses(ZZ), this.updateTags()
       }
-      setPointerDevice(ii) {
-        this.tags.setPointerDevice(ii) && this.updateTags()
+      setPointerDevice(ZZ) {
+        this.tags.setPointerDevice(ZZ) && this.updateTags()
       }
       finalTags() {
         return this.fpsMonitor.endEpisode(Date.now()), this.tags.toProperties(Date.now())
       }
       updateTags() {
-        const ii = this.tags.toProperties(),
-          ui = JSON.stringify(ii);
-        ui !== this.lastTagsJson && (this.lastTagsJson = ui, Ri.e.register(ii), null === this.personUpdateTimer && (this.personUpdateTimer = setTimeout((() => {
-          this.personUpdateTimer = null, Ri.e.setPersonProperties(this.tags.toProperties())
+        const ZZ = this.tags.toProperties(),
+          fZ = JSON.stringify(ZZ);
+        fZ !== this.lastTagsJson && (this.lastTagsJson = fZ, sZ.g.register(ZZ), null === this.personUpdateTimer && (this.personUpdateTimer = setTimeout((() => {
+          this.personUpdateTimer = null, sZ.g.setPersonProperties(this.tags.toProperties())
         }), 0)))
       }
       unregisterGameContext() {
-        for (const ii of this.gameContextKeys) Ri.e.unregister(ii);
+        for (const ZZ of this.gameContextKeys) sZ.g.unregister(ZZ);
         this.gameContextKeys = []
       }
     }
   },
-  42757: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Wi
+  43311: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => GZ
     });
-    const ei = 20;
-    let Ri = Date.now() - performance.now();
+    const aZ = 20;
+    let sZ = Date.now() - performance.now();
 
-    function Wi() {
-      const ii = performance.now(),
-        ui = Date.now();
-      return Math.abs(ui - (ii + Ri)) > ei && (Ri = ui - ii), ii + Ri
+    function GZ() {
+      const ZZ = performance.now(),
+        fZ = Date.now();
+      return Math.abs(fZ - (ZZ + sZ)) > aZ && (sZ = fZ - ZZ), ZZ + sZ
     }
   },
-  42773: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => Ri,
-      f: () => mi,
-      j: () => Wi
+  43336: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => sZ,
+      e: () => pZ,
+      f: () => GZ
     });
-    var ei = Ui(2252);
-    const Ri = 32768;
+    var aZ = QZ(2198);
+    const sZ = 32768;
 
-    function Wi(ii) {
-      return (new TextEncoder).encode(ii).byteLength
+    function GZ(ZZ) {
+      return (new TextEncoder).encode(ZZ).byteLength
     }
-    const mi = new class {
+    const pZ = new class {
       constructor() {
         this.inFlightBytes = 0, this.inFlightLabels = new Map
       }
-      async fetch(ii, ui, Ui, Ri, Wi) {
-        if (this.inFlightBytes + Ui > 49152) return await fetch(ii, ui);
-        this.inFlightBytes += Ui, this.countLabel(Ri, 1), null === Wi || void 0 === Wi || Wi(!0);
-        const mi = () => {
-          this.inFlightBytes -= Ui, this.countLabel(Ri, -1)
+      async fetch(ZZ, fZ, QZ, sZ, GZ) {
+        if (this.inFlightBytes + QZ > 49152) return await fetch(ZZ, fZ);
+        this.inFlightBytes += QZ, this.countLabel(sZ, 1), null === GZ || void 0 === GZ || GZ(!0);
+        const pZ = () => {
+          this.inFlightBytes -= QZ, this.countLabel(sZ, -1)
         };
-        let li;
+        let yZ;
         try {
-          li = await fetch(ii, {
-            ...ui,
+          yZ = await fetch(ZZ, {
+            ...fZ,
             keepalive: !0
           })
-        } catch (Ii) {
-          var Gi;
-          if (mi(), null !== (Gi = ui.signal) && void 0 !== Gi && Gi.aborted || (0, ei.b)()) throw Ii;
-          return console.info("Session replay keepalive request failed; retrying without keepalive.", Ii), null === Wi || void 0 === Wi || Wi(!1), await fetch(ii, ui)
+        } catch (NZ) {
+          var rZ;
+          if (pZ(), null !== (rZ = fZ.signal) && void 0 !== rZ && rZ.aborted || (0, aZ.c)()) throw NZ;
+          return console.info("Session replay keepalive request failed; retrying without keepalive.", NZ), null === GZ || void 0 === GZ || GZ(!1), await fetch(ZZ, fZ)
         }
-        return mi(), li
+        return pZ(), yZ
       }
-      isInFlight(ii) {
-        var ui;
-        return (null !== (ui = this.inFlightLabels.get(ii)) && void 0 !== ui ? ui : 0) > 0
+      isInFlight(ZZ) {
+        var fZ;
+        return (null !== (fZ = this.inFlightLabels.get(ZZ)) && void 0 !== fZ ? fZ : 0) > 0
       }
-      sendBeacon(ii, ui) {
-        const Ui = Wi(ui);
-        return !(this.inFlightBytes + Ui > 57344) && this.beaconSent(navigator.sendBeacon(ii, new Blob([ui], {
+      sendBeacon(ZZ, fZ) {
+        const QZ = GZ(fZ);
+        return !(this.inFlightBytes + QZ > 57344) && this.beaconSent(navigator.sendBeacon(ZZ, new Blob([fZ], {
           type: "text/plain"
-        })), Ui)
+        })), QZ)
       }
-      sendUploadBeacon(ii, ui, Ui) {
-        return !(this.inFlightBytes + Ui > 40960) && this.beaconSent(navigator.sendBeacon(ii, ui), Ui)
+      sendUploadBeacon(ZZ, fZ, QZ) {
+        return !(this.inFlightBytes + QZ > 40960) && this.beaconSent(navigator.sendBeacon(ZZ, fZ), QZ)
       }
-      countLabel(ii, ui) {
-        var Ui;
-        void 0 !== ii && this.inFlightLabels.set(ii, (null !== (Ui = this.inFlightLabels.get(ii)) && void 0 !== Ui ? Ui : 0) + ui)
+      countLabel(ZZ, fZ) {
+        var QZ;
+        void 0 !== ZZ && this.inFlightLabels.set(ZZ, (null !== (QZ = this.inFlightLabels.get(ZZ)) && void 0 !== QZ ? QZ : 0) + fZ)
       }
-      beaconSent(ii, ui) {
-        return ii && (this.inFlightBytes += ui, setTimeout((() => {
-          this.inFlightBytes -= ui
-        }), 1e4)), ii
+      beaconSent(ZZ, fZ) {
+        return ZZ && (this.inFlightBytes += fZ, setTimeout((() => {
+          this.inFlightBytes -= fZ
+        }), 1e4)), ZZ
       }
     }
   },
-  42841: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Gi,
-      e: () => li,
-      f: () => mi
+  43402: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => rZ,
+      e: () => yZ,
+      g: () => pZ
     });
-    var ei = Ui(42773),
-      Ri = Ui(1495);
-    const Wi = 3e4;
+    var aZ = QZ(43336),
+      sZ = QZ(1532);
+    const GZ = 3e4;
 
-    function mi(ii, ui, Ui, Ri) {
-      const Wi = (0, ei.j)(JSON.stringify({
-          uploadToken: ii,
-          sentAtMs: Ri,
+    function pZ(ZZ, fZ, QZ, sZ) {
+      const GZ = (0, aZ.f)(JSON.stringify({
+          uploadToken: ZZ,
+          sentAtMs: sZ,
           events: []
         })),
-        mi = [];
-      let li = [],
-        Gi = Wi;
-      for (const Ii of ui) {
-        const ui = (0, ei.j)(JSON.stringify(Ii)) + 1;
-        li.length > 0 && (li.length >= Ui.maxEvents || Gi + ui > Ui.maxBodyBytes) && (mi.push({
-          uploadToken: ii,
-          sentAtMs: Ri,
-          events: li
-        }), li = [], Gi = Wi), li.push(Ii), Gi += ui
+        pZ = [];
+      let yZ = [],
+        rZ = GZ;
+      for (const NZ of fZ) {
+        const fZ = (0, aZ.f)(JSON.stringify(NZ)) + 1;
+        yZ.length > 0 && (yZ.length >= QZ.maxEvents || rZ + fZ > QZ.maxBodyBytes) && (pZ.push({
+          uploadToken: ZZ,
+          sentAtMs: sZ,
+          events: yZ
+        }), yZ = [], rZ = GZ), yZ.push(NZ), rZ += fZ
       }
-      return li.length > 0 && mi.push({
-        uploadToken: ii,
-        sentAtMs: Ri,
-        events: li
-      }), mi
+      return yZ.length > 0 && pZ.push({
+        uploadToken: ZZ,
+        sentAtMs: sZ,
+        events: yZ
+      }), pZ
     }
-    async function li(ii) {
-      if (!ii.ok) return {
-        outcome: 408 === ii.status || 429 === ii.status || ii.status >= 500 ? "retryLater" : "dropped"
+    async function yZ(ZZ) {
+      if (!ZZ.ok) return {
+        outcome: 408 === ZZ.status || 429 === ZZ.status || ZZ.status >= 500 ? "retryLater" : "dropped"
       };
-      const ui = await ii.json();
-      return "rejected" in ui ? {
-        outcome: ui.retryable ? "retryLater" : "refused",
-        reason: ui.reason
+      const fZ = await ZZ.json();
+      return "rejected" in fZ ? {
+        outcome: fZ.retryable ? "retryLater" : "refused",
+        reason: fZ.reason
       } : {
         outcome: "sent"
       }
     }
-    async function Gi(ii, ui, Ui) {
-      const ei = (0, Ri.o)(Wi);
+    async function rZ(ZZ, fZ, QZ) {
+      const aZ = (0, sZ.v)(GZ);
       try {
-        const Wi = await fetch(ii, {
+        const GZ = await fetch(ZZ, {
             method: "POST",
             headers: {
               "Content-Type": "text/plain"
             },
-            body: JSON.stringify(ui),
-            signal: void 0 === Ui ? ei : (0, Ri.k)([ei, Ui])
+            body: JSON.stringify(fZ),
+            signal: void 0 === QZ ? aZ : (0, sZ.m)([aZ, QZ])
           }),
           {
-            outcome: mi,
-            reason: Gi
-          } = await li(Wi);
-        return "refused" === mi || "dropped" === mi ? (console.warn(`Session replay: an earlier page load's timeline events were refused: ${null!==Gi&&void 0!==Gi?Gi:Wi.status}`), mi) : "sent" === mi ? "uploaded" : "retryLater"
-      } catch (mi) {
-        return console.warn("Session replay: sending an earlier page load's timeline events failed.", mi), "retryLater"
+            outcome: pZ,
+            reason: rZ
+          } = await yZ(GZ);
+        return "refused" === pZ || "dropped" === pZ ? (console.warn(`Session replay: an earlier page load's timeline events were refused: ${null!==rZ&&void 0!==rZ?rZ:GZ.status}`), pZ) : "sent" === pZ ? "uploaded" : "retryLater"
+      } catch (pZ) {
+        return console.warn("Session replay: sending an earlier page load's timeline events failed.", pZ), "retryLater"
       }
     }
   },
-  10748: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Ri
+  13979: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => sZ
     });
-    let ei = null;
+    let aZ = null;
 
-    function Ri() {
-      return ei ??= (async () => {
+    function sZ() {
+      return aZ ??= (async () => {
         try {
-          const ii = navigator.userAgentData;
-          return void 0 === ii ? "none (the browser has none)" : await ii.getHighEntropyValues(["platformVersion", "fullVersionList", "architecture", "bitness", "model"])
-        } catch (ii) {
-          return `failed (${String(ii)})`
+          const ZZ = navigator.userAgentData;
+          return void 0 === ZZ ? "none (the browser has none)" : await ZZ.getHighEntropyValues(["platformVersion", "fullVersionList", "architecture", "bitness", "model"])
+        } catch (ZZ) {
+          return `failed (${String(ZZ)})`
         }
-      })(), ei
+      })(), aZ
     }
   },
-  42769: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Ri,
-      e: () => Wi,
-      f: () => mi,
-      h: () => li,
-      i: () => ei
+  43329: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => sZ,
+      g: () => GZ,
+      h: () => pZ,
+      i: () => yZ,
+      m: () => aZ
     });
-    const ei = "/index/replay/timeline",
-      Ri = 102400,
-      Wi = 100,
-      mi = 64,
-      li = 32768
+    const aZ = "/index/replay/timeline",
+      sZ = 102400,
+      GZ = 100,
+      pZ = 64,
+      yZ = 32768
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

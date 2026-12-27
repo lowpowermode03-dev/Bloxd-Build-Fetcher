@@ -1,370 +1,213 @@
 export const id = 166;
-export const ids = [166, 167, 204];
+export const ids = [166, 205];
 export const modules = {
-  8378: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      c: () => ei.h,
-      e: () => Ri,
-      i: () => ei.p
+  10859: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => pZ,
+      shaderPackTextures: () => yZ
     });
-    var ei = Ui(8383);
-    const Ri = [!1, !0].flatMap((ii => ["terrain", "liquid", "model", "sky"].map((ui => ({
-      strict: ii,
-      program: ui
-    })))))
-  },
-  42198: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      ShaderPackPage: () => Di,
-      harnessShaderPackMode: () => zi,
-      setHarnessUrlShaderPack: () => Qi,
-      shaderPackPage: () => Xi
-    });
-    var ei = Ui(121),
-      Ri = (Ui(6149), Ui(6174)),
-      Wi = Ui(6157),
-      mi = (Ui(8378), Ui(6140)),
-      li = Ui(1085),
-      Gi = Ui(10660),
-      Ii = Ui(6131),
-      vi = Ui(6167);
-    Ui(10630);
-    const Si = {
-        status: "active",
-        pack: {
-          name: "Low Preset",
-          builtIn: "low",
-          preset: "low",
-          fromTestArm: !0
-        }
-      },
-      Pi = {
-        status: "none"
-      };
-    class Di {
-      constructor() {
-        this.stored = null, this.compiling = null, this.pagePack = null, this.resolved = null, this.taken = !1
-      }
-      preload() {
-        if (null === this.stored) {
-          if ((0, mi.f)(ei.featureFlags.settings.canUseShaderPacks) && !(0, vi.shaderPackPresetV2StartsHere)()) return this.stored = Promise.resolve(null), Zi().then((ii => {
-            ii && (0, li.j)(null)
-          })), this.stored;
-          this.prefetchHint() && !(0, li.g)() && this.compiler().catch((() => {})), this.stored = this.readStored()
-        }
-        return this.stored
-      }
-      prefetchHint() {
-        return (0, mi.e)(ei.featureFlags.settings.canUseShaderPacks)
-      }
-      async loadActivePreset() {
-        const ii = await this.load();
-        return "active" === ii.status ? ii.pack : null
-      }
-      loadAhead() {
-        return this.loadOnce()
-      }
-      load() {
-        return !this.taken && (0, Wi.d)() && (this.stored = null, this.pagePack = null, this.resolved = null), this.taken = !0, this.loadOnce().then((ii => "active" === ii.status && (0, Ii.shaderPackPresetTestDroppedHere)(ii.pack) ? Pi : ii))
-      }
-      hasNone() {
-        var ii;
-        return "none" === (null === (ii = this.resolved) || void 0 === ii ? void 0 : ii.status)
-      }
-      presetLabel(ii) {
-        var ui, Ui;
-        return ii && "active" === (null === (ui = this.resolved) || void 0 === ui ? void 0 : ui.status) ? null !== (Ui = this.resolved.pack.preset) && void 0 !== Ui ? Ui : "custom" : "none"
-      }
-      block(ii) {
-        this.resolved = {
-          status: "blocked",
-          messageKey: ii,
-          variants: null
-        }, this.pagePack = Promise.resolve(this.resolved)
-      }
-      loadOnce() {
-        if (null === this.pagePack) {
-          const ii = this.read().catch((ii => (console.error("Failed to load the shader pack", ii), Pi))).then((ui => (this.pagePack === ii && (this.resolved = ui), ui)));
-          this.pagePack = ii
-        }
-        return this.pagePack
-      }
-      compiler() {
-        return this.compiling ??= Promise.all([Ui.e(105), Ui.e(200), Ui.e(201), Ui.e(208)]).then((() => Ui(54673))).then((ii => (ii.prefetchCompiler(), ii))), this.compiling
-      }
-      async readStored() {
-        const ii = await Zi();
-        if (!ii) return ii;
-        const ui = null !== (0, Ri.n)(ii);
-        void 0 === ii.preset || ui || Ui.e(338).then((() => Ui(43861))).catch((() => {}));
-        return (ui ? Ui.e(209).then((() => Ui(10652))).then((ii => {
-          let {
-            reconcileStoredShaderPackHint: ui
-          } = ii;
-          return () => ui(null)
-        })) : this.compiler().then((ii => ii.reconcileHint))).then((async ii => (await this.pagePack, ii()))).catch((ii => {
-          console.error("Failed to correct the shader pack hint", ii)
-        })), ii
-      }
-      async read() {
-        const ii = await this.preload();
-        if (!ii) return (0, vi.shaderPackPresetV2LowHere)() ? Si : null !== null ? null : Pi;
-        const ui = (0, Ri.n)(ii);
-        if (null === ui) return (await this.compiler()).compilePagePack(ii);
-        if (!await (0, Ri.r)(ii)) return Pi;
-        const {
-          name: Ui
-        } = ii.manifest;
-        return {
-          status: "active",
-          pack: {
-            name: Ui,
-            builtIn: ui,
-            ...ii.preset && {
-              preset: ii.preset,
-              presetCopy: ii
-            }
-          }
-        }
-      }
-    }
-    async function Zi() {
-      if (!(0, mi.g)(ei.featureFlags.settings.canUseShaderPacks)) return null;
-      try {
-        const ii = await (0, Gi.g)(!0);
-        return ii || (0, li.j)("none"), await (0, vi.startShaderPackPresetV2)(ii), ii
-      } catch (ii) {
-        return console.error("Failed to read the stored shader pack", ii), (0, li.j)(null), null
-      }
-    }
-    const Xi = new Di;
+    var aZ = QZ(8604);
+    let sZ = null,
+      GZ = null;
 
-    function Qi(ii, ui) {}
-
-    function zi() {
-      return null
-    }
-  },
-  10660: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      d: () => Ri,
-      g: () => Wi
-    });
-    var ei = Ui(45);
-    const Ri = "shaderPack";
-    async function Wi() {
-      var ii;
-      let ui = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-      return null !== (ii = await ei.g.getItem(Ri, ui)) && void 0 !== ii ? ii : null
-    }
-  },
-  10630: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => mi,
-      shaderPackTextures: () => li
-    });
-    var ei = Ui(8383);
-    let Ri = null,
-      Wi = null;
-
-    function mi() {
-      return Wi ??= Promise.all([Ui.e(101), Ui.e(178)]).then((() => Ui(43852))).then((ii => {
+    function pZ() {
+      return GZ ??= Promise.all([QZ.e(101), QZ.e(177)]).then((() => QZ(44392))).then((ZZ => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: ui,
-          textureNameToIndex: Ui,
-          textureAnimationData: Wi
-        } = ii;
-        return Ri ??= (0, ei.j)(Ui, Wi, ui), Ri
-      })), Wi
+          FORMER_BLOCK_IMAGE_NAMES: fZ,
+          textureNameToIndex: QZ,
+          textureAnimationData: GZ
+        } = ZZ;
+        return sZ ??= (0, aZ.l)(QZ, GZ, fZ), sZ
+      })), GZ
     }
 
-    function li() {
-      if (null === Ri) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return Ri
+    function yZ() {
+      if (null === sZ) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return sZ
     }
   },
-  8383: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      A: () => Pi,
-      c: () => li,
-      e: () => mi,
-      h: () => ei,
-      j: () => Xi,
-      n: () => Si,
-      p: () => Ri,
-      s: () => Wi,
-      w: () => Ii,
-      z: () => vi
+  8604: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => yZ,
+      e: () => pZ,
+      h: () => aZ,
+      l: () => uZ,
+      m: () => IZ,
+      q: () => sZ,
+      s: () => GZ,
+      v: () => NZ,
+      y: () => gZ,
+      z: () => CZ
     });
-    const ei = 5;
+    const aZ = 5;
 
-    function Ri(ii) {
-      return ii === ei
+    function sZ(ZZ) {
+      return ZZ === aZ
     }
 
-    function Wi(ii) {
-      return [...ii.features]
+    function GZ(ZZ) {
+      return [...ZZ.features]
     }
-    const mi = 262144,
-      li = 256,
-      Gi = 256;
+    const pZ = 262144,
+      yZ = 256,
+      rZ = 256;
 
-    function Ii(ii) {
-      if ("object" !== typeof ii || null === ii || Array.isArray(ii)) return "The pack has no files.";
-      const ui = [];
-      for (const [Ui, ei] of Object.entries(ii)) {
-        if ("string" !== typeof ei) return `${Ui} isn't text.`;
-        ui.push({
-          path: Ui,
-          source: ei
+    function NZ(ZZ) {
+      if ("object" !== typeof ZZ || null === ZZ || Array.isArray(ZZ)) return "The pack has no files.";
+      const fZ = [];
+      for (const [QZ, aZ] of Object.entries(ZZ)) {
+        if ("string" !== typeof aZ) return `${QZ} isn't text.`;
+        fZ.push({
+          path: QZ,
+          source: aZ
         })
       }
-      return ui.sort(((ii, ui) => Si(ii.path, ui.path))),
-        function(ii) {
-          if (0 === ii.length) return "The pack has no .wgsl files.";
-          if (ii.length > li) return `The pack has more than ${li} .wgsl files.`;
-          const ui = new Set;
+      return fZ.sort(((ZZ, fZ) => IZ(ZZ.path, fZ.path))),
+        function(ZZ) {
+          if (0 === ZZ.length) return "The pack has no .wgsl files.";
+          if (ZZ.length > yZ) return `The pack has more than ${yZ} .wgsl files.`;
+          const fZ = new Set;
           for (const {
-              path: Ui
+              path: QZ
             }
-            of ii) {
-            const ii = Di(Ui);
-            if (null !== ii) return ii;
-            if (ui.has(Ui)) return `The pack has two files at ${Ui}.`;
-            ui.add(Ui)
+            of ZZ) {
+            const ZZ = KZ(QZ);
+            if (null !== ZZ) return ZZ;
+            if (fZ.has(QZ)) return `The pack has two files at ${QZ}.`;
+            fZ.add(QZ)
           }
-          return Pi(ii) > mi ? `The pack's .wgsl files are over ${mi/1024} KB in total.` : null
-        }(ui) ?? ui
+          return CZ(ZZ) > pZ ? `The pack's .wgsl files are over ${pZ/1024} KB in total.` : null
+        }(fZ) ?? fZ
     }
 
-    function vi(ii) {
-      const ui = {};
-      for (const Ui of ii) ui[Ui.path] = Ui.source;
-      return ui
+    function gZ(ZZ) {
+      const fZ = {};
+      for (const QZ of ZZ) fZ[QZ.path] = QZ.source;
+      return fZ
     }
 
-    function Si(ii, ui) {
-      return ii < ui ? -1 : ii > ui ? 1 : 0
+    function IZ(ZZ, fZ) {
+      return ZZ < fZ ? -1 : ZZ > fZ ? 1 : 0
     }
 
-    function Pi(ii) {
-      const ui = new TextEncoder;
-      let Ui = 0;
+    function CZ(ZZ) {
+      const fZ = new TextEncoder;
+      let QZ = 0;
       for (const {
-          source: ei
+          source: aZ
         }
-        of ii) Ui += ui.encode(ei).byteLength;
-      return Ui
+        of ZZ) QZ += fZ.encode(aZ).byteLength;
+      return QZ
     }
 
-    function Di(ii) {
-      if (!ii.toLowerCase().endsWith(".wgsl")) return `${ii} isn't a .wgsl file.`;
-      if (ii.length > Gi) return `A file path is over ${Gi} characters.`;
-      if (ii.includes("\\") || /[\u0000-\u001f]/.test(ii)) return `${ii} isn't a valid file path.`;
-      return ii.split("/").some((ii => "" === ii || "." === ii || ".." === ii)) ? `${ii} isn't a valid file path.` : null
+    function KZ(ZZ) {
+      if (!ZZ.toLowerCase().endsWith(".wgsl")) return `${ZZ} isn't a .wgsl file.`;
+      if (ZZ.length > rZ) return `A file path is over ${rZ} characters.`;
+      if (ZZ.includes("\\") || /[\u0000-\u001f]/.test(ZZ)) return `${ZZ} isn't a valid file path.`;
+      return ZZ.split("/").some((ZZ => "" === ZZ || "." === ZZ || ".." === ZZ)) ? `${ZZ} isn't a valid file path.` : null
     }
-    const Zi = /^(.*)\[rot\[([1-4])$/;
+    const vZ = /^(.*)\[rot\[([1-4])$/;
 
-    function Xi(ii, ui) {
-      let Ui = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const ei = new Map;
-      ui.forEach(((ii, ui) => {
+    function uZ(ZZ, fZ) {
+      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const aZ = new Map;
+      fZ.forEach(((ZZ, fZ) => {
         let {
-          numAnimStates: Ui,
-          animStartIdx: Ri
-        } = ii;
-        for (let Wi = 1; Wi < Ui; Wi++) ei.set(Ri + Wi - 1, ui)
+          numAnimStates: QZ,
+          animStartIdx: sZ
+        } = ZZ;
+        for (let GZ = 1; GZ < QZ; GZ++) aZ.set(sZ + GZ - 1, fZ)
       }));
-      const Ri = Object.entries(ii),
-        Wi = new Map;
-      for (const [Xi, Qi] of Ri) {
-        const ii = Zi.exec(Xi);
-        "1" === ii?.[2] && Wi.set(ii[1], Qi + 1)
+      const sZ = Object.entries(ZZ),
+        GZ = new Map;
+      for (const [uZ, qZ] of sZ) {
+        const ZZ = vZ.exec(uZ);
+        "1" === ZZ?.[2] && GZ.set(ZZ[1], qZ + 1)
       }
-      const mi = ii => {
-          const ui = Zi.exec(ii);
-          return ui && Wi.has(ui[1]) ? {
-            root: ui[1],
-            rotation: Number(ui[2]) - 1
+      const pZ = ZZ => {
+          const fZ = vZ.exec(ZZ);
+          return fZ && GZ.has(fZ[1]) ? {
+            root: fZ[1],
+            rotation: Number(fZ[2]) - 1
           } : null
         },
-        li = new Set(Ri.map((ii => {
-          let [ui] = ii;
-          return mi(ui)?.root ?? ui
+        yZ = new Set(sZ.map((ZZ => {
+          let [fZ] = ZZ;
+          return pZ(fZ)?.root ?? fZ
         }))),
-        Gi = (ii, Ui) => {
-          const ei = ii.replace(/_?0$/, "");
-          return (ui[Ui]?.numAnimStates ?? 0) > 1 && !li.has(ei) ? ei : ii
+        rZ = (ZZ, QZ) => {
+          const aZ = ZZ.replace(/_?0$/, "");
+          return (fZ[QZ]?.numAnimStates ?? 0) > 1 && !yZ.has(aZ) ? aZ : ZZ
         },
-        Ii = new Map;
-      for (const [Zi, Xi] of Ri) Ii.set(Xi, Gi(mi(Zi)?.root ?? Zi, Xi));
-      const vi = Ri.reduce(((ii, ui) => {
-          let [, Ui] = ui;
-          return Math.max(ii, Ui + 1)
+        NZ = new Map;
+      for (const [vZ, uZ] of sZ) NZ.set(uZ, rZ(pZ(vZ)?.root ?? vZ, uZ));
+      const gZ = sZ.reduce(((ZZ, fZ) => {
+          let [, QZ] = fZ;
+          return Math.max(ZZ, QZ + 1)
         }), 0),
-        Si = Array.from({
-          length: vi
-        }, ((ii, ui) => ({
-          id: ui + 1,
+        IZ = Array.from({
+          length: gZ
+        }, ((ZZ, fZ) => ({
+          id: fZ + 1,
           rotation: 0
         }))),
-        Pi = new Map,
-        Di = new Map;
-      for (const [Zi, Xi] of Ri) {
-        const ii = mi(Zi),
-          ui = ei.get(Xi);
-        if (void 0 !== ui) {
-          const Ui = Ii.get(ui);
-          Di.set(Zi, {
-            name: Zi,
-            texture: Ui,
+        CZ = new Map,
+        KZ = new Map;
+      for (const [vZ, uZ] of sZ) {
+        const ZZ = pZ(vZ),
+          fZ = aZ.get(uZ);
+        if (void 0 !== fZ) {
+          const QZ = NZ.get(fZ);
+          KZ.set(vZ, {
+            name: vZ,
+            texture: QZ,
             kind: "frame"
-          }), ii && !Di.has(ii.root) && Di.set(ii.root, {
-            name: ii.root,
-            texture: Ui,
+          }), ZZ && !KZ.has(ZZ.root) && KZ.set(ZZ.root, {
+            name: ZZ.root,
+            texture: QZ,
             kind: "frame"
           });
           continue
         }
-        const Ui = Ii.get(Xi),
-          Ri = ii?.root ?? Zi;
-        if (Ui !== Ri && Di.set(Ri, {
-            name: Ri,
-            texture: Ui,
+        const QZ = NZ.get(uZ),
+          sZ = ZZ?.root ?? vZ;
+        if (QZ !== sZ && KZ.set(sZ, {
+            name: sZ,
+            texture: QZ,
             kind: "frame"
-          }), ii) {
-          const ui = Wi.get(ii.root);
-          Si[Xi] = {
-            id: ui,
-            rotation: ii.rotation
-          }, Pi.set(Ui, ui), Di.set(Zi, {
-            name: Zi,
-            texture: Ui,
+          }), ZZ) {
+          const fZ = GZ.get(ZZ.root);
+          IZ[uZ] = {
+            id: fZ,
+            rotation: ZZ.rotation
+          }, CZ.set(QZ, fZ), KZ.set(vZ, {
+            name: vZ,
+            texture: QZ,
             kind: "rotation"
           })
-        } else Pi.set(Ui, Xi + 1)
+        } else CZ.set(QZ, uZ + 1)
       }
-      for (const Zi of Pi.keys()) Di.delete(Zi);
-      for (const [Zi, Xi] of Ui) {
-        const ii = Pi.get(Xi);
-        void 0 === ii || Pi.has(Zi) || (Pi.set(Zi, ii), Di.delete(Zi))
+      for (const vZ of CZ.keys()) KZ.delete(vZ);
+      for (const [vZ, uZ] of QZ) {
+        const ZZ = CZ.get(uZ);
+        void 0 === ZZ || CZ.has(vZ) || (CZ.set(vZ, ZZ), KZ.delete(vZ))
       }
       return {
-        named: [...Pi].sort(((ii, ui) => {
-          let [Ui] = ii, [ei] = ui;
-          return Ui < ei ? -1 : Ui > ei ? 1 : 0
-        })).map((ii => {
-          let [ui, Ui] = ii;
+        named: [...CZ].sort(((ZZ, fZ) => {
+          let [QZ] = ZZ, [aZ] = fZ;
+          return QZ < aZ ? -1 : QZ > aZ ? 1 : 0
+        })).map((ZZ => {
+          let [fZ, QZ] = ZZ;
           return {
-            name: ui,
-            id: Ui
+            name: fZ,
+            id: QZ
           }
         })),
-        aliases: [...Di.values()],
-        layers: Si
+        aliases: [...KZ.values()],
+        layers: IZ
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

@@ -1,565 +1,565 @@
 export const id = 74;
 export const ids = [74];
 export const modules = {
-  42844: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      recoverReplayTails: () => yi
+  43408: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      recoverReplayTails: () => HZ
     });
-    var ei = Ui(42767),
-      Ri = Ui(45),
-      Wi = Ui(42753),
-      mi = Ui(42730),
-      li = Ui(42762),
-      Gi = Ui(1495);
-    const Ii = 35e3;
-    async function vi(ii, ui, Ui) {
-      const ei = {
-          token: ii.token,
-          sequence: ui
+    var aZ = QZ(43323),
+      sZ = QZ(34),
+      GZ = QZ(43308),
+      pZ = QZ(43288),
+      yZ = QZ(43316),
+      rZ = QZ(1532);
+    const NZ = 35e3;
+    async function gZ(ZZ, fZ, QZ) {
+      const aZ = {
+          token: ZZ.token,
+          sequence: fZ
         },
-        Ri = (0, Gi.o)(Ii),
-        Wi = void 0 === Ui ? Ri : (0, Gi.k)([Ui, Ri]);
-      let mi = !1;
+        sZ = (0, rZ.v)(NZ),
+        GZ = void 0 === QZ ? sZ : (0, rZ.m)([QZ, sZ]);
+      let pZ = !1;
       try {
-        const ui = await fetch(ii.releaseUrl, {
+        const fZ = await fetch(ZZ.releaseUrl, {
           method: "POST",
           headers: {
             "Content-Type": "text/plain"
           },
-          body: JSON.stringify(ei),
-          signal: Wi
+          body: JSON.stringify(aZ),
+          signal: GZ
         });
-        if (503 === ui.status) {
+        if (503 === fZ.status) {
           const {
-            reason: ii
-          } = await ui.json();
-          mi = "release_retrying" === ii || "shutting_down" === ii
+            reason: ZZ
+          } = await fZ.json();
+          pZ = "release_retrying" === ZZ || "shutting_down" === ZZ
         }
-        if (!ui.ok) throw new Error(`HTTP ${ui.status}`);
-        const Ui = await ui.json();
-        return "stored" === Ui.outcome ? Ui.stored : null
-      } catch (li) {
-        if (Wi.aborted || mi) throw li;
-        return console.warn(`Session replay couldn't ask the part joiner about video segment ${ui}; uploading it from the journal.`, li), null
+        if (!fZ.ok) throw new Error(`HTTP ${fZ.status}`);
+        const QZ = await fZ.json();
+        return "stored" === QZ.outcome ? QZ.stored : null
+      } catch (yZ) {
+        if (GZ.aborted || pZ) throw yZ;
+        return console.warn(`Session replay couldn't ask the part joiner about video segment ${fZ}; uploading it from the journal.`, yZ), null
       }
     }
-    var Si = Ui(42775),
-      Pi = Ui(42817),
-      Di = Ui(7554),
-      Zi = Ui(42841);
-    var Xi = Ui(42781);
-    async function Qi(ii, ui, Ui) {
-      if (!ii.mayStartUpload()) return "retryLater";
+    var IZ = QZ(43338),
+      CZ = QZ(43387),
+      KZ = QZ(7736),
+      vZ = QZ(43402);
+    var uZ = QZ(43344);
+    async function qZ(ZZ, fZ, QZ) {
+      if (!ZZ.mayStartUpload()) return "retryLater";
       const {
-        kind: ei,
-        sequence: Ri,
-        contentType: Wi
-      } = Ui;
-      let mi;
+        kind: aZ,
+        sequence: sZ,
+        contentType: GZ
+      } = QZ;
+      let pZ;
       try {
-        mi = await Ui.bytes()
-      } catch (li) {
-        return console.warn(`Session replay couldn't mux late ${ei} segment ${Ri}; skipping it.`, li), "refused"
+        pZ = await QZ.bytes()
+      } catch (yZ) {
+        return console.warn(`Session replay couldn't mux late ${aZ} segment ${sZ}; skipping it.`, yZ), "refused"
       }
       try {
-        const Ui = ii.transportFor(ui),
-          li = await Ui.requestPutUrl({
-            uploadToken: ui.uploadToken,
-            kind: ei,
-            sequence: Ri,
-            contentType: Wi,
-            byteLength: mi.byteLength,
+        const QZ = ZZ.transportFor(fZ),
+          yZ = await QZ.requestPutUrl({
+            uploadToken: fZ.uploadToken,
+            kind: aZ,
+            sequence: sZ,
+            contentType: GZ,
+            byteLength: pZ.byteLength,
             late: !0
           });
-        return "rejected" in li ? (console.warn(`Session replay late ${ei} segment ${Ri} refused: ${li.reason}`), li.retryable ? "retryLater" : "refused") : (await Ui.put(li.uploadUrl, mi, Wi, li.ifNoneMatch), "uploaded")
-      } catch (li) {
-        return console.warn(`Session replay late ${ei} segment ${Ri} upload failed; trying again later.`, li), "retryLater"
+        return "rejected" in yZ ? (console.warn(`Session replay late ${aZ} segment ${sZ} refused: ${yZ.reason}`), yZ.retryable ? "retryLater" : "refused") : (await QZ.put(yZ.uploadUrl, pZ, GZ, yZ.ifNoneMatch), "uploaded")
+      } catch (yZ) {
+        return console.warn(`Session replay late ${aZ} segment ${sZ} upload failed; trying again later.`, yZ), "retryLater"
       }
     }
-    async function zi(ii, ui, Ui) {
-      var ei;
-      const Ri = ii.nowMs(),
-        Wi = (null !== (ei = Ui.domSegments) && void 0 !== ei ? ei : []).filter((ii => ii.endMs <= Ri));
-      for (const mi of [...Ui.videoSegments, ...Ui.telemetrySegments, ...Wi]) Ui.endedAtMs = Math.max(Ui.endedAtMs, mi.endMs);
-      for (const mi of (0, Xi.f)({
-          uploadToken: ui.uploadToken,
-          manifest: Ui,
+    async function zZ(ZZ, fZ, QZ) {
+      var aZ;
+      const sZ = ZZ.nowMs(),
+        GZ = (null !== (aZ = QZ.domSegments) && void 0 !== aZ ? aZ : []).filter((ZZ => ZZ.endMs <= sZ));
+      for (const pZ of [...QZ.videoSegments, ...QZ.telemetrySegments, ...GZ]) QZ.endedAtMs = Math.max(QZ.endedAtMs, pZ.endMs);
+      for (const pZ of (0, uZ.g)({
+          uploadToken: fZ.uploadToken,
+          manifest: QZ,
           creatorGrants: [],
           late: !0
         })) {
-        const Ui = await ii.postManifest(ui, mi);
-        if ("uploaded" !== Ui) return Ui
+        const QZ = await ZZ.postManifest(fZ, pZ);
+        if ("uploaded" !== QZ) return QZ
       }
       return "uploaded"
     }
-    var Yi = Ui(42851),
-      di = Ui(42863),
-      si = Ui(42918),
-      Oi = Ui(42948),
-      ti = Ui(42925);
-    class Ti {
-      constructor(ii, ui, Ui, ei, Ri) {
-        this.frameDurationS = Ui, this.onFragment = Ri, this.firstTimestampUs = void 0, this.lastTimestampUs = void 0, this.output = void 0, this.source = void 0, this.pending = void 0, this.chunkCount = 0, this.boxes = [], this.addingTimestampUs = null, this.firstTimestampUs = ui, this.lastTimestampUs = ui;
-        const Wi = ii => {
-          this.boxes.push(ii)
+    var hZ = QZ(43412),
+      oZ = QZ(43432),
+      nZ = QZ(43480),
+      JZ = QZ(43513),
+      cZ = QZ(43494);
+    class bZ {
+      constructor(ZZ, fZ, QZ, aZ, sZ) {
+        this.frameDurationS = QZ, this.onFragment = sZ, this.firstTimestampUs = void 0, this.lastTimestampUs = void 0, this.output = void 0, this.source = void 0, this.pending = void 0, this.chunkCount = 0, this.boxes = [], this.addingTimestampUs = null, this.firstTimestampUs = fZ, this.lastTimestampUs = fZ;
+        const GZ = ZZ => {
+          this.boxes.push(ZZ)
         };
-        this.output = new Yi.c({
-          format: new di.i({
+        this.output = new hZ.b({
+          format: new oZ.h({
             fastStart: "fragmented",
-            minimumFragmentDuration: ei,
-            onFtyp: Wi,
-            onMoov: Wi,
-            onMoof: Wi,
-            onMdat: ii => {
-              Wi(ii), this.fragmentDone()
+            minimumFragmentDuration: aZ,
+            onFtyp: GZ,
+            onMoov: GZ,
+            onMoof: GZ,
+            onMdat: ZZ => {
+              GZ(ZZ), this.fragmentDone()
             }
           }),
-          target: new si.f
-        }), this.source = new Oi.g(ii), this.output.addVideoTrack(this.source), this.pending = this.output.start()
+          target: new nZ.f
+        }), this.source = new JZ.k(ZZ), this.output.addVideoTrack(this.source), this.pending = this.output.start()
       }
       get durationUs() {
         return this.lastTimestampUs - this.firstTimestampUs
       }
-      add(ii, ui) {
-        const Ui = new Uint8Array(ii.byteLength);
-        ii.copyTo(Ui), this.addData(Ui, ii.type, ii.timestamp, ui)
+      add(ZZ, fZ) {
+        const QZ = new Uint8Array(ZZ.byteLength);
+        ZZ.copyTo(QZ), this.addData(QZ, ZZ.type, ZZ.timestamp, fZ)
       }
-      addData(ii, ui, Ui, ei) {
-        const Ri = new ti.b(ii, ui, (Ui - this.firstTimestampUs) / 1e6, this.frameDurationS),
-          Wi = 0 === this.chunkCount++;
-        this.lastTimestampUs = Math.max(this.lastTimestampUs, Ui), this.pending = this.pending.then((() => (this.addingTimestampUs = Ui, this.source.add(Ri, Wi ? {
-          decoderConfig: ei
+      addData(ZZ, fZ, QZ, aZ) {
+        const sZ = new cZ.e(ZZ, fZ, (QZ - this.firstTimestampUs) / 1e6, this.frameDurationS),
+          GZ = 0 === this.chunkCount++;
+        this.lastTimestampUs = Math.max(this.lastTimestampUs, QZ), this.pending = this.pending.then((() => (this.addingTimestampUs = QZ, this.source.add(sZ, GZ ? {
+          decoderConfig: aZ
         } : void 0))))
       }
       async finish() {
         await this.pending, this.addingTimestampUs = null, await this.output.finalize()
       }
       fragmentDone() {
-        var ii;
-        const ui = qi(this.boxes);
+        var ZZ;
+        const fZ = AZ(this.boxes);
         this.boxes = [], this.onFragment({
-          bytes: ui,
-          endUs: null !== (ii = this.addingTimestampUs) && void 0 !== ii ? ii : this.lastTimestampUs + 1e6 * this.frameDurationS
+          bytes: fZ,
+          endUs: null !== (ZZ = this.addingTimestampUs) && void 0 !== ZZ ? ZZ : this.lastTimestampUs + 1e6 * this.frameDurationS
         })
       }
     }
 
-    function qi(ii) {
-      const ui = new Uint8Array(ii.reduce(((ii, ui) => ii + ui.byteLength), 0));
-      let Ui = 0;
-      for (const ei of ii) ui.set(ei, Ui), Ui += ei.byteLength;
-      return ui
+    function AZ(ZZ) {
+      const fZ = new Uint8Array(ZZ.reduce(((ZZ, fZ) => ZZ + fZ.byteLength), 0));
+      let QZ = 0;
+      for (const aZ of ZZ) fZ.set(aZ, QZ), QZ += aZ.byteLength;
+      return fZ
     }
-    Ui(42757);
+    QZ(43311);
 
-    function gi(ii, ui, Ui, ei) {
-      const Ri = ii / 1e3 + Ui;
+    function WZ(ZZ, fZ, QZ, aZ) {
+      const sZ = ZZ / 1e3 + QZ;
       return {
-        startMs: Ri,
-        endMs: Ri + ui / 1e3 + 1e3 / ei
+        startMs: sZ,
+        endMs: sZ + fZ / 1e3 + 1e3 / aZ
       }
     }
-    const ri = 2,
-      ki = 18e5;
+    const SZ = 2,
+      LZ = 18e5;
 
-    function ji(ii, ui) {
-      const Ui = ui[ui.length - 1].timestampUs - ii.firstTimestampUs,
+    function eZ(ZZ, fZ) {
+      const QZ = fZ[fZ.length - 1].timestampUs - ZZ.firstTimestampUs,
         {
-          startMs: ei,
-          endMs: Ri
-        } = gi(ii.firstTimestampUs, Ui, ii.epochOffsetMs, ii.fps);
+          startMs: aZ,
+          endMs: sZ
+        } = WZ(ZZ.firstTimestampUs, QZ, ZZ.epochOffsetMs, ZZ.fps);
       return {
-        startMs: Math.round(ei),
-        endMs: Math.round(Ri),
-        width: ii.width,
-        height: ii.height,
-        codec: ii.codec
+        startMs: Math.round(aZ),
+        endMs: Math.round(sZ),
+        width: ZZ.width,
+        height: ZZ.height,
+        codec: ZZ.codec
       }
     }
-    async function ni(ii, ui) {
-      const Ui = [],
-        ei = new Ti(ii.containerCodec, ii.firstTimestampUs, 1 / ii.fps, ri, (ii => {
+    async function MZ(ZZ, fZ) {
+      const QZ = [],
+        aZ = new bZ(ZZ.containerCodec, ZZ.firstTimestampUs, 1 / ZZ.fps, SZ, (ZZ => {
           let {
-            bytes: ui
-          } = ii;
-          Ui.push(ui)
+            bytes: fZ
+          } = ZZ;
+          QZ.push(fZ)
         }));
-      for (const Ri of ui) ei.addData(Ri.data, Ri.key ? "key" : "delta", Ri.timestampUs, ii.decoderConfig);
-      return await ei.finish(), qi(Ui).buffer
+      for (const sZ of fZ) aZ.addData(sZ.data, sZ.key ? "key" : "delta", sZ.timestampUs, ZZ.decoderConfig);
+      return await aZ.finish(), AZ(QZ).buffer
     }
 
-    function Vi(ii, ui, Ui) {
-      var ei;
-      const Ri = null === (ei = ii.videoProgress) || void 0 === ei ? void 0 : ei.find((ii => ii.segmentId === ui));
-      return void 0 !== Ri && (null === Ui || Ri.partsLanded > Ui.partsLanded) ? Ri : Ui
+    function XZ(ZZ, fZ, QZ) {
+      var aZ;
+      const sZ = null === (aZ = ZZ.videoProgress) || void 0 === aZ ? void 0 : aZ.find((ZZ => ZZ.segmentId === fZ));
+      return void 0 !== sZ && (null === QZ || sZ.partsLanded > QZ.partsLanded) ? sZ : QZ
     }
-    const Hi = 6e5;
-    async function Ei(ii, ui) {
-      const Ui = {
-        recordingId: ui.recordingId,
+    const dZ = 6e5;
+    async function EZ(ZZ, fZ) {
+      const QZ = {
+        recordingId: fZ.recordingId,
         outcome: "nothing",
         videoSegments: 0,
         telemetrySegments: 0,
         domSegments: 0,
         timelineEvents: 0
       };
-      if (ii.nowMs() > ii.lateUploadUntilMs(ui) - Hi) return {
-        ...Ui,
+      if (ZZ.nowMs() > ZZ.lateUploadUntilMs(fZ) - dZ) return {
+        ...QZ,
         outcome: "expired"
       };
-      const ei = new Set;
-      let Ri;
+      const aZ = new Set;
+      let sZ;
       try {
-        Ri = await async function(ii, ui, Ui, ei) {
+        sZ = await async function(ZZ, fZ, QZ, aZ) {
           const {
-            partJoiner: Ri
-          } = ui;
-          if (void 0 === Ri) return Ui;
-          const Wi = ii.nowMs() > ui.manifest.endedAtMs + ki,
-            mi = new Map;
+            partJoiner: sZ
+          } = fZ;
+          if (void 0 === sZ) return QZ;
+          const GZ = ZZ.nowMs() > fZ.manifest.endedAtMs + LZ,
+            pZ = new Map;
           for (const {
-              header: Gi,
-              sequence: Ii,
-              progress: vi
+              header: rZ,
+              sequence: NZ,
+              progress: gZ
             }
-            of Ui.video)
-            if (null !== Ii && null === Vi(ui, Gi.segmentId, vi)) {
-              let ui;
+            of QZ.video)
+            if (null !== NZ && null === XZ(fZ, rZ.segmentId, gZ)) {
+              let fZ;
               try {
-                ui = await ii.releaseJoined(Ri, Ii)
-              } catch (li) {
-                if (!Wi) {
-                  ei.add(Gi.segmentId);
+                fZ = await ZZ.releaseJoined(sZ, NZ)
+              } catch (yZ) {
+                if (!GZ) {
+                  aZ.add(rZ.segmentId);
                   continue
                 }
-                console.warn(`Session replay's part joiner didn't answer about video segment ${Ii} in time; uploading it from the journal.`, li), ui = null
+                console.warn(`Session replay's part joiner didn't answer about video segment ${NZ} in time; uploading it from the journal.`, yZ), fZ = null
               }
-              null !== ui && mi.set(Gi.segmentId, ui)
+              null !== fZ && pZ.set(rZ.segmentId, fZ)
             } return {
-            ...Ui,
-            joined: mi
+            ...QZ,
+            joined: pZ
           }
-        }(ii, ui, await ii.store.read(ui), ei)
-      } catch (Oi) {
-        return console.warn(`Session replay couldn't read what an earlier page load left of ${ui.recordingId}; trying again later.`, Oi), {
-          ...Ui,
+        }(ZZ, fZ, await ZZ.store.read(fZ), aZ)
+      } catch (JZ) {
+        return console.warn(`Session replay couldn't read what an earlier page load left of ${fZ.recordingId}; trying again later.`, JZ), {
+          ...QZ,
           outcome: "retryLater"
         }
       }
-      const Wi = [],
-        mi = {
-          ...ui.manifest,
+      const GZ = [],
+        pZ = {
+          ...fZ.manifest,
           videoSegments: [],
           telemetrySegments: [],
-          ...Ri.dom.length + Ri.domTails.length > 0 ? {
-            domSegments: Wi
+          ...sZ.dom.length + sZ.domTails.length > 0 ? {
+            domSegments: GZ
           } : {}
         },
-        li = () => mi.videoSegments.length + mi.telemetrySegments.length + Wi.length > 0,
-        Gi = function(ii, ui) {
-          let Ui = ii.video.reduce(((ii, ui) => {
+        yZ = () => pZ.videoSegments.length + pZ.telemetrySegments.length + GZ.length > 0,
+        rZ = function(ZZ, fZ) {
+          let QZ = ZZ.video.reduce(((ZZ, fZ) => {
             let {
-              sequence: Ui
-            } = ui;
-            return null === Ui ? ii : Math.max(ii, Ui + 1)
-          }), ui.nextVideoSequence);
+              sequence: QZ
+            } = fZ;
+            return null === QZ ? ZZ : Math.max(ZZ, QZ + 1)
+          }), fZ.nextVideoSequence);
           return {
-            segments: [...ii.video].sort(((ii, ui) => ii.header.segmentId - ui.header.segmentId)).map((ei => {
-              var Ri, Wi, mi;
+            segments: [...ZZ.video].sort(((ZZ, fZ) => ZZ.header.segmentId - fZ.header.segmentId)).map((aZ => {
+              var sZ, GZ, pZ;
               let {
-                header: li,
-                sequence: Gi,
-                progress: Ii,
-                chunks: vi
-              } = ei;
-              const Si = Vi(ui, li.segmentId, Ii),
-                Pi = null === (Ri = ii.joined) || void 0 === Ri ? void 0 : Ri.get(li.segmentId),
-                Di = null !== Gi && void 0 !== Pi ? {
-                  sequence: Gi,
-                  ...Pi.meta
-                } : null !== Gi && null !== Si ? {
-                  sequence: Gi,
-                  ...Si.meta,
-                  startMs: Math.round(Si.meta.startMs),
-                  endMs: Math.round(Si.meta.endMs),
-                  parts: Si.partsLanded
+                header: yZ,
+                sequence: rZ,
+                progress: NZ,
+                chunks: gZ
+              } = aZ;
+              const IZ = XZ(fZ, yZ.segmentId, NZ),
+                CZ = null === (sZ = ZZ.joined) || void 0 === sZ ? void 0 : sZ.get(yZ.segmentId),
+                KZ = null !== rZ && void 0 !== CZ ? {
+                  sequence: rZ,
+                  ...CZ.meta
+                } : null !== rZ && null !== IZ ? {
+                  sequence: rZ,
+                  ...IZ.meta,
+                  startMs: Math.round(IZ.meta.startMs),
+                  endMs: Math.round(IZ.meta.endMs),
+                  parts: IZ.partsLanded
                 } : null,
-                Zi = null !== (Wi = null !== (mi = null === Pi || void 0 === Pi ? void 0 : Pi.completeUntilUs) && void 0 !== mi ? mi : null === Si || void 0 === Si ? void 0 : Si.completeUntilUs) && void 0 !== Wi ? Wi : null,
-                Xi = function(ii) {
-                  const ui = [...ii].sort(((ii, ui) => ii.index - ui.index)),
-                    Ui = [];
-                  for (const ei of ui) {
-                    if (0 === Ui.length ? !ei.key : ei.index !== Ui[0].index + Ui.length) break;
-                    Ui.push(ei)
+                vZ = null !== (GZ = null !== (pZ = null === CZ || void 0 === CZ ? void 0 : CZ.completeUntilUs) && void 0 !== pZ ? pZ : null === IZ || void 0 === IZ ? void 0 : IZ.completeUntilUs) && void 0 !== GZ ? GZ : null,
+                uZ = function(ZZ) {
+                  const fZ = [...ZZ].sort(((ZZ, fZ) => ZZ.index - fZ.index)),
+                    QZ = [];
+                  for (const aZ of fZ) {
+                    if (0 === QZ.length ? !aZ.key : aZ.index !== QZ[0].index + QZ.length) break;
+                    QZ.push(aZ)
                   }
-                  return Ui
-                }(null === Zi ? vi : vi.filter((ii => ii.timestampUs >= Zi))),
-                Qi = 0 === Xi.length ? null : {
-                  sequence: Ui++,
+                  return QZ
+                }(null === vZ ? gZ : gZ.filter((ZZ => ZZ.timestampUs >= vZ))),
+                qZ = 0 === uZ.length ? null : {
+                  sequence: QZ++,
                   header: {
-                    ...li,
-                    firstTimestampUs: Xi[0].timestampUs
+                    ...yZ,
+                    firstTimestampUs: uZ[0].timestampUs
                   },
-                  chunks: Xi
+                  chunks: uZ
                 };
               return {
-                segmentId: li.segmentId,
-                landed: Di,
-                tail: Qi
+                segmentId: yZ.segmentId,
+                landed: KZ,
+                tail: qZ
               }
             })),
-            nextSequence: Ui
+            nextSequence: QZ
           }
-        }(Ri, ui),
-        Ii = function(ii, ui) {
-          var Ui;
-          let ei = ii.dom.reduce(((ii, ui) => {
+        }(sZ, fZ),
+        NZ = function(ZZ, fZ) {
+          var QZ;
+          let aZ = ZZ.dom.reduce(((ZZ, fZ) => {
             let {
-              sequence: Ui
-            } = ui;
-            return Math.max(ii, Ui + 1)
-          }), null !== (Ui = ui.nextDomSequence) && void 0 !== Ui ? Ui : 0);
-          const Ri = [...ii.domTails].sort(((ii, ui) => ii.chunkIndex - ui.chunkIndex || ii.fromChar - ui.fromChar)),
-            Wi = [];
-          for (const mi of Ri) {
-            const ii = Wi[Wi.length - 1],
-              ui = (null === ii || void 0 === ii ? void 0 : ii.chunkIndex) === mi.chunkIndex;
-            mi.fromChar === (ui ? ii.text.length : 0) && (ui ? (ii.text += mi.text, ii.last = mi) : Wi.push({
-              chunkIndex: mi.chunkIndex,
-              sequence: ei++,
-              text: mi.text,
-              last: mi
+              sequence: QZ
+            } = fZ;
+            return Math.max(ZZ, QZ + 1)
+          }), null !== (QZ = fZ.nextDomSequence) && void 0 !== QZ ? QZ : 0);
+          const sZ = [...ZZ.domTails].sort(((ZZ, fZ) => ZZ.chunkIndex - fZ.chunkIndex || ZZ.fromChar - fZ.fromChar)),
+            GZ = [];
+          for (const pZ of sZ) {
+            const ZZ = GZ[GZ.length - 1],
+              fZ = (null === ZZ || void 0 === ZZ ? void 0 : ZZ.chunkIndex) === pZ.chunkIndex;
+            pZ.fromChar === (fZ ? ZZ.text.length : 0) && (fZ ? (ZZ.text += pZ.text, ZZ.last = pZ) : GZ.push({
+              chunkIndex: pZ.chunkIndex,
+              sequence: aZ++,
+              text: pZ.text,
+              last: pZ
             }))
           }
           return {
-            tails: Wi,
-            nextSequence: ei
+            tails: GZ,
+            nextSequence: aZ
           }
-        }(Ri, ui),
-        vi = {
+        }(sZ, fZ),
+        gZ = {
           videoSegmentIds: [],
           telemetrySequences: [],
           domSequences: [],
           domTailChunks: [],
           timelineUuids: []
         };
-      let Si = !1;
-      const Pi = async () => {
-        if (0 !== vi.timelineUuids.length) try {
-          await ii.store.forgetSent(ui, {
+      let IZ = !1;
+      const CZ = async () => {
+        if (0 !== gZ.timelineUuids.length) try {
+          await ZZ.store.forgetSent(fZ, {
             videoSegmentIds: [],
             telemetrySequences: [],
             domSequences: [],
             domTailChunks: [],
             timelineUuids: [],
-            timelineUuids: vi.timelineUuids
+            timelineUuids: gZ.timelineUuids
           })
-        } catch (Oi) {
-          console.warn(`Session replay couldn't drop the timeline events it sent of ${ui.recordingId} from its journal.`, Oi)
+        } catch (JZ) {
+          console.warn(`Session replay couldn't drop the timeline events it sent of ${fZ.recordingId} from its journal.`, JZ)
         }
-      }, Di = async Ri => {
-        let Wi = !1;
-        if (li()) {
-          const li = await zi(ii, ui, mi);
-          if ("retryLater" === Ri && "uploaded" === li) {
-            Wi = !0;
+      }, KZ = async sZ => {
+        let GZ = !1;
+        if (yZ()) {
+          const yZ = await zZ(ZZ, fZ, pZ);
+          if ("retryLater" === sZ && "uploaded" === yZ) {
+            GZ = !0;
             try {
-              var Si;
-              const Ui = Ii.tails.find((ii => {
+              var IZ;
+              const QZ = NZ.tails.find((ZZ => {
                   let {
-                    chunkIndex: ui
-                  } = ii;
-                  return !vi.domTailChunks.includes(ui)
+                    chunkIndex: fZ
+                  } = ZZ;
+                  return !gZ.domTailChunks.includes(fZ)
                 })),
-                ei = null !== (Si = null === Ui || void 0 === Ui ? void 0 : Ui.sequence) && void 0 !== Si ? Si : Ii.nextSequence;
-              await ii.store.forgetSent({
-                ...ui,
-                nextVideoSequence: Gi.nextSequence,
-                nextDomSequence: ei
-              }, vi)
-            } catch (Oi) {
-              console.warn(`Session replay couldn't drop what it sent of ${ui.recordingId} from its journal.`, Oi)
+                aZ = null !== (IZ = null === QZ || void 0 === QZ ? void 0 : QZ.sequence) && void 0 !== IZ ? IZ : NZ.nextSequence;
+              await ZZ.store.forgetSent({
+                ...fZ,
+                nextVideoSequence: rZ.nextSequence,
+                nextDomSequence: aZ
+              }, gZ)
+            } catch (JZ) {
+              console.warn(`Session replay couldn't drop what it sent of ${fZ.recordingId} from its journal.`, JZ)
             }
           }
-          if ("refused" === li && ei.size > 0) return {
-            ...Ui,
+          if ("refused" === yZ && aZ.size > 0) return {
+            ...QZ,
             outcome: "refused"
           }
         }
-        return "retryLater" !== Ri || Wi || await Pi(), {
-          ...Ui,
-          outcome: Ri
+        return "retryLater" !== sZ || GZ || await CZ(), {
+          ...QZ,
+          outcome: sZ
         }
       };
       for (const {
-          segmentId: Zi,
-          landed: zi,
-          tail: ti
+          segmentId: vZ,
+          landed: zZ,
+          tail: cZ
         }
-        of Gi.segments)
-        if (!ei.has(Zi)) {
-          if (null !== zi && mi.videoSegments.push(zi), null !== ti) {
-            const ei = await Qi(ii, ui, {
+        of rZ.segments)
+        if (!aZ.has(vZ)) {
+          if (null !== zZ && pZ.videoSegments.push(zZ), null !== cZ) {
+            const aZ = await qZ(ZZ, fZ, {
               kind: "video",
-              sequence: ti.sequence,
+              sequence: cZ.sequence,
               contentType: "video/mp4",
-              bytes: () => ii.mux(ti.header, ti.chunks)
+              bytes: () => ZZ.mux(cZ.header, cZ.chunks)
             });
-            if ("retryLater" === ei) return await Di(ei);
-            "refused" === ei ? Si = !0 : (mi.videoSegments.push({
-              sequence: ti.sequence,
-              ...ji(ti.header, ti.chunks)
-            }), Ui.videoSegments++)
+            if ("retryLater" === aZ) return await KZ(aZ);
+            "refused" === aZ ? IZ = !0 : (pZ.videoSegments.push({
+              sequence: cZ.sequence,
+              ...eZ(cZ.header, cZ.chunks)
+            }), QZ.videoSegments++)
           }
-          vi.videoSegmentIds.push(Zi)
-        } const Xi = [...Ri.telemetry].sort(((ii, ui) => ii.sequence - ui.sequence));
-      for (const Zi of Xi) {
-        const ei = Zi.landed ? "uploaded" : await Qi(ii, ui, {
+          gZ.videoSegmentIds.push(vZ)
+        } const uZ = [...sZ.telemetry].sort(((ZZ, fZ) => ZZ.sequence - fZ.sequence));
+      for (const vZ of uZ) {
+        const aZ = vZ.landed ? "uploaded" : await qZ(ZZ, fZ, {
           kind: "telemetry",
-          sequence: Zi.sequence,
+          sequence: vZ.sequence,
           contentType: "application/octet-stream",
-          bytes: async () => Zi.bytes
+          bytes: async () => vZ.bytes
         });
-        if ("retryLater" === ei) return await Di(ei);
-        vi.telemetrySequences.push(Zi.sequence), "refused" !== ei ? (mi.telemetrySegments.push({
-          sequence: Zi.sequence,
-          startMs: Math.round(Zi.startMs),
-          endMs: Math.round(Zi.endMs)
-        }), Ui.telemetrySegments++) : Si = !0
+        if ("retryLater" === aZ) return await KZ(aZ);
+        gZ.telemetrySequences.push(vZ.sequence), "refused" !== aZ ? (pZ.telemetrySegments.push({
+          sequence: vZ.sequence,
+          startMs: Math.round(vZ.startMs),
+          endMs: Math.round(vZ.endMs)
+        }), QZ.telemetrySegments++) : IZ = !0
       }
-      const Yi = [...Ri.dom].sort(((ii, ui) => ii.sequence - ui.sequence));
+      const hZ = [...sZ.dom].sort(((ZZ, fZ) => ZZ.sequence - fZ.sequence));
       for (const {
-          sequence: Zi,
-          chunk: zi,
-          bytes: ti
+          sequence: vZ,
+          chunk: zZ,
+          bytes: cZ
         }
-        of Yi) {
-        const ei = null === ti ? "uploaded" : await Qi(ii, ui, {
+        of hZ) {
+        const aZ = null === cZ ? "uploaded" : await qZ(ZZ, fZ, {
           kind: "dom",
-          sequence: Zi,
+          sequence: vZ,
           contentType: "application/octet-stream",
-          bytes: async () => ti
+          bytes: async () => cZ
         });
-        if ("retryLater" === ei) return await Di(ei);
-        vi.domSequences.push(Zi), Wi.push({
-          sequence: Zi,
-          ...zi
-        }), "uploaded" === ei && Ui.domSegments++
+        if ("retryLater" === aZ) return await KZ(aZ);
+        gZ.domSequences.push(vZ), GZ.push({
+          sequence: vZ,
+          ...zZ
+        }), "uploaded" === aZ && QZ.domSegments++
       }
       for (const {
-          chunkIndex: Zi,
-          sequence: zi,
-          text: ti,
-          last: Ti
+          chunkIndex: vZ,
+          sequence: zZ,
+          text: cZ,
+          last: bZ
         }
-        of Ii.tails) {
-        let ei;
-        const Ri = await Qi(ii, ui, {
+        of NZ.tails) {
+        let aZ;
+        const sZ = await qZ(ZZ, fZ, {
           kind: "dom",
-          sequence: zi,
+          sequence: zZ,
           contentType: "application/octet-stream",
-          bytes: async () => (ei = await ii.packDom(ti), ei.bytes.buffer)
+          bytes: async () => (aZ = await ZZ.packDom(cZ), aZ.bytes.buffer)
         });
-        if ("retryLater" === Ri) return await Di(Ri);
-        if (vi.domTailChunks.push(Zi), "refused" === Ri) {
-          Si = !0;
+        if ("retryLater" === sZ) return await KZ(sZ);
+        if (gZ.domTailChunks.push(vZ), "refused" === sZ) {
+          IZ = !0;
           continue
         }
         const {
-          bytes: mi,
-          inflatedBytes: li
-        } = ei, {
-          startMs: Gi,
-          endMs: Ii,
-          summary: Pi
-        } = Ti;
-        Wi.push({
-          sequence: zi,
-          startMs: Gi,
-          endMs: Ii,
-          byteLength: mi.byteLength,
+          bytes: pZ,
+          inflatedBytes: yZ
+        } = aZ, {
+          startMs: rZ,
+          endMs: NZ,
+          summary: CZ
+        } = bZ;
+        GZ.push({
+          sequence: zZ,
+          startMs: rZ,
+          endMs: NZ,
+          byteLength: pZ.byteLength,
           summary: {
-            ...Pi,
-            size: li
+            ...CZ,
+            size: yZ
           }
-        }), Ui.domSegments++
+        }), QZ.domSegments++
       }
-      const di = await async function(ii, ui, Ui, ei) {
-        var Ri;
-        const Wi = null === (Ri = ui.endpoints) || void 0 === Ri ? void 0 : Ri.timeline;
-        let mi = 0;
-        if (void 0 === Wi || 0 === Ui.timeline.length) return {
+      const oZ = await async function(ZZ, fZ, QZ, aZ) {
+        var sZ;
+        const GZ = null === (sZ = fZ.endpoints) || void 0 === sZ ? void 0 : sZ.timeline;
+        let pZ = 0;
+        if (void 0 === GZ || 0 === QZ.timeline.length) return {
           outcome: "done",
-          sentEvents: mi
+          sentEvents: pZ
         };
-        const li = [...Ui.timeline].sort(((ii, ui) => ii.event.timestampMs - ui.event.timestampMs)).map((ii => {
+        const yZ = [...QZ.timeline].sort(((ZZ, fZ) => ZZ.event.timestampMs - fZ.event.timestampMs)).map((ZZ => {
             let {
-              event: ui
-            } = ii;
-            return ui
+              event: fZ
+            } = ZZ;
+            return fZ
           })),
-          Gi = (0, Zi.f)(ui.uploadToken, li, Wi, ii.nowMs());
-        for (const [Ii, vi] of Gi.entries()) {
-          if (!ii.mayStartUpload()) return {
+          rZ = (0, vZ.g)(fZ.uploadToken, yZ, GZ, ZZ.nowMs());
+        for (const [NZ, gZ] of rZ.entries()) {
+          if (!ZZ.mayStartUpload()) return {
             outcome: "retryLater",
-            sentEvents: mi
+            sentEvents: pZ
           };
-          const ui = await ii.postTimeline(Wi.url, {
-            ...vi,
-            sentAtMs: ii.nowMs()
+          const fZ = await ZZ.postTimeline(GZ.url, {
+            ...gZ,
+            sentAtMs: ZZ.nowMs()
           });
-          if ("retryLater" === ui) return {
-            outcome: ui,
-            sentEvents: mi
+          if ("retryLater" === fZ) return {
+            outcome: fZ,
+            sentEvents: pZ
           };
-          if ("refused" === ui) {
+          if ("refused" === fZ) {
             for (const {
-                uuid: ii
+                uuid: ZZ
               }
-              of Gi.slice(Ii).flatMap((ii => ii.events))) ei.timelineUuids.push(ii);
+              of rZ.slice(NZ).flatMap((ZZ => ZZ.events))) aZ.timelineUuids.push(ZZ);
             return {
               outcome: "done",
-              sentEvents: mi
+              sentEvents: pZ
             }
           }
           for (const {
-              uuid: ii
+              uuid: ZZ
             }
-            of vi.events) ei.timelineUuids.push(ii);
-          "uploaded" === ui && (mi += vi.events.length)
+            of gZ.events) aZ.timelineUuids.push(ZZ);
+          "uploaded" === fZ && (pZ += gZ.events.length)
         }
         return {
           outcome: "done",
-          sentEvents: mi
+          sentEvents: pZ
         }
-      }(ii, ui, Ri, vi);
-      if (Ui.timelineEvents = di.sentEvents, ei.size > 0 || "retryLater" === di.outcome) return await Di("retryLater");
-      if (!li()) return Si ? {
-        ...Ui,
+      }(ZZ, fZ, sZ, gZ);
+      if (QZ.timelineEvents = oZ.sentEvents, aZ.size > 0 || "retryLater" === oZ.outcome) return await KZ("retryLater");
+      if (!yZ()) return IZ ? {
+        ...QZ,
         outcome: "refused"
-      } : di.sentEvents > 0 ? {
-        ...Ui,
+      } : oZ.sentEvents > 0 ? {
+        ...QZ,
         outcome: "uploaded"
-      } : Ui;
-      const si = await zi(ii, ui, mi);
-      return "retryLater" === si && await Pi(), {
-        ...Ui,
-        outcome: si
+      } : QZ;
+      const nZ = await zZ(ZZ, fZ, pZ);
+      return "retryLater" === nZ && await CZ(), {
+        ...QZ,
+        outcome: nZ
       }
     }
-    var fi = Ui(42785),
-      Ni = Ui(42796);
-    async function yi() {
-      const ii = "undefined" === typeof navigator ? void 0 : navigator.locks;
-      if (!Pi.b.supported || void 0 === ii) return;
-      const ui = new Pi.b,
-        Ui = new fi.e,
-        Gi = new Wi.b,
-        Ii = await async function(ii) {
-          const ui = [];
-          for (const ei of await ii.store.listRecordings()) {
-            let Ri = {
-              recordingId: ei.recordingId,
+    var tZ = QZ(43347),
+      iZ = QZ(43360);
+    async function HZ() {
+      const ZZ = "undefined" === typeof navigator ? void 0 : navigator.locks;
+      if (!CZ.d.supported || void 0 === ZZ) return;
+      const fZ = new CZ.d,
+        QZ = new tZ.c,
+        rZ = new GZ.d,
+        NZ = await async function(ZZ) {
+          const fZ = [];
+          for (const aZ of await ZZ.store.listRecordings()) {
+            let sZ = {
+              recordingId: aZ.recordingId,
               outcome: "live",
               videoSegments: 0,
               telemetrySegments: 0,
@@ -567,137 +567,137 @@ export const modules = {
               timelineEvents: 0
             };
             try {
-              await ii.withLock(ei.recordingId, (async () => {
-                const ui = (await ii.store.listRecordings()).find((ii => {
+              await ZZ.withLock(aZ.recordingId, (async () => {
+                const fZ = (await ZZ.store.listRecordings()).find((ZZ => {
                   let {
-                    recordingId: ui
-                  } = ii;
-                  return ui === ei.recordingId
+                    recordingId: fZ
+                  } = ZZ;
+                  return fZ === aZ.recordingId
                 }));
-                if (void 0 !== ui) {
+                if (void 0 !== fZ) {
                   try {
-                    Ri = await Ei(ii, ui)
-                  } catch (Ui) {
-                    console.warn(`Session replay couldn't recover what an earlier page load left of ${ei.recordingId}; forgetting it.`, Ui), Ri = {
-                      ...Ri,
+                    sZ = await EZ(ZZ, fZ)
+                  } catch (QZ) {
+                    console.warn(`Session replay couldn't recover what an earlier page load left of ${aZ.recordingId}; forgetting it.`, QZ), sZ = {
+                      ...sZ,
                       outcome: "failed"
                     }
                   }
-                  "retryLater" !== Ri.outcome && await ii.store.deleteRecording(ei.recordingId)
-                } else Ri = {
-                  ...Ri,
+                  "retryLater" !== sZ.outcome && await ZZ.store.deleteRecording(aZ.recordingId)
+                } else sZ = {
+                  ...sZ,
                   outcome: "nothing"
                 }
               }))
-            } catch (Ui) {
-              console.warn(`Session replay couldn't forget ${ei.recordingId}'s journal.`, Ui)
+            } catch (QZ) {
+              console.warn(`Session replay couldn't forget ${aZ.recordingId}'s journal.`, QZ)
             }
-            ui.push(Ri)
+            fZ.push(sZ)
           }
-          return ui
+          return fZ
         }({
-          store: ui,
-          transportFor: ii => {
-            var ui;
-            return new Ni.d((null !== (ui = ii.endpoints) && void 0 !== ui ? ui : (0, li.c)()).segmentUploadUrl, {
-              relay: Ui.for(ii)
+          store: fZ,
+          transportFor: ZZ => {
+            var fZ;
+            return new iZ.h((null !== (fZ = ZZ.endpoints) && void 0 !== fZ ? fZ : (0, yZ.e)()).segmentUploadUrl, {
+              relay: QZ.for(ZZ)
             })
           },
-          postManifest: (ii, ui) => {
-            var Ui;
-            return (0, Si.e)((null !== (Ui = ii.endpoints) && void 0 !== Ui ? Ui : (0, li.c)()).manifestUrl, ui)
+          postManifest: (ZZ, fZ) => {
+            var QZ;
+            return (0, IZ.b)((null !== (QZ = ZZ.endpoints) && void 0 !== QZ ? QZ : (0, yZ.e)()).manifestUrl, fZ)
           },
-          withLock: async (ui, Ui) => {
-            await ii.request((0, Di.t)(ui), {
+          withLock: async (fZ, QZ) => {
+            await ZZ.request((0, KZ.r)(fZ), {
               ifAvailable: !0
-            }, (async ii => {
-              null !== ii && await Ui()
+            }, (async ZZ => {
+              null !== ZZ && await QZ()
             }))
           },
-          postTimeline: Zi.b,
-          mux: ni,
-          packDom: ii => Gi.pack(ii).catch((() => (0, mi.e)(ii))),
-          releaseJoined: vi,
+          postTimeline: vZ.c,
+          mux: MZ,
+          packDom: ZZ => rZ.pack(ZZ).catch((() => (0, pZ.d)(ZZ))),
+          releaseJoined: gZ,
           nowMs: Date.now,
-          lateUploadUntilMs: ii => {
-            var ui;
-            return null !== (ui = ii.lateUploadUntilMs) && void 0 !== ui ? ui : ii.expiresAtMs + ei.d
+          lateUploadUntilMs: ZZ => {
+            var fZ;
+            return null !== (fZ = ZZ.lateUploadUntilMs) && void 0 !== fZ ? fZ : ZZ.expiresAtMs + aZ.g
           },
           mayStartUpload: () => !0
         }).finally((() => {
-          Gi.close()
+          rZ.close()
         }));
-      for (const ei of Ii) "live" !== ei.outcome && console.info(`Session replay: ${ei.outcome} what an earlier page load left of ${ei.recordingId} (${ei.videoSegments} video, ${ei.telemetrySegments} telemetry, ${ei.domSegments} page recording, ${ei.timelineEvents} timeline events).`);
-      0 === (await ui.listRecordings()).length && Ri.i.removeItem(Di.m)
+      for (const aZ of NZ) "live" !== aZ.outcome && console.info(`Session replay: ${aZ.outcome} what an earlier page load left of ${aZ.recordingId} (${aZ.videoSegments} video, ${aZ.telemetrySegments} telemetry, ${aZ.domSegments} page recording, ${aZ.timelineEvents} timeline events).`);
+      0 === (await fZ.listRecordings()).length && sZ.j.removeItem(KZ.l)
     }
   },
-  42841: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => Gi,
-      e: () => li,
-      f: () => mi
+  43402: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => rZ,
+      e: () => yZ,
+      g: () => pZ
     });
-    var ei = Ui(42773),
-      Ri = Ui(1495);
-    const Wi = 3e4;
+    var aZ = QZ(43336),
+      sZ = QZ(1532);
+    const GZ = 3e4;
 
-    function mi(ii, ui, Ui, Ri) {
-      const Wi = (0, ei.j)(JSON.stringify({
-          uploadToken: ii,
-          sentAtMs: Ri,
+    function pZ(ZZ, fZ, QZ, sZ) {
+      const GZ = (0, aZ.f)(JSON.stringify({
+          uploadToken: ZZ,
+          sentAtMs: sZ,
           events: []
         })),
-        mi = [];
-      let li = [],
-        Gi = Wi;
-      for (const Ii of ui) {
-        const ui = (0, ei.j)(JSON.stringify(Ii)) + 1;
-        li.length > 0 && (li.length >= Ui.maxEvents || Gi + ui > Ui.maxBodyBytes) && (mi.push({
-          uploadToken: ii,
-          sentAtMs: Ri,
-          events: li
-        }), li = [], Gi = Wi), li.push(Ii), Gi += ui
+        pZ = [];
+      let yZ = [],
+        rZ = GZ;
+      for (const NZ of fZ) {
+        const fZ = (0, aZ.f)(JSON.stringify(NZ)) + 1;
+        yZ.length > 0 && (yZ.length >= QZ.maxEvents || rZ + fZ > QZ.maxBodyBytes) && (pZ.push({
+          uploadToken: ZZ,
+          sentAtMs: sZ,
+          events: yZ
+        }), yZ = [], rZ = GZ), yZ.push(NZ), rZ += fZ
       }
-      return li.length > 0 && mi.push({
-        uploadToken: ii,
-        sentAtMs: Ri,
-        events: li
-      }), mi
+      return yZ.length > 0 && pZ.push({
+        uploadToken: ZZ,
+        sentAtMs: sZ,
+        events: yZ
+      }), pZ
     }
-    async function li(ii) {
-      if (!ii.ok) return {
-        outcome: 408 === ii.status || 429 === ii.status || ii.status >= 500 ? "retryLater" : "dropped"
+    async function yZ(ZZ) {
+      if (!ZZ.ok) return {
+        outcome: 408 === ZZ.status || 429 === ZZ.status || ZZ.status >= 500 ? "retryLater" : "dropped"
       };
-      const ui = await ii.json();
-      return "rejected" in ui ? {
-        outcome: ui.retryable ? "retryLater" : "refused",
-        reason: ui.reason
+      const fZ = await ZZ.json();
+      return "rejected" in fZ ? {
+        outcome: fZ.retryable ? "retryLater" : "refused",
+        reason: fZ.reason
       } : {
         outcome: "sent"
       }
     }
-    async function Gi(ii, ui, Ui) {
-      const ei = (0, Ri.o)(Wi);
+    async function rZ(ZZ, fZ, QZ) {
+      const aZ = (0, sZ.v)(GZ);
       try {
-        const Wi = await fetch(ii, {
+        const GZ = await fetch(ZZ, {
             method: "POST",
             headers: {
               "Content-Type": "text/plain"
             },
-            body: JSON.stringify(ui),
-            signal: void 0 === Ui ? ei : (0, Ri.k)([ei, Ui])
+            body: JSON.stringify(fZ),
+            signal: void 0 === QZ ? aZ : (0, sZ.m)([aZ, QZ])
           }),
           {
-            outcome: mi,
-            reason: Gi
-          } = await li(Wi);
-        return "refused" === mi || "dropped" === mi ? (console.warn(`Session replay: an earlier page load's timeline events were refused: ${null!==Gi&&void 0!==Gi?Gi:Wi.status}`), mi) : "sent" === mi ? "uploaded" : "retryLater"
-      } catch (mi) {
-        return console.warn("Session replay: sending an earlier page load's timeline events failed.", mi), "retryLater"
+            outcome: pZ,
+            reason: rZ
+          } = await yZ(GZ);
+        return "refused" === pZ || "dropped" === pZ ? (console.warn(`Session replay: an earlier page load's timeline events were refused: ${null!==rZ&&void 0!==rZ?rZ:GZ.status}`), pZ) : "sent" === pZ ? "uploaded" : "retryLater"
+      } catch (pZ) {
+        return console.warn("Session replay: sending an earlier page load's timeline events failed.", pZ), "retryLater"
       }
     }
   },
-  42920: () => {}
+  43485: () => {}
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

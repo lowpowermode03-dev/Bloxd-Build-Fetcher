@@ -1,293 +1,293 @@
 export const id = 62;
-export const ids = [62, 298];
+export const ids = [62, 299];
 export const modules = {
-  39548: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      packDisplayName: () => Xi,
-      packModelMessage: () => Qi,
-      packModelSummary: () => Yi,
-      refusedPackModels: () => zi
+  40076: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      packDisplayName: () => uZ,
+      packModelMessage: () => qZ,
+      packModelSummary: () => hZ,
+      refusedPackModels: () => zZ
     });
-    var ei = Ui(6510),
-      Ri = Ui(6513);
-    const Wi = "DRACO",
-      mi = 0,
-      li = 1,
-      Gi = 0,
-      Ii = 1,
-      vi = 32768;
+    var aZ = QZ(6615),
+      sZ = QZ(6619);
+    const GZ = "DRACO",
+      pZ = 0,
+      yZ = 1,
+      rZ = 0,
+      NZ = 1,
+      gZ = 32768;
 
-    function Si(ii) {
-      const ui = new DataView(ii.buffer, ii.byteOffset, ii.byteLength);
-      let Ui = 0;
-      const ei = () => {
-          if (Ui >= ii.byteLength) throw new RangeError("past the stream");
-          return ii[Ui++]
+    function IZ(ZZ) {
+      const fZ = new DataView(ZZ.buffer, ZZ.byteOffset, ZZ.byteLength);
+      let QZ = 0;
+      const aZ = () => {
+          if (QZ >= ZZ.byteLength) throw new RangeError("past the stream");
+          return ZZ[QZ++]
         },
-        Ri = () => {
-          if (Ui + 4 > ii.byteLength) throw new RangeError("past the stream");
-          const ei = ui.getUint32(Ui, !0);
-          return Ui += 4, ei
+        sZ = () => {
+          if (QZ + 4 > ZZ.byteLength) throw new RangeError("past the stream");
+          const aZ = fZ.getUint32(QZ, !0);
+          return QZ += 4, aZ
         },
-        Si = () => {
-          let ii = 0;
-          for (let ui = 0; ui < 35; ui += 7) {
-            const Ui = ei();
-            if (ii += (127 & Ui) * 2 ** ui, 0 === (128 & Ui)) return ii
+        IZ = () => {
+          let ZZ = 0;
+          for (let fZ = 0; fZ < 35; fZ += 7) {
+            const QZ = aZ();
+            if (ZZ += (127 & QZ) * 2 ** fZ, 0 === (128 & QZ)) return ZZ
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let ii = 0; ii < Wi.length; ii++)
-          if (ei() !== Wi.charCodeAt(ii)) return null;
-        const ui = ei(),
-          Pi = ei(),
-          Di = ei(),
-          Zi = ei(),
-          Xi = ei() | ei() << 8;
-        if (2 !== ui) return null;
-        0 !== (Xi & vi) && function(ii, ui, Ui) {
-          const ei = () => {
-              ui(Ui())
+        for (let ZZ = 0; ZZ < GZ.length; ZZ++)
+          if (aZ() !== GZ.charCodeAt(ZZ)) return null;
+        const fZ = aZ(),
+          CZ = aZ(),
+          KZ = aZ(),
+          vZ = aZ(),
+          uZ = aZ() | aZ() << 8;
+        if (2 !== fZ) return null;
+        0 !== (uZ & gZ) && function(ZZ, fZ, QZ) {
+          const aZ = () => {
+              fZ(QZ())
             },
-            Ri = () => {
-              let Ui = 1,
-                Ri = !0;
-              for (; Ui > 0;) {
-                Ui--, Ri || ei(), Ri = !1;
-                const Wi = ii();
-                for (let Ui = 0; Ui < Wi; Ui++) ei(), ui(ii());
-                Ui += ii()
+            sZ = () => {
+              let QZ = 1,
+                sZ = !0;
+              for (; QZ > 0;) {
+                QZ--, sZ || aZ(), sZ = !1;
+                const GZ = ZZ();
+                for (let QZ = 0; QZ < GZ; QZ++) aZ(), fZ(ZZ());
+                QZ += ZZ()
               }
             },
-            Wi = ii();
-          for (let mi = 0; mi < Wi; mi++) ii(), Ri();
-          Ri()
-        }(Si, (ui => {
-          if (Ui + ui > ii.byteLength) throw new RangeError("past the stream");
-          Ui += ui
-        }), ei);
-        const Qi = Pi < 2 ? Ri : Si;
-        if (Di === mi) return {
+            GZ = ZZ();
+          for (let pZ = 0; pZ < GZ; pZ++) ZZ(), sZ();
+          sZ()
+        }(IZ, (fZ => {
+          if (QZ + fZ > ZZ.byteLength) throw new RangeError("past the stream");
+          QZ += fZ
+        }), aZ);
+        const qZ = CZ < 2 ? sZ : IZ;
+        if (KZ === pZ) return {
           faces: 0,
-          vertices: Ri(),
-          minor: Pi
+          vertices: sZ(),
+          minor: CZ
         };
-        if (Di !== li) return null;
-        if (Zi === Gi) {
+        if (KZ !== yZ) return null;
+        if (vZ === rZ) {
           return {
-            faces: Qi(),
-            vertices: Qi(),
-            minor: Pi
+            faces: qZ(),
+            vertices: qZ(),
+            minor: CZ
           }
         }
-        if (Zi !== Ii) return null;
-        ei(), Pi < 2 && Si();
-        const zi = Si();
+        if (vZ !== NZ) return null;
+        aZ(), CZ < 2 && IZ();
+        const zZ = IZ();
         return {
-          faces: Si(),
-          vertices: zi,
-          minor: Pi
+          faces: IZ(),
+          vertices: zZ,
+          minor: CZ
         }
       } catch {
         return null
       }
     }
 
-    function Pi(ii, ui, Ui) {
-      var ei, Ri;
-      if (null === (ei = null === (Ri = ii.extensionsUsed) || void 0 === Ri ? void 0 : Ri.includes("KHR_draco_mesh_compression")) || void 0 === ei || !ei) return null;
-      for (const Xi of null !== (Wi = ii.meshes) && void 0 !== Wi ? Wi : []) {
-        var Wi;
-        for (const ei of Xi.primitives) {
-          var mi, li, Gi, Ii, vi, Pi;
-          const Ri = null === (mi = ei.extensions) || void 0 === mi ? void 0 : mi.KHR_draco_mesh_compression;
-          if ("object" !== typeof Ri || null === Ri) continue;
-          const Wi = null === (li = ii.bufferViews) || void 0 === li ? void 0 : li[Ri.bufferView];
-          if (null === ui || void 0 === Wi) return Di;
-          const Xi = null !== (Gi = Wi.byteOffset) && void 0 !== Gi ? Gi : 0,
-            Qi = Si(ui.subarray(Xi, Xi + Wi.byteLength));
-          if (null === Qi && !Ui) continue;
-          const zi = null !== (Ii = ii.accessors) && void 0 !== Ii ? Ii : [],
-            Yi = null === (vi = zi[ei.attributes.POSITION]) || void 0 === vi ? void 0 : vi.count,
-            di = void 0 === ei.indices ? 0 : null === (Pi = zi[ei.indices]) || void 0 === Pi ? void 0 : Pi.count;
-          if (null === Qi || void 0 === Yi || void 0 === di || 3 * Qi.faces !== di || Qi.vertices > Yi) return Di;
-          if (Ui && Qi.minor < 2) return Zi
+    function CZ(ZZ, fZ, QZ) {
+      var aZ, sZ;
+      if (null === (aZ = null === (sZ = ZZ.extensionsUsed) || void 0 === sZ ? void 0 : sZ.includes("KHR_draco_mesh_compression")) || void 0 === aZ || !aZ) return null;
+      for (const uZ of null !== (GZ = ZZ.meshes) && void 0 !== GZ ? GZ : []) {
+        var GZ;
+        for (const aZ of uZ.primitives) {
+          var pZ, yZ, rZ, NZ, gZ, CZ;
+          const sZ = null === (pZ = aZ.extensions) || void 0 === pZ ? void 0 : pZ.KHR_draco_mesh_compression;
+          if ("object" !== typeof sZ || null === sZ) continue;
+          const GZ = null === (yZ = ZZ.bufferViews) || void 0 === yZ ? void 0 : yZ[sZ.bufferView];
+          if (null === fZ || void 0 === GZ) return KZ;
+          const uZ = null !== (rZ = GZ.byteOffset) && void 0 !== rZ ? rZ : 0,
+            qZ = IZ(fZ.subarray(uZ, uZ + GZ.byteLength));
+          if (null === qZ && !QZ) continue;
+          const zZ = null !== (NZ = ZZ.accessors) && void 0 !== NZ ? NZ : [],
+            hZ = null === (gZ = zZ[aZ.attributes.POSITION]) || void 0 === gZ ? void 0 : gZ.count,
+            oZ = void 0 === aZ.indices ? 0 : null === (CZ = zZ[aZ.indices]) || void 0 === CZ ? void 0 : CZ.count;
+          if (null === qZ || void 0 === hZ || void 0 === oZ || 3 * qZ.faces !== oZ || qZ.vertices > hZ) return KZ;
+          if (QZ && qZ.minor < 2) return vZ
         }
       }
       return null
     }
-    const Di = "has a Draco stream whose counts don't match its accessors",
-      Zi = "has a Draco stream too old to decode: export it again";
+    const KZ = "has a Draco stream whose counts don't match its accessors",
+      vZ = "has a Draco stream too old to decode: export it again";
 
-    function Xi(ii) {
-      var ui;
-      return null !== (ui = ii.name) && void 0 !== ui ? ui : ii.fromFolderName || ii.id
+    function uZ(ZZ) {
+      var fZ;
+      return null !== (fZ = ZZ.name) && void 0 !== fZ ? fZ : ZZ.fromFolderName || ZZ.id
     }
 
-    function Qi(ii, ui, Ui) {
-      return `Texture pack "${ii}": model "${ui}" was not loaded because it ${Ui}. The default model is used instead.`
+    function qZ(ZZ, fZ, QZ) {
+      return `Texture pack "${ZZ}": model "${fZ}" was not loaded because it ${QZ}. The default model is used instead.`
     }
 
-    function zi(ii, ui, Ui) {
+    function zZ(ZZ, fZ, QZ) {
       let {
-        strictDraco: Wi = !1
+        strictDraco: GZ = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const mi = {};
-      for (const [li, Gi] of Object.entries(ui)) {
-        let ui;
-        if (Gi.startsWith("data:")) try {
-          const ii = new Uint8Array((0, Ri.n)(Gi));
-          if (ui = (0, ei.b)(ii), null === ui) {
+      const pZ = {};
+      for (const [yZ, rZ] of Object.entries(fZ)) {
+        let fZ;
+        if (rZ.startsWith("data:")) try {
+          const ZZ = new Uint8Array((0, sZ.p)(rZ));
+          if (fZ = (0, aZ.c)(ZZ), null === fZ) {
             const {
-              json: Ui,
-              bin: ei
-            } = (0, Ri.u)(ii);
-            ui = Pi(Ui, ei, Wi)
+              json: QZ,
+              bin: aZ
+            } = (0, sZ.u)(ZZ);
+            fZ = CZ(QZ, aZ, GZ)
           }
         } catch {
-          ui = "is not a binary glTF 2.0 file"
-        } else ui = "loads data from outside the file";
-        ui && (mi[li] = ui, Ui && console.warn(Qi(ii, li, ui)))
+          fZ = "is not a binary glTF 2.0 file"
+        } else fZ = "loads data from outside the file";
+        fZ && (pZ[yZ] = fZ, QZ && console.warn(qZ(ZZ, yZ, fZ)))
       }
-      return mi
+      return pZ
     }
 
-    function Yi(ii, ui) {
-      const Ui = Object.keys(ui);
-      if (0 === Ui.length) return null;
-      if (1 === Ui.length) return Qi(ii, Ui[0], ui[Ui[0]]);
-      const ei = Ui.map((ii => `"${ii}" ${ui[ii]}`)).join("; ");
-      return `Texture pack "${ii}": ${Ui.length} models were not loaded (${ei}). The default models are used instead.`
+    function hZ(ZZ, fZ) {
+      const QZ = Object.keys(fZ);
+      if (0 === QZ.length) return null;
+      if (1 === QZ.length) return qZ(ZZ, QZ[0], fZ[QZ[0]]);
+      const aZ = QZ.map((ZZ => `"${ZZ}" ${fZ[ZZ]}`)).join("; ");
+      return `Texture pack "${ZZ}": ${QZ.length} models were not loaded (${aZ}). The default models are used instead.`
     }
   },
-  66351: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      packAssets: () => Yi
+  67091: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      packAssets: () => hZ
     });
-    var ei = Ui(3057),
-      Ri = Ui(3045),
-      Wi = Ui(6506),
-      mi = Ui(39548),
-      li = Ui(6536),
-      Gi = Ui(6561);
+    var aZ = QZ(3085),
+      sZ = QZ(3064),
+      GZ = QZ(6606),
+      pZ = QZ(40076),
+      yZ = QZ(6646),
+      rZ = QZ(6675);
 
-    function Ii(ii, ui, Ui, ei) {
-      const Ri = `${(0,li.b)(ii,ui)}|sheets${Ui}`;
-      return ei === Gi.e ? Ri : `${Ri}|layers${ei}`
+    function NZ(ZZ, fZ, QZ, aZ) {
+      const sZ = `${(0,yZ.b)(ZZ,fZ)}|sheets${QZ}`;
+      return aZ === rZ.c ? sZ : `${sZ}|layers${aZ}`
     }
-    var vi = Ui(6566),
-      Si = Ui(6484),
-      Pi = Ui(6473),
-      Di = Ui(6541);
-    var Zi = Ui(55555);
-    const Xi = 256;
-    let Qi = null,
-      zi = null;
+    var gZ = QZ(6684),
+      IZ = QZ(6591),
+      CZ = QZ(6580),
+      KZ = QZ(6651);
+    var vZ = QZ(55961);
+    const uZ = 256;
+    let qZ = null,
+      zZ = null;
 
-    function Yi(ii) {
-      var ui;
-      let Ui = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Gi.e;
-      if ((null === (ui = Qi) || void 0 === ui ? void 0 : ui.pack) === ii.pack && Qi.maxLayerWidth === Ui) return Qi.assets;
-      const Yi = (0, Zi.d)(ii.pack, (0, Zi.h)(ii));
-      if (null === Yi || !(0, Ri.j)(Yi)) return Promise.resolve(null);
-      const si = async function(ii, ui, Ui) {
-        var Zi;
-        const Qi = null !== (Zi = ii.textureOverrides) && void 0 !== Zi ? Zi : {},
+    function hZ(ZZ) {
+      var fZ;
+      let QZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rZ.c;
+      if ((null === (fZ = qZ) || void 0 === fZ ? void 0 : fZ.pack) === ZZ.pack && qZ.maxLayerWidth === QZ) return qZ.assets;
+      const hZ = (0, vZ.e)(ZZ.pack, (0, vZ.h)(ZZ));
+      if (null === hZ || !(0, sZ.k)(hZ)) return Promise.resolve(null);
+      const nZ = async function(ZZ, fZ, QZ) {
+        var vZ;
+        const qZ = null !== (vZ = ZZ.textureOverrides) && void 0 !== vZ ? vZ : {},
           {
-            id: Yi,
-            version: si
-          } = ii.metaData,
-          Oi = ui && Yi !== ei.m.CUSTOM,
-          ti = {};
-        Oi && (zi = ti);
-        let Ti, qi, gi = Oi ? await async function(ii, ui, Ui, ei) {
-          const Ri = Ii(ii, ui, Ui, Gi.e),
-            Wi = Ii(ii, ui, Ui, ei),
-            mi = await (0, li.h)((ii => ii === Ri || ii === Wi));
-          return null !== mi && (ei === Gi.e || mi.blockAtlasWidth <= ei) ? mi : null
-        }(Yi, si, Xi, Ui): null;
-        if (null === gi) {
+            id: hZ,
+            version: nZ
+          } = ZZ.metaData,
+          JZ = fZ && hZ !== aZ.r.CUSTOM,
+          cZ = {};
+        JZ && (zZ = cZ);
+        let bZ, AZ, WZ = JZ ? await async function(ZZ, fZ, QZ, aZ) {
+          const sZ = NZ(ZZ, fZ, QZ, rZ.c),
+            GZ = NZ(ZZ, fZ, QZ, aZ),
+            pZ = await (0, yZ.h)((ZZ => ZZ === sZ || ZZ === GZ));
+          return null !== pZ && (aZ === rZ.c || pZ.blockAtlasWidth <= aZ) ? pZ : null
+        }(hZ, nZ, uZ, QZ): null;
+        if (null === WZ) {
           const {
-            blockMetadata: ii,
-            getDefaultTexture: ui,
-            textureNameToIndex: Wi
-          } = await (0, Ri.l)(), mi = (0, Si.d)(ii, ((ii, Ui) => ({
-            url: di(Qi, ui, ii, "block" === Ui ? Pi.h.BLOCK : Pi.h.ITEM)
-          }))), Gi = await
-          function(ii, ui, Ui, ei, Ri, Wi) {
-            return (0, Di.e)((mi => mi.WasmTextureWorker.generateRequired(ii, ui, Ui, ei, Ri, Wi)))
-          }(ii, Wi, mi, Yi === ei.c, Ui, Xi), vi = Gi.assets;
-          gi = {
-            ...vi,
+            blockMetadata: ZZ,
+            getDefaultTexture: fZ,
+            textureNameToIndex: GZ
+          } = await (0, sZ.q)(), pZ = (0, IZ.e)(ZZ, ((ZZ, QZ) => ({
+            url: oZ(qZ, fZ, ZZ, "block" === QZ ? CZ.e.BLOCK : CZ.e.ITEM)
+          }))), rZ = await
+          function(ZZ, fZ, QZ, aZ, sZ, GZ) {
+            return (0, KZ.c)((pZ => pZ.WasmTextureWorker.generateRequired(ZZ, fZ, QZ, aZ, sZ, GZ)))
+          }(ZZ, GZ, pZ, hZ === aZ.e, QZ, uZ), gZ = rZ.assets;
+          WZ = {
+            ...gZ,
             averageColors: {}
-          }, Ti = Gi.averageColors(), Oi && (qi = Ti.then((async ii => {
-            null !== ii && zi === ti && await
-            function(ii, ui, Ui, ei, Ri) {
-              return (0, li.j)(Ii(ii, ui, ei, Ri), Ui)
-            }(Yi, si, {
-              ...vi,
-              averageColors: ii
-            }, Xi, Gi.layerCap)
+          }, bZ = rZ.averageColors(), JZ && (AZ = bZ.then((async ZZ => {
+            null !== ZZ && zZ === cZ && await
+            function(ZZ, fZ, QZ, aZ, sZ) {
+              return (0, yZ.o)(NZ(ZZ, fZ, aZ, sZ), QZ)
+            }(hZ, nZ, {
+              ...gZ,
+              averageColors: ZZ
+            }, uZ, rZ.layerCap)
           })))
         }
-        return function(ii, ui) {
-          var Ui, ei;
-          let Ri = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((Gi = ii.averageColors, 0 === Object.keys(null !== Gi && void 0 !== Gi ? Gi : {}).length ? null : ii.averageColors)),
-            li = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var Gi;
-          const Ii = null !== (Ui = ui.textureOverrides) && void 0 !== Ui ? Ui : {},
-            Si = null !== (ei = ui.modelOverrides) && void 0 !== ei ? ei : {},
-            Pi = 0 === Object.keys(Si).length ? {} : (0, mi.refusedPackModels)((0, mi.packDisplayName)(ui.metaData), Si, !0, {
+        return function(ZZ, fZ) {
+          var QZ, aZ;
+          let sZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((rZ = ZZ.averageColors, 0 === Object.keys(null !== rZ && void 0 !== rZ ? rZ : {}).length ? null : ZZ.averageColors)),
+            yZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var rZ;
+          const NZ = null !== (QZ = fZ.textureOverrides) && void 0 !== QZ ? QZ : {},
+            IZ = null !== (aZ = fZ.modelOverrides) && void 0 !== aZ ? aZ : {},
+            CZ = 0 === Object.keys(IZ).length ? {} : (0, pZ.refusedPackModels)((0, pZ.packDisplayName)(fZ.metaData), IZ, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: Di,
-              rotatedBlockTextures: Zi
-            } = ii,
-            Xi = (0, Wi.e)((ii => void 0 === Pi[ii] && Si[ii] || null)),
-            Qi = ii => {
-              var ui, Ui;
-              return null !== (ui = null !== (Ui = Di[ii]) && void 0 !== Ui ? Ui : Zi[ii]) && void 0 !== ui ? ui : null
+              animatedBlockTextures: KZ,
+              rotatedBlockTextures: vZ
+            } = ZZ,
+            uZ = (0, GZ.e)((ZZ => void 0 === CZ[ZZ] && IZ[ZZ] || null)),
+            qZ = ZZ => {
+              var fZ, QZ;
+              return null !== (fZ = null !== (QZ = KZ[ZZ]) && void 0 !== QZ ? QZ : vZ[ZZ]) && void 0 !== fZ ? fZ : null
             };
           return {
             terrain: {
-              atlasSheets: ii.blockAtlasArr,
-              texture: Qi
+              atlasSheets: ZZ.blockAtlasArr,
+              texture: qZ
             },
-            sheetPixels: [...ii.blockAtlasPixels],
-            heldUntil: li,
-            sheetLayout: ii.imagesPerAtlas,
-            sheetWidth: ii.blockAtlasWidth,
-            armourAtlasUrl: ii.armourAtlas,
-            texture: ii => {
-              var ui, Ui;
-              return null !== (ui = null !== (Ui = Qi(ii)) && void 0 !== Ui ? Ui : (0, vi.c)(Ii, ii)) && void 0 !== ui ? ui : null
+            sheetPixels: [...ZZ.blockAtlasPixels],
+            heldUntil: yZ,
+            sheetLayout: ZZ.imagesPerAtlas,
+            sheetWidth: ZZ.blockAtlasWidth,
+            armourAtlasUrl: ZZ.armourAtlas,
+            texture: ZZ => {
+              var fZ, QZ;
+              return null !== (fZ = null !== (QZ = qZ(ZZ)) && void 0 !== QZ ? QZ : (0, gZ.d)(NZ, ZZ)) && void 0 !== fZ ? fZ : null
             },
-            model: Xi,
-            averageColours: Ri
+            model: uZ,
+            averageColours: sZ
           }
-        }(gi, ii, Ti, qi)
-      }(Yi, null === ii.gameSource, Ui), Oi = {
-        pack: ii.pack,
-        maxLayerWidth: Ui,
-        assets: si
+        }(WZ, ZZ, bZ, AZ)
+      }(hZ, null === ZZ.gameSource, QZ), JZ = {
+        pack: ZZ.pack,
+        maxLayerWidth: QZ,
+        assets: nZ
       };
-      return Qi = Oi, si.catch((() => {
-        Qi === Oi && (Qi = null)
-      })), si
+      return qZ = JZ, nZ.catch((() => {
+        qZ === JZ && (qZ = null)
+      })), nZ
     }
 
-    function di(ii, ui, ei, Ri) {
-      const Wi = (0, vi.b)(ii, ei);
-      if (Wi) return Wi;
+    function oZ(ZZ, fZ, aZ, sZ) {
+      const GZ = (0, gZ.c)(ZZ, aZ);
+      if (GZ) return GZ;
       try {
-        return ui(ei, Ri).url
+        return fZ(aZ, sZ).url
       } catch {
-        return Ui(6618)
+        return QZ(6729)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

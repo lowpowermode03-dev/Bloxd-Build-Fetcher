@@ -1,68 +1,68 @@
 export const id = 391;
 export const ids = [391];
 export const modules = {
-  55478: (ii, ui, Ui) => {
-    function ei(ii) {
-      return Math.floor(ii / 8)
+  55866: (ZZ, fZ, QZ) => {
+    function aZ(ZZ) {
+      return Math.floor(ZZ / 8)
     }
 
-    function Ri(ii) {
-      return 1 << ii % 8
+    function sZ(ZZ) {
+      return 1 << ZZ % 8
     }
-    Ui.d(ui, {
-      OptimizeIndices: () => mi
+    QZ.d(fZ, {
+      OptimizeIndices: () => pZ
     });
-    class Wi {
-      constructor(ii) {
-        this.size = ii, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+    class GZ {
+      constructor(ZZ) {
+        this.size = ZZ, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
       }
-      get(ii) {
-        if (ii >= this.size) throw new RangeError("Bit index out of range");
-        const ui = ei(ii),
-          Ui = Ri(ii);
-        return 0 !== (this._byteArray[ui] & Ui)
+      get(ZZ) {
+        if (ZZ >= this.size) throw new RangeError("Bit index out of range");
+        const fZ = aZ(ZZ),
+          QZ = sZ(ZZ);
+        return 0 !== (this._byteArray[fZ] & QZ)
       }
-      set(ii, ui) {
-        if (ii >= this.size) throw new RangeError("Bit index out of range");
-        const Ui = ei(ii),
-          Wi = Ri(ii);
-        ui ? this._byteArray[Ui] |= Wi : this._byteArray[Ui] &= ~Wi
+      set(ZZ, fZ) {
+        if (ZZ >= this.size) throw new RangeError("Bit index out of range");
+        const QZ = aZ(ZZ),
+          GZ = sZ(ZZ);
+        fZ ? this._byteArray[QZ] |= GZ : this._byteArray[QZ] &= ~GZ
       }
     }
 
-    function mi(ii) {
-      const ui = [],
-        Ui = ii.length / 3;
-      for (let Wi = 0; Wi < Ui; Wi++) ui.push([ii[3 * Wi], ii[3 * Wi + 1], ii[3 * Wi + 2]]);
-      const ei = new Map;
-      for (let Wi = 0; Wi < ui.length; Wi++) {
-        const ii = ui[Wi];
-        for (const ui of ii) {
-          let ii = ei.get(ui);
-          ii || ei.set(ui, ii = []), ii.push(Wi)
+    function pZ(ZZ) {
+      const fZ = [],
+        QZ = ZZ.length / 3;
+      for (let GZ = 0; GZ < QZ; GZ++) fZ.push([ZZ[3 * GZ], ZZ[3 * GZ + 1], ZZ[3 * GZ + 2]]);
+      const aZ = new Map;
+      for (let GZ = 0; GZ < fZ.length; GZ++) {
+        const ZZ = fZ[GZ];
+        for (const fZ of ZZ) {
+          let ZZ = aZ.get(fZ);
+          ZZ || aZ.set(fZ, ZZ = []), ZZ.push(GZ)
         }
       }
-      const Ri = new Wi(Ui),
-        mi = [],
-        li = ii => {
-          const Ui = [ii];
-          for (; Ui.length > 0;) {
-            const ii = Ui.pop();
-            if (!Ri.get(ii)) {
-              Ri.set(ii, !0), mi.push(ui[ii]);
-              for (const Wi of ui[ii]) {
-                const ii = ei.get(Wi);
-                if (!ii) return;
-                for (const ui of ii) Ri.get(ui) || Ui.push(ui)
+      const sZ = new GZ(QZ),
+        pZ = [],
+        yZ = ZZ => {
+          const QZ = [ZZ];
+          for (; QZ.length > 0;) {
+            const ZZ = QZ.pop();
+            if (!sZ.get(ZZ)) {
+              sZ.set(ZZ, !0), pZ.push(fZ[ZZ]);
+              for (const GZ of fZ[ZZ]) {
+                const ZZ = aZ.get(GZ);
+                if (!ZZ) return;
+                for (const fZ of ZZ) sZ.get(fZ) || QZ.push(fZ)
               }
             }
           }
         };
-      for (let Wi = 0; Wi < Ui; Wi++) Ri.get(Wi) || li(Wi);
-      let Gi = 0;
-      for (const Wi of mi) ii[Gi++] = Wi[0], ii[Gi++] = Wi[1], ii[Gi++] = Wi[2]
+      for (let GZ = 0; GZ < QZ; GZ++) sZ.get(GZ) || yZ(GZ);
+      let rZ = 0;
+      for (const GZ of pZ) ZZ[rZ++] = GZ[0], ZZ[rZ++] = GZ[1], ZZ[rZ++] = GZ[2]
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

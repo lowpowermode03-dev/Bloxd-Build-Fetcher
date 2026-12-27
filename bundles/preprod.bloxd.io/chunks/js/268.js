@@ -1,2971 +1,7686 @@
 export const id = 268;
 export const ids = [268];
 export const modules = {
-  38926: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      getLatestPublishedUpdateLog: () => Gi,
-      updateLogsData: () => li
+  42820: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => eZ
     });
-    var ei = Ui(2080),
-      Ri = Ui(535),
-      Wi = Ui(476);
-    const mi = "\xa0\xa0\xa0\xa0",
-      li = [{
-        date: new Date("2026-12-24T17:00:00Z"),
-        title: "New melee crits \u2694\ufe0f",
-        description: "Hit a player who has jumped, while you haven't, and every hit crits until they land!\n\n\ud83c\udfaf Melee head hits no longer crit\n\ud83e\udddf Melee hits on mobs don't crit, unless the game turns it on\n\ud83d\ude48 No jump crits in Hide and Seek",
-        showPopupOnLoad: !1
-      }, {
-        date: new Date("2026-12-23T14:00:00Z"),
-        title: "Featured Game: Killer Mystery \ud83d\udd0d",
-        description: "One of you is the killer. Can you work out who before it's too late?\n\n\ud83d\udd75\ufe0f Find the clues and catch the killer\n\ud83d\udd2a Or be the killer and don't get caught\n\u2b50 Now in Top Games on the home page",
-        image: "killer_mystery.jpg",
-        showIf: "customGamesAllowed",
-        onClickImage: {
-          type: "playGame",
-          game: "classic_playerSchematic|5o9zUlMHRTPjGY1IoRdPI"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Play now",
-          action: {
-            type: "playGame",
-            game: "classic_playerSchematic|5o9zUlMHRTPjGY1IoRdPI"
-          }
-        }
-      }, {
-        author: "Slushie",
-        date: new Date("2026-12-16T15:45:00Z"),
-        title: "SuperGem Gift Cards \ud83c\udf81",
-        description: "Give SuperGems to any Bloxd player with a gift card!\n\n\ud83c\udf81 Anyone can buy one at bloxd.io/gift-card, no account needed\n\u26a1 The code arrives in seconds\n\ud83d\udc8e Got a code? Redeem it from the Store",
-        image: "gift_cards.jpg",
-        onClickImage: {
-          type: "custom",
-          id: "giftCards"
-        },
-        callToAction: {
-          color: "gold",
-          label: "See gift cards",
-          action: {
-            type: "custom",
-            id: "giftCards"
-          }
-        },
-        showIf: "giftCardsOnSale"
-      }, {
-        author: ["januaryboy", "Oliver"],
-        date: new Date("2026-12-16T15:00:00Z"),
-        title: "Infection: new Mall map \ud83d\udecd\ufe0f",
-        description: "The zombies have reached the shopping centre! Follow the arrows through a festive mall, past 7 checkpoints, to Santa's sleigh on the roof.\n\n\ud83e\udddf Zombies now start locked in a glass cage right next to the humans\n\u23f3 Watch the countdown, then run before they're let out",
-        image: "infection_mall.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "infection"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Play now",
-          action: {
-            type: "playGame",
-            game: "infection"
-          }
-        }
-      }, {
-        author: ["Xander", "pegasys"],
-        date: new Date("2026-12-11T15:00:00Z"),
-        title: "Snowball Forts \u2744\ufe0f",
-        description: "Team Ice vs Team Snow! Freeze the other team with snowballs to push the line, build ice and snow walls and thaw your friends.\n\n\ud83c\udf81 Win 10 rounds before 4pm (UK time) on 26 December to earn the Christmas Trousers + Shoes\n\ud83c\udf84 They go with the Christmas Jumper from Secret Santa\n\nYour progress shows in the lobby, and the outfit is yours to keep once you've earned it.",
-        image: "snowball_forts_jolly_jim.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "snowballForts"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Play now",
-          action: {
-            type: "playGame",
-            game: "snowballForts"
-          }
-        },
-        mobileNotification: {
-          title: "Snowball Forts \u2744\ufe0f",
-          body: "Win 10 rounds of Snowball Forts to earn the Christmas Trousers + Shoes!"
-        }
-      }, {
-        author: ["AnxietreeDev", "Harry", "Oliver"],
-        date: new Date("2026-12-04T17:00:00Z"),
-        title: "\u27289 new characters in the Store!\u2728",
-        description: "Nine new characters have just landed in the Store!\n\n\ud83d\ude08 Infernal: a Mythic character with animated bat wings, glowing eyes and the Rising Embers aura\n\ud83e\udd95 Bubbles: a two-tone dino suit\n\u2744\ufe0f Yeti and C Snorkleson\n\u2b50 Edgar, Sable, Camilla, Ron and Robin",
-        image: "new_characters_december.jpg",
-        onClickImage: {
-          type: "openMenu",
-          menu: Wi.r.COSMETIC_SHOP
-        },
-        callToAction: {
-          color: "rainbow",
-          label: "Go to Store!",
-          action: {
-            type: "openMenu",
-            menu: Wi.r.COSMETIC_SHOP
-          }
-        }
-      }, {
-        author: ["Oliver", "Harry", "AnxietreeDev"],
-        date: new Date("2026-12-04T11:00:00Z"),
-        title: "Gifting leaderboard \ud83c\udf81",
-        popupUntil: new Date(ei.n),
-        image: "season_gifting_leaderboard_top10.jpg",
-        onClickImage: {
-          type: "custom",
-          id: "seasonGifting"
-        },
-        description: "Spend money or SuperGems on gifts for anyone this Christmas and climb the new gifting leaderboard!\n\n\ud83c\udf81 Unlock Holly at 2,000, the Nutcracker at 5,000 and the Spectral Reindeer at 10,000 SuperGems gifted\n\ud83c\udfc6 The top 10 gifters win the Gift Cape, and the top 3 the Gift Bot too, when the season ends\n\ud83d\udc51 The top gifter gets their own Ultra character, made just for them",
-        callToAction: {
-          color: "gold",
-          label: "View leaderboard",
-          action: {
-            type: "custom",
-            id: "seasonGifting"
-          }
-        }
-      }, {
-        author: "Slushie",
-        date: new Date("2026-12-02T15:00:00Z"),
-        title: "Achievements are here!\ud83c\udfc6",
-        description: "Earn achievements as you play games on Bloxd. Claim Block Pass XP for them depending on difficulty and display the cool icons on your profile! More achievements are coming soon, and there are secret achievements to unlock too. Can you get them all?",
-        image: "achievements.jpg"
-      }, {
-        author: ["pegasys", "AnxietreeDev", "Oliver"],
-        date: new Date("2026-12-02T14:00:00Z"),
-        title: "Win a Christmas Jumper \ud83c\udf84",
-        description: "Finish top 3 in 10 games of Secret Santa before 4pm (UK time) on 26 December to earn the Christmas Jumper!\n\n\ud83c\udf81 Find your giftee in the busy Christmas market and give them a present before your own Secret Santa finds you\n\ud83c\udfc6 Climb the event leaderboard on the Secret Santa page\n\nThe jumper is yours to keep once you've earned it.",
-        image: "christmas_jumper_event_top3.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "secretSanta"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Play now",
-          action: {
-            type: "playGame",
-            game: "secretSanta"
-          }
-        },
-        mobileNotification: {
-          title: "Win a Christmas Jumper \ud83c\udf84",
-          body: "Finish top 3 in 10 games of Secret Santa to earn the Christmas Jumper!"
-        }
-      }, {
-        author: ["Stan", "Oliver", "Harry", "Arthur", "AnxietreeDev", "Xander", "pegasys"],
-        date: new Date("2026-12-01T10:00:00Z"),
-        title: "HyperRank & Christmas\u2603\ufe0f",
-        popupUntil: new Date(ei.n),
-        description: "HyperRank unlocks more homes, protectors, plots, SMP Market listings and extra map vote power (+ many more perks!)\n\n\ud83c\udf84 Block Pass: Christmas - play any game to earn XP and unlock festive rewards. Build Jolly piece by piece on the free track, and with HyperRank unlock Chill Bill, Skis, the Aurora Borealis profile effect and a Reindeer pet!\n\n\ud83c\udf81 Secret Santa - a new limited-time game!",
-        image: "hyper_rank_christmas.jpg",
-        callToAction: {
-          color: "hyper",
-          label: "Get HyperRank",
-          action: {
-            type: "custom",
-            id: "superRankPitch"
-          }
-        }
-      }, {
-        author: ["ellie", "Harry"],
-        date: new Date("2026-11-27T16:00:00Z"),
-        title: "Greenville: The City Grows!",
-        description: "Greenville has been rebuilt from the ground up!\n\n\ud83d\uddfa\ufe0f Explore a completely new map with addresses and a minimap\n\u26cf\ufe0f Take jobs at the reworked Quarry, Farm, Lumber Mill, Market Street and Demolition Yard!\n\ud83d\ude97 Save up for your own car at Wheeler's Wheels\n\ud83d\udc40 Find new secrets and treasures, and meet lots of new characters!",
-        image: "greenville_v2.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "greenville"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Play now",
-          action: {
-            type: "playGame",
-            game: "greenville"
-          }
-        }
-      }, {
-        author: ["Oliver", "Harry"],
-        date: new Date("2026-11-17T16:00:00Z"),
-        title: "\u2728Characters are back in the Store!\u2728",
-        description: "Every character from the Y2K, Spring and Astro packs is back, and you can now buy each one on its own!\n\n\ud83d\udcbf Y2K: Alice, Roy, Ela and Tilly\n\ud83c\udf37 Spring: Hazel, Gnorman, Poppy and Daisy\n\ud83d\ude80 Astro: Zara, Nova, Rex and Vex\n\nAlready own one of these packs? Its characters are already yours.",
-        image: "CosmeticPacks.jpg",
-        onClickImage: {
-          type: "openMenu",
-          menu: Wi.r.COSMETIC_SHOP
-        },
-        callToAction: {
-          color: "rainbow",
-          label: "Go to Store!",
-          action: {
-            type: "openMenu",
-            menu: Wi.r.COSMETIC_SHOP
-          }
-        }
-      }, {
-        author: ["pegasys", "Harry"],
-        date: new Date("2026-11-12T14:00:00Z"),
-        title: "Build a Factory 2: Nuclear Expansion \u2622\ufe0f",
-        description: "Power your Core into the Atomic tiers and build a Nuclear Reactor!\n\n Keep it cool with Cryo from the Coolant Mixer, smash particles in the Collider, catch Isotope comets and suit up in Nova gear with a Jetpack. Then head down to the Wilds and test an Atomic Bomb!",
-        image: "build_a_factory_2_nuclear.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "buildAFactory2"
-        },
-        mobileNotification: {
-          title: "Build a Factory 2: Nuclear Expansion \u2622\ufe0f",
-          body: "Build a Nuclear Reactor, fly with a Jetpack and test an Atomic Bomb!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Go nuclear",
-          action: {
-            type: "playGame",
-            game: "buildAFactory2"
-          }
-        }
-      }, {
-        author: "Tom",
-        date: new Date("2026-11-11T10:00:00Z"),
-        title: "New Shader Packs Page! \ud83c\udfa8",
-        description: "Players using WebGPU can browse and share shaders!",
-        image: "shader_packs.jpg",
-        onClickImage: {
-          type: "navigate",
-          to: "/shader-packs"
-        },
-        callToAction: {
-          color: "blue",
-          label: "shaderPackListing:browse",
-          action: {
-            type: "navigate",
-            to: "/shader-packs"
-          }
-        }
-      }, {
-        author: ["pegasys", "AnxietreeDev"],
-        date: new Date("2026-11-04T12:00:00Z"),
-        title: "New Lucky Bedwars Map: Snowdrift! \u2744\ufe0f",
-        description: "Battle across frozen islands and icy towers in Snowdrift - play now in Lucky Bedwars!",
-        image: "lucky_bedwars_snowdrift.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "luckyBedwars"
-        },
-        mobileNotification: {
-          title: "New Lucky Bedwars Map: Snowdrift! \u2744\ufe0f",
-          body: "Play the new Lucky Bedwars map - Snowdrift!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "luckyBedwars"
-          }
-        }
-      }, {
-        author: "ellie",
-        date: Ri.f,
-        title: "Skyblock: Wild Infernos! \ud83d\udd25",
-        description: "A fire mage has vanished into the Wild Infernos, and Emberwatch Outpost needs your help!\n\n Climb the Tower of Doom, escape the Shuffling Crypt and earn the Magmaward, the only armour that survives the volcano. Finish Lorenzo's combat lessons in the Hub and he'll show you the way.",
-        image: "skyblock_wild_infernos.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "skyblock"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Brave the Infernos",
-          action: {
-            type: "playGame",
-            game: "skyblock"
-          }
-        }
-      }, {
-        author: ["pegasys", "Oliver", "Xander"],
-        date: new Date("2026-10-28T12:00:00Z"),
-        title: "New Game: Trick or Treat \ud83c\udf83",
-        description: "Race around a haunted town grabbing glowing jack o'lanterns!\n\n Knock on doors for treats, throw tricks at your rivals, hunt down the Great Pumpkin and run from the crones. Whoever holds the most treats at midnight wins!\n\n The event has ended. Everyone who won 3 games or collected 2,000 treats keeps the Halloween profile effect!",
-        image: "trick_or_treat.jpg",
-        mobileNotification: {
-          title: "New Game: Trick or Treat \ud83c\udf83",
-          body: "Race a haunted town for treats and earn the new Halloween profile effect!"
-        }
-      }, {
-        author: ["januaryboy", "Oliver"],
-        date: new Date("2026-10-27T12:00:00Z"),
-        title: "New Texture Pack: January 16x16 \ud83c\udfa8",
-        description: "A brand new 16x16 texture pack by januaryboy, giving every block, crop and model a fresh, crisp look!\n\n Pick it in Settings > Texture Pack.",
-        image: "january_16x16_texture_pack.jpg",
-        onClickImage: {
-          type: "openSettings",
-          category: "texturePack"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "openSettings",
-            category: "texturePack"
-          }
-        }
-      }, {
-        author: "pegasys",
-        date: new Date("2026-10-22T12:00:00Z"),
-        title: "New Game: Build a Factory 2 \ud83c\udfed",
-        description: "Your own floating island, your own factory!\n\n Mine ore in the Wilds below, automate it with machines and conveyor belts, and power up your Core to unlock new tech.",
-        image: "build_a_factory_2.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "buildAFactory2"
-        },
-        mobileNotification: {
-          title: "New Game: Build a Factory 2 \ud83c\udfed",
-          body: "Build machines on your own floating island and watch them work!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Start building",
-          action: {
-            type: "playGame",
-            game: "buildAFactory2"
-          }
-        }
-      }, {
-        date: new Date("2026-10-21T13:00:00Z"),
-        title: "Skyblock Official Trailer",
-        description: "We have released the official trailer for Bloxd Skyblock!",
-        youtubeVideoId: "A2LktM6_YFM",
-        callToAction: {
-          color: "blue",
-          label: "Watch on YouTube",
-          action: {
-            type: "openUrl",
-            url: "https://www.youtube.com/watch?v=A2LktM6_YFM"
-          }
-        }
-      }, {
-        author: ["Dirty Flea Sack", "ellie", "Harry"],
-        date: Ri.e,
-        title: "Skyblock: Cragrock Mines! \u26cf\ufe0f",
-        description: "A meteor has struck Cragrock Mines, and the dwarves need your help!\n\n Ride a cannon over a lava lake, drive a gold-mining drill and earn the trust of the wary Elder Crag. Finish Ruby's mining lessons in the Hub and she'll show you the way.",
-        image: "skyblock_cragrock_mines.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "skyblock"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Explore the mines",
-          action: {
-            type: "playGame",
-            game: "skyblock"
-          }
-        }
-      }, {
-        author: "Oliver",
-        date: new Date("2026-10-14T12:00:00Z"),
-        title: "Invite Your Friends! \ud83d\udce8",
-        description: "Invite a friend to your game or party from their profile, and they'll get a notification to join you.\n\n Missed one? Your invites wait in the Social menu until they expire.",
-        callToAction: {
-          color: "blue",
-          label: "Open Social",
-          action: {
-            type: "openMenu",
-            menu: Wi.r.SOCIAL
-          }
-        },
-        showPopupOnLoad: !1
-      }, {
-        author: ["JBL", "AnxietreeDev"],
-        date: new Date("2026-10-13T13:45:00Z"),
-        title: "New Horror Hotel Rooms!",
-        description: "Just when you thought you'd completed it...\n Decide if you want to find out the meaning of life!",
-        image: "horror_hotel_more_rooms.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "horrorHotel"
-        },
-        mobileNotification: {
-          title: "New Horror Hotel Rooms!",
-          body: "Just when you thought you'd completed it...\n Decide if you want to find out the meaning of life!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "horrorHotel"
-          }
-        }
-      }, {
-        author: "pegasys",
-        date: new Date("2026-10-09T12:00:00Z"),
-        title: "Lucky Bedwars: New Armour & Weapons! \u2694\ufe0f",
-        description: "Open Super Armour and Super Weapon lucky blocks to loot powerful new gear sets, each with its own special ability:\n \u2022 Spectral Armour - stand still to turn invisible.\n \u2022 Astral Armour - jump higher.\n \u2022 Magmasteel Weapons - set the ground under your enemies on fire.\n \u2022 Sanguine Weapons - heal as you hit.\n\n Plus more to discover - wear more armour pieces for a stronger effect!",
-        image: "lucky_bedwars_gear_sets.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "luckyBedwars"
-        },
-        mobileNotification: {
-          title: "Lucky Bedwars: New Armour & Weapons! \u2694\ufe0f",
-          body: "Loot new armour and weapon sets with special abilities - turn invisible, set enemies on fire and more!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Play now!",
-          action: {
-            type: "playGame",
-            game: "luckyBedwars"
-          }
-        }
-      }, {
-        author: ["Dirty Flea Sack", "ellie", "Harry", "AnxietreeDev"],
-        date: new Date("2026-10-07T08:00:00Z"),
-        title: "New Game: Skyblock!",
-        description: "Your Skyblock adventure begins! Complete quests, explore new islands and conquer dungeons in our new questing RPG!",
-        image: "skyblock_thumbnail_large.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "skyblock"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Start your adventure",
-          action: {
-            type: "playGame",
-            game: "skyblock"
-          }
-        }
-      }, {
-        author: "AnxietreeDev",
-        date: new Date("2026-10-02T12:00:00Z"),
-        title: "New Lucky Bedwars Map: Turtles! \ud83d\udc22",
-        description: "Turtles have come to the table to serve up chaos - play now in Lucky Bedwars!",
-        image: "lucky_bedwars_turtles.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "luckyBedwars"
-        },
-        mobileNotification: {
-          title: "New Lucky Bedwars Map: Turtles! \ud83d\udc22",
-          body: "Play the new Lucky Bedwars map - Turtles!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "luckyBedwars"
-          }
-        }
-      }, {
-        author: "pegasys",
-        date: new Date("2026-09-30T12:00:00Z"),
-        title: "New Game: Lucky Bedwars \ud83c\udf40",
-        description: "Open lucky blocks, upgrade your gear and break enemy beds.\nLast team standing wins!",
-        image: "lucky_bedwars.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "luckyBedwars"
-        },
-        mobileNotification: {
-          title: "New Game: Lucky Bedwars \ud83c\udf40",
-          body: "Open lucky blocks, upgrade your gear and break enemy beds. Last team standing wins!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "luckyBedwars"
-          }
-        }
-      }, {
-        author: "Slushie",
-        date: new Date("2026-09-29T12:00:00Z"),
-        title: "Stairs!!!",
-        description: "At long last, stairs are finally here!\nThey have collision, just like stairs should do!\nDid you know, slabs also have half-block collision?\nUse them in your builds!",
-        image: "stairs.jpg"
-      }, {
-        author: ["JBL", "AnxietreeDev"],
-        date: new Date("2026-09-24T16:00:00Z"),
-        title: "New Game: Horror Hotel",
-        description: "An infinite series of rooms?\n Check out the new game, but beware... you might not be the only one checking in at the Horror Hotel",
-        image: "horror_hotel.jpg",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "horrorHotel"
-          }
-        }
-      }, {
-        date: new Date("2026-09-23T12:00:00Z"),
-        title: "Parkour Place!",
-        description: "Discover a hand-picked collection of parkour games in Parkour Place!",
-        image: "parkour_place.jpg",
-        onClickImage: {
-          type: "navigate",
-          to: "/place/parkourPlace"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Go to Parkour Place",
-          action: {
-            type: "navigate",
-            to: "/place/parkourPlace"
-          }
-        }
-      }, {
-        date: new Date("2026-09-22T12:00:00Z"),
-        title: "Oasis Biome",
-        image: "oasis_biome.jpg",
-        author: "Slushie",
-        description: "Discover a new oasis biome in Sandbox, with big palm trees, and lakes surrounded by lush grass!\n \u2022 Hop across lily pads that you can stand on!\n \u2022 Tame and saddle a camel, then bring a friend along for the ride! Two people can ride on a camel.\n \u2022 Build your camel friendship to unlock Dates, and the new camel painting.\n \u2022 Craft Date Pudding from Dates for a Healing Pulse that heals you and everyone nearby.\n \u2022 Go fishing! Craft a rod and cast into the water, and try out different rods for better or faster catches.\n \u2022 Fish in oasis waters for exclusive catches. Most fish are edible and heal you or give you status effects!",
-        callToAction: {
-          color: "blue",
-          label: "Explore Survival",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2026-09-18T12:00:00Z"),
-        title: "New Bedwars Map: Pine! \ud83c\udf32",
-        description: "Play now in Solos and Duos",
-        image: "bedwars_pine.jpg",
-        author: "Harry",
-        mobileNotification: {
-          title: "New Bedwars Map: Pine! \ud83c\udf32",
-          body: "Play the new Bedwars map - Pine!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_duo"
-          }
-        }
-      }, {
-        date: new Date("2026-09-10T12:00:00Z"),
-        title: "New Bedwars Map: Blossom! \ud83c\udf38",
-        description: "Redesigned, revamped and rebalanced! Back from its brief spotlight as a permanent addition - play now in Squads and Trios!",
-        image: "bedwars_blossom.jpg",
-        author: "AnxietreeDev",
-        mobileNotification: {
-          title: "New Bedwars Map: Blossom! \ud83c\udf38",
-          body: "Redesigned, revamped and rebalanced - play the new Bedwars map, Blossom!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2026-09-09T12:00:00Z"),
-        title: "Featured Game: The Dark!",
-        description: "We are featuring The Dark as a really cool custom game we like! Play it to see what all the hype is about!",
-        image: "the_dark.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Play now!",
-          action: {
-            type: "playGame",
-            game: "classic_playerSchematic|BJF_uwRKR8FMGAS5xRGy6"
-          }
-        }
-      }, {
-        date: new Date("2026-09-04T12:00:00Z"),
-        title: "Bedwars Arena Collapse! \ud83d\udd25",
-        description: "No more late game stalling - towards the end of the match the arena will now start collapsing from the edges inwards until only the void is left.\n \u2022 Beds, generators and shops caught by the collapse are destroyed\n \u2022 Watch the countdown and stay inside the glowing edge!",
-        image: "bedwars_arena_collapse.jpg",
-        author: "pegasys",
-        mobileNotification: {
-          title: "Bedwars Arena Collapse! \ud83d\udd25",
-          body: "Late game, the arena now collapses from the edges - no more stalling!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Play now!",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2026-08-27T12:00:00Z"),
-        title: "New Bedwars Map: Enchanted! \u2728",
-        description: "Play now in Squads and Trios",
-        image: "bedwars_enchanted.jpg",
-        author: "Harry",
-        mobileNotification: {
-          title: "New Bedwars Map: Enchanted! \u2728",
-          body: "Play the new Bedwars map - Enchanted!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2026-08-21T12:00:00Z"),
-        title: "Bedwars Mutations! \ud83e\uddec",
-        description: "Four new Bedwars mutations, picked on the map vote:\n \u2022 Treasure Guardians - Guardians protect the Diamond and Moonstone generators.\n \u2022 Weapon Roulette - every respawn rolls you a new random weapon.\n \u2022 Specialists - your chosen role grants real perks.\n \u2022 Miner\u2019s Delight - Ores respawn twice as fast, and have a 50% chance of dropping double.\n\n Vote for one and see how differently the match plays.",
-        image: "bedwars_mutations.jpg",
-        author: "pegasys",
-        mobileNotification: {
-          title: "Bedwars Mutations! \ud83e\uddec",
-          body: "Four new mutations - Guardians, random weapons, role perks and faster ores!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Play now!",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2026-08-14T12:00:00Z"),
-        title: "Miner's Delight! \u26cf\ufe0f \n Bedwars",
-        description: "A new Bedwars mutation!\n\n Ores respawn twice as fast, and have a 50% chance of dropping double.\n\n Look for it on the map vote.",
-        image: "bedwars_miners_delight.png",
-        author: "pegasys",
-        callToAction: {
-          color: "blue",
-          label: "Play now!",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2026-08-11T12:00:00Z"),
-        title: "Bloxd Mobile Trailer",
-        description: "We have released the mobile trailer for Bloxd!",
-        youtubeVideoId: "icITize2H3g",
-        callToAction: {
-          color: "blue",
-          label: "Watch on YouTube",
-          action: {
-            type: "openUrl",
-            url: "https://www.youtube.com/shorts/icITize2H3g"
-          }
-        }
-      }, {
-        date: new Date("2026-07-28T12:00:00Z"),
-        title: "Bloxd Official Trailer",
-        description: "We have released the official trailer for Bloxd!",
-        youtubeVideoId: "2N4m-PXYZqM",
-        callToAction: {
-          color: "blue",
-          label: "Watch on YouTube",
-          action: {
-            type: "openUrl",
-            url: "https://www.youtube.com/watch?v=2N4m-PXYZqM"
-          }
-        }
-      }, {
-        date: new Date("2026-07-21T13:00:00Z"),
-        title: "Frontline - Missile Silo! \ud83d\ude80",
-        image: "missile_silo_map.jpg",
-        description: "The front has a second battlefield - a hidden mountain missile facility!\n \u2022 Maps now rotate every round: Shipment and Missile Silo back to back\n \u2022 Play with your friends in parties or solo\n \u2022 Earn brand new kits, like the Demon Ripper and Warden",
-        author: ["Harry", "ellie"],
-        mobileNotification: {
-          title: "The new Missile Silo map for Frontline is here!",
-          body: "Fight it out on a brand new map!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Storm the frontline!",
-          action: {
-            type: "playGame",
-            game: "frontline"
-          }
-        }
-      }, {
-        date: new Date("2026-07-20T13:00:00Z"),
-        title: "Slimes and Night are in Survival! \ud83c\udf19",
-        image: "day_night_slime.jpg",
-        description: "Will tamed slimes help you survive the night?\n \u2022 Day & Night is now enabled by default in survival\n \u2022 New rare slime mobs with bright slime trails\n \u2022 New mob settings for custom game devs",
-        author: ["Harry", "Tom"],
-        mobileNotification: {
-          title: "Slimes and Day & Night in Survival!",
-          body: "Survival is bigger than ever!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2026-07-15T09:00:00Z"),
-        title: "Containment Breach - New Anomalies! \ud83e\uddea",
-        image: "containmentBreachBroodfather.jpg",
-        description: 'Two new anomalies just breached containment:\n \u2022 ANOM-0808 "Broodfather" \ud83e\udddf - spawns zombies faster than you can kill them, and the corpses explode. Don\'t stand near the bodies!\n \u2022 ANOM-1033 "Deadlock" \ud83d\udca3 - the room is rigged before the fight even starts. Keep moving or she\'ll find you\n\nAlso in this update:\n \u2022 Loadouts fully reworked - guns, throwables, armour and perks (old kits refunded!)\n \u2022 Bosses now drop parts you can spend on weapon upgrades \ud83d\udd29',
-        author: "ellie",
-        mobileNotification: {
-          title: "Containment Breach update \ud83e\uddea",
-          body: "Face the Broodfather & Deadlock, and build your perfect loadout!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Fight the new anomalies!",
-          action: {
-            type: "playGame",
-            game: "containmentBreach"
-          }
-        }
-      }, {
-        date: new Date("2026-07-08T09:00:00Z"),
-        title: "Bedwars ranked 1v1 and new 4v4 map",
-        image: "4v4_interchange.jpg",
-        description: "New ranked Bedwars mode for 1v1! \u2694\ufe0f\nSmaller map and faster pace, no teammates to blame now.\n\nAnd try out the new 4v4 map, Interchange! \ud83d\ude97\n\nAlso includes quality of life changes:\n \u2022 Win streak system\n \u2022 MVP system\n \u2022 Fireworks and confetti for winners",
-        author: ["Harry", "jasninus", "pixelbaker"],
-        mobileNotification: {
-          title: "Play 1v1 Bedwars now!",
-          body: "Also try out new 4v4 Map: Interchange! \u2694\ufe0f"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Play 1v1 now!",
-          action: {
-            type: "playGame",
-            game: "bedwars_1v1"
-          }
-        }
-      }, {
-        date: new Date("2026-07-06T09:00:00Z"),
-        title: "Frontline \u2694\ufe0f vs Containment Breach \ud83e\uddea",
-        image: "FrontlineVContainmentBreach.png",
-        description: "Two new games are here, with two completely different fights. Which one's your favorite?\nFrontline \u2694\ufe0f :\n \u2022 Classic all-out warfare on a massive scale\n \u2022 Grab a vehicle, capture points for your team, and earn new powerful kits!\nContainment Breach \ud83e\uddea :\n\u2022 An abandoned lab houses an unknown powerful anomaly\n\u2022 Grab a kit with your squad, brave the infested hallways, and contain the beast at its heart!",
-        author: ["ellie", "Harry"],
-        mobileNotification: {
-          title: "Two new squad shooters \u2694\ufe0f\ud83e\uddea",
-          body: "Frontline 12v12 war or co-op Containment Breach - pick your fight!"
-        }
-      }, {
-        date: new Date("2026-07-01T09:00:00Z"),
-        title: "New Pirates map \ud83c\udff4\u200d\u2620\ufe0f",
-        description: "Play the new Pirates map - Dynasty Docks!",
-        image: "dynasty_docks.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Play Pirates!",
-          action: {
-            type: "playGame",
-            game: "pirates"
-          }
-        },
-        mobileNotification: {
-          title: "New Pirates map \ud83c\udff4\u200d\u2620\ufe0f",
-          body: "Play the new Pirates map - Dynasty Docks!"
-        }
-      }, {
-        date: new Date("2026-06-23T12:00:00Z"),
-        title: "\ud83d\udfe8Backrooms Update!\ud83d\udfe8",
-        description: "Backrooms just got deadlier - escaping isn't always as simple as finding the blue room.\n\u2022 Meet the Crone: a new hostile mob that charges at you and hits hard \ud83d\udc80\n\u2022 Floor exits can now be locked - search the level for keys before you can escape \ud83d\udd11\n\u2022 Find the keys, unlock the exit, and don't get caught on the way out!",
-        image: "backrooms_crone_keys.png",
-        author: "pegasys",
-        callToAction: {
-          color: "blue",
-          label: "Play Backrooms!",
-          action: {
-            type: "playGame",
-            game: "backrooms"
-          }
-        },
-        mobileNotification: {
-          title: "\ud83d\udfe8New Mob in the Backrooms!\ud83d\udfe8",
-          body: "the Crone now walks the endless halls, and some exits now have keys! \ud83d\udc80\ud83d\udd11"
-        }
-      }, {
-        date: new Date("2026-06-23T11:00:00Z"),
-        title: "One Block new skill and rotating trader!",
-        description: "Try out the Farming skill in One Block! \ud83c\udf3e\nWhile farming, you now sometimes get gold crops \ud83e\ude99\nActivate the skill to grow and harvest everything around you \ud83e\uddd1\u200d\ud83c\udf3e\nOther skills have also been reworked slightly.\n\nGo visit Wren the Travelling Trader in the hub.\nTheir stock rotates daily with rare items \ud83d\udd04\ufe0f\nThey will also buy one type of item every day.",
-        image: "one_block_skills_rework.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "oneBlock"
-          }
-        }
-      }, {
-        date: new Date("2026-06-22T13:00:00Z"),
-        title: "New Lighting Items! \ud83d\udd26",
-        description: "\n\u2022 Added Mining Helmet and Flashlight\n\u2022 Added Wood Clock and Gold Clock to Day & Night\n\u2022 Added an alternate (easier) torch recipe\n\u2022 Rare Draugr Warper mob spawns at night\n\u2022 Lots of lighting and material fixes\n\u2022 More Day & Night and lighting configuration for worlds and custom games \ud83d\udd27",
-        image: "flashlight_mining_helmet.jpg",
-        author: ["Harry", "Tom"],
-        callToAction: {
-          color: "blue",
-          label: "Try now in Day & Night!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalDayNight"
-          }
-        }
-      }, {
-        date: new Date("2026-06-22T12:00:00Z"),
-        title: "\u2694\ufe0f New Weapons in PvP Civilisation! \u2694\ufe0f",
-        description: "Pick your loadout at the Weaponmaster in the safe zone!\n\u2022 Sword: Balanced reach and speed - the all-rounder\n\u2022 Axe: Slow swing, heavy hits\n\u2022 Spear: Long reach plus a dash - difficult to master but rewarding\n\u2022 Dagger: Fast combos and backstabs, but short reach",
-        image: "pvp_civ_weapons.png",
-        author: "pegasys",
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "pvpCiv"
-          }
-        }
-      }, {
-        date: new Date("2026-06-12T14:00:00Z"),
-        title: "Go to the moon! \ud83d\ude80\ud83c\udf15",
-        description: "You can now go to the moon in Build a Factory \ud83c\udfed\nFind the new Lunite ore on the moon and use it to build Tier 2 machines \u26cf\ufe0f\nTier 2 machines work faster and can produce duplicate items \u26a1",
-        image: "survival_factory_update_5.jpg",
-        author: ["jasninus", "Harry", "Dirty Flea Sack"],
-        callToAction: {
-          color: "blue",
-          label: "Lift off now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalFactoryPersistent"
-          }
-        },
-        mobileNotification: {
-          title: "Go to the moon! \ud83d\ude80\ud83c\udf15",
-          body: "You can now go to the moon in Build a Factory \ud83c\udfed"
-        }
-      }, {
-        date: new Date("2026-06-11T14:00:00Z"),
-        title: "Chunklock Protectors!\ud83d\udd10",
-        description: "Chunklock now has Protectors! Place a Protector block to protect your chunk from attackers\ud83d\udee1\ufe0f\nBut you need to fuel your Protectors to keep them protected from attackers\ud83d\udd25\nAttackers can raid your Protectors if they are willing to double your fuel!\ud83d\udcb0",
-        image: "chunklock_thumbnail.jpg",
-        author: ["pixelbaker", "jasninus"]
-      }, {
-        date: new Date("2026-06-10T13:00:00Z"),
-        title: "Chunklock is here!\ud83d\udd13",
-        description: "In Chunklock, you have to unlock every chunk first!\nMine, gather, and pay to crack open each chunk and claim the next.",
-        image: "chunklock_thumbnail.jpg",
-        author: ["pixelbaker", "jasninus"],
-        mobileNotification: {
-          title: "New Game: Chunklock \ud83d\udd13",
-          body: "In Chunklock, you have to unlock every chunk first! Mine, gather, and pay to crack open each chunk and claim the next."
-        }
-      }, {
-        date: new Date("2026-06-10T12:00:00Z"),
-        title: "\ud83d\udfe8Backrooms Update!\ud83d\udfe8",
-        description: "Three new floors with unique themes and layouts have been added to Backrooms!\n\u2022 The Poolrooms \ud83c\udfca\n\u2022 Hotel \ud83c\udfe8\n\u2022 Offices \ud83c\udfe2\nPlus some map generation improvements and bug fixes too",
-        image: "backrooms_new_floors.png",
-        author: "pegasys",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "backrooms"
-          }
-        }
-      }, {
-        date: new Date("2026-06-08T12:00:00Z"),
-        title: "Backrooms VS PvP Civilisation!",
-        description: "Two new limited time game modes are here for you to try:\n\n\ud83d\udfe8\ud83d\udfe8Backrooms\ud83d\udfe8\ud83d\udfe8:\n \u2022 Navigate endless yellow halls with your squad and find the blue room to escape \ud83d\udfe6\n \u2022 Watch out for the Stalker - stay quiet, loot chests, and don't get caught.\n\n\u2694\ufe0f\u2694\ufe0fPvP Civilisation\u2694\ufe0f\u2694\ufe0f:\n \u2022 Climb the tier ladder from Scrub to Pro by taking down other players \u2694\ufe0f\n \u2022 Mine ores, craft better gear, and challenge the PVP God when you reach the top \ud83d\udc51",
-        image: "backrooms_vs_pvp_civ.jpg",
-        author: ["pegasys", "Harry"]
-      }, {
-        date: new Date("2026-06-05T11:00:00Z"),
-        title: "Build a Factory classic mode cheaper recipes!",
-        description: "Made all factory recipes in the Build a Factory classic mode considerably cheaper \ud83d\udd27\ud83d\udcb8\nGo try it out if you want to build a factory even faster! \u26a1\ud83c\udfed",
-        image: "survival_factory_update_4.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Automate now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalFactory"
-          }
-        }
-      }, {
-        date: new Date("2026-06-05T10:59:00Z"),
-        title: "The Bloxd SMP - Season 2!",
-        description: "The Bloxd SMP has been updated with a new season!\n\u2022 Earn lottery tickets to redeem for rare uncraftable items\n\u2022 Sell enchanted items at the marketplace\n\u2022 Economy and worlds have been reset",
-        image: "bloxd_smp2_update.jpg",
-        author: ["Stan"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_smp2"
-          }
-        }
-      }, {
-        date: new Date("2026-06-04T12:00:00Z"),
-        title: "Eat to Grow vs Break Lucky Blocks for Aura !",
-        description: "Two brand new games just dropped - go check them out!\n\nEat to Grow:\n Eat the map and grow to crazy sizes! \ud83c\udfd9\ufe0f\n Can you become the biggest in the lobby?\n\nBreak Lucky Blocks for Aura:\nMine lucky blocks, roll auras, and increase your luck! \u2728\nCan you have the most aura of all your friends?",
-        image: "aura-vs-eat.jpg",
-        author: ["ellie"]
-      }, {
-        date: new Date("2026-06-03T13:00:00Z"),
-        title: "Day & Night Update! \ud83c\udf1e",
-        description: "Sleeping, sun damage, stats, and more!\n\u2022 You can skip the night when players are sleeping\n\u2022 Hostile mobs take damage from sunlight\n\u2022 Number of days survived is now tracked\n\u2022 Better sunset and difficulty balancing",
-        image: "day_night_sunlight.jpg",
-        author: ["Tom"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalDayNight"
-          }
-        }
-      }, {
-        date: new Date("2026-06-03T12:00:00Z"),
-        title: "Build a Factory Auto Harvester!",
-        description: "\u2022 The Auto Harvester will automatically harvest and replant crops around it \ud83c\udf3e\n\u2022 Did some FPS and server optimizations yesterday and today \ud83d\ude80\n\u2022 Also allowed special pipes to connect directly to other special pipes \ud83d\udd17\n\u2022 And got some cool new textures and item thumbnails to replace Solar Panel and Wire \ud83c\udfa8",
-        image: "survival_factory_update_3.jpg",
-        author: ["jasninus", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Play now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalFactoryPersistent"
-          }
-        }
-      }, {
-        date: new Date("2026-05-29T12:00:00Z"),
-        title: "Build a Factory persistent mode!",
-        description: "Tired of the world getting reset every 6 hours?\nYou can now build for as long as you'd like in the persistent mode! \ud83c\udfed\nLimitations on how many machines you can build per chunk do exist though.\nAlso added Merger Pipes",
-        image: "survival_factory_persistent.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalFactoryPersistent"
-          }
-        }
-      }, {
-        date: new Date("2026-05-28T12:00:00Z"),
-        title: "Solar panels and new pipes!",
-        description: "Try out the new blocks in Build a Factory! \ud83c\udfed\n\u2022 Connect an Auto Miner to a Solar Panel using Wire to power it for free! \u2600\ufe0f\n\u2022 Use Splitter Pipes to split items into multiple outputs! \u2b05\ufe0f\u27a1\ufe0f\n\u2022 Use Filter Pipes to control where specific items go and sort them! \ud83c\udfaf",
-        image: "survival_factory_update_1.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalFactory"
-          }
-        }
-      }, {
-        date: new Date("2026-05-26T13:00:00Z"),
-        title: "Day & Night Survival! \ud83c\udf19",
-        description: "Fight for survival with a day-night cycle. Make the most of the day by getting geared and storing your loot somewhere safe. Use torches to protect your base from the monsters that thrive at night!",
-        image: "day_night_survival.jpg",
-        author: ["Tom"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalDayNight"
-          }
-        }
-      }, {
-        date: new Date("2026-05-26T12:00:00Z"),
-        title: "Try out Build a Factory!",
-        description: "Automate mining and crafting in this new survival mode \ud83c\udfed\nBuild a rocket to win \ud83d\ude80 Who can do it the fastest? \ud83c\udfc6\n\nUse the new blocks: Auto Miner, Auto Crafter and Pipes!",
-        image: "survival_factory.jpg",
-        author: ["jasninus", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Automate now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalFactory"
-          }
-        }
-      }, {
-        date: new Date("2026-05-22T13:53:00Z"),
-        title: "\u2747\ufe0f New Cave Blocks! \u2747\ufe0f",
-        description: "New blocks can be found in caves! While lighting would normally make caves dark, these new light sources will glow, helping you discover underground treasures. \ud83c\udf44",
-        image: "cave_decorations.jpg",
-        author: ["Harry", "Tom"]
-      }, {
-        date: new Date("2026-05-20T12:50:00Z"),
-        title: "\ud83c\udfdc\ufe0f Core Defenders Desert Map! \ud83c\udfdc\ufe0f",
-        description: "Core Defenders gets a brand new map and a huge gear expansion!\n\n\ud83c\udfdc\ufe0f Explore the treacherous Desert Map with new terrain and bosses!\n\u2694\ufe0f Unleash devastating damage with all-new swords, bow, and arrow upgrades!\n\u2728 Upgrade your armour to Enchanted and Mythic tiers to withstand the toughest beasts!",
-        image: "core-defenders-desert.jpg",
-        author: ["Harry", "ellie"],
-        callToAction: {
-          color: "blue",
-          label: "Fight in the Sand!",
-          action: {
-            type: "playGame",
-            game: "coreDefenders"
-          }
-        }
-      }, {
-        date: new Date("2026-05-19T13:00:00Z"),
-        title: "\ud83d\udc1d33% off the Bee Pack for World Bee Day!\ud83d\udc1d",
-        description: "To celebrate World Bee Day, the Bee Pack is 33% off until end of day on May 20th!\n\nBees pollinate the food we eat and sustain the ecosystems we depend on, let's celebrate them this World Bee Day!",
-        image: "beePackSale.jpg",
-        author: "Oliver",
-        callToAction: {
-          color: "rainbow",
-          label: "Go to Shop!",
-          action: {
-            type: "openMenu",
-            menu: Wi.r.COSMETIC_SHOP
-          }
-        }
-      }, {
-        date: new Date("2026-05-14T13:00:00Z"),
-        title: "\u2728New Cosmetic Packs!\u2728",
-        description: "The Cosmetic Shop has been refreshed, check out our 3 brand new packs!\n\n\ud83c\udfa9 High Society: Suit up with top hats, monocles and aristocratic flair.\n\ud83d\udc1d Bee: Buzz around as a bee, with a bee keeper and a gardener.\n\u269c\ufe0f Medieval: Knight, king, queen and jester in our premium royal pack.",
-        image: "cosmetics2.jpg",
-        author: ["Harry", "Oliver"],
-        callToAction: {
-          color: "rainbow",
-          label: "Go to Shop!",
-          action: {
-            type: "openMenu",
-            menu: Wi.r.COSMETIC_SHOP
-          }
-        }
-      }, {
-        date: new Date("2026-05-13T14:30:00Z"),
-        title: "Core Defenders - Brave the Night",
-        description: "How far can you get in Core Defenders?!\nBrave infinite waves, giant boss mobs, and wild beasts.\nUpgrade your core for more health, buffs, and to unlock new tower slots!\nTry out the new bomb turrets, which target the highest-health enemies in their range.",
-        image: "core-defenders-brave-the-night.jpg",
-        author: ["ellie"],
-        callToAction: {
-          color: "blue",
-          label: "Brave the Night!",
-          action: {
-            type: "playGame",
-            game: "coreDefenders"
-          }
-        }
-      }, {
-        date: new Date("2026-05-13T12:00:00Z"),
-        title: "\ud83d\udd2b\ud83d\udc08 Pets pack heat in Survival with Guns!",
-        description: "Tame a mob and they'll fight by your side, armed with their own gun.\n\n Each pet type can have a range of different guns so try and get the strongest! \ud83d\udcaa",
-        image: "pets_with_guns.png",
-        author: ["pegasys"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalGuns"
-          }
-        }
-      }, {
-        date: new Date("2026-05-12T13:00:00Z"),
-        title: "Emotes are here! \ud83d\udc4b",
-        description: "Hold Z, middle mouse click, or press the Emote button to open the emote wheel.\n\nWave at a friend, cheer on a teammate, or sit down and admire your build!",
-        image: "emotes.jpg",
-        author: ["Oliver", "Harry"]
-      }, {
-        date: new Date("2026-05-11T12:00:00Z"),
-        title: "New game: Survival with Guns!",
-        description: "A brand new twist on Survival has arrived! \ud83d\udd2b\n\u2022 Craft a variety of guns from materials like wood, stone, iron, gold, diamond and moonstone\n\u2022 Watch out for armed mobs. Zombies, Skeletons, Golems and even Draugr Knights now pack heat!\n\u2022 All your favourite Survival features are still here - mining, building, taming and more... Except this time there's guns \ud83d\ude0e",
-        image: "survival_guns.jpg",
-        author: ["pegasys"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalGuns"
-          }
-        }
-      }, {
-        date: new Date("2026-05-08T13:00:00Z"),
-        title: "Sky Islands perks and diamond bounty",
-        description: "Sky Islands now has perks, buy them from the perks NPC in the lobby!\nThere are also added diamond bounties on the diamond spawner island \ud83d\udc8e\nThe diamond spawner on the spiky ice island will now spawn more diamonds, but staying too long puts a marker on you! \ud83c\udfaf\nAlso added lifetime stats for tracking total wins and top 3 finishes \ud83c\udfc6",
-        image: "sky_islands_perks.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "skyIslands"
-          }
-        }
-      }, {
-        date: new Date("2026-05-07T13:00:00Z"),
-        title: "\ud83d\udea8Cosmetic Shop Refresh!",
-        description: "The Cosmetic Shop is being refreshed on May 14th, and the current packs are leaving, this is your last chance to grab them!\n\nHere's a sneak peek of what's coming \ud83d\udc40\n\n\u203c\ufe0f The Y2K, Spring and Astro packs will disappear, so pick them up now before they're gone!",
-        image: "newCosmetics.jpg",
-        author: ["Harry", "Oliver"],
-        callToAction: {
-          color: "rainbow",
-          label: "Go to Shop!",
-          action: {
-            type: "openMenu",
-            menu: Wi.r.COSMETIC_SHOP
-          }
-        }
-      }, {
-        date: new Date("2026-05-07T12:00:00Z"),
-        title: "Heroes vs Brainrots & Core Defenders are here!",
-        description: "Two brand new games just dropped - go check them out!\n\nHeroes vs Brainrots:\nSuit up as a hero or unleash chaos as a brainrot in this all - out PvP showdown \ud83e\uddb8\nMaster your powers, rack up the kills, and prove who really runs this city \ud83d\udca5\n\nCore Defenders:\nTeam up to defend the glowing core from waves of monsters \ud83d\udee1\ufe0f\nMine ores and gear up by day, build powerful towers, then survive the night together \u26cf\ufe0f",
-        image: "heroes_vs_core.jpg",
-        author: ["ellie", "Harry"]
-      }, {
-        date: new Date("2026-05-05T12:00:00Z"),
-        title: "5 More New Guns in Cube Warfare!",
-        description: "5 brand new guns are now available in Cube Warfare! Unlock them from the shop and take them into Teams or Free-For-All, or try them all out in Gun Game:\n\u2022 SKAR: Hard hitting automatic assault rifle\n\u2022 Mini Izu: Rapid-fire machine pistol\n\u2022 DMR: Scoped marksman rifle for precision picks\n\u2022 Block-19: 4 round burst sidearm\n\u2022 GPMG: Heavy LMG with a huge 75 round magazine",
-        image: "new_guns_2.jpg",
-        author: ["pegasys"],
-        callToAction: {
-          color: "blue",
-          label: "Try them out",
-          action: {
-            type: "playGame",
-            game: "shooting_tdm"
-          }
-        }
-      }, {
-        date: new Date("2026-05-01T12:00:00Z"),
-        title: "New Sky Islands islands and guns!",
-        description: "4 brand new islands have been added to Sky Islands!\n\u2022 Parkour: Are you up for the challenge? \ud83e\udd14\n\u2022 Golden Temple: Filled with gold \ud83e\ude99\n\u2022 Skyscraper: An overrun skyscraper \ud83c\udf07\n\u2022 Cabin: A cozy wooden cabin with a chest \ud83d\uddbc\ufe0f\nDMR, SKAR, Block-19, Mini Izu and GPMG have also been added \ud83d\udd2b",
-        image: "sky_islands_update_3.jpg",
-        author: ["jasninus", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "skyIslands"
-          }
-        }
-      }, {
-        date: new Date("2026-04-30T12:00:00Z"),
-        title: "New Pet Lucky Block!",
-        description: "A brand new lucky block has been added to Lucky Block Battlegrounds!\n\u2022 Break a Pet Lucky Block to instantly tame a random pet \ud83d\udc3e\n\u2022 Pets also will no longer disappear when entering spawn areas\n\u2022 Already at your pet limit? One of your pets gets caught into an item so you keep them",
-        image: "lucky_battlegrounds_pet_luckyblock.jpg",
-        author: ["pegasys"],
-        callToAction: {
-          color: "blue",
-          label: "Play now!",
-          action: {
-            type: "playGame",
-            game: "luckyBattlegrounds"
-          }
-        }
-      }, {
-        date: new Date("2026-04-29T12:00:00Z"),
-        title: "5 More New Guns!",
-        description: "5 brand new guns have been added to Clutch! They are available to buy and upgrade from the armoury.\n\u2022 SKAR: Hard hitting automatic assault rifle\n\u2022 Mini Izu: Rapid-fire machine pistol\n\u2022 DMR: Scoped marksman rifle for precision picks\n\u2022 Block-19: 4 round burst sidearm\n\u2022 GPMG: Heavy LMG with a huge 100 round magazine",
-        image: "new_guns_2.jpg",
-        author: ["pegasys"],
-        callToAction: {
-          color: "blue",
-          label: "Try them out!",
-          action: {
-            type: "playGame",
-            game: "clutch"
-          }
-        }
-      }, {
-        date: new Date("2026-04-27T13:00:00Z"),
-        title: "Goal Rush rework!",
-        description: "We're trying something new with Goal Rush, to hopefully make it more fun.\n\u2022 The pitch has been made much smaller, which should make every kick more impactful\n\u2022 You can now take possession of the ball while it's on the ground, and it will follow you\n\u2022 Charged kicks have been removed, there is now instead a short cooldown on kicks\n\u2022 When a goal is scored, players won't get fully reset, just the ball, keeping the action going\n\u2022 Other quality of life: Lifetime stats, roles and crowd NPCs",
-        image: "goal_rush_rework.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Score now!",
-          action: {
-            type: "playGame",
-            game: "goalRush"
-          }
-        }
-      }, {
-        date: new Date("2026-04-24T09:00:00Z"),
-        title: "Sky Islands PvE mode",
-        description: "\n\u2022 PvE mode: Try out a more peaceful version of Sky Islands where players can't damage each other \u262e\ufe0f\n\u2022 Also added coal to islands, so you can actually smelt the iron and gold you find \ud83d\udd25",
-        image: "sky_islands_update_2.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "skyIslands"
-          }
-        }
-      }, {
-        date: new Date("2026-04-23T12:00:00Z"),
-        title: "New Guns in Cube Warfare!",
-        description: "The 4 new guns are now available in Cube Warfare! Unlock them from the shop and take them into Teams or Free-For-All:\n\u2022 FMR: Reliable burst fire rifle\n\u2022 Deagle: Classic handgun with a high damage output\n\u2022 Striker-12: Lethal fully automatic shotgun\n\u2022 VSR: Precision automatic scoped dmr",
-        image: "new_guns_1.jpg",
-        author: ["pegasys"],
-        callToAction: {
-          color: "blue",
-          label: "Try them out",
-          action: {
-            type: "playGame",
-            game: "shooting_tdm"
-          }
-        }
-      }, {
-        date: new Date("2026-04-22T12:00:00Z"),
-        title: "New Clutch Map: Station!",
-        description: "\ud83d\ude89 The new Station map has been added to Clutch.\n\nOutplay your opponents in this brand new train station arena!",
-        image: "clutch_station_map.jpg",
-        author: ["pegasys", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "clutch"
-          }
-        }
-      }, {
-        date: new Date("2026-04-22T11:59:00Z"),
-        title: "Sky Islands update - Blitz mode and new islands",
-        description: "\n\u2022 Blitz mode: Fast-paced version of Sky Islands keeping you on your toes while you rush through the phases \u26a1\n\u2022 New islands: Snowy Mountain, Flowers and Pyramid \ud83d\uddfb\ud83c\udf38",
-        image: "skyislands_update_1.jpg",
-        author: ["jasninus", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "skyIslands"
-          }
-        }
-      }, {
-        date: new Date("2026-04-21T13:00:00Z"),
-        title: "New games - Sky Islands and Goal Rush!",
-        description: "Go check out the new games!\nSky Islands: Explore and play around in a sandbox of islands.\nFind loot and secrets, power up and compete for kills and diamonds \u2694\ufe0f\n\nGoal Rush: Become the best soccer player!\nUse dashes and powerups to make every kick count \u26bd",
-        image: "skyislands_vs_goalrush.jpg",
-        author: ["jasninus", "Harry"]
-      }, {
-        date: new Date("2026-04-17T12:00:00Z"),
-        title: "New Guns!",
-        description: "4 brand new guns have been added to the game! They are available to buy and upgrade from the armoury in Clutch.\n\u2022 FMR: Reliable burst fire rifle\n\u2022 Deagle: Classic handgun with a high damage output\n\u2022 Striker-12: Lethal fully automatic shotgun\n\u2022 VSR: Precision automatic scoped dmr",
-        image: "new_guns_1.jpg",
-        author: ["pegasys"],
-        callToAction: {
-          color: "blue",
-          label: "Give them a try!",
-          action: {
-            type: "playGame",
-            game: "clutch"
-          }
-        }
-      }, {
-        date: new Date("2026-04-15T12:00:00Z"),
-        title: "Nuketown has been reworked",
-        description: "The Nuketown map has been completely remade from the ground up.\n\nTry it out now in Clutch and let us know what you think!",
-        image: "nuketown_rework.jpg",
-        author: ["Harry", "pegasys"],
-        callToAction: {
-          color: "blue",
-          label: "Try it out",
-          action: {
-            type: "playGame",
-            game: "clutch"
-          }
-        }
-      }, {
-        date: new Date("2026-04-10T15:02:00Z"),
-        title: "\u2728Cosmetic Shop!\u2728",
-        description: "The Cosmetic Shop has just opened! Three packs are available:\n\xa0\xa0\xa0\xa0Y2K: retro-futuristic streetwear vibes\n\xa0\xa0\xa0\xa0Spring: floral hats, animal suits and pastel looks\n\xa0\xa0\xa0\xa0Astro: spacesuits, alien skins and cosmic gear\n\n\u203c\ufe0fFor a limited time, get 30 days of \u26a1SuperRank\u26a1 with any cosmetic pack purchase!",
-        image: "CosmeticPacks.jpg",
-        author: ["Harry", "Oliver"],
-        callToAction: {
-          color: "rainbow",
-          label: "Go to Shop!",
-          action: {
-            type: "openMenu",
-            menu: Wi.r.COSMETIC_SHOP
-          }
-        }
-      }, {
-        date: new Date("2026-04-10T11:00:00Z"),
-        title: "The Frozen Wastes arrive in DimensionZ!",
-        description: "Check out the new Frozen Wastes Dimension!\nExplore new locations, from frigid lakes to an abandoned lab complex, fight new bosses for rare and legendary loot, and hunt down the Collector, a mysterious tradesman with special loot for sale!\n\nA new training grounds dimension has also arrived. Learn the ropes without fear of being attacked by other players, and earn loot to beat your opponents in other dimensions!",
-        image: "DimensionZ_FrozenWastes.jpg",
-        author: ["ellie"],
-        callToAction: {
-          color: "blue",
-          label: "Brave the cold!",
-          action: {
-            type: "playGame",
-            game: "extraction"
-          }
-        }
-      }, {
-        date: new Date("2026-04-07T13:00:00Z"),
-        title: "Lighting has been added to Graphics Settings!",
-        description: "This new graphics setting makes the world look more dynamic and realistic, and is now available for everyone! While we are still optimising it, it will make the world generate a little slower, so try it out and let us know what you think!\n\nWe've also added 17 invisible light source blocks for builders to use, like Invisible Sky Light, Invisible Purple Light, and more!",
-        image: "lighting_setting_cave.jpg",
-        author: ["Tom", "Arthur"]
-      }, {
-        date: new Date("2026-04-07T10:00:00Z"),
-        title: "One Block shops and quests!",
-        description: "Check out the guild shops in the newly opened town hall!\nThese shops can be upgraded to unlock even more items.\n\nThere are also new daily and weekly quests!\nExplore the Hub as well for hidden chests\nThese mostly contain coins, but also something else...\n\nAlso updated island permissions, so you can have visitors, miners and builders!\nThese will also stick around when logging off now\n\nCheck out the physical leaderboard in the bank as well, and Fred's found his pigs!\nLastly, mining your One Block on a slow connection should now be more responsive",
-        image: "one_block_guilds.jpg",
-        author: ["jasninus", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Start mining!",
-          action: {
-            type: "playGame",
-            game: "oneBlock"
-          }
-        }
-      }, {
-        date: new Date("2026-04-07T09:00:00Z"),
-        title: "Custom Games & Worlds - Code Editor and more!",
-        description: "A bunch of new updates have been added to creating Custom Games & Worlds!\n\u2022 Code Editor: A new and improved code editor with syntax highlighting and autocomplete\n\u2022 Mesh entities: You can now spawn custom Mesh Entities and Throwables\n\u2022 Lobby Code: Lobby Code character limit increased! You can now hide your lobby code from players!\n\nCheck out the Code API Github Page for more information!",
-        image: "code_editor.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2026-04-02T11:00:00Z"),
-        title: "The Bloxd SMP - Duels!",
-        description: "Lots of improvements to the Bloxd SMP!\n\u2022 1v1 Duels are now available from the spawn hub\n\u2022 You can now cancel your market listings at any time\n\u2022 Increased max number of listings (20 \u2192 50) per player",
-        image: "smp_update_duels.jpg",
-        author: "Stan"
-      }, {
-        date: new Date("2026-03-31T13:00:00Z"),
-        title: "Dress Up VS DimensionZ!",
-        description: "Two new game modes are here for you to try:\n\u2022 DRESS UP: Express yourself! Match the theme, strut the catwalk and get voted on by other players \ud83d\udc57\n\u2022 DIMENSIONZ: Deploy into intense PvPvE matches and loot valuable gear - but if you die, you lose it all! \ud83d\udc80",
-        image: "dressUpVdimensionZ.jpg",
-        author: "ellie"
-      }, {
-        date: new Date("2026-03-30T12:00:00Z"),
-        title: "New Pirates Map - Scorched Sails!",
-        description: "Play the new 2-ship Pirates map - Scorched Sails!",
-        image: "pirates_scorched_sails.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "pirates"
-          }
-        }
-      }, {
-        date: new Date("2026-03-26T12:00:00Z"),
-        title: "New Clutch Map: Construction!",
-        description: "\ud83c\udfd7\ufe0f The new Construction map has been added to Clutch.\n\nOutplay your opponents in on this multi level arena!",
-        image: "clutch_construction_map.jpg",
-        author: ["pegasys", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "clutch"
-          }
-        }
-      }, {
-        date: new Date("2026-03-24T11:00:00Z"),
-        title: "Tsunami Gauntlet!",
-        description: '\u26a0\ufe0fGet ready to test your skills in the Gauntlet!\u26a0\ufe0f\n\u2022 Complete courses with parkour and mobs while still avoiding the waves \ud83c\udf0a\n\u2022 Are you bold enough to try Nightmare difficulty? \ud83d\udc80\n\u2022 Earn diamonds for completing Gauntlets to buy special upgrades! \ud83d\udc8e\n\nAlso check out daily quests! Each will give you an extra Lucky Wheel spin! \ud83c\udf40\nAnd there\'s a new "Boss" in town \ud83d\udc40',
-        image: "tsunami_gauntlet.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "tsunami"
-          }
-        }
-      }, {
-        date: new Date("2026-03-23T12:00:00Z"),
-        title: "Knockout VS Clutch!",
-        description: "Two new game modes are here for you to try:\n\u2022 KNOCKOUT: Bonk your way to victory in this chaotic boat brawl \ud83d\udea3\n\u2022 CLUTCH: Pick your loadout, buy upgrades, and outplay your opponents in fast paced shooting combat \ud83d\udd2b",
-        image: "knockout_vs_clutch.jpg",
-        author: ["pegasys"]
-      }, {
-        date: new Date("2026-03-19T16:00:00Z"),
-        title: "Torch and Neon blocks!",
-        description: "New blocks have been added!\n\u2022 Normal torches are crafted using planks and coal\n\u2022 Colourful torches are crafted at artisan benches using torches and flowers\n\u2022 Colourful neon blocks are crafted at artisan benches using colourful torches and glass, or colourful glass and torches",
-        image: "torch_and_neon.jpg",
-        author: ["Tom", "Harry"]
-      }, {
-        date: new Date("2026-03-18T16:00:00Z"),
-        title: "Fishing: Fire & Ice!",
-        description: "Two new islands have arrived in Fishing!\n\u2022 Explore Embertide Island, a volcanic land with lava fishing and fiery new species \ud83c\udf0b\n\u2022 Brave the frozen waters of Frostfell Island for rare ice-dwelling fish \ud83e\uddca\n\u2022 46 new fish species to catch across both islands!\n\u2022 Brand new characters to find!",
-        image: "fishing-fire-ice-update.jpg",
-        author: ["ellie", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "fishing"
-          }
-        }
-      }, {
-        date: new Date("2026-03-18T11:00:00Z"),
-        title: "Alien Invasion in Tsunami!",
-        description: "Check out the new Alien Invasion event in Tsunami!\n\u2022 UFOs are abducting brainrots to ENHANCE them. Be careful not to get abducted yourself \ud83d\udef8\n\u2022 Use the vote menu to pick the next Ultimate Event \ud83d\uddf3\ufe0f\n\u2022 Also go check out the jump waves if you haven't yet \ud83e\udd98\n\u2022 And buy Wave Shields in the consumable shop \ud83d\udee1\ufe0f",
-        image: "tsunami_alien_invasion.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "tsunami"
-          }
-        }
-      }, {
-        date: new Date("2026-03-17T09:00:00Z"),
-        title: "Simon Says VS The Bloxd SMP",
-        description: "Check out the new Simon Says and The Bloxd SMP games!\n\u2022 Simon Says: Carefully follow Simon's bizarre instructions to complete a series of competitive tasks! \ud83e\udd14\n\u2022 The Bloxd SMP: Trade, Sell and Buy to become the wealthiest player in all of Bloxd! \ud83d\udcb0",
-        image: "update_simon_says_vs_the_bloxd_smp.jpg",
-        author: ["Stan"]
-      }, {
-        date: new Date("2026-03-11T09:00:00Z"),
-        title: "Base skins and more brainrots!",
-        description: "Lots of new stuff in Tsunami Steal Brainrots!\n\u2022 Show off your wealth and customize your base with new skins! \u2728\n\u2022 Look out for the new brainrots, who can get one of each first? \ud83d\udd0d\n\u2022 Spawn cannon upgrade which lets you skip some of those boring first sections! \ud83d\ude80\n\u2022 Several new rarities! Omega is more than 200x better than Glitch! \ud83d\udcb0\n\u2022 Now also has support for displaying up to novemdecillions (NoD)\n\u2022 Added a lucky wheel with rewards such as rarity upgrades, wave shields and more \ud83c\udf40",
-        image: "tsunami_update_3.jpg",
-        author: ["jasninus", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "tsunami"
-          }
-        }
-      }, {
-        date: new Date("2026-03-05T11:00:00Z"),
-        title: "Brainrot merging and Signal Hunt in Tsunami!",
-        description: "Check out the new stuff in Tsunami Steal Brainrots!\n\u2022 Got some bad brainrots? Merge them to get a better one! \ud83d\udd00\n\u2022 Look out for the new Signal Hunt ultimate event! Use radars to find hidden brainrots \ud83d\udce1\n\u2022 Gold Rush events will spawn gold coins all over the map, grab for instant gold! \ud83e\ude99\n\u2022 Ultra Lucky Blocks have been added to Lucky Spree! \u2618\ufe0f\n\u2022 And Secret is no longer the best rarity you can find normally...",
-        image: "tsunami_update_2.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "tsunami"
-          }
-        }
-      }, {
-        date: new Date("2026-03-03T11:00:00Z"),
-        title: "Tsunami Steal Brainrots update!",
-        description: "Check out the new additions to Tsunami Steal Brainrots!\n\u2022 Complete collections of brainrots to earn income bonuses! \ud83d\udcb0\n\u2022 Watch out for the Ultimate Events: Lucky Spree and Evolution! \ud83c\udf40\ud83e\udd5a\n\u2022 Upgrade your carry capacity and base capacity! \ud83d\udcaa\n\u2022 Be careful of new zig-zag waves! \ud83c\udf0a",
-        image: "tsunami_update_1.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "tsunami"
-          }
-        }
-      }, {
-        date: new Date("2026-02-24T12:00:00Z"),
-        title: "Work at a Restaurant VS Tsunami Steal Brainrots",
-        description: "Check out the Work at the Restaurant and Tsunami Steal Brainrots games!\n\u2022 Grab the best brainrots in Tsunami Steal Brainrots and become the richest! \ud83d\udcb0\ud83d\udcb0\ud83d\udcb0\n\u2022 Start cooking up dishes for customers in Work at a Restaurant! \ud83e\uddd1\u200d\ud83c\udf73\ud83c\udf73",
-        image: "tsunami_vs_cooking.jpg",
-        author: ["jasninus", "Harry"]
-      }, {
-        date: new Date("2026-02-09T08:00:00Z"),
-        title: "New Bedwars Squads Map!!",
-        description: "You can now play Bedwars on Camp!",
-        image: "bedwars_camp.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2026-02-04T12:00:00Z"),
-        title: "New Skywars Map!!",
-        description: "You can now play Skywars in Warehouse!",
-        image: "skywars_warehouse.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "skywars"
-          }
-        }
-      }, {
-        date: new Date("2026-02-04T11:00:00Z"),
-        title: "4v4 RANKED BEDWARS!",
-        description: "A new Bedwars mode is here! Play ranked 4v4 battles and compete for the highest rank!",
-        image: "ranked_bedwars.jpg",
-        author: ["Slushie"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4"
-          }
-        }
-      }, {
-        date: new Date("2026-02-03T13:00:00Z"),
-        title: "99 Nights - Frozen Forest!",
-        description: "A massive 99 Nights update has just dropped! Venture into the Frozen Forest to fight new boss mobs, open the portal to save the lost kids, and enter inferno mode for an ultra hardcore experience... \ud83d\udd25",
-        image: "99_nights_frozen_forest.jpg",
-        author: ["Dirty Flea Sack", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "ninetyNineNights"
-          }
-        }
-      }, {
-        date: new Date("2026-02-03T12:00:00Z"),
-        title: "New Dive minigame!",
-        description: "Try out the new Dive minigame!\nLand in the pool to score points \ud83c\udfaf",
-        image: "dive_minigame_update.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "arcadeMode"
-          }
-        }
-      }, {
-        date: new Date("2026-02-02T14:00:00Z"),
-        title: "Bed Fight is here!",
-        description: "Another 1v1 Fight!!! This time with beds (but they're not for sleeping)\nDestroy your opponent's bed and eliminate them to win!",
-        image: "ranked_pvp.jpg",
-        author: ["Slushie"],
-        callToAction: {
-          color: "blue",
-          label: "1v1 someone now!",
-          action: {
-            type: "playGame",
-            game: "duels_bed"
-          }
-        }
-      }, {
-        date: new Date("2026-01-29T13:00:00Z"),
-        title: "Bridge Battle more Prestige!",
-        description: "\u2022 You can now fully reset your rank to gain Prestige Upgrades! \ud83d\udc51\n\u2022 Upgrades include decreased RPG cooldown, longer block placement range and more \u26a1\n\u2022 Also added charges to RPGs and improved the aim accuracy \ud83c\udfaf\n\u2022 Towers have been added, so you can better shoot from the base roofs \ud83c\udfe0\n\u2022 Check out the leaderboard for even more stats! \ud83c\udfc6",
-        image: "bridge_battle_prestige_trophy.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "bridgeBattle"
-          }
-        }
-      }, {
-        date: new Date("2026-01-28T14:00:00Z"),
-        title: "1v1 Fights Update!",
-        description: `1v1 Fights (previously known as Ranked PvP) has been updated!\n\t${mi}\u2022\tRANKS! What rank will you be?\n\t${mi}\u2022\tNew Mode: Build Fight! Use spikes and nets to win in a whole different way!\n\t${mi}\u2022\tDuels has become Sword Fight! How much can you do with just a sword?\n\t${mi}\u2022\tNew flat map for Sword Fight and Build Fight!\n\t${mi}\u2022\tBridge Fight is now 1v1! Can you score without any extra help?`,
-        image: "ranked_pvp.jpg",
-        author: ["Slushie"],
-        callToAction: {
-          color: "blue",
-          label: "Fight someone!",
-          action: {
-            type: "goToGamePage",
-            gamemode: "ranked"
-          }
-        }
-      }, {
-        date: new Date("2026-01-26T09:00:00Z"),
-        title: "Bridge Battle Prestige and 4-team battles!",
-        description: "\u2022 Show off who's the best bridger with the new Prestige Ranks! \ud83d\udc51\n\u2022 And try out the new 4-team battles for even more chaos \ud83d\udca5\n\u2022 Shop cooldowns, so you don't get blown up by Super RPGs *all* the time \u23f0\n\u2022 Background tunes to get you in the right bridging mood \ud83c\udfb6",
-        image: "bridge_battle_prestige.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "bridgeBattle"
-          }
-        }
-      }, {
-        date: new Date("2026-01-22T14:00:00Z"),
-        title: "Ranked PvP is here!",
-        description: `Ranked PvP is here!\n\t${mi}\u2022\tPlay 1v1 Duels or 2v2 Bridge to test your skills!\n\t${mi}\u2022\tPlay your placement games to get an MMR value!\n\t${mi}\u2022\tCan you get a higher MMR than Arthur? (he's cracked)`,
-        image: "ranked_pvp.jpg",
-        author: ["Slushie"],
-        callToAction: {
-          color: "blue",
-          label: "Grind now!",
-          action: {
-            type: "goToGamePage",
-            gamemode: "ranked"
-          }
-        }
-      }, {
-        date: new Date("2026-01-20T15:00:00Z"),
-        title: "Minigames VS Bridge Battle!",
-        description: "New gamemodes are here!\nMinigames: Rapid-fire games to test all your skills!\ud83c\udfc6\nBridge Battle: Build your team's bridge the fastest and shoot the other team with RPGs!\ud83d\udca5",
-        image: "bridge_vs_minigames.jpg",
-        author: ["jasninus"]
-      }, {
-        date: new Date("2026-01-20T14:00:00Z"),
-        title: "Show off your stats and get lucky in Fishing!",
-        description: "Flex your progress with new nametags and completion stats, get lucky with randomized events, and scour the oceans for every last fish! \ud83d\udc1f",
-        image: "fishingRanks.jpg",
-        author: ["ellie", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Show off all your fish!",
-          action: {
-            type: "playGame",
-            game: "fishing"
-          }
-        }
-      }, {
-        date: new Date("2026-01-09T14:00:00Z"),
-        title: "New secrets await in Fishing!",
-        description: "A whole host of new creatures have landed in Fishing, alongside a bunch of improvements!\n\nGrab your trusty fishing rod, cast out the line, and discover new leviathans, shiny fish and more!",
-        image: "fishing_content_drop_1.jpg",
-        author: ["ellie", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Catch them now!",
-          action: {
-            type: "playGame",
-            game: "fishing"
-          }
-        }
-      }, {
-        date: new Date("2025-12-19T14:00:00Z"),
-        title: "Mobs have come to One Block!",
-        description: "Mobs will now spawn when you mine your One Block!\nKill them immediately for loot or tame them to have a pet!\nYou can also enable hostile mobs in the shop for an extra challenge.\nVisit Farmer Fred in the hub to spend your coins on more mobs.",
-        image: "one_block_mobs.jpg",
-        author: ["jasninus", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "oneBlock"
-          }
-        }
-      }, {
-        date: new Date("2025-12-19T13:59:00Z"),
-        title: "Fishing vs Capture the Flag!",
-        description: "Check out our new Limited-Time Games! Play Capture the Flag for some high-intensity action, or relax and explore a mysterious string of islands in Fishing!.",
-        image: "ctf.png",
-        author: ["ellie", "Harry"]
-      }, {
-        date: new Date("2025-12-19T12:00:00Z"),
-        title: "Maverick has moved!",
-        description: "But where did he go?\nPlay now and jump through your portal to find Maverick\nExplore around, and who knows what you might find...",
-        image: "maverickq.png",
-        author: ["jasninus", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Teleport now",
-          action: {
-            type: "playGame",
-            game: "oneBlock"
-          }
-        }
-      }, {
-        date: new Date("2025-12-18T12:00:00Z"),
-        title: "99 Nights Radar! \ud83d\udce1",
-        description: "Use the new Radar Dish in 99 Nights to discover cabins, graveyards and even fortresses! Give it a go - it's pretty satisfying \ud83d\ude06",
-        image: "99_nights_radar.jpg",
-        author: ["Dirty Flea Sack", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "ninetyNineNights"
-          }
-        }
-      }, {
-        date: new Date("2025-12-16T11:15:00Z"),
-        title: "One Block Cross-Lobby Islands & Portal Skins!",
-        description: `Bunch of new stuff for One Block for you!\n\t\u2022\tCross-Lobby Islands!\n\t${mi}\u2022\tYou can now migrate your island to any lobby you want!\n\t${mi}\u2022\tYou can also freely switch between your different islands at any time.\n\t${mi}\u2022\tUse the Island Manager category in the shop to manage your saved islands.\n\t\u2022\tPortal Skins!\n\t${mi}\u2022\tYou can now change what your portal looks like.\n\t${mi}\u2022\tSelect from a variety of unlockable skins in the shop.\nIs there more to come? Maybe... stay tuned!`,
-        image: "ob_portal_skins.jpg",
-        author: ["Slushie", "jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "oneBlock"
-          }
-        }
-      }, {
-        date: new Date("2025-12-12T14:00:00Z"),
-        title: "The Warper has Risen",
-        description: "A new monster has risen in 99 Nights - the Warper! Feel safe around the campfire at night? Well, that won't last much longer...",
-        image: "99_nights_warper.jpg",
-        author: ["Dirty Flea Sack", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "ninetyNineNights"
-          }
-        }
-      }, {
-        date: new Date("2025-12-10T14:00:00Z"),
-        title: "Lucky Block Battlegrounds Wins!",
-        description: "We've done a small rework to the map, as well as adding a bunch of fun new things for the lucky blocks to do!\n\nThere is a thread for feedback and suggestions on the discord.",
-        image: "lucky_battlegrounds_ltm_win.jpg",
-        author: ["pegasys", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Give it a try",
-          action: {
-            type: "playGame",
-            game: "luckyBattlegrounds"
-          }
-        }
-      }, {
-        date: new Date("2025-12-05T14:00:00Z"),
-        title: "99 Nights Quests and Landmarks!",
-        description: "The Travelling Trader has arrived in 99 Nights! He'll give you a compass to help you discover landmarks, and if you bring him what he wants, he'll be sure to reward you with epic loot...\nStay tuned for more advanced quests and improved base building next week!",
-        image: "99_nights_quests.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "ninetyNineNights"
-          }
-        }
-      }, {
-        date: new Date("2025-12-04T13:00:00Z"),
-        title: "New blocks in One Block!",
-        description: "\nWe've redesigned the phases in One Block!\nThe chests have also been changed (you have to make your own slabs now :P)",
-        image: "ob_phases.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "oneBlock"
-          }
-        }
-      }, {
-        date: new Date("2025-12-01T14:00:00Z"),
-        title: "Lucky Block Battlegrounds vs Pet Simulator!",
-        description: "Check out our new Limited-Time Games! Play Lucky Block Battlegrounds for some chaos, or smash crates and get rich with some pets.",
-        image: "lucky_vs_pets.jpg",
-        author: ["pegasys", "Harry"]
-      }, {
-        date: new Date("2025-11-28T15:00:00Z"),
-        title: "99 Nights Random Map!",
-        description: "99 Nights now has a randomized map and new structures! Next week we'll add merchant trading, base upgrades and more! Let us know what you think in our Discord server.",
-        image: "99_nights_winner.jpg",
-        author: ["Dirty Flea Sack", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "ninetyNineNights"
-          }
-        }
-      }, {
-        date: new Date("2025-11-25T10:00:00Z"),
-        title: "One Block update season!",
-        description: "A few of you have been asking for some One Block updates for a little while :P\nSo we are now kicking off a series of updates for One Block!\nToday's updates are mostly quality of life improvements:\n\t\u2022\tClose your portal if you don't want people to visit your island\n\t\u2022\tAdded nametags to hub portals and the One Block for more clarity\n\t\u2022\tNew \"vein\" system while mining to better reward switching tools",
-        image: "ob1.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "oneBlock"
-          }
-        }
-      }, {
-        date: new Date("2025-11-21T14:00:00Z"),
-        title: "99 Nights Revives and Map Expansion!",
-        description: "99 Nights is here to stay, and we've added a bunch of stuff to it!\n\t\u2022\tRevive your downed allies\n\t\u2022\tExplore a bigger map\n\t\u2022\tCraft guns and ammo with the new campfire level\n\nNext week we'll be working on a randomized map and adding merchant trading. Stay tuned!",
-        image: "99_week1.jpg",
-        author: ["Dirty Flea Sack", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "ninetyNineNights"
-          }
-        }
-      }, {
-        date: new Date("2025-11-14T12:00:00Z"),
-        title: "99 Nights vs SkyGrid!",
-        description: "Check out our new Limited-Time Games! Play SkyGrid for our classic sandbox experience with a novel twist, or survive 99 nights in a brutal haunted forest...",
-        image: "99_vs_skygrid.jpg",
-        author: ["Dirty Flea Sack", "Harry"]
-      }, {
-        date: new Date("2025-11-13T11:00:00Z"),
-        title: "Cube Warfare new mutations!",
-        description: "\t\u2022\tAdded map mutations for TDM and FFA\n\t\u2022\tCollect Diamonds!: Players drop all diamonds on death, hold enough to win\n\t\u2022\tExplosives: Players keep getting explosives! Kill to get more\n\t\u2022\tAlso added diamonds around all maps to shoot for extra points!",
-        image: "cw_mutations.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "shooting_tdm"
-          }
-        }
-      }, {
-        date: new Date("2025-11-11T09:00:00Z"),
-        title: "Cube Warfare new mode and map!",
-        description: "\t\u2022\tAdded a new queue for the Gungame mode in Cube Warfare!\n\t\u2022\tIn Gungame, you progress through weapons by getting kills, get kills with the sword to win!\n\t\u2022\tCheck out the new Cabins map! You can either go through the caves or build your way to the top\n\t\u2022\tAlso includes quality of life improvements to respawn invincibility, map voting and more",
-        image: "cw_cabins.jpg",
-        author: ["jasninus", "Harry"]
-      }, {
-        date: new Date("2025-11-10T09:00:00Z"),
-        title: "Pet Friendship and Feeding!",
-        description: "\t\u2022\tYou can now feed your pets regularly and build up a friendship with them!\n\t\u2022\tLevelling up your friendship with your pets will give bonuses for both you and your pets.\n\t\u2022\tThese can range from special foods with cool effects, stat boosts, paintings and more!\n\t\u2022\tYou can also tame Cows, Pigs, Sheep and Deer to add to your pet family!\n\t\u2022\tOh, and also pets can poop now. Do what you will with that information.",
-        image: "mob_feeding.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-10-29T11:00:00Z"),
-        title: "Spirit Mobs!",
-        description: "\t\u2022\tFind Spirit Mobs in ruin loot chests!\n\t\u2022\tThey only appear in legendary chests, so watch out for chests that glow gold.\n\t\u2022\tYou can also find Spirit Saddles in loot chests - use them to ride Spirit Bears, Stags and Gorillas!\n\t\u2022\tEnchanted gear will now appear in loot chests too.",
-        image: "spirit_mobs.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-10-24T13:00:00Z"),
-        title: "New Cube Warfare map!",
-        description: "\tTry out the new Sienna map!",
-        image: "sienna.jpg",
-        author: ["Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "shooting_tdm"
-          }
-        }
-      }, {
-        date: new Date("2025-10-23T11:00:00Z"),
-        title: "Underground Ruins!",
-        description: "\t\u2022\tRuinous dungeons have appeared in caves!\n\t\u2022\tWatch out for Draugr Huntresses and Magma Golems guarding precious loot.\n\t\u2022\tIf you're quick, grab unique Draugr Banners on your way out!\n\t\u2022\tMore special and unique loot coming soon...",
-        image: "underground_ruins.jpg",
-        author: ["Dirty Flea Sack", "Harry"]
-      }, {
-        date: new Date("2025-10-21T12:00:00Z"),
-        title: "Skywars variations!",
-        description: "Try out the new Skywars variations! Includes:\t\n\u2022\tOverpowered: Chests start with refilled loot\t\n\u2022\tGolem Gauntlet: Loot golems spawn around the map\t\n\u2022\tExplosives Frenzy: Explosives in all chests!\nAnd more! As well as some quality of life improvements.",
-        image: "skywars_variations.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "skywars"
-          }
-        }
-      }, {
-        date: new Date("2025-10-20T13:00:00Z"),
-        title: "Banners!",
-        description: "Mark your territory with coloured banners! Place them on the floor for upright banners, or place them on walls and ceilings for hanging banners. More designs coming soon!!!",
-        image: "banners.jpg",
-        author: ["Dirty Flea Sack", "Harry"]
-      }, {
-        date: new Date("2025-10-15T10:00:00Z"),
-        title: "New Skywars map and updates!",
-        description: "\t\n\u2022\tNew Aqueduct map for Skywars. \t\n\u2022\tBalance changes. \t\n\u2022\tFixes, especially for spawn perks.",
-        image: "aqueduct.jpg",
-        author: ["Harry", "jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "skywars"
-          }
-        }
-      }, {
-        date: new Date("2025-10-07T10:00:00Z"),
-        title: "Skywars kits and perks update!",
-        description: "\t\n\u2022\tIntroducing a killstreak system for perks.\t\n\u2022\tSelect a perk for each of three killstreak tiers.\t\n\u2022\tReworked kits to be more balanced.\t\n\u2022\tQuality of life improvements.",
-        image: "skywars_update2.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "skywars"
-          }
-        }
-      }, {
-        date: new Date("2025-10-03T12:00:00Z"),
-        title: "Character Customization Improvements",
-        description: "\t\u2022\tMore eye styles and colors\t\n\u2022\tMore hair styles\t\n\u2022\tMore top styles and colors",
-        image: "personalisationUpdate.jpg",
-        author: ["Harry", "Oliver"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "openMenu",
-            menu: Wi.r.CUSTOMISATION
-          }
-        }
-      }, {
-        date: new Date("2025-10-02T09:00:00Z"),
-        title: "Funky Foods!",
-        description: "\t\u2022\tCarrots give you X-RAY VISION!\t\n\u2022\tCook Raw Potatoes for a tasty Baked Potato.\t\n\u2022\tBeetroot gives you extra Mining Yield.\t\n\u2022\tYou already know what Rotten Brains give you...\t\n\u2022\tZombies drop Carrots, Raw Potatoes and Rotten Brains.\t\n\u2022\tFind Carrots, Raw Potatoes and Beetroot in Ruin loot.",
-        image: "funky_foods.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-10-01T09:00:00Z"),
-        title: "\u2728New Character Customization!\u2728",
-        description: "We\u2019ve revamped how you can personalize your character, giving you more ways than ever to stand out and express yourself!\n\t\n\u2022\tNew player model design\t\n\u2022\tNew hair, skin, and clothing cosmetics\t\n\u2022\tNew colours to choose from\t\n\u2022\tNew armour design",
-        image: "personalisation.jpg",
-        author: ["Harry", "Oliver"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "openMenu",
-            menu: Wi.r.CUSTOMISATION
-          }
-        }
-      }, {
-        date: new Date("2025-09-24T12:00:00Z"),
-        title: "Skywars updates!",
-        description: "\t\tXP, updated maps and improved chest refill system!\t\n\u2022\tXP and enchanting tables have been added to Skywars! Watch out for loot that gives XP and enchant your gear\t\n\u2022\tMaps have been updated to be more balanced and consistent with smoother bridging\t\n\u2022\tThe chest refill system has been overhauled to be clearer\t\n\u2022\tSpawn chests will provide up to iron gear, middle up to gold and refilled middle chests up to diamond!\t\n\u2022\tOther minor improvements such as new items and chests glinting if they have new loot",
-        image: "skywars2_1.jpg",
-        author: "jasninus",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "skywars"
-          }
-        }
-      }, {
-        date: new Date("2025-09-18T09:00:00Z"),
-        title: "New Bedwars Trios/Squads map!",
-        description: "Play the new Bedwars map - Shard!",
-        image: "bw_shard.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2025-09-10T12:00:00Z"),
-        title: "Natural Disaster - Prison map and level 4 disasters!",
-        description: "\t\tNew level 4 disasters with disastrous new effects!\t\n\u2022\tPlague: New disaster which infects people and causes blindness at level 4!\t\n\u2022\tLava flood: Permanently melts blocks into burning-hot magma.\t\n\u2022\tTornado: Now spawns two tornadoes, making it more difficult to escape.\t\n\u2022\tZombie outbreak: Skeletons join the fray, now nowhere is truly safe.\t\n\u2022\tEarthquake: Permanently splits the map in half.\t\n\u2022\tMeteor shower: Cryometeors will now rain down and freeze you.",
-        image: "PrisonMap.jpg",
-        author: "jasninus",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "naturalDisaster"
-          }
-        }
-      }, {
-        date: new Date("2025-08-29T13:00:00Z"),
-        title: "New Pirates Map - Cannon Storm!",
-        description: "Play the new 2-ship Pirates map - Cannon Storm!",
-        image: "pirates_cannon_storm.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "pirates"
-          }
-        }
-      }, {
-        date: new Date("2025-08-28T14:00:00Z"),
-        title: "More Board Shops",
-        description: "You can now use boards to automatically equip armour, and buy or sell 'all' of an item from your inventory! Let us know in Discord what other special boards you'd like to see.",
-        image: "more_boards.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-08-28T08:00:00Z"),
-        title: "Pet Renaming!",
-        description: "You can now rename your pets using a Name Tag! This also works if you rename a pet you caught with a Mob Catcher.",
-        image: "rename_pets.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-08-21T15:00:00Z"),
-        title: "Mob Catchers!",
-        description: "Tired of having your annoying pets follow you around everywhere? Now you can catch them in a Mob Catcher! Use a Mob Catcher on your pet to store it in your inventory, and use it again to get your pet back.",
-        image: "mob_catcher.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-08-21T10:00:00Z"),
-        title: "New Bedwars Maps!",
-        description: "Play the new Solos/Duos map - Shire, or the new Squads/Trios map - Aztec!",
-        image: "bedwars_shire_aztec.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2025-08-20T13:00:00Z"),
-        title: "Iron Chests!",
-        description: "Ever wanted to lock your chests? Now you can! Set a passkey for your iron chests to keep your items safe from thieves.",
-        image: "iron_chests.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-08-20T12:00:00Z"),
-        title: "New WorldBuilder Commands!",
-        description: "Turn your world upside-down... literally! New WorldBuilder commands have been added! Use //help in chat to view all of them!",
-        image: "worldbuilder_update.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-08-18T13:30:00Z"),
-        title: "Natural Disaster and Battle Box",
-        description: "Two new gamemodes!!\n\t\n\tNatural Disaster\u2604\ufe0f\t\n\u2022\tSurvive through waves of disasters and be the last player standing.\t\n\u2022\tNow with tornadoes and zombie outbreaks!\n\t\n\tBattle Box\u2694\ufe0f\t\n\u2022\tTeam up and battle other teams in rounds to get as many wins as possible!\t\n\u2022\tPick your favourite kit and build the best team composition",
-        image: "BattleBoxVSNaturalDisaster.jpg",
-        author: "jasninus"
-      }, {
-        date: new Date("2025-08-14T15:00:00Z"),
-        title: "New Skywars Map!!",
-        description: "You can now play Skywars on Mushroom Land!",
-        image: "skywars_mushroomland.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "skywars"
-          }
-        }
-      }, {
-        date: new Date("2025-08-13T15:00:00Z"),
-        title: "Account Linking",
-        description: "You can link/unlink multiple authentication providers to your Bloxd account and login using any one of them.",
-        image: "account_linking.jpg",
-        author: "Oliver"
-      }, {
-        date: new Date("2025-08-13T14:00:00Z"),
-        title: "Firecracker Pebbles and Autumn Aspen Trees",
-        description: "\u2022\tYou can now combine Firecrackers and Pebbles into the ultimate weapon of mass destruction - The Firecracker Pebble!\t\n\u2022\tAutumn Aspens and Autumn Ferns now spawn in Autumn forests.",
-        image: "firecracker_pebbles_and_autumn_aspens.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-08-08T14:00:00Z"),
-        title: "Firecrackers and Glider Boosting!",
-        description: "Firecrackers can turn the sky pretty colours, or they can boost your Glider!\t\n\u2022\tCraft them using Coal, Sand and Wood Planks.\t\n\u2022\tColour them using flowers in the Artisan Bench.\t\n\u2022\tRight click your Glider to use Firecrackers for a boost!",
-        image: "firecrackers.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "gold",
-          label: "Play now",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2025-08-04T14:00:00Z"),
-        title: "Horses!",
-        description: "You can now find Horses in Plains and Autumn Forest Biomes!\t\n\u2022\tTame them with Apples or Wheat.\t\n\u2022\tRide them with Saddles.\t\n\u2022\tCraft Saddles using Leather.\t\n\u2022\tGet Leather from Cows.",
-        image: "horses.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "gold",
-          label: "Play now",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2025-07-29T11:00:00Z"),
-        title: "Last Stand 2.0!",
-        description: "Last Stand 2.0 is out!\t\n\u2022\tPick one of 6 kits.\t\n\u2022\tBrand new set of randomized upgrades.\t\n\u2022\tSpeedy Draugr Huntress and the Fireball throwing Magma Golem!\t\n\u2022\t3 new maps - Castle, Garden and Roads.",
-        image: "LastStand2.jpg",
-        author: "jasninus",
-        callToAction: {
-          color: "gold",
-          label: "Play now",
-          action: {
-            type: "playGame",
-            game: "lastStand"
-          }
-        }
-      }, {
-        date: new Date("2025-07-29T10:00:00Z"),
-        title: "Fruity Leaves!",
-        description: "Fruity Trees now have Fruity Leaves! No more guessing which Maple leaf has an Apple, or which Palm leaf has a Coconut - you can just pluck the fruit you want! And they make for pretty cool building blocks, too.",
-        image: "fruity_leaves.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-07-24T14:00:00Z"),
-        title: "Custom Lobby Roles!",
-        description: "You can now promote (and demote) players in your custom lobbies! Co-Owners can use World Builder, edit Code Blocks and manage other world settings. Moderators can kick, ban and unban players. More custom-lobby upgrades coming soon!",
-        image: "world_roles.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-07-16T14:48:00Z"),
-        title: "Solos/Duos Bedwars Map!",
-        description: "Try the new Bedwars map: Siege!",
-        image: "bedwars_siege.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_duo"
-          }
-        }
-      }, {
-        date: new Date("2025-07-14T11:00:00Z"),
-        title: "Rocket Obby Map!",
-        description: "New rocket obby map! It's a bit harder than the original map, try it out now!",
-        image: "rocket_parkour_january.jpg",
-        author: "Tom",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "rocketParkour_january"
-          }
-        }
-      }, {
-        date: new Date("2025-07-14T10:00:00Z"),
-        title: "\ud83d\udcf2 iOS Mobile App",
-        description: "Bloxd.io has landed on the Apple App Store! Download it by clicking the button below or searching bloxd.io on the Apple App Store! Please leave us a review if you enjoy playing bloxd!",
-        image: "AppleAppQRCode.jpg",
-        onClickImage: {
-          type: "openAppStore",
-          store: "appStore",
-          placement: "update_log"
-        },
-        author: "Oliver",
-        callToAction: {
-          color: "blue",
-          label: "Get in on the Apple App Store",
-          action: {
-            type: "openAppStore",
-            store: "appStore",
-            placement: "update_log"
-          }
-        }
-      }, {
-        date: new Date("2025-07-03T13:00:00Z"),
-        title: "Jungle Update!",
-        description: "Jungle biomes can now be found in Bloxd! Explore the dense foliage to find jungle ruins, mango trees, wildcats and gorillas! You can tame wildcats with meat, and they'll get the zoomies if you feed them a very special plant... The gorillas may look friendly, but don't underestimate them! They're pretty strong, they'll throw mangoes your way if you get too close, and if defeated, they'll drop bananas. But what do bananas do? Well, you'll have to find out for yourself! (Hint: they give Gorillas a special power no other mobs have...)",
-        image: "jungle.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2025-06-20T12:00:00Z"),
-        title: "Sleeping \ud83d\udca4",
-        description: "You can now sleep on beds! Curl up on a Leaf Bed, Wool Bed, or Strong Bed to get some rest. When you wake pick a perk; the sturdier the bed, the longer that perk sticks around!",
-        image: "sleeping.jpg",
-        author: "Oliver",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2025-06-16T11:00:00Z"),
-        title: "New Bedwars Maps!",
-        description: "Two new Bedwars Trios/Squads maps - Rooftops and Tavern. Thanks to those who participated in the beta test, your feedback was super helpful! More Solos/Duos maps coming soon!",
-        image: "bedwars_tavern_rooftops.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2025-06-02T12:00:00Z"),
-        title: "Chalk Blocks!",
-        description: "An update for the builders out there. This update adds a decorative chalk block (find it at the bottom of rivers). Colour it for some juicy pastel colours, and craft it for some bricks! Complete with equivalent slabs.",
-        image: "ChalkAndColouredChalk-compressed.png",
-        author: "Arthur"
-      }, {
-        date: new Date("2025-06-02T11:59:00Z"),
-        title: "\ud83d\udcf2 Android App Update (v1.1)",
-        description: "Bloxd.io has been updated on the Play Store! Make sure to get the update if you have already downloaded the app!\n\n- Added Google sign-in\n- Fixed issue where navigation bar wouldn't disappear\n- Fixed issue where hotbar was appearing too far up the screen\n- Fixed issue affecting performance",
-        image: "AndroidAppQRCodeUpdateLog.jpg",
-        onClickImage: {
-          type: "openAppStore",
-          store: "googlePlay",
-          placement: "update_log"
-        },
-        author: "Oliver",
-        callToAction: {
-          color: "blue",
-          label: "Get in on Play Store",
-          action: {
-            type: "openAppStore",
-            store: "googlePlay",
-            placement: "update_log"
-          }
-        }
-      }, {
-        date: new Date("2025-05-30T12:00:00Z"),
-        title: "Knight Sword, Golem Pickaxe and Fur Armour!",
-        description: "A bunch of new items have dropped in Bloxd! Draugr Knights now carry a new sword - it's more powerful than a Diamond Sword, and it has knockback too! Golems now drop Golem Eyes, which can be used to craft a Golem Pickaxe. This special pickaxe has a chance to drop Moonstone Fragments when mining ores. Fur can now be used to craft Spiked Boots that do stomp damage when falling on enemies, and a Fur Chestplate that reduces knockback. And there's more to come! What unique items would you like us to add next? Let us know!",
-        image: "unique_tools_and_armour.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-05-30T11:00:00Z"),
-        title: "Salvaging Table",
-        description: "Salvage your unwanted tools and armour to convert them back into resources. Salvage your minerals into Aura Fragments if you don't need them anymore.",
-        image: "salvaging_table.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-05-23T12:00:00Z"),
-        title: "Enchanting Update!",
-        description: "An Enchanting Update is here! You can now enchant tools, bows and... sticks?? Also, Aura XP Orbs and Potions have also been added to the game. Find orbs randomly when grinding for Aura and use them to craft these new potions! They can also be found in the creative menu.",
-        image: "enchanting_p2.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-05-16T13:00:00Z"),
-        title: "Wildlife Update!",
-        description: "Wolves, Bears, Deer and Stags have all appeared in the new and improved Pine Forests! You can tame Wolves using Bones, and they'll defend you loyally to the death. They'll also persist between play sessions, so no need to worry about losing your pets while you're offline. Bears and Stags may seem cute, but careful - they're pretty territorial! Pine trees also have a new look, and you can find new flora on the forest floor. We've also heard rumours of a mythical beast that roams these forests, but we haven't seen one yet... Maybe you can find them? Send us a screenshot if you do!",
-        image: "wildlife_update.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-05-15T13:00:00Z"),
-        title: "Enchanting is FINALLY here!",
-        description: 'Enchanting has finally arrived! You can collect "Aura XP" by mining and smelting ores, killing mobs and farming in order to enchant your items at the new Enchanting Tables! Upgrade your sword and armour to make them more powerful!',
-        image: "enchanting.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-05-15T12:00:00Z"),
-        title: "\ud83d\udcf2 Android Mobile App",
-        description: "Bloxd.io has landed on the Play Store! Download it by clicking the button below or searching bloxd.io on the Play Store! Please leave us a review if you enjoy playing bloxd!\n\nWe will be releasing on the Apple App Store soon!",
-        image: "AndroidAppQRCodeUpdateLog.jpg",
-        onClickImage: {
-          type: "openAppStore",
-          store: "googlePlay",
-          placement: "update_log"
-        },
-        author: "Oliver",
-        callToAction: {
-          color: "blue",
-          label: "Get in on Play Store",
-          action: {
-            type: "openAppStore",
-            store: "googlePlay",
-            placement: "update_log"
-          }
-        }
-      }, {
-        date: new Date("2025-05-02T12:00:00Z"),
-        title: "Frozen Badlands!",
-        description: "Hostile mobs have made their way to the surface... and they've brought a new biome with them - the Frozen Badlands! Explore this new biome to find a new tree type, new blocks, and new mobs. Pay special attention for the Draugr Knight, which will now spawn deep in caves too. Knights are the apex predator of Bloxd - they're fast, agile and carry a Diamond Sword. They're absolutely vicious, but if you manage to conquer them in combat, you'll get a Diamond Fragment for your troubles. Good luck! (You'll need it...)",
-        image: "frozen_badlands.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2025-05-01T12:00:00Z"),
-        title: "Publish Your Own Game!",
-        description: "We've added the ability for any player to publish their own games! You can explore games made by player by clicking the button bellow!",
-        image: "customGameList.jpg",
-        author: ["Slushie", "Oliver"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "navigate",
-            to: "/custom-games"
-          }
-        }
-      }, {
-        date: new Date("2025-04-24T12:00:00Z"),
-        title: "Spawner Blocks in Ruins!",
-        description: "Mob Spawners have been added to Ruins! They've been carefully placed to induce maximum rage, so prepare yourself to get shot off tall ledges by Draugr Skeletons at least 10 times... (Hopefully the loot will make it worthwhile!)",
-        image: "spawner_blocks_in_ruins.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2025-04-17T12:00:00Z"),
-        title: "Mob Spawner Blocks!",
-        description: "Fed up of using Code Blocks to spawn mobs? Now you can use Mob Spawner Blocks! These blocks will spawn mobs of your choice when placed. They haven't made their way into the Mysterious Ruins yet, but dont' worry, they'll be there soon!",
-        image: "mob_spawner_blocks.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_creative"
-          }
-        }
-      }, {
-        date: new Date("2025-04-11T12:00:00Z"),
-        title: "Draugr Skeletons!",
-        description: "Uh oh - Draugr Skeletons are here to cause more chaos in caves! They drop Bones, which can be used to craft Bone Meal - use this to grow your crops faster. Approach them with caution though, since they almost never miss! (If they accidentally hit a Cave Golem or Draugr Zombie, expect a crazy brawl to break out...)",
-        image: "draugr_skeletons.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2025-04-04T13:00:00Z"),
-        title: "Draugr Zombies!",
-        description: "Draugr Zombies have risen from the dead! They've joined forces with Cave Golems to patrol caves for trespassers, and drop Rotten Flesh, Iron Fragments and Gold Fragments on death. Luckily for you, they haven't found their way to the surface. (For now...)",
-        image: "draugr_zombies.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2025-04-03T11:00:00Z"),
-        title: "Game Competition Winners",
-        description: "We held a competition for which player could make the best game (on our discord server). The winners are out - Mines Simulator, Lava Shootout, Tower of Difficulty, and Mushroom Parkour.",
-        image: "lava_shootout.jpg",
-        author: ["Slushie", "Arthur"]
-      }, {
-        date: new Date("2025-03-25T11:00:00Z"),
-        title: "More Custom Maps!",
-        description: "You can now create custom maps for Cube Warfare, Bridge, Rocket Spleef and Rocket Obby! Use the Custom Lobby Block in the creative menu to create your own map. (So many gamemodes omg!)",
-        image: "custom_maps.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-03-21T14:00:00Z"),
-        title: "Custom Skywars Maps",
-        description: "You can now create your own Custom Skywars Maps and use them in Custom Lobbies! Use the Custom Lobby Block in the creative menu to create your own map. (Already? Bedwars only came out yesterday! The devs always cook!)",
-        image: "custom_skywars_maps.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-03-20T14:00:00Z"),
-        title: "Custom Bedwars Maps!",
-        description: "You can now create your own Custom Bedwars Maps and use them in Custom Lobbies! Use the Custom Lobby Block in the creative menu to create your own map. (You can now stop asking us for a new Duos map...)",
-        image: "custom_bedwars_maps.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-03-20T13:00:00Z"),
-        title: "Flat & One Block Wide Worlds!",
-        description: 'You can now create flat and one block wide worlds! Choose them in the "Map Type" dropdown when creating a world.',
-        image: "world_variations.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-03-18T13:00:00Z"),
-        title: "New Create Lobby UI",
-        description: "The Create Lobby UI has been redesigned! Easily set up your lobby right from the get-go however you want. Also, you can now create a World with a custom schematic to automatically build it for you!",
-        image: "create_lobby_ui.jpg",
-        author: "Oliver"
-      }, {
-        date: new Date("2025-03-18T12:59:00Z"),
-        title: "WorldBuilder and Schematics are available in worlds!",
-        description: "World owners can now use WorldBuilder and Schematics in their worlds! Use //help in chat to see the available commands.",
-        image: "worldbuilder.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-03-07T13:00:00Z"),
-        title: "Cave Golems!",
-        description: "Hostile mobs are here! You can find Cave Golems underground, trying to protect their precious ores. They're pretty tough, but they drop Moonstone Fragments when defeated. Be warned, though, dark times are ahead...",
-        image: "cave_golems.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-02-25T10:00:00Z"),
-        title: "New Defusal Map: Luna Borough",
-        description: "A new map has been added to Defusal! Play in the streets of Luna Borough.",
-        image: "defusal_lunaborough.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-02-24T11:00:00Z"),
-        title: "Bedwars Update - The Lucky Rebalance!",
-        description: "Fall damage has been added to bedwars! Also, a bunch of rebalancing, quality of life updates and new lucky items have been added!",
-        image: "bedwars_2.jpg",
-        author: ["pixelbaker", "Slushie"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2025-02-24T10:59:00Z"),
-        title: "Code Blocks!",
-        description: "Code blocks, along with press to code boards, let world owners write code that makes things happen in-game. We've just added setBlock and more stuff is coming soon. Visit the code channels in discord for more information or to leave feedback and feature requests!",
-        image: "code_block.jpg",
-        author: "Tom",
-        callToAction: {
-          color: "blue",
-          label: "More Info",
-          action: {
-            type: "openUrl",
-            url: "https://github.com/Bloxdy/code-api"
-          }
-        }
-      }, {
-        date: new Date("2025-02-20T12:00:00Z"),
-        title: "Smarter Mobs \ud83e\udde0",
-        description: "The IQ of mobs has just gone up! Mobs have learnt to walk more gracefully, and will run away when you attack them. They'll also look in the direction they're about to move. Rumour has it that they're preparing for something scary that's about to arrive...",
-        image: "smarter_mobs.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-02-20T09:00:00Z"),
-        title: "Toggle fall damage in worlds!",
-        description: "Worlds owners can now enable fall damage for all players. Let us know in Discord if fall damage should be in other games.",
-        image: "fall_damage.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-02-13T11:00:00Z"),
-        title: "Chili Peppers!",
-        description: "Chili Pepper Plants are now in Desert biomes! Harvest them for Chili Peppers, which give you Heat Resistance when you eat them. Chili Peppers can also be brewed into Heat Resistance Potions. So, next time you feel like snorkeling in Lava on the hunt for Magma Blocks, make sure to pack a lunchbox filled with spicy Chili Peppers! (Just be careful not to run out during your sizzling-hot scuba dive...)",
-        image: "chili_peppers.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-02-10T09:55:00Z"),
-        title: "Bouncy mushrooms!",
-        description: "You can find these mushrooms as a rare spawn in forest biomes, or in the creative menu. Bounce away on them - and see what happens when you bunnyhop on one! This update also brings a particle effect for standard bunnyhops.",
-        image: "mushroom-compressed.jpg",
-        author: "Arthur"
-      }, {
-        date: new Date("2025-02-07T09:55:00Z"),
-        title: "Super Rank - Gifting and CrazyGames!",
-        description: "Super rank can now be gifted to any player, and can be purchased on crazygames or bloxd.io. Give your friends the ability to wear capes and fancy name tags!",
-        image: "gifting.jpg",
-        author: "Tom"
-      }, {
-        date: new Date("2025-02-06T17:00:00Z"),
-        title: "New Game Popup",
-        description: "The Game Popup has been redesigned! Also Custom Lobbies are now displayed in their respective Game Popups instead of being grouped in the Worlds Popup (which has been retired, rest in peace).",
-        image: "new_game_popup.jpg",
-        author: "Oliver"
-      }, {
-        date: new Date("2025-01-31T15:00:00Z"),
-        title: "Lava!",
-        description: "Lava pits now spawn in all biomes! You can fill buckets with Lava and use it to create Magma, or pour Water on it to create Obsidian. Be careful though, Lava is pretty hot to touch! You'll need to craft an Obsidian Boat to withstand the heat...",
-        image: "lava.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-01-29T11:00:00Z"),
-        title: "Fog! \ud83c\udf2b\ufe0f",
-        description: "A mysterious fog has descended upon Bloxd, adding some atmosphere and taking the edge off chunks loading in the distance. It's disabled by default but you can enable it in 'Graphics' settings.",
-        image: "fog.jpg",
-        author: "Oliver"
-      }, {
-        date: new Date("2025-01-22T10:00:00Z"),
-        title: "Bedwars Trios & Lucky Items Update!",
-        description: "Bedwars Trios is now available! Play with two friends to take down the enemy teams. Also, lucky items have been rotated!",
-        image: "bedwars_trios.jpg",
-        author: "Slushie",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_trio"
-          }
-        }
-      }, {
-        date: new Date("2025-01-16T15:00:00Z"),
-        title: "New Limited-Time Game: Defusal",
-        description: "Defuse the spike before it explodes! Work with your team to plant the spike, or defend the spike sites from the attackers.",
-        image: "defusal.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-01-14T15:00:00Z"),
-        title: "New Capes!\u26a1",
-        description: "Super Rank just leveled up! Flaunt your style with vibrant colored name tags and brand-new capes. Don\u2019t ask how we squashed mobs into cape form, some things are better left unseen...",
-        image: "new_capes.jpg",
-        author: "Oliver",
-        callToAction: {
-          color: "gold",
-          label: "Get Super Rank",
-          action: {
-            type: "custom",
-            id: "superRankPitch"
-          }
-        }
-      }, {
-        date: new Date("2025-01-03T15:00:00Z"),
-        title: "Moonstone Axe!",
-        description: "Ever wanted to chop down an entire forest in Bloxd? Now you can with a Moonstone Axe! This powerful tool can chop down entire trees in one swing. It works on anything wooden, so you can use it to utterly demolish your friend's wood shack in seconds. (With their permission, of course!)",
-        image: "moonstone_axe_update.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2024-12-20T15:00:00Z"),
-        title: "Sheep!",
-        description: "Sheep have joined Cows and Pigs to complete the farmyard trio! They can be farmed for mutton, or sheared for wool. That's not the last you'll see of the mobs though... Next year we'll be working on improving mob AI, making them persist in the world, as well as introducing some enemies for you to fight. Stay tuned!",
-        image: "sheep.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-12-19T15:00:00Z"),
-        title: "Cow Variations!",
-        description: "A new breed of cows has arrived in Bloxd! They've come with news that some of their friends will be arriving soon... Is this good or baaa'd news? Let us know what you think!",
-        image: "mob_variations.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-12-18T15:00:00Z"),
-        title: "New Cube Warfare Map: Snowbase",
-        description: "A new map has been added to Cube Warfare! Battle it out in this wintery map.",
-        image: "cube_warfare_snowbase.jpg",
-        author: "Slushie",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "shooting_ffa"
-          }
-        }
-      }, {
-        date: new Date("2024-12-12T14:00:00Z"),
-        title: "Mob Spawn Orbs!",
-        description: "Mob Spawn Orbs have been added to Creative and Plots! Throw them to summon mobs of your choice. Wanna make an awesome farm and fill it full of cows? Now you can! Wanna annoy your friends by swarming them with pigs? You can do that too!",
-        image: "mob_spawn_orbs.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_creative"
-          }
-        }
-      }, {
-        date: new Date("2024-12-11T15:00:00Z"),
-        title: "Bedwars Update: Map Variations, Sturdier Beds & New Lucky Items!",
-        description: "Variations have been added to Bedwars Maps, which will add unique twists to each game. Beds have become studier and Iron beds have been introduced. Lucky Items have also been rotated!",
-        image: "bedwars_variations.jpg",
-        author: ["pixelbaker", "Slushie"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2024-12-09T16:00:00Z"),
-        title: "World Customisation Update",
-        description: "More board shop options have been added to worlds! Items from Lucky Towers have also been added, which can be found in the creative menu. Also, a /worldborder command has been added, which can be used to restrict your world to a certain size.",
-        image: "boards_lucky_items.jpg",
-        author: ["Arthur", "Slushie"]
-      }, {
-        date: new Date("2024-12-03T18:00:00Z"),
-        title: "Cube Warfare New Teams Mode",
-        description: "Cube Warfare now has a new Teams mode! Join your friends to take down the enemy team. Guns have also been improved too! Most guns have a higher fire rate and easier recoil control.",
-        image: "cube_warfare_teams.jpg",
-        author: "Slushie",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "shooting_tdm"
-          }
-        }
-      }, {
-        date: new Date("2024-12-02T16:30:00Z"),
-        title: "Paintball Kits",
-        description: "Paintball kits have been added! Choose from a variety of weapons and brand new explosives to suit your playstyle.",
-        image: "paintball_kits.jpg",
-        author: "Slushie",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "paintball"
-          }
-        }
-      }, {
-        date: new Date("2024-11-29T13:00:00Z"),
-        title: "Cows!",
-        description: "Cows have come to Bloxd to keep the pigs company! Farm them for tasty steak, or milk them with an empty bottle for cleansing milk potions.",
-        image: "cows.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-11-27T10:00:00Z"),
-        title: "New Bedwars Map: Ahoy & Lucky Item Rotation",
-        description: "Arrr! A new map has been added to Bedwars Squads! Lucky Items have also been rotated!",
-        image: "bedwars_ahoy.jpg",
-        author: ["pixelbaker", "Slushie"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2024-11-21T11:00:00Z"),
-        title: "New Limited-Time Game: Paintball",
-        description: "Added a new limited time game: Paintball!",
-        image: "paintball.jpg",
-        author: "Slushie",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "paintball"
-          }
-        }
-      }, {
-        date: new Date("2024-11-20T11:00:00Z"),
-        title: "Pigs!",
-        description: "Mobs are finally here! Be on the lookout for Pigs in grassy biomes. Maybe they'll be joined by Cows and Sheep soon? Or, perhaps there's something a little less friendly on the horizon... Let us know what you'd like to see!",
-        image: "pigs.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-11-13T15:00:00Z"),
-        title: "New Pre-Game Lobby",
-        description: "The pre-game lobby for multiple game modes has been improved for a faster, smoother experience.",
-        image: "pre_game_lobby.jpg",
-        author: ["pixelbaker", "Slushie"]
-      }, {
-        date: new Date("2024-11-13T14:00:00Z"),
-        title: "Lucky Items in Bedwars!",
-        description: "Lucky Items have been added to Bedwars! These limited-time items will rotate every few weeks!",
-        image: "lucky_items.jpg",
-        author: ["pixelbaker", "Slushie"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2024-10-29T11:00:00Z"),
-        title: "New Bedwars Map: Pagoda",
-        description: "A new map has been added to Bedwars Squads! Enjoy the beloved scenery of these beautiful buildings. This update also includes a series of performance improvements and quality of life changes across all Bedwars modes.",
-        image: "bedwars_pagoda.jpg",
-        author: ["pixelbaker", "Slushie"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2024-10-25T12:00:00Z"),
-        title: "Parties\ud83d\udd7a",
-        description: "Join a Party with friends to play together! Parties can be created in the Social Bar next to your friends list.",
-        image: "parties.jpg",
-        author: "Oliver"
-      }, {
-        date: new Date("2024-10-25T11:00:00Z"),
-        title: "New Bedwars Update!",
-        description: "Tiered upgrades, optimised shop, and rebalanced resources for smoother, competitive gameplay.",
-        image: "bedwars_update.jpg",
-        author: "pixelbaker",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2024-10-23T12:00:00Z"),
-        title: "Corn!",
-        description: "Corn plants can now be found in meadow biomes! Eat corn to gain a shield buff, or brew corn using a potion table to get shield potions.",
-        image: "corn.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-10-21T15:00:00Z"),
-        title: "Lootable Ruins",
-        description: "More ruins have appeared, and now they have treasure! Find them in open-world games for a chance to get rare items.",
-        image: "lootable_ruins.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-10-21T12:00:00Z"),
-        title: "Spikes to trap your enemies!",
-        description: "Spikes have been added to the game! Tiers range from wood to diamond. Special kill spikes are available in worlds lobbies for instakill setups ;)",
-        image: "spikes-compressed.jpg",
-        author: "Arthur"
-      }, {
-        date: new Date("2024-10-18T08:00:00Z"),
-        title: "Bedwars Solos is back!",
-        description: "Bedwars Solos is back! A true test of your PvP skills - can you win without a team to back you up?",
-        image: "bedwars_solos.jpg",
-        author: "Slushie",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_solo"
-          }
-        }
-      }, {
-        date: new Date("2024-10-16T14:00:00Z"),
-        title: "Lucky Towers Major Update",
-        description: "Lucky Towers has received a huge update! Lots of new maps, alongside brand new events and even more special items!",
-        image: "lucky_towers_update.jpg",
-        author: "Slushie",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "luckyTowers"
-          }
-        }
-      }, {
-        date: new Date("2024-10-11T14:00:00Z"),
-        title: "Bunny Hop Counter",
-        description: "A bunny hop counter has been added to track your bunny hops. Go parkour with greater certainty!",
-        image: "bhopimage.jpg",
-        author: "Arthur"
-      }, {
-        date: new Date("2024-10-04T14:00:00Z"),
-        title: "Mysterious Ruins",
-        description: "Small ruins have started appearing in plains and forest biomes. Who built them? What are they for? No one knows...",
-        image: "small_ruins.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-10-03T14:00:00Z"),
-        title: "Meadows",
-        description: "Seek out these rare biomes for the abundance of flowers, tall grass and great maple trees!",
-        image: "meadows.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-09-24T14:00:00Z"),
-        title: "Limited-Time Game: Rocket Obby",
-        description: "Use rocket jumps to beat a new category of challenging maps",
-        image: "rocket_parkour.jpg",
-        author: "Tom",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "rocketParkour"
-          }
-        }
-      }, {
-        date: new Date("2024-09-19T16:00:00Z"),
-        title: "Great Maples",
-        description: "Keep an eye out for the rare Great Maple Tree in plains and forest biomes!",
-        image: "great_maples.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-09-19T15:00:00Z"),
-        title: "Friends!",
-        description: "You can now become friends with your fellow Bloxd players! On the right of the Home Page you will see your list of requests and friends, and if a friend online you can quickly join their lobby!",
-        image: "friends.jpg",
-        author: "Oliver"
-      }, {
-        date: new Date("2024-09-18T15:00:00Z"),
-        title: "Doodle Cube Update and Duos Mode!",
-        description: "Doodle Cube has been updated with new features and a new duos mode!",
-        image: "doodleUpdate.jpg",
-        author: "stardue",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "doodle_solo"
-          }
-        }
-      }, {
-        date: new Date("2024-09-17T12:00:00Z"),
-        title: "Guns in Worlds",
-        description: "Guns are now available in worlds lobbies! Access them in the creative menu, or create board shops to give them out :)",
-        image: "GunsInWorlds.jpg",
-        author: "Arthur"
-      }, {
-        date: new Date("2024-09-16T12:00:00Z"),
-        title: "Cherry Blossom Forests",
-        description: "Cherry Blossom Forests can now be found in open-world games! Find these rare biomes for cherries, new wood types, and beautiful scenery.",
-        image: "cherry_blossom_biome.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-09-04T12:00:00Z"),
-        title: "Limited-Time Game: Solo Bingo",
-        description: "Bingo is back! Play it solo and try to get a bingo before time runs out.",
-        image: "bingoSoloRelease.jpg",
-        author: "pixelbaker",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bingo"
-          }
-        }
-      }, {
-        date: new Date("2024-08-30T15:00:00Z"),
-        title: "Rocket Spleef Major Update",
-        description: "Added more kits, more items, more TNT, and a new map!",
-        image: "rocket_spleef_burger.jpg",
-        author: "Tom",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "rocketSpleef"
-          }
-        }
-      }, {
-        date: new Date("2024-08-19T16:30:00Z"),
-        title: "New Limited-Time Game: Rush Racing",
-        description: "Added a new limited time game: Rush Racing!",
-        image: "rush_racing.jpg",
-        author: "stardue"
-      }, {
-        date: new Date("2024-08-19T16:29:00Z"),
-        title: "Rocket Spleef Returns",
-        description: "The limited time mode Rocket Spleef is back! Tell us in discord what features you want to add or change.",
-        image: "rocket_spleef.jpg",
-        author: "Tom",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "rocketSpleef"
-          }
-        }
-      }, {
-        date: new Date("2024-08-14T17:07:00Z"),
-        title: "Colored Concrete Slabs",
-        description: "Colored concrete slabs have been added to the game! You can make them by crafting two colored concrete blocks together.",
-        image: "colored_concrete_slabs.jpg",
-        author: "stardue"
-      }, {
-        date: new Date("2024-08-14T17:00:00Z"),
-        title: "Started Update Log"
-      }];
+    var aZ = QZ(74),
+      sZ = QZ(1360),
+      GZ = QZ.n(sZ),
+      pZ = QZ(6058),
+      yZ = QZ(23),
+      rZ = QZ(3205),
+      NZ = QZ(5837),
+      gZ = QZ(2694),
+      IZ = QZ(20),
+      CZ = QZ(2593),
+      KZ = QZ(42828),
+      vZ = QZ(4072),
+      uZ = QZ(5987),
+      qZ = QZ(5350),
+      zZ = QZ(5339),
+      hZ = QZ(5333),
+      oZ = QZ(7009),
+      nZ = QZ(42830),
+      JZ = QZ(3174),
+      cZ = QZ(2696),
+      bZ = QZ(42852);
+    const AZ = 15e3,
+      WZ = 6e4;
+    QZ(42855);
+    var SZ = QZ(1395);
 
-    function Gi(ii) {
-      const ui = Date.now();
-      let Ui = null;
-      for (const ei of li) ei.date.getTime() > ui || void 0 !== ei.showIf || ii && !ii(ei) || (!Ui || ei.date.getTime() > Ui.date.getTime()) && (Ui = ei);
-      return Ui
+    function LZ(ZZ) {
+      for (let QZ = ZZ.length - 1; QZ >= 0; QZ--) {
+        const aZ = "string" === typeof(fZ = ZZ[QZ]) ? fZ : "str" in fZ && "string" === typeof fZ.str ? fZ.str : "";
+        if ("" !== aZ.trim()) return aZ
+      }
+      var fZ;
+      return ""
     }
-  }
+
+    function eZ(ZZ) {
+      let {
+        messages: fZ,
+        reportedPlayers: QZ,
+        linesLimited: sZ = !1
+      } = ZZ;
+      const GZ = function(ZZ, fZ) {
+        const [QZ, sZ] = (0, aZ.useState)(null), [GZ, pZ] = (0, aZ.useState)(0);
+        (0, aZ.useEffect)((() => {
+          if (fZ) return (0, bZ.l)((() => {
+            sZ(performance.now())
+          }))
+        }), [fZ]);
+        const yZ = performance.now(),
+          rZ = null !== QZ && yZ - QZ < WZ,
+          NZ = Math.min(rZ ? 6 : 3, ZZ.length);
+        let gZ = 0;
+        for (; gZ < NZ && yZ - ZZ[gZ].receivedAt < AZ;) gZ++;
+        const IZ = gZ > 0 ? ZZ[gZ - 1].receivedAt + AZ : 1 / 0,
+          CZ = Math.min(IZ, rZ ? QZ + WZ : 1 / 0);
+        return (0, aZ.useEffect)((() => {
+          if (!fZ || CZ === 1 / 0) return;
+          const ZZ = setTimeout((() => {
+            pZ((ZZ => ZZ + 1))
+          }), Math.max(0, Math.ceil(CZ - performance.now())));
+          return () => {
+            clearTimeout(ZZ)
+          }
+        }), [fZ, CZ, GZ]), fZ ? gZ : void 0
+      }(fZ, sZ);
+      return (0, SZ.jsx)(SZ.Fragment, {
+        children: fZ.map(((ZZ, fZ) => (0, SZ.jsx)(MZ, {
+          message: ZZ,
+          reportedPlayers: QZ,
+          hidden: void 0 !== GZ && fZ >= GZ
+        }, ZZ.clientChatMsgId)))
+      })
+    }
+    const MZ = (0, aZ.memo)((function(ZZ) {
+      var fZ;
+      let {
+        message: QZ,
+        reportedPlayers: sZ,
+        hidden: bZ
+      } = ZZ;
+      const AZ = (0, aZ.useRef)(null),
+        [WZ] = (0, aZ.useState)(JZ.l),
+        eZ = (0, aZ.useRef)(!1);
+      eZ.current ||= bZ;
+      const {
+        author: MZ
+      } = QZ, XZ = null === MZ || void 0 === MZ ? void 0 : MZ.id, dZ = null !== (fZ = null === MZ || void 0 === MZ ? void 0 : MZ.name) && void 0 !== fZ ? fZ : void 0, EZ = (0, gZ.b)(dZ), tZ = null !== MZ && void 0 !== MZ && MZ.profileEffect ? vZ.g[MZ.profileEffect] : void 0, iZ = null !== MZ && !MZ.local, {
+        worldCodeLineId: HZ
+      } = QZ, PZ = (0, cZ.f)("hiddenPlayerNames", (ZZ => (0, uZ.i)(iZ, dZ, ZZ))), UZ = null === QZ.serverChatMsgId || null === MZ ? null : {
+        text: LZ(QZ.content),
+        hiddenFromReplay: QZ.hiddenFromReplay,
+        serverChatMsgId: QZ.serverChatMsgId,
+        authorId: MZ.id
+      }, kZ = (0, NZ.l)(iZ && null !== dZ && void 0 !== dZ ? dZ : null), VZ = (0, hZ.g)(AZ);
+      (0, aZ.useEffect)((() => () => {
+        hZ.e.closeIfOwner(AZ)
+      }), []);
+      const DZ = null !== MZ && null !== HZ,
+        YZ = [];
+      iZ && null !== UZ && !sZ.includes(XZ) && YZ.push({
+        icon: "flag",
+        text: DZ ? "general:reportPlayer" : "general:report",
+        onClick: () => {
+          yZ.l.jI("OpenReportMenu", {
+            playerEId: XZ,
+            playerName: dZ,
+            hg: UZ,
+            serverChatMsgId: UZ.serverChatMsgId
+          })
+        }
+      }), null !== HZ && YZ.push({
+        icon: "flag",
+        text: DZ ? "general:reportGameMessage" : "general:report",
+        onClick: () => {
+          yZ.l.jI("OpenReportMenu", {
+            playerEId: null,
+            playerName: void 0,
+            hg: {
+              text: (0, pZ.f)(QZ.content),
+              hiddenFromReplay: QZ.hiddenFromReplay
+            },
+            serverChatMsgId: HZ
+          })
+        }
+      });
+      const OZ = iZ && void 0 !== dZ ? (0, oZ.e)(kZ, dZ, UZ) : [];
+      return (0, SZ.jsxs)("div", {
+        ref: AZ,
+        className: GZ()("MessageWrapper", {
+          ChatMsgSelectWrapper: XZ,
+          Still: WZ || eZ.current,
+          HiddenLine: bZ
+        }),
+        "data-replay-hidden": QZ.hiddenFromReplay ? "" : void 0,
+        onContextMenu: PZ ? ZZ => {
+          (0, qZ.e)(AZ, ZZ, {
+            ...(0, uZ.h)(XZ, dZ),
+            showLocation: !1,
+            status: null,
+            extraActions: YZ,
+            moderationActions: (0, nZ.e)(dZ),
+            friendRequestSource: "chat"
+          }, IZ.e.get("isTouchScreen"))
+        } : void 0,
+        onPointerDown: PZ ? ZZ => {
+          (0, zZ.c)(ZZ, (() => (0, uZ.h)(XZ, dZ).playerSocialPreview))
+        } : void 0,
+        children: [tZ && (0, SZ.jsx)(tZ, {
+          className: "ChatMessageBackground",
+          simple: !0
+        }), (iZ || null !== HZ) && !VZ && (0, SZ.jsx)(KZ.e, {
+          className: "ChatFloatingActions",
+          triggerElementRef: AZ,
+          options: [...YZ.map((ZZ => {
+            let {
+              icon: fZ,
+              text: QZ,
+              onClick: aZ
+            } = ZZ;
+            return {
+              icon: fZ,
+              text: QZ,
+              onPointerDown: aZ
+            }
+          })), ...OZ, {
+            icon: "user-plus",
+            text: "socialBar:sendFriendRequest",
+            onPointerDown: ZZ => {
+              (0, rZ.l)(dZ, "chat")
+            },
+            analyticsClick: {
+              id: "social.add_friend",
+              value: "chat"
+            },
+            show: PZ && "blocked" !== kZ
+          }]
+        }), (0, SZ.jsx)(CZ.c, {
+          text: QZ.content,
+          friendBadgeFor: EZ ? dZ : void 0
+        }, QZ.clientChatMsgId)]
+      }, QZ.clientChatMsgId)
+    }))
+  },
+  43019: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      CodeEditor: () => ys
+    });
+    var aZ = QZ(74),
+      sZ = QZ(5822),
+      GZ = QZ(23),
+      pZ = QZ(1900),
+      yZ = QZ(2637),
+      rZ = QZ(43028),
+      NZ = QZ(43049),
+      gZ = QZ(2696),
+      IZ = QZ(3493),
+      CZ = QZ(1428),
+      KZ = QZ(1581),
+      vZ = QZ(7453),
+      uZ = QZ(4573),
+      qZ = QZ(1909),
+      zZ = QZ(116),
+      hZ = QZ(2611),
+      oZ = QZ(1923),
+      nZ = QZ(1360),
+      JZ = QZ.n(nZ),
+      cZ = QZ(1509),
+      bZ = QZ(746),
+      AZ = QZ(764),
+      WZ = QZ(4571),
+      SZ = QZ(43066),
+      LZ = QZ(164),
+      eZ = QZ(42202),
+      MZ = QZ(167),
+      XZ = QZ(1829),
+      dZ = QZ(1791),
+      EZ = QZ(1782),
+      tZ = QZ(4500),
+      iZ = QZ(1395);
+
+    function HZ(ZZ) {
+      let {
+        peers: fZ
+      } = ZZ;
+      const [QZ, sZ] = (0, aZ.useState)(null), GZ = (0, gZ.i)("players"), pZ = (0, aZ.useRef)(fZ);
+      fZ.length > 0 && (pZ.current = fZ);
+      const yZ = pZ.current;
+      return 0 === yZ.length ? null : (0, iZ.jsx)("div", {
+        className: "CodeEditorPresence",
+        children: yZ.map((ZZ => {
+          var fZ, aZ;
+          const pZ = null !== (fZ = null === (aZ = GZ.byId[ZZ.playerId]) || void 0 === aZ ? void 0 : aZ.cosmetics) && void 0 !== fZ ? fZ : {};
+          return (0, iZ.jsxs)("div", {
+            className: JZ()("PresenceIcon", {
+              Viewer: !ZZ.isEditor
+            }),
+            style: {
+              backgroundColor: ZZ.colour
+            },
+            onMouseEnter: () => {
+              sZ(ZZ.playerId)
+            },
+            onMouseLeave: () => {
+              sZ(null)
+            },
+            children: [(0, iZ.jsx)(tZ.d, {
+              cosmetics: pZ
+            }), QZ === ZZ.playerId && (0, iZ.jsx)("div", {
+              className: "PresenceTooltip",
+              style: {
+                backgroundColor: ZZ.colour
+              },
+              children: ZZ.playerName
+            })]
+          }, ZZ.playerId)
+        }))
+      })
+    }
+    var PZ = QZ(1144),
+      UZ = QZ(43052),
+      kZ = QZ(42828),
+      VZ = QZ(43070);
+
+    function DZ(ZZ) {
+      const fZ = ZZ.split("/"),
+        QZ = [];
+      for (let aZ = 1; aZ < fZ.length; aZ++) QZ.push(fZ.slice(0, aZ).join("/"));
+      return QZ
+    }
+
+    function YZ(ZZ) {
+      return ZZ.slice(ZZ.lastIndexOf("/") + 1)
+    }
+    var OZ = QZ(43060);
+    const FZ = (0, aZ.memo)((function(ZZ) {
+      var fZ;
+      let {
+        files: QZ,
+        activePath: sZ,
+        canEdit: GZ,
+        directoryLinked: pZ,
+        pluginNames: yZ,
+        activePluginName: rZ,
+        activePluginFile: NZ,
+        onSelect: gZ,
+        onSelectPlugin: IZ,
+        onCreate: CZ,
+        onRename: KZ,
+        onRenameFolder: vZ,
+        onDelete: uZ,
+        onToggleDirectorySync: zZ,
+        schematics: hZ,
+        onManageSchematic: oZ
+      } = ZZ;
+      const {
+        t: nZ
+      } = (0, cZ.J)(), JZ = null !== (fZ = (0, SZ.c)(QZ)) && void 0 !== fZ ? fZ : AZ.f, bZ = Object.keys(QZ), [LZ, MZ] = (0, aZ.useState)((() => new Set)), dZ = function(ZZ, fZ, QZ) {
+        const aZ = {
+          folders: new Map,
+          files: []
+        };
+        for (const pZ of ZZ) {
+          if (pZ === fZ) continue;
+          let ZZ = aZ;
+          for (const fZ of DZ(pZ)) {
+            let QZ = ZZ.folders.get(fZ);
+            QZ || (QZ = {
+              folders: new Map,
+              files: []
+            }, ZZ.folders.set(fZ, QZ)), ZZ = QZ
+          }
+          ZZ.files.push(pZ)
+        }
+        const sZ = [];
+        ZZ.includes(fZ) && sZ.push({
+          kind: "file",
+          path: fZ,
+          name: YZ(fZ),
+          depth: 0
+        });
+        const GZ = (ZZ, fZ) => {
+          const aZ = [...ZZ.folders.entries()].sort(((ZZ, fZ) => {
+            let [QZ] = ZZ, [aZ] = fZ;
+            return QZ.localeCompare(aZ)
+          }));
+          for (const [pZ, yZ] of aZ) {
+            const ZZ = QZ.has(pZ);
+            sZ.push({
+              kind: "folder",
+              path: pZ,
+              name: YZ(pZ),
+              depth: fZ,
+              collapsed: ZZ
+            }), ZZ || GZ(yZ, fZ + 1)
+          }
+          ZZ.files.sort(((ZZ, fZ) => ZZ.localeCompare(fZ)));
+          for (const QZ of ZZ.files) sZ.push({
+            kind: "file",
+            path: QZ,
+            name: YZ(QZ),
+            depth: fZ
+          })
+        };
+        return GZ(aZ, 0), sZ
+      }(bZ, JZ, LZ);
+      (0, aZ.useEffect)((() => {
+        MZ((ZZ => {
+          const fZ = new Set(ZZ);
+          let QZ = !1;
+          for (const aZ of DZ(sZ)) QZ = fZ.delete(aZ) || QZ;
+          return QZ ? fZ : ZZ
+        }))
+      }), [sZ]);
+      const tZ = bZ.length >= eZ.J,
+        HZ = (ZZ, fZ) => {
+          if (ZZ.length > WZ.v) return `Path must be at most ${WZ.v} characters`;
+          if (!(0, WZ.r)(ZZ)) return "Use a relative .js, .ts, or .d.ts path, e.g. lib/util.js";
+          if ("index.d.ts" === ZZ) return "index.d.ts cannot be the world-code entry";
+          const aZ = !!fZ && (0, SZ.e)(fZ, ZZ);
+          if (fZ && (0, SZ.h)(fZ) && !aZ) return `Cannot rename ${fZ} (only swapping ${AZ.f} and ${AZ.h} is allowed)`;
+          if (ZZ in QZ) return "A file with that path already exists";
+          if ((0, SZ.h)(ZZ) && !aZ) {
+            if ((ZZ === AZ.f ? AZ.h : AZ.f) in QZ) return `World code cannot have both ${AZ.f} and ${AZ.h}`
+          }
+          return null
+        },
+        PZ = ZZ => {
+          EZ.NotificationProvider.showInputPopup({
+            title: "codeEditor:newFile",
+            subtitle: "codeEditor:newFilePathHint",
+            placeholderText: "lib/util.js",
+            initialValue: void 0 === ZZ ? void 0 : `${ZZ}/`,
+            submitText: "general:create",
+            secondaryButtonText: "general:cancel",
+            middleScreenPopupContainerClassName: `FileTreePathPopup ${OZ.d}`,
+            validate: ZZ => HZ(ZZ)
+          }).getResult().then((ZZ => {
+            "notificationTornDown" !== ZZ && null !== ZZ && "submit" === ZZ.type && CZ(ZZ.value)
+          }))
+        },
+        kZ = ZZ => {
+          EZ.NotificationProvider.showInputPopup({
+            title: "codeEditor:renameFile",
+            subtitle: "codeEditor:newFilePathHint",
+            initialValue: ZZ,
+            submitText: "codeEditor:rename",
+            secondaryButtonText: "general:cancel",
+            middleScreenPopupContainerClassName: `FileTreePathPopup ${OZ.d}`,
+            validate: fZ => fZ === ZZ ? "That is already the file's path" : HZ(fZ, ZZ)
+          }).getResult().then((fZ => {
+            "notificationTornDown" !== fZ && null !== fZ && "submit" === fZ.type && KZ(ZZ, fZ.value)
+          }))
+        },
+        FZ = ZZ => {
+          const fZ = ZZ => ZZ.replace(/\/+$/, "");
+          EZ.NotificationProvider.showInputPopup({
+            title: "codeEditor:renameFolder",
+            subtitle: "codeEditor:renameFolderHint",
+            initialValue: ZZ,
+            submitText: "codeEditor:rename",
+            secondaryButtonText: "general:cancel",
+            middleScreenPopupContainerClassName: `FileTreePathPopup ${OZ.d}`,
+            validate: QZ => {
+              const aZ = fZ(QZ);
+              if (aZ === ZZ) return "That is already the folder's path";
+              for (const [fZ, sZ] of(0, SZ.k)(bZ, ZZ, aZ)) {
+                const ZZ = HZ(sZ, fZ);
+                if (null !== ZZ) return ZZ
+              }
+              return null
+            }
+          }).getResult().then((QZ => {
+            "notificationTornDown" !== QZ && null !== QZ && "submit" === QZ.type && vZ(ZZ, fZ(QZ.value))
+          }))
+        },
+        TZ = ZZ => {
+          EZ.NotificationProvider.showPromptPopup({
+            title: "codeEditor:deleteFile",
+            subtitle: "codeEditor:deleteFileConfirm",
+            textOpts: {
+              subtitle: {
+                path: ZZ
+              }
+            },
+            confirmText: "general:delete",
+            tone: "destructive",
+            cancelText: "general:cancel",
+            middleScreenPopupContainerClassName: OZ.d
+          }).getResult().then((fZ => {
+            !0 === fZ && uZ(ZZ)
+          }))
+        };
+      return (0, iZ.jsxs)("div", {
+        className: "CodeEditorFileTree",
+        children: [(0, iZ.jsxs)("div", {
+          className: "FileTreeHeader",
+          children: [(0, iZ.jsx)("span", {
+            children: "Files"
+          }), GZ && !tZ && (0, iZ.jsx)(qZ.o, {
+            className: "FileTreeHeaderButton",
+            onClick: () => {
+              PZ()
+            },
+            children: (0, iZ.jsx)(XZ.d, {
+              name: "plus"
+            })
+          })]
+        }), (0, iZ.jsxs)("div", {
+          className: "FileTreeList",
+          children: [dZ.map((ZZ => {
+            const fZ = ZZ.path;
+            if ("folder" === ZZ.kind) return (0, iZ.jsx)(mZ, {
+              path: fZ,
+              name: ZZ.name,
+              depth: ZZ.depth,
+              collapsed: ZZ.collapsed,
+              onToggle: () => {
+                var ZZ;
+                ZZ = fZ, MZ((fZ => {
+                  const QZ = new Set(fZ);
+                  return QZ.delete(ZZ) || QZ.add(ZZ), QZ
+                }))
+              },
+              canCreate: GZ && !tZ,
+              canRename: GZ,
+              onCreate: PZ,
+              onRename: FZ
+            }, `folder:${fZ}`);
+            const aZ = (0, SZ.h)(fZ),
+              pZ = AZ.f in QZ && AZ.h in QZ,
+              yZ = !aZ || pZ,
+              NZ = null === rZ && fZ === sZ;
+            return (0, iZ.jsx)(xZ, {
+              path: fZ,
+              label: ZZ.name,
+              depth: ZZ.depth,
+              isActive: NZ,
+              canRename: GZ,
+              onSelect: gZ,
+              onRename: kZ,
+              onDelete: TZ,
+              canDelete: yZ && GZ
+            }, fZ)
+          })), (0, iZ.jsxs)("div", {
+            className: "FileTreeHeader Secondary",
+            children: [(0, iZ.jsxs)("span", {
+              children: ["Schematics (", Object.keys(hZ).length, "/", VZ.e, ")"]
+            }), GZ && (0, iZ.jsx)(qZ.o, {
+              className: "FileTreeHeaderButton",
+              disabled: Object.keys(hZ).length >= VZ.e,
+              onClick: () => {
+                oZ("")
+              },
+              children: (0, iZ.jsx)(XZ.d, {
+                name: "plus"
+              })
+            })]
+          }), Object.keys(hZ).sort().map((ZZ => (0, iZ.jsx)(xZ, {
+            path: ZZ,
+            isActive: !1,
+            canRename: !1,
+            canDelete: !1,
+            onSelect: oZ
+          }, ZZ))), yZ.length > 0 && (0, iZ.jsxs)(iZ.Fragment, {
+            children: [(0, iZ.jsx)("div", {
+              className: "FileTreeHeader Secondary",
+              children: (0, iZ.jsx)("span", {
+                children: "Plugins"
+              })
+            }), yZ.map((ZZ => {
+              var fZ;
+              const QZ = UZ.e[ZZ],
+                aZ = Object.keys(null !== (fZ = null === QZ || void 0 === QZ ? void 0 : QZ.files) && void 0 !== fZ ? fZ : {
+                  "index.ts": ""
+                }).sort(((ZZ, fZ) => "index.ts" === ZZ ? -1 : "index.ts" === fZ ? 1 : ZZ.localeCompare(fZ)));
+              return (0, iZ.jsxs)("div", {
+                children: [(0, iZ.jsx)("div", {
+                  className: "FileTreePluginName",
+                  children: (0, SZ.t)(ZZ)
+                }), aZ.map((fZ => (0, iZ.jsx)(xZ, {
+                  path: fZ,
+                  nested: !0,
+                  isActive: rZ === ZZ && NZ === fZ,
+                  canRename: !1,
+                  onSelect: () => {
+                    IZ(ZZ, fZ)
+                  },
+                  canDelete: !1
+                }, fZ)))]
+              }, ZZ)
+            }))]
+          })]
+        }), (0, iZ.jsx)("div", {
+          className: "FileTreeFooter",
+          children: (0, iZ.jsx)(qZ.d, {
+            className: "FileTreeFooterButton",
+            onClick: zZ,
+            children: nZ(pZ ? "codeEditor:directorySyncUnlink" : "codeEditor:directorySyncLink")
+          })
+        })]
+      })
+    }));
+
+    function TZ(ZZ) {
+      return ZZ > 0 ? {
+        className: "Indented",
+        style: {
+          "--tree-depth": ZZ
+        }
+      } : {
+        className: void 0,
+        style: void 0
+      }
+    }
+
+    function RZ(ZZ) {
+      let {
+        depth: fZ
+      } = ZZ;
+      return (0, iZ.jsx)(iZ.Fragment, {
+        children: Array.from({
+          length: fZ
+        }, ((ZZ, fZ) => (0, iZ.jsx)("span", {
+          className: "FileTreeIndentGuide",
+          style: {
+            "--guide-level": fZ
+          }
+        }, fZ)))
+      })
+    }
+
+    function mZ(ZZ) {
+      let {
+        path: fZ,
+        name: QZ,
+        depth: aZ,
+        collapsed: sZ,
+        onToggle: GZ,
+        canCreate: pZ,
+        canRename: yZ,
+        onCreate: rZ,
+        onRename: NZ
+      } = ZZ;
+      const gZ = [];
+      pZ && gZ.push({
+        icon: "plus",
+        text: "codeEditor:newFile",
+        onPointerDown: () => {
+          rZ(fZ)
+        }
+      }), yZ && gZ.push({
+        icon: "pen",
+        text: "codeEditor:renameFolder",
+        onPointerDown: () => {
+          NZ(fZ)
+        }
+      });
+      const IZ = TZ(aZ);
+      return (0, iZ.jsxs)("div", {
+        className: JZ()("FileTreeItem FileTreeFolder", IZ.className),
+        style: IZ.style,
+        children: [(0, iZ.jsx)(RZ, {
+          depth: aZ
+        }), (0, iZ.jsxs)("button", {
+          type: "button",
+          className: "FileTreeItemName",
+          "aria-expanded": !sZ,
+          onClick: GZ,
+          children: [(0, iZ.jsx)(XZ.d, {
+            className: "FileTreeFolderCaret",
+            name: sZ ? "caret-right" : "caret-down"
+          }), (0, iZ.jsx)(XZ.d, {
+            className: "FileTreeFolderIcon",
+            name: sZ ? "folder" : "folder-open"
+          }), QZ]
+        }), (0, iZ.jsx)(lZ, {
+          path: fZ,
+          actions: gZ
+        })]
+      })
+    }
+
+    function lZ(ZZ) {
+      let {
+        path: fZ,
+        actions: QZ
+      } = ZZ;
+      const sZ = (0, aZ.useRef)(null);
+      return 0 === QZ.length ? null : (0, iZ.jsxs)("div", {
+        ref: sZ,
+        className: "FileTreeItemActions",
+        children: [(0, iZ.jsx)("button", {
+          type: "button",
+          className: "FileTreeActionMenuButton",
+          "aria-label": `Actions for ${fZ}`,
+          children: (0, iZ.jsx)(XZ.d, {
+            name: "ellipsis"
+          })
+        }), (0, iZ.jsx)(kZ.e, {
+          triggerElementRef: sZ,
+          options: QZ
+        })]
+      })
+    }
+
+    function xZ(ZZ) {
+      let {
+        path: fZ,
+        label: QZ = fZ,
+        depth: aZ = 0,
+        isActive: sZ,
+        canRename: GZ,
+        onSelect: pZ,
+        onRename: yZ,
+        onDelete: rZ,
+        canDelete: NZ,
+        nested: gZ
+      } = ZZ;
+      const IZ = [];
+      GZ && yZ && IZ.push({
+        icon: "pen",
+        text: "codeEditor:rename",
+        onPointerDown: () => {
+          yZ(fZ)
+        }
+      }), NZ && rZ && IZ.push({
+        icon: "xmark",
+        text: "general:delete",
+        onPointerDown: () => {
+          rZ(fZ)
+        }
+      });
+      const CZ = TZ(aZ);
+      return (0, iZ.jsxs)("div", {
+        className: JZ()("FileTreeItem", CZ.className, {
+          Active: sZ,
+          Nested: gZ
+        }),
+        style: CZ.style,
+        children: [(0, iZ.jsx)(RZ, {
+          depth: aZ
+        }), (0, iZ.jsx)("button", {
+          type: "button",
+          className: "FileTreeItemName",
+          title: QZ === fZ ? void 0 : fZ,
+          onClick: () => {
+            pZ(fZ)
+          },
+          children: QZ
+        }), (0, iZ.jsx)(lZ, {
+          path: fZ,
+          actions: IZ
+        })]
+      })
+    }
+    async function wZ(ZZ) {
+      const fZ = (0, SZ.c)(ZZ);
+      if (!fZ || "" === ZZ[fZ].trim()) return [];
+      const {
+        collectImportedWorldCodePluginNames: aZ
+      } = await Promise.all([QZ.e(363), QZ.e(364)]).then((() => QZ(55499)));
+      return (0, UZ.b)(aZ(ZZ))
+    }
+    var jZ = QZ(43072),
+      BZ = QZ(472),
+      Zf = QZ(1599);
+
+    function ff(ZZ, fZ) {
+      const QZ = Object.keys(ZZ),
+        aZ = Object.keys(fZ);
+      if (QZ.length !== aZ.length) return !1;
+      for (const sZ of QZ)
+        if (!(sZ in fZ) || ZZ[sZ] !== fZ[sZ]) return !1;
+      return !0
+    }
+
+    function Qf(ZZ, fZ) {
+      const QZ = [],
+        aZ = [],
+        sZ = [];
+      for (const GZ of Object.keys(fZ)) GZ in ZZ ? ZZ[GZ] !== fZ[GZ] && sZ.push(GZ) : QZ.push(GZ);
+      for (const GZ of Object.keys(ZZ)) GZ in fZ || aZ.push(GZ);
+      return QZ.sort(), aZ.sort(), sZ.sort(), {
+        creates: QZ,
+        deletes: aZ,
+        updates: sZ
+      }
+    }
+
+    function af(ZZ, fZ) {
+      var QZ;
+      const aZ = {
+          ...ZZ
+        },
+        sZ = (0, SZ.c)(fZ),
+        GZ = (0, SZ.c)(aZ);
+      if (AZ.f in aZ && AZ.h in aZ) {
+        const ZZ = null !== sZ && void 0 !== sZ ? sZ : AZ.h,
+          QZ = ZZ === AZ.f ? AZ.h : AZ.f;
+        var pZ;
+        if (!(ZZ in aZ)) aZ[ZZ] = null !== (pZ = fZ[ZZ]) && void 0 !== pZ ? pZ : "";
+        return delete aZ[QZ], aZ
+      }
+      var yZ;
+      return sZ && !(sZ in aZ) ? (GZ || (aZ[sZ] = null !== (yZ = fZ[sZ]) && void 0 !== yZ ? yZ : ""), aZ) : (GZ || sZ || (aZ[AZ.f] = null !== (QZ = aZ[AZ.f]) && void 0 !== QZ ? QZ : "", delete aZ[AZ.h]), aZ)
+    }
+
+    function sf(ZZ, fZ) {
+      const QZ = (0, SZ.c)(fZ),
+        aZ = AZ.f in fZ && AZ.h in fZ;
+      return ZZ.filter((ZZ => !(0, SZ.h)(ZZ) || (!!aZ || QZ !== ZZ)))
+    }
+    async function Gf(ZZ, fZ, aZ) {
+      const sZ = ZZ.getLobbyFiles(),
+        GZ = (0, eZ.q)(aZ, (0, SZ.l)(sZ, fZ)),
+        pZ = await ZZ.ensureJoined(fZ),
+        rZ = (0, WZ.y)(pZ.docKey);
+      if (pZ.doc === GZ) return;
+      for (let QZ = 0; QZ < 100; QZ++) {
+        const QZ = ZZ.getCollabSnapshot();
+        if (QZ && (0, WZ.y)(QZ.docKey) === rZ && ZZ.getActivePath() === fZ) {
+          if (ZZ.replaceActiveDoc(rZ, GZ)) return;
+          await (0, BZ.N)(40)
+        } else await (0, BZ.N)(40)
+      }
+      const {
+        ChangeSet: NZ
+      } = await QZ.e(360).then((() => QZ(55100))), gZ = ZZ.getCollabSnapshot(), KZ = gZ && (0, WZ.y)(gZ.docKey) === rZ ? gZ : pZ;
+      await async function(ZZ, fZ, QZ, aZ) {
+        const sZ = ZZ.of({
+            from: 0,
+            to: QZ.length,
+            insert: aZ
+          }, QZ.length),
+          GZ = JSON.stringify([{
+            clientID: fZ.clientID,
+            changes: sZ.toJSON()
+          }]),
+          pZ = (0, WZ.y)(fZ.docKey);
+        GZ.length <= WZ.g ? yZ.gameBridge.send("sendCodeCollab", {
+          kf: WZ.c.Push,
+          Vf: pZ,
+          Df: fZ.version,
+          Ff: GZ
+        }) : await (0, CZ.postJsonWithMetricsCookiesAndJsonResponse)(`${fZ.httpConfig.gsUrl}/code/collab-push`, IZ.j["collab-push"].toBuffer({
+          gameNameWithVariation: fZ.httpConfig.gameNameWithVariation,
+          lobbyName: fZ.httpConfig.lobbyName,
+          docKey: pZ,
+          version: fZ.version,
+          updates: GZ
+        }), {
+          retries: 0
+        })
+      }(NZ, KZ, KZ.doc, GZ)
+    }
+    class pf {
+      constructor(ZZ) {
+        this.handle = null, this.lastSynced = {}, this.lastLobbySeen = null, this.pendingDocText = new Map, this.flushingDocText = !1, this.recheckingDisk = !1, this.stopWatch = null, this.lobbyPollTimer = null, this.running = !1, this.applying = !1, this.reconcileSettled = !1, this.reconcileInFlight = !1, this.linked = !1, this.scaffoldedPluginNamesKey = null, this.scaffoldingLocalTypes = Promise.resolve(), this.bridge = void 0, this.bridge = ZZ
+      }
+      async writeLobbyFiles(ZZ) {
+        const fZ = {
+            ...this.bridge.getLobbyFiles()
+          },
+          QZ = {
+            ...fZ
+          };
+        for (const {
+            path: GZ,
+            text: pZ
+          }
+          of ZZ) QZ[GZ] = pZ;
+        if (!ZZ.every((ZZ => {
+            let {
+              path: fZ,
+              text: aZ
+            } = ZZ;
+            return (0, eZ.q)(aZ, (0, SZ.l)(QZ, fZ)) === aZ
+          }))) return !1;
+        const aZ = [];
+        try {
+          for (const {
+              path: fZ,
+              text: QZ
+            }
+            of ZZ) aZ.push(fZ), fZ in this.bridge.getLobbyFiles() || (this.bridge.createFile(fZ, {
+            focus: !1
+          }), await this.bridge.waitForLobbyPath(fZ, !0)), await Gf(this.bridge, fZ, QZ)
+        } catch (sZ) {
+          for (const ZZ of aZ) ZZ in fZ ? await Gf(this.bridge, ZZ, fZ[ZZ]).catch((fZ => {
+            console.error("World Code AI: couldn't put back", ZZ, fZ)
+          })) : this.bridge.deleteFile(ZZ);
+          throw sZ
+        }
+        return !0
+      }
+      isLinked() {
+        return this.linked
+      }
+      async linkFolder() {
+        if (!this.bridge.canEditCode()) return this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncNeedEdit"), "warning"), !1;
+        const ZZ = await (0, jZ.l)(this.bridge.getStorageKey());
+        return !!ZZ && (this.handle = ZZ, this.linked = !0, this.reconcileSettled = !1, await this.scaffoldLocalTypes(ZZ), !0)
+      }
+      async unlinkFolder() {
+        const ZZ = this.bridge.getStorageKey();
+        this.pendingDocText.clear(), this.stopContinuousSync(), this.handle = null, this.linked = !1, this.reconcileSettled = !1, this.lastSynced = {}, this.lastLobbySeen = null, this.scaffoldedPluginNamesKey = null, await (0, jZ.b)(ZZ), this.bridge.onUnlinked()
+      }
+      async tryRestoreHandle() {
+        const ZZ = this.bridge.getStorageKey(),
+          fZ = await (0, jZ.j)(ZZ);
+        return !!fZ && (!!await (0, jZ.e)(fZ, "readwrite") && (this.handle = fZ, this.linked = !0, await (0, jZ.u)(ZZ, fZ), await this.scaffoldLocalTypes(fZ), !0))
+      }
+      scaffoldLocalTypes(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.bridge.getLobbyFiles();
+        return this.scaffoldingLocalTypes = this.scaffoldingLocalTypes.then((async () => {
+          try {
+            const aZ = (await wZ(fZ)).map((ZZ => UZ.e[ZZ])),
+              sZ = aZ.map((ZZ => {
+                var fZ;
+                return `${ZZ.name}:${Object.keys(null!==(fZ=null===ZZ||void 0===ZZ?void 0:ZZ.files)&&void 0!==fZ?fZ:{}).sort().join(",")}`
+              })).join("\0");
+            if (this.scaffoldedPluginNamesKey === sZ) return;
+            const {
+              ensureLocalBloxdTypes: GZ
+            } = await Promise.all([QZ.e(119), QZ.e(361), QZ.e(368)]).then((() => QZ(55502)));
+            await GZ(ZZ, aZ), this.scaffoldedPluginNamesKey = sZ
+          } catch (aZ) {
+            console.error("[WorldCodeDirectorySync] Failed to scaffold local @bloxd types", aZ)
+          }
+        })), this.scaffoldingLocalTypes
+      }
+      async startWhenReady() {
+        this.linked && this.handle && !this.running && !this.reconcileInFlight && this.bridge.getCollabSnapshot() && (this.reconcileSettled ? this.beginWatch() : await this.runInitialReconcileAndSync())
+      }
+      stopContinuousSync() {
+        this.flushDocTextToDisk(), this.running = !1, this.stopWatch && (this.stopWatch(), this.stopWatch = null), this.lobbyPollTimer && (clearInterval(this.lobbyPollTimer), this.lobbyPollTimer = null)
+      }
+      async onLobbyFilesChanged(ZZ) {
+        this.handle && await this.scaffoldLocalTypes(this.handle, ZZ), this.running && this.handle && !this.applying && await this.applyRemoteTreeToDisk(ZZ)
+      }
+      async onDocTextChanged(ZZ, fZ) {
+        if (!this.handle) return;
+        const QZ = [this.scaffoldLocalTypes(this.handle, {
+          ...this.bridge.getLobbyFiles(),
+          [ZZ]: fZ
+        })];
+        this.running && (this.pendingDocText.set(ZZ, fZ), QZ.push(this.flushDocTextToDisk())), await Promise.all(QZ)
+      }
+      async flushDocTextToDisk() {
+        if (this.flushingDocText || this.applying || !this.handle || 0 === this.pendingDocText.size) return;
+        const ZZ = this.handle;
+        this.flushingDocText = !0, this.applying = !0;
+        try {
+          for (; this.pendingDocText.size > 0;) {
+            const fZ = [...this.pendingDocText];
+            this.pendingDocText.clear();
+            for (const [QZ, aZ] of fZ) this.lastSynced[QZ] !== aZ && (await (0, jZ.B)(ZZ, QZ, aZ), this.lastSynced = {
+              ...this.lastSynced,
+              [QZ]: aZ
+            })
+          }
+        } catch (fZ) {
+          console.error("[WorldCodeDirectorySync] Failed to write remote doc to disk", fZ), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
+        } finally {
+          this.flushingDocText = !1, this.applying = !1, this.settleAfterApplying()
+        }
+      }
+      settleAfterApplying() {
+        this.flushDocTextToDisk(), this.recheckDiskFiles()
+      }
+      async recheckDiskFiles() {
+        if (this.running && this.handle && !this.applying && !this.recheckingDisk) {
+          this.recheckingDisk = !0;
+          try {
+            await this.onDiskFilesChanged(await (0, jZ.o)(this.handle))
+          } catch (ZZ) {
+            console.error("[WorldCodeDirectorySync] Failed to re-check disk after sync", ZZ)
+          } finally {
+            this.recheckingDisk = !1
+          }
+        }
+      }
+      async runInitialReconcileAndSync() {
+        if (this.handle && !this.reconcileInFlight) {
+          this.reconcileInFlight = !0;
+          try {
+            if (!await (0, jZ.e)(this.handle, "readwrite")) return this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncPermissionDenied"), "warning"), void(this.reconcileSettled = !0);
+            await this.bridge.pullLobbyFiles();
+            const fZ = this.bridge.getLobbyFiles(),
+              QZ = await (0, jZ.o)(this.handle);
+            for (const ZZ of Object.keys(fZ).filter(VZ.c)) {
+              if (QZ[ZZ] === jZ.h) return void this.bridge.setMessage(`Move ${ZZ} outside the linked folder before syncing its placeholder.`, "warning");
+              QZ[ZZ] = VZ.m
+            }
+            if (ff(QZ, fZ)) {
+              for (const ZZ of Object.keys(fZ).filter(VZ.c)) await (0, jZ.B)(this.handle, ZZ, VZ.m);
+              return this.lastSynced = {
+                ...QZ
+              }, void this.beginWatch()
+            }
+            const aZ = await this.promptReconcile(function(ZZ) {
+              return null !== (0, SZ.c)(ZZ)
+            }(QZ));
+            if ("unlink" === aZ) return void await this.unlinkFolder();
+            if ("dismissed" === aZ) return void(this.reconcileSettled = !0);
+            this.applying = !0;
+            try {
+              if ("local" === aZ) {
+                if (!this.bridge.canEditCode()) return this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncNeedEdit"), "warning"), void(this.reconcileSettled = !0);
+                await this.applyLocalTreeToLobby(QZ);
+                for (const ZZ of Object.keys(fZ).filter(VZ.c)) await (0, jZ.B)(this.handle, ZZ, VZ.m);
+                this.lastSynced = {
+                  ...await (0, jZ.o)(this.handle)
+                }
+              } else await (0, jZ.C)(this.handle, fZ), this.lastSynced = {
+                ...fZ
+              }
+            } catch (ZZ) {
+              return console.error("[WorldCodeDirectorySync] Reconcile failed", ZZ), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning"), void(this.reconcileSettled = !0)
+            } finally {
+              this.applying = !1, this.settleAfterApplying()
+            }
+            this.beginWatch()
+          } finally {
+            this.reconcileInFlight = !1
+          }
+        }
+      }
+      async promptReconcile(ZZ) {
+        return await new Promise((fZ => {
+          const QZ = [{
+              choice: "local",
+              Button: qZ.d,
+              labelKey: "directorySyncUseLocal",
+              descriptionKey: "directorySyncUseLocalDescription"
+            }, {
+              choice: "live",
+              Button: qZ.d,
+              labelKey: "directorySyncUseLive",
+              descriptionKey: "directorySyncUseLiveDescription"
+            }, {
+              choice: "unlink",
+              Button: qZ.d,
+              labelKey: "directorySyncUseUnlink",
+              descriptionKey: "directorySyncUseUnlinkDescription"
+            }],
+            aZ = (0, iZ.jsxs)("div", {
+              className: "CodeEditorDirectorySyncPrompt",
+              children: [(0, iZ.jsx)(Zf.d, {
+                children: this.bridge.t("codeEditor:directorySyncDifferTitle")
+              }), (0, iZ.jsx)("div", {
+                className: "CodeEditorDirectorySyncPromptBody",
+                children: ZZ ? this.bridge.t("codeEditor:directorySyncDifferBody") : this.bridge.t("codeEditor:directorySyncLocalInvalidEntry")
+              }), (0, iZ.jsx)("div", {
+                className: "CodeEditorDirectorySyncOptions",
+                children: QZ.filter((fZ => "local" !== fZ.choice || ZZ)).map((ZZ => {
+                  let {
+                    choice: QZ,
+                    Button: aZ,
+                    labelKey: GZ,
+                    descriptionKey: pZ
+                  } = ZZ;
+                  return (0, iZ.jsxs)("div", {
+                    className: "CodeEditorDirectorySyncOption",
+                    children: [(0, iZ.jsx)(aZ, {
+                      className: "CodeEditorButton",
+                      onClick: () => {
+                        (ZZ => {
+                          sZ.tearDownNotification(), fZ(ZZ)
+                        })(QZ)
+                      },
+                      children: this.bridge.t(`codeEditor:${GZ}`)
+                    }), (0, iZ.jsx)("div", {
+                      className: "CodeEditorDirectorySyncOptionDescription",
+                      children: this.bridge.t(`codeEditor:${pZ}`)
+                    })]
+                  }, QZ)
+                }))
+              })]
+            }),
+            sZ = EZ.NotificationProvider.showCustomPopup({
+              body: aZ,
+              disableExitButton: !0,
+              disablePressBackgroundToClose: !0,
+              unlockPointerKey: "worldCodeDirectorySync",
+              middleScreenPopupContainerClassName: OZ.d
+            });
+          sZ.getResult().then((ZZ => {
+            "notificationTornDown" === ZZ && fZ("dismissed")
+          }))
+        }))
+      }
+      beginWatch() {
+        this.handle && (this.stopContinuousSync(), this.reconcileSettled = !0, this.running = !0, this.stopWatch = (0, jZ.y)(this.handle, (ZZ => {
+          this.onDiskFilesChanged(ZZ)
+        })), this.lobbyPollTimer = setInterval((() => {
+          this.pollRemoteLobbyFiles()
+        }), 2e3))
+      }
+      async pollRemoteLobbyFiles() {
+        if (this.running && !this.applying) try {
+          await this.bridge.pullLobbyFiles()
+        } catch (ZZ) {
+          console.error("[WorldCodeDirectorySync] Lobby poll failed", ZZ)
+        }
+      }
+      async onDiskFilesChanged(ZZ) {
+        if (!this.running || !this.handle || this.applying) return;
+        if (!this.bridge.canEditCode()) return;
+        const fZ = this.bridge.getLobbyFiles();
+        let QZ = af(ZZ, this.lastSynced);
+        for (const GZ in fZ)
+          if ((0, VZ.c)(GZ) && QZ[GZ] === jZ.h) return void this.bridge.setMessage("Move binary schematic files outside the linked folder. Add them through the Code Editor.", "warning");
+        const aZ = Object.keys(QZ).filter((ZZ => (0, VZ.c)(ZZ) && !(ZZ in fZ)));
+        aZ.length > 0 && this.bridge.setMessage("Add or rename schematics in the Code Editor. Unknown local schematic files are not uploaded.", "warning");
+        for (const GZ of Object.keys(fZ).filter(VZ.c))(GZ in QZ || aZ.length > 0 || !(GZ in this.lastSynced)) && (QZ[GZ] = VZ.m);
+        if (!ff(QZ, ZZ)) {
+          this.applying = !0;
+          try {
+            await this.persistEntryRepair(ZZ, QZ), QZ = af(await (0, jZ.o)(this.handle), this.lastSynced)
+          } finally {
+            this.applying = !1
+          }
+        }
+        if (!ff(QZ, this.lastSynced)) {
+          this.applying = !0;
+          try {
+            const ZZ = Qf(this.lastSynced, QZ);
+            if (await this.pushDiskDeltaToLobby(QZ, fZ), null !== this.lastLobbySeen)
+              for (const QZ of [...ZZ.creates, ...ZZ.updates, ...ZZ.deletes])(0, VZ.c)(QZ) || (QZ in fZ ? this.lastLobbySeen[QZ] = fZ[QZ] : delete this.lastLobbySeen[QZ]);
+            this.lastSynced = {
+              ...QZ
+            }
+          } catch (sZ) {
+            console.error("[WorldCodeDirectorySync] Disk\u2192lobby sync failed", sZ), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
+          } finally {
+            this.applying = !1, this.settleAfterApplying()
+          }
+        }
+      }
+      async persistEntryRepair(ZZ, fZ) {
+        if (this.handle) {
+          for (const QZ of Object.keys(ZZ)) QZ in fZ || await (0, jZ.p)(this.handle, QZ);
+          for (const [QZ, aZ] of Object.entries(fZ)) ZZ[QZ] !== aZ && await (0, jZ.B)(this.handle, QZ, aZ)
+        }
+      }
+      async applyRemoteTreeToDisk(ZZ) {
+        if (!this.handle) return;
+        const fZ = this.lastLobbySeen;
+        if (null === fZ) return void(this.lastLobbySeen = {
+          ...ZZ
+        });
+        const QZ = Object.keys(ZZ).filter((QZ => fZ[QZ] !== ZZ[QZ])),
+          aZ = Object.keys(fZ).filter((fZ => !(fZ in ZZ)));
+        if (0 !== QZ.length || 0 !== aZ.length) {
+          this.applying = !0;
+          try {
+            for (const fZ of [...aZ, ...QZ]) try {
+              if (fZ in ZZ) await (0, jZ.B)(this.handle, fZ, ZZ[fZ]), this.lastSynced = {
+                ...this.lastSynced,
+                [fZ]: ZZ[fZ]
+              }, this.lastLobbySeen = {
+                ...this.lastLobbySeen,
+                [fZ]: ZZ[fZ]
+              };
+              else {
+                await (0, jZ.p)(this.handle, fZ);
+                const ZZ = {
+                  ...this.lastSynced
+                };
+                delete ZZ[fZ], this.lastSynced = ZZ;
+                const QZ = {
+                  ...this.lastLobbySeen
+                };
+                delete QZ[fZ], this.lastLobbySeen = QZ
+              }
+            } catch (sZ) {
+              console.error("[WorldCodeDirectorySync] Lobby\u2192disk sync failed", sZ), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
+            }
+          } finally {
+            this.applying = !1, this.settleAfterApplying()
+          }
+        }
+      }
+      async renameLobbyEntryIfSwitched(ZZ, fZ) {
+        const QZ = function(ZZ, fZ) {
+          const QZ = (0, SZ.c)(ZZ),
+            aZ = (0, SZ.c)(fZ);
+          return QZ && aZ && QZ !== aZ ? {
+            from: QZ,
+            to: aZ
+          } : null
+        }(ZZ, fZ);
+        return !!QZ && (this.bridge.renameFile(QZ.from, QZ.to), await this.bridge.waitForLobbyPath(QZ.to, !0), !0)
+      }
+      async applyLocalTreeToLobby(ZZ) {
+        var fZ;
+        const QZ = this.bridge.getActivePath();
+        await this.renameLobbyEntryIfSwitched(this.bridge.getLobbyFiles(), ZZ);
+        const aZ = this.bridge.getLobbyFiles(),
+          sZ = Qf(aZ, ZZ),
+          GZ = sf(sZ.deletes, aZ);
+        for (const NZ of sZ.creates)(0, VZ.c)(NZ) || (this.bridge.createFile(NZ, {
+          focus: !1
+        }), await this.bridge.waitForLobbyPath(NZ, !0));
+        for (const NZ of GZ)(0, VZ.c)(NZ) || (this.bridge.deleteFile(NZ), await this.bridge.waitForLobbyPath(NZ, !1));
+        if (!(0, SZ.c)(this.bridge.getLobbyFiles()) && !(0, SZ.c)(ZZ)) {
+          if (this.bridge.createFile(AZ.f, {
+              focus: !1
+            }), await this.bridge.waitForLobbyPath(AZ.f, !0), !this.handle) return;
+          await (0, jZ.B)(this.handle, AZ.f, ""), ZZ = {
+            ...ZZ,
+            [AZ.f]: ""
+          }
+        }
+        const pZ = this.bridge.getLobbyFiles();
+        for (const NZ of Object.keys(ZZ))(0, VZ.c)(NZ) || pZ[NZ] !== ZZ[NZ] && await Gf(this.bridge, NZ, ZZ[NZ]);
+        const yZ = this.bridge.getLobbyFiles(),
+          rZ = QZ in yZ ? QZ : null !== (fZ = (0, SZ.c)(yZ)) && void 0 !== fZ ? fZ : AZ.f;
+        await this.bridge.ensureJoined(rZ)
+      }
+      async pushDiskDeltaToLobby(ZZ, fZ) {
+        const QZ = this.bridge.getActivePath(),
+          aZ = await this.renameLobbyEntryIfSwitched(fZ, ZZ) ? this.bridge.getLobbyFiles() : fZ,
+          sZ = Qf(this.lastSynced, ZZ),
+          GZ = sf(sZ.deletes, aZ).filter((ZZ => ZZ in aZ));
+        for (const pZ of sZ.creates)(0, VZ.c)(pZ) || (pZ in this.bridge.getLobbyFiles() || (this.bridge.createFile(pZ, {
+          focus: !1
+        }), await this.bridge.waitForLobbyPath(pZ, !0)), await Gf(this.bridge, pZ, ZZ[pZ]));
+        for (const pZ of GZ)(0, VZ.c)(pZ) ? await this.bridge.deleteSchematic(pZ) : (this.bridge.deleteFile(pZ), await this.bridge.waitForLobbyPath(pZ, !1));
+        for (const pZ of sZ.updates)(0, VZ.c)(pZ) || await Gf(this.bridge, pZ, ZZ[pZ]);
+        QZ in this.bridge.getLobbyFiles() && this.bridge.getActivePath() !== QZ && await this.bridge.ensureJoined(QZ)
+      }
+    }
+    var yf = QZ(1514);
+
+    function rf() {
+      const {
+        websocketUrl: ZZ,
+        gameNameWithVariation: fZ,
+        lobbyName: QZ
+      } = yZ.gameBridge.latest("connectedGame");
+      return {
+        gsUrl: yf.clientSideServerUrls.getHttpUrlFromWebSocketUrl(ZZ),
+        gameNameWithVariation: fZ,
+        lobbyName: QZ
+      }
+    }
+    async function Nf(ZZ) {
+      const {
+        gsUrl: fZ,
+        gameNameWithVariation: QZ,
+        lobbyName: aZ
+      } = rf();
+      return await (0, CZ.postBinaryWithMetricsCookiesAndCustomResponse)(`${fZ}/code/schematics`, IZ.Ab.schematics.toBuffer({
+        gameNameWithVariation: QZ,
+        lobbyName: aZ,
+        request: JSON.stringify(ZZ)
+      }), {
+        retries: 0
+      }, CZ.HttpPayloadType.json)
+    }
+    var gf = QZ(459),
+      If = QZ(2253),
+      Cf = QZ(39455);
+
+    function Kf(ZZ) {
+      let {
+        path: fZ,
+        revision: QZ
+      } = ZZ;
+      const [sZ, GZ] = (0, aZ.useState)(""), [pZ, yZ] = (0, aZ.useState)(!1), [rZ, NZ] = (0, aZ.useState)(0);
+      return (0, aZ.useEffect)((() => {
+        let ZZ = !1;
+        return GZ(""), yZ(!1), Nf({
+          action: "preview",
+          path: fZ
+        }).then((fZ => {
+          ZZ || GZ(`data:image/webp;base64,${fZ.previewBase64}`)
+        })).catch((fZ => {
+          console.error("Could not load schematic preview", fZ), ZZ || yZ(!0)
+        })), () => {
+          ZZ = !0
+        }
+      }), [fZ, QZ, rZ]), (0, iZ.jsxs)("div", {
+        className: "SchematicPreview",
+        children: [sZ && (0, iZ.jsx)("img", {
+          src: sZ,
+          alt: `Preview of ${fZ}`
+        }), !sZ && !pZ && (0, iZ.jsx)(oZ.d, {
+          loaderType: "Secondary"
+        }), pZ && (0, iZ.jsxs)(iZ.Fragment, {
+          children: [(0, iZ.jsx)("div", {
+            className: "SmallTextLight",
+            role: "status",
+            children: "Preview unavailable."
+          }), (0, iZ.jsx)(qZ.d, {
+            onClick: () => {
+              NZ(rZ + 1)
+            },
+            children: "Retry preview"
+          })]
+        })]
+      })
+    }
+    var vf = QZ(6489);
+
+    function uf(ZZ) {
+      var fZ;
+      let {
+        initialPath: QZ,
+        onChanged: sZ,
+        onClose: GZ
+      } = ZZ;
+      const pZ = "" === QZ,
+        [yZ, rZ] = (0, aZ.useState)(null),
+        [NZ, gZ] = (0, aZ.useState)(QZ),
+        [IZ, KZ] = (0, aZ.useState)(!1),
+        [vZ, uZ] = (0, aZ.useState)(!1),
+        [zZ, hZ] = (0, aZ.useState)(null),
+        [oZ, nZ] = (0, aZ.useState)(!1),
+        [JZ, cZ] = (0, aZ.useState)(""),
+        bZ = (0, aZ.useRef)(null),
+        AZ = (0, aZ.useRef)(!1),
+        WZ = (0, aZ.useRef)(!0);
+      (0, aZ.useEffect)((() => (WZ.current = !0, Nf({
+        action: "state"
+      }).then((ZZ => {
+        WZ.current && rZ(ZZ)
+      })).catch((ZZ => {
+        console.error("Could not load schematic assets", ZZ), WZ.current && cZ("Could not load schematics. Reopen this panel to retry.")
+      })), () => {
+        WZ.current = !1
+      })), []);
+      const SZ = null === yZ || void 0 === yZ ? void 0 : yZ.assets[QZ],
+        LZ = Object.keys(null !== (fZ = null === yZ || void 0 === yZ ? void 0 : yZ.assets) && void 0 !== fZ ? fZ : {}).length,
+        eZ = NZ.trim(),
+        MZ = eZ ? (0, VZ.c)(eZ) ? null !== yZ && void 0 !== yZ && yZ.assets[eZ] && (pZ || eZ !== QZ) ? "A schematic already uses that path." : "" : "Use a relative path ending in .bloxdschem." : "",
+        XZ = !!eZ && !MZ && (pZ ? LZ < VZ.e : eZ !== QZ),
+        dZ = oZ || !yZ;
+      async function EZ(ZZ) {
+        if (!AZ.current && WZ.current) {
+          AZ.current = !0, nZ(!0), cZ("");
+          try {
+            const fZ = await Nf({
+              ...ZZ,
+              expectedRevision: yZ.revision
+            });
+            sZ(fZ), WZ.current && GZ()
+          } catch (QZ) {
+            var fZ;
+            if (console.error("Schematic asset operation failed", QZ), WZ.current) cZ(QZ instanceof gf.e ? null !== (fZ = QZ.errorMessageForUser) && void 0 !== fZ ? fZ : QZ.message : String(QZ));
+            try {
+              const ZZ = await Nf({
+                action: "state"
+              });
+              sZ(ZZ), WZ.current && rZ(ZZ)
+            } catch (aZ) {
+              console.error("Could not refresh schematic assets", aZ)
+            }
+          } finally {
+            AZ.current = !1, WZ.current && nZ(!1)
+          }
+        }
+      }
+      return (0, iZ.jsxs)("div", {
+        className: "WorldCodeSchematicPanel InputGenericPopup PromptGenericPopup FileTreePathPopup",
+        children: [(0, iZ.jsx)(Zf.d, {
+          children: pZ ? "New schematic" : IZ ? "Rename schematic" : "Schematic"
+        }), JZ && (0, iZ.jsx)("div", {
+          className: "InputGenericPopupError SmallTextLight",
+          role: "alert",
+          children: JZ
+        }), !yZ && !JZ && (0, iZ.jsx)("div", {
+          className: "SmallTextLight",
+          children: "Loading schematic\u2026"
+        }), (0, iZ.jsxs)("fieldset", {
+          disabled: dZ,
+          children: [pZ || IZ ? (0, iZ.jsxs)("label", {
+            className: "SchematicField",
+            children: [(0, iZ.jsx)("span", {
+              className: "SmallTextBold",
+              children: "Project path"
+            }), (0, iZ.jsx)("div", {
+              className: "InputGenericPopupInputRow",
+              children: (0, iZ.jsx)(If.e, {
+                className: "InputGenericPopupInput",
+                defaultValue: QZ,
+                placeholderText: "maps/arena.bloxdschem",
+                maxLength: 64,
+                onValueChange: gZ
+              }, IZ ? "rename" : "create")
+            })]
+          }) : (0, iZ.jsx)("div", {
+            className: "SchematicPath SmallTextBold",
+            children: QZ
+          }), (pZ || IZ) && MZ && (0, iZ.jsx)("div", {
+            className: "InputGenericPopupError SmallTextLight",
+            role: "alert",
+            children: MZ
+          }), pZ ? (0, iZ.jsxs)(iZ.Fragment, {
+            children: [LZ >= VZ.e && (0, iZ.jsxs)("div", {
+              className: "SmallTextLight",
+              children: ["Delete a schematic before adding another (", VZ.e, " maximum)."]
+            }), vZ ? (0, iZ.jsxs)(iZ.Fragment, {
+              children: [(0, iZ.jsx)("div", {
+                className: "SmallTextBold",
+                children: "Choose from profile"
+              }), (0, iZ.jsx)("div", {
+                className: "SchematicProfilePicker",
+                "aria-disabled": dZ || !XZ,
+                children: (0, iZ.jsx)(Cf.e, {
+                  loading: null === zZ,
+                  schematics: null !== zZ && void 0 !== zZ ? zZ : [],
+                  disableAutoExport: !0,
+                  onSchematicPicked: ZZ => {
+                    !dZ && XZ && EZ({
+                      action: "profile",
+                      path: eZ,
+                      schematicId: ZZ.schematicId
+                    })
+                  }
+                })
+              }), (0, iZ.jsx)("div", {
+                className: "InputGenericPopupButtons",
+                children: (0, iZ.jsx)(qZ.d, {
+                  className: "InputGenericPopupButton",
+                  disabled: dZ,
+                  onClick: () => {
+                    uZ(!1)
+                  },
+                  children: "Back"
+                })
+              })]
+            }) : (0, iZ.jsxs)("div", {
+              className: "InputGenericPopupButtons",
+              children: [(0, iZ.jsx)(qZ.d, {
+                className: "InputGenericPopupButton",
+                disabled: dZ || !XZ,
+                onClick: () => {
+                  (0, vf.d)(bZ.current)
+                },
+                children: "Upload Schematic"
+              }), (0, iZ.jsx)(qZ.d, {
+                className: "InputGenericPopupButton",
+                disabled: dZ || !XZ,
+                onClick: () => {
+                  !async function() {
+                    if (uZ(!0), cZ(""), !zZ) try {
+                      const ZZ = await (0, CZ.postJsonWithMetricsCookiesAndJsonResponse)(`${yf.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
+                        retries: 0,
+                        minTimeout: 3e3
+                      });
+                      WZ.current && hZ(ZZ)
+                    } catch (ZZ) {
+                      console.error("Could not load profile schematics", ZZ), WZ.current && (uZ(!1), cZ("Could not load your schematics. Try again."))
+                    }
+                  }()
+                },
+                children: "Choose from profile"
+              })]
+            }), (0, iZ.jsx)("input", {
+              ref: bZ,
+              type: "file",
+              accept: ".bloxdschem",
+              hidden: !0,
+              onChange: ZZ => {
+                var fZ;
+                const QZ = null === (fZ = ZZ.target.files) || void 0 === fZ ? void 0 : fZ[0];
+                if (ZZ.target.value = "", !QZ) return;
+                if (QZ.size > VZ.i) return void cZ("The schematic file is too large.");
+                const aZ = eZ;
+                nZ(!0);
+                const sZ = new FileReader;
+                sZ.onload = () => {
+                  EZ({
+                    action: "upload",
+                    path: aZ,
+                    base64: String(sZ.result).split(",")[1]
+                  })
+                }, sZ.onerror = () => {
+                  console.error("Could not read schematic file", sZ.error), WZ.current && (nZ(!1), cZ("Could not read the selected file."))
+                }, sZ.readAsDataURL(QZ)
+              }
+            })]
+          }) : SZ ? (0, iZ.jsxs)(iZ.Fragment, {
+            children: [!IZ && (0, iZ.jsx)(Kf, {
+              path: QZ,
+              revision: yZ.revision
+            }), !IZ && (0, iZ.jsxs)("p", {
+              className: "SchematicDetails SmallTextLight",
+              children: [Math.ceil(SZ.byteSize / 1024), " KB \xb7 ", SZ.dimensions.join(" \xd7 "), " blocks"]
+            }), (0, iZ.jsx)("div", {
+              className: "InputGenericPopupButtons",
+              children: IZ ? (0, iZ.jsxs)(iZ.Fragment, {
+                children: [(0, iZ.jsx)(qZ.d, {
+                  className: "InputGenericPopupButton",
+                  disabled: dZ || !XZ,
+                  onClick: () => {
+                    EZ({
+                      action: "rename",
+                      path: QZ,
+                      newPath: eZ
+                    })
+                  },
+                  children: "Rename"
+                }), (0, iZ.jsx)(qZ.d, {
+                  className: "InputGenericPopupButton",
+                  disabled: dZ,
+                  onClick: () => {
+                    KZ(!1), gZ(QZ)
+                  },
+                  children: "Cancel"
+                })]
+              }) : (0, iZ.jsxs)(iZ.Fragment, {
+                children: [(0, iZ.jsx)(qZ.d, {
+                  className: "InputGenericPopupButton",
+                  disabled: dZ,
+                  onClick: () => {
+                    KZ(!0)
+                  },
+                  children: "Rename"
+                }), (0, iZ.jsx)(qZ.M, {
+                  className: "InputGenericPopupButton",
+                  disabled: dZ,
+                  onClick: () => {
+                    EZ({
+                      action: "remove",
+                      path: QZ
+                    })
+                  },
+                  children: "Delete"
+                })]
+              })
+            })]
+          }) : yZ && (0, iZ.jsx)("div", {
+            className: "SmallTextLight",
+            children: "This schematic is no longer in the project."
+          })]
+        })]
+      })
+    }
+
+    function qf(ZZ) {
+      if ("string" !== typeof ZZ) return null;
+      try {
+        const fZ = JSON.parse(ZZ);
+        return (0, SZ.i)(null === fZ || void 0 === fZ ? void 0 : fZ.worldCodeEngine) && "boolean" === typeof fZ.engineLocked && function(ZZ) {
+          if (null === ZZ) return !0;
+          const fZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.location;
+          return "string" === typeof(null === ZZ || void 0 === ZZ ? void 0 : ZZ.reason) && (null === fZ || "string" === typeof(null === fZ || void 0 === fZ ? void 0 : fZ.path) && Number.isInteger(fZ.line))
+        }(fZ.fallback) ? fZ : (console.error("[CodeCollab] Malformed engine settings", ZZ), null)
+      } catch (fZ) {
+        return console.error("[CodeCollab] Failed to parse engine settings", fZ), null
+      }
+    }
+
+    function zf(ZZ) {
+      let {
+        length: fZ,
+        worldCodeOtherFilesLength: QZ
+      } = ZZ;
+      const {
+        t: aZ,
+        selectedLanguage: sZ
+      } = (0, cZ.J)(), GZ = void 0 !== QZ, pZ = GZ ? (rZ = QZ, (yZ = fZ) >= (0, eZ.G)(rZ) ? "full" : yZ + rZ >= 48e4 ? "counter" : "none") : function(ZZ) {
+        return ZZ >= eZ.f ? "full" : ZZ >= 3e4 ? "counter" : "none"
+      }(fZ);
+      var yZ, rZ;
+      const NZ = "full" === pZ ? GZ ? "codeEditor:worldCodeFull" : "codeEditor:codeBlockFull" : "codeEditor:codeBlockLength",
+        gZ = (0, cZ.r)(sZ.code, NZ),
+        IZ = (GZ ? eZ.L : eZ.f).toLocaleString(gZ),
+        CZ = GZ ? fZ + QZ : fZ;
+      return (0, iZ.jsxs)(iZ.Fragment, {
+        children: ["counter" === pZ && (0, iZ.jsx)("div", {
+          className: "CodeEditorLengthNotice CodeEditorLengthCounter",
+          children: aZ(NZ, {
+            length: CZ.toLocaleString(gZ),
+            max: IZ
+          })
+        }), (0, iZ.jsx)("div", {
+          className: "full" === pZ ? "CodeEditorLengthNotice" : void 0,
+          role: "status",
+          children: "full" === pZ && aZ(NZ, {
+            max: IZ
+          })
+        })]
+      })
+    }
+
+    function hf(ZZ) {
+      let {
+        fallback: fZ,
+        onGoToLine: QZ
+      } = ZZ;
+      const {
+        t: aZ
+      } = (0, cZ.J)(), {
+        location: sZ
+      } = fZ;
+      return (0, iZ.jsxs)("div", {
+        className: "CodeEditorEngineNotice",
+        children: [aZ("codeEditorEngine:notice", {
+          reason: fZ.reason
+        }), sZ && (0, iZ.jsxs)(iZ.Fragment, {
+          children: [" ", (0, iZ.jsx)("button", {
+            type: "button",
+            className: "CodeEditorEngineNoticeLink",
+            onClick: () => {
+              QZ(sZ.path, sZ.line)
+            },
+            children: aZ("codeEditorEngine:goToLine", {
+              line: String(sZ.line)
+            })
+          })]
+        })]
+      })
+    }
+    var of = QZ(43030), nf = QZ(8509), Jf = QZ(43081), bf = QZ(7242), Af = QZ(43085), Wf = QZ(43088), Sf = QZ(43101), Lf = QZ(43107), ef = QZ(92), Mf = QZ(1167), Xf = QZ(43112);
+    const df = ["chat", "console", "worldView", "docs", "ai"],
+      Ef = {
+        chat: "codeEditorChat:title",
+        console: "codeEditorConsole:title",
+        worldView: "codeEditorWorld:title",
+        docs: "general:docs",
+        ai: "codeEditorWorld:aiPane"
+      },
+      tf = {
+        chat: "comment-dots",
+        console: "terminal",
+        worldView: "globe",
+        docs: "file-lines",
+        ai: "sparkle"
+      },
+      Hf = ["left", "right", "top", "bottom"];
+
+    function Pf(ZZ) {
+      return {
+        ids: [ZZ],
+        active: ZZ
+      }
+    }
+    const Uf = {
+      left: [Pf("chat")],
+      right: [Pf("worldView"), Pf("docs"), Pf("ai")],
+      top: [],
+      bottom: [Pf("console")]
+    };
+
+    function kf(ZZ) {
+      return "left" === ZZ || "right" === ZZ
+    }
+
+    function Vf(ZZ, fZ) {
+      return Hf.find((QZ => ZZ[QZ].some((ZZ => ZZ.ids.includes(fZ)))))
+    }
+
+    function Df(ZZ, fZ) {
+      return ZZ[Vf(ZZ, fZ)].find((ZZ => ZZ.ids.includes(fZ)))
+    }
+
+    function Yf(ZZ, fZ) {
+      return Object.fromEntries(Hf.map((QZ => [QZ, ZZ[QZ].map(fZ).filter((ZZ => ZZ.ids.length > 0))])))
+    }
+
+    function Of(ZZ, fZ) {
+      const QZ = ZZ.ids.indexOf(fZ);
+      if (-1 === QZ) return ZZ;
+      const aZ = ZZ.ids.filter((ZZ => ZZ !== fZ));
+      return {
+        ids: aZ,
+        active: ZZ.active === fZ ? aZ[Math.min(QZ, aZ.length - 1)] : ZZ.active
+      }
+    }
+
+    function Ff(ZZ, fZ, QZ) {
+      if ("join" in QZ) return QZ.join === fZ ? ZZ : Yf(ZZ, (ZZ => {
+        const aZ = Of(ZZ, fZ);
+        return aZ.ids.includes(QZ.join) ? {
+          ids: [...aZ.ids, fZ],
+          active: fZ
+        } : aZ
+      }));
+      const aZ = Yf(ZZ, (ZZ => Of(ZZ, fZ)));
+      return aZ[QZ.dock].push(Pf(fZ)), aZ
+    }
+
+    function Tf(ZZ, fZ) {
+      return Df(ZZ, fZ).active === fZ ? ZZ : Yf(ZZ, (ZZ => ZZ.ids.includes(fZ) ? {
+        ...ZZ,
+        active: fZ
+      } : ZZ))
+    }
+
+    function Rf(ZZ, fZ) {
+      return Yf(ZZ, (ZZ => {
+        const QZ = ZZ.ids.filter((ZZ => fZ.includes(ZZ)));
+        return {
+          ids: QZ,
+          active: QZ.includes(ZZ.active) ? ZZ.active : QZ[0]
+        }
+      }))
+    }
+
+    function mf(ZZ, fZ) {
+      return Hf.every((QZ => ZZ[QZ].length === fZ[QZ].length && ZZ[QZ].every(((ZZ, aZ) => {
+        const sZ = fZ[QZ][aZ];
+        return ZZ.active === sZ.active && ZZ.ids.length === sZ.ids.length && ZZ.ids.every(((ZZ, fZ) => sZ.ids[fZ] === ZZ))
+      }))))
+    }
+    const lf = new Sf.c("codeEditorPanelDocks", Uf, (function(ZZ) {
+      if ("object" !== typeof ZZ || null === ZZ) return null;
+      const fZ = new Set,
+        QZ = Object.fromEntries(Hf.map((QZ => {
+          const aZ = ZZ[QZ],
+            sZ = (Array.isArray(aZ) ? aZ : []).flatMap((ZZ => {
+              if ("object" !== typeof ZZ || null === ZZ) return [];
+              const {
+                ids: QZ,
+                active: aZ
+              } = ZZ, sZ = (Array.isArray(QZ) ? QZ : []).filter((ZZ => !(!df.includes(ZZ) || fZ.has(ZZ)) && (fZ.add(ZZ), !0)));
+              return 0 === sZ.length ? [] : [{
+                ids: sZ,
+                active: sZ.includes(aZ) ? aZ : sZ[0]
+              }]
+            }));
+          return [QZ, sZ]
+        })));
+      for (const aZ of df) fZ.has(aZ) || QZ[Vf(Uf, aZ)].push(Pf(aZ));
+      return QZ
+    }));
+
+    function xf(ZZ) {
+      lf.set(Tf(lf.get(), ZZ))
+    }
+
+    function wf(ZZ) {
+      let {
+        ids: fZ,
+        front: QZ,
+        closers: aZ,
+        activate: sZ,
+        onPress: GZ,
+        consumeClick: pZ
+      } = ZZ;
+      const {
+        t: yZ
+      } = (0, cZ.J)();
+      return (0, iZ.jsx)("div", {
+        className: "PanelTabStrip",
+        role: "tablist",
+        "data-pad-tabs": "2",
+        children: fZ.map((ZZ => {
+          const fZ = yZ(Ef[ZZ]),
+            rZ = aZ[ZZ],
+            NZ = "worldView" === ZZ && ZZ !== QZ;
+          return (0, iZ.jsxs)("div", {
+            className: JZ()("PanelTab", {
+              Front: ZZ === QZ,
+              Closable: !!rZ,
+              Paused: NZ
+            }),
+            children: [(0, iZ.jsxs)("button", {
+              type: "button",
+              className: "PanelTabButton",
+              role: "tab",
+              "aria-selected": ZZ === QZ,
+              "data-pad-tab": !0,
+              "data-pad-selected": ZZ === QZ ? "true" : "false",
+              "data-pad-key": `panelTab-${ZZ}`,
+              onPointerDown: GZ && (fZ => {
+                GZ(ZZ, fZ)
+              }),
+              onClick: () => {
+                pZ() || sZ(ZZ)
+              },
+              children: [GZ && (0, iZ.jsx)(XZ.d, {
+                name: "grip-dots-vertical",
+                className: "PanelTabGrip"
+              }), (0, iZ.jsx)(XZ.d, {
+                name: NZ ? "pause" : tf[ZZ]
+              }), (0, iZ.jsx)("span", {
+                className: "PanelTabTitle",
+                children: NZ ? yZ("codeEditorPanels:worldPaused") : fZ
+              })]
+            }), rZ && (0, iZ.jsx)("button", {
+              type: "button",
+              className: "PanelTabClose",
+              "aria-label": yZ("codeEditorPanels:closeTab", {
+                panel: fZ
+              }),
+              onClick: rZ,
+              children: (0, iZ.jsx)(XZ.d, {
+                name: "xmark"
+              })
+            })]
+          }, ZZ)
+        }))
+      })
+    }
+    const jf = [
+        ["worldView", "max(18rem, 40%)"],
+        ["docs", "40%"],
+        ["ai", "max(18rem, 36%)"],
+        ["console", "max(18rem, 28%)"],
+        ["chat", "max(16rem, 24%)"]
+      ],
+      Bf = ["ai", "docs"];
+
+    function ZQ(ZZ) {
+      return ZZ.includes("console") ? "max(10rem, 45%)" : ZZ.some((ZZ => Bf.includes(ZZ))) ? "max(18rem, 38%)" : "max(12rem, 30%)"
+    }
+
+    function fQ(ZZ) {
+      let {
+        id: fZ,
+        host: QZ,
+        front: sZ
+      } = ZZ;
+      const GZ = (0, aZ.useRef)(null);
+      return (0, aZ.useLayoutEffect)((() => {
+        const ZZ = GZ.current;
+        return ZZ.appendChild(QZ), () => {
+          ZZ.removeChild(QZ)
+        }
+      }), [QZ]), (0, iZ.jsx)("div", {
+        ref: GZ,
+        className: JZ()("CodeEditorPanelSlot", {
+          Behind: !sZ
+        }),
+        "data-panel-id": fZ
+      })
+    }
+
+    function QQ(ZZ) {
+      let {
+        dock: fZ,
+        groups: QZ,
+        groupKey: aZ,
+        size: sZ,
+        hostFor: GZ,
+        closers: pZ,
+        worldExpanded: yZ,
+        movable: rZ,
+        onPress: NZ,
+        consumeClick: gZ,
+        activate: IZ,
+        hint: CZ
+      } = ZZ;
+      const vZ = kf(fZ),
+        uZ = QZ.some((ZZ => "worldView" === ZZ.active)),
+        qZ = uZ && yZ,
+        zZ = ZZ => QZ.some((fZ => fZ.ids.includes(ZZ)));
+      return (0, iZ.jsx)(Xf.e, {
+        side: fZ,
+        defaultSize: sZ,
+        covers: qZ ? "always" : zZ("worldView") || zZ("ai") ? "narrow" : void 0,
+        className: JZ()({
+          HoldsWorld: zZ("worldView")
+        }),
+        children: (0, iZ.jsx)("div", {
+          className: JZ()("CodeEditorDock", vZ ? "Vertical" : "Horizontal", {
+            WorldInFront: uZ,
+            WorldExpanded: qZ,
+            Movable: rZ
+          }),
+          "data-dock": fZ,
+          children: QZ.map(((ZZ, fZ) => {
+            const sZ = fZ === QZ.length - 1,
+              yZ = ZZ.active,
+              uZ = ZZ.ids.length > 1,
+              qZ = "worldView" === yZ && !uZ && vZ ? void 0 : 100 / QZ.length + "%";
+            return (0, iZ.jsx)(Xf.e, {
+              side: sZ ? void 0 : vZ ? "top" : "left",
+              defaultSize: sZ ? void 0 : qZ,
+              onClose: uZ ? void 0 : pZ[yZ],
+              className: JZ()("CodeEditorDockedPanel", {
+                DockedWorld: "worldView" === yZ,
+                Tabbed: uZ
+              }),
+              children: (0, iZ.jsxs)("div", {
+                className: "CodeEditorPanelGroup",
+                "data-group-front": yZ,
+                children: [uZ && (0, iZ.jsx)(wf, {
+                  ids: ZZ.ids,
+                  front: yZ,
+                  closers: pZ,
+                  activate: IZ,
+                  onPress: rZ ? NZ : void 0,
+                  consumeClick: gZ
+                }), (0, iZ.jsx)("div", {
+                  className: "CodeEditorPanelGroupBody",
+                  "data-pad-tab-panel": !0,
+                  children: ZZ.ids.map((ZZ => (0, iZ.jsx)(fQ, {
+                    id: ZZ,
+                    host: GZ(ZZ),
+                    front: ZZ === yZ
+                  }, ZZ)))
+                }), (null === CZ || void 0 === CZ ? void 0 : CZ.front) === yZ && (0, iZ.jsx)(KZ.d, {
+                  level: 2,
+                  className: "CodeEditorPanelGroupHint",
+                  children: CZ.content
+                })]
+              })
+            }, aZ(ZZ))
+          }))
+        })
+      })
+    }
+    const aQ = 40,
+      sQ = {
+        left: [-1, 0],
+        right: [1, 0],
+        top: [0, -1],
+        bottom: [0, 1]
+      };
+
+    function GQ(ZZ) {
+      return [ZZ.left + ZZ.width / 2, ZZ.top + ZZ.height / 2]
+    }
+
+    function pQ(ZZ) {
+      const [fZ, QZ] = GQ(ZZ);
+      return {
+        left: fZ - 70,
+        top: QZ - 70,
+        width: 140,
+        height: 140
+      }
+    }
+
+    function yQ(ZZ, fZ) {
+      const {
+        left: QZ,
+        top: aZ,
+        width: sZ,
+        height: GZ
+      } = ZZ;
+      return fZ ? {
+        left: QZ,
+        top: aZ + GZ / 2,
+        width: sZ,
+        height: GZ / 2
+      } : {
+        left: QZ + sZ / 2,
+        top: aZ,
+        width: sZ / 2,
+        height: GZ
+      }
+    }
+
+    function rQ(ZZ, fZ) {
+      let {
+        main: QZ,
+        centre: aZ
+      } = fZ;
+      if (kf(ZZ)) {
+        const fZ = .3 * aZ.width;
+        return {
+          left: "left" === ZZ ? aZ.left : aZ.left + aZ.width - fZ,
+          top: QZ.top,
+          width: fZ,
+          height: QZ.height
+        }
+      }
+      const sZ = .3 * aZ.height;
+      return {
+        left: aZ.left,
+        top: "top" === ZZ ? aZ.top : aZ.top + aZ.height - sZ,
+        width: aZ.width,
+        height: sZ
+      }
+    }
+
+    function NQ(ZZ, fZ, QZ, aZ) {
+      return kf(ZZ) ? QZ.codeWidth + aZ - fZ.width < 280 : QZ.code.height + aZ - fZ.height < 160
+    }
+
+    function gQ(ZZ, fZ, QZ) {
+      const [aZ, sZ] = GQ(fZ), GZ = ZZ.filter((ZZ => "worldView" !== ZZ));
+      let pZ = null,
+        yZ = 1 / 0;
+      for (const rZ of GZ.length > 0 ? GZ : ZZ) {
+        const ZZ = QZ.groups[rZ];
+        if (ZZ) {
+          const [fZ, QZ] = GQ(ZZ), GZ = Math.hypot(fZ - aZ, QZ - sZ);
+          GZ < yZ && (pZ = rZ, yZ = GZ)
+        }
+      }
+      return pZ
+    }
+
+    function IQ(ZZ, fZ, QZ, aZ) {
+      const sZ = Rf(ZZ, fZ),
+        GZ = Hf.flatMap((ZZ => sZ[ZZ].filter((ZZ => !ZZ.ids.includes(QZ))).map((ZZ => ZZ.active)))),
+        pZ = ZZ => sZ[ZZ].filter((ZZ => ZZ.ids.some((ZZ => ZZ !== QZ)))).length + 1,
+        yZ = Vf(ZZ, QZ),
+        rZ = 1 === sZ[yZ].length && 1 === sZ[yZ][0].ids.length && !!aZ.docks[yZ],
+        NZ = ZZ => rZ && kf(ZZ) === kf(yZ) ? kf(ZZ) ? aZ.docks[yZ].width : aZ.docks[yZ].height : 0,
+        gZ = sZ[yZ].some((ZZ => 1 === ZZ.ids.length && ZZ.ids[0] === QZ)),
+        IZ = ZZ => {
+          const fZ = aZ.docks[ZZ];
+          if (!fZ || ZZ === yZ && gZ) return !1;
+          const GZ = ((ZZ, fZ) => {
+            const GZ = sZ[ZZ].findIndex((ZZ => ZZ.ids.includes("worldView"))),
+              pZ = sZ[ZZ][GZ],
+              yZ = null === pZ || void 0 === pZ ? void 0 : pZ.ids.filter((ZZ => ZZ !== QZ));
+            return kf(ZZ) && "worldView" !== QZ && "worldView" === (null === yZ || void 0 === yZ ? void 0 : yZ.join()) ? 1 === pZ.ids.length && GZ < sZ[ZZ].length - 1 ? aZ.groups.worldView.height : Math.min(9 * fZ.width / 16, fZ.height / 2) : 0
+          })(ZZ, fZ);
+          return ((kf(ZZ) ? fZ.height : fZ.width) - GZ) / (pZ(ZZ) - (GZ > 0 ? 1 : 0)) < 160
+        },
+        CZ = [],
+        KZ = (GZ, pZ) => {
+          var yZ;
+          pZ ? CZ.push({
+            ...GZ,
+            place: {
+              join: pZ
+            },
+            preview: aZ.groups[pZ],
+            keepsCodeRoom: !0
+          }) : (yZ = GZ.place, mf(Rf(Ff(ZZ, QZ, yZ), fZ), sZ) || CZ.push({
+            ...GZ,
+            keepsCodeRoom: !1
+          }))
+        },
+        [vZ, uZ] = GQ(aZ.main),
+        [qZ, zZ] = GQ(aZ.code),
+        hZ = {
+          left: [aZ.main.left + 10 + 20, uZ],
+          right: [aZ.main.left + aZ.main.width - 10 - 20, uZ],
+          top: [vZ, aZ.main.top + 10 + 20],
+          bottom: [vZ, aZ.main.top + aZ.main.height - 10 - 20]
+        };
+      for (const oZ of Hf) {
+        const ZZ = {
+            dock: oZ
+          },
+          fZ = aZ.docks[oZ],
+          QZ = pZ(oZ) > 1 && fZ ? yQ(fZ, kf(oZ)) : rQ(oZ, aZ),
+          yZ = (0 === sZ[oZ].length ? NQ(oZ, QZ, aZ, NZ(oZ)) : IZ(oZ)) ? gQ(GZ, QZ, aZ) : null,
+          [rZ, gZ] = sQ[oZ];
+        KZ({
+          key: `edge-${oZ}`,
+          kind: "edge",
+          arrow: oZ,
+          x: hZ[oZ][0],
+          y: hZ[oZ][1],
+          place: ZZ,
+          preview: QZ
+        }, yZ), KZ({
+          key: `compass-${oZ}`,
+          kind: "compass",
+          arrow: oZ,
+          x: qZ + 44 * rZ,
+          y: zZ + 44 * gZ,
+          place: ZZ,
+          preview: QZ
+        }, yZ)
+      }
+      for (const oZ of GZ) {
+        const ZZ = aZ.groups[oZ];
+        if (ZZ) {
+          const [fZ, QZ] = GQ(ZZ);
+          CZ.push({
+            key: `tab-${oZ}`,
+            kind: "tab",
+            arrow: null,
+            x: fZ,
+            y: QZ,
+            place: {
+              join: oZ
+            },
+            preview: ZZ,
+            keepsCodeRoom: !1
+          })
+        }
+      }
+      return CZ
+    }
+
+    function CQ(ZZ, fZ, QZ) {
+      var aZ, sZ;
+      return null !== (aZ = null !== (sZ = ZZ.find((ZZ => Math.abs(fZ - ZZ.x) <= 20 && Math.abs(QZ - ZZ.y) <= 20))) && void 0 !== sZ ? sZ : ZZ.find((ZZ => "tab" === ZZ.kind && (ZZ => {
+        let {
+          left: aZ,
+          top: sZ,
+          width: GZ,
+          height: pZ
+        } = ZZ;
+        return fZ >= aZ && fZ <= aZ + GZ && QZ >= sZ && QZ <= sZ + pZ
+      })(ZZ.preview)))) && void 0 !== aZ ? aZ : null
+    }
+    const KQ = {
+      left: {
+        name: "arrow-left"
+      },
+      right: {
+        name: "arrow-left",
+        flip: "horizontal"
+      },
+      top: {
+        name: "arrow-up"
+      },
+      bottom: {
+        name: "arrow-up",
+        flip: "vertical"
+      }
+    };
+
+    function vQ(ZZ) {
+      let {
+        drag: fZ
+      } = ZZ;
+      const {
+        t: QZ
+      } = (0, cZ.J)(), {
+        main: aZ,
+        guides: sZ,
+        target: GZ
+      } = fZ, pZ = ZZ => ({
+        left: ZZ.left - aZ.left,
+        top: ZZ.top - aZ.top,
+        width: ZZ.width,
+        height: ZZ.height
+      }), yZ = sZ.some((ZZ => "compass" === ZZ.kind)), rZ = fZ.x - aZ.left > aZ.width - 200;
+      return (0, iZ.jsxs)("div", {
+        className: "PanelDockGuides",
+        children: [GZ && (0, iZ.jsx)("div", {
+          className: "PanelDockPreview",
+          style: pZ(GZ.preview)
+        }), yZ && (0, iZ.jsx)(KZ.d, {
+          level: 2,
+          className: "PanelDockCompassPlate",
+          style: pZ(pQ(fZ.code))
+        }), sZ.map((ZZ => {
+          const fZ = ZZ.arrow && KQ[ZZ.arrow];
+          return (0, iZ.jsxs)("div", {
+            className: JZ()("PanelDockGuide", `PanelDockGuide-${ZZ.kind}`, {
+              Targeted: ZZ === GZ
+            }),
+            style: pZ({
+              left: ZZ.x - 20,
+              top: ZZ.y - 20,
+              width: aQ,
+              height: aQ
+            }),
+            children: [fZ && (0, iZ.jsx)(XZ.d, {
+              name: fZ.name,
+              flip: fZ.flip
+            }), !fZ && (0, iZ.jsx)(XZ.d, {
+              name: "layer-group"
+            })]
+          }, ZZ.key)
+        })), (0, iZ.jsxs)(KZ.d, {
+          level: 2,
+          className: JZ()("PanelDockDragLabel", {
+            Left: rZ
+          }),
+          style: {
+            left: fZ.x - aZ.left,
+            top: fZ.y - aZ.top
+          },
+          children: [QZ(Ef[fZ.id]), GZ && "join" in GZ.place && (0, iZ.jsx)("div", {
+            className: "PanelDockDragNote",
+            children: QZ(GZ.keepsCodeRoom ? "codeEditorPanels:joinsForCode" : "codeEditorPanels:joins", {
+              group: QZ(Ef[GZ.place.join])
+            })
+          })]
+        })]
+      })
+    }
+    var uQ = QZ(61),
+      qQ = QZ(2126),
+      zQ = QZ(7364);
+
+    function hQ(ZZ, fZ) {
+      (0, aZ.useEffect)((() => {
+        if (!ZZ) return;
+        const QZ = ZZ => {
+          if ("Escape" === ZZ.key) {
+            if (!(0, qQ.v)(fZ)) return;
+            ZZ.stopPropagation(), ZZ.preventDefault(), fZ()
+          } else QZ = ZZ.code, Object.entries(hZ.s).some((ZZ => {
+            let [fZ, aZ] = ZZ;
+            const sZ = uQ.e[fZ];
+            return sZ.includes("ui") && !sZ.includes("core") && aZ.includes(QZ)
+          })) && !(0, zQ.k)(ZZ.target) && ZZ.preventDefault();
+          var QZ
+        };
+        window.addEventListener("keydown", QZ, !0);
+        const aZ = (0, qQ.m)(fZ);
+        return () => {
+          window.removeEventListener("keydown", QZ, !0), aZ()
+        }
+      }), [ZZ, fZ])
+    }
+
+    function oQ(ZZ) {
+      const {
+        left: fZ,
+        top: QZ,
+        width: aZ,
+        height: sZ
+      } = ZZ.getBoundingClientRect();
+      return {
+        left: fZ,
+        top: QZ,
+        width: aZ,
+        height: sZ
+      }
+    }
+
+    function nQ(ZZ) {
+      var fZ, QZ;
+      const aZ = oQ(ZZ.querySelector(".CodeEditorCentreRow")),
+        sZ = {
+          main: oQ(ZZ),
+          centre: oQ(ZZ.querySelector(".CodeEditorCentre")),
+          code: aZ,
+          codeWidth: aZ.width - (null !== (fZ = null === (QZ = ZZ.querySelector(".CodeEditorCentreRow > .CodeEditorFileTree")) || void 0 === QZ ? void 0 : QZ.getBoundingClientRect().width) && void 0 !== fZ ? fZ : 0),
+          docks: {},
+          groups: {}
+        };
+      for (const GZ of ZZ.querySelectorAll("[data-dock]")) sZ.docks[GZ.dataset.dock] = oQ(GZ);
+      for (const GZ of ZZ.querySelectorAll("[data-group-front]")) sZ.groups[GZ.dataset.groupFront] = oQ(GZ);
+      return sZ
+    }
+
+    function JQ(ZZ, fZ, QZ) {
+      const [sZ, GZ] = (0, aZ.useState)(null), pZ = (0, aZ.useRef)({
+        layout: ZZ,
+        shown: fZ,
+        onDrop: QZ
+      });
+      pZ.current = {
+        layout: ZZ,
+        shown: fZ,
+        onDrop: QZ
+      };
+      const yZ = (0, aZ.useRef)(null),
+        rZ = (0, aZ.useRef)(!1);
+      hQ(null !== sZ, (0, aZ.useCallback)((() => {
+        var ZZ;
+        null === (ZZ = yZ.current) || void 0 === ZZ || ZZ.call(yZ)
+      }), []));
+      const NZ = (0, aZ.useCallback)(((ZZ, fZ) => {
+        if (0 !== fZ.button || yZ.current) return;
+        fZ.preventDefault();
+        const QZ = fZ.currentTarget,
+          aZ = QZ.closest(".CodeEditorMainArea"),
+          {
+            pointerId: sZ,
+            clientX: NZ,
+            clientY: gZ
+          } = fZ;
+        let IZ = null;
+        rZ.current = !1;
+        const CZ = fZ => {
+            if (fZ.pointerId === sZ) {
+              if (!IZ) {
+                if (Math.hypot(fZ.clientX - NZ, fZ.clientY - gZ) < 6) return;
+                const {
+                  layout: QZ,
+                  shown: sZ
+                } = pZ.current, GZ = nQ(aZ);
+                IZ = {
+                  id: ZZ,
+                  x: 0,
+                  y: 0,
+                  main: GZ.main,
+                  code: GZ.code,
+                  guides: IQ(QZ, sZ, ZZ, GZ),
+                  target: null
+                }, rZ.current = !0
+              }
+              fZ.preventDefault(), IZ = {
+                ...IZ,
+                x: fZ.clientX,
+                y: fZ.clientY,
+                target: CQ(IZ.guides, fZ.clientX, fZ.clientY)
+              }, GZ(IZ)
+            }
+          },
+          KZ = fZ => {
+            if (fZ.pointerId !== sZ) return;
+            const QZ = IZ && CQ(IZ.guides, fZ.clientX, fZ.clientY);
+            qZ(), uZ(), QZ && pZ.current.onDrop(ZZ, QZ.place, QZ.keepsCodeRoom)
+          },
+          vZ = ZZ => {
+            ZZ.pointerId === sZ && zZ()
+          },
+          uZ = () => {
+            setTimeout((() => {
+              rZ.current = !1
+            }))
+          },
+          qZ = () => {
+            yZ.current = null, window.removeEventListener("pointermove", CZ), window.removeEventListener("pointerup", KZ), window.removeEventListener("lostpointercapture", vZ), QZ.isConnected && QZ.hasPointerCapture(sZ) && QZ.releasePointerCapture(sZ), GZ(null)
+          },
+          zZ = () => {
+            qZ(), rZ.current && window.addEventListener("pointerup", uZ, {
+              once: !0
+            })
+          };
+        yZ.current = zZ, QZ.setPointerCapture(sZ), window.addEventListener("pointermove", CZ), window.addEventListener("pointerup", KZ), window.addEventListener("lostpointercapture", vZ)
+      }), []);
+      return {
+        drag: sZ,
+        press: NZ,
+        consumeClick: (0, aZ.useCallback)((() => rZ.current), [])
+      }
+    }
+
+    function cQ() {
+      const ZZ = (0, Mf.o)(Xf.f),
+        [fZ, QZ] = (0, Sf.r)(lf),
+        aZ = ZZ ? Uf : fZ,
+        sZ = mf(aZ, Uf) ? null : () => {
+          QZ(Uf)
+        };
+      return {
+        narrow: ZZ,
+        layout: aZ,
+        setLayout: QZ,
+        reset: sZ
+      }
+    }
+
+    function bQ(ZZ) {
+      const {
+        layout: fZ
+      } = cQ();
+      return function(ZZ, fZ) {
+        const QZ = Rf(ZZ, fZ);
+        return Hf.flatMap((ZZ => QZ[ZZ].map((ZZ => ZZ.active))))
+      }(fZ, ZZ)
+    }
+
+    function AQ(ZZ) {
+      let {
+        panels: fZ,
+        worldExpanded: QZ,
+        children: sZ
+      } = ZZ;
+      const {
+        t: GZ
+      } = (0, cZ.J)(), {
+        narrow: pZ,
+        layout: yZ,
+        setLayout: rZ
+      } = cQ(), NZ = !pZ && !QZ, gZ = df.filter((ZZ => !1 !== fZ[ZZ])), IZ = ZZ => fZ[ZZ], [CZ] = (0, aZ.useState)((() => new Map)), KZ = (0, aZ.useRef)(yZ), vZ = (0, aZ.useRef)(null);
+      mf(KZ.current, yZ) || (vZ.current ??= function(ZZ) {
+        const fZ = [],
+          QZ = document.activeElement;
+        let aZ = null;
+        for (const sZ of ZZ) {
+          for (const ZZ of sZ.querySelectorAll("*")) 0 === ZZ.scrollTop && 0 === ZZ.scrollLeft || fZ.push([ZZ, ZZ.scrollTop, ZZ.scrollLeft]);
+          QZ instanceof HTMLElement && sZ.contains(QZ) && (aZ = () => QZ)
+        }
+        return () => {
+          var ZZ, QZ;
+          for (const [aZ, sZ, GZ] of fZ) aZ.scrollTop = sZ, aZ.scrollLeft = GZ;
+          null === (ZZ = aZ) || void 0 === ZZ || null === (QZ = ZZ()) || void 0 === QZ || QZ.focus({
+            preventScroll: !0
+          })
+        }
+      }(CZ.values())), (0, aZ.useLayoutEffect)((() => {
+        var ZZ;
+        KZ.current = yZ, null === (ZZ = vZ.current) || void 0 === ZZ || ZZ.call(vZ), vZ.current = null
+      }), [yZ]);
+      const [uZ, qZ] = (0, aZ.useState)(null);
+      (0, aZ.useEffect)((() => {
+        if (!uZ) return;
+        const ZZ = setTimeout((() => {
+          qZ(null)
+        }), 5e3);
+        return () => {
+          clearTimeout(ZZ)
+        }
+      }), [uZ]);
+      const zZ = (0, aZ.useCallback)(((ZZ, fZ) => {
+          qZ({
+            front: ZZ,
+            content: GZ("codeEditorPanels:joinedForCode", {
+              panel: GZ(Ef[ZZ]),
+              group: GZ(Ef[fZ])
+            })
+          })
+        }), [GZ]),
+        hZ = (0, aZ.useCallback)(((ZZ, fZ, QZ) => {
+          rZ(Ff(lf.get(), ZZ, fZ)), QZ && "join" in fZ && zZ(ZZ, fZ.join)
+        }), [rZ, zZ]),
+        {
+          drag: oZ,
+          press: nZ,
+          consumeClick: bZ
+        } = JQ(yZ, gZ, hZ),
+        AZ = (0, aZ.useRef)(null);
+      AZ.current = (ZZ, fZ) => {
+        const QZ = fZ.target;
+        NZ && QZ.closest("[data-panel-drag]") && !QZ.closest("button, a, input, textarea, select, label, [role='button'], [data-pad-focusable]") && nZ(ZZ, fZ)
+      };
+      const WZ = ZZ => {
+          let fZ = CZ.get(ZZ);
+          return fZ || (fZ = document.createElement("div"), fZ.className = "CodeEditorPanelHost", fZ.addEventListener("pointerdown", (fZ => {
+            AZ.current(ZZ, fZ)
+          })), CZ.set(ZZ, fZ)), fZ
+        },
+        SZ = (ZZ, fZ) => {
+          const QZ = function(ZZ, fZ, QZ, aZ) {
+            const sZ = Vf(ZZ, QZ),
+              GZ = Rf(ZZ, fZ)[sZ],
+              pZ = aZ.groups[QZ];
+            if (!GZ.some((ZZ => 1 === ZZ.ids.length && ZZ.ids[0] === QZ)) || !pZ) return null;
+            const yZ = kf(sZ);
+            return (GZ.length > 1 ? (yZ ? pZ.height : pZ.width) < 160 : yZ ? aZ.codeWidth < 280 : aZ.code.height < 160) ? gQ(Object.keys(aZ.groups).filter((ZZ => ZZ !== QZ)), pZ, aZ) : null
+          }(fZ, gZ, ZZ, nQ(WZ(ZZ).closest(".CodeEditorMainArea")));
+          return QZ ? (zZ(ZZ, QZ), Ff(fZ, ZZ, {
+            join: QZ
+          })) : fZ
+        },
+        LZ = (0, aZ.useRef)(null),
+        eZ = gZ.join();
+      (0, aZ.useLayoutEffect)((() => {
+        const ZZ = LZ.current;
+        LZ.current = gZ;
+        const fZ = gZ.filter((fZ => ZZ && !ZZ.includes(fZ)));
+        if (pZ || 0 === fZ.length) return;
+        const QZ = lf.get(),
+          aZ = fZ.reduce(Tf, QZ),
+          sZ = 1 === fZ.length ? SZ(fZ[0], aZ) : aZ;
+        mf(sZ, QZ) || rZ(sZ)
+      }), [eZ, pZ]);
+      const MZ = Object.fromEntries(gZ.map((ZZ => [ZZ, IZ(ZZ).close]))),
+        XZ = Rf(yZ, gZ),
+        dZ = ZZ => Df(yZ, ZZ.ids[0]).ids[0],
+        EZ = function(ZZ) {
+          const fZ = fZ => ZZ[fZ].flatMap((ZZ => ZZ.ids)),
+            QZ = ZZ => {
+              const QZ = fZ(ZZ);
+              return QZ.length > 0 ? jf.find((ZZ => {
+                let [fZ] = ZZ;
+                return QZ.includes(fZ)
+              }))[1] : "0px"
+            },
+            aZ = fZ("left").some((ZZ => "chat" !== ZZ));
+          return {
+            left: QZ("left"),
+            right: aZ ? `min(${QZ("right")}, calc(70% - ${QZ("left")}))` : QZ("right"),
+            top: ZQ(fZ("top")),
+            bottom: ZQ(fZ("bottom"))
+          }
+        }(XZ),
+        tZ = ZZ => XZ[ZZ].length > 0 && (0, iZ.jsx)(QQ, {
+          dock: ZZ,
+          groups: XZ[ZZ],
+          groupKey: dZ,
+          size: EZ[ZZ],
+          hostFor: WZ,
+          closers: MZ,
+          worldExpanded: QZ,
+          movable: NZ,
+          onPress: nZ,
+          consumeClick: bZ,
+          activate: xf,
+          hint: uZ
+        });
+      return (0, iZ.jsxs)(iZ.Fragment, {
+        children: [tZ("left"), (0, iZ.jsxs)("div", {
+          className: JZ()("CodeEditorCentre", {
+            HoldsWorld: [...XZ.top, ...XZ.bottom].some((ZZ => ZZ.ids.includes("worldView")))
+          }),
+          children: [tZ("top"), (0, iZ.jsx)("div", {
+            className: "CodeEditorCentreRow",
+            children: sZ
+          }), tZ("bottom")]
+        }), tZ("right"), oZ && (0, iZ.jsx)(vQ, {
+          drag: oZ
+        }), gZ.map((ZZ => (0, ef.createPortal)(IZ(ZZ).content, WZ(ZZ), ZZ)))]
+      })
+    }
+
+    function WQ(ZZ) {
+      let {
+        label: fZ,
+        hint: QZ
+      } = ZZ;
+      return (0, iZ.jsxs)("span", {
+        className: "CodeEditorOptionText",
+        children: [(0, iZ.jsx)("span", {
+          children: fZ
+        }), (0, iZ.jsx)("span", {
+          className: "CodeEditorOptionHint",
+          children: QZ
+        })]
+      })
+    }
+
+    function SQ(ZZ) {
+      let {
+        label: fZ,
+        hint: QZ,
+        checked: aZ,
+        onChange: sZ
+      } = ZZ;
+      return (0, iZ.jsxs)("label", {
+        className: "CodeEditorMoreOptionsRow CodeEditorOptionSwitch",
+        children: [(0, iZ.jsx)(WQ, {
+          label: fZ,
+          hint: QZ
+        }), (0, iZ.jsx)(bf.c, {
+          checked: aZ,
+          onChange: ZZ => {
+            sZ(ZZ.target.checked)
+          }
+        })]
+      })
+    }
+
+    function LQ(ZZ) {
+      let {
+        setting: fZ,
+        label: QZ,
+        hint: aZ
+      } = ZZ;
+      const [sZ, GZ] = (0, Sf.r)(fZ);
+      return (0, iZ.jsx)(SQ, {
+        label: QZ,
+        hint: aZ,
+        checked: sZ,
+        onChange: GZ
+      })
+    }
+
+    function eQ() {
+      const {
+        t: ZZ
+      } = (0, cZ.J)(), fZ = (0, Jf.e)(), QZ = (0, Jf.g)();
+      return fZ ? (0, iZ.jsx)(iZ.Fragment, {
+        children: ["logs", "errors"].map((aZ => {
+          var sZ;
+          const GZ = of.p[aZ],
+            pZ = fZ.state.rules.find((ZZ => ZZ.key === GZ));
+          return pZ ? (0, iZ.jsx)(SQ, {
+            label: ZZ("logs" === aZ ? "codeEditorConsole:logsInChat" : "codeEditorConsole:errorsInChat"),
+            hint: ZZ("codeEditorConsole:inChatHint"),
+            checked: null !== (sZ = QZ.get(GZ)) && void 0 !== sZ ? sZ : !0 === pZ.value,
+            onChange: ZZ => {
+              QZ.hold(GZ, ZZ, fZ.send({
+                type: "setRule",
+                key: GZ,
+                value: ZZ
+              }, `rule:${GZ}`))
+            }
+          }, GZ) : null
+        }))
+      }) : null
+    }
+
+    function MQ() {
+      const {
+        t: ZZ
+      } = (0, cZ.J)(), {
+        reset: fZ
+      } = cQ();
+      return fZ ? (0, iZ.jsxs)("div", {
+        className: "CodeEditorMoreOptionsRow",
+        children: [(0, iZ.jsx)(WQ, {
+          label: ZZ("codeEditorPanels:panelLayout"),
+          hint: ZZ("codeEditorPanels:panelLayoutHint")
+        }), (0, iZ.jsx)(qZ.g, {
+          className: "CodeEditorButton",
+          onClick: fZ,
+          children: ZZ("codeEditorPanels:resetLayout")
+        })]
+      }) : null
+    }
+
+    function XQ(ZZ) {
+      let {
+        engine: fZ,
+        onSetEngine: QZ,
+        aiHints: aZ,
+        isWorldCode: sZ,
+        variation: GZ
+      } = ZZ;
+      const {
+        t: pZ
+      } = (0, cZ.J)(), [yZ] = (0, Sf.r)(Sf.f), {
+        answer: rZ,
+        hasPlayer: NZ
+      } = (0, Wf.h)(Af.g);
+      return (0, iZ.jsxs)("div", {
+        className: "CodeEditorMoreOptions",
+        children: [(0, iZ.jsx)(Zf.d, {
+          children: pZ("codeEditor:moreOptions")
+        }), fZ && (0, iZ.jsx)(SQ, {
+          label: pZ("codeEditorEngine:toggle"),
+          hint: pZ("codeEditorEngine:toggleHint"),
+          checked: "ses" === fZ,
+          onChange: ZZ => {
+            QZ(ZZ ? "ses" : "quickjs")
+          }
+        }), aZ && (0, iZ.jsx)(SQ, {
+          label: pZ("codeEditorAiHints:toggle"),
+          hint: pZ("codeEditorAiHints:toggleHint"),
+          checked: aZ.shown,
+          onChange: aZ.setShown
+        }), aZ && NZ && (0, iZ.jsx)(SQ, {
+          label: pZ("aiHelperSafetyCheck:toggle"),
+          hint: pZ("aiHelperSafetyCheck:toggleHint"),
+          checked: !0 === rZ,
+          onChange: Lf.e
+        }), aZ && Sf.f.canChange && (0, iZ.jsx)(SQ, {
+          label: pZ("codeEditorAiKeySafetyCheck:toggle"),
+          hint: pZ("codeEditorAiKeySafetyCheck:toggleHint"),
+          checked: yZ,
+          onChange: Lf.c
+        }), (0, iZ.jsx)(LQ, {
+          setting: Sf.j,
+          label: pZ("codeEditorConsole:errorNotes"),
+          hint: pZ("codeEditorConsole:errorNotesHint")
+        }), (0, iZ.jsx)(LQ, {
+          setting: Sf.m,
+          label: pZ("codeEditorConsole:logNotes"),
+          hint: pZ("codeEditorConsole:logNotesHint")
+        }), sZ && (0, iZ.jsx)(LQ, {
+          setting: Sf.q,
+          label: pZ("codeEditorWhatRan:toggle"),
+          hint: pZ("codeEditorWhatRan:toggleHint")
+        }), (0, iZ.jsx)(eQ, {}), (0, iZ.jsx)(MQ, {}), GZ && (0, iZ.jsxs)("div", {
+          className: "CodeEditorMoreOptionsRow",
+          children: [(0, iZ.jsx)(nf.g, {
+            label: "codeEditor:variationLabel",
+            children: (0, iZ.jsx)(If.e, {
+              className: "CodeEditorVariationInput",
+              maxLength: 32,
+              defaultValue: GZ.name,
+              onValueChange: GZ.setName,
+              onEnter: GZ.reload
+            })
+          }), (0, iZ.jsx)(qZ.y, {
+            className: "CodeEditorButton",
+            onClick: GZ.reload,
+            children: pZ("codeEditor:reloadAsVariation")
+          })]
+        })]
+      })
+    }
+    var dQ = QZ(1794),
+      EQ = QZ(39594),
+      tQ = QZ(39598);
+
+    function iQ(ZZ) {
+      let {
+        close: fZ
+      } = ZZ;
+      const {
+        t: QZ
+      } = (0, cZ.J)(), aZ = [{
+        name: QZ("codeEditor:welcomeTutorial"),
+        tutorial: "welcome"
+      }, {
+        name: QZ("codeEditor:docsOverviewTutorial"),
+        tutorial: "docsOverview"
+      }, {
+        name: QZ("codeEditorAiTutorial:tutorialName"),
+        tutorial: "aiHelperOverview"
+      }];
+      return (0, iZ.jsxs)("div", {
+        className: "PromptGenericPopup CodeEditorTutorialsPopup",
+        children: [(0, iZ.jsx)(Zf.d, {
+          children: QZ("codeEditor:tutorialsTitle")
+        }), (0, iZ.jsx)("div", {
+          className: "CodeEditorTutorialsList",
+          children: aZ.map((ZZ => (0, iZ.jsx)(qZ.d, {
+            className: "CodeEditorTutorialsListButton",
+            onClick: () => {
+              fZ(), (0, tQ.L)(ZZ.tutorial)
+            },
+            children: ZZ.name
+          }, ZZ.tutorial)))
+        })]
+      })
+    }
+    var HQ = QZ(34);
+
+    function PQ() {
+      const {
+        t: ZZ
+      } = (0, cZ.J)();
+      return (0, iZ.jsxs)("div", {
+        className: "WinterGameJamDescription",
+        children: [(0, iZ.jsx)("p", {
+          children: ZZ("winterGameJam:enter")
+        }), (0, iZ.jsx)("p", {
+          children: ZZ("winterGameJam:prize")
+        })]
+      })
+    }
+    const UQ = "winterGameJamPopupShown",
+      kQ = ["welcome", "docsOverview", "aiHelperOverview"];
+
+    function VQ(ZZ) {
+      let {
+        onExport: fZ
+      } = ZZ;
+      const {
+        t: QZ
+      } = (0, cZ.J)(), sZ = (0, aZ.useRef)(null), GZ = (0, aZ.useRef)(fZ);
+      GZ.current = fZ;
+      const pZ = () => {
+        HQ.j.setItem(UQ, !0), sZ.current = function(ZZ) {
+          let {
+            onPublish: fZ
+          } = ZZ;
+          return EZ.NotificationProvider.showCustomPopup({
+            body: ZZ => (0, iZ.jsx)(dZ.i, {
+              className: "WinterGameJamPopup",
+              title: "winterGameJam:title",
+              subtitle: (0, iZ.jsx)(PQ, {}),
+              confirm: {
+                text: "winterGameJam:publish",
+                onClick: () => {
+                  ZZ(), fZ()
+                }
+              }
+            }),
+            unlockPointerKey: "winterGameJam",
+            middleScreenPopupContainerClassName: OZ.d
+          })
+        }({
+          onPublish: () => {
+            GZ.current("Holiday")
+          }
+        })
+      };
+      return (0, aZ.useEffect)((() => {
+        const ZZ = () => {
+          !0 === HQ.j.getItem(UQ) || kQ.some((ZZ => null !== (0, tQ.p)(ZZ))) || EZ.NotificationProvider.hasPopup() || pZ()
+        };
+        let fZ = setTimeout(ZZ, 0);
+        const QZ = () => {
+            clearTimeout(fZ), fZ = setTimeout(ZZ, 0)
+          },
+          aZ = (0, tQ.O)(QZ),
+          GZ = EZ.NotificationProvider.subscribePopupChanges(QZ);
+        return () => {
+          var ZZ;
+          clearTimeout(fZ), aZ(), GZ(), null === (ZZ = sZ.current) || void 0 === ZZ || ZZ.tearDownNotification()
+        }
+      }), []), (0, iZ.jsxs)(qZ.d, {
+        className: "CodeEditorButton WinterGameJamButton",
+        ariaLabel: QZ("winterGameJam:button"),
+        onClick: pZ,
+        children: [(0, iZ.jsx)(XZ.d, {
+          name: "snowflake"
+        }), (0, iZ.jsx)("span", {
+          className: "WinterGameJamButtonLabel",
+          children: QZ("winterGameJam:button")
+        })]
+      })
+    }
+    var DQ = QZ(774),
+      YQ = QZ(2593),
+      OQ = QZ(42820),
+      FQ = QZ(6049);
+    const TQ = (0, aZ.forwardRef)((function(ZZ, fZ) {
+      let {
+        value: QZ,
+        onChange: aZ,
+        onSubmit: sZ,
+        placeholder: GZ,
+        maxLength: pZ,
+        rows: yZ = 2,
+        allowNewLines: rZ = !1,
+        onKeyDown: NZ,
+        before: gZ
+      } = ZZ;
+      const {
+        t: IZ
+      } = (0, cZ.J)(), CZ = "" !== QZ.trim(), KZ = () => {
+        CZ && sZ()
+      };
+      return (0, iZ.jsxs)("div", {
+        className: "PanelPromptInputRow",
+        children: [gZ, (0, iZ.jsx)("textarea", {
+          ref: fZ,
+          className: "PanelPromptInput",
+          value: QZ,
+          maxLength: pZ,
+          rows: yZ,
+          placeholder: GZ,
+          spellCheck: !1,
+          autoComplete: "off",
+          onChange: ZZ => {
+            aZ(rZ ? ZZ.target.value : ZZ.target.value.replace(/\r?\n/g, " "))
+          },
+          onKeyDown: ZZ => {
+            ZZ.nativeEvent.isComposing || 229 === ZZ.nativeEvent.keyCode ? ZZ.stopPropagation() : "Escape" !== ZZ.key && (ZZ.stopPropagation(), null === NZ || void 0 === NZ || NZ(ZZ), ZZ.defaultPrevented || "Enter" !== ZZ.key || rZ && ZZ.shiftKey || (ZZ.preventDefault(), KZ()))
+          }
+        }), (0, iZ.jsx)(qZ.d, {
+          className: "PanelPromptSend",
+          disabled: !CZ,
+          onClick: KZ,
+          ariaLabel: IZ("codeEditorPanels:send"),
+          children: (0, iZ.jsx)(XZ.d, {
+            name: "arrow-up"
+          })
+        })]
+      })
+    }));
+
+    function RQ(ZZ) {
+      let {
+        inputRef: fZ
+      } = ZZ;
+      const {
+        t: QZ
+      } = (0, cZ.J)(), {
+        messages: sZ,
+        reportedPlayers: GZ,
+        channel: pZ
+      } = (0, FQ.j)(), [yZ, rZ] = (0, aZ.useState)(""), NZ = (0, aZ.useRef)({
+        stepsBack: 0,
+        text: ""
+      });
+      return (0, iZ.jsxs)("div", {
+        className: "CodeEditorChatPanel",
+        "data-replay-redact": !0,
+        children: [(0, iZ.jsx)("div", {
+          className: "CodeEditorChatHeader",
+          "data-panel-drag": !0,
+          children: (0, iZ.jsx)("span", {
+            className: "CodeEditorChatTitle",
+            children: QZ("codeEditorChat:title")
+          })
+        }), 0 === sZ.length ? (0, iZ.jsx)("div", {
+          className: "CodeEditorChatEmpty",
+          children: QZ("codeEditorChat:empty")
+        }) : (0, iZ.jsx)("div", {
+          className: "ChatMessages CodeEditorChatMessages",
+          children: (0, iZ.jsx)(OQ.d, {
+            messages: sZ,
+            reportedPlayers: GZ
+          })
+        }), (0, iZ.jsx)(TQ, {
+          ref: fZ,
+          value: yZ,
+          onChange: rZ,
+          onSubmit: () => {
+            (0, FQ.i)(yZ), rZ(""), NZ.current = {
+              stepsBack: 0,
+              text: ""
+            }
+          },
+          maxLength: MZ.Jc,
+          rows: 1,
+          placeholder: pZ ? QZ("touchOnly" === (0, DQ.c)() ? "codeEditorChat:channelPlaceholderTouch" : "codeEditorChat:channelPlaceholder", {
+            channel: pZ.channelName
+          }) : QZ("codeEditorChat:placeholder"),
+          before: pZ && (0, iZ.jsx)("button", {
+            type: "button",
+            className: "CodeEditorChatChannel",
+            style: {
+              backgroundColor: pZ.elementBgColor
+            },
+            onClick: () => {
+              FQ.c.selectNextChannel(), fZ.current.focus()
+            },
+            children: (0, iZ.jsx)(YQ.c, {
+              text: pZ.elementContent
+            })
+          }),
+          onKeyDown: ZZ => {
+            const fZ = yZ === NZ.current.text;
+            if ("ArrowUp" !== ZZ.key && "ArrowDown" !== ZZ.key || !fZ && "" !== yZ) "Tab" === ZZ.key && !ZZ.shiftKey && pZ && (ZZ.preventDefault(), FQ.c.selectNextChannel());
+            else {
+              ZZ.preventDefault();
+              const QZ = fZ ? NZ.current.stepsBack : 0;
+              NZ.current = (0, FQ.h)(QZ + ("ArrowUp" === ZZ.key ? 1 : -1)), rZ(NZ.current.text)
+            }
+          }
+        })]
+      })
+    }
+    var mQ = QZ(20),
+      lQ = QZ(2602),
+      xQ = QZ(1614);
+    class wQ {
+      constructor(ZZ, fZ, QZ) {
+        this.measure = ZZ, this.apply = fZ, this.now = QZ, this.last = null, this.resizedAt = -1 / 0, this.resizing = !1, this.stretchedAt = null
+      }
+      get rect() {
+        var ZZ, fZ;
+        return null !== (ZZ = null === (fZ = this.last) || void 0 === fZ ? void 0 : fZ.rect) && void 0 !== ZZ ? ZZ : null
+      }
+      sync() {
+        const ZZ = function(ZZ) {
+          const fZ = Math.round(ZZ.left),
+            QZ = Math.round(ZZ.top);
+          return {
+            left: fZ,
+            top: QZ,
+            width: Math.round(ZZ.right) - fZ,
+            height: Math.round(ZZ.bottom) - QZ
+          }
+        }(this.measure());
+        if (ZZ.width <= 0 || ZZ.height <= 0) return;
+        const fZ = this.now(),
+          QZ = this.last;
+        let aZ = {
+          width: ZZ.width,
+          height: ZZ.height
+        };
+        null === QZ || ZZ.width === QZ.rect.width && ZZ.height === QZ.rect.height || (this.resizing = fZ - this.resizedAt < 100, this.resizedAt = fZ);
+        const sZ = null !== QZ && this.resizing && fZ - this.resizedAt < 100 && (ZZ.width !== QZ.bufferSize.width || ZZ.height !== QZ.bufferSize.height);
+        sZ && (this.stretchedAt ??= fZ), sZ && fZ - this.stretchedAt < 250 ? aZ = QZ.bufferSize : this.stretchedAt = null;
+        const GZ = {
+          rect: ZZ,
+          bufferSize: aZ
+        };
+        var pZ, yZ;
+        null !== QZ && (yZ = GZ, (pZ = QZ).rect.left === yZ.rect.left && pZ.rect.top === yZ.rect.top && pZ.rect.width === yZ.rect.width && pZ.rect.height === yZ.rect.height && pZ.bufferSize.width === yZ.bufferSize.width && pZ.bufferSize.height === yZ.bufferSize.height) || (this.last = GZ, this.apply(GZ))
+      }
+      stop() {
+        null !== this.last && (this.last = null, this.apply(null))
+      }
+    }
+
+    function jQ(ZZ) {
+      const {
+        style: fZ
+      } = document.documentElement;
+      for (const [QZ, aZ] of [
+          ["--worldViewLeft", null === ZZ || void 0 === ZZ ? void 0 : ZZ.left],
+          ["--worldViewTop", null === ZZ || void 0 === ZZ ? void 0 : ZZ.top],
+          ["--worldViewWidth", null === ZZ || void 0 === ZZ ? void 0 : ZZ.width],
+          ["--worldViewHeight", null === ZZ || void 0 === ZZ ? void 0 : ZZ.height]
+        ]) void 0 === aZ ? fZ.removeProperty(QZ) : fZ.setProperty(QZ, `${aZ}px`)
+    }
+    var BQ = QZ(1608);
+
+    function Za(ZZ) {
+      return (0, BQ.p)().some((fZ => fZ !== ZZ))
+    }
+
+    function fa(ZZ, fZ) {
+      return ZZ.map((ZZ => fZ ? String(ZZ) : ZZ.toFixed(1))).join(", ")
+    }
+
+    function Qa(ZZ) {
+      let {
+        freeCamera: fZ,
+        picking: QZ,
+        hovered: sZ
+      } = ZZ;
+      const {
+        t: GZ
+      } = (0, cZ.J)(), pZ = (0, aZ.useRef)(null), rZ = (0, aZ.useRef)(null);
+      return (0, aZ.useEffect)((() => {
+        const ZZ = (ZZ, fZ) => {
+            ZZ.textContent !== fZ && (ZZ.textContent = fZ)
+          },
+          QZ = () => {
+            const QZ = fZ ? yZ.gameBridge.lookup("freeCameraPos", null) : null;
+            ZZ(pZ.current, fa(null !== QZ && void 0 !== QZ ? QZ : yZ.gameBridge.lookup("localPos", null), !1));
+            const aZ = yZ.gameBridge.lookup("targetedBlockPos", null);
+            ZZ(rZ.current, aZ ? fa(aZ, !0) : "-")
+          };
+        return QZ(), (0, xQ.mb)(QZ)
+      }), [fZ]), (0, iZ.jsxs)("div", {
+        className: "WorldPanelCoordinates",
+        children: [(0, iZ.jsx)("span", {
+          className: "WorldPanelCoordsLabel",
+          children: GZ(fZ ? "codeEditorWorld:camera" : "codeEditorWorld:position")
+        }), (0, iZ.jsx)("span", {
+          ref: pZ
+        }), (0, iZ.jsx)("span", {
+          className: "WorldPanelCoordsLabel",
+          children: GZ("codeEditorWorld:lookingAt")
+        }), (0, iZ.jsx)("span", {
+          ref: rZ,
+          hidden: QZ
+        }), QZ && (0, iZ.jsxs)(iZ.Fragment, {
+          children: [(0, iZ.jsx)("span", {
+            children: sZ ? fa(sZ.pos, !0) : "-"
+          }), sZ && (0, iZ.jsx)("span", {
+            className: "WorldPanelCoordsName",
+            children: sZ.name
+          })]
+        })]
+      })
+    }
+    var aa = QZ(43118),
+      sa = QZ(1935);
+
+    function Ga(ZZ) {
+      const fZ = ZZ.currentTarget.getBoundingClientRect();
+      return {
+        x: (ZZ.clientX - fZ.left) / fZ.width,
+        y: (ZZ.clientY - fZ.top) / fZ.height
+      }
+    }
+
+    function pa(ZZ) {
+      const [fZ, QZ] = (0, aZ.useState)(!1), [sZ, GZ] = (0, aZ.useState)(null), pZ = (0, aZ.useRef)(null);
+      (0, aZ.useEffect)((() => {
+        if (!fZ) return;
+        let ZZ = null,
+          QZ = null,
+          aZ = 1 / 0;
+        const sZ = (0, xQ.fb)((fZ => {
+          aZ += fZ;
+          const sZ = pZ.current;
+          if (sZ === QZ && aZ < 100) return;
+          QZ = sZ, aZ = 0;
+          const rZ = sZ && yZ.gameBridge.lookup("blockAtViewPoint", sZ);
+          var NZ, gZ;
+          (NZ = rZ) === (gZ = ZZ) || null !== NZ && null !== gZ && NZ.name === gZ.name && (0, aa.g)(NZ.pos, gZ.pos) && (0, aa.g)(NZ.normal, gZ.normal) || (ZZ = rZ, GZ(rZ), yZ.gameBridge.send("setBlockHighlight", rZ))
+        }));
+        return () => {
+          sZ(), null !== ZZ && yZ.gameBridge.send("setBlockHighlight", null), GZ(null)
+        }
+      }), [fZ]);
+      const rZ = (0, aZ.useCallback)((() => {
+        QZ(!1)
+      }), []);
+      hQ(fZ, rZ);
+      const NZ = aZ => {
+          if (!fZ) return;
+          const sZ = yZ.gameBridge.lookup("blockAtViewPoint", Ga(aZ));
+          null !== sZ && (QZ(!1), ZZ(sZ.pos))
+        },
+        gZ = fZ ? (0, sa.f)(NZ, "pointerup") : null,
+        IZ = {
+          onPointerDown: ZZ => {
+            null === gZ || void 0 === gZ || gZ.onPointerDown(ZZ)
+          },
+          onPointerMove: ZZ => {
+            pZ.current = Ga(ZZ)
+          },
+          onPointerLeave: () => {
+            pZ.current = null
+          },
+          onPointerUp: null === gZ || void 0 === gZ ? void 0 : gZ.onPointerUp,
+          onClick: ZZ => {
+            "pointerType" in ZZ.nativeEvent && "touch" === ZZ.nativeEvent.pointerType || NZ(ZZ)
+          }
+        };
+      return {
+        picking: fZ,
+        setPicking: QZ,
+        hovered: sZ,
+        slotHandlers: IZ
+      }
+    }
+
+    function ya(ZZ) {
+      yZ.gameBridge.send("setFreeCameraMovesFly", ZZ)
+    }
+
+    function ra(ZZ) {
+      let {
+        shown: fZ,
+        inView: QZ,
+        setShown: sZ,
+        canInsertCode: yZ,
+        unlock: rZ
+      } = ZZ;
+      const {
+        t: NZ
+      } = (0, cZ.J)(), {
+        isTouchScreen: IZ
+      } = (0, mQ.p)(["isTouchScreen"]), CZ = (0, aZ.useRef)(null), KZ = (0, aZ.useCallback)((() => {
+        var ZZ;
+        null === (ZZ = CZ.current.closest(".CodeEditorBg").querySelector(".cm-content")) || void 0 === ZZ || ZZ.focus()
+      }), []), {
+        control: vZ,
+        take: zZ,
+        release: hZ,
+        blocked: oZ
+      } = function(ZZ, fZ) {
+        const [QZ, sZ] = (0, aZ.useState)("none"), GZ = (0, aZ.useRef)("none"), [yZ, rZ] = (0, aZ.useState)(!1), NZ = ZZ => {
+          GZ.current = ZZ, sZ(ZZ)
+        }, gZ = (0, aZ.useCallback)((() => {
+          const QZ = GZ.current;
+          "none" !== QZ && (NZ("none"), (0, BQ.u)(fZ.request), "mouse" === QZ && ZZ())
+        }), [ZZ, fZ]), IZ = (0, aZ.useCallback)((ZZ => {
+          Za(fZ.request) ? rZ(!0) : (NZ("mouse" === ZZ && "touchOnly" !== (0, DQ.c)() ? "mouse" : "touch"), (0, BQ.r)(fZ.request))
+        }), [fZ]);
+        return (0, pZ.i)("pointerLockUpdate", (ZZ => {
+          ZZ && "touch" === GZ.current && "touchOnly" !== (0, DQ.c)() ? NZ("mouse") : ZZ || "mouse" !== GZ.current || gZ()
+        })), (0, aZ.useEffect)((() => {
+          if (!yZ) return;
+          const ZZ = () => {
+            Za(fZ.request) || rZ(!1)
+          };
+          return ZZ(), (0, BQ.l)(ZZ)
+        }), [yZ, fZ]), hQ("none" !== QZ, gZ), (0, aZ.useEffect)((() => {
+          if ("none" === QZ) return;
+          const ZZ = ZZ => {
+            (0, zQ.k)(ZZ.target) && gZ()
+          };
+          return document.addEventListener("focusin", ZZ), () => {
+            document.removeEventListener("focusin", ZZ)
+          }
+        }), [QZ, gZ]), (0, aZ.useEffect)((() => (document.addEventListener("pointerlockerror", gZ), () => {
+          document.removeEventListener("pointerlockerror", gZ)
+        })), [gZ]), (0, aZ.useEffect)((() => () => {
+          "none" !== GZ.current && fZ.wanted() && (0, BQ.u)(fZ.request)
+        }), [fZ]), {
+          control: QZ,
+          take: IZ,
+          release: gZ,
+          blocked: yZ
+        }
+      }(KZ, rZ), nZ = (0, Mf.o)(Xf.f);
+      (0, aZ.useEffect)((() => {
+        "touch" !== vZ || "shown" !== fZ || nZ ? "none" === vZ && "expanded" === fZ && sZ("shown") : sZ("expanded")
+      }), [vZ, nZ]),
+      function(ZZ, fZ, QZ) {
+        const sZ = (0, aZ.useRef)(fZ);
+        sZ.current = fZ;
+        const GZ = (0, aZ.useRef)(null);
+        (0, aZ.useLayoutEffect)((() => {
+          if (!QZ) return;
+          const fZ = new wQ((() => ZZ.current.getBoundingClientRect()), (ZZ => {
+            var fZ;
+            "none" !== sZ.current && jQ(null !== (fZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.rect) && void 0 !== fZ ? fZ : null), (0, xQ.ub)().setGameView(ZZ)
+          }), (() => performance.now()));
+          GZ.current = fZ, fZ.sync();
+          const aZ = (0, xQ.db)((() => {
+            fZ.sync()
+          }));
+          return () => {
+            aZ(), mQ.e.set({
+              worldPanelHud: null
+            }), fZ.stop(), GZ.current = null
+          }
+        }), [ZZ, QZ]), (0, aZ.useLayoutEffect)((() => {
+          const ZZ = GZ.current;
+          ZZ && (ZZ.sync(), jQ("none" === fZ ? null : ZZ.rect), mQ.e.set({
+            worldPanelHud: fZ
+          }))
+        }), [fZ, QZ])
+      }(CZ, "touch" === vZ ? "touchControls" : "none", QZ), (0, aZ.useEffect)((() => {
+        QZ || hZ()
+      }), [QZ, hZ]);
+      const {
+        picking: bZ,
+        setPicking: AZ,
+        hovered: WZ,
+        slotHandlers: {
+          onPointerDown: SZ,
+          ...LZ
+        }
+      } = pa((ZZ => {
+        GZ.l.jI("CodeEditorInsertText", {
+          text: `[${ZZ.join(", ")}]`,
+          focus: !IZ
+        }), (0, Xf.f)() && sZ("hidden")
+      })), eZ = function() {
+        const {
+          allowed: ZZ,
+          movesFly: fZ
+        } = (0, gZ.i)("freeCamera"), QZ = (0, aZ.useRef)(fZ), sZ = (0, aZ.useRef)(fZ);
+        return sZ.current !== fZ && (sZ.current = fZ, QZ.current = fZ), (0, aZ.useEffect)((() => () => {
+          QZ.current && ya(!1)
+        }), []), {
+          allowed: ZZ,
+          on: fZ,
+          toggle: () => {
+            QZ.current = !fZ, ya(!fZ)
+          }
+        }
+      }(), MZ = (0, uZ.i)("hideCoordinates"), dZ = (0, gZ.i)("localPlayerAlive"), EZ = !dZ || oZ;
+      (0, aZ.useEffect)((() => {
+        dZ || hZ()
+      }), [dZ, hZ]), (0, aZ.useEffect)((() => {
+        !EZ && yZ && QZ || AZ(!1)
+      }), [EZ, yZ, QZ, AZ]);
+      const tZ = eZ.on ? qZ.k : qZ.d,
+        HZ = bZ ? qZ.k : qZ.d;
+      return (0, iZ.jsxs)("div", {
+        className: "WorldPanel",
+        children: [(0, iZ.jsxs)("div", {
+          className: "WorldPanelHeader",
+          "data-panel-drag": !0,
+          children: [(0, iZ.jsx)("span", {
+            className: "WorldPanelTitle",
+            children: NZ("codeEditorWorld:title")
+          }), "touch" === vZ && !nZ && (0, iZ.jsx)(qZ.d, {
+            className: "WorldPanelButton",
+            onClick: hZ,
+            children: NZ("codeEditorWorld:backToCode")
+          }), !EZ && eZ.allowed && !IZ && (0, iZ.jsx)(dQ.h, {
+            tooltipInner: NZ("codeEditorWorld:freeCameraTooltip"),
+            hoverOnly: !0,
+            children: (0, iZ.jsx)(tZ, {
+              className: "WorldPanelButton",
+              ariaPressed: eZ.on,
+              ariaLabel: NZ("codeEditorWorld:freeCamera"),
+              onClick: eZ.toggle,
+              children: (0, iZ.jsx)(XZ.d, {
+                name: "video"
+              })
+            })
+          }), !EZ && yZ && (0, iZ.jsx)(dQ.h, {
+            tooltipInner: NZ("codeEditorWorld:pickTooltip"),
+            hoverOnly: !0,
+            children: (0, iZ.jsxs)(HZ, {
+              className: "WorldPanelButton",
+              ariaPressed: bZ,
+              onClick: () => {
+                hZ(), AZ(!bZ)
+              },
+              children: [(0, iZ.jsx)(XZ.d, {
+                name: "crosshairs"
+              }), NZ("codeEditorWorld:pick")]
+            })
+          })]
+        }), !MZ && (0, iZ.jsx)(Qa, {
+          freeCamera: eZ.on,
+          picking: bZ,
+          hovered: WZ
+        }), (0, iZ.jsxs)("div", {
+          ref: CZ,
+          className: JZ()("WorldPanelSlot", {
+            TouchControl: "touch" === vZ,
+            Picking: bZ
+          }),
+          onPointerDown: ZZ => {
+            0 !== ZZ.button || EZ || bZ || zZ(ZZ.pointerType), SZ(ZZ)
+          },
+          ...LZ,
+          children: [!EZ && !bZ && (0, iZ.jsx)("div", {
+            className: "WorldPanelCrosshair",
+            children: "+"
+          }), !EZ && "touch" !== vZ && (0, iZ.jsxs)("div", {
+            className: "WorldPanelHint",
+            children: [bZ && NZ(IZ ? "codeEditorWorld:tapToPick" : "codeEditorWorld:clickToPick"), !bZ && "none" === vZ && !eZ.on && NZ(IZ ? "codeEditorWorld:tapToPlay" : "codeEditorWorld:clickToPlay"), !bZ && "none" === vZ && eZ.on && NZ("codeEditorWorld:clickToFly"), "mouse" === vZ && (0, iZ.jsxs)(iZ.Fragment, {
+              children: [(0, iZ.jsx)(lQ.b, {
+                noaAction: "OpenLobbyLeaderboard"
+              }), NZ("codeEditorWorld:backToCode")]
+            })]
+          }), EZ && (0, iZ.jsxs)("div", {
+            className: "WorldPanelWaiting",
+            children: [(0, iZ.jsx)("span", {
+              children: NZ(dZ ? "codeEditorWorld:gameWaiting" : "codeEditorWorld:died")
+            }), (0, iZ.jsx)(qZ.d, {
+              onClick: qQ.g,
+              children: NZ("codeEditorWorld:toGame")
+            })]
+          })]
+        })]
+      })
+    }
+    var Na = QZ(5467),
+      ga = QZ(5196),
+      Ia = QZ(43122),
+      Ca = QZ(43131);
+
+    function Ka(ZZ) {
+      return "notStarted" === ZZ.verdict || "failed" === ZZ.verdict || "notRun" === ZZ.verdict
+    }
+
+    function va(ZZ, fZ) {
+      return "pending" === fZ.verdict ? ZZ("codeEditorConsole:blockRunPending", {
+        n: fZ.id
+      }) : "failed" === fZ.verdict ? ZZ("codeEditorConsole:blockRunFailed", {
+        n: fZ.id
+      }) : "notRun" === fZ.verdict ? void 0 === fZ.reason ? ZZ("codeEditorConsole:blockRunNotRun", {
+        n: fZ.id
+      }) : ZZ("codeEditorConsole:blockRunNotRunBecause", {
+        n: fZ.id,
+        reason: fZ.reason
+      }) : ZZ("codeEditorConsole:blockRunRan", {
+        n: fZ.id
+      })
+    }
+
+    function ua(ZZ, fZ) {
+      return "pending" === fZ.verdict ? ZZ("codeEditorConsole:runPending", {
+        n: fZ.id
+      }) : Ka(fZ) ? ZZ("failed" === fZ.verdict ? "codeEditorConsole:runFailed" : "codeEditorConsole:runNotStarted", {
+        n: fZ.id
+      }) : "unchanged" === fZ.verdict ? ZZ("codeEditorConsole:runUnchanged", {
+        n: fZ.id
+      }) : fZ.callbacks.length > 0 ? ZZ("codeEditorConsole:runRunning", {
+        n: fZ.id,
+        callbacks: fZ.callbacks.join(", ")
+      }) : ZZ("codeEditorConsole:runRunningNoCallbacks", {
+        n: fZ.id
+      })
+    }
+    const qa = (0, aZ.memo)((function(ZZ) {
+      let {
+        entry: fZ,
+        goToLine: QZ
+      } = ZZ;
+      const {
+        t: sZ
+      } = (0, cZ.J)(), [GZ, pZ] = (0, aZ.useState)(!1), yZ = (0, of.n)(fZ.kind), {
+        location: rZ
+      } = fZ;
+      return (0, iZ.jsxs)("div", {
+        className: JZ()("ConsoleRow", {
+          ConsoleRowError: yZ,
+          ConsoleRowNotice: "notice" === fZ.kind,
+          ConsoleRowResult: "result" === fZ.kind
+        }),
+        children: [(0, iZ.jsxs)("div", {
+          className: "ConsoleRowMain",
+          children: [void 0 !== fZ.callback && (0, iZ.jsx)("span", {
+            className: "ConsoleRowCallback",
+            children: fZ.callback
+          }), (0, iZ.jsx)("span", {
+            className: "ConsoleRowText",
+            children: yZ ? (0, Ia.b)(fZ.text, void 0, void 0 === fZ.callback).text : fZ.text
+          }), fZ.count > 1 && (0, iZ.jsxs)("span", {
+            className: "ConsoleRowCount",
+            "aria-label": sZ("codeEditorConsole:repeats", {
+              count: fZ.count
+            }),
+            children: ["\xd7", fZ.count]
+          }), rZ && (0, iZ.jsx)("button", {
+            type: "button",
+            className: "ConsoleRowLine",
+            "aria-label": fZ.codeBlock ? sZ("codeEditorConsole:goToBlockLine", {
+              line: rZ.line
+            }) : sZ("codeEditorConsole:goToLine", {
+              path: rZ.path,
+              line: rZ.line
+            }),
+            onClick: () => {
+              QZ(rZ)
+            },
+            children: fZ.codeBlock ? sZ("codeEditorConsole:blockLine", {
+              line: rZ.line
+            }) : `${rZ.path}:${rZ.line}`
+          }), yZ && (0, iZ.jsx)("button", {
+            type: "button",
+            className: "ConsoleRowDetails",
+            "aria-expanded": GZ,
+            onClick: () => {
+              pZ(!GZ)
+            },
+            children: sZ(GZ ? "codeEditorConsole:hideDetails" : "codeEditorConsole:showDetails")
+          })]
+        }), GZ && (0, iZ.jsx)("pre", {
+          className: "ConsoleRowRaw",
+          children: fZ.text
+        })]
+      })
+    }));
+
+    function za(ZZ) {
+      var fZ;
+      let {
+        state: QZ,
+        filter: sZ,
+        codeBlock: GZ,
+        goToLine: pZ
+      } = ZZ;
+      const {
+        t: yZ
+      } = (0, cZ.J)(), rZ = (0, aZ.useRef)(null), NZ = (0, aZ.useRef)(!0), gZ = (0, aZ.useRef)(0);
+      (0, aZ.useLayoutEffect)((() => {
+        const ZZ = rZ.current;
+        NZ.current && (ZZ.scrollTop = ZZ.scrollHeight)
+      }), [QZ.entries, QZ.runs, sZ]), (0, aZ.useEffect)((() => {
+        const ZZ = rZ.current,
+          fZ = new ResizeObserver((() => {
+            NZ.current && (ZZ.scrollTop = ZZ.scrollHeight)
+          }));
+        return fZ.observe(ZZ), () => {
+          fZ.disconnect()
+        }
+      }), []);
+      const IZ = new Map;
+      for (const aZ of QZ.entries) {
+        if (!(0, Ca.b)(aZ, sZ)) continue;
+        const ZZ = IZ.get(aZ.runId);
+        ZZ ? ZZ.push(aZ) : IZ.set(aZ.runId, [aZ])
+      }
+      const CZ = ZZ => (0, iZ.jsx)(qa, {
+        entry: ZZ,
+        goToLine: pZ
+      }, ZZ.id);
+      return (0, iZ.jsx)("div", {
+        className: "ConsoleListView",
+        children: (0, iZ.jsxs)("div", {
+          ref: rZ,
+          className: "ConsoleList",
+          onScroll: ZZ => {
+            const fZ = ZZ.currentTarget,
+              QZ = fZ.scrollTop < gZ.current;
+            gZ.current = fZ.scrollTop, NZ.current = fZ.scrollHeight - fZ.scrollTop - fZ.clientHeight < 8 || NZ.current && !QZ
+          },
+          children: [(null !== (fZ = IZ.get(0)) && void 0 !== fZ ? fZ : []).map(CZ), QZ.runs.map((ZZ => {
+            var fZ;
+            return (0, iZ.jsxs)(aZ.Fragment, {
+              children: [(0, iZ.jsx)("div", {
+                className: JZ()("ConsoleRunDivider", {
+                  ConsoleRunFailed: Ka(ZZ)
+                }),
+                children: GZ ? va(yZ, ZZ) : ua(yZ, ZZ)
+              }), (null !== (fZ = IZ.get(ZZ.id)) && void 0 !== fZ ? fZ : []).map(CZ)]
+            }, ZZ.id)
+          }))]
+        })
+      })
+    }
+
+    function ha(ZZ) {
+      let {
+        store: fZ,
+        codeBlock: QZ,
+        run: sZ,
+        goToLine: GZ
+      } = ZZ;
+      const {
+        t: pZ
+      } = (0, cZ.J)(), yZ = (0, ga.c)(fZ), [rZ, NZ] = (0, aZ.useState)("all"), gZ = 0 === yZ.entries.length && 0 === yZ.runs.length;
+      return (0, iZ.jsxs)("div", {
+        className: "CodeEditorConsolePanel",
+        "data-replay-redact": !0,
+        children: [(0, iZ.jsxs)("div", {
+          className: "CodeEditorConsoleHeader",
+          "data-panel-drag": !0,
+          children: [(0, iZ.jsx)("span", {
+            className: "CodeEditorConsoleTitle",
+            children: pZ("codeEditorConsole:title")
+          }), sZ && (0, iZ.jsx)(dQ.h, {
+            tooltipInner: pZ(QZ ? "codeEditorConsole:blockRunTooltip" : "codeEditorConsole:runTooltip"),
+            hoverOnly: !0,
+            children: (0, iZ.jsxs)(qZ.k, {
+              className: "CodeEditorConsoleButton",
+              onClick: sZ,
+              children: [(0, iZ.jsx)(XZ.d, {
+                name: "play"
+              }), pZ("codeEditorConsole:run")]
+            })
+          }), (0, iZ.jsx)(dQ.h, {
+            tooltipInner: pZ("codeEditorConsole:clearTooltip"),
+            hoverOnly: !0,
+            children: (0, iZ.jsx)(qZ.d, {
+              className: "CodeEditorConsoleButton",
+              ariaLabel: pZ("codeEditorConsole:clear"),
+              onClick: () => {
+                fZ.clear()
+              },
+              children: (0, iZ.jsx)(XZ.d, {
+                name: "trash-can"
+              })
+            })
+          })]
+        }), (0, iZ.jsx)("div", {
+          className: "CodeEditorConsoleFilters",
+          children: (0, iZ.jsx)(Na.d, {
+            options: [{
+              value: "all",
+              label: pZ("codeEditorConsole:filterAll")
+            }, {
+              value: "errors",
+              label: pZ("codeEditorConsole:filterErrors")
+            }, {
+              value: "logs",
+              label: pZ("codeEditorConsole:filterLogs")
+            }],
+            value: rZ,
+            onChange: NZ,
+            ariaLabel: pZ("codeEditorConsole:filterLabel"),
+            keepsFocus: !0
+          })
+        }), gZ && (0, iZ.jsx)("div", {
+          className: "CodeEditorConsoleEmpty",
+          children: pZ(sZ ? QZ ? "codeEditorConsole:blockEmpty" : "codeEditorConsole:empty" : "codeEditorConsole:emptyViewOnly")
+        }), !gZ && (0, iZ.jsx)(za, {
+          state: yZ,
+          filter: rZ,
+          codeBlock: QZ,
+          goToLine: GZ
+        })]
+      })
+    }
+    var oa = QZ(43138);
+
+    function na(ZZ) {
+      let {
+        store: fZ,
+        codeBlock: QZ,
+        run: sZ,
+        goToLine: GZ
+      } = ZZ;
+      const [pZ, yZ] = (0, Sf.r)(Sf.g), rZ = null !== fZ && pZ, NZ = (0, aZ.useCallback)((() => {
+        yZ(!0), xf("console")
+      }), [yZ]), gZ = (0, aZ.useCallback)((() => {
+        yZ(!1)
+      }), [yZ]), IZ = (0, aZ.useCallback)((() => {
+        pZ ? gZ() : NZ()
+      }), [pZ, gZ, NZ]);
+      (0, aZ.useEffect)((() => {
+        if (null !== fZ) return function(ZZ, fZ, QZ) {
+          var aZ, sZ;
+          if (!fZ) {
+            let ZZ = 0;
+            return oa.g.subscribeErrors((fZ => {
+              let {
+                mine: aZ,
+                runId: sZ
+              } = fZ;
+              aZ && sZ !== ZZ && !(0, Xf.f)() && (ZZ = sZ, QZ())
+            }))
+          }
+          let GZ = null !== (aZ = null === (sZ = ZZ.getState().runs.at(-1)) || void 0 === sZ ? void 0 : sZ.id) && void 0 !== aZ ? aZ : 0;
+          return ZZ.subscribe((() => {
+            const fZ = ZZ.getState().runs.at(-1);
+            "failed" !== (null === fZ || void 0 === fZ ? void 0 : fZ.verdict) || fZ.id === GZ || (0, Xf.f)() || (GZ = fZ.id, QZ())
+          }))
+        }(fZ, QZ, NZ)
+      }), [fZ, QZ, NZ]);
+      const CZ = (0, aZ.useCallback)((ZZ => {
+        let {
+          path: fZ,
+          line: QZ,
+          column: aZ
+        } = ZZ;
+        GZ(fZ, QZ, void 0 === aZ ? void 0 : aZ - 1)
+      }), [GZ]);
+      return {
+        shown: rZ,
+        toggle: IZ,
+        close: gZ,
+        render: () => fZ && (0, iZ.jsx)(ha, {
+          store: fZ,
+          codeBlock: QZ,
+          run: sZ,
+          goToLine: CZ
+        })
+      }
+    }
+    var Ja = QZ(6058),
+      ca = QZ(42790),
+      ba = QZ(43156),
+      Aa = QZ(43143),
+      Wa = QZ(43152);
+
+    function Sa(ZZ) {
+      return ZZ.join(",")
+    }
+    const La = {
+      entries: [],
+      runs: [],
+      activity: null
+    };
+    class ea {
+      constructor() {
+        this.state = La, this.nextRunId = 1, this.merger = new Aa.e, this.listeners = new Set, this.getState = () => this.state, this.subscribe = ZZ => (this.listeners.add(ZZ), () => {
+          this.listeners.delete(ZZ)
+        }), this.clear = () => {
+          this.merger.forgetRepeats();
+          const ZZ = this.state.runs.at(-1);
+          this.setState({
+            ...this.state,
+            entries: [],
+            runs: this.state.runs.filter((fZ => fZ === ZZ || (0, Ca.e)(fZ)))
+          })
+        }
+      }
+      startRun(ZZ) {
+        this.merger.forgetRepeats();
+        const fZ = {
+            id: this.nextRunId++,
+            startedAt: ZZ,
+            verdict: "pending",
+            callbacks: [],
+            mine: !0
+          },
+          QZ = [...this.state.runs, fZ],
+          aZ = QZ.length > 50 ? QZ[0].id : null;
+        return this.setState({
+          ...this.state,
+          runs: null === aZ ? QZ : QZ.slice(1),
+          entries: null === aZ ? this.state.entries : this.state.entries.filter((ZZ => ZZ.runId > aZ))
+        }), fZ
+      }
+      settle(ZZ, fZ) {
+        const QZ = this.state.runs.find((fZ => {
+          let {
+            id: QZ
+          } = fZ;
+          return QZ === ZZ
+        }));
+        QZ && (0, Ca.e)(QZ) && this.setState({
+          ...this.state,
+          runs: this.state.runs.map((ZZ => ZZ === QZ ? {
+            ...ZZ,
+            ...fZ
+          } : ZZ))
+        })
+      }
+      addLine(ZZ, fZ, QZ) {
+        var aZ, sZ, GZ;
+        const pZ = null === (aZ = fZ.codeBlock) || void 0 === aZ ? void 0 : aZ.line,
+          yZ = void 0 === pZ ? fZ : {
+            ...fZ,
+            location: {
+              path: ba.d,
+              line: pZ
+            }
+          },
+          rZ = null !== (sZ = null === (GZ = this.state.runs.at(-1)) || void 0 === GZ ? void 0 : GZ.id) && void 0 !== sZ ? sZ : 0,
+          {
+            entries: NZ,
+            runs: gZ
+          } = this.merger.add(this.state.entries, this.state.runs, yZ, ZZ, rZ, QZ);
+        this.setState({
+          ...this.state,
+          entries: NZ,
+          runs: gZ
+        })
+      }
+      setState(ZZ) {
+        this.state = ZZ;
+        for (const fZ of this.listeners) fZ()
+      }
+    }
+    const Ma = new class {
+      constructor(ZZ) {
+        this.deps = ZZ, this.blocks = new Map, this.leaveArmed = !1, ZZ.source.subscribeChat((ZZ => {
+          this.addLine(ZZ)
+        })), ZZ.source.subscribeRuns((ZZ => {
+          this.settleRun(ZZ)
+        }))
+      }
+      forBlock(ZZ) {
+        return this.blockAt(ZZ)
+      }
+      startRun(ZZ) {
+        const fZ = this.blockAt(ZZ),
+          QZ = fZ.startRun(this.deps.now());
+        return this.deps.setTimeout((() => {
+          fZ.settle(QZ.id, {
+            verdict: "notRun"
+          })
+        }), oa.d), QZ.id
+      }
+      blockAt(ZZ) {
+        this.armLeave();
+        const fZ = Sa(ZZ);
+        let QZ = this.blocks.get(fZ);
+        return QZ || (QZ = new ea, this.blocks.set(fZ, QZ)), QZ
+      }
+      armLeave() {
+        this.leaveArmed || (this.leaveArmed = !0, this.deps.onNextLeave((() => {
+          this.leaveArmed = !1, this.blocks.clear()
+        })))
+      }
+      settleRun(ZZ) {
+        var fZ;
+        null === (fZ = this.blocks.get(Sa(ZZ.pos))) || void 0 === fZ || fZ.settle(ZZ.runId, {
+          verdict: ZZ.verdict,
+          ..."notRun" === ZZ.verdict && null !== ZZ.reason ? {
+            reason: ZZ.reason
+          } : {}
+        })
+      }
+      addLine(ZZ) {
+        let {
+          content: fZ,
+          worldCodeOutput: QZ
+        } = ZZ;
+        var aZ;
+        null !== QZ && void 0 !== QZ && QZ.codeBlock && (null === (aZ = this.blocks.get(Sa(QZ.codeBlock.pos))) || void 0 === aZ || aZ.addLine((0, Ja.f)(fZ), QZ, this.deps.now()))
+      }
+    }({
+      source: new Wa.b,
+      onNextLeave: ca.d,
+      now: Date.now,
+      setTimeout: (ZZ, fZ) => {
+        window.setTimeout(ZZ, fZ)
+      }
+    });
+
+    function Xa(ZZ) {
+      let {
+        JC: fZ,
+        setWorld: QZ,
+        toggleWorld: aZ,
+        aiShown: sZ,
+        closeAi: GZ
+      } = ZZ;
+      const {
+        t: pZ
+      } = (0, cZ.J)(), yZ = sZ ? "ai" : "hidden" !== fZ ? "world" : "code", rZ = [{
+        value: "code",
+        label: pZ("codeEditorWorld:codePane")
+      }, {
+        value: "world",
+        label: pZ("codeEditorWorld:title")
+      }];
+      sZ && rZ.push({
+        value: "ai",
+        label: pZ("codeEditorWorld:aiPane")
+      });
+      return (0, iZ.jsx)("div", {
+        className: "CodeEditorPaneSwitch",
+        children: (0, iZ.jsx)(Na.d, {
+          options: rZ,
+          value: yZ,
+          onChange: ZZ => {
+            "world" !== ZZ ? (sZ && GZ(), QZ("hidden")) : "hidden" === fZ ? aZ() : GZ()
+          },
+          ariaLabel: pZ("codeEditorWorld:panes"),
+          keepsFocus: !0
+        })
+      })
+    }
+    var da = QZ(1590),
+      Ea = QZ(2960);
+
+    function ta(ZZ) {
+      let {
+        forceOpen: fZ,
+        children: QZ
+      } = ZZ;
+      const {
+        t: sZ
+      } = (0, cZ.J)(), [GZ, pZ] = (0, aZ.useState)(!1), yZ = GZ || fZ, rZ = (0, aZ.useRef)(null), NZ = (0, aZ.useRef)(null), gZ = (0, aZ.useCallback)((() => {
+        pZ(!1)
+      }), []);
+      return (0, Ea.e)(rZ, gZ), hQ(GZ, gZ), (0, da.p)("popup", NZ, gZ, yZ), (0, iZ.jsxs)("div", {
+        ref: rZ,
+        className: "CodeEditorWindowsMenu",
+        children: [(0, iZ.jsx)(dQ.h, {
+          tooltipInner: sZ("codeEditorPanels:windowsTooltip"),
+          placement: "top",
+          hideTooltip: yZ,
+          children: (0, iZ.jsxs)(qZ.y, {
+            className: "CodeEditorButton",
+            ariaExpanded: yZ,
+            onClick: () => {
+              pZ(!GZ)
+            },
+            children: [sZ("codeEditorPanels:windows"), (0, iZ.jsx)(XZ.d, {
+              name: "caret-up",
+              className: "CodeEditorWindowsCaret"
+            })]
+          })
+        }), yZ && (0, iZ.jsx)(KZ.d, {
+          level: 3,
+          surface: "raised",
+          ref: NZ,
+          className: "CodeEditorWindowsList",
+          children: QZ
+        })]
+      })
+    }
+    const ia = (0, aZ.forwardRef)((function(ZZ, fZ) {
+      let {
+        id: QZ,
+        shown: aZ,
+        toggle: sZ,
+        className: GZ
+      } = ZZ;
+      const {
+        t: pZ
+      } = (0, cZ.J)();
+      return (0, iZ.jsxs)("label", {
+        ref: fZ,
+        className: JZ()("CodeEditorWindowEntry", GZ),
+        "data-pad-focusable": !0,
+        children: [(0, iZ.jsx)(XZ.d, {
+          name: tf[QZ]
+        }), (0, iZ.jsx)("span", {
+          className: "CodeEditorWindowName",
+          children: pZ(Ef[QZ])
+        }), (0, iZ.jsx)(bf.c, {
+          checked: aZ,
+          onChange: sZ
+        })]
+      })
+    }));
+    var Ha = QZ(39699),
+      Pa = QZ(6903),
+      Ua = QZ(1364),
+      ka = QZ(1381),
+      Va = QZ(39620),
+      Da = QZ(39617);
+    const Ya = {
+        request: BQ.c,
+        wanted: () => (0, ka.h)(Ua.f.stack())
+      },
+      Oa = {
+        request: BQ.e,
+        wanted: () => null !== Ua.f.topDialog()
+      };
+    var Fa = QZ(1888);
+
+    function Ta() {
+      return (0, Fa.k)({
+        byPlayer: !0
+      }), !0
+    }
+
+    function Ra(ZZ, fZ) {
+      const QZ = (0, aZ.useRef)(fZ);
+      QZ.current = fZ, (0, aZ.useEffect)((() => {
+        if (!ZZ) return;
+        const fZ = ZZ => {
+          (0, zQ.k)(ZZ.target) && !(0, zQ.c)(ZZ) && (0, hZ.q)(ZZ.code) && (ZZ.stopPropagation(), ZZ.preventDefault(), function(ZZ) {
+            const fZ = QZ => {
+              QZ.code === ZZ && ("keyup" === QZ.type ? (window.removeEventListener("keydown", fZ, !0), window.removeEventListener("keyup", fZ, !0)) : QZ.repeat && QZ.stopPropagation())
+            };
+            window.addEventListener("keydown", fZ, !0), window.addEventListener("keyup", fZ, !0)
+          }(ZZ.code), QZ.current())
+        };
+        window.addEventListener("keydown", fZ, !0);
+        const aZ = (0, qQ.c)(Ta);
+        return () => {
+          window.removeEventListener("keydown", fZ, !0), aZ()
+        }
+      }), [ZZ])
+    }
+    var ma = QZ(43158),
+      la = QZ(1937),
+      xa = QZ(4565);
+    const wa = (0, aZ.lazy)((() => Promise.all([QZ.e(363), QZ.e(360), QZ.e(362), QZ.e(359), QZ.e(119), QZ.e(361), QZ.e(140), QZ.e(168), QZ.e(358)]).then((() => QZ(55093))))),
+      ja = (0, aZ.lazy)((() => Promise.all([QZ.e(114), QZ.e(116), QZ.e(117), QZ.e(115), QZ.e(365)]).then((() => QZ(55267))))),
+      Ba = (0, aZ.lazy)((() => Promise.all([QZ.e(363), QZ.e(362), QZ.e(119), QZ.e(116), QZ.e(117), QZ.e(115), QZ.e(361), QZ.e(140), QZ.e(128)]).then((() => QZ(55274)))));
+
+    function Zs(ZZ) {
+      return yZ.gameBridge.query("worldCodeAiChunk", ZZ)
+    }
+
+    function fs() {
+      return yZ.gameBridge.query("worldCodeAiGameState", null)
+    }
+
+    function Qs(ZZ) {
+      const {
+        gsUrl: fZ,
+        gameNameWithVariation: QZ,
+        lobbyName: aZ
+      } = rf();
+      return (0, CZ.postJsonWithMetricsCookiesAndJsonResponse)(`${fZ}/code/get-lobby-code`, IZ.Ab["get-lobby-code"].toBuffer({
+        gameNameWithVariation: QZ,
+        lobbyName: aZ,
+        path: ZZ
+      }), {
+        retries: 1
+      })
+    }
+
+    function as(ZZ) {
+      void 0 !== ZZ && (0, la.reportAnalyticsClick)({
+        id: "code_editor.open",
+        value: ZZ
+      })
+    }
+    let ss = !1;
+    const Gs = [],
+      ps = {
+        message: "You do not have permission to view the code.",
+        type: "warning"
+      },
+      ys = (0, aZ.memo)((function(ZZ) {
+        var fZ, QZ, nZ, tZ;
+        let {
+          show: kZ,
+          onOpen: DZ,
+          onClose: YZ,
+          isLobbyCode: TZ
+        } = ZZ;
+        const RZ = (0, aZ.useRef)(""),
+          [mZ, lZ] = (0, aZ.useState)(null),
+          xZ = (0, aZ.useRef)(TZ),
+          [Zf, ff] = (0, aZ.useState)({
+            message: null,
+            type: null
+          }),
+          [Qf, af] = (0, aZ.useState)(""),
+          sf = Zf.message ? Zf : {
+            message: Qf,
+            type: "warning"
+          },
+          [Gf, yf] = (0, aZ.useState)(!0),
+          [gf, If] = (0, Sf.r)(Sf.k),
+          [Cf, Kf] = (0, Sf.r)(Sf.e),
+          [vf, of] = (0, aZ.useState)(!1),
+          [nf, Jf] = (0, aZ.useState)(!1),
+          bf = (0, aZ.useRef)(null),
+          Af = (0, aZ.useRef)(!1);
+        (0, aZ.useEffect)((() => {
+          var ZZ;
+          nf && Af.current && (Af.current = !1, null === (ZZ = bf.current) || void 0 === ZZ || ZZ.focus())
+        }), [nf]);
+        const Wf = (0, Ha.e)(),
+          Lf = (0, aZ.useRef)(null),
+          ef = (0, aZ.useRef)(null);
+        (0, aZ.useEffect)((() => {
+          kZ && (Lf.current = null)
+        }), [kZ]);
+        const {
+          worldPanelHud: Mf
+        } = (0, mQ.p)(["worldPanelHud"]), Ef = (0, Ua.n)(ka.x), tf = (0, Ua.n)(ka.e), Hf = (0, Ua.n)(ka.l), Pf = (0, Ua.n)(xa.o), Uf = (0, Ua.n)(xa.l), kf = ZZ => {
+          !kZ || "report" === ZZ && TZ || (TZ || (Lf.current = ZZ), uQ.current = !0)
+        };
+        (0, pZ.i)("OpenReportMenu", (() => {
+          kf("report")
+        })), (0, pZ.i)("OpenStoreFromCodeEditor", (() => {
+          kf("store")
+        })), (0, aZ.useEffect)((() => {
+          const ZZ = Lf.current;
+          null === ZZ || "report" === ZZ && ("makeReport" === Ef || "makeDiscordReport" === Ef) || "store" === ZZ && tf || (Lf.current = null, Hf ? GZ.l.jI("EditCodeBlock", {
+            pos: mZ,
+            canChangePos: xZ.current
+          }) : (0, tQ.D)())
+        }), [Ef, tf, Hf, mZ]);
+        const Vf = (0, aZ.useRef)(!1);
+        (0, aZ.useEffect)((() => {
+          TZ && (Pf ? kZ ? Vf.current && (Vf.current = !1, ef.current = sa.current, GZ.l.jI("EditLobbyCode", {
+            pos: mZ
+          })) : Vf.current = !0 : Vf.current && (Vf.current = !1, (0, tQ.D)()))
+        }), [Pf, kZ, TZ, mZ]), (0, aZ.useEffect)((() => {
+          if (kZ) return () => {
+            ef.current = null
+          }
+        }), [kZ]);
+        const [Df, Yf] = function() {
+          const [ZZ, fZ] = (0, aZ.useState)(ss);
+          return (0, pZ.i)("CodeEditorAiHelperShown", (ZZ => {
+            fZ(ZZ)
+          })), [ZZ, (0, aZ.useCallback)((ZZ => {
+            ss = ZZ, GZ.l.jI("CodeEditorAiHelperShown", ZZ)
+          }), [])]
+        }(), [Of, Ff] = (0, aZ.useState)(null), [Tf, Rf] = (0, aZ.useState)([]), [mf, lf] = (0, aZ.useState)(0), [wf, jf] = (0, aZ.useState)(0), [Bf, ZQ] = (0, aZ.useState)(""), fQ = (0, aZ.useRef)(null), [QQ, aQ] = (0, aZ.useState)(TZ ? ma.i : null), sQ = TZ || null !== mZ, GQ = (0, uZ.i)("canEditCode"), pQ = (0, uZ.i)("canUseDevCreativeItems"), yQ = (0, EQ.g)("welcome"), rQ = (0, EQ.g)("docsOverview"), NQ = rQ ? "docsOverview" : "welcome", gQ = null !== rQ && void 0 !== rQ ? rQ : yQ, IQ = !!GQ && ("docsButton" === gQ || "hideDocsButton" === gQ), CQ = (0, EQ.g)("aiHelperOverview"), KQ = CQ ? "aiHelperOverview" : "welcome", vQ = null !== CQ && void 0 !== CQ ? CQ : yQ, uQ = (0, aZ.useRef)(!1), zQ = (0, aZ.useRef)(!1), hQ = (0, aZ.useRef)(null), [oQ, nQ] = (0, aZ.useState)(""), [JQ, cQ] = (0, aZ.useState)(!1), [WQ, SQ] = (0, aZ.useState)(null), LQ = (0, gZ.i)("connectedGame"), eQ = TZ && GQ && "classic" === LQ.gameNameWithVariation && !(0, bZ.F)(LQ.lobbyName), [MQ, HQ] = (0, aZ.useState)(null), [PQ, UQ] = (0, aZ.useState)({
+          [AZ.f]: ""
+        }), [kQ, DQ] = (0, aZ.useState)(void 0), YQ = `${LQ.gameNameWithVariation}/${LQ.lobbyName}`;
+        (0, aZ.useEffect)((() => {
+          DQ(void 0)
+        }), [YQ]);
+        const [OQ, FQ] = (0, aZ.useState)({
+          assets: {},
+          revision: 0
+        }), TQ = (0, aZ.useRef)(OQ), lQ = (0, aZ.useCallback)((ZZ => {
+          var fZ;
+          ZZ.revision < TQ.current.revision || (TQ.current = ZZ, FQ(ZZ), af(ZZ.startupError ? `Schematics could not load: ${ZZ.startupError}` : ""), null === (fZ = za.current) || void 0 === fZ || fZ.onLobbyFilesChanged({
+            ...ga.current,
+            ...(0, VZ.j)(ZZ.assets)
+          }))
+        }), []), [xQ, wQ] = (0, aZ.useState)(AZ.f), [jQ, BQ] = (0, aZ.useState)(null), [Za, fa] = (0, aZ.useState)(null), Qa = (0, aZ.useRef)(!1), aa = (0, aZ.useRef)(null), sa = (0, aZ.useRef)(xQ);
+        sa.current = xQ;
+        const Ga = (0, aZ.useRef)(jQ);
+        Ga.current = jQ;
+        const pa = jQ ? null : WQ,
+          ya = pa && !pa.engineLocked ? pa.worldCodeEngine : null,
+          Na = (0, aZ.useRef)(Za);
+        Na.current = Za;
+        const ga = (0, aZ.useRef)(PQ);
+        ga.current = PQ;
+        const Ia = (0, aZ.useRef)(null),
+          Ca = (0, aZ.useRef)(null),
+          [Ka, va] = (0, aZ.useState)(!1),
+          ua = (0, jZ.i)(),
+          qa = (0, aZ.useRef)([]),
+          za = (0, aZ.useRef)(null),
+          ha = (0, aZ.useRef)(null),
+          Ja = (0, aZ.useRef)(null);
+
+        function ca(ZZ) {
+          ff(ZZ), clearTimeout(hQ.current), hQ.current = setTimeout((() => {
+            ff({
+              message: null,
+              type: null
+            })
+          }), 3e3)
+        }
+        const Aa = (0, aZ.useCallback)((function() {
+            let ZZ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            Qa.current && aa.current && (yZ.gameBridge.send("sendCodeCollab", {
+              kf: WZ.c.Leave,
+              Vf: (0, WZ.y)(aa.current),
+              Mg: !!ZZ || null
+            }), Qa.current = !1, aa.current = null), HQ(null)
+          }), []),
+          Wa = (0, aZ.useCallback)((ZZ => {
+            const fZ = {
+              kind: "lobby",
+              path: ZZ
+            };
+            aa.current = fZ, wQ(ZZ), RZ.current = "", yZ.gameBridge.send("sendCodeCollab", {
+              kf: WZ.c.Join,
+              Vf: (0, WZ.y)(fZ)
+            }), Qa.current = !0
+          }), []),
+          Sa = (0, aZ.useCallback)((ZZ => {
+            var fZ;
+            const QZ = null === (fZ = ha.current) || void 0 === fZ ? void 0 : fZ.collabState;
+            return QZ && "lobby" === QZ.docKey.kind && QZ.docKey.path === ZZ && sa.current === ZZ ? Promise.resolve({
+              doc: QZ.doc,
+              version: QZ.version,
+              clientID: QZ.clientID,
+              docKey: QZ.docKey,
+              httpConfig: QZ.httpConfig
+            }) : new Promise(((fZ, QZ) => {
+              const aZ = setTimeout((() => {
+                  qa.current = qa.current.filter((ZZ => ZZ !== sZ)), QZ(new Error(`Timed out joining ${ZZ}`))
+                }), 15e3),
+                sZ = QZ => {
+                  "lobby" === QZ.docKey.kind && QZ.docKey.path === ZZ && (clearTimeout(aZ), qa.current = qa.current.filter((ZZ => ZZ !== sZ)), fZ(QZ))
+                };
+              qa.current.push(sZ), sa.current !== ZZ ? (Aa(!0), Wa(ZZ)) : Qa.current || Wa(ZZ)
+            }))
+          }), [Wa, Aa]),
+          La = (0, aZ.useCallback)((async function(ZZ, fZ) {
+            let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1e4;
+            const aZ = Date.now();
+            let sZ = ZZ in ga.current;
+            for (; sZ !== fZ;) {
+              if (Date.now() - aZ > QZ) throw new Error(`Timed out waiting for lobby path ${ZZ} present=${fZ}`);
+              await (0, BZ.N)(50), sZ = ZZ in ga.current
+            }
+          }), []),
+          ea = (0, aZ.useCallback)((ZZ => {
+            const fZ = ga.current,
+              QZ = AZ.f in fZ && AZ.h in fZ;
+            if (!(0, SZ.h)(ZZ) || QZ) {
+              if (sa.current === ZZ) {
+                var aZ;
+                const sZ = QZ && (0, SZ.h)(ZZ) ? ZZ === AZ.f ? AZ.h : AZ.f : null !== (aZ = (0, SZ.c)(fZ)) && void 0 !== aZ ? aZ : AZ.f;
+                Ca.current = {
+                  fromPath: ZZ,
+                  toPath: sZ
+                }, wQ(sZ)
+              }
+              yZ.gameBridge.send("sendCodeCollab", {
+                kf: WZ.c.DeleteFile,
+                Vf: (0, WZ.y)({
+                  kind: "lobby",
+                  path: sa.current
+                }),
+                Xg: ZZ
+              })
+            }
+          }), []),
+          da = (0, aZ.useCallback)((ZZ => {
+            ef.current = null, BQ(null), fa(null), !TZ || ZZ === sa.current && Qa.current || (Aa(!0), Wa(ZZ))
+          }), [TZ, Aa, Wa]),
+          Ea = (0, aZ.useCallback)(((ZZ, fZ) => {
+            const QZ = UZ.e[ZZ],
+              aZ = QZ && fZ in QZ.files ? fZ : "index.ts";
+            if (ZZ !== Ga.current || aZ !== Na.current) {
+              var sZ;
+              if (ZZ !== Ga.current) null === (sZ = za.current) || void 0 === sZ || sZ.stopContinuousSync(), Aa(!0);
+              BQ(ZZ), fa(aZ)
+            }
+          }), [Aa]),
+          Fa = (0, aZ.useCallback)((ZZ => {
+            var fZ;
+            const QZ = sa.current,
+              aZ = ga.current[QZ],
+              sZ = Qa.current && !Ga.current && QZ in ZZ && void 0 !== aZ ? {
+                ...ZZ,
+                [QZ]: aZ
+              } : ZZ;
+            UQ(sZ);
+            const GZ = Ia.current;
+            if (GZ && GZ in ZZ) Ia.current = null, GZ !== sa.current && da(GZ);
+            else if (!(sa.current in ZZ) && Qa.current && !Ga.current) {
+              var pZ;
+              da(null !== (pZ = (0, SZ.c)(ZZ)) && void 0 !== pZ ? pZ : AZ.f)
+            }
+            null === (fZ = za.current) || void 0 === fZ || fZ.onLobbyFilesChanged({
+              ...sZ,
+              ...(0, VZ.j)(TQ.current.assets)
+            })
+          }), [da]),
+          la = (0, aZ.useCallback)((() => Qs(sa.current).then((async ZZ => {
+            if (!Qa.current || !ZZ.files) return null;
+            Fa(ZZ.files);
+            const fZ = await Nf({
+              action: "state"
+            });
+            return lQ(fZ), {
+              ...ZZ.files,
+              ...(0, VZ.j)(fZ.assets)
+            }
+          })).catch((ZZ => (console.error("[CodeCollab] Failed to fetch lobby files via HTTP", ZZ), ca({
+            message: "Could not refresh the file list",
+            type: "warning"
+          }), null)))), [Fa, lQ]),
+          ys = () => {
+            YZ()
+          },
+          rs = kZ && Uf;
+        Ra(rs, ys), (0, aZ.useEffect)((() => {
+          if (af(""), !kZ || !TZ) return;
+          let ZZ = !1;
+          return TQ.current = {
+            assets: {},
+            revision: 0
+          }, FQ(TQ.current), Nf({
+            action: "state"
+          }).then((fZ => {
+            ZZ || lQ(fZ)
+          })).catch((fZ => {
+            console.error("Could not load project schematics", fZ), ZZ || af("Could not load schematics. Reopen the Code Editor to retry.")
+          })), () => {
+            ZZ = !0
+          }
+        }), [kZ, TZ, lQ]);
+        const Ns = (0, aZ.useCallback)((function() {
+            let ZZ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            aa.current && ("lobby" === aa.current.kind && oa.g.startRun(), yZ.gameBridge.send("sendCodeCollab", {
+              kf: WZ.c.Submit,
+              Vf: (0, WZ.y)(aa.current),
+              ...ZZ ? {
+                Ff: "keepOpen"
+              } : {}
+            }))
+          }), []),
+          gs = function() {
+            let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+            "exportButton" === yQ && ((0, tQ.g)("exportButton"), uQ.current = !0), (0, rZ.i)(ZZ), zQ.current = !0, ys()
+          },
+          Is = (0, aZ.useCallback)((() => {
+            if (!aa.current || "lobby" !== aa.current.kind) return;
+            const ZZ = oQ.trim();
+            (0, LZ.w)(ZZ) ? (yZ.gameBridge.send("sendCodeCollab", {
+              kf: WZ.c.ReloadAsVariation,
+              Vf: (0, WZ.y)(aa.current),
+              Ff: ZZ
+            }), cQ(!1)) : ca({
+              message: "Variation must be 1-32 characters: A-Z, a-z, 0-9, _, -",
+              type: "warning"
+            })
+          }), [oQ]),
+          Cs = (0, aZ.useCallback)((ZZ => {
+            yZ.gameBridge.send("sendCodeCollab", {
+              kf: WZ.c.SetEngine,
+              Vf: (0, WZ.y)({
+                kind: "lobby",
+                path: sa.current
+              }),
+              Ff: ZZ
+            })
+          }), []),
+          Ks = (0, aZ.useCallback)((ZZ => {
+            if (!Ga.current && GQ && (xZ.current || TZ)) {
+              if (TZ) {
+                var fZ;
+                const QZ = (0, SZ.l)(ga.current, sa.current),
+                  aZ = (0, eZ.q)(ZZ, QZ);
+                return RZ.current = aZ, UQ((ZZ => ({
+                  ...ZZ,
+                  [sa.current]: aZ
+                }))), void(null === (fZ = za.current) || void 0 === fZ || fZ.onDocTextChanged(sa.current, aZ))
+              }
+              RZ.current = ZZ, ZQ(ZZ)
+            }
+          }), [GQ, TZ]);
+        (0, pZ.i)("EditLobbyCode", (ZZ => {
+          var fZ;
+          let {
+            pos: QZ,
+            source: aZ
+          } = ZZ;
+          zZ.featureFlags.canSeePlayerWrittenText && TZ && (Aa(), lZ(QZ), RZ.current = "", UQ({
+            [AZ.f]: ""
+          }), SQ(null), wQ(AZ.f), BQ(null), fa(null), Ia.current = null, Ca.current = null, null === (fZ = za.current) || void 0 === fZ || fZ.stopContinuousSync(), (0, xa.o)(Ua.f.stack()) || DZ(), as(aZ), Wa(AZ.f))
+        })), (0, pZ.i)("EditCodeBlock", (ZZ => {
+          let {
+            pos: fZ,
+            canChangePos: QZ,
+            source: aZ
+          } = ZZ;
+          if (zZ.featureFlags.canSeePlayerWrittenText && !TZ)
+            if (Aa(), null !== fZ && (fZ = [...fZ]), lZ(fZ), xZ.current = QZ, null !== fZ) {
+              var sZ;
+              RZ.current = "", ZQ(""), DZ(), "codeEditor" === (null === (sZ = Ua.f.topDialog()) || void 0 === sZ ? void 0 : sZ.menu) && as(aZ);
+              const ZZ = {
+                  kind: "codeBlock",
+                  pos: fZ
+                },
+                GZ = (0, WZ.y)(ZZ);
+              fQ.current !== GZ && (fQ.current = GZ, Rf([]), jf(mf)), aQ((0, ma.e)(GZ, [fZ[0], fZ[1], fZ[2]], !!QZ)), aa.current = ZZ, yZ.gameBridge.send("sendCodeCollab", {
+                kf: WZ.c.Join,
+                Vf: (0, WZ.y)(ZZ)
+              }), Qa.current = !0
+            } else kZ && YZ()
+        })), (0, pZ.i)("codeCollabRejoin", (ZZ => {
+          const fZ = aa.current ? (0, WZ.y)(aa.current) : null;
+          fZ && ZZ.docKey === fZ && (RZ.current = ZZ.doc, TZ || ZQ(ZZ.doc), HQ((fZ => fZ ? {
+            ...fZ,
+            doc: ZZ.doc,
+            version: ZZ.version,
+            clientID: (0, PZ.d)()
+          } : fZ)))
+        })), (0, pZ.i)("codeCollab", (ZZ => {
+          var fZ;
+          const QZ = aa.current ? (0, WZ.y)(aa.current) : null;
+          if (ZZ.type === WZ.f.LobbyFilesChanged && TZ) {
+            if ("string" !== typeof ZZ.files) return void la();
+            try {
+              Fa(JSON.parse(ZZ.files))
+            } catch (rZ) {
+              console.error("[CodeCollab] Failed to parse lobby files", rZ), la()
+            }
+            return
+          }
+          if (ZZ.type === WZ.f.EngineSettings && TZ) return void SQ(qf(ZZ.engineSettings));
+          const aZ = ZZ.type === WZ.f.Joined ? (0, WZ.k)(ZZ.docKey) : null,
+            sZ = TZ && "lobby" === (null === (fZ = aa.current) || void 0 === fZ ? void 0 : fZ.kind) && (0, SZ.h)(aa.current.path) && "lobby" === (null === aZ || void 0 === aZ ? void 0 : aZ.kind) && (0, SZ.h)(aZ.path);
+          if (!QZ || ZZ.docKey === QZ || sZ)
+            if (ZZ.type !== WZ.f.ForceClose) {
+              if (kZ)
+                if (ZZ.type === WZ.f.Joined) {
+                  var pZ;
+                  const NZ = JSON.parse(ZZ.peers),
+                    gZ = ZZ.existingCursors ? JSON.parse(ZZ.existingCursors) : [],
+                    KZ = (0, PZ.d)(),
+                    vZ = rf(),
+                    {
+                      gsUrl: uZ,
+                      gameNameWithVariation: qZ,
+                      lobbyName: zZ
+                    } = vZ,
+                    hZ = null !== (pZ = (0, WZ.k)(ZZ.docKey)) && void 0 !== pZ ? pZ : aa.current;
+                  hZ && (aa.current = hZ, "lobby" === hZ.kind && (wQ(hZ.path), sa.current = hZ.path));
+                  const oZ = hZ || (TZ ? {
+                    kind: "lobby",
+                    path: sa.current
+                  } : {
+                    kind: "codeBlock",
+                    pos: mZ
+                  });
+
+                  function nZ(fZ) {
+                    var QZ, aZ;
+                    if (fZ.schematicId && DQ(fZ.schematicId), !Qa.current) return;
+                    const sZ = null !== (QZ = fZ.code) && void 0 !== QZ ? QZ : "",
+                      GZ = null !== (aZ = fZ.collabVersion) && void 0 !== aZ ? aZ : 0;
+                    RZ.current = sZ, TZ || ZQ(sZ), TZ && fZ.files ? UQ(fZ.files) : TZ && UQ((ZZ => ({
+                      ...ZZ,
+                      [sa.current]: sZ
+                    })));
+                    const pZ = {
+                      doc: sZ,
+                      version: GZ,
+                      clientID: KZ,
+                      docKey: oZ,
+                      peers: NZ,
+                      editorCount: ZZ.editorCount,
+                      existingCursors: gZ,
+                      httpConfig: vZ
+                    };
+                    if (HQ(pZ), "lobby" === oZ.kind) {
+                      var yZ;
+                      const ZZ = {
+                        doc: sZ,
+                        version: GZ,
+                        clientID: KZ,
+                        docKey: oZ,
+                        httpConfig: vZ
+                      };
+                      for (const fZ of [...qa.current]) fZ(ZZ);
+                      null === (yZ = za.current) || void 0 === yZ || yZ.startWhenReady()
+                    }
+                    fZ.canSeeCode ? (clearTimeout(hQ.current), ff({
+                      message: null,
+                      type: null
+                    })) : function(ZZ) {
+                      clearTimeout(hQ.current), ff(ZZ)
+                    }(ps);
+                    const rZ = ef.current;
+                    ef.current = null, TZ && rZ && fZ.files && rZ in fZ.files && rZ !== sa.current && da(rZ)
+                  }
+                  TZ ? Qs(sa.current).then(nZ).catch((ZZ => {
+                    console.error("[CodeCollab] Failed to fetch lobby code via HTTP", ZZ), Aa()
+                  })) : (0, CZ.postJsonWithMetricsCookiesAndJsonResponse)(`${uZ}/code/get-code-block`, IZ.Ab["get-code-block"].toBuffer({
+                    gameNameWithVariation: qZ,
+                    lobbyName: zZ,
+                    pos: mZ
+                  }), {
+                    retries: 1
+                  }).then(nZ).catch((ZZ => {
+                    console.error("[CodeCollab] Failed to fetch code block via HTTP", ZZ), Aa()
+                  }))
+                } else if (ZZ.type === WZ.f.Presence) {
+                if (!QZ) return;
+                const JZ = JSON.parse(ZZ.peers);
+                HQ((fZ => fZ ? {
+                  ...fZ,
+                  peers: JZ,
+                  editorCount: ZZ.editorCount
+                } : fZ))
+              }
+            } else {
+              var yZ;
+              if (!QZ) return;
+              kZ && TZ && "keptOpen" === ZZ.updates && GZ.l.jI("CodeEditorKeepEdits");
+              const cZ = aa.current;
+              Qa.current = !1, aa.current = null, HQ(null);
+              if (!TZ || "close" === ZZ.updates) return (0, Pa.l)(), void(kZ && YZ());
+              if (!kZ) return;
+              const bZ = ga.current,
+                LZ = Ca.current;
+              Ca.current = null;
+              const eZ = "lobby" === (null === cZ || void 0 === cZ ? void 0 : cZ.kind) && cZ.path === (null === LZ || void 0 === LZ ? void 0 : LZ.fromPath),
+                MZ = LZ && (eZ || LZ.toPath in bZ || (0, SZ.h)(LZ.toPath)) ? LZ.toPath : sa.current in bZ ? sa.current : null !== (yZ = (0, SZ.c)(bZ)) && void 0 !== yZ ? yZ : AZ.f;
+              Wa(MZ)
+            }
+        })), (0, pZ.i)("WorldLinkedSchematic", (ZZ => {
+          DQ(ZZ)
+        })), (0, pZ.i)("refetchCode", (() => {
+          zZ.featureFlags.canSeePlayerWrittenText && kZ && Qa.current && (GQ || (Aa(), TZ ? GZ.l.jI("EditLobbyCode", {
+            pos: mZ
+          }) : GZ.l.jI("EditCodeBlock", {
+            pos: mZ,
+            canChangePos: xZ.current
+          })))
+        }));
+        const vs = (0, aZ.useCallback)((() => {
+            kZ && (of(!1), window.open("/docs", "_blank", "popup=yes,width=1200,height=800"))
+          }), [kZ]),
+          us = (0, aZ.useCallback)((() => {
+            of(!1)
+          }), []);
+        (0, aZ.useEffect)((() => {
+          kZ && GQ && ("docsButton" === gQ && vf ? (0, tQ.g)("docsButton") : gQ && tQ.k.includes(gQ) && !vf && (of(!0), Yf(!1)))
+        }), [kZ, GQ, gQ, vf, Yf]);
+        const qs = (0, aZ.useCallback)((() => {
+          Yf(!1)
+        }), [Yf]);
+        (0, aZ.useEffect)((() => {
+          kZ && GQ && sQ && ("aiHelperButton" === vQ && Df ? (0, tQ.g)("aiHelperButton") : vQ && tQ.c.includes(vQ) && !Df && (Yf(!0), of(!1)))
+        }), [kZ, GQ, sQ, vQ, Df, Yf]), (0, aZ.useEffect)((() => {
+          if (!rs || !GQ) return;
+          const ZZ = TZ ? "worldCode" : "codeBlock";
+          return (0, tQ.G)(ZZ, !0), () => {
+            (0, tQ.G)(ZZ, !1)
+          }
+        }), [rs, GQ, TZ]), (0, aZ.useEffect)((() => {
+          if (kZ) return () => {
+            uQ.current ? uQ.current = !1 : (0, tQ.D)()
+          }
+        }), [kZ]), (0, aZ.useEffect)((() => {
+          (0, tQ.J)("exportButton", !!pQ)
+        }), [pQ]);
+        const {
+          t: zs
+        } = (0, cZ.J)(), hs = !Df && mf > wf, os = hs ? qZ.M : qZ.y, ns = (0, aZ.useCallback)(((ZZ, fZ, QZ) => {
+          GZ.l.jI("CodeEditorGoToLine", {
+            path: ZZ,
+            line: fZ,
+            column: QZ
+          }), TZ && da(ZZ)
+        }), [TZ, da]), cs = (0, aZ.useMemo)((() => TZ ? oa.g : mZ && Ma.forBlock(mZ)), [TZ, mZ]), bs = (0, aZ.useCallback)((() => {
+          const ZZ = aa.current;
+          "codeBlock" === (null === ZZ || void 0 === ZZ ? void 0 : ZZ.kind) ? GZ.l.jI("codeCollabRun", {
+            docKey: (0, WZ.y)(ZZ),
+            runId: Ma.startRun(ZZ.pos)
+          }): Ns(!0)
+        }), [Ns]), As = !!GQ && (TZ || !!xZ.current), Ws = na({
+          store: cs,
+          codeBlock: !TZ,
+          run: As ? bs : null,
+          goToLine: ns
+        }), Ss = (0, aZ.useCallback)((ZZ => {
+          Ja.current = ZZ
+        }), []), Ls = function(ZZ, fZ) {
+          const [QZ, sZ] = (0, aZ.useState)(null);
+          return (0, aZ.useEffect)((() => {
+            if (!fZ) return void sZ(null);
+            let QZ = !1;
+            return wZ(ZZ).then((ZZ => {
+              QZ || sZ(ZZ)
+            }), (ZZ => {
+              console.error("[CodeEditor] could not collect the imported plugins", ZZ), QZ || sZ(null)
+            })), () => {
+              QZ = !0
+            }
+          }), [ZZ, fZ]), QZ
+        }(PQ, kZ);
+        (0, aZ.useEffect)((() => {
+          Ls && jQ && !Ls.includes(jQ) && (BQ(null), fa(null), TZ && !Qa.current && Wa(sa.current))
+        }), [jQ, Ls, TZ, Wa]), ha.current = {
+          collabState: MQ,
+          ensureJoinedPath: Sa,
+          waitForLobbyPath: La,
+          pullLobbyFiles: la,
+          t: zs,
+          canEditCode: !!GQ
+        }, za.current || (za.current = new pf({
+          getLobbyFiles: () => ({
+            ...ga.current,
+            ...(0, VZ.j)(TQ.current.assets)
+          }),
+          deleteSchematic: async ZZ => {
+            const fZ = await Nf({
+              action: "remove",
+              path: ZZ,
+              expectedRevision: TQ.current.revision
+            });
+            lQ(fZ)
+          },
+          getActivePath: () => sa.current,
+          getCollabSnapshot: () => {
+            var ZZ;
+            if (Ga.current) return null;
+            const fZ = null === (ZZ = ha.current) || void 0 === ZZ ? void 0 : ZZ.collabState;
+            return fZ ? {
+              doc: fZ.doc,
+              version: fZ.version,
+              clientID: fZ.clientID,
+              docKey: fZ.docKey,
+              httpConfig: fZ.httpConfig
+            } : null
+          },
+          replaceActiveDoc: (ZZ, fZ) => {
+            var QZ, aZ;
+            return null !== (QZ = null === (aZ = Ja.current) || void 0 === aZ ? void 0 : aZ.call(Ja, ZZ, fZ)) && void 0 !== QZ && QZ
+          },
+          ensureJoined: ZZ => ha.current.ensureJoinedPath(ZZ),
+          createFile: (ZZ, fZ) => {
+            !1 !== (null === fZ || void 0 === fZ ? void 0 : fZ.focus) && (Ia.current = ZZ), yZ.gameBridge.send("sendCodeCollab", {
+              kf: WZ.c.CreateFile,
+              Vf: (0, WZ.y)({
+                kind: "lobby",
+                path: sa.current
+              }),
+              Xg: ZZ
+            })
+          },
+          renameFile: (ZZ, fZ) => {
+            const QZ = (0, WZ.y)({
+              kind: "lobby",
+              path: sa.current
+            });
+            sa.current === ZZ && (Ca.current = {
+              fromPath: ZZ,
+              toPath: fZ
+            }, wQ(fZ)), yZ.gameBridge.send("sendCodeCollab", {
+              kf: WZ.c.RenameFile,
+              Vf: QZ,
+              Xg: ZZ,
+              dg: fZ
+            })
+          },
+          deleteFile: ZZ => {
+            ea(ZZ)
+          },
+          waitForLobbyPath: (ZZ, fZ, QZ) => ha.current.waitForLobbyPath(ZZ, fZ, QZ),
+          pullLobbyFiles: () => ha.current.pullLobbyFiles(),
+          setMessage: (ZZ, fZ) => {
+            ca({
+              message: ZZ,
+              type: fZ
+            })
+          },
+          onUnlinked: () => {
+            va(!1)
+          },
+          t: ZZ => ha.current.t(ZZ),
+          canEditCode: () => ha.current.canEditCode,
+          getStorageKey: () => {
+            const {
+              gameNameWithVariation: ZZ,
+              lobbyName: fZ
+            } = yZ.gameBridge.latest("connectedGame");
+            return (0, jZ.d)(ZZ, fZ)
+          }
+        }));
+        const es = (0, aZ.useCallback)((async ZZ => {
+            const fZ = za.current;
+            if (!fZ) return !1;
+            try {
+              return await fZ.writeLobbyFiles(ZZ)
+            } catch (QZ) {
+              return console.error("World Code AI: couldn't write the change", QZ), !1
+            }
+          }), []),
+          Ms = (0, aZ.useCallback)((async ZZ => {
+            var fZ, QZ;
+            const aZ = null === (fZ = ZZ.find((ZZ => ZZ.path === ba.d))) || void 0 === fZ ? void 0 : fZ.text,
+              sZ = aa.current;
+            return void 0 !== aZ && "codeBlock" === (null === sZ || void 0 === sZ ? void 0 : sZ.kind) && (!(null === (QZ = Ja.current) || void 0 === QZ || !QZ.call(Ja, (0, WZ.y)(sZ), aZ)) && (RZ.current = aZ, ZQ(aZ), !0))
+          }), []),
+          Xs = (0, aZ.useCallback)((async () => {
+            try {
+              var ZZ, fZ;
+              const QZ = await Qs(AZ.f);
+              return !1 === QZ.canSeeCode ? null : null !== (ZZ = QZ.files) && void 0 !== ZZ ? ZZ : {
+                [AZ.f]: null !== (fZ = QZ.code) && void 0 !== fZ ? fZ : ""
+              }
+            } catch (QZ) {
+              return console.error("World Code AI: couldn't read World Code for a code block", QZ), null
+            }
+          }), []),
+          ds = (0, aZ.useMemo)((() => ({
+            [ba.d]: Bf
+          })), [Bf]),
+          Es = (0, aZ.useCallback)(((ZZ, fZ) => {
+            GZ.l.jI("CodeEditorGoToLine", {
+              path: ba.d,
+              line: fZ
+            })
+          }), []);
+        (0, aZ.useEffect)((() => {
+          Df && kZ && jf(mf)
+        }), [Df, kZ, mf]);
+        const ts = (0, aZ.useCallback)((() => {
+            var ZZ, fZ;
+            Ns();
+            const QZ = (0, zZ.isTouchscreen)() ? "open World Code again" : `press ${null!==(ZZ=null===(fZ=hZ.s.OpenCodeEditor)||void 0===fZ?void 0:fZ[0])&&void 0!==ZZ?ZZ:"F8"}`,
+              aZ = TZ ? `\ud83e\udd16 Try out your change, then ${QZ} to tell the AI Helper how it went.` : "\ud83e\udd16 Click the code block to try your change, then open it again to tell the AI Helper how it went.";
+            GZ.l.jI("chat", {
+              content: [{
+                str: aZ,
+                style: {
+                  color: MZ.t.cyanUiText
+                }
+              }]
+            })
+          }), [Ns, TZ]),
+          Hs = (0, aZ.useCallback)((ZZ => {
+            const fZ = mZ,
+              QZ = xZ.current;
+            TZ || !fZ || yZ.gameBridge.lookup("codeBlockClickable", fZ) ? (0, Pa.o)(ZZ, {
+              submit: () => {
+                Ns(), GZ.l.jI("chat", {
+                  content: [{
+                    str: "\ud83e\udd16 Testing your change. The AI Helper comes back in a moment.",
+                    style: {
+                      color: MZ.t.cyanUiText
+                    }
+                  }]
+                }), !TZ && fZ && setTimeout((() => {
+                  yZ.gameBridge.send("clickCodeBlock", fZ)
+                }), 1e3)
+              },
+              reopen: () => {
+                (0, qQ.o)() || (TZ ? GZ.l.jI("EditLobbyCode", {
+                  pos: fZ
+                }) : GZ.l.jI("EditCodeBlock", {
+                  pos: fZ,
+                  canChangePos: QZ
+                }))
+              }
+            }) : ts()
+          }), [Ns, TZ, mZ, ts]),
+          Ps = (0, aZ.useCallback)((() => {
+            Yf(!1)
+          }), [Yf]),
+          Us = (0, aZ.useRef)(ys);
+        Us.current = ys;
+        const ks = (0, aZ.useCallback)((function(ZZ) {
+            let fZ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            GZ.l.jI("WorldCodeAiDraft", {
+              text: ZZ,
+              send: fZ
+            }), GZ.l.jI("EditLobbyCode", {
+              pos: mZ
+            })
+          }), [mZ]),
+          Vs = (0, aZ.useCallback)((ZZ => {
+            ZZ.codeBlock && !TZ && Us.current(), ZZ.codeBlock ? GZ.l.jI("EditCodeBlock", {
+              pos: [...ZZ.pos],
+              canChangePos: ZZ.canChangePos
+            }) : GZ.l.jI("EditLobbyCode", {
+              pos: mZ
+            })
+          }), [mZ, TZ]);
+        (0, pZ.i)("WorldCodeAiDraft", (ZZ => {
+          TZ && (Ff(ZZ), Yf(!0))
+        }));
+        const Ds = !!GQ && !!gQ && tQ.k.includes(gQ),
+          Ys = !!GQ && !!vQ && tQ.c.includes(vQ);
+        (0, aZ.useEffect)((() => {
+          kZ && Df && sQ && !Ds && of(!1)
+        }), [kZ, Df, sQ, Ds]);
+        const Os = (0, aZ.useCallback)((() => {
+            Yf(!1), of(!1)
+          }), [Yf]),
+          {
+            JC: Fs,
+            setWorld: Ts,
+            toggleWorld: Rs
+          } = function(ZZ) {
+            let {
+              showAi: fZ,
+              showDocs: QZ,
+              showChat: sZ,
+              showConsole: GZ,
+              hideOtherRightPanels: pZ
+            } = ZZ;
+            const [yZ, rZ] = (0, aZ.useState)("hidden"), NZ = (0, aZ.useRef)(null), gZ = (0, aZ.useCallback)((() => {
+              NZ.current = null, rZ((ZZ => "hidden" === ZZ ? ZZ : (0, Xf.f)() ? "hidden" : "shown"))
+            }), []);
+            (0, aZ.useEffect)((() => {
+              (fZ || QZ) && gZ()
+            }), [fZ, QZ, gZ]), (0, aZ.useEffect)((() => {
+              sZ && gZ()
+            }), [sZ, gZ]), (0, aZ.useEffect)((() => {
+              GZ && gZ()
+            }), [GZ, gZ]);
+            const IZ = "hidden" !== yZ && (0, Xf.f)();
+            (0, aZ.useLayoutEffect)((() => {
+              if (IZ) {
+                const ZZ = document.activeElement;
+                ZZ instanceof HTMLElement && ZZ.closest(".cm-content") && (NZ.current = ZZ, ZZ.blur())
+              } else {
+                var ZZ;
+                null === (ZZ = NZ.current) || void 0 === ZZ || ZZ.focus(), NZ.current = null
+              }
+            }), [IZ]);
+            const CZ = (0, aZ.useCallback)((() => {
+              "hidden" === yZ ? (rZ("shown"), (0, Xf.f)() && pZ()) : rZ("hidden")
+            }), [yZ, pZ]);
+            return {
+              JC: yZ,
+              setWorld: rZ,
+              toggleWorld: CZ
+            }
+          }({
+            showAi: Df,
+            showDocs: vf,
+            showChat: nf,
+            showConsole: Ws.shown,
+            hideOtherRightPanels: Os
+          }),
+          ms = (0, aZ.useCallback)((() => {
+            Ts("hidden")
+          }), [Ts]),
+          ls = (0, aZ.useCallback)((() => {
+            Jf(!1)
+          }), []),
+          xs = Df && null !== QQ && sQ,
+          ws = (0, aZ.useCallback)((() => {
+            Ff(null)
+          }), []),
+          [Bs, ZG] = (0, aZ.useState)(null);
+        (0, pZ.i)("WorldCodeAiSelection", (ZZ => {
+          kZ && (ZG(ZZ), Yf(!0), of(!1))
+        }));
+        const fG = (0, aZ.useCallback)((() => {
+          ZG(null)
+        }), []);
+        (0, aZ.useEffect)((() => oa.g.subscribeErrors((ZZ => {
+          let {
+            text: fZ
+          } = ZZ;
+          (TZ || null !== fQ.current) && (Rf((ZZ => [...ZZ, fZ].slice(-10))), lf((ZZ => ZZ + 1)), (0, Pa.h)(fZ))
+        }))), [TZ]), (0, aZ.useEffect)((() => {
+          if (!kZ || !TZ || !ua) return;
+          let ZZ = !1;
+          return (async (fZ, QZ) => {
+            const aZ = await (null === (fZ = za.current) || void 0 === fZ ? void 0 : fZ.tryRestoreHandle());
+            !ZZ && aZ && (va(!0), null === (QZ = za.current) || void 0 === QZ || QZ.startWhenReady())
+          })(), () => {
+            ZZ = !0
+          }
+        }), [kZ, TZ, ua]), (0, aZ.useEffect)((() => {
+          var ZZ;
+          kZ || (null === (ZZ = za.current) || void 0 === ZZ || ZZ.stopContinuousSync(), Aa(!1), zQ.current && (zQ.current = !1, (0, NZ.e)()))
+        }), [kZ, Aa]);
+        const QG = (0, aZ.useCallback)((async () => {
+            if (ua && za.current) try {
+              if (!await za.current.linkFolder()) return;
+              va(!0), await za.current.startWhenReady()
+            } catch (ZZ) {
+              console.error("[WorldCodeDirectorySync] Link failed", ZZ), ca({
+                message: zs("codeEditor:directorySyncError"),
+                type: "warning"
+              })
+            }
+          }), [ua, zs]),
+          aG = (0, aZ.useCallback)((async () => {
+            za.current && await za.current.unlinkFolder()
+          }), []),
+          sG = (0, aZ.useCallback)((() => {
+            ua ? Ka ? aG() : QG() : EZ.NotificationProvider.showAlertPopup({
+              title: "codeEditor:directorySyncUnsupported",
+              subtitle: "codeEditor:directorySyncUnsupportedBody",
+              confirmText: "general:ok",
+              middleScreenPopupContainerClassName: OZ.d
+            })
+          }), [ua, Ka, QG, aG]),
+          GG = {
+            chat: nf && Wf,
+            console: Ws.shown,
+            worldView: "hidden" !== Fs,
+            docs: vf,
+            ai: xs
+          },
+          pG = bQ(df.filter((ZZ => GG[ZZ]))),
+          yG = ZZ => pG.includes(ZZ),
+          rG = yG("worldView") && !(TZ && null !== Ef),
+          NG = ZZ => GG[ZZ] && !yG(ZZ),
+          gG = (ZZ, fZ) => () => {
+            NG(ZZ) ? xf(ZZ) : fZ()
+          },
+          IG = Ds && NG("docs") ? "docs" : Ys && NG("ai") && "ai";
+        (0, aZ.useEffect)((() => {
+          IG && xf(IG)
+        }), [IG]);
+        const CG = (0, iZ.jsx)(ra, {
+            shown: Fs,
+            inView: rG,
+            setShown: Ts,
+            canInsertCode: !!GQ && !jQ,
+            unlock: TZ ? Ya : Oa
+          }),
+          KG = (0, iZ.jsx)(aZ.Suspense, {
+            fallback: (0, iZ.jsx)("div", {
+              className: "DocsPanel",
+              children: (0, iZ.jsx)(oZ.d, {})
+            }),
+            children: (0, iZ.jsx)(ja, {
+              popOutDocs: vs,
+              hideDocs: us,
+              tutorialEnabled: !!GQ
+            })
+          }),
+          vG = xs && (0, iZ.jsx)(aZ.Suspense, {
+            fallback: (0, iZ.jsx)("div", {
+              className: "CodeEditorPanelLoading",
+              children: (0, iZ.jsx)(oZ.d, {})
+            }),
+            children: (0, iZ.jsx)(Ba, {
+              target: QQ,
+              chatKey: `${LQ.gameNameWithVariation}/${LQ.lobbyName}/aiHelper`,
+              historyKey: `${LQ.gameNameWithVariation}/${LQ.lobbyName}/${QQ.key}`,
+              schematicId: kQ,
+              files: QQ.codeBlock ? ds : PQ,
+              activePath: QQ.codeBlock ? ba.d : xQ,
+              canEdit: !!GQ && (QQ.codeBlock ? !!xZ.current : !jQ),
+              isLoaded: null !== MQ,
+              errors: Tf,
+              errorCount: mf,
+              applyFiles: QQ.codeBlock ? Ms : es,
+              submit: ts,
+              testRun: Hs,
+              close: Ps,
+              goToLine: QQ.codeBlock ? Es : ns,
+              openWorldCode: QQ.codeBlock ? ks : void 0,
+              readWorldCode: QQ.codeBlock ? Xs : void 0,
+              viewChunk: Zs,
+              viewGameState: fs,
+              openTarget: GQ ? Vs : void 0,
+              draft: Of,
+              onDraftUsed: ws,
+              selection: Bs,
+              onSelectionUsed: fG
+            }, QQ.key)
+          }),
+          uG = TZ && "hidden" !== Fs,
+          qG = {
+            CodeEditorLight: gf,
+            WorldShown: rG,
+            WorldTouchControl: "touchControls" === Mf
+          },
+          zG = (0, iZ.jsxs)(iZ.Fragment, {
+            children: [(0, iZ.jsx)(dQ.h, {
+              tooltipInner: zs(pQ ? "codeEditor:exportTooltip" : "codeEditor:exportOwnerOnly"),
+              delayShow: pQ ? void 0 : 0,
+              hideTooltip: "exportButton" === yQ,
+              children: (0, iZ.jsx)(EQ.f, {
+                tutorial: "welcome",
+                step: "exportButton",
+                text: zs("codeEditor:tutorialExport"),
+                enabled: !!GQ,
+                children: (0, iZ.jsx)(qZ.k, {
+                  className: "CodeEditorButton",
+                  disabled: !pQ,
+                  onClick: () => {
+                    gs()
+                  },
+                  padDestructive: !0,
+                  children: zs("codeEditor:exportWorld")
+                })
+              })
+            }), pQ && Date.now() < Date.UTC(2027, 0, 1) && (0, iZ.jsx)(VQ, {
+              onExport: gs
+            }), (0, iZ.jsx)(Xa, {
+              JC: Fs,
+              setWorld: Ts,
+              toggleWorld: Rs,
+              aiShown: xs,
+              closeAi: Ps
+            })]
+          }),
+          hG = GQ && (0, iZ.jsx)(dQ.h, {
+            tooltipInner: zs("codeEditor:helpTooltip"),
+            hideTooltip: "helpButton" === yQ,
+            children: (0, iZ.jsx)(EQ.f, {
+              tutorial: "welcome",
+              step: "helpButton",
+              text: zs("codeEditor:tutorialHelpButton"),
+              placement: "bottom",
+              children: (0, iZ.jsx)(qZ.d, {
+                className: "CodeEditorHelpButton",
+                ariaLabel: zs("codeEditor:helpTooltip"),
+                onClick: () => {
+                  (0, tQ.g)("helpButton"), EZ.NotificationProvider.showCustomPopup({
+                    body: ZZ => (0, iZ.jsx)(iQ, {
+                      close: ZZ
+                    }),
+                    unlockPointerKey: "codeEditorTutorials",
+                    middleScreenPopupContainerClassName: OZ.d
+                  })
+                },
+                children: (0, iZ.jsx)("div", {
+                  className: "CodeEditorHelpButtonInner",
+                  children: (0, iZ.jsx)(XZ.d, {
+                    name: "circle-question"
+                  })
+                })
+              })
+            })
+          }),
+          oG = (0, iZ.jsxs)(iZ.Fragment, {
+            children: [(0, iZ.jsx)(EQ.b, {
+              tutorial: "welcome",
+              step: "codeBlockIntro",
+              text: zs("codeEditor:tutorialCodeBlockIntro"),
+              enabled: !!GQ && !TZ
+            }), (0, iZ.jsx)(EQ.b, {
+              tutorial: "welcome",
+              step: "worldCodeIntro",
+              text: (0, iZ.jsxs)(iZ.Fragment, {
+                children: [(0, iZ.jsx)("p", {
+                  children: zs("codeEditor:tutorialWorldCodeWelcome")
+                }), (0, iZ.jsxs)("ul", {
+                  className: "TutorialStepList",
+                  children: [(0, iZ.jsx)("li", {
+                    children: zs("codeEditor:tutorialWorldCodeUseSetUp")
+                  }), (0, iZ.jsx)("li", {
+                    children: zs("codeEditor:tutorialWorldCodeUseReact")
+                  }), (0, iZ.jsx)("li", {
+                    children: zs("codeEditor:tutorialWorldCodeUseRun")
+                  })]
+                })]
+              }),
+              enabled: !!GQ && TZ
+            }), (0, iZ.jsx)(HZ, {
+              peers: null !== (fZ = null === MQ || void 0 === MQ ? void 0 : MQ.peers) && void 0 !== fZ ? fZ : []
+            }), (0, iZ.jsxs)("div", {
+              className: JZ()("CodeEditorMainArea", {
+                WorldCovers: rG && "expanded" === Fs,
+                WorldCoversWhenNarrow: rG && "shown" === Fs
+              }),
+              children: [(0, iZ.jsxs)(AQ, {
+                panels: {
+                  chat: GG.chat && {
+                    content: (0, iZ.jsx)(RQ, {
+                      inputRef: bf
+                    }),
+                    close: ls
+                  },
+                  console: GG.console && {
+                    content: Ws.render(),
+                    close: Ws.close
+                  },
+                  worldView: GG.worldView && {
+                    content: CG,
+                    close: ms
+                  },
+                  docs: GG.docs && {
+                    content: KG,
+                    close: Ds ? void 0 : us
+                  },
+                  ai: GG.ai && {
+                    content: vG,
+                    close: Ys ? void 0 : Ps
+                  }
+                },
+                worldExpanded: "expanded" === Fs,
+                children: [TZ && (0, iZ.jsx)(FZ, {
+                  schematics: OQ.assets,
+                  onManageSchematic: ZZ => {
+                    GQ && EZ.NotificationProvider.showCustomPopup({
+                      body: fZ => (0, iZ.jsx)(uf, {
+                        initialPath: ZZ,
+                        onChanged: lQ,
+                        onClose: fZ
+                      }),
+                      unlockPointerKey: "worldCodeSchematics",
+                      middleScreenPopupContainerClassName: OZ.d
+                    })
+                  },
+                  files: PQ,
+                  activePath: xQ,
+                  canEdit: !!GQ,
+                  directoryLinked: Ka,
+                  pluginNames: null !== Ls && void 0 !== Ls ? Ls : Gs,
+                  activePluginName: jQ,
+                  activePluginFile: Za,
+                  onSelect: da,
+                  onSelectPlugin: Ea,
+                  onToggleDirectorySync: sG,
+                  onCreate: ZZ => {
+                    Ia.current = ZZ, yZ.gameBridge.send("sendCodeCollab", {
+                      kf: WZ.c.CreateFile,
+                      Vf: (0, WZ.y)({
+                        kind: "lobby",
+                        path: sa.current
+                      }),
+                      Xg: ZZ
+                    })
+                  },
+                  onRename: (ZZ, fZ) => {
+                    sa.current === ZZ && (Ca.current = {
+                      fromPath: ZZ,
+                      toPath: fZ
+                    }, wQ(fZ)), yZ.gameBridge.send("sendCodeCollab", {
+                      kf: WZ.c.RenameFile,
+                      Vf: (0, WZ.y)({
+                        kind: "lobby",
+                        path: sa.current
+                      }),
+                      Xg: ZZ,
+                      dg: fZ
+                    })
+                  },
+                  onRenameFolder: (ZZ, fZ) => {
+                    const [QZ] = (0, SZ.k)([sa.current], ZZ, fZ);
+                    QZ && (Ca.current = {
+                      fromPath: QZ[0],
+                      toPath: QZ[1]
+                    }, wQ(QZ[1])), yZ.gameBridge.send("sendCodeCollab", {
+                      kf: WZ.c.RenameFolder,
+                      Vf: (0, WZ.y)({
+                        kind: "lobby",
+                        path: sa.current
+                      }),
+                      Xg: ZZ,
+                      dg: fZ
+                    })
+                  },
+                  onDelete: ea
+                }), (0, iZ.jsx)(aZ.Suspense, {
+                  fallback: (0, iZ.jsx)("div", {
+                    className: "CodeEditorContent",
+                    children: (0, iZ.jsx)(oZ.d, {})
+                  }),
+                  children: (0, iZ.jsx)(wa, {
+                    isLobbyCode: TZ,
+                    code: MQ ? MQ.doc : RZ.current,
+                    files: TZ ? PQ : void 0,
+                    activePath: TZ ? xQ : void 0,
+                    pluginName: jQ,
+                    pluginFile: Za,
+                    pluginSource: jQ && Za ? null === (QZ = UZ.e[jQ]) || void 0 === QZ ? void 0 : QZ.files[Za] : void 0,
+                    onChange: Ks,
+                    canEditCode: GQ,
+                    setTemporaryMessage: ca,
+                    onEscape: Ta,
+                    showTooltips: Gf,
+                    lightMode: gf,
+                    collabState: MQ,
+                    setActiveDocReplacer: Ss,
+                    showAiHints: sQ && Cf,
+                    canAiChangeCode: As,
+                    consoleStore: cs,
+                    onRemoteDocChange: ZZ => {
+                      var fZ;
+                      (RZ.current = ZZ, TZ) ? (UQ((fZ => ({
+                        ...fZ,
+                        [sa.current]: ZZ
+                      }))), null === (fZ = za.current) || void 0 === fZ || fZ.onDocTextChanged(sa.current, ZZ)) : ZQ(ZZ)
+                    }
+                  })
+                })]
+              }), (0, iZ.jsx)("div", {
+                className: JZ()("CodeEditorMessage", {
+                  CodeEditorMessageHidden: !sf.message,
+                  CodeEditorMessageSuccess: "success" === sf.type
+                }),
+                children: sf.message && (0, iZ.jsx)(KZ.d, {
+                  level: 2,
+                  className: "CodeEditorMessageText",
+                  children: sf.message
+                })
+              })]
+            }), !TZ && GQ && xZ.current && (0, iZ.jsx)(zf, {
+              length: Bf.length
+            }), TZ && GQ && !jQ && (0, iZ.jsx)(zf, {
+              length: null !== (nZ = null === (tZ = PQ[xQ]) || void 0 === tZ ? void 0 : tZ.length) && void 0 !== nZ ? nZ : 0,
+              worldCodeOtherFilesLength: (0, SZ.l)(PQ, xQ)
+            }), (null === pa || void 0 === pa ? void 0 : pa.fallback) && (0, iZ.jsx)(hf, {
+              fallback: pa.fallback,
+              onGoToLine: ns
+            }), (0, iZ.jsxs)("div", {
+              className: "CodeEditorButtons",
+              "data-pad-hint-bar-avoid": !0,
+              children: [(0, iZ.jsx)(dQ.h, {
+                tooltipInner: zs(gf ? "codeEditor:switchToDarkMode" : "codeEditor:switchToLightMode"),
+                placement: "top",
+                children: (0, iZ.jsx)(qZ.d, {
+                  className: "CodeEditorButton CodeEditorThemeButton",
+                  ariaLabel: zs(gf ? "codeEditor:switchToDarkMode" : "codeEditor:switchToLightMode"),
+                  onClick: () => {
+                    If(!gf)
+                  },
+                  children: (0, iZ.jsx)(XZ.d, {
+                    name: gf ? "moon" : "sun-bright"
+                  })
+                })
+              }), (0, iZ.jsx)(dQ.h, {
+                tooltipInner: zs(uG ? "codeEditorWorld:submitCodeTooltip" : "codeEditor:submitCodeTooltip"),
+                placement: "top",
+                children: (0, iZ.jsx)(qZ.k, {
+                  className: "CodeEditorButton",
+                  onClick: () => {
+                    Ns(uG), uG && xf("worldView")
+                  },
+                  padDefaultFocus: !0,
+                  children: zs("codeEditor:submitCode")
+                })
+              }), (0, iZ.jsxs)(ta, {
+                forceOpen: IQ,
+                children: [(0, iZ.jsx)(EQ.f, {
+                  tutorial: NQ,
+                  step: vf ? "hideDocsButton" : "docsButton",
+                  text: zs(vf ? "codeEditor:tutorialHideDocs" : "codeEditor:tutorialDocs"),
+                  enabled: !!GQ,
+                  placement: "top",
+                  waitForClick: !0,
+                  onPrevious: vf && "welcome" === NQ ? us : void 0,
+                  children: (0, iZ.jsx)(ia, {
+                    id: "docs",
+                    shown: yG("docs"),
+                    toggle: gG("docs", (() => {
+                      (0, tQ.g)(vf ? "hideDocsButton" : "docsButton"), of(!vf), Yf(!1)
+                    }))
+                  })
+                }), Wf && (0, iZ.jsx)(ia, {
+                  id: "chat",
+                  shown: yG("chat"),
+                  toggle: gG("chat", (() => {
+                    Af.current = !nf, Jf(!nf)
+                  }))
+                }), cs && (0, iZ.jsx)(ia, {
+                  id: "console",
+                  shown: yG("console"),
+                  toggle: gG("console", Ws.toggle)
+                }), (0, iZ.jsx)(ia, {
+                  id: "worldView",
+                  className: "CodeEditorWorldEntry",
+                  shown: rG,
+                  toggle: gG("worldView", Rs)
+                })]
+              }), sQ && (0, iZ.jsx)(EQ.f, {
+                tutorial: KQ,
+                step: Df ? "hideAiHelperButton" : "aiHelperButton",
+                text: zs(Df ? "codeEditorAiTutorial:hideAiHelperButton" : "welcome" === KQ ? "codeEditorAiTutorial:welcomeAiHelperButton" : "codeEditorAiTutorial:aiHelperButton"),
+                enabled: !!GQ,
+                placement: "top",
+                waitForClick: !0,
+                onPrevious: Df && "welcome" === KQ ? qs : void 0,
+                children: (0, iZ.jsx)(os, {
+                  className: "CodeEditorButton",
+                  onClick: gG("ai", (() => {
+                    (0, tQ.g)(Df ? "hideAiHelperButton" : "aiHelperButton"), Yf(!Df), of(!1)
+                  })),
+                  children: Df && !NG("ai") ? "Hide AI Helper" : hs ? "Fix error with AI" : "AI Helper"
+                })
+              }), (0, iZ.jsx)(dQ.h, {
+                tooltipInner: zs("codeEditor:formatCodeTooltip"),
+                placement: "top",
+                children: (0, iZ.jsx)(qZ.d, {
+                  className: "CodeEditorButton",
+                  onClick: () => {
+                    GZ.l.jI("FormatCode")
+                  },
+                  children: zs("codeEditor:formatCode")
+                })
+              }), (0, iZ.jsx)(dQ.h, {
+                tooltipInner: zs("codeEditor:copyCodeTooltip"),
+                placement: "top",
+                children: (0, iZ.jsx)(qZ.d, {
+                  className: "CodeEditorButton",
+                  onClick: () => {
+                    (0, sZ.h)(RZ.current).then((() => {
+                      ca({
+                        message: "Successfully copied code to clipboard",
+                        type: "success"
+                      })
+                    })).catch((() => {
+                      ca({
+                        message: "Failed to copy code to clipboard",
+                        type: "warning"
+                      })
+                    }))
+                  },
+                  children: zs("codeEditor:copyCode")
+                })
+              }), (0, iZ.jsx)(dQ.h, {
+                tooltipInner: zs(Gf ? "codeEditor:hideTooltipsTooltip" : "codeEditor:showTooltipsTooltip"),
+                placement: "top",
+                children: (0, iZ.jsx)(qZ.d, {
+                  className: "CodeEditorButton",
+                  onClick: () => {
+                    yf(!Gf)
+                  },
+                  children: zs(Gf ? "codeEditor:hideTooltips" : "codeEditor:showTooltips")
+                })
+              }), !TZ && (0, iZ.jsx)(dQ.h, {
+                tooltipInner: zs("codeEditor:worldCodeTooltip"),
+                placement: "top",
+                hideTooltip: "worldCodeButton" === yQ,
+                children: (0, iZ.jsx)(EQ.f, {
+                  tutorial: "welcome",
+                  step: "worldCodeButton",
+                  text: zs("codeEditor:tutorialWorldCodeButton"),
+                  enabled: !!GQ,
+                  placement: "top",
+                  waitForClick: !0,
+                  children: (0, iZ.jsx)(qZ.y, {
+                    className: "CodeEditorButton",
+                    onClick: () => {
+                      "worldCodeButton" === yQ && ((0, tQ.g)("worldCodeButton"), uQ.current = !0), GZ.l.jI("EditLobbyCode", {
+                        pos: mZ
+                      })
+                    },
+                    children: zs("codeEditor:worldCode")
+                  })
+                })
+              }), (TZ || ya || sQ) && (0, iZ.jsx)(dQ.h, {
+                tooltipInner: zs("codeEditor:moreOptionsTooltip"),
+                placement: "top",
+                children: (0, iZ.jsx)(qZ.d, {
+                  className: "CodeEditorButton CodeEditorMoreButton",
+                  onClick: () => {
+                    cQ(!0)
+                  },
+                  children: (0, iZ.jsx)(XZ.d, {
+                    name: "ellipsis"
+                  })
+                })
+              })]
+            }), JQ && (0, iZ.jsx)(dZ.b, {
+              middleScreenPopupContainerClassName: "CodeEditorMoreOptionsPopup",
+              close: () => {
+                cQ(!1)
+              },
+              body: (0, iZ.jsx)(XQ, {
+                engine: ya,
+                onSetEngine: Cs,
+                aiHints: sQ ? {
+                  shown: Cf,
+                  setShown: Kf
+                } : null,
+                isWorldCode: TZ,
+                variation: eQ ? {
+                  name: oQ,
+                  setName: nQ,
+                  reload: Is
+                } : null
+              })
+            })]
+          });
+        return TZ ? kZ && (0, iZ.jsxs)(Va.e, {
+          className: JZ()("CodeEditorBg", qG),
+          bleed: !0,
+          "data-taps-while-playing": "",
+          children: [(0, iZ.jsx)(Da.e, {
+            children: (0, iZ.jsxs)("div", {
+              className: "CodeEditorBarControls",
+              children: [zG, hG]
+            })
+          }), oG]
+        }) : (0, iZ.jsxs)(vZ.e, {
+          className: JZ()("CodeEditorBg", qG),
+          close: ys,
+          escDoesExit: !1,
+          show: kZ,
+          togglePointerLock: !1,
+          tapsWhilePlaying: !0,
+          globallyUniqueKey: "CodeBlockEditor",
+          children: [(0, iZ.jsx)("div", {
+            className: "CodeEditorTitle",
+            children: "Code Block"
+          }), (0, iZ.jsxs)("div", {
+            className: "CodeEditorTopBar",
+            children: [(0, iZ.jsx)("div", {
+              className: "CodeEditorTopLeft",
+              children: zG
+            }), (0, iZ.jsxs)("div", {
+              className: "CodeEditorTopRight",
+              children: [hG, (0, iZ.jsx)(dQ.h, {
+                tooltipInner: zs("codeEditor:closeTooltip"),
+                children: (0, iZ.jsx)("div", {
+                  className: "CodeEditorCloseButtonClickZone",
+                  onClick: () => {
+                    ys()
+                  },
+                  children: (0, iZ.jsx)(qZ.h, {
+                    className: "CodeEditorCloseButton"
+                  })
+                })
+              })]
+            })]
+          }), oG]
+        })
+      }))
+  },
+  43112: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => IZ,
+      f: () => gZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(1360),
+      GZ = QZ.n(sZ),
+      pZ = QZ(1909),
+      yZ = QZ(1395);
+    const rZ = 200,
+      NZ = 160;
+
+    function gZ() {
+      return window.matchMedia("(max-width: 900px)").matches
+    }
+
+    function IZ(ZZ) {
+      let {
+        side: fZ,
+        defaultSize: QZ,
+        covers: sZ,
+        onClose: gZ,
+        className: IZ,
+        children: CZ
+      } = ZZ;
+      const KZ = (0, aZ.useRef)(null),
+        [vZ, uZ] = (0, aZ.useState)(null),
+        [qZ, zZ] = (0, aZ.useState)(QZ);
+      qZ !== QZ && (zZ(QZ), uZ(null));
+      const hZ = (0, aZ.useRef)(null),
+        oZ = "top" === fZ || "bottom" === fZ,
+        nZ = ZZ => oZ ? ZZ.clientY : ZZ.clientX,
+        JZ = () => {
+          hZ.current = null
+        };
+      return (0, yZ.jsxs)("div", {
+        ref: KZ,
+        className: GZ()("ResizableSidePanel", fZ && `ResizableSidePanel-${fZ}`, IZ, {
+          Covers: "always" === sZ,
+          CoversWhenNarrow: "narrow" === sZ,
+          Dragged: null !== vZ
+        }),
+        style: {
+          [oZ ? "height" : "width"]: null !== vZ && void 0 !== vZ ? vZ : QZ
+        },
+        children: [CZ, fZ && (0, yZ.jsx)("div", {
+          className: "ResizableSidePanelHandle",
+          role: "separator",
+          "aria-orientation": oZ ? "horizontal" : "vertical",
+          onPointerDown: ZZ => {
+            if (0 !== ZZ.button) return;
+            ZZ.preventDefault();
+            const fZ = KZ.current,
+              QZ = Array.from(fZ.parentElement.children).reduce(((ZZ, QZ) => {
+                const aZ = getComputedStyle(QZ);
+                if (QZ === fZ || "0" === aZ.flexGrow) return ZZ;
+                const sZ = oZ ? aZ.minHeight : aZ.minWidth,
+                  GZ = parseFloat(sZ);
+                "auto" === sZ || sZ.endsWith("px") || console.warn(`ResizableSidePanel: a neighbour's minimum ${sZ} isn't a length, so it may be squeezed`);
+                const pZ = Math.max(NZ, GZ || 0);
+                return ZZ + Math.max(0, (ZZ => oZ ? ZZ.clientHeight : ZZ.clientWidth)(QZ) - pZ)
+              }), 0),
+              aZ = oZ ? fZ.offsetHeight : fZ.offsetWidth,
+              sZ = Math.min(rZ, aZ),
+              GZ = Math.max(sZ, aZ + QZ);
+            hZ.current = {
+              start: nZ(ZZ),
+              startSize: aZ,
+              minSize: sZ,
+              maxSize: GZ
+            }, ZZ.currentTarget.setPointerCapture(ZZ.pointerId)
+          },
+          onPointerMove: ZZ => {
+            const QZ = hZ.current;
+            if (!QZ) return;
+            const aZ = "right" === fZ || "bottom" === fZ ? QZ.start - nZ(ZZ) : nZ(ZZ) - QZ.start;
+            uZ(Math.min(QZ.maxSize, Math.max(QZ.minSize, QZ.startSize + aZ)))
+          },
+          onPointerUp: JZ,
+          onPointerCancel: JZ,
+          onLostPointerCapture: JZ
+        }), gZ && (0, yZ.jsx)(pZ.h, {
+          className: "ResizableSidePanelClose",
+          onClick: gZ
+        })]
+      })
+    }
+  },
+  43122: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => sZ
+    });
+    var aZ = QZ(43030);
+
+    function sZ(ZZ, fZ) {
+      var QZ;
+      const aZ = GZ(ZZ, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]),
+        sZ = null === (QZ = /^([\w$.]+) (?:needs|couldn't|didn't|isn't a function)/.exec(aZ)) || void 0 === QZ ? void 0 : QZ[1],
+        pZ = sZ && void 0 !== fZ ? function(ZZ, fZ) {
+          const QZ = fZ.replace(/[$.]/g, "\\$&"),
+            aZ = new RegExp(`(^|[^\\w$.])${QZ}\\s*\\(`),
+            sZ = ZZ.split("\n").flatMap(((ZZ, fZ) => aZ.test(ZZ) ? [fZ + 1] : []));
+          return 1 === sZ.length ? sZ[0] : void 0
+        }(fZ, sZ) : void 0;
+      return pZ ? {
+        text: GZ(ZZ, !1),
+        line: pZ
+      } : {
+        text: aZ
+      }
+    }
+
+    function GZ(ZZ, fZ) {
+      const QZ = ZZ.replace(aZ.j, ""),
+        [sZ, ...GZ] = QZ.split("\n"),
+        {
+          when: pZ,
+          rest: yZ
+        } = function(ZZ) {
+          const fZ = /^Error in world code init:\s*/.exec(ZZ);
+          if (fZ) return {
+            when: "when your world started",
+            rest: ZZ.slice(fZ[0].length)
+          };
+          const QZ = /^World code (?:error|could not start):\s*/.exec(ZZ);
+          if (QZ) return {
+            when: "",
+            rest: ZZ.slice(QZ[0].length)
+          };
+          const aZ = /^World code (\w+):\s*/.exec(ZZ);
+          return aZ ? {
+            when: `in ${aZ[1]}`,
+            rest: ZZ.slice(aZ[0].length)
+          } : {
+            when: "",
+            rest: ZZ
+          }
+        }(sZ.trim()),
+        rZ = pZ && fZ ? ` ${pZ}` : "",
+        NZ = /(?:ApiError:\s*)?(\w+) didn't work/.exec(yZ);
+      if (NZ) {
+        var gZ, IZ, CZ, KZ, vZ;
+        const ZZ = /^Invalid argument #(\d+)(?:\s*\(([^)]*)\))?:?\s*(.*)$/.exec(null !== (gZ = null === (IZ = GZ[0]) || void 0 === IZ ? void 0 : IZ.trim()) && void 0 !== gZ ? gZ : ""),
+          fZ = null === (CZ = /^Expected(?: type)?:?\s*(.*)$/.exec(null !== (KZ = null === (vZ = GZ[1]) || void 0 === vZ ? void 0 : vZ.trim()) && void 0 !== KZ ? KZ : "")) || void 0 === CZ ? void 0 : CZ[1],
+          QZ = fZ ? function(ZZ) {
+            const fZ = ZZ.split(/\s+or\s+/)[0].trim();
+            return /^(a|an|the)\s/i.test(fZ) || !/^[a-z]/i.test(fZ) ? fZ : `${/^[aeiou]/i.test(fZ)?"an":"a"} ${fZ}`
+          }(fZ) : void 0;
+        return QZ && null !== ZZ && void 0 !== ZZ && ZZ[3] ? `api.${NZ[1]} needs ${QZ}, but it got ${ZZ[3]}${rZ}.` : ZZ ? `api.${NZ[1]} couldn't use its ${uZ=Number(ZZ[1]),1===uZ?"first":2===uZ?"second":3===uZ?"third":4===uZ?"fourth":`#${uZ}`} argument${rZ}.${QZ?` It needs ${QZ}.`:""}` : `api.${NZ[1]} didn't work${rZ}.`
+      }
+      var uZ;
+      const qZ = /TypeError:\s*(?:(.+?) is )?not a function/.exec(yZ);
+      if (qZ) return qZ[1] ? `${qZ[1]} isn't a function${rZ}. Check its name is spelt exactly right.` : `Your code called something that isn't a function${rZ}. Check each name it calls is spelt exactly right.`;
+      const zZ = /ReferenceError:\s*'?([^'\s]+)'? is not defined/.exec(yZ);
+      if (zZ) return `${zZ[1]} isn't defined${rZ}. Check the spelling, or create it before using it.`;
+      const hZ = /TypeError:\s*[Cc]annot read propert(?:y|ies) (?:'([^']+)' )?of (undefined|null)(?: \(reading '([^']+)'\))?/.exec(yZ);
+      if (hZ) {
+        var oZ;
+        const ZZ = null !== (oZ = hZ[1]) && void 0 !== oZ ? oZ : hZ[3];
+        return `Your code tried to read${ZZ?` .${ZZ}`:" something"} from ${hZ[2]}${rZ}: a value it expected wasn't there.`
+      }
+      const nZ = /TypeError:\s*[Cc]annot set propert(?:y|ies) (?:'([^']+)' )?of (undefined|null)(?: \(setting '([^']+)'\))?/.exec(yZ);
+      if (nZ) {
+        var JZ;
+        const ZZ = null !== (JZ = nZ[1]) && void 0 !== JZ ? JZ : nZ[3];
+        return `Your code tried to set ${ZZ?`.${ZZ}`:"something"} on ${nZ[2]}${rZ}: a value it expected wasn't there.`
+      }
+      const cZ = /TypeError:\s*[Cc]annot create property '([^']+)' on (number|string|boolean|bigint) '(.*)'/.exec(yZ);
+      if (cZ) {
+        const [, ZZ, fZ, QZ] = cZ, {
+          thing: aZ,
+          kind: sZ
+        } = function(ZZ, fZ) {
+          return "string" === ZZ ? {
+            thing: `the text "${fZ}"`,
+            kind: "text"
+          } : "boolean" === ZZ ? {
+            thing: `the value ${fZ}`,
+            kind: "true or false"
+          } : {
+            thing: `the number ${fZ}`,
+            kind: "a number"
+          }
+        }(fZ, QZ);
+        return `Your code tried to give ${aZ} a .${ZZ}${rZ}, but ${sZ} can't hold anything.`
+      }
+      return /RangeError:\s*Maximum call stack size exceeded|InternalError:\s*stack overflow/.test(yZ) ? `A function kept calling itself and never stopped${rZ}.` : `Your code hit an error${rZ}: ${yZ.replace(/^\w*Error:\s*/,"")}`
+    }
+  },
+  43085: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => rZ,
+      e: () => yZ,
+      g: () => pZ
+    });
+    var aZ = QZ(43088),
+      sZ = QZ(43092),
+      GZ = QZ(1395);
+    const pZ = new aZ.d("aiHelperMistralSafetyCheck"),
+      yZ = new sZ.d((() => {
+        pZ.set(!0)
+      }), {
+        title: "aiHelperSafetyCheck:title",
+        confirmText: "aiHelperSafetyCheck:turnOn",
+        notice: async () => {
+          const {
+            WorldCodeAiMistralNotice: ZZ
+          } = await QZ.e(193).then((() => QZ(10757)));
+          return (0, GZ.jsx)(ZZ, {})
+        },
+        optOut: {
+          cancelText: "aiHelperSafetyCheck:noThanks",
+          decline: () => {
+            pZ.set(!1)
+          }
+        }
+      });
+    async function rZ() {
+      return null !== await pZ.refresh() ? pZ.get() : null === pZ.getPlayer() ? (console.warn("AI Helper: the safety check was asked about while no login was settled"), null) : (await yZ.ask(), pZ.get())
+    }
+  },
+  43092: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => sZ
+    });
+    var aZ = QZ(43060);
+    class sZ {
+      constructor(ZZ, fZ) {
+        this.accept = ZZ, this.popup = fZ, this.isAsking = !1, this.closePopup = null
+      }
+      async ask() {
+        if (this.isAsking) return !1;
+        this.isAsking = !0;
+        try {
+          var ZZ, fZ;
+          const [{
+            NotificationProvider: GZ
+          }, pZ] = await Promise.all([Promise.resolve().then((() => QZ(1782))), this.popup.notice()]), yZ = GZ.showPromptPopup({
+            title: this.popup.title,
+            subtitle: pZ,
+            confirmText: this.popup.confirmText,
+            cancelText: null !== (ZZ = null === (fZ = this.popup.optOut) || void 0 === fZ ? void 0 : fZ.cancelText) && void 0 !== ZZ ? ZZ : "general:cancel",
+            tone: void 0 === this.popup.optOut ? "default" : "neutral",
+            disablePressBackgroundToClose: void 0 !== this.popup.optOut,
+            middleScreenPopupContainerClassName: aZ.d
+          });
+          this.closePopup = yZ.tearDownNotification;
+          const rZ = await yZ.getResult();
+          if (!0 === rZ) this.accept();
+          else if (!1 === rZ) {
+            var sZ;
+            null === (sZ = this.popup.optOut) || void 0 === sZ || sZ.decline()
+          }
+          return !0 === rZ
+        } finally {
+          this.isAsking = !1, this.closePopup = null
+        }
+      }
+      close() {
+        return !!this.closePopup && (this.closePopup(), !0)
+      }
+    }
+  },
+  43158: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => sZ,
+      i: () => aZ
+    });
+    const aZ = {
+      key: "worldCode",
+      label: "World Code",
+      codeBlock: !1
+    };
+
+    function sZ(ZZ, fZ, QZ) {
+      return {
+        key: ZZ,
+        label: `Code block at ${fZ.join(", ")}`,
+        codeBlock: !0,
+        pos: fZ,
+        canChangePos: QZ
+      }
+    }
+  },
+  43156: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => aZ,
+      h: () => GZ,
+      i: () => pZ,
+      l: () => sZ
+    });
+    const aZ = "code block",
+      sZ = "World Code/";
+
+    function GZ(ZZ) {
+      return ZZ.trim().toLowerCase().startsWith(sZ.toLowerCase())
+    }
+
+    function pZ(ZZ) {
+      return ZZ.trim().slice(sZ.length).replace(/^\.?\//, "")
+    }
+  },
+  43088: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => rZ,
+      h: () => gZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(23),
+      GZ = QZ(34);
+    let pZ = null;
+    async function yZ() {
+      var ZZ, fZ;
+      return pZ ??= Promise.resolve().then((() => QZ(1428))).then((ZZ => ZZ.userContextManager)), null !== (ZZ = null === (fZ = (await pZ).peekCurrentUserContextOwner()) || void 0 === fZ ? void 0 : fZ.whamm) && void 0 !== ZZ ? ZZ : null
+    }
+    class rZ {
+      constructor(ZZ) {
+        this.storageKey = ZZ, this.player = null, this.accountChanges = 0, this.unsaved = new Map, this.listeners = new Set, this.listening = !1, this.subscribe = ZZ => (this.listen(), this.listeners.add(ZZ), () => {
+          this.listeners.delete(ZZ)
+        })
+      }
+      get() {
+        var ZZ, fZ;
+        return null === this.player ? null : null !== (ZZ = null !== (fZ = this.unsaved.get(this.player)) && void 0 !== fZ ? fZ : this.readAnswers()[this.player]) && void 0 !== ZZ ? ZZ : null
+      }
+      getPlayer() {
+        return this.player
+      }
+      async refresh() {
+        this.listen();
+        const ZZ = this.accountChanges,
+          fZ = await yZ().catch((ZZ => (console.error(`AI Helper: couldn't look up the player for ${this.storageKey}`, ZZ), null)));
+        return null !== fZ && fZ !== this.player && ZZ === this.accountChanges && (this.player = fZ, this.notify()), this.get()
+      }
+      set(ZZ) {
+        null !== this.player ? (GZ.j.setItem(this.storageKey, {
+          ...this.readAnswers(),
+          [this.player]: ZZ
+        }) ? this.unsaved.delete(this.player) : this.unsaved.set(this.player, ZZ), this.notify()) : console.warn(`AI Helper: ${this.storageKey} answered before the player was known`)
+      }
+      readAnswers() {
+        const ZZ = GZ.j.getItem(this.storageKey);
+        return null !== ZZ && "object" === typeof ZZ ? ZZ : {}
+      }
+      listen() {
+        this.listening || (this.listening = !0, window.addEventListener("storage", (() => {
+          this.notify()
+        })), sZ.l.subscribe("userContextUpdated", (() => {
+          this.accountChanges++, null !== this.player && (this.player = null, this.notify()), this.refresh()
+        })))
+      }
+      notify() {
+        for (const ZZ of this.listeners) ZZ()
+      }
+    }
+
+    function NZ(ZZ) {
+      return {
+        answer: ZZ.get(),
+        hasPlayer: null !== ZZ.getPlayer()
+      }
+    }
+
+    function gZ(ZZ) {
+      const [fZ, QZ] = (0, aZ.useState)((() => NZ(ZZ)));
+      return (0, aZ.useEffect)((() => {
+        const fZ = ZZ.subscribe((() => {
+          QZ(NZ(ZZ))
+        }));
+        return ZZ.refresh(), fZ
+      }), [ZZ]), fZ
+    }
+  },
+  43101: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => pZ,
+      e: () => NZ,
+      f: () => gZ,
+      g: () => vZ,
+      j: () => IZ,
+      k: () => rZ,
+      m: () => CZ,
+      q: () => KZ,
+      r: () => uZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(34),
+      GZ = QZ(116);
+    class pZ {
+      constructor(ZZ, fZ, QZ) {
+        let aZ = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        this.storageKey = ZZ, this.defaultValue = fZ, this.parse = QZ, this.canChange = aZ, this.value = null, this.listeners = new Set, this.get = () => {
+          if (!this.canChange) return this.defaultValue;
+          var ZZ;
+          null === this.value && (this.value = null !== (ZZ = this.parse(sZ.j.getItem(this.storageKey))) && void 0 !== ZZ ? ZZ : this.defaultValue);
+          return this.value
+        }, this.set = ZZ => {
+          this.value = ZZ, sZ.j.setItem(this.storageKey, ZZ);
+          for (const fZ of this.listeners) fZ(ZZ)
+        }
+      }
+      subscribe(ZZ) {
+        return this.listeners.add(ZZ), () => {
+          this.listeners.delete(ZZ)
+        }
+      }
+    }
+
+    function yZ(ZZ) {
+      return "boolean" === typeof ZZ ? ZZ : null
+    }
+    const rZ = new pZ("codeEditorLightMode", !1, yZ),
+      NZ = new pZ("codeEditorAiHints", !0, yZ),
+      gZ = new pZ("codeEditorAiKeySafetyCheck", !0, yZ, GZ.featureFlags.isOwnTopLevelSite),
+      IZ = new pZ("codeEditorErrorNotes", !0, yZ),
+      CZ = new pZ("codeEditorLogNotes", !1, yZ),
+      KZ = new pZ("codeEditorWhatRan", !1, yZ),
+      vZ = new pZ("codeEditorConsoleShown", !0, yZ);
+
+    function uZ(ZZ) {
+      const [fZ, QZ] = (0, aZ.useState)(ZZ.get);
+      return (0, aZ.useEffect)((() => {
+        const fZ = ZZ.subscribe(QZ);
+        return QZ(ZZ.get()), fZ
+      }), [ZZ]), [fZ, ZZ.set]
+    }
+  },
+  43060: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => aZ
+    });
+    const aZ = "CodeEditorPopup"
+  },
+  43107: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => NZ,
+      e: () => rZ
+    });
+    var aZ = QZ(1782),
+      sZ = QZ(43085),
+      GZ = QZ(43101),
+      pZ = QZ(43060);
+
+    function yZ(ZZ, fZ, QZ) {
+      ZZ ? QZ(!0) : aZ.NotificationProvider.showPromptPopup({
+        title: fZ,
+        confirmText: "general:yes",
+        tone: "destructive",
+        cancelText: "general:no",
+        middleScreenPopupContainerClassName: pZ.d
+      }).getResult().then((ZZ => {
+        !0 === ZZ && QZ(!1)
+      }))
+    }
+
+    function rZ(ZZ) {
+      yZ(ZZ, "aiHelperSafetyCheck:offWarning", (ZZ => {
+        sZ.g.set(ZZ)
+      }))
+    }
+
+    function NZ(ZZ) {
+      yZ(ZZ, "codeEditorAiKeySafetyCheck:offWarning", GZ.f.set)
+    }
+  },
+  43131: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => sZ,
+      e: () => GZ,
+      g: () => pZ
+    });
+    var aZ = QZ(43030);
+
+    function sZ(ZZ, fZ) {
+      return "errors" === fZ ? (0, aZ.n)(ZZ.kind) : "logs" !== fZ || ("log" === ZZ.kind || "result" === ZZ.kind)
+    }
+
+    function GZ(ZZ) {
+      return "pending" === ZZ.verdict
+    }
+
+    function pZ(ZZ) {
+      return ZZ.findLast((ZZ => !GZ(ZZ)))
+    }
+  },
+  43143: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => GZ
+    });
+    var aZ = QZ(43030);
+
+    function sZ(ZZ) {
+      var fZ;
+      let {
+        kind: QZ,
+        text: aZ,
+        callback: sZ,
+        codeBlock: GZ,
+        location: pZ
+      } = ZZ;
+      return JSON.stringify([QZ, null !== sZ && void 0 !== sZ ? sZ : null, null !== GZ && void 0 !== GZ ? GZ : null, pZ ? [pZ.path, pZ.line, null !== (fZ = pZ.column) && void 0 !== fZ ? fZ : null] : null, aZ])
+    }
+    class GZ {
+      constructor() {
+        this.nextEntryId = 1, this.outputRunEntryIds = new Map
+      }
+      forgetRepeats() {
+        this.outputRunEntryIds.clear()
+      }
+      add(ZZ, fZ, QZ, GZ, pZ, yZ) {
+        var rZ, NZ;
+        const gZ = function(ZZ, fZ) {
+            return "log" === ZZ ? fZ.replace(/^Log: /, "") : "error" === ZZ ? fZ.replace(aZ.j, "") : fZ
+          }(QZ.kind, GZ),
+          IZ = null !== (rZ = QZ.repeats) && void 0 !== rZ ? rZ : 1,
+          CZ = null === (NZ = QZ.codeBlock) || void 0 === NZ ? void 0 : NZ.pos,
+          KZ = sZ({
+            kind: QZ.kind,
+            text: gZ,
+            callback: QZ.callback,
+            codeBlock: CZ,
+            location: QZ.location
+          }),
+          vZ = this.outputRunEntryIds.get(KZ),
+          uZ = void 0 === vZ ? -1 : ZZ.findIndex((ZZ => ZZ.id === vZ));
+        if (-1 !== uZ) {
+          const QZ = {
+            ...ZZ[uZ],
+            count: ZZ[uZ].count + IZ,
+            lastAt: yZ
+          };
+          return {
+            entries: [...ZZ.slice(0, uZ), QZ, ...ZZ.slice(uZ + 1)],
+            runs: fZ
+          }
+        }
+        const qZ = {
+          id: this.nextEntryId++,
+          kind: QZ.kind,
+          text: gZ,
+          ...void 0 !== QZ.callback ? {
+            callback: QZ.callback
+          } : {},
+          ...CZ ? {
+            codeBlock: CZ
+          } : {},
+          ...QZ.location ? {
+            location: QZ.location
+          } : {},
+          count: IZ,
+          lastAt: yZ,
+          runId: pZ
+        };
+        if (this.outputRunEntryIds.set(KZ, qZ.id), ZZ.length < 500) return {
+          entries: [...ZZ, qZ],
+          runs: fZ
+        };
+        const zZ = [...ZZ, qZ],
+          hZ = zZ.findIndex((ZZ => {
+            let {
+              kind: fZ
+            } = ZZ;
+            return !(0, aZ.n)(fZ)
+          })),
+          oZ = -1 === hZ ? 0 : hZ,
+          nZ = zZ[oZ],
+          JZ = [...zZ.slice(0, oZ), ...zZ.slice(oZ + 1)],
+          cZ = sZ(nZ);
+        return this.outputRunEntryIds.get(cZ) === nZ.id && this.outputRunEntryIds.delete(cZ), {
+          entries: JZ,
+          runs: fZ.filter((ZZ => ZZ.id >= JZ[0].runId))
+        }
+      }
+    }
+  },
+  43138: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => NZ,
+      g: () => gZ
+    });
+    var aZ = QZ(43030),
+      sZ = QZ(6058),
+      GZ = QZ(42790),
+      pZ = QZ(43143),
+      yZ = QZ(43131),
+      rZ = QZ(43152);
+    const NZ = 2e4;
+    const gZ = new class {
+      constructor(ZZ) {
+        this.deps = ZZ, this.state = {
+          entries: [],
+          runs: [],
+          activity: null
+        }, this.listeners = new Set, this.errorListeners = new Set, this.stopListening = [], this.nextRunId = 1, this.entryMerger = new pZ.e, this.outputLoad = null, this.lateRunId = null, this.leaveArmed = !1, this.getState = () => this.state, this.subscribe = ZZ => (this.listeners.add(ZZ), this.listen(), () => {
+          this.listeners.delete(ZZ), this.stopIfUnheard()
+        }), this.subscribeErrors = ZZ => (this.errorListeners.add(ZZ), this.listen(), () => {
+          this.errorListeners.delete(ZZ), this.stopIfUnheard()
+        })
+      }
+      startRun() {
+        this.addRun("pending", !0), this.deps.setTimeout((() => {
+          this.settleUnansweredRuns()
+        }), NZ)
+      }
+      clear() {
+        var ZZ, fZ;
+        this.entryMerger.forgetRepeats();
+        const QZ = null !== (ZZ = null === (fZ = (0, yZ.g)(this.state.runs)) || void 0 === fZ ? void 0 : fZ.id) && void 0 !== ZZ ? ZZ : 0,
+          aZ = this.state.runs.filter((ZZ => ZZ.id >= QZ));
+        this.setState({
+          ...this.state,
+          entries: [],
+          runs: aZ
+        })
+      }
+      listen() {
+        this.stopListening.length > 0 || (this.stopListening = [this.deps.source.subscribeChat((ZZ => {
+          this.addLine(ZZ)
+        })), this.deps.source.subscribeActivity((ZZ => {
+          this.addActivity(ZZ)
+        }))])
+      }
+      stopIfUnheard() {
+        if (!(this.listeners.size > 0 || this.errorListeners.size > 0)) {
+          for (const ZZ of this.stopListening) ZZ();
+          this.stopListening = []
+        }
+      }
+      armLeave() {
+        this.leaveArmed || (this.leaveArmed = !0, this.deps.onNextLeave((() => {
+          this.leaveArmed = !1, this.reset()
+        })))
+      }
+      reset() {
+        this.nextRunId = 1, this.entryMerger.forgetRepeats(), this.outputLoad = null, this.lateRunId = null, this.setState({
+          entries: [],
+          runs: [],
+          activity: null
+        })
+      }
+      withoutEmptyRuns(ZZ) {
+        const fZ = (0, yZ.g)(this.state.runs),
+          QZ = new Set(this.state.entries.map((ZZ => ZZ.runId)));
+        return ZZ.filter((ZZ => (0, yZ.e)(ZZ) || ZZ === fZ || QZ.has(ZZ.id)))
+      }
+      addRun(ZZ, fZ) {
+        this.armLeave();
+        const QZ = "pending" === ZZ,
+          aZ = this.withoutEmptyRuns(this.state.runs),
+          sZ = aZ.findIndex(yZ.e),
+          GZ = QZ || -1 === sZ ? aZ.length : sZ,
+          pZ = GZ === aZ.length ? this.nextRunId : aZ[GZ].id;
+        this.nextRunId++;
+        const rZ = {
+            id: pZ,
+            startedAt: this.deps.now(),
+            verdict: ZZ,
+            callbacks: [],
+            mine: fZ
+          },
+          NZ = aZ.slice(GZ).map((ZZ => ({
+            ...ZZ,
+            id: ZZ.id + 1
+          }))),
+          gZ = [...aZ.slice(0, GZ), rZ, ...NZ];
+        return QZ ? this.setState({
+          ...this.state,
+          runs: gZ
+        }) : this.beginOutputRun(gZ, ZZ), pZ
+      }
+      beginOutputRun(ZZ, fZ) {
+        this.entryMerger.forgetRepeats(), this.setState({
+          ...this.state,
+          runs: ZZ,
+          activity: "notStarted" === fZ ? this.state.activity : null
+        })
+      }
+      updateRun(ZZ, fZ) {
+        const QZ = this.state.runs.map((QZ => QZ.id === ZZ ? {
+          ...QZ,
+          ...fZ
+        } : QZ));
+        this.setState({
+          ...this.state,
+          runs: QZ
+        })
+      }
+      answerRun(ZZ) {
+        var fZ, QZ, aZ;
+        const sZ = this.state.runs.at(-1),
+          GZ = (null === sZ || void 0 === sZ ? void 0 : sZ.id) === this.lateRunId && "unchanged" === sZ.verdict && this.deps.now() - sZ.startedAt < 6e4,
+          pZ = null !== (fZ = this.state.runs.findLast(yZ.e)) && void 0 !== fZ ? fZ : GZ ? sZ : void 0;
+        if (!pZ) return null;
+        this.lateRunId = null;
+        const rZ = null !== (QZ = null === (aZ = (0, yZ.g)(this.state.runs)) || void 0 === aZ ? void 0 : aZ.callbacks) && void 0 !== QZ ? QZ : [];
+        return this.beginOutputRun(this.state.runs.map((fZ => fZ === pZ ? {
+          ...fZ,
+          verdict: ZZ,
+          callbacks: []
+        } : (0, yZ.e)(fZ) ? {
+          ...fZ,
+          verdict: "unchanged",
+          callbacks: rZ
+        } : fZ)), ZZ), pZ.id
+      }
+      settleUnansweredRuns() {
+        var ZZ, fZ;
+        const QZ = this.deps.now(),
+          aZ = this.state.runs.filter((ZZ => (0, yZ.e)(ZZ) && QZ - ZZ.startedAt >= NZ));
+        if (0 === aZ.length) {
+          const ZZ = this.state.runs.find(yZ.e);
+          return void(ZZ && this.deps.setTimeout((() => {
+            this.settleUnansweredRuns()
+          }), ZZ.startedAt + NZ - QZ))
+        }
+        const sZ = null !== (ZZ = null === (fZ = (0, yZ.g)(this.state.runs)) || void 0 === fZ ? void 0 : fZ.callbacks) && void 0 !== ZZ ? ZZ : [];
+        this.entryMerger.forgetRepeats(), this.lateRunId = aZ[aZ.length - 1].id;
+        const GZ = this.state.runs.map((ZZ => aZ.includes(ZZ) ? {
+          ...ZZ,
+          verdict: "unchanged",
+          callbacks: sZ
+        } : ZZ));
+        this.setState({
+          ...this.state,
+          runs: GZ
+        })
+      }
+      followLoad(ZZ, fZ) {
+        var QZ;
+        const aZ = this.outputLoad;
+        if (null !== aZ && ZZ <= aZ.load && (null !== aZ.runId || !fZ)) return this.outputLoad = {
+          ...aZ,
+          started: aZ.started || fZ
+        }, this.outputLoad;
+        const sZ = null === aZ && !fZ && !this.state.runs.some(yZ.e) ? null : null !== (QZ = this.answerRun("running")) && void 0 !== QZ ? QZ : this.addRun("running", !1);
+        return this.outputLoad = {
+          load: ZZ,
+          runId: sZ,
+          started: fZ
+        }, this.outputLoad
+      }
+      addLine(ZZ) {
+        var fZ;
+        let {
+          content: QZ,
+          worldCodeOutput: GZ
+        } = ZZ;
+        if (!GZ) return;
+        this.armLeave();
+        const pZ = void 0 === GZ.load ? null : this.followLoad(GZ.load, "started" === GZ.kind);
+        if ("started" === GZ.kind) {
+          var rZ;
+          if (pZ && null !== pZ.runId) this.updateRun(pZ.runId, {
+            verdict: "running",
+            callbacks: null !== (rZ = GZ.callbacks) && void 0 !== rZ ? rZ : [],
+            mine: !0 === GZ.submittedByYou
+          });
+          return
+        }
+        const NZ = "notStarted" === GZ.kind || "error" === GZ.kind && GZ.callback === aZ.i;
+        pZ && null !== pZ.runId && NZ && !pZ.started ? this.updateRun(pZ.runId, {
+          verdict: "failed",
+          callbacks: []
+        }) : "notStarted" !== GZ.kind || null !== (null === pZ || void 0 === pZ ? void 0 : pZ.runId) && (pZ || null !== this.answerRun("notStarted")) || this.addRun("notStarted", !1);
+        const gZ = (0, sZ.f)(QZ),
+          IZ = (0, yZ.g)(this.state.runs),
+          CZ = null !== (fZ = null === IZ || void 0 === IZ ? void 0 : IZ.id) && void 0 !== fZ ? fZ : 0,
+          KZ = (0, aZ.n)(GZ.kind),
+          {
+            entries: vZ,
+            runs: uZ
+          } = this.entryMerger.add(this.state.entries, this.state.runs, GZ, gZ, CZ, this.deps.now());
+        if (this.setState({
+            ...this.state,
+            entries: vZ,
+            runs: uZ
+          }), KZ) {
+          var qZ;
+          const ZZ = {
+            text: gZ,
+            runId: CZ,
+            mine: null !== (qZ = null === IZ || void 0 === IZ ? void 0 : IZ.mine) && void 0 !== qZ && qZ
+          };
+          for (const fZ of this.errorListeners) fZ(ZZ)
+        }
+      }
+      addActivity(ZZ) {
+        let {
+          load: fZ,
+          windowMs: QZ,
+          callbacks: aZ
+        } = ZZ;
+        if (this.armLeave(), this.followLoad(fZ, !1).load !== fZ) return;
+        const sZ = this.deps.now(),
+          GZ = {
+            windowMs: QZ,
+            callbacks: aZ.map((ZZ => {
+              let {
+                callback: fZ,
+                runs: QZ,
+                recentRuns: aZ,
+                errors: GZ,
+                ms: pZ,
+                lastRanMsAgo: yZ
+              } = ZZ;
+              return {
+                callback: fZ,
+                runs: QZ,
+                recentRuns: aZ,
+                errors: GZ,
+                ms: pZ,
+                lastRanAt: null === yZ ? null : sZ - yZ
+              }
+            })).sort(((ZZ, fZ) => ZZ.callback.localeCompare(fZ.callback)))
+          };
+        this.setState({
+          ...this.state,
+          activity: GZ
+        })
+      }
+      setState(ZZ) {
+        this.state = ZZ;
+        for (const fZ of this.listeners) fZ()
+      }
+    }({
+      source: new rZ.b,
+      onNextLeave: GZ.d,
+      now: Date.now,
+      setTimeout: (ZZ, fZ) => {
+        window.setTimeout(ZZ, fZ)
+      }
+    })
+  },
+  43152: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => sZ
+    });
+    var aZ = QZ(23);
+    class sZ {
+      subscribeChat(ZZ) {
+        return (0, aZ.p)("chat", ZZ)
+      }
+      subscribeActivity(ZZ) {
+        return (0, aZ.p)("worldCodeCallbackActivity", ZZ)
+      }
+      subscribeRuns(ZZ) {
+        return (0, aZ.p)("codeBlockRun", ZZ)
+      }
+    }
+  },
+  43072: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      A: () => AZ,
+      B: () => WZ,
+      C: () => dZ,
+      b: () => vZ,
+      d: () => rZ,
+      e: () => uZ,
+      g: () => LZ,
+      h: () => yZ,
+      i: () => gZ,
+      j: () => KZ,
+      l: () => qZ,
+      o: () => nZ,
+      p: () => eZ,
+      t: () => SZ,
+      u: () => CZ,
+      y: () => EZ
+    });
+    var aZ = QZ(4571),
+      sZ = QZ(43070);
+    const GZ = "bloxd-world-code-directory-sync",
+      pZ = "handles",
+      yZ = "[INVALID SCHEMATIC PLACEHOLDER]";
+
+    function rZ(ZZ, fZ) {
+      return `${ZZ}::${fZ}`
+    }
+    const NZ = new Set(["node_modules", ".git"]);
+
+    function gZ() {
+      return "undefined" !== typeof window && "function" === typeof window.showDirectoryPicker
+    }
+
+    function IZ() {
+      return new Promise(((ZZ, fZ) => {
+        const QZ = indexedDB.open(GZ, 1);
+        QZ.onupgradeneeded = () => {
+          const ZZ = QZ.result;
+          ZZ.objectStoreNames.contains(pZ) || ZZ.createObjectStore(pZ)
+        }, QZ.onsuccess = () => {
+          ZZ(QZ.result)
+        }, QZ.onerror = () => {
+          var ZZ;
+          fZ(null !== (ZZ = QZ.error) && void 0 !== ZZ ? ZZ : new Error("Failed to open directory sync IndexedDB"))
+        }
+      }))
+    }
+    async function CZ(ZZ, fZ) {
+      const QZ = await IZ();
+      try {
+        await new Promise(((aZ, sZ) => {
+          const GZ = QZ.transaction(pZ, "readwrite");
+          GZ.objectStore(pZ).put(fZ, ZZ), GZ.oncomplete = () => {
+            aZ()
+          }, GZ.onerror = () => {
+            var ZZ;
+            sZ(null !== (ZZ = GZ.error) && void 0 !== ZZ ? ZZ : new Error("Failed to store directory handle"))
+          }
+        }))
+      } finally {
+        QZ.close()
+      }
+    }
+    async function KZ(ZZ) {
+      const fZ = await IZ();
+      try {
+        return await new Promise(((QZ, aZ) => {
+          const sZ = fZ.transaction(pZ, "readonly").objectStore(pZ).get(ZZ);
+          sZ.onsuccess = () => {
+            var ZZ;
+            QZ(null !== (ZZ = sZ.result) && void 0 !== ZZ ? ZZ : null)
+          }, sZ.onerror = () => {
+            var ZZ;
+            aZ(null !== (ZZ = sZ.error) && void 0 !== ZZ ? ZZ : new Error("Failed to load directory handle"))
+          }
+        }))
+      } finally {
+        fZ.close()
+      }
+    }
+    async function vZ(ZZ) {
+      const fZ = await IZ();
+      try {
+        await new Promise(((QZ, aZ) => {
+          const sZ = fZ.transaction(pZ, "readwrite");
+          sZ.objectStore(pZ).delete(ZZ), sZ.oncomplete = () => {
+            QZ()
+          }, sZ.onerror = () => {
+            var ZZ;
+            aZ(null !== (ZZ = sZ.error) && void 0 !== ZZ ? ZZ : new Error("Failed to clear directory handle"))
+          }
+        }))
+      } finally {
+        fZ.close()
+      }
+    }
+    async function uZ(ZZ) {
+      const fZ = {
+        mode: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "readwrite"
+      };
+      return "granted" === await ZZ.queryPermission(fZ) || "granted" === await ZZ.requestPermission(fZ)
+    }
+    async function qZ(ZZ) {
+      if (!gZ()) return null;
+      try {
+        const fZ = await window.showDirectoryPicker({
+          mode: "readwrite"
+        });
+        return await CZ(ZZ, fZ), fZ
+      } catch (fZ) {
+        if (function(ZZ) {
+            return ZZ instanceof DOMException && "AbortError" === ZZ.name
+          }(fZ)) return null;
+        throw fZ
+      }
+    }
+
+    function zZ(ZZ) {
+      return ZZ.startsWith(".") || NZ.has(ZZ)
+    }
+
+    function hZ(ZZ) {
+      if (!ZZ) return !0;
+      const fZ = ZZ.split("/");
+      for (const QZ of fZ)
+        if ("" === QZ || "." === QZ || ".." === QZ) return !1;
+      return !0
+    }
+    async function oZ(ZZ, fZ, QZ) {
+      for await (const [GZ, pZ] of ZZ.entries()) {
+        if ("directory" === pZ.kind) {
+          if (zZ(GZ)) continue;
+          const ZZ = fZ ? `${fZ}/${GZ}` : GZ;
+          if (!hZ(ZZ)) continue;
+          await oZ(pZ, ZZ, QZ);
+          continue
+        }
+        const ZZ = fZ ? `${fZ}/${GZ}` : GZ;
+        if (!(0, aZ.r)(ZZ) && !(0, sZ.c)(ZZ)) continue;
+        const yZ = await pZ.getFile();
+        QZ[ZZ] = (0, sZ.c)(ZZ) ? await MZ(yZ) : await yZ.text()
+      }
+    }
+    async function nZ(ZZ) {
+      const fZ = {};
+      return await oZ(ZZ, "", fZ), fZ
+    }
+
+    function JZ(ZZ) {
+      return !(!ZZ || ZZ !== ZZ.trim() || ZZ.startsWith("/") || ZZ.includes("\\") || ZZ.includes("\0")) && hZ(ZZ)
+    }
+    async function cZ(ZZ, fZ, QZ) {
+      const aZ = fZ.split("/"),
+        sZ = aZ[aZ.length - 1];
+      let GZ = ZZ;
+      for (let pZ = 0; pZ < aZ.length - 1; pZ++) GZ = await GZ.getDirectoryHandle(aZ[pZ], {
+        create: QZ
+      });
+      return {
+        dir: GZ,
+        fileName: sZ
+      }
+    }
+    async function bZ(ZZ, fZ, QZ) {
+      if (!JZ(fZ)) throw new Error(`Refusing to write unsafe path: ${fZ}`);
+      const {
+        dir: aZ,
+        fileName: sZ
+      } = await cZ(ZZ, fZ, !0), GZ = await aZ.getFileHandle(sZ, {
+        create: !0
+      }), pZ = await GZ.createWritable();
+      await pZ.write(QZ), await pZ.close()
+    }
+    async function AZ(ZZ, fZ, QZ) {
+      const aZ = await async function(ZZ, fZ) {
+        if (!JZ(fZ)) return null;
+        try {
+          const {
+            dir: QZ,
+            fileName: aZ
+          } = await cZ(ZZ, fZ, !1), sZ = await QZ.getFileHandle(aZ), GZ = await sZ.getFile();
+          return await GZ.text()
+        } catch (QZ) {
+          if (QZ instanceof DOMException && ("NotFoundError" === QZ.name || "NotAllowedError" === QZ.name)) return null;
+          throw QZ
+        }
+      }(ZZ, fZ);
+      aZ !== QZ && await bZ(ZZ, fZ, QZ)
+    }
+    async function WZ(ZZ, fZ, QZ) {
+      if (!(0, aZ.r)(fZ) && !(0, sZ.c)(fZ)) throw new Error(`Refusing to write non-allowlisted path: ${fZ}`);
+      if ((0, sZ.c)(fZ)) {
+        if (await XZ(ZZ, fZ) === yZ) throw new Error(`Move the binary schematic ${fZ} outside the linked folder before syncing its placeholder`)
+      }
+      await bZ(ZZ, fZ, QZ)
+    }
+    async function SZ(ZZ, fZ) {
+      if (!JZ(fZ)) throw new Error(`Refusing to remove unsafe path: ${fZ}`);
+      try {
+        const {
+          dir: QZ,
+          fileName: aZ
+        } = await cZ(ZZ, fZ, !1);
+        await QZ.removeEntry(aZ)
+      } catch (QZ) {
+        if (QZ instanceof DOMException && ("NotFoundError" === QZ.name || "NotAllowedError" === QZ.name)) return;
+        throw QZ
+      }
+    }
+    async function LZ(ZZ, fZ) {
+      if (!JZ(fZ)) return null;
+      try {
+        const QZ = fZ.split("/");
+        let aZ = ZZ;
+        for (const ZZ of QZ) aZ = await aZ.getDirectoryHandle(ZZ);
+        return aZ
+      } catch (QZ) {
+        if (QZ instanceof DOMException && ("NotFoundError" === QZ.name || "NotAllowedError" === QZ.name)) return null;
+        throw QZ
+      }
+    }
+    async function eZ(ZZ, fZ) {
+      if ((0, aZ.r)(fZ) || (0, sZ.c)(fZ)) {
+        if ((0, sZ.c)(fZ)) {
+          if (await XZ(ZZ, fZ) === yZ) throw new Error(`Refusing to remove a binary schematic: ${fZ}`)
+        }
+        await SZ(ZZ, fZ)
+      }
+    }
+    async function MZ(ZZ) {
+      if (ZZ.size > 64) return yZ;
+      const fZ = await ZZ.text();
+      return Array.from(fZ).some((ZZ => {
+        const fZ = ZZ.charCodeAt(0);
+        return fZ < 9 || fZ > 13 && fZ < 32 || 65533 === fZ
+      })) ? yZ : fZ
+    }
+    async function XZ(ZZ, fZ) {
+      try {
+        const {
+          dir: QZ,
+          fileName: aZ
+        } = await cZ(ZZ, fZ, !1);
+        return await MZ(await (await QZ.getFileHandle(aZ)).getFile())
+      } catch (QZ) {
+        if (QZ instanceof DOMException && "NotFoundError" === QZ.name) return null;
+        throw QZ
+      }
+    }
+    async function dZ(ZZ, fZ) {
+      const QZ = await nZ(ZZ);
+      for (const aZ of Object.keys(QZ)) aZ in fZ || (0, sZ.c)(aZ) || await eZ(ZZ, aZ);
+      for (const [GZ, pZ] of Object.entries(fZ))((0, aZ.r)(GZ) || (0, sZ.c)(GZ)) && await WZ(ZZ, GZ, pZ)
+    }
+
+    function EZ(ZZ, fZ) {
+      var QZ, aZ;
+      let sZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const GZ = null !== (QZ = sZ.debounceMs) && void 0 !== QZ ? QZ : 300,
+        pZ = null !== (aZ = sZ.pollMs) && void 0 !== aZ ? aZ : 1e3;
+      let yZ = !1,
+        rZ = null,
+        NZ = null,
+        gZ = null;
+      const IZ = () => {
+          yZ || (rZ && clearTimeout(rZ), rZ = setTimeout((() => {
+            rZ = null, CZ()
+          }), GZ))
+        },
+        CZ = async () => {
+          if (!yZ) try {
+            if (!await uZ(ZZ, "readwrite")) return;
+            const QZ = await nZ(ZZ);
+            yZ || fZ(QZ)
+          } catch (QZ) {
+            console.error("[WorldCodeDirectorySync] Failed to read watched directory", QZ)
+          }
+        };
+      CZ();
+      const KZ = window.FileSystemObserver;
+      if (KZ) try {
+        gZ = new KZ((() => {
+          IZ()
+        })), gZ.observe(ZZ, {
+          recursive: !0
+        })
+      } catch (vZ) {
+        console.warn("[WorldCodeDirectorySync] FileSystemObserver unavailable, falling back to polling", vZ), gZ = null
+      }
+      return gZ || (NZ = setInterval((() => {
+        IZ()
+      }), pZ)), () => {
+        yZ = !0, rZ && clearTimeout(rZ), NZ && clearInterval(NZ), gZ && gZ.disconnect()
+      }
+    }
+  },
+  42828: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => hZ
+    });
+    var aZ = QZ(1581),
+      sZ = QZ(74),
+      GZ = QZ(92),
+      pZ = QZ(1509),
+      yZ = QZ(1360),
+      rZ = QZ.n(yZ),
+      NZ = QZ(2333),
+      gZ = QZ(1829),
+      IZ = QZ(1590),
+      CZ = QZ(1937),
+      KZ = QZ(2237),
+      vZ = QZ(1935),
+      uZ = QZ(1902),
+      qZ = QZ(1395);
+    const zZ = 14;
+
+    function hZ(ZZ) {
+      let {
+        className: fZ,
+        triggerElementRef: QZ,
+        options: yZ
+      } = ZZ;
+      const {
+        t: hZ
+      } = (0, pZ.J)(), [oZ, nZ] = (0, sZ.useState)(!1), [JZ, cZ] = (0, sZ.useState)({
+        x: 0,
+        y: 0
+      }), bZ = (0, sZ.useRef)(null);
+      (0, sZ.useEffect)((() => {
+        let ZZ = null;
+        const fZ = fZ => {
+            ZZ = {
+              x: fZ.clientX,
+              y: fZ.clientY
+            }
+          },
+          aZ = fZ => {
+            if (null === ZZ || !(0, vZ.b)(ZZ, fZ)) return;
+            ZZ = null;
+            const QZ = zZ * (0, NZ.getRemInPx)();
+            cZ({
+              x: Math.min(fZ.clientX, window.innerWidth - QZ - 5),
+              y: fZ.clientY
+            }), nZ((ZZ => !ZZ))
+          },
+          sZ = ZZ => {
+            var fZ;
+            null !== (fZ = bZ.current) && void 0 !== fZ && fZ.contains(ZZ.relatedTarget) || nZ(!1)
+          },
+          GZ = QZ.current;
+        return GZ.addEventListener("pointerdown", fZ), GZ.addEventListener("pointerup", aZ), GZ.addEventListener("mouseleave", sZ), () => {
+          GZ.removeEventListener("pointerdown", fZ), GZ.removeEventListener("pointerup", aZ), GZ.removeEventListener("mouseleave", sZ)
+        }
+      }), [QZ]), (0, sZ.useEffect)((() => {
+        if (oZ) return (0, KZ.d)("pointerdown", (ZZ => {
+          !bZ.current || bZ.current.contains(ZZ.target) || QZ.current.contains(ZZ.target) || nZ(!1)
+        }))
+      }), [oZ, QZ]), (0, sZ.useLayoutEffect)((() => {
+        if (!oZ || !bZ.current) return;
+        const ZZ = bZ.current.getBoundingClientRect().height,
+          fZ = Math.max(5, window.innerHeight - ZZ - 5);
+        JZ.y > fZ && cZ({
+          x: JZ.x,
+          y: fZ
+        })
+      }), [oZ, JZ]), (0, IZ.p)("popup", bZ, (() => {
+        nZ(!1)
+      }), oZ);
+      const AZ = yZ.filter((ZZ => !1 !== ZZ.show));
+      return oZ && 0 !== AZ.length ? (0, GZ.createPortal)((0, qZ.jsx)(aZ.d, {
+        level: 3,
+        surface: "raised",
+        ref: bZ,
+        className: rZ()("FloatingActions", {
+          [fZ]: fZ
+        }),
+        style: {
+          width: `${zZ}rem`,
+          top: JZ.y,
+          left: JZ.x
+        },
+        children: AZ.map((ZZ => {
+          let {
+            icon: fZ,
+            text: QZ,
+            onPointerDown: aZ,
+            analyticsClick: sZ
+          } = ZZ;
+          return (0, qZ.jsxs)("div", {
+            className: "FloatingAction",
+            "data-pad-focusable": !0,
+            onPointerUp: ZZ => {
+              void 0 !== sZ && (0, CZ.reportAnalyticsClick)(sZ), aZ(ZZ), nZ(!1), ZZ.stopPropagation()
+            },
+            children: [(0, qZ.jsx)(gZ.d, {
+              name: fZ
+            }), (0, qZ.jsx)("div", {
+              children: hZ(QZ)
+            })]
+          }, QZ)
+        }))
+      }), (0, uZ.b)()) : null
+    }
+  },
+  42830: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => IZ
+    });
+    var aZ = QZ(2671),
+      sZ = QZ(4594),
+      GZ = QZ(42838),
+      pZ = QZ(42843);
+    const yZ = {
+      kick: "lobbyManageEntry:kicked",
+      ban: "lobbyManageEntry:banned",
+      unban: "lobbyManageEntry:unbanned"
+    };
+
+    function rZ(ZZ, fZ) {
+      return async () => function(ZZ, fZ, QZ) {
+        return null === fZ ? {
+          message: {
+            key: "lobbyManageEntry:noAnswer"
+          },
+          next: null
+        } : fZ.ok ? {
+          message: {
+            key: yZ[ZZ.type]
+          },
+          next: QZ
+        } : {
+          message: {
+            fromServer: fZ.message
+          },
+          next: null
+        }
+      }(ZZ, await (0, GZ.h)(ZZ), fZ())
+    }
+
+    function NZ(ZZ) {
+      return {
+        kind: "act",
+        icon: "gavel",
+        text: "lobbyManageEntry:ban",
+        destructive: !0,
+        confirm: "lobbyManageEntry:banConfirm",
+        analyticsClick: {
+          id: "lobby_manage.ban",
+          value: "profile_card"
+        },
+        run: rZ({
+          type: "ban",
+          name: ZZ
+        }, (() => function(ZZ) {
+          return {
+            kind: "act",
+            icon: "user-unlock",
+            text: "lobbyManageEntry:unban",
+            destructive: !1,
+            confirm: null,
+            analyticsClick: {
+              id: "lobby_manage.unban",
+              value: "profile_card"
+            },
+            run: rZ({
+              type: "unban",
+              name: ZZ
+            }, (() => null))
+          }
+        }(ZZ)))
+      }
+    }
+
+    function gZ(ZZ, fZ) {
+      if (null === ZZ) return [];
+      const QZ = [],
+        aZ = function(ZZ, fZ) {
+          var QZ, aZ;
+          return null !== (QZ = null !== (aZ = ZZ.here.find((ZZ => ZZ.name === fZ))) && void 0 !== aZ ? aZ : ZZ.away.find((ZZ => ZZ.name === fZ))) && void 0 !== QZ ? QZ : null
+        }(ZZ, fZ);
+      var GZ, yZ;
+      null !== aZ && void 0 !== aZ && aZ.can.kick && QZ.push((GZ = fZ, yZ = aZ.can.ban, {
+        kind: "act",
+        icon: "person-falling-burst",
+        text: "lobbyManageEntry:kick",
+        destructive: !1,
+        confirm: null,
+        analyticsClick: {
+          id: "lobby_manage.kick",
+          value: "profile_card"
+        },
+        run: rZ({
+          type: "kick",
+          name: GZ
+        }, (() => yZ ? NZ(GZ) : null))
+      })), null !== aZ && void 0 !== aZ && aZ.can.ban && QZ.push(NZ(fZ));
+      const gZ = null !== aZ && (0, pZ.k)(aZ).length > 0;
+      let IZ = "lobbyManageEntry:manageLobby";
+      return gZ && (IZ = "none" === aZ.role ? "lobbyManageEntry:giveRole" : "lobbyManageEntry:changeRole"), QZ.push({
+        kind: "leave",
+        icon: "users-gear",
+        text: IZ,
+        destructive: !1,
+        onClick: () => {
+          (0, sZ.h)({
+            page: "players",
+            focusName: fZ,
+            source: gZ ? "profile_card_role" : "profile_card"
+          })
+        }
+      }), QZ
+    }
+
+    function IZ(ZZ) {
+      var fZ;
+      return gZ(null !== (fZ = aZ.c.get("lobbyManage")) && void 0 !== fZ ? fZ : null, ZZ)
+    }
+  },
+  42838: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => gZ,
+      h: () => rZ
+    });
+    var aZ = QZ(1937),
+      sZ = QZ(2671),
+      GZ = QZ(2637);
+    const pZ = 1e4;
+    let yZ = 0;
+
+    function rZ(ZZ) {
+      const fZ = ++yZ;
+      return new Promise((QZ => {
+        const yZ = fZ => {
+            rZ(), clearTimeout(NZ), !1 === (null === fZ || void 0 === fZ ? void 0 : fZ.ok) && (0, aZ.reportAnalyticsClick)({
+              id: "lobby_manage.refused",
+              value: ZZ.type
+            }), QZ(fZ)
+          },
+          rZ = sZ.c.subscribe("lobbyManage", (ZZ => {
+            const QZ = function(ZZ, fZ) {
+              var QZ;
+              return null !== (QZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.results.find((ZZ => ZZ.requestId === fZ))) && void 0 !== QZ ? QZ : null
+            }(ZZ, fZ);
+            null !== QZ && yZ(QZ)
+          })),
+          NZ = setTimeout((() => {
+            yZ(null)
+          }), pZ);
+        GZ.gameBridge.send("lobbyManage", {
+          ...ZZ,
+          requestId: fZ
+        })
+      }))
+    }
+    const NZ = [{
+      translationKey: "lobbyManageEntry:noAnswer"
+    }];
+    class gZ {
+      constructor(ZZ) {
+        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rZ;
+        this.onChange = ZZ, this.sendAction = fZ, this.pending = new Map, this.statuses = new Map
+      }
+      send(ZZ, fZ, QZ) {
+        var aZ;
+        return this.statuses.delete(fZ), this.pending.set(fZ, (null !== (aZ = this.pending.get(fZ)) && void 0 !== aZ ? aZ : 0) + 1), this.sendAction(ZZ).then((ZZ => {
+          var aZ;
+          const sZ = null !== ZZ && void 0 !== ZZ ? ZZ : {
+              requestId: -1,
+              ok: !1,
+              message: NZ
+            },
+            GZ = (null !== (aZ = this.pending.get(fZ)) && void 0 !== aZ ? aZ : 1) - 1;
+          GZ > 0 ? this.pending.set(fZ, GZ) : this.pending.delete(fZ);
+          const pZ = !sZ.ok || sZ.message.length > 0 ? sZ.message : null === QZ ? null : [QZ];
+          return null !== pZ && this.statuses.set(fZ, {
+            ok: sZ.ok,
+            text: pZ,
+            until: Date.now() + 4e3
+          }), this.onChange(), sZ
+        }))
+      }
+      show(ZZ, fZ) {
+        this.statuses.set(ZZ, {
+          ...fZ,
+          until: Date.now() + 4e3
+        }), this.onChange()
+      }
+      expire(ZZ) {
+        for (const [fZ, QZ] of this.statuses) QZ.until <= ZZ && this.statuses.delete(fZ)
+      }
+      nextDeadline() {
+        let ZZ = null;
+        for (const QZ of this.statuses.values()) {
+          var fZ;
+          ZZ = Math.min(null !== (fZ = ZZ) && void 0 !== fZ ? fZ : 1 / 0, QZ.until)
+        }
+        return ZZ
+      }
+      statusOf(ZZ, fZ) {
+        const QZ = this.statuses.get(ZZ);
+        return !QZ || QZ.until <= fZ ? null : {
+          ok: QZ.ok,
+          text: QZ.text
+        }
+      }
+      isPending(ZZ) {
+        return this.pending.has(ZZ)
+      }
+    }
+  },
+  42843: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      d: () => yZ,
+      e: () => IZ,
+      h: () => gZ,
+      k: () => NZ,
+      m: () => pZ,
+      o: () => aZ,
+      q: () => GZ
+    });
+    const aZ = 2;
+
+    function sZ(ZZ, fZ, QZ) {
+      const aZ = ZZ.filter((ZZ => ZZ.name !== fZ)),
+        sZ = aZ.filter((ZZ => "none" === ZZ.role)).sort(((ZZ, fZ) => fZ.at - ZZ.at)),
+        GZ = aZ.filter((ZZ => "none" !== ZZ.role)).sort(((ZZ, fZ) => QZ.indexOf(ZZ.role) - QZ.indexOf(fZ.role) || fZ.at - ZZ.at));
+      return [...ZZ.some((ZZ => ZZ.name === fZ)) && null !== fZ ? [fZ] : [], ...[...sZ, ...GZ].map((ZZ => ZZ.name))]
+    }
+
+    function GZ(ZZ, fZ) {
+      const QZ = ZZ.banned.map((ZZ => ZZ.name)),
+        aZ = new Set(QZ);
+      return {
+        here: sZ(ZZ.here, fZ, ZZ.roles.map((ZZ => ZZ.role))),
+        away: ZZ.away.filter((ZZ => !aZ.has(ZZ.name))).map((ZZ => ZZ.name)),
+        banned: QZ
+      }
+    }
+
+    function pZ(ZZ, fZ, QZ) {
+      const aZ = new Set([...ZZ.here, ...ZZ.away, ...ZZ.banned]),
+        sZ = GZ(fZ, QZ),
+        pZ = fZ => {
+          const QZ = sZ[fZ].filter((ZZ => !aZ.has(ZZ)));
+          for (const ZZ of QZ) aZ.add(ZZ);
+          return [...ZZ[fZ], ...QZ]
+        };
+      return {
+        here: pZ("here"),
+        away: pZ("away"),
+        banned: pZ("banned")
+      }
+    }
+
+    function yZ(ZZ, fZ) {
+      const QZ = ZZ.here.find((ZZ => ZZ.name === fZ));
+      if (QZ) return {
+        section: "here",
+        player: QZ
+      };
+      const aZ = ZZ.banned.find((ZZ => ZZ.name === fZ));
+      if (aZ) return {
+        section: "banned",
+        bannedAt: aZ.at
+      };
+      const sZ = ZZ.away.find((ZZ => ZZ.name === fZ));
+      return sZ ? {
+        section: "away",
+        player: sZ
+      } : {
+        section: "gone"
+      }
+    }
+    const rZ = {
+      gamemode: !1,
+      roles: [],
+      fixedRole: null,
+      kick: !1,
+      ban: !1,
+      unban: !1
+    };
+
+    function NZ(ZZ) {
+      const fZ = ZZ.can.roles.filter((fZ => "none" !== fZ || "none" !== ZZ.role));
+      return fZ.some((fZ => fZ !== ZZ.role)) ? fZ : []
+    }
+
+    function gZ(ZZ, fZ) {
+      if ("banned" === ZZ.section) return {
+        ...rZ,
+        unban: !0
+      };
+      if ("gone" === ZZ.section) return rZ;
+      const {
+        player: QZ
+      } = ZZ, aZ = "here" === ZZ.section, sZ = NZ(QZ), GZ = aZ && fZ && null !== QZ.gamemode && QZ.can.gamemode;
+      return {
+        gamemode: GZ,
+        roles: sZ,
+        fixedRole: 0 !== sZ.length || "none" === QZ.role && !GZ ? null : QZ.role,
+        kick: aZ && QZ.can.kick,
+        ban: QZ.can.ban,
+        unban: !1
+      }
+    }
+
+    function IZ(ZZ, fZ) {
+      return ZZ.here.filter((ZZ => ZZ.name !== fZ && "none" === ZZ.role && ZZ.can.kick)).length
+    }
+  },
+  43081: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => pZ,
+      g: () => yZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(4573),
+      GZ = QZ(42838);
+
+    function pZ() {
+      const ZZ = (0, sZ.i)("lobbyManage"),
+        [fZ, QZ] = (0, aZ.useReducer)((ZZ => ZZ + 1), 0),
+        [pZ] = (0, aZ.useState)((() => new GZ.e(QZ)));
+      return (0, aZ.useEffect)((() => {
+        const ZZ = pZ.nextDeadline();
+        if (null === ZZ) return;
+        const fZ = setTimeout((() => {
+          pZ.expire(Date.now()), QZ()
+        }), Math.max(0, ZZ - Date.now()));
+        return () => {
+          clearTimeout(fZ)
+        }
+      })), (0, aZ.useMemo)((() => null === ZZ ? null : {
+        state: ZZ,
+        send: (ZZ, fZ, aZ) => {
+          const sZ = pZ.send(ZZ, fZ, null !== aZ && void 0 !== aZ ? aZ : null);
+          return QZ(), sZ
+        },
+        statusOf: ZZ => pZ.statusOf(ZZ, Date.now()),
+        showStatus: (ZZ, fZ) => {
+          pZ.show(ZZ, fZ)
+        },
+        isPending: ZZ => pZ.isPending(ZZ)
+      }), [ZZ, fZ, pZ])
+    }
+
+    function yZ() {
+      const [ZZ, fZ] = (0, aZ.useState)(new Map);
+      return {
+        get: fZ => ZZ.get(fZ),
+        hold: (0, aZ.useCallback)(((ZZ, QZ, aZ) => {
+          fZ((fZ => new Map(fZ).set(ZZ, QZ))), aZ.then((() => {
+            fZ((fZ => {
+              const QZ = new Map(fZ);
+              return QZ.delete(ZZ), QZ
+            }))
+          }))
+        }), [])
+      }
+    }
+  },
+  39455: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => CZ,
+      h: () => vZ
+    });
+    var aZ = QZ(74),
+      sZ = QZ(1782),
+      GZ = QZ(1509),
+      pZ = QZ(1923),
+      yZ = QZ(6908),
+      rZ = QZ(8501),
+      NZ = QZ(1581),
+      gZ = QZ(1599),
+      IZ = QZ(1395);
+
+    function CZ(ZZ) {
+      let {
+        loading: fZ,
+        schematics: QZ,
+        onSchematicPicked: aZ,
+        selectedSchematicIdList: sZ = [],
+        disableAutoExport: rZ
+      } = ZZ;
+      const {
+        t: NZ
+      } = (0, GZ.J)();
+      return (0, IZ.jsxs)("div", {
+        className: "SchematicList",
+        children: [fZ && (0, IZ.jsx)(pZ.d, {}), !fZ && 0 === QZ.length && (0, IZ.jsx)("div", {
+          className: "NoSchematicsText",
+          children: NZ("worldBuilder:noSavedSchematic")
+        }), !fZ && QZ.map((ZZ => (0, IZ.jsx)(yZ.f, {
+          source: {
+            type: "schematic",
+            schematic: ZZ
+          },
+          gameWidth: "25%",
+          useLongRatio: !0,
+          onClick: () => {
+            aZ(ZZ)
+          },
+          isSelected: sZ.includes(ZZ.schematicId),
+          hideCcu: !0,
+          hideFavourites: !0,
+          showPublishedChip: !0,
+          hideUnpublishedChip: !0,
+          disabled: ZZ.isAutoExported && rZ,
+          disabledReason: "worldBuilder:autoExportDisabled"
+        }, ZZ.schematicId)))]
+      })
+    }
+
+    function KZ(ZZ) {
+      let {
+        ownedSchematics: fZ,
+        currentWorldSchematicId: QZ,
+        onClose: sZ
+      } = ZZ;
+      const {
+        t: pZ
+      } = (0, GZ.J)(), [yZ, KZ] = (0, aZ.useState)(null);
+      return (0, IZ.jsxs)("div", {
+        className: "SchematicListWindow",
+        children: [null === yZ && (0, IZ.jsxs)(IZ.Fragment, {
+          children: [(0, IZ.jsx)(gZ.d, {
+            role: "heading",
+            "aria-level": 1,
+            children: pZ("worldBuilder:schematicList")
+          }), (0, IZ.jsxs)("div", {
+            className: "SchematicPopupBody",
+            children: [(0, IZ.jsx)("h2", {
+              className: "SchematicPopupSubtitle",
+              children: pZ("worldBuilder:clickSchematicForOptions")
+            }), (0, IZ.jsx)(NZ.d, {
+              level: 2,
+              className: "SchematicPopupSchematicListContainer",
+              children: (0, IZ.jsx)(CZ, {
+                loading: !1,
+                schematics: fZ,
+                onSchematicPicked: ZZ => {
+                  KZ(ZZ)
+                },
+                disableAutoExport: !1
+              })
+            })]
+          })]
+        }), null !== yZ && (0, IZ.jsx)(rZ.e, {
+          schematic: yZ,
+          inSourceWorld: yZ.schematicId === QZ,
+          onSchematicUpdate: ZZ => {
+            KZ(ZZ)
+          },
+          onClose: () => {
+            KZ(null), sZ()
+          }
+        })]
+      })
+    }
+
+    function vZ(ZZ) {
+      let {
+        ownedSchematics: fZ,
+        currentWorldSchematicId: QZ,
+        onClose: aZ
+      } = ZZ;
+      sZ.NotificationProvider.showCustomPopup({
+        body: ZZ => (0, IZ.jsx)(KZ, {
+          ownedSchematics: fZ,
+          currentWorldSchematicId: QZ,
+          onClose: ZZ
+        }),
+        middleScreenPopupClassName: "SchematicPopup",
+        onClose: aZ,
+        unlockPointerKey: "schematicListPopup"
+      })
+    }
+  },
+  39594: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => AZ,
+      d: () => cZ,
+      f: () => bZ,
+      g: () => vZ
+    });
+    var aZ = QZ(1360),
+      sZ = QZ.n(aZ),
+      GZ = QZ(74),
+      pZ = QZ(92),
+      yZ = QZ(1801),
+      rZ = QZ(1909),
+      NZ = QZ(1794),
+      gZ = QZ(1590),
+      IZ = QZ(1509),
+      CZ = QZ(39598),
+      KZ = QZ(1395);
+
+    function vZ(ZZ) {
+      const [fZ, QZ] = (0, GZ.useState)((() => (0, CZ.p)(ZZ)));
+      return (0, GZ.useEffect)((() => (QZ((0, CZ.p)(ZZ)), (0, CZ.O)((() => {
+        QZ((0, CZ.p)(ZZ))
+      })))), [ZZ]), fZ
+    }
+
+    function uZ(ZZ, fZ) {
+      "function" === typeof ZZ ? ZZ(fZ) : ZZ && (ZZ.current = fZ)
+    }
+
+    function qZ(ZZ) {
+      let {
+        tutorial: fZ,
+        step: QZ,
+        enabled: aZ = !0
+      } = ZZ;
+      const sZ = vZ(fZ);
+      return aZ && sZ === QZ
+    }
+
+    function zZ(ZZ, fZ) {
+      const QZ = (0, CZ.s)(ZZ),
+        aZ = QZ.indexOf(fZ);
+      return !QZ.slice(aZ + 1).some((fZ => (0, CZ.C)(ZZ, fZ)))
+    }
+
+    function hZ(ZZ, fZ, QZ, aZ) {
+      let {
+        tutorial: sZ,
+        step: GZ,
+        waitForClick: pZ = !1,
+        onPrevious: yZ
+      } = ZZ;
+      const rZ = fZ && (0, CZ.z)(sZ, GZ),
+        NZ = fZ && !zZ(sZ, GZ),
+        IZ = pZ ? aZ : QZ;
+      let KZ = null;
+      rZ ? KZ = () => {
+        null === yZ || void 0 === yZ || yZ(), (0, CZ.v)(sZ, GZ)
+      } : NZ && (KZ = () => {
+        (0, CZ.o)(sZ)
+      }), (0, gZ.p)("popup", null !== IZ && void 0 !== IZ ? IZ : QZ, KZ, fZ && null !== IZ, null, rZ ? void 0 : "controller:menusSkipTutorial")
+    }
+
+    function oZ(ZZ) {
+      let {
+        tutorial: fZ,
+        step: QZ,
+        text: aZ,
+        waitForClick: sZ = !1,
+        onPrevious: GZ
+      } = ZZ;
+      const {
+        t: pZ
+      } = (0, IZ.J)(), yZ = zZ(fZ, QZ);
+      return (0, KZ.jsxs)(KZ.Fragment, {
+        children: [(0, KZ.jsx)("div", {
+          className: "TutorialStepText",
+          children: aZ
+        }), (0, KZ.jsxs)("div", {
+          className: "TutorialStepButtons",
+          children: [(0, CZ.z)(fZ, QZ) && (0, KZ.jsx)(rZ.g, {
+            className: "TutorialStepButton",
+            onClick: () => {
+              null === GZ || void 0 === GZ || GZ(), (0, CZ.v)(fZ, QZ)
+            },
+            children: pZ("tutorial:back")
+          }), !sZ && (0, KZ.jsx)(rZ.d, {
+            className: "TutorialStepButton",
+            onClick: () => {
+              (0, CZ.g)(QZ)
+            },
+            padDefaultFocus: !0,
+            children: pZ(yZ ? "tutorial:done" : "tutorial:next")
+          }), !yZ && (0, KZ.jsx)(rZ.g, {
+            className: "TutorialStepButton",
+            onClick: () => {
+              (0, CZ.o)(fZ)
+            },
+            children: pZ("tutorial:skip")
+          })]
+        })]
+      })
+    }
+    const nZ = 6;
+
+    function JZ(ZZ) {
+      let {
+        rect: fZ,
+        margin: QZ
+      } = ZZ;
+      const aZ = Math.max(0, fZ.top - QZ),
+        sZ = fZ.bottom + QZ,
+        GZ = Math.max(0, fZ.left - QZ),
+        pZ = fZ.right + QZ;
+      return (0, KZ.jsxs)(KZ.Fragment, {
+        children: [(0, KZ.jsx)("div", {
+          className: "TutorialSpotlightBackdrop",
+          style: {
+            top: 0,
+            left: 0,
+            right: 0,
+            height: aZ
+          }
+        }), (0, KZ.jsx)("div", {
+          className: "TutorialSpotlightBackdrop",
+          style: {
+            top: sZ,
+            left: 0,
+            right: 0,
+            bottom: 0
+          }
+        }), (0, KZ.jsx)("div", {
+          className: "TutorialSpotlightBackdrop",
+          style: {
+            top: aZ,
+            left: 0,
+            width: GZ,
+            height: sZ - aZ
+          }
+        }), (0, KZ.jsx)("div", {
+          className: "TutorialSpotlightBackdrop",
+          style: {
+            top: aZ,
+            left: pZ,
+            right: 0,
+            height: sZ - aZ
+          }
+        })]
+      })
+    }
+
+    function cZ(ZZ) {
+      let {
+        target: fZ,
+        placement: QZ,
+        boxRef: aZ,
+        className: rZ,
+        spotlight: gZ = !0,
+        spotlightMargin: IZ = nZ,
+        children: CZ
+      } = ZZ;
+      const {
+        getArrowProps: vZ,
+        getTooltipProps: uZ,
+        setTooltipRef: qZ,
+        setTriggerRef: zZ,
+        update: hZ
+      } = (0, yZ.b)({
+        placement: QZ,
+        trigger: null,
+        visible: !0,
+        interactive: !0,
+        closeOnOutsideClick: !1,
+        offset: [0, IZ]
+      });
+      (0, GZ.useLayoutEffect)((() => {
+        zZ(fZ)
+      }), [fZ, zZ]);
+      const oZ = function(ZZ, fZ) {
+        const [QZ, aZ] = (0, GZ.useState)(null);
+        return (0, GZ.useEffect)((() => {
+          if (!fZ || !ZZ) return void aZ(null);
+          let QZ = 0,
+            sZ = null;
+          const GZ = () => {
+            const fZ = ZZ.getBoundingClientRect();
+            sZ && fZ.left === sZ.left && fZ.top === sZ.top && fZ.width === sZ.width && fZ.height === sZ.height || (sZ = fZ, aZ(fZ)), QZ = requestAnimationFrame(GZ)
+          };
+          return GZ(), () => {
+            cancelAnimationFrame(QZ)
+          }
+        }), [ZZ, fZ]), QZ
+      }(fZ, gZ);
+      (0, GZ.useEffect)((() => {
+        null === hZ || void 0 === hZ || hZ()
+      }), [oZ, hZ]), (0, GZ.useEffect)((() => {
+        if (gZ || !fZ || !hZ) return;
+        const ZZ = new ResizeObserver((() => {
+          hZ()
+        }));
+        return ZZ.observe(fZ), fZ.parentElement && ZZ.observe(fZ.parentElement), () => {
+          ZZ.disconnect()
+        }
+      }), [fZ, gZ, hZ]), (0, GZ.useEffect)((() => {
+        gZ && (null === fZ || void 0 === fZ || fZ.scrollIntoView({
+          block: "nearest",
+          inline: "nearest"
+        }))
+      }), [fZ, gZ]);
+      const cZ = (0, GZ.useCallback)((ZZ => {
+        qZ(ZZ), aZ && (aZ.current = ZZ)
+      }), [qZ, aZ]);
+      return (0, pZ.createPortal)((0, KZ.jsxs)(KZ.Fragment, {
+        children: [oZ && (0, KZ.jsx)(JZ, {
+          rect: oZ,
+          margin: IZ
+        }), (0, KZ.jsxs)("div", {
+          ref: cZ,
+          ...uZ({
+            className: sZ()("tooltip-container SmallTextLight TutorialStep", rZ)
+          }),
+          children: [CZ, (0, KZ.jsx)("div", {
+            ...vZ({
+              className: "tooltip-arrow"
+            })
+          })]
+        })]
+      }), (0, NZ.n)())
+    }
+    const bZ = (0, GZ.forwardRef)((function(ZZ, fZ) {
+      let {
+        placement: QZ = "right",
+        children: aZ,
+        ...sZ
+      } = ZZ;
+      const pZ = qZ(sZ),
+        yZ = (0, GZ.useRef)(null),
+        rZ = (0, GZ.useRef)(null);
+      hZ(sZ, pZ, yZ, rZ);
+      const [NZ, gZ] = (0, GZ.useState)(null), IZ = aZ.ref, CZ = (0, GZ.useCallback)((ZZ => {
+        rZ.current = ZZ, gZ(ZZ), uZ(fZ, ZZ), uZ(IZ, ZZ)
+      }), [fZ, IZ]);
+      return (0, KZ.jsxs)(KZ.Fragment, {
+        children: [(0, GZ.cloneElement)(aZ, {
+          ref: CZ
+        }), pZ && (0, KZ.jsx)(cZ, {
+          target: NZ,
+          placement: QZ,
+          boxRef: yZ,
+          children: (0, KZ.jsx)(oZ, {
+            ...sZ
+          })
+        })]
+      })
+    }));
+
+    function AZ(ZZ) {
+      const fZ = qZ(ZZ),
+        QZ = (0, GZ.useRef)(null);
+      return hZ(ZZ, fZ, QZ, null), fZ ? (0, pZ.createPortal)((0, KZ.jsx)("div", {
+        className: "TutorialCentreBackdrop",
+        children: (0, KZ.jsx)("div", {
+          ref: QZ,
+          className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
+          children: (0, KZ.jsx)(oZ, {
+            ...ZZ
+          })
+        })
+      }), (0, NZ.n)()) : null
+    }
+  },
+  43049: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      e: () => pZ
+    });
+    var aZ = QZ(2680),
+      sZ = QZ(2671),
+      GZ = QZ(2637);
+
+    function pZ() {
+      var ZZ, fZ;
+      const QZ = null === (ZZ = sZ.c.get("shopInfo")) || void 0 === ZZ || null === (fZ = ZZ[aZ.l]) || void 0 === fZ ? void 0 : fZ.items[aZ.m];
+      !QZ || QZ.hidden ? GZ.gameBridge.send("sendChatMessage", {
+        hg: "//export",
+        channelName: null
+      }) : GZ.gameBridge.send("buyShopItem", {
+        categoryKey: aZ.l,
+        itemKey: aZ.m,
+        userInput: ""
+      })
+    }
+  },
+  39598: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      C: () => WZ,
+      D: () => iZ,
+      G: () => HZ,
+      J: () => PZ,
+      L: () => tZ,
+      O: () => UZ,
+      c: () => rZ,
+      g: () => eZ,
+      k: () => yZ,
+      o: () => EZ,
+      p: () => SZ,
+      s: () => cZ,
+      v: () => dZ,
+      z: () => XZ
+    });
+    var aZ = QZ(34);
+    const sZ = {
+        codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
+        worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
+      },
+      GZ = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      pZ = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      yZ = GZ.filter((ZZ => "docsButton" !== ZZ)),
+      rZ = pZ.filter((ZZ => "aiHelperButton" !== ZZ)),
+      NZ = "codeEditorTutorials",
+      gZ = {
+        codeBlockIntro: "codeBlockIntroShown",
+        worldCodeIntro: "worldCodeIntroShown"
+      },
+      IZ = {
+        welcome: "welcomeComplete",
+        docsOverview: "docsOverviewComplete",
+        aiHelperOverview: "aiHelperOverviewComplete"
+      };
+    let CZ = null,
+      KZ = null;
+    const vZ = new Set,
+      uZ = new Set;
+    let qZ = null;
+    const zZ = new Set,
+      hZ = new Set;
+
+    function oZ() {
+      hZ.forEach((ZZ => {
+        ZZ()
+      }))
+    }
+
+    function nZ() {
+      if (!CZ) {
+        const ZZ = aZ.j.getItem(NZ);
+        CZ = {
+          codeBlockIntroShown: !1,
+          worldCodeIntroShown: !1,
+          welcomeComplete: !1,
+          docsOverviewComplete: !1,
+          aiHelperOverviewComplete: !1,
+          ..."object" === typeof ZZ && null !== ZZ ? ZZ : {}
+        }
+      }
+      return CZ
+    }
+
+    function JZ(ZZ) {
+      const fZ = nZ();
+      fZ[ZZ] || (CZ = {
+        ...fZ,
+        [ZZ]: !0
+      }, aZ.j.setItem(NZ, CZ))
+    }
+
+    function cZ(ZZ) {
+      return "docsOverview" === ZZ ? GZ : "aiHelperOverview" === ZZ ? pZ : KZ ? sZ[KZ] : []
+    }
+
+    function bZ(ZZ) {
+      return ("worldCodeButton" !== ZZ || !nZ().worldCodeIntroShown) && !zZ.has(ZZ)
+    }
+
+    function AZ(ZZ) {
+      var fZ;
+      return (null === (fZ = qZ) || void 0 === fZ ? void 0 : fZ.name) === ZZ ? qZ.stepsDone : vZ
+    }
+
+    function WZ(ZZ, fZ) {
+      if (! function(ZZ) {
+          return qZ ? qZ.name === ZZ : "welcome" === ZZ
+        }(ZZ) || !bZ(fZ) || AZ(ZZ).has(fZ)) return !1;
+      if (qZ) return !0;
+      const QZ = gZ[fZ];
+      return QZ ? !nZ()[QZ] || uZ.has(fZ) : !nZ()[IZ[ZZ]]
+    }
+
+    function SZ(ZZ) {
+      var fZ;
+      return null !== (fZ = cZ(ZZ).find((fZ => WZ(ZZ, fZ)))) && void 0 !== fZ ? fZ : null
+    }
+
+    function LZ(ZZ) {
+      var fZ;
+      JZ(IZ[ZZ]), (null === (fZ = qZ) || void 0 === fZ ? void 0 : fZ.name) === ZZ && (qZ = null)
+    }
+
+    function eZ(ZZ) {
+      const fZ = (qZ ? [qZ.name] : ["welcome", "docsOverview"]).find((fZ => SZ(fZ) === ZZ));
+      if (!fZ) return;
+      AZ(fZ).add(ZZ);
+      const QZ = gZ[ZZ];
+      QZ && (JZ(QZ), qZ || uZ.add(ZZ)), null === SZ(fZ) && LZ(fZ), oZ()
+    }
+
+    function MZ(ZZ, fZ) {
+      const QZ = cZ(ZZ),
+        aZ = AZ(ZZ);
+      for (let sZ = QZ.indexOf(fZ) - 1; sZ >= 0; sZ--)
+        if (aZ.has(QZ[sZ]) && bZ(QZ[sZ])) return QZ[sZ];
+      return null
+    }
+
+    function XZ(ZZ, fZ) {
+      return null !== MZ(ZZ, fZ)
+    }
+
+    function dZ(ZZ, fZ) {
+      const QZ = MZ(ZZ, fZ);
+      QZ && (AZ(ZZ).delete(QZ), oZ())
+    }
+
+    function EZ(ZZ) {
+      LZ(ZZ), "welcome" === ZZ && cZ("welcome").forEach((ZZ => {
+        const fZ = gZ[ZZ];
+        fZ && JZ(fZ)
+      })), oZ()
+    }
+
+    function tZ(ZZ) {
+      qZ = {
+        name: ZZ,
+        stepsDone: new Set
+      }, oZ()
+    }
+
+    function iZ() {
+      (qZ || 0 !== vZ.size || 0 !== uZ.size) && (qZ = null, vZ.clear(), uZ.clear(), oZ())
+    }
+
+    function HZ(ZZ, fZ) {
+      const QZ = fZ ? ZZ : KZ === ZZ ? null : KZ;
+      QZ !== KZ && (KZ = QZ, oZ())
+    }
+
+    function PZ(ZZ, fZ) {
+      zZ.has(ZZ) === fZ && (fZ ? zZ.delete(ZZ) : zZ.add(ZZ), oZ())
+    }
+
+    function UZ(ZZ) {
+      return hZ.add(ZZ), () => {
+        hZ.delete(ZZ)
+      }
+    }
+  },
+  42202: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      A: () => gZ,
+      E: () => IZ,
+      G: () => oZ,
+      J: () => zZ,
+      L: () => hZ,
+      P: () => JZ,
+      b: () => sZ,
+      f: () => vZ,
+      j: () => pZ,
+      m: () => uZ,
+      q: () => nZ,
+      r: () => CZ,
+      t: () => cZ,
+      w: () => GZ
+    });
+    var aZ = QZ(2586);
+    const sZ = [{
+      numLines: 7,
+      charsPerLine: 16,
+      uiFontSize: 3.3,
+      ingameFontSize: 25
+    }, {
+      numLines: 5,
+      charsPerLine: 11,
+      uiFontSize: 4.6,
+      ingameFontSize: 36
+    }, {
+      numLines: 3,
+      charsPerLine: 7,
+      uiFontSize: 7.5,
+      ingameFontSize: 58
+    }];
+
+    function GZ(ZZ) {
+      return (0, aZ.o)(ZZ.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    }
+
+    function pZ(ZZ, fZ) {
+      const {
+        numLines: QZ,
+        charsPerLine: aZ
+      } = sZ[fZ];
+      return bZ(ZZ, QZ, aZ, !1)
+    }
+    const yZ = 7 / 8,
+      rZ = .25,
+      NZ = 8;
+
+    function gZ(ZZ, fZ) {
+      return {
+        width: Math.min(ZZ, NZ) - 2 * rZ,
+        height: Math.min(fZ, NZ) - 2 * rZ
+      }
+    }
+
+    function IZ(ZZ, fZ, QZ) {
+      const aZ = gZ(ZZ, fZ),
+        {
+          numLines: GZ,
+          charsPerLine: pZ
+        } = sZ[QZ];
+      return {
+        numLines: Math.max(1, Math.floor(GZ / yZ * aZ.height)),
+        charsPerLine: Math.max(1, Math.floor(pZ * aZ.width))
+      }
+    }
+
+    function CZ(ZZ, fZ, QZ, aZ) {
+      const {
+        numLines: sZ,
+        charsPerLine: GZ
+      } = IZ(QZ, aZ, fZ);
+      return bZ(ZZ, sZ, GZ, !1)
+    }
+    const KZ = Math.max(...sZ.map(((ZZ, fZ) => {
+        const {
+          numLines: QZ,
+          charsPerLine: aZ
+        } = IZ(NZ, NZ, fZ);
+        return QZ * (3 * aZ + 1)
+      }))),
+      vZ = (Math.max(17e3, KZ + 1e3), 32e3);
+
+    function uZ(ZZ) {
+      return ZZ.slice(0, vZ)
+    }
+    const qZ = 512e3,
+      zZ = 64,
+      hZ = qZ;
+
+    function oZ(ZZ) {
+      const fZ = Math.max(0, hZ - ZZ);
+      return Math.min(qZ, fZ)
+    }
+
+    function nZ(ZZ, fZ) {
+      return ZZ.slice(0, oZ(fZ))
+    }
+    const JZ = {
+      book: {
+        numLines: 13,
+        charsPerLine: 19,
+        uiFontSize: 1.95
+      },
+      sg: {
+        numLines: 1,
+        charsPerLine: 19,
+        uiFontSize: 1.95
+      },
+      nameTag: {
+        numLines: 1,
+        charsPerLine: 13,
+        uiFontSize: 4.6
+      }
+    };
+
+    function cZ(ZZ, fZ) {
+      const {
+        numLines: QZ,
+        charsPerLine: aZ
+      } = JZ[fZ];
+      return bZ(ZZ, QZ, aZ, !1)
+    }
+
+    function bZ(ZZ, fZ, QZ, aZ, sZ) {
+      (sZ || aZ) && (ZZ = ZZ.slice(0, null !== sZ && void 0 !== sZ ? sZ : fZ * QZ));
+      const GZ = ZZ.split("\n");
+      if (GZ.length > fZ && GZ.splice(fZ, GZ.length - fZ), !aZ)
+        for (let pZ = 0; pZ < GZ.length; pZ++) {
+          const ZZ = GZ[pZ];
+          ZZ.length > QZ && (GZ[pZ] = ZZ.substring(0, QZ), GZ.length < fZ && GZ.splice(pZ + 1, 0, ZZ.substring(QZ)))
+        }
+      return GZ.join("\n")
+    }
+  },
+  43118: (ZZ, fZ, QZ) => {
+    function aZ(ZZ, fZ) {
+      return null === ZZ || null === fZ ? ZZ === fZ : ZZ[0] === fZ[0] && ZZ[1] === fZ[1] && ZZ[2] === fZ[2]
+    }
+
+    function sZ(ZZ) {
+      return [ZZ[0] + .5, ZZ[1] + .5, ZZ[2] + .5]
+    }
+    QZ.d(fZ, {
+      c: () => sZ,
+      g: () => aZ
+    })
+  },
+  43052: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      b: () => rZ,
+      e: () => yZ
+    });
+    const aZ = {
+        files: {
+          "debugLog.ts": "export function debugLog(message: string): void {\n\tconsole.log(`[debug] ${message}`)\n}\n",
+          "index.ts": 'import type { PlayerId } from "@bloxd"\nimport { debugLog } from "./debugLog"\n\nonPlayerJoin = (player: PlayerId) => {\n\tapi.log(`Player ${player} joined - Love from Debug Plugin!`)\n}\n\nexport { debugLog }\n'
+        },
+        dependencies: [],
+        bundledSource: 'var __defProp = Object.defineProperty;\nvar __getOwnPropDesc = Object.getOwnPropertyDescriptor;\nvar __getOwnPropNames = Object.getOwnPropertyNames;\nvar __hasOwnProp = Object.prototype.hasOwnProperty;\nvar __export = (target, all) => {\n  for (var name in all)\n    __defProp(target, name, { get: all[name], enumerable: true });\n};\nvar __copyProps = (to, from, except, desc) => {\n  if (from && typeof from === "object" || typeof from === "function") {\n    for (let key of __getOwnPropNames(from))\n      if (!__hasOwnProp.call(to, key) && key !== except)\n        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });\n  }\n  return to;\n};\nvar __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);\n\n// world-code-plugin:index.ts\nvar index_exports = {};\n__export(index_exports, {\n  debugLog: () => debugLog\n});\nmodule.exports = __toCommonJS(index_exports);\n\n// world-code-plugin:debugLog.ts\nfunction debugLog(message) {\n  console.log(`[debug] ${message}`);\n}\n\n// world-code-plugin:index.ts\nonPlayerJoin = (player) => {\n  api.log(`Player ${player} joined - Love from Debug Plugin!`);\n};\n',
+        types: "declare function debugLog(message: string): void;\n\nexport { debugLog };\n"
+      },
+      sZ = {
+        files: {
+          "index.ts": 'import type { CustomTextStyling, DialogueText, PlayerId, SpeechVoice } from "@bloxd"\nimport { clearTimeout, setTimeout, TimeoutId } from "@plugins/helpers"\n\n/** Long enough to read most lines once they have appeared. */\nconst DEFAULT_DURATION_MS = 6000\n\nexport type DialogueOpts = {\n\t/** Shown above the line, such as a name. */\n\tspeakerName?: string | CustomTextStyling\n\t/** A preset such as "regular" or "gruff", or every synth parameter. Omit for a silent line. */\n\tvoice?: SpeechVoice\n\t/** How long the line stays up, counted from when it starts to appear. Defaults to 6 seconds. */\n\tdurationMs?: number\n}\n\nconst hideTimeouts: Record<PlayerId, TimeoutId> = {}\n\n/**\n * Shows a player a line of dialogue below the crosshair for a while. A new line replaces the one already up.\n * @param playerId - The player to show the line to\n * @param text - The line. `[[Item Name]]` shows the item\'s icon inline\n * @param opts - The speaker\'s name, the voice that reads it out, and how long it stays up\n */\nexport function sayDialogue(playerId: PlayerId, text: DialogueText, opts: DialogueOpts = {}) {\n\tif (hideTimeouts[playerId] !== undefined) {\n\t\tclearTimeout(hideTimeouts[playerId])\n\t\t// Cleared first, so a line said again replays rather than matching the value already set\n\t\tapi.setClientOption(playerId, "dialogue", null)\n\t}\n\tapi.setClientOption(playerId, "dialogue", { line: text, speakerName: opts.speakerName, voice: opts.voice })\n\thideTimeouts[playerId] = setTimeout(\n\t\t() => {\n\t\t\tclearDialogue(playerId)\n\t\t},\n\t\topts.durationMs ?? DEFAULT_DURATION_MS,\n\t\tplayerId,\n\t)\n}\n\n/**\n * Hides the line of dialogue a player is shown.\n * @param playerId - The player shown the line\n */\nexport function clearDialogue(playerId: PlayerId) {\n\tif (hideTimeouts[playerId] === undefined) {\n\t\treturn\n\t}\n\tclearTimeout(hideTimeouts[playerId])\n\tdelete hideTimeouts[playerId]\n\tapi.setClientOption(playerId, "dialogue", null)\n}\n\nonPlayerLeave = (playerId: PlayerId) => {\n\tdelete hideTimeouts[playerId]\n}\n'
+        },
+        dependencies: ["helpers"],
+        bundledSource: 'var __defProp = Object.defineProperty;\nvar __getOwnPropDesc = Object.getOwnPropertyDescriptor;\nvar __getOwnPropNames = Object.getOwnPropertyNames;\nvar __hasOwnProp = Object.prototype.hasOwnProperty;\nvar __export = (target, all) => {\n  for (var name in all)\n    __defProp(target, name, { get: all[name], enumerable: true });\n};\nvar __copyProps = (to, from, except, desc) => {\n  if (from && typeof from === "object" || typeof from === "function") {\n    for (let key of __getOwnPropNames(from))\n      if (!__hasOwnProp.call(to, key) && key !== except)\n        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });\n  }\n  return to;\n};\nvar __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);\n\n// world-code-plugin:index.ts\nvar index_exports = {};\n__export(index_exports, {\n  clearDialogue: () => clearDialogue,\n  sayDialogue: () => sayDialogue\n});\nmodule.exports = __toCommonJS(index_exports);\nvar import_helpers = require("@plugins/helpers");\nvar DEFAULT_DURATION_MS = 6e3;\nvar hideTimeouts = {};\nfunction sayDialogue(playerId, text, opts = {}) {\n  if (hideTimeouts[playerId] !== void 0) {\n    (0, import_helpers.clearTimeout)(hideTimeouts[playerId]);\n    api.setClientOption(playerId, "dialogue", null);\n  }\n  api.setClientOption(playerId, "dialogue", { line: text, speakerName: opts.speakerName, voice: opts.voice });\n  hideTimeouts[playerId] = (0, import_helpers.setTimeout)(\n    () => {\n      clearDialogue(playerId);\n    },\n    opts.durationMs ?? DEFAULT_DURATION_MS,\n    playerId\n  );\n}\nfunction clearDialogue(playerId) {\n  if (hideTimeouts[playerId] === void 0) {\n    return;\n  }\n  (0, import_helpers.clearTimeout)(hideTimeouts[playerId]);\n  delete hideTimeouts[playerId];\n  api.setClientOption(playerId, "dialogue", null);\n}\nonPlayerLeave = (playerId) => {\n  delete hideTimeouts[playerId];\n};\n',
+        types: "import { CustomTextStyling, SpeechVoice, PlayerId, DialogueText } from '@bloxd';\n\ntype DialogueOpts = {\n    /** Shown above the line, such as a name. */\n    speakerName?: string | CustomTextStyling;\n    /** A preset such as \"regular\" or \"gruff\", or every synth parameter. Omit for a silent line. */\n    voice?: SpeechVoice;\n    /** How long the line stays up, counted from when it starts to appear. Defaults to 6 seconds. */\n    durationMs?: number;\n};\n/**\n * Shows a player a line of dialogue below the crosshair for a while. A new line replaces the one already up.\n * @param playerId - The player to show the line to\n * @param text - The line. `[[Item Name]]` shows the item's icon inline\n * @param opts - The speaker's name, the voice that reads it out, and how long it stays up\n */\ndeclare function sayDialogue(playerId: PlayerId, text: DialogueText, opts?: DialogueOpts): void;\n/**\n * Hides the line of dialogue a player is shown.\n * @param playerId - The player shown the line\n */\ndeclare function clearDialogue(playerId: PlayerId): void;\n\nexport { clearDialogue, sayDialogue };\nexport type { DialogueOpts };\n"
+      },
+      GZ = {
+        files: {
+          "chunk.ts": 'import { setTimeout } from "./timers"\n\n/**\n * Forces a chunk to be loaded.\n * @param x - The x coordinate of the chunk\n * @param y - The y coordinate of the chunk\n * @param z - The z coordinate of the chunk\n * @param onLoaded - The function to call when the chunk is loaded\n */\nexport function forceLoadChunk(x: number, y: number, z: number, onLoaded: () => void) {\n\tconst block = api.getBlock(x, y, z)\n\tif (block !== "Unloaded") {\n\t\tonLoaded()\n\t\treturn\n\t}\n\n\tsetTimeout(() => {\n\t\tforceLoadChunk(x, y, z, onLoaded)\n\t}, 100)\n}\n',
+          "index.ts": 'import { handleTimers } from "./timers"\n\ntick = () => {\n\thandleTimers()\n}\n\nexport { setTimeout, setInterval, clearTimeout, clearInterval } from "./timers"\nexport type { TimeoutId, IntervalId } from "./timers"\nexport { forceLoadChunk } from "./chunk"\nexport { randomInt, shuffleArray, getRandomItem } from "./random"\n',
+          "random.ts": "/**\n * Generates a random integer between min and max, inclusive.\n * @param min - The minimum value.\n * @param max - The maximum value.\n * @param includeMax - Whether to include the max value in the range. Defaults to false.\n * @returns A random integer between min and max, inclusive.\n */\nexport function randomInt(min: number, max: number, includeMax: boolean = false): number {\n\treturn Math.floor(Math.random() * (max - min + (includeMax ? 1 : 0))) + min\n}\n\n/**\n * Shuffles an array in place.\n * @param array - The array to shuffle.\n * @returns The shuffled array.\n */\nexport function shuffleArray<T>(array: T[]): T[] {\n\tfor (let i = 0; i < array.length; i++) {\n\t\tconst j = randomInt(i, array.length)\n\t\t;[array[i], array[j]] = [array[j], array[i]]\n\t}\n\treturn array\n}\n\n/**\n * Gets a random item from an array.\n * @param array - The array to get a random item from.\n * @returns A random item from the array.\n */\nexport function getRandomItem<T extends readonly any[]>(array: T): T[number]\nexport function getRandomItem<T>(array: readonly T[] | T[]): T | undefined {\n\treturn array[randomInt(0, array.length)]\n}\n",
+          "timers.ts": 'import { PlayerId } from "@bloxd"\n\ndeclare const __brand: unique symbol\ntype Branded<T, B> = T & { [__brand]: B }\nexport type TimeoutId = Branded<number, "TimeoutId">\nexport type IntervalId = Branded<number, "IntervalId">\n\nlet nextTimeoutId: number = 1\nlet nextIntervalId: number = 1\ntype Callback = {\n\tcallback: () => void\n\tcallAt: number\n\tinterval?: number\n\tplayerId?: PlayerId\n}\nconst timeouts: Record<TimeoutId, Callback> = {}\nconst intervals: Record<IntervalId, Callback> = {}\n\n/**\n * Registers a function to be called after a delay.\n * @param callback - The callback to call when the timeout expires\n * @param delay - The delay in milliseconds before the callback is called\n * @param playerId - Optional playerId to tie the timeout to. If the player leaves, this timeout will be cleared\n * @returns The timeout id\n */\nexport function setTimeout(callback: () => void, delay: number, playerId?: PlayerId): TimeoutId {\n\tconst id = nextTimeoutId++\n\ttimeouts[id] = { callback, callAt: api.now() + delay, playerId }\n\treturn id as TimeoutId\n}\n\n/**\n * Registers a function to be called repeatedly every interval.\n * @param callback - The callback to call when the interval expires\n * @param interval - The interval in milliseconds before the callback is called\n * @param playerId - Optional playerId to tie the interval to. If the player leaves, this interval will be stopped\n * @returns The interval id\n */\nexport function setInterval(callback: () => void, interval: number, playerId?: PlayerId): IntervalId {\n\tconst id = nextIntervalId++\n\tintervals[id] = { callback, callAt: api.now() + interval, interval, playerId }\n\treturn id as IntervalId\n}\n\n/**\n * Clears a timeout.\n * @param id - The id of the timeout to clear\n */\nexport function clearTimeout(id: TimeoutId) {\n\tdelete timeouts[id]\n}\n\n/**\n * Clears an interval.\n * @param id - The id of the interval to clear\n */\nexport function clearInterval(id: IntervalId) {\n\tdelete intervals[id]\n}\n\nexport function handleTimers() {\n\tconst now = api.now()\n\tfor (const timeoutId in timeouts) {\n\t\tconst callback = timeouts[timeoutId]\n\t\tif (callback.callAt <= now) {\n\t\t\tif (!callback.playerId || api.checkValid(callback.playerId)) {\n\t\t\t\ttry {\n\t\t\t\t\tcallback.callback()\n\t\t\t\t} catch (e) {\n\t\t\t\t\tapi.log(`Error in timeout callback ${timeoutId}: ${e}`)\n\t\t\t\t}\n\t\t\t}\n\t\t\tdelete timeouts[timeoutId]\n\t\t}\n\t}\n\tfor (const intervalId in intervals) {\n\t\tconst callback = intervals[intervalId]\n\t\tif (callback.callAt <= now) {\n\t\t\tif (callback.playerId && !api.checkValid(callback.playerId)) {\n\t\t\t\tdelete intervals[intervalId]\n\t\t\t\tcontinue\n\t\t\t}\n\n\t\t\ttry {\n\t\t\t\tcallback.callback()\n\t\t\t} catch (e) {\n\t\t\t\tapi.log(`Error in interval callback ${intervalId}: ${e}`)\n\t\t\t}\n\t\t\tcallback.callAt += callback.interval\n\t\t}\n\t}\n}\n'
+        },
+        dependencies: [],
+        bundledSource: 'var __defProp = Object.defineProperty;\nvar __getOwnPropDesc = Object.getOwnPropertyDescriptor;\nvar __getOwnPropNames = Object.getOwnPropertyNames;\nvar __hasOwnProp = Object.prototype.hasOwnProperty;\nvar __export = (target, all) => {\n  for (var name in all)\n    __defProp(target, name, { get: all[name], enumerable: true });\n};\nvar __copyProps = (to, from, except, desc) => {\n  if (from && typeof from === "object" || typeof from === "function") {\n    for (let key of __getOwnPropNames(from))\n      if (!__hasOwnProp.call(to, key) && key !== except)\n        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });\n  }\n  return to;\n};\nvar __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);\n\n// world-code-plugin:index.ts\nvar index_exports = {};\n__export(index_exports, {\n  clearInterval: () => clearInterval,\n  clearTimeout: () => clearTimeout,\n  forceLoadChunk: () => forceLoadChunk,\n  getRandomItem: () => getRandomItem,\n  randomInt: () => randomInt,\n  setInterval: () => setInterval,\n  setTimeout: () => setTimeout,\n  shuffleArray: () => shuffleArray\n});\nmodule.exports = __toCommonJS(index_exports);\n\n// world-code-plugin:timers.ts\nvar nextTimeoutId = 1;\nvar nextIntervalId = 1;\nvar timeouts = {};\nvar intervals = {};\nfunction setTimeout(callback, delay, playerId) {\n  const id = nextTimeoutId++;\n  timeouts[id] = { callback, callAt: api.now() + delay, playerId };\n  return id;\n}\nfunction setInterval(callback, interval, playerId) {\n  const id = nextIntervalId++;\n  intervals[id] = { callback, callAt: api.now() + interval, interval, playerId };\n  return id;\n}\nfunction clearTimeout(id) {\n  delete timeouts[id];\n}\nfunction clearInterval(id) {\n  delete intervals[id];\n}\nfunction handleTimers() {\n  const now = api.now();\n  for (const timeoutId in timeouts) {\n    const callback = timeouts[timeoutId];\n    if (callback.callAt <= now) {\n      if (!callback.playerId || api.checkValid(callback.playerId)) {\n        try {\n          callback.callback();\n        } catch (e) {\n          api.log(`Error in timeout callback ${timeoutId}: ${e}`);\n        }\n      }\n      delete timeouts[timeoutId];\n    }\n  }\n  for (const intervalId in intervals) {\n    const callback = intervals[intervalId];\n    if (callback.callAt <= now) {\n      if (callback.playerId && !api.checkValid(callback.playerId)) {\n        delete intervals[intervalId];\n        continue;\n      }\n      try {\n        callback.callback();\n      } catch (e) {\n        api.log(`Error in interval callback ${intervalId}: ${e}`);\n      }\n      callback.callAt += callback.interval;\n    }\n  }\n}\n\n// world-code-plugin:chunk.ts\nfunction forceLoadChunk(x, y, z, onLoaded) {\n  const block = api.getBlock(x, y, z);\n  if (block !== "Unloaded") {\n    onLoaded();\n    return;\n  }\n  setTimeout(() => {\n    forceLoadChunk(x, y, z, onLoaded);\n  }, 100);\n}\n\n// world-code-plugin:random.ts\nfunction randomInt(min, max, includeMax = false) {\n  return Math.floor(Math.random() * (max - min + (includeMax ? 1 : 0))) + min;\n}\nfunction shuffleArray(array) {\n  for (let i = 0; i < array.length; i++) {\n    const j = randomInt(i, array.length);\n    [array[i], array[j]] = [array[j], array[i]];\n  }\n  return array;\n}\nfunction getRandomItem(array) {\n  return array[randomInt(0, array.length)];\n}\n\n// world-code-plugin:index.ts\ntick = () => {\n  handleTimers();\n};\n',
+        types: 'import { PlayerId } from \'@bloxd\';\n\ndeclare const __brand: unique symbol;\ntype Branded<T, B> = T & {\n    [__brand]: B;\n};\ntype TimeoutId = Branded<number, "TimeoutId">;\ntype IntervalId = Branded<number, "IntervalId">;\n/**\n * Registers a function to be called after a delay.\n * @param callback - The callback to call when the timeout expires\n * @param delay - The delay in milliseconds before the callback is called\n * @param playerId - Optional playerId to tie the timeout to. If the player leaves, this timeout will be cleared\n * @returns The timeout id\n */\ndeclare function setTimeout(callback: () => void, delay: number, playerId?: PlayerId): TimeoutId;\n/**\n * Registers a function to be called repeatedly every interval.\n * @param callback - The callback to call when the interval expires\n * @param interval - The interval in milliseconds before the callback is called\n * @param playerId - Optional playerId to tie the interval to. If the player leaves, this interval will be stopped\n * @returns The interval id\n */\ndeclare function setInterval(callback: () => void, interval: number, playerId?: PlayerId): IntervalId;\n/**\n * Clears a timeout.\n * @param id - The id of the timeout to clear\n */\ndeclare function clearTimeout(id: TimeoutId): void;\n/**\n * Clears an interval.\n * @param id - The id of the interval to clear\n */\ndeclare function clearInterval(id: IntervalId): void;\n\n/**\n * Forces a chunk to be loaded.\n * @param x - The x coordinate of the chunk\n * @param y - The y coordinate of the chunk\n * @param z - The z coordinate of the chunk\n * @param onLoaded - The function to call when the chunk is loaded\n */\ndeclare function forceLoadChunk(x: number, y: number, z: number, onLoaded: () => void): void;\n\n/**\n * Generates a random integer between min and max, inclusive.\n * @param min - The minimum value.\n * @param max - The maximum value.\n * @param includeMax - Whether to include the max value in the range. Defaults to false.\n * @returns A random integer between min and max, inclusive.\n */\ndeclare function randomInt(min: number, max: number, includeMax?: boolean): number;\n/**\n * Shuffles an array in place.\n * @param array - The array to shuffle.\n * @returns The shuffled array.\n */\ndeclare function shuffleArray<T>(array: T[]): T[];\n/**\n * Gets a random item from an array.\n * @param array - The array to get a random item from.\n * @returns A random item from the array.\n */\ndeclare function getRandomItem<T extends readonly any[]>(array: T): T[number];\n\nexport { clearInterval, clearTimeout, forceLoadChunk, getRandomItem, randomInt, setInterval, setTimeout, shuffleArray };\nexport type { IntervalId, TimeoutId };\n'
+      },
+      pZ = {
+        files: {
+          "MapVoter.ts": 'import { PlayerId } from "@bloxd"\nimport { BaseMapInfo, BaseTeamInfo } from "./types"\nimport { SessionBasedPlayer } from "./SessionBasedPlayer"\nimport { shuffleArray, getRandomItem, setTimeout } from "@plugins/helpers"\n\nconst MAP_VOTING_CATEGORY = "__SBG_MAP_VOTING__"\nconst MAP_VOTING_ITEM_PREFIX = "__SBG_MAP_"\n\nconst MAP_OPTION_COUNT = 4\n\nexport class MapVoter<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>> {\n\tprivate possibleMapOptions: MapInfo[] = []\n\tprivate mapVotes: Record<PlayerId, MapInfo["name"]> = {}\n\tprivate mapVotingActive: boolean = false\n\n\tconstructor(\n\t\treadonly maps: readonly MapInfo[],\n\t\treadonly players: Record<PlayerId, SessionBasedPlayer<TeamInfo, MapInfo>>,\n\t) {}\n\n\tcreateMapVoting(): void {\n\t\tif (this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tthis.mapVotingActive = true\n\t\tapi.configureShopCategory(MAP_VOTING_CATEGORY, {\n\t\t\tcustomTitle: "Map Voting",\n\t\t\tsortPriority: 0.5,\n\t\t})\n\n\t\t// Delete previous map options\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tapi.deleteShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`)\n\t\t}\n\n\t\tconst possibleOptions = this.maps.slice()\n\t\tshuffleArray(possibleOptions)\n\t\tthis.possibleMapOptions = possibleOptions.slice(0, MAP_OPTION_COUNT)\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tapi.createShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n\t\t\t\timage: map.icon,\n\t\t\t\tcustomTitle: map.name,\n\t\t\t\tcanBuy: true,\n\t\t\t\tbuyButtonText: "Votes: 0",\n\t\t\t})\n\t\t}\n\n\t\tsetTimeout(() => {\n\t\t\tfor (const playerId in this.players) {\n\t\t\t\tapi.openShop(playerId, false, MAP_VOTING_CATEGORY)\n\t\t\t}\n\t\t}, 100)\n\t}\n\n\tonMapVote(playerId: PlayerId, categoryKey: string, shopItemKey: string) {\n\t\tif (categoryKey !== MAP_VOTING_CATEGORY) {\n\t\t\treturn\n\t\t}\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tif (!shopItemKey.startsWith(MAP_VOTING_ITEM_PREFIX)) {\n\t\t\treturn\n\t\t}\n\t\tconst mapName = shopItemKey.replace(MAP_VOTING_ITEM_PREFIX, "")\n\t\tif (\n\t\t\t!this.possibleMapOptions.some((map) => {\n\t\t\t\treturn map.name === mapName\n\t\t\t})\n\t\t) {\n\t\t\treturn\n\t\t}\n\t\tconst hadVotedBefore = !!this.mapVotes[playerId]\n\t\tthis.mapVotes[playerId] = mapName\n\t\tthis.updateMapVotingForPlayer(playerId)\n\t\tthis.updateMapCountsForEveryone()\n\t\tif (!hadVotedBefore) {\n\t\t\tapi.openShop(playerId, true)\n\t\t}\n\t}\n\n\tonPlayerJoin(playerId: PlayerId) {\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tthis.updateMapVotingForPlayer(playerId)\n\t\tsetTimeout(\n\t\t\t() => {\n\t\t\t\tapi.openShop(playerId, false, MAP_VOTING_CATEGORY)\n\t\t\t},\n\t\t\t100,\n\t\t\tplayerId,\n\t\t)\n\t}\n\n\tonPlayerLeave(playerId: PlayerId) {\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tdelete this.mapVotes[playerId]\n\t\tthis.updateMapCountsForEveryone()\n\t}\n\n\tprivate updateMapCountsForEveryone() {\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tconst votes = Object.values(this.mapVotes).filter((v) => {\n\t\t\t\treturn v === map.name\n\t\t\t}).length\n\t\t\tapi.updateShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n\t\t\t\tbuyButtonText: `Votes: ${votes}`,\n\t\t\t})\n\t\t}\n\t}\n\tprivate updateMapVotingForPlayer(playerId: PlayerId) {\n\t\tapi.configureShopCategoryForPlayer(playerId, MAP_VOTING_CATEGORY, {\n\t\t\tredDot: !this.mapVotes[playerId],\n\t\t})\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tapi.updateShopItemForPlayer(playerId, MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n\t\t\t\tcanBuy: this.mapVotes[playerId] !== map.name,\n\t\t\t\tisSelected: this.mapVotes[playerId] === map.name,\n\t\t\t})\n\t\t}\n\t}\n\n\tendMapVoting() {\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tthis.mapVotingActive = false\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tapi.deleteShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`)\n\t\t}\n\t\tthis.possibleMapOptions = []\n\t\tthis.mapVotes = {}\n\t}\n\n\tchooseMap(): MapInfo {\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn null\n\t\t}\n\t\tconst votedPlayers = Object.keys(this.mapVotes)\n\t\tif (votedPlayers.length === 0) {\n\t\t\treturn getRandomItem(this.possibleMapOptions)\n\t\t}\n\n\t\tconst randomPlayer = getRandomItem(votedPlayers)\n\t\tconst choice = this.mapVotes[randomPlayer]\n\t\treturn this.maps.find((map) => {\n\t\t\treturn map.name === choice\n\t\t})\n\t}\n}\n',
+          "SessionBasedGame.ts": 'import { BaseTeamInfo, BaseMapInfo, SessionBasedGameSetupOptions, MapSource } from "./types"\nimport { SessionBasedPlayer } from "./SessionBasedPlayer"\nimport { BlockName, CustomTextStyling, PlayerId, Pos } from "@bloxd"\nimport { style, getDimensions, getLowHigh, displayMs, getSourceRect } from "./helpers"\nimport { forceLoadChunk, setInterval, setTimeout, shuffleArray, getRandomItem } from "@plugins/helpers"\nimport { MapVoter } from "./MapVoter"\n\nexport class SessionBasedGame<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>, Player extends SessionBasedPlayer<TeamInfo, MapInfo>> {\n\tgamePhase: "beforeGame" | "inGame" | "gameFinished" = "beforeGame"\n\tprivate startingRound = false\n\tprivate players: Record<PlayerId, Player> = {}\n\tmap: MapInfo | null = null\n\tprivate gameStartTime: number = 0\n\tprivate startGameAt: number = Infinity\n\tprivate endGameAt: number = Infinity\n\tprivate mapVoter: MapVoter<TeamInfo, MapInfo>\n\t/** Bumped by each loadMap, so a paste or clear still waiting on a chunk to load can\'t overwrite the next map */\n\tprivate mapLoadGeneration = 0\n\n\tmessageColours = {\n\t\terror: "#ff0000",\n\t\tsuccess: "#00ff00",\n\t\tinfo: "#ffffff",\n\t}\n\n\tprivate get playersForFullLobby() {\n\t\treturn this.gameOptions.teams.reduce((a, b) => {\n\t\t\treturn a + b.maxPlayers\n\t\t}, 0)\n\t}\n\n\tprivate get playerCount() {\n\t\treturn Object.keys(this.players).length\n\t}\n\n\tconstructor(readonly gameOptions: Required<SessionBasedGameSetupOptions<TeamInfo, MapInfo, Player>>) {\n\t\tthis.mapVoter = new MapVoter(this.gameOptions.maps, this.players)\n\t\tthis.resetGame(false)\n\t\tsetInterval(() => {\n\t\t\tthis.sendRightInfoText()\n\t\t}, 1000)\n\t}\n\n\t/**\n\t * Gets the player object for a given player ID.\n\t * @param playerId The player ID to get the player for\n\t */\n\tgetPlayer(playerId: PlayerId) {\n\t\treturn this.players[playerId]\n\t}\n\n\t/**\n\t * Gets all the players in the game, including spectators.\n\t * @returns An iterator of all the players in the game.\n\t */\n\t*getPlayers(): Generator<Player> {\n\t\tfor (const playerId in this.players) {\n\t\t\tyield this.players[playerId]\n\t\t}\n\t}\n\n\tgetStartingInText(): string | CustomTextStyling {\n\t\tif (this.gamePhase !== "beforeGame") {\n\t\t\treturn []\n\t\t}\n\t\tconst timeLeft = this.startGameAt - api.now()\n\t\tif (timeLeft < 0) {\n\t\t\treturn []\n\t\t}\n\t\treturn [\n\t\t\t...style({ translationKey: "sessionBasedGame:startingIn" }, this.messageColours.info),\n\t\t\t" ",\n\t\t\t...style(`${displayMs(timeLeft)}`, timeLeft < 10_000 ? this.messageColours.success : this.messageColours.info),\n\t\t]\n\t}\n\t/**\n\t * Gives all players coloured armour based on their team name. Spectators will get black armour.\n\t * If their team name is not a valid colour, they will be skipped.\n\t */\n\tgiveColouredArmourToEveryone() {\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tconst prefix = player.team ? player.team.name : "Black"\n\t\t\ttry {\n\t\t\t\tapi.setItemSlot(playerId, 46, `${prefix} Wood Helmet`)\n\t\t\t\tapi.setItemSlot(playerId, 47, `${prefix} Wood Chestplate`)\n\t\t\t\tapi.setItemSlot(playerId, 48, `${prefix} Wood Gauntlets`)\n\t\t\t\tapi.setItemSlot(playerId, 49, `${prefix} Wood Leggings`)\n\t\t\t\tapi.setItemSlot(playerId, 50, `${prefix} Wood Boots`)\n\t\t\t} catch (e) {\n\t\t\t\tapi.log(`Error giving coloured armour to player ${playerId}: ${e}`)\n\t\t\t}\n\t\t}\n\t}\n\n\tonPlayerJoin(playerId: PlayerId) {\n\t\tthis.players[playerId] = new this.gameOptions.playerConstructor(playerId, this)\n\t\tthis.mapVoter.onPlayerJoin(playerId)\n\t\tthis.updateTimeTillStart()\n\t}\n\n\tonPlayerLeave(playerId: PlayerId) {\n\t\tif (!this.players[playerId]) {\n\t\t\treturn\n\t\t}\n\t\tif (this.gamePhase === "beforeGame") {\n\t\t\tconst requestedTeam = this.players[playerId].requestedTeam\n\t\t\tif (requestedTeam) {\n\t\t\t\tthis.placeTeamPad(requestedTeam.name, false)\n\t\t\t}\n\t\t}\n\t\tdelete this.players[playerId]\n\t\tthis.checkWin()\n\t\tthis.mapVoter.onPlayerLeave(playerId)\n\t}\n\n\tonPlayerDie(playerId: PlayerId) {\n\t\tthis.checkWin()\n\t}\n\n\tcheckWin() {\n\t\tif (this.gamePhase !== "inGame") {\n\t\t\treturn\n\t\t}\n\t\tconst teamsAlive = this.getTeamsAlive()\n\t\tif (teamsAlive.length === 1) {\n\t\t\tthis.makeTeamWin(teamsAlive[0])\n\t\t}\n\t}\n\n\tonPlayerChat(playerId: PlayerId, message: string) {\n\t\treturn this.players[playerId].onMessage()\n\t}\n\n\tonPlayerBoughtShopItem(playerId: PlayerId, categoryKey: string, itemKey: string) {\n\t\tthis.mapVoter.onMapVote(playerId, categoryKey, itemKey)\n\t}\n\n\t/**\n\t * A match\'s spectators may not hit mobs: each new mob turns every player\'s canAttack on for it, so the spectator\'s own\n\t * canAttack settings can\'t stop them. Lobby players, who also carry isSpectating, still may.\n\t */\n\tonPlayerDamagingMob(playerId: PlayerId): "preventDamage" | undefined {\n\t\tif (this.gamePhase !== "beforeGame" && this.players[playerId]?.isSpectating) {\n\t\t\treturn "preventDamage"\n\t\t}\n\t\treturn undefined\n\t}\n\n\ttick() {\n\t\tthis.checkGameTransition()\n\t}\n\n\tprivate getTeamsAlive() {\n\t\tconst teamsAlive: TeamInfo[] = []\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tif (player.team && !teamsAlive.includes(player.team)) {\n\t\t\t\tteamsAlive.push(player.team)\n\t\t\t}\n\t\t}\n\t\treturn teamsAlive\n\t}\n\n\tprivate updateTimeTillStart() {\n\t\tif (this.gamePhase === "beforeGame" && this.playerCount >= this.playersForFullLobby) {\n\t\t\tthis.setStartGame(this.gameOptions.fullLobbyStartInSecs)\n\t\t}\n\t}\n\n\tprivate setStartGame(startInSecs: number) {\n\t\tconst newStartAt = api.now() + startInSecs * 1000\n\t\tthis.startGameAt = Math.min(this.startGameAt, newStartAt)\n\t\tapi.broadcastMessage(style(`Starting in ${startInSecs}s...`, this.messageColours.info))\n\t}\n\n\tprivate checkGameTransition() {\n\t\tif (this.gamePhase === "beforeGame") {\n\t\t\tconst timeLeft = this.startGameAt - api.now()\n\t\t\tif (timeLeft < 0) {\n\t\t\t\tif (this.playerCount < 2) {\n\t\t\t\t\tapi.broadcastMessage(style("Not enough players to start game", this.messageColours.error))\n\t\t\t\t\tthis.startGameAt = Infinity\n\t\t\t\t\tthis.setStartGame(this.gameOptions.emptyLobbyStartInSecs)\n\t\t\t\t} else {\n\t\t\t\t\tthis.startGame()\n\t\t\t\t}\n\t\t\t\treturn\n\t\t\t} else if (timeLeft < 5_000) {\n\t\t\t\tconst secsLeft = Math.ceil(timeLeft / 1000)\n\t\t\t\tfor (const playerId in this.players) {\n\t\t\t\t\tapi.setClientOption(playerId, "middleTextUpper", style(`Game starts in ${secsLeft} seconds`, this.messageColours.info))\n\t\t\t\t}\n\t\t\t} else {\n\t\t\t\tfor (const playerId in this.players) {\n\t\t\t\t\tapi.setClientOption(playerId, "middleTextUpper", [])\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\tif (this.gamePhase === "gameFinished") {\n\t\t\tconst timeLeft = this.endGameAt - api.now()\n\t\t\tif (timeLeft < 0) {\n\t\t\t\tthis.resetGame(true)\n\t\t\t} else if (timeLeft < 5_000) {\n\t\t\t\tconst secsLeft = Math.ceil(timeLeft / 1000)\n\t\t\t\tfor (const playerId in this.players) {\n\t\t\t\t\tapi.setClientOption(playerId, "middleTextUpper", style(`Game ends in ${secsLeft} seconds`, this.messageColours.info))\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n\n\tprivate sendRightInfoText() {\n\t\tfor (const playerId in this.players) {\n\t\t\tconst rightInfoText = this.gameOptions.getRightInfoText(this.players[playerId])\n\t\t\tif (rightInfoText) {\n\t\t\t\tapi.setClientOption(playerId, "RightInfoText", rightInfoText)\n\t\t\t}\n\t\t}\n\t}\n\n\tprivate loadMap(source: MapSource) {\n\t\tconst rect = getSourceRect(source)\n\t\tconst mapDimensions = getDimensions(rect)\n\t\tconst { low: mapLow } = getLowHigh(rect)\n\n\t\tconst { low: playAreaLow, high: playAreaHigh } = getLowHigh(this.gameOptions.playAreaRect)\n\t\tconst generation = ++this.mapLoadGeneration\n\t\tconst isCurrent = () => {\n\t\t\treturn generation === this.mapLoadGeneration\n\t\t}\n\n\t\tfor (let x = 0; x < mapDimensions.l; x += 32) {\n\t\t\tfor (let y = 0; y < mapDimensions.w; y += 32) {\n\t\t\t\tfor (let z = 0; z < mapDimensions.h; z += 32) {\n\t\t\t\t\tconst mapChunkPos: Pos = [mapLow[0] + x, mapLow[1] + y, mapLow[2] + z]\n\t\t\t\t\tconst playAreaChunkPos: Pos = [playAreaLow[0] + x, playAreaLow[1] + y, playAreaLow[2] + z]\n\n\t\t\t\t\tif (source.schematic !== undefined) {\n\t\t\t\t\t\tapi.setChunkAsSchematic(source.schematic, mapChunkPos, playAreaChunkPos)\n\t\t\t\t\t} else {\n\t\t\t\t\t\tforceLoadChunk(mapChunkPos[0], mapChunkPos[1], mapChunkPos[2], () => {\n\t\t\t\t\t\t\tif (isCurrent()) {\n\t\t\t\t\t\t\t\tapi.copyChunk(mapChunkPos, playAreaChunkPos)\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t})\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\n\t\t// Replace the rest of the play area with air\n\t\tconst mapEnd: Pos = [playAreaLow[0] + mapDimensions.l, playAreaLow[1] + mapDimensions.w, playAreaLow[2] + mapDimensions.h]\n\t\tclearPlayAreaOutsideSource(playAreaLow, playAreaHigh, mapEnd, isCurrent)\n\t}\n\n\tprivate startGame() {\n\t\tapi.setMaxPlayers(1, this.playersForFullLobby + this.gameOptions.maxSpectators)\n\n\t\tthis.assignTeams()\n\n\t\tthis.map = null\n\t\tif (this.gameOptions.mapVotingEnabled) {\n\t\t\tthis.map = this.mapVoter.chooseMap()\n\t\t\tthis.mapVoter.endMapVoting()\n\t\t}\n\n\t\tif (!this.map) {\n\t\t\tthis.map = getRandomItem(this.gameOptions.maps)\n\t\t}\n\n\t\t// finally: a throw here leaves the game in beforeGame, and a startingRound stuck true\n\t\t// would fade every player in the lobby it resets to\n\t\tthis.startingRound = true\n\t\ttry {\n\t\t\tfor (const playerId in this.players) {\n\t\t\t\tapi.setClientOption(playerId, "middleTextUpper", [])\n\t\t\t\tif (this.players[playerId].team) {\n\t\t\t\t\tthis.players[playerId].startPlaying()\n\t\t\t\t} else {\n\t\t\t\t\tthis.players[playerId].startSpectating()\n\t\t\t\t}\n\t\t\t}\n\n\t\t\tthis.loadMap(this.map.source)\n\n\t\t\tthis.gameStartTime = api.now()\n\t\t\tthis.gamePhase = "inGame"\n\t\t} finally {\n\t\t\tthis.startingRound = false\n\t\t}\n\t\tthis.gameOptions.onStart()\n\t}\n\n\t/**\n\t * Whether spectators should render faded. gamePhase can\'t be read directly: it only flips to\n\t * "inGame" once startGame() has started every player, and the sit-out spectators it makes\n\t * along the way need fading too.\n\t */\n\tspectatorsAreFaded(): boolean {\n\t\treturn this.startingRound || this.gamePhase === "inGame"\n\t}\n\n\tprivate assignTeams() {\n\t\tconst teamCounts = Object.fromEntries(\n\t\t\tthis.gameOptions.teams.map((team) => {\n\t\t\t\treturn [team.name, 0]\n\t\t\t}),\n\t\t) as Record<string, number>\n\t\tconst requestedPlayers: PlayerId[] = []\n\t\tconst unrequestedPlayers: PlayerId[] = []\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tif (player.requestedTeam) {\n\t\t\t\trequestedPlayers.push(playerId)\n\t\t\t} else {\n\t\t\t\tunrequestedPlayers.push(playerId)\n\t\t\t}\n\t\t}\n\t\tshuffleArray(unrequestedPlayers)\n\t\tconst playerIds = [...requestedPlayers, ...unrequestedPlayers]\n\t\tfor (const playerId of playerIds) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tif (player.requestedTeam) {\n\t\t\t\tplayer.team = player.requestedTeam\n\t\t\t\tteamCounts[player.requestedTeam.name]++\n\t\t\t\tcontinue\n\t\t\t}\n\t\t\tlet smallestTeamPlayers = Infinity\n\t\t\tlet smallestTeam: TeamInfo | null = null\n\t\t\tfor (const team of this.gameOptions.teams) {\n\t\t\t\tconst numOnTeam = teamCounts[team.name]\n\t\t\t\tif (numOnTeam < smallestTeamPlayers && numOnTeam < team.maxPlayers) {\n\t\t\t\t\tsmallestTeamPlayers = numOnTeam\n\t\t\t\t\tsmallestTeam = team\n\t\t\t\t}\n\t\t\t}\n\t\t\tif (smallestTeam === null) {\n\t\t\t\tcontinue\n\t\t\t}\n\t\t\tthis.players[playerId].team = smallestTeam\n\t\t\tteamCounts[smallestTeam.name]++\n\t\t}\n\t}\n\n\t/**\n\t * Manually sets a team to win the game. Will begin the game reset timer to restart the game.#\n\t * Automatically called when there is only one team left.\n\t * @param winningTeam - The team object that won the game.\n\t */\n\tmakeTeamWin(winningTeam: TeamInfo | null) {\n\t\tif (this.gamePhase !== "inGame") {\n\t\t\treturn\n\t\t}\n\t\tthis.gamePhase = "gameFinished"\n\t\tthis.gameOptions.onFinish(winningTeam)\n\t\tthis.endGameAt = api.now() + this.gameOptions.gameResetInSecs * 1000\n\t}\n\n\tprivate resetGame(restart: boolean) {\n\t\tthis.gamePhase = "beforeGame"\n\t\tthis.startGameAt = Infinity\n\t\tthis.endGameAt = Infinity\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tplayer.startSpectating()\n\t\t\tplayer.requestedTeam = null\n\t\t\tif (restart) {\n\t\t\t\tapi.killLifeform(playerId)\n\t\t\t}\n\t\t}\n\t\tapi.setMaxPlayers(this.playersForFullLobby, this.playersForFullLobby + this.gameOptions.maxSpectators)\n\t\tthis.loadMap(this.gameOptions.lobby.source)\n\t\tif (this.gameOptions.lobby.teamPads) {\n\t\t\tthis.placeTeamPads()\n\t\t}\n\t\tthis.setStartGame(this.gameOptions.emptyLobbyStartInSecs)\n\t\tif (this.gameOptions.mapVotingEnabled) {\n\t\t\tthis.mapVoter.createMapVoting()\n\t\t}\n\t}\n\n\tonBlockStandStart(playerId: PlayerId, x: number, y: number, z: number, blockName: BlockName) {\n\t\tif (!this.gameOptions.lobby.teamPads) {\n\t\t\treturn\n\t\t}\n\t\tif (this.gamePhase !== "beforeGame") {\n\t\t\treturn\n\t\t}\n\t\tconst player = this.players[playerId]\n\t\tlet team: TeamInfo | null = null\n\t\tconst { low: playAreaLow, high: playAreaHigh } = getLowHigh(this.gameOptions.playAreaRect)\n\t\tfor (const teamPadName in this.gameOptions.lobby.teamPads) {\n\t\t\tconst teamPadInfo = this.gameOptions.lobby.teamPads[teamPadName]\n\t\t\tconst { low: rectLow, high: rectHigh } = getLowHigh(teamPadInfo.rect)\n\t\t\trectLow[0] += playAreaLow[0]\n\t\t\trectLow[1] += playAreaLow[1]\n\t\t\trectLow[2] += playAreaLow[2]\n\t\t\trectHigh[0] += playAreaLow[0]\n\t\t\trectHigh[1] += playAreaLow[1]\n\t\t\trectHigh[2] += playAreaLow[2]\n\t\t\tif (api.isInsideRect([x, y, z], rectLow, rectHigh)) {\n\t\t\t\tteam = this.gameOptions.teams.find((team) => {\n\t\t\t\t\treturn team.name === teamPadName\n\t\t\t\t})\n\t\t\t\tbreak\n\t\t\t}\n\t\t}\n\t\tif (!team) {\n\t\t\treturn\n\t\t}\n\n\t\tconst oldTeam = player.requestedTeam\n\t\tif (oldTeam === team) {\n\t\t\treturn\n\t\t}\n\n\t\tlet requestCount = 0\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tif (player.requestedTeam === team) {\n\t\t\t\trequestCount++\n\t\t\t}\n\t\t}\n\n\t\tif (player.qTextId) {\n\t\t\tapi.removeFromQueue(player.qTextId)\n\t\t}\n\t\tif (requestCount >= team.maxPlayers) {\n\t\t\tif (player.requestedTeam !== team) {\n\t\t\t\tplayer.qTextId = api.queueMiddleTextLower(playerId, style(`${team.name} team is full`, this.messageColours.error), 1000)\n\t\t\t}\n\t\t\t// Unneeded, but nice sanity check\n\t\t\tthis.placeTeamPad(team.name, true)\n\t\t\treturn\n\t\t}\n\n\t\tplayer.requestedTeam = team\n\n\t\tplayer.qTextId = api.queueMiddleTextLower(playerId, style(`${team.name} team selected`, this.messageColours.success), 1000)\n\t\tif (oldTeam !== team) {\n\t\t\tif (oldTeam) {\n\t\t\t\tthis.placeTeamPad(oldTeam.name, false)\n\t\t\t}\n\t\t\tconst isFull = requestCount + 1 >= team.maxPlayers\n\t\t\tthis.placeTeamPad(team.name, isFull)\n\t\t}\n\t}\n\n\tprivate placeTeamPad(teamName: string, full: boolean) {\n\t\tconst { low: playAreaLow } = getLowHigh(this.gameOptions.playAreaRect)\n\t\tconst { rect, emptyBlock, fullBlock } = this.gameOptions.lobby.teamPads[teamName]\n\t\t// Only force load the first chunk - assumes the rest of the chunk is already loaded\n\t\tconst { low: rectLow, high: rectHigh } = getLowHigh(rect)\n\t\tfor (let x = rectLow[0] + playAreaLow[0]; x <= rectHigh[0] + playAreaLow[0]; x += 32) {\n\t\t\tfor (let y = rectLow[1] + playAreaLow[1]; y <= rectHigh[1] + playAreaLow[1]; y += 32) {\n\t\t\t\tfor (let z = rectLow[2] + playAreaLow[2]; z <= rectHigh[2] + playAreaLow[2]; z += 32) {\n\t\t\t\t\tforceLoadChunk(x, y, z, () => {\n\t\t\t\t\t\tconst endX = Math.min(x + 31, rectHigh[0] + playAreaLow[0])\n\t\t\t\t\t\tconst endY = Math.min(y + 31, rectHigh[1] + playAreaLow[1])\n\t\t\t\t\t\tconst endZ = Math.min(z + 31, rectHigh[2] + playAreaLow[2])\n\t\t\t\t\t\tfillBox([x, y, z], [endX, endY, endZ], full ? fullBlock : emptyBlock)\n\t\t\t\t\t})\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n\n\tprivate placeTeamPads() {\n\t\tfor (const teamName in this.gameOptions.lobby.teamPads) {\n\t\t\tthis.placeTeamPad(teamName, false)\n\t\t}\n\t}\n}\n\n/**\n * Empties the play area outside the pasted source\'s [low, sourceHigh): every chunk of the chunk-aligned [low, high), and the\n * far faces at high, which players may build on too (setCanChangeBlockRect is inclusive). Clears one such chunk block by\n * block and copies it over the rest, as filling every leftover chunk that way could pass World Code\'s init time limit.\n */\nfunction clearPlayAreaOutsideSource(low: Pos, high: Pos, sourceHigh: Pos, isCurrent: () => boolean) {\n\tif (!(low[0] < high[0] && low[1] < high[1] && low[2] < high[2])) {\n\t\treturn\n\t}\n\tfillBox([high[0], low[1], low[2]], [high[0], high[1], high[2]], "Air")\n\tfillBox([low[0], high[1], low[2]], [high[0] - 1, high[1], high[2]], "Air")\n\tfillBox([low[0], low[1], high[2]], [high[0] - 1, high[1] - 1, high[2]], "Air")\n\n\tconst chunks: Pos[] = []\n\tfor (let x = low[0]; x < high[0]; x += 32) {\n\t\tfor (let y = low[1]; y < high[1]; y += 32) {\n\t\t\tfor (let z = low[2]; z < high[2]; z += 32) {\n\t\t\t\tif (x < sourceHigh[0] && y < sourceHigh[1] && z < sourceHigh[2]) {\n\t\t\t\t\tcontinue\n\t\t\t\t}\n\t\t\t\tchunks.push([x, y, z])\n\t\t\t}\n\t\t}\n\t}\n\tif (chunks.length === 0) {\n\t\treturn\n\t}\n\tconst clear = () => {\n\t\tif (!isCurrent()) {\n\t\t\treturn\n\t\t}\n\t\t// copyChunk skips an unloaded source: clear a loaded chunk, or wait for one (copying into an unloaded chunk works)\n\t\tconst emptyChunk = chunks.find((chunk) => {\n\t\t\treturn api.getBlock(chunk[0], chunk[1], chunk[2]) !== "Unloaded"\n\t\t})\n\t\tif (!emptyChunk) {\n\t\t\tsetTimeout(clear, 100)\n\t\t\treturn\n\t\t}\n\t\tfillBox(emptyChunk, [emptyChunk[0] + 31, emptyChunk[1] + 31, emptyChunk[2] + 31], "Air")\n\t\tfor (const chunk of chunks) {\n\t\t\tif (chunk !== emptyChunk) {\n\t\t\t\tapi.copyChunk(emptyChunk, chunk)\n\t\t\t}\n\t\t}\n\t}\n\tclear()\n}\n\nfunction fillBox(pos1: Pos, pos2: Pos, block: BlockName) {\n\t// api.setBlockRect caps at 360 blocks; slice along Z, then Y, then X so each call stays under the cap.\n\tconst maxRectVol = 360\n\tconst {\n\t\tlow: [x1, y1, z1],\n\t\thigh: [x2, y2, z2],\n\t} = getLowHigh([pos1, pos2])\n\tconst zSizeFull = z2 - z1 + 1\n\tconst zStep = Math.min(zSizeFull, maxRectVol)\n\tfor (let z = z1; z <= z2; z += zStep) {\n\t\tconst zEnd = Math.min(z2, z + zStep - 1)\n\t\tconst zSize = zEnd - z + 1\n\t\tconst yStep = Math.max(1, Math.floor(maxRectVol / zSize))\n\t\tfor (let y = y1; y <= y2; y += yStep) {\n\t\t\tconst yEnd = Math.min(y2, y + yStep - 1)\n\t\t\tconst yz = (yEnd - y + 1) * zSize\n\t\t\tconst xStep = Math.max(1, Math.floor(maxRectVol / yz))\n\t\t\tfor (let x = x1; x <= x2; x += xStep) {\n\t\t\t\tconst xEnd = Math.min(x2, x + xStep - 1)\n\t\t\t\tapi.setBlockRect([x, y, z], [xEnd, yEnd, zEnd], block)\n\t\t\t}\n\t\t}\n\t}\n}\n',
+          "SessionBasedPlayer.ts": 'import { BaseTeamInfo, BaseMapInfo } from "./types"\nimport { ChatTags, PlayerId, Pos, RecursiveReadonly } from "@bloxd"\nimport { SessionBasedGame } from "./SessionBasedGame"\nimport { style, getLowHigh } from "./helpers"\n\n/** Opacity a spectator renders at. Only other spectators can see them, and themselves in third person. */\nexport const SPECTATOR_OPACITY = 0.5\n\nexport class SessionBasedPlayer<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>> {\n\tisSpectating = true\n\tteam: TeamInfo | null = null\n\trequestedTeam: TeamInfo | null = null\n\tqTextId: string | null = null\n\n\tconstructor(\n\t\treadonly playerId: PlayerId,\n\t\treadonly game: SessionBasedGame<TeamInfo, MapInfo, SessionBasedPlayer<TeamInfo, MapInfo>>,\n\t) {\n\t\tapi.setPlayerGamemode(this.playerId, "survival")\n\t\tthis.startSpectating()\n\t\tthis.spawn()\n\t}\n\n\tprivate spawn() {\n\t\tconst spawnPosition = this.onRespawnRequest()\n\t\tif (spawnPosition) {\n\t\t\tapi.setPosition(this.playerId, spawnPosition)\n\t\t}\n\t}\n\n\t/**\n\t * Sets the player as playing the game, setting their health, shields, and other settings.\n\t * Automatically called at the start of a game for players assigned to a team.\n\t */\n\tstartPlaying() {\n\t\tthis.isSpectating = false\n\t\tconst maxHealth = api.getClientOption(this.playerId, "maxHealth")\n\t\tapi.setHealth(this.playerId, maxHealth)\n\t\tif (api.getHealth(this.playerId) !== null) {\n\t\t\tapi.setShieldAmount(this.playerId, api.getClientOption(this.playerId, "initialShield"))\n\t\t}\n\t\tapi.setClientOptions(this.playerId, {\n\t\t\tinitialHealth: maxHealth,\n\t\t\tcreative: false,\n\t\t\tcanAltAction: true,\n\t\t\tcanChange: false,\n\t\t\tuseFullInventory: true,\n\t\t\tcantBreakError: "",\n\t\t\tcantBuildError: [{ str: { translationKey: "general:cantBuildHere" } }],\n\t\t\tcanPickUpItems: true,\n\t\t\tautoRespawn: true,\n\t\t\tsecsToRespawn: 5,\n\t\t\trespawnButtonText: "sessionBasedGame:spectate",\n\t\t\tusePlayAgainButton: true,\n\t\t})\n\t\tthis.updateOtherEntitySettings(false)\n\t\tapi.setCanChangeBlockRect(this.playerId, ...this.game.gameOptions.playAreaRect)\n\n\t\tif (this.team) {\n\t\t\tapi.setTargetedPlayerSettingForEveryone(this.playerId, "killfeedColour", this.team.colour, true)\n\t\t\tapi.setTargetedPlayerSettingForEveryone(this.playerId, "colorInLobbyLeaderboard", this.team.colour, true)\n\t\t}\n\n\t\tthis.spawn()\n\t}\n\n\t/**\n\t * Sets the player as spectating the game, resetting their health, shields, and other settings.\n\t * Automatically called at the start of a game for players not assigned to a team.\n\t * Call this function to turn a player into a spectator (for example, once they die).\n\t */\n\tstartSpectating() {\n\t\tthis.isSpectating = true\n\t\tthis.team = null\n\t\tconst isBeforeGame = this.game.gamePhase === "beforeGame"\n\t\tapi.setClientOptions(this.playerId, {\n\t\t\tcreative: !isBeforeGame,\n\t\t\tuseFullInventory: false,\n\t\t\tcanAltAction: isBeforeGame,\n\t\t\tcanChange: false,\n\t\t\tcantBreakError: [\n\t\t\t\t{ str: { translationKey: "sessionBasedGame:cantChangeBlocksWhileSpectating" }, style: { colour: this.game.messageColours.error } },\n\t\t\t],\n\t\t\tcantBuildError: [\n\t\t\t\t{ str: { translationKey: "sessionBasedGame:cantChangeBlocksWhileSpectating" }, style: { colour: this.game.messageColours.error } },\n\t\t\t],\n\t\t\tcanPickUpItems: true,\n\t\t\tautoRespawn: false,\n\t\t\tsecsToRespawn: 3,\n\t\t\trespawnButtonText: isBeforeGame ? "general:respawn" : "sessionBasedGame:spectate",\n\t\t\tusePlayAgainButton: true,\n\t\t})\n\t\tapi.setEveryoneSettingForPlayer(this.playerId, "canSee", true)\n\t\tthis.updateOtherEntitySettings(true)\n\t\tapi.resetCanChangeBlockRect(this.playerId, ...this.game.gameOptions.playAreaRect)\n\n\t\tfor (const effect of api.getEffects(this.playerId)) {\n\t\t\tapi.removeEffect(this.playerId, effect)\n\t\t}\n\t\tapi.clearInventory(this.playerId)\n\n\t\tthis.game.checkWin()\n\t}\n\n\tprivate updateOtherEntitySettings(isSpectating: boolean) {\n\t\t// pass in isSpectating in case games set it after calling startPlaying()/startSpectating()\n\t\t// Lobby players all carry isSpectating, so fading there would grey out the whole lobby\n\t\tconst fadeSpectators = this.game.spectatorsAreFaded()\n\t\tfor (const player of this.game.getPlayers()) {\n\t\t\tconst canAttack = !isSpectating && !player.isSpectating && (this.playerId === player.playerId || this.team !== player.team)\n\t\t\tapi.setOtherEntitySetting(this.playerId, player.playerId, "canAttack", canAttack)\n\t\t\tapi.setOtherEntitySetting(player.playerId, this.playerId, "canAttack", canAttack)\n\n\t\t\tapi.setOtherEntitySetting(this.playerId, player.playerId, "canSee", isSpectating || !player.isSpectating)\n\t\t\tapi.setOtherEntitySetting(player.playerId, this.playerId, "canSee", player.isSpectating || !isSpectating)\n\n\t\t\t// Our own fade, and the only place it gets cleared again. Also covers the self pair.\n\t\t\tapi.setOtherEntitySetting(player.playerId, this.playerId, "opacity", fadeSpectators && isSpectating ? SPECTATOR_OPACITY : 1)\n\t\t\t// Others are only ever faded in, never cleared, so an opacity a game set for its own\n\t\t\t// effect survives until that player\'s own startPlaying clears it.\n\t\t\tif (player.playerId !== this.playerId && fadeSpectators && player.isSpectating) {\n\t\t\t\tapi.setOtherEntitySetting(this.playerId, player.playerId, "opacity", SPECTATOR_OPACITY)\n\t\t\t}\n\t\t}\n\t}\n\n\tonMessage(): ChatTags {\n\t\tif (this.game.gamePhase === "beforeGame") {\n\t\t\treturn undefined\n\t\t}\n\t\tconst team = this.team\n\t\tif (!team) {\n\t\t\treturn [\n\t\t\t\tstyle("[", this.game.messageColours.info),\n\t\t\t\tstyle({ translationKey: "sessionBasedGame:spectator" }, this.game.messageColours.info),\n\t\t\t\tstyle("]", this.game.messageColours.info),\n\t\t\t]\n\t\t}\n\n\t\treturn [style("[", team.colour), style(team.name, team.colour), style("]", team.colour)]\n\t}\n\n\tonRespawnRequest(): Pos | undefined {\n\t\tlet spawnArea: RecursiveReadonly<{ spawn: Pos; spawnFacing: Pos }> | undefined\n\t\tif (this.team && this.game.map?.teams[this.team.name]) {\n\t\t\tspawnArea = this.game.map.teams[this.team.name]\n\t\t} else if (this.game.gameOptions.lobby) {\n\t\t\tspawnArea = this.game.gameOptions.lobby\n\t\t} else {\n\t\t\treturn undefined\n\t\t}\n\n\t\tconst { spawn, spawnFacing } = spawnArea\n\t\tconst { low: playAreaLow } = getLowHigh(this.game.gameOptions.playAreaRect)\n\t\tconst playAreaSpawn: Pos = [playAreaLow[0] + spawn[0] + 0.5, playAreaLow[1] + spawn[1] + 0.5, playAreaLow[2] + spawn[2] + 0.5]\n\t\tapi.setVelocity(this.playerId, 0, 0, 0)\n\t\tapi.setCameraDirection(this.playerId, spawnFacing as Pos)\n\t\treturn playAreaSpawn\n\t}\n\n\t/**\n\t * Gets the position of the player relative to the play area.\n\t * @returns The position of the player relative to the play area.\n\t */\n\tgetPositionInPlayArea(): Pos {\n\t\tconst { low: playAreaLow } = getLowHigh(this.game.gameOptions.playAreaRect)\n\t\tconst position = api.getPosition(this.playerId)\n\t\treturn [position[0] - playAreaLow[0], position[1] - playAreaLow[1], position[2] - playAreaLow[2]]\n\t}\n}\n',
+          "helpers.ts": 'import { CustomTextStyling, Pos, RecursiveReadonly, TranslatedText } from "@bloxd"\nimport { MapSource, MaybeRecursiveReadonly } from "./types"\n\nexport function style(msg: string | TranslatedText, colour: string): CustomTextStyling {\n\treturn [{ str: msg, style: { colour: colour } }]\n}\n\nexport function roundOutwardsToChunkBoundary(rect: RecursiveReadonly<[Pos, Pos]>): [Pos, Pos] {\n\tconst { low, high } = getLowHigh(rect)\n\treturn [\n\t\t[Math.floor(low[0] / 32) * 32, Math.floor(low[1] / 32) * 32, Math.floor(low[2] / 32) * 32],\n\t\t[Math.ceil(high[0] / 32) * 32, Math.ceil(high[1] / 32) * 32, Math.ceil(high[2] / 32) * 32],\n\t]\n}\n\nexport function getDimensions(rect: MaybeRecursiveReadonly<[Pos, Pos]>): { l: number; w: number; h: number } {\n\tconst [pos1, pos2] = rect\n\treturn {\n\t\tl: Math.abs(pos1[0] - pos2[0]),\n\t\tw: Math.abs(pos1[1] - pos2[1]),\n\t\th: Math.abs(pos1[2] - pos2[2]),\n\t}\n}\n\nexport function getLowHigh(rect: RecursiveReadonly<[Pos, Pos]>): { low: Pos; high: Pos } {\n\tconst [pos1, pos2] = rect\n\treturn {\n\t\tlow: [Math.min(pos1[0], pos2[0]), Math.min(pos1[1], pos2[1]), Math.min(pos1[2], pos2[2])],\n\t\thigh: [Math.max(pos1[0], pos2[0]), Math.max(pos1[1], pos2[1]), Math.max(pos1[2], pos2[2])],\n\t}\n}\n\nexport function getSourceRect(source: MapSource): [Pos, Pos] {\n\tif (source.schematic !== undefined) {\n\t\treturn roundOutwardsToChunkBoundary([[0, 0, 0], api.getSchematicDimensions(source.schematic)])\n\t}\n\treturn roundOutwardsToChunkBoundary(source.rect)\n}\n\nexport function preloadRect(rect: MaybeRecursiveReadonly<[Pos, Pos]>) {\n\t// Preloads the chunks in the rectangle to ensure they\'re loaded when the game starts\n\tconst { low: mapLow, high: mapHigh } = getLowHigh(rect)\n\tfor (let x = mapLow[0]; x < mapHigh[0]; x += 32) {\n\t\tfor (let y = mapLow[1]; y < mapHigh[1]; y += 32) {\n\t\t\tfor (let z = mapLow[2]; z < mapHigh[2]; z += 32) {\n\t\t\t\tapi.getBlock(x, y, z)\n\t\t\t}\n\t\t}\n\t}\n}\n\nfunction numToTwoDigStr(n: number) {\n\treturn (n < 10 ? "0" : "") + n\n}\n\n/**\n * Display ms in format mm:ss, or hh:mm:ss if hours > 0\n * ss is rounded up (i.e. if ms > 0 then ss always 01 or more)\n */\nexport function displayMs(ms: number): string {\n\tconst totalS = Math.ceil(ms / 1000) // Round up to nearest second\n\tconst hours = Math.floor(totalS / 3600)\n\tconst min = Math.floor((totalS % 3600) / 60)\n\tconst sec = Math.floor(totalS % 60)\n\tif (hours > 0) {\n\t\treturn `${hours}:${numToTwoDigStr(min)}:${numToTwoDigStr(sec)}`\n\t}\n\treturn `${min}:${numToTwoDigStr(sec)}`\n}\n',
+          "index.ts": 'import { ChatTags, CustomTextStyling, EntityId, PlayerId, Pos, TranslatedText, RecursiveReadonly, BlockName } from "@bloxd"\nimport { BaseTeamInfo, BaseMapInfo, MapSource, SessionBasedGameSetupOptions } from "./types"\nimport { SessionBasedPlayer } from "./SessionBasedPlayer"\nimport { SessionBasedGame } from "./SessionBasedGame"\nimport { roundOutwardsToChunkBoundary, getDimensions, preloadRect, style, getSourceRect } from "./helpers"\n\nlet game: SessionBasedGame<any, any, SessionBasedPlayer<any, any>> | null = null\n\nonPlayerJoin = (playerId: PlayerId) => {\n\tgame?.onPlayerJoin(playerId)\n}\n\nonPlayerLeave = (playerId: PlayerId) => {\n\tgame?.onPlayerLeave(playerId)\n}\n\ntick = () => {\n\tgame?.tick()\n}\n\nonPlayerChat = (playerId: PlayerId, message: string) => {\n\treturn game?.onPlayerChat(playerId, message)\n}\n\nonMobKilledPlayer = (mobId: EntityId, playerId: PlayerId) => {\n\tgame?.onPlayerDie(playerId)\n}\n\nonPlayerKilledOtherPlayer = (killerId: PlayerId, victimId: PlayerId) => {\n\tgame?.onPlayerDie(victimId)\n}\n\nonRespawnRequest = (playerId: PlayerId) => {\n\treturn game?.getPlayer(playerId)?.onRespawnRequest()\n}\n\nonPlayerDamagingMob = (playerId: PlayerId) => {\n\treturn game?.onPlayerDamagingMob(playerId)\n}\n\nonPlayerBoughtShopItem = (playerId: PlayerId, categoryKey: string, itemKey: string) => {\n\tgame?.onPlayerBoughtShopItem(playerId, categoryKey, itemKey)\n}\n\nonBlockStandStart = (playerId: PlayerId, x: number, y: number, z: number, blockName: BlockName) => {\n\tgame?.onBlockStandStart(playerId, x, y, z, blockName)\n}\n\n/**\n * Create a new SessionBasedGame.\n * @param opts - The options for the game.\n * @param opts.teams - The teams for the game. This should include the team name, max players for this team, and hex colour.\n * @param opts.maps - The maps for the game. This should include the map name, source rectangle or schematic path, and the spawn positions for each team.\n * @param opts.lobby - The lobby area. This should include the source rectangle or schematic path, spawn info, and team pads for team choosing.\n * @param opts.playAreaRect - The play area rectangle. These will be rounded outwards to the nearest chunk boundary\n * @param opts.maxSpectators - The maximum number of spectators allowed in the game.\n * @param opts.emptyLobbyStartInSecs - The number of seconds to wait for the game to start when the lobby isn\'t full yet.\n * @param opts.fullLobbyStartInSecs - The number of seconds to wait for the game to start when the lobby is full.\n * @param opts.gameResetInSecs - The number of seconds to wait before resetting the game after the game finishes.\n * @param opts.mapVotingEnabled - Whether to enable map voting.\n * @param opts.onStart - The function to call when the game starts.\n * @param opts.onFinish - The function to call when the game finishes.\n * @param opts.getRightInfoText - The function to call to get the RightInfoText for the game.\n * @param opts.playerConstructor - The constructor for the player class. This should be a class that extends SessionBasedPlayer\n * @returns The game instance\n */\nexport function createGame<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>, Player extends SessionBasedPlayer<TeamInfo, MapInfo>>(\n\topts: SessionBasedGameSetupOptions<TeamInfo, MapInfo, Player>,\n): SessionBasedGame<TeamInfo, MapInfo, Player> {\n\tif (game) {\n\t\tthrow new Error("Game already setup")\n\t}\n\tif (opts.maps.length === 0) {\n\t\tthrow new Error("No maps provided")\n\t}\n\tif (opts.teams.length < 2) {\n\t\tthrow new Error(`At least 2 teams are required (got ${opts.teams.length})`)\n\t}\n\tfor (const team of opts.teams) {\n\t\tif (team.maxPlayers < 1) {\n\t\t\tthrow new Error(`Team ${team.name} max players must be at least 1`)\n\t\t}\n\t}\n\topts.playAreaRect = roundOutwardsToChunkBoundary(opts.playAreaRect)\n\tconst playAreaDimensions = getDimensions(opts.playAreaRect)\n\tpreloadRect(opts.playAreaRect)\n\n\tconst newMaps = []\n\tfor (const map of opts.maps) {\n\t\tconst newMap: MapInfo = {\n\t\t\t...map,\n\t\t\tsource: map.source.schematic !== undefined ? map.source : { ...map.source, rect: roundOutwardsToChunkBoundary(map.source.rect) },\n\t\t}\n\t\tconst mapDimensions = getDimensions(getSourceRect(newMap.source))\n\t\tif (mapDimensions.l > playAreaDimensions.l || mapDimensions.w > playAreaDimensions.w || mapDimensions.h > playAreaDimensions.h) {\n\t\t\tthrow new Error(`Map ${map.name} is too large for play area`)\n\t\t}\n\n\t\t// preload the map chunks\n\t\tif (newMap.source.schematic === undefined) {\n\t\t\tpreloadRect(newMap.source.rect)\n\t\t}\n\t\tnewMaps.push(newMap)\n\t}\n\topts.maps = newMaps\n\n\topts.lobby = {\n\t\t...opts.lobby,\n\t\tsource:\n\t\t\topts.lobby.source.schematic !== undefined\n\t\t\t\t? opts.lobby.source\n\t\t\t\t: ({ ...opts.lobby.source, rect: roundOutwardsToChunkBoundary(opts.lobby.source.rect) } as MapSource),\n\t}\n\tconst lobbyDimensions = getDimensions(getSourceRect(opts.lobby.source))\n\tif (lobbyDimensions.l > playAreaDimensions.l || lobbyDimensions.w > playAreaDimensions.w || lobbyDimensions.h > playAreaDimensions.h) {\n\t\tthrow new Error(`Lobby is too large for play area`)\n\t}\n\tif (opts.lobby.source.schematic === undefined) {\n\t\tpreloadRect(opts.lobby.source.rect)\n\t}\n\n\tconst newGame = new SessionBasedGame<TeamInfo, MapInfo, Player>({\n\t\t...defaultSessionBasedGameSetupOptions,\n\t\t...opts,\n\t} as Required<SessionBasedGameSetupOptions<TeamInfo, MapInfo, Player>>)\n\tgame = newGame\n\treturn newGame\n}\n\nconst defaultSessionBasedGameSetupOptions: Required<\n\tOmit<\n\t\tSessionBasedGameSetupOptions<BaseTeamInfo, BaseMapInfo<BaseTeamInfo>, SessionBasedPlayer<BaseTeamInfo, BaseMapInfo<BaseTeamInfo>>>,\n\t\t"teams" | "maps" | "playAreaRect" | "lobby"\n\t>\n> = {\n\tmaxSpectators: 10,\n\temptyLobbyStartInSecs: 60,\n\tfullLobbyStartInSecs: 10,\n\tgameResetInSecs: 10,\n\tmapVotingEnabled: false,\n\tonStart: () => {\n\t\tapi.broadcastMessage(style("Game started", game?.messageColours.success))\n\t},\n\tonFinish: (winningTeam: BaseTeamInfo) => {\n\t\tapi.broadcastMessage(style(`${winningTeam.name} won the game`, winningTeam.colour))\n\t},\n\tgetRightInfoText: (player: SessionBasedPlayer<BaseTeamInfo, BaseMapInfo<BaseTeamInfo>>) => {\n\t\treturn game?.getStartingInText()\n\t},\n\tplayerConstructor: SessionBasedPlayer,\n}\n\nexport { SessionBasedGame, SessionBasedPlayer, BaseTeamInfo, BaseMapInfo, SessionBasedGameSetupOptions }\n\nexport type { MapSource } from "./types"\n',
+          "types.ts": 'import { BlockName, CustomTextStyling, Pos, RecursiveReadonly } from "@bloxd"\nimport { SessionBasedPlayer } from "./SessionBasedPlayer"\n\nexport type BaseTeamInfo = RecursiveReadonly<{\n\tname: string\n\tmaxPlayers: number\n\tcolour: string\n}>\n\n/** A world rectangle (rounded outwards to chunk boundaries), or a project schematic path. */\nexport type MapSource = RecursiveReadonly<{ rect: [Pos, Pos]; schematic?: never } | { schematic: string; rect?: never }>\n\nexport type BaseMapInfo<TeamInfo extends BaseTeamInfo> = RecursiveReadonly<{\n\t/** The name of the map */\n\tname: string\n\t/** The icon of the map - used in the Map Voting Shop UI */\n\ticon: string\n\tsource: MapSource\n}> & {\n\t// Kept out of the RecursiveReadonly above and made readonly explicitly: TypeScript can\'t index a\n\t// Record keyed by a still-generic type (TeamInfo["name"]) once RecursiveReadonly\'s recursive\n\t// conditional type has wrapped it.\n\treadonly teams: Record<\n\t\tTeamInfo["name"],\n\t\tRecursiveReadonly<{\n\t\t\tspawn: Pos // offset from the lowest corner of the map (after rounding outwards)\n\t\t\tspawnFacing: Pos\n\t\t}>\n\t>\n}\n\ntype Constructor<T> = new (...args: any[]) => T\n\nexport type TeamPadInfo = RecursiveReadonly<{\n\trect: [Pos, Pos]\n\temptyBlock: BlockName\n\tfullBlock: BlockName\n}>\n\nexport type SessionBasedGameSetupOptions<\n\tTeamInfo extends BaseTeamInfo,\n\tMapInfo extends BaseMapInfo<TeamInfo>,\n\tPlayer extends SessionBasedPlayer<TeamInfo, MapInfo>,\n> = {\n\tteams: readonly TeamInfo[]\n\tmaps: readonly MapInfo[]\n\t/** Lobby area information */\n\tlobby: RecursiveReadonly<{\n\t\tsource: MapSource\n\t\tspawn: Pos\n\t\tspawnFacing: Pos\n\t}> & {\n\t\t// Kept out of the RecursiveReadonly above: TeamPadInfo is already recursively readonly on its\n\t\t// own, and re-wrapping a Record keyed by a still-generic type (TeamInfo["name"]) breaks indexing.\n\t\t/** Block coordinates representing the start and the end of the team pads. Offset from the lowest corner of the map (after rounding outwards). If not provided, team choosing will be disabled. */\n\t\tteamPads?: Record<TeamInfo["name"], TeamPadInfo>\n\t}\n\t/** Block coordinates representing the start and the end of the play area. These will be rounded outwards to the nearest chunk boundary */\n\tplayAreaRect: readonly [Pos, Pos]\n\t/** Maximum number of spectators allowed in the game */\n\tmaxSpectators?: number\n\t/** The number of seconds to wait before resetting the game after the game finishes */\n\temptyLobbyStartInSecs?: number\n\t/** The number of seconds to wait before starting the game when the lobby is full */\n\tfullLobbyStartInSecs?: number\n\t/** The number of seconds to wait before resetting the game after the game finishes */\n\tgameResetInSecs?: number\n\t/** Enable Map Voting - If enabled, players will be able to vote for the next map to play. */\n\tmapVotingEnabled?: boolean\n\t/** Function to call when the game starts */\n\tonStart?: () => void\n\t/** Function to call when the game finishes */\n\tonFinish?: (winningTeam: TeamInfo) => void\n\t/** Function to get the RightInfoText for a player */\n\tgetRightInfoText?: (player: SessionBasedPlayer<TeamInfo, MapInfo>) => string | CustomTextStyling | null\n\t/** The constructor for the player class. This should be a class that extends SessionBasedPlayer */\n\tplayerConstructor?: Constructor<Player>\n}\n\nexport type MaybeRecursiveReadonly<T> = RecursiveReadonly<T> | T\n'
+        },
+        dependencies: ["helpers"],
+        bundledSource: 'var __defProp = Object.defineProperty;\nvar __getOwnPropDesc = Object.getOwnPropertyDescriptor;\nvar __getOwnPropNames = Object.getOwnPropertyNames;\nvar __hasOwnProp = Object.prototype.hasOwnProperty;\nvar __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;\nvar __export = (target, all) => {\n  for (var name in all)\n    __defProp(target, name, { get: all[name], enumerable: true });\n};\nvar __copyProps = (to, from, except, desc) => {\n  if (from && typeof from === "object" || typeof from === "function") {\n    for (let key of __getOwnPropNames(from))\n      if (!__hasOwnProp.call(to, key) && key !== except)\n        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });\n  }\n  return to;\n};\nvar __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);\nvar __publicField = (obj, key, value) => __defNormalProp(obj, typeof key !== "symbol" ? key + "" : key, value);\n\n// world-code-plugin:index.ts\nvar index_exports = {};\n__export(index_exports, {\n  SessionBasedGame: () => SessionBasedGame2,\n  SessionBasedPlayer: () => SessionBasedPlayer,\n  createGame: () => createGame\n});\nmodule.exports = __toCommonJS(index_exports);\n\n// world-code-plugin:helpers.ts\nfunction style(msg, colour) {\n  return [{ str: msg, style: { colour } }];\n}\nfunction roundOutwardsToChunkBoundary(rect) {\n  const { low, high } = getLowHigh(rect);\n  return [\n    [Math.floor(low[0] / 32) * 32, Math.floor(low[1] / 32) * 32, Math.floor(low[2] / 32) * 32],\n    [Math.ceil(high[0] / 32) * 32, Math.ceil(high[1] / 32) * 32, Math.ceil(high[2] / 32) * 32]\n  ];\n}\nfunction getDimensions(rect) {\n  const [pos1, pos2] = rect;\n  return {\n    l: Math.abs(pos1[0] - pos2[0]),\n    w: Math.abs(pos1[1] - pos2[1]),\n    h: Math.abs(pos1[2] - pos2[2])\n  };\n}\nfunction getLowHigh(rect) {\n  const [pos1, pos2] = rect;\n  return {\n    low: [Math.min(pos1[0], pos2[0]), Math.min(pos1[1], pos2[1]), Math.min(pos1[2], pos2[2])],\n    high: [Math.max(pos1[0], pos2[0]), Math.max(pos1[1], pos2[1]), Math.max(pos1[2], pos2[2])]\n  };\n}\nfunction getSourceRect(source) {\n  if (source.schematic !== void 0) {\n    return roundOutwardsToChunkBoundary([[0, 0, 0], api.getSchematicDimensions(source.schematic)]);\n  }\n  return roundOutwardsToChunkBoundary(source.rect);\n}\nfunction preloadRect(rect) {\n  const { low: mapLow, high: mapHigh } = getLowHigh(rect);\n  for (let x = mapLow[0]; x < mapHigh[0]; x += 32) {\n    for (let y = mapLow[1]; y < mapHigh[1]; y += 32) {\n      for (let z = mapLow[2]; z < mapHigh[2]; z += 32) {\n        api.getBlock(x, y, z);\n      }\n    }\n  }\n}\nfunction numToTwoDigStr(n) {\n  return (n < 10 ? "0" : "") + n;\n}\nfunction displayMs(ms) {\n  const totalS = Math.ceil(ms / 1e3);\n  const hours = Math.floor(totalS / 3600);\n  const min = Math.floor(totalS % 3600 / 60);\n  const sec = Math.floor(totalS % 60);\n  if (hours > 0) {\n    return `${hours}:${numToTwoDigStr(min)}:${numToTwoDigStr(sec)}`;\n  }\n  return `${min}:${numToTwoDigStr(sec)}`;\n}\n\n// world-code-plugin:SessionBasedPlayer.ts\nvar SPECTATOR_OPACITY = 0.5;\nvar SessionBasedPlayer = class {\n  constructor(playerId, game2) {\n    __publicField(this, "playerId", playerId);\n    __publicField(this, "game", game2);\n    __publicField(this, "isSpectating", true);\n    __publicField(this, "team", null);\n    __publicField(this, "requestedTeam", null);\n    __publicField(this, "qTextId", null);\n    api.setPlayerGamemode(this.playerId, "survival");\n    this.startSpectating();\n    this.spawn();\n  }\n  spawn() {\n    const spawnPosition = this.onRespawnRequest();\n    if (spawnPosition) {\n      api.setPosition(this.playerId, spawnPosition);\n    }\n  }\n  /**\n   * Sets the player as playing the game, setting their health, shields, and other settings.\n   * Automatically called at the start of a game for players assigned to a team.\n   */\n  startPlaying() {\n    this.isSpectating = false;\n    const maxHealth = api.getClientOption(this.playerId, "maxHealth");\n    api.setHealth(this.playerId, maxHealth);\n    if (api.getHealth(this.playerId) !== null) {\n      api.setShieldAmount(this.playerId, api.getClientOption(this.playerId, "initialShield"));\n    }\n    api.setClientOptions(this.playerId, {\n      initialHealth: maxHealth,\n      creative: false,\n      canAltAction: true,\n      canChange: false,\n      useFullInventory: true,\n      cantBreakError: "",\n      cantBuildError: [{ str: { translationKey: "general:cantBuildHere" } }],\n      canPickUpItems: true,\n      autoRespawn: true,\n      secsToRespawn: 5,\n      respawnButtonText: "sessionBasedGame:spectate",\n      usePlayAgainButton: true\n    });\n    this.updateOtherEntitySettings(false);\n    api.setCanChangeBlockRect(this.playerId, ...this.game.gameOptions.playAreaRect);\n    if (this.team) {\n      api.setTargetedPlayerSettingForEveryone(this.playerId, "killfeedColour", this.team.colour, true);\n      api.setTargetedPlayerSettingForEveryone(this.playerId, "colorInLobbyLeaderboard", this.team.colour, true);\n    }\n    this.spawn();\n  }\n  /**\n   * Sets the player as spectating the game, resetting their health, shields, and other settings.\n   * Automatically called at the start of a game for players not assigned to a team.\n   * Call this function to turn a player into a spectator (for example, once they die).\n   */\n  startSpectating() {\n    this.isSpectating = true;\n    this.team = null;\n    const isBeforeGame = this.game.gamePhase === "beforeGame";\n    api.setClientOptions(this.playerId, {\n      creative: !isBeforeGame,\n      useFullInventory: false,\n      canAltAction: isBeforeGame,\n      canChange: false,\n      cantBreakError: [\n        { str: { translationKey: "sessionBasedGame:cantChangeBlocksWhileSpectating" }, style: { colour: this.game.messageColours.error } }\n      ],\n      cantBuildError: [\n        { str: { translationKey: "sessionBasedGame:cantChangeBlocksWhileSpectating" }, style: { colour: this.game.messageColours.error } }\n      ],\n      canPickUpItems: true,\n      autoRespawn: false,\n      secsToRespawn: 3,\n      respawnButtonText: isBeforeGame ? "general:respawn" : "sessionBasedGame:spectate",\n      usePlayAgainButton: true\n    });\n    api.setEveryoneSettingForPlayer(this.playerId, "canSee", true);\n    this.updateOtherEntitySettings(true);\n    api.resetCanChangeBlockRect(this.playerId, ...this.game.gameOptions.playAreaRect);\n    for (const effect of api.getEffects(this.playerId)) {\n      api.removeEffect(this.playerId, effect);\n    }\n    api.clearInventory(this.playerId);\n    this.game.checkWin();\n  }\n  updateOtherEntitySettings(isSpectating) {\n    const fadeSpectators = this.game.spectatorsAreFaded();\n    for (const player of this.game.getPlayers()) {\n      const canAttack = !isSpectating && !player.isSpectating && (this.playerId === player.playerId || this.team !== player.team);\n      api.setOtherEntitySetting(this.playerId, player.playerId, "canAttack", canAttack);\n      api.setOtherEntitySetting(player.playerId, this.playerId, "canAttack", canAttack);\n      api.setOtherEntitySetting(this.playerId, player.playerId, "canSee", isSpectating || !player.isSpectating);\n      api.setOtherEntitySetting(player.playerId, this.playerId, "canSee", player.isSpectating || !isSpectating);\n      api.setOtherEntitySetting(player.playerId, this.playerId, "opacity", fadeSpectators && isSpectating ? SPECTATOR_OPACITY : 1);\n      if (player.playerId !== this.playerId && fadeSpectators && player.isSpectating) {\n        api.setOtherEntitySetting(this.playerId, player.playerId, "opacity", SPECTATOR_OPACITY);\n      }\n    }\n  }\n  onMessage() {\n    if (this.game.gamePhase === "beforeGame") {\n      return void 0;\n    }\n    const team = this.team;\n    if (!team) {\n      return [\n        style("[", this.game.messageColours.info),\n        style({ translationKey: "sessionBasedGame:spectator" }, this.game.messageColours.info),\n        style("]", this.game.messageColours.info)\n      ];\n    }\n    return [style("[", team.colour), style(team.name, team.colour), style("]", team.colour)];\n  }\n  onRespawnRequest() {\n    let spawnArea;\n    if (this.team && this.game.map?.teams[this.team.name]) {\n      spawnArea = this.game.map.teams[this.team.name];\n    } else if (this.game.gameOptions.lobby) {\n      spawnArea = this.game.gameOptions.lobby;\n    } else {\n      return void 0;\n    }\n    const { spawn, spawnFacing } = spawnArea;\n    const { low: playAreaLow } = getLowHigh(this.game.gameOptions.playAreaRect);\n    const playAreaSpawn = [playAreaLow[0] + spawn[0] + 0.5, playAreaLow[1] + spawn[1] + 0.5, playAreaLow[2] + spawn[2] + 0.5];\n    api.setVelocity(this.playerId, 0, 0, 0);\n    api.setCameraDirection(this.playerId, spawnFacing);\n    return playAreaSpawn;\n  }\n  /**\n   * Gets the position of the player relative to the play area.\n   * @returns The position of the player relative to the play area.\n   */\n  getPositionInPlayArea() {\n    const { low: playAreaLow } = getLowHigh(this.game.gameOptions.playAreaRect);\n    const position = api.getPosition(this.playerId);\n    return [position[0] - playAreaLow[0], position[1] - playAreaLow[1], position[2] - playAreaLow[2]];\n  }\n};\n\n// world-code-plugin:MapVoter.ts\nvar import_helpers2 = require("@plugins/helpers");\nvar MAP_VOTING_CATEGORY = "__SBG_MAP_VOTING__";\nvar MAP_VOTING_ITEM_PREFIX = "__SBG_MAP_";\nvar MAP_OPTION_COUNT = 4;\nvar MapVoter = class {\n  constructor(maps, players) {\n    __publicField(this, "maps", maps);\n    __publicField(this, "players", players);\n    __publicField(this, "possibleMapOptions", []);\n    __publicField(this, "mapVotes", {});\n    __publicField(this, "mapVotingActive", false);\n  }\n  createMapVoting() {\n    if (this.mapVotingActive) {\n      return;\n    }\n    this.mapVotingActive = true;\n    api.configureShopCategory(MAP_VOTING_CATEGORY, {\n      customTitle: "Map Voting",\n      sortPriority: 0.5\n    });\n    for (const map of this.possibleMapOptions) {\n      api.deleteShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`);\n    }\n    const possibleOptions = this.maps.slice();\n    (0, import_helpers2.shuffleArray)(possibleOptions);\n    this.possibleMapOptions = possibleOptions.slice(0, MAP_OPTION_COUNT);\n    for (const map of this.possibleMapOptions) {\n      api.createShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n        image: map.icon,\n        customTitle: map.name,\n        canBuy: true,\n        buyButtonText: "Votes: 0"\n      });\n    }\n    (0, import_helpers2.setTimeout)(() => {\n      for (const playerId in this.players) {\n        api.openShop(playerId, false, MAP_VOTING_CATEGORY);\n      }\n    }, 100);\n  }\n  onMapVote(playerId, categoryKey, shopItemKey) {\n    if (categoryKey !== MAP_VOTING_CATEGORY) {\n      return;\n    }\n    if (!this.mapVotingActive) {\n      return;\n    }\n    if (!shopItemKey.startsWith(MAP_VOTING_ITEM_PREFIX)) {\n      return;\n    }\n    const mapName = shopItemKey.replace(MAP_VOTING_ITEM_PREFIX, "");\n    if (!this.possibleMapOptions.some((map) => {\n      return map.name === mapName;\n    })) {\n      return;\n    }\n    const hadVotedBefore = !!this.mapVotes[playerId];\n    this.mapVotes[playerId] = mapName;\n    this.updateMapVotingForPlayer(playerId);\n    this.updateMapCountsForEveryone();\n    if (!hadVotedBefore) {\n      api.openShop(playerId, true);\n    }\n  }\n  onPlayerJoin(playerId) {\n    if (!this.mapVotingActive) {\n      return;\n    }\n    this.updateMapVotingForPlayer(playerId);\n    (0, import_helpers2.setTimeout)(\n      () => {\n        api.openShop(playerId, false, MAP_VOTING_CATEGORY);\n      },\n      100,\n      playerId\n    );\n  }\n  onPlayerLeave(playerId) {\n    if (!this.mapVotingActive) {\n      return;\n    }\n    delete this.mapVotes[playerId];\n    this.updateMapCountsForEveryone();\n  }\n  updateMapCountsForEveryone() {\n    for (const map of this.possibleMapOptions) {\n      const votes = Object.values(this.mapVotes).filter((v) => {\n        return v === map.name;\n      }).length;\n      api.updateShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n        buyButtonText: `Votes: ${votes}`\n      });\n    }\n  }\n  updateMapVotingForPlayer(playerId) {\n    api.configureShopCategoryForPlayer(playerId, MAP_VOTING_CATEGORY, {\n      redDot: !this.mapVotes[playerId]\n    });\n    for (const map of this.possibleMapOptions) {\n      api.updateShopItemForPlayer(playerId, MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n        canBuy: this.mapVotes[playerId] !== map.name,\n        isSelected: this.mapVotes[playerId] === map.name\n      });\n    }\n  }\n  endMapVoting() {\n    if (!this.mapVotingActive) {\n      return;\n    }\n    this.mapVotingActive = false;\n    for (const map of this.possibleMapOptions) {\n      api.deleteShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`);\n    }\n    this.possibleMapOptions = [];\n    this.mapVotes = {};\n  }\n  chooseMap() {\n    if (!this.mapVotingActive) {\n      return null;\n    }\n    const votedPlayers = Object.keys(this.mapVotes);\n    if (votedPlayers.length === 0) {\n      return (0, import_helpers2.getRandomItem)(this.possibleMapOptions);\n    }\n    const randomPlayer = (0, import_helpers2.getRandomItem)(votedPlayers);\n    const choice = this.mapVotes[randomPlayer];\n    return this.maps.find((map) => {\n      return map.name === choice;\n    });\n  }\n};\n\n// world-code-plugin:SessionBasedGame.ts\nvar import_helpers4 = require("@plugins/helpers");\nvar SessionBasedGame2 = class {\n  constructor(gameOptions) {\n    __publicField(this, "gameOptions", gameOptions);\n    __publicField(this, "gamePhase", "beforeGame");\n    __publicField(this, "startingRound", false);\n    __publicField(this, "players", {});\n    __publicField(this, "map", null);\n    __publicField(this, "gameStartTime", 0);\n    __publicField(this, "startGameAt", Infinity);\n    __publicField(this, "endGameAt", Infinity);\n    __publicField(this, "mapVoter");\n    /** Bumped by each loadMap, so a paste or clear still waiting on a chunk to load can\'t overwrite the next map */\n    __publicField(this, "mapLoadGeneration", 0);\n    __publicField(this, "messageColours", {\n      error: "#ff0000",\n      success: "#00ff00",\n      info: "#ffffff"\n    });\n    this.mapVoter = new MapVoter(this.gameOptions.maps, this.players);\n    this.resetGame(false);\n    (0, import_helpers4.setInterval)(() => {\n      this.sendRightInfoText();\n    }, 1e3);\n  }\n  get playersForFullLobby() {\n    return this.gameOptions.teams.reduce((a, b) => {\n      return a + b.maxPlayers;\n    }, 0);\n  }\n  get playerCount() {\n    return Object.keys(this.players).length;\n  }\n  /**\n   * Gets the player object for a given player ID.\n   * @param playerId The player ID to get the player for\n   */\n  getPlayer(playerId) {\n    return this.players[playerId];\n  }\n  /**\n   * Gets all the players in the game, including spectators.\n   * @returns An iterator of all the players in the game.\n   */\n  *getPlayers() {\n    for (const playerId in this.players) {\n      yield this.players[playerId];\n    }\n  }\n  getStartingInText() {\n    if (this.gamePhase !== "beforeGame") {\n      return [];\n    }\n    const timeLeft = this.startGameAt - api.now();\n    if (timeLeft < 0) {\n      return [];\n    }\n    return [\n      ...style({ translationKey: "sessionBasedGame:startingIn" }, this.messageColours.info),\n      " ",\n      ...style(`${displayMs(timeLeft)}`, timeLeft < 1e4 ? this.messageColours.success : this.messageColours.info)\n    ];\n  }\n  /**\n   * Gives all players coloured armour based on their team name. Spectators will get black armour.\n   * If their team name is not a valid colour, they will be skipped.\n   */\n  giveColouredArmourToEveryone() {\n    for (const playerId in this.players) {\n      const player = this.players[playerId];\n      const prefix = player.team ? player.team.name : "Black";\n      try {\n        api.setItemSlot(playerId, 46, `${prefix} Wood Helmet`);\n        api.setItemSlot(playerId, 47, `${prefix} Wood Chestplate`);\n        api.setItemSlot(playerId, 48, `${prefix} Wood Gauntlets`);\n        api.setItemSlot(playerId, 49, `${prefix} Wood Leggings`);\n        api.setItemSlot(playerId, 50, `${prefix} Wood Boots`);\n      } catch (e) {\n        api.log(`Error giving coloured armour to player ${playerId}: ${e}`);\n      }\n    }\n  }\n  onPlayerJoin(playerId) {\n    this.players[playerId] = new this.gameOptions.playerConstructor(playerId, this);\n    this.mapVoter.onPlayerJoin(playerId);\n    this.updateTimeTillStart();\n  }\n  onPlayerLeave(playerId) {\n    if (!this.players[playerId]) {\n      return;\n    }\n    if (this.gamePhase === "beforeGame") {\n      const requestedTeam = this.players[playerId].requestedTeam;\n      if (requestedTeam) {\n        this.placeTeamPad(requestedTeam.name, false);\n      }\n    }\n    delete this.players[playerId];\n    this.checkWin();\n    this.mapVoter.onPlayerLeave(playerId);\n  }\n  onPlayerDie(playerId) {\n    this.checkWin();\n  }\n  checkWin() {\n    if (this.gamePhase !== "inGame") {\n      return;\n    }\n    const teamsAlive = this.getTeamsAlive();\n    if (teamsAlive.length === 1) {\n      this.makeTeamWin(teamsAlive[0]);\n    }\n  }\n  onPlayerChat(playerId, message) {\n    return this.players[playerId].onMessage();\n  }\n  onPlayerBoughtShopItem(playerId, categoryKey, itemKey) {\n    this.mapVoter.onMapVote(playerId, categoryKey, itemKey);\n  }\n  /**\n   * A match\'s spectators may not hit mobs: each new mob turns every player\'s canAttack on for it, so the spectator\'s own\n   * canAttack settings can\'t stop them. Lobby players, who also carry isSpectating, still may.\n   */\n  onPlayerDamagingMob(playerId) {\n    if (this.gamePhase !== "beforeGame" && this.players[playerId]?.isSpectating) {\n      return "preventDamage";\n    }\n    return void 0;\n  }\n  tick() {\n    this.checkGameTransition();\n  }\n  getTeamsAlive() {\n    const teamsAlive = [];\n    for (const playerId in this.players) {\n      const player = this.players[playerId];\n      if (player.team && !teamsAlive.includes(player.team)) {\n        teamsAlive.push(player.team);\n      }\n    }\n    return teamsAlive;\n  }\n  updateTimeTillStart() {\n    if (this.gamePhase === "beforeGame" && this.playerCount >= this.playersForFullLobby) {\n      this.setStartGame(this.gameOptions.fullLobbyStartInSecs);\n    }\n  }\n  setStartGame(startInSecs) {\n    const newStartAt = api.now() + startInSecs * 1e3;\n    this.startGameAt = Math.min(this.startGameAt, newStartAt);\n    api.broadcastMessage(style(`Starting in ${startInSecs}s...`, this.messageColours.info));\n  }\n  checkGameTransition() {\n    if (this.gamePhase === "beforeGame") {\n      const timeLeft = this.startGameAt - api.now();\n      if (timeLeft < 0) {\n        if (this.playerCount < 2) {\n          api.broadcastMessage(style("Not enough players to start game", this.messageColours.error));\n          this.startGameAt = Infinity;\n          this.setStartGame(this.gameOptions.emptyLobbyStartInSecs);\n        } else {\n          this.startGame();\n        }\n        return;\n      } else if (timeLeft < 5e3) {\n        const secsLeft = Math.ceil(timeLeft / 1e3);\n        for (const playerId in this.players) {\n          api.setClientOption(playerId, "middleTextUpper", style(`Game starts in ${secsLeft} seconds`, this.messageColours.info));\n        }\n      } else {\n        for (const playerId in this.players) {\n          api.setClientOption(playerId, "middleTextUpper", []);\n        }\n      }\n    }\n    if (this.gamePhase === "gameFinished") {\n      const timeLeft = this.endGameAt - api.now();\n      if (timeLeft < 0) {\n        this.resetGame(true);\n      } else if (timeLeft < 5e3) {\n        const secsLeft = Math.ceil(timeLeft / 1e3);\n        for (const playerId in this.players) {\n          api.setClientOption(playerId, "middleTextUpper", style(`Game ends in ${secsLeft} seconds`, this.messageColours.info));\n        }\n      }\n    }\n  }\n  sendRightInfoText() {\n    for (const playerId in this.players) {\n      const rightInfoText = this.gameOptions.getRightInfoText(this.players[playerId]);\n      if (rightInfoText) {\n        api.setClientOption(playerId, "RightInfoText", rightInfoText);\n      }\n    }\n  }\n  loadMap(source) {\n    const rect = getSourceRect(source);\n    const mapDimensions = getDimensions(rect);\n    const { low: mapLow } = getLowHigh(rect);\n    const { low: playAreaLow, high: playAreaHigh } = getLowHigh(this.gameOptions.playAreaRect);\n    const generation = ++this.mapLoadGeneration;\n    const isCurrent = () => {\n      return generation === this.mapLoadGeneration;\n    };\n    for (let x = 0; x < mapDimensions.l; x += 32) {\n      for (let y = 0; y < mapDimensions.w; y += 32) {\n        for (let z = 0; z < mapDimensions.h; z += 32) {\n          const mapChunkPos = [mapLow[0] + x, mapLow[1] + y, mapLow[2] + z];\n          const playAreaChunkPos = [playAreaLow[0] + x, playAreaLow[1] + y, playAreaLow[2] + z];\n          if (source.schematic !== void 0) {\n            api.setChunkAsSchematic(source.schematic, mapChunkPos, playAreaChunkPos);\n          } else {\n            (0, import_helpers4.forceLoadChunk)(mapChunkPos[0], mapChunkPos[1], mapChunkPos[2], () => {\n              if (isCurrent()) {\n                api.copyChunk(mapChunkPos, playAreaChunkPos);\n              }\n            });\n          }\n        }\n      }\n    }\n    const mapEnd = [playAreaLow[0] + mapDimensions.l, playAreaLow[1] + mapDimensions.w, playAreaLow[2] + mapDimensions.h];\n    clearPlayAreaOutsideSource(playAreaLow, playAreaHigh, mapEnd, isCurrent);\n  }\n  startGame() {\n    api.setMaxPlayers(1, this.playersForFullLobby + this.gameOptions.maxSpectators);\n    this.assignTeams();\n    this.map = null;\n    if (this.gameOptions.mapVotingEnabled) {\n      this.map = this.mapVoter.chooseMap();\n      this.mapVoter.endMapVoting();\n    }\n    if (!this.map) {\n      this.map = (0, import_helpers4.getRandomItem)(this.gameOptions.maps);\n    }\n    this.startingRound = true;\n    try {\n      for (const playerId in this.players) {\n        api.setClientOption(playerId, "middleTextUpper", []);\n        if (this.players[playerId].team) {\n          this.players[playerId].startPlaying();\n        } else {\n          this.players[playerId].startSpectating();\n        }\n      }\n      this.loadMap(this.map.source);\n      this.gameStartTime = api.now();\n      this.gamePhase = "inGame";\n    } finally {\n      this.startingRound = false;\n    }\n    this.gameOptions.onStart();\n  }\n  /**\n   * Whether spectators should render faded. gamePhase can\'t be read directly: it only flips to\n   * "inGame" once startGame() has started every player, and the sit-out spectators it makes\n   * along the way need fading too.\n   */\n  spectatorsAreFaded() {\n    return this.startingRound || this.gamePhase === "inGame";\n  }\n  assignTeams() {\n    const teamCounts = Object.fromEntries(\n      this.gameOptions.teams.map((team) => {\n        return [team.name, 0];\n      })\n    );\n    const requestedPlayers = [];\n    const unrequestedPlayers = [];\n    for (const playerId in this.players) {\n      const player = this.players[playerId];\n      if (player.requestedTeam) {\n        requestedPlayers.push(playerId);\n      } else {\n        unrequestedPlayers.push(playerId);\n      }\n    }\n    (0, import_helpers4.shuffleArray)(unrequestedPlayers);\n    const playerIds = [...requestedPlayers, ...unrequestedPlayers];\n    for (const playerId of playerIds) {\n      const player = this.players[playerId];\n      if (player.requestedTeam) {\n        player.team = player.requestedTeam;\n        teamCounts[player.requestedTeam.name]++;\n        continue;\n      }\n      let smallestTeamPlayers = Infinity;\n      let smallestTeam = null;\n      for (const team of this.gameOptions.teams) {\n        const numOnTeam = teamCounts[team.name];\n        if (numOnTeam < smallestTeamPlayers && numOnTeam < team.maxPlayers) {\n          smallestTeamPlayers = numOnTeam;\n          smallestTeam = team;\n        }\n      }\n      if (smallestTeam === null) {\n        continue;\n      }\n      this.players[playerId].team = smallestTeam;\n      teamCounts[smallestTeam.name]++;\n    }\n  }\n  /**\n   * Manually sets a team to win the game. Will begin the game reset timer to restart the game.#\n   * Automatically called when there is only one team left.\n   * @param winningTeam - The team object that won the game.\n   */\n  makeTeamWin(winningTeam) {\n    if (this.gamePhase !== "inGame") {\n      return;\n    }\n    this.gamePhase = "gameFinished";\n    this.gameOptions.onFinish(winningTeam);\n    this.endGameAt = api.now() + this.gameOptions.gameResetInSecs * 1e3;\n  }\n  resetGame(restart) {\n    this.gamePhase = "beforeGame";\n    this.startGameAt = Infinity;\n    this.endGameAt = Infinity;\n    for (const playerId in this.players) {\n      const player = this.players[playerId];\n      player.startSpectating();\n      player.requestedTeam = null;\n      if (restart) {\n        api.killLifeform(playerId);\n      }\n    }\n    api.setMaxPlayers(this.playersForFullLobby, this.playersForFullLobby + this.gameOptions.maxSpectators);\n    this.loadMap(this.gameOptions.lobby.source);\n    if (this.gameOptions.lobby.teamPads) {\n      this.placeTeamPads();\n    }\n    this.setStartGame(this.gameOptions.emptyLobbyStartInSecs);\n    if (this.gameOptions.mapVotingEnabled) {\n      this.mapVoter.createMapVoting();\n    }\n  }\n  onBlockStandStart(playerId, x, y, z, blockName) {\n    if (!this.gameOptions.lobby.teamPads) {\n      return;\n    }\n    if (this.gamePhase !== "beforeGame") {\n      return;\n    }\n    const player = this.players[playerId];\n    let team = null;\n    const { low: playAreaLow, high: playAreaHigh } = getLowHigh(this.gameOptions.playAreaRect);\n    for (const teamPadName in this.gameOptions.lobby.teamPads) {\n      const teamPadInfo = this.gameOptions.lobby.teamPads[teamPadName];\n      const { low: rectLow, high: rectHigh } = getLowHigh(teamPadInfo.rect);\n      rectLow[0] += playAreaLow[0];\n      rectLow[1] += playAreaLow[1];\n      rectLow[2] += playAreaLow[2];\n      rectHigh[0] += playAreaLow[0];\n      rectHigh[1] += playAreaLow[1];\n      rectHigh[2] += playAreaLow[2];\n      if (api.isInsideRect([x, y, z], rectLow, rectHigh)) {\n        team = this.gameOptions.teams.find((team2) => {\n          return team2.name === teamPadName;\n        });\n        break;\n      }\n    }\n    if (!team) {\n      return;\n    }\n    const oldTeam = player.requestedTeam;\n    if (oldTeam === team) {\n      return;\n    }\n    let requestCount = 0;\n    for (const playerId2 in this.players) {\n      const player2 = this.players[playerId2];\n      if (player2.requestedTeam === team) {\n        requestCount++;\n      }\n    }\n    if (player.qTextId) {\n      api.removeFromQueue(player.qTextId);\n    }\n    if (requestCount >= team.maxPlayers) {\n      if (player.requestedTeam !== team) {\n        player.qTextId = api.queueMiddleTextLower(playerId, style(`${team.name} team is full`, this.messageColours.error), 1e3);\n      }\n      this.placeTeamPad(team.name, true);\n      return;\n    }\n    player.requestedTeam = team;\n    player.qTextId = api.queueMiddleTextLower(playerId, style(`${team.name} team selected`, this.messageColours.success), 1e3);\n    if (oldTeam !== team) {\n      if (oldTeam) {\n        this.placeTeamPad(oldTeam.name, false);\n      }\n      const isFull = requestCount + 1 >= team.maxPlayers;\n      this.placeTeamPad(team.name, isFull);\n    }\n  }\n  placeTeamPad(teamName, full) {\n    const { low: playAreaLow } = getLowHigh(this.gameOptions.playAreaRect);\n    const { rect, emptyBlock, fullBlock } = this.gameOptions.lobby.teamPads[teamName];\n    const { low: rectLow, high: rectHigh } = getLowHigh(rect);\n    for (let x = rectLow[0] + playAreaLow[0]; x <= rectHigh[0] + playAreaLow[0]; x += 32) {\n      for (let y = rectLow[1] + playAreaLow[1]; y <= rectHigh[1] + playAreaLow[1]; y += 32) {\n        for (let z = rectLow[2] + playAreaLow[2]; z <= rectHigh[2] + playAreaLow[2]; z += 32) {\n          (0, import_helpers4.forceLoadChunk)(x, y, z, () => {\n            const endX = Math.min(x + 31, rectHigh[0] + playAreaLow[0]);\n            const endY = Math.min(y + 31, rectHigh[1] + playAreaLow[1]);\n            const endZ = Math.min(z + 31, rectHigh[2] + playAreaLow[2]);\n            fillBox([x, y, z], [endX, endY, endZ], full ? fullBlock : emptyBlock);\n          });\n        }\n      }\n    }\n  }\n  placeTeamPads() {\n    for (const teamName in this.gameOptions.lobby.teamPads) {\n      this.placeTeamPad(teamName, false);\n    }\n  }\n};\nfunction clearPlayAreaOutsideSource(low, high, sourceHigh, isCurrent) {\n  if (!(low[0] < high[0] && low[1] < high[1] && low[2] < high[2])) {\n    return;\n  }\n  fillBox([high[0], low[1], low[2]], [high[0], high[1], high[2]], "Air");\n  fillBox([low[0], high[1], low[2]], [high[0] - 1, high[1], high[2]], "Air");\n  fillBox([low[0], low[1], high[2]], [high[0] - 1, high[1] - 1, high[2]], "Air");\n  const chunks = [];\n  for (let x = low[0]; x < high[0]; x += 32) {\n    for (let y = low[1]; y < high[1]; y += 32) {\n      for (let z = low[2]; z < high[2]; z += 32) {\n        if (x < sourceHigh[0] && y < sourceHigh[1] && z < sourceHigh[2]) {\n          continue;\n        }\n        chunks.push([x, y, z]);\n      }\n    }\n  }\n  if (chunks.length === 0) {\n    return;\n  }\n  const clear = () => {\n    if (!isCurrent()) {\n      return;\n    }\n    const emptyChunk = chunks.find((chunk) => {\n      return api.getBlock(chunk[0], chunk[1], chunk[2]) !== "Unloaded";\n    });\n    if (!emptyChunk) {\n      (0, import_helpers4.setTimeout)(clear, 100);\n      return;\n    }\n    fillBox(emptyChunk, [emptyChunk[0] + 31, emptyChunk[1] + 31, emptyChunk[2] + 31], "Air");\n    for (const chunk of chunks) {\n      if (chunk !== emptyChunk) {\n        api.copyChunk(emptyChunk, chunk);\n      }\n    }\n  };\n  clear();\n}\nfunction fillBox(pos1, pos2, block) {\n  const maxRectVol = 360;\n  const {\n    low: [x1, y1, z1],\n    high: [x2, y2, z2]\n  } = getLowHigh([pos1, pos2]);\n  const zSizeFull = z2 - z1 + 1;\n  const zStep = Math.min(zSizeFull, maxRectVol);\n  for (let z = z1; z <= z2; z += zStep) {\n    const zEnd = Math.min(z2, z + zStep - 1);\n    const zSize = zEnd - z + 1;\n    const yStep = Math.max(1, Math.floor(maxRectVol / zSize));\n    for (let y = y1; y <= y2; y += yStep) {\n      const yEnd = Math.min(y2, y + yStep - 1);\n      const yz = (yEnd - y + 1) * zSize;\n      const xStep = Math.max(1, Math.floor(maxRectVol / yz));\n      for (let x = x1; x <= x2; x += xStep) {\n        const xEnd = Math.min(x2, x + xStep - 1);\n        api.setBlockRect([x, y, z], [xEnd, yEnd, zEnd], block);\n      }\n    }\n  }\n}\n\n// world-code-plugin:index.ts\nvar game = null;\nonPlayerJoin = (playerId) => {\n  game?.onPlayerJoin(playerId);\n};\nonPlayerLeave = (playerId) => {\n  game?.onPlayerLeave(playerId);\n};\ntick = () => {\n  game?.tick();\n};\nonPlayerChat = (playerId, message) => {\n  return game?.onPlayerChat(playerId, message);\n};\nonMobKilledPlayer = (mobId, playerId) => {\n  game?.onPlayerDie(playerId);\n};\nonPlayerKilledOtherPlayer = (killerId, victimId) => {\n  game?.onPlayerDie(victimId);\n};\nonRespawnRequest = (playerId) => {\n  return game?.getPlayer(playerId)?.onRespawnRequest();\n};\nonPlayerDamagingMob = (playerId) => {\n  return game?.onPlayerDamagingMob(playerId);\n};\nonPlayerBoughtShopItem = (playerId, categoryKey, itemKey) => {\n  game?.onPlayerBoughtShopItem(playerId, categoryKey, itemKey);\n};\nonBlockStandStart = (playerId, x, y, z, blockName) => {\n  game?.onBlockStandStart(playerId, x, y, z, blockName);\n};\nfunction createGame(opts) {\n  if (game) {\n    throw new Error("Game already setup");\n  }\n  if (opts.maps.length === 0) {\n    throw new Error("No maps provided");\n  }\n  if (opts.teams.length < 2) {\n    throw new Error(`At least 2 teams are required (got ${opts.teams.length})`);\n  }\n  for (const team of opts.teams) {\n    if (team.maxPlayers < 1) {\n      throw new Error(`Team ${team.name} max players must be at least 1`);\n    }\n  }\n  opts.playAreaRect = roundOutwardsToChunkBoundary(opts.playAreaRect);\n  const playAreaDimensions = getDimensions(opts.playAreaRect);\n  preloadRect(opts.playAreaRect);\n  const newMaps = [];\n  for (const map of opts.maps) {\n    const newMap = {\n      ...map,\n      source: map.source.schematic !== void 0 ? map.source : { ...map.source, rect: roundOutwardsToChunkBoundary(map.source.rect) }\n    };\n    const mapDimensions = getDimensions(getSourceRect(newMap.source));\n    if (mapDimensions.l > playAreaDimensions.l || mapDimensions.w > playAreaDimensions.w || mapDimensions.h > playAreaDimensions.h) {\n      throw new Error(`Map ${map.name} is too large for play area`);\n    }\n    if (newMap.source.schematic === void 0) {\n      preloadRect(newMap.source.rect);\n    }\n    newMaps.push(newMap);\n  }\n  opts.maps = newMaps;\n  opts.lobby = {\n    ...opts.lobby,\n    source: opts.lobby.source.schematic !== void 0 ? opts.lobby.source : { ...opts.lobby.source, rect: roundOutwardsToChunkBoundary(opts.lobby.source.rect) }\n  };\n  const lobbyDimensions = getDimensions(getSourceRect(opts.lobby.source));\n  if (lobbyDimensions.l > playAreaDimensions.l || lobbyDimensions.w > playAreaDimensions.w || lobbyDimensions.h > playAreaDimensions.h) {\n    throw new Error(`Lobby is too large for play area`);\n  }\n  if (opts.lobby.source.schematic === void 0) {\n    preloadRect(opts.lobby.source.rect);\n  }\n  const newGame = new SessionBasedGame2({\n    ...defaultSessionBasedGameSetupOptions,\n    ...opts\n  });\n  game = newGame;\n  return newGame;\n}\nvar defaultSessionBasedGameSetupOptions = {\n  maxSpectators: 10,\n  emptyLobbyStartInSecs: 60,\n  fullLobbyStartInSecs: 10,\n  gameResetInSecs: 10,\n  mapVotingEnabled: false,\n  onStart: () => {\n    api.broadcastMessage(style("Game started", game?.messageColours.success));\n  },\n  onFinish: (winningTeam) => {\n    api.broadcastMessage(style(`${winningTeam.name} won the game`, winningTeam.colour));\n  },\n  getRightInfoText: (player) => {\n    return game?.getStartingInText();\n  },\n  playerConstructor: SessionBasedPlayer\n};\n',
+        types: 'import * as _bloxd from \'@bloxd\';\nimport { PlayerId, CustomTextStyling, BlockName, ChatTags, Pos, RecursiveReadonly } from \'@bloxd\';\n\ndeclare class SessionBasedGame<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>, Player extends SessionBasedPlayer<TeamInfo, MapInfo>> {\n    readonly gameOptions: Required<SessionBasedGameSetupOptions<TeamInfo, MapInfo, Player>>;\n    gamePhase: "beforeGame" | "inGame" | "gameFinished";\n    private startingRound;\n    private players;\n    map: MapInfo | null;\n    private gameStartTime;\n    private startGameAt;\n    private endGameAt;\n    private mapVoter;\n    /** Bumped by each loadMap, so a paste or clear still waiting on a chunk to load can\'t overwrite the next map */\n    private mapLoadGeneration;\n    messageColours: {\n        error: string;\n        success: string;\n        info: string;\n    };\n    private get playersForFullLobby();\n    private get playerCount();\n    constructor(gameOptions: Required<SessionBasedGameSetupOptions<TeamInfo, MapInfo, Player>>);\n    /**\n     * Gets the player object for a given player ID.\n     * @param playerId The player ID to get the player for\n     */\n    getPlayer(playerId: PlayerId): Player;\n    /**\n     * Gets all the players in the game, including spectators.\n     * @returns An iterator of all the players in the game.\n     */\n    getPlayers(): Generator<Player>;\n    getStartingInText(): string | CustomTextStyling;\n    /**\n     * Gives all players coloured armour based on their team name. Spectators will get black armour.\n     * If their team name is not a valid colour, they will be skipped.\n     */\n    giveColouredArmourToEveryone(): void;\n    onPlayerJoin(playerId: PlayerId): void;\n    onPlayerLeave(playerId: PlayerId): void;\n    onPlayerDie(playerId: PlayerId): void;\n    checkWin(): void;\n    onPlayerChat(playerId: PlayerId, message: string): _bloxd.ChatTags;\n    onPlayerBoughtShopItem(playerId: PlayerId, categoryKey: string, itemKey: string): void;\n    /**\n     * A match\'s spectators may not hit mobs: each new mob turns every player\'s canAttack on for it, so the spectator\'s own\n     * canAttack settings can\'t stop them. Lobby players, who also carry isSpectating, still may.\n     */\n    onPlayerDamagingMob(playerId: PlayerId): "preventDamage" | undefined;\n    tick(): void;\n    private getTeamsAlive;\n    private updateTimeTillStart;\n    private setStartGame;\n    private checkGameTransition;\n    private sendRightInfoText;\n    private loadMap;\n    private startGame;\n    /**\n     * Whether spectators should render faded. gamePhase can\'t be read directly: it only flips to\n     * "inGame" once startGame() has started every player, and the sit-out spectators it makes\n     * along the way need fading too.\n     */\n    spectatorsAreFaded(): boolean;\n    private assignTeams;\n    /**\n     * Manually sets a team to win the game. Will begin the game reset timer to restart the game.#\n     * Automatically called when there is only one team left.\n     * @param winningTeam - The team object that won the game.\n     */\n    makeTeamWin(winningTeam: TeamInfo | null): void;\n    private resetGame;\n    onBlockStandStart(playerId: PlayerId, x: number, y: number, z: number, blockName: BlockName): void;\n    private placeTeamPad;\n    private placeTeamPads;\n}\n\ndeclare class SessionBasedPlayer<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>> {\n    readonly playerId: PlayerId;\n    readonly game: SessionBasedGame<TeamInfo, MapInfo, SessionBasedPlayer<TeamInfo, MapInfo>>;\n    isSpectating: boolean;\n    team: TeamInfo | null;\n    requestedTeam: TeamInfo | null;\n    qTextId: string | null;\n    constructor(playerId: PlayerId, game: SessionBasedGame<TeamInfo, MapInfo, SessionBasedPlayer<TeamInfo, MapInfo>>);\n    private spawn;\n    /**\n     * Sets the player as playing the game, setting their health, shields, and other settings.\n     * Automatically called at the start of a game for players assigned to a team.\n     */\n    startPlaying(): void;\n    /**\n     * Sets the player as spectating the game, resetting their health, shields, and other settings.\n     * Automatically called at the start of a game for players not assigned to a team.\n     * Call this function to turn a player into a spectator (for example, once they die).\n     */\n    startSpectating(): void;\n    private updateOtherEntitySettings;\n    onMessage(): ChatTags;\n    onRespawnRequest(): Pos | undefined;\n    /**\n     * Gets the position of the player relative to the play area.\n     * @returns The position of the player relative to the play area.\n     */\n    getPositionInPlayArea(): Pos;\n}\n\ntype BaseTeamInfo = RecursiveReadonly<{\n    name: string;\n    maxPlayers: number;\n    colour: string;\n}>;\n/** A world rectangle (rounded outwards to chunk boundaries), or a project schematic path. */\ntype MapSource = RecursiveReadonly<{\n    rect: [Pos, Pos];\n    schematic?: never;\n} | {\n    schematic: string;\n    rect?: never;\n}>;\ntype BaseMapInfo<TeamInfo extends BaseTeamInfo> = RecursiveReadonly<{\n    /** The name of the map */\n    name: string;\n    /** The icon of the map - used in the Map Voting Shop UI */\n    icon: string;\n    source: MapSource;\n}> & {\n    readonly teams: Record<TeamInfo["name"], RecursiveReadonly<{\n        spawn: Pos;\n        spawnFacing: Pos;\n    }>>;\n};\ntype Constructor<T> = new (...args: any[]) => T;\ntype TeamPadInfo = RecursiveReadonly<{\n    rect: [Pos, Pos];\n    emptyBlock: BlockName;\n    fullBlock: BlockName;\n}>;\ntype SessionBasedGameSetupOptions<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>, Player extends SessionBasedPlayer<TeamInfo, MapInfo>> = {\n    teams: readonly TeamInfo[];\n    maps: readonly MapInfo[];\n    /** Lobby area information */\n    lobby: RecursiveReadonly<{\n        source: MapSource;\n        spawn: Pos;\n        spawnFacing: Pos;\n    }> & {\n        /** Block coordinates representing the start and the end of the team pads. Offset from the lowest corner of the map (after rounding outwards). If not provided, team choosing will be disabled. */\n        teamPads?: Record<TeamInfo["name"], TeamPadInfo>;\n    };\n    /** Block coordinates representing the start and the end of the play area. These will be rounded outwards to the nearest chunk boundary */\n    playAreaRect: readonly [Pos, Pos];\n    /** Maximum number of spectators allowed in the game */\n    maxSpectators?: number;\n    /** The number of seconds to wait before resetting the game after the game finishes */\n    emptyLobbyStartInSecs?: number;\n    /** The number of seconds to wait before starting the game when the lobby is full */\n    fullLobbyStartInSecs?: number;\n    /** The number of seconds to wait before resetting the game after the game finishes */\n    gameResetInSecs?: number;\n    /** Enable Map Voting - If enabled, players will be able to vote for the next map to play. */\n    mapVotingEnabled?: boolean;\n    /** Function to call when the game starts */\n    onStart?: () => void;\n    /** Function to call when the game finishes */\n    onFinish?: (winningTeam: TeamInfo) => void;\n    /** Function to get the RightInfoText for a player */\n    getRightInfoText?: (player: SessionBasedPlayer<TeamInfo, MapInfo>) => string | CustomTextStyling | null;\n    /** The constructor for the player class. This should be a class that extends SessionBasedPlayer */\n    playerConstructor?: Constructor<Player>;\n};\n\n/**\n * Create a new SessionBasedGame.\n * @param opts - The options for the game.\n * @param opts.teams - The teams for the game. This should include the team name, max players for this team, and hex colour.\n * @param opts.maps - The maps for the game. This should include the map name, source rectangle or schematic path, and the spawn positions for each team.\n * @param opts.lobby - The lobby area. This should include the source rectangle or schematic path, spawn info, and team pads for team choosing.\n * @param opts.playAreaRect - The play area rectangle. These will be rounded outwards to the nearest chunk boundary\n * @param opts.maxSpectators - The maximum number of spectators allowed in the game.\n * @param opts.emptyLobbyStartInSecs - The number of seconds to wait for the game to start when the lobby isn\'t full yet.\n * @param opts.fullLobbyStartInSecs - The number of seconds to wait for the game to start when the lobby is full.\n * @param opts.gameResetInSecs - The number of seconds to wait before resetting the game after the game finishes.\n * @param opts.mapVotingEnabled - Whether to enable map voting.\n * @param opts.onStart - The function to call when the game starts.\n * @param opts.onFinish - The function to call when the game finishes.\n * @param opts.getRightInfoText - The function to call to get the RightInfoText for the game.\n * @param opts.playerConstructor - The constructor for the player class. This should be a class that extends SessionBasedPlayer\n * @returns The game instance\n */\ndeclare function createGame<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>, Player extends SessionBasedPlayer<TeamInfo, MapInfo>>(opts: SessionBasedGameSetupOptions<TeamInfo, MapInfo, Player>): SessionBasedGame<TeamInfo, MapInfo, Player>;\n\nexport { SessionBasedGame, SessionBasedPlayer, createGame };\nexport type { BaseMapInfo, BaseTeamInfo, MapSource, SessionBasedGameSetupOptions };\n'
+      },
+      yZ = {
+        debug: {
+          name: "debug",
+          specifier: "@plugins/debug",
+          sourceVfsPath: "/node_modules/@plugins/debug/index.ts",
+          typesVfsPath: "/node_modules/@plugins/debug/index.d.ts",
+          files: aZ.files,
+          dependencies: aZ.dependencies,
+          bundledSource: aZ.bundledSource,
+          types: aZ.types
+        },
+        dialogue: {
+          name: "dialogue",
+          specifier: "@plugins/dialogue",
+          sourceVfsPath: "/node_modules/@plugins/dialogue/index.ts",
+          typesVfsPath: "/node_modules/@plugins/dialogue/index.d.ts",
+          files: sZ.files,
+          dependencies: sZ.dependencies,
+          bundledSource: sZ.bundledSource,
+          types: sZ.types
+        },
+        helpers: {
+          name: "helpers",
+          specifier: "@plugins/helpers",
+          sourceVfsPath: "/node_modules/@plugins/helpers/index.ts",
+          typesVfsPath: "/node_modules/@plugins/helpers/index.d.ts",
+          files: GZ.files,
+          dependencies: GZ.dependencies,
+          bundledSource: GZ.bundledSource,
+          types: GZ.types
+        },
+        sessionBasedGame: {
+          name: "sessionBasedGame",
+          specifier: "@plugins/sessionBasedGame",
+          sourceVfsPath: "/node_modules/@plugins/sessionBasedGame/index.ts",
+          typesVfsPath: "/node_modules/@plugins/sessionBasedGame/index.d.ts",
+          files: pZ.files,
+          dependencies: pZ.dependencies,
+          bundledSource: pZ.bundledSource,
+          types: pZ.types
+        }
+      };
+
+    function rZ(ZZ) {
+      const fZ = [],
+        QZ = new Set,
+        aZ = ZZ => {
+          if (QZ.has(ZZ)) return;
+          const sZ = yZ[ZZ];
+          if (sZ) {
+            QZ.add(ZZ);
+            for (const ZZ of sZ.dependencies) aZ(ZZ);
+            fZ.push(ZZ)
+          }
+        };
+      for (const sZ of ZZ) aZ(sZ);
+      return fZ
+    }
+  },
+  43066: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => rZ,
+      e: () => yZ,
+      h: () => pZ,
+      i: () => GZ,
+      k: () => NZ,
+      l: () => gZ,
+      n: () => vZ,
+      p: () => KZ,
+      t: () => CZ
+    });
+    var aZ = QZ(764);
+    const sZ = ["quickjs", "ses"];
+
+    function GZ(ZZ) {
+      return sZ.includes(ZZ)
+    }
+
+    function pZ(ZZ) {
+      return ZZ === aZ.f || ZZ === aZ.h
+    }
+
+    function yZ(ZZ, fZ) {
+      return ZZ === aZ.f && fZ === aZ.h || ZZ === aZ.h && fZ === aZ.f
+    }
+
+    function rZ(ZZ) {
+      const fZ = aZ.h in ZZ,
+        QZ = aZ.f in ZZ;
+      return fZ && QZ ? null : fZ ? aZ.h : QZ ? aZ.f : null
+    }
+
+    function NZ(ZZ, fZ, QZ) {
+      const aZ = `${fZ}/`;
+      return ZZ.filter((ZZ => ZZ.startsWith(aZ))).map((ZZ => [ZZ, `${QZ}/${ZZ.slice(aZ.length)}`]))
+    }
+
+    function gZ(ZZ, fZ) {
+      let QZ = 0;
+      for (const [aZ, sZ] of Object.entries(ZZ)) aZ !== fZ && (QZ += sZ.length);
+      return QZ
+    }
+    const IZ = "@plugins/";
+
+    function CZ(ZZ) {
+      return `${IZ}${ZZ}`
+    }
+
+    function KZ(ZZ, fZ) {
+      return `/node_modules/@plugins/${ZZ}/${fZ}`
+    }
+
+    function vZ(ZZ) {
+      if (!ZZ.startsWith(IZ)) return null;
+      const fZ = ZZ.slice(IZ.length);
+      return function(ZZ) {
+        return /^[a-zA-Z][a-zA-Z0-9_-]*$/.test(ZZ)
+      }(fZ) ? fZ : null
+    }
+  },
+  43070: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      c: () => yZ,
+      e: () => sZ,
+      i: () => pZ,
+      j: () => rZ,
+      m: () => GZ
+    });
+    var aZ = QZ(4571);
+    const sZ = 5,
+      GZ = "[SCHEMATIC]",
+      pZ = 1024e4;
+
+    function yZ(ZZ) {
+      return ZZ.endsWith(".bloxdschem") && (0, aZ.r)(ZZ.slice(0, -11) + ".ts") && ZZ.length <= 64
+    }
+
+    function rZ(ZZ) {
+      return Object.fromEntries(Object.keys(ZZ).map((ZZ => [ZZ, GZ])))
+    }
+  },
+  42855: () => {}
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

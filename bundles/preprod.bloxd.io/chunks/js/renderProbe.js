@@ -1,17 +1,17 @@
 export const id = 68;
 export const ids = [68];
 export const modules = {
-  55542: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      startRenderProbe: () => Si
+  55942: (ZZ, fZ, QZ) => {
+    QZ.d(fZ, {
+      startRenderProbe: () => IZ
     });
-    var ei = Ui(467),
-      Ri = Ui(7136),
-      Wi = Ui(1653),
-      mi = Ui(7254);
-    const li = 1e3,
-      Gi = 36e5,
-      Ii = [{
+    var aZ = QZ(475),
+      sZ = QZ(7283),
+      GZ = QZ(2275),
+      pZ = QZ(7422);
+    const yZ = 1e3,
+      rZ = 36e5,
+      NZ = [{
         field: "decodeProbe",
         name: "decode probe"
       }, {
@@ -19,32 +19,32 @@ export const modules = {
         name: "particle probe"
       }];
 
-    function vi(ii, ui, Ui) {
-      var Ri, Wi;
-      return `${ii}; ${Ui?`os ${Ui.os}, gpu ${null!==(Ri=Ui.gpuFamily)&&void 0!==Ri?Ri:"unknown"} ${null!==(Wi=Ui.gpuModel)&&void 0!==Wi?Wi:"unknown"}`:"device unknown"}, version ${ei.b}; ${ui}`
+    function gZ(ZZ, fZ, QZ) {
+      var sZ, GZ;
+      return `${ZZ}; ${QZ?`os ${QZ.os}, gpu ${null!==(sZ=QZ.gpuFamily)&&void 0!==sZ?sZ:"unknown"} ${null!==(GZ=QZ.gpuModel)&&void 0!==GZ?GZ:"unknown"}`:"device unknown"}, version ${aZ.d}; ${fZ}`
     }
 
-    function Si(ii) {
-      var ui;
-      const Ui = null !== (ui = null === ii || void 0 === ii ? void 0 : ii.backend) && void 0 !== ui ? ui : "none";
-      if ("webgl" !== Ui) {
-        const ii = (0, mi.g)();
+    function IZ(ZZ) {
+      var fZ;
+      const QZ = null !== (fZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.backend) && void 0 !== fZ ? fZ : "none";
+      if ("webgl" !== QZ) {
+        const ZZ = (0, pZ.d)();
         for (const {
-            field: ui
+            field: fZ
           }
-          of Ii) delete ii[ui];
-        return void(0, Wi.m)("renderprobe", `decode and particle probes not run: the renderer is ${Ui}, and they read WebGL2's draws`)
+          of NZ) delete ZZ[fZ];
+        return void(0, GZ.i)("renderprobe", `decode and particle probes not run: the renderer is ${QZ}, and they read WebGL2's draws`)
       }
-      const ei = (0, mi.g)();
+      const aZ = (0, pZ.d)();
       for (const {
-          field: Si,
-          name: Pi
+          field: IZ,
+          name: CZ
         }
-        of Ii)(0, mi.h)(ei, Si, ["1", "pending"], Gi, li).then((ii => {
-        void 0 !== ii && (0, Wi.m)("renderprobe", vi(Pi, ii, (0, Ri.e)(!1)))
+        of NZ)(0, pZ.g)(aZ, IZ, ["1", "pending"], rZ, yZ).then((ZZ => {
+        void 0 !== ZZ && (0, GZ.i)("renderprobe", gZ(CZ, ZZ, (0, sZ.d)(!1)))
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

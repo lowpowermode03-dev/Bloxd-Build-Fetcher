@@ -1,185 +1,149 @@
 export const id = 214;
 export const ids = [214];
 export const modules = {
-  10770: (ii, ui, Ui) => {
-    Ui.d(ui, {
-      b: () => mi,
-      f: () => li
+  10988: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      BloxdDiscordSDK: () => qZ,
+      DiscordLoginCancelledError: () => uZ,
+      discordPopupTimeoutMs: () => vZ
     });
-    var ei = Ui(121);
-    const Ri = "AW-16469618203",
-      Wi = !(0, ei.isMobileApp)();
-
-    function mi() {
-      Wi && window.gtag("config", Ri)
-    }
-
-    function li() {
-      Wi && (window.gtag ? window.gtag("event", "conversion", {
-        send_to: `${Ri}/ipUBCJKWoJUZEJvcqa09`
-      }) : console.error("window.gtag not defined"))
-    }
-  },
-  10764: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      BloxdFirebaseSdk: () => Di
-    });
-    var ei = Ui(1182),
-      Ri = Ui(6083),
-      Wi = Ui(10770),
-      mi = Ui(135),
-      li = Ui(121),
-      Gi = Ui(2319),
-      Ii = Ui(2833);
-    const vi = {
-      apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
-      authDomain: "bloxd-ee1aa.firebaseapp.com",
-      projectId: "bloxd-ee1aa",
-      storageBucket: "bloxd-ee1aa.appspot.com",
-      messagingSenderId: "758847442742",
-      appId: "1:758847442742:web:7bb74eb261641e30f02d97"
-    };
-    var Si = Ui(2396),
-      Pi = Ui(2345);
-    class Di {
-      constructor() {}
-      static async setup() {
-        try {
-          return await Di.setupInternal()
-        } catch (ii) {
-          return console.error("Failed to setup Firebase SDK:", ii), null
-        }
+    var aZ = QZ(459),
+      sZ = QZ(754),
+      GZ = QZ(1428),
+      pZ = QZ(1449),
+      yZ = QZ.n(pZ),
+      rZ = QZ(1514),
+      NZ = QZ(34),
+      gZ = QZ(472),
+      IZ = QZ(2509),
+      CZ = QZ(1782),
+      KZ = QZ(1521);
+    const vZ = 6e5;
+    class uZ extends Error {
+      constructor() {
+        super(...arguments), this.name = GZ.discordLoginCancelledErrorName
       }
-      static async setupInternal() {
-        const ii = await Promise.all([Ui.e(340), Ui.e(339)]).then((() => Ui(43874))),
-          ui = await Promise.all([Ui.e(340), Ui.e(341)]).then((() => Ui(43903))),
-          Zi = await Promise.all([Ui.e(340), Ui.e(342)]).then((() => Ui(43907))),
-          Xi = ii.initializeApp({
-            ...vi,
-            measurementId: Ri.bloxdGa4MeasurementId
-          });
-        (0, Ri.setUpGtag)(), window.gtag("config", Ri.bloxdGa4MeasurementId), (0, Ri.markBloxdGa4Configured)(), (0, Wi.b)();
-        const Qi = ui.getAnalytics(Xi),
-          zi = {
-            portal: mi.currentUrl.getSearchParam("portal") || "root",
-            loggedIn: !1
-          };
-        ui.setUserProperties(Qi, zi);
-        const Yi = Zi.initializeAuth(Xi, {
-          persistence: [Zi.indexedDBLocalPersistence, Zi.browserLocalPersistence, Zi.browserSessionPersistence],
-          popupRedirectResolver: (0, li.isMobileApp)() ? void 0 : Zi.browserPopupRedirectResolver
-        });
-        Zi.useDeviceLanguage(Yi);
-        const di = new Zi.GoogleAuthProvider;
-        di.setCustomParameters({
-          prompt: "select_account"
-        });
-        const si = new Zi.OAuthProvider(ei.m[ei.d.APPLE]),
-          Oi = new Zi.OAuthProvider(ei.m[ei.d.MICROSOFT]);
-        Oi.setCustomParameters({
-          prompt: "select_account",
-          tenant: "consumers"
-        });
-        const ti = {
-          [ei.d.GOOGLE]: di,
-          [ei.d.APPLE]: si,
-          [ei.d.MICROSOFT]: Oi
-        };
-        window.gtag("set", {
-          cookie_flags: "SameSite=None;Secure"
-        }), await new Promise((ii => {
-          const ui = Zi.onIdTokenChanged(Yi, (Ui => {
-            ui(), ii()
-          }))
+    }
+    class qZ {
+      constructor() {
+        this.popupWindowPromise = null, this.popupWindowPromiseResolve = null, this.popupWindowPromiseReject = null, this.popupWindow = null, this.popupWindowCheckInterval = null, this.popupWindowTimeout = null, this.bloxdDiscordRefreshTokenKey = "4PSIDTCPM", this.discordRedirectUrl = sZ.g[KZ.e.clientEnvironment];
+        const ZZ = new URL(this.discordRedirectUrl).origin;
+        window.addEventListener("message", (fZ => {
+          var QZ;
+          if (fZ.origin !== ZZ || "oauth_authentication_discord" !== (null === (QZ = fZ.data) || void 0 === QZ ? void 0 : QZ.type)) return;
+          if ("string" !== typeof fZ.data.code || !fZ.data.code) return void this.failPopup(new uZ("Discord authentication was cancelled on Discord"));
+          const aZ = this.popupWindowPromiseResolve;
+          this.resetPopupState(), null === aZ || void 0 === aZ || aZ(fZ.data.code)
+        }))
+      }
+      resetPopupState() {
+        null !== this.popupWindowCheckInterval && window.clearInterval(this.popupWindowCheckInterval), null !== this.popupWindowTimeout && window.clearTimeout(this.popupWindowTimeout), this.popupWindowCheckInterval = null, this.popupWindowTimeout = null, this.popupWindowPromiseResolve = null, this.popupWindowPromiseReject = null, this.popupWindowPromise = null, this.popupWindow = null
+      }
+      failPopup(ZZ) {
+        var fZ;
+        const QZ = this.popupWindowPromiseReject;
+        null === (fZ = this.popupWindow) || void 0 === fZ || fZ.close(), this.resetPopupState(), null === QZ || void 0 === QZ || QZ(ZZ)
+      }
+      openDiscordOAuthWindow() {
+        const ZZ = KZ.e.discordClientID;
+        return window.open(`https://discord.com/oauth2/authorize?response_type=code&client_id=${ZZ}&scope=identify%20guilds&redirect_uri=${this.discordRedirectUrl}&integration_type=0`, "oauth_authentication", `popup,width=480,height=720,top=${window.screen.height/2-360},left=${window.screen.width/2-240}`)
+      }
+      async showDiscordAuthPrompt() {
+        return new Promise(((ZZ, fZ) => {
+          CZ.NotificationProvider.showPromptPopup({
+            title: "Discord Login Required",
+            confirmText: "Continue",
+            confirmTooltip: "Open Discord login window",
+            cancelText: "Cancel",
+            cancelTooltip: "Cancel Discord login"
+          }).getResult().then((QZ => {
+            !0 === QZ ? ZZ() : fZ(new uZ("Discord login was cancelled"))
+          })).catch(fZ)
+        }))
+      }
+      signInWithPopup() {
+        if (null !== this.popupWindowPromise) return this.popupWindowPromise;
+        const ZZ = new Promise(((ZZ, fZ) => {
+          this.popupWindowPromiseResolve = ZZ, this.popupWindowPromiseReject = fZ
         }));
-        const Ti = async ii => {
-          const ui = Yi.currentUser;
-          return null !== ui && (await ui.getIdTokenResult(!1)).signInProvider === ei.m[ii] ? ui : null
-        }, qi = async ii => {
-          var ui;
-          const Ui = await Ti(ii);
-          if (null === Ui) return null;
-          const Ri = Ui.providerData.find((ui => ui.providerId === ei.m[ii]));
-          return null !== (ui = null === Ri || void 0 === Ri ? void 0 : Ri.email) && void 0 !== ui ? ui : Ui.email
-        };
-        class gi extends Di {
-          setUserProperties(ii) {
-            ui.setUserProperties(Qi, ii)
-          }
-          onIdTokenChanged(ii) {
-            Zi.onIdTokenChanged(Yi, ii)
-          }
-          canSignIn() {
-            return !0
-          }
-          async signInWithPopup(ii) {
-            var ui;
-            const Ui = await Zi.signInWithPopup(Yi, ti[ii]);
-            return null !== (ui = null === Ui || void 0 === Ui ? void 0 : Ui.user) && void 0 !== ui ? ui : null
-          }
-          async getCurrentUser(ii) {
-            return await Ti(ii)
-          }
-          async getCurrentUserEmail(ii) {
-            return await qi(ii)
-          }
-          async signOut(ii) {
-            null !== await this.getCurrentUser(ii) && await Zi.signOut(Yi)
-          }
-        }
-        async function ri(ii, ui) {
-          const Ui = await Gi.appBridge.request(`${ii}.${ui}`, {});
-          if (null === Ui) return null;
-          const ei = "google" === ii ? Zi.GoogleAuthProvider.credential(Ui.idToken) : si.credential({
-            idToken: Ui.idToken
-          });
-          return (await Zi.signInWithCredential(Yi, ei)).user
-        }
-        class ki extends Di {
-          setUserProperties(ii) {
-            ui.setUserProperties(Qi, ii)
-          }
-          onIdTokenChanged(ii) {
-            Zi.onIdTokenChanged(Yi, ii)
-          }
-          canSignIn(ii) {
-            return null !== (0, Ii.e)(ii)
-          }
-          async signInWithPopup(ii) {
-            const ui = (0, Ii.e)(ii);
-            if (null === ui) return console.warn(`The app can't sign in with ${ii}; check canSignIn first`), null;
-            try {
-              return await ri(ui, "signIn")
-            } catch (Ui) {
-              if (Ui instanceof Pi.d && "timeout" === Ui.code) return null;
-              throw (0, Si.reportClientError)("login_failed", Ui, `app_${ui}`), Ui
-            }
-          }
-          async getCurrentUser(ii) {
-            const ui = await Ti(ii);
-            if (null !== ui) return ui;
-            const Ui = (0, Ii.e)(ii);
-            if (null === Ui) return null;
-            try {
-              return await ri(Ui, "getCurrentUser")
-            } catch (ei) {
-              return console.error(`Failed to get the current ${ii} user from the app:`, ei), null
-            }
-          }
-          async getCurrentUserEmail(ii) {
-            return await qi(ii)
-          }
-          async signOut(ii) {
-            const ui = (0, Ii.e)(ii);
-            null !== ui && Gi.appBridge.request(`${ui}.signOut`, {}).catch((ui => {
-              console.error(`Failed to sign out of ${ii} in the app:`, ui)
-            })), null !== await Ti(ii) && await Zi.signOut(Yi)
-          }
-        }
-        return (0, li.isMobileApp)() ? (await Gi.appBridge.ready, new ki) : new gi
+        return this.popupWindowPromise = ZZ, NZ.c.removeItem(this.bloxdDiscordRefreshTokenKey), this.popupWindowTimeout = window.setTimeout((() => {
+          this.failPopup(new Error("Discord authentication timed out"))
+        }), vZ), this.openPopup(ZZ).catch((fZ => {
+          this.popupWindowPromise === ZZ && this.failPopup(fZ instanceof Error ? fZ : new Error(String(fZ)))
+        })), ZZ
       }
+      async openPopup(ZZ) {
+        let fZ = this.openDiscordOAuthWindow();
+        if (!fZ) {
+          if (await this.showDiscordAuthPrompt(), this.popupWindowPromise !== ZZ) return;
+          fZ = this.openDiscordOAuthWindow()
+        }
+        if (console.log("Discord OAuth window opened:", fZ), !fZ) throw new Error("Failed to open Discord authentication popup - popup may have been blocked");
+        this.popupWindow = fZ;
+        const QZ = window.setInterval((() => {
+          fZ.closed && this.popupWindowPromise === ZZ && (window.clearInterval(QZ), this.popupWindowCheckInterval = null, window.setTimeout((() => {
+            this.popupWindowPromise === ZZ && this.failPopup(new uZ("Discord authentication was cancelled - popup window was closed"))
+          }), 1e3))
+        }), 200);
+        this.popupWindowCheckInterval = QZ
+      }
+      async exchangeAuthorizationCodeForAccessToken(ZZ, fZ) {
+        const {
+          accessToken: QZ,
+          refreshToken: aZ
+        } = await yZ()((async () => await (0, GZ.postJsonWithMetricsCookiesAndJsonResponse)(`${rZ.clientSideServerUrls.indexUrl}/index/discord/log-event`, {
+          authorizationCode: ZZ,
+          bloxdClientEnvironment: KZ.e.clientEnvironment,
+          instanceId: null
+        }, {
+          retries: 0
+        }, fZ.getMetricsCookies()).catch(IZ.h)), {
+          retries: 3
+        });
+        return NZ.c.setItem(this.bloxdDiscordRefreshTokenKey, aZ), QZ
+      }
+      hasCurrentUser() {
+        const ZZ = NZ.c.getItem(this.bloxdDiscordRefreshTokenKey);
+        return !(0, gZ.I)(ZZ)
+      }
+      async getCurrentUser(ZZ) {
+        const fZ = NZ.c.getItem(this.bloxdDiscordRefreshTokenKey);
+        if (!fZ) return null;
+        let QZ;
+        try {
+          const aZ = await yZ()((async () => {
+            try {
+              return await (0, GZ.postJsonWithMetricsCookiesAndJsonResponse)(`${rZ.clientSideServerUrls.indexUrl}/index/discord/collect-event`, {
+                refreshToken: fZ
+              }, {
+                retries: 0
+              }, ZZ.getMetricsCookies())
+            } catch (QZ) {
+              if (zZ(QZ)) throw new(yZ().AbortError)(QZ);
+              (0, IZ.h)(QZ)
+            }
+          }), {
+            retries: 3
+          });
+          QZ = aZ.accessToken, NZ.c.setItem(this.bloxdDiscordRefreshTokenKey, aZ.refreshToken)
+        } catch (aZ) {
+          if (zZ(aZ)) return NZ.c.removeItem(this.bloxdDiscordRefreshTokenKey), null;
+          if ((0, IZ.e)(aZ)) throw aZ;
+          return console.error("Failed to refresh Discord access token:", aZ), null
+        }
+        return {
+          accessToken: QZ
+        }
+      }
+      signOut() {
+        this.failPopup(new uZ("Signed out of Discord during login")), NZ.c.removeItem(this.bloxdDiscordRefreshTokenKey)
+      }
+    }
+
+    function zZ(ZZ) {
+      return ZZ instanceof aZ.e && 435 === ZZ.httpCode && !(0, IZ.e)(ZZ)
     }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

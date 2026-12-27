@@ -69,7 +69,7 @@
     box-sizing: border-box;
     flex-basis: 100%;
     flex-wrap: nowrap;
-    justify-content: safe center;
+    justify-content: flex-start;
     margin: -.25rem;
     min-width: calc(100% + .5rem);
     order: 3;
@@ -122,6 +122,14 @@
     box-sizing: border-box;
     min-width: max(44px, 8rem);
     white-space: nowrap
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationVariationList .GameInformationVariation:first-child {
+    margin-left: auto
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationVariationList .GameInformationVariation:last-child {
+    margin-right: auto
   }
 
   .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationDescription {
@@ -1691,7 +1699,7 @@
 }
 
 .GenericPopup {
-  font-size: 1.5rem;
+  font-size: max(1.5rem, 12px);
   position: relative;
   white-space: pre-line;
   z-index: 21
@@ -1746,14 +1754,14 @@
 }
 
 .PromptGenericPopup .PromptGenericPopupSubtitle {
-  font-size: 1.25rem;
+  font-size: max(1.25rem, 12px);
   padding-bottom: 1rem
 }
 
 .PromptGenericPopup .PromptGenericPopupTyped {
   display: flex;
   flex-direction: column;
-  font-size: 1.25rem;
+  font-size: max(1.25rem, 12px);
   gap: .5rem
 }
 
@@ -1770,6 +1778,10 @@
   }
 }
 
+.PromptGenericPopup .PromptGenericPopupTyped .PromptGenericPopupTypedInput {
+  font-size: max(1.5rem, 12px)
+}
+
 .PromptGenericPopup .PromptGenericPopupBody {
   align-content: center;
   display: flex;
@@ -1778,7 +1790,7 @@
 }
 
 .PromptGenericPopup .PromptGenericPopupBody .PromptGenericPopupBodyButtonTooltip {
-  font-size: 1.3rem;
+  font-size: max(1.3rem, 12px);
   padding: .3rem;
   white-space: pre-line
 }
@@ -1787,9 +1799,14 @@
   align-items: center;
   display: flex;
   flex-direction: column;
-  font-size: 1.5rem;
+  font-size: max(1.5rem, 12px);
   justify-content: center;
   margin: 1rem 1rem 0
+}
+
+.PromptGenericPopup .PromptGenericPopupBody .PromptGenericPopupBodyButton .ButtonBody {
+  overflow-wrap: anywhere;
+  white-space: normal
 }
 
 @media(pointer:coarse) {
@@ -1803,6 +1820,31 @@
 .PromptGenericPopup .PromptGenericPopupBody .PromptGenericPopupBodyPrimaryButton .ButtonBody {
   padding-left: 3rem;
   padding-right: 3rem
+}
+
+.PromptGenericPopup.PromptGenericPopupMessageOnly {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 5rem - var(--browserNotchTop) - var(--browserNotchBottom));
+  max-width: max(50vw, 40rem, 384px)
+}
+
+@supports(height:100dvh) {
+  .PromptGenericPopup.PromptGenericPopupMessageOnly {
+    max-height: calc(100dvh - 5rem - var(--browserNotchTop) - var(--browserNotchBottom))
+  }
+}
+
+.PromptGenericPopup.PromptGenericPopupMessageOnly .PromptGenericPopupSubtitle {
+  min-height: 1.2em;
+  overflow-wrap: anywhere;
+  overflow-x: hidden;
+  overflow-y: auto
+}
+
+.PromptGenericPopup.PromptGenericPopupMessageOnly .PromptGenericPopupSubtitle.MoreBelow {
+  mask-image: linear-gradient(180deg, transparent 0, #000 0, #000 calc(100% - 1.5em), transparent);
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 0, #000 calc(100% - 1.5em), transparent)
 }
 
 .InputGenericPopup {
@@ -1830,13 +1872,13 @@
 
 .InputGenericPopup .InputGenericPopupInputRow .InputGenericPopupInput {
   flex: 1 1;
-  font-size: 1.5rem;
+  font-size: max(1.5rem, 12px);
   min-width: 0;
   text-align: left
 }
 
 .InputGenericPopup .InputGenericPopupInputRow .InputGenericPopupInput.Multiline {
-  font-size: 1.2rem;
+  font-size: max(1.2rem, 12px);
   min-height: 8rem;
   padding: .6rem .8rem;
   resize: vertical
@@ -1844,7 +1886,7 @@
 
 .InputGenericPopup .InputGenericPopupError {
   color: #f39898;
-  font-size: 1.2rem;
+  font-size: max(1.2rem, 12px);
   text-align: center
 }
 
@@ -1858,7 +1900,7 @@
 .InputGenericPopup .InputGenericPopupButtons .InputGenericPopupButton {
   align-items: center;
   display: flex;
-  font-size: 1.4rem;
+  font-size: max(1.4rem, 12px);
   justify-content: center;
   min-width: 9rem
 }
@@ -3133,6 +3175,10 @@ a {
   --boxStripColour: #b3820e;
   --buttonTextColour: #191202;
   --buttonTextBorderColour: transparent
+}
+
+.GoldButton.NewButton:focus-visible {
+  outline-color: var(--buttonTextColour)
 }
 
 .DarkBlueButton {
@@ -7225,11 +7271,23 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   }
 }
 
+@media(pointer:coarse) {
+  .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenHillsFar {
+    background-image: url(/static/media/halloween-hills-far.47ea210dc4022f779f4a.webp)
+  }
+}
+
 .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenHillsNear {
   background-image: url(/static/media/halloween-hills-near.443ece8fd230d5e58b49.webp)
 }
 
 @supports(-webkit-touch-callout:none) {
+  .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenHillsNear {
+    background-image: url(/static/media/halloween-hills-near.11e34f5ce220e2acca5d.webp)
+  }
+}
+
+@media(pointer:coarse) {
   .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenHillsNear {
     background-image: url(/static/media/halloween-hills-near.11e34f5ce220e2acca5d.webp)
   }
@@ -7249,11 +7307,23 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   }
 }
 
+@media(pointer:coarse) {
+  .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenManor {
+    background-image: url(/static/media/halloween-manor.b2337d76867b0b178942.webp)
+  }
+}
+
 .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenManor:before {
   background-image: url(/static/media/halloween-manor-windows.8bf88979cc65bdb11fd8.webp)
 }
 
 @supports(-webkit-touch-callout:none) {
+  .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenManor:before {
+    background-image: url(/static/media/halloween-manor-windows.f3f08dcd9a91cad51a8c.webp)
+  }
+}
+
+@media(pointer:coarse) {
   .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenManor:before {
     background-image: url(/static/media/halloween-manor-windows.f3f08dcd9a91cad51a8c.webp)
   }
@@ -7269,6 +7339,12 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   }
 }
 
+@media(pointer:coarse) {
+  .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenBat .HalloweenBatWing {
+    background-image: url(/static/media/halloween-bat-wing.05d06928d611d091afd7.webp)
+  }
+}
+
 .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenBat .HalloweenBatWing.HalloweenBatWingRight {
   background-image: url(/static/media/halloween-bat-wing-right.e368a95cf9a625d68f64.webp)
 }
@@ -7279,11 +7355,23 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   }
 }
 
+@media(pointer:coarse) {
+  .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenBat .HalloweenBatWing.HalloweenBatWingRight {
+    background-image: url(/static/media/halloween-bat-wing-right.22642a87806b7918dd02.webp)
+  }
+}
+
 .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenBat .HalloweenBatBody {
   background-image: url(/static/media/halloween-bat-body.c7f8ffdc73eac142abf1.webp)
 }
 
 @supports(-webkit-touch-callout:none) {
+  .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenBat .HalloweenBatBody {
+    background-image: url(/static/media/halloween-bat-body.05883ab6613c29103cfb.webp)
+  }
+}
+
+@media(pointer:coarse) {
   .HalloweenPackBackground.PackBackgroundSimple .HalloweenPackBackgroundInner .HalloweenBat .HalloweenBatBody {
     background-image: url(/static/media/halloween-bat-body.05883ab6613c29103cfb.webp)
   }
@@ -7456,6 +7544,12 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   }
 }
 
+@media(pointer:coarse) {
+  .CandyCanePackBackground.PackBackgroundSimple .CandyCanePackBackgroundInner .CandyCaneWrap .CandyCane {
+    background-image: url(/static/media/candy-cane.d46abb4718c5d7f88c5d.webp)
+  }
+}
+
 .CandyCanePackBackground.PackBackgroundSimple.CandyCaneBaked.ChatMessageBackground .CandyCanePackBackgroundInner:before {
   background: url(/static/media/candy-cane-speckles.2569b1bb3cdfaab97c8b.svg) 0 0/100% 100% no-repeat
 }
@@ -7553,11 +7647,23 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   }
 }
 
+@media(pointer:coarse) {
+  .JingleBellsPackBackground.PackBackgroundSimple .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleSwagGarland {
+    background-image: url(/static/media/jingle-garland.7cd2a1ebdc4f08f4ab63.webp)
+  }
+}
+
 .JingleBellsPackBackground.PackBackgroundSimple .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleBow {
   background-image: url(/static/media/jingle-bow.cd2ff75c6d839193e012.webp)
 }
 
 @supports(-webkit-touch-callout:none) {
+  .JingleBellsPackBackground.PackBackgroundSimple .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleBow {
+    background-image: url(/static/media/jingle-bow.6ec85ceeef8b2fe2f601.webp)
+  }
+}
+
+@media(pointer:coarse) {
   .JingleBellsPackBackground.PackBackgroundSimple .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleBow {
     background-image: url(/static/media/jingle-bow.6ec85ceeef8b2fe2f601.webp)
   }
@@ -7573,11 +7679,23 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   }
 }
 
+@media(pointer:coarse) {
+  .JingleBellsPackBackground.PackBackgroundSimple .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleSwagHang.JingleMistletoe {
+    background-image: url(/static/media/jingle-mistletoe.629d561e83fde5bdac61.webp)
+  }
+}
+
 .JingleBellsPackBackground.PackBackgroundSimple .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleBell {
   background-image: url(/static/media/jingle-bell.d1f586c0008cb19f7204.webp)
 }
 
 @supports(-webkit-touch-callout:none) {
+  .JingleBellsPackBackground.PackBackgroundSimple .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleBell {
+    background-image: url(/static/media/jingle-bell.153bb0ff49b858efd591.webp)
+  }
+}
+
+@media(pointer:coarse) {
   .JingleBellsPackBackground.PackBackgroundSimple .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleBell {
     background-image: url(/static/media/jingle-bell.153bb0ff49b858efd591.webp)
   }
@@ -7800,6 +7918,12 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   }
 }
 
+@media(pointer:coarse) {
+  .SnowflakesPackBackground.PackBackgroundSimple .SnowflakesPackBackgroundInner .SnowflakesCrystal .SnowflakesCrystalSpin {
+    background-image: url(/static/media/snowflakes-crystal.c143892bc1a0e1fdea4c.webp)
+  }
+}
+
 .SnowflakesPackBackground .SnowflakesPackBackgroundInner {
   inset: 0;
   pointer-events: none;
@@ -8010,11 +8134,23 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   }
 }
 
+@media(pointer:coarse) {
+  .AuroraPackBackground.PackBackgroundSimple .AuroraPackBackgroundInner .AuroraCurtain.AuroraCurtainViolet {
+    background-image: url(/static/media/aurora-violet.14cb856af84c8bfc699a.webp)
+  }
+}
+
 .AuroraPackBackground.PackBackgroundSimple .AuroraPackBackgroundInner .AuroraCurtain.AuroraCurtainGreen {
   background-image: url(/static/media/aurora-green.0b41aab0b7e9678f0336.webp)
 }
 
 @supports(-webkit-touch-callout:none) {
+  .AuroraPackBackground.PackBackgroundSimple .AuroraPackBackgroundInner .AuroraCurtain.AuroraCurtainGreen {
+    background-image: url(/static/media/aurora-green.e8df4d9d5ea66100a1dd.webp)
+  }
+}
+
+@media(pointer:coarse) {
   .AuroraPackBackground.PackBackgroundSimple .AuroraPackBackgroundInner .AuroraCurtain.AuroraCurtainGreen {
     background-image: url(/static/media/aurora-green.e8df4d9d5ea66100a1dd.webp)
   }
@@ -8030,11 +8166,23 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   }
 }
 
+@media(pointer:coarse) {
+  .AuroraPackBackground.PackBackgroundSimple .AuroraPackBackgroundInner .AuroraCurtain.AuroraCurtainCyan {
+    background-image: url(/static/media/aurora-cyan.2974c8e3db353bd07638.webp)
+  }
+}
+
 .AuroraPackBackground.PackBackgroundSimple .AuroraPackBackgroundInner .AuroraRidge {
   background-image: url(/static/media/aurora-ridge.12dfd899e33ef0a49cb4.webp)
 }
 
 @supports(-webkit-touch-callout:none) {
+  .AuroraPackBackground.PackBackgroundSimple .AuroraPackBackgroundInner .AuroraRidge {
+    background-image: url(/static/media/aurora-ridge.62531d23a76c9b009506.webp)
+  }
+}
+
+@media(pointer:coarse) {
   .AuroraPackBackground.PackBackgroundSimple .AuroraPackBackgroundInner .AuroraRidge {
     background-image: url(/static/media/aurora-ridge.62531d23a76c9b009506.webp)
   }
@@ -10720,6 +10868,8 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
 .MiddleScreenPopupBackground .MiddleScreenPopup.PremiumCurrencyPurchasePopup {
   box-sizing: border-box;
   max-height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
   overflow: hidden auto
 }
 
@@ -13244,6 +13394,8 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 .MiddleScreenPopupBackground .MiddleScreenPopup.AppStoreSubscribePopup {
   box-sizing: border-box;
   max-height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
   overflow: hidden auto
 }
 
@@ -13457,7 +13609,12 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   font-size: 1.3rem;
   min-height: max(4rem, 44px);
   min-width: 0;
-  text-align: center;
+  text-align: center
+}
+
+.PremiumCurrencyPurchase.GemPackSubPopup .GemPackSubBuyOnce .ButtonBody,
+.PremiumCurrencyPurchase.GemPackSubPopup .GemPackSubPeriod .ButtonBody {
+  overflow-wrap: anywhere;
   white-space: normal
 }
 
@@ -15597,6 +15754,8 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   .MiddleScreenPopupBackground .MiddleScreenPopup.PremiumCurrencyPurchasePopup.SeasonPassSkipGiftPopup>.PremiumCurrencyPurchase.SeasonPassSkipGift {
     flex: 0 1 auto;
     min-height: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
     overflow: hidden auto
   }
 
@@ -15611,6 +15770,8 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   .MiddleScreenPopupBackground .MiddleScreenPopup.PremiumCurrencyPurchasePopup.SeasonPassSkipGiftPopup>.PremiumCurrencyPurchase.SeasonPassSkipGift>.SeasonPassSkipGiftChoices {
     flex: 0 1 auto;
     min-height: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
     overflow: hidden auto
   }
 
@@ -16673,8 +16834,8 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   min-width: min(80vw - 3rem, 26rem)
 }
 
-.InputGenericPopup.PartyJoinSheet.PartyJoinSheetWithQr .PromptGenericPopupTitle {
-  padding-inline: 6.24rem
+.InputGenericPopup.PartyJoinSheet .PartyJoinSheetHeaderWithQr {
+  padding-inline: max(6.24rem, 48px)
 }
 
 .InputGenericPopup.PartyJoinSheet .PartyJoinSheetStatus {
@@ -22380,7 +22541,7 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   left: 0;
   line-height: 1.5;
   max-height: 90vh;
-  max-width: 34rem;
+  max-width: min(34rem, 100vw - 1rem);
   min-width: 15rem;
   overflow-y: auto;
   padding: .5rem;
@@ -22392,12 +22553,21 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 }
 
 .DebugOverlay .DebugOverlayHeader {
+  align-items: center;
   border-bottom: .1rem solid hsla(0, 0%, 51%, .2);
   color: #ffb914;
+  display: flex;
   font-size: .75rem;
   font-weight: 700;
+  justify-content: space-between;
   margin-bottom: .4rem;
   padding-bottom: .25rem
+}
+
+.DebugOverlay .ExitButton {
+  font-size: 1rem;
+  margin: -.5rem -.5rem 0 0;
+  pointer-events: auto
 }
 
 .DebugOverlay .DebugOverlaySection {
@@ -23233,8 +23403,9 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   height: 100dvh;
   justify-content: center;
   overflow: auto;
-  padding: 2rem 0;
+  padding: 2rem 1rem;
   position: relative;
+  text-align: center;
   width: 100vw;
   z-index: 23
 }
@@ -23752,21 +23923,12 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 }
 
 .BloxdUpdatePopupWrapper {
-  padding: 2.2rem 1.3rem
+  --popupPadding: 1.3rem;
+  padding: var(--popupPadding) var(--popupPadding) 2.2rem
 }
 
-.BloxdUpdatePopupHeader {
-  align-items: center;
-  display: flex;
-  font-size: 2rem;
-  justify-content: center;
-  margin: auto;
-  padding-bottom: .5rem;
-  position: relative
-}
-
-.BloxdUpdatePopupTitle {
-  margin: auto
+.BloxdUpdatePopupWrapper .PopupHeader {
+  margin-bottom: 1rem
 }
 
 .BloxdUpdatePopupSubTitle {
@@ -24690,7 +24852,26 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   overflow-x: hidden;
   text-align: start;
   text-overflow: ellipsis;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66;
   white-space: nowrap
+}
+
+.CustomLobby .CustomLobbyBody .CustomLobbyHeader .CustomLobbyTitle .svg-inline--fa,
+.CustomLobby .CustomLobbyBody .CustomLobbyHeader .CustomLobbyTitle.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.CustomLobby .CustomLobbyBody .CustomLobbyHeader .CustomLobbyTitle .svg-inline--fa path:only-of-type,
+.CustomLobby .CustomLobbyBody .CustomLobbyHeader .CustomLobbyTitle.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.CustomLobby .CustomLobbyBody .CustomLobbyHeader .CustomLobbyTitle {
+  margin: 0 -1px;
+  padding: 0 1px
 }
 
 .CustomLobby .CustomLobbyBody .CustomLobbyHeader .CustomLobbyChipList {
@@ -24715,7 +24896,21 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   color: #ffb914;
   font-size: 1.2rem;
   text-align: start;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66;
   width: 100%
+}
+
+.CustomLobby .CustomLobbyBody .CustomLobbyGamemode .svg-inline--fa,
+.CustomLobby .CustomLobbyBody .CustomLobbyGamemode.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.CustomLobby .CustomLobbyBody .CustomLobbyGamemode .svg-inline--fa path:only-of-type,
+.CustomLobby .CustomLobbyBody .CustomLobbyGamemode.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
 }
 
 .CustomLobby .CustomLobbyBody .CustomLobbyDescription {
@@ -24727,9 +24922,28 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   overflow-y: hidden;
   text-align: start;
   text-overflow: ellipsis;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66;
   white-space: nowrap;
   white-space: normal;
   width: 100%
+}
+
+.CustomLobby .CustomLobbyBody .CustomLobbyDescription .svg-inline--fa,
+.CustomLobby .CustomLobbyBody .CustomLobbyDescription.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.CustomLobby .CustomLobbyBody .CustomLobbyDescription .svg-inline--fa path:only-of-type,
+.CustomLobby .CustomLobbyBody .CustomLobbyDescription.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.CustomLobby .CustomLobbyBody .CustomLobbyDescription {
+  margin: 0 -1px;
+  padding: 0 1px
 }
 
 .RecentlyPlayedLobbies {
@@ -24951,7 +25165,21 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   font-size: 1rem;
   max-width: 100%;
   overflow: hidden;
-  padding: .1rem .5rem
+  padding: .1rem .5rem;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66
+}
+
+.MyWorldButton .MyWorldButtonInner .MyWorldButtonText .svg-inline--fa,
+.MyWorldButton .MyWorldButtonInner .MyWorldButtonText.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.MyWorldButton .MyWorldButtonInner .MyWorldButtonText .svg-inline--fa path:only-of-type,
+.MyWorldButton .MyWorldButtonInner .MyWorldButtonText.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
 }
 
 @supports not (aspect-ratio:1/1) {
@@ -27503,6 +27731,324 @@ html[data-app-covered] .WholeAppWrapper .PartyStrip .PartyStripCrew .PartyStripR
   }
 }
 
+.CentredLoader {
+  align-items: center;
+  display: flex;
+  font-size: 2rem;
+  justify-content: center;
+  min-height: 50vh;
+  width: 100%
+}
+
+.ContinuesLoadingPage {
+  animation: none !important
+}
+
+.LoadingPageBackground {
+  background-color: #1d2540;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  position: absolute;
+  z-index: -1
+}
+
+.LoadingPageBackground .LoadingPageBackgroundTexture {
+  -ms-interpolation-mode: nearest-neighbor;
+  background-position: 50%;
+  background-size: 8rem;
+  filter: brightness(.6);
+  image-rendering: optimizeSpeed;
+  image-rendering: -o-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: optimize-contrast;
+  inset: 0;
+  position: absolute
+}
+
+.LoadingPage {
+  animation-duration: .3s;
+  animation-duration: .2s;
+  animation-fill-mode: backwards;
+  animation-iteration-count: 1;
+  animation-name: fadeIn;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  isolation: isolate;
+  min-height: 100%
+}
+
+.LoadingPage .LoadingPageHeader {
+  align-items: center;
+  display: flex;
+  padding: .6rem .75rem
+}
+
+.LoadingPage .LoadingPageHeader .BackButton {
+  font-size: 1.5rem;
+  padding-left: .3rem;
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .LoadingPage .LoadingPageHeader .BackButton:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.LoadingPage .LoadingPageBody {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 0 1.5rem 2rem;
+  width: 100%
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .LoadingPage .LoadingPageBody {
+    padding: 0 .75rem 1.5rem
+  }
+}
+
+.LoadingPage .LoadingPageTitle {
+  align-items: center;
+  display: flex;
+  font-size: 2rem;
+  font-weight: inherit;
+  gap: .6rem;
+  margin: 0
+}
+
+.LoadingPage.list .LoadingPageBody {
+  align-self: center;
+  max-width: 50rem
+}
+
+.LoadingPage.memberCores .LoadingPageBody {
+  margin: 0 auto;
+  max-width: max(60rem, 640px)
+}
+
+.LoadingPage.memberCores .CentredLoader {
+  min-height: 30vh
+}
+
+.LoadingPage.place .LoadingPageBackground,
+.LoadingPage.shaderPackPublish .LoadingPageBackground,
+.LoadingPage.shaderPacks .LoadingPageBackground {
+  display: none
+}
+
+.LoadingPage.shaderPacks .LoadingPageHeader {
+  padding: 0
+}
+
+.LoadingPage.shaderPacks .LoadingPageHeader .BackButton {
+  font-size: 2rem
+}
+
+.LoadingPage.shaderPackPublish {
+  margin: 0 auto;
+  max-width: 50rem;
+  width: 100%
+}
+
+.LoadingPage.shaderPackPublish .LoadingPageHeader {
+  padding-left: 0
+}
+
+.LoadingPage.shaderPackPublish .LoadingPageBody {
+  padding: 0
+}
+
+.LoadingPage.shaderPackPublish .LoadingPageTitle {
+  font-size: 1.8rem
+}
+
+.GameLoadingPage {
+  isolation: isolate
+}
+
+.GameLoadingPage .GameInformationTopLeft {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column
+}
+
+.StudioLayout {
+  align-items: stretch;
+  animation-duration: .3s;
+  animation-fill-mode: backwards;
+  animation-iteration-count: 1;
+  animation-name: fadeIn;
+  background: #1d2540;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+  height: 100dvh;
+  isolation: isolate;
+  position: relative;
+  width: 100vw;
+  width: 100dvw;
+  z-index: 1
+}
+
+.StudioLayout .StudioLayoutRight {
+  background: #222c4d;
+  display: flex;
+  flex: 1 0;
+  flex-direction: column;
+  min-width: 0;
+  padding-left: var(--notchLeft)
+}
+
+.StudioLayout .StudioLayoutRight .StudioTop {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  width: 100%
+}
+
+.StudioLayout .StudioLayoutRight .StudioTop .StudioNav {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 1.6rem;
+  gap: 1rem 2rem
+}
+
+.StudioLayout .StudioLayoutRight .StudioTop .StudioNav .BackButton {
+  white-space: nowrap
+}
+
+@media(pointer:coarse) {
+  .StudioLayout .StudioLayoutRight .StudioTop .StudioNav .BackButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.StudioLayout .StudioLayoutRight .StudioTop .StudioNav .StudioNavTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin: 0 auto;
+  min-width: 0
+}
+
+.StudioLayout .StudioLayoutRight .StudioTop .StudioNav .StudioNavTabs .SecondaryButton {
+  white-space: nowrap
+}
+
+@media(pointer:coarse) {
+  .StudioLayout .StudioLayoutRight .StudioTop .StudioNav .StudioNavTabs .SecondaryButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.StudioLayout .StudioLayoutRight .StudioTop .StudioNav .StudioNavTabs .StudioMonetiseTab.ActiveSecondaryButton .StudioMonetiseTabLabel {
+  -webkit-text-fill-color: #ffb914
+}
+
+.StudioLayout .StudioLayoutRight .StudioTop .StudioNav .StudioNavTabs .StudioMonetiseTab .StudioMonetiseTabLabelShimmer {
+  -webkit-text-fill-color: transparent
+}
+
+@supports(-webkit-mask-clip:text) {
+  .StudioLayout .StudioLayoutRight .StudioTop .StudioNav .StudioNavTabs .StudioMonetiseTab .StudioMonetiseTabLabelShimmer {
+    -webkit-mask-clip: text;
+    -webkit-mask-image: linear-gradient(#000, #000);
+    min-width: min-content;
+    overflow: hidden;
+    position: relative
+  }
+
+  .StudioLayout .StudioLayoutRight .StudioTop .StudioNav .StudioNavTabs .StudioMonetiseTab .StudioMonetiseTabLabelShimmer:before {
+    animation: rainbowShimmer 6s linear infinite;
+    background: linear-gradient(90deg, #ff6b9d, #ffa64d, gold, #7dd87d, #6bb5ff, #c084fc, #ff6b9d) 0 0/22.22222% 100%;
+    bottom: 0;
+    content: "";
+    left: -800%;
+    pointer-events: none;
+    position: absolute;
+    top: 0;
+    width: 900%
+  }
+}
+
+@supports not (-webkit-mask-clip:text) {
+  .StudioLayout .StudioLayoutRight .StudioTop .StudioNav .StudioNavTabs .StudioMonetiseTab .StudioMonetiseTabLabelShimmer {
+    animation: rainbowShimmerPosition 1.5s linear infinite;
+    background: linear-gradient(90deg, #ff6b9d, #ffa64d, gold, #7dd87d, #6bb5ff, #c084fc, #ff6b9d) 0 0/200% 100%;
+    background-clip: text;
+    -webkit-background-clip: text
+  }
+}
+
+.StudioLayout .StudioLayoutRight .StudioTop .StudioNav .StudioNavTabs .StudioMonetiseTab .StudioMonetiseTabLabelShimmer[data-off-screen],
+.StudioLayout .StudioLayoutRight .StudioTop .StudioNav .StudioNavTabs .StudioMonetiseTab .StudioMonetiseTabLabelShimmer[data-off-screen]:before,
+html[data-app-covered] .WholeAppWrapper .StudioLayout .StudioLayoutRight .StudioTop .StudioNav .StudioNavTabs .StudioMonetiseTab .StudioMonetiseTabLabelShimmer,
+html[data-app-covered] .WholeAppWrapper .StudioLayout .StudioLayoutRight .StudioTop .StudioNav .StudioNavTabs .StudioMonetiseTab .StudioMonetiseTabLabelShimmer:before {
+  animation-play-state: paused
+}
+
+@media(min-width:1401px) {
+  .StudioLayout .StudioLayoutRight .StudioTop .StudioNav {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr
+  }
+
+  .StudioLayout .StudioLayoutRight .StudioTop .StudioNav .BackButton {
+    justify-self: start
+  }
+}
+
+.StudioLayout .StudioLayoutRight .StudioBottom {
+  display: flex;
+  flex: 1 0;
+  min-height: 0;
+  width: 100%
+}
+
+.StudioLayout .StudioLayoutRight .StudioBottom .StudioContent {
+  --studio-content-padding-top: 2rem;
+  flex: 1 0;
+  overflow: auto;
+  padding: var(--studio-content-padding-top) 2rem 0 2rem;
+  scrollbar-gutter: stable
+}
+
+.StudioLayout .StudioLayoutRight .StudioBottom .StudioContent>.CentredLoader {
+  font-size: 1.5rem;
+  min-height: 100%
+}
+
+.StudioLayout .StudioLayoutRight .StudioBottom .StudioCentredMessage {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 1.5rem;
+  gap: 1rem;
+  justify-content: center;
+  text-align: center;
+  width: 100%
+}
+
+.StudioLayout:has(.StudioLayoutLeft) .StudioLayoutRight {
+  padding-left: 0
+}
+
 .UpdateWaitingPage {
   align-items: center;
   background-color: #1d2540;
@@ -27831,7 +28377,7 @@ html[data-app-covered] .WholeAppWrapper .UpdateWaitingProgress.Sweeping .UpdateW
   isolation: isolate
 }
 
-.PlayerProfile.PlayerProfileContinued {
+.PlayerProfile.PlayerProfileShownAtOnce {
   animation: none
 }
 
@@ -27888,6 +28434,16 @@ html[data-app-covered] .WholeAppWrapper .UpdateWaitingProgress.Sweeping .UpdateW
   gap: 1.2rem;
   margin-left: auto;
   padding-right: .5rem
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .PlayerProfile.PlayerProfilePortrait {
+    gap: .5rem
+  }
+
+  .PlayerProfile.PlayerProfilePortrait .PlayerProfileHeader {
+    padding-block: .25rem
+  }
 }
 
 .PlayerProfile .PlayerProfileCentredMessage {

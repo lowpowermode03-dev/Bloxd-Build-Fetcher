@@ -1,73 +1,73 @@
 export const id = 21;
 export const ids = [21];
 export const modules = {
-  65734: (ii, ui, Ui) => {
-    Ui.r(ui), Ui.d(ui, {
-      default: () => Ri
+  66459: (ZZ, fZ, QZ) => {
+    QZ.r(fZ), QZ.d(fZ, {
+      default: () => sZ
     });
-    const ei = .4,
-      Ri = function(ii, ui, Ui, Ri) {
-        let Wi, {
-            localPlayerId: mi
-          } = Ri,
-          li = !1,
-          Gi = null,
-          Ii = null,
-          vi = null,
-          Si = 1,
-          Pi = null,
-          Di = 0,
-          Zi = 0;
+    const aZ = .4,
+      sZ = function(ZZ, fZ, QZ, sZ) {
+        let GZ, {
+            localPlayerId: pZ
+          } = sZ,
+          yZ = !1,
+          rZ = null,
+          NZ = null,
+          gZ = null,
+          IZ = 1,
+          CZ = null,
+          KZ = 0,
+          vZ = 0;
 
-        function Xi() {
-          if (Pi) {
-            const ii = Pi;
-            ii.fade(ii.getVolume(), 0, 500), setTimeout((() => {
-              ii.stop()
-            }), 500), Pi = null
+        function uZ() {
+          if (CZ) {
+            const ZZ = CZ;
+            ZZ.fade(ZZ.getVolume(), 0, 500), setTimeout((() => {
+              ZZ.stop()
+            }), 500), CZ = null
           }
-          Zi = 0
+          vZ = 0
         }
 
-        function Qi(ii) {
-          var ui;
-          if (!Gi || li || null === Ii) return void(Pi && Xi());
-          const Ui = Date.now();
-          if (!Pi || Ui - Di > 54e3) {
-            if (Pi) {
-              const ii = Pi;
-              ii.fade(ii.getVolume(), 0, 2e3), setTimeout((() => {
-                ii.stop()
+        function qZ(ZZ) {
+          var fZ;
+          if (!rZ || yZ || null === NZ) return void(CZ && uZ());
+          const QZ = Date.now();
+          if (!CZ || QZ - KZ > 54e3) {
+            if (CZ) {
+              const ZZ = CZ;
+              ZZ.fade(ZZ.getVolume(), 0, 2e3), setTimeout((() => {
+                ZZ.stop()
               }), 2e3)
             }
-            Pi = Wi.playSound(mi, "crowdAmbience", ei, 1), Di = Ui, Zi = ei
+            CZ = GZ.playSound(pZ, "crowdAmbience", aZ, 1), KZ = QZ, vZ = aZ
           }
-          const Ri = function() {
-              if (null === Ii || null === vi || !Gi) return 0;
-              const ii = Wi.getPositionView(Gi);
-              if (!ii) return 0;
-              const ui = Math.abs(ii[2] - Ii),
-                Ui = Math.abs(ii[2] - vi),
-                ei = Math.min(ui, Ui);
-              return Math.max(0, 1 - ei / Si)
+          const sZ = function() {
+              if (null === NZ || null === gZ || !rZ) return 0;
+              const ZZ = GZ.getPositionView(rZ);
+              if (!ZZ) return 0;
+              const fZ = Math.abs(ZZ[2] - NZ),
+                QZ = Math.abs(ZZ[2] - gZ),
+                aZ = Math.min(fZ, QZ);
+              return Math.max(0, 1 - aZ / IZ)
             }(),
-            Qi = ii / 1e3;
-          Zi += (ei + .6 * Ri - Zi) * Math.min(1, 2 * Qi), null === (ui = Pi) || void 0 === ui || ui.setRelativeVolume(Zi)
+            qZ = ZZ / 1e3;
+          vZ += (aZ + .6 * sZ - vZ) * Math.min(1, 2 * qZ), null === (fZ = CZ) || void 0 === fZ || fZ.setRelativeVolume(vZ)
         }
         return {
-          onCreate: ii => {
-            Wi = ii
+          onCreate: ZZ => {
+            GZ = ZZ
           },
-          onReceivedMessageFromServer: (ii, ui) => {
-            var Ui;
-            "ballState" === ii ? (Gi = null !== (Ui = ui.eId) && void 0 !== Ui ? Ui : null, Gi || Xi()) : "frozen" === ii ? li = ui.frozen : "pitchInfo" === ii && (Ii = ui.goalZRed, vi = ui.goalZBlue, Si = Math.abs(vi - Ii) / 2)
+          onReceivedMessageFromServer: (ZZ, fZ) => {
+            var QZ;
+            "ballState" === ZZ ? (rZ = null !== (QZ = fZ.eId) && void 0 !== QZ ? QZ : null, rZ || uZ()) : "frozen" === ZZ ? yZ = fZ.frozen : "pitchInfo" === ZZ && (NZ = fZ.goalZRed, gZ = fZ.goalZBlue, IZ = Math.abs(gZ - NZ) / 2)
           },
-          xS: ii => {
-            Qi(ii)
+          oC: ZZ => {
+            qZ(ZZ)
           }
         }
       }
   }
 };
 Object.freeze(modules);
-for (const ii in modules) Object.freeze(modules[ii]);
+for (const ZZ in modules) Object.freeze(modules[ZZ]);

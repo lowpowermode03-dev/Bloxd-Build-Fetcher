@@ -6915,9 +6915,13 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 .EntireInventoryWrapper:has(.Baf2QuestsButton) {
   --baf2-tracker-room: calc(min(21rem, 34vw) + 1rem + 8px);
   --inven-right-share: 1;
-  align-items: safe center;
+  align-items: flex-start;
   padding-left: calc(var(--notchLeft) + .5rem);
   padding-right: calc(var(--hud-safe-right, var(--notchRight)) + var(--baf2-tracker-room))
+}
+
+.EntireInventoryWrapper:has(.Baf2QuestsButton)>.InventoryWrapper {
+  margin-inline: auto
 }
 
 @media(orientation:landscape)and (min-height:500.02px) {
