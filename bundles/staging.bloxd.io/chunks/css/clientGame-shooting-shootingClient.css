@@ -129,6 +129,20 @@ body.DamageFeedbackLowShown .InGameUi:not([data-replay-ui-active]) .LowHealthOut
   box-shadow: inset .3rem 0 0 var(--team)
 }
 
+body.CubeWarfareUi.CubeWarfareLoneOffer .InGameUi:not([data-replay-ui-active]) .CustomIconsMobile .CustomIcon .CustomIconDescription {
+  align-self: flex-start;
+  transform: translateY(-.75rem)
+}
+
+body.CubeWarfareUi.CubeWarfareLoneOfferPlace .InGameUi:not([data-replay-ui-active]) .InGameHeaderAndChat {
+  --custom-buttons-top: calc((var(--hud-viewport-height) - var(--hud-inset-top) - var(--hud-inset-bottom))/2 - 2.5rem)
+}
+
+body.CubeWarfareUi.CubeWarfareLoneOfferCovered .InGameUi:not([data-replay-ui-active]) .CustomIcons,
+body.CubeWarfareUi.CubeWarfareLoneOfferCovered .InGameUi:not([data-replay-ui-active]) .CustomIconsMobile {
+  visibility: hidden
+}
+
 .CubeWarfareScoreBarContainer {
   align-items: center;
   display: flex;

@@ -1,1064 +1,642 @@
 export const id = 307;
 export const ids = [307];
 export const modules = {
-  44816: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => IZ
+  44839: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => kh,
+      d: () => Oh
     });
-    var aZ = QZ(1621),
-      sZ = QZ(1247);
-    const GZ = "canvas gave no texture",
-      pZ = 8,
-      yZ = 5,
-      rZ = "canvasTextureLines",
-      NZ = /^(game|preview) (missing|back|long) (none|threw|stuck) (\d+) (\d+)$/;
+    var xh = Bh(2653);
+    let Vh = !1;
 
-    function gZ(ZZ) {
-      try {
-        var fZ;
-        const QZ = Number(null !== (fZ = sessionStorage.getItem(rZ)) && void 0 !== fZ ? fZ : 0);
-        return QZ < ("preview" === ZZ ? yZ : pZ) && (sessionStorage.setItem(rZ, String(QZ + 1)), !0)
-      } catch {
-        return !1
+    function kh() {
+      Vh = !0
+    }
+
+    function Oh() {
+      Vh && (Vh = !1, (0, xh.e)())
+    }
+  },
+  42727: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => kh,
+      e: () => Oh,
+      g: () => vh
+    });
+    let xh = !1;
+    const Vh = [];
+
+    function kh() {
+      return xh
+    }
+
+    function Oh(hh) {
+      if (xh === hh) return !1;
+      xh = hh;
+      for (const bh of Vh) bh();
+      return !0
+    }
+
+    function vh(hh) {
+      Vh.push(hh)
+    }
+  },
+  44836: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Oh,
+      g: () => kh,
+      h: () => vh
+    });
+    var xh = Bh(44382),
+      Vh = Bh(42390);
+    new Set(Object.keys({
+      glCalls: !0,
+      glDraws: !0,
+      glBufferBinds: !0,
+      glRangeBinds: !0,
+      glAttributes: !0,
+      glUniforms: !0,
+      glBufferWrites: !0,
+      glBufferBytes: !0,
+      glTextureUploads: !0,
+      glTextureBytes: !0,
+      glPrograms: !0,
+      glTextureBinds: !0
+    }));
+
+    function kh(hh) {
+      if (hh.queries.drawCensus() < xh.qb.BYTES) return null;
+      const bh = hh.memoryData(hh.scratch(), xh.qb.BYTES, 4, "the draw census");
+      return null === bh ? null : {
+        terrainOpaque: xh.qb.terrainOpaque(bh, 0),
+        terrainTransparent: xh.qb.terrainTransparent(bh, 0),
+        terrainPack: xh.qb.terrainPack(bh, 0),
+        earthSky: xh.qb.earthSky(bh, 0),
+        skyMeshes: xh.qb.skyMeshes(bh, 0),
+        regular: xh.qb.regular(bh, 0),
+        thin: xh.qb.thin(bh, 0),
+        line: xh.qb.line(bh, 0),
+        text: xh.qb.text(bh, 0),
+        particles: xh.qb.particles(bh, 0),
+        terrainParts: xh.qb.terrainParts(bh, 0),
+        terrainCompiling: xh.qb.terrainCompiling(bh, 0),
+        ringCopiesMax: xh.qb.ringCopiesMax(bh, 0),
+        ringBusyWrites: xh.qb.ringBusyWrites(bh, 0),
+        glCalls: xh.qb.glCalls(bh, 0),
+        glDraws: xh.qb.glDraws(bh, 0),
+        glBufferBinds: xh.qb.glBufferBinds(bh, 0),
+        glRangeBinds: xh.qb.glRangeBinds(bh, 0),
+        glAttributes: xh.qb.glAttributes(bh, 0),
+        glUniforms: xh.qb.glUniforms(bh, 0),
+        glBufferWrites: xh.qb.glBufferWrites(bh, 0),
+        glBufferBytes: xh.qb.glBufferBytes(bh, 0),
+        glTextureUploads: xh.qb.glTextureUploads(bh, 0),
+        glTextureBytes: xh.qb.glTextureBytes(bh, 0),
+        glPrograms: xh.qb.glPrograms(bh, 0),
+        glTextureBinds: xh.qb.glTextureBinds(bh, 0)
       }
     }
 
-    function IZ(ZZ) {
-      var fZ;
-      let QZ = null === ZZ || void 0 === ZZ || null === (fZ = ZZ.oR) || void 0 === fZ ? void 0 : fZ.call(ZZ);
-      for (; void 0 !== QZ;) {
-        var pZ, yZ;
-        const [, fZ, rZ, IZ, CZ, KZ] = null !== (pZ = NZ.exec(QZ)) && void 0 !== pZ ? pZ : [];
-        void 0 !== fZ && gZ(fZ) && (0, aZ.logClientLineFromEveryPage)(GZ, {
-          ...(0, sZ.d)(),
-          canvas: fZ,
-          what: rZ,
-          why: IZ,
-          frames: CZ,
-          ms: KZ
-        }), QZ = null === ZZ || void 0 === ZZ || null === (yZ = ZZ.oR) || void 0 === yZ ? void 0 : yZ.call(ZZ)
-      }
-    }
-  },
-  44805: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => pZ,
-      e: () => GZ
-    });
-    var aZ = QZ(3085),
-      sZ = QZ(164);
-
-    function GZ(ZZ, fZ) {
-      return null !== ZZ.gameSource && (0, aZ.o)(fZ, ZZ.gameSource)
-    }
-
-    function pZ(ZZ, fZ) {
-      if (null === ZZ.gameSource || "" === ZZ.gameSource || null === fZ) return !0;
-      const QZ = (0, sZ.l)(fZ) ? (0, sZ.v)(fZ) : null;
-      return null !== QZ && GZ(ZZ, QZ)
-    }
-  },
-  44735: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => NZ
-    });
-    var aZ = QZ(461);
-
-    function sZ(ZZ, fZ) {
+    function Oh(hh) {
       const {
-        width: QZ,
-        height: aZ
-      } = ZZ, sZ = 32 - Math.clz32(Math.max(QZ, aZ)), pZ = Array.from({
-        length: sZ
-      }, ((ZZ, fZ) => [Math.max(QZ >> fZ, 1), Math.max(aZ >> fZ, 1)])), yZ = new Uint8Array(pZ.reduce(((ZZ, fZ) => {
-        let [QZ, aZ] = fZ;
-        return ZZ + QZ * aZ * 4
-      }), 0));
-      let rZ = ZZ.pixels,
-        NZ = pZ[0],
-        gZ = 0;
-      for (const [IZ, CZ] of pZ.entries()) {
-        const ZZ = yZ.subarray(gZ, gZ + CZ[0] * CZ[1] * 4);
-        0 !== IZ || fZ ? GZ(rZ, NZ, ZZ, CZ, fZ) : ZZ.set(rZ), rZ = ZZ, NZ = CZ, gZ += ZZ.length
-      }
-      return {
-        width: QZ,
-        height: aZ,
-        texels: yZ
-      }
+        terrainOpaque: bh,
+        terrainTransparent: Bh,
+        earthSky: xh,
+        skyMeshes: Vh,
+        regular: kh,
+        thin: Oh,
+        line: vh,
+        text: Zh,
+        particles: Rh
+      } = hh;
+      return bh + Bh + xh + Vh + kh + Oh + vh + Zh + Rh
     }
 
-    function GZ(ZZ, fZ, QZ, aZ, sZ) {
-      let [GZ, pZ] = fZ, [yZ, rZ] = aZ;
-      const NZ = new Float64Array(7),
-        gZ = (fZ, QZ, aZ, sZ) => {
-          NZ.fill(0);
-          for (let pZ = QZ; pZ < sZ; pZ++)
-            for (let QZ = fZ; QZ < aZ; QZ++) {
-              const fZ = 4 * (pZ * GZ + QZ),
-                aZ = ZZ[fZ + 3];
-              NZ[3] += aZ;
-              for (let QZ = 0; QZ < 3; QZ++) NZ[QZ] += ZZ[fZ + QZ] * aZ, NZ[4 + QZ] += ZZ[fZ + QZ]
-            }
-        },
-        IZ = (ZZ, fZ, QZ) => Math.floor(Math.max(ZZ, 0) * QZ / fZ),
-        CZ = (ZZ, fZ, QZ) => Math.min(Math.ceil((Math.min(ZZ, fZ - 1) + 1) * QZ / fZ), QZ);
-      for (let KZ = 0, vZ = 0; KZ < rZ; KZ++) {
-        const [ZZ, fZ] = [IZ(KZ, rZ, pZ), CZ(KZ, rZ, pZ)];
-        for (let aZ = 0; aZ < yZ; aZ++, vZ += 4) {
-          const [uZ, qZ] = [IZ(aZ, yZ, GZ), CZ(aZ, yZ, GZ)], zZ = (qZ - uZ) * (fZ - ZZ);
-          gZ(uZ, ZZ, qZ, fZ);
-          let [hZ, oZ] = [NZ[3], 0];
-          if (QZ[vZ + 3] = Math.round(hZ / zZ), 0 === hZ) {
-            const [ZZ, fZ, QZ] = NZ.subarray(4);
-            sZ && (gZ(IZ(aZ - 2, yZ, GZ), IZ(KZ - 2, rZ, pZ), CZ(aZ + 2, yZ, GZ), CZ(KZ + 2, rZ, pZ)), hZ = NZ[3]), 0 === hZ && (NZ.set([ZZ, fZ, QZ], 4), [hZ, oZ] = [zZ, 4])
-          }
-          for (let ZZ = 0; ZZ < 3; ZZ++) QZ[vZ + ZZ] = Math.round(NZ[oZ + ZZ] / hZ)
-        }
-      }
-    }
-    var pZ = QZ(44739),
-      yZ = QZ(42517);
-    async function rZ(ZZ) {
-      const fZ = await (0, pZ.k)({
-        Helmet: QZ(44769),
-        Chestplate: QZ(44772),
-        Gauntlets: QZ(44779),
-        Leggings: QZ(44784),
-        Boots: QZ(44789)
-      } [aZ.b[ZZ]]);
-      try {
-        return (0, yZ.n)(fZ)
-      } finally {
-        fZ.close()
-      }
-    }
-    const NZ = new class {
-      constructor() {
-        let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : rZ,
-          fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pZ.x,
-          QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : pZ.t;
-        this.decode = ZZ, this.register = fZ, this.registerWithLevels = QZ, this.decoded = new Map
-      }
-      warm() {
-        for (let ZZ = 0; ZZ < aZ.b.length; ZZ++) this.part(ZZ).catch((fZ => {
-          console.warn(`The grayscale armour ${aZ.b[ZZ]} image didn't decode ahead of use`, fZ)
-        }))
-      }
-      async load(ZZ, fZ) {
-        let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+    function vh() {
+      const hh = (0, Vh.h)();
+      return !0 === (null === hh || void 0 === hh ? void 0 : hh.isCoreRunning) ? function(hh) {
+        const bh = kh(hh);
+        if (null === bh) return [];
         const {
-          width: GZ,
-          height: yZ,
-          pixels: rZ
-        } = await this.part(ZZ), NZ = function(ZZ, fZ) {
-          const QZ = new Uint8ClampedArray(ZZ.length);
-          for (let aZ = 0; aZ < ZZ.length; aZ += 4) QZ[aZ] = Math.round(ZZ[aZ] * fZ[0] / 255), QZ[aZ + 1] = Math.round(ZZ[aZ + 1] * fZ[1] / 255), QZ[aZ + 2] = Math.round(ZZ[aZ + 2] * fZ[2] / 255), QZ[aZ + 3] = ZZ[aZ + 3];
-          return QZ
-        }(rZ, function(ZZ) {
-          return [ZZ >>> 16 & 255, ZZ >>> 8 & 255, 255 & ZZ]
-        }(fZ)), gZ = null === QZ ? null : this.registerWithLevels((() => sZ({
-          width: GZ,
-          height: yZ,
-          pixels: new Uint8Array(NZ.buffer)
-        }, QZ.bleed)));
-        if (null !== gZ) return gZ;
-        const IZ = `grayscale armour ${aZ.b[ZZ]}`,
-          CZ = () => createImageBitmap(new ImageData(NZ, GZ, yZ), {
-            premultiplyAlpha: "none",
-            colorSpaceConversion: "none"
-          });
-        let KZ;
-        try {
-          KZ = await CZ()
-        } catch (vZ) {
-          throw new pZ.c("decode", IZ, {
-            cause: vZ
-          })
-        }
-        return {
-          id: this.register(KZ, new Uint8Array(NZ.buffer), CZ, IZ),
-          width: GZ,
-          height: yZ
-        }
-      }
-      part(ZZ) {
-        const fZ = this.decoded.get(ZZ);
-        if (void 0 !== fZ) return fZ;
-        const QZ = this.decode(ZZ).catch((fZ => {
-          throw this.decoded.delete(ZZ), fZ instanceof pZ.c ? fZ : new pZ.c("decode", `grayscale armour ${aZ.b[ZZ]}`, {
-            cause: fZ
-          })
-        }));
-        return this.decoded.set(ZZ, QZ), QZ
-      }
+          terrainOpaque: Bh,
+          terrainTransparent: xh,
+          terrainPack: Vh,
+          earthSky: vh,
+          skyMeshes: Zh,
+          regular: Rh,
+          thin: nh,
+          line: oh,
+          text: Wh,
+          particles: Th
+        } = bh;
+        return [{
+          label: "Drawn",
+          value: `${Oh(bh)}`
+        }, {
+          label: "Terrain",
+          value: `${Bh} opaque / ${xh} transparent (${Vh} shader pack)`
+        }, {
+          label: "Meshes / Thin bases",
+          value: `${Rh} / ${nh}`
+        }, {
+          label: "Text / Lines",
+          value: `${Wh} / ${oh}`
+        }, {
+          label: "Sky / Particles",
+          value: `${vh+Zh} / ${Th}`
+        }]
+      }(hh.api) : []
     }
   },
-  44653: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => IZ
+  44801: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Hh,
+      h: () => Wh,
+      l: () => Th
     });
-    var aZ = QZ(7320),
-      sZ = QZ(1024),
-      GZ = QZ(34),
-      pZ = QZ(1018),
-      yZ = QZ(6331),
-      rZ = QZ(42249);
-    const NZ = "webGpuHiddenKills";
+    var xh = Bh(2662),
+      Vh = Bh(13467),
+      kh = Bh(1587),
+      Oh = Bh(44411),
+      vh = Bh(44810),
+      Zh = Bh(44414),
+      Rh = Bh(44431);
+    const nh = new kh.b;
+    let oh = !1;
 
-    function gZ(ZZ, fZ) {
-      const QZ = ZZ;
-      return {
-        lastKillAt: "number" === typeof(null === QZ || void 0 === QZ ? void 0 : QZ.lastKillAt) && Number.isFinite(QZ.lastKillAt) && QZ.lastKillAt <= fZ ? QZ.lastKillAt : null,
-        restoresAt: Array.isArray(null === QZ || void 0 === QZ ? void 0 : QZ.restoresAt) ? QZ.restoresAt.filter((ZZ => "number" === typeof ZZ && ZZ > fZ - 864e5 && ZZ <= fZ)) : []
-      }
-    }
-    const IZ = new class {
-      constructor(ZZ) {
-        this.deps = ZZ, this.enabled = void 0, this.restoredCount = 0, this.lossCount = 0, this.frameAt = null, this.gameFrameAt = null, this.frameHidden = !1, this.log = null, this.unshown = null, this.restoredInShow = void 0, this.heldBack = null, this.due = null, this.fellBack = null
-      }
-      beforeFrame(ZZ, fZ) {
-        let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "game",
-          aZ = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        this.enabled ??= this.deps.on();
-        let sZ = null;
-        "game" === QZ && (sZ = this.watch(fZ, aZ), this.gameFrameAt = fZ), this.frameAt = fZ;
-        const GZ = this.mark(fZ, QZ),
-          {
-            gR: pZ
-          } = ZZ;
-        return null === pZ || void 0 === pZ || pZ(GZ), sZ
-      }
-      mark(ZZ, fZ) {
-        if (this.heldBack = null, this.frameHidden = !1, !this.enabled || !0 !== this.deps.restoresSkipped()) return !1;
-        if (this.frameHidden = this.deps.hidden(ZZ) && (void 0 === this.restoredInShow || this.deps.visibilityChangedAt() !== this.restoredInShow), !this.frameHidden || "game" !== fZ || null !== this.fellBack || !1 !== this.deps.adapterRestoreLost()) return !1;
-        const QZ = this.deps.wallNow(),
-          aZ = this.readLog(QZ);
-        return this.restoredCount >= 3 ? this.heldBack = "max" : aZ.restoresAt.length >= 3 ? this.heldBack = "day" : null !== aZ.lastKillAt && QZ - aZ.lastKillAt < 18e4 && (this.heldBack = "gap"), null === this.heldBack
-      }
-      readLog(ZZ) {
-        return (null === this.log || Math.abs(ZZ - this.log.readAt) >= 1e3) && (this.log = {
-          log: gZ(this.deps.readLog(), ZZ),
-          readAt: ZZ
-        }), this.log.log
-      }
-      noteKill(ZZ) {
-        const fZ = this.deps.wallNow(),
-          {
-            restoresAt: QZ
-          } = gZ(this.deps.readLog(), fZ),
-          aZ = {
-            lastKillAt: fZ,
-            restoresAt: ZZ ? [...QZ, fZ] : QZ
-          };
-        this.log = {
-          log: aZ,
-          readAt: fZ
-        }, this.deps.writeLog(aZ)
-      }
-      watch(ZZ, fZ) {
-        const {
-          unshown: QZ
-        } = this;
-        if (null !== QZ && null === this.due) {
-          const aZ = this.deps.drewAt();
-          null !== aZ && aZ > QZ.since ? this.unshown = null : fZ && !this.deps.pageHidden() && null !== this.gameFrameAt && (QZ.shownMs += Math.min(Math.max(0, ZZ - this.gameFrameAt), 1e3), QZ.shownMs >= 2e4 && (this.due = "unshown"))
-        }
-        const aZ = this.due;
-        return null === aZ || null !== this.fellBack ? null : (this.fellBack = aZ, this.unshown = null, aZ)
-      }
-      lost(ZZ, fZ) {
-        var QZ, sZ;
-        this.lossCount++;
-        const GZ = !0 === this.enabled && !0 === (null === ZZ || void 0 === ZZ || null === (QZ = (sZ = ZZ).kR) || void 0 === QZ ? void 0 : QZ.call(sZ));
-        var pZ;
-        (this.frameHidden && this.noteKill(GZ), GZ) ? (this.restoredCount++, this.unshown = {
-          since: null !== (pZ = this.frameAt) && void 0 !== pZ ? pZ : 0,
-          shownMs: 0
-        }, this.restoredInShow = this.deps.visibilityChangedAt(), void 0 !== fZ && (0, aZ.q)(fZ) || (this.due ??= "not_process")) : null !== this.heldBack && null === this.fellBack && (this.fellBack = this.heldBack);
-        return GZ
-      }
-      get restored() {
-        return this.restoredCount
-      }
-      get losses() {
-        return this.lossCount
-      }
-      get fallback() {
-        var ZZ;
-        return null !== (ZZ = this.fellBack) && void 0 !== ZZ ? ZZ : this.heldBack
-      }
-    }({
-      on: yZ.g,
-      hidden: ZZ => "hidden" === (0, pZ.l)((0, sZ.j)(), ZZ),
-      restoresSkipped: () => (0, rZ.L)(),
-      adapterRestoreLost: () => (0, rZ.I)(),
-      drewAt: () => (0, sZ.j)(),
-      pageHidden: () => document.hidden,
-      visibilityChangedAt: () => (0, sZ.i)(),
-      wallNow: () => Date.now(),
-      readLog: () => GZ.j.getItem(NZ),
-      writeLog: ZZ => {
-        GZ.j.setItem(NZ, ZZ)
-      }
-    })
-  },
-  44733: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => gZ,
-      d: () => nZ,
-      e: () => qZ,
-      h: () => zZ,
-      j: () => oZ
-    });
-    var aZ = QZ(3420),
-      sZ = QZ(1770),
-      GZ = QZ(42451),
-      pZ = QZ(42505),
-      yZ = QZ(42499),
-      rZ = QZ(44735),
-      NZ = QZ(44739);
-    const gZ = 396,
-      IZ = 1,
-      CZ = 2,
-      KZ = 3,
-      vZ = 1,
-      uZ = 2,
-      qZ = {
-        Glb: 1,
-        LifeformAtlas: 2,
-        ArmourAtlas: 3,
-        Cape: 4,
-        GroupAtlas: 5,
-        Particle: 6,
-        AttachmentImage: 7,
-        BlockImage: 8,
-        GreyscaleArmour: 9
-      },
-      zZ = {
-        File: 0,
-        Item: 1
-      },
-      hZ = [15e3, 6e4];
-
-    function oZ(ZZ) {
-      (0, pZ.h)().catch((() => {}));
-      let fZ = null;
-      return {
-        glbUrl: ZZ,
-        lifeformAtlasUrl: async ZZ => (await (0, pZ.h)()).lifeformAtlasUrl(ZZ),
-        armourAtlasUrl: async () => (await QZ.e(9).then((() => QZ(40079)))).armourAtlasUrl,
-        capeUrl: async ZZ => (await (0, pZ.h)()).capeUrl(ZZ),
-        attachmentImageUrl: async ZZ => (await (0, pZ.h)()).attachmentImageUrl(ZZ),
-        blockImageUrl: async ZZ => (await (0, pZ.h)()).blockImageUrl(ZZ),
-        groupAtlasUrl: async ZZ => (await (0, pZ.h)()).groupAtlasUrl(ZZ),
-        particleTextureUrl: async ZZ => (await (0, pZ.h)()).particleTextureUrl(ZZ),
-        particleItemUrl: async ZZ => (fZ ??= QZ.e(52).then((() => QZ(55994))).catch((ZZ => {
-          throw fZ = null, ZZ
-        })), (await fZ).particleItemUrl(ZZ))
-      }
-    }
-    class nZ {
-      constructor(ZZ, fZ) {
-        var QZ, aZ, sZ, GZ, gZ;
-        let IZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.sources = ZZ, this.onFailure = fZ, this.loading = new Map, this.late = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.onLateAnswer = void 0, this.Jv = !1;
-        const CZ = null !== (QZ = IZ.pace) && void 0 !== QZ ? QZ : yZ.d,
-          KZ = null !== (aZ = IZ.load) && void 0 !== aZ ? aZ : (ZZ, fZ, QZ, aZ) => (0, NZ.n)(this, ZZ, IZ.fetchImage, fZ, QZ, aZ);
-        this.load = (ZZ, fZ, QZ, aZ) => CZ((() => KZ(ZZ, fZ, QZ, aZ))), this.release = null !== (sZ = IZ.release) && void 0 !== sZ ? sZ : ZZ => {
-          (0, NZ.E)(this, ZZ)
-        }, this.fetchFile = null !== (GZ = IZ.fetchFile) && void 0 !== GZ ? GZ : ZZ => (0, pZ.f)(ZZ), this.greyscaleArmour = null !== (gZ = IZ.greyscaleArmour) && void 0 !== gZ ? gZ : rZ.c, this.onLateAnswer = IZ.onLateAnswer
-      }
-      get waiting() {
-        return this.ready.length
-      }
-      get inFlight() {
-        return this.loading.size
-      }
-      glbWritten(ZZ, fZ) {
-        this.glbWrittenImages.set(ZZ, XZ(fZ))
-      }
-      glbTaken(ZZ, fZ) {
-        const QZ = this.glbWrittenImages.get(ZZ);
-        this.glbWrittenImages.delete(ZZ), fZ && this.setGlbImages(ZZ, void 0 !== QZ && QZ.length > 0 ? QZ : void 0)
-      }
-      setGlbImages(ZZ, fZ) {
-        var QZ;
-        this.glbTakenCount.set(ZZ, (null !== (QZ = this.glbTakenCount.get(ZZ)) && void 0 !== QZ ? QZ : 0) + 1), void 0 === fZ ? this.glbImages.delete(ZZ) : this.glbImages.set(ZZ, fZ);
-        const aZ = new Map;
-        for (const sZ of [this.loading, this.late])
-          for (const [fZ, {
-              key: QZ
-            }] of sZ) QZ.kind === qZ.Glb && QZ.word === ZZ && aZ.set(fZ, QZ);
-        for (let sZ = this.ready.length - 1; sZ >= 0; sZ--) {
-          const {
-            key: fZ,
-            id: QZ
-          } = this.ready[sZ];
-          fZ.kind === qZ.Glb && fZ.word === ZZ && (this.ready.splice(sZ, 1), null !== QZ && (this.answered.delete(QZ), this.release(QZ)), aZ.set(JZ(fZ), fZ))
-        }
-        this.loadAgain(aZ.values())
-      }
-      onEvent(ZZ) {
-        if (this.Jv) return;
-        const fZ = new DataView(ZZ.buffer, ZZ.byteOffset, ZZ.byteLength);
-        for (let QZ = 0; QZ + 8 <= ZZ.byteLength; QZ += 8) {
-          const ZZ = fZ.getUint8(QZ),
-            aZ = fZ.getUint32(QZ + 4, !0);
-          if (ZZ === KZ) {
-            this.onReleased(aZ);
-            continue
-          }
-          const sZ = fZ.getUint8(QZ + 3),
-            GZ = 0 === (sZ & vZ) ? void 0 : {
-              bleed: 0 !== (sZ & uZ)
-            },
-            pZ = {
-              kind: fZ.getUint8(QZ + 1),
-              index: fZ.getUint8(QZ + 2),
-              word: aZ,
-              mips: GZ
-            };
-          ZZ === IZ ? this.want(pZ) : ZZ === CZ && (this.loading.delete(JZ(pZ)), this.endLate(JZ(pZ)))
-        }
-      }
-      onReleased(ZZ) {
-        const fZ = this.answered.get(ZZ);
-        if (this.answered.delete(ZZ), this.release(ZZ), void 0 !== fZ) {
-          for (const ZZ of this.answered.values())
-            if (JZ(ZZ) === JZ(fZ)) return;
-          this.endLate(JZ(fZ))
-        }
-      }
-      reload(ZZ, fZ) {
-        const QZ = QZ => ZZ.includes(QZ.kind) && (void 0 === fZ || fZ(QZ)),
-          aZ = new Map;
-        for (const sZ of this.answered.values()) QZ(sZ) && aZ.set(JZ(sZ), sZ);
-        for (const sZ of [this.loading, this.late])
-          for (const [ZZ, {
-              key: fZ
-            }] of sZ) QZ(fZ) && aZ.set(ZZ, fZ);
-        this.loadAgain(aZ.values())
-      }
-      loadAgain(ZZ) {
-        for (const fZ of ZZ) this.loading.delete(JZ(fZ)), this.want(fZ)
-      }
-      drain(ZZ) {
-        if (null !== ZZ)
-          for (; this.ready.length > 0;) {
-            if (!ZZ(gZ, 0, this.ready[0].record)) return;
-            this.ready.shift()
-          }
-      }
-      dispose() {
-        this.Jv = !0, this.loading.clear();
-        for (const ZZ of this.late.keys()) this.endLate(ZZ);
-        this.ready.length = 0;
-        for (const ZZ of this.answered.keys()) this.release(ZZ);
-        this.answered.clear()
-      }
-      want(ZZ) {
-        const fZ = JZ(ZZ);
-        if (this.loading.has(fZ)) return;
-        this.endLate(fZ);
-        const QZ = {
-          key: ZZ
-        };
-        this.loading.set(fZ, QZ), this.loadKey(ZZ).then((aZ => {
-          this.Jv || this.loading.get(fZ) !== QZ ? this.release(aZ.id) : (this.loading.delete(fZ), this.answerLoaded(ZZ, aZ))
-        }), (aZ => {
-          if (this.Jv || this.loading.get(fZ) !== QZ) return;
-          this.loading.delete(fZ), this.onFailure({
-            key: ZZ,
-            error: aZ
-          });
-          const sZ = AZ(aZ);
-          this.ready.push({
-            record: SZ(ZZ, sZ, null),
-            key: ZZ,
-            id: null
-          }), this.tryLater(ZZ, sZ, 0)
-        }))
-      }
-      answerLoaded(ZZ, fZ) {
-        this.answered.set(fZ.id, ZZ), this.ready.push({
-          record: SZ(ZZ, GZ.d.Loaded, fZ),
-          key: ZZ,
-          id: fZ.id
+    function Wh() {
+      oh || (oh = !0, (0, Rh.f)(Oh.k, (hh => {
+        var bh, Bh;
+        const xh = (0, Zh.c)(Oh.k, hh);
+        if (!(0, Zh.b)(xh)) return;
+        const kh = xh;
+        (0, Vh.h)(kh.WB, vh.c) && Th(kh.TB, {
+          icon: kh.tB,
+          level: kh.XB,
+          displayName: null !== (bh = kh.HB) && void 0 !== bh ? bh : null,
+          durationMs: null !== (Bh = kh.fB) && void 0 !== Bh ? Bh : null
         })
-      }
-      tryLater(ZZ, fZ, QZ) {
-        if (QZ >= hZ.length || WZ.includes(fZ) || ZZ.kind === qZ.Particle) return;
-        const aZ = JZ(ZZ),
-          sZ = setTimeout((() => {
-            this.loadKey(ZZ).then((fZ => {
-              var QZ;
-              this.late.get(aZ) === GZ ? (this.late.delete(aZ), this.answerLoaded(ZZ, fZ), null === (QZ = this.onLateAnswer) || void 0 === QZ || QZ.call(this)) : this.release(fZ.id)
-            }), (fZ => {
-              this.late.get(aZ) === GZ && (this.late.delete(aZ), this.tryLater(ZZ, AZ(fZ), QZ + 1))
-            }))
-          }), hZ[QZ]),
-          GZ = {
-            key: ZZ,
-            timer: sZ
-          };
-        this.late.set(aZ, GZ)
-      }
-      endLate(ZZ) {
-        var fZ;
-        clearTimeout(null === (fZ = this.late.get(ZZ)) || void 0 === fZ ? void 0 : fZ.timer), this.late.delete(ZZ)
-      }
-      async loadKey(ZZ) {
-        var fZ, QZ = this;
-        const aZ = function(fZ, aZ) {
-          var sZ;
-          let GZ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-          return QZ.load(fZ, aZ, GZ, null !== (sZ = ZZ.mips) && void 0 !== sZ ? sZ : null)
-        };
-        switch (ZZ.kind) {
-          case qZ.Glb:
-            return aZ(await this.glbImage(ZZ), "none");
-          case qZ.LifeformAtlas:
-            return aZ(cZ(await this.sources.lifeformAtlasUrl(ZZ.word), ZZ), "none", !0);
-          case qZ.ArmourAtlas:
-            return aZ(cZ(await this.sources.armourAtlasUrl(), ZZ), "none");
-          case qZ.Cape:
-            return aZ(cZ(await this.sources.capeUrl(ZZ.word), ZZ), "none");
-          case qZ.AttachmentImage:
-            return aZ(cZ(await this.sources.attachmentImageUrl(ZZ.word), ZZ), "none");
-          case qZ.GroupAtlas:
-            return aZ(cZ(await this.sources.groupAtlasUrl(ZZ.word), ZZ), "none");
-          case qZ.BlockImage:
-            return aZ(cZ(await this.sources.blockImageUrl(ZZ.word), ZZ), "none");
-          case qZ.Particle:
-            return aZ(cZ(await (ZZ.index === zZ.Item ? this.sources.particleItemUrl(ZZ.word) : this.sources.particleTextureUrl(ZZ.word)), ZZ), "flipY");
-          case qZ.GreyscaleArmour:
-            return this.greyscaleArmour.load(ZZ.index, ZZ.word, null !== (fZ = ZZ.mips) && void 0 !== fZ ? fZ : null);
-          default:
-            throw new bZ(GZ.d.NoUrl, `image kind ${ZZ.kind}`)
-        }
-      }
-      async glbImage(ZZ) {
-        var fZ;
-        let QZ = this.glbImages.get(ZZ.word);
-        if (void 0 === QZ) {
-          const fZ = this.glbTakenCount.get(ZZ.word),
-            aZ = cZ(await this.sources.glbUrl(ZZ.word), ZZ);
-          try {
-            QZ = XZ(await this.fetchFile(aZ))
-          } catch (sZ) {
-            throw new NZ.c("fetch", aZ, {
-              cause: sZ
-            })
-          }
-          this.glbTakenCount.get(ZZ.word) === fZ && this.glbImages.set(ZZ.word, QZ)
-        }
-        const aZ = null === (fZ = QZ) || void 0 === fZ ? void 0 : fZ[ZZ.index];
-        if (!aZ) throw new bZ(GZ.d.NoImage, `image ${ZZ.index} of file ${2147483647&ZZ.word}`);
-        return aZ
-      }
+      })), (0, Rh.f)(Oh.P, (hh => {
+        const bh = (0, Zh.c)(Oh.P, hh);
+        if (!(0, Zh.b)(bh)) return;
+        const Bh = bh;
+        (0, Vh.h)(Bh.WB, vh.c) && xh.d.remove(Bh.TB)
+      })), (0, Rh.d)((() => {
+        xh.d.clear()
+      })), (0, Vh.s)((() => {
+        xh.d.clear()
+      })))
     }
 
-    function JZ(ZZ) {
-      let {
-        kind: fZ,
-        index: QZ,
-        word: aZ
-      } = ZZ;
-      return `${fZ}:${QZ}:${aZ}`
-    }
-
-    function cZ(ZZ, fZ) {
-      if (null === ZZ) throw new bZ(GZ.d.NoUrl, `no URL for image ${JZ(fZ)}`);
-      return ZZ
-    }
-    class bZ extends Error {
-      constructor(ZZ, fZ) {
-        super(`${fZ} is missing`), this.status = ZZ, this.name = "MissingImageError"
-      }
-    }
-
-    function AZ(ZZ) {
-      if (ZZ instanceof bZ) return ZZ.status;
-      const fZ = !(ZZ instanceof NZ.c);
-      if (fZ && !(0, sZ.i)(ZZ)) return GZ.d.Other;
-      if (!fZ && "decode" === ZZ.stage) return GZ.d.Decode;
-      const QZ = fZ ? null : ZZ.cause;
-      return QZ instanceof aZ.e ? QZ.retryable ? GZ.d.HttpServer : GZ.d.HttpRefused : "onLine" in navigator && !navigator.onLine ? GZ.d.Offline : fZ ? GZ.d.gC : QZ instanceof aZ.j ? GZ.d.Stalled : GZ.d.Fetch
-    }
-    const WZ = [GZ.d.HttpRefused, GZ.d.NoUrl, GZ.d.NoImage, GZ.d.Other];
-
-    function SZ(ZZ, fZ, QZ) {
-      var aZ, sZ, GZ;
-      const pZ = new Uint8Array(16),
-        yZ = new DataView(pZ.buffer);
-      return yZ.setUint8(0, ZZ.kind), yZ.setUint8(1, ZZ.index), yZ.setUint8(2, fZ), yZ.setUint32(4, ZZ.word, !0), yZ.setUint32(8, null !== (aZ = null === QZ || void 0 === QZ ? void 0 : QZ.id) && void 0 !== aZ ? aZ : 0, !0), yZ.setUint16(12, Math.min(null !== (sZ = null === QZ || void 0 === QZ ? void 0 : QZ.width) && void 0 !== sZ ? sZ : 0, 65535), !0), yZ.setUint16(14, Math.min(null !== (GZ = null === QZ || void 0 === QZ ? void 0 : QZ.height) && void 0 !== GZ ? GZ : 0, 65535), !0), pZ
-    }
-    const LZ = 1179937895,
-      eZ = 1313821514,
-      MZ = 5130562;
-
-    function XZ(ZZ) {
-      var fZ;
-      const QZ = new DataView(ZZ.buffer, ZZ.byteOffset, ZZ.byteLength);
-      if (ZZ.byteLength < 20 || QZ.getUint32(0, !0) !== LZ || QZ.getUint32(16, !0) !== eZ) return [];
-      let aZ, sZ = 20 + QZ.getUint32(12, !0);
-      try {
-        aZ = JSON.parse((new TextDecoder).decode(ZZ.subarray(20, sZ)))
-      } catch {
-        return []
-      }
-      for (; sZ + 8 <= ZZ.byteLength && QZ.getUint32(sZ + 4, !0) !== MZ;) sZ += 8 + QZ.getUint32(sZ, !0);
-      const GZ = null !== (fZ = aZ.images) && void 0 !== fZ ? fZ : [];
-      if (0 === GZ.length || sZ + 8 > ZZ.byteLength) return GZ.map((() => null));
-      const pZ = ZZ.subarray(sZ + 8, Math.min(ZZ.byteLength, sZ + 8 + QZ.getUint32(sZ, !0)));
-      return GZ.map((ZZ => {
-        var fZ, QZ, sZ;
-        const GZ = void 0 === ZZ.bufferView || null === (fZ = aZ.bufferViews) || void 0 === fZ ? void 0 : fZ[ZZ.bufferView];
-        if (!GZ || 0 !== (null !== (QZ = GZ.buffer) && void 0 !== QZ ? QZ : 0) || void 0 === GZ.byteLength) return null;
-        const yZ = null !== (sZ = GZ.byteOffset) && void 0 !== sZ ? sZ : 0,
-          rZ = yZ + GZ.byteLength;
-        return rZ <= pZ.byteLength ? pZ.slice(yZ, rZ) : null
+    function Th(hh, bh) {
+      xh.d.update(hh, bh), nh.forEach((bh => {
+        bh(hh)
       }))
     }
+    const Hh = {
+      localEffectUpdated: {
+        watch: hh => nh.add(hh)
+      }
+    }
   },
-  44660: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => yZ
+  44816: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => nh
     });
-    var aZ = QZ(1267),
-      sZ = QZ(1024),
-      GZ = QZ(1018),
-      pZ = QZ(42544);
-    const yZ = new class {
-      constructor(ZZ) {
-        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => performance.now();
-        this.report = ZZ, this.now = fZ, this.pending = null, this.watched = new WeakSet, this.gameInView = () => !1
-      }
-      setGameInView(ZZ) {
-        this.gameInView = ZZ
-      }
-      watch(ZZ, fZ) {
-        this.watched.has(ZZ) || (this.watched.add(ZZ), ZZ.addEventListener("webglcontextlost", (() => {
-          this.watched.has(ZZ) && this.lost(fZ())
-        })), ZZ.addEventListener("webglcontextrestored", (() => {
-          this.watched.has(ZZ) && this.restored()
-        })))
-      }
-      drop(ZZ) {
-        this.watched.delete(ZZ)
-      }
-      lost(ZZ, fZ, QZ) {
-        var yZ;
-        if (this.gameInView()) return void(this.pending = null);
-        const rZ = ZZ === pZ.d.webgpu;
-        if (rZ && (null === (yZ = this.pending) || void 0 === yZ ? void 0 : yZ.backend) === ZZ && void 0 === fZ) return;
-        const NZ = (0, aZ.n)() ? "loading" : "home";
-        this.pending = {
-          atMs: this.now(),
-          place: NZ,
-          backend: ZZ
-        }, this.report({
-          what: "lost",
-          place: NZ,
-          backend: ZZ,
-          page: (0, GZ.l)(rZ ? (0, sZ.j)() : null),
-          browserMessage: fZ,
-          reason: QZ
-        })
-      }
-      drew() {
-        null !== this.pending && this.pending.backend === pZ.d.webgpu && this.restored()
-      }
-      restored() {
-        const {
-          pending: ZZ
-        } = this;
-        null !== ZZ && (this.pending = null, this.report({
-          what: "restored",
-          place: ZZ.place,
-          backend: ZZ.backend,
-          afterMs: this.now() - ZZ.atMs
-        }))
-      }
-    }((ZZ => {
-      Promise.resolve().then((() => QZ(42360))).then((fZ => {
-        let {
-          sendOffGameLoss: QZ
-        } = fZ;
-        QZ(ZZ)
-      }), (ZZ => {
-        console.warn("A graphics loss outside a game couldn't be counted", ZZ)
-      }))
+    var xh = Bh(8393),
+      Vh = Bh(8389),
+      kh = Bh(44417),
+      Oh = Bh(44431);
+    const vh = new Set(xh.$),
+      Zh = xh.$.map((hh => (new TextEncoder).encode(hh))),
+      Rh = new Map;
+
+    function nh(hh, bh) {
+      var Bh;
+      return null === (Bh = Rh.get(hh)) || void 0 === Bh ? void 0 : Bh[bh]
+    }(0, Oh.f)(xh.Mc.NewOtherEntitySettings, (hh => {
+      hh.payloadKind === Vh.Bc.Msgpack && Zh.some((bh => function(hh, bh) {
+        const Bh = bh[0];
+        for (let xh = hh.indexOf(Bh); - 1 !== xh && xh + bh.length <= hh.length; xh = hh.indexOf(Bh, xh + 1)) {
+          let Bh = 1;
+          for (; Bh < bh.length && hh[xh + Bh] === bh[Bh];) Bh++;
+          if (Bh === bh.length) return !0
+        }
+        return !1
+      }(hh.payload, bh))) && function(hh) {
+        if (null === hh || "object" !== typeof hh || null === hh.settings || "object" !== typeof hh.settings) return;
+        const bh = String(hh.eId),
+          Bh = hh.settings;
+        let xh = Rh.get(bh);
+        for (const Vh in Bh) {
+          if (!vh.has(Vh)) continue;
+          const hh = Bh[Vh];
+          null === hh || void 0 === hh ? xh && delete xh[Vh] : (xh ??= {}, xh[Vh] = hh)
+        }
+        xh && Rh.set(bh, xh)
+      }((0, kh.e)(hh.payload))
+    })), (0, Oh.d)((() => {
+      Rh.clear()
     }))
   },
-  44795: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => gZ,
-      e: () => GZ,
-      g: () => IZ,
-      i: () => pZ
+  44810: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Vh
     });
-    var aZ = QZ(44733),
-      sZ = QZ(42505);
-    const GZ = new class {
+    var xh = Bh(42390);
+
+    function Vh(hh) {
+      const bh = (0, xh.h)();
+      return null !== bh && String(hh) === String(bh.api.localId)
+    }
+  },
+  44799: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Wh,
+      f: () => Zh,
+      h: () => nh
+    });
+    var xh = Bh(2647),
+      Vh = Bh(1587),
+      kh = Bh(44411),
+      Oh = Bh(44414),
+      vh = Bh(44431);
+    const Zh = new class {
       constructor() {
-        this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
+        this.members = new Map
       }
-      get current() {
-        return void 0 === this.session ? this.page : this.session
-      }
-      setPageFiles(ZZ) {
-        this.change((() => {
-          this.page = ZZ
-        }))
-      }
-      setSessionFiles(ZZ) {
-        const fZ = void 0 !== this.session && void 0 === ZZ;
-        if (this.change((() => {
-            this.session = ZZ
-          })), fZ)
-          for (const QZ of [...this.pageListeners]) QZ()
-      }
-      showsPage() {
-        return void 0 === this.session
-      }
-      onPageShown(ZZ) {
-        return this.pageListeners.add(ZZ), () => {
-          this.pageListeners.delete(ZZ)
+      apply(hh) {
+        const bh = {
+          added: [],
+          removed: [],
+          settingChanges: []
+        };
+        for (const xh of hh.WO) {
+          let hh = this.members.get(xh.HO);
+          if (hh || (hh = {
+              name: null,
+              settings: {}
+            }, this.members.set(xh.HO, hh), bh.added.push(xh.HO)), null !== xh.tO && (hh.name = xh.tO), null !== xh.fO || xh.XO.length > 0) {
+            const Bh = null === xh.fO ? {} : JSON.parse(xh.fO);
+            Object.assign(hh.settings, Bh);
+            for (const bh of xh.XO) delete hh.settings[bh], Bh[bh] = void 0;
+            bh.settingChanges.push({
+              playerId: xh.HO,
+              settings: Bh
+            })
+          }
         }
-      }
-      setFollower(ZZ) {
-        this.follower = ZZ, this.startFollower()
-      }
-      wanted() {
-        this.isWanted = !0;
-        for (const ZZ of [...this.wantedListeners]) ZZ();
-        this.startFollower()
-      }
-      onWanted(ZZ) {
-        return this.wantedListeners.add(ZZ), () => {
-          this.wantedListeners.delete(ZZ)
+        for (const xh of hh.KO) {
+          const hh = this.members.get(xh);
+          var Bh;
+          if (hh) this.members.delete(xh), bh.removed.push({
+            playerId: xh,
+            name: null !== (Bh = hh.name) && void 0 !== Bh ? Bh : void 0
+          })
         }
+        return bh
       }
-      onChange(ZZ) {
-        return this.listeners.add(ZZ), () => {
-          this.listeners.delete(ZZ)
-        }
+      has(hh) {
+        return this.members.has(hh)
       }
-      startFollower() {
-        const ZZ = this.follower;
-        this.isWanted && null !== ZZ && (this.follower = null, ZZ((() => {
-          this.follower = ZZ
-        })))
+      ids() {
+        return [...this.members.keys()]
       }
-      change(ZZ) {
-        const fZ = this.current;
-        if (ZZ(), this.current !== fZ)
-          for (const QZ of this.listeners) QZ()
+      getName(hh) {
+        var bh, Bh;
+        return null !== (bh = null === (Bh = this.members.get(hh)) || void 0 === Bh ? void 0 : Bh.name) && void 0 !== bh ? bh : void 0
+      }
+      getSettings(hh) {
+        var bh;
+        return null === (bh = this.members.get(hh)) || void 0 === bh ? void 0 : bh.settings
+      }
+      getSetting(hh, bh) {
+        var Bh;
+        return null === (Bh = this.members.get(hh)) || void 0 === Bh ? void 0 : Bh.settings[bh]
+      }
+      clear() {
+        this.members.clear()
       }
     };
+    let Rh = {};
 
-    function pZ(ZZ, fZ) {
+    function nh(hh) {
+      return Rh[hh]
+    }
+    const oh = new Vh.b;
+
+    function Wh(hh) {
+      return oh.add(hh)
+    }
+
+    function Th(hh) {
+      oh.callEach(hh, "a roster listener")
+    }(0, vh.f)(kh.bb, (hh => {
+      const bh = (0, Oh.c)(kh.bb, hh);
+      if (void 0 === bh) return;
+      const Bh = bh.WO.some((hh => {
+          let {
+            HO: bh,
+            tO: Bh
+          } = hh;
+          return null !== Bh && Zh.has(bh) && Zh.getName(bh) !== Bh
+        })),
+        {
+          added: Vh,
+          removed: vh,
+          settingChanges: Rh
+        } = Zh.apply(bh),
+        nh = new Set;
+      for (const xh of Rh)
+        for (const hh in xh.settings) nh.add(hh);
+      const oh = Bh || Vh.length > 0 || vh.length > 0;
+      (oh || nh.has("hideNameSeed")) && function() {
+        const hh = new Map;
+        for (const bh of Zh.ids()) {
+          const Bh = Zh.getName(bh),
+            xh = Zh.getSetting(bh, "hideNameSeed");
+          void 0 !== Bh && void 0 !== xh && null !== xh && hh.set(Bh, xh)
+        }
+        xh.e.replaceAll(hh)
+      }(), Th({
+        kind: "roster",
+        members: oh,
+        settings: nh
+      })
+    })), (0, vh.f)(kh.N, (hh => {
+      const bh = (0, Oh.c)(kh.N, hh);
+      if (void 0 !== bh) {
+        for (const {
+            ZV: hh,
+            RV: Bh,
+            nV: xh
+          }
+          of bh) Rh[hh] = {
+          ...Rh[hh],
+          [Bh]: xh
+        };
+        Th({
+          kind: "cosmetics",
+          updates: bh
+        })
+      }
+    })), (0, vh.d)((() => {
+      Zh.clear(), Rh = {}, xh.e.clear(), Th({
+        kind: "reset",
+        resume: !1
+      })
+    })), (0, vh.e)((() => {
+      Zh.clear(), Th({
+        kind: "reset",
+        resume: !0
+      })
+    }))
+  },
+  44833: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => dh,
+      e: () => Xh,
+      g: () => ah,
+      j: () => Nh
+    });
+    var xh = Bh(1535),
+      Vh = Bh(402),
+      kh = Bh(87),
+      Oh = Bh(8393),
+      vh = Bh(44382),
+      Zh = Bh(44404),
+      Rh = Bh(42390),
+      nh = Bh(44816),
+      oh = Bh(44810),
+      Wh = Bh(44799),
+      Th = Bh(44414),
+      Hh = Bh(44431);
+
+    function th(hh) {
+      let {
+        deadEId: bh,
+        killerEId: Bh,
+        killerLifeformType: xh,
+        withItem: Vh,
+        killstreak: kh
+      } = hh;
       return {
-        ...ZZ,
-        armourAtlasUrl: () => {
-          var QZ, aZ;
-          return null !== (QZ = null === (aZ = fZ()) || void 0 === aZ ? void 0 : aZ.armourAtlasUrl()) && void 0 !== QZ ? QZ : ZZ.armourAtlasUrl()
+        killer: lh({
+          eId: Bh,
+          lifeformType: xh
+        }),
+        victim: lh({
+          eId: bh
+        }),
+        withItem: Vh,
+        killstreak: kh
+      }
+    }
+
+    function fh(hh) {
+      let {
+        killer: bh,
+        victim: Bh,
+        withItem: xh
+      } = hh;
+      return {
+        killer: lh(bh),
+        victim: lh(Bh),
+        withItem: xh,
+        killstreak: 0
+      }
+    }
+
+    function Xh(hh) {
+      Qh && ph((() => "killed" === hh.kind ? th(hh.body) : fh(hh.body)))
+    }
+    const Kh = "#2727f1",
+      mh = "#912c2c";
+
+    function wh(hh, bh) {
+      var Bh;
+      return Wh.f.has(hh) ? null === (Bh = Wh.f.getSettings(hh)) || void 0 === Bh ? void 0 : Bh[bh] : (0, nh.d)(hh, bh)
+    }
+
+    function lh(hh) {
+      var bh, Bh, Oh, vh, nh;
+      let {
+        eId: Th,
+        name: Hh,
+        colour: th,
+        lifeformType: fh
+      } = hh;
+      if (void 0 === Th || null === Th || "" === Th) {
+        const hh = Hh || null;
+        return {
+          id: null,
+          shownName: hh,
+          lifeformType: null === hh && null !== fh && void 0 !== fh ? fh : null,
+          colour: th || null,
+          local: !1,
+          realName: null
+        }
+      }
+      const Xh = String(Th),
+        lh = null === (bh = (0, Rh.h)()) || void 0 === bh ? void 0 : bh.api,
+        Ch = (0, oh.c)(Xh),
+        ih = null !== (Bh = Wh.f.getName(Xh)) && void 0 !== Bh ? Bh : null,
+        Yh = null !== (Oh = wh(Xh, "hideNameSeed")) && void 0 !== Oh ? Oh : null;
+      let Qh = null === ih ? null : (0, xh.c)(ih, !kh.featureFlags.canSeeRealPlayerNames, Yh) || null,
+        Lh = null;
+      if (null === Qh && void 0 !== lh) {
+        const hh = lh.getEntityType(Xh);
+        "Player" !== hh && (Qh = (0, Zh.h)(lh, +Xh) || null), Lh = Vh.h.includes(hh) ? hh : null
+      }
+      return {
+        id: Xh,
+        shownName: Qh,
+        lifeformType: null === Qh && null !== (vh = null !== (nh = Lh) && void 0 !== nh ? nh : fh) && void 0 !== vh ? vh : null,
+        colour: th || wh(Xh, "killfeedColour") || (Ch ? Kh : mh),
+        local: Ch,
+        realName: ih
+      }
+    }
+    const Ch = 32;
+    let ih = [],
+      Yh = null,
+      Qh = !1,
+      Lh = !1;
+
+    function ph(hh) {
+      null === Yh ? (ih.length === Ch && ih.shift(), ih.push(hh)) : Yh(hh())
+    }
+
+    function dh() {
+      Lh || (Lh = !0, (0, Hh.f)(Oh.Mc.PlayerKilled, (hh => {
+        const bh = (0, Th.f)(hh);
+        (0, Th.b)(bh) && ph((() => th(bh)))
+      })), (0, Hh.f)(Oh.Mc.CustomKillfeed, (hh => {
+        const bh = (0, Th.f)(hh);
+        (0, Th.b)(bh) && (0, Th.b)(bh.killer) && (0, Th.b)(bh.victim) && ph((() => fh(bh)))
+      })), (0, Hh.d)((() => {
+        ih = []
+      })))
+    }
+    const Ih = Object.freeze([0, 0, 0]),
+      Jh = [0, 0, 0],
+      Sh = [0, 0, 0],
+      ah = {
+        kill: {
+          watch(hh) {
+            if (Qh = !0, 0 === ih.length) return Yh = hh, () => {
+              Qh = !1, Yh = null
+            };
+            const bh = setTimeout((() => {
+              const bh = ih;
+              ih = [], Yh = hh;
+              for (const xh of bh) try {
+                hh(xh())
+              } catch (Bh) {
+                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", Bh)
+              }
+            }), 0);
+            return () => {
+              clearTimeout(bh), Qh = !1, Yh = null
+            }
+          }
+        }
+      },
+      Nh = {
+        localPos() {
+          const hh = (0, Rh.h)();
+          if (null === hh) return Ih;
+          const bh = hh.api.apiView;
+          for (let Bh = 0; Bh < 3; Bh++) Jh[Bh] = vh.r.localPos(bh, 0, Bh);
+          return Jh
         },
-        lifeformAtlasUrl: QZ => rZ(fZ(), (ZZ => ZZ.LIFEFORM_ATLAS_PATHS[QZ]), (() => ZZ.lifeformAtlasUrl(QZ))),
-        groupAtlasUrl: QZ => rZ(fZ(), (ZZ => ZZ.GROUP_ATLAS_PATHS[QZ]), (() => ZZ.groupAtlasUrl(QZ))),
-        particleItemUrl: aZ => NZ(fZ(), (async () => {
-          const ZZ = await QZ.e(52).then((() => QZ(55994))).catch((() => null));
-          return (null === ZZ || void 0 === ZZ ? void 0 : ZZ.particleItemSprite(aZ)) || null
-        }), (() => ZZ.particleItemUrl(aZ))),
-        blockImageUrl: QZ => NZ(fZ(), (async () => {
-          var ZZ, fZ;
-          return null !== (ZZ = null === (fZ = await yZ()) || void 0 === fZ ? void 0 : fZ.blockImageName(QZ)) && void 0 !== ZZ ? ZZ : null
-        }), (() => ZZ.blockImageUrl(QZ)))
-      }
-    }
-
-    function yZ() {
-      return (0, sZ.h)().catch((() => null))
-    }
-
-    function rZ(ZZ, fZ, QZ) {
-      return NZ(ZZ, (async () => {
-        var ZZ;
-        const QZ = await yZ(),
-          aZ = null === QZ ? null : fZ(QZ),
-          sZ = null !== (ZZ = null === aZ || void 0 === aZ ? void 0 : aZ.slice(aZ.lastIndexOf("/") + 1)) && void 0 !== ZZ ? ZZ : null;
-        return "Player_Atlas" === sZ ? null : sZ
-      }), QZ)
-    }
-    async function NZ(ZZ, fZ, QZ) {
-      if (null !== ZZ) {
-        const QZ = await fZ(),
-          aZ = null === QZ ? null : ZZ.textureUrl(QZ);
-        if (null !== aZ) return aZ
-      }
-      return QZ()
-    }
-    const gZ = 0;
-
-    function IZ(ZZ) {
-      const fZ = [aZ.e.ArmourAtlas, aZ.e.LifeformAtlas, aZ.e.GroupAtlas, aZ.e.BlockImage, aZ.e.Particle];
-      ZZ.reload(fZ, (ZZ => {
-        switch (ZZ.kind) {
-          case aZ.e.Particle:
-            return ZZ.index === aZ.h.Item;
-          case aZ.e.LifeformAtlas:
-            return ZZ.word !== gZ;
-          default:
-            return !0
-        }
-      }))
-    }
-  },
-  44631: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => aZ,
-      c: () => yZ,
-      d: () => sZ,
-      f: () => GZ
-    });
-    const aZ = 1e3;
-
-    function sZ() {
-      rZ((() => {
-        window.location.reload()
-      }))
-    }
-
-    function GZ() {
-      return new Promise((() => {}))
-    }
-
-    function pZ(ZZ) {
-      rZ((() => {
-        window.location.replace(ZZ(window.location.href))
-      }))
-    }
-
-    function yZ(ZZ) {
-      Promise.resolve().then((() => QZ(128))).then((fZ => {
-        let {
-          currentUrl: QZ
-        } = fZ;
-        pZ((() => QZ.mergeSearchParamsInto(ZZ)))
-      }), (() => {
-        pZ((() => ZZ))
-      }))
-    }
-
-    function rZ(ZZ) {
-      null !== window.onbeforeunload ? Promise.resolve().then((() => QZ(2333))).then((fZ => {
-        let {
-          prepareForUnloadWithoutConfirmation: QZ
-        } = fZ;
-        try {
-          QZ()
-        } catch (aZ) {
-          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", aZ), window.onbeforeunload = null
-        }
-        ZZ()
-      }), (() => {
-        window.onbeforeunload = null, ZZ()
-      })) : ZZ()
-    }
-  },
-  42087: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      A: () => LZ,
-      B: () => cZ,
-      F: () => AZ,
-      d: () => dZ,
-      h: () => oZ,
-      i: () => XZ,
-      j: () => WZ,
-      m: () => JZ,
-      q: () => bZ,
-      r: () => nZ,
-      u: () => EZ,
-      y: () => SZ
-    });
-    var aZ = QZ(7599);
-    const sZ = 30,
-      GZ = 4,
-      pZ = 10,
-      yZ = 5,
-      rZ = 3;
-    let NZ = 0,
-      gZ = [],
-      IZ = !1,
-      CZ = !1,
-      KZ = null,
-      vZ = !1,
-      uZ = Number.NEGATIVE_INFINITY,
-      qZ = [],
-      zZ = [],
-      hZ = [];
-
-    function oZ() {
-      0 === NZ && (IZ = !1, CZ = !1, KZ = null, vZ = !1), NZ++;
-      let ZZ = !1;
-      return () => {
-        ZZ || (ZZ = !0, NZ--)
-      }
-    }
-
-    function nZ() {
-      var ZZ;
-      let fZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : sZ,
-        QZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      NZ + gZ.length === 0 && (IZ = !1);
-      const aZ = {
-        fps: fZ,
-        costAware: null !== (ZZ = QZ.costAware) && void 0 !== ZZ && ZZ
-      };
-      return aZ.costAware && !gZ.some(eZ) && (zZ = []), gZ.push(aZ), () => {
-        const ZZ = gZ.indexOf(aZ);
-        ZZ >= 0 && gZ.splice(ZZ, 1)
-      }
-    }
-
-    function JZ(ZZ) {
-      ZZ && !CZ && (CZ = !0, KZ = performance.now())
-    }
-
-    function cZ() {
-      return KZ
-    }
-
-    function bZ(ZZ) {
-      vZ = ZZ
-    }
-
-    function AZ() {
-      return vZ
-    }
-
-    function WZ(ZZ) {
-      IZ = ZZ
-    }
-
-    function SZ() {
-      return NZ > 0
-    }
-
-    function LZ(ZZ) {
-      if ((0, aZ.c)(ZZ), NZ + gZ.length > 0) {
-        const fZ = MZ() ? zZ.length < rZ ? 0 : Math.min(...zZ) : 0;
-        if (IZ || ZZ - uZ < function(ZZ, fZ) {
-            return Math.max(1e3 / ZZ, pZ * fZ)
-          }(Math.min(NZ > 0 ? sZ : 1 / 0, ...gZ.map((ZZ => ZZ.fps))), fZ) - GZ) return !1
-      }
-      return uZ = ZZ, !0
-    }
-
-    function eZ(ZZ) {
-      return ZZ.costAware
-    }
-
-    function MZ() {
-      return 0 === NZ && gZ.length > 0 && gZ.every(eZ)
-    }
-
-    function XZ() {
-      const ZZ = {
-        draws: 0,
-        costMs: 0,
-        maxMs: 0
-      };
-      return hZ.push(ZZ), () => (hZ = hZ.filter((fZ => fZ !== ZZ)), ZZ)
-    }
-
-    function dZ(ZZ) {
-      return qZ.push(ZZ), () => {
-        qZ = qZ.filter((fZ => fZ !== ZZ))
-      }
-    }
-
-    function EZ(ZZ) {
-      MZ() && (zZ.push(ZZ), zZ.length > yZ && zZ.shift());
-      for (const aZ of hZ) aZ.draws++, aZ.costMs += ZZ, aZ.maxMs = Math.max(aZ.maxMs, ZZ);
-      if (0 === qZ.length) return;
-      const fZ = qZ;
-      qZ = [];
-      for (const aZ of fZ) try {
-        aZ()
-      } catch (QZ) {
-        console.warn("[bloxd-previews] an after-draw callback threw", QZ)
-      }
-    }
-  },
-  44799: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => GZ
-    });
-    var aZ = QZ(44805),
-      sZ = QZ(44795);
-    const GZ = new class {
-      constructor(ZZ) {
-        this.pack = ZZ, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, ZZ.onWanted((() => {
-          this.release()
-        }))
-      }
-      setGame(ZZ) {
-        if (void 0 === ZZ && null !== this.hold) return void(this.endedWhileHeld = !0);
-        this.hold = null, this.endedWhileHeld = !1;
-        const fZ = this.inGame();
-        if (this.game = ZZ, this.update(), this.inGame() !== fZ)
-          for (const QZ of this.gameListeners) QZ()
-      }
-      inGame() {
-        return void 0 !== this.game
-      }
-      onGameChange(ZZ) {
-        return this.gameListeners.add(ZZ), () => {
-          this.gameListeners.delete(ZZ)
+        targetedBlockPos() {
+          const hh = (0, Rh.h)();
+          if (null === hh || vh.r.targetBlockId(hh.api.apiView, 0) === vh.ed) return null;
+          for (let bh = 0; bh < 3; bh++) Sh[bh] = vh.r.targetBlock(hh.api.apiView, 0, bh);
+          return Sh
         }
       }
-      unwantedLeave(ZZ) {
-        ZZ && void 0 !== this.game ? this.hold = {
-          game: this.game
-        } : this.release()
-      }
-      rejoinHold() {
-        return this.hold
-      }
-      releaseHold(ZZ) {
-        null !== ZZ && ZZ === this.hold && this.release()
-      }
-      release() {
-        if (null === this.hold) return;
-        const ZZ = this.endedWhileHeld;
-        this.hold = null, this.endedWhileHeld = !1, ZZ && this.setGame(void 0)
-      }
-      setSettled(ZZ) {
-        this.settle = ZZ, this.update()
-      }
-      update() {
-        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, aZ.d)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
-      }
-    }(sZ.e)
   },
-  44789: ZZ => {
-    ZZ.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
+  41996: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => xh,
+      c: () => Vh,
+      f: () => kh
+    });
+    const xh = 1024,
+      Vh = 1024 * xh;
+
+    function kh(hh) {
+      return (hh / Vh).toFixed(1)
+    }
   },
-  44772: ZZ => {
-    ZZ.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
-  },
-  44779: ZZ => {
-    ZZ.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
-  },
-  44769: ZZ => {
-    ZZ.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
-  },
-  44784: ZZ => {
-    ZZ.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  44824: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => vh,
+      e: () => Vh,
+      i: () => Oh
+    });
+    var xh = Bh(44587);
+    const Vh = {
+      reason: "none",
+      blurToHideMs: NaN,
+      lockLossToHideMs: NaN
+    };
+    let kh = 0;
+
+    function Oh() {
+      kh++
+    }
+    class vh {
+      constructor() {
+        let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => kh;
+        this.menus = hh, this.lastShowMs = -1, this.blurAtMs = -1, this.focusAtMs = -1, this.lockLostAtMs = -1, this.menusSeen = void 0, this.unlisten = null, this.menusSeen = hh()
+      }
+      blurred(hh) {
+        this.blurAtMs = hh
+      }
+      focused(hh) {
+        this.focusAtMs = hh
+      }
+      lockChanged(hh, bh, Bh) {
+        this.lockLostAtMs = !hh && bh ? Bh : -1, hh && (this.menusSeen = this.menus())
+      }
+      shown(hh) {
+        this.lastShowMs = hh, this.menusSeen = this.menus()
+      }
+      causeAt(hh) {
+        const bh = bh => bh >= 0 && bh >= this.lastShowMs && hh - bh <= 3e3 ? hh - bh : NaN,
+          Bh = this.focusAtMs > this.blurAtMs && this.focusAtMs <= hh ? NaN : bh(this.blurAtMs),
+          xh = bh(this.lockLostAtMs);
+        let Vh = "none";
+        return Number.isNaN(xh) || this.menus() === this.menusSeen ? !Number.isNaN(xh) && (Number.isNaN(Bh) || this.lockLostAtMs <= this.blurAtMs) ? Vh = "lock_loss_first" : Number.isNaN(Bh) || (Vh = "blur") : Vh = "lock_loss_menu", {
+          reason: Vh,
+          blurToHideMs: Bh,
+          lockLossToHideMs: xh
+        }
+      }
+      listen() {
+        const hh = hh => {
+            this.blurred(hh.timeStamp)
+          },
+          bh = hh => {
+            this.focused(hh.timeStamp)
+          };
+        window.addEventListener("blur", hh), window.addEventListener("focus", bh);
+        const Bh = (0, xh.C)(((hh, bh) => {
+          this.lockChanged(hh, (0, xh.f)(), bh)
+        }));
+        this.unlisten = () => {
+          window.removeEventListener("blur", hh), window.removeEventListener("focus", bh), Bh()
+        }
+      }
+      stop() {
+        var hh;
+        null === (hh = this.unlisten) || void 0 === hh || hh.call(this), this.unlisten = null
+      }
+    }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

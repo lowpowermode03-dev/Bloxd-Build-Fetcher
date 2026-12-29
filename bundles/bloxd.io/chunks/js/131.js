@@ -1,80 +1,468 @@
 export const id = 131;
 export const ids = [131];
 export const modules = {
-  10630: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => IZ,
-      d: () => qZ,
-      f: () => CZ,
-      g: () => yZ,
-      h: () => NZ,
-      l: () => gZ,
-      n: () => KZ,
-      o: () => zZ,
-      q: () => uZ,
-      s: () => pZ
+  10654: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => th,
+      e: () => fh,
+      g: () => mh,
+      h: () => Hh,
+      k: () => Xh
     });
-    var aZ = QZ(167),
-      sZ = QZ(7618);
-    const GZ = 4;
+    var xh = Bh(1326),
+      Vh = Bh.n(xh),
+      kh = Bh(1467),
+      Oh = Bh(2706),
+      vh = Bh(1835),
+      Zh = Bh(3636),
+      Rh = Bh(2601),
+      nh = Bh(10657),
+      oh = Bh(10666),
+      Wh = Bh(10673),
+      Th = Bh(1364);
 
-    function pZ(ZZ) {
-      return Math.min(ZZ.winners.length, GZ)
+    function Hh(hh) {
+      var bh;
+      let {
+        report: Bh,
+        group: xh
+      } = hh;
+      const Vh = null === (bh = Bh.teamLabels) || void 0 === bh ? void 0 : bh[xh.team];
+      return (0, Th.jsxs)("span", {
+        className: "PostMatchTeamName SmallTextBold",
+        style: {
+          "--teamColour": null === xh.colour ? void 0 : (0, Wh.e)(xh.colour)
+        },
+        children: [void 0 !== Vh && (0, Th.jsx)(Rh.c, {
+          text: Vh
+        }), void 0 === Vh && xh.team]
+      })
     }
 
-    function yZ(ZZ, fZ) {
-      var QZ;
-      let sZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const GZ = new Set(ZZ.winnerIndices),
-        pZ = new Set(ZZ.svpIndices),
-        yZ = ZZ.players.map(((QZ, yZ) => {
-          var rZ;
+    function th(hh) {
+      let {
+        row: bh
+      } = hh;
+      const {
+        t: Bh
+      } = (0, kh.D)();
+      return bh.isMvp || bh.isSvp ? (0, Th.jsx)("span", {
+        className: Vh()("PostMatchTag", bh.isMvp ? "Tag-mvp" : "Tag-svp"),
+        children: Bh(bh.isMvp ? "postMatch:mvp" : "postMatch:svp")
+      }) : null
+    }
+
+    function fh(hh) {
+      let {
+        row: bh
+      } = hh;
+      const {
+        t: Bh
+      } = (0, kh.D)();
+      return !0 !== bh.left ? null : (0, Th.jsx)("span", {
+        className: "PostMatchTag Tag-left",
+        children: Bh("postMatch:left")
+      })
+    }
+
+    function Xh(hh) {
+      let {
+        row: bh
+      } = hh;
+      const {
+        t: Bh
+      } = (0, kh.D)();
+      return bh.isViewer ? (0, Th.jsx)("span", {
+        className: "PostMatchTag Tag-you",
+        children: Bh("postMatch:you")
+      }) : null
+    }
+    const Kh = 6;
+
+    function mh(hh) {
+      let {
+        view: bh,
+        lobbyOutfits: Bh
+      } = hh;
+      const xh = bh.groups.flatMap((hh => {
+        if (bh.report.teams || hh.rows.length <= Kh) return [{
+          key: hh.team,
+          group: hh
+        }];
+        const Bh = Math.ceil(hh.rows.length / 2);
+        return [{
+          key: `${hh.team}-1`,
+          group: {
+            ...hh,
+            rows: hh.rows.slice(0, Bh)
+          }
+        }, {
+          key: `${hh.team}-2`,
+          group: {
+            ...hh,
+            rows: hh.rows.slice(Bh)
+          }
+        }]
+      }));
+      return (0, Th.jsx)("div", {
+        className: Vh()("PostMatchScoreboard", {
+          SingleTable: 1 === xh.length
+        }),
+        children: xh.map((hh => (0, Th.jsx)(wh, {
+          view: bh,
+          group: hh.group,
+          lobbyOutfits: Bh
+        }, hh.key)))
+      })
+    }
+
+    function wh(hh) {
+      var bh;
+      let {
+        view: Bh,
+        group: xh,
+        lobbyOutfits: Rh
+      } = hh;
+      const {
+        t: Wh
+      } = (0, kh.D)(), Kh = (0, Oh.f)("players", nh.d), mh = Rh ? Kh : nh.d, {
+        columns: wh
+      } = Bh.report, lh = !Bh.report.teams;
+      return (0, Th.jsxs)("table", {
+        className: Vh()("PostMatchTable", {
+          Won: xh.won
+        }),
+        style: {
+          "--teamColour": null !== (bh = xh.colour) && void 0 !== bh ? bh : void 0
+        },
+        children: [(0, Th.jsx)("thead", {
+          children: (0, Th.jsxs)("tr", {
+            children: [(0, Th.jsxs)("th", {
+              className: "PostMatchTableName",
+              children: [lh && Wh("postMatch:player"), !lh && (0, Th.jsxs)("span", {
+                className: "PostMatchTableTeam",
+                children: [(0, Th.jsx)(Hh, {
+                  report: Bh.report,
+                  group: xh
+                }), xh.won && (0, Th.jsx)(vh.b, {
+                  name: "trophy"
+                })]
+              })]
+            }), wh.map((hh => (0, Th.jsx)("th", {
+              children: (0, Th.jsx)(oh.c, {
+                column: hh
+              })
+            }, hh.key)))]
+          })
+        }), (0, Th.jsx)("tbody", {
+          children: xh.rows.map((hh => {
+            const bh = (0, nh.q)(hh, mh.byId);
+            return (0, Th.jsxs)("tr", {
+              className: Vh()({
+                IsLocal: hh.isLocal,
+                Won: hh.won,
+                Left: !0 === hh.left
+              }),
+              children: [(0, Th.jsx)("td", {
+                className: "PostMatchTableName",
+                children: (0, Th.jsxs)("div", {
+                  className: "PostMatchTablePlayer",
+                  children: [lh && (0, Th.jsx)("span", {
+                    className: "PostMatchTablePlace",
+                    children: (0, nh.n)(hh)
+                  }), (0, Th.jsx)("span", {
+                    className: "PostMatchTableAvatar",
+                    children: bh && (0, Th.jsx)(Zh.e, {
+                      cosmetics: bh
+                    })
+                  }), (0, Th.jsx)("span", {
+                    className: "PostMatchTablePlayerName",
+                    children: hh.name
+                  }), (0, Th.jsx)(Xh, {
+                    row: hh
+                  }), (0, Th.jsx)(th, {
+                    row: hh
+                  }), (0, Th.jsx)(fh, {
+                    row: hh
+                  })]
+                })
+              }), wh.map((bh => {
+                var Bh;
+                return (0, Th.jsx)("td", {
+                  children: null !== (Bh = hh.stats[bh.key]) && void 0 !== Bh ? Bh : 0
+                }, bh.key)
+              }))]
+            }, hh.index)
+          }))
+        })]
+      })
+    }
+  },
+  10666: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Zh
+    });
+    var xh = Bh(1835),
+      Vh = Bh(2802),
+      kh = Bh(2601),
+      Oh = Bh(1364);
+
+    function vh(hh) {
+      let {
+        column: bh
+      } = hh;
+      const Bh = bh.icon;
+      return void 0 === Bh ? null : "item" in Bh ? (0, Oh.jsx)("span", {
+        className: "PostMatchStatIcon PostMatchItemIcon",
+        children: (0, Oh.jsx)(Vh.e, {
+          itemName: Bh.item,
+          amount: 0
+        })
+      }) : (0, Oh.jsx)(xh.b, {
+        className: "PostMatchStatIcon",
+        name: Bh.icon
+      })
+    }
+
+    function Zh(hh) {
+      let {
+        column: bh
+      } = hh;
+      return (0, Oh.jsxs)("span", {
+        className: "PostMatchStatLabel",
+        children: [(0, Oh.jsx)(vh, {
+          column: bh
+        }), (0, Oh.jsx)("span", {
+          className: "PostMatchStatName",
+          children: (0, Oh.jsx)(kh.c, {
+            text: bh.label
+          })
+        })]
+      })
+    }
+  },
+  10651: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => fh,
+      g: () => Xh
+    });
+    var xh = Bh(10654),
+      Vh = Bh(52),
+      kh = Bh(1326),
+      Oh = Bh.n(kh),
+      vh = Bh(2706),
+      Zh = Bh(1835),
+      Rh = Bh(3636),
+      nh = Bh(2601),
+      oh = Bh(10657),
+      Wh = Bh(10666),
+      Th = Bh(2260),
+      Hh = Bh(1364);
+
+    function th(hh) {
+      let {
+        view: bh,
+        lobbyOutfits: Bh
+      } = hh;
+      const kh = (0, vh.f)("players", oh.d),
+        th = Bh ? kh : oh.d,
+        fh = bh.advanced,
+        [Xh, Kh] = (0, Vh.useState)((() => new Set)),
+        mh = bh.groups.flatMap((hh => hh.rows)),
+        wh = (0, Vh.useRef)(null),
+        {
+          after: lh
+        } = (0, Th.k)(wh, "x");
+      return (0, Hh.jsx)("div", {
+        ref: wh,
+        className: Oh()("PostMatchAdvanced", {
+          MoreRight: lh
+        }),
+        children: (0, Hh.jsxs)("table", {
+          className: "PostMatchAdvancedTable",
+          children: [(0, Hh.jsx)("thead", {
+            children: (0, Hh.jsxs)("tr", {
+              children: [(0, Hh.jsx)("th", {
+                className: "PostMatchAdvancedCorner"
+              }), mh.map((hh => {
+                var bh;
+                const Bh = (0, oh.q)(hh, th.byId);
+                return (0, Hh.jsxs)("th", {
+                  className: Oh()("PostMatchAdvancedPlayer", {
+                    IsLocal: hh.isLocal,
+                    Left: !0 === hh.left
+                  }),
+                  style: {
+                    "--teamColour": null !== (bh = hh.colour) && void 0 !== bh ? bh : void 0
+                  },
+                  children: [(0, Hh.jsx)("span", {
+                    className: "PostMatchAdvancedAvatar",
+                    children: Bh && (0, Hh.jsx)(Rh.e, {
+                      cosmetics: Bh
+                    })
+                  }), (0, Hh.jsx)("span", {
+                    className: "PostMatchAdvancedName",
+                    children: hh.name
+                  }), (0, Hh.jsx)(xh.k, {
+                    row: hh
+                  }), (0, Hh.jsx)(xh.d, {
+                    row: hh
+                  }), (0, Hh.jsx)(xh.e, {
+                    row: hh
+                  })]
+                }, hh.index)
+              }))]
+            })
+          }), (0, Hh.jsx)("tbody", {
+            children: fh.map((hh => {
+              const bh = Xh.has(hh.key);
+              return (0, Hh.jsxs)(Vh.Fragment, {
+                children: [(0, Hh.jsx)("tr", {
+                  className: "PostMatchAdvancedSection",
+                  children: (0, Hh.jsx)("th", {
+                    colSpan: mh.length + 1,
+                    children: (0, Hh.jsxs)("button", {
+                      type: "button",
+                      className: "PostMatchAdvancedSectionToggle SmallTextBold",
+                      "aria-expanded": !bh,
+                      onClick: () => {
+                        const Bh = new Set(Xh);
+                        bh ? Bh.delete(hh.key) : Bh.add(hh.key), Kh(Bh)
+                      },
+                      children: [(0, Hh.jsx)(Zh.b, {
+                        name: "angle-down",
+                        className: Oh()("PostMatchAdvancedChevron", {
+                          Folded: bh
+                        })
+                      }), (0, Hh.jsx)(nh.c, {
+                        text: hh.label
+                      })]
+                    })
+                  })
+                }), !bh && hh.columns.map((hh => (0, Hh.jsxs)("tr", {
+                  children: [(0, Hh.jsx)("th", {
+                    className: "PostMatchAdvancedStat",
+                    children: (0, Hh.jsx)(Wh.c, {
+                      column: hh
+                    })
+                  }), mh.map((bh => {
+                    var Bh;
+                    return (0, Hh.jsx)("td", {
+                      className: Oh()({
+                        IsLocal: bh.isLocal,
+                        Left: !0 === bh.left
+                      }),
+                      children: (null !== (Bh = bh.stats[hh.key]) && void 0 !== Bh ? Bh : 0).toLocaleString()
+                    }, bh.index)
+                  }))]
+                }, hh.key)))]
+              }, hh.key)
+            }))
+          })]
+        })
+      })
+    }
+    const fh = {
+      victory: "postMatch:victory",
+      defeat: "postMatch:defeat",
+      draw: "postMatch:draw",
+      coop: "postMatch:gameOver",
+      over: "postMatch:matchOver"
+    };
+
+    function Xh(hh) {
+      let {
+        report: bh,
+        view: Bh,
+        advancedOpen: Vh,
+        lobbyOutfits: kh = !0
+      } = hh;
+      return (0, Hh.jsxs)("div", {
+        className: "PostMatchBody",
+        children: [Vh && (0, Hh.jsx)(th, {
+          view: Bh,
+          lobbyOutfits: kh
+        }), !Vh && bh.columns.length > 0 && (0, Hh.jsx)(xh.g, {
+          view: Bh,
+          lobbyOutfits: kh
+        })]
+      })
+    }
+  },
+  10657: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      A: () => Oh,
+      d: () => oh,
+      e: () => fh,
+      f: () => Wh,
+      i: () => vh,
+      l: () => Rh,
+      n: () => nh,
+      q: () => Th,
+      u: () => Xh,
+      y: () => th
+    });
+    var xh = Bh(133),
+      Vh = Bh(7659);
+    const kh = 4;
+
+    function Oh(hh) {
+      return Math.min(hh.winners.length, kh)
+    }
+
+    function vh(hh, bh) {
+      var Bh;
+      let Vh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const kh = new Set(hh.winnerIndices),
+        Oh = new Set(hh.svpIndices),
+        vh = hh.players.map(((Bh, vh) => {
+          var Zh;
           return {
-            ...QZ,
-            index: yZ,
-            isLocal: null !== fZ && QZ.id === fZ,
-            isViewer: null !== sZ && sZ !== fZ && QZ.id === sZ,
-            won: GZ.has(yZ),
-            isMvp: ZZ.mvpIndex === yZ,
-            isSvp: pZ.has(yZ),
-            colour: ZZ.teams && null !== QZ.team && null !== (rZ = (0, aZ.mb)(QZ.team)) && void 0 !== rZ ? rZ : null
+            ...Bh,
+            index: vh,
+            isLocal: null !== bh && Bh.id === bh,
+            isViewer: null !== Vh && Vh !== bh && Bh.id === Vh,
+            won: kh.has(vh),
+            isMvp: hh.mvpIndex === vh,
+            isSvp: Oh.has(vh),
+            colour: hh.teams && null !== Bh.team && null !== (Zh = (0, xh.db)(Bh.team)) && void 0 !== Zh ? Zh : null
           }
         })),
-        NZ = null !== (QZ = yZ.find((ZZ => ZZ.isLocal))) && void 0 !== QZ ? QZ : null,
-        gZ = ZZ.teams ? function(ZZ) {
-          const fZ = new Map;
-          for (const aZ of ZZ) {
-            var QZ;
-            const ZZ = null !== (QZ = aZ.team) && void 0 !== QZ ? QZ : "";
-            let sZ = fZ.get(ZZ);
-            void 0 === sZ && (sZ = {
-              team: ZZ,
-              colour: aZ.colour,
+        Rh = null !== (Bh = vh.find((hh => hh.isLocal))) && void 0 !== Bh ? Bh : null,
+        nh = hh.teams ? function(hh) {
+          const bh = new Map;
+          for (const xh of hh) {
+            var Bh;
+            const hh = null !== (Bh = xh.team) && void 0 !== Bh ? Bh : "";
+            let Vh = bh.get(hh);
+            void 0 === Vh && (Vh = {
+              team: hh,
+              colour: xh.colour,
               won: !1,
               rows: []
-            }, fZ.set(ZZ, sZ)), sZ.won ||= aZ.won, sZ.rows.push(aZ)
+            }, bh.set(hh, Vh)), Vh.won ||= xh.won, Vh.rows.push(xh)
           }
-          return [...fZ.values()]
-        }(yZ) : [{
+          return [...bh.values()]
+        }(vh) : [{
           team: "",
           colour: null,
           won: !1,
-          rows: yZ
+          rows: vh
         }];
       return {
-        report: ZZ,
-        result: rZ(ZZ, NZ),
-        rows: yZ,
-        local: NZ,
-        groups: gZ,
-        winners: yZ.filter((ZZ => ZZ.won && !0 !== ZZ.left)),
-        winningGroup: ZZ.teams ? gZ.find((ZZ => ZZ.won)) : void 0,
-        advanced: vZ(ZZ, yZ)
+        report: hh,
+        result: Zh(hh, Rh),
+        rows: vh,
+        local: Rh,
+        groups: nh,
+        winners: vh.filter((hh => hh.won && !0 !== hh.left)),
+        winningGroup: hh.teams ? nh.find((hh => hh.won)) : void 0,
+        advanced: Hh(hh, vh)
       }
     }
 
-    function rZ(ZZ, fZ) {
-      switch (ZZ.outcome) {
+    function Zh(hh, bh) {
+      switch (hh.outcome) {
         case "coop":
           return "coop";
         case "draw":
@@ -82,514 +470,134 @@ export const modules = {
         case "noWinner":
           return "over";
         case "teamWin":
-          return null === fZ ? "over" : fZ.won ? "victory" : "defeat"
+          return null === bh ? "over" : bh.won ? "victory" : "defeat"
       }
     }
 
-    function NZ(ZZ) {
-      return ZZ.players.some((ZZ => null !== ZZ.place))
+    function Rh(hh) {
+      return hh.players.some((hh => null !== hh.place))
     }
 
-    function gZ(ZZ) {
-      var fZ;
-      return !0 === ZZ.left ? ZZ.index + 1 : null !== (fZ = ZZ.place) && void 0 !== fZ ? fZ : ZZ.index + 1
+    function nh(hh) {
+      var bh;
+      return !0 === hh.left ? hh.index + 1 : null !== (bh = hh.place) && void 0 !== bh ? bh : hh.index + 1
     }
-    const IZ = {
+    const oh = {
       ids: [],
       byId: {},
       localId: null
     };
 
-    function CZ(ZZ, fZ) {
-      var QZ, aZ;
-      const GZ = null === (QZ = fZ[ZZ.id]) || void 0 === QZ ? void 0 : QZ.cosmetics;
-      return GZ ? Object.entries((0, sZ.m)(GZ)) : null !== (aZ = ZZ.cosmetics) && void 0 !== aZ ? aZ : []
+    function Wh(hh, bh) {
+      var Bh, xh;
+      const kh = null === (Bh = bh[hh.id]) || void 0 === Bh ? void 0 : Bh.cosmetics;
+      return kh ? Object.entries((0, Vh.m)(kh)) : null !== (xh = hh.cosmetics) && void 0 !== xh ? xh : []
     }
 
-    function KZ(ZZ, fZ) {
-      var QZ;
-      const aZ = null === (QZ = fZ[ZZ.id]) || void 0 === QZ ? void 0 : QZ.cosmetics;
-      return aZ || (void 0 !== ZZ.cosmetics ? Object.fromEntries(ZZ.cosmetics) : void 0)
+    function Th(hh, bh) {
+      var Bh;
+      const xh = null === (Bh = bh[hh.id]) || void 0 === Bh ? void 0 : Bh.cosmetics;
+      return xh || (void 0 !== hh.cosmetics ? Object.fromEntries(hh.cosmetics) : void 0)
     }
 
-    function vZ(ZZ, fZ) {
-      return ZZ.advanced.map((ZZ => ({
-        ...ZZ,
-        columns: ZZ.columns.filter((ZZ => fZ.some((fZ => {
-          var QZ;
-          return 0 !== (null !== (QZ = fZ.stats[ZZ.key]) && void 0 !== QZ ? QZ : 0)
+    function Hh(hh, bh) {
+      return hh.advanced.map((hh => ({
+        ...hh,
+        columns: hh.columns.filter((hh => bh.some((bh => {
+          var Bh;
+          return 0 !== (null !== (Bh = bh.stats[hh.key]) && void 0 !== Bh ? Bh : 0)
         }))))
-      }))).filter((ZZ => ZZ.columns.length > 0))
+      }))).filter((hh => hh.columns.length > 0))
     }
 
-    function uZ(ZZ) {
-      var fZ;
-      const QZ = null === (fZ = ZZ.winningGroup) || void 0 === fZ ? void 0 : fZ.rows;
-      return ZZ.groups.every((ZZ => 1 === ZZ.rows.length)) && 1 === (null === QZ || void 0 === QZ ? void 0 : QZ.length) && !0 !== QZ[0].left ? QZ[0] : void 0
+    function th(hh) {
+      var bh;
+      const Bh = null === (bh = hh.winningGroup) || void 0 === bh ? void 0 : bh.rows;
+      return hh.groups.every((hh => 1 === hh.rows.length)) && 1 === (null === Bh || void 0 === Bh ? void 0 : Bh.length) && !0 !== Bh[0].left ? Bh[0] : void 0
     }
-    const qZ = 3e3;
+    const fh = 3e3;
 
-    function zZ(ZZ) {
-      return "coop" !== ZZ.outcome
+    function Xh(hh) {
+      return "coop" !== hh.outcome
     }
   },
-  10638: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => rZ,
-      e: () => NZ
+  10673: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Zh,
+      f: () => Rh
     });
-    var aZ = QZ(8405);
-    const sZ = "#35436e",
-      GZ = 3,
-      pZ = "#35436e",
-      yZ = 4.5;
+    var xh = Bh(8428);
+    const Vh = "#35436e",
+      kh = 3,
+      Oh = "#35436e",
+      vh = 4.5;
 
-    function rZ(ZZ) {
-      return gZ(ZZ, sZ, GZ)
+    function Zh(hh) {
+      return nh(hh, Vh, kh)
     }
 
-    function NZ(ZZ) {
-      return gZ(ZZ, pZ, yZ)
+    function Rh(hh) {
+      return nh(hh, Oh, vh)
     }
 
-    function gZ(ZZ, fZ, QZ) {
-      const sZ = IZ((0, aZ.b)(fZ)),
-        GZ = ZZ => {
-          return fZ = IZ(ZZ), aZ = sZ, (Math.max(fZ, aZ) + .05) / (Math.min(fZ, aZ) + .05) >= QZ;
-          var fZ, aZ
+    function nh(hh, bh, Bh) {
+      const Vh = oh((0, xh.e)(bh)),
+        kh = hh => {
+          return bh = oh(hh), xh = Vh, (Math.max(bh, xh) + .05) / (Math.min(bh, xh) + .05) >= Bh;
+          var bh, xh
         },
-        pZ = (0, aZ.b)(ZZ);
-      if (GZ(pZ)) return ZZ;
-      for (let yZ = 5; yZ < 100; yZ += 5) {
-        const ZZ = (0, aZ.b)((0, aZ.d)(pZ.map((ZZ => ZZ + (255 - ZZ) * yZ / 100))));
-        if (GZ(ZZ)) return (0, aZ.d)(ZZ)
+        Oh = (0, xh.e)(hh);
+      if (kh(Oh)) return hh;
+      for (let vh = 5; vh < 100; vh += 5) {
+        const hh = (0, xh.e)((0, xh.f)(Oh.map((hh => hh + (255 - hh) * vh / 100))));
+        if (kh(hh)) return (0, xh.f)(hh)
       }
       return "#ffffff"
     }
 
-    function IZ(ZZ) {
-      const [fZ, QZ, aZ] = ZZ.map((ZZ => {
-        const fZ = ZZ / 255;
-        return fZ <= .03928 ? fZ / 12.92 : ((fZ + .055) / 1.055) ** 2.4
+    function oh(hh) {
+      const [bh, Bh, xh] = hh.map((hh => {
+        const bh = hh / 255;
+        return bh <= .03928 ? bh / 12.92 : ((bh + .055) / 1.055) ** 2.4
       }));
-      return .2126 * fZ + .7152 * QZ + .0722 * aZ
+      return .2126 * bh + .7152 * Bh + .0722 * xh
     }
   },
-  10733: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      f: () => IZ,
-      e: () => CZ
+  10701: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Oh,
+      h: () => kh
     });
-    var aZ = QZ(1360),
-      sZ = QZ.n(aZ),
-      GZ = QZ(7695),
-      pZ = QZ(7703),
-      yZ = QZ(1509),
-      rZ = QZ(1909),
-      NZ = QZ(7483),
-      gZ = QZ(1395);
+    var xh = Bh(10688);
+    let Vh = {
+      open: async () => {
+        throw new Error(xh.d.viewerLoadFailed.text)
+      },
+      replayKey: () => (console.warn("No game client has loaded to save a replay from"), null),
+      encode: async () => null,
+      fileHandle: () => null,
+      markSaved: () => {}
+    };
 
-    function IZ(ZZ) {
-      let {
-        title: fZ,
-        owner: QZ,
-        goBack: aZ,
-        children: IZ
-      } = ZZ;
-      const {
-        t: CZ
-      } = (0, yZ.J)();
-      return (0, NZ.c)(aZ), (0, gZ.jsxs)("div", {
-        className: sZ()("MatchListPage", (0, GZ.n)()),
-        children: [(0, gZ.jsx)("div", {
-          className: "MatchListPageBackground",
-          children: (0, gZ.jsx)("div", {
-            className: "MatchListPageBackgroundTexture",
-            style: {
-              backgroundImage: `url(${pZ})`
-            }
-          })
-        }), (0, gZ.jsx)("div", {
-          className: "MatchListPageHeader",
-          children: (0, gZ.jsx)(rZ.b, {
-            onClick: aZ,
-            children: CZ("general:back")
-          })
-        }), (0, gZ.jsxs)("div", {
-          className: "MatchListPageBody",
-          children: [(0, gZ.jsxs)("h1", {
-            className: "MatchListPageTitle FullyFancyText",
-            children: [fZ, null !== QZ && (0, gZ.jsx)("span", {
-              className: "MatchListPageOwner SmallTextLight",
-              children: QZ
-            })]
-          }), IZ]
-        })]
-      })
+    function kh(hh) {
+      Vh = hh
     }
 
-    function CZ(ZZ) {
-      let {
-        children: fZ
-      } = ZZ;
-      return (0, gZ.jsx)("div", {
-        className: "MatchListPageMessage",
-        children: fZ
-      })
+    function Oh() {
+      return Vh
     }
   },
-  10747: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => KZ,
-      h: () => uZ,
-      i: () => vZ
+  10688: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Oh,
+      h: () => Rh,
+      j: () => nh,
+      l: () => Zh
     });
-    QZ(10609);
-    var aZ = QZ(74),
-      sZ = QZ(10728),
-      GZ = QZ(1509),
-      pZ = QZ(1782),
-      yZ = QZ(1937),
-      rZ = QZ(1909),
-      NZ = QZ(1829),
-      gZ = QZ(10713),
-      IZ = QZ(10707),
-      CZ = QZ(1395);
-
-    function KZ(ZZ) {
-      let {
-        clips: fZ,
-        saver: QZ,
-        goTo: pZ,
-        openFullList: rZ
-      } = ZZ;
-      const {
-        t: NZ
-      } = (0, GZ.J)(), [gZ, IZ] = (0, aZ.useState)(!1), KZ = vZ(fZ);
-      if (0 === KZ.length) return null;
-      const qZ = KZ.length > sZ.h && !gZ;
-      return (0, CZ.jsxs)("div", {
-        className: "ProfileMatchList PlayerProfileSavedMatches",
-        children: [(0, CZ.jsx)("div", {
-          className: "ProfileMatchListTitle SmallTextBold",
-          children: NZ("matchHistory:savedMatches")
-        }), (0, CZ.jsx)(uZ, {
-          clips: qZ ? KZ.slice(0, sZ.h) : KZ,
-          saver: QZ,
-          goTo: pZ
-        }), qZ && (0, CZ.jsx)("button", {
-          type: "button",
-          className: "ProfileMatchListSeeMore SmallTextBold",
-          onClick: () => {
-            null === rZ ? IZ(!0) : rZ()
-          },
-          ...(0, yZ.getAnalyticsClickAttributes)({
-            id: "profile.saved_matches_see_more"
-          }),
-          children: NZ("matchHistory:seeMore")
-        })]
-      })
-    }
-
-    function vZ(ZZ) {
-      const {
-        removed: fZ
-      } = (0, gZ.k)();
-      return ZZ.filter((ZZ => !fZ.has(ZZ.key)))
-    }
-
-    function uZ(ZZ) {
-      let {
-        clips: fZ,
-        saver: QZ,
-        goTo: sZ
-      } = ZZ;
-      const {
-        t: KZ,
-        selectedLanguage: vZ
-      } = (0, GZ.J)(), [uZ, qZ] = (0, aZ.useState)(new Set), [zZ] = (0, aZ.useState)(Date.now), hZ = (0, GZ.r)(vZ.code, "homePage:profileTimeAgo");
-      return (0, CZ.jsx)("div", {
-        className: "MatchHistoryRows",
-        children: fZ.map((ZZ => {
-          const fZ = (0, IZ.A)(ZZ.game);
-          return (0, CZ.jsxs)("div", {
-            className: "SavedMatchRow",
-            children: [(0, CZ.jsxs)("button", {
-              type: "button",
-              className: "MatchHistoryRow Result-none",
-              onClick: () => {
-                sZ((0, IZ.K)(ZZ.key, ZZ.game))
-              },
-              ...(0, yZ.getAnalyticsClickAttributes)({
-                id: "profile.watch_saved_match",
-                value: ZZ.game
-              }),
-              children: [(0, CZ.jsx)(NZ.d, {
-                name: "play",
-                className: "SavedMatchRowPlay"
-              }), (0, CZ.jsxs)("span", {
-                className: "MatchHistoryRowMain",
-                children: [(0, CZ.jsx)("span", {
-                  className: "MatchHistoryRowTop",
-                  children: null === fZ ? ZZ.game : KZ(fZ)
-                }), (0, CZ.jsx)("span", {
-                  className: "MatchHistoryRowInfo SmallTextLight",
-                  children: KZ("homePage:profileTimeAgo", {
-                    time: (0, IZ.M)(hZ, ZZ.at, zZ)
-                  })
-                })]
-              }), (0, CZ.jsx)("span", {
-                className: "VisuallyHidden",
-                children: KZ("matchHistory:watch")
-              })]
-            }), null !== QZ && (0, CZ.jsx)(rZ.M, {
-              className: "SavedMatchRowRemove",
-              ariaLabel: KZ("matchHistory:removeSaved"),
-              title: KZ("matchHistory:removeSaved"),
-              padDestructive: !0,
-              loading: uZ.has(ZZ.clipId),
-              onClick: () => {
-                !async function(ZZ, fZ) {
-                  const {
-                    clipId: QZ
-                  } = fZ;
-                  if (!0 !== await pZ.NotificationProvider.showPromptPopup({
-                      title: "matchHistory:removeSavedConfirm",
-                      confirmText: "matchHistory:removeSaved",
-                      cancelText: "general:cancel",
-                      tone: "destructive"
-                    }).getResult()) return;
-                  qZ((ZZ => new Set([...ZZ, QZ])));
-                  const aZ = await ZZ.remove(QZ);
-                  qZ((ZZ => {
-                    const fZ = new Set(ZZ);
-                    return fZ.delete(QZ), fZ
-                  })), aZ ? (0, gZ.c)(fZ.key) : pZ.NotificationProvider.showAlertPopup({
-                    title: "matchHistory:removeSavedFailed",
-                    confirmText: "general:ok"
-                  })
-                }(QZ, ZZ)
-              },
-              analyticsClick: {
-                id: "profile.remove_saved_match",
-                value: ZZ.game
-              },
-              children: (0, CZ.jsx)(NZ.d, {
-                name: "trash-can"
-              })
-            })]
-          }, ZZ.clipId)
-        }))
-      })
-    }
-  },
-  10745: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      default: () => cZ
-    });
-    QZ(10609);
-    var aZ = QZ(74),
-      sZ = QZ(1979),
-      GZ = QZ(10713),
-      pZ = QZ(2637),
-      yZ = QZ(1364),
-      rZ = QZ(1509),
-      NZ = QZ(1829),
-      gZ = QZ(1923),
-      IZ = QZ(1970),
-      CZ = QZ(1909),
-      KZ = QZ(7772),
-      vZ = QZ(1422),
-      uZ = QZ(5343),
-      qZ = QZ(10733),
-      zZ = QZ(7767),
-      hZ = QZ(10735),
-      oZ = QZ(10707),
-      nZ = QZ(10747),
-      JZ = QZ(1395);
-
-    function cZ() {
-      var ZZ;
-      const {
-        t: fZ
-      } = (0, rZ.J)(), QZ = (0, IZ.useNavigatePreserveSearch)(), cZ = (0, sZ.y)(), {
-        urlId: bZ = ""
-      } = (0, sZ.H)(), {
-        userContext: AZ,
-        isUserContextUpdating: WZ
-      } = (0, vZ.d)(), [SZ, LZ] = (0, aZ.useState)({
-        status: "loading"
-      }), [eZ, MZ] = (0, aZ.useState)(0), XZ = (0, GZ.k)().version, dZ = (0, aZ.useRef)(null);
-      (0, aZ.useEffect)((() => {
-        pZ.gameBridge.send("leaveGame", {
-          reloadPath: null
-        }), yZ.f.close({
-          gameState: "landingPage"
-        })
-      }), [cZ.key]), (0, aZ.useEffect)((() => {
-        if (WZ) return void(dZ.current = null);
-        let ZZ = !1;
-        const fZ = dZ.current,
-          QZ = null !== fZ && fZ.urlId === bZ && fZ.userContext === AZ && fZ.attempt === eZ;
-        return dZ.current = {
-          urlId: bZ,
-          userContext: AZ,
-          attempt: eZ
-        }, LZ((ZZ => QZ && "loaded" === ZZ.status ? ZZ : {
-          status: "loading"
-        })), XZ > 0 && uZ.b.invalidate({
-          urlId: bZ
-        }), uZ.b.get(AZ, {
-          urlId: bZ
-        }).then((fZ => {
-          ZZ || LZ({
-            status: "loaded",
-            profile: fZ
-          })
-        }), (fZ => {
-          console.warn("Failed to load the profile of a Saved matches page", fZ), ZZ || LZ((ZZ => QZ && "loaded" === ZZ.status ? ZZ : {
-            status: "failed"
-          }))
-        })), () => {
-          ZZ = !0
-        }
-      }), [bZ, AZ, WZ, eZ, XZ]);
-      const EZ = "loaded" !== SZ.status || WZ ? null : SZ.profile,
-        tZ = null !== (ZZ = null === EZ || void 0 === EZ ? void 0 : EZ.player.name) && void 0 !== ZZ ? ZZ : null,
-        iZ = null !== tZ && AZ.getPlayerName().toLowerCase() === tZ.toLowerCase(),
-        {
-          clips: HZ,
-          saver: PZ,
-          sample: UZ
-        } = (0, hZ.g)(iZ, null === EZ ? null : (0, oZ.T)(EZ)),
-        kZ = (0, nZ.i)(null !== HZ && void 0 !== HZ ? HZ : []),
-        VZ = (0, zZ.f)(cZ.pathname),
-        DZ = (0, KZ.i)(VZ);
-      return (0, JZ.jsxs)(qZ.f, {
-        title: fZ("matchHistory:savedMatches"),
-        owner: null === tZ || iZ ? null : tZ,
-        goBack: DZ,
-        children: ["failed" === SZ.status && (0, JZ.jsxs)(qZ.e, {
-          children: [(0, JZ.jsx)(NZ.d, {
-            name: "face-dizzy"
-          }), (0, JZ.jsx)("div", {
-            children: fZ("matchHistory:loadFailed")
-          }), (0, JZ.jsx)(CZ.d, {
-            onClick: () => {
-              MZ(eZ + 1)
-            },
-            children: fZ("general:tryAgain")
-          })]
-        }), "failed" !== SZ.status && null === EZ && (0, JZ.jsx)(qZ.e, {
-          children: (0, JZ.jsx)(gZ.d, {})
-        }), null !== EZ && !UZ && !0 === EZ.savedMatchesHidden && (0, JZ.jsx)("div", {
-          className: "MatchHistoryNote SmallTextLight",
-          children: fZ("matchHistory:hidden", {
-            name: EZ.player.name
-          })
-        }), null !== EZ && (UZ ? null !== HZ : !0 !== EZ.savedMatchesHidden) && 0 === kZ.length && (0, JZ.jsx)("div", {
-          className: "MatchHistoryNote SmallTextLight",
-          children: fZ("matchHistory:savedEmpty")
-        }), kZ.length > 0 && (0, JZ.jsx)(nZ.h, {
-          clips: kZ,
-          saver: PZ,
-          goTo: QZ
-        }, `${bZ}:${String(iZ)}:${String(UZ)}`)]
-      })
-    }
-  },
-  10645: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => uZ,
-      i: () => vZ,
-      k: () => KZ,
-      m: () => IZ,
-      n: () => CZ
-    });
-    var aZ = QZ(10654),
-      sZ = QZ(459),
-      GZ = QZ(1957),
-      pZ = QZ(128),
-      yZ = QZ(1428),
-      rZ = QZ(10648);
-    const NZ = "~potg",
-      gZ = "~start";
-
-    function IZ(ZZ, fZ) {
-      const {
-        from: QZ,
-        followEntityId: sZ
-      } = fZ, GZ = null !== sZ && aZ.d.test(sZ) ? `~${sZ}` : "";
-      return "start" === QZ ? "" === GZ ? ZZ : `${ZZ}${gZ}${GZ}` : `${ZZ}${NZ}${GZ}`
-    }
-
-    function CZ() {
-      const ZZ = pZ.currentUrl.getSearchParam(pZ.MATCH_REPLAY_PARAM);
-      return null === ZZ ? null : (pZ.currentUrl.removeSearchParam(pZ.MATCH_REPLAY_PARAM), function(ZZ) {
-        const fZ = ZZ.includes(gZ),
-          QZ = fZ ? gZ : NZ,
-          sZ = ZZ.indexOf(QZ),
-          GZ = sZ < 0 ? ZZ : ZZ.slice(0, sZ);
-        if (!(0, aZ.k)(GZ)) return null;
-        if (sZ < 0) return {
-          key: GZ,
-          start: {
-            from: "start",
-            followEntityId: null
-          }
-        };
-        const pZ = ZZ.slice(sZ + QZ.length);
-        return "" === pZ || pZ.startsWith("~") ? {
-          key: GZ,
-          start: {
-            from: fZ ? "start" : "playOfTheGame",
-            followEntityId: aZ.d.test(pZ.slice(1)) ? pZ.slice(1) : null
-          }
-        } : null
-      }(ZZ))
-    }
-
-    function KZ() {
-      return pZ.currentUrl.getSearchParam(pZ.MATCH_REPLAY_PARAM)
-    }
-
-    function vZ(ZZ) {
-      let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KZ();
-      if (null === fZ) return ZZ;
-      const QZ = new URL(ZZ, window.location.origin);
-      return QZ.searchParams.set(pZ.MATCH_REPLAY_PARAM, fZ), QZ.pathname + QZ.search + QZ.hash
-    }
-    async function uZ(ZZ) {
-      (0, rZ.l)(rZ.e.matchDownloading);
-      try {
-        return {
-          bytes: await GZ.c.getMatchReplay(await yZ.userContextManager.getCurrentUserContext(), ZZ),
-          source: {
-            fileName: ZZ.slice(ZZ.lastIndexOf("/") + 1),
-            matchKey: ZZ
-          }
-        }
-      } catch (fZ) {
-        const ZZ = fZ instanceof sZ.e && 435 === fZ.httpCode && (0, aZ.j)(fZ.responseBody) ? rZ.e.matchNotKept : rZ.e.matchDownloadFailed;
-        throw new Error(ZZ.text, {
-          cause: fZ
-        })
-      } finally {
-        (0, rZ.i)(rZ.e.matchDownloading)
-      }
-    }
-  },
-  10648: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => pZ,
-      i: () => NZ,
-      l: () => gZ,
-      n: () => rZ
-    });
-    var aZ = QZ(23);
-    const sZ = 1500,
-      GZ = 1e3,
-      pZ = {
+    var xh = Bh(23);
+    const Vh = 1500,
+      kh = 1e3,
+      Oh = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -698,71 +706,39 @@ export const modules = {
           type: "Error"
         }
       },
-      yZ = new Set(Object.values(pZ).filter((ZZ => "Error" === ZZ.type)).map((ZZ => ZZ.text)));
+      vh = new Set(Object.values(Oh).filter((hh => "Error" === hh.type)).map((hh => hh.text)));
 
-    function rZ(ZZ) {
-      return ZZ instanceof Error && yZ.has(ZZ.message) ? ZZ.message : void 0
+    function Zh(hh) {
+      return hh instanceof Error && vh.has(hh.message) ? hh.message : void 0
     }
 
-    function NZ(ZZ) {
-      aZ.l.jI("hideBottomMessage", ZZ.text)
+    function Rh(hh) {
+      xh.i.OW("hideBottomMessage", hh.text)
     }
 
-    function gZ(ZZ) {
-      var fZ;
-      const QZ = null !== (fZ = ZZ.timeoutMs) && void 0 !== fZ ? fZ : "Error" === ZZ.type ? sZ : GZ;
-      aZ.l.jI("showBottomMessage", {
-        message: ZZ.text,
-        timeoutLength: QZ,
-        type: ZZ.type
+    function nh(hh) {
+      var bh;
+      const Bh = null !== (bh = hh.timeoutMs) && void 0 !== bh ? bh : "Error" === hh.type ? Vh : kh;
+      xh.i.OW("showBottomMessage", {
+        message: hh.text,
+        timeoutLength: Bh,
+        type: hh.type
       })
     }
   },
-  8405: (ZZ, fZ, QZ) => {
-    function aZ(ZZ) {
-      return `#${[0,1,2].map((fZ=>Math.round(Math.min(255,Math.max(0,ZZ[fZ]))).toString(16).padStart(2,"0"))).join("")}`
+  8428: (hh, bh, Bh) => {
+    function xh(hh) {
+      return `#${[0,1,2].map((bh=>Math.round(Math.min(255,Math.max(0,hh[bh]))).toString(16).padStart(2,"0"))).join("")}`
     }
 
-    function sZ(ZZ) {
-      return [parseInt(ZZ.slice(1, 3), 16), parseInt(ZZ.slice(3, 5), 16), parseInt(ZZ.slice(5, 7), 16)]
+    function Vh(hh) {
+      return [parseInt(hh.slice(1, 3), 16), parseInt(hh.slice(3, 5), 16), parseInt(hh.slice(5, 7), 16)]
     }
-    QZ.d(fZ, {
-      b: () => sZ,
-      d: () => aZ
+    Bh.d(bh, {
+      e: () => Vh,
+      f: () => xh
     })
-  },
-  10654: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => gZ,
-      f: () => pZ,
-      j: () => sZ,
-      k: () => CZ
-    });
-    const aZ = {
-      reason: "matchNotKept"
-    };
-
-    function sZ(ZZ) {
-      return "object" === typeof ZZ && null !== ZZ && ZZ.reason === aZ.reason
-    }
-    const GZ = "replays/m/",
-      pZ = 7776e6,
-      yZ = "A-Za-z0-9_",
-      rZ = new RegExp(`^${GZ.replace(/\//g,"\\/")}\\d{8}\\/[${yZ}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-
-    function NZ(ZZ) {
-      return "string" === typeof ZZ && rZ.test(ZZ)
-    }
-    const gZ = /^[0-9A-Za-z_-]{1,24}$/;
-    const IZ = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
-    new RegExp(`(${rZ.source})|(${IZ.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
-
-    function CZ(ZZ) {
-      return NZ(ZZ) || function(ZZ) {
-        return "string" === typeof ZZ && IZ.test(ZZ)
-      }(ZZ)
-    }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

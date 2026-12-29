@@ -1,256 +1,608 @@
 export const id = 229;
 export const ids = [229];
 export const modules = {
-  42900: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => qZ,
-      e: () => hZ,
-      g: () => KZ,
-      i: () => nZ,
-      l: () => CZ,
-      o: () => oZ,
-      q: () => zZ
+  42840: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => fh,
+      g: () => Kh,
+      i: () => Th,
+      l: () => wh,
+      m: () => Wh,
+      o: () => mh,
+      p: () => Xh
     });
-    var aZ = QZ(39794),
-      sZ = QZ(4607),
-      GZ = QZ(4610),
-      pZ = QZ(13327),
-      yZ = QZ(1900),
-      rZ = QZ(7099),
-      NZ = QZ(74),
-      gZ = QZ(92),
-      IZ = QZ(1395);
+    var xh = Bh(39752),
+      Vh = Bh(4905),
+      kh = Bh(4907),
+      Oh = Bh(13446),
+      vh = Bh(1910),
+      Zh = Bh(7166),
+      Rh = Bh(52),
+      nh = Bh(66),
+      oh = Bh(1364);
 
-    function CZ() {
-      var ZZ;
-      return (0, yZ.k)(sZ.d, (0, sZ.u)()), (0, IZ.jsx)(IZ.Fragment, {
-        children: null === (ZZ = (0, sZ.u)()) || void 0 === ZZ ? void 0 : ZZ.content
+    function Wh() {
+      var hh;
+      return (0, vh.i)(Vh.g, (0, Vh.F)()), (0, oh.jsx)(oh.Fragment, {
+        children: null === (hh = (0, Vh.F)()) || void 0 === hh ? void 0 : hh.content
       })
     }
 
-    function KZ(ZZ) {
-      var fZ;
+    function Th(hh) {
+      var bh;
       let {
-        show: QZ
-      } = ZZ;
-      (0, yZ.k)(sZ.d, (0, sZ.u)());
-      const rZ = null === (fZ = (0, sZ.u)()) || void 0 === fZ ? void 0 : fZ.menu;
-      return (0, NZ.useEffect)((() => {
-        var ZZ;
-        QZ || (null === rZ || void 0 === rZ || null === (ZZ = rZ.onClose) || void 0 === ZZ || ZZ.call(rZ), (0, GZ.o)())
-      }), [QZ, rZ]), (0, NZ.useEffect)((() => QZ ? (0, pZ.e)(GZ.v, GZ.e) : void 0), [QZ]), (0, IZ.jsx)(aZ.b, {
-        showing: QZ,
+        show: Bh
+      } = hh;
+      (0, vh.i)(Vh.g, (0, Vh.F)());
+      const Zh = null === (bh = (0, Vh.F)()) || void 0 === bh ? void 0 : bh.menu;
+      return (0, Rh.useEffect)((() => {
+        var hh;
+        Bh || (null === Zh || void 0 === Zh || null === (hh = Zh.onClose) || void 0 === hh || hh.call(Zh), (0, kh.k)())
+      }), [Bh, Zh]), (0, Rh.useEffect)((() => Bh ? (0, Oh.h)(kh.r, kh.c) : void 0), [Bh]), (0, oh.jsx)(xh.b, {
+        showing: Bh,
         globallyUniqueKey: "clientGameMenu",
-        children: null === rZ || void 0 === rZ ? void 0 : rZ.content
+        children: null === Zh || void 0 === Zh ? void 0 : Zh.content
       })
     }
-    const vZ = new Map;
+    const Hh = new Map;
 
-    function uZ(ZZ) {
-      let fZ = vZ.get(ZZ);
-      return fZ || (fZ = new rZ.c, vZ.set(ZZ, fZ)), fZ
+    function th(hh) {
+      let bh = Hh.get(hh);
+      return bh || (bh = new Zh.c, Hh.set(hh, bh)), bh
     }
 
-    function qZ(ZZ) {
+    function fh(hh) {
       let {
-        placement: fZ = "bottom"
-      } = ZZ;
-      const QZ = (0, NZ.useRef)(null);
-      return (0, NZ.useLayoutEffect)((() => uZ(fZ).claim(QZ.current)), [fZ]), (0, IZ.jsx)("div", {
-        ref: QZ,
-        id: `clientGameHud-${fZ}`,
+        placement: bh = "bottom"
+      } = hh;
+      const Bh = (0, Rh.useRef)(null);
+      return (0, Rh.useLayoutEffect)((() => th(bh).claim(Bh.current)), [bh]), (0, oh.jsx)("div", {
+        ref: Bh,
+        id: `clientGameHud-${bh}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function zZ(ZZ) {
-      return (0, rZ.d)(uZ(ZZ))
+    function Xh(hh) {
+      return (0, Zh.g)(th(hh))
     }
 
-    function hZ(ZZ) {
+    function Kh(hh) {
       let {
-        children: fZ,
-        placement: QZ = "bottom"
-      } = ZZ;
-      const aZ = zZ(QZ);
-      return aZ ? (0, gZ.createPortal)(fZ, aZ) : null
+        children: bh,
+        placement: Bh = "bottom"
+      } = hh;
+      const xh = Xh(Bh);
+      return xh ? (0, nh.createPortal)(bh, xh) : null
     }
-    const oZ = new rZ.c;
+    const mh = new Zh.c;
 
-    function nZ() {
-      const ZZ = (0, rZ.d)(oZ);
-      return (0, IZ.jsx)("div", {
+    function wh() {
+      const hh = (0, Zh.g)(mh);
+      return (0, oh.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === ZZ ? void 0 : {
-          "--top-hud-floor": `${ZZ}px`
+        style: null === hh ? void 0 : {
+          "--top-hud-floor": `${hh}px`
         },
-        children: (0, IZ.jsx)(qZ, {
+        children: (0, oh.jsx)(fh, {
           placement: "topCentre"
         })
       })
     }
   },
-  39794: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => GZ
+  39752: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => kh
     });
-    var aZ = QZ(7458),
-      sZ = QZ(7450);
+    var xh = Bh(7502),
+      Vh = Bh(7492);
 
-    function GZ(ZZ) {
+    function kh(hh) {
       let {
-        children: fZ,
-        showing: QZ,
-        globallyUniqueKey: GZ,
-        alwaysMountChildren: pZ = !1,
-        doGameplayStartStopOnShow: yZ = !0,
-        keepsMovement: rZ = !1
-      } = ZZ;
-      return (0, sZ.b)(!0, QZ, GZ, rZ), (0, aZ.c)(yZ, QZ), QZ || pZ ? fZ : null
+        children: bh,
+        showing: Bh,
+        globallyUniqueKey: kh,
+        alwaysMountChildren: Oh = !1,
+        doGameplayStartStopOnShow: vh = !0,
+        keepsMovement: Zh = !1
+      } = hh;
+      return (0, Vh.b)(!0, Bh, kh, Zh), (0, xh.c)(vh, Bh), Bh || Oh ? bh : null
     }
   },
-  13327: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => GZ,
-      e: () => sZ
+  42848: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Oh,
+      h: () => Vh,
+      i: () => kh
     });
-    let aZ = null;
-    const sZ = function(ZZ) {
-        const fZ = {
-          cycle: ZZ,
+    var xh = Bh(52);
+
+    function Vh(hh) {
+      return vh(hh, Zh)
+    }
+
+    function kh(hh) {
+      return vh(hh, Rh)
+    }
+
+    function Oh(hh) {
+      return `${Math.floor(hh/60)}:${String(hh%60).padStart(2,"0")}`
+    }
+
+    function vh(hh, bh) {
+      const [, Bh] = (0, xh.useState)(null);
+      return (0, xh.useEffect)((() => {
+        if (0 === hh) return;
+        const xh = window.setInterval((() => {
+          const xh = bh(hh);
+          Bh((bh => (null === bh || void 0 === bh ? void 0 : bh.endsAt) === hh && bh.value === xh ? bh : {
+            endsAt: hh,
+            value: xh
+          }))
+        }), 250);
+        return () => {
+          window.clearInterval(xh)
+        }
+      }), [hh, bh]), bh(hh)
+    }
+
+    function Zh(hh) {
+      return (hh - performance.now()) / 1e3
+    }
+
+    function Rh(hh) {
+      return Math.max(0, Math.ceil(Zh(hh)))
+    }
+  },
+  13446: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => kh,
+      h: () => Vh
+    });
+    let xh = null;
+    const Vh = function(hh) {
+        const bh = {
+          cycle: hh,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return aZ = fZ, () => {
-          aZ === fZ && (aZ = null)
+        return xh = bh, () => {
+          xh === bh && (xh = null)
         }
       },
-      GZ = () => {
-        var ZZ;
-        return null !== (ZZ = aZ) && void 0 !== ZZ && ZZ.canCycle() ? aZ.cycle : null
+      kh = () => {
+        var hh;
+        return null !== (hh = xh) && void 0 !== hh && hh.canCycle() ? xh.cycle : null
       }
   },
-  68808: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      Smp2OnboardingUi: () => qZ
+  66090: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Vh
     });
-    var aZ = QZ(74),
-      sZ = QZ(1360),
-      GZ = QZ.n(sZ),
-      pZ = QZ(66254),
-      yZ = QZ(23),
-      rZ = QZ(42900),
-      NZ = QZ(4044),
-      gZ = QZ(2820),
-      IZ = QZ(1581),
-      CZ = QZ(5803),
-      KZ = QZ(1364),
-      vZ = QZ(66250),
-      uZ = QZ(1395);
+    const xh = 1e3;
 
-    function qZ(ZZ) {
+    function Vh(hh, bh) {
+      const Bh = performance.now() + hh;
+      return 0 !== bh && Math.abs(Bh - bh) < xh ? bh : Bh
+    }
+  },
+  66096: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Oh
+    });
+    var xh = Bh(2706),
+      Vh = Bh(66080),
+      kh = Bh(1364);
+
+    function Oh(hh) {
       let {
-        store: fZ
-      } = ZZ;
-      const QZ = function(ZZ) {
-          const [fZ, QZ] = (0, aZ.useState)((() => ZZ.get()));
-          return (0, aZ.useEffect)((() => {
-            const fZ = yZ.l.subscribe(vZ.c, (ZZ => {
-              QZ(ZZ)
-            }));
-            return QZ(ZZ.get()), () => {
-              yZ.l.unsubscribe(fZ)
-            }
-          }), [ZZ]), fZ
-        }(fZ),
-        sZ = (0, CZ.d)(),
-        GZ = (0, KZ.p)().length > 0,
-        pZ = !sZ && !GZ;
-      (0, aZ.useEffect)((() => {
-        fZ.setShowing(pZ)
-      }), [fZ, pZ]);
-      const qZ = Boolean(QZ.path);
-      return (0, aZ.useEffect)((() => {
-        if (qZ) return (0, NZ.g)()
-      }), [qZ]), pZ ? (0, uZ.jsxs)(uZ.Fragment, {
-        children: [QZ.path && (0, uZ.jsx)(rZ.e, {
-          placement: "topRight",
-          children: (0, uZ.jsx)(zZ, {
-            path: QZ.path
-          })
-        }), QZ.reward && (0, uZ.jsxs)(IZ.d, {
-          level: 3,
-          surface: "hud",
-          className: "Smp2RewardCard",
-          role: "status",
-          style: {
-            "--smp2-reward-show-ms": `${vZ.d}ms`
-          },
-          children: [(0, uZ.jsx)("span", {
-            className: "Smp2RewardBurst",
-            "aria-hidden": "true"
-          }), (0, uZ.jsx)("div", {
-            className: "Smp2RewardIcon",
-            children: (0, uZ.jsx)(gZ.d, {
-              itemName: QZ.reward.icon,
-              amount: 1
-            })
-          }), (0, uZ.jsxs)("div", {
-            className: "Smp2RewardText",
-            children: [(0, uZ.jsx)("strong", {
-              children: QZ.reward.title
-            }), (0, uZ.jsx)("span", {
-              children: QZ.reward.text
-            })]
+        status: bh,
+        cards: Bh
+      } = hh;
+      const Oh = (0, xh.m)("localPlayerAlive");
+      return (0, Vh.k)() ? null : (0, kh.jsxs)(kh.Fragment, {
+        children: [bh, Oh && Bh]
+      })
+    }
+  },
+  66100: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => lh,
+      c: () => ih,
+      d: () => mh,
+      e: () => Ch
+    });
+    var xh = Bh(52),
+      Vh = Bh(1326),
+      kh = Bh.n(Vh),
+      Oh = Bh(1835),
+      vh = Bh(1546),
+      Zh = Bh(7145),
+      Rh = Bh(1384),
+      nh = Bh(42848),
+      oh = Bh(1114),
+      Wh = Bh(19),
+      Th = Bh(1467),
+      Hh = Bh(23),
+      th = Bh(66103),
+      fh = Bh(66115),
+      Xh = Bh(1364);
+    const Kh = 10;
+
+    function mh(hh) {
+      let {
+        waiting: bh,
+        waitingFor: Bh,
+        startsAt: Vh,
+        lead: kh,
+        children: Oh
+      } = hh;
+      const [nh, Th] = (0, xh.useState)(null), [Kh, mh] = (0, xh.useState)(null), {
+        isTouchScreen: lh
+      } = (0, Wh.m)(["isTouchScreen"]), Ch = (0, oh.k)(Rh.s) && lh, {
+        top: ih,
+        belowToasts: Yh
+      } = (0, Zh.Y)(nh, Kh, !1, Ch);
+      (0, th.b)(Ch ? null : nh, ih);
+      const Qh = null === Yh ? ih : Math.max(null !== ih && void 0 !== ih ? ih : 0, Yh);
+      return (0, xh.useLayoutEffect)((() => {
+        Hh.i.OW(fh.b)
+      }), [Qh]), (0, Xh.jsx)("div", {
+        ref: mh,
+        className: "LobbyStatusContainer",
+        style: null === Qh ? void 0 : {
+          top: Qh
+        },
+        children: (0, Xh.jsxs)("div", {
+          ref: Th,
+          className: "LobbyStatus",
+          children: [(0, Xh.jsx)(wh, {
+            waiting: bh,
+            waitingFor: Bh,
+            startsAt: Vh,
+            lead: kh
+          }), void 0 !== Oh && (0, Xh.jsx)(vh.c, {
+            level: 3,
+            surface: "hud",
+            className: "LobbyStatusRow",
+            children: Oh
           })]
-        }, QZ.reward.id)]
-      }) : null
+        })
+      })
     }
 
-    function zZ(ZZ) {
+    function wh(hh) {
       let {
-        path: fZ
-      } = ZZ;
-      const QZ = fZ.steps[fZ.step],
-        aZ = (0, pZ.i)(QZ);
-      return (0, uZ.jsxs)(IZ.d, {
-        level: 2,
+        waiting: bh,
+        waitingFor: Bh,
+        startsAt: xh,
+        lead: Vh
+      } = hh;
+      const {
+        t: Oh
+      } = (0, Th.D)(), Zh = (0, nh.i)(bh ? 0 : xh);
+      return (0, Xh.jsxs)(vh.c, {
+        level: 3,
         surface: "hud",
-        className: "Smp2PathCard",
-        children: [(0, uZ.jsx)("span", {
-          className: "Smp2PathTitle",
-          children: fZ.title
-        }), (0, uZ.jsx)("div", {
-          className: "Smp2PathSegments",
-          "aria-hidden": "true",
-          children: fZ.steps.map(((ZZ, QZ) => (0, uZ.jsx)("span", {
-            className: GZ()("Smp2PathSegment", {
-              Filled: QZ < fZ.step,
-              Current: QZ === fZ.step
-            })
-          }, ZZ.key)))
-        }), (0, uZ.jsxs)("div", {
-          className: "Smp2PathStep",
-          children: [(0, uZ.jsx)(IZ.d, {
-            level: 2,
-            surface: "tint",
-            className: "Smp2PathStepIcon",
-            children: (0, uZ.jsx)(gZ.d, {
-              itemName: QZ.icon,
-              amount: 1
-            })
-          }), (0, uZ.jsx)("span", {
-            className: "Smp2PathStepText",
-            children: QZ.text
-          }), aZ > 1 && (0, uZ.jsxs)("span", {
-            className: "Smp2PathStepProgress",
-            children: [fZ.progress, "/", aZ]
+        className: "LobbyCountdown",
+        children: [void 0 !== Vh && (0, Xh.jsx)("span", {
+          className: "LobbyCountdownLead",
+          children: Vh
+        }), bh && (0, Xh.jsx)("span", {
+          className: "LobbyCountdownLabel",
+          children: void 0 === Bh ? Oh("clientGameLobby:waiting") : Oh(1 === Bh ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
+            count: Bh
+          })
+        }), !bh && (0, Xh.jsxs)(Xh.Fragment, {
+          children: [(0, Xh.jsx)("span", {
+            className: "LobbyCountdownLabel",
+            children: Oh("clientGameLobby:startingIn")
+          }), (0, Xh.jsx)("span", {
+            className: kh()("LobbyCountdownTime", {
+              Soon: Zh < Kh
+            }),
+            children: (0, nh.d)(Zh)
           })]
-        }, `${fZ.step}`)]
+        })]
       })
+    }
+
+    function lh(hh) {
+      let {
+        count: bh,
+        cap: Bh,
+        mine: xh,
+        style: Vh,
+        label: Oh,
+        className: vh,
+        title: Zh
+      } = hh;
+      const {
+        t: Rh
+      } = (0, Th.D)();
+      return (0, Xh.jsxs)("span", {
+        className: kh()("LobbyPad", vh, {
+          Mine: xh,
+          Full: bh >= Bh
+        }),
+        style: Vh,
+        title: Zh,
+        children: [Oh, (0, Xh.jsx)("span", {
+          className: "LobbyPadCount",
+          children: Rh("clientGameLobby:teamCount", {
+            count: bh,
+            cap: Bh
+          })
+        })]
+      })
+    }
+
+    function Ch(hh) {
+      let {
+        onPad: bh
+      } = hh;
+      const {
+        t: Bh
+      } = (0, Th.D)(), {
+        isTouchScreen: xh
+      } = (0, Wh.m)(["isTouchScreen"]);
+      return (0, Xh.jsx)("span", {
+        className: "LobbyTeamHint",
+        children: Bh(xh ? "clientGameLobby:teamHintTouch" : bh ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
+      })
+    }
+
+    function ih(hh) {
+      let {
+        count: bh,
+        max: Bh
+      } = hh;
+      const {
+        t: xh
+      } = (0, Th.D)();
+      return (0, Xh.jsxs)("span", {
+        className: "LobbyPlayers",
+        children: [(0, Xh.jsx)(Oh.b, {
+          name: "user-group"
+        }), xh("clientGameLobby:players", {
+          count: bh,
+          max: Bh
+        })]
+      })
+    }
+  },
+  66115: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => nh,
+      c: () => Kh
+    });
+    var xh = Bh(52),
+      Vh = Bh(5002),
+      kh = Bh(2811),
+      Oh = Bh(6915),
+      vh = Bh(7145),
+      Zh = Bh(1384),
+      Rh = Bh(23);
+    const nh = "lobbyStatusMoved",
+      oh = 4,
+      Wh = 1e3,
+      Th = [".LobbyStatus"],
+      Hh = [...Th, ".ChatIconWrapper", ".ChatInputWrapper"],
+      th = [...Hh, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      fh = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
+      Xh = [...fh, ".HotBarContainer.Touch .TouchInventoryKey"];
+
+    function Kh(hh, bh) {
+      const [Bh, Kh] = (0, xh.useState)(null), mh = (0, xh.useRef)(!1);
+      mh.current = null !== Bh;
+      const wh = (0, xh.useRef)(null);
+      return (0, xh.useLayoutEffect)((() => {
+        if (!hh) return;
+        let Bh = !1;
+        const xh = () => {
+          const bh = document.querySelector(vh.p);
+          return mh.current && null !== bh && (0, vh.S)(bh, hh.getBoundingClientRect(), oh)
+        };
+        let lh = [];
+        const Ch = () => {
+          var Vh;
+          lh = (0, vh.L)(Qh, lh, [...document.querySelectorAll(`${vh.l}, ${vh.p}`)]);
+          const Oh = hh.getBoundingClientRect(),
+            Rh = hh => [...document.querySelectorAll(hh.join(","))].flatMap((hh => {
+              const bh = hh.getBoundingClientRect(),
+                Bh = (bh.left + bh.right) / 2,
+                xh = (0, kh.c)(hh) && !hh.closest(".HudPreviewStage");
+              return bh.width > 0 && bh.height > 0 && Bh > Oh.left && Bh < Oh.right && xh ? [bh] : []
+            })),
+            nh = bh && matchMedia("(orientation: portrait)").matches,
+            Wh = bh && ((0, Zh.s)(window.innerWidth, window.innerHeight) || matchMedia(Zh.e).matches);
+          let mh = nh ? Hh : Th;
+          Wh && (mh = th);
+          let wh = null !== (Vh = (() => {
+            const hh = document.querySelector(vh.p),
+              bh = hh && (0, vh.Q)(hh);
+            return Bh = null !== bh && (Bh || xh()), Bh ? bh : null
+          })()) && void 0 !== Vh ? Vh : 0;
+          for (const hh of Rh(mh)) wh = Math.max(wh, hh.bottom);
+          let Ch = nh && !Wh ? window.innerHeight / 2 : window.innerHeight;
+          for (const hh of Rh(Wh ? fh : Xh)) Ch = Math.min(Ch, hh.top);
+          const ih = {
+            top: wh + oh,
+            bottom: Math.max(wh + oh, Ch - oh)
+          };
+          Kh((hh => (null === hh || void 0 === hh ? void 0 : hh.top) === ih.top && hh.bottom === ih.bottom ? hh : ih))
+        };
+        let ih = 0;
+        const Yh = () => {
+            cancelAnimationFrame(ih), ih = requestAnimationFrame(Ch)
+          },
+          Qh = new ResizeObserver(Yh);
+        Ch(), wh.current = () => {
+          !Bh && xh() && Ch()
+        };
+        const Lh = setInterval(Ch, Wh);
+        window.addEventListener("resize", Yh);
+        const ph = [(0, Rh.m)(Vh.i, Yh), (0, Rh.m)(Oh.c, Yh), (0, Rh.m)(nh, Yh), (0, Rh.m)(vh.d, Yh)];
+        return () => {
+          wh.current = null, Qh.disconnect(), clearInterval(Lh), cancelAnimationFrame(ih), window.removeEventListener("resize", Yh);
+          for (const hh of ph) hh()
+        }
+      }), [hh, bh]), (0, xh.useLayoutEffect)((() => {
+        var hh;
+        null === (hh = wh.current) || void 0 === hh || hh.call(wh)
+      }), [Bh]), Bh
+    }
+  },
+  66080: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Wh,
+      h: () => fh,
+      i: () => th,
+      j: () => Th,
+      k: () => Hh,
+      o: () => oh
+    });
+    var xh = Bh(52),
+      Vh = Bh(1326),
+      kh = Bh.n(Vh),
+      Oh = Bh(2706),
+      vh = Bh(3636),
+      Zh = Bh(1546),
+      Rh = Bh(1526),
+      nh = Bh(1364);
+
+    function oh() {
+      const hh = (0, Oh.m)("hiddenPlayerNames");
+      return (0, xh.useCallback)((bh => "" === bh ? "" : (0, Rh.f)(bh, hh)), [hh])
+    }
+
+    function Wh(hh) {
+      var bh;
+      let {
+        playerId: Bh
+      } = hh;
+      const xh = null === (bh = (0, Oh.m)("players").byId[Bh]) || void 0 === bh ? void 0 : bh.cosmetics;
+      return (0, nh.jsx)(vh.e, {
+        cosmetics: null !== xh && void 0 !== xh ? xh : {}
+      })
+    }
+
+    function Th() {
+      return (0, Oh.j)("players", (hh => hh.localId))
+    }
+
+    function Hh() {
+      return (0, Oh.j)("connectedGame", (hh => hh.replay))
+    }
+
+    function th(hh) {
+      let {
+        icon: bh,
+        value: Bh,
+        label: xh,
+        gold: Vh = !1,
+        surface: Oh
+      } = hh;
+      return (0, nh.jsxs)(Zh.c, {
+        level: 2,
+        surface: Oh,
+        className: "MatchStat",
+        children: [(0, nh.jsxs)("b", {
+          className: kh()("FullyFancyText", {
+            Gold: Vh
+          }),
+          children: [bh, Bh]
+        }), (0, nh.jsx)("span", {
+          className: "SmallTextBold",
+          children: xh
+        })]
+      })
+    }
+
+    function fh(hh) {
+      let {
+        children: bh
+      } = hh;
+      return (0, nh.jsx)("div", {
+        className: "MatchResultsTitle FullyFancyText",
+        children: bh
+      })
+    }
+  },
+  66107: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => vh
+    });
+    var xh = Bh(52),
+      Vh = Bh(7145),
+      kh = Bh(23),
+      Oh = Bh(2374);
+
+    function vh(hh, bh, Bh, vh) {
+      const Zh = (0, xh.useRef)(vh);
+      Zh.current = vh, (0, xh.useLayoutEffect)((() => {
+        if (!hh) return;
+        const {
+          offsetVar: bh,
+          gapRem: xh,
+          find: vh,
+          watch: Rh
+        } = Bh, nh = hh => {
+          const Bh = null === hh ? "" : `${hh}px`;
+          document.body.style.getPropertyValue(bh) !== Bh && (document.body.style.setProperty(bh, Bh), kh.i.OW(Vh.d))
+        }, oh = new ResizeObserver((() => {
+          Th()
+        }));
+        oh.observe(hh);
+        let Wh = [];
+        const Th = () => {
+          var bh;
+          (() => {
+            const hh = [Vh.l, ...void 0 === Rh ? [] : [Rh]].map((hh => document.querySelector(hh))).filter((hh => null !== hh));
+            Wh = (0, Vh.L)(oh, Wh, hh)
+          })();
+          const Bh = hh.getBoundingClientRect(),
+            kh = vh(Bh);
+          if (null === (bh = Zh.current) || void 0 === bh || bh.call(Zh, kh ? {
+              part: kh,
+              rect: Bh
+            } : null), !kh) return void nh(null);
+          const Th = xh * (0, Oh.getRemInPx)(),
+            Hh = kh.getBoundingClientRect().top - parseFloat(getComputedStyle(kh).marginTop);
+          nh(Math.max(Math.ceil(Th), Math.ceil(Bh.bottom + Vh.w - Hh)))
+        };
+        Th(), window.addEventListener("resize", Th);
+        const Hh = setInterval(Th, Vh.c);
+        return () => {
+          var hh;
+          clearInterval(Hh), oh.disconnect(), window.removeEventListener("resize", Th), nh(null), null === (hh = Zh.current) || void 0 === hh || hh.call(Zh, null)
+        }
+      }), [hh, bh, Bh])
+    }
+  },
+  66103: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => Oh
+    });
+    var xh = Bh(7145),
+      Vh = Bh(66107);
+    const kh = {
+      offsetVar: "--clientGameToastsOffset",
+      gapRem: .6,
+      find: hh => {
+        const bh = document.querySelector(xh.p);
+        return bh && (0, xh.M)(bh, hh) ? bh : null
+      },
+      watch: xh.p
+    };
+
+    function Oh(hh, bh, Bh) {
+      (0, Vh.e)(hh, bh, kh, Bh && (hh => {
+        Bh(null !== hh && (0, xh.U)(hh.part, hh.rect))
+      }))
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

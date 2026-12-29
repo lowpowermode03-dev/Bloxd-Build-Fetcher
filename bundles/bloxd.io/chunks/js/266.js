@@ -1,105 +1,152 @@
 export const id = 266;
-export const ids = [266];
+export const ids = [266, 267];
 export const modules = {
-  66847: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      closeLobbyPromoPopup: () => WZ,
-      openLobbyPromoPopup: () => AZ
+  14192: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      openRankBenefitPopup: () => gh
     });
-    var aZ = QZ(1360),
-      sZ = QZ.n(aZ),
-      GZ = QZ(2010),
-      pZ = QZ(4440),
-      yZ = QZ(3344),
-      rZ = QZ(1937),
-      NZ = QZ(5320),
-      gZ = QZ(1509),
-      IZ = QZ(1782),
-      CZ = QZ(1829),
-      KZ = QZ(4513),
-      vZ = QZ(1909),
-      uZ = QZ(1422),
-      qZ = QZ(5381),
-      zZ = QZ(3289),
-      hZ = QZ(13999),
-      oZ = QZ(3283),
-      nZ = QZ(5378),
-      JZ = QZ(1395);
-    let cZ = null;
+    var xh = Bh(1326),
+      Vh = Bh.n(xh),
+      kh = Bh(52),
+      Oh = Bh(379),
+      vh = Bh(2030),
+      Zh = Bh(4767),
+      Rh = Bh(5363),
+      nh = Bh(1950),
+      oh = Bh(2748),
+      Wh = Bh(5548),
+      Th = Bh(1467),
+      Hh = Bh(1804),
+      th = Bh(1806),
+      fh = Bh(4803),
+      Xh = Bh(1924),
+      Kh = Bh(1388),
+      mh = Bh(5904),
+      wh = Bh(5811),
+      lh = Bh(2742),
+      Ch = Bh(2828),
+      ih = Bh(4659),
+      Yh = Bh(5537),
+      Qh = Bh(14196),
+      Lh = Bh(14198),
+      ph = Bh(2678),
+      dh = Bh(3770);
+    let Ih = null;
+    var Jh = Bh(1364);
+    let Sh = null;
+    const ah = 4;
 
-    function bZ(ZZ) {
-      var fZ, QZ;
+    function Nh(hh) {
+      var bh, Bh;
       let {
-        pack: aZ,
-        close: IZ
-      } = ZZ;
+        popup: xh,
+        placement: nh,
+        closePopup: Hh
+      } = hh;
       const {
-        t: cZ
-      } = (0, gZ.J)(), {
-        userContext: bZ
-      } = (0, uZ.d)(), AZ = GZ.e[aZ], WZ = null !== (fZ = null === (QZ = (0, pZ.h)((0, pZ.c)(aZ))) || void 0 === QZ ? void 0 : QZ.price) && void 0 !== fZ ? fZ : null, SZ = (0, yZ.s)(aZ, bZ.getOwnedCosmeticPacks()), LZ = (0, zZ.n)(aZ);
-      return (0, JZ.jsxs)("div", {
-        className: sZ()("LobbyPromo", `LobbyPromo-${AZ.tier}`),
-        children: [(0, JZ.jsx)(vZ.h, {
-          className: "LobbyPromoExit",
-          onClick: IZ
-        }), (0, JZ.jsxs)("div", {
-          className: "LobbyPromoArt",
-          children: [(0, JZ.jsx)("div", {
-            className: "LobbyPromoGlow"
-          }), LZ && (0, JZ.jsx)("img", {
-            className: "LobbyPromoFigure",
-            src: LZ,
-            alt: AZ.displayName,
-            draggable: !1
-          })]
-        }), (0, JZ.jsxs)("div", {
-          className: "LobbyPromoInfo",
-          children: [(0, JZ.jsx)(nZ.c, {
-            tier: AZ.tier,
-            className: "LobbyPromoTier"
-          }), (0, JZ.jsx)("h2", {
-            className: "LobbyPromoName",
-            children: AZ.displayName
-          }), (0, JZ.jsx)(qZ.g, {
-            pack: aZ,
-            className: "LobbyPromoPerks",
-            withAura: !0
-          }), SZ ? (0, JZ.jsxs)("div", {
-            className: "LobbyPromoOwned",
-            children: [(0, JZ.jsx)(CZ.d, {
-              name: "check"
-            }), " ", cZ("general:owned")]
-          }) : null !== WZ && (0, JZ.jsx)("div", {
-            className: "LobbyPromoBuy",
-            children: (0, JZ.jsxs)(vZ.k, {
-              padDefaultFocus: !0,
+        t: Lh
+      } = (0, Th.D)(), {
+        userContext: ph
+      } = (0, Kh.e)(), dh = (0, lh.f)(), Ih = ph.getPlayerRanks().includes(Oh.g.rank), Sh = (0, kh.useRef)(Ih), [Nh, gh] = (0, kh.useState)(oh.subscriptionsSold), Fh = dh && (0, oh.subscriptionsSold)() && Nh, sh = null !== (bh = xh.noteKey) && void 0 !== bh ? bh : dh ? function(hh) {
+        return "homes" !== hh.benefit ? null : "rankBenefit:homeLockedTitle" === hh.titleKey ? "rankBenefit:homeLockedHint" : hh.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
+      }(xh) : null, qh = dh && (0, vh.g)(Oh.g.id, Date.now()), zh = (0, wh.i)(qh && Fh), ch = (0, wh.h)(dh), Dh = function(hh, bh) {
+        return null === bh ? `rankBenefitPopup:${hh}` : `rankBenefitPopup:${hh}:${bh}`
+      }(xh.benefit, nh), jh = dh ? Fh || !qh ? "cancel" : "content" : "confirm";
+
+      function eh() {
+        const hh = Zh.i.id;
+        (0, Qh.b)(Hh, {
+          productId: hh,
+          logIn: (hh, bh) => {
+            (0, ih.r)(xh.benefit, Dh), (0, Wh.d)(hh, bh)
+          },
+          source: Dh,
+          doneValue: "self:superRank",
+          pointerKey: "rankBenefitBuy",
+          failedPointerKey: "rankBenefitBuyFailed",
+          onRefused: bh => {
+            bh === Rh.f.rankTierNotSold && (0, Yh.d)(hh)
+          }
+        })
+      }
+      return (0, kh.useEffect)((() => {
+        Ih && !Sh.current && Hh(), Sh.current = Ih
+      }), [Ih, Hh]), (0, Jh.jsxs)(th.l, {
+        className: "RankBenefitPopup",
+        title: xh.titleKey,
+        subtitle: dh ? xh.textKey : null !== (Bh = xh.textKeyNoPurchase) && void 0 !== Bh ? Bh : xh.textKey,
+        textOpts: {
+          title: xh.params,
+          subtitle: xh.params
+        },
+        confirm: dh ? void 0 : {
+          text: "general:ok",
+          onClick: Hh
+        },
+        padStartsOn: jh,
+        cancel: dh ? {
+          text: "rankBenefit:notNow",
+          onClick: Hh
+        } : void 0,
+        footer: dh && (0, Jh.jsx)("button", {
+          type: "button",
+          className: "RankBenefitPopupAllBenefits",
+          onClick: () => {
+            Hh(), (0, ih.r)(xh.benefit, Dh)
+          },
+          children: Lh("rankBenefit:seeAllBenefits")
+        }),
+        children: [(0, Jh.jsx)(Ch.e, {
+          className: "RankBenefitPopupLogo"
+        }), xh.details && (0, Jh.jsx)("ul", {
+          className: Vh()("RankBenefitPopupDetails", {
+            RankBenefitPopupDetailsColumns: xh.details.length > ah
+          }),
+          children: xh.details.map((hh => (0, Jh.jsx)("li", {
+            children: hh
+          }, hh)))
+        }), sh && (0, Jh.jsx)("p", {
+          className: "RankBenefitPopupNote",
+          children: Lh(sh, xh.params)
+        }), dh && (0, Jh.jsxs)("div", {
+          className: "RankBenefitPopupSubscribe",
+          children: [(0, Jh.jsx)(mh.b, {
+            onOfferedChange: gh,
+            gold: !0,
+            source: Dh,
+            inPopup: !0,
+            lapsed: xh.lapsed,
+            prefetch: !0
+          }), zh && (0, Jh.jsx)("div", {
+            className: "RankBenefitPopupOneOff",
+            children: (0, Jh.jsx)(wh.e, {
+              days: Zh.i.product.days,
+              price: Zh.i.price,
+              onClick: eh
+            })
+          }), qh && !zh && (0, Jh.jsx)("div", {
+            className: "StoreCta RankBenefitPopupBuy",
+            children: (0, Jh.jsxs)(Xh.f, {
+              className: Vh()({
+                GemSalientB: ch
+              }),
+              padDefaultFocus: "content" === jh,
               touchPressOn: "pointerup",
-              onClick: function() {
-                (0, rZ.reportAnalyticsClick)({
-                  id: "lobby_promo.buy",
-                  value: aZ
-                }), (0, hZ.e)(IZ, {
-                  productId: (0, pZ.c)(aZ),
-                  logIn: (ZZ, fZ) => {
-                    (0, oZ.t)({
-                      mode: "self",
-                      source: "lobbyPromo",
-                      openItem: aZ,
-                      highlight: aZ
-                    }), (0, NZ.i)(ZZ, fZ)
-                  },
-                  source: "lobbyPromo",
-                  doneValue: `self:${aZ}`,
-                  pointerKey: "lobbyPromoBuy",
-                  failedPointerKey: "lobbyPromoBuyFailed"
-                })
+              analyticsClick: {
+                id: "store.buy",
+                value: "superRank"
               },
-              children: [(0, JZ.jsxs)("span", {
-                className: "LobbyPromoBuyLabel",
-                children: [cZ("general:buy"), " \xb7"]
-              }), (0, JZ.jsx)(KZ.f, {
-                amount: WZ
+              onClick: eh,
+              children: [(0, Jh.jsx)("span", {
+                className: "StoreCtaLabel",
+                children: Lh("store:buyDays", {
+                  days: Zh.i.product.days
+                })
+              }), (0, Jh.jsxs)("span", {
+                className: "StoreCtaPrice",
+                children: ["\xb7", (0, Jh.jsx)(fh.j, {
+                  amount: Zh.i.price
+                })]
               })]
             })
           })]
@@ -107,74 +154,156 @@ export const modules = {
       })
     }
 
-    function AZ(ZZ) {
-      if (null !== cZ) return;
-      (0, rZ.reportAnalyticsClick)({
-        id: "lobby_promo.shown",
-        value: ZZ
+    function gh(hh) {
+      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const Bh = function(hh, bh, Bh) {
+        return null !== bh || hh.onlyWhereSold && !Bh() ? void 0 !== hh.limitLine && bh !== hh.benefit ? {
+          kind: "line",
+          line: hh.limitLine
+        } : {
+          kind: "drop"
+        } : {
+          kind: "open"
+        }
+      }(hh, Sh, lh.c);
+      if ("open" !== Bh.kind) return void("line" === Bh.kind && function(hh) {
+        var bh;
+        dh.b.addMessage({
+          content: [hh]
+        });
+        const Bh = null !== (bh = ph.c.get("middleTextLower")) && void 0 !== bh ? bh : "";
+        let xh = Bh;
+        null !== Ih && (clearTimeout(Ih.timer), Bh === Ih.line && (xh = Ih.replaced)), ph.c.apply({
+          middleTextLower: hh
+        });
+        const Vh = setTimeout((() => {
+          Ih = null, ph.c.get("middleTextLower") === hh && ph.c.apply({
+            middleTextLower: xh
+          })
+        }), Lh.h);
+        Ih = {
+          line: hh,
+          replaced: xh,
+          timer: Vh
+        }
+      }(Bh.line));
+      Sh = hh.benefit, (0, nh.reportAnalyticsClick)({
+        id: "rank_benefit.shown",
+        value: hh.benefit
       });
-      const fZ = IZ.NotificationProvider.showCustomPopup({
-        body: fZ => (0, JZ.jsx)(bZ, {
-          pack: ZZ,
-          close: fZ
+      Hh.NotificationProvider.showCustomPopup({
+        body: Bh => (0, Jh.jsx)(Nh, {
+          popup: hh,
+          placement: bh,
+          closePopup: Bh
         }),
-        middleScreenPopupClassName: "LobbyPromoPanel",
+        middleScreenPopupClassName: "RankBenefitPopupPanel",
         disableExitButton: !0,
-        unlockPointerKey: "lobbyPromo"
-      });
-      cZ = fZ, fZ.getResult().finally((() => {
-        cZ === fZ && (cZ = null)
+        unlockPointerKey: "rankBenefitPopup"
+      }).getResult().finally((() => {
+        Sh = null
       }))
     }
+  },
+  14196: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => nh
+    });
+    var xh = Bh(1950),
+      Vh = Bh(1578),
+      kh = Bh(1804),
+      Oh = Bh(5300),
+      vh = Bh(5366),
+      Zh = Bh(5541);
+    let Rh = !1;
 
-    function WZ() {
-      var ZZ;
-      null === (ZZ = cZ) || void 0 === ZZ || ZZ.tearDownNotification()
+    function nh(hh, bh) {
+      Rh ? hh() : ((0, Vh.C)(bh.pointerKey), hh(), async function(hh) {
+        let {
+          productId: bh,
+          logIn: Bh,
+          source: nh,
+          doneValue: oh,
+          pointerKey: Wh,
+          failedPointerKey: Th,
+          onRefused: Hh
+        } = hh;
+        Rh = !0;
+        try {
+          const hh = await (0, vh.i)(bh, null, Bh, nh);
+          if (!hh) return;
+          const Vh = await Oh.premiumCurrencyWalletStore.purchase(bh, null, hh, nh);
+          if (null !== Vh) return null === Hh || void 0 === Hh || Hh(Vh), void kh.NotificationProvider.showAlertPopup({
+            title: Vh,
+            confirmText: "general:ok",
+            unlockPointerKey: Th
+          });
+          (0, xh.reportAnalyticsClick)({
+            id: "store.purchase_done",
+            value: oh
+          }), (0, Zh.c)(bh)
+        } finally {
+          Rh = !1, (0, Vh.y)(Wh)
+        }
+      }(bh))
     }
   },
-  13999: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => gZ
+  14198: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Zh,
+      h: () => Oh,
+      i: () => xh
     });
-    var aZ = QZ(1937),
-      sZ = QZ(1608),
-      GZ = QZ(1782),
-      pZ = QZ(4988),
-      yZ = QZ(5125),
-      rZ = QZ(5313);
-    let NZ = !1;
+    const xh = "Plugin|RankBenefits|Popup",
+      Vh = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
+      kh = 32,
+      Oh = 4e3,
+      vh = 200;
 
-    function gZ(ZZ, fZ) {
-      NZ ? ZZ() : ((0, sZ.u)(fZ.pointerKey), ZZ(), async function(ZZ) {
-        let {
-          productId: fZ,
-          logIn: QZ,
-          source: gZ,
-          doneValue: IZ,
-          pointerKey: CZ,
-          failedPointerKey: KZ,
-          onRefused: vZ
-        } = ZZ;
-        NZ = !0;
-        try {
-          const ZZ = await (0, yZ.f)(fZ, null, QZ, gZ);
-          if (!ZZ) return;
-          const sZ = await pZ.premiumCurrencyWalletStore.purchase(fZ, null, ZZ, gZ);
-          if (null !== sZ) return null === vZ || void 0 === vZ || vZ(sZ), void GZ.NotificationProvider.showAlertPopup({
-            title: sZ,
-            confirmText: "general:ok",
-            unlockPointerKey: KZ
-          });
-          (0, aZ.reportAnalyticsClick)({
-            id: "store.purchase_done",
-            value: IZ
-          }), (0, rZ.e)(fZ)
-        } finally {
-          NZ = !1, (0, sZ.r)(CZ)
-        }
-      }(fZ))
+    function Zh(hh) {
+      if ("object" !== typeof hh || null === hh) return null;
+      const {
+        benefit: bh,
+        titleKey: Bh,
+        textKey: xh,
+        params: Oh,
+        lapsed: Zh,
+        textKeyNoPurchase: Rh,
+        details: nh,
+        noteKey: oh,
+        onlyWhereSold: Wh,
+        limitLine: Th
+      } = hh;
+      if (Hh = bh, !Vh.includes(Hh) || "string" !== typeof Bh || "string" !== typeof xh || "boolean" !== typeof Zh) return null;
+      var Hh;
+      const th = {};
+      if ("object" === typeof Oh && null !== Oh)
+        for (const [Vh, kh] of Object.entries(Oh)) "string" !== typeof kh && "number" !== typeof kh || (th[Vh] = kh);
+      const fh = Array.isArray(nh) ? nh.filter((hh => "string" === typeof hh)).slice(0, kh) : [];
+      return {
+        benefit: bh,
+        titleKey: Bh,
+        textKey: xh,
+        params: th,
+        lapsed: Zh,
+        ..."string" === typeof Rh ? {
+          textKeyNoPurchase: Rh
+        } : {},
+        ...fh.length > 0 ? {
+          details: fh
+        } : {},
+        ..."string" === typeof oh ? {
+          noteKey: oh
+        } : {},
+        ...!0 === Wh ? {
+          onlyWhereSold: Wh
+        } : {},
+        ..."string" === typeof Th && "" !== Th ? {
+          limitLine: Th.slice(0, vh)
+        } : {}
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

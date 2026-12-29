@@ -641,7 +641,6 @@
 }
 
 .PlotsJournal .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserStarters .PlotsGuideStarter .PlotsGuideStarterInfo>.NewButton {
-  color: #fff;
   font-size: max(1.4rem, 13px);
   min-width: 8em;
   position: relative;
@@ -1061,7 +1060,6 @@
 }
 
 .PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide .PlotsJournalPage .PlotsJournalPageAction>.NewButton {
-  color: #fff;
   font-size: max(1.4rem, 13px);
   min-width: 8em
 }

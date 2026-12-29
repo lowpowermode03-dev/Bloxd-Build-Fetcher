@@ -1,19 +1,19 @@
 export const id = 399;
 export const ids = [399];
 export const modules = {
-  67046: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      lod3DPixelShaderWGSL: () => pZ
+  66994: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      postprocessVertexShader: () => Oh
     });
-    var aZ = QZ(43843);
-    const sZ = "lod3DPixelShader",
-      GZ = "const GammaEncodePowerApprox=1.0/2.2;varying vUV: vec2f;var textureSampler: texture_3d<f32>;uniform lod: f32;uniform slice: f32;uniform gamma: i32;@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {let textureSize=textureDimensions(textureSampler,0);let textureCoordinates=vec3i(vec2i(fragmentInputs.vUV*vec2f(textureSize.xy)),i32(uniforms.slice));fragmentOutputs.color=textureLoad(textureSampler,textureCoordinates,i32(uniforms.lod));if (uniforms.gamma==0) {fragmentOutputs.color=vec4f(pow(fragmentOutputs.color.rgb,vec3f(GammaEncodePowerApprox)),fragmentOutputs.color.a);}}\n";
-    aZ.c.ShadersStoreWGSL[sZ] || (aZ.c.ShadersStoreWGSL[sZ] = GZ);
-    const pZ = {
-      name: sZ,
-      shader: GZ
+    var xh = Bh(43762);
+    const Vh = "postprocessVertexShader",
+      kh = "attribute vec2 position;uniform vec2 scale;varying vec2 vUV;const vec2 madd=vec2(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvUV=(position*madd+madd)*scale;gl_Position=vec4(position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}";
+    xh.d.ShadersStore[Vh] || (xh.d.ShadersStore[Vh] = kh);
+    const Oh = {
+      name: Vh,
+      shader: kh
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

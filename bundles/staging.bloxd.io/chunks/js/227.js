@@ -1,608 +1,285 @@
 export const id = 227;
 export const ids = [227];
 export const modules = {
-  42900: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => qZ,
-      e: () => hZ,
-      g: () => KZ,
-      i: () => nZ,
-      l: () => CZ,
-      o: () => oZ,
-      q: () => zZ
-    });
-    var aZ = QZ(39794),
-      sZ = QZ(4607),
-      GZ = QZ(4610),
-      pZ = QZ(13327),
-      yZ = QZ(1900),
-      rZ = QZ(7099),
-      NZ = QZ(74),
-      gZ = QZ(92),
-      IZ = QZ(1395);
-
-    function CZ() {
-      var ZZ;
-      return (0, yZ.k)(sZ.d, (0, sZ.u)()), (0, IZ.jsx)(IZ.Fragment, {
-        children: null === (ZZ = (0, sZ.u)()) || void 0 === ZZ ? void 0 : ZZ.content
-      })
-    }
-
-    function KZ(ZZ) {
-      var fZ;
-      let {
-        show: QZ
-      } = ZZ;
-      (0, yZ.k)(sZ.d, (0, sZ.u)());
-      const rZ = null === (fZ = (0, sZ.u)()) || void 0 === fZ ? void 0 : fZ.menu;
-      return (0, NZ.useEffect)((() => {
-        var ZZ;
-        QZ || (null === rZ || void 0 === rZ || null === (ZZ = rZ.onClose) || void 0 === ZZ || ZZ.call(rZ), (0, GZ.o)())
-      }), [QZ, rZ]), (0, NZ.useEffect)((() => QZ ? (0, pZ.e)(GZ.v, GZ.e) : void 0), [QZ]), (0, IZ.jsx)(aZ.b, {
-        showing: QZ,
-        globallyUniqueKey: "clientGameMenu",
-        children: null === rZ || void 0 === rZ ? void 0 : rZ.content
-      })
-    }
-    const vZ = new Map;
-
-    function uZ(ZZ) {
-      let fZ = vZ.get(ZZ);
-      return fZ || (fZ = new rZ.c, vZ.set(ZZ, fZ)), fZ
-    }
-
-    function qZ(ZZ) {
-      let {
-        placement: fZ = "bottom"
-      } = ZZ;
-      const QZ = (0, NZ.useRef)(null);
-      return (0, NZ.useLayoutEffect)((() => uZ(fZ).claim(QZ.current)), [fZ]), (0, IZ.jsx)("div", {
-        ref: QZ,
-        id: `clientGameHud-${fZ}`,
-        style: {
-          display: "contents"
-        }
-      })
-    }
-
-    function zZ(ZZ) {
-      return (0, rZ.d)(uZ(ZZ))
-    }
-
-    function hZ(ZZ) {
-      let {
-        children: fZ,
-        placement: QZ = "bottom"
-      } = ZZ;
-      const aZ = zZ(QZ);
-      return aZ ? (0, gZ.createPortal)(fZ, aZ) : null
-    }
-    const oZ = new rZ.c;
-
-    function nZ() {
-      const ZZ = (0, rZ.d)(oZ);
-      return (0, IZ.jsx)("div", {
-        className: "ClientGameTopCentre",
-        style: null === ZZ ? void 0 : {
-          "--top-hud-floor": `${ZZ}px`
-        },
-        children: (0, IZ.jsx)(qZ, {
-          placement: "topCentre"
-        })
-      })
-    }
+  12839: (hh, bh) => {
+    var Bh = "youtube",
+      xh = [61802],
+      Vh = "f167",
+      kh = "M549.7 124.1C543.5 100.4 524.9 81.8 501.4 75.5 458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5C51.2 81.8 32.7 100.4 26.4 124.1 15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8 42.6 11.5 213.4 11.5 213.4 11.5s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6l0-162.4 142.7 81.2-142.7 81.2z";
+    bh.e = {
+      prefix: "fab",
+      iconName: Bh,
+      icon: [576, 512, xh, Vh, kh]
+    }, bh.h = bh.e
   },
-  39794: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => GZ
-    });
-    var aZ = QZ(7458),
-      sZ = QZ(7450);
-
-    function GZ(ZZ) {
-      let {
-        children: fZ,
-        showing: QZ,
-        globallyUniqueKey: GZ,
-        alwaysMountChildren: pZ = !1,
-        doGameplayStartStopOnShow: yZ = !0,
-        keepsMovement: rZ = !1
-      } = ZZ;
-      return (0, sZ.b)(!0, QZ, GZ, rZ), (0, aZ.c)(yZ, QZ), QZ || pZ ? fZ : null
-    }
+  42101: (hh, bh) => {
+    var Bh = "anchor",
+      xh = [9875],
+      Vh = "f13d",
+      kh = "M288 64a32 32 0 1 0 0 64 32 32 0 1 0 0-64zM192 96c0-53 43-96 96-96s96 43 96 96c0 41.8-26.7 77.4-64 90.5l0 257.9c62.9-14.3 110.2-69.7 111.9-136.5l-16.1 14.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3L496 307.9C493.9 421 401.6 512 288 512S82.1 421 80 307.9L63.8 322.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3l-16.1-14.1c1.8 66.8 49.1 122.2 111.9 136.5l0-257.9c-37.3-13.2-64-48.7-64-90.5z";
+    bh.c = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [576, 512, xh, Vh, kh]
+    }, bh.e = bh.c
   },
-  42908: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => pZ,
-      f: () => sZ,
-      h: () => GZ
+  11265: (hh, bh) => {
+    Object.defineProperty(bh, "__esModule", {
+      value: !0
     });
-    var aZ = QZ(74);
-
-    function sZ(ZZ) {
-      return yZ(ZZ, rZ)
-    }
-
-    function GZ(ZZ) {
-      return yZ(ZZ, NZ)
-    }
-
-    function pZ(ZZ) {
-      return `${Math.floor(ZZ/60)}:${String(ZZ%60).padStart(2,"0")}`
-    }
-
-    function yZ(ZZ, fZ) {
-      const [, QZ] = (0, aZ.useState)(null);
-      return (0, aZ.useEffect)((() => {
-        if (0 === ZZ) return;
-        const aZ = window.setInterval((() => {
-          const aZ = fZ(ZZ);
-          QZ((fZ => (null === fZ || void 0 === fZ ? void 0 : fZ.endsAt) === ZZ && fZ.value === aZ ? fZ : {
-            endsAt: ZZ,
-            value: aZ
-          }))
-        }), 250);
-        return () => {
-          window.clearInterval(aZ)
-        }
-      }), [ZZ, fZ]), fZ(ZZ)
-    }
-
-    function rZ(ZZ) {
-      return (ZZ - performance.now()) / 1e3
-    }
-
-    function NZ(ZZ) {
-      return Math.max(0, Math.ceil(rZ(ZZ)))
-    }
+    var Bh = "bolt",
+      xh = [9889, "zap"],
+      Vh = "f0e7",
+      kh = "M338.8-9.9c11.9 8.6 16.3 24.2 10.9 37.8L271.3 224 416 224c13.5 0 25.5 8.4 30.1 21.1s.7 26.9-9.6 35.5l-288 240c-11.3 9.4-27.4 9.9-39.3 1.3s-16.3-24.2-10.9-37.8L176.7 288 32 288c-13.5 0-25.5-8.4-30.1-21.1s-.7-26.9 9.6-35.5l288-240c11.3-9.4 27.4-9.9 39.3-1.3z";
+    bh.definition = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [448, 512, xh, Vh, kh]
+    }, bh.faBolt = bh.definition, bh.prefix = "fas", bh.iconName = Bh, bh.width = 448, bh.height = 512, bh.ligatures = xh, bh.unicode = Vh, bh.svgPathData = kh, bh.aliases = xh
   },
-  13327: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => GZ,
-      e: () => sZ
-    });
-    let aZ = null;
-    const sZ = function(ZZ) {
-        const fZ = {
-          cycle: ZZ,
-          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
-        };
-        return aZ = fZ, () => {
-          aZ === fZ && (aZ = null)
-        }
-      },
-      GZ = () => {
-        var ZZ;
-        return null !== (ZZ = aZ) && void 0 !== ZZ && ZZ.canCycle() ? aZ.cycle : null
-      }
+  11342: (hh, bh) => {
+    var Bh = "circle",
+      xh = [128308, 128309, 128992, 128993, 128994, 128995, 128996, 9679, 9898, 9899, 11044, 61708, 61915],
+      Vh = "f111",
+      kh = "M0 256a256 256 0 1 1 512 0 256 256 0 1 1 -512 0z";
+    bh.b = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [512, 512, xh, Vh, kh]
+    }, bh.f = bh.b
   },
-  66083: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => sZ
-    });
-    const aZ = 1e3;
-
-    function sZ(ZZ, fZ) {
-      const QZ = performance.now() + ZZ;
-      return 0 !== fZ && Math.abs(QZ - fZ) < aZ ? fZ : QZ
-    }
+  42104: (hh, bh) => {
+    var Bh = "cloud",
+      xh = [9729],
+      Vh = "f0c2",
+      kh = "M0 336c0 79.5 64.5 144 144 144l304 0c70.7 0 128-57.3 128-128 0-51.6-30.5-96.1-74.5-116.3 6.7-13.1 10.5-28 10.5-43.7 0-53-43-96-96-96-17.7 0-34.2 4.8-48.4 13.1-24.1-45.8-72.2-77.1-127.6-77.1-79.5 0-144 64.5-144 144 0 8 .7 15.9 1.9 23.5-56.9 19.2-97.9 73.1-97.9 136.5z";
+    bh.d = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [576, 512, xh, Vh, kh]
+    }, bh.f = bh.d
   },
-  66087: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => pZ
-    });
-    var aZ = QZ(2696),
-      sZ = QZ(66072),
-      GZ = QZ(1395);
-
-    function pZ(ZZ) {
-      let {
-        status: fZ,
-        cards: QZ
-      } = ZZ;
-      const pZ = (0, aZ.i)("localPlayerAlive");
-      return (0, sZ.p)() ? null : (0, GZ.jsxs)(GZ.Fragment, {
-        children: [fZ, pZ && QZ]
-      })
-    }
+  42113: (hh, bh) => {
+    var Bh = "club",
+      xh = [9827],
+      Vh = "f327",
+      kh = "M380 160.1c2.6-10.2 4-21 4-32.1 0-70.7-57.3-128-128-128S128 57.3 128 128c0 11.1 1.4 21.8 4 32.1-1.3 0-2.7-.1-4-.1-70.7 0-128 57.3-128 128S57.3 416 128 416c38.2 0 72.5-16.8 96-43.3l0 75.3-32 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l128 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-32 0 0-75.3c23.5 26.6 57.8 43.3 96 43.3 70.7 0 128-57.3 128-128S454.7 160 384 160c-1.4 0-2.7 0-4 .1z";
+    bh.e = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [512, 512, xh, Vh, kh]
+    }, bh.h = bh.e
   },
-  66091: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => JZ,
-      h: () => bZ,
-      i: () => oZ,
-      m: () => cZ
-    });
-    var aZ = QZ(74),
-      sZ = QZ(1360),
-      GZ = QZ.n(sZ),
-      pZ = QZ(1829),
-      yZ = QZ(1581),
-      rZ = QZ(7076),
-      NZ = QZ(1415),
-      gZ = QZ(42908),
-      IZ = QZ(1167),
-      CZ = QZ(20),
-      KZ = QZ(1509),
-      vZ = QZ(23),
-      uZ = QZ(66098),
-      qZ = QZ(66116),
-      zZ = QZ(1395);
-    const hZ = 10;
-
-    function oZ(ZZ) {
-      let {
-        waiting: fZ,
-        waitingFor: QZ,
-        startsAt: sZ,
-        lead: GZ,
-        children: pZ
-      } = ZZ;
-      const [gZ, KZ] = (0, aZ.useState)(null), [hZ, oZ] = (0, aZ.useState)(null), {
-        isTouchScreen: JZ
-      } = (0, CZ.p)(["isTouchScreen"]), cZ = (0, IZ.o)(NZ.r) && JZ, {
-        top: bZ,
-        belowToasts: AZ
-      } = (0, rZ.$)(gZ, hZ, !1, cZ);
-      (0, uZ.d)(cZ ? null : gZ, bZ);
-      const WZ = null === AZ ? bZ : Math.max(null !== bZ && void 0 !== bZ ? bZ : 0, AZ);
-      return (0, aZ.useLayoutEffect)((() => {
-        vZ.l.jI(qZ.c)
-      }), [WZ]), (0, zZ.jsx)("div", {
-        ref: oZ,
-        className: "LobbyStatusContainer",
-        style: null === WZ ? void 0 : {
-          top: WZ
-        },
-        children: (0, zZ.jsxs)("div", {
-          ref: KZ,
-          className: "LobbyStatus",
-          children: [(0, zZ.jsx)(nZ, {
-            waiting: fZ,
-            waitingFor: QZ,
-            startsAt: sZ,
-            lead: GZ
-          }), void 0 !== pZ && (0, zZ.jsx)(yZ.d, {
-            level: 3,
-            surface: "hud",
-            className: "LobbyStatusRow",
-            children: pZ
-          })]
-        })
-      })
-    }
-
-    function nZ(ZZ) {
-      let {
-        waiting: fZ,
-        waitingFor: QZ,
-        startsAt: aZ,
-        lead: sZ
-      } = ZZ;
-      const {
-        t: pZ
-      } = (0, KZ.J)(), rZ = (0, gZ.h)(fZ ? 0 : aZ);
-      return (0, zZ.jsxs)(yZ.d, {
-        level: 3,
-        surface: "hud",
-        className: "LobbyCountdown",
-        children: [void 0 !== sZ && (0, zZ.jsx)("span", {
-          className: "LobbyCountdownLead",
-          children: sZ
-        }), fZ && (0, zZ.jsx)("span", {
-          className: "LobbyCountdownLabel",
-          children: void 0 === QZ ? pZ("clientGameLobby:waiting") : pZ(1 === QZ ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
-            count: QZ
-          })
-        }), !fZ && (0, zZ.jsxs)(zZ.Fragment, {
-          children: [(0, zZ.jsx)("span", {
-            className: "LobbyCountdownLabel",
-            children: pZ("clientGameLobby:startingIn")
-          }), (0, zZ.jsx)("span", {
-            className: GZ()("LobbyCountdownTime", {
-              Soon: rZ < hZ
-            }),
-            children: (0, gZ.d)(rZ)
-          })]
-        })]
-      })
-    }
-
-    function JZ(ZZ) {
-      let {
-        count: fZ,
-        cap: QZ,
-        mine: aZ,
-        style: sZ,
-        label: pZ,
-        className: yZ,
-        title: rZ
-      } = ZZ;
-      const {
-        t: NZ
-      } = (0, KZ.J)();
-      return (0, zZ.jsxs)("span", {
-        className: GZ()("LobbyPad", yZ, {
-          Mine: aZ,
-          Full: fZ >= QZ
-        }),
-        style: sZ,
-        title: rZ,
-        children: [pZ, (0, zZ.jsx)("span", {
-          className: "LobbyPadCount",
-          children: NZ("clientGameLobby:teamCount", {
-            count: fZ,
-            cap: QZ
-          })
-        })]
-      })
-    }
-
-    function cZ(ZZ) {
-      let {
-        onPad: fZ
-      } = ZZ;
-      const {
-        t: QZ
-      } = (0, KZ.J)(), {
-        isTouchScreen: aZ
-      } = (0, CZ.p)(["isTouchScreen"]);
-      return (0, zZ.jsx)("span", {
-        className: "LobbyTeamHint",
-        children: QZ(aZ ? "clientGameLobby:teamHintTouch" : fZ ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
-      })
-    }
-
-    function bZ(ZZ) {
-      let {
-        count: fZ,
-        max: QZ
-      } = ZZ;
-      const {
-        t: aZ
-      } = (0, KZ.J)();
-      return (0, zZ.jsxs)("span", {
-        className: "LobbyPlayers",
-        children: [(0, zZ.jsx)(pZ.d, {
-          name: "user-group"
-        }), aZ("clientGameLobby:players", {
-          count: fZ,
-          max: QZ
-        })]
-      })
-    }
+  42117: (hh, bh) => {
+    var Bh = "diamond",
+      xh = [9830],
+      Vh = "f219",
+      kh = "M17 215L215 17C225.9 6.1 240.6 0 256 0s30.1 6.1 41 17L495 215c10.9 10.9 17 25.6 17 41s-6.1 30.1-17 41L297 495c-10.9 10.9-25.6 17-41 17s-30.1-6.1-41-17L17 297C6.1 286.1 0 271.4 0 256s6.1-30.1 17-41z";
+    bh.b = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [512, 512, xh, Vh, kh]
+    }, bh.e = bh.b
   },
-  66116: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => gZ,
-      d: () => hZ
-    });
-    var aZ = QZ(74),
-      sZ = QZ(4719),
-      GZ = QZ(2828),
-      pZ = QZ(6829),
-      yZ = QZ(7076),
-      rZ = QZ(1415),
-      NZ = QZ(23);
-    const gZ = "lobbyStatusMoved",
-      IZ = 4,
-      CZ = 1e3,
-      KZ = [".LobbyStatus"],
-      vZ = [...KZ, ".ChatIconWrapper", ".ChatInputWrapper"],
-      uZ = [...vZ, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      qZ = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
-      zZ = [...qZ, ".HotBarContainer.Touch .TouchInventoryKey"];
-
-    function hZ(ZZ, fZ) {
-      const [QZ, hZ] = (0, aZ.useState)(null), oZ = (0, aZ.useRef)(!1);
-      oZ.current = null !== QZ;
-      const nZ = (0, aZ.useRef)(null);
-      return (0, aZ.useLayoutEffect)((() => {
-        if (!ZZ) return;
-        let QZ = !1;
-        const aZ = () => {
-          const fZ = document.querySelector(yZ.n);
-          return oZ.current && null !== fZ && (0, yZ.R)(fZ, ZZ.getBoundingClientRect(), IZ)
-        };
-        let JZ = [];
-        const cZ = () => {
-          var sZ;
-          JZ = (0, yZ.J)(WZ, JZ, [...document.querySelectorAll(`${yZ.m}, ${yZ.n}`)]);
-          const pZ = ZZ.getBoundingClientRect(),
-            NZ = ZZ => [...document.querySelectorAll(ZZ.join(","))].flatMap((ZZ => {
-              const fZ = ZZ.getBoundingClientRect(),
-                QZ = (fZ.left + fZ.right) / 2,
-                aZ = (0, GZ.c)(ZZ) && !ZZ.closest(".HudPreviewStage");
-              return fZ.width > 0 && fZ.height > 0 && QZ > pZ.left && QZ < pZ.right && aZ ? [fZ] : []
-            })),
-            gZ = fZ && matchMedia("(orientation: portrait)").matches,
-            CZ = fZ && ((0, rZ.r)(window.innerWidth, window.innerHeight) || matchMedia(rZ.d).matches);
-          let oZ = gZ ? vZ : KZ;
-          CZ && (oZ = uZ);
-          let nZ = null !== (sZ = (() => {
-            const ZZ = document.querySelector(yZ.n),
-              fZ = ZZ && (0, yZ.P)(ZZ);
-            return QZ = null !== fZ && (QZ || aZ()), QZ ? fZ : null
-          })()) && void 0 !== sZ ? sZ : 0;
-          for (const ZZ of NZ(oZ)) nZ = Math.max(nZ, ZZ.bottom);
-          let cZ = gZ && !CZ ? window.innerHeight / 2 : window.innerHeight;
-          for (const ZZ of NZ(CZ ? qZ : zZ)) cZ = Math.min(cZ, ZZ.top);
-          const bZ = {
-            top: nZ + IZ,
-            bottom: Math.max(nZ + IZ, cZ - IZ)
-          };
-          hZ((ZZ => (null === ZZ || void 0 === ZZ ? void 0 : ZZ.top) === bZ.top && ZZ.bottom === bZ.bottom ? ZZ : bZ))
-        };
-        let bZ = 0;
-        const AZ = () => {
-            cancelAnimationFrame(bZ), bZ = requestAnimationFrame(cZ)
-          },
-          WZ = new ResizeObserver(AZ);
-        cZ(), nZ.current = () => {
-          !QZ && aZ() && cZ()
-        };
-        const SZ = setInterval(cZ, CZ);
-        window.addEventListener("resize", AZ);
-        const LZ = [(0, NZ.p)(sZ.f, AZ), (0, NZ.p)(pZ.c, AZ), (0, NZ.p)(gZ, AZ), (0, NZ.p)(yZ.h, AZ)];
-        return () => {
-          nZ.current = null, WZ.disconnect(), clearInterval(SZ), cancelAnimationFrame(bZ), window.removeEventListener("resize", AZ);
-          for (const ZZ of LZ) ZZ()
-        }
-      }), [ZZ, fZ]), (0, aZ.useLayoutEffect)((() => {
-        var ZZ;
-        null === (ZZ = nZ.current) || void 0 === ZZ || ZZ.call(nZ)
-      }), [QZ]), QZ
-    }
+  11720: (hh, bh) => {
+    var Bh = "flag",
+      xh = [127988, 61725],
+      Vh = "f024",
+      kh = "M64 32C64 14.3 49.7 0 32 0S0 14.3 0 32L0 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-121.6 62.7-18.8c41.9-12.6 87.1-8.7 126.2 10.9 42.7 21.4 92.5 24 137.2 7.2l37.1-13.9c12.5-4.7 20.8-16.6 20.8-30l0-247.7c0-23-24.2-38-44.8-27.7l-11.8 5.9c-44.9 22.5-97.8 22.5-142.8 0-36.4-18.2-78.3-21.8-117.2-10.1L64 54.4 64 32z";
+    bh.c = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [448, 512, xh, Vh, kh]
+    }, bh.f = bh.c
   },
-  66072: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => CZ,
-      f: () => qZ,
-      i: () => uZ,
-      l: () => KZ,
-      p: () => vZ,
-      q: () => IZ
-    });
-    var aZ = QZ(74),
-      sZ = QZ(1360),
-      GZ = QZ.n(sZ),
-      pZ = QZ(2696),
-      yZ = QZ(4500),
-      rZ = QZ(1581),
-      NZ = QZ(1571),
-      gZ = QZ(1395);
-
-    function IZ() {
-      const ZZ = (0, pZ.i)("hiddenPlayerNames");
-      return (0, aZ.useCallback)((fZ => "" === fZ ? "" : (0, NZ.h)(fZ, ZZ)), [ZZ])
-    }
-
-    function CZ(ZZ) {
-      var fZ;
-      let {
-        playerId: QZ
-      } = ZZ;
-      const aZ = null === (fZ = (0, pZ.i)("players").byId[QZ]) || void 0 === fZ ? void 0 : fZ.cosmetics;
-      return (0, gZ.jsx)(yZ.d, {
-        cosmetics: null !== aZ && void 0 !== aZ ? aZ : {}
-      })
-    }
-
-    function KZ() {
-      return (0, pZ.f)("players", (ZZ => ZZ.localId))
-    }
-
-    function vZ() {
-      return (0, pZ.f)("connectedGame", (ZZ => ZZ.replay))
-    }
-
-    function uZ(ZZ) {
-      let {
-        icon: fZ,
-        value: QZ,
-        label: aZ,
-        gold: sZ = !1,
-        surface: pZ
-      } = ZZ;
-      return (0, gZ.jsxs)(rZ.d, {
-        level: 2,
-        surface: pZ,
-        className: "MatchStat",
-        children: [(0, gZ.jsxs)("b", {
-          className: GZ()("FullyFancyText", {
-            Gold: sZ
-          }),
-          children: [fZ, QZ]
-        }), (0, gZ.jsx)("span", {
-          className: "SmallTextBold",
-          children: aZ
-        })]
-      })
-    }
-
-    function qZ(ZZ) {
-      let {
-        children: fZ
-      } = ZZ;
-      return (0, gZ.jsx)("div", {
-        className: "MatchResultsTitle FullyFancyText",
-        children: fZ
-      })
-    }
+  11869: (hh, bh) => {
+    var Bh = "heart",
+      xh = [128153, 128154, 128155, 128156, 128420, 129293, 129294, 129505, 9829, 10084, 61578],
+      Vh = "f004",
+      kh = "M241 87.1l15 20.7 15-20.7C296 52.5 336.2 32 378.9 32 452.4 32 512 91.6 512 165.1l0 2.6c0 112.2-139.9 242.5-212.9 298.2-12.4 9.4-27.6 14.1-43.1 14.1s-30.8-4.6-43.1-14.1C139.9 410.2 0 279.9 0 167.7l0-2.6C0 91.6 59.6 32 133.1 32 175.8 32 216 52.5 241 87.1z";
+    bh.c = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [512, 512, xh, Vh, kh]
+    }, bh.d = bh.c
   },
-  66107: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => yZ
-    });
-    var aZ = QZ(74),
-      sZ = QZ(7076),
-      GZ = QZ(23),
-      pZ = QZ(2333);
-
-    function yZ(ZZ, fZ, QZ, yZ) {
-      const rZ = (0, aZ.useRef)(yZ);
-      rZ.current = yZ, (0, aZ.useLayoutEffect)((() => {
-        if (!ZZ) return;
-        const {
-          offsetVar: fZ,
-          gapRem: aZ,
-          find: yZ,
-          watch: NZ
-        } = QZ, gZ = ZZ => {
-          const QZ = null === ZZ ? "" : `${ZZ}px`;
-          document.body.style.getPropertyValue(fZ) !== QZ && (document.body.style.setProperty(fZ, QZ), GZ.l.jI(sZ.h))
-        }, IZ = new ResizeObserver((() => {
-          KZ()
-        }));
-        IZ.observe(ZZ);
-        let CZ = [];
-        const KZ = () => {
-          var fZ;
-          (() => {
-            const ZZ = [sZ.m, ...void 0 === NZ ? [] : [NZ]].map((ZZ => document.querySelector(ZZ))).filter((ZZ => null !== ZZ));
-            CZ = (0, sZ.J)(IZ, CZ, ZZ)
-          })();
-          const QZ = ZZ.getBoundingClientRect(),
-            GZ = yZ(QZ);
-          if (null === (fZ = rZ.current) || void 0 === fZ || fZ.call(rZ, GZ ? {
-              part: GZ,
-              rect: QZ
-            } : null), !GZ) return void gZ(null);
-          const KZ = aZ * (0, pZ.getRemInPx)(),
-            vZ = GZ.getBoundingClientRect().top - parseFloat(getComputedStyle(GZ).marginTop);
-          gZ(Math.max(Math.ceil(KZ), Math.ceil(QZ.bottom + sZ.u - vZ)))
-        };
-        KZ(), window.addEventListener("resize", KZ);
-        const vZ = setInterval(KZ, sZ.e);
-        return () => {
-          var ZZ;
-          clearInterval(vZ), IZ.disconnect(), window.removeEventListener("resize", KZ), gZ(null), null === (ZZ = rZ.current) || void 0 === ZZ || ZZ.call(rZ, null)
-        }
-      }), [ZZ, fZ, QZ])
-    }
+  42125: (hh, bh) => {
+    var Bh = "hexagon",
+      xh = [11043],
+      Vh = "f312",
+      kh = "M33.5 220.3c-12.7 22.2-12.7 49.4 0 71.5l96.2 168.1c12.8 22.4 36.7 36.2 62.5 36.2l191.6 0c25.8 0 49.7-13.8 62.5-36.2l96.2-168.1c12.7-22.2 12.7-49.4 0-71.5L446.3 52.2C433.5 29.8 409.6 16 383.8 16L192.2 16c-25.8 0-49.7 13.8-62.5 36.2L33.5 220.3z";
+    bh.b = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [576, 512, xh, Vh, kh]
+    }, bh.d = bh.b
   },
-  66098: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => pZ
+  12096: (hh, bh) => {
+    var Bh = "moon",
+      xh = [127769, 9214],
+      Vh = "f186",
+      kh = "M256 0C114.6 0 0 114.6 0 256S114.6 512 256 512c68.8 0 131.3-27.2 177.3-71.4 7.3-7 9.4-17.9 5.3-27.1s-13.7-14.9-23.8-14.1c-4.9 .4-9.8 .6-14.8 .6-101.6 0-184-82.4-184-184 0-72.1 41.5-134.6 102.1-164.8 9.1-4.5 14.3-14.3 13.1-24.4S322.6 8.5 312.7 6.3C294.4 2.2 275.4 0 256 0z";
+    bh.d = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [512, 512, xh, Vh, kh]
+    }, bh.f = bh.d
+  },
+  12198: (hh, bh) => {
+    var Bh = "person-military-pointing",
+      xh = [],
+      Vh = "e54a",
+      kh = "M214.9 14.1C202 15.2 192 26 192 39 192 52.8 203.2 64 217 64l151 0c8.8 0 16-7.2 16-16l0-30.6C384 8 376 .7 366.7 1.4L214.9 14.1zM208 112c0 44.2 35.8 80 80 80s80-35.8 80-80c0-5.5-.6-10.8-1.6-16L209.6 96c-1 5.2-1.6 10.5-1.6 16zM40 224c-22.1 0-40 17.9-40 40s17.9 40 40 40l152 0 0 89.4 162.8-162.8c-13.3-4.3-27.3-6.5-41.6-6.5L40 224zm345.7 20.9l-171.1 171.1 169.4 0 0-46.3 53.6 90.6c11.2 19 35.8 25.3 54.8 14.1s25.3-35.8 14.1-54.8L430.3 290.8c-11.2-19-26.6-34.5-44.6-45.9zM192 448l0 32c0 17.7 14.3 32 32 32l128 0c17.7 0 32-14.3 32-32l0-32-192 0z";
+    bh.d = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [512, 512, xh, Vh, kh]
+    }, bh.h = bh.d
+  },
+  11111: (hh, bh) => {
+    Object.defineProperty(bh, "__esModule", {
+      value: !0
     });
-    var aZ = QZ(7076),
-      sZ = QZ(66107);
-    const GZ = {
-      offsetVar: "--clientGameToastsOffset",
-      gapRem: .6,
-      find: ZZ => {
-        const fZ = document.querySelector(aZ.n);
-        return fZ && (0, aZ.N)(fZ, ZZ) ? fZ : null
-      },
-      watch: aZ.n
-    };
-
-    function pZ(ZZ, fZ, QZ) {
-      (0, sZ.c)(ZZ, fZ, GZ, QZ && (ZZ => {
-        QZ(null !== ZZ && (0, aZ.V)(ZZ.part, ZZ.rect))
-      }))
-    }
+    var Bh = "plus",
+      xh = [10133, 61543, "add"],
+      Vh = "M256 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 160-160 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l160 0 0 160c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160 160 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-160 0 0-160z";
+    bh.definition = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [448, 512, xh, "2b", Vh]
+    }, bh.faPlus = bh.definition, bh.prefix = "fas", bh.iconName = Bh, bh.width = 448, bh.height = 512, bh.ligatures = xh, bh.unicode = "2b", bh.svgPathData = Vh, bh.aliases = xh
+  },
+  12391: (hh, bh) => {
+    var Bh = "snowflake",
+      xh = [10052, 10054],
+      Vh = "f2dc",
+      kh = "M288.2 0c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 62.1-15-15c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l49 49 0 70.6-61.2-35.3-17.9-66.9c-3.4-12.8-16.6-20.4-29.4-17S95.3 98 98.7 110.8l5.5 20.5-53.7-31C35.2 91.5 15.6 96.7 6.8 112s-3.6 34.9 11.7 43.7l53.7 31-20.5 5.5c-12.8 3.4-20.4 16.6-17 29.4s16.6 20.4 29.4 17l66.9-17.9 61.2 35.3-61.2 35.3-66.9-17.9c-12.8-3.4-26 4.2-29.4 17s4.2 26 17 29.4l20.5 5.5-53.7 31C3.2 365.1-2 384.7 6.8 400s28.4 20.6 43.7 11.7l53.7-31-5.5 20.5c-3.4 12.8 4.2 26 17 29.4s26-4.2 29.4-17l17.9-66.9 61.2-35.3 0 70.6-49 49c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0l15-15 0 62.1c0 17.7 14.3 32 32 32s32-14.3 32-32l0-62.1 15 15c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-49-49 0-70.6 61.2 35.3 17.9 66.9c3.4 12.8 16.6 20.4 29.4 17s20.4-16.6 17-29.4l-5.5-20.5 53.7 31c15.3 8.8 34.9 3.6 43.7-11.7s3.6-34.9-11.7-43.7l-53.7-31 20.5-5.5c12.8-3.4 20.4-16.6 17-29.4s-16.6-20.4-29.4-17l-66.9 17.9-61.2-35.3 61.2-35.3 66.9 17.9c12.8 3.4 26-4.2 29.4-17s-4.2-26-17-29.4l-20.5-5.5 53.7-31c15.3-8.8 20.6-28.4 11.7-43.7s-28.4-20.5-43.7-11.7l-53.7 31 5.5-20.5c3.4-12.8-4.2-26-17-29.4s-26 4.2-29.4 17l-17.9 66.9-61.2 35.3 0-70.6 49-49c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-15 15 0-62.1z";
+    bh.e = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [512, 512, xh, Vh, kh]
+    }, bh.g = bh.e
+  },
+  42134: (hh, bh) => {
+    var Bh = "spade",
+      xh = [9824],
+      Vh = "f2f4",
+      kh = "M220.6 14.9C230.1 5.3 243 0 256.5 0s26.4 5.3 35.9 14.9L475 197.5c50 50 50 131 0 181s-131 50-181 0l-5.5-5.5 0 75 32 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-128 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l32 0 0-75-5.5 5.5c-50 50-131 50-181 0s-50-131 0-181L220.6 14.9z";
+    bh.c = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [512, 512, xh, Vh, kh]
+    }, bh.g = bh.c
+  },
+  12401: (hh, bh) => {
+    var Bh = "sparkle",
+      xh = [],
+      Vh = "e5d6",
+      kh = "M278.5 15.6C275 6.2 266 0 256 0s-19 6.2-22.5 15.6L174.2 174.2 15.6 233.5C6.2 237 0 246 0 256s6.2 19 15.6 22.5l158.6 59.4 59.4 158.6C237 505.8 246 512 256 512s19-6.2 22.5-15.6l59.4-158.6 158.6-59.4C505.8 275 512 266 512 256s-6.2-19-15.6-22.5L337.8 174.2 278.5 15.6z";
+    bh.b = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [512, 512, xh, Vh, kh]
+    }, bh.f = bh.b
+  },
+  42143: (hh, bh) => {
+    var Bh = "square",
+      xh = [9632, 9723, 9724, 61590],
+      Vh = "f0c8",
+      kh = "M64 32l320 0c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32z";
+    bh.c = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [448, 512, xh, Vh, kh]
+    }, bh.d = bh.c
+  },
+  12419: (hh, bh) => {
+    var Bh = "star",
+      xh = [11088, 61446],
+      Vh = "f005",
+      kh = "M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z";
+    bh.e = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [576, 512, xh, Vh, kh]
+    }, bh.i = bh.e
+  },
+  42149: (hh, bh) => {
+    var Bh = [9728],
+      xh = "f185",
+      Vh = "M288-32c8.4 0 16.3 4.4 20.6 11.7L364.1 72.3 468.9 46c8.2-2 16.9 .4 22.8 6.3S500 67 498 75.1l-26.3 104.7 92.7 55.5c7.2 4.3 11.7 12.2 11.7 20.6s-4.4 16.3-11.7 20.6L471.7 332.1 498 436.8c2 8.2-.4 16.9-6.3 22.8S477 468 468.9 466l-104.7-26.3-55.5 92.7c-4.3 7.2-12.2 11.7-20.6 11.7s-16.3-4.4-20.6-11.7L211.9 439.7 107.2 466c-8.2 2-16.8-.4-22.8-6.3S76 445 78 436.8l26.2-104.7-92.6-55.5C4.4 272.2 0 264.4 0 256s4.4-16.3 11.7-20.6L104.3 179.9 78 75.1c-2-8.2 .3-16.8 6.3-22.8S99 44 107.2 46l104.7 26.2 55.5-92.6 1.8-2.6c4.5-5.7 11.4-9.1 18.8-9.1zm0 144a144 144 0 1 0 0 288 144 144 0 1 0 0-288zm0 240a96 96 0 1 1 0-192 96 96 0 1 1 0 192z";
+    bh.c = {
+      prefix: "fas",
+      iconName: "sun",
+      icon: [576, 512, Bh, xh, Vh]
+    }, bh.d = bh.c
+  },
+  42153: (hh, bh) => {
+    var Bh = "triangle",
+      xh = [9650],
+      Vh = "f2ec",
+      kh = "M291.2 21C284.2 8.1 270.7 0 256 0s-28.2 8.1-35.2 21L4.8 421c-6.7 12.4-6.4 27.4 .8 39.5S25.9 480 40 480l432 0c14.1 0 27.1-7.4 34.4-19.5s7.5-27.1 .8-39.5L291.2 21z";
+    bh.e = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [512, 512, xh, Vh, kh]
+    }, bh.i = bh.e
+  },
+  12515: (hh, bh) => {
+    var Bh = "trophy",
+      xh = [127942],
+      Vh = "f091",
+      kh = "M144.3 0l224 0c26.5 0 48.1 21.8 47.1 48.2-.2 5.3-.4 10.6-.7 15.8l49.6 0c26.1 0 49.1 21.6 47.1 49.8-7.5 103.7-60.5 160.7-118 190.5-15.8 8.2-31.9 14.3-47.2 18.8-20.2 28.6-41.2 43.7-57.9 51.8l0 73.1 64 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-192 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l64 0 0-73.1c-16-7.7-35.9-22-55.3-48.3-18.4-4.8-38.4-12.1-57.9-23.1-54.1-30.3-102.9-87.4-109.9-189.9-1.9-28.1 21-49.7 47.1-49.7l49.6 0c-.3-5.2-.5-10.4-.7-15.8-1-26.5 20.6-48.2 47.1-48.2zM101.5 112l-52.4 0c6.2 84.7 45.1 127.1 85.2 149.6-14.4-37.3-26.3-86-32.8-149.6zM380 256.8c40.5-23.8 77.1-66.1 83.3-144.8L411 112c-6.2 60.9-17.4 108.2-31 144.8z";
+    bh.d = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [512, 512, xh, Vh, kh]
+    }, bh.g = bh.d
+  },
+  12538: (hh, bh) => {
+    var Bh = "user",
+      xh = [128100, 62144, 62470, "user-alt", "user-large"],
+      Vh = "f007",
+      kh = "M224 248a120 120 0 1 0 0-240 120 120 0 1 0 0 240zm-29.7 56C95.8 304 16 383.8 16 482.3 16 498.7 29.3 512 45.7 512l356.6 0c16.4 0 29.7-13.3 29.7-29.7 0-98.5-79.8-178.3-178.3-178.3l-59.4 0z";
+    bh.e = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [448, 512, xh, Vh, kh]
+    }, bh.i = bh.e
+  },
+  12661: (hh, bh) => {
+    Object.defineProperty(bh, "__esModule", {
+      value: !0
+    });
+    var Bh = "wifi",
+      xh = ["wifi-3", "wifi-strong"],
+      Vh = "f1eb",
+      kh = "M288 96c-90.9 0-173.2 36-233.7 94.6-12.7 12.3-33 12-45.2-.7s-12-33 .7-45.2C81.7 74.9 179.9 32 288 32S494.3 74.9 566.3 144.7c12.7 12.3 13 32.6 .7 45.2s-32.6 13-45.2 .7C461.2 132 378.9 96 288 96zM240 432a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zM168 326.2c-11.7 13.3-31.9 14.5-45.2 2.8s-14.5-31.9-2.8-45.2C161 237.4 221.1 208 288 208s127 29.4 168 75.8c11.7 13.3 10.4 33.5-2.8 45.2s-33.5 10.4-45.2-2.8C378.6 292.9 335.8 272 288 272s-90.6 20.9-120 54.2z";
+    bh.definition = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [576, 512, xh, Vh, kh]
+    }, bh.faWifi = bh.definition, bh.prefix = "fas", bh.iconName = Bh, bh.width = 576, bh.height = 512, bh.ligatures = xh, bh.unicode = Vh, bh.svgPathData = kh, bh.aliases = xh
+  },
+  12678: (hh, bh) => {
+    var Bh = "wrench",
+      xh = [128295],
+      Vh = "f0ad",
+      kh = "M509.4 98.6c7.6-7.6 20.3-5.7 24.1 4.3 6.8 17.7 10.5 37 10.5 57.1 0 88.4-71.6 160-160 160-17.5 0-34.4-2.8-50.2-8L146.9 498.9c-28.1 28.1-73.7 28.1-101.8 0s-28.1-73.7 0-101.8L232 210.2c-5.2-15.8-8-32.6-8-50.2 0-88.4 71.6-160 160-160 20.1 0 39.4 3.7 57.1 10.5 10 3.8 11.8 16.5 4.3 24.1l-88.7 88.7c-3 3-4.7 7.1-4.7 11.3l0 41.4c0 8.8 7.2 16 16 16l41.4 0c4.2 0 8.3-1.7 11.3-4.7l88.7-88.7z";
+    bh.e = {
+      prefix: "fas",
+      iconName: Bh,
+      icon: [576, 512, xh, Vh, kh]
+    }, bh.i = bh.e
+  },
+  12697: (hh, bh, Bh) => {
+    var xh = Bh(11265);
+    bh.c = {
+      prefix: xh.prefix,
+      iconName: xh.iconName,
+      icon: [xh.width, xh.height, xh.aliases, xh.unicode, xh.svgPathData]
+    }, bh.g = bh.c, xh.prefix, xh.iconName, xh.width, xh.height, xh.aliases, xh.unicode, xh.svgPathData, xh.aliases
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

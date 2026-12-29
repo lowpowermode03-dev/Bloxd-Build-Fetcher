@@ -1,232 +1,232 @@
-export const id = 53;
-export const ids = [53, 348];
+export const id = 54;
+export const ids = [54, 351];
 export const modules = {
-  44911: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      JS_HEAP_CUT_REPORT_AFTER_MS: () => uZ,
-      defaultPackChunkKib: () => JZ,
-      sendJsHeapCutReport: () => cZ,
-      startJsHeapCutReport: () => oZ
+  44854: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      JS_HEAP_CUT_REPORT_AFTER_MS: () => th,
+      defaultPackChunkKib: () => lh,
+      sendJsHeapCutReport: () => Ch,
+      startJsHeapCutReport: () => mh
     });
-    var aZ = QZ(904),
-      sZ = QZ(1940),
-      GZ = QZ(1951),
-      pZ = QZ(1946),
-      yZ = QZ(1683),
-      rZ = QZ(1756),
-      NZ = QZ(3064),
-      gZ = QZ(6349),
-      IZ = QZ(23),
-      CZ = QZ(42048),
-      KZ = QZ(44809),
-      vZ = QZ(44908);
-    const uZ = 9e4;
-    let qZ, zZ = !1;
-    const hZ = new Map;
+    var xh = Bh(886),
+      Vh = Bh(1952),
+      kh = Bh(1960),
+      Oh = Bh(1958),
+      vh = Bh(1681),
+      Zh = Bh(1748),
+      Rh = Bh(3052),
+      nh = Bh(6408),
+      oh = Bh(23),
+      Wh = Bh(41996),
+      Th = Bh(44756),
+      Hh = Bh(44847);
+    const th = 9e4;
+    let fh, Xh = !1;
+    const Kh = new Map;
 
-    function oZ() {
-      let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-      zZ || (zZ = !0, (0, gZ.k)() && ((0, yZ.d)("resource", (ZZ => {
-        nZ(ZZ.name, ZZ.decodedBodySize)
-      })), IZ.l.subscribe("gameJoined", (() => {
-        clearTimeout(qZ)
-      })), IZ.l.subscribe("gamePlayable", (() => {
-        clearTimeout(qZ), qZ = setTimeout(cZ, uZ)
-      })), null !== ZZ && (qZ = setTimeout(cZ, Math.max(0, uZ - (performance.now() - ZZ))))))
+    function mh() {
+      let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+      Xh || (Xh = !0, (0, nh.g)() && ((0, vh.c)("resource", (hh => {
+        wh(hh.name, hh.decodedBodySize)
+      })), oh.i.subscribe("gameJoined", (() => {
+        clearTimeout(fh)
+      })), oh.i.subscribe("gamePlayable", (() => {
+        clearTimeout(fh), fh = setTimeout(Ch, th)
+      })), null !== hh && (fh = setTimeout(Ch, Math.max(0, th - (performance.now() - hh))))))
     }
 
-    function nZ(ZZ, fZ) {
-      const QZ = ZZ.split("?")[0];
-      var aZ;
-      QZ.endsWith(".js") && void 0 !== fZ && Number.isFinite(fZ) && hZ.set(QZ, Math.max(null !== (aZ = hZ.get(QZ)) && void 0 !== aZ ? aZ : 0, fZ))
+    function wh(hh, bh) {
+      const Bh = hh.split("?")[0];
+      var xh;
+      Bh.endsWith(".js") && void 0 !== bh && Number.isFinite(bh) && Kh.set(Bh, Math.max(null !== (xh = Kh.get(Bh)) && void 0 !== xh ? xh : 0, bh))
     }
 
-    function JZ() {
-      var ZZ;
-      if (null === (0, NZ.t)()) return 0;
-      for (const aZ of performance.getEntriesByType("resource")) nZ(aZ.name, aZ.decodedBodySize);
-      const fZ = (null !== (ZZ = (0, NZ.e)()) && void 0 !== ZZ ? ZZ : []).filter((ZZ => ZZ.endsWith(".js")));
-      let QZ = 0;
-      for (const [aZ, sZ] of hZ) {
-        (fZ.length > 0 ? fZ.some((ZZ => aZ.endsWith(ZZ))) : aZ.includes("defaultTexturePack")) && (QZ += sZ)
+    function lh() {
+      var hh;
+      if (null === (0, Rh.l)()) return 0;
+      for (const xh of performance.getEntriesByType("resource")) wh(xh.name, xh.decodedBodySize);
+      const bh = (null !== (hh = (0, Rh.c)()) && void 0 !== hh ? hh : []).filter((hh => hh.endsWith(".js")));
+      let Bh = 0;
+      for (const [xh, Vh] of Kh) {
+        (bh.length > 0 ? bh.some((hh => xh.endsWith(hh))) : xh.includes("defaultTexturePack")) && (Bh += Vh)
       }
-      return 0 === QZ ? null : Math.round(QZ / 1024)
+      return 0 === Bh ? null : Math.round(Bh / 1024)
     }
 
-    function cZ() {
-      const ZZ = (0, KZ.h)();
-      if (null === ZZ || null === (0, rZ.e)().websocketUrl) return;
-      const fZ = (0, sZ.b)(),
-        QZ = (ZZ, QZ) => {
-          (0, GZ.reportClientAnalyticsEvent)({
+    function Ch() {
+      const hh = (0, Th.f)();
+      if (null === hh || null === (0, Zh.c)().websocketUrl) return;
+      const bh = (0, Vh.c)(),
+        Bh = (hh, Bh) => {
+          (0, kh.reportClientAnalyticsEvent)({
             type: "milestone",
-            milestone: ZZ,
-            durationMs: (0, pZ.d)(QZ, aZ.zb),
-            ...fZ
+            milestone: hh,
+            durationMs: (0, Oh.c)(Bh, xh.Gb),
+            ...bh
           })
         },
-        yZ = JZ();
-      null !== yZ && QZ("default_pack_chunk_kib", yZ), QZ("icon_pack_kib", (0, vZ.iconPackKib)()), QZ("footprint_estimate_mib", Math.round(ZZ / CZ.f))
+        vh = lh();
+      null !== vh && Bh("default_pack_chunk_kib", vh), Bh("icon_pack_kib", (0, Hh.iconPackKib)()), Bh("footprint_estimate_mib", Math.round(hh / Wh.c))
     }
   },
-  39738: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => yZ,
-      g: () => GZ,
-      k: () => pZ
+  39667: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => vh,
+      g: () => kh,
+      k: () => Oh
     });
-    var aZ = QZ(39603);
-    let sZ = null;
+    var xh = Bh(39549);
+    let Vh = null;
 
-    function GZ(ZZ) {
-      sZ = null === ZZ ? null : {
-        ...ZZ
+    function kh(hh) {
+      Vh = null === hh ? null : {
+        ...hh
       }
     }
 
-    function pZ(ZZ) {
-      return null === sZ ? ZZ : {
-        horizontal: Math.min(ZZ.horizontal, sZ.horizontal),
-        vertical: Math.min(ZZ.vertical, sZ.vertical)
+    function Oh(hh) {
+      return null === Vh ? hh : {
+        horizontal: Math.min(hh.horizontal, Vh.horizontal),
+        vertical: Math.min(hh.vertical, Vh.vertical)
       }
     }
 
-    function yZ(ZZ) {
-      const [fZ, QZ] = (0, aZ.d)(ZZ);
-      return null === sZ ? [fZ, QZ] : [Math.max(ZZ[0], Math.min(fZ, sZ.horizontal)), Math.max(ZZ[1], Math.min(QZ, sZ.vertical))]
+    function vh(hh) {
+      const [bh, Bh] = (0, xh.d)(hh);
+      return null === Vh ? [bh, Bh] : [Math.max(hh[0], Math.min(bh, Vh.horizontal)), Math.max(hh[1], Math.min(Bh, Vh.vertical))]
     }
   },
-  42048: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => aZ,
-      f: () => sZ,
-      h: () => GZ
+  41996: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => xh,
+      c: () => Vh,
+      f: () => kh
     });
-    const aZ = 1024,
-      sZ = 1024 * aZ;
+    const xh = 1024,
+      Vh = 1024 * xh;
 
-    function GZ(ZZ) {
-      return (ZZ / sZ).toFixed(1)
+    function kh(hh) {
+      return (hh / Vh).toFixed(1)
     }
   },
-  44703: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => CZ,
-      f: () => yZ,
-      i: () => gZ,
-      l: () => pZ,
-      m: () => rZ,
-      n: () => IZ
+  44639: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Wh,
+      g: () => vh,
+      h: () => nh,
+      i: () => Oh,
+      j: () => Zh,
+      m: () => oh
     });
-    var aZ = QZ(6303);
-    let sZ = null,
-      GZ = null;
+    var xh = Bh(6360);
+    let Vh = null,
+      kh = null;
 
-    function pZ(ZZ, fZ) {
-      return sZ = ZZ, GZ = null, rZ(fZ), () => {
-        sZ === ZZ && (sZ = null, GZ = null)
+    function Oh(hh, bh) {
+      return Vh = hh, kh = null, Zh(bh), () => {
+        Vh === hh && (Vh = null, kh = null)
       }
     }
 
-    function yZ() {
-      return null === GZ ? null : {
-        ...GZ
+    function vh() {
+      return null === kh ? null : {
+        ...kh
       }
     }
 
-    function rZ(ZZ) {
-      var fZ;
-      null !== (fZ = sZ) && void 0 !== fZ && fZ(ZZ) && (GZ = {
-        ...ZZ
+    function Zh(hh) {
+      var bh;
+      null !== (bh = Vh) && void 0 !== bh && bh(hh) && (kh = {
+        ...hh
       })
     }
-    const NZ = 1;
+    const Rh = 1;
 
-    function gZ() {
-      return function(ZZ, fZ) {
-        return null === ZZ ? fZ : null === fZ ? ZZ : Math.min(ZZ, fZ)
-      }("undefined" === typeof location ? null : function(ZZ) {
-        const fZ = new URLSearchParams(ZZ).get("renderDistanceMax");
-        if (null === fZ || !/^\d{1,2}$/.test(fZ)) return null;
-        const QZ = Number(fZ);
-        return QZ >= 1 && QZ <= 64 ? QZ : null
-      }(location.search), (0, aZ.k)() ? NZ : null)
+    function nh() {
+      return function(hh, bh) {
+        return null === hh ? bh : null === bh ? hh : Math.min(hh, bh)
+      }("undefined" === typeof location ? null : function(hh) {
+        const bh = new URLSearchParams(hh).get("renderDistanceMax");
+        if (null === bh || !/^\d{1,2}$/.test(bh)) return null;
+        const Bh = Number(bh);
+        return Bh >= 1 && Bh <= 64 ? Bh : null
+      }(location.search), (0, xh.h)() ? Rh : null)
     }
 
-    function IZ(ZZ, fZ) {
-      return null === fZ ? ZZ : {
-        horizontal: Math.min(ZZ.horizontal, fZ),
-        vertical: ZZ.vertical
+    function oh(hh, bh) {
+      return null === bh ? hh : {
+        horizontal: Math.min(hh.horizontal, bh),
+        vertical: hh.vertical
       }
     }
 
-    function CZ(ZZ, fZ) {
-      return null === fZ ? ZZ : IZ(null !== ZZ && void 0 !== ZZ ? ZZ : {
+    function Wh(hh, bh) {
+      return null === bh ? hh : oh(null !== hh && void 0 !== hh ? hh : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, fZ)
+      }, bh)
     }
   },
-  42499: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => yZ,
-      d: () => GZ,
-      h: () => pZ
+  42437: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => vh,
+      e: () => kh,
+      f: () => Oh
     });
-    var aZ = QZ(42048);
-    const sZ = {
+    var xh = Bh(41996);
+    const Vh = {
       horizontal: 2,
       vertical: 2
     };
 
-    function GZ(ZZ) {
-      return ZZ()
+    function kh(hh) {
+      return hh()
     }
 
-    function pZ(ZZ, fZ) {
-      return null === fZ ? ZZ : {
-        horizontal: Math.min(ZZ.horizontal, fZ.horizontal),
-        vertical: Math.min(ZZ.vertical, fZ.vertical)
+    function Oh(hh, bh) {
+      return null === bh ? hh : {
+        horizontal: Math.min(hh.horizontal, bh.horizontal),
+        vertical: Math.min(hh.vertical, bh.vertical)
       }
     }
-    class yZ {
-      constructor(ZZ, fZ, QZ, aZ) {
-        let GZ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
-        this.on = ZZ, this.signals = fZ, this.clock = QZ, this.onCeiling = aZ, this.log = GZ, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = ZZ => this.pacing() || this.held ? new Promise(((fZ, QZ) => {
+    class vh {
+      constructor(hh, bh, Bh, xh) {
+        let kh = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
+        this.on = hh, this.signals = bh, this.clock = Bh, this.onCeiling = xh, this.log = kh, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = hh => this.pacing() || this.held ? new Promise(((bh, Bh) => {
           this.queue.push((() => {
-            let aZ;
+            let xh;
             try {
-              aZ = ZZ()
-            } catch (sZ) {
-              aZ = Promise.reject(sZ)
+              xh = hh()
+            } catch (Vh) {
+              xh = Promise.reject(Vh)
             }
-            return aZ.then(fZ, QZ)
+            return xh.then(bh, Bh)
           })), this.pump()
-        })) : ZZ(), this.ceiling = ZZ ? {
-          ...sZ
+        })) : hh(), this.ceiling = hh ? {
+          ...Vh
         } : null
       }
       join() {
         if (!this.on) return;
         this.end(), this.joinedAt = this.clock.now(), this.viewed = !1, this.loadsReleased = !1, this.lastStepAt = this.joinedAt, this.rings = 0, this.lastLogAt = this.joinedAt, this.shedsAtJoin = this.signals.sheds(), this.shedLogged = !1, this.signals.resetBaseline();
-        const ZZ = this.reachableTarget();
-        this.setCeiling(null !== ZZ && rZ(sZ, ZZ) ? null : {
-          ...sZ
+        const hh = this.reachableTarget();
+        this.setCeiling(null !== hh && Zh(Vh, hh) ? null : {
+          ...Vh
         }), this.scheduleCheck(), this.log("holding the render distance and pacing loads")
       }
       view() {
         null !== this.joinedAt && (this.viewed = !0)
       }
       leave() {
-        let ZZ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        null !== this.joinedAt && (ZZ ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
+        let hh = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        null !== this.joinedAt && (hh ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
       }
       releaseHeld() {
         this.held && this.drainBacklog()
       }
-      setTarget(ZZ) {
+      setTarget(hh) {
         this.target = {
-          ...ZZ
+          ...hh
         }
       }
       distanceCeiling() {
@@ -245,78 +245,78 @@ export const modules = {
       }
       sessionPace() {
         const {
-          generation: ZZ
+          generation: hh
         } = this;
-        return fZ => ZZ !== this.generation ? new Promise((() => {})) : this.pace(fZ)
+        return bh => hh !== this.generation ? new Promise((() => {})) : this.pace(bh)
       }
       check() {
         if (null === this.joinedAt) return;
-        const ZZ = this.clock.now(),
-          fZ = ZZ - this.joinedAt,
-          QZ = fZ >= 36e4,
-          aZ = QZ ? !this.gcHigh() : this.calm();
-        fZ >= 3e4 && this.signals.markBaseline(), ZZ - this.lastLogAt >= 3e4 && (this.lastLogAt = ZZ, this.logState(fZ)), !this.loadsReleased && fZ >= 18e4 && aZ && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(fZ/1e3)} s after the join`), this.drainBacklog());
+        const hh = this.clock.now(),
+          bh = hh - this.joinedAt,
+          Bh = bh >= 36e4,
+          xh = Bh ? !this.gcHigh() : this.calm();
+        bh >= 3e4 && this.signals.markBaseline(), hh - this.lastLogAt >= 3e4 && (this.lastLogAt = hh, this.logState(bh)), !this.loadsReleased && bh >= 18e4 && xh && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(bh/1e3)} s after the join`), this.drainBacklog());
         const {
-          ceiling: sZ
-        } = this, GZ = this.reachableTarget(), pZ = this.signals.sheds() > this.shedsAtJoin;
-        if (pZ && null !== sZ && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(fZ/1e3)} s after the join`)), null !== sZ && null !== GZ && !pZ && aZ && fZ >= 9e4 && ZZ - this.lastStepAt >= 3e4) {
-          var yZ;
-          const aZ = function(ZZ, fZ) {
-            return ZZ.horizontal < fZ.horizontal ? {
-              horizontal: ZZ.horizontal + 1,
-              vertical: ZZ.vertical
-            } : ZZ.vertical < fZ.vertical ? {
-              horizontal: ZZ.horizontal,
-              vertical: ZZ.vertical + 1
+          ceiling: Vh
+        } = this, kh = this.reachableTarget(), Oh = this.signals.sheds() > this.shedsAtJoin;
+        if (Oh && null !== Vh && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(bh/1e3)} s after the join`)), null !== Vh && null !== kh && !Oh && xh && bh >= 9e4 && hh - this.lastStepAt >= 3e4) {
+          var vh;
+          const xh = function(hh, bh) {
+            return hh.horizontal < bh.horizontal ? {
+              horizontal: hh.horizontal + 1,
+              vertical: hh.vertical
+            } : hh.vertical < bh.vertical ? {
+              horizontal: hh.horizontal,
+              vertical: hh.vertical + 1
             } : null
-          }(sZ, GZ);
-          null === aZ ? (this.lastStepAt = ZZ, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(fZ/1e3)} s after the join`)) : (QZ || (null !== (yZ = this.signals.headroomBytes()) && void 0 !== yZ ? yZ : 1) > 0) && (this.lastStepAt = ZZ, this.rings++, this.setCeiling(rZ(aZ, GZ) ? null : aZ), this.log(`ring ${this.rings} up: render distance [${aZ.horizontal}, ${aZ.vertical}] of [${GZ.horizontal}, ${GZ.vertical}], ${Math.round(fZ/1e3)} s after the join${QZ?" (backstop)":""}`))
+          }(Vh, kh);
+          null === xh ? (this.lastStepAt = hh, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(bh/1e3)} s after the join`)) : (Bh || (null !== (vh = this.signals.headroomBytes()) && void 0 !== vh ? vh : 1) > 0) && (this.lastStepAt = hh, this.rings++, this.setCeiling(Zh(xh, kh) ? null : xh), this.log(`ring ${this.rings} up: render distance [${xh.horizontal}, ${xh.vertical}] of [${kh.horizontal}, ${kh.vertical}], ${Math.round(bh/1e3)} s after the join${Bh?" (backstop)":""}`))
         }
-        var NZ;
-        if (this.loadsReleased && (null === this.ceiling || pZ)) return this.log(`done ${Math.round(fZ/1e3)} s after the join: rings ${this.rings}`), null === (NZ = this.stopCheck) || void 0 === NZ || NZ.call(this), void(this.stopCheck = null);
+        var Rh;
+        if (this.loadsReleased && (null === this.ceiling || Oh)) return this.log(`done ${Math.round(bh/1e3)} s after the join: rings ${this.rings}`), null === (Rh = this.stopCheck) || void 0 === Rh || Rh.call(this), void(this.stopCheck = null);
         this.scheduleCheck()
       }
       scheduleCheck() {
-        var ZZ;
-        null === (ZZ = this.stopCheck) || void 0 === ZZ || ZZ.call(this), this.stopCheck = this.clock.after(1e3, (() => {
+        var hh;
+        null === (hh = this.stopCheck) || void 0 === hh || hh.call(this), this.stopCheck = this.clock.after(1e3, (() => {
           this.stopCheck = null, this.check()
         }))
       }
-      logState(ZZ) {
-        const fZ = this.signals.gc(),
-          QZ = this.signals.headroomBytes(),
-          sZ = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
-        this.log(`${Math.round(ZZ/1e3)} s: rings ${this.rings}, ceiling ${sZ}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===fZ?"-":fZ.full30s}${!0===(null===fZ||void 0===fZ?void 0:fZ.high)?" high":""}, headroom ` + (null === QZ ? "-" : `${Math.round(QZ/aZ.f)} MiB`))
+      logState(hh) {
+        const bh = this.signals.gc(),
+          Bh = this.signals.headroomBytes(),
+          Vh = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
+        this.log(`${Math.round(hh/1e3)} s: rings ${this.rings}, ceiling ${Vh}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===bh?"-":bh.full30s}${!0===(null===bh||void 0===bh?void 0:bh.high)?" high":""}, headroom ` + (null === Bh ? "-" : `${Math.round(Bh/xh.c)} MiB`))
       }
       snapshot() {
-        var ZZ, fZ;
+        var hh, bh;
         return null === this.joinedAt ? {} : {
           rampS: Math.round((this.clock.now() - this.joinedAt) / 1e3),
           rampRings: this.rings,
-          rampCeiling: null !== (ZZ = null === (fZ = this.ceiling) || void 0 === fZ ? void 0 : fZ.horizontal) && void 0 !== ZZ ? ZZ : -1,
+          rampCeiling: null !== (hh = null === (bh = this.ceiling) || void 0 === bh ? void 0 : bh.horizontal) && void 0 !== hh ? hh : -1,
           rampPaced: this.pacing()
         }
       }
       calm() {
-        const ZZ = this.signals.gc();
-        return null === ZZ || ZZ.full30s <= 1 && !ZZ.high
+        const hh = this.signals.gc();
+        return null === hh || hh.full30s <= 1 && !hh.high
       }
       gcHigh() {
-        var ZZ;
-        return !0 === (null === (ZZ = this.signals.gc()) || void 0 === ZZ ? void 0 : ZZ.high)
+        var hh;
+        return !0 === (null === (hh = this.signals.gc()) || void 0 === hh ? void 0 : hh.high)
       }
-      setCeiling(ZZ) {
-        this.ceiling = ZZ, this.onCeiling(null === ZZ ? null : {
-          ...ZZ
+      setCeiling(hh) {
+        this.ceiling = hh, this.onCeiling(null === hh ? null : {
+          ...hh
         })
       }
       end() {
         this.endPacing(), this.drainBacklog()
       }
       endPacing() {
-        var ZZ, fZ, QZ;
-        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (ZZ = this.stopCheck) || void 0 === ZZ || ZZ.call(this), this.stopCheck = null, null !== this.ceiling && (fZ = this.ceiling, QZ = sZ, fZ.horizontal === QZ.horizontal && fZ.vertical === QZ.vertical) || this.setCeiling({
-          ...sZ
+        var hh, bh, Bh;
+        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (hh = this.stopCheck) || void 0 === hh || hh.call(this), this.stopCheck = null, null !== this.ceiling && (bh = this.ceiling, Bh = Vh, bh.horizontal === Bh.horizontal && bh.vertical === Bh.vertical) || this.setCeiling({
+          ...Vh
         })
       }
       drainBacklog() {
@@ -327,190 +327,190 @@ export const modules = {
       }
       pump() {
         if (this.cancelPump(), this.held) return;
-        const ZZ = this.pacing() || this.draining;
-        for (; this.queue.length > 0 && (!ZZ || 0 === this.running);) {
+        const hh = this.pacing() || this.draining;
+        for (; this.queue.length > 0 && (!hh || 0 === this.running);) {
           if (this.pacing() && !this.calm()) {
-            const ZZ = this.clock.now();
-            if (this.pressureSince ??= ZZ, ZZ - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
+            const hh = this.clock.now();
+            if (this.pressureSince ??= hh, hh - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
               this.stopPump = null, this.pump()
             })))
           }
           this.pressureSince = null;
-          const ZZ = this.queue.shift();
-          if (void 0 === ZZ) return;
-          this.start(ZZ)
+          const hh = this.queue.shift();
+          if (void 0 === hh) return;
+          this.start(hh)
         }
         0 === this.queue.length && (this.draining = !1)
       }
       cancelPump() {
-        var ZZ;
-        null === (ZZ = this.stopPump) || void 0 === ZZ || ZZ.call(this), this.stopPump = null
+        var hh;
+        null === (hh = this.stopPump) || void 0 === hh || hh.call(this), this.stopPump = null
       }
-      start(ZZ) {
+      start(hh) {
         this.running++;
         const {
-          generation: fZ
+          generation: bh
         } = this;
-        let QZ = !1,
-          aZ = null;
-        const sZ = () => {
-          var ZZ;
-          QZ || (QZ = !0, null === (ZZ = aZ) || void 0 === ZZ || ZZ(), fZ === this.generation && (this.running--, this.pump()))
+        let Bh = !1,
+          xh = null;
+        const Vh = () => {
+          var hh;
+          Bh || (Bh = !0, null === (hh = xh) || void 0 === hh || hh(), bh === this.generation && (this.running--, this.pump()))
         };
-        aZ = this.clock.after(1e4, sZ), ZZ().finally(sZ)
+        xh = this.clock.after(1e4, Vh), hh().finally(Vh)
       }
     }
 
-    function rZ(ZZ, fZ) {
-      return fZ.horizontal <= ZZ.horizontal && fZ.vertical <= ZZ.vertical
+    function Zh(hh, bh) {
+      return bh.horizontal <= hh.horizontal && bh.vertical <= hh.vertical
     }
   },
-  44809: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => vZ,
-      h: () => CZ,
-      l: () => IZ,
-      n: () => KZ
+  44756: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Hh,
+      f: () => Wh,
+      j: () => oh,
+      l: () => Th
     });
-    var aZ = QZ(6388),
-      sZ = QZ(39738),
-      GZ = QZ(6368),
-      pZ = QZ(44703),
-      yZ = QZ(42499);
-    let rZ = null,
-      NZ = null,
-      gZ = null;
+    var xh = Bh(6463),
+      Vh = Bh(39667),
+      kh = Bh(6437),
+      Oh = Bh(44639),
+      vh = Bh(42437);
+    let Zh = null,
+      Rh = null,
+      nh = null;
 
-    function IZ(ZZ) {
-      rZ = ZZ, NZ = null
+    function oh(hh) {
+      Zh = hh, Rh = null
     }
 
-    function CZ() {
-      var ZZ, fZ;
-      return null !== (ZZ = null === (fZ = rZ) || void 0 === fZ ? void 0 : fZ.footprint()) && void 0 !== ZZ ? ZZ : null
+    function Wh() {
+      var hh, bh;
+      return null !== (hh = null === (bh = Zh) || void 0 === bh ? void 0 : bh.footprint()) && void 0 !== hh ? hh : null
     }
 
-    function KZ() {
-      var ZZ;
-      rZ = null, NZ = null, null === (ZZ = gZ) || void 0 === ZZ || ZZ.sessionStopped()
+    function Th() {
+      var hh;
+      Zh = null, Rh = null, null === (hh = nh) || void 0 === hh || hh.sessionStopped()
     }
 
-    function vZ() {
-      return gZ ??= new yZ.c((0, GZ.k)(), {
+    function Hh() {
+      return nh ??= new vh.d((0, kh.i)(), {
         gc: () => {
-          const ZZ = (0, aZ.b)();
-          return null === ZZ ? null : {
-            full30s: ZZ.fullGcs30s(),
-            high: null !== ZZ.highEpisode()
+          const hh = (0, xh.c)();
+          return null === hh ? null : {
+            full30s: hh.fullGcs30s(),
+            high: null !== hh.highEpisode()
           }
         },
         resetBaseline: () => {
-          NZ = null
+          Rh = null
         },
         markBaseline: () => {
-          NZ ??= CZ()
+          Rh ??= Wh()
         },
         headroomBytes: () => {
-          const ZZ = CZ();
-          return null === ZZ || null === NZ ? null : NZ + (0, GZ.i)() - ZZ
+          const hh = Wh();
+          return null === hh || null === Rh ? null : Rh + (0, kh.g)() - hh
         },
         sheds: () => {
-          var ZZ, fZ;
-          return null !== (ZZ = null === (fZ = rZ) || void 0 === fZ ? void 0 : fZ.sheds()) && void 0 !== ZZ ? ZZ : 0
+          var hh, bh;
+          return null !== (hh = null === (bh = Zh) || void 0 === bh ? void 0 : bh.sheds()) && void 0 !== hh ? hh : 0
         },
-        reachable: sZ.k
+        reachable: Vh.k
       }, {
         now: () => performance.now(),
-        after: (ZZ, fZ) => {
-          const QZ = setTimeout(fZ, ZZ);
+        after: (hh, bh) => {
+          const Bh = setTimeout(bh, hh);
           return () => {
-            clearTimeout(QZ)
+            clearTimeout(Bh)
           }
         }
       }, (() => {
-        const ZZ = (0, pZ.f)();
-        null !== ZZ && (0, pZ.m)(ZZ)
-      }), (ZZ => {
-        console.info(`[bloxd-wasm-client] first-play ramp: ${ZZ}`)
-      })), gZ
+        const hh = (0, Oh.g)();
+        null !== hh && (0, Oh.j)(hh)
+      }), (hh => {
+        console.info(`[bloxd-wasm-client] first-play ramp: ${hh}`)
+      })), nh
     }
   },
-  44908: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      iconPackKib: () => CZ,
-      loadIconPack: () => rZ,
-      packedBlockTexture: () => gZ,
-      packedItemSprite: () => IZ
+  44847: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      iconPackKib: () => Wh,
+      loadIconPack: () => Zh,
+      packedBlockTexture: () => nh,
+      packedItemSprite: () => oh
     });
-    let aZ = null,
-      sZ = null,
-      GZ = null;
-    const pZ = new Map,
-      yZ = new Set;
+    let xh = null,
+      Vh = null,
+      kh = null;
+    const Oh = new Map,
+      vh = new Set;
 
-    function rZ() {
-      const ZZ = "static/media/iconpack.edc28d1e9c454a49.bin";
-      return GZ ??= (async () => {
-        const fZ = await fetch(`${QZ.p}${ZZ}`, {
+    function Zh() {
+      const hh = "static/media/iconpack.edc28d1e9c454a49.bin";
+      return kh ??= (async () => {
+        const bh = await fetch(`${Bh.p}${hh}`, {
           priority: "low"
         });
-        if (!fZ.ok) throw new Error(`HTTP ${fZ.status}`);
-        const GZ = await fZ.blob(),
-          pZ = new DataView(await GZ.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          yZ = JSON.parse(await GZ.slice(4, 4 + pZ).text());
-        let rZ = 4 + pZ;
-        const NZ = ZZ => {
-            const fZ = new Map;
-            for (const [QZ, aZ] of ZZ) fZ.set(QZ, {
-              start: rZ,
-              end: rZ + aZ
-            }), rZ += aZ;
-            return fZ
+        if (!bh.ok) throw new Error(`HTTP ${bh.status}`);
+        const kh = await bh.blob(),
+          Oh = new DataView(await kh.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          vh = JSON.parse(await kh.slice(4, 4 + Oh).text());
+        let Zh = 4 + Oh;
+        const Rh = hh => {
+            const bh = new Map;
+            for (const [Bh, xh] of hh) bh.set(Bh, {
+              start: Zh,
+              end: Zh + xh
+            }), Zh += xh;
+            return bh
           },
-          gZ = NZ(yZ.blocks),
-          IZ = NZ(yZ.items);
-        if (rZ !== GZ.size) throw new Error(`its header lists ${rZ} bytes of its ${GZ.size}`);
-        return aZ = GZ, sZ = {
-          blocks: gZ,
-          items: IZ
+          nh = Rh(vh.blocks),
+          oh = Rh(vh.items);
+        if (Zh !== kh.size) throw new Error(`its header lists ${Zh} bytes of its ${kh.size}`);
+        return xh = kh, Vh = {
+          blocks: nh,
+          items: oh
         }, !0
-      })().catch((ZZ => (GZ = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", ZZ), !1))), GZ
+      })().catch((hh => (kh = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", hh), !1))), kh
     }
 
-    function NZ(ZZ, fZ, QZ) {
-      if (null === QZ) return null;
-      const GZ = `${ZZ}/${fZ}`;
-      if (null === aZ || null === sZ) return yZ.add(GZ), QZ;
-      const rZ = pZ.get(GZ);
-      if (void 0 !== rZ) return rZ;
-      const NZ = sZ[ZZ].get(fZ);
-      if (void 0 === NZ || yZ.has(GZ)) return QZ;
-      const gZ = URL.createObjectURL(aZ.slice(NZ.start, NZ.end, "image/png"));
-      return pZ.set(GZ, gZ), gZ
+    function Rh(hh, bh, Bh) {
+      if (null === Bh) return null;
+      const kh = `${hh}/${bh}`;
+      if (null === xh || null === Vh) return vh.add(kh), Bh;
+      const Zh = Oh.get(kh);
+      if (void 0 !== Zh) return Zh;
+      const Rh = Vh[hh].get(bh);
+      if (void 0 === Rh || vh.has(kh)) return Bh;
+      const nh = URL.createObjectURL(xh.slice(Rh.start, Rh.end, "image/png"));
+      return Oh.set(kh, nh), nh
     }
 
-    function gZ(ZZ, fZ) {
-      return NZ("blocks", ZZ, fZ)
+    function nh(hh, bh) {
+      return Rh("blocks", hh, bh)
     }
 
-    function IZ(ZZ, fZ) {
-      return NZ("items", ZZ, fZ)
+    function oh(hh, bh) {
+      return Rh("items", hh, bh)
     }
 
-    function CZ() {
-      return null === aZ ? 0 : Math.round(aZ.size / 1024)
+    function Wh() {
+      return null === xh ? 0 : Math.round(xh.size / 1024)
     }
   },
-  39603: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => sZ
+  39549: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Vh
     });
-    var aZ = QZ(913);
+    var xh = Bh(889);
 
-    function sZ(ZZ) {
-      return [Math.max(aZ.h.maxChunkHorizAddDistance, ZZ[0]), Math.max(aZ.h.maxChunkVertAddDistance, ZZ[1])]
+    function Vh(hh) {
+      return [Math.max(xh.l.maxChunkHorizAddDistance, hh[0]), Math.max(xh.l.maxChunkVertAddDistance, hh[1])]
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

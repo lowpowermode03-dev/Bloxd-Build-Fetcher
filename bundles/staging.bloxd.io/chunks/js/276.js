@@ -1,795 +1,588 @@
 export const id = 276;
-export const ids = [276];
+export const ids = [275, 276];
 export const modules = {
-  42631: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      isMoreOptionsInFooter: () => TZ,
-      isOnboardingShort: () => RZ,
-      showOnboardingPopup: () => mZ
+  39618: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Zh
     });
-    var aZ = QZ(74),
-      sZ = QZ(1360),
-      GZ = QZ.n(sZ),
-      pZ = QZ(1509),
-      yZ = QZ(1593),
-      rZ = QZ(1782),
-      NZ = QZ(2987),
-      gZ = QZ(1909),
-      IZ = QZ(1599),
-      CZ = QZ(1167),
-      KZ = QZ(7167),
-      vZ = QZ(2017),
-      uZ = QZ(167),
-      qZ = QZ(2010),
-      zZ = QZ(3348),
-      hZ = QZ(1428),
-      oZ = QZ(39508),
-      nZ = QZ(4500),
-      JZ = QZ(3040),
-      cZ = QZ(1422),
-      bZ = QZ(1829),
-      AZ = QZ(1395);
-    const WZ = "OnboardingMorePanel";
+    var xh = Bh(5993),
+      Vh = Bh(1467),
+      kh = Bh(6017),
+      Oh = Bh(1924),
+      vh = Bh(1364);
 
-    function SZ(ZZ) {
+    function Zh(hh) {
       let {
-        open: fZ,
-        onToggle: QZ
-      } = ZZ;
+        text: bh,
+        shareLabel: Bh
+      } = hh;
       const {
-        t: aZ
-      } = (0, pZ.J)();
-      return (0, AZ.jsxs)("button", {
-        type: "button",
-        className: "OnboardingMoreOptions",
-        "aria-expanded": fZ,
-        "aria-controls": fZ ? WZ : void 0,
-        onClick: () => {
-          fZ || (0, KZ.p)("more"), QZ()
-        },
-        children: [aZ("homePage:onboardingMoreOptions"), (0, AZ.jsx)(bZ.d, {
-          name: fZ ? "caret-up" : "caret-down"
-        })]
-      })
-    }
-    const LZ = Object.entries(vZ.e).filter((ZZ => {
-      let [, fZ] = ZZ;
-      return "default" === fZ.cosmeticPack
-    }));
-
-    function eZ(ZZ) {
-      return qZ.e.default.colourGroups[ZZ].colours.map(((ZZ, fZ) => {
-        let {
-          rbg: QZ,
-          order: aZ
-        } = ZZ;
-        return {
-          rbg: QZ,
-          order: aZ,
-          index: fZ
-        }
-      })).sort(((ZZ, fZ) => ZZ.order - fZ.order))
-    }
-    const MZ = eZ("eyes"),
-      XZ = eZ("skin");
-
-    function dZ(ZZ, fZ) {
-      var QZ;
-      if (void 0 === fZ || "default" !== (null === (QZ = (0, zZ.i)(ZZ, fZ)) || void 0 === QZ ? void 0 : QZ.cosmeticPack)) return null;
-      const aZ = (0, zZ.e)(fZ);
-      return aZ && [aZ[0], Number(aZ[1])]
-    }
-
-    function EZ(ZZ, fZ, QZ) {
-      return `${ZZ}_${fZ}_${QZ}`
-    }
-
-    function tZ(ZZ) {
-      let {
-        label: fZ,
-        colours: QZ,
-        picked: aZ,
-        onPick: sZ
-      } = ZZ;
-      const {
-        t: yZ
-      } = (0, pZ.J)();
-      return (0, AZ.jsxs)("div", {
-        className: "OnboardingColours",
-        children: [(0, AZ.jsx)("div", {
-          className: "OnboardingColoursLabel",
-          children: fZ
-        }), (0, AZ.jsx)("div", {
-          className: "OnboardingSwatches",
-          role: "radiogroup",
-          "aria-label": fZ,
-          children: QZ.map(((ZZ, fZ) => {
-            let {
-              rbg: QZ,
-              index: pZ
-            } = ZZ;
-            return (0, AZ.jsx)("button", {
-              type: "button",
-              className: GZ()("OnboardingSwatch", {
-                OnboardingSwatchSelected: pZ === aZ
-              }),
-              style: {
-                backgroundColor: `rgb(${QZ.join(",")})`
-              },
-              role: "radio",
-              "aria-checked": pZ === aZ,
-              "aria-label": yZ("homePage:onboardingColour", {
-                number: fZ + 1
-              }),
-              onClick: () => {
-                sZ(pZ)
+        t: Zh
+      } = (0, Vh.D)(), [Rh, nh] = (0, kh.k)(), oh = void 0 !== Bh && (0, kh.d)();
+      return (0, vh.jsxs)("div", {
+        className: "CopyTextRow",
+        children: [(0, vh.jsx)("div", {
+          className: "CopyTextRowText",
+          children: bh
+        }), (0, vh.jsx)(Oh.c, {
+          className: "CopyTextRowButton",
+          onClick: () => {
+            oh ? (0, kh.g)(bh, {
+              useShareSheet: !0,
+              onOutcome: hh => {
+                "copied" === hh && nh()
               }
-            }, pZ)
-          }))
-        })]
-      })
-    }
-
-    function iZ(ZZ) {
-      let {
-        moreOptions: fZ,
-        onToggleMoreOptions: QZ,
-        moreOptionsBelowPresets: sZ
-      } = ZZ;
-      const {
-        t: yZ
-      } = (0, pZ.J)(), {
-        userContext: rZ,
-        isUserContextUpdating: NZ
-      } = (0, cZ.d)(), [, gZ] = (0, aZ.useReducer)((ZZ => ZZ + 1), 0), IZ = (0, aZ.useRef)({}), CZ = (0, aZ.useRef)(null), vZ = (0, aZ.useRef)({}), qZ = (0, JZ.b)(), zZ = {
-        ...rZ.getPlayerCosmetics(),
-        ...CZ.current
-      }, bZ = (0, aZ.useRef)(null);
-      (0, aZ.useEffect)((() => {
-        var ZZ;
-        fZ && (null === (ZZ = bZ.current) || void 0 === ZZ || ZZ.scrollIntoView({
-          block: "nearest"
-        }))
-      }), [fZ]);
-      const eZ = (ZZ, fZ) => {
-          (0, oZ.e)(ZZ, Object.entries(fZ)), qZ.current ? gZ() : ZZ.publishUpdateIfCurrent()
-        },
-        iZ = function(ZZ) {
-          let {
-            isDefault: fZ = !1
-          } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const QZ = {
-            ...!NZ && rZ.isLoggedIn() ? vZ.current : CZ.current,
-            ...ZZ
-          };
-          if (!NZ) return CZ.current = null, vZ.current = {}, void eZ(rZ, QZ);
-          CZ.current = QZ, fZ || (vZ.current = {
-            ...vZ.current,
-            ...ZZ
-          }), gZ(), hZ.userContextManager.getCurrentUserContext().then((ZZ => {
-            if (CZ.current !== QZ) return;
-            CZ.current = null;
-            const fZ = vZ.current;
-            vZ.current = {};
-            const aZ = ZZ.isLoggedIn() ? fZ : QZ;
-            0 !== Object.keys(aZ).length ? eZ(ZZ, aZ) : qZ.current && gZ()
-          })).catch((ZZ => {
-            console.warn("Couldn't put on the onboarding look held for the account", ZZ), CZ.current === QZ && (CZ.current = null, vZ.current = {}, qZ.current && gZ())
-          }))
-        },
-        HZ = (0, aZ.useRef)(!1);
-      (0, aZ.useEffect)((() => {
-        HZ.current || (HZ.current = !0, !NZ && rZ.isLoggedIn() || iZ((0, uZ.Yb)(LZ)[1].cosmetics, {
-          isDefault: !0
-        }))
-      }), []), (0, aZ.useEffect)((() => () => {
-        rZ.publishUpdateIfCurrent()
-      }), [rZ]);
-      const PZ = dZ("eyes", zZ.eyes),
-        UZ = dZ("skin", zZ.skin);
-      return (0, AZ.jsxs)(AZ.Fragment, {
-        children: [(0, AZ.jsx)("div", {
-          className: "OnboardingPresets",
-          children: LZ.map(((ZZ, fZ) => {
-            let [QZ, {
-              cosmetics: aZ
-            }] = ZZ;
-            const sZ = function(ZZ, fZ) {
-              return Object.entries(fZ).every((fZ => {
-                let [QZ, aZ] = fZ;
-                return "skin" === QZ || ("eyes" === QZ ? (null === (sZ = dZ("eyes", ZZ.eyes)) || void 0 === sZ ? void 0 : sZ[0]) === (null === (GZ = dZ("eyes", aZ)) || void 0 === GZ ? void 0 : GZ[0]) : ZZ[QZ] === aZ);
-                var sZ, GZ
-              }))
-            }(zZ, aZ);
-            return (0, AZ.jsx)("button", {
-              type: "button",
-              className: GZ()("OnboardingPreset", {
-                OnboardingPresetSelected: sZ
-              }),
-              "aria-label": yZ("homePage:onboardingPreset", {
-                number: fZ + 1
-              }),
-              "aria-pressed": sZ,
-              onClick: () => {
-                (0, KZ.p)(`preset.${QZ}`);
-                const {
-                  eyes: ZZ,
-                  skin: fZ
-                } = IZ.current;
-                iZ({
-                  ...aZ,
-                  ...void 0 !== ZZ && {
-                    eyes: EZ("eyes", dZ("eyes", aZ.eyes)[0], ZZ)
-                  },
-                  ...void 0 !== fZ && {
-                    skin: EZ("skin", "0", fZ)
-                  }
-                })
-              },
-              children: (0, AZ.jsx)("div", {
-                className: "OnboardingPresetImage",
-                style: {
-                  backgroundImage: `url(/textures/charSkins/previews/character_${QZ}_preview.png)`
-                }
-              })
-            }, QZ)
-          }))
-        }), sZ && (0, AZ.jsx)(SZ, {
-          open: fZ,
-          onToggle: QZ
-        }), fZ && (0, AZ.jsxs)("div", {
-          ref: bZ,
-          id: WZ,
-          className: "OnboardingMore",
-          children: [(0, AZ.jsx)("div", {
-            className: "OnboardingMorePreview",
-            children: (0, AZ.jsx)(nZ.d, {
-              cosmetics: zZ
-            })
-          }), (0, AZ.jsxs)("div", {
-            className: "OnboardingMoreColours",
-            children: [(0, AZ.jsx)(tZ, {
-              label: yZ("homePage:onboardingEyeColour"),
-              colours: MZ,
-              picked: null === PZ || void 0 === PZ ? void 0 : PZ[1],
-              onPick: ZZ => {
-                var fZ;
-                (0, KZ.p)("eyes"), IZ.current.eyes = ZZ, iZ({
-                  eyes: EZ("eyes", null !== (fZ = null === PZ || void 0 === PZ ? void 0 : PZ[0]) && void 0 !== fZ ? fZ : "0", ZZ)
-                })
-              }
-            }), (0, AZ.jsx)(tZ, {
-              label: yZ("homePage:onboardingSkinColour"),
-              colours: XZ,
-              picked: null === UZ || void 0 === UZ ? void 0 : UZ[1],
-              onPick: ZZ => {
-                (0, KZ.p)("skin"), IZ.current.skin = ZZ, iZ({
-                  skin: EZ("skin", "0", ZZ)
-                })
-              }
-            })]
-          })]
-        })]
-      })
-    }
-    var HZ = QZ(806),
-      PZ = QZ(2966);
-
-    function UZ(ZZ) {
-      let {
-        disabled: fZ,
-        loading: QZ,
-        onPress: aZ,
-        held: sZ
-      } = ZZ;
-      const {
-        t: yZ
-      } = (0, pZ.J)();
-      return (0, AZ.jsxs)("div", {
-        className: GZ()("OnboardingSignIn", {
-          OnboardingSignInHeld: sZ
-        }),
-        "aria-hidden": sZ || void 0,
-        children: [(0, AZ.jsx)(bZ.d, {
-          className: "OnboardingSignInIcon",
-          name: "user"
-        }), (0, AZ.jsx)("div", {
-          className: "OnboardingSignInText",
-          children: yZ("appPrompts:signInTitleOptional")
-        }), (0, AZ.jsx)(gZ.d, {
-          className: "OnboardingSignInButton",
-          disabled: fZ || sZ,
-          loading: QZ,
-          onClick: aZ,
-          children: yZ("appPrompts:signInAction")
-        })]
-      })
-    }
-    var kZ = QZ(1573),
-      VZ = QZ(20),
-      DZ = QZ(39506),
-      YZ = QZ(1923),
-      OZ = QZ(2253);
-
-    function FZ(ZZ) {
-      const {
-        t: fZ
-      } = (0, pZ.J)(), {
-        userContext: QZ,
-        isUserContextUpdating: sZ
-      } = (0, cZ.d)(), GZ = sZ ? null : QZ.getPlayerName(), yZ = (0, aZ.useRef)(null), [rZ, NZ] = (0, aZ.useState)((() => null === GZ ? (0, kZ.i)() : null)), [IZ, CZ] = (0, aZ.useState)(null), [vZ, uZ] = (0, aZ.useState)(!1), [qZ, zZ] = (0, aZ.useState)(!1), hZ = (0, aZ.useRef)("ZC"), oZ = (0, JZ.b)(), nZ = (0, aZ.useRef)(null !== rZ), WZ = (0, aZ.useRef)(!1), SZ = (0, aZ.useRef)(null), LZ = null !== rZ && void 0 !== rZ ? rZ : GZ, eZ = (0, aZ.useRef)(null), MZ = ZZ => {
-        yZ.current && (yZ.current.value = ZZ), NZ(ZZ)
-      }, XZ = (0, aZ.useRef)(!1);
-      (0, aZ.useEffect)((() => {
-        var ZZ, fZ;
-        !qZ && XZ.current && (XZ.current = !1, null === (ZZ = yZ.current) || void 0 === ZZ || ZZ.focus(), null === (fZ = yZ.current) || void 0 === fZ || fZ.select())
-      }), [qZ]);
-      const dZ = (0, aZ.useRef)(null);
-      (0, aZ.useEffect)((() => {
-        var ZZ;
-        null !== IZ && (null === (ZZ = dZ.current) || void 0 === ZZ || ZZ.scrollIntoView({
-          block: "nearest"
-        }))
-      }), [IZ]);
-      const EZ = (ZZ, fZ) => {
-        const QZ = document.activeElement === yZ.current || XZ.current;
-        zZ(!0), CZ(null), ZZ.then((ZZ => {
-          oZ.current && (zZ(!1), XZ.current = QZ, fZ(ZZ))
-        }))
-      };
-      (0, aZ.useEffect)((() => {
-        var ZZ, fZ;
-        VZ.e.get("isTouchScreen") || (null === (ZZ = yZ.current) || void 0 === ZZ || ZZ.focus(), null === (fZ = yZ.current) || void 0 === fZ || fZ.select())
-      }), []);
-      const tZ = () => {
-          (0, KZ.t)(hZ.current), ZZ()
-        },
-        iZ = (ZZ, fZ) => {
-          var QZ, aZ;
-          if (SZ.current === ZZ) return hZ.current = null !== (QZ = null === (aZ = eZ.current) || void 0 === aZ ? void 0 : aZ.outcome) && void 0 !== QZ ? QZ : "ZC", void tZ();
-          SZ.current = ZZ, CZ(fZ)
-        },
-        HZ = ZZ => "refused" === ZZ.outcome ? ZZ.message : fZ((0, DZ.c)(ZZ.failure)),
-        PZ = ZZ => !(ZZ.length >= kZ.m) && (CZ({
-          kind: "error",
-          message: fZ("homePage:changeNameMinLengthError", {
-            length: kZ.m
-          })
-        }), !0),
-        UZ = ZZ => {
-          var aZ, sZ, pZ;
-          ZZ.toLowerCase() !== (null === (aZ = null !== (sZ = null === (pZ = eZ.current) || void 0 === pZ ? void 0 : pZ.name) && void 0 !== sZ ? sZ : GZ) || void 0 === aZ ? void 0 : aZ.toLowerCase()) ? PZ(ZZ) || EZ((0, DZ.b)(QZ, ZZ), (QZ => {
-            "taken" !== QZ.outcome ? "refused" !== QZ.outcome && "failed" !== QZ.outcome ? QZ.name !== ZZ ? (hZ.current = "suffixed", eZ.current = {
-              name: QZ.name,
-              outcome: hZ.current
-            }, MZ(QZ.name), CZ({
-              kind: "suffixed",
-              taken: ZZ,
-              name: QZ.name
-            })) : tZ() : iZ(ZZ, {
-              kind: "error",
-              message: HZ(QZ)
-            }) : iZ(ZZ, {
-              kind: "error",
-              message: fZ("homePage:onboardingNameAllTaken")
-            })
-          })) : tZ()
-        };
-      (0, aZ.useEffect)((() => {
-        if (!qZ || null !== GZ || !WZ.current) return;
-        const ZZ = setTimeout((() => {
-          WZ.current = !1, zZ(!1), iZ(LZ, {
-            kind: "noAccount"
-          })
-        }), 2e4);
-        return () => {
-          clearTimeout(ZZ)
-        }
-      }), [qZ, GZ]), (0, aZ.useEffect)((() => {
-        if (null === GZ) return;
-        const ZZ = nZ.current && "ZC" === hZ.current && QZ.isLoggedIn();
-        nZ.current = !1, SZ.current = null, "noAccount" === (null === IZ || void 0 === IZ ? void 0 : IZ.kind) && CZ(null), ZZ && MZ(GZ), WZ.current && (WZ.current = !1, zZ(!1), UZ(ZZ ? GZ : LZ))
-      }), [GZ]);
-      const FZ = "error" === (null === IZ || void 0 === IZ ? void 0 : IZ.kind) ? IZ.message : "noAccount" === (null === IZ || void 0 === IZ ? void 0 : IZ.kind) ? fZ("homePage:onboardingNameNoAccount") : null;
-      return {
-        field: (0, AZ.jsxs)("div", {
-          className: "OnboardingNameField",
-          ref: dZ,
-          onFocus: ZZ => {
-            ZZ.target === yZ.current && uZ(!0)
-          },
-          children: [(0, AZ.jsx)("div", {
-            className: "OnboardingSubtitle",
-            children: fZ("general:name")
-          }), null === LZ && (0, AZ.jsx)(YZ.d, {}), null !== LZ && (0, AZ.jsxs)("div", {
-            className: "OnboardingNameRow",
-            children: [(0, AZ.jsx)(OZ.e, {
-              className: "OnboardingNameInput",
-              ariaLabel: fZ("general:name"),
-              maxLength: kZ.k,
-              defaultValue: LZ,
-              domRef: yZ,
-              forcedText: qZ ? LZ : null,
-              onEnter: () => {
-                var ZZ;
-                null === (ZZ = yZ.current) || void 0 === ZZ || ZZ.blur()
-              },
-              onValueChange: ZZ => {
-                const QZ = (0, kZ.u)(ZZ);
-                QZ !== ZZ && yZ.current && (yZ.current.value = QZ), CZ(QZ !== ZZ ? {
-                  kind: "error",
-                  message: fZ("homePage:nameCharacters")
-                } : null), QZ !== LZ && (hZ.current = "changed"), NZ(QZ)
-              }
-            }), (0, AZ.jsx)(gZ.d, {
-              className: "OnboardingRandomName",
-              ariaLabel: fZ("homePage:onboardingRandomName"),
-              disabled: qZ,
-              onClick: () => {
-                (() => {
-                  if (CZ(null), null === GZ || QZ.isLoggedIn()) return MZ((0, kZ.i)()), void(hZ.current = "rolled");
-                  EZ((0, DZ.f)(QZ), (ZZ => {
-                    var fZ, aZ;
-                    if ("refused" === ZZ.outcome || "failed" === ZZ.outcome) return MZ(QZ.getPlayerName()), hZ.current = null !== (fZ = null === (aZ = eZ.current) || void 0 === aZ ? void 0 : aZ.outcome) && void 0 !== fZ ? fZ : "ZC", void CZ({
-                      kind: "error",
-                      message: HZ(ZZ)
-                    });
-                    hZ.current = "rolled", eZ.current = {
-                      name: ZZ.name,
-                      outcome: "rolled"
-                    }, MZ(ZZ.name)
-                  }))
-                })()
-              },
-              children: (0, AZ.jsx)(bZ.d, {
-                name: "dice"
-              })
-            })]
-          }), "suffixed" === (null === IZ || void 0 === IZ ? void 0 : IZ.kind) && (0, AZ.jsx)("div", {
-            className: "OnboardingNameNote",
-            children: fZ("homePage:onboardingNameSuffixed", {
-              taken: IZ.taken,
-              name: IZ.name
-            })
-          }), null !== FZ && (0, AZ.jsx)("div", {
-            className: "OnboardingNameNote OnboardingNameError",
-            children: FZ
-          })]
-        }),
-        submit: () => {
-          if (!qZ && null !== LZ) {
-            if (null === GZ) {
-              if (PZ(LZ)) return;
-              return XZ.current = document.activeElement === yZ.current, WZ.current = !0, zZ(!0), void CZ(null)
-            }
-            UZ(LZ)
-          }
-        },
-        busy: qZ,
-        ready: null !== LZ,
-        hadFocus: vZ
-      }
-    }
-
-    function TZ(ZZ) {
-      return ZZ < 500
-    }
-
-    function RZ(ZZ) {
-      return ZZ < 320
-    }
-
-    function mZ() {
-      const ZZ = {
-          finished: !1,
-          signIn: !1
-        },
-        fZ = {
-          press: null
-        };
-      return rZ.NotificationProvider.showCustomPopup({
-        body: QZ => (0, AZ.jsx)(lZ, {
-          onFinish: fZ => {
-            ZZ.finished || ((0, KZ.l)(), fZ && (0, KZ.A)(), ZZ.finished = !0, ZZ.signIn = fZ, QZ())
-          },
-          doneRef: fZ
-        }),
-        middleScreenPopupClassName: "OnboardingPopup",
-        disableExitButton: !0,
-        ignoreBackgroundPress: !0,
-        aboveTouchKeyboard: !0,
-        dismiss: () => {
-          var ZZ;
-          null === (ZZ = fZ.press) || void 0 === ZZ || ZZ.call(fZ)
-        },
-        onClose: () => {
-          ZZ.finished || (0, KZ.i)(), ZZ.signIn && (0, NZ.e)()
-        }
-      })
-    }
-
-    function lZ(ZZ) {
-      let {
-        onFinish: fZ,
-        doneRef: QZ
-      } = ZZ;
-      const {
-        t: sZ
-      } = (0, pZ.J)(), [rZ, NZ] = (0, aZ.useState)(!1), vZ = (0, aZ.useRef)(!1), uZ = FZ((() => {
-        fZ(vZ.current)
-      })), qZ = ZZ => {
-        vZ.current = ZZ, NZ(ZZ), uZ.submit()
-      };
-      (0, aZ.useEffect)((() => {
-        !uZ.busy && rZ && NZ(!1)
-      }), [uZ.busy, rZ]);
-      const zZ = uZ.busy ? rZ ? "signIn" : "done" : null,
-        hZ = ZZ => ({
-          loading: zZ === ZZ,
-          disabled: !uZ.ready || null !== zZ && zZ !== ZZ
-        }),
-        oZ = uZ.ready && !uZ.busy ? () => {
-          qZ(!1)
-        } : null,
-        nZ = function() {
-          const ZZ = "one_screen_signin" === HZ.c.onboarding_popup_v1,
-            [fZ, QZ] = (0, aZ.useState)(null),
-            sZ = (0, JZ.b)();
-          (0, aZ.useEffect)((() => {
-            ZZ && (0, PZ.e)().then((ZZ => {
-              sZ.current && QZ(ZZ)
+            }) : (0, xh.j)(bh).then(nh, (hh => {
+              console.error("Failed to copy text:", hh)
             }))
-          }), [ZZ, sZ]);
-          const {
-            userContext: GZ,
-            isUserContextUpdating: pZ
-          } = (0, cZ.d)(), [yZ, rZ] = (0, aZ.useState)(!pZ);
-          (0, aZ.useEffect)((() => {
-            pZ || rZ(!0)
-          }), [pZ]);
-          const NZ = yZ && GZ.isLoggedIn(),
-            gZ = ZZ && !0 === fZ && yZ && !NZ,
-            IZ = ZZ && !1 !== fZ && !NZ && (null === fZ || !yZ),
-            CZ = (0, aZ.useRef)(!1);
-          return (0, aZ.useEffect)((() => {
-            gZ && !CZ.current && (CZ.current = !0, (0, KZ.w)())
-          }), [gZ]), gZ ? "shown" : IZ ? "held" : null
-        }();
-      (0, aZ.useEffect)((() => (QZ.press = oZ, () => {
-        QZ.press = null
-      })));
-      const [bZ, WZ] = (0, aZ.useState)(!1), LZ = function(ZZ) {
-        const [fZ, QZ] = (0, aZ.useState)(!1);
-        return (0, aZ.useLayoutEffect)((() => {
-          if (ZZ) return (0, yZ.d)((ZZ => {
-            let {
-              height: fZ
-            } = ZZ;
-            QZ(RZ(fZ))
-          }))
-        }), [ZZ]), ZZ && fZ
-      }(uZ.hadFocus), eZ = (0, aZ.useRef)(null);
-      (0, aZ.useLayoutEffect)((() => {
-        LZ && eZ.current && (eZ.current.scrollTop = 0)
-      }), [LZ]);
-      const MZ = (0, CZ.o)(((ZZ, fZ) => TZ(fZ))) || LZ,
-        XZ = () => {
-          WZ(!bZ)
-        };
-      return (0, aZ.useEffect)((() => {
-        (0, KZ.u)()
-      }), []), (0, AZ.jsxs)("div", {
-        className: GZ()("Onboarding", {
-          OnboardingShort: LZ
-        }),
-        children: [(0, AZ.jsx)(IZ.d, {
-          children: sZ("homePage:onboardingTitle")
-        }), (0, AZ.jsxs)("div", {
-          className: "OnboardingBody",
-          ref: eZ,
-          children: [uZ.field, null !== nZ && (0, AZ.jsx)(UZ, {
-            ...hZ("signIn"),
-            onPress: () => {
-              qZ(!0)
-            },
-            held: "held" === nZ
-          }), (0, AZ.jsx)(iZ, {
-            moreOptions: bZ,
-            onToggleMoreOptions: XZ,
-            moreOptionsBelowPresets: !MZ
-          })]
-        }), (0, AZ.jsxs)("div", {
-          className: "OnboardingFooter",
-          children: [MZ && (0, AZ.jsx)(SZ, {
-            open: bZ,
-            onToggle: XZ
-          }), (0, AZ.jsx)(gZ.k, {
-            className: "OnboardingPrimaryButton",
-            padDefaultFocus: !0,
-            ...hZ("done"),
+          },
+          disabled: Rh,
+          children: Rh ? Zh("general:copied") : oh ? Bh : Zh("general:copy")
+        })]
+      })
+    }
+  },
+  40001: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      DevPhoneTestOverlay: () => fh
+    });
+    var xh = Bh(52),
+      Vh = Bh(39435),
+      kh = Bh(850),
+      Oh = Bh(712),
+      vh = Bh(39618),
+      Zh = Bh(6593),
+      Rh = Bh(1578),
+      nh = Bh(6636),
+      oh = Bh(6638),
+      Wh = Bh(1364);
+    const Th = "DevPhoneTest";
+
+    function Hh() {
+      const [hh, bh] = (0, xh.useState)((() => {
+        if ((0, oh.m)(window.location.hostname, (0, nh.r)())) return window.location.href;
+        const hh = (0, nh.y)();
+        return null !== hh ? (0, oh.v)(window.location.href, hh) : void 0
+      }));
+      return (0, xh.useEffect)((() => {
+        if (void 0 !== hh) return;
+        let Bh = !0;
+        return async function() {
+          if ((0, kh.q)(Oh.b.localDomain)) return Oh.b.localDomain;
+          try {
+            const hh = await fetch(kh.d, {
+                cache: "no-store"
+              }),
+              {
+                addresses: bh
+              } = await hh.json();
+            return Array.isArray(bh) && "string" === typeof bh[0] ? bh[0] : null
+          } catch (hh) {
+            return console.warn("The dev server gave no LAN address for the phone link", hh), null
+          }
+        }().then((hh => {
+          Bh && bh((0, oh.o)(window.location.href, hh, (0, nh.r)()))
+        })), () => {
+          Bh = !1
+        }
+      }), [hh]), hh
+    }
+
+    function th(hh) {
+      let {
+        text: bh
+      } = hh;
+      const {
+        data: Bh,
+        size: kh
+      } = (0, xh.useMemo)((() => (0, Vh.encode)(bh, {
+        ecc: "M",
+        border: 4
+      })), [bh]), Oh = Bh.flatMap(((hh, bh) => hh.map(((hh, Bh) => hh ? `M${Bh} ${bh}h1v1h-1z` : "")))).join("");
+      return (0, Wh.jsxs)("svg", {
+        className: "DevPhoneTestQr",
+        viewBox: `0 0 ${kh} ${kh}`,
+        shapeRendering: "crispEdges",
+        role: "img",
+        "aria-label": bh,
+        children: [(0, Wh.jsx)("rect", {
+          width: kh,
+          height: kh,
+          fill: "white"
+        }), (0, Wh.jsx)("path", {
+          d: Oh,
+          fill: "black"
+        })]
+      })
+    }
+
+    function fh(hh) {
+      let {
+        onDismiss: bh
+      } = hh;
+      const Bh = Hh(),
+        Vh = (0, xh.useRef)({
+          run: 0,
+          at: -1 / 0
+        });
+      (0, Zh.d)("skipped"), (0, xh.useEffect)((() => ((0, Rh.C)(Th, {
+        overridesPause: !0
+      }), () => {
+        (0, Rh.y)(Th)
+      })), []);
+      return (0, Wh.jsxs)("div", {
+        className: "DevPhoneTestOverlay",
+        children: [(0, Wh.jsxs)("h1", {
+          className: "DevPhoneTestTitle",
+          children: ["Test on your", " ", (0, Wh.jsx)("span", {
+            "data-click-sound": "off",
             onClick: () => {
-              qZ(!1)
+              const hh = performance.now();
+              Vh.current = {
+                run: (0, oh.k)(Vh.current.run, Vh.current.at, hh),
+                at: hh
+              }, Vh.current.run >= oh.c && ((0, nh.e)(), bh())
             },
-            children: sZ("homePage:onboardingDone")
+            children: "p"
+          }), "hone"]
+        }), null === Bh && (0, Wh.jsx)("p", {
+          className: "DevPhoneTestBody",
+          children: "Set localDomain in packages/shared/src/localConfigValues.ts to this computer's network address (e.g. 192.168.1.100), or for a build reached through a tunnel, open the link npm run dev:phone-forward prints."
+        }), null !== Bh && void 0 !== Bh && (0, Wh.jsxs)(Wh.Fragment, {
+          children: [(0, Wh.jsx)("p", {
+            className: "DevPhoneTestBody",
+            children: "Scan to open this page."
+          }), (0, Wh.jsx)(th, {
+            text: Bh
+          }), (0, Wh.jsx)(vh.e, {
+            text: Bh,
+            shareLabel: "Send to phone"
           })]
         })]
       })
     }
   },
-  39508: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => yZ,
-      i: () => pZ
+  39435: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      encode: () => gh
     });
-    var aZ = QZ(2637),
-      sZ = QZ(1957);
-    const GZ = new class {
-      constructor() {
-        this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = [], this.sends = 0, this.latestSend = new Map, this.unsaved = new Map
-      }
-      save(ZZ, fZ) {
-        ZZ !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = ZZ;
-        for (const [aZ, sZ] of fZ) this.pending.set(aZ, sZ);
-        if (null !== this.timer) return;
-        const QZ = this.lastSentAt + 1100 - Date.now();
-        QZ <= 0 ? this.send(ZZ) : (this.timer = setTimeout((() => {
-          this.sendHeld()
-        }), QZ), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
-          "hidden" === document.visibilityState && this.sendHeld()
-        }))))
-      }
-      sendHeld() {
-        null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
-      }
-      send(ZZ) {
-        const fZ = Array.from(this.pending, (ZZ => {
-          let [fZ, QZ] = ZZ;
-          return {
-            JZ: fZ,
-            cZ: QZ
+    var xh = (hh => (hh[hh.Border = -1] = "Border", hh[hh.Data = 0] = "Data", hh[hh.Function = 1] = "Function", hh[hh.Position = 2] = "Position", hh[hh.Timing = 3] = "Timing", hh[hh.Alignment = 4] = "Alignment", hh))(xh || {});
+    const Vh = [1, 0],
+      kh = [2, 3],
+      Oh = [3, 2],
+      vh = {
+        L: [0, 1],
+        M: Vh,
+        Q: kh,
+        H: Oh
+      },
+      Zh = /^\d*$/,
+      Rh = /^[A-Z0-9 $%*+./:-]*$/,
+      nh = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
+      oh = 1,
+      Wh = 40,
+      Th = [
+        [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
+        [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
+        [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
+        [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
+      ],
+      Hh = [
+        [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
+        [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
+        [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
+        [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
+      ];
+    class th {
+      constructor(hh, bh, Bh, xh) {
+        if (this.version = hh, this.ecc = bh, hh < oh || hh > Wh) throw new RangeError("Version value out of range");
+        if (xh < -1 || xh > 7) throw new RangeError("Mask value out of range");
+        this.size = 4 * hh + 17;
+        const Vh = Array.from({
+          length: this.size
+        }).fill(!1);
+        for (let Oh = 0; Oh < this.size; Oh++) this.modules.push(Vh.slice()), this.types.push(Vh.map((() => 0)));
+        this.drawFunctionPatterns();
+        const kh = this.addEccAndInterleave(Bh);
+        if (this.drawCodewords(kh), -1 === xh) {
+          let hh = 1e9;
+          for (let bh = 0; bh < 8; bh++) {
+            this.applyMask(bh), this.drawFormatBits(bh);
+            const Bh = this.getPenaltyScore();
+            Bh < hh && (xh = bh, hh = Bh), this.applyMask(bh)
           }
-        }));
-        this.pending.clear(), this.lastSentAt = Date.now();
-        const QZ = ++this.sends;
-        for (const {
-            JZ: sZ
-          }
-          of fZ) this.latestSend.set(sZ, QZ);
-        const aZ = ZZ => {
-            for (const {
-                JZ: aZ
-              }
-              of fZ) this.latestSend.get(aZ) === QZ && (ZZ ? this.unsaved.delete(aZ) : this.unsaved.set(aZ, QZ))
-          },
-          GZ = this.heldWaiters;
-        this.heldWaiters = [];
-        const pZ = sZ.c.updateCosmetics(ZZ, fZ).then((() => (aZ(!0), !0)), (ZZ => (console.error("Failed to update cosmetics", ZZ), aZ(!1), !1))),
-          yZ = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([yZ, pZ]).then((ZZ => {
-          let [fZ, QZ] = ZZ;
-          return this.sendsInFlight--, fZ && QZ
-        })), this.inFlight.then((ZZ => {
-          for (const fZ of GZ) fZ(ZZ)
-        }))
+        }
+        this.mask = xh, this.applyMask(xh), this.drawFormatBits(xh)
       }
-      get sendCount() {
-        return this.sends
+      size;
+      mask;
+      modules = [];
+      types = [];
+      getModule(hh, bh) {
+        return hh >= 0 && hh < this.size && bh >= 0 && bh < this.size && this.modules[bh][hh]
       }
-      failedSince(ZZ) {
-        return [...this.unsaved.values()].some((fZ => fZ > ZZ))
+      drawFunctionPatterns() {
+        for (let Bh = 0; Bh < this.size; Bh++) this.setFunctionModule(6, Bh, Bh % 2 === 0, xh.Timing), this.setFunctionModule(Bh, 6, Bh % 2 === 0, xh.Timing);
+        this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
+        const hh = this.getAlignmentPatternPositions(),
+          bh = hh.length;
+        for (let Bh = 0; Bh < bh; Bh++)
+          for (let xh = 0; xh < bh; xh++) 0 === Bh && 0 === xh || 0 === Bh && xh === bh - 1 || Bh === bh - 1 && 0 === xh || this.drawAlignmentPattern(hh[Bh], hh[xh]);
+        this.drawFormatBits(0), this.drawVersion()
       }
-      whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((ZZ => {
-          this.heldWaiters.push(ZZ)
-        }))
+      drawFormatBits(hh) {
+        const bh = this.ecc[1] << 3 | hh;
+        let Bh = bh;
+        for (let Vh = 0; Vh < 10; Vh++) Bh = Bh << 1 ^ 1335 * (Bh >>> 9);
+        const xh = 21522 ^ (bh << 10 | Bh);
+        for (let Vh = 0; Vh <= 5; Vh++) this.setFunctionModule(8, Vh, Xh(xh, Vh));
+        this.setFunctionModule(8, 7, Xh(xh, 6)), this.setFunctionModule(8, 8, Xh(xh, 7)), this.setFunctionModule(7, 8, Xh(xh, 8));
+        for (let Vh = 9; Vh < 15; Vh++) this.setFunctionModule(14 - Vh, 8, Xh(xh, Vh));
+        for (let Vh = 0; Vh < 8; Vh++) this.setFunctionModule(this.size - 1 - Vh, 8, Xh(xh, Vh));
+        for (let Vh = 8; Vh < 15; Vh++) this.setFunctionModule(8, this.size - 15 + Vh, Xh(xh, Vh));
+        this.setFunctionModule(8, this.size - 8, !0)
       }
-    };
-
-    function pZ() {
-      const ZZ = GZ.sendCount;
-      return {
-        whenSaved: async () => {
-          const fZ = await GZ.whenSaved();
-          return GZ.failedSince(ZZ) ? "failed" : fZ ? "saved" : "unsaved"
+      drawVersion() {
+        if (this.version < 7) return;
+        let hh = this.version;
+        for (let Bh = 0; Bh < 12; Bh++) hh = hh << 1 ^ 7973 * (hh >>> 11);
+        const bh = this.version << 12 | hh;
+        for (let Bh = 0; Bh < 18; Bh++) {
+          const hh = Xh(bh, Bh),
+            xh = this.size - 11 + Bh % 3,
+            Vh = Math.floor(Bh / 3);
+          this.setFunctionModule(xh, Vh, hh), this.setFunctionModule(Vh, xh, hh)
         }
       }
-    }
-
-    function yZ(ZZ, fZ) {
-      for (const [QZ, aZ] of fZ) ZZ.setPlayerCosmetics(QZ, aZ);
-      if (null === aZ.gameBridge.latest("connectedGame").websocketUrl) GZ.save(ZZ, fZ);
-      else
-        for (const [QZ, sZ] of fZ) aZ.gameBridge.send("updateMyCosmetic", {
-          JZ: QZ,
-          cZ: sZ
-        })
-    }
-  },
-  39506: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => hZ,
-      c: () => NZ,
-      e: () => uZ,
-      f: () => vZ
-    });
-    var aZ = QZ(459),
-      sZ = QZ(1573),
-      GZ = QZ(1514),
-      pZ = QZ(1428),
-      yZ = QZ(2325);
-    const rZ = {
-      offline: "homePage:onboardingNameNoAccount",
-      outdated: "general:updatedReloading",
-      busy: "homePage:changeNameTooFast",
-      server: "homePage:changeNameFailed"
-    };
-
-    function NZ(ZZ) {
-      return rZ[ZZ]
-    }
-
-    function gZ(ZZ) {
-      return (0, yZ.d)(ZZ) ? "outdated" : ZZ instanceof aZ.e ? 429 === ZZ.httpCode ? "busy" : "server" : "offline"
-    }
-
-    function IZ(ZZ, fZ, QZ) {
-      return (0, pZ.postJsonWithMetricsCookiesAndJsonResponse)(`${GZ.clientSideServerUrls.indexUrl}${fZ}`, QZ, {
-        retries: 3
-      }, ZZ.getMetricsCookies()).catch((ZZ => (console.error("Bad response from the server when trying to change name:", fZ, ZZ), {
-        outcome: "failed",
-        failure: gZ(ZZ)
-      })))
-    }
-
-    function CZ(ZZ) {
-      return "outcome" in ZZ && "failed" === ZZ.outcome
-    }
-
-    function KZ(ZZ) {
-      return console.error("Error when trying to get with new name from DB", ZZ), {
-        outcome: "refused",
-        message: ZZ
+      drawFinderPattern(hh, bh) {
+        for (let Bh = -4; Bh <= 4; Bh++)
+          for (let Vh = -4; Vh <= 4; Vh++) {
+            const kh = Math.max(Math.abs(Vh), Math.abs(Bh)),
+              Oh = hh + Vh,
+              vh = bh + Bh;
+            Oh >= 0 && Oh < this.size && vh >= 0 && vh < this.size && this.setFunctionModule(Oh, vh, 2 !== kh && 4 !== kh, xh.Position)
+          }
+      }
+      drawAlignmentPattern(hh, bh) {
+        for (let Bh = -2; Bh <= 2; Bh++)
+          for (let Vh = -2; Vh <= 2; Vh++) this.setFunctionModule(hh + Vh, bh + Bh, 1 !== Math.max(Math.abs(Vh), Math.abs(Bh)), xh.Alignment)
+      }
+      setFunctionModule(hh, bh, Bh) {
+        let Vh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : xh.Function;
+        this.modules[bh][hh] = Bh, this.types[bh][hh] = Vh
+      }
+      addEccAndInterleave(hh) {
+        const bh = this.version,
+          Bh = this.ecc;
+        if (hh.length !== Sh(bh, Bh)) throw new RangeError("Invalid argument");
+        const xh = Hh[Bh[0]][bh],
+          Vh = Th[Bh[0]][bh],
+          kh = Math.floor(Jh(bh) / 8),
+          Oh = xh - kh % xh,
+          vh = Math.floor(kh / xh),
+          Zh = [],
+          Rh = function(hh) {
+            if (hh < 1 || hh > 255) throw new RangeError("Degree out of range");
+            const bh = [];
+            for (let xh = 0; xh < hh - 1; xh++) bh.push(0);
+            bh.push(1);
+            let Bh = 1;
+            for (let xh = 0; xh < hh; xh++) {
+              for (let hh = 0; hh < bh.length; hh++) bh[hh] = Nh(bh[hh], Bh), hh + 1 < bh.length && (bh[hh] ^= bh[hh + 1]);
+              Bh = Nh(Bh, 2)
+            }
+            return bh
+          }(Vh);
+        for (let oh = 0, Wh = 0; oh < xh; oh++) {
+          const bh = hh.slice(Wh, Wh + vh - Vh + (oh < Oh ? 0 : 1));
+          Wh += bh.length;
+          const Bh = ah(bh, Rh);
+          oh < Oh && bh.push(0), Zh.push(bh.concat(Bh))
+        }
+        const nh = [];
+        for (let oh = 0; oh < Zh[0].length; oh++) Zh.forEach(((hh, bh) => {
+          (oh !== vh - Vh || bh >= Oh) && nh.push(hh[oh])
+        }));
+        return nh
+      }
+      drawCodewords(hh) {
+        if (hh.length !== Math.floor(Jh(this.version) / 8)) throw new RangeError("Invalid argument");
+        let bh = 0;
+        for (let Bh = this.size - 1; Bh >= 1; Bh -= 2) {
+          6 === Bh && (Bh = 5);
+          for (let xh = 0; xh < this.size; xh++)
+            for (let Vh = 0; Vh < 2; Vh++) {
+              const kh = Bh - Vh,
+                Oh = 0 === (Bh + 1 & 2) ? this.size - 1 - xh : xh;
+              !this.types[Oh][kh] && bh < 8 * hh.length && (this.modules[Oh][kh] = Xh(hh[bh >>> 3], 7 - (7 & bh)), bh++)
+            }
+        }
+      }
+      applyMask(hh) {
+        if (hh < 0 || hh > 7) throw new RangeError("Mask value out of range");
+        for (let bh = 0; bh < this.size; bh++)
+          for (let Bh = 0; Bh < this.size; Bh++) {
+            let xh;
+            switch (hh) {
+              case 0:
+                xh = (Bh + bh) % 2 === 0;
+                break;
+              case 1:
+                xh = bh % 2 === 0;
+                break;
+              case 2:
+                xh = Bh % 3 === 0;
+                break;
+              case 3:
+                xh = (Bh + bh) % 3 === 0;
+                break;
+              case 4:
+                xh = (Math.floor(Bh / 3) + Math.floor(bh / 2)) % 2 === 0;
+                break;
+              case 5:
+                xh = Bh * bh % 2 + Bh * bh % 3 === 0;
+                break;
+              case 6:
+                xh = (Bh * bh % 2 + Bh * bh % 3) % 2 === 0;
+                break;
+              case 7:
+                xh = ((Bh + bh) % 2 + Bh * bh % 3) % 2 === 0;
+                break;
+              default:
+                throw new Error("Unreachable")
+            }!this.types[bh][Bh] && xh && (this.modules[bh][Bh] = !this.modules[bh][Bh])
+          }
+      }
+      getPenaltyScore() {
+        let hh = 0;
+        for (let xh = 0; xh < this.size; xh++) {
+          let bh = !1,
+            Bh = 0;
+          const Vh = [0, 0, 0, 0, 0, 0, 0];
+          for (let kh = 0; kh < this.size; kh++) this.modules[xh][kh] === bh ? (Bh++, 5 === Bh ? hh += 3 : Bh > 5 && hh++) : (this.finderPenaltyAddHistory(Bh, Vh), bh || (hh += 40 * this.finderPenaltyCountPatterns(Vh)), bh = this.modules[xh][kh], Bh = 1);
+          hh += 40 * this.finderPenaltyTerminateAndCount(bh, Bh, Vh)
+        }
+        for (let xh = 0; xh < this.size; xh++) {
+          let bh = !1,
+            Bh = 0;
+          const Vh = [0, 0, 0, 0, 0, 0, 0];
+          for (let kh = 0; kh < this.size; kh++) this.modules[kh][xh] === bh ? (Bh++, 5 === Bh ? hh += 3 : Bh > 5 && hh++) : (this.finderPenaltyAddHistory(Bh, Vh), bh || (hh += 40 * this.finderPenaltyCountPatterns(Vh)), bh = this.modules[kh][xh], Bh = 1);
+          hh += 40 * this.finderPenaltyTerminateAndCount(bh, Bh, Vh)
+        }
+        for (let xh = 0; xh < this.size - 1; xh++)
+          for (let bh = 0; bh < this.size - 1; bh++) {
+            const Bh = this.modules[xh][bh];
+            Bh === this.modules[xh][bh + 1] && Bh === this.modules[xh + 1][bh] && Bh === this.modules[xh + 1][bh + 1] && (hh += 3)
+          }
+        let bh = 0;
+        for (const xh of this.modules) bh = xh.reduce(((hh, bh) => hh + (bh ? 1 : 0)), bh);
+        const Bh = this.size * this.size;
+        return hh += 10 * (Math.ceil(Math.abs(20 * bh - 10 * Bh) / Bh) - 1), hh
+      }
+      getAlignmentPatternPositions() {
+        if (1 === this.version) return [];
+        {
+          const hh = Math.floor(this.version / 7) + 2,
+            bh = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * hh - 2)),
+            Bh = [6];
+          for (let xh = this.size - 7; Bh.length < hh; xh -= bh) Bh.splice(1, 0, xh);
+          return Bh
+        }
+      }
+      finderPenaltyCountPatterns(hh) {
+        const bh = hh[1],
+          Bh = bh > 0 && hh[2] === bh && hh[3] === 3 * bh && hh[4] === bh && hh[5] === bh;
+        return (Bh && hh[0] >= 4 * bh && hh[6] >= bh ? 1 : 0) + (Bh && hh[6] >= 4 * bh && hh[0] >= bh ? 1 : 0)
+      }
+      finderPenaltyTerminateAndCount(hh, bh, Bh) {
+        return hh && (this.finderPenaltyAddHistory(bh, Bh), bh = 0), bh += this.size, this.finderPenaltyAddHistory(bh, Bh), this.finderPenaltyCountPatterns(Bh)
+      }
+      finderPenaltyAddHistory(hh, bh) {
+        0 === bh[0] && (hh += this.size), bh.pop(), bh.unshift(hh)
       }
     }
-    async function vZ(ZZ) {
-      const fZ = await IZ(ZZ, "/index/name/random", {});
-      return CZ(fZ) ? fZ : "err" in fZ ? KZ(fZ.err) : (ZZ.setPlayerName(fZ.name), {
-        outcome: "changed",
-        name: fZ.name
-      })
-    }
-    async function uZ(ZZ, fZ) {
-      const QZ = await IZ(ZZ, "/index/name/update", {
-        name: fZ
-      });
-      return CZ(QZ) ? QZ : "err" in QZ ? KZ(QZ.err) : QZ.nameExists ? {
-        outcome: "taken"
-      } : (ZZ.setPlayerName(fZ), {
-        outcome: "changed",
-        name: fZ
-      })
+
+    function fh(hh, bh, Bh) {
+      if (bh < 0 || bh > 31 || hh >>> bh !== 0) throw new RangeError("Value out of range");
+      for (let xh = bh - 1; xh >= 0; xh--) Bh.push(hh >>> xh & 1)
     }
 
-    function qZ(ZZ, fZ) {
-      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const aZ = 1 === fZ ? 1 : 10 ** (fZ - 1),
-        GZ = String(aZ + Math.floor(QZ() * (10 ** fZ - aZ)));
-      return `${ZZ.slice(0,sZ.k-fZ)}${GZ}`
+    function Xh(hh, bh) {
+      return 0 !== (hh >>> bh & 1)
     }
-    const zZ = [1, 2, 3, 4];
-    async function hZ(ZZ, fZ) {
-      const QZ = await uZ(ZZ, fZ);
-      if ("taken" !== QZ.outcome) return QZ;
-      for (const aZ of zZ) {
-        const QZ = qZ(fZ, aZ),
-          sZ = await uZ(ZZ, QZ);
-        if ("taken" !== sZ.outcome) return sZ
+    class Kh {
+      constructor(hh, bh, Bh) {
+        if (this.mode = hh, this.numChars = bh, this.bitData = Bh, bh < 0) throw new RangeError("Invalid argument");
+        this.bitData = Bh.slice()
       }
-      return {
-        outcome: "taken"
+      getData() {
+        return this.bitData.slice()
       }
+    }
+    const mh = [1, 10, 12, 14],
+      wh = [2, 9, 11, 13],
+      lh = [4, 8, 16, 16];
+
+    function Ch(hh, bh) {
+      return hh[Math.floor((bh + 7) / 17) + 1]
+    }
+
+    function ih(hh) {
+      const bh = [];
+      for (const Bh of hh) fh(Bh, 8, bh);
+      return new Kh(lh, hh.length, bh)
+    }
+
+    function Yh(hh) {
+      if (!Lh(hh)) throw new RangeError("String contains non-numeric characters");
+      const bh = [];
+      for (let Bh = 0; Bh < hh.length;) {
+        const xh = Math.min(hh.length - Bh, 3);
+        fh(Number.parseInt(hh.substring(Bh, Bh + xh), 10), 3 * xh + 1, bh), Bh += xh
+      }
+      return new Kh(mh, hh.length, bh)
+    }
+
+    function Qh(hh) {
+      if (!ph(hh)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
+      const bh = [];
+      let Bh;
+      for (Bh = 0; Bh + 2 <= hh.length; Bh += 2) {
+        let xh = 45 * nh.indexOf(hh.charAt(Bh));
+        xh += nh.indexOf(hh.charAt(Bh + 1)), fh(xh, 11, bh)
+      }
+      return Bh < hh.length && fh(nh.indexOf(hh.charAt(Bh)), 6, bh), new Kh(wh, hh.length, bh)
+    }
+
+    function Lh(hh) {
+      return Zh.test(hh)
+    }
+
+    function ph(hh) {
+      return Rh.test(hh)
+    }
+
+    function dh(hh, bh) {
+      let Bh = 0;
+      for (const xh of hh) {
+        const hh = Ch(xh.mode, bh);
+        if (xh.numChars >= 1 << hh) return Number.POSITIVE_INFINITY;
+        Bh += 4 + hh + xh.bitData.length
+      }
+      return Bh
+    }
+
+    function Ih(hh) {
+      hh = encodeURI(hh);
+      const bh = [];
+      for (let Bh = 0; Bh < hh.length; Bh++) "%" !== hh.charAt(Bh) ? bh.push(hh.charCodeAt(Bh)) : (bh.push(Number.parseInt(hh.substring(Bh + 1, Bh + 3), 16)), Bh += 2);
+      return bh
+    }
+
+    function Jh(hh) {
+      if (hh < oh || hh > Wh) throw new RangeError("Version number out of range");
+      let bh = (16 * hh + 128) * hh + 64;
+      if (hh >= 2) {
+        const Bh = Math.floor(hh / 7) + 2;
+        bh -= (25 * Bh - 10) * Bh - 55, hh >= 7 && (bh -= 36)
+      }
+      return bh
+    }
+
+    function Sh(hh, bh) {
+      return Math.floor(Jh(hh) / 8) - Th[bh[0]][hh] * Hh[bh[0]][hh]
+    }
+
+    function ah(hh, bh) {
+      const Bh = bh.map((hh => 0));
+      for (const xh of hh) {
+        const hh = xh ^ Bh.shift();
+        Bh.push(0), bh.forEach(((bh, xh) => Bh[xh] ^= Nh(bh, hh)))
+      }
+      return Bh
+    }
+
+    function Nh(hh, bh) {
+      if (hh >>> 8 !== 0 || bh >>> 8 !== 0) throw new RangeError("Byte out of range");
+      let Bh = 0;
+      for (let xh = 7; xh >= 0; xh--) Bh = Bh << 1 ^ 285 * (Bh >>> 7), Bh ^= (bh >>> xh & 1) * hh;
+      return Bh
+    }
+
+    function gh(hh, bh) {
+      const {
+        ecc: Bh = "L",
+        boostEcc: Zh = !1,
+        minVersion: Rh = 1,
+        maxVersion: nh = 40,
+        maskPattern: Th = -1,
+        border: Hh = 1
+      } = bh || {}, Xh = "string" === typeof hh ? "" === (Kh = hh) ? [] : Lh(Kh) ? [Yh(Kh)] : ph(Kh) ? [Qh(Kh)] : [ih(Ih(Kh))] : Array.isArray(hh) ? [ih(hh)] : void 0;
+      var Kh;
+      if (!Xh) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof hh);
+      const mh = function(hh, bh) {
+          let Bh, xh, vh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            Zh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
+            Rh = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+            nh = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+          if (!(oh <= vh && vh <= Zh && Zh <= Wh) || Rh < -1 || Rh > 7) throw new RangeError("Invalid value");
+          for (Bh = vh;; Bh++) {
+            const Vh = 8 * Sh(Bh, bh),
+              kh = dh(hh, Bh);
+            if (kh <= Vh) {
+              xh = kh;
+              break
+            }
+            if (Bh >= Zh) throw new RangeError("Data too long")
+          }
+          for (const oh of [Vh, kh, Oh]) nh && xh <= 8 * Sh(Bh, oh) && (bh = oh);
+          const Th = [];
+          for (const Vh of hh) {
+            fh(Vh.mode[0], 4, Th), fh(Vh.numChars, Ch(Vh.mode, Bh), Th);
+            for (const hh of Vh.getData()) Th.push(hh)
+          }
+          const Hh = 8 * Sh(Bh, bh);
+          fh(0, Math.min(4, Hh - Th.length), Th), fh(0, (8 - Th.length % 8) % 8, Th);
+          for (let Vh = 236; Th.length < Hh; Vh ^= 253) fh(Vh, 8, Th);
+          const Xh = Array.from({
+            length: Math.ceil(Th.length / 8)
+          }, (() => 0));
+          return Th.forEach(((hh, bh) => Xh[bh >>> 3] |= hh << 7 - (7 & bh))), new th(Bh, bh, Xh, Rh)
+        }(Xh, vh[Bh], Rh, nh, Th, Zh),
+        wh = function(hh) {
+          let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+          if (!bh) return hh;
+          const {
+            size: Bh
+          } = hh, Vh = Bh + 2 * bh;
+          hh.size = Vh, hh.data.forEach((hh => {
+            for (let Bh = 0; Bh < bh; Bh++) hh.unshift(!1), hh.push(!1)
+          }));
+          for (let xh = 0; xh < bh; xh++) hh.data.unshift(Array.from({
+            length: Vh
+          }, (hh => !1))), hh.data.push(Array.from({
+            length: Vh
+          }, (hh => !1)));
+          const kh = xh.Border;
+          hh.types.forEach((hh => {
+            for (let Bh = 0; Bh < bh; Bh++) hh.unshift(kh), hh.push(kh)
+          }));
+          for (let xh = 0; xh < bh; xh++) hh.types.unshift(Array.from({
+            length: Vh
+          }, (hh => kh))), hh.types.push(Array.from({
+            length: Vh
+          }, (hh => kh)));
+          return hh
+        }({
+          version: mh.version,
+          maskPattern: mh.mask,
+          size: mh.size,
+          data: mh.modules,
+          types: mh.types
+        }, Hh);
+      return bh?.invert && (wh.data = wh.data.map((hh => hh.map((hh => !hh))))), bh?.onEncoded?.(wh), wh
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

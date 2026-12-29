@@ -3173,11 +3173,16 @@ a {
   --boxBackground: #ffb914;
   --boxRimColour: #ffce5b;
   --boxStripColour: #b3820e;
-  --buttonTextColour: #191202;
-  --buttonTextBorderColour: transparent
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66
 }
 
 .GoldButton.NewButton:focus-visible {
+  outline-color: #191202
+}
+
+.GoldButton.NewButton:focus-visible.DisabledNewButton,
+.GoldButton.NewButton:focus-visible.GemSalientB {
   outline-color: var(--buttonTextColour)
 }
 
@@ -3185,48 +3190,48 @@ a {
   --boxBackground: #3c4b68;
   --boxRimColour: #394980;
   --boxStripColour: #1d2540;
-  --buttonTextColour: #ecedf0;
-  --buttonTextBorderColour: transparent
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66
 }
 
 .BlueButton {
   --boxBackground: #2566be;
   --boxRimColour: #2e80ee;
   --boxStripColour: #205aa7;
-  --buttonTextColour: #eaf2fd;
-  --buttonTextBorderColour: transparent
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66
 }
 
 .HyperButton {
   --boxBackground: #5899f1;
   --boxRimColour: #82b3f5;
   --boxStripColour: #312998;
-  --buttonTextColour: #050d18;
-  --buttonTextBorderColour: transparent
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66
 }
 
 .PurpleButton {
   --boxBackground: #9b39d5;
   --boxRimColour: #a54dd9;
   --boxStripColour: #6d2895;
-  --buttonTextColour: #f5ebfb;
-  --buttonTextBorderColour: transparent
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66
 }
 
 .GreenButton {
   --boxBackground: #1dd06d;
   --boxRimColour: #4ad98a;
   --boxStripColour: #14924c;
-  --buttonTextColour: #03150b;
-  --buttonTextBorderColour: transparent
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66
 }
 
 .RedButton {
   --boxBackground: #e94646;
   --boxRimColour: #ee6f6f;
   --boxStripColour: #d02c2c;
-  --buttonTextColour: #170505;
-  --buttonTextBorderColour: transparent
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66
 }
 
 .RedButton.QuietRedButton {
@@ -3234,7 +3239,8 @@ a {
   --boxBackground: transparent;
   --boxEdgeColour: #d2d2d2;
   --boxRimColour: transparent;
-  --buttonTextColour: #d2d2d2
+  --buttonTextColour: #d2d2d2;
+  --buttonTextBorderColour: transparent
 }
 
 @media(hover:hover) {
@@ -3242,7 +3248,8 @@ a {
     --boxBackground: #e94646;
     --boxRimColour: #ee6f6f;
     --boxStripColour: #d02c2c;
-    --buttonTextColour: #170505;
+    --buttonTextColour: #fff;
+    --buttonTextBorderColour: #2e3a66;
     --buttonRelief: 1;
     --boxEdgeColour: #101010
   }
@@ -3252,7 +3259,8 @@ a {
   --boxBackground: #e94646;
   --boxRimColour: #ee6f6f;
   --boxStripColour: #d02c2c;
-  --buttonTextColour: #170505;
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66;
   --buttonRelief: 1;
   --boxEdgeColour: #101010
 }
@@ -3261,7 +3269,8 @@ a {
   --boxBackground: #e94646;
   --boxRimColour: #ee6f6f;
   --boxStripColour: #d02c2c;
-  --buttonTextColour: #170505;
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66;
   --buttonRelief: 1;
   --boxEdgeColour: #101010
 }
@@ -3270,7 +3279,8 @@ a {
   --boxBackground: #e94646;
   --boxRimColour: #ee6f6f;
   --boxStripColour: #d02c2c;
-  --buttonTextColour: #170505;
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66;
   --buttonRelief: 1;
   --boxEdgeColour: #101010;
   transition: none
@@ -4527,6 +4537,11 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   }
 }
 
+.TopRightIconsContainer .TopRightIcons.UnderInventory {
+  opacity: 0;
+  visibility: hidden
+}
+
 .TopRightIconsContainer .TopRightIcons.TouchInGame {
   --row-icon-box: max(28px, max(44px, 3rem) * var(--hud-menu-scale, 1));
   font-size: calc(var(--row-icon-box)*.66);
@@ -4573,10 +4588,11 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   align-items: flex-end;
   display: flex;
   flex-direction: column;
+  max-width: none;
   pointer-events: none;
   position: absolute;
   right: calc(max(5rem, max(28px, max(44px, 3rem) * var(--hud-menu-scale, 1))) + .75rem);
-  top: calc(var(--InGameHeaderRowsHeight, 2.5rem) + .5rem);
+  top: calc(var(--InGameHeaderRowsHeight, 2.5rem) + .5rem + var(--inventory-ad-height, 0px));
   width: calc(100vw - 1rem - calc(max(5rem, max(28px, max(44px, 3rem) * var(--hud-menu-scale, 1))) + .75rem) - var(--hud-safe-left, var(--notchLeft)) - var(--hud-safe-right, var(--notchRight)))
 }
 
@@ -4584,15 +4600,15 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   margin-bottom: .5rem
 }
 
-.TopRightElements:has(.TopRightIcons.Column) .TopRightAlerts>.NotificationToasts {
+.TopRightElements:has(.TopRightIcons.Column) .TopRightAlerts>.NotificationToasts-inGame {
   margin-top: 0
 }
 
-.TopRightElements:has(.TopRightIcons.Column) .TopRightAlerts>.NotificationToasts .NotificationToast {
+.TopRightElements:has(.TopRightIcons.Column) .TopRightAlerts>.NotificationToasts-inGame .NotificationToast {
   max-width: calc(100vw - 1rem - calc(max(5rem, max(28px, max(44px, 3rem) * var(--hud-menu-scale, 1))) + .75rem) - var(--hud-safe-left, var(--notchLeft)) - var(--hud-safe-right, var(--notchRight)))
 }
 
-.TopRightElements:has(.TopRightIcons.Column) .TopRightAlerts>.NotificationToasts .NotificationToast:not(.NotificationToastMessage) {
+.TopRightElements:has(.TopRightIcons.Column) .TopRightAlerts>.NotificationToasts-inGame .NotificationToast:not(.NotificationToastMessage) {
   min-width: min(300px + 1.5rem + 2px, calc(100vw - 1rem - calc(max(5rem, max(28px, max(44px, 3rem) * var(--hud-menu-scale, 1))) + .75rem) - var(--hud-safe-left, var(--notchLeft)) - var(--hud-safe-right, var(--notchRight))))
 }
 
@@ -5844,398 +5860,387 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   padding: 0 2rem
 }
 
-.UiRequests {
-  align-items: flex-end;
+.DirectMessagePopup {
   display: flex;
   flex-direction: column;
-  gap: .5rem;
-  pointer-events: auto;
-  z-index: 1
+  gap: .8rem;
+  text-align: left;
+  width: min(34rem, 100vw - 4rem)
 }
 
-@media(orientation:portrait)and (max-width:600px) {
-  .UiRequests {
-    max-width: calc(65vw - 1rem)
-  }
-
-  .UiRequests .UiRequestText {
-    overflow-wrap: anywhere
-  }
-
-  .UiRequests .UiRequestText .TextFromServerEntityName {
-    white-space: normal
-  }
-}
-
-.UiRequests .UiRequestContainer.UiRequestContainer-exit {
-  opacity: 1;
-  pointer-events: none;
-  transform: translateX(0)
-}
-
-.UiRequests .UiRequestContainer.UiRequestContainer-exit-active {
-  opacity: 0;
-  pointer-events: none;
-  transform: translateX(1.5rem);
-  transition: opacity .2s ease-in, transform .2s ease-in
-}
-
-.UiRequests .UiRequestContainer.RewardedAdUiRequestContainer {
-  animation: shake 3s infinite;
-  animation-delay: 6s
-}
-
-.UiRequests .UiRequestContainer.RewardedAdUiRequestContainer .UiRequest .UiRequestInner {
-  --boxEdgeColour: #ffb914;
-  isolation: isolate
-}
-
-.UiRequests .UiRequestContainer.RewardedAdUiRequestContainer .UiRequest .UiRequestInner:before {
-  animation: shine 4s linear infinite;
-  background: linear-gradient(110deg, #2e3a66, #2e3a66 2rem, #394980 0, #394980 4rem, #2e3a66 0, #2e3a66);
-  background-position: -4rem 0;
-  background-size: calc(200% + 4rem) 100%;
-  content: "";
-  inset: var(--boxRimWidth);
-  position: absolute;
-  z-index: -1
-}
-
-@keyframes shine {
-  0% {
-    background-position: -4rem 0
-  }
-
-  12.5% {
-    background-position: -100% 0
-  }
-
-  to {
-    background-position: -100% 0
-  }
-}
-
-.UiRequests .UiRequestContainer .UiRequest {
-  animation-duration: .25s;
-  animation-fill-mode: backwards;
-  animation-iteration-count: 1;
-  animation-name: topRightStackIn;
-  animation-timing-function: cubic-bezier(.2, .8, .2, 1)
-}
-
-.UiRequests .UiRequestContainer .UiRequest .UiRequestInner {
+.DirectMessagePopup .DirectMessagePopupHeader {
   align-items: center;
   display: flex;
-  gap: .5rem;
-  justify-content: flex-start;
-  overflow: hidden;
-  padding: .5rem 1rem .5rem .5rem;
-  position: relative
+  min-height: 3rem;
+  padding-right: 4.4rem
 }
 
-.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestOverlay {
-  align-items: center;
-  display: flex;
-  gap: 1rem;
-  height: 100%;
-  justify-content: center;
-  left: 0;
-  pointer-events: none;
-  position: absolute;
-  top: 0;
-  width: 100%;
-  z-index: 2
+.DirectMessagePopup .DirectMessagePopupHeader .ProfilePreview {
+  cursor: default;
+  flex: 1 1;
+  font-size: 1.4rem
 }
 
-.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestOverlay.UiRequestOverlayDefault {
+@media(hover:hover) {
+  .DirectMessagePopup .DirectMessagePopupHeader .ProfilePreview:hover {
+    background-color: transparent
+  }
+}
+
+.DirectMessagePopup .DirectMessagePopupHeader .ProfilePreview.pad-focused {
   background-color: transparent
 }
 
-.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestOverlay.UiRequestOverlayLoading {
-  background-color: rgba(46, 58, 102, .9);
-  font-size: 2rem
+@media(hover:none) {
+  .DirectMessagePopup .DirectMessagePopupHeader .ProfilePreview:active {
+    background-color: transparent
+  }
 }
 
-.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestOverlay.UiRequestOverlaySuccess {
-  background-color: rgba(46, 58, 102, .9)
+.DirectMessagePopup .DirectMessagePopupHeader .DirectMessagePopupFallbackName {
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
 }
 
-.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestOverlay.UiRequestOverlaySuccess .UiRequestSuccessOverlayIcon {
-  font-size: 2rem;
-  position: relative
-}
-
-.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestOverlay.UiRequestOverlaySuccess .UiRequestSuccessOverlayText {
-  font-size: 1.3rem;
-  font-weight: 700
-}
-
-.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestLeft {
-  align-items: center;
+.DirectMessagePopup .DirectMessagePopupActions {
   display: flex;
-  font-size: 3rem;
-  height: 5rem;
-  justify-content: center;
-  width: 5rem
-}
-
-.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestRight {
-  align-items: stretch;
-  display: flex;
-  flex-direction: column;
   gap: .5rem
 }
 
-.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestRight .UiRequestText {
-  font-size: 1.3rem;
-  font-weight: 700;
-  margin-right: auto;
-  padding: .25rem 1.25rem .25rem .4rem
+.DirectMessagePopup .DirectMessagePopupActions>* {
+  font-size: 1.05rem
 }
 
-.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestRight .UiRequestButtonList {
+.DirectMessagePopup .DirectMessagePopupChat {
+  border: 1px solid #101010;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden
+}
+
+.DirectMessagePopup .DirectMessagePopupChat .DirectMessagePopupBanner {
+  background: #1d2540;
+  color: #adadad;
+  font-size: .75em;
+  padding: .25rem .7rem;
+  text-align: center;
+  text-shadow: none
+}
+
+.DirectMessagePopup .DirectMessagePopupMessages {
+  background: #171d33;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  height: min(24rem, 40vh);
+  overflow-anchor: none;
+  overflow-y: auto;
+  padding: .6rem;
+  scrollbar-color: #3c4b68 #1d2540;
+  scrollbar-width: thin
+}
+
+.DirectMessagePopup .DirectMessagePopupMessages::-webkit-scrollbar {
+  height: 6px;
+  width: 6px
+}
+
+.DirectMessagePopup .DirectMessagePopupMessages::-webkit-scrollbar-track {
+  background-color: #1d2540
+}
+
+.DirectMessagePopup .DirectMessagePopupMessages::-webkit-scrollbar-thumb {
+  background-color: #3c4b68;
+  border-radius: 0
+}
+
+.DirectMessagePopup .DirectMessagePopupMessages .DirectMessagePopupEmpty {
+  color: #adadad;
+  margin: auto
+}
+
+.DirectMessagePopup .DirectMessagePopupMessages .DirectMessagePopupLoadOlder {
+  align-self: center;
+  flex-shrink: 0
+}
+
+.DirectMessagePopup .DirectMessagePopupMessages .DirectMessagePopupMessage {
+  font-size: 1.2rem;
+  max-width: 80%;
+  overflow-wrap: anywhere;
+  padding: .4rem .7rem;
+  white-space: pre-wrap
+}
+
+.DirectMessagePopup .DirectMessagePopupMessages .DirectMessagePopupMessageLabel {
+  color: #adadad;
+  font-size: .75em
+}
+
+.DirectMessagePopup .DirectMessagePopupMessages .DirectMessagePopupMessageMine {
+  align-self: flex-end;
+  background: #2e80ee
+}
+
+.DirectMessagePopup .DirectMessagePopupMessages .DirectMessagePopupMessageTheirs {
+  align-self: flex-start;
+  background: #394980
+}
+
+.DirectMessagePopup .DirectMessagePopupComposer {
+  display: flex;
+  gap: .5rem
+}
+
+.DirectMessagePopup .DirectMessagePopupComposer .DirectMessagePopupInput {
+  background: #171d33;
+  flex: 1 1;
+  font-size: 1.2rem;
+  min-width: 0;
+  padding: .5rem .7rem;
+  text-align: left;
+  text-shadow: none
+}
+
+.DirectMessagePopup .DirectMessagePopupSafety {
+  background: rgba(255, 185, 20, .15);
+  border: 1px solid rgba(255, 185, 20, .5);
+  color: #ffd572;
+  font-size: .9em;
+  padding: .4rem .7rem;
+  text-align: center;
+  text-shadow: none
+}
+
+.DirectMessagePopup .DirectMessagePopupError {
+  color: #f39898
+}
+
+.DirectMessagePopup .DirectMessagePopupReport {
+  display: flex;
+  flex-direction: column;
+  gap: .6rem
+}
+
+.DirectMessagePopup .DirectMessagePopupReport .DirectMessagePopupReportPolicies {
+  display: flex;
+  flex-direction: column;
+  gap: .3rem
+}
+
+.DirectMessagePopup .DirectMessagePopupReport .DirectMessagePopupReportPolicies .DirectMessagePopupReportPolicy {
   align-items: center;
+  background: rgba(57, 73, 128, .4);
+  cursor: pointer;
+  display: flex;
+  gap: .6rem;
+  padding: .4rem .6rem
+}
+
+.DirectMessagePopup .DirectMessagePopupReport .DirectMessagePopupReportPolicies .DirectMessagePopupReportPolicy.Selected,
+.DirectMessagePopup .DirectMessagePopupReport .DirectMessagePopupReportPolicies .DirectMessagePopupReportPolicy:hover {
+  background: rgba(57, 73, 128, .6)
+}
+
+.DirectMessagePopup .DirectMessagePopupConfirmRemove {
+  display: flex;
+  flex-direction: column;
+  gap: .8rem;
+  padding: .5rem 0
+}
+
+.DirectMessagePopup .DirectMessagePopupConfirmButtons {
   display: flex;
   gap: .5rem;
-  justify-content: center
+  justify-content: flex-end
 }
 
-.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestRight .UiRequestButtonList .UiRequestButton {
-  flex-grow: 1;
-  font-size: 1rem;
-  font-weight: 700
-}
-
-.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestRight .UiRequestButtonList .UiRequestButton .ButtonBody {
+.DirectMessagePopup .DirectMessagePopupReported {
   align-items: center;
   display: flex;
-  gap: 1rem;
-  justify-content: center
-}
-
-.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestRight .UiRequestButtonList .UiRequestButton .KeyboardButtonRepresentation {
-  font-size: .8rem
-}
-
-@keyframes chestShake {
-  0% {
-    transform: translateX(-50%) rotate(6deg)
-  }
-
-  25% {
-    transform: translateX(-50%) rotate(-4deg)
-  }
-
-  50% {
-    transform: translateX(-50%) rotate(6deg)
-  }
-
-  75% {
-    transform: translateX(-50%) rotate(-4deg)
-  }
-
-  to {
-    transform: translateX(-50%) rotate(0)
-  }
-}
-
-@keyframes pop {
-  0% {
-    bottom: 0;
-    opacity: 0
-  }
-
-  to {
-    bottom: 1.5rem;
-    opacity: 0
-  }
-}
-
-.ChestContainer {
-  height: 5.5rem;
-  position: relative;
-  width: 5rem
-}
-
-.ChestContainer .ChestImage {
-  -ms-interpolation-mode: nearest-neighbor;
-  animation: chestShake .4s 3;
-  bottom: 0;
-  image-rendering: optimizeSpeed;
-  image-rendering: -o-crisp-edges;
-  image-rendering: pixelated;
-  image-rendering: optimize-contrast;
-  left: 50%;
-  position: absolute;
-  transform: translateX(-50%);
-  transform-origin: center center;
-  transition: width .2s;
-  width: 4rem
-}
-
-.ChestContainer .ChestImage.ChestImageSmall {
-  width: 2.5rem
-}
-
-.ChestContainer .ChestShine {
-  animation-delay: .2s;
-  animation-duration: .2s;
-  animation-fill-mode: backwards;
-  animation-iteration-count: 1;
-  animation-name: fadeInScaleUp;
-  bottom: 1rem;
-  clip-path: polygon(0 0, 100% 0, 70% 100%, 30% 100%);
-  height: 2.5rem;
-  isolation: isolate;
-  left: calc(50% - 1.9rem);
-  position: absolute;
-  width: 3.8rem
-}
-
-.ChestContainer .ChestShine .ChestShineBackground {
-  background: linear-gradient(0, rgba(255, 185, 20, .8), rgba(255, 185, 20, 0));
-  bottom: 0;
-  height: 100%;
-  left: 0;
-  position: absolute;
-  width: 100%
-}
-
-.ChestContainer .RewardItemsContainer {
-  align-items: center;
-  display: flex;
-  gap: .4rem;
-  height: 3rem;
-  justify-content: center;
-  left: 0;
-  position: absolute;
-  top: 0;
-  width: 100%
-}
-
-.ChestContainer .RewardItemsContainer .RewardItem {
-  font-size: 1.5rem;
-  height: 100%;
-  position: relative;
-  transform-origin: center bottom;
-  width: 0
-}
-
-.ChestContainer .RewardItemsContainer .RewardItem.RewardItemShow .TextFromServer {
-  bottom: .25rem;
-  opacity: 1
-}
-
-.ChestContainer .RewardItemsContainer .RewardItem .TextFromServer {
-  bottom: -1rem;
-  opacity: 0;
-  position: absolute;
-  transform: translateX(-50%);
-  transition: opacity .4s, bottom .4s;
-  transition-delay: .2s
-}
-
-.SaveProgressPopup .SaveProgressValue .SaveProgressHeader {
-  display: flex;
-  justify-content: center
-}
-
-.SaveProgressPopup .SaveProgressValue .SaveProgressBadge {
-  align-items: center;
-  background-color: rgba(255, 185, 20, .15);
-  color: #ffb914;
-  display: flex;
-  font-size: 2.6rem;
-  height: 5rem;
-  justify-content: center;
-  position: relative;
-  width: 5rem
-}
-
-.SaveProgressPopup .SaveProgressValue .SaveProgressBadge .SaveProgressBadgeCheck {
-  align-items: center;
-  background-color: rgba(255, 185, 20, .15);
-  background-color: #2e3a66;
-  bottom: -.6rem;
-  color: #ffb914;
-  color: #1dd06d;
-  display: flex;
-  font-size: 1.1rem;
-  height: 2rem;
-  justify-content: center;
-  position: absolute;
-  right: -.6rem;
-  width: 2rem
-}
-
-.SaveProgressPopup .SaveProgressValue .SaveProgressBody {
-  color: #d2d2d2;
-  font-size: 1.05rem;
-  line-height: 1.4;
+  flex-direction: column;
+  gap: .8rem;
+  padding: 1rem 0;
   text-align: center
 }
 
-.SaveProgressChip {
+.ProfilePreview {
   align-items: stretch;
-  animation-duration: .2s;
-  animation-fill-mode: backwards;
-  animation-iteration-count: 1;
-  animation-name: fadeInScaleUp;
+  border-radius: 0;
+  cursor: pointer;
   display: flex;
-  gap: .3rem;
-  isolation: isolate;
-  justify-content: flex-end;
-  margin-top: .4rem;
-  pointer-events: auto
-}
-
-.SaveProgressChip .SaveProgressChipSave {
   font-size: 1rem;
-  gap: .4rem;
-  padding: .3rem .8rem
+  justify-content: flex-start;
+  min-width: 0;
+  overflow: visible;
+  position: relative;
+  transition: opacity .3s
 }
 
-@media(pointer:coarse) {
-  .SaveProgressChip .SaveProgressChipSave {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
+@media(hover:hover) {
+  .ProfilePreview:hover {
+    background-color: rgba(57, 73, 128, .6)
   }
 }
 
-.SaveProgressChip .SaveProgressChipClose {
-  padding: .3rem .6rem
+.ProfilePreview.pad-focused {
+  background-color: rgba(57, 73, 128, .6)
 }
 
-@media(pointer:coarse) {
-  .SaveProgressChip .SaveProgressChipClose {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
+@media(hover:none) {
+  .ProfilePreview:active {
+    background-color: rgba(57, 73, 128, .6)
   }
 }
 
-.SaveProgressChip.SaveProgressChipOverMenu {
-  position: fixed;
-  right: calc(.6rem + env(safe-area-inset-right, 0px));
-  top: calc(4.5rem + env(safe-area-inset-top, 0px));
-  z-index: 21
+.ProfilePreview .ProfilePreviewBackground {
+  border-radius: inherit;
+  font-size: .5em;
+  inset: 0;
+  opacity: .6;
+  pointer-events: none;
+  position: absolute;
+  z-index: 0
 }
 
-.InGamePromptLuckySkinBlock {
-  font-size: 1.3rem
+.ProfilePreview .ProfilePreviewBackground:after {
+  background-color: rgba(0, 0, 0, .5);
+  border-radius: inherit;
+  content: "";
+  inset: 0;
+  pointer-events: none;
+  position: absolute
 }
 
-.InGamePromptHint {
+.ProfilePreview .ProfilePreviewLeft {
+  border-radius: 0;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  height: 2.7em;
+  pointer-events: none;
+  position: relative;
+  transform: translateY(-.5em);
+  width: 2.7em;
+  z-index: 1
+}
+
+.ProfilePreview .ProfilePreviewLeft .ProfilePreviewPFPHat {
+  align-items: flex-end;
+  display: flex;
+  height: auto;
+  justify-content: center;
+  left: 0;
+  position: absolute;
+  top: .3em;
+  transform: translateY(calc(-100% + .15em));
+  width: 100%
+}
+
+.ProfilePreview .ProfilePreviewLeft .ProfilePreviewPFP {
+  align-items: center;
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: contain;
+  display: flex;
+  font-size: 1.8em;
+  height: 100%;
+  justify-content: center;
+  width: 100%
+}
+
+.ProfilePreview .ProfilePreviewLeft .ProfilePreviewPFP .svg-inline--fa {
+  color: #d2d2d2;
+  font-size: .83em
+}
+
+.ProfilePreview .ProfilePreviewLeft .ProfilePreviewPFP .ProfilePicture {
+  z-index: 1
+}
+
+.ProfilePreview .ProfilePreviewLeft .ProfilePreviewStatusDot {
+  border: .2em solid #394980;
+  bottom: 0;
+  height: .6em;
+  position: absolute;
+  right: -.3em;
+  width: .6em;
+  z-index: 2
+}
+
+.ProfilePreview .ProfilePreviewTrailing {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  margin-left: auto;
+  position: relative;
+  z-index: 1
+}
+
+.ProfilePreview .ProfilePreviewRight {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  min-width: 0;
+  padding: 0 .5em;
+  pointer-events: none;
+  position: relative;
+  z-index: 1
+}
+
+.ProfilePreview .ProfilePreviewRight .ProfilePreviewName {
+  font-size: 1em;
+  font-weight: 700
+}
+
+.ProfilePreview .ProfilePreviewRight .ProfilePreviewStatus {
+  font-size: .8em;
+  font-weight: 700;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.ProfilePreview .ProfilePreviewRight .ProfilePreviewRightError {
+  color: #d2d2d2;
+  font-size: 1em
+}
+
+.ProfilePreview.IsHomeScreen .ProfilePreviewStatus {
+  color: #5899f1
+}
+
+.ProfilePreview.IsPlaying .ProfilePreviewStatus {
+  color: #1dd06d
+}
+
+.ProfilePreview.IsInMatch .ProfilePreviewStatus {
   color: #d2d2d2
 }
 
-.CosmeticPackGrantedIcon {
-  font-size: 1rem;
-  height: 3.9rem;
-  overflow: hidden;
-  position: relative;
-  width: 3.9rem
+.ProfilePreview.IsHomeScreen .ProfilePreviewLeft .ProfilePreviewStatusDot {
+  background-color: #5899f1
+}
+
+.ProfilePreview.IsInMatch .ProfilePreviewLeft .ProfilePreviewStatusDot,
+.ProfilePreview.IsPlaying .ProfilePreviewLeft .ProfilePreviewStatusDot {
+  background-color: #1dd06d
+}
+
+.ProfilePreview.IsOffline .ProfilePreviewLeft {
+  filter: brightness(60%)
+}
+
+.ProfilePreview.IsOffline .ProfilePreviewLeft .ProfilePreviewStatusDot {
+  background-color: #838383
+}
+
+.ProfilePreview.IsOffline .ProfilePreviewLeft .ProfilePreviewStatus {
+  color: #adadad
+}
+
+.ProfilePreview.IsOffline .ProfilePreviewRight {
+  filter: brightness(60%)
 }
 
 .AstroPackBackground {
@@ -8427,6 +8432,1117 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   right: 0
 }
 
+.ProfilePicture {
+  height: 1.5em;
+  position: relative;
+  width: 1.5em
+}
+
+.ProfilePicture:after {
+  content: "";
+  inset: .34em 0 -.34em;
+  position: absolute
+}
+
+.ProfilePicture.ProfilePictureLoading img {
+  opacity: 0
+}
+
+.ProfilePicture .LogoLoader {
+  font-size: .5em;
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%)
+}
+
+.ProfilePicture .ProfilePictureComponent {
+  height: auto;
+  left: 0;
+  opacity: 1;
+  pointer-events: none;
+  position: absolute;
+  top: .09em;
+  transform: translateX(-22%) translateY(-22%);
+  transition: opacity .2s;
+  width: 2.75em
+}
+
+.ProfilePicture .ProfilePictureComponent.ProfilePictureComponentSkin {
+  z-index: 1
+}
+
+.ProfilePicture .ProfilePictureComponent.ProfilePictureComponentEyes {
+  z-index: 2
+}
+
+.ProfilePicture .ProfilePictureComponent.ProfilePictureComponentEyebrows {
+  z-index: 3
+}
+
+.ProfilePicture .ProfilePictureComponent.ProfilePictureComponentHead {
+  z-index: 4
+}
+
+.ProfilePicture .ProfilePictureComponent.ProfilePictureComponentHat {
+  z-index: 5
+}
+
+.CharacterPreviewLoading {
+  contain: strict;
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  transition: opacity .15s ease-out;
+  z-index: 1
+}
+
+.CharacterPreviewLoading.CharacterPreviewLoadingLeaving {
+  opacity: 0
+}
+
+.CharacterPreviewLoading .CharacterPreviewLoadingFigure {
+  background-color: #525252;
+  inset: 0;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: auto 100%;
+  mask-size: auto 100%;
+  overflow: hidden;
+  position: absolute
+}
+
+.CharacterPreviewLoading .CharacterPreviewLoadingSweep {
+  animation: CharacterPreviewLoadingSweep ease-in-out infinite;
+  aspect-ratio: 1;
+  background: linear-gradient(100deg, transparent 30%, hsla(0, 0%, 96%, .22) 50%, transparent 70%);
+  height: 100%;
+  left: 50%;
+  position: absolute;
+  top: 0;
+  transform: translateX(-100%)
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .CharacterPreviewLoading .CharacterPreviewLoadingSweep {
+    animation: none;
+    display: none
+  }
+}
+
+@keyframes CharacterPreviewLoadingSweep {
+  to {
+    transform: translateX(0)
+  }
+}
+
+:where(.CharCustomisationPreview) {
+  position: relative
+}
+
+:where(.CharCustomisationPreview)>canvas {
+  transition: opacity .15s ease-out
+}
+
+.CharCustomisationPreview.CharCustomisationPreviewLoading>canvas {
+  opacity: 0
+}
+
+.GameBackgroundScreen.ReportBackgroundScreen {
+  background-color: rgba(23, 29, 51, .6);
+  z-index: 17
+}
+
+.GameBackgroundScreen.ReportBackgroundScreen .ReportPanel {
+  --popupPadding: 1.5rem;
+  color: #fff;
+  max-width: 80vw;
+  padding: var(--popupPadding);
+  text-align: center
+}
+
+.PromptGenericPopup.ReportCard {
+  display: flex;
+  flex-direction: column;
+  font-size: 1.25rem;
+  max-height: calc(100vh - 5rem);
+  max-height: calc(100dvh - 5rem);
+  max-width: none;
+  width: min(50rem, 80vw)
+}
+
+.PromptGenericPopup.ReportCard>* {
+  flex-shrink: 0
+}
+
+.PromptGenericPopup.ReportCard .PromptGenericPopupSubtitle {
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  display: -webkit-box;
+  margin-bottom: 1rem;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  padding-bottom: 0
+}
+
+.PromptGenericPopup.ReportCard .ReportCardReasons {
+  flex-shrink: 1;
+  min-height: 0;
+  overflow-y: auto
+}
+
+.PromptGenericPopup.ReportCard .ReportCardReasons .ReportCardReasonColumns {
+  column-count: 2;
+  column-gap: 1.5rem;
+  margin: 0 auto;
+  max-width: 100%;
+  text-align: left;
+  width: -moz-fit-content;
+  width: fit-content
+}
+
+.PromptGenericPopup.ReportCard .ReportCardReasons .ReportCardReasonColumns.OneColumn {
+  columns: auto
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .PromptGenericPopup.ReportCard .ReportCardReasons .ReportCardReasonColumns {
+    columns: auto
+  }
+}
+
+.PromptGenericPopup.ReportCard .ReportCardReasons .ReportCardReason {
+  align-items: flex-start;
+  break-inside: avoid;
+  cursor: pointer;
+  display: flex;
+  gap: .75rem;
+  line-height: 1.3;
+  padding: .375rem 0;
+  page-break-inside: avoid
+}
+
+.PromptGenericPopup.ReportCard .ReportCardReasons .ReportCardReason input {
+  accent-color: #ffb914;
+  flex-shrink: 0;
+  font-size: inherit;
+  height: 1em;
+  margin: .15em 0 0;
+  width: 1em
+}
+
+.PromptGenericPopup.ReportCard .ReportCardDetails {
+  box-sizing: border-box;
+  font-size: inherit;
+  height: calc(4.5em + 1rem + 2px);
+  line-height: 1.5;
+  margin-top: 1rem;
+  padding: .5rem;
+  resize: none;
+  text-align: left;
+  width: 100%
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .PromptGenericPopup.ReportCard .ReportCardDetails {
+    height: calc(3em + 1rem + 2px)
+  }
+}
+
+.PromptGenericPopup.ReportCard .ReportCardDetailsNeeded {
+  color: #d2d2d2;
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding-top: .25rem
+}
+
+.PromptGenericPopup.ReportCard .ReportCardDetailsNeeded .ReportCardDetailsCount {
+  flex-shrink: 0;
+  font-size: .85em
+}
+
+.PromptGenericPopup.ReportCard .ReportCardNote,
+.PromptGenericPopup.ReportKeyBox .ReportCardNote {
+  color: #ffd572;
+  padding-top: 1rem
+}
+
+.PromptGenericPopup.ReportThanks .ReportThanksSupport {
+  padding-top: .75rem
+}
+
+.PromptGenericPopup.ReportKeyBox .ReportKeyRow {
+  align-items: center;
+  display: flex;
+  font-size: 1.25rem;
+  gap: 1.5rem;
+  justify-content: center
+}
+
+.PromptGenericPopup.ReportKeyBox .ReportKeyRow .ReportKeyInner {
+  overflow-x: auto;
+  padding: .5rem;
+  -webkit-user-select: all;
+  user-select: all;
+  white-space: nowrap
+}
+
+.PromptGenericPopup.ReportKeyBox .ReportKeyRow .ReportKeyCopyButton .ButtonBody {
+  padding: .75rem 1.5rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.MessagesPopupPanel {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  max-height: 100%
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.MessagesPopupPanel {
+    box-sizing: border-box;
+    max-width: none;
+    width: calc(100vw - 2rem)
+  }
+}
+
+.MessagesPopup {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  height: min(40rem, 100vh - 6rem);
+  max-width: 100%;
+  min-height: 14rem;
+  text-align: left;
+  width: 68rem
+}
+
+.MessagesPopup .MessagesPopupBody {
+  display: flex;
+  flex: 1 1;
+  gap: 1.2rem;
+  min-height: 0
+}
+
+.MessagesPopup .MessagesPaneHeader {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  font-weight: 700;
+  gap: .6rem;
+  min-height: 3rem
+}
+
+.MessagesPopup .MessagesPaneTitle {
+  flex: 1 1;
+  min-width: 0;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.MessagesPopup .MessagesPaneBack {
+  display: none
+}
+
+.MessagesPopup .MessagesPopupEmpty {
+  color: #adadad;
+  margin: auto;
+  text-align: center
+}
+
+.MessagesPopup .MessagesPopupList {
+  display: flex;
+  flex: 0 0 22rem;
+  flex-direction: column;
+  gap: .6rem;
+  min-height: 0;
+  min-width: 0
+}
+
+.MessagesPopup .MessagesPopupRows {
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  gap: .4rem;
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-color: #3c4b68 #1d2540;
+  scrollbar-width: thin
+}
+
+.MessagesPopup .MessagesPopupRows::-webkit-scrollbar {
+  height: 6px;
+  width: 6px
+}
+
+.MessagesPopup .MessagesPopupRows::-webkit-scrollbar-track {
+  background-color: #1d2540
+}
+
+.MessagesPopup .MessagesPopupRows::-webkit-scrollbar-thumb {
+  background-color: #3c4b68;
+  border-radius: 0
+}
+
+.MessagesPopup .MessagesPopupLoadOlder {
+  align-self: center;
+  flex-shrink: 0
+}
+
+.MessagesPopup .MessagesPopupPane {
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0
+}
+
+.MessagesPopup .MessagesPopupPane .DirectMessagePopup {
+  flex: 1 1;
+  min-height: 0;
+  width: auto
+}
+
+.MessagesPopup .MessagesPopupPane .DirectMessagePopupChat {
+  flex: 1 1;
+  min-height: 0
+}
+
+.MessagesPopup .MessagesPopupPane .DirectMessagePopupMessages {
+  flex: 1 1;
+  height: auto;
+  min-height: 0
+}
+
+.MessagesPopup .MessagesPopupMembers {
+  background: rgba(57, 73, 128, .4);
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: .4rem;
+  max-height: 50%;
+  overflow-y: auto;
+  padding: .6rem;
+  scrollbar-color: #3c4b68 #1d2540;
+  scrollbar-width: thin
+}
+
+.MessagesPopup .MessagesPopupMembers::-webkit-scrollbar {
+  height: 6px;
+  width: 6px
+}
+
+.MessagesPopup .MessagesPopupMembers::-webkit-scrollbar-track {
+  background-color: #1d2540
+}
+
+.MessagesPopup .MessagesPopupMembers::-webkit-scrollbar-thumb {
+  background-color: #3c4b68;
+  border-radius: 0
+}
+
+.MessagesPopup .MessagesPopupMember {
+  align-items: center;
+  display: flex;
+  gap: .6rem
+}
+
+.MessagesPopup .MessagesPopupMemberName {
+  flex: 1 1;
+  min-width: 0;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.MessagesPopup .MessagesPopupLeaveNote {
+  flex: 1 1
+}
+
+.MessagesPopup .MessagesPopupNote {
+  color: #adadad;
+  font-size: .9em
+}
+
+.MessagesPopup .MessagesPopupChosen {
+  display: flex;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  gap: .4rem
+}
+
+@media(max-width:800px) {
+  .MessagesPopup .MessagesPopupList {
+    flex: 1 1
+  }
+
+  .MessagesPopup .MessagesPaneBack {
+    display: flex
+  }
+
+  .MessagesPopup.MessagesPopupShowsPane .MessagesPopupList,
+  .MessagesPopup:not(.MessagesPopupShowsPane) .MessagesPopupPane {
+    display: none
+  }
+}
+
+.PlayerRows {
+  min-width: 0;
+  position: relative;
+  width: 100%;
+  z-index: 0
+}
+
+.PlayerRows,
+.PlayerRows .PartyInviteFriendsLazy,
+.PlayerRows .SocialBarFriendsLazy,
+.PlayerRows .SocialMenuFriendsLazy,
+.PlayerRows .SocialMenuRecentPlayersLazy,
+.PlayerRows .SocialMenuRequestsLazy {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem
+}
+
+.PlayerRows .PartyInviteFriendsLazy .LazyLoadedItemWrapper,
+.PlayerRows .SocialBarFriendsLazy .LazyLoadedItemWrapper,
+.PlayerRows .SocialMenuFriendsLazy .LazyLoadedItemWrapper,
+.PlayerRows .SocialMenuRecentPlayersLazy .LazyLoadedItemWrapper,
+.PlayerRows .SocialMenuRequestsLazy .LazyLoadedItemWrapper {
+  display: flex;
+  flex-shrink: 0;
+  min-height: 2.7rem
+}
+
+@media(pointer:coarse) {
+
+  .PlayerRows .SocialMenuRecentPlayersLazy .LazyLoadedItemWrapper,
+  .PlayerRows .SocialMenuRequestsLazy .LazyLoadedItemWrapper {
+    min-height: 44px
+  }
+}
+
+.PlayerRows .PlayerRow {
+  align-items: center;
+  display: flex;
+  justify-content: flex-start;
+  min-width: 0;
+  width: 100%
+}
+
+.PlayerRows .PlayerRow .ProfilePreview {
+  flex-grow: 1;
+  min-width: 0
+}
+
+.PlayerRows .PlayerRow .PlayerRowActions {
+  align-items: center;
+  align-self: stretch;
+  display: flex;
+  flex-shrink: 0;
+  gap: .4rem;
+  justify-content: flex-end
+}
+
+@media(pointer:coarse) {
+  .PlayerRows .PlayerRow .PlayerRowActions {
+    gap: 8px
+  }
+}
+
+.PlayerRows .PlayerRow .PlayerRowActions .FriendRequestButton {
+  font-size: 1.1rem
+}
+
+@media(pointer:coarse) {
+  .PlayerRows .PlayerRow .PlayerRowActions .FriendRequestButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.PlayerRows .PlayerRow .PlayerRowActions .FriendRequestButton .ButtonBody {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  gap: .3em;
+  justify-content: center;
+  min-width: 1.8em;
+  padding: .4em
+}
+
+.PlayerRows .PlayerRow .PlayerRowActions .JoinFriendButton,
+.PlayerRows .PlayerRow .PlayerRowActions .PartyInviteFriendButton {
+  align-self: stretch;
+  font-size: 1.1rem
+}
+
+@media(pointer:coarse) {
+
+  .PlayerRows .PlayerRow .PlayerRowActions .JoinFriendButton,
+  .PlayerRows .PlayerRow .PlayerRowActions .PartyInviteFriendButton {
+    box-sizing: border-box;
+    min-width: 44px
+  }
+}
+
+.SocialSectionTitle {
+  align-items: baseline;
+  box-sizing: border-box;
+  color: #adadad;
+  display: flex;
+  flex: 0 0 auto;
+  font-size: 1rem;
+  font-weight: 700;
+  gap: .5rem;
+  letter-spacing: .06em;
+  position: relative;
+  text-transform: uppercase;
+  width: 100%;
+  z-index: 1
+}
+
+.SocialSectionTitle.SocialSectionTitleClickable {
+  cursor: pointer
+}
+
+@media(hover:hover) {
+  .SocialSectionTitle.SocialSectionTitleClickable:hover {
+    color: #f6f6f6
+  }
+}
+
+.SocialSectionTitle.SocialSectionTitleClickable.pad-focused {
+  color: #f6f6f6
+}
+
+@media(hover:none) {
+  .SocialSectionTitle.SocialSectionTitleClickable:active {
+    color: #f6f6f6
+  }
+}
+
+.SocialSectionTitle.SocialSectionTitleClickable[data-pressing] {
+  color: #ffb914;
+  transition: none
+}
+
+.SocialSectionTitle .SocialSectionTitleLabel {
+  min-width: 0;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.SocialSectionTitle:has(.SocialSectionTitlePills) {
+  align-items: center
+}
+
+.SocialSectionTitle .SocialSectionTitlePills {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  gap: .4rem;
+  min-height: 1.6rem
+}
+
+.SocialSectionTitle .SocialSectionTitleMeta {
+  flex-shrink: 0;
+  margin-left: auto
+}
+
+.SocialSectionTitle .SocialSectionTitleMeta .svg-inline--fa {
+  font-size: .8em;
+  margin-left: .2rem;
+  transform: rotate(90deg)
+}
+
+.SocialSectionTitle .SocialSectionTitleMeta .SocialSectionTitleLimit {
+  color: #ffce5b;
+  margin-left: .4rem
+}
+
+.SocialSectionTitle .SocialSectionTitleMeta .SocialSectionCount {
+  background-color: var(--SocialSectionAccent, #adadad);
+  box-sizing: border-box;
+  color: #171d33;
+  display: inline-block;
+  letter-spacing: 0;
+  min-width: 1.7em;
+  padding: .1em .45em;
+  text-align: center
+}
+
+.SocialSectionTitle .SocialSectionTitleMeta .SocialSectionCount.SocialSectionCountNone {
+  background-color: #171d33;
+  color: #adadad
+}
+
+.ConversationRow {
+  background: rgba(57, 73, 128, .4);
+  border-left: .3rem solid transparent;
+  cursor: pointer;
+  flex: 0 0 auto;
+  font-size: 1.2rem;
+  min-width: 0;
+  padding: .6rem .8rem;
+  text-align: left
+}
+
+@media(hover:hover) {
+  .ConversationRow:hover {
+    background: rgba(57, 73, 128, .6)
+  }
+}
+
+.ConversationRow.pad-focused {
+  background: rgba(57, 73, 128, .6)
+}
+
+@media(hover:none) {
+  .ConversationRow:active {
+    background: rgba(57, 73, 128, .6)
+  }
+}
+
+.ConversationRow.ConversationRowOpen {
+  background: #394980
+}
+
+.ConversationRow.ConversationRowUnread {
+  border-left-color: #ffb914
+}
+
+.ConversationRow .ConversationRowTop {
+  align-items: baseline;
+  display: flex;
+  gap: .6rem
+}
+
+.ConversationRow .ConversationRowName {
+  flex: 1 1;
+  font-weight: 700;
+  min-width: 0;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.ConversationRow .ConversationRowText,
+.ConversationRow .ConversationRowTime {
+  color: #d2d2d2
+}
+
+.ConversationRow .ConversationRowTime {
+  flex-shrink: 0;
+  font-size: .8em
+}
+
+.ConversationRow .ConversationRowText {
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.UiRequests {
+  align-items: flex-end;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  pointer-events: auto;
+  z-index: 1
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .UiRequests {
+    max-width: calc(65vw - 1rem)
+  }
+
+  .UiRequests .UiRequestText {
+    overflow-wrap: anywhere
+  }
+
+  .UiRequests .UiRequestText .TextFromServerEntityName {
+    white-space: normal
+  }
+}
+
+.UiRequests .UiRequestContainer.UiRequestContainer-exit {
+  opacity: 1;
+  pointer-events: none;
+  transform: translateX(0)
+}
+
+.UiRequests .UiRequestContainer.UiRequestContainer-exit-active {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(1.5rem);
+  transition: opacity .2s ease-in, transform .2s ease-in
+}
+
+.UiRequests .UiRequestContainer.RewardedAdUiRequestContainer {
+  animation: shake 3s infinite;
+  animation-delay: 6s
+}
+
+.UiRequests .UiRequestContainer.RewardedAdUiRequestContainer .UiRequest .UiRequestInner {
+  --boxEdgeColour: #ffb914;
+  isolation: isolate
+}
+
+.UiRequests .UiRequestContainer.RewardedAdUiRequestContainer .UiRequest .UiRequestInner:before {
+  animation: shine 4s linear infinite;
+  background: linear-gradient(110deg, #2e3a66, #2e3a66 2rem, #394980 0, #394980 4rem, #2e3a66 0, #2e3a66);
+  background-position: -4rem 0;
+  background-size: calc(200% + 4rem) 100%;
+  content: "";
+  inset: var(--boxRimWidth);
+  position: absolute;
+  z-index: -1
+}
+
+@keyframes shine {
+  0% {
+    background-position: -4rem 0
+  }
+
+  12.5% {
+    background-position: -100% 0
+  }
+
+  to {
+    background-position: -100% 0
+  }
+}
+
+.UiRequests .UiRequestContainer .UiRequest {
+  animation-duration: .25s;
+  animation-fill-mode: backwards;
+  animation-iteration-count: 1;
+  animation-name: topRightStackIn;
+  animation-timing-function: cubic-bezier(.2, .8, .2, 1)
+}
+
+.UiRequests .UiRequestContainer .UiRequest .UiRequestInner {
+  align-items: center;
+  display: flex;
+  gap: .5rem;
+  justify-content: flex-start;
+  overflow: hidden;
+  padding: .5rem 1rem .5rem .5rem;
+  position: relative
+}
+
+.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestOverlay {
+  align-items: center;
+  display: flex;
+  gap: 1rem;
+  height: 100%;
+  justify-content: center;
+  left: 0;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 2
+}
+
+.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestOverlay.UiRequestOverlayDefault {
+  background-color: transparent
+}
+
+.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestOverlay.UiRequestOverlayLoading {
+  background-color: rgba(46, 58, 102, .9);
+  font-size: 2rem
+}
+
+.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestOverlay.UiRequestOverlaySuccess {
+  background-color: rgba(46, 58, 102, .9)
+}
+
+.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestOverlay.UiRequestOverlaySuccess .UiRequestSuccessOverlayIcon {
+  font-size: 2rem;
+  position: relative
+}
+
+.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestOverlay.UiRequestOverlaySuccess .UiRequestSuccessOverlayText {
+  font-size: 1.3rem;
+  font-weight: 700
+}
+
+.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestLeft {
+  align-items: center;
+  display: flex;
+  font-size: 3rem;
+  height: 5rem;
+  justify-content: center;
+  width: 5rem
+}
+
+.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestRight {
+  align-items: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem
+}
+
+.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestRight .UiRequestText {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-right: auto;
+  padding: .25rem 1.25rem .25rem .4rem
+}
+
+.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestRight .UiRequestButtonList {
+  align-items: center;
+  display: flex;
+  gap: .5rem;
+  justify-content: center
+}
+
+.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestRight .UiRequestButtonList .UiRequestButton {
+  flex-grow: 1;
+  font-size: 1rem;
+  font-weight: 700
+}
+
+.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestRight .UiRequestButtonList .UiRequestButton .ButtonBody {
+  align-items: center;
+  display: flex;
+  gap: 1rem;
+  justify-content: center
+}
+
+.UiRequests .UiRequestContainer .UiRequest .UiRequestInner .UiRequestRight .UiRequestButtonList .UiRequestButton .KeyboardButtonRepresentation {
+  font-size: .8rem
+}
+
+@keyframes chestShake {
+  0% {
+    transform: translateX(-50%) rotate(6deg)
+  }
+
+  25% {
+    transform: translateX(-50%) rotate(-4deg)
+  }
+
+  50% {
+    transform: translateX(-50%) rotate(6deg)
+  }
+
+  75% {
+    transform: translateX(-50%) rotate(-4deg)
+  }
+
+  to {
+    transform: translateX(-50%) rotate(0)
+  }
+}
+
+@keyframes pop {
+  0% {
+    bottom: 0;
+    opacity: 0
+  }
+
+  to {
+    bottom: 1.5rem;
+    opacity: 0
+  }
+}
+
+.ChestContainer {
+  height: 5.5rem;
+  position: relative;
+  width: 5rem
+}
+
+.ChestContainer .ChestImage {
+  -ms-interpolation-mode: nearest-neighbor;
+  animation: chestShake .4s 3;
+  bottom: 0;
+  image-rendering: optimizeSpeed;
+  image-rendering: -o-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: optimize-contrast;
+  left: 50%;
+  position: absolute;
+  transform: translateX(-50%);
+  transform-origin: center center;
+  transition: width .2s;
+  width: 4rem
+}
+
+.ChestContainer .ChestImage.ChestImageSmall {
+  width: 2.5rem
+}
+
+.ChestContainer .ChestShine {
+  animation-delay: .2s;
+  animation-duration: .2s;
+  animation-fill-mode: backwards;
+  animation-iteration-count: 1;
+  animation-name: fadeInScaleUp;
+  bottom: 1rem;
+  clip-path: polygon(0 0, 100% 0, 70% 100%, 30% 100%);
+  height: 2.5rem;
+  isolation: isolate;
+  left: calc(50% - 1.9rem);
+  position: absolute;
+  width: 3.8rem
+}
+
+.ChestContainer .ChestShine .ChestShineBackground {
+  background: linear-gradient(0, rgba(255, 185, 20, .8), rgba(255, 185, 20, 0));
+  bottom: 0;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  width: 100%
+}
+
+.ChestContainer .RewardItemsContainer {
+  align-items: center;
+  display: flex;
+  gap: .4rem;
+  height: 3rem;
+  justify-content: center;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%
+}
+
+.ChestContainer .RewardItemsContainer .RewardItem {
+  font-size: 1.5rem;
+  height: 100%;
+  position: relative;
+  transform-origin: center bottom;
+  width: 0
+}
+
+.ChestContainer .RewardItemsContainer .RewardItem.RewardItemShow .TextFromServer {
+  bottom: .25rem;
+  opacity: 1
+}
+
+.ChestContainer .RewardItemsContainer .RewardItem .TextFromServer {
+  bottom: -1rem;
+  opacity: 0;
+  position: absolute;
+  transform: translateX(-50%);
+  transition: opacity .4s, bottom .4s;
+  transition-delay: .2s
+}
+
+.SaveProgressPopup .SaveProgressValue .SaveProgressHeader {
+  display: flex;
+  justify-content: center
+}
+
+.SaveProgressPopup .SaveProgressValue .SaveProgressBadge {
+  align-items: center;
+  background-color: rgba(255, 185, 20, .15);
+  color: #ffb914;
+  display: flex;
+  font-size: 2.6rem;
+  height: 5rem;
+  justify-content: center;
+  position: relative;
+  width: 5rem
+}
+
+.SaveProgressPopup .SaveProgressValue .SaveProgressBadge .SaveProgressBadgeCheck {
+  align-items: center;
+  background-color: rgba(255, 185, 20, .15);
+  background-color: #2e3a66;
+  bottom: -.6rem;
+  color: #ffb914;
+  color: #1dd06d;
+  display: flex;
+  font-size: 1.1rem;
+  height: 2rem;
+  justify-content: center;
+  position: absolute;
+  right: -.6rem;
+  width: 2rem
+}
+
+.SaveProgressPopup .SaveProgressValue .SaveProgressBody {
+  color: #d2d2d2;
+  font-size: 1.05rem;
+  line-height: 1.4;
+  text-align: center
+}
+
+.SaveProgressChip {
+  align-items: stretch;
+  animation-duration: .2s;
+  animation-fill-mode: backwards;
+  animation-iteration-count: 1;
+  animation-name: fadeInScaleUp;
+  display: flex;
+  gap: .3rem;
+  isolation: isolate;
+  justify-content: flex-end;
+  margin-top: .4rem;
+  pointer-events: auto
+}
+
+.SaveProgressChip .SaveProgressChipSave {
+  font-size: 1rem;
+  gap: .4rem;
+  padding: .3rem .8rem
+}
+
+@media(pointer:coarse) {
+  .SaveProgressChip .SaveProgressChipSave {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.SaveProgressChip .SaveProgressChipClose {
+  padding: .3rem .6rem
+}
+
+@media(pointer:coarse) {
+  .SaveProgressChip .SaveProgressChipClose {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.SaveProgressChip.SaveProgressChipOverMenu {
+  position: fixed;
+  right: calc(.6rem + env(safe-area-inset-right, 0px));
+  top: calc(4.5rem + env(safe-area-inset-top, 0px));
+  z-index: 21
+}
+
+.InGamePromptLuckySkinBlock {
+  font-size: 1.3rem
+}
+
+.InGamePromptHint {
+  color: #d2d2d2
+}
+
+.CosmeticPackGrantedIcon {
+  font-size: 1rem;
+  height: 3.9rem;
+  overflow: hidden;
+  position: relative;
+  width: 3.9rem
+}
+
 .UpdateLogPopupOuter {
   z-index: 21
 }
@@ -8549,62 +9665,6 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   aspect-ratio: 16/9;
   border: none;
   width: min(100%, 53.3333333333vh)
-}
-
-.ProfilePicture {
-  height: 1.5em;
-  position: relative;
-  width: 1.5em
-}
-
-.ProfilePicture:after {
-  content: "";
-  inset: .34em 0 -.34em;
-  position: absolute
-}
-
-.ProfilePicture.ProfilePictureLoading img {
-  opacity: 0
-}
-
-.ProfilePicture .LogoLoader {
-  font-size: .5em;
-  left: 50%;
-  position: absolute;
-  top: 50%;
-  transform: translate(-50%, -50%)
-}
-
-.ProfilePicture .ProfilePictureComponent {
-  height: auto;
-  left: 0;
-  opacity: 1;
-  pointer-events: none;
-  position: absolute;
-  top: .09em;
-  transform: translateX(-22%) translateY(-22%);
-  transition: opacity .2s;
-  width: 2.75em
-}
-
-.ProfilePicture .ProfilePictureComponent.ProfilePictureComponentSkin {
-  z-index: 1
-}
-
-.ProfilePicture .ProfilePictureComponent.ProfilePictureComponentEyes {
-  z-index: 2
-}
-
-.ProfilePicture .ProfilePictureComponent.ProfilePictureComponentEyebrows {
-  z-index: 3
-}
-
-.ProfilePicture .ProfilePictureComponent.ProfilePictureComponentHead {
-  z-index: 4
-}
-
-.ProfilePicture .ProfilePictureComponent.ProfilePictureComponentHat {
-  z-index: 5
 }
 
 .PaymentEntryIcon {
@@ -9053,68 +10113,6 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   }
 }
 
-.CharacterPreviewLoading {
-  contain: strict;
-  inset: 0;
-  pointer-events: none;
-  position: absolute;
-  transition: opacity .15s ease-out;
-  z-index: 1
-}
-
-.CharacterPreviewLoading.CharacterPreviewLoadingLeaving {
-  opacity: 0
-}
-
-.CharacterPreviewLoading .CharacterPreviewLoadingFigure {
-  background-color: #525252;
-  inset: 0;
-  -webkit-mask-position: center;
-  mask-position: center;
-  -webkit-mask-repeat: no-repeat;
-  mask-repeat: no-repeat;
-  -webkit-mask-size: auto 100%;
-  mask-size: auto 100%;
-  overflow: hidden;
-  position: absolute
-}
-
-.CharacterPreviewLoading .CharacterPreviewLoadingSweep {
-  animation: CharacterPreviewLoadingSweep ease-in-out infinite;
-  aspect-ratio: 1;
-  background: linear-gradient(100deg, transparent 30%, hsla(0, 0%, 96%, .22) 50%, transparent 70%);
-  height: 100%;
-  left: 50%;
-  position: absolute;
-  top: 0;
-  transform: translateX(-100%)
-}
-
-@media(prefers-reduced-motion:reduce) {
-  .CharacterPreviewLoading .CharacterPreviewLoadingSweep {
-    animation: none;
-    display: none
-  }
-}
-
-@keyframes CharacterPreviewLoadingSweep {
-  to {
-    transform: translateX(0)
-  }
-}
-
-:where(.CharCustomisationPreview) {
-  position: relative
-}
-
-:where(.CharCustomisationPreview)>canvas {
-  transition: opacity .15s ease-out
-}
-
-.CharCustomisationPreview.CharCustomisationPreviewLoading>canvas {
-  opacity: 0
-}
-
 .SocialCountBadge {
   align-items: center;
   box-sizing: border-box;
@@ -9440,6 +10438,10 @@ html[data-app-covered] .WholeAppWrapper .DailyDropBubble .DailyDropBubbleBlock {
   font-size: 1.6rem
 }
 
+.StoreWallet .StoreWalletShort {
+  display: none
+}
+
 .StoreWallet .StoreWalletPlusContainer {
   align-items: center;
   background-color: #c26e92;
@@ -9452,23 +10454,6 @@ html[data-app-covered] .WholeAppWrapper .DailyDropBubble .DailyDropBubbleBlock {
 .StoreWallet .StoreWalletPlusContainer .StoreWalletPlus {
   color: #fff;
   font-size: 1.2rem
-}
-
-.BlueButton.JoinDiscordWorldButton {
-  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66
-}
-
-.BlueButton.JoinDiscordWorldButton .svg-inline--fa,
-.BlueButton.JoinDiscordWorldButton.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.BlueButton.JoinDiscordWorldButton .svg-inline--fa path:only-of-type,
-.BlueButton.JoinDiscordWorldButton.svg-inline--fa path:only-of-type {
-  stroke: #2e3a66;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
 }
 
 .BlueButton.JoinDiscordWorldButton {
@@ -11016,6 +12001,12 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
   margin-left: auto
 }
 
+.PremiumCurrencyPurchase .PremiumCurrencyPurchaseLeftOver {
+  color: #d2d2d2;
+  font-size: max(1.4rem, 11px);
+  text-align: left
+}
+
 .PremiumCurrencyPurchase .PremiumCurrencyPurchaseNotice {
   font-size: 1.4rem;
   text-align: inherit
@@ -12112,184 +13103,6 @@ html[data-app-covered] .WholeAppWrapper .CosmeticShopDetail .CosmeticShopPurchas
   opacity: 1
 }
 
-.ProfilePreview {
-  align-items: stretch;
-  border-radius: 0;
-  cursor: pointer;
-  display: flex;
-  font-size: 1rem;
-  justify-content: flex-start;
-  min-width: 0;
-  overflow: visible;
-  position: relative;
-  transition: opacity .3s
-}
-
-@media(hover:hover) {
-  .ProfilePreview:hover {
-    background-color: rgba(57, 73, 128, .6)
-  }
-}
-
-.ProfilePreview.pad-focused {
-  background-color: rgba(57, 73, 128, .6)
-}
-
-@media(hover:none) {
-  .ProfilePreview:active {
-    background-color: rgba(57, 73, 128, .6)
-  }
-}
-
-.ProfilePreview .ProfilePreviewBackground {
-  border-radius: inherit;
-  font-size: .5em;
-  inset: 0;
-  opacity: .6;
-  pointer-events: none;
-  position: absolute;
-  z-index: 0
-}
-
-.ProfilePreview .ProfilePreviewBackground:after {
-  background-color: rgba(0, 0, 0, .5);
-  border-radius: inherit;
-  content: "";
-  inset: 0;
-  pointer-events: none;
-  position: absolute
-}
-
-.ProfilePreview .ProfilePreviewLeft {
-  border-radius: 0;
-  box-sizing: border-box;
-  flex-shrink: 0;
-  height: 2.7em;
-  pointer-events: none;
-  position: relative;
-  transform: translateY(-.5em);
-  width: 2.7em;
-  z-index: 1
-}
-
-.ProfilePreview .ProfilePreviewLeft .ProfilePreviewPFPHat {
-  align-items: flex-end;
-  display: flex;
-  height: auto;
-  justify-content: center;
-  left: 0;
-  position: absolute;
-  top: .3em;
-  transform: translateY(calc(-100% + .15em));
-  width: 100%
-}
-
-.ProfilePreview .ProfilePreviewLeft .ProfilePreviewPFP {
-  align-items: center;
-  background-position: 50%;
-  background-repeat: no-repeat;
-  background-size: contain;
-  display: flex;
-  font-size: 1.8em;
-  height: 100%;
-  justify-content: center;
-  width: 100%
-}
-
-.ProfilePreview .ProfilePreviewLeft .ProfilePreviewPFP .svg-inline--fa {
-  color: #d2d2d2;
-  font-size: .83em
-}
-
-.ProfilePreview .ProfilePreviewLeft .ProfilePreviewPFP .ProfilePicture {
-  z-index: 1
-}
-
-.ProfilePreview .ProfilePreviewLeft .ProfilePreviewStatusDot {
-  border: .2em solid #394980;
-  bottom: 0;
-  height: .6em;
-  position: absolute;
-  right: -.3em;
-  width: .6em;
-  z-index: 2
-}
-
-.ProfilePreview .ProfilePreviewTrailing {
-  align-items: center;
-  display: flex;
-  flex-shrink: 0;
-  margin-left: auto;
-  position: relative;
-  z-index: 1
-}
-
-.ProfilePreview .ProfilePreviewRight {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-around;
-  min-width: 0;
-  padding: 0 .5em;
-  pointer-events: none;
-  position: relative;
-  z-index: 1
-}
-
-.ProfilePreview .ProfilePreviewRight .ProfilePreviewName {
-  font-size: 1em;
-  font-weight: 700
-}
-
-.ProfilePreview .ProfilePreviewRight .ProfilePreviewStatus {
-  font-size: .8em;
-  font-weight: 700;
-  overflow-x: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap
-}
-
-.ProfilePreview .ProfilePreviewRight .ProfilePreviewRightError {
-  color: #d2d2d2;
-  font-size: 1em
-}
-
-.ProfilePreview.IsHomeScreen .ProfilePreviewStatus {
-  color: #5899f1
-}
-
-.ProfilePreview.IsPlaying .ProfilePreviewStatus {
-  color: #1dd06d
-}
-
-.ProfilePreview.IsInMatch .ProfilePreviewStatus {
-  color: #d2d2d2
-}
-
-.ProfilePreview.IsHomeScreen .ProfilePreviewLeft .ProfilePreviewStatusDot {
-  background-color: #5899f1
-}
-
-.ProfilePreview.IsInMatch .ProfilePreviewLeft .ProfilePreviewStatusDot,
-.ProfilePreview.IsPlaying .ProfilePreviewLeft .ProfilePreviewStatusDot {
-  background-color: #1dd06d
-}
-
-.ProfilePreview.IsOffline .ProfilePreviewLeft {
-  filter: brightness(60%)
-}
-
-.ProfilePreview.IsOffline .ProfilePreviewLeft .ProfilePreviewStatusDot {
-  background-color: #838383
-}
-
-.ProfilePreview.IsOffline .ProfilePreviewLeft .ProfilePreviewStatus {
-  color: #adadad
-}
-
-.ProfilePreview.IsOffline .ProfilePreviewRight {
-  filter: brightness(60%)
-}
-
 .StoreTierLabel {
   color: #d2d2d2;
   font-size: 1.1rem;
@@ -12754,7 +13567,8 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   object-fit: contain
 }
 
-.PremiumCurrencyBundle .PremiumCurrencyBundlePile .PremiumCurrencyBundleBonus {
+.PremiumCurrencyBundle .PremiumCurrencyBundlePile .PremiumCurrencyBundleBonus,
+.PremiumCurrencyBundle .PremiumCurrencyBundlePile .PremiumCurrencyBundleDiscount {
   background-color: #1dd06d;
   bottom: 0;
   color: #171d33;
@@ -12763,6 +13577,10 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   padding: .1rem .6rem;
   position: absolute;
   text-shadow: none
+}
+
+.PremiumCurrencyBundle .PremiumCurrencyBundlePile .PremiumCurrencyBundleDiscount {
+  transform: translateY(-125%)
 }
 
 .PremiumCurrencyBundle .PremiumCurrencyBundlePile .PremiumCurrencyBundleHeldBonus {
@@ -13694,11 +14512,17 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   display: flex;
   flex-direction: column;
   font-size: max(1.4rem, 13px);
-  gap: .6rem
+  gap: .6rem;
+  text-align: left
 }
 
 .SubscriptionManage .SubscriptionManageStatus {
   color: #fff
+}
+
+.SubscriptionManage .SubscriptionManageNote {
+  color: #d2d2d2;
+  font-size: max(1.1rem, 12px)
 }
 
 .SubscriptionManage .SubscriptionManageWarning {
@@ -14735,6 +15559,13 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   font-size: 1.1rem;
   height: 2.2rem;
   width: 2.2rem
+}
+
+.DragCover {
+  cursor: grabbing;
+  inset: 0;
+  position: fixed;
+  z-index: 5
 }
 
 .StoreRecipientStrip .StoreRecipientMeMenu {
@@ -15791,6 +16622,17 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   }
 }
 
+.AppUpdateHomeLine {
+  box-sizing: border-box;
+  color: #d2d2d2;
+  font-size: max(1.2rem, 11px);
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+  padding: .4rem .5rem;
+  text-align: center;
+  width: 100%
+}
+
 .SocialBarContainer {
   --collapsed-width: 5rem;
   --docked-width: 19rem;
@@ -15985,6 +16827,17 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 .SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarPeople::-webkit-scrollbar-thumb {
   background-color: #3c4b68;
   border-radius: 0
+}
+
+@media(pointer:coarse) {
+  .SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarPeople {
+    min-height: 12.1rem
+  }
+}
+
+.SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner:has(.AppUpdateHomeLine) .SocialBarPeople {
+  container: socialBarPeople/size;
+  min-height: 8.3rem
 }
 
 .SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarSection {
@@ -16247,6 +17100,14 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   font-size: 1rem
 }
 
+@container socialBarPeople (max-height: 12.1rem) {
+
+  .SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarFriends.SocialBarFriendsEmpty .SocialBarFriendsEmptyMessage .SocialBarFriendsEmptyText,
+  .SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarFriends.SocialBarFriendsEmpty .SocialBarFriendsPlaceholderRow+.SocialBarFriendsPlaceholderRow {
+    display: none
+  }
+}
+
 .SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarFooter {
   box-sizing: border-box;
   flex: 0 0 auto;
@@ -16394,6 +17255,11 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   }
 }
 
+.SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarFooter .AppUpdateHomeLine {
+  font-size: max(1rem, 11px);
+  padding-top: 0
+}
+
 .SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarFooter .HomeLinkButtons {
   padding: 0 .5rem
 }
@@ -16431,19 +17297,6 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   display: flex;
   height: 3.24rem;
   justify-content: center
-}
-
-@media(pointer:coarse) {
-  .OwnProfilePreview .OwnProfilePreviewEditSlot {
-    height: max(3.24rem, 44px);
-    position: relative
-  }
-
-  .OwnProfilePreview .OwnProfilePreviewEditSlot:before {
-    content: "";
-    inset: 0 0 0 min(0px, 100% - 44px);
-    position: absolute
-  }
 }
 
 .OwnProfilePreview .OwnProfilePreviewEdit {
@@ -16497,6 +17350,8 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   box-sizing: content-box;
   box-sizing: border-box;
   color: inherit;
+  color: #adadad;
+  cursor: pointer;
   display: flex;
   flex: none;
   font: inherit;
@@ -16509,23 +17364,8 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   text-align: inherit;
   text-shadow: inherit;
   text-transform: inherit;
+  transition: color .2s, background-color .2s;
   width: calc(max(1.6rem, 24px) + .55rem)
-}
-
-@media(pointer:coarse) {
-  .OwnProfilePreview .OwnProfilePreviewSettingsButton {
-    box-sizing: border-box;
-    justify-content: center;
-    min-height: 44px;
-    min-width: 44px;
-    padding-right: 0
-  }
-}
-
-.OwnProfilePreview .OwnProfilePreviewSettingsButton {
-  color: #adadad;
-  cursor: pointer;
-  transition: color .2s, background-color .2s
 }
 
 @media(hover:hover) {
@@ -16765,6 +17605,484 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   pointer-events: none
 }
 
+@media(pointer:coarse) {
+  .OwnProfilePreview {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(44px, 26%, 4.4rem);
+    padding: 0 1px 1px
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewTop {
+    display: contents
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCardWithEdit {
+    align-items: flex-start;
+    grid-area: 1/1/2/-1;
+    isolation: isolate;
+    margin-inline: -1px;
+    position: relative
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard:before {
+    content: "";
+    inset: 0;
+    position: absolute;
+    z-index: -1
+  }
+}
+
+@media(pointer:coarse)and (hover:hover) {
+  .OwnProfilePreview .OwnProfilePreviewCard:hover {
+    background-color: transparent
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard:hover:before {
+    background-color: rgba(57, 73, 128, .6)
+  }
+}
+
+@media(pointer:coarse) {
+  .OwnProfilePreview .OwnProfilePreviewCard.pad-focused {
+    background-color: transparent
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard.pad-focused:before {
+    background-color: rgba(57, 73, 128, .6)
+  }
+}
+
+@media(pointer:coarse)and (hover:none) {
+  .OwnProfilePreview .OwnProfilePreviewCard:active {
+    background-color: transparent
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard:active:before {
+    background-color: rgba(57, 73, 128, .6)
+  }
+}
+
+@media(pointer:coarse) {
+  .OwnProfilePreview .OwnProfilePreviewCard[data-pressing] {
+    background-color: transparent;
+    transition: none
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard[data-pressing]:before {
+    background-color: #3c4b68
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard:focus-visible {
+    outline: none
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard:focus-visible:after {
+    content: "";
+    inset: 0;
+    outline: 1px auto;
+    outline: 1px auto -webkit-focus-ring-color;
+    pointer-events: none;
+    position: absolute;
+    z-index: 1
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview {
+    align-items: center;
+    height: max(3.6rem, 41px);
+    padding-block: 0;
+    padding-inline: .45rem 0;
+    position: static
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .ProfilePreviewBackground {
+    bottom: auto;
+    height: max(3.6rem, 41px)
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .ProfilePicture {
+    font-size: 1.9rem
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .ProfilePreviewLeft {
+    margin-inline-end: -.2rem
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .ProfilePreviewRight {
+    flex: 0 1 auto;
+    justify-content: center;
+    min-width: 0;
+    padding: 0;
+    padding-inline-start: calc(.3rem + 2px)
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .ProfilePreviewName {
+    font-size: max(max(8px, .75rem), .95rem);
+    line-height: 1.12;
+    overflow: visible
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameWithTags {
+    display: flex;
+    gap: 0;
+    -webkit-mask-image: none;
+    mask-image: none;
+    max-width: 100%;
+    width: auto
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityName {
+    flex: 0 1 auto;
+    min-width: 0;
+    overflow: visible;
+    overflow-wrap: anywhere;
+    text-overflow: clip;
+    white-space: normal
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag {
+    align-items: center;
+    display: flex;
+    font-size: 1em;
+    justify-content: center;
+    margin-inline-end: .12em;
+    overflow: hidden;
+    transform: translateY(-.05em);
+    width: .76em
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag img,
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag svg {
+    display: block;
+    height: .74em;
+    margin: 0;
+    max-width: 100%;
+    width: auto
+  }
+
+  @supports(width:1cqw) {
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .ProfilePreviewName {
+      container-type: normal;
+      --oneLine: calc((var(--nameRoom)*0.99 - 3px)/(var(--nameEm, 1) + var(--badges, 0)*0.88 - 0.12));
+      --twoLines: min(1.1rem, 1.74 * var(--nameRoom)/var(--nameEm, 1), (max(8px, 0.75rem) - 0.99 * var(--nameRoom)/var(--nameEm, 1)) * 999);
+      font-size: clamp(max(8px, .75rem), max(var(--oneLine), var(--twoLines)), 1.35rem)
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityName,
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag {
+      --room: calc(var(--nameRoom)*0.998*99 - 297px - 1em*var(--nameEm, 1)*99 - 0.88em*var(--nth, 99)*99 + 11.88em)
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag {
+      margin-inline-end: clamp(0px, var(--room), .12em);
+      width: clamp(0px, var(--room), .76em)
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag:first-child {
+      --nth: 1
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag:nth-child(2) {
+      --nth: 2
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag:nth-child(3) {
+      --nth: 3
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag:nth-child(4) {
+      --nth: 4
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag:nth-child(5) {
+      --nth: 5
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag:nth-child(6) {
+      --nth: 6
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag:nth-child(7) {
+      --nth: 7
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag:nth-child(8) {
+      --nth: 8
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityName {
+      max-width: max(.5em*var(--nameEm, 1) + 1.05em, (.99*var(--nameRoom)/var(--nameEm, 1) - max(8px, .75rem))*9999);
+      word-break: break-all
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityName:not(:first-child) {
+      --nth: 1;
+      margin-inline-start: clamp(0px, var(--room), 3px - .12em)
+    }
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .OwnProfilePreviewLoginWarning {
+    margin-inline: 1px calc(-1.6px - max(1.05rem, 9px) - .4rem)
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .OwnProfilePreviewLoginWarning .OwnProfilePreviewLoginWarningIcon {
+    box-sizing: border-box;
+    font-size: 1.05rem;
+    padding: 0;
+    padding-inline-start: calc(.45rem - 1px);
+    width: calc(3.3rem - 1px)
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .OwnProfilePreviewLoginWarning .OwnProfilePreviewLoginWarningText {
+    font-size: .95rem;
+    padding-block: .35rem;
+    padding-inline: calc(.48rem + 2px) 3px
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewEditColumn {
+    --gearReach: clamp(0px, 44px - 3px - clamp(32px, 4rem, 44px), 4px);
+    align-items: center;
+    box-sizing: border-box;
+    flex-direction: row;
+    font-size: max(1.05rem, 9px);
+    height: calc(max(3.6rem, 41px) - var(--gearReach));
+    padding-block: var(--gearReach) 0;
+    padding-inline: .4rem 0;
+    position: relative;
+    width: calc(max(1.05rem, 9px) + .4rem + 2.6px);
+    z-index: 1
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewEditColumn[data-pressing] {
+    background-color: transparent;
+    transition: none
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewEditColumn:before {
+    content: "";
+    inset-block: min(0px, 100% - 44px) 0;
+    inset-inline: min(0px, 100% - 33px) calc(-.5rem - var(--boxEdgeWidth));
+    position: absolute
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewEditSlot {
+    height: auto
+  }
+
+  .OwnProfilePreview.OwnProfilePreviewNoPen .OwnProfilePreviewLoginWarning {
+    margin-inline-end: 1px
+  }
+
+  @supports(width:1cqw) {
+    .OwnProfilePreview {
+      --nameRoom: calc(100cqw - 4.19rem - 4.6px - max(1.05rem, 9px))
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCardWithEdit {
+      container-type: inline-size
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard {
+      flex: 0 1 auto
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .OwnProfilePreviewLoginWarning {
+      margin-inline: 1px calc(1px - 100cqw);
+      width: calc(100cqw - 2px)
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewEditColumn {
+      flex-basis: calc(max(1.05rem, 9px) + 0.4rem + 2.6px);
+      flex-grow: 1;
+      flex-shrink: 0;
+      max-width: 44px
+    }
+
+    .OwnProfilePreview.OwnProfilePreviewNoPen {
+      --nameRoom: calc(100cqw - 3.79rem - 4.6px)
+    }
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewSettingsButton,
+  .OwnProfilePreview .SocialBarWallet {
+    background-color: rgba(60, 75, 104, .75);
+    border-top: 1px solid hsla(0, 0%, 96%, .2);
+    box-sizing: border-box;
+    color: #fff;
+    grid-row: 2;
+    height: clamp(32px, 4rem, 44px)
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewSettingsButton[data-pressing],
+  .OwnProfilePreview .SocialBarWallet[data-pressing] {
+    background-color: #3c4b68;
+    color: #ffb914;
+    filter: brightness(1.3);
+    transition: none
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewSettingsButton {
+    border-inline-start: 1px solid hsla(0, 0%, 96%, .3);
+    font-size: max(1.15rem, 10px);
+    grid-column: 2;
+    justify-content: center;
+    padding: 0;
+    position: relative;
+    width: auto
+  }
+
+  .OwnProfilePreview .SocialBarWallet {
+    align-items: center;
+    grid-column: 1;
+    padding-block: 0;
+    padding-inline: .45rem 4px
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet {
+    gap: clamp(4px, .4rem, 6px);
+    min-width: 0
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .PremiumCurrencyAmountBalance {
+    flex: none;
+    font-size: 1.05rem;
+    gap: .2rem;
+    line-height: 1;
+    padding: 0
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .PremiumCurrencyAmountBalance .CurrencyIcon {
+    height: 1.35rem;
+    width: 1.35rem
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .PremiumCurrencyAmountBalance .CurrencyAmountPending {
+    width: 3.15em
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .PremiumCurrencyAmountBalance .CurrencyAmountPending:after {
+    animation: ownProfilePreviewSkeletonPulse 1.5s ease-in-out infinite alternate;
+    background-color: hsla(0, 0%, 96%, .15);
+    content: "";
+    height: .72em;
+    inset: calc(50% - .36em) 0 auto;
+    transform: none
+  }
+}
+
+@media(pointer:coarse)and (prefers-reduced-motion:reduce) {
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .PremiumCurrencyAmountBalance .CurrencyAmountPending:after {
+    animation: none
+  }
+}
+
+@media(pointer:coarse) {
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletAmount {
+    align-items: center;
+    display: flex
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletExact,
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletShort {
+    transform: translateY(.045em)
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletExact:not(:last-child) {
+    font-size: 0;
+    letter-spacing: 0
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletShort {
+    display: block
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletPlusContainer {
+    flex: none;
+    height: max(1.5rem, 12px);
+    width: max(1.5rem, 12px)
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletPlusContainer .StoreWalletPlus {
+    font-size: 1.1rem
+  }
+
+  @supports(width:1cqw) {
+    .OwnProfilePreview .SocialBarWallet .StoreWallet {
+      container-type: inline-size
+    }
+
+    .OwnProfilePreview .SocialBarWallet .StoreWallet .PremiumCurrencyAmountBalance {
+      --amountRoom: calc(100cqw - 3.05rem - clamp(4px, 0.4rem, 6px));
+      font-size: 1.35rem
+    }
+
+    .OwnProfilePreview .SocialBarWallet .StoreWallet .PremiumCurrencyAmountBalance .CurrencyAmountPending {
+      width: min(3.15em, var(--amountRoom))
+    }
+
+    .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletExact,
+    .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletShort {
+      font-size: min(1.35rem, var(--amountRoom)/var(--amountEm))
+    }
+
+    .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletExact:not(:last-child) {
+      --fits: calc((var(--amountRoom) - 10px*var(--amountEm))*999);
+      font-size: clamp(0px, var(--fits), min(1.35rem, var(--amountRoom)/var(--amountEm)));
+      letter-spacing: clamp(0px, var(--fits), .03rem)
+    }
+
+    .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletShort {
+      --exactMissing: calc((10px*var(--exactEm) - var(--amountRoom))*999);
+      font-size: clamp(0px, var(--exactMissing), min(1.35rem, var(--amountRoom)/var(--amountEm)));
+      letter-spacing: clamp(0px, var(--exactMissing), .03rem)
+    }
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewSettingsButton:before {
+    content: "";
+    inset: calc(-1px - clamp(0px, 44px - 3px - clamp(32px, 4rem, 44px), 4px)) 0 calc(-1px + var(--boxStripDepth)*-1 + var(--boxEdgeWidth)*-1);
+    inset-inline-end: calc(-1px - var(--boxEdgeWidth));
+    position: absolute
+  }
+
+  .OwnProfilePreview.OwnProfilePreviewGuest .OwnProfilePreviewSettingsButton:before {
+    top: -1px
+  }
+
+  .OwnProfilePreview.OwnProfilePreviewGuest .OwnProfilePreviewEditColumn {
+    --gearReach: 0px
+  }
+
+  .OwnProfilePreview.OwnProfilePreviewNoWallet .OwnProfilePreviewSettingsButton {
+    border-inline-start: none;
+    grid-column: 1/-1
+  }
+
+  .OwnProfilePreview.OwnProfilePreviewLoading .OwnProfilePreviewSkeletonRow {
+    box-sizing: border-box;
+    gap: calc(.16rem + 2px);
+    height: max(3.6rem, 41px);
+    padding: 0;
+    padding-inline: .53rem 0
+  }
+
+  .OwnProfilePreview.OwnProfilePreviewLoading .OwnProfilePreviewSkeletonAvatar {
+    flex-basis: auto;
+    height: 2.97rem;
+    margin: 0;
+    width: 3.1rem
+  }
+
+  .OwnProfilePreview.OwnProfilePreviewLoading .OwnProfilePreviewSkeletonName {
+    height: 1.512rem;
+    width: 12rem
+  }
+
+  .OwnProfilePreview.OwnProfilePreviewLoading .OwnProfilePreviewSkeletonEdit {
+    height: max(1.05rem, 9px);
+    width: max(1.05rem, 9px)
+  }
+}
+
 @keyframes ownProfilePreviewSkeletonPulse {
   0% {
     opacity: .45
@@ -16792,7 +18110,7 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   gap: .5rem
 }
 
-.PlayWithFriendsButton .PlayWithFriendsButtonCount {
+.PlayWithFriendsButton:not(.NewButton) .PlayWithFriendsButtonCount {
   color: #d2d2d2
 }
 
@@ -17266,107 +18584,6 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 @media(hover:none) {
   .PartyBar .PartyInformation .PartyInformationMembers .ProfilePreview:active {
     background-color: rgba(57, 73, 128, .6)
-  }
-}
-
-.PlayerRows {
-  min-width: 0;
-  position: relative;
-  width: 100%;
-  z-index: 0
-}
-
-.PlayerRows,
-.PlayerRows .PartyInviteFriendsLazy,
-.PlayerRows .SocialBarFriendsLazy,
-.PlayerRows .SocialMenuFriendsLazy,
-.PlayerRows .SocialMenuRecentPlayersLazy,
-.PlayerRows .SocialMenuRequestsLazy {
-  display: flex;
-  flex-direction: column;
-  gap: .5rem
-}
-
-.PlayerRows .PartyInviteFriendsLazy .LazyLoadedItemWrapper,
-.PlayerRows .SocialBarFriendsLazy .LazyLoadedItemWrapper,
-.PlayerRows .SocialMenuFriendsLazy .LazyLoadedItemWrapper,
-.PlayerRows .SocialMenuRecentPlayersLazy .LazyLoadedItemWrapper,
-.PlayerRows .SocialMenuRequestsLazy .LazyLoadedItemWrapper {
-  display: flex;
-  flex-shrink: 0;
-  min-height: 2.7rem
-}
-
-@media(pointer:coarse) {
-
-  .PlayerRows .SocialMenuRecentPlayersLazy .LazyLoadedItemWrapper,
-  .PlayerRows .SocialMenuRequestsLazy .LazyLoadedItemWrapper {
-    min-height: 44px
-  }
-}
-
-.PlayerRows .PlayerRow {
-  align-items: center;
-  display: flex;
-  justify-content: flex-start;
-  min-width: 0;
-  width: 100%
-}
-
-.PlayerRows .PlayerRow .ProfilePreview {
-  flex-grow: 1;
-  min-width: 0
-}
-
-.PlayerRows .PlayerRow .PlayerRowActions {
-  align-items: center;
-  align-self: stretch;
-  display: flex;
-  flex-shrink: 0;
-  gap: .4rem;
-  justify-content: flex-end
-}
-
-@media(pointer:coarse) {
-  .PlayerRows .PlayerRow .PlayerRowActions {
-    gap: 8px
-  }
-}
-
-.PlayerRows .PlayerRow .PlayerRowActions .FriendRequestButton {
-  font-size: 1.1rem
-}
-
-@media(pointer:coarse) {
-  .PlayerRows .PlayerRow .PlayerRowActions .FriendRequestButton {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.PlayerRows .PlayerRow .PlayerRowActions .FriendRequestButton .ButtonBody {
-  align-items: center;
-  box-sizing: border-box;
-  display: flex;
-  gap: .3em;
-  justify-content: center;
-  min-width: 1.8em;
-  padding: .4em
-}
-
-.PlayerRows .PlayerRow .PlayerRowActions .JoinFriendButton,
-.PlayerRows .PlayerRow .PlayerRowActions .PartyInviteFriendButton {
-  align-self: stretch;
-  font-size: 1.1rem
-}
-
-@media(pointer:coarse) {
-
-  .PlayerRows .PlayerRow .PlayerRowActions .JoinFriendButton,
-  .PlayerRows .PlayerRow .PlayerRowActions .PartyInviteFriendButton {
-    box-sizing: border-box;
-    min-width: 44px
   }
 }
 
@@ -17850,98 +19067,6 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   }
 }
 
-.SocialSectionTitle {
-  align-items: baseline;
-  box-sizing: border-box;
-  color: #adadad;
-  display: flex;
-  flex: 0 0 auto;
-  font-size: 1rem;
-  font-weight: 700;
-  gap: .5rem;
-  letter-spacing: .06em;
-  position: relative;
-  text-transform: uppercase;
-  width: 100%;
-  z-index: 1
-}
-
-.SocialSectionTitle.SocialSectionTitleClickable {
-  cursor: pointer
-}
-
-@media(hover:hover) {
-  .SocialSectionTitle.SocialSectionTitleClickable:hover {
-    color: #f6f6f6
-  }
-}
-
-.SocialSectionTitle.SocialSectionTitleClickable.pad-focused {
-  color: #f6f6f6
-}
-
-@media(hover:none) {
-  .SocialSectionTitle.SocialSectionTitleClickable:active {
-    color: #f6f6f6
-  }
-}
-
-.SocialSectionTitle.SocialSectionTitleClickable[data-pressing] {
-  color: #ffb914;
-  transition: none
-}
-
-.SocialSectionTitle .SocialSectionTitleLabel {
-  min-width: 0;
-  overflow-x: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap
-}
-
-.SocialSectionTitle:has(.SocialSectionTitlePills) {
-  align-items: center
-}
-
-.SocialSectionTitle .SocialSectionTitlePills {
-  align-items: center;
-  display: flex;
-  flex-shrink: 0;
-  gap: .4rem;
-  min-height: 1.6rem
-}
-
-.SocialSectionTitle .SocialSectionTitleMeta {
-  flex-shrink: 0;
-  margin-left: auto
-}
-
-.SocialSectionTitle .SocialSectionTitleMeta .svg-inline--fa {
-  font-size: .8em;
-  margin-left: .2rem;
-  transform: rotate(90deg)
-}
-
-.SocialSectionTitle .SocialSectionTitleMeta .SocialSectionTitleLimit {
-  color: #ffce5b;
-  margin-left: .4rem
-}
-
-.SocialSectionTitle .SocialSectionTitleMeta .SocialSectionCount {
-  background-color: var(--SocialSectionAccent, #adadad);
-  box-sizing: border-box;
-  color: #171d33;
-  display: inline-block;
-  letter-spacing: 0;
-  min-width: 1.7em;
-  padding: .1em .45em;
-  text-align: center
-}
-
-.SocialSectionTitle .SocialSectionTitleMeta .SocialSectionCount.SocialSectionCountNone {
-  background-color: #171d33;
-  color: #adadad
-}
-
 .PartyQrScan {
   align-items: center;
   display: flex;
@@ -18075,150 +19200,6 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 .LeftGamePromptCard.LeftGamePromptCardInFlow .PlayerRows {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr))
-}
-
-.GameBackgroundScreen.ReportBackgroundScreen {
-  background-color: rgba(23, 29, 51, .6);
-  z-index: 17
-}
-
-.GameBackgroundScreen.ReportBackgroundScreen .ReportPanel {
-  --popupPadding: 1.5rem;
-  color: #fff;
-  max-width: 80vw;
-  padding: var(--popupPadding);
-  text-align: center
-}
-
-.PromptGenericPopup.ReportCard {
-  display: flex;
-  flex-direction: column;
-  font-size: 1.25rem;
-  max-height: calc(100vh - 5rem);
-  max-height: calc(100dvh - 5rem);
-  max-width: none;
-  width: min(50rem, 80vw)
-}
-
-.PromptGenericPopup.ReportCard>* {
-  flex-shrink: 0
-}
-
-.PromptGenericPopup.ReportCard .PromptGenericPopupSubtitle {
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  display: -webkit-box;
-  margin-bottom: 1rem;
-  overflow: hidden;
-  overflow-wrap: anywhere;
-  padding-bottom: 0
-}
-
-.PromptGenericPopup.ReportCard .ReportCardReasons {
-  flex-shrink: 1;
-  min-height: 0;
-  overflow-y: auto
-}
-
-.PromptGenericPopup.ReportCard .ReportCardReasons .ReportCardReasonColumns {
-  column-count: 2;
-  column-gap: 1.5rem;
-  margin: 0 auto;
-  max-width: 100%;
-  text-align: left;
-  width: -moz-fit-content;
-  width: fit-content
-}
-
-.PromptGenericPopup.ReportCard .ReportCardReasons .ReportCardReasonColumns.OneColumn {
-  columns: auto
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .PromptGenericPopup.ReportCard .ReportCardReasons .ReportCardReasonColumns {
-    columns: auto
-  }
-}
-
-.PromptGenericPopup.ReportCard .ReportCardReasons .ReportCardReason {
-  align-items: flex-start;
-  break-inside: avoid;
-  cursor: pointer;
-  display: flex;
-  gap: .75rem;
-  line-height: 1.3;
-  padding: .375rem 0;
-  page-break-inside: avoid
-}
-
-.PromptGenericPopup.ReportCard .ReportCardReasons .ReportCardReason input {
-  accent-color: #ffb914;
-  flex-shrink: 0;
-  font-size: inherit;
-  height: 1em;
-  margin: .15em 0 0;
-  width: 1em
-}
-
-.PromptGenericPopup.ReportCard .ReportCardDetails {
-  box-sizing: border-box;
-  font-size: inherit;
-  height: calc(4.5em + 1rem + 2px);
-  line-height: 1.5;
-  margin-top: 1rem;
-  padding: .5rem;
-  resize: none;
-  text-align: left;
-  width: 100%
-}
-
-@media(orientation:landscape)and (max-height:500px) {
-  .PromptGenericPopup.ReportCard .ReportCardDetails {
-    height: calc(3em + 1rem + 2px)
-  }
-}
-
-.PromptGenericPopup.ReportCard .ReportCardDetailsNeeded {
-  color: #d2d2d2;
-  display: flex;
-  gap: 1rem;
-  justify-content: space-between;
-  padding-top: .25rem
-}
-
-.PromptGenericPopup.ReportCard .ReportCardDetailsNeeded .ReportCardDetailsCount {
-  flex-shrink: 0;
-  font-size: .85em
-}
-
-.PromptGenericPopup.ReportCard .ReportCardNote,
-.PromptGenericPopup.ReportKeyBox .ReportCardNote {
-  color: #ffd572;
-  padding-top: 1rem
-}
-
-.PromptGenericPopup.ReportThanks .ReportThanksSupport {
-  padding-top: .75rem
-}
-
-.PromptGenericPopup.ReportKeyBox .ReportKeyRow {
-  align-items: center;
-  display: flex;
-  font-size: 1.25rem;
-  gap: 1.5rem;
-  justify-content: center
-}
-
-.PromptGenericPopup.ReportKeyBox .ReportKeyRow .ReportKeyInner {
-  overflow-x: auto;
-  padding: .5rem;
-  -webkit-user-select: all;
-  user-select: all;
-  white-space: nowrap
-}
-
-.PromptGenericPopup.ReportKeyBox .ReportKeyRow .ReportKeyCopyButton .ButtonBody {
-  padding: .75rem 1.5rem
 }
 
 .PurchaseProtectionPopupScreen>.MiddleScreenPopupBackground {
@@ -20435,20 +21416,6 @@ html[data-app-covered=skipped] .WholeAppWrapper {
   z-index: 17
 }
 
-.RotateScreenPrompt {
-  font-size: min(10rem, 13vw)
-}
-
-.RotateScreenPrompt .ForceRotateIcon {
-  font-size: min(15rem, 20vw);
-  padding-bottom: min(5rem, 6.5vw)
-}
-
-.ForceRotateIcon {
-  font-size: 15rem;
-  padding-bottom: 5rem
-}
-
 .ForceRotateScrollIcon {
   display: flex;
   filter: invert(100%);
@@ -20471,10 +21438,6 @@ html[data-app-covered=skipped] .WholeAppWrapper {
 
 .ForceRotateScrollScreenText {
   font-size: 8rem
-}
-
-.ForceBackgroundExitRotateWrapper {
-  margin-top: 2rem
 }
 
 .ForceRotateBackgroundExit {
@@ -21933,19 +22896,70 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 
 .GameThumbnailDiscoverability {
   align-items: flex-start;
-  background: rgba(23, 29, 51, .75);
   display: flex;
-  flex-direction: column;
   font-family: Consolas, Courier New, monospace;
-  gap: .15rem;
+  gap: .25rem;
+  justify-content: space-between;
   left: 0;
   line-height: 1.2;
-  max-width: 100%;
-  padding: .2rem .35rem .3rem;
   pointer-events: none;
   position: absolute;
   top: 0;
+  width: 100%;
   z-index: 4
+}
+
+.GameThumbnailDiscoverability .GameThumbnailDiscoverabilityScores {
+  align-items: flex-start;
+  background: rgba(23, 29, 51, .75);
+  display: flex;
+  flex-direction: column;
+  gap: .15rem;
+  max-width: 100%;
+  min-width: 0;
+  padding: .2rem .35rem .3rem
+}
+
+.GameThumbnailDiscoverability .GameThumbnailDiscoverabilityPill {
+  align-items: center;
+  background: rgba(23, 29, 51, .85);
+  color: #f6f6f6;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  font-size: .6rem;
+  margin: 1.75rem .25rem 0 0;
+  max-width: 6.5rem;
+  padding: .2rem .3rem .25rem;
+  text-align: center
+}
+
+.GameThumbnailDiscoverability .GameThumbnailDiscoverabilityPill .GameThumbnailDiscoverabilityPillValue {
+  color: #ffb914;
+  font-size: 1rem;
+  font-weight: 700
+}
+
+@container (max-width: 17rem) {
+  .GameThumbnailDiscoverability {
+    flex-direction: column-reverse
+  }
+
+  .GameThumbnailDiscoverability .GameThumbnailDiscoverabilityPill {
+    align-items: baseline;
+    column-gap: .2rem;
+    flex-flow: row wrap;
+    font-size: max(.5rem, 5px);
+    justify-content: center;
+    line-height: 1.1;
+    margin: 0;
+    max-width: none;
+    padding: .1rem .2rem
+  }
+
+  .GameThumbnailDiscoverability .GameThumbnailDiscoverabilityPill .GameThumbnailDiscoverabilityPillValue {
+    font-size: .8rem
+  }
 }
 
 .GameThumbnailDiscoverability .GameThumbnailDiscoverabilityHeadline {
@@ -22327,8 +23341,7 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 .ProfileCardHost .ProfileCard .ProfileCardInfo .ProfileCardActions .ProfileCardPrimaryActions .ProfileCardGiftButton {
   --boxBackground: #f38ab6;
   --boxRimColour: #f38ab6;
-  --boxStripColour: #aa617f;
-  --buttonTextColour: #492937
+  --boxStripColour: #aa617f
 }
 
 .ProfileCardHost .ProfileCard .ProfileCardInfo .ProfileCardActions .ProfileCardSecondaryRow {
@@ -22754,12 +23767,22 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 .NotificationToasts.NotificationToasts-page {
   position: fixed;
   right: calc(1rem + var(--notchRight));
-  top: calc(7rem + var(--notchTop));
+  top: max(7rem + var(--notchTop), var(--toastsClearTop, 0px));
   z-index: 16
 }
 
 .NotificationToasts.NotificationToasts-page.NotificationToastsCornerClear {
-  top: calc(1rem + var(--notchTop))
+  top: max(1rem + var(--notchTop), var(--toastsClearTop, 0px))
+}
+
+html.InventoryAdUnderToasts .NotificationToasts.NotificationToasts-page {
+  top: calc(max(7rem, var(--inventory-ad-height) + .25rem) + var(--notchTop))
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  html.InventoryAdUnderToasts .NotificationToasts.NotificationToasts-page {
+    top: calc(var(--InGameHeaderRowsHeight, 2.5rem) + .75rem + var(--inventory-ad-height) + var(--notchTop))
+  }
 }
 
 .NotificationToasts.NotificationToasts-inGame {
@@ -22906,11 +23929,37 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 }
 
 .NotificationToasts .NotificationToast.NotificationToastNamed .NotificationToastText .NotificationToastStatus {
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
   color: #d2d2d2;
-  overflow-wrap: break-word
+  display: -webkit-box;
+  overflow-wrap: break-word;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  white-space: normal
 }
 
-.NotificationToasts .NotificationToast.NotificationToastNamed .NotificationToastText .NotificationToastStatus,
+.NotificationToasts .NotificationToast.NotificationToastNamed .NotificationToastText .NotificationToastMessageText {
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  display: -webkit-box;
+  overflow-wrap: anywhere;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  white-space: normal
+}
+
+.NotificationToasts .NotificationToast.NotificationToastNamed .NotificationToastText .NotificationToastMessageText:not(:last-child) {
+  display: block;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
 .NotificationToasts .NotificationToast.SeasonPassTierReachedToast.NotificationToastNamed .NotificationToastText .NotificationToastName {
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
@@ -22938,6 +23987,10 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   align-items: center;
   display: flex;
   gap: .6rem
+}
+
+.NotificationToasts .NotificationToast .NotificationToastButtons .NotificationToastButton .KeyboardButtonRepresentation {
+  margin-block: -.35rem
 }
 
 .NotificationToasts .NotificationToast .NotificationToastButtons .NotificationToastButton.NotificationToastAnswer {
@@ -23105,6 +24158,111 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   .NotificationToasts .NotificationToast.PurchasedToast .PurchasedToastShine:after {
     animation: none
   }
+}
+
+.NotificationToasts .NpsToast .NotificationToastButtons .NotificationToastButton {
+  max-width: 8rem
+}
+
+.NotificationToasts .NpsToast .NotificationToastButtons .NotificationToastButton .ButtonBody {
+  text-align: center;
+  white-space: normal
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup {
+  --popupPadding: 1rem;
+  box-sizing: border-box;
+  max-width: calc(100vw - 2rem - var(--notchLeft) - var(--notchRight));
+  width: calc(574px + 2rem)
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner {
+  --columnGap: 1.25rem;
+  align-items: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: var(--columnGap)
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsQuestionTitle {
+  text-wrap: balance;
+  font-size: max(1.6rem, 16px)
+}
+
+@media(max-width:400px) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsQuestionTitle {
+    padding-left: .75rem
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsScores {
+  grid-gap: 8px 4px;
+  display: grid;
+  gap: 8px 4px;
+  grid-template-columns: repeat(11, minmax(0, 1fr))
+}
+
+@media(max-width:567px), (orientation:portrait)and (max-width:600px) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsScores {
+    grid-template-columns: repeat(6, minmax(0, 1fr))
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsScores .NpsScore {
+  box-sizing: border-box;
+  font-size: max(1.25rem, 16px);
+  height: 44px;
+  min-width: 0
+}
+
+@media(pointer:coarse) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsScores .NpsScore:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsScores .NpsScore .ButtonBody {
+  padding-left: 0;
+  padding-right: 0
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsEnds {
+  color: #d2d2d2;
+  display: flex;
+  font-size: max(1rem, 12px);
+  gap: 1rem;
+  justify-content: space-between;
+  margin-top: .6rem
+}
+
+@media(max-width:567px), (orientation:portrait)and (max-width:600px) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsEnds {
+    padding-right: calc(16.66667% + .66667px)
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsEnds>:last-child {
+  text-align: right
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsEnds>:first-child {
+  text-align: left
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsSuggestions {
+  color: #d2d2d2;
+  font-size: max(1.1rem, 13px)
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsSuggestions .TextLinkButton {
+  font-size: inherit
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsDone {
+  font-size: max(1.4rem, 16px);
+  min-height: 48px
 }
 
 .NotificationToasts.NotificationToasts-inGame .PlayRequestTopBar {
@@ -27093,21 +28251,7 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   height: 2.4rem;
   justify-content: center;
   min-width: 0;
-  position: relative;
-  text-shadow: -1px -1px 0 #28335a, -1px 0 0 #28335a, -1px 1px 0 #28335a, 0 -1px 0 #28335a, 0 0 0 #28335a, 0 1px 0 #28335a, 1px -1px 0 #28335a, 1px 0 0 #28335a, 1px 1px 0 #28335a
-}
-
-.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarButton .svg-inline--fa,
-.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarButton.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarButton .svg-inline--fa path:only-of-type,
-.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarButton.svg-inline--fa path:only-of-type {
-  stroke: #28335a;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
+  position: relative
 }
 
 @media(pointer:coarse) {
@@ -27230,21 +28374,7 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
 .ClassicHomeActionBar .ClassicHomeActionBarParty .PlayWithFriendsButton {
   font-size: 1.2rem;
   height: 2.4rem;
-  min-height: 0;
-  text-shadow: -1px -1px 0 #28335a, -1px 0 0 #28335a, -1px 1px 0 #28335a, 0 -1px 0 #28335a, 0 0 0 #28335a, 0 1px 0 #28335a, 1px -1px 0 #28335a, 1px 0 0 #28335a, 1px 1px 0 #28335a
-}
-
-.ClassicHomeActionBar .ClassicHomeActionBarParty .PlayWithFriendsButton .svg-inline--fa,
-.ClassicHomeActionBar .ClassicHomeActionBarParty .PlayWithFriendsButton.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.ClassicHomeActionBar .ClassicHomeActionBarParty .PlayWithFriendsButton .svg-inline--fa path:only-of-type,
-.ClassicHomeActionBar .ClassicHomeActionBarParty .PlayWithFriendsButton.svg-inline--fa path:only-of-type {
-  stroke: #28335a;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
+  min-height: 0
 }
 
 @media(pointer:coarse) {

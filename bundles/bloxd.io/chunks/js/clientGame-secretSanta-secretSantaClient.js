@@ -1,226 +1,226 @@
 export const id = 30;
 export const ids = [30];
 export const modules = {
-  42900: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => qZ,
-      e: () => hZ,
-      g: () => KZ,
-      i: () => nZ,
-      l: () => CZ,
-      o: () => oZ,
-      q: () => zZ
+  42840: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => fh,
+      g: () => Kh,
+      i: () => Th,
+      l: () => wh,
+      m: () => Wh,
+      o: () => mh,
+      p: () => Xh
     });
-    var aZ = QZ(39794),
-      sZ = QZ(4607),
-      GZ = QZ(4610),
-      pZ = QZ(13327),
-      yZ = QZ(1900),
-      rZ = QZ(7099),
-      NZ = QZ(74),
-      gZ = QZ(92),
-      IZ = QZ(1395);
+    var xh = Bh(39752),
+      Vh = Bh(4905),
+      kh = Bh(4907),
+      Oh = Bh(13446),
+      vh = Bh(1910),
+      Zh = Bh(7166),
+      Rh = Bh(52),
+      nh = Bh(66),
+      oh = Bh(1364);
 
-    function CZ() {
-      var ZZ;
-      return (0, yZ.k)(sZ.d, (0, sZ.u)()), (0, IZ.jsx)(IZ.Fragment, {
-        children: null === (ZZ = (0, sZ.u)()) || void 0 === ZZ ? void 0 : ZZ.content
+    function Wh() {
+      var hh;
+      return (0, vh.i)(Vh.g, (0, Vh.F)()), (0, oh.jsx)(oh.Fragment, {
+        children: null === (hh = (0, Vh.F)()) || void 0 === hh ? void 0 : hh.content
       })
     }
 
-    function KZ(ZZ) {
-      var fZ;
+    function Th(hh) {
+      var bh;
       let {
-        show: QZ
-      } = ZZ;
-      (0, yZ.k)(sZ.d, (0, sZ.u)());
-      const rZ = null === (fZ = (0, sZ.u)()) || void 0 === fZ ? void 0 : fZ.menu;
-      return (0, NZ.useEffect)((() => {
-        var ZZ;
-        QZ || (null === rZ || void 0 === rZ || null === (ZZ = rZ.onClose) || void 0 === ZZ || ZZ.call(rZ), (0, GZ.o)())
-      }), [QZ, rZ]), (0, NZ.useEffect)((() => QZ ? (0, pZ.e)(GZ.v, GZ.e) : void 0), [QZ]), (0, IZ.jsx)(aZ.b, {
-        showing: QZ,
+        show: Bh
+      } = hh;
+      (0, vh.i)(Vh.g, (0, Vh.F)());
+      const Zh = null === (bh = (0, Vh.F)()) || void 0 === bh ? void 0 : bh.menu;
+      return (0, Rh.useEffect)((() => {
+        var hh;
+        Bh || (null === Zh || void 0 === Zh || null === (hh = Zh.onClose) || void 0 === hh || hh.call(Zh), (0, kh.k)())
+      }), [Bh, Zh]), (0, Rh.useEffect)((() => Bh ? (0, Oh.h)(kh.r, kh.c) : void 0), [Bh]), (0, oh.jsx)(xh.b, {
+        showing: Bh,
         globallyUniqueKey: "clientGameMenu",
-        children: null === rZ || void 0 === rZ ? void 0 : rZ.content
+        children: null === Zh || void 0 === Zh ? void 0 : Zh.content
       })
     }
-    const vZ = new Map;
+    const Hh = new Map;
 
-    function uZ(ZZ) {
-      let fZ = vZ.get(ZZ);
-      return fZ || (fZ = new rZ.c, vZ.set(ZZ, fZ)), fZ
+    function th(hh) {
+      let bh = Hh.get(hh);
+      return bh || (bh = new Zh.c, Hh.set(hh, bh)), bh
     }
 
-    function qZ(ZZ) {
+    function fh(hh) {
       let {
-        placement: fZ = "bottom"
-      } = ZZ;
-      const QZ = (0, NZ.useRef)(null);
-      return (0, NZ.useLayoutEffect)((() => uZ(fZ).claim(QZ.current)), [fZ]), (0, IZ.jsx)("div", {
-        ref: QZ,
-        id: `clientGameHud-${fZ}`,
+        placement: bh = "bottom"
+      } = hh;
+      const Bh = (0, Rh.useRef)(null);
+      return (0, Rh.useLayoutEffect)((() => th(bh).claim(Bh.current)), [bh]), (0, oh.jsx)("div", {
+        ref: Bh,
+        id: `clientGameHud-${bh}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function zZ(ZZ) {
-      return (0, rZ.d)(uZ(ZZ))
+    function Xh(hh) {
+      return (0, Zh.g)(th(hh))
     }
 
-    function hZ(ZZ) {
+    function Kh(hh) {
       let {
-        children: fZ,
-        placement: QZ = "bottom"
-      } = ZZ;
-      const aZ = zZ(QZ);
-      return aZ ? (0, gZ.createPortal)(fZ, aZ) : null
+        children: bh,
+        placement: Bh = "bottom"
+      } = hh;
+      const xh = Xh(Bh);
+      return xh ? (0, nh.createPortal)(bh, xh) : null
     }
-    const oZ = new rZ.c;
+    const mh = new Zh.c;
 
-    function nZ() {
-      const ZZ = (0, rZ.d)(oZ);
-      return (0, IZ.jsx)("div", {
+    function wh() {
+      const hh = (0, Zh.g)(mh);
+      return (0, oh.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === ZZ ? void 0 : {
-          "--top-hud-floor": `${ZZ}px`
+        style: null === hh ? void 0 : {
+          "--top-hud-floor": `${hh}px`
         },
-        children: (0, IZ.jsx)(qZ, {
+        children: (0, oh.jsx)(fh, {
           placement: "topCentre"
         })
       })
     }
   },
-  42797: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => eZ,
-      e: () => WZ,
-      h: () => SZ,
-      i: () => bZ,
-      k: () => AZ
+  42753: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => dh,
+      c: () => Qh,
+      e: () => Lh,
+      i: () => ih,
+      k: () => Yh
     });
-    var aZ = QZ(74),
-      sZ = QZ(1360),
-      GZ = QZ.n(sZ),
-      pZ = QZ(5412),
-      yZ = QZ(481),
-      rZ = QZ(4573),
-      NZ = QZ(6879),
-      gZ = QZ(23),
-      IZ = QZ(2671),
-      CZ = QZ(34),
-      KZ = QZ(2696),
-      vZ = QZ(20),
-      uZ = QZ(2602),
-      qZ = QZ(1845),
-      zZ = QZ(13483),
-      hZ = QZ(2626),
-      oZ = QZ(1509),
-      nZ = QZ(42804),
-      JZ = QZ(1395);
-    const cZ = 7e3;
+    var xh = Bh(52),
+      Vh = Bh(1326),
+      kh = Bh.n(Vh),
+      Oh = Bh(5606),
+      vh = Bh(429),
+      Zh = Bh(4869),
+      Rh = Bh(6946),
+      nh = Bh(23),
+      oh = Bh(2678),
+      Wh = Bh(34),
+      Th = Bh(2706),
+      Hh = Bh(19),
+      th = Bh(2607),
+      fh = Bh(1851),
+      Xh = Bh(13600),
+      Kh = Bh(2625),
+      mh = Bh(1467),
+      wh = Bh(42760),
+      lh = Bh(1364);
+    const Ch = 7e3;
 
-    function bZ() {
+    function ih() {
       const {
-        loadingOverlayVisible: ZZ,
-        menuStack: fZ
-      } = (0, vZ.p)(["loadingOverlayVisible", "menuStack"]), QZ = (0, NZ.e)();
-      return ZZ || fZ.length > 0 || QZ
+        loadingOverlayVisible: hh,
+        menuStack: bh
+      } = (0, Hh.m)(["loadingOverlayVisible", "menuStack"]), Bh = (0, Rh.d)();
+      return hh || bh.length > 0 || Bh
     }
 
-    function AZ(ZZ, fZ, QZ) {
-      const sZ = (0, aZ.useRef)(QZ);
-      sZ.current = QZ;
-      const GZ = (0, aZ.useRef)({
-        card: ZZ,
+    function Yh(hh, bh, Bh) {
+      const Vh = (0, xh.useRef)(Bh);
+      Vh.current = Bh;
+      const kh = (0, xh.useRef)({
+        card: hh,
         ms: 0
       });
-      (0, aZ.useEffect)((() => {
-        if (fZ || null === ZZ) return;
-        GZ.current.card !== ZZ && (GZ.current = {
-          card: ZZ,
+      (0, xh.useEffect)((() => {
+        if (bh || null === hh) return;
+        kh.current.card !== hh && (kh.current = {
+          card: hh,
           ms: 0
         });
-        const QZ = GZ.current,
-          aZ = performance.now(),
-          pZ = setTimeout((() => {
-            sZ.current()
-          }), cZ - QZ.ms);
+        const Bh = kh.current,
+          xh = performance.now(),
+          Oh = setTimeout((() => {
+            Vh.current()
+          }), Ch - Bh.ms);
         return () => {
-          clearTimeout(pZ), QZ.ms += performance.now() - aZ
+          clearTimeout(Oh), Bh.ms += performance.now() - xh
         }
-      }), [fZ, ZZ])
+      }), [bh, hh])
     }
-    const WZ = (0, aZ.memo)((function() {
+    const Qh = (0, xh.memo)((function() {
       const {
-        isTouchScreen: ZZ
-      } = (0, vZ.p)(["isTouchScreen"]), fZ = (0, qZ.w)();
-      (0, pZ.b)();
-      const QZ = (0, rZ.i)("showBasicMovementControls"),
-        [sZ, NZ] = (0, aZ.useState)("movement"),
-        IZ = "movement" === sZ,
-        KZ = fZ && !1 !== QZ;
-      (0, aZ.useEffect)((() => {
-        "padActions" !== sZ || KZ || NZ("done")
-      }), [sZ, KZ]);
-      const uZ = bZ();
-      AZ("done" === sZ ? null : sZ, uZ, (() => {
-        NZ("movement" === sZ && (0, qZ.k)() ? "padActions" : "done")
+        isTouchScreen: hh
+      } = (0, Hh.m)(["isTouchScreen"]), bh = (0, fh.w)();
+      (0, Oh.b)();
+      const Bh = (0, Zh.h)("showBasicMovementControls"),
+        [Vh, Rh] = (0, xh.useState)("movement"),
+        oh = "movement" === Vh,
+        Th = bh && !1 !== Bh;
+      (0, xh.useEffect)((() => {
+        "padActions" !== Vh || Th || Rh("done")
+      }), [Vh, Th]);
+      const th = ih();
+      Yh("done" === Vh ? null : Vh, th, (() => {
+        Rh("movement" === Vh && (0, fh.i)() ? "padActions" : "done")
       }));
-      const zZ = CZ.j.getItem(yZ.fc) > 2,
-        hZ = (!ZZ || fZ) && IZ && !1 !== QZ,
-        oZ = "padActions" === sZ && KZ,
-        cZ = (0, aZ.useRef)(null);
-      (0, nZ.d)(!zZ && !uZ && hZ, cZ), (0, nZ.d)(!zZ && !uZ && oZ);
-      const WZ = !zZ && hZ;
-      return (0, aZ.useEffect)((() => {
-        WZ && !uZ && gZ.l.jI("controlsTutorialShown", "movement")
-      }), [WZ, uZ]), zZ ? (0, JZ.jsx)(MZ, {
+      const Xh = Wh.e.getItem(vh.rc) > 2,
+        Kh = (!hh || bh) && oh && !1 !== Bh,
+        mh = "padActions" === Vh && Th,
+        Ch = (0, xh.useRef)(null);
+      (0, wh.f)(!Xh && !th && Kh, Ch), (0, wh.f)(!Xh && !th && mh);
+      const Qh = !Xh && Kh;
+      return (0, xh.useEffect)((() => {
+        Qh && !th && nh.i.OW("controlsTutorialShown", "movement")
+      }), [Qh, th]), Xh ? (0, lh.jsx)(Ih, {
         showingMovementControls: !1
-      }) : (0, JZ.jsxs)(JZ.Fragment, {
-        children: [hZ ? (0, JZ.jsxs)("div", {
-          ref: cZ,
-          className: GZ()("ControlsTutorialDiv", {
-            Covered: uZ
+      }) : (0, lh.jsxs)(lh.Fragment, {
+        children: [Kh ? (0, lh.jsxs)("div", {
+          ref: Ch,
+          className: kh()("ControlsTutorialDiv", {
+            Covered: th
           }),
-          children: [(0, JZ.jsx)(SZ, {}), (0, JZ.jsx)(eZ, {
+          children: [(0, lh.jsx)(Lh, {}), (0, lh.jsx)(dh, {
             header: "Sprint",
             noaAction: "sprint"
-          }), (0, JZ.jsx)(eZ, {
+          }), (0, lh.jsx)(dh, {
             header: "Jump",
             noaAction: "jump"
           })]
-        }) : null, oZ && (0, JZ.jsx)(LZ, {
-          covered: uZ
-        }), (0, JZ.jsx)(MZ, {
-          showingMovementControls: "done" !== sZ
+        }) : null, mh && (0, lh.jsx)(ph, {
+          covered: th
+        }), (0, lh.jsx)(Ih, {
+          showingMovementControls: "done" !== Vh
         })]
       })
     }));
 
-    function SZ() {
-      const ZZ = (0, qZ.w)();
-      return (0, JZ.jsxs)("div", {
+    function Lh() {
+      const hh = (0, fh.w)();
+      return (0, lh.jsxs)("div", {
         className: "KeyControlDiv",
-        children: [(0, JZ.jsx)("div", {
+        children: [(0, lh.jsx)("div", {
           className: "KeyHeader",
           children: "Move"
-        }), ZZ && (0, JZ.jsx)(uZ.b, {
+        }), hh && (0, lh.jsx)(th.e, {
           noaAction: "forward"
-        }), !ZZ && (0, JZ.jsxs)(JZ.Fragment, {
-          children: [(0, JZ.jsx)("div", {
+        }), !hh && (0, lh.jsxs)(lh.Fragment, {
+          children: [(0, lh.jsx)("div", {
             className: "WasdKeysTopRow",
-            children: (0, JZ.jsx)(uZ.b, {
+            children: (0, lh.jsx)(th.e, {
               noaAction: "forward"
             })
-          }), (0, JZ.jsxs)("div", {
+          }), (0, lh.jsxs)("div", {
             className: "WasdKeysBottomRow",
-            children: [(0, JZ.jsx)(uZ.b, {
+            children: [(0, lh.jsx)(th.e, {
               noaAction: "left"
-            }), (0, JZ.jsx)(uZ.b, {
+            }), (0, lh.jsx)(th.e, {
               noaAction: "backward"
-            }), (0, JZ.jsx)(uZ.b, {
+            }), (0, lh.jsx)(th.e, {
               noaAction: "right"
             })]
           })]
@@ -228,124 +228,124 @@ export const modules = {
       })
     }
 
-    function LZ(ZZ) {
+    function ph(hh) {
       let {
-        covered: fZ
-      } = ZZ;
+        covered: bh
+      } = hh;
       const {
-        t: QZ
-      } = (0, oZ.J)(), aZ = (0, rZ.i)("useInventory");
-      return (0, JZ.jsxs)("div", {
-        className: GZ()("ControlsTutorialDiv", {
-          Covered: fZ
+        t: Bh
+      } = (0, mh.D)(), xh = (0, Zh.h)("useInventory");
+      return (0, lh.jsxs)("div", {
+        className: kh()("ControlsTutorialDiv", {
+          Covered: bh
         }),
-        children: [(0, JZ.jsx)(eZ, {
-          header: QZ("controller:tutorialMine"),
+        children: [(0, lh.jsx)(dh, {
+          header: Bh("controller:tutorialMine"),
           noaAction: "primary-fire"
-        }), (0, JZ.jsx)(eZ, {
-          header: QZ("controller:tutorialPlace"),
+        }), (0, lh.jsx)(dh, {
+          header: Bh("controller:tutorialPlace"),
           noaAction: "alt-fire"
-        }), !1 !== aZ && (0, JZ.jsx)(eZ, {
-          header: QZ("controller:tutorialInventory"),
+        }), !1 !== xh && (0, lh.jsx)(dh, {
+          header: Bh("controller:tutorialInventory"),
           noaAction: "OpenInventory"
-        }), (0, JZ.jsx)(eZ, {
-          header: QZ("controller:tutorialPause"),
+        }), (0, lh.jsx)(dh, {
+          header: Bh("controller:tutorialPause"),
           noaAction: "OpenSettings"
         })]
       })
     }
 
-    function eZ(ZZ) {
+    function dh(hh) {
       let {
-        header: fZ,
-        noaAction: QZ
-      } = ZZ;
-      return (0, JZ.jsxs)("div", {
+        header: bh,
+        noaAction: Bh
+      } = hh;
+      return (0, lh.jsxs)("div", {
         className: "KeyControlDiv",
-        children: [(0, JZ.jsx)("div", {
+        children: [(0, lh.jsx)("div", {
           className: "KeyHeader",
-          children: fZ
-        }), (0, JZ.jsx)(uZ.b, {
-          noaAction: QZ
+          children: bh
+        }), (0, lh.jsx)(th.e, {
+          noaAction: Bh
         })]
       })
     }
 
-    function MZ(ZZ) {
+    function Ih(hh) {
       let {
-        showingMovementControls: fZ
-      } = ZZ;
+        showingMovementControls: bh
+      } = hh;
       const {
-        isTouchScreen: QZ
-      } = (0, vZ.p)(["isTouchScreen"]), sZ = (0, qZ.w)(), GZ = (0, hZ.b)("OpenShop"), [pZ, yZ] = (0, aZ.useState)(!1), NZ = `SeenShopControls|${(0,KZ.f)("connectedGame",(ZZ=>ZZ.gameNameWithVariation))}`, uZ = () => (!(0, qZ.k)() || null !== (0, zZ.e)("OpenShop")) && !CZ.j.getItem(NZ) && IZ.c.get("shopInfo") && !fZ, oZ = () => (yZ(!0), CZ.j.setItem(NZ, !0), (0, qZ.k)() || gZ.l.jI("showShopTouchTutorial"), setTimeout((() => {
-        yZ(!1)
+        isTouchScreen: Bh
+      } = (0, Hh.m)(["isTouchScreen"]), Vh = (0, fh.w)(), kh = (0, Kh.e)("OpenShop"), [Oh, vh] = (0, xh.useState)(!1), Rh = `SeenShopControls|${(0,Th.j)("connectedGame",(hh=>hh.gameNameWithVariation))}`, th = () => (!(0, fh.i)() || null !== (0, Xh.e)("OpenShop")) && !Wh.e.getItem(Rh) && oh.c.get("shopInfo") && !bh, mh = () => (vh(!0), Wh.e.setItem(Rh, !0), (0, fh.i)() || nh.i.OW("showShopTouchTutorial"), setTimeout((() => {
+        vh(!1)
       }), 7e3));
-      (0, aZ.useEffect)((() => {
-        let ZZ;
-        const fZ = gZ.l.subscribe("showShopTutorial", (() => {
-          uZ() && (ZZ = oZ())
+      (0, xh.useEffect)((() => {
+        let hh;
+        const bh = nh.i.subscribe("showShopTutorial", (() => {
+          th() && (hh = mh())
         }));
         return () => {
-          clearTimeout(ZZ), gZ.l.unsubscribe(fZ)
+          clearTimeout(hh), nh.i.unsubscribe(bh)
         }
-      }), [fZ]);
-      const nZ = (0, aZ.useRef)();
-      return (0, rZ.g)("currencyAmounts", (ZZ => {
-        if (uZ()) {
-          let QZ = !1;
-          const aZ = IZ.c.get("shopInfo");
-          for (const sZ in aZ) {
-            for (const GZ in aZ[sZ].items) {
-              var fZ;
-              const pZ = aZ[sZ].items[GZ];
-              if (void 0 !== pZ.currency && ZZ[pZ.currency] && pZ.cost <= ZZ[pZ.currency].amount && (null === (fZ = pZ.hidden) || void 0 === fZ || !fZ)) {
-                QZ = !0;
+      }), [bh]);
+      const wh = (0, xh.useRef)();
+      return (0, Zh.g)("currencyAmounts", (hh => {
+        if (th()) {
+          let Bh = !1;
+          const xh = oh.c.get("shopInfo");
+          for (const Vh in xh) {
+            for (const kh in xh[Vh].items) {
+              var bh;
+              const Oh = xh[Vh].items[kh];
+              if (void 0 !== Oh.currency && hh[Oh.currency] && Oh.cost <= hh[Oh.currency].amount && (null === (bh = Oh.hidden) || void 0 === bh || !bh)) {
+                Bh = !0;
                 break
               }
             }
-            if (QZ) break
+            if (Bh) break
           }
-          QZ && (nZ.current = oZ())
+          Bh && (wh.current = mh())
         }
-      })), (0, aZ.useEffect)((() => () => {
-        clearTimeout(nZ.current)
-      }), [fZ]), !pZ || sZ && !GZ ? null : (0, JZ.jsx)("div", {
+      })), (0, xh.useEffect)((() => () => {
+        clearTimeout(wh.current)
+      }), [bh]), !Oh || Vh && !kh ? null : (0, lh.jsx)("div", {
         className: "ControlsTutorialDiv",
-        children: QZ && !sZ ? null : (0, JZ.jsx)(eZ, {
+        children: Bh && !Vh ? null : (0, lh.jsx)(dh, {
           header: "Shop",
           noaAction: "OpenShop"
         })
       })
     }
   },
-  42885: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => uZ,
-      e: () => vZ,
-      f: () => oZ,
-      h: () => zZ,
-      j: () => hZ,
-      m: () => qZ,
-      o: () => KZ
+  42818: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => th,
+      e: () => Hh,
+      f: () => mh,
+      g: () => Xh,
+      i: () => Kh,
+      m: () => fh,
+      n: () => Th
     });
-    var aZ = QZ(74),
-      sZ = QZ(1360),
-      GZ = QZ.n(sZ),
-      pZ = QZ(42878),
-      yZ = QZ(23),
-      rZ = QZ(4548),
-      NZ = QZ(1588),
-      gZ = QZ(6829),
-      IZ = QZ(42893),
-      CZ = QZ(1395);
+    var xh = Bh(52),
+      Vh = Bh(1326),
+      kh = Bh.n(Vh),
+      Oh = Bh(42815),
+      vh = Bh(23),
+      Zh = Bh(4843),
+      Rh = Bh(1552),
+      nh = Bh(6915),
+      oh = Bh(42824),
+      Wh = Bh(1364);
 
-    function KZ(ZZ, fZ) {
-      const QZ = (0, aZ.useRef)(null);
-      return (0, aZ.useLayoutEffect)((() => (pZ.n.set(ZZ, QZ.current, fZ), () => {
-        pZ.n.set(ZZ, null)
-      })), [ZZ, fZ]), QZ
+    function Th(hh, bh) {
+      const Bh = (0, xh.useRef)(null);
+      return (0, xh.useLayoutEffect)((() => (Oh.j.set(hh, Bh.current, bh), () => {
+        Oh.j.set(hh, null)
+      })), [hh, bh]), Bh
     }
-    const vZ = {
+    const Hh = {
         Crouch: "C",
         Jump: "J",
         Use: "U",
@@ -356,358 +356,358 @@ export const modules = {
         Zoom: "Z",
         Drop: "D"
       },
-      uZ = (0, aZ.forwardRef)((function(ZZ, fZ) {
+      th = (0, xh.forwardRef)((function(hh, bh) {
         let {
-          slot: QZ,
-          canvasZone: sZ = !1,
-          lit: pZ = !1,
-          label: rZ,
-          className: NZ,
-          children: IZ,
-          ...KZ
-        } = ZZ;
-        return (0, aZ.useEffect)((() => (yZ.l.jI(gZ.c), gZ.l)), []), (0, CZ.jsx)("div", {
-          ref: fZ,
-          className: GZ()("TouchKeyHit", `TouchSlot${QZ}`, NZ, {
-            CanvasZone: sZ
+          slot: Bh,
+          canvasZone: Vh = !1,
+          lit: Oh = !1,
+          label: Zh,
+          className: Rh,
+          children: oh,
+          ...Th
+        } = hh;
+        return (0, xh.useEffect)((() => (vh.i.OW(nh.c), nh.q)), []), (0, Wh.jsx)("div", {
+          ref: bh,
+          className: kh()("TouchKeyHit", `TouchSlot${Bh}`, Rh, {
+            CanvasZone: Vh
           }),
-          ...KZ,
-          children: (0, CZ.jsxs)("div", {
-            className: GZ()("TouchKey", {
-              Lit: pZ,
-              Labelled: void 0 !== rZ
+          ...Th,
+          children: (0, Wh.jsxs)("div", {
+            className: kh()("TouchKey", {
+              Lit: Oh,
+              Labelled: void 0 !== Zh
             }),
-            children: [IZ, void 0 !== rZ && (0, CZ.jsx)("span", {
+            children: [oh, void 0 !== Zh && (0, Wh.jsx)("span", {
               className: "TouchKeyLabel",
-              children: rZ
+              children: Zh
             })]
           })
         })
       }));
 
-    function qZ(ZZ, fZ) {
-      (0, aZ.useEffect)((() => () => {
-        fZ.current && (fZ.current = !1, (0, rZ.t)(ZZ, !1, {
+    function fh(hh, bh) {
+      (0, xh.useEffect)((() => () => {
+        bh.current && (bh.current = !1, (0, Zh.A)(hh, !1, {
           isTrusted: !0,
           timeStamp: performance.now()
         }))
       }), [])
     }
 
-    function zZ(ZZ) {
-      const fZ = fZ => QZ => {
-        (0, NZ.h)(QZ.currentTarget, fZ), ZZ(fZ, QZ.nativeEvent)
+    function Xh(hh) {
+      const bh = bh => Bh => {
+        (0, Rh.h)(Bh.currentTarget, bh), hh(bh, Bh.nativeEvent)
       };
       return {
-        onPointerDown: fZ(!0),
-        onPointerUp: fZ(!1),
-        onPointerCancel: fZ(!1)
+        onPointerDown: bh(!0),
+        onPointerUp: bh(!1),
+        onPointerCancel: bh(!1)
       }
     }
 
-    function hZ(ZZ, fZ) {
-      const QZ = (0, aZ.useRef)(!1);
-      qZ(ZZ, QZ);
-      const sZ = (0, aZ.useRef)(null),
-        GZ = (fZ, aZ) => {
-          fZ && QZ.current && (0, rZ.t)(ZZ, !1, aZ), QZ.current = fZ, (0, rZ.t)(ZZ, fZ, aZ)
+    function Kh(hh, bh) {
+      const Bh = (0, xh.useRef)(!1);
+      fh(hh, Bh);
+      const Vh = (0, xh.useRef)(null),
+        kh = (bh, xh) => {
+          bh && Bh.current && (0, Zh.A)(hh, !1, xh), Bh.current = bh, (0, Zh.A)(hh, bh, xh)
         },
-        pZ = () => {
-          QZ.current && (sZ.current && (0, NZ.h)(sZ.current, !1), GZ(!1, {
+        Oh = () => {
+          Bh.current && (Vh.current && (0, Rh.h)(Vh.current, !1), kh(!1, {
             isTrusted: !0,
             timeStamp: performance.now()
           }))
         };
-      (0, aZ.useEffect)((() => {
-        fZ || pZ()
-      }), [fZ]);
-      const yZ = (0, IZ.d)(pZ, {
+      (0, xh.useEffect)((() => {
+        bh || Oh()
+      }), [bh]);
+      const vh = (0, oh.d)(Oh, {
         pressesOnPointerDown: !0
       });
       return {
-        keyRef: sZ,
+        keyRef: Vh,
         handlers: {
-          ...yZ,
-          ...zZ(GZ)
+          ...vh,
+          ...Xh(kh)
         }
       }
     }
 
-    function oZ(ZZ, fZ) {
-      return ZZ.filter((ZZ => null !== ZZ)).slice(0, fZ.length).map(((ZZ, QZ) => {
-        const sZ = fZ[QZ];
-        return (0, CZ.jsx)(aZ.Fragment, {
-          children: ZZ.render(sZ)
-        }, `${ZZ.id}:${sZ}`)
+    function mh(hh, bh) {
+      return hh.filter((hh => null !== hh)).slice(0, bh.length).map(((hh, Bh) => {
+        const Vh = bh[Bh];
+        return (0, Wh.jsx)(xh.Fragment, {
+          children: hh.render(Vh)
+        }, `${hh.id}:${Vh}`)
       }))
     }
   },
-  39794: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => GZ
+  39752: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => kh
     });
-    var aZ = QZ(7458),
-      sZ = QZ(7450);
+    var xh = Bh(7502),
+      Vh = Bh(7492);
 
-    function GZ(ZZ) {
+    function kh(hh) {
       let {
-        children: fZ,
-        showing: QZ,
-        globallyUniqueKey: GZ,
-        alwaysMountChildren: pZ = !1,
-        doGameplayStartStopOnShow: yZ = !0,
-        keepsMovement: rZ = !1
-      } = ZZ;
-      return (0, sZ.b)(!0, QZ, GZ, rZ), (0, aZ.c)(yZ, QZ), QZ || pZ ? fZ : null
+        children: bh,
+        showing: Bh,
+        globallyUniqueKey: kh,
+        alwaysMountChildren: Oh = !1,
+        doGameplayStartStopOnShow: vh = !0,
+        keepsMovement: Zh = !1
+      } = hh;
+      return (0, Vh.b)(!0, Bh, kh, Zh), (0, xh.c)(vh, Bh), Bh || Oh ? bh : null
     }
   },
-  42804: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => rZ,
-      d: () => yZ,
-      f: () => NZ
+  42760: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Zh,
+      f: () => vh,
+      g: () => Rh
     });
-    var aZ = QZ(74);
-    const sZ = new Set,
-      GZ = new Set;
+    var xh = Bh(52);
+    const Vh = new Set,
+      kh = new Set;
 
-    function pZ() {
-      for (const ZZ of GZ) ZZ()
+    function Oh() {
+      for (const hh of kh) hh()
     }
 
-    function yZ(ZZ) {
-      let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-        QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      (0, aZ.useEffect)((() => ZZ ? function() {
-        const ZZ = {
+    function vh(hh) {
+      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      (0, xh.useEffect)((() => hh ? function() {
+        const hh = {
           element: arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null
         };
-        return sZ.add(ZZ), pZ(), () => {
-          sZ.delete(ZZ) && pZ()
+        return Vh.add(hh), Oh(), () => {
+          Vh.delete(hh) && Oh()
         }
-      }(fZ) : void 0), [ZZ, fZ]), (0, aZ.useEffect)((() => {
-        ZZ && pZ()
-      }), [ZZ, QZ])
+      }(bh) : void 0), [hh, bh]), (0, xh.useEffect)((() => {
+        hh && Oh()
+      }), [hh, Bh])
     }
 
-    function rZ() {
-      const ZZ = [];
+    function Zh() {
+      const hh = [];
       for (const {
-          element: QZ
+          element: Bh
         }
-        of sZ) {
-        var fZ;
-        if (null === QZ) return {
+        of Vh) {
+        var bh;
+        if (null === Bh) return {
           anywhere: !0,
           boxes: []
         };
-        const aZ = null === (fZ = QZ.current) || void 0 === fZ ? void 0 : fZ.getBoundingClientRect();
-        aZ && aZ.width > 0 && ZZ.push(aZ)
+        const xh = null === (bh = Bh.current) || void 0 === bh ? void 0 : bh.getBoundingClientRect();
+        xh && xh.width > 0 && hh.push(xh)
       }
       return {
         anywhere: !1,
-        boxes: ZZ
+        boxes: hh
       }
     }
 
-    function NZ(ZZ) {
-      return GZ.add(ZZ), () => {
-        GZ.delete(ZZ)
+    function Rh(hh) {
+      return kh.add(hh), () => {
+        kh.delete(hh)
       }
     }
   },
-  42893: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => pZ
+  42824: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Oh
     });
-    var aZ = QZ(74);
-    const sZ = new Set;
+    var xh = Bh(52);
+    const Vh = new Set;
 
-    function GZ(ZZ) {
-      const fZ = new Set(Array.from(ZZ.touches, (ZZ => ZZ.identifier)));
-      for (const QZ of sZ) {
-        for (const ZZ of QZ.ids) fZ.has(ZZ) || QZ.ids.delete(ZZ);
-        if (0 === QZ.ids.size) {
-          sZ.delete(QZ);
-          QZ.pressesOnPointerDown && "touchstart" === ZZ.type && Array.from(ZZ.changedTouches).some((ZZ => ZZ.target instanceof Node && QZ.element.contains(ZZ.target))) || QZ.release()
+    function kh(hh) {
+      const bh = new Set(Array.from(hh.touches, (hh => hh.identifier)));
+      for (const Bh of Vh) {
+        for (const hh of Bh.ids) bh.has(hh) || Bh.ids.delete(hh);
+        if (0 === Bh.ids.size) {
+          Vh.delete(Bh);
+          Bh.pressesOnPointerDown && "touchstart" === hh.type && Array.from(hh.changedTouches).some((hh => hh.target instanceof Node && Bh.element.contains(hh.target))) || Bh.release()
         }
       }
     }
     if ("undefined" !== typeof window)
-      for (const yZ of ["touchstart", "touchmove"]) window.addEventListener(yZ, GZ, {
+      for (const vh of ["touchstart", "touchmove"]) window.addEventListener(vh, kh, {
         capture: !0,
         passive: !0
       });
 
-    function pZ(ZZ) {
+    function Oh(hh) {
       let {
-        pressesOnPointerDown: fZ = !1
+        pressesOnPointerDown: bh = !1
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const QZ = (0, aZ.useRef)(ZZ);
-      QZ.current = ZZ;
-      const GZ = (0, aZ.useRef)({
+      const Bh = (0, xh.useRef)(hh);
+      Bh.current = hh;
+      const kh = (0, xh.useRef)({
         ids: new Set,
         element: null,
-        pressesOnPointerDown: fZ,
+        pressesOnPointerDown: bh,
         release: () => {
-          QZ.current()
+          Bh.current()
         }
       });
-      (0, aZ.useEffect)((() => {
-        const ZZ = GZ.current;
+      (0, xh.useEffect)((() => {
+        const hh = kh.current;
         return () => {
-          sZ.delete(ZZ), ZZ.ids.clear()
+          Vh.delete(hh), hh.ids.clear()
         }
       }), []);
-      const pZ = ZZ => {
-        const fZ = GZ.current;
-        for (const QZ of Array.from(ZZ.changedTouches)) fZ.ids.delete(QZ.identifier);
-        0 === fZ.ids.size && sZ.delete(fZ)
+      const Oh = hh => {
+        const bh = kh.current;
+        for (const Bh of Array.from(hh.changedTouches)) bh.ids.delete(Bh.identifier);
+        0 === bh.ids.size && Vh.delete(bh)
       };
       return {
-        onTouchStart: ZZ => {
-          const fZ = GZ.current;
-          fZ.element = ZZ.currentTarget;
-          for (const QZ of Array.from(ZZ.changedTouches)) QZ.target instanceof Node && ZZ.currentTarget.contains(QZ.target) && fZ.ids.add(QZ.identifier);
-          fZ.ids.size > 0 && sZ.add(fZ)
+        onTouchStart: hh => {
+          const bh = kh.current;
+          bh.element = hh.currentTarget;
+          for (const Bh of Array.from(hh.changedTouches)) Bh.target instanceof Node && hh.currentTarget.contains(Bh.target) && bh.ids.add(Bh.identifier);
+          bh.ids.size > 0 && Vh.add(bh)
         },
-        onTouchEnd: pZ,
-        onTouchCancel: pZ
+        onTouchEnd: Oh,
+        onTouchCancel: Oh
       }
     }
   },
-  42908: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => pZ,
-      f: () => sZ,
-      h: () => GZ
+  42848: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Oh,
+      h: () => Vh,
+      i: () => kh
     });
-    var aZ = QZ(74);
+    var xh = Bh(52);
 
-    function sZ(ZZ) {
-      return yZ(ZZ, rZ)
+    function Vh(hh) {
+      return vh(hh, Zh)
     }
 
-    function GZ(ZZ) {
-      return yZ(ZZ, NZ)
+    function kh(hh) {
+      return vh(hh, Rh)
     }
 
-    function pZ(ZZ) {
-      return `${Math.floor(ZZ/60)}:${String(ZZ%60).padStart(2,"0")}`
+    function Oh(hh) {
+      return `${Math.floor(hh/60)}:${String(hh%60).padStart(2,"0")}`
     }
 
-    function yZ(ZZ, fZ) {
-      const [, QZ] = (0, aZ.useState)(null);
-      return (0, aZ.useEffect)((() => {
-        if (0 === ZZ) return;
-        const aZ = window.setInterval((() => {
-          const aZ = fZ(ZZ);
-          QZ((fZ => (null === fZ || void 0 === fZ ? void 0 : fZ.endsAt) === ZZ && fZ.value === aZ ? fZ : {
-            endsAt: ZZ,
-            value: aZ
+    function vh(hh, bh) {
+      const [, Bh] = (0, xh.useState)(null);
+      return (0, xh.useEffect)((() => {
+        if (0 === hh) return;
+        const xh = window.setInterval((() => {
+          const xh = bh(hh);
+          Bh((bh => (null === bh || void 0 === bh ? void 0 : bh.endsAt) === hh && bh.value === xh ? bh : {
+            endsAt: hh,
+            value: xh
           }))
         }), 250);
         return () => {
-          window.clearInterval(aZ)
+          window.clearInterval(xh)
         }
-      }), [ZZ, fZ]), fZ(ZZ)
+      }), [hh, bh]), bh(hh)
     }
 
-    function rZ(ZZ) {
-      return (ZZ - performance.now()) / 1e3
+    function Zh(hh) {
+      return (hh - performance.now()) / 1e3
     }
 
-    function NZ(ZZ) {
-      return Math.max(0, Math.ceil(rZ(ZZ)))
+    function Rh(hh) {
+      return Math.max(0, Math.ceil(Zh(hh)))
     }
   },
-  13483: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => pZ,
-      i: () => rZ,
-      m: () => yZ
+  13600: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Oh,
+      h: () => Zh,
+      i: () => vh
     });
-    QZ(23);
-    var aZ = QZ(2631),
-      sZ = QZ(1857),
-      GZ = QZ(1845);
-    const pZ = ZZ => {
-        var fZ, QZ;
-        return (0, GZ.k)() && null !== (fZ = null === (QZ = (0, sZ.e)()) || void 0 === QZ ? void 0 : QZ.getGlyphForNoaAction(ZZ)) && void 0 !== fZ ? fZ : null
+    Bh(23);
+    var xh = Bh(2634),
+      Vh = Bh(1867),
+      kh = Bh(1851);
+    const Oh = hh => {
+        var bh, Bh;
+        return (0, kh.i)() && null !== (bh = null === (Bh = (0, Vh.g)()) || void 0 === Bh ? void 0 : Bh.getGlyphForNoaAction(hh)) && void 0 !== bh ? bh : null
       },
-      yZ = "controllerGlyph:",
-      rZ = ZZ => ZZ.startsWith(yZ);
-    GZ.d, aZ.e, aZ.c
+      vh = "controllerGlyph:",
+      Zh = hh => hh.startsWith(vh);
+    kh.c, xh.f, xh.c
   },
-  13327: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => GZ,
-      e: () => sZ
+  13446: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => kh,
+      h: () => Vh
     });
-    let aZ = null;
-    const sZ = function(ZZ) {
-        const fZ = {
-          cycle: ZZ,
+    let xh = null;
+    const Vh = function(hh) {
+        const bh = {
+          cycle: hh,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return aZ = fZ, () => {
-          aZ === fZ && (aZ = null)
+        return xh = bh, () => {
+          xh === bh && (xh = null)
         }
       },
-      GZ = () => {
-        var ZZ;
-        return null !== (ZZ = aZ) && void 0 !== ZZ && ZZ.canCycle() ? aZ.cycle : null
+      kh = () => {
+        var hh;
+        return null !== (hh = xh) && void 0 !== hh && hh.canCycle() ? xh.cycle : null
       }
   },
-  66685: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      default: () => jQ
+  66636: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      default: () => AB
     });
-    const aZ = ["gingerbreadLane", "toyRow", "iceRink", "carousel", "greatTree", "cocoaCorner", "lanternWalk", "marketGate", "santasGrotto"];
-    var sZ = QZ(74),
-      GZ = QZ(4607),
-      pZ = QZ(1360),
-      yZ = QZ.n(pZ),
-      rZ = QZ(20),
-      NZ = QZ(1845),
-      gZ = QZ(34),
-      IZ = QZ(1509),
-      CZ = QZ(42797),
-      KZ = QZ(1900),
-      vZ = QZ(23);
-    var uZ = QZ(66694),
-      qZ = QZ(66703);
-    const zZ = 2 * Math.PI * 17;
+    const xh = ["gingerbreadLane", "toyRow", "iceRink", "carousel", "greatTree", "cocoaCorner", "lanternWalk", "marketGate", "santasGrotto"];
+    var Vh = Bh(52),
+      kh = Bh(4905),
+      Oh = Bh(1326),
+      vh = Bh.n(Oh),
+      Zh = Bh(19),
+      Rh = Bh(1851),
+      nh = Bh(34),
+      oh = Bh(1467),
+      Wh = Bh(42753),
+      Th = Bh(1910),
+      Hh = Bh(23);
+    var th = Bh(66642),
+      fh = Bh(66646);
+    const Xh = 2 * Math.PI * 17;
 
-    function hZ(ZZ, fZ, QZ) {
+    function Kh(hh, bh, Bh) {
       const {
-        santaMarketMinX: aZ,
-        santaMarketMinZ: sZ,
-        santaMarketSize: GZ
-      } = ZZ;
-      return (0, qZ.d)(fZ, QZ, {
-        mapMinX: aZ,
-        mapMaxX: aZ + GZ,
-        mapMinZ: sZ,
-        mapMaxZ: sZ + GZ
+        santaMarketMinX: xh,
+        santaMarketMinZ: Vh,
+        santaMarketSize: kh
+      } = hh;
+      return (0, fh.c)(bh, Bh, {
+        mapMinX: xh,
+        mapMaxX: xh + kh,
+        mapMinZ: Vh,
+        mapMaxZ: Vh + kh
       })
     }
 
-    function oZ(ZZ) {
-      const fZ = 100 / 3;
-      return [ZZ % 3 * fZ, Math.floor(ZZ / 3) * fZ]
+    function mh(hh) {
+      const bh = 100 / 3;
+      return [hh % 3 * bh, Math.floor(hh / 3) * bh]
     }
 
-    function nZ(ZZ, fZ, QZ) {
-      return function(ZZ, fZ, QZ, aZ, sZ) {
-        const GZ = QZ / 3,
-          pZ = ZZ => Math.min(2, Math.max(0, Math.floor(ZZ / GZ)));
-        return 3 * pZ(sZ - fZ) + 2 - pZ(aZ - ZZ)
-      }(ZZ.santaMarketMinX, ZZ.santaMarketMinZ, ZZ.santaMarketSize, fZ, QZ)
+    function wh(hh, bh, Bh) {
+      return function(hh, bh, Bh, xh, Vh) {
+        const kh = Bh / 3,
+          Oh = hh => Math.min(2, Math.max(0, Math.floor(hh / kh)));
+        return 3 * Oh(Vh - bh) + 2 - Oh(xh - hh)
+      }(hh.santaMarketMinX, hh.santaMarketMinZ, hh.santaMarketSize, bh, Bh)
     }
-    const JZ = "secretSantaDistrictEntered",
-      cZ = "data-here";
-    class bZ {
+    const lh = "secretSantaDistrictEntered",
+      Ch = "data-here";
+    class ih {
       constructor() {
         this.here = -1, this.lastLeft = 0, this.lastTop = 0, this.lastAt = 0, this.drawnHere = -1, this.drawnCell = null, this.bannerAt = [], this.banner = null, this.bannerSeq = 0
       }
@@ -720,64 +720,64 @@ export const modules = {
       getBanner() {
         return this.banner && performance.now() - this.banner.at < 2200 ? this.banner : null
       }
-      update(ZZ, fZ, QZ, aZ, sZ) {
-        const GZ = performance.now(),
-          pZ = 100 / ZZ.santaMarketSize,
-          yZ = 4 + .008 * Math.min(1e3, GZ - this.lastAt),
-          rZ = Math.hypot(fZ - this.lastLeft, QZ - this.lastTop) > yZ * pZ;
-        this.lastLeft = fZ, this.lastTop = QZ, this.lastAt = GZ;
-        const NZ = rZ ? -1 : this.here,
-          gZ = function(ZZ, fZ, QZ, aZ, sZ) {
-            if (ZZ >= 0) {
-              const fZ = 100 / 3,
-                [GZ, pZ] = oZ(ZZ);
-              if (QZ >= GZ - sZ && QZ <= GZ + fZ + sZ && aZ >= pZ - sZ && aZ <= pZ + fZ + sZ) return ZZ
+      update(hh, bh, Bh, xh, Vh) {
+        const kh = performance.now(),
+          Oh = 100 / hh.santaMarketSize,
+          vh = 4 + .008 * Math.min(1e3, kh - this.lastAt),
+          Zh = Math.hypot(bh - this.lastLeft, Bh - this.lastTop) > vh * Oh;
+        this.lastLeft = bh, this.lastTop = Bh, this.lastAt = kh;
+        const Rh = Zh ? -1 : this.here,
+          nh = function(hh, bh, Bh, xh, Vh) {
+            if (hh >= 0) {
+              const bh = 100 / 3,
+                [kh, Oh] = mh(hh);
+              if (Bh >= kh - Vh && Bh <= kh + bh + Vh && xh >= Oh - Vh && xh <= Oh + bh + Vh) return hh
             }
-            return fZ
-          }(NZ, aZ, fZ, QZ, 1.5 * pZ);
-        if (gZ !== this.here) {
-          var IZ, CZ, KZ;
-          this.here = gZ;
-          const fZ = ZZ.santaMarketDistricts[gZ];
-          NZ >= 0 && GZ - (null !== (IZ = this.bannerAt[gZ]) && void 0 !== IZ ? IZ : -1 / 0) >= 8e3 ? (this.bannerAt[gZ] = GZ, this.bannerSeq++, this.setBanner({
-            key: fZ,
+            return bh
+          }(Rh, xh, bh, Bh, 1.5 * Oh);
+        if (nh !== this.here) {
+          var oh, Wh, Th;
+          this.here = nh;
+          const bh = hh.santaMarketDistricts[nh];
+          Rh >= 0 && kh - (null !== (oh = this.bannerAt[nh]) && void 0 !== oh ? oh : -1 / 0) >= 8e3 ? (this.bannerAt[nh] = kh, this.bannerSeq++, this.setBanner({
+            key: bh,
             seq: this.bannerSeq,
-            at: GZ
-          })) : (null !== (CZ = null === (KZ = this.getBanner()) || void 0 === KZ ? void 0 : KZ.key) && void 0 !== CZ ? CZ : fZ) !== fZ && this.setBanner(null)
+            at: kh
+          })) : (null !== (Wh = null === (Th = this.getBanner()) || void 0 === Th ? void 0 : Th.key) && void 0 !== Wh ? Wh : bh) !== bh && this.setBanner(null)
         }
-        var vZ, uZ;
-        this.here !== this.drawnHere && (null === (vZ = this.drawnCell) || void 0 === vZ || vZ.removeAttribute(cZ), this.drawnCell = sZ.querySelector(`[data-district="${this.here}"]`), null === (uZ = this.drawnCell) || void 0 === uZ || uZ.setAttribute(cZ, ""), this.drawnHere = this.here)
+        var Hh, th;
+        this.here !== this.drawnHere && (null === (Hh = this.drawnCell) || void 0 === Hh || Hh.removeAttribute(Ch), this.drawnCell = Vh.querySelector(`[data-district="${this.here}"]`), null === (th = this.drawnCell) || void 0 === th || th.setAttribute(Ch, ""), this.drawnHere = this.here)
       }
       dispose() {
         this.unbind(), this.reset()
       }
-      setBanner(ZZ) {
-        null === ZZ && null === this.banner || (this.banner = ZZ, vZ.l.jI(JZ, ZZ))
+      setBanner(hh) {
+        null === hh && null === this.banner || (this.banner = hh, Hh.i.OW(lh, hh))
       }
     }
 
-    function AZ(ZZ, fZ) {
-      if (!ZZ || "none" === ZZ.santaHintState || null === ZZ.santaHintTargetName) return {
+    function Yh(hh, bh) {
+      if (!hh || "none" === hh.santaHintState || null === hh.santaHintTargetName) return {
         kind: "noGiftee"
       };
-      if ("lost" === ZZ.santaHintState) return {
+      if ("lost" === hh.santaHintState) return {
         kind: "lost"
       };
-      var QZ;
-      if (null !== ZZ.santaHintScarf) return {
+      var Bh;
+      if (null !== hh.santaHintScarf) return {
         kind: "look",
-        scarf: ZZ.santaHintScarf,
-        hat: null !== (QZ = ZZ.santaHintHat) && void 0 !== QZ ? QZ : null
+        scarf: hh.santaHintScarf,
+        hat: null !== (Bh = hh.santaHintHat) && void 0 !== Bh ? Bh : null
       };
-      const aZ = null === fZ || void 0 === fZ ? void 0 : fZ.santaMarketDistricts[ZZ.santaHintDistrict];
-      return aZ ? {
+      const xh = null === bh || void 0 === bh ? void 0 : bh.santaMarketDistricts[hh.santaHintDistrict];
+      return xh ? {
         kind: "district",
-        district: aZ
+        district: xh
       } : {
         kind: "hunting"
       }
     }
-    const WZ = {
+    const Qh = {
         blend: "person-walking",
         clues: "magnifying-glass",
         bells: "bells",
@@ -788,155 +788,155 @@ export const modules = {
         give: "gift",
         naughty: "ban"
       },
-      SZ = ["blend", "clues", "bells", "tree", "coal"],
-      LZ = "secretSantaGiftedTipNext";
-    const eZ = "secretSantaTipChanged";
-    class MZ {
+      Lh = ["blend", "clues", "bells", "tree", "coal"],
+      ph = "secretSantaGiftedTipNext";
+    const dh = "secretSantaTipChanged";
+    class Ih {
       constructor() {
-        this.shown = null, this.count = 0, this.LQ = null, this.hideTimer = null
+        this.shown = null, this.count = 0, this.sV = null, this.hideTimer = null
       }
-      zC(ZZ) {
-        this.clearTimers(), this.LQ = setTimeout((() => {
-          var fZ;
-          this.LQ = null;
+      QW(hh) {
+        this.clearTimers(), this.sV = setTimeout((() => {
+          var bh;
+          this.sV = null;
           const {
-            tip: QZ,
-            next: aZ
-          } = function(ZZ, fZ) {
-            if ("caught" === ZZ || "coaled" === ZZ) return {
-              tip: ZZ,
-              next: fZ
+            tip: Bh,
+            next: xh
+          } = function(hh, bh) {
+            if ("caught" === hh || "coaled" === hh) return {
+              tip: hh,
+              next: bh
             };
-            const QZ = fZ % SZ.length;
+            const Bh = bh % Lh.length;
             return {
-              tip: SZ[QZ],
-              next: QZ + 1
+              tip: Lh[Bh],
+              next: Bh + 1
             }
-          }(ZZ, null !== (fZ = gZ.j.getItem(LZ)) && void 0 !== fZ ? fZ : 0);
-          "gifted" === ZZ && gZ.j.setItem(LZ, aZ), this.showNow({
-            tip: QZ,
+          }(hh, null !== (bh = nh.e.getItem(ph)) && void 0 !== bh ? bh : 0);
+          "gifted" === hh && nh.e.setItem(ph, xh), this.showNow({
+            tip: Bh,
             id: ++this.count
           })
         }), 700)
       }
-      show(ZZ) {
+      show(hh) {
         this.clearTimers(), this.showNow({
-          tip: ZZ,
+          tip: hh,
           id: ++this.count
         })
       }
-      showNaughty(ZZ, fZ) {
+      showNaughty(hh, bh) {
         this.clearTimers(), this.showNow({
           tip: "naughty",
           id: ++this.count,
-          clue: AZ(ZZ, fZ)
+          clue: Yh(hh, bh)
         })
       }
       clear() {
         this.clearTimers(), this.set(null)
       }
-      showNow(ZZ) {
-        this.set(ZZ), this.hideTimer = setTimeout((() => {
+      showNow(hh) {
+        this.set(hh), this.hideTimer = setTimeout((() => {
           this.hideTimer = null, this.set(null)
         }), 6e3)
       }
       getShown() {
         return this.shown
       }
-      set(ZZ) {
-        ZZ !== this.shown && (this.shown = ZZ, vZ.l.jI(eZ, ZZ))
+      set(hh) {
+        hh !== this.shown && (this.shown = hh, Hh.i.OW(dh, hh))
       }
       clearTimers() {
-        this.LQ && (clearTimeout(this.LQ), this.LQ = null), this.hideTimer && (clearTimeout(this.hideTimer), this.hideTimer = null)
+        this.sV && (clearTimeout(this.sV), this.sV = null), this.hideTimer && (clearTimeout(this.hideTimer), this.hideTimer = null)
       }
     }
-    class XZ {
-      constructor(ZZ) {
-        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.at = ZZ, this.minSpanMs = fZ, this.element = null, this.animation = null
+    class Jh {
+      constructor(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.at = hh, this.minSpanMs = bh, this.element = null, this.animation = null
       }
-      bind(ZZ, fZ, QZ) {
-        this.element = ZZ, this.run(fZ, QZ)
+      bind(hh, bh, Bh) {
+        this.element = hh, this.run(bh, Bh)
       }
-      run(ZZ) {
-        var fZ;
-        let QZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e4;
-        if (null === (fZ = this.animation) || void 0 === fZ || fZ.cancel(), this.animation = null, !this.element || null === ZZ) return;
-        const aZ = Math.max(1, QZ, this.minSpanMs),
-          sZ = aZ - QZ,
-          GZ = ZZ => Math.max(0, Math.min(1, ZZ / aZ));
-        this.animation = this.element.animate([this.at(GZ(Math.max(0, ZZ) + sZ)), this.at(GZ(sZ))], {
-          duration: Math.max(1, ZZ),
+      run(hh) {
+        var bh;
+        let Bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e4;
+        if (null === (bh = this.animation) || void 0 === bh || bh.cancel(), this.animation = null, !this.element || null === hh) return;
+        const xh = Math.max(1, Bh, this.minSpanMs),
+          Vh = xh - Bh,
+          kh = hh => Math.max(0, Math.min(1, hh / xh));
+        this.animation = this.element.animate([this.at(kh(Math.max(0, hh) + Vh)), this.at(kh(Vh))], {
+          duration: Math.max(1, hh),
           fill: "forwards"
         })
       }
     }
 
-    function dZ() {
-      return new XZ((ZZ => ({
-        opacity: .5 + .5 * ZZ
+    function Sh() {
+      return new Jh((hh => ({
+        opacity: .5 + .5 * hh
       })), 5e3)
     }
-    class EZ {
+    class ah {
       constructor() {
         this.state = "idle", this.lastPressAt = -1 / 0, this.predictedAt = 0, this.timedOutPressAt = null, this.cooldownUntil = 0, this.averageRoundTrip = null, this.recentRoundTrips = []
       }
-      press(ZZ, fZ, QZ) {
-        var aZ, sZ;
-        this.forgetOldRoundTrips(ZZ);
-        const GZ = ZZ - this.lastPressAt;
-        if (this.lastPressAt = ZZ, GZ < this.quietMs() || this.awaitingTimedOut(ZZ) || "idle" !== this.state || QZ || ZZ < this.cooldownUntil || null === fZ) return 0;
-        const pZ = Math.max(0, fZ.awaySpeed) * ((null !== (aZ = this.averageRoundTrip) && void 0 !== aZ ? aZ : 300) / 1e3);
-        return fZ.distance + pZ > 5 ? 0 : (this.state = "predicted", this.predictedAt = ZZ, 500 + (null !== (sZ = this.averageRoundTrip) && void 0 !== sZ ? sZ : 0))
+      press(hh, bh, Bh) {
+        var xh, Vh;
+        this.forgetOldRoundTrips(hh);
+        const kh = hh - this.lastPressAt;
+        if (this.lastPressAt = hh, kh < this.quietMs() || this.awaitingTimedOut(hh) || "idle" !== this.state || Bh || hh < this.cooldownUntil || null === bh) return 0;
+        const Oh = Math.max(0, bh.awaySpeed) * ((null !== (xh = this.averageRoundTrip) && void 0 !== xh ? xh : 300) / 1e3);
+        return bh.distance + Oh > 5 ? 0 : (this.state = "predicted", this.predictedAt = hh, 500 + (null !== (Vh = this.averageRoundTrip) && void 0 !== Vh ? Vh : 0))
       }
-      zC(ZZ, fZ, QZ) {
-        const aZ = fZ > 0 || !QZ,
-          sZ = "predicted" === this.state;
-        return QZ && (this.cooldownUntil = ZZ + 1e3), aZ && sZ ? this.learnRoundTrip(ZZ, ZZ - this.predictedAt) : aZ && this.awaitingTimedOut(ZZ) && (this.timedOutPressAt = null), fZ > 0 ? (this.state = "confirmed", sZ ? null : {
+      QW(hh, bh, Bh) {
+        const xh = bh > 0 || !Bh,
+          Vh = "predicted" === this.state;
+        return Bh && (this.cooldownUntil = hh + 1e3), xh && Vh ? this.learnRoundTrip(hh, hh - this.predictedAt) : xh && this.awaitingTimedOut(hh) && (this.timedOutPressAt = null), bh > 0 ? (this.state = "confirmed", Vh ? null : {
           kind: "start",
-          ms: fZ
+          ms: bh
         }) : "idle" === this.state ? null : (this.state = "idle", {
           kind: "end",
-          done: QZ
+          done: Bh
         })
       }
-      expired(ZZ) {
-        var fZ;
-        return !("predicted" !== this.state || ZZ - this.predictedAt < 1200 + (null !== (fZ = this.averageRoundTrip) && void 0 !== fZ ? fZ : 0)) && (this.state = "idle", this.timedOutPressAt = this.predictedAt, this.learnRoundTrip(ZZ, ZZ - this.predictedAt), !0)
+      expired(hh) {
+        var bh;
+        return !("predicted" !== this.state || hh - this.predictedAt < 1200 + (null !== (bh = this.averageRoundTrip) && void 0 !== bh ? bh : 0)) && (this.state = "idle", this.timedOutPressAt = this.predictedAt, this.learnRoundTrip(hh, hh - this.predictedAt), !0)
       }
       stop() {
         this.state = "idle", this.cooldownUntil = 0, this.timedOutPressAt = null
       }
       quietMs() {
-        var ZZ;
-        const fZ = this.recentRoundTrips.reduce(((ZZ, fZ) => {
+        var hh;
+        const bh = this.recentRoundTrips.reduce(((hh, bh) => {
           let {
-            ms: QZ
-          } = fZ;
-          return Math.max(ZZ, QZ)
-        }), null !== (ZZ = this.averageRoundTrip) && void 0 !== ZZ ? ZZ : 0);
-        return Math.max(300, fZ > 0 ? 1.5 * fZ + 300 : 1e3)
+            ms: Bh
+          } = bh;
+          return Math.max(hh, Bh)
+        }), null !== (hh = this.averageRoundTrip) && void 0 !== hh ? hh : 0);
+        return Math.max(300, bh > 0 ? 1.5 * bh + 300 : 1e3)
       }
-      awaitingTimedOut(ZZ) {
-        return null !== this.timedOutPressAt && ZZ - this.timedOutPressAt >= 3500 && (this.timedOutPressAt = null), null !== this.timedOutPressAt
+      awaitingTimedOut(hh) {
+        return null !== this.timedOutPressAt && hh - this.timedOutPressAt >= 3500 && (this.timedOutPressAt = null), null !== this.timedOutPressAt
       }
-      forgetOldRoundTrips(ZZ) {
-        for (; this.recentRoundTrips.length > 0 && ZZ - this.recentRoundTrips[0].at > 3e4;) this.recentRoundTrips.shift()
+      forgetOldRoundTrips(hh) {
+        for (; this.recentRoundTrips.length > 0 && hh - this.recentRoundTrips[0].at > 3e4;) this.recentRoundTrips.shift()
       }
-      learnRoundTrip(ZZ, fZ) {
-        const QZ = Math.min(2e3, Math.max(0, fZ));
-        this.averageRoundTrip = null === this.averageRoundTrip ? QZ : this.averageRoundTrip + .3 * (QZ - this.averageRoundTrip), this.recentRoundTrips.push({
-          at: ZZ,
-          ms: QZ
+      learnRoundTrip(hh, bh) {
+        const Bh = Math.min(2e3, Math.max(0, bh));
+        this.averageRoundTrip = null === this.averageRoundTrip ? Bh : this.averageRoundTrip + .3 * (Bh - this.averageRoundTrip), this.recentRoundTrips.push({
+          at: hh,
+          ms: Bh
         })
       }
     }
-    const tZ = "secretSantaHudChanged",
-      iZ = "SecretSantaHudShown",
-      HZ = "SecretSantaMatchOrFinish",
-      PZ = "SecretSantaNaughtyLock",
-      UZ = ["Wrapping", "Naughty", "Cancelled"],
-      kZ = {
+    const Nh = "secretSantaHudChanged",
+      gh = "SecretSantaHudShown",
+      Fh = "SecretSantaMatchOrFinish",
+      sh = "SecretSantaNaughtyLock",
+      qh = ["Wrapping", "Naughty", "Cancelled"],
+      zh = {
         shown: !1,
         market: null,
         hint: null,
@@ -950,37 +950,37 @@ export const modules = {
         rush: !1,
         rushBannerAt: 0
       };
-    class VZ {
-      constructor(ZZ) {
-        this.onWrapStart = ZZ, this.view = kZ, this.endTimer = null, this.finishEndTimer = null, this.map = null, this.arrow = null, this.countdown = new XZ((ZZ => ({
-          strokeDashoffset: 1 - ZZ
-        }))), this.targetGlow = dZ(), this.circleFade = dZ(), this.targetFreshAt = 0, this.ring = null, this.ringFill = null, this.ringAnimation = null, this.ringEndAnimation = null, this.flash = null, this.flashAnimation = null, this.wrap = new EZ, this.district = new bZ, this.tips = new MZ, this.drawnArrow = "", this.drawnInCircle = !1, this.bindMap = ZZ => {
-          this.map = ZZ, this.drawnInCircle = !1, this.district.unbind()
-        }, this.bindArrow = ZZ => {
-          this.arrow = ZZ, this.drawnArrow = ""
-        }, this.bindCountdown = ZZ => {
-          this.countdown.bind(ZZ, this.hintMsLeft())
-        }, this.bindTargetGlow = ZZ => {
-          this.targetGlow.bind(ZZ, this.hintMsLeft(), this.targetFadeMs())
-        }, this.bindCircleFade = ZZ => {
-          this.circleFade.bind(ZZ, this.hintMsLeft(), this.targetFadeMs())
-        }, this.bindRing = ZZ => {
-          var fZ;
-          this.stopRing(), this.ring = ZZ, this.ringFill = null !== (fZ = null === ZZ || void 0 === ZZ ? void 0 : ZZ.querySelector(".SecretSantaRingFill")) && void 0 !== fZ ? fZ : null;
-          const QZ = this.view.naughtyEndsAt - performance.now();
-          ZZ && QZ > 0 && this.runRing("Naughty", QZ)
-        }, this.bindFlash = ZZ => {
-          var fZ;
-          null === (fZ = this.flashAnimation) || void 0 === fZ || fZ.cancel(), this.flashAnimation = null, this.flash = ZZ
+    class ch {
+      constructor(hh) {
+        this.onWrapStart = hh, this.view = zh, this.endTimer = null, this.finishEndTimer = null, this.map = null, this.arrow = null, this.countdown = new Jh((hh => ({
+          strokeDashoffset: 1 - hh
+        }))), this.targetGlow = Sh(), this.circleFade = Sh(), this.targetFreshAt = 0, this.ring = null, this.ringFill = null, this.ringAnimation = null, this.ringEndAnimation = null, this.flash = null, this.flashAnimation = null, this.wrap = new ah, this.district = new ih, this.tips = new Ih, this.drawnArrow = "", this.drawnInCircle = !1, this.bindMap = hh => {
+          this.map = hh, this.drawnInCircle = !1, this.district.unbind()
+        }, this.bindArrow = hh => {
+          this.arrow = hh, this.drawnArrow = ""
+        }, this.bindCountdown = hh => {
+          this.countdown.bind(hh, this.hintMsLeft())
+        }, this.bindTargetGlow = hh => {
+          this.targetGlow.bind(hh, this.hintMsLeft(), this.targetFadeMs())
+        }, this.bindCircleFade = hh => {
+          this.circleFade.bind(hh, this.hintMsLeft(), this.targetFadeMs())
+        }, this.bindRing = hh => {
+          var bh;
+          this.stopRing(), this.ring = hh, this.ringFill = null !== (bh = null === hh || void 0 === hh ? void 0 : hh.querySelector(".SecretSantaRingFill")) && void 0 !== bh ? bh : null;
+          const Bh = this.view.naughtyEndsAt - performance.now();
+          hh && Bh > 0 && this.runRing("Naughty", Bh)
+        }, this.bindFlash = hh => {
+          var bh;
+          null === (bh = this.flashAnimation) || void 0 === bh || bh.cancel(), this.flashAnimation = null, this.flash = hh
         }
       }
       getView() {
         return this.view
       }
-      receiveMarket(ZZ) {
-        this.district.reset(), this.tips.clear(), this.jI({
+      receiveMarket(hh) {
+        this.district.reset(), this.tips.clear(), this.OW({
           ...this.view,
-          market: ZZ,
+          market: hh,
           hint: null,
           nextHintAt: 0,
           bells: 0,
@@ -988,59 +988,59 @@ export const modules = {
           rushBannerAt: 0
         })
       }
-      receiveBells(ZZ) {
-        ZZ !== this.view.bells && this.jI({
+      receiveBells(hh) {
+        hh !== this.view.bells && this.OW({
           ...this.view,
-          bells: ZZ
+          bells: hh
         })
       }
-      receiveHint(ZZ) {
-        const fZ = this.view.hint,
-          QZ = DZ(this.view.nextHintAt, performance.now() + ZZ.santaHintNextInMs, 1e3),
-          aZ = QZ > this.view.nextHintAt,
-          sZ = !fZ || fZ.santaHintContract !== ZZ.santaHintContract || fZ.santaHintDistrict !== ZZ.santaHintDistrict || fZ.santaHintCircleX !== ZZ.santaHintCircleX || fZ.santaHintCircleZ !== ZZ.santaHintCircleZ,
-          GZ = "hunting" === ZZ.santaHintState && (aZ || sZ) ? this.view.pulse + 1 : this.view.pulse;
-        GZ !== this.view.pulse && (this.targetFreshAt = performance.now()), this.jI({
+      receiveHint(hh) {
+        const bh = this.view.hint,
+          Bh = Dh(this.view.nextHintAt, performance.now() + hh.santaHintNextInMs, 1e3),
+          xh = Bh > this.view.nextHintAt,
+          Vh = !bh || bh.santaHintContract !== hh.santaHintContract || bh.santaHintDistrict !== hh.santaHintDistrict || bh.santaHintCircleX !== hh.santaHintCircleX || bh.santaHintCircleZ !== hh.santaHintCircleZ,
+          kh = "hunting" === hh.santaHintState && (xh || Vh) ? this.view.pulse + 1 : this.view.pulse;
+        kh !== this.view.pulse && (this.targetFreshAt = performance.now()), this.OW({
           ...this.view,
-          hint: ZZ,
-          nextHintAt: QZ,
-          pulse: GZ
+          hint: hh,
+          nextHintAt: Bh,
+          pulse: kh
         }), this.restartCountdown()
       }
-      receiveStatus(ZZ) {
-        var fZ, QZ;
-        const aZ = performance.now(),
-          sZ = DZ(this.view.endsAt, aZ + ZZ.santaStatusMsLeft),
-          GZ = ZZ.santaStatusNaughtyMs > 0 ? DZ(this.view.naughtyEndsAt, aZ + ZZ.santaStatusNaughtyMs) : 0,
-          pZ = 0 !== GZ && 0 === this.view.naughtyEndsAt,
-          yZ = null !== (fZ = ZZ.santaStatusTreeLitInMs) && void 0 !== fZ ? fZ : null,
-          rZ = null === yZ ? 0 : DZ(this.view.treeLitAt, aZ + yZ),
-          NZ = !0 === ZZ.santaStatusRush,
-          gZ = NZ && 0 === this.view.rushBannerAt ? aZ : this.view.rushBannerAt;
-        this.jI({
+      receiveStatus(hh) {
+        var bh, Bh;
+        const xh = performance.now(),
+          Vh = Dh(this.view.endsAt, xh + hh.santaStatusMsLeft),
+          kh = hh.santaStatusNaughtyMs > 0 ? Dh(this.view.naughtyEndsAt, xh + hh.santaStatusNaughtyMs) : 0,
+          Oh = 0 !== kh && 0 === this.view.naughtyEndsAt,
+          vh = null !== (bh = hh.santaStatusTreeLitInMs) && void 0 !== bh ? bh : null,
+          Zh = null === vh ? 0 : Dh(this.view.treeLitAt, xh + vh),
+          Rh = !0 === hh.santaStatusRush,
+          nh = Rh && 0 === this.view.rushBannerAt ? xh : this.view.rushBannerAt;
+        this.OW({
           ...this.view,
-          status: ZZ,
-          endsAt: sZ,
-          naughtyEndsAt: GZ,
-          treeLitAt: rZ,
-          rush: NZ,
-          rushBannerAt: gZ,
-          shown: ZZ.santaStatusMsLeft > 0
-        }), this.scheduleEnd(sZ - aZ), pZ ? (this.runRing("Naughty", ZZ.santaStatusNaughtyMs), this.tips.showNaughty(this.view.hint, this.view.market)) : 0 === GZ && null !== (QZ = this.ring) && void 0 !== QZ && QZ.classList.contains("Naughty") && this.stopRing()
+          status: hh,
+          endsAt: Vh,
+          naughtyEndsAt: kh,
+          treeLitAt: Zh,
+          rush: Rh,
+          rushBannerAt: nh,
+          shown: hh.santaStatusMsLeft > 0
+        }), this.scheduleEnd(Vh - xh), Oh ? (this.runRing("Naughty", hh.santaStatusNaughtyMs), this.tips.showNaughty(this.view.hint, this.view.market)) : 0 === kh && null !== (Bh = this.ring) && void 0 !== Bh && Bh.classList.contains("Naughty") && this.stopRing()
       }
-      pressGift(ZZ, fZ) {
+      pressGift(hh, bh) {
         if (!this.view.shown) return;
-        const QZ = this.wrap.press(ZZ, fZ, this.view.naughtyEndsAt > ZZ);
-        QZ > 0 && this.startWrapRing(Math.max(1, QZ - (performance.now() - ZZ)))
+        const Bh = this.wrap.press(hh, bh, this.view.naughtyEndsAt > hh);
+        Bh > 0 && this.startWrapRing(Math.max(1, Bh - (performance.now() - hh)))
       }
-      receiveWrap(ZZ, fZ) {
-        const QZ = this.wrap.zC(performance.now(), ZZ, fZ);
-        "start" === (null === QZ || void 0 === QZ ? void 0 : QZ.kind) ? this.startWrapRing(QZ.ms): "end" === (null === QZ || void 0 === QZ ? void 0 : QZ.kind) && this.endWrapRing(QZ.done)
+      receiveWrap(hh, bh) {
+        const Bh = this.wrap.QW(performance.now(), hh, bh);
+        "start" === (null === Bh || void 0 === Bh ? void 0 : Bh.kind) ? this.startWrapRing(Bh.ms): "end" === (null === Bh || void 0 === Bh ? void 0 : Bh.kind) && this.endWrapRing(Bh.done)
       }
       snowBlink() {
-        var ZZ, fZ, QZ;
-        null === (ZZ = this.flashAnimation) || void 0 === ZZ || ZZ.cancel();
-        this.flashAnimation = null !== (fZ = null === (QZ = this.flash) || void 0 === QZ ? void 0 : QZ.animate([{
+        var hh, bh, Bh;
+        null === (hh = this.flashAnimation) || void 0 === hh || hh.cancel();
+        this.flashAnimation = null !== (bh = null === (Bh = this.flash) || void 0 === Bh ? void 0 : Bh.animate([{
           opacity: 1
         }, {
           opacity: 1,
@@ -1050,41 +1050,41 @@ export const modules = {
           opacity: 0
         }], {
           duration: 500
-        })) && void 0 !== fZ ? fZ : null
+        })) && void 0 !== bh ? bh : null
       }
-      frame(ZZ, fZ) {
+      frame(hh, bh) {
         this.wrap.expired(performance.now()) && this.endWrapRing(!1);
         const {
-          market: QZ,
-          hint: aZ
+          market: Bh,
+          hint: xh
         } = this.view;
-        if (!this.view.shown || !QZ || !fZ || !this.arrow || !this.map) return;
-        const [sZ, GZ] = hZ(QZ, fZ[0], fZ[2]), pZ = Math.min(100, Math.max(0, sZ)), yZ = Math.min(100, Math.max(0, GZ)), rZ = Math.min(95, Math.max(5, pZ)), NZ = Math.min(95, Math.max(5, yZ)), gZ = Math.round(180 * function(ZZ) {
-          return ZZ - uZ.h
-        }(ZZ) / Math.PI), IZ = `${rZ.toFixed(1)}% ${NZ.toFixed(1)}% ${gZ}`;
-        IZ !== this.drawnArrow && (this.drawnArrow = IZ, this.arrow.style.left = `${rZ.toFixed(1)}%`, this.arrow.style.top = `${NZ.toFixed(1)}%`, this.arrow.style.transform = `translate(-50%, -50%) rotate(${gZ}deg)`), this.district.update(QZ, pZ, yZ, nZ(QZ, fZ[0], fZ[2]), this.map);
-        const CZ = "hunting" === (null === aZ || void 0 === aZ ? void 0 : aZ.santaHintState) ? aZ : null,
-          KZ = null !== CZ && function(ZZ, fZ) {
-            let [QZ, , aZ] = fZ;
+        if (!this.view.shown || !Bh || !bh || !this.arrow || !this.map) return;
+        const [Vh, kh] = Kh(Bh, bh[0], bh[2]), Oh = Math.min(100, Math.max(0, Vh)), vh = Math.min(100, Math.max(0, kh)), Zh = Math.min(95, Math.max(5, Oh)), Rh = Math.min(95, Math.max(5, vh)), nh = Math.round(180 * function(hh) {
+          return hh - th.e
+        }(hh) / Math.PI), oh = `${Zh.toFixed(1)}% ${Rh.toFixed(1)}% ${nh}`;
+        oh !== this.drawnArrow && (this.drawnArrow = oh, this.arrow.style.left = `${Zh.toFixed(1)}%`, this.arrow.style.top = `${Rh.toFixed(1)}%`, this.arrow.style.transform = `translate(-50%, -50%) rotate(${nh}deg)`), this.district.update(Bh, Oh, vh, wh(Bh, bh[0], bh[2]), this.map);
+        const Wh = "hunting" === (null === xh || void 0 === xh ? void 0 : xh.santaHintState) ? xh : null,
+          Th = null !== Wh && function(hh, bh) {
+            let [Bh, , xh] = bh;
             const {
-              santaHintCircleX: sZ,
-              santaHintCircleZ: GZ,
-              santaHintCircleR: pZ
-            } = ZZ;
-            return null !== sZ && null !== GZ && pZ > 0 && Math.hypot(QZ - sZ, aZ - GZ) <= pZ
-          }(CZ, fZ);
-        KZ !== this.drawnInCircle && (this.drawnInCircle = KZ, this.map.toggleAttribute("data-in-circle", KZ))
+              santaHintCircleX: Vh,
+              santaHintCircleZ: kh,
+              santaHintCircleR: Oh
+            } = hh;
+            return null !== Vh && null !== kh && Oh > 0 && Math.hypot(Bh - Vh, xh - kh) <= Oh
+          }(Wh, bh);
+        Th !== this.drawnInCircle && (this.drawnInCircle = Th, this.map.toggleAttribute("data-in-circle", Th))
       }
       dispose() {
-        var ZZ;
-        null !== this.endTimer && (window.clearTimeout(this.endTimer), this.endTimer = null), this.clearFinishEnd(), document.body.classList.remove(HZ), this.countdown.bind(null, null), this.targetGlow.bind(null, null), this.circleFade.bind(null, null), this.stopRing(), null === (ZZ = this.flashAnimation) || void 0 === ZZ || ZZ.cancel(), this.flashAnimation = null, this.map = this.arrow = this.ring = this.flash = null, this.ringFill = null, this.district.dispose(), this.tips.clear(), document.body.classList.remove(iZ, PZ), this.view = kZ
+        var hh;
+        null !== this.endTimer && (window.clearTimeout(this.endTimer), this.endTimer = null), this.clearFinishEnd(), document.body.classList.remove(Fh), this.countdown.bind(null, null), this.targetGlow.bind(null, null), this.circleFade.bind(null, null), this.stopRing(), null === (hh = this.flashAnimation) || void 0 === hh || hh.cancel(), this.flashAnimation = null, this.map = this.arrow = this.ring = this.flash = null, this.ringFill = null, this.district.dispose(), this.tips.clear(), document.body.classList.remove(gh, sh), this.view = zh
       }
-      jI(ZZ) {
-        this.view = ZZ, document.body.classList.toggle(iZ, ZZ.shown), document.body.classList.toggle(PZ, ZZ.shown && 0 !== ZZ.naughtyEndsAt), ZZ.shown && (this.clearFinishEnd(), document.body.classList.add(HZ)), vZ.l.jI(tZ, ZZ, !0)
+      OW(hh) {
+        this.view = hh, document.body.classList.toggle(gh, hh.shown), document.body.classList.toggle(sh, hh.shown && 0 !== hh.naughtyEndsAt), hh.shown && (this.clearFinishEnd(), document.body.classList.add(Fh)), Hh.i.OW(Nh, hh, !0)
       }
-      scheduleEnd(ZZ) {
+      scheduleEnd(hh) {
         null !== this.endTimer && window.clearTimeout(this.endTimer), this.endTimer = window.setTimeout((() => {
-          this.endTimer = null, this.wrap.stop(), this.jI({
+          this.endTimer = null, this.wrap.stop(), this.OW({
             ...this.view,
             shown: !1,
             endsAt: 0,
@@ -1093,9 +1093,9 @@ export const modules = {
             bells: 0,
             rush: !1
           }), this.stopRing(), this.clearFinishEnd(), this.finishEndTimer = window.setTimeout((() => {
-            this.finishEndTimer = null, document.body.classList.remove(HZ)
+            this.finishEndTimer = null, document.body.classList.remove(Fh)
           }), 13e3)
-        }), ZZ)
+        }), hh)
       }
       clearFinishEnd() {
         null !== this.finishEndTimer && (window.clearTimeout(this.finishEndTimer), this.finishEndTimer = null)
@@ -1104,340 +1104,340 @@ export const modules = {
         return this.view.nextHintAt - this.targetFreshAt
       }
       hintMsLeft() {
-        var ZZ;
-        return "hunting" === (null === (ZZ = this.view.hint) || void 0 === ZZ ? void 0 : ZZ.santaHintState) ? this.view.nextHintAt - performance.now() : null
+        var hh;
+        return "hunting" === (null === (hh = this.view.hint) || void 0 === hh ? void 0 : hh.santaHintState) ? this.view.nextHintAt - performance.now() : null
       }
       restartCountdown() {
-        const ZZ = this.hintMsLeft();
-        this.countdown.run(ZZ), this.targetGlow.run(ZZ, this.targetFadeMs()), this.circleFade.run(ZZ, this.targetFadeMs())
+        const hh = this.hintMsLeft();
+        this.countdown.run(hh), this.targetGlow.run(hh, this.targetFadeMs()), this.circleFade.run(hh, this.targetFadeMs())
       }
-      runRing(ZZ, fZ) {
+      runRing(hh, bh) {
         if (this.stopRing(), !this.ring || !this.ringFill) return;
-        this.ring.classList.add(ZZ);
-        const [QZ, aZ] = "Wrapping" === ZZ ? [zZ, 0] : [0, zZ], sZ = [{
-          strokeDashoffset: QZ
+        this.ring.classList.add(hh);
+        const [Bh, xh] = "Wrapping" === hh ? [Xh, 0] : [0, Xh], Vh = [{
+          strokeDashoffset: Bh
         }, {
-          strokeDashoffset: aZ
-        }], GZ = this.ringFill.animate(sZ, {
-          duration: fZ,
+          strokeDashoffset: xh
+        }], kh = this.ringFill.animate(Vh, {
+          duration: bh,
           fill: "forwards"
         });
-        this.ringAnimation = GZ, "Naughty" === ZZ && (GZ.onfinish = () => {
-          this.ringAnimation === GZ && this.stopRing()
+        this.ringAnimation = kh, "Naughty" === hh && (kh.onfinish = () => {
+          this.ringAnimation === kh && this.stopRing()
         })
       }
-      startWrapRing(ZZ) {
-        this.runRing("Wrapping", ZZ), this.onWrapStart()
+      startWrapRing(hh) {
+        this.runRing("Wrapping", hh), this.onWrapStart()
       }
-      endWrapRing(ZZ) {
-        const fZ = this.ring;
-        if (null === fZ || void 0 === fZ || !fZ.classList.contains("Wrapping")) return;
-        var QZ, aZ;
-        ZZ ? null === (QZ = this.ringAnimation) || void 0 === QZ || QZ.finish() : null === (aZ = this.ringAnimation) || void 0 === aZ || aZ.pause();
-        fZ.classList.toggle("Cancelled", !ZZ);
-        const sZ = fZ.animate([{
+      endWrapRing(hh) {
+        const bh = this.ring;
+        if (null === bh || void 0 === bh || !bh.classList.contains("Wrapping")) return;
+        var Bh, xh;
+        hh ? null === (Bh = this.ringAnimation) || void 0 === Bh || Bh.finish() : null === (xh = this.ringAnimation) || void 0 === xh || xh.pause();
+        bh.classList.toggle("Cancelled", !hh);
+        const Vh = bh.animate([{
           opacity: 1,
           scale: 1
         }, {
           opacity: 0,
-          scale: ZZ ? 1.6 : .8
+          scale: hh ? 1.6 : .8
         }], {
-          duration: ZZ ? 350 : 300,
-          easing: ZZ ? "ease-out" : "ease-in",
+          duration: hh ? 350 : 300,
+          easing: hh ? "ease-out" : "ease-in",
           fill: "forwards"
         });
-        this.ringEndAnimation = sZ, sZ.onfinish = () => {
-          this.ringEndAnimation === sZ && this.stopRing()
+        this.ringEndAnimation = Vh, Vh.onfinish = () => {
+          this.ringEndAnimation === Vh && this.stopRing()
         }
       }
       stopRing() {
-        var ZZ, fZ, QZ;
-        null === (ZZ = this.ringAnimation) || void 0 === ZZ || ZZ.cancel(), null === (fZ = this.ringEndAnimation) || void 0 === fZ || fZ.cancel(), this.ringAnimation = this.ringEndAnimation = null, null === (QZ = this.ring) || void 0 === QZ || QZ.classList.remove(...UZ)
+        var hh, bh, Bh;
+        null === (hh = this.ringAnimation) || void 0 === hh || hh.cancel(), null === (bh = this.ringEndAnimation) || void 0 === bh || bh.cancel(), this.ringAnimation = this.ringEndAnimation = null, null === (Bh = this.ring) || void 0 === Bh || Bh.classList.remove(...qh)
       }
     }
 
-    function DZ(ZZ, fZ) {
-      return 0 === ZZ || fZ - ZZ > (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 5e3) ? fZ : Math.min(ZZ, fZ)
+    function Dh(hh, bh) {
+      return 0 === hh || bh - hh > (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 5e3) ? bh : Math.min(hh, bh)
     }
-    var YZ = QZ(1395);
-    const OZ = "secretSantaControlsShown",
-      FZ = (0, sZ.memo)((function(ZZ) {
+    var jh = Bh(1364);
+    const eh = "secretSantaControlsShown",
+      Gh = (0, Vh.memo)((function(hh) {
         let {
-          controller: fZ
-        } = ZZ;
+          controller: bh
+        } = hh;
         const {
-          isTouchScreen: QZ
-        } = (0, rZ.p)(["isTouchScreen"]), aZ = (0, NZ.w)(), {
-          t: GZ
-        } = (0, IZ.J)(), pZ = (0, KZ.k)(tZ, fZ.getView()).shown, vZ = (0, CZ.i)(), [uZ] = (0, sZ.useState)((() => {
-          var ZZ;
-          return null !== (ZZ = gZ.j.getItem(OZ)) && void 0 !== ZZ ? ZZ : 0
-        })), [qZ, zZ] = (0, sZ.useState)(uZ >= 2), [hZ, oZ] = (0, sZ.useState)(!1), nZ = (0, sZ.useRef)(!1), JZ = QZ && !aZ, cZ = !qZ && hZ && pZ && !JZ;
-        return (0, sZ.useEffect)((() => {
-          if (!pZ || hZ || qZ) return;
-          const ZZ = setTimeout((() => {
-            oZ(!0)
+          isTouchScreen: Bh
+        } = (0, Zh.m)(["isTouchScreen"]), xh = (0, Rh.w)(), {
+          t: kh
+        } = (0, oh.D)(), Oh = (0, Th.i)(Nh, bh.getView()).shown, Hh = (0, Wh.i)(), [th] = (0, Vh.useState)((() => {
+          var hh;
+          return null !== (hh = nh.e.getItem(eh)) && void 0 !== hh ? hh : 0
+        })), [fh, Xh] = (0, Vh.useState)(th >= 2), [Kh, mh] = (0, Vh.useState)(!1), wh = (0, Vh.useRef)(!1), lh = Bh && !xh, Ch = !fh && Kh && Oh && !lh;
+        return (0, Vh.useEffect)((() => {
+          if (!Oh || Kh || fh) return;
+          const hh = setTimeout((() => {
+            mh(!0)
           }), 16500);
           return () => {
-            clearTimeout(ZZ)
+            clearTimeout(hh)
           }
-        }), [pZ, hZ, qZ]), (0, sZ.useEffect)((() => {
-          !cZ || vZ || nZ.current || (nZ.current = !0, gZ.j.setItem(OZ, uZ + 1))
-        }), [cZ, vZ, uZ]), (0, sZ.useEffect)((() => {
-          !qZ && hZ && pZ && JZ && (fZ.tips.show("give"), gZ.j.setItem(OZ, uZ + 1), zZ(!0))
-        }), [qZ, hZ, pZ, JZ, fZ, uZ]), (0, CZ.k)(cZ ? "secretSanta" : null, vZ, (() => {
-          zZ(!0)
-        })), cZ ? (0, YZ.jsxs)("div", {
-          className: yZ()("ControlsTutorialDiv", {
-            Covered: vZ
+        }), [Oh, Kh, fh]), (0, Vh.useEffect)((() => {
+          !Ch || Hh || wh.current || (wh.current = !0, nh.e.setItem(eh, th + 1))
+        }), [Ch, Hh, th]), (0, Vh.useEffect)((() => {
+          !fh && Kh && Oh && lh && (bh.tips.show("give"), nh.e.setItem(eh, th + 1), Xh(!0))
+        }), [fh, Kh, Oh, lh, bh, th]), (0, Wh.k)(Ch ? "secretSanta" : null, Hh, (() => {
+          Xh(!0)
+        })), Ch ? (0, jh.jsxs)("div", {
+          className: vh()("ControlsTutorialDiv", {
+            Covered: Hh
           }),
-          children: [(0, YZ.jsx)(CZ.h, {}), (0, YZ.jsx)(CZ.c, {
+          children: [(0, jh.jsx)(Wh.e, {}), (0, jh.jsx)(Wh.b, {
             header: "Jump",
             noaAction: "jump"
-          }), (0, YZ.jsx)(CZ.c, {
-            header: GZ("secretSantaHud:givePresent"),
+          }), (0, jh.jsx)(Wh.b, {
+            header: kh("secretSantaHud:givePresent"),
             noaAction: "alt-fire"
-          }), aZ && (0, YZ.jsx)(CZ.c, {
-            header: GZ("controller:tutorialPause"),
+          }), xh && (0, jh.jsx)(Wh.b, {
+            header: kh("controller:tutorialPause"),
             noaAction: "OpenSettings"
           })]
         }) : null
       }));
-    var TZ = QZ(92),
-      RZ = QZ(1829),
-      mZ = QZ(42885),
-      lZ = QZ(6829);
+    var yh = Bh(66),
+      Ph = Bh(1835),
+      rh = Bh(42818),
+      Uh = Bh(6915);
 
-    function xZ() {
+    function Ah() {
       return document.querySelector(".TouchComponentsButtons")
     }
-    const wZ = (0, sZ.memo)((function(ZZ) {
+    const Mh = (0, Vh.memo)((function(hh) {
       let {
-        controller: fZ,
-        aim: QZ
-      } = ZZ;
-      const aZ = (0, KZ.k)(tZ, fZ.getView()).shown,
+        controller: bh,
+        aim: Bh
+      } = hh;
+      const xh = (0, Th.i)(Nh, bh.getView()).shown,
         {
-          clientEscMenuOptions: GZ
-        } = (0, rZ.p)(["clientEscMenuOptions"]),
-        pZ = GZ.touchActionButtons ? mZ.e.Context : mZ.e.Primary,
-        [yZ, NZ] = (0, sZ.useState)(xZ);
-      return (0, KZ.i)(lZ.c, (() => {
-        NZ(xZ())
-      })), aZ && null !== yZ && void 0 !== yZ && yZ.isConnected ? (0, TZ.createPortal)((0, YZ.jsx)(jZ, {
-        aim: QZ,
-        slot: pZ
-      }, pZ), yZ) : null
+          clientEscMenuOptions: kh
+        } = (0, Zh.m)(["clientEscMenuOptions"]),
+        Oh = kh.touchActionButtons ? rh.e.Context : rh.e.Primary,
+        [vh, Rh] = (0, Vh.useState)(Ah);
+      return (0, Th.h)(Uh.c, (() => {
+        Rh(Ah())
+      })), xh && null !== vh && void 0 !== vh && vh.isConnected ? (0, yh.createPortal)((0, jh.jsx)(Eh, {
+        aim: Bh,
+        slot: Oh
+      }, Oh), vh) : null
     }));
 
-    function jZ(ZZ) {
+    function Eh(hh) {
       let {
-        aim: fZ,
-        slot: QZ
-      } = ZZ;
+        aim: bh,
+        slot: Bh
+      } = hh;
       const {
-        t: aZ
-      } = (0, IZ.J)();
-      return (0, YZ.jsx)(mZ.c, {
-        ref: fZ.bindKey,
-        slot: QZ,
+        t: xh
+      } = (0, oh.D)();
+      return (0, jh.jsx)(rh.b, {
+        ref: bh.bindKey,
+        slot: Bh,
         className: "SecretSantaGiveKey",
-        label: aZ("secretSantaHud:giveKey"),
-        ...(0, mZ.h)((ZZ => {
-          ZZ && fZ.press()
+        label: xh("secretSantaHud:giveKey"),
+        ...(0, rh.g)((hh => {
+          hh && bh.press()
         })),
-        children: (0, YZ.jsx)(RZ.d, {
+        children: (0, jh.jsx)(Ph.b, {
           name: "gift"
         })
       })
     }
-    var BZ = QZ(913);
+    var uh = Bh(889);
 
-    function Zf(ZZ, fZ, QZ) {
-      const aZ = QZ[0] - ZZ[0],
-        sZ = QZ[2] - ZZ[2],
-        GZ = Math.hypot(fZ[0], fZ[2]);
-      let pZ = ZZ[1];
-      const yZ = GZ > 0 ? (aZ * fZ[0] + sZ * fZ[2]) / GZ : 0;
-      yZ > 0 && (pZ += fZ[1] / GZ * yZ), pZ = Math.max(QZ[1], Math.min(QZ[1] + 1.8, pZ));
-      const rZ = [aZ, pZ - ZZ[1], sZ],
-        NZ = Math.hypot(rZ[0], rZ[1], rZ[2]),
-        gZ = Math.hypot(fZ[0], fZ[1], fZ[2]);
-      if (0 === NZ || 0 === gZ) return 0;
-      const IZ = (rZ[0] * fZ[0] + rZ[1] * fZ[1] + rZ[2] * fZ[2]) / (NZ * gZ);
-      return 180 * Math.acos(Math.max(-1, Math.min(1, IZ))) / Math.PI
+    function hb(hh, bh, Bh) {
+      const xh = Bh[0] - hh[0],
+        Vh = Bh[2] - hh[2],
+        kh = Math.hypot(bh[0], bh[2]);
+      let Oh = hh[1];
+      const vh = kh > 0 ? (xh * bh[0] + Vh * bh[2]) / kh : 0;
+      vh > 0 && (Oh += bh[1] / kh * vh), Oh = Math.max(Bh[1], Math.min(Bh[1] + 1.8, Oh));
+      const Zh = [xh, Oh - hh[1], Vh],
+        Rh = Math.hypot(Zh[0], Zh[1], Zh[2]),
+        nh = Math.hypot(bh[0], bh[1], bh[2]);
+      if (0 === Rh || 0 === nh) return 0;
+      const oh = (Zh[0] * bh[0] + Zh[1] * bh[1] + Zh[2] * bh[2]) / (Rh * nh);
+      return 180 * Math.acos(Math.max(-1, Math.min(1, oh))) / Math.PI
     }
-    const ff = [1, .82, .3],
-      Qf = BZ.h.qv * BZ.h.playerEyeToHeightRatio;
-    class af {
-      constructor(ZZ, fZ) {
-        this.api = ZZ, this.give = fZ, this.key = null, this.picked = null, this.ring = 0, this.lastSentAt = -1 / 0, this.shown = !1, this.shownCheckedAt = -1 / 0, this.candidates = [], this.feet = [], this.drawn = [0, 0, 0], this.eye = [0, 0, 0], this.anchor = [0, 0, 0], this.ringScale = [1, 1, 1], this.bindKey = ZZ => {
-          this.key = ZZ, this.shownCheckedAt = -1 / 0, ZZ || (this.setShown(!1), this.setPicked(null))
+    const bb = [1, .82, .3],
+      Bb = uh.l.DH * uh.l.playerEyeToHeightRatio;
+    class xb {
+      constructor(hh, bh) {
+        this.api = hh, this.give = bh, this.key = null, this.picked = null, this.ring = 0, this.lastSentAt = -1 / 0, this.shown = !1, this.shownCheckedAt = -1 / 0, this.candidates = [], this.feet = [], this.drawn = [0, 0, 0], this.eye = [0, 0, 0], this.anchor = [0, 0, 0], this.ringScale = [1, 1, 1], this.bindKey = hh => {
+          this.key = hh, this.shownCheckedAt = -1 / 0, hh || (this.setShown(!1), this.setPicked(null))
         }
       }
-      frame(ZZ, fZ, QZ) {
+      frame(hh, bh, Bh) {
         this.refreshShown();
-        const aZ = this.shown && fZ && !QZ ? this.cv(ZZ, fZ) : null;
-        this.setPicked(aZ), null !== aZ && this.drawRing(aZ)
+        const xh = this.shown && bh && !Bh ? this.AH(hh, bh) : null;
+        this.setPicked(xh), null !== xh && this.drawRing(xh)
       }
       press() {
-        const ZZ = performance.now();
-        null === this.picked || ZZ - this.lastSentAt < 300 || (this.lastSentAt = ZZ, this.give(this.picked))
+        const hh = performance.now();
+        null === this.picked || hh - this.lastSentAt < 300 || (this.lastSentAt = hh, this.give(this.picked))
       }
       dispose() {
         this.setShown(!1), this.setPicked(null), 0 !== this.ring && (this.api.disposeGameMesh(this.ring), this.ring = 0), this.key = null
       }
       refreshShown() {
-        const ZZ = performance.now();
-        if (ZZ - this.shownCheckedAt >= 250) {
-          this.shownCheckedAt = ZZ;
-          const fZ = this.key;
-          this.setShown(null !== fZ && null !== fZ.offsetParent && "visible" === getComputedStyle(fZ).visibility)
+        const hh = performance.now();
+        if (hh - this.shownCheckedAt >= 250) {
+          this.shownCheckedAt = hh;
+          const bh = this.key;
+          this.setShown(null !== bh && null !== bh.offsetParent && "visible" === getComputedStyle(bh).visibility)
         }
       }
-      setShown(ZZ) {
-        ZZ !== this.shown && (this.shown = ZZ, document.body.classList.toggle("SecretSantaGiveKeyOn", ZZ))
+      setShown(hh) {
+        hh !== this.shown && (this.shown = hh, document.body.classList.toggle("SecretSantaGiveKeyOn", hh))
       }
-      cv(ZZ, fZ) {
+      AH(hh, bh) {
         const {
-          api: QZ,
-          drawn: aZ,
-          eye: sZ
+          api: Bh,
+          drawn: xh,
+          eye: Vh
         } = this;
-        return sZ[0] = fZ[0], sZ[1] = fZ[1] + Qf, sZ[2] = fZ[2], this.candidates.length = 0, QZ.forEachEntity((GZ => {
-            if (QZ.isLocalPlayer(GZ) || !QZ.isEntityInteractable(GZ) || !QZ.isEntityDrawn(GZ) || !QZ.readDrawnPosition(GZ, aZ)) return;
-            const pZ = Math.hypot(aZ[0] - fZ[0], aZ[1] - fZ[1], aZ[2] - fZ[2]);
-            if (pZ > 5 || Zf(sZ, ZZ.cameraDirection, aZ) > 90) return;
-            const yZ = this.feet[this.candidates.length] ??= [0, 0, 0];
-            yZ[0] = aZ[0], yZ[1] = aZ[1], yZ[2] = aZ[2], this.candidates.push({
-              id: GZ,
-              feet: yZ,
-              distance: pZ
+        return Vh[0] = bh[0], Vh[1] = bh[1] + Bb, Vh[2] = bh[2], this.candidates.length = 0, Bh.forEachEntity((kh => {
+            if (Bh.isLocalPlayer(kh) || !Bh.isEntityInteractable(kh) || !Bh.isEntityDrawn(kh) || !Bh.readDrawnPosition(kh, xh)) return;
+            const Oh = Math.hypot(xh[0] - bh[0], xh[1] - bh[1], xh[2] - bh[2]);
+            if (Oh > 5 || hb(Vh, hh.cameraDirection, xh) > 90) return;
+            const vh = this.feet[this.candidates.length] ??= [0, 0, 0];
+            vh[0] = xh[0], vh[1] = xh[1], vh[2] = xh[2], this.candidates.push({
+              id: kh,
+              feet: vh,
+              distance: Oh
             })
           })),
-          function(ZZ, fZ, QZ, aZ) {
-            var sZ, GZ;
-            let pZ = null,
-              yZ = 1 / 0;
-            for (const rZ of QZ) {
-              const QZ = Zf(ZZ, fZ, rZ.feet);
-              QZ > 20 || (QZ < yZ || QZ === yZ && null !== pZ && rZ.distance < pZ.distance) && aZ(rZ) && (pZ = rZ, yZ = QZ)
+          function(hh, bh, Bh, xh) {
+            var Vh, kh;
+            let Oh = null,
+              vh = 1 / 0;
+            for (const Zh of Bh) {
+              const Bh = hb(hh, bh, Zh.feet);
+              Bh > 20 || (Bh < vh || Bh === vh && null !== Oh && Zh.distance < Oh.distance) && xh(Zh) && (Oh = Zh, vh = Bh)
             }
-            return null !== (sZ = null === (GZ = pZ) || void 0 === GZ ? void 0 : GZ.id) && void 0 !== sZ ? sZ : null
-          }(ZZ.cameraPosition, ZZ.cameraDirection, this.candidates, (ZZ => this.canSee(sZ, ZZ.feet)))
+            return null !== (Vh = null === (kh = Oh) || void 0 === kh ? void 0 : kh.id) && void 0 !== Vh ? Vh : null
+          }(hh.cameraPosition, hh.cameraDirection, this.candidates, (hh => this.canSee(Vh, hh.feet)))
       }
-      canSee(ZZ, fZ) {
+      canSee(hh, bh) {
         const {
-          api: QZ
-        } = this, aZ = fZ[0] - ZZ[0], sZ = fZ[1] + 1.2 - ZZ[1], GZ = fZ[2] - ZZ[2], pZ = Math.ceil(Math.hypot(aZ, sZ, GZ) / .25);
-        for (let yZ = 1; yZ < pZ; yZ++) {
-          const fZ = yZ / pZ;
-          if (QZ.isSolidToPlayerBlockId(QZ.getBlockId(Math.floor(ZZ[0] + aZ * fZ), Math.floor(ZZ[1] + sZ * fZ), Math.floor(ZZ[2] + GZ * fZ)))) return !1
+          api: Bh
+        } = this, xh = bh[0] - hh[0], Vh = bh[1] + 1.2 - hh[1], kh = bh[2] - hh[2], Oh = Math.ceil(Math.hypot(xh, Vh, kh) / .25);
+        for (let vh = 1; vh < Oh; vh++) {
+          const bh = vh / Oh;
+          if (Bh.isSolidToPlayerBlockId(Bh.getBlockId(Math.floor(hh[0] + xh * bh), Math.floor(hh[1] + Vh * bh), Math.floor(hh[2] + kh * bh)))) return !1
         }
         return !0
       }
-      setPicked(ZZ) {
-        var fZ, QZ;
-        ZZ !== this.picked && (this.picked = ZZ, null === (fZ = this.key) || void 0 === fZ || null === (QZ = fZ.firstElementChild) || void 0 === QZ || QZ.classList.toggle("Lit", null !== ZZ), null === ZZ && 0 !== this.ring && this.api.setGameMesh(this.ring, {
+      setPicked(hh) {
+        var bh, Bh;
+        hh !== this.picked && (this.picked = hh, null === (bh = this.key) || void 0 === bh || null === (Bh = bh.firstElementChild) || void 0 === Bh || Bh.classList.toggle("Lit", null !== hh), null === hh && 0 !== this.ring && this.api.setGameMesh(this.ring, {
           visible: !1
         }))
       }
-      drawRing(ZZ) {
+      drawRing(hh) {
         const {
-          anchor: fZ
+          anchor: bh
         } = this;
-        if (!this.api.readDrawnPosition(ZZ, fZ)) return;
-        fZ[1] += .06, 0 === this.ring && (this.ring = this.api.createGameMesh(function() {
-          const ZZ = [],
-            fZ = [];
-          for (let QZ = 0; QZ < 40; QZ++) {
-            const aZ = QZ / 40 * Math.PI * 2,
-              [sZ, GZ] = [Math.cos(aZ), Math.sin(aZ)];
-            ZZ.push(.48 * sZ, 0, .48 * GZ, .66 * sZ, 0, .66 * GZ);
-            const [pZ, yZ] = [2 * QZ, 2 * QZ + 1], [rZ, NZ] = [(QZ + 1) % 40 * 2, (QZ + 1) % 40 * 2 + 1];
-            fZ.push(pZ, yZ, NZ, pZ, NZ, rZ, pZ, NZ, yZ, pZ, rZ, NZ)
+        if (!this.api.readDrawnPosition(hh, bh)) return;
+        bh[1] += .06, 0 === this.ring && (this.ring = this.api.createGameMesh(function() {
+          const hh = [],
+            bh = [];
+          for (let Bh = 0; Bh < 40; Bh++) {
+            const xh = Bh / 40 * Math.PI * 2,
+              [Vh, kh] = [Math.cos(xh), Math.sin(xh)];
+            hh.push(.48 * Vh, 0, .48 * kh, .66 * Vh, 0, .66 * kh);
+            const [Oh, vh] = [2 * Bh, 2 * Bh + 1], [Zh, Rh] = [(Bh + 1) % 40 * 2, (Bh + 1) % 40 * 2 + 1];
+            bh.push(Oh, vh, Rh, Oh, Rh, Zh, Oh, Rh, vh, Oh, Zh, Rh)
           }
           return {
-            positions: ZZ,
-            indices: fZ
+            positions: hh,
+            indices: bh
           }
         }(), {
-          rgb: ff,
+          rgb: bb,
           alpha: .9
-        }, fZ));
-        const QZ = 1 + .08 * Math.sin(performance.now() / 900 * Math.PI * 2);
-        this.ringScale[0] = QZ, this.ringScale[2] = QZ, this.api.setGameMesh(this.ring, {
-          anchor: fZ,
+        }, bh));
+        const Bh = 1 + .08 * Math.sin(performance.now() / 900 * Math.PI * 2);
+        this.ringScale[0] = Bh, this.ringScale[2] = Bh, this.api.setGameMesh(this.ring, {
+          anchor: bh,
           visible: !0,
           scale: this.ringScale
         })
       }
     }
-    var sf = QZ(42900),
-      Gf = QZ(7076),
-      pf = QZ(1415),
-      yf = QZ(1581),
-      rf = QZ(42908);
-    const Nf = (0, sZ.memo)((function(ZZ) {
+    var Vb = Bh(42840),
+      kb = Bh(7145),
+      Ob = Bh(1384),
+      vb = Bh(1546),
+      Zb = Bh(42848);
+    const Rb = (0, Vh.memo)((function(hh) {
       let {
-        controller: fZ,
-        naughtyEndsAt: QZ
-      } = ZZ;
-      return (0, YZ.jsxs)("div", {
-        ref: fZ.bindRing,
+        controller: bh,
+        naughtyEndsAt: Bh
+      } = hh;
+      return (0, jh.jsxs)("div", {
+        ref: bh.bindRing,
         className: "SecretSantaRing",
-        children: [(0, YZ.jsxs)("svg", {
+        children: [(0, jh.jsxs)("svg", {
           viewBox: "0 0 40 40",
           "aria-hidden": "true",
-          children: [(0, YZ.jsx)("circle", {
+          children: [(0, jh.jsx)("circle", {
             className: "SecretSantaRingTrack",
             cx: "20",
             cy: "20",
             r: 17
-          }), (0, YZ.jsx)("circle", {
+          }), (0, jh.jsx)("circle", {
             className: "SecretSantaRingFill",
             cx: "20",
             cy: "20",
             r: 17,
             style: {
-              strokeDasharray: zZ,
-              strokeDashoffset: zZ
+              strokeDasharray: Xh,
+              strokeDashoffset: Xh
             }
           })]
-        }), QZ > 0 && (0, YZ.jsx)(gf, {
-          endsAt: QZ
+        }), Bh > 0 && (0, jh.jsx)(nb, {
+          endsAt: Bh
         })]
       })
     }));
 
-    function gf(ZZ) {
+    function nb(hh) {
       let {
-        endsAt: fZ
-      } = ZZ;
+        endsAt: bh
+      } = hh;
       const {
-        t: QZ
-      } = (0, IZ.J)(), aZ = (0, rf.h)(fZ);
-      return aZ <= 0 ? null : (0, YZ.jsxs)(yf.d, {
+        t: Bh
+      } = (0, oh.D)(), xh = (0, Zb.i)(bh);
+      return xh <= 0 ? null : (0, jh.jsxs)(vb.c, {
         level: 3,
         surface: "hud",
         className: "SecretSantaNaughty SmallTextBold",
-        children: [(0, YZ.jsxs)("span", {
+        children: [(0, jh.jsxs)("span", {
           className: "SecretSantaNaughtyTitle",
-          children: [(0, YZ.jsx)(RZ.d, {
+          children: [(0, jh.jsx)(Ph.b, {
             name: "ban",
             "aria-hidden": "true"
-          }), " ", QZ("secretSantaHud:naughty")]
-        }), (0, YZ.jsx)("span", {
-          children: QZ("secretSantaHud:naughtyWait", {
-            seconds: aZ
+          }), " ", Bh("secretSantaHud:naughty")]
+        }), (0, jh.jsx)("span", {
+          children: Bh("secretSantaHud:naughtyWait", {
+            seconds: xh
           })
         })]
       })
     }
-    const If = "user-magnifying-glass",
-      Cf = "eyes",
-      Kf = "tree-christmas",
-      vf = {
+    const ob = "user-magnifying-glass",
+      Wb = "eyes",
+      Tb = "tree-christmas",
+      Hb = {
         gingerbreadLane: "gingerbread-man",
         toyRow: "teddy-bear",
         iceRink: "ice-skate",
@@ -1449,287 +1449,288 @@ export const modules = {
         santasGrotto: "hat-santa"
       };
 
-    function uf(ZZ) {
-      return ZZ && vf[ZZ] || "snowflake"
+    function tb(hh) {
+      return hh && Hb[hh] || "snowflake"
     }
-    const qf = "SecretSantaDistrictBanner",
-      zf = {
+    const fb = "SecretSantaDistrictBanner",
+      Xb = {
         animationDuration: "2200ms"
       },
-      hf = (0, sZ.memo)((function(ZZ) {
+      Kb = (0, Vh.memo)((function(hh) {
         let {
-          controller: fZ
-        } = ZZ;
+          controller: bh
+        } = hh;
         const {
-          t: QZ
-        } = (0, IZ.J)(), aZ = (0, KZ.k)(JZ, fZ.district.getBanner()), [GZ, pZ] = (0, sZ.useState)(null), rZ = function(ZZ) {
-          const [fZ, QZ] = (0, sZ.useState)(-1);
-          return (0, sZ.useEffect)((() => {
-            if (!ZZ) return;
+          t: Bh
+        } = (0, oh.D)(), xh = (0, Th.i)(lh, bh.district.getBanner()), [kh, Oh] = (0, Vh.useState)(null), Zh = function(hh) {
+          const [bh, Bh] = (0, Vh.useState)(-1);
+          return (0, Vh.useEffect)((() => {
+            if (!hh) return;
             const {
-              seq: fZ,
-              element: aZ
-            } = ZZ, sZ = () => {
-              const ZZ = null === aZ.nextElementSibling;
-              return ZZ && QZ(fZ), ZZ
+              seq: bh,
+              element: xh
+            } = hh, Vh = () => {
+              const hh = null === xh.nextElementSibling;
+              return hh && Bh(bh), hh
             };
-            if (sZ() || !aZ.parentElement) return;
-            const GZ = new MutationObserver((() => {
-              sZ() && GZ.disconnect()
+            if (Vh() || !xh.parentElement) return;
+            const kh = new MutationObserver((() => {
+              Vh() && kh.disconnect()
             }));
-            return GZ.observe(aZ.parentElement, {
+            return kh.observe(xh.parentElement, {
               childList: !0
             }), () => {
-              GZ.disconnect()
+              kh.disconnect()
             }
-          }), [ZZ]), fZ
-        }(GZ);
-        return aZ && aZ.seq !== rZ ? (0, YZ.jsxs)(yf.d, {
+          }), [hh]), bh
+        }(kh);
+        return xh && xh.seq !== Zh ? (0, jh.jsxs)(vb.c, {
           level: 3,
           surface: "hud",
-          className: yZ()(qf, `District-${aZ.key}`),
-          style: zf,
-          onAnimationEnd: ZZ => {
-            ZZ.target === ZZ.currentTarget && pZ({
-              seq: aZ.seq,
-              element: ZZ.currentTarget
+          className: vh()(fb, `District-${xh.key}`),
+          style: Xb,
+          onAnimationEnd: hh => {
+            hh.target === hh.currentTarget && Oh({
+              seq: xh.seq,
+              element: hh.currentTarget
             })
           },
-          children: [(0, YZ.jsx)(yf.d, {
+          children: [(0, jh.jsx)(vb.c, {
             as: "span",
             level: 2,
             className: "SecretSantaDistrictBannerIcon",
-            children: (0, YZ.jsx)(RZ.d, {
-              name: uf(aZ.key)
+            children: (0, jh.jsx)(Ph.b, {
+              name: tb(xh.key)
             })
-          }), QZ(`secretSantaHud:district_${aZ.key}`)]
-        }, aZ.seq) : null
+          }), Bh(`secretSantaHud:district_${xh.key}`)]
+        }, xh.seq) : null
       }));
-    var of = QZ(2696), nf = QZ(1571);
-    const Jf = "\x01",
-      bf = "\x02";
+    var mb = Bh(2706),
+      wb = Bh(1526);
+    const lb = "\x01",
+      Cb = "\x02";
 
-    function Af(ZZ) {
+    function ib(hh) {
       let {
-        scarf: fZ,
-        className: QZ
-      } = ZZ;
+        scarf: bh,
+        className: Bh
+      } = hh;
       const {
-        t: aZ
-      } = (0, IZ.J)();
-      return (0, YZ.jsxs)("span", {
-        className: yZ()("SecretSantaScarf", `Scarf-${fZ}`, QZ),
-        children: [(0, YZ.jsx)("span", {
+        t: xh
+      } = (0, oh.D)();
+      return (0, jh.jsxs)("span", {
+        className: vh()("SecretSantaScarf", `Scarf-${bh}`, Bh),
+        children: [(0, jh.jsx)("span", {
           className: "SecretSantaScarfSwatch"
-        }), aZ(`secretSantaHud:scarfName_${fZ}`)]
+        }), xh(`secretSantaHud:scarfName_${bh}`)]
       })
     }
-    const Wf = {
+    const Yb = {
       santa: "data:image/png;base64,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",
       elf: "data:image/png;base64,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",
       bobble: "data:image/png;base64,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",
       antlers: "data:image/png;base64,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"
     };
 
-    function Sf(ZZ) {
+    function Qb(hh) {
       let {
-        hat: fZ,
-        className: QZ
-      } = ZZ;
+        hat: bh,
+        className: Bh
+      } = hh;
       const {
-        t: aZ
-      } = (0, IZ.J)();
-      return (0, YZ.jsxs)("span", {
-        className: yZ()("SecretSantaHat", `Hat-${fZ}`, QZ),
-        children: [(0, YZ.jsx)("img", {
+        t: xh
+      } = (0, oh.D)();
+      return (0, jh.jsxs)("span", {
+        className: vh()("SecretSantaHat", `Hat-${bh}`, Bh),
+        children: [(0, jh.jsx)("img", {
           className: "SecretSantaHatIcon",
-          src: Wf[fZ],
+          src: Yb[bh],
           alt: "",
           draggable: !1
-        }), aZ(`secretSantaHud:hatName_${fZ}`)]
+        }), xh(`secretSantaHud:hatName_${bh}`)]
       })
     }
 
-    function Lf(ZZ) {
+    function Lb(hh) {
       let {
-        district: fZ,
-        className: QZ
-      } = ZZ;
+        district: bh,
+        className: Bh
+      } = hh;
       const {
-        t: aZ
-      } = (0, IZ.J)();
-      return (0, YZ.jsxs)("span", {
-        className: yZ()("SecretSantaDistrictName", void 0 !== fZ && `District-${fZ}`, QZ),
-        children: [(0, YZ.jsx)(RZ.d, {
-          name: uf(fZ)
-        }), " ", void 0 !== fZ ? aZ(`secretSantaHud:district_${fZ}`) : "?"]
+        t: xh
+      } = (0, oh.D)();
+      return (0, jh.jsxs)("span", {
+        className: vh()("SecretSantaDistrictName", void 0 !== bh && `District-${bh}`, Bh),
+        children: [(0, jh.jsx)(Ph.b, {
+          name: tb(bh)
+        }), " ", void 0 !== bh ? xh(`secretSantaHud:district_${bh}`) : "?"]
       })
     }
 
-    function ef(ZZ) {
+    function pb(hh) {
       let {
-        scarf: fZ,
-        hat: QZ
-      } = ZZ;
+        scarf: bh,
+        hat: Bh
+      } = hh;
       const {
-        t: aZ
-      } = (0, IZ.J)();
-      return (0, YZ.jsx)(YZ.Fragment, {
-        children: Mf(aZ("secretSantaHud:lookName", {
-          scarf: Jf,
-          hat: bf
-        }), (0, YZ.jsx)(Af, {
-          scarf: fZ
-        }), (0, YZ.jsx)(Sf, {
-          hat: QZ
+        t: xh
+      } = (0, oh.D)();
+      return (0, jh.jsx)(jh.Fragment, {
+        children: db(xh("secretSantaHud:lookName", {
+          scarf: lb,
+          hat: Cb
+        }), (0, jh.jsx)(ib, {
+          scarf: bh
+        }), (0, jh.jsx)(Qb, {
+          hat: Bh
         }))
       })
     }
 
-    function Mf(ZZ) {
-      for (var fZ = arguments.length, QZ = new Array(fZ > 1 ? fZ - 1 : 0), aZ = 1; aZ < fZ; aZ++) QZ[aZ - 1] = arguments[aZ];
-      const GZ = [];
-      return ZZ.split(Jf).forEach(((ZZ, fZ) => {
-        fZ > 0 && GZ.push(QZ[0]), ZZ.split(bf).forEach(((ZZ, fZ) => {
-          fZ > 0 && GZ.push(QZ[1]), GZ.push(ZZ)
+    function db(hh) {
+      for (var bh = arguments.length, Bh = new Array(bh > 1 ? bh - 1 : 0), xh = 1; xh < bh; xh++) Bh[xh - 1] = arguments[xh];
+      const kh = [];
+      return hh.split(lb).forEach(((hh, bh) => {
+        bh > 0 && kh.push(Bh[0]), hh.split(Cb).forEach(((hh, bh) => {
+          bh > 0 && kh.push(Bh[1]), kh.push(hh)
         }))
-      })), GZ.map(((ZZ, fZ) => (0, YZ.jsx)(sZ.Fragment, {
-        children: ZZ
-      }, fZ)))
+      })), kh.map(((hh, bh) => (0, jh.jsx)(Vh.Fragment, {
+        children: hh
+      }, bh)))
     }
-    const Xf = {
+    const Ib = {
         circle: {
-          icon: If,
+          icon: ob,
           text: "secretSantaHud:circleNote"
         },
         catchUp: {
-          icon: If,
+          icon: ob,
           text: "secretSantaHud:catchUpNote"
         },
         lit: {
-          icon: Kf,
+          icon: Tb,
           text: "secretSantaHud:targetLit"
         }
       },
-      df = (0, sZ.memo)((function(ZZ) {
-        var fZ, QZ, aZ;
+      Jb = (0, Vh.memo)((function(hh) {
+        var bh, Bh, xh;
         let {
-          controller: GZ,
-          market: pZ,
-          hint: rZ,
-          nextHintAt: NZ,
-          pulse: gZ,
-          rush: CZ
-        } = ZZ;
+          controller: kh,
+          market: Oh,
+          hint: Zh,
+          nextHintAt: Rh,
+          pulse: nh,
+          rush: Wh
+        } = hh;
         const {
-          t: KZ
-        } = (0, IZ.J)(), vZ = (0, of.i)("hiddenPlayerNames"), uZ = null !== (fZ = null === rZ || void 0 === rZ ? void 0 : rZ.santaHintState) && void 0 !== fZ ? fZ : "none", qZ = null !== (QZ = null === rZ || void 0 === rZ ? void 0 : rZ.santaHintTargetName) && void 0 !== QZ ? QZ : null, zZ = null !== qZ && (0, YZ.jsx)("span", {
+          t: Th
+        } = (0, oh.D)(), Hh = (0, mb.m)("hiddenPlayerNames"), th = null !== (bh = null === Zh || void 0 === Zh ? void 0 : Zh.santaHintState) && void 0 !== bh ? bh : "none", fh = null !== (Bh = null === Zh || void 0 === Zh ? void 0 : Zh.santaHintTargetName) && void 0 !== Bh ? Bh : null, Xh = null !== fh && (0, jh.jsx)("span", {
           className: "SecretSantaTargetName",
-          children: (0, nf.h)(qZ, vZ)
-        }), hZ = "hunting" === uZ && null !== rZ, oZ = hZ && !0 === rZ.santaHintTreeLit, nZ = function(ZZ, fZ) {
-          const [QZ, aZ] = (0, sZ.useState)(null);
-          fZ && (null === QZ || void 0 === QZ ? void 0 : QZ.contract) !== ZZ && aZ({
-            contract: ZZ,
+          children: (0, wb.f)(fh, Hh)
+        }), Kh = "hunting" === th && null !== Zh, mh = Kh && !0 === Zh.santaHintTreeLit, wh = function(hh, bh) {
+          const [Bh, xh] = (0, Vh.useState)(null);
+          bh && (null === Bh || void 0 === Bh ? void 0 : Bh.contract) !== hh && xh({
+            contract: hh,
             until: performance.now() + 1e4
           });
-          const GZ = (null === QZ || void 0 === QZ ? void 0 : QZ.contract) === ZZ ? QZ.until : 0,
-            pZ = (0, rf.h)(GZ);
-          0 !== GZ && 0 === pZ && aZ({
-            contract: ZZ,
+          const kh = (null === Bh || void 0 === Bh ? void 0 : Bh.contract) === hh ? Bh.until : 0,
+            Oh = (0, Zb.i)(kh);
+          0 !== kh && 0 === Oh && xh({
+            contract: hh,
             until: 0
           });
-          return fZ && pZ > 0
-        }(null !== (aZ = null === rZ || void 0 === rZ ? void 0 : rZ.santaHintContract) && void 0 !== aZ ? aZ : 0, hZ && rZ.santaHintCircleR > 0 && !oZ && !CZ), JZ = hZ && !0 === rZ.santaHintCatchUp, cZ = AZ(rZ, pZ);
-        let bZ, WZ = `${uZ}-${null!==qZ&&void 0!==qZ?qZ:""}`;
-        if ("noGiftee" === cZ.kind) bZ = KZ("secretSantaHud:finding");
-        else if ("lost" === cZ.kind) bZ = (0, YZ.jsxs)(YZ.Fragment, {
-          children: [(0, YZ.jsx)(RZ.d, {
+          return bh && Oh > 0
+        }(null !== (xh = null === Zh || void 0 === Zh ? void 0 : Zh.santaHintContract) && void 0 !== xh ? xh : 0, Kh && Zh.santaHintCircleR > 0 && !mh && !Wh), lh = Kh && !0 === Zh.santaHintCatchUp, Ch = Yh(Zh, Oh);
+        let ih, Qh = `${th}-${null!==fh&&void 0!==fh?fh:""}`;
+        if ("noGiftee" === Ch.kind) ih = Th("secretSantaHud:finding");
+        else if ("lost" === Ch.kind) ih = (0, jh.jsxs)(jh.Fragment, {
+          children: [(0, jh.jsx)(Ph.b, {
             name: "snowflake",
             className: "SecretSantaLostLineIcon"
-          }), " ", Mf(KZ("secretSantaHud:lostLine", {
-            name: Jf
-          }), zZ)]
+          }), " ", db(Th("secretSantaHud:lostLine", {
+            name: lb
+          }), Xh)]
         });
-        else if ("look" === cZ.kind) {
-          var SZ;
-          WZ += `-scarf-${cZ.scarf}-${null!==(SZ=cZ.hat)&&void 0!==SZ?SZ:""}`, bZ = Mf(KZ("secretSantaHud:lookingFor", {
-            name: Jf,
-            clue: bf
-          }), zZ, (0, YZ.jsx)(tf, {
-            scarf: cZ.scarf,
-            hat: cZ.hat
+        else if ("look" === Ch.kind) {
+          var Lh;
+          Qh += `-scarf-${Ch.scarf}-${null!==(Lh=Ch.hat)&&void 0!==Lh?Lh:""}`, ih = db(Th("secretSantaHud:lookingFor", {
+            name: lb,
+            clue: Cb
+          }), Xh, (0, jh.jsx)(ab, {
+            scarf: Ch.scarf,
+            hat: Ch.hat
           }))
         } else {
-          const ZZ = "district" === cZ.kind ? cZ.district : void 0;
-          WZ += `-district-${null!==ZZ&&void 0!==ZZ?ZZ:"?"}`, bZ = Mf(KZ("secretSantaHud:findIn", {
-            name: Jf,
-            district: bf
-          }), zZ, (0, YZ.jsx)(Lf, {
-            district: ZZ,
+          const hh = "district" === Ch.kind ? Ch.district : void 0;
+          Qh += `-district-${null!==hh&&void 0!==hh?hh:"?"}`, ih = db(Th("secretSantaHud:findIn", {
+            name: lb,
+            district: Cb
+          }), Xh, (0, jh.jsx)(Lb, {
+            district: hh,
             className: "SecretSantaClueChip"
           }))
         }
-        const [LZ, eZ] = (0, sZ.useState)({
-          key: WZ,
-          pulse: gZ
+        const [ph, dh] = (0, Vh.useState)({
+          key: Qh,
+          pulse: nh
         });
-        LZ.key !== WZ && eZ({
-          key: WZ,
-          pulse: gZ
+        ph.key !== Qh && dh({
+          key: Qh,
+          pulse: nh
         });
-        const MZ = LZ.key === WZ && gZ !== LZ.pulse;
-        return (0, YZ.jsxs)(yf.d, {
+        const Ih = ph.key === Qh && nh !== ph.pulse;
+        return (0, jh.jsxs)(vb.c, {
           level: 3,
           surface: "hud",
-          className: yZ()("SecretSantaTarget", `State-${uZ}`),
-          children: [bZ, "hunting" === uZ && (0, YZ.jsxs)(YZ.Fragment, {
-            children: [(0, YZ.jsx)(Ef, {
-              controller: GZ,
-              nextHintAt: NZ,
-              note: oZ ? "lit" : nZ ? JZ ? "catchUp" : "circle" : null
-            }), MZ && (0, YZ.jsx)("div", {
+          className: vh()("SecretSantaTarget", `State-${th}`),
+          children: [ih, "hunting" === th && (0, jh.jsxs)(jh.Fragment, {
+            children: [(0, jh.jsx)(Sb, {
+              controller: kh,
+              nextHintAt: Rh,
+              note: mh ? "lit" : wh ? lh ? "catchUp" : "circle" : null
+            }), Ih && (0, jh.jsx)("div", {
               className: "SecretSantaClueFlash",
               "aria-hidden": "true"
-            }, gZ)]
+            }, nh)]
           })]
-        }, WZ)
+        }, Qh)
       }));
 
-    function Ef(ZZ) {
+    function Sb(hh) {
       let {
-        controller: fZ,
-        nextHintAt: QZ,
-        note: aZ
-      } = ZZ;
+        controller: bh,
+        nextHintAt: Bh,
+        note: xh
+      } = hh;
       const {
-        t: GZ
-      } = (0, IZ.J)(), pZ = (0, rf.h)(QZ), [yZ, rZ] = (0, sZ.useState)(null), [NZ, gZ] = (0, sZ.useState)(null);
-      (0, sZ.useLayoutEffect)((() => {
-        if (!yZ) return;
-        const ZZ = () => {
-          const ZZ = yZ.offsetWidth,
-            fZ = yZ.offsetHeight;
-          gZ((QZ => QZ && QZ.width === ZZ && QZ.height === fZ ? QZ : {
-            width: ZZ,
-            height: fZ
+        t: kh
+      } = (0, oh.D)(), Oh = (0, Zb.i)(Bh), [vh, Zh] = (0, Vh.useState)(null), [Rh, nh] = (0, Vh.useState)(null);
+      (0, Vh.useLayoutEffect)((() => {
+        if (!vh) return;
+        const hh = () => {
+          const hh = vh.offsetWidth,
+            bh = vh.offsetHeight;
+          nh((Bh => Bh && Bh.width === hh && Bh.height === bh ? Bh : {
+            width: hh,
+            height: bh
           }))
         };
-        ZZ();
-        const fZ = new ResizeObserver(ZZ);
-        return fZ.observe(yZ), () => {
-          fZ.disconnect()
+        hh();
+        const bh = new ResizeObserver(hh);
+        return bh.observe(vh), () => {
+          bh.disconnect()
         }
-      }), [yZ]);
-      return (0, YZ.jsxs)(YZ.Fragment, {
-        children: [(0, YZ.jsx)("div", {
-          ref: rZ,
+      }), [vh]);
+      return (0, jh.jsxs)(jh.Fragment, {
+        children: [(0, jh.jsx)("div", {
+          ref: Zh,
           className: "SecretSantaClueCountdown",
           "aria-hidden": "true",
-          children: NZ && NZ.width > 8 && NZ.height > 8 && (0, YZ.jsx)("svg", {
-            viewBox: `0 0 ${NZ.width} ${NZ.height}`,
-            children: (0, YZ.jsx)("path", {
-              ref: fZ.bindCountdown,
-              d: `M${NZ.width/2} 2H${NZ.width-2}V${NZ.height-2}H2V2Z`,
+          children: Rh && Rh.width > 8 && Rh.height > 8 && (0, jh.jsx)("svg", {
+            viewBox: `0 0 ${Rh.width} ${Rh.height}`,
+            children: (0, jh.jsx)("path", {
+              ref: bh.bindCountdown,
+              d: `M${Rh.width/2} 2H${Rh.width-2}V${Rh.height-2}H2V2Z`,
               pathLength: 1,
               strokeWidth: 4,
               style: {
@@ -1738,298 +1739,298 @@ export const modules = {
               }
             })
           })
-        }), null === aZ ? (0, YZ.jsxs)("div", {
+        }), null === xh ? (0, jh.jsxs)("div", {
           className: "SecretSantaClueTimer",
-          children: [(0, YZ.jsx)(RZ.d, {
+          children: [(0, jh.jsx)(Ph.b, {
             name: "arrows-rotate"
-          }), " ", GZ("secretSantaHud:mapUpdateIn", {
-            seconds: Math.max(1, pZ)
+          }), " ", kh("secretSantaHud:mapUpdateIn", {
+            seconds: Math.max(1, Oh)
           })]
-        }) : (0, YZ.jsx)(Hf, {
-          kind: aZ
-        }, aZ)]
+        }) : (0, jh.jsx)(Nb, {
+          kind: xh
+        }, xh)]
       })
     }
 
-    function tf(ZZ) {
+    function ab(hh) {
       let {
-        scarf: fZ,
-        hat: QZ
-      } = ZZ;
-      return (0, YZ.jsxs)(YZ.Fragment, {
-        children: [(0, YZ.jsx)(Af, {
-          scarf: fZ,
+        scarf: bh,
+        hat: Bh
+      } = hh;
+      return (0, jh.jsxs)(jh.Fragment, {
+        children: [(0, jh.jsx)(ib, {
+          scarf: bh,
           className: "SecretSantaClueChip"
-        }), null !== QZ && (0, YZ.jsxs)(YZ.Fragment, {
-          children: [(0, YZ.jsx)("span", {
+        }), null !== Bh && (0, jh.jsxs)(jh.Fragment, {
+          children: [(0, jh.jsx)("span", {
             className: "SecretSantaClueJoin",
             children: "+"
-          }), (0, YZ.jsx)(Sf, {
-            hat: QZ,
+          }), (0, jh.jsx)(Qb, {
+            hat: Bh,
             className: "SecretSantaClueChip"
           })]
         })]
       })
     }
 
-    function Hf(ZZ) {
+    function Nb(hh) {
       let {
-        kind: fZ
-      } = ZZ;
+        kind: bh
+      } = hh;
       const {
-        t: QZ
-      } = (0, IZ.J)(), {
-        icon: aZ,
-        text: sZ
-      } = Xf[fZ];
-      return (0, YZ.jsxs)("div", {
-        className: yZ()("SecretSantaClueTimer", "SecretSantaClueNote", `Note-${fZ}`),
-        children: [(0, YZ.jsx)("span", {
+        t: Bh
+      } = (0, oh.D)(), {
+        icon: xh,
+        text: Vh
+      } = Ib[bh];
+      return (0, jh.jsxs)("div", {
+        className: vh()("SecretSantaClueTimer", "SecretSantaClueNote", `Note-${bh}`),
+        children: [(0, jh.jsx)("span", {
           className: "SecretSantaClueNoteIcon",
-          children: (0, YZ.jsx)(RZ.d, {
-            name: aZ
+          children: (0, jh.jsx)(Ph.b, {
+            name: xh
           })
-        }), " ", QZ(sZ)]
+        }), " ", Bh(Vh)]
       })
     }
-    const Pf = "SecretSantaTip",
-      Uf = (0, sZ.memo)((function(ZZ) {
+    const gb = "SecretSantaTip",
+      Fb = (0, Vh.memo)((function(hh) {
         let {
-          controller: fZ
-        } = ZZ;
+          controller: bh
+        } = hh;
         const {
-          t: QZ
-        } = (0, IZ.J)(), aZ = (0, KZ.k)(eZ, fZ.tips.getShown());
-        return aZ ? (0, YZ.jsxs)(yf.d, {
+          t: Bh
+        } = (0, oh.D)(), xh = (0, Th.i)(dh, bh.tips.getShown());
+        return xh ? (0, jh.jsxs)(vb.c, {
           level: 3,
           surface: "panel",
-          className: yZ()(Pf, {
-            Naughty: "naughty" === aZ.tip
+          className: vh()(gb, {
+            Naughty: "naughty" === xh.tip
           }),
           style: {
             animationDuration: "6000ms"
           },
-          children: [(0, YZ.jsx)(yf.d, {
+          children: [(0, jh.jsx)(vb.c, {
             as: "span",
             level: 2,
             className: "SecretSantaTipIcon",
-            children: (0, YZ.jsx)(RZ.d, {
-              name: WZ[aZ.tip]
+            children: (0, jh.jsx)(Ph.b, {
+              name: Qh[xh.tip]
             })
-          }), (0, YZ.jsx)("span", {
+          }), (0, jh.jsx)("span", {
             className: "SecretSantaTipText",
-            children: "naughty" === aZ.tip ? (0, YZ.jsxs)(YZ.Fragment, {
-              children: [(0, YZ.jsx)("span", {
+            children: "naughty" === xh.tip ? (0, jh.jsxs)(jh.Fragment, {
+              children: [(0, jh.jsx)("span", {
                 className: "SecretSantaTipTitle",
-                children: QZ("secretSantaHud:naughty")
-              }), (0, YZ.jsx)("span", {
+                children: Bh("secretSantaHud:naughty")
+              }), (0, jh.jsx)("span", {
                 className: "SecretSantaTipLine",
-                children: (0, YZ.jsx)(kf, {
-                  clue: aZ.clue
+                children: (0, jh.jsx)(sb, {
+                  clue: xh.clue
                 })
-              }), (0, YZ.jsx)("span", {
+              }), (0, jh.jsx)("span", {
                 className: "SecretSantaTipRule",
-                children: QZ("secretSantaHud:naughtyRule")
+                children: Bh("secretSantaHud:naughtyRule")
               })]
-            }) : (0, YZ.jsxs)(YZ.Fragment, {
-              children: [(0, YZ.jsxs)("span", {
+            }) : (0, jh.jsxs)(jh.Fragment, {
+              children: [(0, jh.jsxs)("span", {
                 className: "SecretSantaTipTitle",
-                children: [(0, YZ.jsx)(RZ.d, {
+                children: [(0, jh.jsx)(Ph.b, {
                   name: "lightbulb"
-                }), " ", QZ("secretSantaHud:tipTitle")]
-              }), (0, YZ.jsx)("span", {
+                }), " ", Bh("secretSantaHud:tipTitle")]
+              }), (0, jh.jsx)("span", {
                 className: "SecretSantaTipLine",
-                children: QZ(`secretSantaHud:tip_${aZ.tip}`)
+                children: Bh(`secretSantaHud:tip_${xh.tip}`)
               })]
             })
           })]
-        }, aZ.id) : null
+        }, xh.id) : null
       }));
 
-    function kf(ZZ) {
+    function sb(hh) {
       let {
-        clue: fZ
-      } = ZZ;
+        clue: bh
+      } = hh;
       const {
-        t: QZ
-      } = (0, IZ.J)();
-      switch (fZ.kind) {
+        t: Bh
+      } = (0, oh.D)();
+      switch (bh.kind) {
         case "look":
-          return (0, YZ.jsx)(YZ.Fragment, {
-            children: Mf(QZ("secretSantaHud:naughtyLook", {
-              clue: Jf
-            }), null === fZ.hat ? (0, YZ.jsx)(Af, {
-              scarf: fZ.scarf
-            }) : (0, YZ.jsx)(ef, {
-              scarf: fZ.scarf,
-              hat: fZ.hat
+          return (0, jh.jsx)(jh.Fragment, {
+            children: db(Bh("secretSantaHud:naughtyLook", {
+              clue: lb
+            }), null === bh.hat ? (0, jh.jsx)(ib, {
+              scarf: bh.scarf
+            }) : (0, jh.jsx)(pb, {
+              scarf: bh.scarf,
+              hat: bh.hat
             }))
           });
         case "district":
-          return (0, YZ.jsx)(YZ.Fragment, {
-            children: Mf(QZ("secretSantaHud:naughtyDistrict", {
-              district: Jf
-            }), (0, YZ.jsx)(Lf, {
-              district: fZ.district
+          return (0, jh.jsx)(jh.Fragment, {
+            children: db(Bh("secretSantaHud:naughtyDistrict", {
+              district: lb
+            }), (0, jh.jsx)(Lb, {
+              district: bh.district
             }))
           });
         case "hunting":
-          return (0, YZ.jsx)(YZ.Fragment, {
-            children: QZ("secretSantaHud:naughtyHunting")
+          return (0, jh.jsx)(jh.Fragment, {
+            children: Bh("secretSantaHud:naughtyHunting")
           });
         case "lost":
-          return (0, YZ.jsx)(YZ.Fragment, {
-            children: QZ("secretSantaHud:naughtyLost")
+          return (0, jh.jsx)(jh.Fragment, {
+            children: Bh("secretSantaHud:naughtyLost")
           });
         case "noGiftee":
-          return (0, YZ.jsx)(YZ.Fragment, {
-            children: QZ("secretSantaHud:naughtyNoGiftee")
+          return (0, jh.jsx)(jh.Fragment, {
+            children: Bh("secretSantaHud:naughtyNoGiftee")
           });
         default:
-          return fZ
+          return bh
       }
     }
-    var Vf = QZ(2602);
-    const Df = "SecretSantaNextStep",
-      Yf = (0, sZ.memo)((function(ZZ) {
+    var qb = Bh(2607);
+    const zb = "SecretSantaNextStep",
+      cb = (0, Vh.memo)((function(hh) {
         let {
-          controller: fZ
-        } = ZZ;
+          controller: bh
+        } = hh;
         const {
-          status: QZ,
-          hint: aZ,
-          market: sZ,
-          bells: GZ
-        } = (0, KZ.k)(tZ, fZ.getView()), pZ = function(ZZ, fZ, QZ, aZ) {
-          if (!0 !== (null === ZZ || void 0 === ZZ ? void 0 : ZZ.santaStatusFirstMatch)) return null;
-          if (0 !== aZ) return {
+          status: Bh,
+          hint: xh,
+          market: Vh,
+          bells: kh
+        } = (0, Th.i)(Nh, bh.getView()), Oh = function(hh, bh, Bh, xh) {
+          if (!0 !== (null === hh || void 0 === hh ? void 0 : hh.santaStatusFirstMatch)) return null;
+          if (0 !== xh) return {
             kind: "santaClose"
           };
-          if ("lost" === (null === fZ || void 0 === fZ ? void 0 : fZ.santaHintState)) return {
+          if ("lost" === (null === bh || void 0 === bh ? void 0 : bh.santaHintState)) return {
             kind: "lost"
           };
-          if (!fZ || "hunting" !== fZ.santaHintState || null === fZ.santaHintTargetName) return {
+          if (!bh || "hunting" !== bh.santaHintState || null === bh.santaHintTargetName) return {
             kind: "blend"
           };
-          if (null !== fZ.santaHintScarf) return {
+          if (null !== bh.santaHintScarf) return {
             kind: "look",
-            scarf: fZ.santaHintScarf
+            scarf: bh.santaHintScarf
           };
-          const sZ = null === QZ || void 0 === QZ ? void 0 : QZ.santaMarketDistricts[fZ.santaHintDistrict];
-          return sZ ? {
+          const Vh = null === Bh || void 0 === Bh ? void 0 : Bh.santaMarketDistricts[bh.santaHintDistrict];
+          return Vh ? {
             kind: "district",
-            district: sZ
+            district: Vh
           } : {
             kind: "blend"
           }
-        }(QZ, aZ, sZ, GZ);
-        return pZ ? (0, YZ.jsxs)(yf.d, {
+        }(Bh, xh, Vh, kh);
+        return Oh ? (0, jh.jsxs)(vb.c, {
           level: 3,
           surface: "hud",
-          className: yZ()(Df, {
-            Danger: "santaClose" === pZ.kind
+          className: vh()(zb, {
+            Danger: "santaClose" === Oh.kind
           }),
-          children: [(0, YZ.jsx)(RZ.d, {
-            name: "santaClose" === pZ.kind ? "bells" : "arrow-right",
+          children: [(0, jh.jsx)(Ph.b, {
+            name: "santaClose" === Oh.kind ? "bells" : "arrow-right",
             className: "SecretSantaNextStepIcon",
             "aria-hidden": "true"
-          }), (0, YZ.jsx)("span", {
+          }), (0, jh.jsx)("span", {
             className: "SecretSantaNextStepText",
-            children: (0, YZ.jsx)(Of, {
-              step: pZ
+            children: (0, jh.jsx)(Db, {
+              step: Oh
             })
           })]
         }) : null
       }));
 
-    function Of(ZZ) {
+    function Db(hh) {
       let {
-        step: fZ
-      } = ZZ;
+        step: bh
+      } = hh;
       const {
-        t: QZ
-      } = (0, IZ.J)(), {
-        isTouchScreen: aZ
-      } = (0, rZ.p)(["isTouchScreen"]), sZ = (0, NZ.w)();
-      switch (fZ.kind) {
+        t: Bh
+      } = (0, oh.D)(), {
+        isTouchScreen: xh
+      } = (0, Zh.m)(["isTouchScreen"]), Vh = (0, Rh.w)();
+      switch (bh.kind) {
         case "santaClose":
-          return (0, YZ.jsx)(YZ.Fragment, {
-            children: QZ("secretSantaHud:stepSantaClose", {
+          return (0, jh.jsx)(jh.Fragment, {
+            children: Bh("secretSantaHud:stepSantaClose", {
               points: 100
             })
           });
         case "lost":
-          return (0, YZ.jsx)(YZ.Fragment, {
-            children: QZ("secretSantaHud:stepLost")
+          return (0, jh.jsx)(jh.Fragment, {
+            children: Bh("secretSantaHud:stepLost")
           });
         case "district":
-          return (0, YZ.jsx)(YZ.Fragment, {
-            children: Mf(QZ("secretSantaHud:stepDistrict", {
-              district: Jf
-            }), (0, YZ.jsxs)("span", {
-              className: yZ()("SecretSantaDistrictName", `District-${fZ.district}`),
-              children: [(0, YZ.jsx)(RZ.d, {
-                name: uf(fZ.district)
-              }), " ", QZ(`secretSantaHud:district_${fZ.district}`)]
+          return (0, jh.jsx)(jh.Fragment, {
+            children: db(Bh("secretSantaHud:stepDistrict", {
+              district: lb
+            }), (0, jh.jsxs)("span", {
+              className: vh()("SecretSantaDistrictName", `District-${bh.district}`),
+              children: [(0, jh.jsx)(Ph.b, {
+                name: tb(bh.district)
+              }), " ", Bh(`secretSantaHud:district_${bh.district}`)]
             }))
           });
         case "look":
-          return aZ && !sZ ? (0, YZ.jsx)(YZ.Fragment, {
-            children: Mf(QZ("secretSantaHud:stepLookTouch", {
-              clue: Jf,
-              give: QZ("secretSantaHud:giveKey")
-            }), (0, YZ.jsx)(Af, {
-              scarf: fZ.scarf
+          return xh && !Vh ? (0, jh.jsx)(jh.Fragment, {
+            children: db(Bh("secretSantaHud:stepLookTouch", {
+              clue: lb,
+              give: Bh("secretSantaHud:giveKey")
+            }), (0, jh.jsx)(ib, {
+              scarf: bh.scarf
             }))
-          }) : (0, YZ.jsx)(YZ.Fragment, {
-            children: Mf(QZ("secretSantaHud:stepLookKey", {
-              clue: Jf,
-              key: bf
-            }), (0, YZ.jsx)(Af, {
-              scarf: fZ.scarf
-            }), (0, YZ.jsx)(Vf.b, {
+          }) : (0, jh.jsx)(jh.Fragment, {
+            children: db(Bh("secretSantaHud:stepLookKey", {
+              clue: lb,
+              key: Cb
+            }), (0, jh.jsx)(ib, {
+              scarf: bh.scarf
+            }), (0, jh.jsx)(qb.e, {
               noaAction: "alt-fire",
               className: "SecretSantaNextStepKey"
             }))
           });
         case "blend":
-          return (0, YZ.jsx)(YZ.Fragment, {
-            children: QZ("secretSantaHud:stepBlend")
+          return (0, jh.jsx)(jh.Fragment, {
+            children: Bh("secretSantaHud:stepBlend")
           });
         default:
-          return fZ
+          return bh
       }
     }
-    const Ff = "SecretSantaRushBanner",
-      Tf = {
+    const jb = "SecretSantaRushBanner",
+      eb = {
         animationDuration: "4500ms"
       },
-      Rf = (0, sZ.memo)((function(ZZ) {
+      Gb = (0, Vh.memo)((function(hh) {
         let {
-          shownAt: fZ
-        } = ZZ;
+          shownAt: bh
+        } = hh;
         const {
-          t: QZ
-        } = (0, IZ.J)(), aZ = (0, rf.h)(0 === fZ ? 0 : fZ + 4500);
-        return 0 === fZ || 0 === aZ ? null : (0, YZ.jsxs)(yf.d, {
+          t: Bh
+        } = (0, oh.D)(), xh = (0, Zb.i)(0 === bh ? 0 : bh + 4500);
+        return 0 === bh || 0 === xh ? null : (0, jh.jsxs)(vb.c, {
           level: 3,
-          className: Ff,
-          style: Tf,
-          children: [(0, YZ.jsx)(yf.d, {
+          className: jb,
+          style: eb,
+          children: [(0, jh.jsx)(vb.c, {
             as: "span",
             level: 2,
             className: "SecretSantaRushIcon",
-            children: (0, YZ.jsx)(RZ.d, {
+            children: (0, jh.jsx)(Ph.b, {
               name: "bells"
             })
-          }), (0, YZ.jsxs)("span", {
+          }), (0, jh.jsxs)("span", {
             className: "SecretSantaRushText",
-            children: [(0, YZ.jsx)("span", {
+            children: [(0, jh.jsx)("span", {
               className: "SecretSantaRushTitle",
-              children: QZ("secretSantaHud:rushTitle")
-            }), (0, YZ.jsx)("span", {
+              children: Bh("secretSantaHud:rushTitle")
+            }), (0, jh.jsx)("span", {
               className: "SecretSantaRushLine",
-              children: QZ("secretSantaHud:rushLine", {
+              children: Bh("secretSantaHud:rushLine", {
                 points: 150
               })
             })]
@@ -2037,162 +2038,162 @@ export const modules = {
         })
       }));
 
-    function mf(ZZ) {
+    function yb(hh) {
       let {
-        litAt: fZ,
-        hunters: QZ
-      } = ZZ;
+        litAt: bh,
+        hunters: Bh
+      } = hh;
       const {
-        t: aZ
-      } = (0, IZ.J)(), sZ = (0, rf.h)(fZ);
-      return (0, YZ.jsxs)("span", {
-        className: yZ()("SecretSantaHuntedBanner", "SecretSantaTreeLights", {
-          Lit: sZ <= 0
+        t: xh
+      } = (0, oh.D)(), Vh = (0, Zb.i)(bh);
+      return (0, jh.jsxs)("span", {
+        className: vh()("SecretSantaHuntedBanner", "SecretSantaTreeLights", {
+          Lit: Vh <= 0
         }),
-        children: [(0, YZ.jsx)("span", {
+        children: [(0, jh.jsx)("span", {
           className: "SecretSantaTreeLightsIcon",
-          children: (0, YZ.jsx)(RZ.d, {
-            name: Kf
+          children: (0, jh.jsx)(Ph.b, {
+            name: Tb
           })
-        }), " ", sZ > 0 ? aZ("secretSantaHud:treeLightsOn", {
-          seconds: sZ
-        }) : aZ(QZ > 1 ? "secretSantaHud:treeLit2" : "secretSantaHud:treeLit")]
+        }), " ", Vh > 0 ? xh("secretSantaHud:treeLightsOn", {
+          seconds: Vh
+        }) : xh(Bh > 1 ? "secretSantaHud:treeLit2" : "secretSantaHud:treeLit")]
       })
     }
 
-    function lf(ZZ) {
+    function Pb(hh) {
       let {
-        on: fZ
-      } = ZZ;
-      return (0, YZ.jsx)("span", {
-        className: yZ()("SecretSantaTreeLightString", {
-          On: fZ
+        on: bh
+      } = hh;
+      return (0, jh.jsx)("span", {
+        className: vh()("SecretSantaTreeLightString", {
+          On: bh
         }),
         "aria-hidden": "true"
       })
     }
-    const xf = (0, sZ.memo)((function(ZZ) {
-      var fZ, QZ;
+    const rb = (0, Vh.memo)((function(hh) {
+      var bh, Bh;
       let {
-        controller: sZ,
-        market: GZ,
-        hint: pZ,
-        pulse: rZ,
-        treeLightsOn: NZ,
-        santaDistricts: gZ
-      } = ZZ;
+        controller: Vh,
+        market: kh,
+        hint: Oh,
+        pulse: Zh,
+        treeLightsOn: Rh,
+        santaDistricts: nh
+      } = hh;
       const {
-        t: CZ
-      } = (0, IZ.J)(), KZ = null !== (fZ = null === pZ || void 0 === pZ ? void 0 : pZ.santaHintState) && void 0 !== fZ ? fZ : "none", vZ = "hunting" === KZ && pZ ? pZ.santaHintDistrict : -1, uZ = null !== (QZ = null === GZ || void 0 === GZ ? void 0 : GZ.santaMarketDistricts) && void 0 !== QZ ? QZ : aZ, qZ = "hunting" === KZ && GZ && pZ ? function(ZZ, fZ) {
+        t: Wh
+      } = (0, oh.D)(), Th = null !== (bh = null === Oh || void 0 === Oh ? void 0 : Oh.santaHintState) && void 0 !== bh ? bh : "none", Hh = "hunting" === Th && Oh ? Oh.santaHintDistrict : -1, th = null !== (Bh = null === kh || void 0 === kh ? void 0 : kh.santaMarketDistricts) && void 0 !== Bh ? Bh : xh, fh = "hunting" === Th && kh && Oh ? function(hh, bh) {
         const {
-          santaHintCircleX: QZ,
-          santaHintCircleZ: aZ,
-          santaHintCircleR: sZ,
-          santaHintContract: GZ
-        } = fZ;
-        if (null === QZ || null === aZ || sZ <= 0) return null;
-        const [pZ, yZ] = hZ(ZZ, QZ, aZ), rZ = 200 * sZ / ZZ.santaMarketSize, NZ = jf(pZ), gZ = Math.sqrt(Math.max(0, (rZ / 2) ** 2 - (NZ - pZ) ** 2)), IZ = jf(yZ - gZ >= 9 ? yZ - gZ : yZ + gZ);
+          santaHintCircleX: Bh,
+          santaHintCircleZ: xh,
+          santaHintCircleR: Vh,
+          santaHintContract: kh
+        } = bh;
+        if (null === Bh || null === xh || Vh <= 0) return null;
+        const [Oh, vh] = Kh(hh, Bh, xh), Zh = 200 * Vh / hh.santaMarketSize, Rh = Ab(Oh), nh = Math.sqrt(Math.max(0, (Zh / 2) ** 2 - (Rh - Oh) ** 2)), oh = Ab(vh - nh >= 9 ? vh - nh : vh + nh);
         return {
-          left: pZ,
-          top: yZ,
-          size: rZ,
-          contract: GZ,
-          badgeLeft: NZ,
-          badgeTop: IZ
+          left: Oh,
+          top: vh,
+          size: Zh,
+          contract: kh,
+          badgeLeft: Rh,
+          badgeTop: oh
         }
-      }(GZ, pZ) : null;
-      return (0, YZ.jsxs)(yf.d, {
+      }(kh, Oh) : null;
+      return (0, jh.jsxs)(vb.c, {
         level: 3,
-        ref: sZ.bindMap,
-        className: yZ()("SecretSantaMinimap", `State-${KZ}`, {
-          WithCircle: null !== qZ
+        ref: Vh.bindMap,
+        className: vh()("SecretSantaMinimap", `State-${Th}`, {
+          WithCircle: null !== fh
         }),
-        children: [(0, YZ.jsx)("img", {
+        children: [(0, jh.jsx)("img", {
           className: "SecretSantaMinimapTerrain",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAACAASURBVHic7V1pWBRX1n6h2ZqmEAJis8RBo7gjxDVuKBMXEBV1lKiAaMii0UkiLtmMJGYSY6JJZozESBRBTdSoqCiKhoi4oSKIOxpgDAIiyFI03c36/ei+RVV1VXU3Lvl+zPs8/VTXrbvfOveec8+5pyzy8otbwYOHhyc/CC4K4Oqd+5Lxsi9lwd3DyyCtqXmSOGL5mJOHWD78PB6nXe3pp/zbNzl5WRnk8D88VdB0LXwoirk3awBOZ6QLhp89k4lhw0cCgCgFmJonycucfE5npHPqwIYp+UilNycfdn7g9cv6jWsAAJ9GuAIDM5i4VnV0Ldw9vJB3IBQxm8rwyqNqeHy0xiADAAgKCRUssE5VxzxLTUmWrJyxPEleQvmIdVJQSCinDmzw8xHKQyq9WD7G6sNuS0b6ccgd7PF1LY23kiow7vW2uFY+PXrBRQFM3aXCYWsZFo4YgHheBuZgREAgFm8vR8KCboLPTc1TKE576iM2wObicesjp+yxFMAr90o44bLlH8TG2tsAG3/ahN1WVlB0oDB53HQAwI3reci+dAH9/V4E9PPXskWRaNE+wtlTJ+A3aAQnnpubG2L21KDZ/UOM9RyPhgWz0RAYxEljI3fk5MlGYkI8rK2tmOf88mzkjujT11cyXdcXugnWkYDfJnb6zn/zlkzLx43reTh7+hS2bVpnkIbk2aevL7y7vAA3qiOGDRwJu5cC0KdffyYPi4q61lYXBbBt5z4mMCBwLPbs2i5YaF5uDoa+6INHKhns5HacZ9VVVXh/8k0UfvQAR8dPhUatgZ3cTjSNWq1BZFQ0U2E5Lz9j5YmhPWn4aUdNmAWKchStl1ia/Xt3C8afERYO6KeyEQGBTLhVScl9uHT3REDgWLMqKtQwJ2dnfHGwFzC4F5wE4vDv5XI7ZqCNNdLcjmxvGoKjRw6aVC9+GrH4pJ15uTmcAbBkR2D/xODr54/zl/MB/Rs8Iyyc+anVGjg5O8PJ2Vk0jbkwNS2pi1qtearlscsxp44kHX/RtsjLL27t190TRWU0E8gnO0I+poKdXiytFGlLlVdaUoxhA3pj7bcbmbCy0lKs/3I1CktrTaqTWHmpKclo/f0Qgtf9BADISD8O1eFfTL5npxfrQ/4UJDgA/Ao7KBywIDpC9+BKDdC/g0AzYgCsY+6++i4OADBdQ6F1xjBY7DnLucrsO4pS2oywcPxj6ibs2jENYXP2Mdd54XIcTfcWTNPa2gILC0uUltw0SLdrxzTJ8hwUDvhoxTuorKzE6IvVODnICVMagQPWMHo/4vd7OD2mM3P/Usp15M8dhezrRZzyRAegtbWV2YrgDwLJwEHhgJmzIjjPdo28gLDMwYINclG0DYDQ29yy7QAs504xOgC/7n/D4Bnhx8+eyeSEE9IWYgtJXkLlEUZg4pf/waI+zzPhrb8fgsWYSbC3V6C+XoXW3w9BMfEVABC9txgzSdc+bS0mTo8UHADShhe6+wAArCpVbZ0GPau5d/tGRC14T7BzCMQ6f9fIC1h4WfesqLAAuz+aDTtrQ4F7MqZI5r8ixls0LQD4+o1j/hcVFoA+vxt21lY4mL3PIO6uHesMwggIF3Zw8SuQ2XdEaUkxnFUpSK9QYEyPMiZeVv1zGPL8H6L31+COgfrBn3vyOiayytCoNUiIW8Pp0wEDhwBCWxGnM9LR0dUZh/dsgr0lUN+iYJ7tLOuC2cpCTvxbI3ujZ+YN5p4MTFFhAXqXF+Efg6LgaGfPPJfLFVCrVdga8yoweIxgp2RfzEL5vl349X4IZFZyzjOZlRzNTWpE1KZANXgMU842ibhWK99j5mk+EhPiERkVjfkXyrHGRwtnVQoA4L+jP8RWdsTBwA2R+5qSYsx2rYVj1U7UOs/GlsFuAIs9tVcAUHAZEwKDARgREIgPl7yGDq66vQ9fP3/mGel8l4fzEXdiDFrUD4B589FT/9zlt8uo/HubgFNcXYPmsJfQxNp8AkWhiabRmrkFarVGdGEsrq5B8s+TQLHTAqAoCjRNI/GNQ+2Kywcpf8tgN5RXawEAW62nooO76Xs/Hdy9sDMbeKfiIuycgfkXyrFtdEc9d5SDYcNHIvXAz5g4w3BKNRgAinJEvwEj4eTsxAmnaRqpKclQXEgAACiQgLKaethZy3D4aioTb9TgZLgo2jpCtuscrFgUALkCVmrdvBcZFS3J8obOOiT6Vod3an9cPth16KIoRoex5m0oAkAHDy+g8SKgH0wCXz9/BIWEchZeNjgDQCrC7ny1WgMHhQNouhYjAgJxmhWf/uw9UB+tgYoVllTQGyuVfzL3YhSAzC1GG2XOW91eCuDDzdUR7ZMg2kAogIBMc2yUlOh0Blbkj0t3T85KTQYjMiqa4TwOTcvBpH2skQy4IFD8ec6dFAUYE/OfFQU8abApADyJHzxp2Kg+IDEhHh1dXQEAk/b5C8bRDYzwMykKEOv8AYOGoOzeFAw7sQM2Vtwq2lpbwbWDAjdsu8EbgHeXrsirqcGwavG4bn+fI9lGtVqDOTOnoLxaix7yUxwqbw/4FADevpeDwoEJNzoAQp3UqTIGD1zaWDvS+Z1OX8WDEf0AVsesfesVTseQTvGa9RYKCu4Ilpl9MQs4cxJnH80RfqsfqBGhTIGqS1cUFRZgqLYK26Ti1u4GRowXbWNkVDTmnryONT4dcO12Md7ssQ0/2M811jUMakqLMa9xP3PPpwCw2F0+TNKI1anqsPbzT1ghjgA+EY58SseHO3bogKHaKkz9/hfO3Ezm5aQ3xdlQPEMuiGDLYDfI7Dsi+34Art3OwDSX/3Ceu7k64trtYpRX1KJvD+FFukoRAncRCiBITUlu21UwRyXJZkdNQVFhAYqra0TXAJYAboABg4Zg+VIl1DzqAYuC8t24UxCf0thxf7jqyRGM+EhMiMdv3i9h2+iOGDBoCEpLPFHFi7M58RcolR4APOCpGC2YD1FbbhnsJrm+VbK4FqvSkmKMCxiCuPikdmmKjMFcLkit1iD7YhaWDFBj6te/iL7VSW++ypmC+JTGjmv95qtM3kKdIpfbIeRBDvbsyhFth1KpZP6fzjxptN2mbmNbEZGY3/lClSVSJxsWFhZQSUwlUlyQECKjopF9MQvF1TVGOJs2CjI1rjG5w5z2tacvhCA6BbErOyMsHJc+/Ro2rXcxf+TraAofAavtp5nr5rwfMXlVIhO/a9fusLmVhtcnvYuqKf3NooDEhHj06aNbyJ+VHKBWa9Cr2/OwuZWGyE2JGH+hEscGuzDXrcsjMXlVIhM/+2KWZNy9ASuwbXQfycEmMBgAsc04epA3Ko6fg1yuACgKYF95qKNrUVGjglyugNzDA8tntMkOxrggNtU9KzkgMioak76LR2iNChRFQaZo4FwB4Kcl05n49ytr4OnSQTQu4YLILCK0GUdg+mZc5k1oG5ugVqvQRNOwYl2FwI4LACu3HADM4ILwFChAamFc4uOEm3ebQNM0mlU0aNqGudbWa/Dq+r3wVury1wJYOSNQMC5YXFBHV1e0qB9Ib8YRnTCB6GbcyF7AkUuSHWYMVttP/6VckNTCuD6/GkESdS8tKQbgBYqimG0EMRAKCAoJxcr3YwAANRXFzGYcO73gZty/1m9mlNIMMm9KFmoyokaZtBeUlhqL3OsFqKMN1YwOlCMaWNOXr58/unadKRo3ZVlXo9XSUYDwM8reDokfR4Ou1+mB6zQN8PEU5vPBooDEhHjmBdaoe2HPru0GSnlmAIwtGA7Bg9Gw4zxqNfVopmnIWFdNYxOa6x8ycRWnr6ChqYmJ29CkI22Zph5VJSVwPnBFXykNVk69itE7F2Pic+cNyvzi81yOWnFcUCx69w3TTwKdOXFPndICsMW3X/UyUEeGzdknqF1j499/NiFAX8/mev20or9qG5twddqn+H5gR7x16SFetbiHKwe3CsbVNDYxFMCmuFY9M8PehoCpSnmyj5Gakox7+5I4GXg5dYBy1hu4fv0qRxFP4no5dYBl4GROOhK2IOgMRh66h3HVY0XthfhITUnGwtciER71Gid8e8JmbNycKCnLsF8yjVqD0FOpODp+qkntGzBoiEE9jMV9LJ2wGEXk37qFCcE63efRI4dgY2sD7y7CJF5UWADo52mSjqRxcnJGYOYxrB7xreDbL4Wy0lIo3d05YdVVVbC1k3MGTmrR1ag12EfvRc7CvihbfB9JAcGcOrPRSekhaEAmFFesL0QHoKJONwAuCtMG4HHBfvOqq3QCP9+O6FmhrLQUGfYZcGg2/yUwF3ylvL29jrt85ucD7OR2SB4VBLu/sOM1ag1WRtzGV7/2x/iq8YBFKoBnW5eQKdMAsQEwxR7ycfA4JoNPqvzVST1gJ//rXgICS/YNMUt8mp3//wXP+iVITIgXDLcgZ8T4nFB71gBTrJ3bg6eVb3vL4XNp5tYpLzcHyz9YBZi6BqjVGnR0dTXJbhLQVexvnf8majdprNJStqFi7KkxmFNeakoyXK+ek2zrkZhXmXt+3wiVJ6aS5ExBYujo6oqPVrwDzfUF8FZSyJmuxdzZ04zeV+dFMvcLoiOY5wP6eBvtyOb6hzgw2v+JXcXKU6s1SE1JxoA+3vBWUjj32QQsiI5ATVM+cz939jTR+zOrx3Pin1k9XrB95J5oxPp190S/7p6mTUEzwsKxaOBSTIzVnf54HLtJiNhOsjEjLBwHRvtjyklxBYk5aK5/KGqcS97+Nyf0hp29E8Z16YW7sra9mheaPJBdeQ/K5+XQNDSiW7Mn7sruo7xYgzpNg0H8bs2eaB0WIGobmpqSzLGzNdCIke1oxXNcved3p1ZAZq/b/0jlKXAy7BWcAx78e3787wJ3AtPFNVQAEHIkzUB/2h4UldFICR5ndDC/TDyMX9csxV3ZfSiaFLC1lsGruz1OpBegi9IFL3hT+OMGjUuV/8WokV64oa6CrbWVQPw/0OHgdUycHsnkLbUdbcnXiJHtaHtLFewtVcxBhA0hxzkJvZWxyJmuhbcyFo7fj5K8V27l7jMuStENjtQ0lBKsM749nma6UZUYQo6kiT4j3MmGd2cCAHx9lNA2NkHb2AwA8HBpM8XXNjbB04Vrms+P30XpgiVxujrn5ebA3lKF5xTN6OgqzO4arAEjAgJxLC0d5y/n4/zlfKaTSKelpiRDuTUI70y9iCtNJxA7ZBCuNJ3AytlXcflvs5krCf9i2Cic85gJb2UsUwYZTDHWjN1pNF2H42mH0KCtFo1rDGQwhUAocNE3u9udPx/rF+imW3Jy5vzlfBxLEz5jbTAAZDva18+fYwnBpoDh6xZB/uc8oxWxlclR2/AIzvffxv7h7zPhZDClWDd2p9F0HTIyMkXjGgMZTPaxIj4IBTwJEAqAfhB8/fwxaLju4CP/XIOlkHJh/962t4G8paTTACD+tXBom9XcX2MT99esRm3DIzjaPAdtsxpTz3zR1ljedCYE/rTxOJRABlNqyiMUYG9njd79nfFCb652jYSrrFSovykzCGfHJxTARkRUNHNGrKTkPvMT1Aew30zyf0PIcbydPhsAEL15O9YsGMXE0TarobBmW7/JGINdbbMaALB/+Pvw36tvbMpYo8JLSvA42CxdxQkjlDB2nGEDpSC1BhD8uGwW3tyQpjtmSunqpVZr0GW8K4cR+CxsEB6hEGv3XMTVO/dBUY5M36nVGsz8ZCbsZVpO3lKUZ/IhPcLKpaYko+o7Z5R3WwsbKys0NDWBktuBVmtgeycaNpZyaHvEwdHeFrX1WtjqB2b1zn5YG52PhsYm2L44WbIzSHlp6WfQydlQVqQoBwQEjISNrZNgejaKymiGpW2PxGpxKxe29rXY/NstzrPPwgbBdth8k/Lh74Ryjqn20+uDicIZIqTKnjaiN3P5aVqtQd21YFDWznC0fg62txcwXAHB/uHvg67XGoSLQWzhfFBejrHjTsLGdrX+YCD7JwxCAeZuYfj6+aO1px8AoKSkxOC54sLvJuUjxWxYVqq4pnJ8aNQa0POnG6wBfDS0qFGpLYG2pR4NLWqD5+w1QAqEXKWmDc21ctw9UQTNtXKgQqW7SkCKC2KjqLAA9lnpnJ/qShbznKa5hxjvPqzgxBUbEKmBN7oVYSe3A77bKkkBNlZWUPQ6gUptCYrqrkPb3XDE2VyQFAj1iXVaJzc3bM0ciON3RmFr5kDE7emFI7eDERfXWTA+TFwDigoL4KO9i8hNW3C//iZznfruUoBl4sKmhBdcXThxI374Cba3hMsiVBAUEorTGekoLSlGaUmx9GZcdVUVXrlwEu+o/o7fjuegCLpFOP61cFha3YNMJodlsxoymRxUlyTY+ureAEpuB9XNUNjK5JDJdMZSU7O+gPLyd3CgHLFlSgqcI+sl34yQI2lISz9jEE5RDvDwUKKkpIwTNm36LNG8jEnCarUGA/v3RsHxK6AoCrZWlswVAN7bfAQFhW2HEx9WVOCjXRdRUlKCzf+cwEkDAEVHNqDTmGgDZobtroBsRxilgHlDtfht7nosDOzFhLEpwFYmh7ZZjYamJiaMVmtgK+Naqe0f/j7cPbxAUY5YlDLW6GacGAX4+HQDTddxwoyxqMYoIDIqGvs2xELbqLOK0Da1MNfQ0FDEhE/BJ1G6Duvv64uzF64gdFg/UBTFiUumqCVxhwzax3brwHZXIKiQaTsr5ozxLeNx7sHbiEltY/3iXwuHrUwOuvERoB8EGysrzg8sQQy8NUBKDiCkyu808uZnZ+caDACMCGumrAHTFsWKPgvs3w1jFy6Fg4NuG9neXiFpFyQkB4i9cJZEIICeXZoQPBmqR8VMBCdnZ7h7eHE6bcnPu1CtjAdl/RwjiDU0NXF+bEGs2mOjoCQsBEK2/E4TevP5EKMEU9aAfRvEB8BcsCVhsDbj2CD9bjAF8TfjCEinBYWEYuv5cehe/Bne3XAMrk2d8V7cKbjdXY4PVngwVxJuU++Ab/cPQtm8tqOs5kjCxt58PoQoQYoCCNcV+f46xoBM29jMuWoamxAUEorY1WsQMe91nWWeRFxCAZcuZBndjDPQB9B0LT5c8hqCpszC2TOZ8PXzx4ywcHwXuJORhGGCbzg+2NvRUvvzYOkDbJauQvDLA5Gff9ekzmeDohwwdtwkFJXRJukDvpo7FH1nvCdpbMU215cyzPLr05XZumfbhv578y6AJ4wJKmRoupbj+WlGWDgO702ExdmMJ+LKhQym1ACwJe/HQVBIKCMJSznrIOVlX8xC+YNStP5+CJ1e0XnXq6NroTr8C3P4wq1jJ6gO/8I8Z8cfMGgIvpo7FMu26eyMSJkTgieDohwNdByCXBBFOXJYqNSUZHz88cdPTCWZ+OADox2XEjwOzfUP0fD1JxgXOLzd1wOj/SXXALncDqkpyRg8aBC8lRQajq1iVIzTJ72MhmOrGBXksrcXwOvOduZ++qSXoTn6MSf+mdXj8cslHYvMloApypH5T4TfShVgcezk+Vb+GTGhvSD2myimkqyvV4F6FI/aK50kVZLQv5liFCBlG/o4kCqPnIXm15WtXj1x/CheaqjGOVsnvPzyBMG2kXt++0RVkkQjVqeqE/Xfxq94no0TuldUIDJKN2Arz2bC9+EDAMDdRwH4zep5OGm3YmJtMBPfV1UnmScbRGghA/G0DcXkcjvU6et3Cfb4kvUi3qM6oYe+bb5+/rh88wZ8e/VGuT7sNtUJPVhtI2011ayH8ZootRtqDvieE/8HLvJyc/Dthh+Ze1GXZY9jnPtXG93+fwTbBF7wgMaTxP863hCikvAzr4kANGoNDj8a+tTy3o/9JsT8ayCokGkv+B0p5FdUDDVNizHh2H4cdjwCjVqDZf/QHWPKy81Bz4TvzarHpQtZ6JnwPWaEhaMVQJA6CNVVVdiP/YjI4OZvLsxpkykw6YBGdVU15IWn4DJyNscGkqZrsXLuBIzr0stA4BoZ+w0OfBaN8C93c4Qwmq5lwtlllJWW4mzDCJyL2Yci2Veg6VqO4FJURiP/9g2MHz2U4zO0rY5V+PyTD1FYWstJQ1BaUowl2//EuZh9+OrX/oxbZbTDL6qpYLePzVqzvSYKTkFsAUKj1uB62k58k3IBC6IjMP99W3grKXgrY9Gvuycyb5dwwkicft098U3KBU6Yt5JCv+7r8U3KBWxfwTUDUbq7I9DxEj7crFOs2Mu0iIn1Q4u2Fof8+6K5/iE+/tcUtLa2omfC91j29gLO9V+xH+CgXx801z/Ett3LcMi/L2Ji/dBc/xAxsX5w9/DCMJvTGPzFBEw4tt/APP1J26LyQVhrYpoyYOAQDBg4hEsBxNcnH8Rxa1x8294HETjY4XyhZKx3MtK2yjhh9/Yl4Ysjafgw9gsDv3QEM8LCERPrh3Wxucwbw/4+Ad+2hmDY8JGceOQ/ey9Io58y7HiC5tO2ReUr5okwxuGCZoSFi9qGaq5FoPV3LbMfkmfjBJzJxILoXNSpujFhvqo6RrLs9vJeHC9KwsOKCkauKO7kDc21CHje0Uo6tli7XLdjmpF+HI3Z+0AHBAJvz0PQlr2c/AiI71C231D2/8mrEo3aohJkX8zC9El7sWLKWTjYWSP0swPo/HAOSh5qkR9Lo0zbACe9zsNeZomc/m3efCPX/GyggWuXqwLoLXuIqwK7vkmwGJME6KU+Xz9/5OXm6N0VxzFh4EjSMQgKiTWQKez6JuGczesw/BJAG5avHYs3Zu3ErOmB+Gj/BvTr7omr3+k8efIPURDPJZmuV2Btw51VrW0t0ahtgVXMq4hc95OgfJN/+wY6Ln0V/hdHMp0OrEHoqn8C+n2ce9iB/MqbqNAuhKalBUcrH6Ho88F4c91dRK75mZMfGUyT/IaynfZBwFVBQ0MDAlAPROcKdqbOHET4axm6wWlbCPNyc/BSQzWAGKMOoF6buhEW2nLY2A7B2j06u0q+wMh+m4uraxCcYw17GXcA5JaWULe04IFvq6iE79OjN259tg57D8kQuuqfyL18SZACrFq0OAVA3dKCoR0c0eHjy0AHRyS+p9NHk4EgFCDlN5TxmsivDN9VQdtGXASnM6EfHGAd1OpvREg7BkCbpsnXzx8WCgcAERJpdFj3UzSmjVkKnyKdiwR3d3fYfD0P3hbAp5ajBNMeGdsoSgFDS6TNQ26//RYzbbh7eGHvIXcDCkBHoEtcMXwpR9B0Lbro00b26M3Jiz2dmeU3lIC9dUrTtTi2Za3eu3gUlr29juUp/Q5cXFxQWVnJCmu7urgkoLJyHZa9fZfzzMXFBe+GDAYkLORiXo1HYUGbNZqNrROuTf4AmVm3IFcJK2eCj0tRgGhRSE1JRlf94NB0Ld44Mg87w/Yy92HbQiGv/xoJC7qB0ne2u3h2BmuAkN9QAqNbEfv37sb4+cvxtXcyNs75E+dsyCeAXsew4SNRWWmBuPgknD1DA+A/qzR4Nmx4ErJ2jUbaVhkk7MGwef9CvDwwFkdS05B3eDem/fM9tNq6SW5jG6MAKUzKuYaiMhoU5YhNwVt1bzj9HqIOLEHW691xfv5SYAFXOUTTtfD18TL4bgFf/yBFeSa7rSQcDX9bGViHoBCa2c7lQrcI85+RvNQC3AzB2uXHUd9si38s+QFvPe+GVls3+PBInY/2UgAAHPLvi36p5wDWDHC2ZBFWnn4HfSvrce3YRcNESkrE7Q5lsLlJYLbXRGbhlFyExSwKRBZhfV6Q2HVdvnYs1sXm4tf1b+LyxSzJzic+g9S2GlGfQV7Bb4j6KQ0KCcUnq5ahHy/cp0dvlH71A966fEnSfJMPF0MnYhyY5TWRvXDyF2Ed1omEQ3IRFk+j48OHNPXGwU/azlkdzGQpwHsaWjlI+QxK2LMYWwclCg5AWWkpurg74qBfH9B0LXavMjx4cuvPcoMPWDwpCHpNFGLXNNcicOQLrYCbMdMpgJ9XRb+XBAUq+6x0KHNuiE4n5bXWgkKcT89eWLy9HPN6FKImM4lxtDdiqPjpGqW7O2bOnotJOxJQVEZj5idbDeKIfcLxScDoAQ0CviDWBtMpgJ+XGDdTXF2DQskFVdjdGUU5YvHAmxgzbDA2HtsMb6VuLibTmRhsbGxwyL8vbkW9JficbctpDqQkbwJBlSRYA6JRa5B9cAsyb5cIsps6NjTKgAWVeubikoB3QwYLHtQoKiyAY/4V9Cr8Q2JB9UP9EEO+ur/fi6irKMCZP9sGfd07t/FHQYGkHVJebg6Stv4ouhfGVyMKIf/2TTx6VAkLC0sE/30Y058G+nReXqKLMBm9/Ns3Ma5LL/y4vg82zpmJczZOHJaysnIu4uL9cPZMGwsKAA0NUSw2tO2Z14MiVFZG4eqdJYZ+6Vgwl6W8dCELy1Rp+G+lCrsb1fjl3/cQ820PAE1GKQB6LggiFACBswGGz2tR8MdduAt8Yxis7WgHhQPXaR/fayLbb+ieXdvh6+ePc7k5WDj0R5zb9LrAFsJ6QTZUt08UgzpVN04aB8VIABGgKOEGNWgbgHawlF+u+w/iUpIB50ew/iMfr/yzMzy76iy0ycaeFCblXMMtEQog/SIFdw8v0LXCbdKoNWhRVwg+M9lvqOZaBF5q0AoIT8YWYcNGiS/owITgSbgUd7NdQhX5DO6wF95F+s6tGB6wAmkZ2dj082xJCmhoaMAh/76YoZcD+OA72hODT89enPsVMYsxamjfJ/MRH/EdTGOLcNtGHfkciviCDly/fhWdp0VAfXiz+Mcb3LzB/5wbEfdHBATqhLe+XeDg2hU+PXpLUkB1VRV279yGXa2tuHrnvigbKraXI4WBg4fg/GXdlgTbbygbRjfjiPBEKCCY99k/ROcCiGU27Yjq0UHP7zsokpgwdhphoU7HgQWFhMLVSY76BkOFHd9nKDsdqT9feJNaA2zt5DibfQPff/89Jk6PfOJsKHmBJwSvEnwuqJRnb8b59OiFtMKb8Aw4YqB6HDevGS4uCQbqSG8lhQXRuXBxPxwH4AAAAvRJREFUcTEIC1z5KVxcEgxUknz8cmIFRgz1w8FTy5hrXVUpbD5+x0AdSa7eSgoxsX6wl2lx8NQyRh0pRQGRUdHIvXwJnePj0Fz/EOmTAmAv03KudrIm0fSmgvQp/4yYSUr5ESNH48tFMzF+/nKAp3o8tmUtxs9fLmgjmVZ4k0nDTndsy1qs3nZUlAsSU5KTD3nyfYYSbE/YLPpBTzFdANHe8ZX4fGSkG1/I2eB/k5mvlCdyheAACErCLCuCvNwclkteDVr1Tp2CQkKZtHm5OfDp0YujeyXp2HlJQcg2tLqqStTwS8ifqBjY7jPzcnMwM/esgSD2tFylsWUBk5Ty/MRDX/ThfOLwaaR5WuWRk58LJ1shc4wSXx0dxKQhatan0T4xpbwlPxL5PSmo1RqDjxg/K7CNpzRqDSYc01nIvd5zKTIndcbq/W37n+Z+I8dYeWxI+ooQWwMI2Gbi5PjS+HGBeFhRBUu5K+RyO8kB46chAp4pZwCE0hrzZjh1+kyDNOz8KMpR74q+7aM70E8xFgAunjkumJYNUgdiRSJWHjteRvpxJB3RfQayOL8Qe3YcBfinJG2mj0L00jmIXsr98BnpKMKiWso7YXr4QpMOUfDT8PM0N61UusioaNHywOJE3D28OJ1P0trJ7UTT8uMaa59QXcvvlWLjnSLY2LW9QBw5YI6XO3YU/onILs9DDBTlaPbXloTSmOwPTkmhX3ed8dfek3sQ//UO0aipKcnYe3IPpo+eYZavOTblP6n2CWFxeQXCPDrhxOfeeKAP4xzSA5ZgTNgtyKytmIbu2bWdEbLa2yg+9uzaDgeFg6B06SGwmeWiAG79V426OhoODsaNiDMz0jD0pYEm520O2LucQlOvOf2kZQ+Aj14gs5VIcPWOoXetx2mUOfnFxSdh9/GfMXPsLJz8/TfY2NgYxBs2fCQTx5zB5ddDKB6eQrtomm6bgupU3G+b8BNkX8oymDfNqcTj5kdIPCgkVNQy4ml8iI6PJ92u/wMwPGWK0U3uBQAAAABJRU5ErkJggg==",
           alt: "",
           draggable: !1
-        }), (0, YZ.jsx)("div", {
+        }), (0, jh.jsx)("div", {
           className: "SecretSantaMinimapGrid",
-          children: uZ.map(((ZZ, fZ) => (0, YZ.jsxs)("div", {
-            className: yZ()("SecretSantaDistrict", `District-${ZZ}`, {
-              Target: fZ === vZ
+          children: th.map(((hh, bh) => (0, jh.jsxs)("div", {
+            className: vh()("SecretSantaDistrict", `District-${hh}`, {
+              Target: bh === Hh
             }),
-            "data-district": fZ,
-            children: [(0, YZ.jsx)(yf.d, {
+            "data-district": bh,
+            children: [(0, jh.jsx)(vb.c, {
               as: "span",
               level: 2,
               className: "SecretSantaDistrictIcon",
-              children: (0, YZ.jsx)(RZ.d, {
-                name: uf(ZZ)
+              children: (0, jh.jsx)(Ph.b, {
+                name: tb(hh)
               })
-            }), (0, YZ.jsx)("span", {
+            }), (0, jh.jsx)("span", {
               className: "SecretSantaDistrictLabel",
-              children: CZ(`secretSantaHud:district_${ZZ}`)
-            }), "greatTree" === ZZ && (0, YZ.jsx)(lf, {
-              on: NZ
+              children: Wh(`secretSantaHud:district_${hh}`)
+            }), "greatTree" === hh && (0, jh.jsx)(Pb, {
+              on: Rh
             })]
-          }, ZZ)))
-        }), vZ >= 0 && (0, YZ.jsxs)("div", {
+          }, hh)))
+        }), Hh >= 0 && (0, jh.jsxs)("div", {
           className: "SecretSantaTargetCell",
-          style: wf(vZ),
-          children: [(0, YZ.jsx)("div", {
-            ref: sZ.bindTargetGlow,
+          style: Ub(Hh),
+          children: [(0, jh.jsx)("div", {
+            ref: Vh.bindTargetGlow,
             className: "SecretSantaTargetGlow"
-          }), (0, YZ.jsx)("div", {
+          }), (0, jh.jsx)("div", {
             className: "SecretSantaDistrictPulse"
-          }, rZ)]
-        }), gZ.map((ZZ => (0, YZ.jsx)("div", {
+          }, Zh)]
+        }), nh.map((hh => (0, jh.jsx)("div", {
           className: "SecretSantaSantaCell",
-          style: wf(ZZ),
-          "aria-label": CZ("secretSantaHud:santaArea"),
-          children: (0, YZ.jsx)(yf.d, {
+          style: Ub(hh),
+          "aria-label": Wh("secretSantaHud:santaArea"),
+          children: (0, jh.jsx)(vb.c, {
             as: "span",
             level: 2,
             className: "SecretSantaSantaBadge",
-            children: (0, YZ.jsx)(RZ.d, {
-              name: Cf
+            children: (0, jh.jsx)(Ph.b, {
+              name: Wb
             })
           })
-        }, ZZ))), qZ && (0, YZ.jsxs)("div", {
-          ref: sZ.bindCircleFade,
+        }, hh))), fh && (0, jh.jsxs)("div", {
+          ref: Vh.bindCircleFade,
           className: "SecretSantaCircleClip",
-          children: [(0, YZ.jsx)("div", {
+          children: [(0, jh.jsx)("div", {
             className: "SecretSantaCircle",
             style: {
-              left: `${qZ.left}%`,
-              top: `${qZ.top}%`,
-              width: `${qZ.size}%`,
-              height: `${qZ.size}%`
+              left: `${fh.left}%`,
+              top: `${fh.top}%`,
+              width: `${fh.size}%`,
+              height: `${fh.size}%`
             }
-          }, qZ.contract), (0, YZ.jsx)(yf.d, {
+          }, fh.contract), (0, jh.jsx)(vb.c, {
             as: "span",
             level: 2,
             className: "SecretSantaCircleBadge",
             style: {
-              left: `${qZ.badgeLeft}%`,
-              top: `${qZ.badgeTop}%`
+              left: `${fh.badgeLeft}%`,
+              top: `${fh.badgeTop}%`
             },
-            children: (0, YZ.jsx)(RZ.d, {
-              name: If
+            children: (0, jh.jsx)(Ph.b, {
+              name: ob
             })
-          }, `badge-${qZ.contract}`)]
-        }), (0, YZ.jsx)("div", {
+          }, `badge-${fh.contract}`)]
+        }), (0, jh.jsx)("div", {
           className: "SecretSantaMinimapArrowClip",
-          children: (0, YZ.jsx)("div", {
-            ref: sZ.bindArrow,
+          children: (0, jh.jsx)("div", {
+            ref: Vh.bindArrow,
             className: "SecretSantaMinimapArrow",
-            children: (0, YZ.jsxs)("svg", {
+            children: (0, jh.jsxs)("svg", {
               viewBox: "0 2 20 20",
-              children: [(0, YZ.jsx)("path", {
+              children: [(0, jh.jsx)("path", {
                 className: "SecretSantaMinimapArrowBody",
                 d: "M10 1.5 14.2 6.4H5.8Z"
-              }), (0, YZ.jsx)("circle", {
+              }), (0, jh.jsx)("circle", {
                 className: "SecretSantaMinimapArrowBody",
                 cx: "10",
                 cy: "12",
                 r: "5"
-              }), (0, YZ.jsx)("circle", {
+              }), (0, jh.jsx)("circle", {
                 className: "SecretSantaMinimapArrowDot",
                 cx: "10",
                 cy: "12",
@@ -2200,445 +2201,445 @@ export const modules = {
               })]
             })
           })
-        }), "lost" === KZ && (0, YZ.jsxs)("div", {
+        }), "lost" === Th && (0, jh.jsxs)("div", {
           className: "SecretSantaLost",
-          children: [(0, YZ.jsx)("span", {
+          children: [(0, jh.jsx)("span", {
             className: "SecretSantaLostIcon",
-            children: (0, YZ.jsx)(RZ.d, {
+            children: (0, jh.jsx)(Ph.b, {
               name: "snowflake"
             })
-          }), (0, YZ.jsx)("span", {
+          }), (0, jh.jsx)("span", {
             className: "SmallTextBold",
-            children: CZ("secretSantaHud:lost")
+            children: Wh("secretSantaHud:lost")
           })]
         })]
       })
     }));
 
-    function wf(ZZ) {
-      const [fZ, QZ] = oZ(ZZ);
+    function Ub(hh) {
+      const [bh, Bh] = mh(hh);
       return {
-        left: `${fZ}%`,
-        top: `${QZ}%`
+        left: `${bh}%`,
+        top: `${Bh}%`
       }
     }
 
-    function jf(ZZ) {
-      return Math.min(91, Math.max(9, ZZ))
+    function Ab(hh) {
+      return Math.min(91, Math.max(9, hh))
     }
 
-    function Bf(ZZ) {
+    function Mb(hh) {
       let {
-        bells: fZ
-      } = ZZ;
-      return (0, YZ.jsx)("div", {
-        className: yZ()("SecretSantaFrost", `Bells-${fZ}`),
+        bells: bh
+      } = hh;
+      return (0, jh.jsx)("div", {
+        className: vh()("SecretSantaFrost", `Bells-${bh}`),
         "aria-hidden": "true",
-        children: (0, YZ.jsx)("div", {
+        children: (0, jh.jsx)("div", {
           className: "SecretSantaFrostPulse"
         })
       })
     }
 
-    function ZQ(ZZ) {
+    function Eb(hh) {
       let {
-        bells: fZ
-      } = ZZ;
+        bells: bh
+      } = hh;
       const {
-        t: QZ
-      } = (0, IZ.J)();
-      return (0, YZ.jsxs)("span", {
-        className: yZ()("SecretSantaHuntedBanner", "SecretSantaClose", `Bells-${fZ}`),
-        children: [(0, YZ.jsx)("span", {
+        t: Bh
+      } = (0, oh.D)();
+      return (0, jh.jsxs)("span", {
+        className: vh()("SecretSantaHuntedBanner", "SecretSantaClose", `Bells-${bh}`),
+        children: [(0, jh.jsx)("span", {
           className: "SecretSantaBell",
-          children: (0, YZ.jsx)(RZ.d, {
+          children: (0, jh.jsx)(Ph.b, {
             name: "bell"
           })
-        }), " ", QZ(2 === fZ ? "secretSantaHud:santaClose" : "secretSantaHud:santaNear")]
+        }), " ", Bh(2 === bh ? "secretSantaHud:santaClose" : "secretSantaHud:santaNear")]
       })
     }
-    const fQ = [],
-      QQ = [qf, Ff, Pf, Df];
+    const ub = [],
+      hB = [fb, jb, gb, zb];
 
-    function aQ(ZZ) {
-      var fZ, QZ;
+    function bB(hh) {
+      var bh, Bh;
       let {
-        controller: aZ
-      } = ZZ;
-      const sZ = (0, KZ.k)(tZ, aZ.getView());
-      return (0, YZ.jsxs)(YZ.Fragment, {
-        children: [sZ.shown && (0, YZ.jsx)(Bf, {
-          bells: sZ.bells
-        }), (0, YZ.jsx)("div", {
-          ref: aZ.bindFlash,
+        controller: xh
+      } = hh;
+      const Vh = (0, Th.i)(Nh, xh.getView());
+      return (0, jh.jsxs)(jh.Fragment, {
+        children: [Vh.shown && (0, jh.jsx)(Mb, {
+          bells: Vh.bells
+        }), (0, jh.jsx)("div", {
+          ref: xh.bindFlash,
           className: "SecretSantaFlash",
           "aria-hidden": "true"
-        }), (0, YZ.jsx)(Nf, {
-          controller: aZ,
-          naughtyEndsAt: sZ.naughtyEndsAt
-        }), sZ.shown && (0, YZ.jsxs)(YZ.Fragment, {
-          children: [(0, YZ.jsx)(NQ, {
-            controller: aZ,
-            status: sZ.status,
-            endsAt: sZ.endsAt,
-            bells: sZ.bells,
-            treeLitAt: sZ.treeLitAt,
-            rush: sZ.rush,
-            rushBannerAt: sZ.rushBannerAt
-          }), (0, YZ.jsx)(sQ, {
-            controller: aZ,
-            market: sZ.market,
-            hint: sZ.hint,
-            pulse: sZ.pulse,
-            treeLightsOn: 0 !== sZ.treeLitAt,
-            rush: sZ.rush,
-            santaDistricts: null !== (fZ = null === (QZ = sZ.status) || void 0 === QZ ? void 0 : QZ.santaStatusSantaDistricts) && void 0 !== fZ ? fZ : fQ
-          }), (0, YZ.jsx)(sf.e, {
-            children: (0, YZ.jsx)(df, {
-              controller: aZ,
-              market: sZ.market,
-              hint: sZ.hint,
-              nextHintAt: sZ.nextHintAt,
-              pulse: sZ.pulse,
-              rush: sZ.rush
+        }), (0, jh.jsx)(Rb, {
+          controller: xh,
+          naughtyEndsAt: Vh.naughtyEndsAt
+        }), Vh.shown && (0, jh.jsxs)(jh.Fragment, {
+          children: [(0, jh.jsx)(vB, {
+            controller: xh,
+            status: Vh.status,
+            endsAt: Vh.endsAt,
+            bells: Vh.bells,
+            treeLitAt: Vh.treeLitAt,
+            rush: Vh.rush,
+            rushBannerAt: Vh.rushBannerAt
+          }), (0, jh.jsx)(BB, {
+            controller: xh,
+            market: Vh.market,
+            hint: Vh.hint,
+            pulse: Vh.pulse,
+            treeLightsOn: 0 !== Vh.treeLitAt,
+            rush: Vh.rush,
+            santaDistricts: null !== (bh = null === (Bh = Vh.status) || void 0 === Bh ? void 0 : Bh.santaStatusSantaDistricts) && void 0 !== bh ? bh : ub
+          }), (0, jh.jsx)(Vb.g, {
+            children: (0, jh.jsx)(Jb, {
+              controller: xh,
+              market: Vh.market,
+              hint: Vh.hint,
+              nextHintAt: Vh.nextHintAt,
+              pulse: Vh.pulse,
+              rush: Vh.rush
             })
           })]
         })]
       })
     }
 
-    function sQ(ZZ) {
+    function BB(hh) {
       let {
-        controller: fZ,
-        market: QZ,
-        hint: aZ,
-        pulse: GZ,
-        treeLightsOn: pZ,
-        rush: rZ,
-        santaDistricts: NZ
-      } = ZZ;
+        controller: bh,
+        market: Bh,
+        hint: xh,
+        pulse: kh,
+        treeLightsOn: Oh,
+        rush: Zh,
+        santaDistricts: Rh
+      } = hh;
       const {
-        t: gZ
-      } = (0, IZ.J)(), [CZ, KZ] = (0, sZ.useState)(null);
-      (0, lZ.r)(CZ, GQ);
-      const vZ = rZ ? NZ : fQ;
-      return (0, YZ.jsx)("div", {
-        ref: KZ,
-        className: yZ()("SecretSantaMapPanel", {
-          WithLegendRoom: rZ
+        t: nh
+      } = (0, oh.D)(), [Wh, Th] = (0, Vh.useState)(null);
+      (0, Uh.y)(Wh, xB);
+      const Hh = Zh ? Rh : ub;
+      return (0, jh.jsx)("div", {
+        ref: Th,
+        className: vh()("SecretSantaMapPanel", {
+          WithLegendRoom: Zh
         }),
-        children: (0, YZ.jsxs)("div", {
+        children: (0, jh.jsxs)("div", {
           className: "SecretSantaMapStack",
-          children: [(0, YZ.jsx)(xf, {
-            controller: fZ,
-            market: QZ,
-            hint: aZ,
-            pulse: GZ,
-            treeLightsOn: pZ,
-            santaDistricts: vZ
-          }), rZ && (0, YZ.jsxs)(yf.d, {
+          children: [(0, jh.jsx)(rb, {
+            controller: bh,
+            market: Bh,
+            hint: xh,
+            pulse: kh,
+            treeLightsOn: Oh,
+            santaDistricts: Hh
+          }), Zh && (0, jh.jsxs)(vb.c, {
             level: 3,
             surface: "hud",
-            className: yZ()("SecretSantaMapLegend", {
-              Empty: 0 === vZ.length
+            className: vh()("SecretSantaMapLegend", {
+              Empty: 0 === Hh.length
             }),
-            children: [(0, YZ.jsx)("span", {
+            children: [(0, jh.jsx)("span", {
               className: "SecretSantaMapLegendSwatch",
               "aria-hidden": "true",
-              children: (0, YZ.jsx)(RZ.d, {
-                name: Cf
+              children: (0, jh.jsx)(Ph.b, {
+                name: Wb
               })
-            }), (0, YZ.jsx)("span", {
-              children: gZ("secretSantaHud:santaArea")
+            }), (0, jh.jsx)("span", {
+              children: nh("secretSantaHud:santaArea")
             })]
           })]
         })
       })
     }
 
-    function GQ(ZZ) {
-      const fZ = () => {
-        const fZ = ZZ.getBoundingClientRect();
-        let QZ = 0;
-        for (const ZZ of rQ()) ZZ.left < fZ.right && ZZ.right > fZ.left && (QZ = Math.max(QZ, ZZ.bottom));
-        const aZ = (0, lZ.j)(fZ.left, fZ.right, QZ);
-        pQ(ZZ, "--ss-map-top", QZ + 6), pQ(ZZ, "--ss-map-bottom", null === aZ ? null : (0, lZ.h)(ZZ) - aZ + 6)
+    function xB(hh) {
+      const bh = () => {
+        const bh = hh.getBoundingClientRect();
+        let Bh = 0;
+        for (const hh of OB()) hh.left < bh.right && hh.right > bh.left && (Bh = Math.max(Bh, hh.bottom));
+        const xh = (0, Uh.o)(bh.left, bh.right, Bh);
+        VB(hh, "--ss-map-top", Bh + 6), VB(hh, "--ss-map-bottom", null === xh ? null : (0, Uh.i)(hh) - xh + 6)
       };
-      fZ();
-      const QZ = yQ(fZ);
+      bh();
+      const Bh = kB(bh);
       return {
-        layout: fZ,
+        layout: bh,
         clear: () => {
-          QZ(), ZZ.style.removeProperty("--ss-map-top"), ZZ.style.removeProperty("--ss-map-bottom")
+          Bh(), hh.style.removeProperty("--ss-map-top"), hh.style.removeProperty("--ss-map-bottom")
         }
       }
     }
 
-    function pQ(ZZ, fZ, QZ) {
-      const aZ = null === QZ ? "" : `${Math.ceil(QZ)}px`;
-      ZZ.style.getPropertyValue(fZ) !== aZ && ZZ.style.setProperty(fZ, aZ)
+    function VB(hh, bh, Bh) {
+      const xh = null === Bh ? "" : `${Math.ceil(Bh)}px`;
+      hh.style.getPropertyValue(bh) !== xh && hh.style.setProperty(bh, xh)
     }
 
-    function yQ(ZZ) {
-      const fZ = document.querySelector(`.${Gf.D}`),
-        QZ = new ResizeObserver(ZZ);
-      for (const GZ of [document.querySelector(Gf.z), fZ]) GZ && QZ.observe(GZ);
-      const aZ = new MutationObserver(ZZ),
-        sZ = null === fZ || void 0 === fZ ? void 0 : fZ.querySelector(".TopRightElementsRight");
-      return sZ && aZ.observe(sZ, {
+    function kB(hh) {
+      const bh = document.querySelector(`.${kb.D}`),
+        Bh = new ResizeObserver(hh);
+      for (const kh of [document.querySelector(kb.C), bh]) kh && Bh.observe(kh);
+      const xh = new MutationObserver(hh),
+        Vh = null === bh || void 0 === bh ? void 0 : bh.querySelector(".TopRightElementsRight");
+      return Vh && xh.observe(Vh, {
         childList: !0,
         subtree: !0,
         characterData: !0
       }), () => {
-        QZ.disconnect(), aZ.disconnect()
+        Bh.disconnect(), xh.disconnect()
       }
     }
 
-    function rQ() {
-      const ZZ = `.${Gf.D}`,
-        fZ = document.querySelectorAll(`${Gf.z}, ${ZZ} .TopRightIcon, ${ZZ} .CondensedSocialBarInner`);
-      return Array.from(fZ, (ZZ => ZZ.getBoundingClientRect())).filter((ZZ => ZZ.width > 0 && ZZ.height > 0))
+    function OB() {
+      const hh = `.${kb.D}`,
+        bh = document.querySelectorAll(`${kb.C}, ${hh} .TopRightIcon, ${hh} .CondensedSocialBarInner`);
+      return Array.from(bh, (hh => hh.getBoundingClientRect())).filter((hh => hh.width > 0 && hh.height > 0))
     }
-    const NQ = (0, sZ.memo)((function(ZZ) {
+    const vB = (0, Vh.memo)((function(hh) {
       let {
-        controller: fZ,
-        status: QZ,
-        endsAt: aZ,
-        bells: GZ,
-        treeLitAt: pZ,
-        rush: yZ,
-        rushBannerAt: rZ
-      } = ZZ;
+        controller: bh,
+        status: Bh,
+        endsAt: xh,
+        bells: kh,
+        treeLitAt: Oh,
+        rush: vh,
+        rushBannerAt: Zh
+      } = hh;
       const {
-        t: NZ
-      } = (0, IZ.J)(), [gZ, CZ] = (0, sZ.useState)(null);
-      return function(ZZ) {
-        (0, sZ.useLayoutEffect)((() => {
-          if (!ZZ) return;
-          const fZ = document.documentElement;
-          let QZ = 0,
-            aZ = window.innerWidth;
-          const sZ = () => {
-              ZZ.style.removeProperty("top");
-              const aZ = rQ(),
-                sZ = Array.from(ZZ.children).filter((ZZ => ZZ instanceof HTMLElement && !QQ.some((fZ => ZZ.classList.contains(fZ))))),
-                GZ = ZZ.getBoundingClientRect(),
-                pZ = ZZ => {
-                  const fZ = GZ.left + ZZ.offsetLeft,
-                    QZ = GZ.top + ZZ.offsetTop;
+        t: Rh
+      } = (0, oh.D)(), [nh, Wh] = (0, Vh.useState)(null);
+      return function(hh) {
+        (0, Vh.useLayoutEffect)((() => {
+          if (!hh) return;
+          const bh = document.documentElement;
+          let Bh = 0,
+            xh = window.innerWidth;
+          const Vh = () => {
+              hh.style.removeProperty("top");
+              const xh = OB(),
+                Vh = Array.from(hh.children).filter((hh => hh instanceof HTMLElement && !hB.some((bh => hh.classList.contains(bh))))),
+                kh = hh.getBoundingClientRect(),
+                Oh = hh => {
+                  const bh = kh.left + hh.offsetLeft,
+                    Bh = kh.top + hh.offsetTop;
                   return {
-                    left: fZ,
-                    right: fZ + ZZ.offsetWidth,
-                    top: QZ,
-                    bottom: QZ + ZZ.offsetHeight
+                    left: bh,
+                    right: bh + hh.offsetWidth,
+                    top: Bh,
+                    bottom: Bh + hh.offsetHeight
                   }
                 },
-                yZ = sZ.map(pZ);
-              let rZ = 0;
-              for (let ZZ = 0; ZZ < aZ.length; ZZ++) {
-                let ZZ = rZ;
-                for (const fZ of yZ)
-                  for (const QZ of aZ) {
-                    fZ.left < QZ.right + Gf.u && fZ.right > QZ.left - Gf.u && fZ.top + rZ < QZ.bottom + 4 && fZ.bottom + rZ > QZ.top && (ZZ = Math.max(ZZ, Math.ceil(QZ.bottom + 4 - fZ.top)))
+                vh = Vh.map(Oh);
+              let Zh = 0;
+              for (let hh = 0; hh < xh.length; hh++) {
+                let hh = Zh;
+                for (const bh of vh)
+                  for (const Bh of xh) {
+                    bh.left < Bh.right + kb.w && bh.right > Bh.left - kb.w && bh.top + Zh < Bh.bottom + 4 && bh.bottom + Zh > Bh.top && (hh = Math.max(hh, Math.ceil(Bh.bottom + 4 - bh.top)))
                   }
-                if (ZZ === rZ) break;
-                rZ = ZZ
+                if (hh === Zh) break;
+                Zh = hh
               }
-              rZ > 0 && (ZZ.style.top = `${ZZ.getBoundingClientRect().top+rZ}px`);
-              const NZ = ZZ.querySelector(`:scope > .${Df}`),
-                gZ = Math.max(0, ...[...yZ, ...NZ ? [pZ(NZ)] : []].map((ZZ => ZZ.bottom - GZ.top)));
-              (0, pf.r)(window.innerWidth, window.innerHeight) && !document.querySelector(".Chat.Chatting") && (QZ = Math.max(QZ, Math.ceil(ZZ.getBoundingClientRect().top + gZ)), fZ.style.setProperty("--ss-top-bar-bottom", `${QZ}px`))
+              Zh > 0 && (hh.style.top = `${hh.getBoundingClientRect().top+Zh}px`);
+              const Rh = hh.querySelector(`:scope > .${zb}`),
+                nh = Math.max(0, ...[...vh, ...Rh ? [Oh(Rh)] : []].map((hh => hh.bottom - kh.top)));
+              (0, Ob.s)(window.innerWidth, window.innerHeight) && !document.querySelector(".Chat.Chatting") && (Bh = Math.max(Bh, Math.ceil(hh.getBoundingClientRect().top + nh)), bh.style.setProperty("--ss-top-bar-bottom", `${Bh}px`))
             },
-            GZ = () => {
-              window.innerWidth !== aZ && (aZ = window.innerWidth, QZ = 0), sZ()
+            kh = () => {
+              window.innerWidth !== xh && (xh = window.innerWidth, Bh = 0), Vh()
             };
-          sZ();
-          const pZ = new ResizeObserver(sZ);
-          pZ.observe(ZZ);
-          const yZ = yQ(sZ),
-            rZ = new MutationObserver((ZZ => {
-              ZZ.some((ZZ => {
-                const fZ = ZZ.target instanceof Element ? ZZ.target : ZZ.target.parentElement;
-                return !(null !== fZ && void 0 !== fZ && fZ.closest(".SecretSantaClock"))
-              })) && sZ()
+          Vh();
+          const Oh = new ResizeObserver(Vh);
+          Oh.observe(hh);
+          const vh = kB(Vh),
+            Zh = new MutationObserver((hh => {
+              hh.some((hh => {
+                const bh = hh.target instanceof Element ? hh.target : hh.target.parentElement;
+                return !(null !== bh && void 0 !== bh && bh.closest(".SecretSantaClock"))
+              })) && Vh()
             }));
-          rZ.observe(ZZ, {
+          Zh.observe(hh, {
             childList: !0,
             subtree: !0,
             characterData: !0
           });
-          const NZ = new MutationObserver((ZZ => {
-              ZZ.some((ZZ => ZZ.target instanceof Element && ZZ.target.classList.contains("Chat"))) && sZ()
+          const Rh = new MutationObserver((hh => {
+              hh.some((hh => hh.target instanceof Element && hh.target.classList.contains("Chat"))) && Vh()
             })),
-            gZ = document.querySelector(".TopLeftElements");
-          return gZ && NZ.observe(gZ, {
+            nh = document.querySelector(".TopLeftElements");
+          return nh && Rh.observe(nh, {
             attributes: !0,
             attributeFilter: ["class"],
             subtree: !0
-          }), window.addEventListener("resize", GZ), () => {
-            pZ.disconnect(), yZ(), rZ.disconnect(), NZ.disconnect(), window.removeEventListener("resize", GZ), fZ.style.removeProperty("--ss-top-bar-bottom")
+          }), window.addEventListener("resize", kh), () => {
+            Oh.disconnect(), vh(), Zh.disconnect(), Rh.disconnect(), window.removeEventListener("resize", kh), bh.style.removeProperty("--ss-top-bar-bottom")
           }
-        }), [ZZ])
-      }(gZ), (0, YZ.jsxs)("div", {
-        ref: CZ,
+        }), [hh])
+      }(nh), (0, jh.jsxs)("div", {
+        ref: Wh,
         className: "SecretSantaTop",
-        children: [(0, YZ.jsxs)(yf.d, {
+        children: [(0, jh.jsxs)(vb.c, {
           level: 3,
           surface: "hud",
           className: "SecretSantaTopBar",
-          children: [(0, YZ.jsx)(gQ, {
-            endsAt: aZ,
-            rush: yZ
-          }), QZ && (0, YZ.jsxs)("span", {
+          children: [(0, jh.jsx)(ZB, {
+            endsAt: xh,
+            rush: vh
+          }), Bh && (0, jh.jsxs)("span", {
             className: "SecretSantaScore",
-            children: [(0, YZ.jsxs)("span", {
+            children: [(0, jh.jsxs)("span", {
               className: "SecretSantaPoints",
-              children: [(0, YZ.jsx)(RZ.d, {
+              children: [(0, jh.jsx)(Ph.b, {
                 name: "star"
-              }), " ", QZ.santaStatusPoints]
-            }, QZ.santaStatusPoints), (0, YZ.jsx)("span", {
+              }), " ", Bh.santaStatusPoints]
+            }, Bh.santaStatusPoints), (0, jh.jsx)("span", {
               className: "SecretSantaRank",
-              children: NZ("secretSantaHud:rank", {
-                rank: QZ.santaStatusRank,
-                players: QZ.santaStatusPlayers
+              children: Rh("secretSantaHud:rank", {
+                rank: Bh.santaStatusRank,
+                players: Bh.santaStatusPlayers
               })
             })]
           })]
-        }), QZ && (0, YZ.jsx)(IQ, {
-          status: QZ,
-          bells: GZ,
-          treeLitAt: pZ
-        }), (0, YZ.jsx)(Yf, {
-          controller: fZ
-        }), (0, YZ.jsx)(hf, {
-          controller: fZ
-        }), (0, YZ.jsx)(Rf, {
-          shownAt: rZ
-        }), (0, YZ.jsx)(Uf, {
-          controller: fZ
+        }), Bh && (0, jh.jsx)(RB, {
+          status: Bh,
+          bells: kh,
+          treeLitAt: Oh
+        }), (0, jh.jsx)(cb, {
+          controller: bh
+        }), (0, jh.jsx)(Kb, {
+          controller: bh
+        }), (0, jh.jsx)(Gb, {
+          shownAt: Zh
+        }), (0, jh.jsx)(Fb, {
+          controller: bh
         })]
       })
     }));
 
-    function gQ(ZZ) {
+    function ZB(hh) {
       let {
-        endsAt: fZ,
-        rush: QZ
-      } = ZZ;
-      const aZ = (0, rf.h)(fZ);
-      return 0 === fZ ? (0, YZ.jsx)("span", {
+        endsAt: bh,
+        rush: Bh
+      } = hh;
+      const xh = (0, Zb.i)(bh);
+      return 0 === bh ? (0, jh.jsx)("span", {
         className: "SecretSantaClock"
-      }) : (0, YZ.jsxs)("span", {
-        className: yZ()("SecretSantaClock", {
-          Rush: QZ,
-          Urgent: aZ <= 30
+      }) : (0, jh.jsxs)("span", {
+        className: vh()("SecretSantaClock", {
+          Rush: Bh,
+          Urgent: xh <= 30
         }),
-        children: [(0, YZ.jsx)(RZ.d, {
+        children: [(0, jh.jsx)(Ph.b, {
           name: "stopwatch",
           className: "SecretSantaClockIcon",
           "aria-hidden": "true"
-        }), (0, YZ.jsx)("span", {
+        }), (0, jh.jsx)("span", {
           className: "SecretSantaClockBeat",
-          children: (0, rf.d)(aZ)
-        }, QZ ? aZ : void 0)]
+          children: (0, Zb.d)(xh)
+        }, Bh ? xh : void 0)]
       })
     }
-    const IQ = (0, sZ.memo)((function(ZZ) {
+    const RB = (0, Vh.memo)((function(hh) {
       let {
-        status: fZ,
-        bells: QZ,
-        treeLitAt: aZ
-      } = ZZ;
+        status: bh,
+        bells: Bh,
+        treeLitAt: xh
+      } = hh;
       const {
-        t: sZ
-      } = (0, IZ.J)(), GZ = Math.min(2, Math.max(0, fZ.santaStatusHunters)), pZ = fZ.santaStatusScarf, yZ = (0, YZ.jsx)(ef, {
-        scarf: pZ,
-        hat: fZ.santaStatusHat
+        t: Vh
+      } = (0, oh.D)(), kh = Math.min(2, Math.max(0, bh.santaStatusHunters)), Oh = bh.santaStatusScarf, vh = (0, jh.jsx)(pb, {
+        scarf: Oh,
+        hat: bh.santaStatusHat
       });
-      let rZ = (0, YZ.jsx)("span", {
-        children: Mf(sZ("secretSantaHud:youWearLook", {
-          look: Jf
-        }), yZ)
+      let Zh = (0, jh.jsx)("span", {
+        children: db(Vh("secretSantaHud:youWearLook", {
+          look: lb
+        }), vh)
       });
-      if (fZ.santaStatusKnown) {
-        const ZZ = fZ.santaStatusHatKnown ? Mf(sZ("secretSantaHud:spottedLook", {
-          look: Jf
-        }), yZ) : Mf(sZ("secretSantaHud:spottedScarf", {
-          scarf: Jf
-        }), (0, YZ.jsx)(Af, {
-          scarf: pZ
+      if (bh.santaStatusKnown) {
+        const hh = bh.santaStatusHatKnown ? db(Vh("secretSantaHud:spottedLook", {
+          look: lb
+        }), vh) : db(Vh("secretSantaHud:spottedScarf", {
+          scarf: lb
+        }), (0, jh.jsx)(ib, {
+          scarf: Oh
         }));
-        rZ = (0, YZ.jsxs)("span", {
+        Zh = (0, jh.jsxs)("span", {
           className: "SecretSantaSpotted",
-          children: [(0, YZ.jsx)(RZ.d, {
+          children: [(0, jh.jsx)(Ph.b, {
             name: "eye"
-          }), " ", ZZ]
+          }), " ", hh]
         })
       }
-      let NZ = null;
-      return 0 !== aZ ? NZ = (0, YZ.jsx)(mf, {
-        litAt: aZ,
-        hunters: GZ
-      }) : 0 !== QZ ? NZ = (0, YZ.jsx)(ZQ, {
-        bells: QZ
-      }) : GZ > 0 && (NZ = (0, YZ.jsxs)("span", {
+      let Rh = null;
+      return 0 !== xh ? Rh = (0, jh.jsx)(yb, {
+        litAt: xh,
+        hunters: kh
+      }) : 0 !== Bh ? Rh = (0, jh.jsx)(Eb, {
+        bells: Bh
+      }) : kh > 0 && (Rh = (0, jh.jsxs)("span", {
         className: "SecretSantaHuntedBanner",
-        children: [(0, YZ.jsx)(RZ.d, {
+        children: [(0, jh.jsx)(Ph.b, {
           name: "eyes",
           "aria-hidden": "true"
-        }), " ", sZ(1 === GZ ? "secretSantaHud:hunters1" : "secretSantaHud:hunters2")]
-      })), (0, YZ.jsxs)(yf.d, {
+        }), " ", Vh(1 === kh ? "secretSantaHud:hunters1" : "secretSantaHud:hunters2")]
+      })), (0, jh.jsxs)(vb.c, {
         level: 3,
         surface: "hud",
         className: "SecretSantaYouTab",
-        children: [NZ, rZ]
-      }, GZ)
+        children: [Rh, Zh]
+      }, kh)
     }));
-    var CQ = QZ(3988);
-    const KQ = [226, 36, 52],
-      vQ = [246, 250, 255],
-      uQ = [168, 214, 255],
-      qQ = [24, 24, 28],
-      zQ = [44, 44, 50],
-      hQ = [112, 112, 122],
-      oQ = [255, 112, 36];
+    var nB = Bh(4609);
+    const oB = [226, 36, 52],
+      WB = [246, 250, 255],
+      TB = [168, 214, 255],
+      HB = [24, 24, 28],
+      tB = [44, 44, 50],
+      fB = [112, 112, 122],
+      XB = [255, 112, 36];
 
-    function nQ(ZZ, fZ) {
-      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+    function KB(hh, bh) {
+      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
       return [{
         timeFraction: 0,
-        minColor: [ZZ[0], ZZ[1], ZZ[2], QZ],
-        maxColor: [fZ[0], fZ[1], fZ[2], QZ]
+        minColor: [hh[0], hh[1], hh[2], Bh],
+        maxColor: [bh[0], bh[1], bh[2], Bh]
       }, {
         timeFraction: 1,
-        minColor: [ZZ[0], ZZ[1], ZZ[2], 0],
-        maxColor: [fZ[0], fZ[1], fZ[2], 0]
+        minColor: [hh[0], hh[1], hh[2], 0],
+        maxColor: [bh[0], bh[1], bh[2], 0]
       }]
     }
 
-    function JQ(ZZ, fZ, QZ) {
-      let [aZ, sZ, GZ] = ZZ;
+    function mB(hh, bh, Bh) {
+      let [xh, Vh, kh] = hh;
       return {
-        pos1: [aZ - fZ, sZ, GZ - fZ],
-        pos2: [aZ + fZ, sZ + QZ, GZ + fZ]
+        pos1: [xh - bh, Vh, kh - bh],
+        pos2: [xh + bh, Vh + Bh, kh + bh]
       }
     }
 
-    function cQ(ZZ) {
-      let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const QZ = .45 * fZ;
+    function wB(hh) {
+      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const Bh = .45 * bh;
       return [{
         texture: "square_particle",
-        ...JQ(ZZ, QZ, 1.4 * fZ),
+        ...mB(hh, Bh, 1.4 * bh),
         dir1: [-.7, .5, -.7],
         dir2: [.7, 1.4, .7],
         minEmitPower: .5,
         maxEmitPower: 1,
         minLifeTime: .8,
         maxLifeTime: 1.4,
-        minSize: .18 * fZ,
-        maxSize: .34 * fZ,
-        manualEmitCount: Math.round(26 * fZ),
+        minSize: .18 * bh,
+        maxSize: .34 * bh,
+        manualEmitCount: Math.round(26 * bh),
         gravity: [0, .6, 0],
         velocityGradients: [{
           timeFraction: 0,
@@ -2649,12 +2650,12 @@ export const modules = {
           factor: .2,
           factor2: .3
         }],
-        colorGradients: nQ(zQ, hQ, .95),
+        colorGradients: KB(tB, fB, .95),
         hideDist: 48,
-        blendMode: CQ.d.Standard
+        blendMode: nB.b.Standard
       }, {
         texture: "square_particle",
-        ...JQ(ZZ, .6 * QZ, 1.2 * fZ),
+        ...mB(hh, .6 * Bh, 1.2 * bh),
         dir1: [-1.4, 1.2, -1.4],
         dir2: [1.4, 2.6, 1.4],
         minEmitPower: 1.2,
@@ -2663,7 +2664,7 @@ export const modules = {
         maxLifeTime: 1,
         minSize: .1,
         maxSize: .18,
-        manualEmitCount: Math.round(14 * fZ),
+        manualEmitCount: Math.round(14 * bh),
         gravity: [0, -14, 0],
         velocityGradients: [{
           timeFraction: 0,
@@ -2672,18 +2673,18 @@ export const modules = {
         }],
         colorGradients: [{
           timeFraction: 0,
-          minColor: [qQ[0], qQ[1], qQ[2], 1],
+          minColor: [HB[0], HB[1], HB[2], 1],
           maxColor: [58, 52, 48, 1]
         }, {
           timeFraction: 1,
-          minColor: [qQ[0], qQ[1], qQ[2], 1],
+          minColor: [HB[0], HB[1], HB[2], 1],
           maxColor: [58, 52, 48, 1]
         }],
         hideDist: 48,
-        blendMode: CQ.d.Standard
+        blendMode: nB.b.Standard
       }, {
         texture: "glint",
-        ...JQ(ZZ, .7 * QZ, 1.2 * fZ),
+        ...mB(hh, .7 * Bh, 1.2 * bh),
         dir1: [-.8, .8, -.8],
         dir2: [.8, 2, .8],
         minEmitPower: .6,
@@ -2692,23 +2693,23 @@ export const modules = {
         maxLifeTime: .8,
         minSize: .06,
         maxSize: .14,
-        manualEmitCount: Math.round(6 * fZ),
+        manualEmitCount: Math.round(6 * bh),
         gravity: [0, 1, 0],
         velocityGradients: [{
           timeFraction: 0,
           factor: 1,
           factor2: 1
         }],
-        colorGradients: nQ(oQ, KQ),
+        colorGradients: KB(XB, oB),
         hideDist: 48,
-        blendMode: CQ.d.Add
+        blendMode: nB.b.Add
       }]
     }
 
-    function bQ(ZZ, fZ) {
+    function lB(hh, bh) {
       return {
         texture: "glint",
-        ...JQ(ZZ, .9, 1.9),
+        ...mB(hh, .9, 1.9),
         dir1: [-.5, .6, -.5],
         dir2: [.5, 1.6, .5],
         minEmitPower: .6,
@@ -2717,41 +2718,41 @@ export const modules = {
         maxLifeTime: 1.5,
         minSize: .05,
         maxSize: .13,
-        manualEmitCount: fZ,
+        manualEmitCount: bh,
         gravity: [0, .4, 0],
         velocityGradients: [{
           timeFraction: 0,
           factor: 1,
           factor2: 1
         }],
-        colorGradients: nQ(vQ, uQ),
+        colorGradients: KB(WB, TB),
         hideDist: 16,
-        blendMode: CQ.d.Add
+        blendMode: nB.b.Add
       }
     }
-    var AQ = QZ(116);
-    const WQ = "harp_pling",
-      SQ = "cloth1",
-      LQ = [
+    var CB = Bh(87);
+    const iB = "harp_pling",
+      YB = "cloth1",
+      QB = [
         [0, .55, 1],
         [110, .55, 1.5]
       ],
-      eQ = [
+      LB = [
         [0, .5, 1],
         [85, .5, 1.26],
         [170, .5, 1.5],
         [255, .45, 2]
       ],
-      MQ = [
+      pB = [
         [0, .5, 1.5],
         [85, .45, 2]
       ],
-      XQ = [
+      dB = [
         [0, .4, .75],
         [170, .4, .63]
       ],
-      dQ = "keysJingle",
-      EQ = [
+      IB = "keysJingle",
+      JB = [
         [],
         [
           [.45, 1]
@@ -2761,8 +2762,8 @@ export const modules = {
           [.4, 1.6]
         ]
       ],
-      tQ = [.6, 1.35],
-      iQ = [
+      SB = [.6, 1.35],
+      aB = [
         [0, .5, 1],
         [70, .5, 1.26],
         [140, .5, 1.5],
@@ -2770,15 +2771,15 @@ export const modules = {
         [280, .45, 2.52]
       ];
 
-    function HQ(ZZ, fZ) {
-      return 1 === fZ ? ZZ : {
-        ...ZZ,
-        manualEmitCount: Math.max(1, Math.round(ZZ.manualEmitCount * fZ))
+    function NB(hh, bh) {
+      return 1 === bh ? hh : {
+        ...hh,
+        manualEmitCount: Math.max(1, Math.round(hh.manualEmitCount * bh))
       }
     }
-    class PQ {
-      constructor(ZZ, fZ) {
-        this.api = ZZ, this.localPlayerId = fZ, this.layers = [{
+    class gB {
+      constructor(hh, bh) {
+        this.api = hh, this.localPlayerId = bh, this.layers = [{
           sound: null,
           volume: 0,
           target: 0,
@@ -2788,158 +2789,158 @@ export const modules = {
           volume: 0,
           target: 0,
           rate: 1
-        }], this.timers = new Set, this.camera = [0, 0, 0], this.look = [0, 0, 1], this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.bells = 0, this.rush = !1, this.lastFrameAt = 0, this.particleShare = (0, AQ.isMobile)() ? .6 : 1, ZZ.preloadSounds([WQ, dQ, SQ])
+        }], this.timers = new Set, this.camera = [0, 0, 0], this.look = [0, 0, 1], this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.bells = 0, this.rush = !1, this.lastFrameAt = 0, this.particleShare = (0, CB.isMobile)() ? .6 : 1, hh.preloadSounds([iB, IB, YB])
       }
       reset() {
         this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.rush = !1, this.setBells(0)
       }
-      receiveHint(ZZ) {
-        const fZ = this.hint;
-        this.hint = ZZ, "none" !== ZZ.santaHintState && (fZ && fZ.santaHintContract === ZZ.santaHintContract ? null === fZ.santaHintScarf && null !== ZZ.santaHintScarf ? this.play(eQ) : null === fZ.santaHintHat && null !== ZZ.santaHintHat && this.play(MQ) : this.play(LQ))
+      receiveHint(hh) {
+        const bh = this.hint;
+        this.hint = hh, "none" !== hh.santaHintState && (bh && bh.santaHintContract === hh.santaHintContract ? null === bh.santaHintScarf && null !== hh.santaHintScarf ? this.play(LB) : null === bh.santaHintHat && null !== hh.santaHintHat && this.play(pB) : this.play(QB))
       }
-      receiveStatus(ZZ) {
-        (ZZ.santaStatusKnown && !this.spotted || ZZ.santaStatusHatKnown && !this.hatSpotted) && this.play(XQ), this.spotted = ZZ.santaStatusKnown, this.hatSpotted = ZZ.santaStatusHatKnown;
-        const fZ = !0 === ZZ.santaStatusRush;
-        if (fZ !== this.rush) {
-          if (this.rush = fZ, fZ) {
-            const [ZZ, fZ] = tQ;
-            this.api.playSound(this.localPlayerId, dQ, ZZ, fZ), this.play(iQ)
+      receiveStatus(hh) {
+        (hh.santaStatusKnown && !this.spotted || hh.santaStatusHatKnown && !this.hatSpotted) && this.play(dB), this.spotted = hh.santaStatusKnown, this.hatSpotted = hh.santaStatusHatKnown;
+        const bh = !0 === hh.santaStatusRush;
+        if (bh !== this.rush) {
+          if (this.rush = bh, bh) {
+            const [hh, bh] = SB;
+            this.api.playSound(this.localPlayerId, IB, hh, bh), this.play(aB)
           }
           this.setBells(this.bells)
         }
       }
       wrapStarted() {
-        this.api.playSound(this.localPlayerId, SQ, .5, 1.2)
+        this.api.playSound(this.localPlayerId, YB, .5, 1.2)
       }
-      setBells(ZZ) {
-        this.bells = ZZ;
-        const fZ = EQ[ZZ],
-          [QZ, aZ] = this.rush ? [1.25, 1.2] : [1, 1];
-        this.layers.forEach(((ZZ, sZ) => {
-          var GZ;
-          const [pZ, yZ] = null !== (GZ = fZ[sZ]) && void 0 !== GZ ? GZ : [0, 1], rZ = Math.min(1, pZ * QZ), NZ = yZ * aZ;
-          var gZ;
-          (0 === rZ && ZZ.target > 0 && ZZ.sound && this.stopLater(ZZ), ZZ.target = rZ, rZ > 0 && NZ !== ZZ.rate) && (ZZ.rate = NZ, null === (gZ = ZZ.sound) || void 0 === gZ || gZ.rate(NZ))
+      setBells(hh) {
+        this.bells = hh;
+        const bh = JB[hh],
+          [Bh, xh] = this.rush ? [1.25, 1.2] : [1, 1];
+        this.layers.forEach(((hh, Vh) => {
+          var kh;
+          const [Oh, vh] = null !== (kh = bh[Vh]) && void 0 !== kh ? kh : [0, 1], Zh = Math.min(1, Oh * Bh), Rh = vh * xh;
+          var nh;
+          (0 === Zh && hh.target > 0 && hh.sound && this.stopLater(hh), hh.target = Zh, Zh > 0 && Rh !== hh.rate) && (hh.rate = Rh, null === (nh = hh.sound) || void 0 === nh || nh.rate(Rh))
         }))
       }
-      receiveFx(ZZ) {
+      receiveFx(hh) {
         let {
-          santaFxKind: fZ,
-          santaFxAt: QZ
-        } = ZZ;
+          santaFxKind: bh,
+          santaFxAt: Bh
+        } = hh;
         if (this.api.particlesEnabled())
-          if ("caughtSanta" === fZ) QZ && this.burst(cQ(QZ));
-          else if ("toTunnel" === fZ) this.later(300, (() => {
-          const [ZZ, fZ, QZ] = this.ahead();
-          this.burst([bQ([ZZ, fZ - 1, QZ], 36)])
+          if ("caughtSanta" === bh) Bh && this.burst(wB(Bh));
+          else if ("toTunnel" === bh) this.later(300, (() => {
+          const [hh, bh, Bh] = this.ahead();
+          this.burst([lB([hh, bh - 1, Bh], 36)])
         }));
         else {
-          const [ZZ, fZ, QZ] = this.ahead();
-          this.burst(cQ([ZZ, fZ - .6, QZ], .8))
+          const [hh, bh, Bh] = this.ahead();
+          this.burst(wB([hh, bh - .6, Bh], .8))
         }
       }
-      frame(ZZ) {
+      frame(hh) {
         const {
-          cameraPosition: fZ,
-          cameraDirection: QZ
-        } = ZZ;
-        this.camera[0] = fZ[0], this.camera[1] = fZ[1], this.camera[2] = fZ[2], this.look[0] = QZ[0], this.look[1] = QZ[1], this.look[2] = QZ[2];
-        const aZ = performance.now(),
-          sZ = Math.min(.1, (aZ - (this.lastFrameAt || aZ)) / 1e3);
-        this.lastFrameAt = aZ;
-        for (const pZ of this.layers) {
-          if (0 === pZ.volume && 0 === pZ.target && !pZ.sound) continue;
-          pZ.target > 0 && !pZ.sound && (pZ.sound = this.api.playSound(this.localPlayerId, dQ, 0, pZ.rate, void 0, !0));
-          const ZZ = (pZ.target > pZ.volume ? 3 : 1.2) * sZ;
-          var GZ;
-          if (pZ.volume = pZ.target > pZ.volume ? Math.min(pZ.target, pZ.volume + ZZ) : Math.max(pZ.target, pZ.volume - ZZ), pZ.volume <= 0 && 0 === pZ.target) this.silence(pZ);
-          else null === (GZ = pZ.sound) || void 0 === GZ || GZ.setRelativeVolume(pZ.volume)
+          cameraPosition: bh,
+          cameraDirection: Bh
+        } = hh;
+        this.camera[0] = bh[0], this.camera[1] = bh[1], this.camera[2] = bh[2], this.look[0] = Bh[0], this.look[1] = Bh[1], this.look[2] = Bh[2];
+        const xh = performance.now(),
+          Vh = Math.min(.1, (xh - (this.lastFrameAt || xh)) / 1e3);
+        this.lastFrameAt = xh;
+        for (const Oh of this.layers) {
+          if (0 === Oh.volume && 0 === Oh.target && !Oh.sound) continue;
+          Oh.target > 0 && !Oh.sound && (Oh.sound = this.api.playSound(this.localPlayerId, IB, 0, Oh.rate, void 0, !0));
+          const hh = (Oh.target > Oh.volume ? 3 : 1.2) * Vh;
+          var kh;
+          if (Oh.volume = Oh.target > Oh.volume ? Math.min(Oh.target, Oh.volume + hh) : Math.max(Oh.target, Oh.volume - hh), Oh.volume <= 0 && 0 === Oh.target) this.silence(Oh);
+          else null === (kh = Oh.sound) || void 0 === kh || kh.setRelativeVolume(Oh.volume)
         }
       }
       dispose() {
-        for (const ZZ of this.timers) window.clearTimeout(ZZ);
+        for (const hh of this.timers) window.clearTimeout(hh);
         this.timers.clear();
-        for (const ZZ of this.layers) ZZ.target = 0, this.silence(ZZ)
+        for (const hh of this.layers) hh.target = 0, this.silence(hh)
       }
-      silence(ZZ) {
-        var fZ;
-        null === (fZ = ZZ.sound) || void 0 === fZ || fZ.stop(), ZZ.sound = null, ZZ.volume = 0
+      silence(hh) {
+        var bh;
+        null === (bh = hh.sound) || void 0 === bh || bh.stop(), hh.sound = null, hh.volume = 0
       }
-      stopLater(ZZ) {
-        const fZ = ZZ.sound,
-          QZ = window.setTimeout((() => {
-            this.timers.delete(QZ), ZZ.sound === fZ && 0 === ZZ.target && this.silence(ZZ)
-          }), ZZ.volume / 1.2 * 1e3 + 150);
-        this.timers.add(QZ)
+      stopLater(hh) {
+        const bh = hh.sound,
+          Bh = window.setTimeout((() => {
+            this.timers.delete(Bh), hh.sound === bh && 0 === hh.target && this.silence(hh)
+          }), hh.volume / 1.2 * 1e3 + 150);
+        this.timers.add(Bh)
       }
       ahead() {
-        const [ZZ, fZ, QZ] = this.camera, [aZ, sZ, GZ] = this.look;
-        return [ZZ + 1.8 * aZ, fZ + 1.8 * sZ - .35, QZ + 1.8 * GZ]
+        const [hh, bh, Bh] = this.camera, [xh, Vh, kh] = this.look;
+        return [hh + 1.8 * xh, bh + 1.8 * Vh - .35, Bh + 1.8 * kh]
       }
-      later(ZZ, fZ) {
-        const QZ = window.setTimeout((() => {
-          this.timers.delete(QZ), fZ()
-        }), ZZ);
-        this.timers.add(QZ)
+      later(hh, bh) {
+        const Bh = window.setTimeout((() => {
+          this.timers.delete(Bh), bh()
+        }), hh);
+        this.timers.add(Bh)
       }
-      play(ZZ) {
-        for (const [fZ, QZ, aZ] of ZZ) 0 === fZ ? this.api.playSound(this.localPlayerId, WQ, QZ, aZ) : this.later(fZ, (() => {
-          this.api.playSound(this.localPlayerId, WQ, QZ, aZ)
+      play(hh) {
+        for (const [bh, Bh, xh] of hh) 0 === bh ? this.api.playSound(this.localPlayerId, iB, Bh, xh) : this.later(bh, (() => {
+          this.api.playSound(this.localPlayerId, iB, Bh, xh)
         }))
       }
-      burst(ZZ) {
-        for (const fZ of ZZ) this.api.playParticleEffect(HQ(fZ, this.particleShare))
+      burst(hh) {
+        for (const bh of hh) this.api.playParticleEffect(NB(bh, this.particleShare))
       }
     }
-    class UQ {
-      constructor(ZZ) {
-        this.api = ZZ, this.wait = null
+    class FB {
+      constructor(hh) {
+        this.api = hh, this.wait = null
       }
-      zC(ZZ) {
-        const fZ = performance.now();
+      QW(hh) {
+        const bh = performance.now();
         this.wait = {
-          min: ZZ.santaFlyoverMin,
-          max: ZZ.santaFlyoverMax,
-          start: ZZ.santaFlyoverStart,
-          until: fZ + ZZ.santaFlyoverWaitMs,
+          min: hh.santaFlyoverMin,
+          max: hh.santaFlyoverMax,
+          start: hh.santaFlyoverStart,
+          until: bh + hh.santaFlyoverWaitMs,
           loadedAt: null,
           settledFrames: 0,
-          lastFrameAt: fZ
+          lastFrameAt: bh
         }
       }
-      frame(ZZ) {
-        const fZ = this.wait;
-        if (!fZ) return;
-        const QZ = performance.now(),
-          aZ = QZ - fZ.lastFrameAt;
-        fZ.lastFrameAt = QZ, QZ > fZ.until ? this.wait = null : null !== fZ.loadedAt ? (fZ.settledFrames = aZ <= 60 ? fZ.settledFrames + 1 : 0, fZ.settledFrames >= 6 && QZ - fZ.loadedAt >= 300 && (this.wait = null, this.api.sendMessageToServer("secretSantaFlyoverReady", null))) : ZZ && this.isLoaded(fZ, ZZ) && (fZ.loadedAt = QZ)
+      frame(hh) {
+        const bh = this.wait;
+        if (!bh) return;
+        const Bh = performance.now(),
+          xh = Bh - bh.lastFrameAt;
+        bh.lastFrameAt = Bh, Bh > bh.until ? this.wait = null : null !== bh.loadedAt ? (bh.settledFrames = xh <= 60 ? bh.settledFrames + 1 : 0, bh.settledFrames >= 6 && Bh - bh.loadedAt >= 300 && (this.wait = null, this.api.sendMessageToServer("secretSantaFlyoverReady", null))) : hh && this.isLoaded(bh, hh) && (bh.loadedAt = Bh)
       }
-      isLoaded(ZZ, fZ) {
+      isLoaded(hh, bh) {
         let {
-          min: QZ,
-          max: aZ,
-          start: sZ
-        } = ZZ;
-        if (fZ[0] < QZ[0] || fZ[0] > aZ[0] || fZ[2] < QZ[2] || fZ[2] > aZ[2]) return !1;
-        const GZ = BZ.h.IC,
-          pZ = ZZ => ZZ.map((ZZ => Math.floor(ZZ / GZ))),
-          yZ = [pZ(fZ), pZ(sZ)],
-          [rZ, NZ] = [pZ(QZ), pZ(aZ)];
-        for (let gZ = rZ[0]; gZ <= NZ[0]; gZ++)
-          for (let ZZ = rZ[1]; ZZ <= NZ[1]; ZZ++)
-            for (let fZ = rZ[2]; fZ <= NZ[2]; fZ++) {
-              if (yZ.some((QZ => {
-                  let [aZ, sZ, GZ] = QZ;
-                  return (gZ - aZ) ** 2 + (ZZ - sZ) ** 2 + (fZ - GZ) ** 2 <= 4
-                })) && !this.api.isBlockInLoadedChunk(gZ * GZ, ZZ * GZ, fZ * GZ)) return !1
+          min: Bh,
+          max: xh,
+          start: Vh
+        } = hh;
+        if (bh[0] < Bh[0] || bh[0] > xh[0] || bh[2] < Bh[2] || bh[2] > xh[2]) return !1;
+        const kh = uh.l.KW,
+          Oh = hh => hh.map((hh => Math.floor(hh / kh))),
+          vh = [Oh(bh), Oh(Vh)],
+          [Zh, Rh] = [Oh(Bh), Oh(xh)];
+        for (let nh = Zh[0]; nh <= Rh[0]; nh++)
+          for (let hh = Zh[1]; hh <= Rh[1]; hh++)
+            for (let bh = Zh[2]; bh <= Rh[2]; bh++) {
+              if (vh.some((Bh => {
+                  let [xh, Vh, kh] = Bh;
+                  return (nh - xh) ** 2 + (hh - Vh) ** 2 + (bh - kh) ** 2 <= 4
+                })) && !this.api.isBlockInLoadedChunk(nh * kh, hh * kh, bh * kh)) return !1
             }
         return !0
       }
     }
-    var kQ = QZ(1614);
-    class VQ {
-      constructor(ZZ) {
-        this.api = ZZ, this.sent = null, this.timer = null, this.recheck = setInterval((() => {
+    var sB = Bh(1594);
+    class qB {
+      constructor(hh) {
+        this.api = hh, this.sent = null, this.timer = null, this.recheck = setInterval((() => {
           this.report()
         }), 5e3), this.resized = () => {
           null !== this.timer && clearTimeout(this.timer), this.timer = setTimeout((() => {
@@ -2954,34 +2955,34 @@ export const modules = {
         window.removeEventListener("resize", this.resized), clearInterval(this.recheck), null !== this.timer && clearTimeout(this.timer)
       }
       report() {
-        var ZZ, fZ, QZ;
-        const aZ = (0, kQ.ub)().gameRender(),
-          sZ = null !== (ZZ = null === aZ || void 0 === aZ ? void 0 : aZ.backing) && void 0 !== ZZ ? ZZ : null === aZ || void 0 === aZ ? void 0 : aZ.canvas,
-          GZ = null !== (fZ = null === sZ || void 0 === sZ ? void 0 : sZ.width) && void 0 !== fZ ? fZ : 0,
-          pZ = null !== (QZ = null === sZ || void 0 === sZ ? void 0 : sZ.height) && void 0 !== QZ ? QZ : 0;
-        if (GZ <= 0 || pZ <= 0 || window.innerWidth <= 0 || window.innerHeight <= 0) return;
-        const yZ = window.innerWidth / window.innerHeight,
-          rZ = function(ZZ, fZ) {
-            const QZ = Math.max(ZZ, fZ);
-            return QZ < 1400 ? Math.pow(1400 / QZ, .45) : 1
-          }(GZ, pZ),
-          NZ = this.sent;
-        if (NZ && Math.abs(yZ / NZ.aspect - 1) < .02 && Math.abs(rZ / NZ.tagScale - 1) < .02) return;
+        var hh, bh, Bh;
+        const xh = (0, sB.Jb)().gameRender(),
+          Vh = null !== (hh = null === xh || void 0 === xh ? void 0 : xh.backing) && void 0 !== hh ? hh : null === xh || void 0 === xh ? void 0 : xh.canvas,
+          kh = null !== (bh = null === Vh || void 0 === Vh ? void 0 : Vh.width) && void 0 !== bh ? bh : 0,
+          Oh = null !== (Bh = null === Vh || void 0 === Vh ? void 0 : Vh.height) && void 0 !== Bh ? Bh : 0;
+        if (kh <= 0 || Oh <= 0 || window.innerWidth <= 0 || window.innerHeight <= 0) return;
+        const vh = window.innerWidth / window.innerHeight,
+          Zh = function(hh, bh) {
+            const Bh = Math.max(hh, bh);
+            return Bh < 1400 ? Math.pow(1400 / Bh, .45) : 1
+          }(kh, Oh),
+          Rh = this.sent;
+        if (Rh && Math.abs(vh / Rh.aspect - 1) < .02 && Math.abs(Zh / Rh.tagScale - 1) < .02) return;
         this.sent = {
-          aspect: yZ,
-          tagScale: rZ
+          aspect: vh,
+          tagScale: Zh
         };
-        const gZ = {
-          santaViewAspect: yZ,
-          santaTagScale: rZ
+        const nh = {
+          santaViewAspect: vh,
+          santaTagScale: Zh
         };
-        this.api.sendMessageToServer("secretSantaView", gZ)
+        this.api.sendMessageToServer("secretSantaView", nh)
       }
     }
-    var DQ = QZ(66547),
-      YQ = QZ(66555),
-      OQ = QZ(42858);
-    const FQ = [{
+    var zB = Bh(66506),
+      cB = Bh(66515),
+      DB = Bh(4642);
+    const jB = [{
         icon: "user-secret",
         title: "secretSantaHud:introHideTitle",
         line: "secretSantaHud:introHide"
@@ -2995,516 +2996,522 @@ export const modules = {
         line: "secretSantaHud:introWatch",
         points: 100
       }],
-      TQ = (0, sZ.memo)((function() {
+      eB = (0, Vh.memo)((function() {
         const {
-          t: ZZ
-        } = (0, IZ.J)();
-        return (0, YZ.jsxs)("div", {
+          t: hh
+        } = (0, oh.D)();
+        return (0, jh.jsxs)("div", {
           className: "SecretSantaIntroSteps",
-          children: [FQ.map((fZ => {
+          children: [jB.map((bh => {
             let {
-              icon: QZ,
-              title: aZ,
-              line: sZ,
-              points: GZ
-            } = fZ;
-            return (0, YZ.jsxs)("div", {
+              icon: Bh,
+              title: xh,
+              line: Vh,
+              points: kh
+            } = bh;
+            return (0, jh.jsxs)("div", {
               className: "SecretSantaIntroStep",
-              children: [(0, YZ.jsx)(yf.d, {
+              children: [(0, jh.jsx)(vb.c, {
                 as: "span",
                 level: 2,
                 className: "SecretSantaIntroBadge",
-                children: (0, YZ.jsx)(RZ.d, {
-                  name: QZ
+                children: (0, jh.jsx)(Ph.b, {
+                  name: Bh
                 })
-              }), (0, YZ.jsxs)("span", {
+              }), (0, jh.jsxs)("span", {
                 className: "SecretSantaIntroText",
-                children: [(0, YZ.jsx)("span", {
+                children: [(0, jh.jsx)("span", {
                   className: "SecretSantaIntroTitle",
-                  children: ZZ(aZ)
-                }), (0, YZ.jsx)("span", {
+                  children: hh(xh)
+                }), (0, jh.jsx)("span", {
                   className: "SecretSantaIntroLine",
-                  children: ZZ(sZ, {
-                    points: GZ
+                  children: hh(Vh, {
+                    points: kh
                   })
                 })]
               })]
-            }, aZ)
-          })), (0, YZ.jsxs)("div", {
+            }, xh)
+          })), (0, jh.jsxs)("div", {
             className: "SecretSantaIntroCoal",
-            children: [(0, YZ.jsx)(RZ.d, {
+            children: [(0, jh.jsx)(Ph.b, {
               name: "coins",
               fixedWidth: !0
-            }), (0, YZ.jsx)("span", {
-              children: ZZ("secretSantaHud:introCoal")
+            }), (0, jh.jsx)("span", {
+              children: hh("secretSantaHud:introCoal")
             })]
           })]
         })
       })),
-      RQ = "secretSantaIntroShown";
-    class mQ {
+      GB = "secretSantaIntroShown";
+    class yB {
       constructor() {
-        this.element = null, this.fade = null, this.fadeLookedAt = -1 / 0, this.armedUntil = 0, this.stage = "off", this.stageAt = 0, this.introUntil = 0, this.snowCleared = !1, this.outFrom = 0, this.drawn = -1, this.drawnClosable = !1, this.bind = ZZ => {
-          this.element = ZZ, this.drawn = -1, this.drawnClosable = !1
+        this.element = null, this.fade = null, this.fadeLookedAt = -1 / 0, this.armedUntil = 0, this.stage = "off", this.stageAt = 0, this.introUntil = 0, this.snowCleared = !1, this.outFrom = 0, this.drawn = -1, this.drawnClosable = !1, this.bind = hh => {
+          this.element = hh, this.drawn = -1, this.drawnClosable = !1
         }
       }
       isFirstMatches() {
         return this.introCount() < 3
       }
-      receiveFlyover(ZZ) {
-        this.armedUntil = performance.now() + ZZ + 3e3
+      receiveFlyover(hh) {
+        this.armedUntil = performance.now() + hh + 3e3
       }
       close() {
-        const ZZ = performance.now();
-        this.closable(ZZ) && this.fadeOut(ZZ, 1)
+        const hh = performance.now();
+        this.closable(hh) && this.fadeOut(hh, 1)
       }
-      frame(ZZ) {
-        const fZ = performance.now(),
-          QZ = this.snowAlpha(fZ);
+      frame(hh) {
+        const bh = performance.now(),
+          Bh = this.snowAlpha(bh);
         if ("off" === this.stage) {
-          if (!(QZ >= 1 && (!ZZ || fZ < this.armedUntil))) return void this.draw(0);
-          this.setStage("hold", fZ)
+          if (!(Bh >= 1 && (!hh || bh < this.armedUntil))) return void this.draw(0);
+          this.setStage("hold", bh)
         }
-        const aZ = Math.min(1, (fZ - this.stageAt) / 300);
+        const xh = Math.min(1, (bh - this.stageAt) / 300);
         if ("hold" === this.stage) {
-          if (QZ >= 1) return void this.draw(aZ);
-          if (!(fZ < this.armedUntil)) return QZ > 0 ? void this.draw(aZ * QZ) : (this.setStage("off", fZ), void this.draw(0));
-          this.armedUntil = 0, this.startIntro(fZ, aZ)
+          if (Bh >= 1) return void this.draw(xh);
+          if (!(bh < this.armedUntil)) return Bh > 0 ? void this.draw(xh * Bh) : (this.setStage("off", bh), void this.draw(0));
+          this.armedUntil = 0, this.startIntro(bh, xh)
         }
         if ("intro" === this.stage) {
-          if (this.drawClosable(this.closable(fZ)), this.snowCleared ||= QZ <= 0, !(fZ >= this.introUntil || this.snowCleared && QZ > 0)) return void this.draw(aZ);
-          this.fadeOut(fZ, this.drawn)
+          if (this.drawClosable(this.closable(bh)), this.snowCleared ||= Bh <= 0, !(bh >= this.introUntil || this.snowCleared && Bh > 0)) return void this.draw(xh);
+          this.fadeOut(bh, this.drawn)
         }
-        const sZ = this.outFrom * (1 - (fZ - this.stageAt) / 200);
-        sZ <= 0 && this.setStage("off", fZ), this.draw(Math.max(0, sZ))
+        const Vh = this.outFrom * (1 - (bh - this.stageAt) / 200);
+        Vh <= 0 && this.setStage("off", bh), this.draw(Math.max(0, Vh))
       }
-      closable(ZZ) {
-        return "intro" === this.stage && ZZ - this.stageAt >= 1e3
+      closable(hh) {
+        return "intro" === this.stage && hh - this.stageAt >= 1e3
       }
-      setStage(ZZ, fZ) {
-        this.stage = ZZ, this.stageAt = fZ, this.drawClosable(!1)
+      setStage(hh, bh) {
+        this.stage = hh, this.stageAt = bh, this.drawClosable(!1)
       }
-      startIntro(ZZ, fZ) {
-        const QZ = this.introCount();
-        gZ.j.setItem(RQ, QZ + 1), this.introUntil = ZZ + (QZ < 3 ? 9e3 : 3600), this.snowCleared = !1, this.setStage("intro", ZZ), this.stageAt = ZZ - 300 * fZ
+      startIntro(hh, bh) {
+        const Bh = this.introCount();
+        nh.e.setItem(GB, Bh + 1), this.introUntil = hh + (Bh < 3 ? 9e3 : 3600), this.snowCleared = !1, this.setStage("intro", hh), this.stageAt = hh - 300 * bh
       }
-      fadeOut(ZZ, fZ) {
-        this.outFrom = Math.max(0, fZ), this.setStage("out", ZZ)
+      fadeOut(hh, bh) {
+        this.outFrom = Math.max(0, bh), this.setStage("out", hh)
       }
       introCount() {
-        var ZZ;
-        return null !== (ZZ = gZ.j.getItem(RQ)) && void 0 !== ZZ ? ZZ : 0
+        var hh;
+        return null !== (hh = nh.e.getItem(GB)) && void 0 !== hh ? hh : 0
       }
-      snowAlpha(ZZ) {
-        var fZ, QZ, aZ, sZ;
-        (null === (fZ = this.fade) || void 0 === fZ || !fZ.isConnected) && ZZ - this.fadeLookedAt >= 250 && (this.fadeLookedAt = ZZ, this.fade = document.querySelector(`[${OQ.b}]`));
-        const GZ = null === (QZ = this.fade) || void 0 === QZ ? void 0 : QZ.style;
-        if (!GZ || "none" === GZ.display) return 0;
-        const pZ = null !== (aZ = null === (sZ = GZ.backgroundColor.match(/\d+/g)) || void 0 === sZ ? void 0 : sZ.slice(0, 3).map(Number)) && void 0 !== aZ ? aZ : [];
-        return 3 === pZ.length && pZ.every((ZZ => ZZ >= 200)) && Number(GZ.opacity) || 0
+      snowAlpha(hh) {
+        var bh, Bh, xh, Vh;
+        (null === (bh = this.fade) || void 0 === bh || !bh.isConnected) && hh - this.fadeLookedAt >= 250 && (this.fadeLookedAt = hh, this.fade = document.querySelector(`[${DB.e}]`));
+        const kh = null === (Bh = this.fade) || void 0 === Bh ? void 0 : Bh.style;
+        if (!kh || "none" === kh.display) return 0;
+        const Oh = null !== (xh = null === (Vh = kh.backgroundColor.match(/\d+/g)) || void 0 === Vh ? void 0 : Vh.slice(0, 3).map(Number)) && void 0 !== xh ? xh : [];
+        return 3 === Oh.length && Oh.every((hh => hh >= 200)) && Number(kh.opacity) || 0
       }
-      draw(ZZ) {
-        const fZ = Math.round(100 * ZZ) / 100;
-        this.element && fZ !== this.drawn && (this.drawn = fZ, this.element.style.opacity = String(fZ), this.element.style.display = fZ > 0 ? "flex" : "none")
+      draw(hh) {
+        const bh = Math.round(100 * hh) / 100;
+        this.element && bh !== this.drawn && (this.drawn = bh, this.element.style.opacity = String(bh), this.element.style.display = bh > 0 ? "flex" : "none")
       }
-      drawClosable(ZZ) {
-        this.element && ZZ !== this.drawnClosable && (this.drawnClosable = ZZ, this.element.classList.toggle("Closable", ZZ))
+      drawClosable(hh) {
+        this.element && hh !== this.drawnClosable && (this.drawnClosable = hh, this.element.classList.toggle("Closable", hh))
       }
     }
-    const lQ = (0, sZ.memo)((function(ZZ) {
+    const PB = (0, Vh.memo)((function(hh) {
         let {
-          controller: fZ
-        } = ZZ;
+          controller: bh
+        } = hh;
         const {
-          t: QZ
-        } = (0, IZ.J)(), {
-          isTouchScreen: aZ
-        } = (0, rZ.p)(["isTouchScreen"]), GZ = (0, NZ.w)();
-        return (0, sZ.useEffect)((() => {
-          const ZZ = () => {
-            fZ.close()
+          t: Bh
+        } = (0, oh.D)(), {
+          isTouchScreen: xh
+        } = (0, Zh.m)(["isTouchScreen"]), kh = (0, Rh.w)();
+        return (0, Vh.useEffect)((() => {
+          const hh = () => {
+            bh.close()
           };
-          return window.addEventListener("pointerdown", ZZ, !0), () => {
-            window.removeEventListener("pointerdown", ZZ, !0)
+          return window.addEventListener("pointerdown", hh, !0), () => {
+            window.removeEventListener("pointerdown", hh, !0)
           }
-        }), [fZ]), (0, YZ.jsx)("div", {
-          ref: fZ.bind,
+        }), [bh]), (0, jh.jsx)("div", {
+          ref: bh.bind,
           className: "SecretSantaSnowTitle",
           "data-camera-keeper": "",
           "aria-hidden": "true",
-          children: (0, YZ.jsxs)(yf.d, {
+          children: (0, jh.jsxs)(vb.c, {
             level: 3,
             surface: "panel",
             className: "SecretSantaSnowTitleCard",
-            children: [(0, YZ.jsxs)("div", {
+            children: [(0, jh.jsxs)("div", {
               className: "SecretSantaSnowTitleName",
-              children: [(0, YZ.jsx)(RZ.d, {
+              children: [(0, jh.jsx)(Ph.b, {
                 name: "hat-santa",
                 className: "SecretSantaSnowTitleIcon"
-              }), QZ("secretSantaHud:titleName")]
-            }), (0, YZ.jsx)(TQ, {}), !GZ && (0, YZ.jsxs)("div", {
+              }), Bh("secretSantaHud:titleName")]
+            }), (0, jh.jsx)(eB, {}), !kh && (0, jh.jsxs)("div", {
               className: "SecretSantaSnowTitleClose",
-              children: [(0, YZ.jsx)(RZ.d, {
-                name: aZ ? "hand-back-point-up" : "computer-mouse"
-              }), QZ(aZ ? "secretSantaHud:cardCloseTouch" : "secretSantaHud:cardClose")]
+              children: [(0, jh.jsx)(Ph.b, {
+                name: xh ? "hand-back-point-up" : "computer-mouse"
+              }), Bh(xh ? "secretSantaHud:cardCloseTouch" : "secretSantaHud:cardClose")]
             })]
           })
         })
       })),
-      xQ = "SecretSantaMode";
+      rB = "SecretSantaMode";
 
-    function wQ(ZZ) {
-      document.body.classList.toggle("SecretSantaPodium", ZZ)
+    function UB(hh) {
+      document.body.classList.toggle("SecretSantaPodium", hh)
     }
-    const jQ = function(ZZ, fZ, QZ, aZ) {
+    const AB = function(hh, bh, Bh, xh) {
       let {
-        localPlayerId: pZ
-      } = aZ;
-      const yZ = new VZ((() => {
-          var ZZ;
-          null === (ZZ = CZ) || void 0 === ZZ || ZZ.wrapStarted()
+        localPlayerId: Oh
+      } = xh;
+      const vh = new ch((() => {
+          var hh;
+          null === (hh = Wh) || void 0 === hh || hh.wrapStarted()
         })),
-        rZ = new mQ,
-        NZ = [0, 0, 0];
-      let gZ = null,
-        IZ = null,
-        CZ = null,
-        KZ = null,
-        vZ = null,
-        uZ = null,
-        qZ = null,
-        zZ = null;
-      const hZ = ZZ => {
-          gZ && null !== ZZ && ZZ !== pZ && !zZ && (zZ = {
-            target: ZZ,
+        Zh = new yB,
+        Rh = [0, 0, 0];
+      let nh = null,
+        oh = null,
+        Wh = null,
+        Th = null,
+        Hh = null,
+        th = null,
+        fh = null,
+        Xh = null;
+      const Kh = hh => {
+          nh && null !== hh && hh !== Oh && !Xh && (Xh = {
+            target: hh,
             at: performance.now(),
             first: null
           })
         },
-        oZ = (ZZ, fZ) => {
-          zZ = null, yZ.pressGift(ZZ.at, fZ)
+        mh = (hh, bh) => {
+          Xh = null, vh.pressGift(hh.at, bh)
         },
-        nZ = (ZZ, fZ, QZ) => {
-          const aZ = [0, 0, 0];
-          QZ && ZZ.readDrawnPosition(fZ.target, aZ) ? fZ.first ? oZ(fZ, function(ZZ, fZ, QZ, aZ) {
-            const sZ = QZ[0] - ZZ[0],
-              GZ = QZ[1] - ZZ[1],
-              pZ = QZ[2] - ZZ[2],
-              yZ = Math.hypot(sZ, GZ, pZ);
-            return 0 === yZ || aZ <= 0 ? {
-              distance: yZ,
+        wh = (hh, bh, Bh) => {
+          const xh = [0, 0, 0];
+          Bh && hh.readDrawnPosition(bh.target, xh) ? bh.first ? mh(bh, function(hh, bh, Bh, xh) {
+            const Vh = Bh[0] - hh[0],
+              kh = Bh[1] - hh[1],
+              Oh = Bh[2] - hh[2],
+              vh = Math.hypot(Vh, kh, Oh);
+            return 0 === vh || xh <= 0 ? {
+              distance: vh,
               awaySpeed: 0
             } : {
-              distance: yZ,
-              awaySpeed: (sZ * (QZ[0] - fZ[0]) + GZ * (QZ[1] - fZ[1]) + pZ * (QZ[2] - fZ[2])) / yZ / aZ
+              distance: vh,
+              awaySpeed: (Vh * (Bh[0] - bh[0]) + kh * (Bh[1] - bh[1]) + Oh * (Bh[2] - bh[2])) / vh / xh
             }
-          }(QZ, fZ.first.pos, aZ, (performance.now() - fZ.first.at) / 1e3)) : fZ.first = {
-            pos: aZ,
+          }(Bh, bh.first.pos, xh, (performance.now() - bh.first.at) / 1e3)) : bh.first = {
+            pos: xh,
             at: performance.now()
-          } : oZ(fZ, null)
+          } : mh(bh, null)
         };
       return {
-        onCreate: ZZ => {
-          gZ = ZZ, document.body.classList.add(xQ), CZ = new PQ(ZZ, pZ), KZ = new DQ.c(ZZ, YQ.f), vZ = new UQ(ZZ), uZ = new VQ(ZZ);
-          const fZ = new af(ZZ, (fZ => {
-            const QZ = {
-              santaGiveTarget: fZ
+        onCreate: hh => {
+          nh = hh, document.body.classList.add(rB), Wh = new gB(hh, Oh), Th = new zB.c(hh, cB.g), Hh = new FB(hh), th = new qB(hh);
+          const bh = new xb(hh, (bh => {
+            const Bh = {
+              santaGiveTarget: bh
             };
-            ZZ.sendMessageToServer("secretSantaGive", QZ), hZ(fZ)
+            hh.sendMessageToServer("secretSantaGive", Bh), Kh(bh)
           }));
-          qZ = fZ, IZ = (0, GZ.J)((0, sZ.createElement)(sZ.Fragment, null, (0, sZ.createElement)(aQ, {
-            controller: yZ
-          }), (0, sZ.createElement)(wZ, {
-            controller: yZ,
-            aim: fZ
-          }), (0, sZ.createElement)(FZ, {
-            controller: yZ
-          }), (0, sZ.createElement)(lQ, {
-            controller: rZ
+          fh = bh, oh = (0, kh.U)((0, Vh.createElement)(Vh.Fragment, null, (0, Vh.createElement)(bB, {
+            controller: vh
+          }), (0, Vh.createElement)(Mh, {
+            controller: vh,
+            aim: bh
+          }), (0, Vh.createElement)(Gh, {
+            controller: vh
+          }), (0, Vh.createElement)(PB, {
+            controller: Zh
           })))
         },
         onClose: () => {
-          var ZZ, fZ, QZ, aZ, sZ;
-          document.body.classList.remove(xQ), wQ(!1), null === (ZZ = IZ) || void 0 === ZZ || ZZ(), IZ = null, yZ.dispose(), null === (fZ = CZ) || void 0 === fZ || fZ.dispose(), CZ = null, null === (QZ = KZ) || void 0 === QZ || QZ.dispose(), KZ = null, vZ = null, null === (aZ = uZ) || void 0 === aZ || aZ.dispose(), uZ = null, null === (sZ = qZ) || void 0 === sZ || sZ.dispose(), qZ = null, gZ = null
+          var hh, bh, Bh, xh, Vh;
+          document.body.classList.remove(rB), UB(!1), null === (hh = oh) || void 0 === hh || hh(), oh = null, vh.dispose(), null === (bh = Wh) || void 0 === bh || bh.dispose(), Wh = null, null === (Bh = Th) || void 0 === Bh || Bh.dispose(), Th = null, Hh = null, null === (xh = th) || void 0 === xh || xh.dispose(), th = null, null === (Vh = fh) || void 0 === Vh || Vh.dispose(), fh = null, nh = null
         },
-        onPlayerAltAction: (ZZ, fZ, QZ, aZ, sZ, GZ) => {
-          hZ(GZ)
+        onPlayerAltAction: (hh, bh, Bh, xh, Vh, kh) => {
+          Kh(kh)
         },
-        onPlayerAttackEntity: (ZZ, fZ) => {
-          hZ(fZ)
+        onPlayerAttackEntity: (hh, bh) => {
+          Kh(bh)
         },
-        onAfterRender: (ZZ, fZ) => {
-          var QZ, aZ, sZ, GZ, IZ;
-          const uZ = null !== (QZ = gZ) && void 0 !== QZ && QZ.readDrawnPosition(pZ, NZ) ? NZ : null;
-          zZ && gZ && nZ(gZ, zZ, uZ), null === (aZ = qZ) || void 0 === aZ || aZ.frame(fZ, uZ, yZ.getView().naughtyEndsAt > performance.now()), yZ.frame(fZ.cameraHeading, uZ), null === (sZ = CZ) || void 0 === sZ || sZ.frame(fZ), null === (GZ = KZ) || void 0 === GZ || GZ.onAfterRender(fZ.cameraPosition), null === (IZ = vZ) || void 0 === IZ || IZ.frame(uZ), rZ.frame(yZ.getView().shown)
+        onAfterRender: (hh, bh) => {
+          var Bh, xh, Vh, kh, oh;
+          const th = null !== (Bh = nh) && void 0 !== Bh && Bh.readDrawnPosition(Oh, Rh) ? Rh : null;
+          Xh && nh && wh(nh, Xh, th), null === (xh = fh) || void 0 === xh || xh.frame(bh, th, vh.getView().naughtyEndsAt > performance.now()), vh.frame(bh.cameraHeading, th), null === (Vh = Wh) || void 0 === Vh || Vh.frame(bh), null === (kh = Th) || void 0 === kh || kh.onAfterRender(bh.cameraPosition), null === (oh = Hh) || void 0 === oh || oh.frame(th), Zh.frame(vh.getView().shown)
         },
-        onReceivedMessageFromServer: (ZZ, fZ) => {
-          var QZ;
-          if ("secretSantaHint" === ZZ) yZ.receiveHint(fZ), null === (QZ = CZ) || void 0 === QZ || QZ.receiveHint(fZ);
-          else if ("secretSantaStatus" === ZZ) {
-            var aZ;
-            yZ.receiveStatus(fZ), null === (aZ = CZ) || void 0 === aZ || aZ.receiveStatus(fZ)
-          } else if ("secretSantaWrap" === ZZ) {
-            zZ && oZ(zZ, null);
+        onReceivedMessageFromServer: (hh, bh) => {
+          var Bh;
+          if ("secretSantaHint" === hh) vh.receiveHint(bh), null === (Bh = Wh) || void 0 === Bh || Bh.receiveHint(bh);
+          else if ("secretSantaStatus" === hh) {
+            var xh;
+            vh.receiveStatus(bh), null === (xh = Wh) || void 0 === xh || xh.receiveStatus(bh)
+          } else if ("secretSantaWrap" === hh) {
+            Xh && mh(Xh, null);
             const {
-              santaWrapMs: ZZ,
-              santaWrapDone: QZ
-            } = fZ;
-            yZ.receiveWrap(ZZ, QZ)
-          } else if ("secretSantaMarket" === ZZ) {
-            var sZ;
-            null === (sZ = CZ) || void 0 === sZ || sZ.reset(), yZ.receiveMarket(fZ)
-          } else if ("secretSantaBells" === ZZ) {
-            var GZ;
+              santaWrapMs: hh,
+              santaWrapDone: Bh
+            } = bh;
+            vh.receiveWrap(hh, Bh)
+          } else if ("secretSantaMarket" === hh) {
+            var Vh;
+            null === (Vh = Wh) || void 0 === Vh || Vh.reset(), vh.receiveMarket(bh)
+          } else if ("secretSantaBells" === hh) {
+            var kh;
             const {
-              santaBellsLevel: ZZ
-            } = fZ;
-            yZ.receiveBells(ZZ), null === (GZ = CZ) || void 0 === GZ || GZ.setBells(ZZ)
-          } else if ("secretSantaFx" === ZZ) {
-            var pZ;
-            const ZZ = fZ;
-            "toTunnel" === ZZ.santaFxKind && yZ.snowBlink(), null === (pZ = CZ) || void 0 === pZ || pZ.receiveFx(ZZ)
-          } else if ("secretSantaTip" === ZZ) yZ.tips.zC(fZ.santaTipMoment);
-          else if ("secretSantaFlyover" === ZZ) {
-            var NZ, IZ;
-            if (null === (NZ = vZ) || void 0 === NZ || NZ.zC(fZ), rZ.receiveFlyover(fZ.santaFlyoverWaitMs), rZ.isFirstMatches()) null === (IZ = gZ) || void 0 === IZ || IZ.sendMessageToServer("secretSantaLongIntro", null)
-          } else if ("secretSantaPodium" === ZZ) {
+              santaBellsLevel: hh
+            } = bh;
+            vh.receiveBells(hh), null === (kh = Wh) || void 0 === kh || kh.setBells(hh)
+          } else if ("secretSantaFx" === hh) {
+            var Oh;
+            const hh = bh;
+            "toTunnel" === hh.santaFxKind && vh.snowBlink(), null === (Oh = Wh) || void 0 === Oh || Oh.receiveFx(hh)
+          } else if ("secretSantaTip" === hh) vh.tips.QW(bh.santaTipMoment);
+          else if ("secretSantaFlyover" === hh) {
+            var Rh, oh;
+            if (null === (Rh = Hh) || void 0 === Rh || Rh.QW(bh), Zh.receiveFlyover(bh.santaFlyoverWaitMs), Zh.isFirstMatches()) null === (oh = nh) || void 0 === oh || oh.sendMessageToServer("secretSantaLongIntro", null)
+          } else if ("secretSantaPodium" === hh) {
             const {
-              santaPodiumShown: ZZ
-            } = fZ;
-            var KZ;
-            if (wQ(ZZ), !ZZ) null === (KZ = uZ) || void 0 === KZ || KZ.resend()
+              santaPodiumShown: hh
+            } = bh;
+            var Th;
+            if (UB(hh), !hh) null === (Th = th) || void 0 === Th || Th.resend()
           }
         }
       }
     }
   },
-  66694: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => GZ,
-      h: () => sZ
+  66642: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => kh,
+      e: () => Vh
     });
-    var aZ = QZ(167);
-    const sZ = (0, aZ.zb)([0, 0, -1]),
-      GZ = [{
+    var xh = Bh(133);
+    const Vh = (0, xh.jb)([0, 0, -1]),
+      kh = [{
         name: "S",
-        bearing: (0, aZ.zb)([0, 0, 1])
+        bearing: (0, xh.jb)([0, 0, 1])
       }, {
         name: "E",
-        bearing: (0, aZ.zb)([-1, 0, 0])
+        bearing: (0, xh.jb)([-1, 0, 0])
       }, {
         name: "N",
-        bearing: sZ
+        bearing: Vh
       }, {
         name: "W",
-        bearing: (0, aZ.zb)([1, 0, 0])
+        bearing: (0, xh.jb)([1, 0, 0])
       }]
   },
-  66703: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => sZ,
-      e: () => GZ
+  66646: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Vh,
+      d: () => kh,
+      h: () => Oh
     });
-    var aZ = QZ(66694);
+    var xh = Bh(66642);
 
-    function sZ(ZZ, fZ, QZ) {
-      return [100 * (QZ.mapMaxX - ZZ) / (QZ.mapMaxX - QZ.mapMinX), 100 * (fZ - QZ.mapMinZ) / (QZ.mapMaxZ - QZ.mapMinZ)]
+    function Vh(hh, bh, Bh) {
+      return [100 * (Bh.mapMaxX - hh) / (Bh.mapMaxX - Bh.mapMinX), 100 * (bh - Bh.mapMinZ) / (Bh.mapMaxZ - Bh.mapMinZ)]
     }
 
-    function GZ(ZZ, fZ, QZ, GZ) {
-      const [pZ, yZ] = sZ(ZZ, fZ, GZ), rZ = aZ.h - QZ;
-      return {
-        rotation: rZ,
-        transform: `rotate(${rZ}rad) translate(-${pZ}%, -${yZ}%)`
-      }
+    function kh(hh) {
+      return xh.e - hh
+    }
+
+    function Oh(hh) {
+      let {
+        left: bh,
+        top: Bh,
+        rotation: xh
+      } = hh;
+      return `rotate(${xh}rad) translate(-${bh}%, -${Bh}%)`
     }
   },
-  65973: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => aZ,
-      i: () => yZ,
-      k: () => sZ
+  65985: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => xh,
+      i: () => vh,
+      k: () => Vh
     });
-    const aZ = 1 / .6;
+    const xh = 1 / .6;
 
-    function sZ(ZZ, fZ, QZ) {
+    function Vh(hh, bh, Bh) {
       return {
-        at: ZZ,
-        colours: [fZ, QZ],
+        at: hh,
+        colours: [bh, Bh],
         alpha: arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1
       }
     }
-    const GZ = {
+    const kh = {
       kind: "smokePuff"
     };
 
-    function pZ(ZZ) {
+    function Oh(hh) {
       const [
-        [fZ, QZ, aZ],
-        [sZ, GZ, pZ]
-      ] = ZZ.colours, [yZ, rZ] = "number" === typeof ZZ.alpha ? [ZZ.alpha, ZZ.alpha] : ZZ.alpha, NZ = {
-        minColor: [fZ, QZ, aZ, yZ],
-        maxColor: [sZ, GZ, pZ, rZ]
-      }, gZ = [{
+        [bh, Bh, xh],
+        [Vh, kh, Oh]
+      ] = hh.colours, [vh, Zh] = "number" === typeof hh.alpha ? [hh.alpha, hh.alpha] : hh.alpha, Rh = {
+        minColor: [bh, Bh, xh, vh],
+        maxColor: [Vh, kh, Oh, Zh]
+      }, nh = [{
         timeFraction: 0,
-        ...NZ
+        ...Rh
       }];
-      return ZZ.hold && gZ.push({
-        timeFraction: ZZ.hold,
-        ...NZ
-      }), gZ.push({
+      return hh.hold && nh.push({
+        timeFraction: hh.hold,
+        ...Rh
+      }), nh.push({
         timeFraction: 1,
-        minColor: [fZ, QZ, aZ, 0],
-        maxColor: [sZ, GZ, pZ, 0]
-      }), gZ
+        minColor: [bh, Bh, xh, 0],
+        maxColor: [Vh, kh, Oh, 0]
+      }), nh
     }
-    class yZ {
-      constructor(ZZ, fZ, QZ) {
-        this.style = ZZ, this.capacity = fZ, this.half = QZ, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class vh {
+      constructor(hh, bh, Bh) {
+        this.style = hh, this.capacity = bh, this.half = Bh, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(ZZ, fZ, QZ) {
-        var aZ;
-        let sZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (QZ === this.lastFrame) return !1;
-        if (this.lastFrame = QZ, this.hidden) return !0;
+      emit(hh, bh, Bh) {
+        var xh;
+        let Vh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (Bh === this.lastFrame) return !1;
+        if (this.lastFrame = Bh, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const GZ = null !== (aZ = this.particles) && void 0 !== aZ ? aZ : this.make(ZZ, fZ, QZ);
-        return GZ && (GZ.moveTo(fZ, this.half), GZ.emit(sZ)), !0
+        const kh = null !== (xh = this.particles) && void 0 !== xh ? xh : this.make(hh, bh, Bh);
+        return kh && (kh.moveTo(bh, this.half), kh.emit(Vh)), !0
       }
-      make(ZZ, fZ, QZ) {
-        if (QZ - this.failedFrame < this.retryFrames && QZ >= this.failedFrame) return null;
-        const sZ = ZZ.createParticles(function(ZZ, fZ) {
-          var QZ, sZ;
+      make(hh, bh, Bh) {
+        if (Bh - this.failedFrame < this.retryFrames && Bh >= this.failedFrame) return null;
+        const Vh = hh.createParticles(function(hh, bh) {
+          var Bh, Vh;
           return {
-            texture: null !== (QZ = ZZ.texture) && void 0 !== QZ ? QZ : ZZ.soft ? GZ : "square_particle",
-            capacity: fZ,
-            minLifeTime: ZZ.life[0] / aZ,
-            maxLifeTime: ZZ.life[1] / aZ,
-            minEmitPower: ZZ.power[0] * aZ,
-            maxEmitPower: ZZ.power[1] * aZ,
-            minSize: ZZ.size[0],
-            maxSize: ZZ.size[1],
+            texture: null !== (Bh = hh.texture) && void 0 !== Bh ? Bh : hh.soft ? kh : "square_particle",
+            capacity: bh,
+            minLifeTime: hh.life[0] / xh,
+            maxLifeTime: hh.life[1] / xh,
+            minEmitPower: hh.power[0] * xh,
+            maxEmitPower: hh.power[1] * xh,
+            minSize: hh.size[0],
+            maxSize: hh.size[1],
             emitRate: 0,
-            gravity: [0, ZZ.lift * aZ * aZ, 0],
-            dir1: [-ZZ.spread, 1, -ZZ.spread],
-            dir2: [ZZ.spread, 1, ZZ.spread],
-            colorGradients: ZZ.ramp ? (sZ = ZZ.ramp, sZ.map((ZZ => {
+            gravity: [0, hh.lift * xh * xh, 0],
+            dir1: [-hh.spread, 1, -hh.spread],
+            dir2: [hh.spread, 1, hh.spread],
+            colorGradients: hh.ramp ? (Vh = hh.ramp, Vh.map((hh => {
               let {
-                at: fZ,
+                at: bh,
                 colours: [
-                  [QZ, aZ, sZ],
-                  [GZ, pZ, yZ]
+                  [Bh, xh, Vh],
+                  [kh, Oh, vh]
                 ],
-                alpha: rZ
-              } = ZZ;
+                alpha: Zh
+              } = hh;
               return {
-                timeFraction: fZ,
-                minColor: [QZ, aZ, sZ, rZ],
-                maxColor: [GZ, pZ, yZ, rZ]
+                timeFraction: bh,
+                minColor: [Bh, xh, Vh, Zh],
+                maxColor: [kh, Oh, vh, Zh]
               }
-            }))) : pZ(ZZ),
-            blendMode: ZZ.blendMode,
-            shrinkFrom: ZZ.shrinkFrom
+            }))) : Oh(hh),
+            blendMode: hh.blendMode,
+            shrinkFrom: hh.shrinkFrom
           }
         }(this.style, this.capacity), {
-          pos: fZ,
+          pos: bh,
           half: this.half
         });
-        return sZ.isLive() ? (this.retryFrames = 0, this.particles = sZ, sZ) : (sZ.dispose(), this.failedFrame = QZ, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return Vh.isLive() ? (this.retryFrames = 0, this.particles = Vh, Vh) : (Vh.dispose(), this.failedFrame = Bh, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var ZZ;
-        null === (ZZ = this.particles) || void 0 === ZZ || ZZ.stop(), this.particles = null, this.retryFrames = 0
+        var hh;
+        null === (hh = this.particles) || void 0 === hh || hh.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  66547: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => sZ
+  66506: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Vh
     });
-    var aZ = QZ(116);
-    class sZ {
-      constructor(ZZ, fZ) {
-        this.api = ZZ, this.style = fZ, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, aZ.isMobile)() ? fZ.touch : fZ.desktop;
+    var xh = Bh(87);
+    class Vh {
+      constructor(hh, bh) {
+        this.api = hh, this.style = bh, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, xh.isMobile)() ? bh.touch : bh.desktop;
         const {
-          half: QZ,
-          low: sZ,
-          high: GZ
-        } = fZ.box;
-        this.boxHalfExtents = [QZ, (GZ - sZ) / 2, QZ]
+          half: Bh,
+          low: Vh,
+          high: kh
+        } = bh.box;
+        this.boxHalfExtents = [Bh, (kh - Vh) / 2, Bh]
       }
-      onAfterRender(ZZ) {
-        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const QZ = performance.now(),
-          aZ = 0 === this.lastMs ? 0 : Math.min(QZ - this.lastMs, 250) / 1e3;
-        this.lastMs = QZ;
+      onAfterRender(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const Bh = performance.now(),
+          xh = 0 === this.lastMs ? 0 : Math.min(Bh - this.lastMs, 250) / 1e3;
+        this.lastMs = Bh;
         const {
-          half: sZ,
-          low: GZ,
-          high: pZ
-        } = this.style.box, yZ = Math.hypot(ZZ[0] - this.last[0], ZZ[1] - this.last[1], ZZ[2] - this.last[2]) > sZ;
-        if (this.last[0] = ZZ[0], this.last[1] = ZZ[1], this.last[2] = ZZ[2], yZ && this.dispose(), (yZ || QZ >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = QZ + 250, this.roofed = this.hasRoof(ZZ)), !this.api.particlesEnabled()) return void this.dispose();
-        const rZ = this.tier.perS * fZ;
-        if (this.roofed || rZ <= 0) return void(this.budget = 0);
-        const NZ = this.at;
-        let gZ;
-        NZ[0] = ZZ[0], NZ[1] = ZZ[1] + (GZ + pZ) / 2, NZ[2] = ZZ[2], this.system ? (this.budget = Math.min(this.budget + rZ * aZ, rZ / 4), gZ = Math.floor(this.budget), this.budget -= gZ) : (this.system = this.api.createParticles({
+          half: Vh,
+          low: kh,
+          high: Oh
+        } = this.style.box, vh = Math.hypot(hh[0] - this.last[0], hh[1] - this.last[1], hh[2] - this.last[2]) > Vh;
+        if (this.last[0] = hh[0], this.last[1] = hh[1], this.last[2] = hh[2], vh && this.dispose(), (vh || Bh >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = Bh + 250, this.roofed = this.hasRoof(hh)), !this.api.particlesEnabled()) return void this.dispose();
+        const Zh = this.tier.perS * bh;
+        if (this.roofed || Zh <= 0) return void(this.budget = 0);
+        const Rh = this.at;
+        let nh;
+        Rh[0] = hh[0], Rh[1] = hh[1] + (kh + Oh) / 2, Rh[2] = hh[2], this.system ? (this.budget = Math.min(this.budget + Zh * xh, Zh / 4), nh = Math.floor(this.budget), this.budget -= nh) : (this.system = this.api.createParticles({
           ...this.style.particles,
           capacity: this.tier.capacity,
           emitRate: 0
         }, {
-          pos: NZ,
+          pos: Rh,
           half: this.boxHalfExtents
-        }), gZ = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), gZ > 0 && (this.system.moveTo(NZ, this.boxHalfExtents), this.system.emit(gZ))
+        }), nh = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), nh > 0 && (this.system.moveTo(Rh, this.boxHalfExtents), this.system.emit(nh))
       }
       isRoofed() {
         return this.roofed
       }
       dispose() {
-        var ZZ;
-        null === (ZZ = this.system) || void 0 === ZZ || ZZ.dispose(), this.system = null
+        var hh;
+        null === (hh = this.system) || void 0 === hh || hh.dispose(), this.system = null
       }
-      hasRoof(ZZ) {
-        let [fZ, QZ, aZ] = ZZ;
-        const sZ = Math.floor(fZ),
-          GZ = Math.floor(aZ);
-        let pZ = 0;
-        for (let yZ = Math.floor(QZ) + 1; yZ <= Math.floor(QZ) + this.style.box.high; yZ++)
-          if (pZ = this.api.isSolidToPlayerBlockId(this.api.getBlockId(sZ, yZ, GZ)) ? pZ + 1 : 0, pZ >= this.style.roofThickness) return !0;
+      hasRoof(hh) {
+        let [bh, Bh, xh] = hh;
+        const Vh = Math.floor(bh),
+          kh = Math.floor(xh);
+        let Oh = 0;
+        for (let vh = Math.floor(Bh) + 1; vh <= Math.floor(Bh) + this.style.box.high; vh++)
+          if (Oh = this.api.isSolidToPlayerBlockId(this.api.getBlockId(Vh, vh, kh)) ? Oh + 1 : 0, Oh >= this.style.roofThickness) return !0;
         return !1
       }
     }
   },
-  66555: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => IZ,
-      f: () => rZ
+  66515: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => oh,
+      g: () => Zh
     });
-    var aZ = QZ(3988),
-      sZ = QZ(65973);
+    var xh = Bh(4609),
+      Vh = Bh(65985);
 
-    function GZ(ZZ, fZ, QZ, aZ) {
-      let [sZ, GZ, pZ] = ZZ;
+    function kh(hh, bh, Bh, xh) {
+      let [Vh, kh, Oh] = hh;
       return [{
         timeFraction: 0,
-        minColor: [sZ, GZ, pZ, 0]
+        minColor: [Vh, kh, Oh, 0]
       }, {
-        timeFraction: QZ,
-        minColor: [sZ, GZ, pZ, fZ]
+        timeFraction: Bh,
+        minColor: [Vh, kh, Oh, bh]
       }, {
-        timeFraction: aZ,
-        minColor: [sZ, GZ, pZ, fZ]
+        timeFraction: xh,
+        minColor: [Vh, kh, Oh, bh]
       }, {
         timeFraction: 1,
-        minColor: [sZ, GZ, pZ, 0]
+        minColor: [Vh, kh, Oh, 0]
       }]
     }
-    const pZ = [8, 12],
-      yZ = .3,
-      rZ = {
+    const Oh = [8, 12],
+      vh = .3,
+      Zh = {
         box: {
           half: 20,
           low: -2,
@@ -3522,24 +3529,24 @@ export const modules = {
           texture: {
             kind: "smokePuff"
           },
-          minLifeTime: pZ[0] / sZ.e,
-          maxLifeTime: pZ[1] / sZ.e,
-          minEmitPower: 1.1 * sZ.e * .8,
-          maxEmitPower: 1.1 * sZ.e * 1.2,
+          minLifeTime: Oh[0] / Vh.e,
+          maxLifeTime: Oh[1] / Vh.e,
+          minEmitPower: 1.1 * Vh.e * .8,
+          maxEmitPower: 1.1 * Vh.e * 1.2,
           minSize: .05,
           maxSize: .13,
           gravity: [0, 0, 0],
           dir1: [-.3, -1, -.3],
-          dir2: [yZ, -1, yZ],
-          colorGradients: GZ([245, 250, 255], .9, .12, .85),
-          blendMode: aZ.d.Standard
+          dir2: [vh, -1, vh],
+          colorGradients: kh([245, 250, 255], .9, .12, .85),
+          blendMode: xh.b.Standard
         },
         prefill: !0,
         roofThickness: 4
       },
-      NZ = [.9, 1.2],
-      gZ = [.04, .1],
-      IZ = {
+      Rh = [.9, 1.2],
+      nh = [.04, .1],
+      oh = {
         box: {
           half: 16,
           low: -2,
@@ -3555,17 +3562,17 @@ export const modules = {
         },
         particles: {
           texture: "square_particle",
-          minLifeTime: NZ[0] / sZ.e,
-          maxLifeTime: NZ[1] / sZ.e,
-          minEmitPower: 14 * sZ.e * .9,
-          maxEmitPower: 14 * sZ.e * 1.1,
+          minLifeTime: Rh[0] / Vh.e,
+          maxLifeTime: Rh[1] / Vh.e,
+          minEmitPower: 14 * Vh.e * .9,
+          maxEmitPower: 14 * Vh.e * 1.1,
           minSize: .04,
           maxSize: .07,
           gravity: [0, 0, 0],
-          dir1: [gZ[0], -1, gZ[0]],
-          dir2: [gZ[1], -1, gZ[1]],
-          colorGradients: GZ([190, 210, 235], .6, .08, .9),
-          blendMode: aZ.d.Standard
+          dir1: [nh[0], -1, nh[0]],
+          dir2: [nh[1], -1, nh[1]],
+          colorGradients: kh([190, 210, 235], .6, .08, .9),
+          blendMode: xh.b.Standard
         },
         prefill: !1,
         roofThickness: 1
@@ -3573,4 +3580,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

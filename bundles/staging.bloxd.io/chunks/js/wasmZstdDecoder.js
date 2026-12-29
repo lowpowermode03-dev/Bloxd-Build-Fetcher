@@ -1,375 +1,375 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var ZZ = __webpack_require__.u,
-        fZ = __webpack_require__.e,
-        QZ = {},
-        aZ = {};
-      __webpack_require__.u = function(fZ) {
-        return ZZ(fZ) + (QZ.hasOwnProperty(fZ) ? "?" + QZ[fZ] : "")
-      }, __webpack_require__.e = function(sZ) {
-        return fZ(sZ).catch((function(fZ) {
-          var GZ = aZ.hasOwnProperty(sZ) ? aZ[sZ] : 4;
-          if (GZ < 1) {
-            var pZ = ZZ(sZ);
-            if (fZ.message = "Loading chunk " + sZ + " failed after 4 retries.\n(" + pZ + ")", fZ.request = pZ, QZ[sZ] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete aZ[sZ]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === fZ.code) {
-              var yZ = __webpack_require__.miniCssF(sZ);
-              fZ.message = fZ.message.replace("Loading chunk", "Loading CSS chunk").replace(pZ, yZ), fZ.request = yZ, "function" === typeof reportError ? reportError(fZ) : console.error(fZ);
-              var rZ = [];
-              return __webpack_require__.f.j(sZ, rZ), Promise.all(rZ)
+      var hh = __webpack_require__.u,
+        bh = __webpack_require__.e,
+        Bh = {},
+        xh = {};
+      __webpack_require__.u = function(bh) {
+        return hh(bh) + (Bh.hasOwnProperty(bh) ? "?" + Bh[bh] : "")
+      }, __webpack_require__.e = function(Vh) {
+        return bh(Vh).catch((function(bh) {
+          var kh = xh.hasOwnProperty(Vh) ? xh[Vh] : 4;
+          if (kh < 1) {
+            var Oh = hh(Vh);
+            if (bh.message = "Loading chunk " + Vh + " failed after 4 retries.\n(" + Oh + ")", bh.request = Oh, Bh[Vh] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete xh[Vh]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === bh.code) {
+              var vh = __webpack_require__.miniCssF(Vh);
+              bh.message = bh.message.replace("Loading chunk", "Loading CSS chunk").replace(Oh, vh), bh.request = vh, "function" === typeof reportError ? reportError(bh) : console.error(bh);
+              var Zh = [];
+              return __webpack_require__.f.j(Vh, Zh), Promise.all(Zh)
             }
-            throw fZ
+            throw bh
           }
-          return new Promise((function(ZZ) {
-            var fZ = 4 - GZ + 1;
+          return new Promise((function(hh) {
+            var bh = 4 - kh + 1;
             setTimeout((function() {
-              var fZ = "cache-bust=" + Date.now();
-              QZ[sZ] = fZ, aZ[sZ] = GZ - 1, ZZ(__webpack_require__.e(sZ))
-            }), function(ZZ) {
-              return 500 * Math.pow(2, ZZ)
-            }(fZ))
+              var bh = "cache-bust=" + Date.now();
+              Bh[Vh] = bh, xh[Vh] = kh - 1, hh(__webpack_require__.e(Vh))
+            }), function(hh) {
+              return 500 * Math.pow(2, hh)
+            }(bh))
           }))
         }))
       }
     }
   })();
 
-  function ZZ(ZZ) {
-    return ZZ instanceof Error ? ZZ.message : String(ZZ)
+  function hh(hh) {
+    return hh instanceof Error ? hh.message : String(hh)
   }
-  const fZ = ArrayBuffer,
-    QZ = Uint8Array,
-    aZ = Uint16Array,
-    sZ = Int16Array,
-    GZ = Int32Array,
-    pZ = (ZZ, fZ, aZ) => {
-      if (QZ.prototype.slice) return QZ.prototype.slice.call(ZZ, fZ, aZ);
-      (null == fZ || fZ < 0) && (fZ = 0), (null == aZ || aZ > ZZ.length) && (aZ = ZZ.length);
-      const sZ = new QZ(aZ - fZ);
-      return sZ.set(ZZ.subarray(fZ, aZ)), sZ
+  const bh = ArrayBuffer,
+    Bh = Uint8Array,
+    xh = Uint16Array,
+    Vh = Int16Array,
+    kh = Int32Array,
+    Oh = (hh, bh, xh) => {
+      if (Bh.prototype.slice) return Bh.prototype.slice.call(hh, bh, xh);
+      (null == bh || bh < 0) && (bh = 0), (null == xh || xh > hh.length) && (xh = hh.length);
+      const Vh = new Bh(xh - bh);
+      return Vh.set(hh.subarray(bh, xh)), Vh
     },
-    yZ = (ZZ, fZ, aZ, sZ) => {
-      if (QZ.prototype.fill) return QZ.prototype.fill.call(ZZ, fZ, aZ, sZ);
-      for ((null == aZ || aZ < 0) && (aZ = 0), (null == sZ || sZ > ZZ.length) && (sZ = ZZ.length); aZ < sZ; ++aZ) ZZ[aZ] = fZ;
-      return ZZ
+    vh = (hh, bh, xh, Vh) => {
+      if (Bh.prototype.fill) return Bh.prototype.fill.call(hh, bh, xh, Vh);
+      for ((null == xh || xh < 0) && (xh = 0), (null == Vh || Vh > hh.length) && (Vh = hh.length); xh < Vh; ++xh) hh[xh] = bh;
+      return hh
     },
-    rZ = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    NZ = (ZZ, fZ, QZ) => {
-      const aZ = new Error(fZ || rZ[ZZ]);
-      if (aZ.code = ZZ, Error.captureStackTrace && Error.captureStackTrace(aZ, NZ), !QZ) throw aZ;
-      return aZ
+    Zh = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    Rh = (hh, bh, Bh) => {
+      const xh = new Error(bh || Zh[hh]);
+      if (xh.code = hh, Error.captureStackTrace && Error.captureStackTrace(xh, Rh), !Bh) throw xh;
+      return xh
     },
-    gZ = (ZZ, fZ, QZ) => {
-      let aZ = 0,
-        sZ = 0;
-      for (; aZ < QZ; ++aZ) sZ |= ZZ[fZ++] << (aZ << 3);
-      return sZ
+    nh = (hh, bh, Bh) => {
+      let xh = 0,
+        Vh = 0;
+      for (; xh < Bh; ++xh) Vh |= hh[bh++] << (xh << 3);
+      return Vh
     },
-    IZ = (ZZ, fZ) => {
-      const aZ = ZZ[0] | ZZ[1] << 8 | ZZ[2] << 16;
-      if (3126568 == aZ && 253 == ZZ[3]) {
-        const aZ = ZZ[4],
-          sZ = aZ >> 5 & 1,
-          pZ = aZ >> 2 & 1,
-          yZ = 3 & aZ,
-          rZ = aZ >> 6;
-        8 & aZ && NZ(0);
-        let IZ = 6 - sZ;
-        const CZ = 3 == yZ ? 4 : yZ,
-          KZ = gZ(ZZ, IZ, CZ);
-        IZ += CZ;
-        const vZ = rZ ? 1 << rZ : sZ,
-          uZ = gZ(ZZ, IZ, vZ) + (1 == rZ && 256);
-        let qZ = uZ;
-        if (!sZ) {
-          const fZ = 1 << 10 + (ZZ[5] >> 3);
-          qZ = fZ + (fZ >> 3) * (7 & ZZ[5])
+    oh = (hh, bh) => {
+      const xh = hh[0] | hh[1] << 8 | hh[2] << 16;
+      if (3126568 == xh && 253 == hh[3]) {
+        const xh = hh[4],
+          Vh = xh >> 5 & 1,
+          Oh = xh >> 2 & 1,
+          vh = 3 & xh,
+          Zh = xh >> 6;
+        8 & xh && Rh(0);
+        let oh = 6 - Vh;
+        const Wh = 3 == vh ? 4 : vh,
+          Th = nh(hh, oh, Wh);
+        oh += Wh;
+        const Hh = Zh ? 1 << Zh : Vh,
+          th = nh(hh, oh, Hh) + (1 == Zh && 256);
+        let fh = th;
+        if (!Vh) {
+          const bh = 1 << 10 + (hh[5] >> 3);
+          fh = bh + (bh >> 3) * (7 & hh[5])
         }
-        qZ > 2145386496 && NZ(1);
-        const zZ = new QZ((1 == fZ ? uZ || qZ : fZ ? 0 : qZ) + 12);
-        return zZ[0] = 1, zZ[4] = 4, zZ[8] = 8, {
-          b: IZ + vZ,
+        fh > 2145386496 && Rh(1);
+        const Xh = new Bh((1 == bh ? th || fh : bh ? 0 : fh) + 12);
+        return Xh[0] = 1, Xh[4] = 4, Xh[8] = 8, {
+          b: oh + Hh,
           y: 0,
           l: 0,
-          d: KZ,
-          w: fZ && 1 != fZ ? fZ : zZ.subarray(12),
-          e: qZ,
-          o: new GZ(zZ.buffer, 0, 3),
-          u: uZ,
-          c: pZ,
-          m: Math.min(131072, qZ)
+          d: Th,
+          w: bh && 1 != bh ? bh : Xh.subarray(12),
+          e: fh,
+          o: new kh(Xh.buffer, 0, 3),
+          u: th,
+          c: Oh,
+          m: Math.min(131072, fh)
         }
       }
-      if (25481893 == (aZ >> 4 | ZZ[3] << 20)) return 8 + (((sZ = ZZ)[pZ = 4] | sZ[pZ + 1] << 8 | sZ[pZ + 2] << 16 | sZ[pZ + 3] << 24) >>> 0);
-      var sZ, pZ;
-      NZ(0)
+      if (25481893 == (xh >> 4 | hh[3] << 20)) return 8 + (((Vh = hh)[Oh = 4] | Vh[Oh + 1] << 8 | Vh[Oh + 2] << 16 | Vh[Oh + 3] << 24) >>> 0);
+      var Vh, Oh;
+      Rh(0)
     },
-    CZ = ZZ => {
-      let fZ = 0;
-      for (; 1 << fZ <= ZZ; ++fZ);
-      return fZ - 1
+    Wh = hh => {
+      let bh = 0;
+      for (; 1 << bh <= hh; ++bh);
+      return bh - 1
     },
-    KZ = (ZZ, GZ, pZ) => {
-      let yZ = 4 + (GZ << 3);
-      const rZ = 5 + (15 & ZZ[GZ]);
-      rZ > pZ && NZ(3);
-      const gZ = 1 << rZ;
-      let IZ = gZ,
-        KZ = -1,
-        vZ = -1,
-        uZ = -1,
-        qZ = gZ;
-      const zZ = new fZ(512 + (gZ << 2)),
-        hZ = new sZ(zZ, 0, 256),
-        oZ = new aZ(zZ, 0, 256),
-        nZ = new aZ(zZ, 512, gZ),
-        JZ = 512 + (gZ << 1),
-        cZ = new QZ(zZ, JZ, gZ),
-        bZ = new QZ(zZ, JZ + gZ);
-      for (; KZ < 255 && IZ > 0;) {
-        const fZ = CZ(IZ + 1),
-          QZ = yZ >> 3,
-          aZ = (1 << fZ + 1) - 1;
-        let sZ = (ZZ[QZ] | ZZ[QZ + 1] << 8 | ZZ[QZ + 2] << 16) >> (7 & yZ) & aZ;
-        const GZ = (1 << fZ) - 1,
-          pZ = aZ - IZ - 1,
-          rZ = sZ & GZ;
-        if (rZ < pZ ? (yZ += fZ, sZ = rZ) : (yZ += fZ + 1, sZ > GZ && (sZ -= pZ)), hZ[++KZ] = --sZ, -1 == sZ ? (IZ += sZ, cZ[--qZ] = KZ) : IZ -= sZ, !sZ)
+    Th = (hh, kh, Oh) => {
+      let vh = 4 + (kh << 3);
+      const Zh = 5 + (15 & hh[kh]);
+      Zh > Oh && Rh(3);
+      const nh = 1 << Zh;
+      let oh = nh,
+        Th = -1,
+        Hh = -1,
+        th = -1,
+        fh = nh;
+      const Xh = new bh(512 + (nh << 2)),
+        Kh = new Vh(Xh, 0, 256),
+        mh = new xh(Xh, 0, 256),
+        wh = new xh(Xh, 512, nh),
+        lh = 512 + (nh << 1),
+        Ch = new Bh(Xh, lh, nh),
+        ih = new Bh(Xh, lh + nh);
+      for (; Th < 255 && oh > 0;) {
+        const bh = Wh(oh + 1),
+          Bh = vh >> 3,
+          xh = (1 << bh + 1) - 1;
+        let Vh = (hh[Bh] | hh[Bh + 1] << 8 | hh[Bh + 2] << 16) >> (7 & vh) & xh;
+        const kh = (1 << bh) - 1,
+          Oh = xh - oh - 1,
+          Zh = Vh & kh;
+        if (Zh < Oh ? (vh += bh, Vh = Zh) : (vh += bh + 1, Vh > kh && (Vh -= Oh)), Kh[++Th] = --Vh, -1 == Vh ? (oh += Vh, Ch[--fh] = Th) : oh -= Vh, !Vh)
           do {
-            const fZ = yZ >> 3;
-            vZ = (ZZ[fZ] | ZZ[fZ + 1] << 8) >> (7 & yZ) & 3, yZ += 2, KZ += vZ
-          } while (3 == vZ)
-      }(KZ > 255 || IZ) && NZ(0);
-      let AZ = 0;
-      const WZ = (gZ >> 1) + (gZ >> 3) + 3,
-        SZ = gZ - 1;
-      for (let fZ = 0; fZ <= KZ; ++fZ) {
-        const ZZ = hZ[fZ];
-        if (ZZ < 1) oZ[fZ] = -ZZ;
+            const bh = vh >> 3;
+            Hh = (hh[bh] | hh[bh + 1] << 8) >> (7 & vh) & 3, vh += 2, Th += Hh
+          } while (3 == Hh)
+      }(Th > 255 || oh) && Rh(0);
+      let Yh = 0;
+      const Qh = (nh >> 1) + (nh >> 3) + 3,
+        Lh = nh - 1;
+      for (let bh = 0; bh <= Th; ++bh) {
+        const hh = Kh[bh];
+        if (hh < 1) mh[bh] = -hh;
         else
-          for (uZ = 0; uZ < ZZ; ++uZ) {
-            cZ[AZ] = fZ;
+          for (th = 0; th < hh; ++th) {
+            Ch[Yh] = bh;
             do {
-              AZ = AZ + WZ & SZ
-            } while (AZ >= qZ)
+              Yh = Yh + Qh & Lh
+            } while (Yh >= fh)
           }
       }
-      for (AZ && NZ(0), uZ = 0; uZ < gZ; ++uZ) {
-        const ZZ = oZ[cZ[uZ]]++,
-          fZ = bZ[uZ] = rZ - CZ(ZZ);
-        nZ[uZ] = (ZZ << fZ) - gZ
+      for (Yh && Rh(0), th = 0; th < nh; ++th) {
+        const hh = mh[Ch[th]]++,
+          bh = ih[th] = Zh - Wh(hh);
+        wh[th] = (hh << bh) - nh
       }
-      return [yZ + 7 >> 3, {
-        b: rZ,
-        s: cZ,
-        n: bZ,
-        t: nZ
+      return [vh + 7 >> 3, {
+        b: Zh,
+        s: Ch,
+        n: ih,
+        t: wh
       }]
     },
-    vZ = KZ(new QZ([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    uZ = KZ(new QZ([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    qZ = KZ(new QZ([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    zZ = (ZZ, fZ) => {
-      const QZ = ZZ.length,
-        aZ = new GZ(QZ);
-      for (let sZ = 0; sZ < QZ; ++sZ) aZ[sZ] = fZ, fZ += 1 << ZZ[sZ];
-      return aZ
+    Hh = Th(new Bh([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    th = Th(new Bh([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    fh = Th(new Bh([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    Xh = (hh, bh) => {
+      const Bh = hh.length,
+        xh = new kh(Bh);
+      for (let Vh = 0; Vh < Bh; ++Vh) xh[Vh] = bh, bh += 1 << hh[Vh];
+      return xh
     },
-    hZ = new QZ(new GZ([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    oZ = zZ(hZ, 0),
-    nZ = new QZ(new GZ([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    JZ = zZ(nZ, 3),
-    cZ = (ZZ, fZ, QZ) => {
-      const aZ = ZZ.length,
-        sZ = fZ.length,
-        GZ = ZZ[aZ - 1],
-        pZ = (1 << QZ.b) - 1,
-        yZ = -QZ.b;
-      GZ || NZ(0);
-      let rZ = 0,
-        gZ = QZ.b,
-        IZ = (aZ << 3) - 8 + CZ(GZ) - gZ,
-        KZ = -1;
-      for (; IZ > yZ && KZ < sZ;) {
-        const aZ = IZ >> 3;
-        rZ = (rZ << gZ | (ZZ[aZ] | ZZ[aZ + 1] << 8 | ZZ[aZ + 2] << 16) >> (7 & IZ)) & pZ, fZ[++KZ] = QZ.s[rZ], IZ -= gZ = QZ.n[rZ]
+    Kh = new Bh(new kh([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    mh = Xh(Kh, 0),
+    wh = new Bh(new kh([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    lh = Xh(wh, 3),
+    Ch = (hh, bh, Bh) => {
+      const xh = hh.length,
+        Vh = bh.length,
+        kh = hh[xh - 1],
+        Oh = (1 << Bh.b) - 1,
+        vh = -Bh.b;
+      kh || Rh(0);
+      let Zh = 0,
+        nh = Bh.b,
+        oh = (xh << 3) - 8 + Wh(kh) - nh,
+        Th = -1;
+      for (; oh > vh && Th < Vh;) {
+        const xh = oh >> 3;
+        Zh = (Zh << nh | (hh[xh] | hh[xh + 1] << 8 | hh[xh + 2] << 16) >> (7 & oh)) & Oh, bh[++Th] = Bh.s[Zh], oh -= nh = Bh.n[Zh]
       }
-      IZ == yZ && KZ + 1 == sZ || NZ(0)
+      oh == vh && Th + 1 == Vh || Rh(0)
     },
-    bZ = (ZZ, fZ, QZ) => {
-      let aZ = 6;
-      const sZ = fZ.length + 3 >> 2,
-        GZ = sZ << 1,
-        pZ = sZ + GZ;
-      cZ(ZZ.subarray(aZ, aZ += ZZ[0] | ZZ[1] << 8), fZ.subarray(0, sZ), QZ), cZ(ZZ.subarray(aZ, aZ += ZZ[2] | ZZ[3] << 8), fZ.subarray(sZ, GZ), QZ), cZ(ZZ.subarray(aZ, aZ += ZZ[4] | ZZ[5] << 8), fZ.subarray(GZ, pZ), QZ), cZ(ZZ.subarray(aZ), fZ.subarray(pZ), QZ)
+    ih = (hh, bh, Bh) => {
+      let xh = 6;
+      const Vh = bh.length + 3 >> 2,
+        kh = Vh << 1,
+        Oh = Vh + kh;
+      Ch(hh.subarray(xh, xh += hh[0] | hh[1] << 8), bh.subarray(0, Vh), Bh), Ch(hh.subarray(xh, xh += hh[2] | hh[3] << 8), bh.subarray(Vh, kh), Bh), Ch(hh.subarray(xh, xh += hh[4] | hh[5] << 8), bh.subarray(kh, Oh), Bh), Ch(hh.subarray(xh), bh.subarray(Oh), Bh)
     },
-    AZ = (ZZ, fZ, sZ) => {
-      let GZ = fZ.b;
-      const rZ = ZZ[GZ],
-        gZ = rZ >> 1 & 3;
-      fZ.l = 1 & rZ;
-      const IZ = rZ >> 3 | ZZ[GZ + 1] << 5 | ZZ[GZ + 2] << 13,
-        zZ = (GZ += 3) + IZ;
-      if (1 == gZ) {
-        if (GZ >= ZZ.length) return;
-        return fZ.b = GZ + 1, sZ ? (yZ(sZ, ZZ[GZ], fZ.y, fZ.y += IZ), sZ) : yZ(new QZ(IZ), ZZ[GZ])
+    Yh = (hh, bh, Vh) => {
+      let kh = bh.b;
+      const Zh = hh[kh],
+        nh = Zh >> 1 & 3;
+      bh.l = 1 & Zh;
+      const oh = Zh >> 3 | hh[kh + 1] << 5 | hh[kh + 2] << 13,
+        Xh = (kh += 3) + oh;
+      if (1 == nh) {
+        if (kh >= hh.length) return;
+        return bh.b = kh + 1, Vh ? (vh(Vh, hh[kh], bh.y, bh.y += oh), Vh) : vh(new Bh(oh), hh[kh])
       }
-      if (!(zZ > ZZ.length)) {
-        if (0 == gZ) return fZ.b = zZ, sZ ? (sZ.set(ZZ.subarray(GZ, zZ), fZ.y), fZ.y += IZ, sZ) : pZ(ZZ, GZ, zZ);
-        if (2 == gZ) {
-          const rZ = ZZ[GZ],
-            gZ = 3 & rZ,
-            IZ = rZ >> 2 & 3;
-          let AZ = rZ >> 4,
-            WZ = 0,
-            SZ = 0;
-          gZ < 2 ? 1 & IZ ? AZ |= ZZ[++GZ] << 4 | (2 & IZ && ZZ[++GZ] << 12) : AZ = rZ >> 3 : (SZ = IZ, IZ < 2 ? (AZ |= (63 & ZZ[++GZ]) << 4, WZ = ZZ[GZ] >> 6 | ZZ[++GZ] << 2) : 2 == IZ ? (AZ |= ZZ[++GZ] << 4 | (3 & ZZ[++GZ]) << 12, WZ = ZZ[GZ] >> 2 | ZZ[++GZ] << 6) : (AZ |= ZZ[++GZ] << 4 | (63 & ZZ[++GZ]) << 12, WZ = ZZ[GZ] >> 6 | ZZ[++GZ] << 2 | ZZ[++GZ] << 10)), ++GZ;
-          let LZ = sZ ? sZ.subarray(fZ.y, fZ.y + fZ.m) : new QZ(fZ.m),
-            eZ = LZ.length - AZ;
-          if (eZ < 0 && NZ(0), 0 == gZ) LZ.set(ZZ.subarray(GZ, GZ += AZ), eZ);
-          else if (1 == gZ) yZ(LZ, ZZ[GZ++], eZ);
+      if (!(Xh > hh.length)) {
+        if (0 == nh) return bh.b = Xh, Vh ? (Vh.set(hh.subarray(kh, Xh), bh.y), bh.y += oh, Vh) : Oh(hh, kh, Xh);
+        if (2 == nh) {
+          const Zh = hh[kh],
+            nh = 3 & Zh,
+            oh = Zh >> 2 & 3;
+          let Yh = Zh >> 4,
+            Qh = 0,
+            Lh = 0;
+          nh < 2 ? 1 & oh ? Yh |= hh[++kh] << 4 | (2 & oh && hh[++kh] << 12) : Yh = Zh >> 3 : (Lh = oh, oh < 2 ? (Yh |= (63 & hh[++kh]) << 4, Qh = hh[kh] >> 6 | hh[++kh] << 2) : 2 == oh ? (Yh |= hh[++kh] << 4 | (3 & hh[++kh]) << 12, Qh = hh[kh] >> 2 | hh[++kh] << 6) : (Yh |= hh[++kh] << 4 | (63 & hh[++kh]) << 12, Qh = hh[kh] >> 6 | hh[++kh] << 2 | hh[++kh] << 10)), ++kh;
+          let ph = Vh ? Vh.subarray(bh.y, bh.y + bh.m) : new Bh(bh.m),
+            dh = ph.length - Yh;
+          if (dh < 0 && Rh(0), 0 == nh) ph.set(hh.subarray(kh, kh += Yh), dh);
+          else if (1 == nh) vh(ph, hh[kh++], dh);
           else {
-            let sZ = fZ.h;
-            if (2 == gZ) {
-              const pZ = ((ZZ, fZ) => {
-                let sZ = 0,
-                  GZ = -1;
-                const pZ = new QZ(292),
-                  rZ = ZZ[fZ],
-                  gZ = pZ.subarray(0, 256),
-                  IZ = pZ.subarray(256, 268),
-                  vZ = new aZ(pZ.buffer, 268);
-                if (rZ < 128) {
-                  const [QZ, aZ] = KZ(ZZ, fZ + 1, 6), sZ = QZ << 3, pZ = ZZ[fZ += rZ];
-                  pZ || NZ(0);
-                  let yZ = 0,
-                    IZ = 0,
-                    vZ = aZ.b,
-                    uZ = vZ,
-                    qZ = (++fZ << 3) - 8 + CZ(pZ);
-                  for (; GZ > 254 && NZ(0), qZ -= vZ, !(qZ < sZ);) {
-                    let fZ = qZ >> 3;
-                    if (yZ += (ZZ[fZ] | ZZ[fZ + 1] << 8) >> (7 & qZ) & (1 << vZ) - 1, gZ[++GZ] = aZ.s[yZ], qZ -= uZ, qZ < sZ) break;
-                    fZ = qZ >> 3, IZ += (ZZ[fZ] | ZZ[fZ + 1] << 8) >> (7 & qZ) & (1 << uZ) - 1, gZ[++GZ] = aZ.s[IZ], vZ = aZ.n[yZ], yZ = aZ.t[yZ], uZ = aZ.n[IZ], IZ = aZ.t[IZ]
-                  }++GZ > 255 && NZ(0)
+            let Vh = bh.h;
+            if (2 == nh) {
+              const Oh = ((hh, bh) => {
+                let Vh = 0,
+                  kh = -1;
+                const Oh = new Bh(292),
+                  Zh = hh[bh],
+                  nh = Oh.subarray(0, 256),
+                  oh = Oh.subarray(256, 268),
+                  Hh = new xh(Oh.buffer, 268);
+                if (Zh < 128) {
+                  const [Bh, xh] = Th(hh, bh + 1, 6), Vh = Bh << 3, Oh = hh[bh += Zh];
+                  Oh || Rh(0);
+                  let vh = 0,
+                    oh = 0,
+                    Hh = xh.b,
+                    th = Hh,
+                    fh = (++bh << 3) - 8 + Wh(Oh);
+                  for (; kh > 254 && Rh(0), fh -= Hh, !(fh < Vh);) {
+                    let bh = fh >> 3;
+                    if (vh += (hh[bh] | hh[bh + 1] << 8) >> (7 & fh) & (1 << Hh) - 1, nh[++kh] = xh.s[vh], fh -= th, fh < Vh) break;
+                    bh = fh >> 3, oh += (hh[bh] | hh[bh + 1] << 8) >> (7 & fh) & (1 << th) - 1, nh[++kh] = xh.s[oh], Hh = xh.n[vh], vh = xh.t[vh], th = xh.n[oh], oh = xh.t[oh]
+                  }++kh > 255 && Rh(0)
                 } else {
-                  for (GZ = rZ - 127; sZ < GZ; sZ += 2) {
-                    const QZ = ZZ[++fZ];
-                    gZ[sZ] = QZ >> 4, gZ[sZ + 1] = 15 & QZ
-                  }++fZ
+                  for (kh = Zh - 127; Vh < kh; Vh += 2) {
+                    const Bh = hh[++bh];
+                    nh[Vh] = Bh >> 4, nh[Vh + 1] = 15 & Bh
+                  }++bh
                 }
-                let uZ = 0;
-                for (sZ = 0; sZ < GZ; ++sZ) {
-                  const ZZ = gZ[sZ];
-                  ZZ > 11 && NZ(0), uZ += ZZ && 1 << ZZ - 1
+                let th = 0;
+                for (Vh = 0; Vh < kh; ++Vh) {
+                  const hh = nh[Vh];
+                  hh > 11 && Rh(0), th += hh && 1 << hh - 1
                 }
-                const qZ = CZ(uZ) + 1,
-                  zZ = 1 << qZ,
-                  hZ = zZ - uZ;
-                for (hZ & hZ - 1 && NZ(0), gZ[GZ++] = CZ(hZ) + 1, sZ = 0; sZ < GZ; ++sZ) {
-                  const ZZ = gZ[sZ];
-                  ++IZ[gZ[sZ] = ZZ && qZ + 1 - ZZ]
+                const fh = Wh(th) + 1,
+                  Xh = 1 << fh,
+                  Kh = Xh - th;
+                for (Kh & Kh - 1 && Rh(0), nh[kh++] = Wh(Kh) + 1, Vh = 0; Vh < kh; ++Vh) {
+                  const hh = nh[Vh];
+                  ++oh[nh[Vh] = hh && fh + 1 - hh]
                 }
-                const oZ = new QZ(zZ << 1),
-                  nZ = oZ.subarray(0, zZ),
-                  JZ = oZ.subarray(zZ);
-                for (vZ[qZ] = 0, sZ = qZ; sZ > 0; --sZ) {
-                  const ZZ = vZ[sZ];
-                  yZ(JZ, sZ, ZZ, vZ[sZ - 1] = ZZ + IZ[sZ] * (1 << qZ - sZ))
+                const mh = new Bh(Xh << 1),
+                  wh = mh.subarray(0, Xh),
+                  lh = mh.subarray(Xh);
+                for (Hh[fh] = 0, Vh = fh; Vh > 0; --Vh) {
+                  const hh = Hh[Vh];
+                  vh(lh, Vh, hh, Hh[Vh - 1] = hh + oh[Vh] * (1 << fh - Vh))
                 }
-                for (vZ[0] != zZ && NZ(0), sZ = 0; sZ < GZ; ++sZ) {
-                  const ZZ = gZ[sZ];
-                  if (ZZ) {
-                    const fZ = vZ[ZZ];
-                    yZ(nZ, sZ, fZ, vZ[ZZ] = fZ + (1 << qZ - ZZ))
+                for (Hh[0] != Xh && Rh(0), Vh = 0; Vh < kh; ++Vh) {
+                  const hh = nh[Vh];
+                  if (hh) {
+                    const bh = Hh[hh];
+                    vh(wh, Vh, bh, Hh[hh] = bh + (1 << fh - hh))
                   }
                 }
-                return [fZ, {
-                  n: JZ,
-                  b: qZ,
-                  s: nZ
+                return [bh, {
+                  n: lh,
+                  b: fh,
+                  s: wh
                 }]
-              })(ZZ, GZ);
-              WZ += GZ - (GZ = pZ[0]), fZ.h = sZ = pZ[1]
-            } else sZ || NZ(0);
-            (SZ ? bZ : cZ)(ZZ.subarray(GZ, GZ += WZ), LZ.subarray(eZ), sZ)
+              })(hh, kh);
+              Qh += kh - (kh = Oh[0]), bh.h = Vh = Oh[1]
+            } else Vh || Rh(0);
+            (Lh ? ih : Ch)(hh.subarray(kh, kh += Qh), ph.subarray(dh), Vh)
           }
-          let MZ = ZZ[GZ++];
-          if (MZ) {
-            255 == MZ ? MZ = 32512 + (ZZ[GZ++] | ZZ[GZ++] << 8) : MZ > 127 && (MZ = MZ - 128 << 8 | ZZ[GZ++]);
-            const yZ = ZZ[GZ++];
-            3 & yZ && NZ(0);
-            const rZ = [uZ, qZ, vZ];
-            for (let sZ = 2; sZ > -1; --sZ) {
-              const pZ = yZ >> 2 + (sZ << 1) & 3;
-              if (1 == pZ) {
-                const fZ = new QZ([0, 0, ZZ[GZ++]]);
-                rZ[sZ] = {
-                  s: fZ.subarray(2, 3),
-                  n: fZ.subarray(0, 1),
-                  t: new aZ(fZ.buffer, 0, 1),
+          let Ih = hh[kh++];
+          if (Ih) {
+            255 == Ih ? Ih = 32512 + (hh[kh++] | hh[kh++] << 8) : Ih > 127 && (Ih = Ih - 128 << 8 | hh[kh++]);
+            const vh = hh[kh++];
+            3 & vh && Rh(0);
+            const Zh = [th, fh, Hh];
+            for (let Vh = 2; Vh > -1; --Vh) {
+              const Oh = vh >> 2 + (Vh << 1) & 3;
+              if (1 == Oh) {
+                const bh = new Bh([0, 0, hh[kh++]]);
+                Zh[Vh] = {
+                  s: bh.subarray(2, 3),
+                  n: bh.subarray(0, 1),
+                  t: new xh(bh.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == pZ ? [GZ, rZ[sZ]] = KZ(ZZ, GZ, 9 - (1 & sZ)) : 3 == pZ && (fZ.t || NZ(0), rZ[sZ] = fZ.t[sZ])
+              } else 2 == Oh ? [kh, Zh[Vh]] = Th(hh, kh, 9 - (1 & Vh)) : 3 == Oh && (bh.t || Rh(0), Zh[Vh] = bh.t[Vh])
             }
-            const [gZ, IZ, cZ] = fZ.t = rZ, bZ = ZZ[zZ - 1];
-            bZ || NZ(0);
-            let AZ = (zZ << 3) - 8 + CZ(bZ) - cZ.b,
-              WZ = AZ >> 3,
-              SZ = 0,
-              XZ = (ZZ[WZ] | ZZ[WZ + 1] << 8) >> (7 & AZ) & (1 << cZ.b) - 1;
-            WZ = (AZ -= IZ.b) >> 3;
-            let dZ = (ZZ[WZ] | ZZ[WZ + 1] << 8) >> (7 & AZ) & (1 << IZ.b) - 1;
-            WZ = (AZ -= gZ.b) >> 3;
-            let EZ = (ZZ[WZ] | ZZ[WZ + 1] << 8) >> (7 & AZ) & (1 << gZ.b) - 1;
-            for (++MZ; --MZ;) {
-              const QZ = cZ.s[XZ],
-                aZ = cZ.n[XZ],
-                sZ = gZ.s[EZ],
-                GZ = gZ.n[EZ],
-                pZ = IZ.s[dZ],
-                yZ = IZ.n[dZ];
-              WZ = (AZ -= pZ) >> 3;
-              const rZ = 1 << pZ;
-              let CZ = rZ + ((ZZ[WZ] | ZZ[WZ + 1] << 8 | ZZ[WZ + 2] << 16 | ZZ[WZ + 3] << 24) >>> (7 & AZ) & rZ - 1);
-              WZ = (AZ -= nZ[sZ]) >> 3;
-              let KZ = JZ[sZ] + ((ZZ[WZ] | ZZ[WZ + 1] << 8 | ZZ[WZ + 2] << 16) >> (7 & AZ) & (1 << nZ[sZ]) - 1);
-              WZ = (AZ -= hZ[QZ]) >> 3;
-              const vZ = oZ[QZ] + ((ZZ[WZ] | ZZ[WZ + 1] << 8 | ZZ[WZ + 2] << 16) >> (7 & AZ) & (1 << hZ[QZ]) - 1);
-              if ((AZ < 0 || eZ + vZ > LZ.length || SZ + vZ + KZ > LZ.length) && NZ(0), WZ = (AZ -= aZ) >> 3, XZ = cZ.t[XZ] + ((ZZ[WZ] | ZZ[WZ + 1] << 8) >> (7 & AZ) & (1 << aZ) - 1), WZ = (AZ -= GZ) >> 3, EZ = gZ.t[EZ] + ((ZZ[WZ] | ZZ[WZ + 1] << 8) >> (7 & AZ) & (1 << GZ) - 1), WZ = (AZ -= yZ) >> 3, dZ = IZ.t[dZ] + ((ZZ[WZ] | ZZ[WZ + 1] << 8) >> (7 & AZ) & (1 << yZ) - 1), CZ > 3) fZ.o[2] = fZ.o[1], fZ.o[1] = fZ.o[0], fZ.o[0] = CZ -= 3;
+            const [nh, oh, Ch] = bh.t = Zh, ih = hh[Xh - 1];
+            ih || Rh(0);
+            let Yh = (Xh << 3) - 8 + Wh(ih) - Ch.b,
+              Qh = Yh >> 3,
+              Lh = 0,
+              Jh = (hh[Qh] | hh[Qh + 1] << 8) >> (7 & Yh) & (1 << Ch.b) - 1;
+            Qh = (Yh -= oh.b) >> 3;
+            let Sh = (hh[Qh] | hh[Qh + 1] << 8) >> (7 & Yh) & (1 << oh.b) - 1;
+            Qh = (Yh -= nh.b) >> 3;
+            let ah = (hh[Qh] | hh[Qh + 1] << 8) >> (7 & Yh) & (1 << nh.b) - 1;
+            for (++Ih; --Ih;) {
+              const Bh = Ch.s[Jh],
+                xh = Ch.n[Jh],
+                Vh = nh.s[ah],
+                kh = nh.n[ah],
+                Oh = oh.s[Sh],
+                vh = oh.n[Sh];
+              Qh = (Yh -= Oh) >> 3;
+              const Zh = 1 << Oh;
+              let Wh = Zh + ((hh[Qh] | hh[Qh + 1] << 8 | hh[Qh + 2] << 16 | hh[Qh + 3] << 24) >>> (7 & Yh) & Zh - 1);
+              Qh = (Yh -= wh[Vh]) >> 3;
+              let Th = lh[Vh] + ((hh[Qh] | hh[Qh + 1] << 8 | hh[Qh + 2] << 16) >> (7 & Yh) & (1 << wh[Vh]) - 1);
+              Qh = (Yh -= Kh[Bh]) >> 3;
+              const Hh = mh[Bh] + ((hh[Qh] | hh[Qh + 1] << 8 | hh[Qh + 2] << 16) >> (7 & Yh) & (1 << Kh[Bh]) - 1);
+              if ((Yh < 0 || dh + Hh > ph.length || Lh + Hh + Th > ph.length) && Rh(0), Qh = (Yh -= xh) >> 3, Jh = Ch.t[Jh] + ((hh[Qh] | hh[Qh + 1] << 8) >> (7 & Yh) & (1 << xh) - 1), Qh = (Yh -= kh) >> 3, ah = nh.t[ah] + ((hh[Qh] | hh[Qh + 1] << 8) >> (7 & Yh) & (1 << kh) - 1), Qh = (Yh -= vh) >> 3, Sh = oh.t[Sh] + ((hh[Qh] | hh[Qh + 1] << 8) >> (7 & Yh) & (1 << vh) - 1), Wh > 3) bh.o[2] = bh.o[1], bh.o[1] = bh.o[0], bh.o[0] = Wh -= 3;
               else {
-                const ZZ = CZ - (0 != vZ);
-                ZZ ? (CZ = 3 == ZZ ? fZ.o[0] - 1 : fZ.o[ZZ], ZZ > 1 && (fZ.o[2] = fZ.o[1]), fZ.o[1] = fZ.o[0], fZ.o[0] = CZ) : CZ = fZ.o[0]
+                const hh = Wh - (0 != Hh);
+                hh ? (Wh = 3 == hh ? bh.o[0] - 1 : bh.o[hh], hh > 1 && (bh.o[2] = bh.o[1]), bh.o[1] = bh.o[0], bh.o[0] = Wh) : Wh = bh.o[0]
               }
-              for (let ZZ = 0; ZZ < vZ; ++ZZ) LZ[SZ + ZZ] = LZ[eZ + ZZ];
-              SZ += vZ, eZ += vZ;
-              let uZ = SZ - CZ;
-              if (uZ < 0) {
-                let ZZ = -uZ;
-                const QZ = fZ.e + uZ;
-                QZ < 0 && NZ(4), ZZ > KZ && (ZZ = KZ);
-                for (let aZ = 0; aZ < ZZ; ++aZ) LZ[SZ + aZ] = fZ.w[QZ + aZ];
-                SZ += ZZ, KZ -= ZZ, uZ = 0
+              for (let hh = 0; hh < Hh; ++hh) ph[Lh + hh] = ph[dh + hh];
+              Lh += Hh, dh += Hh;
+              let th = Lh - Wh;
+              if (th < 0) {
+                let hh = -th;
+                const Bh = bh.e + th;
+                Bh < 0 && Rh(4), hh > Th && (hh = Th);
+                for (let xh = 0; xh < hh; ++xh) ph[Lh + xh] = bh.w[Bh + xh];
+                Lh += hh, Th -= hh, th = 0
               }
-              for (let ZZ = 0; ZZ < KZ; ++ZZ) LZ[SZ + ZZ] = LZ[uZ + ZZ];
-              SZ += KZ
+              for (let hh = 0; hh < Th; ++hh) ph[Lh + hh] = ph[th + hh];
+              Lh += Th
             }
-            if (SZ != eZ)
-              for (; eZ < LZ.length;) LZ[SZ++] = LZ[eZ++];
-            else SZ = LZ.length;
-            sZ ? fZ.y += SZ : LZ = pZ(LZ, 0, SZ)
-          } else if (sZ) {
-            if (fZ.y += AZ, eZ)
-              for (let ZZ = 0; ZZ < AZ; ++ZZ) LZ[ZZ] = LZ[eZ + ZZ]
-          } else eZ && (LZ = pZ(LZ, eZ));
-          return fZ.b = zZ, LZ
+            if (Lh != dh)
+              for (; dh < ph.length;) ph[Lh++] = ph[dh++];
+            else Lh = ph.length;
+            Vh ? bh.y += Lh : ph = Oh(ph, 0, Lh)
+          } else if (Vh) {
+            if (bh.y += Yh, dh)
+              for (let hh = 0; hh < Yh; ++hh) ph[hh] = ph[dh + hh]
+          } else dh && (ph = Oh(ph, dh));
+          return bh.b = Xh, ph
         }
-        NZ(2)
+        Rh(2)
       }
     };
-  class WZ {
+  class Qh {
     output = null;
     decoded = 0;
     done = !1;
@@ -378,102 +378,102 @@
     held = 0;
     needed = 18;
     size;
-    constructor(ZZ) {
-      this.size = ZZ
+    constructor(hh) {
+      this.size = hh
     }
-    push(ZZ) {
+    push(hh) {
       if (this.done) return;
-      if (this.parts.push(ZZ), this.held += ZZ.length, this.held < this.needed) return;
-      const fZ = ((ZZ, fZ) => {
-        if (1 == ZZ.length) return ZZ[0];
-        const aZ = new QZ(fZ);
-        for (let QZ = 0, sZ = 0; QZ < ZZ.length; ++QZ) {
-          const fZ = ZZ[QZ];
-          aZ.set(fZ, sZ), sZ += fZ.length
+      if (this.parts.push(hh), this.held += hh.length, this.held < this.needed) return;
+      const bh = ((hh, bh) => {
+        if (1 == hh.length) return hh[0];
+        const xh = new Bh(bh);
+        for (let Bh = 0, Vh = 0; Bh < hh.length; ++Bh) {
+          const bh = hh[Bh];
+          xh.set(bh, Vh), Vh += bh.length
         }
-        return aZ
+        return xh
       })(this.parts, this.held);
-      let aZ = this.st;
-      if (!aZ) {
-        const ZZ = IZ(fZ, new QZ(0));
-        "number" != typeof ZZ && ZZ.u === this.size || NZ(0, `not a zstd frame of ${this.size} bytes`), aZ = this.st = IZ(fZ, 1), aZ.e = 0, this.output = aZ.w
+      let xh = this.st;
+      if (!xh) {
+        const hh = oh(bh, new Bh(0));
+        "number" != typeof hh && hh.u === this.size || Rh(0, `not a zstd frame of ${this.size} bytes`), xh = this.st = oh(bh, 1), xh.e = 0, this.output = xh.w
       }
       for (;;) {
-        const ZZ = fZ.length - aZ.b;
-        if (ZZ < 3) {
+        const hh = bh.length - xh.b;
+        if (hh < 3) {
           this.needed = 3;
           break
         }
-        const QZ = fZ[aZ.b],
-          sZ = QZ >> 1 & 3;
-        3 == sZ && NZ(2);
-        const GZ = QZ >> 3 | fZ[aZ.b + 1] << 5 | fZ[aZ.b + 2] << 13;
-        GZ > aZ.m && NZ(0), 0 == sZ && aZ.y + GZ > aZ.u && NZ(0);
-        const pZ = 1 == sZ ? 4 : 3 + GZ;
-        if (ZZ < pZ) {
-          this.needed = pZ;
+        const Bh = bh[xh.b],
+          Vh = Bh >> 1 & 3;
+        3 == Vh && Rh(2);
+        const kh = Bh >> 3 | bh[xh.b + 1] << 5 | bh[xh.b + 2] << 13;
+        kh > xh.m && Rh(0), 0 == Vh && xh.y + kh > xh.u && Rh(0);
+        const Oh = 1 == Vh ? 4 : 3 + kh;
+        if (hh < Oh) {
+          this.needed = Oh;
           break
         }
-        if (AZ(fZ, aZ, aZ.w) || NZ(5), aZ.e = aZ.y, (aZ.y > aZ.u || aZ.l && aZ.y != aZ.u) && NZ(0), aZ.l) {
+        if (Yh(bh, xh, xh.w) || Rh(5), xh.e = xh.y, (xh.y > xh.u || xh.l && xh.y != xh.u) && Rh(0), xh.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = aZ.y;
-      const sZ = fZ.subarray(aZ.b);
-      this.parts = sZ.length ? [sZ] : [], this.held = sZ.length, aZ.b = 0
+      this.decoded = xh.y;
+      const Vh = bh.subarray(xh.b);
+      this.parts = Vh.length ? [Vh] : [], this.held = Vh.length, xh.b = 0
     }
   }
-  class SZ {
+  class Lh {
     post;
     href = "";
-    sC = null;
+    WW = null;
     given = 0;
     stopped = !1;
-    constructor(ZZ) {
-      this.post = ZZ
+    constructor(hh) {
+      this.post = hh
     }
-    take(fZ) {
+    take(bh) {
       if (!this.stopped) try {
-        this.answer(fZ)
-      } catch (QZ) {
-        this.stop(QZ instanceof RangeError ? `out of memory decoding ${this.href}: ${ZZ(QZ)}` : `${this.href} did not decode: ${ZZ(QZ)}`)
+        this.answer(bh)
+      } catch (Bh) {
+        this.stop(Bh instanceof RangeError ? `out of memory decoding ${this.href}: ${hh(Bh)}` : `${this.href} did not decode: ${hh(Bh)}`)
       }
     }
-    answer(ZZ) {
-      if (null === this.sC) {
-        const [fZ, QZ] = ZZ;
-        return this.href = fZ, void(this.sC = new WZ(QZ))
+    answer(hh) {
+      if (null === this.WW) {
+        const [bh, Bh] = hh;
+        return this.href = bh, void(this.WW = new Qh(Bh))
       }
-      if (null === ZZ) return void this.stop(`${this.href} ended before its module did`);
-      const fZ = this.sC;
-      fZ.push(ZZ);
+      if (null === hh) return void this.stop(`${this.href} ended before its module did`);
+      const bh = this.WW;
+      bh.push(hh);
       const {
-        output: QZ,
-        decoded: aZ
-      } = fZ;
-      if (null !== QZ && aZ > this.given) {
-        const ZZ = QZ.slice(this.given, aZ).buffer;
-        this.given = aZ, this.post(ZZ, [ZZ])
+        output: Bh,
+        decoded: xh
+      } = bh;
+      if (null !== Bh && xh > this.given) {
+        const hh = Bh.slice(this.given, xh).buffer;
+        this.given = xh, this.post(hh, [hh])
       }
-      fZ.done && this.stop(!0)
+      bh.done && this.stop(!0)
     }
-    stop(ZZ) {
-      this.stopped = !0, this.post(ZZ)
+    stop(hh) {
+      this.stopped = !0, this.post(hh)
     }
   }
-  const LZ = globalThis.WorkerGlobalScope;
-  if (void 0 !== LZ && globalThis instanceof LZ) {
-    const ZZ = globalThis,
-      fZ = new SZ((function(fZ) {
-        let QZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        ZZ.postMessage(fZ, QZ)
+  const ph = globalThis.WorkerGlobalScope;
+  if (void 0 !== ph && globalThis instanceof ph) {
+    const hh = globalThis,
+      bh = new Lh((function(bh) {
+        let Bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        hh.postMessage(bh, Bh)
       }));
-    ZZ.addEventListener("message", (ZZ => {
+    hh.addEventListener("message", (hh => {
       let {
-        data: QZ
-      } = ZZ;
-      fZ.take(QZ)
+        data: Bh
+      } = hh;
+      bh.take(Bh)
     }))
   }
 })();

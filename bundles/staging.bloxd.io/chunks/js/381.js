@@ -1,35 +1,176 @@
 export const id = 381;
 export const ids = [381];
 export const modules = {
-  55613: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => pZ
+  55712: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      _TGATextureLoader: () => vh
     });
-    var aZ = QZ(43843);
-    const sZ = "helperFunctions",
-      GZ = "const float PI=3.1415926535897932384626433832795;const float TWO_PI=6.283185307179586;const float HALF_PI=1.5707963267948966;const float RECIPROCAL_PI=0.3183098861837907;const float RECIPROCAL_PI2=0.15915494309189535;const float RECIPROCAL_PI4=0.07957747154594767;const float HALF_MIN=5.96046448e-08; \nconst float LinearEncodePowerApprox=2.2;const float GammaEncodePowerApprox=1.0/LinearEncodePowerApprox;const vec3 LuminanceEncodeApprox=vec3(0.2126,0.7152,0.0722);const float Epsilon=0.0000001;\n#define saturate(x) clamp(x,0.0,1.0)\n#define absEps(x) abs(x)+Epsilon\n#define maxEps(x) max(x,Epsilon)\n#define saturateEps(x) clamp(x,Epsilon,1.0)\nmat3 transposeMat3(mat3 inMatrix) {vec3 i0=inMatrix[0];vec3 i1=inMatrix[1];vec3 i2=inMatrix[2];mat3 outMatrix=mat3(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nmat3 inverseMat3(mat3 inMatrix) {float a00=inMatrix[0][0],a01=inMatrix[0][1],a02=inMatrix[0][2];float a10=inMatrix[1][0],a11=inMatrix[1][1],a12=inMatrix[1][2];float a20=inMatrix[2][0],a21=inMatrix[2][1],a22=inMatrix[2][2];float b01=a22*a11-a12*a21;float b11=-a22*a10+a12*a20;float b21=a21*a10-a11*a20;float det=a00*b01+a01*b11+a02*b21;return mat3(b01,(-a22*a01+a02*a21),(a12*a01-a02*a11),\nb11,(a22*a00-a02*a20),(-a12*a00+a02*a10),\nb21,(-a21*a00+a01*a20),(a11*a00-a01*a10))/det;}\n#if USE_EXACT_SRGB_CONVERSIONS\nvec3 toLinearSpaceExact(vec3 color)\n{vec3 nearZeroSection=0.0773993808*color;vec3 remainingSection=pow(0.947867299*(color+vec3(0.055)),vec3(2.4));\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.04045)));\n#else\nreturn\nvec3(\ncolor.r<=0.04045 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.04045 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.04045 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\nvec3 toGammaSpaceExact(vec3 color)\n{vec3 nearZeroSection=12.92*color;vec3 remainingSection=1.055*pow(color,vec3(0.41666))-vec3(0.055);\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.0031308)));\n#else\nreturn\nvec3(\ncolor.r<=0.0031308 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.0031308 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.0031308 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\n#endif\nfloat toLinearSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=0.0773993808*color;float remainingSection=pow(0.947867299*(color+0.055),2.4);return color<=0.04045 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nvec3 toLinearSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3(LinearEncodePowerApprox));\n#endif\n}\nvec4 toLinearSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfloat toGammaSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=12.92*color;float remainingSection=1.055*pow(color,0.41666)-0.055;return color<=0.0031308 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,GammaEncodePowerApprox);\n#endif\n}\nvec3 toGammaSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3(GammaEncodePowerApprox));\n#endif\n}\nvec4 toGammaSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfloat square(float value)\n{return value*value;}\nvec3 square(vec3 value)\n{return value*value;}\nfloat pow5(float value) {float sq=value*value;return sq*sq*value;}\nvec3 double_refract(vec3 I,vec3 N,float eta) {vec3 Tfront=refract(I,N,1.0/eta);vec3 Nback=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfloat getLuminanceUnclamped(vec3 color)\n{return dot(color,LuminanceEncodeApprox);}\nfloat getLuminance(vec3 color)\n{return saturate(getLuminanceUnclamped(color));}\nfloat getRand(vec2 seed) {return fract(sin(dot(seed.xy ,vec2(12.9898,78.233)))*43758.5453);}\nfloat dither(vec2 seed,float varianceAmount) {float rand=getRand(seed);float normVariance=varianceAmount/255.0;float dither=mix(-normVariance,normVariance,rand);return dither;}\nconst float rgbdMaxRange=255.;vec4 toRGBD(vec3 color) {float maxRGB=maxEps(max(color.r,max(color.g,color.b)));float D =max(rgbdMaxRange/maxRGB,1.);D =saturate(floor(D)/255.);vec3 rgb=color.rgb*D;rgb=toGammaSpace(rgb);return vec4(saturate(rgb),D);}\nvec3 fromRGBD(vec4 rgbd) {rgbd.rgb=toLinearSpace(rgbd.rgb);return rgbd.rgb/rgbd.a;}\nvec3 parallaxCorrectNormal( vec3 vertexPos,vec3 origVec,vec3 cubeSize,vec3 cubePos ) {vec3 invOrigVec=vec3(1.)/origVec;vec3 halfSize=cubeSize*0.5;vec3 intersecAtMaxPlane=(cubePos+halfSize-vertexPos)*invOrigVec;vec3 intersecAtMinPlane=(cubePos-halfSize-vertexPos)*invOrigVec;vec3 largestIntersec=max(intersecAtMaxPlane,intersecAtMinPlane);float distance=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);vec3 intersectPositionWS=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nvec3 equirectangularToCubemapDirection(vec2 uv) {float longitude=uv.x*TWO_PI-PI;float latitude=HALF_PI-uv.y*PI;vec3 direction;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfloat sqrtClamped(float value) {return sqrt(max(value,0.));}\nfloat avg(vec3 value) {return dot(value,vec3(0.333333333));}\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nprecision highp int;uint extractBits(uint value,int offset,int width) {return (value>>offset) & ((1u<<width)-1u);}\nint onlyBitPosition(uint value) {return (floatBitsToInt(float(value))>>23)-0x7f;}\nvec3 singleScatterToMultiScatterAlbedo(vec3 rho_ss) {vec3 s=sqrt(max(vec3(1.0)-rho_ss,vec3(0.0)));return (vec3(1.0)-s)*(vec3(1.0)-vec3(0.139)*s)/(vec3(1.0)+vec3(1.17)*s);}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return 1.0-s*s;}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms,float aniso) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return (1.0-s*s)/maxEps(1.0-aniso*s*s);}\nfloat min3(vec3 v) {return min(v.x,min(v.y,v.z));}\nfloat max3(vec3 v) {return max(v.x,max(v.y,v.z));}\nfloat uint2float(uint i) {return uintBitsToFloat(0x3F800000u | (i>>9u))-1.0;}\nvec2 plasticSequence(const uint rstate) {return vec2(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n#endif\n";
-    aZ.c.IncludesShadersStore[sZ] || (aZ.c.IncludesShadersStore[sZ] = GZ);
-    const pZ = {
-      name: sZ,
-      shader: GZ
+    var xh = Bh(43759);
+
+    function Vh(hh) {
+      let bh = 0;
+      return {
+        id_length: hh[bh++],
+        colormap_type: hh[bh++],
+        image_type: hh[bh++],
+        colormap_index: hh[bh++] | hh[bh++] << 8,
+        colormap_length: hh[bh++] | hh[bh++] << 8,
+        colormap_size: hh[bh++],
+        origin: [hh[bh++] | hh[bh++] << 8, hh[bh++] | hh[bh++] << 8],
+        width: hh[bh++] | hh[bh++] << 8,
+        height: hh[bh++] | hh[bh++] << 8,
+        pixel_size: hh[bh++],
+        flags: hh[17]
+      }
     }
-  },
-  66998: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      rgbdDecodePixelShader: () => rZ
-    });
-    var aZ = QZ(43843),
-      sZ = QZ(55613);
-    const GZ = "rgbdDecodePixelShader",
-      pZ = "varying vec2 vUV;uniform sampler2D textureSampler;\n#include<helperFunctions>\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) \n{gl_FragColor=vec4(fromRGBD(texture2D(textureSampler,vUV)),1.0);}";
-    aZ.c.ShadersStore[GZ] || (aZ.c.ShadersStore[GZ] = pZ);
-    const yZ = [sZ.b];
-    for (const NZ of yZ) aZ.c.IncludesShadersStore[NZ.name] || (aZ.c.IncludesShadersStore[NZ.name] = NZ.shader);
-    const rZ = {
-      name: GZ,
-      shader: pZ
+
+    function kh(hh, bh) {
+      if (bh.length < 19) return void xh.c.Error("Unable to load TGA file - Not enough data to contain header");
+      let Bh = 18;
+      const kh = Vh(bh);
+      if (kh.id_length + Bh > bh.length) return void xh.c.Error("Unable to load TGA file - Not enough data");
+      Bh += kh.id_length;
+      let vh, Zh = !1,
+        Rh = !1,
+        nh = !1;
+      switch (kh.image_type) {
+        case 9:
+          Zh = !0;
+        case 1:
+          Rh = !0;
+          break;
+        case 10:
+          Zh = !0;
+        case 2:
+          break;
+        case 11:
+          Zh = !0;
+        case 3:
+          nh = !0
+      }
+      const oh = kh.pixel_size >> 3,
+        Wh = kh.width * kh.height * oh;
+      let Th, Hh, th, fh, Xh, Kh, mh;
+      if (Rh && (Th = bh.subarray(Bh, Bh += kh.colormap_length * (kh.colormap_size >> 3))), Zh) {
+        let hh, xh, Vh;
+        vh = new Uint8Array(Wh);
+        let kh = 0;
+        const Oh = new Uint8Array(oh);
+        for (; Bh < Wh && kh < Wh;)
+          if (hh = bh[Bh++], xh = 1 + (127 & hh), 128 & hh) {
+            for (Vh = 0; Vh < oh; ++Vh) Oh[Vh] = bh[Bh++];
+            for (Vh = 0; Vh < xh; ++Vh) vh.set(Oh, kh + Vh * oh);
+            kh += oh * xh
+          } else {
+            for (xh *= oh, Vh = 0; Vh < xh; ++Vh) vh[kh + Vh] = bh[Bh++];
+            kh += xh
+          }
+      } else vh = bh.subarray(Bh, Bh + (Rh ? kh.width * kh.height : Wh));
+      switch ((48 & kh.flags) >> 4) {
+        default:
+        case 2:
+          Hh = 0, fh = 1, mh = kh.width, th = 0, Xh = 1, Kh = kh.height;
+          break;
+        case 0:
+          Hh = 0, fh = 1, mh = kh.width, th = kh.height - 1, Xh = -1, Kh = -1;
+          break;
+        case 3:
+          Hh = kh.width - 1, fh = -1, mh = -1, th = 0, Xh = 1, Kh = kh.height;
+          break;
+        case 1:
+          Hh = kh.width - 1, fh = -1, mh = -1, th = kh.height - 1, Xh = -1, Kh = -1
+      }
+      const wh = "_getImageData" + (nh ? "Grey" : "") + kh.pixel_size + "bits",
+        lh = Oh[wh](kh, Th, vh, th, Xh, Kh, Hh, fh, mh);
+      hh.NK()._uploadDataToTextureDirectly(hh, lh)
+    }
+    const Oh = {
+      GetTGAHeader: Vh,
+      UploadContent: kh,
+      _getImageData8bits: function(hh, bh, Bh, xh, Vh, kh, Oh, vh, Zh) {
+        const Rh = Bh,
+          nh = bh,
+          oh = hh.width,
+          Wh = hh.height;
+        let Th, Hh, th, fh = 0;
+        const Xh = new Uint8Array(oh * Wh * 4);
+        for (th = xh; th !== kh; th += Vh)
+          for (Hh = Oh; Hh !== Zh; Hh += vh, fh++) Th = Rh[fh], Xh[4 * (Hh + oh * th) + 3] = 255, Xh[4 * (Hh + oh * th) + 2] = nh[3 * Th + 0], Xh[4 * (Hh + oh * th) + 1] = nh[3 * Th + 1], Xh[4 * (Hh + oh * th) + 0] = nh[3 * Th + 2];
+        return Xh
+      },
+      _getImageData16bits: function(hh, bh, Bh, xh, Vh, kh, Oh, vh, Zh) {
+        const Rh = Bh,
+          nh = hh.width,
+          oh = hh.height;
+        let Wh, Th, Hh, th = 0;
+        const fh = new Uint8Array(nh * oh * 4);
+        for (Hh = xh; Hh !== kh; Hh += Vh)
+          for (Th = Oh; Th !== Zh; Th += vh, th += 2) {
+            Wh = Rh[th + 0] + (Rh[th + 1] << 8);
+            const hh = 255 * ((31744 & Wh) >> 10) / 31 | 0,
+              bh = 255 * ((992 & Wh) >> 5) / 31 | 0,
+              Bh = 255 * (31 & Wh) / 31 | 0;
+            fh[4 * (Th + nh * Hh) + 0] = hh, fh[4 * (Th + nh * Hh) + 1] = bh, fh[4 * (Th + nh * Hh) + 2] = Bh, fh[4 * (Th + nh * Hh) + 3] = 32768 & Wh ? 0 : 255
+          }
+        return fh
+      },
+      _getImageData24bits: function(hh, bh, Bh, xh, Vh, kh, Oh, vh, Zh) {
+        const Rh = Bh,
+          nh = hh.width,
+          oh = hh.height;
+        let Wh, Th, Hh = 0;
+        const th = new Uint8Array(nh * oh * 4);
+        for (Th = xh; Th !== kh; Th += Vh)
+          for (Wh = Oh; Wh !== Zh; Wh += vh, Hh += 3) th[4 * (Wh + nh * Th) + 3] = 255, th[4 * (Wh + nh * Th) + 2] = Rh[Hh + 0], th[4 * (Wh + nh * Th) + 1] = Rh[Hh + 1], th[4 * (Wh + nh * Th) + 0] = Rh[Hh + 2];
+        return th
+      },
+      _getImageData32bits: function(hh, bh, Bh, xh, Vh, kh, Oh, vh, Zh) {
+        const Rh = Bh,
+          nh = hh.width,
+          oh = hh.height;
+        let Wh, Th, Hh = 0;
+        const th = new Uint8Array(nh * oh * 4);
+        for (Th = xh; Th !== kh; Th += Vh)
+          for (Wh = Oh; Wh !== Zh; Wh += vh, Hh += 4) th[4 * (Wh + nh * Th) + 2] = Rh[Hh + 0], th[4 * (Wh + nh * Th) + 1] = Rh[Hh + 1], th[4 * (Wh + nh * Th) + 0] = Rh[Hh + 2], th[4 * (Wh + nh * Th) + 3] = Rh[Hh + 3];
+        return th
+      },
+      _getImageDataGrey8bits: function(hh, bh, Bh, xh, Vh, kh, Oh, vh, Zh) {
+        const Rh = Bh,
+          nh = hh.width,
+          oh = hh.height;
+        let Wh, Th, Hh, th = 0;
+        const fh = new Uint8Array(nh * oh * 4);
+        for (Hh = xh; Hh !== kh; Hh += Vh)
+          for (Th = Oh; Th !== Zh; Th += vh, th++) Wh = Rh[th], fh[4 * (Th + nh * Hh) + 0] = Wh, fh[4 * (Th + nh * Hh) + 1] = Wh, fh[4 * (Th + nh * Hh) + 2] = Wh, fh[4 * (Th + nh * Hh) + 3] = 255;
+        return fh
+      },
+      _getImageDataGrey16bits: function(hh, bh, Bh, xh, Vh, kh, Oh, vh, Zh) {
+        const Rh = Bh,
+          nh = hh.width,
+          oh = hh.height;
+        let Wh, Th, Hh = 0;
+        const th = new Uint8Array(nh * oh * 4);
+        for (Th = xh; Th !== kh; Th += Vh)
+          for (Wh = Oh; Wh !== Zh; Wh += vh, Hh += 2) th[4 * (Wh + nh * Th) + 0] = Rh[Hh + 0], th[4 * (Wh + nh * Th) + 1] = Rh[Hh + 0], th[4 * (Wh + nh * Th) + 2] = Rh[Hh + 0], th[4 * (Wh + nh * Th) + 3] = Rh[Hh + 1];
+        return th
+      }
+    };
+    class vh {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData() {
+        throw ".env not supported in Cube."
+      }
+      loadData(hh, bh, Bh) {
+        const xh = new Uint8Array(hh.buffer, hh.byteOffset, hh.byteLength),
+          Oh = Vh(xh);
+        Bh(Oh.width, Oh.height, bh.generateMipMaps, !1, (() => {
+          kh(bh, xh)
+        }))
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

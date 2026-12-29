@@ -1,198 +1,183 @@
 export const id = 134;
-export const ids = [133, 134, 262];
+export const ids = [134];
 export const modules = {
-  8451: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      Howl: () => sZ.Howl,
-      Howler: () => sZ.Howler,
-      howlerOutput: () => rZ,
-      howlerResumed: () => bZ,
-      musicOutput: () => nZ,
-      readyAudioContext: () => WZ,
-      resumeHowler: () => cZ,
-      whenAudioOutput: () => qZ
+  8465: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      Howl: () => Vh.Howl,
+      Howler: () => Vh.Howler,
+      howlerOutput: () => Zh,
+      howlerResumed: () => ih,
+      musicOutput: () => wh,
+      readyAudioContext: () => Qh,
+      resumeHowler: () => Ch,
+      whenAudioOutput: () => fh
     });
-    var aZ, sZ = QZ(8455),
-      GZ = QZ(1173),
-      pZ = QZ(7631);
-    const yZ = sZ.Howler,
-      rZ = yZ;
+    var xh, Vh = Bh(8467),
+      kh = Bh(1123),
+      Oh = Bh(7675);
+    const vh = Vh.Howler,
+      Zh = vh;
 
-    function NZ() {
-      var ZZ, fZ;
-      if (yZ.ctx || !yZ.usingWebAudio || "undefined" === typeof AudioContext || !(0, pZ.j)()) return;
-      const QZ = navigator.audioSession;
-      let aZ;
-      "auto" === (null === QZ || void 0 === QZ ? void 0 : QZ.type) && (QZ.type = "ambient");
+    function Rh() {
+      var hh, bh;
+      if (vh.ctx || !vh.usingWebAudio || "undefined" === typeof AudioContext || !(0, Oh.g)()) return;
+      const Bh = navigator.audioSession;
+      let xh;
+      "auto" === (null === Bh || void 0 === Bh ? void 0 : Bh.type) && (Bh.type = "ambient");
       try {
-        aZ = new AudioContext({
+        xh = new AudioContext({
           sampleRate: 44100
         })
       } catch {
         return
       }
-      const sZ = aZ.createGain();
-      sZ.gain.setValueAtTime(yZ._muted ? 0 : null !== (ZZ = yZ._volume) && void 0 !== ZZ ? ZZ : 1, aZ.currentTime), sZ.connect(aZ.destination), yZ.ctx = aZ, yZ.masterGain = sZ, null === (fZ = yZ._setup) || void 0 === fZ || fZ.call(yZ)
+      const Vh = xh.createGain();
+      Vh.gain.setValueAtTime(vh._muted ? 0 : null !== (hh = vh._volume) && void 0 !== hh ? hh : 1, xh.currentTime), Vh.connect(xh.destination), vh.ctx = xh, vh.masterGain = Vh, null === (bh = vh._setup) || void 0 === bh || bh.call(vh)
     }
-    yZ._mobileUnloaded = !0;
-    const gZ = yZ.volume.bind(sZ.Howler);
-    yZ.volume = function() {
-      return NZ(), gZ(...arguments)
+    vh._mobileUnloaded = !0;
+    const nh = vh.volume.bind(Vh.Howler);
+    vh.volume = function() {
+      return Rh(), nh(...arguments)
     };
-    const IZ = yZ.mute.bind(sZ.Howler);
-    yZ.mute = ZZ => (NZ(), IZ(ZZ));
-    const CZ = sZ.Howl.prototype,
-      KZ = CZ.init;
-    CZ.init = function(ZZ) {
-      return NZ(), KZ.call(this, ZZ)
+    const oh = vh.mute.bind(Vh.Howler);
+    vh.mute = hh => (Rh(), oh(hh));
+    const Wh = Vh.Howl.prototype,
+      Th = Wh.init;
+    Wh.init = function(hh) {
+      return Rh(), Th.call(this, hh)
     };
-    let vZ = [];
-    const uZ = yZ._setup;
+    let Hh = [];
+    const th = vh._setup;
 
-    function qZ(ZZ) {
-      yZ.ctx && yZ.masterGain ? ZZ() : vZ.push(ZZ)
+    function fh(hh) {
+      vh.ctx && vh.masterGain ? hh() : Hh.push(hh)
     }
 
-    function zZ() {
-      for (; yZ._html5AudioPool.length < yZ.html5PoolSize;) {
-        const ZZ = new Audio;
-        ZZ._unlocked = !0, yZ._releaseHtml5Audio(ZZ)
+    function Xh() {
+      for (; vh._html5AudioPool.length < vh.html5PoolSize;) {
+        const hh = new Audio;
+        hh._unlocked = !0, vh._releaseHtml5Audio(hh)
       }
-      for (const fZ of yZ._howls)
-        if (!fZ._webAudio)
-          for (const QZ of fZ._getSoundIds()) {
-            var ZZ;
-            const aZ = null === (ZZ = fZ._soundById(QZ)) || void 0 === ZZ ? void 0 : ZZ._node;
-            aZ && !aZ._unlocked && (aZ._unlocked = !0, aZ.load())
+      for (const bh of vh._howls)
+        if (!bh._webAudio)
+          for (const Bh of bh._getSoundIds()) {
+            var hh;
+            const xh = null === (hh = bh._soundById(Bh)) || void 0 === hh ? void 0 : hh._node;
+            xh && !xh._unlocked && (xh._unlocked = !0, xh.load())
           }
     }
-    yZ._setup = function() {
-      if (null === uZ || void 0 === uZ || uZ.call(this), yZ.ctx && yZ.masterGain && vZ.length > 0) {
-        const fZ = vZ;
-        vZ = [];
-        for (const QZ of fZ) try {
-          QZ()
-        } catch (ZZ) {
-          console.error("Audio output waiter failed", ZZ)
+    vh._setup = function() {
+      if (null === th || void 0 === th || th.call(this), vh.ctx && vh.masterGain && Hh.length > 0) {
+        const bh = Hh;
+        Hh = [];
+        for (const Bh of bh) try {
+          Bh()
+        } catch (hh) {
+          console.error("Audio output waiter failed", hh)
         }
       }
-    }, (0, pZ.j)() && (yZ._unlockAudio = () => {
-      const ZZ = yZ.ctx;
-      if (yZ._audioUnlocked || !ZZ) return;
-      yZ.autoUnlock = !1;
-      const fZ = ZZ.createBuffer(1, 1, 22050);
-      yZ._scratchBuffer = fZ;
-      const QZ = new AbortController;
-      let aZ = "afterPaint";
-      const sZ = () => {
-          var aZ;
-          if (yZ._audioUnlocked) return;
-          null === (aZ = yZ._autoResume) || void 0 === aZ || aZ.call(yZ);
-          const sZ = ZZ.createBufferSource();
-          sZ.buffer = fZ, sZ.connect(ZZ.destination), sZ.start(0), ZZ.resume().catch((() => {})), sZ.onended = () => {
-            sZ.disconnect(0), yZ._audioUnlocked = !0, QZ.abort();
-            for (const ZZ of yZ._howls) ZZ._emit("unlock")
+    }, (0, Oh.g)() && (vh._unlockAudio = () => {
+      const hh = vh.ctx;
+      if (vh._audioUnlocked || !hh) return;
+      vh.autoUnlock = !1;
+      const bh = hh.createBuffer(1, 1, 22050);
+      vh._scratchBuffer = bh;
+      const Bh = new AbortController;
+      let xh = "afterPaint";
+      const Vh = () => {
+          var xh;
+          if (vh._audioUnlocked) return;
+          null === (xh = vh._autoResume) || void 0 === xh || xh.call(vh);
+          const Vh = hh.createBufferSource();
+          Vh.buffer = bh, Vh.connect(hh.destination), Vh.start(0), hh.resume().catch((() => {})), Vh.onended = () => {
+            Vh.disconnect(0), vh._audioUnlocked = !0, Bh.abort();
+            for (const hh of vh._howls) hh._emit("unlock")
           }
         },
-        rZ = () => {
-          zZ(), sZ()
+        Zh = () => {
+          Xh(), Vh()
         },
-        NZ = fZ => {
-          if (zZ(), "inTap" === aZ) {
-            if ("running" === ZZ.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), sZ()
-          } else "afterPaint" === aZ && (aZ = "queued", (0, GZ.b)(fZ.timeStamp, (() => {
-            aZ = "inTap", sZ()
+        Rh = bh => {
+          if (Xh(), "inTap" === xh) {
+            if ("running" === hh.state) return;
+            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), Vh()
+          } else "afterPaint" === xh && (xh = "queued", (0, kh.c)(bh.timeStamp, (() => {
+            xh = "inTap", Vh()
           })))
         };
-      for (const GZ of ["touchstart", "touchend"]) document.addEventListener(GZ, rZ, {
+      for (const kh of ["touchstart", "touchend"]) document.addEventListener(kh, Zh, {
         capture: !0,
-        signal: QZ.signal
+        signal: Bh.signal
       });
-      for (const GZ of pZ.b) document.addEventListener(GZ, NZ, {
+      for (const kh of Oh.b) document.addEventListener(kh, Rh, {
         capture: !0,
-        signal: QZ.signal
+        signal: Bh.signal
       })
     });
-    let hZ = 0;
-    const oZ = null === (aZ = yZ._autoSuspend) || void 0 === aZ ? void 0 : aZ.bind(sZ.Howler);
+    let Kh = 0;
+    const mh = null === (xh = vh._autoSuspend) || void 0 === xh ? void 0 : xh.bind(Vh.Howler);
 
-    function nZ() {
-      WZ();
+    function wh() {
+      Qh();
       const {
-        ctx: ZZ,
-        masterGain: fZ
-      } = yZ;
-      return ZZ && fZ ? {
-        ctx: ZZ,
-        destination: fZ,
-        holdAwake: ZZ => {
-          var fZ, QZ;
-          (hZ += ZZ ? 1 : -1, ZZ) ? null === (fZ = yZ._autoResume) || void 0 === fZ || fZ.call(yZ): null === (QZ = yZ._autoSuspend) || void 0 === QZ || QZ.call(yZ)
+        ctx: hh,
+        masterGain: bh
+      } = vh;
+      return hh && bh ? {
+        ctx: hh,
+        destination: bh,
+        holdAwake: hh => {
+          var bh, Bh;
+          (Kh += hh ? 1 : -1, hh) ? null === (bh = vh._autoResume) || void 0 === bh || bh.call(vh): null === (Bh = vh._autoSuspend) || void 0 === Bh || Bh.call(vh)
         },
         sleep: () => {
-          var fZ;
-          if (hZ > 0 || "suspending" === yZ.state || "running" !== ZZ.state) return;
-          JZ(), null === (fZ = yZ._autoSuspend) || void 0 === fZ || fZ.call(yZ);
-          const QZ = yZ._suspendTimer;
-          if (null === QZ || void 0 === QZ) return;
-          clearTimeout(QZ), yZ._suspendTimer = null, yZ.state = "suspending";
-          const aZ = () => {
-            var ZZ, fZ;
-            (yZ.state = "suspended", yZ._resumeAfterSuspend) && (delete yZ._resumeAfterSuspend, null === (ZZ = yZ._autoResume) || void 0 === ZZ || ZZ.call(yZ), null === (fZ = yZ._autoSuspend) || void 0 === fZ || fZ.call(yZ))
+          var bh;
+          if (Kh > 0 || "suspending" === vh.state || "running" !== hh.state) return;
+          lh(), null === (bh = vh._autoSuspend) || void 0 === bh || bh.call(vh);
+          const Bh = vh._suspendTimer;
+          if (null === Bh || void 0 === Bh) return;
+          clearTimeout(Bh), vh._suspendTimer = null, vh.state = "suspending";
+          const xh = () => {
+            var hh, bh;
+            (vh.state = "suspended", vh._resumeAfterSuspend) && (delete vh._resumeAfterSuspend, null === (hh = vh._autoResume) || void 0 === hh || hh.call(vh), null === (bh = vh._autoSuspend) || void 0 === bh || bh.call(vh))
           };
-          ZZ.suspend().then(aZ, aZ)
+          hh.suspend().then(xh, xh)
         },
-        wake: cZ
+        wake: Ch
       } : null
     }
 
-    function JZ() {
-      yZ._suspendTimer && (clearTimeout(yZ._suspendTimer), yZ._suspendTimer = null)
+    function lh() {
+      vh._suspendTimer && (clearTimeout(vh._suspendTimer), vh._suspendTimer = null)
     }
 
-    function cZ() {
-      const ZZ = yZ.ctx;
-      if (ZZ && "running" !== ZZ.state) {
-        if ("suspending" === yZ.state) return yZ._resumeAfterSuspend = !0, void ZZ.resume().catch((() => {}));
-        JZ(), ZZ.resume().then(AZ, (() => {}))
+    function Ch() {
+      const hh = vh.ctx;
+      if (hh && "running" !== hh.state) {
+        if ("suspending" === vh.state) return vh._resumeAfterSuspend = !0, void hh.resume().catch((() => {}));
+        lh(), hh.resume().then(Yh, (() => {}))
       }
     }
 
-    function bZ() {
-      "suspending" !== yZ.state ? AZ() : yZ._resumeAfterSuspend = !0
+    function ih() {
+      "suspending" !== vh.state ? Yh() : vh._resumeAfterSuspend = !0
     }
 
-    function AZ() {
-      var ZZ;
-      yZ.state = "running";
-      for (const fZ of yZ._howls) fZ._emit("resume");
-      null === (ZZ = yZ._autoSuspend) || void 0 === ZZ || ZZ.call(yZ)
+    function Yh() {
+      var hh;
+      vh.state = "running";
+      for (const bh of vh._howls) bh._emit("resume");
+      null === (hh = vh._autoSuspend) || void 0 === hh || hh.call(vh)
     }
 
-    function WZ() {
-      var ZZ;
-      (yZ.volume(), yZ.ctx && yZ.autoUnlock) && (null === (ZZ = yZ._unlockAudio) || void 0 === ZZ || ZZ.call(yZ))
+    function Qh() {
+      var hh;
+      (vh.volume(), vh.ctx && vh.autoUnlock) && (null === (hh = vh._unlockAudio) || void 0 === hh || hh.call(vh))
     }
-    oZ && (yZ._autoSuspend = () => hZ > 0 ? sZ.Howler : oZ()), Promise.all([QZ.e(263), QZ.e(262)]).then((() => QZ(13955))).catch((ZZ => {
-      console.error("Button click sound failed to load", ZZ)
-    }))
-  },
-  13955: (ZZ, fZ, QZ) => {
-    QZ.r(fZ);
-    var aZ = QZ(8451),
-      sZ = QZ(13962),
-      GZ = QZ(13968),
-      pZ = QZ(2250);
-    let yZ = null;
-    (0, pZ.c)((ZZ => {
-      yZ ??= new aZ.Howl({
-        src: [...(0, GZ.q)("uiClick").src]
-      });
-      const fZ = yZ.play(sZ.b);
-      (0, sZ.f)(yZ, .5 * ZZ, fZ)
+    mh && (vh._autoSuspend = () => Kh > 0 ? Vh.Howler : mh()), Promise.all([Bh.e(265), Bh.e(264)]).then((() => Bh(14119))).catch((hh => {
+      console.error("Button click sound failed to load", hh)
     }))
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

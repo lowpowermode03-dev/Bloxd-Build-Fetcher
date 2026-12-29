@@ -1,466 +1,466 @@
 export const id = 28;
 export const ids = [28];
 export const modules = {
-  39594: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => AZ,
-      d: () => cZ,
-      f: () => bZ,
-      g: () => vZ
+  39538: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => Yh,
+      e: () => Ch,
+      h: () => ih,
+      k: () => Hh
     });
-    var aZ = QZ(1360),
-      sZ = QZ.n(aZ),
-      GZ = QZ(74),
-      pZ = QZ(92),
-      yZ = QZ(1801),
-      rZ = QZ(1909),
-      NZ = QZ(1794),
-      gZ = QZ(1590),
-      IZ = QZ(1509),
-      CZ = QZ(39598),
-      KZ = QZ(1395);
+    var xh = Bh(1326),
+      Vh = Bh.n(xh),
+      kh = Bh(52),
+      Oh = Bh(66),
+      vh = Bh(1824),
+      Zh = Bh(1924),
+      Rh = Bh(1815),
+      nh = Bh(1559),
+      oh = Bh(1467),
+      Wh = Bh(39541),
+      Th = Bh(1364);
 
-    function vZ(ZZ) {
-      const [fZ, QZ] = (0, GZ.useState)((() => (0, CZ.p)(ZZ)));
-      return (0, GZ.useEffect)((() => (QZ((0, CZ.p)(ZZ)), (0, CZ.O)((() => {
-        QZ((0, CZ.p)(ZZ))
-      })))), [ZZ]), fZ
+    function Hh(hh) {
+      const [bh, Bh] = (0, kh.useState)((() => (0, Wh.p)(hh)));
+      return (0, kh.useEffect)((() => (Bh((0, Wh.p)(hh)), (0, Wh.R)((() => {
+        Bh((0, Wh.p)(hh))
+      })))), [hh]), bh
     }
 
-    function uZ(ZZ, fZ) {
-      "function" === typeof ZZ ? ZZ(fZ) : ZZ && (ZZ.current = fZ)
+    function th(hh, bh) {
+      "function" === typeof hh ? hh(bh) : hh && (hh.current = bh)
     }
 
-    function qZ(ZZ) {
+    function fh(hh) {
       let {
-        tutorial: fZ,
-        step: QZ,
-        enabled: aZ = !0
-      } = ZZ;
-      const sZ = vZ(fZ);
-      return aZ && sZ === QZ
+        tutorial: bh,
+        step: Bh,
+        enabled: xh = !0
+      } = hh;
+      const Vh = Hh(bh);
+      return xh && Vh === Bh
     }
 
-    function zZ(ZZ, fZ) {
-      const QZ = (0, CZ.s)(ZZ),
-        aZ = QZ.indexOf(fZ);
-      return !QZ.slice(aZ + 1).some((fZ => (0, CZ.C)(ZZ, fZ)))
+    function Xh(hh, bh) {
+      const Bh = (0, Wh.r)(hh),
+        xh = Bh.indexOf(bh);
+      return !Bh.slice(xh + 1).some((bh => (0, Wh.A)(hh, bh)))
     }
 
-    function hZ(ZZ, fZ, QZ, aZ) {
+    function Kh(hh, bh, Bh, xh) {
       let {
-        tutorial: sZ,
-        step: GZ,
-        waitForClick: pZ = !1,
-        onPrevious: yZ
-      } = ZZ;
-      const rZ = fZ && (0, CZ.z)(sZ, GZ),
-        NZ = fZ && !zZ(sZ, GZ),
-        IZ = pZ ? aZ : QZ;
-      let KZ = null;
-      rZ ? KZ = () => {
-        null === yZ || void 0 === yZ || yZ(), (0, CZ.v)(sZ, GZ)
-      } : NZ && (KZ = () => {
-        (0, CZ.o)(sZ)
-      }), (0, gZ.p)("popup", null !== IZ && void 0 !== IZ ? IZ : QZ, KZ, fZ && null !== IZ, null, rZ ? void 0 : "controller:menusSkipTutorial")
+        tutorial: Vh,
+        step: kh,
+        waitForClick: Oh = !1,
+        onPrevious: vh
+      } = hh;
+      const Zh = bh && (0, Wh.y)(Vh, kh),
+        Rh = bh && !Xh(Vh, kh),
+        oh = Oh ? xh : Bh;
+      let Th = null;
+      Zh ? Th = () => {
+        null === vh || void 0 === vh || vh(), (0, Wh.v)(Vh, kh)
+      } : Rh && (Th = () => {
+        (0, Wh.m)(Vh)
+      }), (0, nh.t)("popup", null !== oh && void 0 !== oh ? oh : Bh, Th, bh && null !== oh, null, Zh ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function oZ(ZZ) {
+    function mh(hh) {
       let {
-        tutorial: fZ,
-        step: QZ,
-        text: aZ,
-        waitForClick: sZ = !1,
-        onPrevious: GZ
-      } = ZZ;
+        tutorial: bh,
+        step: Bh,
+        text: xh,
+        waitForClick: Vh = !1,
+        onPrevious: kh
+      } = hh;
       const {
-        t: pZ
-      } = (0, IZ.J)(), yZ = zZ(fZ, QZ);
-      return (0, KZ.jsxs)(KZ.Fragment, {
-        children: [(0, KZ.jsx)("div", {
+        t: Oh
+      } = (0, oh.D)(), vh = Xh(bh, Bh);
+      return (0, Th.jsxs)(Th.Fragment, {
+        children: [(0, Th.jsx)("div", {
           className: "TutorialStepText",
-          children: aZ
-        }), (0, KZ.jsxs)("div", {
+          children: xh
+        }), (0, Th.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, CZ.z)(fZ, QZ) && (0, KZ.jsx)(rZ.g, {
+          children: [(0, Wh.y)(bh, Bh) && (0, Th.jsx)(Zh.f, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === GZ || void 0 === GZ || GZ(), (0, CZ.v)(fZ, QZ)
+              null === kh || void 0 === kh || kh(), (0, Wh.v)(bh, Bh)
             },
-            children: pZ("tutorial:back")
-          }), !sZ && (0, KZ.jsx)(rZ.d, {
+            children: Oh("tutorial:back")
+          }), !Vh && (0, Th.jsx)(Zh.c, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, CZ.g)(QZ)
+              (0, Wh.h)(Bh)
             },
             padDefaultFocus: !0,
-            children: pZ(yZ ? "tutorial:done" : "tutorial:next")
-          }), !yZ && (0, KZ.jsx)(rZ.g, {
+            children: Oh(vh ? "tutorial:done" : "tutorial:next")
+          }), !vh && (0, Th.jsx)(Zh.f, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, CZ.o)(fZ)
+              (0, Wh.m)(bh)
             },
-            children: pZ("tutorial:skip")
+            children: Oh("tutorial:skip")
           })]
         })]
       })
     }
-    const nZ = 6;
+    const wh = 6;
 
-    function JZ(ZZ) {
+    function lh(hh) {
       let {
-        rect: fZ,
-        margin: QZ
-      } = ZZ;
-      const aZ = Math.max(0, fZ.top - QZ),
-        sZ = fZ.bottom + QZ,
-        GZ = Math.max(0, fZ.left - QZ),
-        pZ = fZ.right + QZ;
-      return (0, KZ.jsxs)(KZ.Fragment, {
-        children: [(0, KZ.jsx)("div", {
+        rect: bh,
+        margin: Bh
+      } = hh;
+      const xh = Math.max(0, bh.top - Bh),
+        Vh = bh.bottom + Bh,
+        kh = Math.max(0, bh.left - Bh),
+        Oh = bh.right + Bh;
+      return (0, Th.jsxs)(Th.Fragment, {
+        children: [(0, Th.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: aZ
+            height: xh
           }
-        }), (0, KZ.jsx)("div", {
+        }), (0, Th.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: sZ,
+            top: Vh,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, KZ.jsx)("div", {
+        }), (0, Th.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: aZ,
+            top: xh,
             left: 0,
-            width: GZ,
-            height: sZ - aZ
+            width: kh,
+            height: Vh - xh
           }
-        }), (0, KZ.jsx)("div", {
+        }), (0, Th.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: aZ,
-            left: pZ,
+            top: xh,
+            left: Oh,
             right: 0,
-            height: sZ - aZ
+            height: Vh - xh
           }
         })]
       })
     }
 
-    function cZ(ZZ) {
+    function Ch(hh) {
       let {
-        target: fZ,
-        placement: QZ,
-        boxRef: aZ,
-        className: rZ,
-        spotlight: gZ = !0,
-        spotlightMargin: IZ = nZ,
-        children: CZ
-      } = ZZ;
+        target: bh,
+        placement: Bh,
+        boxRef: xh,
+        className: Zh,
+        spotlight: nh = !0,
+        spotlightMargin: oh = wh,
+        children: Wh
+      } = hh;
       const {
-        getArrowProps: vZ,
-        getTooltipProps: uZ,
-        setTooltipRef: qZ,
-        setTriggerRef: zZ,
-        update: hZ
-      } = (0, yZ.b)({
-        placement: QZ,
+        getArrowProps: Hh,
+        getTooltipProps: th,
+        setTooltipRef: fh,
+        setTriggerRef: Xh,
+        update: Kh
+      } = (0, vh.d)({
+        placement: Bh,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, IZ]
+        offset: [0, oh]
       });
-      (0, GZ.useLayoutEffect)((() => {
-        zZ(fZ)
-      }), [fZ, zZ]);
-      const oZ = function(ZZ, fZ) {
-        const [QZ, aZ] = (0, GZ.useState)(null);
-        return (0, GZ.useEffect)((() => {
-          if (!fZ || !ZZ) return void aZ(null);
-          let QZ = 0,
-            sZ = null;
-          const GZ = () => {
-            const fZ = ZZ.getBoundingClientRect();
-            sZ && fZ.left === sZ.left && fZ.top === sZ.top && fZ.width === sZ.width && fZ.height === sZ.height || (sZ = fZ, aZ(fZ)), QZ = requestAnimationFrame(GZ)
+      (0, kh.useLayoutEffect)((() => {
+        Xh(bh)
+      }), [bh, Xh]);
+      const mh = function(hh, bh) {
+        const [Bh, xh] = (0, kh.useState)(null);
+        return (0, kh.useEffect)((() => {
+          if (!bh || !hh) return void xh(null);
+          let Bh = 0,
+            Vh = null;
+          const kh = () => {
+            const bh = hh.getBoundingClientRect();
+            Vh && bh.left === Vh.left && bh.top === Vh.top && bh.width === Vh.width && bh.height === Vh.height || (Vh = bh, xh(bh)), Bh = requestAnimationFrame(kh)
           };
-          return GZ(), () => {
-            cancelAnimationFrame(QZ)
+          return kh(), () => {
+            cancelAnimationFrame(Bh)
           }
-        }), [ZZ, fZ]), QZ
-      }(fZ, gZ);
-      (0, GZ.useEffect)((() => {
-        null === hZ || void 0 === hZ || hZ()
-      }), [oZ, hZ]), (0, GZ.useEffect)((() => {
-        if (gZ || !fZ || !hZ) return;
-        const ZZ = new ResizeObserver((() => {
-          hZ()
+        }), [hh, bh]), Bh
+      }(bh, nh);
+      (0, kh.useEffect)((() => {
+        null === Kh || void 0 === Kh || Kh()
+      }), [mh, Kh]), (0, kh.useEffect)((() => {
+        if (nh || !bh || !Kh) return;
+        const hh = new ResizeObserver((() => {
+          Kh()
         }));
-        return ZZ.observe(fZ), fZ.parentElement && ZZ.observe(fZ.parentElement), () => {
-          ZZ.disconnect()
+        return hh.observe(bh), bh.parentElement && hh.observe(bh.parentElement), () => {
+          hh.disconnect()
         }
-      }), [fZ, gZ, hZ]), (0, GZ.useEffect)((() => {
-        gZ && (null === fZ || void 0 === fZ || fZ.scrollIntoView({
+      }), [bh, nh, Kh]), (0, kh.useEffect)((() => {
+        nh && (null === bh || void 0 === bh || bh.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [fZ, gZ]);
-      const cZ = (0, GZ.useCallback)((ZZ => {
-        qZ(ZZ), aZ && (aZ.current = ZZ)
-      }), [qZ, aZ]);
-      return (0, pZ.createPortal)((0, KZ.jsxs)(KZ.Fragment, {
-        children: [oZ && (0, KZ.jsx)(JZ, {
-          rect: oZ,
-          margin: IZ
-        }), (0, KZ.jsxs)("div", {
-          ref: cZ,
-          ...uZ({
-            className: sZ()("tooltip-container SmallTextLight TutorialStep", rZ)
+      }), [bh, nh]);
+      const Ch = (0, kh.useCallback)((hh => {
+        fh(hh), xh && (xh.current = hh)
+      }), [fh, xh]);
+      return (0, Oh.createPortal)((0, Th.jsxs)(Th.Fragment, {
+        children: [mh && (0, Th.jsx)(lh, {
+          rect: mh,
+          margin: oh
+        }), (0, Th.jsxs)("div", {
+          ref: Ch,
+          ...th({
+            className: Vh()("tooltip-container SmallTextLight TutorialStep", Zh)
           }),
-          children: [CZ, (0, KZ.jsx)("div", {
-            ...vZ({
+          children: [Wh, (0, Th.jsx)("div", {
+            ...Hh({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, NZ.n)())
+      }), (0, Rh.j)())
     }
-    const bZ = (0, GZ.forwardRef)((function(ZZ, fZ) {
+    const ih = (0, kh.forwardRef)((function(hh, bh) {
       let {
-        placement: QZ = "right",
-        children: aZ,
-        ...sZ
-      } = ZZ;
-      const pZ = qZ(sZ),
-        yZ = (0, GZ.useRef)(null),
-        rZ = (0, GZ.useRef)(null);
-      hZ(sZ, pZ, yZ, rZ);
-      const [NZ, gZ] = (0, GZ.useState)(null), IZ = aZ.ref, CZ = (0, GZ.useCallback)((ZZ => {
-        rZ.current = ZZ, gZ(ZZ), uZ(fZ, ZZ), uZ(IZ, ZZ)
-      }), [fZ, IZ]);
-      return (0, KZ.jsxs)(KZ.Fragment, {
-        children: [(0, GZ.cloneElement)(aZ, {
-          ref: CZ
-        }), pZ && (0, KZ.jsx)(cZ, {
-          target: NZ,
-          placement: QZ,
-          boxRef: yZ,
-          children: (0, KZ.jsx)(oZ, {
-            ...sZ
+        placement: Bh = "right",
+        children: xh,
+        ...Vh
+      } = hh;
+      const Oh = fh(Vh),
+        vh = (0, kh.useRef)(null),
+        Zh = (0, kh.useRef)(null);
+      Kh(Vh, Oh, vh, Zh);
+      const [Rh, nh] = (0, kh.useState)(null), oh = xh.ref, Wh = (0, kh.useCallback)((hh => {
+        Zh.current = hh, nh(hh), th(bh, hh), th(oh, hh)
+      }), [bh, oh]);
+      return (0, Th.jsxs)(Th.Fragment, {
+        children: [(0, kh.cloneElement)(xh, {
+          ref: Wh
+        }), Oh && (0, Th.jsx)(Ch, {
+          target: Rh,
+          placement: Bh,
+          boxRef: vh,
+          children: (0, Th.jsx)(mh, {
+            ...Vh
           })
         })]
       })
     }));
 
-    function AZ(ZZ) {
-      const fZ = qZ(ZZ),
-        QZ = (0, GZ.useRef)(null);
-      return hZ(ZZ, fZ, QZ, null), fZ ? (0, pZ.createPortal)((0, KZ.jsx)("div", {
+    function Yh(hh) {
+      const bh = fh(hh),
+        Bh = (0, kh.useRef)(null);
+      return Kh(hh, bh, Bh, null), bh ? (0, Oh.createPortal)((0, Th.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, KZ.jsx)("div", {
-          ref: QZ,
+        children: (0, Th.jsx)("div", {
+          ref: Bh,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, KZ.jsx)(oZ, {
-            ...ZZ
+          children: (0, Th.jsx)(mh, {
+            ...hh
           })
         })
-      }), (0, NZ.n)()) : null
+      }), (0, Rh.j)()) : null
     }
   },
-  65992: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => NZ,
-      c: () => aZ,
-      g: () => yZ,
-      h: () => sZ,
-      i: () => pZ
+  65999: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Rh,
+      f: () => xh,
+      j: () => vh,
+      l: () => Vh,
+      p: () => Oh
     });
-    const aZ = 1.001,
-      sZ = .501,
-      GZ = .025,
-      pZ = .75;
-    const yZ = .08,
-      rZ = 4;
+    const xh = 1.001,
+      Vh = .501,
+      kh = .025,
+      Oh = .75;
+    const vh = .08,
+      Zh = 4;
 
-    function NZ() {
-      const ZZ = sZ,
-        fZ = GZ,
-        QZ = ZZ - fZ / 2,
-        aZ = (2 * ZZ - 2 * fZ) / (2 * rZ - 1),
-        pZ = [];
-      for (const sZ of [-QZ, QZ])
-        for (const GZ of [-QZ, QZ])
-          for (let QZ = 0; QZ < rZ; QZ++) {
-            const yZ = -ZZ + fZ + aZ * (2 * QZ + .5);
-            pZ.push([aZ, fZ, fZ, yZ, sZ, GZ]), pZ.push([fZ, aZ, fZ, sZ, yZ, GZ]), pZ.push([fZ, fZ, aZ, sZ, GZ, yZ])
+    function Rh() {
+      const hh = Vh,
+        bh = kh,
+        Bh = hh - bh / 2,
+        xh = (2 * hh - 2 * bh) / (2 * Zh - 1),
+        Oh = [];
+      for (const Vh of [-Bh, Bh])
+        for (const kh of [-Bh, Bh])
+          for (let Bh = 0; Bh < Zh; Bh++) {
+            const vh = -hh + bh + xh * (2 * Bh + .5);
+            Oh.push([xh, bh, bh, vh, Vh, kh]), Oh.push([bh, xh, bh, Vh, vh, kh]), Oh.push([bh, bh, xh, Vh, kh, vh])
           }
-      for (const sZ of [-QZ, QZ])
-        for (const ZZ of [-QZ, QZ])
-          for (const aZ of [-QZ, QZ]) pZ.push([fZ, fZ, fZ, sZ, ZZ, aZ]);
-      return pZ
+      for (const Vh of [-Bh, Bh])
+        for (const hh of [-Bh, Bh])
+          for (const xh of [-Bh, Bh]) Oh.push([bh, bh, bh, Vh, hh, xh]);
+      return Oh
     }
   },
-  66591: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => yZ,
-      g: () => rZ,
-      j: () => pZ,
-      k: () => NZ,
-      l: () => gZ
+  66548: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => vh,
+      h: () => Zh,
+      l: () => Oh,
+      n: () => Rh,
+      o: () => nh
     });
-    var aZ = QZ(66593),
-      sZ = QZ(66001);
-    const GZ = .35,
-      pZ = {
+    var xh = Bh(66557),
+      Vh = Bh(66008);
+    const kh = .35,
+      Oh = {
         size: .9,
         alpha: .35,
         crossed: !1
       },
-      yZ = {
+      vh = {
         size: 1.04,
         alpha: .45,
         crossed: !0
       },
-      rZ = [.95, .2, .15];
-    class NZ {
+      Zh = [.95, .2, .15];
+    class Rh {
       constructor() {
         this.groups = []
       }
-      add(ZZ, fZ, QZ, sZ, GZ) {
-        let pZ = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : aZ.c;
-        for (const aZ of this.groups)
-          if (CZ(aZ, sZ, GZ)) return aZ.cells.push(ZZ, fZ, QZ), void aZ.boxes.push(pZ);
+      add(hh, bh, Bh, Vh, kh) {
+        let Oh = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : xh.e;
+        for (const xh of this.groups)
+          if (Wh(xh, Vh, kh)) return xh.cells.push(hh, bh, Bh), void xh.boxes.push(Oh);
         this.groups.push({
-          rgb: sZ,
-          look: GZ,
-          cells: [ZZ, fZ, QZ],
-          boxes: [pZ]
+          rgb: Vh,
+          look: kh,
+          cells: [hh, bh, Bh],
+          boxes: [Oh]
         })
       }
       toArray() {
         return this.groups
       }
     }
-    class gZ {
-      constructor(ZZ) {
-        this.api = ZZ, this.shown = []
+    class nh {
+      constructor(hh) {
+        this.api = hh, this.shown = []
       }
-      show(ZZ) {
-        const fZ = [];
-        for (const QZ of ZZ) {
-          const ZZ = this.shown.findIndex((ZZ => {
+      show(hh) {
+        const bh = [];
+        for (const Bh of hh) {
+          const hh = this.shown.findIndex((hh => {
             let {
-              group: fZ
-            } = ZZ;
-            return CZ(fZ, QZ.rgb, QZ.look) && KZ(fZ, QZ)
-          })); - 1 === ZZ ? fZ.push(this.build(QZ)) : (fZ.push(this.shown[ZZ]), this.shown.splice(ZZ, 1))
+              group: bh
+            } = hh;
+            return Wh(bh, Bh.rgb, Bh.look) && Th(bh, Bh)
+          })); - 1 === hh ? bh.push(this.build(Bh)) : (bh.push(this.shown[hh]), this.shown.splice(hh, 1))
         }
-        this.dispose(), this.shown = fZ
+        this.dispose(), this.shown = bh
       }
       dispose() {
         for (const {
-            meshes: ZZ
+            meshes: hh
           }
           of this.shown)
-          for (const fZ of ZZ) this.api.disposeGameMesh(fZ);
+          for (const bh of hh) this.api.disposeGameMesh(bh);
         this.shown = []
       }
-      build(ZZ) {
+      build(hh) {
         const {
-          rgb: fZ,
-          look: QZ,
-          boxes: aZ
-        } = ZZ, pZ = [fZ[0] + (1 - fZ[0]) * GZ, fZ[1] + (1 - fZ[1]) * GZ, fZ[2] + (1 - fZ[2]) * GZ], yZ = [this.buildMesh(ZZ.cells, fZ, QZ.alpha, ((ZZ, fZ, sZ, GZ) => {
-          IZ(ZZ, fZ, sZ, aZ[GZ], QZ.size, !1)
-        })), this.buildMesh(ZZ.cells, pZ, QZ.alpha, ((ZZ, fZ, sZ, GZ) => {
-          IZ(ZZ, fZ, sZ, aZ[GZ], QZ.size, !0)
+          rgb: bh,
+          look: Bh,
+          boxes: xh
+        } = hh, Oh = [bh[0] + (1 - bh[0]) * kh, bh[1] + (1 - bh[1]) * kh, bh[2] + (1 - bh[2]) * kh], vh = [this.buildMesh(hh.cells, bh, Bh.alpha, ((hh, bh, Vh, kh) => {
+          oh(hh, bh, Vh, xh[kh], Bh.size, !1)
+        })), this.buildMesh(hh.cells, Oh, Bh.alpha, ((hh, bh, Vh, kh) => {
+          oh(hh, bh, Vh, xh[kh], Bh.size, !0)
         }))];
-        return QZ.crossed && yZ.push(this.buildMesh(ZZ.cells, fZ, .9, ((ZZ, fZ, aZ) => {
-          (0, sZ.l)(ZZ, fZ, aZ, QZ.size + .01, .12)
+        return Bh.crossed && vh.push(this.buildMesh(hh.cells, bh, .9, ((hh, bh, xh) => {
+          (0, Vh.i)(hh, bh, xh, Bh.size + .01, .12)
         }))), {
-          group: ZZ,
-          meshes: yZ
+          group: hh,
+          meshes: vh
         }
       }
-      buildMesh(ZZ, fZ, QZ, aZ) {
-        const sZ = [ZZ[0], ZZ[1], ZZ[2]],
-          GZ = [],
-          pZ = [];
-        for (let yZ = 0; yZ < ZZ.length; yZ += 3) aZ(GZ, pZ, [ZZ[yZ] - sZ[0] + .5, ZZ[yZ + 1] - sZ[1] + .5, ZZ[yZ + 2] - sZ[2] + .5], yZ / 3);
+      buildMesh(hh, bh, Bh, xh) {
+        const Vh = [hh[0], hh[1], hh[2]],
+          kh = [],
+          Oh = [];
+        for (let vh = 0; vh < hh.length; vh += 3) xh(kh, Oh, [hh[vh] - Vh[0] + .5, hh[vh + 1] - Vh[1] + .5, hh[vh + 2] - Vh[2] + .5], vh / 3);
         return this.api.createGameMesh({
-          positions: GZ,
-          indices: pZ
+          positions: kh,
+          indices: Oh
         }, {
-          rgb: [fZ[0], fZ[1], fZ[2]],
-          alpha: QZ
-        }, sZ)
+          rgb: [bh[0], bh[1], bh[2]],
+          alpha: Bh
+        }, Vh)
       }
     }
 
-    function IZ(ZZ, fZ, QZ, aZ, GZ, pZ) {
-      for (let yZ = 0; yZ < aZ.length; yZ += 6) {
-        const rZ = [0, 0, 0],
-          NZ = [0, 0, 0];
-        for (let ZZ = 0; ZZ < 3; ZZ++) rZ[ZZ] = QZ[ZZ] + ((aZ[yZ + ZZ] + aZ[yZ + ZZ + 3]) / 2 - .5) * GZ, NZ[ZZ] = (aZ[yZ + ZZ + 3] - aZ[yZ + ZZ]) * GZ;
-        (0, sZ.f)(ZZ, fZ, rZ, NZ, pZ)
+    function oh(hh, bh, Bh, xh, kh, Oh) {
+      for (let vh = 0; vh < xh.length; vh += 6) {
+        const Zh = [0, 0, 0],
+          Rh = [0, 0, 0];
+        for (let hh = 0; hh < 3; hh++) Zh[hh] = Bh[hh] + ((xh[vh + hh] + xh[vh + hh + 3]) / 2 - .5) * kh, Rh[hh] = (xh[vh + hh + 3] - xh[vh + hh]) * kh;
+        (0, Vh.d)(hh, bh, Zh, Rh, Oh)
       }
     }
 
-    function CZ(ZZ, fZ, QZ) {
-      return ZZ.rgb[0] === fZ[0] && ZZ.rgb[1] === fZ[1] && ZZ.rgb[2] === fZ[2] && ZZ.look === QZ
+    function Wh(hh, bh, Bh) {
+      return hh.rgb[0] === bh[0] && hh.rgb[1] === bh[1] && hh.rgb[2] === bh[2] && hh.look === Bh
     }
 
-    function KZ(ZZ, fZ) {
-      if (ZZ.cells.length !== fZ.cells.length) return !1;
-      for (let QZ = 0; QZ < ZZ.cells.length; QZ++)
-        if (ZZ.cells[QZ] !== fZ.cells[QZ]) return !1;
-      return ZZ.boxes.every(((ZZ, QZ) => ZZ === fZ.boxes[QZ]))
+    function Th(hh, bh) {
+      if (hh.cells.length !== bh.cells.length) return !1;
+      for (let Bh = 0; Bh < hh.cells.length; Bh++)
+        if (hh.cells[Bh] !== bh.cells[Bh]) return !1;
+      return hh.boxes.every(((hh, Bh) => hh === bh.boxes[Bh]))
     }
   },
-  66600: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      default: () => hs
+  66564: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      default: () => fV
     });
-    const aZ = [0, 90, 180, 270],
-      sZ = "plotsBlueprintRequest";
-    var GZ = QZ(74),
-      pZ = QZ(4607),
-      yZ = QZ(20),
-      rZ = QZ(1900),
-      NZ = QZ(2611),
-      gZ = QZ(1509),
-      IZ = QZ(1360),
-      CZ = QZ.n(IZ),
-      KZ = QZ(2126),
-      vZ = QZ(43380),
-      uZ = QZ(42900),
-      qZ = QZ(1829),
-      zZ = QZ(2820),
-      hZ = QZ(2602),
-      oZ = QZ(6532),
-      nZ = QZ(2333);
+    const xh = [0, 90, 180, 270],
+      Vh = "plotsBlueprintRequest";
+    var kh = Bh(52),
+      Oh = Bh(4905),
+      vh = Bh(19),
+      Zh = Bh(1910),
+      Rh = Bh(2610),
+      nh = Bh(1467),
+      oh = Bh(1326),
+      Wh = Bh.n(oh),
+      Th = Bh(2129),
+      Hh = Bh(43268),
+      th = Bh(42840),
+      fh = Bh(1835),
+      Xh = Bh(2802),
+      Kh = Bh(2607),
+      mh = Bh(6630),
+      wh = Bh(2374);
 
-    function JZ() {}
-    const cZ = (0, GZ.createContext)({
+    function lh() {}
+    const Ch = (0, kh.createContext)({
       hint: null,
-      journalRef: JZ,
-      placementCardRef: JZ,
-      buildRef: JZ
+      journalRef: lh,
+      placementCardRef: lh,
+      buildRef: lh
     });
-    var bZ = QZ(23);
-    const AZ = [
+    var ih = Bh(23);
+    const Yh = [
         ["farm_hut", "farm_house", "farm_barn"],
         ["rusticHome_tent", "rusticHome_cabin", "rusticHome_house"],
         ["market_stand", "market_stall", "market_shop"],
         ["castle_wall", "castle_gate", "castle_tower"]
       ],
-      WZ = {
+      Qh = {
         farm_hut: {
           displayName: {
             translationKey: "plotsGame:blueprintFarmHut"
@@ -534,18 +534,18 @@ export const modules = {
           tier: "large"
         }
       },
-      SZ = ["small", "medium", "large"].flatMap((ZZ => AZ.flat().filter((fZ => WZ[fZ].tier === ZZ))));
+      Lh = ["small", "medium", "large"].flatMap((hh => Yh.flat().filter((bh => Qh[bh].tier === hh))));
 
-    function LZ(ZZ) {
-      return WZ[ZZ]
+    function ph(hh) {
+      return Qh[hh]
     }
-    const eZ = new Map(AZ.flatMap((ZZ => ZZ.slice(1).map(((fZ, QZ) => [fZ, ZZ[QZ]])))));
+    const dh = new Map(Yh.flatMap((hh => hh.slice(1).map(((bh, Bh) => [bh, hh[Bh]])))));
 
-    function MZ(ZZ) {
-      var fZ;
-      return null !== (fZ = eZ.get(ZZ)) && void 0 !== fZ ? fZ : null
+    function Ih(hh) {
+      var bh;
+      return null !== (bh = dh.get(hh)) && void 0 !== bh ? bh : null
     }
-    const XZ = {
+    const Jh = {
       farm_hut: {
         key: "plotsGame:journalNoteFarmHut",
         firstBuild: !0
@@ -568,50 +568,50 @@ export const modules = {
       }
     };
 
-    function dZ(ZZ, fZ) {
-      const QZ = new Set(ZZ),
-        aZ = function(ZZ) {
-          const fZ = new Set(ZZ);
-          return new Set(SZ.filter((ZZ => {
-            const QZ = MZ(ZZ);
-            return null === QZ || fZ.has(QZ)
+    function Sh(hh, bh) {
+      const Bh = new Set(hh),
+        xh = function(hh) {
+          const bh = new Set(hh);
+          return new Set(Lh.filter((hh => {
+            const Bh = Ih(hh);
+            return null === Bh || bh.has(Bh)
           })))
-        }(QZ);
-      return SZ.map((ZZ => {
-        const sZ = ZZ === fZ;
-        if (QZ.has(ZZ)) return {
-          id: ZZ,
-          active: sZ,
+        }(Bh);
+      return Lh.map((hh => {
+        const Vh = hh === bh;
+        if (Bh.has(hh)) return {
+          id: hh,
+          active: Vh,
           note: null,
           state: "completed",
           unlockedBy: null
         };
-        const GZ = XZ[ZZ],
-          pZ = void 0 === GZ || GZ.firstBuild && QZ.size > 0 ? null : GZ.key;
-        return aZ.has(ZZ) ? {
-          id: ZZ,
-          active: sZ,
-          note: pZ,
+        const kh = Jh[hh],
+          Oh = void 0 === kh || kh.firstBuild && Bh.size > 0 ? null : kh.key;
+        return xh.has(hh) ? {
+          id: hh,
+          active: Vh,
+          note: Oh,
           state: "open",
           unlockedBy: null
         } : {
-          id: ZZ,
-          active: sZ,
-          note: pZ,
+          id: hh,
+          active: Vh,
+          note: Oh,
           state: "locked",
-          unlockedBy: MZ(ZZ)
+          unlockedBy: Ih(hh)
         }
       }))
     }
-    const EZ = "plotsJournalChanged";
-    class tZ {
-      constructor(ZZ, fZ) {
-        this.api = ZZ, this.placement = fZ, this.pages = null, this.openRequested = null, this.openedOffered = !1, this.reported = new Set, this.onOpened = () => {
+    const ah = "plotsJournalChanged";
+    class Nh {
+      constructor(hh, bh) {
+        this.api = hh, this.placement = bh, this.pages = null, this.openRequested = null, this.openedOffered = !1, this.reported = new Set, this.onOpened = () => {
           this.placement.stop(), this.report(this.openedOffered ? "journal_offered" : "journal_opened"), this.openedOffered = !1
-        }, this.build = ZZ => {
-          this.placement.start(ZZ), (0, pZ.i)()
+        }, this.build = hh => {
+          this.placement.start(hh), (0, Oh.l)()
         }, this.putAway = () => {
-          this.api.sendMessageToServer(sZ, {
+          this.api.sendMessageToServer(Vh, {
             plotsBlueprintAction: "plotsCancel"
           })
         }
@@ -619,64 +619,64 @@ export const modules = {
       getPages() {
         return this.pages
       }
-      zC(ZZ) {
-        let [, fZ, QZ] = ZZ;
-        this.pages = dZ(fZ, QZ), bZ.l.jI(EZ, this.pages, !0)
+      QW(hh) {
+        let [, bh, Bh] = hh;
+        this.pages = Sh(bh, Bh), ih.i.OW(ah, this.pages, !0)
       }
-      openFromServer(ZZ) {
-        let [, fZ] = ZZ;
-        this.openRequested = fZ, this.oC()
+      openFromServer(hh) {
+        let [, bh] = hh;
+        this.openRequested = bh, this.pW()
       }
-      oC() {
-        const ZZ = this.openRequested;
-        null === ZZ || yZ.e.get("loadingOverlayVisible") || (this.openRequested = null, null === this.pages || (0, KZ.o)() || (0, nZ.isTypingInInput)() || null !== this.placement.getView() || (this.openedOffered = ZZ, (0, pZ.v)()))
+      pW() {
+        const hh = this.openRequested;
+        null === hh || vh.d.get("loadingOverlayVisible") || (this.openRequested = null, null === this.pages || (0, Th.t)() || (0, wh.isTypingInInput)() || null !== this.placement.getView() || (this.openedOffered = hh, (0, Oh.H)()))
       }
-      report(ZZ) {
-        this.reported.has(ZZ) || (this.reported.add(ZZ), this.api.sendMessageToServer(sZ, {
+      report(hh) {
+        this.reported.has(hh) || (this.reported.add(hh), this.api.sendMessageToServer(Vh, {
           plotsBlueprintAction: "plotsReport",
-          plotsReportStep: ZZ
+          plotsReportStep: hh
         }))
       }
     }
-    var iZ = QZ(1395);
-    const HZ = "KeyJ";
+    var gh = Bh(1364);
+    const Fh = "KeyJ";
 
-    function PZ(ZZ) {
+    function sh(hh) {
       let {
-        journal: fZ
-      } = ZZ;
-      const QZ = (0, rZ.k)(EZ, fZ.getPages()),
+        journal: bh
+      } = hh;
+      const Bh = (0, Zh.i)(ah, bh.getPages()),
         {
-          isTouchScreen: aZ
-        } = (0, yZ.p)(["isTouchScreen"]),
+          isTouchScreen: xh
+        } = (0, vh.m)(["isTouchScreen"]),
         {
-          t: sZ
-        } = (0, gZ.J)(),
-        NZ = (0, GZ.useContext)(cZ),
-        IZ = null !== QZ;
-      return (0, GZ.useEffect)((() => IZ ? (0, vZ.b)(HZ) : void 0), [IZ]), (0, oZ.e)((ZZ => IZ && ZZ.code === HZ && !ZZ.repeat && !(0, nZ.isTypingInInput)()), (ZZ => {
-        (0, KZ.N)(ZZ, !0, pZ.v)
-      })), null === QZ ? null : (0, iZ.jsx)(uZ.e, {
+          t: Vh
+        } = (0, nh.D)(),
+        Rh = (0, kh.useContext)(Ch),
+        oh = null !== Bh;
+      return (0, kh.useEffect)((() => oh ? (0, Hh.d)(Fh) : void 0), [oh]), (0, mh.e)((hh => oh && hh.code === Fh && !hh.repeat && !(0, wh.isTypingInInput)()), (hh => {
+        (0, Th.T)(hh, !0, Oh.H)
+      })), null === Bh ? null : (0, gh.jsx)(th.g, {
         placement: "topRight",
-        children: (0, iZ.jsx)("div", {
+        children: (0, gh.jsx)("div", {
           className: "PlotsJournalButtonContainer",
-          children: (0, iZ.jsxs)("button", {
-            ref: NZ.journalRef,
+          children: (0, gh.jsxs)("button", {
+            ref: Rh.journalRef,
             type: "button",
-            className: CZ()("PlotsJournalButton SmallTextBold", {
-              Touch: aZ
+            className: Wh()("PlotsJournalButton SmallTextBold", {
+              Touch: xh
             }),
-            onClick: pZ.v,
-            children: [(0, iZ.jsx)("span", {
+            onClick: Oh.H,
+            children: [(0, gh.jsx)("span", {
               className: "PlotsJournalButtonIcon",
-              children: (0, iZ.jsx)(zZ.d, {
+              children: (0, gh.jsx)(Xh.e, {
                 itemName: "Book",
                 amount: 0
               })
-            }), sZ("plotsGame:journalButton"), !aZ && (0, iZ.jsx)(hZ.b, {
+            }), Vh("plotsGame:journalButton"), !xh && (0, gh.jsx)(Kh.e, {
               className: "PlotsJournalButtonKey",
-              keyCode: HZ
-            }), "openJournal" === NZ.hint && (0, iZ.jsx)(qZ.d, {
+              keyCode: Fh
+            }), "openJournal" === Rh.hint && (0, gh.jsx)(fh.b, {
               name: "hand-point-left",
               className: "SmallTextBold TouchTutorialIcon HandLeftAnim PlotsJournalButtonHand"
             })]
@@ -684,13 +684,13 @@ export const modules = {
         })
       })
     }
-    var UZ = QZ(10264);
-    const kZ = [0, 90, 180, 270],
-      VZ = /^(meta\|rot\d)\|([lrud]+)$/,
-      DZ = "nesw",
-      YZ = /^meta\|([nesw]*)\|?(Stacked)?$/,
-      OZ = ["nx", "px", "ny", "py", "nz", "pz"],
-      FZ = [
+    var qh = Bh(10287);
+    const zh = [0, 90, 180, 270],
+      ch = /^(meta\|rot\d)\|([lrud]+)$/,
+      Dh = "nesw",
+      jh = /^meta\|([nesw]*)\|?(Stacked)?$/,
+      eh = ["nx", "px", "ny", "py", "nz", "pz"],
+      Gh = [
         [-1, 0, 0],
         [1, 0, 0],
         [0, -1, 0],
@@ -698,160 +698,160 @@ export const modules = {
         [0, 0, -1],
         [0, 0, 1]
       ],
-      TZ = /^meta\|conn\|([a-z_]+)$/;
+      yh = /^meta\|conn\|([a-z_]+)$/;
 
-    function RZ(ZZ, fZ, QZ) {
-      const aZ = new Set(ZZ.split("_").map((ZZ => {
-        const [aZ, sZ, GZ] = FZ[OZ.indexOf(ZZ)];
-        let [pZ, yZ] = [aZ, GZ];
-        QZ && ([pZ, yZ] = [yZ, pZ]);
-        for (let QZ = 0; QZ < fZ; QZ++)[pZ, yZ] = [-yZ, pZ];
-        return FZ.findIndex((ZZ => ZZ[0] === pZ && ZZ[1] === sZ && ZZ[2] === yZ))
+    function Ph(hh, bh, Bh) {
+      const xh = new Set(hh.split("_").map((hh => {
+        const [xh, Vh, kh] = Gh[eh.indexOf(hh)];
+        let [Oh, vh] = [xh, kh];
+        Bh && ([Oh, vh] = [vh, Oh]);
+        for (let Bh = 0; Bh < bh; Bh++)[Oh, vh] = [-vh, Oh];
+        return Gh.findIndex((hh => hh[0] === Oh && hh[1] === Vh && hh[2] === vh))
       })));
-      return OZ.filter(((ZZ, fZ) => aZ.has(fZ))).join("_")
+      return eh.filter(((hh, bh) => xh.has(bh))).join("_")
     }
-    const mZ = /^(meta\|rot\d(?:\|Up|\|Down)?)\|conn\|([a-z_]+)$/,
-      lZ = /(?:^| )Glass Pane$/,
-      xZ = /^Patterned .+ Glass Pane$/,
-      wZ = /^meta\|([xz])(?:\|([a-z_]+))?$/,
-      jZ = /^meta\|arms\|([a-z_]+)(?:\|([xz]))?$/,
-      BZ = {
+    const rh = /^(meta\|rot\d(?:\|Up|\|Down)?)\|conn\|([a-z_]+)$/,
+      Uh = /(?:^| )Glass Pane$/,
+      Ah = /^Patterned .+ Glass Pane$/,
+      Mh = /^meta\|([xz])(?:\|([a-z_]+))?$/,
+      Eh = /^meta\|arms\|([a-z_]+)(?:\|([xz]))?$/,
+      uh = {
         x: "ny_py_nz_pz",
         z: "nx_px_ny_py"
       };
 
-    function Zf(ZZ) {
-      const fZ = ZZ.split("_").filter((ZZ => !ZZ.endsWith("y")));
-      return 2 !== fZ.length ? void 0 : fZ[0][0] === fZ[1][0] ? "z" : "x"
+    function hb(hh) {
+      const bh = hh.split("_").filter((hh => !hh.endsWith("y")));
+      return 2 !== bh.length ? void 0 : bh[0][0] === bh[1][0] ? "z" : "x"
     }
-    const ff = function(ZZ) {
-      const fZ = new WeakMap;
-      return (QZ, aZ) => {
-        let sZ = fZ.get(QZ);
-        return void 0 === sZ && (sZ = ZZ(QZ, aZ), fZ.set(QZ, sZ)), sZ
+    const bb = function(hh) {
+      const bh = new WeakMap;
+      return (Bh, xh) => {
+        let Vh = bh.get(Bh);
+        return void 0 === Vh && (Vh = hh(Bh, xh), bh.set(Bh, Vh)), Vh
       }
-    }((ZZ => new Qf(ZZ)));
-    class Qf {
-      constructor(ZZ) {
-        this.blockMetadata = ZZ, this.blockIdMappings = new Map, this.maxBlockId = void 0;
-        const fZ = new Set(Object.keys(ZZ).map((fZ => ZZ[fZ].id)));
-        fZ.add(0), this.maxBlockId = Math.max(...fZ)
+    }((hh => new Bb(hh)));
+    class Bb {
+      constructor(hh) {
+        this.blockMetadata = hh, this.blockIdMappings = new Map, this.maxBlockId = void 0;
+        const bh = new Set(Object.keys(hh).map((bh => hh[bh].id)));
+        bh.add(0), this.maxBlockId = Math.max(...bh)
       }
       static
-      for (ZZ) {
-        return ff(ZZ)
+      for (hh) {
+        return bb(hh)
       }
-      getBlockIdMapping(ZZ, fZ) {
-        const QZ = this.getBlockIdMappingKey(ZZ, fZ);
-        let aZ = this.blockIdMappings.get(QZ);
-        return void 0 === aZ && kZ.includes(ZZ) && (aZ = this.createBlockIdMapping(this.blockMetadata, this.maxBlockId, ZZ, fZ), this.blockIdMappings.set(QZ, aZ)), aZ
+      getBlockIdMapping(hh, bh) {
+        const Bh = this.getBlockIdMappingKey(hh, bh);
+        let xh = this.blockIdMappings.get(Bh);
+        return void 0 === xh && zh.includes(hh) && (xh = this.createBlockIdMapping(this.blockMetadata, this.maxBlockId, hh, bh), this.blockIdMappings.set(Bh, xh)), xh
       }
-      turnBlockId(ZZ, fZ, QZ) {
-        return this.mapBlockId(this.blockMetadata[ZZ], fZ, this.getRotationMapping(fZ, QZ), QZ)
+      turnBlockId(hh, bh, Bh) {
+        return this.mapBlockId(this.blockMetadata[hh], bh, this.getRotationMapping(bh, Bh), Bh)
       }
-      getBlockIdMappingKey(ZZ, fZ) {
-        return `r${ZZ}|m${Number(fZ)}`
+      getBlockIdMappingKey(hh, bh) {
+        return `r${hh}|m${Number(bh)}`
       }
-      createBlockIdMapping(ZZ, fZ, QZ, aZ) {
-        const sZ = new Uint16Array(fZ + 1),
-          GZ = this.getRotationMapping(QZ, aZ);
-        for (const pZ in ZZ) {
-          const fZ = ZZ[pZ];
-          sZ[fZ.id] = this.mapBlockId(fZ, QZ, GZ, aZ)
+      createBlockIdMapping(hh, bh, Bh, xh) {
+        const Vh = new Uint16Array(bh + 1),
+          kh = this.getRotationMapping(Bh, xh);
+        for (const Oh in hh) {
+          const bh = hh[Oh];
+          Vh[bh.id] = this.mapBlockId(bh, Bh, kh, xh)
         }
-        return sZ
+        return Vh
       }
-      getRotationMapping(ZZ, fZ) {
-        const QZ = Math.round(ZZ / 90),
-          aZ = new Uint8Array(4);
-        for (let sZ = 0; sZ < 4; sZ++) aZ[sZ] = (4 + sZ - QZ) % 4;
-        if (fZ) {
-          let ZZ = aZ[0];
-          aZ[0] = aZ[1], aZ[1] = ZZ, ZZ = aZ[2], aZ[2] = aZ[3], aZ[3] = ZZ
+      getRotationMapping(hh, bh) {
+        const Bh = Math.round(hh / 90),
+          xh = new Uint8Array(4);
+        for (let Vh = 0; Vh < 4; Vh++) xh[Vh] = (4 + Vh - Bh) % 4;
+        if (bh) {
+          let hh = xh[0];
+          xh[0] = xh[1], xh[1] = hh, hh = xh[2], xh[2] = xh[3], xh[3] = hh
         }
-        return aZ
+        return xh
       }
-      mapBlockId(ZZ, fZ, QZ, aZ) {
-        var sZ, GZ, pZ, yZ;
+      mapBlockId(hh, bh, Bh, xh) {
+        var Vh, kh, Oh, vh;
         const {
-          blockMetadata: rZ
-        } = this, NZ = Math.round(fZ / 90), {
-          id: gZ,
-          meta: IZ
-        } = ZZ, {
-          rot: CZ,
-          rootName: KZ,
-          metaStr: vZ
-        } = IZ;
-        let uZ;
-        const [, qZ, zZ] = null !== (sZ = YZ.exec(vZ)) && void 0 !== sZ ? sZ : [], hZ = !0 === (null === (GZ = rZ[KZ]) || void 0 === GZ ? void 0 : GZ.connectedTexture) ? null === (pZ = TZ.exec(vZ)) || void 0 === pZ ? void 0 : pZ[1] : void 0, oZ = !0 === (null === (yZ = rZ[KZ]) || void 0 === yZ ? void 0 : yZ.connectedTexture) ? mZ.exec(vZ) : null;
-        if (null !== oZ) {
-          var nZ, JZ, cZ;
-          const [, ZZ, sZ] = oZ, GZ = `${KZ}|${ZZ}`, pZ = rZ[KZ], yZ = null !== (nZ = rZ[GZ]) && void 0 !== nZ ? nZ : pZ.rootMetaDesc === GZ ? pZ : void 0, IZ = void 0 === yZ ? void 0 : rZ[this.mapBlockId(yZ, fZ, QZ, aZ)], CZ = null === IZ || void 0 === IZ ? void 0 : IZ.name;
-          uZ = null !== (JZ = null === (cZ = rZ[`${void 0===CZ||CZ.includes("|meta|")?CZ:`${CZ}|meta|rot1`}|conn|${RZ(sZ,NZ,aZ)}`]) || void 0 === cZ ? void 0 : cZ.id) && void 0 !== JZ ? JZ : gZ
-        } else if (lZ.test(KZ)) {
-          var bZ, AZ;
-          uZ = null !== (bZ = null === (AZ = rZ[function(ZZ, fZ, QZ, aZ) {
-            var sZ, GZ;
-            const pZ = ZZ => (Number(aZ) + QZ) % 2 === 0 ? ZZ : "x" === ZZ ? "z" : "x",
-              [, yZ, rZ] = null !== (sZ = jZ.exec(fZ)) && void 0 !== sZ ? sZ : [];
-            if (void 0 !== yZ) {
-              const fZ = RZ(yZ, QZ, aZ),
-                sZ = null !== rZ && void 0 !== rZ ? rZ : Zf(yZ),
-                GZ = sZ && pZ(sZ);
-              return `${ZZ}|meta|arms|${fZ}${GZ===Zf(fZ)?"":`|${GZ}`}`
+          blockMetadata: Zh
+        } = this, Rh = Math.round(bh / 90), {
+          id: nh,
+          meta: oh
+        } = hh, {
+          rot: Wh,
+          rootName: Th,
+          metaStr: Hh
+        } = oh;
+        let th;
+        const [, fh, Xh] = null !== (Vh = jh.exec(Hh)) && void 0 !== Vh ? Vh : [], Kh = !0 === (null === (kh = Zh[Th]) || void 0 === kh ? void 0 : kh.connectedTexture) ? null === (Oh = yh.exec(Hh)) || void 0 === Oh ? void 0 : Oh[1] : void 0, mh = !0 === (null === (vh = Zh[Th]) || void 0 === vh ? void 0 : vh.connectedTexture) ? rh.exec(Hh) : null;
+        if (null !== mh) {
+          var wh, lh, Ch;
+          const [, hh, Vh] = mh, kh = `${Th}|${hh}`, Oh = Zh[Th], vh = null !== (wh = Zh[kh]) && void 0 !== wh ? wh : Oh.rootMetaDesc === kh ? Oh : void 0, oh = void 0 === vh ? void 0 : Zh[this.mapBlockId(vh, bh, Bh, xh)], Wh = null === oh || void 0 === oh ? void 0 : oh.name;
+          th = null !== (lh = null === (Ch = Zh[`${void 0===Wh||Wh.includes("|meta|")?Wh:`${Wh}|meta|rot1`}|conn|${Ph(Vh,Rh,xh)}`]) || void 0 === Ch ? void 0 : Ch.id) && void 0 !== lh ? lh : nh
+        } else if (Uh.test(Th)) {
+          var ih, Yh;
+          th = null !== (ih = null === (Yh = Zh[function(hh, bh, Bh, xh) {
+            var Vh, kh;
+            const Oh = hh => (Number(xh) + Bh) % 2 === 0 ? hh : "x" === hh ? "z" : "x",
+              [, vh, Zh] = null !== (Vh = Eh.exec(bh)) && void 0 !== Vh ? Vh : [];
+            if (void 0 !== vh) {
+              const bh = Ph(vh, Bh, xh),
+                Vh = null !== Zh && void 0 !== Zh ? Zh : hb(vh),
+                kh = Vh && Oh(Vh);
+              return `${hh}|meta|arms|${bh}${kh===hb(bh)?"":`|${kh}`}`
             }
-            const [, NZ = "z", gZ] = null !== (GZ = wZ.exec(fZ)) && void 0 !== GZ ? GZ : [], IZ = pZ(NZ);
-            if (xZ.test(ZZ)) return "z" === IZ ? ZZ : `${ZZ}|meta|x`;
-            const CZ = null !== gZ && void 0 !== gZ ? gZ : BZ[NZ],
-              KZ = "none" === CZ ? "" : RZ(CZ, QZ, aZ);
-            return "z" === IZ && KZ === BZ.z ? ZZ : `${ZZ}|meta|${IZ}|${""===KZ?"none":KZ}`
-          }(KZ, vZ, NZ, aZ)]) || void 0 === AZ ? void 0 : AZ.id) && void 0 !== bZ ? bZ : gZ
-        } else if (void 0 !== hZ) {
-          var WZ, SZ;
-          uZ = null !== (WZ = null === (SZ = rZ[`${KZ}|meta|conn|${RZ(hZ,NZ,aZ)}`]) || void 0 === SZ ? void 0 : SZ.id) && void 0 !== WZ ? WZ : gZ
-        } else if (void 0 !== qZ) {
-          var LZ, eZ;
-          uZ = null !== (LZ = null === (eZ = rZ[`${KZ}|meta|${[DZ.split("").filter(((ZZ,fZ)=>qZ.split("").some((ZZ=>{const QZ=DZ.indexOf(ZZ);return((aZ?3-QZ:QZ)+NZ)%4===fZ})))).join(""),zZ].filter(Boolean).join("|")}`]) || void 0 === eZ ? void 0 : eZ.id) && void 0 !== LZ ? LZ : gZ
-        } else if (null === CZ) uZ = gZ;
+            const [, Rh = "z", nh] = null !== (kh = Mh.exec(bh)) && void 0 !== kh ? kh : [], oh = Oh(Rh);
+            if (Ah.test(hh)) return "z" === oh ? hh : `${hh}|meta|x`;
+            const Wh = null !== nh && void 0 !== nh ? nh : uh[Rh],
+              Th = "none" === Wh ? "" : Ph(Wh, Bh, xh);
+            return "z" === oh && Th === uh.z ? hh : `${hh}|meta|${oh}|${""===Th?"none":Th}`
+          }(Th, Hh, Rh, xh)]) || void 0 === Yh ? void 0 : Yh.id) && void 0 !== ih ? ih : nh
+        } else if (void 0 !== Kh) {
+          var Qh, Lh;
+          th = null !== (Qh = null === (Lh = Zh[`${Th}|meta|conn|${Ph(Kh,Rh,xh)}`]) || void 0 === Lh ? void 0 : Lh.id) && void 0 !== Qh ? Qh : nh
+        } else if (void 0 !== fh) {
+          var ph, dh;
+          th = null !== (ph = null === (dh = Zh[`${Th}|meta|${[Dh.split("").filter(((hh,bh)=>fh.split("").some((hh=>{const Bh=Dh.indexOf(hh);return((xh?3-Bh:Bh)+Rh)%4===bh})))).join(""),Xh].filter(Boolean).join("|")}`]) || void 0 === dh ? void 0 : dh.id) && void 0 !== ph ? ph : nh
+        } else if (null === Wh) th = nh;
         else {
-          var MZ, XZ, dZ;
-          const ZZ = QZ[CZ - 1] + 1;
-          let fZ = vZ.replace(`rot${CZ}`, `rot${ZZ}`);
-          aZ && IZ.stairsCorner && (fZ = fZ.replace(/(Left|Right)$/, (ZZ => "Left" === ZZ ? "Right" : "Left"))), aZ && "Chest" === KZ && (fZ = fZ.replace(/\|(left|right)$/, ((ZZ, fZ) => "left" === fZ ? "|right" : "|left"))), aZ && "door" === (null === (MZ = rZ[KZ]) || void 0 === MZ ? void 0 : MZ.model) && (fZ = fZ.endsWith("|right") ? fZ.slice(0, -6) : `${fZ}|right`);
-          const sZ = VZ.exec(fZ);
-          if (aZ && null !== sZ) {
-            const ZZ = "lrud".split("").filter((ZZ => sZ[2].includes("l" === ZZ ? "r" : "r" === ZZ ? "l" : ZZ)));
-            fZ = `${sZ[1]}|${ZZ.join("")}`
+          var Ih, Jh, Sh;
+          const hh = Bh[Wh - 1] + 1;
+          let bh = Hh.replace(`rot${Wh}`, `rot${hh}`);
+          xh && oh.stairsCorner && (bh = bh.replace(/(Left|Right)$/, (hh => "Left" === hh ? "Right" : "Left"))), xh && "Chest" === Th && (bh = bh.replace(/\|(left|right)$/, ((hh, bh) => "left" === bh ? "|right" : "|left"))), xh && "door" === (null === (Ih = Zh[Th]) || void 0 === Ih ? void 0 : Ih.model) && (bh = bh.endsWith("|right") ? bh.slice(0, -6) : `${bh}|right`);
+          const Vh = ch.exec(bh);
+          if (xh && null !== Vh) {
+            const hh = "lrud".split("").filter((hh => Vh[2].includes("l" === hh ? "r" : "r" === hh ? "l" : hh)));
+            bh = `${Vh[1]}|${hh.join("")}`
           }
-          const GZ = `${KZ}|${fZ}`;
-          if (uZ = null !== (XZ = null === (dZ = rZ[GZ]) || void 0 === dZ ? void 0 : dZ.id) && void 0 !== XZ ? XZ : null, null === uZ) {
-            const ZZ = rZ[KZ];
-            uZ = ZZ.rootMetaDesc === GZ ? ZZ.id : gZ
+          const kh = `${Th}|${bh}`;
+          if (th = null !== (Jh = null === (Sh = Zh[kh]) || void 0 === Sh ? void 0 : Sh.id) && void 0 !== Jh ? Jh : null, null === th) {
+            const hh = Zh[Th];
+            th = hh.rootMetaDesc === kh ? hh.id : nh
           }
         }
-        return uZ
+        return th
       }
     }
 
-    function af(ZZ, fZ, QZ) {
+    function xb(hh, bh, Bh) {
       let {
-        xRotationMappedOrigin: aZ,
-        shouldSwapXZ: sZ
-      } = QZ;
-      const GZ = sZ ? fZ : ZZ;
-      return null === aZ ? GZ : aZ - GZ
+        xRotationMappedOrigin: xh,
+        shouldSwapXZ: Vh
+      } = Bh;
+      const kh = Vh ? bh : hh;
+      return null === xh ? kh : xh - kh
     }
 
-    function sf(ZZ, fZ, QZ) {
+    function Vb(hh, bh, Bh) {
       let {
-        zRotationMappedOrigin: aZ,
-        shouldSwapXZ: sZ
-      } = QZ;
-      const GZ = sZ ? ZZ : fZ;
-      return null === aZ ? GZ : aZ - GZ
+        zRotationMappedOrigin: xh,
+        shouldSwapXZ: Vh
+      } = Bh;
+      const kh = Vh ? hh : bh;
+      return null === xh ? kh : xh - kh
     }
-    const Gf = {
+    const kb = {
         farm_hut: {
           size: [7, 7, 7],
           palette: ["Aspen Wood Planks", "Messy Stone", "Barkless Aspen Log", "Red Planks", "Glass", "Barkless Pine Log", "Maple Wood Planks", "Smooth Stone"],
@@ -913,302 +913,302 @@ export const modules = {
           layers: ["aaaaaaaaa accccccca accccccca accccccca accccccca accccccca accccccca accccccca aaaaaaaaa", "bbbb.bbbb b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b bbbbbbbbb", "abbb.bbba b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b abbbbbbba", "bbbbabbbb b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b bbbbbbbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbb.bbba b.......b b.......b b.......b ......... b.......b b.......b b.....f.b abbb.bbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbb.bbba b.......b b.......b b.......b ......... b.......b b.......b b.....f.b abbb.bbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbbbbbb b.......b b.......b b.......b b...d...b b.......b b.......b b.......b bbbbbbbbb", "ab.bbb.ba b.......b ......... b.......b b...d...b b.......b ......... b.......b ab.bbb.ba", "......... ......... ......... ......... ....d.... ......... ......... ......... .........", "......... ......... ......... ......... ....d.... ......... ......... ......... .........", "......... ......... ......... ......... ....deee. ......... ......... ......... .........", "......... ......... ......... ......... ....deee. ......... ......... ......... .........", "......... ......... ......... ......... ....a.... ......... ......... ......... ........."]
         }
       },
-      pf = new Map;
+      Ob = new Map;
 
-    function yf(ZZ, fZ) {
-      const QZ = `${ZZ}|${fZ}`;
-      let aZ = pf.get(QZ);
-      if (void 0 === aZ) {
+    function vb(hh, bh) {
+      const Bh = `${hh}|${bh}`;
+      let xh = Ob.get(Bh);
+      if (void 0 === xh) {
         const {
-          size: sZ,
-          palette: GZ,
-          layers: pZ
-        } = Gf[ZZ], yZ = 90 === fZ || 270 === fZ, [rZ, NZ] = yZ ? [sZ[2], sZ[0]] : [sZ[0], sZ[2]], gZ = function(ZZ, fZ, QZ) {
-          let aZ = null,
-            sZ = null,
-            GZ = !1;
-          switch (ZZ) {
+          size: Vh,
+          palette: kh,
+          layers: Oh
+        } = kb[hh], vh = 90 === bh || 270 === bh, [Zh, Rh] = vh ? [Vh[2], Vh[0]] : [Vh[0], Vh[2]], nh = function(hh, bh, Bh) {
+          let xh = null,
+            Vh = null,
+            kh = !1;
+          switch (hh) {
             case 0:
               break;
             case 90:
-              aZ = fZ - 1, GZ = !0;
+              xh = bh - 1, kh = !0;
               break;
             case 180:
-              aZ = fZ - 1, sZ = QZ - 1;
+              xh = bh - 1, Vh = Bh - 1;
               break;
             case 270:
-              sZ = QZ - 1, GZ = !0;
+              Vh = Bh - 1, kh = !0;
               break;
             default:
-              throw new Error(`Invalid rotation: ${ZZ}`)
+              throw new Error(`Invalid rotation: ${hh}`)
           }
           return {
-            xRotationMappedOrigin: aZ,
-            zRotationMappedOrigin: sZ,
-            shouldSwapXZ: GZ
+            xRotationMappedOrigin: xh,
+            zRotationMappedOrigin: Vh,
+            shouldSwapXZ: kh
           }
-        }(fZ, rZ, NZ), IZ = Qf.for(UZ.j), CZ = GZ.map((ZZ => (0, UZ.g)(IZ.turnBlockId((0, UZ.k)(ZZ), fZ, !1)))), KZ = [];
-        pZ.forEach(((ZZ, fZ) => {
-          ZZ.split(" ").forEach(((ZZ, QZ) => {
-            for (let aZ = 0; aZ < ZZ.length; aZ++)
-              if ("." !== ZZ[aZ]) {
-                const sZ = [af(aZ, QZ, gZ), fZ, sf(aZ, QZ, gZ)];
-                KZ.push({
-                  offset: sZ,
-                  block: CZ[ZZ.charCodeAt(aZ) - "a".charCodeAt(0)]
+        }(bh, Zh, Rh), oh = Bb.for(qh.l), Wh = kh.map((hh => (0, qh.i)(oh.turnBlockId((0, qh.o)(hh), bh, !1)))), Th = [];
+        Oh.forEach(((hh, bh) => {
+          hh.split(" ").forEach(((hh, Bh) => {
+            for (let xh = 0; xh < hh.length; xh++)
+              if ("." !== hh[xh]) {
+                const Vh = [xb(xh, Bh, nh), bh, Vb(xh, Bh, nh)];
+                Th.push({
+                  offset: Vh,
+                  block: Wh[hh.charCodeAt(xh) - "a".charCodeAt(0)]
                 })
               }
           }))
-        })), aZ = {
-          size: [rZ, sZ[1], NZ],
-          cells: KZ
-        }, pf.set(QZ, aZ)
+        })), xh = {
+          size: [Zh, Vh[1], Rh],
+          cells: Th
+        }, Ob.set(Bh, xh)
       }
-      return aZ
+      return xh
     }
-    const rf = "plotsBuildProgressChanged",
-      Nf = new Map;
+    const Zb = "plotsBuildProgressChanged",
+      Rb = new Map;
 
-    function gf(ZZ, fZ, QZ) {
-      let aZ = 0,
-        sZ = 0;
-      return function(ZZ) {
-        let fZ = Nf.get(ZZ);
-        if (void 0 === fZ) {
-          const aZ = [];
+    function nb(hh, bh, Bh) {
+      let xh = 0,
+        Vh = 0;
+      return function(hh) {
+        let bh = Rb.get(hh);
+        if (void 0 === bh) {
+          const xh = [];
           for (const {
-              offset: fZ
+              offset: bh
             }
-            of yf(ZZ, 0).cells) {
-            var QZ;
-            aZ[fZ[1]] = (null !== (QZ = aZ[fZ[1]]) && void 0 !== QZ ? QZ : 0) + 1
+            of vb(hh, 0).cells) {
+            var Bh;
+            xh[bh[1]] = (null !== (Bh = xh[bh[1]]) && void 0 !== Bh ? Bh : 0) + 1
           }
-          fZ = aZ, Nf.set(ZZ, fZ)
+          bh = xh, Rb.set(hh, bh)
         }
-        return fZ
-      }(ZZ).forEach(((ZZ, QZ) => {
-        aZ += ZZ, QZ > fZ && (sZ += ZZ)
+        return bh
+      }(hh).forEach(((hh, Bh) => {
+        xh += hh, Bh > bh && (Vh += hh)
       })), {
-        id: ZZ,
-        filled: aZ - sZ - QZ,
-        total: aZ
+        id: hh,
+        filled: xh - Vh - Bh,
+        total: xh
       }
     }
-    class If {
+    class ob {
       constructor() {
         this.shown = null, this.topOpen = 0, this.progress = null
       }
       get() {
         return this.progress
       }
-      show(ZZ) {
-        this.shown = ZZ, this.topOpen = 0, null === ZZ && this.jI(null)
+      show(hh) {
+        this.shown = hh, this.topOpen = 0, null === hh && this.OW(null)
       }
-      update(ZZ, fZ, QZ) {
-        const aZ = this.shown;
-        null !== aZ && (ZZ >= fZ && (this.topOpen = QZ), this.jI(gf(aZ.id, fZ - aZ.y, ZZ >= fZ ? QZ : this.topOpen + QZ)))
+      update(hh, bh, Bh) {
+        const xh = this.shown;
+        null !== xh && (hh >= bh && (this.topOpen = Bh), this.OW(nb(xh.id, bh - xh.y, hh >= bh ? Bh : this.topOpen + Bh)))
       }
-      jI(ZZ) {
-        const fZ = this.progress;
-        (null === ZZ || void 0 === ZZ ? void 0 : ZZ.id) === (null === fZ || void 0 === fZ ? void 0 : fZ.id) && (null === ZZ || void 0 === ZZ ? void 0 : ZZ.filled) === (null === fZ || void 0 === fZ ? void 0 : fZ.filled) && (null === ZZ || void 0 === ZZ ? void 0 : ZZ.total) === (null === fZ || void 0 === fZ ? void 0 : fZ.total) || (this.progress = ZZ, bZ.l.jI(rf, ZZ, !0))
+      OW(hh) {
+        const bh = this.progress;
+        (null === hh || void 0 === hh ? void 0 : hh.id) === (null === bh || void 0 === bh ? void 0 : bh.id) && (null === hh || void 0 === hh ? void 0 : hh.filled) === (null === bh || void 0 === bh ? void 0 : bh.filled) && (null === hh || void 0 === hh ? void 0 : hh.total) === (null === bh || void 0 === bh ? void 0 : bh.total) || (this.progress = hh, ih.i.OW(Zb, hh, !0))
       }
     }
-    const Cf = "plotsPlotChanged",
-      Kf = "plotsGuideChanged",
-      vf = "plotsGuideDone";
-    class uf {
+    const Wb = "plotsPlotChanged",
+      Tb = "plotsGuideChanged",
+      Hb = "plotsGuideDone";
+    class tb {
       constructor() {
         this.plot = ["none"], this.guide = ["none"]
       }
       getPlot() {
         return this.plot
       }
-      receivePlot(ZZ) {
-        this.plot = ZZ, bZ.l.jI(Cf, ZZ, !0)
+      receivePlot(hh) {
+        this.plot = hh, ih.i.OW(Wb, hh, !0)
       }
       getGuide() {
         return this.guide
       }
-      receiveGuide(ZZ) {
-        this.guide = ZZ, bZ.l.jI(Kf, ZZ, !0)
+      receiveGuide(hh) {
+        this.guide = hh, ih.i.OW(Tb, hh, !0)
       }
       receiveGuideDone() {
-        bZ.l.jI(vf, void 0, !0)
+        ih.i.OW(Hb, void 0, !0)
       }
     }
-    var qf = QZ(1590),
-      zf = QZ(66524),
-      hf = QZ(39594),
-      of = QZ(1935);
+    var fb = Bh(1559),
+      Xb = Bh(66485),
+      Kb = Bh(39538),
+      mb = Bh(1943);
 
-    function nf(ZZ) {
+    function wb(hh) {
       let {
-        onSkip: fZ,
-        className: QZ
-      } = ZZ;
+        onSkip: bh,
+        className: Bh
+      } = hh;
       const {
-        t: aZ
-      } = (0, gZ.J)();
-      return (0, iZ.jsx)("button", {
+        t: xh
+      } = (0, nh.D)();
+      return (0, gh.jsx)("button", {
         type: "button",
-        className: CZ()("PlotsGuideSkipButton", QZ),
-        ...(0, of.f)(fZ, "pointerup"),
-        children: aZ("tutorial:skip")
+        className: Wh()("PlotsGuideSkipButton", Bh),
+        ...(0, mb.f)(bh, "pointerup"),
+        children: xh("tutorial:skip")
       })
     }
 
-    function Jf(ZZ) {
+    function lb(hh) {
       let {
-        target: fZ,
-        placement: QZ,
-        spotlight: aZ = null,
-        children: sZ
-      } = ZZ;
+        target: bh,
+        placement: Bh,
+        spotlight: xh = null,
+        children: Vh
+      } = hh;
       const {
-        t: pZ
-      } = (0, gZ.J)(), yZ = (0, GZ.useRef)(fZ);
-      return yZ.current = fZ, (0, qf.p)("popup", yZ, null === aZ ? null : aZ.onSkip, null !== aZ, null, "controller:menusSkipTutorial"), (0, iZ.jsxs)(hf.d, {
-        target: fZ,
-        placement: QZ,
-        className: CZ()("PlotsGuideBubble", {
-          Passive: null === aZ
+        t: Oh
+      } = (0, nh.D)(), vh = (0, kh.useRef)(bh);
+      return vh.current = bh, (0, fb.t)("popup", vh, null === xh ? null : xh.onSkip, null !== xh, null, "controller:menusSkipTutorial"), (0, gh.jsxs)(Kb.e, {
+        target: bh,
+        placement: Bh,
+        className: Wh()("PlotsGuideBubble", {
+          Passive: null === xh
         }),
-        spotlight: null !== aZ,
+        spotlight: null !== xh,
         spotlightMargin: 30,
-        children: [(0, iZ.jsxs)("div", {
+        children: [(0, gh.jsxs)("div", {
           className: "PlotsGuideBubbleHeader",
-          children: [(0, iZ.jsx)("img", {
+          children: [(0, gh.jsx)("img", {
             className: "PlotsGuideBubblePortrait",
-            src: zf,
+            src: Xb,
             alt: "",
             draggable: !1
-          }), (0, iZ.jsx)("span", {
+          }), (0, gh.jsx)("span", {
             className: "PlotsGuideBubbleSpeaker",
-            children: pZ("plotsGame:maverickName")
-          }), null !== aZ && (0, iZ.jsx)(nf, {
-            onSkip: aZ.onSkip
+            children: Oh("plotsGame:maverickName")
+          }), null !== xh && (0, gh.jsx)(wb, {
+            onSkip: xh.onSkip
           })]
-        }), (0, iZ.jsx)("p", {
+        }), (0, gh.jsx)("p", {
           className: "PlotsGuideBubbleText",
-          children: sZ
+          children: Vh
         })]
       })
     }
 
-    function bf(ZZ) {
+    function Cb(hh) {
       let {
-        className: fZ,
-        icon: QZ,
-        title: aZ,
-        children: sZ
-      } = ZZ;
-      return (0, iZ.jsxs)("div", {
-        className: CZ()("PlotsCard", fZ),
+        className: bh,
+        icon: Bh,
+        title: xh,
+        children: Vh
+      } = hh;
+      return (0, gh.jsxs)("div", {
+        className: Wh()("PlotsCard", bh),
         role: "status",
         "data-passing-over-row": "",
-        children: [(0, iZ.jsx)("span", {
+        children: [(0, gh.jsx)("span", {
           className: "PlotsCardIcon",
-          children: (0, iZ.jsx)(qZ.d, {
-            name: QZ
+          children: (0, gh.jsx)(fh.b, {
+            name: Bh
           })
-        }), (0, iZ.jsxs)("div", {
+        }), (0, gh.jsxs)("div", {
           className: "PlotsCardBody",
-          children: [(0, iZ.jsx)("div", {
+          children: [(0, gh.jsx)("div", {
             className: "PlotsCardTitle SmallTextBold",
-            children: aZ
-          }), sZ]
+            children: xh
+          }), Vh]
         })]
       })
     }
 
-    function Af(ZZ) {
+    function ib(hh) {
       let {
-        progress: fZ,
-        goal: QZ
-      } = ZZ;
-      const aZ = Math.min(fZ, QZ);
-      return (0, iZ.jsxs)("div", {
+        progress: bh,
+        goal: Bh
+      } = hh;
+      const xh = Math.min(bh, Bh);
+      return (0, gh.jsxs)("div", {
         className: "PlotsProgress",
-        children: [(0, iZ.jsx)("div", {
+        children: [(0, gh.jsx)("div", {
           className: "PlotsProgressBar",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": QZ,
-          "aria-valuenow": aZ,
-          children: (0, iZ.jsx)("div", {
+          "aria-valuemax": Bh,
+          "aria-valuenow": xh,
+          children: (0, gh.jsx)("div", {
             className: "PlotsProgressBarFill",
             style: {
-              transform: `scaleX(${aZ/QZ})`
+              transform: `scaleX(${xh/Bh})`
             }
           })
-        }), (0, iZ.jsxs)("span", {
+        }), (0, gh.jsxs)("span", {
           className: "PlotsProgressCount",
-          children: [aZ, "/", QZ]
+          children: [xh, "/", Bh]
         })]
       })
     }
 
-    function Wf(ZZ) {
+    function Yb(hh) {
       let {
-        progress: fZ,
-        guide: QZ
-      } = ZZ;
+        progress: bh,
+        guide: Bh
+      } = hh;
       const {
-        t: aZ
-      } = (0, gZ.J)(), {
-        isTouchScreen: sZ
-      } = (0, yZ.p)(["isTouchScreen"]), GZ = fZ.filled < 5;
-      return (0, iZ.jsxs)(iZ.Fragment, {
-        children: [(GZ || fZ.total - fZ.filled <= 5) && (0, iZ.jsx)("div", {
+        t: xh
+      } = (0, nh.D)(), {
+        isTouchScreen: Vh
+      } = (0, vh.m)(["isTouchScreen"]), kh = bh.filled < 5;
+      return (0, gh.jsxs)(gh.Fragment, {
+        children: [(kh || bh.total - bh.filled <= 5) && (0, gh.jsx)("div", {
           className: "PlotsGuideHandLayer",
-          children: (0, iZ.jsx)("div", {
-            ref: QZ.bindHand,
+          children: (0, gh.jsx)("div", {
+            ref: Bh.bindHand,
             className: "PlotsGuideHand",
-            children: (0, iZ.jsx)(qZ.d, {
+            children: (0, gh.jsx)(fh.b, {
               name: "hand-point-left",
               className: "SmallTextBold TouchTutorialIcon"
             })
           })
-        }), (0, iZ.jsx)(uZ.e, {
+        }), (0, gh.jsx)(th.g, {
           placement: "bottom",
-          children: (0, iZ.jsxs)(bf, {
+          children: (0, gh.jsxs)(Cb, {
             icon: "hammer",
-            title: aZ(LZ(fZ.id).displayName.translationKey),
-            children: [GZ && (0, iZ.jsx)("div", {
+            title: xh(ph(bh.id).displayName.translationKey),
+            children: [kh && (0, gh.jsx)("div", {
               className: "PlotsCardHint SmallTextLight",
-              children: sZ ? aZ("plotsGame:guideBuildTouch") : Sf(aZ)
-            }), (0, iZ.jsx)(Af, {
-              progress: fZ.filled,
-              goal: fZ.total
+              children: Vh ? xh("plotsGame:guideBuildTouch") : Qb(xh)
+            }), (0, gh.jsx)(ib, {
+              progress: bh.filled,
+              goal: bh.total
             })]
           })
         })]
       })
     }
 
-    function Sf(ZZ) {
-      const fZ = NZ.s["alt-fire"][0];
-      return "Mouse3" === fZ ? ZZ("plotsGame:guideBuildRightClick") : ZZ("plotsGame:guideBuildKeys", {
-        key: (0, NZ.l)(fZ)
+    function Qb(hh) {
+      const bh = Rh.A["alt-fire"][0];
+      return "Mouse3" === bh ? hh("plotsGame:guideBuildRightClick") : hh("plotsGame:guideBuildKeys", {
+        key: (0, Rh.n)(bh)
       })
     }
 
-    function Lf() {
-      return (0, iZ.jsx)("div", {
+    function Lb() {
+      return (0, gh.jsx)("div", {
         className: "PlotsGuideDragHand",
-        children: (0, iZ.jsx)(qZ.d, {
+        children: (0, gh.jsx)(fh.b, {
           name: "hand-back-point-up",
           className: "SmallTextBold TouchTutorialIcon"
         })
       })
     }
-    var ef = QZ(1364),
-      Mf = QZ(1381),
-      Xf = QZ(1608),
-      df = QZ(5803),
-      Ef = QZ(45866),
-      tf = QZ(10297);
-    const Hf = [
+    var pb = Bh(1334),
+      db = Bh(1342),
+      Ib = Bh(1578),
+      Jb = Bh(5972),
+      Sb = Bh(45790),
+      ab = Bh(10314);
+    const Nb = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
@@ -1216,45 +1216,45 @@ export const modules = {
       [0, 1, 0],
       [0, -1, 0]
     ];
-    var Pf = QZ(10316),
-      Uf = QZ(65990),
-      kf = QZ(10310);
-    const Vf = {
+    var gb = Bh(10330),
+      Fb = Bh(65994),
+      sb = Bh(10324);
+    const qb = {
       1: [0, -1],
       2: [-1, 0],
       3: [0, 1],
       4: [1, 0]
     };
 
-    function Df(ZZ) {
-      let [fZ, QZ] = ZZ;
-      return [-QZ, fZ]
+    function zb(hh) {
+      let [bh, Bh] = hh;
+      return [-Bh, bh]
     }
 
-    function Yf(ZZ, fZ) {
-      return ZZ[0] === fZ[0] && ZZ[1] === fZ[1]
+    function cb(hh, bh) {
+      return hh[0] === bh[0] && hh[1] === bh[1]
     }
 
-    function Of(ZZ, fZ) {
-      return ZZ[0] * fZ[0] + ZZ[1] * fZ[1] === 0
+    function Db(hh, bh) {
+      return hh[0] * bh[0] + hh[1] * bh[1] === 0
     }
-    const Ff = [
+    const jb = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
-    var Tf = QZ(10334);
+    var eb = Bh(10360);
 
-    function Rf(ZZ, fZ, QZ, aZ, sZ) {
-      return fZ < Tf.r || fZ >= Tf.r + Tf.u || Math.floor(ZZ / Tf.z) === Math.floor(aZ / Tf.z) && Math.floor(QZ / Tf.z) === Math.floor(sZ / Tf.z)
+    function Gb(hh, bh, Bh, xh, Vh) {
+      return bh < eb.j || bh >= eb.j + eb.n || Math.floor(hh / eb.q) === Math.floor(xh / eb.q) && Math.floor(Bh / eb.q) === Math.floor(Vh / eb.q)
     }
-    const mf = "Splitter",
-      lf = "Sorting Gate",
-      xf = new Set(Tf.P),
-      wf = new Set([...Tf.P, "Belt Loader", "Fast Loader", lf]),
-      jf = new Set(Tf.y),
-      Bf = [
+    const yb = "Splitter",
+      Pb = "Sorting Gate",
+      rb = new Set(eb.D),
+      Ub = new Set([...eb.D, "Belt Loader", "Fast Loader", Pb]),
+      Ab = new Set(eb.p),
+      Mb = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 0, 1],
@@ -1263,387 +1263,387 @@ export const modules = {
         [0, -1, 0]
       ];
 
-    function ZQ(ZZ) {
-      var fZ, QZ;
-      return null !== (fZ = null === (QZ = UZ.j[ZZ]) || void 0 === QZ ? void 0 : QZ.meta.rootName) && void 0 !== fZ ? fZ : ""
+    function Eb(hh) {
+      var bh, Bh;
+      return null !== (bh = null === (Bh = qh.l[hh]) || void 0 === Bh ? void 0 : Bh.meta.rootName) && void 0 !== bh ? bh : ""
     }
 
-    function fQ(ZZ) {
-      return ZQ(ZZ) === Tf.i && (0, Tf.Z)(UZ.j[ZZ].name)
+    function ub(hh) {
+      return Eb(hh) === eb.e && (0, eb.M)(qh.l[hh].name)
     }
-    var QQ = QZ(10305),
-      aQ = QZ(10324);
-    const sQ = [
+    var hB = Bh(10316),
+      bB = Bh(10338);
+    const BB = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
 
-    function GQ(ZZ) {
-      var fZ, QZ;
-      const aZ = null === (fZ = UZ.j[ZZ]) || void 0 === fZ ? void 0 : fZ.meta;
-      return (null === aZ || void 0 === aZ ? void 0 : aZ.rootName) !== aQ.m ? null : {
-        rot: null !== (QZ = aZ.rot) && void 0 !== QZ ? QZ : 1,
-        half: (0, aQ.d)(aZ.rootName, aZ.metaStr)
+    function xB(hh) {
+      var bh, Bh;
+      const xh = null === (bh = qh.l[hh]) || void 0 === bh ? void 0 : bh.meta;
+      return (null === xh || void 0 === xh ? void 0 : xh.rootName) !== bB.k ? null : {
+        rot: null !== (Bh = xh.rot) && void 0 !== Bh ? Bh : 1,
+        half: (0, bB.e)(xh.rootName, xh.metaStr)
       }
     }
 
-    function pQ(ZZ, fZ, QZ, aZ) {
-      return GQ(ZZ(fZ, QZ, aZ))
+    function VB(hh, bh, Bh, xh) {
+      return xB(hh(bh, Bh, xh))
     }
 
-    function yQ(ZZ, fZ) {
-      return null !== fZ ? (0, aQ.c)(aQ.m, ZZ, fZ) : 1 === ZZ ? aQ.m : `${aQ.m}|meta|rot${ZZ}`
+    function kB(hh, bh) {
+      return null !== bh ? (0, bB.b)(bB.k, hh, bh) : 1 === hh ? bB.k : `${bB.k}|meta|rot${hh}`
     }
 
-    function rQ(ZZ, fZ, QZ, aZ, sZ) {
+    function OB(hh, bh, Bh, xh, Vh) {
       let {
-        rot: GZ,
-        half: pZ
-      } = sZ;
-      const [yZ, rZ] = (0, aQ.j)(GZ, pZ), NZ = pQ(ZZ, fZ + yZ, QZ, aZ + rZ);
-      return null !== NZ && NZ.rot === GZ && NZ.half === aQ.o[pZ]
+        rot: kh,
+        half: Oh
+      } = Vh;
+      const [vh, Zh] = (0, bB.g)(kh, Oh), Rh = VB(hh, bh + vh, Bh, xh + Zh);
+      return null !== Rh && Rh.rot === kh && Rh.half === bB.n[Oh]
     }
 
-    function NQ(ZZ, fZ, QZ, aZ, sZ) {
-      return null === sZ.half || !rQ(ZZ, fZ, QZ, aZ, sZ)
+    function vB(hh, bh, Bh, xh, Vh) {
+      return null === Vh.half || !OB(hh, bh, Bh, xh, Vh)
     }
-    var gQ = QZ(10352),
-      IQ = QZ(65976),
-      CQ = QZ(10360);
-    const KQ = [0, 1, 4, 5];
+    var ZB = Bh(10384),
+      RB = Bh(65987),
+      nB = Bh(10393);
+    const oB = [0, 1, 4, 5];
 
-    function vQ(ZZ, fZ, QZ, aZ) {
-      return 0 !== fZ && (QZ ? function(ZZ, fZ) {
-        return fZ === CQ.o || void 0 === (0, IQ.w)(ZZ) || (0, IQ.h)(ZZ) === (0, CQ.I)(fZ)
-      }(ZZ, fZ) : !aZ || void 0 === (0, IQ.w)(ZZ) || fZ === CQ.o)
+    function WB(hh, bh, Bh, xh) {
+      return 0 !== bh && (Bh ? function(hh, bh) {
+        return bh === nB.j || void 0 === (0, RB.u)(hh) || (0, RB.g)(hh) === (0, nB.N)(bh)
+      }(hh, bh) : !xh || void 0 === (0, RB.u)(hh) || bh === nB.j)
     }
 
-    function uQ(ZZ, fZ, QZ, aZ, sZ, GZ) {
-      let pZ = 0;
-      for (const yZ of KQ) {
-        const [rZ, NZ, gZ] = gQ.j[yZ], IZ = ZZ(fZ + rZ, QZ + NZ, aZ + gZ), CZ = (0, IQ.k)(IZ);
-        if (0 === CZ || (0, IQ.p)(IZ) !== sZ) continue;
-        const KZ = 1 << (1 ^ yZ),
-          vZ = CZ === CQ.o ? (0, IQ.m)(IZ) : (0, CQ.D)(CZ, 0),
-          uZ = CZ === CQ.o || void 0 === (0, IQ.w)(IZ) || 0 !== ((0, IQ.h)(IZ) & KZ),
-          qZ = CZ !== CQ.o || 0 !== (GZ & 1 << yZ);
-        vZ & KZ && uZ && qZ && (pZ |= 1 << yZ)
+    function TB(hh, bh, Bh, xh, Vh, kh) {
+      let Oh = 0;
+      for (const vh of oB) {
+        const [Zh, Rh, nh] = ZB.g[vh], oh = hh(bh + Zh, Bh + Rh, xh + nh), Wh = (0, RB.l)(oh);
+        if (0 === Wh || (0, RB.n)(oh) !== Vh) continue;
+        const Th = 1 << (1 ^ vh),
+          Hh = Wh === nB.j ? (0, RB.m)(oh) : (0, nB.G)(Wh, 0),
+          th = Wh === nB.j || void 0 === (0, RB.u)(oh) || 0 !== ((0, RB.g)(oh) & Th),
+          fh = Wh !== nB.j || 0 !== (kh & 1 << vh);
+        Hh & Th && th && fh && (Oh |= 1 << vh)
       }
-      return pZ
+      return Oh
     }
 
-    function qQ(ZZ, fZ, QZ, aZ) {
-      return ZZ.find((ZZ => {
+    function HB(hh, bh, Bh, xh) {
+      return hh.find((hh => {
         let {
-          pos: sZ
-        } = ZZ;
-        return sZ[0] === fZ && sZ[1] === QZ && sZ[2] === aZ
+          pos: Vh
+        } = hh;
+        return Vh[0] === bh && Vh[1] === Bh && Vh[2] === xh
       }))
     }
 
-    function zQ(ZZ, fZ, QZ, aZ, sZ) {
-      const GZ = (0, IQ.h)(sZ),
-        pZ = (0, IQ.j)(sZ);
-      if ((GZ & pZ) === pZ) return sZ;
-      let yZ = GZ;
-      return gQ.j.forEach(((GZ, rZ) => {
-        let [NZ, gZ, IZ] = GZ;
-        if (0 === (yZ & pZ & 1 << rZ)) return;
-        const CZ = ZZ(fZ + NZ, QZ + gZ, aZ + IZ);
-        (0, IQ.C)(CZ, sZ) || function(ZZ, fZ, QZ) {
-          const aZ = (0, IQ.p)(ZZ);
-          return 0 === (CQ.q & 1 << QZ) && void 0 !== aZ && (0, IQ.p)(fZ) === aZ && 0 !== ((0, IQ.m)(fZ) & 1 << (0, gQ.t)(QZ))
-        }(sZ, CZ, rZ) || (yZ &= ~(1 << rZ))
-      })), yZ === GZ ? sZ : (0, IQ.z)(sZ, yZ)
+    function tB(hh, bh, Bh, xh, Vh) {
+      const kh = (0, RB.g)(Vh),
+        Oh = (0, RB.k)(Vh);
+      if ((kh & Oh) === Oh) return Vh;
+      let vh = kh;
+      return ZB.g.forEach(((kh, Zh) => {
+        let [Rh, nh, oh] = kh;
+        if (0 === (vh & Oh & 1 << Zh)) return;
+        const Wh = hh(bh + Rh, Bh + nh, xh + oh);
+        (0, RB.y)(Wh, Vh) || function(hh, bh, Bh) {
+          const xh = (0, RB.n)(hh);
+          return 0 === (nB.n & 1 << Bh) && void 0 !== xh && (0, RB.n)(bh) === xh && 0 !== ((0, RB.m)(bh) & 1 << (0, ZB.o)(Bh))
+        }(Vh, Wh, Zh) || (vh &= ~(1 << Zh))
+      })), vh === kh ? Vh : (0, RB.v)(Vh, vh)
     }
-    var hQ = QZ(66237),
-      oQ = QZ(6640);
+    var fB = Bh(66213),
+      XB = Bh(6719);
 
-    function nQ(ZZ) {
-      const fZ = UZ.j[ZZ];
-      if (void 0 === fZ || 0 === ZZ) return null;
+    function KB(hh) {
+      const bh = qh.l[hh];
+      if (void 0 === bh || 0 === hh) return null;
       const {
-        rootName: QZ,
-        rot: aZ,
-        open: sZ,
-        metaStr: GZ
-      } = fZ.meta;
-      return "door" !== UZ.j[QZ].model || QZ.startsWith("_") || null === aZ || null === sZ ? null : {
-        root: QZ,
-        rot: aZ,
-        open: sZ,
-        hingeRight: (0, oQ.k)(GZ)
+        rootName: Bh,
+        rot: xh,
+        open: Vh,
+        metaStr: kh
+      } = bh.meta;
+      return "door" !== qh.l[Bh].model || Bh.startsWith("_") || null === xh || null === Vh ? null : {
+        root: Bh,
+        rot: xh,
+        open: Vh,
+        hingeRight: (0, XB.h)(kh)
       }
     }
 
-    function JQ(ZZ) {
+    function mB(hh) {
       let {
-        root: fZ,
-        rot: QZ,
-        open: aZ,
-        hingeRight: sZ
-      } = ZZ;
-      return sZ ? (0, UZ.k)((0, oQ.m)(fZ, QZ, aZ)) : 1 !== QZ || aZ ? (0, UZ.k)(`${fZ}|meta|rot${QZ}|${aZ?"open":"closed"}`) : (0, UZ.k)(fZ)
+        root: bh,
+        rot: Bh,
+        open: xh,
+        hingeRight: Vh
+      } = hh;
+      return Vh ? (0, qh.o)((0, XB.m)(bh, Bh, xh)) : 1 !== Bh || xh ? (0, qh.o)(`${bh}|meta|rot${Bh}|${xh?"open":"closed"}`) : (0, qh.o)(bh)
     }
-    const cQ = [new class {
+    const wB = [new class {
       constructor() {
-        this.reshapeOffsets = Ff
+        this.reshapeOffsets = jb
       }
-      handles(ZZ) {
-        var fZ;
-        return "Stairs" === (null === (fZ = UZ.j[ZZ]) || void 0 === fZ ? void 0 : fZ.model)
+      handles(hh) {
+        var bh;
+        return "Stairs" === (null === (bh = qh.l[hh]) || void 0 === bh ? void 0 : bh.model)
       }
-      affects(ZZ) {
-        return this.handles(ZZ)
+      affects(hh) {
+        return this.handles(hh)
       }
-      shape(ZZ, fZ, QZ, aZ, sZ) {
-        const GZ = this.stairsOf(sZ),
-          pZ = this.cornerAt(ZZ, fZ, QZ, aZ, GZ),
-          yZ = GZ.half === kf.c.top ? "top" : "bot";
-        return (0, UZ.k)(`${UZ.j[sZ].meta.rootName}|meta|rot${GZ.rot}|${yZ}${null===pZ?"":`|${pZ}`}`)
+      shape(hh, bh, Bh, xh, Vh) {
+        const kh = this.stairsOf(Vh),
+          Oh = this.cornerAt(hh, bh, Bh, xh, kh),
+          vh = kh.half === sb.b.top ? "top" : "bot";
+        return (0, qh.o)(`${qh.l[Vh].meta.rootName}|meta|rot${kh.rot}|${vh}${null===Oh?"":`|${Oh}`}`)
       }
-      stairsOf(ZZ) {
+      stairsOf(hh) {
         const {
-          rot: fZ,
-          halfblockPlacement: QZ
-        } = UZ.j[ZZ].meta;
+          rot: bh,
+          halfblockPlacement: Bh
+        } = qh.l[hh].meta;
         return {
-          rot: fZ,
-          half: QZ
+          rot: bh,
+          half: Bh
         }
       }
-      stairsAt(ZZ, fZ, QZ, aZ) {
-        const sZ = ZZ(fZ, QZ, aZ);
-        return this.handles(sZ) ? this.stairsOf(sZ) : null
+      stairsAt(hh, bh, Bh, xh) {
+        const Vh = hh(bh, Bh, xh);
+        return this.handles(Vh) ? this.stairsOf(Vh) : null
       }
-      cornerAt(ZZ, fZ, QZ, aZ, sZ) {
+      cornerAt(hh, bh, Bh, xh, Vh) {
         let {
-          rot: GZ,
-          half: pZ
-        } = sZ;
-        const yZ = Vf[GZ],
-          rZ = sZ => {
-            let [yZ, rZ] = sZ;
-            const NZ = this.stairsAt(ZZ, fZ + yZ, QZ, aZ + rZ);
-            return null !== NZ && NZ.rot === GZ && NZ.half === pZ
+          rot: kh,
+          half: Oh
+        } = Vh;
+        const vh = qb[kh],
+          Zh = Vh => {
+            let [vh, Zh] = Vh;
+            const Rh = this.stairsAt(hh, bh + vh, Bh, xh + Zh);
+            return null !== Rh && Rh.rot === kh && Rh.half === Oh
           },
-          NZ = this.stairsAt(ZZ, fZ + yZ[0], QZ, aZ + yZ[1]);
-        if (null !== NZ && NZ.half === pZ) {
-          const ZZ = Vf[NZ.rot];
-          if (Of(yZ, ZZ) && !rZ([-ZZ[0], -ZZ[1]])) return Yf(ZZ, Df(yZ)) ? "outerLeft" : "outerRight"
+          Rh = this.stairsAt(hh, bh + vh[0], Bh, xh + vh[1]);
+        if (null !== Rh && Rh.half === Oh) {
+          const hh = qb[Rh.rot];
+          if (Db(vh, hh) && !Zh([-hh[0], -hh[1]])) return cb(hh, zb(vh)) ? "outerLeft" : "outerRight"
         }
-        const gZ = this.stairsAt(ZZ, fZ - yZ[0], QZ, aZ - yZ[1]);
-        if (null !== gZ && gZ.half === pZ) {
-          const ZZ = Vf[gZ.rot];
-          if (Of(yZ, ZZ) && !rZ(ZZ)) return Yf(ZZ, Df(yZ)) ? "innerLeft" : "innerRight"
+        const nh = this.stairsAt(hh, bh - vh[0], Bh, xh - vh[1]);
+        if (null !== nh && nh.half === Oh) {
+          const hh = qb[nh.rot];
+          if (Db(vh, hh) && !Zh(hh)) return cb(hh, zb(vh)) ? "innerLeft" : "innerRight"
         }
         return null
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = Hf, this.rootIds = new Set(tf.l.map((ZZ => (0, UZ.k)(ZZ))))
+        this.reshapeOffsets = Nb, this.rootIds = new Set(ab.j.map((hh => (0, qh.o)(hh))))
       }
-      handles(ZZ) {
-        var fZ;
-        const QZ = null === (fZ = UZ.j[ZZ]) || void 0 === fZ ? void 0 : fZ.meta;
-        return void 0 !== QZ && this.rootIds.has(QZ.rootId)
+      handles(hh) {
+        var bh;
+        const Bh = null === (bh = qh.l[hh]) || void 0 === bh ? void 0 : bh.meta;
+        return void 0 !== Bh && this.rootIds.has(Bh.rootId)
       }
-      affects(ZZ) {
-        return this.handles(ZZ)
+      affects(hh) {
+        return this.handles(hh)
       }
-      placedBy(ZZ) {
-        return UZ.j[ZZ].meta.rootName === tf.o ? null : tf.o
+      placedBy(hh) {
+        return qh.l[hh].meta.rootName === ab.o ? null : ab.o
       }
-      shape(ZZ, fZ, QZ, aZ, sZ) {
+      shape(hh, bh, Bh, xh, Vh) {
         const {
-          rootId: GZ,
-          rootName: pZ,
-          rot: yZ
-        } = UZ.j[sZ].meta;
-        let rZ = 0;
-        return tf.t[yZ].forEach(((sZ, pZ) => {
-          var NZ;
-          let [gZ, IZ, CZ] = sZ;
-          const KZ = null === (NZ = UZ.j[ZZ(fZ + gZ, QZ + IZ, aZ + CZ)]) || void 0 === NZ ? void 0 : NZ.meta;
-          (null === KZ || void 0 === KZ ? void 0 : KZ.rootId) === GZ && KZ.rot === yZ && (rZ |= 1 << pZ)
-        })), (0, UZ.k)((0, tf.i)(pZ, yZ, rZ))
+          rootId: kh,
+          rootName: Oh,
+          rot: vh
+        } = qh.l[Vh].meta;
+        let Zh = 0;
+        return ab.y[vh].forEach(((Vh, Oh) => {
+          var Rh;
+          let [nh, oh, Wh] = Vh;
+          const Th = null === (Rh = qh.l[hh(bh + nh, Bh + oh, xh + Wh)]) || void 0 === Rh ? void 0 : Rh.meta;
+          (null === Th || void 0 === Th ? void 0 : Th.rootId) === kh && Th.rot === vh && (Zh |= 1 << Oh)
+        })), (0, qh.o)((0, ab.f)(Oh, vh, Zh))
       }
-    }, ...Pf.b.map((ZZ => new Uf.e(ZZ))), new class {
+    }, ...gb.d.map((hh => new Fb.e(hh))), new class {
       constructor() {
-        this.reshapeOffsets = Bf
+        this.reshapeOffsets = Mb
       }
-      handles(ZZ) {
-        const fZ = ZQ(ZZ);
-        return xf.has(fZ) || fZ === Tf.i
+      handles(hh) {
+        const bh = Eb(hh);
+        return rb.has(bh) || bh === eb.e
       }
-      affects(ZZ) {
-        const fZ = ZQ(ZZ);
-        return wf.has(fZ) || jf.has(fZ) || fZ === mf || fZ === Tf.i || void 0 !== Tf.b[fZ]
+      affects(hh) {
+        const bh = Eb(hh);
+        return Ub.has(bh) || Ab.has(bh) || bh === yb || bh === eb.e || void 0 !== eb.b[bh]
       }
-      shape(ZZ, fZ, QZ, aZ, sZ, GZ) {
+      shape(hh, bh, Bh, xh, Vh, kh) {
         const {
-          rootName: pZ,
-          rot: yZ
-        } = UZ.j[sZ].meta;
-        return pZ === Tf.i ? GZ ? sZ : function(ZZ, fZ, QZ, aZ, sZ) {
-          const [GZ, pZ] = Tf.e[sZ - 1];
-          for (let yZ = 1; yZ <= Tf.M; yZ++) {
-            const [rZ, NZ] = [fZ - GZ * yZ, aZ - pZ * yZ], gZ = ZZ(rZ, QZ, NZ);
-            if (ZQ(gZ) === Tf.i && UZ.j[gZ].meta.rot === sZ && Rf(fZ, QZ, aZ, rZ, NZ)) return (0, UZ.k)((0, Tf.eb)(sZ, !fQ(gZ)))
+          rootName: Oh,
+          rot: vh
+        } = qh.l[Vh].meta;
+        return Oh === eb.e ? kh ? Vh : function(hh, bh, Bh, xh, Vh) {
+          const [kh, Oh] = eb.d[Vh - 1];
+          for (let vh = 1; vh <= eb.A; vh++) {
+            const [Zh, Rh] = [bh - kh * vh, xh - Oh * vh], nh = hh(Zh, Bh, Rh);
+            if (Eb(nh) === eb.e && qh.l[nh].meta.rot === Vh && Gb(bh, Bh, xh, Zh, Rh)) return (0, qh.o)((0, eb.V)(Vh, !ub(nh)))
           }
-          return (0, UZ.k)((0, Tf.eb)(sZ, !1))
-        }(ZZ, fZ, QZ, aZ, yZ) : (0, UZ.k)((0, Tf.R)(pZ, yZ, function(ZZ, fZ, QZ, aZ, sZ) {
-          const [GZ, pZ] = Tf.e[sZ - 1], yZ = (sZ, GZ) => function(ZZ, fZ, QZ) {
-            var aZ;
-            const sZ = null === (aZ = UZ.j[ZZ]) || void 0 === aZ ? void 0 : aZ.meta;
-            if (!sZ) return !1;
-            const GZ = sZ.rootName,
-              pZ = wf.has(GZ) || fQ(ZZ);
-            if (!pZ && !jf.has(GZ) && GZ !== mf) return !1;
-            const [yZ, rZ] = Tf.e[sZ.rot - 1];
-            if (pZ && yZ === -fZ && rZ === -QZ) return !0;
-            if (jf.has(GZ)) return yZ === fZ && rZ === QZ;
-            const NZ = UZ.j[ZZ].name;
-            return (GZ === mf ? (0, Tf.cb)(NZ, yZ, rZ) : GZ === lf ? [(0, Tf.U)(NZ, yZ, rZ)] : []).some((ZZ => {
-              let [aZ, sZ] = ZZ;
-              return aZ === -fZ && sZ === -QZ
+          return (0, qh.o)((0, eb.V)(Vh, !1))
+        }(hh, bh, Bh, xh, vh) : (0, qh.o)((0, eb.E)(Oh, vh, function(hh, bh, Bh, xh, Vh) {
+          const [kh, Oh] = eb.d[Vh - 1], vh = (Vh, kh) => function(hh, bh, Bh) {
+            var xh;
+            const Vh = null === (xh = qh.l[hh]) || void 0 === xh ? void 0 : xh.meta;
+            if (!Vh) return !1;
+            const kh = Vh.rootName,
+              Oh = Ub.has(kh) || ub(hh);
+            if (!Oh && !Ab.has(kh) && kh !== yb) return !1;
+            const [vh, Zh] = eb.d[Vh.rot - 1];
+            if (Oh && vh === -bh && Zh === -Bh) return !0;
+            if (Ab.has(kh)) return vh === bh && Zh === Bh;
+            const Rh = qh.l[hh].name;
+            return (kh === yb ? (0, eb.R)(Rh, vh, Zh) : kh === Pb ? [(0, eb.G)(Rh, vh, Zh)] : []).some((hh => {
+              let [xh, Vh] = hh;
+              return xh === -bh && Vh === -Bh
             }))
-          }(ZZ(fZ + sZ, QZ, aZ + GZ), sZ, GZ), rZ = ZZ(fZ - GZ, QZ, aZ - pZ), NZ = ZQ(rZ) === mf && UZ.j[rZ].meta.rot === sZ, gZ = 1 === Tf.b[ZQ(ZZ(fZ, QZ - 1, aZ))] || -1 === Tf.b[ZQ(ZZ(fZ, QZ + 1, aZ))];
-          if (gZ || NZ || yZ(-GZ, -pZ)) return null;
-          const IZ = yZ(-pZ, GZ),
-            CZ = yZ(pZ, -GZ);
-          if (IZ === CZ) return null;
-          return IZ ? "turnLeft" : "turnRight"
-        }(ZZ, fZ, QZ, aZ, yZ)))
+          }(hh(bh + Vh, Bh, xh + kh), Vh, kh), Zh = hh(bh - kh, Bh, xh - Oh), Rh = Eb(Zh) === yb && qh.l[Zh].meta.rot === Vh, nh = 1 === eb.b[Eb(hh(bh, Bh - 1, xh))] || -1 === eb.b[Eb(hh(bh, Bh + 1, xh))];
+          if (nh || Rh || vh(-kh, -Oh)) return null;
+          const oh = vh(-Oh, kh),
+            Wh = vh(Oh, -kh);
+          if (oh === Wh) return null;
+          return oh ? "turnLeft" : "turnRight"
+        }(hh, bh, Bh, xh, vh)))
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = sQ, this.rootId = (0, UZ.k)(aQ.m)
+        this.reshapeOffsets = BB, this.rootId = (0, qh.o)(bB.k)
       }
-      handles(ZZ) {
-        var fZ;
-        return (null === (fZ = UZ.j[ZZ]) || void 0 === fZ ? void 0 : fZ.meta.rootId) === this.rootId
+      handles(hh) {
+        var bh;
+        return (null === (bh = qh.l[hh]) || void 0 === bh ? void 0 : bh.meta.rootId) === this.rootId
       }
-      affects(ZZ) {
-        return this.handles(ZZ)
+      affects(hh) {
+        return this.handles(hh)
       }
-      shape(ZZ, fZ, QZ, aZ, sZ, GZ, pZ) {
-        const yZ = GQ(sZ);
-        return GZ ? (0, UZ.k)(yQ(yZ.rot, this.reshapedHalf(ZZ, fZ, QZ, aZ, yZ))) : (0, UZ.k)(yQ(yZ.rot, pZ ? null : this.placedHalf(ZZ, fZ, QZ, aZ, yZ.rot)))
+      shape(hh, bh, Bh, xh, Vh, kh, Oh) {
+        const vh = xB(Vh);
+        return kh ? (0, qh.o)(kB(vh.rot, this.reshapedHalf(hh, bh, Bh, xh, vh))) : (0, qh.o)(kB(vh.rot, Oh ? null : this.placedHalf(hh, bh, Bh, xh, vh.rot)))
       }
-      placedHalf(ZZ, fZ, QZ, aZ, sZ) {
-        const [GZ, pZ] = QQ.e[sZ];
-        for (const [yZ, rZ] of [
+      placedHalf(hh, bh, Bh, xh, Vh) {
+        const [kh, Oh] = hB.b[Vh];
+        for (const [vh, Zh] of [
             ["right", 1],
             ["left", -1]
           ]) {
-          const NZ = fZ + rZ * GZ,
-            gZ = aZ + rZ * pZ,
-            IZ = pQ(ZZ, NZ, QZ, gZ);
-          if (null !== IZ && IZ.rot === sZ && NQ(ZZ, NZ, QZ, gZ, IZ)) return yZ
+          const Rh = bh + Zh * kh,
+            nh = xh + Zh * Oh,
+            oh = VB(hh, Rh, Bh, nh);
+          if (null !== oh && oh.rot === Vh && vB(hh, Rh, Bh, nh, oh)) return vh
         }
         return null
       }
-      reshapedHalf(ZZ, fZ, QZ, aZ, sZ) {
-        if (null !== sZ.half && rQ(ZZ, fZ, QZ, aZ, sZ)) return sZ.half;
-        for (const GZ of ["right", "left"]) {
-          const [pZ, yZ] = (0, aQ.j)(sZ.rot, GZ), rZ = pQ(ZZ, fZ + pZ, QZ, aZ + yZ);
-          if (null !== rZ && rZ.rot === sZ.rot && rZ.half === aQ.o[GZ]) return GZ
+      reshapedHalf(hh, bh, Bh, xh, Vh) {
+        if (null !== Vh.half && OB(hh, bh, Bh, xh, Vh)) return Vh.half;
+        for (const kh of ["right", "left"]) {
+          const [Oh, vh] = (0, bB.g)(Vh.rot, kh), Zh = VB(hh, bh + Oh, Bh, xh + vh);
+          if (null !== Zh && Zh.rot === Vh.rot && Zh.half === bB.n[kh]) return kh
         }
         return null
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = gQ.j
+        this.reshapeOffsets = ZB.g
       }
-      handles(ZZ) {
-        return void 0 !== (0, IQ.w)(ZZ) || 0 !== (0, IQ.k)(ZZ)
+      handles(hh) {
+        return void 0 !== (0, RB.u)(hh) || 0 !== (0, RB.l)(hh)
       }
-      affects(ZZ) {
-        return this.handles(ZZ)
+      affects(hh) {
+        return this.handles(hh)
       }
-      shape(ZZ, fZ, QZ, aZ, sZ, GZ, pZ, yZ) {
-        if (vQ(sZ, (0, IQ.k)(sZ), GZ, pZ)) return GZ && void 0 !== yZ && ! function(ZZ, fZ, QZ, aZ) {
-          return ZZ.some((ZZ => {
+      shape(hh, bh, Bh, xh, Vh, kh, Oh, vh) {
+        if (WB(Vh, (0, RB.l)(Vh), kh, Oh)) return kh && void 0 !== vh && ! function(hh, bh, Bh, xh) {
+          return hh.some((hh => {
             let {
-              pos: [sZ, GZ, pZ]
-            } = ZZ;
-            return GZ === QZ && Math.abs(sZ - fZ) + Math.abs(pZ - aZ) <= 1
+              pos: [Vh, kh, Oh]
+            } = hh;
+            return kh === Bh && Math.abs(Vh - bh) + Math.abs(Oh - xh) <= 1
           }))
-        }(yZ, fZ, QZ, aZ) ? sZ : this.standingPane(ZZ, fZ, QZ, aZ, sZ, GZ, yZ);
-        if (GZ) return zQ(ZZ, fZ, QZ, aZ, sZ);
-        const rZ = (0, IQ.e)(sZ);
-        return (0, IQ.z)(sZ, pZ ? rZ : rZ | (0, IQ.j)(sZ))
+        }(vh, bh, Bh, xh) ? Vh : this.standingPane(hh, bh, Bh, xh, Vh, kh, vh);
+        if (kh) return tB(hh, bh, Bh, xh, Vh);
+        const Zh = (0, RB.c)(Vh);
+        return (0, RB.v)(Vh, Oh ? Zh : Zh | (0, RB.k)(Vh))
       }
-      standingPane(ZZ, fZ, QZ, aZ, sZ, GZ, pZ) {
-        const yZ = (0, IQ.p)(sZ);
-        if (void 0 === yZ) return sZ;
-        const rZ = void 0 === (0, IQ.w)(sZ),
-          NZ = (0, IQ.k)(sZ),
-          gZ = 0 === NZ ? 0 : NZ === CQ.o ? (0, IQ.m)(sZ) : (0, CQ.D)(NZ, 0),
-          IZ = GZ && void 0 !== pZ && !rZ ? function(ZZ, fZ, QZ, aZ, sZ, GZ, pZ, yZ) {
-            const rZ = (0, IQ.q)(sZ),
-              NZ = void 0 === rZ ? 0 : (0, CQ.D)(rZ, 0);
-            if (0 === NZ || (pZ & NZ) !== NZ || void 0 !== qQ(yZ, fZ, QZ, aZ)) return 0;
-            const gZ = uQ(((fZ, QZ, aZ) => {
-              var sZ, GZ;
-              return null !== (sZ = null === (GZ = qQ(yZ, fZ, QZ, aZ)) || void 0 === GZ ? void 0 : GZ.fromBlock) && void 0 !== sZ ? sZ : ZZ(fZ, QZ, aZ)
-            }), fZ, QZ, aZ, GZ, pZ);
-            return (gZ & NZ) === NZ ? gZ & ~pZ : 0
-          }(ZZ, fZ, QZ, aZ, sZ, yZ, gZ, pZ) : 0,
-          CZ = uQ(ZZ, fZ, QZ, aZ, yZ, gZ) & ~IZ,
+      standingPane(hh, bh, Bh, xh, Vh, kh, Oh) {
+        const vh = (0, RB.n)(Vh);
+        if (void 0 === vh) return Vh;
+        const Zh = void 0 === (0, RB.u)(Vh),
+          Rh = (0, RB.l)(Vh),
+          nh = 0 === Rh ? 0 : Rh === nB.j ? (0, RB.m)(Vh) : (0, nB.G)(Rh, 0),
+          oh = kh && void 0 !== Oh && !Zh ? function(hh, bh, Bh, xh, Vh, kh, Oh, vh) {
+            const Zh = (0, RB.q)(Vh),
+              Rh = void 0 === Zh ? 0 : (0, nB.G)(Zh, 0);
+            if (0 === Rh || (Oh & Rh) !== Rh || void 0 !== HB(vh, bh, Bh, xh)) return 0;
+            const nh = TB(((bh, Bh, xh) => {
+              var Vh, kh;
+              return null !== (Vh = null === (kh = HB(vh, bh, Bh, xh)) || void 0 === kh ? void 0 : kh.fromBlock) && void 0 !== Vh ? Vh : hh(bh, Bh, xh)
+            }), bh, Bh, xh, kh, Oh);
+            return (nh & Rh) === Rh ? nh & ~Oh : 0
+          }(hh, bh, Bh, xh, Vh, vh, nh, Oh) : 0,
+          Wh = TB(hh, bh, Bh, xh, vh, nh) & ~oh,
           {
-            kind: KZ,
-            arms: vZ,
-            sheet: uZ
-          } = (0, CQ.S)((0, IQ.q)(sZ), CZ, function(ZZ) {
-            return (0, IQ.k)(ZZ) === CQ.o ? (0, IQ.m)(ZZ) : 0
-          }(sZ), function(ZZ, fZ, QZ, aZ, sZ) {
-            let GZ = 0;
-            for (const pZ of KQ) {
-              if (0 === (sZ & 1 << pZ)) continue;
-              const [yZ, rZ, NZ] = gQ.j[pZ], gZ = ZZ(fZ + yZ, QZ + rZ, aZ + NZ), IZ = (0, IQ.k)(gZ);
-              0 !== IZ && (0 === ((IZ === CQ.o ? (0, IQ.m)(gZ) : (0, CQ.D)(IZ, 0)) & 1 << (1 ^ pZ)) && (GZ |= 1 << pZ))
+            kind: Th,
+            arms: Hh,
+            sheet: th
+          } = (0, nB.X)((0, RB.q)(Vh), Wh, function(hh) {
+            return (0, RB.l)(hh) === nB.j ? (0, RB.m)(hh) : 0
+          }(Vh), function(hh, bh, Bh, xh, Vh) {
+            let kh = 0;
+            for (const Oh of oB) {
+              if (0 === (Vh & 1 << Oh)) continue;
+              const [vh, Zh, Rh] = ZB.g[Oh], nh = hh(bh + vh, Bh + Zh, xh + Rh), oh = (0, RB.l)(nh);
+              0 !== oh && (0 === ((oh === nB.j ? (0, RB.m)(nh) : (0, nB.G)(oh, 0)) & 1 << (1 ^ Oh)) && (kh |= 1 << Oh))
             }
-            return GZ
-          }(ZZ, fZ, QZ, aZ, gZ)),
-          qZ = rZ ? 0 : GZ ? (0, IQ.h)(sZ) & CQ.q : CQ.q;
-        if (KZ === CQ.o) return (0, IQ.u)(yZ, KZ, vZ | qZ, uZ);
-        const zZ = 0 !== IZ && KZ === (0, IQ.q)(sZ) ? vZ & CZ : vZ;
-        return (0, IQ.u)(yZ, KZ, rZ ? 0 : zZ | qZ)
+            return kh
+          }(hh, bh, Bh, xh, nh)),
+          fh = Zh ? 0 : kh ? (0, RB.g)(Vh) & nB.n : nB.n;
+        if (Th === nB.j) return (0, RB.s)(vh, Th, Hh | fh, th);
+        const Xh = 0 !== oh && Th === (0, RB.q)(Vh) ? Hh & Wh : Hh;
+        return (0, RB.s)(vh, Th, Zh ? 0 : Xh | fh)
       }
-    }, new hQ.d, new class {
+    }, new fB.c, new class {
       constructor() {
         this.reshapeOffsets = []
       }
-      handles(ZZ) {
-        return null !== nQ(ZZ)
+      handles(hh) {
+        return null !== KB(hh)
       }
       affects() {
         return !1
       }
-      shape(ZZ, fZ, QZ, aZ, sZ, GZ, pZ) {
-        const yZ = nQ(sZ);
-        if (GZ || null === yZ) return sZ;
-        const [rZ, NZ] = QQ.e[yZ.rot], gZ = nQ(ZZ(fZ + rZ, QZ, aZ + NZ)), IZ = !pZ && null !== gZ && gZ.root === yZ.root && gZ.rot === yZ.rot && !gZ.hingeRight;
-        return JQ({
-          ...yZ,
-          hingeRight: IZ
+      shape(hh, bh, Bh, xh, Vh, kh, Oh) {
+        const vh = KB(Vh);
+        if (kh || null === vh) return Vh;
+        const [Zh, Rh] = hB.b[vh.rot], nh = KB(hh(bh + Zh, Bh, xh + Rh)), oh = !Oh && null !== nh && nh.root === vh.root && nh.rot === vh.rot && !nh.hingeRight;
+        return mB({
+          ...vh,
+          hingeRight: oh
         })
       }
     }];
 
-    function bQ(ZZ) {
-      for (const aZ of cQ) {
-        var fZ, QZ;
-        if (aZ.handles(ZZ)) return null !== (fZ = null === (QZ = aZ.placedBy) || void 0 === QZ ? void 0 : QZ.call(aZ, ZZ)) && void 0 !== fZ ? fZ : null
+    function lB(hh) {
+      for (const xh of wB) {
+        var bh, Bh;
+        if (xh.handles(hh)) return null !== (bh = null === (Bh = xh.placedBy) || void 0 === Bh ? void 0 : Bh.call(xh, hh)) && void 0 !== bh ? bh : null
       }
       return null
     }
-    const AQ = ["Chest", "Loot Chest", "Moonstone Chest"],
-      WQ = [{
+    const CB = ["Chest", "Loot Chest", "Moonstone Chest"],
+      iB = [{
         name: "Workbench",
         exactMatch: !0
       }, {
@@ -1663,13 +1663,13 @@ export const modules = {
         exactMatch: !1
       }];
 
-    function SQ(ZZ) {
-      return WQ.find((fZ => fZ.exactMatch ? ZZ === fZ.name : ZZ.includes(fZ.name)))
+    function YB(hh) {
+      return iB.find((bh => bh.exactMatch ? hh === bh.name : hh.includes(bh.name)))
     }
-    var LQ = QZ(43182),
-      eQ = QZ(167),
-      MQ = QZ(54679);
-    const XQ = new Map([
+    var QB = Bh(43091),
+      LB = Bh(133),
+      pB = Bh(54787);
+    const dB = new Map([
         ["Aspen Wood Planks", [.78, .706, .502]],
         ["Barkless Aspen Log", [.792, .718, .518]],
         ["Barkless Pine Log", [.49, .353, .275]],
@@ -1689,334 +1689,334 @@ export const modules = {
         ["Stone Bricks", [.522, .545, .573]],
         ["White Wool", [.98, .98, .98]]
       ]),
-      dQ = [...LQ.e.blockRemoveActionRoots, ...AQ, ...tf.l, "Board", "Code Block", "Custom Lobby Block"],
-      EQ = /^(open|closed|(inner|outer)(Left|Right)|Stacked|books\d+|Roots|\w*GrassRoots|Growing|FreshlyGrown|empty|full|Lit)$/;
-    let tQ = null;
+      IB = [...QB.d.blockRemoveActionRoots, ...CB, ...ab.j, "Board", "Code Block", "Custom Lobby Block"],
+      JB = /^(open|closed|(inner|outer)(Left|Right)|Stacked|books\d+|Roots|\w*GrassRoots|Growing|FreshlyGrown|empty|full|Lit)$/;
+    let SB = null;
 
-    function iQ() {
-      return tQ ??= function() {
-        const ZZ = HQ(),
-          fZ = Math.max(...ZZ.map((ZZ => UZ.j[ZZ].id))) + 1,
-          QZ = new Int32Array(fZ),
-          aZ = new Int32Array(fZ),
-          sZ = new Uint8Array(fZ).fill(1),
-          GZ = new Uint8Array(fZ),
-          pZ = new Uint8Array(fZ),
-          yZ = new Array(fZ).fill("Air"),
-          rZ = new Map,
-          NZ = ZZ => {
-            let fZ = rZ.get(ZZ);
-            return void 0 === fZ && (fZ = rZ.size + 1, rZ.set(ZZ, fZ)), fZ
+    function aB() {
+      return SB ??= function() {
+        const hh = NB(),
+          bh = Math.max(...hh.map((hh => qh.l[hh].id))) + 1,
+          Bh = new Int32Array(bh),
+          xh = new Int32Array(bh),
+          Vh = new Uint8Array(bh).fill(1),
+          kh = new Uint8Array(bh),
+          Oh = new Uint8Array(bh),
+          vh = new Array(bh).fill("Air"),
+          Zh = new Map,
+          Rh = hh => {
+            let bh = Zh.get(hh);
+            return void 0 === bh && (bh = Zh.size + 1, Zh.set(hh, bh)), bh
           },
-          gZ = new Set(dQ);
-        for (const CZ of ZZ) {
-          var IZ;
+          nh = new Set(IB);
+        for (const Wh of hh) {
+          var oh;
           const {
-            id: ZZ,
-            meta: fZ,
-            altActionable: rZ,
-            canBePlacedOver: KZ
-          } = UZ.j[CZ];
-          QZ[ZZ] = NZ(PQ(CZ));
-          const vZ = fZ.stairsCorner;
-          if (null === vZ) aZ[ZZ] = QZ[ZZ];
+            id: hh,
+            meta: bh,
+            altActionable: Zh,
+            canBePlacedOver: Th
+          } = qh.l[Wh];
+          Bh[hh] = Rh(gB(Wh));
+          const Hh = bh.stairsCorner;
+          if (null === Hh) xh[hh] = Bh[hh];
           else {
-            const QZ = vZ.endsWith("Right");
-            aZ[ZZ] = NZ(`${fZ.rootName}|rot${QZ?fZ.rot%4+1:fZ.rot}|${fZ.halfblockPlacement}|${vZ.replace("Right","Left")}`)
+            const Bh = Hh.endsWith("Right");
+            xh[hh] = Rh(`${bh.rootName}|rot${Bh?bh.rot%4+1:bh.rot}|${bh.halfblockPlacement}|${Hh.replace("Right","Left")}`)
           }
-          sZ[ZZ] = KZ ? 1 : 0, GZ[ZZ] = rZ || null !== fZ.open || CZ in MQ.c || gZ.has(fZ.rootName) || void 0 !== SQ(fZ.rootName) ? 1 : 0;
+          Vh[hh] = Th ? 1 : 0, kh[hh] = Zh || null !== bh.open || Wh in pB.d || nh.has(bh.rootName) || void 0 !== YB(bh.rootName) ? 1 : 0;
           const {
-            rootName: uZ
-          } = fZ;
-          pZ[ZZ] = null !== fZ.open || AQ.includes(uZ) || uZ.includes("Bookshelf") || uZ.includes("Mailbox") ? 1 : 0, yZ[ZZ] = null !== (IZ = bQ(ZZ)) && void 0 !== IZ ? IZ : uZ
+            rootName: th
+          } = bh;
+          Oh[hh] = null !== bh.open || CB.includes(th) || th.includes("Bookshelf") || th.includes("Mailbox") ? 1 : 0, vh[hh] = null !== (oh = lB(hh)) && void 0 !== oh ? oh : th
         }
         return {
-          kinds: QZ,
-          shapes: aZ,
-          empty: sZ,
-          inUse: GZ,
-          ownAltActionMessage: pZ,
-          placingItems: yZ
+          kinds: Bh,
+          shapes: xh,
+          empty: Vh,
+          inUse: kh,
+          ownAltActionMessage: Oh,
+          placingItems: vh
         }
-      }(), tQ
+      }(), SB
     }
 
-    function HQ() {
-      return Object.keys(UZ.j).filter((ZZ => UZ.j[ZZ].name === ZZ))
+    function NB() {
+      return Object.keys(qh.l).filter((hh => qh.l[hh].name === hh))
     }
 
-    function PQ(ZZ) {
-      var fZ;
-      const QZ = UZ.j[ZZ],
+    function gB(hh) {
+      var bh;
+      const Bh = qh.l[hh],
         {
-          rootName: aZ,
-          rot: sZ
-        } = QZ.meta,
-        GZ = (0, IQ.w)(QZ.id);
-      if (0 !== (0, IQ.e)(QZ.id)) {
-        if (void 0 !== GZ && GZ !== QZ.id) return PQ(UZ.j[GZ].name)
-      } else if (void 0 !== GZ || 0 !== (0, IQ.k)(QZ.id)) return aZ;
-      const [, ...pZ] = (null !== (fZ = QZ.rootMetaDesc) && void 0 !== fZ ? fZ : ZZ).split("|"), yZ = pZ.filter((ZZ => !("meta" === ZZ || EQ.test(ZZ) || (0, Pf.q)(QZ) && /^[nesw]+$/.test(ZZ) || tf.l.includes(aZ) && /^[lrud]+$/.test(ZZ) || eQ.q.includes(aZ) && /^(left|right)$/.test(ZZ))));
-      return [aZ, ...yZ].map((ZZ => "fenceGate" === QZ.model && ZZ === `rot${sZ}` ? "rot" + ((sZ - 1) % 2 + 1) : ZZ)).join("|")
+          rootName: xh,
+          rot: Vh
+        } = Bh.meta,
+        kh = (0, RB.u)(Bh.id);
+      if (0 !== (0, RB.c)(Bh.id)) {
+        if (void 0 !== kh && kh !== Bh.id) return gB(qh.l[kh].name)
+      } else if (void 0 !== kh || 0 !== (0, RB.l)(Bh.id)) return xh;
+      const [, ...Oh] = (null !== (bh = Bh.rootMetaDesc) && void 0 !== bh ? bh : hh).split("|"), vh = Oh.filter((hh => !("meta" === hh || JB.test(hh) || (0, gb.u)(Bh) && /^[nesw]+$/.test(hh) || ab.j.includes(xh) && /^[lrud]+$/.test(hh) || LB.p.includes(xh) && /^(left|right)$/.test(hh))));
+      return [xh, ...vh].map((hh => "fenceGate" === Bh.model && hh === `rot${Vh}` ? "rot" + ((Vh - 1) % 2 + 1) : hh)).join("|")
     }
 
-    function UQ(ZZ, fZ) {
+    function FB(hh, bh) {
       const {
-        kinds: QZ,
-        shapes: aZ
-      } = iQ();
-      return QZ[ZZ] === QZ[fZ] || aZ[ZZ] === aZ[fZ]
+        kinds: Bh,
+        shapes: xh
+      } = aB();
+      return Bh[hh] === Bh[bh] || xh[hh] === xh[bh]
     }
 
-    function kQ(ZZ) {
-      return 1 === iQ().empty[ZZ]
+    function sB(hh) {
+      return 1 === aB().empty[hh]
     }
 
-    function VQ(ZZ) {
-      return iQ().placingItems[ZZ]
+    function qB(hh) {
+      return aB().placingItems[hh]
     }
 
-    function DQ(ZZ) {
-      return XQ.get(UZ.j[ZZ].meta.rootName)
+    function zB(hh) {
+      return dB.get(qh.l[hh].meta.rootName)
     }
-    var YQ = QZ(66593),
-      OQ = QZ(913);
-    class FQ {
-      constructor(ZZ) {
-        this.api = ZZ, this.chunks = [], this.versions = [], this.lastCheckMs = -1 / 0
+    var cB = Bh(66557),
+      DB = Bh(889);
+    class jB {
+      constructor(hh) {
+        this.api = hh, this.chunks = [], this.versions = [], this.lastCheckMs = -1 / 0
       }
-      watch(ZZ) {
-        const fZ = OQ.h.IC;
+      watch(hh) {
+        const bh = DB.l.KW;
         this.chunks = [];
-        for (let QZ = 0; QZ < ZZ.length; QZ += 3) {
-          const aZ = Math.floor(ZZ[QZ] / fZ),
-            sZ = Math.floor(ZZ[QZ + 1] / fZ),
-            GZ = Math.floor(ZZ[QZ + 2] / fZ);
-          this.watches(aZ, sZ, GZ) || this.chunks.push(aZ, sZ, GZ)
+        for (let Bh = 0; Bh < hh.length; Bh += 3) {
+          const xh = Math.floor(hh[Bh] / bh),
+            Vh = Math.floor(hh[Bh + 1] / bh),
+            kh = Math.floor(hh[Bh + 2] / bh);
+          this.watches(xh, Vh, kh) || this.chunks.push(xh, Vh, kh)
         }
         this.versions = [], this.lastCheckMs = -1 / 0, this.changed()
       }
       changed() {
-        const ZZ = performance.now();
-        if (ZZ - this.lastCheckMs < 100) return !1;
-        this.lastCheckMs = ZZ;
-        let fZ = !1;
-        for (let QZ = 0; QZ < this.chunks.length; QZ += 3) {
-          const ZZ = this.api.getChunkVersion(this.chunks[QZ], this.chunks[QZ + 1], this.chunks[QZ + 2]);
-          this.versions[QZ / 3] !== ZZ && (this.versions[QZ / 3] = ZZ, fZ = !0)
+        const hh = performance.now();
+        if (hh - this.lastCheckMs < 100) return !1;
+        this.lastCheckMs = hh;
+        let bh = !1;
+        for (let Bh = 0; Bh < this.chunks.length; Bh += 3) {
+          const hh = this.api.getChunkVersion(this.chunks[Bh], this.chunks[Bh + 1], this.chunks[Bh + 2]);
+          this.versions[Bh / 3] !== hh && (this.versions[Bh / 3] = hh, bh = !0)
         }
-        return fZ
+        return bh
       }
-      watches(ZZ, fZ, QZ) {
-        for (let aZ = 0; aZ < this.chunks.length; aZ += 3)
-          if (this.chunks[aZ] === ZZ && this.chunks[aZ + 1] === fZ && this.chunks[aZ + 2] === QZ) return !0;
+      watches(hh, bh, Bh) {
+        for (let xh = 0; xh < this.chunks.length; xh += 3)
+          if (this.chunks[xh] === hh && this.chunks[xh + 1] === bh && this.chunks[xh + 2] === Bh) return !0;
         return !1
       }
     }
-    var TQ = QZ(66591);
+    var eB = Bh(66548);
 
-    function RQ(ZZ, fZ, QZ, aZ, sZ) {
-      if (!ZZ.isBlockInLoadedChunk(fZ, aZ - 6, QZ) || !ZZ.isBlockInLoadedChunk(fZ, aZ + 6 + sZ, QZ) || !ZZ.canModifyBlockAt(fZ, aZ, QZ)) return NaN;
-      let GZ = aZ - 1;
-      if (0 !== ZZ.getBlockId(fZ, GZ, QZ)) {
-        for (; GZ < aZ + 6 && 0 !== ZZ.getBlockId(fZ, GZ + 1, QZ);) GZ++;
-        return GZ
+    function GB(hh, bh, Bh, xh, Vh) {
+      if (!hh.isBlockInLoadedChunk(bh, xh - 6, Bh) || !hh.isBlockInLoadedChunk(bh, xh + 6 + Vh, Bh) || !hh.canModifyBlockAt(bh, xh, Bh)) return NaN;
+      let kh = xh - 1;
+      if (0 !== hh.getBlockId(bh, kh, Bh)) {
+        for (; kh < xh + 6 && 0 !== hh.getBlockId(bh, kh + 1, Bh);) kh++;
+        return kh
       }
-      for (; GZ > aZ - 6;)
-        if (GZ--, 0 !== ZZ.getBlockId(fZ, GZ, QZ)) return GZ;
+      for (; kh > xh - 6;)
+        if (kh--, 0 !== hh.getBlockId(bh, kh, Bh)) return kh;
       return NaN
     }
 
-    function mQ(ZZ, fZ, QZ, aZ, sZ) {
-      let GZ = 0;
-      for (let pZ = aZ + 1; pZ <= aZ + sZ; pZ++) 0 !== ZZ.getBlockId(fZ, pZ, QZ) && GZ++;
-      return GZ
+    function yB(hh, bh, Bh, xh, Vh) {
+      let kh = 0;
+      for (let Oh = xh + 1; Oh <= xh + Vh; Oh++) 0 !== hh.getBlockId(bh, Oh, Bh) && kh++;
+      return kh
     }
 
-    function lQ(ZZ) {
-      const fZ = new Map;
-      for (const pZ of ZZ) {
-        var QZ;
-        if (Number.isNaN(pZ)) return null;
-        fZ.set(pZ, (null !== (QZ = fZ.get(pZ)) && void 0 !== QZ ? QZ : 0) + 1)
+    function PB(hh) {
+      const bh = new Map;
+      for (const Oh of hh) {
+        var Bh;
+        if (Number.isNaN(Oh)) return null;
+        bh.set(Oh, (null !== (Bh = bh.get(Oh)) && void 0 !== Bh ? Bh : 0) + 1)
       }
-      let aZ = NaN,
-        sZ = 0;
-      for (const [pZ, yZ] of fZ)(yZ > sZ || yZ === sZ && pZ < aZ) && (aZ = pZ, sZ = yZ);
-      let GZ = 0;
-      for (const pZ of ZZ) GZ += Math.abs(pZ - aZ);
-      return GZ
+      let xh = NaN,
+        Vh = 0;
+      for (const [Oh, vh] of bh)(vh > Vh || vh === Vh && Oh < xh) && (xh = Oh, Vh = vh);
+      let kh = 0;
+      for (const Oh of hh) kh += Math.abs(Oh - xh);
+      return kh
     }
 
-    function xQ(ZZ, fZ, QZ, aZ) {
+    function rB(hh, bh, Bh, xh) {
       const {
-        eye: sZ,
-        forward: GZ,
-        tanHalfFovX: pZ,
-        tanHalfFovY: yZ
-      } = ZZ, [rZ, NZ] = function(ZZ) {
-        let [fZ, QZ, aZ] = ZZ;
-        const sZ = Math.hypot(fZ, aZ),
-          [GZ, pZ] = [aZ / sZ, -fZ / sZ];
+        eye: Vh,
+        forward: kh,
+        tanHalfFovX: Oh,
+        tanHalfFovY: vh
+      } = hh, [Zh, Rh] = function(hh) {
+        let [bh, Bh, xh] = hh;
+        const Vh = Math.hypot(bh, xh),
+          [kh, Oh] = [xh / Vh, -bh / Vh];
         return [
-          [GZ, 0, pZ],
-          [QZ * pZ, aZ * GZ - fZ * pZ, -QZ * GZ]
+          [kh, 0, Oh],
+          [Bh * Oh, xh * kh - bh * Oh, -Bh * kh]
         ]
-      }(GZ), [gZ, IZ] = [fZ * pZ, QZ * yZ], CZ = GZ[0] + gZ * rZ[0] + IZ * NZ[0], KZ = GZ[1] + IZ * NZ[1], vZ = GZ[2] + gZ * rZ[2] + IZ * NZ[2], uZ = (aZ - sZ[1]) / KZ;
-      return uZ > 0 && uZ < 1 / 0 ? [sZ[0] + uZ * CZ, sZ[2] + uZ * vZ] : null
+      }(kh), [nh, oh] = [bh * Oh, Bh * vh], Wh = kh[0] + nh * Zh[0] + oh * Rh[0], Th = kh[1] + oh * Rh[1], Hh = kh[2] + nh * Zh[2] + oh * Rh[2], th = (xh - Vh[1]) / Th;
+      return th > 0 && th < 1 / 0 ? [Vh[0] + th * Wh, Vh[2] + th * Hh] : null
     }
-    const wQ = "plotsBlueprintPlacementChanged",
-      jQ = {
+    const UB = "plotsBlueprintPlacementChanged",
+      AB = {
         size: .9,
         alpha: .2,
         crossed: !1
       };
-    class BQ {
-      constructor(ZZ, fZ) {
-        this.api = ZZ, this.localPlayerId = fZ, this.placing = null, this.view = null, this.camera = {
+    class MB {
+      constructor(hh, bh) {
+        this.api = hh, this.localPlayerId = bh, this.placing = null, this.view = null, this.camera = {
           eye: [0, 0, 0],
           forward: [0, 0, 1],
           tanHalfFovX: 1,
           tanHalfFovY: 1
-        }, this.chunkWatch = void 0, this.meshes = void 0, this.start = ZZ => {
-          var fZ, QZ, aZ, GZ;
-          const pZ = null !== (fZ = null === (QZ = this.placing) || void 0 === QZ ? void 0 : QZ.rotation) && void 0 !== fZ ? fZ : 0,
+        }, this.chunkWatch = void 0, this.meshes = void 0, this.start = hh => {
+          var bh, Bh, xh, kh;
+          const Oh = null !== (bh = null === (Bh = this.placing) || void 0 === Bh ? void 0 : Bh.rotation) && void 0 !== bh ? bh : 0,
             {
-              size: yZ
-            } = yf(ZZ, pZ),
-            rZ = this.api.eW(this.localPlayerId),
-            [NZ, gZ] = null !== (aZ = null !== (GZ = function(ZZ, fZ, QZ, aZ) {
-              const [sZ, GZ, pZ] = fZ, [yZ, rZ, NZ] = [Math.floor(QZ[0]), Math.floor(QZ[1]), Math.floor(QZ[2])], gZ = 6 + Math.max(sZ, pZ) / 2, [IZ, CZ] = [Math.ceil(gZ + sZ / 2), Math.ceil(gZ + pZ / 2)], [KZ, vZ] = [yZ - IZ, NZ - CZ], [uZ, qZ] = [2 * IZ + 1, 2 * CZ + 1], zZ = new Float64Array(uZ * qZ), hZ = new Uint16Array(uZ * qZ);
-              for (let bZ = 0; bZ < uZ; bZ++)
-                for (let fZ = 0; fZ < qZ; fZ++) {
-                  const QZ = RQ(ZZ, KZ + bZ, vZ + fZ, rZ, GZ);
-                  zZ[bZ * qZ + fZ] = QZ, Number.isNaN(QZ) || (hZ[bZ * qZ + fZ] = mQ(ZZ, KZ + bZ, vZ + fZ, QZ, GZ))
+              size: vh
+            } = vb(hh, Oh),
+            Zh = this.api.mC(this.localPlayerId),
+            [Rh, nh] = null !== (xh = null !== (kh = function(hh, bh, Bh, xh) {
+              const [Vh, kh, Oh] = bh, [vh, Zh, Rh] = [Math.floor(Bh[0]), Math.floor(Bh[1]), Math.floor(Bh[2])], nh = 6 + Math.max(Vh, Oh) / 2, [oh, Wh] = [Math.ceil(nh + Vh / 2), Math.ceil(nh + Oh / 2)], [Th, Hh] = [vh - oh, Rh - Wh], [th, fh] = [2 * oh + 1, 2 * Wh + 1], Xh = new Float64Array(th * fh), Kh = new Uint16Array(th * fh);
+              for (let ih = 0; ih < th; ih++)
+                for (let bh = 0; bh < fh; bh++) {
+                  const Bh = GB(hh, Th + ih, Hh + bh, Zh, kh);
+                  Xh[ih * fh + bh] = Bh, Number.isNaN(Bh) || (Kh[ih * fh + bh] = yB(hh, Th + ih, Hh + bh, Bh, kh))
                 }
-              const oZ = Math.hypot(aZ[0], aZ[2]),
-                nZ = [];
-              let JZ = null,
-                cZ = 1 / 0;
-              for (let bZ = 0; bZ + sZ <= uZ; bZ++)
-                for (let ZZ = 0; ZZ + pZ <= qZ; ZZ++) {
-                  const [fZ, GZ] = [KZ + bZ, vZ + ZZ], [rZ, IZ] = [fZ + sZ / 2 - QZ[0], GZ + pZ / 2 - QZ[2]], CZ = Math.hypot(rZ, IZ);
-                  if (CZ > gZ || yZ >= fZ - 2 && yZ < fZ + sZ + 2 && NZ >= GZ - 2 && NZ < GZ + pZ + 2) continue;
-                  nZ.length = 0;
-                  let uZ = 0;
-                  for (let QZ = 0; QZ < sZ; QZ++)
-                    for (let fZ = 0; fZ < pZ; fZ++) nZ.push(zZ[(bZ + QZ) * qZ + ZZ + fZ]), uZ += hZ[(bZ + QZ) * qZ + ZZ + fZ];
-                  const AZ = lQ(nZ);
-                  if (null === AZ) continue;
-                  const WZ = CZ + 3 * (AZ + uZ) + (1 - (0 === oZ ? 1 : (rZ * aZ[0] + IZ * aZ[2]) / (CZ * oZ))) / 2 * 6;
-                  WZ < cZ && (cZ = WZ, JZ = [fZ, GZ])
+              const mh = Math.hypot(xh[0], xh[2]),
+                wh = [];
+              let lh = null,
+                Ch = 1 / 0;
+              for (let ih = 0; ih + Vh <= th; ih++)
+                for (let hh = 0; hh + Oh <= fh; hh++) {
+                  const [bh, kh] = [Th + ih, Hh + hh], [Zh, oh] = [bh + Vh / 2 - Bh[0], kh + Oh / 2 - Bh[2]], Wh = Math.hypot(Zh, oh);
+                  if (Wh > nh || vh >= bh - 2 && vh < bh + Vh + 2 && Rh >= kh - 2 && Rh < kh + Oh + 2) continue;
+                  wh.length = 0;
+                  let th = 0;
+                  for (let Bh = 0; Bh < Vh; Bh++)
+                    for (let bh = 0; bh < Oh; bh++) wh.push(Xh[(ih + Bh) * fh + hh + bh]), th += Kh[(ih + Bh) * fh + hh + bh];
+                  const Yh = PB(wh);
+                  if (null === Yh) continue;
+                  const Qh = Wh + 3 * (Yh + th) + (1 - (0 === mh ? 1 : (Zh * xh[0] + oh * xh[2]) / (Wh * mh))) / 2 * 6;
+                  Qh < Ch && (Ch = Qh, lh = [bh, kh])
                 }
-              return JZ
-            }(this.api, yZ, rZ, this.camera.forward)) && void 0 !== GZ ? GZ : this.cornerOnTarget(yZ)) && void 0 !== aZ ? aZ : [Math.floor(rZ[0]) + 2, Math.floor(rZ[2])];
+              return lh
+            }(this.api, vh, Zh, this.camera.forward)) && void 0 !== kh ? kh : this.cornerOnTarget(vh)) && void 0 !== xh ? xh : [Math.floor(Zh[0]) + 2, Math.floor(Zh[2])];
           this.placing = {
-            id: ZZ,
-            rotation: pZ,
-            corner: [NZ, this.playerLevel(), gZ],
+            id: hh,
+            rotation: Oh,
+            corner: [Rh, this.playerLevel(), nh],
             sent: null,
             refusals: 0,
             hover: null,
             drag: null,
             moved: !1,
             stillSinceMs: performance.now()
-          }, this.update(), this.api.sendMessageToServer(sZ, {
+          }, this.update(), this.api.sendMessageToServer(Vh, {
             plotsBlueprintAction: "plotsPreview"
           })
         }, this.rotate = () => {
           const {
-            id: ZZ,
-            rotation: fZ,
-            corner: QZ
-          } = this.placing, sZ = aZ[(aZ.indexOf(fZ) + 1) % aZ.length], [GZ, , pZ] = yf(ZZ, fZ).size, [yZ, , rZ] = yf(ZZ, sZ).size;
-          this.moveTo(QZ[0] + Math.floor(GZ / 2) - Math.floor(yZ / 2), QZ[2] + Math.floor(pZ / 2) - Math.floor(rZ / 2), sZ)
-        }, this.hoverAt = (ZZ, fZ) => {
-          this.placing.hover = [ZZ, fZ], this.moveCentreTo(this.camera, ZZ, fZ)
+            id: hh,
+            rotation: bh,
+            corner: Bh
+          } = this.placing, Vh = xh[(xh.indexOf(bh) + 1) % xh.length], [kh, , Oh] = vb(hh, bh).size, [vh, , Zh] = vb(hh, Vh).size;
+          this.moveTo(Bh[0] + Math.floor(kh / 2) - Math.floor(vh / 2), Bh[2] + Math.floor(Oh / 2) - Math.floor(Zh / 2), Vh)
+        }, this.hoverAt = (hh, bh) => {
+          this.placing.hover = [hh, bh], this.moveCentreTo(this.camera, hh, bh)
         }, this.endHover = () => {
           this.placing.hover = null
-        }, this.beginDrag = (ZZ, fZ) => {
-          const QZ = this.placing,
+        }, this.beginDrag = (hh, bh) => {
+          const Bh = this.placing,
             {
-              eye: aZ,
-              forward: sZ,
-              tanHalfFovX: GZ,
-              tanHalfFovY: pZ
+              eye: xh,
+              forward: Vh,
+              tanHalfFovX: kh,
+              tanHalfFovY: Oh
             } = this.camera,
-            yZ = {
-              eye: [aZ[0], aZ[1], aZ[2]],
-              forward: [sZ[0], sZ[1], sZ[2]],
-              tanHalfFovX: GZ,
-              tanHalfFovY: pZ
+            vh = {
+              eye: [xh[0], xh[1], xh[2]],
+              forward: [Vh[0], Vh[1], Vh[2]],
+              tanHalfFovX: kh,
+              tanHalfFovY: Oh
             },
-            rZ = QZ.corner[1],
-            NZ = xQ(yZ, ZZ, fZ, rZ);
-          QZ.hover = null, QZ.drag = NZ && {
-            view: yZ,
-            ground: NZ,
-            corner: [QZ.corner[0], QZ.corner[2]],
-            level: rZ
+            Zh = Bh.corner[1],
+            Rh = rB(vh, hh, bh, Zh);
+          Bh.hover = null, Bh.drag = Rh && {
+            view: vh,
+            ground: Rh,
+            corner: [Bh.corner[0], Bh.corner[2]],
+            level: Zh
           }
-        }, this.dragTo = (ZZ, fZ) => {
-          const QZ = this.placing.drag,
-            aZ = QZ && xQ(QZ.view, ZZ, fZ, QZ.level);
-          null !== QZ && null !== aZ && this.moveTo(QZ.corner[0] + Math.round(aZ[0] - QZ.ground[0]), QZ.corner[1] + Math.round(aZ[1] - QZ.ground[1]))
+        }, this.dragTo = (hh, bh) => {
+          const Bh = this.placing.drag,
+            xh = Bh && rB(Bh.view, hh, bh, Bh.level);
+          null !== Bh && null !== xh && this.moveTo(Bh.corner[0] + Math.round(xh[0] - Bh.ground[0]), Bh.corner[1] + Math.round(xh[1] - Bh.ground[1]))
         }, this.endDrag = () => {
           this.placing.drag = null
         }, this.tap = () => {
-          const ZZ = this.view;
-          ZZ.waiting || (ZZ.blocked ? this.jI({
-            ...ZZ,
+          const hh = this.view;
+          hh.waiting || (hh.blocked ? this.OW({
+            ...hh,
             refusals: ++this.placing.refusals
           }) : this.build())
         }, this.build = () => {
-          const ZZ = this.placing,
+          const hh = this.placing,
             {
-              id: fZ,
-              rotation: QZ,
-              corner: aZ
-            } = ZZ;
-          this.api.sendMessageToServer(sZ, {
+              id: bh,
+              rotation: Bh,
+              corner: xh
+            } = hh;
+          this.api.sendMessageToServer(Vh, {
             plotsBlueprintAction: "plotsPlace",
-            plotsBlueprintId: fZ,
-            plotsCornerX: aZ[0],
-            plotsCornerY: aZ[1],
-            plotsCornerZ: aZ[2],
-            plotsRotation: QZ
-          }), ZZ.sent = {
+            plotsBlueprintId: bh,
+            plotsCornerX: xh[0],
+            plotsCornerY: xh[1],
+            plotsCornerZ: xh[2],
+            plotsRotation: Bh
+          }), hh.sent = {
             atMs: performance.now(),
-            corner: [...aZ],
-            rotation: QZ,
+            corner: [...xh],
+            rotation: Bh,
             timedOut: !1
           }, this.update()
         }, this.stop = () => {
-          null !== this.placing && (this.close(), this.api.sendMessageToServer(sZ, {
+          null !== this.placing && (this.close(), this.api.sendMessageToServer(Vh, {
             plotsBlueprintAction: "plotsPreviewOff"
           }))
-        }, this.chunkWatch = new FQ(ZZ), this.meshes = new TQ.l(ZZ)
+        }, this.chunkWatch = new jB(hh), this.meshes = new eB.o(hh)
       }
       getView() {
         return this.view
       }
-      oC() {
-        const ZZ = this.placing;
-        null !== ZZ && (null !== ZZ.sent && !ZZ.sent.timedOut && performance.now() - ZZ.sent.atMs > Ef.d ? (ZZ.sent.timedOut = !0, this.update()) : (this.followPlayerLevel(ZZ) || this.chunkWatch.changed() || this.view.settled !== Za(ZZ, this.view.blocked)) && this.update())
+      pW() {
+        const hh = this.placing;
+        null !== hh && (null !== hh.sent && !hh.sent.timedOut && performance.now() - hh.sent.atMs > Sb.d ? (hh.sent.timedOut = !0, this.update()) : (this.followPlayerLevel(hh) || this.chunkWatch.changed() || this.view.settled !== EB(hh, this.view.blocked)) && this.update())
       }
-      afterRender(ZZ) {
-        ! function(ZZ, fZ) {
-          for (let QZ = 0; QZ < 3; QZ++) fZ.eye[QZ] = ZZ.cameraPosition[QZ], fZ.forward[QZ] = ZZ.cameraDirection[QZ];
-          fZ.tanHalfFovX = ZZ.tanHalfFovX, fZ.tanHalfFovY = ZZ.tanHalfFovY
-        }(ZZ, this.camera);
-        const fZ = this.placing;
-        null !== fZ && null !== fZ.hover && this.moveCentreTo(this.camera, fZ.hover[0], fZ.hover[1])
+      afterRender(hh) {
+        ! function(hh, bh) {
+          for (let Bh = 0; Bh < 3; Bh++) bh.eye[Bh] = hh.cameraPosition[Bh], bh.forward[Bh] = hh.cameraDirection[Bh];
+          bh.tanHalfFovX = hh.tanHalfFovX, bh.tanHalfFovY = hh.tanHalfFovY
+        }(hh, this.camera);
+        const bh = this.placing;
+        null !== bh && null !== bh.hover && this.moveCentreTo(this.camera, bh.hover[0], bh.hover[1])
       }
-      zC(ZZ) {
-        const fZ = this.placing;
-        if (null === fZ || null === fZ.sent || "active" !== ZZ[0]) return;
+      QW(hh) {
+        const bh = this.placing;
+        if (null === bh || null === bh.sent || "active" !== hh[0]) return;
         const {
-          sent: QZ
-        } = fZ, [, aZ, sZ, GZ, pZ, yZ, rZ] = ZZ;
-        sZ && aZ === fZ.id && rZ === QZ.rotation && GZ === QZ.corner[0] && pZ === QZ.corner[1] && yZ === QZ.corner[2] && this.close()
+          sent: Bh
+        } = bh, [, xh, Vh, kh, Oh, vh, Zh] = hh;
+        Vh && xh === bh.id && Zh === Bh.rotation && kh === Bh.corner[0] && Oh === Bh.corner[1] && vh === Bh.corner[2] && this.close()
       }
       endFromServer() {
         null !== this.placing && this.close()
@@ -2024,1232 +2024,1232 @@ export const modules = {
       dispose() {
         this.meshes.dispose()
       }
-      cornerOnTarget(ZZ) {
-        let [fZ, , QZ] = ZZ;
-        const aZ = this.api.getTargetedBlock();
-        if (null === aZ) return null;
-        const [sZ, , GZ] = aZ.position;
-        return [sZ - Math.floor(fZ / 2), GZ - Math.floor(QZ / 2)]
+      cornerOnTarget(hh) {
+        let [bh, , Bh] = hh;
+        const xh = this.api.getTargetedBlock();
+        if (null === xh) return null;
+        const [Vh, , kh] = xh.position;
+        return [Vh - Math.floor(bh / 2), kh - Math.floor(Bh / 2)]
       }
       playerLevel() {
-        var ZZ;
-        const [fZ, QZ, aZ] = this.api.eW(this.localPlayerId);
-        if (null !== (ZZ = this.api.getLocalPlayerMovement()) && void 0 !== ZZ && ZZ.onGround) return Math.ceil(QZ - .01);
-        const [sZ, GZ, pZ] = [Math.floor(fZ), Math.floor(QZ), Math.floor(aZ)];
-        for (let yZ = GZ; yZ >= GZ - 2; yZ--)
-          if (this.api.isSolidToPlayerBlockId(this.api.getBlockId(sZ, yZ, pZ))) return yZ + 1;
-        return GZ
+        var hh;
+        const [bh, Bh, xh] = this.api.mC(this.localPlayerId);
+        if (null !== (hh = this.api.getLocalPlayerMovement()) && void 0 !== hh && hh.onGround) return Math.ceil(Bh - .01);
+        const [Vh, kh, Oh] = [Math.floor(bh), Math.floor(Bh), Math.floor(xh)];
+        for (let vh = kh; vh >= kh - 2; vh--)
+          if (this.api.isSolidToPlayerBlockId(this.api.getBlockId(Vh, vh, Oh))) return vh + 1;
+        return kh
       }
-      followPlayerLevel(ZZ) {
-        if (fa(ZZ)) return !1;
-        const fZ = this.playerLevel();
-        return fZ !== ZZ.corner[1] && (ZZ.corner[1] = fZ, !0)
+      followPlayerLevel(hh) {
+        if (uB(hh)) return !1;
+        const bh = this.playerLevel();
+        return bh !== hh.corner[1] && (hh.corner[1] = bh, !0)
       }
-      moveCentreTo(ZZ, fZ, QZ) {
-        const aZ = this.placing,
-          sZ = xQ(ZZ, fZ, QZ, aZ.corner[1]);
-        if (null !== sZ) {
-          const [ZZ, , fZ] = yf(aZ.id, aZ.rotation).size;
-          this.moveTo(Math.round(sZ[0] - ZZ / 2), Math.round(sZ[1] - fZ / 2))
+      moveCentreTo(hh, bh, Bh) {
+        const xh = this.placing,
+          Vh = rB(hh, bh, Bh, xh.corner[1]);
+        if (null !== Vh) {
+          const [hh, , bh] = vb(xh.id, xh.rotation).size;
+          this.moveTo(Math.round(Vh[0] - hh / 2), Math.round(Vh[1] - bh / 2))
         }
       }
-      moveTo(ZZ, fZ) {
-        let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
-        const aZ = this.placing;
-        if (fa(aZ)) return;
-        const [sZ, GZ, pZ] = aZ.corner;
-        if (this.centreOnPlot(sZ, pZ) && !this.centreOnPlot(ZZ, fZ, QZ))
-          if (this.centreOnPlot(ZZ, pZ, QZ)) fZ = pZ;
+      moveTo(hh, bh) {
+        let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
+        const xh = this.placing;
+        if (uB(xh)) return;
+        const [Vh, kh, Oh] = xh.corner;
+        if (this.centreOnPlot(Vh, Oh) && !this.centreOnPlot(hh, bh, Bh))
+          if (this.centreOnPlot(hh, Oh, Bh)) bh = Oh;
           else {
-            if (!this.centreOnPlot(sZ, fZ, QZ)) return;
-            ZZ = sZ
-          } ZZ === sZ && fZ === pZ && QZ === aZ.rotation || (aZ.rotation = QZ, aZ.corner = [ZZ, GZ, fZ], aZ.moved = !0, aZ.stillSinceMs = performance.now(), this.update())
+            if (!this.centreOnPlot(Vh, bh, Bh)) return;
+            hh = Vh
+          } hh === Vh && bh === Oh && Bh === xh.rotation || (xh.rotation = Bh, xh.corner = [hh, kh, bh], xh.moved = !0, xh.stillSinceMs = performance.now(), this.update())
       }
-      centreOnPlot(ZZ, fZ) {
-        let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
+      centreOnPlot(hh, bh) {
+        let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
         const {
-          id: aZ,
-          corner: sZ
-        } = this.placing, [GZ, , pZ] = yf(aZ, QZ).size;
-        return this.api.canModifyBlockAt(ZZ + Math.floor(GZ / 2), sZ[1], fZ + Math.floor(pZ / 2))
+          id: xh,
+          corner: Vh
+        } = this.placing, [kh, , Oh] = vb(xh, Bh).size;
+        return this.api.canModifyBlockAt(hh + Math.floor(kh / 2), Vh[1], bh + Math.floor(Oh / 2))
       }
       close() {
-        this.placing = null, this.meshes.dispose(), this.jI(null)
+        this.placing = null, this.meshes.dispose(), this.OW(null)
       }
       update() {
         const {
-          id: ZZ,
-          rotation: fZ,
-          corner: QZ,
-          refusals: aZ
-        } = this.placing, sZ = new TQ.k, GZ = [];
-        let pZ = !1,
-          yZ = 0;
+          id: hh,
+          rotation: bh,
+          corner: Bh,
+          refusals: xh
+        } = this.placing, Vh = new eB.n, kh = [];
+        let Oh = !1,
+          vh = 0;
         for (const {
-            offset: IZ,
-            block: CZ
+            offset: oh,
+            block: Wh
           }
-          of yf(ZZ, fZ).cells) {
-          const [ZZ, fZ, aZ] = [QZ[0] + IZ[0], QZ[1] + IZ[1], QZ[2] + IZ[2]];
-          GZ.push(ZZ, fZ, aZ);
-          const rZ = !this.api.canModifyBlockAt(ZZ, fZ, aZ),
-            NZ = this.api.getBlockId(ZZ, fZ, aZ),
-            gZ = !kQ(NZ) && !UQ(this.api.blockNameToBlockId(CZ), NZ);
-          pZ ||= rZ, yZ += gZ ? 1 : 0, rZ || gZ ? sZ.add(ZZ, fZ, aZ, TQ.g, TQ.d) : sZ.add(ZZ, fZ, aZ, DQ(CZ), jQ, (0, YQ.g)(CZ))
+          of vb(hh, bh).cells) {
+          const [hh, bh, xh] = [Bh[0] + oh[0], Bh[1] + oh[1], Bh[2] + oh[2]];
+          kh.push(hh, bh, xh);
+          const Zh = !this.api.canModifyBlockAt(hh, bh, xh),
+            Rh = this.api.getBlockId(hh, bh, xh),
+            nh = !sB(Rh) && !FB(this.api.blockNameToBlockId(Wh), Rh);
+          Oh ||= Zh, vh += nh ? 1 : 0, Zh || nh ? Vh.add(hh, bh, xh, eB.h, eB.d) : Vh.add(hh, bh, xh, zB(Wh), AB, (0, cB.g)(Wh))
         }
-        this.chunkWatch.watch(GZ), this.meshes.show(sZ.toArray());
-        const rZ = this.view,
-          NZ = fa(this.placing),
-          gZ = Za(this.placing, pZ);
-        (null === rZ || void 0 === rZ ? void 0 : rZ.id) === ZZ && rZ.blocked === pZ && rZ.toClear === yZ && rZ.waiting === NZ && rZ.refusals === aZ && rZ.settled === gZ || this.jI({
-          id: ZZ,
-          blocked: pZ,
-          toClear: yZ,
-          waiting: NZ,
-          refusals: aZ,
-          settled: gZ
+        this.chunkWatch.watch(kh), this.meshes.show(Vh.toArray());
+        const Zh = this.view,
+          Rh = uB(this.placing),
+          nh = EB(this.placing, Oh);
+        (null === Zh || void 0 === Zh ? void 0 : Zh.id) === hh && Zh.blocked === Oh && Zh.toClear === vh && Zh.waiting === Rh && Zh.refusals === xh && Zh.settled === nh || this.OW({
+          id: hh,
+          blocked: Oh,
+          toClear: vh,
+          waiting: Rh,
+          refusals: xh,
+          settled: nh
         })
       }
-      jI(ZZ) {
-        this.view = ZZ, bZ.l.jI(wQ, ZZ, !0)
+      OW(hh) {
+        this.view = hh, ih.i.OW(UB, hh, !0)
       }
     }
 
-    function Za(ZZ, fZ) {
+    function EB(hh, bh) {
       let {
-        moved: QZ,
-        stillSinceMs: aZ
-      } = ZZ;
-      return !fZ && performance.now() - aZ >= (QZ ? 1500 : 6e3)
+        moved: Bh,
+        stillSinceMs: xh
+      } = hh;
+      return !bh && performance.now() - xh >= (Bh ? 1500 : 6e3)
     }
 
-    function fa(ZZ) {
+    function uB(hh) {
       let {
-        sent: fZ
-      } = ZZ;
-      return null !== fZ && !fZ.timedOut
+        sent: bh
+      } = hh;
+      return null !== bh && !bh.timedOut
     }
-    var Qa = QZ(7450);
-    class aa {
-      constructor(ZZ) {
-        this.placement = ZZ, this.press = null
+    var hx = Bh(7492);
+    class bx {
+      constructor(hh) {
+        this.placement = hh, this.press = null
       }
-      down(ZZ) {
+      down(hh) {
         if (null !== this.press) return !1;
         const {
-          id: fZ,
-          mouse: QZ,
-          x: aZ,
-          y: sZ,
-          atMs: GZ
-        } = ZZ;
+          id: bh,
+          mouse: Bh,
+          x: xh,
+          y: Vh,
+          atMs: kh
+        } = hh;
         return this.press = {
-          id: fZ,
-          mouse: QZ,
-          x: aZ,
-          y: sZ,
-          atMs: GZ,
+          id: bh,
+          mouse: Bh,
+          x: xh,
+          y: Vh,
+          atMs: kh,
           moved: !1
-        }, QZ || this.placement.beginDrag(ZZ.ndcX, ZZ.ndcY), !0
+        }, Bh || this.placement.beginDrag(hh.ndcX, hh.ndcY), !0
       }
-      move(ZZ) {
-        const fZ = this.press;
-        null !== fZ && fZ.id === ZZ.id && (fZ.moved ||= Math.hypot(ZZ.x - fZ.x, ZZ.y - fZ.y) > 8), ZZ.mouse ? this.placement.hoverAt(ZZ.ndcX, ZZ.ndcY) : (null === fZ || void 0 === fZ ? void 0 : fZ.id) === ZZ.id && this.placement.dragTo(ZZ.ndcX, ZZ.ndcY)
+      move(hh) {
+        const bh = this.press;
+        null !== bh && bh.id === hh.id && (bh.moved ||= Math.hypot(hh.x - bh.x, hh.y - bh.y) > 8), hh.mouse ? this.placement.hoverAt(hh.ndcX, hh.ndcY) : (null === bh || void 0 === bh ? void 0 : bh.id) === hh.id && this.placement.dragTo(hh.ndcX, hh.ndcY)
       }
-      up(ZZ) {
-        const fZ = this.press;
-        (null === fZ || void 0 === fZ ? void 0 : fZ.id) === ZZ.id && (this.move(ZZ), this.end(), !fZ.moved && (fZ.mouse || ZZ.atMs - fZ.atMs <= 250) && this.placement.tap())
+      up(hh) {
+        const bh = this.press;
+        (null === bh || void 0 === bh ? void 0 : bh.id) === hh.id && (this.move(hh), this.end(), !bh.moved && (bh.mouse || hh.atMs - bh.atMs <= 250) && this.placement.tap())
       }
-      cancel(ZZ) {
-        var fZ;
-        (null === (fZ = this.press) || void 0 === fZ ? void 0 : fZ.id) === ZZ && this.end()
+      cancel(hh) {
+        var bh;
+        (null === (bh = this.press) || void 0 === bh ? void 0 : bh.id) === hh && this.end()
       }
-      leave(ZZ) {
+      leave(hh) {
         let {
-          id: fZ,
-          mouse: QZ
-        } = ZZ;
-        QZ && this.placement.endHover(), this.cancel(fZ)
+          id: bh,
+          mouse: Bh
+        } = hh;
+        Bh && this.placement.endHover(), this.cancel(bh)
       }
       end() {
         this.press.mouse || this.placement.endDrag(), this.press = null
       }
     }
-    const sa = "PlotsPlacementLayer";
+    const Bx = "PlotsPlacementLayer";
 
-    function Ga(ZZ) {
+    function xx(hh) {
       let {
-        placement: fZ
-      } = ZZ;
-      return null === (0, rZ.k)(wQ, fZ.getView()) ? null : (0, iZ.jsx)(pa, {
-        placement: fZ
+        placement: bh
+      } = hh;
+      return null === (0, Zh.i)(UB, bh.getView()) ? null : (0, gh.jsx)(Vx, {
+        placement: bh
       })
     }
 
-    function pa(ZZ) {
+    function Vx(hh) {
       let {
-        placement: fZ
-      } = ZZ;
-      (0, Qa.b)(!0, !0, sa);
-      const QZ = (0, GZ.useMemo)((() => new aa(fZ)), [fZ]);
-      return (0, iZ.jsx)("div", {
+        placement: bh
+      } = hh;
+      (0, hx.b)(!0, !0, Bx);
+      const Bh = (0, kh.useMemo)((() => new bx(bh)), [bh]);
+      return (0, gh.jsx)("div", {
         className: "PlotsPlacementLayer",
-        onPointerDown: ZZ => {
-          "mouse" === ZZ.pointerType && 0 !== ZZ.button || !QZ.down(ya(ZZ)) || ZZ.currentTarget.setPointerCapture(ZZ.pointerId)
+        onPointerDown: hh => {
+          "mouse" === hh.pointerType && 0 !== hh.button || !Bh.down(kx(hh)) || hh.currentTarget.setPointerCapture(hh.pointerId)
         },
-        onPointerMove: ZZ => {
-          QZ.move(ya(ZZ))
+        onPointerMove: hh => {
+          Bh.move(kx(hh))
         },
-        onPointerUp: ZZ => {
-          QZ.up(ya(ZZ))
+        onPointerUp: hh => {
+          Bh.up(kx(hh))
         },
-        onPointerCancel: ZZ => {
-          QZ.cancel(ZZ.pointerId)
+        onPointerCancel: hh => {
+          Bh.cancel(hh.pointerId)
         },
-        onLostPointerCapture: ZZ => {
-          QZ.cancel(ZZ.pointerId)
+        onLostPointerCapture: hh => {
+          Bh.cancel(hh.pointerId)
         },
-        onPointerLeave: ZZ => {
-          QZ.leave(ya(ZZ))
+        onPointerLeave: hh => {
+          Bh.leave(kx(hh))
         },
         "aria-hidden": !0
       })
     }
 
-    function ya(ZZ) {
+    function kx(hh) {
       const {
-        left: fZ,
-        top: QZ,
-        width: aZ,
-        height: sZ
-      } = ZZ.currentTarget.getBoundingClientRect();
+        left: bh,
+        top: Bh,
+        width: xh,
+        height: Vh
+      } = hh.currentTarget.getBoundingClientRect();
       return {
-        id: ZZ.pointerId,
-        mouse: "mouse" === ZZ.pointerType,
-        x: ZZ.clientX,
-        y: ZZ.clientY,
-        ndcX: (ZZ.clientX - fZ) / aZ * 2 - 1,
-        ndcY: 1 - (ZZ.clientY - QZ) / sZ * 2,
-        atMs: ZZ.timeStamp
+        id: hh.pointerId,
+        mouse: "mouse" === hh.pointerType,
+        x: hh.clientX,
+        y: hh.clientY,
+        ndcX: (hh.clientX - bh) / xh * 2 - 1,
+        ndcY: 1 - (hh.clientY - Bh) / Vh * 2,
+        atMs: hh.timeStamp
       }
     }
 
-    function ra() {
-      return (0, Xf.p)().some((ZZ => ZZ !== Xf.e && ZZ !== sa))
+    function Ox() {
+      return (0, Ib.u)().some((hh => hh !== Ib.f && hh !== Bx))
     }
-    const Na = 2500;
+    const vx = 2500;
 
-    function ga(ZZ) {
+    function Zx(hh) {
       let {
-        hud: fZ,
-        guide: QZ,
-        tracker: aZ,
-        placement: sZ,
-        children: pZ
-      } = ZZ;
+        hud: bh,
+        guide: Bh,
+        tracker: xh,
+        placement: Vh,
+        children: Oh
+      } = hh;
       const {
-        t: IZ
-      } = (0, gZ.J)(), {
-        isTouchScreen: CZ
-      } = (0, yZ.p)(["isTouchScreen"]), KZ = (0, rZ.k)(Kf, fZ.getGuide()), vZ = (0, rZ.k)(Cf, fZ.getPlot()), uZ = (0, rZ.k)(rf, aZ.get()), qZ = function(ZZ) {
+        t: oh
+      } = (0, nh.D)(), {
+        isTouchScreen: Wh
+      } = (0, vh.m)(["isTouchScreen"]), Th = (0, Zh.i)(Tb, bh.getGuide()), Hh = (0, Zh.i)(Wb, bh.getPlot()), th = (0, Zh.i)(Zb, xh.get()), fh = function(hh) {
         const {
-          loadingOverlayVisible: fZ
-        } = (0, yZ.p)(["loadingOverlayVisible"]), QZ = (0, ef.p)(), aZ = (0, df.d)(), [sZ, pZ] = (0, GZ.useState)(ra);
-        (0, GZ.useEffect)((() => {
-          const ZZ = () => {
-            pZ(ra())
+          loadingOverlayVisible: bh
+        } = (0, vh.m)(["loadingOverlayVisible"]), Bh = (0, pb.n)(), xh = (0, Jb.c)(), [Vh, Oh] = (0, kh.useState)(Ox);
+        (0, kh.useEffect)((() => {
+          const hh = () => {
+            Oh(Ox())
           };
-          ZZ();
-          const fZ = (0, Xf.o)(ZZ),
-            QZ = (0, Xf.l)(ZZ);
+          hh();
+          const bh = (0, Ib.r)(hh),
+            Bh = (0, Ib.n)(hh);
           return () => {
-            fZ(), QZ()
+            bh(), Bh()
           }
         }), []);
-        const NZ = (0, rZ.k)(wQ, ZZ.getView()),
-          gZ = "clientGame" === (0, Mf.x)(QZ);
+        const Rh = (0, Zh.i)(UB, hh.getView()),
+          nh = "clientGame" === (0, db.w)(Bh);
         return {
-          hudHidden: aZ || fZ,
-          journalOpen: gZ,
-          covered: sZ || QZ.length > 0 && !gZ,
-          placing: null === NZ ? null : NZ.settled ? "placeBuild" : "placeSpot"
+          hudHidden: xh || bh,
+          journalOpen: nh,
+          covered: Vh || Bh.length > 0 && !nh,
+          placing: null === Rh ? null : Rh.settled ? "placeBuild" : "placeSpot"
         }
-      }(sZ), zZ = function(ZZ, fZ, QZ) {
-        return "none" === ZZ[0] || QZ.hudHidden || QZ.journalOpen || QZ.covered ? null : null !== QZ.placing ? QZ.placing : null !== fZ ? "build" : "choose" === ZZ[1] ? "openJournal" : null
-      }(KZ, null === uZ ? null : uZ.id, qZ), hZ = function() {
-        const [ZZ, fZ] = (0, GZ.useState)(null), [QZ, aZ] = (0, GZ.useState)(!1);
-        return (0, rZ.i)(vf, (() => {
-          fZ(performance.now())
-        })), (0, GZ.useEffect)((() => {
-          if (null === ZZ) return;
-          const fZ = window.setTimeout((() => {
-              aZ(!0)
-            }), Na),
-            QZ = window.setTimeout((() => {
-              aZ(!1)
+      }(Vh), Xh = function(hh, bh, Bh) {
+        return "none" === hh[0] || Bh.hudHidden || Bh.journalOpen || Bh.covered ? null : null !== Bh.placing ? Bh.placing : null !== bh ? "build" : "choose" === hh[1] ? "openJournal" : null
+      }(Th, null === th ? null : th.id, fh), Kh = function() {
+        const [hh, bh] = (0, kh.useState)(null), [Bh, xh] = (0, kh.useState)(!1);
+        return (0, Zh.h)(Hb, (() => {
+          bh(performance.now())
+        })), (0, kh.useEffect)((() => {
+          if (null === hh) return;
+          const bh = window.setTimeout((() => {
+              xh(!0)
+            }), vx),
+            Bh = window.setTimeout((() => {
+              xh(!1)
             }), 7500);
           return () => {
-            window.clearTimeout(fZ), window.clearTimeout(QZ)
+            window.clearTimeout(bh), window.clearTimeout(Bh)
           }
-        }), [ZZ]), QZ
-      }() && !qZ.hudHidden && !qZ.covered && !qZ.journalOpen && null === qZ.placing, [oZ, nZ] = (0, GZ.useState)(!1);
-      (0, GZ.useEffect)((() => {
-        qZ.journalOpen && nZ(!0)
-      }), [qZ.journalOpen]);
-      const [JZ, bZ] = (0, GZ.useState)(null), [AZ, WZ] = (0, GZ.useState)(null), [SZ, LZ] = (0, GZ.useState)(null), eZ = (0, GZ.useMemo)((() => ({
-        hint: zZ,
-        journalRef: bZ,
-        placementCardRef: WZ,
-        buildRef: LZ
-      })), [zZ]), MZ = "plot" === vZ[0] && "own" === vZ[5], XZ = CZ && !oZ && MZ ? {
-        onSkip: QZ.skip
+        }), [hh]), Bh
+      }() && !fh.hudHidden && !fh.covered && !fh.journalOpen && null === fh.placing, [mh, wh] = (0, kh.useState)(!1);
+      (0, kh.useEffect)((() => {
+        fh.journalOpen && wh(!0)
+      }), [fh.journalOpen]);
+      const [lh, ih] = (0, kh.useState)(null), [Yh, Qh] = (0, kh.useState)(null), [Lh, ph] = (0, kh.useState)(null), dh = (0, kh.useMemo)((() => ({
+        hint: Xh,
+        journalRef: ih,
+        placementCardRef: Qh,
+        buildRef: ph
+      })), [Xh]), Ih = "plot" === Hh[0] && "own" === Hh[5], Jh = Wh && !mh && Ih ? {
+        onSkip: Bh.skip
       } : null;
-      return (0, iZ.jsxs)(cZ.Provider, {
-        value: eZ,
-        children: [pZ, "openJournal" === zZ && null !== JZ && (0, iZ.jsx)(Jf, {
-          target: JZ,
+      return (0, gh.jsxs)(Ch.Provider, {
+        value: dh,
+        children: [Oh, "openJournal" === Xh && null !== lh && (0, gh.jsx)(lb, {
+          target: lh,
           placement: "left",
-          spotlight: XZ,
-          children: CZ ? IZ("plotsGame:guideOpenJournal") : IZ("plotsGame:guideOpenJournalKeys", {
-            key: (0, NZ.l)(HZ)
+          spotlight: Jh,
+          children: Wh ? oh("plotsGame:guideOpenJournal") : oh("plotsGame:guideOpenJournalKeys", {
+            key: (0, Rh.n)(Fh)
           })
-        }), "placeSpot" === zZ && null !== AZ && (0, iZ.jsxs)(iZ.Fragment, {
-          children: [CZ && (0, iZ.jsx)(Lf, {}), (0, iZ.jsx)(Jf, {
-            target: AZ,
+        }), "placeSpot" === Xh && null !== Yh && (0, gh.jsxs)(gh.Fragment, {
+          children: [Wh && (0, gh.jsx)(Lb, {}), (0, gh.jsx)(lb, {
+            target: Yh,
             placement: "top",
-            children: IZ(CZ ? "plotsGame:guidePlaceSpotTouch" : "plotsGame:guidePlaceSpotMouse")
+            children: oh(Wh ? "plotsGame:guidePlaceSpotTouch" : "plotsGame:guidePlaceSpotMouse")
           })]
-        }), "placeBuild" === zZ && null !== SZ && null !== AZ && (0, iZ.jsx)(Jf, {
-          target: CZ ? SZ : AZ,
+        }), "placeBuild" === Xh && null !== Lh && null !== Yh && (0, gh.jsx)(lb, {
+          target: Wh ? Lh : Yh,
           placement: "top",
-          children: IZ(CZ ? "plotsGame:guidePlaceBuildTouch" : "plotsGame:guidePlaceBuildMouse")
-        }), "build" === zZ && null !== uZ && (0, iZ.jsx)(Wf, {
-          progress: uZ,
-          guide: QZ
-        }), hZ && null !== JZ && (0, iZ.jsx)(Jf, {
-          target: JZ,
+          children: oh(Wh ? "plotsGame:guidePlaceBuildTouch" : "plotsGame:guidePlaceBuildMouse")
+        }), "build" === Xh && null !== th && (0, gh.jsx)(Yb, {
+          progress: th,
+          guide: Bh
+        }), Kh && null !== lh && (0, gh.jsx)(lb, {
+          target: lh,
           placement: "left",
-          children: IZ("plotsGame:guideMoreBuilds")
+          children: oh("plotsGame:guideMoreBuilds")
         })]
       })
     }
-    var Ia = QZ(66207),
-      Ca = QZ(66216);
-    class Ka {
-      constructor(ZZ, fZ, QZ) {
-        this.api = ZZ, this.localPlayerId = fZ, this.nextCell = QZ, this.hand = null, this.skip = () => {
+    var Rx = Bh(66183),
+      nx = Bh(66190);
+    class ox {
+      constructor(hh, bh, Bh) {
+        this.api = hh, this.localPlayerId = bh, this.nextCell = Bh, this.hand = null, this.skip = () => {
           this.api.sendMessageToServer("plotsGuideSkip", null)
-        }, this.bindHand = ZZ => {
-          this.hand = ZZ
+        }, this.bindHand = hh => {
+          this.hand = hh
         }
       }
-      afterRender(ZZ) {
-        const fZ = this.hand;
-        if (null === fZ) return;
-        const QZ = this.nextCell.get();
-        if (null === QZ) return void(0, Ia.d)(fZ, !0);
-        const aZ = (0, Ca.c)(fZ, ZZ, this.api.getPositionView(this.localPlayerId), QZ, 1, 40);
-        null !== aZ && (0, Ia.c)(fZ, Math.round(100 * aZ.x) / 100, Math.round(100 * aZ.y) / 100)
+      afterRender(hh) {
+        const bh = this.hand;
+        if (null === bh) return;
+        const Bh = this.nextCell.get();
+        if (null === Bh) return void(0, Rx.e)(bh, !0);
+        const xh = (0, nx.c)(bh, hh, this.api.getPositionView(this.localPlayerId), Bh, 1, 40);
+        null !== xh && (0, Rx.d)(bh, Math.round(100 * xh.x) / 100, Math.round(100 * xh.y) / 100)
       }
     }
-    var va = QZ(1909),
-      ua = QZ(7453),
-      qa = QZ(1167);
-    const za = {
-        farm_hut: QZ.p + "static/media/farm_hut.6896d8a2c96c4aa7f2fd.webp",
-        farm_house: QZ.p + "static/media/farm_house.cec7df65d0fe7e2bda7f.webp",
-        farm_barn: QZ.p + "static/media/farm_barn.be0d2b53d8dee46c2a20.webp",
-        rusticHome_tent: QZ.p + "static/media/rusticHome_tent.e0c857b94eb15660ffce.webp",
-        rusticHome_cabin: QZ.p + "static/media/rusticHome_cabin.d6d2030fc12c0f2f3bdd.webp",
-        rusticHome_house: QZ.p + "static/media/rusticHome_house.4e3af79cf97326dfd0f6.webp",
-        market_stand: QZ.p + "static/media/market_stand.945ed55a5fced389f3f2.webp",
-        market_stall: QZ.p + "static/media/market_stall.9a562807f9dff591618a.webp",
-        market_shop: QZ.p + "static/media/market_shop.190d8a0a0ea37a0db19e.webp",
-        castle_wall: QZ.p + "static/media/castle_wall.a836dd2c0361ad566caa.webp",
-        castle_gate: QZ.p + "static/media/castle_gate.84f01ebbd69b2fa991ce.webp",
-        castle_tower: QZ.p + "static/media/castle_tower.f93382e3a0eeb3089817.webp"
+    var Wx = Bh(1924),
+      Tx = Bh(7498),
+      Hx = Bh(1114);
+    const tx = {
+        farm_hut: Bh.p + "static/media/farm_hut.6896d8a2c96c4aa7f2fd.webp",
+        farm_house: Bh.p + "static/media/farm_house.cec7df65d0fe7e2bda7f.webp",
+        farm_barn: Bh.p + "static/media/farm_barn.be0d2b53d8dee46c2a20.webp",
+        rusticHome_tent: Bh.p + "static/media/rusticHome_tent.e0c857b94eb15660ffce.webp",
+        rusticHome_cabin: Bh.p + "static/media/rusticHome_cabin.d6d2030fc12c0f2f3bdd.webp",
+        rusticHome_house: Bh.p + "static/media/rusticHome_house.4e3af79cf97326dfd0f6.webp",
+        market_stand: Bh.p + "static/media/market_stand.945ed55a5fced389f3f2.webp",
+        market_stall: Bh.p + "static/media/market_stall.9a562807f9dff591618a.webp",
+        market_shop: Bh.p + "static/media/market_shop.190d8a0a0ea37a0db19e.webp",
+        castle_wall: Bh.p + "static/media/castle_wall.a836dd2c0361ad566caa.webp",
+        castle_gate: Bh.p + "static/media/castle_gate.84f01ebbd69b2fa991ce.webp",
+        castle_tower: Bh.p + "static/media/castle_tower.f93382e3a0eeb3089817.webp"
       },
-      ha = ["plotsGame:guideEffortQuick", "plotsGame:guideEffortMedium", "plotsGame:guideEffortBigger"],
-      oa = ["market_stand", "rusticHome_tent", "farm_hut"].map((ZZ => ({
-        id: ZZ,
-        blocks: yf(ZZ, 0).cells.length
-      }))).sort(((ZZ, fZ) => ZZ.blocks - fZ.blocks)).map(((ZZ, fZ) => ({
-        ...ZZ,
-        effortKey: ha[fZ]
+      fx = ["plotsGame:guideEffortQuick", "plotsGame:guideEffortMedium", "plotsGame:guideEffortBigger"],
+      Xx = ["market_stand", "rusticHome_tent", "farm_hut"].map((hh => ({
+        id: hh,
+        blocks: vb(hh, 0).cells.length
+      }))).sort(((hh, bh) => hh.blocks - bh.blocks)).map(((hh, bh) => ({
+        ...hh,
+        effortKey: fx[bh]
       })));
 
-    function na(ZZ) {
+    function Kx(hh) {
       let {
-        onBuild: fZ
-      } = ZZ;
+        onBuild: bh
+      } = hh;
       const {
-        t: QZ
-      } = (0, gZ.J)();
-      return (0, iZ.jsx)("div", {
+        t: Bh
+      } = (0, nh.D)();
+      return (0, gh.jsx)("div", {
         className: "PlotsJournalBookPages PlotsGuideChooserCover",
-        children: (0, iZ.jsxs)("div", {
+        children: (0, gh.jsxs)("div", {
           className: "PlotsGuideChooser",
-          children: [(0, iZ.jsx)("h3", {
+          children: [(0, gh.jsx)("h3", {
             className: "PlotsGuideChooserTitle",
-            children: QZ("plotsGame:guidePickTitle")
-          }), (0, iZ.jsxs)("p", {
+            children: Bh("plotsGame:guidePickTitle")
+          }), (0, gh.jsxs)("p", {
             className: "PlotsGuideChooserNote",
-            children: [(0, iZ.jsx)("img", {
-              src: zf,
+            children: [(0, gh.jsx)("img", {
+              src: Xb,
               alt: "",
               draggable: !1
-            }), QZ("plotsGame:guidePickNote")]
-          }), (0, iZ.jsx)("div", {
+            }), Bh("plotsGame:guidePickNote")]
+          }), (0, gh.jsx)("div", {
             className: "PlotsGuideChooserStarters",
-            children: oa.map((ZZ => {
+            children: Xx.map((hh => {
               let {
-                id: aZ,
-                blocks: sZ,
-                effortKey: GZ
-              } = ZZ;
-              return (0, iZ.jsxs)("article", {
+                id: xh,
+                blocks: Vh,
+                effortKey: kh
+              } = hh;
+              return (0, gh.jsxs)("article", {
                 className: "PlotsGuideStarter",
-                children: [(0, iZ.jsx)("button", {
+                children: [(0, gh.jsx)("button", {
                   type: "button",
                   className: "PlotsGuideStarterSketch",
                   tabIndex: -1,
                   "aria-hidden": !0,
                   "data-pad-ignore": !0,
                   onClick: () => {
-                    fZ(aZ)
+                    bh(xh)
                   },
-                  children: (0, iZ.jsx)("img", {
-                    src: za[aZ],
+                  children: (0, gh.jsx)("img", {
+                    src: tx[xh],
                     alt: "",
                     draggable: !1
                   })
-                }), (0, iZ.jsxs)("div", {
+                }), (0, gh.jsxs)("div", {
                   className: "PlotsGuideStarterInfo",
-                  children: [(0, iZ.jsxs)("span", {
+                  children: [(0, gh.jsxs)("span", {
                     className: "PlotsGuideStarterText",
-                    children: [(0, iZ.jsx)("span", {
+                    children: [(0, gh.jsx)("span", {
                       className: "PlotsGuideStarterName",
-                      children: QZ(LZ(aZ).displayName.translationKey)
-                    }), (0, iZ.jsx)("span", {
+                      children: Bh(ph(xh).displayName.translationKey)
+                    }), (0, gh.jsx)("span", {
                       className: "PlotsGuideStarterEffort",
-                      children: QZ(GZ)
-                    }), (0, iZ.jsx)("span", {
+                      children: Bh(kh)
+                    }), (0, gh.jsx)("span", {
                       className: "PlotsGuideStarterBlocks",
-                      children: QZ("plotsGame:journalBlocks", {
-                        blocks: String(sZ)
+                      children: Bh("plotsGame:journalBlocks", {
+                        blocks: String(Vh)
                       })
                     })]
-                  }), (0, iZ.jsx)(va.k, {
+                  }), (0, gh.jsx)(Wx.l, {
                     onClick: () => {
-                      fZ(aZ)
+                      bh(xh)
                     },
-                    children: QZ("plotsGame:placementBuild")
+                    children: Bh("plotsGame:placementBuild")
                   })]
                 })]
-              }, aZ)
+              }, xh)
             }))
           })]
         })
       })
     }
 
-    function Ja(ZZ) {
+    function mx(hh) {
       let {
-        direction: fZ,
-        disabled: QZ,
-        onTurn: aZ
-      } = ZZ;
+        direction: bh,
+        disabled: Bh,
+        onTurn: xh
+      } = hh;
       const {
-        t: sZ
-      } = (0, gZ.J)();
-      return (0, iZ.jsx)("div", {
-        className: CZ()("PlotsJournalArrow", fZ),
-        children: (0, iZ.jsx)(va.d, {
-          disabled: QZ,
-          ariaLabel: sZ("Forward" === fZ ? "plotsGame:journalNextPage" : "plotsGame:journalPreviousPage"),
+        t: Vh
+      } = (0, nh.D)();
+      return (0, gh.jsx)("div", {
+        className: Wh()("PlotsJournalArrow", bh),
+        children: (0, gh.jsx)(Wx.c, {
+          disabled: Bh,
+          ariaLabel: Vh("Forward" === bh ? "plotsGame:journalNextPage" : "plotsGame:journalPreviousPage"),
           onClick: () => {
-            aZ(fZ)
+            xh(bh)
           },
-          children: (0, iZ.jsx)(qZ.d, {
+          children: (0, gh.jsx)(fh.b, {
             name: "angle-up"
           })
         })
       })
     }
-    var ca = QZ(6143);
-    const ba = {
+    var wx = Bh(6202);
+    const lx = {
       small: "plotsGame:journalTierSmall",
       medium: "plotsGame:journalTierMedium",
       large: "plotsGame:journalTierLarge"
     };
 
-    function Aa(ZZ) {
+    function Cx(hh) {
       let {
-        page: fZ,
-        building: QZ,
-        onBuild: aZ,
-        onPutAway: sZ
-      } = ZZ;
+        page: bh,
+        building: Bh,
+        onBuild: xh,
+        onPutAway: Vh
+      } = hh;
       const {
-        t: GZ
-      } = (0, gZ.J)(), {
-        displayName: pZ,
-        tier: yZ
-      } = LZ(fZ.id), rZ = yf(fZ.id, 0).cells.length, NZ = "locked" === fZ.state, IZ = QZ ? va.d : va.k;
-      return (0, iZ.jsxs)("article", {
-        className: CZ()("PlotsJournalPage", {
-          Locked: NZ
+        t: kh
+      } = (0, nh.D)(), {
+        displayName: Oh,
+        tier: vh
+      } = ph(bh.id), Zh = vb(bh.id, 0).cells.length, Rh = "locked" === bh.state, oh = Bh ? Wx.c : Wx.l;
+      return (0, gh.jsxs)("article", {
+        className: Wh()("PlotsJournalPage", {
+          Locked: Rh
         }),
-        children: [(0, iZ.jsx)("h3", {
+        children: [(0, gh.jsx)("h3", {
           className: "PlotsJournalPageName",
-          children: GZ(pZ.translationKey)
-        }), (0, iZ.jsxs)("div", {
+          children: kh(Oh.translationKey)
+        }), (0, gh.jsxs)("div", {
           className: "PlotsJournalPageMeta",
-          children: [GZ(ba[yZ]), " \xb7 ", GZ("plotsGame:journalBlocks", {
-            blocks: String(rZ)
+          children: [kh(lx[vh]), " \xb7 ", kh("plotsGame:journalBlocks", {
+            blocks: String(Zh)
           })]
-        }), (0, iZ.jsxs)("div", {
+        }), (0, gh.jsxs)("div", {
           className: "PlotsJournalSketch",
-          children: [SZ.map((ZZ => (0, iZ.jsx)("img", {
-            className: CZ()({
-              Shown: ZZ === fZ.id
+          children: [Lh.map((hh => (0, gh.jsx)("img", {
+            className: Wh()({
+              Shown: hh === bh.id
             }),
-            src: za[ZZ],
+            src: tx[hh],
             alt: "",
             draggable: !1
-          }, ZZ))), "completed" === fZ.state && (0, iZ.jsx)("span", {
+          }, hh))), "completed" === bh.state && (0, gh.jsx)("span", {
             className: "PlotsJournalStamp",
-            children: GZ("plotsGame:journalBuilt")
-          }), NZ && (0, iZ.jsx)("span", {
+            children: kh("plotsGame:journalBuilt")
+          }), Rh && (0, gh.jsx)("span", {
             className: "PlotsJournalLock",
-            children: (0, iZ.jsx)(qZ.d, {
+            children: (0, gh.jsx)(fh.b, {
               name: "lock"
             })
           })]
-        }), null !== fZ.note && (0, iZ.jsx)("p", {
+        }), null !== bh.note && (0, gh.jsx)("p", {
           className: "PlotsJournalNote",
-          children: GZ(fZ.note)
-        }), (0, iZ.jsxs)("div", {
+          children: kh(bh.note)
+        }), (0, gh.jsxs)("div", {
           className: "PlotsJournalPageAction",
-          children: ["locked" === fZ.state && (0, iZ.jsx)("p", {
+          children: ["locked" === bh.state && (0, gh.jsx)("p", {
             className: "PlotsJournalHint",
-            children: GZ("plotsGame:journalLocked", {
-              name: GZ(LZ(fZ.unlockedBy).displayName.translationKey)
+            children: kh("plotsGame:journalLocked", {
+              name: kh(ph(bh.unlockedBy).displayName.translationKey)
             })
-          }), fZ.active && (0, iZ.jsxs)(iZ.Fragment, {
-            children: [(0, iZ.jsx)("p", {
+          }), bh.active && (0, gh.jsxs)(gh.Fragment, {
+            children: [(0, gh.jsx)("p", {
               className: "PlotsJournalHint Building",
-              children: GZ("plotsGame:journalBuilding")
-            }), (0, iZ.jsx)(va.g, {
-              onClick: sZ,
-              children: GZ("plotsGame:journalPutAway")
+              children: kh("plotsGame:journalBuilding")
+            }), (0, gh.jsx)(Wx.f, {
+              onClick: Vh,
+              children: kh("plotsGame:journalPutAway")
             })]
-          }), !NZ && !fZ.active && (0, iZ.jsx)(IZ, {
+          }), !Rh && !bh.active && (0, gh.jsx)(oh, {
             onClick: () => {
-              aZ(fZ.id)
+              xh(bh.id)
             },
-            children: GZ("plotsGame:placementBuild")
+            children: kh("plotsGame:placementBuild")
           })]
         })]
       })
     }
 
-    function Wa(ZZ) {
+    function ix(hh) {
       let {
-        className: fZ,
-        page: QZ,
-        hidden: aZ,
-        building: sZ,
-        journal: pZ
-      } = ZZ;
-      const yZ = (0, GZ.useRef)(null);
-      return (0, ca.b)(yZ, aZ), (0, iZ.jsxs)("div", {
-        ref: yZ,
-        className: CZ()("PlotsJournalSide", fZ),
-        children: [void 0 !== QZ && (0, iZ.jsx)(Aa, {
-          page: QZ,
-          building: sZ,
-          onBuild: pZ.build,
-          onPutAway: pZ.putAway
-        }), void 0 === QZ && (0, iZ.jsx)("div", {
+        className: bh,
+        page: Bh,
+        hidden: xh,
+        building: Vh,
+        journal: Oh
+      } = hh;
+      const vh = (0, kh.useRef)(null);
+      return (0, wx.b)(vh, xh), (0, gh.jsxs)("div", {
+        ref: vh,
+        className: Wh()("PlotsJournalSide", bh),
+        children: [void 0 !== Bh && (0, gh.jsx)(Cx, {
+          page: Bh,
+          building: Vh,
+          onBuild: Oh.build,
+          onPutAway: Oh.putAway
+        }), void 0 === Bh && (0, gh.jsx)("div", {
           className: "PlotsJournalPage"
         })]
       })
     }
-    var Sa = QZ(2586);
+    var Yx = Bh(2598);
 
-    function La(ZZ) {
-      return Math.cos((0, Sa.k)(ZZ))
+    function Qx(hh) {
+      return Math.cos((0, Yx.e)(hh))
     }
 
-    function ea(ZZ) {
-      return (0, Sa.u)(Math.acos(eQ.d.clamp(ZZ, -1, 1)))
+    function Lx(hh) {
+      return (0, Yx.r)(Math.acos(LB.e.clamp(hh, -1, 1)))
     }
 
-    function Ma(ZZ, fZ, QZ, aZ, sZ) {
-      const GZ = Math.abs(fZ - ZZ),
-        pZ = (0, Sa.u)(sZ / (QZ * Math.abs(Math.sin((0, Sa.k)(ZZ))))),
-        yZ = 450 * Math.min(1, GZ / aZ),
-        rZ = pZ > 0 ? 3 * GZ / pZ : 1 / 0;
-      return Math.round(Math.max(120, Math.min(yZ, rZ)))
+    function px(hh, bh, Bh, xh, Vh) {
+      const kh = Math.abs(bh - hh),
+        Oh = (0, Yx.r)(Vh / (Bh * Math.abs(Math.sin((0, Yx.e)(hh))))),
+        vh = 450 * Math.min(1, kh / xh),
+        Zh = Oh > 0 ? 3 * kh / Oh : 1 / 0;
+      return Math.round(Math.max(120, Math.min(vh, Zh)))
     }
-    class Xa {
+    class dx {
       constructor() {
         this.samples = []
       }
-      add(ZZ, fZ) {
+      add(hh, bh) {
         for (this.samples.push({
-            x: ZZ,
-            at: fZ
-          }); fZ - this.samples[0].at > 100;) this.samples.shift()
+            x: hh,
+            at: bh
+          }); bh - this.samples[0].at > 100;) this.samples.shift()
       }
       get() {
-        const ZZ = this.samples[0],
-          fZ = this.samples[this.samples.length - 1];
-        return fZ.at > ZZ.at ? (fZ.x - ZZ.x) / (fZ.at - ZZ.at) : 0
+        const hh = this.samples[0],
+          bh = this.samples[this.samples.length - 1];
+        return bh.at > hh.at ? (bh.x - hh.x) / (bh.at - hh.at) : 0
       }
     }
-    var da = QZ(4844);
+    var Ix = Bh(3689);
 
-    function Ea(ZZ) {
-      return ea(new DOMMatrixReadOnly(getComputedStyle(ZZ).transform).m11)
+    function Jx(hh) {
+      return Lx(new DOMMatrixReadOnly(getComputedStyle(hh).transform).m11)
     }
 
-    function ta(ZZ, fZ) {
-      ZZ.style.transform = `rotateY(${-fZ}deg)`, ZZ.classList.add("Turning")
+    function Sx(hh, bh) {
+      hh.style.transform = `rotateY(${-bh}deg)`, hh.classList.add("Turning")
     }
 
-    function ia(ZZ, fZ, QZ) {
-      const [aZ, sZ] = (0, GZ.useState)(QZ), pZ = (0, GZ.useRef)(null), yZ = (0, GZ.useRef)(null), rZ = (0, GZ.useRef)({
+    function ax(hh, bh, Bh) {
+      const [xh, Vh] = (0, kh.useState)(Bh), Oh = (0, kh.useRef)(null), vh = (0, kh.useRef)(null), Zh = (0, kh.useRef)({
         Forward: null,
         Back: null
-      }), NZ = fZ ? 2 : 1, gZ = fZ ? 180 : 90, IZ = aZ - aZ % NZ, CZ = IZ > 0, KZ = IZ + NZ < ZZ, vZ = (0, GZ.useCallback)((() => {
-        const ZZ = yZ.current;
-        return null === ZZ ? IZ : (yZ.current = null, ZZ.animation.cancel(), (fZ = rZ.current[ZZ.direction]).style.transform = "", fZ.classList.remove("Turning"), null === ZZ.next ? IZ : (sZ(ZZ.next), ZZ.next));
-        var fZ
-      }), [IZ]), uZ = (0, GZ.useCallback)(((ZZ, fZ, QZ, aZ) => {
-        const sZ = rZ.current[ZZ],
-          GZ = Ea(sZ),
-          pZ = fZ === ("Forward" === ZZ) ? gZ : 0;
-        ta(sZ, pZ);
-        const IZ = sZ.animate([{
-          transform: `rotateY(${-GZ}deg)`
+      }), Rh = bh ? 2 : 1, nh = bh ? 180 : 90, oh = xh - xh % Rh, Wh = oh > 0, Th = oh + Rh < hh, Hh = (0, kh.useCallback)((() => {
+        const hh = vh.current;
+        return null === hh ? oh : (vh.current = null, hh.animation.cancel(), (bh = Zh.current[hh.direction]).style.transform = "", bh.classList.remove("Turning"), null === hh.next ? oh : (Vh(hh.next), hh.next));
+        var bh
+      }), [oh]), th = (0, kh.useCallback)(((hh, bh, Bh, xh) => {
+        const Vh = Zh.current[hh],
+          kh = Jx(Vh),
+          Oh = bh === ("Forward" === hh) ? nh : 0;
+        Sx(Vh, Oh);
+        const oh = Vh.animate([{
+          transform: `rotateY(${-kh}deg)`
         }, {
-          transform: `rotateY(${-pZ}deg)`
+          transform: `rotateY(${-Oh}deg)`
         }], {
-          duration: (0, da.b)() ? 0 : Ma(GZ, pZ, sZ.offsetWidth, gZ, pZ > GZ ? -QZ : QZ),
+          duration: (0, Ix.d)() ? 0 : px(kh, Oh, Vh.offsetWidth, nh, Oh > kh ? -Bh : Bh),
           easing: "cubic-bezier(0.25, 0.75, 0.5, 1)"
         });
-        yZ.current = {
-          direction: ZZ,
-          animation: IZ,
-          next: fZ ? aZ + ("Forward" === ZZ ? NZ : -NZ) : null
-        }, IZ.onfinish = () => {
-          var ZZ;
-          (null === (ZZ = yZ.current) || void 0 === ZZ ? void 0 : ZZ.animation) === IZ && vZ()
+        vh.current = {
+          direction: hh,
+          animation: oh,
+          next: bh ? xh + ("Forward" === hh ? Rh : -Rh) : null
+        }, oh.onfinish = () => {
+          var hh;
+          (null === (hh = vh.current) || void 0 === hh ? void 0 : hh.animation) === oh && Hh()
         }
-      }), [NZ, gZ, vZ]), qZ = (0, GZ.useCallback)((fZ => {
-        if (null !== pZ.current) return;
-        const QZ = vZ();
-        ("Forward" === fZ ? QZ + NZ < ZZ : QZ > 0) && uZ(fZ, !0, 0, QZ)
-      }), [vZ, uZ, NZ, ZZ]);
-      (0, GZ.useEffect)((() => () => {
-        var ZZ;
-        null === (ZZ = yZ.current) || void 0 === ZZ || ZZ.animation.cancel()
-      }), []), (0, GZ.useEffect)((() => {
-        const ZZ = ZZ => {
-          var fZ;
-          ZZ.pointerId !== (null === (fZ = pZ.current) || void 0 === fZ ? void 0 : fZ.pointerId) || pZ.current.following || (pZ.current = null)
+      }), [Rh, nh, Hh]), fh = (0, kh.useCallback)((bh => {
+        if (null !== Oh.current) return;
+        const Bh = Hh();
+        ("Forward" === bh ? Bh + Rh < hh : Bh > 0) && th(bh, !0, 0, Bh)
+      }), [Hh, th, Rh, hh]);
+      (0, kh.useEffect)((() => () => {
+        var hh;
+        null === (hh = vh.current) || void 0 === hh || hh.animation.cancel()
+      }), []), (0, kh.useEffect)((() => {
+        const hh = hh => {
+          var bh;
+          hh.pointerId !== (null === (bh = Oh.current) || void 0 === bh ? void 0 : bh.pointerId) || Oh.current.following || (Oh.current = null)
         };
-        return window.addEventListener("pointerup", ZZ), () => {
-          window.removeEventListener("pointerup", ZZ)
+        return window.addEventListener("pointerup", hh), () => {
+          window.removeEventListener("pointerup", hh)
         }
       }), []);
-      const zZ = (ZZ, fZ, QZ) => {
-          const aZ = function(ZZ, fZ, QZ, aZ) {
-            return (ZZ < 0 ? QZ : aZ) ? eQ.d.clampAbs(ZZ, fZ) : Math.sign(ZZ) * fZ * (1 - 1 / (.55 * Math.abs(ZZ) / fZ + 1))
-          }(ZZ.base + QZ, NZ * ZZ.width, KZ, CZ);
-          return "Forward" === fZ ? Math.min(aZ, 0) : Math.max(aZ, 0)
+      const Xh = (hh, bh, Bh) => {
+          const xh = function(hh, bh, Bh, xh) {
+            return (hh < 0 ? Bh : xh) ? LB.e.clampAbs(hh, bh) : Math.sign(hh) * bh * (1 - 1 / (.55 * Math.abs(hh) / bh + 1))
+          }(hh.base + Bh, Rh * hh.width, Th, Wh);
+          return "Forward" === bh ? Math.min(xh, 0) : Math.max(xh, 0)
         },
-        hZ = (ZZ, fZ) => {
-          const QZ = pZ.current;
-          if (pZ.current = null, null === QZ.direction) return;
-          QZ.speed.add(ZZ, fZ);
-          const aZ = QZ.speed.get(),
-            sZ = zZ(QZ, QZ.direction, ZZ - QZ.x);
-          uZ(QZ.direction, null !== function(ZZ, fZ, QZ, aZ, sZ) {
-            if (Math.abs(fZ) >= .3 ? Math.sign(fZ) !== Math.sign(ZZ) : Math.abs(ZZ) < .5 * QZ) return null;
-            const GZ = ZZ < 0 ? "Forward" : "Back";
-            return ("Forward" === GZ ? aZ : sZ) ? GZ : null
-          }(sZ, aZ, NZ * QZ.width, KZ, CZ), aZ, IZ)
+        Kh = (hh, bh) => {
+          const Bh = Oh.current;
+          if (Oh.current = null, null === Bh.direction) return;
+          Bh.speed.add(hh, bh);
+          const xh = Bh.speed.get(),
+            Vh = Xh(Bh, Bh.direction, hh - Bh.x);
+          th(Bh.direction, null !== function(hh, bh, Bh, xh, Vh) {
+            if (Math.abs(bh) >= .3 ? Math.sign(bh) !== Math.sign(hh) : Math.abs(hh) < .5 * Bh) return null;
+            const kh = hh < 0 ? "Forward" : "Back";
+            return ("Forward" === kh ? xh : Vh) ? kh : null
+          }(Vh, xh, Rh * Bh.width, Th, Wh), xh, oh)
         },
-        oZ = {
-          onPointerDown: ZZ => {
-            var fZ;
-            if (!ZZ.isPrimary || 0 !== ZZ.button || null !== yZ.current && null !== ZZ.target.closest("button")) return;
-            const QZ = new Xa;
-            QZ.add(ZZ.clientX, ZZ.timeStamp);
-            const aZ = rZ.current.Forward.offsetWidth,
-              sZ = yZ.current;
-            yZ.current = null;
-            let GZ = 0;
-            if (null !== sZ) {
-              const fZ = rZ.current[sZ.direction],
-                QZ = Ea(fZ);
-              sZ.animation.cancel(), ta(fZ, QZ), GZ = function(ZZ, fZ, QZ, aZ) {
-                return (ZZ < 0 ? QZ : aZ) ? ZZ : Math.sign(ZZ) * fZ * (1 / (1 - Math.min(Math.abs(ZZ) / fZ, .99)) - 1) / .55
-              }(function(ZZ, fZ, QZ, aZ) {
-                return QZ * (La(fZ) - La("Forward" === ZZ ? 0 : aZ))
-              }(sZ.direction, QZ, aZ, gZ), NZ * aZ, KZ, CZ), ZZ.currentTarget.setPointerCapture(ZZ.pointerId)
+        mh = {
+          onPointerDown: hh => {
+            var bh;
+            if (!hh.isPrimary || 0 !== hh.button || null !== vh.current && null !== hh.target.closest("button")) return;
+            const Bh = new dx;
+            Bh.add(hh.clientX, hh.timeStamp);
+            const xh = Zh.current.Forward.offsetWidth,
+              Vh = vh.current;
+            vh.current = null;
+            let kh = 0;
+            if (null !== Vh) {
+              const bh = Zh.current[Vh.direction],
+                Bh = Jx(bh);
+              Vh.animation.cancel(), Sx(bh, Bh), kh = function(hh, bh, Bh, xh) {
+                return (hh < 0 ? Bh : xh) ? hh : Math.sign(hh) * bh * (1 / (1 - Math.min(Math.abs(hh) / bh, .99)) - 1) / .55
+              }(function(hh, bh, Bh, xh) {
+                return Bh * (Qx(bh) - Qx("Forward" === hh ? 0 : xh))
+              }(Vh.direction, Bh, xh, nh), Rh * xh, Th, Wh), hh.currentTarget.setPointerCapture(hh.pointerId)
             }
-            pZ.current = {
-              pointerId: ZZ.pointerId,
-              x: ZZ.clientX,
-              y: ZZ.clientY,
-              base: GZ,
-              width: aZ,
-              following: null !== sZ,
-              direction: null !== (fZ = null === sZ || void 0 === sZ ? void 0 : sZ.direction) && void 0 !== fZ ? fZ : null,
-              speed: QZ
+            Oh.current = {
+              pointerId: hh.pointerId,
+              x: hh.clientX,
+              y: hh.clientY,
+              base: kh,
+              width: xh,
+              following: null !== Vh,
+              direction: null !== (bh = null === Vh || void 0 === Vh ? void 0 : Vh.direction) && void 0 !== bh ? bh : null,
+              speed: Bh
             }
           },
-          onPointerMove: ZZ => {
-            const fZ = pZ.current;
-            if (null === fZ || ZZ.pointerId !== fZ.pointerId) return;
-            if (0 === ZZ.buttons) return void hZ(ZZ.clientX, ZZ.timeStamp);
-            const QZ = ZZ.clientX - fZ.x;
-            !fZ.following && function(ZZ, fZ) {
-              return Math.abs(ZZ) > 8 && Math.abs(ZZ) > Math.abs(fZ)
-            }(QZ, ZZ.clientY - fZ.y) && (fZ.following = !0, fZ.direction = QZ < 0 ? "Forward" : "Back", ZZ.currentTarget.setPointerCapture(ZZ.pointerId)), null !== fZ.direction && (fZ.speed.add(ZZ.clientX, ZZ.timeStamp), ta(rZ.current[fZ.direction], function(ZZ, fZ, QZ, aZ) {
-              const sZ = QZ * La("Forward" === ZZ ? 0 : aZ) + fZ;
-              return eQ.d.clamp(ea(sZ / QZ), 0, aZ)
-            }(fZ.direction, zZ(fZ, fZ.direction, QZ), fZ.width, gZ)))
+          onPointerMove: hh => {
+            const bh = Oh.current;
+            if (null === bh || hh.pointerId !== bh.pointerId) return;
+            if (0 === hh.buttons) return void Kh(hh.clientX, hh.timeStamp);
+            const Bh = hh.clientX - bh.x;
+            !bh.following && function(hh, bh) {
+              return Math.abs(hh) > 8 && Math.abs(hh) > Math.abs(bh)
+            }(Bh, hh.clientY - bh.y) && (bh.following = !0, bh.direction = Bh < 0 ? "Forward" : "Back", hh.currentTarget.setPointerCapture(hh.pointerId)), null !== bh.direction && (bh.speed.add(hh.clientX, hh.timeStamp), Sx(Zh.current[bh.direction], function(hh, bh, Bh, xh) {
+              const Vh = Bh * Qx("Forward" === hh ? 0 : xh) + bh;
+              return LB.e.clamp(Lx(Vh / Bh), 0, xh)
+            }(bh.direction, Xh(bh, bh.direction, Bh), bh.width, nh)))
           },
-          onPointerUp: ZZ => {
-            var fZ;
-            ZZ.pointerId === (null === (fZ = pZ.current) || void 0 === fZ ? void 0 : fZ.pointerId) && hZ(ZZ.clientX, ZZ.timeStamp)
+          onPointerUp: hh => {
+            var bh;
+            hh.pointerId === (null === (bh = Oh.current) || void 0 === bh ? void 0 : bh.pointerId) && Kh(hh.clientX, hh.timeStamp)
           },
-          onPointerCancel: ZZ => {
-            const fZ = pZ.current;
-            ZZ.pointerId === (null === fZ || void 0 === fZ ? void 0 : fZ.pointerId) && (pZ.current = null, null !== fZ.direction && uZ(fZ.direction, !1, 0, IZ))
+          onPointerCancel: hh => {
+            const bh = Oh.current;
+            hh.pointerId === (null === bh || void 0 === bh ? void 0 : bh.pointerId) && (Oh.current = null, null !== bh.direction && th(bh.direction, !1, 0, oh))
           }
         };
       return {
-        first: IZ,
-        step: NZ,
-        canGoBack: CZ,
-        canGoForward: KZ,
-        turnPage: qZ,
-        leaves: rZ,
-        pagesHandlers: oZ
+        first: oh,
+        step: Rh,
+        canGoBack: Wh,
+        canGoForward: Th,
+        turnPage: fh,
+        leaves: Zh,
+        pagesHandlers: mh
       }
     }
 
-    function Ha(ZZ, fZ) {
-      return ZZ > fZ && ZZ >= 600
+    function Nx(hh, bh) {
+      return hh > bh && hh >= 600
     }
 
-    function Pa(ZZ) {
+    function gx(hh) {
       let {
-        journal: fZ,
-        hud: QZ,
-        guide: aZ
-      } = ZZ;
+        journal: bh,
+        hud: Bh,
+        guide: xh
+      } = hh;
       const {
-        t: sZ
-      } = (0, gZ.J)(), yZ = (0, rZ.k)(EZ, fZ.getPages()), NZ = (0, rZ.k)(Kf, QZ.getGuide()), IZ = yZ.find((ZZ => ZZ.active)), KZ = (vZ = NZ, uZ = void 0 === IZ ? null : IZ.id, "active" === vZ[0] && null === uZ);
-      var vZ, uZ;
-      const qZ = (0, qa.o)(Ha),
+        t: Vh
+      } = (0, nh.D)(), vh = (0, Zh.i)(ah, bh.getPages()), Rh = (0, Zh.i)(Tb, Bh.getGuide()), oh = vh.find((hh => hh.active)), Th = (Hh = Rh, th = void 0 === oh ? null : oh.id, "active" === Hh[0] && null === th);
+      var Hh, th;
+      const fh = (0, Hx.k)(Nx),
         {
-          first: zZ,
-          step: hZ,
-          canGoBack: JZ,
-          canGoForward: cZ,
-          turnPage: bZ,
-          leaves: AZ,
-          pagesHandlers: WZ
-        } = ia(yZ.length, qZ, (() => function(ZZ) {
-          const fZ = ZZ.findIndex((ZZ => ZZ.active));
-          return -1 !== fZ ? fZ : Math.max(0, ZZ.findIndex((ZZ => "open" === ZZ.state)))
-        }(yZ)));
-      (0, GZ.useEffect)((() => {
-        fZ.onOpened()
-      }), [fZ]), (0, oZ.e)((ZZ => !KZ && ("ArrowLeft" === ZZ.code || "ArrowRight" === ZZ.code) && !(0, nZ.isTypingInInput)()), (ZZ => {
-        ZZ.stopPropagation(), bZ("ArrowLeft" === ZZ.code ? "Back" : "Forward")
+          first: Xh,
+          step: Kh,
+          canGoBack: lh,
+          canGoForward: Ch,
+          turnPage: ih,
+          leaves: Yh,
+          pagesHandlers: Qh
+        } = ax(vh.length, fh, (() => function(hh) {
+          const bh = hh.findIndex((hh => hh.active));
+          return -1 !== bh ? bh : Math.max(0, hh.findIndex((hh => "open" === hh.state)))
+        }(vh)));
+      (0, kh.useEffect)((() => {
+        bh.onOpened()
+      }), [bh]), (0, mh.e)((hh => !Th && ("ArrowLeft" === hh.code || "ArrowRight" === hh.code) && !(0, wh.isTypingInInput)()), (hh => {
+        hh.stopPropagation(), ih("ArrowLeft" === hh.code ? "Back" : "Forward")
       }));
-      const SZ = void 0 !== IZ,
-        LZ = (ZZ, QZ, aZ) => (0, iZ.jsx)(Wa, {
-          className: ZZ,
-          page: QZ >= 0 && QZ < yZ.length ? yZ[QZ] : void 0,
-          hidden: aZ,
-          building: SZ,
-          journal: fZ
+      const Lh = void 0 !== oh,
+        ph = (hh, Bh, xh) => (0, gh.jsx)(ix, {
+          className: hh,
+          page: Bh >= 0 && Bh < vh.length ? vh[Bh] : void 0,
+          hidden: xh,
+          building: Lh,
+          journal: bh
         });
-      return (0, iZ.jsx)(ua.e, {
-        close: pZ.k,
+      return (0, gh.jsx)(Tx.c, {
+        close: Oh.p,
         togglePointerLock: !1,
         className: "PlotsJournalOverlay",
         closeClassnameList: ["PlotsJournal", "PlotsJournalArrow"],
-        children: (0, iZ.jsxs)("section", {
-          className: CZ()("PlotsJournal", {
-            Spread: qZ
+        children: (0, gh.jsxs)("section", {
+          className: Wh()("PlotsJournal", {
+            Spread: fh
           }),
           role: "dialog",
           "aria-modal": "true",
-          "aria-label": sZ("plotsGame:journalTitle"),
-          children: [(0, iZ.jsx)(va.h, {
+          "aria-label": Vh("plotsGame:journalTitle"),
+          children: [(0, gh.jsx)(Wx.j, {
             className: "PlotsJournalClose",
-            onClick: pZ.k
-          }), "active" === NZ[0] && (0, iZ.jsx)(nf, {
+            onClick: Oh.p
+          }), "active" === Rh[0] && (0, gh.jsx)(wb, {
             className: "PlotsJournalGuideSkip",
-            onSkip: aZ.skip
-          }), KZ && (0, iZ.jsx)(na, {
-            onBuild: fZ.build
-          }), !KZ && (0, iZ.jsx)(Ja, {
+            onSkip: xh.skip
+          }), Th && (0, gh.jsx)(Kx, {
+            onBuild: bh.build
+          }), !Th && (0, gh.jsx)(mx, {
             direction: "Back",
-            disabled: !JZ,
-            onTurn: bZ
-          }), (0, iZ.jsx)("div", {
-            hidden: KZ,
+            disabled: !lh,
+            onTurn: ih
+          }), (0, gh.jsx)("div", {
+            hidden: Th,
             className: "PlotsJournalBookPages",
-            ...WZ,
-            children: (0, iZ.jsxs)("div", {
+            ...Qh,
+            children: (0, gh.jsxs)("div", {
               className: "PlotsJournalSheet",
-              children: [qZ && LZ("Left", zZ - 2, !0), LZ("Right", zZ + 2 * hZ - 1, !0), (0, iZ.jsxs)("div", {
-                ref: ZZ => {
-                  AZ.current.Back = ZZ
+              children: [fh && ph("Left", Xh - 2, !0), ph("Right", Xh + 2 * Kh - 1, !0), (0, gh.jsxs)("div", {
+                ref: hh => {
+                  Yh.current.Back = hh
                 },
                 className: "PlotsJournalLeaf Back",
-                children: [LZ("Recto", zZ - 1, !0), qZ && LZ("Verso", zZ, !1)]
-              }), (0, iZ.jsxs)("div", {
-                ref: ZZ => {
-                  AZ.current.Forward = ZZ
+                children: [ph("Recto", Xh - 1, !0), fh && ph("Verso", Xh, !1)]
+              }), (0, gh.jsxs)("div", {
+                ref: hh => {
+                  Yh.current.Forward = hh
                 },
                 className: "PlotsJournalLeaf Forward",
-                children: [LZ("Recto", zZ + hZ - 1, !1), qZ && LZ("Verso", zZ + hZ, !0)]
+                children: [ph("Recto", Xh + Kh - 1, !1), fh && ph("Verso", Xh + Kh, !0)]
               })]
             })
-          }), !KZ && (0, iZ.jsx)(Ja, {
+          }), !Th && (0, gh.jsx)(mx, {
             direction: "Forward",
-            disabled: !cZ,
-            onTurn: bZ
+            disabled: !Ch,
+            onTurn: ih
           })]
         })
       })
     }
 
-    function Ua(ZZ, fZ, QZ, aZ, sZ) {
-      const GZ = Math.hypot(...fZ.dir);
-      if (!Number.isFinite(GZ) || 0 === GZ) return -1;
+    function Fx(hh, bh, Bh, xh, Vh) {
+      const kh = Math.hypot(...bh.dir);
+      if (!Number.isFinite(kh) || 0 === kh) return -1;
       const {
-        from: pZ,
-        reach: yZ,
-        solid: rZ
-      } = fZ, NZ = [fZ.dir[0] / GZ, fZ.dir[1] / GZ, fZ.dir[2] / GZ], gZ = null === rZ ? yZ : Math.min(yZ, function(ZZ, fZ, QZ) {
-        const aZ = ka(ZZ, fZ, QZ);
-        if (aZ !== 1 / 0) return aZ;
-        return (QZ[0] + .5 - ZZ[0]) * fZ[0] + (QZ[1] + .5 - ZZ[1]) * fZ[1] + (QZ[2] + .5 - ZZ[2]) * fZ[2]
-      }(pZ, NZ, rZ) + .75);
-      let IZ = -1,
-        CZ = 1 / 0,
-        KZ = 1 / 0;
-      for (let vZ = 0; vZ < ZZ.length; vZ += 4) {
-        const fZ = [ZZ[vZ], ZZ[vZ + 1], ZZ[vZ + 2]],
-          GZ = sZ(vZ) ? yZ : gZ;
-        let rZ = -1,
-          uZ = ka(pZ, NZ, fZ);
-        if (uZ > GZ) {
-          const ZZ = [fZ[0] + .5 - pZ[0], fZ[1] + .5 - pZ[1], fZ[2] + .5 - pZ[2]];
-          if (uZ = ZZ[0] * NZ[0] + ZZ[1] * NZ[1] + ZZ[2] * NZ[2], uZ <= 0 || uZ > GZ) continue;
-          if (rZ = Math.hypot(ZZ[0] - uZ * NZ[0], ZZ[1] - uZ * NZ[1], ZZ[2] - uZ * NZ[2]), rZ > .7 || !aZ(vZ)) continue
-        }(rZ < CZ || rZ === CZ && uZ < KZ) && QZ(vZ) && (IZ = vZ, CZ = rZ, KZ = uZ)
+        from: Oh,
+        reach: vh,
+        solid: Zh
+      } = bh, Rh = [bh.dir[0] / kh, bh.dir[1] / kh, bh.dir[2] / kh], nh = null === Zh ? vh : Math.min(vh, function(hh, bh, Bh) {
+        const xh = sx(hh, bh, Bh);
+        if (xh !== 1 / 0) return xh;
+        return (Bh[0] + .5 - hh[0]) * bh[0] + (Bh[1] + .5 - hh[1]) * bh[1] + (Bh[2] + .5 - hh[2]) * bh[2]
+      }(Oh, Rh, Zh) + .75);
+      let oh = -1,
+        Wh = 1 / 0,
+        Th = 1 / 0;
+      for (let Hh = 0; Hh < hh.length; Hh += 4) {
+        const bh = [hh[Hh], hh[Hh + 1], hh[Hh + 2]],
+          kh = Vh(Hh) ? vh : nh;
+        let Zh = -1,
+          th = sx(Oh, Rh, bh);
+        if (th > kh) {
+          const hh = [bh[0] + .5 - Oh[0], bh[1] + .5 - Oh[1], bh[2] + .5 - Oh[2]];
+          if (th = hh[0] * Rh[0] + hh[1] * Rh[1] + hh[2] * Rh[2], th <= 0 || th > kh) continue;
+          if (Zh = Math.hypot(hh[0] - th * Rh[0], hh[1] - th * Rh[1], hh[2] - th * Rh[2]), Zh > .7 || !xh(Hh)) continue
+        }(Zh < Wh || Zh === Wh && th < Th) && Bh(Hh) && (oh = Hh, Wh = Zh, Th = th)
       }
-      return IZ
+      return oh
     }
 
-    function ka(ZZ, fZ, QZ) {
-      let aZ = 0,
-        sZ = 1 / 0;
-      for (let GZ = 0; GZ < 3; GZ++) {
-        const pZ = QZ[GZ] - ZZ[GZ];
-        if (0 === fZ[GZ]) {
-          if (pZ > 0 || pZ + 1 < 0) return 1 / 0;
+    function sx(hh, bh, Bh) {
+      let xh = 0,
+        Vh = 1 / 0;
+      for (let kh = 0; kh < 3; kh++) {
+        const Oh = Bh[kh] - hh[kh];
+        if (0 === bh[kh]) {
+          if (Oh > 0 || Oh + 1 < 0) return 1 / 0;
           continue
         }
-        const yZ = pZ / fZ[GZ],
-          rZ = (pZ + 1) / fZ[GZ];
-        aZ = Math.max(aZ, Math.min(yZ, rZ)), sZ = Math.min(sZ, Math.max(yZ, rZ))
+        const vh = Oh / bh[kh],
+          Zh = (Oh + 1) / bh[kh];
+        xh = Math.max(xh, Math.min(vh, Zh)), Vh = Math.min(Vh, Math.max(vh, Zh))
       }
-      return aZ <= sZ ? aZ : 1 / 0
+      return xh <= Vh ? xh : 1 / 0
     }
-    var Va = QZ(43118),
-      Da = QZ(65992),
-      Ya = QZ(66001);
-    const Oa = [1, 1, 1];
-    class Fa {
-      constructor(ZZ) {
-        this.api = ZZ, this.meshes = null, this.shown = null
+    var qx = Bh(43039),
+      zx = Bh(65999),
+      cx = Bh(66008);
+    const Dx = [1, 1, 1];
+    class jx {
+      constructor(hh) {
+        this.api = hh, this.meshes = null, this.shown = null
       }
-      show(ZZ) {
-        if (!(0, Va.g)(ZZ, this.shown))
-          if (this.shown = null === ZZ ? null : [ZZ[0], ZZ[1], ZZ[2]], null !== this.meshes)
-            for (const fZ of this.meshes) this.api.setGameMesh(fZ, null === ZZ ? {
+      show(hh) {
+        if (!(0, qx.i)(hh, this.shown))
+          if (this.shown = null === hh ? null : [hh[0], hh[1], hh[2]], null !== this.meshes)
+            for (const bh of this.meshes) this.api.setGameMesh(bh, null === hh ? {
               visible: !1
             } : {
-              anchor: ZZ,
+              anchor: hh,
               visible: !0
             });
-          else if (null !== ZZ) {
-          const fZ = [Da.c, Da.c, Da.c, 0, 0, 0];
-          this.meshes = [this.build([fZ], Da.g, ZZ), this.build((0, Da.b)(), Da.i, ZZ)]
+          else if (null !== hh) {
+          const bh = [zx.f, zx.f, zx.f, 0, 0, 0];
+          this.meshes = [this.build([bh], zx.j, hh), this.build((0, zx.e)(), zx.p, hh)]
         }
       }
       dispose() {
-        for (const fZ of null !== (ZZ = this.meshes) && void 0 !== ZZ ? ZZ : []) {
-          var ZZ;
-          this.api.disposeGameMesh(fZ)
+        for (const bh of null !== (hh = this.meshes) && void 0 !== hh ? hh : []) {
+          var hh;
+          this.api.disposeGameMesh(bh)
         }
         this.meshes = null, this.shown = null
       }
-      build(ZZ, fZ, QZ) {
-        return (0, Ya.s)(this.api, ZZ, {
-          rgb: Oa,
-          alpha: fZ,
+      build(hh, bh, Bh) {
+        return (0, cx.p)(this.api, hh, {
+          rgb: Dx,
+          alpha: bh,
           onTop: !0
-        }, QZ)
+        }, Bh)
       }
     }
 
-    function Ta(ZZ, fZ) {
-      const QZ = OQ.h.uv / 2;
-      return ZZ[0] < fZ[0] + QZ && ZZ[0] + 1 > fZ[0] - QZ && ZZ[1] < fZ[1] + OQ.h.qv && ZZ[1] + 1 > fZ[1] && ZZ[2] < fZ[2] + QZ && ZZ[2] + 1 > fZ[2] - QZ
+    function ex(hh, bh) {
+      const Bh = DB.l.cH / 2;
+      return hh[0] < bh[0] + Bh && hh[0] + 1 > bh[0] - Bh && hh[1] < bh[1] + DB.l.DH && hh[1] + 1 > bh[1] && hh[2] < bh[2] + Bh && hh[2] + 1 > bh[2] - Bh
     }
 
-    function Ra(ZZ, fZ) {
-      return ZZ.getClientOption(fZ, "blockReach") + 1
+    function Gx(hh, bh) {
+      return hh.getClientOption(bh, "blockReach") + 1
     }
-    class ma {
-      constructor(ZZ, fZ, QZ) {
-        this.api = ZZ, this.localPlayerId = fZ, this.foreseen = QZ, this.cells = [], this.playerCells = [], this.next = null
+    class yx {
+      constructor(hh, bh, Bh) {
+        this.api = hh, this.localPlayerId = bh, this.foreseen = Bh, this.cells = [], this.playerCells = [], this.next = null
       }
       get() {
         return this.next
       }
-      setCells(ZZ) {
-        this.cells = ZZ
+      setCells(hh) {
+        this.cells = hh
       }
       playerMoved() {
-        return la(this.api.getPositionView(this.localPlayerId)).some(((ZZ, fZ) => ZZ !== this.playerCells[fZ]))
+        return Px(this.api.getPositionView(this.localPlayerId)).some(((hh, bh) => hh !== this.playerCells[bh]))
       }
-      cv(ZZ) {
-        const fZ = this.api.getPositionView(this.localPlayerId);
-        return this.playerCells.splice(0, 1 / 0, ...la(fZ)), this.next = this.pickFrom(null === ZZ ? [fZ[0], fZ[1] + 1, fZ[2]] : (0, Va.c)(ZZ), (() => !1)), this.next
+      AH(hh) {
+        const bh = this.api.getPositionView(this.localPlayerId);
+        return this.playerCells.splice(0, 1 / 0, ...Px(bh)), this.next = this.pickFrom(null === hh ? [bh[0], bh[1] + 1, bh[2]] : (0, qx.e)(hh), (() => !1)), this.next
       }
-      pickFrom(ZZ, fZ) {
-        const QZ = this.api.getPositionView(this.localPlayerId),
-          aZ = [QZ[0], QZ[1] + OQ.h.qv * OQ.h.playerEyeToHeightRatio, QZ[2]],
-          sZ = Ra(this.api, this.localPlayerId),
+      pickFrom(hh, bh) {
+        const Bh = this.api.getPositionView(this.localPlayerId),
+          xh = [Bh[0], Bh[1] + DB.l.DH * DB.l.playerEyeToHeightRatio, Bh[2]],
+          Vh = Gx(this.api, this.localPlayerId),
           {
-            cells: GZ
+            cells: kh
           } = this,
-          pZ = ZZ => [GZ[ZZ], GZ[ZZ + 1], GZ[ZZ + 2]],
-          yZ = function(ZZ, fZ, QZ, aZ, sZ, GZ) {
-            let pZ = -1,
-              yZ = -1,
-              rZ = 1 / 0;
-            for (let NZ = 0; NZ < ZZ.length; NZ += fZ) {
-              const fZ = (GZ(NZ) ? 2 : 0) + (aZ(NZ) ? 1 : 0);
-              if (fZ < yZ || sZ(NZ)) continue;
-              const gZ = (ZZ[NZ] + .5 - QZ[0]) ** 2 + (ZZ[NZ + 1] + .5 - QZ[1]) ** 2 + (ZZ[NZ + 2] + .5 - QZ[2]) ** 2;
-              (fZ > yZ || gZ < rZ) && (pZ = NZ, yZ = fZ, rZ = gZ)
+          Oh = hh => [kh[hh], kh[hh + 1], kh[hh + 2]],
+          vh = function(hh, bh, Bh, xh, Vh, kh) {
+            let Oh = -1,
+              vh = -1,
+              Zh = 1 / 0;
+            for (let Rh = 0; Rh < hh.length; Rh += bh) {
+              const bh = (kh(Rh) ? 2 : 0) + (xh(Rh) ? 1 : 0);
+              if (bh < vh || Vh(Rh)) continue;
+              const nh = (hh[Rh] + .5 - Bh[0]) ** 2 + (hh[Rh + 1] + .5 - Bh[1]) ** 2 + (hh[Rh + 2] + .5 - Bh[2]) ** 2;
+              (bh > vh || nh < Zh) && (Oh = Rh, vh = bh, Zh = nh)
             }
-            return pZ
-          }(GZ, 4, ZZ, (ZZ => 1 === GZ[ZZ + 3]), (ZZ => {
-            const aZ = pZ(ZZ);
-            return Ta(aZ, QZ) || this.foreseen.has(aZ.join()) || fZ(aZ)
-          }), (ZZ => function(ZZ, fZ, QZ) {
-            return (fZ[0] + .5 - ZZ[0]) ** 2 + (fZ[1] + .5 - ZZ[1]) ** 2 + (fZ[2] + .5 - ZZ[2]) ** 2 <= QZ ** 2
-          }(aZ, pZ(ZZ), sZ)));
-        return -1 === yZ ? null : pZ(yZ)
+            return Oh
+          }(kh, 4, hh, (hh => 1 === kh[hh + 3]), (hh => {
+            const xh = Oh(hh);
+            return ex(xh, Bh) || this.foreseen.has(xh.join()) || bh(xh)
+          }), (hh => function(hh, bh, Bh) {
+            return (bh[0] + .5 - hh[0]) ** 2 + (bh[1] + .5 - hh[1]) ** 2 + (bh[2] + .5 - hh[2]) ** 2 <= Bh ** 2
+          }(xh, Oh(hh), Vh)));
+        return -1 === vh ? null : Oh(vh)
       }
     }
 
-    function la(ZZ) {
-      let [fZ, QZ, aZ] = ZZ;
-      const sZ = OQ.h.uv / 2;
-      return [Math.floor(fZ), Math.floor(QZ), Math.floor(aZ), Math.floor(fZ - sZ), Math.floor(fZ + sZ), Math.floor(QZ + OQ.h.qv), Math.floor(aZ - sZ), Math.floor(aZ + sZ)]
+    function Px(hh) {
+      let [bh, Bh, xh] = hh;
+      const Vh = DB.l.cH / 2;
+      return [Math.floor(bh), Math.floor(Bh), Math.floor(xh), Math.floor(bh - Vh), Math.floor(bh + Vh), Math.floor(Bh + DB.l.DH), Math.floor(xh - Vh), Math.floor(xh + Vh)]
     }
-    class xa {
-      constructor(ZZ, fZ, QZ) {
-        this.api = ZZ, this.localPlayerId = fZ, this.pickNext = QZ, this.turning = null, this.pending = null, this.lastFillMs = -1 / 0, this.tap = null, this.heading = [0, 1]
+    class rx {
+      constructor(hh, bh, Bh) {
+        this.api = hh, this.localPlayerId = bh, this.pickNext = Bh, this.turning = null, this.pending = null, this.lastFillMs = -1 / 0, this.tap = null, this.heading = [0, 1]
       }
-      look(ZZ) {
-        const [fZ, , QZ] = ZZ.cameraDirection, aZ = Math.hypot(fZ, QZ);
-        aZ > .001 && (this.heading = [fZ / aZ, QZ / aZ])
+      look(hh) {
+        const [bh, , Bh] = hh.cameraDirection, xh = Math.hypot(bh, Bh);
+        xh > .001 && (this.heading = [bh / xh, Bh / xh])
       }
-      tapped(ZZ, fZ, QZ) {
-        const aZ = Ra(this.api, this.localPlayerId),
+      tapped(hh, bh, Bh) {
+        const xh = Gx(this.api, this.localPlayerId),
           {
-            origin: sZ,
-            direction: GZ
+            origin: Vh,
+            direction: kh
           } = this.api.getActionRay(),
-          pZ = [...sZ],
-          yZ = [
-            [pZ, [pZ[0] + GZ[0] * aZ, pZ[1] + GZ[1] * aZ, pZ[2] + GZ[2] * aZ]]
+          Oh = [...Vh],
+          vh = [
+            [Oh, [Oh[0] + kh[0] * xh, Oh[1] + kh[1] * xh, Oh[2] + kh[2] * xh]]
           ];
-        null !== ZZ && yZ.push([pZ, (0, Va.c)(ZZ)]), this.tap = {
-          lines: yZ,
-          next: fZ,
-          ms: QZ
+        null !== hh && vh.push([Oh, (0, qx.e)(hh)]), this.tap = {
+          lines: vh,
+          next: bh,
+          ms: Bh
         }
       }
-      filled(ZZ, fZ) {
-        this.tap = null, this.turnFrom(ZZ, fZ), this.retry(fZ)
+      filled(hh, bh) {
+        this.tap = null, this.turnFrom(hh, bh), this.retry(bh)
       }
-      arrived(ZZ, fZ) {
+      arrived(hh, bh) {
         const {
-          tap: QZ
+          tap: Bh
         } = this;
-        if (null === QZ || fZ - QZ.ms > 1500) return null;
-        const aZ = (0, Va.c)(ZZ);
-        return (0, Va.g)(QZ.next, ZZ) || QZ.lines.some((ZZ => {
-          let [fZ, QZ] = ZZ;
-          return function(ZZ, fZ, QZ) {
-            const aZ = [QZ[0] - fZ[0], QZ[1] - fZ[1], QZ[2] - fZ[2]],
-              sZ = [ZZ[0] - fZ[0], ZZ[1] - fZ[1], ZZ[2] - fZ[2]],
-              GZ = aZ[0] ** 2 + aZ[1] ** 2 + aZ[2] ** 2,
-              pZ = 0 === GZ ? 0 : Math.min(1, Math.max(0, (sZ[0] * aZ[0] + sZ[1] * aZ[1] + sZ[2] * aZ[2]) / GZ));
-            return Math.hypot(sZ[0] - aZ[0] * pZ, sZ[1] - aZ[1] * pZ, sZ[2] - aZ[2] * pZ)
-          }(aZ, fZ, QZ) <= .9
-        })) ? (this.tap = null, this.turnFrom(ZZ, fZ), QZ.ms) : null
+        if (null === Bh || bh - Bh.ms > 1500) return null;
+        const xh = (0, qx.e)(hh);
+        return (0, qx.i)(Bh.next, hh) || Bh.lines.some((hh => {
+          let [bh, Bh] = hh;
+          return function(hh, bh, Bh) {
+            const xh = [Bh[0] - bh[0], Bh[1] - bh[1], Bh[2] - bh[2]],
+              Vh = [hh[0] - bh[0], hh[1] - bh[1], hh[2] - bh[2]],
+              kh = xh[0] ** 2 + xh[1] ** 2 + xh[2] ** 2,
+              Oh = 0 === kh ? 0 : Math.min(1, Math.max(0, (Vh[0] * xh[0] + Vh[1] * xh[1] + Vh[2] * xh[2]) / kh));
+            return Math.hypot(Vh[0] - xh[0] * Oh, Vh[1] - xh[1] * Oh, Vh[2] - xh[2] * Oh)
+          }(xh, bh, Bh) <= .9
+        })) ? (this.tap = null, this.turnFrom(hh, bh), Bh.ms) : null
       }
-      turnFrom(ZZ, fZ) {
+      turnFrom(hh, bh) {
         this.pending = {
-          from: ZZ,
-          ms: fZ,
-          turnMs: Math.max(50, Math.min(250, fZ - this.lastFillMs))
-        }, this.lastFillMs = fZ
+          from: hh,
+          ms: bh,
+          turnMs: Math.max(50, Math.min(250, bh - this.lastFillMs))
+        }, this.lastFillMs = bh
       }
-      retry(ZZ) {
+      retry(hh) {
         const {
-          pending: fZ
+          pending: bh
         } = this;
-        if (null === fZ) return;
-        if (ZZ - fZ.ms > 1500) return void(this.pending = null);
-        const QZ = this.pickNext((0, Va.c)(fZ.from), (ZZ => (0, Va.g)(ZZ, fZ.from)));
-        if (null === QZ) return;
+        if (null === bh) return;
+        if (hh - bh.ms > 1500) return void(this.pending = null);
+        const Bh = this.pickNext((0, qx.e)(bh.from), (hh => (0, qx.i)(hh, bh.from)));
+        if (null === Bh) return;
         this.pending = null;
         const {
-          turning: aZ
+          turning: xh
         } = this;
-        if (null !== aZ && ZZ < aZ.endMs && (0, Va.g)(aZ.to, QZ)) return;
-        const sZ = this.api.getActionRay().origin,
-          GZ = [QZ[0] + .5 - sZ[0], QZ[1] + .5 - sZ[1], QZ[2] + .5 - sZ[2]],
-          pZ = Math.hypot(GZ[0], GZ[2]);
-        if (pZ < .3) {
-          const ZZ = Math.max(pZ, .001);
-          GZ[0] = this.heading[0] * ZZ, GZ[2] = this.heading[1] * ZZ
+        if (null !== xh && hh < xh.endMs && (0, qx.i)(xh.to, Bh)) return;
+        const Vh = this.api.getActionRay().origin,
+          kh = [Bh[0] + .5 - Vh[0], Bh[1] + .5 - Vh[1], Bh[2] + .5 - Vh[2]],
+          Oh = Math.hypot(kh[0], kh[2]);
+        if (Oh < .3) {
+          const hh = Math.max(Oh, .001);
+          kh[0] = this.heading[0] * hh, kh[2] = this.heading[1] * hh
         }
-        this.api.turnCamera(GZ, fZ.turnMs), this.turning = {
-          to: QZ,
-          endMs: ZZ + fZ.turnMs
+        this.api.turnCamera(kh, bh.turnMs), this.turning = {
+          to: Bh,
+          endMs: hh + bh.turnMs
         }
       }
     }
-    class wa {
-      constructor(ZZ, fZ, QZ, aZ) {
-        this.api = ZZ, this.localPlayerId = fZ, this.juice = QZ, this.tracker = aZ, this.ghostCells = [], this.palette = [], this.blockIds = [], this.occupiedCells = [], this.blueprint = "", this.layerY = 0, this.topLayerY = 0, this.layerCells = new Map, this.open = new Set, this.lastFilled = null, this.lastSeenFilled = null, this.aimed = null, this.altMs = null, this.pressFilled = !1, this.foreseen = new Map, this.turn = void 0, this.nextCell = void 0, this.chunkWatch = void 0, this.meshes = void 0, this.outline = void 0, this.chunkWatch = new FQ(ZZ), this.meshes = new TQ.l(ZZ), this.outline = new Fa(ZZ), this.nextCell = new ma(ZZ, fZ, this.foreseen), this.turn = new xa(ZZ, fZ, ((ZZ, fZ) => this.nextCell.pickFrom(ZZ, fZ)))
+    class Ux {
+      constructor(hh, bh, Bh, xh) {
+        this.api = hh, this.localPlayerId = bh, this.juice = Bh, this.tracker = xh, this.ghostCells = [], this.palette = [], this.blockIds = [], this.occupiedCells = [], this.blueprint = "", this.layerY = 0, this.topLayerY = 0, this.layerCells = new Map, this.open = new Set, this.lastFilled = null, this.lastSeenFilled = null, this.aimed = null, this.altMs = null, this.pressFilled = !1, this.foreseen = new Map, this.turn = void 0, this.nextCell = void 0, this.chunkWatch = void 0, this.meshes = void 0, this.outline = void 0, this.chunkWatch = new jB(hh), this.meshes = new eB.o(hh), this.outline = new jx(hh), this.nextCell = new yx(hh, bh, this.foreseen), this.turn = new rx(hh, bh, ((hh, bh) => this.nextCell.pickFrom(hh, bh)))
       }
-      zC(ZZ) {
-        const fZ = "active" === ZZ[0] ? `${ZZ[1]}|${ZZ[3]}|${ZZ[4]}|${ZZ[5]}|${ZZ[6]}` : "";
-        if ("active" !== ZZ[0]) "built" === ZZ[0] && "" !== this.blueprint && this.finishLayer(1 / 0), this.ghostCells = [], this.palette = [], this.occupiedCells = [];
+      QW(hh) {
+        const bh = "active" === hh[0] ? `${hh[1]}|${hh[3]}|${hh[4]}|${hh[5]}|${hh[6]}` : "";
+        if ("active" !== hh[0]) "built" === hh[0] && "" !== this.blueprint && this.finishLayer(1 / 0), this.ghostCells = [], this.palette = [], this.occupiedCells = [];
         else {
-          const [, , , , , , , QZ, aZ, sZ, GZ] = ZZ;
-          fZ !== this.blueprint ? (this.layerCells.clear(), this.topLayerY = QZ) : QZ === this.layerY ? this.burstUnlisted(aZ) : QZ > this.layerY && this.finishLayer(QZ), this.layerY = QZ, this.layerCells.has(QZ) || this.layerCells.set(QZ, aZ.filter(ja)), this.ghostCells = aZ, this.palette = sZ, this.occupiedCells = GZ
+          const [, , , , , , , Bh, xh, Vh, kh] = hh;
+          bh !== this.blueprint ? (this.layerCells.clear(), this.topLayerY = Bh) : Bh === this.layerY ? this.burstUnlisted(xh) : Bh > this.layerY && this.finishLayer(Bh), this.layerY = Bh, this.layerCells.has(Bh) || this.layerCells.set(Bh, xh.filter(Ax)), this.ghostCells = xh, this.palette = Vh, this.occupiedCells = kh
         }
-        fZ !== this.blueprint && (this.tracker.show("active" === ZZ[0] && ZZ[2] ? {
-          id: ZZ[1],
-          y: ZZ[4]
-        } : null), this.blueprint = fZ, this.open.clear(), this.foreseen.clear(), this.lastFilled = null, this.lastSeenFilled = null), this.blockIds = this.palette.map((ZZ => this.api.blockNameToBlockId(ZZ))), this.chunkWatch.watch([...this.ghostCells.filter(ja), ...this.occupiedCells]), this.refresh()
+        bh !== this.blueprint && (this.tracker.show("active" === hh[0] && hh[2] ? {
+          id: hh[1],
+          y: hh[4]
+        } : null), this.blueprint = bh, this.open.clear(), this.foreseen.clear(), this.lastFilled = null, this.lastSeenFilled = null), this.blockIds = this.palette.map((hh => this.api.blockNameToBlockId(hh))), this.chunkWatch.watch([...this.ghostCells.filter(Ax), ...this.occupiedCells]), this.refresh()
       }
-      finishLayer(ZZ) {
-        this.burstUnlisted([]), ZZ > this.topLayerY && (this.juice.layerDone(this.layerCells.get(this.topLayerY)), this.topLayerY = ZZ)
+      finishLayer(hh) {
+        this.burstUnlisted([]), hh > this.topLayerY && (this.juice.layerDone(this.layerCells.get(this.topLayerY)), this.topLayerY = hh)
       }
-      oC() {
+      pW() {
         if (this.chunkWatch.changed()) return void this.refresh();
-        const ZZ = performance.now();
-        let fZ = !1;
-        for (const [aZ, sZ] of this.foreseen) {
-          var QZ;
-          if (ZZ - sZ > 1e3) this.foreseen.delete(aZ), fZ = !0, (null === (QZ = this.lastFilled) || void 0 === QZ ? void 0 : QZ.join()) === aZ && (this.lastFilled = this.lastSeenFilled)
-        }(fZ || this.nextCell.playerMoved()) && this.showNext()
+        const hh = performance.now();
+        let bh = !1;
+        for (const [xh, Vh] of this.foreseen) {
+          var Bh;
+          if (hh - Vh > 1e3) this.foreseen.delete(xh), bh = !0, (null === (Bh = this.lastFilled) || void 0 === Bh ? void 0 : Bh.join()) === xh && (this.lastFilled = this.lastSeenFilled)
+        }(bh || this.nextCell.playerMoved()) && this.showNext()
       }
       dispose() {
         this.meshes.dispose(), this.outline.dispose()
       }
-      burstUnlisted(ZZ) {
-        const fZ = new Set;
-        for (let sZ = 0; sZ < ZZ.length; sZ += 4) fZ.add(`${ZZ[sZ]},${ZZ[sZ+1]},${ZZ[sZ+2]}`);
-        const QZ = [],
+      burstUnlisted(hh) {
+        const bh = new Set;
+        for (let Vh = 0; Vh < hh.length; Vh += 4) bh.add(`${hh[Vh]},${hh[Vh+1]},${hh[Vh+2]}`);
+        const Bh = [],
           {
-            ghostCells: aZ
+            ghostCells: xh
           } = this;
-        for (let sZ = 0; sZ < aZ.length; sZ += 4) {
-          const ZZ = `${aZ[sZ]},${aZ[sZ+1]},${aZ[sZ+2]}`;
-          !fZ.has(ZZ) && this.open.delete(ZZ) && QZ.push(this.filledCell(sZ))
+        for (let Vh = 0; Vh < xh.length; Vh += 4) {
+          const hh = `${xh[Vh]},${xh[Vh+1]},${xh[Vh+2]}`;
+          !bh.has(hh) && this.open.delete(hh) && Bh.push(this.filledCell(Vh))
         }
-        this.burst(QZ)
+        this.burst(Bh)
       }
       refresh() {
         const {
-          ghostCells: ZZ,
-          palette: fZ,
-          occupiedCells: QZ
-        } = this, aZ = new TQ.k, sZ = new Set, GZ = [], pZ = [];
-        let yZ = 0;
-        for (let rZ = 0; rZ < ZZ.length; rZ += 4) {
-          const [QZ, NZ, gZ, IZ] = [ZZ[rZ], ZZ[rZ + 1], ZZ[rZ + 2], ZZ[rZ + 3]], CZ = this.api.getBlockId(QZ, NZ, gZ), KZ = `${QZ},${NZ},${gZ}`, vZ = UQ(this.blockIds[IZ], CZ);
-          !vZ && kQ(CZ) ? aZ.add(QZ, NZ, gZ, DQ(fZ[IZ]), TQ.j, (0, YQ.g)(fZ[IZ])) : vZ ? this.open.has(KZ) && GZ.push(this.filledCell(rZ)) : aZ.add(QZ, NZ, gZ, TQ.g, TQ.d), vZ || yZ++, !vZ && this.api.isBlockInLoadedChunk(QZ, NZ, gZ) && (sZ.add(KZ), pZ.push(QZ, NZ, gZ, kQ(CZ) ? 0 : 1))
+          ghostCells: hh,
+          palette: bh,
+          occupiedCells: Bh
+        } = this, xh = new eB.n, Vh = new Set, kh = [], Oh = [];
+        let vh = 0;
+        for (let Zh = 0; Zh < hh.length; Zh += 4) {
+          const [Bh, Rh, nh, oh] = [hh[Zh], hh[Zh + 1], hh[Zh + 2], hh[Zh + 3]], Wh = this.api.getBlockId(Bh, Rh, nh), Th = `${Bh},${Rh},${nh}`, Hh = FB(this.blockIds[oh], Wh);
+          !Hh && sB(Wh) ? xh.add(Bh, Rh, nh, zB(bh[oh]), eB.l, (0, cB.g)(bh[oh])) : Hh ? this.open.has(Th) && kh.push(this.filledCell(Zh)) : xh.add(Bh, Rh, nh, eB.h, eB.d), Hh || vh++, !Hh && this.api.isBlockInLoadedChunk(Bh, Rh, nh) && (Vh.add(Th), Oh.push(Bh, Rh, nh, sB(Wh) ? 0 : 1))
         }
-        this.open = sZ, this.nextCell.setCells(pZ), this.tracker.update(this.layerY, this.topLayerY, yZ);
-        for (let rZ = 0; rZ < QZ.length; rZ += 3) {
-          const [ZZ, fZ, sZ] = [QZ[rZ], QZ[rZ + 1], QZ[rZ + 2]];
-          kQ(this.api.getBlockId(ZZ, fZ, sZ)) || aZ.add(ZZ, fZ, sZ, TQ.g, TQ.d)
+        this.open = Vh, this.nextCell.setCells(Oh), this.tracker.update(this.layerY, this.topLayerY, vh);
+        for (let Zh = 0; Zh < Bh.length; Zh += 3) {
+          const [hh, bh, Vh] = [Bh[Zh], Bh[Zh + 1], Bh[Zh + 2]];
+          sB(this.api.getBlockId(hh, bh, Vh)) || xh.add(hh, bh, Vh, eB.h, eB.d)
         }
-        this.meshes.show(aZ.toArray()), this.burst(GZ), this.showNext(), this.turn.retry(performance.now())
+        this.meshes.show(xh.toArray()), this.burst(kh), this.showNext(), this.turn.retry(performance.now())
       }
-      burst(ZZ) {
-        const fZ = performance.now(),
-          QZ = [];
-        for (const [sZ, GZ, pZ] of ZZ) {
-          const ZZ = [sZ, GZ, pZ];
-          this.lastSeenFilled = ZZ, this.foreseen.delete(ZZ.join()) || QZ.push(ZZ)
+      burst(hh) {
+        const bh = performance.now(),
+          Bh = [];
+        for (const [Vh, kh, Oh] of hh) {
+          const hh = [Vh, kh, Oh];
+          this.lastSeenFilled = hh, this.foreseen.delete(hh.join()) || Bh.push(hh)
         }
-        const aZ = this.isHolding(fZ);
-        for (const sZ of QZ) {
-          if (this.lastFilled = sZ, aZ && this.pressFilled) {
-            this.turn.filled(sZ, fZ);
+        const xh = this.isHolding(bh);
+        for (const Vh of Bh) {
+          if (this.lastFilled = Vh, xh && this.pressFilled) {
+            this.turn.filled(Vh, bh);
             continue
           }
-          const ZZ = this.turn.arrived(sZ, fZ);
-          if (null !== ZZ) {
-            this.pressFilled = aZ;
-            for (const [fZ, QZ] of this.foreseen) QZ <= ZZ && this.foreseen.delete(fZ)
+          const hh = this.turn.arrived(Vh, bh);
+          if (null !== hh) {
+            this.pressFilled = xh;
+            for (const [bh, Bh] of this.foreseen) Bh <= hh && this.foreseen.delete(bh)
           }
         }
-        this.juice.filled(ZZ)
+        this.juice.filled(hh)
       }
       showNext() {
-        var ZZ;
-        this.outline.show(null !== (ZZ = this.aimed) && void 0 !== ZZ ? ZZ : this.nextCell.cv(this.lastFilled))
+        var hh;
+        this.outline.show(null !== (hh = this.aimed) && void 0 !== hh ? hh : this.nextCell.AH(this.lastFilled))
       }
-      afterRender(ZZ) {
-        var fZ;
-        this.turn.look(ZZ);
-        const QZ = this.api.getTargetedBlock();
-        this.aimed = this.pressFilled && this.isHolding(performance.now()) ? null : this.findAimed(null === QZ ? null : QZ.position), this.outline.show(null !== (fZ = this.aimed) && void 0 !== fZ ? fZ : this.nextCell.get())
+      afterRender(hh) {
+        var bh;
+        this.turn.look(hh);
+        const Bh = this.api.getTargetedBlock();
+        this.aimed = this.pressFilled && this.isHolding(performance.now()) ? null : this.findAimed(null === Bh ? null : Bh.position), this.outline.show(null !== (bh = this.aimed) && void 0 !== bh ? bh : this.nextCell.get())
       }
-      isHolding(ZZ) {
-        return null !== this.altMs && ZZ - this.altMs <= 500
+      isHolding(hh) {
+        return null !== this.altMs && hh - this.altMs <= 500
       }
-      attemptAltAction(ZZ) {
-        const fZ = performance.now();
-        if (this.isHolding(fZ) || (this.pressFilled = !1), this.altMs = fZ, this.pressFilled) return "preventPlacement";
-        const QZ = this.findAimed(ZZ);
-        if (null !== QZ) return this.foreseen.set(QZ.join(), fZ), this.lastFilled = QZ, this.aimed = null, this.showNext(), this.turn.filled(QZ, fZ), this.pressFilled = !0, "preventPlacement";
+      attemptAltAction(hh) {
+        const bh = performance.now();
+        if (this.isHolding(bh) || (this.pressFilled = !1), this.altMs = bh, this.pressFilled) return "preventPlacement";
+        const Bh = this.findAimed(hh);
+        if (null !== Bh) return this.foreseen.set(Bh.join(), bh), this.lastFilled = Bh, this.aimed = null, this.showNext(), this.turn.filled(Bh, bh), this.pressFilled = !0, "preventPlacement";
         {
-          const QZ = this.nextCell.get();
-          null !== QZ && this.turn.tapped(ZZ, QZ, fZ)
+          const Bh = this.nextCell.get();
+          null !== Bh && this.turn.tapped(hh, Bh, bh)
         }
       }
       holdPressOnEntity() {
-        const ZZ = performance.now();
-        this.pressFilled && this.isHolding(ZZ) && (this.altMs = ZZ)
+        const hh = performance.now();
+        this.pressFilled && this.isHolding(hh) && (this.altMs = hh)
       }
-      findAimed(ZZ) {
-        return function(ZZ, fZ, QZ, aZ, sZ, GZ, pZ) {
-          const yZ = ZZ.dD(fZ),
-            rZ = null === yZ || null === ZZ.blockNameToBlockId(yZ.name, !0) ? null : yZ.name,
-            NZ = ZZ.getPositionView(fZ),
+      findAimed(hh) {
+        return function(hh, bh, Bh, xh, Vh, kh, Oh) {
+          const vh = hh.eD(bh),
+            Zh = null === vh || null === hh.blockNameToBlockId(vh.name, !0) ? null : vh.name,
+            Rh = hh.getPositionView(bh),
             {
-              origin: gZ,
-              direction: IZ
-            } = ZZ.getActionRay(),
-            CZ = Ua(aZ, {
-              from: gZ,
-              dir: IZ,
-              reach: Ra(ZZ, fZ),
-              solid: QZ
-            }, (fZ => {
-              const QZ = [aZ[fZ], aZ[fZ + 1], aZ[fZ + 2]];
-              return !UQ(sZ[aZ[fZ + 3]], ZZ.getBlockId(...QZ)) && !pZ.has(QZ.join()) && ZZ.isBlockInLoadedChunk(...QZ) && !Ta(QZ, NZ)
-            }), (ZZ => null === rZ || rZ === VQ(sZ[aZ[ZZ + 3]])), (ZZ => null !== GZ && aZ[ZZ] === GZ[0] && aZ[ZZ + 1] === GZ[1] && aZ[ZZ + 2] === GZ[2]));
-          return -1 === CZ ? null : [aZ[CZ], aZ[CZ + 1], aZ[CZ + 2]]
-        }(this.api, this.localPlayerId, ZZ, this.ghostCells, this.blockIds, this.nextCell.get(), this.foreseen)
+              origin: nh,
+              direction: oh
+            } = hh.getActionRay(),
+            Wh = Fx(xh, {
+              from: nh,
+              dir: oh,
+              reach: Gx(hh, bh),
+              solid: Bh
+            }, (bh => {
+              const Bh = [xh[bh], xh[bh + 1], xh[bh + 2]];
+              return !FB(Vh[xh[bh + 3]], hh.getBlockId(...Bh)) && !Oh.has(Bh.join()) && hh.isBlockInLoadedChunk(...Bh) && !ex(Bh, Rh)
+            }), (hh => null === Zh || Zh === qB(Vh[xh[hh + 3]])), (hh => null !== kh && xh[hh] === kh[0] && xh[hh + 1] === kh[1] && xh[hh + 2] === kh[2]));
+          return -1 === Wh ? null : [xh[Wh], xh[Wh + 1], xh[Wh + 2]]
+        }(this.api, this.localPlayerId, hh, this.ghostCells, this.blockIds, this.nextCell.get(), this.foreseen)
       }
       endPress() {
         this.altMs = null, this.pressFilled = !1
       }
-      filledCell(ZZ) {
+      filledCell(hh) {
         const {
-          ghostCells: fZ
-        } = this, [QZ, aZ, sZ] = DQ(this.palette[fZ[ZZ + 3]]);
-        return [fZ[ZZ], fZ[ZZ + 1], fZ[ZZ + 2], QZ, aZ, sZ]
+          ghostCells: bh
+        } = this, [Bh, xh, Vh] = zB(this.palette[bh[hh + 3]]);
+        return [bh[hh], bh[hh + 1], bh[hh + 2], Bh, xh, Vh]
       }
     }
 
-    function ja(ZZ, fZ) {
-      return fZ % 4 !== 3
+    function Ax(hh, bh) {
+      return bh % 4 !== 3
     }
-    class Ba {
-      constructor(ZZ) {
-        this.api = ZZ, this.sent = !1
+    class Mx {
+      constructor(hh) {
+        this.api = hh, this.sent = !1
       }
-      oC() {
-        this.sent || yZ.e.get("loadingOverlayVisible") || (this.sent = !0, this.api.sendMessageToServer("plotsEntered", null))
+      pW() {
+        this.sent || vh.d.get("loadingOverlayVisible") || (this.sent = !0, this.api.sendMessageToServer("plotsEntered", null))
       }
     }
-    var Zs = QZ(3988),
-      fs = QZ(65973);
+    var Ex = Bh(4609),
+      ux = Bh(65985);
 
-    function Qs(ZZ, fZ, QZ) {
-      const aZ = [255 * ZZ, 255 * fZ, 255 * QZ],
-        [sZ, GZ, pZ] = aZ.map((ZZ => ZZ + .4 * (255 - ZZ)));
+    function hV(hh, bh, Bh) {
+      const xh = [255 * hh, 255 * bh, 255 * Bh],
+        [Vh, kh, Oh] = xh.map((hh => hh + .4 * (255 - hh)));
       return {
         texture: "square_particle",
         capacity: 48,
-        minLifeTime: .3 / fs.e,
-        maxLifeTime: .55 / fs.e,
+        minLifeTime: .3 / ux.e,
+        maxLifeTime: .55 / ux.e,
         minSize: .07,
         maxSize: .14,
         minEmitPower: 1,
         maxEmitPower: 1,
         emitRate: 0,
-        gravity: [0, -14 * fs.e * fs.e, 0],
+        gravity: [0, -14 * ux.e * ux.e, 0],
         colorGradients: [{
           timeFraction: 0,
-          minColor: [...aZ, 1],
-          maxColor: [sZ, GZ, pZ, 1]
+          minColor: [...xh, 1],
+          maxColor: [Vh, kh, Oh, 1]
         }, {
           timeFraction: 1,
-          minColor: [...aZ, 0],
-          maxColor: [sZ, GZ, pZ, 0]
+          minColor: [...xh, 0],
+          maxColor: [Vh, kh, Oh, 0]
         }],
-        blendMode: Zs.d.Standard
+        blendMode: Ex.b.Standard
       }
     }
-    const as = {
+    const bV = {
       texture: "glint",
       mipmaps: !1,
       capacity: 96,
-      minLifeTime: .5 / fs.e,
-      maxLifeTime: .9 / fs.e,
+      minLifeTime: .5 / ux.e,
+      maxLifeTime: .9 / ux.e,
       minSize: .15,
       maxSize: .3,
       minEmitPower: 1,
       maxEmitPower: 1,
       emitRate: 0,
-      gravity: [0, 2 * fs.e * fs.e, 0],
+      gravity: [0, 2 * ux.e * ux.e, 0],
       colorGradients: [{
         timeFraction: 0,
         minColor: [255, 224, 97, 1],
@@ -3258,112 +3258,112 @@ export const modules = {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }],
-      blendMode: Zs.d.OneOne
+      blendMode: Ex.b.OneOne
     };
-    class ss {
-      constructor(ZZ, fZ) {
-        this.api = ZZ, this.localPlayerId = fZ, this.chips = new Map, this.sparkles = null, this.points = new Float32Array(384)
+    class BV {
+      constructor(hh, bh) {
+        this.api = hh, this.localPlayerId = bh, this.chips = new Map, this.sparkles = null, this.points = new Float32Array(384)
       }
-      filled(ZZ) {
+      filled(hh) {
         if (this.api.particlesEnabled())
-          for (const [fZ, QZ, aZ, sZ, GZ, pZ] of ZZ.slice(0, 3)) {
-            const ZZ = `${sZ},${GZ},${pZ}`;
-            let yZ = this.chips.get(ZZ);
-            void 0 === yZ && (yZ = this.api.createParticles(Qs(sZ, GZ, pZ), {
-              pos: [fZ + .5, QZ + .5, aZ + .5]
-            }), this.chips.set(ZZ, yZ));
-            for (let fZ = 0; fZ < 8; fZ++) this.setPoint(fZ, .9 * (Math.random() - .5), .9 * (Math.random() - .5), .9 * (Math.random() - .5), 1.5 + 1.5 * Math.random());
-            yZ.emitPoints([fZ + .5, QZ + .5, aZ + .5], this.points, 8)
+          for (const [bh, Bh, xh, Vh, kh, Oh] of hh.slice(0, 3)) {
+            const hh = `${Vh},${kh},${Oh}`;
+            let vh = this.chips.get(hh);
+            void 0 === vh && (vh = this.api.createParticles(hV(Vh, kh, Oh), {
+              pos: [bh + .5, Bh + .5, xh + .5]
+            }), this.chips.set(hh, vh));
+            for (let bh = 0; bh < 8; bh++) this.setPoint(bh, .9 * (Math.random() - .5), .9 * (Math.random() - .5), .9 * (Math.random() - .5), 1.5 + 1.5 * Math.random());
+            vh.emitPoints([bh + .5, Bh + .5, xh + .5], this.points, 8)
           }
       }
-      layerDone(ZZ) {
+      layerDone(hh) {
         this.api.playSound(this.localPlayerId, "magicAccent2", .7, 1.1);
-        const fZ = ZZ.length / 3;
-        if (0 === fZ || !this.api.particlesEnabled()) return;
-        const QZ = Math.min(fZ, 48),
-          [aZ, sZ, GZ] = [ZZ[0] + .5, ZZ[1] + 1, ZZ[2] + .5];
-        let pZ = 0;
-        for (let yZ = 0; yZ < QZ; yZ++) {
-          const rZ = 3 * Math.floor(yZ * fZ / QZ);
-          for (let fZ = 0; fZ < 2; fZ++) this.setPoint(pZ++, ZZ[rZ] + Math.random() - aZ, ZZ[rZ + 1] + 1 - sZ, ZZ[rZ + 2] + Math.random() - GZ, .6 + .8 * Math.random())
+        const bh = hh.length / 3;
+        if (0 === bh || !this.api.particlesEnabled()) return;
+        const Bh = Math.min(bh, 48),
+          [xh, Vh, kh] = [hh[0] + .5, hh[1] + 1, hh[2] + .5];
+        let Oh = 0;
+        for (let vh = 0; vh < Bh; vh++) {
+          const Zh = 3 * Math.floor(vh * bh / Bh);
+          for (let bh = 0; bh < 2; bh++) this.setPoint(Oh++, hh[Zh] + Math.random() - xh, hh[Zh + 1] + 1 - Vh, hh[Zh + 2] + Math.random() - kh, .6 + .8 * Math.random())
         }
-        this.sparkles ??= this.api.createParticles(as, {
-          pos: [aZ, sZ, GZ]
-        }), this.sparkles.emitPoints([aZ, sZ, GZ], this.points, pZ)
+        this.sparkles ??= this.api.createParticles(bV, {
+          pos: [xh, Vh, kh]
+        }), this.sparkles.emitPoints([xh, Vh, kh], this.points, Oh)
       }
       dispose() {
-        var ZZ;
-        for (const fZ of this.chips.values()) fZ.stop();
-        this.chips.clear(), null === (ZZ = this.sparkles) || void 0 === ZZ || ZZ.stop(), this.sparkles = null
+        var hh;
+        for (const bh of this.chips.values()) bh.stop();
+        this.chips.clear(), null === (hh = this.sparkles) || void 0 === hh || hh.stop(), this.sparkles = null
       }
-      setPoint(ZZ, fZ, QZ, aZ, sZ) {
-        const GZ = 4 * ZZ;
-        this.points[GZ] = fZ, this.points[GZ + 1] = QZ, this.points[GZ + 2] = aZ, this.points[GZ + 3] = sZ
+      setPoint(hh, bh, Bh, xh, Vh) {
+        const kh = 4 * hh;
+        this.points[kh] = bh, this.points[kh + 1] = Bh, this.points[kh + 2] = xh, this.points[kh + 3] = Vh
       }
     }
-    const Gs = "SpecialAction1",
-      ps = "KeyY",
-      ys = "KeyX";
+    const xV = "SpecialAction1",
+      VV = "KeyY",
+      kV = "KeyX";
 
-    function rs(ZZ) {
+    function OV(hh) {
       let {
-        placement: fZ
-      } = ZZ;
-      const QZ = (0, rZ.k)(wQ, fZ.getView()),
+        placement: bh
+      } = hh;
+      const Bh = (0, Zh.i)(UB, bh.getView()),
         {
-          t: aZ
-        } = (0, gZ.J)(),
+          t: xh
+        } = (0, nh.D)(),
         {
-          isTouchScreen: sZ
-        } = (0, yZ.p)(["isTouchScreen"]),
-        pZ = (0, GZ.useContext)(cZ),
-        IZ = null !== QZ,
-        vZ = IZ && !QZ.blocked && !QZ.waiting;
-      if ((0, oZ.e)((ZZ => IZ && !ZZ.repeat && !(0, nZ.isTypingInInput)() && !(0, KZ.o)() && !sZ), (ZZ => {
-          const QZ = function(ZZ, fZ, QZ) {
-            if (ZZ === ys) return fZ.stop;
-            if (ZZ === ps) return QZ ? fZ.build : gs;
-            return NZ.s[Gs].includes(ZZ) ? fZ.rotate : null
-          }(ZZ.code, fZ, vZ);
-          null !== QZ && (ZZ.stopPropagation(), QZ())
-        })), !IZ) return null;
-      let qZ = sZ ? "plotsGame:placementHintTouch" : "plotsGame:placementHint";
-      return QZ.blocked ? qZ = "plotsGame:placementOffPlot" : QZ.toClear > 0 ? qZ = "plotsGame:placementClear" : "placeSpot" !== pZ.hint && "placeBuild" !== pZ.hint || (qZ = null), (0, iZ.jsx)(uZ.e, {
+          isTouchScreen: Vh
+        } = (0, vh.m)(["isTouchScreen"]),
+        Oh = (0, kh.useContext)(Ch),
+        oh = null !== Bh,
+        Hh = oh && !Bh.blocked && !Bh.waiting;
+      if ((0, mh.e)((hh => oh && !hh.repeat && !(0, wh.isTypingInInput)() && !(0, Th.t)() && !Vh), (hh => {
+          const Bh = function(hh, bh, Bh) {
+            if (hh === kV) return bh.stop;
+            if (hh === VV) return Bh ? bh.build : ZV;
+            return Rh.A[xV].includes(hh) ? bh.rotate : null
+          }(hh.code, bh, Hh);
+          null !== Bh && (hh.stopPropagation(), Bh())
+        })), !oh) return null;
+      let fh = Vh ? "plotsGame:placementHintTouch" : "plotsGame:placementHint";
+      return Bh.blocked ? fh = "plotsGame:placementOffPlot" : Bh.toClear > 0 ? fh = "plotsGame:placementClear" : "placeSpot" !== Oh.hint && "placeBuild" !== Oh.hint || (fh = null), (0, gh.jsx)(th.g, {
         placement: "bottom",
-        children: (0, iZ.jsxs)("div", {
-          ref: pZ.placementCardRef,
+        children: (0, gh.jsxs)("div", {
+          ref: Oh.placementCardRef,
           className: "PlotsPlacementCard",
-          children: [(0, iZ.jsx)("div", {
+          children: [(0, gh.jsx)("div", {
             className: "PlotsPlacementCardTitle SmallTextBold",
-            children: aZ(LZ(QZ.id).displayName.translationKey)
-          }), null !== qZ && (0, iZ.jsx)("div", {
-            className: CZ()("PlotsPlacementCardHint SmallTextLight", {
-              Nudge: QZ.refusals > 0
+            children: xh(ph(Bh.id).displayName.translationKey)
+          }), null !== fh && (0, gh.jsx)("div", {
+            className: Wh()("PlotsPlacementCardHint SmallTextLight", {
+              Nudge: Bh.refusals > 0
             }),
-            children: aZ(qZ)
-          }, QZ.refusals), (0, iZ.jsxs)("div", {
+            children: xh(fh)
+          }, Bh.refusals), (0, gh.jsxs)("div", {
             className: "PlotsPlacementCardButtons",
-            children: [(0, iZ.jsxs)(va.d, {
-              onClick: fZ.rotate,
-              children: [(0, iZ.jsx)(Ns, {
-                noaAction: Gs
-              }), aZ("plotsGame:placementRotate")]
-            }), (0, iZ.jsxs)(va.M, {
-              onClick: fZ.stop,
-              children: [(0, iZ.jsx)(Ns, {
-                keyCode: ys
-              }), aZ("general:cancel")]
-            }), (0, iZ.jsx)("span", {
-              ref: pZ.buildRef,
-              className: CZ()("PlotsPlacementBuild", {
-                Pulse: "placeBuild" === pZ.hint && vZ && sZ
+            children: [(0, gh.jsxs)(Wx.c, {
+              onClick: bh.rotate,
+              children: [(0, gh.jsx)(vV, {
+                noaAction: xV
+              }), xh("plotsGame:placementRotate")]
+            }), (0, gh.jsxs)(Wx.R, {
+              onClick: bh.stop,
+              children: [(0, gh.jsx)(vV, {
+                keyCode: kV
+              }), xh("general:cancel")]
+            }), (0, gh.jsx)("span", {
+              ref: Oh.buildRef,
+              className: Wh()("PlotsPlacementBuild", {
+                Pulse: "placeBuild" === Oh.hint && Hh && Vh
               }),
-              children: (0, iZ.jsxs)(va.k, {
-                disabled: !vZ,
-                onClick: fZ.build,
-                children: [(0, iZ.jsx)(Ns, {
-                  keyCode: ps
-                }), aZ("plotsGame:placementBuild")]
+              children: (0, gh.jsxs)(Wx.l, {
+                disabled: !Hh,
+                onClick: bh.build,
+                children: [(0, gh.jsx)(vV, {
+                  keyCode: VV
+                }), xh("plotsGame:placementBuild")]
               })
             })]
           })]
@@ -3371,772 +3371,772 @@ export const modules = {
       })
     }
 
-    function Ns(ZZ) {
-      return (0, iZ.jsx)(hZ.b, {
+    function vV(hh) {
+      return (0, gh.jsx)(Kh.e, {
         className: "PlotsPlacementKey",
-        ...ZZ
+        ...hh
       })
     }
 
-    function gs() {}
-    var Is = QZ(4500),
-      Cs = QZ(7076),
-      Ks = QZ(2696),
-      vs = QZ(1571);
-    const us = {
+    function ZV() {}
+    var RV = Bh(3636),
+      nV = Bh(7145),
+      oV = Bh(2706),
+      WV = Bh(1526);
+    const TV = {
       own: "crown",
       shared: "user-group",
       other: "house"
     };
 
-    function qs(ZZ) {
+    function HV(hh) {
       let {
-        hud: fZ
-      } = ZZ;
-      const QZ = (0, rZ.k)(Cf, fZ.getPlot()),
-        [aZ, sZ] = (0, GZ.useState)(null),
-        pZ = (0, Cs.Z)(aZ);
-      if ("none" === QZ[0]) return null;
-      const [, yZ, NZ, gZ, IZ, KZ] = QZ;
-      return (0, iZ.jsx)("div", {
-        className: CZ()("PlotsPlotBannerContainer", {
-          Below: pZ
+        hud: bh
+      } = hh;
+      const Bh = (0, Zh.i)(Wb, bh.getPlot()),
+        [xh, Vh] = (0, kh.useState)(null),
+        Oh = (0, nV.V)(xh);
+      if ("none" === Bh[0]) return null;
+      const [, vh, Rh, nh, oh, Th] = Bh;
+      return (0, gh.jsx)("div", {
+        className: Wh()("PlotsPlotBannerContainer", {
+          Below: Oh
         }),
-        children: (0, iZ.jsx)(zs, {
-          plotX: yZ,
-          plotZ: NZ,
-          ownerName: gZ,
-          ownerId: IZ,
-          relation: KZ,
-          plaqueRef: sZ
-        }, `${yZ},${NZ}`)
+        children: (0, gh.jsx)(tV, {
+          plotX: vh,
+          plotZ: Rh,
+          ownerName: nh,
+          ownerId: oh,
+          relation: Th,
+          plaqueRef: Vh
+        }, `${vh},${Rh}`)
       })
     }
 
-    function zs(ZZ) {
-      var fZ, QZ;
+    function tV(hh) {
+      var bh, Bh;
       let {
-        plotX: aZ,
-        plotZ: sZ,
-        ownerName: GZ,
-        ownerId: pZ,
-        relation: yZ,
-        plaqueRef: rZ
-      } = ZZ;
+        plotX: xh,
+        plotZ: Vh,
+        ownerName: kh,
+        ownerId: Oh,
+        relation: vh,
+        plaqueRef: Zh
+      } = hh;
       const {
-        t: NZ
-      } = (0, gZ.J)(), IZ = (0, Ks.i)("hiddenPlayerNames"), KZ = (0, Ks.i)("players"), vZ = null === pZ ? null : null !== (fZ = null === (QZ = KZ.byId[pZ]) || void 0 === QZ ? void 0 : QZ.cosmetics) && void 0 !== fZ ? fZ : null, uZ = NZ("plotsGame:plotBannerCoords", {
-        x: aZ,
-        z: sZ
-      }), zZ = "own" === yZ || null !== GZ;
-      return (0, iZ.jsxs)("div", {
-        ref: rZ,
-        className: CZ()("PlotsPlotBanner", {
-          Own: "own" === yZ,
-          Shared: "shared" === yZ
+        t: Rh
+      } = (0, nh.D)(), oh = (0, oV.m)("hiddenPlayerNames"), Th = (0, oV.m)("players"), Hh = null === Oh ? null : null !== (bh = null === (Bh = Th.byId[Oh]) || void 0 === Bh ? void 0 : Bh.cosmetics) && void 0 !== bh ? bh : null, th = Rh("plotsGame:plotBannerCoords", {
+        x: xh,
+        z: Vh
+      }), Xh = "own" === vh || null !== kh;
+      return (0, gh.jsxs)("div", {
+        ref: Zh,
+        className: Wh()("PlotsPlotBanner", {
+          Own: "own" === vh,
+          Shared: "shared" === vh
         }),
         role: "status",
-        children: [(0, iZ.jsxs)("span", {
-          className: CZ()("PlotsPlotBannerSeal", {
-            Face: null !== vZ
+        children: [(0, gh.jsxs)("span", {
+          className: Wh()("PlotsPlotBannerSeal", {
+            Face: null !== Hh
           }),
-          children: [null !== vZ && (0, iZ.jsx)(Is.d, {
-            cosmetics: vZ
-          }), null === vZ && (0, iZ.jsx)(qZ.d, {
-            name: us[yZ]
+          children: [null !== Hh && (0, gh.jsx)(RV.e, {
+            cosmetics: Hh
+          }), null === Hh && (0, gh.jsx)(fh.b, {
+            name: TV[vh]
           })]
-        }), (0, iZ.jsxs)("div", {
+        }), (0, gh.jsxs)("div", {
           className: "PlotsPlotBannerText",
-          children: [(0, iZ.jsxs)("div", {
+          children: [(0, gh.jsxs)("div", {
             className: "PlotsPlotBannerTitle SmallTextBold",
-            children: ["own" === yZ && NZ("plotsGame:plotBannerYours"), "own" !== yZ && null !== GZ && NZ("plotsGame:plotBannerOwner", {
-              name: (0, vs.h)(GZ, IZ)
-            }), !zZ && uZ]
-          }), zZ && (0, iZ.jsxs)("div", {
+            children: ["own" === vh && Rh("plotsGame:plotBannerYours"), "own" !== vh && null !== kh && Rh("plotsGame:plotBannerOwner", {
+              name: (0, WV.f)(kh, oh)
+            }), !Xh && th]
+          }), Xh && (0, gh.jsxs)("div", {
             className: "PlotsPlotBannerCoords SmallTextLight",
-            children: [uZ, "shared" === yZ && (0, iZ.jsx)("span", {
+            children: [th, "shared" === vh && (0, gh.jsx)("span", {
               className: "PlotsPlotBannerBadge",
-              children: NZ("plotsGame:plotBannerShared")
+              children: Rh("plotsGame:plotBannerShared")
             })]
           })]
         })]
       })
     }
-    const hs = function(ZZ, fZ, QZ, aZ) {
+    const fV = function(hh, bh, Bh, xh) {
       let {
-        localPlayerId: sZ
-      } = aZ;
-      const yZ = new uf;
-      let rZ = null,
-        NZ = null,
-        gZ = null,
-        IZ = null,
-        CZ = null,
-        KZ = null;
-      const vZ = [];
+        localPlayerId: Vh
+      } = xh;
+      const vh = new tb;
+      let Zh = null,
+        Rh = null,
+        nh = null,
+        oh = null,
+        Wh = null,
+        Th = null;
+      const Hh = [];
       return {
-        onCreate: ZZ => {
-          rZ = new ss(ZZ, sZ);
-          const fZ = new If;
-          NZ = new wa(ZZ, sZ, rZ, fZ), gZ = new BQ(ZZ, sZ), IZ = new tZ(ZZ, gZ), CZ = new Ka(ZZ, sZ, NZ.nextCell), KZ = new Ba(ZZ), vZ.push((0, pZ.J)((0, GZ.createElement)(ga, {
-            hud: yZ,
-            guide: CZ,
-            tracker: fZ,
-            placement: gZ
-          }, (0, GZ.createElement)(qs, {
-            hud: yZ
-          }), (0, GZ.createElement)(PZ, {
-            journal: IZ
-          }), (0, GZ.createElement)(Ga, {
-            placement: gZ
-          }), (0, GZ.createElement)(rs, {
-            placement: gZ
+        onCreate: hh => {
+          Zh = new BV(hh, Vh);
+          const bh = new ob;
+          Rh = new Ux(hh, Vh, Zh, bh), nh = new MB(hh, Vh), oh = new Nh(hh, nh), Wh = new ox(hh, Vh, Rh.nextCell), Th = new Mx(hh), Hh.push((0, Oh.U)((0, kh.createElement)(Zx, {
+            hud: vh,
+            guide: Wh,
+            tracker: bh,
+            placement: nh
+          }, (0, kh.createElement)(HV, {
+            hud: vh
+          }), (0, kh.createElement)(sh, {
+            journal: oh
+          }), (0, kh.createElement)(xx, {
+            placement: nh
+          }), (0, kh.createElement)(OV, {
+            placement: nh
           })), {
-            content: (0, GZ.createElement)(Pa, {
-              journal: IZ,
-              hud: yZ,
-              guide: CZ
+            content: (0, kh.createElement)(gx, {
+              journal: oh,
+              hud: vh,
+              guide: Wh
             })
           }))
         },
-        oC: () => {
-          KZ.oC(), NZ.oC(), gZ.oC(), IZ.oC()
+        pW: () => {
+          Th.pW(), Rh.pW(), nh.pW(), oh.pW()
         },
-        onPlayerAttemptAltAction: (ZZ, fZ, QZ, aZ, sZ, GZ) => {
-          if (null !== GZ) return void NZ.holdPressOnEntity();
-          const pZ = void 0 === fZ ? null : [fZ, QZ, aZ];
-          return NZ.attemptAltAction(pZ)
+        onPlayerAttemptAltAction: (hh, bh, Bh, xh, Vh, kh) => {
+          if (null !== kh) return void Rh.holdPressOnEntity();
+          const Oh = void 0 === bh ? null : [bh, Bh, xh];
+          return Rh.attemptAltAction(Oh)
         },
         onPlayerClickUp: () => {
-          NZ.endPress()
+          Rh.endPress()
         },
-        onAfterRender: (ZZ, fZ) => {
-          gZ.afterRender(fZ), NZ.afterRender(fZ), CZ.afterRender(fZ)
+        onAfterRender: (hh, bh) => {
+          nh.afterRender(bh), Rh.afterRender(bh), Wh.afterRender(bh)
         },
         onClose: () => {
-          for (const ZZ of vZ) ZZ();
-          rZ.dispose(), NZ.dispose(), gZ.dispose(), rZ = null, NZ = null, gZ = null, IZ = null, CZ = null, KZ = null
+          for (const hh of Hh) hh();
+          Zh.dispose(), Rh.dispose(), nh.dispose(), Zh = null, Rh = null, nh = null, oh = null, Wh = null, Th = null
         },
-        onReceivedMessageFromServer: (ZZ, fZ) => {
-          if ("plotsPlot" === ZZ) yZ.receivePlot(fZ);
-          else if ("plotsBlueprint" === ZZ) {
-            const ZZ = fZ;
-            NZ.zC(ZZ), gZ.zC(ZZ)
-          } else "plotsJournal" === ZZ ? IZ.zC(fZ) : "plotsJournalOpen" === ZZ ? IZ.openFromServer(fZ) : "plotsPreviewEnd" === ZZ ? gZ.endFromServer() : "plotsGuide" === ZZ ? yZ.receiveGuide(fZ) : "plotsGuideDone" === ZZ && yZ.receiveGuideDone()
+        onReceivedMessageFromServer: (hh, bh) => {
+          if ("plotsPlot" === hh) vh.receivePlot(bh);
+          else if ("plotsBlueprint" === hh) {
+            const hh = bh;
+            Rh.QW(hh), nh.QW(hh)
+          } else "plotsJournal" === hh ? oh.QW(bh) : "plotsJournalOpen" === hh ? oh.openFromServer(bh) : "plotsPreviewEnd" === hh ? nh.endFromServer() : "plotsGuide" === hh ? vh.receiveGuide(bh) : "plotsGuideDone" === hh && vh.receiveGuideDone()
         }
       }
     }
   },
-  65973: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => aZ,
-      i: () => yZ,
-      k: () => sZ
+  65985: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => xh,
+      i: () => vh,
+      k: () => Vh
     });
-    const aZ = 1 / .6;
+    const xh = 1 / .6;
 
-    function sZ(ZZ, fZ, QZ) {
+    function Vh(hh, bh, Bh) {
       return {
-        at: ZZ,
-        colours: [fZ, QZ],
+        at: hh,
+        colours: [bh, Bh],
         alpha: arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1
       }
     }
-    const GZ = {
+    const kh = {
       kind: "smokePuff"
     };
 
-    function pZ(ZZ) {
+    function Oh(hh) {
       const [
-        [fZ, QZ, aZ],
-        [sZ, GZ, pZ]
-      ] = ZZ.colours, [yZ, rZ] = "number" === typeof ZZ.alpha ? [ZZ.alpha, ZZ.alpha] : ZZ.alpha, NZ = {
-        minColor: [fZ, QZ, aZ, yZ],
-        maxColor: [sZ, GZ, pZ, rZ]
-      }, gZ = [{
+        [bh, Bh, xh],
+        [Vh, kh, Oh]
+      ] = hh.colours, [vh, Zh] = "number" === typeof hh.alpha ? [hh.alpha, hh.alpha] : hh.alpha, Rh = {
+        minColor: [bh, Bh, xh, vh],
+        maxColor: [Vh, kh, Oh, Zh]
+      }, nh = [{
         timeFraction: 0,
-        ...NZ
+        ...Rh
       }];
-      return ZZ.hold && gZ.push({
-        timeFraction: ZZ.hold,
-        ...NZ
-      }), gZ.push({
+      return hh.hold && nh.push({
+        timeFraction: hh.hold,
+        ...Rh
+      }), nh.push({
         timeFraction: 1,
-        minColor: [fZ, QZ, aZ, 0],
-        maxColor: [sZ, GZ, pZ, 0]
-      }), gZ
+        minColor: [bh, Bh, xh, 0],
+        maxColor: [Vh, kh, Oh, 0]
+      }), nh
     }
-    class yZ {
-      constructor(ZZ, fZ, QZ) {
-        this.style = ZZ, this.capacity = fZ, this.half = QZ, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class vh {
+      constructor(hh, bh, Bh) {
+        this.style = hh, this.capacity = bh, this.half = Bh, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(ZZ, fZ, QZ) {
-        var aZ;
-        let sZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (QZ === this.lastFrame) return !1;
-        if (this.lastFrame = QZ, this.hidden) return !0;
+      emit(hh, bh, Bh) {
+        var xh;
+        let Vh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (Bh === this.lastFrame) return !1;
+        if (this.lastFrame = Bh, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const GZ = null !== (aZ = this.particles) && void 0 !== aZ ? aZ : this.make(ZZ, fZ, QZ);
-        return GZ && (GZ.moveTo(fZ, this.half), GZ.emit(sZ)), !0
+        const kh = null !== (xh = this.particles) && void 0 !== xh ? xh : this.make(hh, bh, Bh);
+        return kh && (kh.moveTo(bh, this.half), kh.emit(Vh)), !0
       }
-      make(ZZ, fZ, QZ) {
-        if (QZ - this.failedFrame < this.retryFrames && QZ >= this.failedFrame) return null;
-        const sZ = ZZ.createParticles(function(ZZ, fZ) {
-          var QZ, sZ;
+      make(hh, bh, Bh) {
+        if (Bh - this.failedFrame < this.retryFrames && Bh >= this.failedFrame) return null;
+        const Vh = hh.createParticles(function(hh, bh) {
+          var Bh, Vh;
           return {
-            texture: null !== (QZ = ZZ.texture) && void 0 !== QZ ? QZ : ZZ.soft ? GZ : "square_particle",
-            capacity: fZ,
-            minLifeTime: ZZ.life[0] / aZ,
-            maxLifeTime: ZZ.life[1] / aZ,
-            minEmitPower: ZZ.power[0] * aZ,
-            maxEmitPower: ZZ.power[1] * aZ,
-            minSize: ZZ.size[0],
-            maxSize: ZZ.size[1],
+            texture: null !== (Bh = hh.texture) && void 0 !== Bh ? Bh : hh.soft ? kh : "square_particle",
+            capacity: bh,
+            minLifeTime: hh.life[0] / xh,
+            maxLifeTime: hh.life[1] / xh,
+            minEmitPower: hh.power[0] * xh,
+            maxEmitPower: hh.power[1] * xh,
+            minSize: hh.size[0],
+            maxSize: hh.size[1],
             emitRate: 0,
-            gravity: [0, ZZ.lift * aZ * aZ, 0],
-            dir1: [-ZZ.spread, 1, -ZZ.spread],
-            dir2: [ZZ.spread, 1, ZZ.spread],
-            colorGradients: ZZ.ramp ? (sZ = ZZ.ramp, sZ.map((ZZ => {
+            gravity: [0, hh.lift * xh * xh, 0],
+            dir1: [-hh.spread, 1, -hh.spread],
+            dir2: [hh.spread, 1, hh.spread],
+            colorGradients: hh.ramp ? (Vh = hh.ramp, Vh.map((hh => {
               let {
-                at: fZ,
+                at: bh,
                 colours: [
-                  [QZ, aZ, sZ],
-                  [GZ, pZ, yZ]
+                  [Bh, xh, Vh],
+                  [kh, Oh, vh]
                 ],
-                alpha: rZ
-              } = ZZ;
+                alpha: Zh
+              } = hh;
               return {
-                timeFraction: fZ,
-                minColor: [QZ, aZ, sZ, rZ],
-                maxColor: [GZ, pZ, yZ, rZ]
+                timeFraction: bh,
+                minColor: [Bh, xh, Vh, Zh],
+                maxColor: [kh, Oh, vh, Zh]
               }
-            }))) : pZ(ZZ),
-            blendMode: ZZ.blendMode,
-            shrinkFrom: ZZ.shrinkFrom
+            }))) : Oh(hh),
+            blendMode: hh.blendMode,
+            shrinkFrom: hh.shrinkFrom
           }
         }(this.style, this.capacity), {
-          pos: fZ,
+          pos: bh,
           half: this.half
         });
-        return sZ.isLive() ? (this.retryFrames = 0, this.particles = sZ, sZ) : (sZ.dispose(), this.failedFrame = QZ, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return Vh.isLive() ? (this.retryFrames = 0, this.particles = Vh, Vh) : (Vh.dispose(), this.failedFrame = Bh, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var ZZ;
-        null === (ZZ = this.particles) || void 0 === ZZ || ZZ.stop(), this.particles = null, this.retryFrames = 0
+        var hh;
+        null === (hh = this.particles) || void 0 === hh || hh.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  43380: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => pZ,
-      f: () => yZ,
-      h: () => rZ
+  43268: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Oh,
+      h: () => vh,
+      k: () => Zh
     });
-    const aZ = new Map,
-      sZ = [];
+    const xh = new Map,
+      Vh = [];
 
-    function GZ() {
-      for (const ZZ of sZ) ZZ()
+    function kh() {
+      for (const hh of Vh) hh()
     }
 
-    function pZ(ZZ) {
-      var fZ;
-      return aZ.set(ZZ, (null !== (fZ = aZ.get(ZZ)) && void 0 !== fZ ? fZ : 0) + 1), GZ(), () => {
-        const fZ = aZ.get(ZZ) - 1;
-        0 === fZ ? aZ.delete(ZZ) : aZ.set(ZZ, fZ), GZ()
+    function Oh(hh) {
+      var bh;
+      return xh.set(hh, (null !== (bh = xh.get(hh)) && void 0 !== bh ? bh : 0) + 1), kh(), () => {
+        const bh = xh.get(hh) - 1;
+        0 === bh ? xh.delete(hh) : xh.set(hh, bh), kh()
       }
     }
 
-    function yZ() {
-      return [...aZ.keys()]
+    function vh() {
+      return [...xh.keys()]
     }
 
-    function rZ(ZZ) {
-      sZ.push(ZZ)
+    function Zh(hh) {
+      Vh.push(hh)
     }
   },
-  39598: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      C: () => WZ,
-      D: () => iZ,
-      G: () => HZ,
-      J: () => PZ,
-      L: () => tZ,
-      O: () => UZ,
-      c: () => rZ,
-      g: () => eZ,
-      k: () => yZ,
-      o: () => EZ,
-      p: () => SZ,
-      s: () => cZ,
-      v: () => dZ,
-      z: () => XZ
+  39541: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      A: () => Qh,
+      D: () => gh,
+      H: () => Fh,
+      L: () => sh,
+      N: () => Nh,
+      R: () => qh,
+      e: () => Zh,
+      h: () => dh,
+      l: () => vh,
+      m: () => ah,
+      p: () => Lh,
+      r: () => Ch,
+      v: () => Sh,
+      y: () => Jh
     });
-    var aZ = QZ(34);
-    const sZ = {
+    var xh = Bh(34);
+    const Vh = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      GZ = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      pZ = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      yZ = GZ.filter((ZZ => "docsButton" !== ZZ)),
-      rZ = pZ.filter((ZZ => "aiHelperButton" !== ZZ)),
-      NZ = "codeEditorTutorials",
-      gZ = {
+      kh = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      Oh = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      vh = kh.filter((hh => "docsButton" !== hh)),
+      Zh = Oh.filter((hh => "aiHelperButton" !== hh)),
+      Rh = "codeEditorTutorials",
+      nh = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      IZ = {
+      oh = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let CZ = null,
-      KZ = null;
-    const vZ = new Set,
-      uZ = new Set;
-    let qZ = null;
-    const zZ = new Set,
-      hZ = new Set;
+    let Wh = null,
+      Th = null;
+    const Hh = new Set,
+      th = new Set;
+    let fh = null;
+    const Xh = new Set,
+      Kh = new Set;
 
-    function oZ() {
-      hZ.forEach((ZZ => {
-        ZZ()
+    function mh() {
+      Kh.forEach((hh => {
+        hh()
       }))
     }
 
-    function nZ() {
-      if (!CZ) {
-        const ZZ = aZ.j.getItem(NZ);
-        CZ = {
+    function wh() {
+      if (!Wh) {
+        const hh = xh.e.getItem(Rh);
+        Wh = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof ZZ && null !== ZZ ? ZZ : {}
+          ..."object" === typeof hh && null !== hh ? hh : {}
         }
       }
-      return CZ
+      return Wh
     }
 
-    function JZ(ZZ) {
-      const fZ = nZ();
-      fZ[ZZ] || (CZ = {
-        ...fZ,
-        [ZZ]: !0
-      }, aZ.j.setItem(NZ, CZ))
+    function lh(hh) {
+      const bh = wh();
+      bh[hh] || (Wh = {
+        ...bh,
+        [hh]: !0
+      }, xh.e.setItem(Rh, Wh))
     }
 
-    function cZ(ZZ) {
-      return "docsOverview" === ZZ ? GZ : "aiHelperOverview" === ZZ ? pZ : KZ ? sZ[KZ] : []
+    function Ch(hh) {
+      return "docsOverview" === hh ? kh : "aiHelperOverview" === hh ? Oh : Th ? Vh[Th] : []
     }
 
-    function bZ(ZZ) {
-      return ("worldCodeButton" !== ZZ || !nZ().worldCodeIntroShown) && !zZ.has(ZZ)
+    function ih(hh) {
+      return ("worldCodeButton" !== hh || !wh().worldCodeIntroShown) && !Xh.has(hh)
     }
 
-    function AZ(ZZ) {
-      var fZ;
-      return (null === (fZ = qZ) || void 0 === fZ ? void 0 : fZ.name) === ZZ ? qZ.stepsDone : vZ
+    function Yh(hh) {
+      var bh;
+      return (null === (bh = fh) || void 0 === bh ? void 0 : bh.name) === hh ? fh.stepsDone : Hh
     }
 
-    function WZ(ZZ, fZ) {
-      if (! function(ZZ) {
-          return qZ ? qZ.name === ZZ : "welcome" === ZZ
-        }(ZZ) || !bZ(fZ) || AZ(ZZ).has(fZ)) return !1;
-      if (qZ) return !0;
-      const QZ = gZ[fZ];
-      return QZ ? !nZ()[QZ] || uZ.has(fZ) : !nZ()[IZ[ZZ]]
+    function Qh(hh, bh) {
+      if (! function(hh) {
+          return fh ? fh.name === hh : "welcome" === hh
+        }(hh) || !ih(bh) || Yh(hh).has(bh)) return !1;
+      if (fh) return !0;
+      const Bh = nh[bh];
+      return Bh ? !wh()[Bh] || th.has(bh) : !wh()[oh[hh]]
     }
 
-    function SZ(ZZ) {
-      var fZ;
-      return null !== (fZ = cZ(ZZ).find((fZ => WZ(ZZ, fZ)))) && void 0 !== fZ ? fZ : null
+    function Lh(hh) {
+      var bh;
+      return null !== (bh = Ch(hh).find((bh => Qh(hh, bh)))) && void 0 !== bh ? bh : null
     }
 
-    function LZ(ZZ) {
-      var fZ;
-      JZ(IZ[ZZ]), (null === (fZ = qZ) || void 0 === fZ ? void 0 : fZ.name) === ZZ && (qZ = null)
+    function ph(hh) {
+      var bh;
+      lh(oh[hh]), (null === (bh = fh) || void 0 === bh ? void 0 : bh.name) === hh && (fh = null)
     }
 
-    function eZ(ZZ) {
-      const fZ = (qZ ? [qZ.name] : ["welcome", "docsOverview"]).find((fZ => SZ(fZ) === ZZ));
-      if (!fZ) return;
-      AZ(fZ).add(ZZ);
-      const QZ = gZ[ZZ];
-      QZ && (JZ(QZ), qZ || uZ.add(ZZ)), null === SZ(fZ) && LZ(fZ), oZ()
+    function dh(hh) {
+      const bh = (fh ? [fh.name] : ["welcome", "docsOverview"]).find((bh => Lh(bh) === hh));
+      if (!bh) return;
+      Yh(bh).add(hh);
+      const Bh = nh[hh];
+      Bh && (lh(Bh), fh || th.add(hh)), null === Lh(bh) && ph(bh), mh()
     }
 
-    function MZ(ZZ, fZ) {
-      const QZ = cZ(ZZ),
-        aZ = AZ(ZZ);
-      for (let sZ = QZ.indexOf(fZ) - 1; sZ >= 0; sZ--)
-        if (aZ.has(QZ[sZ]) && bZ(QZ[sZ])) return QZ[sZ];
+    function Ih(hh, bh) {
+      const Bh = Ch(hh),
+        xh = Yh(hh);
+      for (let Vh = Bh.indexOf(bh) - 1; Vh >= 0; Vh--)
+        if (xh.has(Bh[Vh]) && ih(Bh[Vh])) return Bh[Vh];
       return null
     }
 
-    function XZ(ZZ, fZ) {
-      return null !== MZ(ZZ, fZ)
+    function Jh(hh, bh) {
+      return null !== Ih(hh, bh)
     }
 
-    function dZ(ZZ, fZ) {
-      const QZ = MZ(ZZ, fZ);
-      QZ && (AZ(ZZ).delete(QZ), oZ())
+    function Sh(hh, bh) {
+      const Bh = Ih(hh, bh);
+      Bh && (Yh(hh).delete(Bh), mh())
     }
 
-    function EZ(ZZ) {
-      LZ(ZZ), "welcome" === ZZ && cZ("welcome").forEach((ZZ => {
-        const fZ = gZ[ZZ];
-        fZ && JZ(fZ)
-      })), oZ()
+    function ah(hh) {
+      ph(hh), "welcome" === hh && Ch("welcome").forEach((hh => {
+        const bh = nh[hh];
+        bh && lh(bh)
+      })), mh()
     }
 
-    function tZ(ZZ) {
-      qZ = {
-        name: ZZ,
+    function Nh(hh) {
+      fh = {
+        name: hh,
         stepsDone: new Set
-      }, oZ()
+      }, mh()
     }
 
-    function iZ() {
-      (qZ || 0 !== vZ.size || 0 !== uZ.size) && (qZ = null, vZ.clear(), uZ.clear(), oZ())
+    function gh() {
+      (fh || 0 !== Hh.size || 0 !== th.size) && (fh = null, Hh.clear(), th.clear(), mh())
     }
 
-    function HZ(ZZ, fZ) {
-      const QZ = fZ ? ZZ : KZ === ZZ ? null : KZ;
-      QZ !== KZ && (KZ = QZ, oZ())
+    function Fh(hh, bh) {
+      const Bh = bh ? hh : Th === hh ? null : Th;
+      Bh !== Th && (Th = Bh, mh())
     }
 
-    function PZ(ZZ, fZ) {
-      zZ.has(ZZ) === fZ && (fZ ? zZ.delete(ZZ) : zZ.add(ZZ), oZ())
+    function sh(hh, bh) {
+      Xh.has(hh) === bh && (bh ? Xh.delete(hh) : Xh.add(hh), mh())
     }
 
-    function UZ(ZZ) {
-      return hZ.add(ZZ), () => {
-        hZ.delete(ZZ)
+    function qh(hh) {
+      return Kh.add(hh), () => {
+        Kh.delete(hh)
       }
     }
   },
-  66593: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => pZ,
-      g: () => IZ
+  66557: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Oh,
+      g: () => oh
     });
-    var aZ = QZ(10264),
-      sZ = QZ(10290),
-      GZ = QZ(10310);
-    const pZ = [0, 0, 0, 1, 1, 1],
-      yZ = (0, sZ.e)([
+    var xh = Bh(10287),
+      Vh = Bh(10310),
+      kh = Bh(10324);
+    const Oh = [0, 0, 0, 1, 1, 1],
+      vh = (0, Vh.b)([
         [2, 0, 2, 6, 6, 6]
       ]),
-      rZ = (0, sZ.e)([
+      Zh = (0, Vh.b)([
         [3, 0, 3, 5, 5, 5]
       ]),
-      NZ = (0, sZ.e)([
+      Rh = (0, Vh.b)([
         [3, 3, 3, 5, 8, 5]
       ]),
-      gZ = [0, 1, 2, 3].map((ZZ => (0, sZ.e)((0, sZ.r)([
+      nh = [0, 1, 2, 3].map((hh => (0, Vh.b)((0, Vh.n)([
         [3, 2, 0, 5, 7, 3]
-      ], ZZ))));
+      ], hh))));
 
-    function IZ(ZZ) {
+    function oh(hh) {
       const {
-        pY: fZ,
-        model: QZ,
-        blockModel: sZ,
-        meta: IZ
-      } = aZ.j[ZZ];
-      return void 0 !== fZ ? fZ : "CentreCross" === QZ ? yZ : null !== sZ && void 0 !== sZ && sZ.startsWith("torch") ? IZ.halfblockPlacement === GZ.c.side ? gZ[IZ.rot - 1] : IZ.halfblockPlacement === GZ.c.top ? NZ : rZ : pZ
+        QG: bh,
+        model: Bh,
+        blockModel: Vh,
+        meta: oh
+      } = xh.l[hh];
+      return void 0 !== bh ? bh : "CentreCross" === Bh ? vh : null !== Vh && void 0 !== Vh && Vh.startsWith("torch") ? oh.halfblockPlacement === kh.b.side ? nh[oh.rot - 1] : oh.halfblockPlacement === kh.b.top ? Rh : Zh : Oh
     }
   },
-  65990: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => rZ,
-      h: () => yZ
+  65994: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Zh,
+      h: () => vh
     });
-    var aZ = QZ(10264),
-      sZ = QZ(10316),
-      GZ = QZ(10320);
-    const pZ = sZ.i.map((ZZ => {
+    var xh = Bh(10287),
+      Vh = Bh(10330),
+      kh = Bh(10336);
+    const Oh = Vh.k.map((hh => {
       let {
-        dx: fZ,
-        dz: QZ
-      } = ZZ;
-      return [fZ, 0, QZ]
+        dx: bh,
+        dz: Bh
+      } = hh;
+      return [bh, 0, Bh]
     }));
 
-    function yZ(ZZ) {
-      const fZ = aZ.j[ZZ];
-      return !!fZ && ZZ !== aZ.b && !fZ.model && !fZ.iC && !1 !== fZ.solid && !fZ.pY
+    function vh(hh) {
+      const bh = xh.l[hh];
+      return !!bh && hh !== xh.d && !bh.model && !bh.DW && !1 !== bh.solid && !bh.QG
     }
-    class rZ {
-      constructor(ZZ) {
-        this.model = ZZ, this.reshapeOffsets = [...pZ, [0, -1, 0]]
+    class Zh {
+      constructor(hh) {
+        this.model = hh, this.reshapeOffsets = [...Oh, [0, -1, 0]]
       }
-      handles(ZZ) {
-        const fZ = aZ.j[ZZ];
-        return (null === fZ || void 0 === fZ ? void 0 : fZ.model) === this.model && void 0 !== fZ.attachedTop
+      handles(hh) {
+        const bh = xh.l[hh];
+        return (null === bh || void 0 === bh ? void 0 : bh.model) === this.model && void 0 !== bh.attachedTop
       }
-      affects(ZZ) {
-        return this.handles(ZZ) || yZ(ZZ) || (0, GZ.p)(aZ.j[ZZ])
+      affects(hh) {
+        return this.handles(hh) || vh(hh) || (0, kh.s)(xh.l[hh])
       }
-      shape(ZZ, fZ, QZ, pZ, rZ) {
-        let NZ = this.handles(ZZ(fZ, QZ + 1, pZ)) ? sZ.f : 0;
-        return sZ.i.forEach(((rZ, gZ) => {
+      shape(hh, bh, Bh, Oh, Zh) {
+        let Rh = this.handles(hh(bh, Bh + 1, Oh)) ? Vh.h : 0;
+        return Vh.k.forEach(((Zh, nh) => {
           let {
-            dx: IZ,
-            dz: CZ
-          } = rZ;
-          const KZ = ZZ(fZ + IZ, QZ, pZ + CZ);
-          (this.handles(KZ) || yZ(KZ) || function(ZZ, fZ) {
-            const QZ = aZ.j[ZZ];
-            return (0, GZ.p)(QZ) && (0, GZ.l)(QZ.meta.rot) === (0 !== sZ.i[fZ].dx)
-          }(KZ, gZ)) && (NZ |= 1 << gZ)
-        })), (0, aZ.k)((0, sZ.h)(aZ.j[rZ].meta.rootName, NZ))
+            dx: oh,
+            dz: Wh
+          } = Zh;
+          const Th = hh(bh + oh, Bh, Oh + Wh);
+          (this.handles(Th) || vh(Th) || function(hh, bh) {
+            const Bh = xh.l[hh];
+            return (0, kh.s)(Bh) && (0, kh.l)(Bh.meta.rot) === (0 !== Vh.k[bh].dx)
+          }(Th, nh)) && (Rh |= 1 << nh)
+        })), (0, xh.o)((0, Vh.i)(xh.l[Zh].meta.rootName, Rh))
       }
     }
   },
-  43118: (ZZ, fZ, QZ) => {
-    function aZ(ZZ, fZ) {
-      return null === ZZ || null === fZ ? ZZ === fZ : ZZ[0] === fZ[0] && ZZ[1] === fZ[1] && ZZ[2] === fZ[2]
+  43039: (hh, bh, Bh) => {
+    function xh(hh, bh) {
+      return null === hh || null === bh ? hh === bh : hh[0] === bh[0] && hh[1] === bh[1] && hh[2] === bh[2]
     }
 
-    function sZ(ZZ) {
-      return [ZZ[0] + .5, ZZ[1] + .5, ZZ[2] + .5]
+    function Vh(hh) {
+      return [hh[0] + .5, hh[1] + .5, hh[2] + .5]
     }
-    QZ.d(fZ, {
-      c: () => sZ,
-      g: () => aZ
+    Bh.d(bh, {
+      e: () => Vh,
+      i: () => xh
     })
   },
-  43187: (ZZ, fZ, QZ) => {
-    function aZ(ZZ) {
-      return ZZ.includes("Leaf Bed")
+  43093: (hh, bh, Bh) => {
+    function xh(hh) {
+      return hh.includes("Leaf Bed")
     }
 
-    function sZ(ZZ) {
-      return / Bed(?: Head)?(?:\||$)/.test(ZZ) && !aZ(ZZ)
+    function Vh(hh) {
+      return / Bed(?: Head)?(?:\||$)/.test(hh) && !xh(hh)
     }
 
-    function GZ(ZZ) {
-      return ZZ.includes(" Strongbed")
+    function kh(hh) {
+      return hh.includes(" Strongbed")
     }
 
-    function pZ(ZZ) {
-      return aZ(ZZ) || sZ(ZZ) || GZ(ZZ)
+    function Oh(hh) {
+      return xh(hh) || Vh(hh) || kh(hh)
     }
-    QZ.d(fZ, {
-      d: () => pZ,
-      h: () => aZ,
-      l: () => GZ,
-      p: () => sZ
+    Bh.d(bh, {
+      c: () => Oh,
+      g: () => xh,
+      k: () => kh,
+      n: () => Vh
     })
   },
-  43182: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => yZ
+  43091: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => vh
     });
-    var aZ = QZ(43187),
-      sZ = QZ(10264);
-    let GZ = null;
+    var xh = Bh(43093),
+      Vh = Bh(10287);
+    let kh = null;
 
-    function pZ() {
-      if (null !== GZ) return GZ;
-      const ZZ = [],
-        fZ = [],
-        QZ = [],
-        pZ = [];
-      for (const GZ of Object.keys(sZ.l))(0, aZ.h)(GZ) ? ZZ.push(GZ) : (0, aZ.p)(GZ) && fZ.push(GZ), (0, aZ.l)(GZ) && QZ.push(GZ), (GZ.includes(" Bed Head") || GZ.includes(" Strongbed Head")) && pZ.push(GZ);
-      return GZ = {
-        leafBeds: ZZ,
-        woolBeds: fZ,
-        strongBeds: QZ,
-        beds: [...ZZ, ...fZ, ...QZ],
-        bedHeads: pZ
-      }, GZ
+    function Oh() {
+      if (null !== kh) return kh;
+      const hh = [],
+        bh = [],
+        Bh = [],
+        Oh = [];
+      for (const kh of Object.keys(Vh.p))(0, xh.g)(kh) ? hh.push(kh) : (0, xh.n)(kh) && bh.push(kh), (0, xh.k)(kh) && Bh.push(kh), (kh.includes(" Bed Head") || kh.includes(" Strongbed Head")) && Oh.push(kh);
+      return kh = {
+        leafBeds: hh,
+        woolBeds: bh,
+        strongBeds: Bh,
+        beds: [...hh, ...bh, ...Bh],
+        bedHeads: Oh
+      }, kh
     }
-    const yZ = {
+    const vh = {
       get leafBeds() {
-        return pZ().leafBeds
+        return Oh().leafBeds
       },
       get woolBeds() {
-        return pZ().woolBeds
+        return Oh().woolBeds
       },
       get strongBeds() {
-        return pZ().strongBeds
+        return Oh().strongBeds
       },
       get beds() {
-        return pZ().beds
+        return Oh().beds
       },
       get bedHeads() {
-        return pZ().bedHeads
+        return Oh().bedHeads
       },
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  65976: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      C: () => nZ,
-      e: () => KZ,
-      h: () => IZ,
-      j: () => CZ,
-      k: () => vZ,
-      m: () => qZ,
-      p: () => uZ,
-      q: () => zZ,
-      u: () => hZ,
-      w: () => gZ,
-      z: () => oZ
+  65987: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Th,
+      g: () => oh,
+      k: () => Wh,
+      l: () => Hh,
+      m: () => fh,
+      n: () => th,
+      q: () => Xh,
+      s: () => Kh,
+      u: () => nh,
+      v: () => mh,
+      y: () => wh
     });
-    var aZ = QZ(10264),
-      sZ = QZ(10352),
-      GZ = QZ(10360),
-      pZ = QZ(10365);
-    let yZ;
+    var xh = Bh(10287),
+      Vh = Bh(10384),
+      kh = Bh(10393),
+      Oh = Bh(10399);
+    let vh;
 
-    function rZ(ZZ, fZ, QZ) {
-      return 64 * (ZZ - 1 + Number(ZZ === GZ.o && void 0 !== QZ && (0, GZ.Z)(fZ, QZ))) + fZ
+    function Zh(hh, bh, Bh) {
+      return 64 * (hh - 1 + Number(hh === kh.j && void 0 !== Bh && (0, kh.bb)(bh, Bh))) + bh
     }
 
-    function NZ() {
-      if (yZ) return yZ;
-      let ZZ = 0;
-      for (const sZ of Object.keys(aZ.j)) ZZ = Math.max(ZZ, aZ.j[sZ].id);
-      const fZ = {
-          rootOf: new Uint16Array(ZZ + 1),
-          maskOf: new Int8Array(ZZ + 1).fill(-1),
+    function Rh() {
+      if (vh) return vh;
+      let hh = 0;
+      for (const Vh of Object.keys(xh.l)) hh = Math.max(hh, xh.l[Vh].id);
+      const bh = {
+          rootOf: new Uint16Array(hh + 1),
+          maskOf: new Int8Array(hh + 1).fill(-1),
           variants: new Map,
-          joinableOf: new Uint8Array(ZZ + 1),
-          fixedOf: new Uint8Array(ZZ + 1),
-          paneAxisOf: new Uint8Array(ZZ + 1),
-          paneRootOf: new Uint16Array(ZZ + 1),
-          paneArmsOf: new Uint8Array(ZZ + 1),
-          paneSheetOf: new Uint8Array(ZZ + 1),
+          joinableOf: new Uint8Array(hh + 1),
+          fixedOf: new Uint8Array(hh + 1),
+          paneAxisOf: new Uint8Array(hh + 1),
+          paneRootOf: new Uint16Array(hh + 1),
+          paneArmsOf: new Uint8Array(hh + 1),
+          paneSheetOf: new Uint8Array(hh + 1),
           paneVariants: new Map,
-          lookOf: new Uint16Array(ZZ + 1)
+          lookOf: new Uint16Array(hh + 1)
         },
-        QZ = (ZZ, QZ, sZ, pZ, yZ, NZ, gZ) => {
-          const IZ = (0, aZ.k)(yZ);
-          fZ.paneAxisOf[IZ] = sZ, fZ.paneRootOf[IZ] = ZZ, sZ === GZ.o && (fZ.paneArmsOf[IZ] = pZ & GZ.d), fZ.paneSheetOf[IZ] = null !== gZ && void 0 !== gZ ? gZ : 0, fZ.lookOf[IZ] = QZ, NZ && (fZ.rootOf[IZ] = ZZ, fZ.maskOf[IZ] = pZ, fZ.joinableOf[IZ] = sZ === GZ.o ? 0 : (0, GZ.I)(sZ));
-          let CZ = fZ.paneVariants.get(ZZ);
-          CZ || (CZ = [], fZ.paneVariants.set(ZZ, CZ)), CZ[rZ(sZ, pZ, gZ)] = IZ
+        Bh = (hh, Bh, Vh, Oh, vh, Rh, nh) => {
+          const oh = (0, xh.o)(vh);
+          bh.paneAxisOf[oh] = Vh, bh.paneRootOf[oh] = hh, Vh === kh.j && (bh.paneArmsOf[oh] = Oh & kh.d), bh.paneSheetOf[oh] = null !== nh && void 0 !== nh ? nh : 0, bh.lookOf[oh] = Bh, Rh && (bh.rootOf[oh] = hh, bh.maskOf[oh] = Oh, bh.joinableOf[oh] = Vh === kh.j ? 0 : (0, kh.N)(Vh));
+          let Wh = bh.paneVariants.get(hh);
+          Wh || (Wh = [], bh.paneVariants.set(hh, Wh)), Wh[Zh(Vh, Oh, nh)] = oh
         },
-        NZ = (ZZ, fZ, aZ, sZ, pZ) => {
-          const yZ = (0, GZ.K)(aZ);
-          for (const rZ of (0, GZ.$)(aZ) ? [yZ, (0, GZ.db)(yZ)] : [(0, GZ.F)(aZ)]) QZ(ZZ, fZ, GZ.o, aZ, (0, GZ.W)(sZ, GZ.o, aZ, rZ), pZ, rZ)
+        Rh = (hh, bh, xh, Vh, Oh) => {
+          const vh = (0, kh.O)(xh);
+          for (const Zh of (0, kh.cb)(xh) ? [vh, (0, kh.kb)(vh)] : [(0, kh.K)(xh)]) Bh(hh, bh, kh.j, xh, (0, kh.$)(Vh, kh.j, xh, Zh), Oh, Zh)
         };
-      for (const pZ of Object.keys(aZ.j)) {
-        const ZZ = aZ.j[pZ];
-        if (Number.isNaN(Number(pZ)) && "" === ZZ.meta.metaStr)
-          if ((0, sZ.w)(pZ, aZ.j)) {
-            const yZ = [];
-            for (let QZ = 0; QZ <= sZ.e; QZ++) {
-              const GZ = (0, aZ.k)((0, sZ.v)(pZ, QZ));
-              yZ.push(GZ), fZ.rootOf[GZ] = ZZ.id, fZ.maskOf[GZ] = QZ, fZ.joinableOf[GZ] = sZ.e, GZ !== ZZ.id && 0 !== QZ && (fZ.lookOf[GZ] = ZZ.id)
+      for (const Oh of Object.keys(xh.l)) {
+        const hh = xh.l[Oh];
+        if (Number.isNaN(Number(Oh)) && "" === hh.meta.metaStr)
+          if ((0, Vh.t)(Oh, xh.l)) {
+            const vh = [];
+            for (let Bh = 0; Bh <= Vh.c; Bh++) {
+              const kh = (0, xh.o)((0, Vh.s)(Oh, Bh));
+              vh.push(kh), bh.rootOf[kh] = hh.id, bh.maskOf[kh] = Bh, bh.joinableOf[kh] = Vh.c, kh !== hh.id && 0 !== Bh && (bh.lookOf[kh] = hh.id)
             }
-            fZ.variants.set(ZZ.id, yZ);
-            const rZ = (0, aZ.k)((0, GZ.P)(pZ), !0);
-            if (null !== rZ) {
-              for (const fZ of [GZ.i, GZ.f])
-                for (const aZ of (0, GZ.O)(fZ)) QZ(rZ, ZZ.id, fZ, aZ, (0, GZ.W)((0, GZ.P)(pZ), fZ, aZ), !0, fZ);
-              for (const fZ of GZ.m)
-                for (const QZ of GZ.t) NZ(rZ, ZZ.id, fZ | QZ, (0, GZ.P)(pZ), !0)
+            bh.variants.set(hh.id, vh);
+            const Zh = (0, xh.o)((0, kh.W)(Oh), !0);
+            if (null !== Zh) {
+              for (const bh of [kh.g, kh.e])
+                for (const xh of (0, kh.S)(bh)) Bh(Zh, hh.id, bh, xh, (0, kh.$)((0, kh.W)(Oh), bh, xh), !0, bh);
+              for (const bh of kh.i)
+                for (const Bh of kh.r) Rh(Zh, hh.id, bh | Bh, (0, kh.W)(Oh), !0)
             }
-          } else if ((0, GZ.cb)(pZ)) {
-          const fZ = (0, GZ.P)(pZ),
-            sZ = (0, aZ.k)(fZ, !0);
-          if (null !== sZ) {
-            for (const aZ of [GZ.i, GZ.f]) QZ(sZ, ZZ.id, aZ, 0, (0, GZ.hb)(fZ, aZ), !1, aZ);
-            for (const QZ of GZ.m) NZ(sZ, ZZ.id, QZ, fZ, !1)
+          } else if ((0, kh.gb)(Oh)) {
+          const bh = (0, kh.W)(Oh),
+            Vh = (0, xh.o)(bh, !0);
+          if (null !== Vh) {
+            for (const xh of [kh.g, kh.e]) Bh(Vh, hh.id, xh, 0, (0, kh.lb)(bh, xh), !1, xh);
+            for (const Bh of kh.i) Rh(Vh, hh.id, Bh, bh, !1)
           }
         }
       }
-      for (const GZ of Object.keys(aZ.j)) {
-        var gZ;
-        const ZZ = aZ.j[GZ];
-        if (!Number.isNaN(Number(GZ)) || !0 !== ZZ.connectedTexture || !((0, pZ.w)(GZ) in aZ.j)) continue;
-        const QZ = (0, pZ.p)(null !== (gZ = ZZ.texturePerSide) && void 0 !== gZ ? gZ : []),
-          yZ = [];
-        for (let rZ = 0; rZ < 16; rZ++) {
-          const NZ = (0, pZ.s)(QZ, rZ),
-            gZ = (0, aZ.k)((0, pZ.y)(GZ, NZ, QZ));
-          yZ[NZ] = gZ, fZ.rootOf[gZ] = ZZ.id, fZ.maskOf[gZ] = NZ, fZ.joinableOf[gZ] = sZ.e & ~QZ, fZ.fixedOf[gZ] = QZ
+      for (const kh of Object.keys(xh.l)) {
+        var nh;
+        const hh = xh.l[kh];
+        if (!Number.isNaN(Number(kh)) || !0 !== hh.connectedTexture || !((0, Oh.q)(kh) in xh.l)) continue;
+        const Bh = (0, Oh.j)(null !== (nh = hh.texturePerSide) && void 0 !== nh ? nh : []),
+          vh = [];
+        for (let Zh = 0; Zh < 16; Zh++) {
+          const Rh = (0, Oh.m)(Bh, Zh),
+            nh = (0, xh.o)((0, Oh.u)(kh, Rh, Bh));
+          vh[Rh] = nh, bh.rootOf[nh] = hh.id, bh.maskOf[nh] = Rh, bh.joinableOf[nh] = Vh.c & ~Bh, bh.fixedOf[nh] = Bh
         }
-        fZ.variants.set(ZZ.id, yZ)
+        bh.variants.set(hh.id, vh)
       }
-      return yZ = fZ, fZ
+      return vh = bh, bh
     }
 
-    function gZ(ZZ) {
-      return NZ().rootOf[ZZ] || void 0
+    function nh(hh) {
+      return Rh().rootOf[hh] || void 0
     }
 
-    function IZ(ZZ) {
-      var fZ;
-      return null !== (fZ = NZ().maskOf[ZZ]) && void 0 !== fZ ? fZ : -1
+    function oh(hh) {
+      var bh;
+      return null !== (bh = Rh().maskOf[hh]) && void 0 !== bh ? bh : -1
     }
 
-    function CZ(ZZ) {
-      var fZ;
-      return null !== (fZ = NZ().joinableOf[ZZ]) && void 0 !== fZ ? fZ : 0
+    function Wh(hh) {
+      var bh;
+      return null !== (bh = Rh().joinableOf[hh]) && void 0 !== bh ? bh : 0
     }
 
-    function KZ(ZZ) {
-      var fZ;
-      return null !== (fZ = NZ().fixedOf[ZZ]) && void 0 !== fZ ? fZ : 0
+    function Th(hh) {
+      var bh;
+      return null !== (bh = Rh().fixedOf[hh]) && void 0 !== bh ? bh : 0
     }
 
-    function vZ(ZZ) {
-      var fZ;
-      return null !== (fZ = NZ().paneAxisOf[ZZ]) && void 0 !== fZ ? fZ : 0
+    function Hh(hh) {
+      var bh;
+      return null !== (bh = Rh().paneAxisOf[hh]) && void 0 !== bh ? bh : 0
     }
 
-    function uZ(ZZ) {
-      return NZ().paneRootOf[ZZ] || void 0
+    function th(hh) {
+      return Rh().paneRootOf[hh] || void 0
     }
 
-    function qZ(ZZ) {
-      var fZ;
-      return null !== (fZ = NZ().paneArmsOf[ZZ]) && void 0 !== fZ ? fZ : 0
+    function fh(hh) {
+      var bh;
+      return null !== (bh = Rh().paneArmsOf[hh]) && void 0 !== bh ? bh : 0
     }
 
-    function zZ(ZZ) {
-      return NZ().paneSheetOf[ZZ] || void 0
+    function Xh(hh) {
+      return Rh().paneSheetOf[hh] || void 0
     }
 
-    function hZ(ZZ, fZ, QZ, aZ) {
-      var sZ;
-      if (fZ === GZ.o && (0, GZ.$)(QZ) && void 0 === aZ) throw new Error(`The L of ${ZZ} with joins ${QZ} needs its sheet`);
-      const pZ = 0 === (QZ & ~(fZ === GZ.o ? 63 : (0, GZ.I)(fZ))) ? null === (sZ = NZ().paneVariants.get(ZZ)) || void 0 === sZ ? void 0 : sZ[rZ(fZ, QZ, aZ)] : void 0;
-      if (void 0 === pZ) throw new Error(`No glass pane variant of ${ZZ} across ${fZ} with joins ${QZ}`);
-      return pZ
+    function Kh(hh, bh, Bh, xh) {
+      var Vh;
+      if (bh === kh.j && (0, kh.cb)(Bh) && void 0 === xh) throw new Error(`The L of ${hh} with joins ${Bh} needs its sheet`);
+      const Oh = 0 === (Bh & ~(bh === kh.j ? 63 : (0, kh.N)(bh))) ? null === (Vh = Rh().paneVariants.get(hh)) || void 0 === Vh ? void 0 : Vh[Zh(bh, Bh, xh)] : void 0;
+      if (void 0 === Oh) throw new Error(`No glass pane variant of ${hh} across ${bh} with joins ${Bh}`);
+      return Oh
     }
 
-    function oZ(ZZ, fZ) {
-      const QZ = gZ(ZZ),
-        aZ = vZ(ZZ);
-      if (void 0 === QZ) throw new Error(`${ZZ} is no connected glass`);
-      return 0 === aZ ? function(ZZ, fZ) {
-        var QZ;
-        const aZ = null === (QZ = NZ().variants.get(ZZ)) || void 0 === QZ ? void 0 : QZ[fZ];
-        if (void 0 === aZ) throw new Error(`No connected glass variant of ${ZZ} with joins ${fZ}`);
-        return aZ
-      }(QZ, fZ) : hZ(QZ, aZ, fZ, zZ(ZZ))
+    function mh(hh, bh) {
+      const Bh = nh(hh),
+        xh = Hh(hh);
+      if (void 0 === Bh) throw new Error(`${hh} is no connected glass`);
+      return 0 === xh ? function(hh, bh) {
+        var Bh;
+        const xh = null === (Bh = Rh().variants.get(hh)) || void 0 === Bh ? void 0 : Bh[bh];
+        if (void 0 === xh) throw new Error(`No connected glass variant of ${hh} with joins ${bh}`);
+        return xh
+      }(Bh, bh) : Kh(Bh, xh, bh, Xh(hh))
     }
 
-    function nZ(ZZ, fZ) {
-      const QZ = gZ(ZZ),
-        aZ = vZ(ZZ);
-      return void 0 !== QZ && aZ !== GZ.o && gZ(fZ) === QZ && vZ(fZ) === aZ
+    function wh(hh, bh) {
+      const Bh = nh(hh),
+        xh = Hh(hh);
+      return void 0 !== Bh && xh !== kh.j && nh(bh) === Bh && Hh(bh) === xh
     }
   },
-  66524: ZZ => {
-    ZZ.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
+  66485: hh => {
+    hh.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);
