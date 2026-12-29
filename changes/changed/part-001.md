@@ -1,2551 +1,883 @@
-# Changed — Bundle Modifications Report (Part 001 / 123)
+# Changed — Bundle Modifications Report (Part 001 / 100)
 
-- **Updated at**: `2026-12-28T01:01 JST`
-- **Part**: `1 / 123` (**352** changed item(s) on this page)
+- **Updated at**: `2026-12-30T01:02 JST`
+- **Part**: `1 / 100` (**357** changed item(s) on this page)
 - **Navigation**: [Index (`changes/changed.md`)](../changed.md) · [Part 002 →](part-002.md)
 
-## `bloxd.io` · `bundles/bloxd.io/chunks/css/111.css` (bh5xp.f7492d1c → vulf6.a745cd61)
+## `preprod.bloxd.io` · `bundles/preprod.bloxd.io/chunks/css/128.css` (vulf6.a745cd61 → vzkonn.8dead62b)
 
-- **File**: `bundles/bloxd.io/chunks/css/111.css` (3 changed item(s) total)
-- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-567b2bc5642b7dad4893d0ea7bb85f5ca93ebde3c0c4fc0cfa1f185ce71005fa)
+- **File**: `bundles/preprod.bloxd.io/chunks/css/128.css` (143 changed item(s) total)
+- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5)
 
-#### 1. `bundles/bloxd.io/chunks/css/111.css` (Changed code · before: `L6582` → after: `L6734`)
+#### 1. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L1-L54` → after: `L1`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-567b2bc5642b7dad4893d0ea7bb85f5ca93ebde3c0c4fc0cfa1f185ce71005faR6734) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-567b2bc5642b7dad4893d0ea7bb85f5ca93ebde3c0c4fc0cfa1f185ce71005fa) · [After (L6734)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/111.css#L6734) · [Before (L6582)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/111.css#L6582)
-
-```diff
--     align-self: safe center;
-+     align-self: flex-start;
-```
-
-#### 2. `bundles/bloxd.io/chunks/css/111.css` (Changed code · before: `L6603` → after: `L6756`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-567b2bc5642b7dad4893d0ea7bb85f5ca93ebde3c0c4fc0cfa1f185ce71005faR6756) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-567b2bc5642b7dad4893d0ea7bb85f5ca93ebde3c0c4fc0cfa1f185ce71005fa) · [After (L6756)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/111.css#L6756) · [Before (L6603)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/111.css#L6603)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R1) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L1)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L1) · [Before (L1-L54)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L1-L54)
 
 ```diff
--       align-self: safe center;
-+       align-self: flex-start;
-```
-
-#### 3. `bundles/bloxd.io/chunks/css/111.css` (Changed code · before: `L9122` → after: `L9278-L9289`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-567b2bc5642b7dad4893d0ea7bb85f5ca93ebde3c0c4fc0cfa1f185ce71005faR9278) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-567b2bc5642b7dad4893d0ea7bb85f5ca93ebde3c0c4fc0cfa1f185ce71005fa) · [After (L9278-L9289)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/111.css#L9278-L9289) · [Before (L9122)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/111.css#L9122)
-
-```diff
--   padding: 0 1rem
-+   gap: 1.5rem;
-+   justify-content: center;
-+   min-width: auto;
-+   padding: 0 1rem;
-+   width: 100%
-+ }
-+ 
-+ .SleepingOverlay .SleepingOverlayBody .SleepingOverlayChoosePerk {
-+   color: #fff;
-+   font-size: 1.5rem;
-+   font-weight: 800;
-+   text-align: center
-```
-
-## `bloxd.io` · `bundles/bloxd.io/chunks/css/118.css` (bh5xp.f7492d1c → vulf6.a745cd61)
-
-- **File**: `bundles/bloxd.io/chunks/css/118.css` (1 changed item(s) total)
-- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-74ab354419d49c98ec60f00cb50284c6fc6de0380db811b83f610ee4d76ac148)
-
-#### 1. `bundles/bloxd.io/chunks/css/118.css` (Changed code · before: `L27` → after: `L31-L32`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-74ab354419d49c98ec60f00cb50284c6fc6de0380db811b83f610ee4d76ac148R31) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-74ab354419d49c98ec60f00cb50284c6fc6de0380db811b83f610ee4d76ac148) · [After (L31-L32)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/118.css#L31-L32) · [Before (L27)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/118.css#L27)
-
-```diff
--   min-height: 50vh
-+   min-height: 50vh;
-+   text-align: center
-```
-
-## `bloxd.io` · `bundles/bloxd.io/chunks/css/129.css` (bh5xp.f7492d1c → vulf6.a745cd61)
-
-- **File**: `bundles/bloxd.io/chunks/css/129.css` (1 changed item(s) total)
-- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-0ea7c5169885fe6e88a2a7d4cf1b3beb083caa2515bf5a71b14b9b43ed03ddfe)
-
-#### 1. `bundles/bloxd.io/chunks/css/129.css` (Changed code · before: `L1366` → after: `L1366`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-0ea7c5169885fe6e88a2a7d4cf1b3beb083caa2515bf5a71b14b9b43ed03ddfeR1366) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-0ea7c5169885fe6e88a2a7d4cf1b3beb083caa2515bf5a71b14b9b43ed03ddfe) · [After (L1366)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/129.css#L1366) · [Before (L1366)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/129.css#L1366)
-
-```diff
--     font-size: 1.1rem;
-+     font-size: max(1.1rem, 10px);
-```
-
-## `bloxd.io` · `bundles/bloxd.io/chunks/css/142.css` (bh5xp.f7492d1c → vulf6.a745cd61)
-
-- **File**: `bundles/bloxd.io/chunks/css/142.css` (7 changed item(s) total)
-- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-5400ed9e928ca5166b0ff9ef0a50d636ea68c80436c090b7f202f23aab55868f)
-
-#### 1. `bundles/bloxd.io/chunks/css/142.css` (Changed code · before: `L1-L12` → after: `L1-L10`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-5400ed9e928ca5166b0ff9ef0a50d636ea68c80436c090b7f202f23aab55868fR1) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-5400ed9e928ca5166b0ff9ef0a50d636ea68c80436c090b7f202f23aab55868f) · [After (L1-L10)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/142.css#L1-L10) · [Before (L1-L12)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/142.css#L1-L12)
-
-```diff
-- .ShaderPackCategory .ShaderPackIntro {
--   color: #d2d2d2;
+- .StudioAiAnswerText {
 -   font-size: 1.1rem;
--   margin-bottom: .5rem
+-   line-height: 1.5;
+-   user-select: text;
+-   -webkit-user-select: text
 - }
 - 
-- .ShaderPackCategory .ShaderPackChoices {
--   margin-bottom: .75rem;
--   width: 100%
+- .StudioAiAnswerText h3,
+- .StudioAiAnswerText h4 {
+-   margin: 1rem 0 .25rem
 - }
 - 
-- .ShaderPackCategory .ShaderPackChoices .SegmentedToggleOption {
-+ .StudioPage {
-+   display: flex;
+- .StudioAiAnswerText h3 {
+-   font-size: 1.4rem
+- }
+- 
+- ... (38 more removed lines; see GitHub link above)
++ .PromptGenericPopup.CreatorAgreementPopup {
+```
+
+#### 2. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L56-L57` → after: `L3-L6`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R3) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L3-L6)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L3-L6) · [Before (L56-L57)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L56-L57)
+
+```diff
+-   gap: .5rem;
+-   margin: .4rem 0 .6rem
 +   flex-direction: column;
-+   gap: 1.5rem;
-+   margin: 0 auto;
-+   max-width: 100rem;
-+   padding-bottom: 4rem
-+ }
-+ 
-+ .StudioPage .StudioPageHeader {
++   height: min(100vh - 5rem, 48rem);
++   height: min(100dvh - 5rem, 48rem);
++   width: min(40rem, 80vw)
 ```
 
-#### 2. `bundles/bloxd.io/chunks/css/142.css` (Changed code · before: `L15-L91` → after: `L13`)
+#### 3. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L60-L61` → after: `L9`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-5400ed9e928ca5166b0ff9ef0a50d636ea68c80436c090b7f202f23aab55868fR13) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-5400ed9e928ca5166b0ff9ef0a50d636ea68c80436c090b7f202f23aab55868f) · [After (L13)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/142.css#L13) · [Before (L15-L91)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/142.css#L15-L91)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R9) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L9)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L9) · [Before (L60-L61)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L60-L61)
 
 ```diff
--   flex: 1 1;
--   flex-direction: column;
--   gap: .25em;
--   min-width: 0;
--   padding: .8em .4em
-- }
-- 
-- .ShaderPackCategory .ShaderPackChoices .ShaderPackChoiceTitle {
--   font-size: 1.5rem;
--   font-weight: 700
-- }
-- 
-- .ShaderPackCategory .ShaderPackChoices .ShaderPackChoiceSubtitle {
--   -webkit-box-orient: vertical;
--   -webkit-line-clamp: 2;
--   display: -webkit-box;
-- ... (61 more removed lines; see GitHub link above)
-+   flex-wrap: wrap;
+- .StudioAiAnswerText p.StudioAiKidGoingWell svg {
+-   color: #1dd06d;
++ .PromptGenericPopup.CreatorAgreementPopup>* {
 ```
 
-#### 3. `bundles/bloxd.io/chunks/css/142.css` (Changed code · before: `L96-L97` → after: `L18-L143`)
+#### 4. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L65-L66` → after: `L13-L14`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-5400ed9e928ca5166b0ff9ef0a50d636ea68c80436c090b7f202f23aab55868fR18) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-5400ed9e928ca5166b0ff9ef0a50d636ea68c80436c090b7f202f23aab55868f) · [After (L18-L143)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/142.css#L18-L143) · [Before (L96-L97)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/142.css#L96-L97)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R13) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L13-L14)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L13-L14) · [Before (L65-L66)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L65-L66)
 
 ```diff
-- .ShaderPackCategory .ShaderPackSummary .ShaderPackName {
--   font-size: 1.4rem;
-+ .StudioPage .StudioPageHeader .StudioPageTitle {
-+   font-size: 2rem;
-+   margin: 0
-+ }
-+ 
-+ .StudioPageLoader {
-+   display: flex;
-+   justify-content: center;
-+   padding: 4rem 0
-+ }
-+ 
-+ .StudioPageMessage {
-+   color: #d2d2d2;
-+   font-size: max(1.2rem, 13px);
-+   padding: 4rem 0;
-+   text-align: center
-+ ... (110 more added lines; see GitHub link above)
+- .StudioAiAnswerSection h3 {
+-   align-items: center;
++ .PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText {
++   background-color: #3c4b68;
 ```
 
-#### 4. `bundles/bloxd.io/chunks/css/142.css` (Changed code · before: `L99-L115` → after: `L145-L161`)
+#### 5. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L68-L80` → after: `L16-L23`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-5400ed9e928ca5166b0ff9ef0a50d636ea68c80436c090b7f202f23aab55868fR145) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-5400ed9e928ca5166b0ff9ef0a50d636ea68c80436c090b7f202f23aab55868f) · [After (L145-L161)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/142.css#L145-L161) · [Before (L99-L115)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/142.css#L99-L115)
-
-```diff
--   overflow-wrap: anywhere
-- }
-- 
-- .ShaderPackCategory .ShaderPackSummary .ShaderPackAuthor {
--   color: #adadad;
--   font-size: 1rem;
--   overflow-wrap: anywhere
-- }
-- 
-- .ShaderPackCategory .ShaderPackSummary .ShaderPackDescription {
--   font-size: 1rem;
--   margin-top: .3rem;
--   overflow-wrap: anywhere;
--   white-space: pre-wrap
-- }
-- 
-- ... (1 more removed lines; see GitHub link above)
-+   margin: 1rem 0 0
-+ }
-+ 
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupSubtitle.Hidden {
-+   display: none
-+ }
-+ 
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupSchematicListContainer {
-+   --boxEdgeColour: #2e3a66;
-+   border-width: 2px;
-+   box-sizing: border-box;
-+   overflow-y: auto;
-+   padding: .5rem;
-+   width: 100%
-+ }
-+ 
-+ ... (1 more added lines; see GitHub link above)
-```
-
-#### 5. `bundles/bloxd.io/chunks/css/142.css` (Changed code · before: `L118-L137` → after: `L164-L224`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-5400ed9e928ca5166b0ff9ef0a50d636ea68c80436c090b7f202f23aab55868fR164) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-5400ed9e928ca5166b0ff9ef0a50d636ea68c80436c090b7f202f23aab55868f) · [After (L164-L224)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/142.css#L164-L224) · [Before (L118-L137)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/142.css#L118-L137)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R16) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L16-L23)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L16-L23) · [Before (L68-L80)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L68-L80)
 
 ```diff
--   font-size: 1.1rem;
 -   gap: .5rem
 - }
 - 
-- .ShaderPackCategory .ShaderPackSummary .ShaderPackStatus.Ready {
+- .StudioAiAnswerSection-goingWell h3 svg {
 -   color: #1dd06d
 - }
 - 
-- .ShaderPackCategory .ShaderPackSummary .ShaderPackStatus.Failed {
--   color: #f39898
-- }
-- 
-- .ShaderPackCategory .ShaderPackSummary .ShaderPackStatus.NotEveryBrowser,
-- .ShaderPackCategory .ShaderPackSummary .ShaderPackStatus.OffInStrict {
+- .StudioAiAnswerSection-fixFirst h3 svg {
 -   color: #ffd572
 - }
-- ... (4 more removed lines; see GitHub link above)
-+   font-size: 2rem;
-+   height: 100%;
-+   justify-content: center;
-+   left: 0;
-+   top: 0;
-+   width: 100%;
-+   z-index: 1
-+ }
-+ 
-+ .SchematicImageContainer .LogoLoaderOuter {
-+   border-color: #a4a4a4 #f6f6f6 #f6f6f6
-+ }
-+ 
-+ .SchematicImageContainer .SchematicImage {
-+   background-position: 50%;
-+   background-repeat: no-repeat;
-+ ... (45 more added lines; see GitHub link above)
-```
-
-#### 6. `bundles/bloxd.io/chunks/css/142.css` (Changed code · before: `L239-L240` → after: `L326-L328`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-5400ed9e928ca5166b0ff9ef0a50d636ea68c80436c090b7f202f23aab55868fR326) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-5400ed9e928ca5166b0ff9ef0a50d636ea68c80436c090b7f202f23aab55868f) · [After (L326-L328)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/142.css#L326-L328) · [Before (L239-L240)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/142.css#L239-L240)
-
-```diff
-- .ShaderPackDropZone {
--   border: 1px solid #ffb914;
-+ .StudioTable {
-+   background-color: #3c4b68;
-+   border: 1px solid #101010;
-```
-
-#### 7. `bundles/bloxd.io/chunks/css/142.css` (Changed code · before: `L243-L311` → after: `L401-L411`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-5400ed9e928ca5166b0ff9ef0a50d636ea68c80436c090b7f202f23aab55868fR401) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-5400ed9e928ca5166b0ff9ef0a50d636ea68c80436c090b7f202f23aab55868f) · [After (L401-L411)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/142.css#L401-L411) · [Before (L243-L311)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/142.css#L243-L311)
-
-```diff
--   min-height: 12rem;
--   padding: 2rem 1rem
-- }
 - 
-- .ShaderPackDropZone,
-- .ShaderPackDropZone .ShaderPackDropZoneBody {
--   align-items: center;
--   display: flex;
--   flex-direction: column;
--   gap: 1rem
-- }
-- 
-- .ShaderPackDropZone .ShaderPackDropZoneIcon {
--   font-size: 3rem;
--   opacity: .4;
--   text-shadow: 0 0 0 #000;
-- ... (53 more removed lines; see GitHub link above)
-+   min-width: 2rem;
-+   min-width: 0;
-+   padding: .05rem .25rem;
-+   position: absolute;
-+   right: 0;
-+   top: 0
-+ }
-+ 
-+ .StudioTable .StudioTableGameCell .StudioTableGameName {
-+   font-weight: 800
-+ }
-```
-
-## `bloxd.io` · `bundles/bloxd.io/chunks/css/145.css` (bh5xp.f7492d1c → vulf6.a745cd61)
-
-- **File**: `bundles/bloxd.io/chunks/css/145.css` (7 changed item(s) total)
-- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-01cc2d76488f9362676e6db6252d18dfde9474cb18e7b9f14c82d30367e5e627)
-
-#### 1. `bundles/bloxd.io/chunks/css/145.css` (Changed code · before: `L1-L101` → after: `L1-L86`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-01cc2d76488f9362676e6db6252d18dfde9474cb18e7b9f14c82d30367e5e627R1) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-01cc2d76488f9362676e6db6252d18dfde9474cb18e7b9f14c82d30367e5e627) · [After (L1-L86)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/145.css#L1-L86) · [Before (L1-L101)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/145.css#L1-L101)
-
-```diff
-- @keyframes rainbowShimmer {
--   0% {
--     transform: translateX(0)
--   }
-- 
--   to {
--     transform: translateX(88.88889%)
--   }
-- }
-- 
-- @keyframes rainbowShimmerPosition {
--   to {
--     background-position: -200% 0
--   }
-- }
-- 
-- ... (85 more removed lines; see GitHub link above)
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicListWindow {
-+   display: flex;
+- .StudioAiAnswerSection-tryNext h3 svg {
+-   color: #82b3f5
++   flex: 1 1;
 +   flex-direction: column;
-+   gap: .5rem;
-+   min-height: 0
-+ }
-+ 
-+ .SchematicList {
-+   box-sizing: border-box;
-+   display: flex;
-+   flex-wrap: wrap;
-+   justify-content: flex-start;
-+   row-gap: .5rem;
-+   width: 100%
-+ }
-+ 
-+ ... (70 more added lines; see GitHub link above)
-```
-
-#### 2. `bundles/bloxd.io/chunks/css/145.css` (Changed code · before: `L106-L122` → after: `L91-L203`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-01cc2d76488f9362676e6db6252d18dfde9474cb18e7b9f14c82d30367e5e627R91) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-01cc2d76488f9362676e6db6252d18dfde9474cb18e7b9f14c82d30367e5e627) · [After (L91-L203)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/145.css#L91-L203) · [Before (L106-L122)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/145.css#L106-L122)
-
-```diff
--   background: #1d2540;
--   box-sizing: border-box;
--   display: flex;
--   flex-direction: row;
--   height: 100vh;
--   height: 100dvh;
--   isolation: isolate;
--   position: relative;
--   width: 100vw;
--   width: 100dvw;
--   z-index: 1
-- }
-- 
-- .StudioLayout .StudioLayoutRight {
--   background: #222c4d;
--   display: flex;
-- ... (1 more removed lines; see GitHub link above)
-+   isolation: isolate
-+ }
-+ 
-+ .SchematicImageContainer .SchematicImageError {
-+   color: #d2d2d2;
-+   opacity: .4
-+ }
-+ 
-+ .TexturePackList {
-+   grid-gap: 10px;
-+   display: grid;
-+   gap: 10px;
-+   grid-template-columns: repeat(3, 1fr)
-+ }
-+ 
-+ .TexturePackList .TexturePack {
-+ ... (97 more added lines; see GitHub link above)
-```
-
-#### 3. `bundles/bloxd.io/chunks/css/145.css` (Changed code · before: `L124-L129` → after: `L205-L213`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-01cc2d76488f9362676e6db6252d18dfde9474cb18e7b9f14c82d30367e5e627R205) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-01cc2d76488f9362676e6db6252d18dfde9474cb18e7b9f14c82d30367e5e627) · [After (L205-L213)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/145.css#L205-L213) · [Before (L124-L129)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/145.css#L124-L129)
-
-```diff
--   min-width: 0;
--   padding-left: var(--notchLeft)
-- }
-- 
-- .StudioLayout .StudioLayoutRight .StudioTop {
--   box-sizing: border-box;
-+   font-size: 1rem;
-+   gap: .5rem;
-+   overflow-wrap: anywhere;
-+   padding: .4rem .5rem;
-+   text-shadow: 0 0 0 #000
-+ }
-+ 
-+ .CustomTexturePackContainer .CustomTextureFolderUpload {
-+   align-items: center;
-```
-
-#### 4. `bundles/bloxd.io/chunks/css/145.css` (Changed code · before: `L133-L138` → after: `L217-L257`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-01cc2d76488f9362676e6db6252d18dfde9474cb18e7b9f14c82d30367e5e627R217) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-01cc2d76488f9362676e6db6252d18dfde9474cb18e7b9f14c82d30367e5e627) · [After (L217-L257)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/145.css#L217-L257) · [Before (L133-L138)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/145.css#L133-L138)
-
-```diff
--   padding: 1rem;
--   width: 100%
-- }
-- 
-- .StudioLayout .StudioLayoutRight .StudioTop .StudioNav {
--   align-items: center;
-+   justify-content: center;
-+   min-height: 8rem;
-+   padding: 2rem 1rem
-+ }
-+ 
-+ .CustomTexturePackContainer .CustomTextureFolderUpload .CustomTextureFolderUploadIcon {
-+   font-size: 3rem;
-+   opacity: .4;
-+   text-shadow: 0 0 0 #000;
-+   transition: opacity .3s
-+ }
-+ 
-+ .CustomTexturePackContainer .CustomTextureFolderUpload .CustomTextureFolderUploadIcon.Active {
-+   color: #5899f1;
-+   opacity: 1
-+ }
-+ ... (25 more added lines; see GitHub link above)
-```
-
-#### 5. `bundles/bloxd.io/chunks/css/145.css` (Changed code · before: `L141-L159` → after: `L260-L376`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-01cc2d76488f9362676e6db6252d18dfde9474cb18e7b9f14c82d30367e5e627R260) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-01cc2d76488f9362676e6db6252d18dfde9474cb18e7b9f14c82d30367e5e627) · [After (L260-L376)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/145.css#L260-L376) · [Before (L141-L159)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/145.css#L141-L159)
-
-```diff
--   font-size: 1.6rem;
--   gap: 1rem 2rem
-- }
-- 
-- .StudioLayout .StudioLayoutRight .StudioTop .StudioNav .BackButton {
--   white-space: nowrap
-- }
-- 
-- @media(pointer:coarse) {
--   .StudioLayout .StudioLayoutRight .StudioTop .StudioNav .BackButton {
--     box-sizing: border-box;
--     min-height: 44px;
--     min-width: 44px
--   }
-- }
-- 
-- ... (3 more removed lines; see GitHub link above)
-+   gap: .75rem;
-+   justify-content: center
-+ }
-+ 
-+ @keyframes rainbowShimmer {
-+   0% {
-+     transform: translateX(0)
-+   }
-+ 
-+   to {
-+     transform: translateX(88.88889%)
-+   }
-+ }
-+ 
-+ @keyframes rainbowShimmerPosition {
-+   to {
-+ ... (101 more added lines; see GitHub link above)
-```
-
-#### 6. `bundles/bloxd.io/chunks/css/145.css` (Changed code · before: `L162-L252` → after: `L380-L446`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-01cc2d76488f9362676e6db6252d18dfde9474cb18e7b9f14c82d30367e5e627R380) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-01cc2d76488f9362676e6db6252d18dfde9474cb18e7b9f14c82d30367e5e627) · [After (L380-L446)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/145.css#L380-L446) · [Before (L162-L252)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/145.css#L162-L252)
-
-```diff
--   margin: 0 auto;
--   min-width: 0
-- }
-- 
-- .StudioLayout .StudioLayoutRight .StudioTop .StudioNav .StudioNavTabs .SecondaryButton {
--   white-space: nowrap
-- }
-- 
-- @media(pointer:coarse) {
--   .StudioLayout .StudioLayoutRight .StudioTop .StudioNav .StudioNavTabs .SecondaryButton {
--     box-sizing: border-box;
--     min-height: 44px;
--     min-width: 44px
--   }
-- }
-- 
-- ... (75 more removed lines; see GitHub link above)
-+   padding: 2rem 1rem
-+ }
-+ 
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicUploadContainer .SchematicUpload .SchematicUploadIcon {
-+   font-size: 3rem;
-+   opacity: .4;
-+   text-shadow: 0 0 0 #000;
-+   transition: color .2s, opacity .3s
-+ }
-+ 
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicUploadContainer .SchematicUpload .SchematicUploadIcon.Active {
-+   color: #5899f1;
-+   opacity: 1
-+ }
-+ 
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicUploadContainer .SchematicUpload .SchematicUploadIcon.Active.TooBig {
-+ ... (51 more added lines; see GitHub link above)
-```
-
-#### 7. `bundles/bloxd.io/chunks/css/145.css` (Changed code · before: `L255-L262` → after: `L539-L558`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-01cc2d76488f9362676e6db6252d18dfde9474cb18e7b9f14c82d30367e5e627R539) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-01cc2d76488f9362676e6db6252d18dfde9474cb18e7b9f14c82d30367e5e627) · [After (L539-L558)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/145.css#L539-L558) · [Before (L255-L262)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/145.css#L255-L262)
-
-```diff
--   justify-content: center;
--   text-align: center;
--   width: 100%
-- }
-- 
-- .StudioLayout:has(.StudioLayoutLeft) .StudioLayoutRight {
--   padding-left: 0
-- }
-+   justify-content: space-between;
-+   margin-top: 3rem;
-+   width: 100%
-+ }
-+ 
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SaveSchematicWindow .SaveSchematicButtons .NewButton {
-+   align-items: center;
-+   display: flex;
-+   flex-grow: 1;
-+   font-size: 1.5rem;
-+   justify-content: center
-+ }
-+ 
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SaveSchematicWindow .SaveSchematicButtons .NewButton .ButtonBody {
-+   padding: .8rem
-+ }
-+ ... (4 more added lines; see GitHub link above)
-```
-
-## `bloxd.io` · `bundles/bloxd.io/chunks/css/146.css` (bh5xp.f7492d1c → vulf6.a745cd61)
-
-- **File**: `bundles/bloxd.io/chunks/css/146.css` (10 changed item(s) total)
-- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcf)
-
-#### 1. `bundles/bloxd.io/chunks/css/146.css` (Changed code · before: `L1` → after: `L1-L90`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcfR1) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcf) · [After (L1-L90)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/146.css#L1-L90) · [Before (L1)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/146.css#L1)
-
-```diff
-- .StudioPage {
-+ .MemberCoresPage {
-+   animation-duration: .3s;
-+   animation-duration: .2s;
-+   animation-fill-mode: backwards;
-+   animation-iteration-count: 1;
-+   animation-name: fadeIn;
-+   display: flex;
-+   flex-direction: column;
-+   gap: .5rem;
-+   isolation: isolate;
-+   min-height: 100%
-+ }
-+ 
-+ .MemberCoresPage .MemberCoresPageBackground {
-+   background-color: #1d2540;
-+   inset: 0;
-+ ... (74 more added lines; see GitHub link above)
-```
-
-#### 2. `bundles/bloxd.io/chunks/css/146.css` (Changed code · before: `L6-L12` → after: `L106-L162`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcfR106) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcf) · [After (L106-L162)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/146.css#L106-L162) · [Before (L6-L12)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/146.css#L6-L12)
-
-```diff
--   max-width: 100rem;
--   padding-bottom: 4rem
-- }
-- 
-- .StudioPage .StudioPageHeader {
--   align-items: center;
--   display: flex;
-+   max-width: max(60rem, 640px)
-+ }
-+ 
-+ .MemberCoresPage .MemberCoresPageBody .MemberCoresPageTitle {
-+   font-size: 2rem;
-+   font-weight: inherit;
-+   margin: 0
-+ }
-+ 
-+ .MemberCoresPage .MemberCoresPageBody .MemberCoresReturn {
-+   display: flex;
-+   flex-direction: column;
-+   gap: .5rem;
-+   text-align: center
-+ }
-+ 
-+ ... (41 more added lines; see GitHub link above)
-```
-
-#### 3. `bundles/bloxd.io/chunks/css/146.css` (Changed code · before: `L18-L19` → after: `L168-L192`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcfR168) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcf) · [After (L168-L192)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/146.css#L168-L192) · [Before (L18-L19)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/146.css#L18-L19)
-
-```diff
-- .StudioPage .StudioPageHeader .StudioPageTitle {
--   font-size: 2rem;
-+ .MemberCoresPage .MemberCoresSummary .MemberCoresCount {
-+   align-items: baseline;
-+   display: flex;
-+   font-size: max(1.4rem, 13px);
-+   gap: .5rem
-+ }
-+ 
-+ .MemberCoresPage .MemberCoresSummary .MemberCoresCount .MemberCoresCountFree {
-+   align-items: baseline;
-+   color: #ffb914;
-+   font-size: max(2.6rem, 24px)
-+ }
-+ 
-+ .MemberCoresPage .MemberCoresSummary .MemberCoresCount .MemberCoresCountFree .CurrencyIcon {
-+   align-self: center
-+ }
-+ ... (9 more added lines; see GitHub link above)
-```
-
-#### 4. `bundles/bloxd.io/chunks/css/146.css` (Changed code · before: `L23-L24` → after: `L196-L300`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcfR196) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcf) · [After (L196-L300)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/146.css#L196-L300) · [Before (L23-L24)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/146.css#L23-L24)
-
-```diff
-- .StudioPageLoader {
--   display: flex;
-+ .MemberCoresPage .MemberCoresSection .MemberCoresRenewalLink {
-+   align-self: flex-start
-+ }
-+ 
-+ .MemberCoresPage .MemberCoresSection .MemberCoresError {
-+   font-size: max(1.1rem, 12px);
-+   text-align: left
-+ }
-+ 
-+ .MemberCoresPage .MemberCoresSection .MemberCoresList {
-+   display: flex;
-+   flex-direction: column;
-+   gap: .75rem
-+ }
-+ 
-+ .MemberCoresPage .MemberCoresSection .MemberCorePlansRetry {
-+ ... (89 more added lines; see GitHub link above)
-```
-
-#### 5. `bundles/bloxd.io/chunks/css/146.css` (Changed code · before: `L26-L29` → after: `L302-L313`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcfR302) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcf) · [After (L302-L313)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/146.css#L302-L313) · [Before (L26-L29)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/146.css#L26-L29)
-
-```diff
--   padding: 4rem 0
-- }
-- 
-- .StudioPageMessage {
-+   min-width: 0;
-+   overflow-wrap: anywhere;
-+   padding: .6rem .2rem;
-+   text-align: center
-+ }
-+ 
-+ .MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan .MemberCorePlanCount {
-+   color: #ffb914;
-+   font-size: max(2.2rem, 20px)
-+ }
-+ 
-+ .MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan .MemberCorePlanPrice {
-```
-
-#### 6. `bundles/bloxd.io/chunks/css/146.css` (Changed code · before: `L31-L44` → after: `L315-L329`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcfR315) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcf) · [After (L315-L329)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/146.css#L315-L329) · [Before (L31-L44)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/146.css#L31-L44)
-
-```diff
--   font-size: max(1.2rem, 13px);
--   padding: 4rem 0;
--   text-align: center
-- }
-- 
-- .StudioGameList .StudioPageHeader .GoldButton .ButtonBody {
--   font-size: 1rem
-- }
-- 
-- .StudioGameList .StudioGameListStatusChip {
--   background-color: #394980;
--   color: #d2d2d2;
--   display: inline-block;
--   font-size: .85em;
-+   font-size: max(1rem, 11px)
-+ }
-+ 
-+ .MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan .MemberCorePlanPrice .LabelKeepingPriceWholePrice {
-+   white-space: normal
-+ }
-+ 
-+ .MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan.Off .MemberCorePlanCount,
-+ .MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan.Off .MemberCorePlanPrice {
-+   color: inherit
-+ }
-+ 
-+ .MemberCoresPage .MemberCoresSection .MemberCorePlanAction {
-+   align-self: center;
-+   font-size: max(1.5rem, 14px);
-```
-
-#### 7. `bundles/bloxd.io/chunks/css/146.css` (Changed code · before: `L46-L57` → after: `L331-L470`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcfR331) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcf) · [After (L331-L470)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/146.css#L331-L470) · [Before (L46-L57)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/146.css#L46-L57)
-
-```diff
--   padding: .15rem .6rem;
--   white-space: nowrap
-- }
-- 
-- .StudioGameList .StudioGameListStatusChip.StudioGameListStatusChipPublished {
--   background-color: rgba(29, 208, 109, .15);
--   color: #1dd06d
-- }
-- 
-- .StudioGameList .StudioGameListStatusChip.StudioGameListStatusChipTakenDown {
--   background-color: hsla(0, 79%, 68%, .15);
--   color: #f39898
-+   max-width: max(30rem, 400px);
-+   width: 100%
-+ }
-+ 
-+ @media(orientation:portrait)and (max-width:600px) {
-+   .MemberCoresPage .MemberCoresSection .MemberCorePlanAction {
-+     max-width: none
-+   }
-+ }
-+ 
-+ .MemberCoresPage .MemberCoresSection .MemberCorePlanAction .ButtonBody {
-+   white-space: normal
-+ }
-+ 
-+ .MemberCoresGameTiles {
-+   grid-gap: max(1rem, 8px);
-+ ... (124 more added lines; see GitHub link above)
-```
-
-#### 8. `bundles/bloxd.io/chunks/css/146.css` (Changed code · before: `L240-L291` → after: `L648-L673`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcfR648) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcf) · [After (L648-L673)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/146.css#L648-L673) · [Before (L240-L291)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/146.css#L240-L291)
-
-```diff
-- .StudioTable {
--   background-color: #3c4b68;
--   border: 1px solid #101010;
--   box-sizing: border-box;
--   text-align: left
-- }
-- 
-- .StudioTable thead {
--   background-color: #394980
-- }
-- 
-- .StudioTable thead th {
--   color: #adadad;
--   font-size: .85em;
--   font-weight: 800;
--   padding: .75rem 1rem;
-- ... (36 more removed lines; see GitHub link above)
-+ .MemberCoreDelegation {
-+   align-items: center;
-+   background-color: #394980;
-+   border: 2px solid #101010;
-+   display: flex;
++   font-size: max(1.15rem, 13px);
 +   gap: 1.2rem;
-+   padding: 1rem
-+ }
-+ 
-+ @media(orientation:portrait)and (max-width:600px) {
-+   .MemberCoreDelegation {
-+     flex-wrap: wrap
-+   }
-+ }
-+ 
-+ .MemberCoreDelegation.MemberCoreDelegationCompact {
-+ ... (10 more added lines; see GitHub link above)
++   margin-bottom: 1rem;
++   min-height: 0;
++   padding: 1.2rem 1.4rem;
++   text-align: left
 ```
 
-#### 9. `bundles/bloxd.io/chunks/css/146.css` (Changed code · before: `L295-L306` → after: `L676-L706`)
+#### 6. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L83-L87` → after: `L26-L30`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcfR676) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcf) · [After (L676-L706)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/146.css#L676-L706) · [Before (L295-L306)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/146.css#L295-L306)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R26) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L26-L30)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L26-L30) · [Before (L83-L87)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L83-L87)
 
 ```diff
--   position: relative
-- }
-- 
-- .StudioTable .StudioTableGameCell .StudioTableThumbnail .StudioTableThumbnailImage {
--   height: 100%;
--   object-fit: cover;
--   width: 100%
-- }
-- 
-- .StudioTable .StudioTableGameCell .StudioTableThumbnail .StudioTableThumbnailCcu {
--   align-items: center;
--   background-color: rgba(29, 37, 64, .4);
-+   position: relative;
-+   width: 8rem
-+ }
-+ 
-+ @media(pointer:coarse)and (orientation:landscape)and (max-height:500px) {
-+   .MemberCoreDelegation .MemberCoreDelegationImage {
-+     width: max(8rem, 78.2222222222px)
-+   }
-+ }
-+ 
-+ @media(pointer:coarse)and (orientation:portrait)and (max-width:600px) {
-+   .MemberCoreDelegation .MemberCoreDelegationImage {
-+     width: max(8rem, 78.2222222222px)
-+   }
-+ }
-+ 
-+ ... (15 more added lines; see GitHub link above)
+- .StudioAiNextChange {
+-   background-color: rgba(57, 73, 128, .4);
+-   border: 2px solid rgba(255, 185, 20, .35);
+-   margin: .5rem 0 .75rem;
+-   padding: .6rem .9rem
++ .PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText h3 {
++   color: #fff;
++   font-size: max(1.35rem, 15px);
++   line-height: 1.25;
++   margin: 0 0 .4rem
 ```
 
-#### 10. `bundles/bloxd.io/chunks/css/146.css` (Changed code · before: `L308-L325` → after: `L708-L752`)
+#### 7. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L90` → after: `L33`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcfR708) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-b5e6108fe687ac80295c8862441bf38c3c6760786fc33eb5a970887ed0e97bcf) · [After (L708-L752)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/146.css#L708-L752) · [Before (L308-L325)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/146.css#L308-L325)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R33) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L33)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L33) · [Before (L90)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L90)
+
+```diff
+- .StudioAiNextChange h4 {
++ .PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText.CreatorAgreementTextPending {
+```
+
+#### 8. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L92-L126` → after: `L35-L38`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R35) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L35-L38)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L35-L38) · [Before (L92-L126)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L92-L126)
 
 ```diff
 -   display: flex;
--   font-size: 1rem;
--   font-size: max(.7rem, 9px);
--   gap: .3rem;
--   height: 1.7rem;
--   height: auto;
--   justify-content: center;
--   min-width: 2rem;
--   min-width: 0;
--   padding: .05rem .25rem;
--   position: absolute;
--   right: 0;
--   top: 0
+-   font-size: 1.15rem;
+-   gap: .5rem;
+-   margin: 0 0 .35rem
 - }
 - 
-- .StudioTable .StudioTableGameCell .StudioTableGameName {
-- ... (2 more removed lines; see GitHub link above)
-+   font-size: 1.1rem
-+ }
-+ 
-+ .MemberCoreDelegation .MemberCoreDelegationText .MemberCoreDelegationError {
+- .StudioAiNextChange h4 svg {
+-   color: #ffb914
+- }
+- 
+- .StudioAiNextChange>:last-child {
+-   margin-bottom: 0
+- }
+- 
+- .StudioAiNextChange strong {
+-   color: #fff
+- ... (19 more removed lines; see GitHub link above)
++   color: #f6f6f6;
++   justify-content: center;
++   overflow-y: auto;
++   text-align: center
+```
+
+#### 9. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L129-L130` → after: `L41-L44`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R41) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L41-L44)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L41-L44) · [Before (L129-L130)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L129-L130)
+
+```diff
+- .StudioAiNextChangeStep {
+-   margin: .3rem 0
++ .PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText p {
++   color: #f6f6f6;
++   line-height: 1.45;
++   margin: 0
+```
+
+#### 10. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L133-L137` → after: `L47-L48`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R47) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L47-L48)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L47-L48) · [Before (L133-L137)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L133-L137)
+
+```diff
+- .StudioAiNextChangeStep>label {
+-   align-items: flex-start;
+-   cursor: pointer;
+-   display: flex;
+-   gap: .6rem
++ .PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText p+p {
++   margin-top: .6rem
+```
+
+#### 11. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L140-L141` → after: `L51-L52`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R51) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L51-L52)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L51-L52) · [Before (L140-L141)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L140-L141)
+
+```diff
+- .StudioAiNextChangeStep {
+-   --checkbox-colour: #1dd06d
++ .PromptGenericPopup.CreatorAgreementPopup .PromptGenericPopupBodyPrimaryButton {
++   min-width: 12.5em
+```
+
+#### 12. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L144-L146` → after: `L55-L57`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R55) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L55-L57)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L55-L57) · [Before (L144-L146)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L144-L146)
+
+```diff
+- .StudioAiNextChangeStep.StudioAiNextChangeStepDone .StudioAiNextChangeStepText {
+-   color: #adadad;
+-   text-decoration: line-through
++ .PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementError {
 +   color: #f39898;
-+   font-size: 1.1rem
-+ }
-+ 
-+ .MemberCoreDelegation .MemberCoreDelegationActions {
-+   display: flex;
-+   flex-wrap: wrap;
-+   gap: .6rem
-+ }
-+ 
-+ @media(orientation:portrait)and (max-width:600px) {
-+   .MemberCoreDelegation .MemberCoreDelegationActions {
-+ ... (29 more added lines; see GitHub link above)
++   margin-top: .75rem
 ```
 
-## `bloxd.io` · `bundles/bloxd.io/chunks/css/147.css` (bh5xp.f7492d1c → vulf6.a745cd61)
+#### 13. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L149-L151` → after: `L60`)
 
-- **File**: `bundles/bloxd.io/chunks/css/147.css` (16 changed item(s) total)
-- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66)
-
-#### 1. `bundles/bloxd.io/chunks/css/147.css` (Changed code · before: `L1-L11` → after: `L1-L148`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66R1) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66) · [After (L1-L148)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/147.css#L1-L148) · [Before (L1-L11)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/147.css#L1-L11)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R60) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L60)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L60) · [Before (L149-L151)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L149-L151)
 
 ```diff
-- .StudioPage {
--   display: flex;
--   flex-direction: column;
--   gap: 1.5rem;
--   margin: 0 auto;
--   max-width: 100rem;
--   padding-bottom: 4rem
+- .StudioAiAnswerText p.StudioAiNextChangeTarget {
+-   align-items: baseline;
+-   border-top: 1px solid hsla(0, 0%, 96%, .1);
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRows {
+```
+
+#### 14. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L154-L160` → after: `L64-L66`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R64) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L64-L66)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L64-L66) · [Before (L154-L160)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L154-L160)
+
+```diff
+-   margin-top: .5rem;
+-   padding-top: .45rem
 - }
 - 
-- .StudioPage .StudioPageHeader {
+- .StudioAiAnswerText p.StudioAiNextChangeTarget svg {
+-   color: #1dd06d;
+-   flex-shrink: 0
++   list-style: none;
++   margin: 0;
++   padding: 0
+```
+
+#### 15. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L163-L164` → after: `L69-L70`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R69) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L69-L70)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L69-L70) · [Before (L163-L164)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L163-L164)
+
+```diff
+- .StudioAiAnswerText p.StudioAiNextChangeThen {
+-   align-items: baseline;
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow {
++   container-type: inline-size;
+```
+
+#### 16. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L167-L177` → after: `L74`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R74) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L74)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L74) · [Before (L167-L177)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L167-L177)
+
+```diff
+-   margin-top: .5rem
+- }
+- 
+- .StudioAiAnswerText p.StudioAiNextChangeThen svg {
+-   color: #82b3f5;
+-   flex-shrink: 0
+- }
+- 
+- .StudioAiNextChange .StudioAiNextChangeCode {
+-   background-color: #2e3a66;
+-   margin: .5rem 0
++   padding: .8rem 1rem
+```
+
+#### 17. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L180-L182` → after: `L77`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R77) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L77)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L77) · [Before (L180-L182)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L180-L182)
+
+```diff
+- .StudioAiNextChange .StudioAiNextChangeCode .StudioAiTrackLineHeader>span {
 -   align-items: center;
-+ .SchematicPage {
-+   box-sizing: border-box;
-+   display: flex;
-+   flex-direction: column;
-+   position: relative;
-+   width: 100%
-+ }
-+ 
-+ .SchematicPage>* {
-+   flex-shrink: 0
-+ }
-+ 
-+ .SchematicPage.SchematicPagePopupVariant {
-+   height: 70rem;
-+   overflow-x: hidden;
-+   overflow-y: auto
-+ ... (132 more added lines; see GitHub link above)
+-   color: #d2d2d2;
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges {
 ```
 
-#### 2. `bundles/bloxd.io/chunks/css/147.css` (Changed code · before: `L14-L24` → after: `L151-L168`)
+#### 18. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L184-L213` → after: `L79-L80`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66R151) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66) · [After (L151-L168)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/147.css#L151-L168) · [Before (L14-L24)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/147.css#L14-L24)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R79) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L79-L80)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L79-L80) · [Before (L184-L213)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L184-L213)
 
 ```diff
--   gap: 1rem;
--   justify-content: space-between
+-   gap: .4rem
 - }
 - 
-- .StudioPage .StudioPageHeader .StudioPageTitle {
--   font-size: 2rem;
+- .StudioAiNextChange .StudioAiNextChangeCode pre {
+-   font-size: 1.05em
+- }
+- 
+- .StudioAiAnswerText p.StudioAiNextChangeCodeCheck,
+- .StudioAiAnswerText p.StudioAiNextChangeWhere {
+-   font-size: .95em;
+-   margin: .4rem 0 0;
+-   overflow-wrap: anywhere
+- }
+- 
+- .StudioAiAnswerText p.StudioAiNextChangeCodeCheck {
+-   color: #ffd572
+- ... (14 more removed lines; see GitHub link above)
++   flex-wrap: wrap;
++   gap: .35rem
+```
+
+#### 19. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L216` → after: `L83-L84`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R83) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L83-L84)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L83-L84) · [Before (L216)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L216)
+
+```diff
+- .StudioAiNextChangeBasis {
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge {
++   background-color: #394980;
+```
+
+#### 20. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L218-L219` → after: `L86-L89`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R86) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L86-L89)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L86-L89) · [Before (L218-L219)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L218-L219)
+
+```diff
+-   font-size: .9rem;
+-   white-space: normal
++   font-size: max(.95rem, 11px);
++   font-weight: 800;
++   padding: .15rem .6rem;
++   white-space: nowrap
+```
+
+#### 21. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L222-L225` → after: `L92-L95`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R92) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L92-L95)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L92-L95) · [Before (L222-L225)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L222-L225)
+
+```diff
+- .StudioAiCheckPlan {
+-   border: 1px dashed hsla(0, 0%, 96%, .1);
+-   margin-top: .5rem;
+-   padding: .45rem .75rem
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_changePending,
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_pendingReview {
++   background-color: #4c3706;
++   color: #ffd572
+```
+
+#### 22. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L228-L230` → after: `L98-L102`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R98) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L98-L102)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L98-L102) · [Before (L228-L230)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L228-L230)
+
+```diff
+- .StudioAiCheckPlan p {
+-   margin: .2rem 0 0;
+-   overflow-wrap: anywhere
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_changeRejected,
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_disabledByDeveloper,
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_rejected {
++   background-color: #5c1414;
++   color: #f39898
+```
+
+#### 23. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L233` → after: `L105`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R105) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L105)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L105) · [Before (L233)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L233)
+
+```diff
+- .StudioAiCheckPlan p.StudioAiCheckPlanTitle {
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon {
+```
+
+#### 24. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L236-L242` → after: `L109-L113`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R109) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L109-L113)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L109-L113) · [Before (L236-L242)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L236-L242)
+
+```diff
+-   font-weight: 700;
+-   gap: .5rem;
 -   margin: 0
 - }
 - 
-- .StudioPageLoader {
--   display: flex;
-+   gap: .5rem;
-+   padding: .5rem;
-+   position: relative
-+ }
-+ 
-+ .BloxdForm .SectionBody.SectionBodyHasWarning {
-+   --boxEdgeColour: #ffb914;
-+   border-bottom-left-radius: 0;
-+   border-bottom-right-radius: 0
-+ }
-+ 
-+ .BloxdForm .SectionBody .SectionBodyOverlay {
-+   align-items: center;
-+   background-color: transparent;
-+   bottom: 0;
-+   display: flex;
-+ ... (2 more added lines; see GitHub link above)
-```
-
-#### 3. `bundles/bloxd.io/chunks/css/147.css` (Changed code · before: `L26-L29` → after: `L170-L235`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66R170) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66) · [After (L170-L235)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/147.css#L170-L235) · [Before (L26-L29)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/147.css#L26-L29)
-
-```diff
--   padding: 4rem 0
-- }
-- 
-- .StudioPageMessage {
-+   left: 0;
-+   pointer-events: none;
-+   position: absolute;
-+   right: 0;
-+   top: 0;
-+   transition: background-color .2s;
-+   z-index: 2
-+ }
-+ 
-+ .BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlayLoading,
-+ .BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlaySuccess {
-+   background-color: rgba(0, 0, 0, .75);
-+   pointer-events: all
-+ }
-+ 
-+ .BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlaySuccess .svg-inline--fa {
-+ ... (50 more added lines; see GitHub link above)
-```
-
-#### 4. `bundles/bloxd.io/chunks/css/147.css` (Changed code · before: `L31-L62` → after: `L237-L258`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66R237) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66) · [After (L237-L258)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/147.css#L237-L258) · [Before (L31-L62)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/147.css#L31-L62)
-
-```diff
--   font-size: max(1.2rem, 13px);
--   padding: 4rem 0;
--   text-align: center
-- }
-- 
-- .StudioLeaderboard .StudioLeaderboardBanner {
--   background-color: rgba(255, 185, 20, .12);
--   border-left: .2rem solid #ffb914;
--   display: flex;
--   flex-direction: column;
--   font-size: .9rem;
--   gap: .35rem;
--   padding: .75rem 1rem
-- }
-- 
-- .StudioLeaderboard .StudioLeaderboardCategories,
-- ... (16 more removed lines; see GitHub link above)
-+   display: flex;
-+   font-size: 1.2rem;
-+   gap: .4rem;
-+   justify-content: center;
-+   padding: .2rem .5rem
-+ }
-+ 
-+ .LabeledInput .Label.ClickableLabel {
-+   cursor: pointer;
-+   position: relative
-+ }
-+ 
-+ @media(pointer:coarse) {
-+   .LabeledInput .Label.ClickableLabel:before {
-+     content: "";
-+     inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
-+ ... (6 more added lines; see GitHub link above)
-```
-
-#### 5. `bundles/bloxd.io/chunks/css/147.css` (Changed code · before: `L64` → after: `L260-L327`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66R260) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66) · [After (L260-L327)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/147.css#L260-L327) · [Before (L64)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/147.css#L64)
-
-```diff
--   font-size: .85rem
-+   border-bottom-left-radius: 0;
-+   border-top-left-radius: 0;
-+   box-shadow: none;
-+   font-size: 1.2rem;
-+   padding: .5rem;
-+   text-align: left
-+ }
-+ 
-+ .LabeledInput input[type=number] {
-+   width: 7rem
-+ }
-+ 
-+ .LabeledInput .BloxdDropdownControl {
-+   align-items: center;
-+   background-color: #2e3a66;
-+   border-bottom-left-radius: 0;
-+ ... (52 more added lines; see GitHub link above)
-```
-
-#### 6. `bundles/bloxd.io/chunks/css/147.css` (Changed code · before: `L68-L74` → after: `L331-L337`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66R331) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66) · [After (L331-L337)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/147.css#L331-L337) · [Before (L68-L74)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/147.css#L68-L74)
-
-```diff
--   .StudioLeaderboard .StudioLeaderboardOwner .ProfilePreview:hover {
--     background-color: #394980
--   }
-- }
-- 
-- .StudioLeaderboard .StudioLeaderboardOwner .ProfilePreview.pad-focused {
--   background-color: #394980
-+   .PluginCard:hover {
-+     scale: 1.03
-+   }
-+ }
-+ 
-+ .PluginCard.pad-focused {
-+   scale: 1.03
-```
-
-#### 7. `bundles/bloxd.io/chunks/css/147.css` (Changed code · before: `L78-L97` → after: `L341-L360`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66R341) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66) · [After (L341-L360)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/147.css#L341-L360) · [Before (L78-L97)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/147.css#L78-L97)
-
-```diff
--   .StudioLeaderboard .StudioLeaderboardOwner .ProfilePreview:active {
--     background-color: #394980
--   }
-- }
-- 
-- .StudioLeaderboard .StudioLeaderboardOwner .ProfilePreviewLeft {
--   transform: none
-- }
-- 
-- .StudioLeaderboard .StudioLeaderboardEngagementScore {
--   font-weight: 800
-- }
-- 
-- .StudioLeaderboard .StudioLeaderboardPosition {
--   color: #d2d2d2;
--   font-weight: 800;
-- ... (4 more removed lines; see GitHub link above)
-+   .PluginCard:active {
-+     scale: 1.03
-+   }
-+ }
-+ 
-+ .PluginCard.PluginCardDisabledForm {
-+   filter: brightness(.6);
-+   pointer-events: none
-+ }
-+ 
-+ .PluginCard .PluginCardIcon {
-+   align-items: center;
-+   display: flex;
+- .StudioAiCheckPlan p.StudioAiCheckPlanTitle svg {
+-   color: #1dd06d
 +   flex-shrink: 0;
-+   height: 4rem;
++   height: max(3.6rem, 40px);
++   image-rendering: pixelated;
 +   justify-content: center;
-+ ... (4 more added lines; see GitHub link above)
++   width: max(3.6rem, 40px)
 ```
 
-#### 8. `bundles/bloxd.io/chunks/css/147.css` (Changed code · before: `L99` → after: `L362`)
+#### 25. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L245-L247` → after: `L116-L119`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66R362) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66) · [After (L362)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/147.css#L362) · [Before (L99)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/147.css#L99)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R116) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L116-L119)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L116-L119) · [Before (L245-L247)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L245-L247)
 
 ```diff
--   height: 1.5rem;
-+   height: 100%;
+- .StudioAiCheckPlan p.StudioAiCheckPlanOneLine {
+-   align-items: baseline;
+-   font-weight: inherit
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>.TintedImage,
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>img {
++   height: 80%;
++   width: 80%
 ```
 
-#### 9. `bundles/bloxd.io/chunks/css/147.css` (Changed code · before: `L104-L126` → after: `L367-L691`)
+#### 26. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L250-L251` → after: `L122-L123`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66R367) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66) · [After (L367-L691)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/147.css#L367-L691) · [Before (L104-L126)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/147.css#L104-L126)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R122) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L122-L123)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L122-L123) · [Before (L250-L251)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L250-L251)
 
 ```diff
--   margin-right: .4rem;
--   vertical-align: -.35rem;
--   width: 1.5rem
-- }
-- 
-- .StudioLeaderboard .StudioLeaderboardPosition.StudioLeaderboardTopPosition {
--   color: var(--studioTopRankColour)
-- }
-- 
-- .StudioLeaderboard .StudioLeaderboardPosition.StudioLeaderboardTopPosition.StudioLeaderboardTopPosition1 {
--   --studioTopRankColour: #5ce1d8
-- }
-- 
-- .StudioLeaderboard .StudioLeaderboardPosition.StudioLeaderboardTopPosition.StudioLeaderboardTopPosition2 {
--   --studioTopRankColour: #ffb914
-- }
-- ... (7 more removed lines; see GitHub link above)
-+   object-fit: contain;
-+   width: 100%
-+ }
-+ 
-+ .PluginCard .PluginCardBody {
-+   display: flex;
-+   flex: 1 1 auto;
-+   flex-direction: column;
-+   gap: .15rem;
-+   min-width: 0;
-+   text-align: left
-+ }
-+ 
-+ .PluginCard .PluginCardTitle {
-+   color: #f6f6f6;
-+   font-size: 1.2rem;
-+ ... (309 more added lines; see GitHub link above)
+- .StudioAiCheckPlan p.StudioAiCheckPlanOneLine svg {
+-   flex-shrink: 0
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>img {
++   object-fit: contain
 ```
 
-#### 10. `bundles/bloxd.io/chunks/css/147.css` (Changed code · before: `L128-L142` → after: `L693-L727`)
+#### 27. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L254-L256` → after: `L126-L127`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66R693) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66) · [After (L693-L727)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/147.css#L693-L727) · [Before (L128-L142)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/147.css#L128-L142)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R126) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L126-L127)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L126-L127) · [Before (L254-L256)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L254-L256)
 
 ```diff
--   max-height: 75vh;
--   max-width: 55rem;
--   min-width: 40rem;
--   text-align: left
-- }
-- 
-- .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupBody {
--   display: flex;
--   flex-direction: column;
--   gap: .5rem;
--   overflow-y: auto
-- }
-- 
-- .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupSubtitle {
+- .StudioAiCheckPlan p.StudioAiCheckPlanUndo {
 -   color: #d2d2d2;
-+   justify-content: flex-start
-+ }
-+ 
-+ .PublishButtonContainer .ButtonBody {
-+   padding: .5rem 1rem
-+ }
-+ 
-+ .PublishButtonContainer .ButtonBody .fa-info-circle {
-+   color: #d2d2d2
-+ }
-+ 
-+ .PublishButtonContainer .SecondaryButton {
-+   font-size: 1rem
-+ }
-+ 
-+ .PublishButtonContainer .LogoLoader {
-+ ... (19 more added lines; see GitHub link above)
+-   font-size: .95em
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>.TintedImage {
++   transform: translateZ(0)
 ```
 
-#### 11. `bundles/bloxd.io/chunks/css/147.css` (Changed code · before: `L144-L164` → after: `L729-L754`)
+#### 28. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L259-L263` → after: `L130-L133`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66R729) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66) · [After (L729-L754)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/147.css#L729-L754) · [Before (L144-L164)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/147.css#L144-L164)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R130) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L130-L133)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L130-L133) · [Before (L259-L263)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L259-L263)
+
+```diff
+- .StudioAiAnswerText .StudioAiDataFacts {
+-   background-color: rgba(57, 73, 128, .4);
+-   border-left: .3rem solid #82b3f5;
+-   margin: .6rem 0;
+-   padding: .45rem .75rem
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>.svg-inline--fa {
++   color: #f6f6f6;
++   height: 55%;
++   width: 55%
+```
+
+#### 29. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L266` → after: `L136`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R136) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L136)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L136) · [Before (L266)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L266)
+
+```diff
+- .StudioAiAnswerText .StudioAiDataFacts p.StudioAiDataFactsTitle {
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductSaleActions {
+```
+
+#### 30. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L269-L288` → after: `L139-L140`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R139) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L139-L140)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L139-L140) · [Before (L269-L288)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L269-L288)
 
 ```diff
 -   font-weight: 700;
--   margin: 1rem 0 0
+-   gap: .5rem;
+-   margin: 0
 - }
 - 
-- .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupSubtitle.Hidden {
--   display: none
+- .StudioAiAnswerText .StudioAiDataFacts p.StudioAiDataFactsTitle svg {
+-   color: #82b3f5
 - }
 - 
-- .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupSchematicListContainer {
--   --boxEdgeColour: #2e3a66;
--   border-width: 2px;
--   box-sizing: border-box;
--   overflow-y: auto;
--   padding: .5rem;
--   width: 100%
-- }
-- ... (5 more removed lines; see GitHub link above)
-+   padding: .1rem .6rem .4rem;
-+   text-shadow: 0 0 0 #000
-+ }
-+ 
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup {
-+   width: 56rem
-+ }
-+ 
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .PopupHeader {
-+   margin-bottom: .85rem
-+ }
-+ 
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicThumbnailPopup .ThumbnailUploaderInner {
-+   position: relative
-+ }
-+ 
-+ ... (10 more added lines; see GitHub link above)
-```
-
-#### 12. `bundles/bloxd.io/chunks/css/147.css` (Changed code · before: `L173-L181` → after: `L1189-L1283`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66R1189) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66) · [After (L1189-L1283)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/147.css#L1189-L1283) · [Before (L173-L181)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/147.css#L173-L181)
-
-```diff
-- .SchematicImageContainer .LogoLoaderOuter {
--   border-color: #a4a4a4 #f6f6f6 #f6f6f6
+- .StudioAiAnswerText .StudioAiDataFacts ul {
+-   margin: .2rem 0 0
 - }
 - 
-- .SchematicImageContainer .SchematicImage {
--   background-position: 50%;
--   background-repeat: no-repeat;
--   background-size: cover;
--   height: 100%;
-+ .SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailGridItem .ThumbnailDefaultLabel {
-+   font-weight: 800
-+ }
-+ 
-+ .SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailGridItem .ThumbnailPendingLabel {
-+   color: #ffb914
-+ }
-+ 
-+ .SchematicPage .ThumbnailSection .ThumbnailGrid .ThumbnailGridItem .ThumbnailDeleteButton {
-+   font-size: .7rem;
-+   position: absolute;
-+   right: .2rem;
-+   top: calc(.2rem + var(--boxOffset, 0px));
-+   z-index: 4
-+ }
-+ 
-+ ... (79 more added lines; see GitHub link above)
-```
-
-#### 13. `bundles/bloxd.io/chunks/css/147.css` (Changed code · before: `L184-L196` → after: `L1289-L1295`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66R1289) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66) · [After (L1289-L1295)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/147.css#L1289-L1295) · [Before (L184-L196)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/147.css#L184-L196)
-
-```diff
--   top: 0;
--   width: 100%
+- .StudioAiAnswerText .StudioAiDataFacts li {
+-   overflow-wrap: anywhere
 - }
-- 
-- .SchematicImageContainer .SchematicImage.SchematicImageFadeIn {
--   animation-duration: .3s;
--   animation-fill-mode: backwards;
--   animation-iteration-count: 1;
--   animation-name: fadeIn;
--   isolation: isolate
-- }
-- 
-- .SchematicImageContainer .SchematicImageError {
-+   text-align: start;
-+   text-overflow: ellipsis;
-+   white-space: nowrap;
-+   z-index: 2
-+ }
-+ 
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.ThumbnailDeleteConfirmPopup .ThumbnailDeleteConfirm .ThumbnailDeleteConfirmSubtitle {
-```
-
-#### 14. `bundles/bloxd.io/chunks/css/147.css` (Changed code · before: `L198-L224` → after: `L1297-L1303`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66R1297) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66) · [After (L1297-L1303)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/147.css#L1297-L1303) · [Before (L198-L224)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/147.css#L198-L224)
-
-```diff
--   opacity: .4
-- }
-- 
-- .Table {
--   border-collapse: collapse;
--   width: 100%
-- }
-- 
-- .StudioLeaderboardEarnings {
--   white-space: nowrap
-- }
-- 
-- .StudioLeaderboardEarnings .StudioLeaderboardEarningsTotal {
--   font-weight: 800
-- }
-- 
-- ... (11 more removed lines; see GitHub link above)
-+   font-size: 1rem;
-+   text-align: center
-+ }
-+ 
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.ThumbnailDeleteConfirmPopup .ThumbnailDeleteConfirm .ThumbnailDeleteConfirmButtons {
-+   display: flex;
-+   gap: .75rem
-```
-
-#### 15. `bundles/bloxd.io/chunks/css/147.css` (Changed code · before: `L326-L398` → after: `L1405-L1412`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66R1405) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66) · [After (L1405-L1412)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/147.css#L1405-L1412) · [Before (L326-L398)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/147.css#L326-L398)
-
-```diff
-- .StudioTable {
--   background-color: #3c4b68;
--   border: 1px solid #101010;
--   box-sizing: border-box;
--   text-align: left
-- }
-- 
-- .StudioTable thead {
--   background-color: #394980
-- }
-- 
-- .StudioTable thead th {
--   color: #adadad;
--   font-size: .85em;
--   font-weight: 800;
--   padding: .75rem 1rem;
-- ... (57 more removed lines; see GitHub link above)
-+ .SchematicPage .TexturePackSection .TexturePackList {
-+   grid-gap: .6rem;
-+   display: grid;
-+   gap: .6rem;
-+   grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr))
-+ }
-+ 
-+ .SchematicPage .TexturePackSection .TexturePackList .TexturePack {
-```
-
-#### 16. `bundles/bloxd.io/chunks/css/147.css` (Changed code · before: `L400-L411` → after: `L1414-L1438`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66R1414) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-a3e59919c6015bdfe00d8b9b2dead3b2c732feafefecfd90e3c01a7d99195e66) · [After (L1414-L1438)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/147.css#L1414-L1438) · [Before (L400-L411)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/147.css#L400-L411)
-
-```diff
--   justify-content: center;
--   min-width: 2rem;
--   min-width: 0;
--   padding: .05rem .25rem;
--   position: absolute;
--   right: 0;
--   top: 0
-- }
-- 
-- .StudioTable .StudioTableGameCell .StudioTableGameName {
--   font-weight: 800
-- }
-+   width: auto
-+ }
-+ 
-+ .SchematicPage .TexturePackSection .TexturePackList .TexturePack .TexturePackName {
-+   font-size: .95rem
-+ }
-+ 
-+ .SchematicPage .TexturePackSection .TexturePackList .TexturePack .TexturePackAuthor {
-+   display: none
-+ }
-+ 
-+ .LabeledInput.GameCategory .GameCategoryOptions {
-+   align-items: center;
-+   border-bottom-left-radius: 0;
-+   border-top-left-radius: 0;
-+   display: flex;
-+ ... (9 more added lines; see GitHub link above)
-```
-
-## `bloxd.io` · `bundles/bloxd.io/chunks/css/148.css` (bh5xp.f7492d1c → vulf6.a745cd61)
-
-- **File**: `bundles/bloxd.io/chunks/css/148.css` (19 changed item(s) total)
-- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5)
-
-#### 1. `bundles/bloxd.io/chunks/css/148.css` (Changed code · before: `L1-L6` → after: `L1-L29`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5R1) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5) · [After (L1-L29)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/148.css#L1-L29) · [Before (L1-L6)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/148.css#L1-L6)
-
-```diff
-- .Table {
--   border-collapse: collapse;
--   width: 100%
-- }
-- 
-- .MatchStat {
-+ .BloxdForm .SectionTitle {
-+   color: #d2d2d2;
-+   font-size: 1rem;
-+   padding-bottom: .5rem;
-+   text-align: left
-+ }
-+ 
-+ .BloxdForm .SectionBody {
-+   --boxEdgeColour: #2e3a66;
-+   align-items: center;
-+   border-width: 2px;
-+   display: flex;
+- ... (4 more removed lines; see GitHub link above)
 +   flex-wrap: wrap;
-+   gap: .5rem;
-+   padding: .5rem;
-+   position: relative
-+ ... (13 more added lines; see GitHub link above)
++   gap: .6rem .8rem
 ```
 
-#### 2. `bundles/bloxd.io/chunks/css/148.css` (Changed code · before: `L8-L249` → after: `L31`)
+#### 31. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L291-L294` → after: `L143-L145`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5R31) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5) · [After (L31)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/148.css#L31) · [Before (L8-L249)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/148.css#L8-L249)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R143) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L143-L145)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L143-L145) · [Before (L291-L294)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L291-L294)
 
 ```diff
--   padding: .35rem .5rem
-- }
-- 
-- .MatchStat,
-- .MatchStat b {
--   align-items: center;
--   display: flex
-- }
-- 
-- .MatchStat b {
--   gap: .3rem
-- }
-- 
-- .MatchStat b.Gold {
--   color: #ffb914
-- }
-- ... (226 more removed lines; see GitHub link above)
-+   gap: .5rem;
+- .StudioAiAnswerText .StudioAiDataFacts.StudioAiAlsoInData {
+-   background-color: transparent;
+-   border-left-color: hsla(0, 0%, 96%, .1);
+-   margin-top: -.3rem
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductSaleActions .NewButton,
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductSaleActions .SecondaryButton {
++   font-size: max(1.05rem, 12px)
 ```
 
-#### 3. `bundles/bloxd.io/chunks/css/148.css` (Changed code · before: `L255-L261` → after: `L37-L174`)
+#### 32. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L297-L299` → after: `L148`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5R37) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5) · [After (L37-L174)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/148.css#L37-L174) · [Before (L255-L261)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/148.css#L255-L261)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R148) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L148)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L148) · [Before (L297-L299)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L297-L299)
 
 ```diff
--   top: .6rem;
--   z-index: 6
+- .StudioAiAnswerText .StudioAiDataFacts.StudioAiAlsoInData p.StudioAiDataFactsTitle svg {
+-   color: #d2d2d2
 - }
-- 
-- .LobbyStatusContainer .LobbyStatus {
--   align-items: center;
--   color: #fff;
-+   top: 0;
-+   transition: background-color .2s;
-+   z-index: 2
-+ }
-+ 
-+ .BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlayLoading,
-+ .BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlaySuccess {
-+   background-color: rgba(0, 0, 0, .75);
-+   pointer-events: all
-+ }
-+ 
-+ .BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlaySuccess .svg-inline--fa {
-+   color: #ffb914;
-+   font-size: 3rem
-+ }
-+ 
-+ ... (122 more added lines; see GitHub link above)
++ @media(pointer:coarse) {
 ```
 
-#### 4. `bundles/bloxd.io/chunks/css/148.css` (Changed code · before: `L264-L401` → after: `L177-L212`)
+#### 33. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L301-L303` → after: `L150-L155`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5R177) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5) · [After (L177-L212)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/148.css#L177-L212) · [Before (L264-L401)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/148.css#L264-L401)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R150) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L150-L155)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L150-L155) · [Before (L301-L303)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L301-L303)
 
 ```diff
--   font-weight: 800;
--   gap: .35rem;
--   max-width: 60vw
-- }
-- 
-- .LobbyStatusContainer .LobbyStatus .LobbyCountdown,
-- .LobbyStatusContainer .LobbyStatus .LobbyStatusRow {
--   align-items: center;
--   display: flex
-- }
-- 
-- .LobbyStatusContainer .LobbyStatus .LobbyCountdown {
--   gap: .6rem;
--   padding: .2rem 1rem
-- }
-- 
-- ... (122 more removed lines; see GitHub link above)
-+   max-height: 90vh;
-+   max-height: 90dvh;
-+   overflow: hidden;
-+   position: relative
-+ }
-+ 
-+ @media(orientation:portrait)and (max-width:600px) {
-+   .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup {
+- .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents {
+-   background-color: transparent;
+-   border-left-color: hsla(0, 0%, 96%, .1)
++   .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductSaleActions .NewButton,
++   .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductSaleActions .SecondaryButton {
 +     box-sizing: border-box;
-+     max-width: none;
-+     width: calc(100vw - 2rem)
++     min-height: 44px;
++     min-width: 44px
 +   }
-+ }
-+ 
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby {
-+   display: flex;
-+ ... (20 more added lines; see GitHub link above)
 ```
 
-#### 5. `bundles/bloxd.io/chunks/css/148.css` (Changed code · before: `L487-L514` → after: `L216`)
+#### 34. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L306` → after: `L158`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5R216) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5) · [After (L216)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/148.css#L216) · [Before (L487-L514)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/148.css#L487-L514)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R158) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L158)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L158) · [Before (L306)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L306)
 
 ```diff
--   gap: .5rem;
--   overflow-y: auto
-- }
-- 
-- .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupSubtitle {
--   color: #d2d2d2;
--   font-size: 1rem;
+- .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents>summary.StudioAiDataFactsTitle {
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain {
+```
+
+#### 35. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L310-L316` → after: `L161-L162`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R161) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L161-L162)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L161-L162) · [Before (L310-L316)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L310-L316)
+
+```diff
 -   font-weight: 700;
--   margin: 1rem 0 0
+-   gap: .5rem;
+-   list-style: none
 - }
 - 
-- .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupSubtitle.Hidden {
+- .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents>summary.StudioAiDataFactsTitle::-webkit-details-marker {
 -   display: none
-- }
-- 
-- .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupSchematicListContainer {
-- ... (12 more removed lines; see GitHub link above)
-+   gap: 4rem;
++   flex-wrap: wrap;
++   gap: .6rem 1rem
 ```
 
-#### 6. `bundles/bloxd.io/chunks/css/148.css` (Changed code · before: `L520-L534` → after: `L224-L319`)
+#### 36. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L319-L320` → after: `L165-L167`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5R224) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5) · [After (L224-L319)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/148.css#L224-L319) · [Before (L520-L534)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/148.css#L520-L534)
-
-```diff
--   z-index: 1
-- }
-- 
-- .SchematicImageContainer .LogoLoaderOuter {
--   border-color: #a4a4a4 #f6f6f6 #f6f6f6
-- }
-- 
-- .SchematicImageContainer .SchematicImage {
--   background-position: 50%;
--   background-repeat: no-repeat;
--   background-size: cover;
--   height: 100%;
--   left: 0;
--   position: absolute;
--   top: 0;
-+   z-index: 10
-+ }
-+ 
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbySuccessOverlay .CreateCustomLobbySuccessTitle {
-+   align-items: center;
-+   animation-delay: .2s;
-+   background-color: rgba(179, 130, 14, .2);
-+   color: #ffb914;
-+   display: flex;
-+   font-size: 12rem;
-+   height: 14rem;
-+   justify-content: center;
-+   position: relative;
-+   text-align: left;
-+   width: 14rem
-+ }
-+ ... (80 more added lines; see GitHub link above)
-```
-
-#### 7. `bundles/bloxd.io/chunks/css/148.css` (Changed code · before: `L538-L593` → after: `L323-L366`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5R323) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5) · [After (L323-L366)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/148.css#L323-L366) · [Before (L538-L593)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/148.css#L538-L593)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R165) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L165-L167)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L165-L167) · [Before (L319-L320)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L319-L320)
 
 ```diff
-- .SchematicImageContainer .SchematicImage.SchematicImageFadeIn {
--   animation-duration: .3s;
--   animation-fill-mode: backwards;
--   animation-iteration-count: 1;
--   animation-name: fadeIn;
--   isolation: isolate
-- }
-- 
-- .SchematicImageContainer .SchematicImageError {
--   color: #d2d2d2;
--   opacity: .4
-- }
-- 
-- .MapVoteStrip .MapVoteCards[hidden] {
--   display: none
-- }
-- ... (40 more removed lines; see GitHub link above)
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby:not(.AdvancedMode) .NameInput .TextInput {
-+   flex: 1 1 auto
-+ }
-+ 
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby:not(.AdvancedMode) .NameInput .Label,
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby:not(.AdvancedMode) .NameInput .TextInput {
-+   font-size: 2rem
-+ }
-+ 
-+ @media(orientation:portrait)and (max-width:600px) {
-+ 
-+   .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby:not(.AdvancedMode) .NameInput .Label,
-+   .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby:not(.AdvancedMode) .NameInput .TextInput {
-+     font-size: 1.6rem
-+   }
-+ }
-+ ... (28 more added lines; see GitHub link above)
-```
-
-#### 8. `bundles/bloxd.io/chunks/css/148.css` (Changed code · before: `L597` → after: `L370`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5R370) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5) · [After (L370)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/148.css#L370) · [Before (L597)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/148.css#L597)
-
-```diff
--   .MapVoteStrip .MapVoteHeader .MapAddHeaderButton:before {
-+   .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyAdvancedToggle .ClickableOtherInput:before {
-```
-
-#### 9. `bundles/bloxd.io/chunks/css/148.css` (Changed code · before: `L604-L884` → after: `L377-L385`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5R377) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5) · [After (L377-L385)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/148.css#L377-L385) · [Before (L604-L884)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/148.css#L604-L884)
-
-```diff
-- .MapVoteStrip .MapVoteHeader .MapAddHeaderButton:disabled {
--   cursor: default;
--   opacity: .7
-- }
-- 
-- @media(hover:hover) {
--   .MapVoteStrip .MapVoteHeader .MapAddHeaderButton:hover {
--     background: #171d33
--   }
-- }
-- 
-- .MapVoteStrip .MapVoteHeader .MapAddHeaderButton.pad-focused {
--   background: #171d33
-- }
-- 
-- @media(hover:none) {
-- ... (265 more removed lines; see GitHub link above)
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyError {
-+   flex-basis: 100%
-+ }
-+ 
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyButton {
-+   align-items: center;
-+   display: inline-flex;
-+   height: 3rem;
-+   justify-content: center
-```
-
-#### 10. `bundles/bloxd.io/chunks/css/148.css` (Changed code · before: `L888` → after: `L389`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5R389) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5) · [After (L389)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/148.css#L389) · [Before (L888)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/148.css#L888)
-
-```diff
--   .MapVoteStrip .MapVoteHeader .MapVoteHide:before {
-+   .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyButton:before {
-```
-
-#### 11. `bundles/bloxd.io/chunks/css/148.css` (Changed code · before: `L896-L902` → after: `L452-L458`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5R452) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5) · [After (L452-L458)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/148.css#L452-L458) · [Before (L896-L902)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/148.css#L896-L902)
-
-```diff
--   .MapVoteStrip .MapVoteHeader .MapVoteHide:hover {
--     color: #fff
--   }
-- }
-- 
-- .MapVoteStrip .MapVoteHeader .MapVoteHide.pad-focused {
--   color: #fff
-+   .PluginCard:hover {
-+     scale: 1.03
-+   }
-+ }
-+ 
-+ .PluginCard.pad-focused {
-+   scale: 1.03
-```
-
-#### 12. `bundles/bloxd.io/chunks/css/148.css` (Changed code · before: `L906-L912` → after: `L462-L496`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5R462) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5) · [After (L462-L496)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/148.css#L462-L496) · [Before (L906-L912)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/148.css#L906-L912)
-
-```diff
--   .MapVoteStrip .MapVoteHeader .MapVoteHide:active {
--     color: #fff
--   }
-- }
-- 
-- .MapVoteStrip .MapVoteHeader .ShopHyperOffer {
--   flex: 0 1 auto;
-+   .PluginCard:active {
-+     scale: 1.03
-+   }
-+ }
-+ 
-+ .PluginCard.PluginCardDisabledForm {
-+   filter: brightness(.6);
-+   pointer-events: none
-+ }
-+ 
-+ .PluginCard .PluginCardIcon {
-+   align-items: center;
-+   display: flex;
-+   flex-shrink: 0;
-+   height: 4rem;
-+   justify-content: center;
-+ ... (19 more added lines; see GitHub link above)
-```
-
-#### 13. `bundles/bloxd.io/chunks/css/148.css` (Changed code · before: `L914-L958` → after: `L498-L505`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5R498) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5) · [After (L498-L505)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/148.css#L498-L505) · [Before (L914-L958)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/148.css#L914-L958)
-
-```diff
--   position: relative
-- }
-- 
-- @media(pointer:coarse) {
--   .MapVoteStrip .MapVoteHeader .ShopHyperOffer:before {
--     content: "";
--     inset: min(0px, (100% - 44px)/2) max(.7em/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
--     position: absolute
--   }
-- }
-- 
-- @container mapVoteStrip (max-width: 33em) {
--   .MapVoteStrip .MapVoteHeader:has(.ShopHyperOffer) {
--     grid-row-gap: 0;
--     display: grid;
--     grid-template-columns: minmax(0, 1fr) auto;
-- ... (29 more removed lines; see GitHub link above)
-+   text-align: left
-+ }
-+ 
-+ .PluginCard .PluginCardTitle {
-+   color: #f6f6f6;
-+   font-size: 1.2rem;
-+   font-weight: 700;
-+   overflow-x: hidden;
-```
-
-#### 14. `bundles/bloxd.io/chunks/css/148.css` (Changed code · before: `L963-L1234` → after: `L510-L517`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5R510) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5) · [After (L510-L517)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/148.css#L510-L517) · [Before (L963-L1234)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/148.css#L963-L1234)
-
-```diff
-- .MapVoteStrip .MapVoteCards {
--   grid-gap: .5em;
--   display: grid;
--   gap: .5em;
--   grid-template-columns: repeat(var(--map-cards), minmax(0, 1fr));
--   padding: .5em
-- }
-- 
-- .MapVoteStrip.Touch {
--   --vote-width: min(48rem, 46vw);
--   font-size: max(1rem, 11px)
-- }
-- 
-- @media(orientation:portrait) {
--   .MapVoteStrip.Touch {
--     --vote-width: 94vw
-- ... (256 more removed lines; see GitHub link above)
-+ .PluginCard .PluginCardDescription {
-+   -webkit-line-clamp: 2;
-+   -webkit-box-orient: vertical;
-+   color: #d2d2d2;
-+   display: -webkit-box;
-+   font-size: .75rem;
-+   overflow-x: hidden;
-+   overflow-y: hidden;
-```
-
-#### 15. `bundles/bloxd.io/chunks/css/148.css` (Changed code · before: `L1236-L1339` → after: `L519-L523`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5R519) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5) · [After (L519-L523)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/148.css#L519-L523) · [Before (L1236-L1339)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/148.css#L1236-L1339)
-
-```diff
--   text-transform: uppercase;
--   top: 50%;
--   transform: translate(-50%, -50%);
--   transition: opacity .12s;
--   white-space: nowrap
-- }
-- 
-- .MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardMutation,
-- .MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardNew {
--   font-size: .75em;
--   font-weight: 900;
--   left: .4em;
--   padding: .05em .4em;
--   position: absolute
-- }
-- 
-- ... (88 more removed lines; see GitHub link above)
-+   white-space: nowrap;
-+   white-space: normal
-+ }
-+ 
-+ .PluginCard .PluginCardToggleLabel {
-```
-
-#### 16. `bundles/bloxd.io/chunks/css/148.css` (Changed code · before: `L1342-L1369` → after: `L526`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5R526) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5) · [After (L526)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/148.css#L526) · [Before (L1342-L1369)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/148.css#L1342-L1369)
-
-```diff
--   font-size: .8em;
--   font-variant-numeric: tabular-nums;
--   margin-left: auto
-- }
-- 
-- .MapVoteChip {
--   align-items: center;
--   color: #fff;
--   cursor: pointer;
--   display: flex;
--   font-size: max(1rem, 10px);
--   gap: .6rem;
--   margin: 0 0 var(--over-keys-lift, 0);
--   padding: .35rem .8rem;
--   pointer-events: auto;
--   position: relative
-- ... (12 more removed lines; see GitHub link above)
-+   font-size: 1rem;
-```
-
-#### 17. `bundles/bloxd.io/chunks/css/148.css` (Changed code · before: `L1373-L1475` → after: `L530-L536`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5R530) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5) · [After (L530-L536)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/148.css#L530-L536) · [Before (L1373-L1475)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/148.css#L1373-L1475)
-
-```diff
-- .MapVoteChip .MapVoteChipVote {
--   font-weight: 800
-- }
-- 
-- .MapVoteChip .MapVoteChipShop {
--   align-items: center;
--   border-left: 1px solid hsla(0, 0%, 96%, .1);
--   color: #d2d2d2;
--   display: flex;
--   font-size: .85em;
--   gap: .4rem;
--   padding-left: .6rem
-- }
-- 
-- @media(hover:hover) {
--   .MapVoteChip:hover {
-- ... (87 more removed lines; see GitHub link above)
-+ .PluginCard.PluginCardEnabled {
-+   --boxBackground: rgba(255, 185, 20, .2);
-+   --boxEdgeColour: #ffb914
-+ }
-+ 
-+ .PluginCard.PluginCardEnabled .PluginCardToggleLabel {
-+   color: #ffb914
-```
-
-#### 18. `bundles/bloxd.io/chunks/css/148.css` (Changed code · before: `L1577-L1596` → after: `L638-L641`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5R638) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5) · [After (L638-L641)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/148.css#L638-L641) · [Before (L1577-L1596)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/148.css#L1577-L1596)
-
-```diff
-- .MatchDeathCard {
--   --team: #f39898;
--   --cardWidth: 36rem;
--   display: flex;
--   flex-direction: column;
--   font-size: 1rem;
--   gap: .6rem;
--   text-align: left;
--   width: min(var(--cardWidth), 90vw)
-- }
-- 
-- @media(min-width:926px) {
--   .MatchDeathCard {
--     width: clamp(22rem, 100vw - 2*(300px + 2rem) - 2rem - 8px, var(--cardWidth))
--   }
-- }
-- ... (4 more removed lines; see GitHub link above)
-+ .BloxdForm.GamemodeForm .SectionBody,
-+ .BloxdForm.MapTypeForm .SectionBody {
-+   grid-gap: .5rem;
-+   align-items: stretch;
-```
-
-#### 19. `bundles/bloxd.io/chunks/css/148.css` (Changed code · before: `L1598-L1656` → after: `L643-L755`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5R643) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-ec94bd5bc8a24acf16ac858be3c198e224163c1ca88e9448dbff06f1ba68d1a5) · [After (L643-L755)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/148.css#L643-L755) · [Before (L1598-L1656)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/148.css#L1598-L1656)
-
-```diff
--   gap: .9em;
--   grid-template-columns: auto minmax(0, 1fr) auto;
--   padding: .7em .9em
-- }
-- 
-- .MatchDeathCard .MatchDeathKiller .MatchCountdownRing {
--   height: 4.4em;
--   width: 4.4em
-- }
-- 
-- .MatchDeathCard .MatchDeathKiller .MatchCountdownRing b {
--   font-size: 1.8em
-- }
-- 
-- .MatchDeathCard .MatchDeathHead {
--   display: grid;
-- ... (43 more removed lines; see GitHub link above)
-+   gap: .5rem;
-+   grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr))
-+ }
-+ 
-+ .BloxdForm.GamemodeForm .SectionBody .MapType,
-+ .BloxdForm.GamemodeForm .SectionBody .WorldGamemode,
-+ .BloxdForm.MapTypeForm .SectionBody .MapType,
-+ .BloxdForm.MapTypeForm .SectionBody .WorldGamemode {
-+   background: none;
-+   border: 3px solid transparent;
-+   box-sizing: content-box;
-+   color: inherit;
-+   cursor: pointer;
-+   font: inherit;
-+   letter-spacing: inherit;
-+   line-height: inherit;
-+ ... (97 more added lines; see GitHub link above)
-```
-
-## `bloxd.io` · `bundles/bloxd.io/chunks/css/152.css` (bh5xp.f7492d1c → vulf6.a745cd61)
-
-- **File**: `bundles/bloxd.io/chunks/css/152.css` (15 changed item(s) total)
-- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4)
-
-#### 1. `bundles/bloxd.io/chunks/css/152.css` (Changed code · before: `L1` → after: `L1`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4R1) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4) · [After (L1)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/152.css#L1) · [Before (L1)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/152.css#L1)
-
-```diff
-- .SchematicPage {
-+ .LobbyManage {
-```
-
-#### 2. `bundles/bloxd.io/chunks/css/152.css` (Changed code · before: `L9-L14` → after: `L421-L556`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4R421) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4) · [After (L421-L556)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/152.css#L421-L556) · [Before (L9-L14)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/152.css#L9-L14)
-
-```diff
-- .SchematicPage>* {
--   flex-shrink: 0
-- }
-- 
-- .SchematicPage.SchematicPagePopupVariant {
--   height: 70rem;
-+ @media(pointer:coarse) {
-+   .LobbyManage .LobbyManageRuleInput .NewButton {
-+     box-sizing: border-box;
-+     min-height: 44px;
-+     min-width: 44px
-+   }
-+ }
-+ 
-+ .LobbyManage .LobbyManageColour {
-+   background: none;
-+   border: 1px solid #101010;
-+   height: 2.4rem;
-+   padding: 0;
-+   width: 4rem
-+ }
-+ 
-+ ... (120 more added lines; see GitHub link above)
-```
-
-#### 3. `bundles/bloxd.io/chunks/css/152.css` (Changed code · before: `L16-L21` → after: `L558-L569`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4R558) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4) · [After (L558-L569)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/152.css#L558-L569) · [Before (L16-L21)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/152.css#L16-L21)
-
-```diff
--   overflow-y: auto
-- }
-- 
-- .SchematicPage .SchematicPageBody {
--   align-items: flex-start;
--   box-sizing: border-box;
-+   text-overflow: ellipsis;
-+   white-space: nowrap;
-+   width: auto
-+ }
-+ 
-+ .LobbyManage .LobbyManageRules .LobbyManageRuleStatus {
-+   flex-basis: 100%;
-+   font-size: 1rem
-+ }
-+ 
-+ .LobbyManage .LobbyManageRules .LobbyManageNames {
-+   align-items: flex-end;
-```
-
-#### 4. `bundles/bloxd.io/chunks/css/152.css` (Changed code · before: `L24-L168` → after: `L572-L605`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4R572) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4) · [After (L572-L605)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/152.css#L572-L605) · [Before (L24-L168)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/152.css#L24-L168)
-
-```diff
--   gap: 1rem;
--   padding-bottom: 1rem;
--   width: 100%
-- }
-- 
-- .SchematicPage .SchematicPageBody>* {
--   flex-shrink: 0
-- }
-- 
-- .SchematicPage .BackButton {
--   font-size: 1.5rem
-- }
-- 
-- .SchematicPage .PublishingPolicyLink {
--   align-self: flex-start
-- }
-- ... (129 more removed lines; see GitHub link above)
-+   gap: .4rem
-+ }
-+ 
-+ .LobbyManage .LobbyManageRules .LobbyManageNames .LobbyManageName {
-+   align-items: center;
-+   display: flex;
-+   gap: .5rem
-+ }
-+ 
-+ .LobbyManage .LobbyManageRules .LobbyManageNames .LobbyManageIconButton {
-+   font-size: 1.1rem
-+ }
-+ 
-+ @media(pointer:coarse) {
-+   .LobbyManage .LobbyManageRules .LobbyManageNames .LobbyManageIconButton {
-+     box-sizing: border-box;
-+ ... (18 more added lines; see GitHub link above)
-```
-
-#### 5. `bundles/bloxd.io/chunks/css/152.css` (Changed code · before: `L170-L311` → after: `L607-L618`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4R607) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4) · [After (L607-L618)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/152.css#L607-L618) · [Before (L170-L311)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/152.css#L170-L311)
-
-```diff
--   left: 0;
--   pointer-events: none;
--   position: absolute;
--   right: 0;
--   top: 0;
--   transition: background-color .2s;
--   z-index: 2
-- }
-- 
-- .BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlayLoading,
-- .BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlaySuccess {
--   background-color: rgba(0, 0, 0, .75);
--   pointer-events: all
-- }
-- 
-- .BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlaySuccess .svg-inline--fa {
-- ... (126 more removed lines; see GitHub link above)
-+   padding: 0 .5rem
-+ }
-+ 
-+ @media(pointer:coarse) {
-+   .WhitelistTickRow .WhitelistTickRowTick {
-+     box-sizing: border-box;
-+     min-height: 44px;
-+     min-width: 44px
-+   }
-+ }
-+ 
-+ .WorldSocialTiles {
-```
-
-#### 6. `bundles/bloxd.io/chunks/css/152.css` (Changed code · before: `L316-L321` → after: `L622-L638`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4R622) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4) · [After (L622-L638)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/152.css#L622-L638) · [Before (L316-L321)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/152.css#L316-L321)
-
-```diff
--   grid-template-columns: repeat(2, 1fr)
-- }
-- 
-- .PluginCard {
--   --boxBackground: rgba(46, 58, 102, .5);
--   align-items: center;
-+   grid-template-columns: repeat(4, minmax(0, 1fr))
-+ }
-+ 
-+ @media(max-width:600px)and (orientation:portrait) {
-+   .WorldSocialTiles {
-+     grid-template-columns: repeat(2, minmax(0, 1fr))
-+   }
-+ }
-+ 
-+ .WorldSocialTiles .WorldSocialTile {
-+   align-items: center;
-+   background: none;
-+   background-color: rgba(57, 73, 128, .4);
-+   border: 3px solid transparent;
-+   box-sizing: content-box;
-+   box-sizing: border-box;
-+ ... (1 more added lines; see GitHub link above)
-```
-
-#### 7. `bundles/bloxd.io/chunks/css/152.css` (Changed code · before: `L324` → after: `L641-L710`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4R641) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4) · [After (L641-L710)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/152.css#L641-L710) · [Before (L324)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/152.css#L324)
-
-```diff
--   gap: .75rem;
-+   flex-direction: column;
-+   font: inherit;
-+   gap: .3rem;
-+   letter-spacing: inherit;
-+   line-height: inherit;
-+   margin: 0;
-+   min-height: 2.75rem;
-+   padding: .6rem .4rem;
-+   text-align: inherit;
-+   text-align: center;
-+   text-shadow: inherit;
-+   text-transform: inherit;
-+   transition: border-color .2s
-+ }
-+ 
-+ @media(pointer:coarse) {
-+ ... (54 more added lines; see GitHub link above)
-```
-
-#### 8. `bundles/bloxd.io/chunks/css/152.css` (Changed code · before: `L326-L351` → after: `L712-L726`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4R712) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4) · [After (L712-L726)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/152.css#L712-L726) · [Before (L326-L351)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/152.css#L326-L351)
-
-```diff
--   padding: .6rem .75rem;
--   transition: scale .15s, background-color .15s, border-color .15s
-- }
-- 
-- @media(hover:hover) {
--   .PluginCard:hover {
--     scale: 1.03
--   }
-- }
-- 
-- .PluginCard.pad-focused {
--   scale: 1.03
-- }
-- 
-- @media(hover:none) {
--   .PluginCard:active {
-- ... (10 more removed lines; see GitHub link above)
-+   overflow-wrap: break-word;
-+   width: 100%
-+ }
-+ 
-+ .WorldSocialTiles .WorldSocialTile .WorldSocialTileText .WorldSocialTileTitle {
-+   font-weight: 700
-+ }
-+ 
-+ .WorldSocialTiles .WorldSocialTile .WorldSocialTileText .WorldSocialTileDescription {
-+   color: #d2d2d2;
-+   font-size: .8rem;
-+   font-weight: 700
-+ }
-+ 
-+ .WorldSocialLinkRow {
-```
-
-#### 9. `bundles/bloxd.io/chunks/css/152.css` (Changed code · before: `L355-L385` → after: `L730-L741`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4R730) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4) · [After (L730-L741)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/152.css#L730-L741) · [Before (L355-L385)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/152.css#L355-L385)
-
-```diff
--   height: 4rem;
--   justify-content: center;
--   width: 4rem
-- }
-- 
-- .PluginCard .PluginCardIcon img {
--   -ms-interpolation-mode: nearest-neighbor;
--   height: 100%;
--   image-rendering: optimizeSpeed;
--   image-rendering: -o-crisp-edges;
--   image-rendering: pixelated;
--   image-rendering: optimize-contrast;
--   object-fit: contain;
--   width: 100%
-- }
-- 
-- ... (15 more removed lines; see GitHub link above)
-+   gap: .5rem;
-+   min-height: 2.75rem
-+ }
-+ 
-+ .WorldSocialLinkRow.WorldSocialLinkRowMessage {
-+   background-color: rgba(57, 73, 128, .4);
-+   color: #d2d2d2;
-+   padding: .5rem .75rem
-+ }
-+ 
-+ .WorldSocialLinkRow .WorldSocialCodeLabel {
-+   color: #d2d2d2;
-```
-
-#### 10. `bundles/bloxd.io/chunks/css/152.css` (Changed code · before: `L389-L572` → after: `L745`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4R745) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4) · [After (L745)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/152.css#L745) · [Before (L389-L572)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/152.css#L389-L572)
-
-```diff
-- .PluginCard .PluginCardDescription {
--   -webkit-line-clamp: 2;
--   -webkit-box-orient: vertical;
--   color: #d2d2d2;
--   display: -webkit-box;
--   font-size: .75rem;
--   overflow-x: hidden;
--   overflow-y: hidden;
--   text-overflow: ellipsis;
--   white-space: nowrap;
--   white-space: normal
-- }
-- 
-- .PluginCard .PluginCardToggleLabel {
--   color: #d2d2d2;
--   flex-shrink: 0;
-- ... (168 more removed lines; see GitHub link above)
-+ .WorldSocialLinkRow .WorldSocialLink {
-```
-
-#### 11. `bundles/bloxd.io/chunks/css/152.css` (Changed code · before: `L575-L589` → after: `L748-L812`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4R748) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4) · [After (L748-L812)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/152.css#L748-L812) · [Before (L575-L589)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/152.css#L575-L589)
-
-```diff
--   font-size: 1rem;
--   font-variant-numeric: tabular-nums;
--   padding: .4rem .5rem;
--   text-align: right;
--   width: 6rem
-- }
-- 
-- .SchematicPage .ManageNumberField input[type=number]:focus {
--   border-color: #ffb914;
--   outline: none
-- }
-- 
-- .SchematicPage .ManageFieldUnit {
--   color: #adadad;
--   font-size: .78rem;
-+   flex: 1 1;
-+   font: inherit;
-+   font-size: .95rem;
-+   height: 2.75rem;
-+   min-width: 0;
-+   outline: none;
-+   padding: 0 .6rem;
-+   text-overflow: ellipsis
-+ }
-+ 
-+ .WorldSocialLinkRow .WorldSocialLink:focus {
-+   --boxEdgeColour: #ffb914
-+ }
-+ 
-+ @media(pointer:coarse) {
-+   .WorldSocialLinkRow .WorldSocialLink {
-+ ... (49 more added lines; see GitHub link above)
-```
-
-#### 12. `bundles/bloxd.io/chunks/css/152.css` (Changed code · before: `L593-L1303` → after: `L816-L821`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4R816) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4) · [After (L816-L821)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/152.css#L816-L821) · [Before (L593-L1303)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/152.css#L593-L1303)
-
-```diff
-- .ManageStackedField {
--   display: flex;
--   flex-direction: column;
--   gap: .35rem
-- }
-- 
-- .ManageStackedField .ManageStackedFieldLabel {
--   color: #adadad;
--   font-size: .78rem;
--   font-weight: 800;
--   letter-spacing: .03em;
--   text-transform: uppercase
-- }
-- 
-- .ManageStackedField .ManageStackedFieldCaption {
--   color: #adadad;
-- ... (695 more removed lines; see GitHub link above)
-+ @media(pointer:coarse) {
-+   .WorldSocialLinkRow .WorldSocialCopy {
-+     box-sizing: border-box;
-+     min-height: 44px;
-+     min-width: 44px
-+   }
-```
-
-#### 13. `bundles/bloxd.io/chunks/css/152.css` (Changed code · before: `L1405-L1425` → after: `L923-L1019`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4R923) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4) · [After (L923-L1019)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/152.css#L923-L1019) · [Before (L1405-L1425)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/152.css#L1405-L1425)
-
-```diff
-- .SchematicPage .TexturePackSection .TexturePackList {
--   grid-gap: .6rem;
--   display: grid;
--   gap: .6rem;
--   grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr))
-- }
-- 
-- .SchematicPage .TexturePackSection .TexturePackList .TexturePack {
--   height: auto;
--   width: auto
-- }
-- 
-- .SchematicPage .TexturePackSection .TexturePackList .TexturePack .TexturePackName {
--   font-size: .95rem
-- }
-- 
-- ... (5 more removed lines; see GitHub link above)
-+ .PlayerNameField {
-+   align-items: center;
-+   display: flex;
-+   font-size: 1.2rem;
-+   position: relative
-+ }
-+ 
-+ .PlayerNameField .AddFriendBodyOverlay {
-+   align-items: center;
-+   background-color: rgba(0, 0, 0, .75);
-+   display: flex;
-+   height: 100%;
-+   justify-content: center;
-+   left: 0;
-+   opacity: 1;
-+   position: absolute;
-+ ... (81 more added lines; see GitHub link above)
-```
-
-#### 14. `bundles/bloxd.io/chunks/css/152.css` (Changed code · before: `L1430` → after: `L1024-L1040`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4R1024) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4) · [After (L1024-L1040)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/152.css#L1024-L1040) · [Before (L1430)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/152.css#L1430)
-
-```diff
--   flex-wrap: wrap;
-+   flex: 0 1 auto;
-+   height: 2.4rem;
-+   justify-content: center;
+- .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents>summary.StudioAiDataFactsTitle svg {
+-   color: #d2d2d2
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText {
++   flex: 1 1 14rem;
 +   min-width: 0
-+ }
-+ 
-+ @media(pointer:coarse) {
-+   .PlayerNameField .PlayerSearch .PlayerSearchInputButton {
-+     box-sizing: border-box;
-+     min-height: 44px;
-+     min-width: 44px
-+   }
-+ }
-+ 
-+ .PlayerNameField .PlayerSearch .PlayerSearchInputButton .ButtonBody {
-+   align-items: center;
-+ ... (1 more added lines; see GitHub link above)
 ```
 
-#### 15. `bundles/bloxd.io/chunks/css/152.css` (Changed code · before: `L1432-L1438` → after: `L1042-L1071`)
+#### 37. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L323-L324` → after: `L170-L175`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4R1042) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-15adb1fa4efec4a2538609b48f7953b0b1875c0a536b8b78710790bad2f639c4) · [After (L1042-L1071)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/152.css#L1042-L1071) · [Before (L1432-L1438)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/152.css#L1432-L1438)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R170) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L170-L175)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L170-L175) · [Before (L323-L324)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L323-L324)
 
 ```diff
--   max-width: 32rem;
--   padding: .4rem
-- }
-- 
-- .LabeledInput.GameCategory .GameCategoryOptions .SecondaryButton {
--   font-size: 1.1rem
-- }
+- .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents>summary.StudioAiDataFactsTitle svg.StudioAiYourEventsCaret {
+-   transition: transform .15s
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText .CreatorProductRowName {
++   font-size: max(1.25rem, 14px);
++   font-weight: 800;
 +   overflow-x: hidden;
-+   padding: 0 .8rem;
 +   text-overflow: ellipsis;
 +   white-space: nowrap
-+ }
-+ 
-+ .ScrollSections {
-+   display: flex;
-+   flex-direction: column;
-+   gap: 2rem;
-+   isolation: isolate
-+ }
-+ 
-+ .ScrollSections.Staging {
-+   padding-bottom: 100vh
-+ }
-+ ... (14 more added lines; see GitHub link above)
 ```
 
-## `bloxd.io` · `bundles/bloxd.io/chunks/css/153.css` (bh5xp.f7492d1c → vulf6.a745cd61)
+#### 38. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L327` → after: `L178-L180`)
 
-- **File**: `bundles/bloxd.io/chunks/css/153.css` (121 changed item(s) total)
-- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5)
-
-#### 1. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L1` → after: `L1-L518`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1-L518)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1-L518) · [Before (L1)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L1)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R178) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L178-L180)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L178-L180) · [Before (L327)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L327)
 
 ```diff
-- .BloxdForm .SectionTitle {
-+ .StudioPage {
-+   display: flex;
-+   flex-direction: column;
-+   gap: 1.5rem;
-+   margin: 0 auto;
-+   max-width: 100rem;
-+   padding-bottom: 4rem
-+ }
-+ 
-+ .StudioPage .StudioPageHeader {
-+   align-items: center;
-+   display: flex;
-+   flex-wrap: wrap;
-+   gap: 1rem;
-+   justify-content: space-between
-+ }
-+ ... (502 more added lines; see GitHub link above)
+- .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents p.StudioAiYourEventsHint {
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText .CreatorProductRowDescription {
++   -webkit-line-clamp: 2;
++   -webkit-box-orient: vertical;
 ```
 
-#### 2. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L3-L4` → after: `L520-L644`)
+#### 39. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L329` → after: `L182-L190`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R520) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L520-L644)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L520-L644) · [Before (L3-L4)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L3-L4)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R182) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L182-L190)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L182-L190) · [Before (L329)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L329)
 
 ```diff
--   font-size: 1rem;
--   padding-bottom: .5rem;
-+   display: flex;
-+   flex-wrap: wrap;
+-   margin: .2rem 0 0
++   display: -webkit-box;
 +   font-size: max(1.05rem, 12px);
-+   gap: .3rem .8rem
-+ }
-+ 
-+ .StudioMonetise .StudioMonetiseGames .StudioMonetiseGame .StudioMonetiseGameCounts .StudioMonetiseGameRejected {
-+   color: #f39898
-+ }
-+ 
-+ .StudioMonetise .StudioMonetiseGames .StudioMonetiseGame .StudioMonetiseGameCounts .StudioMonetiseGameInReview {
-+   color: #ffd572
-+ }
-+ 
-+ .StudioMonetise .StudioMonetiseGames .StudioMonetiseGame>.svg-inline--fa {
-+   color: #82b3f5;
-+ ... (109 more added lines; see GitHub link above)
++   margin-top: .2rem;
++   overflow-wrap: anywhere;
++   overflow-x: hidden;
++   overflow-y: hidden;
++   text-overflow: ellipsis;
++   white-space: nowrap;
++   white-space: normal
 ```
 
-#### 3. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L8-L9` → after: `L648-L967`)
+#### 40. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L332-L333` → after: `L193-L200`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R648) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L648-L967)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L648-L967) · [Before (L8-L9)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L8-L9)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R193) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L193-L200)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L193-L200) · [Before (L332-L333)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L332-L333)
 
 ```diff
-- .BloxdForm .SectionBody {
--   --boxEdgeColour: #2e3a66;
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupBody {
-+   display: flex;
-+   flex-direction: column;
-+   gap: .5rem;
-+   overflow-y: auto
-+ }
-+ 
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupSubtitle {
-+   color: #d2d2d2;
-+   font-size: 1rem;
-+   font-weight: 700;
-+   margin: 1rem 0 0
-+ }
-+ 
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupSubtitle.Hidden {
-+   display: none
-+ ... (304 more added lines; see GitHub link above)
+- .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents[open]>summary svg.StudioAiYourEventsCaret {
+-   transform: rotate(90deg)
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText .CreatorProductRowSku {
++   color: #adadad;
++   font-family: monospace;
++   font-size: max(1rem, 11px);
++   margin-top: .2rem;
++   overflow-x: hidden;
++   text-overflow: ellipsis;
++   white-space: nowrap
 ```
 
-#### 4. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L11` → after: `L969-L982`)
+#### 41. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L336-L340` → after: `L203-L205`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R969) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L969-L982)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L969-L982) · [Before (L11)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L11)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R203) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L203-L205)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L203-L205) · [Before (L336-L340)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L336-L340)
 
 ```diff
--   border-width: 2px;
+- .StudioAiAnswerText .StudioAiMeasureFirst {
+-   background-color: rgba(57, 73, 128, .4);
+-   border-left: .3rem solid #ffd572;
+-   margin: .6rem 0;
+-   padding: .45rem .75rem
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow.CreatorProductRowReviewing .CreatorProductRowText .CreatorProductRowName {
++   overflow-wrap: anywhere;
++   white-space: normal
+```
+
+#### 42. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L343-L344` → after: `L208-L209`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R208) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L208-L209)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L208-L209) · [Before (L343-L344)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L343-L344)
+
+```diff
+- .StudioAiAnswerText .StudioAiMeasureFirst p {
+-   margin: .2rem 0 0
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow.CreatorProductRowReviewing .CreatorProductRowText .CreatorProductRowDescription {
++   -webkit-line-clamp: unset
+```
+
+#### 43. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L347-L348` → after: `L212-L213`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R212) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L212-L213)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L212-L213) · [Before (L347-L348)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L347-L348)
+
+```diff
+- .StudioAiAnswerText .StudioAiMeasureFirst p.StudioAiMeasureFirstTitle {
+-   align-items: baseline;
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowSide {
++   align-items: center;
+```
+
+#### 44. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L350-L351` → after: `L215-L218`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R215) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L215-L218)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L215-L218) · [Before (L350-L351)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L350-L351)
+
+```diff
+-   gap: .5rem;
+-   margin: 0
++   flex-wrap: wrap;
++   gap: .6rem .8rem;
++   justify-content: flex-end;
++   margin-left: auto
+```
+
+#### 45. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L354-L355` → after: `L221-L223`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R221) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L221-L223)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L221-L223) · [Before (L354-L355)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L354-L355)
+
+```diff
+- .StudioAiAnswerText .StudioAiMeasureFirst p.StudioAiMeasureFirstTitle svg {
+-   color: #ffd572
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowCount {
++   font-size: max(1.05rem, 12px);
++   white-space: nowrap
+```
+
+#### 46. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L358` → after: `L226`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R226) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L226)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L226) · [Before (L358)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L358)
+
+```diff
+- .StudioAiAnswerText .StudioAiMeasureFirst p.StudioAiMeasureFirstHint {
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowCount:not(.StudioMonetiseLink) {
+```
+
+#### 47. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L362-L364` → after: `L230`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R230) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L230)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L230) · [Before (L362-L364)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L362-L364)
+
+```diff
+- .StudioAiAnswerText .StudioAiMeasureFirst>details>summary {
+-   align-items: center;
+-   cursor: pointer;
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowOwner {
+```
+
+#### 48. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L366-L373` → after: `L232`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R232) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L232)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L232) · [Before (L366-L373)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L366-L373)
+
+```diff
+-   font-weight: 700;
+-   gap: .5rem;
+-   list-style: none;
+-   margin-top: .3rem
+- }
+- 
+- .StudioAiAnswerText .StudioAiMeasureFirst>details>summary::-webkit-details-marker {
+-   display: none
++   gap: .8rem
+```
+
+#### 49. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L376-L378` → after: `L235-L236`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R235) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L235-L236)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L235-L236) · [Before (L376-L378)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L376-L378)
+
+```diff
+- .StudioAiAnswerText .StudioAiMeasureFirst>details>summary svg.StudioAiMeasureFirstCaret {
+-   color: #d2d2d2;
+-   transition: transform .15s
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowOwner .SecondaryButton {
++   font-size: max(1.05rem, 12px)
+```
+
+#### 50. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L381-L382` → after: `L239-L244`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R239) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L239-L244)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L239-L244) · [Before (L381-L382)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L381-L382)
+
+```diff
+- .StudioAiAnswerText .StudioAiMeasureFirst>details[open]>summary svg.StudioAiMeasureFirstCaret {
+-   transform: rotate(90deg)
++ @media(pointer:coarse) {
++   .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowOwner .SecondaryButton {
++     box-sizing: border-box;
++     min-height: 44px;
++     min-width: 44px
++   }
+```
+
+#### 51. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L385-L387` → after: `L247-L251`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R247) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L247-L251)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L247-L251) · [Before (L385-L387)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L385-L387)
+
+```diff
+- .StudioAiAnswerText .StudioAiMeasureFirst ul {
+-   margin: .2rem 0 0
+- }
++ @container (max-width: 480px) or (max-width: 46rem) {
++   .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain {
++     display: grid;
++     grid-template: "icon text text" auto "side side owner" auto/auto minmax(0, 1fr) auto
++   }
+```
+
+#### 52. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L389-L391` → after: `L253-L255`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R253) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L253-L255)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L253-L255) · [Before (L389-L391)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L389-L391)
+
+```diff
+- .StudioAiAnswerText .StudioAiMeasureFirst.StudioAiMeasureFirstInvite {
+-   border-left-color: #82b3f5
+- }
++   .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain>.CreatorProductIcon {
++     grid-area: icon
++   }
+```
+
+#### 53. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L393-L395` → after: `L257-L259`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R257) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L257-L259)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L257-L259) · [Before (L393-L395)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L393-L395)
+
+```diff
+- .StudioAiAnswerText .StudioAiMeasureFirst.StudioAiMeasureFirstInvite p.StudioAiMeasureFirstTitle svg {
+-   color: #82b3f5
+- }
++   .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain .CreatorProductRowText {
++     grid-area: text
++   }
+```
+
+#### 54. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L397-L403` → after: `L261-L264`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R261) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L261-L264)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L261-L264) · [Before (L397-L403)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L397-L403)
+
+```diff
+- .StudioAiAnswerText p.StudioAiEffectSize {
+-   align-items: baseline;
+-   display: flex;
+-   gap: .6rem;
+-   margin-top: .35rem;
+-   overflow-wrap: anywhere
+- }
++   .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain .CreatorProductRowOwner {
++     align-self: center;
++     grid-area: owner
++   }
+```
+
+#### 55. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L405-L408` → after: `L266-L271`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R266) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L266-L271)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L266-L271) · [Before (L405-L408)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L405-L408)
+
+```diff
+- .StudioAiAnswerText p.StudioAiEffectSize svg {
+-   color: #1dd06d;
+-   flex-shrink: 0
+- }
++   .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain .CreatorProductRowOwner.CreatorProductRowOwnerRejected {
++     flex-wrap: wrap;
++     grid-area: auto;
++     grid-column: 1/-1;
++     justify-content: flex-end
++   }
+```
+
+#### 56. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L410-L413` → after: `L273-L277`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R273) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L273-L277)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L273-L277) · [Before (L410-L413)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L410-L413)
+
+```diff
+- .StudioAiGuessMark {
+-   color: #d2d2d2;
+-   font-size: .85em;
+-   font-style: italic
++   .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain .CreatorProductRowSide {
++     grid-area: side;
++     justify-content: flex-start;
++     margin-left: 0
++   }
+```
+
+#### 57. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L416-L418` → after: `L280-L286`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R280) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L280-L286)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L280-L286) · [Before (L416-L418)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L416-L418)
+
+```diff
+- .StudioAiGuessMark svg {
+-   color: #ffd572;
+-   margin-right: .3em
++ .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductPrice {
++   align-items: center;
 +   display: inline-flex;
 +   font-size: max(1.2rem, 13px);
 +   font-weight: 800;
 +   gap: .35rem;
 +   white-space: nowrap
-+ }
-+ 
+```
+
+#### 58. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L421-L425` → after: `L289-L291`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R289) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L289-L291)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L289-L291) · [Before (L421-L425)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L421-L425)
+
+```diff
+- .StudioAiBranchNote {
+-   color: #d2d2d2;
+-   display: block;
+-   font-size: .9em;
+-   margin-top: .2rem
 + .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRejection {
 +   color: #f39898;
 +   font-size: max(1.05rem, 12px)
-+ }
-+ 
+```
+
+#### 59. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L428-L429` → after: `L294-L299`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R294) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L294-L299)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L294-L299) · [Before (L428-L429)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L428-L429)
+
+```diff
+- .StudioAiBranchNote svg {
+-   margin-right: .35em
 + .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev {
 +   border-top: 1px solid hsla(0, 0%, 96%, .1);
-```
-
-#### 5. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L13` → after: `L984`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R984) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L984)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L984) · [Before (L13)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L13)
-
-```diff
--   flex-wrap: wrap;
++   display: flex;
 +   flex-direction: column;
-```
-
-#### 6. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L15-L16` → after: `L986`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R986) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L986)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L986) · [Before (L15-L16)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L15-L16)
-
-```diff
--   padding: .5rem;
--   position: relative
++   gap: .5rem;
 +   padding-top: .6rem
 ```
 
-#### 7. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L19-L22` → after: `L989-L995`)
+#### 60. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L432-L437` → after: `L302-L308`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R989) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L989-L995)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L989-L995) · [Before (L19-L22)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L19-L22)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R302) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L302-L308)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L302-L308) · [Before (L432-L437)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L432-L437)
 
 ```diff
-- .BloxdForm .SectionBody.SectionBodyHasWarning {
--   --boxEdgeColour: #ffb914;
--   border-bottom-left-radius: 0;
--   border-bottom-right-radius: 0
+- .StudioAiConstantCheck {
+-   color: #d2d2d2;
+-   cursor: help;
+-   display: block;
+-   font-size: .9em;
+-   margin-top: .2rem
 + .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange {
 +   grid-gap: .4rem .8rem;
 +   align-items: center;
@@ -2555,164 +887,160 @@
 +   margin: 0
 ```
 
-#### 8. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L25` → after: `L998`)
+#### 61. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L440-L441` → after: `L311-L319`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R998) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L998)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L998) · [Before (L25)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L25)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R311) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L311-L319)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L311-L319) · [Before (L440-L441)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L440-L441)
 
 ```diff
-- .BloxdForm .SectionBody .SectionBodyOverlay {
+- .StudioAiConstantCheck svg {
+-   margin-right: .35em
 + .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon {
-```
-
-#### 9. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L27-L28` → after: `L1000`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1000) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1000)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1000) · [Before (L27-L28)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L27-L28)
-
-```diff
--   background-color: transparent;
--   bottom: 0;
++   align-items: center;
 +   background-color: #171d33;
-```
-
-#### 10. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L30-L31` → after: `L1002-L1004`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1002) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1002-L1004)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1002-L1004) · [Before (L30-L31)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L30-L31)
-
-```diff
--   flex-direction: column;
--   gap: .5rem;
++   display: flex;
 +   flex-shrink: 0;
 +   height: max(2.8rem, 32px);
 +   image-rendering: pixelated;
-```
-
-#### 11. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L33-L39` → after: `L1006`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1006) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1006)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1006) · [Before (L33-L39)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L33-L39)
-
-```diff
--   left: 0;
--   pointer-events: none;
--   position: absolute;
--   right: 0;
--   top: 0;
--   transition: background-color .2s;
--   z-index: 2
++   justify-content: center;
 +   width: max(2.8rem, 32px)
 ```
 
-#### 12. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L42-L45` → after: `L1009-L1012`)
+#### 62. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L444-L445` → after: `L322-L325`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1009) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1009-L1012)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1009-L1012) · [Before (L42-L45)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L42-L45)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R322) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L322-L325)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L322-L325) · [Before (L444-L445)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L444-L445)
 
 ```diff
-- .BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlayLoading,
-- .BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlaySuccess {
--   background-color: rgba(0, 0, 0, .75);
--   pointer-events: all
+- .StudioAiConstantCheckDirection svg {
+-   color: #ffd572
 + .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>.TintedImage,
 + .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>img {
 +   height: 80%;
 +   width: 80%
 ```
 
-#### 13. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L48-L50` → after: `L1015-L1016`)
+#### 63. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L448-L455` → after: `L328-L329`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1015) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1015-L1016)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1015-L1016) · [Before (L48-L50)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L48-L50)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R328) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L328-L329)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L328-L329) · [Before (L448-L455)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L448-L455)
 
 ```diff
-- .BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlaySuccess .svg-inline--fa {
--   color: #ffb914;
--   font-size: 3rem
+- .StudioAiNextChangePeek {
+-   align-items: center;
+-   background-color: rgba(57, 73, 128, .4);
+-   border: 2px solid rgba(255, 185, 20, .35);
+-   display: none;
+-   gap: .5rem;
+-   margin: .6rem 0 0;
+-   padding: .35rem .9rem
 + .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>img {
 +   object-fit: contain
 ```
 
-#### 14. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L53-L55` → after: `L1019-L1020`)
+#### 64. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L458-L460` → after: `L332-L333`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1019) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1019-L1020)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1019-L1020) · [Before (L53-L55)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L53-L55)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R332) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L332-L333)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L332-L333) · [Before (L458-L460)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L458-L460)
 
 ```diff
-- .BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlayError {
--   background-color: rgba(0, 0, 0, .75);
--   pointer-events: all
+- .StudioAiNextChangePeek svg {
+-   color: #ffb914;
+-   flex-shrink: 0
 + .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>.TintedImage {
 +   transform: translateZ(0)
 ```
 
-#### 15. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L58-L60` → after: `L1023-L1026`)
+#### 65. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L463-L464` → after: `L336-L339`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1023) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1023-L1026)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1023-L1026) · [Before (L58-L60)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L58-L60)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R336) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L336-L339)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L336-L339) · [Before (L463-L464)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L463-L464)
 
 ```diff
-- .BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlayError .svg-inline--fa {
--   color: #f39898;
--   font-size: 3rem
+- .StudioAiNextChangePeek strong {
+-   flex-shrink: 0
 + .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>.svg-inline--fa {
 +   color: #f6f6f6;
 +   height: 55%;
 +   width: 55%
 ```
 
-#### 16. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L63-L70` → after: `L1029-L1039`)
+#### 66. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L467-L471` → after: `L342-L346`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1029) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1029-L1039)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1029-L1039) · [Before (L63-L70)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L63-L70)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R342) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L342-L346)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L342-L346) · [Before (L467-L471)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L467-L471)
 
 ```diff
-- .BloxdForm .SectionBodyWarning {
--   background-color: #ffb914;
--   border-bottom-left-radius: 0;
--   border-bottom-right-radius: 0;
--   color: #000;
--   font-size: 1rem;
--   padding: .5rem 0 .5rem .5rem;
--   text-shadow: none
+- .StudioAiNextChangePeekText {
+-   min-width: 0;
+-   overflow: hidden;
+-   text-overflow: ellipsis;
+-   white-space: nowrap
 + .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange dt {
 +   color: #ffd572;
 +   font-size: max(1rem, 11px);
 +   font-weight: 800;
 +   text-transform: uppercase
-+ }
-+ 
+```
+
+#### 67. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L474-L481` → after: `L349-L352`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R349) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L349-L352)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L349-L352) · [Before (L474-L481)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L474-L481)
+
+```diff
+- .StudioAiAnswerText .StudioAiJourneyStrip {
+-   grid-gap: .75rem;
+-   display: grid;
+-   gap: .75rem;
+-   grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+-   list-style: none;
+-   margin: .75rem 0 .5rem;
+-   padding: 0
 + .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange dd {
 +   font-size: max(1.05rem, 12px);
 +   margin: 0;
 +   overflow-wrap: anywhere
 ```
 
-#### 17. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L73-L74` → after: `L1042-L1043`)
+#### 68. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L484-L487` → after: `L355-L356`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1042) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1042-L1043)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1042-L1043) · [Before (L73-L74)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L73-L74)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R355) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L355-L356)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L355-L356) · [Before (L484-L487)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L484-L487)
 
 ```diff
-- .LabeledInput {
--   align-items: stretch;
+- .StudioAiJourneyStep {
+-   background-color: rgba(57, 73, 128, .4);
+-   border: 1px solid hsla(0, 0%, 96%, .1);
+-   border-left: .3rem solid #adadad;
 + .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevButtons {
 +   align-items: center;
 ```
 
-#### 18. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L76-L77` → after: `L1045-L1047`)
+#### 69. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L489-L492` → after: `L358-L360`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1045) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1045-L1047)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1045-L1047) · [Before (L76-L77)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L76-L77)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R358) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L358-L360)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L358-L360) · [Before (L489-L492)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L489-L492)
 
 ```diff
--   min-height: 3rem;
--   transition: filter .2s
+-   flex-direction: column;
+-   gap: .4rem;
+-   padding: .5rem .75rem;
+-   position: relative
 +   flex-wrap: wrap;
 +   font-size: max(1.05rem, 12px);
 +   gap: .6rem .8rem
 ```
 
-#### 19. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L80-L82` → after: `L1050-L1057`)
+#### 70. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L495-L497` → after: `L363`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1050) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1050-L1057)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1050-L1057) · [Before (L80-L82)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L80-L82)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R363) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L363)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L363) · [Before (L495-L497)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L495-L497)
 
 ```diff
-- .LabeledInput.DisabledLabelInput {
--   filter: brightness(.6);
--   pointer-events: none
+- .StudioAiJourneyStep:has(>button.StudioAiJourneyStepOpen:hover) {
+-   background-color: rgba(57, 73, 128, .6)
+- }
 + @media(pointer:coarse) {
-+ 
+```
+
+#### 71. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L499-L500` → after: `L365-L370`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R365) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L365-L370)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L365-L370) · [Before (L499-L500)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L499-L500)
+
+```diff
+- .StudioAiJourneyStep:has(>button.StudioAiJourneyStepOpen:focus-visible) {
+-   outline: 2px solid #82b3f5
 +   .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevButtons>.GoldButton,
 +   .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevButtons>.RedButton {
 +     box-sizing: border-box;
@@ -2721,33 +1049,39 @@
 +   }
 ```
 
-#### 20. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L85-L86` → after: `L1060-L1069`)
+#### 72. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L503-L504` → after: `L373-L378`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1060) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1060-L1069)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1060-L1069) · [Before (L85-L86)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L85-L86)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R373) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L373-L378)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L373-L378) · [Before (L503-L504)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L503-L504)
 
 ```diff
-- .LabeledInput.DisabledLabelInput .rc-checkbox-disabled {
--   filter: none
+- .StudioAiJourneyStep-good {
+-   border-left-color: #1dd06d
 + .PromptGenericPopup.CreatorMembersPopup {
 +   display: flex;
 +   flex-direction: column;
 +   height: min(100vh - 5rem, 40rem);
 +   height: min(100dvh - 5rem, 40rem);
 +   width: min(36rem, 80vw)
-+ }
-+ 
+```
+
+#### 73. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L507-L508` → after: `L381-L382`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R381) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L381-L382)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L381-L382) · [Before (L507-L508)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L507-L508)
+
+```diff
+- .StudioAiJourneyStep-okay {
+-   border-left-color: #82b3f5
 + .PromptGenericPopup.CreatorMembersPopup>* {
 +   flex-shrink: 0
 ```
 
-#### 21. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L89-L91` → after: `L1072-L1076`)
+#### 74. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L511-L512` → after: `L385-L389`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1072) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1072-L1076)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1072-L1076) · [Before (L89-L91)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L89-L91)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R385) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L385-L389)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L385-L389) · [Before (L511-L512)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L511-L512)
 
 ```diff
-- .LabeledInput .LabeledInputTooltip {
--   font-size: 1.2rem;
--   max-width: 25rem
+- .StudioAiJourneyStep-weak {
+-   border-left-color: #ffd572
 + .PromptGenericPopup.CreatorMembersPopup .CreatorMembersList {
 +   flex: 1 1;
 +   margin-bottom: 1rem;
@@ -2755,79 +1089,68 @@
 +   text-align: left
 ```
 
-#### 22. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L94` → after: `L1079`)
+#### 75. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L515-L518` → after: `L392-L394`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1079) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1079)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1079) · [Before (L94)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L94)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R392) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L392-L394)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L392-L394) · [Before (L515-L518)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L515-L518)
 
 ```diff
-- .LabeledInput .Label {
+- .StudioAiJourneyStepOpen {
+-   background: none;
+-   border: none;
+-   color: inherit;
 + .PromptGenericPopup.CreatorMembersPopup .CreatorMembersList.CreatorMembersListPending {
++   align-items: center;
++   color: #d2d2d2;
 ```
 
-#### 23. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L101-L102` → after: `L1083-L1085`)
+#### 76. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L521-L524` → after: `L397-L400`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1083) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1083-L1085)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1083-L1085) · [Before (L101-L102)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L101-L102)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R397) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L397-L400)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L397-L400) · [Before (L521-L524)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L521-L524)
 
 ```diff
--   font-size: 1.2rem;
--   gap: .4rem;
-+   flex-direction: column;
+-   font: inherit;
+-   gap: .15rem;
+-   padding: 0;
+-   text-align: left
 +   font-size: max(1.05rem, 12px);
 +   gap: 1rem;
-```
-
-#### 24. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L104` → after: `L1087`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1087) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1087)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1087) · [Before (L104)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L104)
-
-```diff
--   padding: .2rem .5rem
++   justify-content: center;
 +   text-align: center
 ```
 
-#### 25. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L107-L109` → after: `L1090-L1093`)
+#### 77. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L527-L528` → after: `L403-L406`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1090) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1090-L1093)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1090-L1093) · [Before (L107-L109)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L107-L109)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R403) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L403-L406)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L403-L406) · [Before (L527-L528)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L527-L528)
 
 ```diff
-- .LabeledInput .Label.ClickableLabel {
--   cursor: pointer;
--   position: relative
+- button.StudioAiJourneyStepOpen {
+-   cursor: pointer
 + .PromptGenericPopup.CreatorMembersPopup .CreatorMembersList .CreatorMemberLines {
 +   display: flex;
 +   flex-direction: column;
 +   gap: .4rem
 ```
 
-#### 26. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L112-L117` → after: `L1096-L1097`)
+#### 78. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L531-L532` → after: `L409-L410`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1096) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1096-L1097)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1096-L1097) · [Before (L112-L117)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L112-L117)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R409) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L409-L410)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L409-L410) · [Before (L531-L532)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L531-L532)
 
 ```diff
-- @media(pointer:coarse) {
--   .LabeledInput .Label.ClickableLabel:before {
--     content: "";
--     inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
--     position: absolute
--   }
+- button.StudioAiJourneyStepOpen:focus-visible {
+-   outline: none
 + .PromptGenericPopup.CreatorMembersPopup .CreatorMembersList .CreatorMemberLines .LazyLoadedItemWrapper {
 +   min-height: 4rem
 ```
 
-#### 27. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L120-L128` → after: `L1100-L1113`)
+#### 79. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L535-L538` → after: `L413-L419`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1100) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1100-L1113)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1100-L1113) · [Before (L120-L128)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L120-L128)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R413) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L413-L419)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L413-L419) · [Before (L535-L538)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L535-L538)
 
 ```diff
-- .LabeledInput .TextInput,
-- .LabeledInput input[type=number] {
--   background-color: #2e3a66;
--   border-bottom-left-radius: 0;
--   border-top-left-radius: 0;
--   box-shadow: none;
--   font-size: 1.2rem;
--   padding: .5rem;
--   text-align: left
+- button.StudioAiJourneyStepOpen:after {
+-   content: "";
+-   inset: 0;
+-   position: absolute
 + .PromptGenericPopup.CreatorMembersPopup .CreatorMembersList .CreatorMemberLine {
 +   grid-gap: .4rem 1rem;
 +   align-items: center;
@@ -2835,182 +1158,600 @@
 +   gap: .4rem 1rem;
 +   grid-template-columns: minmax(0, 1fr) auto;
 +   padding: .6rem .9rem
-+ }
-+ 
+```
+
+#### 80. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L541-L542` → after: `L422`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R422) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L422)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L422) · [Before (L541-L542)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L541-L542)
+
+```diff
+- .StudioAiJourneyStepTitle {
+-   align-items: center;
 + .PromptGenericPopup.CreatorMembersPopup .CreatorMembersList .CreatorMemberLine .CreatorMemberLineText {
-+   display: flex;
+```
+
+#### 81. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L544-L547` → after: `L424-L426`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R424) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L424-L426)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L424-L426) · [Before (L544-L547)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L544-L547)
+
+```diff
+-   font-size: 1.1rem;
+-   font-weight: 700;
+-   gap: .5rem;
+-   justify-content: space-between
 +   flex-direction: column;
 +   gap: .2rem;
 +   min-width: 0
 ```
 
-#### 28. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L131-L132` → after: `L1116-L1119`)
+#### 82. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L550-L552` → after: `L429-L432`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1116) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1116-L1119)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1116-L1119) · [Before (L131-L132)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L131-L132)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R429) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L429-L432)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L429-L432) · [Before (L550-L552)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L550-L552)
 
 ```diff
-- .LabeledInput input[type=number] {
--   width: 7rem
+- .StudioAiJourneyStepReason {
+-   font-size: 1rem;
+-   line-height: 1.35
 + .PromptGenericPopup.CreatorMembersPopup .CreatorMembersList .CreatorMemberLine .CreatorMemberLineText .CreatorMemberLineName {
 +   font-size: max(1.15rem, 13px);
 +   font-weight: 800;
 +   overflow-wrap: anywhere
 ```
 
-#### 29. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L135` → after: `L1122`)
+#### 83. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L555` → after: `L435-L436`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1122) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1122)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1122) · [Before (L135)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L135)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R435) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L435-L436)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L435-L436) · [Before (L555)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L555)
 
 ```diff
-- .LabeledInput .BloxdDropdownControl {
+- .StudioAiJourneyStepTypical {
 + .PromptGenericPopup.CreatorMembersPopup .CreatorMembersList .CreatorMemberLine .CreatorMemberLineText .CreatorMemberLineRun {
++   align-items: center;
 ```
 
-#### 30. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L137-L140` → after: `L1124`)
+#### 84. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L564-L568` → after: `L440-L441`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1124) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1124)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1124) · [Before (L137-L140)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L137-L140)
-
-```diff
--   background-color: #2e3a66;
--   border-bottom-left-radius: 0;
--   border-top-left-radius: 0;
--   box-shadow: none;
-+   color: #d2d2d2;
-```
-
-#### 31. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L142-L145` → after: `L1126-L1163`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1126) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1126-L1163)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1126-L1163) · [Before (L142-L145)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L142-L145)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R440) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L440-L441)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L440-L441) · [Before (L564-L568)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L564-L568)
 
 ```diff
--   font-size: 1.2rem;
--   height: 100%;
--   padding: 0 2rem 0 .5rem;
--   text-align: left
-+   flex-wrap: wrap;
+-   font-size: 1rem;
+-   gap: .3rem;
+-   pointer-events: none;
+-   position: relative;
+-   z-index: 1
 +   font-size: max(.95rem, 11px);
 +   gap: .2rem .6rem
-+ }
-+ 
+```
+
+#### 85. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L571-L578` → after: `L444-L449`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R444) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L444-L449)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L444-L449) · [Before (L571-L578)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L571-L578)
+
+```diff
+- .StudioAiJourneyStepLinks .StudioAiStatChip {
+-   flex-wrap: wrap;
+-   margin: 0;
+-   max-width: 100%;
+-   pointer-events: auto;
+-   row-gap: 0;
+-   text-align: left;
+-   white-space: normal
 + .PromptGenericPopup.CreatorMembersPopup .CreatorMembersList .CreatorMemberLine .CreatorMemberLineText .CreatorMemberLineRun .CreatorProductPrice {
 +   align-items: center;
 +   display: inline-flex;
 +   font-weight: 800;
 +   gap: .35rem;
 +   white-space: nowrap
-+ }
-+ 
+```
+
+#### 86. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L581-L583` → after: `L452-L454`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R452) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L452-L454)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L452-L454) · [Before (L581-L583)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L581-L583)
+
+```diff
+- .StudioAiJourneyVerdict {
+-   flex-shrink: 0;
+-   font-size: .85rem;
 + .PromptGenericPopup.CreatorMembersPopup .CreatorMembersList .CreatorMemberLine .CreatorMemberLineNotRenewing,
 + .PromptGenericPopup.CreatorMembersPopup .CreatorMembersList .CreatorMemberLine .CreatorMemberLineRenews {
 +   font-size: max(1rem, 12px);
-+ ... (22 more added lines; see GitHub link above)
 ```
 
-#### 32. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L148-L149` → after: `L1166-L1169`)
+#### 87. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L590-L591` → after: `L459`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1166) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1166-L1169)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1166-L1169) · [Before (L148-L149)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L148-L149)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R459) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L459)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L459) · [Before (L590-L591)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L590-L591)
 
 ```diff
-- .LabeledInput .Dropdown-option {
--   font-size: 1.2rem;
+- .StudioAiJourneyVerdict-good {
+-   background-color: rgba(29, 208, 109, .15);
++ .PromptGenericPopup.CreatorMembersPopup .CreatorMembersList .CreatorMemberLine .CreatorMemberLineRenews {
+```
+
+#### 88. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L595-L601` → after: `L463`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R463) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L463)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L463) · [Before (L595-L601)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L595-L601)
+
+```diff
+- .StudioAiJourneyVerdict-okay {
+-   background-color: rgba(130, 179, 245, .15);
+-   color: #82b3f5
+- }
+- 
+- .StudioAiJourneyVerdict-weak {
+-   background-color: rgba(255, 213, 114, .15);
++ .PromptGenericPopup.CreatorMembersPopup .CreatorMembersList .CreatorMemberLine .CreatorMemberLineNotRenewing {
+```
+
+#### 89. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L605-L2838` → after: `L467-L469`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R467) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L467-L469)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L467-L469) · [Before (L605-L2838)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L605-L2838)
+
+```diff
+- .StudioAiStatChip {
+-   align-items: center;
+-   background-color: rgba(57, 73, 128, .4);
+-   border: 1px solid hsla(0, 0%, 96%, .1);
+-   color: #82b3f5;
+-   display: inline-flex;
+-   flex-wrap: wrap;
+-   font: inherit;
+-   font-size: .9em;
+-   gap: 0 .3rem;
+-   line-height: 1.5;
+-   margin: 0 .15rem;
+-   max-width: 100%;
+-   padding: 0 .45rem;
+-   vertical-align: baseline;
+-   white-space: nowrap
+- ... (2218 more removed lines; see GitHub link above)
++ @keyframes rainbowShimmer {
++   0% {
++     transform: translateX(0)
+```
+
+#### 90. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L2869-L2871` → after: `L472-L473`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R472) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L472-L473)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L472-L473) · [Before (L2869-L2871)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L2869-L2871)
+
+```diff
+- @media(hover:hover) {
+-   .WorldCodeAiLimit .WorldCodeAiModelChip:hover {
+-     background-color: #2e80ee
++   to {
++     transform: translateX(88.88889%)
+```
+
+#### 91. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L2875-L2881` → after: `L477-L479`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R477) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L477-L479)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L477-L479) · [Before (L2875-L2881)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L2875-L2881)
+
+```diff
+- .WorldCodeAiLimit .WorldCodeAiModelChip.pad-focused {
+-   background-color: #2e80ee
+- }
+- 
+- @media(hover:none) {
+-   .WorldCodeAiLimit .WorldCodeAiModelChip:active {
+-     background-color: #2e80ee
++ @keyframes rainbowShimmerPosition {
++   to {
++     background-position: -200% 0
+```
+
+#### 92. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L2885-L2887` → after: `L483-L485`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R483) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L483-L485)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L483-L485) · [Before (L2885-L2887)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L2885-L2887)
+
+```diff
+- @media(hover:hover) {
+-   .WorldCodeAiLimit .WorldCodeAiModelChip:hover {
+-     transform: scale(1.05)
++ @keyframes fadeIn {
++   0% {
++     opacity: 0
+```
+
+#### 93. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L2891-L2897` → after: `L488-L489`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R488) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L488-L489)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L488-L489) · [Before (L2891-L2897)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L2891-L2897)
+
+```diff
+- .WorldCodeAiLimit .WorldCodeAiModelChip.pad-focused {
+-   transform: scale(1.05)
+- }
+- 
+- @media(hover:none) {
+-   .WorldCodeAiLimit .WorldCodeAiModelChip:active {
+-     transform: scale(1.05)
++   to {
++     opacity: 1
+```
+
+#### 94. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L2901-L2923` → after: `L493-L497`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R493) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L493-L497)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L493-L497) · [Before (L2901-L2923)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L2901-L2923)
+
+```diff
+- .WorldCodeAiLimit .WorldCodeAiModelChip:active {
+-   filter: brightness(.92);
+-   transform: translateY(1px)
+- }
+- 
+- .WorldCodeAiLimit .WorldCodeAiModelChip:focus-visible {
+-   outline: 2px solid #ffb914;
+-   outline-offset: 2px
+- }
+- 
+- .WorldCodeAiLimit .WorldCodeAiModelChip:disabled {
+-   background-color: #a4a4a4;
+-   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #d2d2d2, inset 0 -.21em 0 #838383;
+-   cursor: default;
+-   filter: none;
+-   opacity: .6;
+- ... (7 more removed lines; see GitHub link above)
++ @keyframes fadeInScaleUp {
++   0% {
++     opacity: 0;
++     transform: scale(.6)
++   }
+```
+
+#### 95. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L2925-L2927` → after: `L499-L502`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R499) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L499-L502)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L499-L502) · [Before (L2925-L2927)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L2925-L2927)
+
+```diff
+- .WorldCodeAiLimit .WorldCodeAiModelChip.Open {
+-   background-color: #2e80ee
+- }
++   50% {
++     opacity: 1;
++     transform: scale(1.1)
++   }
+```
+
+#### 96. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L2929-L2930` → after: `L504-L507`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R504) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L504-L507)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L504-L507) · [Before (L2929-L2930)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L2929-L2930)
+
+```diff
+- .WorldCodeAiLimit .WorldCodeAiModelChip .WorldCodeAiModelChipCaret {
+-   color: inherit
++   to {
++     opacity: 1;
++     transform: scale(1)
++   }
+```
+
+#### 97. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L2933-L2938` → after: `L510-L514`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R510) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L510-L514)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L510-L514) · [Before (L2933-L2938)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L2933-L2938)
+
+```diff
+- .WorldCodeAiAsk {
+-   align-items: stretch;
+-   display: flex;
+-   flex: 1 1;
+-   min-width: 0
+- }
++ @keyframes fadeInScaleUpNoOversize {
++   0% {
++     opacity: 0;
++     transform: scale(.8)
++   }
+```
+
+#### 98. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L2940-L2951` → after: `L516-L519`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R516) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L516-L519)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L516-L519) · [Before (L2940-L2951)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L2940-L2951)
+
+```diff
+- .WorldCodeAiAsk .WorldCodeAiAskInput {
+-   background: transparent;
+-   border: none;
+-   border-radius: 0;
+-   box-shadow: none;
+-   color: #fff;
+-   flex: 1 1;
+-   font: inherit;
+-   min-width: 0;
+-   outline: none;
+-   padding: .6rem .8rem;
+-   resize: none
++   to {
++     opacity: 1;
++     transform: scale(1)
++   }
+```
+
+#### 99. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L2954-L2956` → after: `L522-L525`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R522) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L522-L525)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L522-L525) · [Before (L2954-L2956)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L2954-L2956)
+
+```diff
+- .WorldCodeAiAsk .WorldCodeAiAskInput::placeholder {
+-   color: #949494
+- }
++ @keyframes shake {
++   0% {
++     rotate: 3deg
++   }
+```
+
+#### 100. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L2958-L2960` → after: `L527-L528`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R527) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L527-L528)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L527-L528) · [Before (L2958-L2960)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L2958-L2960)
+
+```diff
+- @media(max-height:520px) {
+-   .WorldCodeAiAsk .WorldCodeAiAskInput {
+-     height: 2.1rem
++   5% {
++     rotate: -2deg
+```
+
+#### 101. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L2964-L2967` → after: `L531-L533`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R531) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L531-L533)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L531-L533) · [Before (L2964-L2967)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L2964-L2967)
+
+```diff
+- .WorldCodeAiAsk .WorldCodeAiSend {
+-   flex-shrink: 0;
+-   font-size: 1.4rem
+- }
++   10% {
++     rotate: 2deg
++   }
+```
+
+#### 102. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L2969-L2971` → after: `L535-L537`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R535) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L535-L537)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L535-L537) · [Before (L2969-L2971)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L2969-L2971)
+
+```diff
+- .WorldCodeAiAsk .WorldCodeAiSend .ButtonBody {
+-   padding: 0 .9rem
+- }
++   15% {
++     rotate: -3deg
++   }
+```
+
+#### 103. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L2973-L2974` → after: `L539-L541`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R539) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L539-L541)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L539-L541) · [Before (L2973-L2974)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L2973-L2974)
+
+```diff
+- .WorldCodeAiAsk .WorldCodeAiSend .svg-inline--fa {
+-   transform: rotate(90deg)
++   20% {
++     rotate: 0deg
++   }
+```
+
+#### 104. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L2977-L2985` → after: `L544-L547`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R544) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L544-L547)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L544-L547) · [Before (L2977-L2985)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L2977-L2985)
+
+```diff
+- .WorldCodeAiInput {
+-   background-color: rgb(var(--wcai-panel-bg));
+-   border: 1px solid rgb(var(--wcai-panel-border));
+-   color: rgb(var(--wcai-panel-text));
+-   flex: 1 1;
+-   font: inherit;
+-   padding: .4rem .5rem;
+-   resize: none
+- }
++ @keyframes loadingShimmer {
++   0% {
++     transform: translateX(-66.6666666667%)
++   }
+```
+
+#### 105. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L2987-L2989` → after: `L549-L551`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R549) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L549-L551)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L549-L551) · [Before (L2987-L2989)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L2987-L2989)
+
+```diff
+- .WorldCodeAiInput:focus {
+-   border-color: rgb(var(--wcai-accent));
+-   outline: none
++   to {
++     transform: none
++   }
+```
+
+#### 106. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L2992-L2994` → after: `L554-L557`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R554) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L554-L557)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L554-L557) · [Before (L2992-L2994)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L2992-L2994)
+
+```diff
+- @media(max-height:520px) {
+-   .WorldCodeAiInput {
+-     height: 2.1rem
++ @keyframes topRightStackIn {
++   0% {
++     opacity: 0;
++     transform: translateX(1.5rem)
+```
+
+#### 107. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L2998-L3001` → after: `L560-L562`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R560) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L560-L562)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L560-L562) · [Before (L2998-L3001)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L2998-L3001)
+
+```diff
+- @media(max-width:900px) {
+-   .WorldCodeAiErrorBanner .WorldCodeAiErrorPlain {
+-     max-height: 3rem;
+-     overflow-y: auto
++   to {
++     opacity: 1;
++     transform: translateX(0)
+```
+
+#### 108. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3005-L3006` → after: `L566-L571`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R566) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L566-L571)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L566-L571) · [Before (L3005-L3006)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3005-L3006)
+
+```diff
+- .WorldCodeAiAbout p {
+-   margin: 0
++ .PromptGenericPopup.CreatorSkuSalesPopup {
++   display: flex;
++   flex-direction: column;
++   height: min(100vh - 5rem, 40rem);
++   height: min(100dvh - 5rem, 40rem);
++   width: min(36rem, 80vw)
+```
+
+#### 109. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3009-L3010` → after: `L574-L575`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R574) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L574-L575)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L574-L575) · [Before (L3009-L3010)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3009-L3010)
+
+```diff
+- .WorldCodeAiAbout .WorldCodeAiHint {
+-   flex: none
++ .PromptGenericPopup.CreatorSkuSalesPopup>* {
++   flex-shrink: 0
+```
+
+#### 110. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3013-L3015` → after: `L578-L582`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R578) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L578-L582)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L578-L582) · [Before (L3013-L3015)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3013-L3015)
+
+```diff
+- .WorldCodeAiAbout .WorldCodeAiAboutNote {
+-   color: rgb(var(--wcai-panel-muted));
+-   font-size: .9rem
 + .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList {
 +   flex: 1 1 auto;
 +   min-height: 0;
 +   overflow-y: auto;
++   text-align: left
 ```
 
-#### 33. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L153-L157` → after: `L1173`)
+#### 111. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3018` → after: `L585`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1173) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1173)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1173) · [Before (L153-L157)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L153-L157)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R585) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L585)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L585) · [Before (L3018)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3018)
 
 ```diff
-- .LabeledInput .OtherInput {
--   align-items: center;
--   border-bottom-left-radius: 0;
--   border-top-left-radius: 0;
--   cursor: pointer;
+- .WorldCodeAiAbout .WorldCodeAiAboutList {
 + .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLines {
 ```
 
-#### 34. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L159-L160` → after: `L1175-L1179`)
+#### 112. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3027-L3075` → after: `L594-L595`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1175) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1175-L1179)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1175-L1179) · [Before (L159-L160)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L159-L160)
-
-```diff
--   justify-content: center;
--   padding: 0 1rem
-+   flex-direction: column;
-+   gap: .4rem;
-+   list-style: none;
-+   margin: 0;
-+   padding: 0
-```
-
-#### 35. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L163` → after: `L1182-L1183`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1182) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1182-L1183)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1182-L1183) · [Before (L163)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L163)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R594) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L594-L595)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L594-L595) · [Before (L3027-L3075)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3027-L3075)
 
 ```diff
-- .SwitchContainer {
+- .WorldCodeAiAbout .WorldCodeAiAboutList li {
+-   align-items: baseline;
+-   background-color: rgb(var(--wcai-panel-bg-dark));
+-   border: 1px solid rgb(var(--wcai-panel-border));
+-   border-left: 3px solid rgb(var(--wcai-accent));
+-   display: flex;
+-   gap: .6rem;
+-   justify-content: space-between;
+-   padding: .45rem .6rem
+- }
+- 
+- .WorldCodeAiAbout .WorldCodeAiQuestionOther {
+-   display: flex;
+-   gap: .4rem
+- }
+- 
+- ... (33 more removed lines; see GitHub link above)
 + .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine {
 +   grid-gap: .4rem 1rem;
 ```
 
-#### 36. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L165-L166` → after: `L1185-L1188`)
+#### 113. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3077-L3089` → after: `L597-L600`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1185) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1185-L1188)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1185-L1188) · [Before (L165-L166)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L165-L166)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R597) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L597-L600)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L597-L600) · [Before (L3077-L3089)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3077-L3089)
 
 ```diff
--   cursor: pointer;
--   display: inline-flex
+-   display: flex;
+-   flex-wrap: wrap;
+-   gap: .35rem .75rem;
+-   margin-top: .4rem
+- }
+- 
+- .WorldCodeAiForget .WorldCodeAiHint {
+-   flex: none
+- }
+- 
+- .WorldCodeAiForget .WorldCodeAiForgetAsk {
+-   flex: 1 1 16rem;
+-   font-weight: 700
 +   display: grid;
 +   gap: .4rem 1rem;
 +   grid-template-columns: minmax(0, 1fr) auto;
 +   padding: .6rem .9rem
 ```
 
-#### 37. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L169-L171` → after: `L1191-L1194`)
+#### 114. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3092-L3093` → after: `L603-L606`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1191) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1191-L1194)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1191-L1194) · [Before (L169-L171)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L169-L171)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R603) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L603-L606)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L603-L606) · [Before (L3092-L3093)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3092-L3093)
 
 ```diff
-- .SwitchContainer.SwitchContainerDisabled {
--   cursor: default;
--   pointer-events: none
+- .WorldCodeAiForget .WorldCodeAiForgetNote {
+-   font-weight: 400
 + @media(orientation:portrait)and (max-width:600px) {
 +   .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine {
 +     grid-template-columns: minmax(0, 1fr) minmax(0, 40%)
 +   }
 ```
 
-#### 38. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L174` → after: `L1197`)
+#### 115. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3096-L3097` → after: `L609`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1197) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1197)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1197) · [Before (L174)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L174)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R609) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L609)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L609) · [Before (L3096-L3097)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3096-L3097)
 
 ```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup {
+- .WorldCodeAiForget .WorldCodeAiNoteButtons {
+-   align-items: center;
 + .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine .CreatorPayoutLineText {
 ```
 
-#### 39. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L177-L180` → after: `L1200-L1215`)
+#### 116. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3099-L3108` → after: `L611-L613`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1200) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1200-L1215)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1200-L1215) · [Before (L177-L180)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L177-L180)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R611) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L611-L613)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L611-L613) · [Before (L3099-L3108)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3099-L3108)
 
 ```diff
--   max-height: 90vh;
--   max-height: 90dvh;
--   overflow: hidden;
--   position: relative
+-   gap: .75rem
+- }
+- 
+- .WorldCodeAiPlan .WorldCodeAiPlanSteps {
+-   margin: 0;
+-   padding-left: 1.4rem
+- }
+- 
+- .WorldCodeAiPlan .WorldCodeAiPlanSteps li {
+-   padding: .15rem 0
++   flex-direction: column;
 +   gap: .2rem;
 +   min-width: 0
-+ }
-+ 
+```
+
+#### 117. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3111-L3112` → after: `L616-L619`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R616) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L616-L619)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L616-L619) · [Before (L3111-L3112)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3111-L3112)
+
+```diff
+- .WorldCodeAiPlan .WorldCodeAiPlanStep-built {
+-   color: rgb(var(--wcai-panel-muted))
 + .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineTitle {
 +   font-size: max(1.15rem, 13px);
 +   font-weight: 800;
 +   overflow-wrap: anywhere
-+ }
-+ 
+```
+
+#### 118. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3115-L3116` → after: `L622-L627`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R622) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L622-L627)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L622-L627) · [Before (L3115-L3116)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3115-L3116)
+
+```diff
+- .WorldCodeAiPlan .WorldCodeAiPlanTick {
+-   color: rgb(var(--wcai-added))
 + .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere {
 +   color: #d2d2d2;
 +   display: flex;
@@ -3019,3833 +1760,3698 @@
 +   min-width: 0
 ```
 
-#### 40. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L184-L187` → after: `L1219-L1221`)
+#### 119. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3119-L3121` → after: `L630-L634`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1219) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1219-L1221)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1219-L1221) · [Before (L184-L187)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L184-L187)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R630) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L630-L634)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L630-L634) · [Before (L3119-L3121)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3119-L3121)
 
 ```diff
--   .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup {
--     box-sizing: border-box;
--     max-width: none;
--     width: calc(100vw - 2rem)
+- .WorldCodeAiPlan .WorldCodeAiPlanAsked {
+-   color: rgb(var(--wcai-panel-muted));
+-   font-size: .85rem
++ @media(orientation:portrait)and (max-width:600px) {
 +   .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere {
 +     flex-direction: column;
 +     gap: .1rem
++   }
 ```
 
-#### 41. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L191` → after: `L1225`)
+#### 120. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3124-L3125` → after: `L637-L640`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1225) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1225)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1225) · [Before (L191)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L191)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R637) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L637-L640)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L637-L640) · [Before (L3124-L3125)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3124-L3125)
 
 ```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby {
+- .WorldCodeAiSaveGame {
+-   margin-top: .4rem
 + .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho {
-```
-
-#### 42. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L193-L196` → after: `L1227-L1228`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1227) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1227-L1228)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1227-L1228) · [Before (L193-L196)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L193-L196)
-
-```diff
--   flex-direction: column;
--   max-width: 75vw;
--   min-height: 0;
--   width: 80rem
++   display: flex;
 +   gap: .35em;
 +   min-width: 0
 ```
 
-#### 43. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L200-L202` → after: `L1232-L1252`)
+#### 121. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3128-L3129` → after: `L643-L647`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1232) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1232-L1252)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1232-L1252) · [Before (L200-L202)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L200-L202)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R643) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L643-L647)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L643-L647) · [Before (L3128-L3129)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3128-L3129)
 
 ```diff
--   .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby {
--     max-width: none;
--     width: 100%
+- .WorldCodeAiSettings p {
+-   margin: 0
++ @media(orientation:portrait)and (max-width:600px) {
 +   .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho {
 +     flex-direction: column;
 +     gap: .1rem
 +   }
-+ }
-+ 
+```
+
+#### 122. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3132-L3134` → after: `L650-L655`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R650) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L650-L655)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L650-L655) · [Before (L3132-L3134)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3132-L3134)
+
+```diff
+- .WorldCodeAiSettings .WorldCodeAiAboutNote {
+-   color: rgb(var(--wcai-panel-muted));
+-   font-size: .9rem
 + .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho .CreatorPayoutLineBuyer,
 + .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho .CreatorPayoutLineGame {
 +   min-width: 0;
 +   overflow: hidden;
 +   text-overflow: ellipsis;
 +   white-space: nowrap
-+ }
-+ 
-+ .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho .CreatorPayoutLineGame+.CreatorPayoutLineBuyer:before {
-+   content: "· "
-+ ... (5 more added lines; see GitHub link above)
 ```
 
-#### 44. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L206-L207` → after: `L1256-L1268`)
+#### 123. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3137-L3139` → after: `L658-L659`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1256) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1256-L1268)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1256-L1268) · [Before (L206-L207)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L206-L207)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R658) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L658-L659)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L658-L659) · [Before (L3137-L3139)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3137-L3139)
 
 ```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby.CreateCustomLobbySuccess .CreateCustomLobbyBody {
--   overflow: hidden
+- .WorldCodeAiSettings .WorldCodeAiAboutHeading {
+-   font-weight: 700;
+-   margin-top: .4rem
++ .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho .CreatorPayoutLineGame+.CreatorPayoutLineBuyer:before {
++   content: "· "
+```
+
+#### 124. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3142-L3144` → after: `L662-L665`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R662) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L662-L665)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L662-L665) · [Before (L3142-L3144)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3142-L3144)
+
+```diff
+- .WorldCodeAiSettings .WorldCodeAiAboutError {
+-   color: rgb(var(--wcai-removed));
+-   font-size: .85rem
++ @media(orientation:portrait)and (max-width:600px) {
++   .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho .CreatorPayoutLineGame+.CreatorPayoutLineBuyer:before {
++     content: none
++   }
+```
+
+#### 125. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3147-L3148` → after: `L668-L670`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R668) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L668-L670)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L668-L670) · [Before (L3147-L3148)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3147-L3148)
+
+```diff
+- .WorldCodeAiSettings .WorldCodeAiHint {
+-   flex: none
 + .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWhen {
 +   flex-shrink: 0;
 +   white-space: nowrap
-+ }
-+ 
+```
+
+#### 126. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3151-L3154` → after: `L673-L674`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R673) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L673-L674)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L673-L674) · [Before (L3151-L3154)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3151-L3154)
+
+```diff
+- .WorldCodeAiSettings .WorldCodeAiSettingActions {
+-   align-items: center;
+-   display: flex;
+-   gap: .75rem
 + .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho+.CreatorPayoutLineWhen:before {
 +   content: "· "
-+ }
-+ 
+```
+
+#### 127. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3157-L3163` → after: `L677-L680`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R677) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L677-L680)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L677-L680) · [Before (L3157-L3163)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3157-L3163)
+
+```diff
+- .WorldCodeAiSettings .WorldCodeAiSettingList {
+-   display: flex;
+-   flex-direction: column;
+-   gap: .5rem;
+-   list-style: none;
+-   margin: 0;
+-   padding: 0
 + @media(orientation:portrait)and (max-width:600px) {
 +   .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho+.CreatorPayoutLineWhen:before {
 +     content: none
 +   }
 ```
 
-#### 45. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L210` → after: `L1271`)
+#### 128. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3166` → after: `L683`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1271) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1271)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1271) · [Before (L210)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L210)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R683) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L683)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L683) · [Before (L3166)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3166)
 
 ```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbySuccessOverlay {
+- .WorldCodeAiSettings .WorldCodeAiSetting {
 + .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine .CreatorPayoutLineCount {
 ```
 
-#### 46. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L212-L213` → after: `L1273-L1315`)
+#### 129. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3168-L3170` → after: `L685`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1273) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1273-L1315)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1273-L1315) · [Before (L212-L213)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L212-L213)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R685) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L685)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L685) · [Before (L3168-L3170)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3168-L3170)
 
 ```diff
--   background-color: #1d2540;
--   box-sizing: border-box;
+-   background-color: rgb(var(--wcai-panel-bg-dark));
+-   border: 1px solid rgb(var(--wcai-panel-border));
+-   display: flex;
 +   display: inline-flex;
-+   flex-wrap: wrap;
+```
+
+#### 130. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3172-L3199` → after: `L687-L690`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R687) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L687-L690)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L687-L690) · [Before (L3172-L3199)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3172-L3199)
+
+```diff
+-   gap: .3rem .75rem;
+-   padding: .4rem .6rem
+- }
+- 
+- .WorldCodeAiSettings .WorldCodeAiSettingLabel {
+-   display: flex;
+-   flex: 1 1 12rem;
+-   flex-direction: column;
+-   overflow-wrap: anywhere
+- }
+- 
+- .WorldCodeAiSettings .WorldCodeAiSettingLabel code {
+-   color: rgb(var(--wcai-panel-muted));
+-   font-size: .8rem
+- }
+- 
+- ... (12 more removed lines; see GitHub link above)
 +   font-size: max(1.1rem, 12px);
 +   font-weight: 800;
 +   gap: .15rem .35rem;
 +   justify-content: flex-end
-+ }
-+ 
+```
+
+#### 131. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3202-L3207` → after: `L693-L698`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R693) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L693-L698)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L693-L698) · [Before (L3202-L3207)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3202-L3207)
+
+```diff
+- .WorldCodeAiSettings .WorldCodeAiStepper {
+-   flex: none;
+-   font-size: 1.2rem;
+-   line-height: 1;
+-   min-height: 2.5rem;
+-   min-width: 2.5rem
 + .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine .CreatorPayoutLineCount .CreatorPayoutLineStruck {
 +   color: #d2d2d2;
 +   font-weight: 600;
 +   -webkit-text-decoration-color: #f39898;
 +   text-decoration-color: #f39898;
 +   text-decoration-thickness: 2px
-+ }
-+ 
-+ ... (27 more added lines; see GitHub link above)
 ```
 
-#### 47. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L216` → after: `L1318-L1319`)
+#### 132. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3210-L3211` → after: `L701-L702`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1318) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1318-L1319)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1318-L1319) · [Before (L216)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L216)
-
-```diff
--   gap: 4rem;
-+   font-size: max(1.05rem, 12px);
-+   gap: .8rem;
-```
-
-#### 48. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L219-L224` → after: `L1322-L1335`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1322) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1322-L1335)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1322-L1335) · [Before (L219-L224)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L219-L224)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R701) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L701-L702)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L701-L702) · [Before (L3210-L3211)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3210-L3211)
 
 ```diff
--   left: 0;
--   padding: 2rem 0;
--   position: absolute;
--   top: 0;
--   width: 100%;
--   z-index: 10
-+   text-align: center
-+ }
-+ 
-+ .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorSkuSalesFoot {
-+   align-items: flex-start;
-+   display: flex;
-+   flex-direction: column;
-+   gap: .3rem;
-+   padding: .5rem .9rem 0
-+ }
-+ 
-+ .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorSkuSalesFoot .CreatorSkuSalesMoreFailed {
-+   color: #f39898;
-+   font-size: max(1.05rem, 12px)
-```
-
-#### 49. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L227` → after: `L1338`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1338) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1338)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1338) · [Before (L227)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L227)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbySuccessOverlay .CreateCustomLobbySuccessTitle {
-+ .StudioMonetise .StudioMonetisePayout .CreatorPayoutTitleRow {
-```
-
-#### 50. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L233-L238` → after: `L1341-L1372`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1341) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1341-L1372)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1341-L1372) · [Before (L233-L238)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L233-L238)
-
-```diff
--   font-size: 12rem;
--   height: 14rem;
--   justify-content: center;
--   position: relative;
--   text-align: left;
--   width: 14rem
-+   gap: .5rem
-+ }
-+ 
-+ .StudioMonetise .StudioMonetisePayout .CreatorPayoutTitleRow .CreatorPayoutHelpButton {
-+   background: none;
-+   border: none;
-+   box-sizing: content-box;
-+   color: inherit;
-+   font: inherit;
-+   letter-spacing: inherit;
-+   line-height: inherit;
-+   margin: 0;
-+   padding: 0;
-+   text-align: inherit;
-+   text-shadow: inherit;
-+   text-transform: inherit
-+ ... (16 more added lines; see GitHub link above)
-```
-
-#### 51. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L241-L242` → after: `L1375-L1382`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1375) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1375-L1382)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1375-L1382) · [Before (L241-L242)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L241-L242)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbySuccessOverlay .CreateCustomLobbySuccessTitle .Confetti {
--   font-size: 6rem
-+ @media(hover:hover) {
-+   .StudioMonetise .StudioMonetisePayout .CreatorPayoutTitleRow .CreatorPayoutHelpButton:hover {
-+     color: #fff
-+   }
-+ }
-+ 
-+ .StudioMonetise .StudioMonetisePayout .CreatorPayoutTitleRow .CreatorPayoutHelpButton.pad-focused {
-+   color: #fff
-```
-
-#### 52. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L245-L246` → after: `L1385-L1388`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1385) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1385-L1388)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1385-L1388) · [Before (L245-L246)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L245-L246)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbySuccessOverlay .CreateCustomLobbySuccessTitle .Confetti .ConfettiParticle {
--   animation-delay: .2s
-+ @media(hover:none) {
-+   .StudioMonetise .StudioMonetisePayout .CreatorPayoutTitleRow .CreatorPayoutHelpButton:active {
-+     color: #fff
-+   }
-```
-
-#### 53. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L249` → after: `L1391`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1391) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1391)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1391) · [Before (L249)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L249)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbySuccessOverlay .CreateCustomLobbySuccessButtons {
-+ .StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot {
-```
-
-#### 54. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L254` → after: `L1395`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1395) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1395)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1395) · [Before (L254)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L254)
-
-```diff
--   justify-content: center
-+   justify-content: space-between
-```
-
-#### 55. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L257-L258` → after: `L1398-L1402`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1398) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1398-L1402)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1398-L1402) · [Before (L257-L258)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L257-L258)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbySuccessOverlay .CreateCustomLobbySuccessButtons .NewButton {
--   font-size: 3rem
-+ @media(orientation:portrait)and (max-width:600px) {
-+   .StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot {
-+     align-items: stretch;
-+     flex-direction: column
-+   }
-```
-
-#### 56. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L261-L262` → after: `L1405-L1410`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1405) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1405-L1410)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1405-L1410) · [Before (L261-L262)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L261-L262)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .PopupHeader {
--   margin-bottom: 1.5rem
-+ .StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutLegend {
-+   color: #d2d2d2;
-+   display: flex;
-+   flex-wrap: wrap;
-+   font-size: max(.95rem, 11px);
-+   gap: .3rem 1rem
-```
-
-#### 57. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L265-L272` → after: `L1413-L1416`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1413) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1413-L1416)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1413-L1416) · [Before (L265-L272)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L265-L272)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyBody {
--   flex: 0 1 auto;
--   min-height: 0;
--   overflow-x: hidden;
--   overflow-y: auto;
--   scroll-padding-block: 1.5rem 2rem;
--   scrollbar-color: #3c4b68 #1d2540;
--   scrollbar-width: thin
-+ .StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutLegend .CreatorPayoutLegendItem {
-+   align-items: center;
-+   display: inline-flex;
-+   gap: .4rem
-```
-
-#### 58. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L275-L277` → after: `L1419-L1424`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1419) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1419-L1424)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1419-L1424) · [Before (L275-L277)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L275-L277)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyBody::-webkit-scrollbar {
--   height: 6px;
--   width: 6px
-+ .StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutWithdraw {
-+   align-items: center;
-+   display: flex;
-+   flex-direction: column;
-+   flex-shrink: 0;
-+   gap: .5rem
-```
-
-#### 59. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L280-L281` → after: `L1427-L1429`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1427) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1427-L1429)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1427-L1429) · [Before (L280-L281)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L280-L281)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyBody::-webkit-scrollbar-track {
--   background-color: #1d2540
-+ .StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutWithdraw .CreatorPayoutWithdrawButton {
-+   font-size: max(1.3rem, 14px);
-+   white-space: nowrap
-```
-
-#### 60. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L284-L286` → after: `L1432-L1437`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1432) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1432-L1437)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1432-L1437) · [Before (L284-L286)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L284-L286)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyBody::-webkit-scrollbar-thumb {
--   background-color: #3c4b68;
--   border-radius: 0
-+ @media(pointer:coarse) {
-+   .StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutWithdraw .CreatorPayoutWithdrawButton {
-+     box-sizing: border-box;
-+     min-height: 44px;
-+     min-width: 44px
-+   }
-```
-
-#### 61. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L289-L291` → after: `L1440-L1445`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1440) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1440-L1445)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1440-L1445) · [Before (L289-L291)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L289-L291)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyBody.CreateCustomLobbyBodyMoreAbove {
--   mask-image: linear-gradient(180deg, transparent 0, #000 1.5rem, #000 100%, transparent);
--   -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 1.5rem, #000 100%, transparent)
-+ .StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutWithdraw .CreatorPayoutWithdrawNote {
-+   align-items: center;
-+   color: #d2d2d2;
-+   display: inline-flex;
-+   font-size: max(1rem, 11px);
-+   gap: .4rem
-```
-
-#### 62. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L294-L297` → after: `L1448-L1451`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1448) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1448-L1451)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1448-L1451) · [Before (L294-L297)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L294-L297)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyBody.CreateCustomLobbyBodyMoreBelow {
--   mask-image: linear-gradient(180deg, transparent 0, #000 0, #000 calc(100% - 2rem), transparent);
--   -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 0, #000 calc(100% - 2rem), transparent)
-- }
-+ @media(orientation:portrait)and (max-width:600px) {
-+   .StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutWithdraw {
-+     align-items: stretch
-+   }
-```
-
-#### 63. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L299-L301` → after: `L1453-L1455`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1453) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1453-L1455)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1453-L1455) · [Before (L299-L301)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L299-L301)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyBody.CreateCustomLobbyBodyMoreAbove.CreateCustomLobbyBodyMoreBelow {
--   mask-image: linear-gradient(180deg, transparent 0, #000 1.5rem, #000 calc(100% - 2rem), transparent);
--   -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 1.5rem, #000 calc(100% - 2rem), transparent)
-+   .StudioMonetise .StudioMonetisePayout .CreatorPayoutFoot .CreatorPayoutWithdraw .CreatorPayoutWithdrawNote {
-+     justify-content: center
-+   }
-```
-
-#### 64. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L304-L305` → after: `L1458`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1458) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1458)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1458) · [Before (L304-L305)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L304-L305)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyBody .CreateCustomLobbyFields {
--   align-items: stretch;
-+ .PromptGenericPopup.CreatorPayoutHelpPopup {
-```
-
-#### 65. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L308` → after: `L1461-L1462`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1461) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1461-L1462)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1461-L1462) · [Before (L308)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L308)
-
-```diff
--   gap: 2rem
-+   max-height: calc(100vh - 5rem);
-+   max-height: calc(100dvh - 5rem)
-```
-
-#### 66. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L311-L312` → after: `L1465-L1466`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1465) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1465-L1466)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1465-L1466) · [Before (L311-L312)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L311-L312)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .NameInput {
--   max-width: 100%
-+ .PromptGenericPopup.CreatorPayoutHelpPopup>* {
-+   flex-shrink: 0
-```
-
-#### 67. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L315-L316` → after: `L1469-L1478`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1469) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1469-L1478)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1469-L1478) · [Before (L315-L316)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L315-L316)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .NameInput .TextInput {
--   min-width: 0
-+ .PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody {
-+   display: flex;
-+   flex-direction: column;
-+   flex-shrink: 1;
-+   font-size: max(1.1rem, 13px);
-+   gap: .7rem;
-+   line-height: 1.4;
-+   max-width: 34rem;
-+   padding: 0 .4rem;
-+   text-align: left
-```
-
-#### 68. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L319-L320` → after: `L1481-L1491`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1481) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1481-L1491)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1481-L1491) · [Before (L319-L320)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L319-L320)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby:not(.AdvancedMode) .NameInput {
--   width: 100%
-+ .PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody p {
-+   margin: 0
-+ }
-+ 
-+ .PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody ul {
-+   display: flex;
-+   flex-direction: column;
-+   gap: .5rem;
-+   list-style: none;
-+   margin: 0;
-+   padding: 0
-```
-
-#### 69. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L323-L324` → after: `L1494-L1499`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1494) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1494-L1499)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1494-L1499) · [Before (L323-L324)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L323-L324)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby:not(.AdvancedMode) .NameInput .TextInput {
--   flex: 1 1 auto
-+ .PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody ul li {
-+   grid-gap: .6rem;
-+   align-items: baseline;
-+   display: grid;
-+   gap: .6rem;
-+   grid-template-columns: 1.6rem 1fr
-```
-
-#### 70. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L327-L329` → after: `L1502-L1504`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1502) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1502-L1504)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1502-L1504) · [Before (L327-L329)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L327-L329)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby:not(.AdvancedMode) .NameInput .Label,
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby:not(.AdvancedMode) .NameInput .TextInput {
--   font-size: 2rem
-+ .PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody ul li .svg-inline--fa {
-+   color: #ffb914;
-+   justify-self: center
-```
-
-#### 71. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L332-L337` → after: `L1507-L1508`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1507) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1507-L1508)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1507-L1508) · [Before (L332-L337)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L332-L337)
-
-```diff
-- @media(orientation:portrait)and (max-width:600px) {
-- 
--   .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby:not(.AdvancedMode) .NameInput .Label,
--   .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby:not(.AdvancedMode) .NameInput .TextInput {
--     font-size: 1.6rem
--   }
-+ .PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody .CreatorPayoutHelpYours {
-+   font-weight: 800
-```
-
-#### 72. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L340-L349` → after: `L1511-L1513`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1511) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1511-L1513)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1511-L1513) · [Before (L340-L349)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L340-L349)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyError {
--   align-items: center;
--   background-color: rgba(208, 44, 44, .1);
--   color: #f39898;
--   display: flex;
--   font-size: 1.25rem;
--   justify-content: center;
--   min-width: 0;
--   padding: 0 1rem;
--   text-align: left
-+ .PromptGenericPopup.CreatorPayoutHelpPopup .CreatorPayoutHelpBody .CreatorPayoutHelpSmall {
-+   color: #d2d2d2;
-+   font-size: max(.95rem, 11px)
-```
-
-#### 73. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L352-L354` → after: `L1516`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1516) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1516)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1516) · [Before (L352-L354)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L352-L354)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter {
--   align-items: center;
--   border-top: 2px solid hsla(0, 0%, 96%, .1);
-+ .StudioMonetise .CreatorPayoutSales {
-```
-
-#### 74. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L356-L362` → after: `L1518-L1519`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1518) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1518-L1519)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1518-L1519) · [Before (L356-L362)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L356-L362)
-
-```diff
--   flex: none;
--   flex-wrap: wrap;
--   gap: .5rem 1rem;
--   margin-top: 1rem;
--   min-width: 0;
--   padding-top: 1rem;
--   text-align: left
-+   flex-direction: column;
-+   gap: .5rem
-```
-
-#### 75. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L365-L366` → after: `L1522-L1524`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1522) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1522-L1524)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1522-L1524) · [Before (L365-L366)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L365-L366)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyAdvancedToggle .ClickableOtherInput {
--   position: relative
-+ .StudioMonetise .CreatorPayoutSales .CreatorPayoutSubTitle {
-+   font-size: max(1.25rem, 14px);
-+   margin: 0
-```
-
-#### 76. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L369-L374` → after: `L1527-L1530`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1527) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1527-L1530)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1527-L1530) · [Before (L369-L374)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L369-L374)
-
-```diff
-- @media(pointer:coarse) {
--   .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyAdvancedToggle .ClickableOtherInput:before {
--     content: "";
--     inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
--     position: absolute
--   }
-+ .StudioMonetise .CreatorPayoutSales .CreatorPayoutSalesNone {
-+   color: #d2d2d2;
-+   font-size: max(1.05rem, 12px);
-+   margin: 0
-```
-
-#### 77. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L377-L378` → after: `L1533-L1539`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1533) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1533-L1539)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1533-L1539) · [Before (L377-L378)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L377-L378)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyError {
--   flex-basis: 100%
-+ .StudioMonetise .CreatorPayoutSales .CreatorPayoutLines {
-+   display: flex;
-+   flex-direction: column;
-+   gap: .4rem;
-+   list-style: none;
-+   margin: 0;
-+   padding: 0
-```
-
-#### 78. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L381` → after: `L1542-L1543`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1542) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1542-L1543)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1542-L1543) · [Before (L381)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L381)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyButton {
-+ .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine {
-+   grid-gap: .4rem 1rem;
-```
-
-#### 79. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L383-L385` → after: `L1545-L1548`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1545) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1545-L1548)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1545-L1548) · [Before (L383-L385)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L383-L385)
-
-```diff
--   display: inline-flex;
--   height: 3rem;
--   justify-content: center
-+   display: grid;
-+   gap: .4rem 1rem;
-+   grid-template-columns: minmax(0, 1fr) auto;
-+   padding: .6rem .9rem
-```
-
-#### 80. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L388-L392` → after: `L1551-L1553`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1551) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1551-L1553)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1551-L1553) · [Before (L388-L392)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L388-L392)
-
-```diff
-- @media(pointer:coarse) {
--   .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyButton:before {
--     content: "";
--     inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
--     position: absolute
-+ @media(orientation:portrait)and (max-width:600px) {
-+   .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine {
-+     grid-template-columns: minmax(0, 1fr) minmax(0, 40%)
-```
-
-#### 81. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L396-L406` → after: `L1557-L1561`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1557) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1557-L1561)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1557-L1561) · [Before (L396-L406)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L396-L406)
-
-```diff
-- .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyButton .ButtonBody {
--   overflow: hidden;
--   padding: 0 1rem
-- }
-- 
-- .CustomLobbyDescription {
--   width: 100%
-- }
-- 
-- .CustomLobbyDescription .TextInput {
--   flex-grow: 1
-+ .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText {
-+   display: flex;
-+   flex-direction: column;
-+   gap: .2rem;
-+   min-width: 0
-```
-
-#### 82. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L409-L410` → after: `L1564-L1567`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1564) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1564-L1567)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1564-L1567) · [Before (L409-L410)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L409-L410)
-
-```diff
-- .WorldGamemode .Dropdown-placeholder {
--   width: 12rem
-+ .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineTitle {
-+   font-size: max(1.15rem, 13px);
-+   font-weight: 800;
-+   overflow-wrap: anywhere
-```
-
-#### 83. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L413` → after: `L1570`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1570) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1570)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1570) · [Before (L413)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L413)
-
-```diff
-- .SchematicListTitle {
-+ .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere {
-```
-
-#### 84. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L415-L418` → after: `L1572-L1575`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1572) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1572-L1575)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1572-L1575) · [Before (L415-L418)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L415-L418)
-
-```diff
--   font-size: 1rem;
--   padding-top: .5rem;
--   text-align: left;
--   width: 100%
-+   display: flex;
-+   font-size: max(.95rem, 11px);
-+   gap: .35em;
-+   min-width: 0
-```
-
-#### 85. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L421-L424` → after: `L1578-L1582`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1578) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1578-L1582)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1578-L1582) · [Before (L421-L424)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L421-L424)
-
-```diff
-- .SchematicListContainer {
--   background-color: #2e3a66;
--   padding: .5rem;
--   width: 100%
-+ @media(orientation:portrait)and (max-width:600px) {
-+   .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere {
-+     flex-direction: column;
-+     gap: .1rem
-+   }
-```
-
-#### 86. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L427-L429` → after: `L1585-L1588`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1585) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1585-L1588)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1585-L1588) · [Before (L427-L429)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L427-L429)
-
-```diff
-- .SchematicListContainer.SchematicListContainerDisabled {
--   filter: brightness(.6);
--   pointer-events: none
-+ .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho {
-+   display: flex;
-+   gap: .35em;
-+   min-width: 0
-```
-
-#### 87. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L432-L437` → after: `L1591-L1595`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1591) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1591-L1595)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1591-L1595) · [Before (L432-L437)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L432-L437)
-
-```diff
-- .PluginsGrid {
--   grid-gap: .5rem;
--   align-items: stretch;
--   display: grid;
--   gap: .5rem;
--   grid-template-columns: repeat(2, 1fr)
-+ @media(orientation:portrait)and (max-width:600px) {
-+   .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho {
-+     flex-direction: column;
-+     gap: .1rem
-+   }
-```
-
-#### 88. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L440-L445` → after: `L1598-L1599`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1598) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1598-L1599)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1598-L1599) · [Before (L440-L445)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L440-L445)
-
-```diff
-- .PluginCard {
--   --boxBackground: rgba(46, 58, 102, .5);
--   align-items: center;
--   cursor: pointer;
--   display: flex;
--   gap: .75rem;
-+ .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho .CreatorPayoutLineBuyer,
-+ .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho .CreatorPayoutLineGame {
-```
-
-#### 89. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L447-L448` → after: `L1601-L1603`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1601) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1601-L1603)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1601-L1603) · [Before (L447-L448)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L447-L448)
-
-```diff
--   padding: .6rem .75rem;
--   transition: scale .15s, background-color .15s, border-color .15s
-+   overflow: hidden;
-+   text-overflow: ellipsis;
-+   white-space: nowrap
-```
-
-#### 90. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L451-L453` → after: `L1606-L1612`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1606) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1606-L1612)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1606-L1612) · [Before (L451-L453)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L451-L453)
-
-```diff
-- @media(hover:hover) {
--   .PluginCard:hover {
--     scale: 1.03
-+ .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho .CreatorPayoutLineGame+.CreatorPayoutLineBuyer:before {
-+   content: "· "
-+ }
-+ 
-+ @media(orientation:portrait)and (max-width:600px) {
-+   .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho .CreatorPayoutLineGame+.CreatorPayoutLineBuyer:before {
-+     content: none
-```
-
-#### 91. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L457-L458` → after: `L1616-L1618`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1616) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1616-L1618)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1616-L1618) · [Before (L457-L458)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L457-L458)
-
-```diff
-- .PluginCard.pad-focused {
--   scale: 1.03
-+ .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWhen {
-+   flex-shrink: 0;
-+   white-space: nowrap
-```
-
-#### 92. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L461-L464` → after: `L1621-L1622`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1621) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1621-L1622)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1621-L1622) · [Before (L461-L464)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L461-L464)
-
-```diff
-- @media(hover:none) {
--   .PluginCard:active {
--     scale: 1.03
--   }
-+ .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho+.CreatorPayoutLineWhen:before {
-+   content: "· "
-```
-
-#### 93. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L467-L469` → after: `L1625-L1628`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1625) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1625-L1628)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1625-L1628) · [Before (L467-L469)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L467-L469)
-
-```diff
-- .PluginCard.PluginCardDisabledForm {
--   filter: brightness(.6);
--   pointer-events: none
-+ @media(orientation:portrait)and (max-width:600px) {
-+   .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineWhere .CreatorPayoutLineWho+.CreatorPayoutLineWhen:before {
-+     content: none
-+   }
-```
-
-#### 94. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L472` → after: `L1631`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1631) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1631)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1631) · [Before (L472)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L472)
-
-```diff
-- .PluginCard .PluginCardIcon {
-+ .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineCount {
-```
-
-#### 95. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L474-L478` → after: `L1633-L1638`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1633) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1633-L1638)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1633-L1638) · [Before (L474-L478)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L474-L478)
-
-```diff
--   display: flex;
--   flex-shrink: 0;
--   height: 4rem;
--   justify-content: center;
--   width: 4rem
-+   display: inline-flex;
-+   flex-wrap: wrap;
-+   font-size: max(1.1rem, 12px);
-+   font-weight: 800;
-+   gap: .15rem .35rem;
-+   justify-content: flex-end
-```
-
-#### 96. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L481-L489` → after: `L1641-L1646`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1641) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1641-L1646)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1641-L1646) · [Before (L481-L489)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L481-L489)
-
-```diff
-- .PluginCard .PluginCardIcon img {
--   -ms-interpolation-mode: nearest-neighbor;
--   height: 100%;
--   image-rendering: optimizeSpeed;
--   image-rendering: -o-crisp-edges;
--   image-rendering: pixelated;
--   image-rendering: optimize-contrast;
--   object-fit: contain;
--   width: 100%
-+ .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineCount .CreatorPayoutLineStruck {
-+   color: #d2d2d2;
-+   font-weight: 600;
-+   -webkit-text-decoration-color: #f39898;
-+   text-decoration-color: #f39898;
-+   text-decoration-thickness: 2px
-```
-
-#### 97. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L492-L498` → after: `L1649-L1654`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1649) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1649-L1654)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1649-L1654) · [Before (L492-L498)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L492-L498)
-
-```diff
-- .PluginCard .PluginCardBody {
--   display: flex;
--   flex: 1 1 auto;
--   flex-direction: column;
--   gap: .15rem;
--   min-width: 0;
--   text-align: left
-+ .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineCount .CreatorPayoutLineReason {
+- .WorldCodeAiSettings .WorldCodeAiSettingDone {
+-   color: rgb(var(--wcai-added));
++ .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine .CreatorPayoutLineCount .CreatorPayoutLineReason {
 +   color: #ffd572;
-+   flex-basis: 100%;
+```
+
+#### 133. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3213-L3242` → after: `L704-L706`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R704) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L704-L706)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L704-L706) · [Before (L3213-L3242)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3213-L3242)
+
+```diff
+-   font-size: .85rem
+- }
+- 
+- @media(max-height:520px) {
+-   .WorldCodeAiSettings .WorldCodeAiSettingList {
+-     gap: .3rem
+-   }
+- 
+-   .WorldCodeAiSettings .WorldCodeAiSetting {
+-     padding: .2rem .6rem;
+-     scroll-margin-bottom: 1.5rem
+-   }
+- 
+-   .WorldCodeAiSettings .WorldCodeAiSettingLabel {
+-     align-items: baseline;
+-     flex-direction: row;
+- ... (14 more removed lines; see GitHub link above)
 +   font-size: max(.9rem, 11px);
 +   font-weight: 600;
 +   text-align: right
 ```
 
-#### 98. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L501-L507` → after: `L1657-L1658`)
+#### 134. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3245-L3250` → after: `L709-L710`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1657) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1657-L1658)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1657-L1658) · [Before (L501-L507)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L501-L507)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R709) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L709-L710)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L709-L710) · [Before (L3245-L3250)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3245-L3250)
 
 ```diff
-- .PluginCard .PluginCardTitle {
--   color: #f6f6f6;
--   font-size: 1.2rem;
--   font-weight: 700;
--   overflow-x: hidden;
--   text-overflow: ellipsis;
--   white-space: nowrap
-+ .StudioMonetise .CreatorPayoutSales .CreatorPayoutLine .CreatorPayoutLineCount.CreatorPayoutLineCountLost .CreatorPayoutLineReason {
+- .WorldCodeAiSettings .WorldCodeAiSwitch {
+-   align-items: center;
+-   cursor: pointer;
+-   display: flex;
+-   gap: .4rem;
+-   min-height: 2.5rem
++ .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine .CreatorPayoutLineCount.CreatorPayoutLineCountLost .CreatorPayoutLineReason {
 +   color: #f39898
 ```
 
-#### 99. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L510-L520` → after: `L1661-L1662`)
+#### 135. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3253-L3255` → after: `L713-L716`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1661) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1661-L1662)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1661-L1662) · [Before (L510-L520)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L510-L520)
-
-```diff
-- .PluginCard .PluginCardDescription {
--   -webkit-line-clamp: 2;
--   -webkit-box-orient: vertical;
--   color: #d2d2d2;
--   display: -webkit-box;
--   font-size: .75rem;
--   overflow-x: hidden;
--   overflow-y: hidden;
--   text-overflow: ellipsis;
--   white-space: nowrap;
--   white-space: normal
-+ .StudioMonetise .CreatorPayoutSales .CreatorPayoutSalesFoot {
-+   padding: .2rem .9rem 0
-```
-
-#### 100. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L523-L524` → after: `L1665-L1667`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1665) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1665-L1667)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1665-L1667) · [Before (L523-L524)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L523-L524)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R713) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L713-L716)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L713-L716) · [Before (L3253-L3255)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3253-L3255)
 
 ```diff
-- .PluginCard .PluginCardToggleLabel {
--   color: #d2d2d2;
-+ .CreatorPayoutSwatch {
-+   border: 1px solid #101010;
-+   display: inline-block;
-```
-
-#### 101. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L526-L527` → after: `L1669-L1670`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1669) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1669-L1670)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1669-L1670) · [Before (L526-L527)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L526-L527)
-
-```diff
--   font-size: 1rem;
--   font-weight: 700
-+   height: .8em;
-+   width: .8em
-```
-
-#### 102. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L530-L532` → after: `L1673-L1674`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1673) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1673-L1674)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1673-L1674) · [Before (L530-L532)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L530-L532)
-
-```diff
-- .PluginCard.PluginCardEnabled {
--   --boxBackground: rgba(255, 185, 20, .2);
--   --boxEdgeColour: #ffb914
-+ .CreatorPayoutSwatch.CreatorPayoutSwatchRolledOver {
-+   background-color: #3ecea3
-```
-
-#### 103. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L535-L536` → after: `L1677-L1682`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1677) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1677-L1682)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1677-L1682) · [Before (L535-L536)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L535-L536)
-
-```diff
-- .PluginCard.PluginCardEnabled .PluginCardToggleLabel {
--   color: #ffb914
-+ .CreatorPayoutSwatch.CreatorPayoutSwatchGems {
-+   background-color: #f38ab6
-+ }
-+ 
-+ .CreatorPayoutSwatch.CreatorPayoutSwatchCores {
-+   background-color: #af61dd
-```
-
-#### 104. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L638-L644` → after: `L1784-L1787`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1784) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1784-L1787)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1784-L1787) · [Before (L638-L644)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L638-L644)
-
-```diff
-- .BloxdForm.GamemodeForm .SectionBody,
-- .BloxdForm.MapTypeForm .SectionBody {
--   grid-gap: .5rem;
--   align-items: stretch;
--   display: grid;
--   gap: .5rem;
--   grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr))
-+ @keyframes CreatorPayoutTrackRun {
-+   0% {
-+     transform: translateX(-100%)
+- [data-asks-ai]:after {
+-   content: " ✨";
+-   font-size: .85em
++ @media(orientation:portrait)and (max-width:600px) {
++   .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine {
++     grid-template-columns: minmax(0, 1fr) auto
 +   }
 ```
 
-#### 105. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L647-L663` → after: `L1790-L1794`)
+#### 136. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3258-L3261` → after: `L719-L722`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1790) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1790-L1794)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1790-L1794) · [Before (L647-L663)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L647-L663)
-
-```diff
-- .BloxdForm.GamemodeForm .SectionBody .MapType,
-- .BloxdForm.GamemodeForm .SectionBody .WorldGamemode,
-- .BloxdForm.MapTypeForm .SectionBody .MapType,
-- .BloxdForm.MapTypeForm .SectionBody .WorldGamemode {
--   background: none;
--   border: 3px solid transparent;
--   box-sizing: content-box;
--   color: inherit;
--   cursor: pointer;
--   font: inherit;
--   letter-spacing: inherit;
--   line-height: inherit;
--   margin: 0;
--   padding: 0;
--   text-align: inherit;
--   text-shadow: inherit;
-- ... (1 more removed lines; see GitHub link above)
-+ @keyframes CreatorPayoutTrackArrive {
-+   0% {
-+     opacity: 0;
-+     transform: translateX(2rem)
-+   }
-```
-
-#### 106. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L666-L670` → after: `L1797-L1800`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1797) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1797-L1800)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1797-L1800) · [Before (L666-L670)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L666-L670)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R719) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L719-L722)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L719-L722) · [Before (L3258-L3261)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3258-L3261)
 
 ```diff
-- .BloxdForm.GamemodeForm .SectionBody .MapType.Selected,
-- .BloxdForm.GamemodeForm .SectionBody .WorldGamemode.Selected,
-- .BloxdForm.MapTypeForm .SectionBody .MapType.Selected,
-- .BloxdForm.MapTypeForm .SectionBody .WorldGamemode.Selected {
--   border-color: #ffb914
-+ @keyframes CreatorPayoutTrackLight {
-+   0% {
-+     opacity: 0
-+   }
-```
-
-#### 107. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L673-L678` → after: `L1803-L1804`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1803) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1803-L1804)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1803-L1804) · [Before (L673-L678)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L673-L678)
-
-```diff
-- .BloxdForm.GamemodeForm .SectionBody .MapType.Off,
-- .BloxdForm.GamemodeForm .SectionBody .WorldGamemode.Off,
-- .BloxdForm.MapTypeForm .SectionBody .MapType.Off,
-- .BloxdForm.MapTypeForm .SectionBody .WorldGamemode.Off {
--   background: none;
--   color: #adadad
-+ .StudioMonetise .CreatorPayoutTrack {
-+   padding: 0 max(2.8rem, 28px) 0 max(1.6rem, 16px)
-```
-
-#### 108. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L681-L685` → after: `L1807-L1809`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1807) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1807-L1809)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1807-L1809) · [Before (L681-L685)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L681-L685)
-
-```diff
-- .BloxdForm.GamemodeForm .SectionBody .MapType:disabled,
-- .BloxdForm.GamemodeForm .SectionBody .WorldGamemode:disabled,
-- .BloxdForm.MapTypeForm .SectionBody .MapType:disabled,
-- .BloxdForm.MapTypeForm .SectionBody .WorldGamemode:disabled {
--   cursor: default
-+ .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackRoad {
-+   margin: calc(max(2.4rem, 24px) + max(6.4rem, 64px)/2) 0 max(3rem, 30px);
-+   position: relative
-```
-
-#### 109. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L688` → after: `L1812-L1818`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1812) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1812-L1818)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1812-L1818) · [Before (L688)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L688)
-
-```diff
-- @media(pointer:coarse) {
-+ .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackGlow {
-+   box-shadow: 0 0 1.4rem .2rem rgba(243, 138, 182, .35), 0 0 .5rem rgba(243, 138, 182, .5);
-+   height: max(2rem, 20px);
-+   left: 0;
-+   position: absolute;
-+   top: 0
-+ }
-```
-
-#### 110. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L690-L696` → after: `L1820-L1847`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1820) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1820-L1847)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1820-L1847) · [Before (L690-L696)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L690-L696)
-
-```diff
--   .BloxdForm.GamemodeForm .SectionBody .MapType:before,
--   .BloxdForm.GamemodeForm .SectionBody .WorldGamemode:before,
--   .BloxdForm.MapTypeForm .SectionBody .MapType:before,
--   .BloxdForm.MapTypeForm .SectionBody .WorldGamemode:before {
--     content: "";
--     inset: min(0px, (100% - 44px)/2) max(.5rem/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
--     position: absolute
-+ @media(prefers-reduced-motion:no-preference) {
-+   .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackGlow {
-+     animation: CreatorPayoutTrackLight .5s ease-out 1.4s backwards
-+   }
-+ }
-+ 
-+ .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackBar {
-+   background-color: #303c53;
-+   border: 1px solid #101010;
-+   box-sizing: border-box;
-+   height: max(2rem, 20px);
+- .WorldCodeAiBusyEntry>.WorldCodeAiHint,
+- .WorldCodeAiHistory>.WorldCodeAiHint,
+- .WorldCodeAiQuestion>.WorldCodeAiHint {
+-   flex: none
++ .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorPayoutLine .CreatorPayoutLineText .CreatorPayoutLineTitle {
 +   overflow: hidden;
-+   position: relative
-+ }
-+ 
-+ .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFill,
-+ ... (12 more added lines; see GitHub link above)
-```
-
-#### 111. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L700-L703` → after: `L1851-L1879`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1851) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1851-L1879)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1851-L1879) · [Before (L700-L703)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L700-L703)
-
-```diff
-- .BloxdForm.GamemodeForm .SectionBody .MapType,
-- .BloxdForm.GamemodeForm .SectionBody .WorldGamemode,
-- .BloxdForm.MapTypeForm .SectionBody .MapType,
-- .BloxdForm.MapTypeForm .SectionBody .WorldGamemode {
-+ .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFill {
-+   bottom: 0;
-+   display: flex;
-+   justify-content: flex-end
-+ }
-+ 
-+ .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFill>span {
-+   flex-shrink: 0;
-+   min-width: 4px
-+ }
-+ 
-+ .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFill>span.CreatorPayoutFillRolledOver {
-+   background-color: #3ecea3
-+ }
-+ 
-+ .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackFill>span.CreatorPayoutFillGems {
-+ ... (13 more added lines; see GitHub link above)
-```
-
-#### 112. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L705-L708` → after: `L1881-L1885`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1881) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1881-L1885)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1881-L1885) · [Before (L705-L708)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L705-L708)
-
-```diff
--   background-image: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)), var(--background-image);
--   background-position: 50%;
--   background-size: cover;
--   border-radius: 0;
-+   background-color: #394980;
-+   border: 2px solid #ffb914;
-+   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-+   box-sizing: border-box;
-+   color: #fff;
-```
-
-#### 113. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L710` → after: `L1887-L1888`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1887) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1887-L1888)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1887-L1888) · [Before (L710)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L710)
-
-```diff
--   height: 3rem;
-+   font-size: max(1.1rem, 11px);
-+   height: max(2.2rem, 21px);
-```
-
-#### 114. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L712-L714` → after: `L1890-L1894`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1890) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1890-L1894)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1890-L1894) · [Before (L712-L714)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L712-L714)
-
-```diff
--   padding: 1rem;
--   position: relative;
--   transition: border-color .2s
-+   position: absolute;
-+   right: 0;
-+   top: 50%;
-+   transform: translate(50%, -50%);
-+   width: max(2.2rem, 21px)
-```
-
-#### 115. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L717` → after: `L1897-L1903`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1897) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1897-L1903)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1897-L1903) · [Before (L717)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L717)
-
-```diff
-- @media(orientation:portrait)and (max-width:600px) {
-+ .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestones {
-+   inset: 0;
-+   list-style: none;
-+   margin: 0;
-+   padding: 0;
-+   position: absolute
-+ }
-```
-
-#### 116. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L719-L724` → after: `L1905-L1907`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1905) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1905-L1907)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1905-L1907) · [Before (L719-L724)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L719-L724)
-
-```diff
--   .BloxdForm.GamemodeForm .SectionBody .MapType,
--   .BloxdForm.GamemodeForm .SectionBody .WorldGamemode,
--   .BloxdForm.MapTypeForm .SectionBody .MapType,
--   .BloxdForm.MapTypeForm .SectionBody .WorldGamemode {
--     font-size: 1.25rem;
--     padding: .5rem
-+ @media(prefers-reduced-motion:no-preference) {
-+   .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestones {
-+     animation: CreatorPayoutTrackArrive .5s ease-out backwards
-```
-
-#### 117. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L728-L729` → after: `L1911-L1915`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1911) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1911-L1915)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1911-L1915) · [Before (L728-L729)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L728-L729)
-
-```diff
-- .BloxdForm.MapTypeForm .SectionBody {
--   grid-template-columns: repeat(auto-fill, minmax(14.4rem, 1fr))
-+ .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone {
-+   height: max(2rem, 20px);
-+   position: absolute;
-+   top: 0;
-+   width: 0
-```
-
-#### 118. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L732-L736` → after: `L1918-L1919`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1918) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1918-L1919)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1918-L1919) · [Before (L732-L736)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L732-L736)
-
-```diff
-- .BloxdForm.GamemodeForm.BasicOptions .SectionBody,
-- .BloxdForm.MapTypeForm.BasicOptions .SectionBody {
--   grid-auto-columns: minmax(0, 1fr);
--   grid-auto-flow: column;
--   grid-template-columns: none
-+ .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_start {
-+   left: 0
-```
-
-#### 119. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L739-L740` → after: `L1922-L1930`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R1922) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L1922-L1930)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L1922-L1930) · [Before (L739-L740)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L739-L740)
-
-```diff
-- .BloxdForm.GamemodeForm.BasicOptions .SectionBody .WorldGamemode {
--   height: 6rem
-+ .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone .CreatorPayoutTrackUsd {
-+   color: #d2d2d2;
-+   font-size: max(1.2rem, 12px);
-+   font-weight: 800;
-+   left: 0;
-+   position: absolute;
-+   top: calc(max(2.4rem, 24px)*-1);
-+   transform: translate(-50%, -50%);
-+   white-space: nowrap
-```
-
-#### 120. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L745-L749` → after: `L2016-L2037`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R2016) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L2016-L2037)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L2016-L2037) · [Before (L745-L749)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L745-L749)
-
-```diff
--   .BloxdForm.GamemodeForm .SectionBody,
--   .BloxdForm.MapTypeForm .SectionBody,
--   .BloxdForm.MapTypeForm.BasicOptions .SectionBody {
--     grid-auto-flow: row;
--     grid-template-columns: repeat(2, minmax(0, 1fr))
-+ @keyframes spinningRays {
-+   to {
-+     rotate: 1turn
-+   }
-+ }
-+ 
-+ .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackRays {
-+   aspect-ratio: 1;
-+   background: var(--spinningRays) center/100% 100%;
-+   left: 50%;
-+   position: absolute;
-+   top: calc(max(2.4rem, 24px)*-1);
-+   translate: -50% -50%;
-+   width: max(6.4rem, 64px)
-+ }
-+ 
-+ ... (6 more added lines; see GitHub link above)
-```
-
-#### 121. `bundles/bloxd.io/chunks/css/153.css` (Changed code · before: `L752-L753` → after: `L2041-L2054`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5R2041) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-8fa9449592bb4d76b57ad927d8c2b4b4a0cdbebcc1797a3f52495869e93884f5) · [After (L2041-L2054)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/153.css#L2041-L2054) · [Before (L752-L753)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/153.css#L752-L753)
-
-```diff
--   .BloxdForm.GamemodeForm.BasicOptions .SectionBody .WorldGamemode {
--     height: 3rem
-+ .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackRays {
-+   pointer-events: none
-+ }
-+ 
-+ .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackUsd {
-+   --aura-size: max(7rem, 70px);
-+   --aura-colour: rgba(255, 206, 91, .6);
-+   color: #fff;
-+   font-size: max(1.6rem, 16px)
-+ }
-+ 
-+ @media(orientation:portrait)and (max-width:600px) {
-+   .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_next .CreatorPayoutTrackUsd {
-+     font-size: max(1.3rem, 13px)
-```
-
-## `bloxd.io` · `bundles/bloxd.io/chunks/css/175.css` (bh5xp.f7492d1c → vulf6.a745cd61)
-
-- **File**: `bundles/bloxd.io/chunks/css/175.css` (15 changed item(s) total)
-- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762)
-
-#### 1. `bundles/bloxd.io/chunks/css/175.css` (Changed code · before: `L1-L14` → after: `L1-L86`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762R1) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762) · [After (L1-L86)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/175.css#L1-L86) · [Before (L1-L14)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/175.css#L1-L14)
-
-```diff
-- .StudioMonetise .StudioMonetiseSection .CreatorProductListHead {
--   align-items: flex-start;
--   display: flex;
--   flex-wrap: wrap;
--   gap: .8rem 1rem;
--   justify-content: space-between
-- }
-- 
-- .StudioMonetise .StudioMonetiseSection .CreatorProductListHead .StudioMonetiseSectionIntro {
--   margin-top: .35rem
-- }
-- 
-- .StudioMonetise .StudioMonetiseSection .CreatorProductListHead .CreatorProductListAdd {
--   font-size: max(1.1rem, 13px)
-+ .PremiumCurrencyPurchase.CreatorPurchase {
-+   gap: max(1rem, 8px)
-+ }
-+ 
-+ .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseHeader {
-+   justify-content: space-between;
-+   padding-left: calc(var(--popupPadding) - .35rem);
-+   text-align: left
-+ }
-+ 
-+ .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBalance {
-+   flex-shrink: 0;
-+   font-size: 1.6rem
-+ }
-+ 
-+ @media(orientation:portrait)and (max-width:600px) {
-+ ... (70 more added lines; see GitHub link above)
-```
-
-#### 2. `bundles/bloxd.io/chunks/css/175.css` (Changed code · before: `L18` → after: `L90`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762R90) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762) · [After (L90)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/175.css#L90) · [Before (L18)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/175.css#L18)
-
-```diff
--   .StudioMonetise .StudioMonetiseSection .CreatorProductListHead .CreatorProductListAdd {
-+   .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseMemberCores {
-```
-
-#### 3. `bundles/bloxd.io/chunks/css/175.css` (Changed code · before: `L25-L34` → after: `L97-L103`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762R97) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762) · [After (L97-L103)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/175.css#L97-L103) · [Before (L25-L34)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/175.css#L25-L34)
-
-```diff
-- .StudioMonetise .StudioMonetiseSection .CreatorProductEmpty {
--   align-items: center;
--   display: flex;
--   flex-wrap: wrap;
--   gap: 1rem 1.5rem;
--   justify-content: space-between;
--   padding: 1.2rem 1.4rem
-- }
-- 
-- .StudioMonetise .StudioMonetiseSection .CreatorProductEmpty .CreatorProductEmptySteps {
-+ .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseShort {
-+   color: #ffd572;
-+   font-size: 1.6rem;
-+   text-align: left
-+ }
-+ 
-+ .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundles {
-```
-
-#### 4. `bundles/bloxd.io/chunks/css/175.css` (Changed code · before: `L37-L57` → after: `L106-L110`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762R106) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762) · [After (L106-L110)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/175.css#L106-L110) · [Before (L37-L57)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/175.css#L37-L57)
-
-```diff
--   font-size: max(1.1rem, 13px);
--   gap: .6rem;
--   list-style: none;
--   margin: 0;
--   padding: 0
-- }
-- 
-- .StudioMonetise .StudioMonetiseSection .CreatorProductEmpty .CreatorProductEmptySteps li {
--   align-items: center;
--   display: flex;
--   gap: .7rem
-- }
-- 
-- .StudioMonetise .StudioMonetiseSection .CreatorProductEmpty .CreatorProductEmptySteps .CreatorProductEmptyStepNumber {
--   align-items: center;
--   background-color: #4c3706;
-- ... (5 more removed lines; see GitHub link above)
-+   gap: max(.6rem, 8px)
-+ }
-+ 
-+ .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundlesLoading {
-+   display: flex;
-```
-
-#### 5. `bundles/bloxd.io/chunks/css/175.css` (Changed code · before: `L59-L138` → after: `L112-L116`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762R112) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762) · [After (L112-L116)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/175.css#L112-L116) · [Before (L59-L138)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/175.css#L59-L138)
-
-```diff
--   width: max(2rem, 22px)
-- }
-- 
-- .StudioMonetise .StudioMonetiseSection .CreatorProductEmpty .CreatorProductEmptyAdd {
--   font-size: max(1.2rem, 14px)
-- }
-- 
-- @media(pointer:coarse) {
--   .StudioMonetise .StudioMonetiseSection .CreatorProductEmpty .CreatorProductEmptyAdd {
--     box-sizing: border-box;
--     min-height: 44px;
--     min-width: 44px
--   }
-- }
-- 
-- @media(orientation:portrait)and (max-width:600px) {
-- ... (64 more removed lines; see GitHub link above)
-+   min-height: 6rem
-+ }
-+ 
-+ .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundle {
-+   background: none;
-```
-
-#### 6. `bundles/bloxd.io/chunks/css/175.css` (Changed code · before: `L140-L365` → after: `L118`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762R118) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762) · [After (L118)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/175.css#L118) · [Before (L140-L365)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/175.css#L140-L365)
-
-```diff
--   color: #d2d2d2;
--   display: flex;
--   flex-wrap: wrap;
--   font-size: max(1.05rem, 12px);
--   gap: .4rem .7rem;
--   padding: .7rem .9rem
-- }
-- 
-- .PromptGenericPopup.CreatorProductEditor .CreatorProductStatusLine .CreatorProductStatusLineLive {
--   align-items: center;
--   color: #f6f6f6;
--   display: inline-flex;
--   flex-basis: 100%;
--   gap: .5rem
-- }
-- 
-- ... (210 more removed lines; see GitHub link above)
-+   border: .2rem solid transparent;
-```
-
-#### 7. `bundles/bloxd.io/chunks/css/175.css` (Changed code · before: `L378-L381` → after: `L132-L197`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762R132) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762) · [After (L132-L197)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/175.css#L132-L197) · [Before (L378-L381)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/175.css#L378-L381)
-
-```diff
-- .PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile .CreatorProductIcon {
--   align-items: center;
--   background-color: #171d33;
--   display: flex;
-+ @media(hover:hover) {
-+   .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundle:not(:disabled):hover {
-+     background-color: #394980
-+   }
-+ }
-+ 
-+ .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundle:not(:disabled).pad-focused {
-+   background-color: #394980
-+ }
-+ 
-+ @media(hover:none) {
-+   .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundle:not(:disabled):active {
-+     background-color: #394980
-+   }
-+ }
-+ 
-+ ... (50 more added lines; see GitHub link above)
-```
-
-#### 8. `bundles/bloxd.io/chunks/css/175.css` (Changed code · before: `L383-L485` → after: `L199-L238`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762R199) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762) · [After (L199-L238)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/175.css#L199-L238) · [Before (L383-L485)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/175.css#L383-L485)
-
-```diff
--   height: 100%;
--   image-rendering: pixelated;
--   justify-content: center;
--   width: 100%
-- }
-- 
-- .PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile .CreatorProductIcon>.TintedImage,
-- .PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile .CreatorProductIcon>img {
--   height: 80%;
--   width: 80%
-- }
-- 
-- .PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile .CreatorProductIcon>img {
--   object-fit: contain
-- }
-- 
-- ... (87 more removed lines; see GitHub link above)
-+   font-weight: 800;
-+   white-space: nowrap
-+ }
-+ 
-+ .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseHint {
-+   color: #d2d2d2;
-+   font-size: max(1.4rem, 11px);
-+   text-align: left
-+ }
-+ 
-+ .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseTestNotice {
-+   align-self: stretch;
-+   background-color: #4c3706;
-+   color: #ffd572;
-+   font-size: max(1.4rem, 11px);
-+   font-weight: 800;
-+ ... (24 more added lines; see GitHub link above)
-```
-
-#### 9. `bundles/bloxd.io/chunks/css/175.css` (Changed code · before: `L489` → after: `L242-L246`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762R242) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762) · [After (L242-L246)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/175.css#L242-L246) · [Before (L489)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/175.css#L489)
-
-```diff
--   .CodeSnippet .CodeSnippetCopy {
-+ 
-+   .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBuy>.GoldButton,
-+   .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseOk,
-+   .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseRetry,
-+   .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseWait {
-```
-
-#### 10. `bundles/bloxd.io/chunks/css/175.css` (Changed code · before: `L496-L503` → after: `L253-L263`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762R253) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762) · [After (L253-L263)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/175.css#L253-L263) · [Before (L496-L503)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/175.css#L496-L503)
-
-```diff
-- .CodeSnippet .CodeSnippetCopy {
--   align-items: center;
--   color: #d2d2d2;
--   cursor: pointer;
--   display: flex;
--   font-size: max(1.3rem, 14px);
--   height: 2.8rem;
--   justify-content: center;
-+ .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBuy {
-+   display: flex;
-+   flex-direction: column;
-+   position: relative
-+ }
-+ 
-+ .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBuy .CreatorPurchaseBuyBar {
-+   background: rgba(23, 29, 51, .6);
-+   display: none;
-+   inset: 0;
-+   pointer-events: none;
-```
-
-#### 11. `bundles/bloxd.io/chunks/css/175.css` (Changed code · before: `L505-L527` → after: `L265-L298`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762R265) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762) · [After (L265-L298)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/175.css#L265-L298) · [Before (L505-L527)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/175.css#L505-L527)
-
-```diff
--   right: 0;
--   top: 0;
--   width: 2.8rem
-- }
-- 
-- @media(hover:hover) {
--   .CodeSnippet .CodeSnippetCopy:hover {
--     color: #fff
--   }
-- }
-- 
-- .CodeSnippet .CodeSnippetCopy.pad-focused {
--   color: #fff
-- }
-- 
-- @media(hover:none) {
-- ... (7 more removed lines; see GitHub link above)
-+   transform-origin: right center;
-+   z-index: 2
-+ }
-+ 
-+ .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBuy.CreatorPurchaseBuyFilling .CreatorPurchaseBuyBar {
-+   animation: CreatorPurchaseBuyFill linear both;
-+   display: block
-+ }
-+ 
-+ @keyframes CreatorPurchaseBuyFill {
-+   0% {
-+     transform: scaleX(1)
-+   }
-+ 
-+   to {
-+     transform: scaleX(0)
-+ ... (18 more added lines; see GitHub link above)
-```
-
-#### 12. `bundles/bloxd.io/chunks/css/175.css` (Changed code · before: `L629-L636` → after: `L400-L409`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762R400) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762) · [After (L400-L409)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/175.css#L400-L409) · [Before (L629-L636)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/175.css#L629-L636)
-
-```diff
-- .StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats {
--   grid-gap: .6rem;
--   display: grid;
--   gap: .6rem;
--   grid-template-columns: repeat(auto-fit, minmax(min(100%, max(12rem, 150px)), 1fr));
--   list-style: none;
--   margin: 0;
--   padding: 0
-+ .GenericPopup.CreatorPurchaseSuccessScreen .MiddleScreenPopupBackground.ShowBackground {
-+   background-color: rgba(23, 29, 51, .6)
-+ }
-+ 
-+ .MiddleScreenPopupBackground .MiddleScreenPopup.CreatorPurchaseSuccessPopup {
-+   box-sizing: border-box;
-+   max-height: 100%;
-+   overflow-x: hidden;
-+   overflow-y: auto;
-+   overflow: hidden auto
-```
-
-#### 13. `bundles/bloxd.io/chunks/css/175.css` (Changed code · before: `L640-L649` → after: `L413-L421`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762R413) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762) · [After (L413-L421)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/175.css#L413-L421) · [Before (L640-L649)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/175.css#L640-L649)
-
-```diff
--   .StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats {
--     grid-template-columns: 1fr 1fr
--   }
-- 
--   .StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats .StudioMonetiseSalesStat.StudioMonetiseSalesStatLead {
--     grid-column: span 2
--   }
-- }
-- 
-- .StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats .StudioMonetiseSalesStat {
-+   .MiddleScreenPopupBackground .MiddleScreenPopup.CreatorPurchaseSuccessPopup {
-+     box-sizing: border-box;
-+     max-width: none;
-+     width: calc(100vw - 2rem)
-+   }
-+ }
-+ 
-+ .CreatorPurchaseSuccess {
-+   align-items: center;
-```
-
-#### 14. `bundles/bloxd.io/chunks/css/175.css` (Changed code · before: `L652-L657` → after: `L424-L570`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762R424) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762) · [After (L424-L570)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/175.css#L424-L570) · [Before (L652-L657)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/175.css#L652-L657)
-
-```diff
--   gap: .35rem;
--   padding: .7rem .9rem
-- }
-- 
-- .StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats .StudioMonetiseSalesStat .StudioMonetiseSalesStatLabel {
--   align-items: center;
-+   gap: max(1rem, 8px);
-+   max-width: 100%;
-+   width: 35rem
-+ }
-+ 
-+ .CreatorPurchaseSuccess .CreatorPurchaseHeader {
-+   animation: creatorPurchaseSuccessStamp .4s cubic-bezier(.2, .9, .3, 1) .15s both;
-+   justify-content: center;
-+   padding-inline: 1rem;
-+   z-index: 1
-+ }
-+ 
-+ .CreatorPurchaseSuccess .CreatorPurchaseHeader .CreatorPurchaseTestBadge {
-+   background-color: #4c3706;
-+   color: #ffd572;
-+   flex-shrink: 0;
-+ ... (131 more added lines; see GitHub link above)
-```
-
-#### 15. `bundles/bloxd.io/chunks/css/175.css` (Changed code · before: `L659-L700` → after: `L572-L716`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762R572) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-656dc3d0a53cfb862e9bf23c28e4fad963a8e075192e14a4aef8f3a4e8c62762) · [After (L572-L716)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/175.css#L572-L716) · [Before (L659-L700)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/175.css#L659-L700)
-
-```diff
--   display: flex;
--   font-size: max(1rem, 11px);
--   gap: .45rem
-- }
-- 
-- .StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats .StudioMonetiseSalesStat .StudioMonetiseSalesStatLabel .svg-inline--fa {
--   color: #ffb914
-- }
-- 
-- .StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats .StudioMonetiseSalesStat .StudioMonetiseSalesStatValue {
--   color: #fff;
--   font-size: max(1.3rem, 14px);
--   font-weight: 800;
--   margin-top: auto
-- }
-- 
-- ... (26 more removed lines; see GitHub link above)
-+   display: -webkit-box;
-+   font-size: max(1.5rem, 11px);
-+   overflow-wrap: break-word;
-+   overflow-x: hidden;
-+   overflow-y: hidden;
 +   text-overflow: ellipsis;
-+   white-space: nowrap;
-+   white-space: normal
-+ }
-+ 
-+ .CreatorPurchaseSuccess .CreatorPurchaseSuccessDescription,
-+ .CreatorPurchaseSuccess .CreatorPurchaseSuccessOk {
-+   animation: creatorPurchaseSuccessRise .35s cubic-bezier(.2, .9, .3, 1) calc(var(--okDelay) - .35s) both
-+ }
-+ 
-+ .CreatorPurchaseSuccess .CreatorPurchaseSuccessOk .GoldButton {
-+ ... (129 more added lines; see GitHub link above)
++   white-space: nowrap
 ```
 
-## `bloxd.io` · `bundles/bloxd.io/chunks/css/181.css` (bh5xp.f7492d1c → vulf6.a745cd61)
+#### 137. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3264-L3273` → after: `L725-L728`)
 
-- **File**: `bundles/bloxd.io/chunks/css/181.css` (95 changed item(s) total)
-- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361)
-
-#### 1. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L1-L4` → after: `L1-L6`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R1) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L1-L6)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L1-L6) · [Before (L1-L4)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L1-L4)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R725) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L725-L728)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L725-L728) · [Before (L3264-L3273)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3264-L3273)
 
 ```diff
-- @keyframes rainbowShimmer {
--   0% {
--     transform: translateX(0)
--   }
-+ .PlayerProfile .PlayerProfileContent {
-+   align-items: center;
-+   display: flex;
-+   gap: 2rem;
-+   justify-content: center
-+ }
-```
-
-#### 2. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L6-L8` → after: `L8-L11`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R8) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L8-L11)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L8-L11) · [Before (L6-L8)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L6-L8)
-
-```diff
--   to {
--     transform: translateX(88.88889%)
--   }
-+ .PlayerProfile .PlayerProfileLeft {
-+   align-items: center;
-+   display: flex;
-+   flex-direction: column
-```
-
-#### 3. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L11-L14` → after: `L14-L17`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R14) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L14-L17)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L14-L17) · [Before (L11-L14)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L11-L14)
-
-```diff
-- @keyframes rainbowShimmerPosition {
--   to {
--     background-position: -200% 0
--   }
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileName {
-+   font-size: 2rem;
-+   text-align: center;
-+   word-break: break-word
-```
-
-#### 4. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L17-L20` → after: `L20-L22`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R20) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L20-L22)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L20-L22) · [Before (L17-L20)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L17-L20)
-
-```diff
-- @keyframes fadeIn {
--   0% {
--     opacity: 0
--   }
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileName wbr {
-+   display: none
-+ }
-```
-
-#### 5. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L22-L24` → after: `L24-L38`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R24) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L24-L38)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L24-L38) · [Before (L22-L24)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L22-L24)
-
-```diff
--   to {
--     opacity: 1
--   }
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName {
-+   align-items: center;
-+   background: none;
-+   border: none;
-+   color: inherit;
-+   cursor: pointer;
-+   display: inline-flex;
-+   font: inherit;
-+   font-size: 2rem;
-+   gap: .4em;
-+   justify-content: center;
-+   letter-spacing: normal;
-+   max-width: 100%;
-+   padding: .1em .3em;
-+   position: relative
-```
-
-#### 6. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L27-L30` → after: `L41-L45`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R41) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L41-L45)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L41-L45) · [Before (L27-L30)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L27-L30)
-
-```diff
-- @keyframes fadeInScaleUp {
--   0% {
--     opacity: 0;
--     transform: scale(.6)
-+ @media(pointer:coarse) {
-+   .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName {
-+     box-sizing: border-box;
-+     min-height: 44px;
-+     min-width: 44px
-```
-
-#### 7. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L33-L35` → after: `L49-L57`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R49) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L49-L57)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L49-L57) · [Before (L33-L35)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L33-L35)
-
-```diff
--   50% {
--     opacity: 1;
--     transform: scale(1.1)
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName .PlayerProfileOwnNamePen {
+- .WorldCodeAiKeyIcon {
+-   fill: none;
+-   stroke: currentColor;
+-   stroke-width: 1.8;
+-   stroke-linecap: round;
+-   flex: none;
+-   height: 1em;
+-   margin-right: .3em;
+-   vertical-align: -.15em;
+-   width: 1em
++ .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorSkuSalesTotals {
 +   color: #d2d2d2;
-+   flex-shrink: 0;
-+   font-size: .55em
-+ }
-+ 
-+ @media(hover:hover) {
-+   .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName:hover {
-+     background-color: rgba(57, 73, 128, .4)
++   font-size: max(1.05rem, 12px);
++   margin: 0 0 .5rem
 ```
 
-#### 8. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L38-L40` → after: `L60-L61`)
+#### 138. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3276` → after: `L731`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R60) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L60-L61)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L60-L61) · [Before (L38-L40)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L38-L40)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R731) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L731)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L731) · [Before (L3276)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3276)
 
 ```diff
--   to {
--     opacity: 1;
--     transform: scale(1)
-+   .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName:hover .PlayerProfileOwnNamePen {
-+     color: #ffb914
+- .WorldCodeAiAnsweredBy {
++ .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorSkuSalesPending {
 ```
 
-#### 9. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L44-L48` → after: `L65-L67`)
+#### 139. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3278-L3290` → after: `L733`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R65) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L65-L67)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L65-L67) · [Before (L44-L48)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L44-L48)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R733) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L733)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L733) · [Before (L3278-L3290)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3278-L3290)
 
 ```diff
-- @keyframes fadeInScaleUpNoOversize {
--   0% {
--     opacity: 0;
--     transform: scale(.8)
--   }
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName.pad-focused {
-+   background-color: rgba(57, 73, 128, .4)
-+ }
+-   color: rgb(var(--wcai-warning-text));
+-   display: flex;
+-   font-size: max(12px, .8rem);
+-   margin-top: .2rem
+- }
+- 
+- .WorldCodeAiBackTo {
+-   color: rgb(var(--wcai-panel-muted));
+-   font-size: max(12px, .8rem);
+-   margin: .15rem 0 0
+- }
+- 
+- .WorldCodeAiKeyNoticeActions {
++   color: #d2d2d2;
 ```
 
-#### 10. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L50-L53` → after: `L69-L70`)
+#### 140. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3292-L3294` → after: `L735-L740`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R69) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L69-L70)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L69-L70) · [Before (L50-L53)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L50-L53)
-
-```diff
--   to {
--     opacity: 1;
--     transform: scale(1)
--   }
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName.pad-focused .PlayerProfileOwnNamePen {
-+   color: #ffb914
-```
-
-#### 11. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L56-L58` → after: `L73-L75`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R73) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L73-L75)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L73-L75) · [Before (L56-L58)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L56-L58)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R735) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L735-L740)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L735-L740) · [Before (L3292-L3294)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3292-L3294)
 
 ```diff
-- @keyframes shake {
--   0% {
--     rotate: 3deg
-+ @media(hover:none) {
-+   .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName:active {
-+     background-color: rgba(57, 73, 128, .4)
-```
-
-#### 12. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L61-L62` → after: `L78-L79`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R78) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L78-L79)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L78-L79) · [Before (L61-L62)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L61-L62)
-
-```diff
--   5% {
--     rotate: -2deg
-+   .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName:active .PlayerProfileOwnNamePen {
-+     color: #ffb914
-```
-
-#### 13. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L65-L67` → after: `L83-L86`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R83) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L83-L86)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L83-L86) · [Before (L65-L67)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L65-L67)
-
-```diff
--   10% {
--     rotate: 2deg
--   }
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName:focus-visible {
-+   outline: 2px solid #ffb914;
-+   outline-offset: 2px
-+ }
-```
-
-#### 14. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L69-L71` → after: `L88-L91`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R88) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L88-L91)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L88-L91) · [Before (L69-L71)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L69-L71)
-
-```diff
--   15% {
--     rotate: -3deg
--   }
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName.PlayerProfileOwnNameLoading {
-+   cursor: default;
-+   pointer-events: none
-+ }
-```
-
-#### 15. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L73-L75` → after: `L93-L94`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R93) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L93-L94)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L93-L94) · [Before (L73-L75)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L73-L75)
-
-```diff
--   20% {
--     rotate: 0deg
--   }
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName.PlayerProfileOwnNameLoading .PlayerProfileOwnNamePen {
-+   visibility: hidden
-```
-
-#### 16. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L78-L81` → after: `L97-L106`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R97) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L97-L106)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L97-L106) · [Before (L78-L81)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L78-L81)
-
-```diff
-- @keyframes loadingShimmer {
--   0% {
--     transform: translateX(-66.6666666667%)
--   }
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor {
-+   align-items: stretch;
-+   box-sizing: border-box;
-+   display: flex;
+-   flex-wrap: wrap;
+-   gap: .5rem;
+-   margin-top: .4rem
 +   flex-direction: column;
-+   gap: .5rem;
-+   max-width: 44rem;
-+   min-width: min(100%, 20rem);
-+   width: 100%
-+ }
++   font-size: max(1.05rem, 12px);
++   gap: .8rem;
++   height: 100%;
++   justify-content: center;
++   text-align: center
 ```
 
-#### 17. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L83-L85` → after: `L108-L111`)
+#### 141. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3297` → after: `L743`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R108) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L108-L111)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L108-L111) · [Before (L83-L85)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L83-L85)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R743) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L743)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L743) · [Before (L3297)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3297)
 
 ```diff
--   to {
--     transform: none
--   }
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper {
-+   display: flex;
-+   flex-wrap: wrap;
-+   gap: .5rem 1rem
+- .WorldCodeAiCutShort {
++ .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorSkuSalesFoot {
 ```
 
-#### 18. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L88-L92` → after: `L114-L118`)
+#### 142. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3304-L3335` → after: `L748`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R114) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L114-L118)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L114-L118) · [Before (L88-L92)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L88-L92)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R748) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L748)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L748) · [Before (L3304-L3335)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3304-L3335)
 
 ```diff
-- @keyframes topRightStackIn {
--   0% {
--     opacity: 0;
--     transform: translateX(1.5rem)
--   }
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterAccNameInputRow {
-+   display: flex;
-+   flex: 1000 1 18rem;
-+   min-width: 0
-+ }
+-   margin: .4rem 0 0
+- }
+- 
+- .WorldCodeAiCutShort p {
+-   margin: 0
+- }
+- 
+- .CodeEditorLight .WorldCodeAiPanel {
+-   --wcai-panel-bg: 239, 241, 245;
+-   --wcai-panel-bg-dark: 230, 233, 239;
+-   --wcai-panel-text: 76, 79, 105;
+-   --wcai-panel-muted: 108, 111, 133;
+-   --wcai-panel-border: 204, 208, 218;
+-   --wcai-accent: 30, 102, 245;
+-   --wcai-added: 64, 160, 43;
+-   --wcai-removed: 210, 15, 57;
+- ... (16 more removed lines; see GitHub link above)
++   padding: .5rem .9rem 0
 ```
 
-#### 19. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L94-L97` → after: `L120-L122`)
+#### 143. `bundles/preprod.bloxd.io/chunks/css/128.css` (Changed code · before: `L3338-L3377` → after: `L751-L753`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R120) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L120-L122)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L120-L122) · [Before (L94-L97)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L94-L97)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5R751) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-b4c20ff445d7881773f20e1b96aa010efb3505ec822f965a6d28608f345244c5) · [After (L751-L753)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/128.css#L751-L753) · [Before (L3338-L3377)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/128.css#L3338-L3377)
 
 ```diff
--   to {
--     opacity: 1;
--     transform: translateX(0)
--   }
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper input {
-+   border-bottom-right-radius: 0;
-+   border-top-right-radius: 0
+- .CodeEditorLight .WorldCodeAiPanel .WorldCodeAiAsk .WorldCodeAiAskInput::placeholder {
+-   color: rgb(var(--wcai-panel-muted))
+- }
+- 
+- .CodeEditorLight .WorldCodeAiPanel .WorldCodeAiInput[type=number] {
+-   background: rgb(var(--wcai-panel-bg));
+-   border-color: rgb(var(--wcai-panel-border));
+-   color: rgb(var(--wcai-panel-text))
+- }
+- 
+- .CodeEditorLight .WorldCodeAiPanel .WorldCodeAiInput[type=number]:focus {
+-   border-color: rgb(var(--wcai-accent))
+- }
+- 
+- .CodeEditorLight .WorldCodeAiPanel .WorldCodeAiModelMenu {
+-   box-shadow: 0 .3rem 1.2rem rgba(29, 37, 64, .25)
+- ... (24 more removed lines; see GitHub link above)
++ .PromptGenericPopup.CreatorSkuSalesPopup .CreatorSkuSalesList .CreatorSkuSalesFoot .CreatorSkuSalesMoreFailed {
++   color: #f39898;
++   font-size: max(1.05rem, 12px)
 ```
 
-#### 20. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L100` → after: `L125`)
+## `preprod.bloxd.io` · `bundles/preprod.bloxd.io/chunks/css/129.css` (vulf6.a745cd61 → vzkonn.8dead62b)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R125) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L125)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L125) · [Before (L100)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L100)
+- **File**: `bundles/preprod.bloxd.io/chunks/css/129.css` (300 changed item(s) total)
+- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082)
 
-```diff
-- .MetaInventoryItemArt {
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .ChooseRandomNameButton {
-```
+#### 1. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1-L15` → after: `L1-L5`)
 
-#### 21. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L102` → after: `L127-L128`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R127) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L127-L128)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L127-L128) · [Before (L102)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L102)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R1) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L1-L5)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L1-L5) · [Before (L1-L15)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1-L15)
 
 ```diff
--   background-color: #2e3a66;
-+   border-bottom-left-radius: 0;
-+   border-top-left-radius: 0;
-```
-
-#### 22. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L105-L109` → after: `L131-L132`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R131) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L131-L132)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L131-L132) · [Before (L105-L109)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L105-L109)
-
-```diff
--   font-size: 2.6rem;
--   height: 4.5rem;
--   justify-content: center;
--   position: relative;
--   width: 4.5rem
-+   font-size: 2rem;
-+   justify-content: center
-```
-
-#### 23. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L112-L115` → after: `L135-L141`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R135) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L135-L141)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L135-L141) · [Before (L112-L115)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L112-L115)
-
-```diff
-- .MetaInventoryItemArt .MetaInventoryItemArtPicture {
--   height: 85%;
--   object-fit: contain;
--   width: 85%
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterName {
-+   background-color: #394980;
-+   box-sizing: border-box;
-+   flex-grow: 1;
-+   font-size: 2rem;
-+   min-width: 0;
-+   padding: .5rem
-```
-
-#### 24. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L118` → after: `L144-L150`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R144) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L144-L150)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L144-L150) · [Before (L118)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L118)
-
-```diff
-- .MetaInventoryItemArt .SeasonPassRewardIcon {
-+ @media(orientation:portrait)and (max-width:450px) {
-+   .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterName {
-+     font-size: 1.5rem
-+   }
-+ }
-+ 
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterName.NoInput {
-```
-
-#### 25. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L121-L123` → after: `L154`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R154) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L154)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L154) · [Before (L121-L123)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L121-L123)
-
-```diff
--   height: 100%;
--   justify-content: center;
--   width: 100%
-+   justify-content: center
-```
-
-#### 26. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L126-L134` → after: `L157-L159`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R157) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L157-L159)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L157-L159) · [Before (L126-L134)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L126-L134)
-
-```diff
-- .MetaInventoryItemArt .MetaInventoryItemCount {
--   background-color: #2e3a66;
--   border: 1px solid #101010;
--   bottom: -.4rem;
--   font-size: .95rem;
--   line-height: 1.4;
--   padding: 0 .3rem;
--   position: absolute;
--   right: -.4rem
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterName::placeholder {
-+   color: #d2d2d2;
-+   opacity: 1
-```
-
-#### 27. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L137-L142` → after: `L162-L163`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R162) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L162-L163)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L162-L163) · [Before (L137-L142)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L137-L142)
-
-```diff
-- .MetaInventoryPage {
+- .GameInformation {
+-   display: flex;
+-   flex-direction: column;
+-   flex-grow: 1;
+-   isolation: isolate;
+-   z-index: 1
+- }
+- 
+- .GameInformation.GameInformationFadeIn {
 -   animation-duration: .3s;
 -   animation-duration: .2s;
 -   animation-fill-mode: backwards;
 -   animation-iteration-count: 1;
 -   animation-name: fadeIn;
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .ChooseNameButton {
-+   align-items: center;
+-   isolation: isolate
++ .StudioAiAnswerText {
++   font-size: 1.1rem;
++   line-height: 1.5;
++   user-select: text;
++   -webkit-user-select: text
 ```
 
-#### 28. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L144-L147` → after: `L165-L167`)
+#### 2. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L18-L23` → after: `L8-L10`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R165) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L165-L167)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L165-L167) · [Before (L144-L147)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L144-L147)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R8) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L8-L10)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L8-L10) · [Before (L18-L23)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L18-L23)
 
 ```diff
--   flex-direction: column;
--   gap: .5rem;
--   isolation: isolate;
--   min-height: 100%
-+   flex: 1 0 10rem;
-+   font-size: 1.5rem;
-+   justify-content: center
+- .GameInformation.GameInformationReleaseCountdown .CustomLobbyListInner,
+- .GameInformation.GameInformationReleaseCountdown .GameInformationBottom .LobbyCollectionHeader,
+- .GameInformation.GameInformationReleaseCountdown .GameInformationTopBackgroundImage,
+- .GameInformation.GameInformationReleaseCountdown .GameInformationTopLeftBody {
+-   filter: grayscale(100%) brightness(80%) !important;
+-   pointer-events: none
++ .StudioAiAnswerText h3,
++ .StudioAiAnswerText h4 {
++   margin: 1rem 0 .25rem
 ```
 
-#### 29. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L150-L156` → after: `L170-L174`)
+#### 3. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L26-L32` → after: `L13-L14`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R170) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L170-L174)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L170-L174) · [Before (L150-L156)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L150-L156)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R13) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L13-L14)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L13-L14) · [Before (L26-L32)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L26-L32)
 
 ```diff
-- .MetaInventoryPage .MetaInventoryPageBackground {
--   background-color: #1d2540;
--   inset: 0;
--   overflow: hidden;
--   pointer-events: none;
--   position: absolute;
--   z-index: -1
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .ChooseAccNameError {
-+   color: #f39898;
-+   font-size: 1rem;
-+   padding: .5rem;
-+   text-shadow: 1px 1px 3px #000
+- .GameInformation .GameInformationDescription {
+-   color: #d2d2d2;
+-   font-size: 1.5rem;
+-   font-weight: 600;
+-   margin: 0;
+-   max-width: 50rem;
+-   text-align: center
++ .StudioAiAnswerText h3 {
++   font-size: 1.4rem
 ```
 
-#### 30. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L159-L169` → after: `L177-L178`)
+#### 4. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L35-L36` → after: `L17-L18`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R177) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L177-L178)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L177-L178) · [Before (L159-L169)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L159-L169)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R17) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L17-L18)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L17-L18) · [Before (L35-L36)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L35-L36)
 
 ```diff
-- .MetaInventoryPage .MetaInventoryPageBackground .MetaInventoryPageBackgroundTexture {
--   -ms-interpolation-mode: nearest-neighbor;
--   background-position: 50%;
--   background-size: 8rem;
--   filter: brightness(.6);
--   image-rendering: optimizeSpeed;
--   image-rendering: -o-crisp-edges;
--   image-rendering: pixelated;
--   image-rendering: optimize-contrast;
--   inset: 0;
--   position: absolute
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper {
-+   gap: .5rem
+- .GameInformation .GameInformationDescriptionBelow {
+-   display: none
++ .StudioAiAnswerText h4 {
++   font-size: 1.2rem
 ```
 
-#### 31. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L172-L175` → after: `L181-L182`)
+#### 5. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L39-L52` → after: `L21-L24`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R181) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L181-L182)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L181-L182) · [Before (L172-L175)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L172-L175)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R21) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L21-L24)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L21-L24) · [Before (L39-L52)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L39-L52)
 
 ```diff
-- .MetaInventoryPage .MetaInventoryPageHeader {
--   align-items: center;
--   display: flex;
--   padding: .6rem .75rem
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterAccNameInputRow {
-+   flex-basis: auto
+- @media(orientation:portrait)and (max-width:600px) {
+-   .GameInformation .GameInformationTop:has(.GameEventPanel, .RankedStandings) .GameInformationTopLeft .GameInformationDescription {
+-     display: none
+-   }
+- 
+-   .GameInformation .GameInformationTop:has(.GameEventPanel, .RankedStandings) .GameInformationDescriptionBelow {
+-     box-sizing: border-box;
+-     display: block;
+-     flex-basis: 100%;
+-     max-width: none;
+-     padding: 0 1rem 1.5rem;
+-     position: relative;
+-     z-index: 3
+-   }
++ .StudioAiAnswerText ol,
++ .StudioAiAnswerText p,
++ .StudioAiAnswerText ul {
++   margin: .4rem 0
 ```
 
-#### 32. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L178` → after: `L185`)
+#### 6. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L55-L63` → after: `L27-L29`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R185) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L185)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L185) · [Before (L178)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L178)
-
-```diff
-- .MetaInventoryPage .MetaInventoryPageHeader .BackButton {
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterName {
-```
-
-#### 33. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L180-L181` → after: `L187`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R187) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L187)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L187) · [Before (L180-L181)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L180-L181)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R27) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L27-L29)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L27-L29) · [Before (L55-L63)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L55-L63)
 
 ```diff
--   padding-left: .3rem;
--   position: relative
-+   width: calc(14.5em + 1.4rem)
-```
-
-#### 34. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L185-L188` → after: `L191-L196`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R191) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L191-L196)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L191-L196) · [Before (L185-L188)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L185-L188)
-
-```diff
--   .MetaInventoryPage .MetaInventoryPageHeader .BackButton:before {
--     content: "";
--     inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
--     position: absolute
-+ 
-+   .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .ChooseNameButton,
-+   .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .ChooseRandomNameButton {
-+     box-sizing: border-box;
-+     min-height: 44px;
-+     min-width: 44px
-```
-
-#### 35. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L192-L198` → after: `L200-L227`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R200) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L200-L227)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L200-L227) · [Before (L192-L198)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L192-L198)
-
-```diff
-- .MetaInventoryPage .MetaInventoryPageBody {
+- .GameInformation .GameInformationInner {
+-   align-items: flex-start;
 -   box-sizing: border-box;
 -   display: flex;
 -   flex-direction: column;
--   gap: 1.5rem;
--   padding: 0 1.5rem 2rem;
+-   flex-grow: 1;
+-   left: 0;
+-   top: 0;
 -   width: 100%
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .ChooseNameButton {
-+   flex-basis: auto
-+ }
-+ 
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .ChooseAccNameError {
-+   contain: inline-size;
-+   text-align: center
-+ }
-+ 
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .PlayerProfileNameEditorCancel {
-+   align-self: center
-+ }
-+ 
-+ @media(pointer:coarse) {
-+   .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .PlayerProfileNameEditorCancel {
-+     box-sizing: border-box;
-+ ... (12 more added lines; see GitHub link above)
++ .StudioAiAnswerText ol,
++ .StudioAiAnswerText ul {
++   padding-left: 1.5rem
 ```
 
-#### 36. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L202-L203` → after: `L231-L232`)
+#### 7. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L66-L67` → after: `L32-L35`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R231) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L231-L232)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L231-L232) · [Before (L202-L203)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L202-L203)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R32) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L32-L35)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L32-L35) · [Before (L66-L67)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L66-L67)
 
 ```diff
--   .MetaInventoryPage .MetaInventoryPageBody {
--     padding: 0 .75rem 1.5rem
-+   .PlayerProfile .PlayerProfileLeft .PlayerProfileModel {
-+     height: 15.75rem
+- .GameInformation .GameInformationInner:has(>.GameInformationBottom) .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody:after {
+-   min-height: 0
++ .StudioAiAnswerText code {
++   background-color: #2e3a66;
++   overflow-wrap: anywhere;
++   padding: 0 .2rem
 ```
 
-#### 37. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L207-L213` → after: `L236-L237`)
+#### 8. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L70-L78` → after: `L38-L39`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R236) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L236-L237)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L236-L237) · [Before (L207-L213)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L207-L213)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R38) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L38-L39)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L38-L39) · [Before (L70-L78)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L70-L78)
 
 ```diff
-- .MetaInventoryPage .MetaInventoryPageBody .MetaInventoryPageTitle {
--   align-items: center;
+- .GameInformation .GameInformationInner .LobbyCollection {
+-   box-sizing: border-box;
 -   display: flex;
--   font-size: 2rem;
--   font-weight: inherit;
--   gap: .6rem;
--   margin: 0
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileModel:empty {
-+   display: none
-```
-
-#### 38. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L216` → after: `L240`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R240) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L240)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L240) · [Before (L216)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L216)
-
-```diff
-- .MetaInventoryPage .MetaInventoryPageMessage {
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileModel .CharCustomisationPreview {
-```
-
-#### 39. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L219-L221` → after: `L243`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R243) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L243)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L243) · [Before (L219-L221)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L219-L221)
-
-```diff
 -   flex-direction: column;
--   font-size: 2rem;
--   gap: .75rem;
-+   height: 100%;
+-   font-size: 1.2rem;
+-   gap: .5rem;
+-   opacity: 1;
+-   transition: opacity .1s;
+-   width: 100%
++ .StudioAiAnswerText table {
++   border-collapse: collapse
 ```
 
-#### 40. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L223-L229` → after: `L245`)
+#### 9. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L81-L82` → after: `L42-L45`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R245) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L245)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L245) · [Before (L223-L229)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L223-L229)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R42) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L42-L45)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L42-L45) · [Before (L81-L82)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L81-L82)
 
 ```diff
--   min-height: 50vh;
--   text-align: center
-- }
-- 
-- .MetaInventoryPage .MetaInventoryPageMessage .svg-inline--fa {
--   color: #ffb914;
--   font-size: 3rem
-+   width: 100%
+- .GameInformation .GameInformationInner .LobbyCollection.LobbyCollectionHidden {
+-   opacity: 0
++ .StudioAiAnswerText table td,
++ .StudioAiAnswerText table th {
++   border: 1px solid #2e3a66;
++   padding: .2rem .5rem
 ```
 
-#### 41. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L232-L234` → after: `L248-L254`)
+#### 10. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L85-L87` → after: `L48-L50`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R248) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L248-L254)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L248-L254) · [Before (L232-L234)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L232-L234)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R48) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L48-L50)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L48-L50) · [Before (L85-L87)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L85-L87)
 
 ```diff
-- .MetaInventoryPage .MetaInventoryPageMessage .MetaInventoryPageEmptyIcon {
--   height: 6rem;
--   width: 6rem
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileCustomise {
-+   align-items: center;
-+   display: flex;
-+   font-size: 1.25rem;
-+   gap: .5rem;
-+   justify-content: center;
-+   margin-top: .75rem
+- .GameInformation .GameInformationInner .LobbyCollection.RecentLobbyCollection {
+-   align-items: center;
+-   flex-direction: row
++ .StudioAiAnswerSummary p {
++   font-weight: 700;
++   margin-top: 0
 ```
 
-#### 42. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L237-L238` → after: `L257-L262`)
+#### 11. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L90-L91` → after: `L53-L54`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R257) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L257-L262)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L257-L262) · [Before (L237-L238)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L237-L238)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R53) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L53-L54)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L53-L54) · [Before (L90-L91)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L90-L91)
 
 ```diff
-- .MetaInventoryPage .MetaInventoryPageMessage .MetaInventoryPageMessageText {
--   font-size: 1.25rem
-+ @media(pointer:coarse) {
-+   .PlayerProfile .PlayerProfileLeft .PlayerProfileCustomise {
-+     box-sizing: border-box;
-+     min-height: 44px;
-+     min-width: 44px
-+   }
+- .GameInformation .GameInformationInner .LobbyCollection .LobbyCollectionHeader {
+-   align-items: center;
++ .StudioAiAnswerText p.StudioAiKidGoingWell {
++   align-items: baseline;
 ```
 
-#### 43. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L241-L244` → after: `L265-L266`)
+#### 12. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L93-L94` → after: `L56-L57`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R265) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L265-L266)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L265-L266) · [Before (L241-L244)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L241-L244)
-
-```diff
-- .MetaInventoryPage .MetaInventoryPageMessage .MetaInventoryPageMessageNote {
--   color: #d2d2d2;
--   font-size: 1.1rem;
--   max-width: 30rem
-+ .PlayerProfile .PlayerProfileLeft .PlayerProfileCustomise.PlayerProfileCustomiseLoading {
-+   display: none
-```
-
-#### 44. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L247` → after: `L269`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R269) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L269)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L269) · [Before (L247)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L247)
-
-```diff
-- .MetaInventoryPage .MetaInventorySections {
-+ .PlayerProfile .PlayerProfileRight {
-```
-
-#### 45. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L250` → after: `L272-L273`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R272) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L272-L273)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L272-L273) · [Before (L250)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L250)
-
-```diff
--   gap: 1.5rem
-+   gap: 2rem;
-+   min-width: 0
-```
-
-#### 46. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L253` → after: `L276`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R276) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L276)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L276) · [Before (L253)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L253)
-
-```diff
-- .MetaInventoryPage .MetaInventorySection {
-+ .PlayerProfile .PlayerProfileRight .PlayerProfileStats {
-```
-
-#### 47. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L255-L256` → after: `L278-L279`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R278) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L278-L279)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L278-L279) · [Before (L255-L256)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L255-L256)
-
-```diff
--   flex-direction: column;
--   gap: .75rem
-+   flex-wrap: wrap;
-+   gap: 1rem
-```
-
-#### 48. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L259-L260` → after: `L282-L283`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R282) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L282-L283)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L282-L283) · [Before (L259-L260)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L259-L260)
-
-```diff
-- .MetaInventoryPage .MetaInventorySection .MetaInventorySectionTitle {
--   align-items: baseline;
-+ .PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat {
-+   align-items: center;
-```
-
-#### 49. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L262-L265` → after: `L285-L288`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R285) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L285-L288)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L285-L288) · [Before (L262-L265)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L262-L265)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R56) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L56-L57)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L56-L57) · [Before (L93-L94)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L93-L94)
 
 ```diff
 -   flex-wrap: wrap;
--   font-size: 1.25rem;
--   gap: .25rem 1rem;
--   margin: 0
-+   gap: .75rem;
-+   padding: .75rem 1rem;
-+   width: -moz-fit-content;
-+   width: fit-content
+-   gap: .75rem
++   gap: .5rem;
++   margin: .4rem 0 .6rem
 ```
 
-#### 50. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L268-L270` → after: `L291-L292`)
+#### 13. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L97-L102` → after: `L60-L62`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R291) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L291-L292)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L291-L292) · [Before (L268-L270)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L268-L270)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R60) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L60-L62)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L60-L62) · [Before (L97-L102)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L97-L102)
 
 ```diff
-- .MetaInventoryPage .MetaInventorySection .MetaInventorySectionTitle .MetaInventorySectionNote {
--   color: #1dd06d;
--   font-size: 1rem
-+ .PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat.PlayerProfileStat--indigo {
-+   --boxBackground: #463bd9
+- @media(pointer:coarse) {
+-   .GameInformation .GameInformationInner .LobbyCollection .LobbyCollectionHeader .SecondaryButton {
+-     box-sizing: border-box;
+-     min-height: 44px;
+-     min-width: 44px
+-   }
++ .StudioAiAnswerText p.StudioAiKidGoingWell svg {
++   color: #1dd06d;
++   flex-shrink: 0
 ```
 
-#### 51. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L273-L277` → after: `L295-L296`)
+#### 14. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L105` → after: `L65`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R295) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L295-L296)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L295-L296) · [Before (L273-L277)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L273-L277)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R65) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L65)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L65) · [Before (L105)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L105)
 
 ```diff
-- .MetaInventoryPage .MetaInventorySection .MetaInventoryGrid {
--   grid-gap: 1rem;
--   display: grid;
+- .GameInformation .GameInformationInner .LobbyCollection .LobbyCollectionHeader .LobbyCollectionTitle {
++ .StudioAiAnswerSection h3 {
+```
+
+#### 15. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L109-L119` → after: `L68`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R68) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L68)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L68) · [Before (L109-L119)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L109-L119)
+
+```diff
+-   font-size: 1.5rem;
+-   gap: .5rem;
+-   line-height: 1em;
+-   margin: 0;
+-   padding-right: .5rem;
+-   text-align: left
+- }
+- 
+- .GameInformation .GameInformationInner .LobbyCollection .LobbyCollectionHeader .LobbyCollectionTitle .LobbyCollectionTitleText {
+-   padding: .2rem .4rem;
+-   position: relative
++   gap: .5rem
+```
+
+#### 16. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L122-L128` → after: `L71-L72`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R71) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L71-L72)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L71-L72) · [Before (L122-L128)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L122-L128)
+
+```diff
+- .GameInformation .GameInformationInner .LobbyCollection .LobbyCollectionHeader .LobbyCollectionTitle .LobbyCollectionTitleText .LobbyCollectionTitleTextBackground {
+-   height: 100%;
+-   left: 0;
+-   position: absolute;
+-   top: 0;
+-   width: 100%;
+-   z-index: -1
++ .StudioAiAnswerSection-goingWell h3 svg {
++   color: #1dd06d
+```
+
+#### 17. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L131-L133` → after: `L75-L76`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R75) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L75-L76)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L75-L76) · [Before (L131-L133)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L131-L133)
+
+```diff
+- .GameInformation .GameInformationInner .LobbyCollection .LobbyCollectionHeader.SandboxWorldsLobbyCollectionHeader {
+-   --fa-primary-color: #463bd9;
+-   --fa-secondary-color: #ffb914
++ .StudioAiAnswerSection-fixFirst h3 svg {
++   color: #ffd572
+```
+
+#### 18. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L136-L138` → after: `L79-L80`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R79) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L79-L80)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L79-L80) · [Before (L136-L138)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L136-L138)
+
+```diff
+- .GameInformation .GameInformationInner .LobbyCollection .LobbyCollectionHeader.SandboxWorldsLobbyCollectionHeader .LobbyCollectionTitleText .LobbyCollectionTitleTextBackground {
+-   background-image: linear-gradient(20deg, #463bd9 20%, #ffb914);
+-   opacity: .8
++ .StudioAiAnswerSection-tryNext h3 svg {
++   color: #82b3f5
+```
+
+#### 19. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L141-L143` → after: `L83-L87`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R83) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L83-L87)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L83-L87) · [Before (L141-L143)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L141-L143)
+
+```diff
+- .GameInformation .GameInformationInner .LobbyCollection .CustomLobbyList {
+-   height: 12rem;
+-   width: 100%
++ .StudioAiNextChange {
++   background-color: rgba(57, 73, 128, .4);
++   border: 2px solid rgba(255, 185, 20, .35);
++   margin: .5rem 0 .75rem;
++   padding: .6rem .9rem
+```
+
+#### 20. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L146` → after: `L90`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R90) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L90)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L90) · [Before (L146)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L146)
+
+```diff
+- .GameInformation .GameInformationInner .LobbyCollection .CustomLobbyList .CustomLobbyListInner {
++ .StudioAiNextChange h4 {
+```
+
+#### 21. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L149-L154` → after: `L93-L95`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R93) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L93-L95)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L93-L95) · [Before (L149-L154)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L149-L154)
+
+```diff
+-   flex-wrap: wrap;
 -   gap: 1rem;
--   grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr))
-+ .PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat.PlayerProfileStat--teal {
-+   --boxBackground: #0ec28c
+-   justify-content: flex-start;
+-   min-width: 0;
+-   padding-bottom: calc(250px + 2rem);
+-   width: 100%
++   font-size: 1.15rem;
++   gap: .5rem;
++   margin: 0 0 .35rem
 ```
 
-#### 52. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L280-L286` → after: `L299-L300`)
+#### 22. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L157-L161` → after: `L98-L99`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R299) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L299-L300)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L299-L300) · [Before (L280-L286)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L280-L286)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R98) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L98-L99)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L98-L99) · [Before (L157-L161)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L157-L161)
 
 ```diff
-- .MetaInventoryItem {
--   align-items: center;
--   background-color: #394980;
--   border: 2px solid #101010;
+- .GameInformation .GameInformationInner .LobbyCollection .CustomLobbyList .CustomLobbyListInner:has(+.GameInformationPageContentAnchor .GamePageContent) {
+-   align-content: flex-start;
+-   box-sizing: border-box;
+-   min-height: 100%;
+-   padding-bottom: 1rem
++ .StudioAiNextChange h4 svg {
++   color: #ffb914
+```
+
+#### 23. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L164-L170` → after: `L102-L103`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R102) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L102-L103)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L102-L103) · [Before (L164-L170)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L164-L170)
+
+```diff
+- .GameInformation .GameInformationInner .LobbyCollection .CustomLobbyList .CustomLobbyListInner .CustomLobbyLoader {
+-   align-items: flex-start;
+-   align-self: stretch;
 -   display: flex;
--   gap: 1.2rem;
--   padding: 1rem
-+ .PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat.PlayerProfileStat--pink {
-+   --boxBackground: #c26e92
+-   font-size: 2.5rem;
+-   justify-content: flex-start;
+-   padding: 0 1rem
++ .StudioAiNextChange>:last-child {
++   margin-bottom: 0
 ```
 
-#### 53. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L289-L292` → after: `L303-L304`)
+#### 24. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L173-L175` → after: `L106-L107`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R303) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L303-L304)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L303-L304) · [Before (L289-L292)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L289-L292)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R106) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L106-L107)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L106-L107) · [Before (L173-L175)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L173-L175)
 
 ```diff
-- @media(orientation:portrait)and (max-width:600px) {
--   .MetaInventoryItem {
+- .GameInformation .GameInformationInner .LobbyCollection .CustomLobbyList .CustomLobbyListInner .CreateCustomLobby .svg-inline--fa {
+-   color: #ffb914;
+-   font-size: 2.2rem
++ .StudioAiNextChange strong {
++   color: #fff
+```
+
+#### 25. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L178-L183` → after: `L110-L116`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R110) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L110-L116)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L110-L116) · [Before (L178-L183)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L178-L183)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop {
+-   align-items: stretch;
+-   display: flex;
+-   flex-grow: 1;
+-   justify-content: flex-start;
+-   width: 100%
++ .StudioAiNextChangeProgress {
++   border: 1px solid hsla(0, 0%, 96%, .1);
++   color: #d2d2d2;
++   font-size: .9rem;
++   font-weight: 700;
++   margin-left: auto;
++   padding: 0 .6rem
+```
+
+#### 26. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L186-L189` → after: `L119-L121`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R119) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L119-L121)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L119-L121) · [Before (L186-L189)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L186-L189)
+
+```diff
+- @media(orientation:portrait) {
+-   .GameInformation .GameInformationInner .GameInformationTop {
 -     flex-wrap: wrap
 -   }
-+ .PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat.PlayerProfileStat--orange {
-+   --boxBackground: #cc7522
++ .StudioAiNextChangeProgress.StudioAiNextChangeProgressDone {
++   border-color: #1dd06d;
++   color: #1dd06d
 ```
 
-#### 54. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L295-L297` → after: `L307-L310`)
+#### 27. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L192-L194` → after: `L124-L126`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R307) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L307-L310)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L307-L310) · [Before (L295-L297)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L295-L297)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R124) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L124-L126)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L124-L126) · [Before (L192-L194)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L192-L194)
 
 ```diff
-- .MetaInventoryItem {
--   cursor: pointer;
--   position: relative
-+ .PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat .PlayerProfileStatIcon {
-+   color: #ffb914;
-+   flex-shrink: 0;
-+   font-size: 1.25rem
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopBackgroundContainer .GameInformationTopBackgroundColor,
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopBackgroundContainer .GameInformationTopBackgroundImage {
+-   pointer-events: none
++ .StudioAiAnswerText ol.StudioAiNextChangeSteps {
++   list-style: none;
++   padding-left: 0
 ```
 
-#### 55. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L300-L302` → after: `L313-L325`)
+#### 28. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L197-L204` → after: `L129-L130`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R313) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L313-L325)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L313-L325) · [Before (L300-L302)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L300-L302)
-
-```diff
-- .MetaInventoryItem .MetaInventoryItemNew {
--   background: linear-gradient(125deg, #14924c, #1dd06d);
--   font-size: .95rem;
-+ .PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat .PlayerProfileStatText {
-+   display: flex;
-+   flex-direction: column;
-+   min-width: 0
-+ }
-+ 
-+ .PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat .PlayerProfileStatText .PlayerProfileStatLabel {
-+   font-size: .8rem;
-+   opacity: .8
-+ }
-+ 
-+ .PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat .PlayerProfileStatText .PlayerProfileStatValue {
-+   font-size: 1.1rem;
-```
-
-#### 56. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L304-L309` → after: `L327`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R327) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L327)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L327) · [Before (L304-L309)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L304-L309)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R129) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L129-L130)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L129-L130) · [Before (L197-L204)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L197-L204)
 
 ```diff
--   left: -.6rem;
--   padding: .05rem .5rem;
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopBackgroundContainer .GameInformationTopBackgroundColor {
+-   background-color: #1d2540;
+-   height: 100%;
+-   left: 0;
 -   position: absolute;
--   top: -.6rem;
--   white-space: nowrap;
+-   top: 0;
+-   width: 100%;
 -   z-index: 1
-+   word-break: break-word
++ .StudioAiNextChangeStep {
++   margin: .3rem 0
 ```
 
-#### 57. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L312` → after: `L330-L335`)
+#### 29. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L207-L220` → after: `L133-L137`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R330) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L330-L335)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L330-L335) · [Before (L312)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L312)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R133) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L133-L137)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L133-L137) · [Before (L207-L220)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L207-L220)
 
 ```diff
-- .MetaInventoryItem .MetaInventoryItemText {
-+ .PlayerProfile .PlayerProfileRight .PlayerProfileSectionTitle {
-+   font-size: 1.25rem;
-+   margin: 0
-+ }
-+ 
-+ .PlayerProfile .PlayerProfileRight .PlayerProfileGames {
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopBackgroundContainer .GameInformationTopBackgroundImage {
+-   --progressiveImagePosition: 50% 30%;
+-   background-position: var(--progressiveImagePosition);
+-   background-size: cover;
+-   filter: brightness(.4) blur(.25em);
+-   height: 95vh;
+-   left: -5%;
+-   -webkit-mask-image: linear-gradient(180deg, #000, transparent);
+-   mask-image: linear-gradient(180deg, #000, transparent);
+-   position: absolute;
+-   top: -5%;
+-   transition: background-image .2s;
+-   width: 110%;
+-   z-index: 2
++ .StudioAiNextChangeStep>label {
++   align-items: flex-start;
++   cursor: pointer;
++   display: flex;
++   gap: .6rem
 ```
 
-#### 58. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L316-L318` → after: `L338`)
+#### 30. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L223-L226` → after: `L140-L141`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R338) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L338)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L338) · [Before (L316-L318)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L316-L318)
-
-```diff
--   gap: .2rem;
--   min-width: 0;
--   overflow-wrap: anywhere
-+   gap: 1rem
-```
-
-#### 59. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L321-L322` → after: `L341-L342`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R341) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L341-L342)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L341-L342) · [Before (L321-L322)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L321-L322)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R140) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L140-L141)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L140-L141) · [Before (L223-L226)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L223-L226)
 
 ```diff
-- .MetaInventoryItem .MetaInventoryItemText .MetaInventoryItemTitle {
--   font-size: 1.4rem
-+ .PlayerProfile .PlayerProfileRight .PlayerProfileGames .PlayerProfileNoGames {
-+   opacity: .7
-```
-
-#### 60. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L325-L327` → after: `L345-L349`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R345) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L345-L349)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L345-L349) · [Before (L325-L327)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L325-L327)
-
-```diff
-- .MetaInventoryItem .MetaInventoryItemActionSlot {
--   display: flex;
--   flex-shrink: 0
-+ .PlayerProfile .PlayerProfileRight .PlayerProfileGames .PlayerProfileGamesGrid {
-+   display: grid;
-+   grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
-+   max-height: 20rem;
-+   overflow-y: auto
-```
-
-#### 61. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L330-L333` → after: `L352-L353`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R352) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L352-L353)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L352-L353) · [Before (L330-L333)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L330-L333)
-
-```diff
-- @media(orientation:portrait)and (max-width:600px) {
--   .MetaInventoryItem .MetaInventoryItemActionSlot {
--     margin-left: auto
+- @media(prefers-reduced-motion:reduce) {
+-   .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopBackgroundContainer .GameInformationTopBackgroundImage {
+-     transition: none
 -   }
-+ .PlayerProfile:not(.PlayerProfilePortrait) .PlayerProfileContentTopAligned {
-+   align-items: flex-start
++ .StudioAiNextChangeStep {
++   --checkbox-colour: #1dd06d
 ```
 
-#### 62. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L336-L337` → after: `L356-L358`)
+#### 31. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L229-L230` → after: `L144-L146`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R356) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L356-L358)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L356-L358) · [Before (L336-L337)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L336-L337)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R144) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L144-L146)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L144-L146) · [Before (L229-L230)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L229-L230)
 
 ```diff
-- .MetaInventoryItem .MetaInventoryItemAction {
--   font-size: 1.2rem
-+ .PlayerProfile:not(.PlayerProfilePortrait) .PlayerProfileLeft:has(.PlayerProfileNameEditor) {
-+   flex-shrink: 0;
-+   max-width: max(60%, 23.5rem)
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopBackgroundContainer .GameInformationTopBackgroundImage .ProgressiveImagePlaceholder {
+-   background-color: #1d2540
++ .StudioAiNextChangeStep.StudioAiNextChangeStepDone .StudioAiNextChangeStepText {
++   color: #adadad;
++   text-decoration: line-through
 ```
 
-#### 63. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L340-L342` → after: `L361-L362`)
+#### 32. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L233-L235` → after: `L149-L151`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R361) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L361-L362)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L361-L362) · [Before (L340-L342)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L340-L342)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R149) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L149-L151)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L149-L151) · [Before (L233-L235)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L233-L235)
 
 ```diff
-- .MetaInventoryItemDetail {
--   color: #d2d2d2;
--   font-size: 1.1rem
-+ .PlayerProfile:not(.PlayerProfilePortrait) .PlayerProfileLeft .PlayerProfileModel.PlayerProfileModelWide {
-+   overflow: visible
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft {
+-   align-items: flex-start;
+-   box-sizing: border-box;
++ .StudioAiAnswerText p.StudioAiNextChangeTarget {
++   align-items: baseline;
++   border-top: 1px solid hsla(0, 0%, 96%, .1);
 ```
 
-#### 64. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L345-L349` → after: `L365-L370`)
+#### 33. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L237-L245` → after: `L153-L155`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R365) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L365-L370)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L365-L370) · [Before (L345-L349)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L345-L349)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R153) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L153-L155)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L153-L155) · [Before (L237-L245)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L237-L245)
 
 ```diff
-- .MetaInventoryProfileRow {
+-   flex: fit-content 1;
+-   flex-direction: column;
+-   gap: 1rem;
+-   height: 100%;
+-   justify-content: flex-start;
+-   min-width: 0;
+-   padding-bottom: 3rem;
+-   position: relative;
+-   z-index: 3
++   gap: .6rem;
++   margin-top: .5rem;
++   padding-top: .45rem
+```
+
+#### 34. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L248-L255` → after: `L158-L160`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R158) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L158-L160)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L158-L160) · [Before (L248-L255)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L248-L255)
+
+```diff
+- @media(orientation:portrait) {
+-   .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft {
+-     height: auto
+-   }
+- 
+-   .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft:has(~.GameEventPanel) .GameInformationTopLeftBody:after {
+-     min-height: 0
+-   }
++ .StudioAiAnswerText p.StudioAiNextChangeTarget svg {
++   color: #1dd06d;
++   flex-shrink: 0
+```
+
+#### 35. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L258-L259` → after: `L163-L164`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R163) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L163-L164)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L163-L164) · [Before (L258-L259)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L258-L259)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody {
+-   align-items: center;
++ .StudioAiAnswerText p.StudioAiNextChangeThen {
++   align-items: baseline;
+```
+
+#### 36. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L261-L265` → after: `L166-L167`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R166) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L166-L167)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L166-L167) · [Before (L261-L265)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L261-L265)
+
+```diff
+-   flex-direction: column;
+-   flex-grow: 1;
+-   gap: 2rem;
+-   justify-content: flex-start;
+-   width: 100%
++   gap: .6rem;
++   margin-top: .5rem
+```
+
+#### 37. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L268-L271` → after: `L170-L172`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R170) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L170-L172)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L170-L172) · [Before (L268-L271)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L268-L271)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody:after,
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody:before {
+-   content: "";
+-   flex: 1 0
++ .StudioAiAnswerText p.StudioAiNextChangeThen svg {
++   color: #82b3f5;
++   flex-shrink: 0
+```
+
+#### 38. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L274-L275` → after: `L175-L177`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R175) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L175-L177)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L175-L177) · [Before (L274-L275)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L274-L275)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody:after {
+-   min-height: max(0px, var(--home-page-ad-clearance, 0px) - 3rem)
++ .StudioAiNextChange .StudioAiNextChangeCode {
++   background-color: #2e3a66;
++   margin: .5rem 0
+```
+
+#### 39. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L278` → after: `L180`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R180) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L180)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L180) · [Before (L278)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L278)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader {
++ .StudioAiNextChange .StudioAiNextChangeCode .StudioAiTrackLineHeader>span {
+```
+
+#### 40. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L280-L292` → after: `L182-L184`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R182) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L182-L184)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L182-L184) · [Before (L280-L292)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L280-L292)
+
+```diff
 -   display: flex;
 -   flex-direction: column;
 -   gap: .75rem;
--   max-width: 50rem
-+ .PlayerProfile:not(.PlayerProfilePortrait) .PlayerProfileLeft .PlayerProfileModel.PlayerProfileModelWide .CharCustomisationPreview {
-+   clip-path: inset(0 0 0 2rem);
-+   height: auto;
-+   inset: 0 -2rem;
-+   position: absolute;
-+   width: auto
+-   position: relative
+- }
+- 
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList {
+-   align-items: stretch;
+-   display: flex;
+-   flex-wrap: wrap;
+-   font-size: .9rem;
+-   gap: .5rem;
+-   justify-content: center
++   color: #d2d2d2;
++   display: inline-flex;
++   gap: .4rem
 ```
 
-#### 65. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L352-L357` → after: `L373-L374`)
+#### 41. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L295-L296` → after: `L187-L188`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R373) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L373-L374)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L373-L374) · [Before (L352-L357)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L352-L357)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R187) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L187-L188)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L187-L188) · [Before (L295-L296)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L295-L296)
 
 ```diff
-- .MetaInventoryProfileRow .MetaInventoryProfileRowTitle {
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList.GameInformationHeaderTagListPending {
+-   visibility: hidden
++ .StudioAiNextChange .StudioAiNextChangeCode pre {
++   font-size: 1.05em
+```
+
+#### 42. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L299-L306` → after: `L191-L195`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R191) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L191-L195)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L191-L195) · [Before (L299-L306)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L299-L306)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag {
+-   align-items: center;
+-   box-sizing: border-box;
+-   display: flex;
+-   font-weight: 800;
+-   height: 2.2rem;
+-   justify-content: center;
+-   padding: 0 .5rem
++ .StudioAiAnswerText p.StudioAiNextChangeCodeCheck,
++ .StudioAiAnswerText p.StudioAiNextChangeWhere {
++   font-size: .95em;
++   margin: .4rem 0 0;
++   overflow-wrap: anywhere
+```
+
+#### 43. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L309-L312` → after: `L198-L199`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R198) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L198-L199)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L198-L199) · [Before (L309-L312)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L309-L312)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.newMap,
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.newMaps,
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.updated {
+-   --boxArt: linear-gradient(125deg, #14924c, #1dd06d)
++ .StudioAiAnswerText p.StudioAiNextChangeCodeCheck {
++   color: #ffd572
+```
+
+#### 44. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L315-L317` → after: `L202-L203`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R202) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L202-L203)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L202-L203) · [Before (L315-L317)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L315-L317)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.limitedTimeGame,
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.new {
+-   --boxArt: linear-gradient(125deg, #d02c2c, #e94646)
++ .StudioAiAnswerText p.StudioAiNextChangeCodeCheck.StudioAiNextChangeCodeAdd {
++   color: inherit
+```
+
+#### 45. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L320-L321` → after: `L206-L208`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R206) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L206-L208)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L206-L208) · [Before (L320-L321)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L320-L321)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.ranked {
+-   --boxArt: linear-gradient(125deg, #9b39d5, #a54dd9)
++ .StudioAiNextChangeCode p.StudioAiNextChangeWhere {
++   border-top: 1px dashed hsla(0, 0%, 96%, .1);
++   padding-top: .35rem
+```
+
+#### 46. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L324-L326` → after: `L211-L213`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R211) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L211-L213)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L211-L213) · [Before (L324-L326)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L324-L326)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.popular {
+-   --boxArt: linear-gradient(125deg, #ffb914, #ffce5b);
+-   color: #000
++ .StudioAiNextChangeTitle {
++   color: #fff;
++   font-weight: 700
+```
+
+#### 47. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L329-L330` → after: `L216-L219`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R216) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L216-L219)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L216-L219) · [Before (L329-L330)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L329-L330)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.playerCrafted {
+-   --boxArt: linear-gradient(125deg, #463bd9, #6b62e1)
++ .StudioAiNextChangeBasis {
++   color: #d2d2d2;
++   font-size: .9rem;
++   white-space: normal
+```
+
+#### 48. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L333-L334` → after: `L222-L225`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R222) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L222-L225)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L222-L225) · [Before (L333-L334)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L333-L334)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.event {
+-   --boxArt: linear-gradient(125deg, #cc7522, #ff922b)
++ .StudioAiCheckPlan {
++   border: 1px dashed hsla(0, 0%, 96%, .1);
++   margin-top: .5rem;
++   padding: .45rem .75rem
+```
+
+#### 49. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L337-L338` → after: `L228-L230`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R228) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L228-L230)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L228-L230) · [Before (L337-L338)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L337-L338)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.CustomGameCategory {
+-   --boxArt: linear-gradient(125deg, #c26e92, #f38ab6)
++ .StudioAiCheckPlan p {
++   margin: .2rem 0 0;
++   overflow-wrap: anywhere
+```
+
+#### 50. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L341` → after: `L233`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R233) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L233)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L233) · [Before (L341)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L341)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip {
++ .StudioAiCheckPlan p.StudioAiCheckPlanTitle {
+```
+
+#### 51. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L345` → after: `L236`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R236) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L236)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L236) · [Before (L345)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L345)
+
+```diff
+-   font-weight: 800;
++   font-weight: 700;
+```
+
+#### 52. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L347-L354` → after: `L238`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R238) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L238)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L238) · [Before (L347-L354)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L347-L354)
+
+```diff
+-   height: 2.2rem;
+-   justify-content: center;
+-   padding: 0 .5rem;
+-   position: relative
+- }
+- 
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip.CustomGameChipOwner {
+-   padding-right: 0
++   margin: 0
+```
+
+#### 53. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L357-L358` → after: `L241-L242`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R241) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L241-L242)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L241-L242) · [Before (L357-L358)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L357-L358)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip.CustomGameChipOwner .ProfilePreview {
+-   font-size: .75rem
++ .StudioAiCheckPlan p.StudioAiCheckPlanTitle svg {
++   color: #1dd06d
+```
+
+#### 54. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L361-L362` → after: `L245-L247`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R245) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L245-L247)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L245-L247) · [Before (L361-L362)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L361-L362)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip.CustomGameChipOwner .CustomGameChipOwnerPlaceholder {
+-   width: 7rem
++ .StudioAiCheckPlan p.StudioAiCheckPlanOneLine {
++   align-items: baseline;
++   font-weight: inherit
+```
+
+#### 55. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L365-L366` → after: `L250-L251`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R250) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L250-L251)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L250-L251) · [Before (L365-L366)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L365-L366)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip.CustomGameChipPending {
+-   visibility: hidden
++ .StudioAiCheckPlan p.StudioAiCheckPlanOneLine svg {
++   flex-shrink: 0
+```
+
+#### 56. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L369` → after: `L254`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R254) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L254)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L254) · [Before (L369)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L369)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip .CustomGameChipLabel {
++ .StudioAiCheckPlan p.StudioAiCheckPlanUndo {
+```
+
+#### 57. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L371-L390` → after: `L256`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R256) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L256)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L256) · [Before (L371-L390)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L371-L390)
+
+```diff
+-   font-weight: 600;
+-   left: 0;
+-   position: absolute;
+-   transform: translateY(-100%)
+- }
+- 
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip .ButtonBody {
+-   padding: 0 .1rem
+- }
+- 
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip.GameChipUpdateCountdown {
+-   --boxEdgeWidth: 2px;
+-   align-items: stretch;
+-   border-image: linear-gradient(125deg, #14924c, #1dd06d) 1;
+-   border-image-width: 0 var(--boxEdgeWidth) var(--boxEdgeWidth);
+-   border-top-width: 0;
+- ... (4 more removed lines; see GitHub link above)
++   font-size: .95em
+```
+
+#### 58. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L393-L397` → after: `L259-L263`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R259) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L259-L263)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L259-L263) · [Before (L393-L397)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L393-L397)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip.GameChipUpdateCountdown .GameChipUpdateCountdownTop {
+-   background: linear-gradient(125deg, #14924c, #1dd06d);
+-   font-size: 1rem;
+-   padding: 0 .5rem;
+-   text-align: center
++ .StudioAiAnswerText .StudioAiDataFacts {
++   background-color: rgba(57, 73, 128, .4);
++   border-left: .3rem solid #82b3f5;
++   margin: .6rem 0;
++   padding: .45rem .75rem
+```
+
+#### 59. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L400` → after: `L266`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R266) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L266)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L266) · [Before (L400)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L400)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip.GameChipUpdateCountdown .GameChipUpdateCountdownBottom {
++ .StudioAiAnswerText .StudioAiDataFacts p.StudioAiDataFactsTitle {
+```
+
+#### 60. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L407-L408` → after: `L270-L271`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R270) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L270-L271)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L270-L271) · [Before (L407-L408)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L407-L408)
+
+```diff
+-   justify-content: center;
+-   padding: 0 1rem
++   gap: .5rem;
++   margin: 0
+```
+
+#### 61. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L411-L419` → after: `L274-L275`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R274) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L274-L275)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L274-L275) · [Before (L411-L419)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L411-L419)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle {
+-   align-items: center;
+-   column-gap: 2rem;
+-   display: flex;
+-   flex-direction: column;
+-   flex-wrap: wrap;
+-   justify-content: center;
+-   min-height: 5rem;
+-   row-gap: 1.5rem
++ .StudioAiAnswerText .StudioAiDataFacts p.StudioAiDataFactsTitle svg {
++   color: #82b3f5
+```
+
+#### 62. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L422-L426` → after: `L278-L279`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R278) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L278-L279)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L278-L279) · [Before (L422-L426)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L422-L426)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationTitleAndChips {
 -   align-items: center;
 -   display: flex;
--   font-size: 1.25rem;
--   gap: .5rem;
--   margin: 0
-+ .PlayerProfile.PlayerProfilePortrait .PlayerProfileContent {
-+   flex-direction: column
+-   flex-wrap: wrap;
+-   gap: 1.5rem
++ .StudioAiAnswerText .StudioAiDataFacts ul {
++   margin: .2rem 0 0
 ```
 
-#### 66. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L360-L391` → after: `L377-L378`)
+#### 63. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L429-L433` → after: `L282-L283`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R377) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L377-L378)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L377-L378) · [Before (L360-L391)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L360-L391)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R282) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L282-L283)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L282-L283) · [Before (L429-L433)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L429-L433)
 
 ```diff
-- .MetaInventoryProfileRow .MetaInventoryProfileRowLink {
--   --boxEdgeWidth: 1px;
--   --boxRimWidth: 0.15rem;
--   --boxStripDepth: calc(0.25rem - 1px);
--   --boxLift: 0.15rem;
--   --boxSink: min(0.15rem, var(--boxStripDepth));
--   --boxEdgeColour: #101010;
--   --boxRimColour: hsla(0, 0%, 96%, .12);
--   --boxStripColour: #1d2540;
--   --boxOffset: 0px;
--   --boxStripOffset: initial;
--   --boxArt: none;
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationTitleAndChips .GameInformationTitleText {
+-   font-size: 4rem;
+-   line-height: 4rem;
+-   margin: 0;
+-   text-align: center
++ .StudioAiAnswerText .StudioAiDataFacts li {
++   overflow-wrap: anywhere
+```
+
+#### 64. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L436-L437` → after: `L286-L288`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R286) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L286-L288)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L286-L288) · [Before (L436-L437)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L436-L437)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationTitleAndChips .GameInformationTitleText .GameInformationTitleVariation {
+-   color: #ffce5b
++ .StudioAiAnswerText .StudioAiDataFacts li.StudioAiHardestSteps ol {
++   margin: .1rem 0 0;
++   padding-left: 1.4rem
+```
+
+#### 65. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L440-L445` → after: `L291-L298`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R291) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L291-L298)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L291-L298) · [Before (L440-L445)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L440-L445)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList {
+-   align-items: center;
+-   display: flex;
+-   flex-wrap: wrap;
+-   gap: .75rem;
+-   justify-content: center
++ .StudioAiAnswerText .StudioAiDataFacts.StudioAiAlsoInData {
++   background-color: transparent;
++   border-left-color: hsla(0, 0%, 96%, .1);
++   margin-top: -.3rem
++ }
++ 
++ .StudioAiAnswerText .StudioAiDataFacts.StudioAiAlsoInData p.StudioAiDataFactsTitle svg {
++   color: #d2d2d2
+```
+
+#### 66. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L448-L449` → after: `L301-L303`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R301) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L301-L303)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L301-L303) · [Before (L448-L449)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L448-L449)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList.GameInformationVariationListBig .GameInformationVariation {
+-   height: 6rem
++ .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents {
++   background-color: transparent;
++   border-left-color: hsla(0, 0%, 96%, .1)
+```
+
+#### 67. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L452` → after: `L306`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R306) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L306)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L306) · [Before (L452)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L452)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation {
++ .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents>summary.StudioAiDataFactsTitle {
+```
+
+#### 68. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L458-L467` → after: `L311-L312`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R311) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L311-L312)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L311-L312) · [Before (L458-L467)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L458-L467)
+
+```diff
+-   height: 4rem;
+-   justify-content: center;
+-   min-width: 10rem;
+-   position: relative;
+-   transition: color .1s
+- }
+- 
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation .ProgressiveImagePlaceholder {
+-   background-position: 50% 40%;
+-   background-size: 150%
++   gap: .5rem;
++   list-style: none
+```
+
+#### 69. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L470-L477` → after: `L315-L316`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R315) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L315-L316)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L315-L316) · [Before (L470-L477)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L470-L477)
+
+```diff
+- @keyframes loadingShimmer150 {
+-   0% {
+-     transform: translateX(-33.3333333333%)
+-   }
+- 
+-   to {
+-     transform: none
+-   }
++ .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents>summary.StudioAiDataFactsTitle::-webkit-details-marker {
++   display: none
+```
+
+#### 70. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L480-L482` → after: `L319-L320`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R319) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L319-L320)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L319-L320) · [Before (L480-L482)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L480-L482)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation .ProgressiveImagePlaceholder:after {
+-   animation-name: loadingShimmer150;
+-   width: 150%
++ .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents>summary.StudioAiDataFactsTitle svg {
++   color: #d2d2d2
+```
+
+#### 71. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L485-L491` → after: `L323-L324`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R323) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L323-L324)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L323-L324) · [Before (L485-L491)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L485-L491)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation {
+-   --boxArt: var(--variation-art, none);
+-   --boxArtOrigin: padding-box;
+-   --boxArtPosition: 50% 40%;
+-   --boxArtSize: 150%;
+-   --boxArtRepeat: repeat;
+-   --boxEdgeWidth: 2px
++ .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents>summary.StudioAiDataFactsTitle svg.StudioAiYourEventsCaret {
++   transition: transform .15s
+```
+
+#### 72. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L494-L496` → after: `L327`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R327) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L327)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L327) · [Before (L494-L496)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L494-L496)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation .GameInformationVariationCCU {
+-   align-items: center;
+-   background-color: rgba(29, 37, 64, .5);
++ .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents p.StudioAiYourEventsHint {
+```
+
+#### 73. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L498-L525` → after: `L329`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R329) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L329)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L329) · [Before (L498-L525)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L498-L525)
+
+```diff
+-   display: flex;
+-   font-size: 1rem;
+-   font-weight: 800;
+-   height: 1.45rem;
+-   justify-content: center;
+-   min-width: 2rem;
+-   padding: 0 .25rem;
+-   position: absolute;
+-   right: 0;
+-   top: 0
+- }
+- 
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation .GameInformationVariationCCU .GameInformationVariationCCUInner {
+-   align-items: center;
+-   display: flex;
+-   gap: .3rem;
+- ... (12 more removed lines; see GitHub link above)
++   margin: .2rem 0 0
+```
+
+#### 74. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L528-L530` → after: `L332-L333`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R332) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L332-L333)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L332-L333) · [Before (L528-L530)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L528-L530)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation:not(.SelectedGameInformationVariation) {
+-   --boxEdgeColour: #a4a4a4;
+-   color: #f6f6f6
++ .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents[open]>summary svg.StudioAiYourEventsCaret {
++   transform: rotate(90deg)
+```
+
+#### 75. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L533-L536` → after: `L336-L340`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R336) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L336-L340)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L336-L340) · [Before (L533-L536)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L533-L536)
+
+```diff
+- @media(hover:hover) {
+-   .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation:not(.SelectedGameInformationVariation):hover {
+-     --boxEdgeColour: #b3820e
+-   }
++ .StudioAiAnswerText .StudioAiMeasureFirst {
++   background-color: rgba(57, 73, 128, .4);
++   border-left: .3rem solid #ffd572;
++   margin: .6rem 0;
++   padding: .45rem .75rem
+```
+
+#### 76. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L539-L540` → after: `L343-L344`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R343) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L343-L344)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L343-L344) · [Before (L539-L540)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L539-L540)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation:not(.SelectedGameInformationVariation).pad-focused {
+-   --boxEdgeColour: #b3820e
++ .StudioAiAnswerText .StudioAiMeasureFirst p {
++   margin: .2rem 0 0
+```
+
+#### 77. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L543-L546` → after: `L347-L351`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R347) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L347-L351)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L347-L351) · [Before (L543-L546)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L543-L546)
+
+```diff
+- @media(hover:none) {
+-   .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation:not(.SelectedGameInformationVariation):active {
+-     --boxEdgeColour: #b3820e
+-   }
++ .StudioAiAnswerText .StudioAiMeasureFirst p.StudioAiMeasureFirstTitle {
++   align-items: baseline;
++   display: flex;
++   gap: .5rem;
++   margin: 0
+```
+
+#### 78. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L549-L551` → after: `L354-L355`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R354) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L354-L355)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L354-L355) · [Before (L549-L551)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L549-L551)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation.SelectedGameInformationVariation {
+-   --boxEdgeColour: #ffb914;
+-   color: #fff
++ .StudioAiAnswerText .StudioAiMeasureFirst p.StudioAiMeasureFirstTitle svg {
++   color: #ffd572
+```
+
+#### 79. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L554-L555` → after: `L358-L359`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R358) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L358-L359)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L358-L359) · [Before (L554-L555)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L554-L555)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationDescription {
+-   min-height: 2rem
++ .StudioAiAnswerText .StudioAiMeasureFirst p.StudioAiMeasureFirstHint {
++   color: #d2d2d2
+```
+
+#### 80. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L558` → after: `L362`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R362) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L362)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L362) · [Before (L558)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L558)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows {
++ .StudioAiAnswerText .StudioAiMeasureFirst>details>summary {
+```
+
+#### 81. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L561-L563` → after: `L366-L369`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R366) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L366-L369)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L366-L369) · [Before (L561-L563)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L561-L563)
+
+```diff
+-   flex-direction: column;
+-   gap: 1rem;
+-   min-width: min(32rem, 100%)
++   font-weight: 700;
++   gap: .5rem;
++   list-style: none;
++   margin-top: .3rem
+```
+
+#### 82. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L566-L573` → after: `L372-L373`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R372) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L372-L373)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L372-L373) · [Before (L566-L573)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L566-L573)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow {
+-   align-items: center;
+-   display: flex;
+-   flex-wrap: wrap;
+-   gap: 1rem;
+-   justify-content: center;
+-   min-width: 0;
+-   width: 100%
++ .StudioAiAnswerText .StudioAiMeasureFirst>details>summary::-webkit-details-marker {
++   display: none
+```
+
+#### 83. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L576-L581` → after: `L376-L378`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R376) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L376-L378)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L376-L378) · [Before (L576-L581)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L576-L581)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .GameInformationButton {
+-   align-items: center;
+-   box-sizing: border-box;
+-   display: flex;
+-   font-size: 2.5rem;
+-   justify-content: center
++ .StudioAiAnswerText .StudioAiMeasureFirst>details>summary svg.StudioAiMeasureFirstCaret {
++   color: #d2d2d2;
++   transition: transform .15s
+```
+
+#### 84. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L584-L585` → after: `L381-L382`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R381) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L381-L382)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L381-L382) · [Before (L584-L585)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L584-L585)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .GameInformationButton .ButtonBody {
+-   padding: .5rem 1rem
++ .StudioAiAnswerText .StudioAiMeasureFirst>details[open]>summary svg.StudioAiMeasureFirstCaret {
++   transform: rotate(90deg)
+```
+
+#### 85. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L588-L591` → after: `L385-L386`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R385) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L385-L386)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L385-L386) · [Before (L588-L591)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L588-L591)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .GameInformationButton .ButtonBody .GameInformationButtonInner {
+-   min-width: 0;
+-   padding: .5rem .1rem;
+-   white-space: normal
++ .StudioAiAnswerText .StudioAiMeasureFirst ul {
++   margin: .2rem 0 0
+```
+
+#### 86. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L594-L598` → after: `L389-L394`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R389) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L389-L394)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L389-L394) · [Before (L594-L598)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L594-L598)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow.GameInformationButtonRowPrimary .GameInformationButton:first-of-type {
+-   font-size: 2.5rem;
+-   font-weight: 700;
+-   max-width: 100%;
+-   min-width: min(32rem, 100%)
++ .StudioAiAnswerText .StudioAiMeasureFirst.StudioAiMeasureFirstInvite {
++   border-left-color: #82b3f5
++ }
++ 
++ .StudioAiAnswerText .StudioAiMeasureFirst.StudioAiMeasureFirstInvite p.StudioAiMeasureFirstTitle svg {
++   color: #82b3f5
+```
+
+#### 87. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L601-L603` → after: `L397-L402`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R397) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L397-L402)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L397-L402) · [Before (L601-L603)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L601-L603)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow.GameInformationButtonRowSecondary .GameInformationButton {
+-   font-size: 1.5rem;
+-   height: 3.2rem
++ .StudioAiAnswerText p.StudioAiEffectSize {
++   align-items: baseline;
++   display: flex;
++   gap: .6rem;
++   margin-top: .35rem;
++   overflow-wrap: anywhere
+```
+
+#### 88. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L606-L608` → after: `L405-L407`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R405) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L405-L407)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L405-L407) · [Before (L606-L608)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L606-L608)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow.GameInformationButtonRowSecondary .GameInformationButton .ButtonBody,
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow.GameInformationButtonRowSecondary .GameInformationButton .ButtonBody .GameInformationButtonInner {
+-   padding-block: 0
++ .StudioAiAnswerText p.StudioAiEffectSize svg {
++   color: #1dd06d;
++   flex-shrink: 0
+```
+
+#### 89. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L611-L613` → after: `L410-L413`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R410) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L410-L413)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L410-L413) · [Before (L611-L613)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L611-L613)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow.GameInformationButtonRowSecondary .JoinLobbyContainer {
+-   --joinLobbyFontSize: 1.5rem;
+-   height: 3.2rem
++ .StudioAiGuessMark {
++   color: #d2d2d2;
++   font-size: .85em;
++   font-style: italic
+```
+
+#### 90. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L616-L617` → after: `L416-L418`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R416) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L416-L418)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L416-L418) · [Before (L616-L617)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L616-L617)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow.GameInformationButtonRowSecondary .JoinLobbyContainer .JoinLobbyInput {
+-   height: 3.2rem
++ .StudioAiGuessMark svg {
++   color: #ffd572;
++   margin-right: .3em
+```
+
+#### 91. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L620-L622` → after: `L421-L425`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R421) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L421-L425)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L421-L425) · [Before (L620-L622)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L620-L622)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow.GameInformationButtonRowSecondary .JoinLobbyContainer .JoinLobbyButton {
+-   font-size: 1.5rem;
+-   height: 3.2rem
++ .StudioAiBranchNote {
++   color: #d2d2d2;
++   display: block;
++   font-size: .9em;
++   margin-top: .2rem
+```
+
+#### 92. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L625-L630` → after: `L428-L429`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R428) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L428-L429)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L428-L429) · [Before (L625-L630)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L625-L630)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer {
+-   --joinLobbyFontSize: 2.5rem;
+-   display: flex;
+-   height: 4.8rem;
+-   max-width: 100%;
+-   position: relative
++ .StudioAiBranchNote svg {
++   margin-right: .35em
+```
+
+#### 93. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L633-L660` → after: `L432-L437`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R432) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L432-L437)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L432-L437) · [Before (L633-L660)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L633-L660)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyInputIcon {
+-   color: #adadad;
+-   font-size: 1.4rem;
+-   left: .75rem;
+-   pointer-events: none;
+-   position: absolute;
+-   top: calc(50% - var(--joinLobbyFontSize)*.25/2);
+-   transform: translateY(-50%)
+- }
+- 
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyInput {
+-   background-image: linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12));
+-   background-position: left .15rem top 0, left .15rem bottom calc(.25em + .2rem), left 0 top .15rem, right 0 top .15rem;
+-   background-repeat: no-repeat;
+-   background-size: calc(100% - .15rem) .15rem, calc(100% - .15rem) .15rem, .15rem calc(100% - .25em - .5rem), 0 calc(100% - .25em - .5rem);
+-   border-bottom-right-radius: 0;
+- ... (12 more removed lines; see GitHub link above)
++ .StudioAiConstantCheck {
++   color: #d2d2d2;
++   cursor: help;
++   display: block;
++   font-size: .9em;
++   margin-top: .2rem
+```
+
+#### 94. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L663-L665` → after: `L440-L441`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R440) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L440-L441)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L440-L441) · [Before (L663-L665)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L663-L665)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyInput:focus {
+-   --inputSlabEdge: #ffb914;
+-   box-shadow: inset -.2rem 0 0 0 #ffb914, inset 0 -.2rem 0 0 #ffb914, inset 0 calc(-.25em + -.2rem) 0 0 #1d2540
++ .StudioAiConstantCheck svg {
++   margin-right: .35em
+```
+
+#### 95. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L668-L669` → after: `L444-L445`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R444) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L444-L445)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L444-L445) · [Before (L668-L669)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L668-L669)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyInput {
+-   border-right-width: 0
++ .StudioAiConstantCheckDirection svg {
++   color: #ffd572
+```
+
+#### 96. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L672` → after: `L448`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R448) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L448)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L448) · [Before (L672)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L672)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyButton {
++ .StudioAiNextChangePeek {
+```
+
+#### 97. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L674-L681` → after: `L450-L455`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R450) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L450-L455)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L450-L455) · [Before (L674-L681)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L674-L681)
+
+```diff
+-   border-bottom-left-radius: 0;
+-   border-top-left-radius: 0;
+-   box-sizing: border-box;
+-   display: flex;
+-   font-size: 2.5rem;
+-   height: 4.8rem;
+-   justify-content: center;
+-   min-width: 0
++   background-color: rgba(57, 73, 128, .4);
++   border: 2px solid rgba(255, 185, 20, .35);
++   display: none;
++   gap: .5rem;
++   margin: .6rem 0 0;
++   padding: .35rem .9rem
+```
+
+#### 98. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L684-L685` → after: `L458-L460`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R458) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L458-L460)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L458-L460) · [Before (L684-L685)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L684-L685)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyButton .ButtonBody {
+-   padding: 0 1rem
++ .StudioAiNextChangePeek svg {
++   color: #ffb914;
++   flex-shrink: 0
+```
+
+#### 99. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L688-L691` → after: `L463-L464`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R463) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L463-L464)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L463-L464) · [Before (L688-L691)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L688-L691)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyButton .JoinLobbyButtonLabels {
+-   display: grid;
+-   grid-template-columns: minmax(0, max-content);
+-   min-width: 0
++ .StudioAiNextChangePeek strong {
++   flex-shrink: 0
+```
+
+#### 100. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L694-L695` → after: `L467`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R467) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L467)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L467) · [Before (L694-L695)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L694-L695)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyButton .JoinLobbyButtonLabels>* {
+-   grid-area: 1/1;
++ .StudioAiNextChangePeekText {
+```
+
+#### 101. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L697-L698` → after: `L469`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R469) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L469)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L469) · [Before (L697-L698)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L697-L698)
+
+```diff
+-   overflow-x: hidden;
+-   text-align: center;
++   overflow: hidden;
+```
+
+#### 102. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L703-L709` → after: `L474-L481`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R474) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L474-L481)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L474-L481) · [Before (L703-L709)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L703-L709)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyButton .JoinLobbyButtonLabels .JoinLobbyButtonLabelReserve {
+-   visibility: hidden
+- }
+- 
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .LobbyCollection {
+-   align-items: center;
+-   justify-content: center
++ .StudioAiAnswerText .StudioAiJourneyStrip {
++   grid-gap: .75rem;
++   display: grid;
++   gap: .75rem;
++   grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
++   list-style: none;
++   margin: .75rem 0 .5rem;
++   padding: 0
+```
+
+#### 103. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L712-L714` → after: `L484-L1820`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R484) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L484-L1820)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L484-L1820) · [Before (L712-L714)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L712-L714)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopRight {
+-   position: relative;
+-   z-index: 2
++ .StudioAiJourneyStep {
++   background-color: rgba(57, 73, 128, .4);
++   border: 1px solid hsla(0, 0%, 96%, .1);
++   border-left: .3rem solid #adadad;
++   display: flex;
++   flex-direction: column;
++   gap: .4rem;
++   padding: .5rem .75rem;
++   position: relative
++ }
++ 
++ .StudioAiJourneyStep:has(>button.StudioAiJourneyStepOpen:hover) {
++   background-color: rgba(57, 73, 128, .6)
++ }
++ 
++ .StudioAiJourneyStep:has(>button.StudioAiJourneyStepOpen:focus-visible) {
++ ... (1321 more added lines; see GitHub link above)
+```
+
+#### 104. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L717-L720` → after: `L1823-L1825`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R1823) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L1823-L1825)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L1823-L1825) · [Before (L717-L720)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L717-L720)
+
+```diff
+- @media screen and (max-height:720px) {
+-   .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopRight {
+-     flex: 160px 0 1
+-   }
++ .WorldCodeAiBusy .WorldCodeAiBusyHint {
++   font-size: .85rem;
++   opacity: .8
+```
+
+#### 105. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L723-L727` → after: `L1828-L1834`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R1828) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L1828-L1834)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L1828-L1834) · [Before (L723-L727)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L723-L727)
+
+```diff
+- @media screen and (min-height:720px) {
+-   .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopRight {
+-     flex: 300px 0 1;
+-     min-height: 600px
+-   }
++ .WorldCodeAiLog {
++   align-self: stretch;
++   background-color: rgba(var(--wcai-removed), .08);
++   border-left: 3px solid rgb(var(--wcai-removed));
++   color: rgb(var(--wcai-panel-text));
++   font-size: .9rem;
++   padding: .15rem .6rem
+```
+
+#### 106. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L730-L733` → after: `L1837-L1839`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R1837) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L1837-L1839)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L1837-L1839) · [Before (L730-L733)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L730-L733)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopRight .GameInformationTopRightInner {
+-   position: absolute;
+-   right: 0;
+-   top: 0
++ .WorldCodeAiLog.WorldCodeAiLog-calm {
++   background-color: rgba(var(--wcai-accent), .08);
++   border-left-color: rgb(var(--wcai-accent))
+```
+
+#### 107. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L736-L737` → after: `L1842-L1851`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R1842) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L1842-L1851)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L1842-L1851) · [Before (L736-L737)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L736-L737)
+
+```diff
+- .GameInformation .GameInformationInner .GameInformationBottom {
+-   align-items: flex-start;
++ .WorldCodeAiLog.WorldCodeAiLog-elsewhere {
++   color: rgb(var(--wcai-panel-muted))
++ }
++ 
++ .WorldCodeAiLog .WorldCodeAiLogToggle {
++   align-items: baseline;
++   background: none;
++   border: none;
++   color: inherit;
++   cursor: pointer;
+```
+
+#### 108. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L739` → after: `L1853-L1865`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R1853) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L1853-L1865)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L1853-L1865) · [Before (L739)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L739)
+
+```diff
+-   flex-direction: column;
++   font: inherit;
++   gap: .4rem;
++   padding: .15rem 0;
++   text-align: left;
++   width: 100%
++ }
++ 
++ .WorldCodeAiLog .WorldCodeAiLogChevron {
++   flex: none;
++   width: .8rem
++ }
++ 
++ .WorldCodeAiLog .WorldCodeAiLogSummary {
+```
+
+#### 109. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L741-L743` → after: `L1867-L1929`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R1867) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L1867-L1929)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L1867-L1929) · [Before (L741-L743)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L741-L743)
+
+```diff
+-   position: relative;
+-   width: 100%;
+-   z-index: 2
++   overflow: hidden;
++   text-overflow: ellipsis;
++   white-space: nowrap
++ }
++ 
++ .WorldCodeAiLog .WorldCodeAiLogBody {
++   padding: .1rem 0 .25rem 1.2rem
++ }
++ 
++ .WorldCodeAiLog .WorldCodeAiLogBody p {
++   margin: .15rem 0
++ }
++ 
++ .WorldCodeAiSteps {
++   display: flex;
++   flex-wrap: wrap;
++ ... (47 more added lines; see GitHub link above)
+```
+
+#### 110. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L746-L748` → after: `L1932-L1935`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R1932) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L1932-L1935)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L1932-L1935) · [Before (L746-L748)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L746-L748)
+
+```diff
+- @media(orientation:landscape)and (max-height:500px) {
+-   .GameInformation .GameInformationInner .GameInformationTop:has(.RankedStandings) {
+-     flex-wrap: wrap
++ @media(max-height:520px) {
++   .WorldCodeAiWarning {
++     flex-basis: 24rem;
++     padding: .3rem .5rem
+```
+
+#### 111. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L751-L753` → after: `L2032-L2034`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2032) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2032-L2034)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2032-L2034) · [Before (L751-L753)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L751-L753)
+
+```diff
+-   .GameInformation .GameInformationInner .GameInformationTop:has(.RankedStandings) .GameInformationTopLeft {
+-     flex-basis: 100%;
+-     height: auto
++ @media(hover:hover) {
++   .WorldCodeAiStop:hover {
++     background-color: #ee6f6f
+```
+
+#### 112. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L756-L758` → after: `L2042-L2044`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2042) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2042-L2044)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2042-L2044) · [Before (L756-L758)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L756-L758)
+
+```diff
+-   .GameInformation .GameInformationInner .GameInformationTop:has(.RankedStandings) .GameInformationTopLeft:has(~.GameEventPanel) {
+-     align-self: flex-start;
+-     flex-basis: 0
++ @media(hover:none) {
++   .WorldCodeAiStop:active {
++     background-color: #ee6f6f
+```
+
+#### 113. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L761-L762` → after: `L2048-L2050`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2048) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2048-L2050)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2048-L2050) · [Before (L761-L762)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L761-L762)
+
+```diff
+-   .GameInformation .GameInformationInner .GameInformationTop:has(.RankedStandings) .GameInformationTopLeft .GameInformationDescription {
+-     display: none
++ @media(hover:hover) {
++   .WorldCodeAiStop:hover {
++     transform: scale(1.05)
+```
+
+#### 114. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L765-L772` → after: `L2054-L2060`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2054) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2054-L2060)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2054-L2060) · [Before (L765-L772)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L765-L772)
+
+```diff
+-   .GameInformation .GameInformationInner .GameInformationTop:has(.RankedStandings) .GameInformationDescriptionBelow {
+-     box-sizing: border-box;
+-     display: block;
+-     flex-basis: 100%;
+-     max-width: none;
+-     padding: 0 max(1rem, (100% - 50rem)/2) 1.5rem;
+-     position: relative;
+-     z-index: 3
++ .WorldCodeAiStop.pad-focused {
++   transform: scale(1.05)
++ }
++ 
++ @media(hover:none) {
++   .WorldCodeAiStop:active {
++     transform: scale(1.05)
+```
+
+#### 115. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L776-L780` → after: `L2064-L2066`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2064) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2064-L2066)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2064-L2066) · [Before (L776-L780)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L776-L780)
+
+```diff
+- .GameInformation .GameInformationPageContentAnchor {
+-   flex-shrink: 0;
+-   height: 0;
+-   position: relative;
+-   width: 100%
++ .WorldCodeAiStop:active {
++   filter: brightness(.92);
++   transform: translateY(1px)
+```
+
+#### 116. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L783-L789` → after: `L2069-L2094`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2069) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2069-L2094)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2069-L2094) · [Before (L783-L789)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L783-L789)
+
+```diff
+- .GameEventPanel {
+-   align-self: stretch;
+-   flex: 0 1 24rem;
+-   margin: 1rem 1rem 3rem 0;
+-   min-width: 15rem;
+-   position: relative;
+-   z-index: 3
++ .WorldCodeAiStop:focus-visible {
++   outline: 2px solid #ffb914;
++   outline-offset: 2px
++ }
++ 
++ .WorldCodeAiStop:disabled {
++   background-color: #a4a4a4;
++   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #d2d2d2, inset 0 -.21em 0 #838383;
++   cursor: default;
++   filter: none;
++   opacity: .6;
++   transform: none
++ }
++ 
++ .WorldCodeAiStop {
++   padding: .25rem .7rem
++ ... (10 more added lines; see GitHub link above)
+```
+
+#### 117. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L792-L795` → after: `L2097-L2099`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2097) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2097-L2099)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2097-L2099) · [Before (L792-L795)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L792-L795)
+
+```diff
+- @media(orientation:portrait) {
+-   .GameEventPanel {
+-     flex-basis: 100%;
+-     margin: 0 0 1rem
++ @keyframes WorldCodeAiSpin {
++   to {
++     transform: rotate(1turn)
+```
+
+#### 118. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L799-L804` → after: `L2103-L2114`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2103) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2103-L2114)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2103-L2114) · [Before (L799-L804)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L799-L804)
+
+```diff
+- .GameEventPanel .GameEventPanelCard {
+-   --boxArt: linear-gradient(160deg, #2a1b3f, #22283b);
 -   --boxArtOrigin: padding-box;
 -   --boxArtPosition: 0 0;
 -   --boxArtSize: auto;
 -   --boxArtRepeat: repeat;
-- ... (16 more removed lines; see GitHub link above)
-+ .PlayerProfile.PlayerProfilePortrait .PlayerProfileLeft {
-+   max-width: 100%
-```
-
-#### 67. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L394-L397` → after: `L381-L383`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R381) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L381-L383)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L381-L383) · [Before (L394-L397)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L394-L397)
-
-```diff
-- @media(hover:hover) {
--   .MetaInventoryProfileRow .MetaInventoryProfileRowLink:hover {
--     transform: scale(1.02)
--   }
-+ .PlayerProfile.PlayerProfilePortrait .PlayerProfileLeft .PlayerProfileModel.PlayerProfileModelWide {
-+   aspect-ratio: 1.2;
-+   max-width: 100%
-```
-
-#### 68. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L400-L401` → after: `L386-L388`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R386) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L386-L388)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L386-L388) · [Before (L400-L401)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L400-L401)
-
-```diff
-- .MetaInventoryProfileRow .MetaInventoryProfileRowLink.pad-focused {
--   transform: scale(1.02)
-+ .PlayerProfile.PlayerProfilePortrait .PlayerProfileRight {
-+   align-self: stretch;
-+   max-width: 100%
-```
-
-#### 69. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L404-L406` → after: `L391-L471`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R391) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L391-L471)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L391-L471) · [Before (L404-L406)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L404-L406)
-
-```diff
-- @media(hover:none) {
--   .MetaInventoryProfileRow .MetaInventoryProfileRowLink:active {
--     transform: scale(1.02)
-+ .PlayerProfile.PlayerProfilePortrait .PlayerProfileRight .PlayerProfileGames .PlayerProfileGamesGrid {
-+   max-height: -moz-fit-content;
-+   max-height: fit-content
++ .WorldCodeAiChanges {
++   border: 1px solid rgb(var(--wcai-panel-border));
++   margin-top: .4rem
 + }
 + 
-+ @media(orientation:portrait)and (max-width:600px) {
-+ 
-+   .PlayerProfile.PlayerProfilePortrait .PlayerProfileContent,
-+   .PlayerProfile.PlayerProfilePortrait .PlayerProfileRight {
-+     gap: 1rem
-+   }
-+ 
-+   .PlayerProfile.PlayerProfilePortrait .PlayerProfileRight .PlayerProfileStats {
-+     grid-gap: .5rem;
-+     display: grid;
-+     gap: .5rem;
-+ ... (65 more added lines; see GitHub link above)
-```
-
-#### 70. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L410-L412` → after: `L475-L482`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R475) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L475-L482)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L475-L482) · [Before (L410-L412)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L410-L412)
-
-```diff
-- .MetaInventoryProfileRow .MetaInventoryProfileRowLink[data-pressing] {
--   transform: scale(.98);
--   transition: none
-+ @media(orientation:portrait)and (max-width:600px)and (max-width:399px) {
-+   .PlayerProfile.PlayerProfilePortrait .PlayerProfileLeft:not(:has(.PlayerProfileNameEditor, .PlayerProfileModel:empty)) .PlayerProfileModel.PlayerProfileModelWide {
-+     aspect-ratio: 1.1
-+   }
-+ 
-+   .PlayerProfile.PlayerProfilePortrait .PlayerProfileLeft:not(:has(.PlayerProfileNameEditor, .PlayerProfileModel:empty)) .PlayerProfileCustomise {
-+     font-size: 1rem
-+   }
-```
-
-#### 71. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L415-L416` → after: `L485-L488`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R485) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L485-L488)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L485-L488) · [Before (L415-L416)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L415-L416)
-
-```diff
-- .MetaInventoryProfileRow .MetaInventoryProfileRowLink .MetaInventoryProfileRowItems {
--   box-sizing: content-box;
-+ .PlayerProfileLogin.PlayerProfileLoginProminent {
-+   --boxEdgeColour: #ffb914;
-+   --boxRimColour: #ffb914;
-+   box-sizing: border-box;
-```
-
-#### 72. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L418-L419` → after: `L490`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R490) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L490)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L490) · [Before (L418-L419)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L418-L419)
-
-```diff
--   flex: 1 1;
--   flex-wrap: wrap;
-+   flex-direction: column;
-```
-
-#### 73. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L421-L430` → after: `L492-L494`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R492) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L492-L494)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L492-L494) · [Before (L421-L430)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L421-L430)
-
-```diff
--   height: 3.5rem;
--   min-width: 0;
--   overflow: hidden;
--   padding: 0 .4rem .4rem 0
-- }
-- 
-- .MetaInventoryProfileRow .MetaInventoryProfileRowLink .MetaInventoryProfileRowItems .MetaInventoryItemArt {
--   font-size: 2rem;
--   height: 3.5rem;
--   width: 3.5rem
-+   max-width: 50rem;
-+   padding: 1rem 1.25rem 1.25rem;
-+   width: 100%
-```
-
-#### 74. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L433` → after: `L497`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R497) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L497)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L497) · [Before (L433)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L433)
-
-```diff
-- .MetaInventoryProfileRow .MetaInventoryProfileRowLink .MetaInventoryProfileRowMore {
-+ .PlayerProfileLogin.PlayerProfileLoginProminent .PlayerProfileLoginHeadline {
-```
-
-#### 75. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L436-L438` → after: `L500-L502`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R500) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L500-L502)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L500-L502) · [Before (L436-L438)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L436-L438)
-
-```diff
--   flex-shrink: 0;
--   font-size: 1.1rem;
--   gap: .5rem
-+   font-size: 1.5rem;
-+   font-weight: 800;
-+   gap: .6rem
-```
-
-#### 76. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L441-L446` → after: `L505-L507`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R505) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L505-L507)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L505-L507) · [Before (L441-L446)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L441-L446)
-
-```diff
-- .MetaInventoryProfileRow .MetaInventoryProfileRowLink .MetaInventoryProfileRowMore .MetaInventoryProfileRowNew {
--   background: linear-gradient(125deg, #14924c, #1dd06d);
--   font-size: .95rem;
--   font-weight: 700;
--   padding: .05rem .5rem;
--   white-space: nowrap
-+ .PlayerProfileLogin.PlayerProfileLoginProminent .PlayerProfileLoginHeadline .PlayerProfileLoginHeadlineIcon {
-+   color: #ffd572;
-+   flex-shrink: 0
-```
-
-#### 77. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L449` → after: `L510-L515`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R510) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L510-L515)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L510-L515) · [Before (L449)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L449)
-
-```diff
-- .MetaInventoryGiftPopup {
-+ .PlayerProfileLogin.PlayerProfileLoginProminent .PlayerProfileLoginBody {
-+   color: #d2d2d2;
-+   font-size: 1rem
++ .WorldCodeAiChange+.WorldCodeAiChange {
++   border-top: 1px solid rgb(var(--wcai-panel-border))
 + }
 + 
-+ .PlayerProfileLogin.PlayerProfileLoginQuiet {
++ .WorldCodeAiChangeHeader {
++   background-color: rgb(var(--wcai-panel-bg-dark));
++   border: none;
 ```
 
-#### 78. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L454-L455` → after: `L519-L528`)
+#### 119. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L806` → after: `L2116`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R519) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L519-L528)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L519-L528) · [Before (L454-L455)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L454-L455)
-
-```diff
--   min-width: min(80vw, 26rem);
--   white-space: normal
-+   max-width: 50rem;
-+   width: 100%
-+ }
-+ 
-+ @media(pointer:coarse) {
-+   .PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow {
-+     box-sizing: border-box;
-+     min-height: 44px;
-+     min-width: 44px
-+   }
-```
-
-#### 79. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L458` → after: `L531`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R531) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L531)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L531) · [Before (L458)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L458)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2116) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2116)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2116) · [Before (L806)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L806)
 
 ```diff
-- .MetaInventoryGiftPopup .MetaInventoryGiftPopupHead {
-+ .PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow {
-```
-
-#### 80. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L461-L462` → after: `L536-L541`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R536) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L536-L541)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L536-L541) · [Before (L461-L462)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L461-L462)
-
-```diff
--   gap: 1rem;
--   padding-right: 3rem
-+   gap: .85rem;
-+   max-width: 50rem;
-+   min-height: 3.9rem;
-+   padding: 0 .85rem;
-+   text-align: left;
-+   width: 100%
-```
-
-#### 81. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L465-L467` → after: `L544-L547`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R544) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L544-L547)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L544-L547) · [Before (L465-L467)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L465-L467)
-
-```diff
-- .MetaInventoryGiftPopup .MetaInventoryGiftPopupHead .PromptGenericPopupTitle {
--   font-size: 1.5rem;
--   padding-bottom: .2rem
-+ @media(hover:hover) {
-+   .PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow:hover {
-+     --boxBackground: #394980
-+   }
-```
-
-#### 82. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L470` → after: `L550-L565`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R550) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L550-L565)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L550-L565) · [Before (L470)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L470)
-
-```diff
-- .MetaInventoryGiftPopup .MetaInventoryGiftPopupName {
-+ .PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow.pad-focused {
-+   --boxBackground: #394980
-+ }
-+ 
-+ @media(hover:none) {
-+   .PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow:active {
-+     --boxBackground: #394980
-+   }
-+ }
-+ 
-+ .PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow:focus-visible {
-+   outline: 2px solid #ffb914;
-+   outline-offset: -2px
-+ }
-+ 
-+ .PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow .PlayerProfileLoginRowIcon {
-```
-
-#### 83. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L473` → after: `L569-L573`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R569) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L569-L573)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L569-L573) · [Before (L473)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L473)
-
-```diff
--   gap: .5rem
-+   flex-shrink: 0;
-+   font-size: 1.2rem;
-+   height: 2.5rem;
-+   justify-content: center;
-+   width: 2.5rem
-```
-
-#### 84. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L476` → after: `L576-L577`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R576) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L576-L577)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L576-L577) · [Before (L476)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L476)
-
-```diff
-- .MetaInventoryGiftPopup .MetaInventoryGiftPopupName .MetaInventoryGiftPopupInput {
-+ .PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow .PlayerProfileLoginRowText {
-+   display: flex;
-```
-
-#### 85. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L478` → after: `L579-L581`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R579) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L579-L581)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L579-L581) · [Before (L478)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L478)
-
-```diff
--   min-width: 0
-+   flex-direction: column;
-+   min-width: 0;
-+   padding: .7rem 0
-```
-
-#### 86. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L481-L482` → after: `L584-L586`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R584) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L584-L586)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L584-L586) · [Before (L481-L482)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L481-L482)
-
-```diff
-- .MetaInventoryGiftPopup .MetaInventoryGiftPopupName.MetaInventoryGiftPopupNamePicker {
--   align-items: flex-start
-+ .PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow .PlayerProfileLoginRowText .PlayerProfileLoginRowSubtitle {
-+   color: #d2d2d2;
-+   font-size: .85rem
-```
-
-#### 87. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L485-L487` → after: `L589-L592`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R589) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L589-L592)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L589-L592) · [Before (L485-L487)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L485-L487)
-
-```diff
-- .MetaInventoryGiftPopup .MetaInventoryGiftPopupName .MetaInventoryGiftPopupPicker {
--   flex: 1 1;
--   min-width: 0
-+ .PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow .PlayerProfileLoginRowArrow {
-+   color: #d2d2d2;
-+   flex-shrink: 0;
-+   transition: transform .15s
-```
-
-#### 88. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L490-L492` → after: `L595-L596`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R595) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L595-L596)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L595-L596) · [Before (L490-L492)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L490-L492)
-
-```diff
-- .MetaInventoryGiftPopup .MetaInventoryGiftPopupError {
--   color: #f39898;
--   font-size: 1.1rem
-+ .PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow[aria-expanded=true] .PlayerProfileLoginRowArrow {
-+   transform: rotate(180deg)
-```
-
-#### 89. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L495-L503` → after: `L599-L603`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R599) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L599-L603)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L599-L603) · [Before (L495-L503)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L495-L503)
-
-```diff
-- .MetaInventoryOwnedTag {
--   align-items: center;
--   background: #2e80ee;
 -   color: #fff;
--   display: inline-flex;
--   font-size: .75rem;
--   gap: .25rem;
--   padding: .05rem .35rem;
--   white-space: nowrap
-+ .PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginOptions {
-+   display: flex;
-+   flex-direction: column;
-+   gap: .75rem;
-+   padding: 0 .25rem
++   color: rgb(var(--wcai-panel-text));
 ```
 
-#### 90. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L506-L507` → after: `L606`)
+#### 120. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L808-L813` → after: `L2118-L2119`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R606) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L606)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L606) · [Before (L506-L507)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L506-L507)
-
-```diff
-- .MetaInventoryAddedLine,
-- .MetaInventoryOwnedLine {
-+ .PlayerProfileLogin .PlayerProfileLoginSignOut {
-```
-
-#### 91. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L509` → after: `L608`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R608) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L608)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L608) · [Before (L509)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L509)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2118) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2118-L2119)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2118-L2119) · [Before (L808-L813)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L808-L813)
 
 ```diff
--   color: #82b3f5;
-+   align-self: center;
-```
-
-#### 92. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L511-L512` → after: `L610-L612`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R610) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L610-L612)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L610-L612) · [Before (L511-L512)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L511-L512)
-
-```diff
--   font-size: .9rem;
--   gap: .4rem
-+   font-size: 1.1rem;
+-   flex-direction: column;
+-   gap: 1rem;
+-   left: 0;
+-   padding: 1rem 1.25rem;
+-   position: absolute;
+-   right: 0;
 +   gap: .5rem;
-+   justify-content: center
++   padding: .35rem .6rem;
 ```
 
-#### 93. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L515-L518` → after: `L615-L620`)
+#### 121. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L815` → after: `L2121`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R615) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L615-L620)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L615-L620) · [Before (L515-L518)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L515-L518)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2121) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2121)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2121) · [Before (L815)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L815)
 
 ```diff
-- .MetaInventoryTutorialText {
--   align-items: flex-start;
--   display: flex;
--   gap: .5rem
-+ @media(pointer:coarse) {
-+   .PlayerProfileLogin .PlayerProfileLoginSignOut {
-+     box-sizing: border-box;
-+     min-height: 44px;
-+     min-width: 44px
-+   }
+-   top: 0
++   width: 100%
 ```
 
-#### 94. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L521` → after: `L623-L1089`)
+#### 122. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L818-L825` → after: `L2124-L2126`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R623) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L623-L1089)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L623-L1089) · [Before (L521)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L521)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2124) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2124-L2126)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2124-L2126) · [Before (L818-L825)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L818-L825)
 
 ```diff
-- .MetaInventoryTutorialText .ItemsIcon {
-+ .MetaInventoryItemArt {
-+   align-items: center;
-+   background-color: #2e3a66;
-+   display: flex;
-+   flex-shrink: 0;
-+   font-size: 2.6rem;
-+   height: 4.5rem;
-+   justify-content: center;
-+   position: relative;
-+   width: 4.5rem
-+ }
-+ 
-+ .MetaInventoryItemArt .MetaInventoryItemArtPicture {
-+   height: 85%;
-+   object-fit: contain;
-+   width: 85%
-+ ... (451 more added lines; see GitHub link above)
+- .GameEventPanel .GameEventPanelCard:after {
+-   content: "";
+-   height: calc(var(--home-page-ad-clearance, 0px) + 3rem);
+-   left: 0;
+-   pointer-events: none;
+-   position: absolute;
+-   top: 100%;
+-   width: 1px
++ .WorldCodeAiChangeHeader .WorldCodeAiChangePath {
++   flex: 1 1;
++   font-family: monospace
 ```
 
-#### 95. `bundles/bloxd.io/chunks/css/181.css` (Changed code · before: `L526-L529` → after: `L1094-L2586`)
+#### 123. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L828-L831` → after: `L2129-L2161`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361R1094) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-03beda2936727f1bad26d34aeb42f3b6cdbb37acd69748589488a72b1c377361) · [After (L1094-L2586)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/181.css#L1094-L2586) · [Before (L526-L529)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/181.css#L526-L529)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2129) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2129-L2161)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2129-L2161) · [Before (L828-L831)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L828-L831)
 
 ```diff
-- .MetaInventoryTutorialIcon {
--   height: 4rem;
--   margin: 0 auto;
--   width: 4rem
-+ .MetaInventoryTutorialIcon {
-+   height: 4rem;
-+   margin: 0 auto;
-+   width: 4rem
-+ }
-+ 
-+ .PlayerProfile.PlayerProfilePortrait .PlayerProfileSocialLinksList {
-+   grid-template-columns: 1fr
-+ }
-+ 
-+ .PlayerProfileSocialLinks {
+- @media(orientation:portrait) {
+-   .GameEventPanel .GameEventPanelCard {
+-     position: relative
+-   }
++ .WorldCodeAiToolCard {
 +   display: flex;
 +   flex-direction: column;
-+   gap: .75rem
++   margin-top: .4rem
 + }
 + 
-+ ... (1477 more added lines; see GitHub link above)
++ .WorldCodeAiToolCard .WorldCodeAiChangeLog .WorldCodeAiLogBody {
++   padding-left: 0
++ }
++ 
++ .WorldCodeAiToolCard .WorldCodeAiLogBody .WorldCodeAiChanges {
++   margin-top: .2rem
++ }
++ 
++ .WorldCodeAiToolCard>.WorldCodeAiChangeActions {
++   margin-top: .3rem
++ ... (17 more added lines; see GitHub link above)
 ```
 
-## `bloxd.io` · `bundles/bloxd.io/chunks/css/182.css` (bh5xp.f7492d1c → vulf6.a745cd61)
+#### 124. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L834` → after: `L2164`)
 
-- **File**: `bundles/bloxd.io/chunks/css/182.css` (109 changed item(s) total)
-- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a)
-
-#### 1. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1-L34` → after: `L1-L4`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR1) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L1-L4)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L1-L4) · [Before (L1-L34)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1-L34)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2164) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2164)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2164) · [Before (L834)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L834)
 
 ```diff
-- .PlayerProfile .PlayerProfileContent {
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo {
++ .WorldCodeAiHunks {
+```
+
+#### 125. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L837-L838` → after: `L2167-L2170`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2167) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2167-L2170)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2167-L2170) · [Before (L837-L838)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L837-L838)
+
+```diff
+-   gap: .6rem;
+-   min-width: 0
++   gap: .15rem;
++   list-style: none;
++   margin: .2rem .6rem .4rem;
++   padding: 0
+```
+
+#### 126. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L841` → after: `L2173`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2173) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2173)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2173) · [Before (L841)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L841)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelStatus {
++ .WorldCodeAiHunks label {
+```
+
+#### 127. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L844` → after: `L2177-L2200`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2177) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2177-L2200)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2177-L2200) · [Before (L844)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L844)
+
+```diff
+-   flex-wrap: wrap;
++   gap: .5rem;
++   min-height: 2.2rem
++ }
++ 
++ .WorldCodeAiHunks .WorldCodeAiHunkDetail {
++   color: rgb(var(--wcai-panel-muted));
++   display: block;
++   font-size: .85rem
++ }
++ 
++ .WorldCodeAiHunks .WorldCodeAiHunkCode {
++   color: rgb(var(--wcai-panel-muted));
++   font-size: .75rem;
++   margin-left: .4rem
++ }
++ 
++ ... (8 more added lines; see GitHub link above)
+```
+
+#### 128. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L846-L847` → after: `L2202`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2202) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2202)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2202) · [Before (L846-L847)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L846-L847)
+
+```diff
+-   font-weight: 800;
+-   gap: .75rem
++   margin: .2rem .6rem 0
+```
+
+#### 129. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L850-L856` → after: `L2205-L2208`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2205) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2205-L2208)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2205-L2208) · [Before (L850-L856)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L850-L856)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelStatus .GameEventPanelLive {
 -   align-items: center;
+-   background: linear-gradient(125deg, #cc7522, #ff922b);
 -   display: flex;
--   gap: 2rem;
--   justify-content: center
-- }
-- 
-- .PlayerProfile .PlayerProfileLeft {
+-   gap: .4rem;
+-   padding: .2rem .6rem;
+-   text-transform: uppercase
++ .WorldCodeAiHunks.WorldCodeAiHunks-done {
++   font-size: .9rem;
++   list-style: disc;
++   padding-left: 1.1rem
+```
+
+#### 130. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L859-L863` → after: `L2211-L2213`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2211) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2211-L2213)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2211-L2213) · [Before (L859-L863)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L859-L863)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelStatus .GameEventPanelLive .GameEventPanelLiveDot {
+-   animation: GameBadgeLivePulse 1.6s ease-in-out infinite;
+-   background-color: #fff;
+-   height: .45rem;
+-   width: .45rem
++ .WorldCodeAiChangeTakenOut {
++   font-size: .9rem;
++   margin: .2rem .6rem .4rem
+```
+
+#### 131. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L866-L868` → after: `L2216-L2226`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2216) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2216-L2226)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2216-L2226) · [Before (L866-L868)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L866-L868)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelStatus .GameEventPanelEndsIn {
 -   align-items: center;
+-   color: #d2d2d2;
++ .WorldCodeAiChangeTakenOut code {
++   color: rgb(var(--wcai-panel-muted));
++   font-size: .75rem;
++   margin-left: .2rem
++ }
++ 
++ .WorldCodeAiQuestion {
++   align-items: flex-start;
++   background-color: rgb(var(--wcai-panel-bg-dark));
++   border: 1px solid rgb(var(--wcai-panel-border));
++   border-left: 3px solid rgb(var(--wcai-accent));
+```
+
+#### 132. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L870` → after: `L2228-L2231`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2228) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2228-L2231)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2228-L2231) · [Before (L870)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L870)
+
+```diff
+-   gap: .5rem
++   flex-direction: column;
++   gap: .5rem;
++   margin-top: .4rem;
++   padding: .6rem
+```
+
+#### 133. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L873-L875` → after: `L2234-L2235`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2234) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2234-L2235)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2234-L2235) · [Before (L873-L875)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L873-L875)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelTitle {
+-   font-size: 1.4rem;
+-   line-height: 1.1em;
++ .WorldCodeAiQuestion .WorldCodeAiQuestionText {
++   font-weight: 700;
+```
+
+#### 134. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L879-L883` → after: `L2239-L2266`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2239) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2239-L2266)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2239-L2266) · [Before (L879-L883)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L879-L883)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelDescription {
+-   color: #d2d2d2;
+-   font-size: .9rem;
+-   line-height: 1.3em;
+-   margin: 0
++ .WorldCodeAiQuestion .WorldCodeAiQuestionChoices {
++   align-self: stretch;
++   display: flex;
++   flex-direction: column;
++   gap: .4rem
++ }
++ 
++ .WorldCodeAiQuestion .WorldCodeAiQuestionChoice {
++   background-color: rgb(var(--wcai-panel-bg));
++   border: 1px solid rgb(var(--wcai-outline));
++   color: rgb(var(--wcai-panel-text));
++   padding: .55rem .8rem;
++   text-align: left
++ }
++ 
++ .WorldCodeAiQuestion .WorldCodeAiQuestionChoice:hover {
++ ... (12 more added lines; see GitHub link above)
+```
+
+#### 135. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L886-L887` → after: `L2269`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2269) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2269)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2269) · [Before (L886-L887)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L886-L887)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize {
+-   background-color: rgba(0, 0, 0, .25);
++ .WorldCodeAiFailedEdits {
+```
+
+#### 136. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L890-L891` → after: `L2272-L2276`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2272) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2272-L2276)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2272-L2276) · [Before (L890-L891)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L890-L891)
+
+```diff
+-   gap: .6rem;
+-   padding: .6rem
++   margin-top: .4rem
++ }
++ 
++ .WorldCodeAiFailedEdits:first-child {
++   margin: 0 0 .5rem
+```
+
+#### 137. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L894` → after: `L2279`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2279) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2279)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2279) · [Before (L894)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L894)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary {
++ .WorldCodeAiFailedEdits .WorldCodeAiFailedRetry {
+```
+
+#### 138. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L897` → after: `L2282-L2330`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2282) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2282-L2330)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2282-L2330) · [Before (L897)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L897)
+
+```diff
+-   gap: .75rem
++   flex-wrap: wrap;
++   gap: .6rem;
++   margin-top: .4rem
++ }
++ 
++ .WorldCodeAiFailedEdits .WorldCodeAiFailedLines {
++   background-color: rgb(var(--wcai-panel-bg));
++   font-size: .85rem;
++   margin: .2rem 0 .3rem;
++   overflow-wrap: anywhere;
++   padding: .3rem .5rem;
++   white-space: pre-wrap
++ }
++ 
++ .WorldCodeAiChangeWhy {
++   background-color: rgb(var(--wcai-panel-bg-dark));
++ ... (33 more added lines; see GitHub link above)
+```
+
+#### 139. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L900-L905` → after: `L2333-L2336`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2333) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2333-L2336)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2333-L2336) · [Before (L900-L905)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L900-L905)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary .GameEventPanelPrizePreview {
+-   flex-shrink: 0;
+-   height: 3.25rem;
+-   overflow: hidden;
+-   position: relative;
+-   width: 5.5rem
++ .WorldCodeAiDiff .WorldCodeAiDiffText {
++   min-width: 0;
++   overflow-wrap: anywhere;
++   white-space: pre-wrap
+```
+
+#### 140. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L908-L910` → after: `L2339-L2340`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2339) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2339-L2340)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2339-L2340) · [Before (L908-L910)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L908-L910)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary .GameEventPanelPrizePreview .PackBackground {
+-   inset: 0;
+-   position: absolute
++ .WorldCodeAiDiff .WorldCodeAiDiff-added {
++   background-color: rgba(var(--wcai-added), .14)
+```
+
+#### 141. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L913-L916` → after: `L2343-L2344`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2343) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2343-L2344)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2343-L2344) · [Before (L913-L916)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L913-L916)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary .GameEventPanelPrizePreview .GameEventPanelPrizeImage {
+-   height: 100%;
+-   object-fit: contain;
+-   width: 100%
++ .WorldCodeAiDiff .WorldCodeAiDiff-added .WorldCodeAiDiffMark {
++   color: rgb(var(--wcai-added))
+```
+
+#### 142. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L919-L923` → after: `L2347-L2348`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2347) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2347-L2348)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2347-L2348) · [Before (L919-L923)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L919-L923)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary .GameEventPanelPrizeText {
 -   display: flex;
--   flex-direction: column
-- }
-- 
-- .PlayerProfile .PlayerProfileLeft .PlayerProfileName {
--   font-size: 2rem;
--   text-align: center;
-- ... (18 more removed lines; see GitHub link above)
-+ @keyframes rainbowShimmer {
-+   0% {
-+     transform: translateX(0)
-+   }
+-   flex-direction: column;
+-   gap: .15rem;
+-   min-width: 0
++ .WorldCodeAiDiff .WorldCodeAiDiff-removed {
++   background-color: rgba(var(--wcai-removed), .14)
 ```
 
-#### 2. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L36-L40` → after: `L6-L7`)
+#### 143. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L926-L930` → after: `L2351-L2352`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR6) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L6-L7)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L6-L7) · [Before (L36-L40)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L36-L40)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2351) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2351-L2352)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2351-L2352) · [Before (L926-L930)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L926-L930)
 
 ```diff
-- @media(pointer:coarse) {
--   .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName {
--     box-sizing: border-box;
--     min-height: 44px;
--     min-width: 44px
-+   to {
-+     transform: translateX(88.88889%)
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary .GameEventPanelPrizeText .GameEventPanelPrizeLabel {
+-   color: #ff922b;
+-   font-size: .75rem;
+-   font-weight: 800;
+-   text-transform: uppercase
++ .WorldCodeAiDiff .WorldCodeAiDiff-removed .WorldCodeAiDiffMark {
++   color: rgb(var(--wcai-removed))
 ```
 
-#### 3. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L44-L47` → after: `L11-L14`)
+#### 144. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L933-L936` → after: `L2355-L2358`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR11) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L11-L14)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L11-L14) · [Before (L44-L47)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L44-L47)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2355) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2355-L2358)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2355-L2358) · [Before (L933-L936)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L933-L936)
 
 ```diff
-- .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName .PlayerProfileOwnNamePen {
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary .GameEventPanelPrizeText .GameEventPanelPrizeName {
+-   font-size: 1rem;
+-   font-weight: 800;
+-   line-height: 1.2em
++ .WorldCodeAiDiff .WorldCodeAiDiffFold {
++   color: rgb(var(--wcai-panel-muted));
++   font-style: italic;
++   padding: .1rem .6rem
+```
+
+#### 145. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L939-L944` → after: `L2361-L2362`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2361) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2361-L2362)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2361-L2362) · [Before (L939-L944)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L939-L944)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals {
+-   border-top: 1px solid hsla(0, 0%, 100%, .1);
+-   display: flex;
+-   flex-direction: column;
+-   gap: .4rem;
+-   padding-top: .5rem
++ .WorldCodeAiDiff .WorldCodeAiDiff-marked {
++   box-shadow: inset 3px 0 0 rgb(var(--wcai-warning))
+```
+
+#### 146. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L947-L950` → after: `L2365-L2367`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2365) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2365-L2367)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2365-L2367) · [Before (L947-L950)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L947-L950)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalsHeading {
+-   font-size: .85rem;
+-   font-weight: 800;
+-   margin-bottom: .35rem
++ .WorldCodeAiDiff .WorldCodeAiDiff-marked mark {
++   background-color: rgba(var(--wcai-warning), .3);
++   color: inherit
+```
+
+#### 147. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L953` → after: `L2370`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2370) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2370)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2370) · [Before (L953)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L953)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow {
++ .WorldCodeAiChangeActions {
+```
+
+#### 148. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L956` → after: `L2374-L2376`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2374) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2374-L2376)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2374-L2376) · [Before (L956)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L956)
+
+```diff
+-   gap: .6rem
++   flex-wrap: wrap;
++   gap: .6rem;
++   padding: .45rem .6rem
+```
+
+#### 149. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L959-L964` → after: `L2379-L2384`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2379) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2379-L2384)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2379-L2384) · [Before (L959-L964)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L959-L964)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow .GameEventPanelGoalsOr {
 -   color: #d2d2d2;
 -   flex-shrink: 0;
--   font-size: .55em
-+ @keyframes rainbowShimmerPosition {
-+   to {
-+     background-position: -200% 0
-+   }
+-   font-size: .7rem;
+-   font-weight: 800;
+-   text-transform: uppercase
++ .WorldCodeAiChangeActions.WorldCodeAiChangeActions-sticky {
++   border-top: 1px solid rgb(var(--wcai-panel-border));
++   bottom: -.6rem;
++   box-shadow: 0 .6rem 0 0 rgb(var(--wcai-panel-bg-dark));
++   position: sticky;
++   z-index: 1
 ```
 
-#### 4. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L50-L52` → after: `L17-L19`)
+#### 150. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L967` → after: `L2387-L2390`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR17) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L17-L19)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L17-L19) · [Before (L50-L52)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L50-L52)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2387) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2387-L2390)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2387-L2390) · [Before (L967)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L967)
 
 ```diff
-- @media(hover:hover) {
--   .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName:hover {
--     background-color: rgba(57, 73, 128, .4)
-+ @keyframes fadeIn {
-+   0% {
-+     opacity: 0
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow .GameEventPanelGoal {
++ .WorldCodeAiTargetLabel {
++   align-items: baseline;
++   border-bottom: 1px solid rgb(var(--wcai-panel-border));
++   color: rgb(var(--wcai-panel-muted));
 ```
 
-#### 5. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L55-L56` → after: `L22-L23`)
+#### 151. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L969-L973` → after: `L2392-L2396`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR22) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L22-L23)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L22-L23) · [Before (L55-L56)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L55-L56)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2392) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2392-L2396)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2392-L2396) · [Before (L969-L973)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L969-L973)
 
 ```diff
--   .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName:hover .PlayerProfileOwnNamePen {
--     color: #ffb914
-+   to {
-+     opacity: 1
+-   flex: 1 1;
+-   flex-direction: column;
+-   font-size: .8rem;
+-   gap: .25rem;
+-   min-width: 0
++   font-size: .85rem;
++   font-weight: 700;
++   gap: .5rem;
++   margin-top: .4rem;
++   padding-bottom: .2rem
 ```
 
-#### 6. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L60-L70` → after: `L27-L30`)
+#### 152. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L976-L979` → after: `L2399-L2400`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR27) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L27-L30)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L27-L30) · [Before (L60-L70)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L60-L70)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2399) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2399-L2400)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2399-L2400) · [Before (L976-L979)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L976-L979)
 
 ```diff
-- .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName.pad-focused {
--   background-color: rgba(57, 73, 128, .4)
-- }
-- 
-- .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName.pad-focused .PlayerProfileOwnNamePen {
--   color: #ffb914
-- }
-- 
-- @media(hover:none) {
--   .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName:active {
--     background-color: rgba(57, 73, 128, .4)
-+ @keyframes fadeInScaleUp {
-+   0% {
-+     opacity: 0;
-+     transform: scale(.6)
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow .GameEventPanelGoal .GameEventPanelGoalLabel {
+-   overflow: hidden;
+-   text-overflow: ellipsis;
+-   white-space: nowrap
++ .WorldCodeAiTargetLabel.WorldCodeAiTargetLabel-open {
++   color: rgb(var(--wcai-accent))
 ```
 
-#### 7. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L73-L74` → after: `L33-L35`)
+#### 153. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L982-L986` → after: `L2403-L2404`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR33) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L33-L35)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L33-L35) · [Before (L73-L74)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L73-L74)
-
-```diff
--   .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName:active .PlayerProfileOwnNamePen {
--     color: #ffb914
-+   50% {
-+     opacity: 1;
-+     transform: scale(1.1)
-```
-
-#### 8. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L121-L132` → after: `L38-L40`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR38) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L38-L40)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L38-L40) · [Before (L121-L132)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L121-L132)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2403) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2403-L2404)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2403-L2404) · [Before (L982-L986)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L982-L986)
 
 ```diff
-- .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterName {
--   background-color: #394980;
--   box-sizing: border-box;
--   flex-grow: 1;
--   font-size: 2rem;
--   min-width: 0;
--   padding: .5rem
-- }
-- 
-- @media(orientation:portrait)and (max-width:450px) {
--   .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterName {
--     font-size: 1.5rem
-+   to {
-+     opacity: 1;
-+     transform: scale(1)
-```
-
-#### 9. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L136-L182` → after: `L44-L47`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR44) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L44-L47)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L44-L47) · [Before (L136-L182)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L136-L182)
-
-```diff
-- .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterName.NoInput {
--   align-items: center;
--   background-color: rgba(0, 0, 0, .15);
--   display: flex;
--   justify-content: center
-- }
-- 
-- .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterName::placeholder {
--   color: #d2d2d2;
--   opacity: 1
-- }
-- 
-- .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .ChooseNameButton {
--   align-items: center;
--   display: flex;
--   flex: 1 0 10rem;
-- ... (31 more removed lines; see GitHub link above)
-+ @keyframes fadeInScaleUpNoOversize {
-+   0% {
-+     opacity: 0;
-+     transform: scale(.8)
-```
-
-#### 10. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L195-L196` → after: `L50-L53`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR50) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L50-L53)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L50-L53) · [Before (L195-L196)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L195-L196)
-
-```diff
-- .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .PlayerProfileNameEditorCancel {
--   align-self: center
-+   to {
-+     opacity: 1;
-+     transform: scale(1)
-+   }
-```
-
-#### 11. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L199-L203` → after: `L56-L58`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR56) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L56-L58)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L56-L58) · [Before (L199-L203)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L199-L203)
-
-```diff
-- @media(pointer:coarse) {
--   .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .PlayerProfileNameEditorCancel {
--     box-sizing: border-box;
--     min-height: 44px;
--     min-width: 44px
-+ @keyframes shake {
-+   0% {
-+     rotate: 3deg
-```
-
-#### 12. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L207-L214` → after: `L61-L63`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR61) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L61-L63)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L61-L63) · [Before (L207-L214)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L207-L214)
-
-```diff
-- .PlayerProfile .PlayerProfileLeft .PlayerProfileModel {
--   aspect-ratio: 2/3;
--   flex-grow: 1;
--   font-size: 3rem;
--   height: 35rem;
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow .GameEventPanelGoal .GameEventPanelGoalBar {
+-   background-color: hsla(0, 0%, 100%, .12);
+-   height: 1.1rem;
 -   overflow: hidden;
 -   position: relative
-- }
-+   5% {
-+     rotate: -2deg
++ .WorldCodeAiTargetLabel .WorldCodeAiTargetLabelNote {
++   font-weight: 400
+```
+
+#### 154. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L989-L992` → after: `L2407-L2410`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2407) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2407-L2410)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2407-L2410) · [Before (L989-L992)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L989-L992)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow .GameEventPanelGoal .GameEventPanelGoalBar .GameEventPanelGoalBarFill {
+-   background: linear-gradient(90deg, #cc7522, #ff922b);
+-   height: 100%;
+-   transition: width .6s ease-out
++ .WorldCodeAiHint {
++   color: rgb(var(--wcai-panel-muted));
++   flex: 1 1 12rem;
++   font-size: .9rem
+```
+
+#### 155. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L995-L1005` → after: `L2413-L2421`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2413) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2413-L2421)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2413-L2421) · [Before (L995-L1005)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L995-L1005)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow .GameEventPanelGoal .GameEventPanelGoalBar .GameEventPanelGoalCount {
+-   font-feature-settings: "tnum";
+-   align-items: center;
+-   display: flex;
+-   font-size: .7rem;
+-   font-variant-numeric: tabular-nums;
+-   font-weight: 800;
+-   inset: 0;
+-   justify-content: center;
+-   line-height: 1;
+-   position: absolute
++ .WorldCodeAiChip,
++ .WorldCodeAiLinkButton,
++ .WorldCodeAiSecondaryButton {
++   border: 1px solid #101010;
++   border-radius: 0;
++   color: #fff;
++   padding: .4em .8em;
++   text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66;
++   transition: transform .2s
+```
+
+#### 156. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1008-L1012` → after: `L2424-L2430`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2424) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2424-L2430)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2424-L2430) · [Before (L1008-L1012)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1008-L1012)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard {
+-   display: flex;
+-   flex-direction: column;
+-   gap: .4rem;
+-   min-width: 0
++ .WorldCodeAiChip .svg-inline--fa,
++ .WorldCodeAiChip.svg-inline--fa,
++ .WorldCodeAiLinkButton .svg-inline--fa,
++ .WorldCodeAiLinkButton.svg-inline--fa,
++ .WorldCodeAiSecondaryButton .svg-inline--fa,
++ .WorldCodeAiSecondaryButton.svg-inline--fa {
++   paint-order: stroke fill
+```
+
+#### 157. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1015-L1021` → after: `L2433-L2442`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2433) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2433-L2442)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2433-L2442) · [Before (L1015-L1021)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1015-L1021)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelLeaderboardHeader {
+-   align-items: center;
+-   display: flex;
+-   flex-wrap: wrap;
+-   gap: .5rem;
+-   justify-content: space-between;
+-   margin-bottom: .25rem
++ .WorldCodeAiChip .svg-inline--fa path:only-of-type,
++ .WorldCodeAiChip.svg-inline--fa path:only-of-type,
++ .WorldCodeAiLinkButton .svg-inline--fa path:only-of-type,
++ .WorldCodeAiLinkButton.svg-inline--fa path:only-of-type,
++ .WorldCodeAiSecondaryButton .svg-inline--fa path:only-of-type,
++ .WorldCodeAiSecondaryButton.svg-inline--fa path:only-of-type {
++   stroke: #2e3a66;
++   vector-effect: non-scaling-stroke;
++   stroke-width: 2px;
++   stroke-linejoin: round
+```
+
+#### 158. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1024-L1026` → after: `L2445-L2449`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2445) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2445-L2449)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2445-L2449) · [Before (L1024-L1026)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1024-L1026)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelLeaderboardHeader .GameEventPanelLeaderboardTitle {
+-   font-size: 1.1rem;
+-   margin: 0
++ .WorldCodeAiChip,
++ .WorldCodeAiLinkButton,
++ .WorldCodeAiSecondaryButton {
++   background-color: #2566be;
++   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #2e80ee, inset 0 -.21em 0 #205aa7
+```
+
+#### 159. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1029-L1030` → after: `L2452-L2458`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2452) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2452-L2458)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2452-L2458) · [Before (L1029-L1030)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1029-L1030)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelLeaderboardHeader .SegmentedToggle {
+-   font-size: .8rem
++ @media(hover:hover) {
++ 
++   .WorldCodeAiChip:hover,
++   .WorldCodeAiLinkButton:hover,
++   .WorldCodeAiSecondaryButton:hover {
++     background-color: #2e80ee
 +   }
 ```
 
-#### 13. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L216-L218` → after: `L65-L66`)
+#### 160. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1033-L1035` → after: `L2461-L2464`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR65) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L65-L66)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L65-L66) · [Before (L216-L218)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L216-L218)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2461) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2461-L2464)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2461-L2464) · [Before (L1033-L1035)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1033-L1035)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelLeaderboardHeader .SegmentedToggle .SegmentedToggleOption {
+-   min-width: 0;
+-   padding: .3em .7em
++ .WorldCodeAiChip.pad-focused,
++ .WorldCodeAiLinkButton.pad-focused,
++ .WorldCodeAiSecondaryButton.pad-focused {
++   background-color: #2e80ee
+```
+
+#### 161. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1038-L1042` → after: `L2467-L2473`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2467) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2467-L2473)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2467-L2473) · [Before (L1038-L1042)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1038-L1042)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelLeaderboardLoader {
+-   display: flex;
+-   font-size: 2rem;
+-   justify-content: center;
+-   padding: 1.5rem 0
++ @media(hover:none) {
++ 
++   .WorldCodeAiChip:active,
++   .WorldCodeAiLinkButton:active,
++   .WorldCodeAiSecondaryButton:active {
++     background-color: #2e80ee
++   }
+```
+
+#### 162. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1045-L1048` → after: `L2476-L2482`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2476) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2476-L2482)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2476-L2482) · [Before (L1045-L1048)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1045-L1048)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelLeaderboardMessage {
+-   color: #d2d2d2;
+-   font-size: .95rem;
+-   min-height: 3rem
++ @media(hover:hover) {
++ 
++   .WorldCodeAiChip:hover,
++   .WorldCodeAiLinkButton:hover,
++   .WorldCodeAiSecondaryButton:hover {
++     transform: scale(1.05)
++   }
+```
+
+#### 163. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1051-L1057` → after: `L2485-L2488`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2485) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2485-L2488)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2485-L2488) · [Before (L1051-L1057)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1051-L1057)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRows {
+-   display: flex;
+-   flex-direction: column;
+-   gap: .3rem;
+-   list-style: none;
+-   margin: 0;
+-   padding: 0
++ .WorldCodeAiChip.pad-focused,
++ .WorldCodeAiLinkButton.pad-focused,
++ .WorldCodeAiSecondaryButton.pad-focused {
++   transform: scale(1.05)
+```
+
+#### 164. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1060-L1067` → after: `L2491-L2497`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2491) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2491-L2497)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2491-L2497) · [Before (L1060-L1067)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1060-L1067)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow {
+-   align-items: center;
+-   background-color: hsla(0, 0%, 100%, .06);
+-   display: flex;
+-   gap: .6rem;
+-   min-height: 2.6rem;
+-   padding: .2rem .6rem;
+-   position: relative
++ @media(hover:none) {
++ 
++   .WorldCodeAiChip:active,
++   .WorldCodeAiLinkButton:active,
++   .WorldCodeAiSecondaryButton:active {
++     transform: scale(1.05)
++   }
+```
+
+#### 165. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1070-L1071` → after: `L2500-L2504`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2500) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2500-L2504)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2500-L2504) · [Before (L1070-L1071)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1070-L1071)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow.GameEventPanelRowTop .GameEventPanelRank {
+-   color: #ffb914
++ .WorldCodeAiChip:active,
++ .WorldCodeAiLinkButton:active,
++ .WorldCodeAiSecondaryButton:active {
++   filter: brightness(.92);
++   transform: translateY(1px)
+```
+
+#### 166. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1074-L1076` → after: `L2507-L2511`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2507) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2507-L2511)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2507-L2511) · [Before (L1074-L1076)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1074-L1076)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow.GameEventPanelRowOwn {
+-   background-color: rgba(255, 146, 43, .2);
+-   box-shadow: inset 0 0 0 1px #ff922b
++ .WorldCodeAiChip:focus-visible,
++ .WorldCodeAiLinkButton:focus-visible,
++ .WorldCodeAiSecondaryButton:focus-visible {
++   outline: 2px solid #ffb914;
++   outline-offset: 2px
+```
+
+#### 167. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1079-L1083` → after: `L2514-L2522`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2514) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2514-L2522)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2514-L2522) · [Before (L1079-L1083)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1079-L1083)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow .GameEventPanelRank {
+-   color: #d2d2d2;
+-   flex-shrink: 0;
+-   font-weight: 800;
+-   width: 3.4rem
++ .WorldCodeAiChip:disabled,
++ .WorldCodeAiLinkButton:disabled,
++ .WorldCodeAiSecondaryButton:disabled {
++   background-color: #a4a4a4;
++   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #d2d2d2, inset 0 -.21em 0 #838383;
++   cursor: default;
++   filter: none;
++   opacity: .6;
++   transform: none
+```
+
+#### 168. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1086-L1089` → after: `L2525-L2531`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2525) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2525-L2531)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2525-L2531) · [Before (L1086-L1089)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1086-L1089)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow .GameEventPanelPlayer {
+-   flex: 1 1;
+-   font-weight: 800;
+-   min-width: 0
++ .WorldCodeAiPrimaryButton {
++   border: 1px solid #101010;
++   border-radius: 0;
++   color: #fff;
++   padding: .4em .8em;
++   text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66;
++   transition: transform .2s
+```
+
+#### 169. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1092-L1096` → after: `L2534-L2536`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2534) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2534-L2536)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2534-L2536) · [Before (L1092-L1096)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1092-L1096)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow .GameEventPanelGain {
+-   animation: GameEventPanelGainFade 2.5s ease-out forwards;
+-   color: #1dd06d;
+-   font-size: .85rem;
+-   font-weight: 800
++ .WorldCodeAiPrimaryButton .svg-inline--fa,
++ .WorldCodeAiPrimaryButton.svg-inline--fa {
++   paint-order: stroke fill
+```
+
+#### 170. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1099-L1102` → after: `L2539-L2544`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2539) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2539-L2544)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2539-L2544) · [Before (L1099-L1102)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1099-L1102)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow .GameEventPanelScore {
+-   color: #ffb347;
+-   flex-shrink: 0;
+-   font-weight: 800
++ .WorldCodeAiPrimaryButton .svg-inline--fa path:only-of-type,
++ .WorldCodeAiPrimaryButton.svg-inline--fa path:only-of-type {
++   stroke: #2e3a66;
++   vector-effect: non-scaling-stroke;
++   stroke-width: 2px;
++   stroke-linejoin: round
+```
+
+#### 171. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1105-L1106` → after: `L2547-L2549`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2547) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2547-L2549)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2547-L2549) · [Before (L1105-L1106)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1105-L1106)
+
+```diff
+- .GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelOwnRow {
+-   margin-top: .3rem
++ .WorldCodeAiPrimaryButton {
++   background-color: #ffb914;
++   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #ffce5b, inset 0 -.21em 0 #b3820e
+```
+
+#### 172. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1109-L1111` → after: `L2552-L2554`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2552) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2552-L2554)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2552-L2554) · [Before (L1109-L1111)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1109-L1111)
 
 ```diff
 - @media(orientation:portrait)and (max-width:600px) {
--   .PlayerProfile .PlayerProfileLeft .PlayerProfileModel {
--     height: 31.5rem
-+   10% {
-+     rotate: 2deg
+-   .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo {
+-     display: contents
++ @media(hover:hover) {
++   .WorldCodeAiPrimaryButton:hover {
++     background-color: #ffce5b
 ```
 
-#### 14. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L222-L224` → after: `L69-L71`)
+#### 173. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1114-L1117` → after: `L2558-L2560`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR69) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L69-L71)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L69-L71) · [Before (L222-L224)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L222-L224)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2558) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2558-L2560)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2558-L2560) · [Before (L1114-L1117)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1114-L1117)
 
 ```diff
-- .PlayerProfile .PlayerProfileLeft .PlayerProfileModel:empty {
+-   .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo .GameEventPanelStatus,
+-   .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo .GameEventPanelTitle {
+-     order: -2
+-   }
++ .WorldCodeAiPrimaryButton.pad-focused {
++   background-color: #ffce5b
++ }
+```
+
+#### 174. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1119-L1120` → after: `L2562-L2564`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2562) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2562-L2564)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2562-L2564) · [Before (L1119-L1120)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1119-L1120)
+
+```diff
+-   .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo .GameEventPanelTitle {
+-     margin-top: -.4rem
++ @media(hover:none) {
++   .WorldCodeAiPrimaryButton:active {
++     background-color: #ffce5b
+```
+
+#### 175. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1123-L1124` → after: `L2568-L2570`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2568) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2568-L2570)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2568-L2570) · [Before (L1123-L1124)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1123-L1124)
+
+```diff
+-   .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelLeaderboard {
+-     order: -1
++ @media(hover:hover) {
++   .WorldCodeAiPrimaryButton:hover {
++     transform: scale(1.05)
+```
+
+#### 176. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1128-L1131` → after: `L2574-L2576`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2574) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2574-L2576)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2574-L2576) · [Before (L1128-L1131)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1128-L1131)
+
+```diff
+- @media(orientation:landscape)and (max-height:500px) {
+-   .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo {
+-     display: contents
+-   }
++ .WorldCodeAiPrimaryButton.pad-focused {
++   transform: scale(1.05)
++ }
+```
+
+#### 177. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1133-L1135` → after: `L2578-L2580`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2578) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2578-L2580)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2578-L2580) · [Before (L1133-L1135)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1133-L1135)
+
+```diff
+-   .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo .GameEventPanelStatus,
+-   .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo .GameEventPanelTitle {
+-     order: -2
++ @media(hover:none) {
++   .WorldCodeAiPrimaryButton:active {
++     transform: scale(1.05)
+```
+
+#### 178. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1138-L1140` → after: `L2584-L2587`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2584) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2584-L2587)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2584-L2587) · [Before (L1138-L1140)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1138-L1140)
+
+```diff
+-   .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo .GameEventPanelTitle {
+-     margin-top: -.4rem
+-   }
++ .WorldCodeAiPrimaryButton:active {
++   filter: brightness(.92);
++   transform: translateY(1px)
++ }
+```
+
+#### 179. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1142-L1144` → after: `L2589-L2591`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2589) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2589-L2591)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2589-L2591) · [Before (L1142-L1144)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1142-L1144)
+
+```diff
+-   .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelLeaderboard {
+-     order: -1
+-   }
++ .WorldCodeAiPrimaryButton:focus-visible {
++   outline: 2px solid #ffb914;
++   outline-offset: 2px
+```
+
+#### 180. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1147-L1151` → after: `L2594-L2601`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2594) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2594-L2601)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2594-L2601) · [Before (L1147-L1151)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1147-L1151)
+
+```diff
+- @keyframes GameEventPanelGainFade {
+-   0% {
+-     opacity: 0;
+-     transform: translateY(.4rem)
+-   }
++ .WorldCodeAiPrimaryButton:disabled {
++   background-color: #a4a4a4;
++   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #d2d2d2, inset 0 -.21em 0 #838383;
++   cursor: default;
++   filter: none;
++   opacity: .6;
++   transform: none
++ }
+```
+
+#### 181. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1153-L1156` → after: `L2603-L2606`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2603) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2603-L2606)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2603-L2606) · [Before (L1153-L1156)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1153-L1156)
+
+```diff
+-   15% {
+-     opacity: 1;
+-     transform: translateY(0)
+-   }
++ .WorldCodeAiLinkButton.WorldCodeAiLinkButton-active {
++   background-color: #ffb914;
++   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #ffce5b, inset 0 -.21em 0 #b3820e
++ }
+```
+
+#### 182. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1158-L1159` → after: `L2608-L2610`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2608) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2608-L2610)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2608-L2610) · [Before (L1158-L1159)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1158-L1159)
+
+```diff
+-   75% {
+-     opacity: 1
++ @media(hover:hover) {
++   .WorldCodeAiLinkButton.WorldCodeAiLinkButton-active:hover {
++     background-color: #ffce5b
+```
+
+#### 183. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1162-L1164` → after: `L2614-L2615`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2614) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2614-L2615)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2614-L2615) · [Before (L1162-L1164)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1162-L1164)
+
+```diff
+-   to {
+-     opacity: 0
+-   }
++ .WorldCodeAiLinkButton.WorldCodeAiLinkButton-active.pad-focused {
++   background-color: #ffce5b
+```
+
+#### 184. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1167-L1173` → after: `L2618-L2621`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2618) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2618-L2621)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2618-L2621) · [Before (L1167-L1173)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1167-L1173)
+
+```diff
+- .GameEventPanel.GameEventPanelInPlace {
+-   box-sizing: border-box;
+-   flex: none;
+-   margin: 0 auto;
+-   min-width: 0;
+-   padding-inline: .5rem;
+-   width: min(100%, 76rem)
++ @media(hover:none) {
++   .WorldCodeAiLinkButton.WorldCodeAiLinkButton-active:active {
++     background-color: #ffce5b
++   }
+```
+
+#### 185. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1176-L1182` → after: `L2624-L2626`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2624) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2624-L2626)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2624-L2626) · [Before (L1176-L1182)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1176-L1182)
+
+```diff
+- .GameEventPanel.GameEventPanelInPlace .GameEventPanelCard {
+-   grid-gap: 1rem 1.5rem;
+-   align-items: start;
+-   display: grid;
+-   gap: 1rem 1.5rem;
+-   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+-   position: relative
++ .WorldCodeAiLinkButton,
++ .WorldCodeAiSecondaryButton {
++   padding: .25rem .7rem
+```
+
+#### 186. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1185-L1186` → after: `L2629-L2632`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2629) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2629-L2632)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2629-L2632) · [Before (L1185-L1186)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1185-L1186)
+
+```diff
+- .GameEventPanel.GameEventPanelInPlace .GameEventPanelCard:after {
 -   display: none
-- }
-+   15% {
-+     rotate: -3deg
-+   }
-```
-
-#### 15. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L226-L231` → after: `L73-L75`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR73) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L73-L75)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L73-L75) · [Before (L226-L231)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L226-L231)
-
-```diff
-- .PlayerProfile .PlayerProfileLeft .PlayerProfileModel .CharCustomisationPreview {
--   align-items: center;
--   display: flex;
--   height: 100%;
--   justify-content: center;
--   width: 100%
-+   20% {
-+     rotate: 0deg
-+   }
-```
-
-#### 16. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L234-L241` → after: `L78-L81`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR78) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L78-L81)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L78-L81) · [Before (L234-L241)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L234-L241)
-
-```diff
-- .PlayerProfile .PlayerProfileLeft .PlayerProfileCustomise {
--   align-items: center;
--   display: flex;
--   font-size: 1.25rem;
--   gap: .5rem;
--   justify-content: center;
--   margin-top: .75rem
-- }
-+ @keyframes loadingShimmer {
-+   0% {
-+     transform: translateX(-66.6666666667%)
-+   }
-```
-
-#### 17. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L243-L247` → after: `L83-L84`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR83) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L83-L84)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L83-L84) · [Before (L243-L247)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L243-L247)
-
-```diff
-- @media(pointer:coarse) {
--   .PlayerProfile .PlayerProfileLeft .PlayerProfileCustomise {
--     box-sizing: border-box;
--     min-height: 44px;
--     min-width: 44px
-+   to {
-+     transform: none
-```
-
-#### 18. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L251-L256` → after: `L88-L92`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR88) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L88-L92)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L88-L92) · [Before (L251-L256)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L251-L256)
-
-```diff
-- .PlayerProfile .PlayerProfileRight {
--   display: flex;
--   flex-direction: column;
--   gap: 2rem;
--   min-width: 0
-- }
-+ @keyframes topRightStackIn {
-+   0% {
-+     opacity: 0;
-+     transform: translateX(1.5rem)
-+   }
-```
-
-#### 19. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L258-L261` → after: `L94-L97`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR94) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L94-L97)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L94-L97) · [Before (L258-L261)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L258-L261)
-
-```diff
-- .PlayerProfile .PlayerProfileRight .PlayerProfileStats {
--   display: flex;
--   flex-wrap: wrap;
--   gap: 1rem
-+   to {
-+     opacity: 1;
-+     transform: translateX(0)
-+   }
-```
-
-#### 20. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L264` → after: `L100`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR100) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L100)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L100) · [Before (L264)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L264)
-
-```diff
-- .PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat {
-+ .MetaInventoryItemArt {
-```
-
-#### 21. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L340-L525` → after: `L105-L109`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR105) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L105-L109)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L105-L109) · [Before (L340-L525)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L340-L525)
-
-```diff
--   max-width: max(60%, 23.5rem)
-- }
-- 
-- .PlayerProfile:not(.PlayerProfilePortrait) .PlayerProfileLeft .PlayerProfileModel.PlayerProfileModelWide {
--   overflow: visible
-- }
-- 
-- .PlayerProfile:not(.PlayerProfilePortrait) .PlayerProfileLeft .PlayerProfileModel.PlayerProfileModelWide .CharCustomisationPreview {
--   clip-path: inset(0 0 0 2rem);
--   height: auto;
--   inset: 0 -2rem;
--   position: absolute;
--   width: auto
-- }
-- 
-- .PlayerProfile.PlayerProfilePortrait .PlayerProfileContent {
-- ... (170 more removed lines; see GitHub link above)
-+   font-size: 2.6rem;
-+   height: 4.5rem;
-+   justify-content: center;
-+   position: relative;
-+   width: 4.5rem
-```
-
-#### 22. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L531-L1859` → after: `L115`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR115) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L115)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L115) · [Before (L531-L1859)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L531-L1859)
-
-```diff
--   width: 85%
-- }
-- 
-- .MetaInventoryItemArt .SeasonPassRewardIcon {
--   align-items: center;
--   display: flex;
--   height: 100%;
--   justify-content: center;
--   width: 100%
-- }
-- 
-- .MetaInventoryItemArt .MetaInventoryItemCount {
--   background-color: #2e3a66;
--   border: 1px solid #101010;
--   bottom: -.4rem;
--   font-size: .95rem;
-- ... (1313 more removed lines; see GitHub link above)
-+   width: 85%
-```
-
-#### 23. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1862-L1863` → after: `L118-L123`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR118) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L118-L123)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L118-L123) · [Before (L1862-L1863)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1862-L1863)
-
-```diff
-- .MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer.IsLocal {
--   color: #ffce5b
-+ .MetaInventoryItemArt .SeasonPassRewardIcon {
-+   align-items: center;
++ .WorldCodeAiHistory {
 +   display: flex;
-+   height: 100%;
-+   justify-content: center;
-+   width: 100%
++   flex-direction: column;
++   gap: .6rem
 ```
 
-#### 24. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1866-L1867` → after: `L126-L134`)
+#### 187. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1189-L1192` → after: `L2635-L2640`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR126) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L126-L134)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L126-L134) · [Before (L1866-L1867)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1866-L1867)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2635) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2635-L2640)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2635-L2640) · [Before (L1189-L1192)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1189-L1192)
 
 ```diff
-- .MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer.Left {
--   color: #adadad
-+ .MetaInventoryItemArt .MetaInventoryItemCount {
-+   background-color: #2e3a66;
-+   border: 1px solid #101010;
-+   bottom: -.4rem;
-+   font-size: .95rem;
-+   line-height: 1.4;
-+   padding: 0 .3rem;
-+   position: absolute;
-+   right: -.4rem
+- @media(max-width:700px), (orientation:portrait) {
+-   .GameEventPanel.GameEventPanelInPlace .GameEventPanelCard {
+-     grid-template-columns: minmax(0, 1fr)
+-   }
++ .WorldCodeAiHistory .WorldCodeAiHistoryTitle {
++   align-items: baseline;
++   display: flex;
++   font-weight: 700;
++   gap: .6rem;
++   justify-content: space-between
 ```
 
-#### 25. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1870-L1874` → after: `L137-L145`)
+#### 188. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1195-L1209` → after: `L2643-L2649`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR137) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L137-L145)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L137-L145) · [Before (L1870-L1874)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1870-L1874)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2643) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2643-L2649)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2643-L2649) · [Before (L1195-L1209)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1195-L1209)
 
 ```diff
-- .MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer .PostMatchAdvancedAvatar {
--   box-sizing: content-box;
--   display: block;
--   font-size: 1.6rem;
--   height: 1.5em;
-+ .MetaInventoryPage {
-+   animation-duration: .3s;
-+   animation-duration: .2s;
-+   animation-fill-mode: backwards;
-+   animation-iteration-count: 1;
-+   animation-name: fadeIn;
+- .GamePageContent {
+-   box-sizing: border-box;
+-   color: #d2d2d2;
+-   font-size: 1.3rem;
+-   font-weight: 500;
+-   left: 0;
+-   line-height: 1.5;
+-   margin: 0 auto;
+-   max-width: 90rem;
+-   padding: 1.5rem 0 calc(2rem + var(--home-page-ad-clearance, 0px));
+-   position: absolute;
+-   right: 0;
+-   text-align: left;
+-   top: 0;
+-   z-index: 3
++ .WorldCodeAiHistory .WorldCodeAiSnapshots {
 +   display: flex;
 +   flex-direction: column;
 +   gap: .5rem;
++   list-style: none;
++   margin: 0;
++   padding: 0
 ```
 
-#### 26. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1876-L1879` → after: `L147`)
+#### 189. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1212-L1217` → after: `L2652-L2656`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR147) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L147)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L147) · [Before (L1876-L1879)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1876-L1879)
-
-```diff
--   margin: 0 auto .2rem;
--   overflow: hidden;
--   padding-bottom: .34em;
--   width: 1.5em
-+   min-height: 100%
-```
-
-#### 27. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1882-L1883` → after: `L150-L152`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR150) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L150-L152)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L150-L152) · [Before (L1882-L1883)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1882-L1883)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2652) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2652-L2656)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2652-L2656) · [Before (L1212-L1217)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1212-L1217)
 
 ```diff
-- .MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer .PostMatchAdvancedName {
--   display: block;
-+ .MetaInventoryPage .MetaInventoryPageBackground {
-+   background-color: #1d2540;
-+   inset: 0;
-```
-
-#### 28. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1885` → after: `L154-L156`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR154) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L154-L156)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L154-L156) · [Before (L1885)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1885)
-
-```diff
--   text-overflow: ellipsis
-+   pointer-events: none;
-+   position: absolute;
-+   z-index: -1
-```
-
-#### 29. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1888-L1891` → after: `L159-L169`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR159) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L159-L169)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L159-L169) · [Before (L1888-L1891)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1888-L1891)
-
-```diff
-- .MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedSection th {
+- .GamePageContent .GamePageContentColumns {
 -   background-color: rgba(57, 73, 128, .4);
--   padding: 0;
--   text-align: left
-+ .MetaInventoryPage .MetaInventoryPageBackground .MetaInventoryPageBackgroundTexture {
-+   -ms-interpolation-mode: nearest-neighbor;
-+   background-position: 50%;
-+   background-size: 8rem;
-+   filter: brightness(.6);
-+   image-rendering: optimizeSpeed;
-+   image-rendering: -o-crisp-edges;
-+   image-rendering: pixelated;
-+   image-rendering: optimize-contrast;
-+   inset: 0;
-+   position: absolute
+-   border-radius: 0;
+-   column-gap: 3rem;
+-   columns: 24rem 2;
+-   padding: 1.5rem 2rem
++ .WorldCodeAiHistory .WorldCodeAiSnapshot {
++   background-color: rgb(var(--wcai-panel-bg-dark));
++   border: 1px solid rgb(var(--wcai-panel-border));
++   padding: .45rem .6rem;
++   scroll-margin: 1rem 0 1.75rem
 ```
 
-#### 30. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1894` → after: `L172`)
+#### 190. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1220-L1223` → after: `L2659-L2663`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR172) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L172)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L172) · [Before (L1894)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1894)
-
-```diff
-- .MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedSectionToggle {
-+ .MetaInventoryPage .MetaInventoryPageHeader {
-```
-
-#### 31. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1896-L1906` → after: `L174-L181`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR174) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L174-L181)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L174-L181) · [Before (L1896-L1906)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1896-L1906)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2659) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2659-L2663)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2659-L2663) · [Before (L1220-L1223)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1220-L1223)
 
 ```diff
--   background: none;
--   border: none;
--   color: #fff;
--   cursor: pointer;
--   display: inline-flex;
--   font-size: 1.15rem;
--   gap: .5em;
--   left: 0;
--   padding: .4em .6em;
--   position: sticky;
--   text-transform: uppercase
-+   display: flex;
-+   padding: .6rem .75rem
-+ }
-+ 
-+ .MetaInventoryPage .MetaInventoryPageHeader .BackButton {
-+   font-size: 1.5rem;
-+   padding-left: .3rem;
-+   position: relative
-```
-
-#### 32. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1910` → after: `L185`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR185) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L185)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L185) · [Before (L1910)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1910)
-
-```diff
--   .MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedSectionToggle:before {
-+   .MetaInventoryPage .MetaInventoryPageHeader .BackButton:before {
-```
-
-#### 33. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1917-L1949` → after: `L192-L193`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR192) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L192-L193)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L192-L193) · [Before (L1917-L1949)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1917-L1949)
-
-```diff
-- .MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedSectionToggle .PostMatchAdvancedChevron {
--   transition: transform .15s
-- }
-- 
-- .MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedSectionToggle .PostMatchAdvancedChevron.Folded {
--   transform: rotate(-90deg)
-- }
-- 
-- .MatchReportScreen .PostMatchTag {
--   background-color: #d2d2d2;
--   color: #171d33;
--   flex-shrink: 0;
--   font-size: .9rem;
--   font-weight: 900;
--   padding: .05em .4em;
--   text-shadow: none
-- ... (17 more removed lines; see GitHub link above)
-+ .MetaInventoryPage .MetaInventoryPageBody {
-+   box-sizing: border-box;
-```
-
-#### 34. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1952` → after: `L196-L198`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR196) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L196-L198)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L196-L198) · [Before (L1952)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1952)
-
-```diff
--   gap: .9rem
-+   gap: 1.5rem;
-+   padding: 0 1.5rem 2rem;
-+   width: 100%
-```
-
-#### 35. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1955-L1965` → after: `L201-L203`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR201) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L201-L203)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L201-L203) · [Before (L1955-L1965)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1955-L1965)
-
-```diff
-- @media(max-width:480px) {
-- 
--   .MatchReportScreen .PostMatchAdvancedTable td,
--   .MatchReportScreen .PostMatchAdvancedTable th {
--     padding-inline: .35em
--   }
-- 
--   .MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedStat {
--     max-width: 7.5rem;
--     min-width: 5.5rem;
--     white-space: normal
-+ @media(orientation:portrait)and (max-width:600px) {
-+   .MetaInventoryPage .MetaInventoryPageBody {
-+     padding: 0 .75rem 1.5rem
-```
-
-#### 36. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1968-L1970` → after: `L207-L213`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR207) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L207-L213)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L207-L213) · [Before (L1968-L1970)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1968-L1970)
-
-```diff
--   .MatchReportScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer {
--     max-width: 5.5rem
--   }
-+ .MetaInventoryPage .MetaInventoryPageBody .MetaInventoryPageTitle {
+- .GamePageContent .GamePageContentSection {
+-   break-inside: avoid;
+-   margin-bottom: 1.5rem;
+-   page-break-inside: avoid
++ .WorldCodeAiHistory .WorldCodeAiSnapshotRow {
 +   align-items: center;
 +   display: flex;
-+   font-size: 2rem;
-+   font-weight: inherit;
-+   gap: .6rem;
-+   margin: 0
++   flex-wrap: wrap;
++   gap: .6rem
 ```
 
-#### 37. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1973` → after: `L216`)
+#### 191. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1226-L1230` → after: `L2666-L2668`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR216) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L216)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L216) · [Before (L1973)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1973)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2666) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2666-L2668)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2666-L2668) · [Before (L1226-L1230)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1226-L1230)
 
 ```diff
-- .MatchReportScreen .MatchReportCentred {
-+ .MetaInventoryPage .MetaInventoryPageMessage {
+- .GamePageContent .GamePageContentSection h2 {
+-   color: #f6f6f6;
+-   font-size: 1.5rem;
+-   font-weight: 800;
+-   margin: 0 0 .5rem
++ .WorldCodeAiHistory .WorldCodeAiSnapshotLabel {
++   flex: 1 1 12rem;
++   overflow-wrap: anywhere
 ```
 
-#### 38. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1980` → after: `L223-L224`)
+#### 192. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1233-L1234` → after: `L2671-L2673`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR223) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L223-L224)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L223-L224) · [Before (L1980)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1980)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2671) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2671-L2673)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2671-L2673) · [Before (L1233-L1234)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1233-L1234)
 
 ```diff
--   min-height: 12rem
-+   min-height: 50vh;
-+   text-align: center
+- .GamePageContent .GamePageContentSection p {
+-   margin: 0 0 .75rem
++ .WorldCodeAiHistory .WorldCodeAiSnapshotMore {
++   font-size: .85rem;
++   margin-left: .35rem
 ```
 
-#### 39. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1983-L1989` → after: `L227-L229`)
+#### 193. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1237-L1238` → after: `L2676-L2677`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR227) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L227-L229)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L227-L229) · [Before (L1983-L1989)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1983-L1989)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2676) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2676-L2677)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2676-L2677) · [Before (L1237-L1238)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1237-L1238)
 
 ```diff
-- .MatchReportScreen .MatchReportHeader {
--   --resultColour: #ffb914;
--   align-items: center;
--   display: flex;
--   flex-wrap: wrap;
--   gap: .6rem 1.5rem;
--   padding-right: 2.5rem
-+ .MetaInventoryPage .MetaInventoryPageMessage .svg-inline--fa {
-+   color: #ffb914;
-+   font-size: 3rem
+- .GamePageContent .GamePageContentSection p:last-child {
+-   margin-bottom: 0
++ .WorldCodeAiHistory .WorldCodeAiSnapshotAge {
++   color: rgb(var(--wcai-panel-muted))
 ```
 
-#### 40. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1992-L1993` → after: `L232-L234`)
+#### 194. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1241-L1243` → after: `L2680-L2683`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR232) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L232-L234)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L232-L234) · [Before (L1992-L1993)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1992-L1993)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2680) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2680-L2683)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2680-L2683) · [Before (L1241-L1243)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1241-L1243)
 
 ```diff
-- .MatchReportScreen .MatchReportHeader.Result-defeat {
--   --resultColour: #ee6f6f
-+ .MetaInventoryPage .MetaInventoryPageMessage .MetaInventoryPageEmptyIcon {
-+   height: 6rem;
-+   width: 6rem
+- .GamePageContent .GamePageContentSection ul {
+-   margin: 0;
+-   padding-left: 1.5rem
++ .WorldCodeAiHistory .WorldCodeAiSnapshotAsked {
++   color: rgb(var(--wcai-panel-muted));
++   display: block;
++   font-size: .85rem
 ```
 
-#### 41. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L1996-L1998` → after: `L237-L238`)
+#### 195. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1246-L1247` → after: `L2686-L2690`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR237) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L237-L238)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L237-L238) · [Before (L1996-L1998)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L1996-L1998)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2686) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2686-L2690)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2686-L2690) · [Before (L1246-L1247)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1246-L1247)
 
 ```diff
-- .MatchReportScreen .MatchReportHeader.Result-draw,
-- .MatchReportScreen .MatchReportHeader.Result-over {
--   --resultColour: #d2d2d2
-+ .MetaInventoryPage .MetaInventoryPageMessage .MetaInventoryPageMessageText {
-+   font-size: 1.25rem
+- .GamePageContent .GamePageContentSection li+li {
+-   margin-top: .25rem
++ .WorldCodeAiHistory .WorldCodeAiSnapshotCompareNote {
++   color: rgb(var(--wcai-panel-muted));
++   font-size: .9rem;
++   margin: 0;
++   padding: .35rem .6rem
 ```
 
-#### 42. `bundles/bloxd.io/chunks/css/182.css` (Changed code · before: `L2001-L2002` → after: `L241-L244`)
+#### 196. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1250-L1252` → after: `L2693-L2695`)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248aR241) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/de336d8f3142ffa5da7f5811c6d0d11998aa7e62...build/bloxd.io/vulf6.a745cd61#diff-53a532e35edc781740d6e5e0ba64265f4119eadda3345f7843f0f5c0fbea248a) · [After (L241-L244)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/vulf6.a745cd61/bundles/bloxd.io/chunks/css/182.css#L241-L244) · [Before (L2001-L2002)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/de336d8f3142ffa5da7f5811c6d0d11998aa7e62/bundles/bloxd.io/chunks/css/182.css#L2001-L2002)
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2693) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2693-L2695)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2693-L2695) · [Before (L1250-L1252)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1250-L1252)
 
 ```diff
-- .MatchReportScreen .MatchReportHeader.Result-coop {
--   --resultColour: #fff
-+ .MetaInventoryPage .MetaInventoryPageMessage .MetaInventoryPageMessageNote {
-+   color: #d2d2d2;
-+   font-size: 1.1rem;
-+   max-width: 30rem
+- .GamePageContent .GamePageContentFaq {
+-   break-inside: auto;
+-   page-break-inside: auto
++ .WorldCodeAiHistory .WorldCodeAiSnapshotCompare {
++   max-height: 14rem;
++   overflow: auto
+```
+
+#### 197. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1255-L1257` → after: `L2698-L2706`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2698) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2698-L2706)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2698-L2706) · [Before (L1255-L1257)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1255-L1257)
+
+```diff
+- .GamePageContent .GamePageContentFaq .GamePageContentFaqItem {
+-   break-inside: avoid;
+-   page-break-inside: avoid
++ .WorldCodeAiHistory .WorldCodeAiSnapshotCompare:after {
++   background: linear-gradient(transparent, rgba(0, 0, 0, .85));
++   bottom: 0;
++   content: "";
++   display: block;
++   height: 1.5rem;
++   margin-top: -1.5rem;
++   pointer-events: none;
++   position: sticky
+```
+
+#### 198. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1260-L1261` → after: `L2709-L2712`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2709) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2709-L2712)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2709-L2712) · [Before (L1260-L1261)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1260-L1261)
+
+```diff
+- .GamePageContent .GamePageContentFaq .GamePageContentFaqItem+.GamePageContentFaqItem {
+-   margin-top: .75rem
++ @media(max-height:520px) {
++   .WorldCodeAiHistory .WorldCodeAiSnapshotCompare {
++     max-height: 10rem
++   }
+```
+
+#### 199. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1264-L1268` → after: `L2715-L2716`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2715) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2715-L2716)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2715-L2716) · [Before (L1264-L1268)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1264-L1268)
+
+```diff
+- .GamePageContent .GamePageContentFaq h3 {
+-   color: #f6f6f6;
+-   font-size: 1.3rem;
+-   font-weight: 700;
+-   margin: 0 0 .25rem
++ .WorldCodeAiHistory .WorldCodeAiSnapshotCompare.WorldCodeAiSnapshotCompare-end:after {
++   display: none
+```
+
+#### 200. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1271-L1273` → after: `L2719-L2721`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2719) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2719-L2721)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2719-L2721) · [Before (L1271-L1273)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1271-L1273)
+
+```diff
+- .GamePageContent .GamePageContentSimilarGamesSection {
+-   column-span: all;
+-   margin-bottom: 0
++ .WorldCodeAiHistory .WorldCodeAiSnapshotCompare .WorldCodeAiDiff {
++   max-height: none;
++   padding-bottom: 1.5rem
+```
+
+#### 201. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1276-L1282` → after: `L2724-L2729`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2724) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2724-L2729)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2724-L2729) · [Before (L1276-L1282)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1276-L1282)
+
+```diff
+- .GamePageContent ul.GamePageContentSimilarGames {
+-   grid-gap: .75rem;
+-   display: grid;
+-   gap: .75rem;
+-   grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+-   list-style: none;
+-   padding-left: 0
++ .WorldCodeAiHistory .WorldCodeAiSnapshotNow {
++   border: 1px solid rgb(var(--wcai-panel-border));
++   color: rgb(var(--wcai-panel-muted));
++   flex: none;
++   font-size: .85rem;
++   padding: .15rem .5rem
+```
+
+#### 202. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1285-L1286` → after: `L2732-L2735`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2732) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2732-L2735)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2732-L2735) · [Before (L1285-L1286)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1285-L1286)
+
+```diff
+- .GamePageContent ul.GamePageContentSimilarGames li+li {
+-   margin-top: 0
++ .WorldCodeAiUndoButton {
++   margin-left: .4rem;
++   min-height: 2.75rem;
++   padding: 0 .4rem
+```
+
+#### 203. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1289` → after: `L2738`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2738) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2738)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2738) · [Before (L1289)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1289)
+
+```diff
+- .RankedStandings {
++ .WorldCodeAiAppliedRow {
+```
+
+#### 204. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1296-L1309` → after: `L2741-L2776`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2741) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2741-L2776)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2741-L2776) · [Before (L1296-L1309)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1296-L1309)
+
+```diff
+-   flex-flow: row wrap;
+-   font: inherit;
+-   gap: .25rem .5rem;
+-   justify-content: center;
+-   letter-spacing: inherit;
+-   line-height: inherit;
+-   margin: 0;
+-   max-width: 100%;
+-   min-height: calc(var(--ranked-standing-lines, 1)*2rem + (var(--ranked-standing-lines, 1) - 1)*.25rem);
+-   padding: 0;
+-   position: relative;
+-   text-align: inherit;
+-   text-shadow: inherit;
+-   text-transform: inherit
++   flex: 1 1 100%;
++   flex-wrap: wrap;
++   gap: .5rem
++ }
++ 
++ .WorldCodeAiAppliedRow .WorldCodeAiAppliedNote {
++   color: rgb(var(--wcai-panel-muted));
++   font-size: .9rem
++ }
++ 
++ .WorldCodeAiAppliedRow .WorldCodeAiUndoButton {
++   margin-left: auto
++ }
++ 
++ .WorldCodeAiNoticeUndo {
++   margin-top: .3rem
++ ... (20 more added lines; see GitHub link above)
+```
+
+#### 205. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1312` → after: `L2779`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2779) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2779)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2779) · [Before (L1312)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1312)
+
+```diff
+- .RankedStandings .RankedStanding {
++ .WorldCodeAiErrorBanner .WorldCodeAiErrorActions {
+```
+
+#### 206. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1316-L1320` → after: `L2782-L2783`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2782) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2782-L2783)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2782-L2783) · [Before (L1316-L1320)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1316-L1320)
+
+```diff
+-   font-size: 1.25rem;
+-   gap: .6rem;
+-   height: 2rem;
+-   padding: 0 .75rem;
+-   white-space: nowrap
++   gap: .8rem;
++   margin-top: .4rem
+```
+
+#### 207. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1323-L1325` → after: `L2786-L2789`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2786) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2786-L2789)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2786-L2789) · [Before (L1323-L1325)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1323-L1325)
+
+```diff
+- .RankedStandings .RankedStandingDevice {
+-   color: #d2d2d2;
+-   width: 1.25rem
++ .WorldCodeAiErrorBanner .WorldCodeAiErrorNote {
++   color: rgb(var(--wcai-panel-muted));
++   font-size: .8rem;
++   margin-top: .3rem
+```
+
+#### 208. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1328-L1338` → after: `L2792-L2795`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2792) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2792-L2795)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2792-L2795) · [Before (L1328-L1338)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1328-L1338)
+
+```diff
+- .RankedStandings .RankedStandingDeviceName,
+- .RankedStandings .RankedStandingsLabel {
+-   border: 0;
+-   clip-path: inset(50%);
+-   height: 1px;
+-   margin: -1px;
+-   overflow: hidden;
+-   padding: 0;
+-   position: absolute;
+-   white-space: nowrap;
+-   width: 1px
++ @media(max-height:520px) {
++   .WorldCodeAiErrorBanner .WorldCodeAiErrorNote {
++     display: none
++   }
+```
+
+#### 209. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1341-L1342` → after: `L2798-L2807`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2798) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2798-L2807)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2798-L2807) · [Before (L1341-L1342)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1341-L1342)
+
+```diff
+- .RankedStandings .RankedStandingMmr {
+-   color: #d2d2d2
++ .WorldCodeAiPicked {
++   align-items: center;
++   background-color: rgb(var(--wcai-panel-bg-dark));
++   border-top: 1px solid rgb(var(--wcai-panel-border));
++   color: rgb(var(--wcai-panel-muted));
++   display: flex;
++   font-size: .85rem;
++   gap: .5rem;
++   justify-content: space-between;
++   padding: .35rem .8rem
+```
+
+#### 210. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1345-L1347` → after: `L2810-L2813`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2810) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2810-L2813)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2810-L2813) · [Before (L1345-L1347)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1345-L1347)
+
+```diff
+- @media(orientation:portrait)and (max-width:600px) {
+-   .RankedStandings {
+-     column-gap: .25rem
++ @media(max-height:520px) {
++   .WorldCodeAiPicked {
++     font-size: .8rem;
++     padding: .1rem .8rem
+```
+
+#### 211. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1350-L1354` → after: `L2817-L2821`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2817) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2817-L2821)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2817-L2821) · [Before (L1350-L1354)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1350-L1354)
+
+```diff
+-   .RankedStandings .RankedStanding {
+-     font-size: 1.1rem;
+-     gap: .4rem;
+-     padding: 0 .5rem
+-   }
++ .WorldCodeAiInputRow {
++   border-top: 1px solid rgb(var(--wcai-panel-border));
++   display: flex;
++   gap: .5rem;
++   padding: .6rem .8rem
+```
+
+#### 212. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1357-L1363` → after: `L2824-L2827`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2824) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2824-L2827)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2824-L2827) · [Before (L1357-L1363)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1357-L1363)
+
+```diff
+- @media(orientation:landscape)and (max-height:500px) {
+-   .RankedStandings {
+-     column-gap: .25rem;
+-     flex-wrap: nowrap;
+-     margin: -.25rem 0;
+-     min-height: 1.6rem
+-   }
++ .WorldCodeAiInputRow,
++ .WorldCodeAiLimit {
++   background-color: rgb(var(--wcai-panel-bg-dark))
++ }
+```
+
+#### 213. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1365-L1367` → after: `L2829-L2838`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2829) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2829-L2838)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2829-L2838) · [Before (L1365-L1367)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1365-L1367)
+
+```diff
+-   .RankedStandings .RankedStanding {
+-     font-size: max(1.1rem, 10px);
+-     height: 1.6rem
++ .WorldCodeAiLimit {
++   color: rgb(var(--wcai-panel-muted));
++   font-size: .8rem;
++   padding: 0 .8rem .4rem
++ }
++ 
++ @media(max-height:520px) {
++   .WorldCodeAiLimit {
++     font-size: .72rem;
++     padding-bottom: .2rem
+```
+
+#### 214. `bundles/preprod.bloxd.io/chunks/css/129.css` (Changed code · before: `L1371-L1372` → after: `L2842-L2848`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082R2842) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4...build/preprod.bloxd.io/vzkonn.8dead62b#diff-decaaa2fc8ab89186ae4df5012e20deffb5400e51537cead41120865346a2082) · [After (L2842-L2848)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/preprod.bloxd.io/vzkonn.8dead62b/bundles/preprod.bloxd.io/chunks/css/129.css#L2842-L2848) · [Before (L1371-L1372)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/0ec4bca7dc4c10b604a4b0068ff2889f82e4ccd4/bundles/preprod.bloxd.io/chunks/css/129.css#L1371-L1372)
+
+```diff
+- button.RankedStandings {
+-   cursor: pointer
++ .WorldCodeAiLimit .WorldCodeAiModelChip {
++   border: 1px solid #101010;
++   border-radius: 0;
++   color: #fff;
++   padding: .4em .8em;
++   text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66;
++   transition: transform .2s
 ```

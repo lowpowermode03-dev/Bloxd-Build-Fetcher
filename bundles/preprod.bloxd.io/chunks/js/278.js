@@ -1,623 +1,795 @@
 export const id = 278;
 export const ids = [278];
 export const modules = {
-  39985: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => nZ,
-      g: () => JZ,
-      j: () => oZ
+  42597: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      isMoreOptionsInFooter: () => yh,
+      isOnboardingShort: () => Ph,
+      showOnboardingPopup: () => rh
     });
-    var aZ = QZ(1360),
-      sZ = QZ.n(aZ),
-      GZ = QZ(2021),
-      pZ = QZ(437),
-      yZ = QZ(4440),
-      rZ = QZ(1509),
-      NZ = QZ(2737),
-      gZ = QZ(1909),
-      IZ = QZ(2838),
-      CZ = QZ(3283),
-      KZ = QZ(3365),
-      vZ = QZ(5022),
-      uZ = QZ(4015),
-      qZ = QZ(5305),
-      zZ = QZ(5779),
-      hZ = QZ(1395);
+    var xh = Bh(52),
+      Vh = Bh(1326),
+      kh = Bh.n(Vh),
+      Oh = Bh(1467),
+      vh = Bh(1561),
+      Zh = Bh(1804),
+      Rh = Bh(2973),
+      nh = Bh(1924),
+      oh = Bh(1569),
+      Wh = Bh(1114),
+      Th = Bh(7231),
+      Hh = Bh(2022),
+      th = Bh(133),
+      fh = Bh(2017),
+      Xh = Bh(3643),
+      Kh = Bh(1391),
+      mh = Bh(39464),
+      wh = Bh(3636),
+      lh = Bh(3026),
+      Ch = Bh(1388),
+      ih = Bh(1835),
+      Yh = Bh(1364);
+    const Qh = "OnboardingMorePanel";
 
-    function oZ(ZZ, fZ) {
-      (0, NZ.usePurchasesAllowed)(), (0, qZ.i)();
-      const QZ = fZ && (0, GZ.f)(pZ.d.id, Date.now());
-      return (0, uZ.h)() && (!ZZ || QZ)
-    }
-
-    function nZ(ZZ) {
+    function Lh(hh) {
       let {
-        waitingCount: fZ,
-        hasHyperRank: QZ,
-        accruing: aZ
-      } = ZZ;
+        open: bh,
+        onToggle: Bh
+      } = hh;
       const {
-        t: NZ
-      } = (0, rZ.J)(), CZ = oZ(QZ, aZ), uZ = aZ && (0, GZ.f)(pZ.d.id, Date.now()), qZ = (0, zZ.e)(CZ && uZ);
-      if (!CZ) return null;
-      const nZ = () => {
-          (0, vZ.e)({
-            productId: yZ.l.id,
-            start: "ask",
-            source: "seasonPassGift"
-          })
-        },
-        cZ = sZ()("SeasonPassHyperUpsell", {
-          SeasonPassHyperUpsellWithTierGift: qZ
-        });
-      return QZ ? (0, hZ.jsxs)("div", {
-        className: cZ,
-        children: [(0, hZ.jsxs)(gZ.q, {
-          className: "SeasonPassHyperUpsellButton",
-          onClick: nZ,
-          children: [KZ.d, " ", NZ("homePage:giftHyperRank")]
-        }), qZ && (0, hZ.jsx)(zZ.c, {
-          className: "SeasonPassHyperUpsellButtonTierGift",
-          source: "seasonPassTierGift"
-        })]
-      }) : (0, hZ.jsxs)("div", {
-        className: cZ,
-        children: [fZ > 0 && (0, hZ.jsx)("span", {
-          className: "SeasonPassHyperUpsellText",
-          children: 1 === fZ ? NZ("seasonPass:hyperRewardWaiting") : NZ("seasonPass:hyperRewardsWaiting", {
-            count: fZ
-          })
-        }), (0, hZ.jsxs)("span", {
-          className: "SeasonPassHyperUpsellButtonWrapper",
-          children: [(0, hZ.jsxs)(gZ.q, {
-            className: "SeasonPassHyperUpsellButton",
-            onClick: () => {
-              JZ("seasonPass")
-            },
-            children: [(0, hZ.jsx)(IZ.e, {}), " ", NZ("homePage:getHyperRank")]
-          }), fZ > 0 && (0, hZ.jsx)("span", {
-            className: "SeasonPassHyperUpsellCount",
-            children: fZ
-          })]
-        }), uZ && (0, hZ.jsxs)("span", {
-          className: "SeasonPassHyperUpsellGifts",
-          children: [(0, hZ.jsxs)(gZ.U, {
-            className: "SeasonPassHyperUpsellGift",
-            ariaLabel: NZ("homePage:giftHyperRank"),
-            onClick: nZ,
-            children: [KZ.d, qZ ? (0, hZ.jsxs)(hZ.Fragment, {
-              children: [(0, hZ.jsxs)("span", {
-                className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextFull",
-                children: [" ", NZ("homePage:giftHyperRank")]
-              }), (0, hZ.jsxs)("span", {
-                className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextShort",
-                children: [" ", NZ("general:gift")]
-              })]
-            }) : (0, hZ.jsxs)("span", {
-              className: "SeasonPassHyperUpsellGiftText",
-              children: [" ", NZ("general:gift")]
-            })]
-          }), qZ && (0, hZ.jsx)(zZ.c, {
-            className: "SeasonPassHyperUpsellTierGift",
-            source: "seasonPassTierGift"
-          })]
-        })]
-      })
-    }
-
-    function JZ(ZZ) {
-      (0, GZ.f)(pZ.d.id, Date.now()) ? (0, vZ.e)({
-        productId: yZ.l.id,
-        start: "me",
-        source: ZZ
-      }) : (0, CZ.t)({
-        mode: "self",
-        source: ZZ,
-        openItem: "superRank"
-      })
-    }
-  },
-  39969: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => xZ,
-      e: () => FZ,
-      i: () => OZ,
-      m: () => YZ
-    });
-    var aZ = QZ(74),
-      sZ = QZ(1360),
-      GZ = QZ.n(sZ),
-      pZ = QZ(5091),
-      yZ = QZ(4822),
-      rZ = QZ(450);
-    var NZ = QZ(1509),
-      gZ = QZ(1782),
-      IZ = QZ(5591),
-      CZ = QZ(5064),
-      KZ = QZ(5055),
-      vZ = QZ(5619),
-      uZ = QZ(1829),
-      qZ = QZ(1599),
-      zZ = QZ(4811),
-      hZ = QZ(5328),
-      oZ = QZ(1422),
-      nZ = QZ(5367),
-      JZ = QZ(2838),
-      cZ = QZ(5609),
-      bZ = QZ(2737),
-      AZ = QZ(2158),
-      WZ = QZ(4513),
-      SZ = QZ(1909),
-      LZ = QZ(3012),
-      eZ = QZ(7108),
-      MZ = QZ(39508),
-      XZ = QZ(4910),
-      dZ = QZ(4008),
-      EZ = QZ(1395);
-
-    function tZ(ZZ) {
-      let {
-        reward: fZ
-      } = ZZ;
-      const {
-        t: QZ
-      } = (0, NZ.J)(), {
-        userContext: aZ
-      } = (0, oZ.d)(), sZ = (0, dZ.b)(), GZ = aZ.getOwnedCosmeticPacks(), pZ = (0, IZ.u)(fZ);
-      if ("cosmetic" !== fZ.kind || null === fZ.pack || !GZ.includes(fZ.pack) || null === pZ) return null;
-      const yZ = function(ZZ, fZ, QZ) {
-        if (0 === Object.keys(QZ.cosmetics).length) return null === QZ.emote ? null : (0, XZ.s)(ZZ).includes(QZ.emote) ? [] : [
-          ["emote", (0, XZ.h)(ZZ, QZ.emote)]
-        ];
-        return (0, XZ.p)(ZZ, QZ.cosmetics, fZ)
-      }(aZ, GZ, pZ);
-      if (null === yZ) return null;
-      const rZ = 0 === yZ.length;
-      return (0, EZ.jsxs)(SZ.d, {
-        className: "SeasonPassRewardPreviewEquip",
-        disabled: rZ,
+        t: xh
+      } = (0, Oh.D)();
+      return (0, Yh.jsxs)("button", {
+        type: "button",
+        className: "OnboardingMoreOptions",
+        "aria-expanded": bh,
+        "aria-controls": bh ? Qh : void 0,
         onClick: () => {
-          (0, MZ.e)(aZ, yZ), sZ()
+          bh || (0, Th.j)("more"), Bh()
         },
-        children: [rZ && (0, EZ.jsx)(uZ.d, {
-          name: "check"
-        }), QZ(rZ ? "seasonPass:equipped" : "seasonPass:equip")]
-      })
-    }
-    var iZ = QZ(39977),
-      HZ = QZ(39985),
-      PZ = QZ(5616);
-
-    function UZ(ZZ) {
-      let {
-        reward: fZ,
-        rewardKey: QZ,
-        tileState: sZ,
-        claiming: GZ,
-        hasHyperRank: pZ,
-        skipPrice: yZ,
-        confirmedSkipPrice: rZ,
-        boostChoice: gZ,
-        onClaim: IZ,
-        closePreview: CZ,
-        reopenPreview: KZ
-      } = ZZ;
-      const {
-        t: vZ,
-        selectedLanguage: qZ
-      } = (0, NZ.J)(), zZ = (0, bZ.usePurchasesAllowed)(), [hZ, oZ] = (0, aZ.useState)(!1), [nZ, cZ] = (0, aZ.useState)(null), MZ = (0, aZ.useRef)(!1), XZ = (0, aZ.useRef)(!0), dZ = (0, aZ.useRef)(QZ);
-      dZ.current = QZ;
-      const {
-        tier: UZ
-      } = QZ, kZ = (0, PZ.e)(fZ);
-      (0, aZ.useEffect)((() => (XZ.current = !0, () => {
-        XZ.current = !1
-      })), []), (0, aZ.useEffect)((() => {
-        null === rZ || MZ.current || (MZ.current = !0, oZ(!0), (0, iZ.f)(UZ, rZ).then((ZZ => {
-          XZ.current ? (oZ(!1), cZ(ZZ)) : null !== ZZ && AZ.k.showMessage({
-            translationKey: ZZ
-          })
-        })))
-      }), [rZ, UZ]);
-      return (0, EZ.jsxs)(EZ.Fragment, {
-        children: [(0, EZ.jsxs)("div", {
-          className: "SeasonPassRewardPreviewActions",
-          children: ["claimed" === sZ && (0, EZ.jsx)(tZ, {
-            reward: fZ
-          }), "claimable" === sZ && (0, EZ.jsx)(SZ.k, {
-            loading: GZ,
-            padDefaultFocus: !0,
-            onClick: () => {
-              IZ(gZ ? "use" : void 0)
-            },
-            children: vZ(gZ ? "seasonPass:useNow" : "seasonPass:claimShort")
-          }), (null !== yZ || hZ) && (0, EZ.jsx)(SZ.k, {
-            className: "SeasonPassRewardPreviewSkip",
-            loading: hZ,
-            padDefaultFocus: !0,
-            onClick: () => {
-              null !== yZ && (async ZZ => {
-                CZ();
-                const QZ = await (0, iZ.c)(vZ, qZ.code, fZ, UZ, ZZ);
-                KZ(QZ ? ZZ : null)
-              })(yZ)
-            },
-            analyticsClick: {
-              id: "season_pass.skip",
-              value: `${UZ}:${yZ}`
-            },
-            children: (0, EZ.jsxs)("span", {
-              className: "SeasonPassRewardPreviewSkipLabel",
-              children: [vZ("seasonPass:skipToTier", {
-                tier: UZ
-              }), (0, EZ.jsx)("span", {
-                children: "\xb7"
-              }), (0, EZ.jsx)(WZ.f, {
-                amount: null !== yZ && void 0 !== yZ ? yZ : rZ
-              })]
-            })
-          }), !pZ && zZ && (0, EZ.jsxs)(SZ.q, {
-            className: "SeasonPassRewardPreviewHyper",
-            onClick: () => {
-              CZ(), (0, HZ.g)(`seasonPassLocked:${kZ}`)
-            },
-            analyticsClick: {
-              id: "season_pass.get_hyper",
-              value: kZ
-            },
-            children: [(0, EZ.jsx)(JZ.e, {}), " ", vZ("homePage:getHyperRank")]
-          })]
-        }), "claimable" === sZ && gZ && (0, EZ.jsxs)(LZ.b, {
-          className: "SeasonPassRewardPreviewSaveForLater",
-          disabled: GZ,
-          onClick: () => {
-            const ZZ = QZ;
-            IZ("save").then((fZ => {
-              const QZ = dZ.current;
-              fZ && XZ.current && QZ.tier === ZZ.tier && QZ.track === ZZ.track && CZ()
-            }))
-          },
-          children: [(0, EZ.jsx)(eZ.d, {}), vZ("seasonPass:saveForLater")]
-        }), null !== nZ && (0, EZ.jsxs)("div", {
-          className: "SeasonPassRewardPreviewError SmallTextBold",
-          children: [(0, EZ.jsx)(uZ.d, {
-            name: "triangle-exclamation"
-          }), " ", vZ(nZ)]
+        children: [xh("homePage:onboardingMoreOptions"), (0, Yh.jsx)(ih.b, {
+          name: bh ? "caret-up" : "caret-down"
         })]
       })
     }
-    var kZ = QZ(5100),
-      VZ = QZ(5276);
-    let DZ = null;
+    const ph = Object.entries(Hh.d).filter((hh => {
+      let [, bh] = hh;
+      return "default" === bh.cosmeticPack
+    }));
 
-    function YZ(ZZ, fZ) {
-      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      OZ((0, EZ.jsx)(RZ, {
-        reward: ZZ,
-        rewardKey: fZ,
-        confirmedSkipPrice: QZ
-      }))
+    function dh(hh) {
+      return fh.c.default.colourGroups[hh].colours.map(((hh, bh) => {
+        let {
+          rbg: Bh,
+          order: xh
+        } = hh;
+        return {
+          rbg: Bh,
+          order: xh,
+          index: bh
+        }
+      })).sort(((hh, bh) => hh.order - bh.order))
+    }
+    const Ih = dh("eyes"),
+      Jh = dh("skin");
+
+    function Sh(hh, bh) {
+      var Bh;
+      if (void 0 === bh || "default" !== (null === (Bh = (0, Xh.j)(hh, bh)) || void 0 === Bh ? void 0 : Bh.cosmeticPack)) return null;
+      const xh = (0, Xh.f)(bh);
+      return xh && [xh[0], Number(xh[1])]
     }
 
-    function OZ(ZZ) {
-      const fZ = gZ.NotificationProvider.showCustomPopup({
-        body: ZZ
-      });
-      DZ = fZ, fZ.getResult().finally((() => {
-        DZ === fZ && (DZ = null)
-      }))
+    function ah(hh, bh, Bh) {
+      return `${hh}_${bh}_${Bh}`
     }
 
-    function FZ() {
-      var ZZ;
-      null === (ZZ = DZ) || void 0 === ZZ || ZZ.tearDownNotification()
-    }
-    const TZ = {
-      held: "gift",
-      claimed: "check",
-      claimable: "gift",
-      needsHyper: "lock",
-      locked: "lock"
-    };
-
-    function RZ(ZZ) {
-      var fZ;
+    function Nh(hh) {
       let {
-        reward: QZ,
-        rewardKey: sZ,
-        confirmedSkipPrice: yZ
-      } = ZZ;
+        label: bh,
+        colours: Bh,
+        picked: xh,
+        onPick: Vh
+      } = hh;
       const {
-        t: rZ,
-        selectedLanguage: gZ
-      } = (0, NZ.J)(), {
-        userContext: zZ
-      } = (0, oZ.d)(), nZ = (0, KZ.k)("listen"), bZ = "loaded" === nZ.status ? nZ.view : null, AZ = (0, IZ.z)(QZ), WZ = (0, aZ.useMemo)((() => null === AZ ? (0, IZ.u)(QZ) : null), [QZ, AZ]), {
-        tier: SZ,
-        track: LZ
-      } = sZ, eZ = null !== bZ && SZ === bZ.config.tierCount, MZ = null !== (fZ = null === bZ || void 0 === bZ ? void 0 : bZ.tileState(sZ)) && void 0 !== fZ ? fZ : null, XZ = (0, vZ.g)((0, IZ.p)(QZ)), dZ = (0, kZ.z)(), tZ = "superGemBonus" === QZ.kind && "claimed" === MZ ? QZ.bundleSku : null, {
-        bonuses: iZ,
-        loading: HZ
-      } = (0, VZ.e)(null !== tZ), PZ = null === tZ ? void 0 : iZ.get(tZ), DZ = (null === PZ || void 0 === PZ ? void 0 : PZ.track) === LZ ? "held" : MZ;
-      return (0, EZ.jsxs)("div", {
-        className: GZ()("PromptGenericPopup SeasonPassRewardPreview", `SeasonPassRewardPreview-${LZ}`, {
-          SeasonPassRewardPreviewFinal: eZ
+        t: vh
+      } = (0, Oh.D)();
+      return (0, Yh.jsxs)("div", {
+        className: "OnboardingColours",
+        children: [(0, Yh.jsx)("div", {
+          className: "OnboardingColoursLabel",
+          children: bh
+        }), (0, Yh.jsx)("div", {
+          className: "OnboardingSwatches",
+          role: "radiogroup",
+          "aria-label": bh,
+          children: Bh.map(((hh, bh) => {
+            let {
+              rbg: Bh,
+              index: Oh
+            } = hh;
+            return (0, Yh.jsx)("button", {
+              type: "button",
+              className: kh()("OnboardingSwatch", {
+                OnboardingSwatchSelected: Oh === xh
+              }),
+              style: {
+                backgroundColor: `rgb(${Bh.join(",")})`
+              },
+              role: "radio",
+              "aria-checked": Oh === xh,
+              "aria-label": vh("homePage:onboardingColour", {
+                number: bh + 1
+              }),
+              onClick: () => {
+                Vh(Oh)
+              }
+            }, Oh)
+          }))
+        })]
+      })
+    }
+
+    function gh(hh) {
+      let {
+        moreOptions: bh,
+        onToggleMoreOptions: Bh,
+        moreOptionsBelowPresets: Vh
+      } = hh;
+      const {
+        t: vh
+      } = (0, Oh.D)(), {
+        userContext: Zh,
+        isUserContextUpdating: Rh
+      } = (0, Ch.e)(), [, nh] = (0, xh.useReducer)((hh => hh + 1), 0), oh = (0, xh.useRef)({}), Wh = (0, xh.useRef)(null), Hh = (0, xh.useRef)({}), fh = (0, lh.b)(), Xh = {
+        ...Zh.getPlayerCosmetics(),
+        ...Wh.current
+      }, ih = (0, xh.useRef)(null);
+      (0, xh.useEffect)((() => {
+        var hh;
+        bh && (null === (hh = ih.current) || void 0 === hh || hh.scrollIntoView({
+          block: "nearest"
+        }))
+      }), [bh]);
+      const dh = (hh, bh) => {
+          (0, mh.d)(hh, Object.entries(bh)), fh.current ? nh() : hh.publishUpdateIfCurrent()
+        },
+        gh = function(hh) {
+          let {
+            isDefault: bh = !1
+          } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          const Bh = {
+            ...!Rh && Zh.isLoggedIn() ? Hh.current : Wh.current,
+            ...hh
+          };
+          if (!Rh) return Wh.current = null, Hh.current = {}, void dh(Zh, Bh);
+          Wh.current = Bh, bh || (Hh.current = {
+            ...Hh.current,
+            ...hh
+          }), nh(), Kh.userContextManager.getCurrentUserContext().then((hh => {
+            if (Wh.current !== Bh) return;
+            Wh.current = null;
+            const bh = Hh.current;
+            Hh.current = {};
+            const xh = hh.isLoggedIn() ? bh : Bh;
+            0 !== Object.keys(xh).length ? dh(hh, xh) : fh.current && nh()
+          })).catch((hh => {
+            console.warn("Couldn't put on the onboarding look held for the account", hh), Wh.current === Bh && (Wh.current = null, Hh.current = {}, fh.current && nh())
+          }))
+        },
+        Fh = (0, xh.useRef)(!1);
+      (0, xh.useEffect)((() => {
+        Fh.current || (Fh.current = !0, !Rh && Zh.isLoggedIn() || gh((0, th.Hb)(ph)[1].cosmetics, {
+          isDefault: !0
+        }))
+      }), []), (0, xh.useEffect)((() => () => {
+        Zh.publishUpdateIfCurrent()
+      }), [Zh]);
+      const sh = Sh("eyes", Xh.eyes),
+        qh = Sh("skin", Xh.skin);
+      return (0, Yh.jsxs)(Yh.Fragment, {
+        children: [(0, Yh.jsx)("div", {
+          className: "OnboardingPresets",
+          children: ph.map(((hh, bh) => {
+            let [Bh, {
+              cosmetics: xh
+            }] = hh;
+            const Vh = function(hh, bh) {
+              return Object.entries(bh).every((bh => {
+                let [Bh, xh] = bh;
+                return "skin" === Bh || ("eyes" === Bh ? (null === (Vh = Sh("eyes", hh.eyes)) || void 0 === Vh ? void 0 : Vh[0]) === (null === (kh = Sh("eyes", xh)) || void 0 === kh ? void 0 : kh[0]) : hh[Bh] === xh);
+                var Vh, kh
+              }))
+            }(Xh, xh);
+            return (0, Yh.jsx)("button", {
+              type: "button",
+              className: kh()("OnboardingPreset", {
+                OnboardingPresetSelected: Vh
+              }),
+              "aria-label": vh("homePage:onboardingPreset", {
+                number: bh + 1
+              }),
+              "aria-pressed": Vh,
+              onClick: () => {
+                (0, Th.j)(`preset.${Bh}`);
+                const {
+                  eyes: hh,
+                  skin: bh
+                } = oh.current;
+                gh({
+                  ...xh,
+                  ...void 0 !== hh && {
+                    eyes: ah("eyes", Sh("eyes", xh.eyes)[0], hh)
+                  },
+                  ...void 0 !== bh && {
+                    skin: ah("skin", "0", bh)
+                  }
+                })
+              },
+              children: (0, Yh.jsx)("div", {
+                className: "OnboardingPresetImage",
+                style: {
+                  backgroundImage: `url(/textures/charSkins/previews/character_${Bh}_preview.png)`
+                }
+              })
+            }, Bh)
+          }))
+        }), Vh && (0, Yh.jsx)(Lh, {
+          open: bh,
+          onToggle: Bh
+        }), bh && (0, Yh.jsxs)("div", {
+          ref: ih,
+          id: Qh,
+          className: "OnboardingMore",
+          children: [(0, Yh.jsx)("div", {
+            className: "OnboardingMorePreview",
+            children: (0, Yh.jsx)(wh.e, {
+              cosmetics: Xh
+            })
+          }), (0, Yh.jsxs)("div", {
+            className: "OnboardingMoreColours",
+            children: [(0, Yh.jsx)(Nh, {
+              label: vh("homePage:onboardingEyeColour"),
+              colours: Ih,
+              picked: null === sh || void 0 === sh ? void 0 : sh[1],
+              onPick: hh => {
+                var bh;
+                (0, Th.j)("eyes"), oh.current.eyes = hh, gh({
+                  eyes: ah("eyes", null !== (bh = null === sh || void 0 === sh ? void 0 : sh[0]) && void 0 !== bh ? bh : "0", hh)
+                })
+              }
+            }), (0, Yh.jsx)(Nh, {
+              label: vh("homePage:onboardingSkinColour"),
+              colours: Jh,
+              picked: null === qh || void 0 === qh ? void 0 : qh[1],
+              onPick: hh => {
+                (0, Th.j)("skin"), oh.current.skin = hh, gh({
+                  skin: ah("skin", "0", hh)
+                })
+              }
+            })]
+          })]
+        })]
+      })
+    }
+    var Fh = Bh(790),
+      sh = Bh(2956);
+
+    function qh(hh) {
+      let {
+        disabled: bh,
+        loading: Bh,
+        onPress: xh,
+        held: Vh
+      } = hh;
+      const {
+        t: vh
+      } = (0, Oh.D)();
+      return (0, Yh.jsxs)("div", {
+        className: kh()("OnboardingSignIn", {
+          OnboardingSignInHeld: Vh
         }),
-        children: [(0, EZ.jsx)(qZ.d, {
-          children: (0, IZ.o)(QZ, rZ, gZ.code)
-        }), (0, EZ.jsxs)("div", {
-          className: "SeasonPassRewardPreviewHeader",
-          children: [(0, EZ.jsx)("span", {
-            className: "SeasonPassRewardPreviewTier SmallTextBold",
-            children: rZ("seasonPass:previewTier", {
-              tier: SZ
-            })
-          }), (0, EZ.jsxs)("span", {
-            className: "SeasonPassRewardPreviewTrack SmallTextBold",
-            children: ["hyper" === LZ ? (0, EZ.jsx)(JZ.e, {}) : (0, EZ.jsx)(uZ.d, {
-              name: "star"
-            }), rZ("hyper" === LZ ? "seasonPass:hyperTrack" : "seasonPass:freeTrack")]
-          }), eZ && (0, EZ.jsx)("span", {
-            className: "SeasonPassRewardPreviewFinalTag SmallTextBold",
-            children: rZ("seasonPass:finalReward")
-          })]
-        }), (0, EZ.jsxs)("div", {
-          className: GZ()("SeasonPassRewardPreviewStage", {
-            SeasonPassRewardPreviewStageGameArt: null !== XZ.src
-          }),
-          style: null !== XZ.src ? {
-            "--previewGameArt": `url("${XZ.src}")`
-          } : void 0,
-          children: [null !== AZ && (0, EZ.jsx)("div", {
-            className: "SeasonPassRewardPreviewProfileEffect",
-            children: (0, EZ.jsx)(hZ.b, {
-              profileEffect: AZ,
-              name: zZ.getPlayerName(),
-              cosmetics: zZ.getPlayerCosmetics()
-            })
-          }), null !== WZ && (0, EZ.jsx)(xZ, {
-            outfit: WZ
-          }), null === AZ && null === WZ && (0, EZ.jsx)("div", {
-            className: "SeasonPassRewardPreviewIcon",
-            children: (0, EZ.jsx)(cZ.d, {
-              reward: QZ
-            })
-          })]
-        }), null !== bZ && null !== MZ && "empty" !== MZ && (0, EZ.jsxs)(EZ.Fragment, {
-          children: [!HZ && null !== DZ && "empty" !== DZ && (0, EZ.jsxs)("div", {
-            className: GZ()("SeasonPassRewardPreviewState SmallTextBold", `SeasonPassRewardPreviewState-${DZ}`),
-            children: [(0, EZ.jsx)(uZ.d, {
-              name: TZ[DZ]
-            }), mZ(rZ, bZ, sZ, DZ, QZ)]
-          }), (0, EZ.jsx)(UZ, {
-            reward: QZ,
-            rewardKey: sZ,
-            tileState: MZ,
-            claiming: "loaded" === nZ.status && nZ.claimingKeys.has((0, CZ.z)(sZ)),
-            hasHyperRank: bZ.state.hasHyperRank,
-            skipPrice: (0, CZ.u)(bZ) && ("free" === LZ || bZ.state.hasHyperRank) ? (0, pZ.l)(bZ.config, bZ.state.xp, SZ) : null,
-            confirmedSkipPrice: yZ,
-            boostChoice: (0, CZ.y)(QZ, bZ, dZ),
-            onClaim: ZZ => KZ.b.claim(sZ, ZZ),
-            closePreview: FZ,
-            reopenPreview: ZZ => {
-              YZ(QZ, sZ, ZZ)
-            }
-          })]
+        "aria-hidden": Vh || void 0,
+        children: [(0, Yh.jsx)(ih.b, {
+          className: "OnboardingSignInIcon",
+          name: "user"
+        }), (0, Yh.jsx)("div", {
+          className: "OnboardingSignInText",
+          children: vh("appPrompts:signInTitleOptional")
+        }), (0, Yh.jsx)(nh.c, {
+          className: "OnboardingSignInButton",
+          disabled: bh || Vh,
+          loading: Bh,
+          onClick: xh,
+          children: vh("appPrompts:signInAction")
         })]
       })
     }
+    var zh = Bh(1535),
+      ch = Bh(19),
+      Dh = Bh(39456),
+      jh = Bh(1937),
+      eh = Bh(2240);
 
-    function mZ(ZZ, fZ, QZ, aZ, sZ) {
-      let {
-        tier: GZ,
-        track: pZ
-      } = QZ;
-      const yZ = "hyper" === pZ && !fZ.state.hasHyperRank;
-      switch (aZ) {
-        case "held":
-          return "superGemBonus" === sZ.kind ? ZZ("superGemBonuses:previewHeld", {
-            bonus: sZ.bonusGems.toLocaleString()
-          }) : ZZ("seasonPass:claimed");
-        case "claimed":
-          return ZZ("seasonPass:claimed");
-        case "claimable":
-          return "superGemBonus" === sZ.kind ? ZZ("superGemBonuses:previewClaimable") : ZZ("seasonPass:previewClaimable");
-        case "needsHyper":
-          return ZZ("seasonPass:previewNeedsHyper");
-        default:
-          return (0, CZ.u)(fZ) ? ZZ(yZ ? "seasonPass:previewLockedHyper" : "seasonPass:previewLocked", {
-            tier: GZ
-          }) : ZZ("seasonPass:seasonOver")
+    function Gh(hh) {
+      const {
+        t: bh
+      } = (0, Oh.D)(), {
+        userContext: Bh,
+        isUserContextUpdating: Vh
+      } = (0, Ch.e)(), kh = Vh ? null : Bh.getPlayerName(), vh = (0, xh.useRef)(null), [Zh, Rh] = (0, xh.useState)((() => null === kh ? (0, zh.e)() : null)), [oh, Wh] = (0, xh.useState)(null), [Hh, th] = (0, xh.useState)(!1), [fh, Xh] = (0, xh.useState)(!1), Kh = (0, xh.useRef)("ZW"), mh = (0, lh.b)(), wh = (0, xh.useRef)(null !== Zh), Qh = (0, xh.useRef)(!1), Lh = (0, xh.useRef)(null), ph = null !== Zh && void 0 !== Zh ? Zh : kh, dh = (0, xh.useRef)(null), Ih = hh => {
+        vh.current && (vh.current.value = hh), Rh(hh)
+      }, Jh = (0, xh.useRef)(!1);
+      (0, xh.useEffect)((() => {
+        var hh, bh;
+        !fh && Jh.current && (Jh.current = !1, null === (hh = vh.current) || void 0 === hh || hh.focus(), null === (bh = vh.current) || void 0 === bh || bh.select())
+      }), [fh]);
+      const Sh = (0, xh.useRef)(null);
+      (0, xh.useEffect)((() => {
+        var hh;
+        null !== oh && (null === (hh = Sh.current) || void 0 === hh || hh.scrollIntoView({
+          block: "nearest"
+        }))
+      }), [oh]);
+      const ah = (hh, bh) => {
+        const Bh = document.activeElement === vh.current || Jh.current;
+        Xh(!0), Wh(null), hh.then((hh => {
+          mh.current && (Xh(!1), Jh.current = Bh, bh(hh))
+        }))
+      };
+      (0, xh.useEffect)((() => {
+        var hh, bh;
+        ch.d.get("isTouchScreen") || (null === (hh = vh.current) || void 0 === hh || hh.focus(), null === (bh = vh.current) || void 0 === bh || bh.select())
+      }), []);
+      const Nh = () => {
+          (0, Th.l)(Kh.current), hh()
+        },
+        gh = (hh, bh) => {
+          var Bh, xh;
+          if (Lh.current === hh) return Kh.current = null !== (Bh = null === (xh = dh.current) || void 0 === xh ? void 0 : xh.outcome) && void 0 !== Bh ? Bh : "ZW", void Nh();
+          Lh.current = hh, Wh(bh)
+        },
+        Fh = hh => "refused" === hh.outcome ? hh.message : bh((0, Dh.d)(hh.failure)),
+        sh = hh => !(hh.length >= zh.l) && (Wh({
+          kind: "error",
+          message: bh("homePage:changeNameMinLengthError", {
+            length: zh.l
+          })
+        }), !0),
+        qh = hh => {
+          var xh, Vh, Oh;
+          hh.toLowerCase() !== (null === (xh = null !== (Vh = null === (Oh = dh.current) || void 0 === Oh ? void 0 : Oh.name) && void 0 !== Vh ? Vh : kh) || void 0 === xh ? void 0 : xh.toLowerCase()) ? sh(hh) || ah((0, Dh.c)(Bh, hh), (Bh => {
+            "taken" !== Bh.outcome ? "refused" !== Bh.outcome && "failed" !== Bh.outcome ? Bh.name !== hh ? (Kh.current = "suffixed", dh.current = {
+              name: Bh.name,
+              outcome: Kh.current
+            }, Ih(Bh.name), Wh({
+              kind: "suffixed",
+              taken: hh,
+              name: Bh.name
+            })) : Nh() : gh(hh, {
+              kind: "error",
+              message: Fh(Bh)
+            }) : gh(hh, {
+              kind: "error",
+              message: bh("homePage:onboardingNameAllTaken")
+            })
+          })) : Nh()
+        };
+      (0, xh.useEffect)((() => {
+        if (!fh || null !== kh || !Qh.current) return;
+        const hh = setTimeout((() => {
+          Qh.current = !1, Xh(!1), gh(ph, {
+            kind: "noAccount"
+          })
+        }), 2e4);
+        return () => {
+          clearTimeout(hh)
+        }
+      }), [fh, kh]), (0, xh.useEffect)((() => {
+        if (null === kh) return;
+        const hh = wh.current && "ZW" === Kh.current && Bh.isLoggedIn();
+        wh.current = !1, Lh.current = null, "noAccount" === (null === oh || void 0 === oh ? void 0 : oh.kind) && Wh(null), hh && Ih(kh), Qh.current && (Qh.current = !1, Xh(!1), qh(hh ? kh : ph))
+      }), [kh]);
+      const Gh = "error" === (null === oh || void 0 === oh ? void 0 : oh.kind) ? oh.message : "noAccount" === (null === oh || void 0 === oh ? void 0 : oh.kind) ? bh("homePage:onboardingNameNoAccount") : null;
+      return {
+        field: (0, Yh.jsxs)("div", {
+          className: "OnboardingNameField",
+          ref: Sh,
+          onFocus: hh => {
+            hh.target === vh.current && th(!0)
+          },
+          children: [(0, Yh.jsx)("div", {
+            className: "OnboardingSubtitle",
+            children: bh("general:name")
+          }), null === ph && (0, Yh.jsx)(jh.c, {}), null !== ph && (0, Yh.jsxs)("div", {
+            className: "OnboardingNameRow",
+            children: [(0, Yh.jsx)(eh.b, {
+              className: "OnboardingNameInput",
+              ariaLabel: bh("general:name"),
+              maxLength: zh.h,
+              defaultValue: ph,
+              domRef: vh,
+              forcedText: fh ? ph : null,
+              onEnter: () => {
+                var hh;
+                null === (hh = vh.current) || void 0 === hh || hh.blur()
+              },
+              onValueChange: hh => {
+                const Bh = (0, zh.t)(hh);
+                Bh !== hh && vh.current && (vh.current.value = Bh), Wh(Bh !== hh ? {
+                  kind: "error",
+                  message: bh("homePage:nameCharacters")
+                } : null), Bh !== ph && (Kh.current = "changed"), Rh(Bh)
+              }
+            }), (0, Yh.jsx)(nh.c, {
+              className: "OnboardingRandomName",
+              ariaLabel: bh("homePage:onboardingRandomName"),
+              disabled: fh,
+              onClick: () => {
+                (() => {
+                  if (Wh(null), null === kh || Bh.isLoggedIn()) return Ih((0, zh.e)()), void(Kh.current = "rolled");
+                  ah((0, Dh.h)(Bh), (hh => {
+                    var bh, xh;
+                    if ("refused" === hh.outcome || "failed" === hh.outcome) return Ih(Bh.getPlayerName()), Kh.current = null !== (bh = null === (xh = dh.current) || void 0 === xh ? void 0 : xh.outcome) && void 0 !== bh ? bh : "ZW", void Wh({
+                      kind: "error",
+                      message: Fh(hh)
+                    });
+                    Kh.current = "rolled", dh.current = {
+                      name: hh.name,
+                      outcome: "rolled"
+                    }, Ih(hh.name)
+                  }))
+                })()
+              },
+              children: (0, Yh.jsx)(ih.b, {
+                name: "dice"
+              })
+            })]
+          }), "suffixed" === (null === oh || void 0 === oh ? void 0 : oh.kind) && (0, Yh.jsx)("div", {
+            className: "OnboardingNameNote",
+            children: bh("homePage:onboardingNameSuffixed", {
+              taken: oh.taken,
+              name: oh.name
+            })
+          }), null !== Gh && (0, Yh.jsx)("div", {
+            className: "OnboardingNameNote OnboardingNameError",
+            children: Gh
+          })]
+        }),
+        submit: () => {
+          if (!fh && null !== ph) {
+            if (null === kh) {
+              if (sh(ph)) return;
+              return Jh.current = document.activeElement === vh.current, Qh.current = !0, Xh(!0), void Wh(null)
+            }
+            qh(ph)
+          }
+        },
+        busy: fh,
+        ready: null !== ph,
+        hadFocus: Hh
       }
     }
 
-    function lZ(ZZ) {
-      return void 0 !== ZZ && !((fZ = ZZ).endsWith("_none") || fZ === rZ.f);
-      var fZ
+    function yh(hh) {
+      return hh < 500
     }
 
-    function xZ(ZZ) {
+    function Ph(hh) {
+      return hh < 320
+    }
+
+    function rh() {
+      const hh = {
+          finished: !1,
+          signIn: !1
+        },
+        bh = {
+          press: null
+        };
+      return Zh.NotificationProvider.showCustomPopup({
+        body: Bh => (0, Yh.jsx)(Uh, {
+          onFinish: bh => {
+            hh.finished || ((0, Th.h)(), bh && (0, Th.u)(), hh.finished = !0, hh.signIn = bh, Bh())
+          },
+          doneRef: bh
+        }),
+        middleScreenPopupClassName: "OnboardingPopup",
+        disableExitButton: !0,
+        ignoreBackgroundPress: !0,
+        aboveTouchKeyboard: !0,
+        dismiss: () => {
+          var hh;
+          null === (hh = bh.press) || void 0 === hh || hh.call(bh)
+        },
+        onClose: () => {
+          hh.finished || (0, Th.g)(), hh.signIn && (0, Rh.e)()
+        }
+      })
+    }
+
+    function Uh(hh) {
       let {
-        outfit: fZ,
-        fallback: QZ
-      } = ZZ;
+        onFinish: bh,
+        doneRef: Bh
+      } = hh;
       const {
-        userContext: sZ
-      } = (0, oZ.d)(), GZ = (0, aZ.useRef)(null), {
-        previewEmote: pZ,
-        playEmote: rZ
-      } = (0, nZ.f)(), [NZ, gZ] = (0, aZ.useState)(!1), IZ = fZ.emote, CZ = lZ(fZ.cosmetics.cape) || lZ(fZ.cosmetics.back) ? yZ.c.showcase.yaw : null;
-      return NZ && void 0 !== QZ ? QZ : (0, EZ.jsx)("div", {
-        className: "SeasonPassRewardPreviewCharacter",
-        children: (0, EZ.jsx)(zZ.b, {
-          ref: GZ,
-          framing: "showcase",
-          forcedCosmetics: fZ.cosmetics,
-          turntableFromYaw: CZ,
-          Xy: pZ.id,
-          emotePlaySeq: pZ.seq,
-          onReady: () => {
-            var ZZ, fZ;
-            null === (ZZ = GZ.current) || void 0 === ZZ || ZZ.resetCamera(), null === (fZ = GZ.current) || void 0 === fZ || fZ.setAllCosmetics(sZ.getPlayerCosmetics())
-          },
-          onDrawn: () => {
-            null !== IZ && rZ(IZ)
-          },
-          onSetupFailed: () => {
-            gZ(!0)
-          }
-        })
+        t: Vh
+      } = (0, Oh.D)(), [Zh, Rh] = (0, xh.useState)(!1), Hh = (0, xh.useRef)(!1), th = Gh((() => {
+        bh(Hh.current)
+      })), fh = hh => {
+        Hh.current = hh, Rh(hh), th.submit()
+      };
+      (0, xh.useEffect)((() => {
+        !th.busy && Zh && Rh(!1)
+      }), [th.busy, Zh]);
+      const Xh = th.busy ? Zh ? "signIn" : "done" : null,
+        Kh = hh => ({
+          loading: Xh === hh,
+          disabled: !th.ready || null !== Xh && Xh !== hh
+        }),
+        mh = th.ready && !th.busy ? () => {
+          fh(!1)
+        } : null,
+        wh = function() {
+          const hh = "one_screen_signin" === Fh.d.onboarding_popup_v1,
+            [bh, Bh] = (0, xh.useState)(null),
+            Vh = (0, lh.b)();
+          (0, xh.useEffect)((() => {
+            hh && (0, sh.d)().then((hh => {
+              Vh.current && Bh(hh)
+            }))
+          }), [hh, Vh]);
+          const {
+            userContext: kh,
+            isUserContextUpdating: Oh
+          } = (0, Ch.e)(), [vh, Zh] = (0, xh.useState)(!Oh);
+          (0, xh.useEffect)((() => {
+            Oh || Zh(!0)
+          }), [Oh]);
+          const Rh = vh && kh.isLoggedIn(),
+            nh = hh && !0 === bh && vh && !Rh,
+            oh = hh && !1 !== bh && !Rh && (null === bh || !vh),
+            Wh = (0, xh.useRef)(!1);
+          return (0, xh.useEffect)((() => {
+            nh && !Wh.current && (Wh.current = !0, (0, Th.q)())
+          }), [nh]), nh ? "shown" : oh ? "held" : null
+        }();
+      (0, xh.useEffect)((() => (Bh.press = mh, () => {
+        Bh.press = null
+      })));
+      const [ih, Qh] = (0, xh.useState)(!1), ph = function(hh) {
+        const [bh, Bh] = (0, xh.useState)(!1);
+        return (0, xh.useLayoutEffect)((() => {
+          if (hh) return (0, vh.e)((hh => {
+            let {
+              height: bh
+            } = hh;
+            Bh(Ph(bh))
+          }))
+        }), [hh]), hh && bh
+      }(th.hadFocus), dh = (0, xh.useRef)(null);
+      (0, xh.useLayoutEffect)((() => {
+        ph && dh.current && (dh.current.scrollTop = 0)
+      }), [ph]);
+      const Ih = (0, Wh.k)(((hh, bh) => yh(bh))) || ph,
+        Jh = () => {
+          Qh(!ih)
+        };
+      return (0, xh.useEffect)((() => {
+        (0, Th.n)()
+      }), []), (0, Yh.jsxs)("div", {
+        className: kh()("Onboarding", {
+          OnboardingShort: ph
+        }),
+        children: [(0, Yh.jsx)(oh.e, {
+          children: Vh("homePage:onboardingTitle")
+        }), (0, Yh.jsxs)("div", {
+          className: "OnboardingBody",
+          ref: dh,
+          children: [th.field, null !== wh && (0, Yh.jsx)(qh, {
+            ...Kh("signIn"),
+            onPress: () => {
+              fh(!0)
+            },
+            held: "held" === wh
+          }), (0, Yh.jsx)(gh, {
+            moreOptions: ih,
+            onToggleMoreOptions: Jh,
+            moreOptionsBelowPresets: !Ih
+          })]
+        }), (0, Yh.jsxs)("div", {
+          className: "OnboardingFooter",
+          children: [Ih && (0, Yh.jsx)(Lh, {
+            open: ih,
+            onToggle: Jh
+          }), (0, Yh.jsx)(nh.l, {
+            className: "OnboardingPrimaryButton",
+            padDefaultFocus: !0,
+            ...Kh("done"),
+            onClick: () => {
+              fh(!1)
+            },
+            children: Vh("homePage:onboardingDone")
+          })]
+        })]
       })
     }
   },
-  39977: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => CZ,
-      f: () => KZ
+  39464: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => vh,
+      h: () => Oh
     });
-    QZ(5786);
-    var aZ = QZ(74),
-      sZ = QZ(1937),
-      GZ = QZ(4988),
-      pZ = QZ(5591),
-      yZ = QZ(5055),
-      rZ = QZ(5125),
-      NZ = QZ(5609),
-      gZ = QZ(1395);
-
-    function IZ(ZZ) {
-      let {
-        cancel: fZ
-      } = ZZ;
-      const QZ = null === (0, yZ.d)();
-      return (0, aZ.useEffect)((() => {
-        QZ && fZ()
-      }), [QZ]), null
-    }
-
-    function CZ(ZZ, fZ, QZ, aZ, sZ) {
-      return (0, rZ.j)(ZZ("seasonPass:skipTitle"), (sZ => (0, gZ.jsxs)(gZ.Fragment, {
-        children: [(0, gZ.jsx)("div", {
-          className: "PremiumCurrencyPurchaseIcon SeasonPassSkipCardIcon",
-          children: (0, gZ.jsx)(NZ.d, {
-            reward: QZ
-          })
-        }), (0, gZ.jsxs)("div", {
-          className: "PremiumCurrencyPurchaseCardText",
-          children: [(0, gZ.jsx)("b", {
-            children: ZZ("seasonPass:skipCardTitle", {
-              tier: aZ
-            })
-          }), (0, gZ.jsx)("span", {
-            children: ZZ("seasonPass:skipCardDetail", {
-              reward: (0, pZ.o)(QZ, ZZ, fZ)
-            })
-          })]
-        }), (0, gZ.jsx)(IZ, {
-          cancel: sZ
-        })]
-      })), sZ, "seasonPassSkip")
-    }
-    async function KZ(ZZ, fZ) {
-      const QZ = await yZ.b.skipToTier(ZZ, fZ);
-      return GZ.premiumCurrencyWalletStore.refresh(), null === QZ && (0, sZ.reportAnalyticsClick)({
-        id: "season_pass.skip_done",
-        value: `${ZZ}:${fZ}`
-      }), QZ
-    }
-  },
-  39508: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => yZ,
-      i: () => pZ
-    });
-    var aZ = QZ(2637),
-      sZ = QZ(1957);
-    const GZ = new class {
+    var xh = Bh(2639),
+      Vh = Bh(1965);
+    const kh = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = [], this.sends = 0, this.latestSend = new Map, this.unsaved = new Map
       }
-      save(ZZ, fZ) {
-        ZZ !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = ZZ;
-        for (const [aZ, sZ] of fZ) this.pending.set(aZ, sZ);
+      save(hh, bh) {
+        hh !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = hh;
+        for (const [xh, Vh] of bh) this.pending.set(xh, Vh);
         if (null !== this.timer) return;
-        const QZ = this.lastSentAt + 1100 - Date.now();
-        QZ <= 0 ? this.send(ZZ) : (this.timer = setTimeout((() => {
+        const Bh = this.lastSentAt + 1100 - Date.now();
+        Bh <= 0 ? this.send(hh) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), QZ), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), Bh), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(ZZ) {
-        const fZ = Array.from(this.pending, (ZZ => {
-          let [fZ, QZ] = ZZ;
+      send(hh) {
+        const bh = Array.from(this.pending, (hh => {
+          let [bh, Bh] = hh;
           return {
-            JZ: fZ,
-            cZ: QZ
+            RV: bh,
+            nV: Bh
           }
         }));
         this.pending.clear(), this.lastSentAt = Date.now();
-        const QZ = ++this.sends;
+        const Bh = ++this.sends;
         for (const {
-            JZ: sZ
+            RV: Vh
           }
-          of fZ) this.latestSend.set(sZ, QZ);
-        const aZ = ZZ => {
+          of bh) this.latestSend.set(Vh, Bh);
+        const xh = hh => {
             for (const {
-                JZ: aZ
+                RV: xh
               }
-              of fZ) this.latestSend.get(aZ) === QZ && (ZZ ? this.unsaved.delete(aZ) : this.unsaved.set(aZ, QZ))
+              of bh) this.latestSend.get(xh) === Bh && (hh ? this.unsaved.delete(xh) : this.unsaved.set(xh, Bh))
           },
-          GZ = this.heldWaiters;
+          kh = this.heldWaiters;
         this.heldWaiters = [];
-        const pZ = sZ.c.updateCosmetics(ZZ, fZ).then((() => (aZ(!0), !0)), (ZZ => (console.error("Failed to update cosmetics", ZZ), aZ(!1), !1))),
-          yZ = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([yZ, pZ]).then((ZZ => {
-          let [fZ, QZ] = ZZ;
-          return this.sendsInFlight--, fZ && QZ
-        })), this.inFlight.then((ZZ => {
-          for (const fZ of GZ) fZ(ZZ)
+        const Oh = Vh.c.updateCosmetics(hh, bh).then((() => (xh(!0), !0)), (hh => (console.error("Failed to update cosmetics", hh), xh(!1), !1))),
+          vh = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
+        this.sendsInFlight++, this.inFlight = Promise.all([vh, Oh]).then((hh => {
+          let [bh, Bh] = hh;
+          return this.sendsInFlight--, bh && Bh
+        })), this.inFlight.then((hh => {
+          for (const bh of kh) bh(hh)
         }))
       }
       get sendCount() {
         return this.sends
       }
-      failedSince(ZZ) {
-        return [...this.unsaved.values()].some((fZ => fZ > ZZ))
+      failedSince(hh) {
+        return [...this.unsaved.values()].some((bh => bh > hh))
       }
       whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((ZZ => {
-          this.heldWaiters.push(ZZ)
+        return null === this.timer ? this.inFlight : new Promise((hh => {
+          this.heldWaiters.push(hh)
         }))
       }
     };
 
-    function pZ() {
-      const ZZ = GZ.sendCount;
+    function Oh() {
+      const hh = kh.sendCount;
       return {
         whenSaved: async () => {
-          const fZ = await GZ.whenSaved();
-          return GZ.failedSince(ZZ) ? "failed" : fZ ? "saved" : "unsaved"
+          const bh = await kh.whenSaved();
+          return kh.failedSince(hh) ? "failed" : bh ? "saved" : "unsaved"
         }
       }
     }
 
-    function yZ(ZZ, fZ) {
-      for (const [QZ, aZ] of fZ) ZZ.setPlayerCosmetics(QZ, aZ);
-      if (null === aZ.gameBridge.latest("connectedGame").websocketUrl) GZ.save(ZZ, fZ);
+    function vh(hh, bh) {
+      for (const [Bh, xh] of bh) hh.setPlayerCosmetics(Bh, xh);
+      if (null === xh.gameBridge.latest("connectedGame").websocketUrl) kh.save(hh, bh);
       else
-        for (const [QZ, sZ] of fZ) aZ.gameBridge.send("updateMyCosmetic", {
-          JZ: QZ,
-          cZ: sZ
+        for (const [Bh, Vh] of bh) xh.gameBridge.send("updateMyCosmetic", {
+          RV: Bh,
+          nV: Vh
         })
     }
   },
-  39993: () => {},
-  39997: () => {}
+  39456: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Kh,
+      d: () => Rh,
+      e: () => th,
+      h: () => Hh
+    });
+    var xh = Bh(395),
+      Vh = Bh(1535),
+      kh = Bh(1473),
+      Oh = Bh(1391),
+      vh = Bh(2372);
+    const Zh = {
+      offline: "homePage:onboardingNameNoAccount",
+      outdated: "general:updatedReloading",
+      busy: "homePage:changeNameTooFast",
+      server: "homePage:changeNameFailed"
+    };
+
+    function Rh(hh) {
+      return Zh[hh]
+    }
+
+    function nh(hh) {
+      return (0, vh.b)(hh) ? "outdated" : hh instanceof xh.d ? 429 === hh.httpCode ? "busy" : "server" : "offline"
+    }
+
+    function oh(hh, bh, Bh) {
+      return (0, Oh.postJsonWithMetricsCookiesAndJsonResponse)(`${kh.clientSideServerUrls.indexUrl}${bh}`, Bh, {
+        retries: 3
+      }, hh.getMetricsCookies()).catch((hh => (console.error("Bad response from the server when trying to change name:", bh, hh), {
+        outcome: "failed",
+        failure: nh(hh)
+      })))
+    }
+
+    function Wh(hh) {
+      return "outcome" in hh && "failed" === hh.outcome
+    }
+
+    function Th(hh) {
+      return console.error("Error when trying to get with new name from DB", hh), {
+        outcome: "refused",
+        message: hh
+      }
+    }
+    async function Hh(hh) {
+      const bh = await oh(hh, "/index/name/random", {});
+      return Wh(bh) ? bh : "err" in bh ? Th(bh.err) : (hh.setPlayerName(bh.name), {
+        outcome: "changed",
+        name: bh.name
+      })
+    }
+    async function th(hh, bh) {
+      const Bh = await oh(hh, "/index/name/update", {
+        name: bh
+      });
+      return Wh(Bh) ? Bh : "err" in Bh ? Th(Bh.err) : Bh.nameExists ? {
+        outcome: "taken"
+      } : (hh.setPlayerName(bh), {
+        outcome: "changed",
+        name: bh
+      })
+    }
+
+    function fh(hh, bh) {
+      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const xh = 1 === bh ? 1 : 10 ** (bh - 1),
+        kh = String(xh + Math.floor(Bh() * (10 ** bh - xh)));
+      return `${hh.slice(0,Vh.h-bh)}${kh}`
+    }
+    const Xh = [1, 2, 3, 4];
+    async function Kh(hh, bh) {
+      const Bh = await th(hh, bh);
+      if ("taken" !== Bh.outcome) return Bh;
+      for (const xh of Xh) {
+        const Bh = fh(bh, xh),
+          Vh = await th(hh, Bh);
+        if ("taken" !== Vh.outcome) return Vh
+      }
+      return {
+        outcome: "taken"
+      }
+    }
+  }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

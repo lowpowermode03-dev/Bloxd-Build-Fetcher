@@ -1,22 +1,22 @@
 export const id = 11;
 export const ids = [11];
 export const modules = {
-  66173: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      default: () => aZ
+  66158: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      default: () => xh
     });
-    const aZ = function(ZZ, fZ, QZ) {
-      let aZ;
+    const xh = function(hh, bh, Bh) {
+      let xh;
       return {
-        onCreate: ZZ => {
-          aZ = ZZ
+        onCreate: hh => {
+          xh = hh
         },
-        onPlayerAltAction: (ZZ, fZ, QZ, sZ, GZ, pZ) => {
-          pZ && "Mesh" === aZ.getEntityType(pZ) && ("Permanent Upgrades" === aZ.getEntityName(pZ) ? aZ.openShop(ZZ, !1, "Upgrades") : "Items" === aZ.getEntityName(pZ) ? aZ.openShop(ZZ, !1, "Items") : "Prestige" === aZ.getEntityName(pZ) && aZ.openShop(ZZ, !1, "Prestige"))
+        onPlayerAltAction: (hh, bh, Bh, Vh, kh, Oh) => {
+          Oh && "Mesh" === xh.getEntityType(Oh) && ("Permanent Upgrades" === xh.getEntityName(Oh) ? xh.openShop(hh, !1, "Upgrades") : "Items" === xh.getEntityName(Oh) ? xh.openShop(hh, !1, "Items") : "Prestige" === xh.getEntityName(Oh) && xh.openShop(hh, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

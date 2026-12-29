@@ -1,130 +1,155 @@
 export const id = 325;
 export const ids = [325];
 export const modules = {
-  44609: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      reportLowDroppedToClassic: () => KZ,
-      reportShaderPackCouldntRun: () => IZ,
-      reportShaderPackFailedInGame: () => CZ,
-      reportShaderPackSession: () => vZ
+  55232: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      PostMatchWinners: () => Th
     });
-    var aZ = QZ(459),
-      sZ = QZ(904),
-      GZ = QZ(1946),
-      pZ = QZ(2379),
-      yZ = QZ(1957),
-      rZ = QZ(42741),
-      NZ = QZ(1230),
-      gZ = QZ(42725);
-
-    function IZ(ZZ) {
-      (0, pZ.reportClientError)("matchmake_failed", ZZ, aZ.n[aZ.n.SHADER_PACK])
-    }
-
-    function CZ() {
-      IZ("shaderPack:failedToCompile"), gZ.shaderPackPage.loadActivePreset().then((async ZZ => {
-        if (null !== ZZ && void 0 !== ZZ && ZZ.presetCopy) {
-          const {
-            turnOffFailedPreset: fZ
-          } = await QZ.e(201).then((() => QZ(10884)));
-          await fZ(ZZ.presetCopy)
-        } else if (null !== ZZ && void 0 !== ZZ && ZZ.fromTestArm) {
-          const {
-            noteShaderPackPresetV2LowFailed: ZZ
-          } = await Promise.resolve().then((() => QZ(6261)));
-          ZZ()
-        }
-      })).catch((ZZ => {
-        console.error("Failed to turn off the shader pack preset", ZZ)
-      }))
-    }
-
-    function KZ() {
-      IZ("shaderPack:lowDroppedToClassic"), gZ.shaderPackPage.loadActivePreset().then((async ZZ => {
-        if (null !== ZZ && void 0 !== ZZ && ZZ.presetCopy) {
-          const {
-            turnOffFailedPreset: fZ
-          } = await QZ.e(201).then((() => QZ(10884)));
-          await fZ(ZZ.presetCopy)
-        } else if (null !== ZZ && void 0 !== ZZ && ZZ.fromTestArm) {
-          const {
-            noteShaderPackPresetV2LowDroppedOnGl: ZZ
-          } = await Promise.resolve().then((() => QZ(6261)));
-          ZZ()
-        }
-      })).catch((ZZ => {
-        console.error("Failed to turn off the Low WebGL2 dropped", ZZ)
-      }))
-    }
-    async function vZ(ZZ, fZ) {
-      var QZ;
-      const aZ = null === (QZ = await gZ.shaderPackPage.preload()) || void 0 === QZ ? void 0 : QZ.listing,
-        pZ = (0, rZ.e)();
-      aZ && null !== pZ && await yZ.c.reportShaderPackSession(ZZ, {
-        packId: aZ.packId,
-        sourceHash: aZ.sourceHash,
-        game: (0, GZ.e)(fZ, sZ.G, "other"),
-        playSessionId: pZ,
-        visitSessionId: (0, NZ.getVisitSessionId)()
+    var xh = Bh(52),
+      Vh = Bh(1326),
+      kh = Bh.n(Vh),
+      Oh = Bh(39863),
+      vh = Bh(42646),
+      Zh = Bh(42665),
+      Rh = Bh(2706),
+      nh = Bh(10657),
+      oh = Bh(10654),
+      Wh = Bh(1364);
+    const Th = (0, xh.memo)((function(hh) {
+      var bh, Bh;
+      let {
+        view: Vh
+      } = hh;
+      const Th = (0, Rh.m)("players"),
+        Hh = (0, xh.useRef)(null),
+        th = Vh.winners.slice(0, (0, nh.A)(Vh)),
+        fh = Vh.winners.length - th.length,
+        Xh = (0, xh.useMemo)((() => th.map((hh => ({
+          cosmetics: (0, nh.f)(hh, Th.byId),
+          size: 1.15,
+          QJ: null,
+          animation: vh.g
+        })))), [Vh.report]),
+        Kh = (0, xh.useMemo)((() => ({
+          figures: Xh,
+          shown: Xh.map((() => !0))
+        })), [Xh]);
+      return (0, Zh.d)(Hh, Oh.f, Kh), (0, Wh.jsxs)("div", {
+        className: "PostMatchWinners",
+        style: {
+          "--figures": th.length,
+          "--teamColour": null !== (bh = null === (Bh = th[0]) || void 0 === Bh ? void 0 : Bh.colour) && void 0 !== bh ? bh : void 0
+        },
+        children: [(0, Wh.jsx)("div", {
+          className: "PostMatchWinnersStage",
+          children: (0, Wh.jsx)("div", {
+            className: "PostMatchWinnersFigures MobPreview",
+            ref: Hh
+          })
+        }), (0, Wh.jsx)("div", {
+          className: "PostMatchWinnersNames",
+          children: th.map((hh => (0, Wh.jsxs)("div", {
+            className: kh()("PostMatchWinnersName", {
+              IsLocal: hh.isLocal
+            }),
+            children: [(0, Wh.jsx)("span", {
+              className: "PostMatchWinnersNameText SmallTextBold",
+              children: hh.name
+            }), (0, Wh.jsx)(oh.d, {
+              row: hh
+            })]
+          }, hh.index)))
+        }), fh > 0 && (0, Wh.jsxs)("div", {
+          className: "PostMatchWinnersMore SmallTextBold",
+          children: ["+", fh]
+        })]
       })
+    }))
+  },
+  42665: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => kh
+    });
+    var xh = Bh(52),
+      Vh = Bh(6195);
+
+    function kh(hh, bh, Bh) {
+      const kh = (0, xh.useRef)(null),
+        {
+          width: Oh,
+          height: vh
+        } = (0, Vh.d)(hh);
+      (0, xh.useEffect)((() => {
+        const Bh = bh(hh.current);
+        return kh.current = Bh, () => {
+          Bh.close(), kh.current = null
+        }
+      }), [hh, bh]), (0, xh.useEffect)((() => {
+        Oh <= 0 || vh <= 0 || kh.current.resize(Oh, vh)
+      }), [Oh, vh]), (0, xh.useEffect)((() => {
+        kh.current.show(Bh)
+      }), [Bh])
     }
   },
-  42741: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => CZ,
-      h: () => gZ,
-      l: () => KZ,
-      m: () => IZ
+  42646: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Wh,
+      f: () => oh,
+      g: () => Zh
     });
-    var aZ = QZ(167),
-      sZ = QZ(1144),
-      GZ = QZ(1235),
-      pZ = QZ(34);
-    const yZ = {
-        idStorageKey: "playSessionId",
-        lastActivityStorageKey: "playSessionLastActivityMs",
-        expiryMs: 3e5
-      },
-      rZ = "playSessionGameNameWithVariation",
-      NZ = "wasMatchmakePlayer";
+    var xh = Bh(42657),
+      Vh = Bh(42648);
 
-    function gZ() {
-      let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pZ.m;
-      (0, GZ.e)(ZZ, yZ)
+    function kh(hh, bh) {
+      let [Bh, xh, Vh] = hh;
+      return [0, .5, 1].map((hh => ({
+        timeFraction: hh,
+        rotation: {
+          yx: "catmull-rom-spline",
+          point: [Bh, xh, Vh + (.5 === hh ? bh : 0)]
+        }
+      })))
     }
 
-    function IZ() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pZ.m).setItem(NZ, !0)
+    function Oh(hh, bh, Bh) {
+      return {
+        qx: 3200,
+        loop: !0,
+        Dx: {
+          Root: {
+            timeline: [0, .5, 1].map((hh => ({
+              timeFraction: hh,
+              position: {
+                yx: "catmull-rom-spline",
+                point: [0, .5 === hh ? .18 : 0, 0]
+              }
+            })))
+          },
+          HeadMesh: {
+            timeline: [0, .25, .75, 1].map((hh => ({
+              timeFraction: hh,
+              rotation: {
+                yx: "catmull-rom-spline",
+                point: [0, .25 === hh ? .12 : .75 === hh ? -.12 : 0, 0]
+              }
+            })))
+          },
+          ArmLeftMesh: {
+            timeline: kh(hh, Bh)
+          },
+          ArmRightMesh: {
+            timeline: kh(bh, -Bh)
+          }
+        }
+      }
     }
-
-    function CZ() {
-      let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pZ.m;
-      return (0, GZ.b)(ZZ, yZ)
-    }
-
-    function KZ(ZZ) {
-      let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pZ.m;
-      const QZ = (0, GZ.b)(fZ, yZ),
-        gZ = function(ZZ) {
-          const fZ = ZZ.getItem(rZ);
-          return "string" !== typeof fZ ? null : fZ
-        }(fZ),
-        IZ = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pZ.m).getItem(NZ)
-        }(fZ);
-      let CZ;
-      return CZ = null !== QZ && null !== gZ && (0, GZ.c)(fZ, yZ) && function(ZZ, fZ, QZ) {
-          const sZ = (0, aZ.Lb)(ZZ),
-            GZ = (0, aZ.Lb)(fZ),
-            pZ = (0, aZ.Fb)(ZZ),
-            yZ = (0, aZ.Fb)(fZ);
-          return !(sZ !== GZ || !QZ) || sZ === GZ && pZ === yZ
-        }(gZ, ZZ, IZ) ? QZ : (0, sZ.d)(), (0, GZ.h)(fZ, yZ, CZ), fZ.setItem(rZ, ZZ),
-        function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pZ.m).removeItem(NZ)
-        }(fZ), CZ
-    }
+    const vh = Oh([0, 0, 0], [0, 0, 0], .07),
+      Zh = (0, Vh.c)((0, xh.c)(vh), "mobIdle"),
+      Rh = Oh([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      nh = Oh([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      oh = (0, Vh.c)((0, xh.c)(Rh), "gunReady"),
+      Wh = (0, Vh.c)((0, xh.c)(nh), "gunAimed")
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

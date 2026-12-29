@@ -1,413 +1,413 @@
-export const id = 91;
-export const ids = [91];
+export const id = 92;
+export const ids = [92];
 export const modules = {
-  66010: (ZZ, fZ, QZ) => {
-    ZZ.exports = QZ.p + "static/media/bloxd_wasm_recorder_bg.37a16ec821ecb91d6b15.wasm"
+  66025: (hh, bh, Bh) => {
+    hh.exports = Bh.p + "static/media/bloxd_wasm_recorder_bg.f98d01e5351b82bfe8b6.wasm"
   },
-  66003: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      BloxdRecorderWasmError: () => PZ,
-      RECORDER_MODULE_ID: () => HZ,
-      loadRecorderModule: () => VZ,
-      markRecorderTrapped: () => YZ,
-      prefetchRecorderModule: () => DZ,
-      recorderMemoryBytes: () => FZ,
-      unloadRecorderModule: () => OZ
+  66016: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      BloxdRecorderWasmError: () => sh,
+      RECORDER_MODULE_ID: () => Fh,
+      loadRecorderModule: () => ch,
+      markRecorderTrapped: () => jh,
+      prefetchRecorderModule: () => Dh,
+      recorderMemoryBytes: () => Gh,
+      unloadRecorderModule: () => eh
     });
-    var aZ = {};
-    QZ.r(aZ), QZ.d(aZ, {
-      FZZ: () => sZ,
-      YK: () => EZ,
-      xf: () => GZ,
-      default: () => dZ,
-      initSync: () => XZ,
-      XQ: () => pZ,
-      O4: () => yZ,
-      YZZ: () => rZ
+    var xh = {};
+    Bh.r(xh), Bh.d(xh, {
+      qbh: () => Vh,
+      hT: () => ah,
+      th: () => kh,
+      default: () => Sh,
+      initSync: () => Jh,
+      MB: () => Oh,
+      Whh: () => vh,
+      Fbh: () => Zh
     });
-    class sZ {
+    class Vh {
       __destroy_into_raw() {
-        this.__wbg_generation !== gZ && CZ("FZZ");
-        const ZZ = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, KZ.unregister(this), ZZ
+        this.__wbg_generation !== nh && Wh("qbh");
+        const hh = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, Th.unregister(this), hh
       }
       free() {
-        if (this.__wbg_generation !== gZ) return void(this.__wbg_ptr = 0);
-        const ZZ = this.__destroy_into_raw();
-        LZ.XlqY(ZZ, 0)
+        if (this.__wbg_generation !== nh) return void(this.__wbg_ptr = 0);
+        const hh = this.__destroy_into_raw();
+        ph.F3ed(hh, 0)
       }
       busy() {
-        this.__wbg_generation !== gZ && CZ("FZZ");
-        return 0 !== LZ.VQQ8(this.__wbg_ptr)
+        this.__wbg_generation !== nh && Wh("qbh");
+        return 0 !== ph.mSWf(this.__wbg_ptr)
       }
-      command(ZZ, fZ) {
-        this.__wbg_generation !== gZ && CZ("FZZ");
-        return 0 !== LZ.GRAP(this.__wbg_ptr, ZZ, fZ)
+      command(hh, bh) {
+        this.__wbg_generation !== nh && Wh("qbh");
+        return 0 !== ph.PaVI(this.__wbg_ptr, hh, bh)
       }
-      OZZ(ZZ) {
-        this.__wbg_generation !== gZ && CZ("FZZ");
-        return LZ.XFUL(this.__wbg_ptr, ZZ) >>> 0
+      sbh(hh) {
+        this.__wbg_generation !== nh && Wh("qbh");
+        return ph.HVHj(this.__wbg_ptr, hh) >>> 0
       }
-      DZZ() {
-        this.__wbg_generation !== gZ && CZ("FZZ"), LZ.yTsg(this.__wbg_ptr)
+      gbh() {
+        this.__wbg_generation !== nh && Wh("qbh"), ph.TvdY(this.__wbg_ptr)
       }
-      VZZ() {
-        this.__wbg_generation !== gZ && CZ("FZZ");
-        return LZ.RIyL(this.__wbg_ptr) >>> 0
+      Nbh() {
+        this.__wbg_generation !== nh && Wh("qbh");
+        return ph.SS8E(this.__wbg_ptr) >>> 0
       }
-      kZZ() {
-        this.__wbg_generation !== gZ && CZ("FZZ");
-        return LZ.vV1u(this.__wbg_ptr)
+      abh() {
+        this.__wbg_generation !== nh && Wh("qbh");
+        return ph.AFR1(this.__wbg_ptr)
       }
-      RZZ() {
-        this.__wbg_generation !== gZ && CZ("FZZ");
-        return LZ.ct6g(this.__wbg_ptr) >>> 0
+      cbh() {
+        this.__wbg_generation !== nh && Wh("qbh");
+        return ph.YjEa(this.__wbg_ptr) >>> 0
       }
-      mZZ() {
-        this.__wbg_generation !== gZ && CZ("FZZ");
-        return LZ.zFWa(this.__wbg_ptr) >>> 0
+      Dbh() {
+        this.__wbg_generation !== nh && Wh("qbh");
+        return ph.Njmy(this.__wbg_ptr) >>> 0
       }
-      feed(ZZ) {
-        this.__wbg_generation !== gZ && CZ("FZZ");
-        return LZ.DhLG(this.__wbg_ptr, ZZ) >>> 0
+      feed(hh) {
+        this.__wbg_generation !== nh && Wh("qbh");
+        return ph.vFbH(this.__wbg_ptr, hh) >>> 0
       }
       constructor() {
-        const ZZ = LZ.L7At();
-        return this.__wbg_ptr = ZZ, this.__wbg_generation = gZ, KZ.register(this, this.__wbg_ptr, this), this
+        const hh = ph.y2Pa();
+        return this.__wbg_ptr = hh, this.__wbg_generation = nh, Th.register(this, this.__wbg_ptr, this), this
       }
-      TZZ() {
-        this.__wbg_generation !== gZ && CZ("FZZ");
-        return LZ.vYjR(this.__wbg_ptr) >>> 0
+      zbh() {
+        this.__wbg_generation !== nh && Wh("qbh");
+        return ph.bYS2(this.__wbg_ptr) >>> 0
       }
-      MfZ() {
-        this.__wbg_generation !== gZ && CZ("FZZ");
-        return LZ.GCqD(this.__wbg_ptr) >>> 0
+      CBh() {
+        this.__wbg_generation !== nh && Wh("qbh");
+        return ph.ctfi(this.__wbg_ptr) >>> 0
       }
-      UZZ(ZZ, fZ, QZ) {
-        this.__wbg_generation !== gZ && CZ("FZZ");
-        return 0 !== LZ.WjYJ(this.__wbg_ptr, ZZ, fZ, QZ)
+      Sbh(hh, bh, Bh) {
+        this.__wbg_generation !== nh && Wh("qbh");
+        return 0 !== ph.bgLN(this.__wbg_ptr, hh, bh, Bh)
       }
-      stage(ZZ) {
-        this.__wbg_generation !== gZ && CZ("FZZ");
-        return LZ.ZO1p(this.__wbg_ptr, ZZ) >>> 0
+      stage(hh) {
+        this.__wbg_generation !== nh && Wh("qbh");
+        return ph.o62F(this.__wbg_ptr, hh) >>> 0
       }
       step() {
-        this.__wbg_generation !== gZ && CZ("FZZ");
-        return LZ.IU8e(this.__wbg_ptr) >>> 0
+        this.__wbg_generation !== nh && Wh("qbh");
+        return ph.PE2T(this.__wbg_ptr) >>> 0
       }
     }
 
-    function GZ(ZZ, fZ) {
-      const QZ = function(ZZ, fZ, QZ) {
-          if (void 0 === QZ) {
-            const QZ = AZ.encode(ZZ),
-              aZ = fZ(QZ.length, 1) >>> 0;
-            return zZ().subarray(aZ, aZ + QZ.length).set(QZ), eZ = QZ.length, aZ
+    function kh(hh, bh) {
+      const Bh = function(hh, bh, Bh) {
+          if (void 0 === Bh) {
+            const Bh = Yh.encode(hh),
+              xh = bh(Bh.length, 1) >>> 0;
+            return Xh().subarray(xh, xh + Bh.length).set(Bh), dh = Bh.length, xh
           }
-          let aZ = ZZ.length,
-            sZ = fZ(aZ, 1) >>> 0;
-          const GZ = zZ();
-          let pZ = 0;
-          for (; pZ < aZ; pZ++) {
-            const fZ = ZZ.charCodeAt(pZ);
-            if (fZ > 127) break;
-            GZ[sZ + pZ] = fZ
+          let xh = hh.length,
+            Vh = bh(xh, 1) >>> 0;
+          const kh = Xh();
+          let Oh = 0;
+          for (; Oh < xh; Oh++) {
+            const bh = hh.charCodeAt(Oh);
+            if (bh > 127) break;
+            kh[Vh + Oh] = bh
           }
-          if (pZ !== aZ) {
-            0 !== pZ && (ZZ = ZZ.slice(pZ)), sZ = QZ(sZ, aZ, aZ = pZ + 3 * ZZ.length, 1) >>> 0;
-            const fZ = zZ().subarray(sZ + pZ, sZ + aZ);
-            pZ += AZ.encodeInto(ZZ, fZ).written, sZ = QZ(sZ, aZ, pZ, 1) >>> 0
+          if (Oh !== xh) {
+            0 !== Oh && (hh = hh.slice(Oh)), Vh = Bh(Vh, xh, xh = Oh + 3 * hh.length, 1) >>> 0;
+            const bh = Xh().subarray(Vh + Oh, Vh + xh);
+            Oh += Yh.encodeInto(hh, bh).written, Vh = Bh(Vh, xh, Oh, 1) >>> 0
           }
-          return eZ = pZ, sZ
-        }(ZZ, LZ.n3ef, LZ.NegT),
-        aZ = eZ,
-        sZ = LZ.TJsf(QZ, aZ, fZ);
-      if (sZ[1]) throw nZ(sZ[0])
+          return dh = Oh, Vh
+        }(hh, ph.n9TQ, ph.mMIl),
+        xh = dh,
+        Vh = ph.HG8L(Bh, xh, bh);
+      if (Vh[1]) throw wh(Vh[0])
     }
 
-    function pZ() {
-      LZ.T5R6()
+    function Oh() {
+      ph.VUTb()
     }
 
-    function yZ() {
-      return LZ.AVBY() >>> 0
+    function vh() {
+      return ph.U4Yj() >>> 0
     }
 
-    function rZ() {
-      return nZ(LZ.p87z())
+    function Zh() {
+      return wh(ph.gM0a())
     }
 
-    function NZ() {
+    function Rh() {
       return {
         __proto__: null,
-        FA5c: {
+        cdXT: {
           __proto__: null,
-          bOJQ: function(ZZ, fZ) {
-            return vZ(Error(uZ(ZZ, fZ)))
+          b6mF: function(hh, bh) {
+            return Hh(Error(th(hh, bh)))
           },
-          h61J: function() {
-            return vZ(LZ.memory)
+          TxAg: function() {
+            return Hh(ph.memory)
           },
-          UcUf: function(ZZ, fZ) {
-            throw new Error(uZ(ZZ, fZ))
+          kuWA: function(hh, bh) {
+            throw new Error(th(hh, bh))
           },
-          ued6: function(ZZ, fZ) {
-            console.error(uZ(ZZ, fZ))
+          eaJq: function(hh, bh) {
+            console.error(th(hh, bh))
           },
-          f9Bm: function() {
+          TIgH: function() {
             return performance.now()
           }
         }
       }
     }
-    Symbol.dispose && (sZ.prototype[Symbol.dispose] = sZ.prototype.free);
-    let gZ = 0;
+    Symbol.dispose && (Vh.prototype[Symbol.dispose] = Vh.prototype.free);
+    let nh = 0;
 
-    function IZ(ZZ) {
+    function oh(hh) {
       if ("undefined" === typeof FinalizationRegistry) return {
         register: () => {},
         unregister: () => {}
       };
-      const fZ = gZ;
-      return new FinalizationRegistry((QZ => {
-        fZ === gZ && void 0 !== LZ && ZZ(QZ)
+      const bh = nh;
+      return new FinalizationRegistry((Bh => {
+        bh === nh && void 0 !== ph && hh(Bh)
       }))
     }
 
-    function CZ(ZZ) {
-      throw new Error(`@bloxd/wasm: bloxd_wasm_recorder's ${ZZ} was used after its instance was recycled (__wbg_reset)`)
+    function Wh(hh) {
+      throw new Error(`@bloxd/wasm: bloxd_wasm_recorder's ${hh} was used after its instance was recycled (__wbg_reset)`)
     }
-    let KZ = IZ((ZZ => LZ.XlqY(ZZ, 1)));
+    let Th = oh((hh => ph.F3ed(hh, 1)));
 
-    function vZ(ZZ) {
-      oZ === hZ.length && hZ.push(hZ.length + 1);
-      const fZ = oZ;
-      return oZ = hZ[fZ], hZ[fZ] = ZZ, fZ
+    function Hh(hh) {
+      mh === Kh.length && Kh.push(Kh.length + 1);
+      const bh = mh;
+      return mh = Kh[bh], Kh[bh] = hh, bh
     }
 
-    function uZ(ZZ, fZ) {
-      return function(ZZ, fZ) {
-        bZ += fZ, bZ >= cZ && (JZ = new TextDecoder("utf-8", {
+    function th(hh, bh) {
+      return function(hh, bh) {
+        ih += bh, ih >= Ch && (lh = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), JZ.decode(), bZ = fZ);
-        return JZ.decode(zZ().subarray(ZZ, ZZ + fZ))
-      }(ZZ >>> 0, fZ)
+        }), lh.decode(), ih = bh);
+        return lh.decode(Xh().subarray(hh, hh + bh))
+      }(hh >>> 0, bh)
     }
-    let qZ = null;
+    let fh = null;
 
-    function zZ() {
-      return null !== qZ && 0 !== qZ.byteLength || (qZ = new Uint8Array(LZ.memory.buffer)), qZ
+    function Xh() {
+      return null !== fh && 0 !== fh.byteLength || (fh = new Uint8Array(ph.memory.buffer)), fh
     }
-    let hZ = new Array(1024).fill(void 0);
-    hZ.push(void 0, null, !0, !1);
-    let oZ = hZ.length;
+    let Kh = new Array(1024).fill(void 0);
+    Kh.push(void 0, null, !0, !1);
+    let mh = Kh.length;
 
-    function nZ(ZZ) {
-      const fZ = function(ZZ) {
-        return hZ[ZZ]
-      }(ZZ);
-      return function(ZZ) {
-        ZZ < 1028 || (hZ[ZZ] = oZ, oZ = ZZ)
-      }(ZZ), fZ
+    function wh(hh) {
+      const bh = function(hh) {
+        return Kh[hh]
+      }(hh);
+      return function(hh) {
+        hh < 1028 || (Kh[hh] = mh, mh = hh)
+      }(hh), bh
     }
-    let JZ = new TextDecoder("utf-8", {
+    let lh = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    JZ.decode();
-    const cZ = 2146435072;
-    let bZ = 0;
-    const AZ = new TextEncoder;
-    "encodeInto" in AZ || (AZ.encodeInto = function(ZZ, fZ) {
-      const QZ = AZ.encode(ZZ);
-      return fZ.set(QZ), {
-        read: ZZ.length,
-        written: QZ.length
+    lh.decode();
+    const Ch = 2146435072;
+    let ih = 0;
+    const Yh = new TextEncoder;
+    "encodeInto" in Yh || (Yh.encodeInto = function(hh, bh) {
+      const Bh = Yh.encode(hh);
+      return bh.set(Bh), {
+        read: hh.length,
+        written: Bh.length
       }
     });
-    let WZ, SZ, LZ, eZ = 0;
+    let Qh, Lh, ph, dh = 0;
 
-    function MZ(ZZ, fZ) {
-      return SZ = ZZ, LZ = ZZ.exports, WZ = fZ, qZ = null, LZ.VJCY(), LZ
+    function Ih(hh, bh) {
+      return Lh = hh, ph = hh.exports, Qh = bh, fh = null, ph.H0EG(), ph
     }
 
-    function XZ(ZZ) {
-      if (void 0 !== LZ) return LZ;
-      void 0 !== ZZ && (Object.getPrototypeOf(ZZ) === Object.prototype ? ({
-        module: ZZ
-      } = ZZ) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const fZ = NZ();
-      ZZ instanceof WebAssembly.Module || (ZZ = new WebAssembly.Module(ZZ));
-      return MZ(new WebAssembly.Instance(ZZ, fZ), ZZ)
+    function Jh(hh) {
+      if (void 0 !== ph) return ph;
+      void 0 !== hh && (Object.getPrototypeOf(hh) === Object.prototype ? ({
+        module: hh
+      } = hh) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const bh = Rh();
+      hh instanceof WebAssembly.Module || (hh = new WebAssembly.Module(hh));
+      return Ih(new WebAssembly.Instance(hh, bh), hh)
     }
-    async function dZ(ZZ) {
-      if (void 0 !== LZ) return LZ;
-      void 0 !== ZZ && (Object.getPrototypeOf(ZZ) === Object.prototype ? ({
-        module_or_path: ZZ
-      } = ZZ) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const fZ = NZ();
-      ("string" === typeof ZZ || "function" === typeof Request && ZZ instanceof Request || "function" === typeof URL && ZZ instanceof URL) && (ZZ = fetch(ZZ));
+    async function Sh(hh) {
+      if (void 0 !== ph) return ph;
+      void 0 !== hh && (Object.getPrototypeOf(hh) === Object.prototype ? ({
+        module_or_path: hh
+      } = hh) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const bh = Rh();
+      ("string" === typeof hh || "function" === typeof Request && hh instanceof Request || "function" === typeof URL && hh instanceof URL) && (hh = fetch(hh));
       const {
-        instance: QZ,
-        module: aZ
-      } = await async function(ZZ, fZ) {
-        if ("function" === typeof Response && ZZ instanceof Response) {
-          if (!ZZ.ok) throw new Error(`failed to fetch Wasm: ${ZZ.status} ${ZZ.statusText} fetching '${ZZ.url}'`);
+        instance: Bh,
+        module: xh
+      } = await async function(hh, bh) {
+        if ("function" === typeof Response && hh instanceof Response) {
+          if (!hh.ok) throw new Error(`failed to fetch Wasm: ${hh.status} ${hh.statusText} fetching '${hh.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(ZZ, fZ)
-          } catch (QZ) {
-            if (! function(ZZ) {
-                switch (ZZ) {
+            return await WebAssembly.instantiateStreaming(hh, bh)
+          } catch (Bh) {
+            if (! function(hh) {
+                switch (hh) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(ZZ.type) || "application/wasm" === ZZ.headers.get("Content-Type")) throw QZ;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", QZ)
+              }(hh.type) || "application/wasm" === hh.headers.get("Content-Type")) throw Bh;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", Bh)
           }
-          const aZ = await ZZ.arrayBuffer();
-          return await WebAssembly.instantiate(aZ, fZ)
+          const xh = await hh.arrayBuffer();
+          return await WebAssembly.instantiate(xh, bh)
         } {
-          const QZ = await WebAssembly.instantiate(ZZ, fZ);
-          return QZ instanceof WebAssembly.Instance ? {
-            instance: QZ,
-            module: ZZ
-          } : QZ
+          const Bh = await WebAssembly.instantiate(hh, bh);
+          return Bh instanceof WebAssembly.Instance ? {
+            instance: Bh,
+            module: hh
+          } : Bh
         }
-      }(await ZZ, fZ);
-      return MZ(QZ, aZ)
+      }(await hh, bh);
+      return Ih(Bh, xh)
     }
 
-    function EZ() {
-      LZ = void 0, SZ = void 0, qZ = null, hZ = new Array(1024).fill(void 0), hZ.push(void 0, null, !0, !1), oZ = hZ.length, gZ++, KZ = IZ((ZZ => LZ.XlqY(ZZ, 1)))
+    function ah() {
+      ph = void 0, Lh = void 0, fh = null, Kh = new Array(1024).fill(void 0), Kh.push(void 0, null, !0, !1), mh = Kh.length, nh++, Th = oh((hh => ph.F3ed(hh, 1)))
     }
-    var tZ = QZ(3420),
-      iZ = QZ(10848);
-    const HZ = 2;
-    class PZ extends Error {
+    var Nh = Bh(4039),
+      gh = Bh(10888);
+    const Fh = 2;
+    class sh extends Error {
       stage;
-      constructor(ZZ, fZ) {
-        super((0, tZ.r)(ZZ, fZ), {
-          cause: fZ
-        }), this.name = "BloxdRecorderWasmError", this.stage = ZZ
+      constructor(hh, bh) {
+        super((0, Nh.B)(hh, bh), {
+          cause: bh
+        }), this.name = "BloxdRecorderWasmError", this.stage = hh
       }
     }
-    let UZ = null;
-    const kZ = function(ZZ) {
-      let fZ = null,
-        QZ = null,
-        aZ = null,
-        sZ = null;
-      const GZ = async () => {
-        let QZ = null;
+    let qh = null;
+    const zh = function(hh) {
+      let bh = null,
+        Bh = null,
+        xh = null,
+        Vh = null;
+      const kh = async () => {
+        let Bh = null;
         try {
-          return QZ = fZ ??= (0, tZ.u)(ZZ.url(), (0, iZ.e)(ZZ.name, "optional")), await QZ
-        } catch (aZ) {
-          throw fZ === QZ && (fZ = null), ZZ.error((0, tZ.w)(aZ), aZ)
+          return Bh = bh ??= (0, Nh.F)(hh.url(), (0, gh.c)(hh.name, "optional")), await Bh
+        } catch (xh) {
+          throw bh === Bh && (bh = null), hh.error((0, Nh.L)(xh), xh)
         }
       };
       return {
         load: () => {
-          if (sZ) return Promise.reject(sZ);
-          if (QZ) return QZ;
-          const fZ = (async () => {
-            const fZ = await GZ();
+          if (Vh) return Promise.reject(Vh);
+          if (Bh) return Bh;
+          const bh = (async () => {
+            const bh = await kh();
             try {
-              await ZZ.init(fZ)
-            } catch (QZ) {
-              throw ZZ.error("instantiate", QZ)
+              await hh.init(bh)
+            } catch (Bh) {
+              throw hh.error("instantiate", Bh)
             }
-            return ZZ.bindings
+            return hh.bindings
           })();
-          QZ = fZ, aZ = fZ;
-          const pZ = () => {
-            aZ === fZ && (aZ = null)
+          Bh = bh, xh = bh;
+          const Oh = () => {
+            xh === bh && (xh = null)
           };
-          return fZ.then(pZ, (() => {
-            pZ(), QZ === fZ && (QZ = null)
-          })), fZ
+          return bh.then(Oh, (() => {
+            Oh(), Bh === bh && (Bh = null)
+          })), bh
         },
         prefetch: async () => {
-          sZ || QZ || await GZ()
+          Vh || Bh || await kh()
         },
-        markTrapped: fZ => (sZ ??= ZZ.error("call", fZ), sZ),
+        markTrapped: bh => (Vh ??= hh.error("call", bh), Vh),
         unload: () => {
-          sZ || !ZZ.reset || aZ || (ZZ.reset(), QZ = null)
+          Vh || !hh.reset || xh || (hh.reset(), Bh = null)
         }
       }
     }({
       name: "bloxd_wasm_recorder",
-      url: () => new QZ.U(QZ(66010)),
-      init: async ZZ => {
-        await dZ({
-          module_or_path: ZZ
-        }), UZ = rZ()
+      url: () => new Bh.U(Bh(66025)),
+      init: async hh => {
+        await Sh({
+          module_or_path: hh
+        }), qh = Zh()
       },
-      bindings: aZ,
-      error: (ZZ, fZ) => new PZ(ZZ, fZ),
+      bindings: xh,
+      error: (hh, bh) => new sh(hh, bh),
       reset: () => {
-        EZ(), UZ = null
+        ah(), qh = null
       }
     });
 
-    function VZ() {
-      return kZ.load()
+    function ch() {
+      return zh.load()
     }
 
-    function DZ() {
-      return kZ.prefetch()
+    function Dh() {
+      return zh.prefetch()
     }
 
-    function YZ(ZZ) {
-      return kZ.markTrapped(ZZ)
+    function jh(hh) {
+      return zh.markTrapped(hh)
     }
 
-    function OZ() {
-      kZ.unload()
+    function eh() {
+      zh.unload()
     }
 
-    function FZ() {
-      return UZ?.buffer.byteLength ?? 0
+    function Gh() {
+      return qh?.buffer.byteLength ?? 0
     }
   },
-  10848: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => pZ
+  10888: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Oh
     });
-    var aZ = QZ(3420);
-    const sZ = {
-      bloxd_wasm: () => "caa608396c8713548fbee8c29eca1e89d158f93c91387b98316a0e3bd5e622f7",
-      bloxd_wasm_client: () => "227b6033f90ad701e7716d760b9899e39e169ea43d59169be86b702d5f6f6fa1",
-      bloxd_wasm_workers: () => "13d1b5bd74498a4f4658b13f1b15cd24229c4c121a65725b967801f2c222a35f",
-      bloxd_wasm_models: () => "f7bdd875d7da1ffc88bffad5ab9bf1739a92fa2f4c41b4eccce212df5421fa3f",
-      bloxd_wasm_webgpu: () => "4b5bef39f1af9abd9e4474b48e532ae9079dd9eb1229f2d00c7c9f5a8af35e93",
-      bloxd_wasm_webgl: () => "7cf8853d09e725cf5cdca0347af4ea7f9acd42044f665d3ed7ba89e2d266279d",
-      bloxd_wasm_webgl1: () => "f4adeeb98fa60142263662f49db9e949d5ecf80c7391d0668c03d87c773bf35a",
-      bloxd_wasm_replay: () => "de6678c325b6ad1335c5fd78d00fa910ddca668b800c09525a00cb58c1ed141a",
-      bloxd_wasm_recorder: () => "fe24e1d9a8376a4aceb2be117f2a693e4097d1c8244ec248d1a59bc71014051a",
-      bloxd_wasm_anim: () => "6496e2359def597aa67f0598f7cff6c46d4d24974702936dac36bfab25870b34",
-      bloxd_wasm_textures: () => "be9c33776a389a8ba8ce19aa39e46af820ace291db1215d79d6fee9a8669fd61",
-      bloxd_wasm_shader_pack: () => "1e290de9bd3b6b98b58140f12feb69bcbbe4db3d3b3ab968e9f56555e5c54009"
+    var xh = Bh(4039);
+    const Vh = {
+      bloxd_wasm: () => "f3a0cb5b65978d6a5b81c33463cfa84e7848be6337498e9eb1fed6b4906e1cbb",
+      bloxd_wasm_client: () => "1ad084aa2782ff2dfc6a27e837e4462ccd3267a2b6ca1c85b94c4744c2bf48c6",
+      bloxd_wasm_workers: () => "318fa6f5eef158ef63c9cfa23340fe0e412ef8ea1a144a43e2b99b05a11bcf40",
+      bloxd_wasm_models: () => "9936a6f874235bc422b2869b6b50a92eca8b2f498dfe1b6f9900e69d404d9fea",
+      bloxd_wasm_webgpu: () => "4e8d2ea538cc18875d6149e1f0e8681f56fe2d2b1c72261698da3c5abbdd903d",
+      bloxd_wasm_webgl: () => "b36e61e9c24fb3af4080ab2a146a40643a7c7e87cb3ff1c7391af7b73bad02cd",
+      bloxd_wasm_webgl1: () => "8dc1751b8ccfc80e7ba53d3f036e63194ecda975663f9ed6d92798e320fb5d3b",
+      bloxd_wasm_replay: () => "854a75fb4c5e84aa1d430cb33a5dc9d113d2fd877107b642b6e80374291cdbfe",
+      bloxd_wasm_recorder: () => "f43902b686ce39ea6e9d8037ab2eb7bf24f9d0686bdfd310e51a59413d92cf59",
+      bloxd_wasm_anim: () => "8de4fab54e03dcafa49eff076c407aeeaee2017b44bb262085860a7ba3fe70da",
+      bloxd_wasm_textures: () => "91fdbcab2f77381a55639cb21824888820bbdba54523b2d4c03fc00edef11900",
+      bloxd_wasm_shader_pack: () => "cbdbbe832300b9b2a79f910c7ae033666cfc49e860e9004a177cea17570c1d20"
     };
-    var GZ = QZ(8099);
+    var kh = Bh(8124);
 
-    function pZ(ZZ, fZ) {
-      const QZ = Object.prototype.hasOwnProperty.call(sZ, ZZ) ? sZ[ZZ]() : void 0;
-      if (void 0 !== QZ) return {
-        sha256: QZ,
+    function Oh(hh, bh) {
+      const Bh = Object.prototype.hasOwnProperty.call(Vh, hh) ? Vh[hh]() : void 0;
+      if (void 0 !== Bh) return {
+        sha256: Bh,
         onMismatch: () => {
-          (0, GZ.p)(ZZ, fZ)
+          (0, kh.j)(hh, bh)
         },
         onReloaded: () => {
-          (0, GZ.p)(ZZ, "reload")
+          (0, kh.j)(hh, "reload")
         }
       };
-      throw new aZ.h(`${ZZ} has no release digest, so this build refuses it`)
+      throw new xh.f(`${hh} has no release digest, so this build refuses it`)
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

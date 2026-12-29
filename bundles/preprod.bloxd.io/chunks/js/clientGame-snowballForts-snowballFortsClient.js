@@ -1,79 +1,79 @@
 export const id = 34;
 export const ids = [34];
 export const modules = {
-  40020: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => sZ
+  39978: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => Vh
     });
-    var aZ = QZ(74);
+    var xh = Bh(52);
 
-    function sZ(ZZ, fZ) {
-      (0, aZ.useLayoutEffect)((() => {
-        if (!fZ) return;
-        const QZ = document.documentElement.classList;
-        return QZ.add(ZZ), () => {
-          QZ.remove(ZZ)
+    function Vh(hh, bh) {
+      (0, xh.useLayoutEffect)((() => {
+        if (!bh) return;
+        const Bh = document.documentElement.classList;
+        return Bh.add(hh), () => {
+          Bh.remove(hh)
         }
-      }), [ZZ, fZ])
+      }), [hh, bh])
     }
   },
-  66455: (ZZ, fZ, QZ) => {
-    function aZ(ZZ, fZ, QZ) {
-      var aZ;
+  66420: (hh, bh, Bh) => {
+    function xh(hh, bh, Bh) {
+      var xh;
       const {
-        width: sZ,
-        height: GZ
-      } = QZ, pZ = null !== (aZ = ZZ.text) && void 0 !== aZ ? aZ : ZZ, yZ = (pZ.x / 100 - .5) * sZ, rZ = (pZ.y / 100 - .5) * GZ, NZ = sZ / 2 - fZ.x;
-      if (null !== ZZ.text && Math.abs(yZ) <= NZ && rZ >= fZ.top - GZ / 2 && rZ <= GZ / 2 - fZ.bottom) return {
-        x: pZ.x,
-        y: pZ.y
+        width: Vh,
+        height: kh
+      } = Bh, Oh = null !== (xh = hh.text) && void 0 !== xh ? xh : hh, vh = (Oh.x / 100 - .5) * Vh, Zh = (Oh.y / 100 - .5) * kh, Rh = Vh / 2 - bh.x;
+      if (null !== hh.text && Math.abs(vh) <= Rh && Zh >= bh.top - kh / 2 && Zh <= kh / 2 - bh.bottom) return {
+        x: Oh.x,
+        y: Oh.y
       };
-      const gZ = Math.min(0 === yZ ? 1 / 0 : NZ / Math.abs(yZ), rZ > 0 ? (GZ / 2 - fZ.bottom) / rZ : rZ < 0 ? (fZ.top - GZ / 2) / rZ : 1 / 0);
-      return !Number.isFinite(gZ) || gZ < 0 ? {
+      const nh = Math.min(0 === vh ? 1 / 0 : Rh / Math.abs(vh), Zh > 0 ? (kh / 2 - bh.bottom) / Zh : Zh < 0 ? (bh.top - kh / 2) / Zh : 1 / 0);
+      return !Number.isFinite(nh) || nh < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + yZ * gZ / sZ * 100,
-        y: 50 + rZ * gZ / GZ * 100
+        x: 50 + vh * nh / Vh * 100,
+        y: 50 + Zh * nh / kh * 100
       }
     }
-    QZ.d(fZ, {
-      d: () => aZ
+    Bh.d(bh, {
+      d: () => xh
     })
   },
-  66817: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      default: () => lf
+  66767: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      default: () => Pb
     });
-    let aZ = function(ZZ) {
-      return ZZ[ZZ.Info = 0] = "Info", ZZ[ZZ.Own = 1] = "Own", ZZ[ZZ.Present = 2] = "Present", ZZ[ZZ.Urgent = 3] = "Urgent", ZZ
+    let xh = function(hh) {
+      return hh[hh.Info = 0] = "Info", hh[hh.Own = 1] = "Own", hh[hh.Present = 2] = "Present", hh[hh.Urgent = 3] = "Urgent", hh
     }({});
-    const sZ = ["buildHint", "hutThrow", "cantCross", "buildOnYourSide", "friendFrozen", "warmGot"],
-      GZ = 2.5,
-      pZ = 1500,
-      yZ = {
+    const Vh = ["buildHint", "hutThrow", "cantCross", "buildOnYourSide", "friendFrozen", "warmGot"],
+      kh = 2.5,
+      Oh = 1500,
+      vh = {
         jingle: 3,
         scatter: 2,
         reindeer: 0,
         mistletoe: 0
       };
-    var rZ = QZ(74),
-      NZ = QZ(4607),
-      gZ = QZ(66547),
-      IZ = QZ(66555),
-      CZ = QZ(1360),
-      KZ = QZ.n(CZ),
-      vZ = QZ(42900),
-      uZ = QZ(1509),
-      qZ = QZ(7076),
-      zZ = QZ(1900),
-      hZ = QZ(40020),
-      oZ = QZ(42908),
-      nZ = QZ(23),
-      JZ = QZ(34),
-      cZ = QZ(66083);
-    const bZ = 180,
-      AZ = {
+    var Zh = Bh(52),
+      Rh = Bh(4905),
+      nh = Bh(66506),
+      oh = Bh(66515),
+      Wh = Bh(1326),
+      Th = Bh.n(Wh),
+      Hh = Bh(42840),
+      th = Bh(1467),
+      fh = Bh(7145),
+      Xh = Bh(1910),
+      Kh = Bh(39978),
+      mh = Bh(42848),
+      wh = Bh(23),
+      lh = Bh(34),
+      Ch = Bh(66090);
+    const ih = 180,
+      Yh = {
         big: null,
         lastBigAt: -1 / 0,
         plate: null,
@@ -81,80 +81,80 @@ export const modules = {
         waiting: []
       };
 
-    function WZ(ZZ, fZ, QZ) {
-      const [, , ...aZ] = ZZ;
-      return [fZ, QZ, ...aZ]
+    function Qh(hh, bh, Bh) {
+      const [, , ...xh] = hh;
+      return [bh, Bh, ...xh]
     }
 
-    function SZ(ZZ, fZ, QZ) {
-      const aZ = JSON.stringify(fZ.wire[1]),
-        sZ = ZZ.waiting.filter((ZZ => JSON.stringify(ZZ.wire[1]) !== aZ)),
-        GZ = fZ.wire[5],
-        pZ = sZ.findIndex((ZZ => ZZ.wire[5] < GZ)),
-        yZ = -1 === pZ ? [...sZ, fZ] : [...sZ.slice(0, pZ), fZ, ...sZ.slice(pZ)];
-      if (yZ.length > 4) {
-        const ZZ = yZ[yZ.length - 1].wire[5];
-        yZ.splice(yZ.findIndex((fZ => fZ.wire[5] === ZZ)), 1)
+    function Lh(hh, bh, Bh) {
+      const xh = JSON.stringify(bh.wire[1]),
+        Vh = hh.waiting.filter((hh => JSON.stringify(hh.wire[1]) !== xh)),
+        kh = bh.wire[5],
+        Oh = Vh.findIndex((hh => hh.wire[5] < kh)),
+        vh = -1 === Oh ? [...Vh, bh] : [...Vh.slice(0, Oh), bh, ...Vh.slice(Oh)];
+      if (vh.length > 4) {
+        const hh = vh[vh.length - 1].wire[5];
+        vh.splice(vh.findIndex((bh => bh.wire[5] === hh)), 1)
       }
       const {
-        plate: rZ
-      } = ZZ, NZ = null !== rZ && rZ.until > QZ ? {
-        ...rZ,
-        until: Math.max(QZ, Math.min(rZ.until, ZZ.plateShownAt + 1800))
-      } : rZ;
+        plate: Zh
+      } = hh, Rh = null !== Zh && Zh.until > Bh ? {
+        ...Zh,
+        until: Math.max(Bh, Math.min(Zh.until, hh.plateShownAt + 1800))
+      } : Zh;
       return {
-        ...ZZ,
-        plate: NZ,
-        waiting: yZ
+        ...hh,
+        plate: Rh,
+        waiting: vh
       }
     }
 
-    function LZ(ZZ, fZ) {
-      let QZ = ZZ;
-      if (QZ.big && fZ >= QZ.big.until + bZ && (QZ = {
-          ...QZ,
+    function ph(hh, bh) {
+      let Bh = hh;
+      if (Bh.big && bh >= Bh.big.until + ih && (Bh = {
+          ...Bh,
           big: null
-        }), QZ.plate && fZ < QZ.plate.until + bZ) return QZ;
-      const aZ = QZ.waiting.filter((ZZ => fZ - ZZ.at < 8e3));
-      if (0 === aZ.length) return null === QZ.plate && 0 === QZ.waiting.length ? QZ : {
-        ...QZ,
+        }), Bh.plate && bh < Bh.plate.until + ih) return Bh;
+      const xh = Bh.waiting.filter((hh => bh - hh.at < 8e3));
+      if (0 === xh.length) return null === Bh.plate && 0 === Bh.waiting.length ? Bh : {
+        ...Bh,
         plate: null,
         waiting: []
       };
-      const [sZ, ...GZ] = aZ, pZ = GZ.length > 0 ? Math.min(sZ.wire[3], 1800) : sZ.wire[3];
+      const [Vh, ...kh] = xh, Oh = kh.length > 0 ? Math.min(Vh.wire[3], 1800) : Vh.wire[3];
       return {
-        ...QZ,
+        ...Bh,
         plate: {
-          ...sZ,
-          until: fZ + pZ
+          ...Vh,
+          until: bh + Oh
         },
-        plateShownAt: fZ,
-        waiting: GZ
+        plateShownAt: bh,
+        waiting: kh
       }
     }
-    const eZ = "fortsRoundChanged",
-      MZ = "fortsSelfChanged",
-      XZ = "fortsToastChanged",
-      dZ = "fortsMarkersChanged",
-      EZ = "fortsRoundEndChanged",
-      tZ = "fortsFrozenByChanged",
-      iZ = "fortsItemChanged",
-      HZ = "fortsBoardChanged",
-      PZ = "fortsIntroChanged",
-      UZ = ["", !1, 0, 0, [], null],
-      kZ = "snowballFortsHintsSeen";
+    const dh = "fortsRoundChanged",
+      Ih = "fortsSelfChanged",
+      Jh = "fortsToastChanged",
+      Sh = "fortsMarkersChanged",
+      ah = "fortsRoundEndChanged",
+      Nh = "fortsFrozenByChanged",
+      gh = "fortsItemChanged",
+      Fh = "fortsBoardChanged",
+      sh = "fortsIntroChanged",
+      qh = ["", !1, 0, 0, [], null],
+      zh = "snowballFortsHintsSeen";
 
-    function VZ() {
-      var ZZ;
-      return null !== (ZZ = JZ.j.getItem(kZ)) && void 0 !== ZZ ? ZZ : []
+    function ch() {
+      var hh;
+      return null !== (hh = lh.e.getItem(zh)) && void 0 !== hh ? hh : []
     }
 
-    function DZ(ZZ) {
-      var fZ;
-      const QZ = ZZ[1][0];
-      return null !== (fZ = sZ.find((ZZ => ZZ === QZ))) && void 0 !== fZ ? fZ : null
+    function Dh(hh) {
+      var bh;
+      const Bh = hh[1][0];
+      return null !== (bh = Vh.find((hh => hh === Bh))) && void 0 !== bh ? bh : null
     }
-    class YZ {
+    class jh {
       constructor() {
         this.round = {
           wire: ["none"],
@@ -165,7 +165,7 @@ export const modules = {
           frozenMs: 1,
           thawing: !1,
           protectedEndsAt: 0
-        }, this.toasts = AZ, this.intro = {
+        }, this.toasts = Yh, this.intro = {
           map: "",
           isNew: !1,
           modifier: "",
@@ -181,154 +181,154 @@ export const modules = {
           endsAt: 0,
           ms: 1
         }, this.board = {
-          wire: UZ,
+          wire: qh,
           startsAt: 0
         }, this.toastKey = 0, this.moveKey = 0, this.moveAt = 0, this.toastTimer = 0
       }
-      receiveRound(ZZ) {
-        const fZ = "round" === ZZ[0] && "starting" !== ZZ[5] ? (0, cZ.b)(ZZ[4], this.round.endsAt) : 0;
+      receiveRound(hh) {
+        const bh = "round" === hh[0] && "starting" !== hh[5] ? (0, Ch.e)(hh[4], this.round.endsAt) : 0;
         this.round = {
-          wire: ZZ,
-          endsAt: fZ,
-          move: this.lineMove(ZZ)
-        }, "round" === ZZ[0] && "none" !== this.roundEnd.wire[0] && this.receiveRoundEnd(["none"]), "none" === ZZ[0] && this.receiveBoard(UZ), nZ.l.jI(eZ, this.round, !0)
+          wire: hh,
+          endsAt: bh,
+          move: this.lineMove(hh)
+        }, "round" === hh[0] && "none" !== this.roundEnd.wire[0] && this.receiveRoundEnd(["none"]), "none" === hh[0] && this.receiveBoard(qh), wh.i.OW(dh, this.round, !0)
       }
-      lineMove(ZZ) {
-        const fZ = this.round.wire;
-        if ("round" !== ZZ[0] || "starting" === ZZ[5]) return null;
-        if ("round" !== fZ[0] || "starting" === fZ[5] || fZ[2] === ZZ[2]) return this.round.move;
-        const QZ = ZZ[2] - fZ[2],
-          aZ = QZ > 0 ? "Ice" : "Snow",
-          sZ = Math.abs(QZ),
-          GZ = performance.now(),
-          pZ = this.round.move,
-          yZ = (null === pZ || void 0 === pZ ? void 0 : pZ.gainer) === aZ && GZ - this.moveAt < 100;
-        return this.moveAt = GZ, {
-          gainer: aZ,
-          rows: yZ ? pZ.rows + sZ : sZ,
+      lineMove(hh) {
+        const bh = this.round.wire;
+        if ("round" !== hh[0] || "starting" === hh[5]) return null;
+        if ("round" !== bh[0] || "starting" === bh[5] || bh[2] === hh[2]) return this.round.move;
+        const Bh = hh[2] - bh[2],
+          xh = Bh > 0 ? "Ice" : "Snow",
+          Vh = Math.abs(Bh),
+          kh = performance.now(),
+          Oh = this.round.move,
+          vh = (null === Oh || void 0 === Oh ? void 0 : Oh.gainer) === xh && kh - this.moveAt < 100;
+        return this.moveAt = kh, {
+          gainer: xh,
+          rows: vh ? Oh.rows + Vh : Vh,
           key: ++this.moveKey
         }
       }
-      receiveSelf(ZZ) {
-        let [, , fZ, QZ, aZ] = ZZ;
-        const sZ = performance.now(),
-          GZ = this.self.frozenEndsAt > sZ;
+      receiveSelf(hh) {
+        let [, , bh, Bh, xh] = hh;
+        const Vh = performance.now(),
+          kh = this.self.frozenEndsAt > Vh;
         this.self = {
-          frozenEndsAt: fZ > 0 ? sZ + fZ : 0,
-          frozenMs: fZ > 0 ? GZ ? this.self.frozenMs : fZ : 1,
-          thawing: QZ,
-          protectedEndsAt: aZ > 0 ? sZ + aZ : 0
-        }, nZ.l.jI(MZ, this.self, !0)
+          frozenEndsAt: bh > 0 ? Vh + bh : 0,
+          frozenMs: bh > 0 ? kh ? this.self.frozenMs : bh : 1,
+          thawing: Bh,
+          protectedEndsAt: xh > 0 ? Vh + xh : 0
+        }, wh.i.OW(Ih, this.self, !0)
       }
-      receiveToast(ZZ) {
-        const fZ = this.unseenOnly(ZZ);
-        fZ && this.setToasts(function(ZZ, fZ, QZ, sZ) {
-          const GZ = {
-            wire: fZ,
-            key: QZ,
-            at: sZ,
-            until: sZ + fZ[3]
+      receiveToast(hh) {
+        const bh = this.unseenOnly(hh);
+        bh && this.setToasts(function(hh, bh, Bh, Vh) {
+          const kh = {
+            wire: bh,
+            key: Bh,
+            at: Vh,
+            until: Vh + bh[3]
           };
-          if ("big" === fZ[0]) {
-            if (fZ[5] === aZ.Urgent || sZ - ZZ.lastBigAt >= 15e3) {
+          if ("big" === bh[0]) {
+            if (bh[5] === xh.Urgent || Vh - hh.lastBigAt >= 15e3) {
               const {
-                big: fZ
-              } = ZZ;
-              return LZ({
-                ...null !== fZ && fZ.until - sZ > fZ.wire[3] / 2 && fZ.wire[5] !== aZ.Urgent ? SZ(ZZ, {
-                  ...fZ,
-                  at: sZ,
-                  wire: WZ(fZ.wire, "plate", fZ.wire[1])
-                }, sZ) : ZZ,
-                big: GZ,
-                lastBigAt: sZ
-              }, sZ)
+                big: bh
+              } = hh;
+              return ph({
+                ...null !== bh && bh.until - Vh > bh.wire[3] / 2 && bh.wire[5] !== xh.Urgent ? Lh(hh, {
+                  ...bh,
+                  at: Vh,
+                  wire: Qh(bh.wire, "plate", bh.wire[1])
+                }, Vh) : hh,
+                big: kh,
+                lastBigAt: Vh
+              }, Vh)
             }
-            return LZ(SZ(ZZ, {
-              ...GZ,
-              wire: WZ(fZ, "plate", fZ[1])
-            }, sZ), sZ)
+            return ph(Lh(hh, {
+              ...kh,
+              wire: Qh(bh, "plate", bh[1])
+            }, Vh), Vh)
           }
-          return LZ(SZ(ZZ, GZ, sZ), sZ)
-        }(this.toasts, fZ, ++this.toastKey, performance.now()))
+          return ph(Lh(hh, kh, Vh), Vh)
+        }(this.toasts, bh, ++this.toastKey, performance.now()))
       }
-      receiveIntro(ZZ) {
-        let [fZ, QZ, aZ, sZ] = ZZ;
+      receiveIntro(hh) {
+        let [bh, Bh, xh, Vh] = hh;
         this.intro = {
-          map: fZ,
-          isNew: QZ,
-          modifier: aZ,
+          map: bh,
+          isNew: Bh,
+          modifier: xh,
           key: this.intro.key + 1,
-          until: performance.now() + sZ
-        }, nZ.l.jI(PZ, this.intro, !0)
+          until: performance.now() + Vh
+        }, wh.i.OW(sh, this.intro, !0)
       }
-      receiveMarkers(ZZ) {
-        this.markers = ZZ, this.markersAt = performance.now(), nZ.l.jI(dZ, this.markers, !0)
+      receiveMarkers(hh) {
+        this.markers = hh, this.markersAt = performance.now(), wh.i.OW(Sh, this.markers, !0)
       }
-      receiveRoundEnd(ZZ) {
-        const fZ = "roundEnd" === ZZ[0] ? performance.now() + ZZ[6] : 0;
+      receiveRoundEnd(hh) {
+        const bh = "roundEnd" === hh[0] ? performance.now() + hh[6] : 0;
         this.roundEnd = {
-          wire: ZZ,
+          wire: hh,
           key: this.roundEnd.key + 1,
-          closesAt: fZ
-        }, nZ.l.jI(EZ, this.roundEnd, !0)
+          closesAt: bh
+        }, wh.i.OW(ah, this.roundEnd, !0)
       }
-      receiveItem(ZZ) {
-        let [fZ, QZ, aZ, sZ] = ZZ;
+      receiveItem(hh) {
+        let [bh, Bh, xh, Vh] = hh;
         this.item = {
-          item: fZ,
-          charges: QZ,
-          endsAt: performance.now() + aZ,
-          ms: Math.max(1, sZ)
-        }, nZ.l.jI(iZ, this.item, !0)
+          item: bh,
+          charges: Bh,
+          endsAt: performance.now() + xh,
+          ms: Math.max(1, Vh)
+        }, wh.i.OW(gh, this.item, !0)
       }
-      receiveBoard(ZZ) {
+      receiveBoard(hh) {
         this.board = {
-          wire: ZZ,
-          startsAt: (0, cZ.b)(ZZ[2], this.board.startsAt)
-        }, nZ.l.jI(HZ, this.board, !0)
+          wire: hh,
+          startsAt: (0, Ch.e)(hh[2], this.board.startsAt)
+        }, wh.i.OW(Fh, this.board, !0)
       }
-      receiveFrozenBy(ZZ) {
-        this.frozenBy = ZZ, nZ.l.jI(tZ, this.frozenBy, !0)
+      receiveFrozenBy(hh) {
+        this.frozenBy = hh, wh.i.OW(Nh, this.frozenBy, !0)
       }
-      unseenOnly(ZZ) {
-        const fZ = DZ(ZZ);
-        return fZ && VZ().includes(fZ) ? "warmGot" === fZ ? WZ(ZZ, ZZ[0], ["warmReady"]) : null : ZZ
+      unseenOnly(hh) {
+        const bh = Dh(hh);
+        return bh && ch().includes(bh) ? "warmGot" === bh ? Qh(hh, hh[0], ["warmReady"]) : null : hh
       }
       dispose() {
         window.clearTimeout(this.toastTimer)
       }
-      setToasts(ZZ) {
-        var fZ;
+      setToasts(hh) {
+        var bh;
         window.clearTimeout(this.toastTimer);
         const {
-          plate: QZ
-        } = ZZ;
-        QZ && QZ.key !== (null === (fZ = this.toasts.plate) || void 0 === fZ ? void 0 : fZ.key) && function(ZZ) {
-          const fZ = DZ(ZZ),
-            QZ = VZ();
-          fZ && !QZ.includes(fZ) && JZ.j.setItem(kZ, [...QZ, fZ])
-        }(QZ.wire), ZZ !== this.toasts && (this.toasts = ZZ, nZ.l.jI(XZ, this.toasts, !0));
-        const aZ = function(ZZ) {
-          const fZ = [ZZ.big, ZZ.plate].filter((ZZ => null !== ZZ)).map((ZZ => ZZ.until + bZ));
-          return fZ.length > 0 ? Math.min(...fZ) : null
-        }(ZZ);
-        null !== aZ && (this.toastTimer = window.setTimeout((() => {
-          this.setToasts(LZ(this.toasts, performance.now()))
-        }), Math.max(0, aZ - performance.now())))
+          plate: Bh
+        } = hh;
+        Bh && Bh.key !== (null === (bh = this.toasts.plate) || void 0 === bh ? void 0 : bh.key) && function(hh) {
+          const bh = Dh(hh),
+            Bh = ch();
+          bh && !Bh.includes(bh) && lh.e.setItem(zh, [...Bh, bh])
+        }(Bh.wire), hh !== this.toasts && (this.toasts = hh, wh.i.OW(Jh, this.toasts, !0));
+        const xh = function(hh) {
+          const bh = [hh.big, hh.plate].filter((hh => null !== hh)).map((hh => hh.until + ih));
+          return bh.length > 0 ? Math.min(...bh) : null
+        }(hh);
+        null !== xh && (this.toastTimer = window.setTimeout((() => {
+          this.setToasts(ph(this.toasts, performance.now()))
+        }), Math.max(0, xh - performance.now())))
       }
     }
-    const OZ = {
+    const eh = {
         Ice: "snowballFortsHud:teamIce",
         Snow: "snowballFortsHud:teamSnow"
       },
-      FZ = {
+      Gh = {
         jingle: "snowballFortsHud:itemJingle",
         reindeer: "snowballFortsHud:itemReindeer",
         mistletoe: "snowballFortsHud:itemMistletoe",
         scatter: "snowballFortsHud:itemScatter"
       },
-      TZ = {
+      yh = {
         elfSpeed: {
           name: "snowballFortsHud:modifierElfSpeed",
           detail: "snowballFortsHud:modifierElfSpeedDetail"
@@ -342,7 +342,7 @@ export const modules = {
           detail: "snowballFortsHud:modifierCratePartyDetail"
         }
       },
-      RZ = {
+      Ph = {
         snowdrift: {
           title: "snowballFortsHud:momentSnowdrift",
           detail: "snowballFortsHud:momentSnowdriftDetail"
@@ -412,7 +412,7 @@ export const modules = {
           detail: "snowballFortsHud:momentIcebergDetail"
         }
       },
-      mZ = {
+      rh = {
         throw: ["snowballFortsHud:toastThrow", ""],
         blizzard: ["snowballFortsHud:toastBlizzard", "snowballFortsHud:toastBlizzardDetail"],
         suddenDeath: ["snowballFortsHud:toastSuddenDeath", "snowballFortsHud:toastSuddenDeathDetail"],
@@ -430,12 +430,12 @@ export const modules = {
         warmWhere: ["snowballFortsHud:toastWarmWhere", "snowballFortsHud:toastWarmWhereDetail"],
         nextRoundSoon: ["snowballFortsHud:toastNextRoundSoon", "snowballFortsHud:toastNextRoundSoonDetail"]
       },
-      lZ = {
+      Uh = {
         itemRanOut: "snowballFortsHud:toastItemRanOut",
         itemLost: "snowballFortsHud:toastItemLost",
         itemEmpty: "snowballFortsHud:toastItemEmpty"
       },
-      xZ = {
+      Ah = {
         thawedYou: ["snowballFortsHud:toastThawedYou", "snowballFortsHud:toastBackInFight"],
         warmThawedYou: ["snowballFortsHud:toastWarmThawedYou", "snowballFortsHud:toastBackInFight"],
         mistletoeThawedYou: ["snowballFortsHud:toastMistletoeThawedYou", "snowballFortsHud:toastBackInFight"],
@@ -443,79 +443,79 @@ export const modules = {
         yourWarmThawed: ["snowballFortsHud:toastYourWarmThawed", "snowballFortsHud:toastTeamwork"]
       };
 
-    function wZ(ZZ) {
-      return ZZ.length > 12 ? `${ZZ.slice(0,12)}\u2026` : ZZ
+    function Mh(hh) {
+      return hh.length > 12 ? `${hh.slice(0,12)}\u2026` : hh
     }
-    var jZ = QZ(1395);
+    var Eh = Bh(1364);
 
-    function BZ(ZZ) {
+    function uh(hh) {
       let {
-        className: fZ
-      } = ZZ;
-      return (0, jZ.jsx)("svg", {
-        className: fZ,
+        className: bh
+      } = hh;
+      return (0, Eh.jsx)("svg", {
+        className: bh,
         viewBox: "-12 -12 24 24",
         "aria-hidden": !0,
-        children: (0, jZ.jsx)("g", {
+        children: (0, Eh.jsx)("g", {
           stroke: "currentColor",
           strokeWidth: "2.2",
           strokeLinecap: "round",
           fill: "none",
-          children: [0, 60, 120].map((ZZ => (0, jZ.jsxs)("g", {
-            transform: `rotate(${ZZ})`,
-            children: [(0, jZ.jsx)("line", {
+          children: [0, 60, 120].map((hh => (0, Eh.jsxs)("g", {
+            transform: `rotate(${hh})`,
+            children: [(0, Eh.jsx)("line", {
               x1: "0",
               y1: "-10",
               x2: "0",
               y2: "10"
-            }), (0, jZ.jsx)("polyline", {
+            }), (0, Eh.jsx)("polyline", {
               points: "-3,-8 0,-5 3,-8"
-            }), (0, jZ.jsx)("polyline", {
+            }), (0, Eh.jsx)("polyline", {
               points: "-3,8 0,5 3,8"
             })]
-          }, ZZ)))
+          }, hh)))
         })
       })
     }
 
-    function Zf(ZZ) {
+    function hb(hh) {
       let {
-        className: fZ
-      } = ZZ;
-      return (0, jZ.jsxs)("svg", {
-        className: fZ,
+        className: bh
+      } = hh;
+      return (0, Eh.jsxs)("svg", {
+        className: bh,
         viewBox: "0 0 24 28",
         "aria-hidden": !0,
-        children: [(0, jZ.jsx)("circle", {
+        children: [(0, Eh.jsx)("circle", {
           cx: "12",
           cy: "19",
           r: "7.5",
           fill: "currentColor"
-        }), (0, jZ.jsx)("circle", {
+        }), (0, Eh.jsx)("circle", {
           cx: "12",
           cy: "8.5",
           r: "5",
           fill: "currentColor"
-        }), (0, jZ.jsx)("rect", {
+        }), (0, Eh.jsx)("rect", {
           x: "7",
           y: "1",
           width: "10",
           height: "3",
           fill: "#2b2f3a"
-        }), (0, jZ.jsx)("circle", {
+        }), (0, Eh.jsx)("circle", {
           cx: "10.2",
           cy: "8",
           r: "0.9",
           fill: "#2b2f3a"
-        }), (0, jZ.jsx)("circle", {
+        }), (0, Eh.jsx)("circle", {
           cx: "13.8",
           cy: "8",
           r: "0.9",
           fill: "#2b2f3a"
-        }), (0, jZ.jsx)("path", {
+        }), (0, Eh.jsx)("path", {
           d: "M12 9.5 L16.5 10.6 L12 11.1 Z",
           fill: "#f08a24"
-        }), (0, jZ.jsx)("rect", {
+        }), (0, Eh.jsx)("rect", {
           x: "6.5",
           y: "12.6",
           width: "11",
@@ -525,48 +525,48 @@ export const modules = {
       })
     }
 
-    function ff(ZZ) {
+    function bb(hh) {
       let {
-        className: fZ
-      } = ZZ;
-      return (0, jZ.jsxs)("svg", {
-        className: fZ,
+        className: bh
+      } = hh;
+      return (0, Eh.jsxs)("svg", {
+        className: bh,
         viewBox: "0 0 24 24",
         "aria-hidden": !0,
-        children: [(0, jZ.jsx)("rect", {
+        children: [(0, Eh.jsx)("rect", {
           x: "3",
           y: "9",
           width: "18",
           height: "13",
           fill: "#d7263d"
-        }), (0, jZ.jsx)("rect", {
+        }), (0, Eh.jsx)("rect", {
           x: "2",
           y: "6",
           width: "20",
           height: "4.5",
           fill: "#e63b50"
-        }), (0, jZ.jsx)("rect", {
+        }), (0, Eh.jsx)("rect", {
           x: "10.5",
           y: "6",
           width: "3",
           height: "16",
           fill: "#ffd34d"
-        }), (0, jZ.jsx)("path", {
+        }), (0, Eh.jsx)("path", {
           d: "M12 6 C9 1 4.5 3 7 6 Z M12 6 C15 1 19.5 3 17 6 Z",
           fill: "#ffd34d"
         })]
       })
     }
 
-    function Qf(ZZ) {
+    function Bb(hh) {
       let {
-        className: fZ
-      } = ZZ;
-      return (0, jZ.jsx)("svg", {
-        className: fZ,
+        className: bh
+      } = hh;
+      return (0, Eh.jsx)("svg", {
+        className: bh,
         viewBox: "0 0 24 24",
         "aria-hidden": !0,
-        children: (0, jZ.jsx)("path", {
+        children: (0, Eh.jsx)("path", {
           d: "M12 2 L14.9 8.6 L22 9.3 L16.6 14 L18.2 21 L12 17.3 L5.8 21 L7.4 14 L2 9.3 L9.1 8.6 Z",
           fill: "#ffd23f",
           stroke: "#12202e",
@@ -575,12 +575,12 @@ export const modules = {
         })
       })
     }
-    const af = {
+    const xb = {
         victory: "snowballFortsHud:victory",
         defeat: "snowballFortsHud:defeat",
         draw: "snowballFortsHud:draw"
       },
-      sf = {
+      Vb = {
         freezer: {
           title: "snowballFortsHud:topFreezer",
           count: "snowballFortsHud:freezes"
@@ -590,141 +590,141 @@ export const modules = {
           count: "snowballFortsHud:thaws"
         }
       },
-      Gf = (0, rZ.memo)((function(ZZ) {
+      kb = (0, Zh.memo)((function(hh) {
         let {
-          store: fZ
-        } = ZZ;
+          store: bh
+        } = hh;
         const {
-          t: QZ
-        } = (0, uZ.J)(), aZ = (0, zZ.k)(EZ, fZ.roundEnd), sZ = Math.max(0, Math.ceil((0, oZ.f)(aZ.closesAt))), {
-          wire: GZ
-        } = aZ, pZ = "roundEnd" === GZ[0];
-        if ((0, hZ.b)("FortsStateRoundOver", pZ), !pZ) return null;
-        const [, yZ, rZ, NZ, gZ, IZ, , CZ, vZ, qZ] = GZ, nZ = function(ZZ, fZ) {
-          let [, , QZ, aZ, sZ, , , , , , GZ] = fZ;
-          if (!QZ) return "suddenDeathTime" === GZ ? ZZ("snowballFortsHud:decidedLevel") : "";
-          const pZ = ZZ(OZ[QZ]),
-            yZ = ZZ(OZ["Ice" === QZ ? "Snow" : "Ice"]),
-            rZ = "Ice" === QZ ? aZ : sZ - aZ;
-          switch (GZ) {
+          t: Bh
+        } = (0, th.D)(), xh = (0, Xh.i)(ah, bh.roundEnd), Vh = Math.max(0, Math.ceil((0, mh.h)(xh.closesAt))), {
+          wire: kh
+        } = xh, Oh = "roundEnd" === kh[0];
+        if ((0, Kh.b)("FortsStateRoundOver", Oh), !Oh) return null;
+        const [, vh, Zh, Rh, nh, oh, , Wh, Hh, fh] = kh, wh = function(hh, bh) {
+          let [, , Bh, xh, Vh, , , , , , kh] = bh;
+          if (!Bh) return "suddenDeathTime" === kh ? hh("snowballFortsHud:decidedLevel") : "";
+          const Oh = hh(eh[Bh]),
+            vh = hh(eh["Ice" === Bh ? "Snow" : "Ice"]),
+            Zh = "Ice" === Bh ? xh : Vh - xh;
+          switch (kh) {
             case "fort":
-              return ZZ("snowballFortsHud:decidedFort", {
-                team: pZ,
-                loser: yZ
+              return hh("snowballFortsHud:decidedFort", {
+                team: Oh,
+                loser: vh
               });
             case "ground":
-              return ZZ("snowballFortsHud:decidedGround", {
-                team: pZ,
-                won: rZ,
-                lost: sZ - rZ
+              return hh("snowballFortsHud:decidedGround", {
+                team: Oh,
+                won: Zh,
+                lost: Vh - Zh
               });
             case "suddenDeath":
-              return ZZ("snowballFortsHud:decidedSuddenDeath", {
-                team: pZ
+              return hh("snowballFortsHud:decidedSuddenDeath", {
+                team: Oh
               });
             case "suddenDeathTime":
-              return ZZ("snowballFortsHud:decidedSuddenDeathTime", {
-                team: pZ
+              return hh("snowballFortsHud:decidedSuddenDeathTime", {
+                team: Oh
               });
             case "teamLeft":
-              return ZZ("snowballFortsHud:decidedTeamLeft", {
-                team: pZ,
-                loser: yZ
+              return hh("snowballFortsHud:decidedTeamLeft", {
+                team: Oh,
+                loser: vh
               });
             default:
-              return ZZ("snowballFortsHud:teamWins", {
-                team: pZ
+              return hh("snowballFortsHud:teamWins", {
+                team: Oh
               })
           }
-        }(QZ, GZ);
-        return (0, jZ.jsxs)("div", {
-          className: KZ()("FortsRoundEnd", `Result-${yZ}`, rZ && `Winner-${rZ}`),
-          children: [(0, jZ.jsx)("div", {
+        }(Bh, kh);
+        return (0, Eh.jsxs)("div", {
+          className: Th()("FortsRoundEnd", `Result-${vh}`, Zh && `Winner-${Zh}`),
+          children: [(0, Eh.jsx)("div", {
             className: "FortsRibbonWrap",
-            children: (0, jZ.jsx)("div", {
+            children: (0, Eh.jsx)("div", {
               className: "FortsRibbon",
-              children: (0, jZ.jsx)("span", {
-                children: QZ(af[yZ])
+              children: (0, Eh.jsx)("span", {
+                children: Bh(xb[vh])
               })
             })
-          }), nZ && (0, jZ.jsx)("div", {
+          }), wh && (0, Eh.jsx)("div", {
             className: "FortsRoundEndSub",
-            children: nZ
-          }), (0, jZ.jsxs)("div", {
+            children: wh
+          }), (0, Eh.jsxs)("div", {
             className: "FortsRoundEndLine",
-            children: [(0, jZ.jsx)(BZ, {
+            children: [(0, Eh.jsx)(uh, {
               className: "FortsRoundEndCrest Ice"
-            }), (0, jZ.jsxs)("div", {
+            }), (0, Eh.jsxs)("div", {
               className: "FortsRoundEndTrack",
-              children: [(0, jZ.jsx)("i", {
+              children: [(0, Eh.jsx)("i", {
                 style: {
-                  width: NZ / gZ * 100 + "%"
+                  width: Rh / nh * 100 + "%"
                 }
-              }), (0, jZ.jsx)("b", {
+              }), (0, Eh.jsx)("b", {
                 style: {
-                  left: NZ / gZ * 100 + "%"
+                  left: Rh / nh * 100 + "%"
                 }
               })]
-            }), (0, jZ.jsx)(Zf, {
+            }), (0, Eh.jsx)(hb, {
               className: "FortsRoundEndCrest Snow"
             })]
-          }), (0, jZ.jsx)("div", {
+          }), (0, Eh.jsx)("div", {
             className: "FortsRoundEndYou",
-            children: QZ("snowballFortsHud:youStats", {
-              freezes: vZ,
-              thaws: qZ
+            children: Bh("snowballFortsHud:youStats", {
+              freezes: Hh,
+              thaws: fh
             })
-          }), IZ.length > 0 && (0, jZ.jsx)("div", {
+          }), oh.length > 0 && (0, Eh.jsx)("div", {
             className: "FortsAwards",
-            children: IZ.map((ZZ => {
-              let [fZ, aZ, sZ, GZ] = ZZ;
-              return (0, jZ.jsxs)("div", {
-                className: KZ()("FortsAward", `Team-${GZ}`),
-                children: [(0, jZ.jsx)("div", {
+            children: oh.map((hh => {
+              let [bh, xh, Vh, kh] = hh;
+              return (0, Eh.jsxs)("div", {
+                className: Th()("FortsAward", `Team-${kh}`),
+                children: [(0, Eh.jsx)("div", {
                   className: "FortsAwardTitle",
-                  children: QZ(sf[fZ].title)
-                }), (0, jZ.jsx)("div", {
-                  className: KZ()("FortsAwardName", {
-                    Long: aZ.length > 14
+                  children: Bh(Vb[bh].title)
+                }), (0, Eh.jsx)("div", {
+                  className: Th()("FortsAwardName", {
+                    Long: xh.length > 14
                   }),
-                  children: aZ
-                }), (0, jZ.jsx)("div", {
+                  children: xh
+                }), (0, Eh.jsx)("div", {
                   className: "FortsAwardValue",
-                  children: QZ(sf[fZ].count, {
-                    count: sZ
+                  children: Bh(Vb[bh].count, {
+                    count: Vh
                   })
                 })]
-              }, fZ)
+              }, bh)
             }))
-          }), (0, jZ.jsxs)("div", {
+          }), (0, Eh.jsxs)("div", {
             className: "FortsNextRound",
-            children: [QZ("snowballFortsHud:toLobby", {
-              seconds: sZ
-            }), CZ && (0, jZ.jsx)("b", {
-              children: QZ("snowballFortsHud:nextMap", {
-                map: CZ
+            children: [Bh("snowballFortsHud:toLobby", {
+              seconds: Vh
+            }), Wh && (0, Eh.jsx)("b", {
+              children: Bh("snowballFortsHud:nextMap", {
+                map: Wh
               })
             })]
           })]
-        }, aZ.key)
+        }, xh.key)
       }));
-    var pf = QZ(20),
-      yf = QZ(1845);
-    const rf = {
+    var Ob = Bh(19),
+      vb = Bh(1851);
+    const Zb = {
       gift: {
-        Icon: ff,
+        Icon: bb,
         fill: "Gold"
       },
       crate: {
-        Icon: function(ZZ) {
+        Icon: function(hh) {
           let {
-            className: fZ
-          } = ZZ;
-          return (0, jZ.jsxs)("svg", {
-            className: fZ,
+            className: bh
+          } = hh;
+          return (0, Eh.jsxs)("svg", {
+            className: bh,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, jZ.jsx)("rect", {
+            children: [(0, Eh.jsx)("rect", {
               x: "3",
               y: "4",
               width: "18",
@@ -732,11 +732,11 @@ export const modules = {
               fill: "#c98a4b",
               stroke: "#12202e",
               strokeWidth: "1.4"
-            }), (0, jZ.jsx)("path", {
+            }), (0, Eh.jsx)("path", {
               d: "M3 4 L21 20 M21 4 L3 20",
               stroke: "#8a5428",
               strokeWidth: "2"
-            }), (0, jZ.jsx)("rect", {
+            }), (0, Eh.jsx)("rect", {
               x: "3",
               y: "4",
               width: "18",
@@ -745,7 +745,7 @@ export const modules = {
               stroke: "#8a5428",
               strokeWidth: "2.6",
               transform: "scale(0.86) translate(1.95 1.95)"
-            }), (0, jZ.jsx)("rect", {
+            }), (0, Eh.jsx)("rect", {
               x: "10.5",
               y: "4",
               width: "3",
@@ -757,34 +757,34 @@ export const modules = {
         fill: "Gold"
       },
       jingle: {
-        Icon: function(ZZ) {
+        Icon: function(hh) {
           let {
-            className: fZ
-          } = ZZ;
-          return (0, jZ.jsxs)("svg", {
-            className: fZ,
+            className: bh
+          } = hh;
+          return (0, Eh.jsxs)("svg", {
+            className: bh,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, jZ.jsx)("path", {
+            children: [(0, Eh.jsx)("path", {
               d: "M12 3 C7.5 3 6.5 7 6.5 11 L6 15.5 L4 18 L20 18 L18 15.5 L17.5 11 C17.5 7 16.5 3 12 3 Z",
               fill: "#ffcc4d",
               stroke: "#12202e",
               strokeWidth: "1.4",
               strokeLinejoin: "round"
-            }), (0, jZ.jsx)("path", {
+            }), (0, Eh.jsx)("path", {
               d: "M9 6.5 C8.4 8 8.3 10 8.3 12",
               stroke: "#fff3c4",
               strokeWidth: "1.4",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, jZ.jsx)("circle", {
+            }), (0, Eh.jsx)("circle", {
               cx: "12",
               cy: "20",
               r: "2",
               fill: "#c8102e",
               stroke: "#12202e",
               strokeWidth: "1.2"
-            }), (0, jZ.jsx)("path", {
+            }), (0, Eh.jsx)("path", {
               d: "M8.5 3.5 L12 1.5 L15.5 3.5",
               stroke: "#c8102e",
               strokeWidth: "2",
@@ -796,27 +796,27 @@ export const modules = {
         fill: "Berry"
       },
       scatter: {
-        Icon: function(ZZ) {
+        Icon: function(hh) {
           let {
-            className: fZ
-          } = ZZ;
-          return (0, jZ.jsxs)("svg", {
-            className: fZ,
+            className: bh
+          } = hh;
+          return (0, Eh.jsxs)("svg", {
+            className: bh,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, jZ.jsx)("path", {
+            children: [(0, Eh.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#12202e",
               strokeWidth: "5.6",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, jZ.jsx)("path", {
+            }), (0, Eh.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#ffffff",
               strokeWidth: "3.4",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, jZ.jsx)("path", {
+            }), (0, Eh.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#c8102e",
               strokeWidth: "3.4",
@@ -828,25 +828,25 @@ export const modules = {
         fill: "Candy"
       },
       reindeer: {
-        Icon: function(ZZ) {
+        Icon: function(hh) {
           let {
-            className: fZ
-          } = ZZ;
-          return (0, jZ.jsxs)("svg", {
-            className: fZ,
+            className: bh
+          } = hh;
+          return (0, Eh.jsxs)("svg", {
+            className: bh,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, jZ.jsxs)("g", {
+            children: [(0, Eh.jsxs)("g", {
               stroke: "#b9773e",
               strokeWidth: "2.2",
               strokeLinecap: "round",
               fill: "none",
-              children: [(0, jZ.jsx)("path", {
+              children: [(0, Eh.jsx)("path", {
                 d: "M9 13 C7 10 5 8 4 3 M6.2 8.5 L2.5 7.5 M7.8 10.8 L4.5 11.5"
-              }), (0, jZ.jsx)("path", {
+              }), (0, Eh.jsx)("path", {
                 d: "M15 13 C17 10 19 8 20 3 M17.8 8.5 L21.5 7.5 M16.2 10.8 L19.5 11.5"
               })]
-            }), (0, jZ.jsx)("ellipse", {
+            }), (0, Eh.jsx)("ellipse", {
               cx: "12",
               cy: "16",
               rx: "4.2",
@@ -854,19 +854,19 @@ export const modules = {
               fill: "#9b5f2e",
               stroke: "#12202e",
               strokeWidth: "1.2"
-            }), (0, jZ.jsx)("circle", {
+            }), (0, Eh.jsx)("circle", {
               cx: "12",
               cy: "19.6",
               r: "2.1",
               fill: "#e0334d",
               stroke: "#12202e",
               strokeWidth: "1"
-            }), (0, jZ.jsx)("circle", {
+            }), (0, Eh.jsx)("circle", {
               cx: "10.3",
               cy: "14.8",
               r: "0.9",
               fill: "#12202e"
-            }), (0, jZ.jsx)("circle", {
+            }), (0, Eh.jsx)("circle", {
               cx: "13.7",
               cy: "14.8",
               r: "0.9",
@@ -877,45 +877,45 @@ export const modules = {
         fill: "Brown"
       },
       mistletoe: {
-        Icon: function(ZZ) {
+        Icon: function(hh) {
           let {
-            className: fZ
-          } = ZZ;
-          return (0, jZ.jsxs)("svg", {
-            className: fZ,
+            className: bh
+          } = hh;
+          return (0, Eh.jsxs)("svg", {
+            className: bh,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, jZ.jsx)("path", {
+            children: [(0, Eh.jsx)("path", {
               d: "M12 2 L12 8",
               stroke: "#c8102e",
               strokeWidth: "2",
               strokeLinecap: "round"
-            }), (0, jZ.jsx)("path", {
+            }), (0, Eh.jsx)("path", {
               d: "M12 9 C7 6 3 8 2.5 12 C6.5 13 10 12 12 9 Z",
               fill: "#3fae5a",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, jZ.jsx)("path", {
+            }), (0, Eh.jsx)("path", {
               d: "M12 9 C17 6 21 8 21.5 12 C17.5 13 14 12 12 9 Z",
               fill: "#2c8a4f",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, jZ.jsx)("path", {
+            }), (0, Eh.jsx)("path", {
               d: "M12 10 C9 13 9 17 11 20 C13.5 17 14 13 12 10 Z",
               fill: "#3fae5a",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, jZ.jsx)("circle", {
+            }), (0, Eh.jsx)("circle", {
               cx: "9.5",
               cy: "12.8",
               r: "1.7",
               fill: "#ffffff",
               stroke: "#12202e",
               strokeWidth: "1"
-            }), (0, jZ.jsx)("circle", {
+            }), (0, Eh.jsx)("circle", {
               cx: "14.5",
               cy: "12.8",
               r: "1.7",
@@ -928,21 +928,21 @@ export const modules = {
         fill: "Pine"
       },
       warm: {
-        Icon: function(ZZ) {
+        Icon: function(hh) {
           let {
-            className: fZ
-          } = ZZ;
-          return (0, jZ.jsxs)("svg", {
-            className: fZ,
+            className: bh
+          } = hh;
+          return (0, Eh.jsxs)("svg", {
+            className: bh,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, jZ.jsx)("path", {
+            children: [(0, Eh.jsx)("path", {
               d: "M12 2 C13 6 18 8 18 14 C18 18.5 15.3 22 12 22 C8.7 22 6 18.5 6 14 C6 11 7.5 9.5 8.5 8.5 C8.7 10.5 9.5 11.5 10.5 12 C10.5 8 11 5 12 2 Z",
               fill: "#ff7a1a",
               stroke: "#12202e",
               strokeWidth: "1.4",
               strokeLinejoin: "round"
-            }), (0, jZ.jsx)("path", {
+            }), (0, Eh.jsx)("path", {
               d: "M12 11 C13 13 15 14.5 15 17 C15 19 13.7 20.5 12 20.5 C10.3 20.5 9 19 9 17 C9 15 11 13.5 12 11 Z",
               fill: "#ffd23f"
             })]
@@ -951,27 +951,27 @@ export const modules = {
         fill: "Berry"
       },
       snowflake: {
-        Icon: BZ,
+        Icon: uh,
         fill: "Ice"
       },
       snowman: {
-        Icon: Zf,
+        Icon: hb,
         fill: "Ice"
       },
       star: {
-        Icon: Qf,
+        Icon: Bb,
         fill: "Pine"
       },
       wall: {
-        Icon: function(ZZ) {
+        Icon: function(hh) {
           let {
-            className: fZ
-          } = ZZ;
-          return (0, jZ.jsxs)("svg", {
-            className: fZ,
+            className: bh
+          } = hh;
+          return (0, Eh.jsxs)("svg", {
+            className: bh,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, jZ.jsx)("rect", {
+            children: [(0, Eh.jsx)("rect", {
               x: "2",
               y: "5",
               width: "20",
@@ -979,7 +979,7 @@ export const modules = {
               fill: "#ffffff",
               stroke: "#12202e",
               strokeWidth: "1.4"
-            }), (0, jZ.jsx)("path", {
+            }), (0, Eh.jsx)("path", {
               d: "M2 10 H22 M2 15 H22 M9 5 V10 M16 5 V10 M5.5 10 V15 M12.5 10 V15 M19 10 V15 M9 15 V20 M16 15 V20",
               stroke: "#8fb4d6",
               strokeWidth: "1.4"
@@ -990,709 +990,709 @@ export const modules = {
       }
     };
 
-    function Nf(ZZ) {
+    function Rb(hh) {
       let {
-        icon: fZ,
-        className: QZ
-      } = ZZ;
-      if (!fZ || !(fZ in rf)) return null;
+        icon: bh,
+        className: Bh
+      } = hh;
+      if (!bh || !(bh in Zb)) return null;
       const {
-        Icon: aZ,
-        fill: sZ
-      } = rf[fZ];
-      return (0, jZ.jsx)("div", {
-        className: `FortsBadge Fill-${sZ}${QZ?` ${QZ}`:""}`,
-        children: (0, jZ.jsx)(aZ, {})
+        Icon: xh,
+        fill: Vh
+      } = Zb[bh];
+      return (0, Eh.jsx)("div", {
+        className: `FortsBadge Fill-${Vh}${Bh?` ${Bh}`:""}`,
+        children: (0, Eh.jsx)(xh, {})
       })
     }
-    const gf = "snowballFortsIntroShown";
+    const nb = "snowballFortsIntroShown";
 
-    function If(ZZ) {
-      var fZ;
-      const QZ = (0, zZ.k)(PZ, ZZ.intro),
-        [aZ, sZ] = (0, rZ.useState)(null);
-      (0, rZ.useEffect)((() => {
-        var ZZ;
-        const fZ = performance.now();
-        if (QZ.until <= fZ) return;
-        const aZ = null !== (ZZ = JZ.j.getItem(gf)) && void 0 !== ZZ ? ZZ : 0;
-        JZ.j.setItem(gf, aZ + 1);
-        const GZ = aZ < 3;
-        sZ({
-          view: QZ,
-          card: GZ,
-          until: GZ ? fZ + 11e3 : QZ.until,
-          closableAt: fZ + 1e3
+    function ob(hh) {
+      var bh;
+      const Bh = (0, Xh.i)(sh, hh.intro),
+        [xh, Vh] = (0, Zh.useState)(null);
+      (0, Zh.useEffect)((() => {
+        var hh;
+        const bh = performance.now();
+        if (Bh.until <= bh) return;
+        const xh = null !== (hh = lh.e.getItem(nb)) && void 0 !== hh ? hh : 0;
+        lh.e.setItem(nb, xh + 1);
+        const kh = xh < 3;
+        Vh({
+          view: Bh,
+          card: kh,
+          until: kh ? bh + 11e3 : Bh.until,
+          closableAt: bh + 1e3
         })
-      }), [QZ]);
+      }), [Bh]);
       return {
-        shown: function(ZZ) {
-          const [, fZ] = (0, rZ.useState)(0);
-          return (0, rZ.useEffect)((() => {
-            const QZ = ZZ - performance.now();
-            if (QZ <= 0) return;
-            const aZ = window.setTimeout((() => {
-              fZ((ZZ => ZZ + 1))
-            }), QZ);
+        shown: function(hh) {
+          const [, bh] = (0, Zh.useState)(0);
+          return (0, Zh.useEffect)((() => {
+            const Bh = hh - performance.now();
+            if (Bh <= 0) return;
+            const xh = window.setTimeout((() => {
+              bh((hh => hh + 1))
+            }), Bh);
             return () => {
-              window.clearTimeout(aZ)
+              window.clearTimeout(xh)
             }
-          }), [ZZ]), ZZ > performance.now()
-        }(null !== (fZ = null === aZ || void 0 === aZ ? void 0 : aZ.until) && void 0 !== fZ ? fZ : 0) ? aZ : null,
-        close: (0, rZ.useCallback)((() => {
-          sZ(null)
+          }), [hh]), hh > performance.now()
+        }(null !== (bh = null === xh || void 0 === xh ? void 0 : xh.until) && void 0 !== bh ? bh : 0) ? xh : null,
+        close: (0, Zh.useCallback)((() => {
+          Vh(null)
         }), [])
       }
     }
 
-    function Cf(ZZ) {
+    function Wb(hh) {
       let {
-        view: fZ
-      } = ZZ;
+        view: bh
+      } = hh;
       const {
-        t: QZ
-      } = (0, uZ.J)();
-      return (0, jZ.jsxs)(jZ.Fragment, {
-        children: [fZ.map, fZ.isNew && (0, jZ.jsx)("span", {
+        t: Bh
+      } = (0, th.D)();
+      return (0, Eh.jsxs)(Eh.Fragment, {
+        children: [bh.map, bh.isNew && (0, Eh.jsx)("span", {
           className: "FortsNewMap",
-          children: QZ("clientGameLobby:new")
-        }), fZ.modifier && `${fZ.map?" \xb7 ":""}${QZ(TZ[fZ.modifier].name)}`]
+          children: Bh("clientGameLobby:new")
+        }), bh.modifier && `${bh.map?" \xb7 ":""}${Bh(yh[bh.modifier].name)}`]
       })
     }
 
-    function Kf(ZZ) {
-      var fZ, QZ;
+    function Tb(hh) {
+      var bh, Bh;
       let {
-        shown: aZ,
-        team: sZ,
-        close: GZ
-      } = ZZ;
+        shown: xh,
+        team: Vh,
+        close: kh
+      } = hh;
       const {
-        t: pZ
-      } = (0, uZ.J)(), {
-        isTouchScreen: yZ
-      } = (0, pf.p)(["isTouchScreen"]), NZ = (0, yf.w)(), [gZ, IZ] = (0, rZ.useState)(null), {
-        top: CZ
-      } = (0, qZ.$)(gZ), vZ = null !== (fZ = null === aZ || void 0 === aZ ? void 0 : aZ.card) && void 0 !== fZ && fZ;
-      (0, hZ.b)("FortsStateIntro", vZ);
-      const zZ = null !== (QZ = null === aZ || void 0 === aZ ? void 0 : aZ.closableAt) && void 0 !== QZ ? QZ : 0;
-      if ((0, rZ.useEffect)((() => {
-          if (!vZ) return;
-          const ZZ = () => {
-            performance.now() >= zZ && GZ()
+        t: Oh
+      } = (0, th.D)(), {
+        isTouchScreen: vh
+      } = (0, Ob.m)(["isTouchScreen"]), Rh = (0, vb.w)(), [nh, oh] = (0, Zh.useState)(null), {
+        top: Wh
+      } = (0, fh.Y)(nh), Hh = null !== (bh = null === xh || void 0 === xh ? void 0 : xh.card) && void 0 !== bh && bh;
+      (0, Kh.b)("FortsStateIntro", Hh);
+      const Xh = null !== (Bh = null === xh || void 0 === xh ? void 0 : xh.closableAt) && void 0 !== Bh ? Bh : 0;
+      if ((0, Zh.useEffect)((() => {
+          if (!Hh) return;
+          const hh = () => {
+            performance.now() >= Xh && kh()
           };
-          return window.addEventListener("pointerdown", ZZ, !0), () => {
-            window.removeEventListener("pointerdown", ZZ, !0)
+          return window.addEventListener("pointerdown", hh, !0), () => {
+            window.removeEventListener("pointerdown", hh, !0)
           }
-        }), [vZ, zZ, GZ]), !vZ || !aZ) return null;
-      const oZ = Boolean(aZ.view.map || aZ.view.modifier);
-      return (0, jZ.jsxs)("div", {
-        ref: IZ,
-        className: KZ()("FortsIntro", `Team-${sZ}`),
-        style: null === CZ ? void 0 : {
-          top: `max(${CZ}px, calc(var(--fortsTopBarBottom, 0px) + 0.75rem))`
+        }), [Hh, Xh, kh]), !Hh || !xh) return null;
+      const mh = Boolean(xh.view.map || xh.view.modifier);
+      return (0, Eh.jsxs)("div", {
+        ref: oh,
+        className: Th()("FortsIntro", `Team-${Vh}`),
+        style: null === Wh ? void 0 : {
+          top: `max(${Wh}px, calc(var(--fortsTopBarBottom, 0px) + 0.75rem))`
         },
-        children: [oZ && (0, jZ.jsx)("div", {
+        children: [mh && (0, Eh.jsx)("div", {
           className: "FortsIntroMap",
-          children: (0, jZ.jsx)(Cf, {
-            view: aZ.view
+          children: (0, Eh.jsx)(Wb, {
+            view: xh.view
           })
-        }), (0, jZ.jsx)("div", {
+        }), (0, Eh.jsx)("div", {
           className: "FortsIntroLead",
-          children: pZ("snowballFortsHud:youreOn")
-        }), (0, jZ.jsxs)("div", {
+          children: Oh("snowballFortsHud:youreOn")
+        }), (0, Eh.jsxs)("div", {
           className: "FortsIntroTeam",
-          children: ["Ice" === sZ ? (0, jZ.jsx)(BZ, {
+          children: ["Ice" === Vh ? (0, Eh.jsx)(uh, {
             className: "FortsIntroCrest"
-          }) : (0, jZ.jsx)(Zf, {
+          }) : (0, Eh.jsx)(hb, {
             className: "FortsIntroCrest"
-          }), pZ(OZ[sZ])]
-        }), (0, jZ.jsx)("div", {
+          }), Oh(eh[Vh])]
+        }), (0, Eh.jsx)("div", {
           className: "FortsIntroGoal",
-          children: pZ("snowballFortsHud:introGoal")
-        }), (0, jZ.jsxs)("div", {
+          children: Oh("snowballFortsHud:introGoal")
+        }), (0, Eh.jsxs)("div", {
           className: "FortsIntroSteps",
-          children: [(0, jZ.jsx)(uf, {
+          children: [(0, Eh.jsx)(tb, {
             icon: "snowflake",
-            text: pZ("snowballFortsHud:stepThrow")
-          }), (0, jZ.jsx)(uf, {
+            text: Oh("snowballFortsHud:stepThrow")
+          }), (0, Eh.jsx)(tb, {
             icon: "wall",
-            text: pZ("snowballFortsHud:stepBuild")
-          }), (0, jZ.jsx)(uf, {
+            text: Oh("snowballFortsHud:stepBuild")
+          }), (0, Eh.jsx)(tb, {
             icon: "snowman",
-            text: pZ("snowballFortsHud:stepThaw")
+            text: Oh("snowballFortsHud:stepThaw")
           })]
-        }), !NZ && (0, jZ.jsx)("div", {
+        }), !Rh && (0, Eh.jsx)("div", {
           className: "FortsIntroClose",
-          children: pZ(yZ ? "snowballFortsHud:tapToClose" : "snowballFortsHud:clickToClose")
+          children: Oh(vh ? "snowballFortsHud:tapToClose" : "snowballFortsHud:clickToClose")
         })]
-      }, aZ.view.key)
+      }, xh.view.key)
     }
 
-    function vf(ZZ) {
+    function Hb(hh) {
       let {
-        shown: fZ,
-        team: QZ
-      } = ZZ;
+        shown: bh,
+        team: Bh
+      } = hh;
       const {
-        t: aZ
-      } = (0, uZ.J)();
-      if (!fZ || fZ.card) return null;
-      const sZ = Boolean(fZ.view.map || fZ.view.modifier);
-      return (0, jZ.jsxs)("div", {
-        className: KZ()("FortsTeamChip", `Team-${QZ}`),
-        children: ["Ice" === QZ ? (0, jZ.jsx)(BZ, {
+        t: xh
+      } = (0, th.D)();
+      if (!bh || bh.card) return null;
+      const Vh = Boolean(bh.view.map || bh.view.modifier);
+      return (0, Eh.jsxs)("div", {
+        className: Th()("FortsTeamChip", `Team-${Bh}`),
+        children: ["Ice" === Bh ? (0, Eh.jsx)(uh, {
           className: "FortsTeamChipCrest"
-        }) : (0, jZ.jsx)(Zf, {
+        }) : (0, Eh.jsx)(hb, {
           className: "FortsTeamChipCrest"
-        }), (0, jZ.jsx)("b", {
-          children: aZ(OZ[QZ])
-        }), sZ && (0, jZ.jsx)("span", {
-          children: (0, jZ.jsx)(Cf, {
-            view: fZ.view
+        }), (0, Eh.jsx)("b", {
+          children: xh(eh[Bh])
+        }), Vh && (0, Eh.jsx)("span", {
+          children: (0, Eh.jsx)(Wb, {
+            view: bh.view
           })
         })]
-      }, fZ.view.key)
+      }, bh.view.key)
     }
 
-    function uf(ZZ) {
+    function tb(hh) {
       let {
-        icon: fZ,
-        text: QZ
-      } = ZZ;
-      return (0, jZ.jsxs)("div", {
+        icon: bh,
+        text: Bh
+      } = hh;
+      return (0, Eh.jsxs)("div", {
         className: "FortsStep",
-        children: [(0, jZ.jsx)(Nf, {
-          icon: fZ,
+        children: [(0, Eh.jsx)(Rb, {
+          icon: bh,
           className: "FortsStepBadge"
-        }), (0, jZ.jsx)("span", {
-          children: QZ
+        }), (0, Eh.jsx)("span", {
+          children: Bh
         })]
       })
     }
-    var qf = QZ(66087),
-      zf = QZ(66091);
+    var fb = Bh(66096),
+      Xb = Bh(66100);
 
-    function hf(ZZ) {
+    function Kb(hh) {
       let {
-        store: fZ,
-        roundOver: QZ
-      } = ZZ;
+        store: bh,
+        roundOver: Bh
+      } = hh;
       const {
-        t: aZ
-      } = (0, uZ.J)(), {
-        wire: sZ,
-        startsAt: GZ
-      } = (0, zZ.k)(HZ, fZ.board), [pZ, yZ, , rZ, , NZ] = sZ, gZ = rZ > 0;
-      return !pZ || QZ && !gZ ? null : (0, jZ.jsx)(qf.d, {
-        status: (0, jZ.jsx)(zf.i, {
-          waiting: gZ,
-          waitingFor: rZ,
-          startsAt: GZ,
-          lead: (0, jZ.jsxs)(jZ.Fragment, {
-            children: [pZ, yZ && (0, jZ.jsx)("span", {
+        t: xh
+      } = (0, th.D)(), {
+        wire: Vh,
+        startsAt: kh
+      } = (0, Xh.i)(Fh, bh.board), [Oh, vh, , Zh, , Rh] = Vh, nh = Zh > 0;
+      return !Oh || Bh && !nh ? null : (0, Eh.jsx)(fb.c, {
+        status: (0, Eh.jsx)(Xb.d, {
+          waiting: nh,
+          waitingFor: Zh,
+          startsAt: kh,
+          lead: (0, Eh.jsxs)(Eh.Fragment, {
+            children: [Oh, vh && (0, Eh.jsx)("span", {
               className: "FortsNewMap",
-              children: aZ("clientGameLobby:new")
+              children: xh("clientGameLobby:new")
             })]
           }),
-          children: NZ ? (0, jZ.jsx)(nf, {
-            prize: NZ
+          children: Rh ? (0, Eh.jsx)(wb, {
+            prize: Rh
           }) : void 0
         }),
         cards: null
       })
     }
 
-    function of(ZZ) {
+    function mb(hh) {
       let {
-        store: fZ
-      } = ZZ;
+        store: bh
+      } = hh;
       const {
-        t: QZ
-      } = (0, uZ.J)(), aZ = (0, zZ.k)(HZ, fZ.board).wire[4];
-      return 0 === aZ.length ? null : (0, jZ.jsxs)("div", {
+        t: Bh
+      } = (0, th.D)(), xh = (0, Xh.i)(Fh, bh.board).wire[4];
+      return 0 === xh.length ? null : (0, Eh.jsxs)("div", {
         className: "FortsStarBoard",
-        children: [(0, jZ.jsxs)("div", {
+        children: [(0, Eh.jsxs)("div", {
           className: "FortsStarBoardTitle",
-          children: [(0, jZ.jsx)(Qf, {
+          children: [(0, Eh.jsx)(Bb, {
             className: "FortsStarBoardIcon"
-          }), QZ("snowballFortsHud:starBoard")]
-        }), aZ.map(((ZZ, fZ) => {
-          let [QZ, aZ] = ZZ;
-          return (0, jZ.jsxs)("div", {
+          }), Bh("snowballFortsHud:starBoard")]
+        }), xh.map(((hh, bh) => {
+          let [Bh, xh] = hh;
+          return (0, Eh.jsxs)("div", {
             className: "FortsStarBoardRow",
-            children: [(0, jZ.jsx)("b", {
-              children: fZ + 1
-            }), (0, jZ.jsx)("span", {
-              children: QZ
-            }), (0, jZ.jsxs)("em", {
-              children: ["\u2b50 ", aZ]
+            children: [(0, Eh.jsx)("b", {
+              children: bh + 1
+            }), (0, Eh.jsx)("span", {
+              children: Bh
+            }), (0, Eh.jsxs)("em", {
+              children: ["\u2b50 ", xh]
             })]
-          }, QZ)
-        })), (0, jZ.jsx)("div", {
+          }, Bh)
+        })), (0, Eh.jsx)("div", {
           className: "FortsStarBoardHint",
-          children: QZ("snowballFortsHud:starBoardHint")
+          children: Bh("snowballFortsHud:starBoardHint")
         })]
       })
     }
 
-    function nf(ZZ) {
+    function wb(hh) {
       let {
-        prize: [fZ, QZ]
-      } = ZZ;
+        prize: [bh, Bh]
+      } = hh;
       const {
-        t: aZ
-      } = (0, uZ.J)();
-      return fZ >= QZ ? (0, jZ.jsxs)("span", {
+        t: xh
+      } = (0, th.D)();
+      return bh >= Bh ? (0, Eh.jsxs)("span", {
         className: "FortsPrize FortsPrizeEarned",
-        children: [(0, jZ.jsx)(ff, {
+        children: [(0, Eh.jsx)(bb, {
           className: "FortsPrizeIcon"
-        }), aZ("snowballFortsHud:prizeEarned")]
-      }) : (0, jZ.jsxs)("span", {
+        }), xh("snowballFortsHud:prizeEarned")]
+      }) : (0, Eh.jsxs)("span", {
         className: "FortsPrize",
-        children: [(0, jZ.jsx)(ff, {
+        children: [(0, Eh.jsx)(bb, {
           className: "FortsPrizeIcon"
-        }), (0, jZ.jsx)("span", {
-          children: aZ("snowballFortsHud:prizeGoal", {
-            target: QZ
+        }), (0, Eh.jsx)("span", {
+          children: xh("snowballFortsHud:prizeGoal", {
+            target: Bh
           })
-        }), (0, jZ.jsxs)("span", {
+        }), (0, Eh.jsxs)("span", {
           className: "FortsPrizeProgress",
-          children: [(0, jZ.jsx)("span", {
+          children: [(0, Eh.jsx)("span", {
             className: "FortsPrizeBar",
-            children: (0, jZ.jsx)("span", {
+            children: (0, Eh.jsx)("span", {
               className: "FortsPrizeFill",
               style: {
-                width: fZ / QZ * 100 + "%"
+                width: bh / Bh * 100 + "%"
               }
             })
-          }), (0, jZ.jsxs)("span", {
+          }), (0, Eh.jsxs)("span", {
             className: "FortsPrizeCount",
-            children: [fZ, "/", QZ]
+            children: [bh, "/", Bh]
           })]
         })]
       })
     }
-    const Jf = {
+    const lb = {
       jingle: "snowballFortsHud:itemJingleHint",
       reindeer: "snowballFortsHud:itemReindeerHint",
       mistletoe: "snowballFortsHud:itemMistletoeHint",
       scatter: "snowballFortsHud:itemScatterHint"
     };
 
-    function bf(ZZ) {
+    function Cb(hh) {
       let {
-        store: fZ
-      } = ZZ;
+        store: bh
+      } = hh;
       const {
-        t: QZ
-      } = (0, uZ.J)(), aZ = (0, zZ.k)(iZ, fZ.item), sZ = (0, oZ.f)(aZ.endsAt);
-      if (!aZ.item || sZ <= 0) return null;
-      const GZ = yZ[aZ.item];
-      return (0, jZ.jsxs)("div", {
-        className: KZ()("FortsItemChip", `Item-${aZ.item}`),
-        children: [(0, jZ.jsx)(Nf, {
-          icon: aZ.item,
+        t: Bh
+      } = (0, th.D)(), xh = (0, Xh.i)(gh, bh.item), Vh = (0, mh.h)(xh.endsAt);
+      if (!xh.item || Vh <= 0) return null;
+      const kh = vh[xh.item];
+      return (0, Eh.jsxs)("div", {
+        className: Th()("FortsItemChip", `Item-${xh.item}`),
+        children: [(0, Eh.jsx)(Rb, {
+          icon: xh.item,
           className: "FortsItemBadge"
-        }), (0, jZ.jsxs)("div", {
+        }), (0, Eh.jsxs)("div", {
           className: "FortsItemBody",
-          children: [(0, jZ.jsxs)("div", {
+          children: [(0, Eh.jsxs)("div", {
             className: "FortsItemName",
-            children: [QZ(FZ[aZ.item]), GZ > 0 && (0, jZ.jsx)("span", {
+            children: [Bh(Gh[xh.item]), kh > 0 && (0, Eh.jsx)("span", {
               className: "FortsItemPips",
               children: Array.from({
-                length: GZ
-              }, ((ZZ, fZ) => (0, jZ.jsx)("i", {
-                className: KZ()({
-                  Spent: fZ >= aZ.charges
+                length: kh
+              }, ((hh, bh) => (0, Eh.jsx)("i", {
+                className: Th()({
+                  Spent: bh >= xh.charges
                 })
-              }, fZ)))
+              }, bh)))
             })]
-          }), (0, jZ.jsx)("div", {
+          }), (0, Eh.jsx)("div", {
             className: "FortsItemHint",
-            children: QZ(Jf[aZ.item])
-          }), (0, jZ.jsx)("div", {
+            children: Bh(lb[xh.item])
+          }), (0, Eh.jsx)("div", {
             className: "FortsItemTimer",
-            children: (0, jZ.jsx)("i", {
+            children: (0, Eh.jsx)("i", {
               style: {
-                animationDuration: `${aZ.ms}ms`,
-                animationDelay: `${Math.round(1e3*sZ-aZ.ms)}ms`
+                animationDuration: `${xh.ms}ms`,
+                animationDelay: `${Math.round(1e3*Vh-xh.ms)}ms`
               }
             })
           })]
         })]
-      }, `${aZ.item}${aZ.endsAt}`)
+      }, `${xh.item}${xh.endsAt}`)
     }
-    const Af = (0, rZ.forwardRef)((function(ZZ, fZ) {
+    const ib = (0, Zh.forwardRef)((function(hh, bh) {
         let {
-          item: QZ
-        } = ZZ;
+          item: Bh
+        } = hh;
         const {
-          t: aZ
-        } = (0, uZ.J)(), {
-          Icon: sZ,
-          fill: GZ
-        } = rf[QZ && QZ in rf ? QZ : "crate"];
-        return (0, jZ.jsxs)("div", {
-          ref: fZ,
+          t: xh
+        } = (0, th.D)(), {
+          Icon: Vh,
+          fill: kh
+        } = Zb[Bh && Bh in Zb ? Bh : "crate"];
+        return (0, Eh.jsxs)("div", {
+          ref: bh,
           className: "FortsMarker Kind-crate",
-          children: [(0, jZ.jsx)("div", {
-            className: `FortsCrateBadge Fill-${GZ}`,
-            children: (0, jZ.jsx)(sZ, {
+          children: [(0, Eh.jsx)("div", {
+            className: `FortsCrateBadge Fill-${kh}`,
+            children: (0, Eh.jsx)(Vh, {
               className: "FortsMarkerIcon"
             })
-          }), (0, jZ.jsx)("span", {
-            children: aZ(QZ && QZ in FZ ? FZ[QZ] : "snowballFortsHud:grab")
+          }), (0, Eh.jsx)("span", {
+            children: xh(Bh && Bh in Gh ? Gh[Bh] : "snowballFortsHud:grab")
           })]
         })
       })),
-      Wf = "--fortsTopBarBottom",
-      Sf = 2 * Math.PI * 15;
+      Yb = "--fortsTopBarBottom",
+      Qb = 2 * Math.PI * 15;
 
-    function Lf(ZZ) {
+    function Lb(hh) {
       let {
-        store: fZ,
-        reticle: QZ,
-        markers: aZ
-      } = ZZ;
-      const sZ = (0, zZ.k)(eZ, fZ.round),
-        GZ = (0, zZ.k)(MZ, fZ.self),
-        pZ = (0, zZ.k)(XZ, fZ.toasts),
-        yZ = (0, zZ.k)(dZ, fZ.markers),
-        rZ = (0, zZ.k)(tZ, fZ.frozenBy),
-        NZ = "roundEnd" === (0, zZ.k)(EZ, fZ.roundEnd).wire[0],
-        gZ = "round" === sZ.wire[0] ? sZ.wire[1] : null,
-        IZ = If(fZ);
-      return (0, jZ.jsxs)(jZ.Fragment, {
-        children: [(0, jZ.jsx)(tf, {
-          wire: yZ,
-          markers: aZ
-        }), (0, jZ.jsx)(Ef, {
-          self: GZ,
-          frozenByName: rZ[0],
-          markers: aZ
-        }), (0, jZ.jsx)(df, {
-          reticle: QZ
-        }), gZ && (0, jZ.jsx)(Kf, {
-          shown: IZ.shown,
-          team: gZ,
-          close: IZ.close
-        }), (0, jZ.jsx)(Gf, {
-          store: fZ
-        }), (0, jZ.jsx)(Hf, {
-          toast: pZ.big,
+        store: bh,
+        reticle: Bh,
+        markers: xh
+      } = hh;
+      const Vh = (0, Xh.i)(dh, bh.round),
+        kh = (0, Xh.i)(Ih, bh.self),
+        Oh = (0, Xh.i)(Jh, bh.toasts),
+        vh = (0, Xh.i)(Sh, bh.markers),
+        Zh = (0, Xh.i)(Nh, bh.frozenBy),
+        Rh = "roundEnd" === (0, Xh.i)(ah, bh.roundEnd).wire[0],
+        nh = "round" === Vh.wire[0] ? Vh.wire[1] : null,
+        oh = ob(bh);
+      return (0, Eh.jsxs)(Eh.Fragment, {
+        children: [(0, Eh.jsx)(ab, {
+          wire: vh,
+          markers: xh
+        }), (0, Eh.jsx)(Sb, {
+          self: kh,
+          frozenByName: Zh[0],
+          markers: xh
+        }), (0, Eh.jsx)(Jb, {
+          reticle: Bh
+        }), nh && (0, Eh.jsx)(Tb, {
+          shown: oh.shown,
+          team: nh,
+          close: oh.close
+        }), (0, Eh.jsx)(kb, {
+          store: bh
+        }), (0, Eh.jsx)(Nb, {
+          toast: Oh.big,
           className: "FortsBig"
-        }), !NZ && (0, jZ.jsx)(ef, {
-          round: sZ,
-          markers: aZ,
-          intro: IZ.shown
-        }), !gZ && (0, jZ.jsx)(hf, {
-          store: fZ,
-          roundOver: NZ
-        }), !gZ && !NZ && (0, jZ.jsx)(of, {
-          store: fZ
-        }), (0, jZ.jsxs)(vZ.e, {
-          children: [(0, jZ.jsx)(bf, {
-            store: fZ
-          }), (0, jZ.jsx)(Hf, {
-            toast: pZ.plate,
+        }), !Rh && (0, Eh.jsx)(pb, {
+          round: Vh,
+          markers: xh,
+          intro: oh.shown
+        }), !nh && (0, Eh.jsx)(Kb, {
+          store: bh,
+          roundOver: Rh
+        }), !nh && !Rh && (0, Eh.jsx)(mb, {
+          store: bh
+        }), (0, Eh.jsxs)(Hh.g, {
+          children: [(0, Eh.jsx)(Cb, {
+            store: bh
+          }), (0, Eh.jsx)(Nb, {
+            toast: Oh.plate,
             className: "FortsPlate"
           })]
         })]
       })
     }
-    const ef = (0, rZ.memo)((function(ZZ) {
+    const pb = (0, Zh.memo)((function(hh) {
       let {
-        round: fZ,
-        markers: QZ,
-        intro: aZ
-      } = ZZ;
+        round: bh,
+        markers: Bh,
+        intro: xh
+      } = hh;
       const {
-        t: sZ
-      } = (0, uZ.J)(), [GZ, pZ] = (0, rZ.useState)(null), {
-        top: yZ
-      } = (0, qZ.$)(GZ), NZ = "round" === fZ.wire[0] ? fZ.wire[5] : null;
-      if ((0, rZ.useLayoutEffect)((() => {
-          if (!GZ) return;
-          const ZZ = GZ.querySelector(".FortsClock"),
-            fZ = () => {
-              var fZ, aZ;
-              const sZ = (null !== ZZ && void 0 !== ZZ ? ZZ : GZ).getBoundingClientRect().bottom;
-              QZ.setTopBarBottom(sZ), QZ.refreshRootFont();
-              const pZ = null !== (fZ = null === (aZ = GZ.offsetParent) || void 0 === aZ ? void 0 : aZ.getBoundingClientRect().top) && void 0 !== fZ ? fZ : 0;
-              document.documentElement.style.setProperty(Wf, `${Math.ceil(sZ-pZ)}px`)
+        t: Vh
+      } = (0, th.D)(), [kh, Oh] = (0, Zh.useState)(null), {
+        top: vh
+      } = (0, fh.Y)(kh), Rh = "round" === bh.wire[0] ? bh.wire[5] : null;
+      if ((0, Zh.useLayoutEffect)((() => {
+          if (!kh) return;
+          const hh = kh.querySelector(".FortsClock"),
+            bh = () => {
+              var bh, xh;
+              const Vh = (null !== hh && void 0 !== hh ? hh : kh).getBoundingClientRect().bottom;
+              Bh.setTopBarBottom(Vh), Bh.refreshRootFont();
+              const Oh = null !== (bh = null === (xh = kh.offsetParent) || void 0 === xh ? void 0 : xh.getBoundingClientRect().top) && void 0 !== bh ? bh : 0;
+              document.documentElement.style.setProperty(Yb, `${Math.ceil(Vh-Oh)}px`)
             };
-          fZ();
-          const aZ = new ResizeObserver(fZ);
-          return aZ.observe(GZ), null === ZZ || void 0 === ZZ || ZZ.addEventListener("transitionend", fZ), ZZ && aZ.observe(ZZ), () => {
-            aZ.disconnect(), null === ZZ || void 0 === ZZ || ZZ.removeEventListener("transitionend", fZ), QZ.setTopBarBottom(0), document.documentElement.style.removeProperty(Wf)
+          bh();
+          const xh = new ResizeObserver(bh);
+          return xh.observe(kh), null === hh || void 0 === hh || hh.addEventListener("transitionend", bh), hh && xh.observe(hh), () => {
+            xh.disconnect(), null === hh || void 0 === hh || hh.removeEventListener("transitionend", bh), Bh.setTopBarBottom(0), document.documentElement.style.removeProperty(Yb)
           }
-        }), [GZ, yZ, NZ, QZ]), "round" !== fZ.wire[0]) return null;
-      const [, gZ, IZ, CZ, , vZ] = fZ.wire, zZ = IZ / CZ * 100;
-      return (0, jZ.jsxs)("div", {
-        ref: pZ,
-        className: KZ()("FortsTopBar", `You-${gZ}`, `Phase-${vZ}`),
-        style: null === yZ ? void 0 : {
-          top: yZ
+        }), [kh, vh, Rh, Bh]), "round" !== bh.wire[0]) return null;
+      const [, nh, oh, Wh, , Hh] = bh.wire, Xh = oh / Wh * 100;
+      return (0, Eh.jsxs)("div", {
+        ref: Oh,
+        className: Th()("FortsTopBar", `You-${nh}`, `Phase-${Hh}`),
+        style: null === vh ? void 0 : {
+          top: vh
         },
-        children: [(0, jZ.jsxs)("div", {
+        children: [(0, Eh.jsxs)("div", {
           className: "FortsCrest Ice",
-          children: [(0, jZ.jsx)(BZ, {
+          children: [(0, Eh.jsx)(uh, {
             className: "FortsCrestIcon"
-          }), (0, jZ.jsx)("span", {
-            children: sZ("snowballFortsHud:ice")
-          }), "Ice" === gZ && (0, jZ.jsx)("em", {
-            children: sZ("snowballFortsHud:you")
+          }), (0, Eh.jsx)("span", {
+            children: Vh("snowballFortsHud:ice")
+          }), "Ice" === nh && (0, Eh.jsx)("em", {
+            children: Vh("snowballFortsHud:you")
           })]
-        }), (0, jZ.jsx)(Mf, {
+        }), (0, Eh.jsx)(db, {
           team: "Ice",
-          rows: IZ,
-          leading: 2 * IZ > CZ,
-          move: fZ.move
-        }), (0, jZ.jsxs)("div", {
+          rows: oh,
+          leading: 2 * oh > Wh,
+          move: bh.move
+        }), (0, Eh.jsxs)("div", {
           className: "FortsTrack",
-          children: [(0, jZ.jsx)("div", {
+          children: [(0, Eh.jsx)("div", {
             className: "FortsTrackIce",
             style: {
-              width: `${zZ}%`
+              width: `${Xh}%`
             }
-          }), (0, jZ.jsx)("div", {
+          }), (0, Eh.jsx)("div", {
             className: "FortsTrackLine",
             style: {
-              left: `${zZ}%`
+              left: `${Xh}%`
             }
-          }, IZ)]
-        }), (0, jZ.jsx)(Mf, {
+          }, oh)]
+        }), (0, Eh.jsx)(db, {
           team: "Snow",
-          rows: CZ - IZ,
-          leading: 2 * IZ < CZ,
-          move: fZ.move
-        }), (0, jZ.jsxs)("div", {
+          rows: Wh - oh,
+          leading: 2 * oh < Wh,
+          move: bh.move
+        }), (0, Eh.jsxs)("div", {
           className: "FortsCrest Snow",
-          children: [(0, jZ.jsx)(Zf, {
+          children: [(0, Eh.jsx)(hb, {
             className: "FortsCrestIcon"
-          }), (0, jZ.jsx)("span", {
-            children: sZ("snowballFortsHud:snow")
-          }), "Snow" === gZ && (0, jZ.jsx)("em", {
-            children: sZ("snowballFortsHud:you")
+          }), (0, Eh.jsx)("span", {
+            children: Vh("snowballFortsHud:snow")
+          }), "Snow" === nh && (0, Eh.jsx)("em", {
+            children: Vh("snowballFortsHud:you")
           })]
-        }), (0, jZ.jsx)(Xf, {
-          round: fZ
-        }), (0, jZ.jsx)(vf, {
-          shown: aZ,
-          team: gZ
+        }), (0, Eh.jsx)(Ib, {
+          round: bh
+        }), (0, Eh.jsx)(Hb, {
+          shown: xh,
+          team: nh
         })]
       })
     }));
 
-    function Mf(ZZ) {
-      var fZ, QZ;
+    function db(hh) {
+      var bh, Bh;
       let {
-        team: aZ,
-        rows: sZ,
-        leading: GZ,
-        move: pZ
-      } = ZZ;
-      const yZ = (null === pZ || void 0 === pZ ? void 0 : pZ.gainer) === aZ ? pZ : null,
-        [NZ, gZ] = (0, rZ.useState)(null !== (fZ = null === yZ || void 0 === yZ ? void 0 : yZ.key) && void 0 !== fZ ? fZ : 0),
-        IZ = null !== yZ && yZ.key !== NZ;
-      return (0, jZ.jsxs)("div", {
-        className: KZ()("FortsRowsHeld", aZ, {
-          Leading: GZ
+        team: xh,
+        rows: Vh,
+        leading: kh,
+        move: Oh
+      } = hh;
+      const vh = (null === Oh || void 0 === Oh ? void 0 : Oh.gainer) === xh ? Oh : null,
+        [Rh, nh] = (0, Zh.useState)(null !== (bh = null === vh || void 0 === vh ? void 0 : vh.key) && void 0 !== bh ? bh : 0),
+        oh = null !== vh && vh.key !== Rh;
+      return (0, Eh.jsxs)("div", {
+        className: Th()("FortsRowsHeld", xh, {
+          Leading: kh
         }),
-        children: [(0, jZ.jsx)("b", {
-          className: KZ()({
-            Gained: IZ
+        children: [(0, Eh.jsx)("b", {
+          className: Th()({
+            Gained: oh
           }),
-          children: sZ
-        }, `rows${null!==(QZ=null===yZ||void 0===yZ?void 0:yZ.key)&&void 0!==QZ?QZ:0}`), IZ && (0, jZ.jsxs)("span", {
+          children: Vh
+        }, `rows${null!==(Bh=null===vh||void 0===vh?void 0:vh.key)&&void 0!==Bh?Bh:0}`), oh && (0, Eh.jsxs)("span", {
           className: "FortsRowsGain",
           onAnimationEnd: () => {
-            gZ(yZ.key)
+            nh(vh.key)
           },
-          children: ["+", yZ.rows]
-        }, `gain${yZ.key}`)]
+          children: ["+", vh.rows]
+        }, `gain${vh.key}`)]
       })
     }
 
-    function Xf(ZZ) {
+    function Ib(hh) {
       let {
-        round: fZ
-      } = ZZ;
+        round: bh
+      } = hh;
       const {
-        t: QZ
-      } = (0, uZ.J)(), aZ = Math.max(0, Math.ceil((0, oZ.f)(fZ.endsAt)));
-      if ("round" !== fZ.wire[0]) return null;
-      const sZ = fZ.wire[5],
-        GZ = "starting" === sZ ? Math.ceil(fZ.wire[4] / 1e3) : aZ,
-        pZ = "starting" !== sZ && aZ <= 10;
-      return (0, jZ.jsxs)("div", {
-        className: KZ()("FortsClock", {
-          Urgent: pZ
+        t: Bh
+      } = (0, th.D)(), xh = Math.max(0, Math.ceil((0, mh.h)(bh.endsAt)));
+      if ("round" !== bh.wire[0]) return null;
+      const Vh = bh.wire[5],
+        kh = "starting" === Vh ? Math.ceil(bh.wire[4] / 1e3) : xh,
+        Oh = "starting" !== Vh && xh <= 10;
+      return (0, Eh.jsxs)("div", {
+        className: Th()("FortsClock", {
+          Urgent: Oh
         }),
-        children: ["blizzard" === sZ && (0, jZ.jsx)("span", {
+        children: ["blizzard" === Vh && (0, Eh.jsx)("span", {
           className: "FortsClockTag",
-          children: QZ("snowballFortsHud:blizzard")
-        }), "suddenDeath" === sZ && (0, jZ.jsx)("span", {
+          children: Bh("snowballFortsHud:blizzard")
+        }), "suddenDeath" === Vh && (0, Eh.jsx)("span", {
           className: "FortsClockTag",
-          children: QZ("snowballFortsHud:suddenDeath")
-        }), (0, jZ.jsxs)("span", {
+          children: Bh("snowballFortsHud:suddenDeath")
+        }), (0, Eh.jsxs)("span", {
           className: "FortsClockTime",
-          children: [Math.floor(GZ / 60), ":", String(GZ % 60).padStart(2, "0")]
-        }, pZ ? GZ : "time")]
+          children: [Math.floor(kh / 60), ":", String(kh % 60).padStart(2, "0")]
+        }, Oh ? kh : "time")]
       })
     }
-    const df = (0, rZ.memo)((function(ZZ) {
+    const Jb = (0, Zh.memo)((function(hh) {
       let {
-        reticle: fZ
-      } = ZZ;
-      return (0, jZ.jsxs)("div", {
+        reticle: bh
+      } = hh;
+      return (0, Eh.jsxs)("div", {
         className: "FortsReticle",
-        ref: fZ.bindElement,
-        children: [(0, jZ.jsxs)("svg", {
+        ref: bh.bindElement,
+        children: [(0, Eh.jsxs)("svg", {
           viewBox: "-20 -20 40 40",
-          children: [(0, jZ.jsx)("circle", {
+          children: [(0, Eh.jsx)("circle", {
             className: "FortsReticleTrack",
             r: 15
-          }), (0, jZ.jsx)("circle", {
+          }), (0, Eh.jsx)("circle", {
             className: "FortsReticleFill",
             r: 15,
             style: {
-              strokeDasharray: Sf
+              strokeDasharray: Qb
             }
-          }), (0, jZ.jsx)("circle", {
+          }), (0, Eh.jsx)("circle", {
             className: "FortsReticleDot",
             r: "2.6"
-          }), (0, jZ.jsx)("path", {
+          }), (0, Eh.jsx)("path", {
             className: "FortsReticleTicks",
             d: "M13 13 L20 20 M-13 13 L-20 20 M13 -13 L20 -20 M-13 -13 L-20 -20"
           })]
-        }), (0, jZ.jsx)(BZ, {
+        }), (0, Eh.jsx)(uh, {
           className: "FortsReticleHit"
         })]
       })
     }));
 
-    function Ef(ZZ) {
+    function Sb(hh) {
       let {
-        self: fZ,
-        frozenByName: QZ,
-        markers: aZ
-      } = ZZ;
+        self: bh,
+        frozenByName: Bh,
+        markers: xh
+      } = hh;
       const {
-        t: sZ
-      } = (0, uZ.J)(), GZ = (0, oZ.f)(fZ.frozenEndsAt), pZ = 0 !== fZ.frozenEndsAt && GZ > 0, yZ = (0, oZ.f)(fZ.protectedEndsAt) > 0 && 0 !== fZ.protectedEndsAt;
-      return (0, hZ.b)("FortsStateFrozen", pZ), pZ ? (0, jZ.jsxs)("div", {
-        className: KZ()("FortsFrozen", {
-          Thawing: fZ.thawing
+        t: Vh
+      } = (0, th.D)(), kh = (0, mh.h)(bh.frozenEndsAt), Oh = 0 !== bh.frozenEndsAt && kh > 0, vh = (0, mh.h)(bh.protectedEndsAt) > 0 && 0 !== bh.protectedEndsAt;
+      return (0, Kh.b)("FortsStateFrozen", Oh), Oh ? (0, Eh.jsxs)("div", {
+        className: Th()("FortsFrozen", {
+          Thawing: bh.thawing
         }),
-        children: [(0, jZ.jsx)("div", {
+        children: [(0, Eh.jsx)("div", {
           className: "FortsFrost"
-        }), (0, jZ.jsxs)("div", {
+        }), (0, Eh.jsxs)("div", {
           className: "FortsFrozenCard",
-          children: [(0, jZ.jsxs)("div", {
+          children: [(0, Eh.jsxs)("div", {
             className: "FortsFrozenTitle",
-            children: [(0, jZ.jsx)(BZ, {
+            children: [(0, Eh.jsx)(uh, {
               className: "FortsFrozenIcon"
-            }), sZ("snowballFortsHud:frozen")]
-          }), QZ && (0, jZ.jsxs)("div", {
+            }), Vh("snowballFortsHud:frozen")]
+          }), Bh && (0, Eh.jsxs)("div", {
             className: "FortsFrozenBy",
-            children: [(0, jZ.jsx)("span", {
+            children: [(0, Eh.jsx)("span", {
               className: "FortsFrozenArrow",
-              ref: aZ.bindArrow,
+              ref: xh.bindArrow,
               children: "\u25b2"
-            }), sZ("snowballFortsHud:frozenBy", {
-              name: wZ(QZ)
+            }), Vh("snowballFortsHud:frozenBy", {
+              name: Mh(Bh)
             })]
-          }), (0, jZ.jsxs)("div", {
+          }), (0, Eh.jsxs)("div", {
             className: "FortsFrozenMeterRow",
-            children: [(0, jZ.jsx)("div", {
+            children: [(0, Eh.jsx)("div", {
               className: "FortsFrozenMeter",
-              children: (0, jZ.jsx)("i", {
+              children: (0, Eh.jsx)("i", {
                 style: {
-                  animationDuration: `${fZ.frozenMs}ms`,
-                  animationDelay: `${Math.round(1e3*GZ-fZ.frozenMs)}ms`
+                  animationDuration: `${bh.frozenMs}ms`,
+                  animationDelay: `${Math.round(1e3*kh-bh.frozenMs)}ms`
                 }
-              }, fZ.frozenEndsAt)
-            }), (0, jZ.jsx)("b", {
+              }, bh.frozenEndsAt)
+            }), (0, Eh.jsx)("b", {
               className: "FortsFrozenSeconds",
-              children: Math.ceil(GZ)
+              children: Math.ceil(kh)
             })]
-          }), (0, jZ.jsx)("div", {
+          }), (0, Eh.jsx)("div", {
             className: "FortsFrozenHint",
-            children: fZ.thawing ? sZ("snowballFortsHud:thawing") : sZ("snowballFortsHud:friendCanThawFaster")
+            children: bh.thawing ? Vh("snowballFortsHud:thawing") : Vh("snowballFortsHud:friendCanThawFaster")
           })]
         })]
-      }) : yZ ? (0, jZ.jsx)("div", {
+      }) : vh ? (0, Eh.jsx)("div", {
         className: "FortsSafe",
-        children: sZ("snowballFortsHud:safe")
+        children: Vh("snowballFortsHud:safe")
       }) : null
     }
-    const tf = (0, rZ.memo)((function(ZZ) {
+    const ab = (0, Zh.memo)((function(hh) {
       let {
-        wire: fZ,
-        markers: QZ
-      } = ZZ;
+        wire: bh,
+        markers: Bh
+      } = hh;
       const {
-        t: aZ
-      } = (0, uZ.J)();
-      return (0, jZ.jsxs)("div", {
-        ref: QZ.bindRoot,
+        t: xh
+      } = (0, th.D)();
+      return (0, Eh.jsxs)("div", {
+        ref: Bh.bindRoot,
         className: "FortsMarkers",
-        children: [(0, jZ.jsxs)("div", {
-          ref: QZ.bindThawBar,
+        children: [(0, Eh.jsxs)("div", {
+          ref: Bh.bindThawBar,
           className: "FortsThawBar",
-          children: [(0, jZ.jsx)("span", {
-            children: aZ("snowballFortsHud:thawingFriend")
-          }), (0, jZ.jsx)("div", {
+          children: [(0, Eh.jsx)("span", {
+            children: xh("snowballFortsHud:thawingFriend")
+          }), (0, Eh.jsx)("div", {
             className: "FortsThawBarTrack",
-            children: (0, jZ.jsx)("div", {
+            children: (0, Eh.jsx)("div", {
               className: "FortsThawBarFill"
             })
-          }), (0, jZ.jsx)("b", {
+          }), (0, Eh.jsx)("b", {
             className: "FortsThawBarSeconds"
           })]
-        }), (0, jZ.jsx)("svg", {
+        }), (0, Eh.jsx)("svg", {
           className: "FortsThawRings",
           viewBox: "0 0 100 100",
           preserveAspectRatio: "none",
-          children: fZ.map(((ZZ, fZ) => {
-            let [aZ] = ZZ;
-            return "frozenFriend" === aZ ? (0, jZ.jsxs)("g", {
-              ref: QZ.bindRing(fZ),
-              children: [(0, jZ.jsx)("path", {
+          children: bh.map(((hh, bh) => {
+            let [xh] = hh;
+            return "frozenFriend" === xh ? (0, Eh.jsxs)("g", {
+              ref: Bh.bindRing(bh),
+              children: [(0, Eh.jsx)("path", {
                 className: "FortsRingShade",
                 vectorEffect: "non-scaling-stroke"
-              }), (0, jZ.jsx)("path", {
+              }), (0, Eh.jsx)("path", {
                 className: "FortsRingLine",
                 vectorEffect: "non-scaling-stroke"
               })]
-            }, `${aZ}${fZ}`) : null
+            }, `${xh}${bh}`) : null
           }))
-        }), fZ.map(((ZZ, fZ) => {
-          let [sZ, , , , , , GZ] = ZZ;
-          return "crate" === sZ ? (0, jZ.jsx)(Af, {
-            ref: QZ.bindMarker(fZ),
-            item: null !== GZ && void 0 !== GZ ? GZ : ""
-          }, `${sZ}${fZ}`) : "present" === sZ ? (0, jZ.jsxs)("div", {
-            ref: QZ.bindMarker(fZ),
+        }), bh.map(((hh, bh) => {
+          let [Vh, , , , , , kh] = hh;
+          return "crate" === Vh ? (0, Eh.jsx)(ib, {
+            ref: Bh.bindMarker(bh),
+            item: null !== kh && void 0 !== kh ? kh : ""
+          }, `${Vh}${bh}`) : "present" === Vh ? (0, Eh.jsxs)("div", {
+            ref: Bh.bindMarker(bh),
             className: "FortsMarker Kind-present",
-            children: [(0, jZ.jsx)(ff, {
+            children: [(0, Eh.jsx)(bb, {
               className: "FortsMarkerIcon"
-            }), (0, jZ.jsx)("span", {
-              children: aZ("snowballFortsHud:grab")
+            }), (0, Eh.jsx)("span", {
+              children: xh("snowballFortsHud:grab")
             })]
-          }, `${sZ}${fZ}`) : (0, jZ.jsxs)("div", {
-            ref: QZ.bindMarker(fZ),
+          }, `${Vh}${bh}`) : (0, Eh.jsxs)("div", {
+            ref: Bh.bindMarker(bh),
             className: "FortsMarker Kind-frozenFriend",
-            children: [(0, jZ.jsxs)("div", {
+            children: [(0, Eh.jsxs)("div", {
               className: "FortsThawIcon",
-              children: [(0, jZ.jsx)(BZ, {
+              children: [(0, Eh.jsx)(uh, {
                 className: "FortsMarkerIcon"
-              }), (0, jZ.jsx)("svg", {
+              }), (0, Eh.jsx)("svg", {
                 className: "FortsThawMeter",
                 viewBox: "0 0 40 40",
-                children: (0, jZ.jsx)("circle", {
+                children: (0, Eh.jsx)("circle", {
                   className: "FortsThawMeterFill",
                   cx: "20",
                   cy: "20",
@@ -1700,144 +1700,144 @@ export const modules = {
                   pathLength: 100
                 })
               })]
-            }), (0, jZ.jsx)("span", {
+            }), (0, Eh.jsx)("span", {
               className: "FortsThawOut",
-              children: aZ("snowballFortsHud:thaw")
-            }), (0, jZ.jsx)("span", {
+              children: xh("snowballFortsHud:thaw")
+            }), (0, Eh.jsx)("span", {
               className: "FortsThawBlocked",
-              children: aZ("snowballFortsHud:thawBlocked")
-            }), (0, jZ.jsxs)("span", {
+              children: xh("snowballFortsHud:thawBlocked")
+            }), (0, Eh.jsxs)("span", {
               className: "FortsThawIn",
-              children: [aZ("snowballFortsHud:thawStay"), " ", (0, jZ.jsx)("b", {
+              children: [xh("snowballFortsHud:thawStay"), " ", (0, Eh.jsx)("b", {
                 className: "FortsThawSeconds"
               })]
             })]
-          }, `${sZ}${fZ}`)
+          }, `${Vh}${bh}`)
         }))]
       })
     }));
 
-    function Hf(ZZ) {
+    function Nb(hh) {
       let {
-        toast: fZ,
-        className: QZ
-      } = ZZ;
+        toast: bh,
+        className: Bh
+      } = hh;
       const {
-        t: aZ
-      } = (0, uZ.J)(), sZ = function(ZZ) {
-        const [, fZ] = (0, rZ.useState)(0);
-        (0, rZ.useEffect)((() => {
-          if (!ZZ) return;
-          const QZ = [ZZ.until, ZZ.until + bZ].map((ZZ => window.setTimeout((() => {
-            fZ((ZZ => ZZ + 1))
-          }), Math.max(0, ZZ - performance.now()))));
+        t: xh
+      } = (0, th.D)(), Vh = function(hh) {
+        const [, bh] = (0, Zh.useState)(0);
+        (0, Zh.useEffect)((() => {
+          if (!hh) return;
+          const Bh = [hh.until, hh.until + ih].map((hh => window.setTimeout((() => {
+            bh((hh => hh + 1))
+          }), Math.max(0, hh - performance.now()))));
           return () => {
-            for (const ZZ of QZ) window.clearTimeout(ZZ)
+            for (const hh of Bh) window.clearTimeout(hh)
           }
-        }), [ZZ]);
-        const QZ = performance.now();
-        if (!ZZ || QZ >= ZZ.until + bZ) return "hidden";
-        return QZ >= ZZ.until ? "leaving" : "shown"
-      }(fZ);
-      if ("hidden" === sZ || !fZ) return null;
-      const [, GZ, pZ, , yZ] = fZ.wire, {
-        title: NZ,
-        detail: gZ
-      } = function(ZZ, fZ) {
-        switch (fZ[0]) {
+        }), [hh]);
+        const Bh = performance.now();
+        if (!hh || Bh >= hh.until + ih) return "hidden";
+        return Bh >= hh.until ? "leaving" : "shown"
+      }(bh);
+      if ("hidden" === Vh || !bh) return null;
+      const [, kh, Oh, , vh] = bh.wire, {
+        title: Rh,
+        detail: nh
+      } = function(hh, bh) {
+        switch (bh[0]) {
           case "countdown":
             return {
-              title: String(fZ[1]), detail: ""
+              title: String(bh[1]), detail: ""
             };
           case "momentSoon":
             return {
-              title: ZZ(RZ[fZ[1]].title), detail: ZZ("snowballFortsHud:toastMomentSoon", {
-                seconds: fZ[2]
+              title: hh(Ph[bh[1]].title), detail: hh("snowballFortsHud:toastMomentSoon", {
+                seconds: bh[2]
               })
             };
           case "moment":
             return {
-              title: ZZ(RZ[fZ[1]].title), detail: ZZ(RZ[fZ[1]].detail)
+              title: hh(Ph[bh[1]].title), detail: hh(Ph[bh[1]].detail)
             };
           case "modifier": {
-            const QZ = TZ[fZ[1]];
+            const Bh = yh[bh[1]];
             return {
-              title: ZZ("snowballFortsHud:toastModifier", {
-                name: ZZ(QZ.name)
+              title: hh("snowballFortsHud:toastModifier", {
+                name: hh(Bh.name)
               }),
-              detail: ZZ(QZ.detail)
+              detail: hh(Bh.detail)
             }
           }
           case "streakLost":
           case "streakStopped":
             return {
-              title: ZZ("streakLost" === fZ[0] ? "snowballFortsHud:toastStreakLost" : "snowballFortsHud:toastStreakStopped"), detail: ZZ("snowballFortsHud:toastStreakEnded", {
-                by: wZ(fZ[1]),
-                name: wZ(fZ[2]),
-                rows: fZ[3]
+              title: hh("streakLost" === bh[0] ? "snowballFortsHud:toastStreakLost" : "snowballFortsHud:toastStreakStopped"), detail: hh("snowballFortsHud:toastStreakEnded", {
+                by: Mh(bh[1]),
+                name: Mh(bh[2]),
+                rows: bh[3]
               })
             };
           case "streakYou":
             return {
-              title: ZZ("snowballFortsHud:toastStreakYou", {
-                count: fZ[1]
-              }), detail: ZZ("snowballFortsHud:toastStreakYouDetail")
+              title: hh("snowballFortsHud:toastStreakYou", {
+                count: bh[1]
+              }), detail: hh("snowballFortsHud:toastStreakYouDetail")
             };
           case "crateDrop":
             return {
-              title: fZ[1] ? ZZ("snowballFortsHud:toastCrateFor", {
-                team: ZZ(OZ[fZ[1]])
-              }) : ZZ("snowballFortsHud:toastCrateDrop"), detail: ZZ(fZ[2] ? "snowballFortsHud:toastCrateFollow" : "snowballFortsHud:toastCrateCatchUp")
+              title: bh[1] ? hh("snowballFortsHud:toastCrateFor", {
+                team: hh(eh[bh[1]])
+              }) : hh("snowballFortsHud:toastCrateDrop"), detail: hh(bh[2] ? "snowballFortsHud:toastCrateFollow" : "snowballFortsHud:toastCrateCatchUp")
             };
           case "alreadyHaveItem":
             return {
-              title: ZZ("snowballFortsHud:toastAlreadyHaveItem", {
-                item: ZZ(FZ[fZ[1]])
-              }), detail: ZZ("snowballFortsHud:toastLeaveForTeammate")
+              title: hh("snowballFortsHud:toastAlreadyHaveItem", {
+                item: hh(Gh[bh[1]])
+              }), detail: hh("snowballFortsHud:toastLeaveForTeammate")
             };
           case "itemRanOut":
           case "itemLost":
           case "itemEmpty":
             return {
-              title: ZZ(lZ[fZ[0]], {
-                item: ZZ(FZ[fZ[1]])
+              title: hh(Uh[bh[0]], {
+                item: hh(Gh[bh[1]])
               }), detail: ""
             };
           case "enemyHasItem":
             return {
-              title: ZZ("snowballFortsHud:toastEnemyHasItem", {
-                name: wZ(fZ[1]),
-                item: ZZ(FZ[fZ[2]])
-              }), detail: ZZ("snowballFortsHud:toastFreezeBeforeUse")
+              title: hh("snowballFortsHud:toastEnemyHasItem", {
+                name: Mh(bh[1]),
+                item: hh(Gh[bh[2]])
+              }), detail: hh("snowballFortsHud:toastFreezeBeforeUse")
             };
           case "mistletoeThawed":
             return {
-              title: 1 === fZ[1] ? ZZ("snowballFortsHud:toastMistletoeThawedOne") : ZZ("snowballFortsHud:toastMistletoeThawedMany", {
-                count: fZ[1]
-              }), detail: ZZ("snowballFortsHud:toastTeamwork")
+              title: 1 === bh[1] ? hh("snowballFortsHud:toastMistletoeThawedOne") : hh("snowballFortsHud:toastMistletoeThawedMany", {
+                count: bh[1]
+              }), detail: hh("snowballFortsHud:toastTeamwork")
             };
           case "presentFor":
-            return fZ[2] ? {
-              title: ZZ("snowballFortsHud:toastPresentForYou"),
-              detail: ZZ("snowballFortsHud:toastPresentGrab", {
-                rows: fZ[3]
+            return bh[2] ? {
+              title: hh("snowballFortsHud:toastPresentForYou"),
+              detail: hh("snowballFortsHud:toastPresentGrab", {
+                rows: bh[3]
               })
             } : {
-              title: ZZ("snowballFortsHud:toastPresentFor", {
-                team: ZZ(OZ[fZ[1]])
+              title: hh("snowballFortsHud:toastPresentFor", {
+                team: hh(eh[bh[1]])
               }),
-              detail: ZZ("snowballFortsHud:toastPresentHeadStart")
+              detail: hh("snowballFortsHud:toastPresentHeadStart")
             };
           case "gotPresent":
             return {
-              title: ZZ("snowballFortsHud:toastGotPresent"), detail: ZZ("snowballFortsHud:toastPresentMoves", {
-                rows: fZ[1]
+              title: hh("snowballFortsHud:toastGotPresent"), detail: hh("snowballFortsHud:toastPresentMoves", {
+                rows: bh[1]
               })
             };
           case "almostThere":
             return {
-              title: ZZ("snowballFortsHud:toastAlmostThere"), detail: ZZ("snowballFortsHud:toastPushInto", {
-                team: ZZ(OZ[fZ[1]])
+              title: hh("snowballFortsHud:toastAlmostThere"), detail: hh("snowballFortsHud:toastPushInto", {
+                team: hh(eh[bh[1]])
               })
             };
           case "thawedYou":
@@ -1845,361 +1845,361 @@ export const modules = {
           case "mistletoeThawedYou":
           case "youThawed":
           case "yourWarmThawed": {
-            const [QZ, aZ] = xZ[fZ[0]];
+            const [Bh, xh] = Ah[bh[0]];
             return {
-              title: ZZ(QZ, {
-                name: wZ(fZ[1])
+              title: hh(Bh, {
+                name: Mh(bh[1])
               }),
-              detail: ZZ(aZ)
+              detail: hh(xh)
             }
           }
           default: {
-            const [QZ, aZ] = mZ[fZ[0]];
+            const [Bh, xh] = rh[bh[0]];
             return {
-              title: ZZ(QZ),
-              detail: aZ ? ZZ(aZ) : ""
+              title: hh(Bh),
+              detail: xh ? hh(xh) : ""
             }
           }
         }
-      }(aZ, GZ), IZ = (0, jZ.jsxs)("div", {
-        className: KZ()(QZ, `Tone-${pZ}`, {
-          Leaving: "leaving" === sZ,
-          HasIcon: !!yZ
+      }(xh, kh), oh = (0, Eh.jsxs)("div", {
+        className: Th()(Bh, `Tone-${Oh}`, {
+          Leaving: "leaving" === Vh,
+          HasIcon: !!vh
         }),
-        children: [(0, jZ.jsx)(Nf, {
-          icon: yZ,
-          className: `${QZ}Badge`
-        }), (0, jZ.jsxs)("div", {
-          className: `${QZ}Text`,
-          children: [(0, jZ.jsx)("div", {
-            className: `${QZ}Title`,
-            children: NZ
-          }), gZ && (0, jZ.jsx)("div", {
-            className: `${QZ}Detail`,
-            children: gZ
+        children: [(0, Eh.jsx)(Rb, {
+          icon: vh,
+          className: `${Bh}Badge`
+        }), (0, Eh.jsxs)("div", {
+          className: `${Bh}Text`,
+          children: [(0, Eh.jsx)("div", {
+            className: `${Bh}Title`,
+            children: Rh
+          }), nh && (0, Eh.jsx)("div", {
+            className: `${Bh}Detail`,
+            children: nh
           })]
         })]
-      }, fZ.key);
-      return "FortsPlate" === QZ ? (0, jZ.jsx)("div", {
-        className: KZ()("FortsPlateWrap", {
-          Leaving: "leaving" === sZ
+      }, bh.key);
+      return "FortsPlate" === Bh ? (0, Eh.jsx)("div", {
+        className: Th()("FortsPlateWrap", {
+          Leaving: "leaving" === Vh
         }),
-        children: IZ
-      }, fZ.key) : IZ
+        children: oh
+      }, bh.key) : oh
     }
-    var Pf = QZ(66207),
-      Uf = QZ(66455);
-    const kf = {
+    var gb = Bh(66183),
+      Fb = Bh(66420);
+    const sb = {
       frozenFriend: 0,
       crate: 1,
       present: 2
     };
-    class Vf {
-      constructor(ZZ, fZ, QZ) {
-        this.api = ZZ, this.localPlayerId = fZ, this.store = QZ, this.markers = new Map, this.rings = new Map, this.refs = new Map, this.ringRefs = new Map, this.thaw = new Map, this.arrow = null, this.root = null, this.shownSelfFrozen = !1, this.bar = null, this.barShownPct = -1, this.barSeconds = "", this.shownArrowDeg = NaN, this.viewport = {
+    class qb {
+      constructor(hh, bh, Bh) {
+        this.api = hh, this.localPlayerId = bh, this.store = Bh, this.markers = new Map, this.rings = new Map, this.refs = new Map, this.ringRefs = new Map, this.thaw = new Map, this.arrow = null, this.root = null, this.shownSelfFrozen = !1, this.bar = null, this.barShownPct = -1, this.barSeconds = "", this.shownArrowDeg = NaN, this.viewport = {
           width: window.innerWidth,
           height: window.innerHeight
-        }, this.target = [0, 0, 0], this.shownMarkers = null, this.shownCount = 0, this.shownFlags = new Map, this.topBarBottom = 0, this.rootFontPx = Df(), this.touch = window.matchMedia("(pointer: coarse)").matches, this.bindThawBar = ZZ => {
-          this.bar = ZZ ? {
-            root: ZZ,
-            fill: ZZ.querySelector(".FortsThawBarFill"),
-            seconds: ZZ.querySelector(".FortsThawBarSeconds")
+        }, this.target = [0, 0, 0], this.shownMarkers = null, this.shownCount = 0, this.shownFlags = new Map, this.topBarBottom = 0, this.rootFontPx = zb(), this.touch = window.matchMedia("(pointer: coarse)").matches, this.bindThawBar = hh => {
+          this.bar = hh ? {
+            root: hh,
+            fill: hh.querySelector(".FortsThawBarFill"),
+            seconds: hh.querySelector(".FortsThawBarSeconds")
           } : null, this.barShownPct = -1
-        }, this.bindRoot = ZZ => {
-          this.root = ZZ, this.shownSelfFrozen = !1
-        }, this.bindArrow = ZZ => {
-          this.arrow = ZZ, this.shownArrowDeg = NaN
-        }, this.shownMarkerEls = new Map, this.shownEdgeDeg = new Map, this.edgePlaced = [], this.screenPlaced = [], this.RJ = () => {
+        }, this.bindRoot = hh => {
+          this.root = hh, this.shownSelfFrozen = !1
+        }, this.bindArrow = hh => {
+          this.arrow = hh, this.shownArrowDeg = NaN
+        }, this.shownMarkerEls = new Map, this.shownEdgeDeg = new Map, this.edgePlaced = [], this.screenPlaced = [], this.mw = () => {
           this.viewport = {
             width: window.innerWidth,
             height: window.innerHeight
-          }, this.rootFontPx = Df()
-        }, window.addEventListener("resize", this.RJ)
+          }, this.rootFontPx = zb()
+        }, window.addEventListener("resize", this.mw)
       }
-      bindMarker(ZZ) {
-        let fZ = this.refs.get(ZZ);
-        return fZ || (fZ = fZ => {
-          this.shownFlags.delete(ZZ), this.shownEdgeDeg.delete(ZZ), fZ ? this.markers.set(ZZ, {
-            marker: fZ,
-            meter: fZ.querySelector(".FortsThawMeterFill"),
-            seconds: fZ.querySelector(".FortsThawSeconds")
-          }) : this.markers.delete(ZZ)
-        }, this.refs.set(ZZ, fZ)), fZ
+      bindMarker(hh) {
+        let bh = this.refs.get(hh);
+        return bh || (bh = bh => {
+          this.shownFlags.delete(hh), this.shownEdgeDeg.delete(hh), bh ? this.markers.set(hh, {
+            marker: bh,
+            meter: bh.querySelector(".FortsThawMeterFill"),
+            seconds: bh.querySelector(".FortsThawSeconds")
+          }) : this.markers.delete(hh)
+        }, this.refs.set(hh, bh)), bh
       }
-      bindRing(ZZ) {
-        let fZ = this.ringRefs.get(ZZ);
-        return fZ || (fZ = fZ => {
-          fZ ? this.rings.set(ZZ, {
-            group: fZ,
-            paths: [...fZ.querySelectorAll("path")]
-          }) : this.rings.delete(ZZ)
-        }, this.ringRefs.set(ZZ, fZ)), fZ
+      bindRing(hh) {
+        let bh = this.ringRefs.get(hh);
+        return bh || (bh = bh => {
+          bh ? this.rings.set(hh, {
+            group: bh,
+            paths: [...bh.querySelectorAll("path")]
+          }) : this.rings.delete(hh)
+        }, this.ringRefs.set(hh, bh)), bh
       }
-      setTopBarBottom(ZZ) {
-        this.topBarBottom = ZZ
+      setTopBarBottom(hh) {
+        this.topBarBottom = hh
       }
       refreshRootFont() {
-        this.rootFontPx = Df()
+        this.rootFontPx = zb()
       }
-      frame(ZZ) {
-        const fZ = (50 - ZZ.screenBandPct.y) / 100 * this.viewport.height,
-          QZ = {
+      frame(hh) {
+        const bh = (50 - hh.screenBandPct.y) / 100 * this.viewport.height,
+          Bh = {
             x: 30,
             top: Math.max(30, this.topBarBottom + 22),
-            bottom: 22 + fZ
+            bottom: 22 + bh
           },
-          aZ = this.api.checkValid(this.localPlayerId) ? this.api.eW(this.localPlayerId) : null,
-          sZ = performance.now(),
-          pZ = this.store.self.frozenEndsAt > sZ;
-        this.root && pZ !== this.shownSelfFrozen && (this.shownSelfFrozen = pZ, this.root.classList.toggle("SelfFrozen", pZ)), this.shownMarkers !== this.store.markers && (this.shownMarkers = this.store.markers, this.keepThawFor(this.store.markers.filter((ZZ => {
-          let [fZ] = ZZ;
-          return "frozenFriend" === fZ
+          xh = this.api.checkValid(this.localPlayerId) ? this.api.mC(this.localPlayerId) : null,
+          Vh = performance.now(),
+          Oh = this.store.self.frozenEndsAt > Vh;
+        this.root && Oh !== this.shownSelfFrozen && (this.shownSelfFrozen = Oh, this.root.classList.toggle("SelfFrozen", Oh)), this.shownMarkers !== this.store.markers && (this.shownMarkers = this.store.markers, this.keepThawFor(this.store.markers.filter((hh => {
+          let [bh] = hh;
+          return "frozenFriend" === bh
         })).length));
-        let yZ = -1;
+        let vh = -1;
         this.edgePlaced.length = 0, this.screenPlaced.length = 0;
-        const rZ = (this.touch ? 3 : 2.5) * this.rootFontPx,
-          NZ = this.store.markers.map(((ZZ, fZ) => fZ)).sort(((ZZ, fZ) => {
-            var QZ, aZ;
-            return (null !== (QZ = kf[this.store.markers[ZZ][0]]) && void 0 !== QZ ? QZ : 9) - (null !== (aZ = kf[this.store.markers[fZ][0]]) && void 0 !== aZ ? aZ : 9)
+        const Zh = (this.touch ? 3 : 2.5) * this.rootFontPx,
+          Rh = this.store.markers.map(((hh, bh) => bh)).sort(((hh, bh) => {
+            var Bh, xh;
+            return (null !== (Bh = sb[this.store.markers[hh][0]]) && void 0 !== Bh ? Bh : 9) - (null !== (xh = sb[this.store.markers[bh][0]]) && void 0 !== xh ? xh : 9)
           }));
-        for (const gZ of NZ) {
-          const [fZ, NZ, IZ, CZ, KZ, vZ] = this.store.markers[gZ], uZ = this.markers.get(gZ);
-          if (!uZ) continue;
-          this.target[0] = NZ, this.target[1] = IZ + 3.3, this.target[2] = CZ;
-          const qZ = ZZ.projectWorldPosToViewport(this.target),
-            zZ = null !== qZ && void 0 !== qZ ? qZ : ZZ.projectWorldPosToScreenPos(this.target),
-            hZ = (0, Uf.d)({
-              x: zZ.x,
-              y: zZ.y,
-              text: qZ
-            }, QZ, this.viewport),
-            oZ = !qZ || hZ.x !== zZ.x || hZ.y !== zZ.y;
-          if (oZ && this.touch && hZ.y > 55 && (hZ.x = Math.min(hZ.x, 78)), oZ) {
-            this.spreadOnEdge(hZ);
-            const ZZ = Math.round(180 * Math.atan2((hZ.y - 50) / 100 * this.viewport.height, (hZ.x - 50) / 100 * this.viewport.width) / Math.PI / 5);
-            this.shownEdgeDeg.get(gZ) !== ZZ && (this.shownEdgeDeg.set(gZ, ZZ), uZ.marker.style.setProperty("--edgeDeg", 5 * ZZ + "deg"))
+        for (const nh of Rh) {
+          const [bh, Rh, oh, Wh, Th, Hh] = this.store.markers[nh], th = this.markers.get(nh);
+          if (!th) continue;
+          this.target[0] = Rh, this.target[1] = oh + 3.3, this.target[2] = Wh;
+          const fh = hh.projectWorldPosToViewport(this.target),
+            Xh = null !== fh && void 0 !== fh ? fh : hh.projectWorldPosToScreenPos(this.target),
+            Kh = (0, Fb.d)({
+              x: Xh.x,
+              y: Xh.y,
+              text: fh
+            }, Bh, this.viewport),
+            mh = !fh || Kh.x !== Xh.x || Kh.y !== Xh.y;
+          if (mh && this.touch && Kh.y > 55 && (Kh.x = Math.min(Kh.x, 78)), mh) {
+            this.spreadOnEdge(Kh);
+            const hh = Math.round(180 * Math.atan2((Kh.y - 50) / 100 * this.viewport.height, (Kh.x - 50) / 100 * this.viewport.width) / Math.PI / 5);
+            this.shownEdgeDeg.get(nh) !== hh && (this.shownEdgeDeg.set(nh, hh), th.marker.style.setProperty("--edgeDeg", 5 * hh + "deg"))
           }
-          oZ || this.spreadOnScreen(hZ);
-          const nZ = !oZ && Math.hypot((hZ.x - 50) / 100 * this.viewport.width, (hZ.y - 50) / 100 * this.viewport.height) < rZ;
-          if (this.showFlags(gZ, uZ.marker, oZ, nZ), (0, Pf.c)(uZ.marker, Math.round(100 * hZ.x) / 100, Math.round(100 * hZ.y) / 100), "frozenFriend" === fZ) {
-            const fZ = aZ && !pZ ? Math.hypot(aZ[0] - NZ, aZ[2] - CZ) : 1 / 0,
-              QZ = this.runThaw(gZ, uZ, fZ <= GZ, KZ, vZ, sZ);
-            fZ <= GZ && (yZ = Math.max(yZ, QZ)), this.drawRing(gZ, ZZ, NZ, IZ, CZ, fZ)
+          mh || this.spreadOnScreen(Kh);
+          const wh = !mh && Math.hypot((Kh.x - 50) / 100 * this.viewport.width, (Kh.y - 50) / 100 * this.viewport.height) < Zh;
+          if (this.showFlags(nh, th.marker, mh, wh), (0, gb.d)(th.marker, Math.round(100 * Kh.x) / 100, Math.round(100 * Kh.y) / 100), "frozenFriend" === bh) {
+            const bh = xh && !Oh ? Math.hypot(xh[0] - Rh, xh[2] - Wh) : 1 / 0,
+              Bh = this.runThaw(nh, th, bh <= kh, Th, Hh, Vh);
+            bh <= kh && (vh = Math.max(vh, Bh)), this.drawRing(nh, hh, Rh, oh, Wh, bh)
           }
         }
-        this.showBar(yZ), this.turnArrow(ZZ.cameraHeading)
+        this.showBar(vh), this.turnArrow(hh.cameraHeading)
       }
       dispose() {
-        window.removeEventListener("resize", this.RJ), this.markers.clear(), this.rings.clear(), this.refs.clear(), this.ringRefs.clear(), this.thaw.clear(), this.shownFlags.clear(), this.shownMarkerEls.clear(), this.shownEdgeDeg.clear(), this.arrow = null, this.root = null, this.bar = null
+        window.removeEventListener("resize", this.mw), this.markers.clear(), this.rings.clear(), this.refs.clear(), this.ringRefs.clear(), this.thaw.clear(), this.shownFlags.clear(), this.shownMarkerEls.clear(), this.shownEdgeDeg.clear(), this.arrow = null, this.root = null, this.bar = null
       }
-      runThaw(ZZ, fZ, QZ, aZ, sZ, GZ) {
-        let yZ = this.thaw.get(ZZ);
-        yZ || (yZ = {
+      runThaw(hh, bh, Bh, xh, Vh, kh) {
+        let vh = this.thaw.get(hh);
+        vh || (vh = {
           shownPct: 0,
           enteredAt: 0,
           inRange: !1,
           seconds: ""
-        }, this.thaw.set(ZZ, yZ)), QZ && !yZ.inRange && (yZ.enteredAt = GZ);
-        let rZ = 0;
-        var NZ;
-        (sZ && (rZ = aZ + (GZ - this.store.markersAt) / pZ * 100), QZ && (rZ = Math.max(rZ, (GZ - yZ.enteredAt) / pZ * 100)), rZ = QZ || sZ ? Math.min(100, Math.max(rZ, yZ.shownPct)) : 0, QZ !== yZ.inRange && (yZ.inRange = QZ, fZ.marker.classList.toggle("InRange", QZ)), Math.round(rZ) !== Math.round(yZ.shownPct)) && (null === (NZ = fZ.meter) || void 0 === NZ || NZ.style.setProperty("stroke-dashoffset", String(100 - Math.round(rZ))));
-        yZ.shownPct = rZ;
-        const gZ = Yf(rZ);
-        return fZ.seconds && gZ !== yZ.seconds && (yZ.seconds = gZ, fZ.seconds.textContent = gZ), rZ
+        }, this.thaw.set(hh, vh)), Bh && !vh.inRange && (vh.enteredAt = kh);
+        let Zh = 0;
+        var Rh;
+        (Vh && (Zh = xh + (kh - this.store.markersAt) / Oh * 100), Bh && (Zh = Math.max(Zh, (kh - vh.enteredAt) / Oh * 100)), Zh = Bh || Vh ? Math.min(100, Math.max(Zh, vh.shownPct)) : 0, Bh !== vh.inRange && (vh.inRange = Bh, bh.marker.classList.toggle("InRange", Bh)), Math.round(Zh) !== Math.round(vh.shownPct)) && (null === (Rh = bh.meter) || void 0 === Rh || Rh.style.setProperty("stroke-dashoffset", String(100 - Math.round(Zh))));
+        vh.shownPct = Zh;
+        const nh = cb(Zh);
+        return bh.seconds && nh !== vh.seconds && (vh.seconds = nh, bh.seconds.textContent = nh), Zh
       }
-      showFlags(ZZ, fZ, QZ, aZ) {
-        const sZ = (QZ ? 1 : 0) | (aZ ? 2 : 0);
-        this.shownFlags.get(ZZ) === sZ && this.shownMarkerEls.get(ZZ) === fZ || (this.shownFlags.set(ZZ, sZ), this.shownMarkerEls.set(ZZ, fZ), fZ.classList.toggle("AtEdge", QZ), fZ.classList.toggle("NearCentre", aZ))
+      showFlags(hh, bh, Bh, xh) {
+        const Vh = (Bh ? 1 : 0) | (xh ? 2 : 0);
+        this.shownFlags.get(hh) === Vh && this.shownMarkerEls.get(hh) === bh || (this.shownFlags.set(hh, Vh), this.shownMarkerEls.set(hh, bh), bh.classList.toggle("AtEdge", Bh), bh.classList.toggle("NearCentre", xh))
       }
-      spreadOnScreen(ZZ) {
+      spreadOnScreen(hh) {
         const {
-          width: fZ,
-          height: QZ
+          width: bh,
+          height: Bh
         } = this.viewport;
-        for (let aZ = 0; aZ < 4; aZ++) {
-          const aZ = this.screenPlaced.find((aZ => Math.hypot((aZ.x - ZZ.x) / 100 * fZ, (aZ.y - ZZ.y) / 100 * QZ) < 52));
-          if (!aZ) break;
-          const sZ = ZZ.x >= aZ.x ? 1 : -1;
-          ZZ.x = Math.max(2, Math.min(98, aZ.x + sZ * (60 / fZ) * 100))
+        for (let xh = 0; xh < 4; xh++) {
+          const xh = this.screenPlaced.find((xh => Math.hypot((xh.x - hh.x) / 100 * bh, (xh.y - hh.y) / 100 * Bh) < 52));
+          if (!xh) break;
+          const Vh = hh.x >= xh.x ? 1 : -1;
+          hh.x = Math.max(2, Math.min(98, xh.x + Vh * (60 / bh) * 100))
         }
         this.screenPlaced.push({
-          x: ZZ.x,
-          y: ZZ.y
+          x: hh.x,
+          y: hh.y
         })
       }
-      spreadOnEdge(ZZ) {
+      spreadOnEdge(hh) {
         const {
-          width: fZ,
-          height: QZ
-        } = this.viewport, aZ = Math.abs(ZZ.x - 50) / 100 >= Math.abs(ZZ.y - 50) / 100 - .001 && (ZZ.x < 10 || ZZ.x > 90);
-        for (let sZ = 0; sZ < 6; sZ++) {
-          if (!this.edgePlaced.some((aZ => Math.hypot((aZ.x - ZZ.x) / 100 * fZ, (aZ.y - ZZ.y) / 100 * QZ) < 48))) break;
-          aZ ? ZZ.y = Math.min(90, ZZ.y + 48 / QZ * 100) : ZZ.x = Math.min(90, ZZ.x + 48 / fZ * 100)
+          width: bh,
+          height: Bh
+        } = this.viewport, xh = Math.abs(hh.x - 50) / 100 >= Math.abs(hh.y - 50) / 100 - .001 && (hh.x < 10 || hh.x > 90);
+        for (let Vh = 0; Vh < 6; Vh++) {
+          if (!this.edgePlaced.some((xh => Math.hypot((xh.x - hh.x) / 100 * bh, (xh.y - hh.y) / 100 * Bh) < 48))) break;
+          xh ? hh.y = Math.min(90, hh.y + 48 / Bh * 100) : hh.x = Math.min(90, hh.x + 48 / bh * 100)
         }
         this.edgePlaced.push({
-          x: ZZ.x,
-          y: ZZ.y
+          x: hh.x,
+          y: hh.y
         })
       }
-      showBar(ZZ) {
-        var fZ;
+      showBar(hh) {
+        var bh;
         if (!this.bar) return;
-        const QZ = Math.round(ZZ);
-        if (QZ === this.barShownPct) return;
-        const aZ = QZ >= 0;
-        if (aZ !== this.barShownPct >= 0 && this.bar.root.classList.toggle("Shown", aZ), this.barShownPct = QZ, QZ < 0) return;
-        null === (fZ = this.bar.fill) || void 0 === fZ || fZ.style.setProperty("transform", `scaleX(${QZ/100})`);
-        const sZ = Yf(ZZ);
-        this.bar.seconds && sZ !== this.barSeconds && (this.barSeconds = sZ, this.bar.seconds.textContent = sZ)
+        const Bh = Math.round(hh);
+        if (Bh === this.barShownPct) return;
+        const xh = Bh >= 0;
+        if (xh !== this.barShownPct >= 0 && this.bar.root.classList.toggle("Shown", xh), this.barShownPct = Bh, Bh < 0) return;
+        null === (bh = this.bar.fill) || void 0 === bh || bh.style.setProperty("transform", `scaleX(${Bh/100})`);
+        const Vh = cb(hh);
+        this.bar.seconds && Vh !== this.barSeconds && (this.barSeconds = Vh, this.bar.seconds.textContent = Vh)
       }
-      keepThawFor(ZZ) {
-        ZZ !== this.shownCount && (this.shownCount = ZZ, this.thaw.clear())
+      keepThawFor(hh) {
+        hh !== this.shownCount && (this.shownCount = hh, this.thaw.clear())
       }
-      drawRing(ZZ, fZ, QZ, aZ, sZ, pZ) {
-        var yZ;
-        const rZ = this.rings.get(ZZ);
-        if (!rZ) return;
-        const NZ = pZ <= GZ;
-        rZ.group.classList.contains("InRange") !== NZ && rZ.group.classList.toggle("InRange", NZ);
-        let gZ = "";
-        if (pZ <= 24) {
-          let ZZ = !1;
-          for (let pZ = 0; pZ <= 40; pZ++) {
-            const yZ = pZ / 40 * Math.PI * 2;
-            this.target[0] = QZ + Math.cos(yZ) * GZ, this.target[1] = aZ + .06, this.target[2] = sZ + Math.sin(yZ) * GZ;
-            const rZ = fZ.projectWorldPosToViewport(this.target);
-            rZ ? (gZ += `${ZZ?"L":"M"}${rZ.x.toFixed(2)} ${rZ.y.toFixed(2)}`, ZZ = !0) : ZZ = !1
+      drawRing(hh, bh, Bh, xh, Vh, Oh) {
+        var vh;
+        const Zh = this.rings.get(hh);
+        if (!Zh) return;
+        const Rh = Oh <= kh;
+        Zh.group.classList.contains("InRange") !== Rh && Zh.group.classList.toggle("InRange", Rh);
+        let nh = "";
+        if (Oh <= 24) {
+          let hh = !1;
+          for (let Oh = 0; Oh <= 40; Oh++) {
+            const vh = Oh / 40 * Math.PI * 2;
+            this.target[0] = Bh + Math.cos(vh) * kh, this.target[1] = xh + .06, this.target[2] = Vh + Math.sin(vh) * kh;
+            const Zh = bh.projectWorldPosToViewport(this.target);
+            Zh ? (nh += `${hh?"L":"M"}${Zh.x.toFixed(2)} ${Zh.y.toFixed(2)}`, hh = !0) : hh = !1
           }
         }
-        if ((null === (yZ = rZ.paths[0]) || void 0 === yZ ? void 0 : yZ.getAttribute("d")) !== gZ)
-          for (const GZ of rZ.paths) GZ.setAttribute("d", gZ)
+        if ((null === (vh = Zh.paths[0]) || void 0 === vh ? void 0 : vh.getAttribute("d")) !== nh)
+          for (const kh of Zh.paths) kh.setAttribute("d", nh)
       }
-      turnArrow(ZZ) {
-        const [fZ, QZ, aZ] = this.store.frozenBy;
-        if (!this.arrow || !fZ || !this.api.checkValid(this.localPlayerId)) return;
-        const sZ = this.api.eW(this.localPlayerId),
-          GZ = Math.round(180 * (Math.atan2(QZ - sZ[0], aZ - sZ[2]) - ZZ) / Math.PI);
-        GZ !== this.shownArrowDeg && (this.shownArrowDeg = GZ, this.arrow.style.transform = `rotate(${GZ}deg)`)
+      turnArrow(hh) {
+        const [bh, Bh, xh] = this.store.frozenBy;
+        if (!this.arrow || !bh || !this.api.checkValid(this.localPlayerId)) return;
+        const Vh = this.api.mC(this.localPlayerId),
+          kh = Math.round(180 * (Math.atan2(Bh - Vh[0], xh - Vh[2]) - hh) / Math.PI);
+        kh !== this.shownArrowDeg && (this.shownArrowDeg = kh, this.arrow.style.transform = `rotate(${kh}deg)`)
       }
     }
-    const Df = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
-      Yf = ZZ => `${Math.max(0,(100-ZZ)/100*1.5).toFixed(1)}s`;
-    QZ(913).h.clientTicksPerSecond;
-    var Of = QZ(39747);
-    const Ff = "FortsHudActive";
-    class Tf {
-      constructor(ZZ, fZ, QZ) {
-        this.api = ZZ, this.localPlayerId = fZ, this.store = QZ, this.element = null, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null, this.timers = new Map, this.firedAt = Number.NEGATIVE_INFINITY, this.readyAt = 0, this.fireMs = 1, this.tap = {
+    const zb = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
+      cb = hh => `${Math.max(0,(100-hh)/100*1.5).toFixed(1)}s`;
+    Bh(889).l.clientTicksPerSecond;
+    var Db = Bh(39681);
+    const jb = "FortsHudActive";
+    class eb {
+      constructor(hh, bh, Bh) {
+        this.api = hh, this.localPlayerId = bh, this.store = Bh, this.element = null, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null, this.timers = new Map, this.firedAt = Number.NEGATIVE_INFINITY, this.readyAt = 0, this.fireMs = 1, this.tap = {
           x: 0,
           y: 0,
           at: Number.NEGATIVE_INFINITY
-        }, this.tapPlaced = !1, this.tapShownUntil = 0, this.barToken = void 0, this.bindElement = ZZ => {
-          this.element = ZZ, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null
-        }, this.onBar = ZZ => {
+        }, this.tapPlaced = !1, this.tapShownUntil = 0, this.barToken = void 0, this.bindElement = hh => {
+          this.element = hh, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null
+        }, this.onBar = hh => {
           let {
-            duration: fZ
-          } = ZZ;
-          if (!(fZ >= 300) || !this.holdsLauncher()) return;
-          const QZ = performance.now();
-          this.firedAt = QZ, this.readyAt = QZ + fZ, this.fireMs = fZ
-        }, this.onTouchEnd = ZZ => {
-          const fZ = ZZ.changedTouches[0];
-          fZ && ZZ.target instanceof HTMLCanvasElement && (this.tap = {
-            x: fZ.clientX,
-            y: fZ.clientY,
+            duration: bh
+          } = hh;
+          if (!(bh >= 300) || !this.holdsLauncher()) return;
+          const Bh = performance.now();
+          this.firedAt = Bh, this.readyAt = Bh + bh, this.fireMs = bh
+        }, this.onTouchEnd = hh => {
+          const bh = hh.changedTouches[0];
+          bh && hh.target instanceof HTMLCanvasElement && (this.tap = {
+            x: bh.clientX,
+            y: bh.clientY,
             at: performance.now()
           })
-        }, document.body.classList.add(Ff), this.barToken = nZ.l.subscribe("middleScreenBarInitiate", this.onBar), document.addEventListener("touchend", this.onTouchEnd, {
+        }, document.body.classList.add(jb), this.barToken = wh.i.subscribe("middleScreenBarInitiate", this.onBar), document.addEventListener("touchend", this.onTouchEnd, {
           capture: !0,
           passive: !0
         })
       }
       frame() {
-        const ZZ = this.element;
-        if (!ZZ) return;
-        const fZ = performance.now(),
-          QZ = this.store.self.frozenEndsAt > fZ,
-          aZ = Math.max(0, this.readyAt - fZ),
-          sZ = Math.round(48 * (1 - Math.min(1, aZ / this.fireMs))) / 48;
-        sZ !== this.shownFill && (this.shownFill = sZ, ZZ.style.setProperty("--fortsReload", String(sZ)));
-        const GZ = 0 === aZ;
-        GZ !== this.shownReady && (GZ && !1 === this.shownReady && !QZ && this.api.playSound(this.localPlayerId, "pickUp", .45, 1.6), this.shownReady = GZ, ZZ.classList.toggle("Ready", GZ)), QZ !== this.shownFrozen && (this.shownFrozen = QZ, ZZ.classList.toggle("Frozen", QZ));
-        const pZ = (0, Of.c)();
-        pZ !== this.shownTapAim && (this.shownTapAim = pZ, ZZ.classList.toggle("TapAim", pZ)), GZ || (this.tapShownUntil = Math.max(this.tapShownUntil, this.readyAt + 400));
-        const yZ = pZ && this.tapPlaced && fZ < this.tapShownUntil;
-        yZ !== this.shownTapVisible && (this.shownTapVisible = yZ, ZZ.classList.toggle("TapShown", yZ))
+        const hh = this.element;
+        if (!hh) return;
+        const bh = performance.now(),
+          Bh = this.store.self.frozenEndsAt > bh,
+          xh = Math.max(0, this.readyAt - bh),
+          Vh = Math.round(48 * (1 - Math.min(1, xh / this.fireMs))) / 48;
+        Vh !== this.shownFill && (this.shownFill = Vh, hh.style.setProperty("--fortsReload", String(Vh)));
+        const kh = 0 === xh;
+        kh !== this.shownReady && (kh && !1 === this.shownReady && !Bh && this.api.playSound(this.localPlayerId, "pickUp", .45, 1.6), this.shownReady = kh, hh.classList.toggle("Ready", kh)), Bh !== this.shownFrozen && (this.shownFrozen = Bh, hh.classList.toggle("Frozen", Bh));
+        const Oh = (0, Db.d)();
+        Oh !== this.shownTapAim && (this.shownTapAim = Oh, hh.classList.toggle("TapAim", Oh)), kh || (this.tapShownUntil = Math.max(this.tapShownUntil, this.readyAt + 400));
+        const vh = Oh && this.tapPlaced && bh < this.tapShownUntil;
+        vh !== this.shownTapVisible && (this.shownTapVisible = vh, hh.classList.toggle("TapShown", vh))
       }
       hit() {
         this.flash("Chip", 250), this.flash("Hit", 450)
       }
       clicked() {
-        const ZZ = performance.now();
-        if (!(this.store.self.frozenEndsAt > ZZ) && this.holdsLauncher()) {
-          if ((0, Of.c)()) {
-            if (ZZ - this.tap.at > 150) return;
+        const hh = performance.now();
+        if (!(this.store.self.frozenEndsAt > hh) && this.holdsLauncher()) {
+          if ((0, Db.d)()) {
+            if (hh - this.tap.at > 150) return;
             this.placeAtTap()
           }
-          ZZ >= this.readyAt - 50 || ZZ - this.firedAt < 100 || (this.flash("Denied", 300), this.api.playSound(this.localPlayerId, "step_snow1", .5, .7))
+          hh >= this.readyAt - 50 || hh - this.firedAt < 100 || (this.flash("Denied", 300), this.api.playSound(this.localPlayerId, "step_snow1", .5, .7))
         }
       }
       dispose() {
-        for (const ZZ of this.timers.values()) window.clearTimeout(ZZ);
-        nZ.l.unsubscribe(this.barToken), document.removeEventListener("touchend", this.onTouchEnd, {
+        for (const hh of this.timers.values()) window.clearTimeout(hh);
+        wh.i.unsubscribe(this.barToken), document.removeEventListener("touchend", this.onTouchEnd, {
           capture: !0
-        }), document.body.classList.remove(Ff), this.element = null
+        }), document.body.classList.remove(jb), this.element = null
       }
       holdsLauncher() {
-        var ZZ;
-        return "Snowball Launcher" === (null === (ZZ = this.api.dD(this.localPlayerId)) || void 0 === ZZ ? void 0 : ZZ.name)
+        var hh;
+        return "Snowball Launcher" === (null === (hh = this.api.eD(this.localPlayerId)) || void 0 === hh ? void 0 : hh.name)
       }
       placeAtTap() {
-        const ZZ = this.element;
-        ZZ && (this.tapPlaced = !0, ZZ.style.setProperty("--fortsTapX", `${this.tap.x}px`), ZZ.style.setProperty("--fortsTapY", `${this.tap.y}px`))
+        const hh = this.element;
+        hh && (this.tapPlaced = !0, hh.style.setProperty("--fortsTapX", `${this.tap.x}px`), hh.style.setProperty("--fortsTapY", `${this.tap.y}px`))
       }
-      flash(ZZ, fZ) {
-        const QZ = this.element;
-        QZ && (this.tapShownUntil = Math.max(this.tapShownUntil, performance.now() + fZ), QZ.classList.remove(ZZ), QZ.offsetWidth, QZ.classList.add(ZZ), window.clearTimeout(this.timers.get(ZZ)), this.timers.set(ZZ, window.setTimeout((() => {
-          QZ.classList.remove(ZZ)
-        }), fZ)))
+      flash(hh, bh) {
+        const Bh = this.element;
+        Bh && (this.tapShownUntil = Math.max(this.tapShownUntil, performance.now() + bh), Bh.classList.remove(hh), Bh.offsetWidth, Bh.classList.add(hh), window.clearTimeout(this.timers.get(hh)), this.timers.set(hh, window.setTimeout((() => {
+          Bh.classList.remove(hh)
+        }), bh)))
       }
     }
-    class Rf {
-      constructor(ZZ) {
-        this.api = ZZ, this.root = document.createElement("div"), this.splats = [], this.target = [0, 0, 0], this.root.className = "FortsSplats", document.body.append(this.root)
+    class Gb {
+      constructor(hh) {
+        this.api = hh, this.root = document.createElement("div"), this.splats = [], this.target = [0, 0, 0], this.root.className = "FortsSplats", document.body.append(this.root)
       }
-      add(ZZ, fZ) {
-        const QZ = document.createElement("div");
-        QZ.className = "FortsSplat Froze", QZ.hidden = !0;
-        for (let sZ = 0; sZ < 8; sZ++) {
-          const ZZ = document.createElement("i");
-          ZZ.style.rotate = 45 * sZ + "deg", QZ.append(ZZ)
+      add(hh, bh) {
+        const Bh = document.createElement("div");
+        Bh.className = "FortsSplat Froze", Bh.hidden = !0;
+        for (let Vh = 0; Vh < 8; Vh++) {
+          const hh = document.createElement("i");
+          hh.style.rotate = 45 * Vh + "deg", Bh.append(hh)
         }
-        const aZ = document.createElement("b");
-        aZ.textContent = "FROZEN!", QZ.append(aZ), this.root.append(QZ), this.splats.push({
-          element: QZ,
-          victimId: ZZ,
-          feet: fZ,
+        const xh = document.createElement("b");
+        xh.textContent = "FROZEN!", Bh.append(xh), this.root.append(Bh), this.splats.push({
+          element: Bh,
+          victimId: hh,
+          feet: bh,
           until: performance.now() + 800
         })
       }
-      frame(ZZ) {
+      frame(hh) {
         if (0 === this.splats.length) return;
-        const fZ = performance.now();
-        this.splats = this.splats.filter((QZ => {
-          var aZ;
-          if (fZ >= QZ.until) return QZ.element.remove(), !1;
-          const sZ = null !== (aZ = this.api.getPositionView(QZ.victimId)) && void 0 !== aZ ? aZ : QZ.feet;
-          this.target[0] = sZ[0], this.target[1] = sZ[1] + 1.1, this.target[2] = sZ[2];
-          const GZ = ZZ.projectWorldPosToViewport(this.target);
-          return (0, Pf.d)(QZ.element, !GZ), GZ && (0, Pf.c)(QZ.element, GZ.x, GZ.y), !0
+        const bh = performance.now();
+        this.splats = this.splats.filter((Bh => {
+          var xh;
+          if (bh >= Bh.until) return Bh.element.remove(), !1;
+          const Vh = null !== (xh = this.api.getPositionView(Bh.victimId)) && void 0 !== xh ? xh : Bh.feet;
+          this.target[0] = Vh[0], this.target[1] = Vh[1] + 1.1, this.target[2] = Vh[2];
+          const kh = hh.projectWorldPosToViewport(this.target);
+          return (0, gb.e)(Bh.element, !kh), kh && (0, gb.d)(Bh.element, kh.x, kh.y), !0
         }))
       }
       dispose() {
         this.root.remove(), this.splats = []
       }
     }
-    const mf = {
-      ...IZ.f,
+    const yb = {
+      ...oh.g,
       desktop: {
         capacity: 1400,
         perS: 120
@@ -2210,264 +2210,264 @@ export const modules = {
       },
       roofThickness: 1
     };
-    const lf = function(ZZ, fZ, QZ, aZ) {
+    const Pb = function(hh, bh, Bh, xh) {
       let {
-        localPlayerId: sZ
-      } = aZ;
-      const GZ = new YZ;
-      let pZ = null,
-        yZ = null,
-        IZ = null,
-        CZ = null,
-        KZ = null;
+        localPlayerId: Vh
+      } = xh;
+      const kh = new jh;
+      let Oh = null,
+        vh = null,
+        oh = null,
+        Wh = null,
+        Th = null;
       return {
-        onCreate: ZZ => {
-          pZ = new Tf(ZZ, sZ, GZ), yZ = new Vf(ZZ, sZ, GZ), IZ = new Rf(ZZ), CZ = new gZ.c(ZZ, mf), KZ = (0, NZ.J)((0, rZ.createElement)(Lf, {
-            store: GZ,
-            reticle: pZ,
-            markers: yZ
+        onCreate: hh => {
+          Oh = new eb(hh, Vh, kh), vh = new qb(hh, Vh, kh), oh = new Gb(hh), Wh = new nh.c(hh, yb), Th = (0, Rh.U)((0, Zh.createElement)(Lb, {
+            store: kh,
+            reticle: Oh,
+            markers: vh
           }))
         },
         onClose: () => {
-          var ZZ, fZ, QZ, aZ, sZ;
-          null === (ZZ = KZ) || void 0 === ZZ || ZZ(), null === (fZ = pZ) || void 0 === fZ || fZ.dispose(), pZ = null, null === (QZ = yZ) || void 0 === QZ || QZ.dispose(), yZ = null, null === (aZ = IZ) || void 0 === aZ || aZ.dispose(), IZ = null, null === (sZ = CZ) || void 0 === sZ || sZ.dispose(), CZ = null, GZ.dispose()
+          var hh, bh, Bh, xh, Vh;
+          null === (hh = Th) || void 0 === hh || hh(), null === (bh = Oh) || void 0 === bh || bh.dispose(), Oh = null, null === (Bh = vh) || void 0 === Bh || Bh.dispose(), vh = null, null === (xh = oh) || void 0 === xh || xh.dispose(), oh = null, null === (Vh = Wh) || void 0 === Vh || Vh.dispose(), Wh = null, kh.dispose()
         },
-        onAfterRender: (ZZ, fZ) => {
-          var QZ, aZ, sZ, rZ;
-          null === (QZ = pZ) || void 0 === QZ || QZ.frame(), null === (aZ = yZ) || void 0 === aZ || aZ.frame(fZ), null === (sZ = IZ) || void 0 === sZ || sZ.frame(fZ), null === (rZ = CZ) || void 0 === rZ || rZ.onAfterRender(fZ.cameraPosition, function(ZZ) {
-            const fZ = ZZ.round.wire;
-            return "round" !== fZ[0] ? 0 : "blizzard" === fZ[5] || "suddenDeath" === fZ[5] ? 1 : .25
-          }(GZ))
+        onAfterRender: (hh, bh) => {
+          var Bh, xh, Vh, Zh;
+          null === (Bh = Oh) || void 0 === Bh || Bh.frame(), null === (xh = vh) || void 0 === xh || xh.frame(bh), null === (Vh = oh) || void 0 === Vh || Vh.frame(bh), null === (Zh = Wh) || void 0 === Zh || Zh.onAfterRender(bh.cameraPosition, function(hh) {
+            const bh = hh.round.wire;
+            return "round" !== bh[0] ? 0 : "blizzard" === bh[5] || "suddenDeath" === bh[5] ? 1 : .25
+          }(kh))
         },
-        onPlayerClick: ZZ => {
-          var fZ;
-          ZZ === sZ && (null === (fZ = pZ) || void 0 === fZ || fZ.clicked())
+        onPlayerClick: hh => {
+          var bh;
+          hh === Vh && (null === (bh = Oh) || void 0 === bh || bh.clicked())
         },
-        onReceivedMessageFromServer: (ZZ, fZ) => {
-          switch (ZZ) {
+        onReceivedMessageFromServer: (hh, bh) => {
+          switch (hh) {
             case "fortsRound":
-              GZ.receiveRound(fZ);
+              kh.receiveRound(bh);
               break;
             case "fortsSelf":
-              GZ.receiveSelf(fZ);
+              kh.receiveSelf(bh);
               break;
             case "fortsToast":
-              GZ.receiveToast(fZ);
+              kh.receiveToast(bh);
               break;
             case "fortsIntro":
-              GZ.receiveIntro(fZ);
+              kh.receiveIntro(bh);
               break;
             case "fortsHit": {
-              var QZ, aZ;
-              const [ZZ, sZ, GZ, yZ] = fZ;
-              null === (QZ = pZ) || void 0 === QZ || QZ.hit(), null === (aZ = IZ) || void 0 === aZ || aZ.add(ZZ, [sZ, GZ, yZ]);
+              var Bh, xh;
+              const [hh, Vh, kh, vh] = bh;
+              null === (Bh = Oh) || void 0 === Bh || Bh.hit(), null === (xh = oh) || void 0 === xh || xh.add(hh, [Vh, kh, vh]);
               break
             }
             case "fortsFrozenBy":
-              GZ.receiveFrozenBy(fZ);
+              kh.receiveFrozenBy(bh);
               break;
             case "fortsMarkers":
-              GZ.receiveMarkers(fZ);
+              kh.receiveMarkers(bh);
               break;
             case "fortsBoard":
-              GZ.receiveBoard(fZ);
+              kh.receiveBoard(bh);
               break;
             case "fortsItem":
-              GZ.receiveItem(fZ);
+              kh.receiveItem(bh);
               break;
             case "fortsRoundEnd":
-              GZ.receiveRoundEnd(fZ)
+              kh.receiveRoundEnd(bh)
           }
         }
       }
     }
   },
-  65973: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => aZ,
-      i: () => yZ,
-      k: () => sZ
+  65985: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => xh,
+      i: () => vh,
+      k: () => Vh
     });
-    const aZ = 1 / .6;
+    const xh = 1 / .6;
 
-    function sZ(ZZ, fZ, QZ) {
+    function Vh(hh, bh, Bh) {
       return {
-        at: ZZ,
-        colours: [fZ, QZ],
+        at: hh,
+        colours: [bh, Bh],
         alpha: arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1
       }
     }
-    const GZ = {
+    const kh = {
       kind: "smokePuff"
     };
 
-    function pZ(ZZ) {
+    function Oh(hh) {
       const [
-        [fZ, QZ, aZ],
-        [sZ, GZ, pZ]
-      ] = ZZ.colours, [yZ, rZ] = "number" === typeof ZZ.alpha ? [ZZ.alpha, ZZ.alpha] : ZZ.alpha, NZ = {
-        minColor: [fZ, QZ, aZ, yZ],
-        maxColor: [sZ, GZ, pZ, rZ]
-      }, gZ = [{
+        [bh, Bh, xh],
+        [Vh, kh, Oh]
+      ] = hh.colours, [vh, Zh] = "number" === typeof hh.alpha ? [hh.alpha, hh.alpha] : hh.alpha, Rh = {
+        minColor: [bh, Bh, xh, vh],
+        maxColor: [Vh, kh, Oh, Zh]
+      }, nh = [{
         timeFraction: 0,
-        ...NZ
+        ...Rh
       }];
-      return ZZ.hold && gZ.push({
-        timeFraction: ZZ.hold,
-        ...NZ
-      }), gZ.push({
+      return hh.hold && nh.push({
+        timeFraction: hh.hold,
+        ...Rh
+      }), nh.push({
         timeFraction: 1,
-        minColor: [fZ, QZ, aZ, 0],
-        maxColor: [sZ, GZ, pZ, 0]
-      }), gZ
+        minColor: [bh, Bh, xh, 0],
+        maxColor: [Vh, kh, Oh, 0]
+      }), nh
     }
-    class yZ {
-      constructor(ZZ, fZ, QZ) {
-        this.style = ZZ, this.capacity = fZ, this.half = QZ, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class vh {
+      constructor(hh, bh, Bh) {
+        this.style = hh, this.capacity = bh, this.half = Bh, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(ZZ, fZ, QZ) {
-        var aZ;
-        let sZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (QZ === this.lastFrame) return !1;
-        if (this.lastFrame = QZ, this.hidden) return !0;
+      emit(hh, bh, Bh) {
+        var xh;
+        let Vh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (Bh === this.lastFrame) return !1;
+        if (this.lastFrame = Bh, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const GZ = null !== (aZ = this.particles) && void 0 !== aZ ? aZ : this.make(ZZ, fZ, QZ);
-        return GZ && (GZ.moveTo(fZ, this.half), GZ.emit(sZ)), !0
+        const kh = null !== (xh = this.particles) && void 0 !== xh ? xh : this.make(hh, bh, Bh);
+        return kh && (kh.moveTo(bh, this.half), kh.emit(Vh)), !0
       }
-      make(ZZ, fZ, QZ) {
-        if (QZ - this.failedFrame < this.retryFrames && QZ >= this.failedFrame) return null;
-        const sZ = ZZ.createParticles(function(ZZ, fZ) {
-          var QZ, sZ;
+      make(hh, bh, Bh) {
+        if (Bh - this.failedFrame < this.retryFrames && Bh >= this.failedFrame) return null;
+        const Vh = hh.createParticles(function(hh, bh) {
+          var Bh, Vh;
           return {
-            texture: null !== (QZ = ZZ.texture) && void 0 !== QZ ? QZ : ZZ.soft ? GZ : "square_particle",
-            capacity: fZ,
-            minLifeTime: ZZ.life[0] / aZ,
-            maxLifeTime: ZZ.life[1] / aZ,
-            minEmitPower: ZZ.power[0] * aZ,
-            maxEmitPower: ZZ.power[1] * aZ,
-            minSize: ZZ.size[0],
-            maxSize: ZZ.size[1],
+            texture: null !== (Bh = hh.texture) && void 0 !== Bh ? Bh : hh.soft ? kh : "square_particle",
+            capacity: bh,
+            minLifeTime: hh.life[0] / xh,
+            maxLifeTime: hh.life[1] / xh,
+            minEmitPower: hh.power[0] * xh,
+            maxEmitPower: hh.power[1] * xh,
+            minSize: hh.size[0],
+            maxSize: hh.size[1],
             emitRate: 0,
-            gravity: [0, ZZ.lift * aZ * aZ, 0],
-            dir1: [-ZZ.spread, 1, -ZZ.spread],
-            dir2: [ZZ.spread, 1, ZZ.spread],
-            colorGradients: ZZ.ramp ? (sZ = ZZ.ramp, sZ.map((ZZ => {
+            gravity: [0, hh.lift * xh * xh, 0],
+            dir1: [-hh.spread, 1, -hh.spread],
+            dir2: [hh.spread, 1, hh.spread],
+            colorGradients: hh.ramp ? (Vh = hh.ramp, Vh.map((hh => {
               let {
-                at: fZ,
+                at: bh,
                 colours: [
-                  [QZ, aZ, sZ],
-                  [GZ, pZ, yZ]
+                  [Bh, xh, Vh],
+                  [kh, Oh, vh]
                 ],
-                alpha: rZ
-              } = ZZ;
+                alpha: Zh
+              } = hh;
               return {
-                timeFraction: fZ,
-                minColor: [QZ, aZ, sZ, rZ],
-                maxColor: [GZ, pZ, yZ, rZ]
+                timeFraction: bh,
+                minColor: [Bh, xh, Vh, Zh],
+                maxColor: [kh, Oh, vh, Zh]
               }
-            }))) : pZ(ZZ),
-            blendMode: ZZ.blendMode,
-            shrinkFrom: ZZ.shrinkFrom
+            }))) : Oh(hh),
+            blendMode: hh.blendMode,
+            shrinkFrom: hh.shrinkFrom
           }
         }(this.style, this.capacity), {
-          pos: fZ,
+          pos: bh,
           half: this.half
         });
-        return sZ.isLive() ? (this.retryFrames = 0, this.particles = sZ, sZ) : (sZ.dispose(), this.failedFrame = QZ, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return Vh.isLive() ? (this.retryFrames = 0, this.particles = Vh, Vh) : (Vh.dispose(), this.failedFrame = Bh, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var ZZ;
-        null === (ZZ = this.particles) || void 0 === ZZ || ZZ.stop(), this.particles = null, this.retryFrames = 0
+        var hh;
+        null === (hh = this.particles) || void 0 === hh || hh.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  66547: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => sZ
+  66506: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Vh
     });
-    var aZ = QZ(116);
-    class sZ {
-      constructor(ZZ, fZ) {
-        this.api = ZZ, this.style = fZ, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, aZ.isMobile)() ? fZ.touch : fZ.desktop;
+    var xh = Bh(87);
+    class Vh {
+      constructor(hh, bh) {
+        this.api = hh, this.style = bh, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, xh.isMobile)() ? bh.touch : bh.desktop;
         const {
-          half: QZ,
-          low: sZ,
-          high: GZ
-        } = fZ.box;
-        this.boxHalfExtents = [QZ, (GZ - sZ) / 2, QZ]
+          half: Bh,
+          low: Vh,
+          high: kh
+        } = bh.box;
+        this.boxHalfExtents = [Bh, (kh - Vh) / 2, Bh]
       }
-      onAfterRender(ZZ) {
-        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const QZ = performance.now(),
-          aZ = 0 === this.lastMs ? 0 : Math.min(QZ - this.lastMs, 250) / 1e3;
-        this.lastMs = QZ;
+      onAfterRender(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const Bh = performance.now(),
+          xh = 0 === this.lastMs ? 0 : Math.min(Bh - this.lastMs, 250) / 1e3;
+        this.lastMs = Bh;
         const {
-          half: sZ,
-          low: GZ,
-          high: pZ
-        } = this.style.box, yZ = Math.hypot(ZZ[0] - this.last[0], ZZ[1] - this.last[1], ZZ[2] - this.last[2]) > sZ;
-        if (this.last[0] = ZZ[0], this.last[1] = ZZ[1], this.last[2] = ZZ[2], yZ && this.dispose(), (yZ || QZ >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = QZ + 250, this.roofed = this.hasRoof(ZZ)), !this.api.particlesEnabled()) return void this.dispose();
-        const rZ = this.tier.perS * fZ;
-        if (this.roofed || rZ <= 0) return void(this.budget = 0);
-        const NZ = this.at;
-        let gZ;
-        NZ[0] = ZZ[0], NZ[1] = ZZ[1] + (GZ + pZ) / 2, NZ[2] = ZZ[2], this.system ? (this.budget = Math.min(this.budget + rZ * aZ, rZ / 4), gZ = Math.floor(this.budget), this.budget -= gZ) : (this.system = this.api.createParticles({
+          half: Vh,
+          low: kh,
+          high: Oh
+        } = this.style.box, vh = Math.hypot(hh[0] - this.last[0], hh[1] - this.last[1], hh[2] - this.last[2]) > Vh;
+        if (this.last[0] = hh[0], this.last[1] = hh[1], this.last[2] = hh[2], vh && this.dispose(), (vh || Bh >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = Bh + 250, this.roofed = this.hasRoof(hh)), !this.api.particlesEnabled()) return void this.dispose();
+        const Zh = this.tier.perS * bh;
+        if (this.roofed || Zh <= 0) return void(this.budget = 0);
+        const Rh = this.at;
+        let nh;
+        Rh[0] = hh[0], Rh[1] = hh[1] + (kh + Oh) / 2, Rh[2] = hh[2], this.system ? (this.budget = Math.min(this.budget + Zh * xh, Zh / 4), nh = Math.floor(this.budget), this.budget -= nh) : (this.system = this.api.createParticles({
           ...this.style.particles,
           capacity: this.tier.capacity,
           emitRate: 0
         }, {
-          pos: NZ,
+          pos: Rh,
           half: this.boxHalfExtents
-        }), gZ = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), gZ > 0 && (this.system.moveTo(NZ, this.boxHalfExtents), this.system.emit(gZ))
+        }), nh = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), nh > 0 && (this.system.moveTo(Rh, this.boxHalfExtents), this.system.emit(nh))
       }
       isRoofed() {
         return this.roofed
       }
       dispose() {
-        var ZZ;
-        null === (ZZ = this.system) || void 0 === ZZ || ZZ.dispose(), this.system = null
+        var hh;
+        null === (hh = this.system) || void 0 === hh || hh.dispose(), this.system = null
       }
-      hasRoof(ZZ) {
-        let [fZ, QZ, aZ] = ZZ;
-        const sZ = Math.floor(fZ),
-          GZ = Math.floor(aZ);
-        let pZ = 0;
-        for (let yZ = Math.floor(QZ) + 1; yZ <= Math.floor(QZ) + this.style.box.high; yZ++)
-          if (pZ = this.api.isSolidToPlayerBlockId(this.api.getBlockId(sZ, yZ, GZ)) ? pZ + 1 : 0, pZ >= this.style.roofThickness) return !0;
+      hasRoof(hh) {
+        let [bh, Bh, xh] = hh;
+        const Vh = Math.floor(bh),
+          kh = Math.floor(xh);
+        let Oh = 0;
+        for (let vh = Math.floor(Bh) + 1; vh <= Math.floor(Bh) + this.style.box.high; vh++)
+          if (Oh = this.api.isSolidToPlayerBlockId(this.api.getBlockId(Vh, vh, kh)) ? Oh + 1 : 0, Oh >= this.style.roofThickness) return !0;
         return !1
       }
     }
   },
-  66555: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => IZ,
-      f: () => rZ
+  66515: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => oh,
+      g: () => Zh
     });
-    var aZ = QZ(3988),
-      sZ = QZ(65973);
+    var xh = Bh(4609),
+      Vh = Bh(65985);
 
-    function GZ(ZZ, fZ, QZ, aZ) {
-      let [sZ, GZ, pZ] = ZZ;
+    function kh(hh, bh, Bh, xh) {
+      let [Vh, kh, Oh] = hh;
       return [{
         timeFraction: 0,
-        minColor: [sZ, GZ, pZ, 0]
+        minColor: [Vh, kh, Oh, 0]
       }, {
-        timeFraction: QZ,
-        minColor: [sZ, GZ, pZ, fZ]
+        timeFraction: Bh,
+        minColor: [Vh, kh, Oh, bh]
       }, {
-        timeFraction: aZ,
-        minColor: [sZ, GZ, pZ, fZ]
+        timeFraction: xh,
+        minColor: [Vh, kh, Oh, bh]
       }, {
         timeFraction: 1,
-        minColor: [sZ, GZ, pZ, 0]
+        minColor: [Vh, kh, Oh, 0]
       }]
     }
-    const pZ = [8, 12],
-      yZ = .3,
-      rZ = {
+    const Oh = [8, 12],
+      vh = .3,
+      Zh = {
         box: {
           half: 20,
           low: -2,
@@ -2485,24 +2485,24 @@ export const modules = {
           texture: {
             kind: "smokePuff"
           },
-          minLifeTime: pZ[0] / sZ.e,
-          maxLifeTime: pZ[1] / sZ.e,
-          minEmitPower: 1.1 * sZ.e * .8,
-          maxEmitPower: 1.1 * sZ.e * 1.2,
+          minLifeTime: Oh[0] / Vh.e,
+          maxLifeTime: Oh[1] / Vh.e,
+          minEmitPower: 1.1 * Vh.e * .8,
+          maxEmitPower: 1.1 * Vh.e * 1.2,
           minSize: .05,
           maxSize: .13,
           gravity: [0, 0, 0],
           dir1: [-.3, -1, -.3],
-          dir2: [yZ, -1, yZ],
-          colorGradients: GZ([245, 250, 255], .9, .12, .85),
-          blendMode: aZ.d.Standard
+          dir2: [vh, -1, vh],
+          colorGradients: kh([245, 250, 255], .9, .12, .85),
+          blendMode: xh.b.Standard
         },
         prefill: !0,
         roofThickness: 4
       },
-      NZ = [.9, 1.2],
-      gZ = [.04, .1],
-      IZ = {
+      Rh = [.9, 1.2],
+      nh = [.04, .1],
+      oh = {
         box: {
           half: 16,
           low: -2,
@@ -2518,48 +2518,48 @@ export const modules = {
         },
         particles: {
           texture: "square_particle",
-          minLifeTime: NZ[0] / sZ.e,
-          maxLifeTime: NZ[1] / sZ.e,
-          minEmitPower: 14 * sZ.e * .9,
-          maxEmitPower: 14 * sZ.e * 1.1,
+          minLifeTime: Rh[0] / Vh.e,
+          maxLifeTime: Rh[1] / Vh.e,
+          minEmitPower: 14 * Vh.e * .9,
+          maxEmitPower: 14 * Vh.e * 1.1,
           minSize: .04,
           maxSize: .07,
           gravity: [0, 0, 0],
-          dir1: [gZ[0], -1, gZ[0]],
-          dir2: [gZ[1], -1, gZ[1]],
-          colorGradients: GZ([190, 210, 235], .6, .08, .9),
-          blendMode: aZ.d.Standard
+          dir1: [nh[0], -1, nh[0]],
+          dir2: [nh[1], -1, nh[1]],
+          colorGradients: kh([190, 210, 235], .6, .08, .9),
+          blendMode: xh.b.Standard
         },
         prefill: !1,
         roofThickness: 1
       }
   },
-  66207: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => pZ,
-      d: () => GZ
+  66183: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Oh,
+      e: () => kh
     });
-    const aZ = new WeakMap;
+    const xh = new WeakMap;
 
-    function sZ(ZZ) {
-      let fZ = aZ.get(ZZ);
-      return fZ || (fZ = {
-        hidden: ZZ.hidden,
+    function Vh(hh) {
+      let bh = xh.get(hh);
+      return bh || (bh = {
+        hidden: hh.hidden,
         x: NaN,
         y: NaN
-      }, aZ.set(ZZ, fZ)), fZ
+      }, xh.set(hh, bh)), bh
     }
 
-    function GZ(ZZ, fZ) {
-      const QZ = sZ(ZZ);
-      QZ.hidden !== fZ && (QZ.hidden = fZ, ZZ.hidden = fZ)
+    function kh(hh, bh) {
+      const Bh = Vh(hh);
+      Bh.hidden !== bh && (Bh.hidden = bh, hh.hidden = bh)
     }
 
-    function pZ(ZZ, fZ, QZ) {
-      const aZ = sZ(ZZ);
-      aZ.x === fZ && aZ.y === QZ || (aZ.x = fZ, aZ.y = QZ, ZZ.style.translate = `${fZ}vw ${QZ}vh`)
+    function Oh(hh, bh, Bh) {
+      const xh = Vh(hh);
+      xh.x === bh && xh.y === Bh || (xh.x = bh, xh.y = Bh, hh.style.translate = `${bh}vw ${Bh}vh`)
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

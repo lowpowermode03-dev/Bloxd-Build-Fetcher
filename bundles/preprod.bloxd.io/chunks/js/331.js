@@ -1,825 +1,1520 @@
 export const id = 331;
 export const ids = [331];
 export const modules = {
-  43387: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => NZ
+  44446: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => xh,
+      i: () => Vh
     });
-    var aZ = QZ(7736);
-    const sZ = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"];
-
-    function GZ(ZZ) {
-      return new Promise(((fZ, QZ) => {
-        ZZ.onsuccess = () => {
-          fZ(ZZ.result)
-        }, ZZ.onerror = () => {
-          QZ(ZZ.error)
-        }
-      }))
-    }
-
-    function pZ(ZZ) {
-      return new Promise(((fZ, QZ) => {
-        ZZ.oncomplete = () => {
-          fZ()
-        }, ZZ.onerror = () => {
-          QZ(ZZ.error)
-        }, ZZ.onabort = () => {
-          var fZ;
-          QZ(null !== (fZ = ZZ.error) && void 0 !== fZ ? fZ : new Error("IndexedDB transaction aborted"))
-        }
-      }))
-    }
-
-    function yZ(ZZ) {
-      return IDBKeyRange.bound([ZZ], [ZZ, []])
-    }
-
-    function rZ(ZZ, fZ) {
-      return IDBKeyRange.bound([ZZ, fZ], [ZZ, fZ, []])
-    }
-    class NZ {
-      constructor() {
-        this.db = null, this.opening = null, this.failed = !1, this.tailRecordings = new Set
-      }
-      get working() {
-        return !this.failed
-      }
-      static get supported() {
-        try {
-          return "undefined" !== typeof indexedDB
-        } catch {
-          return !1
-        }
-      }
-      putRecording(ZZ) {
-        this.write(["recordings"], (fZ => {
-          fZ.objectStore("recordings").put(ZZ)
-        }))
-      }
-      putVideoSequence(ZZ, fZ, QZ) {
-        this.write(["recordings", "videoSequences"], (aZ => {
-          aZ.objectStore("recordings").put(ZZ), aZ.objectStore("videoSequences").put({
-            recordingId: ZZ.recordingId,
-            segmentId: fZ,
-            sequence: QZ
-          })
-        }))
-      }
-      appendVideo(ZZ, fZ) {
-        this.write(["videoHeaders", "videoChunks"], (QZ => {
-          QZ.objectStore("videoHeaders").put(ZZ);
-          const aZ = QZ.objectStore("videoChunks");
-          for (const ZZ of fZ) aZ.put(ZZ)
-        }))
-      }
-      putVideoProgress(ZZ, fZ) {
-        this.write(["videoProgress", "videoChunks"], (QZ => {
-          if (QZ.objectStore("videoProgress").put(ZZ), fZ > 0) {
-            const {
-              recordingId: aZ,
-              segmentId: sZ
-            } = ZZ;
-            QZ.objectStore("videoChunks").delete(IDBKeyRange.bound([aZ, sZ, 0], [aZ, sZ, fZ], !1, !0))
-          }
-        }))
-      }
-      removeVideoChunks(ZZ, fZ) {
-        this.write(["videoChunks"], (QZ => {
-          QZ.objectStore("videoChunks").delete(rZ(ZZ, fZ))
-        }))
-      }
-      removeVideo(ZZ, fZ) {
-        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (QZ => {
-          QZ.objectStore("videoHeaders").delete([ZZ, fZ]), QZ.objectStore("videoChunks").delete(rZ(ZZ, fZ)), QZ.objectStore("videoSequences").delete([ZZ, fZ]), QZ.objectStore("videoProgress").delete([ZZ, fZ])
-        }))
-      }
-      putTelemetry(ZZ) {
-        this.write(["telemetry"], (fZ => {
-          fZ.objectStore("telemetry").put(ZZ)
-        }))
-      }
-      removeTelemetry(ZZ, fZ) {
-        this.write(["telemetry"], (QZ => {
-          QZ.objectStore("telemetry").delete([ZZ, fZ])
-        }))
-      }
-      putDom(ZZ) {
-        this.write(["dom"], (fZ => {
-          fZ.objectStore("dom").put(ZZ)
-        }))
-      }
-      queueDom(ZZ, fZ, QZ) {
-        this.write(["recordings", "dom", "domTail"], (aZ => {
-          aZ.objectStore("recordings").put(ZZ), aZ.objectStore("dom").put(fZ), aZ.objectStore("domTail").delete(rZ(fZ.recordingId, QZ))
-        }), (aZ => {
-          console.warn(`Session replay couldn't journal page recording chunk ${fZ.sequence}; a closing tab may lose it.`, aZ), this.write(["recordings", "domTail"], (aZ => {
-            aZ.objectStore("recordings").put(ZZ), aZ.objectStore("domTail").delete(rZ(fZ.recordingId, QZ))
-          }))
-        }))
-      }
-      putDomTail(ZZ) {
-        this.tailRecordings.add(ZZ.recordingId), this.write(["domTail"], (fZ => {
-          fZ.objectStore("domTail").put(ZZ)
-        }))
-      }
-      removeDomTail(ZZ, fZ) {
-        this.write(["domTail"], (QZ => {
-          QZ.objectStore("domTail").delete(rZ(ZZ, fZ))
-        }))
-      }
-      removeDom(ZZ, fZ) {
-        this.write(["dom"], (QZ => {
-          QZ.objectStore("dom").delete([ZZ, fZ])
-        }))
-      }
-      putTimeline(ZZ) {
-        this.write(["timeline"], (fZ => {
-          fZ.objectStore("timeline").put(ZZ)
-        }))
-      }
-      removeTimeline(ZZ, fZ) {
-        0 !== fZ.length && this.write(["timeline"], (QZ => {
-          const aZ = QZ.objectStore("timeline");
-          for (const sZ of fZ) aZ.delete([ZZ, sZ])
-        }))
-      }
-      async listRecordings() {
-        const ZZ = await this.open();
-        return await GZ(ZZ.transaction("recordings", "readonly").objectStore("recordings").getAll())
-      }
-      async read(ZZ) {
-        const fZ = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"], "readonly"),
-          QZ = yZ(ZZ.recordingId),
-          aZ = ZZ => GZ(fZ.objectStore(ZZ).getAll(QZ)),
-          [sZ, pZ, rZ, NZ, gZ, IZ, CZ, KZ] = await Promise.all([aZ("videoHeaders"), aZ("videoChunks"), aZ("videoSequences"), aZ("videoProgress"), aZ("telemetry"), aZ("dom"), aZ("domTail"), aZ("timeline")]);
-        return {
-          recording: ZZ,
-          telemetry: gZ,
-          dom: IZ,
-          domTails: CZ,
-          timeline: KZ,
-          video: sZ.map((ZZ => {
-            var fZ, QZ, aZ;
-            return {
-              header: ZZ,
-              sequence: null !== (fZ = null === (QZ = rZ.find((fZ => fZ.segmentId === ZZ.segmentId))) || void 0 === QZ ? void 0 : QZ.sequence) && void 0 !== fZ ? fZ : null,
-              progress: null !== (aZ = NZ.find((fZ => fZ.segmentId === ZZ.segmentId))) && void 0 !== aZ ? aZ : null,
-              chunks: pZ.filter((fZ => fZ.segmentId === ZZ.segmentId))
-            }
-          }))
-        }
-      }
-      async deleteRecording(ZZ) {
-        const fZ = (await this.open()).transaction([...sZ], "readwrite");
-        fZ.objectStore("recordings").delete(ZZ);
-        for (const QZ of sZ.slice(1)) fZ.objectStore(QZ).delete(yZ(ZZ));
-        await pZ(fZ)
-      }
-      async forgetSent(ZZ, fZ) {
-        const QZ = (await this.open()).transaction([...sZ], "readwrite"),
-          {
-            recordingId: aZ
-          } = ZZ;
-        QZ.objectStore("recordings").put(ZZ);
-        for (const sZ of fZ.videoSegmentIds) QZ.objectStore("videoHeaders").delete([aZ, sZ]), QZ.objectStore("videoChunks").delete(rZ(aZ, sZ)), QZ.objectStore("videoSequences").delete([aZ, sZ]), QZ.objectStore("videoProgress").delete([aZ, sZ]);
-        for (const sZ of fZ.telemetrySequences) QZ.objectStore("telemetry").delete([aZ, sZ]);
-        for (const sZ of fZ.domSequences) QZ.objectStore("dom").delete([aZ, sZ]);
-        for (const sZ of fZ.domTailChunks) QZ.objectStore("domTail").delete(rZ(aZ, sZ));
-        for (const sZ of fZ.timelineUuids) QZ.objectStore("timeline").delete([aZ, sZ]);
-        await pZ(QZ)
-      }
-      write(ZZ, fZ) {
-        let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ZZ => {
-          this.fail(ZZ)
-        };
-        if (this.failed) return;
-        const aZ = aZ => {
-          try {
-            var sZ;
-            const GZ = aZ.transaction(ZZ, "readwrite");
-            fZ(GZ), null === (sZ = GZ.commit) || void 0 === sZ || sZ.call(GZ), pZ(GZ).catch(QZ)
-          } catch (GZ) {
-            QZ(GZ)
-          }
-        };
-        null === this.db ? this.open().then(aZ, (ZZ => {
-          this.fail(ZZ)
-        })) : aZ(this.db)
-      }
-      fail(ZZ) {
-        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", ZZ), this.dropTails())
-      }
-      dropTails() {
-        if (null === this.db || 0 === this.tailRecordings.size) return;
-        const ZZ = ZZ => {
-          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", ZZ)
-        };
-        try {
-          const fZ = this.db.transaction(["domTail"], "readwrite");
-          for (const ZZ of this.tailRecordings) fZ.objectStore("domTail").delete(yZ(ZZ));
-          pZ(fZ).catch(ZZ)
-        } catch (fZ) {
-          ZZ(fZ)
-        }
-      }
-      open() {
-        return this.opening ??= new Promise(((ZZ, fZ) => {
-          const QZ = indexedDB.open(aZ.i, 5);
-          QZ.onupgradeneeded = ZZ => {
-            const fZ = QZ.result;
-            ZZ.oldVersion < 1 && (fZ.createObjectStore("recordings", {
-              keyPath: "recordingId"
-            }), fZ.createObjectStore("videoHeaders", {
-              keyPath: ["recordingId", "segmentId"]
-            }), fZ.createObjectStore("videoChunks", {
-              keyPath: ["recordingId", "segmentId", "index"]
-            }), fZ.createObjectStore("videoSequences", {
-              keyPath: ["recordingId", "segmentId"]
-            }), fZ.createObjectStore("telemetry", {
-              keyPath: ["recordingId", "sequence"]
-            })), ZZ.oldVersion < 2 && fZ.createObjectStore("videoProgress", {
-              keyPath: ["recordingId", "segmentId"]
-            }), ZZ.oldVersion < 3 && fZ.createObjectStore("dom", {
-              keyPath: ["recordingId", "sequence"]
-            }), ZZ.oldVersion < 4 && fZ.createObjectStore("domTail", {
-              keyPath: ["recordingId", "chunkIndex", "fromChar"]
-            }), fZ.createObjectStore("timeline", {
-              keyPath: ["recordingId", "uuid"]
-            })
-          };
-          let sZ = !1;
-          QZ.onblocked = () => {
-            sZ = !0, fZ(new Error("An older tab holds the upload journal at an earlier version"))
-          }, QZ.onsuccess = () => {
-            sZ ? QZ.result.close() : (this.db = QZ.result, this.db.onversionchange = () => {
-              var ZZ;
-              this.dropTails(), null === (ZZ = this.db) || void 0 === ZZ || ZZ.close(), this.db = null, this.opening = null
-            }, ZZ(QZ.result))
-          }, QZ.onerror = () => {
-            fZ(QZ.error)
-          }
-        })), this.opening
-      }
-    }
+    const xh = "The world isn't loaded, so no blocks can be seen.",
+      Vh = "The world isn't loaded, so nothing in it can be seen."
   },
-  43347: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => rZ,
-      d: () => GZ,
-      f: () => yZ
+  43084: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Ch,
+      h: () => lh
     });
-    var aZ = QZ(43336);
-    const sZ = new TextEncoder;
+    var xh = Bh(4668),
+      Vh = Bh(1910),
+      kh = Bh(52),
+      Oh = Bh(43086),
+      vh = Bh(4615),
+      Zh = Bh(1578),
+      Rh = Bh(2639),
+      nh = Bh(2601),
+      oh = Bh(1924),
+      Wh = Bh(1467),
+      Th = Bh(43091),
+      Hh = Bh(1326),
+      th = Bh.n(Hh),
+      fh = Bh(1738),
+      Xh = Bh(19),
+      Kh = Bh(1835),
+      mh = Bh(1559),
+      wh = Bh(1364);
+    const lh = "SleepingOverlay";
 
-    function GZ(ZZ, fZ) {
-      return new Blob([sZ.encode(`${JSON.stringify(ZZ)}\n`), fZ], {
-        type: "text/plain"
+    function Ch() {
+      const {
+        t: hh
+      } = (0, Wh.D)(), {
+        hideAds: bh
+      } = (0, Xh.m)(["hideAds"]), [Bh, Hh] = (0, kh.useState)(!1), [Ch, Yh] = (0, kh.useState)(null), [Qh, Lh] = (0, kh.useState)(1), [ph, dh] = (0, kh.useState)(!1), [Ih, Jh] = (0, kh.useState)(!1), Sh = Ih || bh, ah = (0, kh.useRef)(0), Nh = (0, kh.useRef)(!1), gh = (0, kh.useRef)(!1), Fh = (0, kh.useRef)(), sh = (0, kh.useRef)(null);
+
+      function qh() {
+        const hh = Ih ? "Rested Speed" : null;
+        Rh.gameBridge.send("wakeUp", Sh ? null !== Ch && void 0 !== Ch ? Ch : hh : null), sh.current = null, Hh(!1), Yh(null), Lh(1), dh(!1), Jh(!1)
+      }
+
+      function zh() {
+        return !ph && (qh(), !0)
+      }
+      return (0, Vh.h)("PlayerPhysicsTypeUpdate", (hh => {
+        hh !== sh.current && (sh.current = hh, hh === Oh.r.SLEEPING ? (gh.current || (ah.current = Rh.gameBridge.lookup("cameraZoom", null), gh.current = !0), Nh.current = !0, Rh.gameBridge.send("setCameraZoom", 3), Hh(!0), Lh(function() {
+          for (const hh of Rh.gameBridge.lookup("blocksStandingOn", null)) {
+            if (Th.d.leafBeds.includes(hh)) return console.log(`Found leaf bed: ${hh}`), 1;
+            if (Th.d.woolBeds.includes(hh)) return console.log(`Found woold bed: ${hh}`), 2;
+            if (Th.d.strongBeds.includes(hh)) return console.log(`Found strong bed ${hh}`), 3
+          }
+          return 1
+        }())) : (gh.current = !1, Hh(!1), Yh(null), Lh(1)))
+      })), (0, kh.useEffect)((() => () => {
+        (0, Zh.y)(lh)
+      }), []), (0, kh.useEffect)((() => {
+        Bh ? (0, Zh.C)(lh) : ((0, Zh.y)(lh), Nh.current && (Rh.gameBridge.send("setCameraZoom", ah.current), Nh.current = !1))
+      }), [Bh]), (0, mh.t)("overlay", Fh, zh, Bh), (0, wh.jsx)(xh.c, {
+        className: "SleepingOverlay",
+        "data-camera-keeper": "",
+        in: Bh,
+        timeout: 300,
+        nodeRef: Fh,
+        unmountOnExit: !0,
+        children: (0, wh.jsx)("div", {
+          ref: Fh,
+          "data-click-sound": "off",
+          onClick: hh => {
+            zh() && hh.stopPropagation()
+          },
+          children: (0, wh.jsxs)("div", {
+            className: "SleepingOverlayBody",
+            children: [bh && (0, wh.jsx)("div", {
+              className: "SleepingOverlayChoosePerk",
+              children: hh("classicGame:chooseARestedPerk")
+            }), (0, wh.jsx)("div", {
+              className: "SleepingOverlayPerkList",
+              children: vh.f.map((Bh => (0, wh.jsxs)(ih, {
+                restedEffect: Bh,
+                bW: Ch,
+                setChosenRestedEffect: Yh,
+                canClear: bh,
+                children: [(0, wh.jsxs)("div", {
+                  className: "SleepingOverlayPerkTitle",
+                  children: [(0, wh.jsx)(nh.c, {
+                    text: [{
+                      icon: Bh
+                    }]
+                  }), vh.e[Bh].shortName]
+                }), (0, wh.jsx)("div", {
+                  className: "SleepingOverlayPerkDescription",
+                  children: hh(vh.e[Bh].description, {
+                    time: vh.e[Bh].effectLevelDurations[Qh] / 6e4
+                  })
+                })]
+              }, Bh)))
+            }), (0, wh.jsxs)("div", {
+              className: "SleepingOverlayPerkBottom",
+              children: [(0, wh.jsx)("div", {
+                className: "SleepingOverlayPerkBottomSide"
+              }), (0, wh.jsxs)(oh.c, {
+                className: "SleepingOverlayWakeUpButton",
+                onClick: hh => {
+                  Sh ? qh() : (dh(!0), (0, fh.$)((() => {
+                    dh(!1), Jh(!0)
+                  }), !0)), hh.stopPropagation()
+                },
+                loading: ph,
+                children: [!Sh && (0, wh.jsxs)(wh.Fragment, {
+                  children: [(0, wh.jsx)(Kh.b, {
+                    name: "film"
+                  }), " ", hh("classicGame:watchAdToGetRestedPerk")]
+                }), Sh && hh("classicGame:wakeUp")]
+              }), (0, wh.jsxs)("div", {
+                className: "SleepingOverlayPerkBottomSide",
+                children: [(0, wh.jsx)("div", {
+                  className: th()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 1 === Qh
+                  }),
+                  children: (0, wh.jsx)(nh.c, {
+                    text: [{
+                      icon: "Leaf Bed"
+                    }]
+                  })
+                }), (0, wh.jsx)("div", {
+                  className: th()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 2 === Qh
+                  }),
+                  children: (0, wh.jsx)(nh.c, {
+                    text: [{
+                      icon: "Red Bed"
+                    }]
+                  })
+                }), (0, wh.jsx)("div", {
+                  className: th()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 3 === Qh
+                  }),
+                  children: (0, wh.jsx)(nh.c, {
+                    text: [{
+                      icon: "Red Strongbed"
+                    }]
+                  })
+                })]
+              })]
+            })]
+          })
+        })
       })
     }
-    class pZ {
-      constructor(ZZ, fZ) {
-        let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.token = ZZ, this.relay = fZ, this.nowMs = QZ, this.refused = !1, this.skipUntilMs = 0
-      }
-      async send(ZZ, fZ, QZ, sZ, pZ) {
-        if (this.goesDirect(fZ, QZ)) return null;
-        const yZ = GZ({
-            token: this.token,
-            contentType: QZ,
-            target: ZZ
-          }, fZ),
-          rZ = {
-            method: "POST",
-            headers: {
-              "Content-Type": "text/plain"
-            },
-            body: yZ,
-            signal: sZ
-          };
-        let NZ;
-        try {
-          const ZZ = fZ.byteLength <= aZ.b ? await aZ.e.fetch(this.relay.url, rZ, yZ.size, QZ) : await fetch(this.relay.url, rZ);
-          if (!ZZ.ok) throw new Error(`HTTP ${ZZ.status}`);
-          if (NZ = await ZZ.json(), "refused" !== NZ.outcome && ("forwarded" !== NZ.outcome || !Number.isInteger(NZ.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(NZ)}`)
-        } catch (gZ) {
-          if (!0 === (null === pZ || void 0 === pZ ? void 0 : pZ.aborted)) throw gZ;
-          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", gZ), this.skipUntilMs = this.nowMs() + 12e4, null
-        }
-        return "refused" === NZ.outcome ? (console.info(`Session replay's part joiner refused to relay (${NZ.reason}); uploading straight to storage.`), this.refused = !0, null) : NZ.status
-      }
-      beacon(ZZ, fZ, QZ, aZ) {
-        if (this.goesDirect(fZ, QZ)) return null;
-        const sZ = GZ({
-          token: this.token,
-          contentType: QZ,
-          target: ZZ
-        }, fZ);
-        return aZ.sendUploadBeacon(this.relay.url, sZ, sZ.size)
-      }
-      goesDirect(ZZ, fZ) {
-        return this.refused || this.nowMs() < this.skipUntilMs || ZZ.byteLength > this.relay.maxBytes || "video/mp4" === fZ
-      }
-    }
-
-    function yZ(ZZ) {
-      return void 0 === (null === ZZ || void 0 === ZZ ? void 0 : ZZ.relay) ? null : new pZ(ZZ.token, ZZ.relay)
-    }
-    class rZ {
-      constructor() {
-        this.relays = new Map
-      }
-      for (ZZ) {
-        let fZ = this.relays.get(ZZ.recordingId);
-        return void 0 === fZ && (fZ = yZ(ZZ.partJoiner), this.relays.set(ZZ.recordingId, fZ)), fZ
-      }
-    }
+    const ih = (0, kh.memo)((function(hh) {
+      let {
+        children: bh,
+        restedEffect: Bh,
+        bW: xh,
+        setChosenRestedEffect: Vh,
+        canClear: kh
+      } = hh;
+      return Bh === xh ? (0, wh.jsx)(oh.l, {
+        onClick: hh => {
+          kh && Vh(null), hh.stopPropagation()
+        },
+        children: bh
+      }) : (0, wh.jsx)(oh.f, {
+        onClick: hh => {
+          Vh(Bh), hh.stopPropagation()
+        },
+        children: bh
+      })
+    }))
   },
-  43360: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => vZ,
-      h: () => KZ,
-      i: () => rZ
+  44379: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      startWasmPadGameplay: () => Pb
     });
-    var aZ = QZ(43336),
-      sZ = QZ(1532),
-      GZ = QZ(43354);
-    const pZ = 1024;
-
-    function yZ(ZZ) {
-      return 6e4 + Math.ceil(ZZ / 16384 * 1e3)
-    }
-
-    function rZ(ZZ, fZ, QZ) {
-      const sZ = new FormData;
-      let GZ = fZ.byteLength + pZ;
-      for (const [pZ, yZ] of Object.entries(ZZ.fields)) sZ.append(pZ, yZ), GZ += (0, aZ.f)(pZ) + (0, aZ.f)(yZ);
-      return sZ.append("file", new Blob([fZ], {
-        type: QZ
-      })), {
-        form: sZ,
-        byteLength: GZ
-      }
-    }
-
-    function NZ(ZZ, fZ, QZ) {
-      return new GZ.c(`Segment ${ZZ} failed with ${fZ}${null===QZ?"":` (${QZ})`}`, fZ, QZ)
-    }
-
-    function gZ(ZZ) {
-      if (ZZ < 200 || ZZ > 299) throw NZ("POST", ZZ, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
-    }
-
-    function IZ(ZZ, fZ) {
-      if ((ZZ < 200 || ZZ > 299) && (!fZ || 412 !== ZZ)) throw NZ("PUT", ZZ, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
-    }
-    async function CZ(ZZ) {
-      var fZ, QZ;
-      if (ZZ.ok) return null;
-      let aZ;
-      try {
-        aZ = await ZZ.text()
-      } catch (sZ) {
-        return console.warn("Session replay couldn't read storage's error answer", sZ), null
-      }
-      return null !== (fZ = null === (QZ = /<Code>([^<]+)<\/Code>/.exec(aZ)) || void 0 === QZ ? void 0 : QZ[1]) && void 0 !== fZ ? fZ : null
-    }
-    class KZ {
-      constructor(ZZ) {
-        var fZ;
-        let QZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.segmentUploadUrl = ZZ, this.deadline = void 0, this.relay = void 0, this.deadline = QZ.deadline, this.relay = null !== (fZ = QZ.relay) && void 0 !== fZ ? fZ : null
-      }
-      requestPutUrl(ZZ) {
-        return this.presign(ZZ)
-      }
-      requestPostTargets(ZZ) {
-        return this.presign(ZZ)
-      }
-      async presign(ZZ) {
-        const fZ = await fetch(this.segmentUploadUrl, {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json"
-          },
-          body: JSON.stringify(ZZ),
-          signal: this.signal(6e4)
-        });
-        if (!fZ.ok) throw new GZ.c(`Segment presign failed with ${fZ.status}`, fZ.status);
-        return await fZ.json()
-      }
-      async put(ZZ, fZ, QZ, sZ) {
-        const GZ = await this.sendThroughRelay({
-          method: "PUT",
-          url: ZZ,
-          ifNoneMatch: sZ
-        }, fZ, QZ);
-        if (null !== GZ) return void IZ(GZ, sZ);
-        const pZ = {
-            method: "PUT",
-            headers: {
-              "Content-Type": QZ,
-              ...sZ ? {
-                "If-None-Match": "*"
-              } : {}
-            },
-            body: fZ,
-            signal: this.signal(yZ(fZ.byteLength))
-          },
-          rZ = fZ.byteLength <= aZ.b ? await aZ.e.fetch(ZZ, pZ, fZ.byteLength, QZ) : await fetch(ZZ, pZ);
-        IZ(rZ.status, sZ, await CZ(rZ))
-      }
-      async post(ZZ, fZ, QZ) {
-        const sZ = await this.sendThroughRelay({
-          method: "POST",
-          url: ZZ.url,
-          fields: ZZ.fields
-        }, fZ, QZ);
-        if (null !== sZ) return void gZ(sZ);
-        const {
-          form: GZ,
-          byteLength: pZ
-        } = rZ(ZZ, fZ, QZ), NZ = {
-          method: "POST",
-          body: GZ,
-          signal: this.signal(yZ(pZ))
-        }, IZ = pZ <= aZ.b ? await aZ.e.fetch(ZZ.url, NZ, pZ, QZ) : await fetch(ZZ.url, NZ);
-        gZ(IZ.status, await CZ(IZ))
-      }
-      async sendThroughRelay(ZZ, fZ, QZ) {
-        return null === this.relay ? null : await this.relay.send(ZZ, fZ, QZ, this.signal(yZ(fZ.byteLength)), this.deadline)
-      }
-      signal(ZZ) {
-        const fZ = (0, sZ.v)(ZZ);
-        return void 0 === this.deadline ? fZ : (0, sZ.m)([this.deadline, fZ])
-      }
-    }
-    class vZ {
-      async requestPutUrl(ZZ) {
-        return {
-          uploadUrl: "",
-          ifNoneMatch: !1
-        }
-      }
-      async requestPostTargets(ZZ) {
-        return {
-          targets: Array.from({
-            length: ZZ.parts.count
-          }, (() => ({
-            url: "",
-            fields: {}
-          }))),
-          expiresInSecs: 900
-        }
-      }
-      put() {
-        return Promise.resolve()
-      }
-      post() {
-        return Promise.resolve()
-      }
-    }
-  },
-  43308: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => pZ
-    });
-    var aZ = QZ(42033),
-      sZ = QZ.n(aZ);
-
-    function GZ() {
-      return sZ()('(()=>{var ZZ={16:(ZZ,fZ,QZ)=>{function aZ(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function sZ(ZZ){return ZZ instanceof Uint8Array&&(!aZ()||!Buffer.isBuffer(ZZ))}function GZ(ZZ){return ZZ instanceof ArrayBuffer}function pZ(ZZ){return!!aZ()&&Buffer.isBuffer(ZZ)}var yZ=QZ(20).b,rZ=QZ(29).e,NZ="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";fZ.e=function(ZZ){if(!sZ(ZZ)&&!GZ(ZZ)&&!pZ(ZZ))throw new TypeError(NZ);var fZ=!1,QZ=!1;sZ(ZZ)?fZ=!0:GZ(ZZ)&&(QZ=!0,ZZ=new Uint8Array(ZZ));var aZ,yZ,gZ,IZ=new rZ(ZZ),CZ=IZ.maxCompressedLength();if(fZ?(aZ=new Uint8Array(CZ),gZ=IZ.compressToBuffer(aZ)):QZ?(aZ=new ArrayBuffer(CZ),yZ=new Uint8Array(aZ),gZ=IZ.compressToBuffer(yZ)):(aZ=Buffer.alloc(CZ),gZ=IZ.compressToBuffer(aZ)),!aZ.slice){var KZ=new Uint8Array(Array.prototype.slice.call(aZ,0,gZ));if(fZ)return KZ;if(QZ)return KZ.buffer;throw new Error("Not implemented")}return aZ.slice(0,gZ)}},29:(ZZ,fZ)=>{var QZ=new Array(15);function aZ(ZZ,fZ){return 506832829*ZZ>>>fZ}function sZ(ZZ,fZ){return ZZ[fZ]+(ZZ[fZ+1]<<8)+(ZZ[fZ+2]<<16)+(ZZ[fZ+3]<<24)}function GZ(ZZ,fZ,QZ){return ZZ[fZ]===ZZ[QZ]&&ZZ[fZ+1]===ZZ[QZ+1]&&ZZ[fZ+2]===ZZ[QZ+2]&&ZZ[fZ+3]===ZZ[QZ+3]}function pZ(ZZ,fZ,QZ,aZ,sZ){return QZ<=60?(aZ[sZ]=QZ-1<<2,sZ+=1):QZ<256?(aZ[sZ]=240,aZ[sZ+1]=QZ-1,sZ+=2):(aZ[sZ]=244,aZ[sZ+1]=QZ-1&255,aZ[sZ+2]=QZ-1>>>8,sZ+=3),function(ZZ,fZ,QZ,aZ,sZ){var GZ;for(GZ=0;GZ<sZ;GZ++)QZ[aZ+GZ]=ZZ[fZ+GZ]}(ZZ,fZ,aZ,sZ,QZ),sZ+QZ}function yZ(ZZ,fZ,QZ,aZ){return aZ<12&&QZ<2048?(ZZ[fZ]=1+(aZ-4<<2)+(QZ>>>8<<5),ZZ[fZ+1]=255&QZ,fZ+2):(ZZ[fZ]=2+(aZ-1<<2),ZZ[fZ+1]=255&QZ,ZZ[fZ+2]=QZ>>>8,fZ+3)}function rZ(ZZ,fZ,QZ,aZ){for(;aZ>=68;)fZ=yZ(ZZ,fZ,QZ,64),aZ-=64;return aZ>64&&(fZ=yZ(ZZ,fZ,QZ,60),aZ-=60),yZ(ZZ,fZ,QZ,aZ)}function NZ(ZZ,fZ,yZ,NZ,gZ){for(var IZ=1;1<<IZ<=yZ&&IZ<=14;)IZ+=1;var CZ=32-(IZ-=1);"undefined"===typeof QZ[IZ]&&(QZ[IZ]=new Uint16Array(1<<IZ));var KZ,vZ=QZ[IZ];for(KZ=0;KZ<vZ.length;KZ++)vZ[KZ]=0;var uZ,qZ,zZ,hZ,oZ,nZ,JZ,cZ,bZ,AZ,WZ=fZ+yZ,SZ=fZ,LZ=fZ,eZ=!0;if(yZ>=15)for(uZ=WZ-15,zZ=aZ(sZ(ZZ,fZ+=1),CZ);eZ;){nZ=32,hZ=fZ;do{if(qZ=zZ,JZ=nZ>>>5,nZ+=1,hZ=(fZ=hZ)+JZ,fZ>uZ){eZ=!1;break}zZ=aZ(sZ(ZZ,hZ),CZ),oZ=SZ+vZ[qZ],vZ[qZ]=fZ-SZ}while(!GZ(ZZ,fZ,oZ));if(!eZ)break;gZ=pZ(ZZ,LZ,fZ-LZ,NZ,gZ);do{for(cZ=fZ,bZ=4;fZ+bZ<WZ&&ZZ[fZ+bZ]===ZZ[oZ+bZ];)bZ+=1;if(fZ+=bZ,gZ=rZ(NZ,gZ,cZ-oZ,bZ),LZ=fZ,fZ>=uZ){eZ=!1;break}vZ[aZ(sZ(ZZ,fZ-1),CZ)]=fZ-1-SZ,oZ=SZ+vZ[AZ=aZ(sZ(ZZ,fZ),CZ)],vZ[AZ]=fZ-SZ}while(GZ(ZZ,fZ,oZ));if(!eZ)break;zZ=aZ(sZ(ZZ,fZ+=1),CZ)}return LZ<WZ&&(gZ=pZ(ZZ,LZ,WZ-LZ,NZ,gZ)),gZ}function gZ(ZZ){this.array=ZZ}gZ.prototype.maxCompressedLength=function(){var ZZ=this.array.length;return 32+ZZ+Math.floor(ZZ/6)},gZ.prototype.compressToBuffer=function(ZZ){var fZ,QZ=this.array,aZ=QZ.length,sZ=0,GZ=0;for(GZ=function(ZZ,fZ,QZ){do{fZ[QZ]=127&ZZ,(ZZ>>>=7)>0&&(fZ[QZ]+=128),QZ+=1}while(ZZ>0);return QZ}(aZ,ZZ,GZ);sZ<aZ;)GZ=NZ(QZ,sZ,fZ=Math.min(aZ-sZ,65536),ZZ,GZ),sZ+=fZ;return GZ},fZ.e=gZ},20:(ZZ,fZ)=>{var QZ=[0,255,65535,16777215,4294967295];function aZ(ZZ,fZ,QZ,aZ,sZ){var GZ;for(GZ=0;GZ<sZ;GZ++)QZ[aZ+GZ]=ZZ[fZ+GZ]}function sZ(ZZ,fZ,QZ,aZ){var sZ;for(sZ=0;sZ<aZ;sZ++)ZZ[fZ+sZ]=ZZ[fZ-QZ+sZ]}function GZ(ZZ){this.array=ZZ,this.pos=0}GZ.prototype.readUncompressedLength=function(){for(var ZZ,fZ,QZ=0,aZ=0;aZ<32&&this.pos<this.array.length;){if(ZZ=this.array[this.pos],this.pos+=1,(fZ=127&ZZ)<<aZ>>>aZ!==fZ)return-1;if(QZ|=fZ<<aZ,ZZ<128)return QZ;aZ+=7}return-1},GZ.prototype.uncompressToBuffer=function(ZZ){for(var fZ,GZ,pZ,yZ,rZ=this.array,NZ=rZ.length,gZ=this.pos,IZ=0;gZ<rZ.length;)if(fZ=rZ[gZ],gZ+=1,0===(3&fZ)){if((GZ=1+(fZ>>>2))>60){if(gZ+3>=NZ)return!1;pZ=GZ-60,GZ=1+((GZ=rZ[gZ]+(rZ[gZ+1]<<8)+(rZ[gZ+2]<<16)+(rZ[gZ+3]<<24))&QZ[pZ]),gZ+=pZ}if(gZ+GZ>NZ)return!1;aZ(rZ,gZ,ZZ,IZ,GZ),gZ+=GZ,IZ+=GZ}else{switch(3&fZ){case 1:GZ=4+(fZ>>>2&7),yZ=rZ[gZ]+(fZ>>>5<<8),gZ+=1;break;case 2:if(gZ+1>=NZ)return!1;GZ=1+(fZ>>>2),yZ=rZ[gZ]+(rZ[gZ+1]<<8),gZ+=2;break;case 3:if(gZ+3>=NZ)return!1;GZ=1+(fZ>>>2),yZ=rZ[gZ]+(rZ[gZ+1]<<8)+(rZ[gZ+2]<<16)+(rZ[gZ+3]<<24),gZ+=4}if(0===yZ||yZ>IZ)return!1;sZ(ZZ,IZ,yZ,GZ),IZ+=GZ}return!0},fZ.b=GZ}},fZ={};var QZ=function QZ(aZ){var sZ=fZ[aZ];if(void 0!==sZ)return sZ.exports;var GZ=fZ[aZ]={exports:{}};return ZZ[aZ](GZ,GZ.exports,QZ),GZ.exports}(16);function aZ(ZZ){const fZ=(new TextEncoder).encode(ZZ);return{bytes:(0,QZ.e)(fZ),inflatedBytes:fZ.byteLength}}const sZ=self;self.onmessage=ZZ=>{const{id:fZ,text:QZ}=ZZ.data,GZ={id:fZ,...aZ(QZ)};sZ.postMessage(GZ,[GZ.bytes.buffer])}})();', "Worker", void 0, QZ.p + "replayDomChunk.worker.2c045a2e.worker.js")
-    }
-    class pZ {
+    var xh = Bh(13629);
+    var Vh = Bh(23),
+      kh = Bh(13525),
+      Oh = Bh(13536),
+      vh = Bh(12890),
+      Zh = Bh(12915),
+      Rh = Bh(12900),
+      nh = Bh(12860);
+    class oh {
       constructor() {
-        let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
-        this.quietMs = ZZ, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
+        this.fullTiltSinceMs = null
       }
-      pack(ZZ) {
-        return new Promise(((fZ, QZ) => {
-          var aZ;
-          const sZ = null !== (aZ = this.worker) && void 0 !== aZ ? aZ : this.start();
-          if (null === sZ) return void QZ(this.failure);
-          const GZ = this.nextId++;
-          this.waiting.set(GZ, {
-            resolve: fZ,
-            reject: QZ
-          });
-          const pZ = {
-            id: GZ,
-            text: ZZ
-          };
-          sZ.postMessage(pZ), this.watchdog ??= this.startWatchdog()
-        }))
+      update(hh, bh, Bh) {
+        const xh = (0, nh.h)(hh, bh.lookDeadzone);
+        if (Math.hypot(xh.x, xh.y) < .9 || Math.abs(xh.x) < Math.abs(xh.y)) return this.fullTiltSinceMs = null, 1;
+        null === this.fullTiltSinceMs && (this.fullTiltSinceMs = Bh);
+        const Vh = (kh = bh.lookSensitivityX, Math.min(1, 100 / kh));
+        var kh;
+        return 1 + (1.6 - 1) * Math.max(0, Math.min(1, (Bh - this.fullTiltSinceMs - 250 * Vh) / (200 * Vh)))
       }
-      forgetWaiting() {
-        this.waiting.clear(), this.stopWatchdog()
+      reset() {
+        this.fullTiltSinceMs = null
       }
-      close() {
-        this.fail(new Error("page recording packer closed"))
-      }
-      start() {
-        if (null !== this.failure) return null;
-        try {
-          this.worker = new GZ
-        } catch (ZZ) {
-          return this.broke(`didn't start: ${String(ZZ)}`), null
-        }
-        return this.worker.onmessage = ZZ => {
-          const {
-            id: fZ,
-            bytes: QZ,
-            inflatedBytes: aZ
-          } = ZZ.data, sZ = this.waiting.get(fZ);
-          this.waiting.delete(fZ), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === sZ || void 0 === sZ || sZ.resolve({
-            bytes: QZ,
-            inflatedBytes: aZ
+    }
+    const Wh = (hh, bh, Bh, xh, Vh) => {
+        let kh = 1;
+        return "boost" === Bh.lookCurve ? kh = hh.update(bh, Bh, Vh) : hh.reset(),
+          function(hh, bh) {
+            let {
+              yawBoost: Bh = 1,
+              aiming: xh = !1
+            } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+            const Vh = (0, nh.f)((0, nh.h)(hh, bh.lookDeadzone), bh.lookCurve),
+              kh = 220 * Math.PI / 180,
+              Oh = xh ? bh.aimLookSensitivity / 100 : 1,
+              vh = bh.lookSensitivityX / 100 * Oh,
+              Zh = bh.lookSensitivityY / 100 * Oh;
+            return {
+              yawRadPerSec: Vh.x * kh * vh * Bh * (bh.invertLookX ? -1 : 1),
+              pitchRadPerSec: Vh.y * kh * .7 * Zh * (bh.invertLookY ? -1 : 1)
+            }
+          }(bh, Bh, {
+            yawBoost: kh,
+            aiming: xh
           })
-        }, this.worker.onerror = ZZ => {
-          this.broke(ZZ.message || "it didn't load")
-        }, this.worker.onmessageerror = () => {
-          this.broke("a reply couldn't be read")
-        }, this.worker
+      },
+      Th = (hh, bh) => bh ? {
+        move: hh.rightStick,
+        look: hh.leftStick
+      } : {
+        move: hh.leftStick,
+        look: hh.rightStick
+      };
+    var Hh = Bh(1578),
+      th = Bh(7089),
+      fh = Bh(43084),
+      Xh = Bh(2333),
+      Kh = Bh(1461),
+      mh = Bh(12927),
+      wh = Bh(13438),
+      lh = Bh(13553);
+    const Ch = {
+        emoteWheel: kh.g,
+        quickChatWheel: wh.b,
+        actionWheel: lh.p
+      },
+      ih = Object.keys(Ch),
+      Yh = "dead",
+      Qh = hh => (0, Hh.u)().includes(hh),
+      Lh = [{
+        isOpen: kh.k,
+        openButton: () => (0, vh.j)("emoteWheel"),
+        aim: hh => {
+          Vh.i.OW("emoteWheelPadAim", hh)
+        },
+        commit: hh => {
+          Vh.i.OW("requestEmoteWheelPadCommit", hh)
+        },
+        close: () => {
+          Vh.i.OW("requestEmoteWheelClose")
+        }
+      }, {
+        isOpen: wh.b,
+        openButton: () => (0, vh.j)("chat"),
+        aim: hh => {
+          Vh.i.OW(wh.c, hh)
+        },
+        commit: hh => {
+          Vh.i.OW(wh.e, hh)
+        },
+        close: () => {
+          Vh.i.OW(wh.d)
+        },
+        keptOpenBy: [Yh]
+      }, {
+        isOpen: lh.p,
+        openButton: () => (0, vh.j)("actionButton"),
+        aim: hh => {
+          Vh.i.OW(lh.e, hh)
+        },
+        commit: hh => {
+          Vh.i.OW(lh.i, hh)
+        },
+        close: () => {
+          Vh.i.OW(lh.h)
+        }
+      }],
+      ph = () => {
+        var hh;
+        return null !== (hh = Lh.find((hh => hh.isOpen()))) && void 0 !== hh ? hh : null
+      },
+      dh = hh => (0, vh.P)(hh.openButton()),
+      Ih = (hh, bh) => !(0, nh.C)(hh.frame.values, bh);
+    var Jh = Bh(19),
+      Sh = Bh(2129),
+      ah = Bh(7139),
+      Nh = Bh(13429),
+      gh = Bh(12918),
+      Fh = Bh(1851),
+      sh = Bh(2249),
+      qh = Bh(13389),
+      zh = Bh(13544),
+      ch = Bh(2639),
+      Dh = Bh(13480),
+      jh = Bh(13476),
+      eh = Bh(13432);
+    class Gh {
+      constructor() {
+        this.lostAtMs = null
       }
-      startWatchdog() {
-        const ZZ = performance.now();
-        return setTimeout((() => {
-          if (!this.rearmed && performance.now() - ZZ > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
-          this.watchdog = null, this.broke(`no reply in ${this.quietMs} ms`)
-        }), this.quietMs)
+      update(hh, bh) {
+        return hh ? (this.lostAtMs = null, !1) : (this.lostAtMs ??= bh, bh - this.lostAtMs >= 250)
       }
-      stopWatchdog() {
-        this.rearmed = !1, null !== this.watchdog && (clearTimeout(this.watchdog), this.watchdog = null)
+      reset() {
+        this.lostAtMs = null
       }
-      broke(ZZ) {
-        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${ZZ}`), this.fail(new Error(`page recording worker failed: ${ZZ}`))
+    }
+    class yh {
+      constructor(hh, bh) {
+        this.press = hh, this.release = bh, this.downAtMs = null, this.token = null, this.latched = !1
       }
-      fail(ZZ) {
-        var fZ;
-        this.failure ??= ZZ, this.stopWatchdog(), null === (fZ = this.worker) || void 0 === fZ || fZ.terminate(), this.worker = null;
-        for (const {
-            reject: QZ
+      update(hh, bh, Bh, xh) {
+        if (hh && null === this.downAtMs) return this.downAtMs = Bh, this.latched = xh, void(this.token = this.press(xh));
+        null !== this.downAtMs && (this.latched ? hh && this.end() : !bh && Bh - this.downAtMs >= 40 && this.end())
+      }
+      isLatched() {
+        return null !== this.downAtMs && this.latched
+      }
+      unlatch() {
+        this.latched = !1
+      }
+      cancel() {
+        null !== this.downAtMs && this.end()
+      }
+      end() {
+        const hh = this.token;
+        this.downAtMs = null, this.token = null, this.latched = !1, this.release(hh)
+      }
+    }
+    const Ph = {
+        kind: "specialAction",
+        action: "SpecialAction2"
+      },
+      rh = hh => {
+        let bh = null;
+        const Bh = new eh.e,
+          xh = () => {
+            bh && (((hh, bh, Bh) => {
+              switch (Bh.kind) {
+                case "reload":
+                  return void bh.specialActionUp("SpecialAction1");
+                case "specialAction":
+                  return void bh.specialActionUp(Bh.action);
+                case "customButton":
+                  return void ch.gameBridge.send("pressCustomButton", {
+                    id: Bh.id,
+                    down: !1
+                  });
+                case "touchButton":
+                  hh.pressTouchButton(!1)
+              }
+            })(hh, bh.bodies, bh.action), bh = null)
+          },
+          kh = (Bh, Vh, kh, Oh) => {
+            xh(), bh = {
+              action: Vh,
+              bodies: Bh,
+              heldBy: kh,
+              atMs: Oh
+            }, ((hh, bh, Bh) => {
+              switch (Bh.kind) {
+                case "reload":
+                  return bh.reloadGun(), void bh.specialActionDown("SpecialAction1");
+                case "specialAction":
+                  return void bh.specialActionDown(Bh.action);
+                case "customButton":
+                  return void ch.gameBridge.send("pressCustomButton", {
+                    id: Bh.id,
+                    down: !0
+                  });
+                case "touchButton":
+                  hh.pressTouchButton(!0)
+              }
+            })(hh, Bh, Vh)
+          };
+        return {
+          update: (Oh, Rh, oh, Wh) => {
+            var Th;
+            const Hh = (0, Dh.j)(hh.contextActionInputs()),
+              th = null !== (Th = Hh[0]) && void 0 !== Th ? Th : Ph;
+            (0, jh.e)((0, Dh.d)(th) ? th : null);
+            const fh = (0, Dh.b)(Hh);
+            (0, jh.g)(fh);
+            const Xh = (0, vh.j)("actionButton");
+            if (fh) {
+              const hh = Bh.update(Rh.wasPressed(Xh), Rh.isHeld(Xh), oh, Wh);
+              "tap" === hh ? kh(Oh, th, [Xh], oh) : "hold" === hh && (Zh.b.consumeButton(Xh), Vh.i.OW(lh.l, Hh))
+            } else Bh.release(), Rh.wasPressed(Xh) && kh(Oh, th, [Xh], oh);
+            bh && oh - bh.atMs >= 40 && !bh.heldBy.some((hh => (0, nh.C)(Rh.frame.values, hh))) && xh()
+          },
+          pressPicked: (hh, bh) => {
+            kh(hh, bh, [(0, vh.j)("menuConfirm"), (0, vh.j)("actionButton")], performance.now())
+          },
+          release: () => {
+            Bh.release(), xh(), (0, jh.e)(null), (0, jh.g)(!1)
           }
-          of this.waiting.values()) QZ(ZZ);
-        this.waiting.clear()
-      }
-    }
-  },
-  43288: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => sZ
-    });
-    var aZ = QZ(43296);
-
-    function sZ(ZZ) {
-      const fZ = (new TextEncoder).encode(ZZ);
-      return {
-        bytes: (0, aZ.c)(fZ),
-        inflatedBytes: fZ.byteLength
-      }
-    }
-  },
-  43311: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => GZ
-    });
-    const aZ = 20;
-    let sZ = Date.now() - performance.now();
-
-    function GZ() {
-      const ZZ = performance.now(),
-        fZ = Date.now();
-      return Math.abs(fZ - (ZZ + sZ)) > aZ && (sZ = fZ - ZZ), ZZ + sZ
-    }
-  },
-  43316: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => pZ
-    });
-    var aZ = QZ(43323),
-      sZ = QZ(43329),
-      GZ = QZ(1514);
-
-    function pZ() {
-      return {
-        segmentUploadUrl: `${GZ.clientSideServerUrls.indexUrl}${aZ.k}`,
-        manifestUrl: `${GZ.clientSideServerUrls.indexUrl}${aZ.i}`,
-        timeline: {
-          url: `${GZ.clientSideServerUrls.indexUrl}${sZ.m}`,
-          maxEvents: sZ.g,
-          maxBodyBytes: sZ.d
         }
-      }
-    }
-  },
-  43336: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => sZ,
-      e: () => pZ,
-      f: () => GZ
-    });
-    var aZ = QZ(2198);
-    const sZ = 32768;
-
-    function GZ(ZZ) {
-      return (new TextEncoder).encode(ZZ).byteLength
-    }
-    const pZ = new class {
+      };
+    var Uh = Bh(12855);
+    var Ah = Bh(13487),
+      Mh = Bh(429),
+      Eh = Bh(4905),
+      uh = Bh(12909),
+      hb = Bh(13621);
+    class bb {
       constructor() {
-        this.inFlightBytes = 0, this.inFlightLabels = new Map
+        this.regainPending = !1, this.regainedAtMs = -1 / 0, this.graceEndsMs = -1 / 0, this.ignoringHeld = !1
       }
-      async fetch(ZZ, fZ, QZ, sZ, GZ) {
-        if (this.inFlightBytes + QZ > 49152) return await fetch(ZZ, fZ);
-        this.inFlightBytes += QZ, this.countLabel(sZ, 1), null === GZ || void 0 === GZ || GZ(!0);
-        const pZ = () => {
-          this.inFlightBytes -= QZ, this.countLabel(sZ, -1)
-        };
-        let yZ;
-        try {
-          yZ = await fetch(ZZ, {
-            ...fZ,
-            keepalive: !0
-          })
-        } catch (NZ) {
-          var rZ;
-          if (pZ(), null !== (rZ = fZ.signal) && void 0 !== rZ && rZ.aborted || (0, aZ.c)()) throw NZ;
-          return console.info("Session replay keepalive request failed; retrying without keepalive.", NZ), null === GZ || void 0 === GZ || GZ(!1), await fetch(ZZ, fZ)
+      lostToPadScreen() {
+        this.regainPending = !0
+      }
+      filter(hh, bh) {
+        this.regainPending && (this.regainPending = !1, this.regainedAtMs = bh, this.graceEndsMs = bh + 500);
+        const Bh = bh < this.graceEndsMs;
+        return Bh && (hh.sneakPressed || hh.sneakTogglePressed) && (this.graceEndsMs = Math.min(this.regainedAtMs + 1e3, Math.max(this.graceEndsMs, bh + 300))), hh.sneakHeld ? Bh && hh.sneakPressed && (this.ignoringHeld = !0) : this.ignoringHeld = !1, {
+          sneakHeld: hh.sneakHeld && !this.ignoringHeld,
+          sneakPressed: hh.sneakPressed && !this.ignoringHeld,
+          sneakTogglePressed: hh.sneakTogglePressed && !Bh
         }
-        return pZ(), yZ
-      }
-      isInFlight(ZZ) {
-        var fZ;
-        return (null !== (fZ = this.inFlightLabels.get(ZZ)) && void 0 !== fZ ? fZ : 0) > 0
-      }
-      sendBeacon(ZZ, fZ) {
-        const QZ = GZ(fZ);
-        return !(this.inFlightBytes + QZ > 57344) && this.beaconSent(navigator.sendBeacon(ZZ, new Blob([fZ], {
-          type: "text/plain"
-        })), QZ)
-      }
-      sendUploadBeacon(ZZ, fZ, QZ) {
-        return !(this.inFlightBytes + QZ > 40960) && this.beaconSent(navigator.sendBeacon(ZZ, fZ), QZ)
-      }
-      countLabel(ZZ, fZ) {
-        var QZ;
-        void 0 !== ZZ && this.inFlightLabels.set(ZZ, (null !== (QZ = this.inFlightLabels.get(ZZ)) && void 0 !== QZ ? QZ : 0) + fZ)
-      }
-      beaconSent(ZZ, fZ) {
-        return ZZ && (this.inFlightBytes += fZ, setTimeout((() => {
-          this.inFlightBytes -= fZ
-        }), 1e4)), ZZ
       }
     }
-  },
-  43338: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => pZ
-    });
-    var aZ = QZ(43336),
-      sZ = QZ(1532);
-    const GZ = 6e4;
-    async function pZ(ZZ, fZ) {
-      const QZ = JSON.stringify(fZ);
-      try {
-        const fZ = await aZ.e.fetch(ZZ, {
-          method: "POST",
-          headers: {
-            "Content-Type": "text/plain"
-          },
-          body: QZ,
-          signal: (0, sZ.v)(GZ)
-        }, (0, aZ.f)(QZ));
-        return await async function(ZZ) {
-          if (!ZZ.ok) return 413 === ZZ.status ? "refused" : "retryLater";
-          const fZ = await ZZ.json();
-          return "rejected" in fZ ? (console.warn(`Session replay manifest refused: ${fZ.reason}`), fZ.retryable ? "retryLater" : "refused") : "uploaded"
-        }(fZ)
-      } catch (pZ) {
-        return console.warn("Session replay manifest upload failed.", pZ), "retryLater"
+    var Bb = Bh(13602),
+      xb = Bh(13490),
+      Vb = Bh(13492),
+      kb = Bh(13496);
+    class Ob {
+      constructor(hh) {
+        this.bodies = hh, this.gesture = new eh.e, this.zoomBodies = null
+      }
+      update(hh, bh, Bh, xh, Vh) {
+        if (!Vh) return this.release(), hh.wasPressed(bh);
+        if (null !== this.zoomBodies) return hh.isHeld(bh) || this.endZoom(), !1;
+        const kh = this.gesture.update(hh.wasPressed(bh), hh.isHeld(bh), Bh, xh);
+        return "hold" === kh && hh.isHeld(bh) && (this.zoomBodies = this.bodies(), this.zoomBodies.zoom(!0)), "tap" === kh
+      }
+      release() {
+        this.gesture.release(), this.endZoom()
+      }
+      endZoom() {
+        var hh;
+        null === (hh = this.zoomBodies) || void 0 === hh || hh.zoom(!1), this.zoomBodies = null
       }
     }
-  },
-  43344: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => yZ,
-      g: () => rZ
-    });
-    var aZ = QZ(43336);
-    const sZ = 16384,
-      GZ = 100,
-      pZ = (0, aZ.f)(',"domSegments":[]');
-
-    function yZ(ZZ, fZ) {
-      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : sZ;
-      const {
-        domSegments: yZ,
-        ...rZ
-      } = ZZ.manifest, NZ = () => ({
-        ...ZZ,
-        manifest: {
-          ...rZ,
-          videoSegments: [],
-          telemetrySegments: [],
-          games: []
-        },
-        creatorGrants: []
-      }), gZ = (0, aZ.f)(JSON.stringify(NZ())), IZ = [];
-      let CZ = {
-          request: NZ(),
-          items: []
-        },
-        KZ = gZ;
-      const vZ = (ZZ, fZ) => {
-          var QZ;
-          return "domSegments" === fZ ? null !== (QZ = ZZ.manifest.domSegments) && void 0 !== QZ ? QZ : [] : "creatorGrants" === fZ ? ZZ.creatorGrants : ZZ.manifest[fZ]
-        },
-        uZ = (ZZ, fZ, QZ) => QZ + (ZZ.length > 0 ? 1 : "domSegments" === fZ.list ? pZ : 0);
-      for (const sZ of fZ) {
-        const ZZ = (0, aZ.f)(JSON.stringify(sZ.value));
-        let fZ = vZ(CZ.request, sZ.list);
-        CZ.items.length > 0 && (KZ + uZ(fZ, sZ, ZZ) > QZ || fZ.length >= GZ) && (IZ.push(CZ), CZ = {
-          request: NZ(),
-          items: []
-        }, KZ = gZ, fZ = vZ(CZ.request, sZ.list)), KZ += uZ(fZ, sZ, ZZ), "domSegments" === sZ.list && (CZ.request.manifest.domSegments = fZ), fZ.push(sZ.value), CZ.items.push(sZ)
-      }
-      return IZ.push(CZ), IZ
-    }
-
-    function rZ(ZZ) {
-      let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sZ;
-      return yZ(ZZ, function(ZZ) {
-        var fZ;
-        return [...ZZ.creatorGrants.map((ZZ => ({
-          list: "creatorGrants",
-          value: ZZ
-        }))), ...ZZ.manifest.games.map((ZZ => ({
-          list: "games",
-          value: ZZ
-        }))), ...ZZ.manifest.videoSegments.map((ZZ => ({
-          list: "videoSegments",
-          value: ZZ
-        }))), ...ZZ.manifest.telemetrySegments.map((ZZ => ({
-          list: "telemetrySegments",
-          value: ZZ
-        }))), ...(null !== (fZ = ZZ.manifest.domSegments) && void 0 !== fZ ? fZ : []).map((ZZ => ({
-          list: "domSegments",
-          value: ZZ
-        })))]
-      }(ZZ), fZ).map((ZZ => {
+    var vb = Bh(13393),
+      Zb = Bh(13452);
+    const Rb = () => vb.e[(0, Rh.g)().tapHoldTime].wheelMs,
+      nb = () => ((0, Nh.c)(), (0, Zb.c)("controllerMenuKey")),
+      ob = (hh, bh, Bh) => new yh((Bh => {
+        const xh = hh.bodies();
+        return {
+          bodies: xh,
+          press: bh(xh, Bh)
+        }
+      }), (hh => {
         let {
-          request: fZ
-        } = ZZ;
-        return fZ
+          bodies: bh,
+          press: xh
+        } = hh;
+        Bh(bh, xh)
+      })),
+      Wb = {
+        running: !1,
+        latchedAtMs: -1 / 0
+      },
+      Tb = hh => {
+        const bh = {
+          x: 0,
+          y: 0,
+          magnitude: 0,
+          headingOffset: 0,
+          jumpHeld: !1,
+          jumpPressed: !1,
+          running: !1,
+          sprintHeld: !1
+        };
+        let Bh = Wb;
+        const kh = new bb,
+          Oh = Vh.i.subscribe("appManagerUpdated|activeInputDevice", (bh => {
+            hh.deviceChanged(bh)
+          }));
+        let oh = null,
+          Wh = 0;
+        const Hh = () => {
+          oh = null, (0, xb.c)(null)
+        };
+        let Lh = !1;
+        const ph = new Gh,
+          dh = hh.look,
+          Ih = new eh.e,
+          Nh = new eh.e,
+          ch = rh(hh),
+          Dh = Vh.i.subscribe(lh.n, (bh => {
+            ch.pressPicked(hh.bodies(), bh)
+          })),
+          jh = ob(hh, ((hh, bh) => hh.primaryFireDown(!bh)), ((hh, bh) => {
+            hh.primaryFireUp(bh)
+          })),
+          yh = ob(hh, (hh => hh.altFireDown()), ((hh, bh) => {
+            hh.altFireUp(bh)
+          }));
+        let Ph = !1,
+          Zb = -1 / 0,
+          Tb = !1,
+          Hb = !1;
+        const tb = (0, qh.e)(nh.Y),
+          fb = (0, qh.e)(nh.Y),
+          Xb = new eh.e;
+        let Kb = !1;
+        const mb = new Ob((() => hh.bodies())),
+          wb = () => {
+            tb.reset(), fb.reset(), Xb.release(), mb.release(), (0, kb.i)(!1), dh.release(), jh.cancel(), (0, Vb.h)(!1), yh.cancel(), ch.release(), Ih.release(), Nh.release(), Hh()
+          },
+          lb = function() {
+            let xh = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            wb(), Tb = !1, xh || (Ph = !1, Bh = Wb, Object.assign(bh, {
+              x: 0,
+              y: 0,
+              magnitude: 0,
+              headingOffset: 0,
+              jumpHeld: !1,
+              jumpPressed: !1,
+              running: !1,
+              sprintHeld: !1
+            }), hh.stopMoving())
+          };
+        let Cb = !1;
+        const ib = function(xh, Oh, Zh) {
+            let oh = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+            if (!(0, Fh.f)()) return void(Cb || (Cb = !0, Ph = !1, hh.stopMoving()));
+            Cb = !1;
+            const Wh = (0, Rh.g)(),
+              Th = ((hh, bh) => {
+                const Bh = (0, nh.h)(hh, bh),
+                  xh = Math.min(1, Math.hypot(Bh.x, Bh.y));
+                return {
+                  magnitude: xh,
+                  speed: Math.min(1, xh / .8),
+                  headingOffset: 0 === xh ? 0 : Math.atan2(Bh.x, -Bh.y),
+                  x: Bh.x,
+                  y: Bh.y
+                }
+              })(Oh, Wh.moveDeadzone),
+              Hh = (0, vh.j)("sprint");
+            Bh = ((hh, bh) => {
+              let {
+                sprintPressed: Bh,
+                magnitude: xh,
+                autoSprint: Vh,
+                nowMs: kh
+              } = bh;
+              const Oh = Bh ? kh : hh.latchedAtMs,
+                vh = (hh => {
+                  let {
+                    running: bh,
+                    magnitude: Bh,
+                    sprintPressed: xh,
+                    autoSprint: Vh
+                  } = hh;
+                  return !(Bh < .5) && (!!xh || !!(Vh && Bh >= .9) || bh)
+                })({
+                  running: hh.running,
+                  magnitude: xh,
+                  sprintPressed: kh - Oh <= 1e3,
+                  autoSprint: Vh
+                });
+              return {
+                running: vh,
+                latchedAtMs: vh ? -1 / 0 : Oh
+              }
+            })(Bh, {
+              sprintPressed: xh.wasPressed(Hh),
+              magnitude: Th.magnitude,
+              autoSprint: Wh.autoSprint,
+              nowMs: Zh
+            }), bh.running = Bh.running, bh.sprintHeld = xh.isHeld(Hh), bh.x = Th.x, bh.y = Th.y, bh.magnitude = Th.speed, bh.headingOffset = Th.headingOffset, Th.magnitude > 0 && (!Ph || Zh - Zb >= 1e3) && (Zb = Zh, Vh.i.OW("stickMoved")), Ph = Th.magnitude > 0;
+            const th = (0, vh.j)("jump");
+            if (bh.jumpHeld = xh.isHeld(th), bh.jumpPressed = xh.wasPressed(th), bh.jumpPressed && hh.bodies().jumpDown(), oh) return void hh.move(bh, null);
+            const fh = (0, vh.j)("sneak"),
+              Xh = kh.filter({
+                sneakHeld: xh.isHeld(fh),
+                sneakPressed: xh.wasPressed(fh),
+                sneakTogglePressed: mb.update(xh, (0, vh.j)("sneakToggle"), Zh, Rb(), hh.zoomAllowed())
+              }, Zh);
+            hh.move(bh, {
+              ...Xh,
+              mode: Wh.sneakMode
+            })
+          },
+          Yb = (hh, bh) => {
+            const Bh = (0, vh.j)("chat");
+            if ("off" === (0, Rh.g)().quickChat) return void(hh.wasPressed(Bh) && (Zh.b.consumeButton(Bh), Vh.i.OW(Ah.e)));
+            const xh = Ih.update(hh.wasPressed(Bh), hh.isHeld(Bh), bh, Rb());
+            "tap" === xh || "hold" === xh && null === (0, sh.e)() ? Vh.i.OW(Ah.e) : "hold" === xh && (Zh.b.consumeButton(Bh), Vh.i.OW(wh.g))
+          },
+          Qb = (bh, Bh) => {
+            ((hh, bh) => {
+              const Bh = (0, zh.d)(),
+                xh = (0, vh.j)("emoteWheel");
+              if ("wheel" === (0, Rh.g)().emoteButton) return hh.wasPressed(xh) && (Zh.b.consumeButton(xh), Vh.i.OW("requestEmoteWheelPadOpen", !0)), (0, zh.d)() !== Bh;
+              const kh = Nh.update(hh.wasPressed(xh), hh.isHeld(xh), bh, Rb());
+              return "tap" === kh ? Vh.i.OW("requestEmoteRepeatLast") : "hold" === kh && (Zh.b.consumeButton(xh), Vh.i.OW("requestEmoteWheelPadOpen", !1)), (0, zh.d)() !== Bh
+            })(bh, Bh) || Yb(bh, Bh), bh.wasPressed((0, vh.j)("inventory")) && (Zh.b.consumeButton((0, vh.j)("inventory")), (0, Sh.M)(nb(), "inventory", hh.hasFullInventory())), bh.wasPressed((0, vh.j)("pause")) && (Zh.b.consumeButton((0, vh.j)("pause")), (0, ah.c)(nb())), bh.wasPressed((0, vh.j)("leaderboard")) && !(0, th.d)() && (Zh.b.consumeButton((0, vh.j)("leaderboard")), ((hh, bh) => {
+              if ("shop" === (0, uh.b)()) return Vh.i.OW(hb.l), void(0, Sh.R)(hh, Mh.o.SHOP, !0);
+              (0, Sh.S)(hh, bh, (0, Eh.x)())
+            })(nb(), hh.hasLobbyTab()))
+          },
+          Lb = (bh, Bh) => {
+            const xh = hh.bodies();
+            ((bh, Bh) => {
+              const xh = (0, vh.j)("attack"),
+                Vh = bh.wasPressed(xh);
+              Vh && !jh.isLatched() && (Lh = hh.targetsBlock()), jh.update(Vh, bh.isHeld(xh), Bh, "toggle" === (0, Rh.g)().attackMode), jh.isLatched() && Lh ? ph.update(hh.targetsBlock(), Bh) && jh.unlatch() : ph.reset(), (0, Vb.h)(jh.isLatched())
+            })(bh, Bh), yh.update(bh.wasPressed((0, vh.j)("use")), bh.isHeld((0, vh.j)("use")), Bh, !1), tb.update(bh.isHeld((0, vh.j)("hotbarPrevious")), Bh) && hh.scrollHotbar(-1), fb.update(bh.isHeld((0, vh.j)("hotbarNext")), Bh) && hh.scrollHotbar(1), ((bh, Bh, xh) => {
+              const Vh = (0, vh.j)("perspective"),
+                kh = (0, vh.j)("pickBlock"),
+                Oh = hh.pickBlockAllowed();
+              (0, kb.i)(Oh && !Kb && hh.targetsBlock());
+              const Zh = () => {
+                Bh.pickBlock() && (Kb = !0, (0, kb.i)(!1))
+              };
+              if (!Oh || kh !== Vh) return Xb.release(), bh.wasPressed(Vh) && Bh.swapCameraZoom(), void(Oh && bh.wasPressed(kh) && Zh());
+              const Rh = Xb.update(bh.wasPressed(kh), bh.isHeld(kh), xh, Rb());
+              "tap" === Rh ? Zh() : "hold" === Rh && Bh.swapCameraZoom()
+            })(bh, xh, Bh), ((bh, Bh, xh) => {
+              const Vh = (0, vh.j)("drop");
+              if (bh.wasPressed(Vh)) {
+                Bh.dropItem(!1);
+                const hh = (0, Rh.g)();
+                "off" !== hh.buttonRepeat && (oh = xh, Wh = vb.e[hh.tapHoldTime].dropStackMs, (0, xb.c)(Wh))
+              }
+              null !== oh && (!bh.isHeld(Vh) || hh.selectedSlotEmpty() ? Hh() : xh - oh >= Wh && (Hh(), Bh.dropItem(!0)))
+            })(bh, xh, Bh), ch.update(xh, bh, Bh, Rb()), Qb(bh, Bh)
+          },
+          pb = Zh.b.register({
+            name: "gameplay",
+            isActive: () => {
+              const bh = Ph && "keyboardMouse" === Jh.d.get("activeInputDevice") && !(0, gh.D)(),
+                Bh = (0, gh.h)() ? [Yh] : [];
+              return ((0, gh.h)() || bh) && (0, mh.d)(Bh) && hh.hasPlayer()
+            },
+            onFrame: hh => {
+              const bh = performance.now(),
+                Bh = (0, Rh.g)(),
+                Vh = ((hh, bh) => bh ? {
+                  ...hh,
+                  isHeld: Bh => Bh !== bh && hh.isHeld(Bh),
+                  wasPressed: Bh => Bh !== bh && hh.wasPressed(Bh),
+                  wasReleased: Bh => Bh !== bh && hh.wasReleased(Bh),
+                  value: Bh => Bh === bh ? 0 : hh.value(Bh)
+                } : hh)(hh, ((hh, bh, Bh) => Bh && hh.gyroAiming && "button" === hh.gyroActivation && hh.gyroButton !== bh ? hh.gyroButton : null)(Bh, (0, vh.j)("pause"), (0, xh.c)().isSupported())),
+                Oh = Th(Vh, Bh.swapSticks);
+              return (0, gh.h)() ? (Tb = !1, (0, mh.d)() ? (Hb = !1, dh.update(Oh.look, Bh, Vh.isHeld((0, vh.j)("use"))), ib(Vh, Oh.move, bh), void Lb(Vh, bh)) : (Hb || (Hb = !0, kh.lostToPadScreen(), lb()), void Yb(Vh, bh))) : (Tb || (wb(), Tb = !0), void ib(Vh, Oh.move, bh))
+            },
+            onDeactivate: hh => {
+              (0, gh.h)() && kh.lostToPadScreen(), lb(hh)
+            },
+            onPeekFrame: bh => {
+              (0, gh.h)() && (0, mh.d)(ih) && hh.hasPlayer() ? ib(bh, Th(bh, (0, Rh.g)().swapSticks).move, performance.now(), !0) : lb()
+            }
+          }),
+          db = (hh => {
+            const bh = [(0, mh.i)(Yh, (() => hh.hasPlayer() && hh.isPlayerDead())), (0, mh.i)("sleeping", (() => Qh(fh.h))), (0, mh.i)("turnstile", (() => Qh(Kh.k))), (0, mh.i)("videoAd", Xh.f), (0, mh.i)("replay", (() => (0, th.d)() || hh.isReplayMode())), (0, mh.i)("freeCamera", (() => hh.isFreeCameraOn())), ...Object.entries(Ch).map((hh => {
+              let [bh, Bh] = hh;
+              return (0, mh.i)(bh, Bh)
+            }))];
+            return () => {
+              for (const hh of bh) hh()
+            }
+          })(hh),
+          Ib = (() => {
+            const hh = Vh.i.subscribe(Uh.c, (hh => {
+              !hh && (0, gh.h)() && "inGame" === Jh.d.get("gameState") && Vh.i.OW("showBottomMessage", {
+                message: [{
+                  translationKey: "controller:disconnected"
+                }],
+                timeoutLength: 3e3,
+                type: "Warning"
+              })
+            }));
+            return () => {
+              Vh.i.unsubscribe(hh)
+            }
+          })();
+        return () => {
+          lb(), hh.uninstall(), (0, Bb.f)(!1), (0, kb.i)(!1), Vh.i.unsubscribe(Oh), Vh.i.unsubscribe(Dh), pb(), db(), Ib(), dh.uninstall()
+        }
+      };
+    var Hb = Bh(44466),
+      tb = Bh(2678),
+      fb = Bh(44382),
+      Xb = Bh(8393),
+      Kb = Bh(8378),
+      mb = Bh(44385),
+      wb = Bh(42390),
+      lb = Bh(8408),
+      Cb = Bh(44458),
+      ib = Bh(4843),
+      Yb = Bh(4922);
+    const Qb = hh => {
+        const bh = lb.b.indexOf(hh);
+        if (bh < 0) throw new Error(`No core action "${hh}"`);
+        return bh
+      },
+      Lb = Qb("primary-fire"),
+      pb = Qb("alt-fire"),
+      db = Qb("mid-fire"),
+      Ib = Qb("jump"),
+      Jb = Qb("ReloadGun"),
+      Sb = Qb("SwapCameraZoom"),
+      ab = Qb("Zoom"),
+      Nb = Qb("TouchAction1"),
+      gb = {
+        SpecialAction1: Qb("SpecialAction1"),
+        SpecialAction2: Qb("SpecialAction2")
+      },
+      Fb = (hh, bh) => {
+        (0, ib.s)(Xb._.PadAction, hh, 0, 0, (0, ib.o)(bh, performance.now()))
+      },
+      sb = hh => {
+        Fb(hh, fb.ud.Down)
+      },
+      qb = hh => {
+        Fb(hh, 0)
+      },
+      zb = hh => {
+        sb(hh), qb(hh)
+      },
+      cb = () => {
+        const hh = (0, wb.h)();
+        return null !== hh && void 0 !== hh && hh.isCoreRunning ? hh : null
+      },
+      Db = hh => fb.r.playerFlags(hh.api.apiView, 0),
+      jb = hh => null !== hh && fb.r.targetBlockId(hh.api.apiView, 0) !== fb.ed,
+      eb = () => {
+        const hh = (0, xh.c)(),
+          bh = new oh;
+        let Bh = !1;
+        const Vh = (hh, bh) => {
+            (0, ib.s)(Xb._.PadLook, fb.Ed.Rate, hh, bh, 0)
+          },
+          kh = () => {
+            Bh = !1, bh.reset(), Vh(0, 0)
+          };
+        return {
+          update: (xh, kh, Oh) => {
+            Bh || (hh.discardPending(), Bh = !0);
+            const vh = Wh(bh, xh, kh, Oh, performance.now());
+            Vh(vh.yawRadPerSec, vh.pitchRadPerSec);
+            const Zh = hh.drainLookDelta();
+            0 === Zh.YF && 0 === Zh.SF || (0, ib.s)(Xb._.PadLook, fb.Ed.Gyro, Zh.YF, Zh.SF, 0)
+          },
+          release: kh,
+          uninstall: kh
+        }
+      },
+      Gb = () => {
+        const hh = cb();
+        return null !== hh && 0 !== (Db(hh) & fb.Ld.PadSneakToggled)
+      },
+      yb = () => {
+        const hh = (hh => {
+          const bh = hh => function() {
+            return (0, Cb.c)(), hh(...arguments)
+          };
+          return {
+            primaryFireDown: bh((hh => (Fb(Lb, fb.ud.Down | (hh ? fb.ud.Repeat : 0)), 0))),
+            primaryFireUp: bh((() => {
+              qb(Lb)
+            })),
+            altFireDown: bh((() => (sb(pb), 0))),
+            altFireUp: bh((() => {
+              qb(pb)
+            })),
+            jumpDown: bh((() => {
+              zb(Ib)
+            })),
+            specialActionDown: bh((hh => {
+              sb(gb[hh])
+            })),
+            specialActionUp: bh((hh => {
+              qb(gb[hh])
+            })),
+            reloadGun: bh((() => {
+              zb(Jb)
+            })),
+            dropItem: bh((hh => {
+              Fb(fb.yd.Drop, fb.ud.Down | (hh ? fb.ud.Stack : 0))
+            })),
+            swapCameraZoom: bh((() => {
+              zb(Sb)
+            })),
+            zoom: bh((hh => {
+              hh ? sb(ab) : qb(ab)
+            })),
+            pickBlock: bh((() => (zb(db), jb(hh()))))
+          }
+        })(cb);
+        let bh = !1,
+          Bh = null;
+        const xh = () => {
+          var hh;
+          null === (hh = Bh) || void 0 === hh || hh(), Bh = null
+        };
+        return {
+          bodies: () => hh,
+          look: eb(),
+          move: (hh, Bh) => {
+            var Vh;
+            xh();
+            const {
+              bits: kh,
+              flips: Oh
+            } = (hh => {
+              if (null === hh) return {
+                bits: fb.Ad.Peek,
+                flips: 0
+              };
+              const bh = hh.sneakHeld ? fb.Ad.SneakHeld : 0;
+              return "hold" === hh.mode ? {
+                bits: bh | fb.Ad.SneakHoldMode,
+                flips: hh.sneakTogglePressed ? 1 : 0
+              } : {
+                bits: bh,
+                flips: hh.sneakPressed || hh.sneakTogglePressed ? 1 : 0
+              }
+            })(Bh);
+            null !== (Vh = cb()) && void 0 !== Vh && Vh.padMove(hh.x, hh.y, hh.magnitude, hh.headingOffset, (hh => fb.Ad.Active | (hh.jumpHeld ? fb.Ad.JumpHeld : 0) | (hh.jumpPressed ? fb.Ad.JumpPressed : 0) | (hh.running ? fb.Ad.Running : 0) | (hh.sprintHeld ? fb.Ad.SprintHeld : 0))(hh) | kh, Oh) && (bh = !0), (0, Bb.f)(Gb())
+          },
+          stopMoving: () => {
+            var hh;
+            bh && (bh = !(null !== (hh = cb()) && void 0 !== hh && hh.padMove(0, 0, 0, 0, 0, 0)), xh(), Bh = (0, Kb.r)((() => {
+              xh(), (0, Bb.f)(Gb())
+            })))
+          },
+          uninstall: xh,
+          deviceChanged: hh => {
+            var Bh;
+            "touch" === hh ? ((0, Bb.f)(!1), null !== (Bh = cb()) && void 0 !== Bh && Bh.padMove(0, 0, 0, 0, fb.Ad.EndToggle, 0) && (bh = !1)) : "gamepad" === hh && (0, Bb.f)(Gb())
+          },
+          hasPlayer: () => null !== cb(),
+          isPlayerDead: () => {
+            var hh;
+            return !1 === (null === (hh = cb()) || void 0 === hh ? void 0 : hh.localPlayerAlive())
+          },
+          isReplayMode: () => {
+            const hh = cb();
+            return null !== hh && 0 !== (Db(hh) & fb.Ld.Replay)
+          },
+          isFreeCameraOn: () => {
+            const hh = cb();
+            return null !== hh && 0 !== (Db(hh) & fb.Ld.FreeCam)
+          },
+          targetsBlock: () => jb(cb()),
+          selectedSlotEmpty: () => {
+            var hh;
+            return !(null !== (hh = cb()) && void 0 !== hh && hh.items.held())
+          },
+          pickBlockAllowed: () => (0, Hb.d)((hh => tb.c.get(hh))) && !!tb.c.get("canPickBlocks"),
+          zoomAllowed: () => !!tb.c.get("canUseZoomKey"),
+          scrollHotbar: hh => {
+            Fb(fb.yd.Hotbar, fb.ud.Down | (hh > 0 ? fb.ud.Next : 0))
+          },
+          hasFullInventory: mb.l,
+          hasLobbyTab: () => (0, Yb.c)({
+            lobbyLeaderboardInfo: tb.c.get("lobbyLeaderboardInfo"),
+            lobbyManage: tb.c.get("lobbyManage")
+          }),
+          contextActionInputs: () => {
+            var hh, bh, Bh, xh;
+            const Vh = cb();
+            return {
+              holdingGun: !1 !== (null === Vh || void 0 === Vh ? void 0 : Vh.localPlayerAlive()) && "Gun" === (null === Vh || void 0 === Vh || null === (hh = Vh.items.held()) || void 0 === hh || null === (bh = hh.typeObj) || void 0 === bh ? void 0 : bh.type),
+              customButtons: null !== (Bh = tb.c.get("customButtons")) && void 0 !== Bh ? Bh : null,
+              touchscreenActionButton: null !== (xh = tb.c.get("touchscreenActionButton")) && void 0 !== xh ? xh : null
+            }
+          },
+          pressTouchButton: hh => {
+            hh ? sb(Nb) : qb(Nb)
+          }
+        }
+      },
+      Pb = () => {
+        const hh = Tb(yb()),
+          bh = (() => {
+            let hh = null,
+              bh = !1,
+              Bh = !1;
+            return Zh.b.register({
+              name: "wheel",
+              isActive: () => null !== ph(),
+              peek: () => {
+                const hh = ph();
+                return hh && dh(hh) ? null : {
+                  over: "gameplay",
+                  stick: (0, Rh.g)().swapSticks ? "right" : "left"
+                }
+              },
+              onFrame: xh => {
+                var Vh;
+                const kh = ph();
+                if (!kh) return;
+                if (null !== (0, mh.b)([...ih, ...null !== (Vh = kh.keptOpenBy) && void 0 !== Vh ? Vh : []])) return void kh.close();
+                const nh = kh.openButton(),
+                  oh = Th(xh.frame, (0, Rh.g)().swapSticks),
+                  Wh = dh(kh) ? oh.move : oh.look;
+                hh !== kh ? (hh = kh, bh = !Ih(xh, nh) || Math.hypot(Wh.x, Wh.y) >= Oh.J, Bh = !1) : Bh && (Bh = !1, Ih(xh, nh) && (bh = !1)), kh.aim(Wh);
+                const Hh = (0, vh.j)("menuConfirm"),
+                  th = (0, vh.j)("menuBack");
+                return xh.wasPressed(th) ? (Zh.b.consumeButton(th), void kh.close()) : xh.wasPressed(Hh) || xh.wasPressed(nh) ? (Zh.b.consumeButton(Hh), Zh.b.consumeButton(nh), void kh.commit(!1)) : void(bh && Ih(xh, nh) && (bh = !1, kh.commit(!0)))
+              },
+              onDeactivate: () => {
+                Bh = null !== hh && ph() === hh, Bh || (hh = null, bh = !1)
+              }
+            })
+          })(),
+          Bh = null;
+        return () => {
+          hh(), bh(), null === Bh || void 0 === Bh || Bh()
+        }
+      }
+  },
+  44440: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Zh
+    });
+    var xh = Bh(44446),
+      Vh = Bh(42923);
+
+    function kh(hh) {
+      return {
+        current: () => hh,
+        watch: () => () => {}
+      }
+    }
+
+    function Oh() {}
+    const vh = Object.freeze([0, 0, 0]),
+      Zh = {
+        states: {
+          health: kh({
+            health: null,
+            maxHealth: null,
+            shield: null,
+            maxShield: null
+          }),
+          inventory: kh({
+            player: [],
+            chestOrCreative: [],
+            chest: null,
+            creative: !1,
+            selectedSlot: 0,
+            freeSlots: 0
+          }),
+          hotbar: kh({
+            items: [],
+            ammo: 0,
+            selectedSlot: null
+          }),
+          stationItems: kh({
+            enchantable: {},
+            salvageable: {}
+          }),
+          itemInfo: kh({}),
+          creativeVisibility: kh({
+            publicLobby: !1,
+            shownInGame: {}
+          }),
+          aura: kh(null),
+          heldItemAim: kh({
+            gun: !1,
+            aimable: !1,
+            chargeName: null,
+            dashName: null
+          }),
+          crouching: kh(!1),
+          gliderBoostFuel: kh(0),
+          flight: kh({
+            canFly: !1,
+            flying: !1
+          }),
+          crafting: kh({
+            focus: null,
+            recipes: [],
+            detail: null
+          }),
+          players: kh({
+            ids: [],
+            byId: {},
+            localId: null
+          }),
+          lobbyLeaderboardRows: kh({}),
+          fullInventory: kh(!1),
+          crosshairTarget: kh({
+            interactPrompt: null,
+            blockText: null,
+            neededTool: null
+          }),
+          localPlayerAlive: kh(!0),
+          freeCamera: kh({
+            allowed: !1,
+            movesFly: !1
+          }),
+          replay: kh(null),
+          replayEdits: kh(null),
+          replayRecorder: kh(Vh.e),
+          replayVideoExporting: kh(!1)
+        },
+        events: {
+          hotbarSlotRequested: {
+            watch: () => () => {}
+          },
+          hotbarScrolled: {
+            watch: () => () => {}
+          },
+          hotbarDropRequested: {
+            watch: () => () => {}
+          },
+          inventoryDropRequested: {
+            watch: () => () => {}
+          },
+          numberKeyPressed: {
+            watch: () => () => {}
+          },
+          chestToggled: {
+            watch: () => () => {}
+          },
+          chestRefreshed: {
+            watch: () => () => {}
+          },
+          inventorySynced: {
+            watch: () => () => {}
+          },
+          enchantingTableOpened: {
+            watch: () => () => {}
+          },
+          cosmeticsUpdated: {
+            watch: () => () => {}
+          },
+          shotDamageToShow: {
+            watch: () => () => {}
+          },
+          boardEditRequested: {
+            watch: () => () => {}
+          },
+          kill: {
+            watch: () => () => {}
+          },
+          chatReceived: {
+            watch: () => () => {}
+          },
+          chatRemoved: {
+            watch: () => () => {}
+          },
+          ironChestOpenRequested: {
+            watch: () => () => {}
+          },
+          localEffectUpdated: {
+            watch: () => () => {}
+          },
+          localPlayerAliveSet: {
+            watch: () => () => {}
+          },
+          replayUiActionRequested: {
+            watch: () => () => {}
+          },
+          replayViewerRequested: {
+            watch: () => () => {}
+          }
+        },
+        commands: {
+          selectHotbarSlot: Oh,
+          removeInventoryItem: () => !1,
+          swapInventorySlots: () => !1,
+          moveInventoryItem: () => !1,
+          quickMoveInventoryItem: () => null,
+          closeChest: Oh,
+          setInventoryOpen: Oh,
+          changeIronChestPasskey: Oh,
+          dragReplayCamera: Oh,
+          applyTemporaryThirdPerson: Oh,
+          holdEmoteWheel: Oh,
+          recordFlyingMiddleText: Oh,
+          focusCrafting: Oh,
+          craftRecipe: () => ({
+            qZ: 0,
+            LZ: null,
+            amountAddedToSlot: 0
+          }),
+          salvageItem: () => !1,
+          enchantItem: Oh,
+          setShopOpen: Oh,
+          buyShopItem: Oh,
+          saveBedwarsQuickBuy: Oh,
+          setLobbyPromoShown: Oh,
+          lobbyManage: Oh,
+          sendChatMessage: () => !1,
+          ignorePlayer: Oh,
+          reportPlayer: Oh,
+          reportWorldCodeChat: Oh,
+          requestDiscordReportKey: Oh,
+          reportLobbyOrGame: Oh,
+          playEmote: Oh,
+          updateMyCosmetic: Oh,
+          writeOnBoard: Oh,
+          writeBook: Oh,
+          writeNameTag: Oh,
+          setCustomLobbyBlock: Oh,
+          openIronChest: Oh,
+          sendCodeCollab: Oh,
+          clickCodeBlock: Oh,
+          bindCustomButtonKeys: Oh,
+          pressCustomButton: Oh,
+          moveReplayFreecam: Oh,
+          holdReplayFreecamVertical: Oh,
+          respawn: Oh,
+          wakeUp: Oh,
+          requestLeaderboard: Oh,
+          completeTask: Oh,
+          setServerCookie: Oh,
+          achievementRequest: Oh,
+          answerUiRequest: Oh,
+          chooseRewardedAd: Oh,
+          answerCreatorPurchase: Oh,
+          setCameraZoom: Oh,
+          setFreeCameraMovesFly: Oh,
+          setBlockHighlight: Oh,
+          setCrosshairInteractPrompt: Oh,
+          setLookSensitivity: Oh,
+          replayAction: Oh,
+          setReplayPlaying: Oh,
+          seekReplay: Oh,
+          setReplayCameraMode: Oh,
+          syncReplayCameraMode: Oh,
+          setReplayCameraKeyframe: Oh,
+          moveReplayCameraKeyframe: Oh,
+          deleteReplayCameraKeyframes: Oh,
+          setReplayPlaybackMark: Oh,
+          playReplayFromStart: Oh,
+          cropReplay: () => !1,
+          holdReplayForShaderPackFailure: Oh,
+          exportReplayVideo: Oh,
+          toggleRecording: Oh,
+          saveClip: Oh,
+          setRecorderPrefs: Oh,
+          setReplayViewerOpen: Oh
+        },
+        queries: {
+          enchantingOffer: () => ({
+            perks: [],
+            options: []
+          }),
+          worldCodeAiChunk: () => xh.e,
+          worldCodeAiGameState: () => xh.i
+        },
+        lookups: {
+          localPos: () => vh,
+          targetedBlockPos: () => null,
+          blockAtViewPoint: () => null,
+          momentumFrac: () => 0,
+          screenPos: () => ({
+            x: 0,
+            y: 0
+          }),
+          cameraZoom: () => 0,
+          freeCameraPos: () => null,
+          blocksStandingOn: () => [],
+          dropAhead: () => !1,
+          replayCamera: () => null,
+          leaveGameReloadsPage: () => !1,
+          codeBlockClickable: () => !1
+        }
+      }
+  },
+  44458: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Oh,
+      d: () => kh,
+      f: () => Vh
+    });
+    let xh = null;
+
+    function Vh(hh) {
+      xh = hh
+    }
+
+    function kh(hh) {
+      xh === hh && (xh = null)
+    }
+
+    function Oh() {
+      var hh;
+      null === (hh = xh) || void 0 === hh || hh()
+    }
+  },
+  44393: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      B: () => Qh,
+      E: () => ih,
+      I: () => Ih,
+      J: () => wh,
+      N: () => lh,
+      Q: () => fh,
+      R: () => Lh,
+      T: () => Sh,
+      W: () => Hh,
+      _: () => sh,
+      c: () => Vh,
+      cb: () => Kh,
+      d: () => Nh,
+      g: () => ah,
+      gb: () => Xh,
+      j: () => Jh,
+      jb: () => mh,
+      k: () => Th,
+      nb: () => Ch,
+      o: () => th,
+      q: () => dh,
+      s: () => Fh,
+      v: () => Yh,
+      x: () => gh,
+      z: () => ph
+    });
+    var xh = Bh(4579);
+    const Vh = {
+      Chat: 49,
+      UiRequestResponded: 91,
+      CodeCollab: 89,
+      SetCustomLobbyBlock: 60,
+      UpdateBook: 56,
+      UpdateBoard: 33,
+      UpdateMyCosmetic: 45,
+      PlayEmote: 90,
+      ReqDiscordReportKey: 9,
+      UserReport: 11,
+      LobbyReport: 12,
+      CustomGameReport: 13,
+      IgnoreUser: 34,
+      ShopMenuChanged: 26,
+      GeneralCookieSet: 72,
+      CompleteTask: 69,
+      OpenIronChest: 80,
+      ChangeIronChestPasskey: 81,
+      StopSleeping: 78,
+      AnalyticsUpdate: 3,
+      AchievementRequest: 97,
+      GameCodeMessage: 98,
+      CreatorPurchaseAnswer: 99,
+      UiRequestResp: 15,
+      QteResponse: 16,
+      ItemBought: 25,
+      LeaderboardRequest: 40,
+      UpdateNameTag: 53,
+      LobbyManage: 96
+    };
+
+    function kh(hh, bh) {
+      return !ArrayBuffer.isView(hh) || hh instanceof DataView ? Array.isArray(hh) ? hh.map((hh => bh(hh))) : hh : Array.from(hh, (hh => bh(hh)))
+    }
+
+    function Oh(hh) {
+      if ("string" !== typeof hh) return hh;
+      for (let bh = 0; bh < hh.length; bh++) {
+        const Bh = hh.charCodeAt(bh);
+        if (Bh >= 55296 && Bh <= 57343) return Zh.decode(vh.encode(hh))
+      }
+      return hh
+    }
+    const vh = new TextEncoder,
+      Zh = new TextDecoder;
+
+    function Rh(hh) {
+      return hh
+    }
+    let nh;
+
+    function oh(hh) {
+      return null === hh || "object" !== typeof hh ? hh : [Oh(hh.policy), Oh(hh.lZ)]
+    }
+
+    function Wh(hh) {
+      return null === hh || "object" !== typeof hh ? hh : [kh(hh.yk, Rh), kh(hh.fZ, Rh)]
+    }
+
+    function Th(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.kv), Oh(bh.Ov)];
+      var bh
+    }
+
+    function Hh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [bh.id, bh.accepted];
+      var bh
+    }
+
+    function th(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [bh.Zx, Oh(bh.Rx), bh.nx, Oh(bh.Tx), bh.mx, bh.wx, bh.iR, Oh(bh.YR), Oh(bh.QR)];
+      var bh
+    }
+
+    function fh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [kh(bh.CZ, Rh), bh.iZ];
+      var bh
+    }
+
+    function Xh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [kh(bh.Zv, (hh => Oh(hh))), Oh(bh.Rv), bh.nv];
+      var bh
+    }
+
+    function Kh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [kh(bh.jZ, Rh), Oh(bh.eZ), Oh(bh.GZ), bh.yZ];
+      var bh
+    }
+
+    function mh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.RV), Oh(bh.nV)];
+      var bh
+    }
+
+    function wh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.EZ)];
+      var bh
+    }
+
+    function lh(hh) {
+      return Oh(hh)
+    }
+
+    function Ch(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.pZ), Oh(bh.dZ), Oh(bh.policy), Oh(bh.lZ), kh(bh.IZ, (hh => Oh(hh)))];
+      var bh
+    }
+
+    function ih(hh) {
+      return oh(hh)
+    }
+
+    function Yh(hh) {
+      return oh(hh)
+    }
+
+    function Qh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.vv)];
+      var bh
+    }
+
+    function Lh(hh) {
+      return hh
+    }
+
+    function ph(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.JZ), Oh(bh.SZ)];
+      var bh
+    }
+
+    function dh(hh) {
+      return Oh(hh)
+    }
+
+    function Ih(hh) {
+      return Wh(hh)
+    }
+
+    function Jh(hh) {
+      return Wh(hh)
+    }
+
+    function Sh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.bW)];
+      var bh
+    }
+
+    function ah(hh) {
+      return (nh ??= (0, xh.e)().map((hh => hh.name)), nh).map((bh => {
+        return "string" === typeof(Bh = hh[bh]) ? Oh(Bh) : kh(Bh, Rh);
+        var Bh
       }))
     }
-  },
-  43354: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => aZ
-    });
-    class aZ extends Error {
-      constructor(ZZ, fZ) {
-        let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(ZZ), this.status = fZ, this.storageCode = QZ
-      }
-    }
-  },
-  43329: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => sZ,
-      g: () => GZ,
-      h: () => pZ,
-      i: () => yZ,
-      m: () => aZ
-    });
-    const aZ = "/index/replay/timeline",
-      sZ = 102400,
-      GZ = 100,
-      pZ = 64,
-      yZ = 32768
-  },
-  43323: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => yZ,
-      g: () => rZ,
-      i: () => sZ,
-      j: () => GZ,
-      k: () => aZ,
-      l: () => pZ
-    });
-    const aZ = "/index/replay/segment-upload-url",
-      sZ = "/index/replay/manifest";
-    const GZ = 65536;
 
-    function pZ(ZZ) {
-      return {
-        count: Math.ceil(ZZ.segmentDurationMs / ZZ.partDurationMs) + 1,
-        maxBytes: Math.ceil(1.5 * ZZ.bitrate / 8 * (ZZ.partDurationMs / 1e3)) + 32768
-      }
+    function Nh(hh) {
+      return Oh(hh)
     }
-    const yZ = 24576,
-      rZ = (Math.ceil(yZ / 3), 432e5)
+
+    function gh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.ov), Oh(bh.Wv)];
+      var bh
+    }
+
+    function Fh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.Sv), bh.accepted, bh.av];
+      var bh
+    }
+
+    function sh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [bh.Tv, bh.Hv, bh.tv];
+      var bh
+    }
+  },
+  44466: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => xh,
+      d: () => Vh
+    });
+    const xh = ["creative", "useCreativeInventory"];
+
+    function Vh(hh) {
+      return Boolean(hh("creative")) || Boolean(hh("useCreativeInventory"))
+    }
+  },
+  43093: (hh, bh, Bh) => {
+    function xh(hh) {
+      return hh.includes("Leaf Bed")
+    }
+
+    function Vh(hh) {
+      return / Bed(?: Head)?(?:\||$)/.test(hh) && !xh(hh)
+    }
+
+    function kh(hh) {
+      return hh.includes(" Strongbed")
+    }
+
+    function Oh(hh) {
+      return xh(hh) || Vh(hh) || kh(hh)
+    }
+    Bh.d(bh, {
+      c: () => Oh,
+      g: () => xh,
+      k: () => kh,
+      n: () => Vh
+    })
+  },
+  43091: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => vh
+    });
+    var xh = Bh(43093),
+      Vh = Bh(10287);
+    let kh = null;
+
+    function Oh() {
+      if (null !== kh) return kh;
+      const hh = [],
+        bh = [],
+        Bh = [],
+        Oh = [];
+      for (const kh of Object.keys(Vh.p))(0, xh.g)(kh) ? hh.push(kh) : (0, xh.n)(kh) && bh.push(kh), (0, xh.k)(kh) && Bh.push(kh), (kh.includes(" Bed Head") || kh.includes(" Strongbed Head")) && Oh.push(kh);
+      return kh = {
+        leafBeds: hh,
+        woolBeds: bh,
+        strongBeds: Bh,
+        beds: [...hh, ...bh, ...Bh],
+        bedHeads: Oh
+      }, kh
+    }
+    const vh = {
+      get leafBeds() {
+        return Oh().leafBeds
+      },
+      get woolBeds() {
+        return Oh().woolBeds
+      },
+      get strongBeds() {
+        return Oh().strongBeds
+      },
+      get beds() {
+        return Oh().beds
+      },
+      get bedHeads() {
+        return Oh().bedHeads
+      },
+      blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
+    }
+  },
+  43086: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Oh,
+      e: () => Vh,
+      g: () => Zh,
+      k: () => kh,
+      o: () => Rh,
+      r: () => xh,
+      t: () => vh
+    });
+    let xh = function(hh) {
+        return hh[hh.DEFAULT = 0] = "DEFAULT", hh[hh.BOAT = 1] = "BOAT", hh[hh.GLIDER = 2] = "GLIDER", hh[hh.BALLOON = 3] = "BALLOON", hh[hh.SLEEPING = 4] = "SLEEPING", hh[hh.RIDING_MOB = 5] = "RIDING_MOB", hh[hh.CAR = 6] = "CAR", hh[hh.HOVERCRAFT = 7] = "HOVERCRAFT", hh
+      }({}),
+      Vh = function(hh) {
+        return hh[hh.WOOD = 0] = "WOOD", hh[hh.OBSIDIAN = 1] = "OBSIDIAN", hh[hh.SPEED = 2] = "SPEED", hh
+      }({}),
+      kh = function(hh) {
+        return hh[hh.WOOD = 0] = "WOOD", hh[hh.IRON = 1] = "IRON", hh[hh.GOLD = 2] = "GOLD", hh[hh.DIAMOND = 3] = "DIAMOND", hh
+      }({}),
+      Oh = function(hh) {
+        return hh[hh.YELLOW = 0] = "YELLOW", hh[hh.WHITE = 1] = "WHITE", hh[hh.RED = 2] = "RED", hh[hh.PURPLE = 3] = "PURPLE", hh[hh.PINK = 4] = "PINK", hh[hh.ORANGE = 5] = "ORANGE", hh[hh.MAGENTA = 6] = "MAGENTA", hh[hh.LIME = 7] = "LIME", hh[hh.LIGHT_GRAY = 8] = "LIGHT_GRAY", hh[hh.LIGHT_BLUE = 9] = "LIGHT_BLUE", hh[hh.GREEN = 10] = "GREEN", hh[hh.GRAY = 11] = "GRAY", hh[hh.CYAN = 12] = "CYAN", hh[hh.BROWN = 13] = "BROWN", hh[hh.BLUE = 14] = "BLUE", hh[hh.BLACK = 15] = "BLACK", hh
+      }({}),
+      vh = function(hh) {
+        return hh[hh.ROTATION_1 = 0] = "ROTATION_1", hh[hh.ROTATION_2 = 1] = "ROTATION_2", hh[hh.ROTATION_3 = 2] = "ROTATION_3", hh[hh.ROTATION_4 = 3] = "ROTATION_4", hh
+      }({}),
+      Zh = function(hh) {
+        return hh[hh.KART = 0] = "KART", hh[hh.OFF_ROADER = 1] = "OFF_ROADER", hh[hh.CAR = 2] = "CAR", hh[hh.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", hh[hh.ARMORED_CAR = 4] = "ARMORED_CAR", hh[hh.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", hh[hh.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", hh[hh.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", hh
+      }({});
+    xh.DEFAULT, xh.BOAT, Vh.SPEED, xh.GLIDER, kh.DIAMOND, xh.BALLOON, Oh.BLACK, xh.SLEEPING, vh.ROTATION_4, xh.RIDING_MOB, xh.CAR, Zh.MOONSTONE_MINING_DRILL, xh.HOVERCRAFT;
+    let Rh = function(hh) {
+      return hh[hh.NORMAL = 0] = "NORMAL", hh[hh.GLIDING = 1] = "GLIDING", hh[hh.FLOATING = 2] = "FLOATING", hh
+    }({})
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

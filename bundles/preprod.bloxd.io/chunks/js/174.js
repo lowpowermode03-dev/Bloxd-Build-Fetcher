@@ -1,1083 +1,593 @@
 export const id = 174;
 export const ids = [174];
 export const modules = {
-  44382: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      default: () => hf
+  42804: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Zh,
+      f: () => th,
+      g: () => nh,
+      j: () => vh,
+      n: () => oh,
+      p: () => Hh,
+      t: () => Oh,
+      u: () => Th
     });
-    QZ(8472), QZ(10169), QZ(10175);
-    var aZ = QZ(74),
-      sZ = QZ(1509),
-      GZ = QZ(8399),
-      pZ = QZ(1829),
-      yZ = QZ(1923),
-      rZ = QZ(1970),
-      NZ = QZ(1909),
-      gZ = QZ(1994),
-      IZ = QZ(10207),
-      CZ = QZ(10212),
-      KZ = QZ(7784),
-      vZ = QZ(10230),
-      uZ = QZ(1581),
-      qZ = QZ(1791),
-      zZ = QZ(1422),
-      hZ = QZ(944),
-      oZ = QZ(1360),
-      nZ = QZ.n(oZ),
-      JZ = QZ(10249),
-      cZ = QZ(5467),
-      bZ = QZ(2253),
-      AZ = QZ(7620),
-      WZ = QZ(10429),
-      SZ = QZ(10245),
-      LZ = QZ(1395);
-    const eZ = 40,
-      MZ = (0, aZ.memo)((function(ZZ) {
-        let {
-          name: fZ,
-          assets: QZ,
-          picked: aZ,
-          onPick: sZ
-        } = ZZ;
-        const GZ = (0, JZ.m)(fZ) ? (0, SZ.j)(fZ) : fZ;
-        return (0, LZ.jsx)("button", {
-          type: "button",
-          className: nZ()("CreatorProductIconTile", {
-            CreatorProductIconTilePicked: aZ
-          }),
-          title: GZ,
-          "aria-label": GZ,
-          "aria-pressed": aZ,
-          onClick: () => {
-            sZ(fZ)
-          },
-          children: (0, LZ.jsx)(WZ.c, {
-            name: fZ,
-            assets: QZ
-          })
-        })
-      }));
+    var xh = Bh(7411);
+    let Vh = !1;
+    const kh = new Set;
 
-    function XZ(ZZ) {
-      let {
-        names: fZ,
-        assets: QZ,
-        picked: aZ,
-        onPick: sZ
-      } = ZZ;
-      const GZ = (0, AZ.c)();
-      return (0, LZ.jsx)("div", {
-        className: "CreatorProductIconGrid",
-        children: (GZ ? fZ : fZ.slice(0, eZ)).map((ZZ => (0, LZ.jsx)(MZ, {
-          name: ZZ,
-          assets: QZ,
-          picked: ZZ === aZ,
-          onPick: sZ
-        }, ZZ)))
-      })
-    }
-
-    function dZ(ZZ) {
-      let {
-        picked: fZ,
-        assets: QZ,
-        onPick: GZ
-      } = ZZ;
-      const {
-        t: pZ
-      } = (0, sZ.J)(), [yZ, rZ] = (0, aZ.useState)((() => (0, JZ.m)(fZ) ? "symbols" : "items")), [NZ, gZ] = (0, aZ.useState)(""), IZ = (0, SZ.m)(NZ), CZ = "" !== IZ, {
-        shown: KZ,
-        total: vZ
-      } = (0, aZ.useMemo)((() => (0, SZ.d)(yZ, IZ)), [yZ, IZ]), uZ = (0, aZ.useMemo)((() => [{
-        value: "items",
-        label: pZ("creatorMonetise:iconKind_items")
-      }, {
-        value: "symbols",
-        label: pZ("creatorMonetise:iconKind_symbols")
-      }]), [pZ]);
-      return (0, LZ.jsxs)("div", {
-        className: "CreatorProductIconPicker",
-        children: [(0, LZ.jsx)(bZ.e, {
-          className: "CreatorProductIconSearch",
-          placeholderText: pZ("creatorMonetise:iconSearch"),
-          ariaLabel: pZ("creatorMonetise:iconSearch"),
-          onValueChange: gZ,
-          enterKeyHint: "search",
-          passEscape: !0
-        }), !CZ && (0, LZ.jsx)(cZ.d, {
-          className: "CreatorProductIconKind",
-          options: uZ,
-          value: yZ,
-          onChange: rZ,
-          ariaLabel: pZ("creatorMonetise:iconKindLabel")
-        }), 0 === vZ && (0, LZ.jsx)("div", {
-          className: "CreatorProductIconNote",
-          children: pZ("creatorMonetise:iconNone")
-        }), (0, LZ.jsx)(XZ, {
-          names: KZ,
-          assets: QZ,
-          picked: fZ,
-          onPick: GZ
-        }, CZ ? `search:${IZ}` : yZ), KZ.length < vZ && (0, LZ.jsx)("div", {
-          className: "CreatorProductIconNote",
-          children: pZ(CZ ? "creatorMonetise:iconMoreSearching" : "creatorMonetise:iconMore", {
-            shown: KZ.length,
-            total: vZ.toLocaleString()
-          })
-        })]
-      })
-    }
-    var EZ = QZ(10236),
-      tZ = QZ(8504),
-      iZ = QZ(767),
-      HZ = QZ(4459),
-      PZ = QZ(5822),
-      UZ = QZ(5876);
-
-    function kZ(ZZ) {
-      let {
-        code: fZ
-      } = ZZ;
-      const {
-        t: QZ
-      } = (0, sZ.J)(), [GZ, yZ] = (0, UZ.l)(), rZ = (0, aZ.useRef)(null), NZ = QZ(GZ ? "general:copied" : "general:copy");
-      return (0, LZ.jsxs)("div", {
-        className: "CodeSnippet",
-        children: [(0, LZ.jsx)("pre", {
-          ref: rZ,
-          className: "CodeSnippetText",
-          children: fZ
-        }), (0, LZ.jsx)("button", {
-          type: "button",
-          className: nZ()("CodeSnippetCopy", {
-            CodeSnippetCopied: GZ
-          }),
-          title: NZ,
-          "aria-label": NZ,
-          onClick: () => {
-            (0, PZ.h)(fZ).then(yZ, (ZZ => {
-              console.error("Failed to copy a code snippet", ZZ), document.getSelection().selectAllChildren(rZ.current)
-            }))
-          },
-          children: (0, LZ.jsx)(pZ.d, {
-            name: GZ ? "check" : "file-clipboard"
-          })
-        })]
-      })
-    }
-    var VZ = QZ(10172);
-    const DZ = {
-      product: {
-        promptMethod: "api.promptProductPurchase",
-        callback: "onPlayerProductPurchased = (playerId, productId, promptId, isTest) => {",
-        idParam: "productId"
-      },
-      membership: {
-        promptMethod: "api.promptMembershipPurchase",
-        callback: "onPlayerMembershipChanged = (playerId, membershipId, isActive, isTest) => {",
-        idParam: "membershipId"
+    function Oh(hh) {
+      if (hh !== Vh) {
+        Vh = hh;
+        for (const hh of kh) hh()
       }
-    };
-
-    function YZ(ZZ, fZ, QZ) {
-      const aZ = JSON.stringify(fZ),
-        {
-          promptMethod: sZ,
-          callback: GZ,
-          idParam: pZ
-        } = DZ[ZZ];
-      return [`// ${QZ.prompt}`, `// ${sZ}(playerId, ${aZ})`, "", GZ, `\tif (${pZ} === ${aZ}) {`, `\t\t// ${QZ.grant}`, "\t}", "}"].join("\n")
     }
 
-    function OZ(ZZ) {
-      let {
-        kind: fZ,
-        sku: QZ
-      } = ZZ;
-      const {
-        t: aZ
-      } = (0, sZ.J)();
-      return (0, LZ.jsxs)(LZ.Fragment, {
-        children: [(0, LZ.jsx)(kZ, {
-          code: YZ(fZ, QZ, {
-            prompt: aZ(`creatorMonetise:codePrompt_${fZ}`),
-            grant: aZ(`creatorMonetise:codeGrant_${fZ}`)
-          })
-        }), (0, LZ.jsxs)("a", {
-          className: "StudioMonetiseLink StudioMonetiseArrowLink",
-          href: VZ.j,
-          target: "_blank",
-          rel: "noopener noreferrer",
-          onClick: ZZ => {
-            (0, HZ.f)(ZZ, `${iZ.e}${VZ.j}`)
-          },
-          children: [aZ("creatorMonetise:codeExample"), (0, LZ.jsx)(pZ.d, {
-            name: "arrow-up-right-from-square"
-          })]
-        })]
-      })
-    }
-    var FZ = QZ(10440),
-      TZ = QZ(10415);
-
-    function RZ(ZZ) {
-      let {
-        kind: fZ,
-        product: QZ,
-        statusAction: GZ,
-        form: yZ,
-        assets: rZ,
-        skuFollowsName: gZ,
-        iconFollowsName: IZ,
-        showCode: CZ,
-        problemOf: KZ,
-        update: uZ,
-        showProblem: qZ,
-        onSkuTyped: zZ,
-        onPickIcon: hZ
-      } = ZZ;
-      const {
-        t: oZ
-      } = (0, sZ.J)(), nZ = (0, aZ.useRef)(null), JZ = null === QZ, cZ = "membership" === fZ && null != (null === QZ || void 0 === QZ ? void 0 : QZ.live), AZ = KZ("icon");
-      return (0, LZ.jsxs)("div", {
-        className: "CreatorProductEditorForm",
-        children: [null !== QZ && (0, LZ.jsx)(FZ.j, {
-          product: QZ,
-          action: GZ
-        }), (0, LZ.jsxs)("div", {
-          className: "CreatorProductEditorTop",
-          "data-pad-initial-area": !0,
-          children: [(0, LZ.jsxs)(NZ.U, {
-            className: "CreatorProductEditorIcon",
-            ariaLabel: oZ("creatorMonetise:iconChange"),
-            onClick: hZ,
-            children: [(0, LZ.jsx)(WZ.c, {
-              name: yZ.icon,
-              assets: rZ
-            }), (0, LZ.jsx)("span", {
-              className: "CreatorProductEditorIconLabel",
-              children: (0, LZ.jsx)(pZ.d, {
-                name: "pen"
-              })
-            })]
-          }), (0, LZ.jsx)(tZ.c, {
-            label: oZ("creatorMonetise:nameLabel"),
-            problem: KZ("name"),
-            children: (0, LZ.jsx)(bZ.e, {
-              className: "CreatorProductEditorInput",
-              defaultValue: yZ.name,
-              maxLength: vZ.p,
-              placeholderText: oZ(`creatorMonetise:namePlaceholder_${fZ}`),
-              onValueChange: ZZ => {
-                const QZ = IZ ? {
-                  icon: (0, EZ.r)(fZ, ZZ)
-                } : {};
-                if (!gZ) return void uZ({
-                  name: ZZ,
-                  ...QZ
-                });
-                const aZ = (0, EZ.t)(ZZ);
-                nZ.current && (nZ.current.value = aZ), uZ({
-                  name: ZZ,
-                  ...QZ,
-                  sku: aZ
-                })
-              },
-              onBlur: () => {
-                qZ("name")
-              }
-            })
-          })]
-        }), null !== AZ && (0, LZ.jsx)(tZ.c, {
-          problem: AZ
-        }), (0, LZ.jsx)(tZ.c, {
-          label: oZ(`creatorMonetise:descriptionLabel_${fZ}`),
-          caption: yZ.description.length >= .75 * vZ.h ? `${yZ.description.length} / ${vZ.h}` : void 0,
-          problem: KZ("description"),
-          children: (0, LZ.jsx)(bZ.e, {
-            className: "CreatorProductEditorInput CreatorProductEditorDescription",
-            useTextarea: !0,
-            defaultValue: yZ.description,
-            maxLength: vZ.h,
-            placeholderText: oZ(`creatorMonetise:descriptionPlaceholder_${fZ}`),
-            onValueChange: ZZ => {
-              uZ({
-                description: ZZ
-              })
-            },
-            onBlur: () => {
-              qZ("description")
-            }
-          })
-        }), (0, LZ.jsx)(mZ, {
-          kind: fZ,
-          price: yZ.price,
-          locked: cZ,
-          problem: KZ("price"),
-          onChange: ZZ => {
-            uZ({
-              price: ZZ
-            })
-          },
-          onBlur: () => {
-            qZ("price")
-          }
-        }), (0, LZ.jsxs)(tZ.c, {
-          label: oZ("creatorMonetise:skuLabel"),
-          caption: JZ ? oZ("creatorMonetise:skuHint") : void 0,
-          problem: KZ("sku"),
-          children: [JZ && (0, LZ.jsx)(bZ.e, {
-            className: "CreatorProductEditorInput CreatorProductEditorSku",
-            domRef: nZ,
-            defaultValue: yZ.sku,
-            maxLength: vZ.r,
-            placeholderText: "membership" === fZ ? "vip" : "speed_boost",
-            autoCapitalize: "none",
-            autoCorrect: "off",
-            onValueChange: ZZ => {
-              zZ(), uZ({
-                sku: ZZ
-              })
-            },
-            onBlur: () => {
-              qZ("sku")
-            }
-          }), !JZ && (0, LZ.jsx)("div", {
-            className: "CreatorProductEditorSkuText",
-            children: yZ.sku
-          })]
-        }), CZ && (0, LZ.jsx)(tZ.c, {
-          label: oZ("creatorMonetise:codeLabel"),
-          children: (0, LZ.jsx)(OZ, {
-            kind: fZ,
-            sku: yZ.sku
-          })
-        })]
-      })
+    function vh(hh) {
+      return kh.add(hh), () => {
+        kh.delete(hh)
+      }
     }
 
-    function mZ(ZZ) {
-      let {
-        kind: fZ,
-        price: QZ,
-        locked: aZ,
-        problem: GZ,
-        onChange: pZ,
-        onBlur: yZ
-      } = ZZ;
-      const {
-        t: rZ
-      } = (0, sZ.J)();
-      return (0, LZ.jsx)(tZ.c, {
-        label: rZ(`creatorMonetise:priceLabel_${fZ}`),
-        caption: rZ(aZ ? "creatorMonetise:membershipPriceLocked" : `creatorMonetise:priceHint_${fZ}`, EZ.i),
-        problem: GZ,
-        children: (0, LZ.jsxs)("div", {
-          className: "CreatorProductEditorPrice",
-          children: [(0, LZ.jsx)(TZ.b, {
-            kind: fZ
-          }), aZ && (0, LZ.jsx)("div", {
-            className: "CreatorProductEditorPriceLocked",
-            children: QZ
-          }), !aZ && (0, LZ.jsx)(bZ.e, {
-            className: "CreatorProductEditorInput",
-            defaultValue: QZ,
-            inputMode: "numeric",
-            maxLength: vZ.q[fZ].max.toLocaleString("en").length + 1,
-            ariaLabel: rZ(`creatorMonetise:priceLabel_${fZ}`),
-            onValueChange: pZ,
-            onBlur: yZ
-          })]
-        })
-      })
+    function Zh() {
+      return Vh
     }
-    var lZ = QZ(10424),
-      xZ = QZ(10409),
-      wZ = QZ(10220);
+    const Rh = new Set;
 
-    function jZ(ZZ) {
-      let {
-        kind: fZ,
-        game: QZ,
-        product: GZ,
-        assets: pZ,
-        onSaved: yZ,
-        close: rZ
-      } = ZZ;
-      const {
-        t: gZ
-      } = (0, sZ.J)(), {
-        userContext: IZ
-      } = (0, zZ.d)(), CZ = null === GZ, [KZ, vZ] = (0, aZ.useState)((() => null === GZ ? (0, EZ.F)(fZ) : (0, EZ.e)(GZ))), [uZ, oZ] = (0, aZ.useState)(new Set), [nZ, JZ] = (0, aZ.useState)(!1), [cZ, bZ] = (0, aZ.useState)(!1), [AZ, WZ] = (0, aZ.useState)(!1), [eZ, MZ] = (0, aZ.useState)(!1), [XZ, tZ] = (0, aZ.useState)(!1), [iZ, HZ] = (0, aZ.useState)(null);
-      (0, aZ.useEffect)((() => {
-        if (CZ) return (0, hZ.i)((() => {
-          (0, SZ.g)()
-        }))
-      }), [CZ]);
-      const PZ = (0, EZ.l)(fZ, KZ, CZ ? QZ.products : null),
-        UZ = Object.keys(PZ).length > 0,
-        kZ = (0, EZ.A)(GZ, KZ),
-        VZ = ZZ => {
-          HZ(null), vZ((fZ => ({
-            ...fZ,
-            ...ZZ
-          })))
-        },
-        DZ = ZZ => {
-          yZ(ZZ), rZ()
-        },
-        YZ = ZZ => {
-          tZ(!0), HZ(null), (0, wZ.p)(IZ, {
-            schematicId: QZ.schematicId,
-            sku: KZ.sku,
-            kind: fZ,
-            listing: ZZ,
-            ...null === GZ ? {} : {
-              expectedVersion: GZ.version
-            }
-          }).then((QZ => {
-            if ("saved" !== QZ.outcome) {
-              if ("conflict" === QZ.outcome && null !== QZ.product) {
-                if (QZ.product.kind === fZ && (0, EZ.C)(QZ.product, ZZ) && null === QZ.product.rejectionReason) return void DZ(QZ.product);
-                yZ(QZ.product)
-              }
-              HZ((0, EZ.w)(QZ, CZ)), tZ(!1)
-            } else DZ(QZ.product)
-          })).catch((ZZ => {
-            console.error("Failed to save a creator product", ZZ), HZ({
-              field: null,
-              key: "creatorMonetise:saveFailed"
-            }), tZ(!1)
-          }))
-        },
-        OZ = null === GZ ? null : GZ.live,
-        FZ = null !== GZ && null !== OZ && (null !== GZ.draft || (0, xZ.p)(GZ)) && (0, LZ.jsx)(NZ.U, {
-          className: "CreatorProductEditorBackToLive",
-          disabled: XZ,
-          onClick: () => {
-            YZ(OZ)
-          },
-          children: gZ(null === GZ.draft ? "creatorMonetise:dismissRejection" : "creatorMonetise:withdrawChange")
-        }),
-        TZ = ZZ => {
-          tZ(!0), HZ(null), ZZ.then((ZZ => {
-            const {
-              product: fZ,
-              problemKey: QZ
-            } = "deleted" in ZZ ? {
-              product: null,
-              problemKey: "creatorMonetise:saveConflict"
-            } : ZZ;
-            null !== QZ || null === fZ ? (null !== fZ && yZ(fZ), MZ(!1), HZ({
-              field: null,
-              key: null !== QZ && void 0 !== QZ ? QZ : "creatorMonetise:saveFailed"
-            }), tZ(!1)) : DZ(fZ)
-          }))
-        },
-        mZ = null !== iZ && null === iZ.field && (0, LZ.jsx)("div", {
-          className: "CreatorProductEditorAnswer",
-          children: gZ(iZ.key, EZ.i)
-        }),
-        jZ = null !== GZ && (0, LZ.jsxs)(LZ.Fragment, {
-          children: [FZ, (0, LZ.jsx)(lZ.e, {
-            product: GZ,
-            disabled: XZ,
-            asDeveloper: !1,
-            askStop: () => {
-              HZ(null), MZ(!0)
-            },
-            act: TZ
-          })]
-        }),
-        BZ = `creatorMonetise:${CZ?"add":"edit"}Title_${fZ}`;
-      return eZ && null !== GZ ? (0, LZ.jsx)(lZ.h, {
-        product: GZ,
-        saving: XZ,
-        answer: mZ,
-        act: TZ,
-        onKeep: () => {
-          MZ(!1)
-        }
-      }) : (0, LZ.jsxs)(qZ.f, {
-        close: rZ,
-        className: "CreatorProductEditor",
-        title: cZ ? "creatorMonetise:iconTitle" : BZ,
-        padStartsOn: "content",
-        confirm: cZ ? void 0 : {
-          text: "creatorMonetise:sendForReview",
-          disabled: kZ || XZ,
-          loading: XZ,
-          onClick: () => {
-            UZ ? oZ(new Set(Object.keys(PZ))) : YZ((0, EZ.n)(KZ))
-          }
-        },
-        cancel: cZ ? {
-          text: "general:back",
-          onClick: () => {
-            bZ(!1)
-          }
-        } : {
-          text: "general:cancel",
-          onClick: rZ
-        },
-        footer: mZ,
-        children: [cZ && (0, LZ.jsx)(dZ, {
-          picked: KZ.icon,
-          assets: pZ,
-          onPick: ZZ => {
-            VZ({
-              icon: ZZ
-            }), WZ(!0), bZ(!1)
-          }
-        }), !cZ && (0, LZ.jsx)(RZ, {
-          kind: fZ,
-          product: GZ,
-          statusAction: jZ,
-          form: KZ,
-          assets: pZ,
-          skuFollowsName: CZ && !nZ,
-          iconFollowsName: CZ && !AZ,
-          showCode: void 0 === PZ.sku,
-          problemOf: ZZ => {
-            if ((null === iZ || void 0 === iZ ? void 0 : iZ.field) === ZZ) return gZ(iZ.key, EZ.i);
-            const fZ = uZ.has(ZZ) ? PZ[ZZ] : void 0;
-            return void 0 === fZ ? null : gZ(fZ, EZ.i)
-          },
-          update: VZ,
-          showProblem: ZZ => {
-            oZ((fZ => new Set([...fZ, ZZ])))
-          },
-          onSkuTyped: () => {
-            JZ(!0)
-          },
-          onPickIcon: () => {
-            bZ(!0)
-          }
-        })]
-      })
-    }
-    var BZ = QZ(10165),
-      Zf = QZ(10411);
-    const ff = ["emptyStepAdd_product", "emptyStepSell_product", "emptyStepReview_product"];
-
-    function Qf(ZZ) {
-      let {
-        qP: fZ
-      } = ZZ;
-      const {
-        t: QZ
-      } = (0, sZ.J)(), aZ = (0, BZ.k)();
-      return (0, LZ.jsxs)(uZ.d, {
-        level: 2,
-        surface: "card",
-        className: "CreatorProductEmpty",
-        children: [(0, LZ.jsx)("ol", {
-          className: "CreatorProductEmptySteps",
-          children: ff.map(((ZZ, fZ) => (0, LZ.jsxs)("li", {
-            children: [(0, LZ.jsx)("span", {
-              className: "CreatorProductEmptyStepNumber",
-              children: fZ + 1
-            }), QZ(`creatorMonetise:${ZZ}`)]
-          }, ZZ)))
-        }), (0, LZ.jsxs)(NZ.k, {
-          className: "CreatorProductEmptyAdd",
-          disabled: aZ,
-          onClick: aZ ? void 0 : fZ,
-          children: [(0, LZ.jsx)(pZ.d, {
-            name: "plus"
-          }), QZ("creatorMonetise:add_product")]
-        })]
-      })
+    function nh() {
+      for (const hh of Rh) hh()
     }
 
-    function af(ZZ) {
-      var fZ;
-      let {
-        kind: QZ,
-        game: GZ,
-        countBySku: yZ,
-        assets: rZ,
-        canEdit: gZ,
-        isDeveloper: IZ,
-        onProduct: CZ,
-        onDeleted: KZ
-      } = ZZ;
-      const {
-        t: uZ
-      } = (0, sZ.J)(), qZ = (0, BZ.k)(), [zZ, hZ] = (0, aZ.useState)(void 0), oZ = (0, aZ.useMemo)((() => (0, xZ.A)(GZ.products.filter((ZZ => ZZ.kind === QZ)))), [GZ.products, QZ]), nZ = oZ.filter((ZZ => "approved" === ZZ.status || "pendingReview" === ZZ.status)).length >= vZ.k[QZ], JZ = gZ && "product" === QZ && 0 === oZ.length, cZ = (0, aZ.useCallback)((ZZ => {
-        hZ(ZZ)
-      }), []), bZ = (0, aZ.useCallback)((() => {
-        hZ(null)
-      }), []), AZ = (0, aZ.useCallback)((() => {
-        hZ(void 0)
-      }), []), WZ = void 0 === zZ || null === zZ ? null : null !== (fZ = oZ.find((ZZ => ZZ.sku === zZ))) && void 0 !== fZ ? fZ : null;
-      return (0, LZ.jsxs)("section", {
-        className: "StudioMonetiseSection",
-        children: [(0, LZ.jsxs)("div", {
-          className: "CreatorProductListHead",
-          children: [(0, LZ.jsxs)("div", {
-            className: "CreatorProductListTitle",
-            children: [(0, LZ.jsxs)("h2", {
-              className: "StudioMonetiseSectionTitle",
-              children: [(0, LZ.jsx)(TZ.b, {
-                kind: QZ
-              }), uZ(`creatorMonetise:${QZ}sTitle`)]
-            }), 0 === oZ.length && (0, LZ.jsx)("p", {
-              className: "StudioMonetiseSectionIntro",
-              children: uZ(`creatorMonetise:${QZ}sBody`)
-            })]
-          }), gZ && !JZ && (0, LZ.jsxs)(NZ.d, {
-            className: "CreatorProductListAdd",
-            disabled: nZ || qZ,
-            onClick: qZ ? void 0 : bZ,
-            children: [(0, LZ.jsx)(pZ.d, {
-              name: "plus"
-            }), uZ(`creatorMonetise:add_${QZ}`)]
-          })]
-        }), gZ && nZ && (0, LZ.jsx)("div", {
-          className: "StudioMonetiseSectionNone",
-          children: uZ(`creatorMonetise:full_${QZ}`, {
-            count: vZ.k[QZ]
-          })
-        }), 0 === oZ.length && !gZ && (0, LZ.jsx)("div", {
-          className: "StudioMonetiseSectionNone",
-          children: uZ(`creatorMonetise:none_${QZ}`)
-        }), JZ && (0, LZ.jsx)(Qf, {
-          qP: bZ
-        }), oZ.length > 0 && (0, LZ.jsx)("ul", {
-          className: "CreatorProductRows",
-          children: oZ.map((ZZ => {
-            var fZ;
-            return (0, LZ.jsx)(Zf.c, {
-              product: ZZ,
-              count: null === yZ ? null : null !== (fZ = yZ.get(ZZ.sku)) && void 0 !== fZ ? fZ : 0,
-              assets: rZ,
-              isDeveloper: IZ,
-              onEdit: gZ ? cZ : void 0,
-              onProduct: CZ,
-              onDeleted: KZ
-            }, ZZ.sku)
-          }))
-        }), void 0 !== zZ && (null === zZ || null !== WZ) && (0, LZ.jsx)(jZ, {
-          kind: QZ,
-          game: GZ,
-          product: WZ,
-          assets: rZ,
-          onSaved: CZ,
-          close: AZ
-        })]
-      })
+    function oh(hh) {
+      return Rh.add(hh), () => {
+        Rh.delete(hh)
+      }
     }
-    var sf = QZ(481),
-      Gf = QZ(4513),
-      pf = QZ(10191);
-    const yf = [{
-        id: "superGems",
-        icon: (0, LZ.jsx)(Gf.g, {}),
-        lead: !0
-      }, {
-        id: "members",
-        icon: (0, LZ.jsx)(pZ.d, {
-          name: "user-group"
-        })
-      }, {
-        id: "coresDelegated",
-        icon: (0, LZ.jsx)(Gf.e, {})
-      }],
-      rf = [{
-        id: "total",
-        icon: (0, LZ.jsx)(pZ.d, {
-          name: "coins"
-        }),
-        lead: !0
-      }, ...pf.d];
+    let Wh = null;
 
-    function Nf(ZZ) {
-      let {
-        label: fZ,
-        icon: QZ,
-        value: aZ,
-        lead: sZ
-      } = ZZ;
-      return (0, LZ.jsxs)(uZ.d, {
-        level: 2,
-        surface: "card",
-        as: "li",
-        className: nZ()("StudioMonetiseSalesStat", {
-          StudioMonetiseSalesStatLead: sZ
-        }),
-        children: [(0, LZ.jsxs)("span", {
-          className: "StudioMonetiseSalesStatLabel",
-          children: [QZ, fZ]
-        }), (0, LZ.jsx)("span", {
-          className: "StudioMonetiseSalesStatValue",
-          children: aZ
-        })]
-      })
+    function Th(hh) {
+      Wh = hh
     }
 
-    function gf(ZZ) {
-      let {
-        state: fZ,
-        hasApproved: QZ,
-        earnings: aZ
-      } = ZZ;
-      const {
-        t: GZ
-      } = (0, sZ.J)(), yZ = "loaded" === fZ.status && (fZ.data.superGems > 0 || fZ.data.bySku.length > 0);
-      return QZ || yZ || "error" === fZ.status ? (0, LZ.jsxs)("section", {
-        className: "StudioMonetiseSection StudioMonetiseSales",
-        children: [(0, LZ.jsxs)("h2", {
-          className: "StudioMonetiseSectionTitle",
-          children: [(0, LZ.jsx)(pZ.d, {
-            name: "coins"
-          }), GZ("creatorMonetise:salesTitle")]
-        }), (0, LZ.jsx)("ul", {
-          className: "StudioMonetiseSalesStats",
-          children: yf.map((ZZ => {
-            let {
-              id: QZ,
-              icon: aZ,
-              lead: sZ
-            } = ZZ;
-            return (0, LZ.jsx)(Nf, {
-              label: GZ(`creatorMonetise:sales_${QZ}`),
-              icon: aZ,
-              value: "loaded" === fZ.status ? fZ.data[QZ].toLocaleString() : "\u2026",
-              lead: sZ
-            }, QZ)
-          }))
-        }), "error" === fZ.status && (0, LZ.jsx)("p", {
-          className: "StudioMonetiseSalesNote",
-          children: GZ("creatorMonetise:salesFailed")
-        }), null !== aZ && (0, LZ.jsxs)(LZ.Fragment, {
-          children: [(0, LZ.jsx)("ul", {
-            className: "StudioMonetiseSalesStats",
-            children: rf.map((ZZ => {
-              let {
-                id: fZ,
-                icon: QZ,
-                lead: sZ
-              } = ZZ;
-              return (0, LZ.jsx)(Nf, {
-                label: GZ(`creatorMonetise:earningsPerPlayer_${fZ}`),
-                icon: QZ,
-                value: (0, pf.h)(aZ[fZ]),
-                lead: sZ
-              }, fZ)
-            }))
-          }), (0, LZ.jsx)("p", {
-            className: "StudioMonetiseSalesNote",
-            children: GZ("creatorMonetise:earningsPerPlayerNote", {
-              days: sf.lb
-            })
-          })]
-        }), null === aZ && (0, LZ.jsx)("p", {
-          className: "StudioMonetiseSalesNote",
-          children: GZ("creatorMonetise:earningsPerPlayerNone", {
-            days: sf.lb
-          })
-        })]
-      }) : null
-    }
-    const If = [];
-
-    function Cf(ZZ) {
-      let {
-        status: fZ
-      } = ZZ;
-      const {
-        t: QZ
-      } = (0, sZ.J)(), [GZ, yZ] = (0, aZ.useState)(!1), rZ = (0, BZ.k)(), CZ = (0, KZ.x)(fZ, !rZ).canAccept, vZ = (0, LZ.jsxs)(LZ.Fragment, {
-        children: [(0, LZ.jsx)(pZ.d, {
-          name: KZ.u.icon
-        }), QZ(KZ.u.labelKey)]
-      });
-      return (0, LZ.jsxs)("div", {
-        className: "StudioGameMonetiseEnable",
-        children: [(0, LZ.jsx)("p", {
-          children: QZ(null !== fZ.agreement ? "creatorMonetise:reacceptLine" : KZ.u.lineKey)
-        }), CZ && (0, LZ.jsx)(NZ.k, {
-          onClick: () => {
-            yZ(!0)
-          },
-          children: vZ
-        }), !CZ && !rZ && (0, LZ.jsx)(NZ.k, {
-          to: gZ.A.monetise,
-          children: vZ
-        }), rZ && (0, LZ.jsx)(NZ.k, {
-          disabled: !0,
-          children: vZ
-        }), GZ && (0, LZ.jsx)(IZ.d, {
-          close: () => {
-            yZ(!1)
-          },
-          mode: {
-            kind: "accept"
-          }
-        })]
-      })
+    function Hh() {
+      null !== Wh ? Wh() : console.warn("Chat button tapped with no chat box mounted")
     }
 
-    function Kf(ZZ) {
-      let {
-        schematicId: fZ,
-        gameName: QZ,
-        published: rZ,
-        earnings: NZ,
-        isOwner: gZ,
-        isDeveloper: IZ,
-        load: CZ
-      } = ZZ;
-      const {
-        t: KZ
-      } = (0, sZ.J)(), {
-        state: vZ,
-        onProduct: uZ,
-        onDeleted: qZ
-      } = CZ, zZ = (0, wZ.A)(fZ), hZ = (0, aZ.useMemo)((() => "loaded" === zZ.status ? new Map(zZ.data.bySku.map((ZZ => {
-        let {
-          sku: fZ,
-          count: QZ
-        } = ZZ;
-        return [fZ, QZ]
-      }))) : null), [zZ]), oZ = (0, GZ.d)(), nZ = "loaded" === vZ.status ? vZ.data.products : If, JZ = (0, aZ.useMemo)((() => ({
-        schematicId: fZ,
-        name: QZ,
-        published: rZ,
-        products: nZ
-      })), [fZ, QZ, rZ, nZ]);
-      if ("loading" === vZ.status) return (0, LZ.jsx)("div", {
-        className: "StudioPageLoader",
-        children: (0, LZ.jsx)(yZ.d, {})
-      });
-      if ("error" === vZ.status) return (0, LZ.jsx)("div", {
-        className: "StudioPageMessage",
-        children: KZ("creatorMonetise:productsFailed")
-      });
-      const cZ = nZ.some((ZZ => "approved" === ZZ.status)),
-        bZ = IZ && !gZ && nZ.some((ZZ => (0, xZ.l)(ZZ)));
-      return (0, LZ.jsxs)(LZ.Fragment, {
-        children: [bZ && (0, LZ.jsx)("div", {
-          className: "StudioMonetiseDevNote SmallTextLight",
-          children: KZ("creatorMonetise:devOnly")
-        }), cZ && !rZ && (0, LZ.jsxs)("div", {
-          className: "StudioMonetiseNotice",
-          children: [(0, LZ.jsx)(pZ.d, {
-            name: "lock"
-          }), KZ("creatorMonetise:gameUnpublished")]
-        }), (0, LZ.jsx)(gf, {
-          state: zZ,
-          hasApproved: cZ,
-          earnings: NZ
-        }), (0, LZ.jsx)(af, {
-          kind: "product",
-          game: JZ,
-          countBySku: hZ,
-          assets: oZ,
-          canEdit: gZ,
-          isDeveloper: IZ,
-          onProduct: uZ,
-          onDeleted: qZ
-        }), (0, LZ.jsx)(af, {
-          kind: "membership",
-          game: JZ,
-          countBySku: hZ,
-          assets: oZ,
-          canEdit: gZ,
-          isDeveloper: IZ,
-          onProduct: uZ,
-          onDeleted: qZ
-        }), IZ && !gZ && (0, LZ.jsxs)("div", {
-          className: "StudioGameMonetiseCreatorLinks",
-          children: [(0, LZ.jsx)(vf, {
-            ownerDbId: vZ.data.ownerDbId
-          }), (0, LZ.jsx)(BZ.f, {
-            to: (0, VZ.g)(fZ, !0)
-          })]
-        })]
-      })
-    }
-
-    function vf(ZZ) {
-      let {
-        ownerDbId: fZ
-      } = ZZ;
-      const {
-        t: QZ
-      } = (0, sZ.J)();
-      return (0, LZ.jsxs)(rZ.LinkPreserveSearch, {
-        className: "StudioMonetiseLink StudioMonetiseArrowLink",
-        to: (0, VZ.e)(fZ),
-        children: [QZ("creatorMonetise:creatorDashboard"), (0, LZ.jsx)(pZ.d, {
-          name: "arrow-right"
-        })]
-      })
-    }
-
-    function uf(ZZ) {
-      return (0, LZ.jsx)(Kf, {
-        ...ZZ,
-        load: (0, wZ.r)(ZZ.schematicId)
-      })
-    }
-
-    function qf(ZZ) {
-      let {
-        isDeveloper: fZ,
-        viewed: QZ,
-        ...aZ
-      } = ZZ;
-      const {
-        t: GZ
-      } = (0, sZ.J)(), pZ = (0, KZ.A)(null === QZ || void 0 === QZ ? void 0 : QZ.owner, {
-        refresh: !0
-      });
-      if ("loading" === pZ.kind) return (0, LZ.jsx)("div", {
-        className: "StudioPageLoader",
-        children: (0, LZ.jsx)(yZ.d, {})
-      });
-      if ("error" === pZ.kind) return (0, LZ.jsx)("div", {
-        className: "StudioPageMessage",
-        children: GZ("creatorMonetise:failedToLoad")
-      });
-      const {
-        tab: rZ
-      } = pZ.status;
-      return (0, LZ.jsxs)(LZ.Fragment, {
-        children: ["monetiseManage" === rZ && void 0 === QZ && (0, LZ.jsx)(uf, {
-          ...aZ,
-          isOwner: !0,
-          isDeveloper: fZ
-        }), "monetiseManage" === rZ && void 0 !== QZ && (0, LZ.jsx)(Kf, {
-          ...aZ,
-          isOwner: !0,
-          isDeveloper: fZ,
-          load: QZ.load
-        }), "monetiseRevoked" === rZ && (0, LZ.jsx)(CZ.d, {
-          status: pZ.status
-        }), "monetiseOnboarding" === rZ && (0, LZ.jsx)(Cf, {
-          status: pZ.status
-        })]
-      })
-    }
-
-    function zf(ZZ) {
-      let {
-        onOwnerKnown: fZ,
-        ...QZ
-      } = ZZ;
-      const {
-        t: GZ
-      } = (0, sZ.J)(), pZ = (0, wZ.r)(QZ.schematicId), rZ = "loaded" === pZ.state.status ? pZ.state.data.ownerDbId : null;
-      return (0, aZ.useEffect)((() => {
-        null !== rZ && (null === fZ || void 0 === fZ || fZ(rZ))
-      }), [rZ, fZ]), "loading" === pZ.state.status ? (0, LZ.jsx)("div", {
-        className: "StudioPageLoader",
-        children: (0, LZ.jsx)(yZ.d, {})
-      }) : "error" === pZ.state.status ? (0, LZ.jsx)("div", {
-        className: "StudioPageMessage",
-        children: GZ("creatorMonetise:productsFailed")
-      }) : (0, LZ.jsx)(qf, {
-        ...QZ,
-        isDeveloper: !1,
-        viewed: {
-          owner: pZ.state.data.ownerDbId,
-          load: pZ
-        }
-      })
-    }
-
-    function hf(ZZ) {
-      let {
-        isOwner: fZ,
-        isDeveloper: QZ,
-        onOwnerKnown: aZ,
-        ...sZ
-      } = ZZ;
-      const GZ = (0, BZ.k)();
-      return (0, LZ.jsxs)("div", {
-        className: "StudioMonetise StudioGameMonetise",
-        children: [GZ && (0, LZ.jsx)(zf, {
-          ...sZ,
-          onOwnerKnown: aZ
-        }), !GZ && fZ && (0, LZ.jsx)(qf, {
-          ...sZ,
-          isDeveloper: QZ
-        }), !GZ && !fZ && (0, LZ.jsx)(uf, {
-          ...sZ,
-          isOwner: !1,
-          isDeveloper: QZ
-        })]
-      })
+    function th() {
+      let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
+      return Vh || (0, xh.j)(hh)
     }
   },
-  10191: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => IZ,
-      d: () => gZ,
-      h: () => NZ
+  13484: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => Oh,
+      c: () => kh
     });
-    var aZ = QZ(10180),
-      sZ = QZ(746),
-      GZ = QZ(1509),
-      pZ = QZ(4513),
-      yZ = QZ(1794),
-      rZ = QZ(1395);
+    var xh = Bh(2613);
+    const Vh = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      kh = hh => "string" === typeof hh.icon && "" !== hh.icon && "string" === typeof hh.keycode && Vh.test(hh.keycode),
+      Oh = hh => "Space" === hh ? "_" : xh.h[hh]
+  },
+  42727: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => kh,
+      e: () => Oh,
+      g: () => vh
+    });
+    let xh = !1;
+    const Vh = [];
 
-    function NZ(ZZ) {
-      const fZ = (0, aZ.d)(ZZ);
-      return 0 === fZ ? (0, sZ.M)(Math.round(ZZ)) : ZZ.toLocaleString(void 0, {
-        minimumFractionDigits: fZ,
-        maximumFractionDigits: fZ
-      })
+    function kh() {
+      return xh
     }
-    const gZ = [{
-      id: "superGems",
-      icon: (0, rZ.jsx)(pZ.g, {})
-    }, {
-      id: "memberCores",
-      icon: (0, rZ.jsx)(pZ.e, {})
-    }];
 
-    function IZ(ZZ) {
-      let {
-        earnings: fZ
-      } = ZZ;
-      const {
-        t: QZ
-      } = (0, GZ.J)();
-      return null === fZ ? (0, rZ.jsx)("td", {
-        children: "-"
-      }) : (0, rZ.jsxs)("td", {
-        className: "StudioLeaderboardEarnings",
-        children: [(0, rZ.jsx)("div", {
-          className: "StudioLeaderboardEarningsTotal",
-          children: NZ(fZ.total)
-        }), (0, rZ.jsx)("div", {
-          className: "StudioLeaderboardEarningsParts",
-          children: gZ.map((ZZ => {
-            let {
-              id: aZ,
-              icon: sZ
-            } = ZZ;
-            const GZ = QZ(`creatorMonetise:earningsPerPlayer_${aZ}`),
-              pZ = NZ(fZ[aZ]);
-            return (0, rZ.jsx)(yZ.h, {
-              tooltipInner: GZ,
-              hoverOnly: !0,
-              children: (0, rZ.jsxs)("span", {
-                className: "StudioLeaderboardEarningsPart",
-                role: "img",
-                "aria-label": `${GZ}: ${pZ}`,
-                children: [sZ, pZ]
-              })
-            }, aZ)
-          }))
-        })]
-      })
+    function Oh(hh) {
+      if (xh === hh) return !1;
+      xh = hh;
+      for (const bh of Vh) bh();
+      return !0
+    }
+
+    function vh(hh) {
+      Vh.push(hh)
+    }
+  },
+  43286: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => xh
+    });
+    class xh {
+      constructor(hh) {
+        this.events = hh, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
+      }
+      addSample(hh, bh) {
+        if (null === hh) return this.recent.length = 0, void this.endEpisode(bh);
+        if (this.sampleSum += hh, this.sampleCount++, this.recent.push(hh), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, hh), this.episode.sum += hh, this.episode.count++), this.recent.length < 5) return;
+        const Bh = function(hh) {
+          let bh = 0;
+          for (const Bh of hh) bh += Bh;
+          return bh / hh.length
+        }(this.recent);
+        this.minWindowAvg = null === this.minWindowAvg ? Bh : Math.min(this.minWindowAvg, Bh), null === this.episode && Bh < 20 ? (this.episode = {
+          startedAtMs: bh - 5e3,
+          minFps: Math.min(...this.recent),
+          sum: 5 * Bh,
+          count: 5
+        }, this.events.onEpisodeStarted(Bh)) : null !== this.episode && Bh >= 25 && this.endEpisode(bh)
+      }
+      endEpisode(hh) {
+        if (null === this.episode) return;
+        const {
+          startedAtMs: bh,
+          minFps: Bh,
+          sum: xh,
+          count: Vh
+        } = this.episode;
+        this.episode = null, this.events.onEpisodeEnded({
+          startedAtMs: bh,
+          durationMs: hh - bh,
+          minFps: kh(Bh),
+          avgFps: kh(xh / Vh)
+        })
+      }
+      getTags() {
+        return null === this.minWindowAvg ? null : {
+          fps_min_bucket: Vh(this.minWindowAvg),
+          fps_avg_bucket: Vh(this.sampleSum / this.sampleCount)
+        }
+      }
+    }
+
+    function Vh(hh) {
+      return hh < 15 ? "<15" : hh < 30 ? "15-30" : hh < 50 ? "30-50" : "50+"
+    }
+
+    function kh(hh) {
+      return Math.round(10 * hh) / 10
+    }
+  },
+  43261: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Vh
+    });
+    var xh = Bh(1631);
+
+    function Vh(hh) {
+      if ("error" === hh.type) {
+        const {
+          error: bh,
+          filename: Bh
+        } = hh;
+        return bh instanceof Error && (Bh.startsWith(window.location.origin) || Bh.startsWith("wasm://"))
+      }
+      const bh = hh.reason;
+      if (bh instanceof Error) {
+        var Bh;
+        const hh = `${bh.name}: ${bh.message}`;
+        return !(0, xh.o)(null !== (Bh = bh.stack) && void 0 !== Bh ? Bh : "") && !(0, xh.i)(hh) && !(0, xh.l)(hh)
+      }
+      return "string" === typeof bh && !(0, xh.i)(bh)
+    }
+  },
+  43263: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Jh
+    });
+    var xh = Bh(19),
+      Vh = Bh(2678),
+      kh = Bh(42727),
+      Oh = Bh(23),
+      vh = Bh(2129),
+      Zh = Bh(43268),
+      Rh = Bh(42804),
+      nh = Bh(13484),
+      oh = Bh(2226),
+      Wh = Bh(4642),
+      Th = Bh(43273),
+      Hh = Bh(2610),
+      th = Bh(34),
+      fh = Bh(43212),
+      Xh = Bh(10179),
+      Kh = Bh(6183),
+      mh = Bh(47);
+    const wh = [...Object.values(mh.i).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
+      lh = {
+        forward: "forward",
+        backward: "backward",
+        left: "left",
+        right: "right",
+        jump: "jump",
+        sprint: "sprint",
+        crouch: "crouch",
+        "primary-fire": "primary",
+        "alt-fire": "secondary",
+        "mid-fire": "middle"
+      };
+    const Ch = [
+      [1, "Mouse1"],
+      [4, "Mouse2"],
+      [2, "Mouse3"],
+      [8, "Mouse4"],
+      [16, "Mouse5"]
+    ];
+    class ih {
+      constructor(hh) {
+        this.source = hh, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.held = new Uint8Array(Xh.b.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.mouseShortcut = !1, this.gameButtons = 0, this.doc = null, this.playStateChangedAtMs = null, this.lastRecordMs = -1 / 0, this.pointersDown = new Map, this.keyTable = null, hh.onBindingsChanged((() => {
+          this.keyTable = null
+        })), hh.onPlayStateChanged((() => {
+          this.playStateChanged()
+        }))
+      }
+      onKey(hh) {
+        return Qh(this.keyListeners, hh)
+      }
+      onUnboundKey(hh) {
+        return this.onKey(((bh, Bh, xh, Vh, kh, Oh) => {
+          Bh && Vh && !xh && hh(bh, Oh)
+        }))
+      }
+      onActions(hh) {
+        return Qh(this.actionsListeners, hh)
+      }
+      onPointerLock(hh) {
+        return Qh(this.pointerLockListeners, hh)
+      }
+      getActionBits() {
+        return this.actionBits
+      }
+      isPointerLocked() {
+        return this.pointerLocked
+      }
+      isHeld() {
+        if (0 !== this.actionBits) return !0;
+        const hh = this.source.now();
+        for (const [bh, Bh] of this.pointersDown) {
+          if (hh - Bh < Kh.g) return !0;
+          this.pointersDown.delete(bh)
+        }
+        return !1
+      }
+      listen(hh, bh) {
+        this.doc = bh, this.typingTarget = bh.activeElement, this.typing = this.source.isTyping(bh.activeElement), this.pointerLocked = null !== bh.pointerLockElement;
+        const Bh = {
+          capture: !0,
+          passive: !0
+        };
+        hh.addEventListener("keydown", (hh => {
+          this.updateTyping(Yh(hh)), hh.isComposing || this.typing || this.keyDown(hh.code, hh.altKey || hh.ctrlKey || hh.metaKey)
+        }), Bh), hh.addEventListener("keyup", (hh => {
+          this.typing || ("MetaLeft" === hh.code || "MetaRight" === hh.code ? this.releaseAll() : this.keyUp((0, Xh.f)(hh.code)))
+        }), Bh);
+        const xh = hh => {
+          if ("pointerdown" === hh.type ? this.pointersDown.set(hh.pointerId, this.source.now()) : "pointerup" === hh.type && this.pointersDown.delete(hh.pointerId), "mouse" === hh.pointerType && hh.isTrusted) {
+            const bh = ("pointerdown" === hh.type || 0 !== this.gameButtons) && this.source.isOnGame(Yh(hh));
+            this.setMouseButtons(hh.buttons, hh.altKey || hh.ctrlKey || hh.metaKey, bh)
+          }
+        };
+        hh.addEventListener("pointerdown", xh, Bh), hh.addEventListener("pointermove", xh, Bh), hh.addEventListener("pointerup", xh, Bh), hh.addEventListener("pointercancel", (hh => {
+          this.pointersDown.delete(hh.pointerId)
+        }), Bh), hh.addEventListener("focusin", (hh => {
+          this.updateTyping(Yh(hh))
+        }), Bh), hh.addEventListener("focusout", (hh => {
+          this.updateTyping(hh.relatedTarget)
+        }), Bh), hh.addEventListener("blur", (bh => {
+          bh.target === hh && this.releaseAll()
+        }), Bh), bh.addEventListener("visibilitychange", (() => {
+          bh.hidden && this.releaseAll()
+        })), bh.addEventListener("pointerlockchange", (() => {
+          const hh = null !== bh.pointerLockElement;
+          if (hh !== this.pointerLocked) {
+            this.pointerLocked = hh;
+            const bh = this.source.now();
+            for (const Bh of this.pointerLockListeners) Bh(hh, bh)
+          }
+        }))
+      }
+      keyDown(hh, bh) {
+        const Bh = (0, Xh.f)(hh);
+        if (0 === this.held[Bh]) {
+          const hh = this.source.now();
+          this.press(Bh, bh, hh) && this.updateActionBits(hh)
+        }
+      }
+      keyUp(hh) {
+        const bh = this.source.now();
+        this.release(hh, bh) && this.updateActionBits(bh)
+      }
+      setMouseButtons(hh, bh, Bh) {
+        const xh = hh ^ this.mouseButtons;
+        if (0 === xh) return;
+        const Vh = xh & hh;
+        this.gameButtons = this.gameButtons & ~Vh & hh | (Bh ? Vh : 0), this.mouseButtons = hh, this.mouseShortcut = bh;
+        for (const [kh, Oh] of Ch) 0 !== (xh & kh) && (0 === (hh & kh) ? this.keyUp((0, Xh.f)(Oh)) : !this.typing && this.source.isInPlay() && this.keyDown(Oh, bh))
+      }
+      reconcile() {
+        const hh = this.playStateChangedAtMs,
+          bh = this.typingTarget;
+        if (this.updateTyping(function(hh) {
+            return !1 === (null === hh || void 0 === hh ? void 0 : hh.isConnected)
+          }(bh) && null !== this.doc ? this.doc.activeElement : bh), this.playStateChangedAtMs = null, this.typing || !this.source.isInPlay()) return;
+        const Bh = Math.max(hh, this.lastRecordMs);
+        for (let xh = 0; xh < this.held.length; xh++) {
+          const hh = this.held[xh] - 1;
+          hh >= 0 && 0 === (2 & hh) && (this.held[xh] = 1 + (8 | hh))
+        }
+        for (const [xh, Vh] of Ch) {
+          const hh = (0, Xh.f)(Vh);
+          0 !== (this.gameButtons & xh) && 0 === this.held[hh] && this.press(hh, this.mouseShortcut, Bh)
+        }
+        this.updateActionBits(Bh)
+      }
+      releaseAll() {
+        this.pointersDown.clear();
+        const hh = this.source.now();
+        let bh = !1;
+        for (let Bh = 0; this.heldCount > 0 && Bh < this.held.length; Bh++) bh = this.release(Bh, hh) || bh;
+        this.mouseButtons = 0, this.gameButtons = 0, bh && this.updateActionBits(hh)
+      }
+      press(hh, bh, Bh) {
+        const xh = this.source.isInPlay(),
+          Vh = xh ? this.getKeyTable() : null,
+          kh = null === Vh || bh || 1 === Vh.bound[hh],
+          Oh = null !== Vh && 0 !== Vh.actionBits[hh];
+        return this.held[hh] = 1 + (kh ? 1 : 0) + (xh ? 2 : 0) + (Oh ? 4 : 0), this.heldCount++, this.emit(hh, !0, kh, xh, Oh, Bh), Oh
+      }
+      playStateChanged() {
+        null === this.playStateChangedAtMs && setTimeout((() => {
+          this.reconcile()
+        }), 0), this.playStateChangedAtMs = this.source.now()
+      }
+      release(hh, bh) {
+        const Bh = this.held[hh];
+        return 0 !== Bh && (this.held[hh] = 0, this.heldCount--, this.emit(hh, !1, 0 !== (Bh - 1 & 1), 0 !== (Bh - 1 & 2), 0 !== (Bh - 1 & 4), bh), 0 !== (Bh - 1 & 10))
+      }
+      updateActionBits(hh) {
+        let bh = 0;
+        if (this.heldCount > 0) {
+          const hh = this.getKeyTable().actionBits;
+          for (let Bh = 0; Bh < this.held.length; Bh++) {
+            const xh = this.held[Bh];
+            0 !== xh && 0 !== (xh - 1 & 10) && (bh |= hh[Bh])
+          }
+        }
+        if (bh !== this.actionBits) {
+          this.actionBits = bh, this.lastRecordMs = Math.max(this.lastRecordMs, hh);
+          for (const Bh of this.actionsListeners) Bh(bh, hh)
+        }
+      }
+      getKeyTable() {
+        return this.keyTable ??= function(hh, bh) {
+          const Bh = new Uint8Array(Xh.b.length),
+            xh = new Uint16Array(Xh.b.length);
+          Bh[0] = 1;
+          for (const Vh of wh) Bh[(0, Xh.f)(Vh)] = 1;
+          for (const [Vh, kh] of Object.entries(hh)) {
+            if (bh.has(Vh)) continue;
+            const hh = lh[Vh],
+              Oh = void 0 === hh ? 0 : (0, Xh.n)(hh);
+            for (const bh of kh) {
+              const hh = (0, Xh.f)(bh);
+              Bh[hh] = 1, 0 !== hh && (xh[hh] |= Oh)
+            }
+          }
+          return {
+            bound: Bh,
+            actionBits: xh
+          }
+        }(this.source.getBindings(), this.source.ignoredActions), this.keyTable
+      }
+      updateTyping(hh) {
+        this.typingTarget = hh, this.setTyping(this.source.isTyping(hh))
+      }
+      setTyping(hh) {
+        hh && !this.typing ? (this.typing = !0, this.releaseAll()) : !hh && this.typing && this.playStateChanged(), this.typing = hh
+      }
+      emit(hh, bh, Bh, xh, Vh, kh) {
+        const Oh = Xh.b[hh];
+        this.lastRecordMs = Math.max(this.lastRecordMs, kh);
+        for (const vh of this.keyListeners) vh(Oh, bh, Bh, xh, Vh, kh)
+      }
+    }
+
+    function Yh(hh) {
+      var bh;
+      return null !== (bh = hh.composedPath()[0]) && void 0 !== bh ? bh : hh.target
+    }
+
+    function Qh(hh, bh) {
+      return hh.push(bh), () => {
+        const Bh = hh.indexOf(bh); - 1 !== Bh && hh.splice(Bh, 1)
+      }
+    }
+    const Lh = "replayInput",
+      ph = new Set([...Hh.H, ...Hh.l].filter((hh => "replayViewerOpen" !== hh && "toggleFreeCam" !== hh)));
+    let dh = null;
+
+    function Ih() {
+      var hh;
+      return (null !== (hh = Vh.c.get("customButtons")) && void 0 !== hh ? hh : []).filter(nh.c).map((hh => hh.keycode))
+    }
+
+    function Jh() {
+      return null === dh && "0" !== String(th.e.getItem(Lh)) && (dh = new ih({
+        isInPlay: () => "inGame" === xh.d.get("gameState") && !(0, vh.t)() && !(0, kh.c)() && !(0, Th.e)(),
+        isTyping: Rh.f,
+        getBindings: () => ({
+          ...Hh.A,
+          customButtons: Ih(),
+          pageKeys: (0, Zh.h)()
+        }),
+        ignoredActions: ph,
+        onBindingsChanged: hh => {
+          Oh.i.subscribe("customBindingsChanged", hh), Vh.c.subscribe("customButtons", hh), Vh.c.subscribeReset(hh), (0, Zh.k)(hh)
+        },
+        onPlayStateChanged: hh => {
+          (0, Rh.j)(hh), (0, kh.g)(hh), (0, vh.D)(hh), Oh.i.subscribe("appManagerUpdated|gameState", hh)
+        },
+        isOnGame: hh => hh instanceof Element && (0, oh.n)(hh) && !(0, Wh.l)(hh),
+        now: fh.b
+      }), dh.listen(window, document)), dh
+    }
+  },
+  43268: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Oh,
+      h: () => vh,
+      k: () => Zh
+    });
+    const xh = new Map,
+      Vh = [];
+
+    function kh() {
+      for (const hh of Vh) hh()
+    }
+
+    function Oh(hh) {
+      var bh;
+      return xh.set(hh, (null !== (bh = xh.get(hh)) && void 0 !== bh ? bh : 0) + 1), kh(), () => {
+        const bh = xh.get(hh) - 1;
+        0 === bh ? xh.delete(hh) : xh.set(hh, bh), kh()
+      }
+    }
+
+    function vh() {
+      return [...xh.keys()]
+    }
+
+    function Zh(hh) {
+      Vh.push(hh)
+    }
+  },
+  43273: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => th,
+      g: () => fh,
+      k: () => Xh,
+      o: () => nh,
+      p: () => Hh,
+      s: () => Wh,
+      v: () => Rh,
+      w: () => Th,
+      y: () => oh
+    });
+    var xh = Bh(41996);
+    const Vh = {
+      memoryBytes: () => 0,
+      busy: () => !1
+    };
+    let kh = null,
+      Oh = null,
+      vh = null,
+      Zh = Vh;
+
+    function Rh(hh) {
+      kh = hh
+    }
+
+    function nh() {
+      return kh
+    }
+
+    function oh(hh) {
+      Oh = hh, Zh = null === hh ? Vh : arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vh
+    }
+
+    function Wh() {
+      return Oh
+    }
+
+    function Th(hh) {
+      vh = hh
+    }
+
+    function Hh() {
+      return vh
+    }
+
+    function th() {
+      var hh, bh;
+      return !0 === (null === (hh = Oh) || void 0 === hh || null === (bh = hh.currentViewer) || void 0 === bh ? void 0 : bh.inPlayback)
+    }
+
+    function fh(hh, bh, Bh) {
+      let Vh = "off";
+      return !0 === (null === hh || void 0 === hh ? void 0 : hh.recording) ? Vh = "rec" : bh ? Vh = "busy" : !0 === (null === hh || void 0 === hh ? void 0 : hh.clipping) && (Vh = "clip"), "off" === Vh && 0 === Bh ? null : {
+        recState: Vh,
+        recorderMiB: Math.round(Bh / xh.c)
+      }
+    }
+
+    function Xh() {
+      var hh, bh;
+      return fh(null !== (hh = null === (bh = Oh) || void 0 === bh ? void 0 : bh.recorder.current) && void 0 !== hh ? hh : null, Zh.busy(), Zh.memoryBytes())
+    }
+  },
+  41996: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => xh,
+      c: () => Vh,
+      f: () => kh
+    });
+    const xh = 1024,
+      Vh = 1024 * xh;
+
+    function kh(hh) {
+      return (hh / Vh).toFixed(1)
+    }
+  },
+  10172: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => xh,
+      h: () => kh,
+      i: () => Vh,
+      k: () => Oh,
+      n: () => Zh,
+      q: () => vh
+    });
+    const xh = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
+      Vh = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
+      kh = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
+      Oh = 3;
+
+    function vh(hh) {
+      return void 0 === hh ? -1 : Vh.indexOf(hh)
+    }
+
+    function Zh(hh, bh) {
+      return vh(bh) > vh(hh) ? bh : hh
+    }
+  },
+  10179: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => xh,
+      f: () => kh,
+      j: () => vh,
+      n: () => Rh
+    });
+    const xh = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((hh => `Key${hh}`)), ...Array.from({
+        length: 10
+      }, ((hh, bh) => `Digit${bh}`)), ...Array.from({
+        length: 12
+      }, ((hh, bh) => `F${bh+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
+        length: 10
+      }, ((hh, bh) => `Numpad${bh}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
+      Vh = new Map(xh.map(((hh, bh) => [hh, bh])));
+
+    function kh(hh) {
+      var bh;
+      return null !== (bh = Vh.get(hh)) && void 0 !== bh ? bh : 0
+    }
+    const Oh = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
+
+    function vh(hh) {
+      return /^Key[A-Z]$/.test(hh) ? "letter" : /^(Digit|Numpad)\d$/.test(hh) ? "digit" : Oh.has(hh) ? "symbol" : null
+    }
+    const Zh = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
+
+    function Rh(hh) {
+      return 1 << Zh.indexOf(hh)
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

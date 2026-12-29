@@ -1,23 +1,23 @@
-export const id = 88;
-export const ids = [88];
+export const id = 89;
+export const ids = [89];
 export const modules = {
-  43265: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      InGameUi: () => sZ.c,
-      JoinWaitPrewarm: () => GZ.d,
-      LobbyLeaderboard: () => pZ.d,
-      loadCharacterCustomisationUI: () => aZ.loadCharacterCustomisationUI,
-      loadCharacterPreview: () => aZ.loadCharacterPreview,
-      loadGameAheadOfCode: () => aZ.loadGameAheadOfCode,
-      matchmakeAndPlay: () => aZ.matchmakeAndPlay,
-      matchmakeForAhead: () => aZ.matchmakeForAhead,
-      setUpGame: () => aZ.setUpGame
+  43163: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      InGameUi: () => Vh.b,
+      JoinWaitPrewarm: () => kh.b,
+      LobbyLeaderboard: () => Oh.e,
+      loadCharacterCustomisationUI: () => xh.loadCharacterCustomisationUI,
+      loadCharacterPreview: () => xh.loadCharacterPreview,
+      loadGameAheadOfCode: () => xh.loadGameAheadOfCode,
+      matchmakeAndPlay: () => xh.matchmakeAndPlay,
+      matchmakeForAhead: () => xh.matchmakeForAhead,
+      setUpGame: () => xh.setUpGame
     });
-    var aZ = QZ(42718),
-      sZ = QZ(42784),
-      GZ = QZ(43261),
-      pZ = QZ(43242)
+    var xh = Bh(42689),
+      Vh = Bh(42744),
+      kh = Bh(43159),
+      Oh = Bh(43144)
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

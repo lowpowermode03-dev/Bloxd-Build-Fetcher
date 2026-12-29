@@ -1,338 +1,338 @@
 export const id = 1;
 export const ids = [1];
 export const modules = {
-  45027: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      drawBlockIcon: () => cZ,
-      drawBlockIconUrl: () => bZ,
-      getDrawnBlockIcon: () => JZ,
-      resetBlockIconDrawingForTests: () => hZ
+  44935: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      drawBlockIcon: () => Ch,
+      drawBlockIconUrl: () => ih,
+      getDrawnBlockIcon: () => lh,
+      resetBlockIconDrawingForTests: () => Kh
     });
-    var aZ = QZ(45031);
-    const sZ = {
+    var xh = Bh(44937);
+    const Vh = {
         boxes: [
           [0, 0, 0, 1, 1, 1]
         ],
         cropFaces: !1
       },
-      GZ = {
+      kh = {
         boxes: [
           [0, 0, 0, 1, .5, 1]
         ],
         cropFaces: !1
       },
-      pZ = {
+      Oh = {
         boxes: [
           [0, 0, 0, 1, .5, 1],
           [0, .5, 0, .5, 1, 1]
         ],
         cropFaces: !0
       },
-      yZ = {
+      vh = {
         boxes: [
           [0, 0, 7 / 16, 1, 1, 9 / 16]
         ],
         cropFaces: !0,
         frameEdges: !0
       },
-      rZ = 1 / 32;
-    const NZ = 1e-6;
+      Zh = 1 / 32;
+    const Rh = 1e-6;
 
-    function gZ(ZZ, fZ, QZ, aZ) {
+    function nh(hh, bh, Bh, xh) {
       let {
-        origin: sZ,
-        across: GZ,
-        down: pZ,
-        texture: yZ,
-        rect: [rZ, gZ, IZ, CZ],
-        shade: KZ
-      } = aZ;
-      const vZ = GZ.x * pZ.y - GZ.y * pZ.x;
-      if (Math.abs(vZ) < 1e-9) return;
-      const uZ = [sZ.x, sZ.x + GZ.x, sZ.x + pZ.x, sZ.x + GZ.x + pZ.x],
-        qZ = [sZ.y, sZ.y + GZ.y, sZ.y + pZ.y, sZ.y + GZ.y + pZ.y],
-        zZ = Math.max(0, Math.floor(Math.min(...uZ))),
-        hZ = Math.min(QZ - 1, Math.ceil(Math.max(...uZ))),
-        oZ = Math.max(0, Math.floor(Math.min(...qZ))),
-        nZ = Math.min(QZ - 1, Math.ceil(Math.max(...qZ)));
-      for (let JZ = oZ; JZ <= nZ; JZ++)
-        for (let aZ = zZ; aZ <= hZ; aZ++) {
-          const uZ = aZ + .5 - sZ.x,
-            qZ = JZ + .5 - sZ.y,
-            zZ = (uZ * pZ.y - qZ * pZ.x) / vZ,
-            hZ = (GZ.x * qZ - GZ.y * uZ) / vZ;
-          if (zZ < -NZ || zZ > 1 + NZ || hZ < -NZ || hZ > 1 + NZ) continue;
-          const oZ = JZ * QZ + aZ;
-          fZ[oZ] = 1;
-          const nZ = rZ + Math.min(Math.max(zZ, 0), 1) * (IZ - rZ),
-            cZ = gZ + Math.min(Math.max(hZ, 0), 1) * (CZ - gZ),
-            bZ = Math.min(yZ.width - 1, Math.floor(nZ * yZ.width)),
-            AZ = 4 * (Math.min(yZ.height - 1, Math.floor(cZ * yZ.height)) * yZ.width + bZ),
-            WZ = yZ.pixels[AZ + 3] / 255;
-          if (0 === WZ) continue;
-          const SZ = 4 * oZ,
-            LZ = ZZ[SZ + 3] / 255 * (1 - WZ),
-            eZ = WZ + LZ;
-          for (let fZ = 0; fZ < 3; fZ++) ZZ[SZ + fZ] = (yZ.pixels[AZ + fZ] * KZ * WZ + ZZ[SZ + fZ] * LZ) / eZ;
-          ZZ[SZ + 3] = 255 * eZ
+        origin: Vh,
+        across: kh,
+        down: Oh,
+        texture: vh,
+        rect: [Zh, nh, oh, Wh],
+        shade: Th
+      } = xh;
+      const Hh = kh.x * Oh.y - kh.y * Oh.x;
+      if (Math.abs(Hh) < 1e-9) return;
+      const th = [Vh.x, Vh.x + kh.x, Vh.x + Oh.x, Vh.x + kh.x + Oh.x],
+        fh = [Vh.y, Vh.y + kh.y, Vh.y + Oh.y, Vh.y + kh.y + Oh.y],
+        Xh = Math.max(0, Math.floor(Math.min(...th))),
+        Kh = Math.min(Bh - 1, Math.ceil(Math.max(...th))),
+        mh = Math.max(0, Math.floor(Math.min(...fh))),
+        wh = Math.min(Bh - 1, Math.ceil(Math.max(...fh)));
+      for (let lh = mh; lh <= wh; lh++)
+        for (let xh = Xh; xh <= Kh; xh++) {
+          const th = xh + .5 - Vh.x,
+            fh = lh + .5 - Vh.y,
+            Xh = (th * Oh.y - fh * Oh.x) / Hh,
+            Kh = (kh.x * fh - kh.y * th) / Hh;
+          if (Xh < -Rh || Xh > 1 + Rh || Kh < -Rh || Kh > 1 + Rh) continue;
+          const mh = lh * Bh + xh;
+          bh[mh] = 1;
+          const wh = Zh + Math.min(Math.max(Xh, 0), 1) * (oh - Zh),
+            Ch = nh + Math.min(Math.max(Kh, 0), 1) * (Wh - nh),
+            ih = Math.min(vh.width - 1, Math.floor(wh * vh.width)),
+            Yh = 4 * (Math.min(vh.height - 1, Math.floor(Ch * vh.height)) * vh.width + ih),
+            Qh = vh.pixels[Yh + 3] / 255;
+          if (0 === Qh) continue;
+          const Lh = 4 * mh,
+            ph = hh[Lh + 3] / 255 * (1 - Qh),
+            dh = Qh + ph;
+          for (let bh = 0; bh < 3; bh++) hh[Lh + bh] = (vh.pixels[Yh + bh] * Th * Qh + hh[Lh + bh] * ph) / dh;
+          hh[Lh + 3] = 255 * dh
         }
     }
-    var IZ = QZ(44747),
-      CZ = QZ(44742),
-      KZ = QZ(44752);
-    const vZ = new Map,
-      uZ = new Map,
-      qZ = new Map,
-      zZ = new Map;
+    var oh = Bh(44698),
+      Wh = Bh(44691),
+      Th = Bh(44703);
+    const Hh = new Map,
+      th = new Map,
+      fh = new Map,
+      Xh = new Map;
 
-    function hZ() {
-      vZ.clear(), uZ.clear(), qZ.clear(), zZ.clear()
+    function Kh() {
+      Hh.clear(), th.clear(), fh.clear(), Xh.clear()
     }
 
-    function oZ(ZZ, fZ, QZ) {
-      return `${fZ}|${QZ}|${ZZ}`
+    function mh(hh, bh, Bh) {
+      return `${bh}|${Bh}|${hh}`
     }
 
-    function nZ(ZZ, fZ, QZ) {
-      let aZ = ZZ.get(fZ);
-      return void 0 === aZ && (aZ = QZ().catch((QZ => {
-        throw ZZ.delete(fZ), QZ
-      })), ZZ.set(fZ, aZ)), aZ
+    function wh(hh, bh, Bh) {
+      let xh = hh.get(bh);
+      return void 0 === xh && (xh = Bh().catch((Bh => {
+        throw hh.delete(bh), Bh
+      })), hh.set(bh, xh)), xh
     }
 
-    function JZ(ZZ, fZ) {
-      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return uZ.get(oZ(ZZ, fZ, QZ))
+    function lh(hh, bh) {
+      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return th.get(mh(hh, bh, Bh))
     }
 
-    function cZ(ZZ, fZ, QZ, aZ) {
-      const sZ = oZ(ZZ, fZ, QZ);
-      return nZ(vZ, sZ, (async () => {
-        const GZ = await AZ(aZ(ZZ), fZ, QZ);
-        return uZ.set(sZ, GZ), GZ
+    function Ch(hh, bh, Bh, xh) {
+      const Vh = mh(hh, bh, Bh);
+      return wh(Hh, Vh, (async () => {
+        const kh = await Yh(xh(hh), bh, Bh);
+        return th.set(Vh, kh), kh
       }))
     }
 
-    function bZ(ZZ, fZ, QZ, aZ) {
-      return nZ(qZ, oZ(ZZ, fZ, QZ), (async () => {
-        const sZ = aZ(ZZ),
-          GZ = await (0, CZ.c)(sZ, fZ, QZ);
-        if (null !== GZ) return GZ;
-        const pZ = await AZ(sZ, fZ, QZ);
-        return (0, KZ.r)("encodeMs", (() => pZ.toDataURL()))
+    function ih(hh, bh, Bh, xh) {
+      return wh(fh, mh(hh, bh, Bh), (async () => {
+        const Vh = xh(hh),
+          kh = await (0, Wh.c)(Vh, bh, Bh);
+        if (null !== kh) return kh;
+        const Oh = await Yh(Vh, bh, Bh);
+        return (0, Th.r)("encodeMs", (() => Oh.toDataURL()))
       }))
     }
-    async function AZ(ZZ, fZ, QZ) {
+    async function Yh(hh, bh, Bh) {
       let {
-        top: NZ,
-        left: IZ,
-        right: CZ,
-        itemType: vZ
-      } = ZZ;
-      const [uZ, qZ, zZ] = await Promise.all([WZ(NZ), WZ(IZ), WZ(CZ)]);
-      return (0, KZ.k)(!1), (0, KZ.r)("rasterMs", (() => {
-        const ZZ = function(ZZ, fZ, QZ, sZ) {
-            const GZ = (0, aZ.j)(QZ, sZ),
-              pZ = GZ * aZ.d.across,
-              yZ = GZ * aZ.d.down,
-              NZ = GZ * aZ.d.up,
-              IZ = Math.max(...fZ.boxes.map((ZZ => ZZ[4]))),
-              CZ = QZ / 2,
-              KZ = yZ + (QZ - yZ - yZ - IZ * NZ) / 2,
-              vZ = (ZZ, fZ, QZ) => ({
-                x: CZ + (ZZ - QZ) * pZ,
-                y: KZ - yZ + (ZZ + QZ) * yZ + (IZ - fZ) * NZ
+        top: Rh,
+        left: oh,
+        right: Wh,
+        itemType: Hh
+      } = hh;
+      const [th, fh, Xh] = await Promise.all([Qh(Rh), Qh(oh), Qh(Wh)]);
+      return (0, Th.k)(!1), (0, Th.r)("rasterMs", (() => {
+        const hh = function(hh, bh, Bh, Vh) {
+            const kh = (0, xh.f)(Bh, Vh),
+              Oh = kh * xh.d.across,
+              vh = kh * xh.d.down,
+              Rh = kh * xh.d.up,
+              oh = Math.max(...bh.boxes.map((hh => hh[4]))),
+              Wh = Bh / 2,
+              Th = vh + (Bh - vh - vh - oh * Rh) / 2,
+              Hh = (hh, bh, Bh) => ({
+                x: Wh + (hh - Bh) * Oh,
+                y: Th - vh + (hh + Bh) * vh + (oh - bh) * Rh
               }),
-              uZ = (ZZ, QZ, aZ, sZ, GZ, pZ) => ({
-                origin: ZZ,
+              th = (hh, Bh, xh, Vh, kh, Oh) => ({
+                origin: hh,
                 across: {
-                  x: QZ.x - ZZ.x,
-                  y: QZ.y - ZZ.y
+                  x: Bh.x - hh.x,
+                  y: Bh.y - hh.y
                 },
                 down: {
-                  x: aZ.x - ZZ.x,
-                  y: aZ.y - ZZ.y
+                  x: xh.x - hh.x,
+                  y: xh.y - hh.y
                 },
-                texture: sZ,
-                rect: fZ.cropFaces ? GZ : [0, 0, 1, 1],
-                shade: pZ
+                texture: Vh,
+                rect: bh.cropFaces ? kh : [0, 0, 1, 1],
+                shade: Oh
               }),
-              qZ = new Uint8ClampedArray(QZ * QZ * 4),
-              zZ = new Uint8Array(QZ * QZ),
-              hZ = aZ.h;
-            for (const [aZ, oZ, nZ, JZ, cZ, bZ] of fZ.boxes) {
-              const sZ = uZ(vZ(JZ, cZ, bZ), vZ(JZ, cZ, nZ), vZ(JZ, oZ, bZ), ZZ.right, fZ.frameEdges ? [0, 1 - cZ, rZ, 1 - oZ] : [1 - bZ, 1 - cZ, 1 - nZ, 1 - oZ], hZ.right),
-                GZ = uZ(vZ(aZ, cZ, bZ), vZ(JZ, cZ, bZ), vZ(aZ, oZ, bZ), ZZ.left, [aZ, 1 - cZ, JZ, 1 - oZ], hZ.left),
-                pZ = uZ(vZ(aZ, cZ, nZ), vZ(JZ, cZ, nZ), vZ(aZ, cZ, bZ), ZZ.top, fZ.frameEdges ? [aZ, 1 - rZ, JZ, 1] : [aZ, nZ, JZ, bZ], hZ.top);
-              for (const ZZ of [sZ, GZ, pZ]) gZ(qZ, zZ, QZ, ZZ)
+              fh = new Uint8ClampedArray(Bh * Bh * 4),
+              Xh = new Uint8Array(Bh * Bh),
+              Kh = xh.e;
+            for (const [xh, mh, wh, lh, Ch, ih] of bh.boxes) {
+              const Vh = th(Hh(lh, Ch, ih), Hh(lh, Ch, wh), Hh(lh, mh, ih), hh.right, bh.frameEdges ? [0, 1 - Ch, Zh, 1 - mh] : [1 - ih, 1 - Ch, 1 - wh, 1 - mh], Kh.right),
+                kh = th(Hh(xh, Ch, ih), Hh(lh, Ch, ih), Hh(xh, mh, ih), hh.left, [xh, 1 - Ch, lh, 1 - mh], Kh.left),
+                Oh = th(Hh(xh, Ch, wh), Hh(lh, Ch, wh), Hh(xh, Ch, ih), hh.top, bh.frameEdges ? [xh, 1 - Zh, lh, 1] : [xh, wh, lh, ih], Kh.top);
+              for (const hh of [Vh, kh, Oh]) nh(fh, Xh, Bh, hh)
             }
-            return (0, aZ.m)(qZ, QZ, sZ, (ZZ => 1 === zZ[ZZ])), qZ
+            return (0, xh.j)(fh, Bh, Vh, (hh => 1 === Xh[hh])), fh
           }({
-            top: uZ,
-            left: qZ,
-            right: zZ
-          }, function(ZZ) {
-            return "SlabBlock" === ZZ ? GZ : "PaneBlock" === ZZ ? yZ : "StairsBlock" === ZZ ? pZ : sZ
-          }(vZ), fZ, QZ),
-          NZ = document.createElement("canvas");
-        NZ.width = fZ, NZ.height = fZ;
-        const IZ = NZ.getContext("2d", {
+            top: th,
+            left: fh,
+            right: Xh
+          }, function(hh) {
+            return "SlabBlock" === hh ? kh : "PaneBlock" === hh ? vh : "StairsBlock" === hh ? Oh : Vh
+          }(Hh), bh, Bh),
+          Rh = document.createElement("canvas");
+        Rh.width = bh, Rh.height = bh;
+        const oh = Rh.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!IZ) throw new Error("Failed to get 2D context");
-        return IZ.putImageData(new ImageData(ZZ, fZ, fZ), 0, 0), NZ
+        if (!oh) throw new Error("Failed to get 2D context");
+        return oh.putImageData(new ImageData(hh, bh, bh), 0, 0), Rh
       }))
     }
 
-    function WZ(ZZ) {
-      return nZ(zZ, (0, IZ.d)(ZZ), (async () => {
-        if ("string" === typeof ZZ) return SZ(ZZ);
+    function Qh(hh) {
+      return wh(Xh, (0, oh.g)(hh), (async () => {
+        if ("string" === typeof hh) return Lh(hh);
         const {
-          sheetUrl: fZ,
-          top: QZ,
-          size: aZ,
-          fileUrl: sZ
-        } = ZZ;
+          sheetUrl: bh,
+          top: Bh,
+          size: xh,
+          fileUrl: Vh
+        } = hh;
         try {
-          return LZ(await (0, CZ.n)(fZ), QZ, aZ, aZ)
+          return ph(await (0, Wh.t)(bh), Bh, xh, xh)
         } catch {
-          return SZ(sZ)
+          return Lh(Vh)
         }
       }))
     }
-    async function SZ(ZZ) {
-      const fZ = await (0, CZ.l)(ZZ);
-      return LZ(fZ, 0, fZ.width, fZ.height)
+    async function Lh(hh) {
+      const bh = await (0, Wh.p)(hh);
+      return ph(bh, 0, bh.width, bh.height)
     }
 
-    function LZ(ZZ, fZ, QZ, aZ) {
-      return (0, KZ.r)("textureMs", (() => {
-        const sZ = document.createElement("canvas");
-        sZ.width = QZ, sZ.height = aZ;
-        const GZ = sZ.getContext("2d", {
+    function ph(hh, bh, Bh, xh) {
+      return (0, Th.r)("textureMs", (() => {
+        const Vh = document.createElement("canvas");
+        Vh.width = Bh, Vh.height = xh;
+        const kh = Vh.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!GZ) throw new Error("Failed to get 2D context");
-        return GZ.drawImage(ZZ, 0, fZ, QZ, aZ, 0, 0, QZ, aZ), {
-          width: QZ,
-          height: aZ,
-          pixels: GZ.getImageData(0, 0, QZ, aZ).data
+        if (!kh) throw new Error("Failed to get 2D context");
+        return kh.drawImage(hh, 0, bh, Bh, xh, 0, 0, Bh, xh), {
+          width: Bh,
+          height: xh,
+          pixels: kh.getImageData(0, 0, Bh, xh).data
         }
       }))
     }
   },
-  45031: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => aZ,
-      h: () => rZ,
-      j: () => pZ,
-      m: () => CZ,
-      n: () => NZ
+  44937: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => xh,
+      e: () => Zh,
+      f: () => Oh,
+      j: () => Wh,
+      l: () => Rh
     });
-    const aZ = {
+    const xh = {
         across: Math.SQRT1_2,
         down: Math.SQRT1_2 / 2,
         up: Math.sqrt(3) / 2
       },
-      sZ = .6,
-      GZ = {
-        width: 2 * aZ.across,
-        height: 2 * aZ.down + aZ.up
+      Vh = .6,
+      kh = {
+        width: 2 * xh.across,
+        height: 2 * xh.down + xh.up
       };
 
-    function pZ(ZZ, fZ) {
-      const QZ = fZ > 0 ? fZ + 1 : 0,
-        pZ = ZZ * sZ - fZ / aZ.across;
-      return Math.max(0, Math.min(pZ, (ZZ - 2 * QZ) / GZ.height))
+    function Oh(hh, bh) {
+      const Bh = bh > 0 ? bh + 1 : 0,
+        Oh = hh * Vh - bh / xh.across;
+      return Math.max(0, Math.min(Oh, (hh - 2 * Bh) / kh.height))
     }
-    const yZ = [15, 15, 15],
-      rZ = {
+    const vh = [15, 15, 15],
+      Zh = {
         top: 1,
         left: .85,
         right: .7
       };
 
-    function NZ(ZZ, fZ, QZ, aZ) {
+    function Rh(hh, bh, Bh, xh) {
       const {
-        vertices: sZ,
-        uvs: yZ,
-        indices: rZ,
-        shades: NZ
-      } = ZZ, gZ = function(ZZ, fZ) {
-        const QZ = pZ(ZZ, fZ),
-          aZ = GZ.width * QZ,
-          sZ = GZ.height * QZ;
+        vertices: Vh,
+        uvs: vh,
+        indices: Zh,
+        shades: Rh
+      } = hh, nh = function(hh, bh) {
+        const Bh = Oh(hh, bh),
+          xh = kh.width * Bh,
+          Vh = kh.height * Bh;
         return {
-          left: (ZZ - aZ) / 2,
-          top: (ZZ - sZ) / 2,
-          width: aZ,
-          height: sZ
+          left: (hh - xh) / 2,
+          top: (hh - Vh) / 2,
+          width: xh,
+          height: Vh
         }
-      }(QZ, aZ), IZ = new Float32Array(sZ.length);
-      for (let GZ = 0; GZ < sZ.length; GZ += 3) IZ[GZ] = gZ.left + sZ[GZ] * gZ.width, IZ[GZ + 1] = gZ.top + sZ[GZ + 1] * gZ.height, IZ[GZ + 2] = sZ[GZ + 2];
-      const KZ = new Float32Array(QZ * QZ).fill(-1 / 0),
-        vZ = new Uint8ClampedArray(QZ * QZ * 4),
-        uZ = 255 * ZZ.alphaCutoff;
-      for (let GZ = 0; GZ < rZ.length; GZ += 3) {
-        const [ZZ, aZ, sZ] = [rZ[GZ], rZ[GZ + 1], rZ[GZ + 2]], [pZ, gZ, CZ] = [3 * ZZ, 3 * aZ, 3 * sZ], [qZ, zZ, hZ, oZ, nZ, JZ] = [IZ[pZ], IZ[pZ + 1], IZ[gZ], IZ[gZ + 1], IZ[CZ], IZ[CZ + 1]], cZ = (hZ - qZ) * (JZ - zZ) - (nZ - qZ) * (oZ - zZ);
-        if (Math.abs(cZ) < 1e-9) continue;
-        const bZ = NZ[GZ / 3],
-          [AZ, WZ, SZ, LZ, eZ, MZ] = [yZ[2 * ZZ], yZ[2 * ZZ + 1], yZ[2 * aZ], yZ[2 * aZ + 1], yZ[2 * sZ], yZ[2 * sZ + 1]],
-          XZ = Math.max(0, Math.floor(Math.min(qZ, hZ, nZ))),
-          dZ = Math.min(QZ - 1, Math.ceil(Math.max(qZ, hZ, nZ))),
-          EZ = Math.max(0, Math.floor(Math.min(zZ, oZ, JZ))),
-          tZ = Math.min(QZ - 1, Math.ceil(Math.max(zZ, oZ, JZ)));
-        for (let GZ = EZ; GZ <= tZ; GZ++)
-          for (let ZZ = XZ; ZZ <= dZ; ZZ++) {
-            const [aZ, sZ] = [ZZ + .5, GZ + .5], yZ = ((aZ - qZ) * (JZ - zZ) - (nZ - qZ) * (sZ - zZ)) / cZ, rZ = ((hZ - qZ) * (sZ - zZ) - (aZ - qZ) * (oZ - zZ)) / cZ, NZ = 1 - yZ - rZ;
-            if (NZ < 0 || yZ < 0 || rZ < 0) continue;
-            const XZ = NZ * IZ[pZ + 2] + yZ * IZ[gZ + 2] + rZ * IZ[CZ + 2],
-              dZ = GZ * QZ + ZZ;
-            if (XZ <= KZ[dZ]) continue;
-            const EZ = Math.max(0, Math.min(fZ.width - 1, Math.floor((NZ * AZ + yZ * SZ + rZ * eZ) * fZ.width))),
-              tZ = 4 * (Math.max(0, Math.min(fZ.height - 1, Math.floor((NZ * WZ + yZ * LZ + rZ * MZ) * fZ.height))) * fZ.width + EZ);
-            fZ.pixels[tZ + 3] < uZ || (KZ[dZ] = XZ, vZ[4 * dZ] = fZ.pixels[tZ] * bZ, vZ[4 * dZ + 1] = fZ.pixels[tZ + 1] * bZ, vZ[4 * dZ + 2] = fZ.pixels[tZ + 2] * bZ, vZ[4 * dZ + 3] = 255)
+      }(Bh, xh), oh = new Float32Array(Vh.length);
+      for (let kh = 0; kh < Vh.length; kh += 3) oh[kh] = nh.left + Vh[kh] * nh.width, oh[kh + 1] = nh.top + Vh[kh + 1] * nh.height, oh[kh + 2] = Vh[kh + 2];
+      const Th = new Float32Array(Bh * Bh).fill(-1 / 0),
+        Hh = new Uint8ClampedArray(Bh * Bh * 4),
+        th = 255 * hh.alphaCutoff;
+      for (let kh = 0; kh < Zh.length; kh += 3) {
+        const [hh, xh, Vh] = [Zh[kh], Zh[kh + 1], Zh[kh + 2]], [Oh, nh, Wh] = [3 * hh, 3 * xh, 3 * Vh], [fh, Xh, Kh, mh, wh, lh] = [oh[Oh], oh[Oh + 1], oh[nh], oh[nh + 1], oh[Wh], oh[Wh + 1]], Ch = (Kh - fh) * (lh - Xh) - (wh - fh) * (mh - Xh);
+        if (Math.abs(Ch) < 1e-9) continue;
+        const ih = Rh[kh / 3],
+          [Yh, Qh, Lh, ph, dh, Ih] = [vh[2 * hh], vh[2 * hh + 1], vh[2 * xh], vh[2 * xh + 1], vh[2 * Vh], vh[2 * Vh + 1]],
+          Jh = Math.max(0, Math.floor(Math.min(fh, Kh, wh))),
+          Sh = Math.min(Bh - 1, Math.ceil(Math.max(fh, Kh, wh))),
+          ah = Math.max(0, Math.floor(Math.min(Xh, mh, lh))),
+          Nh = Math.min(Bh - 1, Math.ceil(Math.max(Xh, mh, lh)));
+        for (let kh = ah; kh <= Nh; kh++)
+          for (let hh = Jh; hh <= Sh; hh++) {
+            const [xh, Vh] = [hh + .5, kh + .5], vh = ((xh - fh) * (lh - Xh) - (wh - fh) * (Vh - Xh)) / Ch, Zh = ((Kh - fh) * (Vh - Xh) - (xh - fh) * (mh - Xh)) / Ch, Rh = 1 - vh - Zh;
+            if (Rh < 0 || vh < 0 || Zh < 0) continue;
+            const Jh = Rh * oh[Oh + 2] + vh * oh[nh + 2] + Zh * oh[Wh + 2],
+              Sh = kh * Bh + hh;
+            if (Jh <= Th[Sh]) continue;
+            const ah = Math.max(0, Math.min(bh.width - 1, Math.floor((Rh * Yh + vh * Lh + Zh * dh) * bh.width))),
+              Nh = 4 * (Math.max(0, Math.min(bh.height - 1, Math.floor((Rh * Qh + vh * ph + Zh * Ih) * bh.height))) * bh.width + ah);
+            bh.pixels[Nh + 3] < th || (Th[Sh] = Jh, Hh[4 * Sh] = bh.pixels[Nh] * ih, Hh[4 * Sh + 1] = bh.pixels[Nh + 1] * ih, Hh[4 * Sh + 2] = bh.pixels[Nh + 2] * ih, Hh[4 * Sh + 3] = 255)
           }
       }
-      return CZ(vZ, QZ, aZ), vZ
+      return Wh(Hh, Bh, xh), Hh
     }
-    let gZ = NaN,
-      IZ = new Int32Array(0);
+    let nh = NaN,
+      oh = new Int32Array(0);
 
-    function CZ(ZZ, fZ, QZ) {
-      let aZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : fZ => 0 !== ZZ[4 * fZ + 3];
-      const sZ = new Uint8Array(fZ * fZ);
-      for (let yZ = 0; yZ < fZ * fZ; yZ++) sZ[yZ] = aZ(yZ) ? 1 : 0;
-      const GZ = (ZZ, QZ) => ZZ >= 0 && QZ >= 0 && ZZ < fZ && QZ < fZ && 0 === sZ[QZ * fZ + ZZ],
-        pZ = new Float32Array(fZ * fZ).fill(1 / 0),
-        rZ = function(ZZ) {
-          if (ZZ !== gZ) {
-            const fZ = Math.ceil(ZZ + 1),
-              QZ = [];
-            for (let aZ = -fZ; aZ <= fZ; aZ++)
-              for (let sZ = -fZ; sZ <= fZ; sZ++) {
-                const fZ = sZ * sZ + aZ * aZ;
-                fZ > 0 && fZ < (ZZ + 1) ** 2 && QZ.push(sZ, aZ, fZ)
+    function Wh(hh, bh, Bh) {
+      let xh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : bh => 0 !== hh[4 * bh + 3];
+      const Vh = new Uint8Array(bh * bh);
+      for (let vh = 0; vh < bh * bh; vh++) Vh[vh] = xh(vh) ? 1 : 0;
+      const kh = (hh, Bh) => hh >= 0 && Bh >= 0 && hh < bh && Bh < bh && 0 === Vh[Bh * bh + hh],
+        Oh = new Float32Array(bh * bh).fill(1 / 0),
+        Zh = function(hh) {
+          if (hh !== nh) {
+            const bh = Math.ceil(hh + 1),
+              Bh = [];
+            for (let xh = -bh; xh <= bh; xh++)
+              for (let Vh = -bh; Vh <= bh; Vh++) {
+                const bh = Vh * Vh + xh * xh;
+                bh > 0 && bh < (hh + 1) ** 2 && Bh.push(Vh, xh, bh)
               }
-            gZ = ZZ, IZ = Int32Array.from(QZ)
+            nh = hh, oh = Int32Array.from(Bh)
           }
-          return IZ
-        }(QZ);
-      for (let yZ = 0; yZ < fZ; yZ++)
-        for (let ZZ = 0; ZZ < fZ; ZZ++) {
-          if (1 === sZ[yZ * fZ + ZZ] && (GZ(ZZ - 1, yZ) || GZ(ZZ + 1, yZ) || GZ(ZZ, yZ - 1) || GZ(ZZ, yZ + 1)))
-            for (let QZ = 0; QZ < rZ.length; QZ += 3) {
-              const aZ = ZZ + rZ[QZ],
-                sZ = yZ + rZ[QZ + 1];
-              if (aZ >= 0 && sZ >= 0 && aZ < fZ && sZ < fZ) {
-                const ZZ = sZ * fZ + aZ;
-                pZ[ZZ] = Math.min(pZ[ZZ], rZ[QZ + 2])
+          return oh
+        }(Bh);
+      for (let vh = 0; vh < bh; vh++)
+        for (let hh = 0; hh < bh; hh++) {
+          if (1 === Vh[vh * bh + hh] && (kh(hh - 1, vh) || kh(hh + 1, vh) || kh(hh, vh - 1) || kh(hh, vh + 1)))
+            for (let Bh = 0; Bh < Zh.length; Bh += 3) {
+              const xh = hh + Zh[Bh],
+                Vh = vh + Zh[Bh + 1];
+              if (xh >= 0 && Vh >= 0 && xh < bh && Vh < bh) {
+                const hh = Vh * bh + xh;
+                Oh[hh] = Math.min(Oh[hh], Zh[Bh + 2])
               }
             }
         }
-      for (let NZ = 0; NZ < fZ * fZ; NZ++) 1 !== sZ[NZ] && pZ[NZ] !== 1 / 0 && (ZZ.set(yZ, 4 * NZ), ZZ[4 * NZ + 3] = Math.round(255 * Math.min(1, QZ + 1 - Math.sqrt(pZ[NZ]))))
+      for (let Rh = 0; Rh < bh * bh; Rh++) 1 !== Vh[Rh] && Oh[Rh] !== 1 / 0 && (hh.set(vh, 4 * Rh), hh[4 * Rh + 3] = Math.round(255 * Math.min(1, Bh + 1 - Math.sqrt(Oh[Rh]))))
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);

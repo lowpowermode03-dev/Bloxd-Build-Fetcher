@@ -1,19 +1,19 @@
 export const id = 403;
 export const ids = [403];
 export const modules = {
-  67074: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      passPixelShader: () => pZ
+  67023: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      lod3DPixelShaderWGSL: () => Oh
     });
-    var aZ = QZ(43843);
-    const sZ = "passPixelShader",
-      GZ = "varying vec2 vUV;uniform sampler2D textureSampler;\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) \n{gl_FragColor=texture2D(textureSampler,vUV);}";
-    aZ.c.ShadersStore[sZ] || (aZ.c.ShadersStore[sZ] = GZ);
-    const pZ = {
-      name: sZ,
-      shader: GZ
+    var xh = Bh(43762);
+    const Vh = "lod3DPixelShader",
+      kh = "const GammaEncodePowerApprox=1.0/2.2;varying vUV: vec2f;var textureSampler: texture_3d<f32>;uniform lod: f32;uniform slice: f32;uniform gamma: i32;@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {let textureSize=textureDimensions(textureSampler,0);let textureCoordinates=vec3i(vec2i(fragmentInputs.vUV*vec2f(textureSize.xy)),i32(uniforms.slice));fragmentOutputs.color=textureLoad(textureSampler,textureCoordinates,i32(uniforms.lod));if (uniforms.gamma==0) {fragmentOutputs.color=vec4f(pow(fragmentOutputs.color.rgb,vec3f(GammaEncodePowerApprox)),fragmentOutputs.color.a);}}\n";
+    xh.d.ShadersStoreWGSL[Vh] || (xh.d.ShadersStoreWGSL[Vh] = kh);
+    const Oh = {
+      name: Vh,
+      shader: kh
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const hh in modules) Object.freeze(modules[hh]);
