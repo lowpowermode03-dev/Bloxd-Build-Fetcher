@@ -1,375 +1,375 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var ww = __webpack_require__.u,
-        dw = __webpack_require__.e,
-        xw = {},
-        sw = {};
-      __webpack_require__.u = function(dw) {
-        return ww(dw) + (xw.hasOwnProperty(dw) ? "?" + xw[dw] : "")
-      }, __webpack_require__.e = function(Kw) {
-        return dw(Kw).catch((function(dw) {
-          var ow = sw.hasOwnProperty(Kw) ? sw[Kw] : 4;
-          if (ow < 1) {
-            var vw = ww(Kw);
-            if (dw.message = "Loading chunk " + Kw + " failed after 4 retries.\n(" + vw + ")", dw.request = vw, xw[Kw] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete sw[Kw]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === dw.code) {
-              var Ow = __webpack_require__.miniCssF(Kw);
-              dw.message = dw.message.replace("Loading chunk", "Loading CSS chunk").replace(vw, Ow), dw.request = Ow, "function" === typeof reportError ? reportError(dw) : console.error(dw);
-              var Ww = [];
-              return __webpack_require__.f.j(Kw, Ww), Promise.all(Ww)
+      var mm = __webpack_require__.u,
+        Hm = __webpack_require__.e,
+        Um = {},
+        dm = {};
+      __webpack_require__.u = function(Hm) {
+        return mm(Hm) + (Um.hasOwnProperty(Hm) ? "?" + Um[Hm] : "")
+      }, __webpack_require__.e = function(xm) {
+        return Hm(xm).catch((function(Hm) {
+          var Am = dm.hasOwnProperty(xm) ? dm[xm] : 4;
+          if (Am < 1) {
+            var Dm = mm(xm);
+            if (Hm.message = "Loading chunk " + xm + " failed after 4 retries.\n(" + Dm + ")", Hm.request = Dm, Um[xm] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete dm[xm]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === Hm.code) {
+              var Bm = __webpack_require__.miniCssF(xm);
+              Hm.message = Hm.message.replace("Loading chunk", "Loading CSS chunk").replace(Dm, Bm), Hm.request = Bm, "function" === typeof reportError ? reportError(Hm) : console.error(Hm);
+              var Pm = [];
+              return __webpack_require__.f.j(xm, Pm), Promise.all(Pm)
             }
-            throw dw
+            throw Hm
           }
-          return new Promise((function(ww) {
-            var dw = 4 - ow + 1;
+          return new Promise((function(mm) {
+            var Hm = 4 - Am + 1;
             setTimeout((function() {
-              var dw = "cache-bust=" + Date.now();
-              xw[Kw] = dw, sw[Kw] = ow - 1, ww(__webpack_require__.e(Kw))
-            }), function(ww) {
-              return 500 * Math.pow(2, ww)
-            }(dw))
+              var Hm = "cache-bust=" + Date.now();
+              Um[xm] = Hm, dm[xm] = Am - 1, mm(__webpack_require__.e(xm))
+            }), function(mm) {
+              return 500 * Math.pow(2, mm)
+            }(Hm))
           }))
         }))
       }
     }
   })();
 
-  function ww(ww) {
-    return ww instanceof Error ? ww.message : String(ww)
+  function mm(mm) {
+    return mm instanceof Error ? mm.message : String(mm)
   }
-  const dw = ArrayBuffer,
-    xw = Uint8Array,
-    sw = Uint16Array,
-    Kw = Int16Array,
-    ow = Int32Array,
-    vw = (ww, dw, sw) => {
-      if (xw.prototype.slice) return xw.prototype.slice.call(ww, dw, sw);
-      (null == dw || dw < 0) && (dw = 0), (null == sw || sw > ww.length) && (sw = ww.length);
-      const Kw = new xw(sw - dw);
-      return Kw.set(ww.subarray(dw, sw)), Kw
+  const Hm = ArrayBuffer,
+    Um = Uint8Array,
+    dm = Uint16Array,
+    xm = Int16Array,
+    Am = Int32Array,
+    Dm = (mm, Hm, dm) => {
+      if (Um.prototype.slice) return Um.prototype.slice.call(mm, Hm, dm);
+      (null == Hm || Hm < 0) && (Hm = 0), (null == dm || dm > mm.length) && (dm = mm.length);
+      const xm = new Um(dm - Hm);
+      return xm.set(mm.subarray(Hm, dm)), xm
     },
-    Ow = (ww, dw, sw, Kw) => {
-      if (xw.prototype.fill) return xw.prototype.fill.call(ww, dw, sw, Kw);
-      for ((null == sw || sw < 0) && (sw = 0), (null == Kw || Kw > ww.length) && (Kw = ww.length); sw < Kw; ++sw) ww[sw] = dw;
-      return ww
+    Bm = (mm, Hm, dm, xm) => {
+      if (Um.prototype.fill) return Um.prototype.fill.call(mm, Hm, dm, xm);
+      for ((null == dm || dm < 0) && (dm = 0), (null == xm || xm > mm.length) && (xm = mm.length); dm < xm; ++dm) mm[dm] = Hm;
+      return mm
     },
-    Ww = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    Sw = (ww, dw, xw) => {
-      const sw = new Error(dw || Ww[ww]);
-      if (sw.code = ww, Error.captureStackTrace && Error.captureStackTrace(sw, Sw), !xw) throw sw;
-      return sw
+    Pm = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    Lm = (mm, Hm, Um) => {
+      const dm = new Error(Hm || Pm[mm]);
+      if (dm.code = mm, Error.captureStackTrace && Error.captureStackTrace(dm, Lm), !Um) throw dm;
+      return dm
     },
-    Cw = (ww, dw, xw) => {
-      let sw = 0,
-        Kw = 0;
-      for (; sw < xw; ++sw) Kw |= ww[dw++] << (sw << 3);
-      return Kw
+    Fm = (mm, Hm, Um) => {
+      let dm = 0,
+        xm = 0;
+      for (; dm < Um; ++dm) xm |= mm[Hm++] << (dm << 3);
+      return xm
     },
-    Hw = (ww, dw) => {
-      const sw = ww[0] | ww[1] << 8 | ww[2] << 16;
-      if (3126568 == sw && 253 == ww[3]) {
-        const sw = ww[4],
-          Kw = sw >> 5 & 1,
-          vw = sw >> 2 & 1,
-          Ow = 3 & sw,
-          Ww = sw >> 6;
-        8 & sw && Sw(0);
-        let Hw = 6 - Kw;
-        const bw = 3 == Ow ? 4 : Ow,
-          mw = Cw(ww, Hw, bw);
-        Hw += bw;
-        const Dw = Ww ? 1 << Ww : Kw,
-          Yw = Cw(ww, Hw, Dw) + (1 == Ww && 256);
-        let tw = Yw;
-        if (!Kw) {
-          const dw = 1 << 10 + (ww[5] >> 3);
-          tw = dw + (dw >> 3) * (7 & ww[5])
+    hm = (mm, Hm) => {
+      const dm = mm[0] | mm[1] << 8 | mm[2] << 16;
+      if (3126568 == dm && 253 == mm[3]) {
+        const dm = mm[4],
+          xm = dm >> 5 & 1,
+          Dm = dm >> 2 & 1,
+          Bm = 3 & dm,
+          Pm = dm >> 6;
+        8 & dm && Lm(0);
+        let hm = 6 - xm;
+        const bm = 3 == Bm ? 4 : Bm,
+          am = Fm(mm, hm, bm);
+        hm += bm;
+        const km = Pm ? 1 << Pm : xm,
+          Rm = Fm(mm, hm, km) + (1 == Pm && 256);
+        let lm = Rm;
+        if (!xm) {
+          const Hm = 1 << 10 + (mm[5] >> 3);
+          lm = Hm + (Hm >> 3) * (7 & mm[5])
         }
-        tw > 2145386496 && Sw(1);
-        const Mw = new xw((1 == dw ? Yw || tw : dw ? 0 : tw) + 12);
-        return Mw[0] = 1, Mw[4] = 4, Mw[8] = 8, {
-          b: Hw + Dw,
+        lm > 2145386496 && Lm(1);
+        const Im = new Um((1 == Hm ? Rm || lm : Hm ? 0 : lm) + 12);
+        return Im[0] = 1, Im[4] = 4, Im[8] = 8, {
+          b: hm + km,
           y: 0,
           l: 0,
-          d: mw,
-          w: dw && 1 != dw ? dw : Mw.subarray(12),
-          e: tw,
-          o: new ow(Mw.buffer, 0, 3),
-          u: Yw,
-          c: vw,
-          m: Math.min(131072, tw)
+          d: am,
+          w: Hm && 1 != Hm ? Hm : Im.subarray(12),
+          e: lm,
+          o: new Am(Im.buffer, 0, 3),
+          u: Rm,
+          c: Dm,
+          m: Math.min(131072, lm)
         }
       }
-      if (25481893 == (sw >> 4 | ww[3] << 20)) return 8 + (((Kw = ww)[vw = 4] | Kw[vw + 1] << 8 | Kw[vw + 2] << 16 | Kw[vw + 3] << 24) >>> 0);
-      var Kw, vw;
-      Sw(0)
+      if (25481893 == (dm >> 4 | mm[3] << 20)) return 8 + (((xm = mm)[Dm = 4] | xm[Dm + 1] << 8 | xm[Dm + 2] << 16 | xm[Dm + 3] << 24) >>> 0);
+      var xm, Dm;
+      Lm(0)
     },
-    bw = ww => {
-      let dw = 0;
-      for (; 1 << dw <= ww; ++dw);
-      return dw - 1
+    bm = mm => {
+      let Hm = 0;
+      for (; 1 << Hm <= mm; ++Hm);
+      return Hm - 1
     },
-    mw = (ww, ow, vw) => {
-      let Ow = 4 + (ow << 3);
-      const Ww = 5 + (15 & ww[ow]);
-      Ww > vw && Sw(3);
-      const Cw = 1 << Ww;
-      let Hw = Cw,
-        mw = -1,
-        Dw = -1,
-        Yw = -1,
-        tw = Cw;
-      const Mw = new dw(512 + (Cw << 2)),
-        nw = new Kw(Mw, 0, 256),
-        Vw = new sw(Mw, 0, 256),
-        Iw = new sw(Mw, 512, Cw),
-        Nw = 512 + (Cw << 1),
-        Pw = new xw(Mw, Nw, Cw),
-        yw = new xw(Mw, Nw + Cw);
-      for (; mw < 255 && Hw > 0;) {
-        const dw = bw(Hw + 1),
-          xw = Ow >> 3,
-          sw = (1 << dw + 1) - 1;
-        let Kw = (ww[xw] | ww[xw + 1] << 8 | ww[xw + 2] << 16) >> (7 & Ow) & sw;
-        const ow = (1 << dw) - 1,
-          vw = sw - Hw - 1,
-          Ww = Kw & ow;
-        if (Ww < vw ? (Ow += dw, Kw = Ww) : (Ow += dw + 1, Kw > ow && (Kw -= vw)), nw[++mw] = --Kw, -1 == Kw ? (Hw += Kw, Pw[--tw] = mw) : Hw -= Kw, !Kw)
+    am = (mm, Am, Dm) => {
+      let Bm = 4 + (Am << 3);
+      const Pm = 5 + (15 & mm[Am]);
+      Pm > Dm && Lm(3);
+      const Fm = 1 << Pm;
+      let hm = Fm,
+        am = -1,
+        km = -1,
+        Rm = -1,
+        lm = Fm;
+      const Im = new Hm(512 + (Fm << 2)),
+        Nm = new xm(Im, 0, 256),
+        sm = new dm(Im, 0, 256),
+        pm = new dm(Im, 512, Fm),
+        Mm = 512 + (Fm << 1),
+        Km = new Um(Im, Mm, Fm),
+        Qm = new Um(Im, Mm + Fm);
+      for (; am < 255 && hm > 0;) {
+        const Hm = bm(hm + 1),
+          Um = Bm >> 3,
+          dm = (1 << Hm + 1) - 1;
+        let xm = (mm[Um] | mm[Um + 1] << 8 | mm[Um + 2] << 16) >> (7 & Bm) & dm;
+        const Am = (1 << Hm) - 1,
+          Dm = dm - hm - 1,
+          Pm = xm & Am;
+        if (Pm < Dm ? (Bm += Hm, xm = Pm) : (Bm += Hm + 1, xm > Am && (xm -= Dm)), Nm[++am] = --xm, -1 == xm ? (hm += xm, Km[--lm] = am) : hm -= xm, !xm)
           do {
-            const dw = Ow >> 3;
-            Dw = (ww[dw] | ww[dw + 1] << 8) >> (7 & Ow) & 3, Ow += 2, mw += Dw
-          } while (3 == Dw)
-      }(mw > 255 || Hw) && Sw(0);
-      let Ew = 0;
-      const fw = (Cw >> 1) + (Cw >> 3) + 3,
-        Jw = Cw - 1;
-      for (let dw = 0; dw <= mw; ++dw) {
-        const ww = nw[dw];
-        if (ww < 1) Vw[dw] = -ww;
+            const Hm = Bm >> 3;
+            km = (mm[Hm] | mm[Hm + 1] << 8) >> (7 & Bm) & 3, Bm += 2, am += km
+          } while (3 == km)
+      }(am > 255 || hm) && Lm(0);
+      let qm = 0;
+      const cm = (Fm >> 1) + (Fm >> 3) + 3,
+        Xm = Fm - 1;
+      for (let Hm = 0; Hm <= am; ++Hm) {
+        const mm = Nm[Hm];
+        if (mm < 1) sm[Hm] = -mm;
         else
-          for (Yw = 0; Yw < ww; ++Yw) {
-            Pw[Ew] = dw;
+          for (Rm = 0; Rm < mm; ++Rm) {
+            Km[qm] = Hm;
             do {
-              Ew = Ew + fw & Jw
-            } while (Ew >= tw)
+              qm = qm + cm & Xm
+            } while (qm >= lm)
           }
       }
-      for (Ew && Sw(0), Yw = 0; Yw < Cw; ++Yw) {
-        const ww = Vw[Pw[Yw]]++,
-          dw = yw[Yw] = Ww - bw(ww);
-        Iw[Yw] = (ww << dw) - Cw
+      for (qm && Lm(0), Rm = 0; Rm < Fm; ++Rm) {
+        const mm = sm[Km[Rm]]++,
+          Hm = Qm[Rm] = Pm - bm(mm);
+        pm[Rm] = (mm << Hm) - Fm
       }
-      return [Ow + 7 >> 3, {
-        b: Ww,
-        s: Pw,
-        n: yw,
-        t: Iw
+      return [Bm + 7 >> 3, {
+        b: Pm,
+        s: Km,
+        n: Qm,
+        t: pm
       }]
     },
-    Dw = mw(new xw([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    Yw = mw(new xw([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    tw = mw(new xw([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    Mw = (ww, dw) => {
-      const xw = ww.length,
-        sw = new ow(xw);
-      for (let Kw = 0; Kw < xw; ++Kw) sw[Kw] = dw, dw += 1 << ww[Kw];
-      return sw
+    km = am(new Um([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    Rm = am(new Um([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    lm = am(new Um([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    Im = (mm, Hm) => {
+      const Um = mm.length,
+        dm = new Am(Um);
+      for (let xm = 0; xm < Um; ++xm) dm[xm] = Hm, Hm += 1 << mm[xm];
+      return dm
     },
-    nw = new xw(new ow([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    Vw = Mw(nw, 0),
-    Iw = new xw(new ow([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    Nw = Mw(Iw, 3),
-    Pw = (ww, dw, xw) => {
-      const sw = ww.length,
-        Kw = dw.length,
-        ow = ww[sw - 1],
-        vw = (1 << xw.b) - 1,
-        Ow = -xw.b;
-      ow || Sw(0);
-      let Ww = 0,
-        Cw = xw.b,
-        Hw = (sw << 3) - 8 + bw(ow) - Cw,
-        mw = -1;
-      for (; Hw > Ow && mw < Kw;) {
-        const sw = Hw >> 3;
-        Ww = (Ww << Cw | (ww[sw] | ww[sw + 1] << 8 | ww[sw + 2] << 16) >> (7 & Hw)) & vw, dw[++mw] = xw.s[Ww], Hw -= Cw = xw.n[Ww]
+    Nm = new Um(new Am([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    sm = Im(Nm, 0),
+    pm = new Um(new Am([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    Mm = Im(pm, 3),
+    Km = (mm, Hm, Um) => {
+      const dm = mm.length,
+        xm = Hm.length,
+        Am = mm[dm - 1],
+        Dm = (1 << Um.b) - 1,
+        Bm = -Um.b;
+      Am || Lm(0);
+      let Pm = 0,
+        Fm = Um.b,
+        hm = (dm << 3) - 8 + bm(Am) - Fm,
+        am = -1;
+      for (; hm > Bm && am < xm;) {
+        const dm = hm >> 3;
+        Pm = (Pm << Fm | (mm[dm] | mm[dm + 1] << 8 | mm[dm + 2] << 16) >> (7 & hm)) & Dm, Hm[++am] = Um.s[Pm], hm -= Fm = Um.n[Pm]
       }
-      Hw == Ow && mw + 1 == Kw || Sw(0)
+      hm == Bm && am + 1 == xm || Lm(0)
     },
-    yw = (ww, dw, xw) => {
-      let sw = 6;
-      const Kw = dw.length + 3 >> 2,
-        ow = Kw << 1,
-        vw = Kw + ow;
-      Pw(ww.subarray(sw, sw += ww[0] | ww[1] << 8), dw.subarray(0, Kw), xw), Pw(ww.subarray(sw, sw += ww[2] | ww[3] << 8), dw.subarray(Kw, ow), xw), Pw(ww.subarray(sw, sw += ww[4] | ww[5] << 8), dw.subarray(ow, vw), xw), Pw(ww.subarray(sw), dw.subarray(vw), xw)
+    Qm = (mm, Hm, Um) => {
+      let dm = 6;
+      const xm = Hm.length + 3 >> 2,
+        Am = xm << 1,
+        Dm = xm + Am;
+      Km(mm.subarray(dm, dm += mm[0] | mm[1] << 8), Hm.subarray(0, xm), Um), Km(mm.subarray(dm, dm += mm[2] | mm[3] << 8), Hm.subarray(xm, Am), Um), Km(mm.subarray(dm, dm += mm[4] | mm[5] << 8), Hm.subarray(Am, Dm), Um), Km(mm.subarray(dm), Hm.subarray(Dm), Um)
     },
-    Ew = (ww, dw, Kw) => {
-      let ow = dw.b;
-      const Ww = ww[ow],
-        Cw = Ww >> 1 & 3;
-      dw.l = 1 & Ww;
-      const Hw = Ww >> 3 | ww[ow + 1] << 5 | ww[ow + 2] << 13,
-        Mw = (ow += 3) + Hw;
-      if (1 == Cw) {
-        if (ow >= ww.length) return;
-        return dw.b = ow + 1, Kw ? (Ow(Kw, ww[ow], dw.y, dw.y += Hw), Kw) : Ow(new xw(Hw), ww[ow])
+    qm = (mm, Hm, xm) => {
+      let Am = Hm.b;
+      const Pm = mm[Am],
+        Fm = Pm >> 1 & 3;
+      Hm.l = 1 & Pm;
+      const hm = Pm >> 3 | mm[Am + 1] << 5 | mm[Am + 2] << 13,
+        Im = (Am += 3) + hm;
+      if (1 == Fm) {
+        if (Am >= mm.length) return;
+        return Hm.b = Am + 1, xm ? (Bm(xm, mm[Am], Hm.y, Hm.y += hm), xm) : Bm(new Um(hm), mm[Am])
       }
-      if (!(Mw > ww.length)) {
-        if (0 == Cw) return dw.b = Mw, Kw ? (Kw.set(ww.subarray(ow, Mw), dw.y), dw.y += Hw, Kw) : vw(ww, ow, Mw);
-        if (2 == Cw) {
-          const Ww = ww[ow],
-            Cw = 3 & Ww,
-            Hw = Ww >> 2 & 3;
-          let Ew = Ww >> 4,
-            fw = 0,
-            Jw = 0;
-          Cw < 2 ? 1 & Hw ? Ew |= ww[++ow] << 4 | (2 & Hw && ww[++ow] << 12) : Ew = Ww >> 3 : (Jw = Hw, Hw < 2 ? (Ew |= (63 & ww[++ow]) << 4, fw = ww[ow] >> 6 | ww[++ow] << 2) : 2 == Hw ? (Ew |= ww[++ow] << 4 | (3 & ww[++ow]) << 12, fw = ww[ow] >> 2 | ww[++ow] << 6) : (Ew |= ww[++ow] << 4 | (63 & ww[++ow]) << 12, fw = ww[ow] >> 6 | ww[++ow] << 2 | ww[++ow] << 10)), ++ow;
-          let pw = Kw ? Kw.subarray(dw.y, dw.y + dw.m) : new xw(dw.m),
-            Tw = pw.length - Ew;
-          if (Tw < 0 && Sw(0), 0 == Cw) pw.set(ww.subarray(ow, ow += Ew), Tw);
-          else if (1 == Cw) Ow(pw, ww[ow++], Tw);
+      if (!(Im > mm.length)) {
+        if (0 == Fm) return Hm.b = Im, xm ? (xm.set(mm.subarray(Am, Im), Hm.y), Hm.y += hm, xm) : Dm(mm, Am, Im);
+        if (2 == Fm) {
+          const Pm = mm[Am],
+            Fm = 3 & Pm,
+            hm = Pm >> 2 & 3;
+          let qm = Pm >> 4,
+            cm = 0,
+            Xm = 0;
+          Fm < 2 ? 1 & hm ? qm |= mm[++Am] << 4 | (2 & hm && mm[++Am] << 12) : qm = Pm >> 3 : (Xm = hm, hm < 2 ? (qm |= (63 & mm[++Am]) << 4, cm = mm[Am] >> 6 | mm[++Am] << 2) : 2 == hm ? (qm |= mm[++Am] << 4 | (3 & mm[++Am]) << 12, cm = mm[Am] >> 2 | mm[++Am] << 6) : (qm |= mm[++Am] << 4 | (63 & mm[++Am]) << 12, cm = mm[Am] >> 6 | mm[++Am] << 2 | mm[++Am] << 10)), ++Am;
+          let tm = xm ? xm.subarray(Hm.y, Hm.y + Hm.m) : new Um(Hm.m),
+            jm = tm.length - qm;
+          if (jm < 0 && Lm(0), 0 == Fm) tm.set(mm.subarray(Am, Am += qm), jm);
+          else if (1 == Fm) Bm(tm, mm[Am++], jm);
           else {
-            let Kw = dw.h;
-            if (2 == Cw) {
-              const vw = ((ww, dw) => {
-                let Kw = 0,
-                  ow = -1;
-                const vw = new xw(292),
-                  Ww = ww[dw],
-                  Cw = vw.subarray(0, 256),
-                  Hw = vw.subarray(256, 268),
-                  Dw = new sw(vw.buffer, 268);
-                if (Ww < 128) {
-                  const [xw, sw] = mw(ww, dw + 1, 6), Kw = xw << 3, vw = ww[dw += Ww];
-                  vw || Sw(0);
-                  let Ow = 0,
-                    Hw = 0,
-                    Dw = sw.b,
-                    Yw = Dw,
-                    tw = (++dw << 3) - 8 + bw(vw);
-                  for (; ow > 254 && Sw(0), tw -= Dw, !(tw < Kw);) {
-                    let dw = tw >> 3;
-                    if (Ow += (ww[dw] | ww[dw + 1] << 8) >> (7 & tw) & (1 << Dw) - 1, Cw[++ow] = sw.s[Ow], tw -= Yw, tw < Kw) break;
-                    dw = tw >> 3, Hw += (ww[dw] | ww[dw + 1] << 8) >> (7 & tw) & (1 << Yw) - 1, Cw[++ow] = sw.s[Hw], Dw = sw.n[Ow], Ow = sw.t[Ow], Yw = sw.n[Hw], Hw = sw.t[Hw]
-                  }++ow > 255 && Sw(0)
+            let xm = Hm.h;
+            if (2 == Fm) {
+              const Dm = ((mm, Hm) => {
+                let xm = 0,
+                  Am = -1;
+                const Dm = new Um(292),
+                  Pm = mm[Hm],
+                  Fm = Dm.subarray(0, 256),
+                  hm = Dm.subarray(256, 268),
+                  km = new dm(Dm.buffer, 268);
+                if (Pm < 128) {
+                  const [Um, dm] = am(mm, Hm + 1, 6), xm = Um << 3, Dm = mm[Hm += Pm];
+                  Dm || Lm(0);
+                  let Bm = 0,
+                    hm = 0,
+                    km = dm.b,
+                    Rm = km,
+                    lm = (++Hm << 3) - 8 + bm(Dm);
+                  for (; Am > 254 && Lm(0), lm -= km, !(lm < xm);) {
+                    let Hm = lm >> 3;
+                    if (Bm += (mm[Hm] | mm[Hm + 1] << 8) >> (7 & lm) & (1 << km) - 1, Fm[++Am] = dm.s[Bm], lm -= Rm, lm < xm) break;
+                    Hm = lm >> 3, hm += (mm[Hm] | mm[Hm + 1] << 8) >> (7 & lm) & (1 << Rm) - 1, Fm[++Am] = dm.s[hm], km = dm.n[Bm], Bm = dm.t[Bm], Rm = dm.n[hm], hm = dm.t[hm]
+                  }++Am > 255 && Lm(0)
                 } else {
-                  for (ow = Ww - 127; Kw < ow; Kw += 2) {
-                    const xw = ww[++dw];
-                    Cw[Kw] = xw >> 4, Cw[Kw + 1] = 15 & xw
-                  }++dw
+                  for (Am = Pm - 127; xm < Am; xm += 2) {
+                    const Um = mm[++Hm];
+                    Fm[xm] = Um >> 4, Fm[xm + 1] = 15 & Um
+                  }++Hm
                 }
-                let Yw = 0;
-                for (Kw = 0; Kw < ow; ++Kw) {
-                  const ww = Cw[Kw];
-                  ww > 11 && Sw(0), Yw += ww && 1 << ww - 1
+                let Rm = 0;
+                for (xm = 0; xm < Am; ++xm) {
+                  const mm = Fm[xm];
+                  mm > 11 && Lm(0), Rm += mm && 1 << mm - 1
                 }
-                const tw = bw(Yw) + 1,
-                  Mw = 1 << tw,
-                  nw = Mw - Yw;
-                for (nw & nw - 1 && Sw(0), Cw[ow++] = bw(nw) + 1, Kw = 0; Kw < ow; ++Kw) {
-                  const ww = Cw[Kw];
-                  ++Hw[Cw[Kw] = ww && tw + 1 - ww]
+                const lm = bm(Rm) + 1,
+                  Im = 1 << lm,
+                  Nm = Im - Rm;
+                for (Nm & Nm - 1 && Lm(0), Fm[Am++] = bm(Nm) + 1, xm = 0; xm < Am; ++xm) {
+                  const mm = Fm[xm];
+                  ++hm[Fm[xm] = mm && lm + 1 - mm]
                 }
-                const Vw = new xw(Mw << 1),
-                  Iw = Vw.subarray(0, Mw),
-                  Nw = Vw.subarray(Mw);
-                for (Dw[tw] = 0, Kw = tw; Kw > 0; --Kw) {
-                  const ww = Dw[Kw];
-                  Ow(Nw, Kw, ww, Dw[Kw - 1] = ww + Hw[Kw] * (1 << tw - Kw))
+                const sm = new Um(Im << 1),
+                  pm = sm.subarray(0, Im),
+                  Mm = sm.subarray(Im);
+                for (km[lm] = 0, xm = lm; xm > 0; --xm) {
+                  const mm = km[xm];
+                  Bm(Mm, xm, mm, km[xm - 1] = mm + hm[xm] * (1 << lm - xm))
                 }
-                for (Dw[0] != Mw && Sw(0), Kw = 0; Kw < ow; ++Kw) {
-                  const ww = Cw[Kw];
-                  if (ww) {
-                    const dw = Dw[ww];
-                    Ow(Iw, Kw, dw, Dw[ww] = dw + (1 << tw - ww))
+                for (km[0] != Im && Lm(0), xm = 0; xm < Am; ++xm) {
+                  const mm = Fm[xm];
+                  if (mm) {
+                    const Hm = km[mm];
+                    Bm(pm, xm, Hm, km[mm] = Hm + (1 << lm - mm))
                   }
                 }
-                return [dw, {
-                  n: Nw,
-                  b: tw,
-                  s: Iw
+                return [Hm, {
+                  n: Mm,
+                  b: lm,
+                  s: pm
                 }]
-              })(ww, ow);
-              fw += ow - (ow = vw[0]), dw.h = Kw = vw[1]
-            } else Kw || Sw(0);
-            (Jw ? yw : Pw)(ww.subarray(ow, ow += fw), pw.subarray(Tw), Kw)
+              })(mm, Am);
+              cm += Am - (Am = Dm[0]), Hm.h = xm = Dm[1]
+            } else xm || Lm(0);
+            (Xm ? Qm : Km)(mm.subarray(Am, Am += cm), tm.subarray(jm), xm)
           }
-          let Uw = ww[ow++];
-          if (Uw) {
-            255 == Uw ? Uw = 32512 + (ww[ow++] | ww[ow++] << 8) : Uw > 127 && (Uw = Uw - 128 << 8 | ww[ow++]);
-            const Ow = ww[ow++];
-            3 & Ow && Sw(0);
-            const Ww = [Yw, tw, Dw];
-            for (let Kw = 2; Kw > -1; --Kw) {
-              const vw = Ow >> 2 + (Kw << 1) & 3;
-              if (1 == vw) {
-                const dw = new xw([0, 0, ww[ow++]]);
-                Ww[Kw] = {
-                  s: dw.subarray(2, 3),
-                  n: dw.subarray(0, 1),
-                  t: new sw(dw.buffer, 0, 1),
+          let Zm = mm[Am++];
+          if (Zm) {
+            255 == Zm ? Zm = 32512 + (mm[Am++] | mm[Am++] << 8) : Zm > 127 && (Zm = Zm - 128 << 8 | mm[Am++]);
+            const Bm = mm[Am++];
+            3 & Bm && Lm(0);
+            const Pm = [Rm, lm, km];
+            for (let xm = 2; xm > -1; --xm) {
+              const Dm = Bm >> 2 + (xm << 1) & 3;
+              if (1 == Dm) {
+                const Hm = new Um([0, 0, mm[Am++]]);
+                Pm[xm] = {
+                  s: Hm.subarray(2, 3),
+                  n: Hm.subarray(0, 1),
+                  t: new dm(Hm.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == vw ? [ow, Ww[Kw]] = mw(ww, ow, 9 - (1 & Kw)) : 3 == vw && (dw.t || Sw(0), Ww[Kw] = dw.t[Kw])
+              } else 2 == Dm ? [Am, Pm[xm]] = am(mm, Am, 9 - (1 & xm)) : 3 == Dm && (Hm.t || Lm(0), Pm[xm] = Hm.t[xm])
             }
-            const [Cw, Hw, Pw] = dw.t = Ww, yw = ww[Mw - 1];
-            yw || Sw(0);
-            let Ew = (Mw << 3) - 8 + bw(yw) - Pw.b,
-              fw = Ew >> 3,
-              Jw = 0,
-              iw = (ww[fw] | ww[fw + 1] << 8) >> (7 & Ew) & (1 << Pw.b) - 1;
-            fw = (Ew -= Hw.b) >> 3;
-            let aw = (ww[fw] | ww[fw + 1] << 8) >> (7 & Ew) & (1 << Hw.b) - 1;
-            fw = (Ew -= Cw.b) >> 3;
-            let Aw = (ww[fw] | ww[fw + 1] << 8) >> (7 & Ew) & (1 << Cw.b) - 1;
-            for (++Uw; --Uw;) {
-              const xw = Pw.s[iw],
-                sw = Pw.n[iw],
-                Kw = Cw.s[Aw],
-                ow = Cw.n[Aw],
-                vw = Hw.s[aw],
-                Ow = Hw.n[aw];
-              fw = (Ew -= vw) >> 3;
-              const Ww = 1 << vw;
-              let bw = Ww + ((ww[fw] | ww[fw + 1] << 8 | ww[fw + 2] << 16 | ww[fw + 3] << 24) >>> (7 & Ew) & Ww - 1);
-              fw = (Ew -= Iw[Kw]) >> 3;
-              let mw = Nw[Kw] + ((ww[fw] | ww[fw + 1] << 8 | ww[fw + 2] << 16) >> (7 & Ew) & (1 << Iw[Kw]) - 1);
-              fw = (Ew -= nw[xw]) >> 3;
-              const Dw = Vw[xw] + ((ww[fw] | ww[fw + 1] << 8 | ww[fw + 2] << 16) >> (7 & Ew) & (1 << nw[xw]) - 1);
-              if ((Ew < 0 || Tw + Dw > pw.length || Jw + Dw + mw > pw.length) && Sw(0), fw = (Ew -= sw) >> 3, iw = Pw.t[iw] + ((ww[fw] | ww[fw + 1] << 8) >> (7 & Ew) & (1 << sw) - 1), fw = (Ew -= ow) >> 3, Aw = Cw.t[Aw] + ((ww[fw] | ww[fw + 1] << 8) >> (7 & Ew) & (1 << ow) - 1), fw = (Ew -= Ow) >> 3, aw = Hw.t[aw] + ((ww[fw] | ww[fw + 1] << 8) >> (7 & Ew) & (1 << Ow) - 1), bw > 3) dw.o[2] = dw.o[1], dw.o[1] = dw.o[0], dw.o[0] = bw -= 3;
+            const [Fm, hm, Km] = Hm.t = Pm, Qm = mm[Im - 1];
+            Qm || Lm(0);
+            let qm = (Im << 3) - 8 + bm(Qm) - Km.b,
+              cm = qm >> 3,
+              Xm = 0,
+              Cm = (mm[cm] | mm[cm + 1] << 8) >> (7 & qm) & (1 << Km.b) - 1;
+            cm = (qm -= hm.b) >> 3;
+            let nm = (mm[cm] | mm[cm + 1] << 8) >> (7 & qm) & (1 << hm.b) - 1;
+            cm = (qm -= Fm.b) >> 3;
+            let om = (mm[cm] | mm[cm + 1] << 8) >> (7 & qm) & (1 << Fm.b) - 1;
+            for (++Zm; --Zm;) {
+              const Um = Km.s[Cm],
+                dm = Km.n[Cm],
+                xm = Fm.s[om],
+                Am = Fm.n[om],
+                Dm = hm.s[nm],
+                Bm = hm.n[nm];
+              cm = (qm -= Dm) >> 3;
+              const Pm = 1 << Dm;
+              let bm = Pm + ((mm[cm] | mm[cm + 1] << 8 | mm[cm + 2] << 16 | mm[cm + 3] << 24) >>> (7 & qm) & Pm - 1);
+              cm = (qm -= pm[xm]) >> 3;
+              let am = Mm[xm] + ((mm[cm] | mm[cm + 1] << 8 | mm[cm + 2] << 16) >> (7 & qm) & (1 << pm[xm]) - 1);
+              cm = (qm -= Nm[Um]) >> 3;
+              const km = sm[Um] + ((mm[cm] | mm[cm + 1] << 8 | mm[cm + 2] << 16) >> (7 & qm) & (1 << Nm[Um]) - 1);
+              if ((qm < 0 || jm + km > tm.length || Xm + km + am > tm.length) && Lm(0), cm = (qm -= dm) >> 3, Cm = Km.t[Cm] + ((mm[cm] | mm[cm + 1] << 8) >> (7 & qm) & (1 << dm) - 1), cm = (qm -= Am) >> 3, om = Fm.t[om] + ((mm[cm] | mm[cm + 1] << 8) >> (7 & qm) & (1 << Am) - 1), cm = (qm -= Bm) >> 3, nm = hm.t[nm] + ((mm[cm] | mm[cm + 1] << 8) >> (7 & qm) & (1 << Bm) - 1), bm > 3) Hm.o[2] = Hm.o[1], Hm.o[1] = Hm.o[0], Hm.o[0] = bm -= 3;
               else {
-                const ww = bw - (0 != Dw);
-                ww ? (bw = 3 == ww ? dw.o[0] - 1 : dw.o[ww], ww > 1 && (dw.o[2] = dw.o[1]), dw.o[1] = dw.o[0], dw.o[0] = bw) : bw = dw.o[0]
+                const mm = bm - (0 != km);
+                mm ? (bm = 3 == mm ? Hm.o[0] - 1 : Hm.o[mm], mm > 1 && (Hm.o[2] = Hm.o[1]), Hm.o[1] = Hm.o[0], Hm.o[0] = bm) : bm = Hm.o[0]
               }
-              for (let ww = 0; ww < Dw; ++ww) pw[Jw + ww] = pw[Tw + ww];
-              Jw += Dw, Tw += Dw;
-              let Yw = Jw - bw;
-              if (Yw < 0) {
-                let ww = -Yw;
-                const xw = dw.e + Yw;
-                xw < 0 && Sw(4), ww > mw && (ww = mw);
-                for (let sw = 0; sw < ww; ++sw) pw[Jw + sw] = dw.w[xw + sw];
-                Jw += ww, mw -= ww, Yw = 0
+              for (let mm = 0; mm < km; ++mm) tm[Xm + mm] = tm[jm + mm];
+              Xm += km, jm += km;
+              let Rm = Xm - bm;
+              if (Rm < 0) {
+                let mm = -Rm;
+                const Um = Hm.e + Rm;
+                Um < 0 && Lm(4), mm > am && (mm = am);
+                for (let dm = 0; dm < mm; ++dm) tm[Xm + dm] = Hm.w[Um + dm];
+                Xm += mm, am -= mm, Rm = 0
               }
-              for (let ww = 0; ww < mw; ++ww) pw[Jw + ww] = pw[Yw + ww];
-              Jw += mw
+              for (let mm = 0; mm < am; ++mm) tm[Xm + mm] = tm[Rm + mm];
+              Xm += am
             }
-            if (Jw != Tw)
-              for (; Tw < pw.length;) pw[Jw++] = pw[Tw++];
-            else Jw = pw.length;
-            Kw ? dw.y += Jw : pw = vw(pw, 0, Jw)
-          } else if (Kw) {
-            if (dw.y += Ew, Tw)
-              for (let ww = 0; ww < Ew; ++ww) pw[ww] = pw[Tw + ww]
-          } else Tw && (pw = vw(pw, Tw));
-          return dw.b = Mw, pw
+            if (Xm != jm)
+              for (; jm < tm.length;) tm[Xm++] = tm[jm++];
+            else Xm = tm.length;
+            xm ? Hm.y += Xm : tm = Dm(tm, 0, Xm)
+          } else if (xm) {
+            if (Hm.y += qm, jm)
+              for (let mm = 0; mm < qm; ++mm) tm[mm] = tm[jm + mm]
+          } else jm && (tm = Dm(tm, jm));
+          return Hm.b = Im, tm
         }
-        Sw(2)
+        Lm(2)
       }
     };
-  class fw {
+  class cm {
     output = null;
     decoded = 0;
     done = !1;
@@ -378,102 +378,102 @@
     held = 0;
     needed = 18;
     size;
-    constructor(ww) {
-      this.size = ww
+    constructor(mm) {
+      this.size = mm
     }
-    push(ww) {
+    push(mm) {
       if (this.done) return;
-      if (this.parts.push(ww), this.held += ww.length, this.held < this.needed) return;
-      const dw = ((ww, dw) => {
-        if (1 == ww.length) return ww[0];
-        const sw = new xw(dw);
-        for (let xw = 0, Kw = 0; xw < ww.length; ++xw) {
-          const dw = ww[xw];
-          sw.set(dw, Kw), Kw += dw.length
+      if (this.parts.push(mm), this.held += mm.length, this.held < this.needed) return;
+      const Hm = ((mm, Hm) => {
+        if (1 == mm.length) return mm[0];
+        const dm = new Um(Hm);
+        for (let Um = 0, xm = 0; Um < mm.length; ++Um) {
+          const Hm = mm[Um];
+          dm.set(Hm, xm), xm += Hm.length
         }
-        return sw
+        return dm
       })(this.parts, this.held);
-      let sw = this.st;
-      if (!sw) {
-        const ww = Hw(dw, new xw(0));
-        "number" != typeof ww && ww.u === this.size || Sw(0, `not a zstd frame of ${this.size} bytes`), sw = this.st = Hw(dw, 1), sw.e = 0, this.output = sw.w
+      let dm = this.st;
+      if (!dm) {
+        const mm = hm(Hm, new Um(0));
+        "number" != typeof mm && mm.u === this.size || Lm(0, `not a zstd frame of ${this.size} bytes`), dm = this.st = hm(Hm, 1), dm.e = 0, this.output = dm.w
       }
       for (;;) {
-        const ww = dw.length - sw.b;
-        if (ww < 3) {
+        const mm = Hm.length - dm.b;
+        if (mm < 3) {
           this.needed = 3;
           break
         }
-        const xw = dw[sw.b],
-          Kw = xw >> 1 & 3;
-        3 == Kw && Sw(2);
-        const ow = xw >> 3 | dw[sw.b + 1] << 5 | dw[sw.b + 2] << 13;
-        ow > sw.m && Sw(0), 0 == Kw && sw.y + ow > sw.u && Sw(0);
-        const vw = 1 == Kw ? 4 : 3 + ow;
-        if (ww < vw) {
-          this.needed = vw;
+        const Um = Hm[dm.b],
+          xm = Um >> 1 & 3;
+        3 == xm && Lm(2);
+        const Am = Um >> 3 | Hm[dm.b + 1] << 5 | Hm[dm.b + 2] << 13;
+        Am > dm.m && Lm(0), 0 == xm && dm.y + Am > dm.u && Lm(0);
+        const Dm = 1 == xm ? 4 : 3 + Am;
+        if (mm < Dm) {
+          this.needed = Dm;
           break
         }
-        if (Ew(dw, sw, sw.w) || Sw(5), sw.e = sw.y, (sw.y > sw.u || sw.l && sw.y != sw.u) && Sw(0), sw.l) {
+        if (qm(Hm, dm, dm.w) || Lm(5), dm.e = dm.y, (dm.y > dm.u || dm.l && dm.y != dm.u) && Lm(0), dm.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = sw.y;
-      const Kw = dw.subarray(sw.b);
-      this.parts = Kw.length ? [Kw] : [], this.held = Kw.length, sw.b = 0
+      this.decoded = dm.y;
+      const xm = Hm.subarray(dm.b);
+      this.parts = xm.length ? [xm] : [], this.held = xm.length, dm.b = 0
     }
   }
-  class Jw {
+  class Xm {
     post;
     href = "";
-    yb = null;
+    mb = null;
     given = 0;
     stopped = !1;
-    constructor(ww) {
-      this.post = ww
+    constructor(mm) {
+      this.post = mm
     }
-    take(dw) {
+    take(Hm) {
       if (!this.stopped) try {
-        this.answer(dw)
-      } catch (xw) {
-        this.stop(xw instanceof RangeError ? `out of memory decoding ${this.href}: ${ww(xw)}` : `${this.href} did not decode: ${ww(xw)}`)
+        this.answer(Hm)
+      } catch (Um) {
+        this.stop(Um instanceof RangeError ? `out of memory decoding ${this.href}: ${mm(Um)}` : `${this.href} did not decode: ${mm(Um)}`)
       }
     }
-    answer(ww) {
-      if (null === this.yb) {
-        const [dw, xw] = ww;
-        return this.href = dw, void(this.yb = new fw(xw))
+    answer(mm) {
+      if (null === this.mb) {
+        const [Hm, Um] = mm;
+        return this.href = Hm, void(this.mb = new cm(Um))
       }
-      if (null === ww) return void this.stop(`${this.href} ended before its module did`);
-      const dw = this.yb;
-      dw.push(ww);
+      if (null === mm) return void this.stop(`${this.href} ended before its module did`);
+      const Hm = this.mb;
+      Hm.push(mm);
       const {
-        output: xw,
-        decoded: sw
-      } = dw;
-      if (null !== xw && sw > this.given) {
-        const ww = xw.slice(this.given, sw).buffer;
-        this.given = sw, this.post(ww, [ww])
+        output: Um,
+        decoded: dm
+      } = Hm;
+      if (null !== Um && dm > this.given) {
+        const mm = Um.slice(this.given, dm).buffer;
+        this.given = dm, this.post(mm, [mm])
       }
-      dw.done && this.stop(!0)
+      Hm.done && this.stop(!0)
     }
-    stop(ww) {
-      this.stopped = !0, this.post(ww)
+    stop(mm) {
+      this.stopped = !0, this.post(mm)
     }
   }
-  const pw = globalThis.WorkerGlobalScope;
-  if (void 0 !== pw && globalThis instanceof pw) {
-    const ww = globalThis,
-      dw = new Jw((function(dw) {
-        let xw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        ww.postMessage(dw, xw)
+  const tm = globalThis.WorkerGlobalScope;
+  if (void 0 !== tm && globalThis instanceof tm) {
+    const mm = globalThis,
+      Hm = new Xm((function(Hm) {
+        let Um = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        mm.postMessage(Hm, Um)
       }));
-    ww.addEventListener("message", (ww => {
+    mm.addEventListener("message", (mm => {
       let {
-        data: xw
-      } = ww;
-      dw.take(xw)
+        data: Um
+      } = mm;
+      Hm.take(Um)
     }))
   }
 })();

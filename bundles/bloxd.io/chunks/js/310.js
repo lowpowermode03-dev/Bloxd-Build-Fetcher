@@ -1,230 +1,230 @@
 export const id = 310;
 export const ids = [310];
 export const modules = {
-  42146: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      rasterNametag: () => vw
+  42384: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      rasterNametag: () => Dm
     });
-    var sw = xw(42149),
-      Kw = xw(42158),
-      ow = xw(42249);
-    async function vw(ww) {
-      var dw;
-      await ow.j.load();
-      const xw = {
-          name: ww.name,
+    var dm = Um(42386),
+      xm = Um(42394),
+      Am = Um(42476);
+    async function Dm(mm) {
+      var Hm;
+      await Am.l.load();
+      const Um = {
+          name: mm.name,
           info: null,
-          colour: null !== (dw = ww.nameColour) && void 0 !== dw ? dw : "default",
-          ranks: ww.ranks,
+          colour: null !== (Hm = mm.nameColour) && void 0 !== Hm ? Hm : "default",
+          ranks: mm.ranks,
           effects: [],
           health: null,
-          OW: null,
+          EB: null,
           hideNameSeed: null,
-          player: !ww.isYou && void 0 === ww.relation
+          player: !mm.isYou && void 0 === mm.relation
         },
-        vw = document.createElement("canvas");
-      vw.getContext("2d", {
+        Dm = document.createElement("canvas");
+      Dm.getContext("2d", {
         willReadFrequently: !0
       });
-      const [Ow, Ww] = (0, Kw.b)((0, Kw.f)(sw.e.Nametag, xw), vw, !0);
-      return 0 === Ow || 0 === Ww ? null : {
-        src: vw.toDataURL("image/png"),
-        width: Ow,
-        height: Ww
+      const [Bm, Pm] = (0, xm.b)((0, xm.f)(dm.c.Nametag, Um), Dm, !0);
+      return 0 === Bm || 0 === Pm ? null : {
+        src: Dm.toDataURL("image/png"),
+        width: Bm,
+        height: Pm
       }
     }
   },
-  42119: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      holdPreviewsLow: () => ow.f,
-      openLiveFigure: () => Jw,
-      pageRenderBackend: () => Iw.P,
-      rasterNametag: () => Vw.rasterNametag,
-      yoursOnly: () => Nw
+  42350: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      holdPreviewsLow: () => Am.h,
+      openLiveFigure: () => Xm,
+      pageRenderBackend: () => pm.T,
+      rasterNametag: () => sm.rasterNametag,
+      yoursOnly: () => Mm
     });
-    var sw = xw(3805),
-      Kw = xw(39971),
-      ow = xw(42121),
-      vw = xw(42123),
-      Ow = xw(6257),
-      Ww = xw(7057);
-    var Sw = xw(42130),
-      Cw = xw(42136);
-    const Hw = 16,
-      bw = 40;
-    let mw = null;
+    var dm = Um(3784),
+      xm = Um(40125),
+      Am = Um(42356),
+      Dm = Um(42364),
+      Bm = Um(6256),
+      Pm = Um(7091);
+    var Lm = Um(42369),
+      Fm = Um(42375);
+    const hm = 16,
+      bm = 40;
+    let am = null;
 
-    function Dw(ww, dw) {
+    function km(mm, Hm) {
       let {
-        canvas: xw,
-        x: sw,
-        width: Kw
-      } = ww;
-      if (0 === Kw || 0 === xw.height) return null;
-      if (mw ??= document.createElement("canvas").getContext("2d", {
+        canvas: Um,
+        x: dm,
+        width: xm
+      } = mm;
+      if (0 === xm || 0 === Um.height) return null;
+      if (am ??= document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
-        }), null === mw) return null;
-      const ow = mw.canvas;
-      ow.height = Math.min(xw.height, dw), ow.width = Math.max(1, Math.round(Kw * ow.height / xw.height));
-      const vw = mw;
-      return vw.imageSmoothingQuality = "high", vw.drawImage(xw, sw, 0, Kw, xw.height, 0, 0, ow.width, ow.height), {
-        cols: ow.width,
-        rows: ow.height,
-        pixels: vw.getImageData(0, 0, ow.width, ow.height).data
+        }), null === am) return null;
+      const Am = am.canvas;
+      Am.height = Math.min(Um.height, Hm), Am.width = Math.max(1, Math.round(xm * Am.height / Um.height));
+      const Dm = am;
+      return Dm.imageSmoothingQuality = "high", Dm.drawImage(Um, dm, 0, xm, Um.height, 0, 0, Am.width, Am.height), {
+        cols: Am.width,
+        rows: Am.height,
+        pixels: Dm.getImageData(0, 0, Am.width, Am.height).data
       }
     }
-    var Yw = xw(821),
-      tw = xw(5363);
-    const Mw = 30,
-      nw = 1e4;
-    var Vw = xw(42146),
-      Iw = xw(42291);
-    const Nw = !1,
-      Pw = (yw = {
-        joinedAt: ow.B,
-        playable: ow.E
+    var Rm = Um(793),
+      lm = Um(5303);
+    const Im = 30,
+      Nm = 1e4;
+    var sm = Um(42384),
+      pm = Um(42521);
+    const Mm = !1,
+      Km = (Qm = {
+        joinedAt: Am.L,
+        playable: Am.M
       }, {
         minGapMs: () => {
-          const ww = yw.joinedAt();
-          return null !== ww && Ew() - ww >= 1500 && !yw.playable() ? 1e3 : 250
+          const mm = Qm.joinedAt();
+          return null !== mm && qm() - mm >= 1500 && !Qm.playable() ? 1e3 : 250
         },
-        now: Ew = () => performance.now()
+        now: qm = () => performance.now()
       });
-    var yw, Ew;
-    const fw = vw.e * Ww.e / Ww.b;
+    var Qm, qm;
+    const cm = Dm.d * Pm.e / Pm.b;
 
-    function Jw(ww, dw, xw, Ww) {
-      const mw = Kw.l.openCharacter(ww, "player");
-      let Vw = !1,
-        Iw = !1,
-        Nw = null,
-        yw = {
-          alpha: sw.c.player.yaw,
-          beta: sw.c.player.pitch
+    function Xm(mm, Hm, Um, Pm) {
+      const am = xm.h.openCharacter(mm, "player");
+      let sm = !1,
+        pm = !1,
+        Mm = null,
+        Qm = {
+          alpha: dm.c.player.yaw,
+          beta: dm.c.player.pitch
         };
-      let Ew = null,
-        Jw = null,
-        pw = !1;
-      const Tw = ww => dw => {
-          const xw = () => {
-            (0, ow.d)((() => {
-              const sw = mw.lastShown();
-              Vw || !pw || "whole" === sw || ww && "capped" === sw ? dw() : xw()
+      let qm = null,
+        Xm = null,
+        tm = !1;
+      const jm = mm => Hm => {
+          const Um = () => {
+            (0, Am.e)((() => {
+              const dm = am.lastShown();
+              sm || !tm || "whole" === dm || mm && "capped" === dm ? Hm() : Um()
             }))
           };
-          xw()
+          Um()
         },
-        Uw = async () => {
-          const ww = mw.dev.canvas(),
-            dw = await (sw = () => ww.isConnected && function(ww) {
-              const dw = Dw((0, Sw.c)(ww), Hw);
-              return null !== dw && (0, Cw.b)(dw.pixels)
-            }(ww), Kw = Tw(!0), ow = () => !Vw && mw.isReady(), vw = Pw, new Promise((ww => {
-              let dw = Number.NEGATIVE_INFINITY;
-              const xw = () => {
-                Kw((() => {
+        Zm = async () => {
+          const mm = am.dev.canvas(),
+            Hm = await (dm = () => mm.isConnected && function(mm) {
+              const Hm = km((0, Lm.c)(mm), hm);
+              return null !== Hm && (0, Fm.d)(Hm.pixels)
+            }(mm), xm = jm(!0), Am = () => !sm && am.isReady(), Dm = Km, new Promise((mm => {
+              let Hm = Number.NEGATIVE_INFINITY;
+              const Um = () => {
+                xm((() => {
                   try {
-                    if (!ow()) return void ww(!1);
-                    const Kw = vw.now(),
-                      Ow = "function" === typeof vw.minGapMs ? vw.minGapMs() : vw.minGapMs;
-                    if (Kw - dw >= Ow && (dw = Kw, sw())) return void ww(!0);
-                    xw()
-                  } catch (Kw) {
-                    console.warn("[loading-character] couldn't read a figure's frame", Kw), ww(!1)
+                    if (!Am()) return void mm(!1);
+                    const xm = Dm.now(),
+                      Bm = "function" === typeof Dm.minGapMs ? Dm.minGapMs() : Dm.minGapMs;
+                    if (xm - Hm >= Bm && (Hm = xm, dm())) return void mm(!0);
+                    Um()
+                  } catch (xm) {
+                    console.warn("[loading-character] couldn't read a figure's frame", xm), mm(!1)
                   }
                 }))
               };
-              xw()
+              Um()
             })));
-          var sw, Kw, ow, vw;
-          return !dw || Vw || Iw || (Iw = !0, xw(!0)), dw
+          var dm, xm, Am, Dm;
+          return !Hm || sm || pm || (pm = !0, Um(!0)), Hm
         };
-      return mw.ready.then((() => !Vw && function(ww, dw, xw) {
-        for (const vw of Yw.y) {
-          var sw;
-          ww.setCosmetic(vw, null !== (sw = dw.cosmetics[vw]) && void 0 !== sw ? sw : (0, tw.d)(vw))
+      return am.ready.then((() => !sm && function(mm, Hm, Um) {
+        for (const Dm of Rm.q) {
+          var dm;
+          mm.setCosmetic(Dm, null !== (dm = Hm.cosmetics[Dm]) && void 0 !== dm ? dm : (0, lm.b)(Dm))
         }
-        const Kw = Promise.all(Yw.y.map((dw => ww.untilDrawn(dw)))).then((() => {
-            var dw;
-            return null === (dw = ww.untilShown) || void 0 === dw ? void 0 : dw.call(ww)
+        const xm = Promise.all(Rm.q.map((Hm => mm.untilDrawn(Hm)))).then((() => {
+            var Hm;
+            return null === (Hm = mm.untilShown) || void 0 === Hm ? void 0 : Hm.call(mm)
           })).then((() => !0)),
-          ow = new Promise((ww => {
+          Am = new Promise((mm => {
             setTimeout((() => {
-              xw((() => {
-                ww(!1)
+              Um((() => {
+                mm(!1)
               }))
-            }), nw)
+            }), Nm)
           }));
-        return Promise.race([Kw, ow])
-      }(mw, dw, ow.d))).then((async ww => {
-        if (!Vw && mw.isReady() && (pw = ww, await Uw() && ww)) return (0, Sw.e)(mw.dev.canvas(), (() => !Vw && mw.isReady()), Ww, Mw, Tw(!1))
-      })).catch((ww => {
-        console.warn("[loading-character] a figure couldn't draw", ww)
+        return Promise.race([xm, Am])
+      }(am, Hm, Am.e))).then((async mm => {
+        if (!sm && am.isReady() && (tm = mm, await Zm() && mm)) return (0, Lm.g)(am.dev.canvas(), (() => !sm && am.isReady()), Pm, Im, jm(!1))
+      })).catch((mm => {
+        console.warn("[loading-character] a figure couldn't draw", mm)
       })), {
-        resize: (ww, dw) => {
-          const sw = (0, vw.j)(ww, dw, window.devicePixelRatio, void 0, fw),
-            Kw = null !== Nw && (Nw[0] !== sw[0] || Nw[1] !== sw[1]);
-          Nw = sw, mw.resize(ww, dw, fw), Kw && Iw && (Iw = !1, xw(!1), Uw())
+        resize: (mm, Hm) => {
+          const dm = (0, Dm.i)(mm, Hm, window.devicePixelRatio, void 0, cm),
+            xm = null !== Mm && (Mm[0] !== dm[0] || Mm[1] !== dm[1]);
+          Mm = dm, am.resize(mm, Hm, cm), xm && pm && (pm = !1, Um(!1), Zm())
         },
-        turn: (ww, dw) => {
-          !Vw && mw.isReady() && ((ww, dw) => {
-            yw = (0, Ow.h)(yw, ww, dw), mw.setOrbit({
-              yaw: yw.alpha,
-              pitch: yw.beta
+        turn: (mm, Hm) => {
+          !sm && am.isReady() && ((mm, Hm) => {
+            Qm = (0, Bm.k)(Qm, mm, Hm), am.setOrbit({
+              yaw: Qm.alpha,
+              pitch: Qm.beta
             })
-          })(ww, dw)
+          })(mm, Hm)
         },
         readHitMask: () => {
-          var ww;
-          null === (ww = Jw) || void 0 === ww || ww();
-          const dw = ww => {
-            Jw = (0, ow.d)((() => {
-              Jw = null;
-              const xw = mw.dev.canvas(),
-                sw = !Vw && mw.isReady() && xw.isConnected ? function(ww) {
-                  const dw = Dw({
-                    canvas: ww,
+          var mm;
+          null === (mm = Xm) || void 0 === mm || mm();
+          const Hm = mm => {
+            Xm = (0, Am.e)((() => {
+              Xm = null;
+              const Um = am.dev.canvas(),
+                dm = !sm && am.isReady() && Um.isConnected ? function(mm) {
+                  const Hm = km({
+                    canvas: mm,
                     x: 0,
-                    width: ww.width
-                  }, bw);
-                  if (null === dw || !(0, Cw.b)(dw.pixels)) return null;
-                  const xw = new Uint8Array(dw.cols * dw.rows);
-                  for (let sw = 0; sw < xw.length; sw++) xw[sw] = 0 !== dw.pixels[4 * sw + 3] ? 1 : 0;
+                    width: mm.width
+                  }, bm);
+                  if (null === Hm || !(0, Fm.d)(Hm.pixels)) return null;
+                  const Um = new Uint8Array(Hm.cols * Hm.rows);
+                  for (let dm = 0; dm < Um.length; dm++) Um[dm] = 0 !== Hm.pixels[4 * dm + 3] ? 1 : 0;
                   return {
-                    cols: dw.cols,
-                    rows: dw.rows,
-                    drawn: xw
+                    cols: Hm.cols,
+                    rows: Hm.rows,
+                    drawn: Um
                   }
-                }(xw) : null;
-              null !== sw ? Ew = sw : ww > 1 && !Vw && dw(ww - 1)
+                }(Um) : null;
+              null !== dm ? qm = dm : mm > 1 && !sm && Hm(mm - 1)
             }))
           };
-          dw(Mw)
+          Hm(Im)
         },
-        hitMask: () => Ew,
+        hitMask: () => qm,
         close: () => {
-          var ww;
-          Vw = !0, null === (ww = Jw) || void 0 === ww || ww(), mw.close()
+          var mm;
+          sm = !0, null === (mm = Xm) || void 0 === mm || mm(), am.close()
         }
       }
     }
   },
-  42123: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => sw,
-      h: () => Kw,
-      j: () => vw
+  42364: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => dm,
+      e: () => xm,
+      i: () => Dm
     });
-    const sw = 4e5,
-      Kw = 16e5,
-      ow = 2;
+    const dm = 4e5,
+      xm = 16e5,
+      Am = 2;
 
-    function vw(ww, dw, xw) {
-      let [Kw, vw] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ww, dw], Ow = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : sw, Ww = Math.min(Number.isFinite(xw) && xw > 0 ? xw : 1, ow);
-      const Sw = Math.max(0, Kw, ww) * Math.max(0, vw, dw) * Ww * Ww;
-      return Sw > Ow && (Ww *= Math.sqrt(Ow / Sw)), [Math.max(1, Math.floor(Math.max(0, ww) * Ww)), Math.max(1, Math.floor(Math.max(0, dw) * Ww))]
+    function Dm(mm, Hm, Um) {
+      let [xm, Dm] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [mm, Hm], Bm = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : dm, Pm = Math.min(Number.isFinite(Um) && Um > 0 ? Um : 1, Am);
+      const Lm = Math.max(0, xm, mm) * Math.max(0, Dm, Hm) * Pm * Pm;
+      return Lm > Bm && (Pm *= Math.sqrt(Bm / Lm)), [Math.max(1, Math.floor(Math.max(0, mm) * Pm)), Math.max(1, Math.floor(Math.max(0, Hm) * Pm))]
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

@@ -1,368 +1,368 @@
 export const id = 131;
 export const ids = [131];
 export const modules = {
-  10761: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => Yw,
-      i: () => tw,
-      m: () => Vw,
-      o: () => Dw,
-      p: () => Mw
+  10847: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => Rm,
+      e: () => lm,
+      h: () => sm,
+      j: () => km,
+      n: () => Im
     });
-    var sw = xw(1412),
-      Kw = xw.n(sw),
-      ow = xw(1567),
-      vw = xw(2877),
-      Ow = xw(1943),
-      Ww = xw(3765),
-      Sw = xw(2797),
-      Cw = xw(10769),
-      Hw = xw(10777),
-      bw = xw(10784),
-      mw = xw(1446);
+    var dm = Um(1319),
+      xm = Um.n(dm),
+      Am = Um(1471),
+      Dm = Um(2755),
+      Bm = Um(1844),
+      Pm = Um(3734),
+      Lm = Um(2660),
+      Fm = Um(10854),
+      hm = Um(10858),
+      bm = Um(10866),
+      am = Um(1361);
 
-    function Dw(ww) {
-      var dw;
+    function km(mm) {
+      var Hm;
       let {
-        report: xw,
-        group: sw
-      } = ww;
-      const Kw = null === (dw = xw.teamLabels) || void 0 === dw ? void 0 : dw[sw.team];
-      return (0, mw.jsxs)("span", {
+        report: Um,
+        group: dm
+      } = mm;
+      const xm = null === (Hm = Um.teamLabels) || void 0 === Hm ? void 0 : Hm[dm.team];
+      return (0, am.jsxs)("span", {
         className: "PostMatchTeamName SmallTextBold",
         style: {
-          "--teamColour": null === sw.colour ? void 0 : (0, bw.d)(sw.colour)
+          "--teamColour": null === dm.colour ? void 0 : (0, bm.b)(dm.colour)
         },
-        children: [void 0 !== Kw && (0, mw.jsx)(Sw.c, {
-          text: Kw
-        }), void 0 === Kw && sw.team]
+        children: [void 0 !== xm && (0, am.jsx)(Lm.d, {
+          text: xm
+        }), void 0 === xm && dm.team]
       })
     }
 
-    function Yw(ww) {
+    function Rm(mm) {
       let {
-        row: dw
-      } = ww;
+        row: Hm
+      } = mm;
       const {
-        t: xw
-      } = (0, ow.I)();
-      return dw.isMvp || dw.isSvp ? (0, mw.jsx)("span", {
-        className: Kw()("PostMatchTag", dw.isMvp ? "Tag-mvp" : "Tag-svp"),
-        children: xw(dw.isMvp ? "postMatch:mvp" : "postMatch:svp")
+        t: Um
+      } = (0, Am.I)();
+      return Hm.isMvp || Hm.isSvp ? (0, am.jsx)("span", {
+        className: xm()("PostMatchTag", Hm.isMvp ? "Tag-mvp" : "Tag-svp"),
+        children: Um(Hm.isMvp ? "postMatch:mvp" : "postMatch:svp")
       }) : null
     }
 
-    function tw(ww) {
+    function lm(mm) {
       let {
-        row: dw
-      } = ww;
+        row: Hm
+      } = mm;
       const {
-        t: xw
-      } = (0, ow.I)();
-      return !0 !== dw.left ? null : (0, mw.jsx)("span", {
+        t: Um
+      } = (0, Am.I)();
+      return !0 !== Hm.left ? null : (0, am.jsx)("span", {
         className: "PostMatchTag Tag-left",
-        children: xw("postMatch:left")
+        children: Um("postMatch:left")
       })
     }
 
-    function Mw(ww) {
+    function Im(mm) {
       let {
-        row: dw
-      } = ww;
+        row: Hm
+      } = mm;
       const {
-        t: xw
-      } = (0, ow.I)();
-      return dw.isViewer ? (0, mw.jsx)("span", {
+        t: Um
+      } = (0, Am.I)();
+      return Hm.isViewer ? (0, am.jsx)("span", {
         className: "PostMatchTag Tag-you",
-        children: xw("postMatch:you")
+        children: Um("postMatch:you")
       }) : null
     }
-    const nw = 6;
+    const Nm = 6;
 
-    function Vw(ww) {
+    function sm(mm) {
       let {
-        view: dw,
-        lobbyOutfits: xw
-      } = ww;
-      const sw = dw.groups.flatMap((ww => {
-        if (dw.report.teams || ww.rows.length <= nw) return [{
-          key: ww.team,
-          group: ww
+        view: Hm,
+        lobbyOutfits: Um
+      } = mm;
+      const dm = Hm.groups.flatMap((mm => {
+        if (Hm.report.teams || mm.rows.length <= Nm) return [{
+          key: mm.team,
+          group: mm
         }];
-        const xw = Math.ceil(ww.rows.length / 2);
+        const Um = Math.ceil(mm.rows.length / 2);
         return [{
-          key: `${ww.team}-1`,
+          key: `${mm.team}-1`,
           group: {
-            ...ww,
-            rows: ww.rows.slice(0, xw)
+            ...mm,
+            rows: mm.rows.slice(0, Um)
           }
         }, {
-          key: `${ww.team}-2`,
+          key: `${mm.team}-2`,
           group: {
-            ...ww,
-            rows: ww.rows.slice(xw)
+            ...mm,
+            rows: mm.rows.slice(Um)
           }
         }]
       }));
-      return (0, mw.jsx)("div", {
-        className: Kw()("PostMatchScoreboard", {
-          SingleTable: 1 === sw.length
+      return (0, am.jsx)("div", {
+        className: xm()("PostMatchScoreboard", {
+          SingleTable: 1 === dm.length
         }),
-        children: sw.map((ww => (0, mw.jsx)(Iw, {
-          view: dw,
-          group: ww.group,
-          lobbyOutfits: xw
-        }, ww.key)))
+        children: dm.map((mm => (0, am.jsx)(pm, {
+          view: Hm,
+          group: mm.group,
+          lobbyOutfits: Um
+        }, mm.key)))
       })
     }
 
-    function Iw(ww) {
-      var dw;
+    function pm(mm) {
+      var Hm;
       let {
-        view: xw,
-        group: sw,
-        lobbyOutfits: Sw
-      } = ww;
+        view: Um,
+        group: dm,
+        lobbyOutfits: Lm
+      } = mm;
       const {
-        t: bw
-      } = (0, ow.I)(), nw = (0, vw.f)("players", Cw.d), Vw = Sw ? nw : Cw.d, {
-        columns: Iw
-      } = xw.report, Nw = !xw.report.teams;
-      return (0, mw.jsxs)("table", {
-        className: Kw()("PostMatchTable", {
-          Won: sw.won
+        t: bm
+      } = (0, Am.I)(), Nm = (0, Dm.c)("players", Fm.b), sm = Lm ? Nm : Fm.b, {
+        columns: pm
+      } = Um.report, Mm = !Um.report.teams;
+      return (0, am.jsxs)("table", {
+        className: xm()("PostMatchTable", {
+          Won: dm.won
         }),
         style: {
-          "--teamColour": null !== (dw = sw.colour) && void 0 !== dw ? dw : void 0
+          "--teamColour": null !== (Hm = dm.colour) && void 0 !== Hm ? Hm : void 0
         },
-        children: [(0, mw.jsx)("thead", {
-          children: (0, mw.jsxs)("tr", {
-            children: [(0, mw.jsxs)("th", {
+        children: [(0, am.jsx)("thead", {
+          children: (0, am.jsxs)("tr", {
+            children: [(0, am.jsxs)("th", {
               className: "PostMatchTableName",
-              children: [Nw && bw("postMatch:player"), !Nw && (0, mw.jsxs)("span", {
+              children: [Mm && bm("postMatch:player"), !Mm && (0, am.jsxs)("span", {
                 className: "PostMatchTableTeam",
-                children: [(0, mw.jsx)(Dw, {
-                  report: xw.report,
-                  group: sw
-                }), sw.won && (0, mw.jsx)(Ow.b, {
+                children: [(0, am.jsx)(km, {
+                  report: Um.report,
+                  group: dm
+                }), dm.won && (0, am.jsx)(Bm.d, {
                   name: "trophy"
                 })]
               })]
-            }), Iw.map((ww => (0, mw.jsx)("th", {
-              children: (0, mw.jsx)(Hw.e, {
-                column: ww
+            }), pm.map((mm => (0, am.jsx)("th", {
+              children: (0, am.jsx)(hm.e, {
+                column: mm
               })
-            }, ww.key)))]
+            }, mm.key)))]
           })
-        }), (0, mw.jsx)("tbody", {
-          children: sw.rows.map((ww => {
-            const dw = (0, Cw.n)(ww, Vw.byId);
-            return (0, mw.jsxs)("tr", {
-              className: Kw()({
-                IsLocal: ww.isLocal,
-                Won: ww.won,
-                Left: !0 === ww.left
+        }), (0, am.jsx)("tbody", {
+          children: dm.rows.map((mm => {
+            const Hm = (0, Fm.r)(mm, sm.byId);
+            return (0, am.jsxs)("tr", {
+              className: xm()({
+                IsLocal: mm.isLocal,
+                Won: mm.won,
+                Left: !0 === mm.left
               }),
-              children: [(0, mw.jsx)("td", {
+              children: [(0, am.jsx)("td", {
                 className: "PostMatchTableName",
-                children: (0, mw.jsxs)("div", {
+                children: (0, am.jsxs)("div", {
                   className: "PostMatchTablePlayer",
-                  children: [Nw && (0, mw.jsx)("span", {
+                  children: [Mm && (0, am.jsx)("span", {
                     className: "PostMatchTablePlace",
-                    children: (0, Cw.m)(ww)
-                  }), (0, mw.jsx)("span", {
+                    children: (0, Fm.p)(mm)
+                  }), (0, am.jsx)("span", {
                     className: "PostMatchTableAvatar",
-                    children: dw && (0, mw.jsx)(Ww.e, {
-                      cosmetics: dw
+                    children: Hm && (0, am.jsx)(Pm.c, {
+                      cosmetics: Hm
                     })
-                  }), (0, mw.jsx)("span", {
+                  }), (0, am.jsx)("span", {
                     className: "PostMatchTablePlayerName",
-                    children: ww.name
-                  }), (0, mw.jsx)(Mw, {
-                    row: ww
-                  }), (0, mw.jsx)(Yw, {
-                    row: ww
-                  }), (0, mw.jsx)(tw, {
-                    row: ww
+                    children: mm.name
+                  }), (0, am.jsx)(Im, {
+                    row: mm
+                  }), (0, am.jsx)(Rm, {
+                    row: mm
+                  }), (0, am.jsx)(lm, {
+                    row: mm
                   })]
                 })
-              }), Iw.map((dw => {
-                var xw;
-                return (0, mw.jsx)("td", {
-                  children: null !== (xw = ww.stats[dw.key]) && void 0 !== xw ? xw : 0
-                }, dw.key)
+              }), pm.map((Hm => {
+                var Um;
+                return (0, am.jsx)("td", {
+                  children: null !== (Um = mm.stats[Hm.key]) && void 0 !== Um ? Um : 0
+                }, Hm.key)
               }))]
-            }, ww.index)
+            }, mm.index)
           }))
         })]
       })
     }
   },
-  10777: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => Ww
+  10858: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Pm
     });
-    var sw = xw(1943),
-      Kw = xw(2991),
-      ow = xw(2797),
-      vw = xw(1446);
+    var dm = Um(1844),
+      xm = Um(2888),
+      Am = Um(2660),
+      Dm = Um(1361);
 
-    function Ow(ww) {
+    function Bm(mm) {
       let {
-        column: dw
-      } = ww;
-      const xw = dw.icon;
-      return void 0 === xw ? null : "item" in xw ? (0, vw.jsx)("span", {
+        column: Hm
+      } = mm;
+      const Um = Hm.icon;
+      return void 0 === Um ? null : "item" in Um ? (0, Dm.jsx)("span", {
         className: "PostMatchStatIcon PostMatchItemIcon",
-        children: (0, vw.jsx)(Kw.e, {
-          itemName: xw.item,
+        children: (0, Dm.jsx)(xm.c, {
+          itemName: Um.item,
           amount: 0
         })
-      }) : (0, vw.jsx)(sw.b, {
+      }) : (0, Dm.jsx)(dm.d, {
         className: "PostMatchStatIcon",
-        name: xw.icon
+        name: Um.icon
       })
     }
 
-    function Ww(ww) {
+    function Pm(mm) {
       let {
-        column: dw
-      } = ww;
-      return (0, vw.jsxs)("span", {
+        column: Hm
+      } = mm;
+      return (0, Dm.jsxs)("span", {
         className: "PostMatchStatLabel",
-        children: [(0, vw.jsx)(Ow, {
-          column: dw
-        }), (0, vw.jsx)("span", {
+        children: [(0, Dm.jsx)(Bm, {
+          column: Hm
+        }), (0, Dm.jsx)("span", {
           className: "PostMatchStatName",
-          children: (0, vw.jsx)(ow.c, {
-            text: dw.label
+          children: (0, Dm.jsx)(Am.d, {
+            text: Hm.label
           })
         })]
       })
     }
   },
-  10756: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => tw,
-      e: () => Mw
+  10844: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => lm,
+      e: () => Im
     });
-    var sw = xw(10761),
-      Kw = xw(66),
-      ow = xw(1412),
-      vw = xw.n(ow),
-      Ow = xw(2877),
-      Ww = xw(1943),
-      Sw = xw(3765),
-      Cw = xw(2797),
-      Hw = xw(10769),
-      bw = xw(10777),
-      mw = xw(2470),
-      Dw = xw(1446);
+    var dm = Um(10847),
+      xm = Um(50),
+      Am = Um(1319),
+      Dm = Um.n(Am),
+      Bm = Um(2755),
+      Pm = Um(1844),
+      Lm = Um(3734),
+      Fm = Um(2660),
+      hm = Um(10854),
+      bm = Um(10858),
+      am = Um(2333),
+      km = Um(1361);
 
-    function Yw(ww) {
+    function Rm(mm) {
       let {
-        view: dw,
-        lobbyOutfits: xw
-      } = ww;
-      const ow = (0, Ow.f)("players", Hw.d),
-        Yw = xw ? ow : Hw.d,
-        tw = dw.advanced,
-        [Mw, nw] = (0, Kw.useState)((() => new Set)),
-        Vw = dw.groups.flatMap((ww => ww.rows)),
-        Iw = (0, Kw.useRef)(null),
+        view: Hm,
+        lobbyOutfits: Um
+      } = mm;
+      const Am = (0, Bm.c)("players", hm.b),
+        Rm = Um ? Am : hm.b,
+        lm = Hm.advanced,
+        [Im, Nm] = (0, xm.useState)((() => new Set)),
+        sm = Hm.groups.flatMap((mm => mm.rows)),
+        pm = (0, xm.useRef)(null),
         {
-          after: Nw
-        } = (0, mw.e)(Iw, "x");
-      return (0, Dw.jsx)("div", {
-        ref: Iw,
-        className: vw()("PostMatchAdvanced", {
-          MoreRight: Nw
+          after: Mm
+        } = (0, am.l)(pm, "x");
+      return (0, km.jsx)("div", {
+        ref: pm,
+        className: Dm()("PostMatchAdvanced", {
+          MoreRight: Mm
         }),
-        children: (0, Dw.jsxs)("table", {
+        children: (0, km.jsxs)("table", {
           className: "PostMatchAdvancedTable",
-          children: [(0, Dw.jsx)("thead", {
-            children: (0, Dw.jsxs)("tr", {
-              children: [(0, Dw.jsx)("th", {
+          children: [(0, km.jsx)("thead", {
+            children: (0, km.jsxs)("tr", {
+              children: [(0, km.jsx)("th", {
                 className: "PostMatchAdvancedCorner"
-              }), Vw.map((ww => {
-                var dw;
-                const xw = (0, Hw.n)(ww, Yw.byId);
-                return (0, Dw.jsxs)("th", {
-                  className: vw()("PostMatchAdvancedPlayer", {
-                    IsLocal: ww.isLocal,
-                    Left: !0 === ww.left
+              }), sm.map((mm => {
+                var Hm;
+                const Um = (0, hm.r)(mm, Rm.byId);
+                return (0, km.jsxs)("th", {
+                  className: Dm()("PostMatchAdvancedPlayer", {
+                    IsLocal: mm.isLocal,
+                    Left: !0 === mm.left
                   }),
                   style: {
-                    "--teamColour": null !== (dw = ww.colour) && void 0 !== dw ? dw : void 0
+                    "--teamColour": null !== (Hm = mm.colour) && void 0 !== Hm ? Hm : void 0
                   },
-                  children: [(0, Dw.jsx)("span", {
+                  children: [(0, km.jsx)("span", {
                     className: "PostMatchAdvancedAvatar",
-                    children: xw && (0, Dw.jsx)(Sw.e, {
-                      cosmetics: xw
+                    children: Um && (0, km.jsx)(Lm.c, {
+                      cosmetics: Um
                     })
-                  }), (0, Dw.jsx)("span", {
+                  }), (0, km.jsx)("span", {
                     className: "PostMatchAdvancedName",
-                    children: ww.name
-                  }), (0, Dw.jsx)(sw.p, {
-                    row: ww
-                  }), (0, Dw.jsx)(sw.e, {
-                    row: ww
-                  }), (0, Dw.jsx)(sw.i, {
-                    row: ww
+                    children: mm.name
+                  }), (0, km.jsx)(dm.n, {
+                    row: mm
+                  }), (0, km.jsx)(dm.c, {
+                    row: mm
+                  }), (0, km.jsx)(dm.e, {
+                    row: mm
                   })]
-                }, ww.index)
+                }, mm.index)
               }))]
             })
-          }), (0, Dw.jsx)("tbody", {
-            children: tw.map((ww => {
-              const dw = Mw.has(ww.key);
-              return (0, Dw.jsxs)(Kw.Fragment, {
-                children: [(0, Dw.jsx)("tr", {
+          }), (0, km.jsx)("tbody", {
+            children: lm.map((mm => {
+              const Hm = Im.has(mm.key);
+              return (0, km.jsxs)(xm.Fragment, {
+                children: [(0, km.jsx)("tr", {
                   className: "PostMatchAdvancedSection",
-                  children: (0, Dw.jsx)("th", {
-                    colSpan: Vw.length + 1,
-                    children: (0, Dw.jsxs)("button", {
+                  children: (0, km.jsx)("th", {
+                    colSpan: sm.length + 1,
+                    children: (0, km.jsxs)("button", {
                       type: "button",
                       className: "PostMatchAdvancedSectionToggle SmallTextBold",
-                      "aria-expanded": !dw,
+                      "aria-expanded": !Hm,
                       onClick: () => {
-                        const xw = new Set(Mw);
-                        dw ? xw.delete(ww.key) : xw.add(ww.key), nw(xw)
+                        const Um = new Set(Im);
+                        Hm ? Um.delete(mm.key) : Um.add(mm.key), Nm(Um)
                       },
-                      children: [(0, Dw.jsx)(Ww.b, {
+                      children: [(0, km.jsx)(Pm.d, {
                         name: "angle-down",
-                        className: vw()("PostMatchAdvancedChevron", {
-                          Folded: dw
+                        className: Dm()("PostMatchAdvancedChevron", {
+                          Folded: Hm
                         })
-                      }), (0, Dw.jsx)(Cw.c, {
-                        text: ww.label
+                      }), (0, km.jsx)(Fm.d, {
+                        text: mm.label
                       })]
                     })
                   })
-                }), !dw && ww.columns.map((ww => (0, Dw.jsxs)("tr", {
-                  children: [(0, Dw.jsx)("th", {
+                }), !Hm && mm.columns.map((mm => (0, km.jsxs)("tr", {
+                  children: [(0, km.jsx)("th", {
                     className: "PostMatchAdvancedStat",
-                    children: (0, Dw.jsx)(bw.e, {
-                      column: ww
+                    children: (0, km.jsx)(bm.e, {
+                      column: mm
                     })
-                  }), Vw.map((dw => {
-                    var xw;
-                    return (0, Dw.jsx)("td", {
-                      className: vw()({
-                        IsLocal: dw.isLocal,
-                        Left: !0 === dw.left
+                  }), sm.map((Hm => {
+                    var Um;
+                    return (0, km.jsx)("td", {
+                      className: Dm()({
+                        IsLocal: Hm.isLocal,
+                        Left: !0 === Hm.left
                       }),
-                      children: (null !== (xw = dw.stats[ww.key]) && void 0 !== xw ? xw : 0).toLocaleString()
-                    }, dw.index)
+                      children: (null !== (Um = Hm.stats[mm.key]) && void 0 !== Um ? Um : 0).toLocaleString()
+                    }, Hm.index)
                   }))]
-                }, ww.key)))]
-              }, ww.key)
+                }, mm.key)))]
+              }, mm.key)
             }))
           })]
         })
       })
     }
-    const tw = {
+    const lm = {
       victory: "postMatch:victory",
       defeat: "postMatch:defeat",
       draw: "postMatch:draw",
@@ -370,99 +370,99 @@ export const modules = {
       over: "postMatch:matchOver"
     };
 
-    function Mw(ww) {
+    function Im(mm) {
       let {
-        report: dw,
-        view: xw,
-        advancedOpen: Kw,
-        lobbyOutfits: ow = !0
-      } = ww;
-      return (0, Dw.jsxs)("div", {
+        report: Hm,
+        view: Um,
+        advancedOpen: xm,
+        lobbyOutfits: Am = !0
+      } = mm;
+      return (0, km.jsxs)("div", {
         className: "PostMatchBody",
-        children: [Kw && (0, Dw.jsx)(Yw, {
-          view: xw,
-          lobbyOutfits: ow
-        }), !Kw && dw.columns.length > 0 && (0, Dw.jsx)(sw.m, {
-          view: xw,
-          lobbyOutfits: ow
+        children: [xm && (0, km.jsx)(Rm, {
+          view: Um,
+          lobbyOutfits: Am
+        }), !xm && Hm.columns.length > 0 && (0, km.jsx)(dm.h, {
+          view: Um,
+          lobbyOutfits: Am
         })]
       })
     }
   },
-  10769: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Hw,
-      e: () => tw,
-      f: () => bw,
-      g: () => Ow,
-      k: () => Sw,
-      m: () => Cw,
-      n: () => mw,
-      q: () => Mw,
-      s: () => Yw,
-      t: () => vw
+  10854: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => hm,
+      e: () => lm,
+      h: () => bm,
+      j: () => Bm,
+      n: () => Lm,
+      p: () => Fm,
+      r: () => am,
+      u: () => Im,
+      v: () => Rm,
+      y: () => Dm
     });
-    var sw = xw(161),
-      Kw = xw(7809);
-    const ow = 4;
+    var dm = Um(151),
+      xm = Um(7828);
+    const Am = 4;
 
-    function vw(ww) {
-      return Math.min(ww.winners.length, ow)
+    function Dm(mm) {
+      return Math.min(mm.winners.length, Am)
     }
 
-    function Ow(ww, dw) {
-      var xw;
-      let Kw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const ow = new Set(ww.winnerIndices),
-        vw = new Set(ww.svpIndices),
-        Ow = ww.players.map(((xw, Ow) => {
-          var Ww;
+    function Bm(mm, Hm) {
+      var Um;
+      let xm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Am = new Set(mm.winnerIndices),
+        Dm = new Set(mm.svpIndices),
+        Bm = mm.players.map(((Um, Bm) => {
+          var Pm;
           return {
-            ...xw,
-            index: Ow,
-            isLocal: null !== dw && xw.id === dw,
-            isViewer: null !== Kw && Kw !== dw && xw.id === Kw,
-            won: ow.has(Ow),
-            isMvp: ww.mvpIndex === Ow,
-            isSvp: vw.has(Ow),
-            colour: ww.teams && null !== xw.team && null !== (Ww = (0, sw.gb)(xw.team)) && void 0 !== Ww ? Ww : null
+            ...Um,
+            index: Bm,
+            isLocal: null !== Hm && Um.id === Hm,
+            isViewer: null !== xm && xm !== Hm && Um.id === xm,
+            won: Am.has(Bm),
+            isMvp: mm.mvpIndex === Bm,
+            isSvp: Dm.has(Bm),
+            colour: mm.teams && null !== Um.team && null !== (Pm = (0, dm.$)(Um.team)) && void 0 !== Pm ? Pm : null
           }
         })),
-        Sw = null !== (xw = Ow.find((ww => ww.isLocal))) && void 0 !== xw ? xw : null,
-        Cw = ww.teams ? function(ww) {
-          const dw = new Map;
-          for (const sw of ww) {
-            var xw;
-            const ww = null !== (xw = sw.team) && void 0 !== xw ? xw : "";
-            let Kw = dw.get(ww);
-            void 0 === Kw && (Kw = {
-              team: ww,
-              colour: sw.colour,
+        Lm = null !== (Um = Bm.find((mm => mm.isLocal))) && void 0 !== Um ? Um : null,
+        Fm = mm.teams ? function(mm) {
+          const Hm = new Map;
+          for (const dm of mm) {
+            var Um;
+            const mm = null !== (Um = dm.team) && void 0 !== Um ? Um : "";
+            let xm = Hm.get(mm);
+            void 0 === xm && (xm = {
+              team: mm,
+              colour: dm.colour,
               won: !1,
               rows: []
-            }, dw.set(ww, Kw)), Kw.won ||= sw.won, Kw.rows.push(sw)
+            }, Hm.set(mm, xm)), xm.won ||= dm.won, xm.rows.push(dm)
           }
-          return [...dw.values()]
-        }(Ow) : [{
+          return [...Hm.values()]
+        }(Bm) : [{
           team: "",
           colour: null,
           won: !1,
-          rows: Ow
+          rows: Bm
         }];
       return {
-        report: ww,
-        result: Ww(ww, Sw),
-        rows: Ow,
-        local: Sw,
-        groups: Cw,
-        winners: Ow.filter((ww => ww.won && !0 !== ww.left)),
-        winningGroup: ww.teams ? Cw.find((ww => ww.won)) : void 0,
-        advanced: Dw(ww, Ow)
+        report: mm,
+        result: Pm(mm, Lm),
+        rows: Bm,
+        local: Lm,
+        groups: Fm,
+        winners: Bm.filter((mm => mm.won && !0 !== mm.left)),
+        winningGroup: mm.teams ? Fm.find((mm => mm.won)) : void 0,
+        advanced: km(mm, Bm)
       }
     }
 
-    function Ww(ww, dw) {
-      switch (ww.outcome) {
+    function Pm(mm, Hm) {
+      switch (mm.outcome) {
         case "coop":
           return "coop";
         case "draw":
@@ -470,108 +470,108 @@ export const modules = {
         case "noWinner":
           return "over";
         case "teamWin":
-          return null === dw ? "over" : dw.won ? "victory" : "defeat"
+          return null === Hm ? "over" : Hm.won ? "victory" : "defeat"
       }
     }
 
-    function Sw(ww) {
-      return ww.players.some((ww => null !== ww.place))
+    function Lm(mm) {
+      return mm.players.some((mm => null !== mm.place))
     }
 
-    function Cw(ww) {
-      var dw;
-      return !0 === ww.left ? ww.index + 1 : null !== (dw = ww.place) && void 0 !== dw ? dw : ww.index + 1
+    function Fm(mm) {
+      var Hm;
+      return !0 === mm.left ? mm.index + 1 : null !== (Hm = mm.place) && void 0 !== Hm ? Hm : mm.index + 1
     }
-    const Hw = {
+    const hm = {
       ids: [],
       byId: {},
       localId: null
     };
 
-    function bw(ww, dw) {
-      var xw, sw;
-      const ow = null === (xw = dw[ww.id]) || void 0 === xw ? void 0 : xw.cosmetics;
-      return ow ? Object.entries((0, Kw.q)(ow)) : null !== (sw = ww.cosmetics) && void 0 !== sw ? sw : []
+    function bm(mm, Hm) {
+      var Um, dm;
+      const Am = null === (Um = Hm[mm.id]) || void 0 === Um ? void 0 : Um.cosmetics;
+      return Am ? Object.entries((0, xm.j)(Am)) : null !== (dm = mm.cosmetics) && void 0 !== dm ? dm : []
     }
 
-    function mw(ww, dw) {
-      var xw;
-      const sw = null === (xw = dw[ww.id]) || void 0 === xw ? void 0 : xw.cosmetics;
-      return sw || (void 0 !== ww.cosmetics ? Object.fromEntries(ww.cosmetics) : void 0)
+    function am(mm, Hm) {
+      var Um;
+      const dm = null === (Um = Hm[mm.id]) || void 0 === Um ? void 0 : Um.cosmetics;
+      return dm || (void 0 !== mm.cosmetics ? Object.fromEntries(mm.cosmetics) : void 0)
     }
 
-    function Dw(ww, dw) {
-      return ww.advanced.map((ww => ({
-        ...ww,
-        columns: ww.columns.filter((ww => dw.some((dw => {
-          var xw;
-          return 0 !== (null !== (xw = dw.stats[ww.key]) && void 0 !== xw ? xw : 0)
+    function km(mm, Hm) {
+      return mm.advanced.map((mm => ({
+        ...mm,
+        columns: mm.columns.filter((mm => Hm.some((Hm => {
+          var Um;
+          return 0 !== (null !== (Um = Hm.stats[mm.key]) && void 0 !== Um ? Um : 0)
         }))))
-      }))).filter((ww => ww.columns.length > 0))
+      }))).filter((mm => mm.columns.length > 0))
     }
 
-    function Yw(ww) {
-      var dw;
-      const xw = null === (dw = ww.winningGroup) || void 0 === dw ? void 0 : dw.rows;
-      return ww.groups.every((ww => 1 === ww.rows.length)) && 1 === (null === xw || void 0 === xw ? void 0 : xw.length) && !0 !== xw[0].left ? xw[0] : void 0
+    function Rm(mm) {
+      var Hm;
+      const Um = null === (Hm = mm.winningGroup) || void 0 === Hm ? void 0 : Hm.rows;
+      return mm.groups.every((mm => 1 === mm.rows.length)) && 1 === (null === Um || void 0 === Um ? void 0 : Um.length) && !0 !== Um[0].left ? Um[0] : void 0
     }
-    const tw = 3e3;
+    const lm = 3e3;
 
-    function Mw(ww) {
-      return "coop" !== ww.outcome
+    function Im(mm) {
+      return "coop" !== mm.outcome
     }
   },
-  10784: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Ww,
-      h: () => Sw
+  10866: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => Pm,
+      e: () => Lm
     });
-    var sw = xw(8553);
-    const Kw = "#35436e",
-      ow = 3,
-      vw = "#35436e",
-      Ow = 4.5;
+    var dm = Um(8607);
+    const xm = "#35436e",
+      Am = 3,
+      Dm = "#35436e",
+      Bm = 4.5;
 
-    function Ww(ww) {
-      return Cw(ww, Kw, ow)
+    function Pm(mm) {
+      return Fm(mm, xm, Am)
     }
 
-    function Sw(ww) {
-      return Cw(ww, vw, Ow)
+    function Lm(mm) {
+      return Fm(mm, Dm, Bm)
     }
 
-    function Cw(ww, dw, xw) {
-      const Kw = Hw((0, sw.e)(dw)),
-        ow = ww => {
-          return dw = Hw(ww), sw = Kw, (Math.max(dw, sw) + .05) / (Math.min(dw, sw) + .05) >= xw;
-          var dw, sw
+    function Fm(mm, Hm, Um) {
+      const xm = hm((0, dm.d)(Hm)),
+        Am = mm => {
+          return Hm = hm(mm), dm = xm, (Math.max(Hm, dm) + .05) / (Math.min(Hm, dm) + .05) >= Um;
+          var Hm, dm
         },
-        vw = (0, sw.e)(ww);
-      if (ow(vw)) return ww;
-      for (let Ow = 5; Ow < 100; Ow += 5) {
-        const ww = (0, sw.e)((0, sw.i)(vw.map((ww => ww + (255 - ww) * Ow / 100))));
-        if (ow(ww)) return (0, sw.i)(ww)
+        Dm = (0, dm.d)(mm);
+      if (Am(Dm)) return mm;
+      for (let Bm = 5; Bm < 100; Bm += 5) {
+        const mm = (0, dm.d)((0, dm.h)(Dm.map((mm => mm + (255 - mm) * Bm / 100))));
+        if (Am(mm)) return (0, dm.h)(mm)
       }
       return "#ffffff"
     }
 
-    function Hw(ww) {
-      const [dw, xw, sw] = ww.map((ww => {
-        const dw = ww / 255;
-        return dw <= .03928 ? dw / 12.92 : ((dw + .055) / 1.055) ** 2.4
+    function hm(mm) {
+      const [Hm, Um, dm] = mm.map((mm => {
+        const Hm = mm / 255;
+        return Hm <= .03928 ? Hm / 12.92 : ((Hm + .055) / 1.055) ** 2.4
       }));
-      return .2126 * dw + .7152 * xw + .0722 * sw
+      return .2126 * Hm + .7152 * Um + .0722 * dm
     }
   },
-  10813: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => vw,
-      g: () => ow
+  10905: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => Dm,
+      d: () => Am
     });
-    var sw = xw(10795);
-    let Kw = {
+    var dm = Um(10885);
+    let xm = {
       open: async () => {
-        throw new Error(sw.c.viewerLoadFailed.text)
+        throw new Error(dm.c.viewerLoadFailed.text)
       },
       replayKey: () => (console.warn("No game client has loaded to save a replay from"), null),
       encode: async () => null,
@@ -579,25 +579,25 @@ export const modules = {
       markSaved: () => {}
     };
 
-    function ow(ww) {
-      Kw = ww
+    function Am(mm) {
+      xm = mm
     }
 
-    function vw() {
-      return Kw
+    function Dm() {
+      return xm
     }
   },
-  10795: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => vw,
-      d: () => Sw,
-      e: () => Cw,
-      g: () => Ww
+  10885: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => Dm,
+      g: () => Lm,
+      j: () => Fm,
+      l: () => Pm
     });
-    var sw = xw(17);
-    const Kw = 1500,
-      ow = 1e3,
-      vw = {
+    var dm = Um(17);
+    const xm = 1500,
+      Am = 1e3,
+      Dm = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -706,39 +706,39 @@ export const modules = {
           type: "Error"
         }
       },
-      Ow = new Set(Object.values(vw).filter((ww => "Error" === ww.type)).map((ww => ww.text)));
+      Bm = new Set(Object.values(Dm).filter((mm => "Error" === mm.type)).map((mm => mm.text)));
 
-    function Ww(ww) {
-      return ww instanceof Error && Ow.has(ww.message) ? ww.message : void 0
+    function Pm(mm) {
+      return mm instanceof Error && Bm.has(mm.message) ? mm.message : void 0
     }
 
-    function Sw(ww) {
-      sw.m.Mb("hideBottomMessage", ww.text)
+    function Lm(mm) {
+      dm.l.Oh("hideBottomMessage", mm.text)
     }
 
-    function Cw(ww) {
-      var dw;
-      const xw = null !== (dw = ww.timeoutMs) && void 0 !== dw ? dw : "Error" === ww.type ? Kw : ow;
-      sw.m.Mb("showBottomMessage", {
-        message: ww.text,
-        timeoutLength: xw,
-        type: ww.type
+    function Fm(mm) {
+      var Hm;
+      const Um = null !== (Hm = mm.timeoutMs) && void 0 !== Hm ? Hm : "Error" === mm.type ? xm : Am;
+      dm.l.Oh("showBottomMessage", {
+        message: mm.text,
+        timeoutLength: Um,
+        type: mm.type
       })
     }
   },
-  8553: (ww, dw, xw) => {
-    function sw(ww) {
-      return `#${[0,1,2].map((dw=>Math.round(Math.min(255,Math.max(0,ww[dw]))).toString(16).padStart(2,"0"))).join("")}`
+  8607: (mm, Hm, Um) => {
+    function dm(mm) {
+      return `#${[0,1,2].map((Hm=>Math.round(Math.min(255,Math.max(0,mm[Hm]))).toString(16).padStart(2,"0"))).join("")}`
     }
 
-    function Kw(ww) {
-      return [parseInt(ww.slice(1, 3), 16), parseInt(ww.slice(3, 5), 16), parseInt(ww.slice(5, 7), 16)]
+    function xm(mm) {
+      return [parseInt(mm.slice(1, 3), 16), parseInt(mm.slice(3, 5), 16), parseInt(mm.slice(5, 7), 16)]
     }
-    xw.d(dw, {
-      e: () => Kw,
-      i: () => sw
+    Um.d(Hm, {
+      d: () => xm,
+      h: () => dm
     })
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

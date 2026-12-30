@@ -1,177 +1,177 @@
 export const id = 188;
 export const ids = [188];
 export const modules = {
-  10738: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      default: () => Pw
+  10826: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      default: () => Km
     });
-    var sw = xw(66),
-      Kw = xw(2138),
-      ow = xw(2826),
-      vw = xw(1417),
-      Ow = xw(1567),
-      Ww = xw(1943),
-      Sw = xw(2059),
-      Cw = xw(2125),
-      Hw = xw(2053),
-      bw = xw(7950),
-      mw = xw(1473),
-      Dw = xw(3835),
-      Yw = xw(10742),
-      tw = xw(10874),
-      Mw = xw(7943),
-      nw = xw(10877),
-      Vw = xw(3943),
-      Iw = xw(10861),
-      Nw = xw(1446);
+    var dm = Um(50),
+      xm = Um(2008),
+      Am = Um(2704),
+      Dm = Um(1321),
+      Bm = Um(1471),
+      Pm = Um(1844),
+      Lm = Um(1957),
+      Fm = Um(1997),
+      hm = Um(1946),
+      bm = Um(7958),
+      am = Um(1376),
+      km = Um(3815),
+      Rm = Um(10831),
+      lm = Um(10970),
+      Im = Um(7953),
+      Nm = Um(10972),
+      sm = Um(3926),
+      pm = Um(10953),
+      Mm = Um(1361);
 
-    function Pw() {
-      var ww;
+    function Km() {
+      var mm;
       const {
-        t: dw
-      } = (0, Ow.I)(), xw = (0, Cw.useNavigatePreserveSearch)(), Pw = (0, Kw.s)(), {
-        urlId: yw = ""
-      } = (0, Kw.C)(), {
-        userContext: Ew,
-        isUserContextUpdating: fw
-      } = (0, mw.b)(), [Jw, pw] = (0, sw.useState)({
+        t: Hm
+      } = (0, Bm.I)(), Um = (0, Fm.useNavigatePreserveSearch)(), Km = (0, xm.q)(), {
+        urlId: Qm = ""
+      } = (0, xm.A)(), {
+        userContext: qm,
+        isUserContextUpdating: cm
+      } = (0, am.e)(), [Xm, tm] = (0, dm.useState)({
         status: "loading"
-      }), [Tw, Uw] = (0, sw.useState)(0), [iw] = (0, sw.useState)(Date.now);
-      (0, sw.useEffect)((() => {
-        ow.gameBridge.send("leaveGame", {
+      }), [jm, Zm] = (0, dm.useState)(0), [Cm] = (0, dm.useState)(Date.now);
+      (0, dm.useEffect)((() => {
+        Am.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), vw.f.close({
+        }), Dm.d.close({
           gameState: "landingPage"
         })
-      }), [Pw.key]), (0, sw.useEffect)((() => {
-        if (fw) return;
-        let ww = !1;
-        return pw({
+      }), [Km.key]), (0, dm.useEffect)((() => {
+        if (cm) return;
+        let mm = !1;
+        return tm({
           status: "loading"
-        }), Dw.b.get(Ew, {
-          urlId: yw
-        }).then((dw => {
-          ww || pw({
+        }), km.e.get(qm, {
+          urlId: Qm
+        }).then((Hm => {
+          mm || tm({
             status: "loaded",
-            profile: dw
+            profile: Hm
           })
-        }), (dw => {
-          console.warn("Failed to load the profile of a Match history page", dw), ww || pw({
+        }), (Hm => {
+          console.warn("Failed to load the profile of a Match history page", Hm), mm || tm({
             status: "failed"
           })
         })), () => {
-          ww = !0
+          mm = !0
         }
-      }), [yw, Ew, fw, Tw]);
-      const aw = "loaded" !== Jw.status || fw ? null : Jw.profile,
-        Aw = null !== (ww = null === aw || void 0 === aw ? void 0 : aw.player.name) && void 0 !== ww ? ww : null,
-        jw = null !== Aw && Ew.getPlayerName().toLowerCase() === Aw.toLowerCase(),
-        hw = (0, Vw.d)("matchHistory"),
-        qw = (0, sw.useMemo)((() => null === Aw ? null : (0, nw.d)(Ew, {
-          urlId: yw
-        }, jw, hw)), [Aw, yw, Ew, jw, hw]),
-        uw = (0, Mw.e)(Pw.pathname),
-        rw = (0, bw.p)(uw);
-      return (0, Nw.jsxs)(tw.d, {
-        title: dw("matchHistory:title"),
-        owner: null === Aw || jw ? null : Aw,
-        goBack: rw,
-        children: ["failed" === Jw.status && (0, Nw.jsxs)(tw.b, {
-          children: [(0, Nw.jsx)(Ww.b, {
+      }), [Qm, qm, cm, jm]);
+      const nm = "loaded" !== Xm.status || cm ? null : Xm.profile,
+        om = null !== (mm = null === nm || void 0 === nm ? void 0 : nm.player.name) && void 0 !== mm ? mm : null,
+        zm = null !== om && qm.getPlayerName().toLowerCase() === om.toLowerCase(),
+        Jm = (0, sm.f)("matchHistory"),
+        um = (0, dm.useMemo)((() => null === om ? null : (0, Nm.d)(qm, {
+          urlId: Qm
+        }, zm, Jm)), [om, Qm, qm, zm, Jm]),
+        Tm = (0, Im.j)(Km.pathname),
+        em = (0, bm.m)(Tm);
+      return (0, Mm.jsxs)(lm.h, {
+        title: Hm("matchHistory:title"),
+        owner: null === om || zm ? null : om,
+        goBack: em,
+        children: ["failed" === Xm.status && (0, Mm.jsxs)(lm.d, {
+          children: [(0, Mm.jsx)(Pm.d, {
             name: "face-dizzy"
-          }), (0, Nw.jsx)("div", {
-            children: dw("matchHistory:loadFailed")
-          }), (0, Nw.jsx)(Hw.f, {
+          }), (0, Mm.jsx)("div", {
+            children: Hm("matchHistory:loadFailed")
+          }), (0, Mm.jsx)(hm.d, {
             onClick: () => {
-              Uw(Tw + 1)
+              Zm(jm + 1)
             },
-            children: dw("general:tryAgain")
+            children: Hm("general:tryAgain")
           })]
-        }), "failed" !== Jw.status && (null === Aw || null === qw) && (0, Nw.jsx)(tw.b, {
-          children: (0, Nw.jsx)(Sw.b, {})
-        }), null !== Aw && null !== qw && (0, Nw.jsx)(Iw.c, {
-          texts: (0, Yw.d)(dw, Aw, jw),
-          source: qw,
-          now: iw,
-          onOpen: ww => {
-            null !== Aw && null !== qw && (0, Yw.g)({
-              name: Aw,
-              isOwnProfile: jw,
-              source: qw,
+        }), "failed" !== Xm.status && (null === om || null === um) && (0, Mm.jsx)(lm.d, {
+          children: (0, Mm.jsx)(Lm.e, {})
+        }), null !== om && null !== um && (0, Mm.jsx)(pm.b, {
+          texts: (0, Rm.e)(Hm, om, zm),
+          source: um,
+          now: Cm,
+          onOpen: mm => {
+            null !== om && null !== um && (0, Rm.f)({
+              name: om,
+              isOwnProfile: zm,
+              source: um,
               start: {
                 kind: "match",
-                entry: ww
+                entry: mm
               },
-              goTo: xw
+              goTo: Um
             })
           }
-        }, `${yw}:${String(jw)}:${String(hw)}`)]
+        }, `${Qm}:${String(zm)}:${String(Jm)}`)]
       })
     }
   },
-  10874: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Hw,
-      b: () => bw
+  10970: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      h: () => hm,
+      d: () => bm
     });
-    var sw = xw(1412),
-      Kw = xw.n(sw),
-      ow = xw(7883),
-      vw = xw(7886),
-      Ow = xw(1567),
-      Ww = xw(2053),
-      Sw = xw(7656),
-      Cw = xw(1446);
+    var dm = Um(1319),
+      xm = Um.n(dm),
+      Am = Um(7897),
+      Dm = Um(7903),
+      Bm = Um(1471),
+      Pm = Um(1946),
+      Lm = Um(7679),
+      Fm = Um(1361);
 
-    function Hw(ww) {
+    function hm(mm) {
       let {
-        title: dw,
-        owner: xw,
-        goBack: sw,
-        children: Hw
-      } = ww;
+        title: Hm,
+        owner: Um,
+        goBack: dm,
+        children: hm
+      } = mm;
       const {
-        t: bw
-      } = (0, Ow.I)();
-      return (0, Sw.e)(sw), (0, Cw.jsxs)("div", {
-        className: Kw()("MatchListPage", (0, ow.j)()),
-        children: [(0, Cw.jsx)("div", {
+        t: bm
+      } = (0, Bm.I)();
+      return (0, Lm.c)(dm), (0, Fm.jsxs)("div", {
+        className: xm()("MatchListPage", (0, Am.k)()),
+        children: [(0, Fm.jsx)("div", {
           className: "MatchListPageBackground",
-          children: (0, Cw.jsx)("div", {
+          children: (0, Fm.jsx)("div", {
             className: "MatchListPageBackgroundTexture",
             style: {
-              backgroundImage: `url(${vw})`
+              backgroundImage: `url(${Dm})`
             }
           })
-        }), (0, Cw.jsx)("div", {
+        }), (0, Fm.jsx)("div", {
           className: "MatchListPageHeader",
-          children: (0, Cw.jsx)(Ww.c, {
-            onClick: sw,
-            children: bw("general:back")
+          children: (0, Fm.jsx)(Pm.b, {
+            onClick: dm,
+            children: bm("general:back")
           })
-        }), (0, Cw.jsxs)("div", {
+        }), (0, Fm.jsxs)("div", {
           className: "MatchListPageBody",
-          children: [(0, Cw.jsxs)("h1", {
+          children: [(0, Fm.jsxs)("h1", {
             className: "MatchListPageTitle FullyFancyText",
-            children: [dw, null !== xw && (0, Cw.jsx)("span", {
+            children: [Hm, null !== Um && (0, Fm.jsx)("span", {
               className: "MatchListPageOwner SmallTextLight",
-              children: xw
+              children: Um
             })]
-          }), Hw]
+          }), hm]
         })]
       })
     }
 
-    function bw(ww) {
+    function bm(mm) {
       let {
-        children: dw
-      } = ww;
-      return (0, Cw.jsx)("div", {
+        children: Hm
+      } = mm;
+      return (0, Fm.jsx)("div", {
         className: "MatchListPageMessage",
-        children: dw
+        children: Hm
       })
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

@@ -1,20 +1,20 @@
 export const id = 177;
 export const ids = [177];
 export const modules = {
-  43739: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      emptyColumnHeight: () => Vw,
-      loadHeatmapSchematic: () => Iw,
-      readSchematicBlocks: () => Nw
+  44035: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      emptyColumnHeight: () => sm,
+      loadHeatmapSchematic: () => pm,
+      readSchematicBlocks: () => Mm
     });
-    var sw = xw(4251),
-      Kw = xw.n(sw),
-      ow = xw(4209),
-      vw = xw(43742),
-      Ow = xw(952),
-      Ww = xw(10389),
-      Sw = xw(43753);
-    const Cw = [{
+    var dm = Um(4223),
+      xm = Um.n(dm),
+      Am = Um(4191),
+      Dm = Um(44039),
+      Bm = Um(911),
+      Pm = Um(10466),
+      Lm = Um(44052);
+    const Fm = [{
         name: "x",
         type: "int"
       }, {
@@ -24,20 +24,20 @@ export const modules = {
         name: "z",
         type: "int"
       }],
-      Hw = [{
+      hm = [{
         name: "name",
         type: "string"
       }, {
         name: "startOffset",
         type: {
           type: "record",
-          fields: Cw
+          fields: Fm
         }
       }, {
         name: "dimensions",
         type: {
           type: "record",
-          fields: Cw
+          fields: Fm
         }
       }, {
         name: "chunkData",
@@ -45,26 +45,26 @@ export const modules = {
           type: "array",
           items: {
             type: "record",
-            fields: [...Cw, {
+            fields: [...Fm, {
               name: "rle",
               type: "bytes"
             }]
           }
         }
       }],
-      bw = Kw().Type.forSchema({
+      bm = xm().Type.forSchema({
         type: "record",
-        fields: Hw
+        fields: hm
       }),
-      mw = Kw().Type.forSchema({
+      am = xm().Type.forSchema({
         type: "record",
-        fields: [...Hw, {
+        fields: [...hm, {
           name: "blockData",
           type: {
             type: "array",
             items: {
               type: "record",
-              fields: [...Cw, {
+              fields: [...Fm, {
                 name: "data",
                 type: "bytes"
               }]
@@ -74,309 +74,309 @@ export const modules = {
           name: "pasteOffset",
           type: {
             type: "record",
-            fields: Cw
+            fields: Fm
           }
         }]
       }),
-      Dw = 2,
-      Yw = 6,
-      tw = 16,
-      Mw = 4096,
-      nw = Ow.f.Ub,
-      Vw = -2147483648;
-    async function Iw(ww) {
-      const dw = await (0, Sw.b)(),
-        xw = await Nw(new Uint8Array(await ww.arrayBuffer()), (ww => dw.get(ww)));
+      km = 2,
+      Rm = 6,
+      lm = 16,
+      Im = 4096,
+      Nm = Bm.h.Bb,
+      sm = -2147483648;
+    async function pm(mm) {
+      const Hm = await (0, Lm.b)(),
+        Um = await Mm(new Uint8Array(await mm.arrayBuffer()), (mm => Hm.get(mm)));
       return {
-        surface: xw.surface,
-        topDown: yw(xw.columnTops)
+        surface: Um.surface,
+        topDown: Qm(Um.columnTops)
       }
     }
-    async function Nw(ww, dw) {
-      var xw;
-      if (ww.byteLength < 4) throw new Error("The file is too short to be a schematic.");
-      const sw = new DataView(ww.buffer, ww.byteOffset, ww.byteLength).getUint32(0, !0);
-      if (sw > Yw) throw new Error("The file isn't a schematic this version of Bloxd can read.");
-      const Kw = (sw >= Dw ? mw : bw).decode(ow.nb.from(ww.subarray(4)), 0).value;
-      if (!Kw) throw new Error("The file isn't a schematic.");
-      if (0 === Kw.chunkData.length) throw new Error("The schematic has no blocks in it.");
-      const Ow = null !== (xw = Kw.pasteOffset) && void 0 !== xw ? xw : {
+    async function Mm(mm, Hm) {
+      var Um;
+      if (mm.byteLength < 4) throw new Error("The file is too short to be a schematic.");
+      const dm = new DataView(mm.buffer, mm.byteOffset, mm.byteLength).getUint32(0, !0);
+      if (dm > Rm) throw new Error("The file isn't a schematic this version of Bloxd can read.");
+      const xm = (dm >= km ? am : bm).decode(Am.fh.from(mm.subarray(4)), 0).value;
+      if (!xm) throw new Error("The file isn't a schematic.");
+      if (0 === xm.chunkData.length) throw new Error("The schematic has no blocks in it.");
+      const Bm = null !== (Um = xm.pasteOffset) && void 0 !== Um ? Um : {
           x: 0,
           y: 0,
           z: 0
         },
-        Ww = [Ow.x, Ow.y, Ow.z].map((ww => Math.floor(ww / nw))),
-        Sw = Kw.chunkData.map((ww => ({
-          x: ww.x + Ww[0],
-          y: ww.y + Ww[1],
-          z: ww.z + Ww[2],
-          rle: ww.rle
+        Pm = [Bm.x, Bm.y, Bm.z].map((mm => Math.floor(mm / Nm))),
+        Lm = xm.chunkData.map((mm => ({
+          x: mm.x + Pm[0],
+          y: mm.y + Pm[1],
+          z: mm.z + Pm[2],
+          rle: mm.rle
         }))),
-        Cw = new Map;
-      for (const [ow, bw] of Sw.entries()) {
-        const ww = new Uint16Array(nw ** 3);
-        vw.decode(bw.rle, ww), Cw.set(`${bw.x},${bw.y},${bw.z}`, ww), ow % tw === tw - 1 && await Ew()
+        Fm = new Map;
+      for (const [Am, bm] of Lm.entries()) {
+        const mm = new Uint16Array(Nm ** 3);
+        Dm.decode(bm.rle, mm), Fm.set(`${bm.x},${bm.y},${bm.z}`, mm), Am % lm === lm - 1 && await qm()
       }
-      const Hw = (ww, dw, xw) => ww * nw * nw + dw * nw + xw,
-        Mw = (ww, dw, xw) => {
-          var sw, Kw;
-          const ow = Math.floor(ww / nw),
-            vw = Math.floor(dw / nw),
-            Ow = Math.floor(xw / nw);
-          return null !== (sw = null === (Kw = Cw.get(`${ow},${vw},${Ow}`)) || void 0 === Kw ? void 0 : Kw[Hw(ww - ow * nw, dw - vw * nw, xw - Ow * nw)]) && void 0 !== sw ? sw : 0
+      const hm = (mm, Hm, Um) => mm * Nm * Nm + Hm * Nm + Um,
+        Im = (mm, Hm, Um) => {
+          var dm, xm;
+          const Am = Math.floor(mm / Nm),
+            Dm = Math.floor(Hm / Nm),
+            Bm = Math.floor(Um / Nm);
+          return null !== (dm = null === (xm = Fm.get(`${Am},${Dm},${Bm}`)) || void 0 === xm ? void 0 : xm[hm(mm - Am * Nm, Hm - Dm * Nm, Um - Bm * Nm)]) && void 0 !== dm ? dm : 0
         },
-        Iw = new Map,
-        Nw = [],
-        yw = [];
-      for (const [ow, vw] of Sw.entries()) {
-        const ww = Cw.get(`${vw.x},${vw.y},${vw.z}`),
-          xw = [vw.x * nw, vw.y * nw, vw.z * nw],
-          sw = (dw, sw, Kw) => dw < 0 || sw < 0 || Kw < 0 || dw >= nw || sw >= nw || Kw >= nw ? Mw(xw[0] + dw, xw[1] + sw, xw[2] + Kw) : ww[Hw(dw, sw, Kw)],
-          Kw = `${vw.x},${vw.z}`;
-        let Ow = Iw.get(Kw);
-        void 0 === Ow && (Ow = {
-          chunkX: vw.x,
-          chunkZ: vw.z,
-          heights: new Int32Array(nw * nw).fill(Vw),
-          colours: new Uint8Array(nw * nw * 3)
-        }, Iw.set(Kw, Ow));
-        for (let ow = 0; ow < nw; ow++)
-          for (let Kw = 0; Kw < nw; Kw++)
-            for (let vw = 0; vw < nw; vw++) {
-              const Ww = ww[Hw(ow, Kw, vw)];
-              if (0 === Ww) continue;
-              const Sw = xw[0] + ow,
-                Cw = xw[1] + Kw,
-                bw = xw[2] + vw,
-                mw = dw(Ww);
-              if (null === mw) continue;
-              const Dw = vw * nw + ow;
-              Cw > Ow.heights[Dw] && (Ow.heights[Dw] = Cw, Ow.colours.set(mw, 3 * Dw));
-              !Pw(Ww) && (Pw(sw(ow + 1, Kw, vw)) || Pw(sw(ow - 1, Kw, vw)) || Pw(sw(ow, Kw + 1, vw)) || Pw(sw(ow, Kw - 1, vw)) || Pw(sw(ow, Kw, vw + 1)) || Pw(sw(ow, Kw, vw - 1))) && (Nw.push(Sw, Cw, bw), yw.push(mw[0], mw[1], mw[2]))
+        pm = new Map,
+        Mm = [],
+        Qm = [];
+      for (const [Am, Dm] of Lm.entries()) {
+        const mm = Fm.get(`${Dm.x},${Dm.y},${Dm.z}`),
+          Um = [Dm.x * Nm, Dm.y * Nm, Dm.z * Nm],
+          dm = (Hm, dm, xm) => Hm < 0 || dm < 0 || xm < 0 || Hm >= Nm || dm >= Nm || xm >= Nm ? Im(Um[0] + Hm, Um[1] + dm, Um[2] + xm) : mm[hm(Hm, dm, xm)],
+          xm = `${Dm.x},${Dm.z}`;
+        let Bm = pm.get(xm);
+        void 0 === Bm && (Bm = {
+          chunkX: Dm.x,
+          chunkZ: Dm.z,
+          heights: new Int32Array(Nm * Nm).fill(sm),
+          colours: new Uint8Array(Nm * Nm * 3)
+        }, pm.set(xm, Bm));
+        for (let Am = 0; Am < Nm; Am++)
+          for (let xm = 0; xm < Nm; xm++)
+            for (let Dm = 0; Dm < Nm; Dm++) {
+              const Pm = mm[hm(Am, xm, Dm)];
+              if (0 === Pm) continue;
+              const Lm = Um[0] + Am,
+                Fm = Um[1] + xm,
+                bm = Um[2] + Dm,
+                am = Hm(Pm);
+              if (null === am) continue;
+              const km = Dm * Nm + Am;
+              Fm > Bm.heights[km] && (Bm.heights[km] = Fm, Bm.colours.set(am, 3 * km));
+              !Km(Pm) && (Km(dm(Am + 1, xm, Dm)) || Km(dm(Am - 1, xm, Dm)) || Km(dm(Am, xm + 1, Dm)) || Km(dm(Am, xm - 1, Dm)) || Km(dm(Am, xm, Dm + 1)) || Km(dm(Am, xm, Dm - 1))) && (Mm.push(Lm, Fm, bm), Qm.push(am[0], am[1], am[2]))
             }
-        ow % tw === tw - 1 && await Ew()
+        Am % lm === lm - 1 && await qm()
       }
-      if (0 === Nw.length) throw new Error("The schematic has no blocks in it.");
+      if (0 === Mm.length) throw new Error("The schematic has no blocks in it.");
       return {
-        name: Kw.name,
+        name: xm.name,
         surface: {
-          positions: Int32Array.from(Nw),
-          colours: Uint8Array.from(yw),
-          count: Nw.length / 3
+          positions: Int32Array.from(Mm),
+          colours: Uint8Array.from(Qm),
+          count: Mm.length / 3
         },
-        columnTops: [...Iw.values()]
+        columnTops: [...pm.values()]
       }
     }
 
-    function Pw(ww) {
-      if (0 === ww) return !0;
-      const dw = Ww.m[ww];
-      return void 0 === dw || dw.eb || dw.transTex || !1 === dw.solid
+    function Km(mm) {
+      if (0 === mm) return !0;
+      const Hm = Pm.k[mm];
+      return void 0 === Hm || Hm.zb || Hm.transTex || !1 === Hm.solid
     }
 
-    function yw(ww) {
-      let dw = 1 / 0,
-        xw = -1 / 0,
-        sw = 1 / 0,
-        Kw = -1 / 0;
+    function Qm(mm) {
+      let Hm = 1 / 0,
+        Um = -1 / 0,
+        dm = 1 / 0,
+        xm = -1 / 0;
       for (const {
-          chunkX: Dw,
-          chunkZ: Yw,
-          heights: tw
+          chunkX: km,
+          chunkZ: Rm,
+          heights: lm
         }
-        of ww) tw.forEach(((ww, ow) => {
-        if (ww === Vw) return;
-        const vw = Dw * nw + ow % nw,
-          Ow = Yw * nw + Math.floor(ow / nw);
-        dw = Math.min(dw, vw), xw = Math.max(xw, vw), sw = Math.min(sw, Ow), Kw = Math.max(Kw, Ow)
+        of mm) lm.forEach(((mm, Am) => {
+        if (mm === sm) return;
+        const Dm = km * Nm + Am % Nm,
+          Bm = Rm * Nm + Math.floor(Am / Nm);
+        Hm = Math.min(Hm, Dm), Um = Math.max(Um, Dm), dm = Math.min(dm, Bm), xm = Math.max(xm, Bm)
       }));
-      const ow = xw - dw + 1,
-        vw = Kw - sw + 1,
-        Ow = Math.max(1, Math.ceil(ow / Mw), Math.ceil(vw / Mw)),
-        Ww = Math.ceil(ow / Ow),
-        Sw = Math.ceil(vw / Ow),
-        Cw = document.createElement("canvas");
-      Cw.width = Ww, Cw.height = Sw;
-      const Hw = Cw.getContext("2d");
-      if (!Hw) throw new Error("Couldn't draw the schematic from above.");
-      const bw = Hw.createImageData(Ww, Sw),
-        mw = new Int32Array(Ww * Sw).fill(Vw);
+      const Am = Um - Hm + 1,
+        Dm = xm - dm + 1,
+        Bm = Math.max(1, Math.ceil(Am / Im), Math.ceil(Dm / Im)),
+        Pm = Math.ceil(Am / Bm),
+        Lm = Math.ceil(Dm / Bm),
+        Fm = document.createElement("canvas");
+      Fm.width = Pm, Fm.height = Lm;
+      const hm = Fm.getContext("2d");
+      if (!hm) throw new Error("Couldn't draw the schematic from above.");
+      const bm = hm.createImageData(Pm, Lm),
+        am = new Int32Array(Pm * Lm).fill(sm);
       for (const {
-          chunkX: Dw,
-          chunkZ: Yw,
-          heights: tw,
-          colours: Mw
+          chunkX: km,
+          chunkZ: Rm,
+          heights: lm,
+          colours: Im
         }
-        of ww) tw.forEach(((ww, dw) => {
-        const Kw = Dw * nw + dw % nw,
-          ow = Yw * nw + Math.floor(dw / nw),
-          vw = Math.floor((ow - sw) / Ow) * Ww + Math.floor((xw - Kw) / Ow);
-        ww === Vw || ww <= mw[vw] || (mw[vw] = ww, bw.data.set(Mw.subarray(3 * dw, 3 * dw + 3), 4 * vw), bw.data[4 * vw + 3] = 255)
+        of mm) lm.forEach(((mm, Hm) => {
+        const xm = km * Nm + Hm % Nm,
+          Am = Rm * Nm + Math.floor(Hm / Nm),
+          Dm = Math.floor((Am - dm) / Bm) * Pm + Math.floor((Um - xm) / Bm);
+        mm === sm || mm <= am[Dm] || (am[Dm] = mm, bm.data.set(Im.subarray(3 * Hm, 3 * Hm + 3), 4 * Dm), bm.data[4 * Dm + 3] = 255)
       }));
-      return Hw.putImageData(bw, 0, 0), {
-        maxX: xw,
-        minZ: sw,
-        width: Ww * Ow,
-        depth: Sw * Ow,
-        canvas: Cw
+      return hm.putImageData(bm, 0, 0), {
+        maxX: Um,
+        minZ: dm,
+        width: Pm * Bm,
+        depth: Lm * Bm,
+        canvas: Fm
       }
     }
 
-    function Ew() {
-      return new Promise((ww => {
-        setTimeout(ww, 0)
+    function qm() {
+      return new Promise((mm => {
+        setTimeout(mm, 0)
       }))
     }
   },
-  43753: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => Kw
+  44052: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => xm
     });
-    var sw = xw(43762);
-    async function Kw() {
+    var dm = Um(44058);
+    async function xm() {
       const {
-        averageColors: ww
-      } = await xw.e(9).then((() => xw(40154)));
-      return new sw.d(ww)
+        averageColors: mm
+      } = await Um.e(9).then((() => Um(40298)));
+      return new dm.c(mm)
     }
   },
-  43762: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Ow,
-      g: () => vw
+  44058: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => Bm,
+      g: () => Dm
     });
-    var sw = xw(10389);
-    const Kw = {
+    var dm = Um(10466);
+    const xm = {
         Water: [63, 118, 228],
         Lava: [232, 110, 30]
       },
-      ow = [150, 150, 150],
-      vw = -2147483648;
-    class Ow {
-      constructor(ww) {
-        this.averages = ww, this.byId = new Map
+      Am = [150, 150, 150],
+      Dm = -2147483648;
+    class Bm {
+      constructor(mm) {
+        this.averages = mm, this.byId = new Map
       }
-      get(ww) {
-        var dw, xw, vw, Ow, Ww;
-        const Sw = this.byId.get(ww);
-        if (void 0 !== Sw) return Sw;
-        const Cw = null !== (dw = null === (xw = sw.m[ww]) || void 0 === xw ? void 0 : xw.name) && void 0 !== dw ? dw : "",
-          Hw = Cw.split("|")[0],
-          bw = null !== (vw = this.averages[Cw]) && void 0 !== vw ? vw : this.averages[Hw],
-          mw = null !== (Ow = null !== (Ww = null === bw || void 0 === bw ? void 0 : bw[0]) && void 0 !== Ww ? Ww : Kw[Hw]) && void 0 !== Ow ? Ow : 0 === (null === bw || void 0 === bw ? void 0 : bw.length) ? null : ow;
-        return this.byId.set(ww, mw), mw
+      get(mm) {
+        var Hm, Um, Dm, Bm, Pm;
+        const Lm = this.byId.get(mm);
+        if (void 0 !== Lm) return Lm;
+        const Fm = null !== (Hm = null === (Um = dm.k[mm]) || void 0 === Um ? void 0 : Um.name) && void 0 !== Hm ? Hm : "",
+          hm = Fm.split("|")[0],
+          bm = null !== (Dm = this.averages[Fm]) && void 0 !== Dm ? Dm : this.averages[hm],
+          am = null !== (Bm = null !== (Pm = null === bm || void 0 === bm ? void 0 : bm[0]) && void 0 !== Pm ? Pm : xm[hm]) && void 0 !== Bm ? Bm : 0 === (null === bm || void 0 === bm ? void 0 : bm.length) ? null : Am;
+        return this.byId.set(mm, am), am
       }
       getDrawnIds() {
-        const ww = new Uint8Array(65536);
-        for (let dw = 1; dw < 65536; dw++) void 0 !== sw.m[dw] && null !== this.get(dw) && (ww[dw] = 1);
-        return ww
+        const mm = new Uint8Array(65536);
+        for (let Hm = 1; Hm < 65536; Hm++) void 0 !== dm.k[Hm] && null !== this.get(Hm) && (mm[Hm] = 1);
+        return mm
       }
-      drawPixel(ww, dw, xw, sw, Kw, ow) {
-        const Ow = function(ww, dw, xw) {
-            const sw = ww - dw + (ww - xw);
-            return Math.max(.65, Math.min(1.2, .97 + .055 * sw))
-          }(sw, Kw === vw ? sw : Kw, ow === vw ? sw : ow),
-          Ww = this.get(xw);
-        ww[dw] = Ww[0] * Ow, ww[dw + 1] = Ww[1] * Ow, ww[dw + 2] = Ww[2] * Ow, ww[dw + 3] = 255
+      drawPixel(mm, Hm, Um, dm, xm, Am) {
+        const Bm = function(mm, Hm, Um) {
+            const dm = mm - Hm + (mm - Um);
+            return Math.max(.65, Math.min(1.2, .97 + .055 * dm))
+          }(dm, xm === Dm ? dm : xm, Am === Dm ? dm : Am),
+          Pm = this.get(Um);
+        mm[Hm] = Pm[0] * Bm, mm[Hm + 1] = Pm[1] * Bm, mm[Hm + 2] = Pm[2] * Bm, mm[Hm + 3] = 255
       }
     }
   },
-  10508: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => Kw,
-      f: () => ow
+  10594: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => xm,
+      e: () => Am
     });
-    var sw = xw(10431);
-    const Kw = "Air",
-      ow = new sw.g(Kw, 0, "", (0, sw.q)(""))
+    var dm = Um(10508);
+    const xm = "Air",
+      Am = new dm.h(xm, 0, "", (0, dm.t)(""))
   },
-  43742: (ww, dw, xw) => {
-    var sw = xw(43748);
+  44039: (mm, Hm, Um) => {
+    var dm = Um(44047);
 
-    function Kw(ww) {
-      for (var dw, xw, Kw = 0, ow = ww.length, vw = 0; vw < ww.length;) {
-        for (dw = ww[vw], xw = 0; vw < ow && ww[vw] === dw;) ++vw, ++xw;
-        Kw += sw.log2(xw) / 7 | 0, Kw += sw.log2(dw >>> 0) / 7 | 0, Kw += 2
+    function xm(mm) {
+      for (var Hm, Um, xm = 0, Am = mm.length, Dm = 0; Dm < mm.length;) {
+        for (Hm = mm[Dm], Um = 0; Dm < Am && mm[Dm] === Hm;) ++Dm, ++Um;
+        xm += dm.log2(Um) / 7 | 0, xm += dm.log2(Hm >>> 0) / 7 | 0, xm += 2
       }
-      return Kw
+      return xm
     }
-    dw.size = Kw, dw.encode = function(ww, dw) {
-      dw || (dw = new Uint8Array(Kw(ww)));
-      for (var xw, sw, ow = 0, vw = dw.length, Ow = 0; Ow < ww.length;) {
-        for (xw = ww[Ow], sw = 0; Ow < ww.length && ww[Ow] === xw;) ++Ow, ++sw;
-        for (; ow < vw && sw >= 128;) dw[ow++] = 128 + (127 & sw), sw >>>= 7;
-        if (ow >= vw) throw new Error("RLE buffer overflow");
-        for (dw[ow++] = sw, xw >>>= 0; ow < vw && xw >= 128;) dw[ow++] = 128 + (127 & xw), xw >>>= 7;
-        if (ow >= vw) throw new Error("RLE buffer overflow");
-        dw[ow++] = xw
+    Hm.size = xm, Hm.encode = function(mm, Hm) {
+      Hm || (Hm = new Uint8Array(xm(mm)));
+      for (var Um, dm, Am = 0, Dm = Hm.length, Bm = 0; Bm < mm.length;) {
+        for (Um = mm[Bm], dm = 0; Bm < mm.length && mm[Bm] === Um;) ++Bm, ++dm;
+        for (; Am < Dm && dm >= 128;) Hm[Am++] = 128 + (127 & dm), dm >>>= 7;
+        if (Am >= Dm) throw new Error("RLE buffer overflow");
+        for (Hm[Am++] = dm, Um >>>= 0; Am < Dm && Um >= 128;) Hm[Am++] = 128 + (127 & Um), Um >>>= 7;
+        if (Am >= Dm) throw new Error("RLE buffer overflow");
+        Hm[Am++] = Um
       }
-      return dw
-    }, dw.decode = function(ww, dw) {
-      for (var xw, sw, Kw, ow, vw = dw.length, Ow = ww.length, Ww = 0, Sw = 0; Sw < Ow;) {
-        for (xw = 0, sw = 0; Sw < Ow && ww[Sw] >= 128;) xw += (127 & ww[Sw++]) << sw, sw += 7;
-        if (xw += ww[Sw++] << sw, Sw >= Ow) throw new Error("RLE buffer underrun");
-        if (Ww + xw > vw) throw new Error("Chunk buffer overflow");
-        for (Kw = 0, sw = 0; Sw < Ow && ww[Sw] >= 128;) Kw += (127 & ww[Sw++]) << sw, sw += 7;
-        if (Sw >= Ow) throw new Error("RLE buffer underrun");
-        for (Kw += ww[Sw++] << sw, ow = 0; ow < xw; ++ow) dw[Ww++] = Kw
+      return Hm
+    }, Hm.decode = function(mm, Hm) {
+      for (var Um, dm, xm, Am, Dm = Hm.length, Bm = mm.length, Pm = 0, Lm = 0; Lm < Bm;) {
+        for (Um = 0, dm = 0; Lm < Bm && mm[Lm] >= 128;) Um += (127 & mm[Lm++]) << dm, dm += 7;
+        if (Um += mm[Lm++] << dm, Lm >= Bm) throw new Error("RLE buffer underrun");
+        if (Pm + Um > Dm) throw new Error("Chunk buffer overflow");
+        for (xm = 0, dm = 0; Lm < Bm && mm[Lm] >= 128;) xm += (127 & mm[Lm++]) << dm, dm += 7;
+        if (Lm >= Bm) throw new Error("RLE buffer underrun");
+        for (xm += mm[Lm++] << dm, Am = 0; Am < Um; ++Am) Hm[Pm++] = xm
       }
-      return dw
+      return Hm
     }
   },
-  43748: (ww, dw) => {
-    function xw(ww) {
-      var dw = 32;
-      return (ww &= -ww) && dw--, 65535 & ww && (dw -= 16), 16711935 & ww && (dw -= 8), 252645135 & ww && (dw -= 4), 858993459 & ww && (dw -= 2), 1431655765 & ww && (dw -= 1), dw
+  44047: (mm, Hm) => {
+    function Um(mm) {
+      var Hm = 32;
+      return (mm &= -mm) && Hm--, 65535 & mm && (Hm -= 16), 16711935 & mm && (Hm -= 8), 252645135 & mm && (Hm -= 4), 858993459 & mm && (Hm -= 2), 1431655765 & mm && (Hm -= 1), Hm
     }
-    dw.INT_BITS = 32, dw.INT_MAX = 2147483647, dw.INT_MIN = -1 << 31, dw.sign = function(ww) {
-      return (ww > 0) - (ww < 0)
-    }, dw.abs = function(ww) {
-      var dw = ww >> 31;
-      return (ww ^ dw) - dw
-    }, dw.min = function(ww, dw) {
-      return dw ^ (ww ^ dw) & -(ww < dw)
-    }, dw.max = function(ww, dw) {
-      return ww ^ (ww ^ dw) & -(ww < dw)
-    }, dw.isPow2 = function(ww) {
-      return !(ww & ww - 1) && !!ww
-    }, dw.log2 = function(ww) {
-      var dw, xw;
-      return dw = (ww > 65535) << 4, dw |= xw = ((ww >>>= dw) > 255) << 3, dw |= xw = ((ww >>>= xw) > 15) << 2, (dw |= xw = ((ww >>>= xw) > 3) << 1) | (ww >>>= xw) >> 1
-    }, dw.log10 = function(ww) {
-      return ww >= 1e9 ? 9 : ww >= 1e8 ? 8 : ww >= 1e7 ? 7 : ww >= 1e6 ? 6 : ww >= 1e5 ? 5 : ww >= 1e4 ? 4 : ww >= 1e3 ? 3 : ww >= 100 ? 2 : ww >= 10 ? 1 : 0
-    }, dw.popCount = function(ww) {
-      return 16843009 * ((ww = (858993459 & (ww -= ww >>> 1 & 1431655765)) + (ww >>> 2 & 858993459)) + (ww >>> 4) & 252645135) >>> 24
-    }, dw.countTrailingZeros = xw, dw.nextPow2 = function(ww) {
-      return ww += 0 === ww, --ww, ww |= ww >>> 1, ww |= ww >>> 2, ww |= ww >>> 4, ww |= ww >>> 8, (ww |= ww >>> 16) + 1
-    }, dw.prevPow2 = function(ww) {
-      return ww |= ww >>> 1, ww |= ww >>> 2, ww |= ww >>> 4, ww |= ww >>> 8, (ww |= ww >>> 16) - (ww >>> 1)
-    }, dw.parity = function(ww) {
-      return ww ^= ww >>> 16, ww ^= ww >>> 8, ww ^= ww >>> 4, 27030 >>> (ww &= 15) & 1
+    Hm.INT_BITS = 32, Hm.INT_MAX = 2147483647, Hm.INT_MIN = -1 << 31, Hm.sign = function(mm) {
+      return (mm > 0) - (mm < 0)
+    }, Hm.abs = function(mm) {
+      var Hm = mm >> 31;
+      return (mm ^ Hm) - Hm
+    }, Hm.min = function(mm, Hm) {
+      return Hm ^ (mm ^ Hm) & -(mm < Hm)
+    }, Hm.max = function(mm, Hm) {
+      return mm ^ (mm ^ Hm) & -(mm < Hm)
+    }, Hm.isPow2 = function(mm) {
+      return !(mm & mm - 1) && !!mm
+    }, Hm.log2 = function(mm) {
+      var Hm, Um;
+      return Hm = (mm > 65535) << 4, Hm |= Um = ((mm >>>= Hm) > 255) << 3, Hm |= Um = ((mm >>>= Um) > 15) << 2, (Hm |= Um = ((mm >>>= Um) > 3) << 1) | (mm >>>= Um) >> 1
+    }, Hm.log10 = function(mm) {
+      return mm >= 1e9 ? 9 : mm >= 1e8 ? 8 : mm >= 1e7 ? 7 : mm >= 1e6 ? 6 : mm >= 1e5 ? 5 : mm >= 1e4 ? 4 : mm >= 1e3 ? 3 : mm >= 100 ? 2 : mm >= 10 ? 1 : 0
+    }, Hm.popCount = function(mm) {
+      return 16843009 * ((mm = (858993459 & (mm -= mm >>> 1 & 1431655765)) + (mm >>> 2 & 858993459)) + (mm >>> 4) & 252645135) >>> 24
+    }, Hm.countTrailingZeros = Um, Hm.nextPow2 = function(mm) {
+      return mm += 0 === mm, --mm, mm |= mm >>> 1, mm |= mm >>> 2, mm |= mm >>> 4, mm |= mm >>> 8, (mm |= mm >>> 16) + 1
+    }, Hm.prevPow2 = function(mm) {
+      return mm |= mm >>> 1, mm |= mm >>> 2, mm |= mm >>> 4, mm |= mm >>> 8, (mm |= mm >>> 16) - (mm >>> 1)
+    }, Hm.parity = function(mm) {
+      return mm ^= mm >>> 16, mm ^= mm >>> 8, mm ^= mm >>> 4, 27030 >>> (mm &= 15) & 1
     };
-    var sw = new Array(256);
-    ! function(ww) {
-      for (var dw = 0; dw < 256; ++dw) {
-        var xw = dw,
-          sw = dw,
-          Kw = 7;
-        for (xw >>>= 1; xw; xw >>>= 1) sw <<= 1, sw |= 1 & xw, --Kw;
-        ww[dw] = sw << Kw & 255
+    var dm = new Array(256);
+    ! function(mm) {
+      for (var Hm = 0; Hm < 256; ++Hm) {
+        var Um = Hm,
+          dm = Hm,
+          xm = 7;
+        for (Um >>>= 1; Um; Um >>>= 1) dm <<= 1, dm |= 1 & Um, --xm;
+        mm[Hm] = dm << xm & 255
       }
-    }(sw), dw.reverse = function(ww) {
-      return sw[255 & ww] << 24 | sw[ww >>> 8 & 255] << 16 | sw[ww >>> 16 & 255] << 8 | sw[ww >>> 24 & 255]
-    }, dw.interleave2 = function(ww, dw) {
-      return (ww = 1431655765 & ((ww = 858993459 & ((ww = 252645135 & ((ww = 16711935 & ((ww &= 65535) | ww << 8)) | ww << 4)) | ww << 2)) | ww << 1)) | (dw = 1431655765 & ((dw = 858993459 & ((dw = 252645135 & ((dw = 16711935 & ((dw &= 65535) | dw << 8)) | dw << 4)) | dw << 2)) | dw << 1)) << 1
-    }, dw.deinterleave2 = function(ww, dw) {
-      return (ww = 65535 & ((ww = 16711935 & ((ww = 252645135 & ((ww = 858993459 & ((ww = ww >>> dw & 1431655765) | ww >>> 1)) | ww >>> 2)) | ww >>> 4)) | ww >>> 16)) << 16 >> 16
-    }, dw.interleave3 = function(ww, dw, xw) {
-      return ww = 1227133513 & ((ww = 3272356035 & ((ww = 251719695 & ((ww = 4278190335 & ((ww &= 1023) | ww << 16)) | ww << 8)) | ww << 4)) | ww << 2), (ww |= (dw = 1227133513 & ((dw = 3272356035 & ((dw = 251719695 & ((dw = 4278190335 & ((dw &= 1023) | dw << 16)) | dw << 8)) | dw << 4)) | dw << 2)) << 1) | (xw = 1227133513 & ((xw = 3272356035 & ((xw = 251719695 & ((xw = 4278190335 & ((xw &= 1023) | xw << 16)) | xw << 8)) | xw << 4)) | xw << 2)) << 2
-    }, dw.deinterleave3 = function(ww, dw) {
-      return (ww = 1023 & ((ww = 4278190335 & ((ww = 251719695 & ((ww = 3272356035 & ((ww = ww >>> dw & 1227133513) | ww >>> 2)) | ww >>> 4)) | ww >>> 8)) | ww >>> 16)) << 22 >> 22
-    }, dw.nextCombination = function(ww) {
-      var dw = ww | ww - 1;
-      return dw + 1 | (~dw & -~dw) - 1 >>> xw(ww) + 1
+    }(dm), Hm.reverse = function(mm) {
+      return dm[255 & mm] << 24 | dm[mm >>> 8 & 255] << 16 | dm[mm >>> 16 & 255] << 8 | dm[mm >>> 24 & 255]
+    }, Hm.interleave2 = function(mm, Hm) {
+      return (mm = 1431655765 & ((mm = 858993459 & ((mm = 252645135 & ((mm = 16711935 & ((mm &= 65535) | mm << 8)) | mm << 4)) | mm << 2)) | mm << 1)) | (Hm = 1431655765 & ((Hm = 858993459 & ((Hm = 252645135 & ((Hm = 16711935 & ((Hm &= 65535) | Hm << 8)) | Hm << 4)) | Hm << 2)) | Hm << 1)) << 1
+    }, Hm.deinterleave2 = function(mm, Hm) {
+      return (mm = 65535 & ((mm = 16711935 & ((mm = 252645135 & ((mm = 858993459 & ((mm = mm >>> Hm & 1431655765) | mm >>> 1)) | mm >>> 2)) | mm >>> 4)) | mm >>> 16)) << 16 >> 16
+    }, Hm.interleave3 = function(mm, Hm, Um) {
+      return mm = 1227133513 & ((mm = 3272356035 & ((mm = 251719695 & ((mm = 4278190335 & ((mm &= 1023) | mm << 16)) | mm << 8)) | mm << 4)) | mm << 2), (mm |= (Hm = 1227133513 & ((Hm = 3272356035 & ((Hm = 251719695 & ((Hm = 4278190335 & ((Hm &= 1023) | Hm << 16)) | Hm << 8)) | Hm << 4)) | Hm << 2)) << 1) | (Um = 1227133513 & ((Um = 3272356035 & ((Um = 251719695 & ((Um = 4278190335 & ((Um &= 1023) | Um << 16)) | Um << 8)) | Um << 4)) | Um << 2)) << 2
+    }, Hm.deinterleave3 = function(mm, Hm) {
+      return (mm = 1023 & ((mm = 4278190335 & ((mm = 251719695 & ((mm = 3272356035 & ((mm = mm >>> Hm & 1227133513) | mm >>> 2)) | mm >>> 4)) | mm >>> 8)) | mm >>> 16)) << 22 >> 22
+    }, Hm.nextCombination = function(mm) {
+      var Hm = mm | mm - 1;
+      return Hm + 1 | (~Hm & -~Hm) - 1 >>> Um(mm) + 1
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

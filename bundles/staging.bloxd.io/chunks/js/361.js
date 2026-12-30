@@ -1,72 +1,72 @@
 export const id = 361;
 export const ids = [361];
 export const modules = {
-  55093: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      fetchAndDecode: () => Ow,
-      gunzipped: () => vw,
-      moduleBuild: () => ow,
-      reportDataLoadFailureLater: () => Ww
+  55333: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      fetchAndDecode: () => Bm,
+      gunzipped: () => Dm,
+      moduleBuild: () => Am,
+      reportDataLoadFailureLater: () => Pm
     });
-    var sw = xw(483);
-    const Kw = "[bloxd-wasm-client]";
+    var dm = Um(478);
+    const xm = "[bloxd-wasm-client]";
 
-    function ow(ww) {
-      const dw = {
+    function Am(mm) {
+      const Hm = {
         wasm: "unknown",
-        client: String(sw.e)
+        client: String(dm.d)
       };
       try {
-        var xw;
-        dw.wasm = null !== (xw = null === ww || void 0 === ww ? void 0 : ww.bm()) && void 0 !== xw ? xw : dw.wasm
+        var Um;
+        Hm.wasm = null !== (Um = null === mm || void 0 === mm ? void 0 : mm.Ha()) && void 0 !== Um ? Um : Hm.wasm
       } catch {}
-      return dw
+      return Hm
     }
-    async function vw(ww) {
-      if (ww.length < 2 || 31 !== ww[0] || 139 !== ww[1]) return ww;
+    async function Dm(mm) {
+      if (mm.length < 2 || 31 !== mm[0] || 139 !== mm[1]) return mm;
       if ("undefined" === typeof DecompressionStream) {
         const {
-          ungzip: dw
-        } = await xw.e(332).then((() => xw(43151)));
-        return dw(ww)
+          ungzip: Hm
+        } = await Um.e(332).then((() => Um(43448)));
+        return Hm(mm)
       }
-      const dw = new Blob([ww]).stream().pipeThrough(new DecompressionStream("gzip"));
-      return new Uint8Array(await new Response(dw).arrayBuffer())
+      const Hm = new Blob([mm]).stream().pipeThrough(new DecompressionStream("gzip"));
+      return new Uint8Array(await new Response(Hm).arrayBuffer())
     }
-    async function Ow(ww, dw) {
-      let xw;
+    async function Bm(mm, Hm) {
+      let Um;
       try {
-        xw = await ww()
-      } catch (sw) {
+        Um = await mm()
+      } catch (dm) {
         return {
           stage: "fetch",
-          error: sw
+          error: dm
         }
       }
       try {
-        return dw(xw) ? null : {
+        return Hm(Um) ? null : {
           stage: "decode",
           error: null
         }
-      } catch (sw) {
+      } catch (dm) {
         return {
           stage: "decode",
-          error: sw
+          error: dm
         }
       }
     }
 
-    function Ww(ww, dw, sw, ow) {
-      Promise.all([xw.e(106), xw.e(308), xw.e(152), xw.e(172)]).then((() => xw(42380))).then((xw => {
+    function Pm(mm, Hm, dm, Am) {
+      Promise.all([Um.e(106), Um.e(308), Um.e(152), Um.e(172)]).then((() => Um(42636))).then((Um => {
         let {
-          reportDataLoadFailure: Kw
-        } = xw;
-        Kw(ww, dw, sw, ow)
-      }), (dw => {
-        console.warn(`${Kw} ${ww} didn't load, and the report couldn't be sent`, sw.error, dw)
+          reportDataLoadFailure: xm
+        } = Um;
+        xm(mm, Hm, dm, Am)
+      }), (Hm => {
+        console.warn(`${xm} ${mm} didn't load, and the report couldn't be sent`, dm.error, Hm)
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

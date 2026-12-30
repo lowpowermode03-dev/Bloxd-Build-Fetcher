@@ -1,90 +1,90 @@
 export const id = 179;
 export const ids = [179];
 export const modules = {
-  43497: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      getBlockFaces: () => bw,
-      getBlockTextureUrl: () => mw,
-      getIngameIconUrl: () => tw,
-      getItemIconUrl: () => Yw,
-      getItemTextureUrl: () => Dw,
-      getParticleTextureUrl: () => Mw
+  43769: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      getBlockFaces: () => bm,
+      getBlockTextureUrl: () => am,
+      getIngameIconUrl: () => lm,
+      getItemIconUrl: () => Rm,
+      getItemTextureUrl: () => km,
+      getParticleTextureUrl: () => Im
     });
-    var sw = xw(10473),
-      Kw = xw(10386),
-      ow = xw(14170),
-      vw = xw(6709);
-    const Ow = new Set,
-      Ww = new Set;
-    let Sw = null;
+    var dm = Um(10554),
+      xm = Um(10461),
+      Am = Um(14275),
+      Dm = Um(6750);
+    const Bm = new Set,
+      Pm = new Set;
+    let Lm = null;
 
-    function Cw(ww) {
-      Ow.has(ww) || (Ow.add(ww), Ww.add(ww), Sw ??= setTimeout((() => {
-        console.warn(`Default textures: no default texture for ${Ww.size} names`, [...Ww]), Ww.clear(), Sw = null
+    function Fm(mm) {
+      Bm.has(mm) || (Bm.add(mm), Pm.add(mm), Lm ??= setTimeout((() => {
+        console.warn(`Default textures: no default texture for ${Pm.size} names`, [...Pm]), Pm.clear(), Lm = null
       }), 1e3))
     }
 
-    function Hw(ww, dw) {
+    function hm(mm, Hm) {
       try {
-        return (0, ow.getDefaultTexture)(ww, dw).url
+        return (0, Am.getDefaultTexture)(mm, Hm).url
       } catch {
-        return Cw(ww), null
+        return Fm(mm), null
       }
     }
 
-    function bw(ww) {
-      var dw, xw;
-      const ow = Kw.g[ww];
-      if (!ow || ow.itemTexture || !ow.textureInfo) return null;
+    function bm(mm) {
+      var Hm, Um;
+      const Am = xm.e[mm];
+      if (!Am || Am.itemTexture || !Am.textureInfo) return null;
       const {
-        textureInfo: Ow,
-        texturePerSide: Ww
-      } = ow, Sw = ww => {
-        return "string" === typeof(dw = Ww && Array.isArray(Ow) ? Ow[Ww[ww]] : Ow) ? Hw(dw, vw.g.BLOCK) : dw && "object" === typeof dw && "animTextures" in dw ? Hw((0, sw.j)(dw), vw.g.BLOCK) : null;
-        var dw
-      }, Cw = Sw(2);
-      return Cw ? {
-        top: Cw,
-        left: null !== (dw = Sw(4)) && void 0 !== dw ? dw : Cw,
-        right: null !== (xw = Sw(0)) && void 0 !== xw ? xw : Cw
+        textureInfo: Bm,
+        texturePerSide: Pm
+      } = Am, Lm = mm => {
+        return "string" === typeof(Hm = Pm && Array.isArray(Bm) ? Bm[Pm[mm]] : Bm) ? hm(Hm, Dm.e.BLOCK) : Hm && "object" === typeof Hm && "animTextures" in Hm ? hm((0, dm.f)(Hm), Dm.e.BLOCK) : null;
+        var Hm
+      }, Fm = Lm(2);
+      return Fm ? {
+        top: Fm,
+        left: null !== (Hm = Lm(4)) && void 0 !== Hm ? Hm : Fm,
+        right: null !== (Um = Lm(0)) && void 0 !== Um ? Um : Fm
       } : null
     }
 
-    function mw(ww) {
-      return Hw(ww.replace(/\.png$/, ""), vw.g.BLOCK)
+    function am(mm) {
+      return hm(mm.replace(/\.png$/, ""), Dm.e.BLOCK)
     }
 
-    function Dw(ww) {
-      var dw;
-      const xw = Kw.g[ww];
-      return Hw(null !== (dw = null === xw || void 0 === xw ? void 0 : xw.itemTexture) && void 0 !== dw ? dw : "string" === typeof(null === xw || void 0 === xw ? void 0 : xw.textureInfo) ? xw.textureInfo : ww, vw.g.ITEM)
+    function km(mm) {
+      var Hm;
+      const Um = xm.e[mm];
+      return hm(null !== (Hm = null === Um || void 0 === Um ? void 0 : Um.itemTexture) && void 0 !== Hm ? Hm : "string" === typeof(null === Um || void 0 === Um ? void 0 : Um.textureInfo) ? Um.textureInfo : mm, Dm.e.ITEM)
     }
 
-    function Yw(ww) {
-      var dw, xw;
-      return Kw.g[ww] ? null !== (dw = null === (xw = bw(ww)) || void 0 === xw ? void 0 : xw.top) && void 0 !== dw ? dw : Dw(ww) : null
+    function Rm(mm) {
+      var Hm, Um;
+      return xm.e[mm] ? null !== (Hm = null === (Um = bm(mm)) || void 0 === Um ? void 0 : Um.top) && void 0 !== Hm ? Hm : km(mm) : null
     }
 
-    function tw(ww) {
-      return Hw(ww, vw.g.ICON)
+    function lm(mm) {
+      return hm(mm, Dm.e.ICON)
     }
 
-    function Mw(ww) {
+    function Im(mm) {
       try {
         return Object(function() {
-          var ww = new Error("Cannot find module 'undefined'");
-          throw ww.code = "MODULE_NOT_FOUND", ww
+          var mm = new Error("Cannot find module 'undefined'");
+          throw mm.code = "MODULE_NOT_FOUND", mm
         }())
       } catch {
-        return Cw(ww), null
+        return Fm(mm), null
       }
     }
   },
-  10532: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => sw
+  10612: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => dm
     });
-    const sw = {
+    const dm = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -246,4 +246,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

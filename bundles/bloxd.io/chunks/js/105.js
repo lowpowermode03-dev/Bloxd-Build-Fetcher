@@ -1,40 +1,40 @@
 export const id = 105;
 export const ids = [105];
 export const modules = {
-  10536: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => Ww,
-      e: () => Kw,
-      h: () => sw,
-      j: () => Sw,
-      l: () => Cw,
-      n: () => ow,
-      q: () => vw
+  10615: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Pm,
+      f: () => xm,
+      g: () => dm,
+      j: () => Lm,
+      k: () => Fm,
+      m: () => Am,
+      q: () => Dm
     });
-    const sw = 56 == xw.j ? [0, -.55, .15] : null,
-      Kw = ["Off Roader", "Hovercraft", "Armored Car", "Motorcycle", "Muscle Car", "Truck", "Monster Truck", "F1 Racer", "Police Interceptor", "Amphibious Buggy", "City Mini"];
+    const dm = 56 == Um.j ? [0, -.55, .15] : null,
+      xm = ["Off Roader", "Hovercraft", "Armored Car", "Motorcycle", "Muscle Car", "Truck", "Monster Truck", "F1 Racer", "Police Interceptor", "Amphibious Buggy", "City Mini"];
 
-    function ow(ww) {
-      return `Car Dash ${ww} Silhouette`
+    function Am(mm) {
+      return `Car Dash ${mm} Silhouette`
     }
 
-    function vw(ww) {
-      return Ow(ow(ww))
+    function Dm(mm) {
+      return Bm(Am(mm))
     }
 
-    function Ow(ww) {
-      return `INTERNAL_MESH_Dash ${ww.replace(/^Car Dash /,"")}`
+    function Bm(mm) {
+      return `INTERNAL_MESH_Dash ${mm.replace(/^Car Dash /,"")}`
     }
-    const Ww = 5;
+    const Pm = 5;
 
-    function Sw(ww) {
-      return `Car Dash Driver ${ww}`
+    function Lm(mm) {
+      return `Car Dash Driver ${mm}`
     }
 
-    function Cw(ww) {
-      return Ow(Sw(ww))
+    function Fm(mm) {
+      return Bm(Lm(mm))
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

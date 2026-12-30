@@ -1,514 +1,514 @@
 export const id = 140;
 export const ids = [140];
 export const modules = {
-  8621: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => bw
+  8672: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => bm
     });
-    var sw = xw(1412),
-      Kw = xw.n(sw),
-      ow = xw(1943),
-      vw = xw(2059),
-      Ow = xw(5902),
-      Ww = xw(879),
-      Sw = xw(5874),
-      Cw = xw(7122),
-      Hw = xw(1446);
+    var dm = Um(1319),
+      xm = Um.n(dm),
+      Am = Um(1844),
+      Dm = Um(1957),
+      Bm = Um(5891),
+      Pm = Um(843),
+      Lm = Um(5862),
+      Fm = Um(7144),
+      hm = Um(1361);
 
-    function bw(ww) {
+    function bm(mm) {
       let {
-        game: dw,
-        defer: xw = !1
-      } = ww;
-      const sw = (0, Ww.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        bw = (0, Sw.f)(dw, sw),
-        mw = (0, Ow.g)(bw, {
-          defer: xw
+        game: Hm,
+        defer: Um = !1
+      } = mm;
+      const dm = (0, Pm.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        bm = (0, Lm.g)(Hm, dm),
+        am = (0, Bm.e)(bm, {
+          defer: Um
         }),
-        Dw = void 0 !== mw.blurhash;
-      return (0, Hw.jsxs)("div", {
+        km = void 0 !== am.blurhash;
+      return (0, hm.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [mw.isLoading && !Dw && (0, Hw.jsx)(vw.b, {
+        children: [am.isLoading && !km && (0, hm.jsx)(Dm.e, {
           loaderType: "Secondary"
-        }), !mw.failed && (null !== mw.src || Dw) && (0, Hw.jsx)("div", {
-          className: Kw()("SchematicImage", Cw.i, {
-            SchematicImageFadeIn: mw.fadeIn && !Dw
+        }), !am.failed && (null !== am.src || km) && (0, hm.jsx)("div", {
+          className: xm()("SchematicImage", Fm.k, {
+            SchematicImageFadeIn: am.fadeIn && !km
           }),
-          style: (0, Cw.e)(mw),
-          children: (0, Hw.jsx)(Cw.d, {
-            image: mw
+          style: (0, Fm.g)(am),
+          children: (0, hm.jsx)(Fm.e, {
+            image: am
           })
-        }), mw.failed && (0, Hw.jsx)("div", {
+        }), am.failed && (0, hm.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, Hw.jsx)(ow.b, {
+          children: (0, hm.jsx)(Am.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  10279: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Yw,
-      g: () => Hw,
-      j: () => Dw,
-      k: () => mw,
-      o: () => bw
+  10360: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Rm,
+      f: () => hm,
+      g: () => km,
+      i: () => am,
+      k: () => bm
     });
-    xw(10286);
-    var sw = xw(66),
-      Kw = xw(2132),
-      ow = xw(1567),
-      vw = xw(1943),
-      Ow = xw(2125),
-      Ww = xw(1473),
-      Sw = xw(10288),
-      Cw = xw(1446);
-    const Hw = (0, sw.createContext)(!1);
+    Um(10367);
+    var dm = Um(50),
+      xm = Um(2e3),
+      Am = Um(1471),
+      Dm = Um(1844),
+      Bm = Um(1997),
+      Pm = Um(1376),
+      Lm = Um(10369),
+      Fm = Um(1361);
+    const hm = (0, dm.createContext)(!1);
 
-    function bw() {
-      return (0, sw.useContext)(Hw)
+    function bm() {
+      return (0, dm.useContext)(hm)
     }
 
-    function mw() {
+    function am() {
       const {
-        userContext: ww
-      } = (0, Ww.b)(), [dw] = (0, Kw.h)();
-      return dw.get(Sw.q) === Sw.m && ww.playerHasRank("developer")
+        userContext: mm
+      } = (0, Pm.e)(), [Hm] = (0, xm.h)();
+      return Hm.get(Lm.l) === Lm.k && mm.playerHasRank("developer")
     }
 
-    function Dw(ww) {
+    function km(mm) {
       let {
-        to: dw
-      } = ww;
+        to: Hm
+      } = mm;
       const {
-        t: xw
-      } = (0, ow.I)();
-      return (0, Cw.jsxs)(Ow.LinkPreserveSearch, {
+        t: Um
+      } = (0, Am.I)();
+      return (0, Fm.jsxs)(Bm.LinkPreserveSearch, {
         className: "StudioMonetiseLink StudioMonetiseArrowLink",
-        to: dw,
-        children: [(0, Cw.jsx)(vw.b, {
+        to: Hm,
+        children: [(0, Fm.jsx)(Dm.d, {
           name: "eye"
-        }), xw("creatorMonetise:viewAsCreator")]
+        }), Um("creatorMonetise:viewAsCreator")]
       })
     }
 
-    function Yw(ww) {
+    function Rm(mm) {
       let {
-        name: dw,
-        exitTo: xw,
-        tabTo: sw
-      } = ww;
+        name: Hm,
+        exitTo: Um,
+        tabTo: dm
+      } = mm;
       const {
-        t: Kw
-      } = (0, ow.I)(), [Ww, Sw] = Kw("creatorMonetise:viewingAs", {
+        t: xm
+      } = (0, Am.I)(), [Pm, Lm] = xm("creatorMonetise:viewingAs", {
         name: "\x01"
       }).split("\x01");
-      return (0, Cw.jsxs)("div", {
+      return (0, Fm.jsxs)("div", {
         className: "CreatorViewBar",
-        children: [(0, Cw.jsxs)("span", {
+        children: [(0, Fm.jsxs)("span", {
           className: "CreatorViewBarText",
-          children: [(0, Cw.jsx)(vw.b, {
+          children: [(0, Fm.jsx)(Dm.d, {
             name: "eye"
-          }), null === dw && Kw("creatorMonetise:viewingAsCreator"), null !== dw && (0, Cw.jsxs)("span", {
-            children: [Ww, void 0 === sw ? dw : (0, Cw.jsx)(Ow.LinkPreserveSearch, {
+          }), null === Hm && xm("creatorMonetise:viewingAsCreator"), null !== Hm && (0, Fm.jsxs)("span", {
+            children: [Pm, void 0 === dm ? Hm : (0, Fm.jsx)(Bm.LinkPreserveSearch, {
               className: "StudioMonetiseLink",
-              to: sw,
-              children: dw
-            }), Sw]
+              to: dm,
+              children: Hm
+            }), Lm]
           })]
-        }), (0, Cw.jsx)(Ow.LinkPreserveSearch, {
+        }), (0, Fm.jsx)(Bm.LinkPreserveSearch, {
           className: "StudioMonetiseLink",
-          to: xw,
-          children: Kw("creatorMonetise:viewingAsExit")
+          to: Um,
+          children: xm("creatorMonetise:viewingAsExit")
         })]
       })
     }
   },
-  10288: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => Ww,
-      f: () => Ow,
-      j: () => Sw,
-      m: () => vw,
-      q: () => ow
+  10369: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Pm,
+      g: () => Bm,
+      j: () => Lm,
+      k: () => Dm,
+      l: () => Am
     });
-    var sw = xw(1390),
-      Kw = xw(2164);
-    const ow = "viewAs",
-      vw = "creator";
+    var dm = Um(1299),
+      xm = Um(2028);
+    const Am = "viewAs",
+      Dm = "creator";
 
-    function Ow(ww) {
-      let dw = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const xw = (0, Kw.r)((0, sw.c)(ww), "monetise");
-      return dw ? `${xw}&${ow}=${vw}` : xw
+    function Bm(mm) {
+      let Hm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const Um = (0, xm.x)((0, dm.e)(mm), "monetise");
+      return Hm ? `${Um}&${Am}=${Dm}` : Um
     }
 
-    function Ww(ww) {
-      let dw = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const xw = `${Kw.v.monetise}/${encodeURIComponent(ww)}`;
-      return dw ? `${xw}?${ow}=${vw}` : xw
+    function Pm(mm) {
+      let Hm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const Um = `${xm.A.monetise}/${encodeURIComponent(mm)}`;
+      return Hm ? `${Um}?${Am}=${Dm}` : Um
     }
-    const Sw = "/docs/how-to-monetise-your-game"
+    const Lm = "/docs/how-to-monetise-your-game"
   },
-  10251: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => Ww
+  10325: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Pm
     });
-    var sw = xw(1412),
-      Kw = xw.n(sw),
-      ow = xw(801),
-      vw = xw(1567),
-      Ow = xw(1446);
+    var dm = Um(1319),
+      xm = Um.n(dm),
+      Am = Um(780),
+      Dm = Um(1471),
+      Bm = Um(1361);
 
-    function Ww(ww) {
+    function Pm(mm) {
       let {
-        ccu: dw
-      } = ww;
+        ccu: Hm
+      } = mm;
       const {
-        t: xw
-      } = (0, vw.I)();
-      return (0, Ow.jsxs)("div", {
-        className: Kw()("StudioLiveCcu", {
-          StudioLiveCcuUnknown: null === dw
+        t: Um
+      } = (0, Dm.I)();
+      return (0, Bm.jsxs)("div", {
+        className: xm()("StudioLiveCcu", {
+          StudioLiveCcuUnknown: null === Hm
         }),
-        children: [(0, Ow.jsx)("span", {
+        children: [(0, Bm.jsx)("span", {
           className: "StudioLiveCcuDot"
-        }), xw("studio:liveCcu", {
-          players: null === dw ? "-" : (0, ow.J)(dw)
+        }), Um("studio:liveCcu", {
+          players: null === Hm ? "-" : (0, Am.K)(Hm)
         })]
       })
     }
   },
-  10121: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => vw,
-      e: () => ow,
-      i: () => Kw
+  10218: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Dm,
+      g: () => Am,
+      j: () => xm
     });
-    var sw = xw(66);
+    var dm = Um(50);
 
-    function Kw(ww, dw, xw, Kw) {
+    function xm(mm, Hm, Um, xm) {
       let {
-        keepOnReload: ow,
-        keepOnFailedReload: vw = !1
+        keepOnReload: Am,
+        keepOnFailedReload: Dm = !1
       } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      const [Ow, Ww] = (0, sw.useState)({
+      const [Bm, Pm] = (0, dm.useState)({
         status: "loading"
       });
-      (0, sw.useEffect)((() => {
-        if (!xw) return;
-        let dw = !1;
-        return Ww((ww => "loaded" === ww.status && !0 === (null === ow || void 0 === ow ? void 0 : ow(ww.data)) ? ww : {
+      (0, dm.useEffect)((() => {
+        if (!Um) return;
+        let Hm = !1;
+        return Pm((mm => "loaded" === mm.status && !0 === (null === Am || void 0 === Am ? void 0 : Am(mm.data)) ? mm : {
           status: "loading"
-        })), ww().then((ww => {
-          dw || Ww({
+        })), mm().then((mm => {
+          Hm || Pm({
             status: "loaded",
-            data: ww
+            data: mm
           })
-        })).catch((ww => {
-          console.error(Kw, ww), dw || Ww((ww => vw && "loaded" === ww.status ? ww : {
+        })).catch((mm => {
+          console.error(xm, mm), Hm || Pm((mm => Dm && "loaded" === mm.status ? mm : {
             status: "error"
           }))
         })), () => {
-          dw = !0
+          Hm = !0
         }
-      }), [xw, ...dw]);
-      return [Ow, (0, sw.useCallback)((ww => {
-        Ww((dw => "loaded" === dw.status ? {
+      }), [Um, ...Hm]);
+      return [Bm, (0, dm.useCallback)((mm => {
+        Pm((Hm => "loaded" === Hm.status ? {
           status: "loaded",
-          data: ww(dw.data)
-        } : dw))
+          data: mm(Hm.data)
+        } : Hm))
       }), [])]
     }
 
-    function ow(ww, dw, xw, sw) {
-      return Kw(ww, dw, xw, sw)[0]
+    function Am(mm, Hm, Um, dm) {
+      return xm(mm, Hm, Um, dm)[0]
     }
 
-    function vw() {
-      for (var ww = arguments.length, dw = new Array(ww), xw = 0; xw < ww; xw++) dw[xw] = arguments[xw];
-      return dw.some((ww => "error" === ww.status)) ? "error" : dw.some((ww => "loading" === ww.status)) ? "loading" : "ready"
+    function Dm() {
+      for (var mm = arguments.length, Hm = new Array(mm), Um = 0; Um < mm; Um++) Hm[Um] = arguments[Um];
+      return Hm.some((mm => "error" === mm.status)) ? "error" : Hm.some((mm => "loading" === mm.status)) ? "loading" : "ready"
     }
   },
-  8600: (ww, dw, xw) => {
-    function sw(ww) {
+  8660: (mm, Hm, Um) => {
+    function dm(mm) {
       return {
-        notAfter: ww
+        notAfter: mm
       }
     }
-    xw.d(dw, {
-      B: () => Cw,
-      F: () => Hw,
-      d: () => Ww,
-      h: () => Sw,
-      j: () => Ow,
-      n: () => sw,
-      r: () => Kw,
-      v: () => ow,
-      z: () => vw
+    Um.d(Hm, {
+      c: () => Pm,
+      g: () => Lm,
+      k: () => Bm,
+      l: () => dm,
+      n: () => xm,
+      p: () => Am,
+      r: () => Dm,
+      t: () => Fm,
+      x: () => hm
     });
-    const Kw = sw("\\w$."),
-      ow = sw("\\w.,");
+    const xm = dm("\\w$."),
+      Am = dm("\\w.,");
 
-    function vw(ww) {
-      return dw => Ww(dw, ww)
+    function Dm(mm) {
+      return Hm => Pm(Hm, mm)
     }
 
-    function Ow(ww) {
-      return dw => !ww.test(dw.input.slice(0, dw.index))
+    function Bm(mm) {
+      return Hm => !mm.test(Hm.input.slice(0, Hm.index))
     }
 
-    function Ww(ww, dw) {
-      return ww.index > 0 && new RegExp(`[${dw}]`).test(ww.input[ww.index - 1])
+    function Pm(mm, Hm) {
+      return mm.index > 0 && new RegExp(`[${Hm}]`).test(mm.input[mm.index - 1])
     }
 
-    function Sw(ww, dw, xw) {
-      return function(ww) {
-        return void 0 !== ww && "function" !== typeof ww
-      }(xw) ? function(ww, dw, xw) {
-        const sw = dw.flags.replace(/[gy]/g, ""),
-          Kw = new RegExp(`[^${xw}](?:${dw.source})`, `${sw}g`),
-          ow = [],
-          vw = xw => {
-            const sw = xw.index + xw[0].length;
-            return ("" === xw[0] ? bw(ww, dw, sw) : sw) - 1
+    function Lm(mm, Hm, Um) {
+      return function(mm) {
+        return void 0 !== mm && "function" !== typeof mm
+      }(Um) ? function(mm, Hm, Um) {
+        const dm = Hm.flags.replace(/[gy]/g, ""),
+          xm = new RegExp(`[^${Um}](?:${Hm.source})`, `${dm}g`),
+          Am = [],
+          Dm = Um => {
+            const dm = Um.index + Um[0].length;
+            return ("" === Um[0] ? bm(mm, Hm, dm) : dm) - 1
           },
-          Ow = new RegExp(`(?:${dw.source})`, `${sw}y`).exec(ww);
-        if (Ow) {
-          if (ow.push(Ow), !dw.global) return ow;
-          Kw.lastIndex = vw(Ow)
+          Bm = new RegExp(`(?:${Hm.source})`, `${dm}y`).exec(mm);
+        if (Bm) {
+          if (Am.push(Bm), !Hm.global) return Am;
+          xm.lastIndex = Dm(Bm)
         }
-        for (let Ww = Kw.exec(ww); Ww; Ww = Kw.exec(ww)) {
-          const xw = bw(ww, dw, Ww.index) - Ww.index;
-          if (Ww[0] = Ww[0].slice(xw), Ww.index += xw, ow.push(Ww), !dw.global) break;
-          Kw.lastIndex = vw(Ww)
+        for (let Pm = xm.exec(mm); Pm; Pm = xm.exec(mm)) {
+          const Um = bm(mm, Hm, Pm.index) - Pm.index;
+          if (Pm[0] = Pm[0].slice(Um), Pm.index += Um, Am.push(Pm), !Hm.global) break;
+          xm.lastIndex = Dm(Pm)
         }
-        return ow
-      }(ww, dw, xw.notAfter) : function(ww, dw, xw) {
-        const sw = new RegExp(dw.source, `${dw.flags.replace(/[gy]/g,"")}g`),
-          Kw = [];
-        for (let ow = sw.exec(ww); ow; ow = sw.exec(ww))
-          if (!xw || xw(ow)) {
-            if (Kw.push(ow), !dw.global) break;
-            "" === ow[0] && (sw.lastIndex = bw(ww, dw, sw.lastIndex))
-          } else sw.lastIndex = bw(ww, dw, ow.index);
-        return Kw
-      }(ww, dw, xw)
+        return Am
+      }(mm, Hm, Um.notAfter) : function(mm, Hm, Um) {
+        const dm = new RegExp(Hm.source, `${Hm.flags.replace(/[gy]/g,"")}g`),
+          xm = [];
+        for (let Am = dm.exec(mm); Am; Am = dm.exec(mm))
+          if (!Um || Um(Am)) {
+            if (xm.push(Am), !Hm.global) break;
+            "" === Am[0] && (dm.lastIndex = bm(mm, Hm, dm.lastIndex))
+          } else dm.lastIndex = bm(mm, Hm, Am.index);
+        return xm
+      }(mm, Hm, Um)
     }
 
-    function Cw(ww, dw, xw, sw) {
-      let Kw = "",
-        ow = 0;
-      for (const vw of Sw(ww, dw, xw)) Kw += ww.slice(ow, vw.index) + sw(vw), ow = vw.index + vw[0].length;
-      return Kw + ww.slice(ow)
+    function Fm(mm, Hm, Um, dm) {
+      let xm = "",
+        Am = 0;
+      for (const Dm of Lm(mm, Hm, Um)) xm += mm.slice(Am, Dm.index) + dm(Dm), Am = Dm.index + Dm[0].length;
+      return xm + mm.slice(Am)
     }
 
-    function Hw(ww, dw, xw) {
-      const sw = [];
-      let Kw = 0;
-      for (const ow of Sw(ww, dw, xw)) sw.push(ww.slice(Kw, ow.index)), Kw = ow.index + ow[0].length;
-      return [...sw, ww.slice(Kw)]
+    function hm(mm, Hm, Um) {
+      const dm = [];
+      let xm = 0;
+      for (const Am of Lm(mm, Hm, Um)) dm.push(mm.slice(xm, Am.index)), xm = Am.index + Am[0].length;
+      return [...dm, mm.slice(xm)]
     }
 
-    function bw(ww, dw, xw) {
-      var sw;
-      return xw + (dw.unicode && (null !== (sw = ww.codePointAt(xw)) && void 0 !== sw ? sw : 0) > 65535 ? 2 : 1)
+    function bm(mm, Hm, Um) {
+      var dm;
+      return Um + (Hm.unicode && (null !== (dm = mm.codePointAt(Um)) && void 0 !== dm ? dm : 0) > 65535 ? 2 : 1)
     }
   },
-  10213: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => vw,
-      d: () => Ow,
-      f: () => ow,
-      i: () => Kw
+  10285: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Dm,
+      e: () => Bm,
+      h: () => Am,
+      i: () => xm
     });
-    var sw = xw(10142);
+    var dm = Um(10231);
 
-    function Kw(ww) {
-      return ww.split(" / ").pop()
+    function xm(mm) {
+      return mm.split(" / ").pop()
     }
 
-    function ow(ww, dw) {
-      return /^-?\d+$/.test(dw) ? `${ww} ${dw}` : dw
+    function Am(mm, Hm) {
+      return /^-?\d+$/.test(Hm) ? `${mm} ${Hm}` : Hm
     }
 
-    function vw(ww, dw) {
-      for (const [xw, Kw] of Object.entries(ww))
-        if (xw !== sw.b)
-          for (const [ww, sw] of Object.entries(Kw)) dw(xw, ww, sw)
+    function Dm(mm, Hm) {
+      for (const [Um, xm] of Object.entries(mm))
+        if (Um !== dm.b)
+          for (const [mm, dm] of Object.entries(xm)) Hm(Um, mm, dm)
     }
 
-    function Ow(ww, dw) {
-      vw(ww, ((ww, xw, sw) => {
-        for (const [Kw, ow] of Object.entries(sw)) dw(ww, xw, Kw, ow)
+    function Bm(mm, Hm) {
+      Dm(mm, ((mm, Um, dm) => {
+        for (const [xm, Am] of Object.entries(dm)) Hm(mm, Um, xm, Am)
       }))
     }
   },
-  10215: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => Cw,
-      i: () => Sw,
-      k: () => Ww,
-      l: () => Ow,
-      m: () => Hw
+  10294: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => Fm,
+      d: () => Lm,
+      e: () => Pm,
+      g: () => Bm,
+      i: () => hm
     });
-    var sw = xw(10151),
-      Kw = xw(10213);
-    const ow = /^(deaths?|died|dies|die|dead|killed|eliminated|elimination)$/,
-      vw = /^(players?|by|from|the|of|to|in|on|at|other|unknown|none|type|cause|reason)$/;
+    var dm = Um(10237),
+      xm = Um(10285);
+    const Am = /^(deaths?|died|dies|die|dead|killed|eliminated|elimination)$/,
+      Dm = /^(players?|by|from|the|of|to|in|on|at|other|unknown|none|type|cause|reason)$/;
 
-    function Ow(ww) {
-      return (0, sw.A)(ww).some((ww => ow.test(ww)))
+    function Bm(mm) {
+      return (0, dm.J)(mm).some((mm => Am.test(mm)))
     }
 
-    function Ww(ww, dw, xw) {
-      const sw = new Map(ww.map((ww => [ww.name, ww]))),
-        ow = sw.get((0, Kw.i)(dw)),
-        vw = sw.get((0, Kw.i)(xw)),
-        Ww = new Map,
-        Sw = ww.filter((ww => {
-          const dw = Ww.get(ww.type),
-            xw = null !== dw && void 0 !== dw ? dw : Ow(ww.type);
-          return Ww.set(ww.type, xw), xw
-        })).sort(((ww, dw) => {
-          var xw, sw;
-          return (null !== (xw = dw.players) && void 0 !== xw ? xw : -1) - (null !== (sw = ww.players) && void 0 !== sw ? sw : -1) || ww.timeMs - dw.timeMs || ww.name.localeCompare(dw.name)
+    function Pm(mm, Hm, Um) {
+      const dm = new Map(mm.map((mm => [mm.name, mm]))),
+        Am = dm.get((0, xm.i)(Hm)),
+        Dm = dm.get((0, xm.i)(Um)),
+        Pm = new Map,
+        Lm = mm.filter((mm => {
+          const Hm = Pm.get(mm.type),
+            Um = null !== Hm && void 0 !== Hm ? Hm : Bm(mm.type);
+          return Pm.set(mm.type, Um), Um
+        })).sort(((mm, Hm) => {
+          var Um, dm;
+          return (null !== (Um = Hm.players) && void 0 !== Um ? Um : -1) - (null !== (dm = mm.players) && void 0 !== dm ? dm : -1) || mm.timeMs - Hm.timeMs || mm.name.localeCompare(Hm.name)
         }));
-      if (void 0 === ow || void 0 === vw || ow.timeMs > vw.timeMs) return {
+      if (void 0 === Am || void 0 === Dm || Am.timeMs > Dm.timeMs) return {
         window: null,
         atStep: [],
         elsewhere: []
       };
-      const Cw = ww => {
-          var dw;
-          return (null !== (dw = ww.categories) && void 0 !== dw ? dw : [{
-            ...ww,
+      const Fm = mm => {
+          var Hm;
+          return (null !== (Hm = mm.categories) && void 0 !== Hm ? Hm : [{
+            ...mm,
             name: null
-          }]).some((ww => {
+          }]).some((mm => {
             let {
-              name: dw,
-              timeMs: xw
-            } = ww;
-            const [sw, Kw] = (ww => {
-              var dw, xw;
-              const sw = null === (dw = ow.categories) || void 0 === dw ? void 0 : dw.find((dw => {
+              name: Hm,
+              timeMs: Um
+            } = mm;
+            const [dm, xm] = (mm => {
+              var Hm, Um;
+              const dm = null === (Hm = Am.categories) || void 0 === Hm ? void 0 : Hm.find((Hm => {
                   let {
-                    name: xw
-                  } = dw;
-                  return xw === ww
+                    name: Um
+                  } = Hm;
+                  return Um === mm
                 })),
-                Kw = null === (xw = vw.categories) || void 0 === xw ? void 0 : xw.find((dw => {
+                xm = null === (Um = Dm.categories) || void 0 === Um ? void 0 : Um.find((Hm => {
                   let {
-                    name: xw
-                  } = dw;
-                  return xw === ww
+                    name: Um
+                  } = Hm;
+                  return Um === mm
                 }));
-              return void 0 !== sw && void 0 !== Kw && sw.timeMs <= Kw.timeMs ? [sw.timeMs, Kw.timeMs] : [ow.timeMs, vw.timeMs]
-            })(dw);
-            return xw >= sw && xw <= Kw
+              return void 0 !== dm && void 0 !== xm && dm.timeMs <= xm.timeMs ? [dm.timeMs, xm.timeMs] : [Am.timeMs, Dm.timeMs]
+            })(Hm);
+            return Um >= dm && Um <= xm
           }))
         },
-        Hw = Sw.filter((ww => !Cw(ww)));
+        hm = Lm.filter((mm => !Fm(mm)));
       return {
         window: {
-          from: ow,
-          to: vw
+          from: Am,
+          to: Dm
         },
-        atStep: Sw.filter(Cw),
-        elsewhere: Hw
+        atStep: Lm.filter(Fm),
+        elsewhere: hm
       }
     }
 
-    function Sw(ww) {
-      var dw, xw;
-      const [sw] = ww.atStep, [Kw] = ww.elsewhere;
-      return void 0 === sw ? null : void 0 === Kw || (null !== (dw = sw.players) && void 0 !== dw ? dw : -1) >= (null !== (xw = Kw.players) && void 0 !== xw ? xw : -1) ? sw : null
+    function Lm(mm) {
+      var Hm, Um;
+      const [dm] = mm.atStep, [xm] = mm.elsewhere;
+      return void 0 === dm ? null : void 0 === xm || (null !== (Hm = dm.players) && void 0 !== Hm ? Hm : -1) >= (null !== (Um = xm.players) && void 0 !== Um ? Um : -1) ? dm : null
     }
 
-    function Cw(ww) {
-      const dw = ww => {
-          const dw = ww.name.length > ww.type.length ? (0, sw.A)(ww.name.slice(ww.type.length)).slice(0, 1) : [];
-          return (dw.length > 0 ? dw : (0, sw.A)(ww.type)).filter((ww => !ow.test(ww) && !vw.test(ww) && !/^\d+$/.test(ww))).map(Hw)
+    function Fm(mm) {
+      const Hm = mm => {
+          const Hm = mm.name.length > mm.type.length ? (0, dm.J)(mm.name.slice(mm.type.length)).slice(0, 1) : [];
+          return (Hm.length > 0 ? Hm : (0, dm.J)(mm.type)).filter((mm => !Am.test(mm) && !Dm.test(mm) && !/^\d+$/.test(mm))).map(hm)
         },
-        xw = new Set(ww.atStep.flatMap(dw));
-      return new Set(ww.elsewhere.flatMap(dw).filter((ww => !xw.has(ww))))
+        Um = new Set(mm.atStep.flatMap(Hm));
+      return new Set(mm.elsewhere.flatMap(Hm).filter((mm => !Um.has(mm))))
     }
 
-    function Hw(ww) {
-      return ww.length > 3 && ww.endsWith("s") && !ww.endsWith("ss") ? ww.slice(0, -1) : ww
+    function hm(mm) {
+      return mm.length > 3 && mm.endsWith("s") && !mm.endsWith("ss") ? mm.slice(0, -1) : mm
     }
   },
-  10142: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => sw,
-      d: () => ow,
-      h: () => vw,
-      i: () => Kw,
-      j: () => Ow,
-      k: () => Cw,
-      l: () => Ww
+  10231: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => dm,
+      d: () => Am,
+      f: () => Dm,
+      h: () => xm,
+      j: () => Bm,
+      n: () => Fm,
+      p: () => Pm
     });
-    const sw = "All Game Categories",
-      Kw = 120,
-      ow = 200,
-      vw = 500;
+    const dm = "All Game Categories",
+      xm = 120,
+      Am = 200,
+      Dm = 500;
 
-    function Ow(ww) {
-      return JSON.stringify([ww.game_category_id, ww.event_type, ww.event_value])
+    function Bm(mm) {
+      return JSON.stringify([mm.game_category_id, mm.event_type, mm.event_value])
     }
 
-    function Ww(ww, dw) {
-      const xw = new Map,
-        sw = new Map;
-      ww.forEach((ww => {
-        xw.set(ww, 0), sw.set(ww, [])
-      })), dw.forEach((ww => {
-        var dw, Kw;
-        xw.set(ww.toKey, (null !== (dw = xw.get(ww.toKey)) && void 0 !== dw ? dw : 0) + 1), null === (Kw = sw.get(ww.fromKey)) || void 0 === Kw || Kw.push(ww.toKey)
+    function Pm(mm, Hm) {
+      const Um = new Map,
+        dm = new Map;
+      mm.forEach((mm => {
+        Um.set(mm, 0), dm.set(mm, [])
+      })), Hm.forEach((mm => {
+        var Hm, xm;
+        Um.set(mm.toKey, (null !== (Hm = Um.get(mm.toKey)) && void 0 !== Hm ? Hm : 0) + 1), null === (xm = dm.get(mm.fromKey)) || void 0 === xm || xm.push(mm.toKey)
       }));
-      const Kw = ww.filter((ww => 0 === xw.get(ww))),
-        ow = [];
-      for (let Ow = 0; Ow < Kw.length; Ow++) {
-        var vw;
-        const ww = Kw[Ow];
-        ow.push(ww), null === (vw = sw.get(ww)) || void 0 === vw || vw.forEach((ww => {
-          const dw = xw.get(ww) - 1;
-          xw.set(ww, dw), 0 === dw && Kw.push(ww)
+      const xm = mm.filter((mm => 0 === Um.get(mm))),
+        Am = [];
+      for (let Bm = 0; Bm < xm.length; Bm++) {
+        var Dm;
+        const mm = xm[Bm];
+        Am.push(mm), null === (Dm = dm.get(mm)) || void 0 === Dm || Dm.forEach((mm => {
+          const Hm = Um.get(mm) - 1;
+          Um.set(mm, Hm), 0 === Hm && xm.push(mm)
         }))
       }
-      return ow.length === xw.size ? ow : null
+      return Am.length === Um.size ? Am : null
     }
 
-    function Sw(ww) {
-      let dw = 3735928559,
-        xw = 1103547991;
-      for (let sw = 0; sw < ww.length; sw++) {
-        const Kw = ww.charCodeAt(sw);
-        dw = Math.imul(dw ^ Kw, 2654435761), xw = Math.imul(xw ^ Kw, 1597334677)
+    function Lm(mm) {
+      let Hm = 3735928559,
+        Um = 1103547991;
+      for (let dm = 0; dm < mm.length; dm++) {
+        const xm = mm.charCodeAt(dm);
+        Hm = Math.imul(Hm ^ xm, 2654435761), Um = Math.imul(Um ^ xm, 1597334677)
       }
-      return dw = Math.imul(dw ^ dw >>> 16, 2246822507) ^ Math.imul(xw ^ xw >>> 13, 3266489909), xw = Math.imul(xw ^ xw >>> 16, 2246822507) ^ Math.imul(dw ^ dw >>> 13, 3266489909), (4294967296 * (2097151 & xw) + (dw >>> 0)).toString(36)
+      return Hm = Math.imul(Hm ^ Hm >>> 16, 2246822507) ^ Math.imul(Um ^ Um >>> 13, 3266489909), Um = Math.imul(Um ^ Um >>> 16, 2246822507) ^ Math.imul(Hm ^ Hm >>> 13, 3266489909), (4294967296 * (2097151 & Um) + (Hm >>> 0)).toString(36)
     }
 
-    function Cw(ww, dw) {
-      const xw = new Map;
-      ww.forEach((ww => {
-        xw.set(ww, [])
-      })), dw.forEach((ww => {
-        var dw;
-        null === (dw = xw.get(ww.toKey)) || void 0 === dw || dw.push(ww.fromKey)
+    function Fm(mm, Hm) {
+      const Um = new Map;
+      mm.forEach((mm => {
+        Um.set(mm, [])
+      })), Hm.forEach((mm => {
+        var Hm;
+        null === (Hm = Um.get(mm.toKey)) || void 0 === Hm || Hm.push(mm.fromKey)
       }));
-      const sw = new Map;
-      for (const vw of null !== (Kw = Ww(ww, dw)) && void 0 !== Kw ? Kw : []) {
-        var Kw, ow;
-        const ww = (null !== (ow = xw.get(vw)) && void 0 !== ow ? ow : []).map((ww => sw.get(ww))).sort();
-        sw.set(vw, Sw(JSON.stringify([vw, ww])))
+      const dm = new Map;
+      for (const Dm of null !== (xm = Pm(mm, Hm)) && void 0 !== xm ? xm : []) {
+        var xm, Am;
+        const mm = (null !== (Am = Um.get(Dm)) && void 0 !== Am ? Am : []).map((mm => dm.get(mm))).sort();
+        dm.set(Dm, Lm(JSON.stringify([Dm, mm])))
       }
-      return sw
+      return dm
     }
   },
-  10286: () => {},
-  8617: () => {}
+  10367: () => {},
+  8670: () => {}
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

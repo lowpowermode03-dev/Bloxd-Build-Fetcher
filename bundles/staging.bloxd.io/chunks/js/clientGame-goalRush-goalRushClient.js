@@ -1,73 +1,73 @@
 export const id = 21;
 export const ids = [21];
 export const modules = {
-  66043: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      default: () => Kw
+  66462: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      default: () => xm
     });
-    const sw = .4,
-      Kw = function(ww, dw, xw, Kw) {
-        let ow, {
-            localPlayerId: vw
-          } = Kw,
-          Ow = !1,
-          Ww = null,
-          Sw = null,
-          Cw = null,
-          Hw = 1,
-          bw = null,
-          mw = 0,
-          Dw = 0;
+    const dm = .4,
+      xm = function(mm, Hm, Um, xm) {
+        let Am, {
+            localPlayerId: Dm
+          } = xm,
+          Bm = !1,
+          Pm = null,
+          Lm = null,
+          Fm = null,
+          hm = 1,
+          bm = null,
+          am = 0,
+          km = 0;
 
-        function Yw() {
-          if (bw) {
-            const ww = bw;
-            ww.fade(ww.getVolume(), 0, 500), setTimeout((() => {
-              ww.stop()
-            }), 500), bw = null
+        function Rm() {
+          if (bm) {
+            const mm = bm;
+            mm.fade(mm.getVolume(), 0, 500), setTimeout((() => {
+              mm.stop()
+            }), 500), bm = null
           }
-          Dw = 0
+          km = 0
         }
 
-        function tw(ww) {
-          var dw;
-          if (!Ww || Ow || null === Sw) return void(bw && Yw());
-          const xw = Date.now();
-          if (!bw || xw - mw > 54e3) {
-            if (bw) {
-              const ww = bw;
-              ww.fade(ww.getVolume(), 0, 2e3), setTimeout((() => {
-                ww.stop()
+        function lm(mm) {
+          var Hm;
+          if (!Pm || Bm || null === Lm) return void(bm && Rm());
+          const Um = Date.now();
+          if (!bm || Um - am > 54e3) {
+            if (bm) {
+              const mm = bm;
+              mm.fade(mm.getVolume(), 0, 2e3), setTimeout((() => {
+                mm.stop()
               }), 2e3)
             }
-            bw = ow.playSound(vw, "crowdAmbience", sw, 1), mw = xw, Dw = sw
+            bm = Am.playSound(Dm, "crowdAmbience", dm, 1), am = Um, km = dm
           }
-          const Kw = function() {
-              if (null === Sw || null === Cw || !Ww) return 0;
-              const ww = ow.getPositionView(Ww);
-              if (!ww) return 0;
-              const dw = Math.abs(ww[2] - Sw),
-                xw = Math.abs(ww[2] - Cw),
-                sw = Math.min(dw, xw);
-              return Math.max(0, 1 - sw / Hw)
+          const xm = function() {
+              if (null === Lm || null === Fm || !Pm) return 0;
+              const mm = Am.getPositionView(Pm);
+              if (!mm) return 0;
+              const Hm = Math.abs(mm[2] - Lm),
+                Um = Math.abs(mm[2] - Fm),
+                dm = Math.min(Hm, Um);
+              return Math.max(0, 1 - dm / hm)
             }(),
-            tw = ww / 1e3;
-          Dw += (sw + .6 * Kw - Dw) * Math.min(1, 2 * tw), null === (dw = bw) || void 0 === dw || dw.setRelativeVolume(Dw)
+            lm = mm / 1e3;
+          km += (dm + .6 * xm - km) * Math.min(1, 2 * lm), null === (Hm = bm) || void 0 === Hm || Hm.setRelativeVolume(km)
         }
         return {
-          onCreate: ww => {
-            ow = ww
+          onCreate: mm => {
+            Am = mm
           },
-          onReceivedMessageFromServer: (ww, dw) => {
-            var xw;
-            "ballState" === ww ? (Ww = null !== (xw = dw.eId) && void 0 !== xw ? xw : null, Ww || Yw()) : "frozen" === ww ? Ow = dw.frozen : "pitchInfo" === ww && (Sw = dw.goalZRed, Cw = dw.goalZBlue, Hw = Math.abs(Cw - Sw) / 2)
+          onReceivedMessageFromServer: (mm, Hm) => {
+            var Um;
+            "ballState" === mm ? (Pm = null !== (Um = Hm.eId) && void 0 !== Um ? Um : null, Pm || Rm()) : "frozen" === mm ? Bm = Hm.frozen : "pitchInfo" === mm && (Lm = Hm.goalZRed, Fm = Hm.goalZBlue, hm = Math.abs(Fm - Lm) / 2)
           },
-          rb: ww => {
-            tw(ww)
+          Rb: mm => {
+            lm(mm)
           }
         }
       }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

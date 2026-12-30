@@ -1,80 +1,80 @@
 export const id = 312;
 export const ids = [312];
 export const modules = {
-  44746: (ww, dw, xw) => {
-    function sw(ww) {
-      return `hidden ${ww.changes} changes, ${Math.round(ww.hiddenMs)} ms`
+  45031: (mm, Hm, Um) => {
+    function dm(mm) {
+      return `hidden ${mm.changes} changes, ${Math.round(mm.hiddenMs)} ms`
     }
-    xw.d(dw, {
-      d: () => Kw,
-      e: () => sw
+    Um.d(Hm, {
+      e: () => xm,
+      f: () => dm
     });
-    class Kw {
+    class xm {
       constructor() {
         this.changes = 0, this.hiddenMs = 0, this.hiddenSinceMs = document.hidden ? performance.now() : -1
       }
-      changed(ww) {
-        this.changes++, document.hidden ? this.hiddenSinceMs = ww : this.hiddenSinceMs >= 0 && (this.hiddenMs += ww - this.hiddenSinceMs, this.hiddenSinceMs = -1)
+      changed(mm) {
+        this.changes++, document.hidden ? this.hiddenSinceMs = mm : this.hiddenSinceMs >= 0 && (this.hiddenMs += mm - this.hiddenSinceMs, this.hiddenSinceMs = -1)
       }
-      totals(ww) {
+      totals(mm) {
         return {
           changes: this.changes,
-          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? ww - this.hiddenSinceMs : 0)
+          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? mm - this.hiddenSinceMs : 0)
         }
       }
     }
   },
-  44749: (ww, dw, xw) => {
-    function sw(ww) {
-      return "string" === typeof ww ? ww : ww.key
+  45036: (mm, Hm, Um) => {
+    function dm(mm) {
+      return "string" === typeof mm ? mm : mm.key
     }
-    xw.d(dw, {
-      e: () => Kw,
-      g: () => sw
+    Um.d(Hm, {
+      c: () => xm,
+      e: () => dm
     });
-    class Kw {
-      constructor(ww, dw) {
-        this.layout = dw, this.layers = new Map;
-        const xw = ww.split("\n"),
-          sw = dw.imagesPerAtlas.reduce(((ww, dw) => ww + dw), 0);
-        xw.length === sw && dw.blockAtlasUrls.length === dw.imagesPerAtlas.length ? xw.forEach(((ww, dw) => {
-          this.layers.set(ww, dw)
-        })) : console.warn(`[blockIcon] icons draw from texture files: ${xw.length} texture names for the built atlas's ${sw} layers`)
+    class xm {
+      constructor(mm, Hm) {
+        this.layout = Hm, this.layers = new Map;
+        const Um = mm.split("\n"),
+          dm = Hm.imagesPerAtlas.reduce(((mm, Hm) => mm + Hm), 0);
+        Um.length === dm && Hm.blockAtlasUrls.length === Hm.imagesPerAtlas.length ? Um.forEach(((mm, Hm) => {
+          this.layers.set(mm, Hm)
+        })) : console.warn(`[blockIcon] icons draw from texture files: ${Um.length} texture names for the built atlas's ${dm} layers`)
       }
-      cell(ww, dw) {
-        const xw = this.layers.get(ww);
-        if (void 0 === xw) return null;
+      cell(mm, Hm) {
+        const Um = this.layers.get(mm);
+        if (void 0 === Um) return null;
         const {
-          blockAtlasUrls: sw,
-          imagesPerAtlas: Kw,
-          blockAtlasWidth: ow
+          blockAtlasUrls: dm,
+          imagesPerAtlas: xm,
+          blockAtlasWidth: Am
         } = this.layout;
-        let vw = 0,
-          Ow = xw;
-        for (; Ow >= Kw[vw];) Ow -= Kw[vw], vw++;
+        let Dm = 0,
+          Bm = Um;
+        for (; Bm >= xm[Dm];) Bm -= xm[Dm], Dm++;
         return {
-          key: `atlas:${xw}`,
-          sheetUrl: sw[vw],
-          top: Ow * ow,
-          size: ow,
-          fileUrl: dw
+          key: `atlas:${Um}`,
+          sheetUrl: dm[Dm],
+          top: Bm * Am,
+          size: Am,
+          fileUrl: Hm
         }
       }
     }
   },
-  44752: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => Dw,
-      g: () => mw,
-      k: () => Cw,
-      m: () => Hw,
-      q: () => Ww,
-      s: () => Sw,
-      t: () => Ow
+  45042: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => km,
+      c: () => am,
+      d: () => Fm,
+      h: () => hm,
+      l: () => Pm,
+      m: () => Lm,
+      n: () => Bm
     });
-    var sw = xw(2482),
-      Kw = xw(17);
-    const ow = {
+    var dm = Um(2342),
+      xm = Um(17);
+    const Am = {
       pageDraws: 0,
       modelPageDraws: 0,
       textureMs: 0,
@@ -87,418 +87,418 @@ export const modules = {
       workerStartedMs: -1
     };
 
-    function vw() {
-      return (0, sw.m)("frame")
+    function Dm() {
+      return (0, dm.q)("frame")
     }
 
-    function Ow(ww, dw) {
-      if (!vw()) return dw();
-      const xw = performance.now();
+    function Bm(mm, Hm) {
+      if (!Dm()) return Hm();
+      const Um = performance.now();
       try {
-        return dw()
+        return Hm()
       } finally {
-        const dw = performance.now() - xw;
-        ow[ww] += dw, ow.maxMs = Math.max(ow.maxMs, dw)
+        const Hm = performance.now() - Um;
+        Am[mm] += Hm, Am.maxMs = Math.max(Am.maxMs, Hm)
       }
     }
 
-    function Ww(ww) {
-      vw() && (ww ? ow.modelPageDraws++ : ow.pageDraws++)
+    function Pm(mm) {
+      Dm() && (mm ? Am.modelPageDraws++ : Am.pageDraws++)
     }
 
-    function Sw() {
-      vw() && ow.workerDraws++
+    function Lm() {
+      Dm() && Am.workerDraws++
     }
 
-    function Cw() {
-      vw() && ow.workerAskedMs < 0 && (ow.workerAskedMs = performance.now())
+    function Fm() {
+      Dm() && Am.workerAskedMs < 0 && (Am.workerAskedMs = performance.now())
     }
 
-    function Hw() {
-      vw() && ow.workerStartedMs < 0 && (ow.workerStartedMs = performance.now())
+    function hm() {
+      Dm() && Am.workerStartedMs < 0 && (Am.workerStartedMs = performance.now())
     }
-    let bw = null;
+    let bm = null;
 
-    function mw() {
-      return bw
+    function am() {
+      return bm
     }
 
-    function Dw() {
+    function km() {
       return {
-        ...ow
+        ...Am
       }
     }
-    Kw.m.subscribe("gameJoined", (() => {
-      vw() && (ow.maxMs = 0, bw = {
-        atJoin: Dw(),
+    xm.l.subscribe("gameJoined", (() => {
+      Dm() && (Am.maxMs = 0, bm = {
+        atJoin: km(),
         joinedMs: performance.now()
       })
     }))
   },
-  44728: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => Gw,
-      d: () => Fw,
-      e: () => hw,
-      f: () => Aw,
-      g: () => ew,
-      j: () => Uw,
-      l: () => iw,
-      n: () => jw
+  45022: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => Wm,
+      e: () => Om,
+      g: () => Jm,
+      i: () => om,
+      m: () => Vm,
+      p: () => Zm,
+      r: () => Cm,
+      t: () => zm
     });
-    var sw = xw(858),
-      Kw = xw(106);
-    const ow = new(xw(42138).d)(new URL(xw.p + xw.u(2), xw.b), {
+    var dm = Um(825),
+      xm = Um(92);
+    const Am = new(Um(42378).d)(new URL(Um.p + Um.u(2), Um.b), {
       name: "blockIconWorker",
       type: "module"
     });
-    var vw = xw(44737),
-      Ow = xw(1173),
-      Ww = xw(3240),
-      Sw = xw(44749),
-      Cw = xw(44752);
-    const Hw = 1e4,
-      bw = 3e4,
-      mw = 2e3,
-      Dw = 1e4;
-    let Yw = null,
-      tw = null,
-      Mw = null,
-      nw = 0,
-      Vw = !1,
-      Iw = 0,
-      Nw = null,
-      Pw = -1;
-    const yw = new Map;
-    let Ew = null;
-    const fw = new Map,
-      Jw = new Map,
-      pw = new Map,
-      Tw = new Map;
+    var Dm = Um(45029),
+      Bm = Um(1120),
+      Pm = Um(3171),
+      Lm = Um(45036),
+      Fm = Um(45042);
+    const hm = 1e4,
+      bm = 3e4,
+      am = 2e3,
+      km = 1e4;
+    let Rm = null,
+      lm = null,
+      Im = null,
+      Nm = 0,
+      sm = !1,
+      pm = 0,
+      Mm = null,
+      Km = -1;
+    const Qm = new Map;
+    let qm = null;
+    const cm = new Map,
+      Xm = new Map,
+      tm = new Map,
+      jm = new Map;
 
-    function Uw(ww) {
-      const dw = new Promise(((dw, xw) => {
-        const sw = new Image;
-        sw.crossOrigin = "anonymous", sw.fetchPriority = "high", sw.onload = () => {
-          dw(sw)
-        }, sw.onerror = () => {
-          xw(new Error(`A block icon's texture did not load: ${ww.slice(0,100)}`))
-        }, sw.src = ww
+    function Zm(mm) {
+      const Hm = new Promise(((Hm, Um) => {
+        const dm = new Image;
+        dm.crossOrigin = "anonymous", dm.fetchPriority = "high", dm.onload = () => {
+          Hm(dm)
+        }, dm.onerror = () => {
+          Um(new Error(`A block icon's texture did not load: ${mm.slice(0,100)}`))
+        }, dm.src = mm
       }));
-      return (0, Ww.g)(dw)
+      return (0, Pm.d)(Hm)
     }
 
-    function iw(ww) {
-      let dw = Tw.get(ww);
-      if (void 0 === dw) {
-        dw = (0, Ow.m)(Uw(ww), Dw, "the block atlas sheet timed out"), Tw.set(ww, dw);
-        const xw = () => {
-          Tw.delete(ww)
+    function Cm(mm) {
+      let Hm = jm.get(mm);
+      if (void 0 === Hm) {
+        Hm = (0, Bm.i)(Zm(mm), km, "the block atlas sheet timed out"), jm.set(mm, Hm);
+        const Um = () => {
+          jm.delete(mm)
         };
-        dw.then(xw, xw)
+        Hm.then(Um, Um)
       }
-      return dw
+      return Hm
     }
 
-    function aw(ww) {
-      var dw, xw;
-      Vw || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${ww}`), Vw = !0, null === (dw = Yw) || void 0 === dw || dw.terminate(), Yw = null, tw = null, fw.clear(), pw.clear(), Jw.clear();
+    function nm(mm) {
+      var Hm, Um;
+      sm || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${mm}`), sm = !0, null === (Hm = Rm) || void 0 === Hm || Hm.terminate(), Rm = null, lm = null, cm.clear(), tm.clear(), Xm.clear();
       for (const {
-          answer: sw
+          answer: dm
         }
-        of yw.values()) sw(null);
-      yw.clear(), null === (xw = Ew) || void 0 === xw || xw()
+        of Qm.values()) dm(null);
+      Qm.clear(), null === (Um = qm) || void 0 === Um || Um()
     }
 
-    function Aw() {
-      return null !== tw
+    function om() {
+      return null !== lm
     }
 
-    function jw() {
-      return (0, Cw.k)(), Mw ??= async function() {
+    function zm() {
+      return (0, Fm.d)(), Im ??= async function() {
         if ("undefined" === typeof Worker || "undefined" === typeof OffscreenCanvas || "undefined" === typeof createImageBitmap) return;
-        if ("page" === sw.c.ios_icon_worker_v1 && (0, Kw.isWebKit)()) return;
-        const ww = performance.now();
-        Nw = ww;
+        if ("page" === dm.d.ios_icon_worker_v1 && (0, xm.isWebKit)()) return;
+        const mm = performance.now();
+        Mm = mm;
         try {
-          Yw = await async function() {
-            return await ow.ready(), ow.start()
+          Rm = await async function() {
+            return await Am.ready(), Am.start()
           }()
-        } catch (Sw) {
-          return void aw(`did not start (${String(Sw)})`)
+        } catch (Lm) {
+          return void nm(`did not start (${String(Lm)})`)
         }
-        let dw = () => {};
-        const xw = new Promise((ww => {
-          dw = ww
+        let Hm = () => {};
+        const Um = new Promise((mm => {
+          Hm = mm
         }));
-        Yw.onmessage = xw => {
+        Rm.onmessage = Um => {
           let {
-            data: sw
-          } = xw;
-          if ("started" === sw.type) tw = Yw, Pw = performance.now() - ww, (0, Cw.m)(), dw();
-          else if ("failed" === sw.type) aw(`failed a draw (${sw.message})`);
+            data: dm
+          } = Um;
+          if ("started" === dm.type) lm = Rm, Km = performance.now() - mm, (0, Fm.h)(), Hm();
+          else if ("failed" === dm.type) nm(`failed a draw (${dm.message})`);
           else {
-            var Kw;
-            const ww = yw.get(sw.id);
-            ww && (ww.icon && ((0, vw.e)(sw.id), (0, Cw.s)()), ww.answer(sw), yw.delete(sw.id)), null === (Kw = Ew) || void 0 === Kw || Kw()
+            var xm;
+            const mm = Qm.get(dm.id);
+            mm && (mm.icon && ((0, Dm.f)(dm.id), (0, Fm.m)()), mm.answer(dm), Qm.delete(dm.id)), null === (xm = qm) || void 0 === xm || xm()
           }
-        }, Yw.onerror = ww => {
-          ww.preventDefault(), aw(`stopped (${ww.message||"its script did not load or run"})`), dw()
+        }, Rm.onerror = mm => {
+          mm.preventDefault(), nm(`stopped (${mm.message||"its script did not load or run"})`), Hm()
         };
-        const Ww = `did not start in ${bw/1e3} s`;
-        await (0, Ow.m)(xw, bw, Ww).catch((() => {
-          aw(Ww)
+        const Pm = `did not start in ${bm/1e3} s`;
+        await (0, Bm.i)(Um, bm, Pm).catch((() => {
+          nm(Pm)
         }))
-      }(), Mw
+      }(), Im
     }
 
-    function hw() {
-      return Vw ? {
+    function Jm() {
+      return sm ? {
         worker: "stopped",
-        workerStartMs: Pw
-      } : null !== tw ? {
+        workerStartMs: Km
+      } : null !== lm ? {
         worker: "started",
-        workerStartMs: Pw
-      } : null !== Nw ? {
+        workerStartMs: Km
+      } : null !== Mm ? {
         worker: "starting",
-        workerStartMs: performance.now() - Nw
+        workerStartMs: performance.now() - Mm
       } : {
         worker: "none",
-        workerStartMs: Pw
+        workerStartMs: Km
       }
     }
 
-    function qw() {
-      if (null !== Ew || 0 === yw.size) return;
-      const ww = new Promise((ww => {
-          Ew = ww
+    function um() {
+      if (null !== qm || 0 === Qm.size) return;
+      const mm = new Promise((mm => {
+          qm = mm
         })),
-        dw = `did not answer in ${Hw/1e3} s`;
-      (0, Ow.m)(ww, Hw, dw).then((() => {
-        Ew = null, qw()
+        Hm = `did not answer in ${hm/1e3} s`;
+      (0, Bm.i)(mm, hm, Hm).then((() => {
+        qm = null, um()
       }), (() => {
-        Ew = null, aw(dw)
+        qm = null, nm(Hm)
       }))
     }
 
-    function uw(ww, dw) {
-      let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      ww.postMessage(dw, xw)
+    function Tm(mm, Hm) {
+      let Um = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      mm.postMessage(Hm, Um)
     }
 
-    function rw(ww, dw, xw) {
-      let sw = ww.get(dw);
-      return void 0 === sw && (sw = xw(), sw.catch((() => {
-        ww.get(dw) === sw && ww.delete(dw)
-      })), ww.set(dw, sw)), sw
+    function em(mm, Hm, Um) {
+      let dm = mm.get(Hm);
+      return void 0 === dm && (dm = Um(), dm.catch((() => {
+        mm.get(Hm) === dm && mm.delete(Hm)
+      })), mm.set(Hm, dm)), dm
     }
-    async function lw(ww, dw, xw) {
+    async function Sm(mm, Hm, Um) {
       try {
-        const sw = await createImageBitmap(dw);
-        uw(ww, xw(sw), [sw])
-      } catch (sw) {
-        aw(`could not take an image (${String(sw)})`)
+        const dm = await createImageBitmap(Hm);
+        Tm(mm, Um(dm), [dm])
+      } catch (dm) {
+        nm(`could not take an image (${String(dm)})`)
       }
     }
 
-    function kw(ww, dw) {
-      const xw = (0, Sw.g)(dw);
-      return rw(fw, xw, (async () => {
-        if ("string" !== typeof dw) try {
+    function rm(mm, Hm) {
+      const Um = (0, Lm.e)(Hm);
+      return em(cm, Um, (async () => {
+        if ("string" !== typeof Hm) try {
           return void await
-          function(ww, dw) {
+          function(mm, Hm) {
             let {
-              sheetUrl: xw,
-              key: sw,
-              top: Kw,
-              size: ow
-            } = dw, vw = pw.get(xw);
-            if (void 0 === vw) {
-              const dw = [];
-              vw = {
-                cells: dw,
-                sent: Qw(ww, xw, dw)
-              }, pw.set(xw, vw)
+              sheetUrl: Um,
+              key: dm,
+              top: xm,
+              size: Am
+            } = Hm, Dm = tm.get(Um);
+            if (void 0 === Dm) {
+              const Hm = [];
+              Dm = {
+                cells: Hm,
+                sent: gm(mm, Um, Hm)
+              }, tm.set(Um, Dm)
             }
-            return vw.cells.push({
-              key: sw,
-              top: Kw,
-              size: ow
-            }), vw.sent
-          }(ww, dw)
+            return Dm.cells.push({
+              key: dm,
+              top: xm,
+              size: Am
+            }), Dm.sent
+          }(mm, Hm)
         } catch {}
-        const sw = await Uw("string" === typeof dw ? dw : dw.fileUrl);
-        await lw(ww, sw, (ww => ({
+        const dm = await Zm("string" === typeof Hm ? Hm : Hm.fileUrl);
+        await Sm(mm, dm, (mm => ({
           type: "texture",
-          key: xw,
-          bitmap: ww
+          key: Um,
+          bitmap: mm
         })))
       }))
     }
-    async function Qw(ww, dw, xw) {
+    async function gm(mm, Hm, Um) {
       try {
-        const sw = await createImageBitmap(await iw(dw));
-        uw(ww, {
+        const dm = await createImageBitmap(await Cm(Hm));
+        Tm(mm, {
           type: "sheet",
-          bitmap: sw,
-          cells: xw
-        }, [sw])
+          bitmap: dm,
+          cells: Um
+        }, [dm])
       } finally {
-        pw.delete(dw)
+        tm.delete(Hm)
       }
     }
-    async function Rw(ww, dw) {
-      jw();
-      const xw = tw;
-      if (null === xw) return null;
-      if (await ww(xw), tw !== xw) return null;
-      const sw = await zw(xw, dw);
-      return "drawn" === (null === sw || void 0 === sw ? void 0 : sw.type) ? sw.url : null
+    async function ym(mm, Hm) {
+      zm();
+      const Um = lm;
+      if (null === Um) return null;
+      if (await mm(Um), lm !== Um) return null;
+      const dm = await Em(Um, Hm);
+      return "drawn" === (null === dm || void 0 === dm ? void 0 : dm.type) ? dm.url : null
     }
 
-    function zw(ww, dw, xw) {
-      const sw = ++Iw;
-      return new Promise((Kw => {
-        const ow = dw(sw);
-        yw.set(sw, {
-          icon: "draw" === ow.type || "drawModel" === ow.type,
-          answer: Kw
-        }), uw(ww, ow, xw), qw()
+    function Em(mm, Hm, Um) {
+      const dm = ++pm;
+      return new Promise((xm => {
+        const Am = Hm(dm);
+        Qm.set(dm, {
+          icon: "draw" === Am.type || "drawModel" === Am.type,
+          answer: xm
+        }), Tm(mm, Am, Um), um()
       }))
     }
-    async function ew(ww, dw, xw) {
-      let sw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      const Kw = jw();
-      if (Vw) return "no_worker";
-      if (nw > 0) return "late";
-      let ow = !1;
-      const Ww = (async () => {
-        var Ow;
-        if (null === tw && await Kw, null === tw || ow) return "no_worker";
-        const Ww = ww.slice();
-        if ((0, vw.i)(), null !== sw) {
-          const ww = [...yw.values()].filter((ww => {
+    async function Vm(mm, Hm, Um) {
+      let dm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      const xm = zm();
+      if (sm) return "no_worker";
+      if (Nm > 0) return "late";
+      let Am = !1;
+      const Pm = (async () => {
+        var Bm;
+        if (null === lm && await xm, null === lm || Am) return "no_worker";
+        const Pm = mm.slice();
+        if ((0, Dm.g)(), null !== dm) {
+          const mm = [...Qm.values()].filter((mm => {
             let {
-              icon: dw
-            } = ww;
-            return dw
+              icon: Hm
+            } = mm;
+            return Hm
           })).length;
-          sw.markSent(Iw, ww, yw.size - ww)
+          dm.markSent(pm, mm, Qm.size - mm)
         }
-        const Sw = await zw(tw, (ww => ({
+        const Lm = await Em(lm, (mm => ({
           type: "levels",
-          id: ww,
-          png: Ww,
-          flipY: dw,
-          bleed: xw
-        })), [Ww.buffer]);
-        return "levels" !== (null === Sw || void 0 === Sw ? void 0 : Sw.type) ? "no_worker" : null !== (Ow = Sw.image) && void 0 !== Ow ? Ow : "unread"
+          id: mm,
+          png: Pm,
+          flipY: Hm,
+          bleed: Um
+        })), [Pm.buffer]);
+        return "levels" !== (null === Lm || void 0 === Lm ? void 0 : Lm.type) ? "no_worker" : null !== (Bm = Lm.image) && void 0 !== Bm ? Bm : "unread"
       })();
       try {
-        return await (0, Ow.m)(Ww, mw, `no levels in ${mw/1e3} s`)
-      } catch (Sw) {
-        if (!(Sw instanceof Ow.h)) throw null === sw || void 0 === sw || sw.markUnsent(), Sw;
-        ow = !0, nw++;
-        const ww = () => {
-          nw--
+        return await (0, Bm.i)(Pm, am, `no levels in ${am/1e3} s`)
+      } catch (Lm) {
+        if (!(Lm instanceof Bm.g)) throw null === dm || void 0 === dm || dm.markUnsent(), Lm;
+        Am = !0, Nm++;
+        const mm = () => {
+          Nm--
         };
-        return Ww.then(ww, ww), "late"
+        return Pm.then(mm, mm), "late"
       }
     }
 
-    function Gw(ww, dw, xw) {
-      return Rw((dw => Promise.all([ww.top, ww.left, ww.right].map((ww => kw(dw, ww))))), (sw => {
+    function Wm(mm, Hm, Um) {
+      return ym((Hm => Promise.all([mm.top, mm.left, mm.right].map((mm => rm(Hm, mm))))), (dm => {
         const {
-          top: Kw,
-          left: ow,
-          right: vw,
-          itemType: Ow
-        } = ww;
+          top: xm,
+          left: Am,
+          right: Dm,
+          itemType: Bm
+        } = mm;
         return {
           type: "draw",
-          id: sw,
-          top: (0, Sw.g)(Kw),
-          left: (0, Sw.g)(ow),
-          right: (0, Sw.g)(vw),
-          itemType: Ow,
-          size: dw,
-          outlineWidth: xw
+          id: dm,
+          top: (0, Lm.e)(xm),
+          left: (0, Lm.e)(Am),
+          right: (0, Lm.e)(Dm),
+          itemType: Bm,
+          size: Hm,
+          outlineWidth: Um
         }
       }))
     }
 
-    function Fw(ww, dw, xw, sw) {
-      return Rw((xw => function(ww, dw, xw) {
-        return rw(Jw, dw, (async () => {
+    function Om(mm, Hm, Um, dm) {
+      return ym((Um => function(mm, Hm, Um) {
+        return em(Xm, Hm, (async () => {
           const {
-            texture: sw,
-            ...Kw
-          } = await xw();
-          await lw(ww, await Uw(sw), (ww => ({
+            texture: dm,
+            ...xm
+          } = await Um();
+          await Sm(mm, await Zm(dm), (mm => ({
             type: "model",
-            name: dw,
-            bitmap: ww,
-            geometry: Kw
+            name: Hm,
+            bitmap: mm,
+            geometry: xm
           })))
         }))
-      }(xw, ww, dw)), (dw => ({
+      }(Um, mm, Hm)), (Hm => ({
         type: "drawModel",
-        id: dw,
-        name: ww,
-        size: xw,
-        outlineWidth: sw
+        id: Hm,
+        name: mm,
+        size: Um,
+        outlineWidth: dm
       })))
     }
   },
-  44737: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => mw,
-      e: () => Cw,
-      i: () => Hw
+  45029: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => am,
+      f: () => Fm,
+      g: () => hm
     });
-    var sw = xw(1767),
-      Kw = xw(44746);
-    const ow = -1,
-      vw = new Set;
-    let Ow = null;
+    var dm = Um(1673),
+      xm = Um(45031);
+    const Am = -1,
+      Dm = new Set;
+    let Bm = null;
 
-    function Ww(ww) {
+    function Pm(mm) {
       let {
-        startTime: dw,
-        duration: xw
-      } = ww;
-      for (const sw of vw) sw.addLongTask(dw, dw + xw)
+        startTime: Hm,
+        duration: Um
+      } = mm;
+      for (const dm of Dm) dm.addLongTask(Hm, Hm + Um)
     }
 
-    function Sw() {
-      for (const ww of vw) ww.noteVisibility()
+    function Lm() {
+      for (const mm of Dm) mm.noteVisibility()
     }
 
-    function Cw(ww) {
-      for (const dw of vw) dw.addIconAnswered(ww)
+    function Fm(mm) {
+      for (const Hm of Dm) Hm.addIconAnswered(mm)
     }
 
-    function Hw() {
-      for (const ww of vw) ww.addPictureSent()
+    function hm() {
+      for (const mm of Dm) mm.addPictureSent()
     }
 
-    function bw() {
-      var ww;
-      vw.clear(), document.removeEventListener("visibilitychange", Sw), null === (ww = Ow) || void 0 === ww || ww.disconnect(), Ow = null
+    function bm() {
+      var mm;
+      Dm.clear(), document.removeEventListener("visibilitychange", Lm), null === (mm = Bm) || void 0 === mm || mm.disconnect(), Bm = null
     }
-    class mw {
+    class am {
       constructor() {
-        this.hidden = new Kw.d, this.askedMs = performance.now(), this.stallMs = 0, this.sent = null, 0 === vw.size && (document.addEventListener("visibilitychange", Sw), Ow = (0, sw.f)("longtask", Ww)), vw.add(this)
+        this.hidden = new xm.e, this.askedMs = performance.now(), this.stallMs = 0, this.sent = null, 0 === Dm.size && (document.addEventListener("visibilitychange", Lm), Bm = (0, dm.i)("longtask", Pm)), Dm.add(this)
       }
-      markSent(ww, dw, xw) {
+      markSent(mm, Hm, Um) {
         this.sent = {
           atMs: performance.now(),
-          lastId: ww,
-          iconsAhead: dw,
-          iconsAheadLeft: dw,
-          iconsAheadMs: ow,
+          lastId: mm,
+          iconsAhead: Hm,
+          iconsAheadLeft: Hm,
+          iconsAheadMs: Am,
           iconsDrawn: 0,
-          otherPictures: xw
+          otherPictures: Um
         }
       }
       markUnsent() {
@@ -510,85 +510,85 @@ export const modules = {
       addPictureSent() {
         null !== this.sent && this.sent.otherPictures++
       }
-      addIconAnswered(ww) {
-        null !== this.sent && (this.sent.iconsDrawn++, ww <= this.sent.lastId && (this.sent.iconsAheadLeft--, this.sent.iconsAheadMs = performance.now() - this.sent.atMs))
+      addIconAnswered(mm) {
+        null !== this.sent && (this.sent.iconsDrawn++, mm <= this.sent.lastId && (this.sent.iconsAheadLeft--, this.sent.iconsAheadMs = performance.now() - this.sent.atMs))
       }
-      addLongTask(ww, dw) {
-        this.stallMs += Math.max(dw - Math.max(ww, this.askedMs), 0)
+      addLongTask(mm, Hm) {
+        this.stallMs += Math.max(Hm - Math.max(mm, this.askedMs), 0)
       }
-      report(ww) {
-        var dw;
+      report(mm) {
+        var Hm;
         let {
-          worker: xw,
-          workerStartMs: sw
-        } = ww;
-        null === (dw = Ow) || void 0 === dw || dw.takeRecords().forEach(Ww);
-        const Kw = performance.now(),
-          vw = {
-            waitedMs: Kw - this.askedMs,
-            hiddenMs: this.hidden.totals(Kw).hiddenMs,
-            workerStartMs: sw,
-            ...this.sentNumbers(Kw),
-            stallMs: null === Ow ? ow : this.stallMs
+          worker: Um,
+          workerStartMs: dm
+        } = mm;
+        null === (Hm = Bm) || void 0 === Hm || Hm.takeRecords().forEach(Pm);
+        const xm = performance.now(),
+          Dm = {
+            waitedMs: xm - this.askedMs,
+            hiddenMs: this.hidden.totals(xm).hiddenMs,
+            workerStartMs: dm,
+            ...this.sentNumbers(xm),
+            stallMs: null === Bm ? Am : this.stallMs
           };
-        bw();
-        const Sw = {
-          worker: xw
+        bm();
+        const Lm = {
+          worker: Um
         };
-        for (const [ow, Ow] of Object.entries(vw)) Sw[ow] = String(Math.round(Ow));
-        return Sw
+        for (const [Am, Bm] of Object.entries(Dm)) Lm[Am] = String(Math.round(Bm));
+        return Lm
       }
-      sentNumbers(ww) {
+      sentNumbers(mm) {
         if (null === this.sent) return {
-          sentAfterMs: ow,
-          iconsAhead: ow,
-          iconsAheadMs: ow,
-          iconsDrawn: ow,
-          otherPictures: ow
+          sentAfterMs: Am,
+          iconsAhead: Am,
+          iconsAheadMs: Am,
+          iconsDrawn: Am,
+          otherPictures: Am
         };
         const {
-          atMs: dw,
-          iconsAhead: xw,
-          iconsAheadLeft: sw,
-          iconsAheadMs: Kw,
-          iconsDrawn: vw,
-          otherPictures: Ow
+          atMs: Hm,
+          iconsAhead: Um,
+          iconsAheadLeft: dm,
+          iconsAheadMs: xm,
+          iconsDrawn: Dm,
+          otherPictures: Bm
         } = this.sent;
         return {
-          sentAfterMs: dw - this.askedMs,
-          iconsAhead: xw,
-          iconsAheadMs: sw > 0 ? ww - dw : Kw,
-          iconsDrawn: vw,
-          otherPictures: Ow
+          sentAfterMs: Hm - this.askedMs,
+          iconsAhead: Um,
+          iconsAheadMs: dm > 0 ? mm - Hm : xm,
+          iconsDrawn: Dm,
+          otherPictures: Bm
         }
       }
       end() {
-        vw.delete(this), 0 === vw.size && bw()
+        Dm.delete(this), 0 === Dm.size && bm()
       }
     }
   },
-  42138: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Kw
+  42378: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => xm
     });
-    const sw = {
-      wait: function(ww) {
-        return new Promise((dw => {
-          setTimeout(dw, ww)
+    const dm = {
+      wait: function(mm) {
+        return new Promise((Hm => {
+          setTimeout(Hm, mm)
         }))
       },
       stallMs: 2e4
     };
-    class Kw {
-      constructor(ww) {
-        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : sw;
-        this.url = ww, this.options = dw, this.timing = xw, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ww
+    class xm {
+      constructor(mm) {
+        let Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          Um = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : dm;
+        this.url = mm, this.options = Hm, this.timing = Um, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = mm
       }
       ready() {
         if (null === this.fetched) {
-          const ww = new AbortController;
-          this.fetchAbort = ww, this.fetched = this.fetchWithRetries(ww.signal).then((dw => (this.fetchAbort === ww && (this.fetchAbort = null), dw)))
+          const mm = new AbortController;
+          this.fetchAbort = mm, this.fetched = this.fetchWithRetries(mm.signal).then((Hm => (this.fetchAbort === mm && (this.fetchAbort = null), Hm)))
         }
         return this.fetched
       }
@@ -604,51 +604,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(ww) {
-        for (let dw = 0;; dw++) {
-          const xw = new URL(this.url);
-          if (dw > 0 && xw.searchParams.set("cache-bust", `${Date.now()}-${dw}`), await this.fetchWhole(xw, ww)) return this.scriptUrl = xw, !0;
-          if (dw >= 3 || ww.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** dw), ww.aborted) return !1
+      async fetchWithRetries(mm) {
+        for (let Hm = 0;; Hm++) {
+          const Um = new URL(this.url);
+          if (Hm > 0 && Um.searchParams.set("cache-bust", `${Date.now()}-${Hm}`), await this.fetchWhole(Um, mm)) return this.scriptUrl = Um, !0;
+          if (Hm >= 3 || mm.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** Hm), mm.aborted) return !1
         }
       }
-      async fetchWhole(ww, dw) {
-        const xw = new AbortController;
-        let sw;
-        const Kw = () => {
-            clearTimeout(sw), sw = setTimeout((() => {
-              xw.abort()
+      async fetchWhole(mm, Hm) {
+        const Um = new AbortController;
+        let dm;
+        const xm = () => {
+            clearTimeout(dm), dm = setTimeout((() => {
+              Um.abort()
             }), this.timing.stallMs)
           },
-          ow = () => {
-            xw.abort()
+          Am = () => {
+            Um.abort()
           };
-        dw.addEventListener("abort", ow, {
+        Hm.addEventListener("abort", Am, {
           once: !0
-        }), Kw();
+        }), xm();
         try {
-          var vw;
-          const dw = await fetch(ww, {
-            signal: xw.signal
+          var Dm;
+          const Hm = await fetch(mm, {
+            signal: Um.signal
           });
-          if (!dw.ok) return !1;
-          const sw = null === (vw = dw.body) || void 0 === vw ? void 0 : vw.getReader();
-          if (!sw) return !1;
+          if (!Hm.ok) return !1;
+          const dm = null === (Dm = Hm.body) || void 0 === Dm ? void 0 : Dm.getReader();
+          if (!dm) return !1;
           for (;;) {
             const {
-              done: ww
-            } = await sw.read();
-            if (ww) return !0;
-            Kw()
+              done: mm
+            } = await dm.read();
+            if (mm) return !0;
+            xm()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(sw), dw.removeEventListener("abort", ow)
+          clearTimeout(dm), Hm.removeEventListener("abort", Am)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

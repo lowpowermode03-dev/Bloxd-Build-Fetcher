@@ -1,91 +1,91 @@
 export const id = 370;
 export const ids = [370];
 export const modules = {
-  55516: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      handleLobbyPromoMessage: () => nw
+  55733: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      handleLobbyPromoMessage: () => Nm
     });
-    var sw = xw(1829),
-      Kw = xw(43002),
-      ow = xw(1005),
-      vw = xw(2911),
-      Ow = xw(2826),
-      Ww = xw(1793),
-      Sw = xw(1851),
-      Cw = xw(4138),
-      Hw = xw(858);
-    let bw = null;
+    var dm = Um(1739),
+      xm = Um(43289),
+      Am = Um(936),
+      Dm = Um(2803),
+      Bm = Um(2704),
+      Pm = Um(1712),
+      Lm = Um(1764),
+      Fm = Um(4125),
+      hm = Um(825);
+    let bm = null;
 
-    function mw() {
-      var ww;
-      null === (ww = bw) || void 0 === ww || ww(), bw = null
+    function am() {
+      var mm;
+      null === (mm = bm) || void 0 === mm || mm(), bm = null
     }
-    const Dw = 6e5,
-      Yw = new Set(["powervr_rogue", "mali_midgard", "mali_bifrost", "mali_valhall", "mali_5th_gen", "other_arm"]);
+    const km = 6e5,
+      Rm = new Set(["powervr_rogue", "mali_midgard", "mali_bifrost", "mali_valhall", "mali_5th_gen", "other_arm"]);
 
-    function tw(ww) {
-      if (null === (0, Kw.p)(ww)) return;
-      const dw = function() {
-        mw();
-        let ww = !1,
-          dw = null;
+    function lm(mm) {
+      if (null === (0, xm.k)(mm)) return;
+      const Hm = function() {
+        am();
+        let mm = !1,
+          Hm = null;
         const {
-          websocketUrl: xw,
-          lobbyName: sw
-        } = Ow.gameBridge.latest("connectedGame"), Kw = Ow.gameBridge.subscribe("connectedGame", (ww => {
-          ww.websocketUrl === xw && ww.lobbyName === sw || ow()
+          websocketUrl: Um,
+          lobbyName: dm
+        } = Bm.gameBridge.latest("connectedGame"), xm = Bm.gameBridge.subscribe("connectedGame", (mm => {
+          mm.websocketUrl === Um && mm.lobbyName === dm || Am()
         }));
 
-        function ow() {
-          var xw;
-          ww = !0, null === (xw = dw) || void 0 === xw || xw(), Kw()
+        function Am() {
+          var Um;
+          mm = !0, null === (Um = Hm) || void 0 === Um || Um(), xm()
         }
-        return bw = ow, () => {
-          if (ww) return;
-          (0, Hw.k)("lobby_promo_v1"), (0, Cw.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.exposure");
-          const xw = performance.now();
-          dw = (0, Sw.q)((ww => {
+        return bm = Am, () => {
+          if (mm) return;
+          (0, hm.m)("lobby_promo_v1"), (0, Fm.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.exposure");
+          const Um = performance.now();
+          Hm = (0, Lm.p)((mm => {
             let {
-              fps: dw,
-              startMs: sw
-            } = ww;
-            sw >= xw && (ow(), (0, Cw.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.fps", dw.toFixed(1)))
+              fps: Hm,
+              startMs: dm
+            } = mm;
+            dm >= Um && (Am(), (0, Fm.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.fps", Hm.toFixed(1)))
           }))
         }
       }();
-      (0, Ww.x)(sw.P, {
-        maxAgeMs: Dw
-      }).catch((() => null)).then((ww => {
-        if (null === ww) return;
-        const xw = (0, ow.y)(),
-          sw = null !== xw && Yw.has(xw),
-          Kw = ww && (0, vw.purchasesAllowed)() && !sw;
-        Ow.gameBridge.send("setLobbyPromoShown", Kw && "display" === Hw.c.lobby_promo_v1), Kw && dw()
+      (0, Pm.C)(dm.H, {
+        maxAgeMs: km
+      }).catch((() => null)).then((mm => {
+        if (null === mm) return;
+        const Um = (0, Am.x)(),
+          dm = null !== Um && Rm.has(Um),
+          xm = mm && (0, Dm.purchasesAllowed)() && !dm;
+        Bm.gameBridge.send("setLobbyPromoShown", xm && "display" === hm.d.lobby_promo_v1), xm && Hm()
       }))
     }
-    let Mw = !1;
+    let Im = !1;
 
-    function nw(ww, dw) {
-      ww === Kw.e ? tw(dw) : ww === Kw.i ? function(ww) {
-        const dw = (0, Kw.p)(ww);
-        null !== dw && (Mw = !0, xw.e(268).then((() => xw(66380))).then((ww => {
+    function Nm(mm, Hm) {
+      mm === xm.f ? lm(Hm) : mm === xm.h ? function(mm) {
+        const Hm = (0, xm.k)(mm);
+        null !== Hm && (Im = !0, Um.e(268).then((() => Um(66781))).then((mm => {
           let {
-            openLobbyPromoPopup: xw
-          } = ww;
-          xw(dw.pack)
-        })).catch((ww => {
-          console.error("Lobby promo popup failed to load", ww)
+            openLobbyPromoPopup: Um
+          } = mm;
+          Um(Hm.pack)
+        })).catch((mm => {
+          console.error("Lobby promo popup failed to load", mm)
         })))
-      }(dw) : ww === Kw.d && (mw(), Mw && xw.e(268).then((() => xw(66380))).then((ww => {
+      }(Hm) : mm === xm.d && (am(), Im && Um.e(268).then((() => Um(66781))).then((mm => {
         let {
-          closeLobbyPromoPopup: dw
-        } = ww;
-        dw()
-      })).catch((ww => {
-        console.error("Lobby promo popup failed to load", ww)
+          closeLobbyPromoPopup: Hm
+        } = mm;
+        Hm()
+      })).catch((mm => {
+        console.error("Lobby promo popup failed to load", mm)
       })))
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

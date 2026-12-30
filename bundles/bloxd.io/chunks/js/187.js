@@ -1,678 +1,678 @@
 export const id = 187;
 export const ids = [187];
 export const modules = {
-  44364: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      FeedRowAchievements: () => pw,
-      FriendsFeedList: () => hw,
-      default: () => Aw
+  44651: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      FeedRowAchievements: () => tm,
+      FriendsFeedList: () => Jm,
+      default: () => om
     });
-    var sw = xw(66),
-      Kw = xw(1412),
-      ow = xw.n(Kw),
-      vw = xw(161),
-      Ow = xw(816),
-      Ww = xw(5192),
-      Sw = xw(2168),
-      Cw = xw(1567),
-      Hw = xw(5865),
-      bw = xw(1649),
-      mw = xw(3765),
-      Dw = xw(3179),
-      Yw = xw(2125),
-      tw = xw(1943),
-      Mw = xw(1470),
-      nw = xw(10720),
-      Vw = xw(3303);
-    var Iw = xw(8222),
-      Nw = xw(1446);
-    const Pw = 5,
-      yw = 10,
-      Ew = (0, Ww.d)() ? () => Promise.all([xw.e(319), xw.e(318)]).then((() => xw(55910))) : null;
+    var dm = Um(50),
+      xm = Um(1319),
+      Am = Um.n(xm),
+      Dm = Um(151),
+      Bm = Um(785),
+      Pm = Um(5138),
+      Lm = Um(2036),
+      Fm = Um(1471),
+      hm = Um(5853),
+      bm = Um(1544),
+      am = Um(3734),
+      km = Um(3097),
+      Rm = Um(1997),
+      lm = Um(1844),
+      Im = Um(1373),
+      Nm = Um(10805),
+      sm = Um(3255);
+    var pm = Um(8250),
+      Mm = Um(1361);
+    const Km = 5,
+      Qm = 10,
+      qm = (0, Pm.d)() ? () => Promise.all([Um.e(319), Um.e(318)]).then((() => Um(56142))) : null;
 
-    function fw(ww, dw) {
-      return "achievements" === ww.ffKind && dw ? ww.ffKeys.filter((ww => null !== dw.getFriendsFeedAchievementTitle(ww))) : []
+    function cm(mm, Hm) {
+      return "achievements" === mm.ffKind && Hm ? mm.ffKeys.filter((mm => null !== Hm.getFriendsFeedAchievementTitle(mm))) : []
     }
 
-    function Jw(ww) {
+    function Xm(mm) {
       let {
-        entry: dw,
-        achievements: xw,
-        listed: sw
-      } = ww;
-      const Kw = sw ? void 0 : fw(dw, xw)[0],
-        ow = void 0 !== Kw && !0 === (null === xw || void 0 === xw ? void 0 : xw.hasFriendsFeedAchievementIcon(Kw)) ? Kw : void 0;
-      if (void 0 !== ow && xw) return (0, Nw.jsx)("span", {
+        entry: Hm,
+        achievements: Um,
+        listed: dm
+      } = mm;
+      const xm = dm ? void 0 : cm(Hm, Um)[0],
+        Am = void 0 !== xm && !0 === (null === Um || void 0 === Um ? void 0 : Um.hasFriendsFeedAchievementIcon(xm)) ? xm : void 0;
+      if (void 0 !== Am && Um) return (0, Mm.jsx)("span", {
         className: "PlayerProfileFriendsFeedRowKind PlayerProfileFriendsFeedRowAchievement",
-        children: (0, Nw.jsx)(xw.FriendsFeedAchievementIcon, {
-          achievementKey: ow
+        children: (0, Mm.jsx)(Um.FriendsFeedAchievementIcon, {
+          achievementKey: Am
         })
       });
-      const vw = "played" === dw.ffKind && null !== dw.ffMinutes ? "stopwatch" : nw.g[dw.ffKind];
-      return (0, Nw.jsx)("span", {
-        className: `PlayerProfileFriendsFeedRowKind PlayerProfileFriendsFeedRowKind-${dw.ffKind}`,
-        children: (0, Nw.jsx)(tw.b, {
-          name: vw
+      const Dm = "played" === Hm.ffKind && null !== Hm.ffMinutes ? "stopwatch" : Nm.h[Hm.ffKind];
+      return (0, Mm.jsx)("span", {
+        className: `PlayerProfileFriendsFeedRowKind PlayerProfileFriendsFeedRowKind-${Hm.ffKind}`,
+        children: (0, Mm.jsx)(lm.d, {
+          name: Dm
         })
       })
     }
 
-    function pw(ww) {
+    function tm(mm) {
       let {
-        entry: dw,
-        achievements: xw,
-        beyondNamed: Kw
-      } = ww;
+        entry: Hm,
+        achievements: Um,
+        beyondNamed: xm
+      } = mm;
       const {
-        t: ow
-      } = (0, Cw.I)(), [vw, Ow] = (0, sw.useState)(!1), Ww = (0, sw.useRef)(null), Sw = fw(dw, xw);
-      if ((0, sw.useEffect)((() => {
-          var ww;
-          vw && (null === (ww = Ww.current) || void 0 === ww || ww.focus())
-        }), [vw]), "achievements" !== dw.ffKind || !xw || 0 === Sw.length) return null;
-      if (1 === Sw.length) return (0, Nw.jsx)("div", {
+        t: Am
+      } = (0, Fm.I)(), [Dm, Bm] = (0, dm.useState)(!1), Pm = (0, dm.useRef)(null), Lm = cm(Hm, Um);
+      if ((0, dm.useEffect)((() => {
+          var mm;
+          Dm && (null === (mm = Pm.current) || void 0 === mm || mm.focus())
+        }), [Dm]), "achievements" !== Hm.ffKind || !Um || 0 === Lm.length) return null;
+      if (1 === Lm.length) return (0, Mm.jsx)("div", {
         className: "PlayerProfileFriendsFeedRowAchievementSingle",
-        children: xw.getFriendsFeedAchievementDescription(Sw[0])
+        children: Um.getFriendsFeedAchievementDescription(Lm[0])
       });
-      const Hw = Kw ? Sw.slice(1) : Sw,
-        bw = Sw.length - Hw.length,
-        mw = Kw ? 1 / 0 : nw.c,
+      const hm = xm ? Lm.slice(1) : Lm,
+        bm = Lm.length - hm.length,
+        am = xm ? 1 / 0 : Nm.d,
         {
-          listed: Dw,
-          more: Yw,
-          canOpen: Mw
-        } = (0, nw.m)(Hw, dw.ffCount - bw, vw, mw);
-      return (0, Nw.jsxs)("ul", {
+          listed: km,
+          more: Rm,
+          canOpen: Im
+        } = (0, Nm.l)(hm, Hm.ffCount - bm, Dm, am);
+      return (0, Mm.jsxs)("ul", {
         className: "PlayerProfileFriendsFeedRowAchievements",
-        children: [Dw.map(((ww, dw) => {
-          const sw = vw && dw === mw;
-          return (0, Nw.jsxs)("li", {
-            ref: sw ? Ww : void 0,
-            tabIndex: sw ? -1 : void 0,
+        children: [km.map(((mm, Hm) => {
+          const dm = Dm && Hm === am;
+          return (0, Mm.jsxs)("li", {
+            ref: dm ? Pm : void 0,
+            tabIndex: dm ? -1 : void 0,
             className: "PlayerProfileFriendsFeedRowAchievementItem",
-            children: [xw.hasFriendsFeedAchievementIcon(ww) ? (0, Nw.jsx)(xw.FriendsFeedAchievementIcon, {
-              achievementKey: ww
-            }) : (0, Nw.jsx)("span", {
+            children: [Um.hasFriendsFeedAchievementIcon(mm) ? (0, Mm.jsx)(Um.FriendsFeedAchievementIcon, {
+              achievementKey: mm
+            }) : (0, Mm.jsx)("span", {
               className: "PlayerProfileFriendsFeedRowKind PlayerProfileFriendsFeedRowKind-achievements",
-              children: (0, Nw.jsx)(tw.b, {
-                name: nw.g.achievements
+              children: (0, Mm.jsx)(lm.d, {
+                name: Nm.h.achievements
               })
-            }), (0, Nw.jsxs)("span", {
+            }), (0, Mm.jsxs)("span", {
               className: "PlayerProfileFriendsFeedRowAchievementText",
-              children: [(0, Nw.jsx)("span", {
+              children: [(0, Mm.jsx)("span", {
                 className: "PlayerProfileFriendsFeedRowAchievementTitle",
-                children: xw.getFriendsFeedAchievementTitle(ww)
-              }), (0, Nw.jsx)("span", {
+                children: Um.getFriendsFeedAchievementTitle(mm)
+              }), (0, Mm.jsx)("span", {
                 className: "PlayerProfileFriendsFeedRowAchievementDescription",
-                children: xw.getFriendsFeedAchievementDescription(ww)
+                children: Um.getFriendsFeedAchievementDescription(mm)
               })]
             })]
-          }, ww)
-        })), Yw > 0 && (0, Nw.jsx)("li", {
+          }, mm)
+        })), Rm > 0 && (0, Mm.jsx)("li", {
           className: "PlayerProfileFriendsFeedRowAchievementMore",
-          children: Mw ? (0, Nw.jsx)("button", {
+          children: Im ? (0, Mm.jsx)("button", {
             type: "button",
             className: "PlayerProfileFriendsFeedRowAchievementMoreButton",
             onClick: () => {
-              Ow(!0)
+              Bm(!0)
             },
-            children: ow("friendsFeed:andMore", {
-              count: Yw
+            children: Am("friendsFeed:andMore", {
+              count: Rm
             })
-          }) : ow("friendsFeed:andMore", {
-            count: Yw
+          }) : Am("friendsFeed:andMore", {
+            count: Rm
           })
         })]
       })
     }
-    const Tw = (0, sw.memo)((function(ww) {
+    const jm = (0, dm.memo)((function(mm) {
       let {
-        entry: dw,
-        player: xw,
-        isYou: Kw,
-        names: ow,
-        nowMs: Ow,
-        achievements: Ww,
-        expanded: Sw
-      } = ww;
+        entry: Hm,
+        player: Um,
+        isYou: xm,
+        names: Am,
+        nowMs: Bm,
+        achievements: Pm,
+        expanded: Lm
+      } = mm;
       const {
-        t: Hw,
-        selectedLanguage: bw
-      } = (0, Cw.I)(), mw = fw(dw, Ww).length, Dw = Sw && mw >= 2, [Yw, tw] = (0, sw.useState)(!1), Mw = !Dw && mw >= 2, Vw = (0, nw.i)(Hw, dw, Kw, Dw ? function(ww) {
+        t: hm,
+        selectedLanguage: bm
+      } = (0, Fm.I)(), am = cm(Hm, Pm).length, km = Lm && am >= 2, [Rm, lm] = (0, dm.useState)(!1), Im = !km && am >= 2, sm = (0, Nm.j)(hm, Hm, xm, km ? function(mm) {
         return {
-          ...ww,
+          ...mm,
           achievementTitle: () => null
         }
-      }(ow) : ow), Iw = "homePage:profileTimeAgo", Pw = "streakMilestone" === dw.ffKind || "streakLost" === dw.ffKind ? null : Hw(Iw, {
-        time: (0, vw.X)((0, Cw.t)(bw.code, Iw), dw.ffAt, Ow)
+      }(Am) : Am), pm = "homePage:profileTimeAgo", Km = "streakMilestone" === Hm.ffKind || "streakLost" === Hm.ffKind ? null : hm(pm, {
+        time: (0, Dm.O)((0, Fm.s)(bm.code, pm), Hm.ffAt, Bm)
       });
-      return (0, Nw.jsxs)("li", {
+      return (0, Mm.jsxs)("li", {
         className: "PlayerProfileFriendsFeedRow",
-        children: [(0, Nw.jsx)(Uw, {
-          player: xw,
-          isYou: Kw
-        }), (0, Nw.jsx)(Jw, {
-          entry: dw,
-          achievements: Ww,
-          listed: Dw
-        }), (0, Nw.jsx)("span", {
+        children: [(0, Mm.jsx)(Zm, {
+          player: Um,
+          isYou: xm
+        }), (0, Mm.jsx)(Xm, {
+          entry: Hm,
+          achievements: Pm,
+          listed: km
+        }), (0, Mm.jsx)("span", {
           className: "PlayerProfileFriendsFeedRowText",
-          children: (0, nw.u)(Hw, Vw).map(((ww, dw) => {
-            if ("ffText" in ww) return (0, Nw.jsx)("span", {
-              children: ww.ffText
-            }, dw);
-            if ("ffGame" in ww) return (0, Nw.jsx)(aw, {
-              game: ww.ffGame
-            }, dw);
-            if ("more" === ww.ffSlot) {
-              const ww = Hw("friendsFeed:achievementMore", {
-                count: Vw.values.count
+          children: (0, Nm.t)(hm, sm).map(((mm, Hm) => {
+            if ("ffText" in mm) return (0, Mm.jsx)("span", {
+              children: mm.ffText
+            }, Hm);
+            if ("ffGame" in mm) return (0, Mm.jsx)(nm, {
+              game: mm.ffGame
+            }, Hm);
+            if ("more" === mm.ffSlot) {
+              const mm = hm("friendsFeed:achievementMore", {
+                count: sm.values.count
               });
-              return Mw ? (0, Nw.jsx)("button", {
+              return Im ? (0, Mm.jsx)("button", {
                 type: "button",
                 className: "PlayerProfileFriendsFeedAchievementMore",
-                "aria-expanded": Yw,
+                "aria-expanded": Rm,
                 onClick: () => {
-                  tw((ww => !ww))
+                  lm((mm => !mm))
                 },
-                children: ww
-              }, dw) : (0, Nw.jsx)("span", {
-                children: ww
-              }, dw)
+                children: mm
+              }, Hm) : (0, Mm.jsx)("span", {
+                children: mm
+              }, Hm)
             }
-            return "player" === ww.ffSlot ? (0, Nw.jsx)(iw, {
-              player: xw,
-              isYou: Kw
-            }, dw) : (0, Nw.jsx)(aw, {
-              game: Vw.game
-            }, dw)
+            return "player" === mm.ffSlot ? (0, Mm.jsx)(Cm, {
+              player: Um,
+              isYou: xm
+            }, Hm) : (0, Mm.jsx)(nm, {
+              game: sm.game
+            }, Hm)
           }))
-        }), null !== Pw && (0, Nw.jsx)("span", {
+        }), null !== Km && (0, Mm.jsx)("span", {
           className: "PlayerProfileFriendsFeedRowTime",
-          children: Pw
-        }), (Sw || Mw && Yw) && (0, Nw.jsx)(pw, {
-          entry: dw,
-          achievements: Ww,
-          beyondNamed: !Sw
+          children: Km
+        }), (Lm || Im && Rm) && (0, Mm.jsx)(tm, {
+          entry: Hm,
+          achievements: Pm,
+          beyondNamed: !Lm
         })]
       })
     }));
 
-    function Uw(ww) {
-      var dw;
+    function Zm(mm) {
+      var Hm;
       let {
-        player: xw,
-        isYou: sw
-      } = ww;
-      const Kw = (0, Nw.jsx)(mw.e, {
-        cosmetics: null !== (dw = null === xw || void 0 === xw ? void 0 : xw.ffCosmetics) && void 0 !== dw ? dw : {}
+        player: Um,
+        isYou: dm
+      } = mm;
+      const xm = (0, Mm.jsx)(am.c, {
+        cosmetics: null !== (Hm = null === Um || void 0 === Um ? void 0 : Um.ffCosmetics) && void 0 !== Hm ? Hm : {}
       });
-      return sw || !xw ? (0, Nw.jsx)("span", {
+      return dm || !Um ? (0, Mm.jsx)("span", {
         className: "PlayerProfileFriendsFeedRowHead",
-        children: Kw
-      }) : (0, Nw.jsx)(Yw.LinkPreserveSearch, {
+        children: xm
+      }) : (0, Mm.jsx)(Rm.LinkPreserveSearch, {
         className: "PlayerProfileFriendsFeedRowHead",
-        to: (0, Ow.i)({
-          urlId: xw.ffUrlId,
-          name: xw.ffName
+        to: (0, Bm.h)({
+          urlId: Um.ffUrlId,
+          name: Um.ffName
         }),
         tabIndex: -1,
         "aria-hidden": !0,
-        children: Kw
+        children: xm
       })
     }
 
-    function iw(ww) {
+    function Cm(mm) {
       let {
-        player: dw,
-        isYou: xw
-      } = ww;
+        player: Hm,
+        isYou: Um
+      } = mm;
       const {
-        t: sw
-      } = (0, Cw.I)();
-      return xw || !dw ? (0, Nw.jsx)("span", {
+        t: dm
+      } = (0, Fm.I)();
+      return Um || !Hm ? (0, Mm.jsx)("span", {
         className: "PlayerProfileFriendsFeedName",
-        children: xw ? sw("friendsFeed:you") : "?"
-      }) : (0, Nw.jsx)(Yw.LinkPreserveSearch, {
+        children: Um ? dm("friendsFeed:you") : "?"
+      }) : (0, Mm.jsx)(Rm.LinkPreserveSearch, {
         className: "PlayerProfileFriendsFeedName PlayerProfileFriendsFeedLink",
-        to: (0, Ow.i)({
-          urlId: dw.ffUrlId,
-          name: dw.ffName
+        to: (0, Bm.h)({
+          urlId: Hm.ffUrlId,
+          name: Hm.ffName
         }),
-        children: dw.ffName
+        children: Hm.ffName
       })
     }
 
-    function aw(ww) {
+    function nm(mm) {
       let {
-        game: dw
-      } = ww;
-      return dw ? null === dw.path ? (0, Nw.jsx)("span", {
+        game: Hm
+      } = mm;
+      return Hm ? null === Hm.path ? (0, Mm.jsx)("span", {
         className: "PlayerProfileFriendsFeedGame",
-        children: dw.name
-      }) : (0, Nw.jsx)(Yw.LinkPreserveSearch, {
+        children: Hm.name
+      }) : (0, Mm.jsx)(Rm.LinkPreserveSearch, {
         className: "PlayerProfileFriendsFeedGame PlayerProfileFriendsFeedLink",
-        to: dw.path,
-        children: dw.name
+        to: Hm.path,
+        children: Hm.name
       }) : null
     }
 
-    function Aw(ww) {
+    function om(mm) {
       let {
-        feed: dw
-      } = ww;
-      return 0 === dw.entries.length ? null : (0, Nw.jsx)(jw, {
-        feed: dw
+        feed: Hm
+      } = mm;
+      return 0 === Hm.entries.length ? null : (0, Mm.jsx)(zm, {
+        feed: Hm
       })
     }
 
-    function jw(ww) {
+    function zm(mm) {
       let {
-        feed: dw
-      } = ww;
+        feed: Hm
+      } = mm;
       const {
-        t: xw
-      } = (0, Cw.I)(), [Kw, ow] = (0, sw.useState)(Pw), vw = (0, sw.useMemo)((() => (0, nw.q)(dw.entries)), [dw]), Ow = Kw >= vw.length;
-      return (0, Nw.jsxs)("section", {
+        t: Um
+      } = (0, Fm.I)(), [xm, Am] = (0, dm.useState)(Km), Dm = (0, dm.useMemo)((() => (0, Nm.p)(Hm.entries)), [Hm]), Bm = xm >= Dm.length;
+      return (0, Mm.jsxs)("section", {
         className: "PlayerProfileFriendsFeed",
-        children: [(0, Nw.jsx)("h2", {
+        children: [(0, Mm.jsx)("h2", {
           className: "PlayerProfileSectionTitle SmallTextBold",
-          children: xw(dw.isOwn ? "friendsFeed:title" : "friendsFeed:friendTitle")
-        }), (0, Nw.jsx)(hw, {
-          feed: dw,
-          entries: vw.slice(0, dw.isOwn ? Pw : Kw),
+          children: Um(Hm.isOwn ? "friendsFeed:title" : "friendsFeed:friendTitle")
+        }), (0, Mm.jsx)(Jm, {
+          feed: Hm,
+          entries: Dm.slice(0, Hm.isOwn ? Km : xm),
           expanded: !1
-        }), vw.length > Pw && (dw.isOwn ? (0, Nw.jsx)(Yw.LinkPreserveSearch, {
+        }), Dm.length > Km && (Hm.isOwn ? (0, Mm.jsx)(Rm.LinkPreserveSearch, {
           className: "PlayerProfileFriendsFeedSeeAll",
-          to: Iw.c,
-          children: xw("friendsFeed:seeAll")
-        }) : (0, Nw.jsx)(Dw.b, {
+          to: pm.d,
+          children: Um("friendsFeed:seeAll")
+        }) : (0, Mm.jsx)(km.b, {
           className: "PlayerProfileFriendsFeedMore",
           onClick: () => {
-            ow((ww => Ow ? Pw : ww + yw))
+            Am((mm => Bm ? Km : mm + Qm))
           },
-          children: xw(Ow ? "homePage:seeLess" : "homePage:seeMore")
+          children: Um(Bm ? "homePage:seeLess" : "homePage:seeMore")
         }))]
       })
     }
 
-    function hw(ww) {
+    function Jm(mm) {
       let {
-        feed: dw,
-        entries: xw,
-        expanded: Kw
-      } = ww;
+        feed: Hm,
+        entries: Um,
+        expanded: xm
+      } = mm;
       const {
-        t: vw,
-        selectedLanguage: Ow
-      } = (0, Cw.I)(), Ww = function() {
-        const [ww, dw] = (0, sw.useState)(null);
-        return (0, sw.useEffect)((() => {
-          let ww = !1;
-          return null === Ew || void 0 === Ew || Ew().then((xw => {
-            ww || dw(xw)
-          })).catch((ww => {
-            console.error("Failed to load achievement titles", ww)
+        t: Dm,
+        selectedLanguage: Bm
+      } = (0, Fm.I)(), Pm = function() {
+        const [mm, Hm] = (0, dm.useState)(null);
+        return (0, dm.useEffect)((() => {
+          let mm = !1;
+          return null === qm || void 0 === qm || qm().then((Um => {
+            mm || Hm(Um)
+          })).catch((mm => {
+            console.error("Failed to load achievement titles", mm)
           })), () => {
-            ww = !0
+            mm = !0
           }
-        }), []), ww
-      }(), mw = dw.fetchedAt, Dw = (0, sw.useMemo)((() => ({
-        bloxdGame: ww => function(ww, dw) {
-          const xw = (0, Vw.q)(dw),
-            sw = (0, Vw.d)(ww, xw);
-          return null === sw ? null : {
-            name: sw,
-            path: "classic_worlds" === xw ? null : (0, Sw.q)(xw)
+        }), []), mm
+      }(), am = Hm.fetchedAt, km = (0, dm.useMemo)((() => ({
+        bloxdGame: mm => function(mm, Hm) {
+          const Um = (0, sm.k)(Hm),
+            dm = (0, sm.c)(mm, Um);
+          return null === dm ? null : {
+            name: dm,
+            path: "classic_worlds" === Um ? null : (0, Lm.z)(Um)
           }
-        }(vw, ww),
-        customGamePath: Sw.j,
-        achievementTitle: ww => {
-          var dw;
-          return null !== (dw = null === Ww || void 0 === Ww ? void 0 : Ww.getFriendsFeedAchievementTitle(ww)) && void 0 !== dw ? dw : null
+        }(Dm, mm),
+        customGamePath: Lm.n,
+        achievementTitle: mm => {
+          var Hm;
+          return null !== (Hm = null === Pm || void 0 === Pm ? void 0 : Pm.getFriendsFeedAchievementTitle(mm)) && void 0 !== Hm ? Hm : null
         },
-        formatMinutes: Hw.c
-      })), [Ow.code, Ww]), Yw = dw.viewerName.toLowerCase(), tw = (0, nw.n)(xw), Iw = (0, Cw.t)(Ow.code, "friendsFeed:today"), Pw = (0, Mw.r)();
-      return (0, Nw.jsx)(bw.e, {
+        formatMinutes: hm.c
+      })), [Bm.code, Pm]), Rm = Hm.viewerName.toLowerCase(), lm = (0, Nm.n)(Um), pm = (0, Fm.s)(Bm.code, "friendsFeed:today"), Km = (0, Im.x)();
+      return (0, Mm.jsx)(bm.d, {
         level: 2,
         surface: "panel",
-        className: ow()("PlayerProfileFriendsFeedList", {
-          PlayerProfileFriendsFeedListPortrait: Pw
+        className: Am()("PlayerProfileFriendsFeedList", {
+          PlayerProfileFriendsFeedListPortrait: Km
         }),
-        children: tw.map((ww => (0, Nw.jsxs)("div", {
+        children: lm.map((mm => (0, Mm.jsxs)("div", {
           className: "PlayerProfileFriendsFeedDay",
-          children: [(0, Nw.jsx)("div", {
+          children: [(0, Mm.jsx)("div", {
             className: "PlayerProfileFriendsFeedDayLabel SmallTextLight",
-            children: (0, nw.h)(vw, Iw, ww.dayStart, mw)
-          }), (0, Nw.jsx)("ul", {
+            children: (0, Nm.i)(Dm, pm, mm.dayStart, am)
+          }), (0, Mm.jsx)("ul", {
             className: "PlayerProfileFriendsFeedRows",
-            children: ww.entries.map(((ww, xw) => {
-              const sw = dw.players[ww.ffPlayer];
-              return (0, Nw.jsx)(Tw, {
-                entry: ww,
-                player: sw,
-                isYou: (null === sw || void 0 === sw ? void 0 : sw.ffName.toLowerCase()) === Yw,
-                names: Dw,
-                nowMs: mw,
-                achievements: Ww,
-                expanded: Kw
-              }, `${ww.ffKind}|${ww.ffPlayer}|${ww.ffAt}|${xw}`)
+            children: mm.entries.map(((mm, Um) => {
+              const dm = Hm.players[mm.ffPlayer];
+              return (0, Mm.jsx)(jm, {
+                entry: mm,
+                player: dm,
+                isYou: (null === dm || void 0 === dm ? void 0 : dm.ffName.toLowerCase()) === Rm,
+                names: km,
+                nowMs: am,
+                achievements: Pm,
+                expanded: xm
+              }, `${mm.ffKind}|${mm.ffPlayer}|${mm.ffAt}|${Um}`)
             }))
           })]
-        }, ww.dayStart)))
+        }, mm.dayStart)))
       })
     }
   },
-  10720: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => vw,
-      g: () => ow,
-      h: () => Iw,
-      i: () => Ww,
-      m: () => Ow,
-      n: () => Vw,
-      q: () => nw,
-      u: () => bw
+  10805: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Dm,
+      h: () => Am,
+      i: () => pm,
+      j: () => Pm,
+      l: () => Bm,
+      n: () => sm,
+      p: () => Nm,
+      t: () => bm
     });
-    var sw = xw(10723),
-      Kw = xw(161);
-    const ow = {
+    var dm = Um(10809),
+      xm = Um(151);
+    const Am = {
         published: "hammer",
         achievements: "trophy",
         played: "gamepad",
         streakMilestone: "fire",
         streakLost: "heart-crack"
       },
-      vw = 3;
+      Dm = 3;
 
-    function Ow(ww, dw, xw, sw) {
-      const Kw = xw ? ww : ww.slice(0, sw);
+    function Bm(mm, Hm, Um, dm) {
+      const xm = Um ? mm : mm.slice(0, dm);
       return {
-        listed: Kw,
-        more: Math.max(0, dw - Kw.length),
-        canOpen: Kw.length < ww.length
+        listed: xm,
+        more: Math.max(0, Hm - xm.length),
+        canOpen: xm.length < mm.length
       }
     }
 
-    function Ww(ww, dw, xw, sw) {
-      switch (dw.ffKind) {
+    function Pm(mm, Hm, Um, dm) {
+      switch (Hm.ffKind) {
         case "published": {
-          const ww = sw.customGamePath({
-            schematicId: dw.ffSchematicId,
-            urlId: dw.ffGameUrlId,
-            name: dw.ffGameName
+          const mm = dm.customGamePath({
+            schematicId: Hm.ffSchematicId,
+            urlId: Hm.ffGameUrlId,
+            name: Hm.ffGameName
           });
           return {
             key: "friendsFeed:published",
             values: {},
             game: {
-              name: dw.ffGameName,
-              path: ww
+              name: Hm.ffGameName,
+              path: mm
             }
           }
         }
         case "achievements": {
-          const ww = dw.ffKeys.map(sw.achievementTitle).find((ww => null !== ww));
-          if (ww) {
-            const xw = dw.ffCount - 1;
-            return xw > 0 ? {
+          const mm = Hm.ffKeys.map(dm.achievementTitle).find((mm => null !== mm));
+          if (mm) {
+            const Um = Hm.ffCount - 1;
+            return Um > 0 ? {
               key: "friendsFeed:achievementAndMore",
               values: {
-                achievement: ww,
-                count: xw
+                achievement: mm,
+                count: Um
               },
               game: null
             } : {
               key: "friendsFeed:achievement",
               values: {
-                achievement: ww
+                achievement: mm
               },
               game: null
             }
           }
-          return 1 === dw.ffCount ? {
+          return 1 === Hm.ffCount ? {
             key: "friendsFeed:achievementsOne",
             values: {},
             game: null
           } : {
             key: "friendsFeed:achievementsMany",
             values: {
-              count: dw.ffCount
+              count: Hm.ffCount
             },
             game: null
           }
         }
         case "played": {
-          var Kw;
-          const xw = function(ww) {
-            const dw = [];
-            for (const xw of ww) {
-              const ww = null === xw.game.path ? dw.find((ww => null === ww.game.path && ww.game.name === xw.game.name)) : void 0;
-              ww ? ww.minutes = null === ww.minutes || null === xw.minutes ? null : ww.minutes + xw.minutes : dw.push({
-                ...xw
+          var xm;
+          const Um = function(mm) {
+            const Hm = [];
+            for (const Um of mm) {
+              const mm = null === Um.game.path ? Hm.find((mm => null === mm.game.path && mm.game.name === Um.game.name)) : void 0;
+              mm ? mm.minutes = null === mm.minutes || null === Um.minutes ? null : mm.minutes + Um.minutes : Hm.push({
+                ...Um
               })
             }
-            return dw.sort(((ww, dw) => {
-              var xw, sw;
-              return (null !== (xw = dw.minutes) && void 0 !== xw ? xw : -1) - (null !== (sw = ww.minutes) && void 0 !== sw ? sw : -1)
+            return Hm.sort(((mm, Hm) => {
+              var Um, dm;
+              return (null !== (Um = Hm.minutes) && void 0 !== Um ? Um : -1) - (null !== (dm = mm.minutes) && void 0 !== dm ? dm : -1)
             }))
-          }((null !== (Kw = dw.ffPlays) && void 0 !== Kw ? Kw : [dw]).map((dw => ({
-            game: Sw(ww, dw, sw),
-            minutes: dw.ffMinutes
+          }((null !== (xm = Hm.ffPlays) && void 0 !== xm ? xm : [Hm]).map((Hm => ({
+            game: Lm(mm, Hm, dm),
+            minutes: Hm.ffMinutes
           }))));
-          if (xw.length >= 2) {
-            const ww = xw.map((ww => {
+          if (Um.length >= 2) {
+            const mm = Um.map((mm => {
               let {
-                game: dw,
-                minutes: xw
-              } = ww;
+                game: Hm,
+                minutes: Um
+              } = mm;
               return {
-                game: dw,
-                time: null === xw ? null : sw.formatMinutes(xw)
+                game: Hm,
+                time: null === Um ? null : dm.formatMinutes(Um)
               }
             }));
             return {
               key: "friendsFeed:playedGames",
               values: {},
               game: null,
-              games: ww
+              games: mm
             }
           }
           const {
-            game: ow,
-            minutes: vw
-          } = xw[0];
-          return null === vw ? {
+            game: Am,
+            minutes: Dm
+          } = Um[0];
+          return null === Dm ? {
             key: "friendsFeed:played",
             values: {},
-            game: ow
+            game: Am
           } : {
             key: "friendsFeed:playedFor",
             values: {
-              time: sw.formatMinutes(vw)
+              time: dm.formatMinutes(Dm)
             },
-            game: ow
+            game: Am
           }
         }
         case "streakMilestone":
           return {
             key: "friendsFeed:streakMilestone", values: {
-              count: dw.ffDays
+              count: Hm.ffDays
             }, game: null
           };
         case "streakLost":
           return {
-            key: xw ? "friendsFeed:streakLostYou" : "friendsFeed:streakLost", values: {
-              count: dw.ffDays
+            key: Um ? "friendsFeed:streakLostYou" : "friendsFeed:streakLost", values: {
+              count: Hm.ffDays
             }, game: null
           }
       }
     }
 
-    function Sw(ww, dw, xw) {
-      const sw = dw.ffPlayed;
-      var Kw;
-      return "ffGame" in sw ? null !== (Kw = xw.bloxdGame(sw.ffGame)) && void 0 !== Kw ? Kw : {
-        name: ww("friendsFeed:aGame"),
+    function Lm(mm, Hm, Um) {
+      const dm = Hm.ffPlayed;
+      var xm;
+      return "ffGame" in dm ? null !== (xm = Um.bloxdGame(dm.ffGame)) && void 0 !== xm ? xm : {
+        name: mm("friendsFeed:aGame"),
         path: null
-      } : null === sw.ffGameName || null === sw.ffSchematicId ? {
-        name: ww("friendsFeed:aWorld"),
+      } : null === dm.ffGameName || null === dm.ffSchematicId ? {
+        name: mm("friendsFeed:aWorld"),
         path: null
       } : {
-        name: sw.ffGameName,
-        path: xw.customGamePath({
-          schematicId: sw.ffSchematicId,
-          urlId: sw.ffGameUrlId,
-          name: sw.ffGameName
+        name: dm.ffGameName,
+        path: Um.customGamePath({
+          schematicId: dm.ffSchematicId,
+          urlId: dm.ffGameUrlId,
+          name: dm.ffGameName
         })
       }
     }
-    const Cw = "\0";
+    const Fm = "\0";
 
-    function Hw(ww) {
-      return ww.split(Cw).map(((ww, dw) => dw % 2 === 1 ? {
-        ffSlotName: ww
+    function hm(mm) {
+      return mm.split(Fm).map(((mm, Hm) => Hm % 2 === 1 ? {
+        ffSlotName: mm
       } : {
-        ffText: ww
+        ffText: mm
       }))
     }
 
-    function bw(ww, dw) {
-      return Hw(ww(dw.key, {
-        ...dw.values,
-        player: `${Cw}player${Cw}`,
-        game: `${Cw}game${Cw}`,
-        games: `${Cw}games${Cw}`,
-        more: `${Cw}more${Cw}`
-      })).flatMap((xw => {
-        return "ffText" in xw ? [xw] : "games" === xw.ffSlotName ? function(ww, dw) {
-          return dw.flatMap(((dw, xw) => {
-            const sw = 0 === xw ? [] : [{
-              ffText: ww("friendsFeed:listSeparator")
+    function bm(mm, Hm) {
+      return hm(mm(Hm.key, {
+        ...Hm.values,
+        player: `${Fm}player${Fm}`,
+        game: `${Fm}game${Fm}`,
+        games: `${Fm}games${Fm}`,
+        more: `${Fm}more${Fm}`
+      })).flatMap((Um => {
+        return "ffText" in Um ? [Um] : "games" === Um.ffSlotName ? function(mm, Hm) {
+          return Hm.flatMap(((Hm, Um) => {
+            const dm = 0 === Um ? [] : [{
+              ffText: mm("friendsFeed:listSeparator")
             }];
-            if (null === dw.time) return [...sw, {
-              ffGame: dw.game
+            if (null === Hm.time) return [...dm, {
+              ffGame: Hm.game
             }];
-            const Kw = Hw(ww("friendsFeed:gameFor", {
-              game: `${Cw}game${Cw}`,
-              time: dw.time
-            })).map((ww => "ffText" in ww ? ww : {
-              ffGame: dw.game
+            const xm = hm(mm("friendsFeed:gameFor", {
+              game: `${Fm}game${Fm}`,
+              time: Hm.time
+            })).map((mm => "ffText" in mm ? mm : {
+              ffGame: Hm.game
             }));
-            return [...sw, ...Kw]
+            return [...dm, ...xm]
           }))
-        }(ww, null !== (sw = dw.games) && void 0 !== sw ? sw : []) : [{
-          ffSlot: xw.ffSlotName
+        }(mm, null !== (dm = Hm.games) && void 0 !== dm ? dm : []) : [{
+          ffSlot: Um.ffSlotName
         }];
-        var sw
-      })).filter((ww => !("ffText" in ww) || "" !== ww.ffText))
+        var dm
+      })).filter((mm => !("ffText" in mm) || "" !== mm.ffText))
     }
 
-    function mw(ww) {
-      const dw = new Date(ww);
-      return dw.setHours(0, 0, 0, 0), dw.getTime()
+    function am(mm) {
+      const Hm = new Date(mm);
+      return Hm.setHours(0, 0, 0, 0), Hm.getTime()
     }
 
-    function Dw(ww) {
-      const dw = ww.ffPlayed;
-      return "ffGame" in dw || null !== dw.ffSchematicId ? "ffGame" in dw ? `g${dw.ffGame}` : `c${dw.ffSchematicId}` : null
+    function km(mm) {
+      const Hm = mm.ffPlayed;
+      return "ffGame" in Hm || null !== Hm.ffSchematicId ? "ffGame" in Hm ? `g${Hm.ffGame}` : `c${Hm.ffSchematicId}` : null
     }
 
-    function Yw(ww) {
-      switch (ww.ffKind) {
+    function Rm(mm) {
+      switch (mm.ffKind) {
         case "played":
-          return `${ww.ffPlayer}|played|${mw(ww.ffAt)}`;
+          return `${mm.ffPlayer}|played|${am(mm.ffAt)}`;
         case "achievements":
-          return `${ww.ffPlayer}|achievements|${mw(ww.ffAt)}`;
+          return `${mm.ffPlayer}|achievements|${am(mm.ffAt)}`;
         default:
           return null
       }
     }
 
-    function tw(ww, dw) {
-      var xw, sw;
-      return (null !== (xw = dw.ffMinutes) && void 0 !== xw ? xw : -1) - (null !== (sw = ww.ffMinutes) && void 0 !== sw ? sw : -1) || dw.ffAt - ww.ffAt
+    function lm(mm, Hm) {
+      var Um, dm;
+      return (null !== (Um = Hm.ffMinutes) && void 0 !== Um ? Um : -1) - (null !== (dm = mm.ffMinutes) && void 0 !== dm ? dm : -1) || Hm.ffAt - mm.ffAt
     }
 
-    function Mw(ww, dw) {
-      if ("played" === ww.ffKind && "played" === dw.ffKind) {
+    function Im(mm, Hm) {
+      if ("played" === mm.ffKind && "played" === Hm.ffKind) {
         const {
-          ffPlays: xw,
-          ...sw
-        } = ww, Kw = function(ww, dw) {
-          const xw = Dw(dw),
-            sw = null === xw ? -1 : ww.findIndex((ww => Dw(ww) === xw));
-          if (-1 === sw) return [...ww, dw];
-          const Kw = ww[sw],
-            ow = null === Kw.ffMinutes || null === dw.ffMinutes ? null : Kw.ffMinutes + dw.ffMinutes;
-          return ww.map(((ww, xw) => xw === sw ? {
-            ...Kw,
-            ffAt: Math.max(Kw.ffAt, dw.ffAt),
-            ffMinutes: ow
-          } : ww))
-        }(null !== xw && void 0 !== xw ? xw : [sw], dw), ow = Math.max(ww.ffAt, dw.ffAt);
-        if (1 === Kw.length) return {
-          ...Kw[0],
-          ffAt: ow
+          ffPlays: Um,
+          ...dm
+        } = mm, xm = function(mm, Hm) {
+          const Um = km(Hm),
+            dm = null === Um ? -1 : mm.findIndex((mm => km(mm) === Um));
+          if (-1 === dm) return [...mm, Hm];
+          const xm = mm[dm],
+            Am = null === xm.ffMinutes || null === Hm.ffMinutes ? null : xm.ffMinutes + Hm.ffMinutes;
+          return mm.map(((mm, Um) => Um === dm ? {
+            ...xm,
+            ffAt: Math.max(xm.ffAt, Hm.ffAt),
+            ffMinutes: Am
+          } : mm))
+        }(null !== Um && void 0 !== Um ? Um : [dm], Hm), Am = Math.max(mm.ffAt, Hm.ffAt);
+        if (1 === xm.length) return {
+          ...xm[0],
+          ffAt: Am
         };
-        const vw = [...Kw].sort(tw);
+        const Dm = [...xm].sort(lm);
         return {
-          ...vw[0],
-          ffAt: ow,
-          ffPlays: vw
+          ...Dm[0],
+          ffAt: Am,
+          ffPlays: Dm
         }
       }
-      if ("achievements" === ww.ffKind && "achievements" === dw.ffKind) {
-        const xw = Array.from(new Set([...ww.ffKeys, ...dw.ffKeys])).slice(0, sw.d);
+      if ("achievements" === mm.ffKind && "achievements" === Hm.ffKind) {
+        const Um = Array.from(new Set([...mm.ffKeys, ...Hm.ffKeys])).slice(0, dm.b);
         return {
-          ...ww,
-          ffAt: Math.max(ww.ffAt, dw.ffAt),
-          ffKeys: xw,
-          ffCount: ww.ffCount + dw.ffCount
+          ...mm,
+          ffAt: Math.max(mm.ffAt, Hm.ffAt),
+          ffKeys: Um,
+          ffCount: mm.ffCount + Hm.ffCount
         }
       }
-      return ww
+      return mm
     }
 
-    function nw(ww) {
-      const dw = [],
-        xw = new Map;
-      for (const sw of function(ww) {
-          return ww.map((ww => {
-            if ("streakMilestone" !== ww.ffKind && "streakLost" !== ww.ffKind || ww.ffAt % Kw.h !== Kw.h - 1) return ww;
-            const dw = new Date(ww.ffAt),
-              xw = new Date(dw.getUTCFullYear(), dw.getUTCMonth(), dw.getUTCDate(), 12).getTime();
+    function Nm(mm) {
+      const Hm = [],
+        Um = new Map;
+      for (const dm of function(mm) {
+          return mm.map((mm => {
+            if ("streakMilestone" !== mm.ffKind && "streakLost" !== mm.ffKind || mm.ffAt % xm.g !== xm.g - 1) return mm;
+            const Hm = new Date(mm.ffAt),
+              Um = new Date(Hm.getUTCFullYear(), Hm.getUTCMonth(), Hm.getUTCDate(), 12).getTime();
             return {
-              ...ww,
-              ffAt: Math.min(ww.ffAt, xw)
+              ...mm,
+              ffAt: Math.min(mm.ffAt, Um)
             }
-          })).sort(((ww, dw) => dw.ffAt - ww.ffAt))
-        }(ww)) {
-        const ww = Yw(sw),
-          Kw = null === ww ? void 0 : xw.get(ww);
-        void 0 === Kw ? (null !== ww && xw.set(ww, dw.length), dw.push(sw)) : dw[Kw] = Mw(dw[Kw], sw)
+          })).sort(((mm, Hm) => Hm.ffAt - mm.ffAt))
+        }(mm)) {
+        const mm = Rm(dm),
+          xm = null === mm ? void 0 : Um.get(mm);
+        void 0 === xm ? (null !== mm && Um.set(mm, Hm.length), Hm.push(dm)) : Hm[xm] = Im(Hm[xm], dm)
       }
-      return dw
+      return Hm
     }
 
-    function Vw(ww) {
-      const dw = [];
-      for (const xw of ww) {
-        const ww = mw(xw.ffAt),
-          sw = dw[dw.length - 1];
-        (null === sw || void 0 === sw ? void 0 : sw.dayStart) === ww ? sw.entries.push(xw) : dw.push({
-          dayStart: ww,
-          entries: [xw]
+    function sm(mm) {
+      const Hm = [];
+      for (const Um of mm) {
+        const mm = am(Um.ffAt),
+          dm = Hm[Hm.length - 1];
+        (null === dm || void 0 === dm ? void 0 : dm.dayStart) === mm ? dm.entries.push(Um) : Hm.push({
+          dayStart: mm,
+          entries: [Um]
         })
       }
-      return dw
+      return Hm
     }
 
-    function Iw(ww, dw, xw, sw) {
-      const Kw = mw(sw);
-      if (xw >= Kw) return ww("friendsFeed:today");
-      const ow = new Date(Kw);
-      return ow.setDate(ow.getDate() - 1), xw >= ow.getTime() ? ww("friendsFeed:yesterday") : new Date(xw).toLocaleDateString(dw, {
+    function pm(mm, Hm, Um, dm) {
+      const xm = am(dm);
+      if (Um >= xm) return mm("friendsFeed:today");
+      const Am = new Date(xm);
+      return Am.setDate(Am.getDate() - 1), Um >= Am.getTime() ? mm("friendsFeed:yesterday") : new Date(Um).toLocaleDateString(Hm, {
         weekday: "short",
         month: "short",
         day: "numeric"
@@ -681,4 +681,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

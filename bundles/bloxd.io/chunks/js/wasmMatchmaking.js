@@ -1,23 +1,23 @@
 export const id = 89;
 export const ids = [89];
 export const modules = {
-  43208: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      InGameUi: () => Kw.c,
-      JoinWaitPrewarm: () => ow.c,
-      LobbyLeaderboard: () => vw.d,
-      loadCharacterCustomisationUI: () => sw.loadCharacterCustomisationUI,
-      loadCharacterPreview: () => sw.loadCharacterPreview,
-      loadGameAheadOfCode: () => sw.loadGameAheadOfCode,
-      matchmakeAndPlay: () => sw.matchmakeAndPlay,
-      matchmakeForAhead: () => sw.matchmakeForAhead,
-      setUpGame: () => sw.setUpGame
+  43492: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      InGameUi: () => xm.d,
+      JoinWaitPrewarm: () => Am.e,
+      LobbyLeaderboard: () => Dm.c,
+      loadCharacterCustomisationUI: () => dm.loadCharacterCustomisationUI,
+      loadCharacterPreview: () => dm.loadCharacterPreview,
+      loadGameAheadOfCode: () => dm.loadGameAheadOfCode,
+      matchmakeAndPlay: () => dm.matchmakeAndPlay,
+      matchmakeForAhead: () => dm.matchmakeForAhead,
+      setUpGame: () => dm.setUpGame
     });
-    var sw = xw(42727),
-      Kw = xw(42789),
-      ow = xw(43205),
-      vw = xw(43187)
+    var dm = Um(43011),
+      xm = Um(43062),
+      Am = Um(43489),
+      Dm = Um(43473)
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

@@ -1,24 +1,24 @@
 export const id = 322;
 export const ids = [322];
 export const modules = {
-  44660: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => vw
+  44945: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Dm
     });
-    var sw = xw(1169),
-      Kw = xw(903);
+    var dm = Um(1116),
+      xm = Um(876);
 
-    function ow() {
+    function Am() {
       return Date.now() - performance.now()
     }
-    class vw {
+    class Dm {
       constructor() {
-        this.rafs = 0, this.held = 0, this.heldAtRaf = -1, this.heldRunStartMs = 0, this.startMs = performance.now(), this.startClockOffsetMs = ow(), this.focused = !0, this.blurred = !1, this.resumed = !1, this.viewChanges = [], this.viewObserver = null, this.viewSentinel = null, this.embedded = (0, Kw.e)(), this.webView = "undefined" !== typeof navigator && (0, sw.k)(navigator.userAgent), this.timers = 0, this.lastTimerMs = this.startMs, this.longestTimerGapMs = 0, this.heartbeat = null, this.watching = !1, this.onView = ww => {
-          for (const dw of ww) this.viewChanges.push([dw.time, dw.isIntersecting]);
+        this.rafs = 0, this.held = 0, this.heldAtRaf = -1, this.heldRunStartMs = 0, this.startMs = performance.now(), this.startClockOffsetMs = Am(), this.focused = !0, this.blurred = !1, this.resumed = !1, this.viewChanges = [], this.viewObserver = null, this.viewSentinel = null, this.embedded = (0, xm.i)(), this.webView = "undefined" !== typeof navigator && (0, dm.h)(navigator.userAgent), this.timers = 0, this.lastTimerMs = this.startMs, this.longestTimerGapMs = 0, this.heartbeat = null, this.watching = !1, this.onView = mm => {
+          for (const Hm of mm) this.viewChanges.push([Hm.time, Hm.isIntersecting]);
           this.viewChanges.length > 8 && this.viewChanges.splice(0, this.viewChanges.length - 8)
         }, this.onHeartbeat = () => {
-          const ww = performance.now();
-          this.timers++, this.longestTimerGapMs = Math.max(this.longestTimerGapMs, ww - this.lastTimerMs), this.lastTimerMs = ww
+          const mm = performance.now();
+          this.timers++, this.longestTimerGapMs = Math.max(this.longestTimerGapMs, mm - this.lastTimerMs), this.lastTimerMs = mm
         }, this.onBlur = () => {
           this.focused = !1, this.blurred = !0
         }, this.onFocus = () => {
@@ -29,8 +29,8 @@ export const modules = {
       }
       watch() {
         if (!this.watching && (this.watching = !0, this.focused = document.hasFocus(), window.addEventListener("blur", this.onBlur), window.addEventListener("focus", this.onFocus), document.addEventListener("freeze", this.onLifecycle), document.addEventListener("resume", this.onLifecycle), "undefined" !== typeof IntersectionObserver)) {
-          const ww = document.createElement("div");
-          ww.style.cssText = "position:fixed;inset:0;visibility:hidden;pointer-events:none;z-index:-1", ww.setAttribute("aria-hidden", "true"), document.documentElement.appendChild(ww), this.viewSentinel = ww, this.viewObserver = new IntersectionObserver(this.onView), this.viewObserver.observe(ww)
+          const mm = document.createElement("div");
+          mm.style.cssText = "position:fixed;inset:0;visibility:hidden;pointer-events:none;z-index:-1", mm.setAttribute("aria-hidden", "true"), document.documentElement.appendChild(mm), this.viewSentinel = mm, this.viewObserver = new IntersectionObserver(this.onView), this.viewObserver.observe(mm)
         }
       }
       animationFrame() {
@@ -39,112 +39,112 @@ export const modules = {
       paced() {
         (0 === this.held || this.heldAtRaf < this.rafs - 1) && (this.heldRunStartMs = 1 === this.rafs ? this.startMs : performance.now()), this.held++, this.heldAtRaf = this.rafs
       }
-      words(ww, dw) {
-        let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          sw = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const Kw = ww ? this.rafs - 1 : this.rafs;
-        return function(ww) {
-          let dw = 0 === ww.rafs ? "raf:none" : "raf:some";
-          return dw += ww.longestTimerGapMs > 2e3 ? " timers:stopped" : " timers:ran", ww.held > 0 && (dw += " pace:held"), ww.heldRunMs > 1e4 && (dw += " pace:stalled"), ww.blurred && (dw += " blur"), ww.resumed && (dw += " resumed"), ww.embedded && (dw += " embedded"), ww.offscreen && (dw += " offscreen"), ww.clockGainMs > 2e3 && (dw += " clockjump"), ww.webView && (dw += " wv"), ww.linkRead && (dw += " links:read"), ww.joinEarly && (dw += " join:early"), dw
+      words(mm, Hm) {
+        let Um = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          dm = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const xm = mm ? this.rafs - 1 : this.rafs;
+        return function(mm) {
+          let Hm = 0 === mm.rafs ? "raf:none" : "raf:some";
+          return Hm += mm.longestTimerGapMs > 2e3 ? " timers:stopped" : " timers:ran", mm.held > 0 && (Hm += " pace:held"), mm.heldRunMs > 1e4 && (Hm += " pace:stalled"), mm.blurred && (Hm += " blur"), mm.resumed && (Hm += " resumed"), mm.embedded && (Hm += " embedded"), mm.offscreen && (Hm += " offscreen"), mm.clockGainMs > 2e3 && (Hm += " clockjump"), mm.webView && (Hm += " wv"), mm.linkRead && (Hm += " links:read"), mm.joinEarly && (Hm += " join:early"), Hm
         }({
-          clockGainMs: ow() - this.startClockOffsetMs,
-          rafs: Kw,
-          longestTimerGapMs: this.seenTimers(dw).longestGapMs,
+          clockGainMs: Am() - this.startClockOffsetMs,
+          rafs: xm,
+          longestTimerGapMs: this.seenTimers(Hm).longestGapMs,
           held: this.held,
-          heldRunMs: this.held > 0 && this.heldAtRaf === Kw ? performance.now() - this.heldRunStartMs : 0,
+          heldRunMs: this.held > 0 && this.heldAtRaf === xm ? performance.now() - this.heldRunStartMs : 0,
           blurred: this.blurred,
           resumed: this.resumed,
           embedded: this.embedded,
-          offscreen: this.offscreenIn(dw),
+          offscreen: this.offscreenIn(Hm),
           webView: this.webView,
-          linkRead: xw >= this.startMs && xw <= dw,
-          joinEarly: sw
+          linkRead: Um >= this.startMs && Um <= Hm,
+          joinEarly: dm
         })
       }
-      seenTimers(ww) {
+      seenTimers(mm) {
         return {
           timers: this.timers,
-          longestGapMs: Math.max(this.longestTimerGapMs, ww - this.lastTimerMs)
+          longestGapMs: Math.max(this.longestTimerGapMs, mm - this.lastTimerMs)
         }
       }
-      seen(ww) {
+      seen(mm) {
         return {
-          spanMs: Math.max(ww - this.startMs, 0),
+          spanMs: Math.max(mm - this.startMs, 0),
           rafs: this.rafs,
-          ...this.seenTimers(ww)
+          ...this.seenTimers(mm)
         }
       }
-      restart(ww) {
-        this.watch(), this.rafs = 0, this.timers = 0, this.lastTimerMs = ww, this.longestTimerGapMs = 0, this.heartbeat ??= setInterval(this.onHeartbeat, 250), this.held = 0, this.heldAtRaf = -1, this.startMs = ww, this.startClockOffsetMs = ow(), this.blurred = !this.focused, this.resumed = !1
+      restart(mm) {
+        this.watch(), this.rafs = 0, this.timers = 0, this.lastTimerMs = mm, this.longestTimerGapMs = 0, this.heartbeat ??= setInterval(this.onHeartbeat, 250), this.held = 0, this.heldAtRaf = -1, this.startMs = mm, this.startClockOffsetMs = Am(), this.blurred = !this.focused, this.resumed = !1
       }
       pause() {
         null !== this.heartbeat && (clearInterval(this.heartbeat), this.heartbeat = null)
       }
       stop() {
-        var ww, dw;
-        this.pause(), this.watching && (this.watching = !1, window.removeEventListener("blur", this.onBlur), window.removeEventListener("focus", this.onFocus), document.removeEventListener("freeze", this.onLifecycle), document.removeEventListener("resume", this.onLifecycle), null === (ww = this.viewObserver) || void 0 === ww || ww.disconnect(), this.viewObserver = null, null === (dw = this.viewSentinel) || void 0 === dw || dw.remove(), this.viewSentinel = null, this.viewChanges.length = 0)
+        var mm, Hm;
+        this.pause(), this.watching && (this.watching = !1, window.removeEventListener("blur", this.onBlur), window.removeEventListener("focus", this.onFocus), document.removeEventListener("freeze", this.onLifecycle), document.removeEventListener("resume", this.onLifecycle), null === (mm = this.viewObserver) || void 0 === mm || mm.disconnect(), this.viewObserver = null, null === (Hm = this.viewSentinel) || void 0 === Hm || Hm.remove(), this.viewSentinel = null, this.viewChanges.length = 0)
       }
-      offscreenIn(ww) {
-        let dw = !0;
-        for (const [xw, sw] of this.viewChanges)
-          if (xw <= this.startMs + 1e3) dw = sw;
-          else if (xw <= ww - 1e3 && !sw) return !0;
-        return !dw
+      offscreenIn(mm) {
+        let Hm = !0;
+        for (const [Um, dm] of this.viewChanges)
+          if (Um <= this.startMs + 1e3) Hm = dm;
+          else if (Um <= mm - 1e3 && !dm) return !0;
+        return !Hm
       }
     }
   },
-  42650: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => Cw,
-      f: () => Ow,
-      i: () => Sw,
-      l: () => Ww,
-      o: () => Vw
+  42915: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => Fm,
+      d: () => Bm,
+      e: () => Lm,
+      i: () => Pm,
+      m: () => sm
     });
-    var sw = xw(483),
-      Kw = xw(2582),
-      ow = xw(8527);
-    class vw {
-      constructor(ww, dw) {
-        this.width = ww, this.capacity = dw, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(ww * dw)
+    var dm = Um(478),
+      xm = Um(2446),
+      Am = Um(8576);
+    class Dm {
+      constructor(mm, Hm) {
+        this.width = mm, this.capacity = Hm, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(mm * Hm)
       }
-      push(ww) {
-        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const xw = this.data,
-          sw = this.next * this.width;
-        for (let Kw = 0; Kw < this.width; Kw++) xw[sw + Kw] = ww[dw + Kw];
+      push(mm) {
+        let Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const Um = this.data,
+          dm = this.next * this.width;
+        for (let xm = 0; xm < this.width; xm++) Um[dm + xm] = mm[Hm + xm];
         this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
       }
       rows() {
-        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
-        const xw = [],
-          sw = (this.next - this.size + this.capacity) % this.capacity;
-        for (let Kw = 0; Kw < this.size; Kw++) {
-          const ow = (sw + Kw) % this.capacity * this.width;
-          this.data[ow + ww] >= dw && xw.push(Array.from(this.data.subarray(ow, ow + this.width)))
+        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const Um = [],
+          dm = (this.next - this.size + this.capacity) % this.capacity;
+        for (let xm = 0; xm < this.size; xm++) {
+          const Am = (dm + xm) % this.capacity * this.width;
+          this.data[Am + mm] >= Hm && Um.push(Array.from(this.data.subarray(Am, Am + this.width)))
         }
-        return xw
+        return Um
       }
       lines() {
-        return this.rows().map((ww => ww.join(",")))
+        return this.rows().map((mm => mm.join(",")))
       }
     }
-    const Ow = 16,
-      Ww = {
+    const Bm = 16,
+      Pm = {
         idle: 0,
-        Vb: 1,
-        Wk: 2,
-        Yk: 3,
-        aD: 4
+        Gh: 1,
+        Fy: 2,
+        Iy: 3,
+        ak: 4
       },
-      Sw = {
+      Lm = {
         none: 0,
         skipped: 1,
         paced: 2,
         drawn: 3
       },
-      Cw = {
+      Fm = {
         lockGained: 1,
         lockLost: 2,
         lockError: 3,
@@ -158,91 +158,91 @@ export const modules = {
         stepsLost: 11,
         cameraSetsLost: 12
       },
-      Hw = 12e3,
-      bw = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
-      mw = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
-      Dw = ["nowMs", "dtMs", "heading", "pitch", "kind"],
-      Yw = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
-      tw = ["nowMs", "change", "count"];
+      hm = 12e3,
+      bm = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
+      am = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      km = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      Rm = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      lm = ["nowMs", "change", "count"];
 
-    function Mw(ww) {
-      return "js" === ww ? Cw.jsClient : Cw.wasmClient
+    function Im(mm) {
+      return "js" === mm ? Fm.jsClient : Fm.wasmClient
     }
-    class nw {
+    class Nm {
       constructor() {
-        this.steps = new vw(Ow, Hw), this.events = new vw(mw.length, Hw), this.frames = new vw(Dw.length, Hw), this.cameraSets = new vw(ow.w, 256), this.changes = new vw(tw.length, 256)
+        this.steps = new Dm(Bm, hm), this.events = new Dm(am.length, hm), this.frames = new Dm(km.length, hm), this.cameraSets = new Dm(Am.v, 256), this.changes = new Dm(lm.length, 256)
       }
     }
-    const Vw = new class {
+    const sm = new class {
       constructor() {
-        this.rings = null, this.sample = new Float64Array(mw.length), this.startedClient = null, this.startedAtMs = 0
+        this.rings = null, this.sample = new Float64Array(am.length), this.startedClient = null, this.startedAtMs = 0
       }
       get client() {
         return this.startedClient
       }
-      start(ww, dw) {
-        this.startedClient = ww, this.startedAtMs = performance.now(), null !== this.rings ? this.change(Mw(ww)) : dw && this.allocate()
+      start(mm, Hm) {
+        this.startedClient = mm, this.startedAtMs = performance.now(), null !== this.rings ? this.change(Im(mm)) : Hm && this.allocate()
       }
       lockGained() {
-        this.allocate(), this.change(Cw.lockGained)
+        this.allocate(), this.change(Fm.lockGained)
       }
       allocate() {
-        null === this.rings && (this.rings = new nw, null !== this.startedClient && this.changeAt(this.startedAtMs, Mw(this.startedClient), 1))
+        null === this.rings && (this.rings = new Nm, null !== this.startedClient && this.changeAt(this.startedAtMs, Im(this.startedClient), 1))
       }
-      step(ww, dw) {
-        var xw;
-        ww[dw + 6] !== Ww.aD && (null === (xw = this.rings) || void 0 === xw || xw.steps.push(ww, dw))
+      step(mm, Hm) {
+        var Um;
+        mm[Hm + 6] !== Pm.ak && (null === (Um = this.rings) || void 0 === Um || Um.steps.push(mm, Hm))
       }
-      cameraSet(ww, dw) {
-        var xw;
-        null === (xw = this.rings) || void 0 === xw || xw.cameraSets.push(ww, dw)
+      cameraSet(mm, Hm) {
+        var Um;
+        null === (Um = this.rings) || void 0 === Um || Um.cameraSets.push(mm, Hm)
       }
-      mouseMove(ww, dw) {
-        const xw = this.rings;
-        if (null === xw) return;
-        const sw = this.sample;
-        sw[0] = ww.timeStamp, sw[1] = performance.now(), sw[2] = ww.movementX, sw[3] = ww.movementY, sw[4] = dw ? 1 : 0, xw.events.push(sw)
+      mouseMove(mm, Hm) {
+        const Um = this.rings;
+        if (null === Um) return;
+        const dm = this.sample;
+        dm[0] = mm.timeStamp, dm[1] = performance.now(), dm[2] = mm.movementX, dm[3] = mm.movementY, dm[4] = Hm ? 1 : 0, Um.events.push(dm)
       }
-      frame(ww, dw, xw, sw) {
-        const Kw = this.rings;
-        if (null === Kw || sw === Sw.none) return;
-        const ow = this.sample;
-        ow[0] = performance.now(), ow[1] = ww, ow[2] = dw, ow[3] = xw, ow[4] = sw, Kw.frames.push(ow)
+      frame(mm, Hm, Um, dm) {
+        const xm = this.rings;
+        if (null === xm || dm === Lm.none) return;
+        const Am = this.sample;
+        Am[0] = performance.now(), Am[1] = mm, Am[2] = Hm, Am[3] = Um, Am[4] = dm, xm.frames.push(Am)
       }
-      change(ww) {
-        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.changeAt(performance.now(), ww, dw)
+      change(mm) {
+        let Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), mm, Hm)
       }
-      changeAt(ww, dw, xw) {
-        const sw = this.rings;
-        if (null === sw) return;
-        const Kw = this.sample;
-        Kw[0] = ww, Kw[1] = dw, Kw[2] = xw, sw.changes.push(Kw)
+      changeAt(mm, Hm, Um) {
+        const dm = this.rings;
+        if (null === dm) return;
+        const xm = this.sample;
+        xm[0] = mm, xm[1] = Hm, xm[2] = Um, dm.changes.push(xm)
       }
       dumpText() {
-        var ww, dw;
-        const xw = this.rings;
-        return [`look records (${this.startedClient}): ${bw.join(",")}`, ...null !== (ww = null === xw || void 0 === xw ? void 0 : xw.steps.lines()) && void 0 !== ww ? ww : [], `mousemove events: ${mw.join(",")}`, ...null !== (dw = null === xw || void 0 === xw ? void 0 : xw.events.lines()) && void 0 !== dw ? dw : []].join("\n")
+        var mm, Hm;
+        const Um = this.rings;
+        return [`look records (${this.startedClient}): ${bm.join(",")}`, ...null !== (mm = null === Um || void 0 === Um ? void 0 : Um.steps.lines()) && void 0 !== mm ? mm : [], `mousemove events: ${am.join(",")}`, ...null !== (Hm = null === Um || void 0 === Um ? void 0 : Um.events.lines()) && void 0 !== Hm ? Hm : []].join("\n")
       }
-      toJson(ww, dw) {
-        var xw;
-        const Kw = ww - 6e4,
-          ow = this.rings,
-          vw = function(ww, dw) {
-            var xw;
-            let sw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            const ow = null !== (xw = null === ww || void 0 === ww ? void 0 : ww.rows(sw, Kw)) && void 0 !== xw ? xw : [];
+      toJson(mm, Hm) {
+        var Um;
+        const xm = mm - 6e4,
+          Am = this.rings,
+          Dm = function(mm, Hm) {
+            var Um;
+            let dm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const Am = null !== (Um = null === mm || void 0 === mm ? void 0 : mm.rows(dm, xm)) && void 0 !== Um ? Um : [];
             return {
-              columns: dw,
-              fromMs: 0 === ow.length ? null : ow[0][sw],
-              rows: ow
+              columns: Hm,
+              fromMs: 0 === Am.length ? null : Am[0][dm],
+              rows: Am
             }
           };
         return {
-          version: sw.e,
-          client: null !== (xw = this.startedClient) && void 0 !== xw ? xw : "not started",
+          version: dm.d,
+          client: null !== (Um = this.startedClient) && void 0 !== Um ? Um : "not started",
           savedAt: (new Date).toISOString(),
-          savedAtMs: ww,
+          savedAtMs: mm,
           keptMs: 6e4,
           page: window.location.href,
           userAgent: navigator.userAgent,
@@ -251,69 +251,69 @@ export const modules = {
             width: window.screen.width,
             height: window.screen.height
           },
-          JD: null !== document.pointerLockElement,
+          Lk: null !== document.pointerLockElement,
           visibility: document.visibilityState,
-          ...dw,
-          outcomes: Ww,
-          frameKinds: Sw,
-          changes: Cw,
-          lookSteps: vw(null === ow || void 0 === ow ? void 0 : ow.steps, bw),
-          mouseMoves: vw(null === ow || void 0 === ow ? void 0 : ow.events, mw, 1),
-          frames: vw(null === ow || void 0 === ow ? void 0 : ow.frames, Dw),
-          cameraSets: vw(null === ow || void 0 === ow ? void 0 : ow.cameraSets, Yw),
-          pageChanges: vw(null === ow || void 0 === ow ? void 0 : ow.changes, tw)
+          ...Hm,
+          outcomes: Pm,
+          frameKinds: Lm,
+          changes: Fm,
+          lookSteps: Dm(null === Am || void 0 === Am ? void 0 : Am.steps, bm),
+          mouseMoves: Dm(null === Am || void 0 === Am ? void 0 : Am.events, am, 1),
+          frames: Dm(null === Am || void 0 === Am ? void 0 : Am.frames, km),
+          cameraSets: Dm(null === Am || void 0 === Am ? void 0 : Am.cameraSets, Rm),
+          pageChanges: Dm(null === Am || void 0 === Am ? void 0 : Am.changes, lm)
         }
       }
-      save(ww) {
-        const dw = JSON.stringify(this.toJson(performance.now(), ww));
-        (0, Kw.e)(new Blob([dw], {
+      save(mm) {
+        const Hm = JSON.stringify(this.toJson(performance.now(), mm));
+        (0, xm.b)(new Blob([Hm], {
           type: "application/json"
         }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
       }
     }
   },
-  44686: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Kw,
-      g: () => ow
+  44985: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => xm,
+      f: () => Am
     });
-    let sw = Number.NEGATIVE_INFINITY;
+    let dm = Number.NEGATIVE_INFINITY;
 
-    function Kw() {
-      sw = performance.now()
+    function xm() {
+      dm = performance.now()
     }
 
-    function ow(ww, dw) {
-      return dw - sw <= ww
+    function Am(mm, Hm) {
+      return Hm - dm <= mm
     }
   },
-  44657: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => sw
+  44940: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => dm
     });
-    const sw = {
-      stop: () => sw,
-      fade: () => sw,
-      rate: () => sw,
+    const dm = {
+      stop: () => dm,
+      fade: () => dm,
+      rate: () => dm,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => sw,
-      fadeRelativeVolume: () => sw,
-      setPannerAttr: () => sw,
-      setPosition: () => sw,
-      setMuffle: () => sw
+      setRelativeVolume: () => dm,
+      fadeRelativeVolume: () => dm,
+      setPannerAttr: () => dm,
+      setPosition: () => dm,
+      setMuffle: () => dm
     }
   },
-  44615: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => mw
+  44893: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => am
     });
-    var sw = xw(2849),
-      Kw = xw(8507),
-      ow = xw(42468),
-      vw = xw(44507),
-      Ow = xw(44449);
-    const Ww = {
+    var dm = Um(2727),
+      xm = Um(8555),
+      Am = Um(42722),
+      Dm = Um(44792),
+      Bm = Um(44736);
+    const Pm = {
       states: {
         health: !0,
         aura: !0,
@@ -442,199 +442,199 @@ export const modules = {
       }
     };
 
-    function Sw(ww) {
-      const dw = {
-        ...vw.b[ww]
+    function Lm(mm) {
+      const Hm = {
+        ...Dm.e[mm]
       };
-      for (const xw of Object.keys(Ww[ww])) delete dw[xw];
-      return dw
+      for (const Um of Object.keys(Pm[mm])) delete Hm[Um];
+      return Hm
     }
 
-    function Cw() {
-      var ww, dw;
-      return null === (ww = null === (dw = (0, ow.i)()) || void 0 === dw ? void 0 : dw.localPlayerAlive()) || void 0 === ww || ww
+    function Fm() {
+      var mm, Hm;
+      return null === (mm = null === (Hm = (0, Am.h)()) || void 0 === Hm ? void 0 : Hm.localPlayerAlive()) || void 0 === mm || mm
     }
 
-    function Hw() {
-      var ww, dw;
-      return null !== (ww = null === (dw = (0, ow.i)()) || void 0 === dw ? void 0 : dw.localDeaths()) && void 0 !== ww ? ww : null
+    function hm() {
+      var mm, Hm;
+      return null !== (mm = null === (Hm = (0, Am.h)()) || void 0 === Hm ? void 0 : Hm.localDeaths()) && void 0 !== mm ? mm : null
     }
-    const bw = {
-        current: Cw,
-        watch: ww => {
-          let dw = Cw(),
-            xw = Hw();
-          return (0, Kw.z)((() => {
-            const sw = Cw(),
-              Kw = Hw(),
-              ow = null !== Kw && null !== xw && Kw !== xw;
-            xw = Kw, ow ? (dw || ww(!0), ww(!1), sw && ww(!0), dw = sw) : sw !== dw && (dw = sw, ww(sw))
+    const bm = {
+        current: Fm,
+        watch: mm => {
+          let Hm = Fm(),
+            Um = hm();
+          return (0, xm.z)((() => {
+            const dm = Fm(),
+              xm = hm(),
+              Am = null !== xm && null !== Um && xm !== Um;
+            Um = xm, Am ? (Hm || mm(!0), mm(!1), dm && mm(!0), Hm = dm) : dm !== Hm && (Hm = dm, mm(dm))
           }))
         }
       },
-      mw = {
+      am = {
         states: {
-          ...Sw("states"),
-          localPlayerAlive: bw
+          ...Lm("states"),
+          localPlayerAlive: bm
         },
         events: {
-          ...Sw("events"),
+          ...Lm("events"),
           localPlayerAliveSet: {
-            watch: bw.watch
+            watch: bm.watch
           }
         },
         commands: {
-          ...Sw("commands"),
+          ...Lm("commands"),
           respawn: () => {
-            var ww;
-            null === (ww = (0, ow.i)()) || void 0 === ww || ww.respawn()
+            var mm;
+            null === (mm = (0, Am.h)()) || void 0 === mm || mm.respawn()
           },
-          playEmote: ww => {
-            var dw;
-            null === (dw = (0, ow.i)()) || void 0 === dw || dw.send(Ow.e.PlayEmote, (0, Ow.J)({
-              nS: ww
+          playEmote: mm => {
+            var Hm;
+            null === (Hm = (0, Am.h)()) || void 0 === Hm || Hm.send(Bm.c.PlayEmote, (0, Bm.M)({
+              dL: mm
             }))
           },
-          applyTemporaryThirdPerson: ww => {
-            var dw;
+          applyTemporaryThirdPerson: mm => {
+            var Hm;
             let {
-              durationMs: xw
-            } = ww;
-            null === (dw = (0, ow.i)()) || void 0 === dw || dw.thirdPersonFor(xw)
+              durationMs: Um
+            } = mm;
+            null === (Hm = (0, Am.h)()) || void 0 === Hm || Hm.thirdPersonFor(Um)
           },
-          bindCustomButtonKeys: ww => {
-            var dw;
-            null === (dw = (0, ow.i)()) || void 0 === dw || dw.bindCustomButtonKeys(ww)
+          bindCustomButtonKeys: mm => {
+            var Hm;
+            null === (Hm = (0, Am.h)()) || void 0 === Hm || Hm.bindCustomButtonKeys(mm)
           },
-          pressCustomButton: ww => {
+          pressCustomButton: mm => {
             let {
-              id: dw,
-              down: xw
-            } = ww;
-            const Kw = (0, ow.i)();
-            !0 === (null === Kw || void 0 === Kw ? void 0 : Kw.pressCustomButton(dw, xw)) && xw && Kw.predictSpectatorSwitch(dw, sw.c.get("_spectatorSwitch"))
+              id: Hm,
+              down: Um
+            } = mm;
+            const xm = (0, Am.h)();
+            !0 === (null === xm || void 0 === xm ? void 0 : xm.pressCustomButton(Hm, Um)) && Um && xm.predictSpectatorSwitch(Hm, dm.c.get("_spectatorSwitch"))
           },
           setLookSensitivity: () => {},
-          wakeUp: ww => {
-            const dw = (0, Ow.Y)({
-                mb: ww
+          wakeUp: mm => {
+            const Hm = (0, Bm.X)({
+                gh: mm
               }),
-              xw = () => {
-                const ww = (0, ow.i)();
-                return !(null !== ww && void 0 !== ww && ww.isSessionLive) || ww.send(Ow.e.StopSleeping, dw)
+              Um = () => {
+                const mm = (0, Am.h)();
+                return !(null !== mm && void 0 !== mm && mm.isSessionLive) || mm.send(Bm.c.StopSleeping, Hm)
               };
-            if (!xw()) {
-              const ww = (0, Kw.z)((() => {
-                xw() && ww()
+            if (!Um()) {
+              const mm = (0, xm.z)((() => {
+                Um() && mm()
               }))
             }
           },
-          setCameraZoom: ww => {
-            var dw;
-            null === (dw = (0, ow.i)()) || void 0 === dw || dw.setCameraZoom(ww)
+          setCameraZoom: mm => {
+            var Hm;
+            null === (Hm = (0, Am.h)()) || void 0 === Hm || Hm.setCameraZoom(mm)
           }
         },
-        queries: Sw("queries"),
+        queries: Lm("queries"),
         lookups: {
-          ...Sw("lookups"),
+          ...Lm("lookups"),
           cameraZoom: () => {
-            var ww, dw;
-            return null !== (ww = null === (dw = (0, ow.i)()) || void 0 === dw ? void 0 : dw.cameraZoom()) && void 0 !== ww ? ww : 0
+            var mm, Hm;
+            return null !== (mm = null === (Hm = (0, Am.h)()) || void 0 === Hm ? void 0 : Hm.cameraZoom()) && void 0 !== mm ? mm : 0
           }
         }
       }
   },
-  44695: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => Cw,
-      f: () => Sw,
-      j: () => Ww
+  44994: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => Fm,
+      f: () => Lm,
+      h: () => Pm
     });
-    var sw = xw(8527),
-      Kw = xw(4964),
-      ow = xw(8301);
-    let vw = !1,
-      Ow = !1;
+    var dm = Um(8576),
+      xm = Um(4938),
+      Am = Um(8343);
+    let Dm = !1,
+      Bm = !1;
 
-    function Ww(ww) {
-      vw = !0;
+    function Pm(mm) {
+      Dm = !0;
       try {
-        ww()
+        mm()
       } finally {
-        vw = !1
+        Dm = !1
       }
     }
 
-    function Sw(ww, dw) {
-      if (vw) return !1;
-      switch (ww) {
-        case sw.mb.MouseDown:
-        case sw.mb.MouseUp:
-        case sw.mb.TouchStart:
-        case sw.mb.TouchEnd:
-        case sw.mb.TouchCancel:
-        case sw.mb.TouchButton:
+    function Lm(mm, Hm) {
+      if (Dm) return !1;
+      switch (mm) {
+        case dm.ib.MouseDown:
+        case dm.ib.MouseUp:
+        case dm.ib.TouchStart:
+        case dm.ib.TouchEnd:
+        case dm.ib.TouchCancel:
+        case dm.ib.TouchButton:
           return !0;
-        case sw.mb.KeyDown:
-        case sw.mb.KeyUp:
-          return 0 === (dw & Kw.g.Repeat) && !(0, ow.f)(document.activeElement);
+        case dm.ib.KeyDown:
+        case dm.ib.KeyUp:
+          return 0 === (Hm & xm.g.Repeat) && !(0, Am.i)(document.activeElement);
         default:
           return !1
       }
     }
 
-    function Cw(ww) {
-      Ow || (Ow = !0, queueMicrotask((() => {
-        Ow = !1, ww()
+    function Fm(mm) {
+      Bm || (Bm = !0, queueMicrotask((() => {
+        Bm = !1, mm()
       })))
     }
   },
-  44833: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => sw
+  45113: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => dm
     });
-    const sw = 2e3
+    const dm = 2e3
   },
-  44838: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => vw,
-      g: () => ow,
-      k: () => Kw
+  45122: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => Dm,
+      e: () => Am,
+      i: () => xm
     });
-    let sw = null;
+    let dm = null;
 
-    function Kw(ww) {
-      sw = ww
+    function xm(mm) {
+      dm = mm
     }
 
-    function ow(ww) {
-      sw === ww && (sw = null)
+    function Am(mm) {
+      dm === mm && (dm = null)
     }
 
-    function vw() {
-      var ww;
-      null === (ww = sw) || void 0 === ww || ww()
+    function Dm() {
+      var mm;
+      null === (mm = dm) || void 0 === mm || mm()
     }
   },
-  44662: (ww, dw, xw) => {
-    function sw(ww, dw) {
-      if (!Object.prototype.hasOwnProperty.call(ww, dw)) throw new TypeError("attempted to use private field on non-instance");
-      return ww
+  44949: (mm, Hm, Um) => {
+    function dm(mm, Hm) {
+      if (!Object.prototype.hasOwnProperty.call(mm, Hm)) throw new TypeError("attempted to use private field on non-instance");
+      return mm
     }
-    xw.d(dw, {
-      e: () => sw
+    Um.d(Hm, {
+      c: () => dm
     })
   },
-  44670: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Kw
+  44955: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => xm
     });
-    var sw = 0;
+    var dm = 0;
 
-    function Kw(ww) {
-      return "__private_" + sw++ + "_" + ww
+    function xm(mm) {
+      return "__private_" + dm++ + "_" + mm
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

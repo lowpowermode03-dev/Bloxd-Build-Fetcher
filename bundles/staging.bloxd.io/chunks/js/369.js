@@ -1,82 +1,82 @@
 export const id = 369;
 export const ids = [369];
 export const modules = {
-  55300: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      default: () => fw
+  55526: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      default: () => cm
     });
-    var sw = xw(66),
-      Kw = xw(8441),
-      ow = xw(2456),
-      vw = xw(1412),
-      Ow = xw.n(vw),
-      Ww = xw(2053),
-      Sw = xw(6096),
-      Cw = xw(1567),
-      Hw = xw(8413),
-      bw = xw(8478),
-      mw = xw(8427),
-      Dw = xw(8433),
-      Yw = xw(1446);
+    var dm = Um(50),
+      xm = Um(8483),
+      Am = Um(2317),
+      Dm = Um(1319),
+      Bm = Um.n(Dm),
+      Pm = Um(1946),
+      Lm = Um(6100),
+      Fm = Um(1471),
+      hm = Um(8455),
+      bm = Um(8523),
+      am = Um(8470),
+      km = Um(8474),
+      Rm = Um(1361);
 
-    function tw(ww) {
-      return ww.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    function lm(mm) {
+      return mm.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
     }
 
-    function Mw(ww) {
-      const dw = [];
-      for (const ow of ww.split("\n")) {
-        const ww = ow.match(/^([ \t]*)([*-]|\d+\.)[ \t]+(.+)$/);
-        ww && dw.push({
-          indent: ww[1].replace(/\t/g, "  ").length,
-          marker: ww[2],
-          content: ww[3]
+    function Im(mm) {
+      const Hm = [];
+      for (const Am of mm.split("\n")) {
+        const mm = Am.match(/^([ \t]*)([*-]|\d+\.)[ \t]+(.+)$/);
+        mm && Hm.push({
+          indent: mm[1].replace(/\t/g, "  ").length,
+          marker: mm[2],
+          content: mm[3]
         })
       }
-      let xw = "";
-      const sw = [],
-        Kw = "-" !== dw[0].marker ? "ol" : "ul";
+      let Um = "";
+      const dm = [],
+        xm = "-" !== Hm[0].marker ? "ol" : "ul";
       for (const {
-          indent: ow,
-          content: vw
+          indent: Am,
+          content: Dm
         }
-        of dw) {
-        for (; sw.length > 0 && ow < sw[sw.length - 1];) xw += `</${Kw}></li>`, sw.pop();
-        (0 === sw.length || ow > sw[sw.length - 1]) && (sw.length > 0 && (xw = xw.replace(/<\/li>$/, "")), xw += `<${Kw} class="DocsList">`, sw.push(ow)), xw += `<li class="DocsListItem">${vw}</li>`
+        of Hm) {
+        for (; dm.length > 0 && Am < dm[dm.length - 1];) Um += `</${xm}></li>`, dm.pop();
+        (0 === dm.length || Am > dm[dm.length - 1]) && (dm.length > 0 && (Um = Um.replace(/<\/li>$/, "")), Um += `<${xm} class="DocsList">`, dm.push(Am)), Um += `<li class="DocsListItem">${Dm}</li>`
       }
-      for (; sw.length > 0;) xw += `</${Kw}>`, sw.pop(), sw.length > 0 && (xw += "</li>");
-      return xw
+      for (; dm.length > 0;) Um += `</${xm}>`, dm.pop(), dm.length > 0 && (Um += "</li>");
+      return Um
     }
-    Hw.b.registerLanguage("javascript", mw.e), Hw.b.registerLanguage("typescript", Dw.d);
+    hm.e.registerLanguage("javascript", am.b), hm.e.registerLanguage("typescript", km.e);
 
-    function nw(ww, dw) {
-      const xw = tw(ww).replace(/"/g, "&quot;");
-      return `<button type="button" class="DocsCopyButton ${dw}" title="${xw}" aria-label="${xw}"><svg class="DocsCopyIcon" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5"/><path d="M10.5 3.5V1.5H1.5v9h2"/></svg><svg class="DocsCopiedIcon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-7.5"/></svg></button>`
+    function Nm(mm, Hm) {
+      const Um = lm(mm).replace(/"/g, "&quot;");
+      return `<button type="button" class="DocsCopyButton ${Hm}" title="${Um}" aria-label="${Um}"><svg class="DocsCopyIcon" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5"/><path d="M10.5 3.5V1.5H1.5v9h2"/></svg><svg class="DocsCopiedIcon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-7.5"/></svg></button>`
     }
 
-    function Vw(ww, dw) {
-      const xw = [],
-        sw = ww.toLowerCase(),
-        Kw = dw.toLowerCase();
-      let ow = 0;
-      for (; ow < ww.length;) {
-        const vw = sw.indexOf(Kw, ow);
-        if (-1 === vw) {
-          xw.push(ww.slice(ow));
+    function sm(mm, Hm) {
+      const Um = [],
+        dm = mm.toLowerCase(),
+        xm = Hm.toLowerCase();
+      let Am = 0;
+      for (; Am < mm.length;) {
+        const Dm = dm.indexOf(xm, Am);
+        if (-1 === Dm) {
+          Um.push(mm.slice(Am));
           break
         }
-        vw > ow && xw.push(ww.slice(ow, vw)), xw.push((0, Yw.jsx)("mark", {
+        Dm > Am && Um.push(mm.slice(Am, Dm)), Um.push((0, Rm.jsx)("mark", {
           className: "DocsHighlight",
-          children: ww.slice(vw, vw + dw.length)
-        }, vw)), ow = vw + dw.length
+          children: mm.slice(Dm, Dm + Hm.length)
+        }, Dm)), Am = Dm + Hm.length
       }
-      return xw
+      return Um
     }
-    var Iw = xw(1943),
-      Nw = xw(1912),
-      Pw = xw(39637),
-      yw = xw(39644);
-    const Ew = {
+    var pm = Um(1844),
+      Mm = Um(1822),
+      Km = Um(39798),
+      Qm = Um(39801);
+    const qm = {
         clientOptions: {
           tabStep: "docsClientOptionsTab",
           tabText: "codeEditor:tutorialClientOptionsTab",
@@ -96,328 +96,328 @@ export const modules = {
           pageText: "codeEditor:tutorialCallbacks"
         }
       },
-      fw = (0, sw.memo)((function(ww) {
-        var dw, xw, vw, mw, Dw, fw, Jw;
+      cm = (0, dm.memo)((function(mm) {
+        var Hm, Um, Dm, am, km, cm, Xm;
         let {
-          popOutDocs: pw,
-          hideDocs: Tw,
-          tutorialEnabled: Uw
-        } = ww;
-        const [iw, aw] = (0, sw.useState)(Kw.c[0].id), Aw = (0, sw.useRef)(null), jw = (0, sw.useRef)(null), [hw, qw] = (0, sw.useState)(""), [uw, rw] = (0, sw.useState)(0), [lw, kw] = (0, sw.useState)(null), [Qw, Rw] = (0, sw.useState)(!1), [zw, ew] = (0, sw.useState)(160), Gw = (0, sw.useRef)(!1), Fw = (0, sw.useRef)(null), Zw = (0, Pw.o)("docsOverview"), [Xw, Bw] = (0, sw.useState)(0), Lw = Object.values(Ew).some((ww => (null === ww || void 0 === ww ? void 0 : ww.tabStep) === Zw));
-        (0, sw.useEffect)((() => {
-          Lw && hw.length > 0 && (qw(""), Bw((ww => ww + 1)))
-        }), [Lw, hw]);
-        const gw = hw.length > 0,
-          wd = (0, sw.useMemo)((() => function(ww) {
-            if (!ww) return [];
-            const dw = ww.toLowerCase(),
-              xw = [];
-            for (const sw of Kw.c) {
-              const ww = sw.content.toLowerCase();
-              let Kw = 0,
-                ow = -1,
-                vw = 0,
-                Ow = ww.indexOf(dw, vw);
-              for (; - 1 !== Ow;) - 1 === ow && (ow = Ow), Kw++, vw = Ow + dw.length, Ow = ww.indexOf(dw, vw);
-              if (0 === Kw) continue;
-              const Ww = Math.max(0, ow - 40),
-                Sw = Math.min(sw.content.length, ow + dw.length + 40),
-                Cw = (Ww > 0 ? "..." : "") + sw.content.slice(Ww, Sw).replace(/\n/g, " ") + (Sw < sw.content.length ? "..." : "");
-              xw.push({
-                doc: sw,
-                matchCount: Kw,
-                snippet: Cw
+          popOutDocs: tm,
+          hideDocs: jm,
+          tutorialEnabled: Zm
+        } = mm;
+        const [Cm, nm] = (0, dm.useState)(xm.c[0].id), om = (0, dm.useRef)(null), zm = (0, dm.useRef)(null), [Jm, um] = (0, dm.useState)(""), [Tm, em] = (0, dm.useState)(0), [Sm, rm] = (0, dm.useState)(null), [gm, ym] = (0, dm.useState)(!1), [Em, Vm] = (0, dm.useState)(160), Wm = (0, dm.useRef)(!1), Om = (0, dm.useRef)(null), fm = (0, Km.i)("docsOverview"), [Gm, wm] = (0, dm.useState)(0), Ym = Object.values(qm).some((mm => (null === mm || void 0 === mm ? void 0 : mm.tabStep) === fm));
+        (0, dm.useEffect)((() => {
+          Ym && Jm.length > 0 && (um(""), wm((mm => mm + 1)))
+        }), [Ym, Jm]);
+        const im = Jm.length > 0,
+          mH = (0, dm.useMemo)((() => function(mm) {
+            if (!mm) return [];
+            const Hm = mm.toLowerCase(),
+              Um = [];
+            for (const dm of xm.c) {
+              const mm = dm.content.toLowerCase();
+              let xm = 0,
+                Am = -1,
+                Dm = 0,
+                Bm = mm.indexOf(Hm, Dm);
+              for (; - 1 !== Bm;) - 1 === Am && (Am = Bm), xm++, Dm = Bm + Hm.length, Bm = mm.indexOf(Hm, Dm);
+              if (0 === xm) continue;
+              const Pm = Math.max(0, Am - 40),
+                Lm = Math.min(dm.content.length, Am + Hm.length + 40),
+                Fm = (Pm > 0 ? "..." : "") + dm.content.slice(Pm, Lm).replace(/\n/g, " ") + (Lm < dm.content.length ? "..." : "");
+              Um.push({
+                doc: dm,
+                matchCount: xm,
+                snippet: Fm
               })
             }
-            return xw.sort(((ww, dw) => dw.matchCount - ww.matchCount)), xw
-          }(hw)), [hw]),
-          dd = gw ? null !== (dw = null !== (xw = null === (vw = wd.find((ww => ww.doc.id === iw))) || void 0 === vw ? void 0 : vw.doc) && void 0 !== xw ? xw : null === (mw = wd[0]) || void 0 === mw ? void 0 : mw.doc) && void 0 !== dw ? dw : null : null !== (Dw = Kw.c.find((ww => ww.id === iw))) && void 0 !== Dw ? Dw : Kw.c[0],
+            return Um.sort(((mm, Hm) => Hm.matchCount - mm.matchCount)), Um
+          }(Jm)), [Jm]),
+          HH = im ? null !== (Hm = null !== (Um = null === (Dm = mH.find((mm => mm.doc.id === Cm))) || void 0 === Dm ? void 0 : Dm.doc) && void 0 !== Um ? Um : null === (am = mH[0]) || void 0 === am ? void 0 : am.doc) && void 0 !== Hm ? Hm : null : null !== (km = xm.c.find((mm => mm.id === Cm))) && void 0 !== km ? km : xm.c[0],
           {
-            t: xd
-          } = (0, Cw.I)(),
-          sd = xd("codeEditor:copySnippet"),
-          Kd = (0, sw.useMemo)((() => dd ? function(ww, dw, xw, sw) {
-            let Kw = dw;
-            Kw = Kw.replace(/\r\n/g, "\n");
-            const ow = [];
-            Kw = Kw.replace(/```(\w*)\n([\s\S]*?)```/g, ((ww, dw, sw) => {
-              const Kw = ow.length;
-              let vw = tw(sw);
+            t: UH
+          } = (0, Fm.I)(),
+          dH = UH("codeEditor:copySnippet"),
+          xH = (0, dm.useMemo)((() => HH ? function(mm, Hm, Um, dm) {
+            let xm = Hm;
+            xm = xm.replace(/\r\n/g, "\n");
+            const Am = [];
+            xm = xm.replace(/```(\w*)\n([\s\S]*?)```/g, ((mm, Hm, dm) => {
+              const xm = Am.length;
+              let Dm = lm(dm);
               try {
-                vw = Hw.b.highlight(sw.trimEnd(), {
-                  language: dw
+                Dm = hm.e.highlight(dm.trimEnd(), {
+                  language: Hm
                 }).value
-              } catch (Ow) {
-                console.warn("Could not highlight documentation code block", Ow)
+              } catch (Bm) {
+                console.warn("Could not highlight documentation code block", Bm)
               }
-              return ow.push(`<div class="DocsCodeBlockRow"><pre class="DocsCodeBlock" data-lang="${dw}"><code>${vw}</code></pre>${nw(xw,"DocsCopyBlock")}</div>`), `\0PLACEHOLDER_${Kw}\0`
-            })), Kw = Kw.replace(/(`{1,2})([^\n]+?)\1(?!`)/g, ((dw, sw, Kw) => {
-              const vw = ow.length,
-                Ow = 2 === sw.length ? Kw.replace(/^ (.*) $/, "$1") : Kw;
-              let Ww = tw(Ow);
+              return Am.push(`<div class="DocsCodeBlockRow"><pre class="DocsCodeBlock" data-lang="${Hm}"><code>${Dm}</code></pre>${Nm(Um,"DocsCopyBlock")}</div>`), `\0PLACEHOLDER_${xm}\0`
+            })), xm = xm.replace(/(`{1,2})([^\n]+?)\1(?!`)/g, ((Hm, dm, xm) => {
+              const Dm = Am.length,
+                Bm = 2 === dm.length ? xm.replace(/^ (.*) $/, "$1") : xm;
+              let Pm = lm(Bm);
               try {
-                "apiReference" !== ww && "callbacks" !== ww || (Ww = Hw.b.highlight(Ow.trimEnd().replaceAll("\\|", "|"), {
+                "apiReference" !== mm && "callbacks" !== mm || (Pm = hm.e.highlight(Bm.trimEnd().replaceAll("\\|", "|"), {
                   language: "typescript"
                 }).value)
-              } catch (Sw) {
-                console.warn("Could not highlight documentation snippet", Sw)
+              } catch (Lm) {
+                console.warn("Could not highlight documentation snippet", Lm)
               }
-              return ow.push(`<span class="DocsInlineCodeRow"><code class="DocsInlineCode">${Ww}</code>${nw(xw,"DocsCopyInline")}</span>`), `\0PLACEHOLDER_${vw}\0`
-            })), Kw = tw(Kw), Kw = Kw.replace(/^#### (.+)$/gm, '<h4 class="DocsH4">$1</h4>'), Kw = Kw.replace(/^### (.+)$/gm, '<h3 class="DocsH3">$1</h3>'), Kw = Kw.replace(/^## (.+)$/gm, '<h2 class="DocsH2">$1</h2>'), Kw = Kw.replace(/^# (.+)$/gm, '<h1 class="DocsH1">$1</h1>'), Kw = Kw.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"), Kw = Kw.replace(new RegExp(bw.d.source, "gm"), ((ww, dw, xw) => `<img class="DocsImage" src="${xw}" alt="${dw.replace(/"/g,"&quot;")}" loading="lazy">`)), Kw = Kw.replace(/\[([^\]]+)\]\(([^)]+)\)/g, ((ww, dw, xw) => xw.startsWith("#") ? `<a class="DocsAnchor" data-id="${xw}">${dw}</a>` : `<a href="${xw}" target="_blank" rel="noopener noreferrer">${dw}</a>`)), Kw = Kw.replace(/^(\|.+\|)\n(\|[\s:\-|]+\|)\n((?:\|.+\|\s*\r?\n?)*)/gm, ((ww, dw, xw, sw) => `<table class="DocsTable"><thead><tr>${dw.split("|").slice(1,-1).map((ww=>`<th>${ww.trim()}</th>`)).join("")}</tr></thead><tbody>${sw.trim().split("\n").map((ww=>`<tr>${ww.split("|").slice(1,-1).map((ww=>`<td>${ww.trim()}</td>`)).join("")}</tr>`)).join("")}</tbody></table>`)), Kw = Kw.replace(/(?:^[ \t]*(?:[*-]|\d+\.)[ \t]+.+(?:\n|$))+/gm, Mw), Kw = Kw.replace(/\n{2,}/g, "\n<br/>\n");
-            for (let vw = 0; vw < ow.length; vw++) Kw = Kw.replace(`\0PLACEHOLDER_${vw}\0`, ow[vw]);
-            if (sw) {
-              const ww = tw(sw).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
-                dw = new RegExp(ww, "gi");
-              Kw = Kw.replace(/([^<>]+)(?=<|$)/g, (ww => ww.replace(dw, (ww => `<mark class="DocsHighlight">${ww}</mark>`))))
+              return Am.push(`<span class="DocsInlineCodeRow"><code class="DocsInlineCode">${Pm}</code>${Nm(Um,"DocsCopyInline")}</span>`), `\0PLACEHOLDER_${Dm}\0`
+            })), xm = lm(xm), xm = xm.replace(/^#### (.+)$/gm, '<h4 class="DocsH4">$1</h4>'), xm = xm.replace(/^### (.+)$/gm, '<h3 class="DocsH3">$1</h3>'), xm = xm.replace(/^## (.+)$/gm, '<h2 class="DocsH2">$1</h2>'), xm = xm.replace(/^# (.+)$/gm, '<h1 class="DocsH1">$1</h1>'), xm = xm.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"), xm = xm.replace(new RegExp(bm.e.source, "gm"), ((mm, Hm, Um) => `<img class="DocsImage" src="${Um}" alt="${Hm.replace(/"/g,"&quot;")}" loading="lazy">`)), xm = xm.replace(/\[([^\]]+)\]\(([^)]+)\)/g, ((mm, Hm, Um) => Um.startsWith("#") ? `<a class="DocsAnchor" data-id="${Um}">${Hm}</a>` : `<a href="${Um}" target="_blank" rel="noopener noreferrer">${Hm}</a>`)), xm = xm.replace(/^(\|.+\|)\n(\|[\s:\-|]+\|)\n((?:\|.+\|\s*\r?\n?)*)/gm, ((mm, Hm, Um, dm) => `<table class="DocsTable"><thead><tr>${Hm.split("|").slice(1,-1).map((mm=>`<th>${mm.trim()}</th>`)).join("")}</tr></thead><tbody>${dm.trim().split("\n").map((mm=>`<tr>${mm.split("|").slice(1,-1).map((mm=>`<td>${mm.trim()}</td>`)).join("")}</tr>`)).join("")}</tbody></table>`)), xm = xm.replace(/(?:^[ \t]*(?:[*-]|\d+\.)[ \t]+.+(?:\n|$))+/gm, Im), xm = xm.replace(/\n{2,}/g, "\n<br/>\n");
+            for (let Dm = 0; Dm < Am.length; Dm++) xm = xm.replace(`\0PLACEHOLDER_${Dm}\0`, Am[Dm]);
+            if (dm) {
+              const mm = lm(dm).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
+                Hm = new RegExp(mm, "gi");
+              xm = xm.replace(/([^<>]+)(?=<|$)/g, (mm => mm.replace(Hm, (mm => `<mark class="DocsHighlight">${mm}</mark>`))))
             }
-            return Kw
-          }(dd.id, dd.content, sd, gw ? hw : void 0) : ""), [dd, sd, gw, hw]);
-        (0, sw.useEffect)((() => {
-          const ww = jw.current;
-          if (!ww) return;
-          const dw = ww => {
-            var dw, xw, sw, Kw, ow;
-            const vw = null === (dw = (xw = ww.target).closest) || void 0 === dw ? void 0 : dw.call(xw, ".DocsCopyButton");
-            if (!vw) return;
-            ww.preventDefault(), ww.stopPropagation();
-            const Ow = null !== (sw = null === (Kw = vw.parentElement) || void 0 === Kw || null === (ow = Kw.querySelector("code")) || void 0 === ow ? void 0 : ow.textContent) && void 0 !== sw ? sw : "";
-            (0, Sw.g)(Ow.trimEnd()).then((() => {
-              vw.classList.add("Copied"), setTimeout((() => {
-                vw.classList.remove("Copied")
+            return xm
+          }(HH.id, HH.content, dH, im ? Jm : void 0) : ""), [HH, dH, im, Jm]);
+        (0, dm.useEffect)((() => {
+          const mm = zm.current;
+          if (!mm) return;
+          const Hm = mm => {
+            var Hm, Um, dm, xm, Am;
+            const Dm = null === (Hm = (Um = mm.target).closest) || void 0 === Hm ? void 0 : Hm.call(Um, ".DocsCopyButton");
+            if (!Dm) return;
+            mm.preventDefault(), mm.stopPropagation();
+            const Bm = null !== (dm = null === (xm = Dm.parentElement) || void 0 === xm || null === (Am = xm.querySelector("code")) || void 0 === Am ? void 0 : Am.textContent) && void 0 !== dm ? dm : "";
+            (0, Lm.g)(Bm.trimEnd()).then((() => {
+              Dm.classList.add("Copied"), setTimeout((() => {
+                Dm.classList.remove("Copied")
               }), 1500)
-            })).catch((ww => {
-              console.warn("Could not copy documentation code", ww)
+            })).catch((mm => {
+              console.warn("Could not copy documentation code", mm)
             }))
           };
-          return ww.addEventListener("click", dw, !0), () => {
-            ww.removeEventListener("click", dw, !0)
+          return mm.addEventListener("click", Hm, !0), () => {
+            mm.removeEventListener("click", Hm, !0)
           }
         }), []);
-        const [od, vd] = (0, sw.useState)(0);
-        (0, sw.useEffect)((() => {
-          if (!gw || !jw.current) return void vd(0);
-          const ww = jw.current.querySelectorAll(".DocsHighlight").length;
-          vd(ww)
-        }), [gw, Kd]), (0, sw.useEffect)((() => {
-          if (null === lw || !jw.current) return;
-          kw(null);
-          const ww = jw.current.querySelectorAll(".DocsHighlight");
-          if (0 === ww.length) return;
-          const dw = Math.min(lw, ww.length - 1);
-          rw(dw), ww.forEach((ww => {
-            ww.classList.remove("DocsHighlightActive")
-          })), ww[dw].classList.add("DocsHighlightActive"), ww[dw].scrollIntoView({
+        const [AH, DH] = (0, dm.useState)(0);
+        (0, dm.useEffect)((() => {
+          if (!im || !zm.current) return void DH(0);
+          const mm = zm.current.querySelectorAll(".DocsHighlight").length;
+          DH(mm)
+        }), [im, xH]), (0, dm.useEffect)((() => {
+          if (null === Sm || !zm.current) return;
+          rm(null);
+          const mm = zm.current.querySelectorAll(".DocsHighlight");
+          if (0 === mm.length) return;
+          const Hm = Math.min(Sm, mm.length - 1);
+          em(Hm), mm.forEach((mm => {
+            mm.classList.remove("DocsHighlightActive")
+          })), mm[Hm].classList.add("DocsHighlightActive"), mm[Hm].scrollIntoView({
             block: "center",
             behavior: "smooth"
           })
-        }), [lw, Kd]);
-        const Od = (0, sw.useCallback)((ww => {
-            if (!jw.current) return;
-            const dw = jw.current.querySelectorAll(".DocsHighlight");
-            if (0 === dw.length) return;
-            const xw = (uw + ww + dw.length) % dw.length;
-            rw(xw), kw(xw)
-          }), [uw]),
-          Wd = (0, sw.useCallback)((ww => {
-            var dw;
-            const xw = null === (dw = Ew[ww]) || void 0 === dw ? void 0 : dw.tabStep;
-            xw && xw === Zw && (0, yw.g)(xw), ww !== iw ? (Rw(!0), aw(ww), rw(0), jw.current && (jw.current.scrollTop = 0), gw && kw(0)) : Rw(!Qw)
-          }), [gw, iw, Qw, Zw]),
-          Sd = (0, sw.useCallback)((ww => {
-            var dw;
-            const xw = Array.from((null === (dw = jw.current) || void 0 === dw ? void 0 : dw.querySelectorAll(".DocsH2, .DocsH3")) || []).find((dw => {
-              var xw;
-              return null === (xw = dw.textContent) || void 0 === xw ? void 0 : xw.includes(ww)
+        }), [Sm, xH]);
+        const BH = (0, dm.useCallback)((mm => {
+            if (!zm.current) return;
+            const Hm = zm.current.querySelectorAll(".DocsHighlight");
+            if (0 === Hm.length) return;
+            const Um = (Tm + mm + Hm.length) % Hm.length;
+            em(Um), rm(Um)
+          }), [Tm]),
+          PH = (0, dm.useCallback)((mm => {
+            var Hm;
+            const Um = null === (Hm = qm[mm]) || void 0 === Hm ? void 0 : Hm.tabStep;
+            Um && Um === fm && (0, Qm.e)(Um), mm !== Cm ? (ym(!0), nm(mm), em(0), zm.current && (zm.current.scrollTop = 0), im && rm(0)) : ym(!gm)
+          }), [im, Cm, gm, fm]),
+          LH = (0, dm.useCallback)((mm => {
+            var Hm;
+            const Um = Array.from((null === (Hm = zm.current) || void 0 === Hm ? void 0 : Hm.querySelectorAll(".DocsH2, .DocsH3")) || []).find((Hm => {
+              var Um;
+              return null === (Um = Hm.textContent) || void 0 === Um ? void 0 : Um.includes(mm)
             }));
-            xw && xw.scrollIntoView({
+            Um && Um.scrollIntoView({
               block: "start",
               behavior: "smooth"
             })
-          }), [jw]),
-          Cd = (0, sw.useCallback)((ww => {
-            var dw, xw;
-            const sw = null !== (dw = null === (xw = Aw.current) || void 0 === xw ? void 0 : xw.clientWidth) && void 0 !== dw ? dw : window.innerWidth,
-              Kw = Math.max(120, sw - 200);
-            return Math.min(Math.max(ww, 120), Kw)
+          }), [zm]),
+          FH = (0, dm.useCallback)((mm => {
+            var Hm, Um;
+            const dm = null !== (Hm = null === (Um = om.current) || void 0 === Um ? void 0 : Um.clientWidth) && void 0 !== Hm ? Hm : window.innerWidth,
+              xm = Math.max(120, dm - 200);
+            return Math.min(Math.max(mm, 120), xm)
           }), []),
-          Hd = (0, sw.useCallback)((() => {
-            var ww;
-            Gw.current && (Gw.current = !1, null === (ww = Aw.current) || void 0 === ww || ww.classList.remove("DocsSidebarResizing"))
+          hH = (0, dm.useCallback)((() => {
+            var mm;
+            Wm.current && (Wm.current = !1, null === (mm = om.current) || void 0 === mm || mm.classList.remove("DocsSidebarResizing"))
           }), []),
-          bd = (0, sw.useCallback)((ww => {
-            var dw;
-            ww.preventDefault(), Gw.current = !0, null === (dw = Aw.current) || void 0 === dw || dw.classList.add("DocsSidebarResizing")
+          bH = (0, dm.useCallback)((mm => {
+            var Hm;
+            mm.preventDefault(), Wm.current = !0, null === (Hm = om.current) || void 0 === Hm || Hm.classList.add("DocsSidebarResizing")
           }), []);
-        (0, sw.useEffect)((() => {
-          const ww = Aw.current,
-            dw = ww => {
-              if (!Gw.current || !Aw.current) return;
-              const dw = Aw.current.getBoundingClientRect().left;
-              ew(Cd(ww.clientX - dw))
+        (0, dm.useEffect)((() => {
+          const mm = om.current,
+            Hm = mm => {
+              if (!Wm.current || !om.current) return;
+              const Hm = om.current.getBoundingClientRect().left;
+              Vm(FH(mm.clientX - Hm))
             };
-          return window.addEventListener("mousemove", dw), window.addEventListener("mouseup", Hd), () => {
-            window.removeEventListener("mousemove", dw), window.removeEventListener("mouseup", Hd), null === ww || void 0 === ww || ww.classList.remove("DocsSidebarResizing")
+          return window.addEventListener("mousemove", Hm), window.addEventListener("mouseup", hH), () => {
+            window.removeEventListener("mousemove", Hm), window.removeEventListener("mouseup", hH), null === mm || void 0 === mm || mm.classList.remove("DocsSidebarResizing")
           }
-        }), [Cd, Hd]);
-        const md = (0, sw.useCallback)((ww => {
-          if (ww) {
-            const [dw, xw] = ww.slice(1).split("-");
-            xw && (Fw.current = {
-              docId: dw,
-              subsection: xw
-            }), dw && Wd(dw)
+        }), [FH, hH]);
+        const aH = (0, dm.useCallback)((mm => {
+          if (mm) {
+            const [Hm, Um] = mm.slice(1).split("-");
+            Um && (Om.current = {
+              docId: Hm,
+              subsection: Um
+            }), Hm && PH(Hm)
           }
-        }), [Wd]);
-        (0, sw.useEffect)((() => {
-          const ww = Fw.current;
-          ww && iw === ww.docId && (setTimeout((() => {
-            Sd(ww.subsection)
-          }), 0), Fw.current = null)
-        })), (0, sw.useEffect)((() => {
-          if (!jw.current) return;
-          jw.current.querySelectorAll("a.DocsAnchor").forEach((ww => {
-            ww.addEventListener("click", (dw => {
-              dw.preventDefault(), md(ww.dataset.id)
+        }), [PH]);
+        (0, dm.useEffect)((() => {
+          const mm = Om.current;
+          mm && Cm === mm.docId && (setTimeout((() => {
+            LH(mm.subsection)
+          }), 0), Om.current = null)
+        })), (0, dm.useEffect)((() => {
+          if (!zm.current) return;
+          zm.current.querySelectorAll("a.DocsAnchor").forEach((mm => {
+            mm.addEventListener("click", (Hm => {
+              Hm.preventDefault(), aH(mm.dataset.id)
             }))
           }))
-        }), [iw, md]);
-        const Dd = Object.values(Ew).find((ww => (null === ww || void 0 === ww ? void 0 : ww.pageStep) === Zw));
-        return (0, Yw.jsx)(Pw.k, {
+        }), [Cm, aH]);
+        const kH = Object.values(qm).find((mm => (null === mm || void 0 === mm ? void 0 : mm.pageStep) === fm));
+        return (0, Rm.jsx)(Km.g, {
           tutorial: "docsOverview",
-          step: null !== (fw = null === Dd || void 0 === Dd ? void 0 : Dd.pageStep) && void 0 !== fw ? fw : "docsPanel",
-          text: xd(null !== (Jw = null === Dd || void 0 === Dd ? void 0 : Dd.pageText) && void 0 !== Jw ? Jw : "codeEditor:tutorialDocsPanel"),
-          enabled: Uw,
+          step: null !== (cm = null === kH || void 0 === kH ? void 0 : kH.pageStep) && void 0 !== cm ? cm : "docsPanel",
+          text: UH(null !== (Xm = null === kH || void 0 === kH ? void 0 : kH.pageText) && void 0 !== Xm ? Xm : "codeEditor:tutorialDocsPanel"),
+          enabled: Zm,
           placement: "left",
-          onPrevious: Dd ? void 0 : Tw,
-          children: (0, Yw.jsxs)("div", {
+          onPrevious: kH ? void 0 : jm,
+          children: (0, Rm.jsxs)("div", {
             className: "DocsPanel",
-            ref: Aw,
-            children: [(0, Yw.jsx)("div", {
+            ref: om,
+            children: [(0, Rm.jsx)("div", {
               className: "DocsPanelHeader",
               "data-panel-drag": !0,
-              children: (0, Yw.jsx)("span", {
+              children: (0, Rm.jsx)("span", {
                 className: "DocsPanelTitle",
-                children: xd("general:docs")
+                children: UH("general:docs")
               })
-            }), (0, Yw.jsxs)("div", {
+            }), (0, Rm.jsxs)("div", {
               className: "DocsPanelBody",
-              children: [(0, Yw.jsxs)("div", {
+              children: [(0, Rm.jsxs)("div", {
                 className: "DocsSidebar",
                 style: {
-                  width: zw,
-                  minWidth: zw,
-                  maxWidth: zw
+                  width: Em,
+                  minWidth: Em,
+                  maxWidth: Em
                 },
-                children: [(0, Yw.jsx)(ow.b, {
+                children: [(0, Rm.jsx)(Am.b, {
                   className: "DocsSearch",
                   placeholderText: "\ud83d\udd0e Search docs...",
-                  onValueChange: ww => {
-                    qw(ww), rw(0), kw(0)
+                  onValueChange: mm => {
+                    um(mm), em(0), rm(0)
                   }
-                }, Xw), (0, Yw.jsx)("div", {
+                }, Gm), (0, Rm.jsx)("div", {
                   className: "DocsNavList",
-                  children: gw ? wd.map((ww => (0, Yw.jsxs)("div", {
-                    className: Ow()("DocsNavItem", "SearchResult", {
-                      Active: ww.doc.id === (null === dd || void 0 === dd ? void 0 : dd.id)
+                  children: im ? mH.map((mm => (0, Rm.jsxs)("div", {
+                    className: Bm()("DocsNavItem", "SearchResult", {
+                      Active: mm.doc.id === (null === HH || void 0 === HH ? void 0 : HH.id)
                     }),
                     "data-pad-focusable": !0,
                     onClick: () => {
-                      Wd(ww.doc.id)
+                      PH(mm.doc.id)
                     },
-                    children: [(0, Yw.jsxs)("div", {
+                    children: [(0, Rm.jsxs)("div", {
                       className: "SearchResultTitle",
-                      children: [ww.doc.title, (0, Yw.jsx)("span", {
+                      children: [mm.doc.title, (0, Rm.jsx)("span", {
                         className: "SearchResultCount",
-                        children: ww.matchCount
+                        children: mm.matchCount
                       })]
-                    }), (0, Yw.jsx)("div", {
+                    }), (0, Rm.jsx)("div", {
                       className: "SearchResultSnippet",
-                      children: Vw(ww.snippet, hw)
+                      children: sm(mm.snippet, Jm)
                     })]
-                  }, ww.doc.id))) : Kw.c.map((ww => {
-                    const dw = (0, Yw.jsxs)("div", {
-                        className: Ow()("DocsNavItem", {
-                          Active: ww.id === (null === dd || void 0 === dd ? void 0 : dd.id)
+                  }, mm.doc.id))) : xm.c.map((mm => {
+                    const Hm = (0, Rm.jsxs)("div", {
+                        className: Bm()("DocsNavItem", {
+                          Active: mm.id === (null === HH || void 0 === HH ? void 0 : HH.id)
                         }),
                         "data-pad-focusable": !0,
                         onClick: () => {
-                          Wd(ww.id)
+                          PH(mm.id)
                         },
-                        children: [(0, Yw.jsx)("span", {
+                        children: [(0, Rm.jsx)("span", {
                           className: "DocsNavItemTitle",
-                          children: ww.title
-                        }), ww.subsections && ww.id === (null === dd || void 0 === dd ? void 0 : dd.id) && Qw && (0, Yw.jsx)("span", {
+                          children: mm.title
+                        }), mm.subsections && mm.id === (null === HH || void 0 === HH ? void 0 : HH.id) && gm && (0, Rm.jsx)("span", {
                           className: "DocsNavItemSubsectionArrow",
-                          children: (0, Yw.jsx)(Iw.b, {
+                          children: (0, Rm.jsx)(pm.d, {
                             name: "angle-down"
                           })
-                        }), ww.subsections && (ww.id !== (null === dd || void 0 === dd ? void 0 : dd.id) || !Qw) && (0, Yw.jsx)("span", {
+                        }), mm.subsections && (mm.id !== (null === HH || void 0 === HH ? void 0 : HH.id) || !gm) && (0, Rm.jsx)("span", {
                           className: "DocsNavItemSubsectionArrow",
-                          children: (0, Yw.jsx)(Iw.b, {
+                          children: (0, Rm.jsx)(pm.d, {
                             name: "angle-up"
                           })
                         })]
                       }),
-                      xw = Ew[ww.id];
-                    return (0, Yw.jsxs)(sw.Fragment, {
-                      children: [xw && (0, Yw.jsx)(Pw.k, {
+                      Um = qm[mm.id];
+                    return (0, Rm.jsxs)(dm.Fragment, {
+                      children: [Um && (0, Rm.jsx)(Km.g, {
                         tutorial: "docsOverview",
-                        step: xw.tabStep,
-                        text: xd(xw.tabText),
-                        enabled: Uw,
+                        step: Um.tabStep,
+                        text: UH(Um.tabText),
+                        enabled: Zm,
                         placement: "left",
                         waitForClick: !0,
-                        children: dw
-                      }), !xw && dw, Qw && ww.subsections && ww.id === (null === dd || void 0 === dd ? void 0 : dd.id) && ww.subsections.map((ww => (0, Yw.jsx)("div", {
+                        children: Hm
+                      }), !Um && Hm, gm && mm.subsections && mm.id === (null === HH || void 0 === HH ? void 0 : HH.id) && mm.subsections.map((mm => (0, Rm.jsx)("div", {
                         className: "DocsNavItem DocsSubsection",
                         "data-pad-focusable": !0,
                         onClick: () => {
-                          Sd(ww)
+                          LH(mm)
                         },
-                        children: ww
-                      }, ww)))]
-                    }, ww.id)
+                        children: mm
+                      }, mm)))]
+                    }, mm.id)
                   }))
-                }), (0, Yw.jsx)("div", {
+                }), (0, Rm.jsx)("div", {
                   className: "DocsSidebarButtonContainer",
-                  children: (0, Yw.jsx)(Nw.g, {
-                    tooltipInner: xd("codeEditor:popOutDocsTooltip"),
+                  children: (0, Rm.jsx)(Mm.d, {
+                    tooltipInner: UH("codeEditor:popOutDocsTooltip"),
                     placement: "top",
-                    children: (0, Yw.jsx)(Ww.f, {
+                    children: (0, Rm.jsx)(Pm.d, {
                       className: "DocsSidebarButton",
-                      onClick: pw,
-                      children: xd("codeEditor:popOutDocs")
+                      onClick: tm,
+                      children: UH("codeEditor:popOutDocs")
                     })
                   })
                 })]
-              }), (0, Yw.jsx)("div", {
+              }), (0, Rm.jsx)("div", {
                 className: "DocsSidebarResizeHandle",
-                onMouseDown: bd
-              }), (0, Yw.jsxs)("div", {
+                onMouseDown: bH
+              }), (0, Rm.jsxs)("div", {
                 className: "DocsContentWrapper",
-                children: [gw && od > 0 && (0, Yw.jsxs)("div", {
+                children: [im && AH > 0 && (0, Rm.jsxs)("div", {
                   className: "DocsMatchNav",
-                  children: [(0, Yw.jsxs)("span", {
+                  children: [(0, Rm.jsxs)("span", {
                     className: "DocsMatchNavLabel",
-                    children: [uw + 1, " / ", od]
-                  }), (0, Yw.jsx)("button", {
+                    children: [Tm + 1, " / ", AH]
+                  }), (0, Rm.jsx)("button", {
                     className: "DocsMatchNavButton",
                     onClick: () => {
-                      Od(-1)
+                      BH(-1)
                     },
                     children: "\u25b2"
-                  }), (0, Yw.jsx)("button", {
+                  }), (0, Rm.jsx)("button", {
                     className: "DocsMatchNavButton",
                     onClick: () => {
-                      Od(1)
+                      BH(1)
                     },
                     children: "\u25bc"
                   })]
-                }), (0, Yw.jsx)("div", {
+                }), (0, Rm.jsx)("div", {
                   className: "DocsContent",
-                  ref: jw,
+                  ref: zm,
                   dangerouslySetInnerHTML: {
-                    __html: Kd
+                    __html: xH
                   }
                 })]
               })]
@@ -428,4 +428,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

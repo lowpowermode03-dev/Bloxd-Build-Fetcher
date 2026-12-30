@@ -1,411 +1,411 @@
 export const id = 349;
 export const ids = [349];
 export const modules = {
-  44757: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => Kw,
-      f: () => nw,
-      j: () => Mw,
-      m: () => tw,
-      q: () => Yw,
-      u: () => mw
+  45044: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => xm,
+      i: () => Nm,
+      l: () => Im,
+      o: () => lm,
+      r: () => Rm,
+      s: () => am
     });
-    const sw = 4,
-      Kw = 1e4;
-    let ow = 0,
-      vw = 0,
-      Ow = 0,
-      Ww = 0,
-      Sw = 0,
-      Cw = 0,
-      Hw = !1;
-    const bw = [];
+    const dm = 4,
+      xm = 1e4;
+    let Am = 0,
+      Dm = 0,
+      Bm = 0,
+      Pm = 0,
+      Lm = 0,
+      Fm = 0,
+      hm = !1;
+    const bm = [];
 
-    function mw(ww) {
-      bw.push(ww), Dw()
+    function am(mm) {
+      bm.push(mm), km()
     }
 
-    function Dw() {
-      if (!Hw) {
-        Hw = !0;
+    function km() {
+      if (!hm) {
+        hm = !0;
         try {
-          for (; Cw < sw && bw.length > 0;) {
-            const ww = bw.shift();
-            Cw++;
-            let dw = !1;
-            const xw = () => {
-                dw || (dw = !0, clearTimeout(sw), Cw--, Dw())
+          for (; Fm < dm && bm.length > 0;) {
+            const mm = bm.shift();
+            Fm++;
+            let Hm = !1;
+            const Um = () => {
+                Hm || (Hm = !0, clearTimeout(dm), Fm--, km())
               },
-              sw = setTimeout(xw, Kw);
-            ww(xw)
+              dm = setTimeout(Um, xm);
+            mm(Um)
           }
         } finally {
-          Hw = !1
+          hm = !1
         }
       }
     }
 
-    function Yw(ww, dw) {
-      let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      ow += xw, vw += xw * ww, Ow += xw * dw
+    function Rm(mm, Hm) {
+      let Um = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      Am += Um, Dm += Um * mm, Bm += Um * Hm
     }
 
-    function tw() {
-      Ww++
+    function lm() {
+      Pm++
     }
 
-    function Mw() {
-      Sw++
+    function Im() {
+      Lm++
     }
 
-    function nw() {
+    function Nm() {
       return {
-        keptImages: ow,
-        keptImageKiB: Math.round(vw / 1024),
-        keptDecodedKiB: Math.round(Ow / 1024),
-        imageRedecodes: Ww,
-        imageRedecodeFailures: Sw
+        keptImages: Am,
+        keptImageKiB: Math.round(Dm / 1024),
+        keptDecodedKiB: Math.round(Bm / 1024),
+        imageRedecodes: Pm,
+        imageRedecodeFailures: Lm
       }
     }
   },
-  44651: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => Pw,
-      f: () => bw,
-      g: () => Vw,
-      k: () => Nw,
-      n: () => Iw,
-      q: () => yw
+  44935: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Km,
+      f: () => bm,
+      h: () => sm,
+      k: () => Mm,
+      l: () => pm,
+      p: () => Qm
     });
-    var sw = xw(933),
-      Kw = xw(14),
-      ow = xw(17),
-      vw = xw(6561),
-      Ow = xw(1693),
-      Ww = xw(39771),
-      Sw = xw(1023),
-      Cw = xw(106),
-      Hw = xw(924);
+    var dm = Um(891),
+      xm = Um(14),
+      Am = Um(17),
+      Dm = Um(6606),
+      Bm = Um(1603),
+      Pm = Um(39925),
+      Lm = Um(950),
+      Fm = Um(92),
+      hm = Um(888);
 
-    function bw() {
-      var ww;
-      const dw = (0, vw.O)(),
-        xw = function(ww, dw) {
+    function bm() {
+      var mm;
+      const Hm = (0, Dm.P)(),
+        Um = function(mm, Hm) {
           return {
-            sampleCount: ww.antiAliasing ? 4 : 1,
-            n: (0, vw.C)(ww.pixelScale, dw),
-            pixelated: (0, vw.B)(ww.pixelSmoothing)
+            sampleCount: mm.antiAliasing ? 4 : 1,
+            n: (0, Dm.F)(mm.pixelScale, Hm),
+            pixelated: (0, Dm.B)(mm.pixelSmoothing)
           }
-        }(Kw.c.get("clientEscMenuOptions"), dw);
-      return xw.sampleCount > 1 && (0, Ww.c)() && (xw.sampleCount = 1), xw.n = null !== (ww = (0, Ww.w)()) && void 0 !== ww ? ww : xw.n, sw.j.includes((0, Cw.getSoftwareRenderer)()) && (xw.sampleCount = 1, xw.n = Math.max(xw.n, (0, vw.C)(Hw.o.pixelScale, dw))), xw
+        }(xm.d.get("clientEscMenuOptions"), Hm);
+      return Um.sampleCount > 1 && (0, Pm.c)() && (Um.sampleCount = 1), Um.n = null !== (mm = (0, Pm.z)()) && void 0 !== mm ? mm : Um.n, dm.g.includes((0, Fm.getSoftwareRenderer)()) && (Um.sampleCount = 1, Um.n = Math.max(Um.n, (0, Dm.F)(hm.l.pixelScale, Hm))), Um
     }
-    let mw = null,
-      Dw = null;
-    const Yw = new Set;
-    let tw = null;
+    let am = null,
+      km = null;
+    const Rm = new Set;
+    let lm = null;
 
-    function Mw() {
-      for (const ww of Yw) ww()
+    function Im() {
+      for (const mm of Rm) mm()
     }
 
-    function nw() {
-      if (null === mw) {
-        const ww = document.createElement("div");
-        ww.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", ww.setAttribute("aria-hidden", "true"), document.body.append(ww), Dw = ww, mw = new vw.e(ww, Mw)
+    function Nm() {
+      if (null === am) {
+        const mm = document.createElement("div");
+        mm.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", mm.setAttribute("aria-hidden", "true"), document.body.append(mm), km = mm, am = new Dm.c(mm, Im)
       }
-      return mw
+      return am
     }
 
-    function Vw(ww) {
-      const dw = (0, vw.q)(),
-        [xw, sw] = nw().size(dw);
-      return (0, vw.m)(xw, sw, dw, ww.n)
+    function sm(mm) {
+      const Hm = (0, Dm.m)(),
+        [Um, dm] = Nm().size(Hm);
+      return (0, Dm.i)(Um, dm, Hm, mm.n)
     }
 
-    function Iw(ww) {
-      var dw, xw, sw, Kw;
-      const ow = (0, vw.q)(),
-        [Ww, Sw] = nw().size(ow);
-      if (Ww <= 0 || Sw <= 0) return null;
-      const Cw = (0, vw.m)(Ww, Sw, ow, bw().n);
-      return (0, vw.i)(ww, Cw), ww.style.left = `${null!==(dw=null===(xw=tw)||void 0===xw?void 0:xw.rect.left)&&void 0!==dw?dw:0}px`, ww.style.top = `${null!==(sw=null===(Kw=tw)||void 0===Kw?void 0:Kw.rect.top)&&void 0!==sw?sw:0}px`, (0, Ow.Kb)(ww.style, tw), Cw
+    function pm(mm) {
+      var Hm, Um, dm, xm;
+      const Am = (0, Dm.m)(),
+        [Pm, Lm] = Nm().size(Am);
+      if (Pm <= 0 || Lm <= 0) return null;
+      const Fm = (0, Dm.i)(Pm, Lm, Am, bm().n);
+      return (0, Dm.g)(mm, Fm), mm.style.left = `${null!==(Hm=null===(Um=lm)||void 0===Um?void 0:Um.rect.left)&&void 0!==Hm?Hm:0}px`, mm.style.top = `${null!==(dm=null===(xm=lm)||void 0===xm?void 0:xm.rect.top)&&void 0!==dm?dm:0}px`, (0, Bm.Gb)(mm.style, lm), Fm
     }
 
-    function Nw(ww) {
-      tw = ww, nw(), (0, Ow.Db)(Dw.style, ww, ""), Mw()
+    function Mm(mm) {
+      lm = mm, Nm(), (0, Bm.xb)(km.style, mm, ""), Im()
     }
 
-    function Pw(ww, dw) {
-      ww.style.imageRendering = (0, vw.S)(dw.pixelated)
+    function Km(mm, Hm) {
+      mm.style.imageRendering = (0, Dm.R)(Hm.pixelated)
     }
 
-    function yw(ww, dw) {
-      const xw = (0, ow.q)("appManagerUpdated|clientEscMenuOptions", (() => {
-          Pw(ww, bw()), dw()
+    function Qm(mm, Hm) {
+      const Um = (0, Am.p)("appManagerUpdated|clientEscMenuOptions", (() => {
+          Km(mm, bm()), Hm()
         })),
-        sw = (0, Ww.H)(dw),
-        Kw = (0, Sw.n)(dw);
-      return nw(), Yw.add(dw), () => {
-        xw(), sw(), Kw(), Yw.delete(dw)
+        dm = (0, Pm.J)(Hm),
+        xm = (0, Lm.n)(Hm);
+      return Nm(), Rm.add(Hm), () => {
+        Um(), dm(), xm(), Rm.delete(Hm)
       }
     }
   },
-  44721: (ww, dw, xw) => {
-    xw.d(dw, {
-      C: () => dd,
-      E: () => Zw,
-      c: () => Vw,
-      g: () => Nw,
-      j: () => Rw,
-      m: () => Pw,
-      p: () => Lw,
-      q: () => fw,
-      r: () => uw,
-      v: () => Bw,
-      y: () => Xw,
-      z: () => wd
+  45013: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      D: () => HH,
+      H: () => fm,
+      b: () => sm,
+      e: () => Mm,
+      i: () => ym,
+      l: () => Km,
+      o: () => Ym,
+      p: () => cm,
+      q: () => Tm,
+      u: () => wm,
+      x: () => Gm,
+      z: () => mH
     });
-    var sw = xw(4181),
-      Kw = xw(1696),
-      ow = xw(44728),
-      vw = xw(1279),
-      Ow = xw(879),
-      Ww = xw(44737),
-      Sw = xw(6464),
-      Cw = xw(6472),
-      Hw = xw(44757),
-      bw = xw(39785);
-    const mw = 8388608,
-      Dw = 65536;
-    const Yw = 1e3,
-      tw = 3e4,
-      Mw = Hw.e,
-      nw = 2,
-      Vw = 6e4,
-      Iw = 2;
-    class Nw extends Error {
-      constructor(ww, dw, xw) {
-        super(`${"fetch"===ww?"fetching":"decoding"} ${dw} failed`, xw), this.stage = ww, this.source = dw, this.name = "ShellImageError"
+    var dm = Um(4164),
+      xm = Um(1607),
+      Am = Um(45022),
+      Dm = Um(1207),
+      Bm = Um(843),
+      Pm = Um(45029),
+      Lm = Um(6484),
+      Fm = Um(6489),
+      hm = Um(45044),
+      bm = Um(39933);
+    const am = 8388608,
+      km = 65536;
+    const Rm = 1e3,
+      lm = 3e4,
+      Im = hm.e,
+      Nm = 2,
+      sm = 6e4,
+      pm = 2;
+    class Mm extends Error {
+      constructor(mm, Hm, Um) {
+        super(`${"fetch"===mm?"fetching":"decoding"} ${Hm} failed`, Um), this.stage = mm, this.source = Hm, this.name = "ShellImageError"
       }
     }
-    async function Pw(ww) {
-      let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sw.C,
-        xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return Jw(await yw(ww, dw), "string" === typeof ww ? ww : null, xw)
+    async function Km(mm) {
+      let Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dm.J,
+        Um = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return Xm(await Qm(mm, Hm), "string" === typeof mm ? mm : null, Um)
     }
-    async function yw(ww, dw) {
-      if ("string" !== typeof ww) return ww;
+    async function Qm(mm, Hm) {
+      if ("string" !== typeof mm) return mm;
       try {
-        return await dw(ww)
-      } catch (xw) {
-        throw new Nw("fetch", ww, {
-          cause: xw
+        return await Hm(mm)
+      } catch (Um) {
+        throw new Mm("fetch", mm, {
+          cause: Um
         })
       }
     }
-    let Ew = null;
+    let qm = null;
 
-    function fw(ww) {
-      Ew = ww
+    function cm(mm) {
+      qm = mm
     }
-    async function Jw(ww, dw, xw) {
-      const sw = Ew,
-        Kw = null === sw ? 0 : performance.now();
-      let ow, vw = 0;
+    async function Xm(mm, Hm, Um) {
+      const dm = qm,
+        xm = null === dm ? 0 : performance.now();
+      let Am, Dm = 0;
       try {
-        const dw = new Blob([ww.slice()], {
+        const Hm = new Blob([mm.slice()], {
             type: "image/png"
           }),
-          Kw = createImageBitmap(dw, {
+          xm = createImageBitmap(Hm, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none",
-            imageOrientation: xw
+            imageOrientation: Um
           });
-        vw = null === sw ? 0 : performance.now(), ow = await Kw
-      } catch (Ow) {
-        throw new Nw("decode", null !== dw && void 0 !== dw ? dw : `${ww.byteLength} bytes`, {
-          cause: Ow
+        Dm = null === dm ? 0 : performance.now(), Am = await xm
+      } catch (Bm) {
+        throw new Mm("decode", null !== Hm && void 0 !== Hm ? Hm : `${mm.byteLength} bytes`, {
+          cause: Bm
         })
       }
-      if (null !== sw) try {
-        sw({
-          url: dw,
-          bytes: ww.byteLength,
-          width: ow.width,
-          height: ow.height,
-          startMs: Kw,
-          returnedMs: vw,
+      if (null !== dm) try {
+        dm({
+          url: Hm,
+          bytes: mm.byteLength,
+          width: Am.width,
+          height: Am.height,
+          startMs: xm,
+          returnedMs: Dm,
           resolvedMs: performance.now()
         })
-      } catch (Ww) {
-        console.warn("an image decode listener threw", Ww)
+      } catch (Pm) {
+        console.warn("an image decode listener threw", Pm)
       }
-      return ow
+      return Am
     }
-    async function pw(ww, dw, xw) {
-      const sw = URL.createObjectURL(new Blob([ww.slice()], {
+    async function tm(mm, Hm, Um) {
+      const dm = URL.createObjectURL(new Blob([mm.slice()], {
         type: "image/png"
       }));
       try {
-        const ww = new Image;
-        return ww.src = sw, await ww.decode(), await createImageBitmap(ww, {
+        const mm = new Image;
+        return mm.src = dm, await mm.decode(), await createImageBitmap(mm, {
           premultiplyAlpha: "none",
           colorSpaceConversion: "none",
-          imageOrientation: xw
+          imageOrientation: Um
         })
-      } catch (Kw) {
-        throw new Nw("decode", null !== dw && void 0 !== dw ? dw : `${ww.byteLength} bytes`, {
-          cause: Kw
+      } catch (xm) {
+        throw new Mm("decode", null !== Hm && void 0 !== Hm ? Hm : `${mm.byteLength} bytes`, {
+          cause: xm
         })
       } finally {
-        URL.revokeObjectURL(sw)
+        URL.revokeObjectURL(dm)
       }
     }
-    let Tw = null;
-    const Uw = new Map;
-    let iw = 1;
-    const aw = new Map;
+    let jm = null;
+    const Zm = new Map;
+    let Cm = 1;
+    const nm = new Map;
 
-    function Aw(ww) {
+    function om(mm) {
       if ("undefined" === typeof window) return null;
-      const dw = new URLSearchParams(window.location.search).get(ww);
-      if (null !== dw) return dw;
+      const Hm = new URLSearchParams(window.location.search).get(mm);
+      if (null !== Hm) return Hm;
       try {
-        return window.localStorage.getItem(ww)
+        return window.localStorage.getItem(mm)
       } catch {
         return null
       }
     }
 
-    function jw() {
-      var ww;
-      if (void 0 === (null === (ww = Tw) || void 0 === ww ? void 0 : ww.mdw) || (0, Cw.n)()) return !1;
-      const dw = Aw("labImageLevels");
-      return "on" === dw || "off" === dw ? "on" === dw : (0, bw.h)()
+    function zm() {
+      var mm;
+      if (void 0 === (null === (mm = jm) || void 0 === mm ? void 0 : mm.AHm) || (0, Fm.j)()) return !1;
+      const Hm = om("labImageLevels");
+      return "on" === Hm || "off" === Hm ? "on" === Hm : (0, bm.e)()
     }
-    let hw = !1;
-    async function qw(ww, dw, xw) {
-      if (!jw()) return null;
-      const sw = hw ? null : new Ww.b,
-        Sw = await (0, ow.g)(ww, "flipY" === dw, xw.bleed, sw).catch((ww => (console.warn("[shellImages] an image's levels couldn't be asked for; it loads as a bitmap", ww), "not_sent")));
-      return "string" === typeof Sw ? (function(ww, dw) {
-        hw || null === dw || (hw = !0, console.warn(`[shellImages] an image loads without its mip levels, which the GPU draws: ${ww} (said once a page)`), (0, Kw.logClientLineFromEveryPage)("image_levels_missing", {
-          ...(0, vw.d)(),
-          why: ww,
-          site: Ow.siteUsed,
-          ...dw.report((0, ow.e)())
+    let Jm = !1;
+    async function um(mm, Hm, Um) {
+      if (!zm()) return null;
+      const dm = Jm ? null : new Pm.c,
+        Lm = await (0, Am.m)(mm, "flipY" === Hm, Um.bleed, dm).catch((mm => (console.warn("[shellImages] an image's levels couldn't be asked for; it loads as a bitmap", mm), "not_sent")));
+      return "string" === typeof Lm ? (function(mm, Hm) {
+        Jm || null === Hm || (Jm = !0, console.warn(`[shellImages] an image loads without its mip levels, which the GPU draws: ${mm} (said once a page)`), (0, xm.logClientLineFromEveryPage)("image_levels_missing", {
+          ...(0, Dm.d)(),
+          why: mm,
+          site: Bm.siteUsed,
+          ...Hm.report((0, Am.g)())
         }))
-      }(Sw, sw), null) : (null === sw || void 0 === sw || sw.end(), rw(Sw))
+      }(Lm, dm), null) : (null === dm || void 0 === dm || dm.end(), em(Lm))
     }
 
-    function uw(ww) {
-      return jw() ? rw(ww()) : null
+    function Tm(mm) {
+      return zm() ? em(mm()) : null
     }
 
-    function rw(ww) {
-      var dw;
+    function em(mm) {
+      var Hm;
       let {
-        width: xw,
-        height: sw,
-        texels: Kw
-      } = ww;
-      if (void 0 === (null === (dw = Tw) || void 0 === dw ? void 0 : dw.mdw)) return null;
-      const ow = iw++;
-      return Tw.mdw(ow, xw, sw, Kw), {
-        id: ow,
-        width: xw,
-        height: sw
+        width: Um,
+        height: dm,
+        texels: xm
+      } = mm;
+      if (void 0 === (null === (Hm = jm) || void 0 === Hm ? void 0 : Hm.AHm)) return null;
+      const Am = Cm++;
+      return jm.AHm(Am, Um, dm, xm), {
+        id: Am,
+        width: Um,
+        height: dm
       }
     }
-    const lw = new Map,
-      kw = new Map;
-    let Qw = null;
+    const Sm = new Map,
+      rm = new Map;
+    let gm = null;
 
-    function Rw(ww) {
-      var dw;
-      if (Tw = ww, null !== ww) {
-        null === (dw = ww.bZ) || void 0 === dw || dw.call(ww, Gw), jw() && (0, ow.n)();
-        for (const [dw, xw] of Uw) zw(ww, dw, xw);
-        Uw.clear()
+    function ym(mm) {
+      var Hm;
+      if (jm = mm, null !== mm) {
+        null === (Hm = mm.QG) || void 0 === Hm || Hm.call(mm, Wm), zm() && (0, Am.t)();
+        for (const [Hm, Um] of Zm) Em(mm, Hm, Um);
+        Zm.clear()
       }
     }
 
-    function zw(ww, dw, xw) {
-      aw.has(dw) && void 0 !== ww.uZ ? ww.uZ(dw, xw) : ww.nZ(dw, xw)
+    function Em(mm, Hm, Um) {
+      nm.has(Hm) && void 0 !== mm.rG ? mm.rG(Hm, Um) : mm.vG(Hm, Um)
     }
 
-    function ew(ww, dw) {
-      Tw ? zw(Tw, ww, dw) : Uw.set(ww, dw)
+    function Vm(mm, Hm) {
+      jm ? Em(jm, mm, Hm) : Zm.set(mm, Hm)
     }
 
-    function Gw(ww) {
-      const dw = aw.get(ww);
-      void 0 !== dw && (dw.wanted = !0, Fw(ww, dw))
+    function Wm(mm) {
+      const Hm = nm.get(mm);
+      void 0 !== Hm && (Hm.wanted = !0, Om(mm, Hm))
     }
 
-    function Fw(ww, dw) {
-      if (dw.trying || !dw.wanted || aw.get(ww) !== dw) return;
-      const xw = function(ww) {
-        const dw = null === ww.rederive && "function" === typeof Image && "undefined" !== typeof URL && "function" === typeof URL.createObjectURL,
-          xw = dw && ww.failures >= Iw && ww.failures % 2 === 0 ? "image" : "blob";
-        if (ww.unsettled[xw] < nw) return xw;
-        const sw = "image" === xw ? "blob" : "image";
-        return ("blob" === sw || dw) && ww.unsettled[sw] < nw ? sw : null
-      }(dw);
-      null !== xw ? (dw.trying = !0, (0, Hw.u)((sw => {
-        aw.get(ww) === dw && dw.wanted ? function(ww, dw, xw, sw) {
-          dw.unsettled[xw]++;
-          let Kw = !1;
-          const ow = setTimeout((() => {
-              Ow(new Error(`unsettled after ${Mw} ms`))
-            }), Mw),
-            vw = () => !Kw && (Kw = !0, clearTimeout(ow), dw.trying = !1, sw(), !0),
-            Ow = xw => {
-              vw() && aw.get(ww) === dw && dw.wanted && (dw.failures++, (0, Hw.j)(), 1 === dw.failures && console.warn(`shellImages: decoding image ${ww} again failed; trying again until it decodes`, xw), setTimeout((() => {
-                Fw(ww, dw)
-              }), Math.min(Yw * 2 ** (dw.failures - 1), tw)))
+    function Om(mm, Hm) {
+      if (Hm.trying || !Hm.wanted || nm.get(mm) !== Hm) return;
+      const Um = function(mm) {
+        const Hm = null === mm.rederive && "function" === typeof Image && "undefined" !== typeof URL && "function" === typeof URL.createObjectURL,
+          Um = Hm && mm.failures >= pm && mm.failures % 2 === 0 ? "image" : "blob";
+        if (mm.unsettled[Um] < Nm) return Um;
+        const dm = "image" === Um ? "blob" : "image";
+        return ("blob" === dm || Hm) && mm.unsettled[dm] < Nm ? dm : null
+      }(Hm);
+      null !== Um ? (Hm.trying = !0, (0, hm.s)((dm => {
+        nm.get(mm) === Hm && Hm.wanted ? function(mm, Hm, Um, dm) {
+          Hm.unsettled[Um]++;
+          let xm = !1;
+          const Am = setTimeout((() => {
+              Bm(new Error(`unsettled after ${Im} ms`))
+            }), Im),
+            Dm = () => !xm && (xm = !0, clearTimeout(Am), Hm.trying = !1, dm(), !0),
+            Bm = Um => {
+              Dm() && nm.get(mm) === Hm && Hm.wanted && (Hm.failures++, (0, hm.l)(), 1 === Hm.failures && console.warn(`shellImages: decoding image ${mm} again failed; trying again until it decodes`, Um), setTimeout((() => {
+                Om(mm, Hm)
+              }), Math.min(Rm * 2 ** (Hm.failures - 1), lm)))
             };
-          let Ww = !0;
-          const Sw = () => {
-              Ww && (Ww = !1, dw.unsettled[xw]--, dw.blocked && (dw.blocked = !1, Fw(ww, dw)))
+          let Pm = !0;
+          const Lm = () => {
+              Pm && (Pm = !1, Hm.unsettled[Um]--, Hm.blocked && (Hm.blocked = !1, Om(mm, Hm)))
             },
-            Cw = setTimeout(Sw, Vw),
-            bw = () => {
-              clearTimeout(Cw), Sw()
+            Fm = setTimeout(Lm, sm),
+            bm = () => {
+              clearTimeout(Fm), Lm()
             };
-          (async function(ww, dw) {
-            if (null !== ww.rederive) return ww.rederive();
-            return ("image" === dw ? pw : Jw)(ww.bytes, ww.url, ww.orientation)
-          })(dw, xw).then((xw => {
-            vw(), aw.get(ww) === dw && dw.wanted ? (dw.wanted = !1, dw.failures = 0, (0, Hw.m)(), ew(ww, xw)) : xw.close(), bw()
-          }), (ww => {
-            Ow(ww), bw()
+          (async function(mm, Hm) {
+            if (null !== mm.rederive) return mm.rederive();
+            return ("image" === Hm ? tm : Xm)(mm.bytes, mm.url, mm.orientation)
+          })(Hm, Um).then((Um => {
+            Dm(), nm.get(mm) === Hm && Hm.wanted ? (Hm.wanted = !1, Hm.failures = 0, (0, hm.o)(), Vm(mm, Um)) : Um.close(), bm()
+          }), (mm => {
+            Bm(mm), bm()
           }))
-        }(ww, dw, xw, sw) : (dw.trying = !1, sw())
-      }))) : dw.blocked = !0
+        }(mm, Hm, Um, dm) : (Hm.trying = !1, dm())
+      }))) : Hm.blocked = !0
     }
 
-    function Zw() {
-      var ww;
-      return "function" === typeof(null === (ww = Tw) || void 0 === ww ? void 0 : ww.Ddw)
+    function fm() {
+      var mm;
+      return "function" === typeof(null === (mm = jm) || void 0 === mm ? void 0 : mm.DHm)
     }
 
-    function Xw(ww, dw, xw) {
-      const sw = Tw;
-      if (void 0 === (null === sw || void 0 === sw ? void 0 : sw.Ddw)) return null;
-      const Kw = iw++;
-      return sw.Ddw(Kw, dw, xw, ww), Kw
+    function Gm(mm, Hm, Um) {
+      const dm = jm;
+      if (void 0 === (null === dm || void 0 === dm ? void 0 : dm.DHm)) return null;
+      const xm = Cm++;
+      return dm.DHm(xm, Hm, Um, mm), xm
     }
 
-    function Bw(ww, dw, xw, sw) {
-      const Kw = iw++;
-      if ((0, Cw.n)()) {
-        const ow = ww.width * ww.height * 4;
-        aw.set(Kw, {
-          bytes: dw,
-          rederive: xw,
-          decodedBytes: ow,
-          url: sw,
+    function wm(mm, Hm, Um, dm) {
+      const xm = Cm++;
+      if ((0, Fm.j)()) {
+        const Am = mm.width * mm.height * 4;
+        nm.set(xm, {
+          bytes: Hm,
+          rederive: Um,
+          decodedBytes: Am,
+          url: dm,
           orientation: "none",
           wanted: !1,
           trying: !1,
@@ -415,65 +415,65 @@ export const modules = {
           },
           blocked: !1,
           failures: 0
-        }), (0, Hw.q)(dw.byteLength, ow)
+        }), (0, hm.r)(Hm.byteLength, Am)
       }
-      return ew(Kw, ww), Kw
+      return Vm(xm, mm), xm
     }
-    async function Lw(ww, dw) {
-      let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : sw.C,
-        Kw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        ow = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        vw = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
-      if (ow && "string" === typeof dw && function() {
-          if (null === Qw) {
+    async function Ym(mm, Hm) {
+      let Um = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : dm.J,
+        xm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        Am = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+        Dm = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
+      if (Am && "string" === typeof Hm && function() {
+          if (null === gm) {
             if ("undefined" === typeof window) return !1;
-            Qw = "off" !== Aw("labAtlasReuse")
+            gm = "off" !== om("labAtlasReuse")
           }
-          return Qw
+          return gm
         }()) {
-        const sw = function(ww, dw, xw, sw) {
-          const Kw = `${xw} ${ww}`,
-            ow = lw.get(Kw);
-          if (void 0 === ow) {
-            const ow = {
-              key: Kw,
-              holders: new Set([sw]),
-              loaded: gw(ww, dw, xw, !0)
+        const dm = function(mm, Hm, Um, dm) {
+          const xm = `${Um} ${mm}`,
+            Am = Sm.get(xm);
+          if (void 0 === Am) {
+            const Am = {
+              key: xm,
+              holders: new Set([dm]),
+              loaded: im(mm, Hm, Um, !0)
             };
-            return lw.set(Kw, ow), ow.loaded.then((ww => {
-              kw.set(ww.id, ow)
+            return Sm.set(xm, Am), Am.loaded.then((mm => {
+              rm.set(mm.id, Am)
             }), (() => {
-              lw.get(Kw) === ow && lw.delete(Kw)
-            })), ow.loaded
+              Sm.get(xm) === Am && Sm.delete(xm)
+            })), Am.loaded
           }
-          if (ow.holders.has(sw)) return null;
-          return ow.holders.add(sw), ow.loaded.catch((() => gw(ww, dw, xw, !0)))
-        }(dw, xw, Kw, ww);
-        if (null !== sw) return sw
+          if (Am.holders.has(dm)) return null;
+          return Am.holders.add(dm), Am.loaded.catch((() => im(mm, Hm, Um, !0)))
+        }(Hm, Um, xm, mm);
+        if (null !== dm) return dm
       }
-      return gw(dw, xw, Kw, ow, vw)
+      return im(Hm, Um, xm, Am, Dm)
     }
-    async function gw(ww, dw, xw, sw) {
-      let Kw = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-      const ow = "string" === typeof ww ? ww : null,
-        vw = await yw(ww, dw),
-        Ow = null === Kw ? null : await qw(vw, xw, Kw);
-      if (null !== Ow) return Ow;
-      const Ww = await Jw(vw, ow, xw),
+    async function im(mm, Hm, Um, dm) {
+      let xm = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+      const Am = "string" === typeof mm ? mm : null,
+        Dm = await Qm(mm, Hm),
+        Bm = null === xm ? null : await um(Dm, Um, xm);
+      if (null !== Bm) return Bm;
+      const Pm = await Xm(Dm, Am, Um),
         {
-          width: bw,
-          height: Yw
-        } = Ww,
-        tw = iw++,
-        Mw = bw * Yw * 4;
-      if (sw && Mw >= ((0, Sw.h)() ? Dw : mw) || (0, Cw.n)()) {
-        const ww = 0 === vw.byteOffset && vw.byteLength === vw.buffer.byteLength ? vw : vw.slice();
-        aw.set(tw, {
-          bytes: ww,
+          width: bm,
+          height: Rm
+        } = Pm,
+        lm = Cm++,
+        Im = bm * Rm * 4;
+      if (dm && Im >= ((0, Lm.k)() ? km : am) || (0, Fm.j)()) {
+        const mm = 0 === Dm.byteOffset && Dm.byteLength === Dm.buffer.byteLength ? Dm : Dm.slice();
+        nm.set(lm, {
+          bytes: mm,
           rederive: null,
-          decodedBytes: Mw,
-          url: ow,
-          orientation: xw,
+          decodedBytes: Im,
+          url: Am,
+          orientation: Um,
           wanted: !1,
           trying: !1,
           unsettled: {
@@ -482,38 +482,38 @@ export const modules = {
           },
           blocked: !1,
           failures: 0
-        }), (0, Hw.q)(ww.byteLength, Mw)
+        }), (0, hm.r)(mm.byteLength, Im)
       }
-      return ew(tw, Ww), {
-        id: tw,
-        width: bw,
-        height: Yw
+      return Vm(lm, Pm), {
+        id: lm,
+        width: bm,
+        height: Rm
       }
     }
 
-    function wd(ww, dw) {
-      const xw = kw.get(dw);
-      void 0 !== xw && (!xw.holders.delete(ww) || xw.holders.size > 0) || xd(dw)
+    function mH(mm, Hm) {
+      const Um = rm.get(Hm);
+      void 0 !== Um && (!Um.holders.delete(mm) || Um.holders.size > 0) || UH(Hm)
     }
 
-    function dd(ww) {
-      const dw = kw.get(ww);
-      void 0 !== dw && dw.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${ww} is shared: releaseHeldImage releases it once its last holder does`) : xd(ww)
+    function HH(mm) {
+      const Hm = rm.get(mm);
+      void 0 !== Hm && Hm.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${mm} is shared: releaseHeldImage releases it once its last holder does`) : UH(mm)
     }
 
-    function xd(ww) {
-      var dw;
-      const xw = kw.get(ww);
-      void 0 !== xw && (kw.delete(ww), lw.get(xw.key) === xw && lw.delete(xw.key)),
-        function(ww) {
-          const dw = aw.get(ww);
-          void 0 !== dw && (aw.delete(ww), (0, Hw.q)(dw.bytes.byteLength, dw.decodedBytes, -1))
-        }(ww);
-      const sw = Uw.get(ww);
-      if (sw) return sw.close(), void Uw.delete(ww);
-      null === (dw = Tw) || void 0 === dw || dw.FX(ww)
+    function UH(mm) {
+      var Hm;
+      const Um = rm.get(mm);
+      void 0 !== Um && (rm.delete(mm), Sm.get(Um.key) === Um && Sm.delete(Um.key)),
+        function(mm) {
+          const Hm = nm.get(mm);
+          void 0 !== Hm && (nm.delete(mm), (0, hm.r)(Hm.bytes.byteLength, Hm.decodedBytes, -1))
+        }(mm);
+      const dm = Zm.get(mm);
+      if (dm) return dm.close(), void Zm.delete(mm);
+      null === (Hm = jm) || void 0 === Hm || Hm.WG(mm)
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

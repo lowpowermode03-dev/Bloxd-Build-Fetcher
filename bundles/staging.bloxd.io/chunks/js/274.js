@@ -1,16 +1,16 @@
 export const id = 274;
 export const ids = [274];
 export const modules = {
-  39552: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      getLatestPublishedUpdateLog: () => Ww,
-      updateLogsData: () => Ow
+  39714: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      getLatestPublishedUpdateLog: () => Pm,
+      updateLogsData: () => Bm
     });
-    var sw = xw(2202),
-      Kw = xw(554),
-      ow = xw(486);
-    const vw = "\xa0\xa0\xa0\xa0",
-      Ow = [{
+    var dm = Um(2077),
+      xm = Um(551),
+      Am = Um(483);
+    const Dm = "\xa0\xa0\xa0\xa0",
+      Bm = [{
         date: new Date("2026-12-24T17:00:00Z"),
         title: "New melee crits \u2694\ufe0f",
         description: "Hit a player who has jumped, while you haven't, and every hit crits until they land!\n\n\ud83c\udfaf Melee head hits no longer crit\n\ud83e\udddf Melee hits on mobs don't crit, unless the game turns it on\n\ud83d\ude48 No jump crits in Hide and Seek",
@@ -100,21 +100,21 @@ export const modules = {
         image: "new_characters_december.jpg",
         onClickImage: {
           type: "openMenu",
-          menu: ow.r.COSMETIC_SHOP
+          menu: Am.q.COSMETIC_SHOP
         },
         callToAction: {
           color: "rainbow",
           label: "Go to Store!",
           action: {
             type: "openMenu",
-            menu: ow.r.COSMETIC_SHOP
+            menu: Am.q.COSMETIC_SHOP
           }
         }
       }, {
         author: ["Oliver", "Harry", "AnxietreeDev"],
         date: new Date("2026-12-04T11:00:00Z"),
         title: "Gifting leaderboard \ud83c\udf81",
-        popupUntil: new Date(sw.t),
+        popupUntil: new Date(dm.r),
         image: "season_gifting_leaderboard_top10.jpg",
         onClickImage: {
           type: "custom",
@@ -161,7 +161,7 @@ export const modules = {
         author: ["Stan", "Oliver", "Harry", "Arthur", "AnxietreeDev", "Xander", "pegasys"],
         date: new Date("2026-12-01T10:00:00Z"),
         title: "HyperRank & Christmas\u2603\ufe0f",
-        popupUntil: new Date(sw.t),
+        popupUntil: new Date(dm.r),
         description: "HyperRank unlocks more homes, protectors, plots, SMP Market listings and extra map vote power (+ many more perks!)\n\n\ud83c\udf84 Block Pass: Christmas - play any game to earn XP and unlock festive rewards. Build Jolly piece by piece on the free track, and with HyperRank unlock Chill Bill, Skis, the Aurora Borealis profile effect and a Reindeer pet!\n\n\ud83c\udf81 Secret Santa - a new limited-time game!",
         image: "hyper_rank_christmas.jpg",
         callToAction: {
@@ -198,14 +198,14 @@ export const modules = {
         image: "CosmeticPacks.jpg",
         onClickImage: {
           type: "openMenu",
-          menu: ow.r.COSMETIC_SHOP
+          menu: Am.q.COSMETIC_SHOP
         },
         callToAction: {
           color: "rainbow",
           label: "Go to Store!",
           action: {
             type: "openMenu",
-            menu: ow.r.COSMETIC_SHOP
+            menu: Am.q.COSMETIC_SHOP
           }
         }
       }, {
@@ -272,7 +272,7 @@ export const modules = {
         }
       }, {
         author: "ellie",
-        date: Kw.f,
+        date: xm.f,
         title: "Skyblock: Wild Infernos! \ud83d\udd25",
         description: "A fire mage has vanished into the Wild Infernos, and Emberwatch Outpost needs your help!\n\n Climb the Tower of Doom, escape the Shuffling Crypt and earn the Magmaward, the only armour that survives the volcano. Finish Lorenzo's combat lessons in the Hub and he'll show you the way.",
         image: "skyblock_wild_infernos.jpg",
@@ -353,7 +353,7 @@ export const modules = {
         }
       }, {
         author: ["Dirty Flea Sack", "ellie", "Harry"],
-        date: Kw.e,
+        date: xm.e,
         title: "Skyblock: Cragrock Mines! \u26cf\ufe0f",
         description: "A meteor has struck Cragrock Mines, and the dwarves need your help!\n\n Ride a cannon over a lava lake, drive a gold-mining drill and earn the trust of the wary Elder Crag. Finish Ruby's mining lessons in the Hub and she'll show you the way.",
         image: "skyblock_cragrock_mines.jpg",
@@ -379,7 +379,7 @@ export const modules = {
           label: "Open Social",
           action: {
             type: "openMenu",
-            menu: ow.r.SOCIAL
+            menu: Am.q.SOCIAL
           }
         },
         showPopupOnLoad: !1
@@ -1047,7 +1047,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: ow.r.COSMETIC_SHOP
+            menu: Am.q.COSMETIC_SHOP
           }
         }
       }, {
@@ -1061,7 +1061,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: ow.r.COSMETIC_SHOP
+            menu: Am.q.COSMETIC_SHOP
           }
         }
       }, {
@@ -1137,7 +1137,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: ow.r.COSMETIC_SHOP
+            menu: Am.q.COSMETIC_SHOP
           }
         }
       }, {
@@ -1317,7 +1317,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: ow.r.COSMETIC_SHOP
+            menu: Am.q.COSMETIC_SHOP
           }
         }
       }, {
@@ -1609,7 +1609,7 @@ export const modules = {
       }, {
         date: new Date("2026-01-28T14:00:00Z"),
         title: "1v1 Fights Update!",
-        description: `1v1 Fights (previously known as Ranked PvP) has been updated!\n\t${vw}\u2022\tRANKS! What rank will you be?\n\t${vw}\u2022\tNew Mode: Build Fight! Use spikes and nets to win in a whole different way!\n\t${vw}\u2022\tDuels has become Sword Fight! How much can you do with just a sword?\n\t${vw}\u2022\tNew flat map for Sword Fight and Build Fight!\n\t${vw}\u2022\tBridge Fight is now 1v1! Can you score without any extra help?`,
+        description: `1v1 Fights (previously known as Ranked PvP) has been updated!\n\t${Dm}\u2022\tRANKS! What rank will you be?\n\t${Dm}\u2022\tNew Mode: Build Fight! Use spikes and nets to win in a whole different way!\n\t${Dm}\u2022\tDuels has become Sword Fight! How much can you do with just a sword?\n\t${Dm}\u2022\tNew flat map for Sword Fight and Build Fight!\n\t${Dm}\u2022\tBridge Fight is now 1v1! Can you score without any extra help?`,
         image: "ranked_pvp.jpg",
         author: ["Slushie"],
         callToAction: {
@@ -1637,7 +1637,7 @@ export const modules = {
       }, {
         date: new Date("2026-01-22T14:00:00Z"),
         title: "Ranked PvP is here!",
-        description: `Ranked PvP is here!\n\t${vw}\u2022\tPlay 1v1 Duels or 2v2 Bridge to test your skills!\n\t${vw}\u2022\tPlay your placement games to get an MMR value!\n\t${vw}\u2022\tCan you get a higher MMR than Arthur? (he's cracked)`,
+        description: `Ranked PvP is here!\n\t${Dm}\u2022\tPlay 1v1 Duels or 2v2 Bridge to test your skills!\n\t${Dm}\u2022\tPlay your placement games to get an MMR value!\n\t${Dm}\u2022\tCan you get a higher MMR than Arthur? (he's cracked)`,
         image: "ranked_pvp.jpg",
         author: ["Slushie"],
         callToAction: {
@@ -1733,7 +1733,7 @@ export const modules = {
       }, {
         date: new Date("2025-12-16T11:15:00Z"),
         title: "One Block Cross-Lobby Islands & Portal Skins!",
-        description: `Bunch of new stuff for One Block for you!\n\t\u2022\tCross-Lobby Islands!\n\t${vw}\u2022\tYou can now migrate your island to any lobby you want!\n\t${vw}\u2022\tYou can also freely switch between your different islands at any time.\n\t${vw}\u2022\tUse the Island Manager category in the shop to manage your saved islands.\n\t\u2022\tPortal Skins!\n\t${vw}\u2022\tYou can now change what your portal looks like.\n\t${vw}\u2022\tSelect from a variety of unlockable skins in the shop.\nIs there more to come? Maybe... stay tuned!`,
+        description: `Bunch of new stuff for One Block for you!\n\t\u2022\tCross-Lobby Islands!\n\t${Dm}\u2022\tYou can now migrate your island to any lobby you want!\n\t${Dm}\u2022\tYou can also freely switch between your different islands at any time.\n\t${Dm}\u2022\tUse the Island Manager category in the shop to manage your saved islands.\n\t\u2022\tPortal Skins!\n\t${Dm}\u2022\tYou can now change what your portal looks like.\n\t${Dm}\u2022\tSelect from a variety of unlockable skins in the shop.\nIs there more to come? Maybe... stay tuned!`,
         image: "ob_portal_skins.jpg",
         author: ["Slushie", "jasninus"],
         callToAction: {
@@ -1965,7 +1965,7 @@ export const modules = {
           label: "Try it now",
           action: {
             type: "openMenu",
-            menu: ow.r.CUSTOMISATION
+            menu: Am.q.CUSTOMISATION
           }
         }
       }, {
@@ -1985,7 +1985,7 @@ export const modules = {
           label: "Try it now",
           action: {
             type: "openMenu",
-            menu: ow.r.CUSTOMISATION
+            menu: Am.q.CUSTOMISATION
           }
         }
       }, {
@@ -2959,13 +2959,13 @@ export const modules = {
         title: "Started Update Log"
       }];
 
-    function Ww(ww) {
-      const dw = Date.now();
-      let xw = null;
-      for (const sw of Ow) sw.date.getTime() > dw || void 0 !== sw.showIf || ww && !ww(sw) || (!xw || sw.date.getTime() > xw.date.getTime()) && (xw = sw);
-      return xw
+    function Pm(mm) {
+      const Hm = Date.now();
+      let Um = null;
+      for (const dm of Bm) dm.date.getTime() > Hm || void 0 !== dm.showIf || mm && !mm(dm) || (!Um || dm.date.getTime() > Um.date.getTime()) && (Um = dm);
+      return Um
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

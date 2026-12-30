@@ -1,30 +1,30 @@
 export const id = 79;
 export const ids = [79];
 export const modules = {
-  55973: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      startPageTexturePackFeed: () => vw
+  56199: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      startPageTexturePackFeed: () => Dm
     });
-    var sw = xw(1584),
-      Kw = xw(30),
-      ow = xw(55964);
+    var dm = Um(1478),
+      xm = Um(25),
+      Am = Um(56190);
 
-    function vw(ww, dw) {
-      const xw = new ow.e({
-        store: Kw.h,
-        warn: ww,
-        oneShot: dw,
-        fetchLatest: async ww => {
-          const dw = await fetch(`${sw.clientSideServerUrls.texturePackUrl}/${ww}.json`, {
+    function Dm(mm, Hm) {
+      const Um = new Am.d({
+        store: xm.e,
+        warn: mm,
+        oneShot: Hm,
+        fetchLatest: async mm => {
+          const Hm = await fetch(`${dm.clientSideServerUrls.texturePackUrl}/${mm}.json`, {
             cache: "reload"
           });
-          if (!dw.ok) throw new Error(`fetching texture pack ${ww} answered HTTP ${dw.status}`);
-          return await dw.json()
+          if (!Hm.ok) throw new Error(`fetching texture pack ${mm} answered HTTP ${Hm.status}`);
+          return await Hm.json()
         }
       });
-      return (0, ow.g)(xw), xw
+      return (0, Am.g)(Um), Um
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

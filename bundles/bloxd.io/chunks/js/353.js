@@ -1,194 +1,194 @@
 export const id = 353;
 export const ids = [353];
 export const modules = {
-  45090: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      AchievementsMenuBody: () => pw,
-      AchievementsTabCount: () => Nw,
-      AchievementsTabShown: () => fw,
-      default: () => yw
+  45378: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      AchievementsMenuBody: () => tm,
+      AchievementsTabCount: () => Mm,
+      AchievementsTabShown: () => cm,
+      default: () => Qm
     });
-    xw(42584);
-    var sw = xw(66),
-      Kw = xw(486),
-      ow = xw(1417),
-      vw = xw(1567),
-      Ow = xw(2073),
-      Ww = xw(44966),
-      Sw = xw(44957),
-      Cw = xw(45061),
-      Hw = xw(45069),
-      bw = xw(45031),
-      mw = xw(45076),
-      Dw = xw(45049),
-      Yw = xw(42638),
-      tw = xw(45096),
-      Mw = xw(39671),
-      nw = xw(7883),
-      Vw = xw(1446);
-    const Iw = 9;
+    Um(42846);
+    var dm = Um(50),
+      xm = Um(483),
+      Am = Um(1321),
+      Dm = Um(1471),
+      Bm = Um(1972),
+      Pm = Um(45238),
+      Lm = Um(45229),
+      Fm = Um(45349),
+      hm = Um(45356),
+      bm = Um(45319),
+      am = Um(45362),
+      km = Um(45330),
+      Rm = Um(42899),
+      lm = Um(45381),
+      Im = Um(39828),
+      Nm = Um(7897),
+      sm = Um(1361);
+    const pm = 9;
 
-    function Nw() {
-      var ww, dw;
+    function Mm() {
+      var mm, Hm;
       const {
-        t: xw,
-        selectedLanguage: sw
-      } = (0, vw.I)(), {
-        claimable: Kw
-      } = (0, Sw.d)(), ow = (0, Sw.g)(), Ow = (0, Yw.usePlayerAchievements)(ow ? null : Dw.i), Ww = (0, Dw.l)("loaded" === Ow.status ? Ow.response : null, null), Cw = ow ? Kw.length : null !== (ww = null === (dw = Ww.snapshot) || void 0 === dw ? void 0 : dw.claimable.length) && void 0 !== ww ? ww : 0, Hw = sw.code;
-      return 0 === Cw ? null : (0, Vw.jsx)("span", {
+        t: Um,
+        selectedLanguage: dm
+      } = (0, Dm.I)(), {
+        claimable: xm
+      } = (0, Lm.f)(), Am = (0, Lm.i)(), Bm = (0, Rm.usePlayerAchievements)(Am ? null : km.f), Pm = (0, km.g)("loaded" === Bm.status ? Bm.response : null, null), Fm = Am ? xm.length : null !== (mm = null === (Hm = Pm.snapshot) || void 0 === Hm ? void 0 : Hm.claimable.length) && void 0 !== mm ? mm : 0, hm = dm.code;
+      return 0 === Fm ? null : (0, sm.jsx)("span", {
         className: "AchievementsTabCount",
         role: "img",
-        "aria-label": xw("achievements:toClaim", {
-          count: Cw.toLocaleString(Hw)
+        "aria-label": Um("achievements:toClaim", {
+          count: Fm.toLocaleString(hm)
         }),
-        children: Cw > Iw ? `${Iw.toLocaleString(Hw)}+` : Cw.toLocaleString(Hw)
+        children: Fm > pm ? `${pm.toLocaleString(hm)}+` : Fm.toLocaleString(hm)
       })
     }
-    const Pw = {
-      claim: async ww => {
-        if (!Ww.achievementClientState.claim(ww)) throw new Error("The claim request wasn't sent");
-        (0, Yw.invalidatePlayerAchievements)()
+    const Km = {
+      claim: async mm => {
+        if (!Pm.achievementClientState.claim(mm)) throw new Error("The claim request wasn't sent");
+        (0, Rm.invalidatePlayerAchievements)()
       },
       claimAll: async () => {
-        if (!Ww.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
-        (0, Yw.invalidatePlayerAchievements)()
+        if (!Pm.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
+        (0, Rm.invalidatePlayerAchievements)()
       }
     };
 
-    function yw() {
-      const ww = (0, Sw.d)(),
-        dw = !0 === ww.hidden;
-      (0, sw.useEffect)((() => {
-        dw && ow.f.openPage(Kw.r.SETTINGS)
-      }), [dw]);
-      const xw = (0, Sw.g)(),
-        vw = (0, mw.h)(),
-        [Ww] = (0, sw.useState)(tw.g);
-      (0, sw.useEffect)((() => {
-        (0, Ow.reportAnalyticsClick)({
+    function Qm() {
+      const mm = (0, Lm.f)(),
+        Hm = !0 === mm.hidden;
+      (0, dm.useEffect)((() => {
+        Hm && Am.d.openPage(xm.q.SETTINGS)
+      }), [Hm]);
+      const Um = (0, Lm.i)(),
+        Dm = (0, am.h)(),
+        [Pm] = (0, dm.useState)(lm.e);
+      (0, dm.useEffect)((() => {
+        (0, Bm.reportAnalyticsClick)({
           id: "achievements.open_menu"
-        }), (0, tw.e)()
+        }), (0, lm.d)()
       }), []);
-      const Cw = (0, Yw.usePlayerAchievements)(xw ? null : Dw.i),
-        Hw = (0, Dw.l)("loaded" === Cw.status ? Cw.response : null, Dw.e);
-      return xw || null !== Hw.snapshot ? (0, Vw.jsx)(pw, {
-        snapshot: xw ? ww : Hw.snapshot,
-        canChange: xw,
-        saveShowcase: xw ? Jw : Hw.saveShowcase,
-        claims: xw ? Pw : Hw.claims,
-        friends: vw,
-        openOnKey: Ww
-      }) : "loading" === Cw.status ? (0, Vw.jsx)(nw.c, {}) : (0, Vw.jsx)(Ew, {})
+      const Fm = (0, Rm.usePlayerAchievements)(Um ? null : km.f),
+        hm = (0, km.g)("loaded" === Fm.status ? Fm.response : null, km.d);
+      return Um || null !== hm.snapshot ? (0, sm.jsx)(tm, {
+        snapshot: Um ? mm : hm.snapshot,
+        canChange: Um,
+        saveShowcase: Um ? Xm : hm.saveShowcase,
+        claims: Um ? Km : hm.claims,
+        friends: Dm,
+        openOnKey: Pm
+      }) : "loading" === Fm.status ? (0, sm.jsx)(Nm.b, {}) : (0, sm.jsx)(qm, {})
     }
 
-    function Ew() {
+    function qm() {
       const {
-        t: ww
-      } = (0, vw.I)();
-      return (0, Vw.jsx)(Mw.c, {
+        t: mm
+      } = (0, Dm.I)();
+      return (0, sm.jsx)(Im.d, {
         className: "AchievementsMenu",
-        children: (0, Vw.jsx)("div", {
+        children: (0, sm.jsx)("div", {
           className: "AchievementsMenuInner",
-          children: (0, Vw.jsx)("div", {
+          children: (0, sm.jsx)("div", {
             className: "AchievementsMenuHeader",
-            children: (0, Vw.jsx)("span", {
+            children: (0, sm.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: ww("achievements:loadFailed")
+              children: mm("achievements:loadFailed")
             })
           })
         })
       })
     }
 
-    function fw(ww) {
+    function cm(mm) {
       let {
-        children: dw
-      } = ww;
+        children: Hm
+      } = mm;
       const {
-        hidden: xw
-      } = (0, Sw.d)();
-      return !0 === xw ? null : (0, Vw.jsx)(Vw.Fragment, {
-        children: dw
+        hidden: Um
+      } = (0, Lm.f)();
+      return !0 === Um ? null : (0, sm.jsx)(sm.Fragment, {
+        children: Hm
       })
     }
-    async function Jw(ww) {
-      if (!Ww.achievementClientState.setShowcase(ww)) throw new Error("The showcase request wasn't sent")
+    async function Xm(mm) {
+      if (!Pm.achievementClientState.setShowcase(mm)) throw new Error("The showcase request wasn't sent")
     }
 
-    function pw(ww) {
+    function tm(mm) {
       let {
-        snapshot: dw,
-        canChange: xw,
-        saveShowcase: sw = (xw ? Jw : null),
-        claims: Kw = (xw ? Pw : null),
-        friends: ow,
-        openOnKey: Ow = null,
-        tabsInMenuBar: Ww = !0
-      } = ww;
+        snapshot: Hm,
+        canChange: Um,
+        saveShowcase: dm = (Um ? Xm : null),
+        claims: xm = (Um ? Km : null),
+        friends: Am,
+        openOnKey: Bm = null,
+        tabsInMenuBar: Pm = !0
+      } = mm;
       const {
-        t: mw
-      } = (0, vw.I)(), Dw = {
-        claims: Kw,
-        saveShowcase: sw,
-        rarities: (0, Sw.c)(),
-        friends: ow
+        t: am
+      } = (0, Dm.I)(), km = {
+        claims: xm,
+        saveShowcase: dm,
+        rarities: (0, Lm.e)(),
+        friends: Am
       };
-      return (0, Vw.jsx)(Mw.c, {
+      return (0, sm.jsx)(Im.d, {
         className: "AchievementsMenu",
-        children: (0, Vw.jsxs)("div", {
+        children: (0, sm.jsxs)("div", {
           className: "AchievementsMenuInner",
-          children: [(0, Vw.jsxs)("div", {
+          children: [(0, sm.jsxs)("div", {
             className: "AchievementsMenuHeader",
-            children: [(0, Vw.jsx)(bw.e, {
-              level: dw.level,
+            children: [(0, sm.jsx)(bm.c, {
+              level: Hm.level,
               wide: !0
-            }), Kw && (0, Vw.jsx)(Hw.b, {
-              snapshot: dw,
-              claims: Kw,
+            }), xm && (0, sm.jsx)(hm.c, {
+              snapshot: Hm,
+              claims: xm,
               className: "AchievementsMenuClaimAll",
               failedClassName: "AchievementsMenuNotice"
-            }), !dw.hasRecord && (0, Vw.jsx)("span", {
+            }), !Hm.hasRecord && (0, sm.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: mw("achievements:noRecordYet")
-            }), !xw && 0 === dw.claimable.length && dw.unclaimed.length > 0 && (0, Vw.jsx)("span", {
+              children: am("achievements:noRecordYet")
+            }), !Um && 0 === Hm.claimable.length && Hm.unclaimed.length > 0 && (0, sm.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: mw("achievements:readOnly")
+              children: am("achievements:readOnly")
             })]
-          }), (0, Vw.jsx)(Cw.d, {
-            snapshot: dw,
-            context: Dw,
-            openOnKey: Ow,
-            tabsInMenuBar: Ww
+          }), (0, sm.jsx)(Fm.d, {
+            snapshot: Hm,
+            context: km,
+            openOnKey: Bm,
+            tabsInMenuBar: Pm
           })]
         })
       })
     }
   },
-  45096: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => Ow,
-      g: () => vw,
-      k: () => ow
+  45381: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Bm,
+      e: () => Dm,
+      h: () => Am
     });
-    const sw = 5e3;
-    let Kw = null;
+    const dm = 5e3;
+    let xm = null;
 
-    function ow(ww) {
-      Kw = {
-        key: ww,
+    function Am(mm) {
+      xm = {
+        key: mm,
         atMs: performance.now()
       }
     }
 
-    function vw() {
-      return Kw && performance.now() - Kw.atMs < sw ? Kw.key : null
+    function Dm() {
+      return xm && performance.now() - xm.atMs < dm ? xm.key : null
     }
 
-    function Ow() {
-      Kw = null
+    function Bm() {
+      xm = null
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

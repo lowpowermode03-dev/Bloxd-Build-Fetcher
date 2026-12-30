@@ -1,49 +1,49 @@
 export const id = 359;
 export const ids = [359];
 export const modules = {
-  55066: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      harnessPackFiles: () => vw,
-      harnessPresetPack: () => Ow
+  55301: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      harnessPackFiles: () => Dm,
+      harnessPresetPack: () => Bm
     });
-    const sw = "fn bloxdTerrainSurface(surface: BloxdSurfaceIn) -> BloxdSurface {\n    var out = bloxdDefaultSurface(surface);\n    out.colour = out.colour.bgr;\n    return out;\n}\n";
-    async function Kw(ww) {
+    const dm = "fn bloxdTerrainSurface(surface: BloxdSurfaceIn) -> BloxdSurface {\n    var out = bloxdDefaultSurface(surface);\n    out.colour = out.colour.bgr;\n    return out;\n}\n";
+    async function xm(mm) {
       return [{
         path: "pack.wgsl",
-        source: (await ww).default
+        source: (await mm).default
       }]
     }
-    const ow = {
-      water: () => Kw(Promise.resolve().then((function() {
-        var ww = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/water/pack.wgsl?raw'");
-        throw ww.code = "MODULE_NOT_FOUND", ww
+    const Am = {
+      water: () => xm(Promise.resolve().then((function() {
+        var mm = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/water/pack.wgsl?raw'");
+        throw mm.code = "MODULE_NOT_FOUND", mm
       }))),
-      sway: () => Kw(Promise.resolve().then((function() {
-        var ww = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/sway/pack.wgsl?raw'");
-        throw ww.code = "MODULE_NOT_FOUND", ww
+      sway: () => xm(Promise.resolve().then((function() {
+        var mm = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/sway/pack.wgsl?raw'");
+        throw mm.code = "MODULE_NOT_FOUND", mm
       }))),
-      crack: () => Kw(Promise.resolve().then((function() {
-        var ww = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/crack/pack.wgsl?raw'");
-        throw ww.code = "MODULE_NOT_FOUND", ww
+      crack: () => xm(Promise.resolve().then((function() {
+        var mm = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/crack/pack.wgsl?raw'");
+        throw mm.code = "MODULE_NOT_FOUND", mm
       }))),
-      vivid: () => Kw(Promise.resolve().then((function() {
-        var ww = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/vivid/pack.wgsl?raw'");
-        throw ww.code = "MODULE_NOT_FOUND", ww
+      vivid: () => xm(Promise.resolve().then((function() {
+        var mm = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/vivid/pack.wgsl?raw'");
+        throw mm.code = "MODULE_NOT_FOUND", mm
       }))),
       clouds: async () => {
-        const [ww, dw] = await Promise.all([Promise.resolve().then((function() {
-          var ww = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/clouds/pack.wgsl?raw'");
-          throw ww.code = "MODULE_NOT_FOUND", ww
+        const [mm, Hm] = await Promise.all([Promise.resolve().then((function() {
+          var mm = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/clouds/pack.wgsl?raw'");
+          throw mm.code = "MODULE_NOT_FOUND", mm
         })), Promise.resolve().then((function() {
-          var ww = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/clouds/clouds.wgsl?raw'");
-          throw ww.code = "MODULE_NOT_FOUND", ww
+          var mm = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/clouds/clouds.wgsl?raw'");
+          throw mm.code = "MODULE_NOT_FOUND", mm
         }))]);
         return [{
           path: "clouds.wgsl",
-          source: dw.default
+          source: Hm.default
         }, {
           path: "pack.wgsl",
-          source: ww.default
+          source: mm.default
         }, {
           path: "water.wgsl",
           source: "#define WATER_CLOUDS\n"
@@ -51,22 +51,22 @@ export const modules = {
       }
     };
 
-    function vw(ww) {
-      return "swizzle" === ww ? Promise.resolve([{
+    function Dm(mm) {
+      return "swizzle" === mm ? Promise.resolve([{
         path: "surface.wgsl",
-        source: sw
-      }]) : ow[ww]()
+        source: dm
+      }]) : Am[mm]()
     }
-    async function Ow() {
+    async function Bm() {
       const [{
-        checkShaderPackPreset: ww
+        checkShaderPackPreset: mm
       }, {
-        loadShaderPackPreset: dw,
-        toStoredPreset: sw
-      }] = await Promise.all([xw.e(360).then((() => xw(55072))), xw.e(202).then((() => xw(11018)))]);
-      return ww(new URLSearchParams(location.search)), sw(await dw("low"), null, "low")
+        loadShaderPackPreset: Hm,
+        toStoredPreset: dm
+      }] = await Promise.all([Um.e(360).then((() => Um(55305))), Um.e(202).then((() => Um(11102)))]);
+      return mm(new URLSearchParams(location.search)), dm(await Hm("low"), null, "low")
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

@@ -1,11 +1,11 @@
 export const id = 74;
 export const ids = [74];
 export const modules = {
-  43228: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      SessionReplayRecorder: () => bx
+  43514: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      SessionReplayRecorder: () => FU
     });
-    const sw = {
+    const dm = {
         maxFps: 10,
         bitrate: 89e4,
         minBitrate: 5e5,
@@ -21,8 +21,8 @@ export const modules = {
         streamGrabEngines: ["gecko"],
         lowMemoryVideo: {}
       },
-      Kw = {
-        ...sw,
+      xm = {
+        ...dm,
         maxFps: 15,
         bitrate: 5e5,
         maxMacroblocks: 2040,
@@ -34,75 +34,75 @@ export const modules = {
           maxMacroblocks: 510
         }
       },
-      ow = {
-        desktop: sw,
+      Am = {
+        desktop: dm,
         mobile: {
-          ...Kw,
+          ...xm,
           maxFps: 5
         },
-        tablet: Kw
+        tablet: xm
       };
-    var vw = xw(6292),
-      Ow = xw(1851),
-      Ww = xw(17),
-      Sw = xw(39856);
-    const Cw = [2, 4, 9, 3],
-      Hw = vw.g,
-      bw = [Hw.MouseInteraction, Hw.MouseMove, Hw.TouchMove],
-      mw = [Hw.MouseMove, Hw.MouseInteraction, Hw.Scroll, Hw.ViewportResize, Hw.Input, Hw.TouchMove, Hw.MediaInteraction, Hw.Drag],
-      Dw = new Map([
+    var Dm = Um(6290),
+      Bm = Um(1764),
+      Pm = Um(17),
+      Lm = Um(39996);
+    const Fm = [2, 4, 9, 3],
+      hm = Dm.e,
+      bm = [hm.MouseInteraction, hm.MouseMove, hm.TouchMove],
+      am = [hm.MouseMove, hm.MouseInteraction, hm.Scroll, hm.ViewportResize, hm.Input, hm.TouchMove, hm.MediaInteraction, hm.Drag],
+      km = new Map([
         ["warn", "warn"],
         ["countReset", "warn"],
         ["error", "error"],
         ["assert", "error"]
       ]);
 
-    function Yw(ww) {
-      if ("object" !== typeof ww || null === ww || Array.isArray(ww)) return !1;
-      const dw = ww.timestamp;
-      return "number" === typeof dw && dw > 0 && dw <= 864e13
+    function Rm(mm) {
+      if ("object" !== typeof mm || null === mm || Array.isArray(mm)) return !1;
+      const Hm = mm.timestamp;
+      return "number" === typeof Hm && Hm > 0 && Hm <= 864e13
     }
 
-    function tw(ww) {
-      var dw;
-      return ww.type === vw.e.IncrementalSnapshot ? null === (dw = ww.data) || void 0 === dw ? void 0 : dw.source : void 0
+    function lm(mm) {
+      var Hm;
+      return mm.type === Dm.d.IncrementalSnapshot ? null === (Hm = mm.data) || void 0 === Hm ? void 0 : Hm.source : void 0
     }
-    class Mw {
+    class Im {
       constructor() {
         this.eventCount = 0, this.messageCount = 0, this.clickCount = 0, this.keypressCount = 0, this.mouseActivityCount = 0, this.consoleLogCount = 0, this.consoleWarnCount = 0, this.consoleErrorCount = 0, this.firstUrl = null, this.urls = new Set, this.urlsLength = 0, this.timestamps = [], this.active = []
       }
       addMessage() {
         this.messageCount++
       }
-      addEvent(ww) {
+      addEvent(mm) {
         this.eventCount++;
-        const dw = tw(ww);
-        this.timestamps.push(ww.timestamp), this.active.push(function(ww) {
-          var dw;
-          return mw.includes(tw(ww)) || ww.type === vw.e.Custom && (null === (dw = ww.data) || void 0 === dw ? void 0 : dw.tag) === vw.q.active
-        }(ww));
-        const xw = function(ww) {
-          var dw;
-          const xw = ww.data;
-          if (ww.type === vw.e.Custom && "$json_ld" === (null === xw || void 0 === xw ? void 0 : xw.tag)) return;
-          const sw = "string" === typeof(null === xw || void 0 === xw ? void 0 : xw.href) ? xw.href.trim() : void 0,
-            Kw = "string" === typeof(null === xw || void 0 === xw || null === (dw = xw.payload) || void 0 === dw ? void 0 : dw.href) ? xw.payload.href.trim() : void 0;
-          return sw || Kw || void 0
-        }(ww);
-        xw && this.addUrl(xw), dw === Hw.MouseInteraction && Cw.includes(ww.data.type) && this.clickCount++, dw === Hw.Input && this.keypressCount++, bw.includes(dw) && this.mouseActivityCount++;
-        const sw = ww.data;
-        if (ww.type === vw.e.Plugin && "rrweb/console@1" === (null === sw || void 0 === sw ? void 0 : sw.plugin)) {
-          var Kw;
-          const ww = Dw.get(null === (Kw = sw.payload) || void 0 === Kw ? void 0 : Kw.level);
-          "warn" === ww ? this.consoleWarnCount++ : "error" === ww ? this.consoleErrorCount++ : this.consoleLogCount++
+        const Hm = lm(mm);
+        this.timestamps.push(mm.timestamp), this.active.push(function(mm) {
+          var Hm;
+          return am.includes(lm(mm)) || mm.type === Dm.d.Custom && (null === (Hm = mm.data) || void 0 === Hm ? void 0 : Hm.tag) === Dm.q.active
+        }(mm));
+        const Um = function(mm) {
+          var Hm;
+          const Um = mm.data;
+          if (mm.type === Dm.d.Custom && "$json_ld" === (null === Um || void 0 === Um ? void 0 : Um.tag)) return;
+          const dm = "string" === typeof(null === Um || void 0 === Um ? void 0 : Um.href) ? Um.href.trim() : void 0,
+            xm = "string" === typeof(null === Um || void 0 === Um || null === (Hm = Um.payload) || void 0 === Hm ? void 0 : Hm.href) ? Um.payload.href.trim() : void 0;
+          return dm || xm || void 0
+        }(mm);
+        Um && this.addUrl(Um), Hm === hm.MouseInteraction && Fm.includes(mm.data.type) && this.clickCount++, Hm === hm.Input && this.keypressCount++, bm.includes(Hm) && this.mouseActivityCount++;
+        const dm = mm.data;
+        if (mm.type === Dm.d.Plugin && "rrweb/console@1" === (null === dm || void 0 === dm ? void 0 : dm.plugin)) {
+          var xm;
+          const mm = km.get(null === (xm = dm.payload) || void 0 === xm ? void 0 : xm.level);
+          "warn" === mm ? this.consoleWarnCount++ : "error" === mm ? this.consoleErrorCount++ : this.consoleLogCount++
         }
       }
-      finish(ww) {
+      finish(mm) {
         if (0 === this.messageCount) throw new Error("A page recording chunk needs a message before its summary");
         return {
           eventCount: this.eventCount,
           messageCount: this.messageCount,
-          size: ww,
+          size: mm,
           clickCount: this.clickCount,
           keypressCount: this.keypressCount,
           mouseActivityCount: this.mouseActivityCount,
@@ -114,36 +114,36 @@ export const modules = {
           urls: [...this.urls]
         }
       }
-      addUrl(ww) {
-        const dw = ww.slice(0, Sw.l);
-        this.firstUrl ??= dw, this.urls.size < Sw.j && !this.urls.has(dw) && this.urlsLength + dw.length <= Sw.h && (this.urls.add(dw), this.urlsLength += dw.length)
+      addUrl(mm) {
+        const Hm = mm.slice(0, Lm.j);
+        this.firstUrl ??= Hm, this.urls.size < Lm.h && !this.urls.has(Hm) && this.urlsLength + Hm.length <= Lm.g && (this.urls.add(Hm), this.urlsLength += Hm.length)
       }
       activeMs() {
-        var ww;
-        const dw = this.timestamps.map(((ww, dw) => dw)).sort(((ww, dw) => this.timestamps[ww] - this.timestamps[dw]));
-        let xw = 0,
-          sw = null,
-          Kw = 0;
-        for (const vw of dw) {
-          const ww = this.timestamps[vw],
-            dw = this.active[vw],
-            Ow = !sw || dw && !sw.isActive || sw.isActive && Kw + 5e3 < ww;
-          var ow;
-          if (Kw = dw ? ww : Kw, Ow) null !== (ow = sw) && void 0 !== ow && ow.isActive && (xw += Math.max(1, sw.end - sw.start)), sw = {
-            start: ww,
-            end: ww,
-            isActive: dw
+        var mm;
+        const Hm = this.timestamps.map(((mm, Hm) => Hm)).sort(((mm, Hm) => this.timestamps[mm] - this.timestamps[Hm]));
+        let Um = 0,
+          dm = null,
+          xm = 0;
+        for (const Dm of Hm) {
+          const mm = this.timestamps[Dm],
+            Hm = this.active[Dm],
+            Bm = !dm || Hm && !dm.isActive || dm.isActive && xm + 5e3 < mm;
+          var Am;
+          if (xm = Hm ? mm : xm, Bm) null !== (Am = dm) && void 0 !== Am && Am.isActive && (Um += Math.max(1, dm.end - dm.start)), dm = {
+            start: mm,
+            end: mm,
+            isActive: Hm
           };
-          else sw.end = ww
+          else dm.end = mm
         }
-        return null !== (ww = sw) && void 0 !== ww && ww.isActive && (xw += Math.max(1, sw.end - sw.start)), Math.floor(xw)
+        return null !== (mm = dm) && void 0 !== mm && mm.isActive && (Um += Math.max(1, dm.end - dm.start)), Math.floor(Um)
       }
     }
-    const nw = Sw.g / 3;
-    class Vw {
+    const Nm = Lm.d / 3;
+    class sm {
       constructor() {
-        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1048576;
-        this.chunkChars = ww, this.lines = [], this.chars = 0, this.startMs = 1 / 0, this.endMs = -1 / 0, this.holdsSnapshot = !1, this.counter = new Mw, this.chunkIndex = 0, this.tailedLines = 0, this.tailedChars = 0
+        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1048576;
+        this.chunkChars = mm, this.lines = [], this.chars = 0, this.startMs = 1 / 0, this.endMs = -1 / 0, this.holdsSnapshot = !1, this.counter = new Im, this.chunkIndex = 0, this.tailedLines = 0, this.tailedChars = 0
       }
       get isEmpty() {
         return 0 === this.lines.length
@@ -151,42 +151,42 @@ export const modules = {
       get tooBigForExit() {
         return this.holdsSnapshot || this.chars >= 262144
       }
-      add(ww) {
-        const dw = ww.events.filter(Yw),
-          xw = dw.map((dw => JSON.stringify([ww.windowId, dw]) + "\n"));
-        if (0 === xw.length) return [];
-        const sw = [],
-          Kw = xw.reduce(((ww, dw) => ww + dw.length), 0);
-        !this.isEmpty && this.chars + Kw > this.chunkChars && sw.push(this.finish());
-        let ow = !1;
-        return dw.forEach(((ww, dw) => {
-          const Kw = xw[dw];
-          !this.isEmpty && this.chars + Kw.length > this.chunkChars && (sw.push(this.finish()), ow = !1), ow || (this.counter.addMessage(), ow = !0), this.counter.addEvent(ww), this.lines.push(Kw), this.chars += Kw.length, this.startMs = Math.min(this.startMs, ww.timestamp), this.endMs = Math.max(this.endMs, ww.timestamp), this.holdsSnapshot ||= ww.type === vw.e.FullSnapshot || ww.type === vw.e.Meta
-        })), sw.filter((ww => null !== ww))
+      add(mm) {
+        const Hm = mm.events.filter(Rm),
+          Um = Hm.map((Hm => JSON.stringify([mm.windowId, Hm]) + "\n"));
+        if (0 === Um.length) return [];
+        const dm = [],
+          xm = Um.reduce(((mm, Hm) => mm + Hm.length), 0);
+        !this.isEmpty && this.chars + xm > this.chunkChars && dm.push(this.finish());
+        let Am = !1;
+        return Hm.forEach(((mm, Hm) => {
+          const xm = Um[Hm];
+          !this.isEmpty && this.chars + xm.length > this.chunkChars && (dm.push(this.finish()), Am = !1), Am || (this.counter.addMessage(), Am = !0), this.counter.addEvent(mm), this.lines.push(xm), this.chars += xm.length, this.startMs = Math.min(this.startMs, mm.timestamp), this.endMs = Math.max(this.endMs, mm.timestamp), this.holdsSnapshot ||= mm.type === Dm.d.FullSnapshot || mm.type === Dm.d.Meta
+        })), dm.filter((mm => null !== mm))
       }
       finish() {
         if (this.isEmpty) return null;
         const {
-          startMs: ww,
-          endMs: dw,
-          counter: xw,
-          holdsSnapshot: sw,
-          chunkIndex: Kw,
-          tailedChars: ow
-        } = this, vw = {
+          startMs: mm,
+          endMs: Hm,
+          counter: Um,
+          holdsSnapshot: dm,
+          chunkIndex: xm,
+          tailedChars: Am
+        } = this, Dm = {
           text: this.lines.join(""),
-          startMs: ww,
-          endMs: dw,
-          counter: xw,
-          holdsSnapshot: sw,
-          chunkIndex: Kw,
-          tailedChars: ow
+          startMs: mm,
+          endMs: Hm,
+          counter: Um,
+          holdsSnapshot: dm,
+          chunkIndex: xm,
+          tailedChars: Am
         };
-        return this.reset(), vw
+        return this.reset(), Dm
       }
       takeTail() {
-        if (this.tailedLines === this.lines.length || this.chars > nw) return null;
-        const ww = {
+        if (this.tailedLines === this.lines.length || this.chars > Nm) return null;
+        const mm = {
           chunkIndex: this.chunkIndex,
           fromChar: this.tailedChars,
           text: this.lines.slice(this.tailedLines).join(""),
@@ -194,77 +194,77 @@ export const modules = {
           endMs: this.endMs,
           summary: this.counter.finish(0)
         };
-        return this.tailedLines = this.lines.length, this.tailedChars = this.chars, ww
+        return this.tailedLines = this.lines.length, this.tailedChars = this.chars, mm
       }
       reset() {
-        this.lines = [], this.chars = 0, this.startMs = 1 / 0, this.endMs = -1 / 0, this.holdsSnapshot = !1, this.counter = new Mw, this.chunkIndex++, this.tailedLines = 0, this.tailedChars = 0
+        this.lines = [], this.chars = 0, this.startMs = 1 / 0, this.endMs = -1 / 0, this.holdsSnapshot = !1, this.counter = new Im, this.chunkIndex++, this.tailedLines = 0, this.tailedChars = 0
       }
     }
 
-    function Iw(ww) {
+    function pm(mm) {
       let {
-        text: dw
-      } = ww;
-      return dw.length <= nw
+        text: Hm
+      } = mm;
+      return Hm.length <= Nm
     }
 
-    function Nw(ww) {
+    function Mm(mm) {
       const {
-        text: dw,
-        startMs: xw,
-        endMs: sw,
-        counter: Kw,
-        chunkIndex: ow,
-        tailedChars: vw
-      } = ww;
-      return vw !== dw.length && Iw(ww) ? {
-        chunkIndex: ow,
-        fromChar: vw,
-        text: dw.slice(vw),
-        startMs: xw,
-        endMs: sw,
-        summary: Kw.finish(0)
+        text: Hm,
+        startMs: Um,
+        endMs: dm,
+        counter: xm,
+        chunkIndex: Am,
+        tailedChars: Dm
+      } = mm;
+      return Dm !== Hm.length && pm(mm) ? {
+        chunkIndex: Am,
+        fromChar: Dm,
+        text: Hm.slice(Dm),
+        startMs: Um,
+        endMs: dm,
+        summary: xm.finish(0)
       } : null
     }
 
-    function Pw(ww, dw) {
+    function Km(mm, Hm) {
       let {
-        startMs: xw,
-        endMs: sw,
-        counter: Kw,
-        holdsSnapshot: ow
-      } = ww, {
-        bytes: vw,
-        inflatedBytes: Ow
-      } = dw;
-      return vw.byteLength > Sw.e || Ow > Sw.g ? (console.warn(`Session replay: dropped a ${Ow}-byte page recording chunk, over the size limits`), null) : {
-        bytes: vw,
-        startMs: xw,
-        endMs: sw,
-        summary: Kw.finish(Ow),
-        holdsSnapshot: ow
+        startMs: Um,
+        endMs: dm,
+        counter: xm,
+        holdsSnapshot: Am
+      } = mm, {
+        bytes: Dm,
+        inflatedBytes: Bm
+      } = Hm;
+      return Dm.byteLength > Lm.b || Bm > Lm.d ? (console.warn(`Session replay: dropped a ${Bm}-byte page recording chunk, over the size limits`), null) : {
+        bytes: Dm,
+        startMs: Um,
+        endMs: dm,
+        summary: xm.finish(Bm),
+        holdsSnapshot: Am
       }
     }
-    var yw = xw(43230);
-    class Ew {
-      constructor(ww, dw, xw, sw, Kw) {
-        this.uploader = ww, this.timing = dw, this.journal = xw, this.packer = sw, this.exit = Kw, this.writer = new Vw, this.cutNext = !1, this.packing = [], this.tailTimer = null, this.cutForVideoSinceTick = !1, this.tickedSinceVideoCut = !0
+    var Qm = Um(43523);
+    class qm {
+      constructor(mm, Hm, Um, dm, xm) {
+        this.uploader = mm, this.timing = Hm, this.journal = Um, this.packer = dm, this.exit = xm, this.writer = new sm, this.cutNext = !1, this.packing = [], this.tailTimer = null, this.cutForVideoSinceTick = !1, this.tickedSinceVideoCut = !0
       }
-      add(ww) {
-        this.pack(this.writer.add(ww)), (this.cutNext || this.timing.cutsEachBatch() || this.writer.tooBigForExit) && (this.cutNext = !1, this.cut());
-        const dw = this.journal;
-        null === dw || null !== this.tailTimer || this.writer.isEmpty || (this.tailTimer = setTimeout((() => {
+      add(mm) {
+        this.pack(this.writer.add(mm)), (this.cutNext || this.timing.cutsEachBatch() || this.writer.tooBigForExit) && (this.cutNext = !1, this.cut());
+        const Hm = this.journal;
+        null === Hm || null !== this.tailTimer || this.writer.isEmpty || (this.tailTimer = setTimeout((() => {
           this.tailTimer = null;
-          const ww = this.writer.takeTail();
-          null !== ww && dw.domTail(ww)
+          const mm = this.writer.takeTail();
+          null !== mm && Hm.domTail(mm)
         }), 1e3))
       }
       cutAfterNextBatch() {
         this.cutNext = !0
       }
       cut() {
-        const ww = this.writer.finish();
-        this.pack(null === ww ? [] : [ww])
+        const mm = this.writer.finish();
+        this.pack(null === mm ? [] : [mm])
       }
       cutOnTimer() {
         this.cutForVideoSinceTick || this.cut(), this.cutForVideoSinceTick = !1, this.tickedSinceVideoCut = !0
@@ -272,139 +272,139 @@ export const modules = {
       cutForVideo() {
         if (!this.tickedSinceVideoCut || this.writer.isEmpty) return;
         this.tickedSinceVideoCut = !1, this.cutForVideoSinceTick = !0, this.cut();
-        const ww = this.packing[this.packing.length - 1];
-        return void 0 !== ww ? new Promise((dw => {
-          const xw = ww.onQueued;
-          ww.onQueued = () => {
-            null === xw || void 0 === xw || xw(), dw()
+        const mm = this.packing[this.packing.length - 1];
+        return void 0 !== mm ? new Promise((Hm => {
+          const Um = mm.onQueued;
+          mm.onQueued = () => {
+            null === Um || void 0 === Um || Um(), Hm()
           }
         })) : void 0
       }
       close() {
         null !== this.tailTimer && (clearTimeout(this.tailTimer), this.tailTimer = null), this.packer.close()
       }
-      pack(ww) {
-        const dw = ww.filter((ww => {
-            const dw = function(ww) {
+      pack(mm) {
+        const Hm = mm.filter((mm => {
+            const Hm = function(mm) {
               let {
-                text: dw
-              } = ww;
-              return dw.length <= Sw.g || (console.warn(`Session replay: dropped a page recording chunk of ${dw.length} characters, over the size limits`), !1)
-            }(ww);
-            var xw;
-            dw || (null === (xw = this.journal) || void 0 === xw || xw.domTailDropped(ww.chunkIndex));
-            return dw
+                text: Hm
+              } = mm;
+              return Hm.length <= Lm.d || (console.warn(`Session replay: dropped a page recording chunk of ${Hm.length} characters, over the size limits`), !1)
+            }(mm);
+            var Um;
+            Hm || (null === (Um = this.journal) || void 0 === Um || Um.domTailDropped(mm.chunkIndex));
+            return Hm
           })),
-          xw = this.journalWorks() && dw.every((ww => Iw(ww))) && this.packing.every((ww => ww.journalled));
-        if (this.timing.packsNow(xw)) {
-          for (const ww of dw) this.packing.push({
-            text: ww,
+          Um = this.journalWorks() && Hm.every((mm => pm(mm))) && this.packing.every((mm => mm.journalled));
+        if (this.timing.packsNow(Um)) {
+          for (const mm of Hm) this.packing.push({
+            text: mm,
             packed: null,
-            journalled: this.tailHolds(ww)
+            journalled: this.tailHolds(mm)
           });
-          for (const ww of [...this.packing]) this.packHere(ww);
+          for (const mm of [...this.packing]) this.packHere(mm);
           return this.packer.forgetWaiting(), void this.queuePacked()
         }
-        for (const sw of dw) {
-          const ww = null === this.journal ? null : Nw(sw);
-          null !== ww && this.journal.domTail(ww);
-          const dw = {
-            text: sw,
+        for (const dm of Hm) {
+          const mm = null === this.journal ? null : Mm(dm);
+          null !== mm && this.journal.domTail(mm);
+          const Hm = {
+            text: dm,
             packed: null,
-            journalled: this.tailHolds(sw)
+            journalled: this.tailHolds(dm)
           };
-          this.packing.push(dw), this.packer.pack(sw.text).then((ww => {
-            dw.packed = ww, this.queuePacked()
+          this.packing.push(Hm), this.packer.pack(dm.text).then((mm => {
+            Hm.packed = mm, this.queuePacked()
           }), (() => {
-            this.packHere(dw), this.queuePacked()
+            this.packHere(Hm), this.queuePacked()
           }))
         }
       }
-      packHere(ww) {
-        const dw = this.packing.indexOf(ww);
-        if (!(dw < 0)) try {
-          ww.packed ??= (0, yw.c)(ww.text.text)
-        } catch (Kw) {
-          var xw, sw;
-          console.warn("Session replay couldn't pack a page chunk, so dropped it.", Kw), this.packing.splice(dw, 1), null === (xw = this.journal) || void 0 === xw || xw.domTailDropped(ww.text.chunkIndex), null === (sw = ww.onQueued) || void 0 === sw || sw.call(ww)
+      packHere(mm) {
+        const Hm = this.packing.indexOf(mm);
+        if (!(Hm < 0)) try {
+          mm.packed ??= (0, Qm.d)(mm.text.text)
+        } catch (xm) {
+          var Um, dm;
+          console.warn("Session replay couldn't pack a page chunk, so dropped it.", xm), this.packing.splice(Hm, 1), null === (Um = this.journal) || void 0 === Um || Um.domTailDropped(mm.text.chunkIndex), null === (dm = mm.onQueued) || void 0 === dm || dm.call(mm)
         }
       }
       journalWorks() {
         return null !== this.journal && this.journal.working
       }
-      tailHolds(ww) {
-        return this.journalWorks() && Iw(ww)
+      tailHolds(mm) {
+        return this.journalWorks() && pm(mm)
       }
       queuePacked() {
         for (; this.packing.length > 0 && null !== this.packing[0].packed;) {
           const {
-            text: ww,
-            packed: dw,
-            onQueued: xw
+            text: mm,
+            packed: Hm,
+            onQueued: Um
           } = this.packing.shift();
-          this.enqueue(ww.chunkIndex, Pw(ww, dw)), null === xw || void 0 === xw || xw()
+          this.enqueue(mm.chunkIndex, Km(mm, Hm)), null === Um || void 0 === Um || Um()
         }
       }
-      enqueue(ww, dw) {
-        var xw, sw;
-        if (null === dw) return void(null === (sw = this.journal) || void 0 === sw || sw.domTailDropped(ww));
+      enqueue(mm, Hm) {
+        var Um, dm;
+        if (null === Hm) return void(null === (dm = this.journal) || void 0 === dm || dm.domTailDropped(mm));
         const {
-          startMs: Kw,
-          endMs: ow,
-          summary: vw,
-          holdsSnapshot: Ow
-        } = dw, Ww = dw.bytes.buffer, Sw = {
-          startMs: Kw,
-          endMs: ow,
-          byteLength: Ww.byteLength,
-          summary: vw
-        }, Cw = {
+          startMs: xm,
+          endMs: Am,
+          summary: Dm,
+          holdsSnapshot: Bm
+        } = Hm, Pm = Hm.bytes.buffer, Lm = {
+          startMs: xm,
+          endMs: Am,
+          byteLength: Pm.byteLength,
+          summary: Dm
+        }, Fm = {
           kind: "dom",
           contentType: "application/octet-stream",
-          bytes: Ww,
+          bytes: Pm,
           meta: {
             type: "dom",
-            chunk: Sw
+            chunk: Lm
           },
-          dropLast: Ow
+          dropLast: Bm
         };
-        if (null !== (xw = this.exit) && void 0 !== xw && xw.takes(Ww.byteLength)) return void this.exit.send(Cw, ww);
-        const Hw = this.uploader.enqueue(Cw);
-        var bw, mw;
-        null === Hw ? null === (bw = this.journal) || void 0 === bw || bw.domTailDropped(ww) : null === (mw = this.journal) || void 0 === mw || mw.domQueued(Hw, Ww, Sw, ww)
+        if (null !== (Um = this.exit) && void 0 !== Um && Um.takes(Pm.byteLength)) return void this.exit.send(Fm, mm);
+        const hm = this.uploader.enqueue(Fm);
+        var bm, am;
+        null === hm ? null === (bm = this.journal) || void 0 === bm || bm.domTailDropped(mm) : null === (am = this.journal) || void 0 === am || am.domQueued(hm, Pm, Lm, mm)
       }
     }
-    var fw = xw(43249),
-      Jw = xw(43270),
-      pw = xw(6768),
-      Tw = xw(43257),
-      Uw = xw(10262),
-      iw = xw(43264),
-      aw = xw(43282),
-      Aw = xw(43291),
-      jw = xw(43298);
+    var cm = Um(43550),
+      Xm = Um(43566),
+      tm = Um(6815),
+      jm = Um(43554),
+      Zm = Um(10343),
+      Cm = Um(43560),
+      nm = Um(43579),
+      om = Um(43587),
+      zm = Um(43594);
 
-    function hw() {
-      return (0, iw.c)().manifestUrl
+    function Jm() {
+      return (0, Cm.e)().manifestUrl
     }
-    const qw = {
+    const um = {
       sendIntervalMs: 3e4,
       lateFromMs: 1 / 0,
       onSend: () => {},
       onListed: () => {}
     };
-    class uw {
-      constructor(ww, dw, xw) {
-        let sw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        this.uploadToken = dw, this.sendEnabled = xw, this.manifest = void 0, this.creatorGrants = new Map, this.sendTimer = null, this.ackedVideo = new Map, this.ackedTelemetry = new WeakSet, this.ackedGames = new WeakMap, this.ackedGrants = new Set, this.pendingDom = new Set, this.sending = !1, this.retries = 0, this.queuedSend = null, this.options = void 0, this.options = {
-          ...qw,
-          ...sw
+    class Tm {
+      constructor(mm, Hm, Um) {
+        let dm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+        this.uploadToken = Hm, this.sendEnabled = Um, this.manifest = void 0, this.creatorGrants = new Map, this.sendTimer = null, this.ackedVideo = new Map, this.ackedTelemetry = new WeakSet, this.ackedGames = new WeakMap, this.ackedGrants = new Set, this.pendingDom = new Set, this.sending = !1, this.retries = 0, this.queuedSend = null, this.options = void 0, this.options = {
+          ...um,
+          ...dm
         };
-        const Kw = Math.round((0, Tw.c)());
+        const xm = Math.round((0, jm.c)());
         this.manifest = {
-          recordingId: ww,
-          startedAtMs: Kw,
-          endedAtMs: Kw,
+          recordingId: mm,
+          startedAtMs: xm,
+          endedAtMs: xm,
           videoSegments: [],
           telemetrySegments: [],
           games: []
@@ -413,146 +413,146 @@ export const modules = {
       get contents() {
         return this.manifest
       }
-      setVideoSegment(ww, dw, xw) {
-        const sw = {
-            sequence: ww,
-            ...dw,
-            startMs: Math.round(dw.startMs),
-            endMs: Math.round(dw.endMs),
-            ...null === xw ? {} : {
-              parts: xw
+      setVideoSegment(mm, Hm, Um) {
+        const dm = {
+            sequence: mm,
+            ...Hm,
+            startMs: Math.round(Hm.startMs),
+            endMs: Math.round(Hm.endMs),
+            ...null === Um ? {} : {
+              parts: Um
             }
           },
-          Kw = this.manifest.videoSegments.findIndex((dw => dw.sequence === ww)); - 1 === Kw ? this.manifest.videoSegments.push(sw) : this.manifest.videoSegments[Kw] = sw, this.sendSoon()
+          xm = this.manifest.videoSegments.findIndex((Hm => Hm.sequence === mm)); - 1 === xm ? this.manifest.videoSegments.push(dm) : this.manifest.videoSegments[xm] = dm, this.sendSoon()
       }
-      setStill(ww, dw) {
-        var xw, sw;
-        ww > (null !== (xw = null === (sw = this.manifest.still) || void 0 === sw ? void 0 : sw.atMs) && void 0 !== xw ? xw : -1 / 0) && (this.manifest.still = {
-          atMs: Math.round(ww),
-          sequence: dw
+      setStill(mm, Hm) {
+        var Um, dm;
+        mm > (null !== (Um = null === (dm = this.manifest.still) || void 0 === dm ? void 0 : dm.atMs) && void 0 !== Um ? Um : -1 / 0) && (this.manifest.still = {
+          atMs: Math.round(mm),
+          sequence: Hm
         }, this.sendSoon())
       }
-      addTelemetrySegment(ww, dw, xw) {
+      addTelemetrySegment(mm, Hm, Um) {
         this.manifest.telemetrySegments.push({
-          sequence: ww,
-          startMs: Math.round(dw),
-          endMs: Math.round(xw)
+          sequence: mm,
+          startMs: Math.round(Hm),
+          endMs: Math.round(Um)
         }), this.sendSoon()
       }
-      addDomSegment(ww) {
-        this.pendingDom.add(ww), this.sendSoon(2e3)
+      addDomSegment(mm) {
+        this.pendingDom.add(mm), this.sendSoon(2e3)
       }
-      addCreatorGrant(ww, dw) {
-        this.creatorGrants.set(ww, dw)
+      addCreatorGrant(mm, Hm) {
+        this.creatorGrants.set(mm, Hm)
       }
-      gameJoined(ww) {
+      gameJoined(mm) {
         this.gameLeft(), this.manifest.games.push({
-          ...ww,
-          joinedAtMs: Math.round((0, Tw.c)()),
+          ...mm,
+          joinedAtMs: Math.round((0, jm.c)()),
           leftAtMs: null,
           lowFps: !1,
           hadError: !1
         })
       }
-      flagLastGameQuitAfterDeath(ww) {
-        const dw = this.manifest.games.at(-1);
-        return !(!dw || (null === ww ? null !== dw.leftAtMs : dw.gameNameWithVariation !== ww)) && (dw.quitAfterDeath = !0, !0)
+      flagLastGameQuitAfterDeath(mm) {
+        const Hm = this.manifest.games.at(-1);
+        return !(!Hm || (null === mm ? null !== Hm.leftAtMs : Hm.gameNameWithVariation !== mm)) && (Hm.quitAfterDeath = !0, !0)
       }
-      flagCurrentGame(ww) {
-        const dw = this.manifest.games.at(-1);
-        dw && null === dw.leftAtMs && (dw[ww] = !0)
+      flagCurrentGame(mm) {
+        const Hm = this.manifest.games.at(-1);
+        Hm && null === Hm.leftAtMs && (Hm[mm] = !0)
       }
-      updateCurrentStay(ww) {
-        var dw, xw, sw;
-        const Kw = this.manifest.games.at(-1);
-        if (!Kw || null !== Kw.leftAtMs) return !1;
-        const ow = (0, Uw.k)(Kw.furthestStep, ww.furthestStep),
-          vw = Math.max(null !== (dw = Kw.unboundKeyPresses) && void 0 !== dw ? dw : 0, null !== (xw = ww.unboundKeyPresses) && void 0 !== xw ? xw : 0);
-        return (ow !== Kw.furthestStep || vw !== (null !== (sw = Kw.unboundKeyPresses) && void 0 !== sw ? sw : 0)) && (void 0 !== ow && (Kw.furthestStep = ow), vw > 0 && (Kw.unboundKeyPresses = vw), !0)
+      updateCurrentStay(mm) {
+        var Hm, Um, dm;
+        const xm = this.manifest.games.at(-1);
+        if (!xm || null !== xm.leftAtMs) return !1;
+        const Am = (0, Zm.n)(xm.furthestStep, mm.furthestStep),
+          Dm = Math.max(null !== (Hm = xm.unboundKeyPresses) && void 0 !== Hm ? Hm : 0, null !== (Um = mm.unboundKeyPresses) && void 0 !== Um ? Um : 0);
+        return (Am !== xm.furthestStep || Dm !== (null !== (dm = xm.unboundKeyPresses) && void 0 !== dm ? dm : 0)) && (void 0 !== Am && (xm.furthestStep = Am), Dm > 0 && (xm.unboundKeyPresses = Dm), !0)
       }
       gameLeft() {
-        const ww = this.manifest.games.at(-1);
-        ww && null === ww.leftAtMs && (ww.leftAtMs = Math.round((0, Tw.c)()))
+        const mm = this.manifest.games.at(-1);
+        mm && null === mm.leftAtMs && (mm.leftAtMs = Math.round((0, jm.c)()))
       }
       sendSoon() {
-        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.options.sendIntervalMs;
-        this.schedule(ww, (() => []))
+        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.options.sendIntervalMs;
+        this.schedule(mm, (() => []))
       }
-      sendShortly(ww) {
-        this.schedule(1e3, ww)
+      sendShortly(mm) {
+        this.schedule(1e3, mm)
       }
       send() {
-        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        var dw;
-        if (this.sending) return void(this.queuedSend = rw(null !== (dw = this.queuedSend) && void 0 !== dw ? dw : [], ww));
-        const xw = this.prepareSend(ww);
-        null !== xw && (this.sending = !0, this.postInTurn(xw).then((ww => {
-          this.sending = !1, this.retries = "retryLater" === ww ? this.retries + 1 : 0;
-          const dw = this.queuedSend;
-          null !== dw ? (this.queuedSend = null, this.send(dw)) : "retryLater" === ww && this.retries <= 10 && this.sendSoon()
+        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        var Hm;
+        if (this.sending) return void(this.queuedSend = em(null !== (Hm = this.queuedSend) && void 0 !== Hm ? Hm : [], mm));
+        const Um = this.prepareSend(mm);
+        null !== Um && (this.sending = !0, this.postInTurn(Um).then((mm => {
+          this.sending = !1, this.retries = "retryLater" === mm ? this.retries + 1 : 0;
+          const Hm = this.queuedSend;
+          null !== Hm ? (this.queuedSend = null, this.send(Hm)) : "retryLater" === mm && this.retries <= 10 && this.sendSoon()
         })))
       }
       sendFinal() {
-        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
         for (const {
-            request: xw
+            request: Um
           }
-          of null !== (dw = this.prepareSend(ww)) && void 0 !== dw ? dw : []) {
-          var dw;
-          aw.e.sendBeacon(hw(), JSON.stringify(xw)) || (0, Aw.d)(hw(), xw)
+          of null !== (Hm = this.prepareSend(mm)) && void 0 !== Hm ? Hm : []) {
+          var Hm;
+          nm.g.sendBeacon(Jm(), JSON.stringify(Um)) || (0, om.e)(Jm(), Um)
         }
       }
-      async postInTurn(ww) {
+      async postInTurn(mm) {
         for (const {
-            request: dw,
-            items: xw
+            request: Hm,
+            items: Um
           }
-          of ww) {
-          const ww = await (0, Aw.d)(hw(), dw);
-          if ("retryLater" === ww) return ww;
-          for (const dw of xw) dw.ack("uploaded" === ww);
+          of mm) {
+          const mm = await (0, om.e)(Jm(), Hm);
+          if ("retryLater" === mm) return mm;
+          for (const Hm of Um) Hm.ack("uploaded" === mm);
           this.retries = 0
         }
         return "uploaded"
       }
-      schedule(ww, dw) {
-        const xw = Date.now() + ww;
-        if (!this.sendEnabled || null !== this.sendTimer && this.sendTimer.dueMs <= xw) return;
+      schedule(mm, Hm) {
+        const Um = Date.now() + mm;
+        if (!this.sendEnabled || null !== this.sendTimer && this.sendTimer.dueMs <= Um) return;
         null !== this.sendTimer && clearTimeout(this.sendTimer.timer);
-        const sw = setTimeout((() => {
-          this.send(dw())
-        }), ww);
+        const dm = setTimeout((() => {
+          this.send(Hm())
+        }), mm);
         this.sendTimer = {
-          timer: sw,
-          dueMs: xw
+          timer: dm,
+          dueMs: Um
         }
       }
-      prepareSend(ww) {
+      prepareSend(mm) {
         if (null !== this.sendTimer && (clearTimeout(this.sendTimer.timer), this.sendTimer = null), !this.sendEnabled) return null;
-        this.manifest.endedAtMs = Math.round((0, Tw.c)());
-        const dw = this.pendingItems(ww);
+        this.manifest.endedAtMs = Math.round((0, jm.c)());
+        const Hm = this.pendingItems(mm);
         return this.options.onSend({
           ...this.manifest,
-          games: dw.flatMap((ww => "games" === ww.list ? [ww.value] : []))
-        }), (0, jw.b)(this.requestBase(this.manifest.endedAtMs), dw)
+          games: Hm.flatMap((mm => "games" === mm.list ? [mm.value] : []))
+        }), (0, zm.e)(this.requestBase(this.manifest.endedAtMs), Hm)
       }
-      requestBase(ww) {
+      requestBase(mm) {
         const {
-          recordingId: dw,
-          startedAtMs: xw,
-          still: sw
+          recordingId: Hm,
+          startedAtMs: Um,
+          still: dm
         } = this.manifest;
         return {
           uploadToken: this.uploadToken,
           manifest: {
-            recordingId: dw,
-            startedAtMs: xw,
-            endedAtMs: ww,
+            recordingId: Hm,
+            startedAtMs: Um,
+            endedAtMs: mm,
             videoSegments: [],
             telemetrySegments: [],
             games: [],
-            ...void 0 === sw ? {} : {
-              still: sw
+            ...void 0 === dm ? {} : {
+              still: dm
             }
           },
           creatorGrants: [],
@@ -561,212 +561,212 @@ export const modules = {
           } : {}
         }
       }
-      pendingItems(ww) {
-        const dw = [];
-        for (const sw of this.creatorGrants.values()) this.ackedGrants.has(sw) || dw.push({
+      pendingItems(mm) {
+        const Hm = [];
+        for (const dm of this.creatorGrants.values()) this.ackedGrants.has(dm) || Hm.push({
           list: "creatorGrants",
-          value: sw,
+          value: dm,
           ack: () => {
-            this.ackedGrants.add(sw)
+            this.ackedGrants.add(dm)
           }
         });
-        for (const sw of this.manifest.games) {
-          const ww = JSON.stringify(sw);
-          this.ackedGames.get(sw) !== ww && dw.push({
+        for (const dm of this.manifest.games) {
+          const mm = JSON.stringify(dm);
+          this.ackedGames.get(dm) !== mm && Hm.push({
             list: "games",
             value: {
-              ...sw
+              ...dm
             },
             ack: () => {
-              this.ackedGames.set(sw, ww)
+              this.ackedGames.set(dm, mm)
             }
           })
         }
-        for (const sw of this.manifest.videoSegments) this.ackedVideo.get(sw.sequence) !== sw && dw.push({
+        for (const dm of this.manifest.videoSegments) this.ackedVideo.get(dm.sequence) !== dm && Hm.push({
           list: "videoSegments",
-          value: sw,
-          ack: ww => {
-            this.ackedVideo.set(sw.sequence, sw), ww && this.options.onListed({
+          value: dm,
+          ack: mm => {
+            this.ackedVideo.set(dm.sequence, dm), mm && this.options.onListed({
               list: "videoSegments",
-              value: sw
+              value: dm
             })
           }
         });
-        const xw = new Set;
-        for (const sw of this.manifest.telemetrySegments) xw.add(sw.sequence), this.ackedTelemetry.has(sw) || dw.push({
+        const Um = new Set;
+        for (const dm of this.manifest.telemetrySegments) Um.add(dm.sequence), this.ackedTelemetry.has(dm) || Hm.push({
           list: "telemetrySegments",
-          value: sw,
-          ack: ww => {
-            this.ackedTelemetry.add(sw), ww && this.options.onListed({
+          value: dm,
+          ack: mm => {
+            this.ackedTelemetry.add(dm), mm && this.options.onListed({
               list: "telemetrySegments",
-              value: sw
+              value: dm
             })
           }
         });
-        for (const sw of this.pendingDom) dw.push({
+        for (const dm of this.pendingDom) Hm.push({
           list: "domSegments",
-          value: sw,
-          ack: ww => {
-            this.pendingDom.delete(sw), ww && this.options.onListed({
+          value: dm,
+          ack: mm => {
+            this.pendingDom.delete(dm), mm && this.options.onListed({
               list: "domSegments",
-              value: sw
+              value: dm
             })
           }
         });
-        for (const sw of rw([], ww)) xw.has(sw.sequence) || dw.push({
+        for (const dm of em([], mm)) Um.has(dm.sequence) || Hm.push({
           list: "telemetrySegments",
-          value: sw,
+          value: dm,
           ack: () => {}
         });
-        return dw
+        return Hm
       }
     }
 
-    function rw(ww, dw) {
-      const xw = [...ww];
-      for (const sw of dw) xw.some((ww => ww.sequence === sw.sequence)) || xw.push({
-        sequence: sw.sequence,
-        startMs: Math.round(sw.startMs),
-        endMs: Math.round(sw.endMs)
+    function em(mm, Hm) {
+      const Um = [...mm];
+      for (const dm of Hm) Um.some((mm => mm.sequence === dm.sequence)) || Um.push({
+        sequence: dm.sequence,
+        startMs: Math.round(dm.startMs),
+        endMs: Math.round(dm.endMs)
       });
-      return xw
+      return Um
     }
-    class lw {
-      constructor(ww, dw, xw, sw) {
-        this.manifest = ww, this.uploader = dw, this.journal = xw, this.leaving = sw
+    class Sm {
+      constructor(mm, Hm, Um, dm) {
+        this.manifest = mm, this.uploader = Hm, this.journal = Um, this.leaving = dm
       }
-      takes(ww) {
-        return this.leaving() && ww <= Jw.c
+      takes(mm) {
+        return this.leaving() && mm <= Xm.c
       }
-      send(ww, dw) {
-        var xw;
-        const sw = this.uploader.takeSequence("dom"),
+      send(mm, Hm) {
+        var Um;
+        const dm = this.uploader.takeSequence("dom"),
           {
-            chunk: Kw
-          } = ww.meta;
-        null === (xw = this.journal) || void 0 === xw || xw.domQueued(sw, ww.bytes, Kw, dw);
-        const ow = this.manifest.requestBase(Math.max(Math.round((0, Tw.c)()), Kw.endMs)),
-          vw = {
-            ...ow,
+            chunk: xm
+          } = mm.meta;
+        null === (Um = this.journal) || void 0 === Um || Um.domQueued(dm, mm.bytes, xm, Hm);
+        const Am = this.manifest.requestBase(Math.max(Math.round((0, jm.c)()), xm.endMs)),
+          Dm = {
+            ...Am,
             manifest: {
-              ...ow.manifest,
+              ...Am.manifest,
               domSegments: [{
-                sequence: sw,
-                ...Kw
+                sequence: dm,
+                ...xm
               }]
             },
-            domChunks: [(0, pw.h)(new Uint8Array(ww.bytes))]
+            domChunks: [(0, tm.h)(new Uint8Array(mm.bytes))]
           };
-        (0, Aw.d)(hw(), vw).then((dw => {
-          var xw;
-          "uploaded" === dw ? null === (xw = this.journal) || void 0 === xw || xw.domSettled(sw) : this.uploader.enqueue({
-            ...ww,
-            sequence: sw
+        (0, om.e)(Jm(), Dm).then((Hm => {
+          var Um;
+          "uploaded" === Hm ? null === (Um = this.journal) || void 0 === Um || Um.domSettled(dm) : this.uploader.enqueue({
+            ...mm,
+            sequence: dm
           })
         }))
       }
     }
-    var kw = xw(6423),
-      Qw = xw(106),
-      Rw = xw(113),
-      zw = xw(30),
-      ew = xw(7896);
-    const Gw = {
+    var rm = Um(6444),
+      gm = Um(92),
+      ym = Um(106),
+      Em = Um(25),
+      Vm = Um(7927);
+    const Wm = {
       logStats: !1
     };
 
-    function Fw(ww) {
-      const dw = zw.k.getItem(ww);
-      return "number" === typeof dw && Number.isFinite(dw) ? dw : null
+    function Om(mm) {
+      const Hm = Em.f.getItem(mm);
+      return "number" === typeof Hm && Number.isFinite(Hm) ? Hm : null
     }
 
-    function Zw(ww, dw, xw, sw) {
-      const Kw = zw.k.getItem(ww);
-      return Kw === dw ? [(0, Qw.getOperatingSystem)()] : Kw === xw ? [] : sw
+    function fm(mm, Hm, Um, dm) {
+      const xm = Em.f.getItem(mm);
+      return xm === Hm ? [(0, gm.getOperatingSystem)()] : xm === Um ? [] : dm
     }
 
-    function Xw(ww) {
-      const dw = zw.k.getItem("replayGrab");
-      return "stream" === dw ? [(0, kw.c)()] : "videoFrame" === dw || "bitmap" === dw ? [] : ww
+    function Gm(mm) {
+      const Hm = Em.f.getItem("replayGrab");
+      return "stream" === Hm ? [(0, rm.c)()] : "videoFrame" === Hm || "bitmap" === Hm ? [] : mm
     }
-    var Bw = xw(39849),
-      Lw = xw(1600),
-      gw = xw(43300),
-      wd = xw(43306);
+    var wm = Um(39991),
+      Ym = Um(1493),
+      im = Um(43601),
+      mH = Um(43607);
 
-    function dd(ww) {
-      return `replayJoiner/${ww}`
+    function HH(mm) {
+      return `replayJoiner/${mm}`
     }
-    class xd {
-      constructor(ww) {
-        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aw.e;
-        this.baseUrl = ww, this.keepalive = dw
+    class UH {
+      constructor(mm) {
+        let Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nm.g;
+        this.baseUrl = mm, this.keepalive = Hm
       }
-      postPart(ww, dw) {
-        const xw = (0, gw.e)(ww, dw),
-          sw = Bw.l + (0, Bw.r)(xw.size);
-        return this.post(Bw.g, xw, xw.size, sw, ww.sequence)
+      postPart(mm, Hm) {
+        const Um = (0, im.f)(mm, Hm),
+          dm = wm.r + (0, wm.y)(Um.size);
+        return this.post(wm.g, Um, Um.size, dm, mm.sequence)
       }
-      finish(ww) {
-        const dw = JSON.stringify(ww);
-        return this.post(Bw.e, dw, (0, aw.h)(dw), 2 * Bw.l, ww.sequence)
+      finish(mm) {
+        const Hm = JSON.stringify(mm);
+        return this.post(wm.b, Hm, (0, nm.j)(Hm), 2 * wm.r, mm.sequence)
       }
-      release(ww) {
-        return !this.keepalive.isInFlight(dd(ww.sequence)) && this.keepalive.sendBeacon(`${this.baseUrl}${Bw.i}`, JSON.stringify(ww))
+      release(mm) {
+        return !this.keepalive.isInFlight(HH(mm.sequence)) && this.keepalive.sendBeacon(`${this.baseUrl}${wm.n}`, JSON.stringify(mm))
       }
-      async post(ww, dw, xw, sw, Kw) {
-        const ow = `${this.baseUrl}${ww}`,
-          vw = {
+      async post(mm, Hm, Um, dm, xm) {
+        const Am = `${this.baseUrl}${mm}`,
+          Dm = {
             method: "POST",
             headers: {
               "Content-Type": "text/plain"
             },
-            body: dw,
-            signal: (0, Lw.q)(sw)
+            body: Hm,
+            signal: (0, Ym.D)(dm)
           },
-          Ow = xw <= aw.c ? await this.keepalive.fetch(ow, vw, xw, dd(Kw)) : await fetch(ow, vw);
-        if (!Ow.ok) throw new wd.d(`Part joiner ${ww} failed with ${Ow.status}`, Ow.status);
-        return await Ow.json()
+          Bm = Um <= nm.c ? await this.keepalive.fetch(Am, Dm, Um, HH(xm)) : await fetch(Am, Dm);
+        if (!Bm.ok) throw new mH.b(`Part joiner ${mm} failed with ${Bm.status}`, Bm.status);
+        return await Bm.json()
       }
     }
 
-    function sd(ww) {
+    function dH(mm) {
       return {
-        releaseUrl: `${ww.url}${Bw.i}`,
-        token: ww.token,
+        releaseUrl: `${mm.url}${wm.n}`,
+        token: mm.token,
         relay: {
-          url: `${ww.url}${Bw.h}`,
-          maxBytes: Bw.f
+          url: `${mm.url}${wm.j}`,
+          maxBytes: wm.e
         }
       }
     }
-    var Kd = xw(7910);
+    var xH = Um(7933);
 
-    function od(ww) {
+    function AH(mm) {
       return {
-        ...ww,
+        ...mm,
         videoSegments: [],
         telemetrySegments: [],
-        games: ww.games.map((ww => ({
-          ...ww
+        games: mm.games.map((mm => ({
+          ...mm
         })))
       }
     }
-    class vd {
-      constructor(ww, dw, xw, sw) {
-        var Kw;
-        this.journal = ww, this.record = void 0, this.landedVideo = new Map, this.record = {
-          recordingId: dw.recordingId,
-          uploadToken: dw.uploadToken,
-          expiresAtMs: dw.expiresAtMs,
+    class DH {
+      constructor(mm, Hm, Um, dm) {
+        var xm;
+        this.journal = mm, this.record = void 0, this.landedVideo = new Map, this.record = {
+          recordingId: Hm.recordingId,
+          uploadToken: Hm.uploadToken,
+          expiresAtMs: Hm.expiresAtMs,
           nextVideoSequence: 0,
-          manifest: od(xw),
-          endpoints: sw,
-          lateUploadUntilMs: dw.expiresAtMs + Jw.g,
-          ...void 0 === dw.partJoiner ? {} : {
-            partJoiner: sd(dw.partJoiner)
+          manifest: AH(Um),
+          endpoints: dm,
+          lateUploadUntilMs: Hm.expiresAtMs + Xm.g,
+          ...void 0 === Hm.partJoiner ? {} : {
+            partJoiner: dH(Hm.partJoiner)
           }
-        }, null === (Kw = navigator.locks) || void 0 === Kw || Kw.request((0, Kd.u)(dw.recordingId), (() => new Promise((() => {})))), this.putRecording()
+        }, null === (xm = navigator.locks) || void 0 === xm || xm.request((0, xH.t)(Hm.recordingId), (() => new Promise((() => {})))), this.putRecording()
       }
       get recordingId() {
         return this.record.recordingId
@@ -774,91 +774,91 @@ export const modules = {
       get working() {
         return this.journal.working
       }
-      manifestSent(ww) {
-        this.record.manifest = od(ww), this.putRecording()
+      manifestSent(mm) {
+        this.record.manifest = AH(mm), this.putRecording()
       }
-      videoQueued(ww, dw) {
-        this.record.nextVideoSequence = Math.max(this.record.nextVideoSequence, dw + 1), this.setMarker(), this.journal.putVideoSequence(this.snapshot(), ww, dw)
+      videoQueued(mm, Hm) {
+        this.record.nextVideoSequence = Math.max(this.record.nextVideoSequence, Hm + 1), this.setMarker(), this.journal.putVideoSequence(this.snapshot(), mm, Hm)
       }
-      videoPartLanded(ww, dw, xw) {
-        this.landedVideo.set(ww, {
-          segmentId: ww,
-          ...dw
+      videoPartLanded(mm, Hm, Um) {
+        this.landedVideo.set(mm, {
+          segmentId: mm,
+          ...Hm
         }), this.putRecording(), this.journal.putVideoProgress({
           recordingId: this.record.recordingId,
-          segmentId: ww,
-          ...dw
-        }, xw)
+          segmentId: mm,
+          ...Hm
+        }, Um)
       }
-      telemetryQueued(ww, dw, xw, sw) {
+      telemetryQueued(mm, Hm, Um, dm) {
         this.journal.putTelemetry({
           recordingId: this.record.recordingId,
-          sequence: ww,
-          startMs: xw,
-          endMs: sw,
-          bytes: dw
+          sequence: mm,
+          startMs: Um,
+          endMs: dm,
+          bytes: Hm
         })
       }
-      videoUploaded(ww) {
-        this.journal.removeVideoChunks(this.record.recordingId, ww)
+      videoUploaded(mm) {
+        this.journal.removeVideoChunks(this.record.recordingId, mm)
       }
-      videoSettled(ww) {
-        this.landedVideo.delete(ww), this.journal.removeVideo(this.record.recordingId, ww)
+      videoSettled(mm) {
+        this.landedVideo.delete(mm), this.journal.removeVideo(this.record.recordingId, mm)
       }
-      telemetryLanded(ww, dw, xw, sw) {
+      telemetryLanded(mm, Hm, Um, dm) {
         this.journal.putTelemetry({
           recordingId: this.record.recordingId,
-          sequence: ww,
-          startMs: xw,
-          endMs: sw,
-          bytes: dw,
+          sequence: mm,
+          startMs: Um,
+          endMs: dm,
+          bytes: Hm,
           landed: !0
         })
       }
-      telemetrySettled(ww) {
-        this.journal.removeTelemetry(this.record.recordingId, ww)
+      telemetrySettled(mm) {
+        this.journal.removeTelemetry(this.record.recordingId, mm)
       }
-      domQueued(ww, dw, xw, sw) {
-        var Kw;
-        this.record.nextDomSequence = Math.max(null !== (Kw = this.record.nextDomSequence) && void 0 !== Kw ? Kw : 0, ww + 1), this.setMarker(), this.journal.queueDom(this.snapshot(), {
+      domQueued(mm, Hm, Um, dm) {
+        var xm;
+        this.record.nextDomSequence = Math.max(null !== (xm = this.record.nextDomSequence) && void 0 !== xm ? xm : 0, mm + 1), this.setMarker(), this.journal.queueDom(this.snapshot(), {
           recordingId: this.record.recordingId,
-          sequence: ww,
-          chunk: xw,
-          bytes: dw
-        }, sw)
+          sequence: mm,
+          chunk: Um,
+          bytes: Hm
+        }, dm)
       }
-      domTail(ww) {
+      domTail(mm) {
         this.journal.putDomTail({
           recordingId: this.record.recordingId,
-          ...ww
+          ...mm
         })
       }
-      domTailDropped(ww) {
-        this.journal.removeDomTail(this.record.recordingId, ww)
+      domTailDropped(mm) {
+        this.journal.removeDomTail(this.record.recordingId, mm)
       }
-      domLanded(ww, dw) {
+      domLanded(mm, Hm) {
         this.journal.putDom({
           recordingId: this.record.recordingId,
-          sequence: ww,
-          chunk: dw,
+          sequence: mm,
+          chunk: Hm,
           bytes: null
         })
       }
-      domSettled(ww) {
-        this.journal.removeDom(this.record.recordingId, ww)
+      domSettled(mm) {
+        this.journal.removeDom(this.record.recordingId, mm)
       }
-      timelineQueued(ww) {
+      timelineQueued(mm) {
         this.journal.putTimeline({
           recordingId: this.record.recordingId,
-          uuid: ww.uuid,
-          event: ww
+          uuid: mm.uuid,
+          event: mm
         })
       }
-      timelineSettled(ww) {
-        this.journal.removeTimeline(this.record.recordingId, ww)
+      timelineSettled(mm) {
+        this.journal.removeTimeline(this.record.recordingId, mm)
       }
       setMarker() {
-        zw.k.setItem(Kd.n, !0)
+        Em.f.setItem(xH.n, !0)
       }
       putRecording() {
         this.setMarker(), this.journal.putRecording(this.snapshot())
@@ -870,37 +870,37 @@ export const modules = {
         }
       }
     }
-    class Od {
-      constructor(ww) {
-        this.deps = ww, this.pageHiding = !1, this.exitFlushedAtMs = -1 / 0
+    class BH {
+      constructor(mm) {
+        this.deps = mm, this.pageHiding = !1, this.exitFlushedAtMs = -1 / 0
       }
       get isHiding() {
         return this.pageHiding
       }
-      listen(ww) {
+      listen(mm) {
         document.addEventListener("visibilitychange", (() => {
-          const ww = document.hidden;
-          this.deps.writeEvent(ww ? "hidden" : "visible"), this.deps.postToWorker({
+          const mm = document.hidden;
+          this.deps.writeEvent(mm ? "hidden" : "visible"), this.deps.postToWorker({
             type: "hidden",
-            hidden: ww
-          }), ww ? (this.flushTelemetryOnExit(), this.deps.stills.upload(), this.deps.manifest.send(this.uploadingTelemetry()), this.deps.cutPageRecording()) : this.exitFlushedAtMs = -1 / 0
+            hidden: mm
+          }), mm ? (this.flushTelemetryOnExit(), this.deps.stills.upload(), this.deps.manifest.send(this.uploadingTelemetry()), this.deps.cutPageRecording()) : this.exitFlushedAtMs = -1 / 0
         }), {
-          signal: ww
+          signal: mm
         }), window.addEventListener("pageshow", (() => {
           this.pageHiding = !1
         }), {
-          signal: ww
-        }), window.addEventListener("pagehide", (ww => {
+          signal: mm
+        }), window.addEventListener("pagehide", (mm => {
           this.pageHiding = !0, this.deps.postToWorker({
             type: "flush"
-          }), this.flushTelemetryOnExit(), this.deps.cutPageRecording(), this.deps.stills.beacon(), this.sendManifest(), ww.persisted || this.deps.releaseJoined()
+          }), this.flushTelemetryOnExit(), this.deps.cutPageRecording(), this.deps.stills.beacon(), this.sendManifest(), mm.persisted || this.deps.releaseJoined()
         }), {
-          signal: ww
+          signal: mm
         })
       }
       flushTelemetryOnExit() {
-        const ww = performance.now();
-        ww - this.exitFlushedAtMs > 1e3 && (this.deps.flushTelemetry(), this.exitFlushedAtMs = ww)
+        const mm = performance.now();
+        mm - this.exitFlushedAtMs > 1e3 && (this.deps.flushTelemetry(), this.exitFlushedAtMs = mm)
       }
       sendManifest() {
         this.pageHiding ? this.deps.manifest.sendFinal(this.uploadingTelemetry()) : this.deps.manifest.send()
@@ -909,51 +909,51 @@ export const modules = {
         this.pageHiding ? this.sendManifest() : this.deps.isStopped() ? this.deps.manifest.send(this.uploadingTelemetry()) : document.hidden && this.deps.manifest.sendShortly((() => this.uploadingTelemetry()))
       }
       uploadingTelemetry() {
-        return this.deps.queuedUploads().flatMap((ww => {
+        return this.deps.queuedUploads().flatMap((mm => {
           let {
-            sequence: dw,
-            meta: xw
-          } = ww;
-          return "telemetry" === xw.type ? [{
-            sequence: dw,
-            startMs: xw.startMs,
-            endMs: xw.endMs
+            sequence: Hm,
+            meta: Um
+          } = mm;
+          return "telemetry" === Um.type ? [{
+            sequence: Hm,
+            startMs: Um.startMs,
+            endMs: Um.endMs
           }] : []
         }))
       }
     }
-    var Wd = xw(42081),
-      Sd = xw.n(Wd);
+    var PH = Um(42325),
+      LH = Um.n(PH);
 
-    function Cd() {
-      return Sd()('/*! For license information please see sessionReplayVideo.worker.49c95164.worker.js.LICENSE.txt */\n(()=>{var ww={13:()=>{}},dw={};function xw(sw){var Kw=dw[sw];if(void 0!==Kw)return Kw.exports;var ow=dw[sw]={exports:{}};return ww[sw](ow,ow.exports,xw),ow.exports}(()=>{var ww,dw=Object.getPrototypeOf?ww=>Object.getPrototypeOf(ww):ww=>ww.__proto__;xw.t=function(sw,Kw){if(1&Kw&&(sw=this(sw)),8&Kw)return sw;if("object"===typeof sw&&sw){if(4&Kw&&sw.__esModule)return sw;if(16&Kw&&"function"===typeof sw.then)return sw}var ow=Object.create(null);xw.r(ow);var vw={};ww=ww||[null,dw({}),dw([]),dw(dw)];for(var Ow=2&Kw&&sw;"object"==typeof Ow&&!~ww.indexOf(Ow);Ow=dw(Ow))Object.getOwnPropertyNames(Ow).forEach((ww=>vw[ww]=()=>sw[ww]));return vw.default=()=>sw,xw.d(ow,vw),ow}})(),xw.d=(ww,dw)=>{for(var sw in dw)xw.o(dw,sw)&&!xw.o(ww,sw)&&Object.defineProperty(ww,sw,{enumerable:!0,get:dw[sw]})},xw.o=(ww,dw)=>Object.prototype.hasOwnProperty.call(ww,dw),xw.r=ww=>{"undefined"!==typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(ww,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(ww,"__esModule",{value:!0})};let sw=Date.now()-performance.now();function Kw(){const ww=performance.now(),dw=Date.now();return Math.abs(dw-(ww+sw))>20&&(sw=dw-ww),ww+sw}class ow{constructor(){this.offsetMs=1/0}get epochOffsetMs(){return this.offsetMs}noteArrival(ww){const dw=Kw()-ww;(dw<this.offsetMs||dw-this.offsetMs>1e3)&&(this.offsetMs=dw)}recordingMs(ww){return ww/1e3+this.offsetMs}}const vw=[66,88,70,80];function Ow(ww){return 8+ww}function Ww(ww){const dw=new Uint8Array(function(ww){return ww.reduce(((ww,dw)=>ww+Ow(dw.bytes.byteLength)),9)}(ww)),xw=new DataView(dw.buffer);dw.set(vw,0),xw.setUint8(4,1),xw.setUint32(5,ww.length,!0);let sw=9,Kw=9+8*ww.length;for(const ow of ww)xw.setUint32(sw,Math.max(0,Math.round(ow.offsetMs)),!0),xw.setUint32(sw+4,ow.bytes.byteLength,!0),dw.set(new Uint8Array(ow.bytes),Kw),sw+=8,Kw+=ow.bytes.byteLength;return dw.buffer}const Sw=[...[.7,.6,.5,.42,.35].map((ww=>({width:640,quality:ww}))),{width:480,quality:.35},{width:360,quality:.35}],Cw=[{width:320,quality:.5},{width:320,quality:.35},{width:240,quality:.35},{width:160,quality:.35}];function Hw(){return new bw(Sw,28e3)}class bw{constructor(ww,dw){this.steps=ww,this.targetBytes=dw,this.index=0}get step(){return this.steps[this.index]}record(ww){ww>this.targetBytes?this.index=Math.min(this.index+1,this.steps.length-1):ww<.6*this.targetBytes&&(this.index=Math.max(this.index-1,0))}}class mw{constructor(ww){this.post=ww,this.full=Hw(),this.small=new bw(Cw,6144),this.lastTimestampUs=-1/0,this.encoding=!1,this.failed=!1}offer(ww,dw){if(this.due(ww.timestamp))try{this.start(Dw(ww,ww.displayWidth,ww.displayHeight,this.full.step.width),null,dw)}catch(xw){this.fail(xw)}}offerEncoded(ww,dw,xw,sw){if(this.due(xw))try{this.start(ww,dw.slice(0),sw)}catch(Kw){this.fail(Kw)}}due(ww){return!(this.failed||this.encoding||ww-this.lastTimestampUs<2e6)&&(this.lastTimestampUs=ww,!0)}start(ww,dw,xw){const sw=Dw(ww,ww.width,ww.height,this.small.step.width);this.encoding=!0,this.encode(ww,dw,sw,xw).finally((()=>{this.encoding=!1}))}async encode(ww,dw,xw,sw){try{const[Kw,ow]=await Promise.all([null!==dw&&void 0!==dw?dw:this.encodeFull(ww),xw.convertToBlob({type:"image/jpeg",quality:this.small.step.quality})]);this.small.record(ow.size);const vw=ow.size<=8192?await ow.arrayBuffer():null;this.post({type:"still",bytes:Kw,small:vw,atMs:sw},null===vw?[Kw]:[Kw,vw])}catch(Kw){this.fail(Kw)}}async encodeFull(ww){const dw=await ww.convertToBlob({type:"image/jpeg",quality:this.full.step.quality});return this.full.record(dw.size),dw.arrayBuffer()}fail(ww){this.failed=!0,console.warn("Session replay couldn\'t encode a still; recording without one.",ww)}}function Dw(ww,dw,xw,sw){const Kw=Math.min(sw,dw),ow=Math.max(1,Math.round(xw*Kw/dw)),vw=new OffscreenCanvas(Kw,ow),Ow=vw.getContext("2d");if(null===Ow)throw new Error("no 2D context");return Ow.drawImage(ww,0,0,Kw,ow),vw}class Yw{constructor(ww,dw){this.plan=ww,this.post=dw,this.ladder=Hw(),this.clock=new ow,this.still=void 0,this.pack=null,this.nextJournalId=0,this.generation=0,this.encoding=!1,this.hidden=!1,this.stopped=!1,this.still=new mw(dw)}handleFrame(ww,dw,xw){if(this.clock.noteArrival(dw/1e3),this.stopped||this.encoding||this.hidden)return void ww.close();const sw=this.clock.recordingMs(dw),Kw=this.pack,ow=null===Kw||this.endsPack(Kw,sw)?this.ladder.step.width:Kw.maxWidth;let vw;try{if(vw=Dw(ww,ww.width,ww.height,ow),function(ww){const dw=Dw(ww,ww.width,ww.height,16),xw=dw.getContext("2d");if(null===xw)return!1;const{data:sw}=xw.getImageData(0,0,dw.width,dw.height);for(let Kw=0;Kw<sw.length;Kw+=4)if(0!==sw[Kw]||0!==sw[Kw+1]||0!==sw[Kw+2])return!1;return!0}(vw))return void(null!==Kw&&this.endsPack(Kw,sw)&&this.flush())}catch(Ow){return void this.fail(Ow)}finally{ww.close()}this.encoding=!0,this.encode(vw,{atMs:sw,timestampUs:dw,maxWidth:ow,generation:this.generation},xw).finally((()=>{this.encoding=!1}))}setHidden(ww){this.hidden=ww,ww&&this.flush()}flush(){this.generation++;const ww=this.pack;if(this.pack=null,null===ww||0===ww.frames.length)return;const dw=this.nextJournalId++,xw=Ww(ww.frames);this.post({type:"videoSegmentOpened",journalId:dw}),this.post({type:"videoPart",journalId:dw,index:0,bytes:xw,meta:{startMs:ww.startMs,endMs:ww.lastMs+ww.frameMs,width:ww.width,height:ww.height,codec:"jpeg"},completeUntilUs:ww.lastUs,completeUntilIndex:null},[xw]),this.post({type:"videoSegmentClosed",journalId:dw,parts:1})}endsPack(ww,dw){return dw-ww.startMs>=this.plan.segmentDurationMs||ww.frames.length>=this.plan.maxFrames}async encode(ww,dw,xw){try{const sw=await ww.convertToBlob({type:"image/jpeg",quality:this.ladder.step.quality});dw.maxWidth===this.ladder.step.width&&this.ladder.record(sw.size);const Kw=await sw.arrayBuffer();if(this.stopped)return;null===xw||this.hidden||dw.generation!==this.generation?null===xw&&null!==this.pack&&this.endsPack(this.pack,dw.atMs)&&this.flush():this.add(Kw,dw,xw,ww),this.still.offerEncoded(ww,Kw,dw.timestampUs,dw.atMs)}catch(sw){this.fail(sw)}}add(ww,dw,xw,sw){var Kw;let{atMs:ow,timestampUs:vw,maxWidth:Ww}=dw;const Sw=Ow(ww.byteLength),Cw=this.pack;if(null!==Cw&&(Cw.width!==sw.width||Cw.height!==sw.height||this.endsPack(Cw,ow)||Cw.bytes+Sw>this.plan.maxBytes)&&this.flush(),9+Sw>this.plan.maxBytes)return;const Hw=null!==(Kw=this.pack)&&void 0!==Kw?Kw:{startMs:ow,lastMs:ow,lastUs:vw,frameMs:0,maxWidth:Ww,width:sw.width,height:sw.height,bytes:9,frames:[]};Hw.frames.push({offsetMs:ow-Hw.startMs,bytes:ww}),Hw.bytes+=Sw,Hw.lastMs=ow,Hw.lastUs=vw,Hw.frameMs=1e3/xw,this.pack=Hw}fail(ww){this.stopped||(this.stopped=!0,this.flush(),this.post({type:"videoUnavailable",reason:`stills couldn\'t encode: ${ww instanceof Error?ww.message:String(ww)}`}))}}const tw="bloxdSessionReplayTails";const Mw=["recordings","videoHeaders","videoChunks","videoSequences","videoProgress","telemetry","dom","domTail","timeline"];function nw(ww){return new Promise(((dw,xw)=>{ww.onsuccess=()=>{dw(ww.result)},ww.onerror=()=>{xw(ww.error)}}))}function Vw(ww){return new Promise(((dw,xw)=>{ww.oncomplete=()=>{dw()},ww.onerror=()=>{xw(ww.error)},ww.onabort=()=>{var dw;xw(null!==(dw=ww.error)&&void 0!==dw?dw:new Error("IndexedDB transaction aborted"))}}))}function Iw(ww){return IDBKeyRange.bound([ww],[ww,[]])}function Nw(ww,dw){return IDBKeyRange.bound([ww,dw],[ww,dw,[]])}class Pw{constructor(){this.db=null,this.opening=null,this.failed=!1,this.tailRecordings=new Set}get working(){return!this.failed}static get supported(){try{return"undefined"!==typeof indexedDB}catch{return!1}}putRecording(ww){this.write(["recordings"],(dw=>{dw.objectStore("recordings").put(ww)}))}putVideoSequence(ww,dw,xw){this.write(["recordings","videoSequences"],(sw=>{sw.objectStore("recordings").put(ww),sw.objectStore("videoSequences").put({recordingId:ww.recordingId,segmentId:dw,sequence:xw})}))}appendVideo(ww,dw){this.write(["videoHeaders","videoChunks"],(xw=>{xw.objectStore("videoHeaders").put(ww);const sw=xw.objectStore("videoChunks");for(const ww of dw)sw.put(ww)}))}putVideoProgress(ww,dw){this.write(["videoProgress","videoChunks"],(xw=>{if(xw.objectStore("videoProgress").put(ww),dw>0){const{recordingId:sw,segmentId:Kw}=ww;xw.objectStore("videoChunks").delete(IDBKeyRange.bound([sw,Kw,0],[sw,Kw,dw],!1,!0))}}))}removeVideoChunks(ww,dw){this.write(["videoChunks"],(xw=>{xw.objectStore("videoChunks").delete(Nw(ww,dw))}))}removeVideo(ww,dw){this.write(["videoHeaders","videoChunks","videoSequences","videoProgress"],(xw=>{xw.objectStore("videoHeaders").delete([ww,dw]),xw.objectStore("videoChunks").delete(Nw(ww,dw)),xw.objectStore("videoSequences").delete([ww,dw]),xw.objectStore("videoProgress").delete([ww,dw])}))}putTelemetry(ww){this.write(["telemetry"],(dw=>{dw.objectStore("telemetry").put(ww)}))}removeTelemetry(ww,dw){this.write(["telemetry"],(xw=>{xw.objectStore("telemetry").delete([ww,dw])}))}putDom(ww){this.write(["dom"],(dw=>{dw.objectStore("dom").put(ww)}))}queueDom(ww,dw,xw){this.write(["recordings","dom","domTail"],(sw=>{sw.objectStore("recordings").put(ww),sw.objectStore("dom").put(dw),sw.objectStore("domTail").delete(Nw(dw.recordingId,xw))}),(sw=>{console.warn(`Session replay couldn\'t journal page recording chunk ${dw.sequence}; a closing tab may lose it.`,sw),this.write(["recordings","domTail"],(sw=>{sw.objectStore("recordings").put(ww),sw.objectStore("domTail").delete(Nw(dw.recordingId,xw))}))}))}putDomTail(ww){this.tailRecordings.add(ww.recordingId),this.write(["domTail"],(dw=>{dw.objectStore("domTail").put(ww)}))}removeDomTail(ww,dw){this.write(["domTail"],(xw=>{xw.objectStore("domTail").delete(Nw(ww,dw))}))}removeDom(ww,dw){this.write(["dom"],(xw=>{xw.objectStore("dom").delete([ww,dw])}))}putTimeline(ww){this.write(["timeline"],(dw=>{dw.objectStore("timeline").put(ww)}))}removeTimeline(ww,dw){0!==dw.length&&this.write(["timeline"],(xw=>{const sw=xw.objectStore("timeline");for(const Kw of dw)sw.delete([ww,Kw])}))}async listRecordings(){const ww=await this.open();return await nw(ww.transaction("recordings","readonly").objectStore("recordings").getAll())}async read(ww){const dw=(await this.open()).transaction(["videoHeaders","videoChunks","videoSequences","videoProgress","telemetry","dom","domTail","timeline"],"readonly"),xw=Iw(ww.recordingId),sw=ww=>nw(dw.objectStore(ww).getAll(xw)),[Kw,ow,vw,Ow,Ww,Sw,Cw,Hw]=await Promise.all([sw("videoHeaders"),sw("videoChunks"),sw("videoSequences"),sw("videoProgress"),sw("telemetry"),sw("dom"),sw("domTail"),sw("timeline")]);return{recording:ww,telemetry:Ww,dom:Sw,domTails:Cw,timeline:Hw,video:Kw.map((ww=>{var dw,xw,sw;return{header:ww,sequence:null!==(dw=null===(xw=vw.find((dw=>dw.segmentId===ww.segmentId)))||void 0===xw?void 0:xw.sequence)&&void 0!==dw?dw:null,progress:null!==(sw=Ow.find((dw=>dw.segmentId===ww.segmentId)))&&void 0!==sw?sw:null,chunks:ow.filter((dw=>dw.segmentId===ww.segmentId))}}))}}async deleteRecording(ww){const dw=(await this.open()).transaction([...Mw],"readwrite");dw.objectStore("recordings").delete(ww);for(const xw of Mw.slice(1))dw.objectStore(xw).delete(Iw(ww));await Vw(dw)}async forgetSent(ww,dw){const xw=(await this.open()).transaction([...Mw],"readwrite"),{recordingId:sw}=ww;xw.objectStore("recordings").put(ww);for(const Kw of dw.videoSegmentIds)xw.objectStore("videoHeaders").delete([sw,Kw]),xw.objectStore("videoChunks").delete(Nw(sw,Kw)),xw.objectStore("videoSequences").delete([sw,Kw]),xw.objectStore("videoProgress").delete([sw,Kw]);for(const Kw of dw.telemetrySequences)xw.objectStore("telemetry").delete([sw,Kw]);for(const Kw of dw.domSequences)xw.objectStore("dom").delete([sw,Kw]);for(const Kw of dw.domTailChunks)xw.objectStore("domTail").delete(Nw(sw,Kw));for(const Kw of dw.timelineUuids)xw.objectStore("timeline").delete([sw,Kw]);await Vw(xw)}write(ww,dw){let xw=arguments.length>2&&void 0!==arguments[2]?arguments[2]:ww=>{this.fail(ww)};if(this.failed)return;const sw=sw=>{try{var Kw;const ow=sw.transaction(ww,"readwrite");dw(ow),null===(Kw=ow.commit)||void 0===Kw||Kw.call(ow),Vw(ow).catch(xw)}catch(ow){xw(ow)}};null===this.db?this.open().then(sw,(ww=>{this.fail(ww)})):sw(this.db)}fail(ww){this.failed||(this.failed=!0,console.warn("Session replay can\'t keep its upload journal; what a closing tab leaves unsent will be lost.",ww),this.dropTails())}dropTails(){if(null===this.db||0===this.tailRecordings.size)return;const ww=ww=>{console.warn("Session replay couldn\'t drop its page recording tails from its upload journal.",ww)};try{const dw=this.db.transaction(["domTail"],"readwrite");for(const ww of this.tailRecordings)dw.objectStore("domTail").delete(Iw(ww));Vw(dw).catch(ww)}catch(dw){ww(dw)}}open(){return this.opening??=new Promise(((ww,dw)=>{const xw=indexedDB.open(tw,5);xw.onupgradeneeded=ww=>{const dw=xw.result;ww.oldVersion<1&&(dw.createObjectStore("recordings",{keyPath:"recordingId"}),dw.createObjectStore("videoHeaders",{keyPath:["recordingId","segmentId"]}),dw.createObjectStore("videoChunks",{keyPath:["recordingId","segmentId","index"]}),dw.createObjectStore("videoSequences",{keyPath:["recordingId","segmentId"]}),dw.createObjectStore("telemetry",{keyPath:["recordingId","sequence"]})),ww.oldVersion<2&&dw.createObjectStore("videoProgress",{keyPath:["recordingId","segmentId"]}),ww.oldVersion<3&&dw.createObjectStore("dom",{keyPath:["recordingId","sequence"]}),ww.oldVersion<4&&dw.createObjectStore("domTail",{keyPath:["recordingId","chunkIndex","fromChar"]}),dw.createObjectStore("timeline",{keyPath:["recordingId","uuid"]})};let sw=!1;xw.onblocked=()=>{sw=!0,dw(new Error("An older tab holds the upload journal at an earlier version"))},xw.onsuccess=()=>{sw?xw.result.close():(this.db=xw.result,this.db.onversionchange=()=>{var ww;this.dropTails(),null===(ww=this.db)||void 0===ww||ww.close(),this.db=null,this.opening=null},ww(xw.result))},xw.onerror=()=>{dw(xw.error)}})),this.opening}}const yw=.56,Ew=[{fpsScale:1,areaScale:1},{fpsScale:2/3,areaScale:yw},{fpsScale:.5,areaScale:yw},{fpsScale:1/3,areaScale:yw},{fpsScale:1/6,areaScale:yw},{fpsScale:0,areaScale:yw}];function fw(ww,dw){const{maxFps:xw,maxMacroblocks:sw}=ww;return{maxFps:Math.max(Math.min(2,xw),Math.round(xw*dw.fpsScale)),maxMacroblocks:Math.max(Math.min(510,sw),Math.floor(sw*dw.areaScale))}}class Jw{constructor(){let ww=arguments.length>0&&void 0!==arguments[0]?arguments[0]:Ew.length-1;this.lowestLevel=ww,this.level=0,this.lastChangeMs=-1/0,this.healthySinceMs=null,this.firstSampleMs=null,this.gameStrugglingSinceMs=null,this.backpressureSinceMs=null,this.lastChangeReason="none",this.steppedDownForGameFps=!1}getLevel(){return Ew[this.level]}getLevelIndex(){return this.level}getLastChangeReason(){return this.lastChangeReason}restartWarmUp(){this.firstSampleMs=null,this.healthySinceMs=null,this.gameStrugglingSinceMs=null,this.backpressureSinceMs=null}update(ww){this.firstSampleMs??=ww.nowMs;const dw=null!==ww.pingMs&&ww.pingMs>300,xw=ww.nowMs-this.firstSampleMs>=3e4;xw&&(null!==ww.gameFps&&ww.gameFps<24||dw)?this.gameStrugglingSinceMs??=ww.nowMs:this.gameStrugglingSinceMs=null,xw&&ww.encoderBackpressureDrops>0?this.backpressureSinceMs??=ww.nowMs:this.backpressureSinceMs=null;const sw=null!==this.backpressureSinceMs&&ww.nowMs-this.backpressureSinceMs>=3e3,Kw=sw||null!==this.gameStrugglingSinceMs&&ww.nowMs-this.gameStrugglingSinceMs>=1e4,ow=this.steppedDownForGameFps?45:24,vw=0===ww.encoderBackpressureDrops&&!dw&&(null===ww.gameFps||ww.gameFps>=ow);return Kw?(this.healthySinceMs=null,this.level<this.lowestLevel&&ww.nowMs-this.lastChangeMs>=1e4&&(this.level++,this.lastChangeMs=ww.nowMs,this.lastChangeReason=sw?"encoderBackpressure":dw?"highPing":"lowGameFps",this.steppedDownForGameFps||="lowGameFps"===this.lastChangeReason,!0)):vw&&0!==this.level?(this.healthySinceMs??=ww.nowMs,ww.nowMs-this.healthySinceMs>=6e4&&(this.level--,this.lastChangeMs=ww.nowMs,this.lastChangeReason="recovered",this.healthySinceMs=null,this.steppedDownForGameFps&&=this.level>0,!0)):(this.healthySinceMs=null,!1)}}function pw(ww,dw){return ww.width===dw.width&&ww.height===dw.height}function Tw(ww){return Math.max(2,2*Math.floor(ww/2))}function Uw(ww){return Math.ceil(ww.width/16)*Math.ceil(ww.height/16)}function iw(ww,dw,xw){const sw=ww.bitrate*Uw(dw)/ww.maxMacroblocks;return xw*Math.min(ww.bitrate,Math.max(ww.minBitrate,sw/xw))}class aw{constructor(ww){this.intervalMs=void 0,this.nextDueMs=-1/0,this.intervalMs=1e3/ww}setMaxFps(ww){const dw=1e3/ww;this.nextDueMs+=dw-this.intervalMs,this.intervalMs=dw}shouldKeep(ww){return!(ww<this.nextDueMs-.25*this.intervalMs)&&(this.nextDueMs=ww-this.nextDueMs>this.intervalMs?ww+this.intervalMs:this.nextDueMs+this.intervalMs,!0)}reset(){this.nextDueMs=-1/0}}const Aw=["avc1.42001f","avc1.42e01f","avc1.4d001f","avc1.64001f"],jw=["variable","constant"],hw=["realtime","quality"],qw=["quality","realtime"];class uw{constructor(){this.canvas=null,this.context=null}scale(ww,dw){if(ww.displayWidth===dw.width&&ww.displayHeight===dw.height)return ww;return this.contextFor(dw).drawImage(ww,0,0,dw.width,dw.height),new VideoFrame(this.canvas,{timestamp:ww.timestamp,alpha:"discard"})}contextFor(ww){return null===this.canvas||null===this.context?(this.canvas=new OffscreenCanvas(ww.width,ww.height),this.context=this.canvas.getContext("2d",{alpha:!1})):this.canvas.width===ww.width&&this.canvas.height===ww.height||(this.canvas.width=ww.width,this.canvas.height=ww.height),this.context}}function rw(ww){if(!ww)throw new Error("Assertion failed.")}const lw=Math.PI/180,kw=(Math.PI,[1,0,0,0,1,0,0,0,1]),Qw=ww=>{const dw=ww*lw,xw=Math.round(Math.cos(dw)),sw=Math.round(Math.sin(dw));return[xw,sw,0,-sw,xw,0,0,0,1]},Rw=(ww,dw)=>[1,0,0,0,1,0,ww,dw,1],zw=(ww,dw)=>{const xw=new Array(9);for(let sw=0;sw<3;sw++)for(let Kw=0;Kw<3;Kw++)xw[3*sw+Kw]=ww[3*sw]*dw[Kw]+ww[3*sw+1]*dw[3+Kw]+ww[3*sw+2]*dw[6+Kw];return xw},ew=ww=>ww&&ww[ww.length-1],Gw=ww=>ww>=0&&ww<2**32,Fw=ww=>{let dw=0;for(;0===ww.readBits(1)&&dw<32;)dw++;if(dw>=32)throw new Error("Invalid exponential-Golomb code.");return(1<<dw)-1+ww.readBits(dw)},Zw=ww=>{const dw=Fw(ww);return 0===(1&dw)?-(dw>>1):dw+1>>1},Xw=ww=>ww.constructor===Uint8Array?ww:ArrayBuffer.isView(ww)?new Uint8Array(ww.buffer,ww.byteOffset,ww.byteLength):new Uint8Array(ww),Bw=ww=>ww.constructor===DataView?ww:ArrayBuffer.isView(ww)?new DataView(ww.buffer,ww.byteOffset,ww.byteLength):new DataView(ww),Lw="undefined"!==typeof globalThis.TextEncoder?globalThis.TextEncoder:class{constructor(){this.encoding="utf-8"}encode(){let ww=arguments.length>0&&void 0!==arguments[0]?arguments[0]:"";const dw=new Uint8Array(3*ww.length);let xw=0;for(let sw=0;sw<ww.length;sw++){let Kw=ww.charCodeAt(sw);if(Kw<128)dw[xw++]=Kw;else if(Kw<2048)dw[xw++]=192|Kw>>6,dw[xw++]=128|63&Kw;else if(Kw<55296||Kw>57343)dw[xw++]=224|Kw>>12,dw[xw++]=128|Kw>>6&63,dw[xw++]=128|63&Kw;else{const ow=sw+1<ww.length?ww.charCodeAt(sw+1):0;Kw<56320&&ow>=56320&&ow<=57343?(Kw=65536+(Kw-55296<<10)+(ow-56320),sw++,dw[xw++]=240|Kw>>18,dw[xw++]=128|Kw>>12&63,dw[xw++]=128|Kw>>6&63,dw[xw++]=128|63&Kw):(dw[xw++]=239,dw[xw++]=191,dw[xw++]=189)}}return dw.slice(0,xw)}},gw=("undefined"!==typeof globalThis.TextDecoder&&globalThis.TextDecoder,new Lw),wd={bt709:1,bt470bg:5,smpte170m:6,bt2020:9,smpte432:12},dd={bt709:1,smpte170m:6,linear:8,"iec61966-2-1":13,pq:16,hlg:18},xd={rgb:0,bt709:1,bt470bg:5,smpte170m:6,"bt2020-ncl":9},sd=ww=>!ww||null==ww.primaries&&null==ww.transfer&&null==ww.matrix&&null==ww.fullRange,Kd=ww=>ww instanceof ArrayBuffer||"undefined"!==typeof SharedArrayBuffer&&ww instanceof SharedArrayBuffer||ArrayBuffer.isView(ww);class od{constructor(){this.currentPromise=Promise.resolve(),this.pending=0}async acquire(){let ww;const dw=new Promise((dw=>{let xw=!1;ww=()=>{xw||(dw(),this.pending--,xw=!0)}})),xw=this.currentPromise;return this.currentPromise=dw,this.pending++,await xw,ww}}const vd=()=>{let ww,dw;return{promise:new Promise(((xw,sw)=>{ww=xw,dw=sw})),resolve:ww,reject:dw}},Od=ww=>{throw new Error(`Unexpected value: ${ww}`)},Wd=(ww,dw,xw,sw)=>{xw>>>=0,xw&=16777215,sw?(ww.setUint8(dw,255&xw),ww.setUint8(dw+1,xw>>>8&255),ww.setUint8(dw+2,xw>>>16&255)):(ww.setUint8(dw,xw>>>16&255),ww.setUint8(dw+1,xw>>>8&255),ww.setUint8(dw+2,255&xw))},Sd="und",Cd=ww=>{let dw=0;for(;0!==ww;)ww&=ww-1,dw++;return dw},Hd=/^[a-z]{3}$/,bd=1e6*(1+Number.EPSILON);const md=(async()=>{})().constructor,Dd=ww=>ww instanceof md||ww instanceof Promise||"function"===typeof ww?.then,Yd=function*(ww){for(const dw in ww){const xw=ww[dw];void 0!==xw&&(yield{key:dw,value:xw})}},td=ww=>"number"===typeof ww&&!Number.isNaN(ww),cd=ww=>{rw(Number.isInteger(ww.num)),rw(Number.isInteger(ww.den)),rw(0!==ww.den);let dw=Math.abs(ww.num),xw=Math.abs(ww.den);for(;0!==xw;){const ww=dw%xw;dw=xw,xw=ww}const sw=dw||1;return{num:ww.num/sw,den:ww.den/sw}};new Map,new Map;const Md=ww=>Array.isArray(ww)?ww:[ww];class nd{constructor(){this._listeners=new Map}on(ww,dw,xw){this._listeners.has(ww)||this._listeners.set(ww,new Set);const sw={fn:dw,once:xw?.once??!1};return this._listeners.get(ww).add(sw),()=>{this._listeners.get(ww)?.delete(sw)}}_emit(){for(var ww=arguments.length,dw=new Array(ww),xw=0;xw<ww;xw++)dw[xw]=arguments[xw];const[sw,Kw]=dw,ow=this._listeners.get(sw);if(ow)for(const Ow of ow){try{Ow.fn(Kw)}catch(vw){console.error(vw)}Ow.once&&ow.delete(Ow)}}}const Vd=ww=>null!==ww&&"object"===typeof ww&&Object.getPrototypeOf(ww)===Object.prototype&&Object.values(ww).every((ww=>"string"===typeof ww));class Id{constructor(ww,dw){if(this.data=ww,this.mimeType=dw,!(ww instanceof Uint8Array))throw new TypeError("data must be a Uint8Array.");if("string"!==typeof dw)throw new TypeError("mimeType must be a string.")}}class Nd{constructor(ww,dw,xw,sw){if(this.data=ww,this.mimeType=dw,this.name=xw,this.description=sw,!(ww instanceof Uint8Array))throw new TypeError("data must be a Uint8Array.");if(void 0!==dw&&"string"!==typeof dw)throw new TypeError("mimeType, when provided, must be a string.");if(void 0!==xw&&"string"!==typeof xw)throw new TypeError("name, when provided, must be a string.");if(void 0!==sw&&"string"!==typeof sw)throw new TypeError("description, when provided, must be a string.")}}class Pd{constructor(ww){this.bytes=ww,this.pos=0}seekToByte(ww){this.pos=8*ww}readBit(){const ww=Math.floor(this.pos/8),dw=this.bytes[ww]??0,xw=7-(7&this.pos),sw=(dw&1<<xw)>>xw;return this.pos++,sw}readBits(ww){if(1===ww)return this.readBit();let dw=0;for(let xw=0;xw<ww;xw++)dw<<=1,dw|=this.readBit();return dw}writeBits(ww,dw){const xw=this.pos+ww;for(let sw=this.pos;sw<xw;sw++){const ww=Math.floor(sw/8);let Kw=this.bytes[ww];const ow=7-(7&sw);Kw&=~(1<<ow),Kw|=(dw&1<<xw-sw-1)>>xw-sw-1<<ow,this.bytes[ww]=Kw}this.pos=xw}copyBits(ww,dw){let xw=0;for(;xw<ww-7;xw+=8)this.writeBits(8,dw.readBits(8));const sw=ww-xw;sw>0&&this.writeBits(sw,dw.readBits(sw))}readAlignedByte(){if(this.pos%8!==0)throw new Error("Bitstream is not byte-aligned.");const ww=this.pos/8,dw=this.bytes[ww]??0;return this.pos+=8,dw}skipBits(ww){this.pos+=ww}getBitsLeft(){return 8*this.bytes.length-this.pos}clone(){const ww=new Pd(this.bytes);return ww.pos=this.pos,ww}}const yd=[96e3,88200,64e3,48e3,44100,32e3,24e3,22050,16e3,12e3,11025,8e3,7350],Ed=[-1,1,2,3,4,5,6,8],fd=ww=>{const dw=5===ww.objectType||29===ww.objectType,xw=29===ww.objectType,sw=dw?ww.outputSampleRate/2:ww.outputSampleRate,Kw=xw?1:ww.outputNumberOfChannels,ow=Ed.indexOf(Kw);if(-1===ow)throw new TypeError(`Unsupported number of channels: ${ww.outputNumberOfChannels}`);let vw=16;ww.objectType>=32&&(vw+=6),15===Td(sw)&&(vw+=24),dw&&(vw+=9,15===Td(ww.outputSampleRate)&&(vw+=24));const Ow=Math.ceil(vw/8),Ww=new Uint8Array(Ow),Sw=new Pd(Ww);return Jd(Sw,ww.objectType),pd(Sw,sw),Sw.writeBits(4,ow),dw&&(pd(Sw,ww.outputSampleRate),Jd(Sw,2)),Sw.writeBits(3,0),Ww},Jd=(ww,dw)=>{dw<32?ww.writeBits(5,dw):(ww.writeBits(5,31),ww.writeBits(6,dw-32))},pd=(ww,dw)=>{const xw=Td(dw);ww.writeBits(4,xw),15===xw&&ww.writeBits(24,dw)},Td=ww=>{const dw=yd.indexOf(ww);return-1===dw?15:dw};var Ud;!function(ww){ww[ww.Silent=0]="Silent",ww[ww.Errors=1]="Errors",ww[ww.Warnings=2]="Warnings",ww[ww.Info=3]="Info"}(Ud||(Ud={}));class id{constructor(){}static get level(){return id._level}static set level(ww){if(ww!==Ud.Silent&&ww!==Ud.Errors&&ww!==Ud.Warnings&&ww!==Ud.Info)throw new TypeError("Invalid log level. Use one of the values of the LogLevel enum.");id._level=ww}static get _emitter(){return id._emitterInstance??=new nd}static on(ww,dw,xw){return id._emitter.on(ww,dw,xw)}static _error(){for(var ww=arguments.length,dw=new Array(ww),xw=0;xw<ww;xw++)dw[xw]=arguments[xw];id._emitter._emit("error",dw),id._level>=Ud.Errors&&console.error(...dw)}static _warn(){for(var ww=arguments.length,dw=new Array(ww),xw=0;xw<ww;xw++)dw[xw]=arguments[xw];id._emitter._emit("warn",dw),id._level>=Ud.Warnings&&console.warn(...dw)}static _info(){for(var ww=arguments.length,dw=new Array(ww),xw=0;xw<ww;xw++)dw[xw]=arguments[xw];id._emitter._emit("info",dw),id._level>=Ud.Info&&console.info(...dw)}}id._level=Ud.Info,id._emitterInstance=null;const Ad=[48e3,44100,32e3],jd=[24e3,22050,16e3],hd="Mediabunny v1.61.3";var qd,ud;!function(ww){ww[ww.NON_IDR_SLICE=1]="NON_IDR_SLICE",ww[ww.SLICE_DPA=2]="SLICE_DPA",ww[ww.SLICE_DPB=3]="SLICE_DPB",ww[ww.SLICE_DPC=4]="SLICE_DPC",ww[ww.IDR=5]="IDR",ww[ww.SEI=6]="SEI",ww[ww.SPS=7]="SPS",ww[ww.PPS=8]="PPS",ww[ww.AUD=9]="AUD",ww[ww.SPS_EXT=13]="SPS_EXT"}(qd||(qd={})),function(ww){ww[ww.RASL_N=8]="RASL_N",ww[ww.RASL_R=9]="RASL_R",ww[ww.BLA_W_LP=16]="BLA_W_LP",ww[ww.RSV_IRAP_VCL23=23]="RSV_IRAP_VCL23",ww[ww.VPS_NUT=32]="VPS_NUT",ww[ww.SPS_NUT=33]="SPS_NUT",ww[ww.PPS_NUT=34]="PPS_NUT",ww[ww.AUD_NUT=35]="AUD_NUT",ww[ww.PREFIX_SEI_NUT=39]="PREFIX_SEI_NUT",ww[ww.SUFFIX_SEI_NUT=40]="SUFFIX_SEI_NUT"}(ud||(ud={}));const rd=function*(ww){let dw=0,xw=-1;for(;dw<ww.length-2;){const sw=ww.indexOf(0,dw);if(-1===sw||sw>=ww.length-2)break;dw=sw;let Kw=0;dw+3<ww.length&&0===ww[dw+1]&&0===ww[dw+2]&&1===ww[dw+3]?Kw=4:0===ww[dw+1]&&1===ww[dw+2]&&(Kw=3),0!==Kw?(-1!==xw&&dw>xw&&(yield{offset:xw,length:dw-xw}),xw=dw+Kw,dw=xw):dw++}-1!==xw&&xw<ww.length&&(yield{offset:xw,length:ww.length-xw})},ld=ww=>31&ww,kd=ww=>{const dw=[],xw=ww.length;for(let sw=0;sw<xw;sw++)sw+2<xw&&0===ww[sw]&&0===ww[sw+1]&&3===ww[sw+2]?(dw.push(0,0),sw+=2):dw.push(ww[sw]);return new Uint8Array(dw)},Qd=(new Uint8Array([0,0,0,1]),(ww,dw)=>{const xw=ww.reduce(((ww,xw)=>ww+dw+xw.byteLength),0),sw=new Uint8Array(xw);let Kw=0;for(const ow of ww){const ww=new DataView(sw.buffer,sw.byteOffset,sw.byteLength);switch(dw){case 1:ww.setUint8(Kw,ow.byteLength);break;case 2:ww.setUint16(Kw,ow.byteLength,!1);break;case 3:Wd(ww,Kw,ow.byteLength,!1);break;case 4:ww.setUint32(Kw,ow.byteLength,!1)}Kw+=dw,sw.set(ow,Kw),Kw+=ow.byteLength}return sw}),Rd=ww=>{try{const dw=[],xw=[],sw=[];for(const Ow of rd(ww)){const Kw=ww.subarray(Ow.offset,Ow.offset+Ow.length),ow=ld(Kw[0]);ow===qd.SPS?dw.push(Kw):ow===qd.PPS?xw.push(Kw):ow===qd.SPS_EXT&&sw.push(Kw)}if(0===dw.length)return null;if(0===xw.length)return null;const Kw=dw[0],ow=ed(Kw);rw(null!==ow);const vw=100===ow.profileIdc||110===ow.profileIdc||122===ow.profileIdc||144===ow.profileIdc;return{configurationVersion:1,avcProfileIndication:ow.profileIdc,profileCompatibility:ow.constraintFlags,avcLevelIndication:ow.levelIdc,lengthSizeMinusOne:3,sequenceParameterSets:dw,pictureParameterSets:xw,chromaFormat:vw?ow.chromaFormatIdc:null,bitDepthLumaMinus8:vw?ow.bitDepthLumaMinus8:null,bitDepthChromaMinus8:vw?ow.bitDepthChromaMinus8:null,sequenceParameterSetExt:vw?sw:null}}catch(dw){return id._error("Error building AVC Decoder Configuration Record:",dw),null}},zd={1:{num:1,den:1},2:{num:12,den:11},3:{num:10,den:11},4:{num:16,den:11},5:{num:40,den:33},6:{num:24,den:11},7:{num:20,den:11},8:{num:32,den:11},9:{num:80,den:33},10:{num:18,den:11},11:{num:15,den:11},12:{num:64,den:33},13:{num:160,den:99},14:{num:4,den:3},15:{num:3,den:2},16:{num:2,den:1}},ed=ww=>{try{const dw=kd(ww),xw=new Pd(dw);xw.skipBits(1),xw.skipBits(2);if(7!==xw.readBits(5))return null;const sw=xw.readAlignedByte(),Kw=xw.readAlignedByte(),ow=xw.readAlignedByte();Fw(xw);let vw=1,Ow=0,Ww=0,Sw=0;if(100===sw||110===sw||122===sw||244===sw||44===sw||83===sw||86===sw||118===sw||128===sw){vw=Fw(xw),3===vw&&(Sw=xw.readBits(1)),Ow=Fw(xw),Ww=Fw(xw),xw.skipBits(1);if(xw.readBits(1))for(let ww=0;ww<(3!==vw?8:12);ww++){if(xw.readBits(1)){const dw=ww<6?16:64;let sw=8,Kw=8;for(let ww=0;ww<dw;ww++){if(0!==Kw){Kw=(sw+Zw(xw)+256)%256}sw=0===Kw?sw:Kw}}}}Fw(xw);const Cw=Fw(xw);if(0===Cw)Fw(xw);else if(1===Cw){xw.skipBits(1),Zw(xw),Zw(xw);const ww=Fw(xw);for(let dw=0;dw<ww;dw++)Zw(xw)}Fw(xw),xw.skipBits(1);const Hw=Fw(xw),bw=Fw(xw),mw=16*(Hw+1),Dw=16*(bw+1);let Yw=mw,tw=Dw;const Mw=xw.readBits(1);Mw||xw.skipBits(1),xw.skipBits(1);if(xw.readBits(1)){const ww=Fw(xw),dw=Fw(xw),sw=Fw(xw),Kw=Fw(xw);let ow,Ow;if(0===(0===Sw?vw:0))ow=1,Ow=2-Mw;else{ow=3===vw?1:2,Ow=(1===vw?2:1)*(2-Mw)}Yw-=ow*(ww+dw),tw-=Ow*(sw+Kw)}let nw=2,Vw=2,Iw=2,Nw=0,Pw={num:1,den:1},yw=null,Ew=null,fw=null,Jw=null;const pw=xw.pos;if(xw.readBits(1)){if(xw.readBits(1)){const ww=xw.readBits(8);if(255===ww)Pw={num:xw.readBits(16),den:xw.readBits(16)};else{const dw=zd[ww];dw&&(Pw=dw)}}xw.readBits(1)&&xw.skipBits(1);if(xw.readBits(1)){xw.skipBits(3),Nw=xw.readBits(1);xw.readBits(1)&&(nw=xw.readBits(8),Vw=xw.readBits(8),Iw=xw.readBits(8))}xw.readBits(1)&&(Fw(xw),Fw(xw));xw.readBits(1)&&(xw.skipBits(32),xw.skipBits(32),xw.skipBits(1));const ww=xw.readBits(1);ww&&Gd(xw);const dw=xw.readBits(1);dw&&Gd(xw),(ww||dw)&&xw.skipBits(1),xw.skipBits(1),fw=xw.pos,Jw=xw.readBits(1),Jw&&(xw.skipBits(1),Fw(xw),Fw(xw),Fw(xw),Fw(xw),yw=Fw(xw),Ew=Fw(xw))}if(null===yw){rw(null===Ew);if(44!==sw&&86!==sw&&100!==sw&&110!==sw&&122!==sw&&244!==sw||!(16&Kw)){const ww=Hw+1,dw=(2-Mw)*(bw+1),xw=yx.find((ww=>ww.level>=ow))??ew(yx),sw=Math.min(Math.floor(xw.maxDpbMbs/(ww*dw)),16);yw=sw,Ew=sw}else yw=0,Ew=0}return rw(null!==Ew),{emulationUnpreventedBytes:dw,profileIdc:sw,constraintFlags:Kw,levelIdc:ow,frameMbsOnlyFlag:Mw,chromaFormatIdc:vw,bitDepthLumaMinus8:Ow,bitDepthChromaMinus8:Ww,codedWidth:mw,codedHeight:Dw,displayWidth:Yw,displayHeight:tw,pixelAspectRatio:Pw,colourPrimaries:nw,matrixCoefficients:Iw,transferCharacteristics:Vw,fullRangeFlag:Nw,numReorderFrames:yw,maxDecFrameBuffering:Ew,vuiParametersFlagBitOffset:pw,bitstreamRestrictionFlagBitOffset:fw,bitstreamRestrictionFlag:Jw}}catch(dw){return id._error("Error parsing AVC SPS:",dw),null}},Gd=ww=>{const dw=Fw(ww);ww.skipBits(4),ww.skipBits(4);for(let xw=0;xw<=dw;xw++)Fw(ww),Fw(ww),ww.skipBits(1);ww.skipBits(5),ww.skipBits(5),ww.skipBits(5),ww.skipBits(5)},Fd=ww=>ww>>1&63,Zd=ww=>{try{const dw=[],xw=[],sw=[],Kw=[];for(const Ww of rd(ww)){const ow=ww.subarray(Ww.offset,Ww.offset+Ww.length),vw=Fd(ow[0]);vw===ud.VPS_NUT?dw.push(ow):vw===ud.SPS_NUT?xw.push(ow):vw===ud.PPS_NUT?sw.push(ow):vw!==ud.PREFIX_SEI_NUT&&vw!==ud.SUFFIX_SEI_NUT||Kw.push(ow)}if(0===xw.length||0===sw.length)return null;const ow=(ww=>{try{const dw=new Pd(kd(ww));dw.skipBits(16),dw.readBits(4);const xw=dw.readBits(3),sw=dw.readBits(1),{general_profile_space:Kw,general_tier_flag:ow,general_profile_idc:vw,general_profile_compatibility_flags:Ow,general_constraint_indicator_flags:Ww,general_level_idc:Sw}=Xd(dw,xw);Fw(dw);const Cw=Fw(dw);let Hw=0;3===Cw&&(Hw=dw.readBits(1));const bw=Fw(dw),mw=Fw(dw);let Dw=bw,Yw=mw;if(dw.readBits(1)){const ww=Fw(dw),xw=Fw(dw),sw=Fw(dw),Kw=Fw(dw);let ow=1,vw=1;const Ow=0===Hw?Cw:0;1===Ow?(ow=2,vw=2):2===Ow&&(ow=2,vw=1),Dw-=(ww+xw)*ow,Yw-=(sw+Kw)*vw}const tw=Fw(dw),Mw=Fw(dw);Fw(dw);const nw=dw.readBits(1);let Vw=0;for(let ww=nw?0:xw;ww<=xw;ww++)Fw(dw),Vw=Fw(dw),Fw(dw);Fw(dw),Fw(dw),Fw(dw),Fw(dw),Fw(dw),Fw(dw),dw.readBits(1)&&dw.readBits(1)&&Bd(dw),dw.skipBits(1),dw.skipBits(1),dw.readBits(1)&&(dw.skipBits(4),dw.skipBits(4),Fw(dw),Fw(dw),dw.skipBits(1));const Iw=Fw(dw);if(Ld(dw,Iw),dw.readBits(1)){const ww=Fw(dw);for(let xw=0;xw<ww;xw++)Fw(dw),dw.skipBits(1)}dw.skipBits(1),dw.skipBits(1);let Nw=2,Pw=2,yw=2,Ew=0,fw=0,Jw={num:1,den:1};if(dw.readBits(1)){const ww=wx(dw,xw);Jw=ww.pixelAspectRatio,Nw=ww.colourPrimaries,Pw=ww.transferCharacteristics,yw=ww.matrixCoefficients,Ew=ww.fullRangeFlag,fw=ww.minSpatialSegmentationIdc}return{displayWidth:Dw,displayHeight:Yw,pixelAspectRatio:Jw,colourPrimaries:Nw,transferCharacteristics:Pw,matrixCoefficients:yw,fullRangeFlag:Ew,maxDecFrameBuffering:Vw+1,spsMaxSubLayersMinus1:xw,spsTemporalIdNestingFlag:sw,generalProfileSpace:Kw,generalTierFlag:ow,generalProfileIdc:vw,generalProfileCompatibilityFlags:Ow,generalConstraintIndicatorFlags:Ww,generalLevelIdc:Sw,chromaFormatIdc:Cw,bitDepthLumaMinus8:tw,bitDepthChromaMinus8:Mw,minSpatialSegmentationIdc:fw}}catch(dw){return id._error("Error parsing HEVC SPS:",dw),null}})(xw[0]);if(!ow)return null;let vw=0;if(sw.length>0){const ww=sw[0],dw=new Pd(kd(ww));dw.skipBits(16),Fw(dw),Fw(dw),dw.skipBits(1),dw.skipBits(1),dw.skipBits(3),dw.skipBits(1),dw.skipBits(1),Fw(dw),Fw(dw),Zw(dw),dw.skipBits(1),dw.skipBits(1),dw.readBits(1)&&Fw(dw),Zw(dw),Zw(dw),dw.skipBits(1),dw.skipBits(1),dw.skipBits(1),dw.skipBits(1);const xw=dw.readBits(1),Kw=dw.readBits(1);vw=xw||Kw?xw&&!Kw?2:!xw&&Kw?3:0:0}const Ow=[...dw.length?[{arrayCompleteness:1,nalUnitType:ud.VPS_NUT,nalUnits:dw}]:[],...xw.length?[{arrayCompleteness:1,nalUnitType:ud.SPS_NUT,nalUnits:xw}]:[],...sw.length?[{arrayCompleteness:1,nalUnitType:ud.PPS_NUT,nalUnits:sw}]:[],...Kw.length?[{arrayCompleteness:1,nalUnitType:Fd(Kw[0][0]),nalUnits:Kw}]:[]];return{configurationVersion:1,generalProfileSpace:ow.generalProfileSpace,generalTierFlag:ow.generalTierFlag,generalProfileIdc:ow.generalProfileIdc,generalProfileCompatibilityFlags:ow.generalProfileCompatibilityFlags,generalConstraintIndicatorFlags:ow.generalConstraintIndicatorFlags,generalLevelIdc:ow.generalLevelIdc,minSpatialSegmentationIdc:ow.minSpatialSegmentationIdc,parallelismType:vw,chromaFormatIdc:ow.chromaFormatIdc,bitDepthLumaMinus8:ow.bitDepthLumaMinus8,bitDepthChromaMinus8:ow.bitDepthChromaMinus8,avgFrameRate:0,constantFrameRate:0,numTemporalLayers:ow.spsMaxSubLayersMinus1+1,temporalIdNested:ow.spsTemporalIdNestingFlag,lengthSizeMinusOne:3,arrays:Ow}}catch(dw){return id._error("Error building HEVC Decoder Configuration Record:",dw),null}},Xd=(ww,dw)=>{const xw=ww.readBits(2),sw=ww.readBits(1),Kw=ww.readBits(5);let ow=0;for(let Cw=0;Cw<32;Cw++)ow=ow<<1|ww.readBits(1);const vw=new Uint8Array(6);for(let Cw=0;Cw<6;Cw++)vw[Cw]=ww.readBits(8);const Ow=ww.readBits(8),Ww=[],Sw=[];for(let Cw=0;Cw<dw;Cw++)Ww.push(ww.readBits(1)),Sw.push(ww.readBits(1));if(dw>0)for(let Cw=dw;Cw<8;Cw++)ww.skipBits(2);for(let Cw=0;Cw<dw;Cw++)Ww[Cw]&&ww.skipBits(88),Sw[Cw]&&ww.skipBits(8);return{general_profile_space:xw,general_tier_flag:sw,general_profile_idc:Kw,general_profile_compatibility_flags:ow,general_constraint_indicator_flags:vw,general_level_idc:Ow}},Bd=ww=>{for(let dw=0;dw<4;dw++)for(let xw=0;xw<(3===dw?2:6);xw++){if(ww.readBits(1)){const xw=Math.min(64,1<<4+(dw<<1));dw>1&&Zw(ww);for(let dw=0;dw<xw;dw++)Zw(ww)}else Fw(ww)}},Ld=(ww,dw)=>{const xw=[];for(let sw=0;sw<dw;sw++)xw[sw]=gd(ww,sw,dw,xw)},gd=(ww,dw,xw,sw)=>{let Kw=0,ow=0,vw=0;if(0!==dw&&(ow=ww.readBits(1)),ow){if(dw===xw){vw=dw-(Fw(ww)+1)}else vw=dw-1;ww.readBits(1),Fw(ww);const ow=sw[vw]??0;for(let dw=0;dw<=ow;dw++){ww.readBits(1)||ww.readBits(1)}Kw=sw[vw]}else{const dw=Fw(ww),xw=Fw(ww);for(let sw=0;sw<dw;sw++)Fw(ww),ww.readBits(1);for(let sw=0;sw<xw;sw++)Fw(ww),ww.readBits(1);Kw=dw+xw}return Kw},wx=(ww,dw)=>{let xw=2,sw=2,Kw=2,ow=0,vw=0,Ow={num:1,den:1};if(ww.readBits(1)){const dw=ww.readBits(8);if(255===dw)Ow={num:ww.readBits(16),den:ww.readBits(16)};else{const ww=zd[dw];ww&&(Ow=ww)}}return ww.readBits(1)&&ww.readBits(1),ww.readBits(1)&&(ww.readBits(3),ow=ww.readBits(1),ww.readBits(1)&&(xw=ww.readBits(8),sw=ww.readBits(8),Kw=ww.readBits(8))),ww.readBits(1)&&(Fw(ww),Fw(ww)),ww.readBits(1),ww.readBits(1),ww.readBits(1),ww.readBits(1)&&(Fw(ww),Fw(ww),Fw(ww),Fw(ww)),ww.readBits(1)&&(ww.readBits(32),ww.readBits(32),ww.readBits(1)&&Fw(ww),ww.readBits(1)&&dx(ww,!0,dw)),ww.readBits(1)&&(ww.readBits(1),ww.readBits(1),ww.readBits(1),vw=Fw(ww),Fw(ww),Fw(ww),Fw(ww),Fw(ww)),{pixelAspectRatio:Ow,colourPrimaries:xw,transferCharacteristics:sw,matrixCoefficients:Kw,fullRangeFlag:ow,minSpatialSegmentationIdc:vw}},dx=(ww,dw,xw)=>{let sw=!1,Kw=!1,ow=!1;dw&&(sw=1===ww.readBits(1),Kw=1===ww.readBits(1),(sw||Kw)&&(ow=1===ww.readBits(1),ow&&(ww.readBits(8),ww.readBits(5),ww.readBits(1),ww.readBits(5)),ww.readBits(4),ww.readBits(4),ow&&ww.readBits(4),ww.readBits(5),ww.readBits(5),ww.readBits(5)));for(let vw=0;vw<=xw;vw++){let dw=!0;1===ww.readBits(1)||(dw=1===ww.readBits(1));let xw=!1;dw?Fw(ww):xw=1===ww.readBits(1);let vw=1;if(!xw){vw=Fw(ww)+1}sw&&xx(ww,vw,ow),Kw&&xx(ww,vw,ow)}},xx=(ww,dw,xw)=>{for(let sw=0;sw<dw;sw++)Fw(ww),Fw(ww),xw&&(Fw(ww),Fw(ww)),ww.readBits(1)};var sx;!function(ww){ww[ww.audAllowed=0]="audAllowed",ww[ww.beforeFirstVcl=1]="beforeFirstVcl",ww[ww.afterFirstVcl=2]="afterFirstVcl",ww[ww.eoBitstreamAllowed=3]="eoBitstreamAllowed",ww[ww.noMoreDataAllowed=4]="noMoreDataAllowed"}(sx||(sx={}));const Kx=ww=>{const dw=Bw(ww),xw=dw.getUint8(9),sw=dw.getUint16(10,!0),Kw=dw.getUint32(12,!0),ow=dw.getInt16(16,!0),vw=dw.getUint8(18);let Ow=null;return vw&&(Ow=ww.subarray(19,21+xw)),{outputChannelCount:xw,preSkip:sw,inputSampleRate:Kw,outputGain:ow,channelMappingFamily:vw,channelMappingTable:Ow}};var ox;!function(ww){ww[ww.STREAMINFO=0]="STREAMINFO",ww[ww.VORBIS_COMMENT=4]="VORBIS_COMMENT",ww[ww.PICTURE=6]="PICTURE"}(ox||(ox={}));new Uint8Array([5,4,65,67,45,51]),new Uint8Array([5,4,69,65,67,51]);const vx=[1,2,3,6],Ox=[0,8e3,16e3,32e3,0,0,11025,22050,44100,0,0,12e3,24e3,48e3,96e3,192e3],Wx=[32e3,56e3,64e3,96e3,112e3,128e3,192e3,224e3,256e3,32e4,384e3,448e3,512e3,576e3,64e4,768e3,96e4,1024e3,1152e3,128e4,1344e3,1408e3,1411200,1472e3,1536e3,192e4,2048e3,3072e3,384e4,0,0,0],Sx=[16,16,20,20,0,24,24,0],Cx=[1,2,2,2,2,3,3,4,4,5,6,6,6,7,8,8],Hx=[1,2,2,2,2,3,18,19,6,7,518,323,83,519,582,535],bx=[32e3,44100,48e3,0],mx=[8e3,16e3,32e3,64e3,128e3,22050,44100,88200,176400,352800,12e3,24e3,48e3,96e3,192e3,384e3],Dx=[512,1024,2048,4096],Yx=ww=>{const dw=tx(ww),xw=Bw(ww);let sw=dw?4*Math.ceil(dw.frameSize/4):0,Kw=null;for(;sw+4<=ww.length&&1683496997===xw.getUint32(sw);){const dw=cx(ww.subarray(sw));if(!dw)break;Kw??=dw,sw+=dw.frameSize}if(dw)return{frameSize:Kw?sw:dw.frameSize,sampleRate:dw.sampleRate,numberOfChannels:dw.numberOfChannels,sampleCount:dw.sampleCount,channelLayout:dw.channelLayout,pcmResolution:dw.pcmResolution,bitRate:dw.bitRate,core:dw,hasExtensions:null!==Kw};if(!Kw?.asset)return null;const{asset:ow}=Kw;return{frameSize:sw,sampleRate:ow.sampleRate,numberOfChannels:ow.numberOfChannels,sampleCount:ow.sampleCount,channelLayout:ow.channelLayout,pcmResolution:ow.pcmResolution,bitRate:0,core:null,hasExtensions:!0}},tx=ww=>{if(ww.length<18)return null;if(127!==ww[0]||254!==ww[1]||128!==ww[2]||1!==ww[3])return null;const dw=new Pd(ww);if(dw.skipBits(32),dw.skipBits(1),31!==dw.readBits(5))return null;const xw=dw.readBits(1),sw=dw.readBits(7)+1;if(sw%8!==0)return null;const Kw=dw.readBits(14)+1;if(Kw<96)return null;const ow=dw.readBits(6);if(ow>=Cx.length)return null;const vw=Ox[dw.readBits(4)];if(0===vw)return null;const Ow=Wx[dw.readBits(5)];if(0!==dw.readBits(1))return null;dw.skipBits(4),dw.skipBits(5);const Ww=dw.readBits(2);if(3===Ww)return null;dw.skipBits(1),xw&&dw.skipBits(16),dw.skipBits(7);const Sw=Sx[dw.readBits(3)];if(0===Sw)return null;const Cw=0!==Ww;return{frameSize:Kw,sampleRate:vw,numberOfChannels:Cx[ow]+(Cw?1:0),sampleCount:32*sw,channelLayout:Hx[ow]|(Cw?8:0),amode:ow,lfePresent:Cw,bitRate:Ow,pcmResolution:Sw}},cx=ww=>{if(ww.length<10)return null;if(100!==ww[0]||88!==ww[1]||32!==ww[2]||37!==ww[3])return null;const dw=new Pd(ww);dw.skipBits(32),dw.skipBits(8);const xw=dw.readBits(2),sw=dw.readBits(1),Kw=8+4*sw,ow=16+4*sw;dw.skipBits(Kw);const vw=dw.readBits(ow)+1,Ow={frameSize:vw,asset:null};if(!dw.readBits(1))return Ow;const Ww=bx[dw.readBits(2)],Sw=512*(dw.readBits(3)+1);dw.readBits(1)&&dw.skipBits(36);const Cw=dw.readBits(3)+1,Hw=dw.readBits(3)+1,bw=[];for(let Mw=0;Mw<Cw;Mw++)bw.push(dw.readBits(xw+1));for(const Mw of bw)dw.skipBits(8*Cd(Mw));if(dw.readBits(1)){dw.skipBits(2);const ww=dw.readBits(2)+1<<2,xw=dw.readBits(2)+1;dw.skipBits(xw*ww)}for(let Mw=0;Mw<Hw;Mw++)dw.skipBits(ow);dw.skipBits(9),dw.skipBits(3),dw.readBits(1)&&dw.skipBits(4),dw.readBits(1)&&dw.skipBits(24),dw.readBits(1)&&dw.skipBits(8*(dw.readBits(10)+1));const mw=dw.readBits(5)+1,Dw=mx[dw.readBits(4)],Yw=dw.readBits(8)+1;let tw=0;if(dw.readBits(1)&&(Yw>2&&dw.skipBits(1),Yw>6&&dw.skipBits(1),dw.readBits(1))){const ww=dw.readBits(2)+1<<2;tw=dw.readBits(ww)}return 0===Ww||dw.getBitsLeft()<0?Ow:{frameSize:vw,asset:{sampleRate:Dw,numberOfChannels:Yw,sampleCount:Math.round(Sw*Dw/Ww),channelLayout:tw,pcmResolution:mw}}},Mx=ww=>{const dw=new Uint8Array(20),xw=Bw(dw);xw.setUint32(0,ww.sampleRate),xw.setUint32(4,ww.bitRate),xw.setUint32(8,ww.bitRate),dw[12]=ww.pcmResolution;const sw=ww.core&&!ww.hasExtensions?1:0,Kw=new Pd(dw);return Kw.seekToByte(13),Kw.writeBits(2,Math.max(Dx.indexOf(ww.sampleCount),0)),Kw.writeBits(5,sw),Kw.writeBits(1,ww.core?.lfePresent?1:0),Kw.writeBits(6,ww.core?.amode??0),Kw.writeBits(14,ww.core?ww.core.frameSize-1:0),Kw.writeBits(1,0),Kw.writeBits(3,0),Kw.writeBits(16,ww.channelLayout),Kw.writeBits(1,0),Kw.writeBits(1,0),Kw.writeBits(1,0),Kw.writeBits(5,0),dw},nx=["avc","hevc","vp9","av1","vp8","prores"],Vx=["pcm-s16","pcm-s16be","pcm-s24","pcm-s24be","pcm-s32","pcm-s32be","pcm-f32","pcm-f32be","pcm-f64","pcm-f64be","pcm-u8","pcm-s8","ulaw","alaw"],Ix=["aac","opus","mp3","vorbis","flac","ac3","eac3","dts"],Nx=[...Ix,...Vx],Px=["webvtt"],yx=[{maxMacroblocks:99,maxBitrate:64e3,maxDpbMbs:396,level:10},{maxMacroblocks:396,maxBitrate:192e3,maxDpbMbs:900,level:11},{maxMacroblocks:396,maxBitrate:384e3,maxDpbMbs:2376,level:12},{maxMacroblocks:396,maxBitrate:768e3,maxDpbMbs:2376,level:13},{maxMacroblocks:396,maxBitrate:2e6,maxDpbMbs:2376,level:20},{maxMacroblocks:792,maxBitrate:4e6,maxDpbMbs:4752,level:21},{maxMacroblocks:1620,maxBitrate:4e6,maxDpbMbs:8100,level:22},{maxMacroblocks:1620,maxBitrate:1e7,maxDpbMbs:8100,level:30},{maxMacroblocks:3600,maxBitrate:14e6,maxDpbMbs:18e3,level:31},{maxMacroblocks:5120,maxBitrate:2e7,maxDpbMbs:20480,level:32},{maxMacroblocks:8192,maxBitrate:2e7,maxDpbMbs:32768,level:40},{maxMacroblocks:8192,maxBitrate:5e7,maxDpbMbs:32768,level:41},{maxMacroblocks:8704,maxBitrate:5e7,maxDpbMbs:34816,level:42},{maxMacroblocks:22080,maxBitrate:135e6,maxDpbMbs:110400,level:50},{maxMacroblocks:36864,maxBitrate:24e7,maxDpbMbs:184320,level:51},{maxMacroblocks:36864,maxBitrate:24e7,maxDpbMbs:184320,level:52},{maxMacroblocks:139264,maxBitrate:24e7,maxDpbMbs:696320,level:60},{maxMacroblocks:139264,maxBitrate:48e7,maxDpbMbs:696320,level:61},{maxMacroblocks:139264,maxBitrate:8e8,maxDpbMbs:696320,level:62}],Ex=["ap4x","ap4h","apch","apcn","apcs","apco"],fx=["dtsc","dtsh","dtsl","dtse"],Jx=ww=>{const dw=ww.split("."),xw=Number(dw[1]),sw=dw[2],Kw=(xw<<5)+Number(sw.slice(0,-1)),ow="H"===sw.slice(-1)?1:0,vw=Number(dw[3]);return[129,Kw,(ow<<7)+((8===vw?0:1)<<6)+((12===vw?1:0)<<5)+((dw[4]?Number(dw[4]):0)<<4)+((dw[5]?Number(dw[5][0]):1)<<3)+((dw[5]?Number(dw[5][1]):1)<<2)+(dw[5]?Number(dw[5][2]):0),0]},px=/^pcm-([usf])(\\d+)(be)?$/,Tx=ww=>{if(rw(Vx.includes(ww)),"ulaw"===ww)return{dataType:"ulaw",sampleSize:1,littleEndian:!0,silentValue:255};if("alaw"===ww)return{dataType:"alaw",sampleSize:1,littleEndian:!0,silentValue:213};const dw=px.exec(ww);let xw;rw(dw),xw="u"===dw[1]?"unsigned":"s"===dw[1]?"signed":"float";return{dataType:xw,sampleSize:Number(dw[2])/8,littleEndian:"be"!==dw[3],silentValue:"pcm-u8"===ww?128:0}},Ux=ww=>ww.startsWith("avc1")||ww.startsWith("avc3")?"avc":ww.startsWith("hev1")||ww.startsWith("hvc1")?"hevc":"vp8"===ww?"vp8":ww.startsWith("vp09")?"vp9":ww.startsWith("av01")?"av1":Ex.includes(ww)?"prores":"mp3"===ww||"mp4a.69"===ww||"mp4a.6B"===ww||"mp4a.6b"===ww||"mp4a.40.34"===ww?"mp3":ww.startsWith("mp4a.40.")||"mp4a.67"===ww?"aac":"opus"===ww||"Opus"===ww?"opus":"vorbis"===ww?"vorbis":"flac"===ww?"flac":"ac-3"===ww||"ac3"===ww?"ac3":"ec-3"===ww||"eac3"===ww?"eac3":fx.includes(ww)?"dts":"ulaw"===ww?"ulaw":"alaw"===ww?"alaw":px.test(ww)?ww:"webvtt"===ww?"webvtt":null,ix=["avc1","avc3","hev1","hvc1","vp8","vp09","av01",...Ex],ax=/^(avc1|avc3)\\.[0-9a-fA-F]{6}$/,Ax=/^(hev1|hvc1)\\.(?:[ABC]?\\d+)\\.[0-9a-fA-F]{1,8}\\.[LH]\\d+(?:\\.[0-9a-fA-F]{1,2}){0,6}$/,jx=/^vp09(?:\\.\\d{2}){3}(?:(?:\\.\\d{2}){5})?$/,hx=/^av01\\.\\d\\.\\d{2}[MH]\\.\\d{2}(?:\\.\\d\\.\\d{3}\\.\\d{2}\\.\\d{2}\\.\\d{2}\\.\\d)?$/,qx=(ww,dw)=>{if(!ww)throw new TypeError("Video chunk metadata must be provided.");if("object"!==typeof ww)throw new TypeError("Video chunk metadata must be an object.");if(!ww.decoderConfig)throw new TypeError("Video chunk metadata must include a decoder configuration.");if("object"!==typeof ww.decoderConfig)throw new TypeError("Video chunk metadata decoder configuration must be an object.");if("string"!==typeof ww.decoderConfig.codec)throw new TypeError("Video chunk metadata decoder configuration must specify a codec string.");if(!ix.some((dw=>ww.decoderConfig.codec.startsWith(dw))))throw new TypeError("Video chunk metadata decoder configuration codec string must be a valid video codec string as specified in the Mediabunny Codec Registry.");if(!Number.isInteger(ww.decoderConfig.codedWidth)||ww.decoderConfig.codedWidth<=0)throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedWidth (positive integer).");if(!Number.isInteger(ww.decoderConfig.codedHeight)||ww.decoderConfig.codedHeight<=0)throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedHeight (positive integer).");if(void 0!==ww.decoderConfig.displayAspectWidth&&(!Number.isInteger(ww.decoderConfig.displayAspectWidth)||ww.decoderConfig.displayAspectWidth<=0))throw new TypeError("Video chunk metadata decoder configuration displayAspectWidth, when defined, must be a positive integer.");if(void 0!==ww.decoderConfig.displayAspectHeight&&(!Number.isInteger(ww.decoderConfig.displayAspectHeight)||ww.decoderConfig.displayAspectHeight<=0))throw new TypeError("Video chunk metadata decoder configuration displayAspectHeight, when defined, must be a positive integer.");if(void 0!==ww.decoderConfig.displayAspectWidth!==(void 0!==ww.decoderConfig.displayAspectHeight))throw new TypeError("Video chunk metadata decoder configuration must specify both displayAspectWidth and displayAspectHeight, or neither.");if(void 0!==ww.decoderConfig.description&&!Kd(ww.decoderConfig.description))throw new TypeError("Video chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");if(void 0!==ww.decoderConfig.colorSpace){const{colorSpace:dw}=ww.decoderConfig;if("object"!==typeof dw)throw new TypeError("Video chunk metadata decoder configuration colorSpace, when provided, must be an object.");const xw=Object.keys(wd);if(null!=dw.primaries&&!xw.includes(dw.primaries))throw new TypeError(`Video chunk metadata decoder configuration colorSpace primaries, when defined, must be one of ${xw.join(", ")}.`);const sw=Object.keys(dd);if(null!=dw.transfer&&!sw.includes(dw.transfer))throw new TypeError(`Video chunk metadata decoder configuration colorSpace transfer, when defined, must be one of ${sw.join(", ")}.`);const Kw=Object.keys(xd);if(null!=dw.matrix&&!Kw.includes(dw.matrix))throw new TypeError(`Video chunk metadata decoder configuration colorSpace matrix, when defined, must be one of ${Kw.join(", ")}.`);if(null!=dw.fullRange&&"boolean"!==typeof dw.fullRange)throw new TypeError("Video chunk metadata decoder configuration colorSpace fullRange, when defined, must be a boolean.")}if(ww.decoderConfig.codec.startsWith("avc1")||ww.decoderConfig.codec.startsWith("avc3")){if(!ax.test(ww.decoderConfig.codec))throw new TypeError("Video chunk metadata decoder configuration codec string for AVC must be a valid AVC codec string as specified in Section 3.4 of RFC 6381.")}else if(ww.decoderConfig.codec.startsWith("hev1")||ww.decoderConfig.codec.startsWith("hvc1")){if(!Ax.test(ww.decoderConfig.codec))throw new TypeError("Video chunk metadata decoder configuration codec string for HEVC must be a valid HEVC codec string as specified in Section E.3 of ISO 14496-15.")}else if(ww.decoderConfig.codec.startsWith("vp8")){if("vp8"!==ww.decoderConfig.codec)throw new TypeError(\'Video chunk metadata decoder configuration codec string for VP8 must be "vp8".\')}else if(ww.decoderConfig.codec.startsWith("vp09")){if(!jx.test(ww.decoderConfig.codec))throw new TypeError(\'Video chunk metadata decoder configuration codec string for VP9 must be a valid VP9 codec string as specified in Section "Codecs Parameter String" of https://www.webmproject.org/vp9/mp4/.\')}else if(ww.decoderConfig.codec.startsWith("av01")){if(!hx.test(ww.decoderConfig.codec))throw new TypeError(\'Video chunk metadata decoder configuration codec string for AV1 must be a valid AV1 codec string as specified in Section "Codecs Parameter String" of https://aomediacodec.github.io/av1-isobmff/.\')}else if(Ex.some((dw=>ww.decoderConfig.codec.startsWith(dw)))&&!Ex.some((dw=>ww.decoderConfig.codec===dw)))throw new TypeError(`Video chunk metadata decoder configuration codec string for ProRes must be one of the valid ProRes four-character codes: ${Ex.join(", ")}.`);if(null!==dw&&Ux(ww.decoderConfig.codec)!==dw)throw new TypeError(`Video chunk metadata decoder configuration codec string \'${ww.decoderConfig.codec}\' does not fit to the track codec \'${dw}\'.`)},ux=["mp4a","mp3","opus","vorbis","flac","ulaw","alaw","pcm","ac-3","ec-3","dts"],rx=(ww,dw)=>{if(!ww)throw new TypeError("Audio chunk metadata must be provided.");if("object"!==typeof ww)throw new TypeError("Audio chunk metadata must be an object.");if(!ww.decoderConfig)throw new TypeError("Audio chunk metadata must include a decoder configuration.");if("object"!==typeof ww.decoderConfig)throw new TypeError("Audio chunk metadata decoder configuration must be an object.");if("string"!==typeof ww.decoderConfig.codec)throw new TypeError("Audio chunk metadata decoder configuration must specify a codec string.");if(!ux.some((dw=>ww.decoderConfig.codec.startsWith(dw))))throw new TypeError("Audio chunk metadata decoder configuration codec string must be a valid audio codec string as specified in the Mediabunny Codec Registry.");if(!Number.isInteger(ww.decoderConfig.sampleRate)||ww.decoderConfig.sampleRate<=0)throw new TypeError("Audio chunk metadata decoder configuration must specify a valid sampleRate (positive integer).");if(!Number.isInteger(ww.decoderConfig.numberOfChannels)||ww.decoderConfig.numberOfChannels<=0)throw new TypeError("Audio chunk metadata decoder configuration must specify a valid numberOfChannels (positive integer).");if(void 0!==ww.decoderConfig.description&&!Kd(ww.decoderConfig.description))throw new TypeError("Audio chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");if(ww.decoderConfig.codec.startsWith("mp4a")&&"mp4a.69"!==ww.decoderConfig.codec&&"mp4a.6B"!==ww.decoderConfig.codec&&"mp4a.6b"!==ww.decoderConfig.codec){if(!["mp4a.40.2","mp4a.40.02","mp4a.40.5","mp4a.40.05","mp4a.40.29","mp4a.67"].includes(ww.decoderConfig.codec))throw new TypeError("Audio chunk metadata decoder configuration codec string for AAC must be a valid AAC codec string as specified in https://www.w3.org/TR/webcodecs-aac-codec-registration/.")}else if(ww.decoderConfig.codec.startsWith("mp3")||ww.decoderConfig.codec.startsWith("mp4a")){if("mp3"!==ww.decoderConfig.codec&&"mp4a.69"!==ww.decoderConfig.codec&&"mp4a.6B"!==ww.decoderConfig.codec&&"mp4a.6b"!==ww.decoderConfig.codec)throw new TypeError(\'Audio chunk metadata decoder configuration codec string for MP3 must be "mp3", "mp4a.69" or "mp4a.6B".\')}else if(ww.decoderConfig.codec.startsWith("opus")){if("opus"!==ww.decoderConfig.codec)throw new TypeError(\'Audio chunk metadata decoder configuration codec string for Opus must be "opus".\');if(ww.decoderConfig.description&&ww.decoderConfig.description.byteLength<18)throw new TypeError("Audio chunk metadata decoder configuration description, when specified, is expected to be an Identification Header as specified in Section 5.1 of RFC 7845.")}else if(ww.decoderConfig.codec.startsWith("vorbis")){if("vorbis"!==ww.decoderConfig.codec)throw new TypeError(\'Audio chunk metadata decoder configuration codec string for Vorbis must be "vorbis".\');if(!ww.decoderConfig.description)throw new TypeError("Audio chunk metadata decoder configuration for Vorbis must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-vorbis-codec-registration/.")}else if(ww.decoderConfig.codec.startsWith("flac")){if("flac"!==ww.decoderConfig.codec)throw new TypeError(\'Audio chunk metadata decoder configuration codec string for FLAC must be "flac".\');const dw=42;if(!ww.decoderConfig.description||ww.decoderConfig.description.byteLength<dw)throw new TypeError("Audio chunk metadata decoder configuration for FLAC must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-flac-codec-registration/.")}else if(ww.decoderConfig.codec.startsWith("ac-3")||ww.decoderConfig.codec.startsWith("ac3")){if("ac-3"!==ww.decoderConfig.codec)throw new TypeError(\'Audio chunk metadata decoder configuration codec string for AC-3 must be "ac-3".\')}else if(ww.decoderConfig.codec.startsWith("ec-3")||ww.decoderConfig.codec.startsWith("eac3")){if("ec-3"!==ww.decoderConfig.codec)throw new TypeError(\'Audio chunk metadata decoder configuration codec string for EC-3 must be "ec-3".\')}else if(ww.decoderConfig.codec.startsWith("dts")){if(!fx.includes(ww.decoderConfig.codec))throw new TypeError(`Audio chunk metadata decoder configuration codec string for DTS must be one of the following four-character codes: ${fx.join(", ")}.`)}else if((ww.decoderConfig.codec.startsWith("pcm")||ww.decoderConfig.codec.startsWith("ulaw")||ww.decoderConfig.codec.startsWith("alaw"))&&!Vx.includes(ww.decoderConfig.codec))throw new TypeError(`Audio chunk metadata decoder configuration codec string for PCM must be one of the supported PCM codecs (${Vx.join(", ")}).`);if(null!==dw&&Ux(ww.decoderConfig.codec)!==dw)throw new TypeError(`Audio chunk metadata decoder configuration codec string \'${ww.decoderConfig.codec}\' does not fit to the track codec \'${dw}\'.`)},lx=ww=>{if(!ww)throw new TypeError("Subtitle metadata must be provided.");if("object"!==typeof ww)throw new TypeError("Subtitle metadata must be an object.");if(!ww.config)throw new TypeError("Subtitle metadata must include a config object.");if("object"!==typeof ww.config)throw new TypeError("Subtitle metadata config must be an object.");if("string"!==typeof ww.config.description)throw new TypeError("Subtitle metadata config description must be a string.")};var kx;!function(ww){ww[ww.FrameCount=1]="FrameCount",ww[ww.FileSize=2]="FileSize",ww[ww.Toc=4]="Toc"}(kx||(kx={}));class Qx{constructor(ww,dw,xw,sw,Kw){this.bytes=ww,this.view=dw,this.offset=xw,this.start=sw,this.end=Kw,this.bufferPos=sw-xw}static tempFromBytes(ww){return new Qx(ww,Bw(ww),0,0,ww.length)}get length(){return this.end-this.start}get filePos(){return this.offset+this.bufferPos}set filePos(ww){this.bufferPos=ww-this.offset}get remainingLength(){return Math.max(this.end-this.filePos,0)}skip(ww){this.bufferPos+=ww}slice(ww){let dw=arguments.length>1&&void 0!==arguments[1]?arguments[1]:this.end-ww;if(ww<this.start||ww+dw>this.end)throw new RangeError("Slicing outside of original slice.");return new Qx(this.bytes,this.view,this.offset,ww,ww+dw)}}const Rx=(ww,dw)=>{if(ww.filePos<ww.start||ww.filePos+dw>ww.end)throw new RangeError(`Tried reading [${ww.filePos}, ${ww.filePos+dw}), but slice is [${ww.start}, ${ww.end}). This is likely an internal error, please report it alongside the file that caused it.`)},zx=(ww,dw)=>{Rx(ww,dw);const xw=ww.bytes.subarray(ww.bufferPos,ww.bufferPos+dw);return ww.bufferPos+=dw,xw};var ex,Gx;!function(ww){ww[ww.Unsynchronisation=128]="Unsynchronisation",ww[ww.ExtendedHeader=64]="ExtendedHeader",ww[ww.ExperimentalIndicator=32]="ExperimentalIndicator",ww[ww.Footer=16]="Footer"}(ex||(ex={})),function(ww){ww[ww.ISO_8859_1=0]="ISO_8859_1",ww[ww.UTF_16_WITH_BOM=1]="UTF_16_WITH_BOM",ww[ww.UTF_16_BE_NO_BOM=2]="UTF_16_BE_NO_BOM",ww[ww.UTF_8=3]="UTF_8"}(Gx||(Gx={}));class Fx{constructor(ww){this.mutex=new od,this.trackTimestampInfo=new WeakMap,this.output=ww}onTrackClose(ww){}validateTimestamp(ww,dw,xw){let sw=this.trackTimestampInfo.get(ww);if(sw){if(xw&&(sw.maxTimestampBeforeLastKeyPacket=sw.maxTimestamp),null!==sw.maxTimestampBeforeLastKeyPacket&&dw<sw.maxTimestampBeforeLastKeyPacket)throw new Error(`Timestamps cannot be smaller than the largest timestamp of the previous GOP (a GOP begins with a key packet and ends right before the next key packet). Got ${dw}s, but largest timestamp is ${sw.maxTimestampBeforeLastKeyPacket}s.`);sw.maxTimestamp=Math.max(sw.maxTimestamp,dw)}else{if(!xw)throw new Error("First packet must be a key packet.");sw={maxTimestamp:dw,maxTimestampBeforeLastKeyPacket:null},this.trackTimestampInfo.set(ww,sw)}}}const Zx=/<(?:(\\d{2}):)?(\\d{2}):(\\d{2}).(\\d{3})>/g;const Xx=ww=>{const dw=Math.floor(ww/36e5),xw=Math.floor(ww%36e5/6e4),sw=Math.floor(ww%6e4/1e3),Kw=ww%1e3;return dw.toString().padStart(2,"0")+":"+xw.toString().padStart(2,"0")+":"+sw.toString().padStart(2,"0")+"."+Kw.toString().padStart(3,"0")};class Bx{constructor(ww){this.writer=ww,this.helper=new Uint8Array(8),this.helperView=new DataView(this.helper.buffer),this.offsets=new WeakMap}writeU32(ww){this.helperView.setUint32(0,ww,!1),this.writer.write(this.helper.subarray(0,4))}writeU64(ww){this.helperView.setUint32(0,Math.floor(ww/2**32),!1),this.helperView.setUint32(4,ww,!1),this.writer.write(this.helper.subarray(0,8))}writeAscii(ww){for(let dw=0;dw<ww.length;dw++)this.helperView.setUint8(dw%8,ww.charCodeAt(dw)),dw%8===7&&this.writer.write(this.helper);ww.length%8!==0&&this.writer.write(this.helper.subarray(0,ww.length%8))}writeBox(ww){if(this.offsets.set(ww,this.writer.getPos()),ww.contents&&!ww.children)this.writeBoxHeader(ww,ww.size??ww.contents.byteLength+8),this.writer.write(ww.contents);else{const dw=this.writer.getPos();if(this.writeBoxHeader(ww,0),ww.contents&&this.writer.write(ww.contents),ww.children)for(const Kw of ww.children)Kw&&this.writeBox(Kw);const xw=this.writer.getPos(),sw=ww.size??xw-dw;this.writer.seek(dw),this.writeBoxHeader(ww,sw),this.writer.seek(xw)}}writeBoxHeader(ww,dw){this.writeU32(ww.largeSize?1:dw),this.writeAscii(ww.type),ww.largeSize&&this.writeU64(dw)}measureBoxHeader(ww){return 8+(ww.largeSize?8:0)}patchBox(ww){const dw=this.offsets.get(ww);rw(void 0!==dw);const xw=this.writer.getPos();this.writer.seek(dw),this.writeBox(ww),this.writer.seek(xw)}measureBox(ww){if(ww.contents&&!ww.children){return this.measureBoxHeader(ww)+ww.contents.byteLength}{let dw=this.measureBoxHeader(ww);if(ww.contents&&(dw+=ww.contents.byteLength),ww.children)for(const xw of ww.children)xw&&(dw+=this.measureBox(xw));return dw}}}const Lx=new Uint8Array(8),gx=new DataView(Lx.buffer),ws=ww=>[(ww%256+256)%256],ds=ww=>(gx.setUint16(0,ww,!1),[Lx[0],Lx[1]]),xs=ww=>(gx.setInt16(0,ww,!1),[Lx[0],Lx[1]]),ss=ww=>(gx.setUint32(0,ww,!1),[Lx[1],Lx[2],Lx[3]]),Ks=ww=>(gx.setUint32(0,ww,!1),[Lx[0],Lx[1],Lx[2],Lx[3]]),os=ww=>(gx.setInt32(0,ww,!1),[Lx[0],Lx[1],Lx[2],Lx[3]]),vs=ww=>(gx.setUint32(0,Math.floor(ww/2**32),!1),gx.setUint32(4,ww,!1),[Lx[0],Lx[1],Lx[2],Lx[3],Lx[4],Lx[5],Lx[6],Lx[7]]),Os=ww=>(gx.setInt32(0,Math.floor(ww/2**32),!1),gx.setUint32(4,ww,!1),[Lx[0],Lx[1],Lx[2],Lx[3],Lx[4],Lx[5],Lx[6],Lx[7]]),Ws=ww=>(gx.setInt16(0,256*ww,!1),[Lx[0],Lx[1]]),Ss=ww=>(gx.setInt32(0,65536*ww,!1),[Lx[0],Lx[1],Lx[2],Lx[3]]),Cs=ww=>(gx.setInt32(0,2**30*ww,!1),[Lx[0],Lx[1],Lx[2],Lx[3]]),Hs=(ww,dw)=>{const xw=[];let sw=ww;do{let ww=127&sw;sw>>=7,xw.length>0&&(ww|=128),xw.push(ww),void 0!==dw&&dw--}while(sw>0||dw);return xw.reverse()},bs=function(ww){let dw=arguments.length>1&&void 0!==arguments[1]&&arguments[1];const xw=Array(ww.length).fill(null).map(((dw,xw)=>ww.charCodeAt(xw)));return dw&&xw.push(0),xw},ms=ww=>[Ss(ww[0]),Ss(ww[1]),Cs(ww[2]),Ss(ww[3]),Ss(ww[4]),Cs(ww[5]),Ss(ww[6]),Ss(ww[7]),Cs(ww[8])],Ds=(ww,dw,xw)=>({type:ww,contents:dw&&new Uint8Array(dw.flat(10)),children:xw}),Ys=(ww,dw,xw,sw,Kw)=>Ds(ww,[ws(dw),ss(xw),sw??[]],Kw),ts=()=>Ds("styp",[bs("iso5"),Ks(0),bs("iso5"),bs("iso6"),bs("mp41"),bs("cmfc"),bs("dash")]),cs=(ww,dw)=>{const xw=Math.max(0,ww.minWrittenTimestamp);let sw=Math.max(0,ww.maxWrittenEndTimestamp-xw);return Number.isFinite(sw)||(sw=0),Ys("sidx",1,0,[Ks(1),Ks(BK),vs(gK(xw,BK)),vs(0),ds(0),ds(1),Ks(2147483647&dw),Ks(gK(sw,BK)),Ks(0)])},Ms=ww=>({type:"mdat",largeSize:ww}),ns=ww=>Ds("moov",void 0,[Vs(ww.creationTime,ww.trackDatas),...ww.trackDatas.map((dw=>Is(dw,ww.creationTime))),ww.isFragmented?HK(ww.trackDatas):null,EK(ww)]),Vs=(ww,dw)=>{const xw=Math.max(0,...dw.map((ww=>Math.max(0,gK(wo(ww),BK)+gK(ww.startTimestampOffset??0,BK))))),sw=Math.max(0,...dw.map((ww=>ww.track.id)))+1,Kw=!Gw(ww)||!Gw(xw),ow=Kw?vs:Ks;return Ys("mvhd",+Kw,0,[ow(ww),ow(ww),Ks(BK),ow(xw),Ss(1),Ws(1),Array(10).fill(0),ms(kw),Array(24).fill(0),Ks(sw)])},Is=(ww,dw)=>{const xw=LK(ww),sw=null!==ww.startTimestampOffset&&0!==ww.startTimestampOffset;return Ds("trak",void 0,[Ns(ww,dw),sw?Ps(ww):null,ys(ww,dw),void 0!==xw.name?Ds("udta",void 0,[Ds("name",[...gw.encode(xw.name)])]):null])},Ns=(ww,dw)=>{const xw=Math.max(0,gK(wo(ww),BK)+gK(ww.startTimestampOffset??0,BK)),sw=!Gw(dw)||!Gw(xw),Kw=sw?vs:Ks;let ow;if("video"===ww.type&&ww.track.metadata.transformationMatrix)ow=ww.track.metadata.transformationMatrix;else if("video"===ww.type){const{rotation:dw,flip:xw}=ww.track.metadata;ow=((ww,dw,xw)=>{const[sw,Kw,,ow,vw]=ww,Ow=Math.abs(sw)*dw+Math.abs(ow)*xw,Ww=Math.abs(Kw)*dw+Math.abs(vw)*xw;return zw(zw(Rw(-dw/2,-xw/2),ww),Rw(Ow/2,Ww/2))})(zw(Qw(dw??0),[xw?-1:1,0,0,0,1,0,0,0,1]),ww.info.width,ww.info.height)}else ow=kw;let vw=2;!1!==ww.track.metadata.disposition?.default&&(vw|=1);const Ow="video"===ww.type?0:"audio"===ww.type?1:"subtitle"===ww.type?2:Od(ww);return Ys("tkhd",+sw,vw,[Kw(dw),Kw(dw),Ks(ww.track.id),Ks(0),Kw(xw),Array(8).fill(0),ds(0),ds(Ow),Ws("audio"===ww.type?1:0),ds(0),ms(ow),Ss("video"===ww.type?ww.info.width:0),Ss("video"===ww.type?ww.info.height:0)])},Ps=ww=>{const dw=ww.startTimestampOffset;if(rw(null!==dw),dw>0){const xw=gK(dw,BK),sw=gK(wo(ww),BK),Kw=!Gw(xw)||!Gw(sw),ow=Kw?vs:Ks,vw=Kw?Os:os;return Ds("edts",void 0,[Ys("elst",Kw?1:0,0,[Ks(2),ow(xw),vw(-1),Ss(1),ow(sw),vw(0),Ss(1)])])}{const sw=gK(-dw,ww.timescale),Kw=Math.max(0,gK(wo(ww),BK)+gK(dw,BK)),ow=!((xw=sw)>=-(2**31)&&xw<2**31)||!Gw(Kw),vw=ow?vs:Ks,Ow=ow?Os:os;return Ds("edts",void 0,[Ys("elst",ow?1:0,0,[Ks(1),vw(Kw),Ow(sw),Ss(1)])])}var xw},ys=(ww,dw)=>Ds("mdia",void 0,[Es(ww,dw),Ts(!0,fs[ww.type],ps[ww.type]),Us(ww)]),Es=(ww,dw)=>{const xw=gK(wo(ww),ww.timescale),sw=!Gw(dw)||!Gw(xw),Kw=sw?vs:Ks;return Ys("mdhd",+sw,0,[Kw(dw),Kw(dw),Ks(ww.timescale),Kw(xw),ds(lK(ww.track.metadata.languageCode??Sd)),ds(0)])},fs={video:"vide",audio:"soun",subtitle:"text"},ps={video:"MediabunnyVideoHandler",audio:"MediabunnySoundHandler",subtitle:"MediabunnyTextHandler"},Ts=function(ww,dw,xw){let sw=arguments.length>3&&void 0!==arguments[3]?arguments[3]:"\\0\\0\\0\\0";return Ys("hdlr",0,0,[ww?bs("mhlr"):Ks(0),bs(dw),bs(sw),Ks(0),Ks(0),bs(xw,!0)])},Us=ww=>Ds("minf",void 0,[as[ww.type](),As(),us(ww)]),as={video:()=>Ys("vmhd",0,1,[ds(0),ds(0),ds(0),ds(0)]),audio:()=>Ys("smhd",0,0,[ds(0),ds(0)]),subtitle:()=>Ys("nmhd",0,0)},As=()=>Ds("dinf",void 0,[hs()]),hs=()=>Ys("dref",0,0,[Ks(1)],[qs()]),qs=()=>Ys("url ",0,1),us=ww=>{const dw=ww.compositionTimeOffsetTable.length>1||ww.compositionTimeOffsetTable.some((ww=>0!==ww.sampleCompositionTimeOffset));return Ds("stbl",void 0,[rs(ww),KK(ww),dw?SK(ww):null,dw?CK(ww):null,vK(ww),OK(ww),WK(ww),oK(ww)])},rs=ww=>{let dw;if("video"===ww.type)dw=ls(AK(ww.track.source._codec,ww.info.decoderConfig.codec),ww);else if("audio"===ww.type){const xw=hK(ww.track.source._codec,ww.info.decoderConfig.codec,ww.muxer.isQuickTime);rw(xw),dw=es(xw,ww)}else"subtitle"===ww.type&&(dw=sK(uK[ww.track.source._codec],ww));return rw(dw),Ys("stsd",0,0,[Ks(1)],[dw])},ls=(ww,dw)=>Ds(ww,[Array(6).fill(0),ds(1),ds(0),ds(0),Array(12).fill(0),ds(dw.info.width),ds(dw.info.height),Ks(4718592),Ks(4718592),Ks(0),ds(1),ws(18),bs(hd),Array(13).fill(0),ds(dw.info.hasAlphaChannel?32:24),xs(65535)],[jK[dw.track.source._codec]?.(dw)??null,Qs(dw),sd(dw.info.decoderConfig.colorSpace)?null:Rs(dw),ks(dw)]),ks=ww=>0===ww.avgBitrate&&0===ww.maxBitrate?null:Ds("btrt",[Ks(0),Ks(ww.maxBitrate),Ks(ww.avgBitrate)]),Qs=ww=>ww.info.pixelAspectRatio.num===ww.info.pixelAspectRatio.den?null:Ds("pasp",[Ks(ww.info.pixelAspectRatio.num),Ks(ww.info.pixelAspectRatio.den)]),Rs=ww=>{const dw=ww.info.decoderConfig.colorSpace;return Ds("colr",[bs(ww.muxer.isQuickTime?"nclc":"nclx"),ds(null!=dw?.primaries?wd[dw.primaries]:2),ds(null!=dw?.transfer?dd[dw.transfer]:2),ds(null!=dw?.matrix?xd[dw.matrix]:2),ww.muxer.isQuickTime?[]:ws((dw?.fullRange?1:0)<<7)])},zs=ww=>{if(!ww.info.decoderConfig)return null;const dw=ww.info.decoderConfig,xw=dw.codec.split("."),sw=Number(xw[1]),Kw=Number(xw[2]),ow=(Number(xw[3])<<4)+((xw[4]?Number(xw[4]):1)<<1)+(xw[8]?Number(xw[8]):Number(dw.colorSpace?.fullRange??0)),vw=xw[5]?Number(xw[5]):dw.colorSpace?.primaries?wd[dw.colorSpace.primaries]:1,Ow=xw[6]?Number(xw[6]):dw.colorSpace?.transfer?dd[dw.colorSpace.transfer]:1,Ww=xw[7]?Number(xw[7]):dw.colorSpace?.matrix?xd[dw.colorSpace.matrix]:1;return Ys("vpcC",1,0,[ws(sw),ws(Kw),ws(ow),ws(vw),ws(Ow),ws(Ww),ds(0)])},es=(ww,dw)=>{let xw,sw=0,Kw=16;const ow=Vx.includes(dw.track.source._codec);if(ow){const ww=dw.track.source._codec,{sampleSize:xw}=Tx(ww);Kw=8*xw,Kw>16&&(sw=1)}if(dw.muxer.isQuickTime&&(sw=1),0===sw)xw=[Array(6).fill(0),ds(1),ds(sw),ds(0),Ks(0),ds(dw.info.numberOfChannels),ds(Kw),ds(0),ds(0),ds(dw.info.sampleRate<65536?dw.info.sampleRate:0),ds(0)];else{const ww=ow?0:-2;xw=[Array(6).fill(0),ds(1),ds(sw),ds(0),Ks(0),ds(dw.info.numberOfChannels),ds(Math.min(Kw,16)),xs(ww),ds(0),ds(dw.info.sampleRate<65536?dw.info.sampleRate:0),ds(0),ow?[Ks(1),Ks(Kw/8),Ks(dw.info.numberOfChannels*Kw/8)]:[Ks(0),Ks(0),Ks(0)],Ks(2)]}return Ds(ww,xw,[qK(dw.track.source._codec,dw.muxer.isQuickTime)?.(dw)??null,ks(dw)])},Gs=ww=>{let dw;switch(ww.track.source._codec){case"aac":dw=64;break;case"mp3":dw=107;break;case"vorbis":dw=221;break;default:throw new Error(`Unhandled audio codec: ${ww.track.source._codec}`)}let xw=[...ws(dw),...ws(21),...ss(0),...Ks(ww.maxBitrate),...Ks(ww.avgBitrate)];if(ww.info.decoderConfig.description){const dw=Xw(ww.info.decoderConfig.description);xw=[...xw,...ws(5),...Hs(dw.byteLength),...dw]}return xw=[...ds(1),...ws(0),...ws(4),...Hs(xw.length),...xw,...ws(6),...ws(1),...ws(2)],xw=[...ws(3),...Hs(xw.length),...xw],Ys("esds",0,0,xw)},Fs=ww=>Ds("wave",void 0,[Zs(ww),Xs(ww),Ds("\\0\\0\\0\\0")]),Zs=ww=>Ds("frma",[bs(hK(ww.track.source._codec,ww.info.decoderConfig.codec,ww.muxer.isQuickTime))]),Xs=ww=>{const{littleEndian:dw}=Tx(ww.track.source._codec);return Ds("enda",[ds(+dw)])},Bs=ww=>{let dw=ww.info.numberOfChannels,xw=3840,sw=ww.info.sampleRate,Kw=0,ow=0,vw=new Uint8Array(0);const Ow=ww.info.decoderConfig?.description;if(Ow){rw(Ow.byteLength>=18);const ww=Xw(Ow),Ww=Kx(ww);dw=Ww.outputChannelCount,xw=Ww.preSkip,sw=Ww.inputSampleRate,Kw=Ww.outputGain,ow=Ww.channelMappingFamily,Ww.channelMappingTable&&(vw=Ww.channelMappingTable)}return Ds("dOps",[ws(0),ws(dw),ds(xw),Ks(sw),xs(Kw),ws(ow),...vw])},Ls=ww=>{const dw=ww.info.decoderConfig?.description;rw(dw);const xw=Xw(dw);return Ys("dfLa",0,0,[...xw.subarray(4)])},gs=ww=>{const{littleEndian:dw,sampleSize:xw}=Tx(ww.track.source._codec);return Ys("pcmC",0,0,[ws(+dw),ws(8*xw)])},wK=ww=>{rw(ww.info.primingPacket);const dw=(ww=>{if(ww.length<7)return null;if(11!==ww[0]||119!==ww[1])return null;const dw=new Pd(ww);dw.skipBits(16),dw.skipBits(16);const xw=dw.readBits(2);if(3===xw)return null;const sw=dw.readBits(6),Kw=dw.readBits(5);if(Kw>8)return null;const ow=dw.readBits(3),vw=dw.readBits(3);return 0!==(1&vw)&&1!==vw&&dw.skipBits(2),0!==(4&vw)&&dw.skipBits(2),2===vw&&dw.skipBits(2),{fscod:xw,bsid:Kw,bsmod:ow,acmod:vw,lfeon:dw.readBits(1),bitRateCode:Math.floor(sw/2)}})(ww.info.primingPacket.data);if(!dw)throw new Error("Couldn\'t extract AC-3 frame info from the audio packet. Ensure the packets contain valid AC-3 sync frames (as specified in ETSI TS 102 366).");const xw=new Uint8Array(3),sw=new Pd(xw);return sw.writeBits(2,dw.fscod),sw.writeBits(5,dw.bsid),sw.writeBits(3,dw.bsmod),sw.writeBits(3,dw.acmod),sw.writeBits(1,dw.lfeon),sw.writeBits(5,dw.bitRateCode),sw.writeBits(5,0),Ds("dac3",[...xw])},dK=ww=>{rw(ww.info.primingPacket);const dw=(ww=>{if(ww.length<6)return null;if(11!==ww[0]||119!==ww[1])return null;const dw=new Pd(ww);dw.skipBits(16);const xw=dw.readBits(2);if(dw.skipBits(3),0!==xw&&2!==xw)return null;const sw=dw.readBits(11),Kw=dw.readBits(2);let ow,vw=0;3===Kw?(vw=dw.readBits(2),ow=3):ow=dw.readBits(2);const Ow=dw.readBits(3),Ww=dw.readBits(1),Sw=dw.readBits(5);if(Sw<11||Sw>16)return null;const Cw=vx[ow];let Hw;return Hw=Kw<3?Ad[Kw]/1e3:jd[vw]/1e3,{dataRate:Math.round((sw+1)*Hw/(16*Cw)),substreams:[{fscod:Kw,fscod2:vw,bsid:Sw,bsmod:0,acmod:Ow,lfeon:Ww,numDepSub:0,chanLoc:0}]}})(ww.info.primingPacket.data);if(!dw)throw new Error("Couldn\'t extract E-AC-3 frame info from the audio packet. Ensure the packets contain valid E-AC-3 sync frames (as specified in ETSI TS 102 366).");let xw=16;for(const vw of dw.substreams)xw+=23,vw.numDepSub>0?xw+=9:xw+=1;const sw=Math.ceil(xw/8),Kw=new Uint8Array(sw),ow=new Pd(Kw);ow.writeBits(13,dw.dataRate),ow.writeBits(3,dw.substreams.length-1);for(const vw of dw.substreams)ow.writeBits(2,vw.fscod),ow.writeBits(5,vw.bsid),ow.writeBits(1,0),ow.writeBits(1,0),ow.writeBits(3,vw.bsmod),ow.writeBits(3,vw.acmod),ow.writeBits(1,vw.lfeon),ow.writeBits(3,0),ow.writeBits(4,vw.numDepSub),vw.numDepSub>0?ow.writeBits(9,vw.chanLoc):ow.writeBits(1,0);return Ds("dec3",[...Kw])},xK=ww=>{rw(ww.info.primingPacket);const dw=Yx(ww.info.primingPacket.data);if(!dw)throw new Error("Couldn\'t extract DTS frame info from the audio packet. Ensure the packets contain valid DTS frames as specified in ETSI TS 102 114.");return Ds("ddts",[...Mx(dw)])},sK=(ww,dw)=>Ds(ww,[Array(6).fill(0),ds(1)],[rK[dw.track.source._codec](dw),ks(dw)]),KK=ww=>Ys("stts",0,0,[Ks(ww.timeToSampleTable.length),ww.timeToSampleTable.map((ww=>[Ks(ww.sampleCount),Ks(ww.sampleDelta)]))]),oK=ww=>{if(ww.samples.every((ww=>"key"===ww.type)))return null;const dw=[...ww.samples.entries()].filter((ww=>{let[,dw]=ww;return"key"===dw.type}));return Ys("stss",0,0,[Ks(dw.length),dw.map((ww=>{let[dw]=ww;return Ks(dw+1)}))])},vK=ww=>Ys("stsc",0,0,[Ks(ww.compactlyCodedChunkTable.length),ww.compactlyCodedChunkTable.map((ww=>[Ks(ww.firstChunk),Ks(ww.samplesPerChunk),Ks(1)]))]),OK=ww=>{if("audio"===ww.type&&ww.info.requiresPcmTransformation){const{sampleSize:dw}=Tx(ww.track.source._codec);return Ys("stsz",0,0,[Ks(dw*ww.info.numberOfChannels),Ks(ww.samples.reduce(((dw,xw)=>dw+gK(xw.duration,ww.timescale)),0))])}return Ys("stsz",0,0,[Ks(0),Ks(ww.samples.length),ww.samples.map((ww=>Ks(ww.size)))])},WK=ww=>ww.finalizedChunks.length>0&&ew(ww.finalizedChunks).offset>=2**32?Ys("co64",0,0,[Ks(ww.finalizedChunks.length),ww.finalizedChunks.map((ww=>vs(ww.offset)))]):Ys("stco",0,0,[Ks(ww.finalizedChunks.length),ww.finalizedChunks.map((ww=>Ks(ww.offset)))]),SK=ww=>Ys("ctts",1,0,[Ks(ww.compositionTimeOffsetTable.length),ww.compositionTimeOffsetTable.map((ww=>[Ks(ww.sampleCount),os(ww.sampleCompositionTimeOffset)]))]),CK=ww=>{let dw=1/0,xw=-1/0,sw=1/0,Kw=-1/0;rw(ww.compositionTimeOffsetTable.length>0),rw(ww.samples.length>0);for(let vw=0;vw<ww.compositionTimeOffsetTable.length;vw++){const sw=ww.compositionTimeOffsetTable[vw];dw=Math.min(dw,sw.sampleCompositionTimeOffset),xw=Math.max(xw,sw.sampleCompositionTimeOffset)}for(let vw=0;vw<ww.samples.length;vw++){const dw=ww.samples[vw];sw=Math.min(sw,gK(dw.timestamp,ww.timescale)),Kw=Math.max(Kw,gK(dw.timestamp+dw.duration,ww.timescale))}const ow=Math.max(-dw,0);return Kw>=2**31?null:Ys("cslg",0,0,[os(ow),os(dw),os(xw),os(sw),os(Kw)])},HK=ww=>Ds("mvex",void 0,ww.map(bK)),bK=ww=>Ys("trex",0,0,[Ks(ww.track.id),Ks(1),Ks(0),Ks(0),Ks(0)]),mK=(ww,dw)=>Ds("moof",void 0,[DK(ww),...dw.map(tK)]),DK=ww=>Ys("mfhd",0,0,[Ks(ww)]),YK=ww=>{let dw=0,xw=0;const sw="delta"===ww.type;return xw|=+sw,dw|=sw?1:2,dw<<24|xw<<16},tK=ww=>Ds("traf",void 0,[cK(ww),MK(ww),nK(ww)]),cK=ww=>{rw(ww.currentChunk);let dw=0;dw|=8,dw|=16,dw|=32,dw|=131072;const xw=ww.currentChunk.samples[1]??ww.currentChunk.samples[0],sw={duration:xw.timescaleUnitsToNextSample,size:xw.size,flags:YK(xw)};return Ys("tfhd",0,131128,[Ks(ww.track.id),Ks(sw.duration),Ks(sw.size),Ks(sw.flags)])},MK=ww=>(rw(ww.currentChunk),Ys("tfdt",1,0,[vs(gK(ww.currentChunk.startTimestamp,ww.timescale))])),nK=ww=>{rw(ww.currentChunk);const dw=ww.currentChunk.samples.map((ww=>ww.timescaleUnitsToNextSample)),xw=ww.currentChunk.samples.map((ww=>ww.size)),sw=ww.currentChunk.samples.map(YK),Kw=ww.currentChunk.samples.map((dw=>gK(dw.timestamp-dw.decodeTimestamp,ww.timescale))),ow=new Set(dw),vw=new Set(xw),Ow=new Set(sw),Ww=new Set(Kw),Sw=2===Ow.size&&sw[0]!==sw[1],Cw=ow.size>1,Hw=vw.size>1,bw=!Sw&&Ow.size>1,mw=Ww.size>1||[...Ww].some((ww=>0!==ww));let Dw=0;return Dw|=1,Dw|=4*+Sw,Dw|=256*+Cw,Dw|=512*+Hw,Dw|=1024*+bw,Dw|=2048*+mw,Ys("trun",1,Dw,[Ks(ww.currentChunk.samples.length),Ks(ww.currentChunk.offset-ww.currentChunk.moofOffset||0),Sw?Ks(sw[0]):[],ww.currentChunk.samples.map(((ww,ow)=>[Cw?Ks(dw[ow]):[],Hw?Ks(xw[ow]):[],bw?Ks(sw[ow]):[],mw?os(Kw[ow]):[]]))])},VK=ww=>Ys("tfra",1,0,[Ks(ww.track.id),Ks(63),Ks(ww.finalizedChunks.length),ww.finalizedChunks.map((dw=>[vs(gK(dw.samples[0].timestamp,ww.timescale)),vs(dw.moofOffset),Ks(dw.trafIndex+1),Ks(1),Ks(1)]))]),IK=()=>Ys("mfro",0,0,[Ks(0)]),NK=()=>Ds("vtte"),PK=(ww,dw,xw,sw,Kw)=>Ds("vttc",void 0,[null!==Kw?Ds("vsid",[os(Kw)]):null,null!==xw?Ds("iden",[...gw.encode(xw)]):null,null!==dw?Ds("ctim",[...gw.encode(Xx(dw))]):null,null!==sw?Ds("sttg",[...gw.encode(sw)]):null,Ds("payl",[...gw.encode(ww)])]),yK=ww=>Ds("vtta",[...gw.encode(ww)]),EK=ww=>{const dw=[],xw=ww.format._options.metadataFormat??"auto",sw=ww.output._metadataTags;if("mdir"===xw||"auto"===xw&&!ww.isQuickTime){const ww=UK(sw);ww&&dw.push(ww)}else if("mdta"===xw){const ww=iK(sw);ww&&dw.push(ww)}else("udta"===xw||"auto"===xw&&ww.isQuickTime)&&fK(dw,ww.output._metadataTags);return 0===dw.length?null:Ds("udta",void 0,dw)},fK=(ww,dw)=>{for(const{key:xw,value:sw}of Yd(dw))switch(xw){case"title":ww.push(JK("\\xa9nam",sw));break;case"description":ww.push(JK("\\xa9des",sw));break;case"artist":ww.push(JK("\\xa9ART",sw));break;case"album":ww.push(JK("\\xa9alb",sw));break;case"albumArtist":ww.push(JK("albr",sw));break;case"genre":ww.push(JK("\\xa9gen",sw));break;case"date":ww.push(JK("\\xa9day",sw.toISOString().slice(0,10)));break;case"comment":ww.push(JK("\\xa9cmt",sw));break;case"lyrics":ww.push(JK("\\xa9lyr",sw));break;case"raw":case"discNumber":case"discsTotal":case"trackNumber":case"tracksTotal":case"beatsPerMinute":case"images":break;default:Od(xw)}if(dw.raw)for(const xw in dw.raw){const sw=dw.raw[xw];null==sw||4!==xw.length||ww.some((ww=>ww.type===xw))||("string"===typeof sw?ww.push(JK(xw,sw)):sw instanceof Uint8Array&&ww.push(Ds(xw,Array.from(sw))))}},JK=(ww,dw)=>{const xw=gw.encode(dw);return Ds(ww,[ds(xw.length),ds(lK("und")),Array.from(xw)])},pK={"image/jpeg":13,"image/png":14,"image/bmp":27},TK=(ww,dw)=>{const xw=[];for(const{key:sw,value:Kw}of Yd(ww))switch(sw){case"title":xw.push({key:dw?"title":"\\xa9nam",value:aK(Kw)});break;case"description":xw.push({key:dw?"description":"\\xa9des",value:aK(Kw)});break;case"artist":xw.push({key:dw?"artist":"\\xa9ART",value:aK(Kw)});break;case"album":xw.push({key:dw?"album":"\\xa9alb",value:aK(Kw)});break;case"albumArtist":xw.push({key:dw?"album_artist":"aART",value:aK(Kw)});break;case"comment":xw.push({key:dw?"comment":"\\xa9cmt",value:aK(Kw)});break;case"genre":xw.push({key:dw?"genre":"\\xa9gen",value:aK(Kw)});break;case"beatsPerMinute":dw||xw.push({key:"tmpo",value:Ds("data",[Ks(21),Ks(0),ds(Kw)])});break;case"lyrics":xw.push({key:dw?"lyrics":"\\xa9lyr",value:aK(Kw)});break;case"date":xw.push({key:dw?"date":"\\xa9day",value:aK(Kw.toISOString().slice(0,10))});break;case"images":for(const ww of Kw)"coverFront"===ww.kind&&xw.push({key:"covr",value:Ds("data",[Ks(pK[ww.mimeType]??0),Ks(0),Array.from(ww.data)])});break;case"trackNumber":if(dw){const dw=void 0!==ww.tracksTotal?`${Kw}/${ww.tracksTotal}`:Kw.toString();xw.push({key:"track",value:aK(dw)})}else xw.push({key:"trkn",value:Ds("data",[Ks(0),Ks(0),ds(0),ds(Kw),ds(ww.tracksTotal??0),ds(0)])});break;case"discNumber":dw||xw.push({key:"disc",value:Ds("data",[Ks(0),Ks(0),ds(0),ds(Kw),ds(ww.discsTotal??0),ds(0)])});break;case"tracksTotal":case"discsTotal":case"raw":break;default:Od(sw)}if(ww.raw)for(const sw in ww.raw){const Kw=ww.raw[sw];null==Kw||!dw&&4!==sw.length||xw.some((ww=>ww.key===sw))||("string"===typeof Kw?xw.push({key:sw,value:aK(Kw)}):Kw instanceof Uint8Array?xw.push({key:sw,value:Ds("data",[Ks(0),Ks(0),Array.from(Kw)])}):Kw instanceof Id&&xw.push({key:sw,value:Ds("data",[Ks(pK[Kw.mimeType]??0),Ks(0),Array.from(Kw.data)])}))}return xw},UK=ww=>{const dw=TK(ww,!1);return 0===dw.length?null:Ys("meta",0,0,void 0,[Ts(!1,"mdir","","appl"),Ds("ilst",void 0,dw.map((ww=>Ds(ww.key,void 0,[ww.value]))))])},iK=ww=>{const dw=TK(ww,!0);return 0===dw.length?null:Ds("meta",void 0,[Ts(!1,"mdta",""),Ys("keys",0,0,[Ks(dw.length)],dw.map((ww=>Ds("mdta",[...gw.encode(ww.key)])))),Ds("ilst",void 0,dw.map(((ww,dw)=>{const xw=String.fromCharCode(...Ks(dw+1));return Ds(xw,void 0,[ww.value])})))])},aK=ww=>Ds("data",[Ks(1),Ks(0),...gw.encode(ww)]),AK=(ww,dw)=>{switch(ww){case"avc":return dw.startsWith("avc3")?"avc3":"avc1";case"hevc":return"hvc1";case"vp8":return"vp08";case"vp9":return"vp09";case"av1":return"av01";case"prores":return dw}},jK={avc:ww=>ww.info.decoderConfig&&Ds("avcC",[...Xw(ww.info.decoderConfig.description)]),hevc:ww=>ww.info.decoderConfig&&Ds("hvcC",[...Xw(ww.info.decoderConfig.description)]),vp8:zs,vp9:zs,av1:ww=>Ds("av1C",Jx(ww.info.decoderConfig.codec)),prores:null},hK=(ww,dw,xw)=>{switch(ww){case"aac":case"mp3":case"vorbis":return"mp4a";case"opus":return"Opus";case"flac":return"fLaC";case"ulaw":return"ulaw";case"alaw":return"alaw";case"pcm-u8":return"raw ";case"pcm-s8":return"sowt";case"ac3":return"ac-3";case"eac3":return"ec-3";case"dts":return dw}if(xw)switch(ww){case"pcm-s16":return"sowt";case"pcm-s16be":return"twos";case"pcm-s24":case"pcm-s24be":return"in24";case"pcm-s32":case"pcm-s32be":return"in32";case"pcm-f32":case"pcm-f32be":return"fl32";case"pcm-f64":case"pcm-f64be":return"fl64"}else switch(ww){case"pcm-s16":case"pcm-s16be":case"pcm-s24":case"pcm-s24be":case"pcm-s32":case"pcm-s32be":return"ipcm";case"pcm-f32":case"pcm-f32be":case"pcm-f64":case"pcm-f64be":return"fpcm"}},qK=(ww,dw)=>{switch(ww){case"aac":case"mp3":case"vorbis":return Gs;case"opus":return Bs;case"flac":return Ls;case"ac3":return wK;case"eac3":return dK;case"dts":return xK}if(dw)switch(ww){case"pcm-s24":case"pcm-s24be":case"pcm-s32":case"pcm-s32be":case"pcm-f32":case"pcm-f32be":case"pcm-f64":case"pcm-f64be":return Fs}else switch(ww){case"pcm-s16":case"pcm-s16be":case"pcm-s24":case"pcm-s24be":case"pcm-s32":case"pcm-s32be":case"pcm-f32":case"pcm-f32be":case"pcm-f64":case"pcm-f64be":return gs}return null},uK={webvtt:"wvtt"},rK={webvtt:ww=>Ds("vttC",[...gw.encode(ww.info.config.description)])},lK=ww=>{rw(3===ww.length);let dw=0;for(let xw=0;xw<3;xw++)dw<<=5,dw+=ww.charCodeAt(xw)-96;return dw};class kK{constructor(ww,dw){if(this.finalized=!1,this.started=!1,this.pos=0,this.trackedWrites=null,this.trackedStart=-1,this.trackedEnd=-1,ww._writerAcquired)throw new Error("Can\'t have multiple Writers for the same Target.");this.target=ww,ww._setMonotonicity(dw),ww._writerAcquired=!0}start(){rw(!this.started),this.target._start(),this.started=!0}write(ww){rw(this.started&&!this.finalized),this.maybeTrackWrites(ww),this.target._write(ww,this.pos),this.pos+=ww.byteLength}seek(ww){this.pos=ww}getPos(){return this.pos}async flush(){return rw(this.started&&!this.finalized),this.target._flush()}async finalize(){rw(this.started&&!this.finalized),await this.target._finalize(),this.finalized=!0}maybeTrackWrites(ww){if(!this.trackedWrites)return;let dw=this.getPos();if(dw<this.trackedStart){if(dw+ww.byteLength<=this.trackedStart)return;ww=ww.subarray(this.trackedStart-dw),dw=0}const xw=dw+ww.byteLength-this.trackedStart;let sw=this.trackedWrites.byteLength;for(;sw<xw;)sw*=2;if(sw!==this.trackedWrites.byteLength){const ww=new Uint8Array(sw);ww.set(this.trackedWrites,0),this.trackedWrites=ww}this.trackedWrites.set(ww,dw-this.trackedStart),this.trackedEnd=Math.max(this.trackedEnd,dw+ww.byteLength)}startTrackingWrites(){this.trackedWrites=new Uint8Array(1024),this.trackedStart=this.getPos(),this.trackedEnd=this.trackedStart}stopTrackingWrites(){if(!this.trackedWrites)throw new Error("Internal error: Can\'t get tracked writes since nothing was tracked.");const ww={data:this.trackedWrites.subarray(0,this.trackedEnd-this.trackedStart),start:this.trackedStart,end:this.trackedEnd};return this.trackedWrites=null,ww}}xw(13);class QK extends nd{constructor(){super(...arguments),this._writerAcquired=!1,this._monotonicity=null,this.onwrite=null}_setMonotonicity(ww){!1!==this._monotonicity&&(this._monotonicity=ww)}_dispatchWrite(ww,dw){this.onwrite?.(ww,dw),this._emit("write",{start:ww,end:dw})}slice(ww){if(!Number.isInteger(ww)||ww<0)throw new TypeError("offset must be a non-negative integer.");return new FK(this,ww)}}const RK=65536,zK=2**32;class eK extends QK{constructor(){let ww=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{};if(super(),this.buffer=null,this._maxPos=0,!ww||"object"!==typeof ww)throw new TypeError("BufferTarget options, when provided, must be an object.");if(void 0!==ww.onFinalize&&"function"!==typeof ww.onFinalize)throw new TypeError("options.onFinalize, when provided, must be a function.");if(this._options=ww,this._supportsResize="resize"in new ArrayBuffer(0),this._supportsResize)try{this._buffer=new ArrayBuffer(RK,{maxByteLength:zK})}catch{this._buffer=new ArrayBuffer(RK),this._supportsResize=!1}else this._buffer=new ArrayBuffer(RK);this._bytes=new Uint8Array(this._buffer)}_ensureSize(ww){let dw=this._buffer.byteLength;for(;dw<ww;)dw*=2;if(dw!==this._buffer.byteLength){if(dw>zK)throw new Error("ArrayBuffer exceeded maximum size of 4294967296 bytes. Please consider using another target.");if(this._supportsResize)this._buffer.resize(dw);else{const ww=new ArrayBuffer(dw),xw=new Uint8Array(ww);xw.set(this._bytes,0),this._buffer=ww,this._bytes=xw}}}_start(){}_write(ww,dw){this._ensureSize(dw+ww.byteLength),this._bytes.set(ww,dw),this._maxPos=Math.max(this._maxPos,dw+ww.byteLength),this._dispatchWrite(dw,dw+ww.byteLength)}async _flush(){}async _finalize(){this.buffer=this._buffer.slice(0,this._maxPos),this._options.onFinalize&&await this._options.onFinalize(this.buffer),this._emit("finalized")}async _close(){}_getSlice(ww,dw){return this._bytes.slice(ww,dw)}}class GK extends QK{_start(){}_write(ww,dw){this._dispatchWrite(dw,dw+ww.byteLength)}async _flush(){}async _finalize(){this._emit("finalized")}async _close(){}}class FK extends QK{constructor(ww,dw){super(),this._baseTarget=ww,this._offset=dw}_start(){}_write(ww,dw){this._baseTarget._write(ww,this._offset+dw),this._dispatchWrite(dw,dw+ww.byteLength)}_flush(){return this._baseTarget._flush()}async _finalize(){this._emit("finalized")}async _close(){}_setMonotonicity(ww){super._setMonotonicity(ww),this._baseTarget._setMonotonicity(ww)}}class ZK{constructor(ww,dw){if(this.rootPath=ww,this.getTarget=dw,"string"!==typeof ww)throw new TypeError("rootPath must be a string.");if("function"!==typeof dw)throw new TypeError("getTarget must be a function.")}}const XK=ww=>{const dw=ww.filePos,xw=zx(ww,9),sw=new Pd(xw);if(4095!==sw.readBits(12))return null;sw.skipBits(1);if(0!==sw.readBits(2))return null;const Kw=sw.readBits(1),ow=sw.readBits(2)+1,vw=sw.readBits(4);if(15===vw)return null;sw.skipBits(1);const Ow=sw.readBits(3);if(0===Ow)throw new Error("ADTS frames with channel configuration 0 are not supported.");sw.skipBits(1),sw.skipBits(1),sw.skipBits(1),sw.skipBits(1);const Ww=sw.readBits(13);sw.skipBits(11);const Sw=sw.readBits(2)+1;if(1!==Sw)throw new Error("ADTS frames with more than one AAC frame are not supported.");let Cw=null;return 1===Kw?ww.filePos-=2:Cw=sw.readBits(16),{objectType:ow,samplingFrequencyIndex:vw,channelConfiguration:Ow,frameLength:Ww,numberOfAacFrames:Sw,crcCheck:Cw,startPos:dw}},BK=57600,LK=ww=>{const dw={},xw=ww.track;return void 0!==xw.metadata.name&&(dw.name=xw.metadata.name),dw},gK=function(ww,dw){const xw=ww*dw;return!(arguments.length>2&&void 0!==arguments[2])||arguments[2]?Math.round(xw):xw},wo=ww=>{if(0===ww.samples.length)return 0;let dw=1/0,xw=-1/0;for(let sw=0;sw<ww.samples.length;sw++){const Kw=ww.samples[sw];Kw.timestamp<dw&&(dw=Kw.timestamp),Kw.timestamp+Kw.duration>xw&&(xw=Kw.timestamp+Kw.duration)}return dw===1/0?0:xw-dw};class xo extends Fx{constructor(ww,dw){super(ww),this.writer=null,this.boxWriter=null,this.initWriter=null,this.initBoxWriter=null,this.auxTarget=new eK,this.auxWriter=new kK(this.auxTarget,!1),this.auxBoxWriter=new Bx(this.auxWriter),this.mdat=null,this.ftypSize=null,this.trackDatas=[],this.allTracksKnown=vd(),this.creationTime=Math.floor(Date.now()/1e3)+2082844800,this.finalizedChunks=[],this.wroteFragmentedHeader=!1,this.nextFragmentNumber=1,this.maxWrittenTimestamp=-1/0,this.minWrittenTimestamp=1/0,this.maxWrittenEndTimestamp=-1/0,this.segmentHeaderSize=null,this.format=dw,this.formatOptions={...dw._options},this.isQuickTime=dw instanceof Eo,this.isCmaf=dw instanceof yo,this.minimumFragmentDuration=this.formatOptions.minimumFragmentDuration??(dw instanceof yo?1/0:1),this.auxWriter.start()}async start(){const ww=await this.mutex.acquire();if(this.isCmaf?(this.fastStart="fragmented",this.isFragmented=!0):(this.writer=await this.output._getRootWriter((ww=>void 0!==this.formatOptions.fastStart?"fragmented"===this.formatOptions.fastStart:ww instanceof eK)),this.boxWriter=new Bx(this.writer),this.fastStart=this.formatOptions.fastStart??(this.writer.target instanceof eK&&"in-memory"),this.isFragmented="fragmented"===this.fastStart),this.isCmaf){if(!this.output._hasInitTarget())throw new Error("CMAF outputs require the initTarget field in OutputOptions to be set; the init segment will be written to it.");const ww=await this.output._getInitTarget(),dw=new kK(ww,!0);dw.start(),this.initWriter=dw,this.initBoxWriter=new Bx(dw)}const dw=this.output.tracks.some((ww=>ww.isVideoTrack()&&"avc"===ww.source._codec));{const ww=this.initBoxWriter??this.boxWriter;if(rw(ww),this.formatOptions.onFtyp&&ww.writer.startTrackingWrites(),ww.writeBox((ww=>{const dw=512;return ww.isQuickTime?Ds("ftyp",[bs("qt  "),Ks(dw),bs("qt  ")]):ww.fragmented?ww.cmaf?Ds("ftyp",[bs("iso5"),Ks(dw),bs("iso5"),bs("iso6"),bs("mp41"),bs("cmfc"),bs("dash")]):Ds("ftyp",[bs("iso5"),Ks(dw),bs("iso5"),bs("iso6"),bs("mp41")]):Ds("ftyp",[bs("isom"),Ks(dw),bs("isom"),ww.holdsAvc?bs("avc1"):[],bs("mp41")])})({isQuickTime:this.isQuickTime,holdsAvc:dw,fragmented:this.isFragmented,cmaf:this.isCmaf})),this.formatOptions.onFtyp){const{data:dw,start:xw}=ww.writer.stopTrackingWrites();this.formatOptions.onFtyp(dw,xw)}this.ftypSize=ww.writer.getPos(),this.isCmaf&&await this.initWriter.flush()}if("in-memory"===this.fastStart);else if("reserve"===this.fastStart){for(const xw of this.output.tracks)if(void 0===xw.metadata.maximumPacketCount)throw new Error("All tracks must specify maximumPacketCount in their metadata when using fastStart: \'reserve\'.")}else this.isFragmented||(rw(this.writer),rw(this.boxWriter),this.formatOptions.onMdat&&this.writer.startTrackingWrites(),this.mdat=Ms(!0),this.boxWriter.writeBox(this.mdat));await(this.writer?.flush());for(const xw of this.output.tracks)xw.isVideoTrack()&&xw.metadata.decoderConfig?this.getVideoTrackData(xw,xw.metadata.primingPacket??null,{decoderConfig:xw.metadata.decoderConfig}):xw.isAudioTrack()&&xw.metadata.decoderConfig&&this.getAudioTrackData(xw,xw.metadata.primingPacket??null,{decoderConfig:xw.metadata.decoderConfig});ww()}allTracksAreKnown(){for(const ww of this.output.tracks)if(!ww.source._closed&&!this.trackDatas.some((dw=>dw.track===ww)))return!1;return!0}async getMimeType(){await this.allTracksKnown.promise;const ww=this.trackDatas.map((ww=>{if("video"===ww.type)return ww.info.decoderConfig.codec;if("audio"===ww.type)return ww.info.decoderConfig.codec;return{webvtt:"wvtt"}[ww.track.source._codec]}));return(ww=>{let dw=(ww.hasVideo?"video/":ww.hasAudio?"audio/":"application/")+(ww.isQuickTime?"quicktime":"mp4");ww.codecStrings.length>0&&(dw+=`; codecs="${[...new Set(ww.codecStrings)].join(", ")}"`);return dw})({isQuickTime:this.isQuickTime,hasVideo:this.trackDatas.some((ww=>"video"===ww.type)),hasAudio:this.trackDatas.some((ww=>"audio"===ww.type)),codecStrings:ww})}getVideoTrackData(ww,dw,xw){const sw=this.trackDatas.find((dw=>dw.track===ww));if(sw)return sw;qx(xw,ww.source._codec),rw(xw),rw(xw.decoderConfig);const Kw={...xw.decoderConfig};rw(void 0!==Kw.codedWidth),rw(void 0!==Kw.codedHeight);let ow=!1;if("avc"!==ww.source._codec||Kw.description){if("hevc"===ww.source._codec&&!Kw.description){if(!dw)throw new Error("No HEVC description provided; you must therefore provide a priming packet.");const ww=Zd(dw.data);if(!ww)throw new Error("Couldn\'t extract an HEVCDecoderConfigurationRecord from the HEVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.265) when not providing a description, or provide a description (must be an HEVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in HEVC format.");Kw.description=(ww=>{const dw=[];dw.push(ww.configurationVersion),dw.push((3&ww.generalProfileSpace)<<6|(1&ww.generalTierFlag)<<5|31&ww.generalProfileIdc),dw.push(ww.generalProfileCompatibilityFlags>>>24&255),dw.push(ww.generalProfileCompatibilityFlags>>>16&255),dw.push(ww.generalProfileCompatibilityFlags>>>8&255),dw.push(255&ww.generalProfileCompatibilityFlags),dw.push(...ww.generalConstraintIndicatorFlags),dw.push(255&ww.generalLevelIdc),dw.push(240|ww.minSpatialSegmentationIdc>>8&15),dw.push(255&ww.minSpatialSegmentationIdc),dw.push(252|3&ww.parallelismType),dw.push(252|3&ww.chromaFormatIdc),dw.push(248|7&ww.bitDepthLumaMinus8),dw.push(248|7&ww.bitDepthChromaMinus8),dw.push(ww.avgFrameRate>>8&255),dw.push(255&ww.avgFrameRate),dw.push((3&ww.constantFrameRate)<<6|(7&ww.numTemporalLayers)<<3|(1&ww.temporalIdNested)<<2|3&ww.lengthSizeMinusOne),dw.push(255&ww.arrays.length);for(const xw of ww.arrays){dw.push((1&xw.arrayCompleteness)<<7|63&xw.nalUnitType),dw.push(xw.nalUnits.length>>8&255),dw.push(255&xw.nalUnits.length);for(const ww of xw.nalUnits){dw.push(ww.length>>8&255),dw.push(255&ww.length);for(let xw=0;xw<ww.length;xw++)dw.push(ww[xw])}}return new Uint8Array(dw)})(ww),ow=!0}}else{if(!dw)throw new Error("No AVC description provided; you must therefore provide a priming packet.");const ww=Rd(dw.data);if(!ww)throw new Error("Couldn\'t extract an AVCDecoderConfigurationRecord from the AVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.264) when not providing a description, or provide a description (must be an AVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in AVCC format.");Kw.description=(ww=>{const dw=[];dw.push(ww.configurationVersion),dw.push(ww.avcProfileIndication),dw.push(ww.profileCompatibility),dw.push(ww.avcLevelIndication),dw.push(252|3&ww.lengthSizeMinusOne),dw.push(224|31&ww.sequenceParameterSets.length);for(const xw of ww.sequenceParameterSets){const ww=xw.byteLength;dw.push(ww>>8),dw.push(255&ww);for(let sw=0;sw<ww;sw++)dw.push(xw[sw])}dw.push(ww.pictureParameterSets.length);for(const xw of ww.pictureParameterSets){const ww=xw.byteLength;dw.push(ww>>8),dw.push(255&ww);for(let sw=0;sw<ww;sw++)dw.push(xw[sw])}if((100===ww.avcProfileIndication||110===ww.avcProfileIndication||122===ww.avcProfileIndication||144===ww.avcProfileIndication)&&null!==ww.chromaFormat){rw(null!==ww.bitDepthLumaMinus8),rw(null!==ww.bitDepthChromaMinus8),rw(null!==ww.sequenceParameterSetExt),dw.push(252|3&ww.chromaFormat),dw.push(248|7&ww.bitDepthLumaMinus8),dw.push(248|7&ww.bitDepthChromaMinus8),dw.push(ww.sequenceParameterSetExt.length);for(const xw of ww.sequenceParameterSetExt){const ww=xw.byteLength;dw.push(ww>>8),dw.push(255&ww);for(let sw=0;sw<ww;sw++)dw.push(xw[sw])}}return new Uint8Array(dw)})(ww),ow=!0}const vw=((ww,dw)=>{const xw=ww<0?-1:1;let sw=0,Kw=1,ow=1,vw=0,Ow=ww=Math.abs(ww);for(;;){const ww=Math.floor(Ow),Ww=ww*ow+sw,Sw=ww*vw+Kw;if(Sw>dw)return{num:xw*ow,den:vw};if(sw=ow,Kw=vw,ow=Ww,vw=Sw,Ow=1/(Ow-ww),!isFinite(Ow))break}return{num:xw*ow,den:vw}})(1/(ww.metadata.frameRate??BK),1e6).den,Ow=Kw.displayAspectWidth,Ww=Kw.displayAspectHeight,Sw=void 0===Ow||void 0===Ww?{num:1,den:1}:cd({num:Ow*Kw.codedHeight,den:Ww*Kw.codedWidth}),Cw="ap4h"===Kw.codec||"ap4x"===Kw.codec,Hw={muxer:this,track:ww,type:"video",info:{width:Kw.codedWidth,height:Kw.codedHeight,pixelAspectRatio:Sw,decoderConfig:Kw,requiresAnnexBTransformation:ow,hasAlphaChannel:Cw},timescale:vw,samples:[],sampleQueue:[],timestampProcessingQueue:[],timeToSampleTable:[],compositionTimeOffsetTable:[],lastTimescaleUnits:null,lastSample:null,startTimestampOffset:null,finalizedChunks:[],currentChunk:null,compactlyCodedChunkTable:[],closed:!1,avgBitrate:ww.source._nominalBitrate??ww.metadata.averageBitrate??0,maxBitrate:ww.source._nominalBitrate??ww.metadata.bitrate??0};return this.trackDatas.push(Hw),this.trackDatas.sort(((ww,dw)=>ww.track.id-dw.track.id)),this.allTracksAreKnown()&&this.allTracksKnown.resolve(),Hw}getAudioTrackData(ww,dw,xw){const sw=this.trackDatas.find((dw=>dw.track===ww));if(sw)return sw;rx(xw,ww.source._codec),rw(xw),rw(xw.decoderConfig);const Kw={...xw.decoderConfig};let ow=!1;if("aac"===ww.source._codec&&!Kw.description){if(!dw)throw new Error("No AAC description provided; you must therefore provide a priming packet.");const ww=XK(Qx.tempFromBytes(dw.data));if(!ww)throw new Error("Couldn\'t parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");const xw=yd[ww.samplingFrequencyIndex],sw=Ed[ww.channelConfiguration];if(void 0===xw||void 0===sw)throw new Error("Invalid ADTS frame header.");Kw.description=fd({objectType:ww.objectType,outputSampleRate:xw,outputNumberOfChannels:sw}),ow=!0}if(!dw){if("ac3"===ww.source._codec||"eac3"===ww.source._codec)throw new Error("AC-3/E-AC-3 require a priming packet.");if("dts"===ww.source._codec)throw new Error("DTS requires a priming packet.")}const vw={muxer:this,track:ww,type:"audio",info:{numberOfChannels:xw.decoderConfig.numberOfChannels,sampleRate:xw.decoderConfig.sampleRate,decoderConfig:Kw,requiresPcmTransformation:!this.isFragmented&&Vx.includes(ww.source._codec),expectedNextPcmPacketTimestamp:null,requiresAdtsStripping:ow,primingPacket:dw},timescale:Kw.sampleRate,samples:[],sampleQueue:[],timestampProcessingQueue:[],timeToSampleTable:[],compositionTimeOffsetTable:[],lastTimescaleUnits:null,lastSample:null,startTimestampOffset:null,finalizedChunks:[],currentChunk:null,compactlyCodedChunkTable:[],closed:!1,avgBitrate:ww.source._nominalBitrate??ww.metadata.averageBitrate??0,maxBitrate:ww.source._nominalBitrate??ww.metadata.bitrate??0};return this.trackDatas.push(vw),this.trackDatas.sort(((ww,dw)=>ww.track.id-dw.track.id)),this.allTracksAreKnown()&&this.allTracksKnown.resolve(),vw}getSubtitleTrackData(ww,dw){const xw=this.trackDatas.find((dw=>dw.track===ww));if(xw)return xw;lx(dw),rw(dw),rw(dw.config);const sw={muxer:this,track:ww,type:"subtitle",info:{config:dw.config},timescale:1e3,samples:[],sampleQueue:[],timestampProcessingQueue:[],timeToSampleTable:[],compositionTimeOffsetTable:[],lastTimescaleUnits:null,lastSample:null,startTimestampOffset:null,finalizedChunks:[],currentChunk:null,compactlyCodedChunkTable:[],closed:!1,avgBitrate:ww.source._nominalBitrate??ww.metadata.averageBitrate??0,maxBitrate:ww.source._nominalBitrate??ww.metadata.bitrate??0,lastCueEndTimestamp:null,cueQueue:[],nextSourceId:0,cueToSourceId:new WeakMap};return this.trackDatas.push(sw),this.trackDatas.sort(((ww,dw)=>ww.track.id-dw.track.id)),this.allTracksAreKnown()&&this.allTracksKnown.resolve(),sw}async addEncodedVideoPacket(ww,dw,xw){const sw=await this.mutex.acquire();try{const sw=this.getVideoTrackData(ww,dw,xw);let Kw=dw.data;if(sw.info.requiresAnnexBTransformation){const ww=[...rd(Kw)].map((ww=>Kw.subarray(ww.offset,ww.offset+ww.length)));if(0===ww.length)throw new Error("Failed to transform packet data. Make sure all packets are provided in Annex B format, as specified in ITU-T-REC-H.264 and ITU-T-REC-H.265.");Kw=Qd(ww,4)}this.validateTimestamp(sw.track,dw.timestamp,"key"===dw.type);const ow=this.createSampleForTrack(sw,Kw,dw.timestamp,dw.duration,dw.type);await this.registerSample(sw,ow)}finally{sw()}}async addEncodedAudioPacket(ww,dw,xw){const sw=await this.mutex.acquire();try{const sw=this.getAudioTrackData(ww,dw,xw);let Kw=dw.data;if(sw.info.requiresAdtsStripping){const ww=XK(Qx.tempFromBytes(Kw));if(!ww)throw new Error("Expected ADTS frame, didn\'t get one.");const dw=null===ww.crcCheck?7:9;Kw=Kw.subarray(dw)}this.validateTimestamp(sw.track,dw.timestamp,"key"===dw.type);let ow=dw.timestamp,vw=dw.duration;if(sw.info.requiresPcmTransformation){const ww=Tx(sw.info.decoderConfig.codec).sampleSize*sw.info.numberOfChannels;if(vw=Kw.byteLength/ww/sw.info.sampleRate,null!==sw.info.expectedNextPcmPacketTimestamp){const ww=ow-sw.info.expectedNextPcmPacketTimestamp;if(ww<.01)ow=sw.info.expectedNextPcmPacketTimestamp;else{const dw=await this.padWithSilence(sw,sw.info.expectedNextPcmPacketTimestamp,ww);ow=sw.info.expectedNextPcmPacketTimestamp+dw}}sw.info.expectedNextPcmPacketTimestamp=ow+vw}const Ow=this.createSampleForTrack(sw,Kw,ow,vw,dw.type);await this.registerSample(sw,Ow)}finally{sw()}}async padWithSilence(ww,dw,xw){const sw=gK(xw,ww.timescale);if(xw=sw/ww.timescale,sw>0){const{sampleSize:Kw,silentValue:ow}=Tx(ww.info.decoderConfig.codec),vw=sw*ww.info.numberOfChannels,Ow=new Uint8Array(Kw*vw).fill(ow),Ww=this.createSampleForTrack(ww,new Uint8Array(Ow.buffer),dw,xw,"key");await this.registerSample(ww,Ww)}return xw}async addSubtitleCue(ww,dw,xw){const sw=await this.mutex.acquire();try{const sw=this.getSubtitleTrackData(ww,xw);this.validateTimestamp(sw.track,dw.timestamp,!0),"webvtt"===ww.source._codec&&(sw.cueQueue.push(dw),await this.processWebVTTCues(sw,dw.timestamp))}finally{sw()}}async processWebVTTCues(ww,dw){for(;ww.cueQueue.length>0;){ww.lastCueEndTimestamp??=Math.min(0,ww.cueQueue[0].timestamp);const xw=new Set([]);for(const Ww of ww.cueQueue)rw(Ww.timestamp<=dw),rw(ww.lastCueEndTimestamp<=Ww.timestamp+Ww.duration),xw.add(Math.max(Ww.timestamp,ww.lastCueEndTimestamp)),xw.add(Ww.timestamp+Ww.duration);const sw=[...xw].sort(((ww,dw)=>ww-dw)),Kw=sw[0],ow=sw[1]??Kw;if(dw<ow)break;if(ww.lastCueEndTimestamp<Kw){this.auxWriter.seek(0);const dw=NK();this.auxBoxWriter.writeBox(dw);const xw=this.auxTarget._getSlice(0,this.auxWriter.getPos()),sw=this.createSampleForTrack(ww,xw,ww.lastCueEndTimestamp,Kw-ww.lastCueEndTimestamp,"key");await this.registerSample(ww,sw),ww.lastCueEndTimestamp=Kw}this.auxWriter.seek(0);for(let dw=0;dw<ww.cueQueue.length;dw++){const xw=ww.cueQueue[dw];if(xw.timestamp>=ow)break;Zx.lastIndex=0;const sw=Zx.test(xw.text),vw=xw.timestamp+xw.duration;let Ow=ww.cueToSourceId.get(xw);if(void 0===Ow&&ow<vw&&(Ow=ww.nextSourceId++,ww.cueToSourceId.set(xw,Ow)),xw.notes){const ww=yK(xw.notes);this.auxBoxWriter.writeBox(ww)}const Ww=PK(xw.text,sw?Kw:null,xw.identifier??null,xw.settings??null,Ow??null);this.auxBoxWriter.writeBox(Ww),vw===ow&&ww.cueQueue.splice(dw--,1)}const vw=this.auxTarget._getSlice(0,this.auxWriter.getPos()),Ow=this.createSampleForTrack(ww,vw,Kw,ow-Kw,"key");await this.registerSample(ww,Ow),ww.lastCueEndTimestamp=ow}}createSampleForTrack(ww,dw,xw,sw,Kw){return{timestamp:xw,decodeTimestamp:xw,duration:sw,data:dw,size:dw.byteLength,type:Kw,timescaleUnitsToNextSample:gK(sw,ww.timescale)}}processTimestamps(ww,dw){if(0===ww.timestampProcessingQueue.length)return;if("audio"===ww.type&&ww.info.requiresPcmTransformation){rw(!this.isFragmented),ww.startTimestampOffset??=ww.timestampProcessingQueue[0].timestamp;let dw=0;for(let xw=0;xw<ww.timestampProcessingQueue.length;xw++){const sw=ww.timestampProcessingQueue[xw];dw+=gK(sw.duration,ww.timescale)}if(0===ww.timeToSampleTable.length)ww.timeToSampleTable.push({sampleCount:dw,sampleDelta:1});else{ew(ww.timeToSampleTable).sampleCount+=dw}return void(ww.timestampProcessingQueue.length=0)}const xw=ww.timestampProcessingQueue.map((ww=>ww.timestamp)).sort(((ww,dw)=>ww-dw));this.isFragmented?ww.startTimestampOffset??=Math.min(xw[0],0):ww.startTimestampOffset??=xw[0];for(let sw=0;sw<ww.timestampProcessingQueue.length;sw++){const dw=ww.timestampProcessingQueue[sw];dw.decodeTimestamp=xw[sw];const Kw=gK(dw.timestamp-dw.decodeTimestamp,ww.timescale),ow=gK(dw.duration,ww.timescale);if(null!==ww.lastTimescaleUnits){rw(ww.lastSample);const xw=gK(dw.decodeTimestamp,ww.timescale,!1),sw=Math.round(xw-ww.lastTimescaleUnits);if(rw(sw>=0),ww.lastTimescaleUnits+=sw,ww.lastSample.timescaleUnitsToNextSample=sw,!this.isFragmented){let dw=ew(ww.timeToSampleTable);if(rw(dw),1===dw.sampleCount){dw.sampleDelta=sw;const xw=ww.timeToSampleTable[ww.timeToSampleTable.length-2];xw&&xw.sampleDelta===sw&&(xw.sampleCount++,ww.timeToSampleTable.pop(),dw=xw)}else dw.sampleDelta!==sw&&(dw.sampleCount--,ww.timeToSampleTable.push(dw={sampleCount:1,sampleDelta:sw}));dw.sampleDelta===ow?dw.sampleCount++:ww.timeToSampleTable.push({sampleCount:1,sampleDelta:ow});const xw=ew(ww.compositionTimeOffsetTable);rw(xw),xw.sampleCompositionTimeOffset===Kw?xw.sampleCount++:ww.compositionTimeOffsetTable.push({sampleCount:1,sampleCompositionTimeOffset:Kw})}}else ww.lastTimescaleUnits=gK(dw.decodeTimestamp,ww.timescale,!1),this.isFragmented||(ww.timeToSampleTable.push({sampleCount:1,sampleDelta:ow}),ww.compositionTimeOffsetTable.push({sampleCount:1,sampleCompositionTimeOffset:Kw}));ww.lastSample=dw}if(ww.timestampProcessingQueue.length=0,rw(ww.lastSample),rw(null!==ww.lastTimescaleUnits),void 0!==dw&&0===ww.lastSample.timescaleUnitsToNextSample){rw("key"===dw.type);const xw=gK(dw.timestamp,ww.timescale,!1),sw=Math.round(xw-ww.lastTimescaleUnits);ww.lastSample.timescaleUnitsToNextSample=sw}}async registerSample(ww,dw){"key"===dw.type&&this.processTimestamps(ww,dw),ww.timestampProcessingQueue.push(dw),this.isFragmented?(ww.sampleQueue.push(dw),await this.interleaveSamples()):"reserve"===this.fastStart?await this.registerSampleFastStartReserve(ww,dw):await this.addSampleToTrack(ww,dw)}async addSampleToTrack(ww,dw){if(!this.isFragmented&&(ww.samples.push(dw),"reserve"===this.fastStart)){const dw=ww.track.metadata.maximumPacketCount;if(rw(void 0!==dw),ww.samples.length>dw)throw new Error(`Track #${ww.track.id} has already reached the maximum packet count (${dw}). Either add less packets or increase the maximum packet count.`)}let xw=!1;if(ww.currentChunk){ww.currentChunk.startTimestamp=Math.min(ww.currentChunk.startTimestamp,dw.timestamp);const sw=dw.timestamp-ww.currentChunk.startTimestamp;if(this.isFragmented){const Kw=this.trackDatas.every((xw=>{if(ww===xw)return"key"===dw.type;const sw=xw.sampleQueue[0];return sw?"key"===sw.type:xw.closed}));sw>=this.minimumFragmentDuration&&Kw&&dw.timestamp>this.maxWrittenTimestamp&&(xw=!0,await this.finalizeFragment())}else xw=sw>=.5}else xw=!0;xw&&(ww.currentChunk&&await this.finalizeCurrentChunk(ww),ww.currentChunk={startTimestamp:dw.timestamp,samples:[],offset:null,moofOffset:null,trafIndex:null}),rw(ww.currentChunk),ww.currentChunk.samples.push(dw),this.isFragmented&&(this.maxWrittenTimestamp=Math.max(this.maxWrittenTimestamp,dw.timestamp),this.maxWrittenEndTimestamp=Math.max(this.maxWrittenEndTimestamp,dw.timestamp+dw.duration),this.minWrittenTimestamp=Math.min(this.minWrittenTimestamp,dw.timestamp))}async finalizeCurrentChunk(ww){if(rw(!this.isFragmented),rw(this.writer),!ww.currentChunk)return;ww.finalizedChunks.push(ww.currentChunk),this.finalizedChunks.push(ww.currentChunk);let dw=ww.currentChunk.samples.length;if("audio"===ww.type&&ww.info.requiresPcmTransformation&&(dw=ww.currentChunk.samples.reduce(((dw,xw)=>dw+gK(xw.duration,ww.timescale)),0)),0!==ww.compactlyCodedChunkTable.length&&ew(ww.compactlyCodedChunkTable).samplesPerChunk===dw||ww.compactlyCodedChunkTable.push({firstChunk:ww.finalizedChunks.length,samplesPerChunk:dw}),"in-memory"!==this.fastStart){ww.currentChunk.offset=this.writer.getPos();for(const dw of ww.currentChunk.samples)rw(dw.data),this.writer.write(dw.data),dw.data=null;await this.writer.flush()}else ww.currentChunk.offset=0}async interleaveSamples(){let ww=arguments.length>0&&void 0!==arguments[0]&&arguments[0];if(rw(this.isFragmented),ww||this.allTracksAreKnown())ww:for(;;){let dw=null,xw=1/0;for(const Kw of this.trackDatas){if(!ww&&0===Kw.sampleQueue.length&&!Kw.closed)break ww;Kw.sampleQueue.length>0&&Kw.sampleQueue[0].timestamp<xw&&(dw=Kw,xw=Kw.sampleQueue[0].timestamp)}if(!dw)break;const sw=dw.sampleQueue.shift();await this.addSampleToTrack(dw,sw)}}async finalizeFragment(){let ww=arguments.length>0&&void 0!==arguments[0]?arguments[0]:!this.isCmaf;if(rw(this.isFragmented),!this.wroteFragmentedHeader){this.wroteFragmentedHeader=!0;const ww=this.initBoxWriter??this.boxWriter;rw(ww),this.formatOptions.onMoov&&ww.writer.startTrackingWrites(),this.ensureOneEnabledTrack();const dw=ns(this);if(ww.writeBox(dw),this.formatOptions.onMoov){const{data:dw,start:xw}=ww.writer.stopTrackingWrites();this.formatOptions.onMoov(dw,xw)}if(this.isCmaf){rw(this.initWriter),await this.initWriter.flush(),await this.initWriter.finalize(),this.writer=await this.output._getRootWriter(!0),this.boxWriter=new Bx(this.writer);const ww=this.boxWriter.measureBox(ts()),dw=this.boxWriter.measureBox(cs(this,0));this.segmentHeaderSize=ww+dw,this.writer.seek(this.segmentHeaderSize)}}rw(this.writer),rw(this.boxWriter);const dw=this.trackDatas.filter((ww=>ww.currentChunk));if(0===dw.length)return void(ww&&await this.writer.flush());const xw=this.nextFragmentNumber++,sw=mK(xw,dw),Kw=this.writer.getPos(),ow=Kw+this.boxWriter.measureBox(sw);let vw=ow+8,Ow=1/0;for(let bw=0;bw<dw.length;bw++){const ww=dw[bw];rw(ww.currentChunk),rw(null!==ww.startTimestampOffset),ww.currentChunk.offset=vw,ww.currentChunk.moofOffset=Kw,ww.currentChunk.trafIndex=bw,ww.currentChunk.startTimestamp-=ww.startTimestampOffset;for(const dw of ww.currentChunk.samples)vw+=dw.size,dw.timestamp-=ww.startTimestampOffset,dw.decodeTimestamp-=ww.startTimestampOffset;Ow=Math.min(Ow,ww.currentChunk.startTimestamp)}const Ww=vw-ow,Sw=Ww>=2**32;if(Sw)for(const bw of dw)bw.currentChunk.offset+=8;this.formatOptions.onMoof&&this.writer.startTrackingWrites();const Cw=mK(xw,dw);if(this.boxWriter.writeBox(Cw),this.formatOptions.onMoof){const{data:ww,start:dw}=this.writer.stopTrackingWrites();this.formatOptions.onMoof(ww,dw,Ow)}rw(this.writer.getPos()===ow),this.formatOptions.onMdat&&this.writer.startTrackingWrites();const Hw=Ms(Sw);Hw.size=Ww,this.boxWriter.writeBox(Hw),this.writer.seek(ow+(Sw?16:8));for(const bw of dw)for(const ww of bw.currentChunk.samples)this.writer.write(ww.data),ww.data=null;if(this.formatOptions.onMdat){const{data:ww,start:dw}=this.writer.stopTrackingWrites();this.formatOptions.onMdat(ww,dw)}for(const bw of dw)bw.finalizedChunks.push(bw.currentChunk),this.finalizedChunks.push(bw.currentChunk),bw.currentChunk=null;ww&&await this.writer.flush()}async registerSampleFastStartReserve(ww,dw){this.allTracksAreKnown()?(this.mdat||await this.createFastStartReserveMdat(),await this.addSampleToTrack(ww,dw)):ww.sampleQueue.push(dw)}async createFastStartReserveMdat(){rw(this.writer),rw(this.boxWriter),this.ensureOneEnabledTrack();const ww=ns(this),dw=this.boxWriter.measureBox(ww)+this.computeSampleTableSizeUpperBound()+4096;rw(null!==this.ftypSize),this.writer.seek(this.ftypSize+dw),this.formatOptions.onMdat&&this.writer.startTrackingWrites(),this.mdat=Ms(!0),this.boxWriter.writeBox(this.mdat);for(const xw of this.trackDatas){for(const ww of xw.sampleQueue)await this.addSampleToTrack(xw,ww);xw.sampleQueue.length=0}}computeSampleTableSizeUpperBound(){rw("reserve"===this.fastStart);let ww=0;for(const dw of this.trackDatas){const xw=dw.track.metadata.maximumPacketCount;rw(void 0!==xw),ww+=8*Math.ceil(2/3*xw),ww+=4*xw,ww+=8*Math.ceil(2/3*xw),ww+=12*Math.ceil(2/3*xw),ww+=4*xw,ww+=8*xw}return ww}async onTrackClose(ww){const dw=await this.mutex.acquire(),xw=this.trackDatas.find((dw=>dw.track===ww));xw&&(xw.closed=!0,"subtitle"===xw.type&&"webvtt"===ww.source._codec&&await this.processWebVTTCues(xw,1/0),this.processTimestamps(xw)),this.allTracksAreKnown()&&this.allTracksKnown.resolve(),this.isFragmented&&await this.interleaveSamples(),dw()}ensureOneEnabledTrack(){for(const ww of["video","audio","subtitle"]){const dw=this.trackDatas.filter((dw=>dw.type===ww));if(0===dw.length)continue;if(!dw.some((ww=>!1!==ww.track.metadata.disposition?.default))){const ww=dw[0];ww.track.metadata.disposition={...ww.track.metadata.disposition,default:!0}}}}async forceFragmentFinalization(){rw(this.isFragmented);const ww=await this.mutex.acquire();try{for(const ww of this.trackDatas)"subtitle"===ww.type&&"webvtt"===ww.track.source._codec&&await this.processWebVTTCues(ww,1/0),this.processTimestamps(ww);await this.interleaveSamples(!0),await this.finalizeFragment()}finally{ww()}}async finalize(){const ww=await this.mutex.acquire();this.allTracksKnown.resolve(),this.ensureOneEnabledTrack(),this.mdat||"reserve"!==this.fastStart||await this.createFastStartReserveMdat();for(const xw of this.trackDatas)xw.closed=!0,"subtitle"===xw.type&&"webvtt"===xw.track.source._codec&&await this.processWebVTTCues(xw,1/0),this.processTimestamps(xw);if(this.isFragmented)await this.interleaveSamples(!0),await this.finalizeFragment(!1);else for(const xw of this.trackDatas){await this.finalizeCurrentChunk(xw);const ww=wo(xw);if(ww>0){let dw=0;for(const ww of xw.samples)dw+=ww.size;xw.avgBitrate=Math.round(8*dw/ww)}else xw.avgBitrate=0;let dw=0,sw=0,Kw=0;for(let ow=0;ow<xw.samples.length;ow++){const ww=xw.samples[ow];for(sw+=ww.size;ww.decodeTimestamp-xw.samples[dw].decodeTimestamp>=1;)sw-=xw.samples[dw].size,dw++;Kw=Math.max(Kw,sw)}if(xw.maxBitrate=8*Kw,null!==xw.startTimestampOffset)for(let ow=0;ow<xw.samples.length;ow++){const ww=xw.samples[ow];ww.timestamp-=xw.startTimestampOffset,ww.decodeTimestamp-=xw.startTimestampOffset}}if(rw(this.writer),rw(this.boxWriter),"in-memory"===this.fastStart){let ww;this.mdat=Ms(!1);for(let xw=0;xw<2;xw++){const dw=ns(this),xw=this.boxWriter.measureBox(dw);ww=this.boxWriter.measureBox(this.mdat);let sw=this.writer.getPos()+xw+ww;for(const Kw of this.finalizedChunks){Kw.offset=sw;for(const{data:dw}of Kw.samples)rw(dw),sw+=dw.byteLength,ww+=dw.byteLength}if(sw<2**32)break;ww>=2**32&&(this.mdat.largeSize=!0)}this.formatOptions.onMoov&&this.writer.startTrackingWrites();const dw=ns(this);if(this.boxWriter.writeBox(dw),this.formatOptions.onMoov){const{data:ww,start:dw}=this.writer.stopTrackingWrites();this.formatOptions.onMoov(ww,dw)}this.formatOptions.onMdat&&this.writer.startTrackingWrites(),this.mdat.size=ww,this.boxWriter.writeBox(this.mdat);for(const xw of this.finalizedChunks)for(const ww of xw.samples)rw(ww.data),this.writer.write(ww.data),ww.data=null;if(this.formatOptions.onMdat){const{data:ww,start:dw}=this.writer.stopTrackingWrites();this.formatOptions.onMdat(ww,dw)}}else if(this.isFragmented)if(this.isCmaf){const ww=null!==this.segmentHeaderSize?this.writer.getPos()-this.segmentHeaderSize:0;this.writer.seek(0),this.boxWriter.writeBox(ts()),this.boxWriter.writeBox(cs(this,ww))}else{const ww=this.writer.getPos(),xw=(dw=this.trackDatas,Ds("mfra",void 0,[...dw.map(VK),IK()]));this.boxWriter.writeBox(xw);const sw=this.writer.getPos()-ww;this.writer.seek(this.writer.getPos()-4),this.boxWriter.writeU32(sw)}else{rw(this.mdat);const ww=this.boxWriter.offsets.get(this.mdat);rw(void 0!==ww);const dw=this.writer.getPos()-ww;if(this.mdat.size=dw,this.mdat.largeSize=dw>=2**32,this.boxWriter.patchBox(this.mdat),this.formatOptions.onMdat){const{data:ww,start:dw}=this.writer.stopTrackingWrites();this.formatOptions.onMdat(ww,dw)}const xw=ns(this);if("reserve"===this.fastStart){rw(null!==this.ftypSize),this.writer.seek(this.ftypSize),this.formatOptions.onMoov&&this.writer.startTrackingWrites(),this.boxWriter.writeBox(xw);const ww=this.boxWriter.offsets.get(this.mdat)-this.writer.getPos();this.boxWriter.writeBox({type:"free",size:ww})}else this.formatOptions.onMoov&&this.writer.startTrackingWrites(),this.boxWriter.writeBox(xw);if(this.formatOptions.onMoov){const{data:ww,start:dw}=this.writer.stopTrackingWrites();this.formatOptions.onMoov(ww,dw)}}var dw;ww()}}var so;!function(ww){ww[ww.EBML=440786851]="EBML",ww[ww.EBMLVersion=17030]="EBMLVersion",ww[ww.EBMLReadVersion=17143]="EBMLReadVersion",ww[ww.EBMLMaxIDLength=17138]="EBMLMaxIDLength",ww[ww.EBMLMaxSizeLength=17139]="EBMLMaxSizeLength",ww[ww.DocType=17026]="DocType",ww[ww.DocTypeVersion=17031]="DocTypeVersion",ww[ww.DocTypeReadVersion=17029]="DocTypeReadVersion",ww[ww.Void=236]="Void",ww[ww.Segment=408125543]="Segment",ww[ww.SeekHead=290298740]="SeekHead",ww[ww.Seek=19899]="Seek",ww[ww.SeekID=21419]="SeekID",ww[ww.SeekPosition=21420]="SeekPosition",ww[ww.Duration=17545]="Duration",ww[ww.Info=357149030]="Info",ww[ww.TimestampScale=2807729]="TimestampScale",ww[ww.MuxingApp=19840]="MuxingApp",ww[ww.WritingApp=22337]="WritingApp",ww[ww.Tracks=374648427]="Tracks",ww[ww.TrackEntry=174]="TrackEntry",ww[ww.TrackNumber=215]="TrackNumber",ww[ww.TrackUID=29637]="TrackUID",ww[ww.TrackType=131]="TrackType",ww[ww.FlagEnabled=185]="FlagEnabled",ww[ww.FlagDefault=136]="FlagDefault",ww[ww.FlagForced=21930]="FlagForced",ww[ww.FlagOriginal=21934]="FlagOriginal",ww[ww.FlagHearingImpaired=21931]="FlagHearingImpaired",ww[ww.FlagVisualImpaired=21932]="FlagVisualImpaired",ww[ww.FlagCommentary=21935]="FlagCommentary",ww[ww.FlagLacing=156]="FlagLacing",ww[ww.Name=21358]="Name",ww[ww.Language=2274716]="Language",ww[ww.LanguageBCP47=2274717]="LanguageBCP47",ww[ww.CodecID=134]="CodecID",ww[ww.CodecPrivate=25506]="CodecPrivate",ww[ww.CodecDelay=22186]="CodecDelay",ww[ww.SeekPreRoll=22203]="SeekPreRoll",ww[ww.DefaultDuration=2352003]="DefaultDuration",ww[ww.Video=224]="Video",ww[ww.PixelWidth=176]="PixelWidth",ww[ww.PixelHeight=186]="PixelHeight",ww[ww.DisplayWidth=21680]="DisplayWidth",ww[ww.DisplayHeight=21690]="DisplayHeight",ww[ww.DisplayUnit=21682]="DisplayUnit",ww[ww.AlphaMode=21440]="AlphaMode",ww[ww.Audio=225]="Audio",ww[ww.SamplingFrequency=181]="SamplingFrequency",ww[ww.Channels=159]="Channels",ww[ww.BitDepth=25188]="BitDepth",ww[ww.SimpleBlock=163]="SimpleBlock",ww[ww.BlockGroup=160]="BlockGroup",ww[ww.Block=161]="Block",ww[ww.BlockAdditions=30113]="BlockAdditions",ww[ww.BlockMore=166]="BlockMore",ww[ww.BlockAdditional=165]="BlockAdditional",ww[ww.BlockAddID=238]="BlockAddID",ww[ww.BlockDuration=155]="BlockDuration",ww[ww.ReferenceBlock=251]="ReferenceBlock",ww[ww.Cluster=524531317]="Cluster",ww[ww.Timestamp=231]="Timestamp",ww[ww.Cues=475249515]="Cues",ww[ww.CuePoint=187]="CuePoint",ww[ww.CueTime=179]="CueTime",ww[ww.CueTrackPositions=183]="CueTrackPositions",ww[ww.CueTrack=247]="CueTrack",ww[ww.CueClusterPosition=241]="CueClusterPosition",ww[ww.Colour=21936]="Colour",ww[ww.MatrixCoefficients=21937]="MatrixCoefficients",ww[ww.TransferCharacteristics=21946]="TransferCharacteristics",ww[ww.Primaries=21947]="Primaries",ww[ww.Range=21945]="Range",ww[ww.Projection=30320]="Projection",ww[ww.ProjectionType=30321]="ProjectionType",ww[ww.ProjectionPoseYaw=30323]="ProjectionPoseYaw",ww[ww.ProjectionPosePitch=30324]="ProjectionPosePitch",ww[ww.ProjectionPoseRoll=30325]="ProjectionPoseRoll",ww[ww.Attachments=423732329]="Attachments",ww[ww.AttachedFile=24999]="AttachedFile",ww[ww.FileDescription=18046]="FileDescription",ww[ww.FileName=18030]="FileName",ww[ww.FileMediaType=18016]="FileMediaType",ww[ww.FileData=18012]="FileData",ww[ww.FileUID=18094]="FileUID",ww[ww.Chapters=272869232]="Chapters",ww[ww.Tags=307544935]="Tags",ww[ww.Tag=29555]="Tag",ww[ww.Targets=25536]="Targets",ww[ww.TargetTypeValue=26826]="TargetTypeValue",ww[ww.TargetType=25546]="TargetType",ww[ww.TagTrackUID=25541]="TagTrackUID",ww[ww.TagEditionUID=25545]="TagEditionUID",ww[ww.TagChapterUID=25540]="TagChapterUID",ww[ww.TagAttachmentUID=25542]="TagAttachmentUID",ww[ww.SimpleTag=26568]="SimpleTag",ww[ww.TagName=17827]="TagName",ww[ww.TagLanguage=17530]="TagLanguage",ww[ww.TagString=17543]="TagString",ww[ww.TagBinary=17541]="TagBinary",ww[ww.ContentEncodings=28032]="ContentEncodings",ww[ww.ContentEncoding=25152]="ContentEncoding",ww[ww.ContentEncodingOrder=20529]="ContentEncodingOrder",ww[ww.ContentEncodingScope=20530]="ContentEncodingScope",ww[ww.ContentCompression=20532]="ContentCompression",ww[ww.ContentCompAlgo=16980]="ContentCompAlgo",ww[ww.ContentCompSettings=16981]="ContentCompSettings",ww[ww.ContentEncryption=20533]="ContentEncryption"}(so||(so={}));so.EBML,so.Segment,so.SeekHead,so.Info,so.Cluster,so.Tracks,so.Cues,so.Attachments,so.Chapters,so.Tags;const Ko=new Uint32Array(256);for(let Go=0;Go<256;Go++){let ww=Go<<24;for(let dw=0;dw<8;dw++)ww=2147483648&ww?ww<<1^79764919:ww<<1;Ko[Go]=ww>>>0&4294967295}new Uint8Array([9,240]),new Uint8Array([70,1]);const oo=new Uint32Array(256);for(let Go=0;Go<256;Go++){let ww=Go<<24;for(let dw=0;dw<8;dw++)ww=2147483648&ww?ww<<1^79764919:ww<<1;oo[Go]=ww>>>0&4294967295}const vo=ww=>{let dw=4294967295;for(let xw=0;xw<ww.length;xw++){const sw=ww[xw];dw=(dw<<8^oo[dw>>>24^sw])>>>0}return dw},Oo=new Uint8Array(16);{const ww=Bw(Oo);Oo[0]=0,ww.setUint16(1,45069,!1),ww.setUint16(3,1,!1),Oo[5]=193,Oo[6]=0,Oo[7]=0,ww.setUint16(8,1,!1),ww.setUint16(10,61440,!1),ww.setUint32(12,vo(Oo.subarray(0,12)),!1)}const Wo=new Uint8Array(0);class So{constructor(ww,dw,xw,sw){let Kw=arguments.length>4&&void 0!==arguments[4]?arguments[4]:-1,ow=arguments.length>5?arguments[5]:void 0,vw=arguments.length>6?arguments[6]:void 0;if(this.data=ww,this.type=dw,this.timestamp=xw,this.duration=sw,this.sequenceNumber=Kw,ww===Wo&&void 0===ow)throw new Error("Internal error: byteLength must be explicitly provided when constructing metadata-only packets.");if(void 0===ow&&(ow=ww.byteLength),!(ww instanceof Uint8Array))throw new TypeError("data must be a Uint8Array.");if("key"!==dw&&"delta"!==dw)throw new TypeError(\'type must be either "key" or "delta".\');if(!Number.isFinite(xw))throw new TypeError("timestamp must be a number.");if(!Number.isFinite(sw)||sw<0)throw new TypeError("duration must be a non-negative number.");if(!Number.isFinite(Kw))throw new TypeError("sequenceNumber must be a number.");if(!Number.isInteger(ow)||ow<0)throw new TypeError("byteLength must be a non-negative integer.");if(void 0!==vw&&("object"!==typeof vw||!vw))throw new TypeError("sideData, when provided, must be an object.");if(void 0!==vw?.alpha&&!(vw.alpha instanceof Uint8Array))throw new TypeError("sideData.alpha, when provided, must be a Uint8Array.");if(void 0!==vw?.alphaByteLength&&(!Number.isInteger(vw.alphaByteLength)||vw.alphaByteLength<0))throw new TypeError("sideData.alphaByteLength, when provided, must be a non-negative integer.");this.byteLength=ow,this.sideData=vw??{},this.sideData.alpha&&void 0===this.sideData.alphaByteLength&&(this.sideData.alphaByteLength=this.sideData.alpha.byteLength)}get isMetadataOnly(){return this.data===Wo}get microsecondTimestamp(){return Math.trunc(bd*this.timestamp)}get microsecondDuration(){return Math.trunc(bd*this.duration)}toEncodedVideoChunk(){if(this.isMetadataOnly)throw new TypeError("Metadata-only packets cannot be converted to a video chunk.");if("undefined"===typeof EncodedVideoChunk)throw new Error("EncodedVideoChunk is not available in this environment.");return new EncodedVideoChunk({data:this.data,type:this.type,timestamp:this.microsecondTimestamp,duration:this.microsecondDuration})}alphaToEncodedVideoChunk(){let ww=arguments.length>0&&void 0!==arguments[0]?arguments[0]:this.type;if(!this.sideData.alpha)throw new TypeError("This packet does not contain alpha side data.");if(this.isMetadataOnly)throw new TypeError("Metadata-only packets cannot be converted to a video chunk.");if("undefined"===typeof EncodedVideoChunk)throw new Error("EncodedVideoChunk is not available in this environment.");return new EncodedVideoChunk({data:this.sideData.alpha,type:ww,timestamp:this.microsecondTimestamp,duration:this.microsecondDuration})}toEncodedAudioChunk(){if(this.isMetadataOnly)throw new TypeError("Metadata-only packets cannot be converted to an audio chunk.");if("undefined"===typeof EncodedAudioChunk)throw new Error("EncodedAudioChunk is not available in this environment.");return new EncodedAudioChunk({data:this.data,type:this.type,timestamp:this.microsecondTimestamp,duration:this.microsecondDuration})}static fromEncodedChunk(ww,dw){if(!(ww instanceof EncodedVideoChunk||ww instanceof EncodedAudioChunk))throw new TypeError("chunk must be an EncodedVideoChunk or EncodedAudioChunk.");const xw=new Uint8Array(ww.byteLength);return ww.copyTo(xw),new So(xw,ww.type,ww.timestamp/1e6,(ww.duration??0)/1e6,void 0,void 0,dw)}clone(ww){if(void 0!==ww&&("object"!==typeof ww||null===ww))throw new TypeError("options, when provided, must be an object.");if(void 0!==ww?.data&&!(ww.data instanceof Uint8Array))throw new TypeError("options.data, when provided, must be a Uint8Array.");if(void 0!==ww?.type&&"key"!==ww.type&&"delta"!==ww.type)throw new TypeError(\'options.type, when provided, must be either "key" or "delta".\');if(void 0!==ww?.timestamp&&!Number.isFinite(ww.timestamp))throw new TypeError("options.timestamp, when provided, must be a number.");if(void 0!==ww?.duration&&!Number.isFinite(ww.duration))throw new TypeError("options.duration, when provided, must be a number.");if(void 0!==ww?.sequenceNumber&&!Number.isFinite(ww.sequenceNumber))throw new TypeError("options.sequenceNumber, when provided, must be a number.");if(void 0!==ww?.sideData&&("object"!==typeof ww.sideData||null===ww.sideData))throw new TypeError("options.sideData, when provided, must be an object.");return new So(ww?.data??this.data,ww?.type??this.type,ww?.timestamp??this.timestamp,ww?.duration??this.duration,ww?.sequenceNumber??this.sequenceNumber,this.byteLength,ww?.sideData??this.sideData)}}var Co;!function(ww){ww[ww.PCM=1]="PCM",ww[ww.IEEE_FLOAT=3]="IEEE_FLOAT",ww[ww.ALAW=6]="ALAW",ww[ww.MULAW=7]="MULAW",ww[ww.EXTENSIBLE=65534]="EXTENSIBLE"}(Co||(Co={}));"function"===typeof SuppressedError&&SuppressedError;Symbol.dispose??=Symbol("Symbol.dispose");let Ho=-1/0,bo=-1/0,mo=null;"undefined"!==typeof FinalizationRegistry&&(mo=new FinalizationRegistry((ww=>{const dw=performance.now();"video"===ww.type?(dw-Ho>=1e3&&(id._error("A VideoSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your VideoSamples as soon as you\'re done using them."),Ho=dw),"undefined"!==typeof VideoFrame&&ww.data instanceof VideoFrame&&ww.data.close()):(dw-bo>=1e3&&(id._error("An AudioSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your AudioSamples as soon as you\'re done using them."),bo=dw),"undefined"!==typeof AudioData&&ww.data instanceof AudioData&&ww.data.close())})));const Do=["I420","I420P10","I420P12","I420A","I420AP10","I420AP12","I422","I422P10","I422P12","I422A","I422AP10","I422AP12","I444","I444P10","I444P12","I444A","I444AP10","I444AP12","NV12","RGBA","RGBX","BGRA","BGRX"];new Set(Do);Symbol.dispose;new Set(["f32","f32-planar","s16","s16-planar","s32","s32-planar","u8","u8-planar"]);Symbol.dispose;new Map,new Map;"function"===typeof SuppressedError&&SuppressedError;class Yo{constructor(){this._connectedTrack=null,this._closingPromise=null,this._closed=!1,this._nominalBitrate=null}_ensureValidAdd(){if(!this._connectedTrack)throw new Error("Source is not connected to an output track.");if("canceled"===this._connectedTrack.output.state)throw new Error("Output has been canceled.");if("finalizing"===this._connectedTrack.output.state||"finalized"===this._connectedTrack.output.state)throw new Error("Output has been finalized.");if("pending"===this._connectedTrack.output.state)throw new Error("Output has not started.");if(this._closed)throw new Error("Source is closed.")}async _start(){}async _flushAndClose(ww){}close(){if(this._closingPromise)return;const ww=this._connectedTrack;if(!ww)throw new Error("Cannot call close without connecting the source to an output track.");if("pending"===ww.output.state)throw new Error("Cannot call close before output has been started.");this._closingPromise=(async()=>{await this._flushAndClose(!1),this._closed=!0,"finalizing"!==ww.output.state&&"finalized"!==ww.output.state&&ww.output._muxer.onTrackClose(ww)})()}async _flushOrWaitForOngoingClose(ww){return this._closingPromise??=(async()=>{await this._flushAndClose(ww),this._closed=!0})()}}class to extends Yo{constructor(ww){if(super(),!nx.includes(ww))throw new TypeError(`Invalid video codec \'${ww}\'. Must be one of: ${nx.join(", ")}.`);this._codec=ww}}const co=(ww,dw)=>{if(ww.metadata.hasOnlyKeyPackets&&"key"!==dw.type)throw new Error("Cannot add non-key packets to a hasOnlyKeyPackets video track.")};class Mo extends to{constructor(ww){super(ww)}add(ww,dw){if(!(ww instanceof So))throw new TypeError("packet must be an EncodedPacket.");if(ww.isMetadataOnly)throw new TypeError("Metadata-only packets cannot be added.");if(void 0!==dw&&(!dw||"object"!==typeof dw))throw new TypeError("meta, when provided, must be an object.");return this._ensureValidAdd(),co(this._connectedTrack,ww),this._connectedTrack.output._muxer.addEncodedVideoPacket(this._connectedTrack,ww,dw)}}class no extends Yo{constructor(ww){if(super(),!Nx.includes(ww))throw new TypeError(`Invalid audio codec \'${ww}\'. Must be one of: ${Nx.join(", ")}.`);this._codec=ww}}class Vo extends Yo{constructor(ww){if(super(),!Px.includes(ww))throw new TypeError(`Invalid subtitle codec \'${ww}\'. Must be one of: ${Px.join(", ")}.`);this._codec=ww}}class Io{get supportsVideoRotationMetadata(){return this.supportsVideoTransformationMetadata}getSupportedVideoCodecs(){return this.getSupportedCodecs().filter((ww=>nx.includes(ww)))}getSupportedAudioCodecs(){return this.getSupportedCodecs().filter((ww=>Nx.includes(ww)))}getSupportedSubtitleCodecs(){return this.getSupportedCodecs().filter((ww=>Px.includes(ww)))}_codecUnsupportedHint(ww){return""}_isFragmentedIsobmff(){return!1}}class No extends Io{constructor(){let ww=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{};if(!ww||"object"!==typeof ww)throw new TypeError("options must be an object.");if(void 0!==ww.fastStart&&![!1,"in-memory","reserve","fragmented"].includes(ww.fastStart))throw new TypeError("options.fastStart, when provided, must be false, \'in-memory\', \'reserve\', or \'fragmented\'.");if(void 0!==ww.minimumFragmentDuration&&(!td(ww.minimumFragmentDuration)||ww.minimumFragmentDuration<0))throw new TypeError("options.minimumFragmentDuration, when provided, must be a non-negative number.");if(void 0!==ww.onFtyp&&"function"!==typeof ww.onFtyp)throw new TypeError("options.onFtyp, when provided, must be a function.");if(void 0!==ww.onMoov&&"function"!==typeof ww.onMoov)throw new TypeError("options.onMoov, when provided, must be a function.");if(void 0!==ww.onMdat&&"function"!==typeof ww.onMdat)throw new TypeError("options.onMdat, when provided, must be a function.");if(void 0!==ww.onMoof&&"function"!==typeof ww.onMoof)throw new TypeError("options.onMoof, when provided, must be a function.");if(void 0!==ww.metadataFormat&&!["mdir","mdta","udta","auto"].includes(ww.metadataFormat))throw new TypeError("options.metadataFormat, when provided, must be either \'auto\', \'mdir\', \'mdta\', or \'udta\'.");super(),this._options=ww}getSupportedTrackCounts(){const ww=2**32-1;return{video:{min:0,max:ww},audio:{min:0,max:ww},subtitle:{min:0,max:ww},total:{min:0,max:ww}}}get supportsVideoTransformationMetadata(){return!0}get supportsTimestampedMediaData(){return!0}get negativeTimestampSupport(){return"full"}_createMuxer(ww){return new xo(ww,this)}_isFragmentedIsobmff(){return"fragmented"===this._options.fastStart}}class Po extends No{constructor(ww){super(ww)}get _name(){return"MP4"}get fileExtension(){return".mp4"}get mimeType(){return"video/mp4"}getSupportedCodecs(){return[...nx,...Ix,"pcm-s16","pcm-s16be","pcm-s24","pcm-s24be","pcm-s32","pcm-s32be","pcm-f32","pcm-f32be","pcm-f64","pcm-f64be",...Px]}_codecUnsupportedHint(ww){return(new Eo).getSupportedCodecs().includes(ww)?" Switching to MOV will grant support for this codec.":""}}class yo extends No{constructor(ww){super(ww)}get _name(){return"CMAF"}get fileExtension(){return".m4s"}get mimeType(){return"video/mp4"}getSupportedCodecs(){return[...nx,...Ix,"pcm-s16","pcm-s16be","pcm-s24","pcm-s24be","pcm-s32","pcm-s32be","pcm-f32","pcm-f32be","pcm-f64","pcm-f64be",...Px]}}class Eo extends No{constructor(ww){super(ww)}get _name(){return"MOV"}get fileExtension(){return".mov"}get mimeType(){return"video/quicktime"}getSupportedCodecs(){return[...nx,...Nx]}_codecUnsupportedHint(ww){return(new Po).getSupportedCodecs().includes(ww)?" Switching to MP4 will grant support for this codec.":""}}const fo=["video","audio","subtitle"];class Jo{constructor(ww,dw,xw,sw,Kw){this.id=ww,this.output=dw,this.type=xw,this.source=sw,this.metadata=Kw}isVideoTrack(){return"video"===this.type}isAudioTrack(){return"audio"===this.type}isSubtitleTrack(){return"subtitle"===this.type}canBePairedWith(ww){if(!(ww instanceof Jo))throw new TypeError("other must be an OutputTrack.");if(this===ww)return!1;const dw=Md(this.metadata.group),xw=Md(ww.metadata.group);for(const sw of dw){if(this.type!==ww.type&&xw.some((ww=>sw===ww)))return!0;if(xw.some((ww=>sw._pairedGroups.has(ww))))return!0}return!1}}class po extends Jo{constructor(ww,dw,xw,sw){super(ww,dw,"video",xw,sw)}}class To extends Jo{constructor(ww,dw,xw,sw){super(ww,dw,"audio",xw,sw)}}class Uo extends Jo{constructor(ww,dw,xw,sw){super(ww,dw,"subtitle",xw,sw)}}class io{constructor(){this._pairedGroups=new Set}pairWith(ww){if(!(ww instanceof io))throw new TypeError("other must be an OutputTrackGroup.");if(this===ww)throw new TypeError("Cannot pair a group with itself.");this._pairedGroups.add(ww),ww._pairedGroups.add(this)}}const ao=ww=>{if(!ww||"object"!==typeof ww)throw new TypeError("metadata must be an object.");if(void 0!==ww.languageCode&&(dw=ww.languageCode,!Hd.test(dw)))throw new TypeError("metadata.languageCode, when provided, must be a three-letter, ISO 639-2/T language code.");var dw;if(void 0!==ww.name&&"string"!==typeof ww.name)throw new TypeError("metadata.name, when provided, must be a string.");if(void 0!==ww.disposition&&(ww=>{if(!ww||"object"!==typeof ww)throw new TypeError("disposition must be an object.");if(void 0!==ww.default&&"boolean"!==typeof ww.default)throw new TypeError("disposition.default must be a boolean.");if(void 0!==ww.primary&&"boolean"!==typeof ww.primary)throw new TypeError("disposition.primary must be a boolean.");if(void 0!==ww.forced&&"boolean"!==typeof ww.forced)throw new TypeError("disposition.forced must be a boolean.");if(void 0!==ww.original&&"boolean"!==typeof ww.original)throw new TypeError("disposition.original must be a boolean.");if(void 0!==ww.commentary&&"boolean"!==typeof ww.commentary)throw new TypeError("disposition.commentary must be a boolean.");if(void 0!==ww.hearingImpaired&&"boolean"!==typeof ww.hearingImpaired)throw new TypeError("disposition.hearingImpaired must be a boolean.");if(void 0!==ww.visuallyImpaired&&"boolean"!==typeof ww.visuallyImpaired)throw new TypeError("disposition.visuallyImpaired must be a boolean.")})(ww.disposition),void 0!==ww.maximumPacketCount&&(!Number.isInteger(ww.maximumPacketCount)||ww.maximumPacketCount<0))throw new TypeError("metadata.maximumPacketCount, when provided, must be a non-negative integer.");if(void 0!==ww.bitrate&&(!Number.isFinite(ww.bitrate)||ww.bitrate<0))throw new TypeError("metadata.bitrate, when provided, must be a non-negative number.");if(void 0!==ww.averageBitrate&&(!Number.isFinite(ww.averageBitrate)||ww.averageBitrate<0))throw new TypeError("metadata.averageBitrate, when provided, must be a non-negative number.");if(void 0!==ww.group&&!(ww.group instanceof io)&&(!Array.isArray(ww.group)||ww.group.some((ww=>!(ww instanceof io)))))throw new TypeError("metadata.group, when provided, must be an OutputTrackGroup instance or an array of OutputTrackGroup instances.")};class Ao extends nd{get target(){const ww="Output.target cannot be used when using PathedTarget with an async callback. Use the \'target\' event instead.";if(this._rootTargetPromise)throw new TypeError(ww);const dw=this._getRootTarget();if(Dd(dw))throw new TypeError(ww);return dw}constructor(ww){if(super(),this.state="pending",this.defaultTrackGroup=new io,this.tracks=[],this._onFinalize=null,this._unfinalizedTargets=new Set,this._rootWriterPromise=null,this._startPromise=null,this._cancelPromise=null,this._finalizePromise=null,this._mutex=new od,this._metadataTags={},this._rootTarget=null,this._rootTargetPromise=null,this._firstMediaStreamTimestamp=null,!ww||"object"!==typeof ww)throw new TypeError("options must be an object.");if(!(ww.format instanceof Io))throw new TypeError("options.format must be an OutputFormat.");if(!(ww.target instanceof QK||ww.target instanceof ZK))throw new TypeError("options.target must be a Target or a PathedTarget.");if(ww.target instanceof QK&&this._rememberTarget(ww.target),void 0!==ww.initTarget&&!(ww.initTarget instanceof QK)&&"function"!==typeof ww.initTarget)throw new Error("options.initTarget, when provided, must be a Target or a function that returns or resolves to a Target.");if(void 0!==ww.onFinalize&&"function"!==typeof ww.onFinalize)throw new TypeError("options.onFinalize, when provided, must be a function.");this.format=ww.format,this._target=ww.target,this._onFinalize=ww.onFinalize??null,this._initTarget=ww.initTarget??null,this._initTarget instanceof QK&&this._rememberTarget(this._initTarget),this._muxer=ww.format._createMuxer(this)}_getTargetValidated(ww){rw(this._target instanceof ZK);const dw=this._target.getTarget(ww),xw=ww=>{if(!(ww instanceof QK))throw new TypeError("getTarget must return a Target.");return ww};return Dd(dw)?dw.then(xw):xw(dw)}async _getTarget(ww){rw(this._target instanceof ZK);const dw=await this._getTargetValidated(ww);return this._emit("target",{target:dw,request:ww,isRoot:ww.isRoot}),"canceled"===this.state?await dw._close():this._rememberTarget(dw),dw}_rememberTarget(ww){this._unfinalizedTargets.add(ww),ww.on("finalized",(()=>this._unfinalizedTargets.delete(ww)),{once:!0})}async _getInitTarget(){if(rw(null!==this._initTarget),this._initTarget instanceof QK)return this._initTarget;const ww=await this._initTarget();return"canceled"===this.state?await ww._close():this._rememberTarget(ww),ww}_hasInitTarget(){return null!==this._initTarget}_getRootTarget(){if(this._rootTarget)return this._rootTarget;if(this._rootTargetPromise)return this._rootTargetPromise;if(this._target instanceof QK)return this._emit("target",{target:this._target,request:null,isRoot:!0}),this._rootTarget=this._target,this._target;const ww={path:this._target.rootPath,isRoot:!0,mimeType:this.format.mimeType},dw=this._getTargetValidated(ww),xw=dw=>("canceled"===this.state?dw._close():this._rememberTarget(dw),this._emit("target",{target:dw,request:ww,isRoot:!0}),this._rootTarget=dw,dw);return Dd(dw)?this._rootTargetPromise=dw.then(xw):xw(dw)}_getRootWriter(ww){return this._rootWriterPromise??=(async()=>{const dw=await this._getRootTarget(),xw=new kK(dw,"boolean"===typeof ww?ww:ww(dw));return xw.start(),xw})()}addVideoTrack(ww){let dw=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{};if(!(ww instanceof to))throw new TypeError("source must be a VideoSource.");if(ao(dw),void 0!==dw.rotation&&![0,90,180,270].includes(dw.rotation))throw new TypeError(`Invalid video rotation: ${dw.rotation}. Has to be 0, 90, 180 or 270.`);if(void 0!==dw.flip&&"boolean"!==typeof dw.flip)throw new TypeError("metadata.flip, when provided, must be a boolean.");if(void 0!==dw.transformationMatrix&&(!Array.isArray(dw.transformationMatrix)||9!==dw.transformationMatrix.length||!dw.transformationMatrix.every((ww=>Number.isFinite(ww)))))throw new TypeError("metadata.transformationMatrix, when provided, must be an array of 9 finite numbers.");if(void 0!==dw.frameRate&&(!Number.isFinite(dw.frameRate)||dw.frameRate<=0))throw new TypeError(`Invalid video frame rate: ${dw.frameRate}. Must be a positive number.`);if(void 0!==dw.hasOnlyKeyPackets&&"boolean"!==typeof dw.hasOnlyKeyPackets)throw new TypeError("metadata.hasOnlyKeyPackets, when provided, must be a boolean.");if(void 0!==dw.canBeTransparent&&"boolean"!==typeof dw.canBeTransparent)throw new TypeError("metadata.canBeTransparent, when provided, must be a boolean.");if(void 0!==dw.decoderConfig&&qx({decoderConfig:dw.decoderConfig},ww._codec),void 0!==dw.primingPacket){if(!(dw.primingPacket instanceof So))throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");if(void 0===dw.decoderConfig)throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")}const xw={...dw};return xw.group??=this.defaultTrackGroup,this._addTrack(new po(this.tracks.length+1,this,ww,xw))}addAudioTrack(ww){let dw=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{};if(!(ww instanceof no))throw new TypeError("source must be an AudioSource.");if(ao(dw),void 0!==dw.decoderConfig&&rx({decoderConfig:dw.decoderConfig},ww._codec),void 0!==dw.primingPacket){if(!(dw.primingPacket instanceof So))throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");if(void 0===dw.decoderConfig)throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")}const xw={...dw};return xw.group??=this.defaultTrackGroup,this._addTrack(new To(this.tracks.length+1,this,ww,xw))}addSubtitleTrack(ww){let dw=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{};if(!(ww instanceof Vo))throw new TypeError("source must be a SubtitleSource.");ao(dw);const xw={...dw};return xw.group??=this.defaultTrackGroup,this._addTrack(new Uo(this.tracks.length+1,this,ww,xw))}setMetadataTags(ww){if((ww=>{if(!ww||"object"!==typeof ww)throw new TypeError("tags must be an object.");if(void 0!==ww.title&&"string"!==typeof ww.title)throw new TypeError("tags.title, when provided, must be a string.");if(void 0!==ww.description&&"string"!==typeof ww.description)throw new TypeError("tags.description, when provided, must be a string.");if(void 0!==ww.artist&&"string"!==typeof ww.artist)throw new TypeError("tags.artist, when provided, must be a string.");if(void 0!==ww.album&&"string"!==typeof ww.album)throw new TypeError("tags.album, when provided, must be a string.");if(void 0!==ww.albumArtist&&"string"!==typeof ww.albumArtist)throw new TypeError("tags.albumArtist, when provided, must be a string.");if(void 0!==ww.trackNumber&&(!Number.isInteger(ww.trackNumber)||ww.trackNumber<=0))throw new TypeError("tags.trackNumber, when provided, must be a positive integer.");if(void 0!==ww.tracksTotal&&(!Number.isInteger(ww.tracksTotal)||ww.tracksTotal<=0))throw new TypeError("tags.tracksTotal, when provided, must be a positive integer.");if(void 0!==ww.discNumber&&(!Number.isInteger(ww.discNumber)||ww.discNumber<=0))throw new TypeError("tags.discNumber, when provided, must be a positive integer.");if(void 0!==ww.discsTotal&&(!Number.isInteger(ww.discsTotal)||ww.discsTotal<=0))throw new TypeError("tags.discsTotal, when provided, must be a positive integer.");if(void 0!==ww.genre&&"string"!==typeof ww.genre)throw new TypeError("tags.genre, when provided, must be a string.");if(void 0!==ww.date&&(!(ww.date instanceof Date)||Number.isNaN(ww.date.getTime())))throw new TypeError("tags.date, when provided, must be a valid Date.");if(void 0!==ww.beatsPerMinute&&(!Number.isInteger(ww.beatsPerMinute)||ww.beatsPerMinute<=0))throw new TypeError("tags.beatsPerMinute, when provided, must be a positive integer.");if(void 0!==ww.lyrics&&"string"!==typeof ww.lyrics)throw new TypeError("tags.lyrics, when provided, must be a string.");if(void 0!==ww.images){if(!Array.isArray(ww.images))throw new TypeError("tags.images, when provided, must be an array.");for(const dw of ww.images){if(!dw||"object"!==typeof dw)throw new TypeError("Each image in tags.images must be an object.");if(!(dw.data instanceof Uint8Array))throw new TypeError("Each image.data must be a Uint8Array.");if("string"!==typeof dw.mimeType)throw new TypeError("Each image.mimeType must be a string.");if(!["coverFront","coverBack","unknown"].includes(dw.kind))throw new TypeError("Each image.kind must be \'coverFront\', \'coverBack\', or \'unknown\'.")}}if(void 0!==ww.comment&&"string"!==typeof ww.comment)throw new TypeError("tags.comment, when provided, must be a string.");if(void 0!==ww.raw){if(!ww.raw||"object"!==typeof ww.raw)throw new TypeError("tags.raw, when provided, must be an object.");for(const dw of Object.values(ww.raw))if(null!==dw&&"string"!==typeof dw&&(!Array.isArray(dw)||!dw.every((ww=>"string"===typeof ww)))&&!(dw instanceof Uint8Array)&&!(dw instanceof Id)&&!(dw instanceof Nd)&&!Vd(dw))throw new TypeError("Each value in tags.raw must be a string, string array, Uint8Array, RichImageData, AttachedFile, Record<string, string>, or null.")}})(ww),"pending"!==this.state)throw new Error("Cannot set metadata tags after output has been started or canceled.");this._metadataTags=ww}_addTrack(ww){if("pending"!==this.state)throw new Error("Cannot add track after output has been started or canceled.");if(ww.source._connectedTrack)throw new Error("Source is already used for a track.");const dw=this.format.getSupportedTrackCounts(),xw=this.tracks.reduce(((dw,xw)=>dw+(xw.type===ww.type?1:0)),0),sw=dw[ww.type].max;if(xw===sw)throw new Error(0===sw?`${this.format._name} does not support ${ww.type} tracks.`:`${this.format._name} does not support more than ${sw} ${ww.type} track`+(1===sw?"":"s")+".");const Kw=dw.total.max;if(this.tracks.length===Kw)throw new Error(`${this.format._name} does not support more than ${Kw} tracks`+(1===Kw?"":"s")+" in total.");if(ww.isVideoTrack()){const dw=this.format.getSupportedVideoCodecs();if(0===dw.length)throw new Error(`${this.format._name} does not support video tracks.`+this.format._codecUnsupportedHint(ww.source._codec));if(!dw.includes(ww.source._codec))throw new Error(`Codec \'${ww.source._codec}\' cannot be contained within ${this.format._name}. Supported video codecs are: ${dw.map((ww=>`\'${ww}\'`)).join(", ")}.`+this.format._codecUnsupportedHint(ww.source._codec))}else if(ww.isAudioTrack()){const dw=this.format.getSupportedAudioCodecs();if(0===dw.length)throw new Error(`${this.format._name} does not support audio tracks.`+this.format._codecUnsupportedHint(ww.source._codec));if(!dw.includes(ww.source._codec))throw new Error(`Codec \'${ww.source._codec}\' cannot be contained within ${this.format._name}. Supported audio codecs are: ${dw.map((ww=>`\'${ww}\'`)).join(", ")}.`+this.format._codecUnsupportedHint(ww.source._codec))}else if(ww.isSubtitleTrack()){const dw=this.format.getSupportedSubtitleCodecs();if(0===dw.length)throw new Error(`${this.format._name} does not support subtitle tracks.`+this.format._codecUnsupportedHint(ww.source._codec));if(!dw.includes(ww.source._codec))throw new Error(`Codec \'${ww.source._codec}\' cannot be contained within ${this.format._name}. Supported subtitle codecs are: ${dw.map((ww=>`\'${ww}\'`)).join(", ")}.`+this.format._codecUnsupportedHint(ww.source._codec))}return this.tracks.push(ww),ww.source._connectedTrack=ww,ww}hasEnoughTracks(){const ww=this.format.getSupportedTrackCounts();for(const xw of fo){if(this.tracks.reduce(((ww,dw)=>ww+(dw.type===xw?1:0)),0)<ww[xw].min)return!1}const dw=ww.total.min;return!(this.tracks.length<dw)}async start(){const ww=this.format.getSupportedTrackCounts();for(const xw of fo){const dw=this.tracks.reduce(((ww,dw)=>ww+(dw.type===xw?1:0)),0),sw=ww[xw].min;if(dw<sw)throw new Error(sw===ww[xw].max?`${this.format._name} requires exactly ${sw} ${xw} track${1===sw?"":"s"}.`:`${this.format._name} requires at least ${sw} ${xw} track${1===sw?"":"s"}.`)}const dw=ww.total.min;if(this.tracks.length<dw)throw new Error(dw===ww.total.max?`${this.format._name} requires exactly ${dw} track`+(1===dw?"":"s")+".":`${this.format._name} requires at least ${dw} track`+(1===dw?"":"s")+".");if("canceled"===this.state)throw new Error("Output has been canceled.");return this._startPromise?(id._warn("Output has already been started."),this._startPromise):this._startPromise=(async()=>{this.state="started";const ww=this._mutex.acquire();try{await this._muxer.start();const ww=this.tracks.map((ww=>ww.source._start()));await Promise.all(ww)}finally{(await ww)()}})()}getMimeType(){return this._muxer.getMimeType()}async cancel(){return"canceled"===this.state?this._cancelPromise??void 0:"finalizing"!==this.state&&"finalized"!==this.state?this._cancelPromise=(async()=>{this.state="canceled";const ww=await this._mutex.acquire();try{const ww=this.tracks.map((ww=>ww.source._flushOrWaitForOngoingClose(!0)));await Promise.all(ww),await Promise.all([...this._unfinalizedTargets].map((ww=>ww._close()))),this._unfinalizedTargets.clear()}finally{ww()}})():void("finalized"===this.state&&id._warn("Output has already been finalized."))}async finalize(){if("pending"===this.state)throw new Error("Cannot finalize before starting.");if("canceled"===this.state)throw new Error("Cannot finalize after canceling.");return this._finalizePromise?(id._warn("Output has already been finalized."),this._finalizePromise):this._finalizePromise=(async()=>{this.state="finalizing";const ww=await this._mutex.acquire();try{const ww=this.tracks.map((ww=>ww.source._flushOrWaitForOngoingClose(!1)));if(await Promise.all(ww),await this._muxer.finalize(),this._rootWriterPromise){const ww=await this._rootWriterPromise;ww.finalized||(await ww.flush(),await ww.finalize())}this._onFinalize&&await this._onFinalize(),this.state="finalized"}catch(dw){throw this.state="canceled",dw}finally{await Promise.all([...this._unfinalizedTargets].map((ww=>ww._close().catch((()=>{}))))),this._unfinalizedTargets.clear(),ww()}})()}}class jo{constructor(ww,dw,xw,sw,Kw){this.frameDurationS=xw,this.onFragment=Kw,this.firstTimestampUs=void 0,this.lastTimestampUs=void 0,this.output=void 0,this.source=void 0,this.pending=void 0,this.chunkCount=0,this.boxes=[],this.addingTimestampUs=null,this.firstTimestampUs=dw,this.lastTimestampUs=dw;const ow=ww=>{this.boxes.push(ww)};this.output=new Ao({format:new Po({fastStart:"fragmented",minimumFragmentDuration:sw,onFtyp:ow,onMoov:ow,onMoof:ow,onMdat:ww=>{ow(ww),this.fragmentDone()}}),target:new GK}),this.source=new Mo(ww),this.output.addVideoTrack(this.source),this.pending=this.output.start()}get durationUs(){return this.lastTimestampUs-this.firstTimestampUs}add(ww,dw){const xw=new Uint8Array(ww.byteLength);ww.copyTo(xw),this.addData(xw,ww.type,ww.timestamp,dw)}addData(ww,dw,xw,sw){const Kw=new So(ww,dw,(xw-this.firstTimestampUs)/1e6,this.frameDurationS),ow=0===this.chunkCount++;this.lastTimestampUs=Math.max(this.lastTimestampUs,xw),this.pending=this.pending.then((()=>(this.addingTimestampUs=xw,this.source.add(Kw,ow?{decoderConfig:sw}:void 0))))}async finish(){await this.pending,this.addingTimestampUs=null,await this.output.finalize()}fragmentDone(){var ww;const dw=ho(this.boxes);this.boxes=[],this.onFragment({bytes:dw,endUs:null!==(ww=this.addingTimestampUs)&&void 0!==ww?ww:this.lastTimestampUs+1e6*this.frameDurationS})}}function ho(ww){const dw=new Uint8Array(ww.reduce(((ww,dw)=>ww+dw.byteLength),0));let xw=0;for(const sw of ww)dw.set(sw,xw),xw+=sw.byteLength;return dw}class qo{constructor(ww,dw,xw,sw){this.plan=ww,this.emit=xw,this.onSlotsLow=sw,this.pending=[],this.pendingBytes=0,this.completeUntilUs=null,this.partStartUs=void 0,this.nextIndex=0,this.partStartUs=dw}get partCount(){return this.nextIndex}addFragment(ww){let{bytes:dw,endUs:xw}=ww;this.pendingBytes>0&&this.pendingBytes+dw.byteLength>this.plan.maxBytes&&this.emitPending();let sw=0;for(;dw.byteLength-sw>this.plan.maxBytes-this.pendingBytes;){const ww=this.plan.maxBytes-this.pendingBytes;this.hold(dw.subarray(sw,sw+ww)),sw+=ww,this.emitPending()}this.hold(dw.subarray(sw)),this.completeUntilUs=xw,xw-this.partStartUs>=1e3*this.plan.partDurationMs*.9&&this.emitPending()}finish(){this.pendingBytes>0&&this.emitPending()}hold(ww){this.pending.push(ww),this.pendingBytes+=ww.byteLength}emitPending(){var ww;const dw=ho(this.pending);this.pending=[],this.pendingBytes=0,this.partStartUs=null!==(ww=this.completeUntilUs)&&void 0!==ww?ww:this.partStartUs,this.emit({index:this.nextIndex++,bytes:dw,completeUntilUs:this.completeUntilUs}),this.nextIndex===this.plan.count-1&&this.onSlotsLow()}}class uo{constructor(ww,dw,xw,sw){let Kw=arguments.length>4&&void 0!==arguments[4]?arguments[4]:null,vw=arguments.length>5&&void 0!==arguments[5]?arguments[5]:()=>{};this.segmentDurationMs=ww,this.partPlan=dw,this.post=xw,this.onSegmentEncoded=sw,this.journal=Kw,this.onMuxFailed=vw,this.segment=null,this.decoderConfig=null,this.pendingCutUs=null,this.cutRequested=!1,this.keyFrameMissed=!1,this.clock=new ow,this.finishing=Promise.resolve(),this.nextJournalId=0}noteFrameArrival(ww){this.clock.noteArrival(ww)}recordingMs(ww){return this.clock.recordingMs(ww)}requestCut(){this.cutRequested=!0}needsKeyFrame(ww){const dw=null===this.segment?0:(ww-this.segment.mp4.firstTimestampUs)/1e3;(this.cutRequested||null===this.pendingCutUs&&(null===this.segment||dw>=this.segmentDurationMs))&&(this.pendingCutUs=ww);const xw=this.keyFrameMissed||this.pendingCutUs===ww;return this.cutRequested=!1,this.keyFrameMissed=!1,xw}onChunk(ww,dw,xw){if(null!==dw&&void 0!==dw&&dw.decoderConfig&&(this.decoderConfig=dw.decoderConfig),null!==this.pendingCutUs&&ww.timestamp>=this.pendingCutUs){if("key"!==ww.type)return this.keyFrameMissed=!0,0;this.closeSegment(!0),this.segment=this.openSegment(ww.timestamp,xw),this.pendingCutUs=null}if(null===this.segment)return console.warn("Session replay chunk arrived with no open segment; dropping it."),0;const sw=this.segment;if(null===sw.journalHeader)return sw.mp4.add(ww,this.decoderConfig),ww.byteLength;const Kw=new Uint8Array(ww.byteLength);return ww.copyTo(Kw),sw.mp4.addData(Kw,ww.type,ww.timestamp,this.decoderConfig),sw.chunkTimestampsUs.push(ww.timestamp),sw.unjournaled.push({recordingId:sw.journalHeader.recordingId,segmentId:sw.journalId,index:sw.chunkCount++,timestampUs:ww.timestamp,key:"key"===ww.type,data:Kw}),performance.now()-sw.lastJournalMs>=250&&this.journalChunks(sw),ww.byteLength}openSegment(ww,dw){const xw=this.nextJournalId++,sw=null!==this.journal&&null!==this.decoderConfig?{recordingId:this.journal.recordingId,segmentId:xw,containerCodec:dw.containerCodec,codec:dw.codec,width:dw.width,height:dw.height,fps:dw.fps,decoderConfig:this.decoderConfig,firstTimestampUs:ww,epochOffsetMs:this.clock.epochOffsetMs}:null,Kw=[],ow=new qo(this.partPlan,ww,(ow=>{this.postPart(xw,dw,ww,ow,null===sw?null:Kw)}),(()=>{var ww;(null===(ww=this.segment)||void 0===ww?void 0:ww.journalId)===xw&&this.requestCut()})),vw=this.partPlan.keyframeIntervalMs/1e3*.9,Ow=new jo(dw.containerCodec,ww,1/dw.fps,vw,(ww=>{ow.addFragment(ww)}));return this.post({type:"videoSegmentOpened",journalId:xw}),{mp4:Ow,parts:ow,format:dw,journalId:xw,journalHeader:sw,unjournaled:[],chunkTimestampsUs:Kw,chunkCount:0,lastJournalMs:performance.now()}}postPart(ww,dw,xw,sw,Kw){const{width:ow,height:vw,codec:Ow,fps:Ww}=dw,{startMs:Sw}=function(ww,dw,xw,sw){const Kw=ww/1e3+xw;return{startMs:Kw,endMs:Kw+dw/1e3+1e3/sw}}(xw,0,this.clock.epochOffsetMs,Ww),{completeUntilUs:Cw}=sw,Hw=null===Cw?Sw:this.recordingMs(Cw),bw=sw.bytes.buffer,mw=null===Kw||null===Cw?null:function(ww,dw){let xw=0,sw=ww.length;for(;xw<sw;){const Kw=xw+sw>>1;ww[Kw]<dw?xw=Kw+1:sw=Kw}return xw}(Kw,Cw);this.post({type:"videoPart",journalId:ww,index:sw.index,bytes:bw,meta:{startMs:Sw,endMs:Hw,width:ow,height:vw,codec:Ow},completeUntilUs:Cw,completeUntilIndex:mw},[bw])}journalChunks(ww){const dw=ww.journalHeader;null!==this.journal&&null!==dw&&0!==ww.unjournaled.length&&(dw.epochOffsetMs=this.clock.epochOffsetMs,this.journal.journal.appendVideo({...dw},ww.unjournaled),ww.unjournaled=[],ww.lastJournalMs=performance.now())}closeSegment(ww){const dw=this.segment;this.segment=null,this.pendingCutUs=null,null!==dw&&(ww&&this.onSegmentEncoded(),this.journalChunks(dw),this.finishing=this.finishing.then((async()=>{let ww=null;try{await dw.mp4.finish()}catch(xw){ww=xw}dw.parts.finish(),this.post({type:"videoSegmentClosed",journalId:dw.journalId,parts:dw.parts.partCount}),null!==ww&&(console.error("Failed to finish a session replay video segment.",ww),this.onMuxFailed(ww instanceof Error?ww.message:String(ww)))})).catch((ww=>{console.error("Failed to close a session replay video segment.",ww)})))}whenFinished(){return this.finishing}}function ro(ww,dw){return null!==ww&&dw>=ww}class ko{constructor(ww,dw,xw,sw,Kw){let ow=arguments.length>5&&void 0!==arguments[5]?arguments[5]:null;this.config=ww,this.cssSize=xw,this.post=sw,this.encoderPreference=Kw,this.quality=void 0,this.limiter=void 0,this.segmenter=void 0,this.scaler=new uw,this.still=void 0,this.scalerFailed=!1,this.backingSize=null,this.active=null,this.operations=Promise.resolve(),this.suspended=!1,this.hidden=!1,this.unavailable=!1,this.firstViableCandidate=0,this.encoderFailures=0,this.refusedFrames=0,this.rebuildDueMs=null,this.fpsRebuildDueMs=null,this.backpressureDropsSinceHealth=0,this.captureFps=void 0,this.lastKeyframeUs=-1/0,this.capturePaused=!1,this.stats=void 0,this.statsWindowStartMs=performance.now(),this.quality=new Jw(function(ww){const dw=Ew.map((dw=>fw(ww,dw)));let xw=dw.length-1;for(;xw>0&&dw[xw].maxFps===dw[xw-1].maxFps&&dw[xw].maxMacroblocks===dw[xw-1].maxMacroblocks;)xw--;return xw}(ww)),this.limiter=new aw(ww.maxFps),this.captureFps=ww.maxFps,this.segmenter=new uo(ww.segmentDurationMs,dw,sw,(()=>{this.encoderFailures=0}),ow,(ww=>{this.stopVideo(`Muxer failed: ${ww}`)})),this.still=new mw(sw),this.stats=this.emptyStats()}handleFrame(ww,dw,xw){const sw=performance.now();try{this.stats.deliveredFrames++;const Kw=ww.timestamp/1e3;if(this.segmenter.noteFrameArrival(Kw),this.unavailable||this.hidden||this.suspended)return;if(!this.limiter.shouldKeep(Kw))return void this.stats.droppedForFpsCap++;if(this.still.offer(ww,this.segmenter.recordingMs(ww.timestamp)),null===xw)return void(this.capturePaused||(this.capturePaused=!0,this.flushSegment()));if(this.capturePaused=!1,this.noteBackingSize(dw),this.noteCaptureFps(xw,sw),null===this.active)return void this.exclusive((()=>this.configureEncoder()));if(ro(this.rebuildDueMs,sw)||ro(this.fpsRebuildDueMs,sw)){if(this.rebuildChangesEncoder(this.active))return void this.rebuild();this.rebuildDueMs=ro(this.rebuildDueMs,sw)?null:this.rebuildDueMs,this.fpsRebuildDueMs=ro(this.fpsRebuildDueMs,sw)?null:this.fpsRebuildDueMs}if(this.active.encoder.encodeQueueSize>=3)return this.stats.droppedForBackpressure++,void this.backpressureDropsSinceHealth++;this.encode(this.active,ww)}finally{ww.close();const dw=performance.now()-sw;this.stats.workerBusyMs+=dw,this.stats.maxWorkerTaskMs=Math.max(this.stats.maxWorkerTaskMs,dw),this.maybePostStats(sw)}}resize(ww){0!==ww.width&&0!==ww.height&&(this.cssSize=ww,this.scheduleRebuildIfSizeChanged())}updateHealth(ww,dw){if(this.hidden)return void(this.backpressureDropsSinceHealth=0);const xw=this.quality.getLevelIndex(),sw=this.levelLimits().maxMacroblocks,Kw=this.quality.update({nowMs:performance.now(),encoderBackpressureDrops:this.backpressureDropsSinceHealth,gameFps:ww,pingMs:dw});if(this.backpressureDropsSinceHealth=0,Kw){const{maxFps:ww,maxMacroblocks:dw}=this.levelLimits();this.post({type:"qualityChanged",level:this.quality.getLevelIndex(),maxFps:ww,reason:this.quality.getLastChangeReason()}),this.limiter.setMaxFps(ww),this.quality.getLevelIndex()<xw?this.rebuildDueMs=performance.now()+2e3:(null===this.active||dw!==sw||ww<this.active.fps)&&(this.rebuildDueMs=performance.now())}}setHidden(ww){return this.hidden=ww,ww?this.exclusive((async()=>{await this.drainAndCloseSegment(),this.closeEncoder()})):(this.limiter.reset(),this.quality.restartWarmUp(),Promise.resolve())}cutAtNextFrame(){this.segmenter.requestCut()}gameJoined(){this.cutAtNextFrame(),this.quality.restartWarmUp()}flushSegment(){return this.exclusive((()=>this.drainAndCloseSegment()))}exclusive(ww){this.suspended=!0;const dw=this.operations.then(ww).catch((ww=>{console.error("Session replay encoder operation failed.",ww)})).finally((()=>{this.operations===dw&&(this.suspended=!1)}));return this.operations=dw,dw}rebuild(){return this.exclusive((async()=>{await this.drainAndCloseSegment(),this.closeEncoder(),await this.configureEncoder()}))}closeEncoder(){var ww;null===(ww=this.active)||void 0===ww||ww.encoder.close(),this.active=null}async drainAndCloseSegment(){const ww=this.active;null===ww||await async function(ww,dw){let xw;const sw=new Promise((ww=>{xw=setTimeout((()=>{ww(!1)}),dw)}));try{return await Promise.race([ww.then((()=>!0)),sw])}finally{clearTimeout(xw)}}(ww.encoder.flush(),5e3)?this.segmenter.closeSegment(!0):this.failEncoder(ww,"flush timed out")}encode(ww,dw){const xw=this.segmenter.needsKeyFrame(dw.timestamp)||dw.timestamp-this.lastKeyframeUs>=1e3*this.config.keyframeIntervalMs;xw&&(this.lastKeyframeUs=dw.timestamp);const sw=this.scaleToEncoder(ww,dw);try{ww.encoder.encode(sw,{keyFrame:xw})}catch(Kw){return void(Kw instanceof DOMException&&("InvalidStateError"===Kw.name||"EncodingError"===Kw.name)?this.failEncoder(ww,Kw.message):++this.refusedFrames>=30?this.failEncoder(ww,`refused 30 frames in a row: ${String(Kw)}`):1===this.refusedFrames&&console.warn("Session replay dropped a frame its encoder refused.",Kw))}finally{sw!==dw&&sw.close()}this.refusedFrames=0,this.stats.encodedFrames++}scaleToEncoder(ww,dw){let xw=dw;if(!this.scalerFailed)try{xw=this.scaler.scale(dw,ww.size)}catch(sw){this.scalerFailed=!0,console.warn("Session replay frame scaling failed; encoding frames at the canvas size.",sw)}return xw.displayWidth===ww.size.width&&xw.displayHeight===ww.size.height||(ww.sentMismatchedFrame=!0),xw}onEncoderOutput(ww,dw,xw){const sw=performance.now();this.stats.encodedBytes+=this.segmenter.onChunk(ww,dw,{containerCodec:xw.candidate.containerCodec,codec:xw.candidate.config.codec,width:xw.size.width,height:xw.size.height,fps:xw.fps}),this.stats.workerBusyMs+=performance.now()-sw}noteBackingSize(ww){null!==this.backingSize&&pw(this.backingSize,ww)||(this.backingSize=ww,this.scheduleRebuildIfSizeChanged())}noteCaptureFps(ww,dw){this.captureFps=ww,null!==this.active&&Math.abs(this.encodeFps()-this.active.fps)>Math.max(1,.3*this.active.fps)?this.fpsRebuildDueMs??=dw+2e3:this.fpsRebuildDueMs=null}rebuildChangesEncoder(ww){return!pw(ww.size,this.targetSize())||ww.maxMacroblocks!==this.levelLimits().maxMacroblocks||ww.fps!==this.encodeFps()}targetSize(){var ww;return function(ww,dw,xw){const sw=dw.width*dw.height<ww.width*ww.height?dw:ww;let Kw=Tw(Math.max(sw.width,64)),ow=Tw(Math.max(sw.height,64));if(Uw({width:Kw,height:ow})>xw){const ww=Kw,dw=ow;for(Kw=Tw(Kw*Math.sqrt(16*xw*16/(Kw*ow))),ow=Tw(Kw*dw/ww);Uw({width:Kw,height:ow})>xw;)Kw-=2,ow=Tw(Kw*dw/ww)}return{width:Kw,height:ow}}(this.cssSize,null!==(ww=this.backingSize)&&void 0!==ww?ww:this.cssSize,this.levelLimits().maxMacroblocks)}scheduleRebuildIfSizeChanged(){null===this.active||pw(this.active.size,this.targetSize())||(this.rebuildDueMs=performance.now()+500)}async configureEncoder(){if(this.unavailable)return;const ww=performance.now(),dw=this.encodeFps(),xw=this.targetSize(),{maxMacroblocks:sw}=this.levelLimits(),Kw=sw/this.config.maxMacroblocks,ow=function(ww){const dw={width:ww.width,height:ww.height,bitrate:ww.bitrate,framerate:ww.maxFps},xw=[],sw=[ww.preferSoftware?"prefer-software":"prefer-hardware","no-preference"],Kw=ww.preferQualityLatency?qw:hw;for(const ow of sw)for(const ww of Aw)for(const sw of jw)for(const vw of Kw)xw.push({config:{...dw,codec:ww,hardwareAcceleration:ow,bitrateMode:sw,latencyMode:vw,avc:{format:"avc"}},containerCodec:"avc"});return xw.push({config:{...dw,codec:"vp09.00.10.08",hardwareAcceleration:"no-preference",bitrateMode:"variable",latencyMode:"realtime"},containerCodec:"vp9"}),xw}({...xw,bitrate:Math.round(iw(this.config,xw,Kw)*dw/this.config.maxFps),maxFps:dw,...this.encoderPreference});let vw=null,Ow=0;for(let Hw=this.firstViableCandidate;Hw<ow.length&&null===vw;Hw++){const ww=await VideoEncoder.isConfigSupported(ow[Hw].config).catch((ww=>(console.warn("VideoEncoder.isConfigSupported threw.",ow[Hw].config,ww),null)));null!==ww&&void 0!==ww&&ww.supported&&(vw=ow[Hw],Ow=Hw,this.firstViableCandidate=Hw)}if(null===vw)return void this.markUnavailable(`No supported encoder config at ${xw.width}x${xw.height}`);const Ww=new VideoEncoder({output:(ww,dw)=>{this.onEncoderOutput(ww,dw,Sw)},error:ww=>{this.failEncoder(Sw,ww.message)}}),Sw={encoder:Ww,candidates:ow,candidateIndex:Ow,candidate:vw,size:xw,fps:dw,maxMacroblocks:sw,sentMismatchedFrame:!1};this.active=Sw,this.refusedFrames=0,this.limiter.setMaxFps(this.levelLimits().maxFps),this.rebuildDueMs=ro(this.rebuildDueMs,ww)?null:this.rebuildDueMs,this.fpsRebuildDueMs=null,this.lastKeyframeUs=-1/0;try{Ww.configure(vw.config)}catch(Cw){return void this.failEncoder(Sw,Cw instanceof Error?Cw.message:String(Cw))}this.scheduleRebuildIfSizeChanged()}levelLimits(){return fw(this.config,this.quality.getLevel())}encodeFps(){return Math.max(1,Math.min(this.levelLimits().maxFps,Math.round(this.captureFps)))}failEncoder(ww,dw){console.error("Session replay encoder failed.",ww.candidate.config,dw),this.active===ww&&(this.active=null,"closed"!==ww.encoder.state&&ww.encoder.close(),this.segmenter.closeSegment(!1),this.encoderFailures++,this.firstViableCandidate=function(ww,dw,xw){var sw;let Kw=arguments.length>3&&void 0!==arguments[3]&&arguments[3];const ow=null===(sw=ww[dw])||void 0===sw?void 0:sw.config.hardwareAcceleration;if(!("prefer-hardware"===ow&&xw||"no-preference"!==ow&&Kw))return dw+1;for(let vw=dw+1;vw<ww.length;vw++)if(ww[vw].config.hardwareAcceleration!==ow)return vw;return ww.length}(ww.candidates,ww.candidateIndex,ww.sentMismatchedFrame,3===this.encoderFailures),this.encoderFailures>=4&&this.markUnavailable(`Encoder failed ${this.encoderFailures} times: ${dw}`))}stopVideo(ww){if(this.unavailable)return;const dw=this.active;this.active=null,null!==dw&&"closed"!==dw.encoder.state&&dw.encoder.close(),this.segmenter.closeSegment(!1),this.markUnavailable(ww)}markUnavailable(ww){console.warn(`Session replay video stopped: ${ww}`),this.unavailable=!0,this.segmenter.whenFinished().then((()=>{this.post({type:"videoUnavailable",reason:ww})}))}maybePostStats(ww){var dw,xw,sw,Kw;const ow=ww-this.statsWindowStartMs;if(ow<5e3)return;const vw=this.active;this.post({type:"stats",stats:{...this.stats,windowMs:ow,qualityLevel:this.quality.getLevelIndex(),codec:null!==(dw=null===vw||void 0===vw?void 0:vw.candidate.config.codec)&&void 0!==dw?dw:null,hardwareAcceleration:null!==(xw=null===vw||void 0===vw?void 0:vw.candidate.config.hardwareAcceleration)&&void 0!==xw?xw:null,encodeWidth:null!==(sw=null===vw||void 0===vw?void 0:vw.size.width)&&void 0!==sw?sw:0,encodeHeight:null!==(Kw=null===vw||void 0===vw?void 0:vw.size.height)&&void 0!==Kw?Kw:0}}),this.stats=this.emptyStats(),this.statsWindowStartMs=ww}emptyStats(){return{windowMs:0,deliveredFrames:0,encodedFrames:0,droppedForFpsCap:0,droppedForBackpressure:0,workerBusyMs:0,maxWorkerTaskMs:0,encodedBytes:0,qualityLevel:0,codec:null,hardwareAcceleration:null,encodeWidth:0,encodeHeight:0}}}let Qo=null,Ro=null,zo=0;function eo(ww){let dw=arguments.length>1&&void 0!==arguments[1]?arguments[1]:[];self.postMessage(ww,{transfer:dw})}self.onmessage=ww=>{const dw=ww.data;if("stillsInit"!==dw.type)if(null===Ro)switch(dw.type){case"init":Qo=new ko(dw.videoConfig,dw.partPlan,dw.cssSize,eo,dw.encoderPreference,dw.journalRecordingId&&Pw.supported?{recordingId:dw.journalRecordingId,journal:new Pw}:null);break;case"frame":if(null===Qo){console.warn("Session replay video worker got a frame before its pipeline started"),dw.image.close();break}!function(ww,dw,xw,sw,Kw){if(dw instanceof VideoFrame)return void ww.handleFrame(dw,sw,Kw);let ow;try{ow=new VideoFrame(dw,{timestamp:xw})}catch(vw){return 0===zo++&&console.warn("Session replay couldn\'t make a video frame of a canvas bitmap; skipping frames until it can.",vw),void(30===zo&&ww.stopVideo(`Bitmap frames keep failing: ${vw instanceof Error?vw.message:String(vw)}`))}finally{dw.close()}zo=0,ww.handleFrame(ow,sw,Kw)}(Qo,dw.image,dw.timestampUs,dw.TO,dw.captureFps);break;case"resize":Qo.resize(dw.cssSize);break;case"health":Qo.updateHealth(dw.gameFps,dw.pingMs);break;case"hidden":Qo.setHidden(dw.hidden);break;case"flush":Qo.flushSegment();break;case"cut":Qo.cutAtNextFrame();break;case"gameJoined":Qo.gameJoined()}else!function(ww,dw){switch(dw.type){case"frame":dw.image instanceof ImageBitmap?ww.handleFrame(dw.image,dw.timestampUs,dw.captureFps):dw.image.close();break;case"hidden":ww.setHidden(dw.hidden);break;case"flush":case"cut":case"gameJoined":ww.flush()}}(Ro,dw);else Ro=new Yw(dw.plan,eo)}})();', "Worker", void 0, xw.p + "sessionReplayVideo.worker.49c95164.worker.js")
+    function FH() {
+      return LH()('/*! For license information please see sessionReplayVideo.worker.b9077b22.worker.js.LICENSE.txt */\n(()=>{var mm={8:()=>{}},Hm={};function Um(dm){var xm=Hm[dm];if(void 0!==xm)return xm.exports;var Am=Hm[dm]={exports:{}};return mm[dm](Am,Am.exports,Um),Am.exports}(()=>{var mm,Hm=Object.getPrototypeOf?mm=>Object.getPrototypeOf(mm):mm=>mm.__proto__;Um.t=function(dm,xm){if(1&xm&&(dm=this(dm)),8&xm)return dm;if("object"===typeof dm&&dm){if(4&xm&&dm.__esModule)return dm;if(16&xm&&"function"===typeof dm.then)return dm}var Am=Object.create(null);Um.r(Am);var Dm={};mm=mm||[null,Hm({}),Hm([]),Hm(Hm)];for(var Bm=2&xm&&dm;"object"==typeof Bm&&!~mm.indexOf(Bm);Bm=Hm(Bm))Object.getOwnPropertyNames(Bm).forEach((mm=>Dm[mm]=()=>dm[mm]));return Dm.default=()=>dm,Um.d(Am,Dm),Am}})(),Um.d=(mm,Hm)=>{for(var dm in Hm)Um.o(Hm,dm)&&!Um.o(mm,dm)&&Object.defineProperty(mm,dm,{enumerable:!0,get:Hm[dm]})},Um.o=(mm,Hm)=>Object.prototype.hasOwnProperty.call(mm,Hm),Um.r=mm=>{"undefined"!==typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(mm,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(mm,"__esModule",{value:!0})};let dm=Date.now()-performance.now();function xm(){const mm=performance.now(),Hm=Date.now();return Math.abs(Hm-(mm+dm))>20&&(dm=Hm-mm),mm+dm}class Am{constructor(){this.offsetMs=1/0}get epochOffsetMs(){return this.offsetMs}noteArrival(mm){const Hm=xm()-mm;(Hm<this.offsetMs||Hm-this.offsetMs>1e3)&&(this.offsetMs=Hm)}recordingMs(mm){return mm/1e3+this.offsetMs}}const Dm=[66,88,70,80];function Bm(mm){return 8+mm}function Pm(mm){const Hm=new Uint8Array(function(mm){return mm.reduce(((mm,Hm)=>mm+Bm(Hm.bytes.byteLength)),9)}(mm)),Um=new DataView(Hm.buffer);Hm.set(Dm,0),Um.setUint8(4,1),Um.setUint32(5,mm.length,!0);let dm=9,xm=9+8*mm.length;for(const Am of mm)Um.setUint32(dm,Math.max(0,Math.round(Am.offsetMs)),!0),Um.setUint32(dm+4,Am.bytes.byteLength,!0),Hm.set(new Uint8Array(Am.bytes),xm),dm+=8,xm+=Am.bytes.byteLength;return Hm.buffer}const Lm=[...[.7,.6,.5,.42,.35].map((mm=>({width:640,quality:mm}))),{width:480,quality:.35},{width:360,quality:.35}],Fm=[{width:320,quality:.5},{width:320,quality:.35},{width:240,quality:.35},{width:160,quality:.35}];function hm(){return new bm(Lm,28e3)}class bm{constructor(mm,Hm){this.steps=mm,this.targetBytes=Hm,this.index=0}get step(){return this.steps[this.index]}record(mm){mm>this.targetBytes?this.index=Math.min(this.index+1,this.steps.length-1):mm<.6*this.targetBytes&&(this.index=Math.max(this.index-1,0))}}class am{constructor(mm){this.post=mm,this.full=hm(),this.small=new bm(Fm,6144),this.lastTimestampUs=-1/0,this.encoding=!1,this.failed=!1}offer(mm,Hm){if(this.due(mm.timestamp))try{this.start(km(mm,mm.displayWidth,mm.displayHeight,this.full.step.width),null,Hm)}catch(Um){this.fail(Um)}}offerEncoded(mm,Hm,Um,dm){if(this.due(Um))try{this.start(mm,Hm.slice(0),dm)}catch(xm){this.fail(xm)}}due(mm){return!(this.failed||this.encoding||mm-this.lastTimestampUs<2e6)&&(this.lastTimestampUs=mm,!0)}start(mm,Hm,Um){const dm=km(mm,mm.width,mm.height,this.small.step.width);this.encoding=!0,this.encode(mm,Hm,dm,Um).finally((()=>{this.encoding=!1}))}async encode(mm,Hm,Um,dm){try{const[xm,Am]=await Promise.all([null!==Hm&&void 0!==Hm?Hm:this.encodeFull(mm),Um.convertToBlob({type:"image/jpeg",quality:this.small.step.quality})]);this.small.record(Am.size);const Dm=Am.size<=8192?await Am.arrayBuffer():null;this.post({type:"still",bytes:xm,small:Dm,atMs:dm},null===Dm?[xm]:[xm,Dm])}catch(xm){this.fail(xm)}}async encodeFull(mm){const Hm=await mm.convertToBlob({type:"image/jpeg",quality:this.full.step.quality});return this.full.record(Hm.size),Hm.arrayBuffer()}fail(mm){this.failed=!0,console.warn("Session replay couldn\'t encode a still; recording without one.",mm)}}function km(mm,Hm,Um,dm){const xm=Math.min(dm,Hm),Am=Math.max(1,Math.round(Um*xm/Hm)),Dm=new OffscreenCanvas(xm,Am),Bm=Dm.getContext("2d");if(null===Bm)throw new Error("no 2D context");return Bm.drawImage(mm,0,0,xm,Am),Dm}class Rm{constructor(mm,Hm){this.plan=mm,this.post=Hm,this.ladder=hm(),this.clock=new Am,this.still=void 0,this.pack=null,this.nextJournalId=0,this.generation=0,this.encoding=!1,this.hidden=!1,this.stopped=!1,this.still=new am(Hm)}handleFrame(mm,Hm,Um){if(this.clock.noteArrival(Hm/1e3),this.stopped||this.encoding||this.hidden)return void mm.close();const dm=this.clock.recordingMs(Hm),xm=this.pack,Am=null===xm||this.endsPack(xm,dm)?this.ladder.step.width:xm.maxWidth;let Dm;try{if(Dm=km(mm,mm.width,mm.height,Am),function(mm){const Hm=km(mm,mm.width,mm.height,16),Um=Hm.getContext("2d");if(null===Um)return!1;const{data:dm}=Um.getImageData(0,0,Hm.width,Hm.height);for(let xm=0;xm<dm.length;xm+=4)if(0!==dm[xm]||0!==dm[xm+1]||0!==dm[xm+2])return!1;return!0}(Dm))return void(null!==xm&&this.endsPack(xm,dm)&&this.flush())}catch(Bm){return void this.fail(Bm)}finally{mm.close()}this.encoding=!0,this.encode(Dm,{atMs:dm,timestampUs:Hm,maxWidth:Am,generation:this.generation},Um).finally((()=>{this.encoding=!1}))}setHidden(mm){this.hidden=mm,mm&&this.flush()}flush(){this.generation++;const mm=this.pack;if(this.pack=null,null===mm||0===mm.frames.length)return;const Hm=this.nextJournalId++,Um=Pm(mm.frames);this.post({type:"videoSegmentOpened",journalId:Hm}),this.post({type:"videoPart",journalId:Hm,index:0,bytes:Um,meta:{startMs:mm.startMs,endMs:mm.lastMs+mm.frameMs,width:mm.width,height:mm.height,codec:"jpeg"},completeUntilUs:mm.lastUs,completeUntilIndex:null},[Um]),this.post({type:"videoSegmentClosed",journalId:Hm,parts:1})}endsPack(mm,Hm){return Hm-mm.startMs>=this.plan.segmentDurationMs||mm.frames.length>=this.plan.maxFrames}async encode(mm,Hm,Um){try{const dm=await mm.convertToBlob({type:"image/jpeg",quality:this.ladder.step.quality});Hm.maxWidth===this.ladder.step.width&&this.ladder.record(dm.size);const xm=await dm.arrayBuffer();if(this.stopped)return;null===Um||this.hidden||Hm.generation!==this.generation?null===Um&&null!==this.pack&&this.endsPack(this.pack,Hm.atMs)&&this.flush():this.add(xm,Hm,Um,mm),this.still.offerEncoded(mm,xm,Hm.timestampUs,Hm.atMs)}catch(dm){this.fail(dm)}}add(mm,Hm,Um,dm){var xm;let{atMs:Am,timestampUs:Dm,maxWidth:Pm}=Hm;const Lm=Bm(mm.byteLength),Fm=this.pack;if(null!==Fm&&(Fm.width!==dm.width||Fm.height!==dm.height||this.endsPack(Fm,Am)||Fm.bytes+Lm>this.plan.maxBytes)&&this.flush(),9+Lm>this.plan.maxBytes)return;const hm=null!==(xm=this.pack)&&void 0!==xm?xm:{startMs:Am,lastMs:Am,lastUs:Dm,frameMs:0,maxWidth:Pm,width:dm.width,height:dm.height,bytes:9,frames:[]};hm.frames.push({offsetMs:Am-hm.startMs,bytes:mm}),hm.bytes+=Lm,hm.lastMs=Am,hm.lastUs=Dm,hm.frameMs=1e3/Um,this.pack=hm}fail(mm){this.stopped||(this.stopped=!0,this.flush(),this.post({type:"videoUnavailable",reason:`stills couldn\'t encode: ${mm instanceof Error?mm.message:String(mm)}`}))}}const lm="bloxdSessionReplayTails";const Im=["recordings","videoHeaders","videoChunks","videoSequences","videoProgress","telemetry","dom","domTail","timeline"];function Nm(mm){return new Promise(((Hm,Um)=>{mm.onsuccess=()=>{Hm(mm.result)},mm.onerror=()=>{Um(mm.error)}}))}function sm(mm){return new Promise(((Hm,Um)=>{mm.oncomplete=()=>{Hm()},mm.onerror=()=>{Um(mm.error)},mm.onabort=()=>{var Hm;Um(null!==(Hm=mm.error)&&void 0!==Hm?Hm:new Error("IndexedDB transaction aborted"))}}))}function pm(mm){return IDBKeyRange.bound([mm],[mm,[]])}function Mm(mm,Hm){return IDBKeyRange.bound([mm,Hm],[mm,Hm,[]])}class Km{constructor(){this.db=null,this.opening=null,this.failed=!1,this.tailRecordings=new Set}get working(){return!this.failed}static get supported(){try{return"undefined"!==typeof indexedDB}catch{return!1}}putRecording(mm){this.write(["recordings"],(Hm=>{Hm.objectStore("recordings").put(mm)}))}putVideoSequence(mm,Hm,Um){this.write(["recordings","videoSequences"],(dm=>{dm.objectStore("recordings").put(mm),dm.objectStore("videoSequences").put({recordingId:mm.recordingId,segmentId:Hm,sequence:Um})}))}appendVideo(mm,Hm){this.write(["videoHeaders","videoChunks"],(Um=>{Um.objectStore("videoHeaders").put(mm);const dm=Um.objectStore("videoChunks");for(const mm of Hm)dm.put(mm)}))}putVideoProgress(mm,Hm){this.write(["videoProgress","videoChunks"],(Um=>{if(Um.objectStore("videoProgress").put(mm),Hm>0){const{recordingId:dm,segmentId:xm}=mm;Um.objectStore("videoChunks").delete(IDBKeyRange.bound([dm,xm,0],[dm,xm,Hm],!1,!0))}}))}removeVideoChunks(mm,Hm){this.write(["videoChunks"],(Um=>{Um.objectStore("videoChunks").delete(Mm(mm,Hm))}))}removeVideo(mm,Hm){this.write(["videoHeaders","videoChunks","videoSequences","videoProgress"],(Um=>{Um.objectStore("videoHeaders").delete([mm,Hm]),Um.objectStore("videoChunks").delete(Mm(mm,Hm)),Um.objectStore("videoSequences").delete([mm,Hm]),Um.objectStore("videoProgress").delete([mm,Hm])}))}putTelemetry(mm){this.write(["telemetry"],(Hm=>{Hm.objectStore("telemetry").put(mm)}))}removeTelemetry(mm,Hm){this.write(["telemetry"],(Um=>{Um.objectStore("telemetry").delete([mm,Hm])}))}putDom(mm){this.write(["dom"],(Hm=>{Hm.objectStore("dom").put(mm)}))}queueDom(mm,Hm,Um){this.write(["recordings","dom","domTail"],(dm=>{dm.objectStore("recordings").put(mm),dm.objectStore("dom").put(Hm),dm.objectStore("domTail").delete(Mm(Hm.recordingId,Um))}),(dm=>{console.warn(`Session replay couldn\'t journal page recording chunk ${Hm.sequence}; a closing tab may lose it.`,dm),this.write(["recordings","domTail"],(dm=>{dm.objectStore("recordings").put(mm),dm.objectStore("domTail").delete(Mm(Hm.recordingId,Um))}))}))}putDomTail(mm){this.tailRecordings.add(mm.recordingId),this.write(["domTail"],(Hm=>{Hm.objectStore("domTail").put(mm)}))}removeDomTail(mm,Hm){this.write(["domTail"],(Um=>{Um.objectStore("domTail").delete(Mm(mm,Hm))}))}removeDom(mm,Hm){this.write(["dom"],(Um=>{Um.objectStore("dom").delete([mm,Hm])}))}putTimeline(mm){this.write(["timeline"],(Hm=>{Hm.objectStore("timeline").put(mm)}))}removeTimeline(mm,Hm){0!==Hm.length&&this.write(["timeline"],(Um=>{const dm=Um.objectStore("timeline");for(const xm of Hm)dm.delete([mm,xm])}))}async listRecordings(){const mm=await this.open();return await Nm(mm.transaction("recordings","readonly").objectStore("recordings").getAll())}async read(mm){const Hm=(await this.open()).transaction(["videoHeaders","videoChunks","videoSequences","videoProgress","telemetry","dom","domTail","timeline"],"readonly"),Um=pm(mm.recordingId),dm=mm=>Nm(Hm.objectStore(mm).getAll(Um)),[xm,Am,Dm,Bm,Pm,Lm,Fm,hm]=await Promise.all([dm("videoHeaders"),dm("videoChunks"),dm("videoSequences"),dm("videoProgress"),dm("telemetry"),dm("dom"),dm("domTail"),dm("timeline")]);return{recording:mm,telemetry:Pm,dom:Lm,domTails:Fm,timeline:hm,video:xm.map((mm=>{var Hm,Um,dm;return{header:mm,sequence:null!==(Hm=null===(Um=Dm.find((Hm=>Hm.segmentId===mm.segmentId)))||void 0===Um?void 0:Um.sequence)&&void 0!==Hm?Hm:null,progress:null!==(dm=Bm.find((Hm=>Hm.segmentId===mm.segmentId)))&&void 0!==dm?dm:null,chunks:Am.filter((Hm=>Hm.segmentId===mm.segmentId))}}))}}async deleteRecording(mm){const Hm=(await this.open()).transaction([...Im],"readwrite");Hm.objectStore("recordings").delete(mm);for(const Um of Im.slice(1))Hm.objectStore(Um).delete(pm(mm));await sm(Hm)}async forgetSent(mm,Hm){const Um=(await this.open()).transaction([...Im],"readwrite"),{recordingId:dm}=mm;Um.objectStore("recordings").put(mm);for(const xm of Hm.videoSegmentIds)Um.objectStore("videoHeaders").delete([dm,xm]),Um.objectStore("videoChunks").delete(Mm(dm,xm)),Um.objectStore("videoSequences").delete([dm,xm]),Um.objectStore("videoProgress").delete([dm,xm]);for(const xm of Hm.telemetrySequences)Um.objectStore("telemetry").delete([dm,xm]);for(const xm of Hm.domSequences)Um.objectStore("dom").delete([dm,xm]);for(const xm of Hm.domTailChunks)Um.objectStore("domTail").delete(Mm(dm,xm));for(const xm of Hm.timelineUuids)Um.objectStore("timeline").delete([dm,xm]);await sm(Um)}write(mm,Hm){let Um=arguments.length>2&&void 0!==arguments[2]?arguments[2]:mm=>{this.fail(mm)};if(this.failed)return;const dm=dm=>{try{var xm;const Am=dm.transaction(mm,"readwrite");Hm(Am),null===(xm=Am.commit)||void 0===xm||xm.call(Am),sm(Am).catch(Um)}catch(Am){Um(Am)}};null===this.db?this.open().then(dm,(mm=>{this.fail(mm)})):dm(this.db)}fail(mm){this.failed||(this.failed=!0,console.warn("Session replay can\'t keep its upload journal; what a closing tab leaves unsent will be lost.",mm),this.dropTails())}dropTails(){if(null===this.db||0===this.tailRecordings.size)return;const mm=mm=>{console.warn("Session replay couldn\'t drop its page recording tails from its upload journal.",mm)};try{const Hm=this.db.transaction(["domTail"],"readwrite");for(const mm of this.tailRecordings)Hm.objectStore("domTail").delete(pm(mm));sm(Hm).catch(mm)}catch(Hm){mm(Hm)}}open(){return this.opening??=new Promise(((mm,Hm)=>{const Um=indexedDB.open(lm,5);Um.onupgradeneeded=mm=>{const Hm=Um.result;mm.oldVersion<1&&(Hm.createObjectStore("recordings",{keyPath:"recordingId"}),Hm.createObjectStore("videoHeaders",{keyPath:["recordingId","segmentId"]}),Hm.createObjectStore("videoChunks",{keyPath:["recordingId","segmentId","index"]}),Hm.createObjectStore("videoSequences",{keyPath:["recordingId","segmentId"]}),Hm.createObjectStore("telemetry",{keyPath:["recordingId","sequence"]})),mm.oldVersion<2&&Hm.createObjectStore("videoProgress",{keyPath:["recordingId","segmentId"]}),mm.oldVersion<3&&Hm.createObjectStore("dom",{keyPath:["recordingId","sequence"]}),mm.oldVersion<4&&Hm.createObjectStore("domTail",{keyPath:["recordingId","chunkIndex","fromChar"]}),Hm.createObjectStore("timeline",{keyPath:["recordingId","uuid"]})};let dm=!1;Um.onblocked=()=>{dm=!0,Hm(new Error("An older tab holds the upload journal at an earlier version"))},Um.onsuccess=()=>{dm?Um.result.close():(this.db=Um.result,this.db.onversionchange=()=>{var mm;this.dropTails(),null===(mm=this.db)||void 0===mm||mm.close(),this.db=null,this.opening=null},mm(Um.result))},Um.onerror=()=>{Hm(Um.error)}})),this.opening}}const Qm=.56,qm=[{fpsScale:1,areaScale:1},{fpsScale:2/3,areaScale:Qm},{fpsScale:.5,areaScale:Qm},{fpsScale:1/3,areaScale:Qm},{fpsScale:1/6,areaScale:Qm},{fpsScale:0,areaScale:Qm}];function cm(mm,Hm){const{maxFps:Um,maxMacroblocks:dm}=mm;return{maxFps:Math.max(Math.min(2,Um),Math.round(Um*Hm.fpsScale)),maxMacroblocks:Math.max(Math.min(510,dm),Math.floor(dm*Hm.areaScale))}}class Xm{constructor(){let mm=arguments.length>0&&void 0!==arguments[0]?arguments[0]:qm.length-1;this.lowestLevel=mm,this.level=0,this.lastChangeMs=-1/0,this.healthySinceMs=null,this.firstSampleMs=null,this.gameStrugglingSinceMs=null,this.backpressureSinceMs=null,this.lastChangeReason="none",this.steppedDownForGameFps=!1}getLevel(){return qm[this.level]}getLevelIndex(){return this.level}getLastChangeReason(){return this.lastChangeReason}restartWarmUp(){this.firstSampleMs=null,this.healthySinceMs=null,this.gameStrugglingSinceMs=null,this.backpressureSinceMs=null}update(mm){this.firstSampleMs??=mm.nowMs;const Hm=null!==mm.pingMs&&mm.pingMs>300,Um=mm.nowMs-this.firstSampleMs>=3e4;Um&&(null!==mm.gameFps&&mm.gameFps<24||Hm)?this.gameStrugglingSinceMs??=mm.nowMs:this.gameStrugglingSinceMs=null,Um&&mm.encoderBackpressureDrops>0?this.backpressureSinceMs??=mm.nowMs:this.backpressureSinceMs=null;const dm=null!==this.backpressureSinceMs&&mm.nowMs-this.backpressureSinceMs>=3e3,xm=dm||null!==this.gameStrugglingSinceMs&&mm.nowMs-this.gameStrugglingSinceMs>=1e4,Am=this.steppedDownForGameFps?45:24,Dm=0===mm.encoderBackpressureDrops&&!Hm&&(null===mm.gameFps||mm.gameFps>=Am);return xm?(this.healthySinceMs=null,this.level<this.lowestLevel&&mm.nowMs-this.lastChangeMs>=1e4&&(this.level++,this.lastChangeMs=mm.nowMs,this.lastChangeReason=dm?"encoderBackpressure":Hm?"highPing":"lowGameFps",this.steppedDownForGameFps||="lowGameFps"===this.lastChangeReason,!0)):Dm&&0!==this.level?(this.healthySinceMs??=mm.nowMs,mm.nowMs-this.healthySinceMs>=6e4&&(this.level--,this.lastChangeMs=mm.nowMs,this.lastChangeReason="recovered",this.healthySinceMs=null,this.steppedDownForGameFps&&=this.level>0,!0)):(this.healthySinceMs=null,!1)}}function tm(mm,Hm){return mm.width===Hm.width&&mm.height===Hm.height}function jm(mm){return Math.max(2,2*Math.floor(mm/2))}function Zm(mm){return Math.ceil(mm.width/16)*Math.ceil(mm.height/16)}function Cm(mm,Hm,Um){const dm=mm.bitrate*Zm(Hm)/mm.maxMacroblocks;return Um*Math.min(mm.bitrate,Math.max(mm.minBitrate,dm/Um))}class nm{constructor(mm){this.intervalMs=void 0,this.nextDueMs=-1/0,this.intervalMs=1e3/mm}setMaxFps(mm){const Hm=1e3/mm;this.nextDueMs+=Hm-this.intervalMs,this.intervalMs=Hm}shouldKeep(mm){return!(mm<this.nextDueMs-.25*this.intervalMs)&&(this.nextDueMs=mm-this.nextDueMs>this.intervalMs?mm+this.intervalMs:this.nextDueMs+this.intervalMs,!0)}reset(){this.nextDueMs=-1/0}}const om=["avc1.42001f","avc1.42e01f","avc1.4d001f","avc1.64001f"],zm=["variable","constant"],Jm=["realtime","quality"],um=["quality","realtime"];class Tm{constructor(){this.canvas=null,this.context=null}scale(mm,Hm){if(mm.displayWidth===Hm.width&&mm.displayHeight===Hm.height)return mm;return this.contextFor(Hm).drawImage(mm,0,0,Hm.width,Hm.height),new VideoFrame(this.canvas,{timestamp:mm.timestamp,alpha:"discard"})}contextFor(mm){return null===this.canvas||null===this.context?(this.canvas=new OffscreenCanvas(mm.width,mm.height),this.context=this.canvas.getContext("2d",{alpha:!1})):this.canvas.width===mm.width&&this.canvas.height===mm.height||(this.canvas.width=mm.width,this.canvas.height=mm.height),this.context}}function em(mm){if(!mm)throw new Error("Assertion failed.")}const Sm=Math.PI/180,rm=(Math.PI,[1,0,0,0,1,0,0,0,1]),gm=mm=>{const Hm=mm*Sm,Um=Math.round(Math.cos(Hm)),dm=Math.round(Math.sin(Hm));return[Um,dm,0,-dm,Um,0,0,0,1]},ym=(mm,Hm)=>[1,0,0,0,1,0,mm,Hm,1],Em=(mm,Hm)=>{const Um=new Array(9);for(let dm=0;dm<3;dm++)for(let xm=0;xm<3;xm++)Um[3*dm+xm]=mm[3*dm]*Hm[xm]+mm[3*dm+1]*Hm[3+xm]+mm[3*dm+2]*Hm[6+xm];return Um},Vm=mm=>mm&&mm[mm.length-1],Wm=mm=>mm>=0&&mm<2**32,Om=mm=>{let Hm=0;for(;0===mm.readBits(1)&&Hm<32;)Hm++;if(Hm>=32)throw new Error("Invalid exponential-Golomb code.");return(1<<Hm)-1+mm.readBits(Hm)},fm=mm=>{const Hm=Om(mm);return 0===(1&Hm)?-(Hm>>1):Hm+1>>1},Gm=mm=>mm.constructor===Uint8Array?mm:ArrayBuffer.isView(mm)?new Uint8Array(mm.buffer,mm.byteOffset,mm.byteLength):new Uint8Array(mm),wm=mm=>mm.constructor===DataView?mm:ArrayBuffer.isView(mm)?new DataView(mm.buffer,mm.byteOffset,mm.byteLength):new DataView(mm),Ym="undefined"!==typeof globalThis.TextEncoder?globalThis.TextEncoder:class{constructor(){this.encoding="utf-8"}encode(){let mm=arguments.length>0&&void 0!==arguments[0]?arguments[0]:"";const Hm=new Uint8Array(3*mm.length);let Um=0;for(let dm=0;dm<mm.length;dm++){let xm=mm.charCodeAt(dm);if(xm<128)Hm[Um++]=xm;else if(xm<2048)Hm[Um++]=192|xm>>6,Hm[Um++]=128|63&xm;else if(xm<55296||xm>57343)Hm[Um++]=224|xm>>12,Hm[Um++]=128|xm>>6&63,Hm[Um++]=128|63&xm;else{const Am=dm+1<mm.length?mm.charCodeAt(dm+1):0;xm<56320&&Am>=56320&&Am<=57343?(xm=65536+(xm-55296<<10)+(Am-56320),dm++,Hm[Um++]=240|xm>>18,Hm[Um++]=128|xm>>12&63,Hm[Um++]=128|xm>>6&63,Hm[Um++]=128|63&xm):(Hm[Um++]=239,Hm[Um++]=191,Hm[Um++]=189)}}return Hm.slice(0,Um)}},im=("undefined"!==typeof globalThis.TextDecoder&&globalThis.TextDecoder,new Ym),mH={bt709:1,bt470bg:5,smpte170m:6,bt2020:9,smpte432:12},HH={bt709:1,smpte170m:6,linear:8,"iec61966-2-1":13,pq:16,hlg:18},UH={rgb:0,bt709:1,bt470bg:5,smpte170m:6,"bt2020-ncl":9},dH=mm=>!mm||null==mm.primaries&&null==mm.transfer&&null==mm.matrix&&null==mm.fullRange,xH=mm=>mm instanceof ArrayBuffer||"undefined"!==typeof SharedArrayBuffer&&mm instanceof SharedArrayBuffer||ArrayBuffer.isView(mm);class AH{constructor(){this.currentPromise=Promise.resolve(),this.pending=0}async acquire(){let mm;const Hm=new Promise((Hm=>{let Um=!1;mm=()=>{Um||(Hm(),this.pending--,Um=!0)}})),Um=this.currentPromise;return this.currentPromise=Hm,this.pending++,await Um,mm}}const DH=()=>{let mm,Hm;return{promise:new Promise(((Um,dm)=>{mm=Um,Hm=dm})),resolve:mm,reject:Hm}},BH=mm=>{throw new Error(`Unexpected value: ${mm}`)},PH=(mm,Hm,Um,dm)=>{Um>>>=0,Um&=16777215,dm?(mm.setUint8(Hm,255&Um),mm.setUint8(Hm+1,Um>>>8&255),mm.setUint8(Hm+2,Um>>>16&255)):(mm.setUint8(Hm,Um>>>16&255),mm.setUint8(Hm+1,Um>>>8&255),mm.setUint8(Hm+2,255&Um))},LH="und",FH=mm=>{let Hm=0;for(;0!==mm;)mm&=mm-1,Hm++;return Hm},hH=/^[a-z]{3}$/,bH=1e6*(1+Number.EPSILON);const aH=(async()=>{})().constructor,kH=mm=>mm instanceof aH||mm instanceof Promise||"function"===typeof mm?.then,RH=function*(mm){for(const Hm in mm){const Um=mm[Hm];void 0!==Um&&(yield{key:Hm,value:Um})}},lH=mm=>"number"===typeof mm&&!Number.isNaN(mm),IH=mm=>{em(Number.isInteger(mm.num)),em(Number.isInteger(mm.den)),em(0!==mm.den);let Hm=Math.abs(mm.num),Um=Math.abs(mm.den);for(;0!==Um;){const mm=Hm%Um;Hm=Um,Um=mm}const dm=Hm||1;return{num:mm.num/dm,den:mm.den/dm}};new Map,new Map;const NH=mm=>Array.isArray(mm)?mm:[mm];class sH{constructor(){this._listeners=new Map}on(mm,Hm,Um){this._listeners.has(mm)||this._listeners.set(mm,new Set);const dm={fn:Hm,once:Um?.once??!1};return this._listeners.get(mm).add(dm),()=>{this._listeners.get(mm)?.delete(dm)}}_emit(){for(var mm=arguments.length,Hm=new Array(mm),Um=0;Um<mm;Um++)Hm[Um]=arguments[Um];const[dm,xm]=Hm,Am=this._listeners.get(dm);if(Am)for(const Bm of Am){try{Bm.fn(xm)}catch(Dm){console.error(Dm)}Bm.once&&Am.delete(Bm)}}}const pH=mm=>null!==mm&&"object"===typeof mm&&Object.getPrototypeOf(mm)===Object.prototype&&Object.values(mm).every((mm=>"string"===typeof mm));class MH{constructor(mm,Hm){if(this.data=mm,this.mimeType=Hm,!(mm instanceof Uint8Array))throw new TypeError("data must be a Uint8Array.");if("string"!==typeof Hm)throw new TypeError("mimeType must be a string.")}}class KH{constructor(mm,Hm,Um,dm){if(this.data=mm,this.mimeType=Hm,this.name=Um,this.description=dm,!(mm instanceof Uint8Array))throw new TypeError("data must be a Uint8Array.");if(void 0!==Hm&&"string"!==typeof Hm)throw new TypeError("mimeType, when provided, must be a string.");if(void 0!==Um&&"string"!==typeof Um)throw new TypeError("name, when provided, must be a string.");if(void 0!==dm&&"string"!==typeof dm)throw new TypeError("description, when provided, must be a string.")}}class QH{constructor(mm){this.bytes=mm,this.pos=0}seekToByte(mm){this.pos=8*mm}readBit(){const mm=Math.floor(this.pos/8),Hm=this.bytes[mm]??0,Um=7-(7&this.pos),dm=(Hm&1<<Um)>>Um;return this.pos++,dm}readBits(mm){if(1===mm)return this.readBit();let Hm=0;for(let Um=0;Um<mm;Um++)Hm<<=1,Hm|=this.readBit();return Hm}writeBits(mm,Hm){const Um=this.pos+mm;for(let dm=this.pos;dm<Um;dm++){const mm=Math.floor(dm/8);let xm=this.bytes[mm];const Am=7-(7&dm);xm&=~(1<<Am),xm|=(Hm&1<<Um-dm-1)>>Um-dm-1<<Am,this.bytes[mm]=xm}this.pos=Um}copyBits(mm,Hm){let Um=0;for(;Um<mm-7;Um+=8)this.writeBits(8,Hm.readBits(8));const dm=mm-Um;dm>0&&this.writeBits(dm,Hm.readBits(dm))}readAlignedByte(){if(this.pos%8!==0)throw new Error("Bitstream is not byte-aligned.");const mm=this.pos/8,Hm=this.bytes[mm]??0;return this.pos+=8,Hm}skipBits(mm){this.pos+=mm}getBitsLeft(){return 8*this.bytes.length-this.pos}clone(){const mm=new QH(this.bytes);return mm.pos=this.pos,mm}}const qH=[96e3,88200,64e3,48e3,44100,32e3,24e3,22050,16e3,12e3,11025,8e3,7350],cH=[-1,1,2,3,4,5,6,8],vH=mm=>{const Hm=5===mm.objectType||29===mm.objectType,Um=29===mm.objectType,dm=Hm?mm.outputSampleRate/2:mm.outputSampleRate,xm=Um?1:mm.outputNumberOfChannels,Am=cH.indexOf(xm);if(-1===Am)throw new TypeError(`Unsupported number of channels: ${mm.outputNumberOfChannels}`);let Dm=16;mm.objectType>=32&&(Dm+=6),15===jH(dm)&&(Dm+=24),Hm&&(Dm+=9,15===jH(mm.outputSampleRate)&&(Dm+=24));const Bm=Math.ceil(Dm/8),Pm=new Uint8Array(Bm),Lm=new QH(Pm);return XH(Lm,mm.objectType),tH(Lm,dm),Lm.writeBits(4,Am),Hm&&(tH(Lm,mm.outputSampleRate),XH(Lm,2)),Lm.writeBits(3,0),Pm},XH=(mm,Hm)=>{Hm<32?mm.writeBits(5,Hm):(mm.writeBits(5,31),mm.writeBits(6,Hm-32))},tH=(mm,Hm)=>{const Um=jH(Hm);mm.writeBits(4,Um),15===Um&&mm.writeBits(24,Hm)},jH=mm=>{const Hm=qH.indexOf(mm);return-1===Hm?15:Hm};var ZH;!function(mm){mm[mm.Silent=0]="Silent",mm[mm.Errors=1]="Errors",mm[mm.Warnings=2]="Warnings",mm[mm.Info=3]="Info"}(ZH||(ZH={}));class CH{constructor(){}static get level(){return CH._level}static set level(mm){if(mm!==ZH.Silent&&mm!==ZH.Errors&&mm!==ZH.Warnings&&mm!==ZH.Info)throw new TypeError("Invalid log level. Use one of the values of the LogLevel enum.");CH._level=mm}static get _emitter(){return CH._emitterInstance??=new sH}static on(mm,Hm,Um){return CH._emitter.on(mm,Hm,Um)}static _error(){for(var mm=arguments.length,Hm=new Array(mm),Um=0;Um<mm;Um++)Hm[Um]=arguments[Um];CH._emitter._emit("error",Hm),CH._level>=ZH.Errors&&console.error(...Hm)}static _warn(){for(var mm=arguments.length,Hm=new Array(mm),Um=0;Um<mm;Um++)Hm[Um]=arguments[Um];CH._emitter._emit("warn",Hm),CH._level>=ZH.Warnings&&console.warn(...Hm)}static _info(){for(var mm=arguments.length,Hm=new Array(mm),Um=0;Um<mm;Um++)Hm[Um]=arguments[Um];CH._emitter._emit("info",Hm),CH._level>=ZH.Info&&console.info(...Hm)}}CH._level=ZH.Info,CH._emitterInstance=null;const nH=[48e3,44100,32e3],oH=[24e3,22050,16e3],zH="Mediabunny v1.61.3";var JH,uH;!function(mm){mm[mm.NON_IDR_SLICE=1]="NON_IDR_SLICE",mm[mm.SLICE_DPA=2]="SLICE_DPA",mm[mm.SLICE_DPB=3]="SLICE_DPB",mm[mm.SLICE_DPC=4]="SLICE_DPC",mm[mm.IDR=5]="IDR",mm[mm.SEI=6]="SEI",mm[mm.SPS=7]="SPS",mm[mm.PPS=8]="PPS",mm[mm.AUD=9]="AUD",mm[mm.SPS_EXT=13]="SPS_EXT"}(JH||(JH={})),function(mm){mm[mm.RASL_N=8]="RASL_N",mm[mm.RASL_R=9]="RASL_R",mm[mm.BLA_W_LP=16]="BLA_W_LP",mm[mm.RSV_IRAP_VCL23=23]="RSV_IRAP_VCL23",mm[mm.VPS_NUT=32]="VPS_NUT",mm[mm.SPS_NUT=33]="SPS_NUT",mm[mm.PPS_NUT=34]="PPS_NUT",mm[mm.AUD_NUT=35]="AUD_NUT",mm[mm.PREFIX_SEI_NUT=39]="PREFIX_SEI_NUT",mm[mm.SUFFIX_SEI_NUT=40]="SUFFIX_SEI_NUT"}(uH||(uH={}));const TH=function*(mm){let Hm=0,Um=-1;for(;Hm<mm.length-2;){const dm=mm.indexOf(0,Hm);if(-1===dm||dm>=mm.length-2)break;Hm=dm;let xm=0;Hm+3<mm.length&&0===mm[Hm+1]&&0===mm[Hm+2]&&1===mm[Hm+3]?xm=4:0===mm[Hm+1]&&1===mm[Hm+2]&&(xm=3),0!==xm?(-1!==Um&&Hm>Um&&(yield{offset:Um,length:Hm-Um}),Um=Hm+xm,Hm=Um):Hm++}-1!==Um&&Um<mm.length&&(yield{offset:Um,length:mm.length-Um})},eH=mm=>31&mm,SH=mm=>{const Hm=[],Um=mm.length;for(let dm=0;dm<Um;dm++)dm+2<Um&&0===mm[dm]&&0===mm[dm+1]&&3===mm[dm+2]?(Hm.push(0,0),dm+=2):Hm.push(mm[dm]);return new Uint8Array(Hm)},rH=(new Uint8Array([0,0,0,1]),(mm,Hm)=>{const Um=mm.reduce(((mm,Um)=>mm+Hm+Um.byteLength),0),dm=new Uint8Array(Um);let xm=0;for(const Am of mm){const mm=new DataView(dm.buffer,dm.byteOffset,dm.byteLength);switch(Hm){case 1:mm.setUint8(xm,Am.byteLength);break;case 2:mm.setUint16(xm,Am.byteLength,!1);break;case 3:PH(mm,xm,Am.byteLength,!1);break;case 4:mm.setUint32(xm,Am.byteLength,!1)}xm+=Hm,dm.set(Am,xm),xm+=Am.byteLength}return dm}),gH=mm=>{try{const Hm=[],Um=[],dm=[];for(const Bm of TH(mm)){const xm=mm.subarray(Bm.offset,Bm.offset+Bm.length),Am=eH(xm[0]);Am===JH.SPS?Hm.push(xm):Am===JH.PPS?Um.push(xm):Am===JH.SPS_EXT&&dm.push(xm)}if(0===Hm.length)return null;if(0===Um.length)return null;const xm=Hm[0],Am=EH(xm);em(null!==Am);const Dm=100===Am.profileIdc||110===Am.profileIdc||122===Am.profileIdc||144===Am.profileIdc;return{configurationVersion:1,avcProfileIndication:Am.profileIdc,profileCompatibility:Am.constraintFlags,avcLevelIndication:Am.levelIdc,lengthSizeMinusOne:3,sequenceParameterSets:Hm,pictureParameterSets:Um,chromaFormat:Dm?Am.chromaFormatIdc:null,bitDepthLumaMinus8:Dm?Am.bitDepthLumaMinus8:null,bitDepthChromaMinus8:Dm?Am.bitDepthChromaMinus8:null,sequenceParameterSetExt:Dm?dm:null}}catch(Hm){return CH._error("Error building AVC Decoder Configuration Record:",Hm),null}},yH={1:{num:1,den:1},2:{num:12,den:11},3:{num:10,den:11},4:{num:16,den:11},5:{num:40,den:33},6:{num:24,den:11},7:{num:20,den:11},8:{num:32,den:11},9:{num:80,den:33},10:{num:18,den:11},11:{num:15,den:11},12:{num:64,den:33},13:{num:160,den:99},14:{num:4,den:3},15:{num:3,den:2},16:{num:2,den:1}},EH=mm=>{try{const Hm=SH(mm),Um=new QH(Hm);Um.skipBits(1),Um.skipBits(2);if(7!==Um.readBits(5))return null;const dm=Um.readAlignedByte(),xm=Um.readAlignedByte(),Am=Um.readAlignedByte();Om(Um);let Dm=1,Bm=0,Pm=0,Lm=0;if(100===dm||110===dm||122===dm||244===dm||44===dm||83===dm||86===dm||118===dm||128===dm){Dm=Om(Um),3===Dm&&(Lm=Um.readBits(1)),Bm=Om(Um),Pm=Om(Um),Um.skipBits(1);if(Um.readBits(1))for(let mm=0;mm<(3!==Dm?8:12);mm++){if(Um.readBits(1)){const Hm=mm<6?16:64;let dm=8,xm=8;for(let mm=0;mm<Hm;mm++){if(0!==xm){xm=(dm+fm(Um)+256)%256}dm=0===xm?dm:xm}}}}Om(Um);const Fm=Om(Um);if(0===Fm)Om(Um);else if(1===Fm){Um.skipBits(1),fm(Um),fm(Um);const mm=Om(Um);for(let Hm=0;Hm<mm;Hm++)fm(Um)}Om(Um),Um.skipBits(1);const hm=Om(Um),bm=Om(Um),am=16*(hm+1),km=16*(bm+1);let Rm=am,lm=km;const Im=Um.readBits(1);Im||Um.skipBits(1),Um.skipBits(1);if(Um.readBits(1)){const mm=Om(Um),Hm=Om(Um),dm=Om(Um),xm=Om(Um);let Am,Bm;if(0===(0===Lm?Dm:0))Am=1,Bm=2-Im;else{Am=3===Dm?1:2,Bm=(1===Dm?2:1)*(2-Im)}Rm-=Am*(mm+Hm),lm-=Bm*(dm+xm)}let Nm=2,sm=2,pm=2,Mm=0,Km={num:1,den:1},Qm=null,qm=null,cm=null,Xm=null;const tm=Um.pos;if(Um.readBits(1)){if(Um.readBits(1)){const mm=Um.readBits(8);if(255===mm)Km={num:Um.readBits(16),den:Um.readBits(16)};else{const Hm=yH[mm];Hm&&(Km=Hm)}}Um.readBits(1)&&Um.skipBits(1);if(Um.readBits(1)){Um.skipBits(3),Mm=Um.readBits(1);Um.readBits(1)&&(Nm=Um.readBits(8),sm=Um.readBits(8),pm=Um.readBits(8))}Um.readBits(1)&&(Om(Um),Om(Um));Um.readBits(1)&&(Um.skipBits(32),Um.skipBits(32),Um.skipBits(1));const mm=Um.readBits(1);mm&&VH(Um);const Hm=Um.readBits(1);Hm&&VH(Um),(mm||Hm)&&Um.skipBits(1),Um.skipBits(1),cm=Um.pos,Xm=Um.readBits(1),Xm&&(Um.skipBits(1),Om(Um),Om(Um),Om(Um),Om(Um),Qm=Om(Um),qm=Om(Um))}if(null===Qm){em(null===qm);if(44!==dm&&86!==dm&&100!==dm&&110!==dm&&122!==dm&&244!==dm||!(16&xm)){const mm=hm+1,Hm=(2-Im)*(bm+1),Um=QU.find((mm=>mm.level>=Am))??Vm(QU),dm=Math.min(Math.floor(Um.maxDpbMbs/(mm*Hm)),16);Qm=dm,qm=dm}else Qm=0,qm=0}return em(null!==qm),{emulationUnpreventedBytes:Hm,profileIdc:dm,constraintFlags:xm,levelIdc:Am,frameMbsOnlyFlag:Im,chromaFormatIdc:Dm,bitDepthLumaMinus8:Bm,bitDepthChromaMinus8:Pm,codedWidth:am,codedHeight:km,displayWidth:Rm,displayHeight:lm,pixelAspectRatio:Km,colourPrimaries:Nm,matrixCoefficients:pm,transferCharacteristics:sm,fullRangeFlag:Mm,numReorderFrames:Qm,maxDecFrameBuffering:qm,vuiParametersFlagBitOffset:tm,bitstreamRestrictionFlagBitOffset:cm,bitstreamRestrictionFlag:Xm}}catch(Hm){return CH._error("Error parsing AVC SPS:",Hm),null}},VH=mm=>{const Hm=Om(mm);mm.skipBits(4),mm.skipBits(4);for(let Um=0;Um<=Hm;Um++)Om(mm),Om(mm),mm.skipBits(1);mm.skipBits(5),mm.skipBits(5),mm.skipBits(5),mm.skipBits(5)},WH=mm=>mm>>1&63,OH=mm=>{try{const Hm=[],Um=[],dm=[],xm=[];for(const Pm of TH(mm)){const Am=mm.subarray(Pm.offset,Pm.offset+Pm.length),Dm=WH(Am[0]);Dm===uH.VPS_NUT?Hm.push(Am):Dm===uH.SPS_NUT?Um.push(Am):Dm===uH.PPS_NUT?dm.push(Am):Dm!==uH.PREFIX_SEI_NUT&&Dm!==uH.SUFFIX_SEI_NUT||xm.push(Am)}if(0===Um.length||0===dm.length)return null;const Am=(mm=>{try{const Hm=new QH(SH(mm));Hm.skipBits(16),Hm.readBits(4);const Um=Hm.readBits(3),dm=Hm.readBits(1),{general_profile_space:xm,general_tier_flag:Am,general_profile_idc:Dm,general_profile_compatibility_flags:Bm,general_constraint_indicator_flags:Pm,general_level_idc:Lm}=fH(Hm,Um);Om(Hm);const Fm=Om(Hm);let hm=0;3===Fm&&(hm=Hm.readBits(1));const bm=Om(Hm),am=Om(Hm);let km=bm,Rm=am;if(Hm.readBits(1)){const mm=Om(Hm),Um=Om(Hm),dm=Om(Hm),xm=Om(Hm);let Am=1,Dm=1;const Bm=0===hm?Fm:0;1===Bm?(Am=2,Dm=2):2===Bm&&(Am=2,Dm=1),km-=(mm+Um)*Am,Rm-=(dm+xm)*Dm}const lm=Om(Hm),Im=Om(Hm);Om(Hm);const Nm=Hm.readBits(1);let sm=0;for(let mm=Nm?0:Um;mm<=Um;mm++)Om(Hm),sm=Om(Hm),Om(Hm);Om(Hm),Om(Hm),Om(Hm),Om(Hm),Om(Hm),Om(Hm),Hm.readBits(1)&&Hm.readBits(1)&&GH(Hm),Hm.skipBits(1),Hm.skipBits(1),Hm.readBits(1)&&(Hm.skipBits(4),Hm.skipBits(4),Om(Hm),Om(Hm),Hm.skipBits(1));const pm=Om(Hm);if(wH(Hm,pm),Hm.readBits(1)){const mm=Om(Hm);for(let Um=0;Um<mm;Um++)Om(Hm),Hm.skipBits(1)}Hm.skipBits(1),Hm.skipBits(1);let Mm=2,Km=2,Qm=2,qm=0,cm=0,Xm={num:1,den:1};if(Hm.readBits(1)){const mm=iH(Hm,Um);Xm=mm.pixelAspectRatio,Mm=mm.colourPrimaries,Km=mm.transferCharacteristics,Qm=mm.matrixCoefficients,qm=mm.fullRangeFlag,cm=mm.minSpatialSegmentationIdc}return{displayWidth:km,displayHeight:Rm,pixelAspectRatio:Xm,colourPrimaries:Mm,transferCharacteristics:Km,matrixCoefficients:Qm,fullRangeFlag:qm,maxDecFrameBuffering:sm+1,spsMaxSubLayersMinus1:Um,spsTemporalIdNestingFlag:dm,generalProfileSpace:xm,generalTierFlag:Am,generalProfileIdc:Dm,generalProfileCompatibilityFlags:Bm,generalConstraintIndicatorFlags:Pm,generalLevelIdc:Lm,chromaFormatIdc:Fm,bitDepthLumaMinus8:lm,bitDepthChromaMinus8:Im,minSpatialSegmentationIdc:cm}}catch(Hm){return CH._error("Error parsing HEVC SPS:",Hm),null}})(Um[0]);if(!Am)return null;let Dm=0;if(dm.length>0){const mm=dm[0],Hm=new QH(SH(mm));Hm.skipBits(16),Om(Hm),Om(Hm),Hm.skipBits(1),Hm.skipBits(1),Hm.skipBits(3),Hm.skipBits(1),Hm.skipBits(1),Om(Hm),Om(Hm),fm(Hm),Hm.skipBits(1),Hm.skipBits(1),Hm.readBits(1)&&Om(Hm),fm(Hm),fm(Hm),Hm.skipBits(1),Hm.skipBits(1),Hm.skipBits(1),Hm.skipBits(1);const Um=Hm.readBits(1),xm=Hm.readBits(1);Dm=Um||xm?Um&&!xm?2:!Um&&xm?3:0:0}const Bm=[...Hm.length?[{arrayCompleteness:1,nalUnitType:uH.VPS_NUT,nalUnits:Hm}]:[],...Um.length?[{arrayCompleteness:1,nalUnitType:uH.SPS_NUT,nalUnits:Um}]:[],...dm.length?[{arrayCompleteness:1,nalUnitType:uH.PPS_NUT,nalUnits:dm}]:[],...xm.length?[{arrayCompleteness:1,nalUnitType:WH(xm[0][0]),nalUnits:xm}]:[]];return{configurationVersion:1,generalProfileSpace:Am.generalProfileSpace,generalTierFlag:Am.generalTierFlag,generalProfileIdc:Am.generalProfileIdc,generalProfileCompatibilityFlags:Am.generalProfileCompatibilityFlags,generalConstraintIndicatorFlags:Am.generalConstraintIndicatorFlags,generalLevelIdc:Am.generalLevelIdc,minSpatialSegmentationIdc:Am.minSpatialSegmentationIdc,parallelismType:Dm,chromaFormatIdc:Am.chromaFormatIdc,bitDepthLumaMinus8:Am.bitDepthLumaMinus8,bitDepthChromaMinus8:Am.bitDepthChromaMinus8,avgFrameRate:0,constantFrameRate:0,numTemporalLayers:Am.spsMaxSubLayersMinus1+1,temporalIdNested:Am.spsTemporalIdNestingFlag,lengthSizeMinusOne:3,arrays:Bm}}catch(Hm){return CH._error("Error building HEVC Decoder Configuration Record:",Hm),null}},fH=(mm,Hm)=>{const Um=mm.readBits(2),dm=mm.readBits(1),xm=mm.readBits(5);let Am=0;for(let Fm=0;Fm<32;Fm++)Am=Am<<1|mm.readBits(1);const Dm=new Uint8Array(6);for(let Fm=0;Fm<6;Fm++)Dm[Fm]=mm.readBits(8);const Bm=mm.readBits(8),Pm=[],Lm=[];for(let Fm=0;Fm<Hm;Fm++)Pm.push(mm.readBits(1)),Lm.push(mm.readBits(1));if(Hm>0)for(let Fm=Hm;Fm<8;Fm++)mm.skipBits(2);for(let Fm=0;Fm<Hm;Fm++)Pm[Fm]&&mm.skipBits(88),Lm[Fm]&&mm.skipBits(8);return{general_profile_space:Um,general_tier_flag:dm,general_profile_idc:xm,general_profile_compatibility_flags:Am,general_constraint_indicator_flags:Dm,general_level_idc:Bm}},GH=mm=>{for(let Hm=0;Hm<4;Hm++)for(let Um=0;Um<(3===Hm?2:6);Um++){if(mm.readBits(1)){const Um=Math.min(64,1<<4+(Hm<<1));Hm>1&&fm(mm);for(let Hm=0;Hm<Um;Hm++)fm(mm)}else Om(mm)}},wH=(mm,Hm)=>{const Um=[];for(let dm=0;dm<Hm;dm++)Um[dm]=YH(mm,dm,Hm,Um)},YH=(mm,Hm,Um,dm)=>{let xm=0,Am=0,Dm=0;if(0!==Hm&&(Am=mm.readBits(1)),Am){if(Hm===Um){Dm=Hm-(Om(mm)+1)}else Dm=Hm-1;mm.readBits(1),Om(mm);const Am=dm[Dm]??0;for(let Hm=0;Hm<=Am;Hm++){mm.readBits(1)||mm.readBits(1)}xm=dm[Dm]}else{const Hm=Om(mm),Um=Om(mm);for(let dm=0;dm<Hm;dm++)Om(mm),mm.readBits(1);for(let dm=0;dm<Um;dm++)Om(mm),mm.readBits(1);xm=Hm+Um}return xm},iH=(mm,Hm)=>{let Um=2,dm=2,xm=2,Am=0,Dm=0,Bm={num:1,den:1};if(mm.readBits(1)){const Hm=mm.readBits(8);if(255===Hm)Bm={num:mm.readBits(16),den:mm.readBits(16)};else{const mm=yH[Hm];mm&&(Bm=mm)}}return mm.readBits(1)&&mm.readBits(1),mm.readBits(1)&&(mm.readBits(3),Am=mm.readBits(1),mm.readBits(1)&&(Um=mm.readBits(8),dm=mm.readBits(8),xm=mm.readBits(8))),mm.readBits(1)&&(Om(mm),Om(mm)),mm.readBits(1),mm.readBits(1),mm.readBits(1),mm.readBits(1)&&(Om(mm),Om(mm),Om(mm),Om(mm)),mm.readBits(1)&&(mm.readBits(32),mm.readBits(32),mm.readBits(1)&&Om(mm),mm.readBits(1)&&mU(mm,!0,Hm)),mm.readBits(1)&&(mm.readBits(1),mm.readBits(1),mm.readBits(1),Dm=Om(mm),Om(mm),Om(mm),Om(mm),Om(mm)),{pixelAspectRatio:Bm,colourPrimaries:Um,transferCharacteristics:dm,matrixCoefficients:xm,fullRangeFlag:Am,minSpatialSegmentationIdc:Dm}},mU=(mm,Hm,Um)=>{let dm=!1,xm=!1,Am=!1;Hm&&(dm=1===mm.readBits(1),xm=1===mm.readBits(1),(dm||xm)&&(Am=1===mm.readBits(1),Am&&(mm.readBits(8),mm.readBits(5),mm.readBits(1),mm.readBits(5)),mm.readBits(4),mm.readBits(4),Am&&mm.readBits(4),mm.readBits(5),mm.readBits(5),mm.readBits(5)));for(let Dm=0;Dm<=Um;Dm++){let Hm=!0;1===mm.readBits(1)||(Hm=1===mm.readBits(1));let Um=!1;Hm?Om(mm):Um=1===mm.readBits(1);let Dm=1;if(!Um){Dm=Om(mm)+1}dm&&HU(mm,Dm,Am),xm&&HU(mm,Dm,Am)}},HU=(mm,Hm,Um)=>{for(let dm=0;dm<Hm;dm++)Om(mm),Om(mm),Um&&(Om(mm),Om(mm)),mm.readBits(1)};var UU;!function(mm){mm[mm.audAllowed=0]="audAllowed",mm[mm.beforeFirstVcl=1]="beforeFirstVcl",mm[mm.afterFirstVcl=2]="afterFirstVcl",mm[mm.eoBitstreamAllowed=3]="eoBitstreamAllowed",mm[mm.noMoreDataAllowed=4]="noMoreDataAllowed"}(UU||(UU={}));const dU=mm=>{const Hm=wm(mm),Um=Hm.getUint8(9),dm=Hm.getUint16(10,!0),xm=Hm.getUint32(12,!0),Am=Hm.getInt16(16,!0),Dm=Hm.getUint8(18);let Bm=null;return Dm&&(Bm=mm.subarray(19,21+Um)),{outputChannelCount:Um,preSkip:dm,inputSampleRate:xm,outputGain:Am,channelMappingFamily:Dm,channelMappingTable:Bm}};var xU;!function(mm){mm[mm.STREAMINFO=0]="STREAMINFO",mm[mm.VORBIS_COMMENT=4]="VORBIS_COMMENT",mm[mm.PICTURE=6]="PICTURE"}(xU||(xU={}));new Uint8Array([5,4,65,67,45,51]),new Uint8Array([5,4,69,65,67,51]);const AU=[1,2,3,6],DU=[0,8e3,16e3,32e3,0,0,11025,22050,44100,0,0,12e3,24e3,48e3,96e3,192e3],BU=[32e3,56e3,64e3,96e3,112e3,128e3,192e3,224e3,256e3,32e4,384e3,448e3,512e3,576e3,64e4,768e3,96e4,1024e3,1152e3,128e4,1344e3,1408e3,1411200,1472e3,1536e3,192e4,2048e3,3072e3,384e4,0,0,0],PU=[16,16,20,20,0,24,24,0],LU=[1,2,2,2,2,3,3,4,4,5,6,6,6,7,8,8],FU=[1,2,2,2,2,3,18,19,6,7,518,323,83,519,582,535],hU=[32e3,44100,48e3,0],bU=[8e3,16e3,32e3,64e3,128e3,22050,44100,88200,176400,352800,12e3,24e3,48e3,96e3,192e3,384e3],aU=[512,1024,2048,4096],kU=mm=>{const Hm=RU(mm),Um=wm(mm);let dm=Hm?4*Math.ceil(Hm.frameSize/4):0,xm=null;for(;dm+4<=mm.length&&1683496997===Um.getUint32(dm);){const Hm=lU(mm.subarray(dm));if(!Hm)break;xm??=Hm,dm+=Hm.frameSize}if(Hm)return{frameSize:xm?dm:Hm.frameSize,sampleRate:Hm.sampleRate,numberOfChannels:Hm.numberOfChannels,sampleCount:Hm.sampleCount,channelLayout:Hm.channelLayout,pcmResolution:Hm.pcmResolution,bitRate:Hm.bitRate,core:Hm,hasExtensions:null!==xm};if(!xm?.asset)return null;const{asset:Am}=xm;return{frameSize:dm,sampleRate:Am.sampleRate,numberOfChannels:Am.numberOfChannels,sampleCount:Am.sampleCount,channelLayout:Am.channelLayout,pcmResolution:Am.pcmResolution,bitRate:0,core:null,hasExtensions:!0}},RU=mm=>{if(mm.length<18)return null;if(127!==mm[0]||254!==mm[1]||128!==mm[2]||1!==mm[3])return null;const Hm=new QH(mm);if(Hm.skipBits(32),Hm.skipBits(1),31!==Hm.readBits(5))return null;const Um=Hm.readBits(1),dm=Hm.readBits(7)+1;if(dm%8!==0)return null;const xm=Hm.readBits(14)+1;if(xm<96)return null;const Am=Hm.readBits(6);if(Am>=LU.length)return null;const Dm=DU[Hm.readBits(4)];if(0===Dm)return null;const Bm=BU[Hm.readBits(5)];if(0!==Hm.readBits(1))return null;Hm.skipBits(4),Hm.skipBits(5);const Pm=Hm.readBits(2);if(3===Pm)return null;Hm.skipBits(1),Um&&Hm.skipBits(16),Hm.skipBits(7);const Lm=PU[Hm.readBits(3)];if(0===Lm)return null;const Fm=0!==Pm;return{frameSize:xm,sampleRate:Dm,numberOfChannels:LU[Am]+(Fm?1:0),sampleCount:32*dm,channelLayout:FU[Am]|(Fm?8:0),amode:Am,lfePresent:Fm,bitRate:Bm,pcmResolution:Lm}},lU=mm=>{if(mm.length<10)return null;if(100!==mm[0]||88!==mm[1]||32!==mm[2]||37!==mm[3])return null;const Hm=new QH(mm);Hm.skipBits(32),Hm.skipBits(8);const Um=Hm.readBits(2),dm=Hm.readBits(1),xm=8+4*dm,Am=16+4*dm;Hm.skipBits(xm);const Dm=Hm.readBits(Am)+1,Bm={frameSize:Dm,asset:null};if(!Hm.readBits(1))return Bm;const Pm=hU[Hm.readBits(2)],Lm=512*(Hm.readBits(3)+1);Hm.readBits(1)&&Hm.skipBits(36);const Fm=Hm.readBits(3)+1,hm=Hm.readBits(3)+1,bm=[];for(let Im=0;Im<Fm;Im++)bm.push(Hm.readBits(Um+1));for(const Im of bm)Hm.skipBits(8*FH(Im));if(Hm.readBits(1)){Hm.skipBits(2);const mm=Hm.readBits(2)+1<<2,Um=Hm.readBits(2)+1;Hm.skipBits(Um*mm)}for(let Im=0;Im<hm;Im++)Hm.skipBits(Am);Hm.skipBits(9),Hm.skipBits(3),Hm.readBits(1)&&Hm.skipBits(4),Hm.readBits(1)&&Hm.skipBits(24),Hm.readBits(1)&&Hm.skipBits(8*(Hm.readBits(10)+1));const am=Hm.readBits(5)+1,km=bU[Hm.readBits(4)],Rm=Hm.readBits(8)+1;let lm=0;if(Hm.readBits(1)&&(Rm>2&&Hm.skipBits(1),Rm>6&&Hm.skipBits(1),Hm.readBits(1))){const mm=Hm.readBits(2)+1<<2;lm=Hm.readBits(mm)}return 0===Pm||Hm.getBitsLeft()<0?Bm:{frameSize:Dm,asset:{sampleRate:km,numberOfChannels:Rm,sampleCount:Math.round(Lm*km/Pm),channelLayout:lm,pcmResolution:am}}},IU=mm=>{const Hm=new Uint8Array(20),Um=wm(Hm);Um.setUint32(0,mm.sampleRate),Um.setUint32(4,mm.bitRate),Um.setUint32(8,mm.bitRate),Hm[12]=mm.pcmResolution;const dm=mm.core&&!mm.hasExtensions?1:0,xm=new QH(Hm);return xm.seekToByte(13),xm.writeBits(2,Math.max(aU.indexOf(mm.sampleCount),0)),xm.writeBits(5,dm),xm.writeBits(1,mm.core?.lfePresent?1:0),xm.writeBits(6,mm.core?.amode??0),xm.writeBits(14,mm.core?mm.core.frameSize-1:0),xm.writeBits(1,0),xm.writeBits(3,0),xm.writeBits(16,mm.channelLayout),xm.writeBits(1,0),xm.writeBits(1,0),xm.writeBits(1,0),xm.writeBits(5,0),Hm},NU=["avc","hevc","vp9","av1","vp8","prores"],sU=["pcm-s16","pcm-s16be","pcm-s24","pcm-s24be","pcm-s32","pcm-s32be","pcm-f32","pcm-f32be","pcm-f64","pcm-f64be","pcm-u8","pcm-s8","ulaw","alaw"],pU=["aac","opus","mp3","vorbis","flac","ac3","eac3","dts"],MU=[...pU,...sU],KU=["webvtt"],QU=[{maxMacroblocks:99,maxBitrate:64e3,maxDpbMbs:396,level:10},{maxMacroblocks:396,maxBitrate:192e3,maxDpbMbs:900,level:11},{maxMacroblocks:396,maxBitrate:384e3,maxDpbMbs:2376,level:12},{maxMacroblocks:396,maxBitrate:768e3,maxDpbMbs:2376,level:13},{maxMacroblocks:396,maxBitrate:2e6,maxDpbMbs:2376,level:20},{maxMacroblocks:792,maxBitrate:4e6,maxDpbMbs:4752,level:21},{maxMacroblocks:1620,maxBitrate:4e6,maxDpbMbs:8100,level:22},{maxMacroblocks:1620,maxBitrate:1e7,maxDpbMbs:8100,level:30},{maxMacroblocks:3600,maxBitrate:14e6,maxDpbMbs:18e3,level:31},{maxMacroblocks:5120,maxBitrate:2e7,maxDpbMbs:20480,level:32},{maxMacroblocks:8192,maxBitrate:2e7,maxDpbMbs:32768,level:40},{maxMacroblocks:8192,maxBitrate:5e7,maxDpbMbs:32768,level:41},{maxMacroblocks:8704,maxBitrate:5e7,maxDpbMbs:34816,level:42},{maxMacroblocks:22080,maxBitrate:135e6,maxDpbMbs:110400,level:50},{maxMacroblocks:36864,maxBitrate:24e7,maxDpbMbs:184320,level:51},{maxMacroblocks:36864,maxBitrate:24e7,maxDpbMbs:184320,level:52},{maxMacroblocks:139264,maxBitrate:24e7,maxDpbMbs:696320,level:60},{maxMacroblocks:139264,maxBitrate:48e7,maxDpbMbs:696320,level:61},{maxMacroblocks:139264,maxBitrate:8e8,maxDpbMbs:696320,level:62}],qU=["ap4x","ap4h","apch","apcn","apcs","apco"],cU=["dtsc","dtsh","dtsl","dtse"],vU=mm=>{const Hm=mm.split("."),Um=Number(Hm[1]),dm=Hm[2],xm=(Um<<5)+Number(dm.slice(0,-1)),Am="H"===dm.slice(-1)?1:0,Dm=Number(Hm[3]);return[129,xm,(Am<<7)+((8===Dm?0:1)<<6)+((12===Dm?1:0)<<5)+((Hm[4]?Number(Hm[4]):0)<<4)+((Hm[5]?Number(Hm[5][0]):1)<<3)+((Hm[5]?Number(Hm[5][1]):1)<<2)+(Hm[5]?Number(Hm[5][2]):0),0]},XU=/^pcm-([usf])(\\d+)(be)?$/,tU=mm=>{if(em(sU.includes(mm)),"ulaw"===mm)return{dataType:"ulaw",sampleSize:1,littleEndian:!0,silentValue:255};if("alaw"===mm)return{dataType:"alaw",sampleSize:1,littleEndian:!0,silentValue:213};const Hm=XU.exec(mm);let Um;em(Hm),Um="u"===Hm[1]?"unsigned":"s"===Hm[1]?"signed":"float";return{dataType:Um,sampleSize:Number(Hm[2])/8,littleEndian:"be"!==Hm[3],silentValue:"pcm-u8"===mm?128:0}},jU=mm=>mm.startsWith("avc1")||mm.startsWith("avc3")?"avc":mm.startsWith("hev1")||mm.startsWith("hvc1")?"hevc":"vp8"===mm?"vp8":mm.startsWith("vp09")?"vp9":mm.startsWith("av01")?"av1":qU.includes(mm)?"prores":"mp3"===mm||"mp4a.69"===mm||"mp4a.6B"===mm||"mp4a.6b"===mm||"mp4a.40.34"===mm?"mp3":mm.startsWith("mp4a.40.")||"mp4a.67"===mm?"aac":"opus"===mm||"Opus"===mm?"opus":"vorbis"===mm?"vorbis":"flac"===mm?"flac":"ac-3"===mm||"ac3"===mm?"ac3":"ec-3"===mm||"eac3"===mm?"eac3":cU.includes(mm)?"dts":"ulaw"===mm?"ulaw":"alaw"===mm?"alaw":XU.test(mm)?mm:"webvtt"===mm?"webvtt":null,ZU=["avc1","avc3","hev1","hvc1","vp8","vp09","av01",...qU],CU=/^(avc1|avc3)\\.[0-9a-fA-F]{6}$/,nU=/^(hev1|hvc1)\\.(?:[ABC]?\\d+)\\.[0-9a-fA-F]{1,8}\\.[LH]\\d+(?:\\.[0-9a-fA-F]{1,2}){0,6}$/,oU=/^vp09(?:\\.\\d{2}){3}(?:(?:\\.\\d{2}){5})?$/,zU=/^av01\\.\\d\\.\\d{2}[MH]\\.\\d{2}(?:\\.\\d\\.\\d{3}\\.\\d{2}\\.\\d{2}\\.\\d{2}\\.\\d)?$/,JU=(mm,Hm)=>{if(!mm)throw new TypeError("Video chunk metadata must be provided.");if("object"!==typeof mm)throw new TypeError("Video chunk metadata must be an object.");if(!mm.decoderConfig)throw new TypeError("Video chunk metadata must include a decoder configuration.");if("object"!==typeof mm.decoderConfig)throw new TypeError("Video chunk metadata decoder configuration must be an object.");if("string"!==typeof mm.decoderConfig.codec)throw new TypeError("Video chunk metadata decoder configuration must specify a codec string.");if(!ZU.some((Hm=>mm.decoderConfig.codec.startsWith(Hm))))throw new TypeError("Video chunk metadata decoder configuration codec string must be a valid video codec string as specified in the Mediabunny Codec Registry.");if(!Number.isInteger(mm.decoderConfig.codedWidth)||mm.decoderConfig.codedWidth<=0)throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedWidth (positive integer).");if(!Number.isInteger(mm.decoderConfig.codedHeight)||mm.decoderConfig.codedHeight<=0)throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedHeight (positive integer).");if(void 0!==mm.decoderConfig.displayAspectWidth&&(!Number.isInteger(mm.decoderConfig.displayAspectWidth)||mm.decoderConfig.displayAspectWidth<=0))throw new TypeError("Video chunk metadata decoder configuration displayAspectWidth, when defined, must be a positive integer.");if(void 0!==mm.decoderConfig.displayAspectHeight&&(!Number.isInteger(mm.decoderConfig.displayAspectHeight)||mm.decoderConfig.displayAspectHeight<=0))throw new TypeError("Video chunk metadata decoder configuration displayAspectHeight, when defined, must be a positive integer.");if(void 0!==mm.decoderConfig.displayAspectWidth!==(void 0!==mm.decoderConfig.displayAspectHeight))throw new TypeError("Video chunk metadata decoder configuration must specify both displayAspectWidth and displayAspectHeight, or neither.");if(void 0!==mm.decoderConfig.description&&!xH(mm.decoderConfig.description))throw new TypeError("Video chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");if(void 0!==mm.decoderConfig.colorSpace){const{colorSpace:Hm}=mm.decoderConfig;if("object"!==typeof Hm)throw new TypeError("Video chunk metadata decoder configuration colorSpace, when provided, must be an object.");const Um=Object.keys(mH);if(null!=Hm.primaries&&!Um.includes(Hm.primaries))throw new TypeError(`Video chunk metadata decoder configuration colorSpace primaries, when defined, must be one of ${Um.join(", ")}.`);const dm=Object.keys(HH);if(null!=Hm.transfer&&!dm.includes(Hm.transfer))throw new TypeError(`Video chunk metadata decoder configuration colorSpace transfer, when defined, must be one of ${dm.join(", ")}.`);const xm=Object.keys(UH);if(null!=Hm.matrix&&!xm.includes(Hm.matrix))throw new TypeError(`Video chunk metadata decoder configuration colorSpace matrix, when defined, must be one of ${xm.join(", ")}.`);if(null!=Hm.fullRange&&"boolean"!==typeof Hm.fullRange)throw new TypeError("Video chunk metadata decoder configuration colorSpace fullRange, when defined, must be a boolean.")}if(mm.decoderConfig.codec.startsWith("avc1")||mm.decoderConfig.codec.startsWith("avc3")){if(!CU.test(mm.decoderConfig.codec))throw new TypeError("Video chunk metadata decoder configuration codec string for AVC must be a valid AVC codec string as specified in Section 3.4 of RFC 6381.")}else if(mm.decoderConfig.codec.startsWith("hev1")||mm.decoderConfig.codec.startsWith("hvc1")){if(!nU.test(mm.decoderConfig.codec))throw new TypeError("Video chunk metadata decoder configuration codec string for HEVC must be a valid HEVC codec string as specified in Section E.3 of ISO 14496-15.")}else if(mm.decoderConfig.codec.startsWith("vp8")){if("vp8"!==mm.decoderConfig.codec)throw new TypeError(\'Video chunk metadata decoder configuration codec string for VP8 must be "vp8".\')}else if(mm.decoderConfig.codec.startsWith("vp09")){if(!oU.test(mm.decoderConfig.codec))throw new TypeError(\'Video chunk metadata decoder configuration codec string for VP9 must be a valid VP9 codec string as specified in Section "Codecs Parameter String" of https://www.webmproject.org/vp9/mp4/.\')}else if(mm.decoderConfig.codec.startsWith("av01")){if(!zU.test(mm.decoderConfig.codec))throw new TypeError(\'Video chunk metadata decoder configuration codec string for AV1 must be a valid AV1 codec string as specified in Section "Codecs Parameter String" of https://aomediacodec.github.io/av1-isobmff/.\')}else if(qU.some((Hm=>mm.decoderConfig.codec.startsWith(Hm)))&&!qU.some((Hm=>mm.decoderConfig.codec===Hm)))throw new TypeError(`Video chunk metadata decoder configuration codec string for ProRes must be one of the valid ProRes four-character codes: ${qU.join(", ")}.`);if(null!==Hm&&jU(mm.decoderConfig.codec)!==Hm)throw new TypeError(`Video chunk metadata decoder configuration codec string \'${mm.decoderConfig.codec}\' does not fit to the track codec \'${Hm}\'.`)},uU=["mp4a","mp3","opus","vorbis","flac","ulaw","alaw","pcm","ac-3","ec-3","dts"],TU=(mm,Hm)=>{if(!mm)throw new TypeError("Audio chunk metadata must be provided.");if("object"!==typeof mm)throw new TypeError("Audio chunk metadata must be an object.");if(!mm.decoderConfig)throw new TypeError("Audio chunk metadata must include a decoder configuration.");if("object"!==typeof mm.decoderConfig)throw new TypeError("Audio chunk metadata decoder configuration must be an object.");if("string"!==typeof mm.decoderConfig.codec)throw new TypeError("Audio chunk metadata decoder configuration must specify a codec string.");if(!uU.some((Hm=>mm.decoderConfig.codec.startsWith(Hm))))throw new TypeError("Audio chunk metadata decoder configuration codec string must be a valid audio codec string as specified in the Mediabunny Codec Registry.");if(!Number.isInteger(mm.decoderConfig.sampleRate)||mm.decoderConfig.sampleRate<=0)throw new TypeError("Audio chunk metadata decoder configuration must specify a valid sampleRate (positive integer).");if(!Number.isInteger(mm.decoderConfig.numberOfChannels)||mm.decoderConfig.numberOfChannels<=0)throw new TypeError("Audio chunk metadata decoder configuration must specify a valid numberOfChannels (positive integer).");if(void 0!==mm.decoderConfig.description&&!xH(mm.decoderConfig.description))throw new TypeError("Audio chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");if(mm.decoderConfig.codec.startsWith("mp4a")&&"mp4a.69"!==mm.decoderConfig.codec&&"mp4a.6B"!==mm.decoderConfig.codec&&"mp4a.6b"!==mm.decoderConfig.codec){if(!["mp4a.40.2","mp4a.40.02","mp4a.40.5","mp4a.40.05","mp4a.40.29","mp4a.67"].includes(mm.decoderConfig.codec))throw new TypeError("Audio chunk metadata decoder configuration codec string for AAC must be a valid AAC codec string as specified in https://www.w3.org/TR/webcodecs-aac-codec-registration/.")}else if(mm.decoderConfig.codec.startsWith("mp3")||mm.decoderConfig.codec.startsWith("mp4a")){if("mp3"!==mm.decoderConfig.codec&&"mp4a.69"!==mm.decoderConfig.codec&&"mp4a.6B"!==mm.decoderConfig.codec&&"mp4a.6b"!==mm.decoderConfig.codec)throw new TypeError(\'Audio chunk metadata decoder configuration codec string for MP3 must be "mp3", "mp4a.69" or "mp4a.6B".\')}else if(mm.decoderConfig.codec.startsWith("opus")){if("opus"!==mm.decoderConfig.codec)throw new TypeError(\'Audio chunk metadata decoder configuration codec string for Opus must be "opus".\');if(mm.decoderConfig.description&&mm.decoderConfig.description.byteLength<18)throw new TypeError("Audio chunk metadata decoder configuration description, when specified, is expected to be an Identification Header as specified in Section 5.1 of RFC 7845.")}else if(mm.decoderConfig.codec.startsWith("vorbis")){if("vorbis"!==mm.decoderConfig.codec)throw new TypeError(\'Audio chunk metadata decoder configuration codec string for Vorbis must be "vorbis".\');if(!mm.decoderConfig.description)throw new TypeError("Audio chunk metadata decoder configuration for Vorbis must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-vorbis-codec-registration/.")}else if(mm.decoderConfig.codec.startsWith("flac")){if("flac"!==mm.decoderConfig.codec)throw new TypeError(\'Audio chunk metadata decoder configuration codec string for FLAC must be "flac".\');const Hm=42;if(!mm.decoderConfig.description||mm.decoderConfig.description.byteLength<Hm)throw new TypeError("Audio chunk metadata decoder configuration for FLAC must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-flac-codec-registration/.")}else if(mm.decoderConfig.codec.startsWith("ac-3")||mm.decoderConfig.codec.startsWith("ac3")){if("ac-3"!==mm.decoderConfig.codec)throw new TypeError(\'Audio chunk metadata decoder configuration codec string for AC-3 must be "ac-3".\')}else if(mm.decoderConfig.codec.startsWith("ec-3")||mm.decoderConfig.codec.startsWith("eac3")){if("ec-3"!==mm.decoderConfig.codec)throw new TypeError(\'Audio chunk metadata decoder configuration codec string for EC-3 must be "ec-3".\')}else if(mm.decoderConfig.codec.startsWith("dts")){if(!cU.includes(mm.decoderConfig.codec))throw new TypeError(`Audio chunk metadata decoder configuration codec string for DTS must be one of the following four-character codes: ${cU.join(", ")}.`)}else if((mm.decoderConfig.codec.startsWith("pcm")||mm.decoderConfig.codec.startsWith("ulaw")||mm.decoderConfig.codec.startsWith("alaw"))&&!sU.includes(mm.decoderConfig.codec))throw new TypeError(`Audio chunk metadata decoder configuration codec string for PCM must be one of the supported PCM codecs (${sU.join(", ")}).`);if(null!==Hm&&jU(mm.decoderConfig.codec)!==Hm)throw new TypeError(`Audio chunk metadata decoder configuration codec string \'${mm.decoderConfig.codec}\' does not fit to the track codec \'${Hm}\'.`)},eU=mm=>{if(!mm)throw new TypeError("Subtitle metadata must be provided.");if("object"!==typeof mm)throw new TypeError("Subtitle metadata must be an object.");if(!mm.config)throw new TypeError("Subtitle metadata must include a config object.");if("object"!==typeof mm.config)throw new TypeError("Subtitle metadata config must be an object.");if("string"!==typeof mm.config.description)throw new TypeError("Subtitle metadata config description must be a string.")};var SU;!function(mm){mm[mm.FrameCount=1]="FrameCount",mm[mm.FileSize=2]="FileSize",mm[mm.Toc=4]="Toc"}(SU||(SU={}));class rU{constructor(mm,Hm,Um,dm,xm){this.bytes=mm,this.view=Hm,this.offset=Um,this.start=dm,this.end=xm,this.bufferPos=dm-Um}static tempFromBytes(mm){return new rU(mm,wm(mm),0,0,mm.length)}get length(){return this.end-this.start}get filePos(){return this.offset+this.bufferPos}set filePos(mm){this.bufferPos=mm-this.offset}get remainingLength(){return Math.max(this.end-this.filePos,0)}skip(mm){this.bufferPos+=mm}slice(mm){let Hm=arguments.length>1&&void 0!==arguments[1]?arguments[1]:this.end-mm;if(mm<this.start||mm+Hm>this.end)throw new RangeError("Slicing outside of original slice.");return new rU(this.bytes,this.view,this.offset,mm,mm+Hm)}}const gU=(mm,Hm)=>{if(mm.filePos<mm.start||mm.filePos+Hm>mm.end)throw new RangeError(`Tried reading [${mm.filePos}, ${mm.filePos+Hm}), but slice is [${mm.start}, ${mm.end}). This is likely an internal error, please report it alongside the file that caused it.`)},yU=(mm,Hm)=>{gU(mm,Hm);const Um=mm.bytes.subarray(mm.bufferPos,mm.bufferPos+Hm);return mm.bufferPos+=Hm,Um};var EU,VU;!function(mm){mm[mm.Unsynchronisation=128]="Unsynchronisation",mm[mm.ExtendedHeader=64]="ExtendedHeader",mm[mm.ExperimentalIndicator=32]="ExperimentalIndicator",mm[mm.Footer=16]="Footer"}(EU||(EU={})),function(mm){mm[mm.ISO_8859_1=0]="ISO_8859_1",mm[mm.UTF_16_WITH_BOM=1]="UTF_16_WITH_BOM",mm[mm.UTF_16_BE_NO_BOM=2]="UTF_16_BE_NO_BOM",mm[mm.UTF_8=3]="UTF_8"}(VU||(VU={}));class WU{constructor(mm){this.mutex=new AH,this.trackTimestampInfo=new WeakMap,this.output=mm}onTrackClose(mm){}validateTimestamp(mm,Hm,Um){let dm=this.trackTimestampInfo.get(mm);if(dm){if(Um&&(dm.maxTimestampBeforeLastKeyPacket=dm.maxTimestamp),null!==dm.maxTimestampBeforeLastKeyPacket&&Hm<dm.maxTimestampBeforeLastKeyPacket)throw new Error(`Timestamps cannot be smaller than the largest timestamp of the previous GOP (a GOP begins with a key packet and ends right before the next key packet). Got ${Hm}s, but largest timestamp is ${dm.maxTimestampBeforeLastKeyPacket}s.`);dm.maxTimestamp=Math.max(dm.maxTimestamp,Hm)}else{if(!Um)throw new Error("First packet must be a key packet.");dm={maxTimestamp:Hm,maxTimestampBeforeLastKeyPacket:null},this.trackTimestampInfo.set(mm,dm)}}}const OU=/<(?:(\\d{2}):)?(\\d{2}):(\\d{2}).(\\d{3})>/g;const fU=mm=>{const Hm=Math.floor(mm/36e5),Um=Math.floor(mm%36e5/6e4),dm=Math.floor(mm%6e4/1e3),xm=mm%1e3;return Hm.toString().padStart(2,"0")+":"+Um.toString().padStart(2,"0")+":"+dm.toString().padStart(2,"0")+"."+xm.toString().padStart(3,"0")};class GU{constructor(mm){this.writer=mm,this.helper=new Uint8Array(8),this.helperView=new DataView(this.helper.buffer),this.offsets=new WeakMap}writeU32(mm){this.helperView.setUint32(0,mm,!1),this.writer.write(this.helper.subarray(0,4))}writeU64(mm){this.helperView.setUint32(0,Math.floor(mm/2**32),!1),this.helperView.setUint32(4,mm,!1),this.writer.write(this.helper.subarray(0,8))}writeAscii(mm){for(let Hm=0;Hm<mm.length;Hm++)this.helperView.setUint8(Hm%8,mm.charCodeAt(Hm)),Hm%8===7&&this.writer.write(this.helper);mm.length%8!==0&&this.writer.write(this.helper.subarray(0,mm.length%8))}writeBox(mm){if(this.offsets.set(mm,this.writer.getPos()),mm.contents&&!mm.children)this.writeBoxHeader(mm,mm.size??mm.contents.byteLength+8),this.writer.write(mm.contents);else{const Hm=this.writer.getPos();if(this.writeBoxHeader(mm,0),mm.contents&&this.writer.write(mm.contents),mm.children)for(const xm of mm.children)xm&&this.writeBox(xm);const Um=this.writer.getPos(),dm=mm.size??Um-Hm;this.writer.seek(Hm),this.writeBoxHeader(mm,dm),this.writer.seek(Um)}}writeBoxHeader(mm,Hm){this.writeU32(mm.largeSize?1:Hm),this.writeAscii(mm.type),mm.largeSize&&this.writeU64(Hm)}measureBoxHeader(mm){return 8+(mm.largeSize?8:0)}patchBox(mm){const Hm=this.offsets.get(mm);em(void 0!==Hm);const Um=this.writer.getPos();this.writer.seek(Hm),this.writeBox(mm),this.writer.seek(Um)}measureBox(mm){if(mm.contents&&!mm.children){return this.measureBoxHeader(mm)+mm.contents.byteLength}{let Hm=this.measureBoxHeader(mm);if(mm.contents&&(Hm+=mm.contents.byteLength),mm.children)for(const Um of mm.children)Um&&(Hm+=this.measureBox(Um));return Hm}}}const wU=new Uint8Array(8),YU=new DataView(wU.buffer),iU=mm=>[(mm%256+256)%256],md=mm=>(YU.setUint16(0,mm,!1),[wU[0],wU[1]]),Hd=mm=>(YU.setInt16(0,mm,!1),[wU[0],wU[1]]),Ud=mm=>(YU.setUint32(0,mm,!1),[wU[1],wU[2],wU[3]]),dd=mm=>(YU.setUint32(0,mm,!1),[wU[0],wU[1],wU[2],wU[3]]),xd=mm=>(YU.setInt32(0,mm,!1),[wU[0],wU[1],wU[2],wU[3]]),Ad=mm=>(YU.setUint32(0,Math.floor(mm/2**32),!1),YU.setUint32(4,mm,!1),[wU[0],wU[1],wU[2],wU[3],wU[4],wU[5],wU[6],wU[7]]),Dd=mm=>(YU.setInt32(0,Math.floor(mm/2**32),!1),YU.setUint32(4,mm,!1),[wU[0],wU[1],wU[2],wU[3],wU[4],wU[5],wU[6],wU[7]]),Bd=mm=>(YU.setInt16(0,256*mm,!1),[wU[0],wU[1]]),Pd=mm=>(YU.setInt32(0,65536*mm,!1),[wU[0],wU[1],wU[2],wU[3]]),Ld=mm=>(YU.setInt32(0,2**30*mm,!1),[wU[0],wU[1],wU[2],wU[3]]),Fd=(mm,Hm)=>{const Um=[];let dm=mm;do{let mm=127&dm;dm>>=7,Um.length>0&&(mm|=128),Um.push(mm),void 0!==Hm&&Hm--}while(dm>0||Hm);return Um.reverse()},hd=function(mm){let Hm=arguments.length>1&&void 0!==arguments[1]&&arguments[1];const Um=Array(mm.length).fill(null).map(((Hm,Um)=>mm.charCodeAt(Um)));return Hm&&Um.push(0),Um},bd=mm=>[Pd(mm[0]),Pd(mm[1]),Ld(mm[2]),Pd(mm[3]),Pd(mm[4]),Ld(mm[5]),Pd(mm[6]),Pd(mm[7]),Ld(mm[8])],kd=(mm,Hm,Um)=>({type:mm,contents:Hm&&new Uint8Array(Hm.flat(10)),children:Um}),Rd=(mm,Hm,Um,dm,xm)=>kd(mm,[iU(Hm),Ud(Um),dm??[]],xm),ld=()=>kd("styp",[hd("iso5"),dd(0),hd("iso5"),hd("iso6"),hd("mp41"),hd("cmfc"),hd("dash")]),Id=(mm,Hm)=>{const Um=Math.max(0,mm.minWrittenTimestamp);let dm=Math.max(0,mm.maxWrittenEndTimestamp-Um);return Number.isFinite(dm)||(dm=0),Rd("sidx",1,0,[dd(1),dd(Ox),Ad(Gx(Um,Ox)),Ad(0),md(0),md(1),dd(2147483647&Hm),dd(Gx(dm,Ox)),dd(0)])},Nd=mm=>({type:"mdat",largeSize:mm}),sd=mm=>kd("moov",void 0,[pd(mm.creationTime,mm.trackDatas),...mm.trackDatas.map((Hm=>Md(Hm,mm.creationTime))),mm.isFragmented?Px(mm.trackDatas):null,Kx(mm)]),pd=(mm,Hm)=>{const Um=Math.max(0,...Hm.map((mm=>Math.max(0,Gx(wx(mm),Ox)+Gx(mm.startTimestampOffset??0,Ox))))),dm=Math.max(0,...Hm.map((mm=>mm.track.id)))+1,xm=!Wm(mm)||!Wm(Um),Am=xm?Ad:dd;return Rd("mvhd",+xm,0,[Am(mm),Am(mm),dd(Ox),Am(Um),Pd(1),Bd(1),Array(10).fill(0),bd(rm),Array(24).fill(0),dd(dm)])},Md=(mm,Hm)=>{const Um=fx(mm),dm=null!==mm.startTimestampOffset&&0!==mm.startTimestampOffset;return kd("trak",void 0,[Kd(mm,Hm),dm?Qd(mm):null,qd(mm,Hm),void 0!==Um.name?kd("udta",void 0,[kd("name",[...im.encode(Um.name)])]):null])},Kd=(mm,Hm)=>{const Um=Math.max(0,Gx(wx(mm),Ox)+Gx(mm.startTimestampOffset??0,Ox)),dm=!Wm(Hm)||!Wm(Um),xm=dm?Ad:dd;let Am;if("video"===mm.type&&mm.track.metadata.transformationMatrix)Am=mm.track.metadata.transformationMatrix;else if("video"===mm.type){const{rotation:Hm,flip:Um}=mm.track.metadata;Am=((mm,Hm,Um)=>{const[dm,xm,,Am,Dm]=mm,Bm=Math.abs(dm)*Hm+Math.abs(Am)*Um,Pm=Math.abs(xm)*Hm+Math.abs(Dm)*Um;return Em(Em(ym(-Hm/2,-Um/2),mm),ym(Bm/2,Pm/2))})(Em(gm(Hm??0),[Um?-1:1,0,0,0,1,0,0,0,1]),mm.info.width,mm.info.height)}else Am=rm;let Dm=2;!1!==mm.track.metadata.disposition?.default&&(Dm|=1);const Bm="video"===mm.type?0:"audio"===mm.type?1:"subtitle"===mm.type?2:BH(mm);return Rd("tkhd",+dm,Dm,[xm(Hm),xm(Hm),dd(mm.track.id),dd(0),xm(Um),Array(8).fill(0),md(0),md(Bm),Bd("audio"===mm.type?1:0),md(0),bd(Am),Pd("video"===mm.type?mm.info.width:0),Pd("video"===mm.type?mm.info.height:0)])},Qd=mm=>{const Hm=mm.startTimestampOffset;if(em(null!==Hm),Hm>0){const Um=Gx(Hm,Ox),dm=Gx(wx(mm),Ox),xm=!Wm(Um)||!Wm(dm),Am=xm?Ad:dd,Dm=xm?Dd:xd;return kd("edts",void 0,[Rd("elst",xm?1:0,0,[dd(2),Am(Um),Dm(-1),Pd(1),Am(dm),Dm(0),Pd(1)])])}{const dm=Gx(-Hm,mm.timescale),xm=Math.max(0,Gx(wx(mm),Ox)+Gx(Hm,Ox)),Am=!((Um=dm)>=-(2**31)&&Um<2**31)||!Wm(xm),Dm=Am?Ad:dd,Bm=Am?Dd:xd;return kd("edts",void 0,[Rd("elst",Am?1:0,0,[dd(1),Dm(xm),Bm(dm),Pd(1)])])}var Um},qd=(mm,Hm)=>kd("mdia",void 0,[cd(mm,Hm),td(!0,vd[mm.type],Xd[mm.type]),jd(mm)]),cd=(mm,Hm)=>{const Um=Gx(wx(mm),mm.timescale),dm=!Wm(Hm)||!Wm(Um),xm=dm?Ad:dd;return Rd("mdhd",+dm,0,[xm(Hm),xm(Hm),dd(mm.timescale),xm(Um),md(ux(mm.track.metadata.languageCode??LH)),md(0)])},vd={video:"vide",audio:"soun",subtitle:"text"},Xd={video:"MediabunnyVideoHandler",audio:"MediabunnySoundHandler",subtitle:"MediabunnyTextHandler"},td=function(mm,Hm,Um){let dm=arguments.length>3&&void 0!==arguments[3]?arguments[3]:"\\0\\0\\0\\0";return Rd("hdlr",0,0,[mm?hd("mhlr"):dd(0),hd(Hm),hd(dm),dd(0),dd(0),hd(Um,!0)])},jd=mm=>kd("minf",void 0,[Zd[mm.type](),Cd(),zd(mm)]),Zd={video:()=>Rd("vmhd",0,1,[md(0),md(0),md(0),md(0)]),audio:()=>Rd("smhd",0,0,[md(0),md(0)]),subtitle:()=>Rd("nmhd",0,0)},Cd=()=>kd("dinf",void 0,[nd()]),nd=()=>Rd("dref",0,0,[dd(1)],[od()]),od=()=>Rd("url ",0,1),zd=mm=>{const Hm=mm.compositionTimeOffsetTable.length>1||mm.compositionTimeOffsetTable.some((mm=>0!==mm.sampleCompositionTimeOffset));return kd("stbl",void 0,[Jd(mm),Hx(mm),Hm?Dx(mm):null,Hm?Bx(mm):null,dx(mm),xx(mm),Ax(mm),Ux(mm)])},Jd=mm=>{let Hm;if("video"===mm.type)Hm=ud(Zx(mm.track.source._codec,mm.info.decoderConfig.codec),mm);else if("audio"===mm.type){const Um=nx(mm.track.source._codec,mm.info.decoderConfig.codec,mm.muxer.isQuickTime);em(Um),Hm=gd(Um,mm)}else"subtitle"===mm.type&&(Hm=mx(zx[mm.track.source._codec],mm));return em(Hm),Rd("stsd",0,0,[dd(1)],[Hm])},ud=(mm,Hm)=>kd(mm,[Array(6).fill(0),md(1),md(0),md(0),Array(12).fill(0),md(Hm.info.width),md(Hm.info.height),dd(4718592),dd(4718592),dd(0),md(1),iU(18),hd(zH),Array(13).fill(0),md(Hm.info.hasAlphaChannel?32:24),Hd(65535)],[Cx[Hm.track.source._codec]?.(Hm)??null,ed(Hm),dH(Hm.info.decoderConfig.colorSpace)?null:Sd(Hm),Td(Hm)]),Td=mm=>0===mm.avgBitrate&&0===mm.maxBitrate?null:kd("btrt",[dd(0),dd(mm.maxBitrate),dd(mm.avgBitrate)]),ed=mm=>mm.info.pixelAspectRatio.num===mm.info.pixelAspectRatio.den?null:kd("pasp",[dd(mm.info.pixelAspectRatio.num),dd(mm.info.pixelAspectRatio.den)]),Sd=mm=>{const Hm=mm.info.decoderConfig.colorSpace;return kd("colr",[hd(mm.muxer.isQuickTime?"nclc":"nclx"),md(null!=Hm?.primaries?mH[Hm.primaries]:2),md(null!=Hm?.transfer?HH[Hm.transfer]:2),md(null!=Hm?.matrix?UH[Hm.matrix]:2),mm.muxer.isQuickTime?[]:iU((Hm?.fullRange?1:0)<<7)])},rd=mm=>{if(!mm.info.decoderConfig)return null;const Hm=mm.info.decoderConfig,Um=Hm.codec.split("."),dm=Number(Um[1]),xm=Number(Um[2]),Am=(Number(Um[3])<<4)+((Um[4]?Number(Um[4]):1)<<1)+(Um[8]?Number(Um[8]):Number(Hm.colorSpace?.fullRange??0)),Dm=Um[5]?Number(Um[5]):Hm.colorSpace?.primaries?mH[Hm.colorSpace.primaries]:1,Bm=Um[6]?Number(Um[6]):Hm.colorSpace?.transfer?HH[Hm.colorSpace.transfer]:1,Pm=Um[7]?Number(Um[7]):Hm.colorSpace?.matrix?UH[Hm.colorSpace.matrix]:1;return Rd("vpcC",1,0,[iU(dm),iU(xm),iU(Am),iU(Dm),iU(Bm),iU(Pm),md(0)])},gd=(mm,Hm)=>{let Um,dm=0,xm=16;const Am=sU.includes(Hm.track.source._codec);if(Am){const mm=Hm.track.source._codec,{sampleSize:Um}=tU(mm);xm=8*Um,xm>16&&(dm=1)}if(Hm.muxer.isQuickTime&&(dm=1),0===dm)Um=[Array(6).fill(0),md(1),md(dm),md(0),dd(0),md(Hm.info.numberOfChannels),md(xm),md(0),md(0),md(Hm.info.sampleRate<65536?Hm.info.sampleRate:0),md(0)];else{const mm=Am?0:-2;Um=[Array(6).fill(0),md(1),md(dm),md(0),dd(0),md(Hm.info.numberOfChannels),md(Math.min(xm,16)),Hd(mm),md(0),md(Hm.info.sampleRate<65536?Hm.info.sampleRate:0),md(0),Am?[dd(1),dd(xm/8),dd(Hm.info.numberOfChannels*xm/8)]:[dd(0),dd(0),dd(0)],dd(2)]}return kd(mm,Um,[ox(Hm.track.source._codec,Hm.muxer.isQuickTime)?.(Hm)??null,Td(Hm)])},yd=mm=>{let Hm;switch(mm.track.source._codec){case"aac":Hm=64;break;case"mp3":Hm=107;break;case"vorbis":Hm=221;break;default:throw new Error(`Unhandled audio codec: ${mm.track.source._codec}`)}let Um=[...iU(Hm),...iU(21),...Ud(0),...dd(mm.maxBitrate),...dd(mm.avgBitrate)];if(mm.info.decoderConfig.description){const Hm=Gm(mm.info.decoderConfig.description);Um=[...Um,...iU(5),...Fd(Hm.byteLength),...Hm]}return Um=[...md(1),...iU(0),...iU(4),...Fd(Um.length),...Um,...iU(6),...iU(1),...iU(2)],Um=[...iU(3),...Fd(Um.length),...Um],Rd("esds",0,0,Um)},Ed=mm=>kd("wave",void 0,[Vd(mm),Wd(mm),kd("\\0\\0\\0\\0")]),Vd=mm=>kd("frma",[hd(nx(mm.track.source._codec,mm.info.decoderConfig.codec,mm.muxer.isQuickTime))]),Wd=mm=>{const{littleEndian:Hm}=tU(mm.track.source._codec);return kd("enda",[md(+Hm)])},Od=mm=>{let Hm=mm.info.numberOfChannels,Um=3840,dm=mm.info.sampleRate,xm=0,Am=0,Dm=new Uint8Array(0);const Bm=mm.info.decoderConfig?.description;if(Bm){em(Bm.byteLength>=18);const mm=Gm(Bm),Pm=dU(mm);Hm=Pm.outputChannelCount,Um=Pm.preSkip,dm=Pm.inputSampleRate,xm=Pm.outputGain,Am=Pm.channelMappingFamily,Pm.channelMappingTable&&(Dm=Pm.channelMappingTable)}return kd("dOps",[iU(0),iU(Hm),md(Um),dd(dm),Hd(xm),iU(Am),...Dm])},fd=mm=>{const Hm=mm.info.decoderConfig?.description;em(Hm);const Um=Gm(Hm);return Rd("dfLa",0,0,[...Um.subarray(4)])},Gd=mm=>{const{littleEndian:Hm,sampleSize:Um}=tU(mm.track.source._codec);return Rd("pcmC",0,0,[iU(+Hm),iU(8*Um)])},wd=mm=>{em(mm.info.primingPacket);const Hm=(mm=>{if(mm.length<7)return null;if(11!==mm[0]||119!==mm[1])return null;const Hm=new QH(mm);Hm.skipBits(16),Hm.skipBits(16);const Um=Hm.readBits(2);if(3===Um)return null;const dm=Hm.readBits(6),xm=Hm.readBits(5);if(xm>8)return null;const Am=Hm.readBits(3),Dm=Hm.readBits(3);return 0!==(1&Dm)&&1!==Dm&&Hm.skipBits(2),0!==(4&Dm)&&Hm.skipBits(2),2===Dm&&Hm.skipBits(2),{fscod:Um,bsid:xm,bsmod:Am,acmod:Dm,lfeon:Hm.readBits(1),bitRateCode:Math.floor(dm/2)}})(mm.info.primingPacket.data);if(!Hm)throw new Error("Couldn\'t extract AC-3 frame info from the audio packet. Ensure the packets contain valid AC-3 sync frames (as specified in ETSI TS 102 366).");const Um=new Uint8Array(3),dm=new QH(Um);return dm.writeBits(2,Hm.fscod),dm.writeBits(5,Hm.bsid),dm.writeBits(3,Hm.bsmod),dm.writeBits(3,Hm.acmod),dm.writeBits(1,Hm.lfeon),dm.writeBits(5,Hm.bitRateCode),dm.writeBits(5,0),kd("dac3",[...Um])},Yd=mm=>{em(mm.info.primingPacket);const Hm=(mm=>{if(mm.length<6)return null;if(11!==mm[0]||119!==mm[1])return null;const Hm=new QH(mm);Hm.skipBits(16);const Um=Hm.readBits(2);if(Hm.skipBits(3),0!==Um&&2!==Um)return null;const dm=Hm.readBits(11),xm=Hm.readBits(2);let Am,Dm=0;3===xm?(Dm=Hm.readBits(2),Am=3):Am=Hm.readBits(2);const Bm=Hm.readBits(3),Pm=Hm.readBits(1),Lm=Hm.readBits(5);if(Lm<11||Lm>16)return null;const Fm=AU[Am];let hm;return hm=xm<3?nH[xm]/1e3:oH[Dm]/1e3,{dataRate:Math.round((dm+1)*hm/(16*Fm)),substreams:[{fscod:xm,fscod2:Dm,bsid:Lm,bsmod:0,acmod:Bm,lfeon:Pm,numDepSub:0,chanLoc:0}]}})(mm.info.primingPacket.data);if(!Hm)throw new Error("Couldn\'t extract E-AC-3 frame info from the audio packet. Ensure the packets contain valid E-AC-3 sync frames (as specified in ETSI TS 102 366).");let Um=16;for(const Dm of Hm.substreams)Um+=23,Dm.numDepSub>0?Um+=9:Um+=1;const dm=Math.ceil(Um/8),xm=new Uint8Array(dm),Am=new QH(xm);Am.writeBits(13,Hm.dataRate),Am.writeBits(3,Hm.substreams.length-1);for(const Dm of Hm.substreams)Am.writeBits(2,Dm.fscod),Am.writeBits(5,Dm.bsid),Am.writeBits(1,0),Am.writeBits(1,0),Am.writeBits(3,Dm.bsmod),Am.writeBits(3,Dm.acmod),Am.writeBits(1,Dm.lfeon),Am.writeBits(3,0),Am.writeBits(4,Dm.numDepSub),Dm.numDepSub>0?Am.writeBits(9,Dm.chanLoc):Am.writeBits(1,0);return kd("dec3",[...xm])},id=mm=>{em(mm.info.primingPacket);const Hm=kU(mm.info.primingPacket.data);if(!Hm)throw new Error("Couldn\'t extract DTS frame info from the audio packet. Ensure the packets contain valid DTS frames as specified in ETSI TS 102 114.");return kd("ddts",[...IU(Hm)])},mx=(mm,Hm)=>kd(mm,[Array(6).fill(0),md(1)],[Jx[Hm.track.source._codec](Hm),Td(Hm)]),Hx=mm=>Rd("stts",0,0,[dd(mm.timeToSampleTable.length),mm.timeToSampleTable.map((mm=>[dd(mm.sampleCount),dd(mm.sampleDelta)]))]),Ux=mm=>{if(mm.samples.every((mm=>"key"===mm.type)))return null;const Hm=[...mm.samples.entries()].filter((mm=>{let[,Hm]=mm;return"key"===Hm.type}));return Rd("stss",0,0,[dd(Hm.length),Hm.map((mm=>{let[Hm]=mm;return dd(Hm+1)}))])},dx=mm=>Rd("stsc",0,0,[dd(mm.compactlyCodedChunkTable.length),mm.compactlyCodedChunkTable.map((mm=>[dd(mm.firstChunk),dd(mm.samplesPerChunk),dd(1)]))]),xx=mm=>{if("audio"===mm.type&&mm.info.requiresPcmTransformation){const{sampleSize:Hm}=tU(mm.track.source._codec);return Rd("stsz",0,0,[dd(Hm*mm.info.numberOfChannels),dd(mm.samples.reduce(((Hm,Um)=>Hm+Gx(Um.duration,mm.timescale)),0))])}return Rd("stsz",0,0,[dd(0),dd(mm.samples.length),mm.samples.map((mm=>dd(mm.size)))])},Ax=mm=>mm.finalizedChunks.length>0&&Vm(mm.finalizedChunks).offset>=2**32?Rd("co64",0,0,[dd(mm.finalizedChunks.length),mm.finalizedChunks.map((mm=>Ad(mm.offset)))]):Rd("stco",0,0,[dd(mm.finalizedChunks.length),mm.finalizedChunks.map((mm=>dd(mm.offset)))]),Dx=mm=>Rd("ctts",1,0,[dd(mm.compositionTimeOffsetTable.length),mm.compositionTimeOffsetTable.map((mm=>[dd(mm.sampleCount),xd(mm.sampleCompositionTimeOffset)]))]),Bx=mm=>{let Hm=1/0,Um=-1/0,dm=1/0,xm=-1/0;em(mm.compositionTimeOffsetTable.length>0),em(mm.samples.length>0);for(let Dm=0;Dm<mm.compositionTimeOffsetTable.length;Dm++){const dm=mm.compositionTimeOffsetTable[Dm];Hm=Math.min(Hm,dm.sampleCompositionTimeOffset),Um=Math.max(Um,dm.sampleCompositionTimeOffset)}for(let Dm=0;Dm<mm.samples.length;Dm++){const Hm=mm.samples[Dm];dm=Math.min(dm,Gx(Hm.timestamp,mm.timescale)),xm=Math.max(xm,Gx(Hm.timestamp+Hm.duration,mm.timescale))}const Am=Math.max(-Hm,0);return xm>=2**31?null:Rd("cslg",0,0,[xd(Am),xd(Hm),xd(Um),xd(dm),xd(xm)])},Px=mm=>kd("mvex",void 0,mm.map(Lx)),Lx=mm=>Rd("trex",0,0,[dd(mm.track.id),dd(1),dd(0),dd(0),dd(0)]),Fx=(mm,Hm)=>kd("moof",void 0,[hx(mm),...Hm.map(ax)]),hx=mm=>Rd("mfhd",0,0,[dd(mm)]),bx=mm=>{let Hm=0,Um=0;const dm="delta"===mm.type;return Um|=+dm,Hm|=dm?1:2,Hm<<24|Um<<16},ax=mm=>kd("traf",void 0,[kx(mm),Rx(mm),lx(mm)]),kx=mm=>{em(mm.currentChunk);let Hm=0;Hm|=8,Hm|=16,Hm|=32,Hm|=131072;const Um=mm.currentChunk.samples[1]??mm.currentChunk.samples[0],dm={duration:Um.timescaleUnitsToNextSample,size:Um.size,flags:bx(Um)};return Rd("tfhd",0,131128,[dd(mm.track.id),dd(dm.duration),dd(dm.size),dd(dm.flags)])},Rx=mm=>(em(mm.currentChunk),Rd("tfdt",1,0,[Ad(Gx(mm.currentChunk.startTimestamp,mm.timescale))])),lx=mm=>{em(mm.currentChunk);const Hm=mm.currentChunk.samples.map((mm=>mm.timescaleUnitsToNextSample)),Um=mm.currentChunk.samples.map((mm=>mm.size)),dm=mm.currentChunk.samples.map(bx),xm=mm.currentChunk.samples.map((Hm=>Gx(Hm.timestamp-Hm.decodeTimestamp,mm.timescale))),Am=new Set(Hm),Dm=new Set(Um),Bm=new Set(dm),Pm=new Set(xm),Lm=2===Bm.size&&dm[0]!==dm[1],Fm=Am.size>1,hm=Dm.size>1,bm=!Lm&&Bm.size>1,am=Pm.size>1||[...Pm].some((mm=>0!==mm));let km=0;return km|=1,km|=4*+Lm,km|=256*+Fm,km|=512*+hm,km|=1024*+bm,km|=2048*+am,Rd("trun",1,km,[dd(mm.currentChunk.samples.length),dd(mm.currentChunk.offset-mm.currentChunk.moofOffset||0),Lm?dd(dm[0]):[],mm.currentChunk.samples.map(((mm,Am)=>[Fm?dd(Hm[Am]):[],hm?dd(Um[Am]):[],bm?dd(dm[Am]):[],am?xd(xm[Am]):[]]))])},Ix=mm=>Rd("tfra",1,0,[dd(mm.track.id),dd(63),dd(mm.finalizedChunks.length),mm.finalizedChunks.map((Hm=>[Ad(Gx(Hm.samples[0].timestamp,mm.timescale)),Ad(Hm.moofOffset),dd(Hm.trafIndex+1),dd(1),dd(1)]))]),Nx=()=>Rd("mfro",0,0,[dd(0)]),sx=()=>kd("vtte"),px=(mm,Hm,Um,dm,xm)=>kd("vttc",void 0,[null!==xm?kd("vsid",[xd(xm)]):null,null!==Um?kd("iden",[...im.encode(Um)]):null,null!==Hm?kd("ctim",[...im.encode(fU(Hm))]):null,null!==dm?kd("sttg",[...im.encode(dm)]):null,kd("payl",[...im.encode(mm)])]),Mx=mm=>kd("vtta",[...im.encode(mm)]),Kx=mm=>{const Hm=[],Um=mm.format._options.metadataFormat??"auto",dm=mm.output._metadataTags;if("mdir"===Um||"auto"===Um&&!mm.isQuickTime){const mm=Xx(dm);mm&&Hm.push(mm)}else if("mdta"===Um){const mm=tx(dm);mm&&Hm.push(mm)}else("udta"===Um||"auto"===Um&&mm.isQuickTime)&&Qx(Hm,mm.output._metadataTags);return 0===Hm.length?null:kd("udta",void 0,Hm)},Qx=(mm,Hm)=>{for(const{key:Um,value:dm}of RH(Hm))switch(Um){case"title":mm.push(qx("\\xa9nam",dm));break;case"description":mm.push(qx("\\xa9des",dm));break;case"artist":mm.push(qx("\\xa9ART",dm));break;case"album":mm.push(qx("\\xa9alb",dm));break;case"albumArtist":mm.push(qx("albr",dm));break;case"genre":mm.push(qx("\\xa9gen",dm));break;case"date":mm.push(qx("\\xa9day",dm.toISOString().slice(0,10)));break;case"comment":mm.push(qx("\\xa9cmt",dm));break;case"lyrics":mm.push(qx("\\xa9lyr",dm));break;case"raw":case"discNumber":case"discsTotal":case"trackNumber":case"tracksTotal":case"beatsPerMinute":case"images":break;default:BH(Um)}if(Hm.raw)for(const Um in Hm.raw){const dm=Hm.raw[Um];null==dm||4!==Um.length||mm.some((mm=>mm.type===Um))||("string"===typeof dm?mm.push(qx(Um,dm)):dm instanceof Uint8Array&&mm.push(kd(Um,Array.from(dm))))}},qx=(mm,Hm)=>{const Um=im.encode(Hm);return kd(mm,[md(Um.length),md(ux("und")),Array.from(Um)])},cx={"image/jpeg":13,"image/png":14,"image/bmp":27},vx=(mm,Hm)=>{const Um=[];for(const{key:dm,value:xm}of RH(mm))switch(dm){case"title":Um.push({key:Hm?"title":"\\xa9nam",value:jx(xm)});break;case"description":Um.push({key:Hm?"description":"\\xa9des",value:jx(xm)});break;case"artist":Um.push({key:Hm?"artist":"\\xa9ART",value:jx(xm)});break;case"album":Um.push({key:Hm?"album":"\\xa9alb",value:jx(xm)});break;case"albumArtist":Um.push({key:Hm?"album_artist":"aART",value:jx(xm)});break;case"comment":Um.push({key:Hm?"comment":"\\xa9cmt",value:jx(xm)});break;case"genre":Um.push({key:Hm?"genre":"\\xa9gen",value:jx(xm)});break;case"beatsPerMinute":Hm||Um.push({key:"tmpo",value:kd("data",[dd(21),dd(0),md(xm)])});break;case"lyrics":Um.push({key:Hm?"lyrics":"\\xa9lyr",value:jx(xm)});break;case"date":Um.push({key:Hm?"date":"\\xa9day",value:jx(xm.toISOString().slice(0,10))});break;case"images":for(const mm of xm)"coverFront"===mm.kind&&Um.push({key:"covr",value:kd("data",[dd(cx[mm.mimeType]??0),dd(0),Array.from(mm.data)])});break;case"trackNumber":if(Hm){const Hm=void 0!==mm.tracksTotal?`${xm}/${mm.tracksTotal}`:xm.toString();Um.push({key:"track",value:jx(Hm)})}else Um.push({key:"trkn",value:kd("data",[dd(0),dd(0),md(0),md(xm),md(mm.tracksTotal??0),md(0)])});break;case"discNumber":Hm||Um.push({key:"disc",value:kd("data",[dd(0),dd(0),md(0),md(xm),md(mm.discsTotal??0),md(0)])});break;case"tracksTotal":case"discsTotal":case"raw":break;default:BH(dm)}if(mm.raw)for(const dm in mm.raw){const xm=mm.raw[dm];null==xm||!Hm&&4!==dm.length||Um.some((mm=>mm.key===dm))||("string"===typeof xm?Um.push({key:dm,value:jx(xm)}):xm instanceof Uint8Array?Um.push({key:dm,value:kd("data",[dd(0),dd(0),Array.from(xm)])}):xm instanceof MH&&Um.push({key:dm,value:kd("data",[dd(cx[xm.mimeType]??0),dd(0),Array.from(xm.data)])}))}return Um},Xx=mm=>{const Hm=vx(mm,!1);return 0===Hm.length?null:Rd("meta",0,0,void 0,[td(!1,"mdir","","appl"),kd("ilst",void 0,Hm.map((mm=>kd(mm.key,void 0,[mm.value]))))])},tx=mm=>{const Hm=vx(mm,!0);return 0===Hm.length?null:kd("meta",void 0,[td(!1,"mdta",""),Rd("keys",0,0,[dd(Hm.length)],Hm.map((mm=>kd("mdta",[...im.encode(mm.key)])))),kd("ilst",void 0,Hm.map(((mm,Hm)=>{const Um=String.fromCharCode(...dd(Hm+1));return kd(Um,void 0,[mm.value])})))])},jx=mm=>kd("data",[dd(1),dd(0),...im.encode(mm)]),Zx=(mm,Hm)=>{switch(mm){case"avc":return Hm.startsWith("avc3")?"avc3":"avc1";case"hevc":return"hvc1";case"vp8":return"vp08";case"vp9":return"vp09";case"av1":return"av01";case"prores":return Hm}},Cx={avc:mm=>mm.info.decoderConfig&&kd("avcC",[...Gm(mm.info.decoderConfig.description)]),hevc:mm=>mm.info.decoderConfig&&kd("hvcC",[...Gm(mm.info.decoderConfig.description)]),vp8:rd,vp9:rd,av1:mm=>kd("av1C",vU(mm.info.decoderConfig.codec)),prores:null},nx=(mm,Hm,Um)=>{switch(mm){case"aac":case"mp3":case"vorbis":return"mp4a";case"opus":return"Opus";case"flac":return"fLaC";case"ulaw":return"ulaw";case"alaw":return"alaw";case"pcm-u8":return"raw ";case"pcm-s8":return"sowt";case"ac3":return"ac-3";case"eac3":return"ec-3";case"dts":return Hm}if(Um)switch(mm){case"pcm-s16":return"sowt";case"pcm-s16be":return"twos";case"pcm-s24":case"pcm-s24be":return"in24";case"pcm-s32":case"pcm-s32be":return"in32";case"pcm-f32":case"pcm-f32be":return"fl32";case"pcm-f64":case"pcm-f64be":return"fl64"}else switch(mm){case"pcm-s16":case"pcm-s16be":case"pcm-s24":case"pcm-s24be":case"pcm-s32":case"pcm-s32be":return"ipcm";case"pcm-f32":case"pcm-f32be":case"pcm-f64":case"pcm-f64be":return"fpcm"}},ox=(mm,Hm)=>{switch(mm){case"aac":case"mp3":case"vorbis":return yd;case"opus":return Od;case"flac":return fd;case"ac3":return wd;case"eac3":return Yd;case"dts":return id}if(Hm)switch(mm){case"pcm-s24":case"pcm-s24be":case"pcm-s32":case"pcm-s32be":case"pcm-f32":case"pcm-f32be":case"pcm-f64":case"pcm-f64be":return Ed}else switch(mm){case"pcm-s16":case"pcm-s16be":case"pcm-s24":case"pcm-s24be":case"pcm-s32":case"pcm-s32be":case"pcm-f32":case"pcm-f32be":case"pcm-f64":case"pcm-f64be":return Gd}return null},zx={webvtt:"wvtt"},Jx={webvtt:mm=>kd("vttC",[...im.encode(mm.info.config.description)])},ux=mm=>{em(3===mm.length);let Hm=0;for(let Um=0;Um<3;Um++)Hm<<=5,Hm+=mm.charCodeAt(Um)-96;return Hm};class Tx{constructor(mm,Hm){if(this.finalized=!1,this.started=!1,this.pos=0,this.trackedWrites=null,this.trackedStart=-1,this.trackedEnd=-1,mm._writerAcquired)throw new Error("Can\'t have multiple Writers for the same Target.");this.target=mm,mm._setMonotonicity(Hm),mm._writerAcquired=!0}start(){em(!this.started),this.target._start(),this.started=!0}write(mm){em(this.started&&!this.finalized),this.maybeTrackWrites(mm),this.target._write(mm,this.pos),this.pos+=mm.byteLength}seek(mm){this.pos=mm}getPos(){return this.pos}async flush(){return em(this.started&&!this.finalized),this.target._flush()}async finalize(){em(this.started&&!this.finalized),await this.target._finalize(),this.finalized=!0}maybeTrackWrites(mm){if(!this.trackedWrites)return;let Hm=this.getPos();if(Hm<this.trackedStart){if(Hm+mm.byteLength<=this.trackedStart)return;mm=mm.subarray(this.trackedStart-Hm),Hm=0}const Um=Hm+mm.byteLength-this.trackedStart;let dm=this.trackedWrites.byteLength;for(;dm<Um;)dm*=2;if(dm!==this.trackedWrites.byteLength){const mm=new Uint8Array(dm);mm.set(this.trackedWrites,0),this.trackedWrites=mm}this.trackedWrites.set(mm,Hm-this.trackedStart),this.trackedEnd=Math.max(this.trackedEnd,Hm+mm.byteLength)}startTrackingWrites(){this.trackedWrites=new Uint8Array(1024),this.trackedStart=this.getPos(),this.trackedEnd=this.trackedStart}stopTrackingWrites(){if(!this.trackedWrites)throw new Error("Internal error: Can\'t get tracked writes since nothing was tracked.");const mm={data:this.trackedWrites.subarray(0,this.trackedEnd-this.trackedStart),start:this.trackedStart,end:this.trackedEnd};return this.trackedWrites=null,mm}}Um(8);class ex extends sH{constructor(){super(...arguments),this._writerAcquired=!1,this._monotonicity=null,this.onwrite=null}_setMonotonicity(mm){!1!==this._monotonicity&&(this._monotonicity=mm)}_dispatchWrite(mm,Hm){this.onwrite?.(mm,Hm),this._emit("write",{start:mm,end:Hm})}slice(mm){if(!Number.isInteger(mm)||mm<0)throw new TypeError("offset must be a non-negative integer.");return new Ex(this,mm)}}const Sx=65536,rx=2**32;class gx extends ex{constructor(){let mm=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{};if(super(),this.buffer=null,this._maxPos=0,!mm||"object"!==typeof mm)throw new TypeError("BufferTarget options, when provided, must be an object.");if(void 0!==mm.onFinalize&&"function"!==typeof mm.onFinalize)throw new TypeError("options.onFinalize, when provided, must be a function.");if(this._options=mm,this._supportsResize="resize"in new ArrayBuffer(0),this._supportsResize)try{this._buffer=new ArrayBuffer(Sx,{maxByteLength:rx})}catch{this._buffer=new ArrayBuffer(Sx),this._supportsResize=!1}else this._buffer=new ArrayBuffer(Sx);this._bytes=new Uint8Array(this._buffer)}_ensureSize(mm){let Hm=this._buffer.byteLength;for(;Hm<mm;)Hm*=2;if(Hm!==this._buffer.byteLength){if(Hm>rx)throw new Error("ArrayBuffer exceeded maximum size of 4294967296 bytes. Please consider using another target.");if(this._supportsResize)this._buffer.resize(Hm);else{const mm=new ArrayBuffer(Hm),Um=new Uint8Array(mm);Um.set(this._bytes,0),this._buffer=mm,this._bytes=Um}}}_start(){}_write(mm,Hm){this._ensureSize(Hm+mm.byteLength),this._bytes.set(mm,Hm),this._maxPos=Math.max(this._maxPos,Hm+mm.byteLength),this._dispatchWrite(Hm,Hm+mm.byteLength)}async _flush(){}async _finalize(){this.buffer=this._buffer.slice(0,this._maxPos),this._options.onFinalize&&await this._options.onFinalize(this.buffer),this._emit("finalized")}async _close(){}_getSlice(mm,Hm){return this._bytes.slice(mm,Hm)}}class yx extends ex{_start(){}_write(mm,Hm){this._dispatchWrite(Hm,Hm+mm.byteLength)}async _flush(){}async _finalize(){this._emit("finalized")}async _close(){}}class Ex extends ex{constructor(mm,Hm){super(),this._baseTarget=mm,this._offset=Hm}_start(){}_write(mm,Hm){this._baseTarget._write(mm,this._offset+Hm),this._dispatchWrite(Hm,Hm+mm.byteLength)}_flush(){return this._baseTarget._flush()}async _finalize(){this._emit("finalized")}async _close(){}_setMonotonicity(mm){super._setMonotonicity(mm),this._baseTarget._setMonotonicity(mm)}}class Vx{constructor(mm,Hm){if(this.rootPath=mm,this.getTarget=Hm,"string"!==typeof mm)throw new TypeError("rootPath must be a string.");if("function"!==typeof Hm)throw new TypeError("getTarget must be a function.")}}const Wx=mm=>{const Hm=mm.filePos,Um=yU(mm,9),dm=new QH(Um);if(4095!==dm.readBits(12))return null;dm.skipBits(1);if(0!==dm.readBits(2))return null;const xm=dm.readBits(1),Am=dm.readBits(2)+1,Dm=dm.readBits(4);if(15===Dm)return null;dm.skipBits(1);const Bm=dm.readBits(3);if(0===Bm)throw new Error("ADTS frames with channel configuration 0 are not supported.");dm.skipBits(1),dm.skipBits(1),dm.skipBits(1),dm.skipBits(1);const Pm=dm.readBits(13);dm.skipBits(11);const Lm=dm.readBits(2)+1;if(1!==Lm)throw new Error("ADTS frames with more than one AAC frame are not supported.");let Fm=null;return 1===xm?mm.filePos-=2:Fm=dm.readBits(16),{objectType:Am,samplingFrequencyIndex:Dm,channelConfiguration:Bm,frameLength:Pm,numberOfAacFrames:Lm,crcCheck:Fm,startPos:Hm}},Ox=57600,fx=mm=>{const Hm={},Um=mm.track;return void 0!==Um.metadata.name&&(Hm.name=Um.metadata.name),Hm},Gx=function(mm,Hm){const Um=mm*Hm;return!(arguments.length>2&&void 0!==arguments[2])||arguments[2]?Math.round(Um):Um},wx=mm=>{if(0===mm.samples.length)return 0;let Hm=1/0,Um=-1/0;for(let dm=0;dm<mm.samples.length;dm++){const xm=mm.samples[dm];xm.timestamp<Hm&&(Hm=xm.timestamp),xm.timestamp+xm.duration>Um&&(Um=xm.timestamp+xm.duration)}return Hm===1/0?0:Um-Hm};class Yx extends WU{constructor(mm,Hm){super(mm),this.writer=null,this.boxWriter=null,this.initWriter=null,this.initBoxWriter=null,this.auxTarget=new gx,this.auxWriter=new Tx(this.auxTarget,!1),this.auxBoxWriter=new GU(this.auxWriter),this.mdat=null,this.ftypSize=null,this.trackDatas=[],this.allTracksKnown=DH(),this.creationTime=Math.floor(Date.now()/1e3)+2082844800,this.finalizedChunks=[],this.wroteFragmentedHeader=!1,this.nextFragmentNumber=1,this.maxWrittenTimestamp=-1/0,this.minWrittenTimestamp=1/0,this.maxWrittenEndTimestamp=-1/0,this.segmentHeaderSize=null,this.format=Hm,this.formatOptions={...Hm._options},this.isQuickTime=Hm instanceof MA,this.isCmaf=Hm instanceof pA,this.minimumFragmentDuration=this.formatOptions.minimumFragmentDuration??(Hm instanceof pA?1/0:1),this.auxWriter.start()}async start(){const mm=await this.mutex.acquire();if(this.isCmaf?(this.fastStart="fragmented",this.isFragmented=!0):(this.writer=await this.output._getRootWriter((mm=>void 0!==this.formatOptions.fastStart?"fragmented"===this.formatOptions.fastStart:mm instanceof gx)),this.boxWriter=new GU(this.writer),this.fastStart=this.formatOptions.fastStart??(this.writer.target instanceof gx&&"in-memory"),this.isFragmented="fragmented"===this.fastStart),this.isCmaf){if(!this.output._hasInitTarget())throw new Error("CMAF outputs require the initTarget field in OutputOptions to be set; the init segment will be written to it.");const mm=await this.output._getInitTarget(),Hm=new Tx(mm,!0);Hm.start(),this.initWriter=Hm,this.initBoxWriter=new GU(Hm)}const Hm=this.output.tracks.some((mm=>mm.isVideoTrack()&&"avc"===mm.source._codec));{const mm=this.initBoxWriter??this.boxWriter;if(em(mm),this.formatOptions.onFtyp&&mm.writer.startTrackingWrites(),mm.writeBox((mm=>{const Hm=512;return mm.isQuickTime?kd("ftyp",[hd("qt  "),dd(Hm),hd("qt  ")]):mm.fragmented?mm.cmaf?kd("ftyp",[hd("iso5"),dd(Hm),hd("iso5"),hd("iso6"),hd("mp41"),hd("cmfc"),hd("dash")]):kd("ftyp",[hd("iso5"),dd(Hm),hd("iso5"),hd("iso6"),hd("mp41")]):kd("ftyp",[hd("isom"),dd(Hm),hd("isom"),mm.holdsAvc?hd("avc1"):[],hd("mp41")])})({isQuickTime:this.isQuickTime,holdsAvc:Hm,fragmented:this.isFragmented,cmaf:this.isCmaf})),this.formatOptions.onFtyp){const{data:Hm,start:Um}=mm.writer.stopTrackingWrites();this.formatOptions.onFtyp(Hm,Um)}this.ftypSize=mm.writer.getPos(),this.isCmaf&&await this.initWriter.flush()}if("in-memory"===this.fastStart);else if("reserve"===this.fastStart){for(const Um of this.output.tracks)if(void 0===Um.metadata.maximumPacketCount)throw new Error("All tracks must specify maximumPacketCount in their metadata when using fastStart: \'reserve\'.")}else this.isFragmented||(em(this.writer),em(this.boxWriter),this.formatOptions.onMdat&&this.writer.startTrackingWrites(),this.mdat=Nd(!0),this.boxWriter.writeBox(this.mdat));await(this.writer?.flush());for(const Um of this.output.tracks)Um.isVideoTrack()&&Um.metadata.decoderConfig?this.getVideoTrackData(Um,Um.metadata.primingPacket??null,{decoderConfig:Um.metadata.decoderConfig}):Um.isAudioTrack()&&Um.metadata.decoderConfig&&this.getAudioTrackData(Um,Um.metadata.primingPacket??null,{decoderConfig:Um.metadata.decoderConfig});mm()}allTracksAreKnown(){for(const mm of this.output.tracks)if(!mm.source._closed&&!this.trackDatas.some((Hm=>Hm.track===mm)))return!1;return!0}async getMimeType(){await this.allTracksKnown.promise;const mm=this.trackDatas.map((mm=>{if("video"===mm.type)return mm.info.decoderConfig.codec;if("audio"===mm.type)return mm.info.decoderConfig.codec;return{webvtt:"wvtt"}[mm.track.source._codec]}));return(mm=>{let Hm=(mm.hasVideo?"video/":mm.hasAudio?"audio/":"application/")+(mm.isQuickTime?"quicktime":"mp4");mm.codecStrings.length>0&&(Hm+=`; codecs="${[...new Set(mm.codecStrings)].join(", ")}"`);return Hm})({isQuickTime:this.isQuickTime,hasVideo:this.trackDatas.some((mm=>"video"===mm.type)),hasAudio:this.trackDatas.some((mm=>"audio"===mm.type)),codecStrings:mm})}getVideoTrackData(mm,Hm,Um){const dm=this.trackDatas.find((Hm=>Hm.track===mm));if(dm)return dm;JU(Um,mm.source._codec),em(Um),em(Um.decoderConfig);const xm={...Um.decoderConfig};em(void 0!==xm.codedWidth),em(void 0!==xm.codedHeight);let Am=!1;if("avc"!==mm.source._codec||xm.description){if("hevc"===mm.source._codec&&!xm.description){if(!Hm)throw new Error("No HEVC description provided; you must therefore provide a priming packet.");const mm=OH(Hm.data);if(!mm)throw new Error("Couldn\'t extract an HEVCDecoderConfigurationRecord from the HEVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.265) when not providing a description, or provide a description (must be an HEVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in HEVC format.");xm.description=(mm=>{const Hm=[];Hm.push(mm.configurationVersion),Hm.push((3&mm.generalProfileSpace)<<6|(1&mm.generalTierFlag)<<5|31&mm.generalProfileIdc),Hm.push(mm.generalProfileCompatibilityFlags>>>24&255),Hm.push(mm.generalProfileCompatibilityFlags>>>16&255),Hm.push(mm.generalProfileCompatibilityFlags>>>8&255),Hm.push(255&mm.generalProfileCompatibilityFlags),Hm.push(...mm.generalConstraintIndicatorFlags),Hm.push(255&mm.generalLevelIdc),Hm.push(240|mm.minSpatialSegmentationIdc>>8&15),Hm.push(255&mm.minSpatialSegmentationIdc),Hm.push(252|3&mm.parallelismType),Hm.push(252|3&mm.chromaFormatIdc),Hm.push(248|7&mm.bitDepthLumaMinus8),Hm.push(248|7&mm.bitDepthChromaMinus8),Hm.push(mm.avgFrameRate>>8&255),Hm.push(255&mm.avgFrameRate),Hm.push((3&mm.constantFrameRate)<<6|(7&mm.numTemporalLayers)<<3|(1&mm.temporalIdNested)<<2|3&mm.lengthSizeMinusOne),Hm.push(255&mm.arrays.length);for(const Um of mm.arrays){Hm.push((1&Um.arrayCompleteness)<<7|63&Um.nalUnitType),Hm.push(Um.nalUnits.length>>8&255),Hm.push(255&Um.nalUnits.length);for(const mm of Um.nalUnits){Hm.push(mm.length>>8&255),Hm.push(255&mm.length);for(let Um=0;Um<mm.length;Um++)Hm.push(mm[Um])}}return new Uint8Array(Hm)})(mm),Am=!0}}else{if(!Hm)throw new Error("No AVC description provided; you must therefore provide a priming packet.");const mm=gH(Hm.data);if(!mm)throw new Error("Couldn\'t extract an AVCDecoderConfigurationRecord from the AVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.264) when not providing a description, or provide a description (must be an AVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in AVCC format.");xm.description=(mm=>{const Hm=[];Hm.push(mm.configurationVersion),Hm.push(mm.avcProfileIndication),Hm.push(mm.profileCompatibility),Hm.push(mm.avcLevelIndication),Hm.push(252|3&mm.lengthSizeMinusOne),Hm.push(224|31&mm.sequenceParameterSets.length);for(const Um of mm.sequenceParameterSets){const mm=Um.byteLength;Hm.push(mm>>8),Hm.push(255&mm);for(let dm=0;dm<mm;dm++)Hm.push(Um[dm])}Hm.push(mm.pictureParameterSets.length);for(const Um of mm.pictureParameterSets){const mm=Um.byteLength;Hm.push(mm>>8),Hm.push(255&mm);for(let dm=0;dm<mm;dm++)Hm.push(Um[dm])}if((100===mm.avcProfileIndication||110===mm.avcProfileIndication||122===mm.avcProfileIndication||144===mm.avcProfileIndication)&&null!==mm.chromaFormat){em(null!==mm.bitDepthLumaMinus8),em(null!==mm.bitDepthChromaMinus8),em(null!==mm.sequenceParameterSetExt),Hm.push(252|3&mm.chromaFormat),Hm.push(248|7&mm.bitDepthLumaMinus8),Hm.push(248|7&mm.bitDepthChromaMinus8),Hm.push(mm.sequenceParameterSetExt.length);for(const Um of mm.sequenceParameterSetExt){const mm=Um.byteLength;Hm.push(mm>>8),Hm.push(255&mm);for(let dm=0;dm<mm;dm++)Hm.push(Um[dm])}}return new Uint8Array(Hm)})(mm),Am=!0}const Dm=((mm,Hm)=>{const Um=mm<0?-1:1;let dm=0,xm=1,Am=1,Dm=0,Bm=mm=Math.abs(mm);for(;;){const mm=Math.floor(Bm),Pm=mm*Am+dm,Lm=mm*Dm+xm;if(Lm>Hm)return{num:Um*Am,den:Dm};if(dm=Am,xm=Dm,Am=Pm,Dm=Lm,Bm=1/(Bm-mm),!isFinite(Bm))break}return{num:Um*Am,den:Dm}})(1/(mm.metadata.frameRate??Ox),1e6).den,Bm=xm.displayAspectWidth,Pm=xm.displayAspectHeight,Lm=void 0===Bm||void 0===Pm?{num:1,den:1}:IH({num:Bm*xm.codedHeight,den:Pm*xm.codedWidth}),Fm="ap4h"===xm.codec||"ap4x"===xm.codec,hm={muxer:this,track:mm,type:"video",info:{width:xm.codedWidth,height:xm.codedHeight,pixelAspectRatio:Lm,decoderConfig:xm,requiresAnnexBTransformation:Am,hasAlphaChannel:Fm},timescale:Dm,samples:[],sampleQueue:[],timestampProcessingQueue:[],timeToSampleTable:[],compositionTimeOffsetTable:[],lastTimescaleUnits:null,lastSample:null,startTimestampOffset:null,finalizedChunks:[],currentChunk:null,compactlyCodedChunkTable:[],closed:!1,avgBitrate:mm.source._nominalBitrate??mm.metadata.averageBitrate??0,maxBitrate:mm.source._nominalBitrate??mm.metadata.bitrate??0};return this.trackDatas.push(hm),this.trackDatas.sort(((mm,Hm)=>mm.track.id-Hm.track.id)),this.allTracksAreKnown()&&this.allTracksKnown.resolve(),hm}getAudioTrackData(mm,Hm,Um){const dm=this.trackDatas.find((Hm=>Hm.track===mm));if(dm)return dm;TU(Um,mm.source._codec),em(Um),em(Um.decoderConfig);const xm={...Um.decoderConfig};let Am=!1;if("aac"===mm.source._codec&&!xm.description){if(!Hm)throw new Error("No AAC description provided; you must therefore provide a priming packet.");const mm=Wx(rU.tempFromBytes(Hm.data));if(!mm)throw new Error("Couldn\'t parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");const Um=qH[mm.samplingFrequencyIndex],dm=cH[mm.channelConfiguration];if(void 0===Um||void 0===dm)throw new Error("Invalid ADTS frame header.");xm.description=vH({objectType:mm.objectType,outputSampleRate:Um,outputNumberOfChannels:dm}),Am=!0}if(!Hm){if("ac3"===mm.source._codec||"eac3"===mm.source._codec)throw new Error("AC-3/E-AC-3 require a priming packet.");if("dts"===mm.source._codec)throw new Error("DTS requires a priming packet.")}const Dm={muxer:this,track:mm,type:"audio",info:{numberOfChannels:Um.decoderConfig.numberOfChannels,sampleRate:Um.decoderConfig.sampleRate,decoderConfig:xm,requiresPcmTransformation:!this.isFragmented&&sU.includes(mm.source._codec),expectedNextPcmPacketTimestamp:null,requiresAdtsStripping:Am,primingPacket:Hm},timescale:xm.sampleRate,samples:[],sampleQueue:[],timestampProcessingQueue:[],timeToSampleTable:[],compositionTimeOffsetTable:[],lastTimescaleUnits:null,lastSample:null,startTimestampOffset:null,finalizedChunks:[],currentChunk:null,compactlyCodedChunkTable:[],closed:!1,avgBitrate:mm.source._nominalBitrate??mm.metadata.averageBitrate??0,maxBitrate:mm.source._nominalBitrate??mm.metadata.bitrate??0};return this.trackDatas.push(Dm),this.trackDatas.sort(((mm,Hm)=>mm.track.id-Hm.track.id)),this.allTracksAreKnown()&&this.allTracksKnown.resolve(),Dm}getSubtitleTrackData(mm,Hm){const Um=this.trackDatas.find((Hm=>Hm.track===mm));if(Um)return Um;eU(Hm),em(Hm),em(Hm.config);const dm={muxer:this,track:mm,type:"subtitle",info:{config:Hm.config},timescale:1e3,samples:[],sampleQueue:[],timestampProcessingQueue:[],timeToSampleTable:[],compositionTimeOffsetTable:[],lastTimescaleUnits:null,lastSample:null,startTimestampOffset:null,finalizedChunks:[],currentChunk:null,compactlyCodedChunkTable:[],closed:!1,avgBitrate:mm.source._nominalBitrate??mm.metadata.averageBitrate??0,maxBitrate:mm.source._nominalBitrate??mm.metadata.bitrate??0,lastCueEndTimestamp:null,cueQueue:[],nextSourceId:0,cueToSourceId:new WeakMap};return this.trackDatas.push(dm),this.trackDatas.sort(((mm,Hm)=>mm.track.id-Hm.track.id)),this.allTracksAreKnown()&&this.allTracksKnown.resolve(),dm}async addEncodedVideoPacket(mm,Hm,Um){const dm=await this.mutex.acquire();try{const dm=this.getVideoTrackData(mm,Hm,Um);let xm=Hm.data;if(dm.info.requiresAnnexBTransformation){const mm=[...TH(xm)].map((mm=>xm.subarray(mm.offset,mm.offset+mm.length)));if(0===mm.length)throw new Error("Failed to transform packet data. Make sure all packets are provided in Annex B format, as specified in ITU-T-REC-H.264 and ITU-T-REC-H.265.");xm=rH(mm,4)}this.validateTimestamp(dm.track,Hm.timestamp,"key"===Hm.type);const Am=this.createSampleForTrack(dm,xm,Hm.timestamp,Hm.duration,Hm.type);await this.registerSample(dm,Am)}finally{dm()}}async addEncodedAudioPacket(mm,Hm,Um){const dm=await this.mutex.acquire();try{const dm=this.getAudioTrackData(mm,Hm,Um);let xm=Hm.data;if(dm.info.requiresAdtsStripping){const mm=Wx(rU.tempFromBytes(xm));if(!mm)throw new Error("Expected ADTS frame, didn\'t get one.");const Hm=null===mm.crcCheck?7:9;xm=xm.subarray(Hm)}this.validateTimestamp(dm.track,Hm.timestamp,"key"===Hm.type);let Am=Hm.timestamp,Dm=Hm.duration;if(dm.info.requiresPcmTransformation){const mm=tU(dm.info.decoderConfig.codec).sampleSize*dm.info.numberOfChannels;if(Dm=xm.byteLength/mm/dm.info.sampleRate,null!==dm.info.expectedNextPcmPacketTimestamp){const mm=Am-dm.info.expectedNextPcmPacketTimestamp;if(mm<.01)Am=dm.info.expectedNextPcmPacketTimestamp;else{const Hm=await this.padWithSilence(dm,dm.info.expectedNextPcmPacketTimestamp,mm);Am=dm.info.expectedNextPcmPacketTimestamp+Hm}}dm.info.expectedNextPcmPacketTimestamp=Am+Dm}const Bm=this.createSampleForTrack(dm,xm,Am,Dm,Hm.type);await this.registerSample(dm,Bm)}finally{dm()}}async padWithSilence(mm,Hm,Um){const dm=Gx(Um,mm.timescale);if(Um=dm/mm.timescale,dm>0){const{sampleSize:xm,silentValue:Am}=tU(mm.info.decoderConfig.codec),Dm=dm*mm.info.numberOfChannels,Bm=new Uint8Array(xm*Dm).fill(Am),Pm=this.createSampleForTrack(mm,new Uint8Array(Bm.buffer),Hm,Um,"key");await this.registerSample(mm,Pm)}return Um}async addSubtitleCue(mm,Hm,Um){const dm=await this.mutex.acquire();try{const dm=this.getSubtitleTrackData(mm,Um);this.validateTimestamp(dm.track,Hm.timestamp,!0),"webvtt"===mm.source._codec&&(dm.cueQueue.push(Hm),await this.processWebVTTCues(dm,Hm.timestamp))}finally{dm()}}async processWebVTTCues(mm,Hm){for(;mm.cueQueue.length>0;){mm.lastCueEndTimestamp??=Math.min(0,mm.cueQueue[0].timestamp);const Um=new Set([]);for(const Pm of mm.cueQueue)em(Pm.timestamp<=Hm),em(mm.lastCueEndTimestamp<=Pm.timestamp+Pm.duration),Um.add(Math.max(Pm.timestamp,mm.lastCueEndTimestamp)),Um.add(Pm.timestamp+Pm.duration);const dm=[...Um].sort(((mm,Hm)=>mm-Hm)),xm=dm[0],Am=dm[1]??xm;if(Hm<Am)break;if(mm.lastCueEndTimestamp<xm){this.auxWriter.seek(0);const Hm=sx();this.auxBoxWriter.writeBox(Hm);const Um=this.auxTarget._getSlice(0,this.auxWriter.getPos()),dm=this.createSampleForTrack(mm,Um,mm.lastCueEndTimestamp,xm-mm.lastCueEndTimestamp,"key");await this.registerSample(mm,dm),mm.lastCueEndTimestamp=xm}this.auxWriter.seek(0);for(let Hm=0;Hm<mm.cueQueue.length;Hm++){const Um=mm.cueQueue[Hm];if(Um.timestamp>=Am)break;OU.lastIndex=0;const dm=OU.test(Um.text),Dm=Um.timestamp+Um.duration;let Bm=mm.cueToSourceId.get(Um);if(void 0===Bm&&Am<Dm&&(Bm=mm.nextSourceId++,mm.cueToSourceId.set(Um,Bm)),Um.notes){const mm=Mx(Um.notes);this.auxBoxWriter.writeBox(mm)}const Pm=px(Um.text,dm?xm:null,Um.identifier??null,Um.settings??null,Bm??null);this.auxBoxWriter.writeBox(Pm),Dm===Am&&mm.cueQueue.splice(Hm--,1)}const Dm=this.auxTarget._getSlice(0,this.auxWriter.getPos()),Bm=this.createSampleForTrack(mm,Dm,xm,Am-xm,"key");await this.registerSample(mm,Bm),mm.lastCueEndTimestamp=Am}}createSampleForTrack(mm,Hm,Um,dm,xm){return{timestamp:Um,decodeTimestamp:Um,duration:dm,data:Hm,size:Hm.byteLength,type:xm,timescaleUnitsToNextSample:Gx(dm,mm.timescale)}}processTimestamps(mm,Hm){if(0===mm.timestampProcessingQueue.length)return;if("audio"===mm.type&&mm.info.requiresPcmTransformation){em(!this.isFragmented),mm.startTimestampOffset??=mm.timestampProcessingQueue[0].timestamp;let Hm=0;for(let Um=0;Um<mm.timestampProcessingQueue.length;Um++){const dm=mm.timestampProcessingQueue[Um];Hm+=Gx(dm.duration,mm.timescale)}if(0===mm.timeToSampleTable.length)mm.timeToSampleTable.push({sampleCount:Hm,sampleDelta:1});else{Vm(mm.timeToSampleTable).sampleCount+=Hm}return void(mm.timestampProcessingQueue.length=0)}const Um=mm.timestampProcessingQueue.map((mm=>mm.timestamp)).sort(((mm,Hm)=>mm-Hm));this.isFragmented?mm.startTimestampOffset??=Math.min(Um[0],0):mm.startTimestampOffset??=Um[0];for(let dm=0;dm<mm.timestampProcessingQueue.length;dm++){const Hm=mm.timestampProcessingQueue[dm];Hm.decodeTimestamp=Um[dm];const xm=Gx(Hm.timestamp-Hm.decodeTimestamp,mm.timescale),Am=Gx(Hm.duration,mm.timescale);if(null!==mm.lastTimescaleUnits){em(mm.lastSample);const Um=Gx(Hm.decodeTimestamp,mm.timescale,!1),dm=Math.round(Um-mm.lastTimescaleUnits);if(em(dm>=0),mm.lastTimescaleUnits+=dm,mm.lastSample.timescaleUnitsToNextSample=dm,!this.isFragmented){let Hm=Vm(mm.timeToSampleTable);if(em(Hm),1===Hm.sampleCount){Hm.sampleDelta=dm;const Um=mm.timeToSampleTable[mm.timeToSampleTable.length-2];Um&&Um.sampleDelta===dm&&(Um.sampleCount++,mm.timeToSampleTable.pop(),Hm=Um)}else Hm.sampleDelta!==dm&&(Hm.sampleCount--,mm.timeToSampleTable.push(Hm={sampleCount:1,sampleDelta:dm}));Hm.sampleDelta===Am?Hm.sampleCount++:mm.timeToSampleTable.push({sampleCount:1,sampleDelta:Am});const Um=Vm(mm.compositionTimeOffsetTable);em(Um),Um.sampleCompositionTimeOffset===xm?Um.sampleCount++:mm.compositionTimeOffsetTable.push({sampleCount:1,sampleCompositionTimeOffset:xm})}}else mm.lastTimescaleUnits=Gx(Hm.decodeTimestamp,mm.timescale,!1),this.isFragmented||(mm.timeToSampleTable.push({sampleCount:1,sampleDelta:Am}),mm.compositionTimeOffsetTable.push({sampleCount:1,sampleCompositionTimeOffset:xm}));mm.lastSample=Hm}if(mm.timestampProcessingQueue.length=0,em(mm.lastSample),em(null!==mm.lastTimescaleUnits),void 0!==Hm&&0===mm.lastSample.timescaleUnitsToNextSample){em("key"===Hm.type);const Um=Gx(Hm.timestamp,mm.timescale,!1),dm=Math.round(Um-mm.lastTimescaleUnits);mm.lastSample.timescaleUnitsToNextSample=dm}}async registerSample(mm,Hm){"key"===Hm.type&&this.processTimestamps(mm,Hm),mm.timestampProcessingQueue.push(Hm),this.isFragmented?(mm.sampleQueue.push(Hm),await this.interleaveSamples()):"reserve"===this.fastStart?await this.registerSampleFastStartReserve(mm,Hm):await this.addSampleToTrack(mm,Hm)}async addSampleToTrack(mm,Hm){if(!this.isFragmented&&(mm.samples.push(Hm),"reserve"===this.fastStart)){const Hm=mm.track.metadata.maximumPacketCount;if(em(void 0!==Hm),mm.samples.length>Hm)throw new Error(`Track #${mm.track.id} has already reached the maximum packet count (${Hm}). Either add less packets or increase the maximum packet count.`)}let Um=!1;if(mm.currentChunk){mm.currentChunk.startTimestamp=Math.min(mm.currentChunk.startTimestamp,Hm.timestamp);const dm=Hm.timestamp-mm.currentChunk.startTimestamp;if(this.isFragmented){const xm=this.trackDatas.every((Um=>{if(mm===Um)return"key"===Hm.type;const dm=Um.sampleQueue[0];return dm?"key"===dm.type:Um.closed}));dm>=this.minimumFragmentDuration&&xm&&Hm.timestamp>this.maxWrittenTimestamp&&(Um=!0,await this.finalizeFragment())}else Um=dm>=.5}else Um=!0;Um&&(mm.currentChunk&&await this.finalizeCurrentChunk(mm),mm.currentChunk={startTimestamp:Hm.timestamp,samples:[],offset:null,moofOffset:null,trafIndex:null}),em(mm.currentChunk),mm.currentChunk.samples.push(Hm),this.isFragmented&&(this.maxWrittenTimestamp=Math.max(this.maxWrittenTimestamp,Hm.timestamp),this.maxWrittenEndTimestamp=Math.max(this.maxWrittenEndTimestamp,Hm.timestamp+Hm.duration),this.minWrittenTimestamp=Math.min(this.minWrittenTimestamp,Hm.timestamp))}async finalizeCurrentChunk(mm){if(em(!this.isFragmented),em(this.writer),!mm.currentChunk)return;mm.finalizedChunks.push(mm.currentChunk),this.finalizedChunks.push(mm.currentChunk);let Hm=mm.currentChunk.samples.length;if("audio"===mm.type&&mm.info.requiresPcmTransformation&&(Hm=mm.currentChunk.samples.reduce(((Hm,Um)=>Hm+Gx(Um.duration,mm.timescale)),0)),0!==mm.compactlyCodedChunkTable.length&&Vm(mm.compactlyCodedChunkTable).samplesPerChunk===Hm||mm.compactlyCodedChunkTable.push({firstChunk:mm.finalizedChunks.length,samplesPerChunk:Hm}),"in-memory"!==this.fastStart){mm.currentChunk.offset=this.writer.getPos();for(const Hm of mm.currentChunk.samples)em(Hm.data),this.writer.write(Hm.data),Hm.data=null;await this.writer.flush()}else mm.currentChunk.offset=0}async interleaveSamples(){let mm=arguments.length>0&&void 0!==arguments[0]&&arguments[0];if(em(this.isFragmented),mm||this.allTracksAreKnown())mm:for(;;){let Hm=null,Um=1/0;for(const xm of this.trackDatas){if(!mm&&0===xm.sampleQueue.length&&!xm.closed)break mm;xm.sampleQueue.length>0&&xm.sampleQueue[0].timestamp<Um&&(Hm=xm,Um=xm.sampleQueue[0].timestamp)}if(!Hm)break;const dm=Hm.sampleQueue.shift();await this.addSampleToTrack(Hm,dm)}}async finalizeFragment(){let mm=arguments.length>0&&void 0!==arguments[0]?arguments[0]:!this.isCmaf;if(em(this.isFragmented),!this.wroteFragmentedHeader){this.wroteFragmentedHeader=!0;const mm=this.initBoxWriter??this.boxWriter;em(mm),this.formatOptions.onMoov&&mm.writer.startTrackingWrites(),this.ensureOneEnabledTrack();const Hm=sd(this);if(mm.writeBox(Hm),this.formatOptions.onMoov){const{data:Hm,start:Um}=mm.writer.stopTrackingWrites();this.formatOptions.onMoov(Hm,Um)}if(this.isCmaf){em(this.initWriter),await this.initWriter.flush(),await this.initWriter.finalize(),this.writer=await this.output._getRootWriter(!0),this.boxWriter=new GU(this.writer);const mm=this.boxWriter.measureBox(ld()),Hm=this.boxWriter.measureBox(Id(this,0));this.segmentHeaderSize=mm+Hm,this.writer.seek(this.segmentHeaderSize)}}em(this.writer),em(this.boxWriter);const Hm=this.trackDatas.filter((mm=>mm.currentChunk));if(0===Hm.length)return void(mm&&await this.writer.flush());const Um=this.nextFragmentNumber++,dm=Fx(Um,Hm),xm=this.writer.getPos(),Am=xm+this.boxWriter.measureBox(dm);let Dm=Am+8,Bm=1/0;for(let bm=0;bm<Hm.length;bm++){const mm=Hm[bm];em(mm.currentChunk),em(null!==mm.startTimestampOffset),mm.currentChunk.offset=Dm,mm.currentChunk.moofOffset=xm,mm.currentChunk.trafIndex=bm,mm.currentChunk.startTimestamp-=mm.startTimestampOffset;for(const Hm of mm.currentChunk.samples)Dm+=Hm.size,Hm.timestamp-=mm.startTimestampOffset,Hm.decodeTimestamp-=mm.startTimestampOffset;Bm=Math.min(Bm,mm.currentChunk.startTimestamp)}const Pm=Dm-Am,Lm=Pm>=2**32;if(Lm)for(const bm of Hm)bm.currentChunk.offset+=8;this.formatOptions.onMoof&&this.writer.startTrackingWrites();const Fm=Fx(Um,Hm);if(this.boxWriter.writeBox(Fm),this.formatOptions.onMoof){const{data:mm,start:Hm}=this.writer.stopTrackingWrites();this.formatOptions.onMoof(mm,Hm,Bm)}em(this.writer.getPos()===Am),this.formatOptions.onMdat&&this.writer.startTrackingWrites();const hm=Nd(Lm);hm.size=Pm,this.boxWriter.writeBox(hm),this.writer.seek(Am+(Lm?16:8));for(const bm of Hm)for(const mm of bm.currentChunk.samples)this.writer.write(mm.data),mm.data=null;if(this.formatOptions.onMdat){const{data:mm,start:Hm}=this.writer.stopTrackingWrites();this.formatOptions.onMdat(mm,Hm)}for(const bm of Hm)bm.finalizedChunks.push(bm.currentChunk),this.finalizedChunks.push(bm.currentChunk),bm.currentChunk=null;mm&&await this.writer.flush()}async registerSampleFastStartReserve(mm,Hm){this.allTracksAreKnown()?(this.mdat||await this.createFastStartReserveMdat(),await this.addSampleToTrack(mm,Hm)):mm.sampleQueue.push(Hm)}async createFastStartReserveMdat(){em(this.writer),em(this.boxWriter),this.ensureOneEnabledTrack();const mm=sd(this),Hm=this.boxWriter.measureBox(mm)+this.computeSampleTableSizeUpperBound()+4096;em(null!==this.ftypSize),this.writer.seek(this.ftypSize+Hm),this.formatOptions.onMdat&&this.writer.startTrackingWrites(),this.mdat=Nd(!0),this.boxWriter.writeBox(this.mdat);for(const Um of this.trackDatas){for(const mm of Um.sampleQueue)await this.addSampleToTrack(Um,mm);Um.sampleQueue.length=0}}computeSampleTableSizeUpperBound(){em("reserve"===this.fastStart);let mm=0;for(const Hm of this.trackDatas){const Um=Hm.track.metadata.maximumPacketCount;em(void 0!==Um),mm+=8*Math.ceil(2/3*Um),mm+=4*Um,mm+=8*Math.ceil(2/3*Um),mm+=12*Math.ceil(2/3*Um),mm+=4*Um,mm+=8*Um}return mm}async onTrackClose(mm){const Hm=await this.mutex.acquire(),Um=this.trackDatas.find((Hm=>Hm.track===mm));Um&&(Um.closed=!0,"subtitle"===Um.type&&"webvtt"===mm.source._codec&&await this.processWebVTTCues(Um,1/0),this.processTimestamps(Um)),this.allTracksAreKnown()&&this.allTracksKnown.resolve(),this.isFragmented&&await this.interleaveSamples(),Hm()}ensureOneEnabledTrack(){for(const mm of["video","audio","subtitle"]){const Hm=this.trackDatas.filter((Hm=>Hm.type===mm));if(0===Hm.length)continue;if(!Hm.some((mm=>!1!==mm.track.metadata.disposition?.default))){const mm=Hm[0];mm.track.metadata.disposition={...mm.track.metadata.disposition,default:!0}}}}async forceFragmentFinalization(){em(this.isFragmented);const mm=await this.mutex.acquire();try{for(const mm of this.trackDatas)"subtitle"===mm.type&&"webvtt"===mm.track.source._codec&&await this.processWebVTTCues(mm,1/0),this.processTimestamps(mm);await this.interleaveSamples(!0),await this.finalizeFragment()}finally{mm()}}async finalize(){const mm=await this.mutex.acquire();this.allTracksKnown.resolve(),this.ensureOneEnabledTrack(),this.mdat||"reserve"!==this.fastStart||await this.createFastStartReserveMdat();for(const Um of this.trackDatas)Um.closed=!0,"subtitle"===Um.type&&"webvtt"===Um.track.source._codec&&await this.processWebVTTCues(Um,1/0),this.processTimestamps(Um);if(this.isFragmented)await this.interleaveSamples(!0),await this.finalizeFragment(!1);else for(const Um of this.trackDatas){await this.finalizeCurrentChunk(Um);const mm=wx(Um);if(mm>0){let Hm=0;for(const mm of Um.samples)Hm+=mm.size;Um.avgBitrate=Math.round(8*Hm/mm)}else Um.avgBitrate=0;let Hm=0,dm=0,xm=0;for(let Am=0;Am<Um.samples.length;Am++){const mm=Um.samples[Am];for(dm+=mm.size;mm.decodeTimestamp-Um.samples[Hm].decodeTimestamp>=1;)dm-=Um.samples[Hm].size,Hm++;xm=Math.max(xm,dm)}if(Um.maxBitrate=8*xm,null!==Um.startTimestampOffset)for(let Am=0;Am<Um.samples.length;Am++){const mm=Um.samples[Am];mm.timestamp-=Um.startTimestampOffset,mm.decodeTimestamp-=Um.startTimestampOffset}}if(em(this.writer),em(this.boxWriter),"in-memory"===this.fastStart){let mm;this.mdat=Nd(!1);for(let Um=0;Um<2;Um++){const Hm=sd(this),Um=this.boxWriter.measureBox(Hm);mm=this.boxWriter.measureBox(this.mdat);let dm=this.writer.getPos()+Um+mm;for(const xm of this.finalizedChunks){xm.offset=dm;for(const{data:Hm}of xm.samples)em(Hm),dm+=Hm.byteLength,mm+=Hm.byteLength}if(dm<2**32)break;mm>=2**32&&(this.mdat.largeSize=!0)}this.formatOptions.onMoov&&this.writer.startTrackingWrites();const Hm=sd(this);if(this.boxWriter.writeBox(Hm),this.formatOptions.onMoov){const{data:mm,start:Hm}=this.writer.stopTrackingWrites();this.formatOptions.onMoov(mm,Hm)}this.formatOptions.onMdat&&this.writer.startTrackingWrites(),this.mdat.size=mm,this.boxWriter.writeBox(this.mdat);for(const Um of this.finalizedChunks)for(const mm of Um.samples)em(mm.data),this.writer.write(mm.data),mm.data=null;if(this.formatOptions.onMdat){const{data:mm,start:Hm}=this.writer.stopTrackingWrites();this.formatOptions.onMdat(mm,Hm)}}else if(this.isFragmented)if(this.isCmaf){const mm=null!==this.segmentHeaderSize?this.writer.getPos()-this.segmentHeaderSize:0;this.writer.seek(0),this.boxWriter.writeBox(ld()),this.boxWriter.writeBox(Id(this,mm))}else{const mm=this.writer.getPos(),Um=(Hm=this.trackDatas,kd("mfra",void 0,[...Hm.map(Ix),Nx()]));this.boxWriter.writeBox(Um);const dm=this.writer.getPos()-mm;this.writer.seek(this.writer.getPos()-4),this.boxWriter.writeU32(dm)}else{em(this.mdat);const mm=this.boxWriter.offsets.get(this.mdat);em(void 0!==mm);const Hm=this.writer.getPos()-mm;if(this.mdat.size=Hm,this.mdat.largeSize=Hm>=2**32,this.boxWriter.patchBox(this.mdat),this.formatOptions.onMdat){const{data:mm,start:Hm}=this.writer.stopTrackingWrites();this.formatOptions.onMdat(mm,Hm)}const Um=sd(this);if("reserve"===this.fastStart){em(null!==this.ftypSize),this.writer.seek(this.ftypSize),this.formatOptions.onMoov&&this.writer.startTrackingWrites(),this.boxWriter.writeBox(Um);const mm=this.boxWriter.offsets.get(this.mdat)-this.writer.getPos();this.boxWriter.writeBox({type:"free",size:mm})}else this.formatOptions.onMoov&&this.writer.startTrackingWrites(),this.boxWriter.writeBox(Um);if(this.formatOptions.onMoov){const{data:mm,start:Hm}=this.writer.stopTrackingWrites();this.formatOptions.onMoov(mm,Hm)}}var Hm;mm()}}var ix;!function(mm){mm[mm.EBML=440786851]="EBML",mm[mm.EBMLVersion=17030]="EBMLVersion",mm[mm.EBMLReadVersion=17143]="EBMLReadVersion",mm[mm.EBMLMaxIDLength=17138]="EBMLMaxIDLength",mm[mm.EBMLMaxSizeLength=17139]="EBMLMaxSizeLength",mm[mm.DocType=17026]="DocType",mm[mm.DocTypeVersion=17031]="DocTypeVersion",mm[mm.DocTypeReadVersion=17029]="DocTypeReadVersion",mm[mm.Void=236]="Void",mm[mm.Segment=408125543]="Segment",mm[mm.SeekHead=290298740]="SeekHead",mm[mm.Seek=19899]="Seek",mm[mm.SeekID=21419]="SeekID",mm[mm.SeekPosition=21420]="SeekPosition",mm[mm.Duration=17545]="Duration",mm[mm.Info=357149030]="Info",mm[mm.TimestampScale=2807729]="TimestampScale",mm[mm.MuxingApp=19840]="MuxingApp",mm[mm.WritingApp=22337]="WritingApp",mm[mm.Tracks=374648427]="Tracks",mm[mm.TrackEntry=174]="TrackEntry",mm[mm.TrackNumber=215]="TrackNumber",mm[mm.TrackUID=29637]="TrackUID",mm[mm.TrackType=131]="TrackType",mm[mm.FlagEnabled=185]="FlagEnabled",mm[mm.FlagDefault=136]="FlagDefault",mm[mm.FlagForced=21930]="FlagForced",mm[mm.FlagOriginal=21934]="FlagOriginal",mm[mm.FlagHearingImpaired=21931]="FlagHearingImpaired",mm[mm.FlagVisualImpaired=21932]="FlagVisualImpaired",mm[mm.FlagCommentary=21935]="FlagCommentary",mm[mm.FlagLacing=156]="FlagLacing",mm[mm.Name=21358]="Name",mm[mm.Language=2274716]="Language",mm[mm.LanguageBCP47=2274717]="LanguageBCP47",mm[mm.CodecID=134]="CodecID",mm[mm.CodecPrivate=25506]="CodecPrivate",mm[mm.CodecDelay=22186]="CodecDelay",mm[mm.SeekPreRoll=22203]="SeekPreRoll",mm[mm.DefaultDuration=2352003]="DefaultDuration",mm[mm.Video=224]="Video",mm[mm.PixelWidth=176]="PixelWidth",mm[mm.PixelHeight=186]="PixelHeight",mm[mm.DisplayWidth=21680]="DisplayWidth",mm[mm.DisplayHeight=21690]="DisplayHeight",mm[mm.DisplayUnit=21682]="DisplayUnit",mm[mm.AlphaMode=21440]="AlphaMode",mm[mm.Audio=225]="Audio",mm[mm.SamplingFrequency=181]="SamplingFrequency",mm[mm.Channels=159]="Channels",mm[mm.BitDepth=25188]="BitDepth",mm[mm.SimpleBlock=163]="SimpleBlock",mm[mm.BlockGroup=160]="BlockGroup",mm[mm.Block=161]="Block",mm[mm.BlockAdditions=30113]="BlockAdditions",mm[mm.BlockMore=166]="BlockMore",mm[mm.BlockAdditional=165]="BlockAdditional",mm[mm.BlockAddID=238]="BlockAddID",mm[mm.BlockDuration=155]="BlockDuration",mm[mm.ReferenceBlock=251]="ReferenceBlock",mm[mm.Cluster=524531317]="Cluster",mm[mm.Timestamp=231]="Timestamp",mm[mm.Cues=475249515]="Cues",mm[mm.CuePoint=187]="CuePoint",mm[mm.CueTime=179]="CueTime",mm[mm.CueTrackPositions=183]="CueTrackPositions",mm[mm.CueTrack=247]="CueTrack",mm[mm.CueClusterPosition=241]="CueClusterPosition",mm[mm.Colour=21936]="Colour",mm[mm.MatrixCoefficients=21937]="MatrixCoefficients",mm[mm.TransferCharacteristics=21946]="TransferCharacteristics",mm[mm.Primaries=21947]="Primaries",mm[mm.Range=21945]="Range",mm[mm.Projection=30320]="Projection",mm[mm.ProjectionType=30321]="ProjectionType",mm[mm.ProjectionPoseYaw=30323]="ProjectionPoseYaw",mm[mm.ProjectionPosePitch=30324]="ProjectionPosePitch",mm[mm.ProjectionPoseRoll=30325]="ProjectionPoseRoll",mm[mm.Attachments=423732329]="Attachments",mm[mm.AttachedFile=24999]="AttachedFile",mm[mm.FileDescription=18046]="FileDescription",mm[mm.FileName=18030]="FileName",mm[mm.FileMediaType=18016]="FileMediaType",mm[mm.FileData=18012]="FileData",mm[mm.FileUID=18094]="FileUID",mm[mm.Chapters=272869232]="Chapters",mm[mm.Tags=307544935]="Tags",mm[mm.Tag=29555]="Tag",mm[mm.Targets=25536]="Targets",mm[mm.TargetTypeValue=26826]="TargetTypeValue",mm[mm.TargetType=25546]="TargetType",mm[mm.TagTrackUID=25541]="TagTrackUID",mm[mm.TagEditionUID=25545]="TagEditionUID",mm[mm.TagChapterUID=25540]="TagChapterUID",mm[mm.TagAttachmentUID=25542]="TagAttachmentUID",mm[mm.SimpleTag=26568]="SimpleTag",mm[mm.TagName=17827]="TagName",mm[mm.TagLanguage=17530]="TagLanguage",mm[mm.TagString=17543]="TagString",mm[mm.TagBinary=17541]="TagBinary",mm[mm.ContentEncodings=28032]="ContentEncodings",mm[mm.ContentEncoding=25152]="ContentEncoding",mm[mm.ContentEncodingOrder=20529]="ContentEncodingOrder",mm[mm.ContentEncodingScope=20530]="ContentEncodingScope",mm[mm.ContentCompression=20532]="ContentCompression",mm[mm.ContentCompAlgo=16980]="ContentCompAlgo",mm[mm.ContentCompSettings=16981]="ContentCompSettings",mm[mm.ContentEncryption=20533]="ContentEncryption"}(ix||(ix={}));ix.EBML,ix.Segment,ix.SeekHead,ix.Info,ix.Cluster,ix.Tracks,ix.Cues,ix.Attachments,ix.Chapters,ix.Tags;const mA=new Uint32Array(256);for(let rA=0;rA<256;rA++){let mm=rA<<24;for(let Hm=0;Hm<8;Hm++)mm=2147483648&mm?mm<<1^79764919:mm<<1;mA[rA]=mm>>>0&4294967295}new Uint8Array([9,240]),new Uint8Array([70,1]);const HA=new Uint32Array(256);for(let rA=0;rA<256;rA++){let mm=rA<<24;for(let Hm=0;Hm<8;Hm++)mm=2147483648&mm?mm<<1^79764919:mm<<1;HA[rA]=mm>>>0&4294967295}const UA=mm=>{let Hm=4294967295;for(let Um=0;Um<mm.length;Um++){const dm=mm[Um];Hm=(Hm<<8^HA[Hm>>>24^dm])>>>0}return Hm},dA=new Uint8Array(16);{const mm=wm(dA);dA[0]=0,mm.setUint16(1,45069,!1),mm.setUint16(3,1,!1),dA[5]=193,dA[6]=0,dA[7]=0,mm.setUint16(8,1,!1),mm.setUint16(10,61440,!1),mm.setUint32(12,UA(dA.subarray(0,12)),!1)}const xA=new Uint8Array(0);class AA{constructor(mm,Hm,Um,dm){let xm=arguments.length>4&&void 0!==arguments[4]?arguments[4]:-1,Am=arguments.length>5?arguments[5]:void 0,Dm=arguments.length>6?arguments[6]:void 0;if(this.data=mm,this.type=Hm,this.timestamp=Um,this.duration=dm,this.sequenceNumber=xm,mm===xA&&void 0===Am)throw new Error("Internal error: byteLength must be explicitly provided when constructing metadata-only packets.");if(void 0===Am&&(Am=mm.byteLength),!(mm instanceof Uint8Array))throw new TypeError("data must be a Uint8Array.");if("key"!==Hm&&"delta"!==Hm)throw new TypeError(\'type must be either "key" or "delta".\');if(!Number.isFinite(Um))throw new TypeError("timestamp must be a number.");if(!Number.isFinite(dm)||dm<0)throw new TypeError("duration must be a non-negative number.");if(!Number.isFinite(xm))throw new TypeError("sequenceNumber must be a number.");if(!Number.isInteger(Am)||Am<0)throw new TypeError("byteLength must be a non-negative integer.");if(void 0!==Dm&&("object"!==typeof Dm||!Dm))throw new TypeError("sideData, when provided, must be an object.");if(void 0!==Dm?.alpha&&!(Dm.alpha instanceof Uint8Array))throw new TypeError("sideData.alpha, when provided, must be a Uint8Array.");if(void 0!==Dm?.alphaByteLength&&(!Number.isInteger(Dm.alphaByteLength)||Dm.alphaByteLength<0))throw new TypeError("sideData.alphaByteLength, when provided, must be a non-negative integer.");this.byteLength=Am,this.sideData=Dm??{},this.sideData.alpha&&void 0===this.sideData.alphaByteLength&&(this.sideData.alphaByteLength=this.sideData.alpha.byteLength)}get isMetadataOnly(){return this.data===xA}get microsecondTimestamp(){return Math.trunc(bH*this.timestamp)}get microsecondDuration(){return Math.trunc(bH*this.duration)}toEncodedVideoChunk(){if(this.isMetadataOnly)throw new TypeError("Metadata-only packets cannot be converted to a video chunk.");if("undefined"===typeof EncodedVideoChunk)throw new Error("EncodedVideoChunk is not available in this environment.");return new EncodedVideoChunk({data:this.data,type:this.type,timestamp:this.microsecondTimestamp,duration:this.microsecondDuration})}alphaToEncodedVideoChunk(){let mm=arguments.length>0&&void 0!==arguments[0]?arguments[0]:this.type;if(!this.sideData.alpha)throw new TypeError("This packet does not contain alpha side data.");if(this.isMetadataOnly)throw new TypeError("Metadata-only packets cannot be converted to a video chunk.");if("undefined"===typeof EncodedVideoChunk)throw new Error("EncodedVideoChunk is not available in this environment.");return new EncodedVideoChunk({data:this.sideData.alpha,type:mm,timestamp:this.microsecondTimestamp,duration:this.microsecondDuration})}toEncodedAudioChunk(){if(this.isMetadataOnly)throw new TypeError("Metadata-only packets cannot be converted to an audio chunk.");if("undefined"===typeof EncodedAudioChunk)throw new Error("EncodedAudioChunk is not available in this environment.");return new EncodedAudioChunk({data:this.data,type:this.type,timestamp:this.microsecondTimestamp,duration:this.microsecondDuration})}static fromEncodedChunk(mm,Hm){if(!(mm instanceof EncodedVideoChunk||mm instanceof EncodedAudioChunk))throw new TypeError("chunk must be an EncodedVideoChunk or EncodedAudioChunk.");const Um=new Uint8Array(mm.byteLength);return mm.copyTo(Um),new AA(Um,mm.type,mm.timestamp/1e6,(mm.duration??0)/1e6,void 0,void 0,Hm)}clone(mm){if(void 0!==mm&&("object"!==typeof mm||null===mm))throw new TypeError("options, when provided, must be an object.");if(void 0!==mm?.data&&!(mm.data instanceof Uint8Array))throw new TypeError("options.data, when provided, must be a Uint8Array.");if(void 0!==mm?.type&&"key"!==mm.type&&"delta"!==mm.type)throw new TypeError(\'options.type, when provided, must be either "key" or "delta".\');if(void 0!==mm?.timestamp&&!Number.isFinite(mm.timestamp))throw new TypeError("options.timestamp, when provided, must be a number.");if(void 0!==mm?.duration&&!Number.isFinite(mm.duration))throw new TypeError("options.duration, when provided, must be a number.");if(void 0!==mm?.sequenceNumber&&!Number.isFinite(mm.sequenceNumber))throw new TypeError("options.sequenceNumber, when provided, must be a number.");if(void 0!==mm?.sideData&&("object"!==typeof mm.sideData||null===mm.sideData))throw new TypeError("options.sideData, when provided, must be an object.");return new AA(mm?.data??this.data,mm?.type??this.type,mm?.timestamp??this.timestamp,mm?.duration??this.duration,mm?.sequenceNumber??this.sequenceNumber,this.byteLength,mm?.sideData??this.sideData)}}var DA;!function(mm){mm[mm.PCM=1]="PCM",mm[mm.IEEE_FLOAT=3]="IEEE_FLOAT",mm[mm.ALAW=6]="ALAW",mm[mm.MULAW=7]="MULAW",mm[mm.EXTENSIBLE=65534]="EXTENSIBLE"}(DA||(DA={}));"function"===typeof SuppressedError&&SuppressedError;Symbol.dispose??=Symbol("Symbol.dispose");let BA=-1/0,PA=-1/0,LA=null;"undefined"!==typeof FinalizationRegistry&&(LA=new FinalizationRegistry((mm=>{const Hm=performance.now();"video"===mm.type?(Hm-BA>=1e3&&(CH._error("A VideoSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your VideoSamples as soon as you\'re done using them."),BA=Hm),"undefined"!==typeof VideoFrame&&mm.data instanceof VideoFrame&&mm.data.close()):(Hm-PA>=1e3&&(CH._error("An AudioSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your AudioSamples as soon as you\'re done using them."),PA=Hm),"undefined"!==typeof AudioData&&mm.data instanceof AudioData&&mm.data.close())})));const FA=["I420","I420P10","I420P12","I420A","I420AP10","I420AP12","I422","I422P10","I422P12","I422A","I422AP10","I422AP12","I444","I444P10","I444P12","I444A","I444AP10","I444AP12","NV12","RGBA","RGBX","BGRA","BGRX"];new Set(FA);Symbol.dispose;new Set(["f32","f32-planar","s16","s16-planar","s32","s32-planar","u8","u8-planar"]);Symbol.dispose;new Map,new Map;"function"===typeof SuppressedError&&SuppressedError;class hA{constructor(){this._connectedTrack=null,this._closingPromise=null,this._closed=!1,this._nominalBitrate=null}_ensureValidAdd(){if(!this._connectedTrack)throw new Error("Source is not connected to an output track.");if("canceled"===this._connectedTrack.output.state)throw new Error("Output has been canceled.");if("finalizing"===this._connectedTrack.output.state||"finalized"===this._connectedTrack.output.state)throw new Error("Output has been finalized.");if("pending"===this._connectedTrack.output.state)throw new Error("Output has not started.");if(this._closed)throw new Error("Source is closed.")}async _start(){}async _flushAndClose(mm){}close(){if(this._closingPromise)return;const mm=this._connectedTrack;if(!mm)throw new Error("Cannot call close without connecting the source to an output track.");if("pending"===mm.output.state)throw new Error("Cannot call close before output has been started.");this._closingPromise=(async()=>{await this._flushAndClose(!1),this._closed=!0,"finalizing"!==mm.output.state&&"finalized"!==mm.output.state&&mm.output._muxer.onTrackClose(mm)})()}async _flushOrWaitForOngoingClose(mm){return this._closingPromise??=(async()=>{await this._flushAndClose(mm),this._closed=!0})()}}class bA extends hA{constructor(mm){if(super(),!NU.includes(mm))throw new TypeError(`Invalid video codec \'${mm}\'. Must be one of: ${NU.join(", ")}.`);this._codec=mm}}const aA=(mm,Hm)=>{if(mm.metadata.hasOnlyKeyPackets&&"key"!==Hm.type)throw new Error("Cannot add non-key packets to a hasOnlyKeyPackets video track.")};class kA extends bA{constructor(mm){super(mm)}add(mm,Hm){if(!(mm instanceof AA))throw new TypeError("packet must be an EncodedPacket.");if(mm.isMetadataOnly)throw new TypeError("Metadata-only packets cannot be added.");if(void 0!==Hm&&(!Hm||"object"!==typeof Hm))throw new TypeError("meta, when provided, must be an object.");return this._ensureValidAdd(),aA(this._connectedTrack,mm),this._connectedTrack.output._muxer.addEncodedVideoPacket(this._connectedTrack,mm,Hm)}}class RA extends hA{constructor(mm){if(super(),!MU.includes(mm))throw new TypeError(`Invalid audio codec \'${mm}\'. Must be one of: ${MU.join(", ")}.`);this._codec=mm}}class lA extends hA{constructor(mm){if(super(),!KU.includes(mm))throw new TypeError(`Invalid subtitle codec \'${mm}\'. Must be one of: ${KU.join(", ")}.`);this._codec=mm}}class IA{get supportsVideoRotationMetadata(){return this.supportsVideoTransformationMetadata}getSupportedVideoCodecs(){return this.getSupportedCodecs().filter((mm=>NU.includes(mm)))}getSupportedAudioCodecs(){return this.getSupportedCodecs().filter((mm=>MU.includes(mm)))}getSupportedSubtitleCodecs(){return this.getSupportedCodecs().filter((mm=>KU.includes(mm)))}_codecUnsupportedHint(mm){return""}_isFragmentedIsobmff(){return!1}}class NA extends IA{constructor(){let mm=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{};if(!mm||"object"!==typeof mm)throw new TypeError("options must be an object.");if(void 0!==mm.fastStart&&![!1,"in-memory","reserve","fragmented"].includes(mm.fastStart))throw new TypeError("options.fastStart, when provided, must be false, \'in-memory\', \'reserve\', or \'fragmented\'.");if(void 0!==mm.minimumFragmentDuration&&(!lH(mm.minimumFragmentDuration)||mm.minimumFragmentDuration<0))throw new TypeError("options.minimumFragmentDuration, when provided, must be a non-negative number.");if(void 0!==mm.onFtyp&&"function"!==typeof mm.onFtyp)throw new TypeError("options.onFtyp, when provided, must be a function.");if(void 0!==mm.onMoov&&"function"!==typeof mm.onMoov)throw new TypeError("options.onMoov, when provided, must be a function.");if(void 0!==mm.onMdat&&"function"!==typeof mm.onMdat)throw new TypeError("options.onMdat, when provided, must be a function.");if(void 0!==mm.onMoof&&"function"!==typeof mm.onMoof)throw new TypeError("options.onMoof, when provided, must be a function.");if(void 0!==mm.metadataFormat&&!["mdir","mdta","udta","auto"].includes(mm.metadataFormat))throw new TypeError("options.metadataFormat, when provided, must be either \'auto\', \'mdir\', \'mdta\', or \'udta\'.");super(),this._options=mm}getSupportedTrackCounts(){const mm=2**32-1;return{video:{min:0,max:mm},audio:{min:0,max:mm},subtitle:{min:0,max:mm},total:{min:0,max:mm}}}get supportsVideoTransformationMetadata(){return!0}get supportsTimestampedMediaData(){return!0}get negativeTimestampSupport(){return"full"}_createMuxer(mm){return new Yx(mm,this)}_isFragmentedIsobmff(){return"fragmented"===this._options.fastStart}}class sA extends NA{constructor(mm){super(mm)}get _name(){return"MP4"}get fileExtension(){return".mp4"}get mimeType(){return"video/mp4"}getSupportedCodecs(){return[...NU,...pU,"pcm-s16","pcm-s16be","pcm-s24","pcm-s24be","pcm-s32","pcm-s32be","pcm-f32","pcm-f32be","pcm-f64","pcm-f64be",...KU]}_codecUnsupportedHint(mm){return(new MA).getSupportedCodecs().includes(mm)?" Switching to MOV will grant support for this codec.":""}}class pA extends NA{constructor(mm){super(mm)}get _name(){return"CMAF"}get fileExtension(){return".m4s"}get mimeType(){return"video/mp4"}getSupportedCodecs(){return[...NU,...pU,"pcm-s16","pcm-s16be","pcm-s24","pcm-s24be","pcm-s32","pcm-s32be","pcm-f32","pcm-f32be","pcm-f64","pcm-f64be",...KU]}}class MA extends NA{constructor(mm){super(mm)}get _name(){return"MOV"}get fileExtension(){return".mov"}get mimeType(){return"video/quicktime"}getSupportedCodecs(){return[...NU,...MU]}_codecUnsupportedHint(mm){return(new sA).getSupportedCodecs().includes(mm)?" Switching to MP4 will grant support for this codec.":""}}const KA=["video","audio","subtitle"];class QA{constructor(mm,Hm,Um,dm,xm){this.id=mm,this.output=Hm,this.type=Um,this.source=dm,this.metadata=xm}isVideoTrack(){return"video"===this.type}isAudioTrack(){return"audio"===this.type}isSubtitleTrack(){return"subtitle"===this.type}canBePairedWith(mm){if(!(mm instanceof QA))throw new TypeError("other must be an OutputTrack.");if(this===mm)return!1;const Hm=NH(this.metadata.group),Um=NH(mm.metadata.group);for(const dm of Hm){if(this.type!==mm.type&&Um.some((mm=>dm===mm)))return!0;if(Um.some((mm=>dm._pairedGroups.has(mm))))return!0}return!1}}class qA extends QA{constructor(mm,Hm,Um,dm){super(mm,Hm,"video",Um,dm)}}class cA extends QA{constructor(mm,Hm,Um,dm){super(mm,Hm,"audio",Um,dm)}}class vA extends QA{constructor(mm,Hm,Um,dm){super(mm,Hm,"subtitle",Um,dm)}}class XA{constructor(){this._pairedGroups=new Set}pairWith(mm){if(!(mm instanceof XA))throw new TypeError("other must be an OutputTrackGroup.");if(this===mm)throw new TypeError("Cannot pair a group with itself.");this._pairedGroups.add(mm),mm._pairedGroups.add(this)}}const tA=mm=>{if(!mm||"object"!==typeof mm)throw new TypeError("metadata must be an object.");if(void 0!==mm.languageCode&&(Hm=mm.languageCode,!hH.test(Hm)))throw new TypeError("metadata.languageCode, when provided, must be a three-letter, ISO 639-2/T language code.");var Hm;if(void 0!==mm.name&&"string"!==typeof mm.name)throw new TypeError("metadata.name, when provided, must be a string.");if(void 0!==mm.disposition&&(mm=>{if(!mm||"object"!==typeof mm)throw new TypeError("disposition must be an object.");if(void 0!==mm.default&&"boolean"!==typeof mm.default)throw new TypeError("disposition.default must be a boolean.");if(void 0!==mm.primary&&"boolean"!==typeof mm.primary)throw new TypeError("disposition.primary must be a boolean.");if(void 0!==mm.forced&&"boolean"!==typeof mm.forced)throw new TypeError("disposition.forced must be a boolean.");if(void 0!==mm.original&&"boolean"!==typeof mm.original)throw new TypeError("disposition.original must be a boolean.");if(void 0!==mm.commentary&&"boolean"!==typeof mm.commentary)throw new TypeError("disposition.commentary must be a boolean.");if(void 0!==mm.hearingImpaired&&"boolean"!==typeof mm.hearingImpaired)throw new TypeError("disposition.hearingImpaired must be a boolean.");if(void 0!==mm.visuallyImpaired&&"boolean"!==typeof mm.visuallyImpaired)throw new TypeError("disposition.visuallyImpaired must be a boolean.")})(mm.disposition),void 0!==mm.maximumPacketCount&&(!Number.isInteger(mm.maximumPacketCount)||mm.maximumPacketCount<0))throw new TypeError("metadata.maximumPacketCount, when provided, must be a non-negative integer.");if(void 0!==mm.bitrate&&(!Number.isFinite(mm.bitrate)||mm.bitrate<0))throw new TypeError("metadata.bitrate, when provided, must be a non-negative number.");if(void 0!==mm.averageBitrate&&(!Number.isFinite(mm.averageBitrate)||mm.averageBitrate<0))throw new TypeError("metadata.averageBitrate, when provided, must be a non-negative number.");if(void 0!==mm.group&&!(mm.group instanceof XA)&&(!Array.isArray(mm.group)||mm.group.some((mm=>!(mm instanceof XA)))))throw new TypeError("metadata.group, when provided, must be an OutputTrackGroup instance or an array of OutputTrackGroup instances.")};class jA extends sH{get target(){const mm="Output.target cannot be used when using PathedTarget with an async callback. Use the \'target\' event instead.";if(this._rootTargetPromise)throw new TypeError(mm);const Hm=this._getRootTarget();if(kH(Hm))throw new TypeError(mm);return Hm}constructor(mm){if(super(),this.state="pending",this.defaultTrackGroup=new XA,this.tracks=[],this._onFinalize=null,this._unfinalizedTargets=new Set,this._rootWriterPromise=null,this._startPromise=null,this._cancelPromise=null,this._finalizePromise=null,this._mutex=new AH,this._metadataTags={},this._rootTarget=null,this._rootTargetPromise=null,this._firstMediaStreamTimestamp=null,!mm||"object"!==typeof mm)throw new TypeError("options must be an object.");if(!(mm.format instanceof IA))throw new TypeError("options.format must be an OutputFormat.");if(!(mm.target instanceof ex||mm.target instanceof Vx))throw new TypeError("options.target must be a Target or a PathedTarget.");if(mm.target instanceof ex&&this._rememberTarget(mm.target),void 0!==mm.initTarget&&!(mm.initTarget instanceof ex)&&"function"!==typeof mm.initTarget)throw new Error("options.initTarget, when provided, must be a Target or a function that returns or resolves to a Target.");if(void 0!==mm.onFinalize&&"function"!==typeof mm.onFinalize)throw new TypeError("options.onFinalize, when provided, must be a function.");this.format=mm.format,this._target=mm.target,this._onFinalize=mm.onFinalize??null,this._initTarget=mm.initTarget??null,this._initTarget instanceof ex&&this._rememberTarget(this._initTarget),this._muxer=mm.format._createMuxer(this)}_getTargetValidated(mm){em(this._target instanceof Vx);const Hm=this._target.getTarget(mm),Um=mm=>{if(!(mm instanceof ex))throw new TypeError("getTarget must return a Target.");return mm};return kH(Hm)?Hm.then(Um):Um(Hm)}async _getTarget(mm){em(this._target instanceof Vx);const Hm=await this._getTargetValidated(mm);return this._emit("target",{target:Hm,request:mm,isRoot:mm.isRoot}),"canceled"===this.state?await Hm._close():this._rememberTarget(Hm),Hm}_rememberTarget(mm){this._unfinalizedTargets.add(mm),mm.on("finalized",(()=>this._unfinalizedTargets.delete(mm)),{once:!0})}async _getInitTarget(){if(em(null!==this._initTarget),this._initTarget instanceof ex)return this._initTarget;const mm=await this._initTarget();return"canceled"===this.state?await mm._close():this._rememberTarget(mm),mm}_hasInitTarget(){return null!==this._initTarget}_getRootTarget(){if(this._rootTarget)return this._rootTarget;if(this._rootTargetPromise)return this._rootTargetPromise;if(this._target instanceof ex)return this._emit("target",{target:this._target,request:null,isRoot:!0}),this._rootTarget=this._target,this._target;const mm={path:this._target.rootPath,isRoot:!0,mimeType:this.format.mimeType},Hm=this._getTargetValidated(mm),Um=Hm=>("canceled"===this.state?Hm._close():this._rememberTarget(Hm),this._emit("target",{target:Hm,request:mm,isRoot:!0}),this._rootTarget=Hm,Hm);return kH(Hm)?this._rootTargetPromise=Hm.then(Um):Um(Hm)}_getRootWriter(mm){return this._rootWriterPromise??=(async()=>{const Hm=await this._getRootTarget(),Um=new Tx(Hm,"boolean"===typeof mm?mm:mm(Hm));return Um.start(),Um})()}addVideoTrack(mm){let Hm=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{};if(!(mm instanceof bA))throw new TypeError("source must be a VideoSource.");if(tA(Hm),void 0!==Hm.rotation&&![0,90,180,270].includes(Hm.rotation))throw new TypeError(`Invalid video rotation: ${Hm.rotation}. Has to be 0, 90, 180 or 270.`);if(void 0!==Hm.flip&&"boolean"!==typeof Hm.flip)throw new TypeError("metadata.flip, when provided, must be a boolean.");if(void 0!==Hm.transformationMatrix&&(!Array.isArray(Hm.transformationMatrix)||9!==Hm.transformationMatrix.length||!Hm.transformationMatrix.every((mm=>Number.isFinite(mm)))))throw new TypeError("metadata.transformationMatrix, when provided, must be an array of 9 finite numbers.");if(void 0!==Hm.frameRate&&(!Number.isFinite(Hm.frameRate)||Hm.frameRate<=0))throw new TypeError(`Invalid video frame rate: ${Hm.frameRate}. Must be a positive number.`);if(void 0!==Hm.hasOnlyKeyPackets&&"boolean"!==typeof Hm.hasOnlyKeyPackets)throw new TypeError("metadata.hasOnlyKeyPackets, when provided, must be a boolean.");if(void 0!==Hm.canBeTransparent&&"boolean"!==typeof Hm.canBeTransparent)throw new TypeError("metadata.canBeTransparent, when provided, must be a boolean.");if(void 0!==Hm.decoderConfig&&JU({decoderConfig:Hm.decoderConfig},mm._codec),void 0!==Hm.primingPacket){if(!(Hm.primingPacket instanceof AA))throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");if(void 0===Hm.decoderConfig)throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")}const Um={...Hm};return Um.group??=this.defaultTrackGroup,this._addTrack(new qA(this.tracks.length+1,this,mm,Um))}addAudioTrack(mm){let Hm=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{};if(!(mm instanceof RA))throw new TypeError("source must be an AudioSource.");if(tA(Hm),void 0!==Hm.decoderConfig&&TU({decoderConfig:Hm.decoderConfig},mm._codec),void 0!==Hm.primingPacket){if(!(Hm.primingPacket instanceof AA))throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");if(void 0===Hm.decoderConfig)throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")}const Um={...Hm};return Um.group??=this.defaultTrackGroup,this._addTrack(new cA(this.tracks.length+1,this,mm,Um))}addSubtitleTrack(mm){let Hm=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{};if(!(mm instanceof lA))throw new TypeError("source must be a SubtitleSource.");tA(Hm);const Um={...Hm};return Um.group??=this.defaultTrackGroup,this._addTrack(new vA(this.tracks.length+1,this,mm,Um))}setMetadataTags(mm){if((mm=>{if(!mm||"object"!==typeof mm)throw new TypeError("tags must be an object.");if(void 0!==mm.title&&"string"!==typeof mm.title)throw new TypeError("tags.title, when provided, must be a string.");if(void 0!==mm.description&&"string"!==typeof mm.description)throw new TypeError("tags.description, when provided, must be a string.");if(void 0!==mm.artist&&"string"!==typeof mm.artist)throw new TypeError("tags.artist, when provided, must be a string.");if(void 0!==mm.album&&"string"!==typeof mm.album)throw new TypeError("tags.album, when provided, must be a string.");if(void 0!==mm.albumArtist&&"string"!==typeof mm.albumArtist)throw new TypeError("tags.albumArtist, when provided, must be a string.");if(void 0!==mm.trackNumber&&(!Number.isInteger(mm.trackNumber)||mm.trackNumber<=0))throw new TypeError("tags.trackNumber, when provided, must be a positive integer.");if(void 0!==mm.tracksTotal&&(!Number.isInteger(mm.tracksTotal)||mm.tracksTotal<=0))throw new TypeError("tags.tracksTotal, when provided, must be a positive integer.");if(void 0!==mm.discNumber&&(!Number.isInteger(mm.discNumber)||mm.discNumber<=0))throw new TypeError("tags.discNumber, when provided, must be a positive integer.");if(void 0!==mm.discsTotal&&(!Number.isInteger(mm.discsTotal)||mm.discsTotal<=0))throw new TypeError("tags.discsTotal, when provided, must be a positive integer.");if(void 0!==mm.genre&&"string"!==typeof mm.genre)throw new TypeError("tags.genre, when provided, must be a string.");if(void 0!==mm.date&&(!(mm.date instanceof Date)||Number.isNaN(mm.date.getTime())))throw new TypeError("tags.date, when provided, must be a valid Date.");if(void 0!==mm.beatsPerMinute&&(!Number.isInteger(mm.beatsPerMinute)||mm.beatsPerMinute<=0))throw new TypeError("tags.beatsPerMinute, when provided, must be a positive integer.");if(void 0!==mm.lyrics&&"string"!==typeof mm.lyrics)throw new TypeError("tags.lyrics, when provided, must be a string.");if(void 0!==mm.images){if(!Array.isArray(mm.images))throw new TypeError("tags.images, when provided, must be an array.");for(const Hm of mm.images){if(!Hm||"object"!==typeof Hm)throw new TypeError("Each image in tags.images must be an object.");if(!(Hm.data instanceof Uint8Array))throw new TypeError("Each image.data must be a Uint8Array.");if("string"!==typeof Hm.mimeType)throw new TypeError("Each image.mimeType must be a string.");if(!["coverFront","coverBack","unknown"].includes(Hm.kind))throw new TypeError("Each image.kind must be \'coverFront\', \'coverBack\', or \'unknown\'.")}}if(void 0!==mm.comment&&"string"!==typeof mm.comment)throw new TypeError("tags.comment, when provided, must be a string.");if(void 0!==mm.raw){if(!mm.raw||"object"!==typeof mm.raw)throw new TypeError("tags.raw, when provided, must be an object.");for(const Hm of Object.values(mm.raw))if(null!==Hm&&"string"!==typeof Hm&&(!Array.isArray(Hm)||!Hm.every((mm=>"string"===typeof mm)))&&!(Hm instanceof Uint8Array)&&!(Hm instanceof MH)&&!(Hm instanceof KH)&&!pH(Hm))throw new TypeError("Each value in tags.raw must be a string, string array, Uint8Array, RichImageData, AttachedFile, Record<string, string>, or null.")}})(mm),"pending"!==this.state)throw new Error("Cannot set metadata tags after output has been started or canceled.");this._metadataTags=mm}_addTrack(mm){if("pending"!==this.state)throw new Error("Cannot add track after output has been started or canceled.");if(mm.source._connectedTrack)throw new Error("Source is already used for a track.");const Hm=this.format.getSupportedTrackCounts(),Um=this.tracks.reduce(((Hm,Um)=>Hm+(Um.type===mm.type?1:0)),0),dm=Hm[mm.type].max;if(Um===dm)throw new Error(0===dm?`${this.format._name} does not support ${mm.type} tracks.`:`${this.format._name} does not support more than ${dm} ${mm.type} track`+(1===dm?"":"s")+".");const xm=Hm.total.max;if(this.tracks.length===xm)throw new Error(`${this.format._name} does not support more than ${xm} tracks`+(1===xm?"":"s")+" in total.");if(mm.isVideoTrack()){const Hm=this.format.getSupportedVideoCodecs();if(0===Hm.length)throw new Error(`${this.format._name} does not support video tracks.`+this.format._codecUnsupportedHint(mm.source._codec));if(!Hm.includes(mm.source._codec))throw new Error(`Codec \'${mm.source._codec}\' cannot be contained within ${this.format._name}. Supported video codecs are: ${Hm.map((mm=>`\'${mm}\'`)).join(", ")}.`+this.format._codecUnsupportedHint(mm.source._codec))}else if(mm.isAudioTrack()){const Hm=this.format.getSupportedAudioCodecs();if(0===Hm.length)throw new Error(`${this.format._name} does not support audio tracks.`+this.format._codecUnsupportedHint(mm.source._codec));if(!Hm.includes(mm.source._codec))throw new Error(`Codec \'${mm.source._codec}\' cannot be contained within ${this.format._name}. Supported audio codecs are: ${Hm.map((mm=>`\'${mm}\'`)).join(", ")}.`+this.format._codecUnsupportedHint(mm.source._codec))}else if(mm.isSubtitleTrack()){const Hm=this.format.getSupportedSubtitleCodecs();if(0===Hm.length)throw new Error(`${this.format._name} does not support subtitle tracks.`+this.format._codecUnsupportedHint(mm.source._codec));if(!Hm.includes(mm.source._codec))throw new Error(`Codec \'${mm.source._codec}\' cannot be contained within ${this.format._name}. Supported subtitle codecs are: ${Hm.map((mm=>`\'${mm}\'`)).join(", ")}.`+this.format._codecUnsupportedHint(mm.source._codec))}return this.tracks.push(mm),mm.source._connectedTrack=mm,mm}hasEnoughTracks(){const mm=this.format.getSupportedTrackCounts();for(const Um of KA){if(this.tracks.reduce(((mm,Hm)=>mm+(Hm.type===Um?1:0)),0)<mm[Um].min)return!1}const Hm=mm.total.min;return!(this.tracks.length<Hm)}async start(){const mm=this.format.getSupportedTrackCounts();for(const Um of KA){const Hm=this.tracks.reduce(((mm,Hm)=>mm+(Hm.type===Um?1:0)),0),dm=mm[Um].min;if(Hm<dm)throw new Error(dm===mm[Um].max?`${this.format._name} requires exactly ${dm} ${Um} track${1===dm?"":"s"}.`:`${this.format._name} requires at least ${dm} ${Um} track${1===dm?"":"s"}.`)}const Hm=mm.total.min;if(this.tracks.length<Hm)throw new Error(Hm===mm.total.max?`${this.format._name} requires exactly ${Hm} track`+(1===Hm?"":"s")+".":`${this.format._name} requires at least ${Hm} track`+(1===Hm?"":"s")+".");if("canceled"===this.state)throw new Error("Output has been canceled.");return this._startPromise?(CH._warn("Output has already been started."),this._startPromise):this._startPromise=(async()=>{this.state="started";const mm=this._mutex.acquire();try{await this._muxer.start();const mm=this.tracks.map((mm=>mm.source._start()));await Promise.all(mm)}finally{(await mm)()}})()}getMimeType(){return this._muxer.getMimeType()}async cancel(){return"canceled"===this.state?this._cancelPromise??void 0:"finalizing"!==this.state&&"finalized"!==this.state?this._cancelPromise=(async()=>{this.state="canceled";const mm=await this._mutex.acquire();try{const mm=this.tracks.map((mm=>mm.source._flushOrWaitForOngoingClose(!0)));await Promise.all(mm),await Promise.all([...this._unfinalizedTargets].map((mm=>mm._close()))),this._unfinalizedTargets.clear()}finally{mm()}})():void("finalized"===this.state&&CH._warn("Output has already been finalized."))}async finalize(){if("pending"===this.state)throw new Error("Cannot finalize before starting.");if("canceled"===this.state)throw new Error("Cannot finalize after canceling.");return this._finalizePromise?(CH._warn("Output has already been finalized."),this._finalizePromise):this._finalizePromise=(async()=>{this.state="finalizing";const mm=await this._mutex.acquire();try{const mm=this.tracks.map((mm=>mm.source._flushOrWaitForOngoingClose(!1)));if(await Promise.all(mm),await this._muxer.finalize(),this._rootWriterPromise){const mm=await this._rootWriterPromise;mm.finalized||(await mm.flush(),await mm.finalize())}this._onFinalize&&await this._onFinalize(),this.state="finalized"}catch(Hm){throw this.state="canceled",Hm}finally{await Promise.all([...this._unfinalizedTargets].map((mm=>mm._close().catch((()=>{}))))),this._unfinalizedTargets.clear(),mm()}})()}}class ZA{constructor(mm,Hm,Um,dm,xm){this.frameDurationS=Um,this.onFragment=xm,this.firstTimestampUs=void 0,this.lastTimestampUs=void 0,this.output=void 0,this.source=void 0,this.pending=void 0,this.chunkCount=0,this.boxes=[],this.addingTimestampUs=null,this.firstTimestampUs=Hm,this.lastTimestampUs=Hm;const Am=mm=>{this.boxes.push(mm)};this.output=new jA({format:new sA({fastStart:"fragmented",minimumFragmentDuration:dm,onFtyp:Am,onMoov:Am,onMoof:Am,onMdat:mm=>{Am(mm),this.fragmentDone()}}),target:new yx}),this.source=new kA(mm),this.output.addVideoTrack(this.source),this.pending=this.output.start()}get durationUs(){return this.lastTimestampUs-this.firstTimestampUs}add(mm,Hm){const Um=new Uint8Array(mm.byteLength);mm.copyTo(Um),this.addData(Um,mm.type,mm.timestamp,Hm)}addData(mm,Hm,Um,dm){const xm=new AA(mm,Hm,(Um-this.firstTimestampUs)/1e6,this.frameDurationS),Am=0===this.chunkCount++;this.lastTimestampUs=Math.max(this.lastTimestampUs,Um),this.pending=this.pending.then((()=>(this.addingTimestampUs=Um,this.source.add(xm,Am?{decoderConfig:dm}:void 0))))}async finish(){await this.pending,this.addingTimestampUs=null,await this.output.finalize()}fragmentDone(){var mm;const Hm=CA(this.boxes);this.boxes=[],this.onFragment({bytes:Hm,endUs:null!==(mm=this.addingTimestampUs)&&void 0!==mm?mm:this.lastTimestampUs+1e6*this.frameDurationS})}}function CA(mm){const Hm=new Uint8Array(mm.reduce(((mm,Hm)=>mm+Hm.byteLength),0));let Um=0;for(const dm of mm)Hm.set(dm,Um),Um+=dm.byteLength;return Hm}class nA{constructor(mm,Hm,Um,dm){this.plan=mm,this.emit=Um,this.onSlotsLow=dm,this.pending=[],this.pendingBytes=0,this.completeUntilUs=null,this.partStartUs=void 0,this.nextIndex=0,this.partStartUs=Hm}get partCount(){return this.nextIndex}addFragment(mm){let{bytes:Hm,endUs:Um}=mm;this.pendingBytes>0&&this.pendingBytes+Hm.byteLength>this.plan.maxBytes&&this.emitPending();let dm=0;for(;Hm.byteLength-dm>this.plan.maxBytes-this.pendingBytes;){const mm=this.plan.maxBytes-this.pendingBytes;this.hold(Hm.subarray(dm,dm+mm)),dm+=mm,this.emitPending()}this.hold(Hm.subarray(dm)),this.completeUntilUs=Um,Um-this.partStartUs>=1e3*this.plan.partDurationMs*.9&&this.emitPending()}finish(){this.pendingBytes>0&&this.emitPending()}hold(mm){this.pending.push(mm),this.pendingBytes+=mm.byteLength}emitPending(){var mm;const Hm=CA(this.pending);this.pending=[],this.pendingBytes=0,this.partStartUs=null!==(mm=this.completeUntilUs)&&void 0!==mm?mm:this.partStartUs,this.emit({index:this.nextIndex++,bytes:Hm,completeUntilUs:this.completeUntilUs}),this.nextIndex===this.plan.count-1&&this.onSlotsLow()}}class oA{constructor(mm,Hm,Um,dm){let xm=arguments.length>4&&void 0!==arguments[4]?arguments[4]:null,Dm=arguments.length>5&&void 0!==arguments[5]?arguments[5]:()=>{};this.segmentDurationMs=mm,this.partPlan=Hm,this.post=Um,this.onSegmentEncoded=dm,this.journal=xm,this.onMuxFailed=Dm,this.segment=null,this.decoderConfig=null,this.pendingCutUs=null,this.cutRequested=!1,this.keyFrameMissed=!1,this.clock=new Am,this.finishing=Promise.resolve(),this.nextJournalId=0}noteFrameArrival(mm){this.clock.noteArrival(mm)}recordingMs(mm){return this.clock.recordingMs(mm)}requestCut(){this.cutRequested=!0}needsKeyFrame(mm){const Hm=null===this.segment?0:(mm-this.segment.mp4.firstTimestampUs)/1e3;(this.cutRequested||null===this.pendingCutUs&&(null===this.segment||Hm>=this.segmentDurationMs))&&(this.pendingCutUs=mm);const Um=this.keyFrameMissed||this.pendingCutUs===mm;return this.cutRequested=!1,this.keyFrameMissed=!1,Um}onChunk(mm,Hm,Um){if(null!==Hm&&void 0!==Hm&&Hm.decoderConfig&&(this.decoderConfig=Hm.decoderConfig),null!==this.pendingCutUs&&mm.timestamp>=this.pendingCutUs){if("key"!==mm.type)return this.keyFrameMissed=!0,0;this.closeSegment(!0),this.segment=this.openSegment(mm.timestamp,Um),this.pendingCutUs=null}if(null===this.segment)return console.warn("Session replay chunk arrived with no open segment; dropping it."),0;const dm=this.segment;if(null===dm.journalHeader)return dm.mp4.add(mm,this.decoderConfig),mm.byteLength;const xm=new Uint8Array(mm.byteLength);return mm.copyTo(xm),dm.mp4.addData(xm,mm.type,mm.timestamp,this.decoderConfig),dm.chunkTimestampsUs.push(mm.timestamp),dm.unjournaled.push({recordingId:dm.journalHeader.recordingId,segmentId:dm.journalId,index:dm.chunkCount++,timestampUs:mm.timestamp,key:"key"===mm.type,data:xm}),performance.now()-dm.lastJournalMs>=250&&this.journalChunks(dm),mm.byteLength}openSegment(mm,Hm){const Um=this.nextJournalId++,dm=null!==this.journal&&null!==this.decoderConfig?{recordingId:this.journal.recordingId,segmentId:Um,containerCodec:Hm.containerCodec,codec:Hm.codec,width:Hm.width,height:Hm.height,fps:Hm.fps,decoderConfig:this.decoderConfig,firstTimestampUs:mm,epochOffsetMs:this.clock.epochOffsetMs}:null,xm=[],Am=new nA(this.partPlan,mm,(Am=>{this.postPart(Um,Hm,mm,Am,null===dm?null:xm)}),(()=>{var mm;(null===(mm=this.segment)||void 0===mm?void 0:mm.journalId)===Um&&this.requestCut()})),Dm=this.partPlan.keyframeIntervalMs/1e3*.9,Bm=new ZA(Hm.containerCodec,mm,1/Hm.fps,Dm,(mm=>{Am.addFragment(mm)}));return this.post({type:"videoSegmentOpened",journalId:Um}),{mp4:Bm,parts:Am,format:Hm,journalId:Um,journalHeader:dm,unjournaled:[],chunkTimestampsUs:xm,chunkCount:0,lastJournalMs:performance.now()}}postPart(mm,Hm,Um,dm,xm){const{width:Am,height:Dm,codec:Bm,fps:Pm}=Hm,{startMs:Lm}=function(mm,Hm,Um,dm){const xm=mm/1e3+Um;return{startMs:xm,endMs:xm+Hm/1e3+1e3/dm}}(Um,0,this.clock.epochOffsetMs,Pm),{completeUntilUs:Fm}=dm,hm=null===Fm?Lm:this.recordingMs(Fm),bm=dm.bytes.buffer,am=null===xm||null===Fm?null:function(mm,Hm){let Um=0,dm=mm.length;for(;Um<dm;){const xm=Um+dm>>1;mm[xm]<Hm?Um=xm+1:dm=xm}return Um}(xm,Fm);this.post({type:"videoPart",journalId:mm,index:dm.index,bytes:bm,meta:{startMs:Lm,endMs:hm,width:Am,height:Dm,codec:Bm},completeUntilUs:Fm,completeUntilIndex:am},[bm])}journalChunks(mm){const Hm=mm.journalHeader;null!==this.journal&&null!==Hm&&0!==mm.unjournaled.length&&(Hm.epochOffsetMs=this.clock.epochOffsetMs,this.journal.journal.appendVideo({...Hm},mm.unjournaled),mm.unjournaled=[],mm.lastJournalMs=performance.now())}closeSegment(mm){const Hm=this.segment;this.segment=null,this.pendingCutUs=null,null!==Hm&&(mm&&this.onSegmentEncoded(),this.journalChunks(Hm),this.finishing=this.finishing.then((async()=>{let mm=null;try{await Hm.mp4.finish()}catch(Um){mm=Um}Hm.parts.finish(),this.post({type:"videoSegmentClosed",journalId:Hm.journalId,parts:Hm.parts.partCount}),null!==mm&&(console.error("Failed to finish a session replay video segment.",mm),this.onMuxFailed(mm instanceof Error?mm.message:String(mm)))})).catch((mm=>{console.error("Failed to close a session replay video segment.",mm)})))}whenFinished(){return this.finishing}}function zA(mm,Hm){return null!==mm&&Hm>=mm}class JA{constructor(mm,Hm,Um,dm,xm){let Am=arguments.length>5&&void 0!==arguments[5]?arguments[5]:null;this.config=mm,this.cssSize=Um,this.post=dm,this.encoderPreference=xm,this.quality=void 0,this.limiter=void 0,this.segmenter=void 0,this.scaler=new Tm,this.still=void 0,this.scalerFailed=!1,this.backingSize=null,this.active=null,this.operations=Promise.resolve(),this.suspended=!1,this.hidden=!1,this.unavailable=!1,this.firstViableCandidate=0,this.encoderFailures=0,this.refusedFrames=0,this.rebuildDueMs=null,this.fpsRebuildDueMs=null,this.backpressureDropsSinceHealth=0,this.captureFps=void 0,this.lastKeyframeUs=-1/0,this.capturePaused=!1,this.stats=void 0,this.statsWindowStartMs=performance.now(),this.quality=new Xm(function(mm){const Hm=qm.map((Hm=>cm(mm,Hm)));let Um=Hm.length-1;for(;Um>0&&Hm[Um].maxFps===Hm[Um-1].maxFps&&Hm[Um].maxMacroblocks===Hm[Um-1].maxMacroblocks;)Um--;return Um}(mm)),this.limiter=new nm(mm.maxFps),this.captureFps=mm.maxFps,this.segmenter=new oA(mm.segmentDurationMs,Hm,dm,(()=>{this.encoderFailures=0}),Am,(mm=>{this.stopVideo(`Muxer failed: ${mm}`)})),this.still=new am(dm),this.stats=this.emptyStats()}handleFrame(mm,Hm,Um){const dm=performance.now();try{this.stats.deliveredFrames++;const xm=mm.timestamp/1e3;if(this.segmenter.noteFrameArrival(xm),this.unavailable||this.hidden||this.suspended)return;if(!this.limiter.shouldKeep(xm))return void this.stats.droppedForFpsCap++;if(this.still.offer(mm,this.segmenter.recordingMs(mm.timestamp)),null===Um)return void(this.capturePaused||(this.capturePaused=!0,this.flushSegment()));if(this.capturePaused=!1,this.noteBackingSize(Hm),this.noteCaptureFps(Um,dm),null===this.active)return void this.exclusive((()=>this.configureEncoder()));if(zA(this.rebuildDueMs,dm)||zA(this.fpsRebuildDueMs,dm)){if(this.rebuildChangesEncoder(this.active))return void this.rebuild();this.rebuildDueMs=zA(this.rebuildDueMs,dm)?null:this.rebuildDueMs,this.fpsRebuildDueMs=zA(this.fpsRebuildDueMs,dm)?null:this.fpsRebuildDueMs}if(this.active.encoder.encodeQueueSize>=3)return this.stats.droppedForBackpressure++,void this.backpressureDropsSinceHealth++;this.encode(this.active,mm)}finally{mm.close();const Hm=performance.now()-dm;this.stats.workerBusyMs+=Hm,this.stats.maxWorkerTaskMs=Math.max(this.stats.maxWorkerTaskMs,Hm),this.maybePostStats(dm)}}resize(mm){0!==mm.width&&0!==mm.height&&(this.cssSize=mm,this.scheduleRebuildIfSizeChanged())}updateHealth(mm,Hm){if(this.hidden)return void(this.backpressureDropsSinceHealth=0);const Um=this.quality.getLevelIndex(),dm=this.levelLimits().maxMacroblocks,xm=this.quality.update({nowMs:performance.now(),encoderBackpressureDrops:this.backpressureDropsSinceHealth,gameFps:mm,pingMs:Hm});if(this.backpressureDropsSinceHealth=0,xm){const{maxFps:mm,maxMacroblocks:Hm}=this.levelLimits();this.post({type:"qualityChanged",level:this.quality.getLevelIndex(),maxFps:mm,reason:this.quality.getLastChangeReason()}),this.limiter.setMaxFps(mm),this.quality.getLevelIndex()<Um?this.rebuildDueMs=performance.now()+2e3:(null===this.active||Hm!==dm||mm<this.active.fps)&&(this.rebuildDueMs=performance.now())}}setHidden(mm){return this.hidden=mm,mm?this.exclusive((async()=>{await this.drainAndCloseSegment(),this.closeEncoder()})):(this.limiter.reset(),this.quality.restartWarmUp(),Promise.resolve())}cutAtNextFrame(){this.segmenter.requestCut()}gameJoined(){this.cutAtNextFrame(),this.quality.restartWarmUp()}flushSegment(){return this.exclusive((()=>this.drainAndCloseSegment()))}exclusive(mm){this.suspended=!0;const Hm=this.operations.then(mm).catch((mm=>{console.error("Session replay encoder operation failed.",mm)})).finally((()=>{this.operations===Hm&&(this.suspended=!1)}));return this.operations=Hm,Hm}rebuild(){return this.exclusive((async()=>{await this.drainAndCloseSegment(),this.closeEncoder(),await this.configureEncoder()}))}closeEncoder(){var mm;null===(mm=this.active)||void 0===mm||mm.encoder.close(),this.active=null}async drainAndCloseSegment(){const mm=this.active;null===mm||await async function(mm,Hm){let Um;const dm=new Promise((mm=>{Um=setTimeout((()=>{mm(!1)}),Hm)}));try{return await Promise.race([mm.then((()=>!0)),dm])}finally{clearTimeout(Um)}}(mm.encoder.flush(),5e3)?this.segmenter.closeSegment(!0):this.failEncoder(mm,"flush timed out")}encode(mm,Hm){const Um=this.segmenter.needsKeyFrame(Hm.timestamp)||Hm.timestamp-this.lastKeyframeUs>=1e3*this.config.keyframeIntervalMs;Um&&(this.lastKeyframeUs=Hm.timestamp);const dm=this.scaleToEncoder(mm,Hm);try{mm.encoder.encode(dm,{keyFrame:Um})}catch(xm){return void(xm instanceof DOMException&&("InvalidStateError"===xm.name||"EncodingError"===xm.name)?this.failEncoder(mm,xm.message):++this.refusedFrames>=30?this.failEncoder(mm,`refused 30 frames in a row: ${String(xm)}`):1===this.refusedFrames&&console.warn("Session replay dropped a frame its encoder refused.",xm))}finally{dm!==Hm&&dm.close()}this.refusedFrames=0,this.stats.encodedFrames++}scaleToEncoder(mm,Hm){let Um=Hm;if(!this.scalerFailed)try{Um=this.scaler.scale(Hm,mm.size)}catch(dm){this.scalerFailed=!0,console.warn("Session replay frame scaling failed; encoding frames at the canvas size.",dm)}return Um.displayWidth===mm.size.width&&Um.displayHeight===mm.size.height||(mm.sentMismatchedFrame=!0),Um}onEncoderOutput(mm,Hm,Um){const dm=performance.now();this.stats.encodedBytes+=this.segmenter.onChunk(mm,Hm,{containerCodec:Um.candidate.containerCodec,codec:Um.candidate.config.codec,width:Um.size.width,height:Um.size.height,fps:Um.fps}),this.stats.workerBusyMs+=performance.now()-dm}noteBackingSize(mm){null!==this.backingSize&&tm(this.backingSize,mm)||(this.backingSize=mm,this.scheduleRebuildIfSizeChanged())}noteCaptureFps(mm,Hm){this.captureFps=mm,null!==this.active&&Math.abs(this.encodeFps()-this.active.fps)>Math.max(1,.3*this.active.fps)?this.fpsRebuildDueMs??=Hm+2e3:this.fpsRebuildDueMs=null}rebuildChangesEncoder(mm){return!tm(mm.size,this.targetSize())||mm.maxMacroblocks!==this.levelLimits().maxMacroblocks||mm.fps!==this.encodeFps()}targetSize(){var mm;return function(mm,Hm,Um){const dm=Hm.width*Hm.height<mm.width*mm.height?Hm:mm;let xm=jm(Math.max(dm.width,64)),Am=jm(Math.max(dm.height,64));if(Zm({width:xm,height:Am})>Um){const mm=xm,Hm=Am;for(xm=jm(xm*Math.sqrt(16*Um*16/(xm*Am))),Am=jm(xm*Hm/mm);Zm({width:xm,height:Am})>Um;)xm-=2,Am=jm(xm*Hm/mm)}return{width:xm,height:Am}}(this.cssSize,null!==(mm=this.backingSize)&&void 0!==mm?mm:this.cssSize,this.levelLimits().maxMacroblocks)}scheduleRebuildIfSizeChanged(){null===this.active||tm(this.active.size,this.targetSize())||(this.rebuildDueMs=performance.now()+500)}async configureEncoder(){if(this.unavailable)return;const mm=performance.now(),Hm=this.encodeFps(),Um=this.targetSize(),{maxMacroblocks:dm}=this.levelLimits(),xm=dm/this.config.maxMacroblocks,Am=function(mm){const Hm={width:mm.width,height:mm.height,bitrate:mm.bitrate,framerate:mm.maxFps},Um=[],dm=[mm.preferSoftware?"prefer-software":"prefer-hardware","no-preference"],xm=mm.preferQualityLatency?um:Jm;for(const Am of dm)for(const mm of om)for(const dm of zm)for(const Dm of xm)Um.push({config:{...Hm,codec:mm,hardwareAcceleration:Am,bitrateMode:dm,latencyMode:Dm,avc:{format:"avc"}},containerCodec:"avc"});return Um.push({config:{...Hm,codec:"vp09.00.10.08",hardwareAcceleration:"no-preference",bitrateMode:"variable",latencyMode:"realtime"},containerCodec:"vp9"}),Um}({...Um,bitrate:Math.round(Cm(this.config,Um,xm)*Hm/this.config.maxFps),maxFps:Hm,...this.encoderPreference});let Dm=null,Bm=0;for(let hm=this.firstViableCandidate;hm<Am.length&&null===Dm;hm++){const mm=await VideoEncoder.isConfigSupported(Am[hm].config).catch((mm=>(console.warn("VideoEncoder.isConfigSupported threw.",Am[hm].config,mm),null)));null!==mm&&void 0!==mm&&mm.supported&&(Dm=Am[hm],Bm=hm,this.firstViableCandidate=hm)}if(null===Dm)return void this.markUnavailable(`No supported encoder config at ${Um.width}x${Um.height}`);const Pm=new VideoEncoder({output:(mm,Hm)=>{this.onEncoderOutput(mm,Hm,Lm)},error:mm=>{this.failEncoder(Lm,mm.message)}}),Lm={encoder:Pm,candidates:Am,candidateIndex:Bm,candidate:Dm,size:Um,fps:Hm,maxMacroblocks:dm,sentMismatchedFrame:!1};this.active=Lm,this.refusedFrames=0,this.limiter.setMaxFps(this.levelLimits().maxFps),this.rebuildDueMs=zA(this.rebuildDueMs,mm)?null:this.rebuildDueMs,this.fpsRebuildDueMs=null,this.lastKeyframeUs=-1/0;try{Pm.configure(Dm.config)}catch(Fm){return void this.failEncoder(Lm,Fm instanceof Error?Fm.message:String(Fm))}this.scheduleRebuildIfSizeChanged()}levelLimits(){return cm(this.config,this.quality.getLevel())}encodeFps(){return Math.max(1,Math.min(this.levelLimits().maxFps,Math.round(this.captureFps)))}failEncoder(mm,Hm){console.error("Session replay encoder failed.",mm.candidate.config,Hm),this.active===mm&&(this.active=null,"closed"!==mm.encoder.state&&mm.encoder.close(),this.segmenter.closeSegment(!1),this.encoderFailures++,this.firstViableCandidate=function(mm,Hm,Um){var dm;let xm=arguments.length>3&&void 0!==arguments[3]&&arguments[3];const Am=null===(dm=mm[Hm])||void 0===dm?void 0:dm.config.hardwareAcceleration;if(!("prefer-hardware"===Am&&Um||"no-preference"!==Am&&xm))return Hm+1;for(let Dm=Hm+1;Dm<mm.length;Dm++)if(mm[Dm].config.hardwareAcceleration!==Am)return Dm;return mm.length}(mm.candidates,mm.candidateIndex,mm.sentMismatchedFrame,3===this.encoderFailures),this.encoderFailures>=4&&this.markUnavailable(`Encoder failed ${this.encoderFailures} times: ${Hm}`))}stopVideo(mm){if(this.unavailable)return;const Hm=this.active;this.active=null,null!==Hm&&"closed"!==Hm.encoder.state&&Hm.encoder.close(),this.segmenter.closeSegment(!1),this.markUnavailable(mm)}markUnavailable(mm){console.warn(`Session replay video stopped: ${mm}`),this.unavailable=!0,this.segmenter.whenFinished().then((()=>{this.post({type:"videoUnavailable",reason:mm})}))}maybePostStats(mm){var Hm,Um,dm,xm;const Am=mm-this.statsWindowStartMs;if(Am<5e3)return;const Dm=this.active;this.post({type:"stats",stats:{...this.stats,windowMs:Am,qualityLevel:this.quality.getLevelIndex(),codec:null!==(Hm=null===Dm||void 0===Dm?void 0:Dm.candidate.config.codec)&&void 0!==Hm?Hm:null,hardwareAcceleration:null!==(Um=null===Dm||void 0===Dm?void 0:Dm.candidate.config.hardwareAcceleration)&&void 0!==Um?Um:null,encodeWidth:null!==(dm=null===Dm||void 0===Dm?void 0:Dm.size.width)&&void 0!==dm?dm:0,encodeHeight:null!==(xm=null===Dm||void 0===Dm?void 0:Dm.size.height)&&void 0!==xm?xm:0}}),this.stats=this.emptyStats(),this.statsWindowStartMs=mm}emptyStats(){return{windowMs:0,deliveredFrames:0,encodedFrames:0,droppedForFpsCap:0,droppedForBackpressure:0,workerBusyMs:0,maxWorkerTaskMs:0,encodedBytes:0,qualityLevel:0,codec:null,hardwareAcceleration:null,encodeWidth:0,encodeHeight:0}}}let uA=null,TA=null,eA=0;function SA(mm){let Hm=arguments.length>1&&void 0!==arguments[1]?arguments[1]:[];self.postMessage(mm,{transfer:Hm})}self.onmessage=mm=>{const Hm=mm.data;if("stillsInit"!==Hm.type)if(null===TA)switch(Hm.type){case"init":uA=new JA(Hm.videoConfig,Hm.partPlan,Hm.cssSize,SA,Hm.encoderPreference,Hm.journalRecordingId&&Km.supported?{recordingId:Hm.journalRecordingId,journal:new Km}:null);break;case"frame":if(null===uA){console.warn("Session replay video worker got a frame before its pipeline started"),Hm.image.close();break}!function(mm,Hm,Um,dm,xm){if(Hm instanceof VideoFrame)return void mm.handleFrame(Hm,dm,xm);let Am;try{Am=new VideoFrame(Hm,{timestamp:Um})}catch(Dm){return 0===eA++&&console.warn("Session replay couldn\'t make a video frame of a canvas bitmap; skipping frames until it can.",Dm),void(30===eA&&mm.stopVideo(`Bitmap frames keep failing: ${Dm instanceof Error?Dm.message:String(Dm)}`))}finally{Hm.close()}eA=0,mm.handleFrame(Am,dm,xm)}(uA,Hm.image,Hm.timestampUs,Hm.OF,Hm.captureFps);break;case"resize":uA.resize(Hm.cssSize);break;case"health":uA.updateHealth(Hm.gameFps,Hm.pingMs);break;case"hidden":uA.setHidden(Hm.hidden);break;case"flush":uA.flushSegment();break;case"cut":uA.cutAtNextFrame();break;case"gameJoined":uA.gameJoined()}else!function(mm,Hm){switch(Hm.type){case"frame":Hm.image instanceof ImageBitmap?mm.handleFrame(Hm.image,Hm.timestampUs,Hm.captureFps):Hm.image.close();break;case"hidden":mm.setHidden(Hm.hidden);break;case"flush":case"cut":case"gameJoined":mm.flush()}}(TA,Hm);else TA=new Rm(Hm.plan,SA)}})();', "Worker", void 0, Um.p + "sessionReplayVideo.worker.b9077b22.worker.js")
     }
 
-    function Hd(ww) {
-      return Math.max(2, 2 * Math.floor(ww / 2))
+    function hH(mm) {
+      return Math.max(2, 2 * Math.floor(mm / 2))
     }
 
-    function bd(ww) {
-      return Math.ceil(ww.width / 16) * Math.ceil(ww.height / 16)
+    function bH(mm) {
+      return Math.ceil(mm.width / 16) * Math.ceil(mm.height / 16)
     }
-    class md {
-      constructor(ww) {
-        this.intervalMs = void 0, this.nextDueMs = -1 / 0, this.intervalMs = 1e3 / ww
+    class aH {
+      constructor(mm) {
+        this.intervalMs = void 0, this.nextDueMs = -1 / 0, this.intervalMs = 1e3 / mm
       }
-      setMaxFps(ww) {
-        const dw = 1e3 / ww;
-        this.nextDueMs += dw - this.intervalMs, this.intervalMs = dw
+      setMaxFps(mm) {
+        const Hm = 1e3 / mm;
+        this.nextDueMs += Hm - this.intervalMs, this.intervalMs = Hm
       }
-      shouldKeep(ww) {
-        return !(ww < this.nextDueMs - .25 * this.intervalMs) && (this.nextDueMs = ww - this.nextDueMs > this.intervalMs ? ww + this.intervalMs : this.nextDueMs + this.intervalMs, !0)
+      shouldKeep(mm) {
+        return !(mm < this.nextDueMs - .25 * this.intervalMs) && (this.nextDueMs = mm - this.nextDueMs > this.intervalMs ? mm + this.intervalMs : this.nextDueMs + this.intervalMs, !0)
       }
       reset() {
         this.nextDueMs = -1 / 0
       }
     }
-    class Dd {
-      constructor(ww, dw, xw) {
-        this.budgetMsPerSecond = ww, this.minFps = dw, this.smoothedCostMs = xw
+    class kH {
+      constructor(mm, Hm, Um) {
+        this.budgetMsPerSecond = mm, this.minFps = Hm, this.smoothedCostMs = Um
       }
       get averageCostMs() {
         return this.smoothedCostMs
@@ -961,38 +961,38 @@ export const modules = {
       get paused() {
         return this.smoothedCostMs > Math.min(16, this.budgetMsPerSecond / this.minFps)
       }
-      record(ww) {
-        const dw = this.paused ? .5 : .05;
-        this.smoothedCostMs += (ww - this.smoothedCostMs) * dw
+      record(mm) {
+        const Hm = this.paused ? .5 : .05;
+        this.smoothedCostMs += (mm - this.smoothedCostMs) * Hm
       }
-      maxFps(ww) {
-        return this.paused ? .1 : Math.min(ww, this.budgetMsPerSecond / this.smoothedCostMs)
+      maxFps(mm) {
+        return this.paused ? .1 : Math.min(mm, this.budgetMsPerSecond / this.smoothedCostMs)
       }
     }
-    class Yd {
+    class RH {
       static isSupported() {
-        const ww = globalThis.CanvasCaptureMediaStream;
-        return ("undefined" !== typeof CanvasCaptureMediaStreamTrack && "requestFrame" in CanvasCaptureMediaStreamTrack.prototype || void 0 !== ww && "requestFrame" in ww.prototype) && "function" === typeof HTMLCanvasElement.prototype.captureStream && "requestVideoFrameCallback" in HTMLVideoElement.prototype
+        const mm = globalThis.CanvasCaptureMediaStream;
+        return ("undefined" !== typeof CanvasCaptureMediaStreamTrack && "requestFrame" in CanvasCaptureMediaStreamTrack.prototype || void 0 !== mm && "requestFrame" in mm.prototype) && "function" === typeof HTMLCanvasElement.prototype.captureStream && "requestVideoFrameCallback" in HTMLVideoElement.prototype
       }
-      constructor(ww, dw, xw) {
-        this.onFrame = dw, this.stream = void 0, this.requester = void 0, this.video = document.createElement("video"), this.closed = !1, this.onVideoFrame = () => {
+      constructor(mm, Hm, Um) {
+        this.onFrame = Hm, this.stream = void 0, this.requester = void 0, this.video = document.createElement("video"), this.closed = !1, this.onVideoFrame = () => {
           this.closed || (this.onFrame(this.video), this.video.requestVideoFrameCallback(this.onVideoFrame))
-        }, this.stream = ww.captureStream(0);
-        const sw = this.stream.getVideoTracks()[0];
-        this.requester = "requestFrame" in sw ? sw : this.stream, this.video.muted = !0, this.video.playsInline = !0, this.video.srcObject = this.stream, this.video.play().catch(xw), this.video.requestVideoFrameCallback(this.onVideoFrame)
+        }, this.stream = mm.captureStream(0);
+        const dm = this.stream.getVideoTracks()[0];
+        this.requester = "requestFrame" in dm ? dm : this.stream, this.video.muted = !0, this.video.playsInline = !0, this.video.srcObject = this.stream, this.video.play().catch(Um), this.video.requestVideoFrameCallback(this.onVideoFrame)
       }
       request() {
         this.requester.requestFrame()
       }
       close() {
         this.closed = !0;
-        for (const ww of this.stream.getTracks()) ww.stop();
+        for (const mm of this.stream.getTracks()) mm.stop();
         this.video.srcObject = null
       }
     }
-    class td {
-      constructor(ww, dw, xw, sw, Kw) {
-        this.worker = ww, this.grab = sw, this.events = Kw, this.render = null, this.stream = null, this.frameLimiter = void 0, this.budget = void 0, this.wantedFps = void 0, this.captureFps = void 0, this.failedGrabs = 0, this.unrecoverableGrabFailures = 0, this.pendingGrab = null, this.loggedPause = !1, this.paused = !1, this.budgetMsPerSecond = void 0, this.frameCostFloorMs = void 0, this.budgetMsPerSecond = xw.msPerSecond, this.frameCostFloorMs = xw.frameCostFloorMs, this.budget = new Dd(this.budgetMsPerSecond, 1, this.frameCostFloorMs), this.wantedFps = dw, this.captureFps = this.budgetedFps(), this.frameLimiter = new md(this.captureFps)
+    class lH {
+      constructor(mm, Hm, Um, dm, xm) {
+        this.worker = mm, this.grab = dm, this.events = xm, this.render = null, this.stream = null, this.frameLimiter = void 0, this.budget = void 0, this.wantedFps = void 0, this.captureFps = void 0, this.failedGrabs = 0, this.unrecoverableGrabFailures = 0, this.pendingGrab = null, this.loggedPause = !1, this.paused = !1, this.budgetMsPerSecond = void 0, this.frameCostFloorMs = void 0, this.budgetMsPerSecond = Um.msPerSecond, this.frameCostFloorMs = Um.frameCostFloorMs, this.budget = new kH(this.budgetMsPerSecond, 1, this.frameCostFloorMs), this.wantedFps = Hm, this.captureFps = this.budgetedFps(), this.frameLimiter = new aH(this.captureFps)
       }
       get frameCost() {
         return {
@@ -1001,153 +1001,153 @@ export const modules = {
           grabPath: this.grab.path
         }
       }
-      start(ww) {
-        if (this.stop(), this.render = ww, "stream" === this.grab.path) {
-          const dw = new Yd(ww.canvas, (ww => {
-            this.onStreamFrame(ww)
-          }), (ww => {
-            this.stream === dw && (this.stop(), this.events.unavailable(`the canvas capture stream didn't play: ${ww instanceof Error?ww.message:String(ww)}`))
+      start(mm) {
+        if (this.stop(), this.render = mm, "stream" === this.grab.path) {
+          const Hm = new RH(mm.canvas, (mm => {
+            this.onStreamFrame(mm)
+          }), (mm => {
+            this.stream === Hm && (this.stop(), this.events.unavailable(`the canvas capture stream didn't play: ${mm instanceof Error?mm.message:String(mm)}`))
           }));
-          this.stream = dw
+          this.stream = Hm
         }
       }
       stop() {
-        var ww;
-        this.render = null, this.pendingGrab = null, null === (ww = this.stream) || void 0 === ww || ww.close(), this.stream = null
+        var mm;
+        this.render = null, this.pendingGrab = null, null === (mm = this.stream) || void 0 === mm || mm.close(), this.stream = null
       }
-      setMaxFps(ww) {
-        this.wantedFps = ww, this.applyFps()
+      setMaxFps(mm) {
+        this.wantedFps = mm, this.applyFps()
       }
       onAfterRender() {
-        const ww = performance.timeOrigin + performance.now(),
-          dw = this.render;
-        if (null === dw) return;
-        const xw = performance.now();
+        const mm = performance.timeOrigin + performance.now(),
+          Hm = this.render;
+        if (null === Hm) return;
+        const Um = performance.now();
         if (null !== this.pendingGrab) {
-          if (xw - this.pendingGrab.startMs < 1e3) return;
+          if (Um - this.pendingGrab.startMs < 1e3) return;
           return this.pendingGrab = null, void this.grabFailed(new Error("A canvas grab didn't settle within a second"))
         }
-        if (!this.frameLimiter.shouldKeep(ww)) return;
-        const sw = {
-          startMs: xw,
-          timestampUs: Math.round(1e3 * ww),
-          TO: {
-            width: dw.canvas.width,
-            height: dw.canvas.height
+        if (!this.frameLimiter.shouldKeep(mm)) return;
+        const dm = {
+          startMs: Um,
+          timestampUs: Math.round(1e3 * mm),
+          OF: {
+            width: Hm.canvas.width,
+            height: Hm.canvas.height
           },
           syncMs: 0,
           paused: this.paused
         };
-        null !== this.stream ? this.requestStreamFrame(this.stream, sw) : "bitmap" === this.grab.path ? this.grabBitmap(dw.canvas, sw) : this.grabVideoFrame(dw.canvas, sw)
+        null !== this.stream ? this.requestStreamFrame(this.stream, dm) : "bitmap" === this.grab.path ? this.grabBitmap(Hm.canvas, dm) : this.grabVideoFrame(Hm.canvas, dm)
       }
-      requestStreamFrame(ww, dw) {
-        this.pendingGrab = dw;
+      requestStreamFrame(mm, Hm) {
+        this.pendingGrab = Hm;
         try {
-          ww.request()
-        } catch (xw) {
-          return this.pendingGrab = null, void this.grabFailed(xw)
+          mm.request()
+        } catch (Um) {
+          return this.pendingGrab = null, void this.grabFailed(Um)
         }
-        dw.syncMs = performance.now() - dw.startMs
+        Hm.syncMs = performance.now() - Hm.startMs
       }
-      grabVideoFrame(ww, dw) {
-        let xw;
+      grabVideoFrame(mm, Hm) {
+        let Um;
         try {
-          xw = new VideoFrame(ww, {
-            timestamp: dw.timestampUs
+          Um = new VideoFrame(mm, {
+            timestamp: Hm.timestampUs
           })
-        } catch (sw) {
-          return void this.grabFailed(sw)
+        } catch (dm) {
+          return void this.grabFailed(dm)
         }
-        this.deliver(xw, dw), this.recordCost(Math.max(2 * (performance.now() - dw.startMs), this.frameCostFloorMs))
+        this.deliver(Um, Hm), this.recordCost(Math.max(2 * (performance.now() - Hm.startMs), this.frameCostFloorMs))
       }
-      grabBitmap(ww, dw) {
-        const xw = this.grab.cssSize(),
-          sw = function(ww, dw, xw) {
-            const sw = dw.width * dw.height < ww.width * ww.height ? dw : ww;
-            let Kw = Hd(Math.max(sw.width, 64)),
-              ow = Hd(Math.max(sw.height, 64));
-            if (bd({
-                width: Kw,
-                height: ow
-              }) > xw) {
-              const ww = Kw,
-                dw = ow;
-              for (Kw = Hd(Kw * Math.sqrt(16 * xw * 16 / (Kw * ow))), ow = Hd(Kw * dw / ww); bd({
-                  width: Kw,
-                  height: ow
-                }) > xw;) Kw -= 2, ow = Hd(Kw * dw / ww)
+      grabBitmap(mm, Hm) {
+        const Um = this.grab.cssSize(),
+          dm = function(mm, Hm, Um) {
+            const dm = Hm.width * Hm.height < mm.width * mm.height ? Hm : mm;
+            let xm = hH(Math.max(dm.width, 64)),
+              Am = hH(Math.max(dm.height, 64));
+            if (bH({
+                width: xm,
+                height: Am
+              }) > Um) {
+              const mm = xm,
+                Hm = Am;
+              for (xm = hH(xm * Math.sqrt(16 * Um * 16 / (xm * Am))), Am = hH(xm * Hm / mm); bH({
+                  width: xm,
+                  height: Am
+                }) > Um;) xm -= 2, Am = hH(xm * Hm / mm)
             }
             return {
-              width: Kw,
-              height: ow
+              width: xm,
+              height: Am
             }
-          }(0 === xw.width ? dw.TO : xw, dw.TO, this.grab.maxMacroblocks);
-        this.pendingGrab = dw, createImageBitmap(ww, {
-          resizeWidth: sw.width,
-          resizeHeight: sw.height,
+          }(0 === Um.width ? Hm.OF : Um, Hm.OF, this.grab.maxMacroblocks);
+        this.pendingGrab = Hm, createImageBitmap(mm, {
+          resizeWidth: dm.width,
+          resizeHeight: dm.height,
           resizeQuality: "low"
-        }).then((ww => {
-          this.pendingGrab === dw ? (this.pendingGrab = null, this.deliverMeasured(ww, dw)) : ww.close()
-        }), (ww => {
-          this.pendingGrab === dw && (this.pendingGrab = null, this.grabFailed(ww))
-        })), dw.syncMs = performance.now() - dw.startMs
+        }).then((mm => {
+          this.pendingGrab === Hm ? (this.pendingGrab = null, this.deliverMeasured(mm, Hm)) : mm.close()
+        }), (mm => {
+          this.pendingGrab === Hm && (this.pendingGrab = null, this.grabFailed(mm))
+        })), Hm.syncMs = performance.now() - Hm.startMs
       }
-      onStreamFrame(ww) {
-        const dw = this.pendingGrab;
-        if (null === dw) return;
+      onStreamFrame(mm) {
+        const Hm = this.pendingGrab;
+        if (null === Hm) return;
         this.pendingGrab = null;
-        const xw = performance.now();
-        let sw;
+        const Um = performance.now();
+        let dm;
         try {
-          sw = new VideoFrame(ww, {
-            timestamp: dw.timestampUs
+          dm = new VideoFrame(mm, {
+            timestamp: Hm.timestampUs
           })
-        } catch (Kw) {
-          return void this.grabFailed(Kw)
+        } catch (xm) {
+          return void this.grabFailed(xm)
         }
-        dw.syncMs += performance.now() - xw, this.deliverMeasured(sw, dw)
+        Hm.syncMs += performance.now() - Um, this.deliverMeasured(dm, Hm)
       }
-      deliverMeasured(ww, dw) {
-        const xw = performance.now();
-        this.deliver(ww, dw), this.recordCost(Math.max(dw.syncMs + performance.now() - xw, this.frameCostFloorMs))
+      deliverMeasured(mm, Hm) {
+        const Um = performance.now();
+        this.deliver(mm, Hm), this.recordCost(Math.max(Hm.syncMs + performance.now() - Um, this.frameCostFloorMs))
       }
-      deliver(ww, dw) {
-        const xw = {
+      deliver(mm, Hm) {
+        const Um = {
           type: "frame",
-          image: ww,
-          timestampUs: dw.timestampUs,
-          TO: dw.TO,
-          captureFps: dw.paused ? null : this.captureFps
+          image: mm,
+          timestampUs: Hm.timestampUs,
+          OF: Hm.OF,
+          captureFps: Hm.paused ? null : this.captureFps
         };
         try {
-          this.worker.postMessage(xw, [ww])
-        } catch (sw) {
-          return ww.close(), void this.grabFailed(sw)
+          this.worker.postMessage(Um, [mm])
+        } catch (dm) {
+          return mm.close(), void this.grabFailed(dm)
         }
         this.failedGrabs = 0, this.unrecoverableGrabFailures = 0
       }
-      recordCost(ww) {
-        this.budget.record(ww), this.applyFps()
+      recordCost(mm) {
+        this.budget.record(mm), this.applyFps()
       }
-      grabFailed(ww) {
-        0 === this.failedGrabs++ && console.warn("Session replay couldn't grab a canvas frame; skipping frames until it can.", ww);
-        !(ww instanceof DOMException && "InvalidStateError" === ww.name) && ++this.unrecoverableGrabFailures >= 30 && (this.stop(), this.events.unavailable(`canvas grabs keep failing: ${ww instanceof Error?ww.message:String(ww)}`))
+      grabFailed(mm) {
+        0 === this.failedGrabs++ && console.warn("Session replay couldn't grab a canvas frame; skipping frames until it can.", mm);
+        !(mm instanceof DOMException && "InvalidStateError" === mm.name) && ++this.unrecoverableGrabFailures >= 30 && (this.stop(), this.events.unavailable(`canvas grabs keep failing: ${mm instanceof Error?mm.message:String(mm)}`))
       }
       applyFps() {
-        const ww = this.budgetedFps();
-        if (ww === this.captureFps) return;
-        this.captureFps = ww, this.frameLimiter.setMaxFps(ww);
-        const dw = this.budgetMsPerSecond > 0 && this.budget.paused;
-        dw !== this.paused && (this.paused = dw, this.events.pausedChanged(dw, this.budget.averageCostMs), dw && !this.loggedPause && (this.loggedPause = !0, console.warn(`Session replay paused video: ${this.grab.path} grabs cost ${this.budget.averageCostMs.toFixed(1)} ms, over 16 ms or a budget of ${this.budgetMsPerSecond} ms/s at 1 fps.`)))
+        const mm = this.budgetedFps();
+        if (mm === this.captureFps) return;
+        this.captureFps = mm, this.frameLimiter.setMaxFps(mm);
+        const Hm = this.budgetMsPerSecond > 0 && this.budget.paused;
+        Hm !== this.paused && (this.paused = Hm, this.events.pausedChanged(Hm, this.budget.averageCostMs), Hm && !this.loggedPause && (this.loggedPause = !0, console.warn(`Session replay paused video: ${this.grab.path} grabs cost ${this.budget.averageCostMs.toFixed(1)} ms, over 16 ms or a budget of ${this.budgetMsPerSecond} ms/s at 1 fps.`)))
       }
       budgetedFps() {
         return this.budgetMsPerSecond > 0 ? this.budget.maxFps(this.wantedFps) : this.wantedFps
       }
     }
-    var cd = xw(1693);
-    class Md {
-      constructor(ww) {
-        this.events = ww, this.canvas = null, this.resizeObserver = null, this.listeners = null, this.size = {
+    var IH = Um(1603);
+    class NH {
+      constructor(mm) {
+        this.events = mm, this.canvas = null, this.resizeObserver = null, this.listeners = null, this.size = {
           width: 0,
           height: 0
         }
@@ -1156,58 +1156,58 @@ export const modules = {
         return this.size
       }
       check() {
-        var ww;
-        const dw = (0, cd.Bb)().gameRender();
-        if (null === dw || dw.canvas === this.canvas) return dw;
-        const xw = null !== this.canvas;
-        return this.canvas = dw.canvas, this.observe(dw.canvas, null !== (ww = dw.contextEvents) && void 0 !== ww ? ww : dw.canvas), xw ? this.events.onCanvasSwapped(dw) : this.events.onFirstCanvas(dw), dw
+        var mm;
+        const Hm = (0, IH.vb)().gameRender();
+        if (null === Hm || Hm.canvas === this.canvas) return Hm;
+        const Um = null !== this.canvas;
+        return this.canvas = Hm.canvas, this.observe(Hm.canvas, null !== (mm = Hm.contextEvents) && void 0 !== mm ? mm : Hm.canvas), Um ? this.events.onCanvasSwapped(Hm) : this.events.onFirstCanvas(Hm), Hm
       }
       stop() {
-        var ww, dw;
-        null === (ww = this.resizeObserver) || void 0 === ww || ww.disconnect(), null === (dw = this.listeners) || void 0 === dw || dw.abort()
+        var mm, Hm;
+        null === (mm = this.resizeObserver) || void 0 === mm || mm.disconnect(), null === (Hm = this.listeners) || void 0 === Hm || Hm.abort()
       }
-      observe(ww, dw) {
+      observe(mm, Hm) {
         this.stop(), this.listeners = new AbortController;
         const {
-          signal: xw
+          signal: Um
         } = this.listeners;
-        dw.addEventListener("webglcontextlost", (() => {
+        Hm.addEventListener("webglcontextlost", (() => {
           this.events.onContextLost()
         }), {
-          signal: xw
-        }), dw.addEventListener("webglcontextrestored", (() => {
+          signal: Um
+        }), Hm.addEventListener("webglcontextrestored", (() => {
           this.events.onContextRestored()
         }), {
-          signal: xw
+          signal: Um
         });
-        const sw = ww.getBoundingClientRect();
+        const dm = mm.getBoundingClientRect();
         this.size = {
-          width: Math.round(sw.width),
-          height: Math.round(sw.height)
-        }, this.resizeObserver = new ResizeObserver((ww => {
-          const dw = ww[ww.length - 1].contentRect,
-            xw = {
-              width: Math.round(dw.width),
-              height: Math.round(dw.height)
+          width: Math.round(dm.width),
+          height: Math.round(dm.height)
+        }, this.resizeObserver = new ResizeObserver((mm => {
+          const Hm = mm[mm.length - 1].contentRect,
+            Um = {
+              width: Math.round(Hm.width),
+              height: Math.round(Hm.height)
             };
-          0 !== xw.width && 0 !== xw.height && (this.size = xw, this.events.onResized(xw))
-        })), this.resizeObserver.observe(ww)
+          0 !== Um.width && 0 !== Um.height && (this.size = Um, this.events.onResized(Um))
+        })), this.resizeObserver.observe(mm)
       }
     }
-    const nd = {
+    const sH = {
         desktop: 12582912,
         mobile: 6291456,
         tablet: 6291456
       },
-      Vd = 12e4;
-    class Id extends Error {
-      constructor(ww, dw) {
-        super(dw), this.reason = ww
+      pH = 12e4;
+    class MH extends Error {
+      constructor(mm, Hm) {
+        super(Hm), this.reason = mm
       }
     }
-    class Nd {
-      constructor(ww, dw, xw, sw, Kw) {
-        this.access = ww, this.uploadToken = dw, this.transport = xw, this.callbacks = sw, this.options = Kw, this.segments = new Map, this.sending = !1, this.refused = !1, this.downUntilMs = -1 / 0, this.stats = {
+    class KH {
+      constructor(mm, Hm, Um, dm, xm) {
+        this.access = mm, this.uploadToken = Hm, this.transport = Um, this.callbacks = dm, this.options = xm, this.segments = new Map, this.sending = !1, this.refused = !1, this.downUntilMs = -1 / 0, this.stats = {
           handBacks: {
             unreachable: 0,
             refused: 0,
@@ -1222,13 +1222,13 @@ export const modules = {
       get accepting() {
         return !this.refused && this.options.nowMs() >= this.downUntilMs && this.segments.size < 2 && this.heldBytes() < this.options.maxHeldBytes
       }
-      owns(ww) {
-        return this.segments.has(ww)
+      owns(mm) {
+        return this.segments.has(mm)
       }
-      open(ww, dw) {
-        this.segments.set(ww, {
-          journalId: ww,
-          sequence: dw,
+      open(mm, Hm) {
+        this.segments.set(mm, {
+          journalId: mm,
+          sequence: Hm,
           parts: [],
           sentParts: 0,
           totalParts: null,
@@ -1236,314 +1236,314 @@ export const modules = {
           cut: !1
         })
       }
-      addPart(ww, dw) {
-        const xw = this.segments.get(ww);
-        if (void 0 !== xw) {
-          xw.parts.push(dw), xw.bytes += dw.bytes.byteLength, !xw.cut && null === xw.totalParts && xw.bytes > this.options.maxHeldBytes / 2 && (xw.cut = !0, this.callbacks.cut());
-          for (const ww of this.segments.values()) {
+      addPart(mm, Hm) {
+        const Um = this.segments.get(mm);
+        if (void 0 !== Um) {
+          Um.parts.push(Hm), Um.bytes += Hm.bytes.byteLength, !Um.cut && null === Um.totalParts && Um.bytes > this.options.maxHeldBytes / 2 && (Um.cut = !0, this.callbacks.cut());
+          for (const mm of this.segments.values()) {
             if (this.heldBytes() <= this.options.maxHeldBytes) break;
-            this.handBack(ww, "byteCap"), this.downUntilMs = this.options.nowMs() + Vd
+            this.handBack(mm, "byteCap"), this.downUntilMs = this.options.nowMs() + pH
           }
           this.pump()
         }
       }
-      close(ww, dw) {
-        const xw = this.segments.get(ww);
-        void 0 !== xw && (xw.totalParts = dw, this.pump())
+      close(mm, Hm) {
+        const Um = this.segments.get(mm);
+        void 0 !== Um && (Um.totalParts = Hm, this.pump())
       }
-      forget(ww) {
-        this.segments.delete(ww)
+      forget(mm) {
+        this.segments.delete(mm)
       }
       releaseAll() {
-        for (const ww of this.segments.values()) ww.sentParts > 0 && this.transport.release({
+        for (const mm of this.segments.values()) mm.sentParts > 0 && this.transport.release({
           token: this.access.token,
-          sequence: ww.sequence
+          sequence: mm.sequence
         }) && this.stats.releases++
       }
       heldBytes() {
-        let ww = 0;
-        for (const dw of this.segments.values()) ww += dw.bytes;
-        return ww
+        let mm = 0;
+        for (const Hm of this.segments.values()) mm += Hm.bytes;
+        return mm
       }
       async pump() {
         if (!this.sending) {
           this.sending = !0;
-          for (let dw = this.nextWork(); null !== dw; dw = this.nextWork()) try {
-            await this.advance(dw)
-          } catch (ww) {
-            const xw = ww instanceof Id ? ww.reason : "unreachable",
-              sw = "unreachable" === xw || "refused" === xw;
-            console.warn(`Session replay part joiner failed on video segment ${dw.sequence}; uploading ${sw?"every held segment":"it"} straight to storage.`, ww), "unreachable" === xw && (this.downUntilMs = this.options.nowMs() + Vd);
-            for (const Kw of sw ? [...this.segments.values()] : [dw]) this.handBack(Kw, xw)
+          for (let Hm = this.nextWork(); null !== Hm; Hm = this.nextWork()) try {
+            await this.advance(Hm)
+          } catch (mm) {
+            const Um = mm instanceof MH ? mm.reason : "unreachable",
+              dm = "unreachable" === Um || "refused" === Um;
+            console.warn(`Session replay part joiner failed on video segment ${Hm.sequence}; uploading ${dm?"every held segment":"it"} straight to storage.`, mm), "unreachable" === Um && (this.downUntilMs = this.options.nowMs() + pH);
+            for (const xm of dm ? [...this.segments.values()] : [Hm]) this.handBack(xm, Um)
           }
           this.sending = !1
         }
       }
       nextWork() {
-        for (const ww of this.segments.values())
-          if (ww.sentParts < ww.parts.length || ww.totalParts === ww.parts.length) return ww;
+        for (const mm of this.segments.values())
+          if (mm.sentParts < mm.parts.length || mm.totalParts === mm.parts.length) return mm;
         return null
       }
-      async advance(ww) {
-        if (ww.sentParts < ww.parts.length) return this.expectHeld(await this.sendPart(ww, ww.parts[ww.sentParts])), void ww.sentParts++;
-        for (let dw = 0; this.owns(ww.journalId); dw++) {
-          const xw = await this.request((() => this.transport.finish({
+      async advance(mm) {
+        if (mm.sentParts < mm.parts.length) return this.expectHeld(await this.sendPart(mm, mm.parts[mm.sentParts])), void mm.sentParts++;
+        for (let Hm = 0; this.owns(mm.journalId); Hm++) {
+          const Um = await this.request((() => this.transport.finish({
             token: this.access.token,
             uploadToken: this.uploadToken,
-            sequence: ww.sequence,
-            parts: ww.parts.length
+            sequence: mm.sequence,
+            parts: mm.parts.length
           })));
-          if (!this.owns(ww.journalId)) return;
-          if ("stored" === xw.outcome && xw.stored.parts === ww.parts.length) return this.segments.delete(ww.journalId), void this.callbacks.stored(ww.journalId, ww.sequence, xw.stored);
-          if ("missing" !== xw.outcome || dw >= 2) throw this.failure(xw);
-          for (const dw of xw.parts) {
-            if (!this.owns(ww.journalId)) return;
-            const xw = ww.parts[dw];
-            if (void 0 === xw) throw new Id("missing", `the joiner asked for part ${dw} of ${ww.parts.length}`);
-            this.expectHeld(await this.sendPart(ww, xw))
+          if (!this.owns(mm.journalId)) return;
+          if ("stored" === Um.outcome && Um.stored.parts === mm.parts.length) return this.segments.delete(mm.journalId), void this.callbacks.stored(mm.journalId, mm.sequence, Um.stored);
+          if ("missing" !== Um.outcome || Hm >= 2) throw this.failure(Um);
+          for (const Hm of Um.parts) {
+            if (!this.owns(mm.journalId)) return;
+            const Um = mm.parts[Hm];
+            if (void 0 === Um) throw new MH("missing", `the joiner asked for part ${Hm} of ${mm.parts.length}`);
+            this.expectHeld(await this.sendPart(mm, Um))
           }
         }
       }
-      sendPart(ww, dw) {
+      sendPart(mm, Hm) {
         return this.request((() => this.transport.postPart({
           token: this.access.token,
           uploadToken: this.uploadToken,
-          sequence: ww.sequence,
-          index: dw.index,
+          sequence: mm.sequence,
+          index: Hm.index,
           meta: {
-            ...dw.meta,
-            startMs: Math.round(dw.meta.startMs),
-            endMs: Math.round(dw.meta.endMs)
+            ...Hm.meta,
+            startMs: Math.round(Hm.meta.startMs),
+            endMs: Math.round(Hm.meta.endMs)
           },
-          completeUntilUs: dw.completeUntilUs
-        }, dw.bytes)))
+          completeUntilUs: Hm.completeUntilUs
+        }, Hm.bytes)))
       }
-      expectHeld(ww) {
-        if ("buffered" !== ww.outcome) throw this.failure(ww)
+      expectHeld(mm) {
+        if ("buffered" !== mm.outcome) throw this.failure(mm)
       }
-      failure(ww) {
-        if ("refused" === ww.outcome) return this.refused = !0, new Id("refused", `refused: ${ww.reason}`);
-        const dw = "stored" === ww.outcome ? "shortStored" : "missing" === ww.outcome ? "missing" : "closed";
-        return new Id(dw, `answered ${ww.outcome}`)
+      failure(mm) {
+        if ("refused" === mm.outcome) return this.refused = !0, new MH("refused", `refused: ${mm.reason}`);
+        const Hm = "stored" === mm.outcome ? "shortStored" : "missing" === mm.outcome ? "missing" : "closed";
+        return new MH(Hm, `answered ${mm.outcome}`)
       }
-      async request(ww) {
-        for (let xw = 1;; xw++) {
+      async request(mm) {
+        for (let Um = 1;; Um++) {
           try {
-            return await ww()
-          } catch (dw) {
-            if (xw >= 3) throw dw
+            return await mm()
+          } catch (Hm) {
+            if (Um >= 3) throw Hm
           }
-          await this.options.wait(1e3 * 2 ** (xw - 1))
+          await this.options.wait(1e3 * 2 ** (Um - 1))
         }
       }
-      handBack(ww, dw) {
-        this.segments.delete(ww.journalId) && (this.stats.handBacks[dw]++, this.callbacks.handBack(ww.journalId, ww.sequence, ww.parts, ww.totalParts))
+      handBack(mm, Hm) {
+        this.segments.delete(mm.journalId) && (this.stats.handBacks[Hm]++, this.callbacks.handBack(mm.journalId, mm.sequence, mm.parts, mm.totalParts))
       }
     }
-    const Pd = aw.c;
-    class yd {
-      constructor(ww, dw, xw, sw) {
-        let Kw = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Date.now;
-        this.transport = ww, this.uploadToken = dw, this.nextTelemetrySequence = xw, this.queuedDomAfter = sw, this.nowMs = Kw, this.segments = new Map, this.telemetry = null, this.telemetryAsked = null, this.dom = null, this.domTaken = -1, this.videoDue = null, this.stopped = !1
+    const QH = nm.c;
+    class qH {
+      constructor(mm, Hm, Um, dm) {
+        let xm = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Date.now;
+        this.transport = mm, this.uploadToken = Hm, this.nextTelemetrySequence = Um, this.queuedDomAfter = dm, this.nowMs = xm, this.segments = new Map, this.telemetry = null, this.telemetryAsked = null, this.dom = null, this.domTaken = -1, this.videoDue = null, this.stopped = !1
       }
-      prefetch(ww, dw, xw, sw, Kw) {
-        const ow = this.segment(ww, dw, xw, sw);
-        if (void 0 === Kw) return void this.request(ow, 0);
-        const vw = Kw.then((() => {
-          this.stopped || this.segments.get(fd(ww, dw)) !== ow || ow.requested || this.request(ow, 0), this.videoDue === vw && (this.videoDue = null)
+      prefetch(mm, Hm, Um, dm, xm) {
+        const Am = this.segment(mm, Hm, Um, dm);
+        if (void 0 === xm) return void this.request(Am, 0);
+        const Dm = xm.then((() => {
+          this.stopped || this.segments.get(vH(mm, Hm)) !== Am || Am.requested || this.request(Am, 0), this.videoDue === Dm && (this.videoDue = null)
         }));
-        this.videoDue = vw
+        this.videoDue = Dm
       }
-      async takeDom(ww) {
-        await this.videoDue, this.domTaken = Math.max(this.domTaken, ww);
-        const dw = this.dom;
-        if ((null === dw || void 0 === dw ? void 0 : dw.sequence) !== ww) return;
+      async takeDom(mm) {
+        await this.videoDue, this.domTaken = Math.max(this.domTaken, mm);
+        const Hm = this.dom;
+        if ((null === Hm || void 0 === Hm ? void 0 : Hm.sequence) !== mm) return;
         this.dom = null;
-        const xw = await dw.upload;
-        return void 0 !== xw && Ed(xw, this.nowMs()) ? xw.upload : void 0
+        const Um = await Hm.upload;
+        return void 0 !== Um && cH(Um, this.nowMs()) ? Um.upload : void 0
       }
-      async get(ww, dw, xw, sw, Kw) {
-        const ow = this.segment(ww, dw, xw, Kw),
-          vw = ow.requests.find((ww => sw >= ww.first && sw < ww.end));
-        if (void 0 === this.valid(ow, sw) && void 0 !== vw) {
-          const ww = await vw.answer.catch((() => null));
-          if (null !== ww && "rejected" in ww) return ww
+      async get(mm, Hm, Um, dm, xm) {
+        const Am = this.segment(mm, Hm, Um, xm),
+          Dm = Am.requests.find((mm => dm >= mm.first && dm < mm.end));
+        if (void 0 === this.valid(Am, dm) && void 0 !== Dm) {
+          const mm = await Dm.answer.catch((() => null));
+          if (null !== mm && "rejected" in mm) return mm
         }
-        let Ow = this.valid(ow, sw);
-        if (void 0 === Ow) {
-          const ww = await this.request(ow, sw).answer;
-          if ("rejected" in ww) return ww;
-          Ow = ww[0]
+        let Bm = this.valid(Am, dm);
+        if (void 0 === Bm) {
+          const mm = await this.request(Am, dm).answer;
+          if ("rejected" in mm) return mm;
+          Bm = mm[0]
         }
-        return Ow
+        return Bm
       }
-      takeTelemetry(ww) {
-        const dw = this.telemetry;
-        if ((null === dw || void 0 === dw ? void 0 : dw.sequence) === ww) return this.telemetry = null, Ed(dw.held, this.nowMs()) ? dw.held.target : void 0
+      takeTelemetry(mm) {
+        const Hm = this.telemetry;
+        if ((null === Hm || void 0 === Hm ? void 0 : Hm.sequence) === mm) return this.telemetry = null, cH(Hm.held, this.nowMs()) ? Hm.held.target : void 0
       }
-      peek(ww, dw, xw) {
-        const sw = this.segments.get(fd(ww, dw));
-        return void 0 === sw ? void 0 : this.valid(sw, xw)
+      peek(mm, Hm, Um) {
+        const dm = this.segments.get(vH(mm, Hm));
+        return void 0 === dm ? void 0 : this.valid(dm, Um)
       }
-      expire(ww, dw, xw) {
-        const sw = this.segments.get(fd(ww, dw)),
-          Kw = null === sw || void 0 === sw ? void 0 : sw.held.get(xw);
-        if (void 0 !== sw && void 0 !== Kw)
-          for (const [ow, vw] of sw.held) vw.expiresAtMs <= Kw.expiresAtMs && sw.held.delete(ow)
+      expire(mm, Hm, Um) {
+        const dm = this.segments.get(vH(mm, Hm)),
+          xm = null === dm || void 0 === dm ? void 0 : dm.held.get(Um);
+        if (void 0 !== dm && void 0 !== xm)
+          for (const [Am, Dm] of dm.held) Dm.expiresAtMs <= xm.expiresAtMs && dm.held.delete(Am)
       }
       stop() {
         this.stopped = !0
       }
-      forget(ww, dw) {
-        this.segments.delete(fd(ww, dw))
+      forget(mm, Hm) {
+        this.segments.delete(vH(mm, Hm))
       }
-      segment(ww, dw, xw, sw) {
-        const Kw = fd(ww, dw);
-        let ow = this.segments.get(Kw);
-        return void 0 === ow && (ow = {
-          kind: ww,
-          sequence: dw,
-          contentType: xw,
-          slots: sw,
+      segment(mm, Hm, Um, dm) {
+        const xm = vH(mm, Hm);
+        let Am = this.segments.get(xm);
+        return void 0 === Am && (Am = {
+          kind: mm,
+          sequence: Hm,
+          contentType: Um,
+          slots: dm,
           held: new Map,
           requests: [],
           requested: !1
-        }, this.segments.set(Kw, ow)), ow
+        }, this.segments.set(xm, Am)), Am
       }
-      valid(ww, dw) {
-        const xw = ww.held.get(dw);
-        return void 0 !== xw && Ed(xw, this.nowMs()) ? xw.target : void 0
+      valid(mm, Hm) {
+        const Um = mm.held.get(Hm);
+        return void 0 !== Um && cH(Um, this.nowMs()) ? Um.target : void 0
       }
       telemetryToAskFor() {
-        const ww = this.nextTelemetrySequence(),
-          dw = this.telemetry;
-        return this.telemetryAsked === ww || null !== dw && dw.sequence === ww && Ed(dw.held, this.nowMs()) ? null : ww
+        const mm = this.nextTelemetrySequence(),
+          Hm = this.telemetry;
+        return this.telemetryAsked === mm || null !== Hm && Hm.sequence === mm && cH(Hm.held, this.nowMs()) ? null : mm
       }
       domToAskFor() {
-        var ww;
-        const dw = this.queuedDomAfter(this.domTaken);
-        return null === dw || dw.sequence === (null === (ww = this.dom) || void 0 === ww ? void 0 : ww.sequence) ? null : dw
+        var mm;
+        const Hm = this.queuedDomAfter(this.domTaken);
+        return null === Hm || Hm.sequence === (null === (mm = this.dom) || void 0 === mm ? void 0 : mm.sequence) ? null : Hm
       }
-      request(ww, dw) {
-        const xw = dw < ww.slots.count ? ww.slots.count : dw + 1,
-          sw = this.nowMs();
-        ww.requested = !0;
-        const Kw = "video" === ww.kind ? this.telemetryToAskFor() : null;
-        null !== Kw && (this.telemetryAsked = Kw);
-        const ow = "video" === ww.kind ? this.domToAskFor() : null,
-          vw = this.transport.requestPostTargets({
+      request(mm, Hm) {
+        const Um = Hm < mm.slots.count ? mm.slots.count : Hm + 1,
+          dm = this.nowMs();
+        mm.requested = !0;
+        const xm = "video" === mm.kind ? this.telemetryToAskFor() : null;
+        null !== xm && (this.telemetryAsked = xm);
+        const Am = "video" === mm.kind ? this.domToAskFor() : null,
+          Dm = this.transport.requestPostTargets({
             uploadToken: this.uploadToken,
-            kind: ww.kind,
-            sequence: ww.sequence,
-            contentType: ww.contentType,
+            kind: mm.kind,
+            sequence: mm.sequence,
+            contentType: mm.contentType,
             parts: {
-              first: dw,
-              count: xw - dw,
-              maxBytes: ww.slots.maxBytes
+              first: Hm,
+              count: Um - Hm,
+              maxBytes: mm.slots.maxBytes
             },
-            ...null === Kw ? {} : {
+            ...null === xm ? {} : {
               nextTelemetry: {
-                sequence: Kw,
-                maxBytes: Pd
+                sequence: xm,
+                maxBytes: QH
               }
             },
-            ...null === ow ? {} : {
-              dom: ow
+            ...null === Am ? {} : {
+              dom: Am
             }
           });
-        if (null !== ow) {
-          const ww = vw.then((ww => {
-            if ("rejected" in ww || void 0 === ww.domUpload) return;
+        if (null !== Am) {
+          const mm = Dm.then((mm => {
+            if ("rejected" in mm || void 0 === mm.domUpload) return;
             const {
-              expiresInSecs: dw,
-              ...xw
-            } = ww.domUpload;
+              expiresInSecs: Hm,
+              ...Um
+            } = mm.domUpload;
             return {
-              upload: xw,
-              expiresAtMs: sw + 1e3 * dw
+              upload: Um,
+              expiresAtMs: dm + 1e3 * Hm
             }
           }), (() => {
-            var ww;
-            (null === (ww = this.dom) || void 0 === ww ? void 0 : ww.sequence) === ow.sequence && (this.dom = null)
+            var mm;
+            (null === (mm = this.dom) || void 0 === mm ? void 0 : mm.sequence) === Am.sequence && (this.dom = null)
           }));
           this.dom = {
-            sequence: ow.sequence,
-            upload: ww
+            sequence: Am.sequence,
+            upload: mm
           }
         }
-        const Ow = vw.then((xw => {
-            var ow, vw;
-            if ("rejected" in xw) return xw;
-            const Ow = sw + 1e3 * xw.expiresInSecs;
-            xw.targets.forEach(((xw, sw) => {
-              ww.held.set(dw + sw, {
-                target: xw,
-                expiresAtMs: Ow
+        const Bm = Dm.then((Um => {
+            var Am, Dm;
+            if ("rejected" in Um) return Um;
+            const Bm = dm + 1e3 * Um.expiresInSecs;
+            Um.targets.forEach(((Um, dm) => {
+              mm.held.set(Hm + dm, {
+                target: Um,
+                expiresAtMs: Bm
               })
             }));
-            return null !== Kw && Kw >= this.nextTelemetrySequence() && (null !== (ow = null === (vw = this.telemetry) || void 0 === vw ? void 0 : vw.sequence) && void 0 !== ow ? ow : -1) <= Kw && void 0 !== xw.telemetryTarget && (this.telemetry = {
-              sequence: Kw,
+            return null !== xm && xm >= this.nextTelemetrySequence() && (null !== (Am = null === (Dm = this.telemetry) || void 0 === Dm ? void 0 : Dm.sequence) && void 0 !== Am ? Am : -1) <= xm && void 0 !== Um.telemetryTarget && (this.telemetry = {
+              sequence: xm,
               held: {
-                target: xw.telemetryTarget,
-                expiresAtMs: Ow
+                target: Um.telemetryTarget,
+                expiresAtMs: Bm
               }
-            }), xw.targets
+            }), Um.targets
           })),
-          Ww = {
-            first: dw,
-            end: xw,
-            answer: Ow
+          Pm = {
+            first: Hm,
+            end: Um,
+            answer: Bm
           };
-        ww.requests.push(Ww);
-        const Sw = () => {
-          ww.requests.splice(ww.requests.indexOf(Ww), 1), null !== Kw && this.telemetryAsked === Kw && (this.telemetryAsked = null)
+        mm.requests.push(Pm);
+        const Lm = () => {
+          mm.requests.splice(mm.requests.indexOf(Pm), 1), null !== xm && this.telemetryAsked === xm && (this.telemetryAsked = null)
         };
-        return Ow.then(Sw, Sw), Ww
+        return Bm.then(Lm, Lm), Pm
       }
     }
 
-    function Ed(ww, dw) {
-      return ww.expiresAtMs - 6e4 > dw
+    function cH(mm, Hm) {
+      return mm.expiresAtMs - 6e4 > Hm
     }
 
-    function fd(ww, dw) {
-      return `${ww}:${dw}`
+    function vH(mm, Hm) {
+      return `${mm}:${Hm}`
     }
-    const Jd = {
+    const XH = {
       maxAttempts: 10,
       baseBackoffMs: 1e3
     };
 
-    function pd(ww) {
-      return new Promise((dw => {
-        const xw = () => {
-            clearTimeout(sw), window.removeEventListener("online", xw), dw()
+    function tH(mm) {
+      return new Promise((Hm => {
+        const Um = () => {
+            clearTimeout(dm), window.removeEventListener("online", Um), Hm()
           },
-          sw = setTimeout(xw, ww);
-        window.addEventListener("online", xw)
+          dm = setTimeout(Um, mm);
+        window.addEventListener("online", Um)
       }))
     }
-    const Td = ["video", "dom"],
-      Ud = "video",
-      Ad = {
+    const jH = ["video", "dom"],
+      ZH = "video",
+      CH = {
         telemetry: 0,
         dom: 1,
         still: 2,
         video: 3
       },
-      jd = "an earlier part of its segment was dropped",
-      hd = new Set([403, 408, 409, 429]),
-      qd = new Set(["RequestTimeout", "IncompleteBody"]);
-    class ud {
-      constructor(ww, dw, xw, sw) {
-        this.transport = ww, this.uploadToken = dw, this.options = xw, this.callbacks = sw, this.queue = [], this.nextSequence = new Map, this.targets = void 0, this.brokenSegments = new Set, this.queuedBytes = 0, this.pumping = !1, this.uploadInFlight = !1, this.stopped = !1, this.targets = new yd(ww, dw, (() => {
-          var ww;
-          return null !== (ww = this.nextSequence.get("telemetry")) && void 0 !== ww ? ww : 0
-        }), (ww => {
-          const dw = this.queue.find((dw => "dom" === dw.kind && dw.sequence > ww));
-          return void 0 === dw ? null : {
-            sequence: dw.sequence,
-            byteLength: dw.bytes.byteLength
+      nH = "an earlier part of its segment was dropped",
+      oH = new Set([403, 408, 409, 429]),
+      zH = new Set(["RequestTimeout", "IncompleteBody"]);
+    class JH {
+      constructor(mm, Hm, Um, dm) {
+        this.transport = mm, this.uploadToken = Hm, this.options = Um, this.callbacks = dm, this.queue = [], this.nextSequence = new Map, this.targets = void 0, this.brokenSegments = new Set, this.queuedBytes = 0, this.pumping = !1, this.uploadInFlight = !1, this.stopped = !1, this.targets = new qH(mm, Hm, (() => {
+          var mm;
+          return null !== (mm = this.nextSequence.get("telemetry")) && void 0 !== mm ? mm : 0
+        }), (mm => {
+          const Hm = this.queue.find((Hm => "dom" === Hm.kind && Hm.sequence > mm));
+          return void 0 === Hm ? null : {
+            sequence: Hm.sequence,
+            byteLength: Hm.bytes.byteLength
           }
         }))
       }
@@ -1554,344 +1554,344 @@ export const modules = {
         return this.uploadInFlight ? this.queue[0].kind : null
       }
       queued() {
-        return this.queue.map((ww => {
+        return this.queue.map((mm => {
           let {
-            kind: dw,
-            sequence: xw,
-            meta: sw
-          } = ww;
+            kind: Hm,
+            sequence: Um,
+            meta: dm
+          } = mm;
           return {
-            kind: dw,
-            sequence: xw,
-            meta: sw
+            kind: Hm,
+            sequence: Um,
+            meta: dm
           }
         }))
       }
-      openSegment(ww, dw, xw, sw) {
-        const Kw = this.takeSequence(ww);
-        return this.prefetchTargets(ww, Kw, dw, xw, sw), Kw
+      openSegment(mm, Hm, Um, dm) {
+        const xm = this.takeSequence(mm);
+        return this.prefetchTargets(mm, xm, Hm, Um, dm), xm
       }
-      prefetchTargets(ww, dw, xw, sw, Kw) {
-        this.stopped || this.targets.prefetch(ww, dw, xw, sw, Kw)
+      prefetchTargets(mm, Hm, Um, dm, xm) {
+        this.stopped || this.targets.prefetch(mm, Hm, Um, dm, xm)
       }
-      peekTarget(ww, dw, xw) {
-        return this.targets.peek(ww, dw, xw)
+      peekTarget(mm, Hm, Um) {
+        return this.targets.peek(mm, Hm, Um)
       }
-      closeSegment(ww, dw) {
-        this.targets.forget(ww, dw), ww === Ud && this.brokenSegments.delete(dw)
+      closeSegment(mm, Hm) {
+        this.targets.forget(mm, Hm), mm === ZH && this.brokenSegments.delete(Hm)
       }
-      enqueue(ww) {
-        var dw, xw, sw;
-        const Kw = null !== (dw = null !== (xw = null === (sw = ww.part) || void 0 === sw ? void 0 : sw.sequence) && void 0 !== xw ? xw : ww.sequence) && void 0 !== dw ? dw : null;
-        if (this.stopped) return this.callbacks.onDropped(ww, "uploader stopped", Kw), null;
-        if (null !== Kw && ww.kind === Ud && this.brokenSegments.has(Kw)) return this.callbacks.onDropped(ww, jd, Kw), null;
-        "still" === ww.kind && this.removeQueued(ww.kind);
-        const ow = {
-            ...ww,
-            sequence: null !== Kw && void 0 !== Kw ? Kw : this.takeSequence(ww.kind)
+      enqueue(mm) {
+        var Hm, Um, dm;
+        const xm = null !== (Hm = null !== (Um = null === (dm = mm.part) || void 0 === dm ? void 0 : dm.sequence) && void 0 !== Um ? Um : mm.sequence) && void 0 !== Hm ? Hm : null;
+        if (this.stopped) return this.callbacks.onDropped(mm, "uploader stopped", xm), null;
+        if (null !== xm && mm.kind === ZH && this.brokenSegments.has(xm)) return this.callbacks.onDropped(mm, nH, xm), null;
+        "still" === mm.kind && this.removeQueued(mm.kind);
+        const Am = {
+            ...mm,
+            sequence: null !== xm && void 0 !== xm ? xm : this.takeSequence(mm.kind)
           },
-          vw = this.queue.findIndex(((dw, xw) => (xw > 0 || !this.uploadInFlight) && Ad[dw.kind] > Ad[ww.kind]));
-        return this.queue.splice(-1 === vw ? this.queue.length : vw, 0, ow), this.queuedBytes += ww.bytes.byteLength, this.enforceBacklogCap(), this.pump(), this.queue.includes(ow) ? ow.sequence : null
+          Dm = this.queue.findIndex(((Hm, Um) => (Um > 0 || !this.uploadInFlight) && CH[Hm.kind] > CH[mm.kind]));
+        return this.queue.splice(-1 === Dm ? this.queue.length : Dm, 0, Am), this.queuedBytes += mm.bytes.byteLength, this.enforceBacklogCap(), this.pump(), this.queue.includes(Am) ? Am.sequence : null
       }
       stop() {
         this.stopped = !0, this.targets.stop();
-        for (const ww of this.queue.splice(this.uploadInFlight ? 1 : 0)) this.queuedBytes -= ww.bytes.byteLength, this.callbacks.onDropped(ww, "uploader stopped", ww.sequence)
+        for (const mm of this.queue.splice(this.uploadInFlight ? 1 : 0)) this.queuedBytes -= mm.bytes.byteLength, this.callbacks.onDropped(mm, "uploader stopped", mm.sequence)
       }
-      takeSequence(ww) {
-        var dw;
-        const xw = null !== (dw = this.nextSequence.get(ww)) && void 0 !== dw ? dw : 0;
-        return this.nextSequence.set(ww, xw + 1), xw
+      takeSequence(mm) {
+        var Hm;
+        const Um = null !== (Hm = this.nextSequence.get(mm)) && void 0 !== Hm ? Hm : 0;
+        return this.nextSequence.set(mm, Um + 1), Um
       }
-      removeQueued(ww) {
-        for (let dw = this.queue.length - 1; dw >= (this.uploadInFlight ? 1 : 0); dw--)
-          if (this.queue[dw].kind === ww) {
-            const [ww] = this.queue.splice(dw, 1);
-            this.queuedBytes -= ww.bytes.byteLength
+      removeQueued(mm) {
+        for (let Hm = this.queue.length - 1; Hm >= (this.uploadInFlight ? 1 : 0); Hm--)
+          if (this.queue[Hm].kind === mm) {
+            const [mm] = this.queue.splice(Hm, 1);
+            this.queuedBytes -= mm.bytes.byteLength
           }
       }
       enforceBacklogCap() {
-        for (const ww of Td)
-          for (const dw of [!1, !0])
-            for (let xw = this.uploadInFlight ? 1 : 0; xw < this.queue.length && this.queuedBytes > this.options.maxBacklogBytes;) {
-              const sw = this.queue[xw];
-              if (sw.kind !== ww || !0 === sw.dropLast && !dw) {
-                xw++;
+        for (const mm of jH)
+          for (const Hm of [!1, !0])
+            for (let Um = this.uploadInFlight ? 1 : 0; Um < this.queue.length && this.queuedBytes > this.options.maxBacklogBytes;) {
+              const dm = this.queue[Um];
+              if (dm.kind !== mm || !0 === dm.dropLast && !Hm) {
+                Um++;
                 continue
               }
-              const [Kw] = this.queue.splice(xw, 1);
-              this.queuedBytes -= Kw.bytes.byteLength, this.callbacks.onDropped(Kw, "backlog over cap", Kw.sequence), this.segmentBroken(Kw)
+              const [xm] = this.queue.splice(Um, 1);
+              this.queuedBytes -= xm.bytes.byteLength, this.callbacks.onDropped(xm, "backlog over cap", xm.sequence), this.segmentBroken(xm)
             }
       }
-      segmentBroken(ww) {
-        if (void 0 !== ww.part && ww.kind === Ud) {
-          this.brokenSegments.add(ww.sequence);
-          for (let dw = this.queue.length - 1; dw >= (this.uploadInFlight ? 1 : 0); dw--) {
-            const xw = this.queue[dw];
-            xw.kind === Ud && void 0 !== xw.part && xw.sequence === ww.sequence && (this.queue.splice(dw, 1), this.queuedBytes -= xw.bytes.byteLength, this.callbacks.onDropped(xw, jd, xw.sequence))
+      segmentBroken(mm) {
+        if (void 0 !== mm.part && mm.kind === ZH) {
+          this.brokenSegments.add(mm.sequence);
+          for (let Hm = this.queue.length - 1; Hm >= (this.uploadInFlight ? 1 : 0); Hm--) {
+            const Um = this.queue[Hm];
+            Um.kind === ZH && void 0 !== Um.part && Um.sequence === mm.sequence && (this.queue.splice(Hm, 1), this.queuedBytes -= Um.bytes.byteLength, this.callbacks.onDropped(Um, nH, Um.sequence))
           }
         }
       }
       async pump() {
         if (!this.pumping) {
           for (this.pumping = !0; this.queue.length > 0 && !this.stopped;) {
-            const ww = this.queue[0];
+            const mm = this.queue[0];
             this.uploadInFlight = !0;
-            const dw = await this.upload(ww);
-            this.uploadInFlight = !1, this.queue.shift(), this.queuedBytes -= ww.bytes.byteLength, "uploaded" !== dw.type ? (this.callbacks.onDropped(ww, dw.reason, ww.sequence), this.segmentBroken(ww), "refused" !== dw.type || this.stopped || "telemetry" !== ww.kind || (console.warn(`Session replay uploads refused (${dw.reason}); stopping uploads for this page load.`), this.stop(), this.callbacks.onStopped(dw.reason))) : this.callbacks.onUploaded(ww, ww.sequence)
+            const Hm = await this.upload(mm);
+            this.uploadInFlight = !1, this.queue.shift(), this.queuedBytes -= mm.bytes.byteLength, "uploaded" !== Hm.type ? (this.callbacks.onDropped(mm, Hm.reason, mm.sequence), this.segmentBroken(mm), "refused" !== Hm.type || this.stopped || "telemetry" !== mm.kind || (console.warn(`Session replay uploads refused (${Hm.reason}); stopping uploads for this page load.`), this.stop(), this.callbacks.onStopped(Hm.reason))) : this.callbacks.onUploaded(mm, mm.sequence)
           }
           this.pumping = !1
         }
       }
-      async upload(ww) {
-        let dw = null,
-          xw = 0;
-        for (let Kw = 1;; Kw++) {
+      async upload(mm) {
+        let Hm = null,
+          Um = 0;
+        for (let xm = 1;; xm++) {
           try {
-            if (null === dw) {
-              const xw = await this.requestTarget(ww);
-              if ("rejected" in xw) {
-                if (!xw.retryable) return {
+            if (null === Hm) {
+              const Um = await this.requestTarget(mm);
+              if ("rejected" in Um) {
+                if (!Um.retryable) return {
                   type: "refused",
-                  reason: xw.reason
+                  reason: Um.reason
                 };
-                throw new Error(`rejected for now: ${xw.reason}`)
+                throw new Error(`rejected for now: ${Um.reason}`)
               }
-              dw = xw
+              Hm = Um
             }
             try {
-              "put" === dw.type ? await this.transport.put(dw.url, ww.bytes, ww.contentType, dw.ifNoneMatch) : await this.transport.post(dw.target, ww.bytes, ww.contentType)
-            } catch (sw) {
-              if (sw instanceof wd.d && null !== sw.status && sw.status < 500 && !hd.has(sw.status) && (null === sw.storageCode || !qd.has(sw.storageCode))) return console.warn(`Session replay ${ww.kind} segment ${ww.sequence} refused by storage:`, sw), {
+              "put" === Hm.type ? await this.transport.put(Hm.url, mm.bytes, mm.contentType, Hm.ifNoneMatch) : await this.transport.post(Hm.target, mm.bytes, mm.contentType)
+            } catch (dm) {
+              if (dm instanceof mH.b && null !== dm.status && dm.status < 500 && !oH.has(dm.status) && (null === dm.storageCode || !zH.has(dm.storageCode))) return console.warn(`Session replay ${mm.kind} segment ${mm.sequence} refused by storage:`, dm), {
                 type: "dropped",
-                reason: sw.message
+                reason: dm.message
               };
-              throw sw
+              throw dm
             }
             return {
               type: "uploaded"
             }
-          } catch (sw) {
-            const Kw = sw instanceof Error ? sw.message : String(sw),
-              ow = void 0 === ww.part ? "" : ` part ${ww.part.index}`;
-            if (console.warn(`Session replay ${ww.kind} segment ${ww.sequence}${ow} upload failed:`, sw), sw instanceof wd.d && (403 === sw.status && (dw = null, void 0 !== ww.part && this.targets.expire(ww.kind, ww.sequence, ww.part.index)), ++xw >= this.options.maxAttempts)) return {
+          } catch (dm) {
+            const xm = dm instanceof Error ? dm.message : String(dm),
+              Am = void 0 === mm.part ? "" : ` part ${mm.part.index}`;
+            if (console.warn(`Session replay ${mm.kind} segment ${mm.sequence}${Am} upload failed:`, dm), dm instanceof mH.b && (403 === dm.status && (Hm = null, void 0 !== mm.part && this.targets.expire(mm.kind, mm.sequence, mm.part.index)), ++Um >= this.options.maxAttempts)) return {
               type: "dropped",
-              reason: Kw
+              reason: xm
             }
           }
-          const ow = Math.min(3e4, this.options.baseBackoffMs * 2 ** (Kw - 1));
-          if (await this.options.wait(ow * (.75 + .5 * Math.random())), this.stopped) return {
+          const Am = Math.min(3e4, this.options.baseBackoffMs * 2 ** (xm - 1));
+          if (await this.options.wait(Am * (.75 + .5 * Math.random())), this.stopped) return {
             type: "dropped",
             reason: "uploader stopped"
           }
         }
       }
-      async requestTarget(ww) {
+      async requestTarget(mm) {
         const {
-          part: dw
-        } = ww;
-        if (void 0 !== dw) {
-          const xw = await this.targets.get(ww.kind, ww.sequence, ww.contentType, dw.index, dw.slots);
-          return "rejected" in xw ? xw : {
+          part: Hm
+        } = mm;
+        if (void 0 !== Hm) {
+          const Um = await this.targets.get(mm.kind, mm.sequence, mm.contentType, Hm.index, Hm.slots);
+          return "rejected" in Um ? Um : {
             type: "post",
-            target: xw
+            target: Um
           }
         }
-        const xw = "dom" === ww.kind ? await this.targets.takeDom(ww.sequence) : void 0;
-        if (void 0 !== xw) return {
+        const Um = "dom" === mm.kind ? await this.targets.takeDom(mm.sequence) : void 0;
+        if (void 0 !== Um) return {
           type: "put",
-          url: xw.uploadUrl,
-          ifNoneMatch: xw.ifNoneMatch
+          url: Um.uploadUrl,
+          ifNoneMatch: Um.ifNoneMatch
         };
-        const sw = "telemetry" === ww.kind && ww.bytes.byteLength <= Pd ? this.targets.takeTelemetry(ww.sequence) : void 0;
-        if (void 0 !== sw) return {
+        const dm = "telemetry" === mm.kind && mm.bytes.byteLength <= QH ? this.targets.takeTelemetry(mm.sequence) : void 0;
+        if (void 0 !== dm) return {
           type: "post",
-          target: sw
+          target: dm
         };
-        const Kw = await this.transport.requestPutUrl({
+        const xm = await this.transport.requestPutUrl({
           uploadToken: this.uploadToken,
-          kind: ww.kind,
-          sequence: ww.sequence,
-          contentType: ww.contentType,
-          byteLength: ww.bytes.byteLength
+          kind: mm.kind,
+          sequence: mm.sequence,
+          contentType: mm.contentType,
+          byteLength: mm.bytes.byteLength
         });
-        return "rejected" in Kw ? Kw : {
+        return "rejected" in xm ? xm : {
           type: "put",
-          url: Kw.uploadUrl,
-          ifNoneMatch: Kw.ifNoneMatch
+          url: xm.uploadUrl,
+          ifNoneMatch: xm.ifNoneMatch
         }
       }
     }
 
-    function rd(ww) {
-      return 8 + ww
+    function uH(mm) {
+      return 8 + mm
     }
-    class ld {
-      constructor(ww, dw, xw, sw, Kw) {
-        let ow = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
-        this.uploader = ww, this.slots = dw, this.manifest = xw, this.journal = sw, this.cut = Kw, this.joiner = ow, this.segments = new Map, this.storedWhole = new Map, this.openJournalId = null, this.cutJournalId = null
+    class TH {
+      constructor(mm, Hm, Um, dm, xm) {
+        let Am = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
+        this.uploader = mm, this.slots = Hm, this.manifest = Um, this.journal = dm, this.cut = xm, this.joiner = Am, this.segments = new Map, this.storedWhole = new Map, this.openJournalId = null, this.cutJournalId = null
       }
-      onWorkerMessage(ww, dw) {
-        switch (ww.type) {
+      onWorkerMessage(mm, Hm) {
+        switch (mm.type) {
           case "videoSegmentOpened": {
-            var xw, sw;
-            if (null !== (xw = this.joiner) && void 0 !== xw && xw.accepting) {
-              var Kw;
-              const dw = this.uploader.takeSequence("video");
-              this.joiner.open(ww.journalId, dw), this.openJournalId = ww.journalId, null === (Kw = this.journal) || void 0 === Kw || Kw.videoQueued(ww.journalId, dw);
+            var Um, dm;
+            if (null !== (Um = this.joiner) && void 0 !== Um && Um.accepting) {
+              var xm;
+              const Hm = this.uploader.takeSequence("video");
+              this.joiner.open(mm.journalId, Hm), this.openJournalId = mm.journalId, null === (xm = this.journal) || void 0 === xm || xm.videoQueued(mm.journalId, Hm);
               break
             }
-            const ow = this.uploader.openSegment("video", "video/mp4", this.slots, dw);
-            this.segments.set(ww.journalId, {
-              sequence: ow,
+            const Am = this.uploader.openSegment("video", "video/mp4", this.slots, Hm);
+            this.segments.set(mm.journalId, {
+              sequence: Am,
               settledParts: 0,
               totalParts: null,
               landedParts: 0,
               listedParts: 0,
               uploaded: !1
-            }), this.openJournalId = ww.journalId, null === (sw = this.journal) || void 0 === sw || sw.videoQueued(ww.journalId, ow);
+            }), this.openJournalId = mm.journalId, null === (dm = this.journal) || void 0 === dm || dm.videoQueued(mm.journalId, Am);
             break
           }
           case "videoPart": {
-            var ow;
-            if (null !== (ow = this.joiner) && void 0 !== ow && ow.owns(ww.journalId)) {
+            var Am;
+            if (null !== (Am = this.joiner) && void 0 !== Am && Am.owns(mm.journalId)) {
               const {
-                index: dw,
-                bytes: xw,
-                meta: sw,
-                completeUntilUs: Kw,
-                completeUntilIndex: ow
-              } = ww;
-              this.joiner.addPart(ww.journalId, {
-                index: dw,
-                bytes: xw,
-                meta: sw,
-                completeUntilUs: Kw,
-                completeUntilIndex: ow
+                index: Hm,
+                bytes: Um,
+                meta: dm,
+                completeUntilUs: xm,
+                completeUntilIndex: Am
+              } = mm;
+              this.joiner.addPart(mm.journalId, {
+                index: Hm,
+                bytes: Um,
+                meta: dm,
+                completeUntilUs: xm,
+                completeUntilIndex: Am
               });
               break
             }
-            const dw = this.segments.get(ww.journalId);
-            void 0 !== dw && this.enqueuePart(ww.journalId, dw.sequence, ww);
+            const Hm = this.segments.get(mm.journalId);
+            void 0 !== Hm && this.enqueuePart(mm.journalId, Hm.sequence, mm);
             break
           }
           case "videoSegmentClosed": {
-            var vw;
-            if (null !== (vw = this.joiner) && void 0 !== vw && vw.owns(ww.journalId)) {
-              var Ow;
-              if (this.openJournalId === ww.journalId && (this.openJournalId = null), ww.parts > 0) this.joiner.close(ww.journalId, ww.parts);
-              else this.joiner.forget(ww.journalId), null === (Ow = this.journal) || void 0 === Ow || Ow.videoSettled(ww.journalId);
+            var Dm;
+            if (null !== (Dm = this.joiner) && void 0 !== Dm && Dm.owns(mm.journalId)) {
+              var Bm;
+              if (this.openJournalId === mm.journalId && (this.openJournalId = null), mm.parts > 0) this.joiner.close(mm.journalId, mm.parts);
+              else this.joiner.forget(mm.journalId), null === (Bm = this.journal) || void 0 === Bm || Bm.videoSettled(mm.journalId);
               break
             }
-            const dw = this.segments.get(ww.journalId);
-            if (void 0 === dw) break;
-            dw.totalParts = ww.parts, this.openJournalId === ww.journalId && (this.openJournalId = null), this.maybeDone(ww.journalId, dw);
+            const Hm = this.segments.get(mm.journalId);
+            if (void 0 === Hm) break;
+            Hm.totalParts = mm.parts, this.openJournalId === mm.journalId && (this.openJournalId = null), this.maybeDone(mm.journalId, Hm);
             break
           }
         }
       }
-      joinedStored(ww, dw, xw) {
-        this.manifest.setVideoSegment(dw, xw.meta, null), this.storedWhole.set(dw, ww)
+      joinedStored(mm, Hm, Um) {
+        this.manifest.setVideoSegment(Hm, Um.meta, null), this.storedWhole.set(Hm, mm)
       }
-      joinedHandedBack(ww, dw, xw, sw) {
-        const Kw = {
-          sequence: dw,
+      joinedHandedBack(mm, Hm, Um, dm) {
+        const xm = {
+          sequence: Hm,
           settledParts: 0,
-          totalParts: sw,
+          totalParts: dm,
           landedParts: 0,
           listedParts: 0,
           uploaded: !1
         };
-        this.segments.set(ww, Kw), this.uploader.prefetchTargets("video", dw, "video/mp4", this.slots);
-        for (const ow of xw) this.enqueuePart(ww, dw, ow)
+        this.segments.set(mm, xm), this.uploader.prefetchTargets("video", Hm, "video/mp4", this.slots);
+        for (const Am of Um) this.enqueuePart(mm, Hm, Am)
       }
-      enqueuePart(ww, dw, xw) {
+      enqueuePart(mm, Hm, Um) {
         this.uploader.enqueue({
           kind: "video",
           contentType: "video/mp4",
-          bytes: xw.bytes,
+          bytes: Um.bytes,
           meta: {
             type: "video",
-            meta: xw.meta,
-            journalId: ww,
-            index: xw.index,
-            completeUntilUs: xw.completeUntilUs,
-            completeUntilIndex: xw.completeUntilIndex
+            meta: Um.meta,
+            journalId: mm,
+            index: Um.index,
+            completeUntilUs: Um.completeUntilUs,
+            completeUntilIndex: Um.completeUntilIndex
           },
           part: {
-            sequence: dw,
-            index: xw.index,
+            sequence: Hm,
+            index: Um.index,
             slots: this.slots
           }
         })
       }
-      landed(ww, dw) {
-        if (null !== ww.completeUntilUs && ww.meta.endMs > ww.meta.startMs) {
-          var xw, sw;
-          const Kw = this.segments.get(ww.journalId);
-          void 0 !== Kw && (Kw.landedParts = ww.index + 1), this.manifest.setVideoSegment(dw, ww.meta, ww.index + 1), null === (xw = this.journal) || void 0 === xw || xw.videoPartLanded(ww.journalId, {
-            partsLanded: ww.index + 1,
-            completeUntilUs: ww.completeUntilUs,
-            meta: ww.meta
-          }, null !== (sw = ww.completeUntilIndex) && void 0 !== sw ? sw : 0)
+      landed(mm, Hm) {
+        if (null !== mm.completeUntilUs && mm.meta.endMs > mm.meta.startMs) {
+          var Um, dm;
+          const xm = this.segments.get(mm.journalId);
+          void 0 !== xm && (xm.landedParts = mm.index + 1), this.manifest.setVideoSegment(Hm, mm.meta, mm.index + 1), null === (Um = this.journal) || void 0 === Um || Um.videoPartLanded(mm.journalId, {
+            partsLanded: mm.index + 1,
+            completeUntilUs: mm.completeUntilUs,
+            meta: mm.meta
+          }, null !== (dm = mm.completeUntilIndex) && void 0 !== dm ? dm : 0)
         }
-        this.settled(ww)
+        this.settled(mm)
       }
-      dropped(ww) {
-        this.settled(ww), ww.journalId === this.openJournalId && ww.journalId !== this.cutJournalId && (this.cutJournalId = ww.journalId, this.cut())
+      dropped(mm) {
+        this.settled(mm), mm.journalId === this.openJournalId && mm.journalId !== this.cutJournalId && (this.cutJournalId = mm.journalId, this.cut())
       }
-      listed(ww, dw) {
-        if (null !== dw)
-          for (const [sw, Kw] of this.segments) Kw.sequence === ww && (Kw.listedParts = Math.max(Kw.listedParts, dw), this.maybeDone(sw, Kw));
+      listed(mm, Hm) {
+        if (null !== Hm)
+          for (const [dm, xm] of this.segments) xm.sequence === mm && (xm.listedParts = Math.max(xm.listedParts, Hm), this.maybeDone(dm, xm));
         else {
-          const dw = this.storedWhole.get(ww);
-          var xw;
-          void 0 !== dw && (this.storedWhole.delete(ww), null === (xw = this.journal) || void 0 === xw || xw.videoSettled(dw))
+          const Hm = this.storedWhole.get(mm);
+          var Um;
+          void 0 !== Hm && (this.storedWhole.delete(mm), null === (Um = this.journal) || void 0 === Um || Um.videoSettled(Hm))
         }
       }
-      settled(ww) {
-        const dw = this.segments.get(ww.journalId);
-        void 0 !== dw && (dw.settledParts++, this.maybeDone(ww.journalId, dw))
+      settled(mm) {
+        const Hm = this.segments.get(mm.journalId);
+        void 0 !== Hm && (Hm.settledParts++, this.maybeDone(mm.journalId, Hm))
       }
-      maybeDone(ww, dw) {
-        if (null === dw.totalParts || dw.settledParts < dw.totalParts) return;
-        const xw = dw.listedParts >= dw.landedParts;
-        var sw, Kw;
-        dw.uploaded || (dw.uploaded = !0, this.uploader.closeSegment("video", dw.sequence), xw || null === (sw = this.journal) || void 0 === sw || sw.videoUploaded(ww));
-        xw && (this.segments.delete(ww), null === (Kw = this.journal) || void 0 === Kw || Kw.videoSettled(ww))
+      maybeDone(mm, Hm) {
+        if (null === Hm.totalParts || Hm.settledParts < Hm.totalParts) return;
+        const Um = Hm.listedParts >= Hm.landedParts;
+        var dm, xm;
+        Hm.uploaded || (Hm.uploaded = !0, this.uploader.closeSegment("video", Hm.sequence), Um || null === (dm = this.journal) || void 0 === dm || dm.videoUploaded(mm));
+        Um && (this.segments.delete(mm), null === (xm = this.journal) || void 0 === xm || xm.videoSettled(mm))
       }
     }
-    var kd = xw(7922),
-      Qd = xw(7913),
-      Rd = xw(7891);
-    const zd = {
+    var eH = Um(7944),
+      SH = Um(7935),
+      rH = Um(7918);
+    const gH = {
       segmentDurationMs: 3e4,
       maxFrames: 64,
-      maxBytes: (ed = 64, Gd = Jw.n, 9 + ed * rd(Gd))
+      maxBytes: (yH = 64, EH = Xm.n, 9 + yH * uH(EH))
     };
-    var ed, Gd;
-    const Fd = {
-        msPerSecond: ow.desktop.captureBudgetMsPerSecond,
-        frameCostFloorMs: ow.desktop.captureFrameCostFloorMs
+    var yH, EH;
+    const VH = {
+        msPerSecond: Am.desktop.captureBudgetMsPerSecond,
+        frameCostFloorMs: Am.desktop.captureFrameCostFloorMs
       },
-      Zd = {
+      WH = {
         count: 1,
-        maxBytes: zd.maxBytes
+        maxBytes: gH.maxBytes
       };
-    class Xd {
-      constructor(ww, dw) {
-        this.deps = ww, this.videoStatus = dw, this.worker = null, this.capture = null, this.uploads = null, this.joiner = null, this.qualityLevel = 0, this.statsWindows = 0, this.videoStarted = !1, this.canvasWatch = new Md({
-          onFirstCanvas: ww => {
-            void 0 === ww.noVideo ? this.attachToCanvas(ww) : (0, Qd.k)(this.videoStatus) && (this.deps.debug.videoUnavailableReason = ww.noVideo, this.setVideoStatus("unsupported", null))
+    class OH {
+      constructor(mm, Hm) {
+        this.deps = mm, this.videoStatus = Hm, this.worker = null, this.capture = null, this.uploads = null, this.joiner = null, this.qualityLevel = 0, this.statsWindows = 0, this.videoStarted = !1, this.canvasWatch = new NH({
+          onFirstCanvas: mm => {
+            void 0 === mm.noVideo ? this.attachToCanvas(mm) : (0, SH.q)(this.videoStatus) && (this.deps.debug.videoUnavailableReason = mm.noVideo, this.setVideoStatus("unsupported", null))
           },
-          onCanvasSwapped: ww => {
-            this.deps.telemetry.writeEvent("canvasSwapped"), null !== this.capture && void 0 !== ww.noVideo ? this.videoUnavailable(ww.noVideo) : null !== this.capture && (this.capture.start(ww), this.postToWorker({
+          onCanvasSwapped: mm => {
+            this.deps.telemetry.writeEvent("canvasSwapped"), null !== this.capture && void 0 !== mm.noVideo ? this.videoUnavailable(mm.noVideo) : null !== this.capture && (this.capture.start(mm), this.postToWorker({
               type: "cut"
             }))
           },
-          onResized: ww => {
+          onResized: mm => {
             this.postToWorker({
               type: "resize",
-              cssSize: ww
+              cssSize: mm
             })
           },
           onContextLost: () => {
@@ -1902,322 +1902,322 @@ export const modules = {
           }
         })
       }
-      attachToCanvas(ww) {
-        const dw = this.deps.videoConfig;
-        let xw = null,
-          sw = "video";
-        if ("recorded_stills" === this.videoStatus ? (xw = () => {
-            this.startStills(ww)
-          }, sw = "stills") : "no_game" === this.videoStatus && null !== dw && (xw = () => {
-            this.startVideo(ww, dw), this.setVideoStatus("not_filmed", null)
-          }), null !== xw) try {
-          xw()
-        } catch (Kw) {
-          console.warn(`Session replay couldn't start its ${sw}; recording DOM and events without it.`, Kw), this.videoUnavailable(`${sw} couldn't start: ${Kw instanceof Error?Kw.message:String(Kw)}`)
+      attachToCanvas(mm) {
+        const Hm = this.deps.videoConfig;
+        let Um = null,
+          dm = "video";
+        if ("recorded_stills" === this.videoStatus ? (Um = () => {
+            this.startStills(mm)
+          }, dm = "stills") : "no_game" === this.videoStatus && null !== Hm && (Um = () => {
+            this.startVideo(mm, Hm), this.setVideoStatus("not_filmed", null)
+          }), null !== Um) try {
+          Um()
+        } catch (xm) {
+          console.warn(`Session replay couldn't start its ${dm}; recording DOM and events without it.`, xm), this.videoUnavailable(`${dm} couldn't start: ${xm instanceof Error?xm.message:String(xm)}`)
         }
       }
-      startVideo(ww, dw) {
-        var xw, sw, Kw;
-        const ow = new Cd,
-          vw = (0, Jw.q)(dw),
-          Ow = () => {
+      startVideo(mm, Hm) {
+        var Um, dm, xm;
+        const Am = new FH,
+          Dm = (0, Xm.t)(Hm),
+          Bm = () => {
             this.postToWorker({
               type: "cut"
             })
           },
-          Ww = null === this.deps.joinerAccess ? null : this.createJoiner(this.deps.joinerAccess, (() => Sw), Ow),
-          Sw = new ld(this.deps.uploader, vw, this.deps.manifest, this.deps.journal, Ow, Ww);
-        this.beginCapture(ow, Sw), this.joiner = Ww, this.deps.debug.joiner = null !== (xw = null === Ww || void 0 === Ww ? void 0 : Ww.stats) && void 0 !== xw ? xw : null;
-        const Cw = (0, Qw.getOperatingSystem)(),
-          Hw = (0, kw.c)();
+          Pm = null === this.deps.joinerAccess ? null : this.createJoiner(this.deps.joinerAccess, (() => Lm), Bm),
+          Lm = new TH(this.deps.uploader, Dm, this.deps.manifest, this.deps.journal, Bm, Pm);
+        this.beginCapture(Am, Lm), this.joiner = Pm, this.deps.debug.joiner = null !== (Um = null === Pm || void 0 === Pm ? void 0 : Pm.stats) && void 0 !== Um ? Um : null;
+        const Fm = (0, gm.getOperatingSystem)(),
+          hm = (0, rm.c)();
         this.postToWorker({
           type: "init",
-          videoConfig: dw,
+          videoConfig: Hm,
           partPlan: {
-            ...vw,
-            partDurationMs: dw.partDurationMs,
-            keyframeIntervalMs: dw.keyframeIntervalMs
+            ...Dm,
+            partDurationMs: Hm.partDurationMs,
+            keyframeIntervalMs: Hm.keyframeIntervalMs
           },
           cssSize: this.canvasWatch.cssSize,
           encoderPreference: {
-            preferSoftware: dw.softwareEncoderPlatforms.includes(Cw),
-            preferQualityLatency: "ios" === Cw
+            preferSoftware: Hm.softwareEncoderPlatforms.includes(Fm),
+            preferQualityLatency: "ios" === Fm
           },
-          journalRecordingId: null !== (sw = null === (Kw = this.deps.journal) || void 0 === Kw ? void 0 : Kw.recordingId) && void 0 !== sw ? sw : null
+          journalRecordingId: null !== (dm = null === (xm = this.deps.journal) || void 0 === xm ? void 0 : xm.recordingId) && void 0 !== dm ? dm : null
         });
-        const bw = function(ww, dw, xw, sw) {
-          const Kw = sw && ww.streamGrabEngines.includes(xw) ? "stream" : ww.videoFrameGrabPlatforms.includes(dw) ? "videoFrame" : "bitmap";
+        const bm = function(mm, Hm, Um, dm) {
+          const xm = dm && mm.streamGrabEngines.includes(Um) ? "stream" : mm.videoFrameGrabPlatforms.includes(Hm) ? "videoFrame" : "bitmap";
           return {
-            path: Kw,
-            frameCostFloorMs: Math.max(ww.captureFrameCostFloorMs, "stream" === Kw ? 2.5 : 0, "ios" === dw ? 3.5 : 0)
+            path: xm,
+            frameCostFloorMs: Math.max(mm.captureFrameCostFloorMs, "stream" === xm ? 2.5 : 0, "ios" === Hm ? 3.5 : 0)
           }
-        }(dw, Cw, Hw, Yd.isSupported() && !ww.renderer.endsWith("webgpu"));
-        this.capture = new td(ow, dw.maxFps, {
-          msPerSecond: dw.captureBudgetMsPerSecond,
-          frameCostFloorMs: bw.frameCostFloorMs
+        }(Hm, Fm, hm, RH.isSupported() && !mm.renderer.endsWith("webgpu"));
+        this.capture = new lH(Am, Hm.maxFps, {
+          msPerSecond: Hm.captureBudgetMsPerSecond,
+          frameCostFloorMs: bm.frameCostFloorMs
         }, {
-          path: bw.path,
-          maxMacroblocks: dw.maxMacroblocks,
+          path: bm.path,
+          maxMacroblocks: Hm.maxMacroblocks,
           cssSize: () => this.canvasWatch.cssSize
         }, {
-          unavailable: ww => {
-            this.endVideo(), this.videoStopped("stopped_error", ww)
+          unavailable: mm => {
+            this.endVideo(), this.videoStopped("stopped_error", mm)
           },
-          pausedChanged: Rd.k
-        }), this.capture.start(ww)
+          pausedChanged: rH.g
+        }), this.capture.start(mm)
       }
-      startStills(ww) {
-        const dw = new Cd,
-          xw = new ld(this.deps.uploader, Zd, this.deps.manifest, null, (() => {
+      startStills(mm) {
+        const Hm = new FH,
+          Um = new TH(this.deps.uploader, WH, this.deps.manifest, null, (() => {
             this.postToWorker({
               type: "cut"
             })
           }));
-        this.beginCapture(dw, xw), this.postToWorker({
+        this.beginCapture(Hm, Um), this.postToWorker({
           type: "stillsInit",
-          plan: zd
-        }), this.capture = new td(dw, 2, Fd, {
+          plan: gH
+        }), this.capture = new lH(Hm, 2, VH, {
           path: "bitmap",
           maxMacroblocks: 920,
           cssSize: () => this.canvasWatch.cssSize
         }, {
-          unavailable: ww => {
-            this.endVideo(), this.videoStopped("stopped_error", ww)
+          unavailable: mm => {
+            this.endVideo(), this.videoStopped("stopped_error", mm)
           },
-          pausedChanged: Rd.k
-        }), this.capture.start(ww)
+          pausedChanged: rH.g
+        }), this.capture.start(mm)
       }
-      beginCapture(ww, dw) {
-        ww.onmessage = ww => {
-          this.onWorkerMessage(ww.data, dw)
-        }, ww.onerror = dw => {
-          console.error("Session replay video worker error.", dw.message), this.worker === ww && (this.endVideo(), this.videoStopped("stopped_error", `video worker failed: ${dw.message||"it didn't load"}`))
-        }, this.worker = ww, this.uploads = dw, this.videoStarted = !0, this.deps.stills.start()
+      beginCapture(mm, Hm) {
+        mm.onmessage = mm => {
+          this.onWorkerMessage(mm.data, Hm)
+        }, mm.onerror = Hm => {
+          console.error("Session replay video worker error.", Hm.message), this.worker === mm && (this.endVideo(), this.videoStopped("stopped_error", `video worker failed: ${Hm.message||"it didn't load"}`))
+        }, this.worker = mm, this.uploads = Hm, this.videoStarted = !0, this.deps.stills.start()
       }
-      createJoiner(ww, dw, xw) {
-        return new Nd(ww, this.deps.recording.uploadToken, new xd(ww.url), {
-          stored: (ww, xw, sw) => {
-            dw().joinedStored(ww, xw, sw), this.deps.pageExit.segmentLanded()
+      createJoiner(mm, Hm, Um) {
+        return new KH(mm, this.deps.recording.uploadToken, new UH(mm.url), {
+          stored: (mm, Um, dm) => {
+            Hm().joinedStored(mm, Um, dm), this.deps.pageExit.segmentLanded()
           },
-          handBack: (ww, xw, sw, Kw) => {
-            dw().joinedHandedBack(ww, xw, sw, Kw)
+          handBack: (mm, Um, dm, xm) => {
+            Hm().joinedHandedBack(mm, Um, dm, xm)
           },
-          cut: xw
+          cut: Um
         }, {
-          wait: pd,
+          wait: tH,
           nowMs: Date.now,
-          maxHeldBytes: nd[this.deps.platformType]
+          maxHeldBytes: sH[this.deps.platformType]
         })
       }
-      onWorkerMessage(ww, dw) {
-        var xw, sw, Kw, ow;
-        switch (ww.type) {
+      onWorkerMessage(mm, Hm) {
+        var Um, dm, xm, Am;
+        switch (mm.type) {
           case "videoSegmentOpened":
           case "videoPart":
           case "videoSegmentClosed":
-            "not_filmed" === this.videoStatus && this.setVideoStatus("recorded", null), dw.onWorkerMessage(ww, "videoSegmentOpened" === ww.type ? null === (xw = this.deps.dom()) || void 0 === xw ? void 0 : xw.cutForVideo() : void 0), this.deps.debug.uploadBacklogBytes = this.deps.uploader.backlogBytes;
+            "not_filmed" === this.videoStatus && this.setVideoStatus("recorded", null), Hm.onWorkerMessage(mm, "videoSegmentOpened" === mm.type ? null === (Um = this.deps.dom()) || void 0 === Um ? void 0 : Um.cutForVideo() : void 0), this.deps.debug.uploadBacklogBytes = this.deps.uploader.backlogBytes;
             break;
           case "still":
-            this.deps.stills.received(ww, document.hidden);
+            this.deps.stills.received(mm, document.hidden);
             break;
           case "stats":
-            Kw = this.deps.debug, ow = ww.stats, Kw.workerStats.push(ow), Kw.workerStats.length > 120 && Kw.workerStats.shift(), this.deps.debug.uploadBacklogBytes = this.deps.uploader.backlogBytes, this.maybeLogStats(ww.stats);
+            xm = this.deps.debug, Am = mm.stats, xm.workerStats.push(Am), xm.workerStats.length > 120 && xm.workerStats.shift(), this.deps.debug.uploadBacklogBytes = this.deps.uploader.backlogBytes, this.maybeLogStats(mm.stats);
             break;
           case "qualityChanged":
-            this.qualityLevel = ww.level, null === (sw = this.capture) || void 0 === sw || sw.setMaxFps(ww.maxFps), this.deps.debug.qualityChanges.push({
-              atMs: (0, Tw.c)(),
-              level: ww.level,
-              maxFps: ww.maxFps,
-              reason: ww.reason
-            }), this.deps.experiment.logStats && console.warn(`Session replay stats: quality level ${ww.level} (${ww.reason})`), this.deps.telemetry.writeEvent("qualityChanged");
+            this.qualityLevel = mm.level, null === (dm = this.capture) || void 0 === dm || dm.setMaxFps(mm.maxFps), this.deps.debug.qualityChanges.push({
+              atMs: (0, jm.c)(),
+              level: mm.level,
+              maxFps: mm.maxFps,
+              reason: mm.reason
+            }), this.deps.experiment.logStats && console.warn(`Session replay stats: quality level ${mm.level} (${mm.reason})`), this.deps.telemetry.writeEvent("qualityChanged");
             break;
           case "videoUnavailable":
-            this.videoUnavailable(ww.reason)
+            this.videoUnavailable(mm.reason)
         }
       }
-      videoUnavailable(ww) {
-        var dw, xw;
-        null === (dw = this.capture) || void 0 === dw || dw.stop(), this.capture = null, null === (xw = this.worker) || void 0 === xw || xw.terminate(), this.worker = null, this.videoStopped("stopped_error", ww)
+      videoUnavailable(mm) {
+        var Hm, Um;
+        null === (Hm = this.capture) || void 0 === Hm || Hm.stop(), this.capture = null, null === (Um = this.worker) || void 0 === Um || Um.terminate(), this.worker = null, this.videoStopped("stopped_error", mm)
       }
-      videoStopped(ww, dw) {
-        (0, Qd.k)(this.videoStatus) && !this.deps.isStopped() && (this.deps.debug.videoUnavailableReason = dw, "stopped_error" === ww && this.deps.telemetry.writeEvent("captureFailed"), this.setVideoStatus(ww, dw))
+      videoStopped(mm, Hm) {
+        (0, SH.q)(this.videoStatus) && !this.deps.isStopped() && (this.deps.debug.videoUnavailableReason = Hm, "stopped_error" === mm && this.deps.telemetry.writeEvent("captureFailed"), this.setVideoStatus(mm, Hm))
       }
-      setVideoStatus(ww, dw) {
-        this.videoStatus = ww, (0, Qd.k)(ww) || (0, kd.k)("dom_only", this.deps.recording), null !== this.deps.dom() && (0, Rd.n)(ww, dw)
+      setVideoStatus(mm, Hm) {
+        this.videoStatus = mm, (0, SH.q)(mm) || (0, eH.k)("dom_only", this.deps.recording), null !== this.deps.dom() && (0, rH.k)(mm, Hm)
       }
-      maybeLogStats(ww) {
+      maybeLogStats(mm) {
         if (!this.deps.experiment.logStats || ++this.statsWindows % 6 !== 0) return;
-        const dw = Math.round(1e3 * ww.encodedFrames / ww.windowMs);
-        console.warn(`Session replay stats: ${dw} fps encoded, ${ww.encodeWidth}x${ww.encodeHeight} ${ww.hardwareAcceleration}`)
+        const Hm = Math.round(1e3 * mm.encodedFrames / mm.windowMs);
+        console.warn(`Session replay stats: ${Hm} fps encoded, ${mm.encodeWidth}x${mm.encodeHeight} ${mm.hardwareAcceleration}`)
       }
       onCellular() {
-        (0, Qd.k)(this.videoStatus) && (this.videoStarted ? (this.endVideo(), this.videoStopped("stopped_cellular", "moved onto cellular data")) : this.setVideoStatus("skipped_cellular", null))
+        (0, SH.q)(this.videoStatus) && (this.videoStarted ? (this.endVideo(), this.videoStopped("stopped_cellular", "moved onto cellular data")) : this.setVideoStatus("skipped_cellular", null))
       }
       endVideo() {
-        var ww;
-        null === (ww = this.capture) || void 0 === ww || ww.stop(), this.capture = null, this.postToWorker({
+        var mm;
+        null === (mm = this.capture) || void 0 === mm || mm.stop(), this.capture = null, this.postToWorker({
           type: "flush"
         });
-        const dw = this.worker;
+        const Hm = this.worker;
         this.worker = null, setTimeout((() => {
-          null === dw || void 0 === dw || dw.terminate()
+          null === Hm || void 0 === Hm || Hm.terminate()
         }), 15e3)
       }
-      postToWorker(ww) {
-        var dw;
-        null === (dw = this.worker) || void 0 === dw || dw.postMessage(ww)
+      postToWorker(mm) {
+        var Hm;
+        null === (Hm = this.worker) || void 0 === Hm || Hm.postMessage(mm)
       }
     }
-    const Bd = 3 * aw.c / 4,
-      Ld = {
+    const fH = 3 * nm.c / 4,
+      GH = {
         desktop: 88080384,
         mobile: 16777216,
         tablet: 16777216
       };
-    var gd = xw(43315);
-    const wx = {
+    var wH = Um(43614);
+    const YH = {
         count: 1,
-        maxBytes: Jw.n
+        maxBytes: Xm.n
       },
-      dx = "image/jpeg";
-    class xx {
-      constructor(ww, dw, xw) {
-        let sw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : aw.e;
-        this.uploader = ww, this.manifest = dw, this.relay = xw, this.keepalive = sw, this.latest = null, this.queued = null, this.nextSequence = 0, this.refreshTimer = null, this.stopped = !1
+      iH = "image/jpeg";
+    class mU {
+      constructor(mm, Hm, Um) {
+        let dm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : nm.g;
+        this.uploader = mm, this.manifest = Hm, this.relay = Um, this.keepalive = dm, this.latest = null, this.queued = null, this.nextSequence = 0, this.refreshTimer = null, this.stopped = !1
       }
       start() {
         this.prefetchNext(), this.refreshTimer = setInterval((() => {
           this.prefetchNext()
         }), 15e5)
       }
-      received(ww, dw) {
+      received(mm, Hm) {
         let {
-          bytes: xw,
-          small: sw,
-          atMs: Kw
-        } = ww;
-        const ow = xw.byteLength <= wx.maxBytes ? xw : sw;
-        null !== ow && (this.latest = {
-          bytes: ow,
-          small: sw,
-          atMs: Kw
-        }, dw && this.upload())
+          bytes: Um,
+          small: dm,
+          atMs: xm
+        } = mm;
+        const Am = Um.byteLength <= YH.maxBytes ? Um : dm;
+        null !== Am && (this.latest = {
+          bytes: Am,
+          small: dm,
+          atMs: xm
+        }, Hm && this.upload())
       }
       upload() {
-        var ww, dw;
-        const xw = this.latest;
-        if (this.stopped || null === xw || xw.atMs <= (null !== (ww = null === (dw = this.queued) || void 0 === dw ? void 0 : dw.atMs) && void 0 !== ww ? ww : -1 / 0)) return;
-        const sw = this.takeSequence();
+        var mm, Hm;
+        const Um = this.latest;
+        if (this.stopped || null === Um || Um.atMs <= (null !== (mm = null === (Hm = this.queued) || void 0 === Hm ? void 0 : Hm.atMs) && void 0 !== mm ? mm : -1 / 0)) return;
+        const dm = this.takeSequence();
         this.queued = {
-          atMs: xw.atMs,
-          sequence: sw
+          atMs: Um.atMs,
+          sequence: dm
         }, this.uploader.enqueue({
           kind: "still",
-          contentType: dx,
-          bytes: xw.bytes,
+          contentType: iH,
+          bytes: Um.bytes,
           meta: {
             type: "still",
-            atMs: xw.atMs,
-            sequence: sw
+            atMs: Um.atMs,
+            sequence: dm
           },
           part: {
-            sequence: sw,
+            sequence: dm,
             index: 0,
-            slots: wx
+            slots: YH
           }
         })
       }
-      landed(ww) {
-        this.manifest.setStill(ww.atMs, ww.sequence), this.uploader.closeSegment("still", ww.sequence)
+      landed(mm) {
+        this.manifest.setStill(mm.atMs, mm.sequence), this.uploader.closeSegment("still", mm.sequence)
       }
-      dropped(ww) {
-        this.uploader.closeSegment("still", ww.sequence)
+      dropped(mm) {
+        this.uploader.closeSegment("still", mm.sequence)
       }
       beacon() {
-        var ww, dw, xw, sw;
-        const Kw = this.latest;
-        if (this.stopped || null === Kw || Kw.atMs <= (null !== (ww = null === (dw = this.manifest.contents.still) || void 0 === dw ? void 0 : dw.atMs) && void 0 !== ww ? ww : -1 / 0)) return;
-        const ow = (null === (xw = this.queued) || void 0 === xw ? void 0 : xw.atMs) === Kw.atMs ? this.queued : null;
-        if (null !== ow && this.keepalive.isInFlight(dx)) return void this.manifest.setStill(Kw.atMs, ow.sequence);
-        const vw = null !== (sw = null === ow || void 0 === ow ? void 0 : ow.sequence) && void 0 !== sw ? sw : this.nextSequence,
-          Ow = this.uploader.peekTarget("still", vw, 0);
-        if (void 0 !== Ow)
-          for (const Ww of [Kw.bytes, Kw.small])
-            if (null !== Ww && this.sendBeacon(Ow, Ww)) return null === ow && this.takeSequence(), void this.manifest.setStill(Kw.atMs, vw)
+        var mm, Hm, Um, dm;
+        const xm = this.latest;
+        if (this.stopped || null === xm || xm.atMs <= (null !== (mm = null === (Hm = this.manifest.contents.still) || void 0 === Hm ? void 0 : Hm.atMs) && void 0 !== mm ? mm : -1 / 0)) return;
+        const Am = (null === (Um = this.queued) || void 0 === Um ? void 0 : Um.atMs) === xm.atMs ? this.queued : null;
+        if (null !== Am && this.keepalive.isInFlight(iH)) return void this.manifest.setStill(xm.atMs, Am.sequence);
+        const Dm = null !== (dm = null === Am || void 0 === Am ? void 0 : Am.sequence) && void 0 !== dm ? dm : this.nextSequence,
+          Bm = this.uploader.peekTarget("still", Dm, 0);
+        if (void 0 !== Bm)
+          for (const Pm of [xm.bytes, xm.small])
+            if (null !== Pm && this.sendBeacon(Bm, Pm)) return null === Am && this.takeSequence(), void this.manifest.setStill(xm.atMs, Dm)
       }
-      sendBeacon(ww, dw) {
-        var xw, sw;
-        const Kw = null !== (xw = null === (sw = this.relay) || void 0 === sw ? void 0 : sw.beacon({
+      sendBeacon(mm, Hm) {
+        var Um, dm;
+        const xm = null !== (Um = null === (dm = this.relay) || void 0 === dm ? void 0 : dm.beacon({
           method: "POST",
-          url: ww.url,
-          fields: ww.fields
-        }, dw, dx, this.keepalive)) && void 0 !== xw ? xw : null;
-        if (null !== Kw) return Kw;
+          url: mm.url,
+          fields: mm.fields
+        }, Hm, iH, this.keepalive)) && void 0 !== Um ? Um : null;
+        if (null !== xm) return xm;
         const {
-          form: ow,
-          byteLength: vw
-        } = (0, gd.i)(ww, dw, dx);
-        return this.keepalive.sendUploadBeacon(ww.url, ow, vw)
+          form: Am,
+          byteLength: Dm
+        } = (0, wH.j)(mm, Hm, iH);
+        return this.keepalive.sendUploadBeacon(mm.url, Am, Dm)
       }
       stop() {
         this.stopped = !0, null !== this.refreshTimer && clearInterval(this.refreshTimer)
       }
       takeSequence() {
-        const ww = this.nextSequence++;
-        return this.prefetchNext(), ww
+        const mm = this.nextSequence++;
+        return this.prefetchNext(), mm
       }
       prefetchNext() {
-        this.stopped || this.uploader.prefetchTargets("still", this.nextSequence, dx, wx)
+        this.stopped || this.uploader.prefetchTargets("still", this.nextSequence, iH, YH)
       }
     }
-    var sx = xw(7902),
-      Kx = xw(43323),
-      ox = xw(43332),
-      vx = xw(43345),
-      Ox = xw(10267),
-      Wx = xw(10271);
+    var HU = Um(7931),
+      UU = Um(43617),
+      dU = Um(43619),
+      xU = Um(43636),
+      AU = Um(10351),
+      DU = Um(10353);
 
-    function Sx(ww) {
-      return 50 * Math.floor(ww / 50)
+    function BU(mm) {
+      return 50 * Math.floor(mm / 50)
     }
-    class Cx {
+    class PU {
       constructor() {
-        this.writer = new Ox.c((0, Tw.c)()), this.framesSinceFpsSample = 0, this.lastFpsSampleMs = performance.now(), this.unsubscribers = [], this.actionBits = 0, this.pointerLocked = !1, this.carriedBytes = 0
+        this.writer = new AU.d((0, jm.c)()), this.framesSinceFpsSample = 0, this.lastFpsSampleMs = performance.now(), this.unsubscribers = [], this.actionBits = 0, this.pointerLocked = !1, this.carriedBytes = 0
       }
-      attach(ww, dw, xw) {
-        null !== ww && (this.setActionBits(ww.getActionBits(), (0, Tw.c)()), this.setPointerLocked(ww.isPointerLocked(), (0, Tw.c)()), this.unsubscribers.push(ww.onKey(((ww, dw, sw, Kw, ow, vw) => {
-          const Ow = (0, Wx.f)(ww);
-          ow || !xw ? this.writer.writeKey(Sx(vw), Ow, dw, sw, Kw) : 0 !== Ow && null === (0, Wx.i)(ww) && this.writer.writeKey(Sx(vw), 0, dw, sw, Kw)
-        })), ww.onActions(((ww, dw) => {
-          this.setActionBits(ww, dw)
-        })), ww.onPointerLock(((ww, dw) => {
-          this.setPointerLocked(ww, dw)
-        })))), this.unsubscribers.push((0, cd.nb)((() => {
-          const ww = (0, cd.h)();
-          this.writer.writeFrame((0, Tw.c)() - ww, ww), this.framesSinceFpsSample++, dw()
+      attach(mm, Hm, Um) {
+        null !== mm && (this.setActionBits(mm.getActionBits(), (0, jm.c)()), this.setPointerLocked(mm.isPointerLocked(), (0, jm.c)()), this.unsubscribers.push(mm.onKey(((mm, Hm, dm, xm, Am, Dm) => {
+          const Bm = (0, DU.d)(mm);
+          Am || !Um ? this.writer.writeKey(BU(Dm), Bm, Hm, dm, xm) : 0 !== Bm && null === (0, DU.e)(mm) && this.writer.writeKey(BU(Dm), 0, Hm, dm, xm)
+        })), mm.onActions(((mm, Hm) => {
+          this.setActionBits(mm, Hm)
+        })), mm.onPointerLock(((mm, Hm) => {
+          this.setPointerLocked(mm, Hm)
+        })))), this.unsubscribers.push((0, IH.jb)((() => {
+          const mm = (0, IH.h)();
+          this.writer.writeFrame((0, jm.c)() - mm, mm), this.framesSinceFpsSample++, Hm()
         })))
       }
-      writeState(ww, dw) {
-        this.writer.writeState((0, Tw.c)(), {
-          backingWidth: ww.canvas.width,
-          backingHeight: ww.canvas.height,
-          cssWidth: ww.cssWidth,
-          cssHeight: ww.cssHeight,
+      writeState(mm, Hm) {
+        this.writer.writeState((0, jm.c)(), {
+          backingWidth: mm.canvas.width,
+          backingHeight: mm.canvas.height,
+          cssWidth: mm.cssWidth,
+          cssHeight: mm.cssHeight,
           devicePixelRatio: window.devicePixelRatio,
-          renderer: ww.renderer,
-          pingMs: ww.pingMs,
-          hidden: dw,
-          qualityLevel: ww.qualityLevel
+          renderer: mm.renderer,
+          pingMs: mm.pingMs,
+          hidden: Hm,
+          qualityLevel: mm.qualityLevel
         })
       }
-      writeEvent(ww) {
-        this.writer.writeEvent((0, Tw.c)(), ww)
+      writeEvent(mm) {
+        this.writer.writeEvent((0, jm.c)(), mm)
       }
       sampleFps() {
-        const ww = performance.now(),
-          dw = ww - this.lastFpsSampleMs,
-          xw = this.framesSinceFpsSample;
-        return this.lastFpsSampleMs = ww, this.framesSinceFpsSample = 0, 0 === xw || dw <= 0 ? null : 1e3 * xw / dw
+        const mm = performance.now(),
+          Hm = mm - this.lastFpsSampleMs,
+          Um = this.framesSinceFpsSample;
+        return this.lastFpsSampleMs = mm, this.framesSinceFpsSample = 0, 0 === Um || Hm <= 0 ? null : 1e3 * Um / Hm
       }
       get recordBytes() {
         return this.writer.recordBytes
@@ -2226,84 +2226,84 @@ export const modules = {
         return this.writer.recordBytes > this.carriedBytes
       }
       takeChunk() {
-        const ww = this.writer.chunkStartMs,
-          dw = (0, Tw.c)(),
-          xw = this.writer.takeChunk(dw);
-        return 0 !== this.actionBits && this.writer.writeActions(dw, this.actionBits), this.pointerLocked && this.writer.writeEvent(dw, "pointerLocked"), this.carriedBytes = this.writer.recordBytes, {
-          bytes: xw,
-          startMs: ww,
-          endMs: dw
+        const mm = this.writer.chunkStartMs,
+          Hm = (0, jm.c)(),
+          Um = this.writer.takeChunk(Hm);
+        return 0 !== this.actionBits && this.writer.writeActions(Hm, this.actionBits), this.pointerLocked && this.writer.writeEvent(Hm, "pointerLocked"), this.carriedBytes = this.writer.recordBytes, {
+          bytes: Um,
+          startMs: mm,
+          endMs: Hm
         }
       }
       stop() {
-        for (const ww of this.unsubscribers) ww();
+        for (const mm of this.unsubscribers) mm();
         this.unsubscribers = []
       }
-      setPointerLocked(ww, dw) {
-        ww !== this.pointerLocked && (this.pointerLocked = ww, this.writer.writeEvent(dw, ww ? "pointerLocked" : "pointerUnlocked"))
+      setPointerLocked(mm, Hm) {
+        mm !== this.pointerLocked && (this.pointerLocked = mm, this.writer.writeEvent(Hm, mm ? "pointerLocked" : "pointerUnlocked"))
       }
-      setActionBits(ww, dw) {
-        ww !== this.actionBits && (this.actionBits = ww, this.writer.writeActions(Sx(dw), ww))
+      setActionBits(mm, Hm) {
+        mm !== this.actionBits && (this.actionBits = mm, this.writer.writeActions(BU(Hm), mm))
       }
     }
-    var Hx = xw(43352);
-    class bx {
-      constructor(ww, dw) {
-        var xw;
-        this.recording = ww, this.telemetry = new Cx, this.manifest = void 0, this.journal = null, this.uploader = void 0, this.video = void 0, this.stills = void 0, this.videoConfig = void 0, this.debug = void 0, this.lifetime = new AbortController, this.timers = [], this.ownFpsMonitor = void 0, this.lowFpsOpen = !1, this.pageExit = void 0, this.dom = void 0;
-        const sw = dw.dryRun ? null : null !== (xw = ww.partJoiner) && void 0 !== xw ? xw : null,
-          Kw = null === sw ? null : (0, gw.h)(sd(sw)),
-          vw = dw.dryRun ? new gd.e : new gd.h((0, iw.c)().segmentUploadUrl, {
-            relay: Kw
+    var LU = Um(43638);
+    class FU {
+      constructor(mm, Hm) {
+        var Um;
+        this.recording = mm, this.telemetry = new PU, this.manifest = void 0, this.journal = null, this.uploader = void 0, this.video = void 0, this.stills = void 0, this.videoConfig = void 0, this.debug = void 0, this.lifetime = new AbortController, this.timers = [], this.ownFpsMonitor = void 0, this.lowFpsOpen = !1, this.pageExit = void 0, this.dom = void 0;
+        const dm = Hm.dryRun ? null : null !== (Um = mm.partJoiner) && void 0 !== Um ? Um : null,
+          xm = null === dm ? null : (0, im.i)(dH(dm)),
+          Dm = Hm.dryRun ? new wH.e : new wH.g((0, Cm.e)().segmentUploadUrl, {
+            relay: xm
           }),
-          Ow = dw.dryRun ? function(ww) {
-            var dw, xw, sw, Kw;
-            const vw = ow[ww],
-              Ow = Fw("replayLowMemoryFps");
+          Bm = Hm.dryRun ? function(mm) {
+            var Hm, Um, dm, xm;
+            const Dm = Am[mm],
+              Bm = Om("replayLowMemoryFps");
             return {
-              ...vw,
-              maxFps: null !== (dw = Fw("replayMaxFps")) && void 0 !== dw ? dw : vw.maxFps,
-              maxMacroblocks: null !== (xw = Fw("replayMaxMacroblocks")) && void 0 !== xw ? xw : vw.maxMacroblocks,
-              captureBudgetMsPerSecond: null !== (sw = Fw("replayCaptureBudgetMs")) && void 0 !== sw ? sw : vw.captureBudgetMsPerSecond,
-              captureFrameCostFloorMs: null !== (Kw = Fw("replayCaptureCostFloorMs")) && void 0 !== Kw ? Kw : vw.captureFrameCostFloorMs,
-              softwareEncoderPlatforms: Zw("replayEncoder", "software", "hardware", vw.softwareEncoderPlatforms),
-              videoFrameGrabPlatforms: Zw("replayGrab", "videoFrame", "bitmap", vw.videoFrameGrabPlatforms),
-              streamGrabEngines: Xw(vw.streamGrabEngines),
-              lowMemoryVideo: null === Ow ? vw.lowMemoryVideo : {
-                ...vw.lowMemoryVideo,
-                maxFps: Ow
+              ...Dm,
+              maxFps: null !== (Hm = Om("replayMaxFps")) && void 0 !== Hm ? Hm : Dm.maxFps,
+              maxMacroblocks: null !== (Um = Om("replayMaxMacroblocks")) && void 0 !== Um ? Um : Dm.maxMacroblocks,
+              captureBudgetMsPerSecond: null !== (dm = Om("replayCaptureBudgetMs")) && void 0 !== dm ? dm : Dm.captureBudgetMsPerSecond,
+              captureFrameCostFloorMs: null !== (xm = Om("replayCaptureCostFloorMs")) && void 0 !== xm ? xm : Dm.captureFrameCostFloorMs,
+              softwareEncoderPlatforms: fm("replayEncoder", "software", "hardware", Dm.softwareEncoderPlatforms),
+              videoFrameGrabPlatforms: fm("replayGrab", "videoFrame", "bitmap", Dm.videoFrameGrabPlatforms),
+              streamGrabEngines: Gm(Dm.streamGrabEngines),
+              lowMemoryVideo: null === Bm ? Dm.lowMemoryVideo : {
+                ...Dm.lowMemoryVideo,
+                maxFps: Bm
               }
             }
-          }(dw.platformType) : ww.videoConfig && (Sw = ww.videoConfig, Cw = dw.platformType, {
-            ...ow[Cw],
-            ...Sw
+          }(Hm.platformType) : mm.videoConfig && (Lm = mm.videoConfig, Fm = Hm.platformType, {
+            ...Am[Fm],
+            ...Lm
           });
-        var Sw, Cw;
-        const Hw = (0, Qd.b)(Ow);
-        this.videoConfig = Ow && (0, Qd.f)(Ow), (0, kd.k)((0, Qd.k)(Hw) ? "video" : "dom_only", ww), this.manifest = new uw(ww.recordingId, ww.uploadToken, !dw.dryRun, {
+        var Lm, Fm;
+        const hm = (0, SH.d)(Bm);
+        this.videoConfig = Bm && (0, SH.j)(Bm), (0, eH.k)((0, SH.q)(hm) ? "video" : "dom_only", mm), this.manifest = new Tm(mm.recordingId, mm.uploadToken, !Hm.dryRun, {
           sendIntervalMs: this.manifestIntervalMs,
-          lateFromMs: ww.expiresAtMs - 6e4,
-          onSend: ww => {
-            var dw;
-            null === (dw = this.journal) || void 0 === dw || dw.manifestSent(ww)
+          lateFromMs: mm.expiresAtMs - 6e4,
+          onSend: mm => {
+            var Hm;
+            null === (Hm = this.journal) || void 0 === Hm || Hm.manifestSent(mm)
           },
-          onListed: ww => {
+          onListed: mm => {
             let {
-              list: dw,
-              value: xw
-            } = ww;
-            var sw, Kw;
-            if ("videoSegments" === dw) null === (sw = this.video.uploads) || void 0 === sw || sw.listed(xw.sequence, null !== (Kw = xw.parts) && void 0 !== Kw ? Kw : null);
-            else if ("telemetrySegments" === dw) {
-              var ow;
-              null === (ow = this.journal) || void 0 === ow || ow.telemetrySettled(xw.sequence)
+              list: Hm,
+              value: Um
+            } = mm;
+            var dm, xm;
+            if ("videoSegments" === Hm) null === (dm = this.video.uploads) || void 0 === dm || dm.listed(Um.sequence, null !== (xm = Um.parts) && void 0 !== xm ? xm : null);
+            else if ("telemetrySegments" === Hm) {
+              var Am;
+              null === (Am = this.journal) || void 0 === Am || Am.telemetrySettled(Um.sequence)
             } else {
-              var vw;
-              null === (vw = this.journal) || void 0 === vw || vw.domSettled(xw.sequence)
+              var Dm;
+              null === (Dm = this.journal) || void 0 === Dm || Dm.domSettled(Um.sequence)
             }
           }
-        }), !dw.dryRun && vx.b.supported && (this.journal = new vd(new vx.b, ww, this.manifest.contents, (0, iw.c)())), this.debug = function() {
-          const ww = {
+        }), !Hm.dryRun && xU.b.supported && (this.journal = new DH(new xU.b, mm, this.manifest.contents, (0, Cm.e)())), this.debug = function() {
+          const mm = {
             stoppedReason: null,
             videoUnavailableReason: null,
             uploadBacklogBytes: 0,
@@ -2314,32 +2314,32 @@ export const modules = {
             captureFrameCost: null,
             joiner: null
           };
-          return window.sessionReplayDebug = ww, ww
-        }(), this.uploader = new ud(vw, ww.uploadToken, {
-          ...Jd,
-          maxBacklogBytes: Ld[dw.platformType],
-          wait: pd
+          return window.sessionReplayDebug = mm, mm
+        }(), this.uploader = new JH(Dm, mm.uploadToken, {
+          ...XH,
+          maxBacklogBytes: GH[Hm.platformType],
+          wait: tH
         }, {
-          onUploaded: (ww, dw) => {
-            var xw;
-            this.debug.uploadedBytesByKind[ww.kind] = (null !== (xw = this.debug.uploadedBytesByKind[ww.kind]) && void 0 !== xw ? xw : 0) + ww.bytes.byteLength, this.debug.uploadBacklogBytes = this.uploader.backlogBytes, this.onSegmentUploaded(ww.meta, dw, ww.bytes), this.pageExit.segmentLanded()
+          onUploaded: (mm, Hm) => {
+            var Um;
+            this.debug.uploadedBytesByKind[mm.kind] = (null !== (Um = this.debug.uploadedBytesByKind[mm.kind]) && void 0 !== Um ? Um : 0) + mm.bytes.byteLength, this.debug.uploadBacklogBytes = this.uploader.backlogBytes, this.onSegmentUploaded(mm.meta, Hm, mm.bytes), this.pageExit.segmentLanded()
           },
-          onDropped: (ww, dw, xw) => {
-            var sw;
-            if (console.warn(`Session replay dropped a ${ww.kind} segment: ${dw}`), this.debug.droppedSegments++, this.debug.uploadBacklogBytes = this.uploader.backlogBytes, "video" === ww.meta.type) this.telemetry.writeEvent("videoSegmentDropped"), null === (sw = this.video.uploads) || void 0 === sw || sw.dropped(ww.meta);
-            else if ("still" === ww.meta.type) this.stills.dropped(ww.meta);
-            else if ("telemetry" === ww.meta.type && null !== xw) {
-              var Kw;
-              null === (Kw = this.journal) || void 0 === Kw || Kw.telemetrySettled(xw)
-            } else if ("dom" === ww.meta.type && null !== xw) {
-              var ow;
-              null === (ow = this.journal) || void 0 === ow || ow.domSettled(xw)
+          onDropped: (mm, Hm, Um) => {
+            var dm;
+            if (console.warn(`Session replay dropped a ${mm.kind} segment: ${Hm}`), this.debug.droppedSegments++, this.debug.uploadBacklogBytes = this.uploader.backlogBytes, "video" === mm.meta.type) this.telemetry.writeEvent("videoSegmentDropped"), null === (dm = this.video.uploads) || void 0 === dm || dm.dropped(mm.meta);
+            else if ("still" === mm.meta.type) this.stills.dropped(mm.meta);
+            else if ("telemetry" === mm.meta.type && null !== Um) {
+              var xm;
+              null === (xm = this.journal) || void 0 === xm || xm.telemetrySettled(Um)
+            } else if ("dom" === mm.meta.type && null !== Um) {
+              var Am;
+              null === (Am = this.journal) || void 0 === Am || Am.domSettled(Um)
             }
           },
-          onStopped: ww => {
-            this.stop(`uploads refused: ${ww}`)
+          onStopped: mm => {
+            this.stop(`uploads refused: ${mm}`)
           }
-        }), this.stills = new xx(this.uploader, this.manifest, Kw), this.pageExit = new Od({
+        }), this.stills = new mU(this.uploader, this.manifest, xm), this.pageExit = new BH({
           manifest: this.manifest,
           stills: this.stills,
           queuedUploads: () => this.uploader.queued(),
@@ -2347,24 +2347,24 @@ export const modules = {
             this.flushTelemetry()
           },
           cutPageRecording: () => {
-            var ww, dw;
-            null === (ww = this.dom) || void 0 === ww || ww.cut(), null === (dw = this.dom) || void 0 === dw || dw.cutAfterNextBatch()
+            var mm, Hm;
+            null === (mm = this.dom) || void 0 === mm || mm.cut(), null === (Hm = this.dom) || void 0 === Hm || Hm.cutAfterNextBatch()
           },
-          postToWorker: ww => {
-            this.video.postToWorker(ww)
+          postToWorker: mm => {
+            this.video.postToWorker(mm)
           },
-          writeEvent: ww => {
-            this.telemetry.writeEvent(ww)
+          writeEvent: mm => {
+            this.telemetry.writeEvent(mm)
           },
           isStopped: () => this.isStopped,
           releaseJoined: () => {
-            var ww;
-            null === (ww = this.video.joiner) || void 0 === ww || ww.releaseAll()
+            var mm;
+            null === (mm = this.video.joiner) || void 0 === mm || mm.releaseAll()
           }
-        }), this.video = new Xd({
-          recording: ww,
+        }), this.video = new OH({
+          recording: mm,
           videoConfig: this.videoConfig,
-          joinerAccess: sw,
+          joinerAccess: dm,
           uploader: this.uploader,
           manifest: this.manifest,
           journal: this.journal,
@@ -2372,578 +2372,578 @@ export const modules = {
           pageExit: this.pageExit,
           telemetry: this.telemetry,
           debug: this.debug,
-          experiment: dw.dryRun ? {
-            logStats: !0 === zw.k.getItem("replayLogStats")
-          } : Gw,
-          platformType: dw.platformType,
+          experiment: Hm.dryRun ? {
+            logStats: !0 === Em.f.getItem("replayLogStats")
+          } : Wm,
+          platformType: Hm.platformType,
           isStopped: () => this.isStopped,
           dom: () => this.dom
-        }, Hw);
-        const bw = dw.dryRun ? function() {
-          var ww;
-          const dw = null !== (ww = (0, ew.i)() ? Rw.currentUrl.getSearchParam("replayPostHogHost") : null) && void 0 !== ww ? ww : zw.k.getItem("replayPostHogHost");
-          return "string" === typeof dw && dw.length > 0 ? {
-            apiHost: dw,
+        }, hm);
+        const bm = Hm.dryRun ? function() {
+          var mm;
+          const Hm = null !== (mm = (0, Vm.f)() ? ym.currentUrl.getSearchParam("replayPostHogHost") : null) && void 0 !== mm ? mm : Em.f.getItem("replayPostHogHost");
+          return "string" === typeof Hm && Hm.length > 0 ? {
+            apiHost: Hm,
             projectApiKey: "dry-run"
           } : null
-        }() : ww.posthog;
-        if (this.ownFpsMonitor = null === bw ? new Hx.c({
+        }() : mm.posthog;
+        if (this.ownFpsMonitor = null === bm ? new LU.b({
             onEpisodeStarted: () => {
               this.onLowFps(!0)
             },
             onEpisodeEnded: () => {
               this.onLowFps(!1)
             }
-          }) : null, Ww.m.subscribe("sessionReplayLowFps", (ww => {
+          }) : null, Pm.l.subscribe("sessionReplayLowFps", (mm => {
             let {
-              low: dw
-            } = ww;
-            this.isStopped || this.onLowFps(dw)
-          })), Ww.m.subscribe("sessionReplayStayProgress", (ww => {
-            !this.isStopped && this.manifest.updateCurrentStay(ww) && this.manifest.sendSoon()
-          })), Ww.m.subscribe("sessionReplayGameQuit", (ww => {
+              low: Hm
+            } = mm;
+            this.isStopped || this.onLowFps(Hm)
+          })), Pm.l.subscribe("sessionReplayStayProgress", (mm => {
+            !this.isStopped && this.manifest.updateCurrentStay(mm) && this.manifest.sendSoon()
+          })), Pm.l.subscribe("sessionReplayGameQuit", (mm => {
             let {
-              reasons: dw,
-              gameName: xw
-            } = ww;
-            dw.includes("quit_after_death") && !this.isStopped && this.manifest.flagLastGameQuitAfterDeath(xw) && this.pageExit.sendManifest()
-          })), null !== dw.currentGame && (this.listStay(dw.currentGame), Ww.m.Mb("sessionReplayStayOpened", dw.currentGame.gameNameWithVariation)), this.start(ww.expiresAtMs), this.dom = null, null !== bw) {
-          const xw = new Ew(this.uploader, {
+              reasons: Hm,
+              gameName: Um
+            } = mm;
+            Hm.includes("quit_after_death") && !this.isStopped && this.manifest.flagLastGameQuitAfterDeath(Um) && this.pageExit.sendManifest()
+          })), null !== Hm.currentGame && (this.listStay(Hm.currentGame), Pm.l.Oh("sessionReplayStayOpened", Hm.currentGame.gameNameWithVariation)), this.start(mm.expiresAtMs), this.dom = null, null !== bm) {
+          const Um = new qm(this.uploader, {
             cutsEachBatch: () => this.isStopped || this.pageExit.isHiding,
-            packsNow: ww => this.isStopped || this.pageExit.isHiding || document.hidden && !ww
-          }, this.journal, new fw.e, dw.dryRun ? null : new lw(this.manifest, this.uploader, this.journal, (() => this.pageExit.isHiding || document.hidden)));
-          this.dom = xw, (0, Rd.d)({
-            recording: ww,
-            posthog: bw,
+            packsNow: mm => this.isStopped || this.pageExit.isHiding || document.hidden && !mm
+          }, this.journal, new cm.e, Hm.dryRun ? null : new Sm(this.manifest, this.uploader, this.journal, (() => this.pageExit.isHiding || document.hidden)));
+          this.dom = Um, (0, rH.c)({
+            recording: mm,
+            posthog: bm,
             videoStatus: this.video.videoStatus,
-            dryRun: dw.dryRun,
+            dryRun: Hm.dryRun,
             timelineJournal: this.journal,
-            onDomBatch: ww => {
-              xw.add(ww)
+            onDomBatch: mm => {
+              Um.add(mm)
             }
           })
         }
       }
       get manifestIntervalMs() {
-        var ww, dw;
-        return null !== (ww = null === (dw = this.videoConfig) || void 0 === dw ? void 0 : dw.manifestIntervalMs) && void 0 !== ww ? ww : 3e4
+        var mm, Hm;
+        return null !== (mm = null === (Hm = this.videoConfig) || void 0 === Hm ? void 0 : Hm.manifestIntervalMs) && void 0 !== mm ? mm : 3e4
       }
       get isStopped() {
         return this.lifetime.signal.aborted
       }
-      listStay(ww) {
+      listStay(mm) {
         const {
-          lobbyName: dw,
-          ...xw
-        } = ww;
-        this.manifest.gameJoined("anonymous" === this.recording.tags.place_mode || null === dw ? xw : {
-          ...xw,
-          lobbyName: dw
+          lobbyName: Hm,
+          ...Um
+        } = mm;
+        this.manifest.gameJoined("anonymous" === this.recording.tags.place_mode || null === Hm ? Um : {
+          ...Um,
+          lobbyName: Hm
         })
       }
-      gameJoined(ww) {
+      gameJoined(mm) {
         this.isStopped || (this.video.postToWorker({
           type: "gameJoined"
-        }), this.flushTelemetry(), this.listStay(ww), Ww.m.Mb("sessionReplayStayOpened", ww.gameNameWithVariation), this.lowFpsOpen && this.manifest.flagCurrentGame("lowFps"), this.manifest.send())
+        }), this.flushTelemetry(), this.listStay(mm), Pm.l.Oh("sessionReplayStayOpened", mm.gameNameWithVariation), this.lowFpsOpen && this.manifest.flagCurrentGame("lowFps"), this.manifest.send())
       }
       gameLeft() {
         this.isStopped || (this.video.postToWorker({
           type: "flush"
         }), this.flushTelemetry(), this.manifest.gameLeft(), this.manifest.send())
       }
-      addCreatorGrant(ww, dw) {
-        this.isStopped || (this.manifest.addCreatorGrant(ww, dw), this.manifest.send())
+      addCreatorGrant(mm, Hm) {
+        this.isStopped || (this.manifest.addCreatorGrant(mm, Hm), this.manifest.send())
       }
-      onLowFps(ww) {
-        this.lowFpsOpen = ww, ww && this.manifest.flagCurrentGame("lowFps")
+      onLowFps(mm) {
+        this.lowFpsOpen = mm, mm && this.manifest.flagCurrentGame("lowFps")
       }
-      start(ww) {
-        const dw = this.lifetime.signal;
+      start(mm) {
+        const Hm = this.lifetime.signal;
         this.timers.push(setInterval((() => {
           this.onStateTick()
         }), 1e3), setInterval((() => {
-          var ww;
-          this.flushTelemetry(), null === (ww = this.dom) || void 0 === ww || ww.cutOnTimer()
+          var mm;
+          this.flushTelemetry(), null === (mm = this.dom) || void 0 === mm || mm.cutOnTimer()
         }), this.manifestIntervalMs), setTimeout((() => {
           this.stop("upload token expiring")
-        }), Math.max(0, ww - Date.now() - 6e4))), this.pageExit.listen(dw), this.telemetry.attach((0, ox.b)(), (() => {
-          var ww;
-          null === (ww = this.video.capture) || void 0 === ww || ww.onAfterRender()
-        }), (0, vw.v)(this.recording));
-        for (const xw of ["error", "unhandledrejection"]) window.addEventListener(xw, (ww => {
-          (0, Kx.d)(ww) && this.manifest.flagCurrentGame("hadError")
+        }), Math.max(0, mm - Date.now() - 6e4))), this.pageExit.listen(Hm), this.telemetry.attach((0, dU.d)(), (() => {
+          var mm;
+          null === (mm = this.video.capture) || void 0 === mm || mm.onAfterRender()
+        }), (0, Dm.A)(this.recording));
+        for (const Um of ["error", "unhandledrejection"]) window.addEventListener(Um, (mm => {
+          (0, UU.b)(mm) && this.manifest.flagCurrentGame("hadError")
         }), {
-          signal: dw
+          signal: Hm
         });
-        (0, Qd.d)((() => {
+        (0, SH.f)((() => {
           this.video.onCellular()
-        }), dw), null !== this.journal && (0, sx.e)(dw)
+        }), Hm), null !== this.journal && (0, HU.e)(Hm)
       }
-      stop(ww) {
-        var dw, xw;
+      stop(mm) {
+        var Hm, Um;
         if (!this.isStopped) {
-          console.warn(`Session replay stopped recording: ${ww}`), this.debug.stoppedReason = ww, this.lifetime.abort();
-          for (const ww of this.timers) clearTimeout(ww);
-          this.stills.stop(), this.video.canvasWatch.stop(), null !== this.dom && (0, Rd.r)(), this.telemetry.stop(), this.flushTelemetry(), null === (dw = this.dom) || void 0 === dw || dw.cut(), null === (xw = this.dom) || void 0 === xw || xw.close(), this.video.endVideo(), this.manifest.send(), (0, kd.k)("events_only", this.recording)
+          console.warn(`Session replay stopped recording: ${mm}`), this.debug.stoppedReason = mm, this.lifetime.abort();
+          for (const mm of this.timers) clearTimeout(mm);
+          this.stills.stop(), this.video.canvasWatch.stop(), null !== this.dom && (0, rH.n)(), this.telemetry.stop(), this.flushTelemetry(), null === (Hm = this.dom) || void 0 === Hm || Hm.cut(), null === (Um = this.dom) || void 0 === Um || Um.close(), this.video.endVideo(), this.manifest.send(), (0, eH.k)("events_only", this.recording)
         }
       }
       onStateTick() {
-        var ww, dw;
-        const xw = this.video.canvasWatch.check();
-        if (null === xw) return;
+        var mm, Hm;
+        const Um = this.video.canvasWatch.check();
+        if (null === Um) return;
         const {
-          cssSize: sw
-        } = this.video.canvasWatch, Kw = (0, Ow.g)();
+          cssSize: dm
+        } = this.video.canvasWatch, xm = (0, Bm.c)();
         this.telemetry.writeState({
-          canvas: null !== (ww = xw.backing) && void 0 !== ww ? ww : xw.canvas,
-          cssWidth: sw.width,
-          cssHeight: sw.height,
-          renderer: xw.renderer,
-          pingMs: Kw,
+          canvas: null !== (mm = Um.backing) && void 0 !== mm ? mm : Um.canvas,
+          cssWidth: dm.width,
+          cssHeight: dm.height,
+          renderer: Um.renderer,
+          pingMs: xm,
           qualityLevel: this.video.qualityLevel
-        }, document.hidden), this.telemetry.recordBytes >= Bd && this.flushTelemetry();
-        const ow = this.telemetry.sampleFps(),
-          vw = document.hidden ? null : ow;
-        if (null === (dw = this.ownFpsMonitor) || void 0 === dw || dw.addSample(vw, Date.now()), document.hidden || this.video.postToWorker({
+        }, document.hidden), this.telemetry.recordBytes >= fH && this.flushTelemetry();
+        const Am = this.telemetry.sampleFps(),
+          Dm = document.hidden ? null : Am;
+        if (null === (Hm = this.ownFpsMonitor) || void 0 === Hm || Hm.addSample(Dm, Date.now()), document.hidden || this.video.postToWorker({
             type: "health",
-            gameFps: vw,
-            pingMs: Kw
+            gameFps: Dm,
+            pingMs: xm
           }), null !== this.video.capture) {
           const {
-            averageMs: ww,
-            fps: dw,
-            grabPath: xw
+            averageMs: mm,
+            fps: Hm,
+            grabPath: Um
           } = this.video.capture.frameCost;
           this.debug.captureFrameCost = {
-            averageMs: ww,
-            budgetFps: dw,
-            grabPath: xw
+            averageMs: mm,
+            budgetFps: Hm,
+            grabPath: Um
           }
         }
       }
-      onSegmentUploaded(ww, dw, xw) {
-        var sw;
-        if ("video" === ww.type) null === (sw = this.video.uploads) || void 0 === sw || sw.landed(ww, dw);
-        else if ("still" === ww.type) this.stills.landed(ww);
-        else if ("dom" === ww.type) {
-          var Kw;
-          null === (Kw = this.journal) || void 0 === Kw || Kw.domLanded(dw, ww.chunk), this.manifest.addDomSegment({
-            sequence: dw,
-            ...ww.chunk
+      onSegmentUploaded(mm, Hm, Um) {
+        var dm;
+        if ("video" === mm.type) null === (dm = this.video.uploads) || void 0 === dm || dm.landed(mm, Hm);
+        else if ("still" === mm.type) this.stills.landed(mm);
+        else if ("dom" === mm.type) {
+          var xm;
+          null === (xm = this.journal) || void 0 === xm || xm.domLanded(Hm, mm.chunk), this.manifest.addDomSegment({
+            sequence: Hm,
+            ...mm.chunk
           })
         } else {
-          var ow;
-          null === (ow = this.journal) || void 0 === ow || ow.telemetryLanded(dw, xw, ww.startMs, ww.endMs), this.manifest.addTelemetrySegment(dw, ww.startMs, ww.endMs)
+          var Am;
+          null === (Am = this.journal) || void 0 === Am || Am.telemetryLanded(Hm, Um, mm.startMs, mm.endMs), this.manifest.addTelemetrySegment(Hm, mm.startMs, mm.endMs)
         }
       }
       flushTelemetry() {
         if (!this.telemetry.hasRecords()) return;
         const {
-          bytes: ww,
-          startMs: dw,
-          endMs: xw
-        } = this.telemetry.takeChunk(), sw = this.uploader.enqueue({
+          bytes: mm,
+          startMs: Hm,
+          endMs: Um
+        } = this.telemetry.takeChunk(), dm = this.uploader.enqueue({
           kind: "telemetry",
           contentType: "application/octet-stream",
-          bytes: ww,
+          bytes: mm,
           meta: {
             type: "telemetry",
-            startMs: dw,
-            endMs: xw
+            startMs: Hm,
+            endMs: Um
           }
         });
-        var Kw;
-        null !== sw && (null === (Kw = this.journal) || void 0 === Kw || Kw.telemetryQueued(sw, ww, dw, xw));
+        var xm;
+        null !== dm && (null === (xm = this.journal) || void 0 === xm || xm.telemetryQueued(dm, mm, Hm, Um));
         this.debug.uploadBacklogBytes = this.uploader.backlogBytes
       }
     }
   },
-  39856: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => sw,
-      g: () => Kw,
-      h: () => Ow,
-      j: () => ow,
-      l: () => vw
+  39996: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => dm,
+      d: () => xm,
+      g: () => Bm,
+      h: () => Am,
+      j: () => Dm
     });
-    const sw = 4194304,
-      Kw = 16777216,
-      ow = 25,
-      vw = 4096,
-      Ow = 8192
+    const dm = 4194304,
+      xm = 16777216,
+      Am = 25,
+      Dm = 4096,
+      Bm = 8192
   },
-  39849: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => ow,
-      f: () => Ww,
-      g: () => Kw,
-      h: () => Ow,
-      i: () => vw,
-      l: () => Cw,
-      p: () => Sw,
-      r: () => Hw
+  39991: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => Am,
+      e: () => Pm,
+      g: () => xm,
+      j: () => Bm,
+      n: () => Dm,
+      r: () => Fm,
+      u: () => Lm,
+      y: () => hm
     });
-    var sw = xw(39856);
-    const Kw = "/v1/part",
-      ow = "/v1/finish",
-      vw = "/v1/release",
-      Ow = "/v1/relay",
-      Ww = sw.e,
-      Sw = 6e4,
-      Cw = 15e3;
+    var dm = Um(39996);
+    const xm = "/v1/part",
+      Am = "/v1/finish",
+      Dm = "/v1/release",
+      Bm = "/v1/relay",
+      Pm = dm.b,
+      Lm = 6e4,
+      Fm = 15e3;
 
-    function Hw(ww) {
-      return Math.ceil(ww / 16384 * 1e3)
+    function hm(mm) {
+      return Math.ceil(mm / 16384 * 1e3)
     }
   },
-  10267: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => Jw,
-      d: () => pw
+  10351: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Xm,
+      g: () => tm
     });
-    var sw = xw(10271);
-    const Kw = 827609666,
-      ow = 2,
-      vw = 1,
-      Ow = 13,
-      Ww = 1,
-      Sw = 2,
-      Cw = 3,
-      Hw = 4,
-      bw = 5,
-      mw = 7,
-      Dw = 19,
-      Yw = 6,
-      tw = 7,
-      Mw = 7,
-      nw = 1,
-      Vw = 2,
-      Iw = 4,
-      Nw = 65535,
-      Pw = 10,
-      yw = ["unknown", "webgl1", "webgl2", "webgpu", "rust_webgl1", "rust_webgl2", "rust_webgpu"],
-      Ew = ["none", "contextLost", "contextRestored", "canvasSwapped", "videoSegmentDropped", "qualityChanged", "captureFailed", "hidden", "visible", "pointerLocked", "pointerUnlocked"];
+    var dm = Um(10353);
+    const xm = 827609666,
+      Am = 2,
+      Dm = 1,
+      Bm = 13,
+      Pm = 1,
+      Lm = 2,
+      Fm = 3,
+      hm = 4,
+      bm = 5,
+      am = 7,
+      km = 19,
+      Rm = 6,
+      lm = 7,
+      Im = 7,
+      Nm = 1,
+      sm = 2,
+      pm = 4,
+      Mm = 65535,
+      Km = 10,
+      Qm = ["unknown", "webgl1", "webgl2", "webgpu", "rust_webgl1", "rust_webgl2", "rust_webgpu"],
+      qm = ["none", "contextLost", "contextRestored", "canvasSwapped", "videoSegmentDropped", "qualityChanged", "captureFailed", "hidden", "visible", "pointerLocked", "pointerUnlocked"];
 
-    function fw(ww) {
-      return Math.max(0, Math.min(Nw, Math.round(ww)))
+    function cm(mm) {
+      return Math.max(0, Math.min(Mm, Math.round(mm)))
     }
-    class Jw {
-      constructor(ww) {
-        this.buffer = new ArrayBuffer(65536), this.view = new DataView(this.buffer), this.length = 0, this.baseEpochMs = 0, this.startChunk(ww)
+    class Xm {
+      constructor(mm) {
+        this.buffer = new ArrayBuffer(65536), this.view = new DataView(this.buffer), this.length = 0, this.baseEpochMs = 0, this.startChunk(mm)
       }
       get chunkStartMs() {
         return this.baseEpochMs
       }
       get recordBytes() {
-        return this.length - Ow
+        return this.length - Bm
       }
-      writeFrame(ww, dw) {
-        this.reserve(mw);
-        const xw = this.view,
-          sw = this.length;
-        xw.setUint8(sw, Ww), xw.setUint32(sw + 1, this.timeUnits(ww), !0), xw.setUint16(sw + 5, fw(100 * dw), !0), this.length += mw
+      writeFrame(mm, Hm) {
+        this.reserve(am);
+        const Um = this.view,
+          dm = this.length;
+        Um.setUint8(dm, Pm), Um.setUint32(dm + 1, this.timeUnits(mm), !0), Um.setUint16(dm + 5, cm(100 * Hm), !0), this.length += am
       }
-      writeState(ww, dw) {
-        this.reserve(Dw);
-        const xw = this.view,
-          sw = this.length;
-        xw.setUint8(sw, Sw), xw.setUint32(sw + 1, this.timeUnits(ww), !0), xw.setUint16(sw + 5, fw(dw.backingWidth), !0), xw.setUint16(sw + 7, fw(dw.backingHeight), !0), xw.setUint16(sw + 9, fw(dw.cssWidth), !0), xw.setUint16(sw + 11, fw(dw.cssHeight), !0), xw.setUint16(sw + 13, fw(100 * dw.devicePixelRatio), !0), xw.setUint8(sw + 15, yw.indexOf(dw.renderer)), xw.setUint16(sw + 16, null === dw.pingMs ? Nw : fw(Math.min(dw.pingMs, Nw - 1)), !0), xw.setUint8(sw + 18, (dw.hidden ? 1 : 0) | (7 & dw.qualityLevel) << 1), this.length += Dw
+      writeState(mm, Hm) {
+        this.reserve(km);
+        const Um = this.view,
+          dm = this.length;
+        Um.setUint8(dm, Lm), Um.setUint32(dm + 1, this.timeUnits(mm), !0), Um.setUint16(dm + 5, cm(Hm.backingWidth), !0), Um.setUint16(dm + 7, cm(Hm.backingHeight), !0), Um.setUint16(dm + 9, cm(Hm.cssWidth), !0), Um.setUint16(dm + 11, cm(Hm.cssHeight), !0), Um.setUint16(dm + 13, cm(100 * Hm.devicePixelRatio), !0), Um.setUint8(dm + 15, Qm.indexOf(Hm.renderer)), Um.setUint16(dm + 16, null === Hm.pingMs ? Mm : cm(Math.min(Hm.pingMs, Mm - 1)), !0), Um.setUint8(dm + 18, (Hm.hidden ? 1 : 0) | (7 & Hm.qualityLevel) << 1), this.length += km
       }
-      writeEvent(ww, dw) {
-        this.reserve(Yw);
-        const xw = this.length;
-        this.view.setUint8(xw, Cw), this.view.setUint32(xw + 1, this.timeUnits(ww), !0), this.view.setUint8(xw + 5, Ew.indexOf(dw)), this.length += Yw
+      writeEvent(mm, Hm) {
+        this.reserve(Rm);
+        const Um = this.length;
+        this.view.setUint8(Um, Fm), this.view.setUint32(Um + 1, this.timeUnits(mm), !0), this.view.setUint8(Um + 5, qm.indexOf(Hm)), this.length += Rm
       }
-      writeActions(ww, dw) {
-        this.reserve(tw);
-        const xw = this.length;
-        this.view.setUint8(xw, Hw), this.view.setUint32(xw + 1, this.timeUnits(ww), !0), this.view.setUint16(xw + 5, dw, !0), this.length += tw
+      writeActions(mm, Hm) {
+        this.reserve(lm);
+        const Um = this.length;
+        this.view.setUint8(Um, hm), this.view.setUint32(Um + 1, this.timeUnits(mm), !0), this.view.setUint16(Um + 5, Hm, !0), this.length += lm
       }
-      writeKey(ww, dw, xw, sw, Kw) {
-        this.reserve(Mw);
-        const ow = this.length;
-        this.view.setUint8(ow, bw), this.view.setUint32(ow + 1, this.timeUnits(ww), !0), this.view.setUint8(ow + 5, dw), this.view.setUint8(ow + 6, (xw ? nw : 0) | (sw ? Vw : 0) | (Kw ? Iw : 0)), this.length += Mw
+      writeKey(mm, Hm, Um, dm, xm) {
+        this.reserve(Im);
+        const Am = this.length;
+        this.view.setUint8(Am, bm), this.view.setUint32(Am + 1, this.timeUnits(mm), !0), this.view.setUint8(Am + 5, Hm), this.view.setUint8(Am + 6, (Um ? Nm : 0) | (dm ? sm : 0) | (xm ? pm : 0)), this.length += Im
       }
-      takeChunk(ww) {
-        const dw = this.buffer.slice(0, this.length);
-        return this.startChunk(ww), dw
+      takeChunk(mm) {
+        const Hm = this.buffer.slice(0, this.length);
+        return this.startChunk(mm), Hm
       }
-      startChunk(ww) {
-        this.baseEpochMs = ww, this.view.setUint32(0, Kw, !0), this.view.setUint8(4, ow), this.view.setFloat64(5, ww, !0), this.length = Ow
+      startChunk(mm) {
+        this.baseEpochMs = mm, this.view.setUint32(0, xm, !0), this.view.setUint8(4, Am), this.view.setFloat64(5, mm, !0), this.length = Bm
       }
-      timeUnits(ww) {
-        return Math.max(0, Math.round((ww - this.baseEpochMs) * Pw))
+      timeUnits(mm) {
+        return Math.max(0, Math.round((mm - this.baseEpochMs) * Km))
       }
-      reserve(ww) {
-        if (this.length + ww <= this.buffer.byteLength) return;
-        const dw = new ArrayBuffer(2 * this.buffer.byteLength);
-        new Uint8Array(dw).set(new Uint8Array(this.buffer, 0, this.length)), this.buffer = dw, this.view = new DataView(dw)
+      reserve(mm) {
+        if (this.length + mm <= this.buffer.byteLength) return;
+        const Hm = new ArrayBuffer(2 * this.buffer.byteLength);
+        new Uint8Array(Hm).set(new Uint8Array(this.buffer, 0, this.length)), this.buffer = Hm, this.view = new DataView(Hm)
       }
     }
 
-    function pw(ww) {
-      const dw = new DataView(ww),
-        xw = ww.byteLength < Ow ? 0 : dw.getUint8(4);
-      if (xw < vw || xw > ow || dw.getUint32(0, !0) !== Kw) throw new Error(`Not a version ${vw}-${ow} replay telemetry chunk`);
-      const fw = dw.getFloat64(5, !0),
-        Jw = {
-          baseEpochMs: fw,
-          inputRecorded: xw >= 2,
+    function tm(mm) {
+      const Hm = new DataView(mm),
+        Um = mm.byteLength < Bm ? 0 : Hm.getUint8(4);
+      if (Um < Dm || Um > Am || Hm.getUint32(0, !0) !== xm) throw new Error(`Not a version ${Dm}-${Am} replay telemetry chunk`);
+      const cm = Hm.getFloat64(5, !0),
+        Xm = {
+          baseEpochMs: cm,
+          inputRecorded: Um >= 2,
           frames: [],
           states: [],
           events: [],
           actions: [],
           keys: []
         },
-        pw = ww => fw + dw.getUint32(ww, !0) / Pw;
-      let Tw = Ow;
-      for (; Tw < ww.byteLength;) {
-        const ww = dw.getUint8(Tw);
-        if (ww === Ww) Jw.frames.push({
-          atMs: pw(Tw + 1),
-          cpuFrameMs: dw.getUint16(Tw + 5, !0) / 100
-        }), Tw += mw;
-        else if (ww === Sw) {
-          var Uw;
-          const ww = dw.getUint16(Tw + 16, !0),
-            xw = dw.getUint8(Tw + 18);
-          Jw.states.push({
-            atMs: pw(Tw + 1),
-            backingWidth: dw.getUint16(Tw + 5, !0),
-            backingHeight: dw.getUint16(Tw + 7, !0),
-            cssWidth: dw.getUint16(Tw + 9, !0),
-            cssHeight: dw.getUint16(Tw + 11, !0),
-            devicePixelRatio: dw.getUint16(Tw + 13, !0) / 100,
-            renderer: null !== (Uw = yw[dw.getUint8(Tw + 15)]) && void 0 !== Uw ? Uw : "unknown",
-            pingMs: ww === Nw ? null : ww,
-            hidden: 1 === (1 & xw),
-            qualityLevel: xw >> 1 & 7
-          }), Tw += Dw
-        } else if (ww === Cw) {
-          var iw;
-          Jw.events.push({
-            atMs: pw(Tw + 1),
-            event: null !== (iw = Ew[dw.getUint8(Tw + 5)]) && void 0 !== iw ? iw : "none"
-          }), Tw += Yw
-        } else if (ww === Hw && Jw.inputRecorded) Jw.actions.push({
-          atMs: pw(Tw + 1),
-          bits: dw.getUint16(Tw + 5, !0)
-        }), Tw += tw;
+        tm = mm => cm + Hm.getUint32(mm, !0) / Km;
+      let jm = Bm;
+      for (; jm < mm.byteLength;) {
+        const mm = Hm.getUint8(jm);
+        if (mm === Pm) Xm.frames.push({
+          atMs: tm(jm + 1),
+          cpuFrameMs: Hm.getUint16(jm + 5, !0) / 100
+        }), jm += am;
+        else if (mm === Lm) {
+          var Zm;
+          const mm = Hm.getUint16(jm + 16, !0),
+            Um = Hm.getUint8(jm + 18);
+          Xm.states.push({
+            atMs: tm(jm + 1),
+            backingWidth: Hm.getUint16(jm + 5, !0),
+            backingHeight: Hm.getUint16(jm + 7, !0),
+            cssWidth: Hm.getUint16(jm + 9, !0),
+            cssHeight: Hm.getUint16(jm + 11, !0),
+            devicePixelRatio: Hm.getUint16(jm + 13, !0) / 100,
+            renderer: null !== (Zm = Qm[Hm.getUint8(jm + 15)]) && void 0 !== Zm ? Zm : "unknown",
+            pingMs: mm === Mm ? null : mm,
+            hidden: 1 === (1 & Um),
+            qualityLevel: Um >> 1 & 7
+          }), jm += km
+        } else if (mm === Fm) {
+          var Cm;
+          Xm.events.push({
+            atMs: tm(jm + 1),
+            event: null !== (Cm = qm[Hm.getUint8(jm + 5)]) && void 0 !== Cm ? Cm : "none"
+          }), jm += Rm
+        } else if (mm === hm && Xm.inputRecorded) Xm.actions.push({
+          atMs: tm(jm + 1),
+          bits: Hm.getUint16(jm + 5, !0)
+        }), jm += lm;
         else {
-          if (ww !== bw || !Jw.inputRecorded) throw new Error(`Unknown replay telemetry record type ${ww} at byte ${Tw}`);
+          if (mm !== bm || !Xm.inputRecorded) throw new Error(`Unknown replay telemetry record type ${mm} at byte ${jm}`);
           {
-            var aw;
-            const ww = dw.getUint8(Tw + 6);
-            Jw.keys.push({
-              atMs: pw(Tw + 1),
-              code: null !== (aw = sw.c[dw.getUint8(Tw + 5)]) && void 0 !== aw ? aw : sw.c[0],
-              down: 0 !== (ww & nw),
-              bound: 0 !== (ww & Vw),
-              inPlay: 0 !== (ww & Iw)
-            }), Tw += Mw
+            var nm;
+            const mm = Hm.getUint8(jm + 6);
+            Xm.keys.push({
+              atMs: tm(jm + 1),
+              code: null !== (nm = dm.c[Hm.getUint8(jm + 5)]) && void 0 !== nm ? nm : dm.c[0],
+              down: 0 !== (mm & Nm),
+              bound: 0 !== (mm & sm),
+              inPlay: 0 !== (mm & pm)
+            }), jm += Im
           }
         }
       }
-      return Jw
+      return Xm
     }
   },
-  43239: (ww, dw, xw) => {
-    function sw() {
+  43530: (mm, Hm, Um) => {
+    function dm() {
       return "object" === typeof process && "object" === typeof process.versions && "undefined" !== typeof process.versions.node
     }
 
-    function Kw(ww) {
-      return ww instanceof Uint8Array && (!sw() || !Buffer.isBuffer(ww))
+    function xm(mm) {
+      return mm instanceof Uint8Array && (!dm() || !Buffer.isBuffer(mm))
     }
 
-    function ow(ww) {
-      return ww instanceof ArrayBuffer
+    function Am(mm) {
+      return mm instanceof ArrayBuffer
     }
 
-    function vw(ww) {
-      return !!sw() && Buffer.isBuffer(ww)
+    function Dm(mm) {
+      return !!dm() && Buffer.isBuffer(mm)
     }
-    var Ow = xw(43241).c,
-      Ww = xw(43246).b,
-      Sw = "Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";
-    dw.d = function(ww) {
-      if (!Kw(ww) && !ow(ww) && !vw(ww)) throw new TypeError(Sw);
-      var dw = !1,
-        xw = !1;
-      Kw(ww) ? dw = !0 : ow(ww) && (xw = !0, ww = new Uint8Array(ww));
-      var sw, Ow, Cw, Hw = new Ww(ww),
-        bw = Hw.maxCompressedLength();
-      if (dw ? (sw = new Uint8Array(bw), Cw = Hw.compressToBuffer(sw)) : xw ? (sw = new ArrayBuffer(bw), Ow = new Uint8Array(sw), Cw = Hw.compressToBuffer(Ow)) : (sw = Buffer.alloc(bw), Cw = Hw.compressToBuffer(sw)), !sw.slice) {
-        var mw = new Uint8Array(Array.prototype.slice.call(sw, 0, Cw));
-        if (dw) return mw;
-        if (xw) return mw.buffer;
+    var Bm = Um(43533).c,
+      Pm = Um(43541).c,
+      Lm = "Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";
+    Hm.e = function(mm) {
+      if (!xm(mm) && !Am(mm) && !Dm(mm)) throw new TypeError(Lm);
+      var Hm = !1,
+        Um = !1;
+      xm(mm) ? Hm = !0 : Am(mm) && (Um = !0, mm = new Uint8Array(mm));
+      var dm, Bm, Fm, hm = new Pm(mm),
+        bm = hm.maxCompressedLength();
+      if (Hm ? (dm = new Uint8Array(bm), Fm = hm.compressToBuffer(dm)) : Um ? (dm = new ArrayBuffer(bm), Bm = new Uint8Array(dm), Fm = hm.compressToBuffer(Bm)) : (dm = Buffer.alloc(bm), Fm = hm.compressToBuffer(dm)), !dm.slice) {
+        var am = new Uint8Array(Array.prototype.slice.call(dm, 0, Fm));
+        if (Hm) return am;
+        if (Um) return am.buffer;
         throw new Error("Not implemented")
       }
-      return sw.slice(0, Cw)
+      return dm.slice(0, Fm)
     }
   },
-  43246: (ww, dw) => {
-    var xw = new Array(15);
+  43541: (mm, Hm) => {
+    var Um = new Array(15);
 
-    function sw(ww, dw) {
-      return 506832829 * ww >>> dw
+    function dm(mm, Hm) {
+      return 506832829 * mm >>> Hm
     }
 
-    function Kw(ww, dw) {
-      return ww[dw] + (ww[dw + 1] << 8) + (ww[dw + 2] << 16) + (ww[dw + 3] << 24)
+    function xm(mm, Hm) {
+      return mm[Hm] + (mm[Hm + 1] << 8) + (mm[Hm + 2] << 16) + (mm[Hm + 3] << 24)
     }
 
-    function ow(ww, dw, xw) {
-      return ww[dw] === ww[xw] && ww[dw + 1] === ww[xw + 1] && ww[dw + 2] === ww[xw + 2] && ww[dw + 3] === ww[xw + 3]
+    function Am(mm, Hm, Um) {
+      return mm[Hm] === mm[Um] && mm[Hm + 1] === mm[Um + 1] && mm[Hm + 2] === mm[Um + 2] && mm[Hm + 3] === mm[Um + 3]
     }
 
-    function vw(ww, dw, xw, sw, Kw) {
-      return xw <= 60 ? (sw[Kw] = xw - 1 << 2, Kw += 1) : xw < 256 ? (sw[Kw] = 240, sw[Kw + 1] = xw - 1, Kw += 2) : (sw[Kw] = 244, sw[Kw + 1] = xw - 1 & 255, sw[Kw + 2] = xw - 1 >>> 8, Kw += 3),
-        function(ww, dw, xw, sw, Kw) {
-          var ow;
-          for (ow = 0; ow < Kw; ow++) xw[sw + ow] = ww[dw + ow]
-        }(ww, dw, sw, Kw, xw), Kw + xw
+    function Dm(mm, Hm, Um, dm, xm) {
+      return Um <= 60 ? (dm[xm] = Um - 1 << 2, xm += 1) : Um < 256 ? (dm[xm] = 240, dm[xm + 1] = Um - 1, xm += 2) : (dm[xm] = 244, dm[xm + 1] = Um - 1 & 255, dm[xm + 2] = Um - 1 >>> 8, xm += 3),
+        function(mm, Hm, Um, dm, xm) {
+          var Am;
+          for (Am = 0; Am < xm; Am++) Um[dm + Am] = mm[Hm + Am]
+        }(mm, Hm, dm, xm, Um), xm + Um
     }
 
-    function Ow(ww, dw, xw, sw) {
-      return sw < 12 && xw < 2048 ? (ww[dw] = 1 + (sw - 4 << 2) + (xw >>> 8 << 5), ww[dw + 1] = 255 & xw, dw + 2) : (ww[dw] = 2 + (sw - 1 << 2), ww[dw + 1] = 255 & xw, ww[dw + 2] = xw >>> 8, dw + 3)
+    function Bm(mm, Hm, Um, dm) {
+      return dm < 12 && Um < 2048 ? (mm[Hm] = 1 + (dm - 4 << 2) + (Um >>> 8 << 5), mm[Hm + 1] = 255 & Um, Hm + 2) : (mm[Hm] = 2 + (dm - 1 << 2), mm[Hm + 1] = 255 & Um, mm[Hm + 2] = Um >>> 8, Hm + 3)
     }
 
-    function Ww(ww, dw, xw, sw) {
-      for (; sw >= 68;) dw = Ow(ww, dw, xw, 64), sw -= 64;
-      return sw > 64 && (dw = Ow(ww, dw, xw, 60), sw -= 60), Ow(ww, dw, xw, sw)
+    function Pm(mm, Hm, Um, dm) {
+      for (; dm >= 68;) Hm = Bm(mm, Hm, Um, 64), dm -= 64;
+      return dm > 64 && (Hm = Bm(mm, Hm, Um, 60), dm -= 60), Bm(mm, Hm, Um, dm)
     }
 
-    function Sw(ww, dw, Ow, Sw, Cw) {
-      for (var Hw = 1; 1 << Hw <= Ow && Hw <= 14;) Hw += 1;
-      var bw = 32 - (Hw -= 1);
-      "undefined" === typeof xw[Hw] && (xw[Hw] = new Uint16Array(1 << Hw));
-      var mw, Dw = xw[Hw];
-      for (mw = 0; mw < Dw.length; mw++) Dw[mw] = 0;
-      var Yw, tw, Mw, nw, Vw, Iw, Nw, Pw, yw, Ew, fw = dw + Ow,
-        Jw = dw,
-        pw = dw,
-        Tw = !0;
-      if (Ow >= 15)
-        for (Yw = fw - 15, Mw = sw(Kw(ww, dw += 1), bw); Tw;) {
-          Iw = 32, nw = dw;
+    function Lm(mm, Hm, Bm, Lm, Fm) {
+      for (var hm = 1; 1 << hm <= Bm && hm <= 14;) hm += 1;
+      var bm = 32 - (hm -= 1);
+      "undefined" === typeof Um[hm] && (Um[hm] = new Uint16Array(1 << hm));
+      var am, km = Um[hm];
+      for (am = 0; am < km.length; am++) km[am] = 0;
+      var Rm, lm, Im, Nm, sm, pm, Mm, Km, Qm, qm, cm = Hm + Bm,
+        Xm = Hm,
+        tm = Hm,
+        jm = !0;
+      if (Bm >= 15)
+        for (Rm = cm - 15, Im = dm(xm(mm, Hm += 1), bm); jm;) {
+          pm = 32, Nm = Hm;
           do {
-            if (tw = Mw, Nw = Iw >>> 5, Iw += 1, nw = (dw = nw) + Nw, dw > Yw) {
-              Tw = !1;
+            if (lm = Im, Mm = pm >>> 5, pm += 1, Nm = (Hm = Nm) + Mm, Hm > Rm) {
+              jm = !1;
               break
             }
-            Mw = sw(Kw(ww, nw), bw), Vw = Jw + Dw[tw], Dw[tw] = dw - Jw
-          } while (!ow(ww, dw, Vw));
-          if (!Tw) break;
-          Cw = vw(ww, pw, dw - pw, Sw, Cw);
+            Im = dm(xm(mm, Nm), bm), sm = Xm + km[lm], km[lm] = Hm - Xm
+          } while (!Am(mm, Hm, sm));
+          if (!jm) break;
+          Fm = Dm(mm, tm, Hm - tm, Lm, Fm);
           do {
-            for (Pw = dw, yw = 4; dw + yw < fw && ww[dw + yw] === ww[Vw + yw];) yw += 1;
-            if (dw += yw, Cw = Ww(Sw, Cw, Pw - Vw, yw), pw = dw, dw >= Yw) {
-              Tw = !1;
+            for (Km = Hm, Qm = 4; Hm + Qm < cm && mm[Hm + Qm] === mm[sm + Qm];) Qm += 1;
+            if (Hm += Qm, Fm = Pm(Lm, Fm, Km - sm, Qm), tm = Hm, Hm >= Rm) {
+              jm = !1;
               break
             }
-            Dw[sw(Kw(ww, dw - 1), bw)] = dw - 1 - Jw, Vw = Jw + Dw[Ew = sw(Kw(ww, dw), bw)], Dw[Ew] = dw - Jw
-          } while (ow(ww, dw, Vw));
-          if (!Tw) break;
-          Mw = sw(Kw(ww, dw += 1), bw)
+            km[dm(xm(mm, Hm - 1), bm)] = Hm - 1 - Xm, sm = Xm + km[qm = dm(xm(mm, Hm), bm)], km[qm] = Hm - Xm
+          } while (Am(mm, Hm, sm));
+          if (!jm) break;
+          Im = dm(xm(mm, Hm += 1), bm)
         }
-      return pw < fw && (Cw = vw(ww, pw, fw - pw, Sw, Cw)), Cw
+      return tm < cm && (Fm = Dm(mm, tm, cm - tm, Lm, Fm)), Fm
     }
 
-    function Cw(ww) {
-      this.array = ww
+    function Fm(mm) {
+      this.array = mm
     }
-    Cw.prototype.maxCompressedLength = function() {
-      var ww = this.array.length;
-      return 32 + ww + Math.floor(ww / 6)
-    }, Cw.prototype.compressToBuffer = function(ww) {
-      var dw, xw = this.array,
-        sw = xw.length,
-        Kw = 0,
-        ow = 0;
-      for (ow = function(ww, dw, xw) {
+    Fm.prototype.maxCompressedLength = function() {
+      var mm = this.array.length;
+      return 32 + mm + Math.floor(mm / 6)
+    }, Fm.prototype.compressToBuffer = function(mm) {
+      var Hm, Um = this.array,
+        dm = Um.length,
+        xm = 0,
+        Am = 0;
+      for (Am = function(mm, Hm, Um) {
           do {
-            dw[xw] = 127 & ww, (ww >>>= 7) > 0 && (dw[xw] += 128), xw += 1
-          } while (ww > 0);
-          return xw
-        }(sw, ww, ow); Kw < sw;) ow = Sw(xw, Kw, dw = Math.min(sw - Kw, 65536), ww, ow), Kw += dw;
-      return ow
-    }, dw.b = Cw
+            Hm[Um] = 127 & mm, (mm >>>= 7) > 0 && (Hm[Um] += 128), Um += 1
+          } while (mm > 0);
+          return Um
+        }(dm, mm, Am); xm < dm;) Am = Lm(Um, xm, Hm = Math.min(dm - xm, 65536), mm, Am), xm += Hm;
+      return Am
+    }, Hm.c = Fm
   },
-  43241: (ww, dw) => {
-    var xw = [0, 255, 65535, 16777215, 4294967295];
+  43533: (mm, Hm) => {
+    var Um = [0, 255, 65535, 16777215, 4294967295];
 
-    function sw(ww, dw, xw, sw, Kw) {
-      var ow;
-      for (ow = 0; ow < Kw; ow++) xw[sw + ow] = ww[dw + ow]
+    function dm(mm, Hm, Um, dm, xm) {
+      var Am;
+      for (Am = 0; Am < xm; Am++) Um[dm + Am] = mm[Hm + Am]
     }
 
-    function Kw(ww, dw, xw, sw) {
-      var Kw;
-      for (Kw = 0; Kw < sw; Kw++) ww[dw + Kw] = ww[dw - xw + Kw]
+    function xm(mm, Hm, Um, dm) {
+      var xm;
+      for (xm = 0; xm < dm; xm++) mm[Hm + xm] = mm[Hm - Um + xm]
     }
 
-    function ow(ww) {
-      this.array = ww, this.pos = 0
+    function Am(mm) {
+      this.array = mm, this.pos = 0
     }
-    ow.prototype.readUncompressedLength = function() {
-      for (var ww, dw, xw = 0, sw = 0; sw < 32 && this.pos < this.array.length;) {
-        if (ww = this.array[this.pos], this.pos += 1, (dw = 127 & ww) << sw >>> sw !== dw) return -1;
-        if (xw |= dw << sw, ww < 128) return xw;
-        sw += 7
+    Am.prototype.readUncompressedLength = function() {
+      for (var mm, Hm, Um = 0, dm = 0; dm < 32 && this.pos < this.array.length;) {
+        if (mm = this.array[this.pos], this.pos += 1, (Hm = 127 & mm) << dm >>> dm !== Hm) return -1;
+        if (Um |= Hm << dm, mm < 128) return Um;
+        dm += 7
       }
       return -1
-    }, ow.prototype.uncompressToBuffer = function(ww) {
-      for (var dw, ow, vw, Ow, Ww = this.array, Sw = Ww.length, Cw = this.pos, Hw = 0; Cw < Ww.length;)
-        if (dw = Ww[Cw], Cw += 1, 0 === (3 & dw)) {
-          if ((ow = 1 + (dw >>> 2)) > 60) {
-            if (Cw + 3 >= Sw) return !1;
-            vw = ow - 60, ow = 1 + ((ow = Ww[Cw] + (Ww[Cw + 1] << 8) + (Ww[Cw + 2] << 16) + (Ww[Cw + 3] << 24)) & xw[vw]), Cw += vw
+    }, Am.prototype.uncompressToBuffer = function(mm) {
+      for (var Hm, Am, Dm, Bm, Pm = this.array, Lm = Pm.length, Fm = this.pos, hm = 0; Fm < Pm.length;)
+        if (Hm = Pm[Fm], Fm += 1, 0 === (3 & Hm)) {
+          if ((Am = 1 + (Hm >>> 2)) > 60) {
+            if (Fm + 3 >= Lm) return !1;
+            Dm = Am - 60, Am = 1 + ((Am = Pm[Fm] + (Pm[Fm + 1] << 8) + (Pm[Fm + 2] << 16) + (Pm[Fm + 3] << 24)) & Um[Dm]), Fm += Dm
           }
-          if (Cw + ow > Sw) return !1;
-          sw(Ww, Cw, ww, Hw, ow), Cw += ow, Hw += ow
+          if (Fm + Am > Lm) return !1;
+          dm(Pm, Fm, mm, hm, Am), Fm += Am, hm += Am
         } else {
-          switch (3 & dw) {
+          switch (3 & Hm) {
             case 1:
-              ow = 4 + (dw >>> 2 & 7), Ow = Ww[Cw] + (dw >>> 5 << 8), Cw += 1;
+              Am = 4 + (Hm >>> 2 & 7), Bm = Pm[Fm] + (Hm >>> 5 << 8), Fm += 1;
               break;
             case 2:
-              if (Cw + 1 >= Sw) return !1;
-              ow = 1 + (dw >>> 2), Ow = Ww[Cw] + (Ww[Cw + 1] << 8), Cw += 2;
+              if (Fm + 1 >= Lm) return !1;
+              Am = 1 + (Hm >>> 2), Bm = Pm[Fm] + (Pm[Fm + 1] << 8), Fm += 2;
               break;
             case 3:
-              if (Cw + 3 >= Sw) return !1;
-              ow = 1 + (dw >>> 2), Ow = Ww[Cw] + (Ww[Cw + 1] << 8) + (Ww[Cw + 2] << 16) + (Ww[Cw + 3] << 24), Cw += 4
+              if (Fm + 3 >= Lm) return !1;
+              Am = 1 + (Hm >>> 2), Bm = Pm[Fm] + (Pm[Fm + 1] << 8) + (Pm[Fm + 2] << 16) + (Pm[Fm + 3] << 24), Fm += 4
           }
-          if (0 === Ow || Ow > Hw) return !1;
-          Kw(ww, Hw, Ow, ow), Hw += ow
+          if (0 === Bm || Bm > hm) return !1;
+          xm(mm, hm, Bm, Am), hm += Am
         } return !0
-    }, dw.c = ow
+    }, Hm.c = Am
   },
-  42081: ww => {
-    ww.exports = function(ww, dw, xw, sw) {
-      var Kw = self || window;
+  42325: mm => {
+    mm.exports = function(mm, Hm, Um, dm) {
+      var xm = self || window;
       try {
         try {
-          var ow;
+          var Am;
           try {
-            ow = new Kw.Blob([ww])
-          } catch (Sw) {
-            (ow = new(Kw.BlobBuilder || Kw.WebKitBlobBuilder || Kw.MozBlobBuilder || Kw.MSBlobBuilder)).append(ww), ow = ow.getBlob()
+            Am = new xm.Blob([mm])
+          } catch (Lm) {
+            (Am = new(xm.BlobBuilder || xm.WebKitBlobBuilder || xm.MozBlobBuilder || xm.MSBlobBuilder)).append(mm), Am = Am.getBlob()
           }
-          var vw = Kw.URL || Kw.webkitURL,
-            Ow = vw.createObjectURL(ow),
-            Ww = new Kw[dw](Ow, xw);
-          return vw.revokeObjectURL(Ow), Ww
-        } catch (Sw) {
-          return new Kw[dw]("data:application/javascript,".concat(encodeURIComponent(ww)), xw)
+          var Dm = xm.URL || xm.webkitURL,
+            Bm = Dm.createObjectURL(Am),
+            Pm = new xm[Hm](Bm, Um);
+          return Dm.revokeObjectURL(Bm), Pm
+        } catch (Lm) {
+          return new xm[Hm]("data:application/javascript,".concat(encodeURIComponent(mm)), Um)
         }
-      } catch (Sw) {
-        if (!sw) throw Error("Inline worker is not supported");
-        return new Kw[dw](sw, xw)
+      } catch (Lm) {
+        if (!dm) throw Error("Inline worker is not supported");
+        return new xm[Hm](dm, Um)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

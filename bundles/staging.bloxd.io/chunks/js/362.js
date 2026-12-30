@@ -1,67 +1,67 @@
 export const id = 362;
 export const ids = [362];
 export const modules = {
-  55119: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      default: () => vs
+  55370: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      default: () => xd
     });
-    var sw = xw(55126),
-      Kw = xw(55164),
-      ow = xw(55172),
-      vw = xw(66),
-      Ow = xw(77),
-      Ww = xw(55196),
-      Sw = xw(55204),
-      Cw = xw(8482),
-      Hw = xw(55206),
-      bw = xw(2797),
-      mw = xw(55210),
-      Dw = xw(55227),
-      Yw = xw.n(Dw),
-      tw = xw(55180),
-      Mw = xw(55188),
-      nw = xw(2059),
-      Vw = xw(43022),
-      Iw = xw(821),
-      Nw = xw(4987),
-      Pw = xw(42243),
-      yw = xw(2038),
-      Ew = xw(476),
-      fw = xw(1612),
-      Jw = xw(55290),
-      pw = xw(55133),
-      Tw = xw(55142),
-      Uw = xw(2826),
-      iw = xw(4242),
-      aw = xw(17),
-      Aw = xw(1481),
-      jw = xw(43101);
-    const hw = 1e4,
-      qw = 250,
-      uw = 250;
-    var rw = xw(55153);
-    const lw = 50,
-      kw = 100;
-    const Qw = 2e3,
-      Rw = pw.B.define(),
-      zw = pw.B.define(),
-      ew = pw.B.define();
-    class Gw extends Tw.n {
-      constructor(ww, dw, xw) {
-        super(), this.colour = ww, this.playerName = dw, this.showName = xw
+    var dm = Um(55374),
+      xm = Um(55410),
+      Am = Um(55419),
+      Dm = Um(50),
+      Bm = Um(65),
+      Pm = Um(55439),
+      Lm = Um(55441),
+      Fm = Um(8532),
+      hm = Um(55447),
+      bm = Um(2660),
+      am = Um(55456),
+      km = Um(55469),
+      Rm = Um.n(km),
+      lm = Um(55425),
+      Im = Um(55430),
+      Nm = Um(1957),
+      sm = Um(43302),
+      pm = Um(793),
+      Mm = Um(4963),
+      Km = Um(42467),
+      Qm = Um(1934),
+      qm = Um(469),
+      cm = Um(1506),
+      Xm = Um(55519),
+      tm = Um(55379),
+      jm = Um(55381),
+      Zm = Um(2704),
+      Cm = Um(4221),
+      nm = Um(17),
+      om = Um(1385),
+      zm = Um(43381);
+    const Jm = 1e4,
+      um = 250,
+      Tm = 250;
+    var em = Um(55389);
+    const Sm = 50,
+      rm = 100;
+    const gm = 2e3,
+      ym = tm.E.define(),
+      Em = tm.E.define(),
+      Vm = tm.E.define();
+    class Wm extends jm.p {
+      constructor(mm, Hm, Um) {
+        super(), this.colour = mm, this.playerName = Hm, this.showName = Um
       }
       toDOM() {
-        const ww = document.createElement("span");
-        ww.className = "cm-remote-cursor-wrapper", ww.style.borderLeftColor = this.colour;
-        const dw = document.createElement("span");
-        if (dw.className = "cm-remote-cursor", dw.style.borderLeftColor = this.colour, ww.appendChild(dw), this.showName) {
-          const dw = document.createElement("span");
-          dw.className = "cm-remote-cursor-name", dw.style.backgroundColor = this.colour, dw.textContent = this.playerName, ww.appendChild(dw)
+        const mm = document.createElement("span");
+        mm.className = "cm-remote-cursor-wrapper", mm.style.borderLeftColor = this.colour;
+        const Hm = document.createElement("span");
+        if (Hm.className = "cm-remote-cursor", Hm.style.borderLeftColor = this.colour, mm.appendChild(Hm), this.showName) {
+          const Hm = document.createElement("span");
+          Hm.className = "cm-remote-cursor-name", Hm.style.backgroundColor = this.colour, Hm.textContent = this.playerName, mm.appendChild(Hm)
         }
-        return ww
+        return mm
       }
-      eq(ww) {
-        return this.colour === ww.colour && this.playerName === ww.playerName && this.showName === ww.showName
+      eq(mm) {
+        return this.colour === mm.colour && this.playerName === mm.playerName && this.showName === mm.showName
       }
       get estimatedHeight() {
         return -1
@@ -71,136 +71,136 @@ export const modules = {
       }
     }
 
-    function Fw(ww, dw) {
-      const xw = [],
-        sw = [];
-      for (const [, vw] of ww) {
-        const ww = dw - vw.lastMoved < Qw;
-        if (xw.push({
-            pos: vw.head,
-            decoration: Tw.d.widget({
-              widget: new Gw(vw.colour, vw.playerName, ww),
+    function Om(mm, Hm) {
+      const Um = [],
+        dm = [];
+      for (const [, Dm] of mm) {
+        const mm = Hm - Dm.lastMoved < gm;
+        if (Um.push({
+            pos: Dm.head,
+            decoration: jm.b.widget({
+              widget: new Wm(Dm.colour, Dm.playerName, mm),
               side: 1
             })
-          }), vw.anchor !== vw.head) {
-          const ww = Math.min(vw.anchor, vw.head),
-            dw = Math.max(vw.anchor, vw.head);
-          sw.push({
-            from: ww,
-            to: dw,
-            decoration: Tw.d.mark({
+          }), Dm.anchor !== Dm.head) {
+          const mm = Math.min(Dm.anchor, Dm.head),
+            Hm = Math.max(Dm.anchor, Dm.head);
+          dm.push({
+            from: mm,
+            to: Hm,
+            decoration: jm.b.mark({
               class: "cm-remote-selection",
               attributes: {
-                style: `background-color: ${vw.colour}33`
+                style: `background-color: ${Dm.colour}33`
               }
             })
           })
         }
       }
-      const Kw = new pw.u,
-        ow = [];
-      for (const vw of xw) ow.push({
+      const xm = new tm.x,
+        Am = [];
+      for (const Dm of Um) Am.push({
         bias: 1,
-        deco: vw.decoration,
-        from: vw.pos,
-        to: vw.pos
+        deco: Dm.decoration,
+        from: Dm.pos,
+        to: Dm.pos
       });
-      for (const vw of sw) ow.push({
+      for (const Dm of dm) Am.push({
         bias: 0,
-        deco: vw.decoration,
-        from: vw.from,
-        to: vw.to
+        deco: Dm.decoration,
+        from: Dm.from,
+        to: Dm.to
       });
-      ow.sort(((ww, dw) => ww.from - dw.from || ww.deco.startSide - dw.deco.startSide || ww.bias - dw.bias));
-      for (const vw of ow) Kw.add(vw.from, vw.to, vw.deco);
-      return Kw.finish()
+      Am.sort(((mm, Hm) => mm.from - Hm.from || mm.deco.startSide - Hm.deco.startSide || mm.bias - Hm.bias));
+      for (const Dm of Am) xm.add(Dm.from, Dm.to, Dm.deco);
+      return xm.finish()
     }
-    const Zw = pw.F.define({
+    const fm = tm.H.define({
       create: () => ({
         cursors: new Map,
-        Nd: Tw.d.none
+        KH: jm.b.none
       }),
-      update(ww, dw) {
-        let xw = ww.cursors,
-          sw = !1;
-        if (dw.docChanged) {
-          const ww = new Map;
-          for (const [sw, Kw] of xw) ww.set(sw, {
-            ...Kw,
-            anchor: dw.changes.mapPos(Kw.anchor, 1),
-            head: dw.changes.mapPos(Kw.head, 1)
+      update(mm, Hm) {
+        let Um = mm.cursors,
+          dm = !1;
+        if (Hm.docChanged) {
+          const mm = new Map;
+          for (const [dm, xm] of Um) mm.set(dm, {
+            ...xm,
+            anchor: Hm.changes.mapPos(xm.anchor, 1),
+            head: Hm.changes.mapPos(xm.head, 1)
           });
-          xw = ww, sw = !0
+          Um = mm, dm = !0
         }
-        for (const Kw of dw.effects)
-          if (Kw.is(Rw)) {
-            if (!Number.isInteger(Kw.value.anchor) || !Number.isInteger(Kw.value.head)) {
-              console.warn(`Code Editor: ignored player ${Kw.value.playerId}'s cursor at ${Kw.value.anchor}-${Kw.value.head}`);
+        for (const xm of Hm.effects)
+          if (xm.is(ym)) {
+            if (!Number.isInteger(xm.value.anchor) || !Number.isInteger(xm.value.head)) {
+              console.warn(`Code Editor: ignored player ${xm.value.playerId}'s cursor at ${xm.value.anchor}-${xm.value.head}`);
               continue
             }
-            const ow = dw.state.doc.length,
-              vw = {
-                ...Kw.value,
-                anchor: Math.min(Kw.value.anchor, ow),
-                head: Math.min(Kw.value.head, ow)
+            const Am = Hm.state.doc.length,
+              Dm = {
+                ...xm.value,
+                anchor: Math.min(xm.value.anchor, Am),
+                head: Math.min(xm.value.head, Am)
               };
-            xw === ww.cursors && (xw = new Map(xw)), xw.set(vw.playerId, vw), sw = !0
-          } else Kw.is(zw) ? xw.has(Kw.value) && (xw === ww.cursors && (xw = new Map(xw)), xw.delete(Kw.value), sw = !0) : Kw.is(ew) && (sw = !0);
-        return sw ? {
-          cursors: xw,
-          Nd: Fw(xw, Date.now())
-        } : ww
+            Um === mm.cursors && (Um = new Map(Um)), Um.set(Dm.playerId, Dm), dm = !0
+          } else xm.is(Em) ? Um.has(xm.value) && (Um === mm.cursors && (Um = new Map(Um)), Um.delete(xm.value), dm = !0) : xm.is(Vm) && (dm = !0);
+        return dm ? {
+          cursors: Um,
+          KH: Om(Um, Date.now())
+        } : mm
       },
-      provide: ww => Tw.g.Nd.from(ww, (ww => ww.Nd))
+      provide: mm => jm.e.KH.from(mm, (mm => mm.KH))
     });
-    const Xw = pw.B.define(),
-      Bw = Tw.d.mark({
+    const Gm = tm.E.define(),
+      wm = jm.b.mark({
         class: "CodeInsertFlash"
       }),
-      Lw = pw.F.define({
-        create: () => Tw.d.none,
-        update(ww, dw) {
-          let xw = ww.map(dw.changes);
-          for (const sw of dw.effects) sw.is(Xw) && (xw = sw.value ? Tw.d.set(Bw.range(sw.value.from, sw.value.to)) : Tw.d.none);
-          return xw
+      Ym = tm.H.define({
+        create: () => jm.b.none,
+        update(mm, Hm) {
+          let Um = mm.map(Hm.changes);
+          for (const dm of Hm.effects) dm.is(Gm) && (Um = dm.value ? jm.b.set(wm.range(dm.value.from, dm.value.to)) : jm.b.none);
+          return Um
         },
-        provide: ww => Tw.g.Nd.from(ww)
+        provide: mm => jm.e.KH.from(mm)
       }),
-      gw = pw.F.define({
+      im = tm.H.define({
         create: () => !1,
-        update: (ww, dw) => ww || void 0 !== dw.annotation(pw.J.userEvent) && !dw.annotation(pw.J.remote)
+        update: (mm, Hm) => mm || void 0 !== Hm.annotation(tm.L.userEvent) && !Hm.annotation(tm.L.remote)
       }),
-      wd = [Lw, gw];
+      mH = [Ym, im];
 
-    function dd(ww) {
-      return ww.field(gw)
+    function HH(mm) {
+      return mm.field(im)
     }
-    const xd = pw.B.define(),
-      sd = ["CodeLineFlash", "CodeLineFlashAgain"].map((ww => Tw.d.line({
+    const UH = tm.E.define(),
+      dH = ["CodeLineFlash", "CodeLineFlashAgain"].map((mm => jm.b.line({
         class: "CodeLineFlash",
         attributes: {
-          style: `animation: ${ww} 1500ms ease-out`
+          style: `animation: ${mm} 1500ms ease-out`
         }
       }))),
-      Kd = [pw.F.define({
-        create: () => Tw.d.none,
-        update(ww, dw) {
-          let xw = ww.map(dw.changes);
-          for (const sw of dw.effects)
-            if (sw.is(xd)) {
-              const ww = sd[xw.iter().value === sd[0] ? 1 : 0];
-              xw = null === sw.value ? Tw.d.none : Tw.d.set(ww.range(sw.value))
-            } return xw
+      xH = [tm.H.define({
+        create: () => jm.b.none,
+        update(mm, Hm) {
+          let Um = mm.map(Hm.changes);
+          for (const dm of Hm.effects)
+            if (dm.is(UH)) {
+              const mm = dH[Um.iter().value === dH[0] ? 1 : 0];
+              Um = null === dm.value ? jm.b.none : jm.b.set(mm.range(dm.value))
+            } return Um
         },
-        provide: ww => Tw.g.Nd.from(ww)
-      }), Tw.j.fromClass(class {
-        constructor(ww) {
-          this.view = ww, this.timer = void 0
+        provide: mm => jm.e.KH.from(mm)
+      }), jm.l.fromClass(class {
+        constructor(mm) {
+          this.view = mm, this.timer = void 0
         }
-        update(ww) {
-          ww.transactions.some((ww => ww.effects.some((ww => ww.is(xd) && null !== ww.value)))) && (window.clearTimeout(this.timer), this.timer = window.setTimeout((() => {
+        update(mm) {
+          mm.transactions.some((mm => mm.effects.some((mm => mm.is(UH) && null !== mm.value)))) && (window.clearTimeout(this.timer), this.timer = window.setTimeout((() => {
             this.view.dispatch({
-              effects: xd.of(null)
+              effects: UH.of(null)
             })
           }), 1500))
         }
@@ -208,331 +208,331 @@ export const modules = {
           window.clearTimeout(this.timer)
         }
       })],
-      od = 3e4;
+      AH = 3e4;
 
-    function vd(ww, dw) {
-      const xw = (0, vw.useRef)(null);
-      (0, vw.useEffect)((() => {
-        var ww;
-        (null === (ww = xw.current) || void 0 === ww ? void 0 : ww.path) !== dw && (xw.current = null)
-      }), [dw]);
-      const sw = ww => {
-        var sw;
-        const Kw = xw.current;
-        if (null === ww || void 0 === ww || !ww.dom.isConnected || !Kw || Kw.path !== dw) return;
-        xw.current = null;
+    function DH(mm, Hm) {
+      const Um = (0, Dm.useRef)(null);
+      (0, Dm.useEffect)((() => {
+        var mm;
+        (null === (mm = Um.current) || void 0 === mm ? void 0 : mm.path) !== Hm && (Um.current = null)
+      }), [Hm]);
+      const dm = mm => {
+        var dm;
+        const xm = Um.current;
+        if (null === mm || void 0 === mm || !mm.dom.isConnected || !xm || xm.path !== Hm) return;
+        Um.current = null;
         const {
-          Vb: vw
-        } = Kw;
-        if (vw && null !== vw.text && performance.now() - vw.at < od) {
-          const dw = function(ww, dw) {
-            if (ww === dw) return null;
-            const xw = Math.min(ww.length, dw.length);
-            let sw = 0;
-            for (; sw < xw && ww[sw] === dw[sw];) sw++;
-            let Kw = 0;
-            for (; Kw < xw - sw && ww[ww.length - 1 - Kw] === dw[dw.length - 1 - Kw];) Kw++;
+          Gh: Dm
+        } = xm;
+        if (Dm && null !== Dm.text && performance.now() - Dm.at < AH) {
+          const Hm = function(mm, Hm) {
+            if (mm === Hm) return null;
+            const Um = Math.min(mm.length, Hm.length);
+            let dm = 0;
+            for (; dm < Um && mm[dm] === Hm[dm];) dm++;
+            let xm = 0;
+            for (; xm < Um - dm && mm[mm.length - 1 - xm] === Hm[Hm.length - 1 - xm];) xm++;
             return {
-              from: sw,
-              to: ww.length - Kw,
-              insert: dw.slice(sw, dw.length - Kw)
+              from: dm,
+              to: mm.length - xm,
+              insert: Hm.slice(dm, Hm.length - xm)
             }
-          }(ww.state.doc.toString(), vw.text);
-          null !== dw && ww.dispatch({
-            changes: dw,
-            userEvent: vw.placed ? "input" : void 0
+          }(mm.state.doc.toString(), Dm.text);
+          null !== Hm && mm.dispatch({
+            changes: Hm,
+            userEvent: Dm.placed ? "input" : void 0
           })
         }
         const {
-          doc: Ow
-        } = ww.state, Ww = Ow.line(Math.min(Math.max(Kw.line, 1), Ow.lines)), Sw = Ww.from + Math.min(null !== (sw = Kw.column) && void 0 !== sw ? sw : 0, Ww.length), Cw = [ow.c.scrollIntoView(Sw, {
+          doc: Bm
+        } = mm.state, Pm = Bm.line(Math.min(Math.max(xm.line, 1), Bm.lines)), Lm = Pm.from + Math.min(null !== (dm = xm.column) && void 0 !== dm ? dm : 0, Pm.length), Fm = [Am.e.scrollIntoView(Lm, {
           y: "center"
-        }), ...vw ? [] : [xd.of(Ww.from)]];
-        ww.dispatch({
+        }), ...Dm ? [] : [UH.of(Pm.from)]];
+        mm.dispatch({
           selection: {
-            anchor: Sw
+            anchor: Lm
           },
-          effects: Cw,
-          userEvent: null !== vw && void 0 !== vw && vw.placed ? "select" : void 0
-        }), !1 !== (null === vw || void 0 === vw ? void 0 : vw.focused) && ww.focus()
+          effects: Fm,
+          userEvent: null !== Dm && void 0 !== Dm && Dm.placed ? "select" : void 0
+        }), !1 !== (null === Dm || void 0 === Dm ? void 0 : Dm.focused) && mm.focus()
       };
-      return (0, yw.h)("CodeEditorGoToLine", (dw => {
-        xw.current = dw, sw(ww.current)
-      })), (0, yw.h)("CodeEditorKeepEdits", (() => {
-        const sw = ww.current;
-        if (null === sw || !sw.dom.isConnected || null === dw) return;
+      return (0, Qm.e)("CodeEditorGoToLine", (Hm => {
+        Um.current = Hm, dm(mm.current)
+      })), (0, Qm.e)("CodeEditorKeepEdits", (() => {
+        const dm = mm.current;
+        if (null === dm || !dm.dom.isConnected || null === Hm) return;
         const {
-          doc: Kw,
-          selection: ow
-        } = sw.state, {
-          head: vw
-        } = ow.main, Ow = Kw.lineAt(vw), Ww = {
-          text: (0, Jw.k)(sw.state).length > 0 ? Kw.toString() : null,
+          doc: xm,
+          selection: Am
+        } = dm.state, {
+          head: Dm
+        } = Am.main, Bm = xm.lineAt(Dm), Pm = {
+          text: (0, Xm.k)(dm.state).length > 0 ? xm.toString() : null,
           at: performance.now(),
-          focused: sw.hasFocus,
-          placed: dd(sw.state)
+          focused: dm.hasFocus,
+          placed: HH(dm.state)
         };
-        xw.current = {
-          path: dw,
-          line: Ow.number,
-          column: vw - Ow.from,
-          Vb: Ww
+        Um.current = {
+          path: Hm,
+          line: Bm.number,
+          column: Dm - Bm.from,
+          Gh: Pm
         }
-      })), ww => {
-        var Kw;
-        const ow = xw.current;
-        !1 === (null === ow || void 0 === ow || null === (Kw = ow.Vb) || void 0 === Kw ? void 0 : Kw.focused) && ow.path === dw || ww.focus(), sw(ww)
+      })), mm => {
+        var xm;
+        const Am = Um.current;
+        !1 === (null === Am || void 0 === Am || null === (xm = Am.Gh) || void 0 === xm ? void 0 : xm.focused) && Am.path === Hm || mm.focus(), dm(mm)
       }
     }
-    var Od = xw(6096),
-      Wd = xw(1567);
+    var BH = Um(6100),
+      PH = Um(1471);
 
-    function Sd(ww, dw) {
+    function LH(mm, Hm) {
       const {
-        t: xw
-      } = (0, Wd.I)();
-      (0, yw.h)("CodeEditorInsertText", (sw => {
+        t: Um
+      } = (0, PH.I)();
+      (0, Qm.e)("CodeEditorInsertText", (dm => {
         let {
-          text: Kw,
-          focus: ow
-        } = sw;
-        const vw = ww.current,
-          Ow = null !== vw && void 0 !== vw && vw.dom.isConnected ? function(ww, dw) {
-            if (!dd(ww)) return null;
+          text: xm,
+          focus: Am
+        } = dm;
+        const Dm = mm.current,
+          Bm = null !== Dm && void 0 !== Dm && Dm.dom.isConnected ? function(mm, Hm) {
+            if (!HH(mm)) return null;
             const {
-              from: xw,
-              to: sw
-            } = ww.selection.main, Kw = xw + dw.length;
+              from: Um,
+              to: dm
+            } = mm.selection.main, xm = Um + Hm.length;
             return {
               changes: {
-                from: xw,
-                to: sw,
-                insert: dw
+                from: Um,
+                to: dm,
+                insert: Hm
               },
               selection: {
-                anchor: Kw
+                anchor: xm
               },
-              effects: [Tw.g.scrollIntoView(Kw, {
+              effects: [jm.e.scrollIntoView(xm, {
                 y: "center"
-              }), Xw.of({
-                from: xw,
-                to: Kw
+              }), Gm.of({
+                from: Um,
+                to: xm
               })],
               userEvent: "input"
             }
-          }(vw.state, Kw) : null;
-        null !== vw && null !== Ow ? (vw.dispatch(Ow), ow && vw.focus(), setTimeout((() => {
-          vw.dom.isConnected && vw.dispatch({
-            effects: Xw.of(null)
+          }(Dm.state, xm) : null;
+        null !== Dm && null !== Bm ? (Dm.dispatch(Bm), Am && Dm.focus(), setTimeout((() => {
+          Dm.dom.isConnected && Dm.dispatch({
+            effects: Gm.of(null)
           })
-        }), 1500)) : (0, Od.g)(Kw).then((() => {
-          dw({
-            message: xw("codeEditorWorld:pickCopied", {
-              coords: Kw
+        }), 1500)) : (0, BH.g)(xm).then((() => {
+          Hm({
+            message: Um("codeEditorWorld:pickCopied", {
+              coords: xm
             }),
             type: "success"
           })
-        }), (ww => {
-          console.error("Pick could not copy the coordinates", ww), dw({
-            message: xw("codeEditorWorld:pickPlaceCursor", {
-              coords: Kw
+        }), (mm => {
+          console.error("Pick could not copy the coordinates", mm), Hm({
+            message: Um("codeEditorWorld:pickPlaceCursor", {
+              coords: xm
             }),
             type: "warning"
           })
         }))
       }))
     }
-    var Cd = xw(43095);
+    var FH = Um(43374);
 
-    function Hd(ww, dw) {
-      var xw;
-      if ("ExportDeclaration" === ww.name) {
-        var sw;
-        const xw = null !== (sw = ww.getChild("FunctionDeclaration")) && void 0 !== sw ? sw : ww.getChild("VariableDeclaration");
-        return xw ? Hd(xw, dw) : []
+    function hH(mm, Hm) {
+      var Um;
+      if ("ExportDeclaration" === mm.name) {
+        var dm;
+        const Um = null !== (dm = mm.getChild("FunctionDeclaration")) && void 0 !== dm ? dm : mm.getChild("VariableDeclaration");
+        return Um ? hH(Um, Hm) : []
       }
-      if ("FunctionDeclaration" === ww.name || "VariableDeclaration" === ww.name) return ww.getChildren("VariableDefinition");
-      const Kw = "ExpressionStatement" === ww.name ? null === (xw = ww.getChild("AssignmentExpression")) || void 0 === xw ? void 0 : xw.firstChild : null;
-      return "VariableName" === (null === Kw || void 0 === Kw ? void 0 : Kw.name) ? [Kw] : "MemberExpression" === (null === Kw || void 0 === Kw ? void 0 : Kw.name) && "globalThis." === dw(Kw.from, Kw.from + 11) && Kw.lastChild ? [Kw.lastChild] : []
+      if ("FunctionDeclaration" === mm.name || "VariableDeclaration" === mm.name) return mm.getChildren("VariableDefinition");
+      const xm = "ExpressionStatement" === mm.name ? null === (Um = mm.getChild("AssignmentExpression")) || void 0 === Um ? void 0 : Um.firstChild : null;
+      return "VariableName" === (null === xm || void 0 === xm ? void 0 : xm.name) ? [xm] : "MemberExpression" === (null === xm || void 0 === xm ? void 0 : xm.name) && "globalThis." === Hm(xm.from, xm.from + 11) && xm.lastChild ? [xm.lastChild] : []
     }
-    var bd = xw(43e3);
-    const md = 3e3;
+    var bH = Um(43285);
+    const aH = 3e3;
 
-    function Dd(ww) {
-      return ww >= 10 ? 5 * Math.round(ww / 5) : Math.max(1, Math.round(ww))
-    }
-
-    function Yd(ww) {
-      return ww < 10 ? Math.round(10 * ww) / 10 : ww < 1e3 ? Math.round(ww) : 100 * Math.round(ww / 100)
+    function kH(mm) {
+      return mm >= 10 ? 5 * Math.round(mm / 5) : Math.max(1, Math.round(mm))
     }
 
-    function td(ww) {
-      const dw = Math.floor(ww / 1e3);
-      return dw < 60 ? {
+    function RH(mm) {
+      return mm < 10 ? Math.round(10 * mm) / 10 : mm < 1e3 ? Math.round(mm) : 100 * Math.round(mm / 100)
+    }
+
+    function lH(mm) {
+      const Hm = Math.floor(mm / 1e3);
+      return Hm < 60 ? {
         unit: "s",
-        count: dw
+        count: Hm
       } : {
         unit: "min",
-        count: Math.floor(dw / 60)
+        count: Math.floor(Hm / 60)
       }
     }
-    var cd = xw(10181),
-      Md = xw(1619);
+    var IH = Um(10259),
+      NH = Um(1511);
 
-    function nd(ww, dw) {
-      return (0, Wd.D)(Md.f.get().getCurrentLanguageCode(), ww, dw)
+    function sH(mm, Hm) {
+      return (0, PH.F)(NH.f.get().getCurrentLanguageCode(), mm, Hm)
     }
 
-    function Vd() {
-      return Md.f.get().getCurrentLanguageCode() === Md.e.ENGLISH ? cd.p : new Map
+    function pH() {
+      return NH.f.get().getCurrentLanguageCode() === NH.d.ENGLISH ? IH.o : new Map
     }
 
-    function Id(ww, dw) {
+    function MH(mm, Hm) {
       let {
-        agoMs: xw
-      } = ww;
-      if (null === xw || xw < 1e3) return dw("codeEditorWhatRan:justNow");
+        agoMs: Um
+      } = mm;
+      if (null === Um || Um < 1e3) return Hm("codeEditorWhatRan:justNow");
       const {
-        unit: sw,
-        count: Kw
-      } = td(xw);
-      return dw("s" === sw ? "codeEditorWhatRan:secondsAgo" : "codeEditorWhatRan:minutesAgo", {
-        count: String(Kw)
+        unit: dm,
+        count: xm
+      } = lH(Um);
+      return Hm("s" === dm ? "codeEditorWhatRan:secondsAgo" : "codeEditorWhatRan:minutesAgo", {
+        count: String(xm)
       })
     }
 
-    function Nd(ww, dw) {
+    function KH(mm, Hm) {
       let {
-        errors: xw
-      } = ww;
-      return 1 === xw ? dw("codeEditorConsole:activityErrorsOne") : dw("codeEditorConsole:activityErrors", {
-        count: String(xw)
+        errors: Um
+      } = mm;
+      return 1 === Um ? Hm("codeEditorConsole:activityErrorsOne") : Hm("codeEditorConsole:activityErrors", {
+        count: String(Um)
       })
     }
 
-    function Pd(ww, dw) {
+    function QH(mm, Hm) {
       let {
-        ms: xw
-      } = ww;
-      const sw = Yd(xw);
-      return sw < 1e3 ? dw("codeEditorWhatRan:msTotal", {
-        ms: String(sw)
-      }) : dw("codeEditorWhatRan:secondsTotal", {
-        seconds: (sw / 1e3).toFixed(1)
+        ms: Um
+      } = mm;
+      const dm = RH(Um);
+      return dm < 1e3 ? Hm("codeEditorWhatRan:msTotal", {
+        ms: String(dm)
+      }) : Hm("codeEditorWhatRan:secondsTotal", {
+        seconds: (dm / 1e3).toFixed(1)
       })
     }
 
-    function yd(ww, dw) {
-      let xw;
-      return "waiting" === ww.state ? dw("codeEditorWhatRan:notYet") : (xw = "running" === ww.state ? dw("codeEditorWhatRan:running", {
-        count: String(Dd(ww.perSecond))
-      }) : 1 === ww.runs ? dw("codeEditorWhatRan:ranOnce", {
-        ago: Id(ww, dw)
-      }) : dw("codeEditorWhatRan:ranTimes", {
-        count: String(ww.runs),
-        ago: Id(ww, dw)
-      }), xw = dw("codeEditorWhatRan:withTotal", {
-        label: xw,
-        total: Pd(ww, dw)
-      }), ww.errors > 0 ? dw("codeEditorWhatRan:withErrors", {
-        label: xw,
-        errors: Nd(ww, dw)
-      }) : xw)
+    function qH(mm, Hm) {
+      let Um;
+      return "waiting" === mm.state ? Hm("codeEditorWhatRan:notYet") : (Um = "running" === mm.state ? Hm("codeEditorWhatRan:running", {
+        count: String(kH(mm.perSecond))
+      }) : 1 === mm.runs ? Hm("codeEditorWhatRan:ranOnce", {
+        ago: MH(mm, Hm)
+      }) : Hm("codeEditorWhatRan:ranTimes", {
+        count: String(mm.runs),
+        ago: MH(mm, Hm)
+      }), Um = Hm("codeEditorWhatRan:withTotal", {
+        label: Um,
+        total: QH(mm, Hm)
+      }), mm.errors > 0 ? Hm("codeEditorWhatRan:withErrors", {
+        label: Um,
+        errors: KH(mm, Hm)
+      }) : Um)
     }
 
-    function Ed(ww, dw, xw) {
-      const sw = xw.get(ww);
-      return void 0 === sw ? dw("codeEditorWhatRan:waitsForUnknown") : dw("codeEditorWhatRan:waitsFor", {
-        when: sw
+    function cH(mm, Hm, Um) {
+      const dm = Um.get(mm);
+      return void 0 === dm ? Hm("codeEditorWhatRan:waitsForUnknown") : Hm("codeEditorWhatRan:waitsFor", {
+        when: dm
       })
     }
-    const fd = 1e3,
-      Jd = 3e3,
-      pd = pw.B.define(),
-      Td = pw.F.define({
+    const vH = 1e3,
+      XH = 3e3,
+      tH = tm.E.define(),
+      jH = tm.H.define({
         create: () => null,
-        update(ww, dw) {
-          for (const xw of dw.effects) xw.is(pd) && (ww = xw.value);
-          return ww
+        update(mm, Hm) {
+          for (const Um of Hm.effects) Um.is(tH) && (mm = Um.value);
+          return mm
         }
       });
 
-    function Ud(ww) {
-      var dw;
-      return JSON.stringify(null !== (dw = null === ww || void 0 === ww ? void 0 : ww.map((ww => {
+    function ZH(mm) {
+      var Hm;
+      return JSON.stringify(null !== (Hm = null === mm || void 0 === mm ? void 0 : mm.map((mm => {
         let {
-          callback: dw,
-          state: xw,
-          runs: sw,
-          errors: Kw,
-          ms: ow,
-          fresh: vw,
-          perSecond: Ow,
-          agoMs: Ww
-        } = ww;
-        return [dw, xw, sw, Kw, Yd(ow), vw, Dd(Ow), null === Ww ? null : td(Ww)]
-      }))) && void 0 !== dw ? dw : null)
+          callback: Hm,
+          state: Um,
+          runs: dm,
+          errors: xm,
+          ms: Am,
+          fresh: Dm,
+          perSecond: Bm,
+          agoMs: Pm
+        } = mm;
+        return [Hm, Um, dm, xm, RH(Am), Dm, kH(Bm), null === Pm ? null : lH(Pm)]
+      }))) && void 0 !== Hm ? Hm : null)
     }
 
-    function Ad(ww) {
-      var dw;
+    function CH(mm) {
+      var Hm;
       let {
-        source: xw,
-        now: sw
-      } = ww;
+        source: Um,
+        now: dm
+      } = mm;
       const {
-        activity: Kw,
-        runs: ow
-      } = xw.getState();
-      return null === Kw || "notStarted" === (null === (dw = (0, Cd.j)(ow)) || void 0 === dw ? void 0 : dw.verdict) ? null : function(ww, dw) {
-        const xw = Math.max(1, ww.windowMs / 1e3);
-        return ww.callbacks.filter((ww => {
+        activity: xm,
+        runs: Am
+      } = Um.getState();
+      return null === xm || "notStarted" === (null === (Hm = (0, FH.i)(Am)) || void 0 === Hm ? void 0 : Hm.verdict) ? null : function(mm, Hm) {
+        const Um = Math.max(1, mm.windowMs / 1e3);
+        return mm.callbacks.filter((mm => {
           let {
-            callback: dw
-          } = ww;
-          return dw !== bd.k
-        })).map((ww => {
+            callback: Hm
+          } = mm;
+          return Hm !== bH.j
+        })).map((mm => {
           let {
-            callback: sw,
-            runs: Kw,
-            recentRuns: ow,
-            errors: vw,
-            ms: Ow,
-            lastRanAt: Ww
-          } = ww;
-          const Sw = null === Ww ? null : Math.max(0, dw - Ww),
-            Cw = ow / xw;
-          let Hw = "waiting";
-          return null !== Sw && (Hw = Cw > 1 ? "running" : "ran"), {
-            callback: sw,
-            state: Hw,
-            runs: Kw,
-            errors: vw,
-            ms: Ow,
-            fresh: null !== Sw && Sw <= md,
-            perSecond: Cw,
-            agoMs: Sw
+            callback: dm,
+            runs: xm,
+            recentRuns: Am,
+            errors: Dm,
+            ms: Bm,
+            lastRanAt: Pm
+          } = mm;
+          const Lm = null === Pm ? null : Math.max(0, Hm - Pm),
+            Fm = Am / Um;
+          let hm = "waiting";
+          return null !== Lm && (hm = Fm > 1 ? "running" : "ran"), {
+            callback: dm,
+            state: hm,
+            runs: xm,
+            errors: Dm,
+            ms: Bm,
+            fresh: null !== Lm && Lm <= aH,
+            perSecond: Fm,
+            agoMs: Lm
           }
         }))
-      }(Kw, sw())
+      }(xm, dm())
     }
 
-    function jd(ww) {
-      return Tw.j.fromClass(class {
-        constructor(dw) {
-          this.view = dw, this.shown = void 0, this.clearedAt = null, this.unsubscribe = void 0, this.clock = void 0, this.shown = Ud(dw.state.field(Td)), this.unsubscribe = ww.source.subscribe((() => {
+    function nH(mm) {
+      return jm.l.fromClass(class {
+        constructor(Hm) {
+          this.view = Hm, this.shown = void 0, this.clearedAt = null, this.unsubscribe = void 0, this.clock = void 0, this.shown = ZH(Hm.state.field(jH)), this.unsubscribe = mm.source.subscribe((() => {
             this.refresh()
           })), this.clock = window.setInterval((() => {
             this.refresh()
-          }), fd)
+          }), vH)
         }
         refresh() {
-          let dw = Ad(ww);
-          const xw = this.view.state.field(Td);
-          null === dw && null !== xw ? (this.clearedAt ??= ww.now(), ww.now() - this.clearedAt < Jd && (dw = xw)) : this.clearedAt = null;
-          const sw = Ud(dw);
-          sw !== this.shown && (this.shown = sw, this.view.dispatch({
-            effects: pd.of(dw)
+          let Hm = CH(mm);
+          const Um = this.view.state.field(jH);
+          null === Hm && null !== Um ? (this.clearedAt ??= mm.now(), mm.now() - this.clearedAt < XH && (Hm = Um)) : this.clearedAt = null;
+          const dm = ZH(Hm);
+          dm !== this.shown && (this.shown = dm, this.view.dispatch({
+            effects: tH.of(Hm)
           }))
         }
         destroy() {
@@ -540,129 +540,129 @@ export const modules = {
         }
       })
     }
-    class hd extends Tw.n {
-      constructor(ww, dw) {
-        super(), this.text = ww, this.className = dw
+    class oH extends jm.p {
+      constructor(mm, Hm) {
+        super(), this.text = mm, this.className = Hm
       }
-      eq(ww) {
-        return ww.text === this.text && ww.className === this.className
+      eq(mm) {
+        return mm.text === this.text && mm.className === this.className
       }
       toDOM() {
-        const ww = document.createElement("span");
-        return ww.className = this.className, ww.textContent = this.text, ww
+        const mm = document.createElement("span");
+        return mm.className = this.className, mm.textContent = this.text, mm
       }
     }
-    class qd extends Tw.n {
-      constructor(ww, dw) {
-        super(), this.title = ww, this.text = dw
+    class zH extends jm.p {
+      constructor(mm, Hm) {
+        super(), this.title = mm, this.text = Hm
       }
-      eq(ww) {
-        return ww.title === this.title && ww.text === this.text
+      eq(mm) {
+        return mm.title === this.title && mm.text === this.text
       }
       toDOM() {
-        const ww = document.createElement("div");
-        ww.className = "WhatRanWaitingBox";
-        const dw = document.createElement("strong");
-        return dw.textContent = this.title, ww.append(dw, ` ${this.text}`), ww
+        const mm = document.createElement("div");
+        mm.className = "WhatRanWaitingBox";
+        const Hm = document.createElement("strong");
+        return Hm.textContent = this.title, mm.append(Hm, ` ${this.text}`), mm
       }
     }
 
-    function ud(ww) {
+    function JH(mm) {
       let {
-        state: dw,
-        fresh: xw,
-        errors: sw
-      } = ww;
-      return `WhatRan-${dw}${xw?" WhatRanFresh":""}${sw>0?" WhatRanErrors":""}`
+        state: Hm,
+        fresh: Um,
+        errors: dm
+      } = mm;
+      return `WhatRan-${Hm}${Um?" WhatRanFresh":""}${dm>0?" WhatRanErrors":""}`
     }
 
-    function rd(ww, dw) {
+    function uH(mm, Hm) {
       let {
-        translate: xw,
-        plainWords: sw
-      } = dw;
-      const Kw = ww.field(Td);
-      if (null === Kw) return Tw.d.none;
-      const ow = new Map(Kw.map((ww => [ww.callback, ww]))),
-        vw = (dw, xw) => ww.sliceDoc(dw, xw),
-        Ow = sw(),
-        Ww = [];
+        translate: Um,
+        plainWords: dm
+      } = Hm;
+      const xm = mm.field(jH);
+      if (null === xm) return jm.b.none;
+      const Am = new Map(xm.map((mm => [mm.callback, mm]))),
+        Dm = (Hm, Um) => mm.sliceDoc(Hm, Um),
+        Bm = dm(),
+        Pm = [];
       for (const {
-          callback: Sw,
-          from: Cw,
-          to: Hw
+          callback: Lm,
+          from: Fm,
+          to: hm
         }
         of
-        function(ww, dw, xw) {
-          const sw = new Map;
-          for (let Kw = ww.topNode.firstChild; null !== Kw; Kw = Kw.nextSibling)
-            for (const ww of Hd(Kw, dw)) {
-              const ow = dw(ww.from, ww.to);
-              xw.has(ow) && (sw.delete(ow), sw.set(ow, {
-                callback: ow,
-                from: Kw.from,
-                to: Kw.to
+        function(mm, Hm, Um) {
+          const dm = new Map;
+          for (let xm = mm.topNode.firstChild; null !== xm; xm = xm.nextSibling)
+            for (const mm of hH(xm, Hm)) {
+              const Am = Hm(mm.from, mm.to);
+              Um.has(Am) && (dm.delete(Am), dm.set(Am, {
+                callback: Am,
+                from: xm.from,
+                to: xm.to
               }))
             }
-          return [...sw.values()]
-        }((0, rw.kb)(ww), vw, new Set(ow.keys()))) {
-        const dw = ow.get(Sw),
-          sw = ud(dw),
-          Kw = Tw.d.line({
-            class: `WhatRanLine ${sw}`
+          return [...dm.values()]
+        }((0, em.hb)(mm), Dm, new Set(Am.keys()))) {
+        const Hm = Am.get(Lm),
+          dm = JH(Hm),
+          xm = jm.b.line({
+            class: `WhatRanLine ${dm}`
           }),
-          vw = ww.doc.lineAt(Cw),
-          bw = ww.doc.lineAt(Hw);
-        for (let xw = vw.number; xw <= bw.number; xw++) Ww.push(Kw.range(ww.doc.line(xw).from));
-        const mw = new hd(yd(dw, xw), `WhatRanLabel ${sw}`);
-        if (Ww.push(Tw.d.widget({
-            widget: mw,
+          Dm = mm.doc.lineAt(Fm),
+          bm = mm.doc.lineAt(hm);
+        for (let Um = Dm.number; Um <= bm.number; Um++) Pm.push(xm.range(mm.doc.line(Um).from));
+        const am = new oH(qH(Hm, Um), `WhatRanLabel ${dm}`);
+        if (Pm.push(jm.b.widget({
+            widget: am,
             side: 1
-          }).range(vw.to)), "waiting" === dw.state) {
-          const ww = new qd(xw("codeEditorWhatRan:waitingTitle"), Ed(Sw, xw, Ow));
-          Ww.push(Tw.d.widget({
-            widget: ww,
+          }).range(Dm.to)), "waiting" === Hm.state) {
+          const mm = new zH(Um("codeEditorWhatRan:waitingTitle"), cH(Lm, Um, Bm));
+          Pm.push(jm.b.widget({
+            widget: mm,
             block: !0,
             side: 2
-          }).range(vw.to))
+          }).range(Dm.to))
         }
       }
-      return Tw.d.set(Ww, !0)
+      return jm.b.set(Pm, !0)
     }
 
-    function ld(ww) {
-      return pw.F.define({
-        create: dw => rd(dw, ww),
-        update: (dw, xw) => xw.state.field(Td) !== xw.startState.field(Td, !1) || xw.docChanged || (0, rw.kb)(xw.state) !== (0, rw.kb)(xw.startState) ? rd(xw.state, ww) : dw,
-        provide: ww => Tw.g.Nd.from(ww)
+    function TH(mm) {
+      return tm.H.define({
+        create: Hm => uH(Hm, mm),
+        update: (Hm, Um) => Um.state.field(jH) !== Um.startState.field(jH, !1) || Um.docChanged || (0, em.hb)(Um.state) !== (0, em.hb)(Um.startState) ? uH(Um.state, mm) : Hm,
+        provide: mm => jm.e.KH.from(mm)
       })
     }
-    var kd = xw(55160);
-    const Qd = "#e45649",
-      Rd = "#383a42",
-      zd = "#696c77",
-      ed = "#986801",
-      Gd = "#e5e5e6",
-      Fd = "#fafafa",
-      Zd = "#eaeaeb",
-      Xd = "#526fff",
-      Bd = Tw.g.theme({
+    var eH = Um(55401);
+    const SH = "#e45649",
+      rH = "#383a42",
+      gH = "#696c77",
+      yH = "#986801",
+      EH = "#e5e5e6",
+      VH = "#fafafa",
+      WH = "#eaeaeb",
+      OH = "#526fff",
+      fH = jm.e.theme({
         "&": {
-          color: Rd,
-          backgroundColor: Fd
+          color: rH,
+          backgroundColor: VH
         },
         ".cm-content": {
-          caretColor: Xd
+          caretColor: OH
         },
         ".cm-cursor, .cm-dropCursor": {
-          borderLeftColor: Xd
+          borderLeftColor: OH
         },
         "&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": {
           backgroundColor: "#d7d8de"
         },
         ".cm-panels": {
           backgroundColor: "#f0f0f1",
-          color: Rd
+          color: rH
         },
         ".cm-panels.cm-panels-top": {
           borderBottom: "2px solid #d4d4d6"
@@ -687,12 +687,12 @@ export const modules = {
           backgroundColor: "#4078f233"
         },
         ".cm-gutters": {
-          backgroundColor: Fd,
-          color: zd,
+          backgroundColor: VH,
+          color: gH,
           border: "none"
         },
         ".cm-activeLineGutter": {
-          backgroundColor: Gd
+          backgroundColor: EH
         },
         ".cm-foldPlaceholder": {
           backgroundColor: "transparent",
@@ -701,88 +701,88 @@ export const modules = {
         },
         ".cm-tooltip": {
           border: "none",
-          backgroundColor: Zd
+          backgroundColor: WH
         },
         ".cm-tooltip .cm-tooltip-arrow:before": {
           borderTopColor: "transparent",
           borderBottomColor: "transparent"
         },
         ".cm-tooltip .cm-tooltip-arrow:after": {
-          borderTopColor: Zd,
-          borderBottomColor: Zd
+          borderTopColor: WH,
+          borderBottomColor: WH
         },
         ".cm-tooltip-autocomplete": {
           "& > ul > li[aria-selected]": {
-            backgroundColor: Gd,
-            color: Rd
+            backgroundColor: EH,
+            color: rH
           }
         }
       }, {
         dark: !1
       }),
-      Ld = rw.e.define([{
-        tag: kd.l.keyword,
+      GH = em.b.define([{
+        tag: eH.i.keyword,
         color: "#a626a4"
       }, {
-        tag: [kd.l.name, kd.l.deleted, kd.l.character, kd.l.propertyName, kd.l.macroName],
-        color: Qd
+        tag: [eH.i.name, eH.i.deleted, eH.i.character, eH.i.propertyName, eH.i.macroName],
+        color: SH
       }, {
-        tag: [kd.l.function(kd.l.variableName), kd.l.labelName],
+        tag: [eH.i.function(eH.i.variableName), eH.i.labelName],
         color: "#4078f2"
       }, {
-        tag: [kd.l.color, kd.l.constant(kd.l.name), kd.l.standard(kd.l.name)],
-        color: ed
+        tag: [eH.i.color, eH.i.constant(eH.i.name), eH.i.standard(eH.i.name)],
+        color: yH
       }, {
-        tag: [kd.l.definition(kd.l.name), kd.l.separator],
-        color: Rd
+        tag: [eH.i.definition(eH.i.name), eH.i.separator],
+        color: rH
       }, {
-        tag: [kd.l.typeName, kd.l.className, kd.l.number, kd.l.changed, kd.l.annotation, kd.l.modifier, kd.l.self, kd.l.namespace],
+        tag: [eH.i.typeName, eH.i.className, eH.i.number, eH.i.changed, eH.i.annotation, eH.i.modifier, eH.i.self, eH.i.namespace],
         color: "#c18401"
       }, {
-        tag: [kd.l.operator, kd.l.operatorKeyword, kd.l.url, kd.l.escape, kd.l.regexp, kd.l.link, kd.l.special(kd.l.string)],
+        tag: [eH.i.operator, eH.i.operatorKeyword, eH.i.url, eH.i.escape, eH.i.regexp, eH.i.link, eH.i.special(eH.i.string)],
         color: "#0184bc"
       }, {
-        tag: [kd.l.meta, kd.l.comment],
-        color: zd
+        tag: [eH.i.meta, eH.i.comment],
+        color: gH
       }, {
-        tag: kd.l.strong,
+        tag: eH.i.strong,
         fontWeight: "bold"
       }, {
-        tag: kd.l.emphasis,
+        tag: eH.i.emphasis,
         fontStyle: "italic"
       }, {
-        tag: kd.l.strikethrough,
+        tag: eH.i.strikethrough,
         textDecoration: "line-through"
       }, {
-        tag: kd.l.link,
-        color: zd,
+        tag: eH.i.link,
+        color: gH,
         textDecoration: "underline"
       }, {
-        tag: kd.l.heading,
+        tag: eH.i.heading,
         fontWeight: "bold",
-        color: Qd
+        color: SH
       }, {
-        tag: [kd.l.atom, kd.l.bool, kd.l.special(kd.l.variableName)],
-        color: ed
+        tag: [eH.i.atom, eH.i.bool, eH.i.special(eH.i.variableName)],
+        color: yH
       }, {
-        tag: [kd.l.processingInstruction, kd.l.string, kd.l.inserted],
+        tag: [eH.i.processingInstruction, eH.i.string, eH.i.inserted],
         color: "#50a14f"
       }, {
-        tag: kd.l.invalid,
+        tag: eH.i.invalid,
         color: "#000000"
       }]),
-      gd = [Bd, (0, rw.gb)(Ld)];
-    var wx = xw(43115),
-      dx = xw(55297);
-    const xx = ow.h.define(),
-      sx = ow.i.define({
+      wH = [fH, (0, em.bb)(GH)];
+    var YH = Um(43397),
+      iH = Um(55522);
+    const mU = Am.i.define(),
+      HU = Am.j.define({
         create: () => !1,
-        update(ww, dw) {
-          for (const xw of dw.effects) xw.is(xx) && (ww = xw.value);
-          return ww
+        update(mm, Hm) {
+          for (const Um of Hm.effects) Um.is(mU) && (mm = Um.value);
+          return mm
         }
       }),
-      Kx = [{
+      UU = [{
         action: "explain",
         label: "Explain this"
       }, {
@@ -793,661 +793,661 @@ export const modules = {
         label: "Change this\u2026"
       }];
 
-    function ox(ww, dw) {
-      return [sx, ow.l.fromClass(class {
-        constructor(ww) {
-          this.view = ww, this.onDown = ww => {
-            const dw = ww.target instanceof Element && null !== ww.target.closest(".cm-tooltip");
-            0 !== ww.button || dw || this.view.state.field(sx) || this.view.dispatch({
-              effects: xx.of(!0)
+    function dU(mm, Hm) {
+      return [HU, Am.k.fromClass(class {
+        constructor(mm) {
+          this.view = mm, this.onDown = mm => {
+            const Hm = mm.target instanceof Element && null !== mm.target.closest(".cm-tooltip");
+            0 !== mm.button || Hm || this.view.state.field(HU) || this.view.dispatch({
+              effects: mU.of(!0)
             })
           }, this.onUp = () => {
-            this.view.state.field(sx) && this.view.dispatch({
-              effects: xx.of(!1)
+            this.view.state.field(HU) && this.view.dispatch({
+              effects: mU.of(!1)
             })
-          }, ww.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
+          }, mm.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
         }
         destroy() {
           this.view.dom.removeEventListener("mousedown", this.onDown), document.removeEventListener("mouseup", this.onUp), window.removeEventListener("blur", this.onUp)
         }
-      }), ow.s.compute(["selection", sx], (xw => function(ww, dw, xw) {
-        const sw = ww.selection.main;
-        return sw.empty || ww.field(sx) || ww.sliceDoc(sw.from, sw.to).trim().length < 2 ? null : {
-          pos: sw.from,
+      }), Am.q.compute(["selection", HU], (Um => function(mm, Hm, Um) {
+        const dm = mm.selection.main;
+        return dm.empty || mm.field(HU) || mm.sliceDoc(dm.from, dm.to).trim().length < 2 ? null : {
+          pos: dm.from,
           above: !0,
-          create: ww => {
-            const sw = document.createElement("div");
-            sw.className = "CodeSelectionActions", sw.setAttribute("role", "toolbar"), sw.setAttribute("aria-label", "AI Helper: picked code");
+          create: mm => {
+            const dm = document.createElement("div");
+            dm.className = "CodeSelectionActions", dm.setAttribute("role", "toolbar"), dm.setAttribute("aria-label", "AI Helper: picked code");
             for (const {
-                action: Kw,
-                label: ow
+                action: xm,
+                label: Am
               }
-              of Kx) {
-              if (!xw && "explain" !== Kw) continue;
-              const vw = document.createElement("button");
-              vw.type = "button", vw.textContent = ow, "change" !== Kw && (vw.title = dx.c, vw.dataset.asksAi = "true"), vw.addEventListener("mousedown", (ww => {
-                ww.preventDefault()
-              })), vw.addEventListener("click", (() => {
-                const xw = ww.state.selection.main;
-                if (xw.empty) return;
-                const sw = {
-                  action: Kw,
-                  path: dw,
-                  fromLine: ww.state.doc.lineAt(xw.from).number,
-                  toLine: ww.state.doc.lineAt(xw.to > xw.from && ww.state.doc.lineAt(xw.to).from === xw.to ? xw.to - 1 : xw.to).number,
-                  text: ww.state.sliceDoc(xw.from, xw.to)
+              of UU) {
+              if (!Um && "explain" !== xm) continue;
+              const Dm = document.createElement("button");
+              Dm.type = "button", Dm.textContent = Am, "change" !== xm && (Dm.title = iH.b, Dm.dataset.asksAi = "true"), Dm.addEventListener("mousedown", (mm => {
+                mm.preventDefault()
+              })), Dm.addEventListener("click", (() => {
+                const Um = mm.state.selection.main;
+                if (Um.empty) return;
+                const dm = {
+                  action: xm,
+                  path: Hm,
+                  fromLine: mm.state.doc.lineAt(Um.from).number,
+                  toLine: mm.state.doc.lineAt(Um.to > Um.from && mm.state.doc.lineAt(Um.to).from === Um.to ? Um.to - 1 : Um.to).number,
+                  text: mm.state.sliceDoc(Um.from, Um.to)
                 };
-                aw.m.Mb("WorldCodeAiSelection", sw), ww.dispatch({
+                nm.l.Oh("WorldCodeAiSelection", dm), mm.dispatch({
                   selection: {
-                    anchor: xw.to
+                    anchor: Um.to
                   }
                 })
-              })), sw.appendChild(vw)
+              })), dm.appendChild(Dm)
             }
             return {
-              dom: sw
+              dom: dm
             }
           }
         }
-      }(xw, ww, dw)))]
+      }(Um, mm, Hm)))]
     }
-    var vx = xw(43088);
-    const Ox = /(?:api|console)\s*\.\s*log\s*\(\s*/y,
-      Wx = {
+    var xU = Um(43367);
+    const AU = /(?:api|console)\s*\.\s*log\s*\(\s*/y,
+      DU = {
         n: "\n",
         t: "\t",
         r: "\r"
       };
 
-    function Sx(ww, dw) {
-      const xw = ww[dw];
-      let sw = "",
-        Kw = !1,
-        ow = dw + 1;
-      for (; ow < ww.length && ww[ow] !== xw && ("`" === xw || "\n" !== ww[ow]);)
-        if ("\\" !== ww[ow]) "`" === xw && "$" === ww[ow] && "{" === ww[ow + 1] && (Kw = !0), Kw || (sw += ww[ow]), ow++;
+    function BU(mm, Hm) {
+      const Um = mm[Hm];
+      let dm = "",
+        xm = !1,
+        Am = Hm + 1;
+      for (; Am < mm.length && mm[Am] !== Um && ("`" === Um || "\n" !== mm[Am]);)
+        if ("\\" !== mm[Am]) "`" === Um && "$" === mm[Am] && "{" === mm[Am + 1] && (xm = !0), xm || (dm += mm[Am]), Am++;
         else {
-          var vw;
-          const dw = null !== (vw = ww[ow + 1]) && void 0 !== vw ? vw : "";
-          var Ow;
-          Kw || (sw += null !== (Ow = Wx[dw]) && void 0 !== Ow ? Ow : dw), ow += 2
+          var Dm;
+          const Hm = null !== (Dm = mm[Am + 1]) && void 0 !== Dm ? Dm : "";
+          var Bm;
+          xm || (dm += null !== (Bm = DU[Hm]) && void 0 !== Bm ? Bm : Hm), Am += 2
         } return {
-        end: ow + 1,
-        text: sw,
-        dynamic: Kw
+        end: Am + 1,
+        text: dm,
+        dynamic: xm
       }
     }
 
-    function Cx(ww) {
-      const dw = [],
-        xw = new Map,
-        sw = [];
-      let Kw = 1,
-        ow = 0;
-      for (; ow < ww.length;) {
-        const Ow = ww[ow];
-        if ("\n" === Ow) Kw++, ow++;
-        else if ("/" === Ow && "/" === ww[ow + 1]) ow = ww.indexOf("\n", ow), ow = -1 === ow ? ww.length : ow;
-        else if ("/" === Ow && "*" === ww[ow + 1]) {
-          const dw = ww.indexOf("*/", ow + 2),
-            xw = -1 === dw ? ww.length : dw + 2;
-          Kw += ww.slice(ow, xw).split("\n").length - 1, ow = xw
-        } else if ("'" === Ow || '"' === Ow || "`" === Ow) {
+    function PU(mm) {
+      const Hm = [],
+        Um = new Map,
+        dm = [];
+      let xm = 1,
+        Am = 0;
+      for (; Am < mm.length;) {
+        const Bm = mm[Am];
+        if ("\n" === Bm) xm++, Am++;
+        else if ("/" === Bm && "/" === mm[Am + 1]) Am = mm.indexOf("\n", Am), Am = -1 === Am ? mm.length : Am;
+        else if ("/" === Bm && "*" === mm[Am + 1]) {
+          const Hm = mm.indexOf("*/", Am + 2),
+            Um = -1 === Hm ? mm.length : Hm + 2;
+          xm += mm.slice(Am, Um).split("\n").length - 1, Am = Um
+        } else if ("'" === Bm || '"' === Bm || "`" === Bm) {
           const {
-            end: dw
-          } = Sx(ww, ow);
-          Kw += ww.slice(ow, dw).split("\n").length - 1, ow = dw
-        } else if ("{" === Ow) sw.push(ow++);
-        else if ("}" === Ow) {
-          const ww = sw.pop();
-          void 0 !== ww && xw.set(ww, ow), ow++
+            end: Hm
+          } = BU(mm, Am);
+          xm += mm.slice(Am, Hm).split("\n").length - 1, Am = Hm
+        } else if ("{" === Bm) dm.push(Am++);
+        else if ("}" === Bm) {
+          const mm = dm.pop();
+          void 0 !== mm && Um.set(mm, Am), Am++
         } else {
-          var vw;
-          Ox.lastIndex = ow;
-          if (!(/[\w$.]/.test(null !== (vw = ww[ow - 1]) && void 0 !== vw ? vw : "") ? null : Ox.exec(ww))) {
-            ow++;
+          var Dm;
+          AU.lastIndex = Am;
+          if (!(/[\w$.]/.test(null !== (Dm = mm[Am - 1]) && void 0 !== Dm ? Dm : "") ? null : AU.exec(mm))) {
+            Am++;
             continue
           }
-          const xw = Ox.lastIndex,
-            sw = ww[xw],
-            Ow = "'" === sw || '"' === sw || "`" === sw ? Sx(ww, xw).text : "";
-          dw.push({
-            pos: ow,
-            line: Kw,
-            literal: "" === Ow ? null : Ow
-          }), ow = xw
+          const Um = AU.lastIndex,
+            dm = mm[Um],
+            Bm = "'" === dm || '"' === dm || "`" === dm ? BU(mm, Um).text : "";
+          Hm.push({
+            pos: Am,
+            line: xm,
+            literal: "" === Bm ? null : Bm
+          }), Am = Um
         }
       }
       return {
-        code: ww,
-        logCalls: dw,
-        closingBrace: xw
+        code: mm,
+        logCalls: Hm,
+        closingBrace: Um
       }
     }
 
-    function Hx(ww, dw) {
-      const xw = new RegExp(`^[ \\t]*(?:export[ \\t]+)?(?:(?:const|let|var|function)[ \\t]+|globalThis[ \\t]*\\.[ \\t]*)?${sw=dw,sw.replace(/[$.*+?^()[\]{}|\\]/g,"\\$&")}[ \\t]*(?:=(?!=)|\\()`, "gm");
-      var sw;
-      const Kw = [...ww.matchAll(xw)];
-      if (1 !== Kw.length) return;
+    function LU(mm, Hm) {
+      const Um = new RegExp(`^[ \\t]*(?:export[ \\t]+)?(?:(?:const|let|var|function)[ \\t]+|globalThis[ \\t]*\\.[ \\t]*)?${dm=Hm,dm.replace(/[$.*+?^()[\]{}|\\]/g,"\\$&")}[ \\t]*(?:=(?!=)|\\()`, "gm");
+      var dm;
+      const xm = [...mm.matchAll(Um)];
+      if (1 !== xm.length) return;
       const {
-        index: ow
-      } = Kw[0];
+        index: Am
+      } = xm[0];
       return {
-        line: ww.slice(0, ow).split("\n").length,
-        index: ow,
-        end: ow + Kw[0][0].length
+        line: mm.slice(0, Am).split("\n").length,
+        index: Am,
+        end: Am + xm[0][0].length
       }
     }
 
-    function bx(ww, dw) {
-      var xw;
-      return null === (xw = Hx(ww, dw)) || void 0 === xw ? void 0 : xw.line
+    function FU(mm, Hm) {
+      var Um;
+      return null === (Um = LU(mm, Hm)) || void 0 === Um ? void 0 : Um.line
     }
 
-    function mx(ww, dw) {
-      const xw = Hx(ww.code, dw);
-      if (!xw) return;
-      const sw = ww.code.indexOf("\n", ww.code.indexOf("\n", xw.end) + 1),
-        Kw = -1 === sw ? ww.code.length : sw;
-      for (const [ow, vw] of ww.closingBrace)
-        if (ow >= xw.end && ow < Kw) return {
-          from: ow,
-          to: vw
+    function hU(mm, Hm) {
+      const Um = LU(mm.code, Hm);
+      if (!Um) return;
+      const dm = mm.code.indexOf("\n", mm.code.indexOf("\n", Um.end) + 1),
+        xm = -1 === dm ? mm.code.length : dm;
+      for (const [Am, Dm] of mm.closingBrace)
+        if (Am >= Um.end && Am < xm) return {
+          from: Am,
+          to: Dm
         }
     }
 
-    function Dx(ww, dw, xw, sw) {
-      const Kw = new Map;
-      for (const vw of new Set([...sw, xw])) {
-        const dw = mx(ww, vw);
-        dw && Kw.set(vw, dw)
+    function bU(mm, Hm, Um, dm) {
+      const xm = new Map;
+      for (const Dm of new Set([...dm, Um])) {
+        const Hm = hU(mm, Dm);
+        Hm && xm.set(Dm, Hm)
       }
-      if (xw !== bd.k && !Kw.has(xw)) return;
-      const ow = ww.logCalls.filter((ww => {
-        if (null !== ww.literal && !dw.startsWith(`"${ww.literal}`)) return !1;
-        for (const [dw, sw] of Kw)
-          if (dw !== xw && ww.pos > sw.from && ww.pos < sw.to) return !1;
+      if (Um !== bH.j && !xm.has(Um)) return;
+      const Am = mm.logCalls.filter((mm => {
+        if (null !== mm.literal && !Hm.startsWith(`"${mm.literal}`)) return !1;
+        for (const [Hm, dm] of xm)
+          if (Hm !== Um && mm.pos > dm.from && mm.pos < dm.to) return !1;
         return !0
       }));
-      return 1 === ow.length ? ow[0].line : void 0
+      return 1 === Am.length ? Am[0].line : void 0
     }
 
-    function Yx(ww) {
-      var dw;
-      const xw = ww.runs.at(-1);
-      return "pending" === (null === xw || void 0 === xw ? void 0 : xw.verdict) ? null : null !== (dw = null === xw || void 0 === xw ? void 0 : xw.id) && void 0 !== dw ? dw : 0
+    function aU(mm) {
+      var Hm;
+      const Um = mm.runs.at(-1);
+      return "pending" === (null === Um || void 0 === Um ? void 0 : Um.verdict) ? null : null !== (Hm = null === Um || void 0 === Um ? void 0 : Um.id) && void 0 !== Hm ? Hm : 0
     }
 
-    function tx(ww, dw) {
-      return "notStarted" === ww.kind || "notStarted" !== (null === dw || void 0 === dw ? void 0 : dw.verdict) && ("error" === ww.kind || "log" === ww.kind)
+    function kU(mm, Hm) {
+      return "notStarted" === mm.kind || "notStarted" !== (null === Hm || void 0 === Hm ? void 0 : Hm.verdict) && ("error" === mm.kind || "log" === mm.kind)
     }
 
-    function cx(ww, dw, xw) {
-      const sw = (0, bd.o)(ww.kind);
+    function RU(mm, Hm, Um) {
+      const dm = (0, bH.r)(mm.kind);
       return {
-        line: dw,
-        kind: sw ? "error" : "log",
-        anchor: xw,
-        ...void 0 !== ww.callback ? {
-          callback: ww.callback
+        line: Hm,
+        kind: dm ? "error" : "log",
+        anchor: Um,
+        ...void 0 !== mm.callback ? {
+          callback: mm.callback
         } : {},
-        text: sw ? (0, vx.e)(ww.text).text : ww.text,
-        raw: ww.text,
-        count: ww.count,
-        lastAt: ww.lastAt,
-        emptyValue: sw && /\b(?:undefined|null)\b/.test(ww.text),
-        entryIds: [ww.id]
+        text: dm ? (0, xU.d)(mm.text).text : mm.text,
+        raw: mm.text,
+        count: mm.count,
+        lastAt: mm.lastAt,
+        emptyValue: dm && /\b(?:undefined|null)\b/.test(mm.text),
+        entryIds: [mm.id]
       }
     }
 
-    function Mx(ww) {
-      return ("error" === ww.kind ? 2 : 0) + ("line" === ww.anchor ? 1 : 0)
+    function lU(mm) {
+      return ("error" === mm.kind ? 2 : 0) + ("line" === mm.anchor ? 1 : 0)
     }
 
-    function nx(ww, dw, xw, sw) {
-      var Kw;
-      const ow = ww.runs.at(-1),
-        vw = null !== (Kw = null === ow || void 0 === ow ? void 0 : ow.callbacks) && void 0 !== Kw ? Kw : [],
-        Ow = new Map,
-        Ww = ww => {
-          const dw = Ow.get(ww.line);
-          Ow.set(ww.line, dw ? function(ww, dw) {
-            const [xw, sw] = Mx(dw) > Mx(ww) || Mx(dw) === Mx(ww) && dw.lastAt >= ww.lastAt ? [dw, ww] : [ww, dw];
+    function IU(mm, Hm, Um, dm) {
+      var xm;
+      const Am = mm.runs.at(-1),
+        Dm = null !== (xm = null === Am || void 0 === Am ? void 0 : Am.callbacks) && void 0 !== xm ? xm : [],
+        Bm = new Map,
+        Pm = mm => {
+          const Hm = Bm.get(mm.line);
+          Bm.set(mm.line, Hm ? function(mm, Hm) {
+            const [Um, dm] = lU(Hm) > lU(mm) || lU(Hm) === lU(mm) && Hm.lastAt >= mm.lastAt ? [Hm, mm] : [mm, Hm];
             return {
-              ...xw,
-              count: xw.kind === sw.kind ? xw.count + sw.count : xw.count,
-              lastAt: Math.max(xw.lastAt, sw.lastAt),
-              entryIds: [...xw.entryIds, ...sw.entryIds]
+              ...Um,
+              count: Um.kind === dm.kind ? Um.count + dm.count : Um.count,
+              lastAt: Math.max(Um.lastAt, dm.lastAt),
+              entryIds: [...Um.entryIds, ...dm.entryIds]
             }
-          }(dw, ww) : ww)
+          }(Hm, mm) : mm)
         };
-      let Sw;
-      for (const Cw of function(ww) {
-          const dw = Yx(ww);
-          return ww.entries.filter((ww => ww.runId === dw))
-        }(ww)) {
-        if (!tx(Cw, ow) || !((0, bd.o)(Cw.kind) ? sw.errors : sw.logs)) continue;
-        if (Cw.location) {
-          Cw.location.path === dw && Ww(cx(Cw, Cw.location.line, "line"));
+      let Lm;
+      for (const Fm of function(mm) {
+          const Hm = aU(mm);
+          return mm.entries.filter((mm => mm.runId === Hm))
+        }(mm)) {
+        if (!kU(Fm, Am) || !((0, bH.r)(Fm.kind) ? dm.errors : dm.logs)) continue;
+        if (Fm.location) {
+          Fm.location.path === Hm && Pm(RU(Fm, Fm.location.line, "line"));
           continue
         }
-        const ww = Cw.codeBlock && dw === wx.e ? bd.k : Cw.callback;
-        if (void 0 === ww) continue;
-        if ("log" === Cw.kind) {
-          Sw ??= Cx(xw);
-          const dw = Dx(Sw, Cw.text, ww, vw);
-          void 0 !== dw && Ww(cx(Cw, dw, "line"));
+        const mm = Fm.codeBlock && Hm === YH.b ? bH.j : Fm.callback;
+        if (void 0 === mm) continue;
+        if ("log" === Fm.kind) {
+          Lm ??= PU(Um);
+          const Hm = bU(Lm, Fm.text, mm, Dm);
+          void 0 !== Hm && Pm(RU(Fm, Hm, "line"));
           continue
         }
-        const Kw = ww === bd.k ? void 0 : bx(xw, ww);
-        void 0 !== Kw && Ww(cx(Cw, Kw, "callback"))
+        const xm = mm === bH.j ? void 0 : FU(Um, mm);
+        void 0 !== xm && Pm(RU(Fm, xm, "callback"))
       }
-      return [...Ow.values()].sort(((ww, dw) => ww.line - dw.line))
+      return [...Bm.values()].sort(((mm, Hm) => mm.line - Hm.line))
     }
 
-    function Vx(ww, dw) {
-      return (0, Wd.D)(Md.f.get().getCurrentLanguageCode(), `codeEditorConsoleNotes:${ww}`, dw)
+    function NU(mm, Hm) {
+      return (0, PH.F)(NH.f.get().getCurrentLanguageCode(), `codeEditorConsoleNotes:${mm}`, Hm)
     }
 
-    function Ix(ww, dw, xw) {
-      const sw = document.createElement(ww);
-      return sw.className = dw, xw.appendChild(sw), sw
+    function sU(mm, Hm, Um) {
+      const dm = document.createElement(mm);
+      return dm.className = Hm, Um.appendChild(dm), dm
     }
-    class Nx {
-      constructor(ww) {
+    class pU {
+      constructor(mm) {
         this.dom = document.createElement("div"), this.title = void 0, this.value = void 0, this.count = void 0, this.where = void 0, this.stale = void 0, this.raw = void 0, this.rawText = void 0, this.dom.className = "cm-codeNotePopover", this.dom.setAttribute("role", "dialog");
-        const dw = Ix("div", "cm-codeNotePopoverHeader", this.dom);
-        this.title = Ix("strong", "cm-codeNotePopoverTitle", dw);
-        const xw = Ix("button", "cm-codeNotePopoverClose", dw);
-        xw.type = "button", xw.textContent = "\xd7", xw.setAttribute("aria-label", Vx("close")), xw.addEventListener("mousedown", (ww => {
-          ww.preventDefault()
-        })), xw.addEventListener("click", ww), this.value = Ix("pre", "cm-codeNotePopoverValue", this.dom), this.count = Ix("div", "cm-codeNotePopoverCount", this.dom), this.where = Ix("div", "cm-codeNotePopoverWhere", this.dom), this.stale = Ix("div", "cm-codeNotePopoverStale", this.dom), this.stale.textContent = Vx("stale"), this.raw = Ix("details", "cm-codeNotePopoverRaw", this.dom), Ix("summary", "", this.raw).textContent = Vx("raw"), this.rawText = Ix("pre", "", this.raw)
+        const Hm = sU("div", "cm-codeNotePopoverHeader", this.dom);
+        this.title = sU("strong", "cm-codeNotePopoverTitle", Hm);
+        const Um = sU("button", "cm-codeNotePopoverClose", Hm);
+        Um.type = "button", Um.textContent = "\xd7", Um.setAttribute("aria-label", NU("close")), Um.addEventListener("mousedown", (mm => {
+          mm.preventDefault()
+        })), Um.addEventListener("click", mm), this.value = sU("pre", "cm-codeNotePopoverValue", this.dom), this.count = sU("div", "cm-codeNotePopoverCount", this.dom), this.where = sU("div", "cm-codeNotePopoverWhere", this.dom), this.stale = sU("div", "cm-codeNotePopoverStale", this.dom), this.stale.textContent = NU("stale"), this.raw = sU("details", "cm-codeNotePopoverRaw", this.dom), sU("summary", "", this.raw).textContent = NU("raw"), this.rawText = sU("pre", "", this.raw)
       }
-      show(ww) {
-        var dw;
-        const xw = "error" === ww.kind;
-        this.dom.classList.toggle("cm-codeNotePopoverError", xw), this.title.textContent = xw ? ww.text : Vx("logTitle"), this.value.hidden = xw, this.value.textContent = xw ? "" : ww.text, this.count.hidden = ww.count < 2, this.count.textContent = Vx(xw ? "happened" : "printed", {
-          count: String(ww.count)
-        }), this.where.textContent = Vx(function(ww) {
-          return "log" === ww.kind ? "whereLog" : "callback" === ww.anchor ? "whereCallback" : ww.emptyValue ? "whereEmpty" : "whereLine"
-        }(ww), {
-          callback: null !== (dw = ww.callback) && void 0 !== dw ? dw : ""
-        }), this.stale.hidden = !ww.stale, this.raw.hidden = !xw || ww.raw === ww.text, this.rawText.textContent = ww.raw
+      show(mm) {
+        var Hm;
+        const Um = "error" === mm.kind;
+        this.dom.classList.toggle("cm-codeNotePopoverError", Um), this.title.textContent = Um ? mm.text : NU("logTitle"), this.value.hidden = Um, this.value.textContent = Um ? "" : mm.text, this.count.hidden = mm.count < 2, this.count.textContent = NU(Um ? "happened" : "printed", {
+          count: String(mm.count)
+        }), this.where.textContent = NU(function(mm) {
+          return "log" === mm.kind ? "whereLog" : "callback" === mm.anchor ? "whereCallback" : mm.emptyValue ? "whereEmpty" : "whereLine"
+        }(mm), {
+          callback: null !== (Hm = mm.callback) && void 0 !== Hm ? Hm : ""
+        }), this.stale.hidden = !mm.stale, this.raw.hidden = !Um || mm.raw === mm.text, this.rawText.textContent = mm.raw
       }
     }
-    const Px = 3,
-      yx = 250,
-      Ex = new WeakMap,
-      fx = pw.B.define(),
-      Jx = pw.B.define();
+    const MU = 3,
+      KU = 250,
+      QU = new WeakMap,
+      qU = tm.E.define(),
+      cU = tm.E.define();
 
-    function px(ww, dw, xw) {
-      return dw.notes.flatMap((sw => {
-        const Kw = function(ww, dw, xw) {
-          if (xw < 1 || xw > ww.lines) return null;
+    function vU(mm, Hm, Um) {
+      return Hm.notes.flatMap((dm => {
+        const xm = function(mm, Hm, Um) {
+          if (Um < 1 || Um > mm.lines) return null;
           const {
-            from: sw,
-            to: Kw
-          } = ww.line(xw);
+            from: dm,
+            to: xm
+          } = mm.line(Um);
           return {
-            pos: dw.mapPos(sw, 1),
-            stale: !1 !== dw.touchesRange(sw, Kw)
+            pos: Hm.mapPos(dm, 1),
+            stale: !1 !== Hm.touchesRange(dm, xm)
           }
-        }(dw.ran, dw.changes, sw.line);
-        return Kw ? [{
-          ...sw,
-          path: ww,
-          lineNow: xw.lineAt(Kw.pos).number,
-          stale: Kw.stale || dw.lostEdits
+        }(Hm.ran, Hm.changes, dm.line);
+        return xm ? [{
+          ...dm,
+          path: mm,
+          lineNow: Um.lineAt(xm.pos).number,
+          stale: xm.stale || Hm.lostEdits
         }] : []
       }))
     }
 
-    function Tx(ww) {
-      return JSON.stringify(ww.map((ww => {
+    function XU(mm) {
+      return JSON.stringify(mm.map((mm => {
         let {
-          line: dw,
-          kind: xw,
-          anchor: sw,
-          count: Kw,
-          text: ow
-        } = ww;
-        return [dw, xw, sw, Kw, ow]
+          line: Hm,
+          kind: Um,
+          anchor: dm,
+          count: xm,
+          text: Am
+        } = mm;
+        return [Hm, Um, dm, xm, Am]
       })))
     }
-    class Ux extends Tw.n {
-      constructor(ww, dw) {
-        super(), this.note = ww, this.toggle = dw
+    class tU extends jm.p {
+      constructor(mm, Hm) {
+        super(), this.note = mm, this.toggle = Hm
       }
-      eq(ww) {
-        const [dw, xw] = [this.note, ww.note];
-        return dw.line === xw.line && dw.kind === xw.kind && dw.anchor === xw.anchor && dw.text === xw.text && dw.count === xw.count && dw.stale === xw.stale
+      eq(mm) {
+        const [Hm, Um] = [this.note, mm.note];
+        return Hm.line === Um.line && Hm.kind === Um.kind && Hm.anchor === Um.anchor && Hm.text === Um.text && Hm.count === Um.count && Hm.stale === Um.stale
       }
       toDOM() {
         const {
-          note: ww
-        } = this, dw = document.createElement("span");
-        dw.className = `cm-codeNoteChip cm-codeNote-${ww.kind}`, dw.classList.toggle("cm-codeNoteSomewhere", "callback" === ww.anchor), dw.classList.toggle("cm-codeNoteStale", ww.stale), dw.setAttribute("role", "button"), dw.title = ww.text;
-        const xw = document.createElement("span");
-        if (xw.className = "cm-codeNoteChipText", xw.textContent = function(ww) {
-            return "log" === ww.kind ? ww.text : (0, vx.e)(ww.raw, void 0, !1).text.replace(/^Your code hit an error: /, "")
-          }(ww), dw.appendChild(xw), ww.count > 1) {
-          const xw = document.createElement("span");
-          xw.className = "cm-codeNoteChipCount", xw.textContent = `\xd7${ww.count}`, dw.appendChild(xw)
+          note: mm
+        } = this, Hm = document.createElement("span");
+        Hm.className = `cm-codeNoteChip cm-codeNote-${mm.kind}`, Hm.classList.toggle("cm-codeNoteSomewhere", "callback" === mm.anchor), Hm.classList.toggle("cm-codeNoteStale", mm.stale), Hm.setAttribute("role", "button"), Hm.title = mm.text;
+        const Um = document.createElement("span");
+        if (Um.className = "cm-codeNoteChipText", Um.textContent = function(mm) {
+            return "log" === mm.kind ? mm.text : (0, xU.d)(mm.raw, void 0, !1).text.replace(/^Your code hit an error: /, "")
+          }(mm), Hm.appendChild(Um), mm.count > 1) {
+          const Um = document.createElement("span");
+          Um.className = "cm-codeNoteChipCount", Um.textContent = `\xd7${mm.count}`, Hm.appendChild(Um)
         }
-        return dw.addEventListener("mousedown", (ww => {
-          ww.preventDefault()
-        })), dw.addEventListener("click", (() => {
-          this.toggle(ww.line)
-        })), dw
+        return Hm.addEventListener("mousedown", (mm => {
+          mm.preventDefault()
+        })), Hm.addEventListener("click", (() => {
+          this.toggle(mm.line)
+        })), Hm
       }
     }
-    class ix extends Tw.h {
-      constructor(ww) {
-        super(), this.note = ww
+    class jU extends jm.i {
+      constructor(mm) {
+        super(), this.note = mm
       }
-      eq(ww) {
-        var dw, xw, sw, Kw, ow, vw;
-        return (null === (dw = this.note) || void 0 === dw ? void 0 : dw.kind) === (null === (xw = ww.note) || void 0 === xw ? void 0 : xw.kind) && (null === (sw = this.note) || void 0 === sw ? void 0 : sw.anchor) === (null === (Kw = ww.note) || void 0 === Kw ? void 0 : Kw.anchor) && (null === (ow = this.note) || void 0 === ow ? void 0 : ow.stale) === (null === (vw = ww.note) || void 0 === vw ? void 0 : vw.stale)
+      eq(mm) {
+        var Hm, Um, dm, xm, Am, Dm;
+        return (null === (Hm = this.note) || void 0 === Hm ? void 0 : Hm.kind) === (null === (Um = mm.note) || void 0 === Um ? void 0 : Um.kind) && (null === (dm = this.note) || void 0 === dm ? void 0 : dm.anchor) === (null === (xm = mm.note) || void 0 === xm ? void 0 : xm.anchor) && (null === (Am = this.note) || void 0 === Am ? void 0 : Am.stale) === (null === (Dm = mm.note) || void 0 === Dm ? void 0 : Dm.stale)
       }
       toDOM() {
-        const ww = document.createElement("span"),
+        const mm = document.createElement("span"),
           {
-            note: dw
+            note: Hm
           } = this;
-        return ww.className = dw ? `cm-codeNoteDot cm-codeNote-${dw.kind}` : "cm-codeNoteDot", ww.classList.toggle("cm-codeNoteSomewhere", "callback" === (null === dw || void 0 === dw ? void 0 : dw.anchor)), ww.classList.toggle("cm-codeNoteStale", !0 === (null === dw || void 0 === dw ? void 0 : dw.stale)), ww
+        return mm.className = Hm ? `cm-codeNoteDot cm-codeNote-${Hm.kind}` : "cm-codeNoteDot", mm.classList.toggle("cm-codeNoteSomewhere", "callback" === (null === Hm || void 0 === Hm ? void 0 : Hm.anchor)), mm.classList.toggle("cm-codeNoteStale", !0 === (null === Hm || void 0 === Hm ? void 0 : Hm.stale)), mm
       }
     }
 
-    function ax(ww, dw, xw) {
-      var sw;
-      if (!dw.errors && !dw.logs) return [];
-      const Kw = null !== (sw = Ex.get(xw)) && void 0 !== sw ? sw : new Map;
-      Ex.set(xw, Kw);
-      const ow = pw.F.define({
-          create(sw) {
-            const ow = xw.getState(),
-              vw = Yx(ow),
-              Ow = Kw.get(ww),
-              Ww = {
-                ran: sw.doc,
-                changes: pw.ChangeSet.empty(sw.doc.length),
+    function ZU(mm, Hm, Um) {
+      var dm;
+      if (!Hm.errors && !Hm.logs) return [];
+      const xm = null !== (dm = QU.get(Um)) && void 0 !== dm ? dm : new Map;
+      QU.set(Um, xm);
+      const Am = tm.H.define({
+          create(dm) {
+            const Am = Um.getState(),
+              Dm = aU(Am),
+              Bm = xm.get(mm),
+              Pm = {
+                ran: dm.doc,
+                changes: tm.ChangeSet.empty(dm.doc.length),
                 lostEdits: !1
               };
-            let Sw = Ww;
-            Ow && Ow.runKey === vw && (Sw = Ow.changes.apply(Ow.ran).eq(sw.doc) ? Ow : {
-              ...Ww,
+            let Lm = Pm;
+            Bm && Bm.runKey === Dm && (Lm = Bm.changes.apply(Bm.ran).eq(dm.doc) ? Bm : {
+              ...Pm,
               lostEdits: !0
             });
-            const Cw = null === vw ? [] : nx(ow, ww, Sw.ran.toString(), dw),
-              Hw = {
-                runKey: vw,
-                ran: Sw.ran,
-                changes: Sw.changes,
-                lostEdits: Sw.lostEdits,
-                notes: Cw,
+            const Fm = null === Dm ? [] : IU(Am, mm, Lm.ran.toString(), Hm),
+              hm = {
+                runKey: Dm,
+                ran: Lm.ran,
+                changes: Lm.changes,
+                lostEdits: Lm.lostEdits,
+                notes: Fm,
                 openLine: null
               };
             return {
-              ...Hw,
-              placed: px(ww, Hw, sw.doc)
+              ...hm,
+              placed: vU(mm, hm, dm.doc)
             }
           },
-          update(dw, xw) {
-            let sw = dw;
-            xw.docChanged && (sw = {
-              ...sw,
-              changes: sw.changes.compose(xw.changes)
+          update(Hm, Um) {
+            let dm = Hm;
+            Um.docChanged && (dm = {
+              ...dm,
+              changes: dm.changes.compose(Um.changes)
             });
-            for (const ww of xw.effects)
-              if (ww.is(fx)) {
+            for (const mm of Um.effects)
+              if (mm.is(qU)) {
                 const {
-                  runKey: dw,
-                  notes: Kw
-                } = ww.value, ow = dw !== sw.runKey;
-                ow && null !== sw.runKey && (sw = {
-                  ...sw,
-                  ran: xw.state.doc,
-                  changes: pw.ChangeSet.empty(xw.state.doc.length),
+                  runKey: Hm,
+                  notes: xm
+                } = mm.value, Am = Hm !== dm.runKey;
+                Am && null !== dm.runKey && (dm = {
+                  ...dm,
+                  ran: Um.state.doc,
+                  changes: tm.ChangeSet.empty(Um.state.doc.length),
                   lostEdits: !1
-                }), sw = {
-                  ...sw,
-                  runKey: dw,
-                  notes: Kw,
-                  openLine: ow ? null : sw.openLine
+                }), dm = {
+                  ...dm,
+                  runKey: Hm,
+                  notes: xm,
+                  openLine: Am ? null : dm.openLine
                 }
-              } else ww.is(Jx) && (sw = {
-                ...sw,
-                openLine: ww.value
+              } else mm.is(cU) && (dm = {
+                ...dm,
+                openLine: mm.value
               });
-            return sw === dw ? dw : {
-              ...sw,
-              placed: px(ww, sw, xw.state.doc)
+            return dm === Hm ? Hm : {
+              ...dm,
+              placed: vU(mm, dm, Um.state.doc)
             }
           },
-          provide: ww => Tw.kb.compute([ww], (dw => {
+          provide: mm => jm.ib.compute([mm], (Hm => {
             const {
-              openLine: xw,
-              placed: sw
-            } = dw.field(ww), Kw = sw.find((ww => ww.line === xw));
-            return Kw ? {
-              pos: dw.doc.line(Kw.lineNow).to,
+              openLine: Um,
+              placed: dm
+            } = Hm.field(mm), xm = dm.find((mm => mm.line === Um));
+            return xm ? {
+              pos: Hm.doc.line(xm.lineNow).to,
               above: !1,
-              create: Ow(Kw.line)
+              create: Bm(xm.line)
             } : null
           }))
         }),
-        vw = new Map;
+        Dm = new Map;
 
-      function Ow(ww) {
-        let dw = vw.get(ww);
-        return dw || (dw = dw => {
-          const xw = new Nx((() => {
-              dw.dispatch({
-                effects: Jx.of(null)
+      function Bm(mm) {
+        let Hm = Dm.get(mm);
+        return Hm || (Hm = Hm => {
+          const Um = new pU((() => {
+              Hm.dispatch({
+                effects: cU.of(null)
               })
             })),
-            sw = dw => {
-              const sw = dw.field(ow).placed.find((dw => dw.line === ww));
-              sw && xw.show(sw)
+            dm = Hm => {
+              const dm = Hm.field(Am).placed.find((Hm => Hm.line === mm));
+              dm && Um.show(dm)
             };
-          return sw(dw.state), {
-            dom: xw.dom,
-            update: ww => {
-              sw(ww.state)
+          return dm(Hm.state), {
+            dom: Um.dom,
+            update: mm => {
+              dm(mm.state)
             }
           }
-        }, vw.set(ww, dw)), dw
+        }, Dm.set(mm, Hm)), Hm
       }
-      const Ww = Tw.j.fromClass(class {
-        constructor(ww) {
-          this.view = ww, this.Nd = void 0, this.timer = null, this.unsubscribe = void 0, this.toggle = ww => {
-            const dw = this.view.state.field(ow).openLine;
+      const Pm = jm.l.fromClass(class {
+        constructor(mm) {
+          this.view = mm, this.KH = void 0, this.timer = null, this.unsubscribe = void 0, this.toggle = mm => {
+            const Hm = this.view.state.field(Am).openLine;
             this.view.dispatch({
-              effects: Jx.of(dw === ww ? null : ww)
+              effects: cU.of(Hm === mm ? null : mm)
             })
-          }, this.Nd = this.chips(), this.unsubscribe = xw.subscribe((() => {
+          }, this.KH = this.chips(), this.unsubscribe = Um.subscribe((() => {
             this.schedule()
           }))
         }
-        update(dw) {
-          const xw = dw.state.field(ow);
-          (dw.docChanged || dw.viewportChanged || dw.startState.field(ow) !== xw) && (this.Nd = this.chips()), dw.docChanged && this.schedule(), Kw.set(ww, xw)
+        update(Hm) {
+          const Um = Hm.state.field(Am);
+          (Hm.docChanged || Hm.viewportChanged || Hm.startState.field(Am) !== Um) && (this.KH = this.chips()), Hm.docChanged && this.schedule(), xm.set(mm, Um)
         }
         destroy() {
-          var ww;
-          window.clearTimeout(null !== (ww = this.timer) && void 0 !== ww ? ww : void 0), this.unsubscribe()
+          var mm;
+          window.clearTimeout(null !== (mm = this.timer) && void 0 !== mm ? mm : void 0), this.unsubscribe()
         }
         chips() {
           const {
-            state: ww
-          } = this.view, dw = [... function(ww, dw, xw) {
-            const sw = ww.filter(dw).sort(((ww, dw) => Mx(dw) - Mx(ww) || ww.line - dw.line));
-            return new Set(sw.slice(0, xw))
-          }(ww.field(ow).placed, (dw => {
+            state: mm
+          } = this.view, Hm = [... function(mm, Hm, Um) {
+            const dm = mm.filter(Hm).sort(((mm, Hm) => lU(Hm) - lU(mm) || mm.line - Hm.line));
+            return new Set(dm.slice(0, Um))
+          }(mm.field(Am).placed, (Hm => {
             const {
-              from: xw,
-              to: sw
-            } = ww.doc.line(dw.lineNow);
-            return this.view.Sxw.some((ww => ww.from <= sw && ww.to >= xw))
-          }), Px)].map((dw => Tw.d.widget({
-            widget: new Ux(dw, this.toggle),
+              from: Um,
+              to: dm
+            } = mm.doc.line(Hm.lineNow);
+            return this.view.mUm.some((mm => mm.from <= dm && mm.to >= Um))
+          }), MU)].map((Hm => jm.b.widget({
+            widget: new tU(Hm, this.toggle),
             side: 1
-          }).range(ww.doc.line(dw.lineNow).to)));
-          return Tw.d.set(dw, !0)
+          }).range(mm.doc.line(Hm.lineNow).to)));
+          return jm.b.set(Hm, !0)
         }
         schedule() {
           null === this.timer && (this.timer = window.setTimeout((() => {
             this.timer = null, this.refresh()
-          }), yx))
+          }), KU))
         }
         refresh() {
-          const sw = xw.getState(),
-            Kw = Yx(sw),
-            vw = this.view.state.field(ow),
-            Ow = Kw !== vw.runKey && null !== vw.runKey ? this.view.state.doc : vw.ran,
-            Ww = null === Kw ? [] : nx(sw, ww, Ow.toString(), dw);
-          Kw === vw.runKey && Tx(Ww) === Tx(vw.notes) || this.view.dispatch({
-            effects: fx.of({
-              runKey: Kw,
-              notes: Ww
+          const dm = Um.getState(),
+            xm = aU(dm),
+            Dm = this.view.state.field(Am),
+            Bm = xm !== Dm.runKey && null !== Dm.runKey ? this.view.state.doc : Dm.ran,
+            Pm = null === xm ? [] : IU(dm, mm, Bm.toString(), Hm);
+          xm === Dm.runKey && XU(Pm) === XU(Dm.notes) || this.view.dispatch({
+            effects: qU.of({
+              runKey: xm,
+              notes: Pm
             })
           })
         }
       }, {
-        provide: ww => Tw.g.Nd.of((dw => {
-          var xw, sw;
-          return null !== (xw = null === (sw = dw.plugin(ww)) || void 0 === sw ? void 0 : sw.Nd) && void 0 !== xw ? xw : Tw.d.none
+        provide: mm => jm.e.KH.of((Hm => {
+          var Um, dm;
+          return null !== (Um = null === (dm = Hm.plugin(mm)) || void 0 === dm ? void 0 : dm.KH) && void 0 !== Um ? Um : jm.b.none
         }))
       });
-      return [ow, Ww, (0, Tw.D)({
+      return [Am, Pm, (0, jm.E)({
         class: "cm-codeNotesGutter",
-        markers: ww => {
+        markers: mm => {
           const {
-            doc: dw
-          } = ww.state, xw = ww.state.field(ow).placed.map((ww => new ix(ww).range(dw.line(ww.lineNow).from)));
-          return pw.x.of(xw, !0)
+            doc: Hm
+          } = mm.state, Um = mm.state.field(Am).placed.map((mm => new jU(mm).range(Hm.line(mm.lineNow).from)));
+          return tm.A.of(Um, !0)
         },
-        initialSpacer: () => new ix(null),
+        initialSpacer: () => new jU(null),
         domEventHandlers: {
-          mousedown: (ww, dw, xw) => {
-            const sw = ((ww, dw) => {
+          mousedown: (mm, Hm, Um) => {
+            const dm = ((mm, Hm) => {
               const {
-                placed: xw,
-                openLine: sw
-              } = ww.state.field(ow), Kw = xw.find((ww => ww.lineNow === dw));
-              return !!Kw && (ww.dispatch({
-                effects: Jx.of(sw === Kw.line ? null : Kw.line)
+                placed: Um,
+                openLine: dm
+              } = mm.state.field(Am), xm = Um.find((mm => mm.lineNow === Hm));
+              return !!xm && (mm.dispatch({
+                effects: cU.of(dm === xm.line ? null : xm.line)
               }), !0)
-            })(ww, ww.state.doc.lineAt(dw.from).number);
-            return sw && xw.preventDefault(), sw
+            })(mm, mm.state.doc.lineAt(Hm.from).number);
+            return dm && Um.preventDefault(), dm
           }
         }
       })]
     }
-    var Ax = xw(43060);
+    var CU = Um(43357);
 
-    function jx(ww, dw, xw) {
-      const sw = xw || "\n",
-        Kw = ww.getSourceFile(dw);
-      (null === Kw || void 0 === Kw ? void 0 : Kw.text) !== sw && (Kw && ww.deleteFile(dw), ww.createFile(dw, sw))
+    function nU(mm, Hm, Um) {
+      const dm = Um || "\n",
+        xm = mm.getSourceFile(Hm);
+      (null === xm || void 0 === xm ? void 0 : xm.text) !== dm && (xm && mm.deleteFile(Hm), mm.createFile(Hm, dm))
     }
-    const hx = new WeakMap;
+    const oU = new WeakMap;
 
-    function qx(ww, dw) {
-      let xw;
-      const sw = new Map;
-      return Kw => {
-        var ow, vw, Ow;
-        null === (ow = xw) || void 0 === ow || ow.disconnect(), xw = new rx;
-        const Ww = xw.whenVisible,
-          Sw = ww.languageService.getCompletionsAtPosition(dw, Kw.pos, {}),
-          Cw = ww.getSourceFile(dw);
-        if (!Sw) return {
-          from: Kw.pos,
+    function zU(mm, Hm) {
+      let Um;
+      const dm = new Map;
+      return xm => {
+        var Am, Dm, Bm;
+        null === (Am = Um) || void 0 === Am || Am.disconnect(), Um = new uU;
+        const Pm = Um.whenVisible,
+          Lm = mm.languageService.getCompletionsAtPosition(Hm, xm.pos, {}),
+          Fm = mm.getSourceFile(Hm);
+        if (!Lm) return {
+          from: xm.pos,
           options: []
         };
-        let Hw = null !== (vw = null === (Ow = Sw.optionalReplacementSpan) || void 0 === Ow ? void 0 : Ow.start) && void 0 !== vw ? vw : Kw.pos;
-        if (!Sw.optionalReplacementSpan) {
-          const ww = Kw.state.doc.sliceString(0, Kw.pos);
-          for (; Hw > 0 && /[\w$]/.test(ww[Hw - 1]);) Hw--
+        let hm = null !== (Dm = null === (Bm = Lm.optionalReplacementSpan) || void 0 === Bm ? void 0 : Bm.start) && void 0 !== Dm ? Dm : xm.pos;
+        if (!Lm.optionalReplacementSpan) {
+          const mm = xm.state.doc.sliceString(0, xm.pos);
+          for (; hm > 0 && /[\w$]/.test(mm[hm - 1]);) hm--
         }
-        const bw = Sw.entries.filter((ww => ww.kind !== Yw().ScriptElementKind.warning));
+        const bm = Lm.entries.filter((mm => mm.kind !== Rm().ScriptElementKind.warning));
         return {
-          from: Hw,
-          options: bw.map((xw => {
-            var ow, vw, Ow, Sw;
-            const bw = null !== (ow = null === (vw = xw.replacementSpan) || void 0 === vw ? void 0 : vw.start) && void 0 !== ow ? ow : Hw,
-              mw = xw.replacementSpan ? xw.replacementSpan.start + xw.replacementSpan.length : Kw.pos,
-              Dw = null !== (Ow = xw.insertText) && void 0 !== Ow ? Ow : xw.name;
-            let tw;
-            const Mw = () => (tw || ww.getSourceFile(dw) !== Cw || (tw = ww.languageService.getCompletionEntryDetails(dw, Kw.pos, xw.name, {}, xw.source, {}, xw.data)), tw),
-              nw = {
-                label: xw.name,
+          from: hm,
+          options: bm.map((Um => {
+            var Am, Dm, Bm, Lm;
+            const bm = null !== (Am = null === (Dm = Um.replacementSpan) || void 0 === Dm ? void 0 : Dm.start) && void 0 !== Am ? Am : hm,
+              am = Um.replacementSpan ? Um.replacementSpan.start + Um.replacementSpan.length : xm.pos,
+              km = null !== (Bm = Um.insertText) && void 0 !== Bm ? Bm : Um.name;
+            let lm;
+            const Im = () => (lm || mm.getSourceFile(Hm) !== Fm || (lm = mm.languageService.getCompletionEntryDetails(Hm, xm.pos, Um.name, {}, Um.source, {}, Um.data)), lm),
+              Nm = {
+                label: Um.name,
                 info: () => {
-                  var ww;
-                  const dw = Yw().displayPartsToString(null === (ww = Mw()) || void 0 === ww ? void 0 : ww.documentation);
-                  return dw ? document.createTextNode(dw) : null
+                  var mm;
+                  const Hm = Rm().displayPartsToString(null === (mm = Im()) || void 0 === mm ? void 0 : mm.documentation);
+                  return Hm ? document.createTextNode(Hm) : null
                 },
-                apply: ww => {
-                  ww.dispatch({
+                apply: mm => {
+                  mm.dispatch({
                     changes: {
-                      from: bw,
-                      to: mw,
-                      insert: Dw
+                      from: bm,
+                      to: am,
+                      insert: km
                     },
                     selection: {
-                      anchor: bw + Dw.length
+                      anchor: bm + km.length
                     }
                   })
                 }
               };
-            return hx.set(nw, {
-              details: Mw,
-              whenVisible: Ww,
-              knownType: sw,
-              typeKey: `${xw.name}\0${null!==(Sw=xw.source)&&void 0!==Sw?Sw:""}`
-            }), nw
+            return oU.set(Nm, {
+              details: Im,
+              whenVisible: Pm,
+              knownType: dm,
+              typeKey: `${Um.name}\0${null!==(Lm=Um.source)&&void 0!==Lm?Lm:""}`
+            }), Nm
           }))
         }
       }
     }
-    const ux = {
+    const JU = {
       position: 80,
-      render(ww) {
-        const dw = hx.get(ww);
-        if (!dw) return null;
-        const xw = document.createElement("span");
-        return xw.className = "cm-completionDetail", xw.textContent = dw.knownType.get(dw.typeKey) || "\xa0", dw.whenVisible(xw, (() => {
-          const ww = dw.details();
-          if (ww) {
-            const sw = Yw().displayPartsToString(ww.displayParts);
-            dw.knownType.set(dw.typeKey, sw), xw.textContent = sw || "\xa0"
+      render(mm) {
+        const Hm = oU.get(mm);
+        if (!Hm) return null;
+        const Um = document.createElement("span");
+        return Um.className = "cm-completionDetail", Um.textContent = Hm.knownType.get(Hm.typeKey) || "\xa0", Hm.whenVisible(Um, (() => {
+          const mm = Hm.details();
+          if (mm) {
+            const dm = Rm().displayPartsToString(mm.displayParts);
+            Hm.knownType.set(Hm.typeKey, dm), Um.textContent = dm || "\xa0"
           }
-        })), xw
+        })), Um
       }
     };
-    class rx {
+    class uU {
       constructor() {
-        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((ww => {
-          for (const sw of ww) {
-            var dw, xw;
-            if (sw.isIntersecting) null === (dw = this.observer) || void 0 === dw || dw.unobserve(sw.target), null === (xw = this.callbacks.get(sw.target)) || void 0 === xw || xw()
+        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((mm => {
+          for (const dm of mm) {
+            var Hm, Um;
+            if (dm.isIntersecting) null === (Hm = this.observer) || void 0 === Hm || Hm.unobserve(dm.target), null === (Um = this.callbacks.get(dm.target)) || void 0 === Um || Um()
           }
-        })), this.whenVisible = (ww, dw) => {
-          this.observer ? (this.callbacks.set(ww, dw), this.observer.observe(ww)) : dw()
+        })), this.whenVisible = (mm, Hm) => {
+          this.observer ? (this.callbacks.set(mm, Hm), this.observer.observe(mm)) : Hm()
         }
       }
       disconnect() {
-        var ww;
-        null === (ww = this.observer) || void 0 === ww || ww.disconnect()
+        var mm;
+        null === (mm = this.observer) || void 0 === mm || mm.disconnect()
       }
     }
-    var lx = xw(1446);
-    const kx = new Set(["(", "{", "[", "<"]),
-      Qx = new Set([")", "}", "]", ">"]),
-      Rx = {
+    var TU = Um(1361);
+    const eU = new Set(["(", "{", "[", "<"]),
+      SU = new Set([")", "}", "]", ">"]),
+      rU = {
         text: "var(--codeTooltipText, white)",
         parameterName: "var(--codeTooltipParameterName, orange)",
         parameter: "var(--codeTooltipParameter, cyan)",
@@ -1455,170 +1455,170 @@ export const modules = {
         docs: "var(--codeTooltipDocs, gray)"
       };
 
-    function zx(ww) {
-      let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+    function gU(mm) {
+      let Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
 
-      function xw(ww, dw) {
-        let xw = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const sw = [];
-        for (const Kw of ww) {
-          let ww;
-          ww = "punctuation" === Kw.kind ? Rx.text : "parameterName" === Kw.kind ? Rx.parameterName : dw, sw.push({
-            str: Kw.text,
+      function Um(mm, Hm) {
+        let Um = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const dm = [];
+        for (const xm of mm) {
+          let mm;
+          mm = "punctuation" === xm.kind ? rU.text : "parameterName" === xm.kind ? rU.parameterName : Hm, dm.push({
+            str: xm.text,
             style: {
-              color: ww,
-              opacity: xw ? .5 : void 0
+              color: mm,
+              opacity: Um ? .5 : void 0
             }
           })
         }
-        return sw
+        return dm
       }
-      const sw = [];
-      if (sw.push(...xw(ww.prefixDisplayParts, Rx.text)), ww.parameters.length > 0) {
-        sw.push("\n");
-        for (let Kw = 0; Kw < ww.parameters.length; Kw++) {
-          const ow = ww.parameters[Kw];
-          sw.push("\t"), sw.push(...xw(ow.displayParts, Rx.parameter, null !== dw && Kw !== dw)), sw.push("\n")
+      const dm = [];
+      if (dm.push(...Um(mm.prefixDisplayParts, rU.text)), mm.parameters.length > 0) {
+        dm.push("\n");
+        for (let xm = 0; xm < mm.parameters.length; xm++) {
+          const Am = mm.parameters[xm];
+          dm.push("\t"), dm.push(...Um(Am.displayParts, rU.parameter, null !== Hm && xm !== Hm)), dm.push("\n")
         }
       }
-      return sw.push(...xw(ww.suffixDisplayParts, Rx.suffix)), ww.documentation && (sw.push("\n\n"), sw.push(...xw(ww.documentation, Rx.docs))), sw
+      return dm.push(...Um(mm.suffixDisplayParts, rU.suffix)), mm.documentation && (dm.push("\n\n"), dm.push(...Um(mm.documentation, rU.docs))), dm
     }
-    var ex = function(ww) {
-      return ww[ww.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", ww[ww.DuplicateIdentifier = 2300] = "DuplicateIdentifier", ww
-    }(ex || {});
-    const Gx = new Set([ex.DuplicateIdentifier]),
-      Fx = new Set([ex.VariableDefinedElsewhere]),
-      Zx = new Set([]),
-      Xx = "/index.js";
+    var yU = function(mm) {
+      return mm[mm.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", mm[mm.DuplicateIdentifier = 2300] = "DuplicateIdentifier", mm
+    }(yU || {});
+    const EU = new Set([yU.DuplicateIdentifier]),
+      VU = new Set([yU.VariableDefinedElsewhere]),
+      WU = new Set([]),
+      OU = "/index.js";
 
-    function Bx(ww) {
-      return "/" + ww
-    }
-
-    function Lx(ww) {
-      return !!ww && ((0, Nw.o)(ww) || (0, Nw.n)(ww))
+    function fU(mm) {
+      return "/" + mm
     }
 
-    function gx(ww, dw, xw) {
+    function GU(mm) {
+      return !!mm && ((0, Mm.p)(mm) || (0, Mm.n)(mm))
+    }
+
+    function wU(mm, Hm, Um) {
       return () => {
-        let sw = [...dw.languageService.getSemanticDiagnostics(xw), ...dw.languageService.getSyntacticDiagnostics(xw)];
-        return sw = sw.filter((ww => !(0, Ew.J)(ww.start) && !(0, Ew.J)(ww.length) && !Gx.has(ww.code))), ww || (sw = sw.filter((ww => !Fx.has(ww.code)))), sw.map((ww => ({
-          from: ww.start,
-          to: ww.start + ww.length,
-          message: "string" === typeof ww.messageText ? ww.messageText : ww.messageText.messageText,
-          severity: Zx.has(ww.code) ? "warning" : "error"
+        let dm = [...Hm.languageService.getSemanticDiagnostics(Um), ...Hm.languageService.getSyntacticDiagnostics(Um)];
+        return dm = dm.filter((mm => !(0, qm.L)(mm.start) && !(0, qm.L)(mm.length) && !EU.has(mm.code))), mm || (dm = dm.filter((mm => !VU.has(mm.code)))), dm.map((mm => ({
+          from: mm.start,
+          to: mm.start + mm.length,
+          message: "string" === typeof mm.messageText ? mm.messageText : mm.messageText.messageText,
+          severity: WU.has(mm.code) ? "warning" : "error"
         })))
       }
     }
 
-    function ws(ww) {
-      return dw => {
-        const xw = document.createElement("div");
-        xw.className = "CodeEditorTooltip";
-        let sw = !1;
+    function YU(mm) {
+      return Hm => {
+        const Um = document.createElement("div");
+        Um.className = "CodeEditorTooltip";
+        let dm = !1;
         return queueMicrotask((() => {
-          sw || (Ow.render((0, lx.jsx)(bw.c, {
-            text: ww
-          }), xw), dw.requestMeasure())
+          dm || (Bm.render((0, TU.jsx)(bm.d, {
+            text: mm
+          }), Um), Hm.requestMeasure())
         })), {
-          dom: xw,
+          dom: Um,
           destroy() {
-            sw = !0, queueMicrotask((() => {
-              Ow.unmountComponentAtNode(xw)
+            dm = !0, queueMicrotask((() => {
+              Bm.unmountComponentAtNode(Um)
             }))
           }
         }
       }
     }
 
-    function ds(ww, dw, xw) {
-      return sw => {
-        var Kw;
-        if (!dw) return [];
-        const ow = null === (Kw = sw.selection.Fb[0]) || void 0 === Kw ? void 0 : Kw.head;
-        if (void 0 === ow) return [];
-        const vw = ww.languageService.getSignatureHelpItems(xw, ow, {});
-        if (!vw || !vw.items.length) return [];
-        const Ow = vw.applicableSpan.start - vw.items[0].prefixDisplayParts.map((ww => ww.text)).join("").length,
-          Ww = vw.applicableSpan.start,
-          Sw = sw.doc.lineAt(ow),
-          Cw = Sw.from,
-          Hw = Math.min(Sw.to, ow);
-        let bw, mw;
-        return Ow < Cw ? (bw = Cw, mw = Hw) : (bw = Ow, mw = Ww), [{
-          pos: bw,
-          end: mw,
+    function iU(mm, Hm, Um) {
+      return dm => {
+        var xm;
+        if (!Hm) return [];
+        const Am = null === (xm = dm.selection.ub[0]) || void 0 === xm ? void 0 : xm.head;
+        if (void 0 === Am) return [];
+        const Dm = mm.languageService.getSignatureHelpItems(Um, Am, {});
+        if (!Dm || !Dm.items.length) return [];
+        const Bm = Dm.applicableSpan.start - Dm.items[0].prefixDisplayParts.map((mm => mm.text)).join("").length,
+          Pm = Dm.applicableSpan.start,
+          Lm = dm.doc.lineAt(Am),
+          Fm = Lm.from,
+          hm = Math.min(Lm.to, Am);
+        let bm, am;
+        return Bm < Fm ? (bm = Fm, am = hm) : (bm = Bm, am = Pm), [{
+          pos: bm,
+          end: am,
           above: !1,
-          create: ws(zx(vw.items[0], vw.argumentIndex))
+          create: YU(gU(Dm.items[0], Dm.argumentIndex))
         }]
       }
     }
 
-    function xs(ww, dw) {
-      return (xw, sw, Kw) => {
-        const ow = ww.languageService.getQuickInfoAtPosition(dw, sw);
-        if (!ow) return [];
-        const vw = ow.textSpan.start,
-          Ow = ow.textSpan.start + ow.textSpan.length;
-        if (sw < vw || sw >= Ow) return [];
-        if (ow.kind === Yw().ScriptElementKind.memberFunctionElement || ow.kind === Yw().ScriptElementKind.variableElement && "declare" === ow.kindModifiers) {
-          const ww = ow.displayParts.findIndex((ww => "space" === ww.kind)); - 1 !== ww && (ow.displayParts = ow.displayParts.slice(ww));
-          const dw = {
+    function md(mm, Hm) {
+      return (Um, dm, xm) => {
+        const Am = mm.languageService.getQuickInfoAtPosition(Hm, dm);
+        if (!Am) return [];
+        const Dm = Am.textSpan.start,
+          Bm = Am.textSpan.start + Am.textSpan.length;
+        if (dm < Dm || dm >= Bm) return [];
+        if (Am.kind === Rm().ScriptElementKind.memberFunctionElement || Am.kind === Rm().ScriptElementKind.variableElement && "declare" === Am.kindModifiers) {
+          const mm = Am.displayParts.findIndex((mm => "space" === mm.kind)); - 1 !== mm && (Am.displayParts = Am.displayParts.slice(mm));
+          const Hm = {
               prefixDisplayParts: [],
               parameters: [],
               suffixDisplayParts: [],
               documentation: []
             },
-            xw = ow.displayParts.findIndex((ww => "punctuation" === ww.kind && "(" === ww.text)); - 1 !== xw && (dw.prefixDisplayParts = ow.displayParts.slice(0, xw + 1), ow.displayParts = ow.displayParts.slice(xw + 1));
-          const sw = ow.displayParts.findLastIndex((ww => "punctuation" === ww.kind && ")" === ww.text)); - 1 !== sw && (dw.suffixDisplayParts = ow.displayParts.slice(sw), ow.displayParts = ow.displayParts.slice(0, sw));
-          let Kw = 0,
-            Ww = [];
-          for (const vw of ow.displayParts)
-            if (kx.has(vw.text) ? Kw++ : Qx.has(vw.text) && Kw--, "lineBreak" !== vw.kind) {
-              if ("space" === vw.kind) {
-                if (0 === Ww.length) continue;
-                Ww.push({
+            Um = Am.displayParts.findIndex((mm => "punctuation" === mm.kind && "(" === mm.text)); - 1 !== Um && (Hm.prefixDisplayParts = Am.displayParts.slice(0, Um + 1), Am.displayParts = Am.displayParts.slice(Um + 1));
+          const dm = Am.displayParts.findLastIndex((mm => "punctuation" === mm.kind && ")" === mm.text)); - 1 !== dm && (Hm.suffixDisplayParts = Am.displayParts.slice(dm), Am.displayParts = Am.displayParts.slice(0, dm));
+          let xm = 0,
+            Pm = [];
+          for (const Dm of Am.displayParts)
+            if (eU.has(Dm.text) ? xm++ : SU.has(Dm.text) && xm--, "lineBreak" !== Dm.kind) {
+              if ("space" === Dm.kind) {
+                if (0 === Pm.length) continue;
+                Pm.push({
                   kind: "space",
                   text: " "
                 })
-              } else Ww.push(vw);
-              0 === Kw && "," === vw.text && (dw.parameters.push({
-                displayParts: Ww
-              }), Ww = [])
-            } return Ww.length > 0 && dw.parameters.push({
-            displayParts: Ww
-          }), dw.documentation = ow.documentation, [{
-            pos: vw,
-            end: Ow,
+              } else Pm.push(Dm);
+              0 === xm && "," === Dm.text && (Hm.parameters.push({
+                displayParts: Pm
+              }), Pm = [])
+            } return Pm.length > 0 && Hm.parameters.push({
+            displayParts: Pm
+          }), Hm.documentation = Am.documentation, [{
+            pos: Dm,
+            end: Bm,
             above: !0,
-            create: ws(zx(dw))
+            create: YU(gU(Hm))
           }]
         }
-        const Ww = [];
-        for (const ww of ow.displayParts) Ww.push({
-          str: ww.text,
+        const Pm = [];
+        for (const mm of Am.displayParts) Pm.push({
+          str: mm.text,
           style: {
-            color: Rx.text
+            color: rU.text
           }
         });
-        if (ow.documentation) {
-          Ww.push("\n\n");
-          for (const ww of ow.documentation) Ww.push({
-            str: ww.text,
+        if (Am.documentation) {
+          Pm.push("\n\n");
+          for (const mm of Am.documentation) Pm.push({
+            str: mm.text,
             style: {
-              color: Rx.docs
+              color: rU.docs
             }
           })
         }
         return [{
-          pos: vw,
-          end: Ow,
+          pos: Dm,
+          end: Bm,
           above: !0,
-          create: ws(Ww)
+          create: YU(Pm)
         }]
       }
     }
-    const ss = {
+    const Hd = {
       indentSize: 4,
       tabSize: 4,
       newLineCharacter: "\n",
@@ -1637,213 +1637,213 @@ export const modules = {
       insertSpaceAfterTypeAssertion: !1,
       placeOpenBraceOnNewLineForFunctions: !1,
       placeOpenBraceOnNewLineForControlBlocks: !1,
-      semicolons: Yw().SemicolonPreference.Insert
+      semicolons: Rm().SemicolonPreference.Insert
     };
-    const Ks = ow.h.define(),
-      os = {
+    const Ud = Am.i.define(),
+      dd = {
         lineNumbers: !0,
         tabSize: 4
       };
 
-    function vs(ww) {
+    function xd(mm) {
       let {
-        isLobbyCode: dw,
-        code: xw,
-        onChange: Ow,
-        canEditCode: bw,
-        setTemporaryMessage: Dw,
-        onEscape: Ew,
-        showTooltips: Gw,
-        lightMode: Fw,
-        collabState: Xw,
-        onRemoteDocChange: Bw,
-        files: Lw,
-        activePath: gw,
-        pluginName: dd,
-        pluginFile: xd,
-        pluginSource: sd,
-        setActiveDocReplacer: od,
-        showAiHints: Od,
-        canAiChangeCode: Wd = bw,
-        consoleStore: Cd
-      } = ww;
-      const [Hd, bd] = (0, vw.useState)(null), md = null === Xw || void 0 === Xw ? void 0 : Xw.version, Dd = null === Xw || void 0 === Xw ? void 0 : Xw.clientID, Yd = (0, vw.useRef)({
-        isLobbyCode: dw,
-        files: Lw,
-        code: xw,
-        activePath: gw
-      }), td = (0, vw.useRef)(Bw);
-      td.current = Bw;
-      const cd = (0, vw.useRef)(null),
-        Md = (0, vw.useRef)(Xw);
-      Md.current = Xw;
-      const Id = (0, vw.useRef)(null),
-        Nd = (0, vw.useRef)(null),
-        Pd = (0, vw.useRef)(null),
-        yd = (0, vw.useRef)(Ew);
-      yd.current = Ew;
-      const Ed = (0, vw.useRef)(xw);
-      Ed.current = xw;
-      const fd = (0, vw.useRef)(sd);
-      fd.current = sd;
-      const [Jd] = (0, Ax.v)(Ax.j), [pd] = (0, Ax.v)(Ax.o), [Ud] = (0, Ax.v)(Ax.s), hd = function(ww, dw, xw, sw) {
-        return xw ? `/plugin-preview/${xw}/${null!==sw&&void 0!==sw?sw:"index.ts"}` : ww ? Bx(null !== dw && void 0 !== dw ? dw : Iw.f) : Xx
-      }(dw, gw, dd, xd);
-      (0, vw.useEffect)((() => {
+        isLobbyCode: Hm,
+        code: Um,
+        onChange: Bm,
+        canEditCode: bm,
+        setTemporaryMessage: km,
+        onEscape: qm,
+        showTooltips: Wm,
+        lightMode: Om,
+        collabState: Gm,
+        onRemoteDocChange: wm,
+        files: Ym,
+        activePath: im,
+        pluginName: HH,
+        pluginFile: UH,
+        pluginSource: dH,
+        setActiveDocReplacer: AH,
+        showAiHints: BH,
+        canAiChangeCode: PH = bm,
+        consoleStore: FH
+      } = mm;
+      const [hH, bH] = (0, Dm.useState)(null), aH = null === Gm || void 0 === Gm ? void 0 : Gm.version, kH = null === Gm || void 0 === Gm ? void 0 : Gm.clientID, RH = (0, Dm.useRef)({
+        isLobbyCode: Hm,
+        files: Ym,
+        code: Um,
+        activePath: im
+      }), lH = (0, Dm.useRef)(wm);
+      lH.current = wm;
+      const IH = (0, Dm.useRef)(null),
+        NH = (0, Dm.useRef)(Gm);
+      NH.current = Gm;
+      const MH = (0, Dm.useRef)(null),
+        KH = (0, Dm.useRef)(null),
+        QH = (0, Dm.useRef)(null),
+        qH = (0, Dm.useRef)(qm);
+      qH.current = qm;
+      const cH = (0, Dm.useRef)(Um);
+      cH.current = Um;
+      const vH = (0, Dm.useRef)(dH);
+      vH.current = dH;
+      const [XH] = (0, CU.v)(CU.m), [tH] = (0, CU.v)(CU.q), [ZH] = (0, CU.v)(CU.u), oH = function(mm, Hm, Um, dm) {
+        return Um ? `/plugin-preview/${Um}/${null!==dm&&void 0!==dm?dm:"index.ts"}` : mm ? fU(null !== Hm && void 0 !== Hm ? Hm : pm.f) : OU
+      }(Hm, im, HH, UH);
+      (0, Dm.useEffect)((() => {
         !async function() {
           const {
-            isLobbyCode: ww,
-            files: dw,
-            code: xw,
-            activePath: sw
-          } = Yd.current, Kw = {
+            isLobbyCode: mm,
+            files: Hm,
+            code: Um,
+            activePath: dm
+          } = RH.current, xm = {
             allowJs: !0,
             checkJs: !1,
             noLib: !0,
             strict: !1,
-            module: Yw().ModuleKind.ESNext,
-            moduleResolution: Yw().ModuleResolutionKind.Bundler,
-            target: Yw().ScriptTarget.ES2015,
+            module: Rm().ModuleKind.ESNext,
+            moduleResolution: Rm().ModuleResolutionKind.Bundler,
+            target: Rm().ScriptTarget.ES2015,
             paths: {
               "@bloxd": ["/node_modules/@bloxd/index.d.ts"],
-              ...Object.fromEntries(Object.values(Vw.f).map((ww => [ww.specifier, [ww.typesVfsPath]])))
+              ...Object.fromEntries(Object.values(sm.g).map((mm => [mm.specifier, [mm.typesVfsPath]])))
             }
-          }, ow = new Map, vw = [];
-          if (ww) {
-            const ww = null !== dw && void 0 !== dw ? dw : {
-              [Iw.f]: xw || "\n"
+          }, Am = new Map, Dm = [];
+          if (mm) {
+            const mm = null !== Hm && void 0 !== Hm ? Hm : {
+              [pm.f]: Um || "\n"
             };
-            for (const [dw, xw] of Object.entries(ww)) {
-              const ww = Bx(dw);
-              ow.set(ww, xw || "\n"), vw.push(ww)
+            for (const [Hm, Um] of Object.entries(mm)) {
+              const mm = fU(Hm);
+              Am.set(mm, Um || "\n"), Dm.push(mm)
             }
-            const Kw = Bx(null !== sw && void 0 !== sw ? sw : Iw.f);
-            ow.has(Kw) ? ow.set(Kw, xw || "\n") : (ow.set(Kw, xw || "\n"), vw.push(Kw)), ow.set("/node_modules/@bloxd/index.d.ts", Cw.default), vw.push("/node_modules/@bloxd/index.d.ts");
-            for (const dw of Object.values(Vw.f)) {
-              ow.set(dw.typesVfsPath, dw.types), vw.push(dw.typesVfsPath);
-              for (const [ww, xw] of Object.entries(dw.files)) {
-                const sw = `/plugin-preview/${dw.name}/${ww}`;
-                ow.set(sw, xw || "\n"), vw.push(sw)
+            const xm = fU(null !== dm && void 0 !== dm ? dm : pm.f);
+            Am.has(xm) ? Am.set(xm, Um || "\n") : (Am.set(xm, Um || "\n"), Dm.push(xm)), Am.set("/node_modules/@bloxd/index.d.ts", Fm.default), Dm.push("/node_modules/@bloxd/index.d.ts");
+            for (const Hm of Object.values(sm.g)) {
+              Am.set(Hm.typesVfsPath, Hm.types), Dm.push(Hm.typesVfsPath);
+              for (const [mm, Um] of Object.entries(Hm.files)) {
+                const dm = `/plugin-preview/${Hm.name}/${mm}`;
+                Am.set(dm, Um || "\n"), Dm.push(dm)
               }
             }
-          } else ow.set(Xx, xw || "\n"), vw.push(Xx);
-          ow.set("/globals.d.ts", ww ? Sw.c : Ww.e), ow.set("/lib.d.ts", Hw.e), vw.push("/globals.d.ts", "/lib.d.ts");
-          const Ow = mw.d(ow),
-            bw = mw.e(Ow, vw, Yw(), Kw);
-          bd({
-            Ab: bw,
-            fsMap: ow
+          } else Am.set(OU, Um || "\n"), Dm.push(OU);
+          Am.set("/globals.d.ts", mm ? Lm.d : Pm.b), Am.set("/lib.d.ts", hm.e), Dm.push("/globals.d.ts", "/lib.d.ts");
+          const Bm = am.d(Am),
+            bm = am.f(Bm, Dm, Rm(), xm);
+          bH({
+            Fb: bm,
+            fsMap: Am
           })
         }()
-      }), []), (0, vw.useEffect)((() => {
-        var ww, sw;
-        if (!Hd || !dw) return;
+      }), []), (0, Dm.useEffect)((() => {
+        var mm, dm;
+        if (!hH || !Hm) return;
         const {
-          Ab: Kw,
-          fsMap: ow
-        } = Hd;
-        if (function(ww, dw, xw) {
-            const sw = new Set;
-            for (const [Kw, ow] of Object.entries(xw)) {
-              const xw = Bx(Kw);
-              sw.add(xw);
-              const vw = ow || "\n";
-              dw.get(xw) !== vw && (dw.set(xw, vw), jx(ww, xw, vw))
+          Fb: xm,
+          fsMap: Am
+        } = hH;
+        if (function(mm, Hm, Um) {
+            const dm = new Set;
+            for (const [xm, Am] of Object.entries(Um)) {
+              const Um = fU(xm);
+              dm.add(Um);
+              const Dm = Am || "\n";
+              Hm.get(Um) !== Dm && (Hm.set(Um, Dm), nU(mm, Um, Dm))
             }
-            for (const Kw of [...dw.keys()]) "/globals.d.ts" === Kw || "/lib.d.ts" === Kw || Kw.startsWith("/node_modules/") || Kw.startsWith("/plugin-preview/") || sw.has(Kw) || (dw.delete(Kw), ww.getSourceFile(Kw) && ww.deleteFile(Kw))
-          }(Kw, ow, null !== Lw && void 0 !== Lw ? Lw : {
-            [Iw.f]: xw || "\n"
-          }), dd) return void jx(Kw, hd, sd || "\n");
-        const vw = null !== (ww = null === (sw = cd.current) || void 0 === sw ? void 0 : sw.state.doc.toString()) && void 0 !== ww ? ww : xw;
-        jx(Kw, hd, vw || "\n")
-      }), [Lw, gw, Hd, dd, sd, hd, xw, dw]), (0, vw.useEffect)((() => {
-        if (!Hd) return;
+            for (const xm of [...Hm.keys()]) "/globals.d.ts" === xm || "/lib.d.ts" === xm || xm.startsWith("/node_modules/") || xm.startsWith("/plugin-preview/") || dm.has(xm) || (Hm.delete(xm), mm.getSourceFile(xm) && mm.deleteFile(xm))
+          }(xm, Am, null !== Ym && void 0 !== Ym ? Ym : {
+            [pm.f]: Um || "\n"
+          }), HH) return void nU(xm, oH, dH || "\n");
+        const Dm = null !== (mm = null === (dm = IH.current) || void 0 === dm ? void 0 : dm.state.doc.toString()) && void 0 !== mm ? mm : Um;
+        nU(xm, oH, Dm || "\n")
+      }), [Ym, im, hH, HH, dH, oH, Um, Hm]), (0, Dm.useEffect)((() => {
+        if (!hH) return;
         const {
-          Ab: ww
-        } = Hd;
-        jx(ww, hd, (dd ? sd : xw) || "\n")
-      }), [xw, dd, sd, hd, Hd]), (0, vw.useEffect)((() => () => {
-        Nd.current && (Nd.current(), Nd.current = null)
-      }), []), (0, vw.useEffect)((() => (od(((ww, dw) => {
-        if (dd) return !1;
-        const xw = cd.current,
-          sw = Md.current,
-          Kw = sw ? (0, Nw.z)(sw.docKey) : null;
-        if (!xw || !sw || Id.current !== sw.clientID || ww !== Kw) return !1;
-        const ow = xw.state.doc.toString();
-        return ow !== dw && xw.dispatch({
+          Fb: mm
+        } = hH;
+        nU(mm, oH, (HH ? dH : Um) || "\n")
+      }), [Um, HH, dH, oH, hH]), (0, Dm.useEffect)((() => () => {
+        KH.current && (KH.current(), KH.current = null)
+      }), []), (0, Dm.useEffect)((() => (AH(((mm, Hm) => {
+        if (HH) return !1;
+        const Um = IH.current,
+          dm = NH.current,
+          xm = dm ? (0, Mm.u)(dm.docKey) : null;
+        if (!Um || !dm || MH.current !== dm.clientID || mm !== xm) return !1;
+        const Am = Um.state.doc.toString();
+        return Am !== Hm && Um.dispatch({
           changes: {
             from: 0,
-            to: ow.length,
-            insert: dw
+            to: Am.length,
+            insert: Hm
           }
         }), !0
       })), () => {
-        cd.current = null, Id.current = null, od(null)
-      })), [od, dd]);
-      const qd = dw ? dd ? null : null !== gw && void 0 !== gw ? gw : Iw.f : wx.e,
-        ud = vd(cd, qd);
-      Sd(cd, Dw), (0, yw.h)("FormatCode", (() => {
-        if (!Hd || !cd.current || dd) return;
+        IH.current = null, MH.current = null, AH(null)
+      })), [AH, HH]);
+      const zH = Hm ? HH ? null : null !== im && void 0 !== im ? im : pm.f : YH.b,
+        JH = DH(IH, zH);
+      LH(IH, km), (0, Qm.e)("FormatCode", (() => {
+        if (!hH || !IH.current || HH) return;
         const {
-          Ab: ww,
-          fsMap: xw
-        } = Hd, sw = ww.getSourceFile(hd).getFullText();
-        let Kw = 0;
-        if (dw && Lw)
-          for (const [dw, Ow] of Object.entries(Lw)) dw !== (null !== gw && void 0 !== gw ? gw : Iw.f) && (Kw += Ow.length);
-        const ow = function(ww, dw, xw, sw, Kw) {
-          const ow = ww.languageService.getFormattingEditsForDocument(sw, ss);
-          if (!ow.length) return fw.b.error("Code is already formatted.");
-          ow.sort(((ww, dw) => dw.span.start - ww.span.start));
-          let vw = ww.getSourceFile(sw).getFullText();
-          for (const Ow of ow) vw = vw.slice(0, Ow.span.start) + Ow.HS + vw.slice(Ow.span.start + Ow.span.length);
-          return vw !== (xw ? (0, Pw.k)(vw, Kw) : (0, Pw.h)(vw)) ? fw.b.error("Formatting the code will go beyond the character limit.") : fw.b.value(vw)
-        }(ww, 0, dw, hd, Kw);
-        if (ow.isError()) return void Dw({
-          message: ow.asError().message,
+          Fb: mm,
+          fsMap: Um
+        } = hH, dm = mm.getSourceFile(oH).getFullText();
+        let xm = 0;
+        if (Hm && Ym)
+          for (const [Hm, Bm] of Object.entries(Ym)) Hm !== (null !== im && void 0 !== im ? im : pm.f) && (xm += Bm.length);
+        const Am = function(mm, Hm, Um, dm, xm) {
+          const Am = mm.languageService.getFormattingEditsForDocument(dm, Hd);
+          if (!Am.length) return cm.e.error("Code is already formatted.");
+          Am.sort(((mm, Hm) => Hm.span.start - mm.span.start));
+          let Dm = mm.getSourceFile(dm).getFullText();
+          for (const Bm of Am) Dm = Dm.slice(0, Bm.span.start) + Bm.fP + Dm.slice(Bm.span.start + Bm.span.length);
+          return Dm !== (Um ? (0, Km.n)(Dm, xm) : (0, Km.m)(Dm)) ? cm.e.error("Formatting the code will go beyond the character limit.") : cm.e.value(Dm)
+        }(mm, 0, Hm, oH, xm);
+        if (Am.isError()) return void km({
+          message: Am.asError().message,
           type: "warning"
         });
-        const vw = ow.getValue();
-        vw && (cd.current.dispatch({
+        const Dm = Am.getValue();
+        Dm && (IH.current.dispatch({
           changes: {
             from: 0,
-            to: sw.length,
-            insert: vw
+            to: dm.length,
+            insert: Dm
           },
           selection: {
-            anchor: vw.length
+            anchor: Dm.length
           }
-        }), jx(ww, hd, vw), Ow(vw))
+        }), nU(mm, oH, Dm), Bm(Dm))
       }));
-      const rd = (0, vw.useMemo)((() => {
-        if (!Hd) return [];
+      const uH = (0, Dm.useMemo)((() => {
+        if (!hH) return [];
         const {
-          Ab: ww,
-          fsMap: xw
-        } = Hd;
-        ! function(ww, dw, xw, sw) {
-          if (ww.getSourceFile(xw)) return;
-          const Kw = sw || "\n";
-          dw.set(xw, Kw), ww.createFile(xw, Kw)
-        }(ww, xw, hd, (dd ? fd.current : Ed.current) || "\n");
-        const vw = dw && Lx(dd ? null !== xd && void 0 !== xd ? xd : "index.ts" : gw),
-          Ow = [(0, Kw.b)({
+          Fb: mm,
+          fsMap: Um
+        } = hH;
+        ! function(mm, Hm, Um, dm) {
+          if (mm.getSourceFile(Um)) return;
+          const xm = dm || "\n";
+          Hm.set(Um, xm), mm.createFile(Um, xm)
+        }(mm, Um, oH, (HH ? vH.current : cH.current) || "\n");
+        const Dm = Hm && GU(HH ? null !== UH && void 0 !== UH ? UH : "index.ts" : im),
+          Bm = [(0, xm.e)({
             jsx: !1,
-            typescript: vw
-          }), ow.f.highest(ow.c.domEventHandlers({
-            keydown: ww => (ww.stopPropagation(), !1)
-          })), ow.f.lowest(ow.c.domEventHandlers({
-            keydown: ww => "Escape" === ww.key && (yd.current(), !0)
-          })), (0, sw.e)({
-            override: [qx(ww, hd)],
-            addToOptions: [ux]
-          }), Tw.j.fromClass(class {
-            constructor(ww) {
-              this.view = ww, this.timeout = null, this.scheduleParse()
+            typescript: Dm
+          }), Am.f.highest(Am.e.domEventHandlers({
+            keydown: mm => (mm.stopPropagation(), !1)
+          })), Am.f.lowest(Am.e.domEventHandlers({
+            keydown: mm => "Escape" === mm.key && (qH.current(), !0)
+          })), (0, dm.b)({
+            override: [zU(mm, oH)],
+            addToOptions: [JU]
+          }), jm.l.fromClass(class {
+            constructor(mm) {
+              this.view = mm, this.timeout = null, this.scheduleParse()
             }
-            update(ww) {
-              (ww.docChanged || ww.viewportChanged) && this.scheduleParse()
+            update(mm) {
+              (mm.docChanged || mm.viewportChanged) && this.scheduleParse()
             }
             destroy() {
               null !== this.timeout && (clearTimeout(this.timeout), this.timeout = null)
@@ -1851,243 +1851,243 @@ export const modules = {
             scheduleParse() {
               null === this.timeout && (this.timeout = setTimeout((() => {
                 this.timeout = null;
-                const ww = this.view.viewport.to;
-                (0, rw.ib)(this.view.state, ww) || (0, rw.P)(this.view, ww, lw) || this.scheduleParse()
-              }), kw))
+                const mm = this.view.viewport.to;
+                (0, em.eb)(this.view.state, mm) || (0, em.F)(this.view, mm, Sm) || this.scheduleParse()
+              }), rm))
             }
-          }), ...wd, ...Kd, ow.c.lineWrapping, ow.i.define({
-            create: ds(ww, Gw, hd),
-            update(dw, xw) {
-              const sw = xw.effects.some((ww => ww.is(Ks)));
-              return xw.docChanged || xw.selection || sw ? (jx(ww, hd, xw.state.doc.toString()), ds(ww, Gw, hd)(xw.state)) : dw
+          }), ...mH, ...xH, Am.e.lineWrapping, Am.j.define({
+            create: iU(mm, Wm, oH),
+            update(Hm, Um) {
+              const dm = Um.effects.some((mm => mm.is(Ud)));
+              return Um.docChanged || Um.selection || dm ? (nU(mm, oH, Um.state.doc.toString()), iU(mm, Wm, oH)(Um.state)) : Hm
             },
-            provide: ww => ow.s.computeN([ww], (dw => dw.field(ww)))
-          }), (0, ow.o)(xs(ww, hd)), (0, Mw.e)(gx(dw, ww, hd)), ow.l.fromClass(class {
-            constructor(ww) {
-              this.view = ww, this.searchPanel = null
+            provide: mm => Am.q.computeN([mm], (Hm => Hm.field(mm)))
+          }), (0, Am.m)(md(mm, oH)), (0, Im.i)(wU(Hm, mm, oH)), Am.k.fromClass(class {
+            constructor(mm) {
+              this.view = mm, this.searchPanel = null
             }
-            update(ww) {
-              const dw = ww.view.dom.querySelector(".cm-search");
-              if (dw !== this.searchPanel) {
-                if (this.searchPanel = dw, !this.searchPanel) return;
-                this.searchPanel.addEventListener("keydown", (ww => {
-                  "Escape" === ww.key && (0, tw.b)(this.view), ww.stopPropagation()
+            update(mm) {
+              const Hm = mm.view.dom.querySelector(".cm-search");
+              if (Hm !== this.searchPanel) {
+                if (this.searchPanel = Hm, !this.searchPanel) return;
+                this.searchPanel.addEventListener("keydown", (mm => {
+                  "Escape" === mm.key && (0, lm.c)(this.view), mm.stopPropagation()
                 }))
               }
             }
           })];
-        var Ww;
-        dw && !dd && Ud && Ow.push((Ww = {
-          source: jw.e,
+        var Pm;
+        Hm && !HH && ZH && Bm.push((Pm = {
+          source: zm.d,
           now: Date.now,
-          translate: nd,
-          plainWords: Vd
-        }, [Td.init((() => Ad(Ww))), jd(Ww), ld(Ww)])), Od && !dd && Ow.push(ox(dw ? null !== gw && void 0 !== gw ? gw : Iw.f : wx.e, Wd)), Cd && !dd && Ow.push(ax(dw ? null !== gw && void 0 !== gw ? gw : Iw.f : wx.e, {
-          errors: Jd,
-          logs: pd
-        }, Cd));
-        const Sw = Md.current;
-        if (Sw && !dd) {
-          Ow.push(... function(ww, dw, xw, sw, Kw) {
-            let ow = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-            const vw = (0, Nw.z)(xw),
-              Ow = Tw.j.fromClass(class {
-                constructor(ww) {
-                  this.view = ww, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.queuedRuns = [], this.runToken = void 0, this.subToken = aw.m.subscribe("codeCollab", (ww => {
-                    ww.docKey === vw && ww.type === Nw.g.Updates && (ww.updates ? this.applyUpdates(ww.updates) : this.pull())
-                  })), this.runToken = aw.m.subscribe("codeCollabRun", (ww => {
-                    ww.docKey === vw && (this.queuedRuns.push({
-                      runId: ww.runId,
+          translate: sH,
+          plainWords: pH
+        }, [jH.init((() => CH(Pm))), nH(Pm), TH(Pm)])), BH && !HH && Bm.push(dU(Hm ? null !== im && void 0 !== im ? im : pm.f : YH.b, PH)), FH && !HH && Bm.push(ZU(Hm ? null !== im && void 0 !== im ? im : pm.f : YH.b, {
+          errors: XH,
+          logs: tH
+        }, FH));
+        const Lm = NH.current;
+        if (Lm && !HH) {
+          Bm.push(... function(mm, Hm, Um, dm, xm) {
+            let Am = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+            const Dm = (0, Mm.u)(Um),
+              Bm = jm.l.fromClass(class {
+                constructor(mm) {
+                  this.view = mm, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.queuedRuns = [], this.runToken = void 0, this.subToken = nm.l.subscribe("codeCollab", (mm => {
+                    mm.docKey === Dm && mm.type === Mm.f.Updates && (mm.updates ? this.applyUpdates(mm.updates) : this.pull())
+                  })), this.runToken = nm.l.subscribe("codeCollabRun", (mm => {
+                    mm.docKey === Dm && (this.queuedRuns.push({
+                      runId: mm.runId,
                       queuedAt: Date.now()
                     }), this.sendRuns())
                   })), this.pull()
                 }
                 sendRuns() {
-                  if ((0, Jw.k)(this.view.state).length > 0) return;
-                  const ww = Date.now() - jw.c / 2;
+                  if ((0, Xm.k)(this.view.state).length > 0) return;
+                  const mm = Date.now() - zm.c / 2;
                   for (const {
-                      runId: dw,
-                      queuedAt: xw
+                      runId: Hm,
+                      queuedAt: Um
                     }
-                    of this.queuedRuns) xw >= ww && Uw.gameBridge.send("sendCodeCollab", {
-                    Ms: Nw.d.Run,
-                    Vs: vw,
-                    Is: dw
+                    of this.queuedRuns) Um >= mm && Zm.gameBridge.send("sendCodeCollab", {
+                    Ad: Mm.b.Run,
+                    Dd: Dm,
+                    Bd: Hm
                   });
                   this.queuedRuns = []
                 }
-                applyUpdates(ww) {
-                  const dw = JSON.parse(ww).map((ww => ({
-                    clientID: ww.clientID,
-                    changes: pw.ChangeSet.fromJSON(ww.changes)
+                applyUpdates(mm) {
+                  const Hm = JSON.parse(mm).map((mm => ({
+                    clientID: mm.clientID,
+                    changes: tm.ChangeSet.fromJSON(mm.changes)
                   })));
-                  dw.length > 0 && (this.view.dispatch((0, Jw.h)(this.view.state, dw)), Kw && Kw(this.view.state.doc.toString())), this.clearPushState(), this.push(), this.sendRuns()
+                  Hm.length > 0 && (this.view.dispatch((0, Xm.g)(this.view.state, Hm)), xm && xm(this.view.state.doc.toString())), this.clearPushState(), this.push(), this.sendRuns()
                 }
                 clearPushState() {
                   this.pushing = !1, this.pushTimeout && (clearTimeout(this.pushTimeout), this.pushTimeout = null), this.pushDelayTimeout && (clearTimeout(this.pushDelayTimeout), this.pushDelayTimeout = null)
                 }
-                update(ww) {
-                  ow && (ww.docChanged && this.push(), this.sendCursor())
+                update(mm) {
+                  Am && (mm.docChanged && this.push(), this.sendCursor())
                 }
                 push() {
-                  const ww = (0, Jw.k)(this.view.state);
-                  if (this.pushing || !ww.length) return;
-                  const dw = Date.now() - this.lastPushTime;
-                  if (dw < uw) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
+                  const mm = (0, Xm.k)(this.view.state);
+                  if (this.pushing || !mm.length) return;
+                  const Hm = Date.now() - this.lastPushTime;
+                  if (Hm < Tm) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
                     this.pushDelayTimeout = null, this.push()
-                  }), uw - dw)));
+                  }), Tm - Hm)));
                   this.pushing = !0, this.lastPushTime = Date.now(), this.pushTimeout = setTimeout((() => {
                     this.clearPushState(), this.push()
-                  }), hw);
-                  const xw = (0, Jw.g)(this.view.state),
-                    Kw = ww.map((ww => ({
-                      clientID: ww.clientID,
-                      changes: ww.changes.toJSON()
+                  }), Jm);
+                  const Um = (0, Xm.c)(this.view.state),
+                    xm = mm.map((mm => ({
+                      clientID: mm.clientID,
+                      changes: mm.changes.toJSON()
                     }))),
-                    ow = JSON.stringify(Kw);
-                  ow.length <= Nw.k ? Uw.gameBridge.send("sendCodeCollab", {
-                    Ms: Nw.d.Push,
-                    Vs: vw,
-                    Is: xw,
-                    ys: ow
-                  }) : (0, Aw.postJsonWithMetricsCookiesAndJsonResponse)(`${sw.gsUrl}/code/collab-push`, iw.i["collab-push"].toBuffer({
-                    gameNameWithVariation: sw.gameNameWithVariation,
-                    lobbyName: sw.lobbyName,
-                    docKey: vw,
-                    version: xw,
-                    updates: ow
+                    Am = JSON.stringify(xm);
+                  Am.length <= Mm.i ? Zm.gameBridge.send("sendCodeCollab", {
+                    Ad: Mm.b.Push,
+                    Dd: Dm,
+                    Bd: Um,
+                    Fd: Am
+                  }) : (0, om.postJsonWithMetricsCookiesAndJsonResponse)(`${dm.gsUrl}/code/collab-push`, Cm.k["collab-push"].toBuffer({
+                    gameNameWithVariation: dm.gameNameWithVariation,
+                    lobbyName: dm.lobbyName,
+                    docKey: Dm,
+                    version: Um,
+                    updates: Am
                   }), {
                     retries: 0
-                  }).catch((ww => {
-                    console.error("[CodeCollab] HTTP push failed", ww)
+                  }).catch((mm => {
+                    console.error("[CodeCollab] HTTP push failed", mm)
                   }))
                 }
                 pull() {
                   if (this.destroyed) return;
                   if (this.pulling) return void(this.pullPending = !0);
                   this.pulling = !0, this.pullPending = !1;
-                  const ww = (0, Jw.g)(this.view.state);
-                  (0, Aw.postJsonWithMetricsCookiesAndJsonResponse)(`${sw.gsUrl}/code/collab-pull`, iw.i["collab-pull"].toBuffer({
-                    gameNameWithVariation: sw.gameNameWithVariation,
-                    lobbyName: sw.lobbyName,
-                    docKey: vw,
-                    fromVersion: ww
+                  const mm = (0, Xm.c)(this.view.state);
+                  (0, om.postJsonWithMetricsCookiesAndJsonResponse)(`${dm.gsUrl}/code/collab-pull`, Cm.k["collab-pull"].toBuffer({
+                    gameNameWithVariation: dm.gameNameWithVariation,
+                    lobbyName: dm.lobbyName,
+                    docKey: Dm,
+                    fromVersion: mm
                   }), {
                     retries: 1
-                  }).then((ww => {
-                    this.destroyed || (ww.fullDoc ? aw.m.Mb("codeCollabRejoin", {
-                      docKey: vw,
-                      doc: ww.fullDoc,
-                      version: ww.version
-                    }) : this.applyUpdates(ww.updates))
-                  })).catch((ww => {
-                    console.error("[CodeCollab] Pull failed", ww)
+                  }).then((mm => {
+                    this.destroyed || (mm.fullDoc ? nm.l.Oh("codeCollabRejoin", {
+                      docKey: Dm,
+                      doc: mm.fullDoc,
+                      version: mm.version
+                    }) : this.applyUpdates(mm.updates))
+                  })).catch((mm => {
+                    console.error("[CodeCollab] Pull failed", mm)
                   })).finally((() => {
                     this.pulling = !1, this.pullPending && this.pull()
                   }))
                 }
                 sendCursor() {
-                  const ww = Date.now();
-                  if (ww - this.lastCursorSent < qw) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
+                  const mm = Date.now();
+                  if (mm - this.lastCursorSent < um) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
                     this.cursorTimeout = null, this.sendCursor()
-                  }), qw)));
-                  this.lastCursorSent = ww;
-                  const dw = this.view.state.selection.main;
-                  Uw.gameBridge.send("sendCodeCollab", {
-                    Ms: Nw.d.Cursor,
-                    Vs: vw,
-                    Us: dw.anchor,
-                    hs: dw.head
+                  }), um)));
+                  this.lastCursorSent = mm;
+                  const Hm = this.view.state.selection.main;
+                  Zm.gameBridge.send("sendCodeCollab", {
+                    Ad: Mm.b.Cursor,
+                    Dd: Dm,
+                    Rd: Hm.anchor,
+                    ld: Hm.head
                   })
                 }
                 destroy() {
-                  this.destroyed = !0, aw.m.unsubscribe(this.subToken), aw.m.unsubscribe(this.runToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
+                  this.destroyed = !0, nm.l.unsubscribe(this.subToken), nm.l.unsubscribe(this.runToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
                 }
               });
-            return [(0, Jw.d)({
-              startVersion: ww,
-              clientID: dw
-            }), Ow]
-          }(md, Dd, Sw.docKey, Sw.httpConfig, (ww => {
-            var dw;
-            null === (dw = td.current) || void 0 === dw || dw.call(td, ww)
-          }), bw));
-          const ww = function(ww, dw) {
-            const xw = (0, Nw.z)(ww);
+            return [(0, Xm.b)({
+              startVersion: mm,
+              clientID: Hm
+            }), Bm]
+          }(aH, kH, Lm.docKey, Lm.httpConfig, (mm => {
+            var Hm;
+            null === (Hm = lH.current) || void 0 === Hm || Hm.call(lH, mm)
+          }), bm));
+          const mm = function(mm, Hm) {
+            const Um = (0, Mm.u)(mm);
             return {
-              extensions: [Zw],
-              connect(ww) {
-                if (dw) {
-                  const xw = dw.map((ww => Rw.of({
-                    playerId: ww.playerId,
-                    playerName: ww.playerName,
-                    colour: ww.colour,
-                    anchor: ww.anchor,
-                    head: ww.head,
+              extensions: [fm],
+              connect(mm) {
+                if (Hm) {
+                  const Um = Hm.map((mm => ym.of({
+                    playerId: mm.playerId,
+                    playerName: mm.playerName,
+                    colour: mm.colour,
+                    anchor: mm.anchor,
+                    head: mm.head,
                     lastMoved: Date.now()
                   })));
-                  xw.length > 0 && ww.dispatch({
-                    effects: xw
+                  Um.length > 0 && mm.dispatch({
+                    effects: Um
                   })
                 }
-                const sw = aw.m.subscribe("codeCollab", (dw => {
-                    if (dw.docKey === xw)
-                      if (dw.type === Nw.g.RemoteCursor) ww.dispatch({
-                        effects: Rw.of({
-                          playerId: dw.playerId,
-                          playerName: dw.playerName,
-                          colour: dw.colour,
-                          anchor: dw.anchor,
-                          head: dw.head,
+                const dm = nm.l.subscribe("codeCollab", (Hm => {
+                    if (Hm.docKey === Um)
+                      if (Hm.type === Mm.f.RemoteCursor) mm.dispatch({
+                        effects: ym.of({
+                          playerId: Hm.playerId,
+                          playerName: Hm.playerName,
+                          colour: Hm.colour,
+                          anchor: Hm.anchor,
+                          head: Hm.head,
                           lastMoved: Date.now()
                         })
                       });
-                      else if (dw.type === Nw.g.Presence) {
-                      const xw = JSON.parse(dw.peers),
-                        sw = new Set(xw.map((ww => ww.playerId))),
-                        Kw = ww.state.field(Zw),
-                        ow = [];
-                      for (const [ww] of Kw.cursors) sw.has(ww) || ow.push(zw.of(ww));
-                      ow.length > 0 && ww.dispatch({
-                        effects: ow
+                      else if (Hm.type === Mm.f.Presence) {
+                      const Um = JSON.parse(Hm.peers),
+                        dm = new Set(Um.map((mm => mm.playerId))),
+                        xm = mm.state.field(fm),
+                        Am = [];
+                      for (const [mm] of xm.cursors) dm.has(mm) || Am.push(Em.of(mm));
+                      Am.length > 0 && mm.dispatch({
+                        effects: Am
                       })
                     }
                   })),
-                  Kw = setInterval((() => {
-                    ww.dom.isConnected ? ww.dispatch({
-                      effects: ew.of(Date.now())
-                    }) : clearInterval(Kw)
-                  }), Qw);
+                  xm = setInterval((() => {
+                    mm.dom.isConnected ? mm.dispatch({
+                      effects: Vm.of(Date.now())
+                    }) : clearInterval(xm)
+                  }), gm);
                 return () => {
-                  aw.m.unsubscribe(sw), clearInterval(Kw)
+                  nm.l.unsubscribe(dm), clearInterval(xm)
                 }
               }
             }
-          }(Sw.docKey, Sw.existingCursors);
-          Ow.push(...ww.extensions), Pd.current = ww.connect
-        } else Pd.current = null;
-        return Ow
-      }), [dw, Hd, Gw, md, Dd, hd, gw, dd, xd, bw, Od, Wd, Jd, pd, Ud, Cd]);
-      if (!Hd || !Xw && !dd) return (0, lx.jsx)("div", {
+          }(Lm.docKey, Lm.existingCursors);
+          Bm.push(...mm.extensions), QH.current = mm.connect
+        } else QH.current = null;
+        return Bm
+      }), [Hm, hH, Wm, aH, kH, oH, im, HH, UH, bm, BH, PH, XH, tH, ZH, FH]);
+      if (!hH || !Gm && !HH) return (0, TU.jsx)("div", {
         className: "CodeEditorContent",
-        children: (0, lx.jsx)(nw.b, {})
+        children: (0, TU.jsx)(Nm.e, {})
       });
-      const kd = dd ? `plugin-${dd}-${null!==xd&&void 0!==xd?xd:"index.ts"}` : Xw ? `collab-${Xw.clientID}` : `local-${dw}`;
-      return (0, lx.jsx)(ow.n, {
-        value: dd ? null !== sd && void 0 !== sd ? sd : "" : xw,
-        onChange: Ow,
-        extensions: rd,
+      const eH = HH ? `plugin-${HH}-${null!==UH&&void 0!==UH?UH:"index.ts"}` : Gm ? `collab-${Gm.clientID}` : `local-${Hm}`;
+      return (0, TU.jsx)(Am.l, {
+        value: HH ? null !== dH && void 0 !== dH ? dH : "" : Um,
+        onChange: Bm,
+        extensions: uH,
         className: "CodeEditorContent",
-        theme: Fw ? gd : "dark",
-        editable: bw && !dd,
-        basicSetup: os,
-        onCreateEditor: ww => {
-          var dw;
-          cd.current = ww, Id.current = null !== (dw = null === Xw || void 0 === Xw ? void 0 : Xw.clientID) && void 0 !== dw ? dw : null, ud(ww), Nd.current && Nd.current(), Pd.current && (Nd.current = Pd.current(ww))
+        theme: Om ? wH : "dark",
+        editable: bm && !HH,
+        basicSetup: dd,
+        onCreateEditor: mm => {
+          var Hm;
+          IH.current = mm, MH.current = null !== (Hm = null === Gm || void 0 === Gm ? void 0 : Gm.clientID) && void 0 !== Hm ? Hm : null, JH(mm), KH.current && KH.current(), QH.current && (KH.current = QH.current(mm))
         }
-      }, kd)
+      }, eH)
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

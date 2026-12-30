@@ -1,694 +1,694 @@
 export const id = 295;
 export const ids = [295];
 export const modules = {
-  42664: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      default: () => Wd
+  42933: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      default: () => PH
     });
-    var sw = xw(66),
-      Kw = xw(2138);
-    const ow = "newPlayerDeal",
-      vw = 36e5,
-      Ow = [4, 12, 20, 20, 30];
-    const Ww = 12 * vw;
+    var dm = Um(50),
+      xm = Um(2008);
+    const Am = "newPlayerDeal",
+      Dm = 36e5,
+      Bm = [4, 12, 20, 20, 30];
+    const Pm = 12 * Dm;
 
-    function Sw(ww) {
-      return ww - Ww
+    function Lm(mm) {
+      return mm - Pm
     }
 
-    function Cw(ww, dw, xw) {
-      const sw = Sw(xw);
-      return dw >= sw && dw < xw && (null === ww.lastShownAt || ww.lastShownAt < sw)
+    function Fm(mm, Hm, Um) {
+      const dm = Lm(Um);
+      return Hm >= dm && Hm < Um && (null === mm.lastShownAt || mm.lastShownAt < dm)
     }
 
-    function Hw(ww, dw) {
+    function hm(mm, Hm) {
       const {
-        arrival: xw,
-        now: sw,
-        endsAt: Kw,
-        playedOnDevice: ow
-      } = dw;
-      return !(sw >= Kw || !ow) && (!(!Cw(ww, sw, Kw) && 0 !== ww.shownCount && null !== ww.lastShownAt) || "open" === xw && sw - ww.lastShownAt >= (Ww = ww.shownCount, Ow[Math.min(Math.max(Ww, 1), Ow.length) - 1] * vw));
-      var Ww
+        arrival: Um,
+        now: dm,
+        endsAt: xm,
+        playedOnDevice: Am
+      } = Hm;
+      return !(dm >= xm || !Am) && (!(!Fm(mm, dm, xm) && 0 !== mm.shownCount && null !== mm.lastShownAt) || "open" === Um && dm - mm.lastShownAt >= (Pm = mm.shownCount, Bm[Math.min(Math.max(Pm, 1), Bm.length) - 1] * Dm));
+      var Pm
     }
-    var bw = xw(486),
-      mw = xw(2073),
-      Dw = xw(14),
-      Yw = xw(2303),
-      tw = xw(2911),
-      Mw = xw(5493),
-      nw = xw(5499),
-      Vw = xw(2846),
-      Iw = xw(1584),
-      Nw = xw(1481);
-    var Pw = xw(1897),
-      yw = xw(30),
-      Ew = xw(1263),
-      fw = xw(3360),
-      Jw = xw(5251),
-      pw = xw(1904),
-      Tw = xw(5260),
-      Uw = xw(4065),
-      iw = xw(1473),
-      aw = xw(7366),
-      Aw = xw(5376),
-      jw = xw(5383),
-      hw = xw(1567),
-      qw = xw(7228),
-      uw = xw(2053),
-      rw = xw(1685),
-      lw = xw(5743),
-      kw = xw(40035),
-      Qw = xw(5388),
-      Rw = xw(40042),
-      zw = xw(1446);
+    var bm = Um(483),
+      am = Um(1972),
+      km = Um(14),
+      Rm = Um(2179),
+      lm = Um(2803),
+      Im = Um(5438),
+      Nm = Um(5447),
+      sm = Um(2723),
+      pm = Um(1478),
+      Mm = Um(1385);
+    var Km = Um(1814),
+      Qm = Um(25),
+      qm = Um(1197),
+      cm = Um(3332),
+      Xm = Um(5196),
+      tm = Um(1820),
+      jm = Um(5200),
+      Zm = Um(4052),
+      Cm = Um(1376),
+      nm = Um(7368),
+      om = Um(5321),
+      zm = Um(5325),
+      Jm = Um(1471),
+      um = Um(7246),
+      Tm = Um(1946),
+      em = Um(1585),
+      Sm = Um(5738),
+      rm = Um(40190),
+      gm = Um(5331),
+      ym = Um(40197),
+      Em = Um(1361);
 
-    function ew(ww) {
+    function Vm(mm) {
       let {
-        shownView: dw,
-        close: xw,
-        shownAt: Kw
-      } = ww;
+        shownView: Hm,
+        close: Um,
+        shownAt: xm
+      } = mm;
       const {
-        t: ow
-      } = (0, hw.I)(), vw = (0, Aw.Q)(), {
-        purchaseUnderWay: Ow,
-        notice: Ww,
-        needsLogin: Sw,
-        buyPack: Cw
-      } = (0, Rw.i)("popup", (() => {
-        xw(!1)
-      })), Hw = null === vw;
-      (0, sw.useEffect)((() => {
-        Hw && xw(!1)
-      }), [Hw, xw]);
-      const bw = null !== vw && void 0 !== vw ? vw : dw;
-      return (0, Rw.j)(bw, Sw), (0, sw.useLayoutEffect)((() => {
-        Kw.current = performance.now()
-      }), [Kw]), (0, zw.jsxs)("div", {
+        t: Am
+      } = (0, Jm.I)(), Dm = (0, om.M)(), {
+        purchaseUnderWay: Bm,
+        notice: Pm,
+        needsLogin: Lm,
+        buyPack: Fm
+      } = (0, ym.h)("popup", (() => {
+        Um(!1)
+      })), hm = null === Dm;
+      (0, dm.useEffect)((() => {
+        hm && Um(!1)
+      }), [hm, Um]);
+      const bm = null !== Dm && void 0 !== Dm ? Dm : Hm;
+      return (0, ym.j)(bm, Lm), (0, dm.useLayoutEffect)((() => {
+        xm.current = performance.now()
+      }), [xm]), (0, Em.jsxs)("div", {
         className: "NewPlayerDealPopup",
-        children: [(0, zw.jsx)(rw.d, {
-          children: ow("newPlayerDeal:title")
-        }), (0, zw.jsx)("div", {
+        children: [(0, Em.jsx)(em.b, {
+          children: Am("newPlayerDeal:title")
+        }), (0, Em.jsx)("div", {
           className: "NewPlayerDealPopupSub",
-          children: ow("newPlayerDeal:samePrice")
-        }), (0, zw.jsx)(kw.e, {
+          children: Am("newPlayerDeal:samePrice")
+        }), (0, Em.jsx)(rm.c, {
           className: "NewPlayerDealClockBig",
-          endsAt: bw.endsAt,
-          children: (0, zw.jsx)("span", {
+          endsAt: bm.endsAt,
+          children: (0, Em.jsx)("span", {
             className: "NewPlayerDealClockLimit",
-            children: ow("newPlayerDeal:limit")
+            children: Am("newPlayerDeal:limit")
           })
-        }), (0, zw.jsx)(kw.f, {
-          view: bw,
-          needsLogin: Sw,
-          busy: Ow,
+        }), (0, Em.jsx)(rm.d, {
+          view: bm,
+          needsLogin: Lm,
+          busy: Bm,
           highlight: null,
           lit: !0,
           limitBelow: !1,
-          onBuy: ww => {
-            (0, qw.e)(Kw, (() => {
-              Cw(bw, ww)
+          onBuy: mm => {
+            (0, um.c)(xm, (() => {
+              Fm(bm, mm)
             }))
           }
-        }), (0, zw.jsx)(lw.b, {
-          notice: Ww,
+        }), (0, Em.jsx)(Sm.b, {
+          notice: Pm,
           className: "SmallTextBold NewPlayerDealNotice",
           boxed: !0
-        }), (0, zw.jsx)(uw.h, {
+        }), (0, Em.jsx)(Tm.e, {
           className: "NewPlayerDealNoThanks",
           padDestructive: !0,
           onClick: () => {
-            (0, qw.e)(Kw, (() => {
-              xw(!0)
+            (0, um.c)(xm, (() => {
+              Um(!0)
             }))
           },
-          children: ow("newPlayerDeal:noThanks")
+          children: Am("newPlayerDeal:noThanks")
         })]
       })
     }
 
-    function Gw(ww) {
+    function Wm(mm) {
       let {
-        arm: dw,
-        children: xw
-      } = ww;
-      return (0, sw.useEffect)((() => {
-        (0, Aw.I)(!0)
-      }), []), (0, Aw.R)(dw, "popup"), xw
+        arm: Hm,
+        children: Um
+      } = mm;
+      return (0, dm.useEffect)((() => {
+        (0, om.E)(!0)
+      }), []), (0, om.O)(Hm, "popup"), Um
     }
 
-    function Fw(ww) {
-      let dw = null;
-      const xw = {
+    function Om(mm) {
+      let Hm = null;
+      const Um = {
         current: 1 / 0
       };
-      let sw = () => {};
-      Pw.NotificationProvider.showCustomPopup({
-        body: Kw => (sw = Kw, (0, zw.jsx)(Gw, {
-          arm: ww.arm,
-          children: (0, zw.jsx)(ew, {
-            shownView: ww,
-            close: ww => {
-              dw ??= ww, Kw()
+      let dm = () => {};
+      Km.NotificationProvider.showCustomPopup({
+        body: xm => (dm = xm, (0, Em.jsx)(Wm, {
+          arm: mm.arm,
+          children: (0, Em.jsx)(Vm, {
+            shownView: mm,
+            close: mm => {
+              Hm ??= mm, xm()
             },
-            shownAt: xw
+            shownAt: Um
           })
         })),
         middleScreenPopupContainerClassName: "NewPlayerDealPopupContainer",
         middleScreenPopupClassName: "NewPlayerDealPopupPanel",
         dismiss: () => {
-          (0, qw.e)(xw, (() => {
-            sw()
+          (0, um.c)(Um, (() => {
+            dm()
           }))
         },
         unlockPointerKey: "NewPlayerDealPopup"
-      }).getResult().then((xw => {
-        (0, Aw.I)(!1), !1 !== dw && "notificationTornDown" !== xw && (0, Aw.B)("new_player_deal.close", (0, Qw.b)(ww.arm, "popup"))
+      }).getResult().then((Um => {
+        (0, om.E)(!1), !1 !== Hm && "notificationTornDown" !== Um && (0, om.z)("new_player_deal.close", (0, gm.e)(mm.arm, "popup"))
       }))
     }
-    const Zw = 2500,
-      Xw = 6e4;
-    const Bw = 500,
-      Lw = 6e4;
+    const fm = 2500,
+      Gm = 6e4;
+    const wm = 500,
+      Ym = 6e4;
 
-    function gw(ww) {
-      const dw = Date.now() + Lw;
-      return new Promise((xw => {
-        const sw = () => {
-          ww() ? (0, Tw.f)() || Pw.NotificationProvider.hasPopup() || (0, pw.n)() || (0, Aw.p)() || (0, Yw.s)() ? Date.now() > dw ? xw(!1) : setTimeout(sw, Bw) : xw(!0) : xw(!1)
+    function im(mm) {
+      const Hm = Date.now() + Ym;
+      return new Promise((Um => {
+        const dm = () => {
+          mm() ? (0, jm.h)() || Km.NotificationProvider.hasPopup() || (0, tm.n)() || (0, om.n)() || (0, Rm.q)() ? Date.now() > Hm ? Um(!1) : setTimeout(dm, wm) : Um(!0) : Um(!1)
         };
-        sw()
+        dm()
       }))
     }
-    const wd = "newPlayerDealPointerDeferred_";
-    let dd = !1,
-      xd = null;
+    const mH = "newPlayerDealPointerDeferred_";
+    let HH = !1,
+      UH = null;
 
-    function sd(ww, dw) {
-      var xw;
-      return (null === (xw = xd) || void 0 === xw ? void 0 : xw.accountId) === dw && xd.shownCount === ww.shownCount
+    function dH(mm, Hm) {
+      var Um;
+      return (null === (Um = UH) || void 0 === Um ? void 0 : Um.accountId) === Hm && UH.shownCount === mm.shownCount
     }
 
-    function Kd(ww, dw, xw) {
-      return !!sd(dw, xw) && (xd = null, (0, Aw.v)(xw), Fw(ww), !0)
+    function xH(mm, Hm, Um) {
+      return !!dH(Hm, Um) && (UH = null, (0, om.t)(Um), Om(mm), !0)
     }
-    async function od(ww, dw, xw, sw) {
-      if (dd) return !1;
-      let Kw;
-      dd = !0;
+    async function AH(mm, Hm, Um, dm) {
+      if (HH) return !1;
+      let xm;
+      HH = !0;
       try {
-        Kw = await async function(ww) {
+        xm = await async function(mm) {
           const {
-            newPlayerDeal: dw,
-            counted: xw
-          } = await (0, Nw.postJsonWithMetricsCookiesAndJsonResponse)(`${Iw.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
-            shownCount: ww
+            newPlayerDeal: Hm,
+            counted: Um
+          } = await (0, Mm.postJsonWithMetricsCookiesAndJsonResponse)(`${pm.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
+            shownCount: mm
           }, {
             retries: 1
           });
           return {
-            newPlayerDeal: dw,
-            counted: !0 === xw
+            newPlayerDeal: Hm,
+            counted: !0 === Um
           }
-        }(dw.shownCount)
-      } catch (ow) {
-        return console.error("New player deal: counting a showing of its popup failed", ow), !1
+        }(Hm.shownCount)
+      } catch (Am) {
+        return console.error("New player deal: counting a showing of its popup failed", Am), !1
       } finally {
-        dd = !1
+        HH = !1
       }
-      return (0, Aw.L)(xw, Kw.newPlayerDeal), Kw.counted && null !== Kw.newPlayerDeal && (xd = {
-        accountId: sw,
-        shownCount: Kw.newPlayerDeal.shownCount
-      }, (0, fw.k)() && Kd(ww, Kw.newPlayerDeal, sw)), !0
+      return (0, om.G)(Um, xm.newPlayerDeal), xm.counted && null !== xm.newPlayerDeal && (UH = {
+        accountId: dm,
+        shownCount: xm.newPlayerDeal.shownCount
+      }, (0, cm.f)() && xH(mm, xm.newPlayerDeal, dm)), !0
     }
-    let vd = null;
+    let DH = null;
 
-    function Od(ww, dw, xw, ow, vw) {
-      var Ow;
+    function BH(mm, Hm, Um, Am, Dm) {
+      var Bm;
       const {
-        gameState: Ww
-      } = (0, Dw.o)(["gameState"]), mw = (0, fw.c)(Ww, (0, Kw.s)().pathname), {
-        pointing: Yw
-      } = (0, Jw.l)(), tw = (0, sw.useRef)(Yw);
-      tw.current = Yw;
-      const Mw = (0, sw.useRef)(ww);
-      Mw.current = ww;
-      const nw = (0, sw.useRef)(dw);
-      nw.current = dw;
-      const Iw = (0, sw.useRef)(xw);
-      Iw.current = xw;
-      const [Nw, Pw] = (0, sw.useState)(null), pw = (0, sw.useRef)(0), Tw = (0, sw.useRef)(0), Uw = (0, sw.useRef)(!1), iw = (0, sw.useCallback)((ww => {
-        "open" === function(ww) {
-          const dw = ww ? (0, Ew.h)() : (0, Ew.v)(),
-            xw = null !== dw && dw === vd ? "return" : "open";
-          return vd = dw, xw
-        }(ww) && (Uw.current = !0), pw.current++, Pw({
-          seq: pw.current,
-          kind: Uw.current ? "open" : "return"
+        gameState: Pm
+      } = (0, km.l)(["gameState"]), am = (0, cm.b)(Pm, (0, xm.q)().pathname), {
+        pointing: Rm
+      } = (0, Xm.i)(), lm = (0, dm.useRef)(Rm);
+      lm.current = Rm;
+      const Im = (0, dm.useRef)(mm);
+      Im.current = mm;
+      const Nm = (0, dm.useRef)(Hm);
+      Nm.current = Hm;
+      const pm = (0, dm.useRef)(Um);
+      pm.current = Um;
+      const [Mm, Km] = (0, dm.useState)(null), tm = (0, dm.useRef)(0), jm = (0, dm.useRef)(0), Zm = (0, dm.useRef)(!1), Cm = (0, dm.useCallback)((mm => {
+        "open" === function(mm) {
+          const Hm = mm ? (0, qm.f)() : (0, qm.t)(),
+            Um = null !== Hm && Hm === DH ? "return" : "open";
+          return DH = Hm, Um
+        }(mm) && (Zm.current = !0), tm.current++, Km({
+          seq: tm.current,
+          kind: Zm.current ? "open" : "return"
         })
       }), []);
-      (0, sw.useEffect)((() => {
-        if (!mw) return void Pw(null);
-        iw(!0);
-        const ww = () => {
-          "visible" === document.visibilityState && iw(!0)
+      (0, dm.useEffect)((() => {
+        if (!am) return void Km(null);
+        Cm(!0);
+        const mm = () => {
+          "visible" === document.visibilityState && Cm(!0)
         };
-        return document.addEventListener("visibilitychange", ww), () => {
-          document.removeEventListener("visibilitychange", ww)
+        return document.addEventListener("visibilitychange", mm), () => {
+          document.removeEventListener("visibilitychange", mm)
         }
-      }), [mw, iw]);
-      const aw = null !== (Ow = null === ww || void 0 === ww ? void 0 : ww.endsAt) && void 0 !== Ow ? Ow : null;
-      (0, sw.useEffect)((() => {
-        if (!mw || null === aw) return;
-        const ww = Sw(aw) - Date.now();
-        if (ww <= 0 || ww > Vw.c) return;
-        const dw = setTimeout((() => {
-          iw(!1)
-        }), ww);
+      }), [am, Cm]);
+      const nm = null !== (Bm = null === mm || void 0 === mm ? void 0 : mm.endsAt) && void 0 !== Bm ? Bm : null;
+      (0, dm.useEffect)((() => {
+        if (!am || null === nm) return;
+        const mm = Lm(nm) - Date.now();
+        if (mm <= 0 || mm > sm.b) return;
+        const Hm = setTimeout((() => {
+          Cm(!1)
+        }), mm);
         return () => {
-          clearTimeout(dw)
+          clearTimeout(Hm)
         }
-      }), [mw, aw, iw]);
-      const Aw = null !== ww && null !== ow && null === vw;
-      (0, sw.useEffect)((() => {
-        if (null === Nw || !Aw || Tw.current >= Nw.seq) return;
-        const ww = () => pw.current === Nw.seq && (0, fw.k)(),
-          dw = setTimeout((() => {
-            const dw = Mw.current,
-              xw = nw.current;
-            if (null === dw || null === xw || !ww()) return;
-            Tw.current = Nw.seq;
-            const sw = Date.now(),
-              Kw = sd(xw, ow);
-            if (!(Kw || Hw(xw, {
-                arrival: Nw.kind,
-                now: sw,
-                endsAt: dw.endsAt,
-                playedOnDevice: yw.k.getItem(bw.rc) > 0
-              }))) return void(Uw.current = !1);
-            const vw = Cw(xw, sw, dw.endsAt);
-            gw(ww).then((async ww => {
-              const dw = Mw.current;
-              ww && null !== dw && nw.current === xw && (!tw.current || vw || function(ww, dw) {
-                return yw.k.getItem(wd + ww) === dw
-              }(ow, xw.shownCount) ? Kw ? Kd(dw, xw, ow) && (Uw.current = !1) : await od(dw, xw, Iw.current, ow) && (Uw.current = !1) : function(ww, dw) {
-                yw.k.setItem(wd + ww, dw)
-              }(ow, xw.shownCount))
+      }), [am, nm, Cm]);
+      const om = null !== mm && null !== Am && null === Dm;
+      (0, dm.useEffect)((() => {
+        if (null === Mm || !om || jm.current >= Mm.seq) return;
+        const mm = () => tm.current === Mm.seq && (0, cm.f)(),
+          Hm = setTimeout((() => {
+            const Hm = Im.current,
+              Um = Nm.current;
+            if (null === Hm || null === Um || !mm()) return;
+            jm.current = Mm.seq;
+            const dm = Date.now(),
+              xm = dH(Um, Am);
+            if (!(xm || hm(Um, {
+                arrival: Mm.kind,
+                now: dm,
+                endsAt: Hm.endsAt,
+                playedOnDevice: Qm.f.getItem(bm.gc) > 0
+              }))) return void(Zm.current = !1);
+            const Dm = Fm(Um, dm, Hm.endsAt);
+            im(mm).then((async mm => {
+              const Hm = Im.current;
+              mm && null !== Hm && Nm.current === Um && (!lm.current || Dm || function(mm, Hm) {
+                return Qm.f.getItem(mH + mm) === Hm
+              }(Am, Um.shownCount) ? xm ? xH(Hm, Um, Am) && (Zm.current = !1) : await AH(Hm, Um, pm.current, Am) && (Zm.current = !1) : function(mm, Hm) {
+                Qm.f.setItem(mH + mm, Hm)
+              }(Am, Um.shownCount))
             }))
-          }), Zw);
+          }), fm);
         return () => {
-          clearTimeout(dw)
+          clearTimeout(Hm)
         }
-      }), [Nw, Aw, ow])
+      }), [Mm, om, Am])
     }
 
-    function Wd() {
+    function PH() {
       const {
-        userContext: ww
-      } = (0, iw.b)(), dw = (0, tw.usePurchasesAllowed)(), [xw, Kw] = (0, sw.useState)(jw.g);
-      (0, sw.useEffect)((() => (Kw((0, jw.g)()), (0, jw.j)(Kw))), []);
-      const vw = (0, Aw.c)(ww);
-      ! function(ww, dw, xw) {
-        const [Kw, vw] = (0, sw.useState)(0);
-        (0, sw.useEffect)((() => {
-          if (!dw || null === ww) return;
-          if (null !== xw) return void(0, Aw.E)(ww, (0, jw.c)());
-          if (null !== (0, Aw.f)(ww)) return;
-          let sw, Kw = !1;
-          return (0, nw.getBillingClient)().getOfferings(ow).then((dw => {
+        userContext: mm
+      } = (0, Cm.e)(), Hm = (0, lm.usePurchasesAllowed)(), [Um, xm] = (0, dm.useState)(zm.k);
+      (0, dm.useEffect)((() => (xm((0, zm.k)()), (0, zm.n)(xm))), []);
+      const Dm = (0, om.d)(mm);
+      ! function(mm, Hm, Um) {
+        const [xm, Dm] = (0, dm.useState)(0);
+        (0, dm.useEffect)((() => {
+          if (!Hm || null === mm) return;
+          if (null !== Um) return void(0, om.C)(mm, (0, zm.f)());
+          if (null !== (0, om.i)(mm)) return;
+          let dm, xm = !1;
+          return (0, Nm.getBillingClient)().getOfferings(Am).then((Hm => {
             let {
-              offering: xw
-            } = dw;
-            (0, Aw.E)(ww, null === xw ? [] : xw.packages.filter(Mw.d))
-          }), (ww => {
-            console.error("New player deal: loading its prices failed", ww), Kw || (sw = setTimeout((() => {
-              vw((ww => ww + 1))
-            }), Xw))
+              offering: Um
+            } = Hm;
+            (0, om.C)(mm, null === Um ? [] : Um.packages.filter(Im.h))
+          }), (mm => {
+            console.error("New player deal: loading its prices failed", mm), xm || (dm = setTimeout((() => {
+              Dm((mm => mm + 1))
+            }), Gm))
           })), () => {
-            Kw = !0, clearTimeout(sw)
+            xm = !0, clearTimeout(dm)
           }
-        }), [ww, dw, xw, Kw])
-      }(vw, null !== (0, Aw.h)(ww) && (dw || null !== xw), xw);
-      const Ow = (0, Aw.Q)();
-      return Od(Ow, (0, Aw.h)(ww), ww, vw, xw),
+        }), [mm, Hm, Um, xm])
+      }(Dm, null !== (0, om.j)(mm) && (Hm || null !== Um), Um);
+      const Bm = (0, om.M)();
+      return BH(Bm, (0, om.j)(mm), mm, Dm, Um),
         function() {
           const {
-            userContext: ww
-          } = (0, iw.b)(), {
-            gameState: dw
-          } = (0, Dw.o)(["gameState"]);
-          (0, sw.useEffect)((() => {
-            if ("landingPage" !== dw || !ww.isLoggedIn()) return;
-            const xw = (0, Aw.d)(ww),
-              sw = (0, Uw.C)((ww => xw.includes(ww.item)));
-            null !== sw && ((0, mw.reportAnalyticsClick)({
+            userContext: mm
+          } = (0, Cm.e)(), {
+            gameState: Hm
+          } = (0, km.l)(["gameState"]);
+          (0, dm.useEffect)((() => {
+            if ("landingPage" !== Hm || !mm.isLoggedIn()) return;
+            const Um = (0, om.f)(mm),
+              dm = (0, Zm.E)((mm => Um.includes(mm.item)));
+            null !== dm && ((0, am.reportAnalyticsClick)({
               id: "store.login_resume",
-              value: sw.item
-            }), (0, Uw.t)({
+              value: dm.item
+            }), (0, Zm.r)({
               mode: "self",
               source: "loginResume",
-              highlight: sw.item
+              highlight: dm.item
             }))
-          }), [ww, dw])
+          }), [mm, Hm])
         }(),
-        function(ww, dw, xw) {
-          const Kw = (0, sw.useRef)(null);
-          (0, sw.useEffect)((() => {
-            if (null === xw || null === ww || null === dw || Kw.current === xw) return;
-            Kw.current = xw;
-            const sw = ww.packs[0].pack;
-            switch (xw.show) {
+        function(mm, Hm, Um) {
+          const xm = (0, dm.useRef)(null);
+          (0, dm.useEffect)((() => {
+            if (null === Um || null === mm || null === Hm || xm.current === Um) return;
+            xm.current = Um;
+            const dm = mm.packs[0].pack;
+            switch (Um.show) {
               case "popup":
-                (0, Aw.v)(dw), Fw(ww);
+                (0, om.t)(Hm), Om(mm);
                 break;
               case "store":
-                (0, Uw.t)({
+                (0, Zm.r)({
                   mode: "self",
                   source: "newPlayerDeal"
                 });
                 break;
               case "resume":
-                (0, Uw.t)({
+                (0, Zm.r)({
                   mode: "self",
                   source: "loginResume",
-                  highlight: sw.packageId
+                  highlight: dm.packageId
                 });
                 break;
               case "bought":
-                (0, Uw.t)({
+                (0, Zm.r)({
                   mode: "self",
                   source: "newPlayerDeal"
-                }), (0, Aw.t)(dw), (0, Rw.e)(sw.gems);
+                }), (0, om.r)(Hm), (0, ym.d)(dm.gems);
                 break;
               case "gift":
-                (0, Uw.t)({
+                (0, Zm.r)({
                   mode: "gift",
                   source: "newPlayerDeal",
                   giftRecipientName: "Friend"
                 });
                 break;
               case "notNew":
-                (0, aw.h)()
+                (0, nm.h)()
             }
-          }), [xw, ww, dw])
-        }(Ow, vw, xw), null
+          }), [Um, mm, Hm])
+        }(Bm, Dm, Um), null
     }
   },
-  40035: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => Yw,
-      f: () => Mw
+  40190: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => Rm,
+      d: () => Im
     });
-    xw(40037);
-    var sw = xw(66),
-      Kw = xw(1412),
-      ow = xw.n(Kw),
-      vw = xw(1567),
-      Ow = xw(1649),
-      Ww = xw(2053),
-      Sw = xw(5395),
-      Cw = xw(1943),
-      Hw = xw(4943),
-      bw = xw(5718),
-      mw = xw(4069),
-      Dw = xw(1446);
+    Um(40192);
+    var dm = Um(50),
+      xm = Um(1319),
+      Am = Um.n(xm),
+      Dm = Um(1471),
+      Bm = Um(1544),
+      Pm = Um(1946),
+      Lm = Um(5346),
+      Fm = Um(1844),
+      hm = Um(4911),
+      bm = Um(5708),
+      am = Um(4058),
+      km = Um(1361);
 
-    function Yw(ww) {
+    function Rm(mm) {
       let {
-        endsAt: dw,
-        className: xw,
-        children: sw
-      } = ww;
-      return (0, Dw.jsxs)(Ow.e, {
+        endsAt: Hm,
+        className: Um,
+        children: dm
+      } = mm;
+      return (0, km.jsxs)(Bm.d, {
         level: 2,
         as: "span",
-        className: ow()("NewPlayerDealClock", xw),
-        children: [(0, Dw.jsx)(Cw.b, {
+        className: Am()("NewPlayerDealClock", Um),
+        children: [(0, km.jsx)(Fm.d, {
           name: "hourglass"
-        }), (0, Dw.jsx)(Sw.g, {
-          toTime: dw
-        }), sw]
+        }), (0, km.jsx)(Lm.i, {
+          toTime: Hm
+        }), dm]
       })
     }
 
-    function tw(ww) {
+    function lm(mm) {
       let {
-        offered: dw,
-        needsLogin: xw,
-        busy: sw,
-        highlight: Kw,
-        lit: Sw,
-        onBuy: Cw
-      } = ww;
+        offered: Hm,
+        needsLogin: Um,
+        busy: dm,
+        highlight: xm,
+        lit: Lm,
+        onBuy: Fm
+      } = mm;
       const {
-        t: Yw
-      } = (0, vw.I)(), {
-        pack: tw
-      } = dw, Mw = (0, bw.e)(dw.package), nw = Yw("newPlayerDeal:split", {
-        usual: tw.usualGems.toLocaleString(),
-        bonus: (tw.gems - tw.usualGems).toLocaleString()
+        t: Rm
+      } = (0, Dm.I)(), {
+        pack: lm
+      } = Hm, Im = (0, bm.e)(Hm.package), Nm = Rm("newPlayerDeal:split", {
+        usual: lm.usualGems.toLocaleString(),
+        bonus: (lm.gems - lm.usualGems).toLocaleString()
       });
-      return (0, Dw.jsxs)(Ow.e, {
+      return (0, km.jsxs)(Bm.d, {
         level: 2,
-        className: ow()("NewPlayerDealPack", {
-          NewPlayerDealPackHighlight: Kw
+        className: Am()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: xm
         }),
-        children: [(0, Dw.jsxs)("div", {
+        children: [(0, km.jsxs)("div", {
           className: "NewPlayerDealPackArt",
-          children: [Sw && (0, Dw.jsxs)("span", {
+          children: [Lm && (0, km.jsxs)("span", {
             className: "NewPlayerDealPackLight",
             "aria-hidden": !0,
-            children: [(0, Dw.jsx)("span", {
+            children: [(0, km.jsx)("span", {
               className: "NewPlayerDealPackRays"
-            }), (0, Dw.jsx)("i", {
+            }), (0, km.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, Dw.jsx)("i", {
+            }), (0, km.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, Dw.jsx)("i", {
+            }), (0, km.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
             })]
-          }), (0, Dw.jsx)("img", {
-            src: mw.b[dw.tier],
+          }), (0, km.jsx)("img", {
+            src: am.d[Hm.tier],
             alt: "",
             draggable: !1
-          }), (0, Dw.jsx)(Ow.e, {
+          }), (0, km.jsx)(Bm.d, {
             level: 3,
             as: "span",
             className: "NewPlayerDealTag",
-            children: Yw("newPlayerDeal:tag")
+            children: Rm("newPlayerDeal:tag")
           })]
-        }), (0, Dw.jsxs)("div", {
+        }), (0, km.jsxs)("div", {
           className: "NewPlayerDealPackText",
-          children: [(0, Dw.jsx)(Hw.i, {
+          children: [(0, km.jsx)(hm.d, {
             className: "NewPlayerDealPackAmount",
-            amount: tw.gems
-          }), Sw && (0, Dw.jsx)(Ow.e, {
+            amount: lm.gems
+          }), Lm && (0, km.jsx)(Bm.d, {
             level: 2,
             as: "span",
             className: "NewPlayerDealSplit",
-            children: nw
-          }), !Sw && (0, Dw.jsx)("span", {
+            children: Nm
+          }), !Lm && (0, km.jsx)("span", {
             className: "NewPlayerDealSplit",
-            children: nw
+            children: Nm
           })]
-        }), (0, Dw.jsx)(Ww.m, {
+        }), (0, km.jsx)(Pm.h, {
           className: "NewPlayerDealBuy",
-          loading: sw,
-          onClick: Cw,
-          ariaLabel: Yw("newPlayerDeal:buyLabel", {
-            amount: tw.gems.toLocaleString(),
-            price: Mw
+          loading: dm,
+          onClick: Fm,
+          ariaLabel: Rm("newPlayerDeal:buyLabel", {
+            amount: lm.gems.toLocaleString(),
+            price: Im
           }),
-          children: Yw(xw ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
-            price: Mw
+          children: Rm(Um ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: Im
           })
         })]
       })
     }
 
-    function Mw(ww) {
+    function Im(mm) {
       let {
-        view: dw,
-        needsLogin: xw,
-        busy: Kw,
-        highlight: Ww,
-        lit: Sw = !1,
-        limitBelow: Cw = !0,
-        onBuy: Hw
-      } = ww;
+        view: Hm,
+        needsLogin: Um,
+        busy: xm,
+        highlight: Pm,
+        lit: Lm = !1,
+        limitBelow: Fm = !0,
+        onBuy: hm
+      } = mm;
       const {
-        t: bw
-      } = (0, vw.I)();
-      return (0, Dw.jsxs)("div", {
-        className: ow()("NewPlayerDealPacks", dw.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
-        children: [dw.packs.map(((ww, dw) => (0, Dw.jsxs)(sw.Fragment, {
-          children: [dw > 0 && (0, Dw.jsx)("div", {
+        t: bm
+      } = (0, Dm.I)();
+      return (0, km.jsxs)("div", {
+        className: Am()("NewPlayerDealPacks", Hm.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [Hm.packs.map(((mm, Hm) => (0, km.jsxs)(dm.Fragment, {
+          children: [Hm > 0 && (0, km.jsx)("div", {
             className: "NewPlayerDealDivider",
             "aria-hidden": !0,
-            children: (0, Dw.jsx)("i", {})
-          }), (0, Dw.jsx)(tw, {
-            offered: ww,
-            needsLogin: xw,
-            busy: Kw,
-            highlight: Ww === ww.pack.packageId,
-            lit: Sw,
+            children: (0, km.jsx)("i", {})
+          }), (0, km.jsx)(lm, {
+            offered: mm,
+            needsLogin: Um,
+            busy: xm,
+            highlight: Pm === mm.pack.packageId,
+            lit: Lm,
             onBuy: () => {
-              Hw(ww)
+              hm(mm)
             }
           })]
-        }, ww.pack.packageId))), Cw && (0, Dw.jsx)("div", {
+        }, mm.pack.packageId))), Fm && (0, km.jsx)("div", {
           className: "NewPlayerDealUnder",
-          children: (0, Dw.jsx)(Ow.e, {
+          children: (0, km.jsx)(Bm.d, {
             level: 2,
             as: "span",
             className: "NewPlayerDealLimit",
-            children: bw("newPlayerDeal:limit")
+            children: bm("newPlayerDeal:limit")
           })
         })]
       })
     }
   },
-  40042: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => pw,
-      i: () => Uw,
-      j: () => Jw
+  40197: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => tm,
+      h: () => Zm,
+      j: () => Xm
     });
-    xw(40037);
-    var sw = xw(5461),
-      Kw = xw(2073),
-      ow = xw(5454),
-      vw = xw(5528),
-      Ow = xw(5599),
-      Ww = xw(5584),
-      Sw = xw(5499),
-      Cw = xw(1567),
-      Hw = xw(1897),
-      bw = xw(1473),
-      mw = xw(2053),
-      Dw = xw(1943),
-      Yw = xw(4943),
-      tw = xw(5410),
-      Mw = xw(5536),
-      nw = xw(5376),
-      Vw = xw(5383),
-      Iw = xw(5388),
-      Nw = xw(1446);
-    const Pw = new Ow.e(Sw.getBillingClient, Sw.addPurchaseRecordListener);
+    Um(40192);
+    var dm = Um(5421),
+      xm = Um(1972),
+      Am = Um(5409),
+      Dm = Um(5475),
+      Bm = Um(5552),
+      Pm = Um(5537),
+      Lm = Um(5447),
+      Fm = Um(1471),
+      hm = Um(1814),
+      bm = Um(1376),
+      am = Um(1946),
+      km = Um(1844),
+      Rm = Um(4911),
+      lm = Um(5352),
+      Im = Um(5489),
+      Nm = Um(5321),
+      sm = Um(5325),
+      pm = Um(5331),
+      Mm = Um(1361);
+    const Km = new Bm.c(Lm.getBillingClient, Lm.addPurchaseRecordListener);
 
-    function yw(ww, dw) {
-      return (null === ww || !(0, nw.o)(ww)) && ((0, Kw.reportAnalyticsClick)({
+    function Qm(mm, Hm) {
+      return (null === mm || !(0, Nm.l)(mm)) && ((0, xm.reportAnalyticsClick)({
         id: "store.purchase_done",
-        value: `self:${dw.pack.packageId}`
-      }), null !== ww && (0, nw.t)(ww), (0, Mw.v)() || pw(dw.pack.gems), !0)
+        value: `self:${Hm.pack.packageId}`
+      }), null !== mm && (0, Nm.r)(mm), (0, Im.r)() || tm(Hm.pack.gems), !0)
     }
-    const Ew = "newPlayerDeal";
+    const qm = "newPlayerDeal";
 
-    function fw(ww, dw) {
-      const xw = ww.packs[dw];
-      return void 0 === xw ? null : {
-        pkg: xw.package,
-        hostInput: (0, Ww.b)(Ew, null)
+    function cm(mm, Hm) {
+      const Um = mm.packs[Hm];
+      return void 0 === Um ? null : {
+        pkg: Um.package,
+        hostInput: (0, Pm.b)(qm, null)
       }
     }
 
-    function Jw(ww, dw) {
-      const xw = null === (0, Vw.g)() && !dw;
-      (0, Ww.l)(xw ? fw(ww, 0) : null), (0, Ww.l)(xw ? fw(ww, 1) : null)
+    function Xm(mm, Hm) {
+      const Um = null === (0, sm.k)() && !Hm;
+      (0, Pm.i)(Um ? cm(mm, 0) : null), (0, Pm.i)(Um ? cm(mm, 1) : null)
     }
 
-    function pw(ww) {
-      Hw.NotificationProvider.showCustomPopup({
-        body: dw => (0, Nw.jsx)(Tw, {
-          gems: ww,
-          close: dw
+    function tm(mm) {
+      hm.NotificationProvider.showCustomPopup({
+        body: Hm => (0, Mm.jsx)(jm, {
+          gems: mm,
+          close: Hm
         }),
         middleScreenPopupClassName: "NewPlayerDealAddedPopup",
         disableExitButton: !0
       })
     }
 
-    function Tw(ww) {
+    function jm(mm) {
       let {
-        gems: dw,
-        close: xw
-      } = ww;
+        gems: Hm,
+        close: Um
+      } = mm;
       const {
-        t: sw
-      } = (0, Cw.I)();
-      return (0, Nw.jsxs)("div", {
+        t: dm
+      } = (0, Fm.I)();
+      return (0, Mm.jsxs)("div", {
         className: "NewPlayerDealAdded",
-        children: [(0, Nw.jsxs)("div", {
+        children: [(0, Mm.jsxs)("div", {
           className: "NewPlayerDealAddedHead",
-          children: [(0, Nw.jsx)(Dw.b, {
+          children: [(0, Mm.jsx)(km.d, {
             name: "circle-check"
-          }), (0, Nw.jsx)(Yw.i, {
-            amount: dw
-          }), (0, Nw.jsx)("span", {
-            children: sw("newPlayerDeal:added")
+          }), (0, Mm.jsx)(Rm.d, {
+            amount: Hm
+          }), (0, Mm.jsx)("span", {
+            children: dm("newPlayerDeal:added")
           })]
-        }), (0, Nw.jsx)(mw.m, {
+        }), (0, Mm.jsx)(am.h, {
           className: "NewPlayerDealAddedOk",
-          onClick: xw,
-          children: sw("general:ok")
+          onClick: Um,
+          children: dm("general:ok")
         })]
       })
     }
 
-    function Uw(ww) {
-      let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
+    function Zm(mm) {
+      let Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
       const {
-        userContext: xw
-      } = (0, bw.b)(), Kw = (ww, xw) => {
-        dw(), (0, ow.c)(ww, xw, {
+        userContext: Um
+      } = (0, bm.e)(), xm = (mm, Um) => {
+        Hm(), (0, Am.c)(mm, Um, {
           newPlayerDeal: !0
         })
       }, {
-        purchaseUnderWay: Ow,
-        notice: Ww,
-        buy: Cw
-      } = (0, vw.b)(Kw), Hw = (0, Sw.usePageBillingEligible)(xw), mw = (0, Vw.g)(), Dw = null === mw ? !Hw : mw.guest && !xw.isLoggedIn();
+        purchaseUnderWay: Bm,
+        notice: Pm,
+        buy: Fm
+      } = (0, Dm.e)(xm), hm = (0, Lm.usePageBillingEligible)(Um), am = (0, sm.k)(), km = null === am ? !hm : am.guest && !Um.isLoggedIn();
       return {
-        purchaseUnderWay: Ow,
-        notice: Ww,
-        needsLogin: Dw,
-        buyPack: function(dw, ow) {
-          (0, nw.B)("new_player_deal.buy", (0, Iw.b)(dw.arm, ww, ow.pack.packageId)), null === mw ? Cw(function(ww) {
+        purchaseUnderWay: Bm,
+        notice: Pm,
+        needsLogin: km,
+        buyPack: function(Hm, Am) {
+          (0, Nm.z)("new_player_deal.buy", (0, pm.e)(Hm.arm, mm, Am.pack.packageId)), null === am ? Fm(function(mm) {
             return {
-              sku: ww.pack.packageId,
-              tier: ww.tier,
-              amount: ww.pack.gems,
+              sku: mm.pack.packageId,
+              tier: mm.tier,
+              amount: mm.pack.gems,
               bonusPercent: 0,
-              package: ww.package
+              package: mm.package
             }
-          }(ow), null, Ew, {
+          }(Am), null, qm, {
             followPending: !1
-          }).then((ww => {
-            ! function(ww, dw, xw) {
-              const Kw = (0, nw.c)(dw);
-              switch (ww.kind) {
+          }).then((mm => {
+            ! function(mm, Hm, Um) {
+              const xm = (0, Nm.d)(Hm);
+              switch (mm.kind) {
                 case "completed":
-                  yw(Kw, xw);
+                  Qm(xm, Um);
                   break;
                 case "pending":
                 case "blocked":
-                  Pw.followForPage(ww.intentId, (() => {
-                    tw.premiumCurrencyWalletStore.refresh(), yw(Kw, xw)
+                  Km.followForPage(mm.intentId, (() => {
+                    lm.premiumCurrencyWalletStore.refresh(), Qm(xm, Um)
                   }));
                   break;
                 case "unknownPackage":
-                  (0, nw.L)(dw, null);
+                  (0, Nm.G)(Hm, null);
                   break;
                 case "failed":
-                  ww.errorKey === sw.d.newPlayerDealUnavailable && (0, nw.L)(dw, null)
+                  mm.errorKey === dm.d.newPlayerDealUnavailable && (0, Nm.G)(Hm, null)
               }
-            }(ww, xw, ow)
-          })) : Dw ? Kw(ow.pack.packageId, null) : yw((0, nw.c)(xw), ow) && (0, Mw.v)() && (0, Mw.D)({
-            amount: ow.pack.gems,
+            }(mm, Um, Am)
+          })) : km ? xm(Am.pack.packageId, null) : Qm((0, Nm.d)(Um), Am) && (0, Im.r)() && (0, Im.G)({
+            amount: Am.pack.gems,
             bonus: 0,
             bonusTrack: null,
-            tier: ow.tier,
+            tier: Am.tier,
             key: null,
             heldInWallet: 0
           })
@@ -696,7 +696,7 @@ export const modules = {
       }
     }
   },
-  40037: () => {}
+  40192: () => {}
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

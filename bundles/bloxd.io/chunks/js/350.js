@@ -1,196 +1,196 @@
 export const id = 350;
 export const ids = [350];
 export const modules = {
-  44852: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => bw,
-      g: () => Ww,
-      h: () => Cw
+  45128: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => bm,
+      d: () => Pm,
+      h: () => Fm
     });
-    var sw = xw(2831),
-      Kw = xw(1691),
-      ow = xw(44466),
-      vw = xw(44471),
-      Ow = xw(44487);
-    const Ww = new class {
+    var dm = Um(2711),
+      xm = Um(1597),
+      Am = Um(44753),
+      Dm = Um(44758),
+      Bm = Um(44779);
+    const Pm = new class {
       constructor() {
         this.members = new Map
       }
-      apply(ww) {
-        const dw = {
+      apply(mm) {
+        const Hm = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const sw of ww.av) {
-          let ww = this.members.get(sw.Av);
-          if (ww || (ww = {
+        for (const dm of mm.RD) {
+          let mm = this.members.get(dm.lD);
+          if (mm || (mm = {
               name: null,
               settings: {}
-            }, this.members.set(sw.Av, ww), dw.added.push(sw.Av)), null !== sw.jv && (ww.name = sw.jv), null !== sw.hv || sw.qv.length > 0) {
-            const xw = null === sw.hv ? {} : JSON.parse(sw.hv);
-            Object.assign(ww.settings, xw);
-            for (const dw of sw.qv) delete ww.settings[dw], xw[dw] = void 0;
-            dw.settingChanges.push({
-              playerId: sw.Av,
-              settings: xw
+            }, this.members.set(dm.lD, mm), Hm.added.push(dm.lD)), null !== dm.ND && (mm.name = dm.ND), null !== dm.sD || dm.pD.length > 0) {
+            const Um = null === dm.sD ? {} : JSON.parse(dm.sD);
+            Object.assign(mm.settings, Um);
+            for (const Hm of dm.pD) delete mm.settings[Hm], Um[Hm] = void 0;
+            Hm.settingChanges.push({
+              playerId: dm.lD,
+              settings: Um
             })
           }
         }
-        for (const sw of ww.uv) {
-          const ww = this.members.get(sw);
-          var xw;
-          if (ww) this.members.delete(sw), dw.removed.push({
-            playerId: sw,
-            name: null !== (xw = ww.name) && void 0 !== xw ? xw : void 0
+        for (const dm of mm.MD) {
+          const mm = this.members.get(dm);
+          var Um;
+          if (mm) this.members.delete(dm), Hm.removed.push({
+            playerId: dm,
+            name: null !== (Um = mm.name) && void 0 !== Um ? Um : void 0
           })
         }
-        return dw
+        return Hm
       }
-      has(ww) {
-        return this.members.has(ww)
+      has(mm) {
+        return this.members.has(mm)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(ww) {
-        var dw, xw;
-        return null !== (dw = null === (xw = this.members.get(ww)) || void 0 === xw ? void 0 : xw.name) && void 0 !== dw ? dw : void 0
+      getName(mm) {
+        var Hm, Um;
+        return null !== (Hm = null === (Um = this.members.get(mm)) || void 0 === Um ? void 0 : Um.name) && void 0 !== Hm ? Hm : void 0
       }
-      getSettings(ww) {
-        var dw;
-        return null === (dw = this.members.get(ww)) || void 0 === dw ? void 0 : dw.settings
+      getSettings(mm) {
+        var Hm;
+        return null === (Hm = this.members.get(mm)) || void 0 === Hm ? void 0 : Hm.settings
       }
-      getSetting(ww, dw) {
-        var xw;
-        return null === (xw = this.members.get(ww)) || void 0 === xw ? void 0 : xw.settings[dw]
+      getSetting(mm, Hm) {
+        var Um;
+        return null === (Um = this.members.get(mm)) || void 0 === Um ? void 0 : Um.settings[Hm]
       }
       clear() {
         this.members.clear()
       }
     };
-    let Sw = {};
+    let Lm = {};
 
-    function Cw(ww) {
-      return Sw[ww]
+    function Fm(mm) {
+      return Lm[mm]
     }
-    const Hw = new Kw.e;
+    const hm = new xm.d;
 
-    function bw(ww) {
-      return Hw.add(ww)
+    function bm(mm) {
+      return hm.add(mm)
     }
 
-    function mw(ww) {
-      Hw.callEach(ww, "a roster listener")
-    }(0, Ow.l)(ow.Z, (ww => {
-      const dw = (0, vw.d)(ow.Z, ww);
-      if (void 0 === dw) return;
-      const xw = dw.av.some((ww => {
+    function am(mm) {
+      hm.callEach(mm, "a roster listener")
+    }(0, Bm.h)(Am.Z, (mm => {
+      const Hm = (0, Dm.i)(Am.Z, mm);
+      if (void 0 === Hm) return;
+      const Um = Hm.RD.some((mm => {
           let {
-            Av: dw,
-            jv: xw
-          } = ww;
-          return null !== xw && Ww.has(dw) && Ww.getName(dw) !== xw
+            lD: Hm,
+            ND: Um
+          } = mm;
+          return null !== Um && Pm.has(Hm) && Pm.getName(Hm) !== Um
         })),
         {
-          added: Kw,
-          removed: Ow,
-          settingChanges: Sw
-        } = Ww.apply(dw),
-        Cw = new Set;
-      for (const sw of Sw)
-        for (const ww in sw.settings) Cw.add(ww);
-      const Hw = xw || Kw.length > 0 || Ow.length > 0;
-      (Hw || Cw.has("hideNameSeed")) && function() {
-        const ww = new Map;
-        for (const dw of Ww.ids()) {
-          const xw = Ww.getName(dw),
-            sw = Ww.getSetting(dw, "hideNameSeed");
-          void 0 !== xw && void 0 !== sw && null !== sw && ww.set(xw, sw)
+          added: xm,
+          removed: Bm,
+          settingChanges: Lm
+        } = Pm.apply(Hm),
+        Fm = new Set;
+      for (const dm of Lm)
+        for (const mm in dm.settings) Fm.add(mm);
+      const hm = Um || xm.length > 0 || Bm.length > 0;
+      (hm || Fm.has("hideNameSeed")) && function() {
+        const mm = new Map;
+        for (const Hm of Pm.ids()) {
+          const Um = Pm.getName(Hm),
+            dm = Pm.getSetting(Hm, "hideNameSeed");
+          void 0 !== Um && void 0 !== dm && null !== dm && mm.set(Um, dm)
         }
-        sw.d.replaceAll(ww)
-      }(), mw({
+        dm.d.replaceAll(mm)
+      }(), am({
         kind: "roster",
-        members: Hw,
-        settings: Cw
+        members: hm,
+        settings: Fm
       })
-    })), (0, Ow.l)(ow.K, (ww => {
-      const dw = (0, vw.d)(ow.K, ww);
-      if (void 0 !== dw) {
+    })), (0, Bm.h)(Am.P, (mm => {
+      const Hm = (0, Dm.i)(Am.P, mm);
+      if (void 0 !== Hm) {
         for (const {
-            MK: ww,
-            nK: xw,
-            VK: sw
+            mx: mm,
+            Hx: Um,
+            Ux: dm
           }
-          of dw) Sw[ww] = {
-          ...Sw[ww],
-          [xw]: sw
+          of Hm) Lm[mm] = {
+          ...Lm[mm],
+          [Um]: dm
         };
-        mw({
+        am({
           kind: "cosmetics",
-          updates: dw
+          updates: Hm
         })
       }
-    })), (0, Ow.h)((() => {
-      Ww.clear(), Sw = {}, sw.d.clear(), mw({
+    })), (0, Bm.e)((() => {
+      Pm.clear(), Lm = {}, dm.d.clear(), am({
         kind: "reset",
         resume: !1
       })
-    })), (0, Ow.j)((() => {
-      Ww.clear(), mw({
+    })), (0, Bm.g)((() => {
+      Pm.clear(), am({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  55950: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      packetTapSource: () => bw
+  56180: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      packetTapSource: () => bm
     });
-    var sw = xw(2849),
-      Kw = xw(44435),
-      ow = xw(8507),
-      vw = xw(44852),
-      Ow = xw(42468),
-      Ww = xw(14),
-      Sw = (xw(1847), xw(42862), xw(8524));
+    var dm = Um(2727),
+      xm = Um(44727),
+      Am = Um(8555),
+      Dm = Um(45128),
+      Bm = Um(42722),
+      Pm = Um(14),
+      Lm = (Um(1762), Um(43141), Um(8570));
 
-    function Cw(ww) {
-      const dw = ww.host(),
-        xw = [],
-        sw = [NaN, NaN, NaN];
-      let ow = Number.MAX_SAFE_INTEGER,
-        vw = !1;
-      if (null !== dw && void 0 !== dw && dw.isCoreRunning)
-        if (dw.api.readPosition(dw.api.localId, sw)) {
-          vw = dw.chunks.isLoaded(sw[0], sw[1], sw[2]);
-          const ww = dw.api.apiView;
-          ow = Math.max(Math.abs(Kw.u.localVel(ww, 0, 0)), Math.abs(Kw.u.localVel(ww, 0, 1)), Math.abs(Kw.u.localVel(ww, 0, 2))), vw || xw.push("the player's chunk isn't stored")
-        } else xw.push("the local player hasn't spawned");
-      else xw.push("no game session");
-      const Ow = ww.header();
-      let Cw = !0;
-      if (ww.rendererBound()) {
-        var Hw, bw;
-        const ww = null !== (Hw = null === Ow || void 0 === Ow ? void 0 : Ow.firstView) && void 0 !== Hw ? Hw : Sw.pb.NotYet,
-          dw = null !== (bw = null === Ow || void 0 === Ow ? void 0 : Ow.renderPending) && void 0 !== bw ? bw : 0;
-        ww === Sw.pb.NotYet && (Cw = !1, xw.push("the first view hasn't drawn")), 0 !== dw && (Cw = !1, xw.push(`${dw} renderer jobs pending`))
+    function Fm(mm) {
+      const Hm = mm.host(),
+        Um = [],
+        dm = [NaN, NaN, NaN];
+      let Am = Number.MAX_SAFE_INTEGER,
+        Dm = !1;
+      if (null !== Hm && void 0 !== Hm && Hm.isCoreRunning)
+        if (Hm.api.readPosition(Hm.api.localId, dm)) {
+          Dm = Hm.chunks.isLoaded(dm[0], dm[1], dm[2]);
+          const mm = Hm.api.apiView;
+          Am = Math.max(Math.abs(xm.x.localVel(mm, 0, 0)), Math.abs(xm.x.localVel(mm, 0, 1)), Math.abs(xm.x.localVel(mm, 0, 2))), Dm || Um.push("the player's chunk isn't stored")
+        } else Um.push("the local player hasn't spawned");
+      else Um.push("no game session");
+      const Bm = mm.header();
+      let Fm = !0;
+      if (mm.rendererBound()) {
+        var hm, bm;
+        const mm = null !== (hm = null === Bm || void 0 === Bm ? void 0 : Bm.firstView) && void 0 !== hm ? hm : Lm.ib.NotYet,
+          Hm = null !== (bm = null === Bm || void 0 === Bm ? void 0 : Bm.renderPending) && void 0 !== bm ? bm : 0;
+        mm === Lm.ib.NotYet && (Fm = !1, Um.push("the first view hasn't drawn")), 0 !== Hm && (Fm = !1, Um.push(`${Hm} renderer jobs pending`))
       }
-      const mw = vw ? 0 : 1;
+      const am = Dm ? 0 : 1;
       return {
-        gameState: Ww.c.get("gameState"),
-        playerChunkReady: vw,
-        pendingChunks: mw,
+        gameState: Pm.d.get("gameState"),
+        playerChunkReady: Dm,
+        pendingChunks: am,
         pendingByQueue: {
-          playerChunk: mw
+          playerChunk: am
         },
-        sceneReady: Cw,
-        notReady: xw,
-        playerPosition: sw,
-        playerSpeed: ow
+        sceneReady: Fm,
+        notReady: Um,
+        playerPosition: dm,
+        playerSpeed: Am
       }
     }
-    const Hw = [
+    const hm = [
       [0, 0, 0],
       [1, 0, 0],
       [-1, 0, 0],
@@ -200,80 +200,80 @@ export const modules = {
       [0, 0, -1]
     ];
 
-    function bw(ww) {
-      const dw = () => {
-          const ww = (0, Ow.i)();
-          return null !== ww && void 0 !== ww && ww.isCoreRunning ? ww : null
+    function bm(mm) {
+      const Hm = () => {
+          const mm = (0, Bm.h)();
+          return null !== mm && void 0 !== mm && mm.isCoreRunning ? mm : null
         },
-        xw = [0, 0, 0];
+        Um = [0, 0, 0];
       return {
         loadState: () => {
-          const xw = Cw({
-              host: Ow.i,
-              ...ww
+          const Um = Fm({
+              host: Bm.h,
+              ...mm
             }),
-            sw = dw(),
-            [ow, vw, Ww] = xw.playerPosition;
-          let Sw = 0;
-          if (sw && Number.isFinite(ow) && Number.isFinite(vw) && Number.isFinite(Ww))
-            for (const [ww, dw, Ow] of Hw) sw.chunks.isLoaded(ow + ww * Kw.H, vw + dw * Kw.H, Ww + Ow * Kw.H) || Sw++;
-          else Sw = 1;
+            dm = Hm(),
+            [Am, Dm, Pm] = Um.playerPosition;
+          let Lm = 0;
+          if (dm && Number.isFinite(Am) && Number.isFinite(Dm) && Number.isFinite(Pm))
+            for (const [mm, Hm, Bm] of hm) dm.chunks.isLoaded(Am + mm * xm.L, Dm + Hm * xm.L, Pm + Bm * xm.L) || Lm++;
+          else Lm = 1;
           return {
-            ...xw,
-            pendingChunks: Sw,
+            ...Um,
+            pendingChunks: Lm,
             pendingByQueue: {
-              ...xw.pendingByQueue,
-              toRequest: Sw,
+              ...Um.pendingByQueue,
+              toRequest: Lm,
               pending: 0
             }
           }
         },
         ticksRun: () => {
-          var dw, xw;
-          return null !== (dw = null === (xw = ww.header()) || void 0 === xw ? void 0 : xw.tickIndex) && void 0 !== dw ? dw : null
+          var Hm, Um;
+          return null !== (Hm = null === (Um = mm.header()) || void 0 === Um ? void 0 : Um.tickIndex) && void 0 !== Hm ? Hm : null
         },
         pose: () => {
-          const ww = dw();
-          if (null === ww || void 0 === ww || !ww.api.readPosition(ww.api.localId, xw)) return null;
-          const sw = ww.api.apiView;
+          const mm = Hm();
+          if (null === mm || void 0 === mm || !mm.api.readPosition(mm.api.localId, Um)) return null;
+          const dm = mm.api.apiView;
           return {
-            p: [xw[0], xw[1], xw[2]],
-            h: Kw.u.heading(sw, 0),
-            pi: Kw.u.pitch(sw, 0)
+            p: [Um[0], Um[1], Um[2]],
+            h: xm.x.heading(dm, 0),
+            pi: xm.x.pitch(dm, 0)
           }
         },
         eye: () => {
-          const ww = dw();
-          if (!ww) return null;
-          const xw = ww.api.apiView;
-          return [Kw.u.Vdw(xw, 0, 0), Kw.u.Vdw(xw, 0, 1), Kw.u.Vdw(xw, 0, 2)]
+          const mm = Hm();
+          if (!mm) return null;
+          const Um = mm.api.apiView;
+          return [xm.x.aHm(Um, 0, 0), xm.x.aHm(Um, 0, 1), xm.x.aHm(Um, 0, 2)]
         },
-        look: ww => {
-          const xw = dw();
-          return !!xw && (xw.clientApi.turnCamera([ww[0], ww[1], ww[2]], 0), !0)
+        look: mm => {
+          const Um = Hm();
+          return !!Um && (Um.clientApi.turnCamera([mm[0], mm[1], mm[2]], 0), !0)
         },
-        move: ww => {
-          var xw;
-          const sw = dw();
-          return null !== (xw = null === sw || void 0 === sw ? void 0 : sw.padMove(ww.x, ww.y, ww.speed, ww.headingOffset, ww.padBits, 0)) && void 0 !== xw && xw
+        move: mm => {
+          var Um;
+          const dm = Hm();
+          return null !== (Um = null === dm || void 0 === dm ? void 0 : dm.padMove(mm.x, mm.y, mm.speed, mm.headingOffset, mm.padBits, 0)) && void 0 !== Um && Um
         },
-        blockAt: (ww, xw, sw) => {
-          const Kw = dw();
-          return Kw ? Kw.chunks.eW(ww, xw, sw) : null
+        blockAt: (mm, Um, dm) => {
+          const xm = Hm();
+          return xm ? xm.chunks.XP(mm, Um, dm) : null
         },
-        roomPlayers: () => vw.g.ids().length,
+        roomPlayers: () => Dm.d.ids().length,
         otherPlayerNames: () => {
-          var ww;
-          const xw = null === (ww = dw()) || void 0 === ww ? void 0 : ww.api.localId;
-          return vw.g.ids().filter((ww => +ww !== xw)).map((ww => vw.g.getName(ww))).filter((ww => !!ww))
+          var mm;
+          const Um = null === (mm = Hm()) || void 0 === mm ? void 0 : mm.api.localId;
+          return Dm.d.ids().filter((mm => +mm !== Um)).map((mm => Dm.d.getName(mm))).filter((mm => !!mm))
         },
-        clientOption: ww => sw.c.values[ww],
-        onTicks: ww => (0, ow.C)((dw => {
-          dw > 0 && ww()
+        clientOption: mm => dm.c.values[mm],
+        onTicks: mm => (0, Am.A)((Hm => {
+          Hm > 0 && mm()
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

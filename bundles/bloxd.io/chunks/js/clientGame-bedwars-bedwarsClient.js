@@ -1,44 +1,44 @@
 export const id = 10;
 export const ids = [10];
 export const modules = {
-  65663: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      default: () => ow
+  66099: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      default: () => Am
     });
-    var sw = xw(65670),
-      Kw = xw(65672);
-    const ow = function(ww, dw, xw) {
-      let ow;
-      const vw = new Kw.d({
+    var dm = Um(66106),
+      xm = Um(66113);
+    const Am = function(mm, Hm, Um) {
+      let Am;
+      const Dm = new xm.b({
         wallet: !0,
         mapImageDir: "bedwars",
-        boardTitleKey: `mode_${null!==xw&&void 0!==xw?xw:"4v4v4v4"}`,
+        boardTitleKey: `mode_${null!==Um&&void 0!==Um?Um:"4v4v4v4"}`,
         noTierLossKey: "nothingLost",
         matchEvents: !1
       });
       return {
         plugins: {
-          placeAgainstBeds: (0, sw.b)()
+          placeAgainstBeds: (0, dm.b)()
         },
-        onCreate: ww => {
-          ow = ww, vw.open(ow)
+        onCreate: mm => {
+          Am = mm, Dm.open(Am)
         },
         onClose: () => {
-          vw.close()
+          Dm.close()
         },
-        onReceivedMessageFromServer: (ww, dw) => {
-          vw.qb(ww, dw)
+        onReceivedMessageFromServer: (mm, Hm) => {
+          Dm.ab(mm, Hm)
         },
-        onPlayerAltAction: (ww, dw, xw, sw, Kw, vw) => {
-          ((ww, dw) => {
-            if (!dw || "Mesh" !== ow.getEntityType(dw)) return;
-            const xw = ow.getEntityName(dw);
-            "Upgrades" === xw ? ow.openShop(ww, !1, "Upgrades") : "Items" === xw && ow.openShop(ww, !1, "Recommended")
-          })(ww, vw)
+        onPlayerAltAction: (mm, Hm, Um, dm, xm, Dm) => {
+          ((mm, Hm) => {
+            if (!Hm || "Mesh" !== Am.getEntityType(Hm)) return;
+            const Um = Am.getEntityName(Hm);
+            "Upgrades" === Um ? Am.openShop(mm, !1, "Upgrades") : "Items" === Um && Am.openShop(mm, !1, "Recommended")
+          })(mm, Dm)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

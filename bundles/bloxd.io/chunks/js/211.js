@@ -1,280 +1,280 @@
 export const id = 211;
 export const ids = [211];
 export const modules = {
-  11044: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Mw,
-      g: () => yw,
-      j: () => nw,
-      n: () => Pw
+  11135: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => Im,
+      d: () => Qm,
+      f: () => Nm,
+      i: () => Km
     });
-    var sw = xw(66),
-      Kw = xw(11049),
-      ow = xw(7419),
-      vw = xw(1912),
-      Ow = xw(5756),
-      Ww = xw(1412),
-      Sw = xw.n(Ww),
-      Cw = xw(14),
-      Hw = xw(2303),
-      bw = xw(1897),
-      mw = xw(2579),
-      Dw = xw(11041),
-      Yw = xw(11070),
-      tw = xw(1446);
+    var dm = Um(50),
+      xm = Um(11142),
+      Am = Um(7428),
+      Dm = Um(1822),
+      Bm = Um(5755),
+      Pm = Um(1319),
+      Lm = Um.n(Pm),
+      Fm = Um(14),
+      hm = Um(2179),
+      bm = Um(1814),
+      am = Um(2438),
+      km = Um(11131),
+      Rm = Um(11155),
+      lm = Um(1361);
 
-    function Mw(ww) {
+    function Im(mm) {
       let {
-        label: dw,
-        onClick: xw,
-        checked: sw,
-        circleInfoText: Kw,
-        className: Ow,
-        disabled: Ww,
-        note: Cw
-      } = ww;
-      return (0, tw.jsxs)("div", {
-        "aria-disabled": Ww || void 0,
+        label: Hm,
+        onClick: Um,
+        checked: dm,
+        circleInfoText: xm,
+        className: Bm,
+        disabled: Pm,
+        note: Fm
+      } = mm;
+      return (0, lm.jsxs)("div", {
+        "aria-disabled": Pm || void 0,
         "data-pad-focusable": !0,
-        className: Sw()("SettingBox CheckboxContainer", {
-          [Ow]: Ow,
-          SettingBoxDisabled: Ww
+        className: Lm()("SettingBox CheckboxContainer", {
+          [Bm]: Bm,
+          SettingBoxDisabled: Pm
         }),
         onClick: () => {
-          Ww || xw(!sw)
+          Pm || Um(!dm)
         },
-        children: [(0, tw.jsxs)("div", {
+        children: [(0, lm.jsxs)("div", {
           className: "CheckboxInputAndText",
-          children: [(0, tw.jsx)("label", {
+          children: [(0, lm.jsx)("label", {
             className: "CheckboxClickableLabel",
-            children: (0, tw.jsx)(ow.e, {
+            children: (0, lm.jsx)(Am.b, {
               className: "SettingsCheckbox",
-              checked: sw,
-              disabled: Ww,
+              checked: dm,
+              disabled: Pm,
               onChange: () => {}
             })
-          }), (0, tw.jsxs)("div", {
+          }), (0, lm.jsxs)("div", {
             className: "CheckboxText",
-            children: [dw, Kw && (0, tw.jsx)("span", {
-              onClick: ww => ww.stopPropagation(),
-              children: (0, tw.jsx)(vw.e, {
+            children: [Hm, xm && (0, lm.jsx)("span", {
+              onClick: mm => mm.stopPropagation(),
+              children: (0, lm.jsx)(Dm.c, {
                 className: "SettingsTextInputCircleInfo",
-                hoverInfo: Kw
+                hoverInfo: xm
               })
             })]
           })]
-        }), Cw && (0, tw.jsx)("div", {
+        }), Fm && (0, lm.jsx)("div", {
           className: "SettingNote",
-          children: Cw
+          children: Fm
         })]
       })
     }
 
-    function nw(ww) {
+    function Nm(mm) {
       let {
-        name: dw,
-        onChange: xw,
-        min: Kw,
-        max: ow,
-        step: Ow,
-        initValue: Ww,
-        circleInfoText: Cw,
-        format: Hw,
-        formatLabel: bw = Hw,
-        className: mw,
-        padStep: Dw,
-        disabled: Yw = !1,
-        selectableMax: Mw,
-        cappedNote: nw,
-        cappedNoteOnPush: Vw = !1,
-        note: Iw,
-        onChangeComplete: Pw,
-        labelAction: yw
-      } = ww;
-      const [Ew, fw] = (0, sw.useState)(Ww), Jw = (0, sw.useRef)(Ww), [pw, Tw] = (0, sw.useState)(!1);
-      (0, sw.useEffect)((() => {
-        Ww !== Jw.current && Tw(!1), Jw.current = Ww, fw(Ww)
-      }), [Ww]), (0, sw.useEffect)((() => {
-        Tw(!1)
-      }), [Mw]);
-      const Uw = void 0 !== Mw && Mw < ow,
-        iw = Uw ? {
-          "--slider-selectable": (Mw - Kw) / (ow - Kw)
+        name: Hm,
+        onChange: Um,
+        min: xm,
+        max: Am,
+        step: Bm,
+        initValue: Pm,
+        circleInfoText: Fm,
+        format: hm,
+        formatLabel: bm = hm,
+        className: am,
+        padStep: km,
+        disabled: Rm = !1,
+        selectableMax: Im,
+        cappedNote: Nm,
+        cappedNoteOnPush: sm = !1,
+        note: pm,
+        onChangeComplete: Km,
+        labelAction: Qm
+      } = mm;
+      const [qm, cm] = (0, dm.useState)(Pm), Xm = (0, dm.useRef)(Pm), [tm, jm] = (0, dm.useState)(!1);
+      (0, dm.useEffect)((() => {
+        Pm !== Xm.current && jm(!1), Xm.current = Pm, cm(Pm)
+      }), [Pm]), (0, dm.useEffect)((() => {
+        jm(!1)
+      }), [Im]);
+      const Zm = void 0 !== Im && Im < Am,
+        Cm = Zm ? {
+          "--slider-selectable": (Im - xm) / (Am - xm)
         } : void 0,
-        aw = Uw && nw && (!Vw || pw) ? nw : Iw,
-        Aw = (0, tw.jsxs)("div", {
+        nm = Zm && Nm && (!sm || tm) ? Nm : pm,
+        om = (0, lm.jsxs)("div", {
           className: "SliderText",
-          children: [`${dw}: ${bw?bw(Ew):Ew}`, Cw && (0, tw.jsx)(vw.e, {
+          children: [`${Hm}: ${bm?bm(qm):qm}`, Fm && (0, lm.jsx)(Dm.c, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: Cw
+            hoverInfo: Fm
           })]
         });
-      return (0, tw.jsxs)("div", {
-        className: Sw()("SettingBox SettingsSliderDiv", {
-          [mw]: mw,
-          SettingBoxDisabled: Yw,
-          SliderCapped: Uw
+      return (0, lm.jsxs)("div", {
+        className: Lm()("SettingBox SettingsSliderDiv", {
+          [am]: am,
+          SettingBoxDisabled: Rm,
+          SliderCapped: Zm
         }),
-        style: iw,
-        children: [void 0 === yw && Aw, void 0 !== yw && (0, tw.jsxs)("div", {
+        style: Cm,
+        children: [void 0 === Qm && om, void 0 !== Qm && (0, lm.jsxs)("div", {
           className: "SliderHeader",
-          children: [Aw, yw]
-        }), (0, tw.jsx)("div", {
+          children: [om, Qm]
+        }), (0, lm.jsx)("div", {
           className: "SliderDiv",
-          children: (0, tw.jsx)(Nw, {
-            value: Ew,
-            min: Kw,
-            max: ow,
-            step: Ow,
-            onChange: ww => {
-              if (Uw && ww > Mw && Tw(!0), Uw && ww >= Mw && Ew === Mw) return;
-              const dw = Uw ? Math.min(ww, Mw) : ww;
-              Uw && dw < Mw && Tw(!1), Jw.current = dw, fw(dw), xw(dw)
+          children: (0, lm.jsx)(Mm, {
+            value: qm,
+            min: xm,
+            max: Am,
+            step: Bm,
+            onChange: mm => {
+              if (Zm && mm > Im && jm(!0), Zm && mm >= Im && qm === Im) return;
+              const Hm = Zm ? Math.min(mm, Im) : mm;
+              Zm && Hm < Im && jm(!1), Xm.current = Hm, cm(Hm), Um(Hm)
             },
-            onChangeComplete: Pw && (() => {
-              Pw(Jw.current)
+            onChangeComplete: Km && (() => {
+              Km(Xm.current)
             }),
-            format: Hw,
-            padStep: Dw,
-            disabled: Yw
+            format: hm,
+            padStep: km,
+            disabled: Rm
           })
-        }), aw && (0, tw.jsx)("div", {
+        }), nm && (0, lm.jsx)("div", {
           className: "SettingNote",
-          children: aw
+          children: nm
         })]
       })
     }
-    const Vw = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+    const sm = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
 
-    function Iw(ww) {
-      var dw;
-      return (null !== (dw = String(ww).split(".")[1]) && void 0 !== dw ? dw : "").length
+    function pm(mm) {
+      var Hm;
+      return (null !== (Hm = String(mm).split(".")[1]) && void 0 !== Hm ? Hm : "").length
     }
 
-    function Nw(ww) {
+    function Mm(mm) {
       let {
-        value: dw,
-        min: xw,
-        max: ow,
-        step: vw,
-        onChange: Ow,
-        orientation: Ww,
-        reverse: Sw,
-        setIsChanging: Cw,
-        tooltip: Hw,
-        labels: bw,
-        handleLabel: mw,
-        format: Mw,
-        onChangeStart: nw,
-        onChangeComplete: Nw,
-        padStep: Pw,
-        disabled: yw = !1
-      } = ww;
-      const Ew = (0, sw.useRef)(null),
-        fw = (0, sw.useRef)(null);
-      (0, sw.useLayoutEffect)((() => {
-        var ww, dw, xw;
-        const sw = null !== (ww = null === (dw = Ew.current) || void 0 === dw ? void 0 : dw.querySelector(".rangeslider")) && void 0 !== ww ? ww : null;
-        null === sw || void 0 === sw || sw.setAttribute("data-pad-slider", ""), null === sw || void 0 === sw || sw.setAttribute("data-pad-focusable", ""), null === sw || void 0 === sw || null === (xw = sw.querySelector(".rangeslider__handle")) || void 0 === xw || xw.setAttribute("data-pad-slider-handle", ""), fw.current = sw
-      }), []), (0, sw.useLayoutEffect)((() => {
-        var ww, dw;
-        yw ? null === (ww = fw.current) || void 0 === ww || ww.setAttribute("aria-disabled", "true") : null === (dw = fw.current) || void 0 === dw || dw.removeAttribute("aria-disabled")
-      }), [yw]);
-      const Jw = Math.max(Iw(vw), Iw(xw)),
-        pw = ww => {
-          if (ww >= ow) return ow;
-          if (ww <= xw) return xw;
-          const dw = Number((Math.round((ww - xw) / vw) * vw + xw).toFixed(Jw));
-          return Math.min(ow, Math.max(xw, dw))
+        value: Hm,
+        min: Um,
+        max: Am,
+        step: Dm,
+        onChange: Bm,
+        orientation: Pm,
+        reverse: Lm,
+        setIsChanging: Fm,
+        tooltip: hm,
+        labels: bm,
+        handleLabel: am,
+        format: Im,
+        onChangeStart: Nm,
+        onChangeComplete: Mm,
+        padStep: Km,
+        disabled: Qm = !1
+      } = mm;
+      const qm = (0, dm.useRef)(null),
+        cm = (0, dm.useRef)(null);
+      (0, dm.useLayoutEffect)((() => {
+        var mm, Hm, Um;
+        const dm = null !== (mm = null === (Hm = qm.current) || void 0 === Hm ? void 0 : Hm.querySelector(".rangeslider")) && void 0 !== mm ? mm : null;
+        null === dm || void 0 === dm || dm.setAttribute("data-pad-slider", ""), null === dm || void 0 === dm || dm.setAttribute("data-pad-focusable", ""), null === dm || void 0 === dm || null === (Um = dm.querySelector(".rangeslider__handle")) || void 0 === Um || Um.setAttribute("data-pad-slider-handle", ""), cm.current = dm
+      }), []), (0, dm.useLayoutEffect)((() => {
+        var mm, Hm;
+        Qm ? null === (mm = cm.current) || void 0 === mm || mm.setAttribute("aria-disabled", "true") : null === (Hm = cm.current) || void 0 === Hm || Hm.removeAttribute("aria-disabled")
+      }), [Qm]);
+      const Xm = Math.max(pm(Dm), pm(Um)),
+        tm = mm => {
+          if (mm >= Am) return Am;
+          if (mm <= Um) return Um;
+          const Hm = Number((Math.round((mm - Um) / Dm) * Dm + Um).toFixed(Xm));
+          return Math.min(Am, Math.max(Um, Hm))
         },
-        Tw = (0, sw.useRef)(Nw);
-      Tw.current = Nw, (0, sw.useEffect)((() => {
-        const ww = Ew.current;
-        if (!ww) return;
-        const dw = ww => {
-          var dw;
-          Vw.has(ww.key) && (null === (dw = Tw.current) || void 0 === dw || dw.call(Tw))
+        jm = (0, dm.useRef)(Mm);
+      jm.current = Mm, (0, dm.useEffect)((() => {
+        const mm = qm.current;
+        if (!mm) return;
+        const Hm = mm => {
+          var Hm;
+          sm.has(mm.key) && (null === (Hm = jm.current) || void 0 === Hm || Hm.call(jm))
         };
-        return ww.addEventListener("keyup", dw), () => {
-          ww.removeEventListener("keyup", dw)
+        return mm.addEventListener("keyup", Hm), () => {
+          mm.removeEventListener("keyup", Hm)
         }
       }), []);
-      const Uw = (0, sw.useRef)(null),
-        iw = (0, sw.useRef)((() => {}));
-      iw.current = () => {
-        null === Cw || void 0 === Cw || Cw(!1), null === Nw || void 0 === Nw || Nw()
-      }, (0, sw.useLayoutEffect)((() => {
-        const ww = Uw.current,
-          dw = Ew.current;
-        let xw = !1;
-        const sw = () => {
-            ww.state.active && ww.handleEnd()
+      const Zm = (0, dm.useRef)(null),
+        Cm = (0, dm.useRef)((() => {}));
+      Cm.current = () => {
+        null === Fm || void 0 === Fm || Fm(!1), null === Mm || void 0 === Mm || Mm()
+      }, (0, dm.useLayoutEffect)((() => {
+        const mm = Zm.current,
+          Hm = qm.current;
+        let Um = !1;
+        const dm = () => {
+            mm.state.active && mm.handleEnd()
           },
-          Kw = ww => {
-            xw = Array.from(ww.touches).some((ww => ww.target instanceof Node && dw.contains(ww.target))), "touchcancel" !== ww.type || xw || sw()
+          xm = mm => {
+            Um = Array.from(mm.touches).some((mm => mm.target instanceof Node && Hm.contains(mm.target))), "touchcancel" !== mm.type || Um || dm()
           },
-          ow = () => {
-            xw || document.hasFocus() || sw()
+          Am = () => {
+            Um || document.hasFocus() || dm()
           },
-          vw = ww => {
-            xw || ww.buttons !== 1 << [0, 2, 1][ww.button] || sw()
+          Dm = mm => {
+            Um || mm.buttons !== 1 << [0, 2, 1][mm.button] || dm()
           };
-        return dw.addEventListener("touchstart", Kw, !0), dw.addEventListener("touchend", Kw, !0), dw.addEventListener("touchcancel", Kw, !0), window.addEventListener("blur", ow), document.addEventListener("mousedown", vw, !0), () => {
-          dw.removeEventListener("touchstart", Kw, !0), dw.removeEventListener("touchend", Kw, !0), dw.removeEventListener("touchcancel", Kw, !0), window.removeEventListener("blur", ow), document.removeEventListener("mousedown", vw, !0), document.removeEventListener("mousemove", ww.handleDrag), document.removeEventListener("mouseup", ww.handleEnd), ww.state.active && iw.current()
+        return Hm.addEventListener("touchstart", xm, !0), Hm.addEventListener("touchend", xm, !0), Hm.addEventListener("touchcancel", xm, !0), window.addEventListener("blur", Am), document.addEventListener("mousedown", Dm, !0), () => {
+          Hm.removeEventListener("touchstart", xm, !0), Hm.removeEventListener("touchend", xm, !0), Hm.removeEventListener("touchcancel", xm, !0), window.removeEventListener("blur", Am), document.removeEventListener("mousedown", Dm, !0), document.removeEventListener("mousemove", mm.handleDrag), document.removeEventListener("mouseup", mm.handleEnd), mm.state.active && Cm.current()
         }
       }), []);
-      const aw = (0, sw.useRef)(!1);
-      return (0, Dw.e)(fw, {
-        adjust: ww => {
-          if (yw) return;
-          const sw = null !== Pw && void 0 !== Pw ? Pw : Math.max(vw, Math.round((ow - xw) / 20 / vw) * vw),
-            Kw = pw(dw + ww * sw * (Sw ? -1 : 1));
-          Kw !== dw && (null === nw || void 0 === nw || nw(), Ow(Kw), null === Nw || void 0 === Nw || Nw())
+      const nm = (0, dm.useRef)(!1);
+      return (0, km.f)(cm, {
+        adjust: mm => {
+          if (Qm) return;
+          const dm = null !== Km && void 0 !== Km ? Km : Math.max(Dm, Math.round((Am - Um) / 20 / Dm) * Dm),
+            xm = tm(Hm + mm * dm * (Lm ? -1 : 1));
+          xm !== Hm && (null === Nm || void 0 === Nm || Nm(), Bm(xm), null === Mm || void 0 === Mm || Mm())
         },
-        setFraction: ww => {
-          if (yw) return;
-          const sw = pw(xw + (Sw ? 1 - ww : ww) * (ow - xw));
-          sw !== dw && (aw.current || (aw.current = !0, null === nw || void 0 === nw || nw()), Ow(sw))
+        setFraction: mm => {
+          if (Qm) return;
+          const dm = tm(Um + (Lm ? 1 - mm : mm) * (Am - Um));
+          dm !== Hm && (nm.current || (nm.current = !0, null === Nm || void 0 === Nm || Nm()), Bm(dm))
         },
         endDrag: () => {
-          aw.current && (aw.current = !1, null === Nw || void 0 === Nw || Nw())
+          nm.current && (nm.current = !1, null === Mm || void 0 === Mm || Mm())
         }
-      }), (0, tw.jsx)("div", {
-        ref: Ew,
+      }), (0, lm.jsx)("div", {
+        ref: qm,
         style: {
           display: "contents"
         },
-        ...Yw.c,
-        children: (0, tw.jsx)(Kw.e, {
-          ref: Uw,
-          value: dw,
-          min: xw,
-          max: ow,
-          step: vw,
-          onChange: (ww, dw) => {
-            if ("keydown" !== dw.type) {
-              if ("mousemove" === dw.type && 0 === dw.buttons) return void Uw.current.handleEnd();
-              if (Uw.current.state.limit <= 0) return
+        ...Rm.e,
+        children: (0, lm.jsx)(xm.b, {
+          ref: Zm,
+          value: Hm,
+          min: Um,
+          max: Am,
+          step: Dm,
+          onChange: (mm, Hm) => {
+            if ("keydown" !== Hm.type) {
+              if ("mousemove" === Hm.type && 0 === Hm.buttons) return void Zm.current.handleEnd();
+              if (Zm.current.state.limit <= 0) return
             }
-            Ow(pw(ww))
+            Bm(tm(mm))
           },
-          orientation: Ww,
-          reverse: Sw,
-          tooltip: Hw,
-          labels: bw,
-          handleLabel: mw,
-          format: Mw,
+          orientation: Pm,
+          reverse: Lm,
+          tooltip: hm,
+          labels: bm,
+          handleLabel: am,
+          format: Im,
           onChangeStart: () => {
-            null === nw || void 0 === nw || nw(), null === Cw || void 0 === Cw || Cw(!0)
+            null === Nm || void 0 === Nm || Nm(), null === Fm || void 0 === Fm || Fm(!0)
           },
           onChangeComplete: () => {
-            iw.current()
+            Cm.current()
           }
         })
       })
     }
-    async function Pw() {
-      const ww = bw.NotificationProvider.showPromptPopup({
+    async function Km() {
+      const mm = bm.NotificationProvider.showPromptPopup({
         title: "settingsMenu:reloadPagePopupTitle",
         subtitle: "settingsMenu:reloadPagePopupSubtitle",
         confirmText: "settingsMenu:reloadPagePopupConfirm",
@@ -282,473 +282,473 @@ export const modules = {
         cancelText: "general:cancel",
         cancelTooltip: "",
         unlockPointerKey: "reloadToApplyPopup",
-        padStartsOn: "inGame" !== Cw.c.get("gameState") || (0, Hw.q)() ? "confirm" : "cancel"
+        padStartsOn: "inGame" !== Fm.d.get("gameState") || (0, hm.o)() ? "confirm" : "cancel"
       });
-      !0 === await ww.getResult() && (0, mw.reloadBloxd)()
+      !0 === await mm.getResult() && (0, am.reloadBloxd)()
     }
 
-    function yw(ww) {
+    function Qm(mm) {
       let {
-        label: dw,
-        options: xw,
-        value: sw,
-        onChange: Kw,
-        circleInfoText: ow,
-        note: Ww
-      } = ww;
-      return (0, tw.jsxs)("div", {
+        label: Hm,
+        options: Um,
+        value: dm,
+        onChange: xm,
+        circleInfoText: Am,
+        note: Pm
+      } = mm;
+      return (0, lm.jsxs)("div", {
         className: "SettingBox SegmentedSettingRow",
-        children: [(0, tw.jsxs)("div", {
+        children: [(0, lm.jsxs)("div", {
           className: "SliderText",
-          children: [dw, ow && (0, tw.jsx)(vw.e, {
+          children: [Hm, Am && (0, lm.jsx)(Dm.c, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: ow
+            hoverInfo: Am
           })]
-        }), (0, tw.jsx)(Ow.b, {
-          ariaLabel: dw,
-          options: xw,
-          value: sw,
-          onChange: Kw
-        }), Ww && (0, tw.jsx)("div", {
+        }), (0, lm.jsx)(Bm.e, {
+          ariaLabel: Hm,
+          options: Um,
+          value: dm,
+          onChange: xm
+        }), Pm && (0, lm.jsx)("div", {
           className: "SettingNote",
-          children: Ww
+          children: Pm
         })]
       })
     }
   },
-  11032: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      default: () => sd
+  11124: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      default: () => dH
     });
-    var sw = xw(1412),
-      Kw = xw.n(sw),
-      ow = xw(7883),
-      vw = xw(66),
-      Ow = xw(2138),
-      Ww = xw(10936),
-      Sw = xw(801),
-      Cw = xw(161),
-      Hw = xw(2168),
-      bw = xw(2059),
-      mw = xw(2125),
-      Dw = xw(2053),
-      Yw = xw(1912),
-      tw = xw(2262),
-      Mw = xw(3440),
-      nw = xw(3994),
-      Vw = xw(7656),
-      Iw = xw(1473),
-      Nw = xw(2100),
-      Pw = xw(106),
-      yw = xw(1567);
-    const Ew = xw.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
-    var fw = xw(1943),
-      Jw = xw(1897),
-      pw = xw(7937),
-      Tw = xw(10930),
-      Uw = xw(1446);
-    const iw = (0, vw.lazy)((() => Promise.all([xw.e(155), xw.e(106), xw.e(202), xw.e(203), xw.e(162), xw.e(714)]).then((() => xw(10958))).then((ww => ({
-      default: ww.ShaderPackPublishForm
+    var dm = Um(1319),
+      xm = Um.n(dm),
+      Am = Um(7897),
+      Dm = Um(50),
+      Bm = Um(2008),
+      Pm = Um(11013),
+      Lm = Um(780),
+      Fm = Um(151),
+      hm = Um(2036),
+      bm = Um(1957),
+      am = Um(1997),
+      km = Um(1946),
+      Rm = Um(1822),
+      lm = Um(2142),
+      Im = Um(3420),
+      Nm = Um(3960),
+      sm = Um(7679),
+      pm = Um(1376),
+      Mm = Um(1988),
+      Km = Um(92),
+      Qm = Um(1471);
+    const qm = Um.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
+    var cm = Um(1844),
+      Xm = Um(1814),
+      tm = Um(7951),
+      jm = Um(11010),
+      Zm = Um(1361);
+    const Cm = (0, Dm.lazy)((() => Promise.all([Um.e(155), Um.e(106), Um.e(202), Um.e(203), Um.e(162), Um.e(714)]).then((() => Um(11042))).then((mm => ({
+      default: mm.ShaderPackPublishForm
     })))));
 
-    function aw(ww) {
+    function nm(mm) {
       let {
-        details: dw,
-        owner: xw,
-        onChanged: sw
-      } = ww;
+        details: Hm,
+        owner: Um,
+        onChanged: dm
+      } = mm;
       const {
-        t: ow
-      } = (0, yw.I)(), Ow = (0, mw.useNavigatePreserveSearch)(), {
-        userContext: Sw
-      } = (0, Iw.b)(), [Cw, Hw] = (0, vw.useState)(!1), [Yw, tw] = (0, vw.useState)(null), [Mw, nw] = (0, vw.useState)(!1), {
-        packId: Vw,
-        name: Pw,
-        description: Ew,
-        live: aw
-      } = dw;
-      async function Aw(ww) {
-        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sw;
-        Hw(!0), tw(null);
+        t: Am
+      } = (0, Qm.I)(), Bm = (0, am.useNavigatePreserveSearch)(), {
+        userContext: Lm
+      } = (0, pm.e)(), [Fm, hm] = (0, Dm.useState)(!1), [Rm, lm] = (0, Dm.useState)(null), [Im, Nm] = (0, Dm.useState)(!1), {
+        packId: sm,
+        name: Km,
+        description: qm,
+        live: nm
+      } = Hm;
+      async function om(mm) {
+        let Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dm;
+        hm(!0), lm(null);
         try {
-          await ww(), dw()
-        } catch (xw) {
-          console.error("Failed to change a shader pack", xw), tw((0, Tw.x)(xw, ow, "shaderPackListing:ownerActionFailed"))
+          await mm(), Hm()
+        } catch (Um) {
+          console.error("Failed to change a shader pack", Um), lm((0, jm.t)(Um, Am, "shaderPackListing:ownerActionFailed"))
         } finally {
-          Hw(!1)
+          hm(!1)
         }
       }
-      const jw = (0, Tw.q)(Sw);
-      return (0, Uw.jsxs)("section", {
+      const zm = (0, jm.n)(Lm);
+      return (0, Zm.jsxs)("section", {
         className: "ShaderPackOwnerPanel",
-        children: [(0, Uw.jsx)("h2", {
+        children: [(0, Zm.jsx)("h2", {
           className: "ShaderPackSectionTitle",
-          children: ow("general:manage")
-        }), (0, Tw.R)(xw, !(null === aw || void 0 === aw || !aw.renderId), Date.now(), ow).map((ww => (0, Uw.jsxs)("div", {
-          className: Kw()("ShaderPackOwnerNotice", {
-            Warning: "warning" === ww.tone
+          children: Am("general:manage")
+        }), (0, jm.L)(Um, !(null === nm || void 0 === nm || !nm.renderId), Date.now(), Am).map((mm => (0, Zm.jsxs)("div", {
+          className: xm()("ShaderPackOwnerNotice", {
+            Warning: "warning" === mm.tone
           }),
-          children: [(0, Uw.jsx)(fw.b, {
-            name: "warning" === ww.tone ? "triangle-exclamation" : "circle-info"
-          }), (0, Uw.jsxs)("div", {
-            children: [ww.text, ww.detail && (0, Uw.jsx)("pre", {
+          children: [(0, Zm.jsx)(cm.d, {
+            name: "warning" === mm.tone ? "triangle-exclamation" : "circle-info"
+          }), (0, Zm.jsxs)("div", {
+            children: [mm.text, mm.detail && (0, Zm.jsx)("pre", {
               className: "ShaderPackOwnerNoticeDetail",
-              children: ww.detail
+              children: mm.detail
             })]
           })]
-        }, ww.text))), dw.ban && (0, Uw.jsxs)("div", {
+        }, mm.text))), Hm.ban && (0, Zm.jsxs)("div", {
           className: "ShaderPackOwnerNotice Warning",
-          children: [(0, Uw.jsx)(fw.b, {
+          children: [(0, Zm.jsx)(cm.d, {
             name: "ban"
-          }), (0, Uw.jsxs)("div", {
-            children: ["Banned by ", dw.ban.byName, " on ", new Date(dw.ban.at).toLocaleString()]
+          }), (0, Zm.jsxs)("div", {
+            children: ["Banned by ", Hm.ban.byName, " on ", new Date(Hm.ban.at).toLocaleString()]
           })]
-        }), Yw && (0, Uw.jsx)("div", {
+        }), Rm && (0, Zm.jsx)("div", {
           className: "ShaderPackOwnerError",
-          children: Yw
-        }), (0, Uw.jsxs)("div", {
+          children: Rm
+        }), (0, Zm.jsxs)("div", {
           className: "ShaderPackOwnerActions",
-          children: [(0, Uw.jsxs)(Dw.Y, {
-            disabled: Cw,
+          children: [(0, Zm.jsxs)(km.X, {
+            disabled: Fm,
             onClick: () => {
               !async function() {
-                const ww = await Jw.NotificationProvider.showInputPopup({
+                const mm = await Xm.NotificationProvider.showInputPopup({
                   title: "shaderPackListing:renameTitle",
-                  initialValue: Pw,
-                  maxLength: Ww.D,
+                  initialValue: Km,
+                  maxLength: Pm.G,
                   submitText: "general:save",
-                  validate: ww => ww.trim().length < Ww.F ? ow("shaderPackListing:nameTooShort", {
-                    min: String(Ww.F)
+                  validate: mm => mm.trim().length < Pm.H ? Am("shaderPackListing:nameTooShort", {
+                    min: String(Pm.H)
                   }) : null
                 }).getResult();
-                "notificationTornDown" !== ww && "submit" === (null === ww || void 0 === ww ? void 0 : ww.type) && ww.value.trim() !== Pw && await Aw((() => Nw.d.updateShaderPack(Sw, {
-                  packId: Vw,
-                  name: ww.value.trim()
+                "notificationTornDown" !== mm && "submit" === (null === mm || void 0 === mm ? void 0 : mm.type) && mm.value.trim() !== Km && await om((() => Mm.d.updateShaderPack(Lm, {
+                  packId: sm,
+                  name: mm.value.trim()
                 })))
               }()
             },
-            children: [(0, Uw.jsx)(fw.b, {
+            children: [(0, Zm.jsx)(cm.d, {
               name: "pen"
-            }), " ", ow("shaderPackListing:rename")]
-          }), (0, Uw.jsxs)(Dw.Y, {
-            disabled: Cw,
+            }), " ", Am("shaderPackListing:rename")]
+          }), (0, Zm.jsxs)(km.X, {
+            disabled: Fm,
             onClick: () => {
               !async function() {
-                const ww = await Jw.NotificationProvider.showInputPopup({
+                const mm = await Xm.NotificationProvider.showInputPopup({
                   title: "shaderPackListing:editDescription",
-                  initialValue: Ew,
-                  maxLength: Ww.s,
+                  initialValue: qm,
+                  maxLength: Pm.x,
                   multiline: !0,
                   allowEmptySubmit: !0,
                   submitText: "general:save"
                 }).getResult();
-                "notificationTornDown" !== ww && "submit" === (null === ww || void 0 === ww ? void 0 : ww.type) && ww.value.trim() !== Ew && await Aw((() => Nw.d.updateShaderPack(Sw, {
-                  packId: Vw,
-                  description: ww.value.trim()
+                "notificationTornDown" !== mm && "submit" === (null === mm || void 0 === mm ? void 0 : mm.type) && mm.value.trim() !== qm && await om((() => Mm.d.updateShaderPack(Lm, {
+                  packId: sm,
+                  description: mm.value.trim()
                 })))
               }()
             },
-            children: [(0, Uw.jsx)(fw.b, {
+            children: [(0, Zm.jsx)(cm.d, {
               name: "file-lines"
-            }), " ", ow("shaderPackListing:editDescription")]
-          }), (0, Uw.jsxs)(Dw.Y, {
-            disabled: Cw || xw.isBanned && !xw.listed,
+            }), " ", Am("shaderPackListing:editDescription")]
+          }), (0, Zm.jsxs)(km.X, {
+            disabled: Fm || Um.isBanned && !Um.listed,
             onClick: () => {
-              Aw((() => Nw.d.updateShaderPack(Sw, {
-                packId: Vw,
-                listed: !xw.listed
+              om((() => Mm.d.updateShaderPack(Lm, {
+                packId: sm,
+                listed: !Um.listed
               })))
             },
-            children: [(0, Uw.jsx)(fw.b, {
-              name: xw.listed ? "eye-slash" : "eye"
-            }), " ", ow(xw.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
-          }), !xw.isBanned && (0, Uw.jsxs)(Dw.f, {
-            disabled: Cw,
+            children: [(0, Zm.jsx)(cm.d, {
+              name: Um.listed ? "eye-slash" : "eye"
+            }), " ", Am(Um.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
+          }), !Um.isBanned && (0, Zm.jsxs)(km.d, {
+            disabled: Fm,
             onClick: () => {
-              nw(!Mw)
+              Nm(!Im)
             },
-            children: [(0, Uw.jsx)(fw.b, {
+            children: [(0, Zm.jsx)(cm.d, {
               name: "upload"
-            }), " ", ow("shaderPackListing:uploadVersion")]
-          }), (0, Uw.jsxs)(Dw.S, {
-            disabled: Cw || xw.isBanned,
+            }), " ", Am("shaderPackListing:uploadVersion")]
+          }), (0, Zm.jsxs)(km.Q, {
+            disabled: Fm || Um.isBanned,
             onClick: () => {
               !async function() {
-                !0 === await Jw.NotificationProvider.showPromptPopup({
+                !0 === await Xm.NotificationProvider.showPromptPopup({
                   title: "shaderPackListing:deleteTitle",
                   subtitle: "shaderPackListing:deleteSubtitle",
                   confirmText: "general:delete",
                   cancelText: "general:cancel",
                   tone: "destructive"
-                }).getResult() && await Aw((() => Nw.d.deleteShaderPack(Sw, Vw)), (() => {
-                  Ow(`${pw.h}?section=mine`, {
+                }).getResult() && await om((() => Mm.d.deleteShaderPack(Lm, sm)), (() => {
+                  Bm(`${tm.f}?section=mine`, {
                     replace: !0
                   })
                 }))
               }()
             },
-            children: [(0, Uw.jsx)(fw.b, {
+            children: [(0, Zm.jsx)(cm.d, {
               name: "trash-can"
-            }), " ", ow("general:delete")]
-          }), jw && (0, Uw.jsxs)(Dw.S, {
-            disabled: Cw,
+            }), " ", Am("general:delete")]
+          }), zm && (0, Zm.jsxs)(km.Q, {
+            disabled: Fm,
             onClick: () => {
-              Aw((() => Nw.d.setShaderPackBanned(Sw, Vw, !xw.isBanned)))
+              om((() => Mm.d.setShaderPackBanned(Lm, sm, !Um.isBanned)))
             },
-            children: [(0, Uw.jsx)(fw.b, {
-              name: xw.isBanned ? "circle-check" : "ban"
-            }), " ", xw.isBanned ? "Unban" : "Ban"]
+            children: [(0, Zm.jsx)(cm.d, {
+              name: Um.isBanned ? "circle-check" : "ban"
+            }), " ", Um.isBanned ? "Unban" : "Ban"]
           })]
-        }), Mw && (0, Uw.jsx)(vw.Suspense, {
-          fallback: (0, Uw.jsx)(bw.b, {}),
-          children: (0, Uw.jsx)(iw, {
+        }), Im && (0, Zm.jsx)(Dm.Suspense, {
+          fallback: (0, Zm.jsx)(bm.e, {}),
+          children: (0, Zm.jsx)(Cm, {
             existing: {
-              packId: Vw,
-              name: Pw,
-              description: Ew
+              packId: sm,
+              name: Km,
+              description: qm
             },
             onPublished: () => {
-              nw(!1), sw()
+              Nm(!1), dm()
             }
           })
         })]
       })
     }
-    var Aw = xw(77),
-      jw = xw(2792),
-      hw = xw(1664),
-      qw = xw(11041),
-      uw = xw(1584),
-      rw = xw(10943),
-      lw = xw(10941),
-      kw = xw(10948),
-      Qw = xw(1649),
-      Rw = xw(2044);
+    var om = Um(65),
+      zm = Um(2658),
+      Jm = Um(1559),
+      um = Um(11131),
+      Tm = Um(1478),
+      em = Um(11017),
+      Sm = Um(11015),
+      rm = Um(11030),
+      gm = Um(1544),
+      ym = Um(1943);
 
-    function zw(ww) {
+    function Em(mm) {
       let {
-        item: dw
-      } = ww;
+        item: Hm
+      } = mm;
       const {
-        t: xw
-      } = (0, yw.I)(), [sw] = (0, rw.f)(), [Kw, ow] = (0, vw.useState)(sw), [Ow, Sw] = (0, vw.useState)(!1), [Cw, Hw] = (0, vw.useState)(!1), {
-        s3Url: bw
-      } = uw.clientSideServerUrls, {
-        width: mw,
-        height: Dw
-      } = Ww.v.large, Yw = (0, Ww.y)(bw, dw, Kw, "large"), {
-        renderVersion: tw
-      } = dw;
-      return (0, Uw.jsxs)("div", {
+        t: Um
+      } = (0, Qm.I)(), [dm] = (0, em.e)(), [xm, Am] = (0, Dm.useState)(dm), [Bm, Lm] = (0, Dm.useState)(!1), [Fm, hm] = (0, Dm.useState)(!1), {
+        s3Url: bm
+      } = Tm.clientSideServerUrls, {
+        width: am,
+        height: km
+      } = Pm.B.large, Rm = (0, Pm.C)(bm, Hm, xm, "large"), {
+        renderVersion: lm
+      } = Hm;
+      return (0, Zm.jsxs)("div", {
         className: "ShaderPackPreviews",
-        children: [(0, Uw.jsx)(kw.e, {
-          selected: Kw,
-          onSelect: ww => {
-            ow(ww), Sw(!1)
+        children: [(0, Zm.jsx)(rm.d, {
+          selected: xm,
+          onSelect: mm => {
+            Am(mm), Lm(!1)
           },
-          imageUrl: ww => (0, Ww.y)(bw, dw, ww, "thumb")
-        }), (0, Uw.jsxs)("div", {
+          imageUrl: mm => (0, Pm.C)(bm, Hm, mm, "thumb")
+        }), (0, Zm.jsxs)("div", {
           className: "ShaderPackPreviewStage",
-          children: [!Ow && (0, Uw.jsxs)(Qw.e, {
+          children: [!Bm && (0, Zm.jsxs)(gm.d, {
             as: "button",
             level: 3,
             surface: "raised",
             type: "button",
             className: "ShaderPackPreviewMain",
-            title: null === tw ? void 0 : xw("shaderPackListing:fullSize"),
-            disabled: null === tw,
+            title: null === lm ? void 0 : Um("shaderPackListing:fullSize"),
+            disabled: null === lm,
             onClick: () => {
-              Hw(!0)
+              hm(!0)
             },
-            children: [(0, Uw.jsx)("img", {
-              src: Yw,
-              width: mw,
-              height: Dw,
-              alt: xw(Tw.$[Kw]),
+            children: [(0, Zm.jsx)("img", {
+              src: Rm,
+              width: am,
+              height: km,
+              alt: Um(jm.Z[xm]),
               draggable: !1
-            }), (0, Uw.jsx)(lw.d, {
-              item: dw
+            }), (0, Zm.jsx)(Sm.d, {
+              item: Hm
             })]
-          }), !Ow && null !== tw && (0, Uw.jsxs)(Zw, {
+          }), !Bm && null !== lm && (0, Zm.jsxs)(fm, {
             side: "Right",
             onClick: () => {
-              Sw(!0)
+              Lm(!0)
             },
-            children: [(0, Uw.jsx)(fw.b, {
+            children: [(0, Zm.jsx)(cm.d, {
               name: "arrows-left-right"
-            }), " ", xw("shaderPackListing:compare")]
-          }), Ow && null !== tw && (0, Uw.jsx)(Fw, {
-            item: dw,
-            packUrl: Yw,
-            baselineUrl: (0, Ww.o)(bw, tw, Kw, "large")
-          }), Ow && (0, Uw.jsx)(Zw, {
+            }), " ", Um("shaderPackListing:compare")]
+          }), Bm && null !== lm && (0, Zm.jsx)(Om, {
+            item: Hm,
+            packUrl: Rm,
+            baselineUrl: (0, Pm.u)(bm, lm, xm, "large")
+          }), Bm && (0, Zm.jsx)(fm, {
             side: "Left",
             onClick: () => {
-              Sw(!1)
+              Lm(!1)
             },
-            children: xw("shaderPackListing:withPack")
-          }), Ow && (0, Uw.jsx)(Zw, {
+            children: Um("shaderPackListing:withPack")
+          }), Bm && (0, Zm.jsx)(fm, {
             side: "Right",
             onClick: () => {
-              Sw(!1)
+              Lm(!1)
             },
-            children: xw("shaderPackListing:withoutPack")
+            children: Um("shaderPackListing:withoutPack")
           })]
-        }), Cw && (0, Uw.jsx)(ew, {
-          fullUrl: (0, Ww.y)(bw, dw, Kw, "full"),
-          largeUrl: Yw,
-          alt: xw(Tw.$[Kw]),
+        }), Fm && (0, Zm.jsx)(Vm, {
+          fullUrl: (0, Pm.C)(bm, Hm, xm, "full"),
+          largeUrl: Rm,
+          alt: Um(jm.Z[xm]),
           onClose: () => {
-            Hw(!1)
+            hm(!1)
           }
         })]
       })
     }
 
-    function ew(ww) {
+    function Vm(mm) {
       let {
-        fullUrl: dw,
-        largeUrl: xw,
-        alt: sw,
-        onClose: Kw
-      } = ww;
-      const ow = (0, vw.useRef)(null);
-      return (0, hw.s)("popup", ow, Kw), (0, vw.useEffect)((() => {
-        function ww(ww) {
-          "Escape" === ww.key && (ww.stopPropagation(), Kw())
+        fullUrl: Hm,
+        largeUrl: Um,
+        alt: dm,
+        onClose: xm
+      } = mm;
+      const Am = (0, Dm.useRef)(null);
+      return (0, Jm.v)("popup", Am, xm), (0, Dm.useEffect)((() => {
+        function mm(mm) {
+          "Escape" === mm.key && (mm.stopPropagation(), xm())
         }
-        return window.addEventListener("keydown", ww, !0), () => {
-          window.removeEventListener("keydown", ww, !0)
+        return window.addEventListener("keydown", mm, !0), () => {
+          window.removeEventListener("keydown", mm, !0)
         }
-      }), [Kw]), (0, Aw.createPortal)((0, Uw.jsxs)("div", {
-        ref: ow,
+      }), [xm]), (0, om.createPortal)((0, Zm.jsxs)("div", {
+        ref: Am,
         className: "ShaderPackFullSize",
         "data-click-sound": "off",
-        onClick: Kw,
-        children: [(0, Uw.jsx)("img", {
+        onClick: xm,
+        children: [(0, Zm.jsx)("img", {
           className: "ShaderPackFullSizeImage",
-          src: dw,
-          alt: sw,
+          src: Hm,
+          alt: dm,
           draggable: !1,
           style: {
-            backgroundImage: `url(${xw})`
+            backgroundImage: `url(${Um})`
           }
-        }), (0, Uw.jsx)(Dw.i, {
+        }), (0, Zm.jsx)(km.f, {
           className: "ShaderPackFullSizeClose",
-          onClick: Kw
+          onClick: xm
         })]
-      }), (0, Rw.d)())
+      }), (0, ym.e)())
     }
-    const Gw = 5;
+    const Wm = 5;
 
-    function Fw(ww) {
+    function Om(mm) {
       let {
-        item: dw,
-        packUrl: xw,
-        baselineUrl: sw
-      } = ww;
+        item: Hm,
+        packUrl: Um,
+        baselineUrl: dm
+      } = mm;
       const {
-        t: Kw
-      } = (0, yw.I)(), [ow, Ow] = (0, vw.useState)(50), Sw = (0, vw.useRef)(!1), Cw = (0, vw.useRef)(null), {
-        width: Hw,
-        height: bw
-      } = Ww.v.large;
+        t: xm
+      } = (0, Qm.I)(), [Am, Bm] = (0, Dm.useState)(50), Lm = (0, Dm.useRef)(!1), Fm = (0, Dm.useRef)(null), {
+        width: hm,
+        height: bm
+      } = Pm.B.large;
 
-      function mw(ww) {
-        Ow((dw => (0, jw.e)(dw + ww, 0, 100)))
+      function am(mm) {
+        Bm((Hm => (0, zm.c)(Hm + mm, 0, 100)))
       }
 
-      function Dw(ww) {
-        const dw = ww.currentTarget.getBoundingClientRect();
-        Ow((0, jw.e)((ww.clientX - dw.left) / dw.width * 100, 0, 100))
+      function km(mm) {
+        const Hm = mm.currentTarget.getBoundingClientRect();
+        Bm((0, zm.c)((mm.clientX - Hm.left) / Hm.width * 100, 0, 100))
       }
-      return (0, qw.e)(Cw, {
-        adjust: ww => {
-          mw(ww * Gw)
+      return (0, um.f)(Fm, {
+        adjust: mm => {
+          am(mm * Wm)
         },
-        setFraction: ww => {
-          Ow(100 * ww)
+        setFraction: mm => {
+          Bm(100 * mm)
         },
         endDrag: () => {}
-      }), (0, Uw.jsxs)(Qw.e, {
+      }), (0, Zm.jsxs)(gm.d, {
         level: 3,
         surface: "raised",
-        ref: Cw,
+        ref: Fm,
         className: "ShaderPackCompare",
         "data-pad-slider": "",
         "data-pad-focusable": "",
         role: "slider",
         tabIndex: 0,
-        "aria-label": Kw("shaderPackListing:compare"),
+        "aria-label": xm("shaderPackListing:compare"),
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(ow),
+        "aria-valuenow": Math.round(Am),
         style: {
-          "--split": `${ow}%`
+          "--split": `${Am}%`
         },
-        onKeyDown: function(ww) {
-          const dw = "ArrowLeft" === ww.key ? -Gw : "ArrowRight" === ww.key ? Gw : 0;
-          0 !== dw && (ww.preventDefault(), mw(dw))
+        onKeyDown: function(mm) {
+          const Hm = "ArrowLeft" === mm.key ? -Wm : "ArrowRight" === mm.key ? Wm : 0;
+          0 !== Hm && (mm.preventDefault(), am(Hm))
         },
-        onPointerDown: ww => {
-          Sw.current = !0, ww.currentTarget.setPointerCapture(ww.pointerId), Dw(ww)
+        onPointerDown: mm => {
+          Lm.current = !0, mm.currentTarget.setPointerCapture(mm.pointerId), km(mm)
         },
-        onPointerMove: ww => {
-          Sw.current && Dw(ww)
+        onPointerMove: mm => {
+          Lm.current && km(mm)
         },
         onPointerUp: () => {
-          Sw.current = !1
+          Lm.current = !1
         },
         onPointerCancel: () => {
-          Sw.current = !1
+          Lm.current = !1
         },
-        children: [(0, Uw.jsx)("img", {
+        children: [(0, Zm.jsx)("img", {
           className: "ShaderPackCompareBaseline",
-          src: sw,
-          width: Hw,
-          height: bw,
+          src: dm,
+          width: hm,
+          height: bm,
           alt: "",
           draggable: !1,
           style: {
-            backgroundImage: `url(${xw})`
+            backgroundImage: `url(${Um})`
           }
-        }), (0, Uw.jsx)("div", {
+        }), (0, Zm.jsx)("div", {
           className: "ShaderPackCompareLine"
-        }), (0, Uw.jsx)("img", {
+        }), (0, Zm.jsx)("img", {
           className: "ShaderPackComparePack",
-          src: xw,
-          width: Hw,
-          height: bw,
+          src: Um,
+          width: hm,
+          height: bm,
           alt: "",
           draggable: !1
-        }), (0, Uw.jsx)(lw.d, {
-          item: dw,
+        }), (0, Zm.jsx)(Sm.d, {
+          item: Hm,
           className: "ShaderPackCompareNotice"
         })]
       })
     }
 
-    function Zw(ww) {
+    function fm(mm) {
       let {
-        side: dw,
-        onClick: xw,
-        children: sw
-      } = ww;
-      return (0, Uw.jsx)("button", {
+        side: Hm,
+        onClick: Um,
+        children: dm
+      } = mm;
+      return (0, Zm.jsx)("button", {
         type: "button",
-        className: `ShaderPackStageButton ${dw}`,
-        onClick: xw,
-        children: (0, Uw.jsx)("span", {
+        className: `ShaderPackStageButton ${Hm}`,
+        onClick: Um,
+        children: (0, Zm.jsx)("span", {
           className: "ShaderPackStageButtonFace SmallTextBold",
-          children: sw
+          children: dm
         })
       })
     }
-    var Xw = xw(11044),
-      Bw = xw(1061),
-      Lw = xw(1126),
-      gw = xw(11024);
-    const wd = {
+    var Gm = Um(11135),
+      wm = Um(977),
+      Ym = Um(1063),
+      im = Um(11114);
+    const mH = {
       compiler: "shaderPack:compilerUnavailable",
       download: "shaderPackListing:useDownloadFailed",
       apiVersion: "shaderPackListing:useOtherApiVersion",
@@ -757,412 +757,412 @@ export const modules = {
       save: "shaderPack:saveFailed"
     };
 
-    function dd(ww) {
+    function HH(mm) {
       const {
-        userContext: dw
-      } = (0, Iw.b)(), [sw, Kw] = (0, vw.useState)(null), [ow, Ow] = (0, vw.useState)(!1), [Ww, Sw] = (0, vw.useState)(!1), [Cw, Hw] = (0, vw.useState)(null), bw = null === ww || void 0 === ww ? void 0 : ww.packId, mw = null === ww || void 0 === ww ? void 0 : ww.sourceHash;
-      return (0, vw.useEffect)((() => {
-        if (Ow(!1), Hw(null), void 0 === bw) return;
-        let ww = !1;
-        return Promise.all([(0, Pw.hasUsableWebGpuAdapter)(), (0, gw.e)()]).then((dw => {
-          let [xw, sw] = dw;
-          var ow;
-          ww || (Kw(xw), Ow((null === sw || void 0 === sw || null === (ow = sw.listing) || void 0 === ow ? void 0 : ow.packId) === bw && sw.listing.sourceHash === mw))
-        })).catch((dw => {
-          console.error("Failed to check whether this shader pack can be used", dw), ww || Kw(!1)
+        userContext: Hm
+      } = (0, pm.e)(), [dm, xm] = (0, Dm.useState)(null), [Am, Bm] = (0, Dm.useState)(!1), [Pm, Lm] = (0, Dm.useState)(!1), [Fm, hm] = (0, Dm.useState)(null), bm = null === mm || void 0 === mm ? void 0 : mm.packId, am = null === mm || void 0 === mm ? void 0 : mm.sourceHash;
+      return (0, Dm.useEffect)((() => {
+        if (Bm(!1), hm(null), void 0 === bm) return;
+        let mm = !1;
+        return Promise.all([(0, Km.hasUsableWebGpuAdapter)(), (0, im.f)()]).then((Hm => {
+          let [Um, dm] = Hm;
+          var Am;
+          mm || (xm(Um), Bm((null === dm || void 0 === dm || null === (Am = dm.listing) || void 0 === Am ? void 0 : Am.packId) === bm && dm.listing.sourceHash === am))
+        })).catch((Hm => {
+          console.error("Failed to check whether this shader pack can be used", Hm), mm || xm(!1)
         })), () => {
-          ww = !0
+          mm = !0
         }
-      }), [bw, mw]), {
-        webGpuUsable: sw,
-        inUse: ow,
-        busy: Ww,
-        errorKey: Cw,
+      }), [bm, am]), {
+        webGpuUsable: dm,
+        inUse: Am,
+        busy: Pm,
+        errorKey: Fm,
         use: () => {
-          null !== ww && async function(ww) {
-            Sw(!0), Hw(null);
+          null !== mm && async function(mm) {
+            Lm(!0), hm(null);
             try {
               const {
-                installListedShaderPack: sw
-              } = await Promise.all([xw.e(106), xw.e(202), xw.e(203), xw.e(164)]).then((() => xw(44380))), Kw = await sw({
-                packId: ww.packId,
-                sourceHash: ww.sourceHash,
-                name: ww.name,
-                ownerName: ww.ownerName,
-                description: ww.description
+                installListedShaderPack: dm
+              } = await Promise.all([Um.e(106), Um.e(202), Um.e(203), Um.e(164)]).then((() => Um(44675))), xm = await dm({
+                packId: mm.packId,
+                sourceHash: mm.sourceHash,
+                name: mm.name,
+                ownerName: mm.ownerName,
+                description: mm.description
               });
-              if ("failed" === Kw.kind) return void Hw(wd[Kw.reason]);
-              Ow(!0), Nw.d.recordShaderPackDownload(dw, ww.packId).catch((ww => {
-                console.error("Failed to count a shader pack's download", ww)
-              })), (0, Xw.n)()
-            } catch (sw) {
-              console.error("Failed to use the shader pack", sw), Hw("shaderPack:unexpectedError")
+              if ("failed" === xm.kind) return void hm(mH[xm.reason]);
+              Bm(!0), Mm.d.recordShaderPackDownload(Hm, mm.packId).catch((mm => {
+                console.error("Failed to count a shader pack's download", mm)
+              })), (0, Gm.i)()
+            } catch (dm) {
+              console.error("Failed to use the shader pack", dm), hm("shaderPack:unexpectedError")
             } finally {
-              Sw(!1)
+              Lm(!1)
             }
-          }(ww)
+          }(mm)
         }
       }
     }
 
-    function xd(ww) {
+    function UH(mm) {
       let {
-        packUse: dw
-      } = ww;
+        packUse: Hm
+      } = mm;
       const {
-        t: xw
-      } = (0, yw.I)(), {
-        webGpuUsable: sw,
-        inUse: Kw,
-        busy: ow,
-        errorKey: vw,
-        use: Ow
-      } = dw, Ww = (0, Lw.d)(), Sw = Kw && !Ww;
-      return (0, Uw.jsxs)("div", {
+        t: Um
+      } = (0, Qm.I)(), {
+        webGpuUsable: dm,
+        inUse: xm,
+        busy: Am,
+        errorKey: Dm,
+        use: Bm
+      } = Hm, Pm = (0, Ym.e)(), Lm = xm && !Pm;
+      return (0, Zm.jsxs)("div", {
         className: "ShaderPackUse",
-        children: [(0, Uw.jsxs)(Dw.m, {
-          disabled: !0 !== sw || Kw || Ww,
-          loading: ow,
-          onClick: Ow,
-          children: [(0, Uw.jsx)(fw.b, {
-            name: Sw ? "check" : "download"
-          }), " ", xw(Sw ? "shaderPackListing:inUse" : "shaderPackListing:use")]
-        }), Ww && (0, Uw.jsx)("div", {
+        children: [(0, Zm.jsxs)(km.h, {
+          disabled: !0 !== dm || xm || Pm,
+          loading: Am,
+          onClick: Bm,
+          children: [(0, Zm.jsx)(cm.d, {
+            name: Lm ? "check" : "download"
+          }), " ", Um(Lm ? "shaderPackListing:inUse" : "shaderPackListing:use")]
+        }), Pm && (0, Zm.jsx)("div", {
           className: "ShaderPackUseNote",
-          children: xw("shaderPack:pausedOnIos")
-        }), !Ww && !1 === sw && (0, Uw.jsx)("div", {
+          children: Um("shaderPack:pausedOnIos")
+        }), !Pm && !1 === dm && (0, Zm.jsx)("div", {
           className: "ShaderPackUseNote",
-          children: xw((0, Bw.i)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
-        }), vw && (0, Uw.jsx)("div", {
+          children: Um((0, wm.f)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
+        }), Dm && (0, Zm.jsx)("div", {
           className: "ShaderPackUseNote Error",
-          children: xw(vw)
+          children: Um(Dm)
         })]
       })
     }
 
-    function sd() {
-      var ww;
+    function dH() {
+      var mm;
       const {
-        t: dw
-      } = (0, yw.I)(), {
-        packId: xw
-      } = (0, Ow.C)(), {
-        userContext: sw,
-        isUserContextUpdating: Ww
-      } = (0, Iw.b)(), [Sw, Cw] = (0, vw.useState)(null), [mw, Yw] = (0, vw.useState)(null), [Mw, nw] = (0, vw.useState)(0), Pw = (0, vw.useRef)(0), {
-        label: Ew,
-        goBack: fw
-      } = (0, pw.i)();
-      (0, Vw.e)(fw), (0, vw.useEffect)((() => {
-        if (Ww || void 0 === xw) return;
-        const ww = ++Pw.current;
-        Yw(null), Nw.d.getShaderPack(sw, xw).then((dw => {
-          Pw.current === ww && Cw(dw)
-        })).catch((dw => {
-          Pw.current === ww && (console.error("Failed to get the shader pack", dw), Cw(null), Yw({
-            error: dw
+        t: Hm
+      } = (0, Qm.I)(), {
+        packId: Um
+      } = (0, Bm.A)(), {
+        userContext: dm,
+        isUserContextUpdating: Pm
+      } = (0, pm.e)(), [Lm, Fm] = (0, Dm.useState)(null), [am, Rm] = (0, Dm.useState)(null), [Im, Nm] = (0, Dm.useState)(0), Km = (0, Dm.useRef)(0), {
+        label: qm,
+        goBack: cm
+      } = (0, tm.g)();
+      (0, sm.c)(cm), (0, Dm.useEffect)((() => {
+        if (Pm || void 0 === Um) return;
+        const mm = ++Km.current;
+        Rm(null), Mm.d.getShaderPack(dm, Um).then((Hm => {
+          Km.current === mm && Fm(Hm)
+        })).catch((Hm => {
+          Km.current === mm && (console.error("Failed to get the shader pack", Hm), Fm(null), Rm({
+            error: Hm
           }))
         }))
-      }), [xw, sw, Ww, Mw]);
-      const Jw = () => {
-          nw((ww => ww + 1))
+      }), [Um, dm, Pm, Im]);
+      const Xm = () => {
+          Nm((mm => mm + 1))
         },
-        iw = (null === Sw || void 0 === Sw ? void 0 : Sw.packId) === xw ? Sw : null,
-        Aw = (0, rw.j)(),
-        jw = dd(null !== (ww = null === iw || void 0 === iw ? void 0 : iw.live) && void 0 !== ww ? ww : null),
-        hw = null !== iw && void 0 !== iw && iw.live ? (0, Uw.jsx)(Kd, {
-          item: iw.live,
-          favourites: Aw,
-          packUse: jw
+        Cm = (null === Lm || void 0 === Lm ? void 0 : Lm.packId) === Um ? Lm : null,
+        om = (0, em.g)(),
+        zm = HH(null !== (mm = null === Cm || void 0 === Cm ? void 0 : Cm.live) && void 0 !== mm ? mm : null),
+        Jm = null !== Cm && void 0 !== Cm && Cm.live ? (0, Zm.jsx)(xH, {
+          item: Cm.live,
+          favourites: om,
+          packUse: zm
         }) : null;
-      return (0, Uw.jsxs)("article", {
-        className: Kw()("ShaderPackInformation AnimFadeIn", (0, ow.j)()),
-        children: [null !== iw && (0, Uw.jsx)(tw.d, {
-          meta: (0, Hw.N)(iw.name)
-        }), (0, Uw.jsx)(Dw.c, {
-          onClick: fw,
-          children: Ew
-        }), null === iw && null === mw && (0, Uw.jsx)("div", {
+      return (0, Zm.jsxs)("article", {
+        className: xm()("ShaderPackInformation AnimFadeIn", (0, Am.k)()),
+        children: [null !== Cm && (0, Zm.jsx)(lm.e, {
+          meta: (0, hm.V)(Cm.name)
+        }), (0, Zm.jsx)(km.b, {
+          onClick: cm,
+          children: qm
+        }), null === Cm && null === am && (0, Zm.jsx)("div", {
           className: "ShaderPackInformationMessage",
-          children: (0, Uw.jsx)(bw.b, {})
-        }), null !== mw && (0, Uw.jsxs)("div", {
+          children: (0, Zm.jsx)(bm.e, {})
+        }), null !== am && (0, Zm.jsxs)("div", {
           className: "ShaderPackInformationMessage",
-          children: [(0, Tw.x)(mw.error, dw, "shaderPackListing:loadPackFailed"), (0, Uw.jsx)(Dw.f, {
-            onClick: Jw,
-            children: dw("general:tryAgain")
+          children: [(0, jm.t)(am.error, Hm, "shaderPackListing:loadPackFailed"), (0, Zm.jsx)(km.d, {
+            onClick: Xm,
+            children: Hm("general:tryAgain")
           })]
-        }), null !== iw && null === mw && (0, Uw.jsxs)("div", {
+        }), null !== Cm && null === am && (0, Zm.jsxs)("div", {
           className: "ShaderPackInformationBody",
-          children: [(0, Uw.jsxs)("header", {
+          children: [(0, Zm.jsxs)("header", {
             className: "ShaderPackInformationHeader",
-            children: [(0, Uw.jsx)("h1", {
+            children: [(0, Zm.jsx)("h1", {
               className: "FullyFancyText",
-              children: iw.name
-            }), hw]
-          }), iw.live && (0, Uw.jsx)(zw, {
-            item: iw.live
-          }), iw.live && (0, Uw.jsx)(od, {
-            item: iw.live,
-            ownerPreview: iw.ownerPreview,
-            bloxdhubSlug: iw.bloxdhubSlug,
-            actions: hw
-          }), iw.owner && (0, Uw.jsx)(aw, {
-            details: iw,
-            owner: iw.owner,
-            onChanged: Jw
+              children: Cm.name
+            }), Jm]
+          }), Cm.live && (0, Zm.jsx)(Em, {
+            item: Cm.live
+          }), Cm.live && (0, Zm.jsx)(AH, {
+            item: Cm.live,
+            ownerPreview: Cm.ownerPreview,
+            bloxdhubSlug: Cm.bloxdhubSlug,
+            actions: Jm
+          }), Cm.owner && (0, Zm.jsx)(nm, {
+            details: Cm,
+            owner: Cm.owner,
+            onChanged: Xm
           })]
         })]
       })
     }
 
-    function Kd(ww) {
+    function xH(mm) {
       let {
-        item: dw,
-        favourites: xw,
-        packUse: sw
-      } = ww;
-      const Kw = xw.isFavourite(dw.packId);
-      return (0, Uw.jsxs)("div", {
+        item: Hm,
+        favourites: Um,
+        packUse: dm
+      } = mm;
+      const xm = Um.isFavourite(Hm.packId);
+      return (0, Zm.jsxs)("div", {
         className: "ShaderPackInformationActions",
-        children: [Pw.featureFlags.settings.canUseShaderPacks && (0, Uw.jsx)(xd, {
-          packUse: sw
-        }), (0, Uw.jsx)(Dw.v, {
+        children: [Km.featureFlags.settings.canUseShaderPacks && (0, Zm.jsx)(UH, {
+          packUse: dm
+        }), (0, Zm.jsx)(km.v, {
           className: "ShaderPackInformationLike",
           onClick: () => {
-            xw.toggle(dw.packId)
+            Um.toggle(Hm.packId)
           },
-          isLiked: !0 === Kw,
-          isLoading: null === Kw
+          isLiked: !0 === xm,
+          isLoading: null === xm
         })]
       })
     }
 
-    function od(ww) {
+    function AH(mm) {
       let {
-        item: dw,
-        ownerPreview: xw,
-        bloxdhubSlug: sw,
-        actions: Kw
-      } = ww;
+        item: Hm,
+        ownerPreview: Um,
+        bloxdhubSlug: dm,
+        actions: xm
+      } = mm;
       const {
-        t: ow
-      } = (0, yw.I)(), vw = (0, nw.l)(), Ow = null === sw ? null : (0, Ww.e)(sw);
-      return (0, Uw.jsxs)("div", {
+        t: Am
+      } = (0, Qm.I)(), Dm = (0, Nm.o)(), Bm = null === dm ? null : (0, Pm.f)(dm);
+      return (0, Zm.jsxs)("div", {
         className: "ShaderPackFacts",
-        children: [dw.description && (0, Uw.jsx)("p", {
+        children: [Hm.description && (0, Zm.jsx)("p", {
           className: "ShaderPackDescription",
-          children: dw.description
-        }), (0, Uw.jsxs)("div", {
+          children: Hm.description
+        }), (0, Zm.jsxs)("div", {
           className: "ShaderPackFeatureList",
-          children: [(null !== xw || null !== Ow) && (0, Uw.jsx)("div", {
+          children: [(null !== Um || null !== Bm) && (0, Zm.jsx)("div", {
             className: "ShaderPackAuthor",
-            children: null !== xw ? (0, Uw.jsxs)(Uw.Fragment, {
-              children: [(0, Uw.jsx)(Mw.d, {
-                playerSocialPreview: xw,
+            children: null !== Um ? (0, Zm.jsxs)(Zm.Fragment, {
+              children: [(0, Zm.jsx)(Im.e, {
+                playerSocialPreview: Um,
                 showLocation: !1,
                 linkToProfile: !0
-              }), null !== Ow && (0, Uw.jsx)("a", {
+              }), null !== Bm && (0, Zm.jsx)("a", {
                 className: "ShaderPackBloxdhubLogo",
-                href: Ow,
+                href: Bm,
                 target: "_blank",
                 rel: "noopener noreferrer",
-                children: (0, Uw.jsx)("img", {
-                  src: Ew,
-                  alt: Ww.d
+                children: (0, Zm.jsx)("img", {
+                  src: qm,
+                  alt: Pm.e
                 })
               })]
-            }) : (0, Uw.jsxs)("a", {
+            }) : (0, Zm.jsxs)("a", {
               className: "ShaderPackBloxdhubName",
-              href: Ow,
+              href: Bm,
               target: "_blank",
               rel: "noopener noreferrer",
-              children: [Ww.d, (0, Uw.jsx)("img", {
-                src: Ew,
+              children: [Pm.e, (0, Zm.jsx)("img", {
+                src: qm,
                 alt: ""
               })]
             })
-          }), Tw.A.filter((ww => dw.features.includes(ww))).map((ww => (0, Uw.jsx)(mw.LinkPreserveSearch, {
+          }), jm.x.filter((mm => Hm.features.includes(mm))).map((mm => (0, Zm.jsx)(am.LinkPreserveSearch, {
             className: "ShaderPackFeature",
-            to: (0, Tw.G)(ww),
-            children: ow(Tw.J[ww])
-          }, ww)))]
-        }), Kw, (0, Uw.jsxs)("dl", {
+            to: (0, jm.A)(mm),
+            children: Am(jm.E[mm])
+          }, mm)))]
+        }), xm, (0, Zm.jsxs)("dl", {
           className: "ShaderPackFactList",
-          children: [(0, Uw.jsxs)("div", {
-            children: [(0, Uw.jsx)("dt", {
-              children: ow("shaderPackListing:downloads")
-            }), (0, Uw.jsx)("dd", {
-              children: (0, Sw.J)(dw.downloads)
+          children: [(0, Zm.jsxs)("div", {
+            children: [(0, Zm.jsx)("dt", {
+              children: Am("shaderPackListing:downloads")
+            }), (0, Zm.jsx)("dd", {
+              children: (0, Lm.K)(Hm.downloads)
             })]
-          }), (0, Uw.jsx)(vd, {
-            label: ow("shaderPackListing:updated"),
-            time: dw.listedUpdatedAt,
-            now: vw
-          }), (0, Uw.jsx)(vd, {
-            label: ow("shaderPackListing:created"),
-            time: dw.publishedAt,
-            now: vw
-          }), null !== dw.gpuCost && (0, Uw.jsxs)("div", {
-            children: [(0, Uw.jsx)("dt", {
-              children: ow("shaderPackListing:lag")
-            }), (0, Uw.jsx)("dd", {
-              children: ow("shaderPackListing:lagPercent", {
-                percent: String((0, Tw.O)(dw.gpuCost))
+          }), (0, Zm.jsx)(DH, {
+            label: Am("shaderPackListing:updated"),
+            time: Hm.listedUpdatedAt,
+            now: Dm
+          }), (0, Zm.jsx)(DH, {
+            label: Am("shaderPackListing:created"),
+            time: Hm.publishedAt,
+            now: Dm
+          }), null !== Hm.gpuCost && (0, Zm.jsxs)("div", {
+            children: [(0, Zm.jsx)("dt", {
+              children: Am("shaderPackListing:lag")
+            }), (0, Zm.jsx)("dd", {
+              children: Am("shaderPackListing:lagPercent", {
+                percent: String((0, jm.J)(Hm.gpuCost))
               })
             })]
-          }), (0, Uw.jsxs)("div", {
-            children: [(0, Uw.jsx)("dt", {
-              children: ow("shaderPackListing:size")
-            }), (0, Uw.jsx)("dd", {
-              children: ow("shaderPackListing:sizeValue", {
-                kilobytes: String((0, Tw.L)(dw.sourceBytes))
+          }), (0, Zm.jsxs)("div", {
+            children: [(0, Zm.jsx)("dt", {
+              children: Am("shaderPackListing:size")
+            }), (0, Zm.jsx)("dd", {
+              children: Am("shaderPackListing:sizeValue", {
+                kilobytes: String((0, jm.H)(Hm.sourceBytes))
               })
             })]
-          }), (0, Uw.jsxs)("div", {
-            children: [(0, Uw.jsx)("dt", {
-              children: ow("shaderPackListing:files")
-            }), (0, Uw.jsx)("dd", {
-              children: dw.fileCount
+          }), (0, Zm.jsxs)("div", {
+            children: [(0, Zm.jsx)("dt", {
+              children: Am("shaderPackListing:files")
+            }), (0, Zm.jsx)("dd", {
+              children: Hm.fileCount
             })]
           })]
         })]
       })
     }
 
-    function vd(ww) {
+    function DH(mm) {
       let {
-        label: dw,
-        time: xw,
-        now: sw
-      } = ww;
+        label: Hm,
+        time: Um,
+        now: dm
+      } = mm;
       const {
-        t: Kw,
-        selectedLanguage: ow
-      } = (0, yw.I)(), vw = new Date(xw);
-      let Ow = vw.toLocaleDateString();
-      if (sw - xw <= 30 * Cw.h) {
-        const ww = (0, yw.t)(ow.code, "shaderPackListing:timeAgo");
-        Ow = Kw("shaderPackListing:timeAgo", {
-          time: (0, Cw.X)(ww, xw, sw)
+        t: xm,
+        selectedLanguage: Am
+      } = (0, Qm.I)(), Dm = new Date(Um);
+      let Bm = Dm.toLocaleDateString();
+      if (dm - Um <= 30 * Fm.g) {
+        const mm = (0, Qm.s)(Am.code, "shaderPackListing:timeAgo");
+        Bm = xm("shaderPackListing:timeAgo", {
+          time: (0, Fm.O)(mm, Um, dm)
         })
       }
-      return (0, Uw.jsx)(Yw.g, {
-        tooltipInner: vw.toLocaleString(),
-        children: (0, Uw.jsxs)("div", {
-          children: [(0, Uw.jsx)("dt", {
-            children: dw
-          }), (0, Uw.jsx)("dd", {
-            children: Ow
+      return (0, Zm.jsx)(Rm.d, {
+        tooltipInner: Dm.toLocaleString(),
+        children: (0, Zm.jsxs)("div", {
+          children: [(0, Zm.jsx)("dt", {
+            children: Hm
+          }), (0, Zm.jsx)("dd", {
+            children: Bm
           })]
         })
       })
     }
   },
-  11070: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => ow,
-      f: () => Hw
+  11155: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Am,
+      h: () => hm
     });
-    var sw = xw(66);
-    const Kw = "data-tab-swipe-ignore",
-      ow = {
-        [Kw]: ""
+    var dm = Um(50);
+    const xm = "data-tab-swipe-ignore",
+      Am = {
+        [xm]: ""
       },
-      vw = 60,
-      Ow = 2.5,
-      Ww = 700,
-      Sw = 24,
-      Cw = `input, textarea, select, [contenteditable], [${Kw}]`;
+      Dm = 60,
+      Bm = 2.5,
+      Pm = 700,
+      Lm = 24,
+      Fm = `input, textarea, select, [contenteditable], [${xm}]`;
 
-    function Hw(ww, dw, xw) {
-      const Kw = (0, sw.useRef)(xw);
-      Kw.current = xw, (0, sw.useEffect)((() => {
-        const xw = ww.current;
-        if (!dw || null === xw) return;
-        let sw = null;
-        const ow = ww => {
-            sw = null;
-            const dw = ww.touches[0];
-            1 !== ww.touches.length || !(ww.target instanceof Element) || dw.clientX < Sw || dw.clientX > window.innerWidth - Sw || null !== ww.target.closest(Cw) || (sw = {
-              x: dw.clientX,
-              y: dw.clientY,
-              time: ww.timeStamp,
-              target: ww.target
+    function hm(mm, Hm, Um) {
+      const xm = (0, dm.useRef)(Um);
+      xm.current = Um, (0, dm.useEffect)((() => {
+        const Um = mm.current;
+        if (!Hm || null === Um) return;
+        let dm = null;
+        const Am = mm => {
+            dm = null;
+            const Hm = mm.touches[0];
+            1 !== mm.touches.length || !(mm.target instanceof Element) || Hm.clientX < Lm || Hm.clientX > window.innerWidth - Lm || null !== mm.target.closest(Fm) || (dm = {
+              x: Hm.clientX,
+              y: Hm.clientY,
+              time: mm.timeStamp,
+              target: mm.target
             })
           },
-          Hw = ww => {
-            const dw = sw;
-            if (sw = null, null === dw || ww.touches.length > 0 || ww.timeStamp - dw.time > Ww) return;
-            const ow = ww.changedTouches[0],
-              Sw = ow.clientX - dw.x,
-              Cw = ow.clientY - dw.y;
-            Math.abs(Sw) >= vw && Math.abs(Sw) >= Ow * Math.abs(Cw) && ! function(ww, dw) {
-              for (let xw = ww; null !== xw && xw !== dw; xw = xw.parentElement)
-                if (xw.scrollWidth > xw.clientWidth + 1) {
-                  const ww = getComputedStyle(xw).overflowX;
-                  if ("auto" === ww || "scroll" === ww) return !0
+          hm = mm => {
+            const Hm = dm;
+            if (dm = null, null === Hm || mm.touches.length > 0 || mm.timeStamp - Hm.time > Pm) return;
+            const Am = mm.changedTouches[0],
+              Lm = Am.clientX - Hm.x,
+              Fm = Am.clientY - Hm.y;
+            Math.abs(Lm) >= Dm && Math.abs(Lm) >= Bm * Math.abs(Fm) && ! function(mm, Hm) {
+              for (let Um = mm; null !== Um && Um !== Hm; Um = Um.parentElement)
+                if (Um.scrollWidth > Um.clientWidth + 1) {
+                  const mm = getComputedStyle(Um).overflowX;
+                  if ("auto" === mm || "scroll" === mm) return !0
                 } return !1
-            }(dw.target, xw) && Kw.current(Sw < 0 ? 1 : -1)
+            }(Hm.target, Um) && xm.current(Lm < 0 ? 1 : -1)
           },
-          bw = () => {
-            sw = null
+          bm = () => {
+            dm = null
           };
-        return xw.addEventListener("touchstart", ow, {
+        return Um.addEventListener("touchstart", Am, {
           passive: !0
-        }), xw.addEventListener("touchend", Hw, {
+        }), Um.addEventListener("touchend", hm, {
           passive: !0
-        }), xw.addEventListener("touchcancel", bw, {
+        }), Um.addEventListener("touchcancel", bm, {
           passive: !0
         }), () => {
-          xw.removeEventListener("touchstart", ow), xw.removeEventListener("touchend", Hw), xw.removeEventListener("touchcancel", bw)
+          Um.removeEventListener("touchstart", Am), Um.removeEventListener("touchend", hm), Um.removeEventListener("touchcancel", bm)
         }
-      }), [ww, dw])
+      }), [mm, Hm])
     }
   },
-  11041: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => ow,
-      e: () => vw
+  11131: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Am,
+      f: () => Dm
     });
-    var sw = xw(66);
-    const Kw = new WeakMap,
-      ow = ww => {
-        var dw;
-        const xw = ww.closest("[data-pad-slider]");
-        return xw && null !== (dw = Kw.get(xw)) && void 0 !== dw ? dw : null
+    var dm = Um(50);
+    const xm = new WeakMap,
+      Am = mm => {
+        var Hm;
+        const Um = mm.closest("[data-pad-slider]");
+        return Um && null !== (Hm = xm.get(Um)) && void 0 !== Hm ? Hm : null
       },
-      vw = (ww, dw) => {
-        const xw = (0, sw.useRef)(dw);
-        xw.current = dw, (0, sw.useEffect)((() => {
-          if (ww.current) return ((ww, dw) => (Kw.set(ww, dw), () => {
-            Kw.get(ww) === dw && Kw.delete(ww)
-          }))(ww.current, {
-            adjust: ww => {
-              xw.current.adjust(ww)
+      Dm = (mm, Hm) => {
+        const Um = (0, dm.useRef)(Hm);
+        Um.current = Hm, (0, dm.useEffect)((() => {
+          if (mm.current) return ((mm, Hm) => (xm.set(mm, Hm), () => {
+            xm.get(mm) === Hm && xm.delete(mm)
+          }))(mm.current, {
+            adjust: mm => {
+              Um.current.adjust(mm)
             },
-            setFraction: ww => {
-              xw.current.setFraction(ww)
+            setFraction: mm => {
+              Um.current.setFraction(mm)
             },
             endDrag: () => {
-              xw.current.endDrag()
+              Um.current.endDrag()
             }
           })
-        }), [ww])
+        }), [mm])
       }
   },
-  11024: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => Kw,
-      e: () => ow
+  11114: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => xm,
+      f: () => Am
     });
-    var sw = xw(30);
-    const Kw = "shaderPack";
-    async function ow() {
-      var ww;
-      let dw = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-      return null !== (ww = await sw.h.getItem(Kw, dw)) && void 0 !== ww ? ww : null
+    var dm = Um(25);
+    const xm = "shaderPack";
+    async function Am() {
+      var mm;
+      let Hm = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+      return null !== (mm = await dm.e.getItem(xm, Hm)) && void 0 !== mm ? mm : null
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

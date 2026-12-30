@@ -1,53 +1,53 @@
 export const id = 145;
 export const ids = [145, 150];
 export const modules = {
-  39514: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      CreateCustomLobby: () => aw
+  39672: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      CreateCustomLobby: () => nm
     });
-    var sw = xw(1649),
-      Kw = (xw(39523), xw(8669)),
-      ow = xw(66),
-      vw = xw(2456),
-      Ow = xw(1412),
-      Ww = xw.n(Ow),
-      Sw = xw(5981),
-      Cw = xw(1481),
-      Hw = xw(1584),
-      bw = xw(3292),
-      mw = xw(2053),
-      Dw = xw(39525),
-      Yw = xw(1567),
-      tw = xw(122),
-      Mw = xw(2125),
-      nw = xw(14),
-      Vw = xw(2055),
-      Iw = xw(476),
-      Nw = xw(8654),
-      Pw = xw(125),
-      yw = xw(821),
-      Ew = xw(801),
-      fw = xw(8663),
-      Jw = xw(1943),
-      pw = xw(39528),
-      Tw = xw(39530),
-      Uw = xw(1685),
-      iw = xw(1446);
+    var dm = Um(1544),
+      xm = (Um(39679), Um(8729)),
+      Am = Um(50),
+      Dm = Um(2317),
+      Bm = Um(1319),
+      Pm = Um.n(Bm),
+      Lm = Um(5958),
+      Fm = Um(1385),
+      hm = Um(1478),
+      bm = Um(3240),
+      am = Um(1946),
+      km = Um(39687),
+      Rm = Um(1471),
+      lm = Um(115),
+      Im = Um(1997),
+      Nm = Um(14),
+      sm = Um(1953),
+      pm = Um(469),
+      Mm = Um(8708),
+      Km = Um(121),
+      Qm = Um(793),
+      qm = Um(780),
+      cm = Um(8726),
+      Xm = Um(1844),
+      tm = Um(39690),
+      jm = Um(39694),
+      Zm = Um(1585),
+      Cm = Um(1361);
 
-    function aw(ww) {
-      var dw, xw, Ow, aw;
+    function nm(mm) {
+      var Hm, Um, Bm, nm;
       let {
-        gameNameWithVariation: Aw,
-        close: jw,
-        initialDefaultGamemode: hw
-      } = ww;
+        gameNameWithVariation: om,
+        close: zm,
+        initialDefaultGamemode: Jm
+      } = mm;
       const {
-        t: qw
-      } = (0, Yw.I)(), uw = (0, Mw.useNavigatePreserveSearch)(), [rw, lw] = (0, ow.useState)("Enter"), [kw, Qw] = (0, ow.useState)(""), Rw = ow.useRef(null), zw = null === (dw = Pw.c[Aw]) || void 0 === dw ? void 0 : dw.showWorldsInsteadOfCustomLobbies, ew = zw ? 1 : null === (xw = Pw.c[Aw]) || void 0 === xw ? void 0 : xw.customLobbyCustomSchematicLimit, [Gw, Fw] = (0, ow.useState)(!zw);
-      hw || (hw = "classic_creative" === Aw || "classic_creativeFlat" === Aw ? "creative" : "classic" === Aw ? "peaceful" : "survival");
-      const Zw = {
+        t: um
+      } = (0, Rm.I)(), Tm = (0, Im.useNavigatePreserveSearch)(), [em, Sm] = (0, Am.useState)("Enter"), [rm, gm] = (0, Am.useState)(""), ym = Am.useRef(null), Em = null === (Hm = Km.b[om]) || void 0 === Hm ? void 0 : Hm.showWorldsInsteadOfCustomLobbies, Vm = Em ? 1 : null === (Um = Km.b[om]) || void 0 === Um ? void 0 : Um.customLobbyCustomSchematicLimit, [Wm, Om] = (0, Am.useState)(!Em);
+      Jm || (Jm = "classic_creative" === om || "classic_creativeFlat" === om ? "creative" : "classic" === om ? "peaceful" : "survival");
+      const fm = {
         baseOptions: {
-          gameNameWithVariation: zw ? "classic" : Aw,
+          gameNameWithVariation: Em ? "classic" : om,
           name: "",
           visibility: "unlisted"
         },
@@ -57,13 +57,13 @@ export const modules = {
           emojis: ""
         },
         mapOptions: {
-          mapType: "classic_creativeFlat" === Aw ? "flat" : "default",
+          mapType: "classic_creativeFlat" === om ? "flat" : "default",
           schematicIdList: []
         },
         worldOptions: null
       };
-      zw && (Zw.worldOptions = {
-        defaultGamemode: hw,
+      Em && (fm.worldOptions = {
+        defaultGamemode: Jm,
         disableProtectors: !1,
         spawnProtection: !0,
         disableTpRequests: !1,
@@ -80,846 +80,846 @@ export const modules = {
         enableSpawnReset: !1,
         enableDayNight: !0
       });
-      const [Xw, Bw] = (0, ow.useState)(Zw), [Lw, gw] = (0, ow.useState)(null);
+      const [Gm, wm] = (0, Am.useState)(fm), [Ym, im] = (0, Am.useState)(null);
 
-      function wd(ww, dw) {
-        Bw({
-          ...Xw,
+      function mH(mm, Hm) {
+        wm({
+          ...Gm,
           baseOptions: {
-            ...Xw.baseOptions,
-            [ww]: dw
+            ...Gm.baseOptions,
+            [mm]: Hm
           }
         })
       }
 
-      function dd(ww, dw) {
-        Bw({
-          ...Xw,
+      function HH(mm, Hm) {
+        wm({
+          ...Gm,
           listedOptions: {
-            ...Xw.listedOptions,
-            [ww]: dw
+            ...Gm.listedOptions,
+            [mm]: Hm
           }
         })
       }
 
-      function xd(ww, dw) {
-        Bw({
-          ...Xw,
+      function UH(mm, Hm) {
+        wm({
+          ...Gm,
           worldOptions: {
-            ...Xw.worldOptions,
-            [ww]: dw
+            ...Gm.worldOptions,
+            [mm]: Hm
           }
         })
       }
 
-      function sd(ww) {
-        Bw({
-          ...Xw,
+      function dH(mm) {
+        wm({
+          ...Gm,
           mapOptions: {
-            ...Xw.mapOptions,
-            ...ww
+            ...Gm.mapOptions,
+            ...mm
           }
         })
-      }(0, ow.useEffect)((() => {
-        bw.c.getNewStarterName().then((ww => {
-          Bw((dw => "" !== dw.baseOptions.name ? dw : {
-            ...dw,
+      }(0, Am.useEffect)((() => {
+        bm.c.getNewStarterName().then((mm => {
+          wm((Hm => "" !== Hm.baseOptions.name ? Hm : {
+            ...Hm,
             baseOptions: {
-              ...dw.baseOptions,
-              name: ww
+              ...Hm.baseOptions,
+              name: mm
             }
           }))
-        })).catch((ww => {
-          console.error("Error getting new starter name:", ww)
+        })).catch((mm => {
+          console.error("Error getting new starter name:", mm)
         }))
-      }), []), (0, ow.useEffect)((() => {
-        "customSchematic" === Xw.mapOptions.mapType && null === Lw && (0, Cw.postJsonWithMetricsCookiesAndJsonResponse)(`${Hw.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
+      }), []), (0, Am.useEffect)((() => {
+        "customSchematic" === Gm.mapOptions.mapType && null === Ym && (0, Fm.postJsonWithMetricsCookiesAndJsonResponse)(`${hm.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
           retries: 0,
           minTimeout: 3e3
-        }).then((ww => {
-          gw(ww)
+        }).then((mm => {
+          im(mm)
         }))
-      }), [Xw.mapOptions.mapType, Lw]);
-      const Kd = {
+      }), [Gm.mapOptions.mapType, Ym]);
+      const xH = {
           tpRequests: {
-            isEnabled: () => !Xw.worldOptions.disableTpRequests,
-            yE: ww => {
-              xd("disableTpRequests", !ww)
+            isEnabled: () => !Gm.worldOptions.disableTpRequests,
+            Mq: mm => {
+              UH("disableTpRequests", !mm)
             }
           },
           spawnProtection: {
-            isEnabled: () => Xw.worldOptions.spawnProtection,
-            yE: ww => {
-              xd("spawnProtection", ww)
+            isEnabled: () => Gm.worldOptions.spawnProtection,
+            Mq: mm => {
+              UH("spawnProtection", mm)
             }
           },
           spawnReset: {
-            isEnabled: () => Xw.worldOptions.enableSpawnReset,
-            yE: ww => {
-              xd("enableSpawnReset", ww)
+            isEnabled: () => Gm.worldOptions.enableSpawnReset,
+            Mq: mm => {
+              UH("enableSpawnReset", mm)
             }
           },
           smpMarketplace: {
-            isEnabled: () => Xw.worldOptions.enableSmpMarketplace,
-            yE: ww => {
-              xd("enableSmpMarketplace", ww)
+            isEnabled: () => Gm.worldOptions.enableSmpMarketplace,
+            Mq: mm => {
+              UH("enableSmpMarketplace", mm)
             }
           },
           survivalGuns: {
-            isEnabled: () => Xw.worldOptions.enableSurvivalGuns,
-            yE: ww => {
-              xd("enableSurvivalGuns", ww)
+            isEnabled: () => Gm.worldOptions.enableSurvivalGuns,
+            Mq: mm => {
+              UH("enableSurvivalGuns", mm)
             }
           },
           fallDamage: {
-            isEnabled: () => !Xw.worldOptions.disableFallDamage,
-            yE: ww => {
-              xd("disableFallDamage", !ww)
+            isEnabled: () => !Gm.worldOptions.disableFallDamage,
+            Mq: mm => {
+              UH("disableFallDamage", !mm)
             }
           },
           dayNight: {
-            isEnabled: () => Xw.worldOptions.enableDayNight,
-            yE: ww => {
-              xd("enableDayNight", ww)
+            isEnabled: () => Gm.worldOptions.enableDayNight,
+            Mq: mm => {
+              UH("enableDayNight", mm)
             }
           }
         },
-        od = "Enter" !== rw,
-        vd = (0, iw.jsx)(Nw.e, {
+        AH = "Enter" !== em,
+        DH = (0, Cm.jsx)(Mm.f, {
           className: "NameInput",
           label: "general:name",
-          disabled: "Enter" !== rw,
-          children: (0, iw.jsx)(vw.b, {
-            domRef: Rw,
-            onValueChange: (ww, dw) => {
-              const xw = (0, Ew.gb)(ww);
-              wd("name", xw), Rw.current.value = xw
+          disabled: "Enter" !== em,
+          children: (0, Cm.jsx)(Dm.b, {
+            domRef: ym,
+            onValueChange: (mm, Hm) => {
+              const Um = (0, qm.gb)(mm);
+              mH("name", Um), ym.current.value = Um
             },
-            maxLength: Ew.F,
-            defaultValue: Xw.baseOptions.name
+            maxLength: qm.H,
+            defaultValue: Gm.baseOptions.name
           })
         });
-      return (0, iw.jsxs)("div", {
-        className: Ww()("CreateCustomLobby", {
-          CreateCustomLobbySuccess: "Success" === rw,
-          AdvancedMode: Gw
+      return (0, Cm.jsxs)("div", {
+        className: Pm()("CreateCustomLobby", {
+          CreateCustomLobbySuccess: "Success" === em,
+          AdvancedMode: Wm
         }),
-        children: [(0, iw.jsx)(Uw.d, {
-          children: qw(zw ? "homePage:createWorld" : "homePage:createCustomLobby")
-        }), "Success" === rw && (0, iw.jsxs)("div", {
+        children: [(0, Cm.jsx)(Zm.b, {
+          children: um(Em ? "homePage:createWorld" : "homePage:createCustomLobby")
+        }), "Success" === em && (0, Cm.jsxs)("div", {
           className: "CreateCustomLobbySuccessOverlay",
-          children: [(0, iw.jsxs)("div", {
+          children: [(0, Cm.jsxs)("div", {
             className: "CreateCustomLobbySuccessTitle FullyFancyText AnimFadeInScaleUp",
-            children: [(0, iw.jsx)(Jw.b, {
+            children: [(0, Cm.jsx)(Xm.d, {
               name: "check"
-            }), (0, iw.jsx)(Vw.b, {})]
-          }), (0, iw.jsx)("div", {
+            }), (0, Cm.jsx)(sm.b, {})]
+          }), (0, Cm.jsx)("div", {
             className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
-            children: (0, iw.jsx)(mw.m, {
+            children: (0, Cm.jsx)(am.h, {
               padDefaultFocus: !0,
               onClick: () => {
-                (0, nw.k)("worldCreation"), uw((0, tw.c)(Aw, Xw.baseOptions.name))
+                (0, Nm.j)("worldCreation"), Tm((0, lm.c)(om, Gm.baseOptions.name))
               },
-              children: qw("homePage:joinLobbyName", {
-                lobbyName: Xw.baseOptions.name
+              children: um("homePage:joinLobbyName", {
+                lobbyName: Gm.baseOptions.name
               })
             })
           })]
-        }), (0, iw.jsx)(Tw.b, {
-          locked: od,
-          children: (0, iw.jsxs)("div", {
+        }), (0, Cm.jsx)(jm.b, {
+          locked: AH,
+          children: (0, Cm.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [!Gw && vd, Gw && (0, iw.jsxs)("div", {
+            children: [!Wm && DH, Wm && (0, Cm.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, iw.jsx)("div", {
+              children: [(0, Cm.jsx)("div", {
                 className: "SectionTitle",
-                children: qw("customLobby:generalOptions")
-              }), (0, iw.jsxs)(sw.e, {
+                children: um("customLobby:generalOptions")
+              }), (0, Cm.jsxs)(dm.d, {
                 level: 2,
                 className: "SectionBody",
-                children: [vd, (0, iw.jsx)(Nw.e, {
+                children: [DH, (0, Cm.jsx)(Mm.f, {
                   label: "customLobby:visibility",
-                  circleInfoText: qw("customLobby:visibilityDescription"),
-                  disabled: "Enter" !== rw,
-                  children: (0, iw.jsx)(Sw.c, {
-                    options: Kw.r.map((ww => ({
-                      value: ww,
-                      label: Kw.f[ww]
+                  circleInfoText: um("customLobby:visibilityDescription"),
+                  disabled: "Enter" !== em,
+                  children: (0, Cm.jsx)(Lm.d, {
+                    options: xm.s.map((mm => ({
+                      value: mm,
+                      label: xm.e[mm]
                     }))),
-                    value: Xw.baseOptions.visibility,
-                    onChange: ww => {
-                      wd("visibility", ww.value)
+                    value: Gm.baseOptions.visibility,
+                    onChange: mm => {
+                      mH("visibility", mm.value)
                     }
                   })
                 })]
               })]
-            }), zw && (0, iw.jsx)(pw.b, {
-              value: Xw.worldOptions.defaultGamemode,
-              onChange: ww => {
-                xd("defaultGamemode", ww)
+            }), Em && (0, Cm.jsx)(tm.c, {
+              value: Gm.worldOptions.defaultGamemode,
+              onChange: mm => {
+                UH("defaultGamemode", mm)
               },
-              showAll: Gw,
-              disabled: od
-            }), (zw || !(0, Iw.J)(ew) && ew > 0) && (0, iw.jsx)(pw.c, {
-              mapTypes: zw ? Kw.H : Kw.q,
-              value: Xw.mapOptions.mapType,
-              onChange: ww => {
-                const dw = {
-                  mapType: ww
+              showAll: Wm,
+              disabled: AH
+            }), (Em || !(0, pm.L)(Vm) && Vm > 0) && (0, Cm.jsx)(tm.d, {
+              mapTypes: Em ? xm.G : xm.q,
+              value: Gm.mapOptions.mapType,
+              onChange: mm => {
+                const Hm = {
+                  mapType: mm
                 };
-                "customSchematic" !== ww && (dw.schematicIdList = []), sd(dw)
+                "customSchematic" !== mm && (Hm.schematicIdList = []), dH(Hm)
               },
-              showAll: Gw,
-              disabled: od,
-              children: "customSchematic" === Xw.mapOptions.mapType && (0, iw.jsxs)(iw.Fragment, {
-                children: [(0, iw.jsxs)("div", {
+              showAll: Wm,
+              disabled: AH,
+              children: "customSchematic" === Gm.mapOptions.mapType && (0, Cm.jsxs)(Cm.Fragment, {
+                children: [(0, Cm.jsxs)("div", {
                   className: "SchematicListTitle AnimFadeIn",
-                  children: [zw && qw("customLobby:selectWorldSchematic"), !zw && qw("customLobby:selectCustomLobbySchematics", {
-                    schematicLimit: ew
+                  children: [Em && um("customLobby:selectWorldSchematic"), !Em && um("customLobby:selectCustomLobbySchematics", {
+                    schematicLimit: Vm
                   })]
-                }), (0, iw.jsx)("div", {
-                  className: Ww()("SchematicListContainer AnimFadeIn", {
-                    SchematicListContainerDisabled: "Enter" !== rw
+                }), (0, Cm.jsx)("div", {
+                  className: Pm()("SchematicListContainer AnimFadeIn", {
+                    SchematicListContainerDisabled: "Enter" !== em
                   }),
-                  children: (0, iw.jsx)(Dw.b, {
-                    loading: null === Lw,
-                    schematics: null !== Lw && void 0 !== Lw ? Lw : [],
-                    onSchematicPicked: function(ww) {
-                      const dw = Xw.mapOptions.schematicIdList;
-                      if (dw.includes(ww.schematicId)) sd({
-                        schematicIdList: dw.filter((dw => dw !== ww.schematicId))
+                  children: (0, Cm.jsx)(km.e, {
+                    loading: null === Ym,
+                    schematics: null !== Ym && void 0 !== Ym ? Ym : [],
+                    onSchematicPicked: function(mm) {
+                      const Hm = Gm.mapOptions.schematicIdList;
+                      if (Hm.includes(mm.schematicId)) dH({
+                        schematicIdList: Hm.filter((Hm => Hm !== mm.schematicId))
                       });
                       else {
-                        if (ew && Xw.mapOptions.schematicIdList.length >= ew) return;
-                        sd({
-                          schematicIdList: [...Xw.mapOptions.schematicIdList, ww.schematicId]
+                        if (Vm && Gm.mapOptions.schematicIdList.length >= Vm) return;
+                        dH({
+                          schematicIdList: [...Gm.mapOptions.schematicIdList, mm.schematicId]
                         })
                       }
                     },
-                    selectedSchematicIdList: Xw.mapOptions.schematicIdList,
+                    selectedSchematicIdList: Gm.mapOptions.schematicIdList,
                     disableAutoExport: !0
                   })
                 })]
               })
-            }), Gw && (0, iw.jsxs)("div", {
+            }), Wm && (0, Cm.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, iw.jsx)("div", {
+              children: [(0, Cm.jsx)("div", {
                 className: "SectionTitle",
-                children: qw("customLobby:listedOptions")
-              }), (0, iw.jsxs)(sw.e, {
+                children: um("customLobby:listedOptions")
+              }), (0, Cm.jsxs)(dm.d, {
                 level: 2,
                 className: "SectionBody",
-                children: [(0, iw.jsx)(Nw.e, {
+                children: [(0, Cm.jsx)(Mm.f, {
                   label: "general:description",
                   className: "CustomLobbyDescription",
-                  disabled: "Enter" !== rw,
-                  children: (0, iw.jsx)(vw.b, {
-                    onValueChange: (ww, dw) => {
-                      dd("description", ww)
+                  disabled: "Enter" !== em,
+                  children: (0, Cm.jsx)(Dm.b, {
+                    onValueChange: (mm, Hm) => {
+                      HH("description", mm)
                     },
                     maxLength: 100,
-                    defaultValue: Xw.listedOptions.description
+                    defaultValue: Gm.listedOptions.description
                   })
-                }), (0, iw.jsx)(Nw.e, {
+                }), (0, Cm.jsx)(Mm.f, {
                   label: "general:color",
                   circleInfoText: "customLobby:lobbyColorDescription",
-                  disabled: "Enter" !== rw,
-                  children: (0, iw.jsx)(sw.e, {
+                  disabled: "Enter" !== em,
+                  children: (0, Cm.jsx)(dm.d, {
                     level: 2,
                     surface: "panel",
                     className: "OtherInput",
-                    children: (0, iw.jsx)("input", {
+                    children: (0, Cm.jsx)("input", {
                       type: "color",
-                      value: Xw.listedOptions.color,
-                      onChange: ww => {
-                        dd("color", ww.target.value)
+                      value: Gm.listedOptions.color,
+                      onChange: mm => {
+                        HH("color", mm.target.value)
                       }
                     })
                   })
-                }), (0, iw.jsx)(Nw.e, {
+                }), (0, Cm.jsx)(Mm.f, {
                   label: "general:emojis",
                   circleInfoText: "customLobby:lobbyEmojisDescription",
-                  disabled: "Enter" !== rw,
-                  children: (0, iw.jsx)(vw.b, {
-                    onValueChange: (ww, dw) => {
-                      dd("emojis", ww)
+                  disabled: "Enter" !== em,
+                  children: (0, Cm.jsx)(Dm.b, {
+                    onValueChange: (mm, Hm) => {
+                      HH("emojis", mm)
                     },
                     maxLength: 6,
-                    defaultValue: Xw.listedOptions.emojis
+                    defaultValue: Gm.listedOptions.emojis
                   })
                 })]
               })]
-            }), Gw && zw && (0, iw.jsxs)("div", {
+            }), Wm && Em && (0, Cm.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, iw.jsx)("div", {
+              children: [(0, Cm.jsx)("div", {
                 className: "SectionTitle",
-                children: qw("customLobby:advancedOptions")
-              }), (0, iw.jsxs)(sw.e, {
+                children: um("customLobby:advancedOptions")
+              }), (0, Cm.jsxs)(dm.d, {
                 level: 2,
                 className: "SectionBody",
-                children: [(0, iw.jsx)(Nw.e, {
+                children: [(0, Cm.jsx)(Mm.f, {
                   label: "classic:worldGenSeed",
-                  disabled: "Enter" !== rw,
-                  children: (0, iw.jsx)(vw.b, {
-                    onValueChange: (ww, dw) => {
-                      xd("worldGenSeed", ww)
+                  disabled: "Enter" !== em,
+                  children: (0, Cm.jsx)(Dm.b, {
+                    onValueChange: (mm, Hm) => {
+                      UH("worldGenSeed", mm)
                     },
-                    maxLength: Ew.F
+                    maxLength: qm.H
                   })
-                }), (0, iw.jsx)(Nw.e, {
+                }), (0, Cm.jsx)(Mm.f, {
                   label: "classic:disableProtectors",
-                  disabled: "Enter" !== rw,
-                  children: (0, iw.jsx)(Nw.d, {
-                    checked: Xw.worldOptions.disableProtectors,
-                    setChecked: ww => {
-                      xd("disableProtectors", ww)
+                  disabled: "Enter" !== em,
+                  children: (0, Cm.jsx)(Mm.c, {
+                    checked: Gm.worldOptions.disableProtectors,
+                    setChecked: mm => {
+                      UH("disableProtectors", mm)
                     }
                   })
-                }), (0, iw.jsx)(Nw.e, {
+                }), (0, Cm.jsx)(Mm.f, {
                   label: "classic:disableTribeCreation",
-                  disabled: "Enter" !== rw,
-                  children: (0, iw.jsx)(Nw.d, {
-                    checked: Xw.worldOptions.disableTribeCreation,
-                    setChecked: ww => {
-                      xd("disableTribeCreation", ww)
+                  disabled: "Enter" !== em,
+                  children: (0, Cm.jsx)(Mm.c, {
+                    checked: Gm.worldOptions.disableTribeCreation,
+                    setChecked: mm => {
+                      UH("disableTribeCreation", mm)
                     }
                   })
-                }), (0, iw.jsx)(Nw.e, {
+                }), (0, Cm.jsx)(Mm.f, {
                   label: "classic:voidDeathHeight",
                   circleInfoText: "classic:voidDeathHeightDescription",
-                  disabled: "Enter" !== rw,
-                  children: (0, iw.jsx)("input", {
+                  disabled: "Enter" !== em,
+                  children: (0, Cm.jsx)("input", {
                     type: "number",
-                    max: yw.R,
-                    value: null !== (Ow = Xw.worldOptions.voidDeathHeight) && void 0 !== Ow ? Ow : "",
-                    onChange: ww => {
-                      const dw = parseInt(ww.target.value);
-                      xd("voidDeathHeight", isNaN(dw) ? null : dw)
+                    max: Qm.F,
+                    value: null !== (Bm = Gm.worldOptions.voidDeathHeight) && void 0 !== Bm ? Bm : "",
+                    onChange: mm => {
+                      const Hm = parseInt(mm.target.value);
+                      UH("voidDeathHeight", isNaN(Hm) ? null : Hm)
                     }
                   })
-                }), (0, iw.jsx)(Nw.e, {
+                }), (0, Cm.jsx)(Mm.f, {
                   label: "classic:disableLobbySpawn",
-                  disabled: "Enter" !== rw,
-                  children: (0, iw.jsx)(Nw.d, {
-                    checked: Xw.worldOptions.disableLobbySpawn,
-                    setChecked: ww => {
-                      xd("disableLobbySpawn", ww)
+                  disabled: "Enter" !== em,
+                  children: (0, Cm.jsx)(Mm.c, {
+                    checked: Gm.worldOptions.disableLobbySpawn,
+                    setChecked: mm => {
+                      UH("disableLobbySpawn", mm)
                     }
                   })
-                }), (0, iw.jsx)(Nw.e, {
+                }), (0, Cm.jsx)(Mm.f, {
                   label: "classic:worldBorder",
                   circleInfoText: "classic:worldBorderDescription",
-                  disabled: "Enter" !== rw,
-                  children: (0, iw.jsx)("input", {
+                  disabled: "Enter" !== em,
+                  children: (0, Cm.jsx)("input", {
                     type: "number",
-                    min: yw.Z,
-                    max: yw.S,
-                    value: null !== (aw = Xw.worldOptions.worldBorder) && void 0 !== aw ? aw : "",
-                    onChange: ww => {
-                      const dw = parseInt(ww.target.value);
-                      xd("worldBorder", isNaN(dw) ? null : dw)
+                    min: Qm.R,
+                    max: Qm.J,
+                    value: null !== (nm = Gm.worldOptions.worldBorder) && void 0 !== nm ? nm : "",
+                    onChange: mm => {
+                      const Hm = parseInt(mm.target.value);
+                      UH("worldBorder", isNaN(Hm) ? null : Hm)
                     }
                   })
-                }), (0, iw.jsx)(Nw.e, {
+                }), (0, Cm.jsx)(Mm.f, {
                   label: "classic:disableMobs",
-                  disabled: "Enter" !== rw,
-                  children: (0, iw.jsx)(Nw.d, {
-                    checked: Xw.worldOptions.disableMobs,
-                    setChecked: ww => {
-                      xd("disableMobs", ww)
+                  disabled: "Enter" !== em,
+                  children: (0, Cm.jsx)(Mm.c, {
+                    checked: Gm.worldOptions.disableMobs,
+                    setChecked: mm => {
+                      UH("disableMobs", mm)
                     }
                   })
-                }), (0, iw.jsx)(Nw.e, {
+                }), (0, Cm.jsx)(Mm.f, {
                   label: "classic:disableReplays",
                   circleInfoText: "classic:disableReplaysDescription",
-                  disabled: "Enter" !== rw,
-                  children: (0, iw.jsx)(Nw.d, {
-                    checked: !0 === Xw.worldOptions.disableReplays,
-                    setChecked: ww => {
-                      xd("disableReplays", ww)
+                  disabled: "Enter" !== em,
+                  children: (0, Cm.jsx)(Mm.c, {
+                    checked: !0 === Gm.worldOptions.disableReplays,
+                    setChecked: mm => {
+                      UH("disableReplays", mm)
                     }
                   })
                 })]
               })]
-            }), zw && (0, iw.jsx)(fw.d, {
-              callbacks: Kd,
-              disabled: "Enter" !== rw,
-              advancedMode: Gw
+            }), Em && (0, Cm.jsx)(cm.d, {
+              callbacks: xH,
+              disabled: "Enter" !== em,
+              advancedMode: Wm
             })]
           })
-        }), (0, iw.jsxs)("div", {
+        }), (0, Cm.jsxs)("div", {
           className: "CreateCustomLobbyFooter",
-          children: [(0, iw.jsx)(mw.m, {
+          children: [(0, Cm.jsx)(am.h, {
             className: "CreateCustomLobbyButton",
             padDefaultFocus: !0,
-            loading: "Enter" !== rw,
+            loading: "Enter" !== em,
             onClick: () => {
               !async function() {
-                if ("Enter" === rw) {
-                  lw("Loading"), Qw("");
+                if ("Enter" === em) {
+                  Sm("Loading"), gm("");
                   try {
-                    await bw.c.createCustomLobby(Xw), lw("Success")
-                  } catch (ww) {
-                    Qw(ww.message), console.error(ww.message), lw("Enter")
+                    await bm.c.createCustomLobby(Gm), Sm("Success")
+                  } catch (mm) {
+                    gm(mm.message), console.error(mm.message), Sm("Enter")
                   }
                 }
               }()
             },
-            children: qw("general:create")
-          }), zw && (0, iw.jsx)("div", {
+            children: um("general:create")
+          }), Em && (0, Cm.jsx)("div", {
             className: "CreateCustomLobbyAdvancedToggle",
-            "data-pad-ignore": od || void 0,
-            children: (0, iw.jsx)(Nw.e, {
+            "data-pad-ignore": AH || void 0,
+            children: (0, Cm.jsx)(Mm.f, {
               label: "customLobby:showAdvancedOptions",
-              disabled: od,
+              disabled: AH,
               onLabelClick: () => {
-                Fw(!Gw)
+                Om(!Wm)
               },
-              children: (0, iw.jsx)(Nw.d, {
-                checked: Gw,
-                setChecked: Fw
+              children: (0, Cm.jsx)(Mm.c, {
+                checked: Wm,
+                setChecked: Om
               })
             })
-          }), kw && (0, iw.jsx)("div", {
+          }), rm && (0, Cm.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: kw
+            children: rm
           })]
         })]
       })
     }
   },
-  39530: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => Ww
+  39694: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => Pm
     });
-    var sw = xw(1412),
-      Kw = xw.n(sw),
-      ow = xw(66),
-      vw = xw(2470),
-      Ow = xw(1446);
+    var dm = Um(1319),
+      xm = Um.n(dm),
+      Am = Um(50),
+      Dm = Um(2333),
+      Bm = Um(1361);
 
-    function Ww(ww) {
+    function Pm(mm) {
       let {
-        locked: dw,
-        children: xw
-      } = ww;
-      const sw = (0, ow.useRef)(null),
-        Ww = (0, vw.e)(sw, "y");
-      return (0, Ow.jsx)("div", {
-        ref: sw,
-        className: Kw()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: Ww.before,
-          CreateCustomLobbyBodyMoreBelow: Ww.after
+        locked: Hm,
+        children: Um
+      } = mm;
+      const dm = (0, Am.useRef)(null),
+        Pm = (0, Dm.l)(dm, "y");
+      return (0, Bm.jsx)("div", {
+        ref: dm,
+        className: xm()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: Pm.before,
+          CreateCustomLobbyBodyMoreBelow: Pm.after
         }),
-        "data-pad-ignore": dw || void 0,
-        children: xw
+        "data-pad-ignore": Hm || void 0,
+        children: Um
       })
     }
   },
-  39525: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => bw,
-      c: () => Dw
+  39687: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => bm,
+      h: () => km
     });
-    var sw = xw(66),
-      Kw = xw(1897),
-      ow = xw(1567),
-      vw = xw(2059),
-      Ow = xw(7081),
-      Ww = xw(8643),
-      Sw = xw(1649),
-      Cw = xw(1685),
-      Hw = xw(1446);
+    var dm = Um(50),
+      xm = Um(1814),
+      Am = Um(1471),
+      Dm = Um(1957),
+      Bm = Um(7108),
+      Pm = Um(8701),
+      Lm = Um(1544),
+      Fm = Um(1585),
+      hm = Um(1361);
 
-    function bw(ww) {
+    function bm(mm) {
       let {
-        loading: dw,
-        schematics: xw,
-        onSchematicPicked: sw,
-        selectedSchematicIdList: Kw = [],
-        disableAutoExport: Ww
-      } = ww;
+        loading: Hm,
+        schematics: Um,
+        onSchematicPicked: dm,
+        selectedSchematicIdList: xm = [],
+        disableAutoExport: Pm
+      } = mm;
       const {
-        t: Sw
-      } = (0, ow.I)();
-      return (0, Hw.jsxs)("div", {
+        t: Lm
+      } = (0, Am.I)();
+      return (0, hm.jsxs)("div", {
         className: "SchematicList",
-        children: [dw && (0, Hw.jsx)(vw.b, {}), !dw && 0 === xw.length && (0, Hw.jsx)("div", {
+        children: [Hm && (0, hm.jsx)(Dm.e, {}), !Hm && 0 === Um.length && (0, hm.jsx)("div", {
           className: "NoSchematicsText",
-          children: Sw("worldBuilder:noSavedSchematic")
-        }), !dw && xw.map((ww => (0, Hw.jsx)(Ow.i, {
+          children: Lm("worldBuilder:noSavedSchematic")
+        }), !Hm && Um.map((mm => (0, hm.jsx)(Bm.e, {
           source: {
             type: "schematic",
-            schematic: ww
+            schematic: mm
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            sw(ww)
+            dm(mm)
           },
-          isSelected: Kw.includes(ww.schematicId),
+          isSelected: xm.includes(mm.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: ww.isAutoExported && Ww,
+          disabled: mm.isAutoExported && Pm,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, ww.schematicId)))]
+        }, mm.schematicId)))]
       })
     }
 
-    function mw(ww) {
+    function am(mm) {
       let {
-        ownedSchematics: dw,
-        currentWorldSchematicId: xw,
-        onClose: Kw
-      } = ww;
+        ownedSchematics: Hm,
+        currentWorldSchematicId: Um,
+        onClose: xm
+      } = mm;
       const {
-        t: vw
-      } = (0, ow.I)(), [Ow, mw] = (0, sw.useState)(null);
-      return (0, Hw.jsxs)("div", {
+        t: Dm
+      } = (0, Am.I)(), [Bm, am] = (0, dm.useState)(null);
+      return (0, hm.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === Ow && (0, Hw.jsxs)(Hw.Fragment, {
-          children: [(0, Hw.jsx)(Cw.d, {
+        children: [null === Bm && (0, hm.jsxs)(hm.Fragment, {
+          children: [(0, hm.jsx)(Fm.b, {
             role: "heading",
             "aria-level": 1,
-            children: vw("worldBuilder:schematicList")
-          }), (0, Hw.jsxs)("div", {
+            children: Dm("worldBuilder:schematicList")
+          }), (0, hm.jsxs)("div", {
             className: "SchematicPopupBody",
-            children: [(0, Hw.jsx)("h2", {
+            children: [(0, hm.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: vw("worldBuilder:clickSchematicForOptions")
-            }), (0, Hw.jsx)(Sw.e, {
+              children: Dm("worldBuilder:clickSchematicForOptions")
+            }), (0, hm.jsx)(Lm.d, {
               level: 2,
               className: "SchematicPopupSchematicListContainer",
-              children: (0, Hw.jsx)(bw, {
+              children: (0, hm.jsx)(bm, {
                 loading: !1,
-                schematics: dw,
-                onSchematicPicked: ww => {
-                  mw(ww)
+                schematics: Hm,
+                onSchematicPicked: mm => {
+                  am(mm)
                 },
                 disableAutoExport: !1
               })
             })]
           })]
-        }), null !== Ow && (0, Hw.jsx)(Ww.g, {
-          schematic: Ow,
-          inSourceWorld: Ow.schematicId === xw,
-          onSchematicUpdate: ww => {
-            mw(ww)
+        }), null !== Bm && (0, hm.jsx)(Pm.h, {
+          schematic: Bm,
+          inSourceWorld: Bm.schematicId === Um,
+          onSchematicUpdate: mm => {
+            am(mm)
           },
           onClose: () => {
-            mw(null), Kw()
+            am(null), xm()
           }
         })]
       })
     }
 
-    function Dw(ww) {
+    function km(mm) {
       let {
-        ownedSchematics: dw,
-        currentWorldSchematicId: xw,
-        onClose: sw
-      } = ww;
-      Kw.NotificationProvider.showCustomPopup({
-        body: ww => (0, Hw.jsx)(mw, {
-          ownedSchematics: dw,
-          currentWorldSchematicId: xw,
-          onClose: ww
+        ownedSchematics: Hm,
+        currentWorldSchematicId: Um,
+        onClose: dm
+      } = mm;
+      xm.NotificationProvider.showCustomPopup({
+        body: mm => (0, hm.jsx)(am, {
+          ownedSchematics: Hm,
+          currentWorldSchematicId: Um,
+          onClose: mm
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: sw,
+        onClose: dm,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  8621: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => bw
+  8672: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => bm
     });
-    var sw = xw(1412),
-      Kw = xw.n(sw),
-      ow = xw(1943),
-      vw = xw(2059),
-      Ow = xw(5902),
-      Ww = xw(879),
-      Sw = xw(5874),
-      Cw = xw(7122),
-      Hw = xw(1446);
+    var dm = Um(1319),
+      xm = Um.n(dm),
+      Am = Um(1844),
+      Dm = Um(1957),
+      Bm = Um(5891),
+      Pm = Um(843),
+      Lm = Um(5862),
+      Fm = Um(7144),
+      hm = Um(1361);
 
-    function bw(ww) {
+    function bm(mm) {
       let {
-        game: dw,
-        defer: xw = !1
-      } = ww;
-      const sw = (0, Ww.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        bw = (0, Sw.f)(dw, sw),
-        mw = (0, Ow.g)(bw, {
-          defer: xw
+        game: Hm,
+        defer: Um = !1
+      } = mm;
+      const dm = (0, Pm.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        bm = (0, Lm.g)(Hm, dm),
+        am = (0, Bm.e)(bm, {
+          defer: Um
         }),
-        Dw = void 0 !== mw.blurhash;
-      return (0, Hw.jsxs)("div", {
+        km = void 0 !== am.blurhash;
+      return (0, hm.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [mw.isLoading && !Dw && (0, Hw.jsx)(vw.b, {
+        children: [am.isLoading && !km && (0, hm.jsx)(Dm.e, {
           loaderType: "Secondary"
-        }), !mw.failed && (null !== mw.src || Dw) && (0, Hw.jsx)("div", {
-          className: Kw()("SchematicImage", Cw.i, {
-            SchematicImageFadeIn: mw.fadeIn && !Dw
+        }), !am.failed && (null !== am.src || km) && (0, hm.jsx)("div", {
+          className: xm()("SchematicImage", Fm.k, {
+            SchematicImageFadeIn: am.fadeIn && !km
           }),
-          style: (0, Cw.e)(mw),
-          children: (0, Hw.jsx)(Cw.d, {
-            image: mw
+          style: (0, Fm.g)(am),
+          children: (0, hm.jsx)(Fm.e, {
+            image: am
           })
-        }), mw.failed && (0, Hw.jsx)("div", {
+        }), am.failed && (0, hm.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, Hw.jsx)(ow.b, {
+          children: (0, hm.jsx)(Am.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  8733: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => tw
+  8806: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => lm
     });
-    var sw = xw(66),
-      Kw = xw(1412),
-      ow = xw.n(Kw),
-      vw = xw(8704),
-      Ow = xw(2059),
-      Ww = xw(1567),
-      Sw = xw(6709),
-      Cw = xw(6876),
-      Hw = xw(1943),
-      bw = xw(6713),
-      mw = xw(8739),
-      Dw = xw(8755),
-      Yw = xw(1446);
+    var dm = Um(50),
+      xm = Um(1319),
+      Am = Um.n(xm),
+      Dm = Um(8769),
+      Bm = Um(1957),
+      Pm = Um(1471),
+      Lm = Um(6750),
+      Fm = Um(6910),
+      hm = Um(1844),
+      bm = Um(6756),
+      am = Um(8809),
+      km = Um(8822),
+      Rm = Um(1361);
 
-    function tw(ww) {
+    function lm(mm) {
       let {
-        folderName: dw,
-        onTexturePackUpdated: Kw,
-        disabled: tw = !1,
-        maxFileSizeMb: Mw,
-        packOwner: nw
-      } = ww;
+        folderName: Hm,
+        onTexturePackUpdated: xm,
+        disabled: lm = !1,
+        maxFileSizeMb: Im,
+        packOwner: Nm
+      } = mm;
       const {
-        t: Vw
-      } = (0, Ww.I)(), [Iw, Nw] = (0, sw.useState)(!1), [Pw, yw] = (0, sw.useState)(null), [Ew, fw] = (0, sw.useState)([]), Jw = (0, sw.useRef)(null);
-      async function pw(ww) {
-        Nw(!0), fw([]), Jw.current = null;
+        t: sm
+      } = (0, Pm.I)(), [pm, Mm] = (0, dm.useState)(!1), [Km, Qm] = (0, dm.useState)(null), [qm, cm] = (0, dm.useState)([]), Xm = (0, dm.useRef)(null);
+      async function tm(mm) {
+        Mm(!0), cm([]), Xm.current = null;
         try {
           const {
-            texturePackJson: dw,
-            warnings: sw
-          } = await (0, Sw.l)(ww);
-          if ("customGame" === nw && (0, Cw.g)(dw)) return void yw(Vw(Cw.c));
-          if (void 0 !== Mw) {
-            const ww = JSON.stringify(dw).length / 1048576;
-            if (ww > Mw) return void yw(Vw("customTexturePack:packTooBig", {
-              size: ww.toFixed(1),
-              max: Mw
+            texturePackJson: Hm,
+            warnings: dm
+          } = await (0, Lm.p)(mm);
+          if ("customGame" === Nm && (0, Fm.k)(Hm)) return void Qm(sm(Fm.b));
+          if (void 0 !== Im) {
+            const mm = JSON.stringify(Hm).length / 1048576;
+            if (mm > Im) return void Qm(sm("customTexturePack:packTooBig", {
+              size: mm.toFixed(1),
+              max: Im
             }))
           }
-          yw(null);
-          const ow = sw.map((ww => {
+          Qm(null);
+          const Am = dm.map((mm => {
             let {
-              translationKey: dw,
-              params: xw
-            } = ww;
-            return (0, mw.i)(Vw, dw, xw)
+              translationKey: Hm,
+              params: Um
+            } = mm;
+            return (0, am.i)(sm, Hm, Um)
           }));
-          fw(ow), Kw(dw), Jw.current = dw,
-            function(ww, dw) {
-              const sw = ww.modelOverrides;
-              sw && xw.e(301).then((() => xw(40151))).then((xw => {
+          cm(Am), xm(Hm), Xm.current = Hm,
+            function(mm, Hm) {
+              const dm = mm.modelOverrides;
+              dm && Um.e(301).then((() => Um(40295))).then((Um => {
                 let {
-                  packDisplayName: Kw,
-                  refusedPackModels: ow,
-                  packModelSummary: vw
-                } = xw;
-                const Ow = Kw(ww.metaData),
-                  Ww = vw(Ow, ow(Ow, sw, !1));
-                Ww && dw(Ww)
-              })).catch((ww => {
-                console.error("Checking the texture pack's models failed:", ww)
+                  packDisplayName: xm,
+                  refusedPackModels: Am,
+                  packModelSummary: Dm
+                } = Um;
+                const Bm = xm(mm.metaData),
+                  Pm = Dm(Bm, Am(Bm, dm, !1));
+                Pm && Hm(Pm)
+              })).catch((mm => {
+                console.error("Checking the texture pack's models failed:", mm)
               }))
-            }(dw, (ww => {
-              Jw.current === dw && fw([...ow, ww])
+            }(Hm, (mm => {
+              Xm.current === Hm && cm([...Am, mm])
             }))
-        } catch (dw) {
-          if (dw instanceof bw.d) {
-            const ww = "customTexturePack:invalidPack" !== dw.translationKey || (0, Dw.g)() ? dw.translationKey : "customTexturePack:invalidPackZip";
-            yw((0, mw.i)(Vw, ww, dw.params))
-          } else console.error("Couldn't read the texture pack", dw), yw(Vw("customTexturePack:errorTitle"))
+        } catch (Hm) {
+          if (Hm instanceof bm.b) {
+            const mm = "customTexturePack:invalidPack" !== Hm.translationKey || (0, km.g)() ? Hm.translationKey : "customTexturePack:invalidPackZip";
+            Qm((0, am.i)(sm, mm, Hm.params))
+          } else console.error("Couldn't read the texture pack", Hm), Qm(sm("customTexturePack:errorTitle"))
         } finally {
-          Nw(!1)
+          Mm(!1)
         }
       }
       const {
-        getRootProps: Tw,
-        getInputProps: Uw,
-        isDragActive: iw,
-        open: aw
-      } = (0, vw.c)({
-        onDrop: pw,
+        getRootProps: jm,
+        getInputProps: Zm,
+        isDragActive: Cm,
+        open: nm
+      } = (0, Dm.b)({
+        onDrop: tm,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: tw
+        disabled: lm
       });
-      return (0, Yw.jsxs)("div", {
+      return (0, Rm.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, Yw.jsxs)("div", {
+        children: [(0, Rm.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [Vw("settingsMenu:customTextureWarning"), ".", (0, Yw.jsx)("br", {}), Vw("settingsMenu:viewDocumentation"), ":", " ", (0, Yw.jsx)("a", {
+          children: [sm("settingsMenu:customTextureWarning"), ".", (0, Rm.jsx)("br", {}), sm("settingsMenu:viewDocumentation"), ":", " ", (0, Rm.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), Pw && (0, Yw.jsxs)("div", {
+        }), Km && (0, Rm.jsxs)("div", {
           className: "CustomTextureError",
-          children: [Vw("general:error"), ": ", Pw]
-        }), Ew.length > 0 && (0, Yw.jsxs)("div", {
+          children: [sm("general:error"), ": ", Km]
+        }), qm.length > 0 && (0, Rm.jsxs)("div", {
           className: "CustomTexturePackWarnings",
-          children: [(0, Yw.jsx)("div", {
-            children: Vw("customTexturePack:loadedWithSkips")
-          }), Ew.map((ww => (0, Yw.jsx)("div", {
-            children: ww
-          }, ww)))]
-        }), (0, Yw.jsxs)("div", {
-          ...Tw({
-            className: ow()("CustomTextureFolderUpload", {
-              ActiveDrag: iw,
-              Disabled: tw
+          children: [(0, Rm.jsx)("div", {
+            children: sm("customTexturePack:loadedWithSkips")
+          }), qm.map((mm => (0, Rm.jsx)("div", {
+            children: mm
+          }, mm)))]
+        }), (0, Rm.jsxs)("div", {
+          ...jm({
+            className: Am()("CustomTextureFolderUpload", {
+              ActiveDrag: Cm,
+              Disabled: lm
             })
           }),
-          children: [(0, Yw.jsx)("input", {
-            ...Uw({
+          children: [(0, Rm.jsx)("input", {
+            ...Zm({
               webkitdirectory: "true"
             })
-          }), Iw && (0, Yw.jsx)("div", {
+          }), pm && (0, Rm.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, Yw.jsx)(Ow.b, {})
-          }), !Iw && !iw && dw && (0, Yw.jsxs)(Yw.Fragment, {
-            children: [(0, Yw.jsx)("div", {
+            children: (0, Rm.jsx)(Bm.e, {})
+          }), !pm && !Cm && Hm && (0, Rm.jsxs)(Rm.Fragment, {
+            children: [(0, Rm.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, Yw.jsx)(Hw.b, {
+              children: (0, Rm.jsx)(hm.d, {
                 name: "folder-image"
               })
-            }), (0, Yw.jsx)("div", {
+            }), (0, Rm.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: dw
+              children: Hm
             })]
-          }), !Iw && (iw || !dw) && (0, Yw.jsxs)(Yw.Fragment, {
-            children: [(0, Yw.jsx)("div", {
+          }), !pm && (Cm || !Hm) && (0, Rm.jsxs)(Rm.Fragment, {
+            children: [(0, Rm.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, Yw.jsx)(Hw.b, {
+              children: (0, Rm.jsx)(hm.d, {
                 name: "up-from-bracket"
               })
-            }), (0, Yw.jsx)("div", {
+            }), (0, Rm.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: Vw((0, Dw.g)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: sm((0, km.g)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !Iw && (0, Yw.jsx)(Dw.d, {
-            disabled: tw,
-            openFolderPicker: aw,
-            onFiles: ww => {
-              pw(ww)
+          }), !pm && (0, Rm.jsx)(km.d, {
+            disabled: lm,
+            openFolderPicker: nm,
+            onFiles: mm => {
+              tm(mm)
             }
           })]
         })]
       })
     }
   },
-  8755: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Cw,
-      g: () => Sw
+  8822: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Fm,
+      g: () => Lm
     });
-    var sw = xw(66),
-      Kw = xw(2053),
-      ow = xw(1567),
-      vw = xw(106),
-      Ow = xw(6629),
-      Ww = xw(1446);
+    var dm = Um(50),
+      xm = Um(1946),
+      Am = Um(1471),
+      Dm = Um(92),
+      Bm = Um(6691),
+      Pm = Um(1361);
 
-    function Sw() {
-      return !(0, vw.isMobile)()
+    function Lm() {
+      return !(0, Dm.isMobile)()
     }
 
-    function Cw(ww) {
+    function Fm(mm) {
       let {
-        disabled: dw,
-        openFolderPicker: xw,
-        onFiles: vw
-      } = ww;
+        disabled: Hm,
+        openFolderPicker: Um,
+        onFiles: Dm
+      } = mm;
       const {
-        t: Cw
-      } = (0, ow.I)(), Hw = (0, sw.useRef)(null);
-      return (0, Ww.jsxs)("div", {
+        t: Fm
+      } = (0, Am.I)(), hm = (0, dm.useRef)(null);
+      return (0, Pm.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, Ww.jsx)("input", {
-          ref: Hw,
+        children: [(0, Pm.jsx)("input", {
+          ref: hm,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(ww) {
-            const dw = Array.from(ww.target.files);
-            ww.target.value = "", vw(dw)
+          onChange: function(mm) {
+            const Hm = Array.from(mm.target.files);
+            mm.target.value = "", Dm(Hm)
           }
-        }), Sw() && (0, Ww.jsx)(Kw.f, {
-          disabled: dw,
-          onClick: xw,
-          children: Cw("general:chooseFolder")
-        }), (0, Ww.jsx)(Kw.f, {
-          disabled: dw,
+        }), Lm() && (0, Pm.jsx)(xm.d, {
+          disabled: Hm,
+          onClick: Um,
+          children: Fm("general:chooseFolder")
+        }), (0, Pm.jsx)(xm.d, {
+          disabled: Hm,
           onClick: () => {
-            (0, Ow.g)(Hw.current)
+            (0, Bm.g)(hm.current)
           },
-          children: Cw("general:chooseZip")
+          children: Fm("general:chooseZip")
         })]
       })
     }
   },
-  8729: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => Yw,
-      h: () => tw
+  8803: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => Rm,
+      d: () => lm
     });
-    var sw = xw(6709),
-      Kw = xw(3246),
-      ow = xw(66),
-      vw = xw(1412),
-      Ow = xw.n(vw),
-      Ww = xw(1649),
-      Sw = xw(2059),
-      Cw = xw(6703),
-      Hw = xw(1897),
-      bw = xw(8733),
-      mw = xw(8761),
-      Dw = xw(1446);
+    var dm = Um(6750),
+      xm = Um(3181),
+      Am = Um(50),
+      Dm = Um(1319),
+      Bm = Um.n(Dm),
+      Pm = Um(1544),
+      Lm = Um(1957),
+      Fm = Um(6745),
+      hm = Um(1814),
+      bm = Um(8806),
+      am = Um(8826),
+      km = Um(1361);
 
-    function Yw() {
-      var ww;
-      const [, dw] = (0, ow.useReducer)((ww => ww + 1), 0);
+    function Rm() {
+      var mm;
+      const [, Hm] = (0, Am.useReducer)((mm => mm + 1), 0);
 
-      function xw(ww) {
-        Cw.b.setFromJson(ww, "player");
-        const xw = Cw.b.saveTexturePack(),
-          sw = Cw.b.toJson();
-        xw.then((ww => {
-          ww && (0, mw.d)(sw)
-        })), dw()
+      function Um(mm) {
+        Fm.e.setFromJson(mm, "player");
+        const Um = Fm.e.saveTexturePack(),
+          dm = Fm.e.toJson();
+        Um.then((mm => {
+          mm && (0, am.d)(dm)
+        })), Hm()
       }
-      async function vw(ww) {
-        if (Cw.b.getId() !== ww.metaData.id) {
-          if (Cw.b.getId() === Kw.r.CUSTOM && Cw.b.getFromFolderName()) {
-            const ww = Hw.NotificationProvider.showPromptPopup({
+      async function Dm(mm) {
+        if (Fm.e.getId() !== mm.metaData.id) {
+          if (Fm.e.getId() === xm.n.CUSTOM && Fm.e.getFromFolderName()) {
+            const mm = hm.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -928,27 +928,27 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await ww.getResult()) return
+            if (!0 !== await mm.getResult()) return
           }
-          xw(ww)
+          Um(mm)
         }
       }
-      const Ow = sw.e,
-        Ww = [Ow, ...Object.values(Kw.r).filter((ww => ww !== Ow))];
-      return (0, Dw.jsx)(Dw.Fragment, {
-        children: (0, Dw.jsxs)("div", {
+      const Bm = dm.c,
+        Pm = [Bm, ...Object.values(xm.n).filter((mm => mm !== Bm))];
+      return (0, km.jsx)(km.Fragment, {
+        children: (0, km.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, Dw.jsx)("div", {
+          children: [(0, km.jsx)("div", {
             className: "TexturePackList",
-            children: Ww.map((ww => (0, Dw.jsx)(tw, {
-              id: ww,
-              isSelected: ww === Cw.b.getId(),
-              setSelected: vw
-            }, ww)))
-          }), Cw.b.getId() === Kw.r.CUSTOM && (0, Dw.jsx)(bw.e, {
-            folderName: null !== (ww = Cw.b.getFromFolderName()) && void 0 !== ww ? ww : null,
-            onTexturePackUpdated: function(ww) {
-              xw(ww)
+            children: Pm.map((mm => (0, km.jsx)(lm, {
+              id: mm,
+              isSelected: mm === Fm.e.getId(),
+              setSelected: Dm
+            }, mm)))
+          }), Fm.e.getId() === xm.n.CUSTOM && (0, km.jsx)(bm.e, {
+            folderName: null !== (mm = Fm.e.getFromFolderName()) && void 0 !== mm ? mm : null,
+            onTexturePackUpdated: function(mm) {
+              Um(mm)
             },
             packOwner: "player"
           })]
@@ -956,301 +956,301 @@ export const modules = {
       })
     }
 
-    function tw(ww) {
+    function lm(mm) {
       let {
-        id: dw,
-        isSelected: xw,
-        setSelected: vw,
-        disabled: Cw = !1
-      } = ww;
-      const [Hw, bw] = (0, ow.useState)(!0), [mw, Yw] = (0, ow.useState)(""), [tw, Mw] = (0, ow.useState)(""), [nw, Vw] = (0, ow.useState)(""), Iw = (0, ow.useRef)({});
-      return (0, ow.useEffect)((() => {
-        (0, sw.k)(dw).then((ww => {
-          var dw;
-          ww && (Iw.current = ww, bw(!1), Yw(Iw.current.metaData.name), Mw(Iw.current.metaData.author), Vw(null !== (dw = Iw.current.metaData.previewImage) && void 0 !== dw ? dw : ""))
-        })).catch((ww => {
-          console.warn(`Failed to fetch texture pack ${dw}`, ww)
+        id: Hm,
+        isSelected: Um,
+        setSelected: Dm,
+        disabled: Fm = !1
+      } = mm;
+      const [hm, bm] = (0, Am.useState)(!0), [am, Rm] = (0, Am.useState)(""), [lm, Im] = (0, Am.useState)(""), [Nm, sm] = (0, Am.useState)(""), pm = (0, Am.useRef)({});
+      return (0, Am.useEffect)((() => {
+        (0, dm.l)(Hm).then((mm => {
+          var Hm;
+          mm && (pm.current = mm, bm(!1), Rm(pm.current.metaData.name), Im(pm.current.metaData.author), sm(null !== (Hm = pm.current.metaData.previewImage) && void 0 !== Hm ? Hm : ""))
+        })).catch((mm => {
+          console.warn(`Failed to fetch texture pack ${Hm}`, mm)
         }))
-      }), [dw]), (0, Dw.jsxs)(Ww.e, {
+      }), [Hm]), (0, km.jsxs)(Pm.d, {
         level: 3,
         "data-pad-focusable": !0,
-        "aria-disabled": Cw || void 0,
-        className: Ow()("TexturePack", {
-          Selected: xw,
-          Custom: dw === Kw.r.CUSTOM,
-          Disabled: Cw
+        "aria-disabled": Fm || void 0,
+        className: Bm()("TexturePack", {
+          Selected: Um,
+          Custom: Hm === xm.n.CUSTOM,
+          Disabled: Fm
         }),
         onClick: () => {
-          Hw || Cw || vw(Iw.current)
+          hm || Fm || Dm(pm.current)
         },
-        children: [(0, Dw.jsx)("div", {
+        children: [(0, km.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: nw ? `url(${nw})` : void 0
+            backgroundImage: Nm ? `url(${Nm})` : void 0
           }
-        }), Hw && (0, Dw.jsx)("div", {
+        }), hm && (0, km.jsx)("div", {
           className: "TexturePackName",
-          children: (0, Dw.jsx)(Sw.b, {})
-        }), !Hw && mw && (0, Dw.jsx)("div", {
+          children: (0, km.jsx)(Lm.e, {})
+        }), !hm && am && (0, km.jsx)("div", {
           className: "TexturePackName",
-          children: mw
-        }), !Hw && tw && (0, Dw.jsx)("div", {
+          children: am
+        }), !hm && lm && (0, km.jsx)("div", {
           className: "TexturePackAuthor",
-          children: tw
+          children: lm
         })]
       })
     }
   },
-  8739: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => Ow,
-      e: () => vw,
-      i: () => ow
+  8809: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Bm,
+      h: () => Dm,
+      i: () => Am
     });
-    var sw = xw(8742);
-    const Kw = [ww => ww.strict ? "strict" : "nonStrict", ww => ww.program];
+    var dm = Um(8811);
+    const xm = [mm => mm.strict ? "strict" : "nonStrict", mm => mm.program];
 
-    function ow(ww, dw) {
-      let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const sw = {};
-      for (const Kw in xw) sw[Kw] = `\0${Kw}\0`;
-      return ww(dw, sw).replace(/\0(\w+)\0/g, ((ww, dw) => xw[dw]))
+    function Am(mm, Hm) {
+      let Um = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const dm = {};
+      for (const xm in Um) dm[xm] = `\0${xm}\0`;
+      return mm(Hm, dm).replace(/\0(\w+)\0/g, ((mm, Hm) => Um[Hm]))
     }
 
-    function vw(ww) {
-      return null === ww.file ? null : ww.line > 0 ? `${ww.file}:${ww.line}` : ww.file
+    function Dm(mm) {
+      return null === mm.file ? null : mm.line > 0 ? `${mm.file}:${mm.line}` : mm.file
     }
 
-    function Ow(ww) {
-      const dw = new Map(ww.map((ww => [Ww(ww).join("."), ww])));
-      if (0 === dw.size) return [];
-      const xw = Cw([...dw.values()]);
-      return 0 === xw[0].length ? [] : xw
+    function Bm(mm) {
+      const Hm = new Map(mm.map((mm => [Pm(mm).join("."), mm])));
+      if (0 === Hm.size) return [];
+      const Um = Fm([...Hm.values()]);
+      return 0 === Um[0].length ? [] : Um
     }
 
-    function Ww(ww) {
-      return Kw.map((dw => dw(ww)))
+    function Pm(mm) {
+      return xm.map((Hm => Hm(mm)))
     }
-    const Sw = Kw.map((ww => new Set(sw.i.map(ww)).size));
+    const Lm = xm.map((mm => new Set(dm.g.map(mm)).size));
 
-    function Cw(ww) {
-      const dw = Kw.map((dw => new Set(ww.map(dw)))),
-        xw = dw.reduce(((ww, dw) => ww * dw.size), 1),
-        sw = dw.every(((ww, dw) => 1 === ww.size || ww.size === Sw[dw]));
-      if (xw === ww.length && sw) return [Kw.filter(((ww, xw) => 1 === dw[xw].size)).map((dw => dw(ww[0])))];
-      let ow = null;
-      for (let vw = 0; vw < Kw.length; vw++) {
-        if (1 === dw[vw].size) continue;
-        const xw = Hw(ww, Kw[vw]).flatMap(Cw);
-        (null === ow || xw.length < ow.length) && (ow = xw)
+    function Fm(mm) {
+      const Hm = xm.map((Hm => new Set(mm.map(Hm)))),
+        Um = Hm.reduce(((mm, Hm) => mm * Hm.size), 1),
+        dm = Hm.every(((mm, Hm) => 1 === mm.size || mm.size === Lm[Hm]));
+      if (Um === mm.length && dm) return [xm.filter(((mm, Um) => 1 === Hm[Um].size)).map((Hm => Hm(mm[0])))];
+      let Am = null;
+      for (let Dm = 0; Dm < xm.length; Dm++) {
+        if (1 === Hm[Dm].size) continue;
+        const Um = hm(mm, xm[Dm]).flatMap(Fm);
+        (null === Am || Um.length < Am.length) && (Am = Um)
       }
-      return ow
+      return Am
     }
 
-    function Hw(ww, dw) {
-      const xw = new Map;
-      for (const Kw of ww) {
-        var sw;
-        const ww = dw(Kw);
-        xw.set(ww, [...null !== (sw = xw.get(ww)) && void 0 !== sw ? sw : [], Kw])
+    function hm(mm, Hm) {
+      const Um = new Map;
+      for (const xm of mm) {
+        var dm;
+        const mm = Hm(xm);
+        Um.set(mm, [...null !== (dm = Um.get(mm)) && void 0 !== dm ? dm : [], xm])
       }
-      return [...xw.values()]
+      return [...Um.values()]
     }
   },
-  39528: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => Cw,
-      c: () => Hw
+  39690: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => Fm,
+      d: () => hm
     });
-    var sw = xw(1649),
-      Kw = (xw(66), xw(1412)),
-      ow = xw.n(Kw),
-      vw = xw(8669),
-      Ow = xw(486),
-      Ww = xw(1567),
-      Sw = xw(1446);
+    var dm = Um(1544),
+      xm = (Um(50), Um(1319)),
+      Am = Um.n(xm),
+      Dm = Um(8729),
+      Bm = Um(483),
+      Pm = Um(1471),
+      Lm = Um(1361);
 
-    function Cw(ww) {
+    function Fm(mm) {
       let {
-        value: dw,
-        onChange: xw,
-        showAll: Kw,
-        disabled: Cw = !1
-      } = ww;
+        value: Hm,
+        onChange: Um,
+        showAll: xm,
+        disabled: Fm = !1
+      } = mm;
       const {
-        t: Hw
-      } = (0, Ww.I)();
-      return (0, Sw.jsxs)("div", {
-        className: ow()("BloxdForm GamemodeForm", {
-          BasicOptions: !Kw
+        t: hm
+      } = (0, Pm.I)();
+      return (0, Lm.jsxs)("div", {
+        className: Am()("BloxdForm GamemodeForm", {
+          BasicOptions: !xm
         }),
-        children: [(0, Sw.jsx)("div", {
+        children: [(0, Lm.jsx)("div", {
           className: "SectionTitle",
-          children: Hw("classic:defaultGamemode")
-        }), (0, Sw.jsx)(sw.e, {
+          children: hm("classic:defaultGamemode")
+        }), (0, Lm.jsx)(dm.d, {
           level: 2,
           className: "SectionBody",
-          children: vw.E.map((ww => Kw || (0, vw.x)(ww) ? (0, Sw.jsx)("button", {
+          children: Dm.D.map((mm => xm || (0, Dm.x)(mm) ? (0, Lm.jsx)("button", {
             type: "button",
-            className: ow()("WorldGamemode", {
-              Selected: dw === ww
+            className: Am()("WorldGamemode", {
+              Selected: Hm === mm
             }),
-            disabled: Cw,
+            disabled: Fm,
             onClick: () => {
-              xw(ww)
+              Um(mm)
             },
             style: {
-              "--background-image": `url(${Ow.F[ww]})`
+              "--background-image": `url(${Bm.D[mm]})`
             },
-            children: Ow.C[ww]
-          }, ww) : null))
+            children: Bm.A[mm]
+          }, mm) : null))
         })]
       })
     }
 
-    function Hw(ww) {
+    function hm(mm) {
       let {
-        mapTypes: dw,
-        value: xw,
-        onChange: Kw,
-        showAll: Cw,
-        disabled: Hw = !1,
-        children: bw
-      } = ww;
+        mapTypes: Hm,
+        value: Um,
+        onChange: xm,
+        showAll: Fm,
+        disabled: hm = !1,
+        children: bm
+      } = mm;
       const {
-        t: mw
-      } = (0, Ww.I)();
-      return (0, Sw.jsxs)("div", {
-        className: ow()("BloxdForm MapTypeForm", {
-          BasicOptions: !Cw
+        t: am
+      } = (0, Pm.I)();
+      return (0, Lm.jsxs)("div", {
+        className: Am()("BloxdForm MapTypeForm", {
+          BasicOptions: !Fm
         }),
-        children: [(0, Sw.jsx)("div", {
+        children: [(0, Lm.jsx)("div", {
           className: "SectionTitle",
-          children: mw("customLobby:mapType")
-        }), (0, Sw.jsx)(sw.e, {
+          children: am("customLobby:mapType")
+        }), (0, Lm.jsx)(dm.d, {
           level: 2,
           className: "SectionBody",
-          children: dw.map((ww => Cw || (0, vw.z)(ww) ? (0, Sw.jsx)("button", {
+          children: Hm.map((mm => Fm || (0, Dm.A)(mm) ? (0, Lm.jsx)("button", {
             type: "button",
-            className: ow()("MapType", {
-              Selected: xw === ww
+            className: Am()("MapType", {
+              Selected: Um === mm
             }),
-            disabled: Hw,
+            disabled: hm,
             onClick: () => {
-              Kw(ww)
+              xm(mm)
             },
             style: {
-              "--background-image": `url(${Ow.q[ww]})`
+              "--background-image": `url(${Bm.m[mm]})`
             },
-            children: Ow.n[ww]
-          }, ww) : null))
-        }), bw]
+            children: Bm.l[mm]
+          }, mm) : null))
+        }), bm]
       })
     }
   },
-  8742: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => sw.h,
-      i: () => Kw,
-      l: () => sw.o
+  8811: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => dm.j,
+      g: () => xm,
+      i: () => dm.v
     });
-    var sw = xw(8748);
-    const Kw = [!1, !0].flatMap((ww => ["terrain", "liquid", "model", "sky"].map((dw => ({
-      strict: ww,
-      program: dw
+    var dm = Um(8818);
+    const xm = [!1, !0].flatMap((mm => ["terrain", "liquid", "model", "sky"].map((Hm => ({
+      strict: mm,
+      program: Hm
     })))))
   },
-  8763: (ww, dw, xw) => {
-    function sw(ww, dw) {
-      return vw(ww, dw)
+  8830: (mm, Hm, Um) => {
+    function dm(mm, Hm) {
+      return Dm(mm, Hm)
     }
 
-    function Kw(ww, dw) {
-      return vw(ow(ww), ow(dw))
+    function xm(mm, Hm) {
+      return Dm(Am(mm), Am(Hm))
     }
 
-    function ow(ww) {
-      var dw, xw, sw, Kw, ow;
+    function Am(mm) {
+      var Hm, Um, dm, xm, Am;
       return {
-        textureOverrides: null !== (dw = ww.textureOverrides) && void 0 !== dw ? dw : {},
-        modelOverrides: null !== (xw = ww.modelOverrides) && void 0 !== xw ? xw : {},
-        skyBoxes: null !== (sw = ww.skyBoxes) && void 0 !== sw ? sw : {},
-        customCss: null !== (Kw = ww.customCss) && void 0 !== Kw ? Kw : {
+        textureOverrides: null !== (Hm = mm.textureOverrides) && void 0 !== Hm ? Hm : {},
+        modelOverrides: null !== (Um = mm.modelOverrides) && void 0 !== Um ? Um : {},
+        skyBoxes: null !== (dm = mm.skyBoxes) && void 0 !== dm ? dm : {},
+        customCss: null !== (xm = mm.customCss) && void 0 !== xm ? xm : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (ow = ww.animations) && void 0 !== ow ? ow : {}
+        animations: null !== (Am = mm.animations) && void 0 !== Am ? Am : {}
       }
     }
 
-    function vw(ww, dw) {
-      if (ww === dw) return !0;
-      if ("object" !== typeof ww || "object" !== typeof dw || null === ww || null === dw || Array.isArray(ww) !== Array.isArray(dw)) return !1;
-      const xw = ww,
-        sw = dw,
-        Kw = Object.keys(xw);
-      return Kw.length === Object.keys(sw).length && Kw.every((ww => Object.prototype.hasOwnProperty.call(sw, ww) && vw(xw[ww], sw[ww])))
+    function Dm(mm, Hm) {
+      if (mm === Hm) return !0;
+      if ("object" !== typeof mm || "object" !== typeof Hm || null === mm || null === Hm || Array.isArray(mm) !== Array.isArray(Hm)) return !1;
+      const Um = mm,
+        dm = Hm,
+        xm = Object.keys(Um);
+      return xm.length === Object.keys(dm).length && xm.every((mm => Object.prototype.hasOwnProperty.call(dm, mm) && Dm(Um[mm], dm[mm])))
     }
-    xw.d(dw, {
-      d: () => Kw,
-      e: () => sw
+    Um.d(Hm, {
+      e: () => xm,
+      f: () => dm
     })
   },
-  8761: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => vw,
-      f: () => Ow
+  8826: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Dm,
+      g: () => Bm
     });
-    var sw = xw(3246),
-      Kw = xw(8763);
-    let ow = null;
+    var dm = Um(3181),
+      xm = Um(8830);
+    let Am = null;
 
-    function vw(ww) {
-      ow = {
-        pack: ww.metaData.id === sw.c ? null : ww
+    function Dm(mm) {
+      Am = {
+        pack: mm.metaData.id === dm.e ? null : mm
       }
     }
 
-    function Ow(ww) {
-      return !(null === ow || !(0, Kw.e)(ow.pack, ww)) && (ow = null, !0)
+    function Bm(mm) {
+      return !(null === Am || !(0, xm.f)(Am.pack, mm)) && (Am = null, !0)
     }
   },
-  8669: (ww, dw, xw) => {
-    xw.d(dw, {
-      B: () => ow,
-      E: () => Ow,
-      H: () => Sw,
-      b: () => vw,
-      f: () => Kw,
-      j: () => Hw,
-      l: () => bw,
-      m: () => tw,
-      q: () => Ww,
-      r: () => sw,
-      t: () => mw,
-      x: () => Dw,
-      z: () => Yw
+  8729: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      A: () => Rm,
+      C: () => Am,
+      D: () => Bm,
+      G: () => Lm,
+      d: () => Dm,
+      e: () => xm,
+      i: () => hm,
+      k: () => bm,
+      m: () => lm,
+      q: () => Pm,
+      s: () => dm,
+      v: () => am,
+      x: () => km
     });
-    const sw = ["public", "unlisted", "private"],
-      Kw = {
+    const dm = ["public", "unlisted", "private"],
+      xm = {
         public: "Public",
         unlisted: "Unlisted",
         private: "Private"
       },
-      ow = 20,
-      vw = {
+      Am = 20,
+      Dm = {
         adminLocked: "Lobby was locked by a Bloxd admin.",
         banned: "Banned from lobby.",
         private: "Lobby was locked by owner.",
         notWhitelisted: "Only players on this world's whitelist can join."
       },
-      Ow = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
-      Ww = ["default", "customSchematic"],
-      Sw = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
-      Cw = ["survival", "peaceful", "creative"],
-      Hw = ["default", "flat", "twoDimensions", "skyGrid"],
-      bw = ["dayNight", "fallDamage", "survivalGuns"],
-      mw = {
+      Bm = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
+      Pm = ["default", "customSchematic"],
+      Lm = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
+      Fm = ["survival", "peaceful", "creative"],
+      hm = ["default", "flat", "twoDimensions", "skyGrid"],
+      bm = ["dayNight", "fallDamage", "survivalGuns"],
+      am = {
         defaultGamemode: "survival",
         mapType: "default",
         plugins: {
@@ -1260,248 +1260,248 @@ export const modules = {
         }
       };
 
-    function Dw(ww) {
-      return Cw.includes(ww)
+    function km(mm) {
+      return Fm.includes(mm)
     }
 
-    function Yw(ww) {
-      return Hw.includes(ww)
+    function Rm(mm) {
+      return hm.includes(mm)
     }
-    const tw = ["global", "perLobby", "none"]
+    const lm = ["global", "perLobby", "none"]
   },
-  8716: (ww, dw, xw) => {
-    var sw = xw(8718);
+  8784: (mm, Hm, Um) => {
+    var dm = Um(8787);
 
-    function Kw() {}
+    function xm() {}
 
-    function ow() {}
-    ow.resetWarningCache = Kw, ww.exports = function() {
-      function ww(ww, dw, xw, Kw, ow, vw) {
-        if (vw !== sw) {
-          var Ow = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw Ow.name = "Invariant Violation", Ow
+    function Am() {}
+    Am.resetWarningCache = xm, mm.exports = function() {
+      function mm(mm, Hm, Um, xm, Am, Dm) {
+        if (Dm !== dm) {
+          var Bm = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw Bm.name = "Invariant Violation", Bm
         }
       }
 
-      function dw() {
-        return ww
+      function Hm() {
+        return mm
       }
-      ww.isRequired = ww;
-      var xw = {
-        array: ww,
-        bigint: ww,
-        bool: ww,
-        func: ww,
-        number: ww,
-        object: ww,
-        string: ww,
-        symbol: ww,
-        any: ww,
-        arrayOf: dw,
-        element: ww,
-        elementType: ww,
-        instanceOf: dw,
-        node: ww,
-        objectOf: dw,
-        oneOf: dw,
-        oneOfType: dw,
-        shape: dw,
-        exact: dw,
-        checkPropTypes: ow,
-        resetWarningCache: Kw
+      mm.isRequired = mm;
+      var Um = {
+        array: mm,
+        bigint: mm,
+        bool: mm,
+        func: mm,
+        number: mm,
+        object: mm,
+        string: mm,
+        symbol: mm,
+        any: mm,
+        arrayOf: Hm,
+        element: mm,
+        elementType: mm,
+        instanceOf: Hm,
+        node: mm,
+        objectOf: Hm,
+        oneOf: Hm,
+        oneOfType: Hm,
+        shape: Hm,
+        exact: Hm,
+        checkPropTypes: Am,
+        resetWarningCache: xm
       };
-      return xw.PropTypes = xw, xw
+      return Um.PropTypes = Um, Um
     }
   },
-  8708: (ww, dw, xw) => {
-    ww.exports = xw(8716)()
+  8775: (mm, Hm, Um) => {
+    mm.exports = Um(8784)()
   },
-  8718: ww => {
-    ww.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  8787: mm => {
+    mm.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  39523: () => {},
-  8748: (ww, dw, xw) => {
-    xw.d(dw, {
-      A: () => bw,
-      b: () => Ow,
-      f: () => vw,
-      h: () => sw,
-      l: () => Yw,
-      m: () => Hw,
-      o: () => Kw,
-      s: () => ow,
-      u: () => Sw,
-      w: () => Cw
+  39679: () => {},
+  8818: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      A: () => Fm,
+      E: () => bm,
+      c: () => Bm,
+      g: () => Dm,
+      j: () => dm,
+      n: () => Rm,
+      r: () => hm,
+      v: () => xm,
+      w: () => Am,
+      y: () => Lm
     });
-    const sw = 5;
+    const dm = 5;
 
-    function Kw(ww) {
-      return ww === sw
+    function xm(mm) {
+      return mm === dm
     }
 
-    function ow(ww) {
-      return [...ww.features]
+    function Am(mm) {
+      return [...mm.features]
     }
-    const vw = 262144,
-      Ow = 256,
-      Ww = 256;
+    const Dm = 262144,
+      Bm = 256,
+      Pm = 256;
 
-    function Sw(ww) {
-      if ("object" !== typeof ww || null === ww || Array.isArray(ww)) return "The pack has no files.";
-      const dw = [];
-      for (const [xw, sw] of Object.entries(ww)) {
-        if ("string" !== typeof sw) return `${xw} isn't text.`;
-        dw.push({
-          path: xw,
-          source: sw
+    function Lm(mm) {
+      if ("object" !== typeof mm || null === mm || Array.isArray(mm)) return "The pack has no files.";
+      const Hm = [];
+      for (const [Um, dm] of Object.entries(mm)) {
+        if ("string" !== typeof dm) return `${Um} isn't text.`;
+        Hm.push({
+          path: Um,
+          source: dm
         })
       }
-      return dw.sort(((ww, dw) => Hw(ww.path, dw.path))),
-        function(ww) {
-          if (0 === ww.length) return "The pack has no .wgsl files.";
-          if (ww.length > Ow) return `The pack has more than ${Ow} .wgsl files.`;
-          const dw = new Set;
+      return Hm.sort(((mm, Hm) => hm(mm.path, Hm.path))),
+        function(mm) {
+          if (0 === mm.length) return "The pack has no .wgsl files.";
+          if (mm.length > Bm) return `The pack has more than ${Bm} .wgsl files.`;
+          const Hm = new Set;
           for (const {
-              path: xw
+              path: Um
             }
-            of ww) {
-            const ww = mw(xw);
-            if (null !== ww) return ww;
-            if (dw.has(xw)) return `The pack has two files at ${xw}.`;
-            dw.add(xw)
+            of mm) {
+            const mm = am(Um);
+            if (null !== mm) return mm;
+            if (Hm.has(Um)) return `The pack has two files at ${Um}.`;
+            Hm.add(Um)
           }
-          return bw(ww) > vw ? `The pack's .wgsl files are over ${vw/1024} KB in total.` : null
-        }(dw) ?? dw
+          return bm(mm) > Dm ? `The pack's .wgsl files are over ${Dm/1024} KB in total.` : null
+        }(Hm) ?? Hm
     }
 
-    function Cw(ww) {
-      const dw = {};
-      for (const xw of ww) dw[xw.path] = xw.source;
-      return dw
+    function Fm(mm) {
+      const Hm = {};
+      for (const Um of mm) Hm[Um.path] = Um.source;
+      return Hm
     }
 
-    function Hw(ww, dw) {
-      return ww < dw ? -1 : ww > dw ? 1 : 0
+    function hm(mm, Hm) {
+      return mm < Hm ? -1 : mm > Hm ? 1 : 0
     }
 
-    function bw(ww) {
-      const dw = new TextEncoder;
-      let xw = 0;
+    function bm(mm) {
+      const Hm = new TextEncoder;
+      let Um = 0;
       for (const {
-          source: sw
+          source: dm
         }
-        of ww) xw += dw.encode(sw).byteLength;
-      return xw
+        of mm) Um += Hm.encode(dm).byteLength;
+      return Um
     }
 
-    function mw(ww) {
-      if (!ww.toLowerCase().endsWith(".wgsl")) return `${ww} isn't a .wgsl file.`;
-      if (ww.length > Ww) return `A file path is over ${Ww} characters.`;
-      if (ww.includes("\\") || /[\u0000-\u001f]/.test(ww)) return `${ww} isn't a valid file path.`;
-      return ww.split("/").some((ww => "" === ww || "." === ww || ".." === ww)) ? `${ww} isn't a valid file path.` : null
+    function am(mm) {
+      if (!mm.toLowerCase().endsWith(".wgsl")) return `${mm} isn't a .wgsl file.`;
+      if (mm.length > Pm) return `A file path is over ${Pm} characters.`;
+      if (mm.includes("\\") || /[\u0000-\u001f]/.test(mm)) return `${mm} isn't a valid file path.`;
+      return mm.split("/").some((mm => "" === mm || "." === mm || ".." === mm)) ? `${mm} isn't a valid file path.` : null
     }
-    const Dw = /^(.*)\[rot\[([1-4])$/;
+    const km = /^(.*)\[rot\[([1-4])$/;
 
-    function Yw(ww, dw) {
-      let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const sw = new Map;
-      dw.forEach(((ww, dw) => {
+    function Rm(mm, Hm) {
+      let Um = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const dm = new Map;
+      Hm.forEach(((mm, Hm) => {
         let {
-          numAnimStates: xw,
-          animStartIdx: Kw
-        } = ww;
-        for (let ow = 1; ow < xw; ow++) sw.set(Kw + ow - 1, dw)
+          numAnimStates: Um,
+          animStartIdx: xm
+        } = mm;
+        for (let Am = 1; Am < Um; Am++) dm.set(xm + Am - 1, Hm)
       }));
-      const Kw = Object.entries(ww),
-        ow = new Map;
-      for (const [Yw, tw] of Kw) {
-        const ww = Dw.exec(Yw);
-        "1" === ww?.[2] && ow.set(ww[1], tw + 1)
+      const xm = Object.entries(mm),
+        Am = new Map;
+      for (const [Rm, lm] of xm) {
+        const mm = km.exec(Rm);
+        "1" === mm?.[2] && Am.set(mm[1], lm + 1)
       }
-      const vw = ww => {
-          const dw = Dw.exec(ww);
-          return dw && ow.has(dw[1]) ? {
-            root: dw[1],
-            rotation: Number(dw[2]) - 1
+      const Dm = mm => {
+          const Hm = km.exec(mm);
+          return Hm && Am.has(Hm[1]) ? {
+            root: Hm[1],
+            rotation: Number(Hm[2]) - 1
           } : null
         },
-        Ow = new Set(Kw.map((ww => {
-          let [dw] = ww;
-          return vw(dw)?.root ?? dw
+        Bm = new Set(xm.map((mm => {
+          let [Hm] = mm;
+          return Dm(Hm)?.root ?? Hm
         }))),
-        Ww = (ww, xw) => {
-          const sw = ww.replace(/_?0$/, "");
-          return (dw[xw]?.numAnimStates ?? 0) > 1 && !Ow.has(sw) ? sw : ww
+        Pm = (mm, Um) => {
+          const dm = mm.replace(/_?0$/, "");
+          return (Hm[Um]?.numAnimStates ?? 0) > 1 && !Bm.has(dm) ? dm : mm
         },
-        Sw = new Map;
-      for (const [Dw, Yw] of Kw) Sw.set(Yw, Ww(vw(Dw)?.root ?? Dw, Yw));
-      const Cw = Kw.reduce(((ww, dw) => {
-          let [, xw] = dw;
-          return Math.max(ww, xw + 1)
+        Lm = new Map;
+      for (const [km, Rm] of xm) Lm.set(Rm, Pm(Dm(km)?.root ?? km, Rm));
+      const Fm = xm.reduce(((mm, Hm) => {
+          let [, Um] = Hm;
+          return Math.max(mm, Um + 1)
         }), 0),
-        Hw = Array.from({
-          length: Cw
-        }, ((ww, dw) => ({
-          id: dw + 1,
+        hm = Array.from({
+          length: Fm
+        }, ((mm, Hm) => ({
+          id: Hm + 1,
           rotation: 0
         }))),
-        bw = new Map,
-        mw = new Map;
-      for (const [Dw, Yw] of Kw) {
-        const ww = vw(Dw),
-          dw = sw.get(Yw);
-        if (void 0 !== dw) {
-          const xw = Sw.get(dw);
-          mw.set(Dw, {
-            name: Dw,
-            texture: xw,
+        bm = new Map,
+        am = new Map;
+      for (const [km, Rm] of xm) {
+        const mm = Dm(km),
+          Hm = dm.get(Rm);
+        if (void 0 !== Hm) {
+          const Um = Lm.get(Hm);
+          am.set(km, {
+            name: km,
+            texture: Um,
             kind: "frame"
-          }), ww && !mw.has(ww.root) && mw.set(ww.root, {
-            name: ww.root,
-            texture: xw,
+          }), mm && !am.has(mm.root) && am.set(mm.root, {
+            name: mm.root,
+            texture: Um,
             kind: "frame"
           });
           continue
         }
-        const xw = Sw.get(Yw),
-          Kw = ww?.root ?? Dw;
-        if (xw !== Kw && mw.set(Kw, {
-            name: Kw,
-            texture: xw,
+        const Um = Lm.get(Rm),
+          xm = mm?.root ?? km;
+        if (Um !== xm && am.set(xm, {
+            name: xm,
+            texture: Um,
             kind: "frame"
-          }), ww) {
-          const dw = ow.get(ww.root);
-          Hw[Yw] = {
-            id: dw,
-            rotation: ww.rotation
-          }, bw.set(xw, dw), mw.set(Dw, {
-            name: Dw,
-            texture: xw,
+          }), mm) {
+          const Hm = Am.get(mm.root);
+          hm[Rm] = {
+            id: Hm,
+            rotation: mm.rotation
+          }, bm.set(Um, Hm), am.set(km, {
+            name: km,
+            texture: Um,
             kind: "rotation"
           })
-        } else bw.set(xw, Yw + 1)
+        } else bm.set(Um, Rm + 1)
       }
-      for (const Dw of bw.keys()) mw.delete(Dw);
-      for (const [Dw, Yw] of xw) {
-        const ww = bw.get(Yw);
-        void 0 === ww || bw.has(Dw) || (bw.set(Dw, ww), mw.delete(Dw))
+      for (const km of bm.keys()) am.delete(km);
+      for (const [km, Rm] of Um) {
+        const mm = bm.get(Rm);
+        void 0 === mm || bm.has(km) || (bm.set(km, mm), am.delete(km))
       }
       return {
-        named: [...bw].sort(((ww, dw) => {
-          let [xw] = ww, [sw] = dw;
-          return xw < sw ? -1 : xw > sw ? 1 : 0
-        })).map((ww => {
-          let [dw, xw] = ww;
+        named: [...bm].sort(((mm, Hm) => {
+          let [Um] = mm, [dm] = Hm;
+          return Um < dm ? -1 : Um > dm ? 1 : 0
+        })).map((mm => {
+          let [Hm, Um] = mm;
           return {
-            name: dw,
-            id: xw
+            name: Hm,
+            id: Um
           }
         })),
-        aliases: [...mw.values()],
-        layers: Hw
+        aliases: [...am.values()],
+        layers: hm
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

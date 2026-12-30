@@ -1,148 +1,148 @@
 export const id = 331;
 export const ids = [331];
 export const modules = {
-  44512: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => sw,
-      e: () => Kw
+  44798: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => dm,
+      d: () => xm
     });
-    const sw = "The world isn't loaded, so no blocks can be seen.",
-      Kw = "The world isn't loaded, so nothing in it can be seen."
+    const dm = "The world isn't loaded, so no blocks can be seen.",
+      xm = "The world isn't loaded, so nothing in it can be seen."
   },
-  43124: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Pw,
-      g: () => Nw
+  43411: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => Km,
+      f: () => Mm
     });
-    var sw = xw(4808),
-      Kw = xw(2038),
-      ow = xw(66),
-      vw = xw(43126),
-      Ow = xw(4775),
-      Ww = xw(1688),
-      Sw = xw(2826),
-      Cw = xw(2797),
-      Hw = xw(2053),
-      bw = xw(1567),
-      mw = xw(43135),
-      Dw = xw(1412),
-      Yw = xw.n(Dw),
-      tw = xw(1838),
-      Mw = xw(14),
-      nw = xw(1943),
-      Vw = xw(1664),
-      Iw = xw(1446);
-    const Nw = "SleepingOverlay";
+    var dm = Um(4781),
+      xm = Um(1934),
+      Am = Um(50),
+      Dm = Um(43418),
+      Bm = Um(4723),
+      Pm = Um(1592),
+      Lm = Um(2704),
+      Fm = Um(2660),
+      hm = Um(1946),
+      bm = Um(1471),
+      am = Um(43426),
+      km = Um(1319),
+      Rm = Um.n(km),
+      lm = Um(1748),
+      Im = Um(14),
+      Nm = Um(1844),
+      sm = Um(1559),
+      pm = Um(1361);
+    const Mm = "SleepingOverlay";
 
-    function Pw() {
+    function Km() {
       const {
-        t: ww
-      } = (0, bw.I)(), {
-        hideAds: dw
-      } = (0, Mw.o)(["hideAds"]), [xw, Dw] = (0, ow.useState)(!1), [Pw, Ew] = (0, ow.useState)(null), [fw, Jw] = (0, ow.useState)(1), [pw, Tw] = (0, ow.useState)(!1), [Uw, iw] = (0, ow.useState)(!1), aw = Uw || dw, Aw = (0, ow.useRef)(0), jw = (0, ow.useRef)(!1), hw = (0, ow.useRef)(!1), qw = (0, ow.useRef)(), uw = (0, ow.useRef)(null);
+        t: mm
+      } = (0, bm.I)(), {
+        hideAds: Hm
+      } = (0, Im.l)(["hideAds"]), [Um, km] = (0, Am.useState)(!1), [Km, qm] = (0, Am.useState)(null), [cm, Xm] = (0, Am.useState)(1), [tm, jm] = (0, Am.useState)(!1), [Zm, Cm] = (0, Am.useState)(!1), nm = Zm || Hm, om = (0, Am.useRef)(0), zm = (0, Am.useRef)(!1), Jm = (0, Am.useRef)(!1), um = (0, Am.useRef)(), Tm = (0, Am.useRef)(null);
 
-      function rw() {
-        const ww = Uw ? "Rested Speed" : null;
-        Sw.gameBridge.send("wakeUp", aw ? null !== Pw && void 0 !== Pw ? Pw : ww : null), uw.current = null, Dw(!1), Ew(null), Jw(1), Tw(!1), iw(!1)
+      function em() {
+        const mm = Zm ? "Rested Speed" : null;
+        Lm.gameBridge.send("wakeUp", nm ? null !== Km && void 0 !== Km ? Km : mm : null), Tm.current = null, km(!1), qm(null), Xm(1), jm(!1), Cm(!1)
       }
 
-      function lw() {
-        return !pw && (rw(), !0)
+      function Sm() {
+        return !tm && (em(), !0)
       }
-      return (0, Kw.h)("PlayerPhysicsTypeUpdate", (ww => {
-        ww !== uw.current && (uw.current = ww, ww === vw.p.SLEEPING ? (hw.current || (Aw.current = Sw.gameBridge.lookup("cameraZoom", null), hw.current = !0), jw.current = !0, Sw.gameBridge.send("setCameraZoom", 3), Dw(!0), Jw(function() {
-          for (const ww of Sw.gameBridge.lookup("blocksStandingOn", null)) {
-            if (mw.c.leafBeds.includes(ww)) return console.log(`Found leaf bed: ${ww}`), 1;
-            if (mw.c.woolBeds.includes(ww)) return console.log(`Found woold bed: ${ww}`), 2;
-            if (mw.c.strongBeds.includes(ww)) return console.log(`Found strong bed ${ww}`), 3
+      return (0, xm.e)("PlayerPhysicsTypeUpdate", (mm => {
+        mm !== Tm.current && (Tm.current = mm, mm === Dm.r.SLEEPING ? (Jm.current || (om.current = Lm.gameBridge.lookup("cameraZoom", null), Jm.current = !0), zm.current = !0, Lm.gameBridge.send("setCameraZoom", 3), km(!0), Xm(function() {
+          for (const mm of Lm.gameBridge.lookup("blocksStandingOn", null)) {
+            if (am.c.leafBeds.includes(mm)) return console.log(`Found leaf bed: ${mm}`), 1;
+            if (am.c.woolBeds.includes(mm)) return console.log(`Found woold bed: ${mm}`), 2;
+            if (am.c.strongBeds.includes(mm)) return console.log(`Found strong bed ${mm}`), 3
           }
           return 1
-        }())) : (hw.current = !1, Dw(!1), Ew(null), Jw(1)))
-      })), (0, ow.useEffect)((() => () => {
-        (0, Ww.z)(Nw)
-      }), []), (0, ow.useEffect)((() => {
-        xw ? (0, Ww.B)(Nw) : ((0, Ww.z)(Nw), jw.current && (Sw.gameBridge.send("setCameraZoom", Aw.current), jw.current = !1))
-      }), [xw]), (0, Vw.s)("overlay", qw, lw, xw), (0, Iw.jsx)(sw.e, {
+        }())) : (Jm.current = !1, km(!1), qm(null), Xm(1)))
+      })), (0, Am.useEffect)((() => () => {
+        (0, Pm.u)(Mm)
+      }), []), (0, Am.useEffect)((() => {
+        Um ? (0, Pm.x)(Mm) : ((0, Pm.u)(Mm), zm.current && (Lm.gameBridge.send("setCameraZoom", om.current), zm.current = !1))
+      }), [Um]), (0, sm.v)("overlay", um, Sm, Um), (0, pm.jsx)(dm.e, {
         className: "SleepingOverlay",
         "data-camera-keeper": "",
-        in: xw,
+        in: Um,
         timeout: 300,
-        nodeRef: qw,
+        nodeRef: um,
         unmountOnExit: !0,
-        children: (0, Iw.jsx)("div", {
-          ref: qw,
+        children: (0, pm.jsx)("div", {
+          ref: um,
           "data-click-sound": "off",
-          onClick: ww => {
-            lw() && ww.stopPropagation()
+          onClick: mm => {
+            Sm() && mm.stopPropagation()
           },
-          children: (0, Iw.jsxs)("div", {
+          children: (0, pm.jsxs)("div", {
             className: "SleepingOverlayBody",
-            children: [dw && (0, Iw.jsx)("div", {
+            children: [Hm && (0, pm.jsx)("div", {
               className: "SleepingOverlayChoosePerk",
-              children: ww("classicGame:chooseARestedPerk")
-            }), (0, Iw.jsx)("div", {
+              children: mm("classicGame:chooseARestedPerk")
+            }), (0, pm.jsx)("div", {
               className: "SleepingOverlayPerkList",
-              children: Ow.f.map((xw => (0, Iw.jsxs)(yw, {
-                restedEffect: xw,
-                mb: Pw,
-                setChosenRestedEffect: Ew,
-                canClear: dw,
-                children: [(0, Iw.jsxs)("div", {
+              children: Bm.f.map((Um => (0, pm.jsxs)(Qm, {
+                restedEffect: Um,
+                gh: Km,
+                setChosenRestedEffect: qm,
+                canClear: Hm,
+                children: [(0, pm.jsxs)("div", {
                   className: "SleepingOverlayPerkTitle",
-                  children: [(0, Iw.jsx)(Cw.c, {
+                  children: [(0, pm.jsx)(Fm.d, {
                     text: [{
-                      icon: xw
+                      icon: Um
                     }]
-                  }), Ow.d[xw].shortName]
-                }), (0, Iw.jsx)("div", {
+                  }), Bm.e[Um].shortName]
+                }), (0, pm.jsx)("div", {
                   className: "SleepingOverlayPerkDescription",
-                  children: ww(Ow.d[xw].description, {
-                    time: Ow.d[xw].effectLevelDurations[fw] / 6e4
+                  children: mm(Bm.e[Um].description, {
+                    time: Bm.e[Um].effectLevelDurations[cm] / 6e4
                   })
                 })]
-              }, xw)))
-            }), (0, Iw.jsxs)("div", {
+              }, Um)))
+            }), (0, pm.jsxs)("div", {
               className: "SleepingOverlayPerkBottom",
-              children: [(0, Iw.jsx)("div", {
+              children: [(0, pm.jsx)("div", {
                 className: "SleepingOverlayPerkBottomSide"
-              }), (0, Iw.jsxs)(Hw.f, {
+              }), (0, pm.jsxs)(hm.d, {
                 className: "SleepingOverlayWakeUpButton",
-                onClick: ww => {
-                  aw ? rw() : (Tw(!0), (0, tw.lb)((() => {
-                    Tw(!1), iw(!0)
-                  }), !0)), ww.stopPropagation()
+                onClick: mm => {
+                  nm ? em() : (jm(!0), (0, lm.mb)((() => {
+                    jm(!1), Cm(!0)
+                  }), !0)), mm.stopPropagation()
                 },
-                loading: pw,
-                children: [!aw && (0, Iw.jsxs)(Iw.Fragment, {
-                  children: [(0, Iw.jsx)(nw.b, {
+                loading: tm,
+                children: [!nm && (0, pm.jsxs)(pm.Fragment, {
+                  children: [(0, pm.jsx)(Nm.d, {
                     name: "film"
-                  }), " ", ww("classicGame:watchAdToGetRestedPerk")]
-                }), aw && ww("classicGame:wakeUp")]
-              }), (0, Iw.jsxs)("div", {
+                  }), " ", mm("classicGame:watchAdToGetRestedPerk")]
+                }), nm && mm("classicGame:wakeUp")]
+              }), (0, pm.jsxs)("div", {
                 className: "SleepingOverlayPerkBottomSide",
-                children: [(0, Iw.jsx)("div", {
-                  className: Yw()("SleepingOverlayBedIcon", {
-                    SleepingOverlayBedIconActive: 1 === fw
+                children: [(0, pm.jsx)("div", {
+                  className: Rm()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 1 === cm
                   }),
-                  children: (0, Iw.jsx)(Cw.c, {
+                  children: (0, pm.jsx)(Fm.d, {
                     text: [{
                       icon: "Leaf Bed"
                     }]
                   })
-                }), (0, Iw.jsx)("div", {
-                  className: Yw()("SleepingOverlayBedIcon", {
-                    SleepingOverlayBedIconActive: 2 === fw
+                }), (0, pm.jsx)("div", {
+                  className: Rm()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 2 === cm
                   }),
-                  children: (0, Iw.jsx)(Cw.c, {
+                  children: (0, pm.jsx)(Fm.d, {
                     text: [{
                       icon: "Red Bed"
                     }]
                   })
-                }), (0, Iw.jsx)("div", {
-                  className: Yw()("SleepingOverlayBedIcon", {
-                    SleepingOverlayBedIconActive: 3 === fw
+                }), (0, pm.jsx)("div", {
+                  className: Rm()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 3 === cm
                   }),
-                  children: (0, Iw.jsx)(Cw.c, {
+                  children: (0, pm.jsx)(Fm.d, {
                     text: [{
                       icon: "Red Strongbed"
                     }]
@@ -154,175 +154,175 @@ export const modules = {
         })
       })
     }
-    const yw = (0, ow.memo)((function(ww) {
+    const Qm = (0, Am.memo)((function(mm) {
       let {
-        children: dw,
-        restedEffect: xw,
-        mb: sw,
-        setChosenRestedEffect: Kw,
-        canClear: ow
-      } = ww;
-      return xw === sw ? (0, Iw.jsx)(Hw.m, {
-        onClick: ww => {
-          ow && Kw(null), ww.stopPropagation()
+        children: Hm,
+        restedEffect: Um,
+        gh: dm,
+        setChosenRestedEffect: xm,
+        canClear: Am
+      } = mm;
+      return Um === dm ? (0, pm.jsx)(hm.h, {
+        onClick: mm => {
+          Am && xm(null), mm.stopPropagation()
         },
-        children: dw
-      }) : (0, Iw.jsx)(Hw.h, {
-        onClick: ww => {
-          Kw(xw), ww.stopPropagation()
+        children: Hm
+      }) : (0, pm.jsx)(hm.e, {
+        onClick: mm => {
+          xm(Um), mm.stopPropagation()
         },
-        children: dw
+        children: Hm
       })
     }))
   },
-  44428: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      startWasmPadGameplay: () => Xd
+  44725: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      startWasmPadGameplay: () => OH
     });
-    var sw = xw(13650);
-    var Kw = xw(17),
-      ow = xw(13545),
-      vw = xw(13558),
-      Ow = xw(12941),
-      Ww = xw(12970),
-      Sw = xw(12950),
-      Cw = xw(12904);
-    class Hw {
+    var dm = Um(13764);
+    var xm = Um(17),
+      Am = Um(13655),
+      Dm = Um(13666),
+      Bm = Um(13023),
+      Pm = Um(13063),
+      Lm = Um(13035),
+      Fm = Um(12994);
+    class hm {
       constructor() {
         this.fullTiltSinceMs = null
       }
-      update(ww, dw, xw) {
-        const sw = (0, Cw.j)(ww, dw.lookDeadzone);
-        if (Math.hypot(sw.x, sw.y) < .9 || Math.abs(sw.x) < Math.abs(sw.y)) return this.fullTiltSinceMs = null, 1;
-        null === this.fullTiltSinceMs && (this.fullTiltSinceMs = xw);
-        const Kw = (ow = dw.lookSensitivityX, Math.min(1, 100 / ow));
-        var ow;
-        return 1 + (1.6 - 1) * Math.max(0, Math.min(1, (xw - this.fullTiltSinceMs - 250 * Kw) / (200 * Kw)))
+      update(mm, Hm, Um) {
+        const dm = (0, Fm.i)(mm, Hm.lookDeadzone);
+        if (Math.hypot(dm.x, dm.y) < .9 || Math.abs(dm.x) < Math.abs(dm.y)) return this.fullTiltSinceMs = null, 1;
+        null === this.fullTiltSinceMs && (this.fullTiltSinceMs = Um);
+        const xm = (Am = Hm.lookSensitivityX, Math.min(1, 100 / Am));
+        var Am;
+        return 1 + (1.6 - 1) * Math.max(0, Math.min(1, (Um - this.fullTiltSinceMs - 250 * xm) / (200 * xm)))
       }
       reset() {
         this.fullTiltSinceMs = null
       }
     }
-    const bw = (ww, dw, xw, sw, Kw) => {
-        let ow = 1;
-        return "boost" === xw.lookCurve ? ow = ww.update(dw, xw, Kw) : ww.reset(),
-          function(ww, dw) {
+    const bm = (mm, Hm, Um, dm, xm) => {
+        let Am = 1;
+        return "boost" === Um.lookCurve ? Am = mm.update(Hm, Um, xm) : mm.reset(),
+          function(mm, Hm) {
             let {
-              yawBoost: xw = 1,
-              aiming: sw = !1
+              yawBoost: Um = 1,
+              aiming: dm = !1
             } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-            const Kw = (0, Cw.i)((0, Cw.j)(ww, dw.lookDeadzone), dw.lookCurve),
-              ow = 220 * Math.PI / 180,
-              vw = sw ? dw.aimLookSensitivity / 100 : 1,
-              Ow = dw.lookSensitivityX / 100 * vw,
-              Ww = dw.lookSensitivityY / 100 * vw;
+            const xm = (0, Fm.g)((0, Fm.i)(mm, Hm.lookDeadzone), Hm.lookCurve),
+              Am = 220 * Math.PI / 180,
+              Dm = dm ? Hm.aimLookSensitivity / 100 : 1,
+              Bm = Hm.lookSensitivityX / 100 * Dm,
+              Pm = Hm.lookSensitivityY / 100 * Dm;
             return {
-              yawRadPerSec: Kw.x * ow * Ow * xw * (dw.invertLookX ? -1 : 1),
-              pitchRadPerSec: Kw.y * ow * .7 * Ww * (dw.invertLookY ? -1 : 1)
+              yawRadPerSec: xm.x * Am * Bm * Um * (Hm.invertLookX ? -1 : 1),
+              pitchRadPerSec: xm.y * Am * .7 * Pm * (Hm.invertLookY ? -1 : 1)
             }
-          }(dw, xw, {
-            yawBoost: ow,
-            aiming: sw
+          }(Hm, Um, {
+            yawBoost: Am,
+            aiming: dm
           })
       },
-      mw = (ww, dw) => dw ? {
-        move: ww.rightStick,
-        look: ww.leftStick
+      am = (mm, Hm) => Hm ? {
+        move: mm.rightStick,
+        look: mm.leftStick
       } : {
-        move: ww.leftStick,
-        look: ww.rightStick
+        move: mm.leftStick,
+        look: mm.rightStick
       };
-    var Dw = xw(1688),
-      Yw = xw(7196),
-      tw = xw(43124),
-      Mw = xw(2543),
-      nw = xw(1561),
-      Vw = xw(12979),
-      Iw = xw(13457),
-      Nw = xw(13580);
-    const Pw = {
-        emoteWheel: ow.f,
-        quickChatWheel: Iw.e,
-        actionWheel: Nw.t
+    var km = Um(1592),
+      Rm = Um(7214),
+      lm = Um(43411),
+      Im = Um(2404),
+      Nm = Um(1464),
+      sm = Um(13077),
+      pm = Um(13582),
+      Mm = Um(13686);
+    const Km = {
+        emoteWheel: Am.e,
+        quickChatWheel: pm.b,
+        actionWheel: Mm.p
       },
-      yw = Object.keys(Pw),
-      Ew = "dead",
-      fw = ww => (0, Dw.y)().includes(ww),
-      Jw = [{
-        isOpen: ow.i,
-        openButton: () => (0, Ow.g)("emoteWheel"),
-        aim: ww => {
-          Kw.m.Mb("emoteWheelPadAim", ww)
+      Qm = Object.keys(Km),
+      qm = "dead",
+      cm = mm => (0, km.t)().includes(mm),
+      Xm = [{
+        isOpen: Am.g,
+        openButton: () => (0, Bm.g)("emoteWheel"),
+        aim: mm => {
+          xm.l.Oh("emoteWheelPadAim", mm)
         },
-        commit: ww => {
-          Kw.m.Mb("requestEmoteWheelPadCommit", ww)
+        commit: mm => {
+          xm.l.Oh("requestEmoteWheelPadCommit", mm)
         },
         close: () => {
-          Kw.m.Mb("requestEmoteWheelClose")
+          xm.l.Oh("requestEmoteWheelClose")
         }
       }, {
-        isOpen: Iw.e,
-        openButton: () => (0, Ow.g)("chat"),
-        aim: ww => {
-          Kw.m.Mb(Iw.h, ww)
+        isOpen: pm.b,
+        openButton: () => (0, Bm.g)("chat"),
+        aim: mm => {
+          xm.l.Oh(pm.c, mm)
         },
-        commit: ww => {
-          Kw.m.Mb(Iw.n, ww)
+        commit: mm => {
+          xm.l.Oh(pm.i, mm)
         },
         close: () => {
-          Kw.m.Mb(Iw.j)
+          xm.l.Oh(pm.e)
         },
-        keptOpenBy: [Ew]
+        keptOpenBy: [qm]
       }, {
-        isOpen: Nw.t,
-        openButton: () => (0, Ow.g)("actionButton"),
-        aim: ww => {
-          Kw.m.Mb(Nw.d, ww)
+        isOpen: Mm.p,
+        openButton: () => (0, Bm.g)("actionButton"),
+        aim: mm => {
+          xm.l.Oh(Mm.e, mm)
         },
-        commit: ww => {
-          Kw.m.Mb(Nw.i, ww)
+        commit: mm => {
+          xm.l.Oh(Mm.k, mm)
         },
         close: () => {
-          Kw.m.Mb(Nw.g)
+          xm.l.Oh(Mm.i)
         }
       }],
-      pw = () => {
-        var ww;
-        return null !== (ww = Jw.find((ww => ww.isOpen()))) && void 0 !== ww ? ww : null
+      tm = () => {
+        var mm;
+        return null !== (mm = Xm.find((mm => mm.isOpen()))) && void 0 !== mm ? mm : null
       },
-      Tw = ww => (0, Ow.K)(ww.openButton()),
-      Uw = (ww, dw) => !(0, Cw.L)(ww.frame.values, dw);
-    var iw = xw(14),
-      aw = xw(2303),
-      Aw = xw(7255),
-      jw = xw(13451),
-      hw = xw(12972),
-      qw = xw(1963),
-      uw = xw(2465),
-      rw = xw(13404),
-      lw = xw(13573),
-      kw = xw(2826),
-      Qw = xw(13504),
-      Rw = xw(13499),
-      zw = xw(13454);
-    class ew {
+      jm = mm => (0, Bm.H)(mm.openButton()),
+      Zm = (mm, Hm) => !(0, Fm.B)(mm.frame.values, Hm);
+    var Cm = Um(14),
+      nm = Um(2179),
+      om = Um(7272),
+      zm = Um(13564),
+      Jm = Um(13071),
+      um = Um(1867),
+      Tm = Um(2321),
+      em = Um(13519),
+      Sm = Um(13677),
+      rm = Um(2704),
+      gm = Um(13610),
+      ym = Um(13606),
+      Em = Um(13573);
+    class Vm {
       constructor() {
         this.lostAtMs = null
       }
-      update(ww, dw) {
-        return ww ? (this.lostAtMs = null, !1) : (this.lostAtMs ??= dw, dw - this.lostAtMs >= 250)
+      update(mm, Hm) {
+        return mm ? (this.lostAtMs = null, !1) : (this.lostAtMs ??= Hm, Hm - this.lostAtMs >= 250)
       }
       reset() {
         this.lostAtMs = null
       }
     }
-    class Gw {
-      constructor(ww, dw) {
-        this.press = ww, this.release = dw, this.downAtMs = null, this.token = null, this.latched = !1
+    class Wm {
+      constructor(mm, Hm) {
+        this.press = mm, this.release = Hm, this.downAtMs = null, this.token = null, this.latched = !1
       }
-      update(ww, dw, xw, sw) {
-        if (ww && null === this.downAtMs) return this.downAtMs = xw, this.latched = sw, void(this.token = this.press(sw));
-        null !== this.downAtMs && (this.latched ? ww && this.end() : !dw && xw - this.downAtMs >= 40 && this.end())
+      update(mm, Hm, Um, dm) {
+        if (mm && null === this.downAtMs) return this.downAtMs = Um, this.latched = dm, void(this.token = this.press(dm));
+        null !== this.downAtMs && (this.latched ? mm && this.end() : !Hm && Um - this.downAtMs >= 40 && this.end())
       }
       isLatched() {
         return null !== this.downAtMs && this.latched
@@ -334,147 +334,147 @@ export const modules = {
         null !== this.downAtMs && this.end()
       }
       end() {
-        const ww = this.token;
-        this.downAtMs = null, this.token = null, this.latched = !1, this.release(ww)
+        const mm = this.token;
+        this.downAtMs = null, this.token = null, this.latched = !1, this.release(mm)
       }
     }
-    const Fw = {
+    const Om = {
         kind: "specialAction",
         action: "SpecialAction2"
       },
-      Zw = ww => {
-        let dw = null;
-        const xw = new zw.b,
-          sw = () => {
-            dw && (((ww, dw, xw) => {
-              switch (xw.kind) {
+      fm = mm => {
+        let Hm = null;
+        const Um = new Em.e,
+          dm = () => {
+            Hm && (((mm, Hm, Um) => {
+              switch (Um.kind) {
                 case "reload":
-                  return void dw.specialActionUp("SpecialAction1");
+                  return void Hm.specialActionUp("SpecialAction1");
                 case "specialAction":
-                  return void dw.specialActionUp(xw.action);
+                  return void Hm.specialActionUp(Um.action);
                 case "customButton":
-                  return void kw.gameBridge.send("pressCustomButton", {
-                    id: xw.id,
+                  return void rm.gameBridge.send("pressCustomButton", {
+                    id: Um.id,
                     down: !1
                   });
                 case "touchButton":
-                  ww.pressTouchButton(!1)
+                  mm.pressTouchButton(!1)
               }
-            })(ww, dw.bodies, dw.action), dw = null)
+            })(mm, Hm.bodies, Hm.action), Hm = null)
           },
-          ow = (xw, Kw, ow, vw) => {
-            sw(), dw = {
-              action: Kw,
-              bodies: xw,
-              heldBy: ow,
-              atMs: vw
-            }, ((ww, dw, xw) => {
-              switch (xw.kind) {
+          Am = (Um, xm, Am, Dm) => {
+            dm(), Hm = {
+              action: xm,
+              bodies: Um,
+              heldBy: Am,
+              atMs: Dm
+            }, ((mm, Hm, Um) => {
+              switch (Um.kind) {
                 case "reload":
-                  return dw.reloadGun(), void dw.specialActionDown("SpecialAction1");
+                  return Hm.reloadGun(), void Hm.specialActionDown("SpecialAction1");
                 case "specialAction":
-                  return void dw.specialActionDown(xw.action);
+                  return void Hm.specialActionDown(Um.action);
                 case "customButton":
-                  return void kw.gameBridge.send("pressCustomButton", {
-                    id: xw.id,
+                  return void rm.gameBridge.send("pressCustomButton", {
+                    id: Um.id,
                     down: !0
                   });
                 case "touchButton":
-                  ww.pressTouchButton(!0)
+                  mm.pressTouchButton(!0)
               }
-            })(ww, xw, Kw)
+            })(mm, Um, xm)
           };
         return {
-          update: (vw, Sw, Hw, bw) => {
-            var mw;
-            const Dw = (0, Qw.i)(ww.contextActionInputs()),
-              Yw = null !== (mw = Dw[0]) && void 0 !== mw ? mw : Fw;
-            (0, Rw.c)((0, Qw.g)(Yw) ? Yw : null);
-            const tw = (0, Qw.c)(Dw);
-            (0, Rw.g)(tw);
-            const Mw = (0, Ow.g)("actionButton");
-            if (tw) {
-              const ww = xw.update(Sw.wasPressed(Mw), Sw.isHeld(Mw), Hw, bw);
-              "tap" === ww ? ow(vw, Yw, [Mw], Hw) : "hold" === ww && (Ww.e.consumeButton(Mw), Kw.m.Mb(Nw.m, Dw))
-            } else xw.release(), Sw.wasPressed(Mw) && ow(vw, Yw, [Mw], Hw);
-            dw && Hw - dw.atMs >= 40 && !dw.heldBy.some((ww => (0, Cw.L)(Sw.frame.values, ww))) && sw()
+          update: (Dm, Lm, hm, bm) => {
+            var am;
+            const km = (0, gm.m)(mm.contextActionInputs()),
+              Rm = null !== (am = km[0]) && void 0 !== am ? am : Om;
+            (0, ym.d)((0, gm.f)(Rm) ? Rm : null);
+            const lm = (0, gm.b)(km);
+            (0, ym.e)(lm);
+            const Im = (0, Bm.g)("actionButton");
+            if (lm) {
+              const mm = Um.update(Lm.wasPressed(Im), Lm.isHeld(Im), hm, bm);
+              "tap" === mm ? Am(Dm, Rm, [Im], hm) : "hold" === mm && (Pm.c.consumeButton(Im), xm.l.Oh(Mm.m, km))
+            } else Um.release(), Lm.wasPressed(Im) && Am(Dm, Rm, [Im], hm);
+            Hm && hm - Hm.atMs >= 40 && !Hm.heldBy.some((mm => (0, Fm.B)(Lm.frame.values, mm))) && dm()
           },
-          pressPicked: (ww, dw) => {
-            ow(ww, dw, [(0, Ow.g)("menuConfirm"), (0, Ow.g)("actionButton")], performance.now())
+          pressPicked: (mm, Hm) => {
+            Am(mm, Hm, [(0, Bm.g)("menuConfirm"), (0, Bm.g)("actionButton")], performance.now())
           },
           release: () => {
-            xw.release(), sw(), (0, Rw.c)(null), (0, Rw.g)(!1)
+            Um.release(), dm(), (0, ym.d)(null), (0, ym.e)(!1)
           }
         }
       };
-    var Xw = xw(12895);
-    var Bw = xw(13512),
-      Lw = xw(486),
-      gw = xw(5027),
-      wd = xw(12963),
-      dd = xw(13647);
-    class xd {
+    var Gm = Um(12992);
+    var wm = Um(13615),
+      Ym = Um(483),
+      im = Um(5e3),
+      mH = Um(13055),
+      HH = Um(13760);
+    class UH {
       constructor() {
         this.regainPending = !1, this.regainedAtMs = -1 / 0, this.graceEndsMs = -1 / 0, this.ignoringHeld = !1
       }
       lostToPadScreen() {
         this.regainPending = !0
       }
-      filter(ww, dw) {
-        this.regainPending && (this.regainPending = !1, this.regainedAtMs = dw, this.graceEndsMs = dw + 500);
-        const xw = dw < this.graceEndsMs;
-        return xw && (ww.sneakPressed || ww.sneakTogglePressed) && (this.graceEndsMs = Math.min(this.regainedAtMs + 1e3, Math.max(this.graceEndsMs, dw + 300))), ww.sneakHeld ? xw && ww.sneakPressed && (this.ignoringHeld = !0) : this.ignoringHeld = !1, {
-          sneakHeld: ww.sneakHeld && !this.ignoringHeld,
-          sneakPressed: ww.sneakPressed && !this.ignoringHeld,
-          sneakTogglePressed: ww.sneakTogglePressed && !xw
+      filter(mm, Hm) {
+        this.regainPending && (this.regainPending = !1, this.regainedAtMs = Hm, this.graceEndsMs = Hm + 500);
+        const Um = Hm < this.graceEndsMs;
+        return Um && (mm.sneakPressed || mm.sneakTogglePressed) && (this.graceEndsMs = Math.min(this.regainedAtMs + 1e3, Math.max(this.graceEndsMs, Hm + 300))), mm.sneakHeld ? Um && mm.sneakPressed && (this.ignoringHeld = !0) : this.ignoringHeld = !1, {
+          sneakHeld: mm.sneakHeld && !this.ignoringHeld,
+          sneakPressed: mm.sneakPressed && !this.ignoringHeld,
+          sneakTogglePressed: mm.sneakTogglePressed && !Um
         }
       }
     }
-    var sd = xw(13631),
-      Kd = xw(13517),
-      od = xw(13522),
-      vd = xw(13525);
-    class Od {
-      constructor(ww) {
-        this.bodies = ww, this.gesture = new zw.b, this.zoomBodies = null
+    var dH = Um(13737),
+      xH = Um(13623),
+      AH = Um(13627),
+      DH = Um(13635);
+    class BH {
+      constructor(mm) {
+        this.bodies = mm, this.gesture = new Em.e, this.zoomBodies = null
       }
-      update(ww, dw, xw, sw, Kw) {
-        if (!Kw) return this.release(), ww.wasPressed(dw);
-        if (null !== this.zoomBodies) return ww.isHeld(dw) || this.endZoom(), !1;
-        const ow = this.gesture.update(ww.wasPressed(dw), ww.isHeld(dw), xw, sw);
-        return "hold" === ow && ww.isHeld(dw) && (this.zoomBodies = this.bodies(), this.zoomBodies.zoom(!0)), "tap" === ow
+      update(mm, Hm, Um, dm, xm) {
+        if (!xm) return this.release(), mm.wasPressed(Hm);
+        if (null !== this.zoomBodies) return mm.isHeld(Hm) || this.endZoom(), !1;
+        const Am = this.gesture.update(mm.wasPressed(Hm), mm.isHeld(Hm), Um, dm);
+        return "hold" === Am && mm.isHeld(Hm) && (this.zoomBodies = this.bodies(), this.zoomBodies.zoom(!0)), "tap" === Am
       }
       release() {
         this.gesture.release(), this.endZoom()
       }
       endZoom() {
-        var ww;
-        null === (ww = this.zoomBodies) || void 0 === ww || ww.zoom(!1), this.zoomBodies = null
+        var mm;
+        null === (mm = this.zoomBodies) || void 0 === mm || mm.zoom(!1), this.zoomBodies = null
       }
     }
-    var Wd = xw(13412),
-      Sd = xw(13472);
-    const Cd = () => Wd.b[(0, Sw.h)().tapHoldTime].wheelMs,
-      Hd = () => ((0, jw.b)(), (0, Sd.e)("controllerMenuKey")),
-      bd = (ww, dw, xw) => new Gw((xw => {
-        const sw = ww.bodies();
+    var PH = Um(13524),
+      LH = Um(13592);
+    const FH = () => PH.d[(0, Lm.h)().tapHoldTime].wheelMs,
+      hH = () => ((0, zm.e)(), (0, LH.c)("controllerMenuKey")),
+      bH = (mm, Hm, Um) => new Wm((Um => {
+        const dm = mm.bodies();
         return {
-          bodies: sw,
-          press: dw(sw, xw)
+          bodies: dm,
+          press: Hm(dm, Um)
         }
-      }), (ww => {
+      }), (mm => {
         let {
-          bodies: dw,
-          press: sw
-        } = ww;
-        xw(dw, sw)
+          bodies: Hm,
+          press: dm
+        } = mm;
+        Um(Hm, dm)
       })),
-      md = {
+      aH = {
         running: !1,
         latchedAtMs: -1 / 0
       },
-      Dd = ww => {
-        const dw = {
+      kH = mm => {
+        const Hm = {
           x: 0,
           y: 0,
           magnitude: 0,
@@ -484,46 +484,46 @@ export const modules = {
           running: !1,
           sprintHeld: !1
         };
-        let xw = md;
-        const ow = new xd,
-          vw = Kw.m.subscribe("appManagerUpdated|activeInputDevice", (dw => {
-            ww.deviceChanged(dw)
+        let Um = aH;
+        const Am = new UH,
+          Dm = xm.l.subscribe("appManagerUpdated|activeInputDevice", (Hm => {
+            mm.deviceChanged(Hm)
           }));
-        let Hw = null,
-          bw = 0;
-        const Dw = () => {
-          Hw = null, (0, Kd.f)(null)
+        let hm = null,
+          bm = 0;
+        const km = () => {
+          hm = null, (0, xH.f)(null)
         };
-        let Jw = !1;
-        const pw = new ew,
-          Tw = ww.look,
-          Uw = new zw.b,
-          jw = new zw.b,
-          kw = Zw(ww),
-          Qw = Kw.m.subscribe(Nw.p, (dw => {
-            kw.pressPicked(ww.bodies(), dw)
+        let Xm = !1;
+        const tm = new Vm,
+          jm = mm.look,
+          Zm = new Em.e,
+          zm = new Em.e,
+          rm = fm(mm),
+          gm = xm.l.subscribe(Mm.n, (Hm => {
+            rm.pressPicked(mm.bodies(), Hm)
           })),
-          Rw = bd(ww, ((ww, dw) => ww.primaryFireDown(!dw)), ((ww, dw) => {
-            ww.primaryFireUp(dw)
+          ym = bH(mm, ((mm, Hm) => mm.primaryFireDown(!Hm)), ((mm, Hm) => {
+            mm.primaryFireUp(Hm)
           })),
-          Gw = bd(ww, (ww => ww.altFireDown()), ((ww, dw) => {
-            ww.altFireUp(dw)
+          Wm = bH(mm, (mm => mm.altFireDown()), ((mm, Hm) => {
+            mm.altFireUp(Hm)
           }));
-        let Fw = !1,
-          Sd = -1 / 0,
-          Dd = !1,
-          Yd = !1;
-        const td = (0, rw.c)(Cw.db),
-          cd = (0, rw.c)(Cw.db),
-          Md = new zw.b;
-        let nd = !1;
-        const Vd = new Od((() => ww.bodies())),
-          Id = () => {
-            td.reset(), cd.reset(), Md.release(), Vd.release(), (0, vd.d)(!1), Tw.release(), Rw.cancel(), (0, od.d)(!1), Gw.cancel(), kw.release(), Uw.release(), jw.release(), Dw()
+        let Om = !1,
+          LH = -1 / 0,
+          kH = !1,
+          RH = !1;
+        const lH = (0, em.e)(Fm.V),
+          IH = (0, em.e)(Fm.V),
+          NH = new Em.e;
+        let sH = !1;
+        const pH = new BH((() => mm.bodies())),
+          MH = () => {
+            lH.reset(), IH.reset(), NH.release(), pH.release(), (0, DH.f)(!1), jm.release(), ym.cancel(), (0, AH.f)(!1), Wm.cancel(), rm.release(), Zm.release(), zm.release(), km()
           },
-          Nd = function() {
-            let sw = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-            Id(), Dd = !1, sw || (Fw = !1, xw = md, Object.assign(dw, {
+          KH = function() {
+            let dm = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            MH(), kH = !1, dm || (Om = !1, Um = aH, Object.assign(Hm, {
               x: 0,
               y: 0,
               magnitude: 0,
@@ -532,155 +532,155 @@ export const modules = {
               jumpPressed: !1,
               running: !1,
               sprintHeld: !1
-            }), ww.stopMoving())
+            }), mm.stopMoving())
           };
-        let Pd = !1;
-        const yd = function(sw, vw, Ww) {
-            let Hw = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-            if (!(0, qw.h)()) return void(Pd || (Pd = !0, Fw = !1, ww.stopMoving()));
-            Pd = !1;
-            const bw = (0, Sw.h)(),
-              mw = ((ww, dw) => {
-                const xw = (0, Cw.j)(ww, dw),
-                  sw = Math.min(1, Math.hypot(xw.x, xw.y));
+        let QH = !1;
+        const qH = function(dm, Dm, Pm) {
+            let hm = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+            if (!(0, um.j)()) return void(QH || (QH = !0, Om = !1, mm.stopMoving()));
+            QH = !1;
+            const bm = (0, Lm.h)(),
+              am = ((mm, Hm) => {
+                const Um = (0, Fm.i)(mm, Hm),
+                  dm = Math.min(1, Math.hypot(Um.x, Um.y));
                 return {
-                  magnitude: sw,
-                  speed: Math.min(1, sw / .8),
-                  headingOffset: 0 === sw ? 0 : Math.atan2(xw.x, -xw.y),
-                  x: xw.x,
-                  y: xw.y
+                  magnitude: dm,
+                  speed: Math.min(1, dm / .8),
+                  headingOffset: 0 === dm ? 0 : Math.atan2(Um.x, -Um.y),
+                  x: Um.x,
+                  y: Um.y
                 }
-              })(vw, bw.moveDeadzone),
-              Dw = (0, Ow.g)("sprint");
-            xw = ((ww, dw) => {
+              })(Dm, bm.moveDeadzone),
+              km = (0, Bm.g)("sprint");
+            Um = ((mm, Hm) => {
               let {
-                sprintPressed: xw,
-                magnitude: sw,
-                autoSprint: Kw,
-                nowMs: ow
-              } = dw;
-              const vw = xw ? ow : ww.latchedAtMs,
-                Ow = (ww => {
+                sprintPressed: Um,
+                magnitude: dm,
+                autoSprint: xm,
+                nowMs: Am
+              } = Hm;
+              const Dm = Um ? Am : mm.latchedAtMs,
+                Bm = (mm => {
                   let {
-                    running: dw,
-                    magnitude: xw,
-                    sprintPressed: sw,
-                    autoSprint: Kw
-                  } = ww;
-                  return !(xw < .5) && (!!sw || !!(Kw && xw >= .9) || dw)
+                    running: Hm,
+                    magnitude: Um,
+                    sprintPressed: dm,
+                    autoSprint: xm
+                  } = mm;
+                  return !(Um < .5) && (!!dm || !!(xm && Um >= .9) || Hm)
                 })({
-                  running: ww.running,
-                  magnitude: sw,
-                  sprintPressed: ow - vw <= 1e3,
-                  autoSprint: Kw
+                  running: mm.running,
+                  magnitude: dm,
+                  sprintPressed: Am - Dm <= 1e3,
+                  autoSprint: xm
                 });
               return {
-                running: Ow,
-                latchedAtMs: Ow ? -1 / 0 : vw
+                running: Bm,
+                latchedAtMs: Bm ? -1 / 0 : Dm
               }
-            })(xw, {
-              sprintPressed: sw.wasPressed(Dw),
-              magnitude: mw.magnitude,
-              autoSprint: bw.autoSprint,
-              nowMs: Ww
-            }), dw.running = xw.running, dw.sprintHeld = sw.isHeld(Dw), dw.x = mw.x, dw.y = mw.y, dw.magnitude = mw.speed, dw.headingOffset = mw.headingOffset, mw.magnitude > 0 && (!Fw || Ww - Sd >= 1e3) && (Sd = Ww, Kw.m.Mb("stickMoved")), Fw = mw.magnitude > 0;
-            const Yw = (0, Ow.g)("jump");
-            if (dw.jumpHeld = sw.isHeld(Yw), dw.jumpPressed = sw.wasPressed(Yw), dw.jumpPressed && ww.bodies().jumpDown(), Hw) return void ww.move(dw, null);
-            const tw = (0, Ow.g)("sneak"),
-              Mw = ow.filter({
-                sneakHeld: sw.isHeld(tw),
-                sneakPressed: sw.wasPressed(tw),
-                sneakTogglePressed: Vd.update(sw, (0, Ow.g)("sneakToggle"), Ww, Cd(), ww.zoomAllowed())
-              }, Ww);
-            ww.move(dw, {
-              ...Mw,
-              mode: bw.sneakMode
+            })(Um, {
+              sprintPressed: dm.wasPressed(km),
+              magnitude: am.magnitude,
+              autoSprint: bm.autoSprint,
+              nowMs: Pm
+            }), Hm.running = Um.running, Hm.sprintHeld = dm.isHeld(km), Hm.x = am.x, Hm.y = am.y, Hm.magnitude = am.speed, Hm.headingOffset = am.headingOffset, am.magnitude > 0 && (!Om || Pm - LH >= 1e3) && (LH = Pm, xm.l.Oh("stickMoved")), Om = am.magnitude > 0;
+            const Rm = (0, Bm.g)("jump");
+            if (Hm.jumpHeld = dm.isHeld(Rm), Hm.jumpPressed = dm.wasPressed(Rm), Hm.jumpPressed && mm.bodies().jumpDown(), hm) return void mm.move(Hm, null);
+            const lm = (0, Bm.g)("sneak"),
+              Im = Am.filter({
+                sneakHeld: dm.isHeld(lm),
+                sneakPressed: dm.wasPressed(lm),
+                sneakTogglePressed: pH.update(dm, (0, Bm.g)("sneakToggle"), Pm, FH(), mm.zoomAllowed())
+              }, Pm);
+            mm.move(Hm, {
+              ...Im,
+              mode: bm.sneakMode
             })
           },
-          Ed = (ww, dw) => {
-            const xw = (0, Ow.g)("chat");
-            if ("off" === (0, Sw.h)().quickChat) return void(ww.wasPressed(xw) && (Ww.e.consumeButton(xw), Kw.m.Mb(Bw.d)));
-            const sw = Uw.update(ww.wasPressed(xw), ww.isHeld(xw), dw, Cd());
-            "tap" === sw || "hold" === sw && null === (0, uw.e)() ? Kw.m.Mb(Bw.d) : "hold" === sw && (Ww.e.consumeButton(xw), Kw.m.Mb(Iw.p))
+          cH = (mm, Hm) => {
+            const Um = (0, Bm.g)("chat");
+            if ("off" === (0, Lm.h)().quickChat) return void(mm.wasPressed(Um) && (Pm.c.consumeButton(Um), xm.l.Oh(wm.b)));
+            const dm = Zm.update(mm.wasPressed(Um), mm.isHeld(Um), Hm, FH());
+            "tap" === dm || "hold" === dm && null === (0, Tm.b)() ? xm.l.Oh(wm.b) : "hold" === dm && (Pm.c.consumeButton(Um), xm.l.Oh(pm.j))
           },
-          fd = (dw, xw) => {
-            ((ww, dw) => {
-              const xw = (0, lw.d)(),
-                sw = (0, Ow.g)("emoteWheel");
-              if ("wheel" === (0, Sw.h)().emoteButton) return ww.wasPressed(sw) && (Ww.e.consumeButton(sw), Kw.m.Mb("requestEmoteWheelPadOpen", !0)), (0, lw.d)() !== xw;
-              const ow = jw.update(ww.wasPressed(sw), ww.isHeld(sw), dw, Cd());
-              return "tap" === ow ? Kw.m.Mb("requestEmoteRepeatLast") : "hold" === ow && (Ww.e.consumeButton(sw), Kw.m.Mb("requestEmoteWheelPadOpen", !1)), (0, lw.d)() !== xw
-            })(dw, xw) || Ed(dw, xw), dw.wasPressed((0, Ow.g)("inventory")) && (Ww.e.consumeButton((0, Ow.g)("inventory")), (0, aw.H)(Hd(), "inventory", ww.hasFullInventory())), dw.wasPressed((0, Ow.g)("pause")) && (Ww.e.consumeButton((0, Ow.g)("pause")), (0, Aw.f)(Hd())), dw.wasPressed((0, Ow.g)("leaderboard")) && !(0, Yw.g)() && (Ww.e.consumeButton((0, Ow.g)("leaderboard")), ((ww, dw) => {
-              if ("shop" === (0, wd.b)()) return Kw.m.Mb(dd.n), void(0, aw.M)(ww, Lw.r.SHOP, !0);
-              (0, aw.Q)(ww, dw, (0, gw.r)())
-            })(Hd(), ww.hasLobbyTab()))
+          vH = (Hm, Um) => {
+            ((mm, Hm) => {
+              const Um = (0, Sm.e)(),
+                dm = (0, Bm.g)("emoteWheel");
+              if ("wheel" === (0, Lm.h)().emoteButton) return mm.wasPressed(dm) && (Pm.c.consumeButton(dm), xm.l.Oh("requestEmoteWheelPadOpen", !0)), (0, Sm.e)() !== Um;
+              const Am = zm.update(mm.wasPressed(dm), mm.isHeld(dm), Hm, FH());
+              return "tap" === Am ? xm.l.Oh("requestEmoteRepeatLast") : "hold" === Am && (Pm.c.consumeButton(dm), xm.l.Oh("requestEmoteWheelPadOpen", !1)), (0, Sm.e)() !== Um
+            })(Hm, Um) || cH(Hm, Um), Hm.wasPressed((0, Bm.g)("inventory")) && (Pm.c.consumeButton((0, Bm.g)("inventory")), (0, nm.K)(hH(), "inventory", mm.hasFullInventory())), Hm.wasPressed((0, Bm.g)("pause")) && (Pm.c.consumeButton((0, Bm.g)("pause")), (0, om.g)(hH())), Hm.wasPressed((0, Bm.g)("leaderboard")) && !(0, Rm.f)() && (Pm.c.consumeButton((0, Bm.g)("leaderboard")), ((mm, Hm) => {
+              if ("shop" === (0, mH.b)()) return xm.l.Oh(HH.l), void(0, nm.R)(mm, Ym.q.SHOP, !0);
+              (0, nm.T)(mm, Hm, (0, im.w)())
+            })(hH(), mm.hasLobbyTab()))
           },
-          Jd = (dw, xw) => {
-            const sw = ww.bodies();
-            ((dw, xw) => {
-              const sw = (0, Ow.g)("attack"),
-                Kw = dw.wasPressed(sw);
-              Kw && !Rw.isLatched() && (Jw = ww.targetsBlock()), Rw.update(Kw, dw.isHeld(sw), xw, "toggle" === (0, Sw.h)().attackMode), Rw.isLatched() && Jw ? pw.update(ww.targetsBlock(), xw) && Rw.unlatch() : pw.reset(), (0, od.d)(Rw.isLatched())
-            })(dw, xw), Gw.update(dw.wasPressed((0, Ow.g)("use")), dw.isHeld((0, Ow.g)("use")), xw, !1), td.update(dw.isHeld((0, Ow.g)("hotbarPrevious")), xw) && ww.scrollHotbar(-1), cd.update(dw.isHeld((0, Ow.g)("hotbarNext")), xw) && ww.scrollHotbar(1), ((dw, xw, sw) => {
-              const Kw = (0, Ow.g)("perspective"),
-                ow = (0, Ow.g)("pickBlock"),
-                vw = ww.pickBlockAllowed();
-              (0, vd.d)(vw && !nd && ww.targetsBlock());
-              const Ww = () => {
-                xw.pickBlock() && (nd = !0, (0, vd.d)(!1))
+          XH = (Hm, Um) => {
+            const dm = mm.bodies();
+            ((Hm, Um) => {
+              const dm = (0, Bm.g)("attack"),
+                xm = Hm.wasPressed(dm);
+              xm && !ym.isLatched() && (Xm = mm.targetsBlock()), ym.update(xm, Hm.isHeld(dm), Um, "toggle" === (0, Lm.h)().attackMode), ym.isLatched() && Xm ? tm.update(mm.targetsBlock(), Um) && ym.unlatch() : tm.reset(), (0, AH.f)(ym.isLatched())
+            })(Hm, Um), Wm.update(Hm.wasPressed((0, Bm.g)("use")), Hm.isHeld((0, Bm.g)("use")), Um, !1), lH.update(Hm.isHeld((0, Bm.g)("hotbarPrevious")), Um) && mm.scrollHotbar(-1), IH.update(Hm.isHeld((0, Bm.g)("hotbarNext")), Um) && mm.scrollHotbar(1), ((Hm, Um, dm) => {
+              const xm = (0, Bm.g)("perspective"),
+                Am = (0, Bm.g)("pickBlock"),
+                Dm = mm.pickBlockAllowed();
+              (0, DH.f)(Dm && !sH && mm.targetsBlock());
+              const Pm = () => {
+                Um.pickBlock() && (sH = !0, (0, DH.f)(!1))
               };
-              if (!vw || ow !== Kw) return Md.release(), dw.wasPressed(Kw) && xw.swapCameraZoom(), void(vw && dw.wasPressed(ow) && Ww());
-              const Sw = Md.update(dw.wasPressed(ow), dw.isHeld(ow), sw, Cd());
-              "tap" === Sw ? Ww() : "hold" === Sw && xw.swapCameraZoom()
-            })(dw, sw, xw), ((dw, xw, sw) => {
-              const Kw = (0, Ow.g)("drop");
-              if (dw.wasPressed(Kw)) {
-                xw.dropItem(!1);
-                const ww = (0, Sw.h)();
-                "off" !== ww.buttonRepeat && (Hw = sw, bw = Wd.b[ww.tapHoldTime].dropStackMs, (0, Kd.f)(bw))
+              if (!Dm || Am !== xm) return NH.release(), Hm.wasPressed(xm) && Um.swapCameraZoom(), void(Dm && Hm.wasPressed(Am) && Pm());
+              const Lm = NH.update(Hm.wasPressed(Am), Hm.isHeld(Am), dm, FH());
+              "tap" === Lm ? Pm() : "hold" === Lm && Um.swapCameraZoom()
+            })(Hm, dm, Um), ((Hm, Um, dm) => {
+              const xm = (0, Bm.g)("drop");
+              if (Hm.wasPressed(xm)) {
+                Um.dropItem(!1);
+                const mm = (0, Lm.h)();
+                "off" !== mm.buttonRepeat && (hm = dm, bm = PH.d[mm.tapHoldTime].dropStackMs, (0, xH.f)(bm))
               }
-              null !== Hw && (!dw.isHeld(Kw) || ww.selectedSlotEmpty() ? Dw() : sw - Hw >= bw && (Dw(), xw.dropItem(!0)))
-            })(dw, sw, xw), kw.update(sw, dw, xw, Cd()), fd(dw, xw)
+              null !== hm && (!Hm.isHeld(xm) || mm.selectedSlotEmpty() ? km() : dm - hm >= bm && (km(), Um.dropItem(!0)))
+            })(Hm, dm, Um), rm.update(dm, Hm, Um, FH()), vH(Hm, Um)
           },
-          pd = Ww.e.register({
+          tH = Pm.c.register({
             name: "gameplay",
             isActive: () => {
-              const dw = Fw && "keyboardMouse" === iw.c.get("activeInputDevice") && !(0, hw.E)(),
-                xw = (0, hw.k)() ? [Ew] : [];
-              return ((0, hw.k)() || dw) && (0, Vw.e)(xw) && ww.hasPlayer()
+              const Hm = Om && "keyboardMouse" === Cm.d.get("activeInputDevice") && !(0, Jm.F)(),
+                Um = (0, Jm.j)() ? [qm] : [];
+              return ((0, Jm.j)() || Hm) && (0, sm.f)(Um) && mm.hasPlayer()
             },
-            onFrame: ww => {
-              const dw = performance.now(),
-                xw = (0, Sw.h)(),
-                Kw = ((ww, dw) => dw ? {
-                  ...ww,
-                  isHeld: xw => xw !== dw && ww.isHeld(xw),
-                  wasPressed: xw => xw !== dw && ww.wasPressed(xw),
-                  wasReleased: xw => xw !== dw && ww.wasReleased(xw),
-                  value: xw => xw === dw ? 0 : ww.value(xw)
-                } : ww)(ww, ((ww, dw, xw) => xw && ww.gyroAiming && "button" === ww.gyroActivation && ww.gyroButton !== dw ? ww.gyroButton : null)(xw, (0, Ow.g)("pause"), (0, sw.c)().isSupported())),
-                vw = mw(Kw, xw.swapSticks);
-              return (0, hw.k)() ? (Dd = !1, (0, Vw.e)() ? (Yd = !1, Tw.update(vw.look, xw, Kw.isHeld((0, Ow.g)("use"))), yd(Kw, vw.move, dw), void Jd(Kw, dw)) : (Yd || (Yd = !0, ow.lostToPadScreen(), Nd()), void Ed(Kw, dw))) : (Dd || (Id(), Dd = !0), void yd(Kw, vw.move, dw))
+            onFrame: mm => {
+              const Hm = performance.now(),
+                Um = (0, Lm.h)(),
+                xm = ((mm, Hm) => Hm ? {
+                  ...mm,
+                  isHeld: Um => Um !== Hm && mm.isHeld(Um),
+                  wasPressed: Um => Um !== Hm && mm.wasPressed(Um),
+                  wasReleased: Um => Um !== Hm && mm.wasReleased(Um),
+                  value: Um => Um === Hm ? 0 : mm.value(Um)
+                } : mm)(mm, ((mm, Hm, Um) => Um && mm.gyroAiming && "button" === mm.gyroActivation && mm.gyroButton !== Hm ? mm.gyroButton : null)(Um, (0, Bm.g)("pause"), (0, dm.d)().isSupported())),
+                Dm = am(xm, Um.swapSticks);
+              return (0, Jm.j)() ? (kH = !1, (0, sm.f)() ? (RH = !1, jm.update(Dm.look, Um, xm.isHeld((0, Bm.g)("use"))), qH(xm, Dm.move, Hm), void XH(xm, Hm)) : (RH || (RH = !0, Am.lostToPadScreen(), KH()), void cH(xm, Hm))) : (kH || (MH(), kH = !0), void qH(xm, Dm.move, Hm))
             },
-            onDeactivate: ww => {
-              (0, hw.k)() && ow.lostToPadScreen(), Nd(ww)
+            onDeactivate: mm => {
+              (0, Jm.j)() && Am.lostToPadScreen(), KH(mm)
             },
-            onPeekFrame: dw => {
-              (0, hw.k)() && (0, Vw.e)(yw) && ww.hasPlayer() ? yd(dw, mw(dw, (0, Sw.h)().swapSticks).move, performance.now(), !0) : Nd()
+            onPeekFrame: Hm => {
+              (0, Jm.j)() && (0, sm.f)(Qm) && mm.hasPlayer() ? qH(Hm, am(Hm, (0, Lm.h)().swapSticks).move, performance.now(), !0) : KH()
             }
           }),
-          Td = (ww => {
-            const dw = [(0, Vw.k)(Ew, (() => ww.hasPlayer() && ww.isPlayerDead())), (0, Vw.k)("sleeping", (() => fw(tw.g))), (0, Vw.k)("turnstile", (() => fw(nw.i))), (0, Vw.k)("videoAd", Mw.f), (0, Vw.k)("replay", (() => (0, Yw.g)() || ww.isReplayMode())), (0, Vw.k)("freeCamera", (() => ww.isFreeCameraOn())), ...Object.entries(Pw).map((ww => {
-              let [dw, xw] = ww;
-              return (0, Vw.k)(dw, xw)
+          jH = (mm => {
+            const Hm = [(0, sm.k)(qm, (() => mm.hasPlayer() && mm.isPlayerDead())), (0, sm.k)("sleeping", (() => cm(lm.f))), (0, sm.k)("turnstile", (() => cm(Nm.h))), (0, sm.k)("videoAd", Im.e), (0, sm.k)("replay", (() => (0, Rm.f)() || mm.isReplayMode())), (0, sm.k)("freeCamera", (() => mm.isFreeCameraOn())), ...Object.entries(Km).map((mm => {
+              let [Hm, Um] = mm;
+              return (0, sm.k)(Hm, Um)
             }))];
             return () => {
-              for (const ww of dw) ww()
+              for (const mm of Hm) mm()
             }
-          })(ww),
-          Ud = (() => {
-            const ww = Kw.m.subscribe(Xw.d, (ww => {
-              !ww && (0, hw.k)() && "inGame" === iw.c.get("gameState") && Kw.m.Mb("showBottomMessage", {
+          })(mm),
+          ZH = (() => {
+            const mm = xm.l.subscribe(Gm.b, (mm => {
+              !mm && (0, Jm.j)() && "inGame" === Cm.d.get("gameState") && xm.l.Oh("showBottomMessage", {
                 message: [{
                   translationKey: "controller:disconnected"
                 }],
@@ -689,272 +689,272 @@ export const modules = {
               })
             }));
             return () => {
-              Kw.m.unsubscribe(ww)
+              xm.l.unsubscribe(mm)
             }
           })();
         return () => {
-          Nd(), ww.uninstall(), (0, sd.h)(!1), (0, vd.d)(!1), Kw.m.unsubscribe(vw), Kw.m.unsubscribe(Qw), pd(), Td(), Ud(), Tw.uninstall()
+          KH(), mm.uninstall(), (0, dH.i)(!1), (0, DH.f)(!1), xm.l.unsubscribe(Dm), xm.l.unsubscribe(gm), tH(), jH(), ZH(), jm.uninstall()
         }
       };
-    var Yd = xw(44532),
-      td = xw(2849),
-      cd = xw(44435),
-      Md = xw(8527),
-      nd = xw(8507),
-      Vd = xw(44441),
-      Id = xw(42468),
-      Nd = xw(8535),
-      Pd = xw(44528),
-      yd = xw(4968),
-      Ed = xw(5056);
-    const fd = ww => {
-        const dw = Nd.d.indexOf(ww);
-        if (dw < 0) throw new Error(`No core action "${ww}"`);
-        return dw
+    var RH = Um(44815),
+      lH = Um(2727),
+      IH = Um(44727),
+      NH = Um(8576),
+      sH = Um(8555),
+      pH = Um(44729),
+      MH = Um(42722),
+      KH = Um(8588),
+      QH = Um(44808),
+      qH = Um(4943),
+      cH = Um(5021);
+    const vH = mm => {
+        const Hm = KH.e.indexOf(mm);
+        if (Hm < 0) throw new Error(`No core action "${mm}"`);
+        return Hm
       },
-      Jd = fd("primary-fire"),
-      pd = fd("alt-fire"),
-      Td = fd("mid-fire"),
-      Ud = fd("jump"),
-      Ad = fd("ReloadGun"),
-      jd = fd("SwapCameraZoom"),
-      hd = fd("Zoom"),
-      qd = fd("TouchAction1"),
-      ud = {
-        SpecialAction1: fd("SpecialAction1"),
-        SpecialAction2: fd("SpecialAction2")
+      XH = vH("primary-fire"),
+      tH = vH("alt-fire"),
+      jH = vH("mid-fire"),
+      ZH = vH("jump"),
+      CH = vH("ReloadGun"),
+      nH = vH("SwapCameraZoom"),
+      oH = vH("Zoom"),
+      zH = vH("TouchAction1"),
+      JH = {
+        SpecialAction1: vH("SpecialAction1"),
+        SpecialAction2: vH("SpecialAction2")
       },
-      rd = (ww, dw) => {
-        (0, yd.q)(Md.mb.PadAction, ww, 0, 0, (0, yd.o)(dw, performance.now()))
+      uH = (mm, Hm) => {
+        (0, qH.k)(NH.ib.PadAction, mm, 0, 0, (0, qH.j)(Hm, performance.now()))
       },
-      ld = ww => {
-        rd(ww, cd.Id.Down)
+      TH = mm => {
+        uH(mm, IH.id.Down)
       },
-      kd = ww => {
-        rd(ww, 0)
+      eH = mm => {
+        uH(mm, 0)
       },
-      Qd = ww => {
-        ld(ww), kd(ww)
+      SH = mm => {
+        TH(mm), eH(mm)
       },
-      Rd = () => {
-        const ww = (0, Id.i)();
-        return null !== ww && void 0 !== ww && ww.isCoreRunning ? ww : null
+      rH = () => {
+        const mm = (0, MH.h)();
+        return null !== mm && void 0 !== mm && mm.isCoreRunning ? mm : null
       },
-      zd = ww => cd.u.playerFlags(ww.api.apiView, 0),
-      ed = ww => null !== ww && cd.u.targetBlockId(ww.api.apiView, 0) !== cd.qd,
-      Gd = () => {
-        const ww = (0, sw.c)(),
-          dw = new Hw;
-        let xw = !1;
-        const Kw = (ww, dw) => {
-            (0, yd.q)(Md.mb.PadLook, cd.Rd.Rate, ww, dw, 0)
+      gH = mm => IH.x.playerFlags(mm.api.apiView, 0),
+      yH = mm => null !== mm && IH.x.targetBlockId(mm.api.apiView, 0) !== IH.Sc,
+      EH = () => {
+        const mm = (0, dm.d)(),
+          Hm = new hm;
+        let Um = !1;
+        const xm = (mm, Hm) => {
+            (0, qH.k)(NH.ib.PadLook, IH.nd.Rate, mm, Hm, 0)
           },
-          ow = () => {
-            xw = !1, dw.reset(), Kw(0, 0)
+          Am = () => {
+            Um = !1, Hm.reset(), xm(0, 0)
           };
         return {
-          update: (sw, ow, vw) => {
-            xw || (ww.discardPending(), xw = !0);
-            const Ow = bw(dw, sw, ow, vw, performance.now());
-            Kw(Ow.yawRadPerSec, Ow.pitchRadPerSec);
-            const Ww = ww.drainLookDelta();
-            0 === Ww.jU && 0 === Ww.hU || (0, yd.q)(Md.mb.PadLook, cd.Rd.Gyro, Ww.jU, Ww.hU, 0)
+          update: (dm, Am, Dm) => {
+            Um || (mm.discardPending(), Um = !0);
+            const Bm = bm(Hm, dm, Am, Dm, performance.now());
+            xm(Bm.yawRadPerSec, Bm.pitchRadPerSec);
+            const Pm = mm.drainLookDelta();
+            0 === Pm.RJ && 0 === Pm.QJ || (0, qH.k)(NH.ib.PadLook, IH.nd.Gyro, Pm.RJ, Pm.QJ, 0)
           },
-          release: ow,
-          uninstall: ow
+          release: Am,
+          uninstall: Am
         }
       },
-      Fd = () => {
-        const ww = Rd();
-        return null !== ww && 0 !== (zd(ww) & cd.Td.PadSneakToggled)
+      VH = () => {
+        const mm = rH();
+        return null !== mm && 0 !== (gH(mm) & IH.sd.PadSneakToggled)
       },
-      Zd = () => {
-        const ww = (ww => {
-          const dw = ww => function() {
-            return (0, Pd.b)(), ww(...arguments)
+      WH = () => {
+        const mm = (mm => {
+          const Hm = mm => function() {
+            return (0, QH.e)(), mm(...arguments)
           };
           return {
-            primaryFireDown: dw((ww => (rd(Jd, cd.Id.Down | (ww ? cd.Id.Repeat : 0)), 0))),
-            primaryFireUp: dw((() => {
-              kd(Jd)
+            primaryFireDown: Hm((mm => (uH(XH, IH.id.Down | (mm ? IH.id.Repeat : 0)), 0))),
+            primaryFireUp: Hm((() => {
+              eH(XH)
             })),
-            altFireDown: dw((() => (ld(pd), 0))),
-            altFireUp: dw((() => {
-              kd(pd)
+            altFireDown: Hm((() => (TH(tH), 0))),
+            altFireUp: Hm((() => {
+              eH(tH)
             })),
-            jumpDown: dw((() => {
-              Qd(Ud)
+            jumpDown: Hm((() => {
+              SH(ZH)
             })),
-            specialActionDown: dw((ww => {
-              ld(ud[ww])
+            specialActionDown: Hm((mm => {
+              TH(JH[mm])
             })),
-            specialActionUp: dw((ww => {
-              kd(ud[ww])
+            specialActionUp: Hm((mm => {
+              eH(JH[mm])
             })),
-            reloadGun: dw((() => {
-              Qd(Ad)
+            reloadGun: Hm((() => {
+              SH(CH)
             })),
-            dropItem: dw((ww => {
-              rd(cd.Md.Drop, cd.Id.Down | (ww ? cd.Id.Stack : 0))
+            dropItem: Hm((mm => {
+              uH(IH.kd.Drop, IH.id.Down | (mm ? IH.id.Stack : 0))
             })),
-            swapCameraZoom: dw((() => {
-              Qd(jd)
+            swapCameraZoom: Hm((() => {
+              SH(nH)
             })),
-            zoom: dw((ww => {
-              ww ? ld(hd) : kd(hd)
+            zoom: Hm((mm => {
+              mm ? TH(oH) : eH(oH)
             })),
-            pickBlock: dw((() => (Qd(Td), ed(ww()))))
+            pickBlock: Hm((() => (SH(jH), yH(mm()))))
           }
-        })(Rd);
-        let dw = !1,
-          xw = null;
-        const sw = () => {
-          var ww;
-          null === (ww = xw) || void 0 === ww || ww(), xw = null
+        })(rH);
+        let Hm = !1,
+          Um = null;
+        const dm = () => {
+          var mm;
+          null === (mm = Um) || void 0 === mm || mm(), Um = null
         };
         return {
-          bodies: () => ww,
-          look: Gd(),
-          move: (ww, xw) => {
-            var Kw;
-            sw();
+          bodies: () => mm,
+          look: EH(),
+          move: (mm, Um) => {
+            var xm;
+            dm();
             const {
-              bits: ow,
-              flips: vw
-            } = (ww => {
-              if (null === ww) return {
-                bits: cd.Od.Peek,
+              bits: Am,
+              flips: Dm
+            } = (mm => {
+              if (null === mm) return {
+                bits: IH.md.Peek,
                 flips: 0
               };
-              const dw = ww.sneakHeld ? cd.Od.SneakHeld : 0;
-              return "hold" === ww.mode ? {
-                bits: dw | cd.Od.SneakHoldMode,
-                flips: ww.sneakTogglePressed ? 1 : 0
+              const Hm = mm.sneakHeld ? IH.md.SneakHeld : 0;
+              return "hold" === mm.mode ? {
+                bits: Hm | IH.md.SneakHoldMode,
+                flips: mm.sneakTogglePressed ? 1 : 0
               } : {
-                bits: dw,
-                flips: ww.sneakPressed || ww.sneakTogglePressed ? 1 : 0
+                bits: Hm,
+                flips: mm.sneakPressed || mm.sneakTogglePressed ? 1 : 0
               }
-            })(xw);
-            null !== (Kw = Rd()) && void 0 !== Kw && Kw.padMove(ww.x, ww.y, ww.magnitude, ww.headingOffset, (ww => cd.Od.Active | (ww.jumpHeld ? cd.Od.JumpHeld : 0) | (ww.jumpPressed ? cd.Od.JumpPressed : 0) | (ww.running ? cd.Od.Running : 0) | (ww.sprintHeld ? cd.Od.SprintHeld : 0))(ww) | ow, vw) && (dw = !0), (0, sd.h)(Fd())
+            })(Um);
+            null !== (xm = rH()) && void 0 !== xm && xm.padMove(mm.x, mm.y, mm.magnitude, mm.headingOffset, (mm => IH.md.Active | (mm.jumpHeld ? IH.md.JumpHeld : 0) | (mm.jumpPressed ? IH.md.JumpPressed : 0) | (mm.running ? IH.md.Running : 0) | (mm.sprintHeld ? IH.md.SprintHeld : 0))(mm) | Am, Dm) && (Hm = !0), (0, dH.i)(VH())
           },
           stopMoving: () => {
-            var ww;
-            dw && (dw = !(null !== (ww = Rd()) && void 0 !== ww && ww.padMove(0, 0, 0, 0, 0, 0)), sw(), xw = (0, nd.z)((() => {
-              sw(), (0, sd.h)(Fd())
+            var mm;
+            Hm && (Hm = !(null !== (mm = rH()) && void 0 !== mm && mm.padMove(0, 0, 0, 0, 0, 0)), dm(), Um = (0, sH.z)((() => {
+              dm(), (0, dH.i)(VH())
             })))
           },
-          uninstall: sw,
-          deviceChanged: ww => {
-            var xw;
-            "touch" === ww ? ((0, sd.h)(!1), null !== (xw = Rd()) && void 0 !== xw && xw.padMove(0, 0, 0, 0, cd.Od.EndToggle, 0) && (dw = !1)) : "gamepad" === ww && (0, sd.h)(Fd())
+          uninstall: dm,
+          deviceChanged: mm => {
+            var Um;
+            "touch" === mm ? ((0, dH.i)(!1), null !== (Um = rH()) && void 0 !== Um && Um.padMove(0, 0, 0, 0, IH.md.EndToggle, 0) && (Hm = !1)) : "gamepad" === mm && (0, dH.i)(VH())
           },
-          hasPlayer: () => null !== Rd(),
+          hasPlayer: () => null !== rH(),
           isPlayerDead: () => {
-            var ww;
-            return !1 === (null === (ww = Rd()) || void 0 === ww ? void 0 : ww.localPlayerAlive())
+            var mm;
+            return !1 === (null === (mm = rH()) || void 0 === mm ? void 0 : mm.localPlayerAlive())
           },
           isReplayMode: () => {
-            const ww = Rd();
-            return null !== ww && 0 !== (zd(ww) & cd.Td.Replay)
+            const mm = rH();
+            return null !== mm && 0 !== (gH(mm) & IH.sd.Replay)
           },
           isFreeCameraOn: () => {
-            const ww = Rd();
-            return null !== ww && 0 !== (zd(ww) & cd.Td.FreeCam)
+            const mm = rH();
+            return null !== mm && 0 !== (gH(mm) & IH.sd.FreeCam)
           },
-          targetsBlock: () => ed(Rd()),
+          targetsBlock: () => yH(rH()),
           selectedSlotEmpty: () => {
-            var ww;
-            return !(null !== (ww = Rd()) && void 0 !== ww && ww.items.held())
+            var mm;
+            return !(null !== (mm = rH()) && void 0 !== mm && mm.items.held())
           },
-          pickBlockAllowed: () => (0, Yd.g)((ww => td.c.get(ww))) && !!td.c.get("canPickBlocks"),
-          zoomAllowed: () => !!td.c.get("canUseZoomKey"),
-          scrollHotbar: ww => {
-            rd(cd.Md.Hotbar, cd.Id.Down | (ww > 0 ? cd.Id.Next : 0))
+          pickBlockAllowed: () => (0, RH.f)((mm => lH.c.get(mm))) && !!lH.c.get("canPickBlocks"),
+          zoomAllowed: () => !!lH.c.get("canUseZoomKey"),
+          scrollHotbar: mm => {
+            uH(IH.kd.Hotbar, IH.id.Down | (mm > 0 ? IH.id.Next : 0))
           },
-          hasFullInventory: Vd.m,
-          hasLobbyTab: () => (0, Ed.e)({
-            lobbyLeaderboardInfo: td.c.get("lobbyLeaderboardInfo"),
-            lobbyManage: td.c.get("lobbyManage")
+          hasFullInventory: pH.i,
+          hasLobbyTab: () => (0, cH.b)({
+            lobbyLeaderboardInfo: lH.c.get("lobbyLeaderboardInfo"),
+            lobbyManage: lH.c.get("lobbyManage")
           }),
           contextActionInputs: () => {
-            var ww, dw, xw, sw;
-            const Kw = Rd();
+            var mm, Hm, Um, dm;
+            const xm = rH();
             return {
-              holdingGun: !1 !== (null === Kw || void 0 === Kw ? void 0 : Kw.localPlayerAlive()) && "Gun" === (null === Kw || void 0 === Kw || null === (ww = Kw.items.held()) || void 0 === ww || null === (dw = ww.typeObj) || void 0 === dw ? void 0 : dw.type),
-              customButtons: null !== (xw = td.c.get("customButtons")) && void 0 !== xw ? xw : null,
-              touchscreenActionButton: null !== (sw = td.c.get("touchscreenActionButton")) && void 0 !== sw ? sw : null
+              holdingGun: !1 !== (null === xm || void 0 === xm ? void 0 : xm.localPlayerAlive()) && "Gun" === (null === xm || void 0 === xm || null === (mm = xm.items.held()) || void 0 === mm || null === (Hm = mm.typeObj) || void 0 === Hm ? void 0 : Hm.type),
+              customButtons: null !== (Um = lH.c.get("customButtons")) && void 0 !== Um ? Um : null,
+              touchscreenActionButton: null !== (dm = lH.c.get("touchscreenActionButton")) && void 0 !== dm ? dm : null
             }
           },
-          pressTouchButton: ww => {
-            ww ? ld(qd) : kd(qd)
+          pressTouchButton: mm => {
+            mm ? TH(zH) : eH(zH)
           }
         }
       },
-      Xd = () => {
-        const ww = Dd(Zd()),
-          dw = (() => {
-            let ww = null,
-              dw = !1,
-              xw = !1;
-            return Ww.e.register({
+      OH = () => {
+        const mm = kH(WH()),
+          Hm = (() => {
+            let mm = null,
+              Hm = !1,
+              Um = !1;
+            return Pm.c.register({
               name: "wheel",
-              isActive: () => null !== pw(),
+              isActive: () => null !== tm(),
               peek: () => {
-                const ww = pw();
-                return ww && Tw(ww) ? null : {
+                const mm = tm();
+                return mm && jm(mm) ? null : {
                   over: "gameplay",
-                  stick: (0, Sw.h)().swapSticks ? "right" : "left"
+                  stick: (0, Lm.h)().swapSticks ? "right" : "left"
                 }
               },
-              onFrame: sw => {
-                var Kw;
-                const ow = pw();
-                if (!ow) return;
-                if (null !== (0, Vw.b)([...yw, ...null !== (Kw = ow.keptOpenBy) && void 0 !== Kw ? Kw : []])) return void ow.close();
-                const Cw = ow.openButton(),
-                  Hw = mw(sw.frame, (0, Sw.h)().swapSticks),
-                  bw = Tw(ow) ? Hw.move : Hw.look;
-                ww !== ow ? (ww = ow, dw = !Uw(sw, Cw) || Math.hypot(bw.x, bw.y) >= vw.B, xw = !1) : xw && (xw = !1, Uw(sw, Cw) && (dw = !1)), ow.aim(bw);
-                const Dw = (0, Ow.g)("menuConfirm"),
-                  Yw = (0, Ow.g)("menuBack");
-                return sw.wasPressed(Yw) ? (Ww.e.consumeButton(Yw), void ow.close()) : sw.wasPressed(Dw) || sw.wasPressed(Cw) ? (Ww.e.consumeButton(Dw), Ww.e.consumeButton(Cw), void ow.commit(!1)) : void(dw && Uw(sw, Cw) && (dw = !1, ow.commit(!0)))
+              onFrame: dm => {
+                var xm;
+                const Am = tm();
+                if (!Am) return;
+                if (null !== (0, sm.b)([...Qm, ...null !== (xm = Am.keptOpenBy) && void 0 !== xm ? xm : []])) return void Am.close();
+                const Fm = Am.openButton(),
+                  hm = am(dm.frame, (0, Lm.h)().swapSticks),
+                  bm = jm(Am) ? hm.move : hm.look;
+                mm !== Am ? (mm = Am, Hm = !Zm(dm, Fm) || Math.hypot(bm.x, bm.y) >= Dm.G, Um = !1) : Um && (Um = !1, Zm(dm, Fm) && (Hm = !1)), Am.aim(bm);
+                const km = (0, Bm.g)("menuConfirm"),
+                  Rm = (0, Bm.g)("menuBack");
+                return dm.wasPressed(Rm) ? (Pm.c.consumeButton(Rm), void Am.close()) : dm.wasPressed(km) || dm.wasPressed(Fm) ? (Pm.c.consumeButton(km), Pm.c.consumeButton(Fm), void Am.commit(!1)) : void(Hm && Zm(dm, Fm) && (Hm = !1, Am.commit(!0)))
               },
               onDeactivate: () => {
-                xw = null !== ww && pw() === ww, xw || (ww = null, dw = !1)
+                Um = null !== mm && tm() === mm, Um || (mm = null, Hm = !1)
               }
             })
           })(),
-          xw = null;
+          Um = null;
         return () => {
-          ww(), dw(), null === xw || void 0 === xw || xw()
+          mm(), Hm(), null === Um || void 0 === Um || Um()
         }
       }
   },
-  44507: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => Ww
+  44792: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Pm
     });
-    var sw = xw(44512),
-      Kw = xw(42973);
+    var dm = Um(44798),
+      xm = Um(43242);
 
-    function ow(ww) {
+    function Am(mm) {
       return {
-        current: () => ww,
+        current: () => mm,
         watch: () => () => {}
       }
     }
 
-    function vw() {}
-    const Ow = Object.freeze([0, 0, 0]),
-      Ww = {
+    function Dm() {}
+    const Bm = Object.freeze([0, 0, 0]),
+      Pm = {
         states: {
-          health: ow({
+          health: Am({
             health: null,
             maxHealth: null,
             shield: null,
             maxShield: null
           }),
-          inventory: ow({
+          inventory: Am({
             player: [],
             chestOrCreative: [],
             chest: null,
@@ -962,59 +962,59 @@ export const modules = {
             selectedSlot: 0,
             freeSlots: 0
           }),
-          hotbar: ow({
+          hotbar: Am({
             items: [],
             ammo: 0,
             selectedSlot: null
           }),
-          stationItems: ow({
+          stationItems: Am({
             enchantable: {},
             salvageable: {}
           }),
-          itemInfo: ow({}),
-          creativeVisibility: ow({
+          itemInfo: Am({}),
+          creativeVisibility: Am({
             publicLobby: !1,
             shownInGame: {}
           }),
-          aura: ow(null),
-          heldItemAim: ow({
+          aura: Am(null),
+          heldItemAim: Am({
             gun: !1,
             aimable: !1,
             chargeName: null,
             dashName: null
           }),
-          crouching: ow(!1),
-          gliderBoostFuel: ow(0),
-          flight: ow({
+          crouching: Am(!1),
+          gliderBoostFuel: Am(0),
+          flight: Am({
             canFly: !1,
             flying: !1
           }),
-          crafting: ow({
+          crafting: Am({
             focus: null,
             recipes: [],
             detail: null
           }),
-          players: ow({
+          players: Am({
             ids: [],
             byId: {},
             localId: null
           }),
-          lobbyLeaderboardRows: ow({}),
-          fullInventory: ow(!1),
-          crosshairTarget: ow({
+          lobbyLeaderboardRows: Am({}),
+          fullInventory: Am(!1),
+          crosshairTarget: Am({
             interactPrompt: null,
             blockText: null,
             neededTool: null
           }),
-          localPlayerAlive: ow(!0),
-          freeCamera: ow({
+          localPlayerAlive: Am(!0),
+          freeCamera: Am({
             allowed: !1,
             movesFly: !1
           }),
-          replay: ow(null),
-          replayEdits: ow(null),
-          replayRecorder: ow(Kw.e),
-          replayVideoExporting: ow(!1)
+          replay: Am(null),
+          replayEdits: Am(null),
+          replayRecorder: Am(xm.e),
+          replayVideoExporting: Am(!1)
         },
         events: {
           hotbarSlotRequested: {
@@ -1079,92 +1079,92 @@ export const modules = {
           }
         },
         commands: {
-          selectHotbarSlot: vw,
+          selectHotbarSlot: Dm,
           removeInventoryItem: () => !1,
           swapInventorySlots: () => !1,
           moveInventoryItem: () => !1,
           quickMoveInventoryItem: () => null,
-          closeChest: vw,
-          setInventoryOpen: vw,
-          changeIronChestPasskey: vw,
-          dragReplayCamera: vw,
-          applyTemporaryThirdPerson: vw,
-          holdEmoteWheel: vw,
-          recordFlyingMiddleText: vw,
-          focusCrafting: vw,
+          closeChest: Dm,
+          setInventoryOpen: Dm,
+          changeIronChestPasskey: Dm,
+          dragReplayCamera: Dm,
+          applyTemporaryThirdPerson: Dm,
+          holdEmoteWheel: Dm,
+          recordFlyingMiddleText: Dm,
+          focusCrafting: Dm,
           craftRecipe: () => ({
-            vS: 0,
-            ZW: null,
+            gP: 0,
+            ZP: null,
             amountAddedToSlot: 0
           }),
           salvageItem: () => !1,
-          enchantItem: vw,
-          setShopOpen: vw,
-          buyShopItem: vw,
-          saveBedwarsQuickBuy: vw,
-          setLobbyPromoShown: vw,
-          lobbyManage: vw,
+          enchantItem: Dm,
+          setShopOpen: Dm,
+          buyShopItem: Dm,
+          saveBedwarsQuickBuy: Dm,
+          setLobbyPromoShown: Dm,
+          lobbyManage: Dm,
           sendChatMessage: () => !1,
-          ignorePlayer: vw,
-          reportPlayer: vw,
-          reportWorldCodeChat: vw,
-          requestDiscordReportKey: vw,
-          reportLobbyOrGame: vw,
-          playEmote: vw,
-          updateMyCosmetic: vw,
-          writeOnBoard: vw,
-          writeBook: vw,
-          writeNameTag: vw,
-          setCustomLobbyBlock: vw,
-          openIronChest: vw,
-          sendCodeCollab: vw,
-          clickCodeBlock: vw,
-          bindCustomButtonKeys: vw,
-          pressCustomButton: vw,
-          moveReplayFreecam: vw,
-          holdReplayFreecamVertical: vw,
-          respawn: vw,
-          wakeUp: vw,
-          requestLeaderboard: vw,
-          completeTask: vw,
-          setServerCookie: vw,
-          achievementRequest: vw,
-          answerUiRequest: vw,
-          chooseRewardedAd: vw,
-          answerCreatorPurchase: vw,
-          setCameraZoom: vw,
-          setFreeCameraMovesFly: vw,
-          setBlockHighlight: vw,
-          setCrosshairInteractPrompt: vw,
-          setLookSensitivity: vw,
-          replayAction: vw,
-          setReplayPlaying: vw,
-          seekReplay: vw,
-          setReplayCameraMode: vw,
-          syncReplayCameraMode: vw,
-          setReplayCameraKeyframe: vw,
-          moveReplayCameraKeyframe: vw,
-          deleteReplayCameraKeyframes: vw,
-          setReplayPlaybackMark: vw,
-          playReplayFromStart: vw,
+          ignorePlayer: Dm,
+          reportPlayer: Dm,
+          reportWorldCodeChat: Dm,
+          requestDiscordReportKey: Dm,
+          reportLobbyOrGame: Dm,
+          playEmote: Dm,
+          updateMyCosmetic: Dm,
+          writeOnBoard: Dm,
+          writeBook: Dm,
+          writeNameTag: Dm,
+          setCustomLobbyBlock: Dm,
+          openIronChest: Dm,
+          sendCodeCollab: Dm,
+          clickCodeBlock: Dm,
+          bindCustomButtonKeys: Dm,
+          pressCustomButton: Dm,
+          moveReplayFreecam: Dm,
+          holdReplayFreecamVertical: Dm,
+          respawn: Dm,
+          wakeUp: Dm,
+          requestLeaderboard: Dm,
+          completeTask: Dm,
+          setServerCookie: Dm,
+          achievementRequest: Dm,
+          answerUiRequest: Dm,
+          chooseRewardedAd: Dm,
+          answerCreatorPurchase: Dm,
+          setCameraZoom: Dm,
+          setFreeCameraMovesFly: Dm,
+          setBlockHighlight: Dm,
+          setCrosshairInteractPrompt: Dm,
+          setLookSensitivity: Dm,
+          replayAction: Dm,
+          setReplayPlaying: Dm,
+          seekReplay: Dm,
+          setReplayCameraMode: Dm,
+          syncReplayCameraMode: Dm,
+          setReplayCameraKeyframe: Dm,
+          moveReplayCameraKeyframe: Dm,
+          deleteReplayCameraKeyframes: Dm,
+          setReplayPlaybackMark: Dm,
+          playReplayFromStart: Dm,
           cropReplay: () => !1,
-          holdReplayForShaderPackFailure: vw,
-          exportReplayVideo: vw,
-          toggleRecording: vw,
-          saveClip: vw,
-          setRecorderPrefs: vw,
-          setReplayViewerOpen: vw
+          holdReplayForShaderPackFailure: Dm,
+          exportReplayVideo: Dm,
+          toggleRecording: Dm,
+          saveClip: Dm,
+          setRecorderPrefs: Dm,
+          setReplayViewerOpen: Dm
         },
         queries: {
           enchantingOffer: () => ({
             perks: [],
             options: []
           }),
-          worldCodeAiChunk: () => sw.b,
-          worldCodeAiGameState: () => sw.e
+          worldCodeAiChunk: () => dm.c,
+          worldCodeAiGameState: () => dm.d
         },
         lookups: {
-          localPos: () => Ow,
+          localPos: () => Bm,
           targetedBlockPos: () => null,
           blockAtViewPoint: () => null,
           momentumFrac: () => 0,
@@ -1182,57 +1182,57 @@ export const modules = {
         }
       }
   },
-  44528: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => vw,
-      c: () => ow,
-      g: () => Kw
+  44808: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Dm,
+      f: () => Am,
+      j: () => xm
     });
-    let sw = null;
+    let dm = null;
 
-    function Kw(ww) {
-      sw = ww
+    function xm(mm) {
+      dm = mm
     }
 
-    function ow(ww) {
-      sw === ww && (sw = null)
+    function Am(mm) {
+      dm === mm && (dm = null)
     }
 
-    function vw() {
-      var ww;
-      null === (ww = sw) || void 0 === ww || ww()
+    function Dm() {
+      var mm;
+      null === (mm = dm) || void 0 === mm || mm()
     }
   },
-  44449: (ww, dw, xw) => {
-    xw.d(dw, {
-      A: () => pw,
-      D: () => fw,
-      H: () => yw,
-      I: () => Uw,
-      J: () => Iw,
-      M: () => Nw,
-      Q: () => tw,
-      U: () => Jw,
-      Y: () => aw,
-      ab: () => Dw,
-      e: () => Kw,
-      eb: () => uw,
-      f: () => jw,
-      h: () => Aw,
-      hb: () => nw,
-      j: () => iw,
-      l: () => mw,
-      lb: () => Mw,
-      ob: () => Vw,
-      p: () => Yw,
-      pb: () => Pw,
-      q: () => Tw,
-      s: () => qw,
-      w: () => Ew,
-      y: () => hw
+  44736: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      $: () => km,
+      B: () => tm,
+      D: () => cm,
+      G: () => Qm,
+      J: () => Zm,
+      M: () => pm,
+      N: () => Mm,
+      R: () => lm,
+      T: () => Xm,
+      X: () => nm,
+      bb: () => Tm,
+      c: () => xm,
+      cb: () => Nm,
+      eb: () => Im,
+      f: () => zm,
+      g: () => om,
+      hb: () => sm,
+      j: () => Cm,
+      kb: () => Km,
+      l: () => am,
+      n: () => Rm,
+      p: () => jm,
+      q: () => um,
+      u: () => qm,
+      y: () => Jm
     });
-    var sw = xw(4727);
-    const Kw = {
+    var dm = Um(4680);
+    const xm = {
       Chat: 49,
       UiRequestResponded: 91,
       CodeCollab: 89,
@@ -1264,257 +1264,257 @@ export const modules = {
       LobbyManage: 96
     };
 
-    function ow(ww, dw) {
-      return !ArrayBuffer.isView(ww) || ww instanceof DataView ? Array.isArray(ww) ? ww.map((ww => dw(ww))) : ww : Array.from(ww, (ww => dw(ww)))
+    function Am(mm, Hm) {
+      return !ArrayBuffer.isView(mm) || mm instanceof DataView ? Array.isArray(mm) ? mm.map((mm => Hm(mm))) : mm : Array.from(mm, (mm => Hm(mm)))
     }
 
-    function vw(ww) {
-      if ("string" !== typeof ww) return ww;
-      for (let dw = 0; dw < ww.length; dw++) {
-        const xw = ww.charCodeAt(dw);
-        if (xw >= 55296 && xw <= 57343) return Ww.decode(Ow.encode(ww))
+    function Dm(mm) {
+      if ("string" !== typeof mm) return mm;
+      for (let Hm = 0; Hm < mm.length; Hm++) {
+        const Um = mm.charCodeAt(Hm);
+        if (Um >= 55296 && Um <= 57343) return Pm.decode(Bm.encode(mm))
       }
-      return ww
+      return mm
     }
-    const Ow = new TextEncoder,
-      Ww = new TextDecoder;
+    const Bm = new TextEncoder,
+      Pm = new TextDecoder;
 
-    function Sw(ww) {
-      return ww
+    function Lm(mm) {
+      return mm
     }
-    let Cw;
+    let Fm;
 
-    function Hw(ww) {
-      return null === ww || "object" !== typeof ww ? ww : [vw(ww.policy), vw(ww.RW)]
-    }
-
-    function bw(ww) {
-      return null === ww || "object" !== typeof ww ? ww : [ow(ww.bv, Sw), ow(ww.uW, Sw)]
+    function hm(mm) {
+      return null === mm || "object" !== typeof mm ? mm : [Dm(mm.policy), Dm(mm.cP)]
     }
 
-    function mw(ww) {
-      return null === (dw = ww) || "object" !== typeof dw ? dw : [vw(dw.yO), vw(dw.EO)];
-      var dw
+    function bm(mm) {
+      return null === mm || "object" !== typeof mm ? mm : [Am(mm.VA, Lm), Am(mm.pP, Lm)]
     }
 
-    function Dw(ww) {
-      return null === (dw = ww) || "object" !== typeof dw ? dw : [dw.id, dw.accepted];
-      var dw
+    function am(mm) {
+      return null === (Hm = mm) || "object" !== typeof Hm ? Hm : [Dm(Hm.BB), Dm(Hm.PB)];
+      var Hm
     }
 
-    function Yw(ww) {
-      return null === (dw = ww) || "object" !== typeof dw ? dw : [dw.Ms, vw(dw.Vs), dw.Is, vw(dw.ys), dw.Us, dw.hs, dw.BS, vw(dw.LS), vw(dw.gS)];
-      var dw
+    function km(mm) {
+      return null === (Hm = mm) || "object" !== typeof Hm ? Hm : [Hm.id, Hm.accepted];
+      var Hm
     }
 
-    function tw(ww) {
-      return null === (dw = ww) || "object" !== typeof dw ? dw : [ow(dw.zW, Sw), dw.eW];
-      var dw
+    function Rm(mm) {
+      return null === (Hm = mm) || "object" !== typeof Hm ? Hm : [Hm.Ad, Dm(Hm.Dd), Hm.Bd, Dm(Hm.Fd), Hm.Rd, Hm.ld, Hm.vL, Dm(Hm.XL), Dm(Hm.tL)];
+      var Hm
     }
 
-    function Mw(ww) {
-      return null === (dw = ww) || "object" !== typeof dw ? dw : [ow(dw.JO, (ww => vw(ww))), vw(dw.pO), dw.UO];
-      var dw
+    function lm(mm) {
+      return null === (Hm = mm) || "object" !== typeof Hm ? Hm : [Am(Hm.vP, Lm), Hm.XP];
+      var Hm
     }
 
-    function nw(ww) {
-      return null === (dw = ww) || "object" !== typeof dw ? dw : [ow(dw.CS, Sw), vw(dw.HS), vw(dw.bS), dw.mS];
-      var dw
+    function Im(mm) {
+      return null === (Hm = mm) || "object" !== typeof Hm ? Hm : [Am(Hm.FB, (mm => Dm(mm))), Dm(Hm.hB), Hm.bB];
+      var Hm
     }
 
-    function Vw(ww) {
-      return null === (dw = ww) || "object" !== typeof dw ? dw : [vw(dw.nK), vw(dw.VK)];
-      var dw
+    function Nm(mm) {
+      return null === (Hm = mm) || "object" !== typeof Hm ? Hm : [Am(Hm.OP, Lm), Dm(Hm.fP), Dm(Hm.GP), Hm.wP];
+      var Hm
     }
 
-    function Iw(ww) {
-      return null === (dw = ww) || "object" !== typeof dw ? dw : [vw(dw.nS)];
-      var dw
+    function sm(mm) {
+      return null === (Hm = mm) || "object" !== typeof Hm ? Hm : [Dm(Hm.Hx), Dm(Hm.Ux)];
+      var Hm
     }
 
-    function Nw(ww) {
-      return vw(ww)
+    function pm(mm) {
+      return null === (Hm = mm) || "object" !== typeof Hm ? Hm : [Dm(Hm.dL)];
+      var Hm
     }
 
-    function Pw(ww) {
-      return null === (dw = ww) || "object" !== typeof dw ? dw : [vw(dw.XW), vw(dw.BW), vw(dw.policy), vw(dw.RW), ow(dw.LW, (ww => vw(ww)))];
-      var dw
+    function Mm(mm) {
+      return Dm(mm)
     }
 
-    function yw(ww) {
-      return Hw(ww)
+    function Km(mm) {
+      return null === (Hm = mm) || "object" !== typeof Hm ? Hm : [Dm(Hm.CP), Dm(Hm.nP), Dm(Hm.policy), Dm(Hm.cP), Am(Hm.oP, (mm => Dm(mm)))];
+      var Hm
     }
 
-    function Ew(ww) {
-      return Hw(ww)
+    function Qm(mm) {
+      return hm(mm)
     }
 
-    function fw(ww) {
-      return null === (dw = ww) || "object" !== typeof dw ? dw : [vw(dw.fO)];
-      var dw
+    function qm(mm) {
+      return hm(mm)
     }
 
-    function Jw(ww) {
-      return ww
+    function cm(mm) {
+      return null === (Hm = mm) || "object" !== typeof Hm ? Hm : [Dm(Hm.LB)];
+      var Hm
     }
 
-    function pw(ww) {
-      return null === (dw = ww) || "object" !== typeof dw ? dw : [vw(dw.gW), vw(dw.wS)];
-      var dw
+    function Xm(mm) {
+      return mm
     }
 
-    function Tw(ww) {
-      return vw(ww)
+    function tm(mm) {
+      return null === (Hm = mm) || "object" !== typeof Hm ? Hm : [Dm(Hm.zP), Dm(Hm.JP)];
+      var Hm
     }
 
-    function Uw(ww) {
-      return bw(ww)
+    function jm(mm) {
+      return Dm(mm)
     }
 
-    function iw(ww) {
-      return bw(ww)
+    function Zm(mm) {
+      return bm(mm)
     }
 
-    function aw(ww) {
-      return null === (dw = ww) || "object" !== typeof dw ? dw : [vw(dw.mb)];
-      var dw
+    function Cm(mm) {
+      return bm(mm)
     }
 
-    function Aw(ww) {
-      return (Cw ??= (0, sw.d)().map((ww => ww.name)), Cw).map((dw => {
-        return "string" === typeof(xw = ww[dw]) ? vw(xw) : ow(xw, Sw);
-        var xw
+    function nm(mm) {
+      return null === (Hm = mm) || "object" !== typeof Hm ? Hm : [Dm(Hm.gh)];
+      var Hm
+    }
+
+    function om(mm) {
+      return (Fm ??= (0, dm.d)().map((mm => mm.name)), Fm).map((Hm => {
+        return "string" === typeof(Um = mm[Hm]) ? Dm(Um) : Am(Um, Lm);
+        var Um
       }))
     }
 
-    function jw(ww) {
-      return vw(ww)
+    function zm(mm) {
+      return Dm(mm)
     }
 
-    function hw(ww) {
-      return null === (dw = ww) || "object" !== typeof dw ? dw : [vw(dw.iO), vw(dw.aO)];
-      var dw
+    function Jm(mm) {
+      return null === (Hm = mm) || "object" !== typeof Hm ? Hm : [Dm(Hm.aB), Dm(Hm.kB)];
+      var Hm
     }
 
-    function qw(ww) {
-      return null === (dw = ww) || "object" !== typeof dw ? dw : [vw(dw.gO), dw.accepted, dw.wW];
-      var dw
+    function um(mm) {
+      return null === (Hm = mm) || "object" !== typeof Hm ? Hm : [Dm(Hm.JB), Hm.accepted, Hm.uB];
+      var Hm
     }
 
-    function uw(ww) {
-      return null === (dw = ww) || "object" !== typeof dw ? dw : [dw.AO, dw.jO, dw.hO];
-      var dw
+    function Tm(mm) {
+      return null === (Hm = mm) || "object" !== typeof Hm ? Hm : [Hm.RB, Hm.lB, Hm.IB];
+      var Hm
     }
   },
-  44532: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => sw,
-      g: () => Kw
+  44815: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => dm,
+      f: () => xm
     });
-    const sw = ["creative", "useCreativeInventory"];
+    const dm = ["creative", "useCreativeInventory"];
 
-    function Kw(ww) {
-      return Boolean(ww("creative")) || Boolean(ww("useCreativeInventory"))
+    function xm(mm) {
+      return Boolean(mm("creative")) || Boolean(mm("useCreativeInventory"))
     }
   },
-  43141: (ww, dw, xw) => {
-    function sw(ww) {
-      return ww.includes("Leaf Bed")
+  43430: (mm, Hm, Um) => {
+    function dm(mm) {
+      return mm.includes("Leaf Bed")
     }
 
-    function Kw(ww) {
-      return / Bed(?: Head)?(?:\||$)/.test(ww) && !sw(ww)
+    function xm(mm) {
+      return / Bed(?: Head)?(?:\||$)/.test(mm) && !dm(mm)
     }
 
-    function ow(ww) {
-      return ww.includes(" Strongbed")
+    function Am(mm) {
+      return mm.includes(" Strongbed")
     }
 
-    function vw(ww) {
-      return sw(ww) || Kw(ww) || ow(ww)
+    function Dm(mm) {
+      return dm(mm) || xm(mm) || Am(mm)
     }
-    xw.d(dw, {
-      c: () => vw,
-      d: () => sw,
-      h: () => ow,
-      i: () => Kw
+    Um.d(Hm, {
+      c: () => Dm,
+      g: () => dm,
+      k: () => Am,
+      m: () => xm
     })
   },
-  43135: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => Ow
+  43426: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => Bm
     });
-    var sw = xw(43141),
-      Kw = xw(10389);
-    let ow = null;
+    var dm = Um(43430),
+      xm = Um(10466);
+    let Am = null;
 
-    function vw() {
-      if (null !== ow) return ow;
-      const ww = [],
-        dw = [],
-        xw = [],
-        vw = [];
-      for (const ow of Object.keys(Kw.q))(0, sw.d)(ow) ? ww.push(ow) : (0, sw.i)(ow) && dw.push(ow), (0, sw.h)(ow) && xw.push(ow), (ow.includes(" Bed Head") || ow.includes(" Strongbed Head")) && vw.push(ow);
-      return ow = {
-        leafBeds: ww,
-        woolBeds: dw,
-        strongBeds: xw,
-        beds: [...ww, ...dw, ...xw],
-        bedHeads: vw
-      }, ow
+    function Dm() {
+      if (null !== Am) return Am;
+      const mm = [],
+        Hm = [],
+        Um = [],
+        Dm = [];
+      for (const Am of Object.keys(xm.q))(0, dm.g)(Am) ? mm.push(Am) : (0, dm.m)(Am) && Hm.push(Am), (0, dm.k)(Am) && Um.push(Am), (Am.includes(" Bed Head") || Am.includes(" Strongbed Head")) && Dm.push(Am);
+      return Am = {
+        leafBeds: mm,
+        woolBeds: Hm,
+        strongBeds: Um,
+        beds: [...mm, ...Hm, ...Um],
+        bedHeads: Dm
+      }, Am
     }
-    const Ow = {
+    const Bm = {
       get leafBeds() {
-        return vw().leafBeds
+        return Dm().leafBeds
       },
       get woolBeds() {
-        return vw().woolBeds
+        return Dm().woolBeds
       },
       get strongBeds() {
-        return vw().strongBeds
+        return Dm().strongBeds
       },
       get beds() {
-        return vw().beds
+        return Dm().beds
       },
       get bedHeads() {
-        return vw().bedHeads
+        return Dm().bedHeads
       },
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  43126: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => vw,
-      e: () => Kw,
-      g: () => Ww,
-      i: () => ow,
-      l: () => Sw,
-      p: () => sw,
-      t: () => Ow
+  43418: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Dm,
+      f: () => xm,
+      h: () => Pm,
+      j: () => Am,
+      n: () => Lm,
+      r: () => dm,
+      u: () => Bm
     });
-    let sw = function(ww) {
-        return ww[ww.DEFAULT = 0] = "DEFAULT", ww[ww.BOAT = 1] = "BOAT", ww[ww.GLIDER = 2] = "GLIDER", ww[ww.BALLOON = 3] = "BALLOON", ww[ww.SLEEPING = 4] = "SLEEPING", ww[ww.RIDING_MOB = 5] = "RIDING_MOB", ww[ww.CAR = 6] = "CAR", ww[ww.HOVERCRAFT = 7] = "HOVERCRAFT", ww
+    let dm = function(mm) {
+        return mm[mm.DEFAULT = 0] = "DEFAULT", mm[mm.BOAT = 1] = "BOAT", mm[mm.GLIDER = 2] = "GLIDER", mm[mm.BALLOON = 3] = "BALLOON", mm[mm.SLEEPING = 4] = "SLEEPING", mm[mm.RIDING_MOB = 5] = "RIDING_MOB", mm[mm.CAR = 6] = "CAR", mm[mm.HOVERCRAFT = 7] = "HOVERCRAFT", mm
       }({}),
-      Kw = function(ww) {
-        return ww[ww.WOOD = 0] = "WOOD", ww[ww.OBSIDIAN = 1] = "OBSIDIAN", ww[ww.SPEED = 2] = "SPEED", ww
+      xm = function(mm) {
+        return mm[mm.WOOD = 0] = "WOOD", mm[mm.OBSIDIAN = 1] = "OBSIDIAN", mm[mm.SPEED = 2] = "SPEED", mm
       }({}),
-      ow = function(ww) {
-        return ww[ww.WOOD = 0] = "WOOD", ww[ww.IRON = 1] = "IRON", ww[ww.GOLD = 2] = "GOLD", ww[ww.DIAMOND = 3] = "DIAMOND", ww
+      Am = function(mm) {
+        return mm[mm.WOOD = 0] = "WOOD", mm[mm.IRON = 1] = "IRON", mm[mm.GOLD = 2] = "GOLD", mm[mm.DIAMOND = 3] = "DIAMOND", mm
       }({}),
-      vw = function(ww) {
-        return ww[ww.YELLOW = 0] = "YELLOW", ww[ww.WHITE = 1] = "WHITE", ww[ww.RED = 2] = "RED", ww[ww.PURPLE = 3] = "PURPLE", ww[ww.PINK = 4] = "PINK", ww[ww.ORANGE = 5] = "ORANGE", ww[ww.MAGENTA = 6] = "MAGENTA", ww[ww.LIME = 7] = "LIME", ww[ww.LIGHT_GRAY = 8] = "LIGHT_GRAY", ww[ww.LIGHT_BLUE = 9] = "LIGHT_BLUE", ww[ww.GREEN = 10] = "GREEN", ww[ww.GRAY = 11] = "GRAY", ww[ww.CYAN = 12] = "CYAN", ww[ww.BROWN = 13] = "BROWN", ww[ww.BLUE = 14] = "BLUE", ww[ww.BLACK = 15] = "BLACK", ww
+      Dm = function(mm) {
+        return mm[mm.YELLOW = 0] = "YELLOW", mm[mm.WHITE = 1] = "WHITE", mm[mm.RED = 2] = "RED", mm[mm.PURPLE = 3] = "PURPLE", mm[mm.PINK = 4] = "PINK", mm[mm.ORANGE = 5] = "ORANGE", mm[mm.MAGENTA = 6] = "MAGENTA", mm[mm.LIME = 7] = "LIME", mm[mm.LIGHT_GRAY = 8] = "LIGHT_GRAY", mm[mm.LIGHT_BLUE = 9] = "LIGHT_BLUE", mm[mm.GREEN = 10] = "GREEN", mm[mm.GRAY = 11] = "GRAY", mm[mm.CYAN = 12] = "CYAN", mm[mm.BROWN = 13] = "BROWN", mm[mm.BLUE = 14] = "BLUE", mm[mm.BLACK = 15] = "BLACK", mm
       }({}),
-      Ow = function(ww) {
-        return ww[ww.ROTATION_1 = 0] = "ROTATION_1", ww[ww.ROTATION_2 = 1] = "ROTATION_2", ww[ww.ROTATION_3 = 2] = "ROTATION_3", ww[ww.ROTATION_4 = 3] = "ROTATION_4", ww
+      Bm = function(mm) {
+        return mm[mm.ROTATION_1 = 0] = "ROTATION_1", mm[mm.ROTATION_2 = 1] = "ROTATION_2", mm[mm.ROTATION_3 = 2] = "ROTATION_3", mm[mm.ROTATION_4 = 3] = "ROTATION_4", mm
       }({}),
-      Ww = function(ww) {
-        return ww[ww.KART = 0] = "KART", ww[ww.OFF_ROADER = 1] = "OFF_ROADER", ww[ww.CAR = 2] = "CAR", ww[ww.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", ww[ww.ARMORED_CAR = 4] = "ARMORED_CAR", ww[ww.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", ww[ww.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", ww[ww.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", ww
+      Pm = function(mm) {
+        return mm[mm.KART = 0] = "KART", mm[mm.OFF_ROADER = 1] = "OFF_ROADER", mm[mm.CAR = 2] = "CAR", mm[mm.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", mm[mm.ARMORED_CAR = 4] = "ARMORED_CAR", mm[mm.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", mm[mm.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", mm[mm.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", mm
       }({});
-    sw.DEFAULT, sw.BOAT, Kw.SPEED, sw.GLIDER, ow.DIAMOND, sw.BALLOON, vw.BLACK, sw.SLEEPING, Ow.ROTATION_4, sw.RIDING_MOB, sw.CAR, Ww.MOONSTONE_MINING_DRILL, sw.HOVERCRAFT;
-    let Sw = function(ww) {
-      return ww[ww.NORMAL = 0] = "NORMAL", ww[ww.GLIDING = 1] = "GLIDING", ww[ww.FLOATING = 2] = "FLOATING", ww
+    dm.DEFAULT, dm.BOAT, xm.SPEED, dm.GLIDER, Am.DIAMOND, dm.BALLOON, Dm.BLACK, dm.SLEEPING, Bm.ROTATION_4, dm.RIDING_MOB, dm.CAR, Pm.MOONSTONE_MINING_DRILL, dm.HOVERCRAFT;
+    let Lm = function(mm) {
+      return mm[mm.NORMAL = 0] = "NORMAL", mm[mm.GLIDING = 1] = "GLIDING", mm[mm.FLOATING = 2] = "FLOATING", mm
     }({})
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

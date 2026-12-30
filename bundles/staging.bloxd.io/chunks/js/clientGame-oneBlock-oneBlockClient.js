@@ -1,225 +1,225 @@
 export const id = 27;
 export const ids = [27];
 export const modules = {
-  65617: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Ww,
-      e: () => vw,
-      i: () => Ow,
-      l: () => Sw,
-      n: () => Hw,
-      q: () => bw,
-      s: () => Cw
+  66069: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Pm,
+      h: () => Dm,
+      i: () => Bm,
+      j: () => Lm,
+      k: () => hm,
+      l: () => bm,
+      m: () => Fm
     });
-    const sw = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      Kw = [0, 1, 2, 0, 2, 3],
-      ow = [4, 5];
+    const dm = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      xm = [0, 1, 2, 0, 2, 3],
+      Am = [4, 5];
 
-    function vw(ww, dw, xw, sw, Kw) {
-      for (let vw = 0; vw < 6; vw++) ow.includes(vw) === Kw && mw(ww, dw, xw, sw, vw)
+    function Dm(mm, Hm, Um, dm, xm) {
+      for (let Dm = 0; Dm < 6; Dm++) Am.includes(Dm) === xm && am(mm, Hm, Um, dm, Dm)
     }
 
-    function Ow(ww, dw, xw, sw) {
-      for (let Kw = 0; Kw < 6; Kw++) mw(ww, dw, xw, sw, Kw)
+    function Bm(mm, Hm, Um, dm) {
+      for (let xm = 0; xm < 6; xm++) am(mm, Hm, Um, dm, xm)
     }
 
-    function Ww(ww, dw, xw, sw, Kw) {
-      for (let ow = 0; ow < 3; ow++) {
-        const [vw, Ww] = [(ow + 1) % 3, (ow + 2) % 3];
-        for (const Sw of [-1, 1])
-          for (const Cw of [-1, 1]) {
-            const Hw = [xw[0], xw[1], xw[2]];
-            Hw[vw] += Sw * sw[vw] / 2, Hw[Ww] += Cw * sw[Ww] / 2;
-            const bw = [Kw, Kw, Kw];
-            bw[ow] = sw[ow] + Kw, Ow(ww, dw, Hw, bw)
+    function Pm(mm, Hm, Um, dm, xm) {
+      for (let Am = 0; Am < 3; Am++) {
+        const [Dm, Pm] = [(Am + 1) % 3, (Am + 2) % 3];
+        for (const Lm of [-1, 1])
+          for (const Fm of [-1, 1]) {
+            const hm = [Um[0], Um[1], Um[2]];
+            hm[Dm] += Lm * dm[Dm] / 2, hm[Pm] += Fm * dm[Pm] / 2;
+            const bm = [xm, xm, xm];
+            bm[Am] = dm[Am] + xm, Bm(mm, Hm, hm, bm)
           }
       }
     }
 
-    function Sw(ww, dw, xw, ow, vw) {
-      for (let Ow = 0; Ow < 6; Ow++)
-        for (const Ww of [0, 1]) {
-          const [Sw, Cw, Hw] = [Ww + 2, Ww + 1, (Ww + 3) % 4], bw = ww.length / 3;
-          for (const [dw, Kw] of [
-              [Ww, Cw],
-              [Sw, Cw],
-              [Sw, Hw],
-              [Ww, Hw]
+    function Lm(mm, Hm, Um, Am, Dm) {
+      for (let Bm = 0; Bm < 6; Bm++)
+        for (const Pm of [0, 1]) {
+          const [Lm, Fm, hm] = [Pm + 2, Pm + 1, (Pm + 3) % 4], bm = mm.length / 3;
+          for (const [Hm, xm] of [
+              [Pm, Fm],
+              [Lm, Fm],
+              [Lm, hm],
+              [Pm, hm]
             ])
-            for (let Ww = 0; Ww < 3; Ww++) {
-              const Sw = sw[3 * (4 * Ow + dw) + Ww],
-                Cw = sw[3 * (4 * Ow + Kw) + Ww];
-              ww.push((Sw + (Cw - Sw) * vw) * ow / 2 + xw[Ww])
+            for (let Pm = 0; Pm < 3; Pm++) {
+              const Lm = dm[3 * (4 * Bm + Hm) + Pm],
+                Fm = dm[3 * (4 * Bm + xm) + Pm];
+              mm.push((Lm + (Fm - Lm) * Dm) * Am / 2 + Um[Pm])
             }
-          for (const ww of Kw) dw.push(bw + ww)
+          for (const mm of xm) Hm.push(bm + mm)
         }
     }
 
-    function Cw(ww, dw, xw) {
-      const sw = [dw[0] - ww[0], dw[1] - ww[1], dw[2] - ww[2]],
-        Kw = [(ww[0] + dw[0]) / 2, (ww[1] + dw[1]) / 2, (ww[2] + dw[2]) / 2],
-        ow = [];
-      for (let vw = 0; vw < 3; vw++) {
-        const Ow = (vw + 1) % 3,
-          Ww = (vw + 2) % 3;
-        for (const Sw of [ww[Ow], dw[Ow]])
-          for (const Cw of [ww[Ww], dw[Ww]]) {
-            const ww = [0, 0, 0],
-              dw = [xw, xw, xw];
-            ww[vw] = Kw[vw], dw[vw] = sw[vw] + xw, ww[Ow] = Sw, ww[Ww] = Cw, ow.push([ww, dw])
+    function Fm(mm, Hm, Um) {
+      const dm = [Hm[0] - mm[0], Hm[1] - mm[1], Hm[2] - mm[2]],
+        xm = [(mm[0] + Hm[0]) / 2, (mm[1] + Hm[1]) / 2, (mm[2] + Hm[2]) / 2],
+        Am = [];
+      for (let Dm = 0; Dm < 3; Dm++) {
+        const Bm = (Dm + 1) % 3,
+          Pm = (Dm + 2) % 3;
+        for (const Lm of [mm[Bm], Hm[Bm]])
+          for (const Fm of [mm[Pm], Hm[Pm]]) {
+            const mm = [0, 0, 0],
+              Hm = [Um, Um, Um];
+            mm[Dm] = xm[Dm], Hm[Dm] = dm[Dm] + Um, mm[Bm] = Lm, mm[Pm] = Fm, Am.push([mm, Hm])
           }
       }
-      return ow
+      return Am
     }
 
-    function Hw(ww, dw, xw) {
-      const sw = dw[0][0],
-        Kw = [],
-        ow = [];
-      for (const [vw, Ww] of dw) Ow(Kw, ow, [vw[0] - sw[0], vw[1] - sw[1], vw[2] - sw[2]], Ww);
-      return ww.createGameMesh({
-        positions: Kw,
-        indices: ow
-      }, xw, sw)
+    function hm(mm, Hm, Um) {
+      const dm = Hm[0][0],
+        xm = [],
+        Am = [];
+      for (const [Dm, Pm] of Hm) Bm(xm, Am, [Dm[0] - dm[0], Dm[1] - dm[1], Dm[2] - dm[2]], Pm);
+      return mm.createGameMesh({
+        positions: xm,
+        indices: Am
+      }, Um, dm)
     }
 
-    function bw(ww, dw, xw, sw) {
-      const Kw = [],
-        ow = [];
-      for (const [vw, Ww, Sw, Cw, Hw, bw] of dw) Ow(Kw, ow, [Cw + .5, Hw + .5, bw + .5], [vw, Ww, Sw]);
-      return ww.createGameMesh({
-        positions: Kw,
-        indices: ow
-      }, xw, sw)
+    function bm(mm, Hm, Um, dm) {
+      const xm = [],
+        Am = [];
+      for (const [Dm, Pm, Lm, Fm, hm, bm] of Hm) Bm(xm, Am, [Fm + .5, hm + .5, bm + .5], [Dm, Pm, Lm]);
+      return mm.createGameMesh({
+        positions: xm,
+        indices: Am
+      }, Um, dm)
     }
 
-    function mw(ww, dw, xw, ow, vw) {
-      let [Ow, Ww, Sw] = xw, [Cw, Hw, bw] = ow;
-      const mw = ww.length / 3;
-      for (let Kw = 4 * vw; Kw < 4 * vw + 4; Kw++) ww.push(sw[3 * Kw] * Cw / 2 + Ow, sw[3 * Kw + 1] * Hw / 2 + Ww, sw[3 * Kw + 2] * bw / 2 + Sw);
-      for (const sw of Kw) dw.push(mw + sw)
+    function am(mm, Hm, Um, Am, Dm) {
+      let [Bm, Pm, Lm] = Um, [Fm, hm, bm] = Am;
+      const am = mm.length / 3;
+      for (let xm = 4 * Dm; xm < 4 * Dm + 4; xm++) mm.push(dm[3 * xm] * Fm / 2 + Bm, dm[3 * xm + 1] * hm / 2 + Pm, dm[3 * xm + 2] * bm / 2 + Lm);
+      for (const dm of xm) Hm.push(am + dm)
     }
   },
-  66145: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      default: () => hw
+  66550: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      default: () => Jm
     });
-    var sw = xw(66),
-      Kw = xw(5027),
-      ow = xw(66154);
-    const vw = [1, .62, .05],
-      Ow = [.35, .45, .55, .65, .55, .45].map((ww => ({
+    var dm = Um(50),
+      xm = Um(5e3),
+      Am = Um(66553);
+    const Dm = [1, .62, .05],
+      Bm = [.35, .45, .55, .65, .55, .45].map((mm => ({
         size: .85,
-        alpha: ww,
+        alpha: mm,
         crossed: !1
       })));
-    class Ww {
-      constructor(ww) {
-        this.api = ww, this.cells = [], this.meshes = void 0, this.pulseMs = 0, this.shown = "", this.meshes = new ow.l(ww)
+    class Pm {
+      constructor(mm) {
+        this.api = mm, this.cells = [], this.meshes = void 0, this.pulseMs = 0, this.shown = "", this.meshes = new Am.p(mm)
       }
-      qb(ww) {
-        this.cells = ww, this.shown = "", 0 === ww.length && this.meshes.dispose()
+      ab(mm) {
+        this.cells = mm, this.shown = "", 0 === mm.length && this.meshes.dispose()
       }
-      afterRender(ww) {
+      afterRender(mm) {
         if (0 === this.cells.length) return;
-        this.pulseMs += ww;
-        const dw = Ow[Math.floor(this.pulseMs / 160) % Ow.length],
-          xw = new ow.j,
-          sw = [];
-        for (let ow = 0; ow < this.cells.length; ow += 3) {
-          const [ww, Kw, Ow] = [this.cells[ow], this.cells[ow + 1], this.cells[ow + 2]];
-          this.api.isBlockInLoadedChunk(ww, Kw, Ow) && 0 === this.api.getBlockId(ww, Kw, Ow) && (xw.add(ww, Kw, Ow, vw, dw), sw.push(ww, Kw, Ow))
+        this.pulseMs += mm;
+        const Hm = Bm[Math.floor(this.pulseMs / 160) % Bm.length],
+          Um = new Am.o,
+          dm = [];
+        for (let Am = 0; Am < this.cells.length; Am += 3) {
+          const [mm, xm, Bm] = [this.cells[Am], this.cells[Am + 1], this.cells[Am + 2]];
+          this.api.isBlockInLoadedChunk(mm, xm, Bm) && 0 === this.api.getBlockId(mm, xm, Bm) && (Um.add(mm, xm, Bm, Dm, Hm), dm.push(mm, xm, Bm))
         }
-        const Kw = `${Ow.indexOf(dw)}|${sw.join(",")}`;
-        Kw !== this.shown && (this.shown = Kw, this.meshes.show(xw.toArray()))
+        const xm = `${Bm.indexOf(Hm)}|${dm.join(",")}`;
+        xm !== this.shown && (this.shown = xm, this.meshes.show(Um.toArray()))
       }
       dispose() {
         this.meshes.dispose(), this.cells = []
       }
     }
-    var Sw = xw(17),
-      Cw = xw(65793);
-    const Hw = "obQuestCardChanged",
-      bw = "obBlockPop",
-      mw = "obPhaseParty";
-    class Dw {
-      constructor(ww) {
-        this.getOneBlockPos = ww, this.card = ["none"], this.pointer = null, this.pending = null, this.holdTimeout = null
+    var Lm = Um(17),
+      Fm = Um(66236);
+    const hm = "obQuestCardChanged",
+      bm = "obBlockPop",
+      am = "obPhaseParty";
+    class km {
+      constructor(mm) {
+        this.getOneBlockPos = mm, this.card = ["none"], this.pointer = null, this.pending = null, this.holdTimeout = null
       }
       getCard() {
         return this.card
       }
-      receiveCard(ww) {
-        null === this.holdTimeout ? (this.card = ww, Sw.m.Mb(Hw, ww, !0), "task" === ww[0] && ww[4] && (this.holdTimeout = setTimeout((() => {
+      receiveCard(mm) {
+        null === this.holdTimeout ? (this.card = mm, Lm.l.Oh(hm, mm, !0), "task" === mm[0] && mm[4] && (this.holdTimeout = setTimeout((() => {
           this.holdTimeout = null;
-          const ww = this.pending;
-          this.pending = null, null !== ww && this.receiveCard(ww)
-        }), 1e3))) : this.pending = ww
+          const mm = this.pending;
+          this.pending = null, null !== mm && this.receiveCard(mm)
+        }), 1e3))) : this.pending = mm
       }
       dispose() {
         null !== this.holdTimeout && (clearTimeout(this.holdTimeout), this.holdTimeout = null), this.pending = null
       }
-      receivePop(ww) {
-        Sw.m.Mb(bw, ww, !0)
+      receivePop(mm) {
+        Lm.l.Oh(bm, mm, !0)
       }
-      receiveParty(ww) {
-        Sw.m.Mb(mw, ww, !0)
+      receiveParty(mm) {
+        Lm.l.Oh(am, mm, !0)
       }
-      setPointer(ww) {
-        this.pointer = ww
+      setPointer(mm) {
+        this.pointer = mm
       }
-      afterRender(ww) {
-        const dw = this.pointer;
-        if (null === dw) return;
-        const xw = this.getOneBlockPos(),
-          sw = null === xw ? null : ww.projectWorldPosToViewport([xw[0] + .5, xw[1] + 1.9, xw[2] + .5]),
-          Kw = null !== sw && sw.x >= 0 && sw.x <= 100 && sw.y >= 0 && sw.y <= 100;
-        (0, Cw.e)(dw, !Kw), Kw && (0, Cw.c)(dw, Math.round(100 * sw.x) / 100, Math.round(100 * sw.y) / 100)
+      afterRender(mm) {
+        const Hm = this.pointer;
+        if (null === Hm) return;
+        const Um = this.getOneBlockPos(),
+          dm = null === Um ? null : mm.projectWorldPosToViewport([Um[0] + .5, Um[1] + 1.9, Um[2] + .5]),
+          xm = null !== dm && dm.x >= 0 && dm.x <= 100 && dm.y >= 0 && dm.y <= 100;
+        (0, Fm.d)(Hm, !xm), xm && (0, Fm.b)(Hm, Math.round(100 * dm.x) / 100, Math.round(100 * dm.y) / 100)
       }
     }
-    var Yw = xw(2991),
-      tw = xw(2038),
-      Mw = xw(1567),
-      nw = xw(1446);
-    let Vw = 1;
+    var Rm = Um(2888),
+      lm = Um(1934),
+      Im = Um(1471),
+      Nm = Um(1361);
+    let sm = 1;
 
-    function Iw() {
-      const [ww, dw] = (0, sw.useState)([]), [xw, Kw] = (0, sw.useState)(null);
-      return (0, tw.h)(bw, (() => {
-        const ww = {
-          id: Vw++,
+    function pm() {
+      const [mm, Hm] = (0, dm.useState)([]), [Um, xm] = (0, dm.useState)(null);
+      return (0, lm.e)(bm, (() => {
+        const mm = {
+          id: sm++,
           driftRem: 6 * (Math.random() - .5)
         };
-        dw((dw => [...dw.slice(-4), ww])), setTimeout((() => {
-          dw((dw => dw.filter((dw => dw.id !== ww.id))))
+        Hm((Hm => [...Hm.slice(-4), mm])), setTimeout((() => {
+          Hm((Hm => Hm.filter((Hm => Hm.id !== mm.id))))
         }), 900)
-      })), (0, tw.h)(mw, (ww => {
-        Kw({
-          id: Vw++,
-          wire: ww
+      })), (0, lm.e)(am, (mm => {
+        xm({
+          id: sm++,
+          wire: mm
         })
-      })), (0, nw.jsxs)(nw.Fragment, {
-        children: [(0, nw.jsx)("div", {
+      })), (0, Nm.jsxs)(Nm.Fragment, {
+        children: [(0, Nm.jsx)("div", {
           className: "OBBlockPops",
-          children: ww.map((ww => (0, nw.jsx)("div", {
+          children: mm.map((mm => (0, Nm.jsx)("div", {
             className: "OBBlockPop",
             style: {
-              "--ob-pop-drift": `${ww.driftRem}rem`
+              "--ob-pop-drift": `${mm.driftRem}rem`
             },
-            children: (0, nw.jsx)("span", {
+            children: (0, Nm.jsx)("span", {
               className: "OBBlockPopPlus",
               children: "+1"
             })
-          }, ww.id)))
-        }), null !== xw && (0, nw.jsx)(Pw, {
-          wire: xw.wire,
+          }, mm.id)))
+        }), null !== Um && (0, Nm.jsx)(Km, {
+          wire: Um.wire,
           onDone: () => {
-            Kw((ww => (null === ww || void 0 === ww ? void 0 : ww.id) === xw.id ? null : ww))
+            xm((mm => (null === mm || void 0 === mm ? void 0 : mm.id) === Um.id ? null : mm))
           }
-        }, xw.id)]
+        }, Um.id)]
       })
     }
-    const Nw = {
+    const Mm = {
       Forest: "oneblockGame:phaseForest",
       Plains: "oneblockGame:phasePlains",
       Hills: "oneblockGame:phaseHills",
@@ -241,74 +241,74 @@ export const modules = {
       Abyss: "oneblockGame:phaseAbyss"
     };
 
-    function Pw(ww) {
+    function Km(mm) {
       let {
-        wire: dw,
-        onDone: xw
-      } = ww;
+        wire: Hm,
+        onDone: Um
+      } = mm;
       const {
-        t: Kw
-      } = (0, Mw.I)(), [ow, vw, Ow, Ww] = dw, Sw = Object.hasOwn(Nw, ow) ? Kw(Nw[ow]) : ow, Cw = (0, sw.useRef)(xw);
-      return Cw.current = xw, (0, sw.useEffect)((() => {
-        const ww = setTimeout((() => {
-          Cw.current()
+        t: xm
+      } = (0, Im.I)(), [Am, Dm, Bm, Pm] = Hm, Lm = Object.hasOwn(Mm, Am) ? xm(Mm[Am]) : Am, Fm = (0, dm.useRef)(Um);
+      return Fm.current = Um, (0, dm.useEffect)((() => {
+        const mm = setTimeout((() => {
+          Fm.current()
         }), 5200);
         return () => {
-          clearTimeout(ww)
+          clearTimeout(mm)
         }
-      }), []), (0, nw.jsxs)("div", {
+      }), []), (0, Nm.jsxs)("div", {
         className: "OBPhaseParty",
         role: "status",
-        children: [(0, nw.jsx)("div", {
+        children: [(0, Nm.jsx)("div", {
           className: "OBPhasePartyConfetti",
           children: Array.from({
             length: 26
-          }, ((ww, dw) => (0, nw.jsx)("span", {
+          }, ((mm, Hm) => (0, Nm.jsx)("span", {
             style: {
-              "--ob-confetti-x": 37 * dw % 100 + "%",
-              "--ob-confetti-delay": dw % 7 * 90 + "ms",
-              "--ob-confetti-spin": "" + (dw % 2 === 0 ? 1 : -1)
+              "--ob-confetti-x": 37 * Hm % 100 + "%",
+              "--ob-confetti-delay": Hm % 7 * 90 + "ms",
+              "--ob-confetti-spin": "" + (Hm % 2 === 0 ? 1 : -1)
             }
-          }, dw)))
-        }), (0, nw.jsxs)("div", {
+          }, Hm)))
+        }), (0, Nm.jsxs)("div", {
           className: "OBPhasePartyPanel",
           style: {
-            "--ob-phase-colour": vw
+            "--ob-phase-colour": Dm
           },
-          children: [(0, nw.jsx)("div", {
+          children: [(0, Nm.jsx)("div", {
             className: "OBPhasePartyTitle",
-            children: Kw("oneblockGame:obPartyUnlocked", {
-              phase: Sw
+            children: xm("oneblockGame:obPartyUnlocked", {
+              phase: Lm
             })
-          }), Ow.length > 0 && (0, nw.jsxs)("div", {
+          }), Bm.length > 0 && (0, Nm.jsxs)("div", {
             className: "OBPhasePartyNew",
-            children: [(0, nw.jsx)("span", {
+            children: [(0, Nm.jsx)("span", {
               className: "OBPhasePartyNewLabel",
-              children: Kw("oneblockGame:obPartyNewBlocks")
-            }), Ow.map((ww => (0, nw.jsx)("span", {
+              children: xm("oneblockGame:obPartyNewBlocks")
+            }), Bm.map((mm => (0, Nm.jsx)("span", {
               className: "OBPhasePartyBlock",
-              children: (0, nw.jsx)(Yw.e, {
-                itemName: ww,
+              children: (0, Nm.jsx)(Rm.c, {
+                itemName: mm,
                 amount: 1
               })
-            }, ww)))]
-          }), Ww && (0, nw.jsxs)("div", {
+            }, mm)))]
+          }), Pm && (0, Nm.jsxs)("div", {
             className: "OBPhasePartyGift",
-            children: [(0, nw.jsx)("span", {
+            children: [(0, Nm.jsx)("span", {
               className: "OBPhasePartyBlock",
-              children: (0, nw.jsx)(Yw.e, {
+              children: (0, Nm.jsx)(Rm.c, {
                 itemName: "Chest",
                 amount: 1
               })
-            }), Kw("oneblockGame:obPartyGift")]
+            }), xm("oneblockGame:obPartyGift")]
           })]
         })]
       })
     }
-    var yw = xw(1412),
-      Ew = xw.n(yw),
-      fw = xw(7265);
-    const Jw = {
+    var Qm = Um(1319),
+      qm = Um.n(Qm),
+      cm = Um(7279);
+    const Xm = {
       mine_1: {
         icon: "Wood Pickaxe",
         key: "oneblockGame:obCardMineFirst",
@@ -346,145 +346,145 @@ export const modules = {
       }
     };
 
-    function pw(ww) {
+    function tm(mm) {
       let {
-        hud: dw
-      } = ww;
-      const xw = (0, tw.j)(Hw, dw.getCard());
-      if ("none" === xw[0] || void 0 === Jw[xw[1]]) return null;
-      const [, sw, Kw, ow, vw, Ow, Ww, Sw, Cw, bw] = xw;
-      return (0, nw.jsxs)(nw.Fragment, {
-        children: [(0, nw.jsx)(Tw, {
-          task: Jw[sw],
-          progress: Kw,
-          goal: ow,
-          completed: vw,
-          mineFirst: Ow,
-          pickBlockKey: bw,
-          plains: "reach_plains" === sw ? null : {
-            blocksMined: Ww,
-            plainsAt: Sw
+        hud: Hm
+      } = mm;
+      const Um = (0, lm.h)(hm, Hm.getCard());
+      if ("none" === Um[0] || void 0 === Xm[Um[1]]) return null;
+      const [, dm, xm, Am, Dm, Bm, Pm, Lm, Fm, bm] = Um;
+      return (0, Nm.jsxs)(Nm.Fragment, {
+        children: [(0, Nm.jsx)(jm, {
+          task: Xm[dm],
+          progress: xm,
+          goal: Am,
+          completed: Dm,
+          mineFirst: Bm,
+          pickBlockKey: bm,
+          plains: "reach_plains" === dm ? null : {
+            blocksMined: Pm,
+            plainsAt: Lm
           },
-          touch: Cw
-        }, sw), "mine_1" === sw && 0 === Kw && !vw && (0, nw.jsx)(iw, {
-          hud: dw
+          touch: Fm
+        }, dm), "mine_1" === dm && 0 === xm && !Dm && (0, Nm.jsx)(Cm, {
+          hud: Hm
         })]
       })
     }
 
-    function Tw(ww) {
+    function jm(mm) {
       let {
-        task: dw,
-        progress: xw,
-        goal: Kw,
-        completed: ow,
-        mineFirst: vw,
-        pickBlockKey: Ow,
-        plains: Ww,
-        touch: Sw
-      } = ww;
+        task: Hm,
+        progress: Um,
+        goal: xm,
+        completed: Am,
+        mineFirst: Dm,
+        pickBlockKey: Bm,
+        plains: Pm,
+        touch: Lm
+      } = mm;
       const {
-        t: Cw
-      } = (0, Mw.I)(), [Hw, bw] = (0, sw.useState)(null), mw = (0, fw.W)(Hw);
-      let Dw = Cw(Sw && dw.touchKey ? dw.touchKey : dw.key);
-      return null !== Ow ? Dw = Cw("oneblockGame:obPickABlock", {
-        key: Ow
-      }) : vw > 0 && (Dw = Cw("oneblockGame:obMineFirst", {
-        count: vw
-      })), (0, nw.jsx)("div", {
-        className: Ew()("OBQuestCardContainer", {
-          Below: mw
+        t: Fm
+      } = (0, Im.I)(), [hm, bm] = (0, dm.useState)(null), am = (0, cm.S)(hm);
+      let km = Fm(Lm && Hm.touchKey ? Hm.touchKey : Hm.key);
+      return null !== Bm ? km = Fm("oneblockGame:obPickABlock", {
+        key: Bm
+      }) : Dm > 0 && (km = Fm("oneblockGame:obMineFirst", {
+        count: Dm
+      })), (0, Nm.jsx)("div", {
+        className: qm()("OBQuestCardContainer", {
+          Below: am
         }),
-        children: (0, nw.jsxs)("div", {
-          ref: bw,
-          className: Ew()("OBQuestCard", {
-            Completed: ow,
-            Short: vw > 0 || null !== Ow
+        children: (0, Nm.jsxs)("div", {
+          ref: bm,
+          className: qm()("OBQuestCard", {
+            Completed: Am,
+            Short: Dm > 0 || null !== Bm
           }),
           role: "status",
-          children: [(0, nw.jsxs)("span", {
+          children: [(0, Nm.jsxs)("span", {
             className: "OBQuestCardIcon",
-            children: [(0, nw.jsx)(Yw.e, {
-              itemName: dw.icon,
+            children: [(0, Nm.jsx)(Rm.c, {
+              itemName: Hm.icon,
               amount: 1
-            }), ow && (0, nw.jsx)("span", {
+            }), Am && (0, Nm.jsx)("span", {
               className: "OBQuestCardTick"
             })]
-          }), (0, nw.jsxs)("div", {
+          }), (0, Nm.jsxs)("div", {
             className: "OBQuestCardBody",
-            children: [(0, nw.jsx)("div", {
+            children: [(0, Nm.jsx)("div", {
               className: "OBQuestCardLine SmallTextBold",
-              children: Dw
-            }), Kw > 1 && (0, nw.jsx)(Uw, {
+              children: km
+            }), xm > 1 && (0, Nm.jsx)(Zm, {
               className: "OBQuestCardTaskBar",
-              progress: xw,
-              goal: Kw
-            }), null !== Ww && Ww.blocksMined < Ww.plainsAt && (0, nw.jsxs)("div", {
+              progress: Um,
+              goal: xm
+            }), null !== Pm && Pm.blocksMined < Pm.plainsAt && (0, Nm.jsxs)("div", {
               className: "OBQuestCardPlains",
-              children: [(0, nw.jsx)("span", {
+              children: [(0, Nm.jsx)("span", {
                 className: "OBQuestCardPlainsLabel",
-                children: Cw("oneblockGame:obCardPlainsIn", {
-                  count: Ww.plainsAt - Ww.blocksMined
+                children: Fm("oneblockGame:obCardPlainsIn", {
+                  count: Pm.plainsAt - Pm.blocksMined
                 })
-              }), (0, nw.jsx)(Uw, {
+              }), (0, Nm.jsx)(Zm, {
                 className: "OBQuestCardPlainsBar",
-                progress: Ww.blocksMined,
-                goal: Ww.plainsAt,
+                progress: Pm.blocksMined,
+                goal: Pm.plainsAt,
                 hideCount: !0
               })]
             })]
-          }), ow && (0, nw.jsx)("span", {
+          }), Am && (0, Nm.jsx)("span", {
             className: "OBQuestCardBurst"
           })]
         })
       })
     }
 
-    function Uw(ww) {
+    function Zm(mm) {
       let {
-        className: dw,
-        progress: xw,
-        goal: sw,
-        hideCount: Kw = !1
-      } = ww;
-      const ow = Math.min(xw, sw);
-      return (0, nw.jsxs)("div", {
-        className: Ew()("OBQuestCardBar", dw),
-        children: [(0, nw.jsx)("div", {
+        className: Hm,
+        progress: Um,
+        goal: dm,
+        hideCount: xm = !1
+      } = mm;
+      const Am = Math.min(Um, dm);
+      return (0, Nm.jsxs)("div", {
+        className: qm()("OBQuestCardBar", Hm),
+        children: [(0, Nm.jsx)("div", {
           className: "OBQuestCardBarTrack",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": sw,
-          "aria-valuenow": ow,
-          children: (0, nw.jsx)("div", {
+          "aria-valuemax": dm,
+          "aria-valuenow": Am,
+          children: (0, Nm.jsx)("div", {
             className: "OBQuestCardBarFill",
             style: {
-              transform: `scaleX(${sw>0?ow/sw:0})`
+              transform: `scaleX(${dm>0?Am/dm:0})`
             }
           })
-        }), !Kw && (0, nw.jsxs)("span", {
+        }), !xm && (0, Nm.jsxs)("span", {
           className: "OBQuestCardBarCount",
-          children: [ow, "/", sw]
+          children: [Am, "/", dm]
         })]
       })
     }
 
-    function iw(ww) {
+    function Cm(mm) {
       let {
-        hud: dw
-      } = ww;
-      return (0, nw.jsx)("div", {
-        ref: ww => {
-          dw.setPointer(ww)
+        hud: Hm
+      } = mm;
+      return (0, Nm.jsx)("div", {
+        ref: mm => {
+          Hm.setPointer(mm)
         },
         className: "OBBlockPointer",
         hidden: !0,
-        children: (0, nw.jsx)("span", {
+        children: (0, Nm.jsx)("span", {
           className: "OBBlockPointerArrow"
         })
       })
     }
-    const aw = {
+    const nm = {
       Maverick: "Portal Config",
       "Bling Bling": "Bank",
       Fred: "Farmer",
@@ -493,243 +493,243 @@ export const modules = {
       Gill: "Farmer's Guild",
       Wren: "Travelling Trader"
     };
-    const Aw = 6400;
+    const om = 6400;
 
-    function jw(ww, dw) {
-      const xw = Math.ceil((ww - 3200) / Aw);
-      if (xw !== Math.ceil((dw - 3200) / Aw) || xw <= 0) return null;
-      const sw = xw * Aw + 6;
-      return [sw, 10, sw]
+    function zm(mm, Hm) {
+      const Um = Math.ceil((mm - 3200) / om);
+      if (Um !== Math.ceil((Hm - 3200) / om) || Um <= 0) return null;
+      const dm = Um * om + 6;
+      return [dm, 10, dm]
     }
-    const hw = function(ww, dw, xw, ow) {
-      let vw, {
-          localPlayerId: Ow
-        } = ow,
-        Sw = [],
-        Cw = null,
-        Hw = null;
-      const bw = new Dw((() => {
-        const ww = vw.getPositionView(Ow);
-        return null === ww ? null : jw(ww[0], ww[2])
+    const Jm = function(mm, Hm, Um, Am) {
+      let Dm, {
+          localPlayerId: Bm
+        } = Am,
+        Lm = [],
+        Fm = null,
+        hm = null;
+      const bm = new km((() => {
+        const mm = Dm.getPositionView(Bm);
+        return null === mm ? null : zm(mm[0], mm[2])
       }));
       return {
-        onCreate: ww => {
-          vw = ww, Cw = new Ww(vw), Hw = (0, Kw.O)((0, sw.createElement)(sw.Fragment, null, (0, sw.createElement)(pw, {
-            hud: bw
-          }), (0, sw.createElement)(Iw)))
+        onCreate: mm => {
+          Dm = mm, Fm = new Pm(Dm), hm = (0, xm.R)((0, dm.createElement)(dm.Fragment, null, (0, dm.createElement)(tm, {
+            hud: bm
+          }), (0, dm.createElement)(pm)))
         },
         onClose: () => {
-          var ww, dw;
-          null === (ww = Hw) || void 0 === ww || ww(), bw.dispose(), null === (dw = Cw) || void 0 === dw || dw.dispose(), Cw = null
+          var mm, Hm;
+          null === (mm = hm) || void 0 === mm || mm(), bm.dispose(), null === (Hm = Fm) || void 0 === Hm || Hm.dispose(), Fm = null
         },
-        onReceivedMessageFromServer: (ww, dw) => {
-          if ("oneBlockNextBlocks" === ww) Sw = dw.blocks.map((ww => vw.blockNameToBlockId(ww)));
-          else if ("obQuestCard" === ww) bw.receiveCard(dw);
-          else if ("obGhostLedge" === ww) {
-            var xw;
-            null === (xw = Cw) || void 0 === xw || xw.qb(dw)
-          } else "obBlockPop" === ww ? bw.receivePop(dw) : "obPhaseParty" === ww && bw.receiveParty(dw)
+        onReceivedMessageFromServer: (mm, Hm) => {
+          if ("oneBlockNextBlocks" === mm) Lm = Hm.blocks.map((mm => Dm.blockNameToBlockId(mm)));
+          else if ("obQuestCard" === mm) bm.receiveCard(Hm);
+          else if ("obGhostLedge" === mm) {
+            var Um;
+            null === (Um = Fm) || void 0 === Um || Um.ab(Hm)
+          } else "obBlockPop" === mm ? bm.receivePop(Hm) : "obPhaseParty" === mm && bm.receiveParty(Hm)
         },
-        onAfterRender: (ww, dw) => {
-          var xw;
-          null === (xw = Cw) || void 0 === xw || xw.afterRender(ww), bw.afterRender(dw)
+        onAfterRender: (mm, Hm) => {
+          var Um;
+          null === (Um = Fm) || void 0 === Um || Um.afterRender(mm), bm.afterRender(Hm)
         },
-        rb: () => {
-          if (0 === Sw.length) return;
-          const ww = vw.getPositionView(Ow),
-            dw = jw(ww[0], ww[2]);
-          if (!dw) return;
-          const [xw, sw, Kw] = dw;
-          if (vw.isBlockInLoadedChunk(xw, sw, Kw) && 0 === vw.getBlockId(xw, sw, Kw)) {
-            const ww = Sw.shift();
-            vw.setBlockId(xw, sw, Kw, ww)
+        Rb: () => {
+          if (0 === Lm.length) return;
+          const mm = Dm.getPositionView(Bm),
+            Hm = zm(mm[0], mm[2]);
+          if (!Hm) return;
+          const [Um, dm, xm] = Hm;
+          if (Dm.isBlockInLoadedChunk(Um, dm, xm) && 0 === Dm.getBlockId(Um, dm, xm)) {
+            const mm = Lm.shift();
+            Dm.setBlockId(Um, dm, xm, mm)
           }
         },
-        onPlayerAltAction: (ww, dw, xw, sw, Kw, ow) => {
-          ! function(ww, dw, xw, sw) {
-            if (!xw || "Mesh" !== ww.getEntityType(xw)) return !1;
-            const Kw = aw[ww.getEntityName(xw)];
-            !!Kw && ww.openShop(dw, sw, Kw)
-          }(vw, ww, ow, !1)
+        onPlayerAltAction: (mm, Hm, Um, dm, xm, Am) => {
+          ! function(mm, Hm, Um, dm) {
+            if (!Um || "Mesh" !== mm.getEntityType(Um)) return !1;
+            const xm = nm[mm.getEntityName(Um)];
+            !!xm && mm.openShop(Hm, dm, xm)
+          }(Dm, mm, Am, !1)
         }
       }
     }
   },
-  66154: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => Ow,
-      f: () => Ww,
-      g: () => vw,
-      j: () => Sw,
-      l: () => Cw
+  66553: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Bm,
+      h: () => Pm,
+      l: () => Dm,
+      o: () => Lm,
+      p: () => Fm
     });
-    var sw = xw(66158),
-      Kw = xw(65617);
-    const ow = .35,
-      vw = {
+    var dm = Um(66559),
+      xm = Um(66069);
+    const Am = .35,
+      Dm = {
         size: .9,
         alpha: .35,
         crossed: !1
       },
-      Ow = {
+      Bm = {
         size: 1.04,
         alpha: .45,
         crossed: !0
       },
-      Ww = [.95, .2, .15];
-    class Sw {
+      Pm = [.95, .2, .15];
+    class Lm {
       constructor() {
         this.groups = []
       }
-      add(ww, dw, xw, Kw, ow) {
-        let vw = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : sw.e;
-        for (const sw of this.groups)
-          if (bw(sw, Kw, ow)) return sw.cells.push(ww, dw, xw), void sw.boxes.push(vw);
+      add(mm, Hm, Um, xm, Am) {
+        let Dm = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : dm.d;
+        for (const dm of this.groups)
+          if (bm(dm, xm, Am)) return dm.cells.push(mm, Hm, Um), void dm.boxes.push(Dm);
         this.groups.push({
-          rgb: Kw,
-          look: ow,
-          cells: [ww, dw, xw],
-          boxes: [vw]
+          rgb: xm,
+          look: Am,
+          cells: [mm, Hm, Um],
+          boxes: [Dm]
         })
       }
       toArray() {
         return this.groups
       }
     }
-    class Cw {
-      constructor(ww) {
-        this.api = ww, this.shown = []
+    class Fm {
+      constructor(mm) {
+        this.api = mm, this.shown = []
       }
-      show(ww) {
-        const dw = [];
-        for (const xw of ww) {
-          const ww = this.shown.findIndex((ww => {
+      show(mm) {
+        const Hm = [];
+        for (const Um of mm) {
+          const mm = this.shown.findIndex((mm => {
             let {
-              group: dw
-            } = ww;
-            return bw(dw, xw.rgb, xw.look) && mw(dw, xw)
-          })); - 1 === ww ? dw.push(this.build(xw)) : (dw.push(this.shown[ww]), this.shown.splice(ww, 1))
+              group: Hm
+            } = mm;
+            return bm(Hm, Um.rgb, Um.look) && am(Hm, Um)
+          })); - 1 === mm ? Hm.push(this.build(Um)) : (Hm.push(this.shown[mm]), this.shown.splice(mm, 1))
         }
-        this.dispose(), this.shown = dw
+        this.dispose(), this.shown = Hm
       }
       dispose() {
         for (const {
-            meshes: ww
+            meshes: mm
           }
           of this.shown)
-          for (const dw of ww) this.api.disposeGameMesh(dw);
+          for (const Hm of mm) this.api.disposeGameMesh(Hm);
         this.shown = []
       }
-      build(ww) {
+      build(mm) {
         const {
-          rgb: dw,
-          look: xw,
-          boxes: sw
-        } = ww, vw = [dw[0] + (1 - dw[0]) * ow, dw[1] + (1 - dw[1]) * ow, dw[2] + (1 - dw[2]) * ow], Ow = [this.buildMesh(ww.cells, dw, xw.alpha, ((ww, dw, Kw, ow) => {
-          Hw(ww, dw, Kw, sw[ow], xw.size, !1)
-        })), this.buildMesh(ww.cells, vw, xw.alpha, ((ww, dw, Kw, ow) => {
-          Hw(ww, dw, Kw, sw[ow], xw.size, !0)
+          rgb: Hm,
+          look: Um,
+          boxes: dm
+        } = mm, Dm = [Hm[0] + (1 - Hm[0]) * Am, Hm[1] + (1 - Hm[1]) * Am, Hm[2] + (1 - Hm[2]) * Am], Bm = [this.buildMesh(mm.cells, Hm, Um.alpha, ((mm, Hm, xm, Am) => {
+          hm(mm, Hm, xm, dm[Am], Um.size, !1)
+        })), this.buildMesh(mm.cells, Dm, Um.alpha, ((mm, Hm, xm, Am) => {
+          hm(mm, Hm, xm, dm[Am], Um.size, !0)
         }))];
-        return xw.crossed && Ow.push(this.buildMesh(ww.cells, dw, .9, ((ww, dw, sw) => {
-          (0, Kw.l)(ww, dw, sw, xw.size + .01, .12)
+        return Um.crossed && Bm.push(this.buildMesh(mm.cells, Hm, .9, ((mm, Hm, dm) => {
+          (0, xm.j)(mm, Hm, dm, Um.size + .01, .12)
         }))), {
-          group: ww,
-          meshes: Ow
+          group: mm,
+          meshes: Bm
         }
       }
-      buildMesh(ww, dw, xw, sw) {
-        const Kw = [ww[0], ww[1], ww[2]],
-          ow = [],
-          vw = [];
-        for (let Ow = 0; Ow < ww.length; Ow += 3) sw(ow, vw, [ww[Ow] - Kw[0] + .5, ww[Ow + 1] - Kw[1] + .5, ww[Ow + 2] - Kw[2] + .5], Ow / 3);
+      buildMesh(mm, Hm, Um, dm) {
+        const xm = [mm[0], mm[1], mm[2]],
+          Am = [],
+          Dm = [];
+        for (let Bm = 0; Bm < mm.length; Bm += 3) dm(Am, Dm, [mm[Bm] - xm[0] + .5, mm[Bm + 1] - xm[1] + .5, mm[Bm + 2] - xm[2] + .5], Bm / 3);
         return this.api.createGameMesh({
-          positions: ow,
-          indices: vw
+          positions: Am,
+          indices: Dm
         }, {
-          rgb: [dw[0], dw[1], dw[2]],
-          alpha: xw
-        }, Kw)
+          rgb: [Hm[0], Hm[1], Hm[2]],
+          alpha: Um
+        }, xm)
       }
     }
 
-    function Hw(ww, dw, xw, sw, ow, vw) {
-      for (let Ow = 0; Ow < sw.length; Ow += 6) {
-        const Ww = [0, 0, 0],
-          Sw = [0, 0, 0];
-        for (let ww = 0; ww < 3; ww++) Ww[ww] = xw[ww] + ((sw[Ow + ww] + sw[Ow + ww + 3]) / 2 - .5) * ow, Sw[ww] = (sw[Ow + ww + 3] - sw[Ow + ww]) * ow;
-        (0, Kw.e)(ww, dw, Ww, Sw, vw)
+    function hm(mm, Hm, Um, dm, Am, Dm) {
+      for (let Bm = 0; Bm < dm.length; Bm += 6) {
+        const Pm = [0, 0, 0],
+          Lm = [0, 0, 0];
+        for (let mm = 0; mm < 3; mm++) Pm[mm] = Um[mm] + ((dm[Bm + mm] + dm[Bm + mm + 3]) / 2 - .5) * Am, Lm[mm] = (dm[Bm + mm + 3] - dm[Bm + mm]) * Am;
+        (0, xm.h)(mm, Hm, Pm, Lm, Dm)
       }
     }
 
-    function bw(ww, dw, xw) {
-      return ww.rgb[0] === dw[0] && ww.rgb[1] === dw[1] && ww.rgb[2] === dw[2] && ww.look === xw
+    function bm(mm, Hm, Um) {
+      return mm.rgb[0] === Hm[0] && mm.rgb[1] === Hm[1] && mm.rgb[2] === Hm[2] && mm.look === Um
     }
 
-    function mw(ww, dw) {
-      if (ww.cells.length !== dw.cells.length) return !1;
-      for (let xw = 0; xw < ww.cells.length; xw++)
-        if (ww.cells[xw] !== dw.cells[xw]) return !1;
-      return ww.boxes.every(((ww, xw) => ww === dw.boxes[xw]))
+    function am(mm, Hm) {
+      if (mm.cells.length !== Hm.cells.length) return !1;
+      for (let Um = 0; Um < mm.cells.length; Um++)
+        if (mm.cells[Um] !== Hm.cells[Um]) return !1;
+      return mm.boxes.every(((mm, Um) => mm === Hm.boxes[Um]))
     }
   },
-  65793: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => vw,
-      e: () => ow
+  66236: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => Dm,
+      d: () => Am
     });
-    const sw = new WeakMap;
+    const dm = new WeakMap;
 
-    function Kw(ww) {
-      let dw = sw.get(ww);
-      return dw || (dw = {
-        hidden: ww.hidden,
+    function xm(mm) {
+      let Hm = dm.get(mm);
+      return Hm || (Hm = {
+        hidden: mm.hidden,
         x: NaN,
         y: NaN
-      }, sw.set(ww, dw)), dw
+      }, dm.set(mm, Hm)), Hm
     }
 
-    function ow(ww, dw) {
-      const xw = Kw(ww);
-      xw.hidden !== dw && (xw.hidden = dw, ww.hidden = dw)
+    function Am(mm, Hm) {
+      const Um = xm(mm);
+      Um.hidden !== Hm && (Um.hidden = Hm, mm.hidden = Hm)
     }
 
-    function vw(ww, dw, xw) {
-      const sw = Kw(ww);
-      sw.x === dw && sw.y === xw || (sw.x = dw, sw.y = xw, ww.style.translate = `${dw}vw ${xw}vh`)
+    function Dm(mm, Hm, Um) {
+      const dm = xm(mm);
+      dm.x === Hm && dm.y === Um || (dm.x = Hm, dm.y = Um, mm.style.translate = `${Hm}vw ${Um}vh`)
     }
   },
-  66158: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => vw,
-      g: () => Hw
+  66559: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Dm,
+      h: () => hm
     });
-    var sw = xw(10389),
-      Kw = xw(10419),
-      ow = xw(10431);
-    const vw = [0, 0, 0, 1, 1, 1],
-      Ow = (0, Kw.d)([
+    var dm = Um(10466),
+      xm = Um(10496),
+      Am = Um(10508);
+    const Dm = [0, 0, 0, 1, 1, 1],
+      Bm = (0, xm.e)([
         [2, 0, 2, 6, 6, 6]
       ]),
-      Ww = (0, Kw.d)([
+      Pm = (0, xm.e)([
         [3, 0, 3, 5, 5, 5]
       ]),
-      Sw = (0, Kw.d)([
+      Lm = (0, xm.e)([
         [3, 3, 3, 5, 8, 5]
       ]),
-      Cw = [0, 1, 2, 3].map((ww => (0, Kw.d)((0, Kw.p)([
+      Fm = [0, 1, 2, 3].map((mm => (0, xm.e)((0, xm.m)([
         [3, 2, 0, 5, 7, 3]
-      ], ww))));
+      ], mm))));
 
-    function Hw(ww) {
+    function hm(mm) {
       const {
-        kR: dw,
-        model: xw,
-        blockModel: Kw,
-        meta: Hw
-      } = sw.m[ww];
-      return void 0 !== dw ? dw : "CentreCross" === xw ? Ow : null !== Kw && void 0 !== Kw && Kw.startsWith("torch") ? Hw.halfblockPlacement === ow.e.side ? Cw[Hw.rot - 1] : Hw.halfblockPlacement === ow.e.top ? Sw : Ww : vw
+        jV: Hm,
+        model: Um,
+        blockModel: xm,
+        meta: hm
+      } = dm.k[mm];
+      return void 0 !== Hm ? Hm : "CentreCross" === Um ? Bm : null !== xm && void 0 !== xm && xm.startsWith("torch") ? hm.halfblockPlacement === Am.e.side ? Fm[hm.rot - 1] : hm.halfblockPlacement === Am.e.top ? Lm : Pm : Dm
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

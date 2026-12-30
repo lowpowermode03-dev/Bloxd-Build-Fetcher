@@ -1,240 +1,240 @@
 export const id = 149;
 export const ids = [149, 150];
 export const modules = {
-  39530: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => Ww
+  39694: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => Pm
     });
-    var sw = xw(1412),
-      Kw = xw.n(sw),
-      ow = xw(66),
-      vw = xw(2470),
-      Ow = xw(1446);
+    var dm = Um(1319),
+      xm = Um.n(dm),
+      Am = Um(50),
+      Dm = Um(2333),
+      Bm = Um(1361);
 
-    function Ww(ww) {
+    function Pm(mm) {
       let {
-        locked: dw,
-        children: xw
-      } = ww;
-      const sw = (0, ow.useRef)(null),
-        Ww = (0, vw.e)(sw, "y");
-      return (0, Ow.jsx)("div", {
-        ref: sw,
-        className: Kw()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: Ww.before,
-          CreateCustomLobbyBodyMoreBelow: Ww.after
+        locked: Hm,
+        children: Um
+      } = mm;
+      const dm = (0, Am.useRef)(null),
+        Pm = (0, Dm.l)(dm, "y");
+      return (0, Bm.jsx)("div", {
+        ref: dm,
+        className: xm()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: Pm.before,
+          CreateCustomLobbyBodyMoreBelow: Pm.after
         }),
-        "data-pad-ignore": dw || void 0,
-        children: xw
+        "data-pad-ignore": Hm || void 0,
+        children: Um
       })
     }
   },
-  42679: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      showFirstWorldSetupPopup: () => Yw
+  42952: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      showFirstWorldSetupPopup: () => Rm
     });
-    xw(8660), xw(39523);
-    var sw = xw(8669),
-      Kw = xw(66),
-      ow = xw(3292),
-      vw = xw(1567),
-      Ow = xw(1897),
-      Ww = xw(39530),
-      Sw = xw(8663),
-      Cw = xw(2053),
-      Hw = xw(1685),
-      bw = xw(3215),
-      mw = xw(39528),
-      Dw = xw(1446);
+    Um(8717), Um(39679);
+    var dm = Um(8729),
+      xm = Um(50),
+      Am = Um(3240),
+      Dm = Um(1471),
+      Bm = Um(1814),
+      Pm = Um(39694),
+      Lm = Um(8726),
+      Fm = Um(1946),
+      hm = Um(1585),
+      bm = Um(3135),
+      am = Um(39690),
+      km = Um(1361);
 
-    function Yw(ww) {
-      const dw = {
+    function Rm(mm) {
+      const Hm = {
         closed: !1
       };
-      Ow.NotificationProvider.showCustomPopup({
-        body: xw => (0, Dw.jsx)(tw, {
-          flow: dw,
-          close: xw,
-          ...ww
+      Bm.NotificationProvider.showCustomPopup({
+        body: Um => (0, km.jsx)(lm, {
+          flow: Hm,
+          close: Um,
+          ...mm
         }),
         middleScreenPopupClassName: "CreateCustomLobbyPopup",
         onClose: () => {
-          dw.closed = !0
+          Hm.closed = !0
         }
       })
     }
 
-    function tw(ww) {
+    function lm(mm) {
       let {
-        flow: dw,
-        close: xw,
-        onCreating: Ow,
-        onCreated: Yw,
-        onFailedClosed: tw,
-        join: Mw
-      } = ww;
+        flow: Hm,
+        close: Um,
+        onCreating: Bm,
+        onCreated: Rm,
+        onFailedClosed: lm,
+        join: Im
+      } = mm;
       const {
-        t: nw
-      } = (0, vw.I)(), [Vw, Iw] = (0, Kw.useState)(sw.t), [Nw, Pw] = (0, Kw.useState)(!1), [yw, Ew] = (0, Kw.useState)(""), fw = (0, bw.e)(), Jw = ww => ({
-        isEnabled: () => Vw.plugins[ww],
-        yE: dw => {
-          Iw({
-            ...Vw,
+        t: Nm
+      } = (0, Dm.I)(), [sm, pm] = (0, xm.useState)(dm.v), [Mm, Km] = (0, xm.useState)(!1), [Qm, qm] = (0, xm.useState)(""), cm = (0, bm.b)(), Xm = mm => ({
+        isEnabled: () => sm.plugins[mm],
+        Mq: Hm => {
+          pm({
+            ...sm,
             plugins: {
-              ...Vw.plugins,
-              [ww]: dw
+              ...sm.plugins,
+              [mm]: Hm
             }
           })
         }
       });
-      return (0, Dw.jsxs)("div", {
+      return (0, km.jsxs)("div", {
         className: "CreateCustomLobby",
-        children: [(0, Dw.jsx)(Hw.d, {
-          children: nw("homePage:myWorld")
-        }), (0, Dw.jsx)(Ww.b, {
-          locked: Nw,
-          children: (0, Dw.jsxs)("div", {
+        children: [(0, km.jsx)(hm.b, {
+          children: Nm("homePage:myWorld")
+        }), (0, km.jsx)(Pm.b, {
+          locked: Mm,
+          children: (0, km.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [(0, Dw.jsx)(mw.b, {
-              value: Vw.defaultGamemode,
-              onChange: ww => {
-                (0, sw.x)(ww) && ww !== Vw.defaultGamemode && Iw({
-                  ...Vw,
-                  defaultGamemode: ww
+            children: [(0, km.jsx)(am.c, {
+              value: sm.defaultGamemode,
+              onChange: mm => {
+                (0, dm.x)(mm) && mm !== sm.defaultGamemode && pm({
+                  ...sm,
+                  defaultGamemode: mm
                 })
               },
               showAll: !1,
-              disabled: Nw
-            }), (0, Dw.jsx)(mw.c, {
-              mapTypes: sw.j,
-              value: Vw.mapType,
-              onChange: ww => {
-                (0, sw.z)(ww) && ww !== Vw.mapType && Iw({
-                  ...Vw,
-                  mapType: ww
+              disabled: Mm
+            }), (0, km.jsx)(am.d, {
+              mapTypes: dm.i,
+              value: sm.mapType,
+              onChange: mm => {
+                (0, dm.A)(mm) && mm !== sm.mapType && pm({
+                  ...sm,
+                  mapType: mm
                 })
               },
               showAll: !1,
-              disabled: Nw
-            }), (0, Dw.jsx)(Sw.d, {
+              disabled: Mm
+            }), (0, km.jsx)(Lm.d, {
               callbacks: {
-                dayNight: Jw("dayNight"),
-                fallDamage: Jw("fallDamage"),
-                survivalGuns: Jw("survivalGuns")
+                dayNight: Xm("dayNight"),
+                fallDamage: Xm("fallDamage"),
+                survivalGuns: Xm("survivalGuns")
               },
-              disabled: Nw,
+              disabled: Mm,
               advancedMode: !1
             })]
           })
-        }), (0, Dw.jsxs)("div", {
+        }), (0, km.jsxs)("div", {
           className: "CreateCustomLobbyFooter",
-          children: [(0, Dw.jsx)(Cw.m, {
+          children: [(0, km.jsx)(Fm.h, {
             className: "CreateCustomLobbyButton",
             padDefaultFocus: !0,
-            loading: Nw,
+            loading: Mm,
             onClick: () => {
-              Pw(!0), Ow(!0), Ew(""), ow.c.createPersonalWorld(Vw).then((ww => {
-                Ow(!1), Yw(ww), !dw.closed && fw.current && (xw(), Mw(ww))
-              }), (ww => {
-                console.error("Failed to create personal world:", ww), Ow(!1), !dw.closed && fw.current ? (Ew(ww.message), Pw(!1)) : tw(ww)
+              Km(!0), Bm(!0), qm(""), Am.c.createPersonalWorld(sm).then((mm => {
+                Bm(!1), Rm(mm), !Hm.closed && cm.current && (Um(), Im(mm))
+              }), (mm => {
+                console.error("Failed to create personal world:", mm), Bm(!1), !Hm.closed && cm.current ? (qm(mm.message), Km(!1)) : lm(mm)
               }))
             },
-            children: nw("general:play")
-          }), yw && (0, Dw.jsx)("div", {
+            children: Nm("general:play")
+          }), Qm && (0, km.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: yw
+            children: Qm
           })]
         })]
       })
     }
   },
-  8663: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Cw
+  8726: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Fm
     });
-    var sw = xw(1412),
-      Kw = xw.n(sw),
-      ow = xw(8669),
-      vw = xw(1567),
-      Ow = xw(1649),
-      Ww = xw(1446);
-    const Sw = [...ow.l, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var dm = Um(1319),
+      xm = Um.n(dm),
+      Am = Um(8729),
+      Dm = Um(1471),
+      Bm = Um(1544),
+      Pm = Um(1361);
+    const Lm = [...Am.k, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function Cw(ww) {
+    function Fm(mm) {
       const {
-        disabled: dw,
-        hideWrapper: xw
-      } = ww, {
-        t: sw
-      } = (0, vw.I)(), Kw = (ww.advancedMode ? Sw.map((dw => [dw, ww.callbacks[dw]])) : ow.l.map((dw => [dw, ww.callbacks[dw]]))).map((ww => {
-        let [xw, sw] = ww;
-        return (0, Ww.jsx)(Hw, {
-          plugin: xw,
-          callbacks: sw,
-          disabled: dw
-        }, xw)
+        disabled: Hm,
+        hideWrapper: Um
+      } = mm, {
+        t: dm
+      } = (0, Dm.I)(), xm = (mm.advancedMode ? Lm.map((Hm => [Hm, mm.callbacks[Hm]])) : Am.k.map((Hm => [Hm, mm.callbacks[Hm]]))).map((mm => {
+        let [Um, dm] = mm;
+        return (0, Pm.jsx)(hm, {
+          plugin: Um,
+          callbacks: dm,
+          disabled: Hm
+        }, Um)
       }));
-      return xw ? (0, Ww.jsx)("div", {
+      return Um ? (0, Pm.jsx)("div", {
         className: "PluginsGrid",
-        children: Kw
-      }) : (0, Ww.jsxs)("div", {
+        children: xm
+      }) : (0, Pm.jsxs)("div", {
         className: "BloxdForm",
-        children: [(0, Ww.jsx)("div", {
+        children: [(0, Pm.jsx)("div", {
           className: "SectionTitle",
-          children: sw("worldBuilder:pluginsSection")
-        }), (0, Ww.jsx)(Ow.e, {
+          children: dm("worldBuilder:pluginsSection")
+        }), (0, Pm.jsx)(Bm.d, {
           level: 2,
           className: "PluginsGrid SectionBody",
-          children: Kw
+          children: xm
         })]
       })
     }
 
-    function Hw(ww) {
+    function hm(mm) {
       let {
-        plugin: dw,
+        plugin: Hm,
         callbacks: {
-          isEnabled: xw,
-          yE: sw
+          isEnabled: Um,
+          Mq: dm
         },
-        disabled: ow
-      } = ww;
+        disabled: Am
+      } = mm;
       const {
-        t: Sw
-      } = (0, vw.I)(), Cw = xw();
-      return (0, Ww.jsxs)(Ow.e, {
+        t: Lm
+      } = (0, Dm.I)(), Fm = Um();
+      return (0, Pm.jsxs)(Bm.d, {
         level: 2,
-        className: Kw()("PluginCard", {
-          PluginCardEnabled: Cw,
-          PluginCardDisabledForm: ow
+        className: xm()("PluginCard", {
+          PluginCardEnabled: Fm,
+          PluginCardDisabledForm: Am
         }),
         "data-pad-focusable": !0,
-        "aria-disabled": ow || void 0,
+        "aria-disabled": Am || void 0,
         onClick: () => {
-          ow || sw(!Cw)
+          Am || dm(!Fm)
         },
-        children: [(0, Ww.jsx)("div", {
+        children: [(0, Pm.jsx)("div", {
           className: "PluginCardIcon",
-          children: (0, Ww.jsx)("img", {
-            src: `/textures/games/classic/customGames/${dw}.png`,
-            alt: dw
+          children: (0, Pm.jsx)("img", {
+            src: `/textures/games/classic/customGames/${Hm}.png`,
+            alt: Hm
           })
-        }), (0, Ww.jsxs)("div", {
+        }), (0, Pm.jsxs)("div", {
           className: "PluginCardBody",
-          children: [(0, Ww.jsx)("div", {
+          children: [(0, Pm.jsx)("div", {
             className: "PluginCardTitle",
-            children: Sw(bw[dw])
-          }), (0, Ww.jsx)("div", {
+            children: Lm(bm[Hm])
+          }), (0, Pm.jsx)("div", {
             className: "PluginCardDescription",
-            children: Sw(mw[dw])
+            children: Lm(am[Hm])
           })]
-        }), (0, Ww.jsx)("span", {
+        }), (0, Pm.jsx)("span", {
           className: "PluginCardToggleLabel",
-          children: Sw(Cw ? "general:on" : "general:off")
+          children: Lm(Fm ? "general:on" : "general:off")
         })]
       })
     }
-    const bw = {
+    const bm = {
         fallDamage: "classic:enableFallDamage",
         tpRequests: "classic:enableTpRequests",
         spawnProtection: "classic:enableSpawnProtection",
@@ -243,7 +243,7 @@ export const modules = {
         survivalGuns: "classic:enableSurvivalGuns",
         dayNight: "classic:enableDayNight"
       },
-      mw = {
+      am = {
         fallDamage: "classic:enableFallDamageDescription",
         tpRequests: "classic:enableTpRequestsDescription",
         spawnProtection: "classic:enableSpawnProtectionDescription",
@@ -253,133 +253,133 @@ export const modules = {
         dayNight: "classic:enableDayNightDescription"
       }
   },
-  39528: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => Cw,
-      c: () => Hw
+  39690: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => Fm,
+      d: () => hm
     });
-    var sw = xw(1649),
-      Kw = (xw(66), xw(1412)),
-      ow = xw.n(Kw),
-      vw = xw(8669),
-      Ow = xw(486),
-      Ww = xw(1567),
-      Sw = xw(1446);
+    var dm = Um(1544),
+      xm = (Um(50), Um(1319)),
+      Am = Um.n(xm),
+      Dm = Um(8729),
+      Bm = Um(483),
+      Pm = Um(1471),
+      Lm = Um(1361);
 
-    function Cw(ww) {
+    function Fm(mm) {
       let {
-        value: dw,
-        onChange: xw,
-        showAll: Kw,
-        disabled: Cw = !1
-      } = ww;
+        value: Hm,
+        onChange: Um,
+        showAll: xm,
+        disabled: Fm = !1
+      } = mm;
       const {
-        t: Hw
-      } = (0, Ww.I)();
-      return (0, Sw.jsxs)("div", {
-        className: ow()("BloxdForm GamemodeForm", {
-          BasicOptions: !Kw
+        t: hm
+      } = (0, Pm.I)();
+      return (0, Lm.jsxs)("div", {
+        className: Am()("BloxdForm GamemodeForm", {
+          BasicOptions: !xm
         }),
-        children: [(0, Sw.jsx)("div", {
+        children: [(0, Lm.jsx)("div", {
           className: "SectionTitle",
-          children: Hw("classic:defaultGamemode")
-        }), (0, Sw.jsx)(sw.e, {
+          children: hm("classic:defaultGamemode")
+        }), (0, Lm.jsx)(dm.d, {
           level: 2,
           className: "SectionBody",
-          children: vw.E.map((ww => Kw || (0, vw.x)(ww) ? (0, Sw.jsx)("button", {
+          children: Dm.D.map((mm => xm || (0, Dm.x)(mm) ? (0, Lm.jsx)("button", {
             type: "button",
-            className: ow()("WorldGamemode", {
-              Selected: dw === ww
+            className: Am()("WorldGamemode", {
+              Selected: Hm === mm
             }),
-            disabled: Cw,
+            disabled: Fm,
             onClick: () => {
-              xw(ww)
+              Um(mm)
             },
             style: {
-              "--background-image": `url(${Ow.F[ww]})`
+              "--background-image": `url(${Bm.D[mm]})`
             },
-            children: Ow.C[ww]
-          }, ww) : null))
+            children: Bm.A[mm]
+          }, mm) : null))
         })]
       })
     }
 
-    function Hw(ww) {
+    function hm(mm) {
       let {
-        mapTypes: dw,
-        value: xw,
-        onChange: Kw,
-        showAll: Cw,
-        disabled: Hw = !1,
-        children: bw
-      } = ww;
+        mapTypes: Hm,
+        value: Um,
+        onChange: xm,
+        showAll: Fm,
+        disabled: hm = !1,
+        children: bm
+      } = mm;
       const {
-        t: mw
-      } = (0, Ww.I)();
-      return (0, Sw.jsxs)("div", {
-        className: ow()("BloxdForm MapTypeForm", {
-          BasicOptions: !Cw
+        t: am
+      } = (0, Pm.I)();
+      return (0, Lm.jsxs)("div", {
+        className: Am()("BloxdForm MapTypeForm", {
+          BasicOptions: !Fm
         }),
-        children: [(0, Sw.jsx)("div", {
+        children: [(0, Lm.jsx)("div", {
           className: "SectionTitle",
-          children: mw("customLobby:mapType")
-        }), (0, Sw.jsx)(sw.e, {
+          children: am("customLobby:mapType")
+        }), (0, Lm.jsx)(dm.d, {
           level: 2,
           className: "SectionBody",
-          children: dw.map((ww => Cw || (0, vw.z)(ww) ? (0, Sw.jsx)("button", {
+          children: Hm.map((mm => Fm || (0, Dm.A)(mm) ? (0, Lm.jsx)("button", {
             type: "button",
-            className: ow()("MapType", {
-              Selected: xw === ww
+            className: Am()("MapType", {
+              Selected: Um === mm
             }),
-            disabled: Hw,
+            disabled: hm,
             onClick: () => {
-              Kw(ww)
+              xm(mm)
             },
             style: {
-              "--background-image": `url(${Ow.q[ww]})`
+              "--background-image": `url(${Bm.m[mm]})`
             },
-            children: Ow.n[ww]
-          }, ww) : null))
-        }), bw]
+            children: Bm.l[mm]
+          }, mm) : null))
+        }), bm]
       })
     }
   },
-  8669: (ww, dw, xw) => {
-    xw.d(dw, {
-      B: () => ow,
-      E: () => Ow,
-      H: () => Sw,
-      b: () => vw,
-      f: () => Kw,
-      j: () => Hw,
-      l: () => bw,
-      m: () => tw,
-      q: () => Ww,
-      r: () => sw,
-      t: () => mw,
-      x: () => Dw,
-      z: () => Yw
+  8729: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      A: () => Rm,
+      C: () => Am,
+      D: () => Bm,
+      G: () => Lm,
+      d: () => Dm,
+      e: () => xm,
+      i: () => hm,
+      k: () => bm,
+      m: () => lm,
+      q: () => Pm,
+      s: () => dm,
+      v: () => am,
+      x: () => km
     });
-    const sw = ["public", "unlisted", "private"],
-      Kw = {
+    const dm = ["public", "unlisted", "private"],
+      xm = {
         public: "Public",
         unlisted: "Unlisted",
         private: "Private"
       },
-      ow = 20,
-      vw = {
+      Am = 20,
+      Dm = {
         adminLocked: "Lobby was locked by a Bloxd admin.",
         banned: "Banned from lobby.",
         private: "Lobby was locked by owner.",
         notWhitelisted: "Only players on this world's whitelist can join."
       },
-      Ow = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
-      Ww = ["default", "customSchematic"],
-      Sw = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
-      Cw = ["survival", "peaceful", "creative"],
-      Hw = ["default", "flat", "twoDimensions", "skyGrid"],
-      bw = ["dayNight", "fallDamage", "survivalGuns"],
-      mw = {
+      Bm = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
+      Pm = ["default", "customSchematic"],
+      Lm = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
+      Fm = ["survival", "peaceful", "creative"],
+      hm = ["default", "flat", "twoDimensions", "skyGrid"],
+      bm = ["dayNight", "fallDamage", "survivalGuns"],
+      am = {
         defaultGamemode: "survival",
         mapType: "default",
         plugins: {
@@ -389,17 +389,17 @@ export const modules = {
         }
       };
 
-    function Dw(ww) {
-      return Cw.includes(ww)
+    function km(mm) {
+      return Fm.includes(mm)
     }
 
-    function Yw(ww) {
-      return Hw.includes(ww)
+    function Rm(mm) {
+      return hm.includes(mm)
     }
-    const tw = ["global", "perLobby", "none"]
+    const lm = ["global", "perLobby", "none"]
   },
-  8660: () => {},
-  39523: () => {}
+  8717: () => {},
+  39679: () => {}
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

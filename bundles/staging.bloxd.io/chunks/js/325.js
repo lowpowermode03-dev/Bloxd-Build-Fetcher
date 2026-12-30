@@ -1,155 +1,155 @@
 export const id = 325;
 export const ids = [325];
 export const modules = {
-  55116: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      PostMatchWinners: () => mw
+  55361: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      PostMatchWinners: () => am
     });
-    var sw = xw(66),
-      Kw = xw(1412),
-      ow = xw.n(Kw),
-      vw = xw(39971),
-      Ow = xw(42700),
-      Ww = xw(42713),
-      Sw = xw(2877),
-      Cw = xw(10769),
-      Hw = xw(10761),
-      bw = xw(1446);
-    const mw = (0, sw.memo)((function(ww) {
-      var dw, xw;
+    var dm = Um(50),
+      xm = Um(1319),
+      Am = Um.n(xm),
+      Dm = Um(40125),
+      Bm = Um(42969),
+      Pm = Um(42991),
+      Lm = Um(2755),
+      Fm = Um(10854),
+      hm = Um(10847),
+      bm = Um(1361);
+    const am = (0, dm.memo)((function(mm) {
+      var Hm, Um;
       let {
-        view: Kw
-      } = ww;
-      const mw = (0, Sw.k)("players"),
-        Dw = (0, sw.useRef)(null),
-        Yw = Kw.winners.slice(0, (0, Cw.t)(Kw)),
-        tw = Kw.winners.length - Yw.length,
-        Mw = (0, sw.useMemo)((() => Yw.map((ww => ({
-          cosmetics: (0, Cw.f)(ww, mw.byId),
+        view: xm
+      } = mm;
+      const am = (0, Lm.h)("players"),
+        km = (0, dm.useRef)(null),
+        Rm = xm.winners.slice(0, (0, Fm.y)(xm)),
+        lm = xm.winners.length - Rm.length,
+        Im = (0, dm.useMemo)((() => Rm.map((mm => ({
+          cosmetics: (0, Fm.h)(mm, am.byId),
           size: 1.15,
-          HJ: null,
-          animation: Ow.j
-        })))), [Kw.report]),
-        nw = (0, sw.useMemo)((() => ({
-          figures: Mw,
-          shown: Mw.map((() => !0))
-        })), [Mw]);
-      return (0, Ww.e)(Dw, vw.h, nw), (0, bw.jsxs)("div", {
+          nZ: null,
+          animation: Bm.i
+        })))), [xm.report]),
+        Nm = (0, dm.useMemo)((() => ({
+          figures: Im,
+          shown: Im.map((() => !0))
+        })), [Im]);
+      return (0, Pm.b)(km, Dm.e, Nm), (0, bm.jsxs)("div", {
         className: "PostMatchWinners",
         style: {
-          "--figures": Yw.length,
-          "--teamColour": null !== (dw = null === (xw = Yw[0]) || void 0 === xw ? void 0 : xw.colour) && void 0 !== dw ? dw : void 0
+          "--figures": Rm.length,
+          "--teamColour": null !== (Hm = null === (Um = Rm[0]) || void 0 === Um ? void 0 : Um.colour) && void 0 !== Hm ? Hm : void 0
         },
-        children: [(0, bw.jsx)("div", {
+        children: [(0, bm.jsx)("div", {
           className: "PostMatchWinnersStage",
-          children: (0, bw.jsx)("div", {
+          children: (0, bm.jsx)("div", {
             className: "PostMatchWinnersFigures MobPreview",
-            ref: Dw
+            ref: km
           })
-        }), (0, bw.jsx)("div", {
+        }), (0, bm.jsx)("div", {
           className: "PostMatchWinnersNames",
-          children: Yw.map((ww => (0, bw.jsxs)("div", {
-            className: ow()("PostMatchWinnersName", {
-              IsLocal: ww.isLocal
+          children: Rm.map((mm => (0, bm.jsxs)("div", {
+            className: Am()("PostMatchWinnersName", {
+              IsLocal: mm.isLocal
             }),
-            children: [(0, bw.jsx)("span", {
+            children: [(0, bm.jsx)("span", {
               className: "PostMatchWinnersNameText SmallTextBold",
-              children: ww.name
-            }), (0, bw.jsx)(Hw.e, {
-              row: ww
+              children: mm.name
+            }), (0, bm.jsx)(hm.c, {
+              row: mm
             })]
-          }, ww.index)))
-        }), tw > 0 && (0, bw.jsxs)("div", {
+          }, mm.index)))
+        }), lm > 0 && (0, bm.jsxs)("div", {
           className: "PostMatchWinnersMore SmallTextBold",
-          children: ["+", tw]
+          children: ["+", lm]
         })]
       })
     }))
   },
-  42713: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => ow
+  42991: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => Am
     });
-    var sw = xw(66),
-      Kw = xw(6307);
+    var dm = Um(50),
+      xm = Um(6308);
 
-    function ow(ww, dw, xw) {
-      const ow = (0, sw.useRef)(null),
+    function Am(mm, Hm, Um) {
+      const Am = (0, dm.useRef)(null),
         {
-          width: vw,
-          height: Ow
-        } = (0, Kw.c)(ww);
-      (0, sw.useEffect)((() => {
-        const xw = dw(ww.current);
-        return ow.current = xw, () => {
-          xw.close(), ow.current = null
+          width: Dm,
+          height: Bm
+        } = (0, xm.e)(mm);
+      (0, dm.useEffect)((() => {
+        const Um = Hm(mm.current);
+        return Am.current = Um, () => {
+          Um.close(), Am.current = null
         }
-      }), [ww, dw]), (0, sw.useEffect)((() => {
-        vw <= 0 || Ow <= 0 || ow.current.resize(vw, Ow)
-      }), [vw, Ow]), (0, sw.useEffect)((() => {
-        ow.current.show(xw)
-      }), [xw])
+      }), [mm, Hm]), (0, dm.useEffect)((() => {
+        Dm <= 0 || Bm <= 0 || Am.current.resize(Dm, Bm)
+      }), [Dm, Bm]), (0, dm.useEffect)((() => {
+        Am.current.show(Um)
+      }), [Um])
     }
   },
-  42700: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => bw,
-      f: () => Hw,
-      j: () => Ww
+  42969: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => bm,
+      g: () => hm,
+      i: () => Pm
     });
-    var sw = xw(42707),
-      Kw = xw(42702);
+    var dm = Um(42983),
+      xm = Um(42975);
 
-    function ow(ww, dw) {
-      let [xw, sw, Kw] = ww;
-      return [0, .5, 1].map((ww => ({
-        timeFraction: ww,
+    function Am(mm, Hm) {
+      let [Um, dm, xm] = mm;
+      return [0, .5, 1].map((mm => ({
+        timeFraction: mm,
         rotation: {
-          xK: "catmull-rom-spline",
-          point: [xw, sw, Kw + (.5 === ww ? dw : 0)]
+          ud: "catmull-rom-spline",
+          point: [Um, dm, xm + (.5 === mm ? Hm : 0)]
         }
       })))
     }
 
-    function vw(ww, dw, xw) {
+    function Dm(mm, Hm, Um) {
       return {
-        Bs: 3200,
+        Cd: 3200,
         loop: !0,
-        gs: {
+        od: {
           Root: {
-            timeline: [0, .5, 1].map((ww => ({
-              timeFraction: ww,
+            timeline: [0, .5, 1].map((mm => ({
+              timeFraction: mm,
               position: {
-                xK: "catmull-rom-spline",
-                point: [0, .5 === ww ? .18 : 0, 0]
+                ud: "catmull-rom-spline",
+                point: [0, .5 === mm ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((ww => ({
-              timeFraction: ww,
+            timeline: [0, .25, .75, 1].map((mm => ({
+              timeFraction: mm,
               rotation: {
-                xK: "catmull-rom-spline",
-                point: [0, .25 === ww ? .12 : .75 === ww ? -.12 : 0, 0]
+                ud: "catmull-rom-spline",
+                point: [0, .25 === mm ? .12 : .75 === mm ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: ow(ww, xw)
+            timeline: Am(mm, Um)
           },
           ArmRightMesh: {
-            timeline: ow(dw, -xw)
+            timeline: Am(Hm, -Um)
           }
         }
       }
     }
-    const Ow = vw([0, 0, 0], [0, 0, 0], .07),
-      Ww = (0, Kw.c)((0, sw.b)(Ow), "mobIdle"),
-      Sw = vw([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      Cw = vw([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      Hw = (0, Kw.c)((0, sw.b)(Sw), "gunReady"),
-      bw = (0, Kw.c)((0, sw.b)(Cw), "gunAimed")
+    const Bm = Dm([0, 0, 0], [0, 0, 0], .07),
+      Pm = (0, xm.c)((0, dm.d)(Bm), "mobIdle"),
+      Lm = Dm([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      Fm = Dm([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      hm = (0, xm.c)((0, dm.d)(Lm), "gunReady"),
+      bm = (0, xm.c)((0, dm.d)(Fm), "gunAimed")
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

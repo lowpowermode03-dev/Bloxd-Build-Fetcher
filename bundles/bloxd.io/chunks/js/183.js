@@ -1,690 +1,690 @@
 export const id = 183;
 export const ids = [183];
 export const modules = {
-  39631: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      MetaInventoryTutorial: () => Aw
+  39794: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      MetaInventoryTutorial: () => om
     });
-    xw(10616);
-    var sw = xw(66),
-      Kw = xw(77),
-      ow = xw(2138),
-      vw = xw(14),
-      Ow = xw(13475),
-      Ww = xw(1567),
-      Sw = xw(2053),
-      Cw = xw(1912),
-      Hw = xw(39637),
-      bw = xw(1473),
-      mw = xw(7288),
-      Dw = xw(486),
-      Yw = xw(1417),
-      tw = xw(1428),
-      Mw = xw(1897),
-      nw = xw(5318);
+    Um(10705);
+    var dm = Um(50),
+      xm = Um(65),
+      Am = Um(2008),
+      Dm = Um(14),
+      Bm = Um(13595),
+      Pm = Um(1471),
+      Lm = Um(1946),
+      Fm = Um(1822),
+      hm = Um(39798),
+      bm = Um(1376),
+      am = Um(7291),
+      km = Um(483),
+      Rm = Um(1321),
+      lm = Um(1336),
+      Im = Um(1814),
+      Nm = Um(5265);
 
-    function Vw() {
-      const ww = (0, Yw.o)();
+    function sm() {
+      const mm = (0, Rm.n)();
       if (function() {
-          const [ww, dw] = (0, sw.useState)((() => Mw.NotificationProvider.hasPopup()));
-          return (0, sw.useEffect)((() => {
-            const ww = () => {
-              dw(Mw.NotificationProvider.hasPopup())
+          const [mm, Hm] = (0, dm.useState)((() => Im.NotificationProvider.hasPopup()));
+          return (0, dm.useEffect)((() => {
+            const mm = () => {
+              Hm(Im.NotificationProvider.hasPopup())
             };
-            return ww(), Mw.NotificationProvider.subscribePopupChanges(ww)
-          }), []), ww
+            return mm(), Im.NotificationProvider.subscribePopupChanges(mm)
+          }), []), mm
         }()) return "other";
-      if (0 === ww.length) return null;
-      if ((0, tw.u)(ww)) return "hub";
-      const dw = (0, tw.G)(ww);
-      return dw === Dw.r.SETTINGS ? "settings" : dw === Dw.r.SEASON_PASS && (0, nw.J)() ? "blockPass" : "other"
+      if (0 === mm.length) return null;
+      if ((0, lm.s)(mm)) return "hub";
+      const Hm = (0, lm.F)(mm);
+      return Hm === km.q.SETTINGS ? "settings" : Hm === km.q.SEASON_PASS && (0, Nm.F)() ? "blockPass" : "other"
     }
-    var Iw = xw(8217),
-      Nw = xw(1446);
-    const Pw = {
+    var pm = Um(8245),
+      Mm = Um(1361);
+    const Km = {
         giftVoucher: "metaInventory:tutorialVoucher",
         xpBoost: "metaInventory:tutorialBoost",
         gameGold: "metaInventory:tutorialGold"
       },
-      yw = ".OwnProfilePreviewCard, .HomeHeaderTopPortrait .MinimalAccountButton, .HomeHeaderAccountIdentity .PlayerNamePreview",
-      Ew = ".PauseMenuHub .PauseMenuSettings",
-      fw = ".EverythingMenuCloseButton",
-      Jw = ".AccountSettingsViewProfile",
-      pw = '[data-menu-tab="account"]',
-      Tw = ".MenuBarTabsDropdown",
-      Uw = "[data-meta-inventory-row]";
-    let iw = !1;
+      Qm = ".OwnProfilePreviewCard, .HomeHeaderTopPortrait .MinimalAccountButton, .HomeHeaderAccountIdentity .PlayerNamePreview",
+      qm = ".PauseMenuHub .PauseMenuSettings",
+      cm = ".EverythingMenuCloseButton",
+      Xm = ".AccountSettingsViewProfile",
+      tm = '[data-menu-tab="account"]',
+      jm = ".MenuBarTabsDropdown",
+      Zm = "[data-meta-inventory-row]";
+    let Cm = !1;
 
-    function aw(ww) {
-      let dw = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      for (const xw of document.querySelectorAll(ww)) {
-        const ww = xw.getBoundingClientRect(),
-          sw = ww.width > 0 && ww.height > 0 && (dw || ww.bottom > 0 && ww.right > 0 && ww.top < window.innerHeight && ww.left < window.innerWidth),
-          Kw = "function" !== typeof xw.checkVisibility || xw.checkVisibility({
+    function nm(mm) {
+      let Hm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      for (const Um of document.querySelectorAll(mm)) {
+        const mm = Um.getBoundingClientRect(),
+          dm = mm.width > 0 && mm.height > 0 && (Hm || mm.bottom > 0 && mm.right > 0 && mm.top < window.innerHeight && mm.left < window.innerWidth),
+          xm = "function" !== typeof Um.checkVisibility || Um.checkVisibility({
             opacityProperty: !0,
             visibilityProperty: !0
           });
-        if (sw && Kw) return xw
+        if (dm && xm) return Um
       }
       return null
     }
 
-    function Aw() {
-      var ww;
+    function om() {
+      var mm;
       const {
-        t: dw
-      } = (0, Ww.I)(), {
-        userContext: xw
-      } = (0, bw.b)(), Dw = (0, nw.G)(xw), {
-        pathname: Yw
-      } = (0, ow.s)(), {
-        gameState: tw
-      } = (0, vw.o)(["gameState"]), Mw = Vw(), [Aw, jw] = (0, sw.useState)(null), [hw, qw] = (0, sw.useState)(!1), uw = (0, sw.useRef)(null), [rw, lw] = (0, sw.useState)(iw), kw = null !== (ww = null === Dw || void 0 === Dw ? void 0 : Dw.items[Dw.items.length - 1]) && void 0 !== ww ? ww : null, Qw = !rw && null !== Dw && !Dw.tutorialSeen && null !== kw && "landingPage" === tw && Yw !== Iw.e && "other" !== Mw;
-      (0, sw.useEffect)((() => {
-        if (jw(null), qw(!1), !Qw) return;
-        let ww = 0;
-        const dw = () => {
-          const dw = function(ww) {
-            var dw;
-            if ("blockPass" === ww) {
-              const ww = aw(fw, !0);
-              return ww && {
-                element: ww,
+        t: Hm
+      } = (0, Pm.I)(), {
+        userContext: Um
+      } = (0, bm.e)(), km = (0, Nm.B)(Um), {
+        pathname: Rm
+      } = (0, Am.q)(), {
+        gameState: lm
+      } = (0, Dm.l)(["gameState"]), Im = sm(), [om, zm] = (0, dm.useState)(null), [Jm, um] = (0, dm.useState)(!1), Tm = (0, dm.useRef)(null), [em, Sm] = (0, dm.useState)(Cm), rm = null !== (mm = null === km || void 0 === km ? void 0 : km.items[km.items.length - 1]) && void 0 !== mm ? mm : null, gm = !em && null !== km && !km.tutorialSeen && null !== rm && "landingPage" === lm && Rm !== pm.c && "other" !== Im;
+      (0, dm.useEffect)((() => {
+        if (zm(null), um(!1), !gm) return;
+        let mm = 0;
+        const Hm = () => {
+          const Hm = function(mm) {
+            var Hm;
+            if ("blockPass" === mm) {
+              const mm = nm(cm, !0);
+              return mm && {
+                element: mm,
                 step: "blockPassExit"
               }
             }
-            if ("hub" === ww) {
-              const ww = aw(Ew, !0);
-              return ww && {
-                element: ww,
+            if ("hub" === mm) {
+              const mm = nm(qm, !0);
+              return mm && {
+                element: mm,
                 step: "hubSettings"
               }
             }
-            if ("settings" === ww) {
-              var xw;
-              const ww = aw(Jw, !0);
-              if (ww) return {
-                element: ww,
+            if ("settings" === mm) {
+              var Um;
+              const mm = nm(Xm, !0);
+              if (mm) return {
+                element: mm,
                 step: "viewProfile"
               };
-              const dw = null !== (xw = aw(pw, !0)) && void 0 !== xw ? xw : aw(Tw, !0);
-              return dw && {
-                element: dw,
+              const Hm = null !== (Um = nm(tm, !0)) && void 0 !== Um ? Um : nm(jm, !0);
+              return Hm && {
+                element: Hm,
                 step: "accountTab"
               }
             }
-            const sw = aw(Uw, !0);
-            if (sw) return {
-              element: sw,
+            const dm = nm(Zm, !0);
+            if (dm) return {
+              element: dm,
               step: "row"
             };
-            const Kw = aw(yw);
-            return Kw && {
-              element: null !== (dw = Kw.closest("[data-pad-reticle-box]")) && void 0 !== dw ? dw : Kw,
+            const xm = nm(Qm);
+            return xm && {
+              element: null !== (Hm = xm.closest("[data-pad-reticle-box]")) && void 0 !== Hm ? Hm : xm,
               step: "opener"
             }
-          }(Mw);
-          jw((ww => null !== ww && null !== dw && ww.element === dw.element && ww.step === dw.step ? ww : dw)), ww++, null === dw && ww >= 6 && qw(!0)
+          }(Im);
+          zm((mm => null !== mm && null !== Hm && mm.element === Hm.element && mm.step === Hm.step ? mm : Hm)), mm++, null === Hm && mm >= 6 && um(!0)
         };
-        dw();
-        const xw = setInterval(dw, 500);
+        Hm();
+        const Um = setInterval(Hm, 500);
         return () => {
-          clearInterval(xw)
+          clearInterval(Um)
         }
-      }), [Qw, Mw, Yw]);
-      const Rw = Qw && null !== kw && (null !== Aw || null === Aw && hw && null === Mw),
-        zw = null === Aw || "row" === Aw.step,
-        ew = zw ? () => {
-          (0, nw.o)(xw, !0)
+      }), [gm, Im, Rm]);
+      const ym = gm && null !== rm && (null !== om || null === om && Jm && null === Im),
+        Em = null === om || "row" === om.step,
+        Vm = Em ? () => {
+          (0, Nm.j)(Um, !0)
         } : () => {
-          iw = !0, lw(!0)
+          Cm = !0, Sm(!0)
         },
-        Gw = null !== Aw && "blockPassExit" === Aw.step;
-      if ((0, Ow.n)("popup", uw, ew, Rw && !Gw), !Rw) return null;
-      let Fw;
-      Fw = null === Aw ? `${dw(Pw[kw.kind])} ${dw("metaInventory:tutorialWhere")}` : "opener" === Aw.step ? `${dw(Pw[kw.kind])} ${dw("metaInventory:tutorialOpener")}` : "blockPassExit" === Aw.step ? `${dw(Pw.xpBoost)} ${dw("metaInventory:tutorialOpener")}` : "hubSettings" === Aw.step ? dw("metaInventory:tutorialOpener") : "accountTab" === Aw.step ? dw("metaInventory:tutorialAccount") : "viewProfile" === Aw.step ? dw("metaInventory:tutorialViewProfile") : dw("metaInventory:tutorialRow");
-      const Zw = (0, Nw.jsxs)(Nw.Fragment, {
-        children: [(0, Nw.jsxs)("div", {
+        Wm = null !== om && "blockPassExit" === om.step;
+      if ((0, Bm.n)("popup", Tm, Vm, ym && !Wm), !ym) return null;
+      let Om;
+      Om = null === om ? `${Hm(Km[rm.kind])} ${Hm("metaInventory:tutorialWhere")}` : "opener" === om.step ? `${Hm(Km[rm.kind])} ${Hm("metaInventory:tutorialOpener")}` : "blockPassExit" === om.step ? `${Hm(Km.xpBoost)} ${Hm("metaInventory:tutorialOpener")}` : "hubSettings" === om.step ? Hm("metaInventory:tutorialOpener") : "accountTab" === om.step ? Hm("metaInventory:tutorialAccount") : "viewProfile" === om.step ? Hm("metaInventory:tutorialViewProfile") : Hm("metaInventory:tutorialRow");
+      const fm = (0, Mm.jsxs)(Mm.Fragment, {
+        children: [(0, Mm.jsxs)("div", {
           className: "TutorialStepText MetaInventoryTutorialText",
-          children: [null !== Aw && (0, Nw.jsx)(mw.e, {}), (0, Nw.jsx)("span", {
-            children: Fw
+          children: [null !== om && (0, Mm.jsx)(am.d, {}), (0, Mm.jsx)("span", {
+            children: Om
           })]
-        }), (0, Nw.jsx)("div", {
+        }), (0, Mm.jsx)("div", {
           className: "TutorialStepButtons",
-          children: (0, Nw.jsx)(Sw.h, {
+          children: (0, Mm.jsx)(Lm.e, {
             className: "TutorialStepButton",
             padDefaultFocus: !0,
-            onClick: ew,
-            children: dw(zw ? "tutorial:done" : "metaInventory:later")
+            onClick: Vm,
+            children: Hm(Em ? "tutorial:done" : "metaInventory:later")
           })
         })]
       });
-      return null === Aw ? (0, Kw.createPortal)((0, Nw.jsx)("div", {
+      return null === om ? (0, xm.createPortal)((0, Mm.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, Nw.jsxs)("div", {
-          ref: uw,
+        children: (0, Mm.jsxs)("div", {
+          ref: Tm,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: [(0, Nw.jsx)(mw.e, {
+          children: [(0, Mm.jsx)(am.d, {
             className: "MetaInventoryTutorialIcon"
-          }), Zw]
+          }), fm]
         })
-      }), (0, Cw.o)()) : (0, Nw.jsx)(Hw.h, {
-        target: Aw.element,
-        placement: "row" === Aw.step ? "top" : "accountTab" === Aw.step ? "bottom-start" : "bottom",
-        boxRef: uw,
-        spotlight: !Gw,
-        children: Zw
+      }), (0, Fm.i)()) : (0, Mm.jsx)(hm.f, {
+        target: om.element,
+        placement: "row" === om.step ? "top" : "accountTab" === om.step ? "bottom-start" : "bottom",
+        boxRef: Tm,
+        spotlight: !Wm,
+        children: fm
       })
     }
   },
-  39637: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => Ew,
-      h: () => Pw,
-      k: () => yw,
-      o: () => Dw
+  39798: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => qm,
+      f: () => Km,
+      g: () => Qm,
+      i: () => km
     });
-    var sw = xw(1412),
-      Kw = xw.n(sw),
-      ow = xw(66),
-      vw = xw(77),
-      Ow = xw(1921),
-      Ww = xw(2053),
-      Sw = xw(1912),
-      Cw = xw(1664),
-      Hw = xw(1567),
-      bw = xw(39644),
-      mw = xw(1446);
+    var dm = Um(1319),
+      xm = Um.n(dm),
+      Am = Um(50),
+      Dm = Um(65),
+      Bm = Um(1824),
+      Pm = Um(1946),
+      Lm = Um(1822),
+      Fm = Um(1559),
+      hm = Um(1471),
+      bm = Um(39801),
+      am = Um(1361);
 
-    function Dw(ww) {
-      const [dw, xw] = (0, ow.useState)((() => (0, bw.n)(ww)));
-      return (0, ow.useEffect)((() => (xw((0, bw.n)(ww)), (0, bw.F)((() => {
-        xw((0, bw.n)(ww))
-      })))), [ww]), dw
+    function km(mm) {
+      const [Hm, Um] = (0, Am.useState)((() => (0, bm.n)(mm)));
+      return (0, Am.useEffect)((() => (Um((0, bm.n)(mm)), (0, bm.J)((() => {
+        Um((0, bm.n)(mm))
+      })))), [mm]), Hm
     }
 
-    function Yw(ww, dw) {
-      "function" === typeof ww ? ww(dw) : ww && (ww.current = dw)
+    function Rm(mm, Hm) {
+      "function" === typeof mm ? mm(Hm) : mm && (mm.current = Hm)
     }
 
-    function tw(ww) {
+    function lm(mm) {
       let {
-        tutorial: dw,
-        step: xw,
-        enabled: sw = !0
-      } = ww;
-      const Kw = Dw(dw);
-      return sw && Kw === xw
+        tutorial: Hm,
+        step: Um,
+        enabled: dm = !0
+      } = mm;
+      const xm = km(Hm);
+      return dm && xm === Um
     }
 
-    function Mw(ww, dw) {
-      const xw = (0, bw.p)(ww),
-        sw = xw.indexOf(dw);
-      return !xw.slice(sw + 1).some((dw => (0, bw.u)(ww, dw)))
+    function Im(mm, Hm) {
+      const Um = (0, bm.p)(mm),
+        dm = Um.indexOf(Hm);
+      return !Um.slice(dm + 1).some((Hm => (0, bm.w)(mm, Hm)))
     }
 
-    function nw(ww, dw, xw, sw) {
+    function Nm(mm, Hm, Um, dm) {
       let {
-        tutorial: Kw,
-        step: ow,
-        waitForClick: vw = !1,
-        onPrevious: Ow
-      } = ww;
-      const Ww = dw && (0, bw.t)(Kw, ow),
-        Sw = dw && !Mw(Kw, ow),
-        Hw = vw ? sw : xw;
-      let mw = null;
-      Ww ? mw = () => {
-        null === Ow || void 0 === Ow || Ow(), (0, bw.q)(Kw, ow)
-      } : Sw && (mw = () => {
-        (0, bw.k)(Kw)
-      }), (0, Cw.s)("popup", null !== Hw && void 0 !== Hw ? Hw : xw, mw, dw && null !== Hw, null, Ww ? void 0 : "controller:menusSkipTutorial")
+        tutorial: xm,
+        step: Am,
+        waitForClick: Dm = !1,
+        onPrevious: Bm
+      } = mm;
+      const Pm = Hm && (0, bm.s)(xm, Am),
+        Lm = Hm && !Im(xm, Am),
+        hm = Dm ? dm : Um;
+      let am = null;
+      Pm ? am = () => {
+        null === Bm || void 0 === Bm || Bm(), (0, bm.r)(xm, Am)
+      } : Lm && (am = () => {
+        (0, bm.j)(xm)
+      }), (0, Fm.v)("popup", null !== hm && void 0 !== hm ? hm : Um, am, Hm && null !== hm, null, Pm ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function Vw(ww) {
+    function sm(mm) {
       let {
-        tutorial: dw,
-        step: xw,
-        text: sw,
-        waitForClick: Kw = !1,
-        onPrevious: ow
-      } = ww;
+        tutorial: Hm,
+        step: Um,
+        text: dm,
+        waitForClick: xm = !1,
+        onPrevious: Am
+      } = mm;
       const {
-        t: vw
-      } = (0, Hw.I)(), Ow = Mw(dw, xw);
-      return (0, mw.jsxs)(mw.Fragment, {
-        children: [(0, mw.jsx)("div", {
+        t: Dm
+      } = (0, hm.I)(), Bm = Im(Hm, Um);
+      return (0, am.jsxs)(am.Fragment, {
+        children: [(0, am.jsx)("div", {
           className: "TutorialStepText",
-          children: sw
-        }), (0, mw.jsxs)("div", {
+          children: dm
+        }), (0, am.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, bw.t)(dw, xw) && (0, mw.jsx)(Ww.h, {
+          children: [(0, bm.s)(Hm, Um) && (0, am.jsx)(Pm.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === ow || void 0 === ow || ow(), (0, bw.q)(dw, xw)
+              null === Am || void 0 === Am || Am(), (0, bm.r)(Hm, Um)
             },
-            children: vw("tutorial:back")
-          }), !Kw && (0, mw.jsx)(Ww.f, {
+            children: Dm("tutorial:back")
+          }), !xm && (0, am.jsx)(Pm.d, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, bw.g)(xw)
+              (0, bm.e)(Um)
             },
             padDefaultFocus: !0,
-            children: vw(Ow ? "tutorial:done" : "tutorial:next")
-          }), !Ow && (0, mw.jsx)(Ww.h, {
+            children: Dm(Bm ? "tutorial:done" : "tutorial:next")
+          }), !Bm && (0, am.jsx)(Pm.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, bw.k)(dw)
+              (0, bm.j)(Hm)
             },
-            children: vw("tutorial:skip")
+            children: Dm("tutorial:skip")
           })]
         })]
       })
     }
-    const Iw = 6;
+    const pm = 6;
 
-    function Nw(ww) {
+    function Mm(mm) {
       let {
-        rect: dw,
-        margin: xw
-      } = ww;
-      const sw = Math.max(0, dw.top - xw),
-        Kw = dw.bottom + xw,
-        ow = Math.max(0, dw.left - xw),
-        vw = dw.right + xw;
-      return (0, mw.jsxs)(mw.Fragment, {
-        children: [(0, mw.jsx)("div", {
+        rect: Hm,
+        margin: Um
+      } = mm;
+      const dm = Math.max(0, Hm.top - Um),
+        xm = Hm.bottom + Um,
+        Am = Math.max(0, Hm.left - Um),
+        Dm = Hm.right + Um;
+      return (0, am.jsxs)(am.Fragment, {
+        children: [(0, am.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: sw
+            height: dm
           }
-        }), (0, mw.jsx)("div", {
+        }), (0, am.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Kw,
+            top: xm,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, mw.jsx)("div", {
+        }), (0, am.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: sw,
+            top: dm,
             left: 0,
-            width: ow,
-            height: Kw - sw
+            width: Am,
+            height: xm - dm
           }
-        }), (0, mw.jsx)("div", {
+        }), (0, am.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: sw,
-            left: vw,
+            top: dm,
+            left: Dm,
             right: 0,
-            height: Kw - sw
+            height: xm - dm
           }
         })]
       })
     }
 
-    function Pw(ww) {
+    function Km(mm) {
       let {
-        target: dw,
-        placement: xw,
-        boxRef: sw,
-        className: Ww,
-        spotlight: Cw = !0,
-        spotlightMargin: Hw = Iw,
-        children: bw
-      } = ww;
+        target: Hm,
+        placement: Um,
+        boxRef: dm,
+        className: Pm,
+        spotlight: Fm = !0,
+        spotlightMargin: hm = pm,
+        children: bm
+      } = mm;
       const {
-        getArrowProps: Dw,
-        getTooltipProps: Yw,
-        setTooltipRef: tw,
-        setTriggerRef: Mw,
-        update: nw
-      } = (0, Ow.e)({
-        placement: xw,
+        getArrowProps: km,
+        getTooltipProps: Rm,
+        setTooltipRef: lm,
+        setTriggerRef: Im,
+        update: Nm
+      } = (0, Bm.d)({
+        placement: Um,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, Hw]
+        offset: [0, hm]
       });
-      (0, ow.useLayoutEffect)((() => {
-        Mw(dw)
-      }), [dw, Mw]);
-      const Vw = function(ww, dw) {
-        const [xw, sw] = (0, ow.useState)(null);
-        return (0, ow.useEffect)((() => {
-          if (!dw || !ww) return void sw(null);
-          let xw = 0,
-            Kw = null;
-          const ow = () => {
-            const dw = ww.getBoundingClientRect();
-            Kw && dw.left === Kw.left && dw.top === Kw.top && dw.width === Kw.width && dw.height === Kw.height || (Kw = dw, sw(dw)), xw = requestAnimationFrame(ow)
+      (0, Am.useLayoutEffect)((() => {
+        Im(Hm)
+      }), [Hm, Im]);
+      const sm = function(mm, Hm) {
+        const [Um, dm] = (0, Am.useState)(null);
+        return (0, Am.useEffect)((() => {
+          if (!Hm || !mm) return void dm(null);
+          let Um = 0,
+            xm = null;
+          const Am = () => {
+            const Hm = mm.getBoundingClientRect();
+            xm && Hm.left === xm.left && Hm.top === xm.top && Hm.width === xm.width && Hm.height === xm.height || (xm = Hm, dm(Hm)), Um = requestAnimationFrame(Am)
           };
-          return ow(), () => {
-            cancelAnimationFrame(xw)
+          return Am(), () => {
+            cancelAnimationFrame(Um)
           }
-        }), [ww, dw]), xw
-      }(dw, Cw);
-      (0, ow.useEffect)((() => {
-        null === nw || void 0 === nw || nw()
-      }), [Vw, nw]), (0, ow.useEffect)((() => {
-        if (Cw || !dw || !nw) return;
-        const ww = new ResizeObserver((() => {
-          nw()
+        }), [mm, Hm]), Um
+      }(Hm, Fm);
+      (0, Am.useEffect)((() => {
+        null === Nm || void 0 === Nm || Nm()
+      }), [sm, Nm]), (0, Am.useEffect)((() => {
+        if (Fm || !Hm || !Nm) return;
+        const mm = new ResizeObserver((() => {
+          Nm()
         }));
-        return ww.observe(dw), dw.parentElement && ww.observe(dw.parentElement), () => {
-          ww.disconnect()
+        return mm.observe(Hm), Hm.parentElement && mm.observe(Hm.parentElement), () => {
+          mm.disconnect()
         }
-      }), [dw, Cw, nw]), (0, ow.useEffect)((() => {
-        Cw && (null === dw || void 0 === dw || dw.scrollIntoView({
+      }), [Hm, Fm, Nm]), (0, Am.useEffect)((() => {
+        Fm && (null === Hm || void 0 === Hm || Hm.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [dw, Cw]);
-      const Pw = (0, ow.useCallback)((ww => {
-        tw(ww), sw && (sw.current = ww)
-      }), [tw, sw]);
-      return (0, vw.createPortal)((0, mw.jsxs)(mw.Fragment, {
-        children: [Vw && (0, mw.jsx)(Nw, {
-          rect: Vw,
-          margin: Hw
-        }), (0, mw.jsxs)("div", {
-          ref: Pw,
-          ...Yw({
-            className: Kw()("tooltip-container SmallTextLight TutorialStep", Ww)
+      }), [Hm, Fm]);
+      const Km = (0, Am.useCallback)((mm => {
+        lm(mm), dm && (dm.current = mm)
+      }), [lm, dm]);
+      return (0, Dm.createPortal)((0, am.jsxs)(am.Fragment, {
+        children: [sm && (0, am.jsx)(Mm, {
+          rect: sm,
+          margin: hm
+        }), (0, am.jsxs)("div", {
+          ref: Km,
+          ...Rm({
+            className: xm()("tooltip-container SmallTextLight TutorialStep", Pm)
           }),
-          children: [bw, (0, mw.jsx)("div", {
-            ...Dw({
+          children: [bm, (0, am.jsx)("div", {
+            ...km({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, Sw.o)())
+      }), (0, Lm.i)())
     }
-    const yw = (0, ow.forwardRef)((function(ww, dw) {
+    const Qm = (0, Am.forwardRef)((function(mm, Hm) {
       let {
-        placement: xw = "right",
-        children: sw,
-        ...Kw
-      } = ww;
-      const vw = tw(Kw),
-        Ow = (0, ow.useRef)(null),
-        Ww = (0, ow.useRef)(null);
-      nw(Kw, vw, Ow, Ww);
-      const [Sw, Cw] = (0, ow.useState)(null), Hw = sw.ref, bw = (0, ow.useCallback)((ww => {
-        Ww.current = ww, Cw(ww), Yw(dw, ww), Yw(Hw, ww)
-      }), [dw, Hw]);
-      return (0, mw.jsxs)(mw.Fragment, {
-        children: [(0, ow.cloneElement)(sw, {
-          ref: bw
-        }), vw && (0, mw.jsx)(Pw, {
-          target: Sw,
-          placement: xw,
-          boxRef: Ow,
-          children: (0, mw.jsx)(Vw, {
-            ...Kw
+        placement: Um = "right",
+        children: dm,
+        ...xm
+      } = mm;
+      const Dm = lm(xm),
+        Bm = (0, Am.useRef)(null),
+        Pm = (0, Am.useRef)(null);
+      Nm(xm, Dm, Bm, Pm);
+      const [Lm, Fm] = (0, Am.useState)(null), hm = dm.ref, bm = (0, Am.useCallback)((mm => {
+        Pm.current = mm, Fm(mm), Rm(Hm, mm), Rm(hm, mm)
+      }), [Hm, hm]);
+      return (0, am.jsxs)(am.Fragment, {
+        children: [(0, Am.cloneElement)(dm, {
+          ref: bm
+        }), Dm && (0, am.jsx)(Km, {
+          target: Lm,
+          placement: Um,
+          boxRef: Bm,
+          children: (0, am.jsx)(sm, {
+            ...xm
           })
         })]
       })
     }));
 
-    function Ew(ww) {
-      const dw = tw(ww),
-        xw = (0, ow.useRef)(null);
-      return nw(ww, dw, xw, null), dw ? (0, vw.createPortal)((0, mw.jsx)("div", {
+    function qm(mm) {
+      const Hm = lm(mm),
+        Um = (0, Am.useRef)(null);
+      return Nm(mm, Hm, Um, null), Hm ? (0, Dm.createPortal)((0, am.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, mw.jsx)("div", {
-          ref: xw,
+        children: (0, am.jsx)("div", {
+          ref: Um,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, mw.jsx)(Vw, {
-            ...ww
+          children: (0, am.jsx)(sm, {
+            ...mm
           })
         })
-      }), (0, Sw.o)()) : null
+      }), (0, Lm.i)()) : null
     }
   },
-  13475: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => mw,
-      f: () => bw,
-      g: () => Kw.l,
-      h: () => Kw.p,
-      l: () => Kw.q,
-      n: () => Kw.s
+  13595: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => am,
+      e: () => bm,
+      g: () => xm.m,
+      i: () => xm.o,
+      m: () => xm.s,
+      n: () => xm.v
     });
-    var sw = xw(3358),
-      Kw = xw(1664);
-    const ow = ww => {
-        const dw = [];
-        let xw = ww;
-        for (; xw && xw !== document.body;) {
-          const ww = getComputedStyle(xw).zIndex;
-          "auto" !== ww && dw.push(Number(ww) || 0), xw = xw.parentElement
+    var dm = Um(3326),
+      xm = Um(1559);
+    const Am = mm => {
+        const Hm = [];
+        let Um = mm;
+        for (; Um && Um !== document.body;) {
+          const mm = getComputedStyle(Um).zIndex;
+          "auto" !== mm && Hm.push(Number(mm) || 0), Um = Um.parentElement
         }
-        return dw.reverse()
+        return Hm.reverse()
       },
-      vw = (ww, dw) => {
-        const xw = ((ww, dw) => {
-          const xw = Math.max(ww.length, dw.length);
-          for (let ow = 0; ow < xw; ow++) {
-            var sw, Kw;
-            const xw = (null !== (sw = ww[ow]) && void 0 !== sw ? sw : 0) - (null !== (Kw = dw[ow]) && void 0 !== Kw ? Kw : 0);
-            if (0 !== xw) return xw
+      Dm = (mm, Hm) => {
+        const Um = ((mm, Hm) => {
+          const Um = Math.max(mm.length, Hm.length);
+          for (let Am = 0; Am < Um; Am++) {
+            var dm, xm;
+            const Um = (null !== (dm = mm[Am]) && void 0 !== dm ? dm : 0) - (null !== (xm = Hm[Am]) && void 0 !== xm ? xm : 0);
+            if (0 !== Um) return Um
           }
           return 0
-        })(ow(ww), ow(dw));
-        if (0 !== xw) return xw > 0;
-        if (ww.contains(dw)) return !1;
-        if (dw.contains(ww)) return !0;
-        const sw = ww.compareDocumentPosition(dw);
-        return !!(sw & Node.DOCUMENT_POSITION_PRECEDING) || !(sw & Node.DOCUMENT_POSITION_FOLLOWING) && null
+        })(Am(mm), Am(Hm));
+        if (0 !== Um) return Um > 0;
+        if (mm.contains(Hm)) return !1;
+        if (Hm.contains(mm)) return !0;
+        const dm = mm.compareDocumentPosition(Hm);
+        return !!(dm & Node.DOCUMENT_POSITION_PRECEDING) || !(dm & Node.DOCUMENT_POSITION_FOLLOWING) && null
       },
-      Ow = (ww, dw) => {
-        var xw;
-        return null !== (xw = vw(ww.root, dw.root)) && void 0 !== xw ? xw : ww.order > dw.order
+      Bm = (mm, Hm) => {
+        var Um;
+        return null !== (Um = Dm(mm.root, Hm.root)) && void 0 !== Um ? Um : mm.order > Hm.order
       },
-      Ww = (ww, dw) => dw.some((dw => !dw.contains(ww) && !ww.contains(dw) && !0 === vw(dw, ww)));
-    let Sw = null,
-      Cw = null,
-      Hw = -1;
-    const bw = () => {
-        var ww;
-        const dw = null === (ww = document.timeline) || void 0 === ww ? void 0 : ww.currentTime,
-          xw = "number" === typeof dw ? dw : null;
-        if (null !== xw && xw === Cw && Hw === (0, Kw.d)()) return Sw;
-        let ow = null;
-        const vw = [],
-          bw = [...document.querySelectorAll("[data-pad-covers]")].filter(sw.l);
-        for (const Sw of (0, Kw.e)()) {
-          const ww = Sw.getRoot(),
-            dw = !!ww && (0, sw.l)(ww) && !Ww(ww, bw);
-          if (Sw.shown && !dw && vw.push(Sw), Sw.shown = dw, !ww || !dw) continue;
-          const xw = {
-            layer: Sw,
-            root: ww,
-            order: Sw.order
+      Pm = (mm, Hm) => Hm.some((Hm => !Hm.contains(mm) && !mm.contains(Hm) && !0 === Dm(Hm, mm)));
+    let Lm = null,
+      Fm = null,
+      hm = -1;
+    const bm = () => {
+        var mm;
+        const Hm = null === (mm = document.timeline) || void 0 === mm ? void 0 : mm.currentTime,
+          Um = "number" === typeof Hm ? Hm : null;
+        if (null !== Um && Um === Fm && hm === (0, xm.c)()) return Lm;
+        let Am = null;
+        const Dm = [],
+          bm = [...document.querySelectorAll("[data-pad-covers]")].filter(dm.t);
+        for (const Lm of (0, xm.g)()) {
+          const mm = Lm.getRoot(),
+            Hm = !!mm && (0, dm.t)(mm) && !Pm(mm, bm);
+          if (Lm.shown && !Hm && Dm.push(Lm), Lm.shown = Hm, !mm || !Hm) continue;
+          const Um = {
+            layer: Lm,
+            root: mm,
+            order: Lm.order
           };
-          ow && !Ow(xw, ow) || (ow = xw)
+          Am && !Bm(Um, Am) || (Am = Um)
         }
-        Sw = ow, Cw = xw, Hw = (0, Kw.d)();
-        for (const sw of vw)(0, Kw.i)(sw);
-        return Sw
+        Lm = Am, Fm = Um, hm = (0, xm.c)();
+        for (const dm of Dm)(0, xm.k)(dm);
+        return Lm
       },
-      mw = () => {
-        const ww = bw();
-        return !(null === ww || void 0 === ww || !ww.layer.close) && (ww.layer.close(), Cw = null, !0)
+      am = () => {
+        const mm = bm();
+        return !(null === mm || void 0 === mm || !mm.layer.close) && (mm.layer.close(), Fm = null, !0)
       }
   },
-  39644: (ww, dw, xw) => {
-    xw.d(dw, {
-      B: () => jw,
-      F: () => rw,
-      e: () => Ww,
-      g: () => Tw,
-      h: () => Ow,
-      k: () => Aw,
-      n: () => Jw,
-      p: () => Pw,
-      q: () => aw,
-      t: () => iw,
-      u: () => fw,
-      v: () => hw,
-      y: () => qw,
-      z: () => uw
+  39801: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      A: () => Jm,
+      B: () => um,
+      D: () => Tm,
+      G: () => zm,
+      J: () => em,
+      d: () => Pm,
+      e: () => jm,
+      h: () => Bm,
+      j: () => om,
+      n: () => Xm,
+      p: () => Km,
+      r: () => nm,
+      s: () => Cm,
+      w: () => cm
     });
-    var sw = xw(30);
-    const Kw = {
+    var dm = Um(25);
+    const xm = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      ow = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      vw = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      Ow = ow.filter((ww => "docsButton" !== ww)),
-      Ww = vw.filter((ww => "aiHelperButton" !== ww)),
-      Sw = "codeEditorTutorials",
-      Cw = {
+      Am = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      Dm = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      Bm = Am.filter((mm => "docsButton" !== mm)),
+      Pm = Dm.filter((mm => "aiHelperButton" !== mm)),
+      Lm = "codeEditorTutorials",
+      Fm = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      Hw = {
+      hm = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let bw = null,
-      mw = null;
-    const Dw = new Set,
-      Yw = new Set;
-    let tw = null;
-    const Mw = new Set,
-      nw = new Set;
+    let bm = null,
+      am = null;
+    const km = new Set,
+      Rm = new Set;
+    let lm = null;
+    const Im = new Set,
+      Nm = new Set;
 
-    function Vw() {
-      nw.forEach((ww => {
-        ww()
+    function sm() {
+      Nm.forEach((mm => {
+        mm()
       }))
     }
 
-    function Iw() {
-      if (!bw) {
-        const ww = sw.k.getItem(Sw);
-        bw = {
+    function pm() {
+      if (!bm) {
+        const mm = dm.f.getItem(Lm);
+        bm = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof ww && null !== ww ? ww : {}
+          ..."object" === typeof mm && null !== mm ? mm : {}
         }
       }
-      return bw
+      return bm
     }
 
-    function Nw(ww) {
-      const dw = Iw();
-      dw[ww] || (bw = {
-        ...dw,
-        [ww]: !0
-      }, sw.k.setItem(Sw, bw))
+    function Mm(mm) {
+      const Hm = pm();
+      Hm[mm] || (bm = {
+        ...Hm,
+        [mm]: !0
+      }, dm.f.setItem(Lm, bm))
     }
 
-    function Pw(ww) {
-      return "docsOverview" === ww ? ow : "aiHelperOverview" === ww ? vw : mw ? Kw[mw] : []
+    function Km(mm) {
+      return "docsOverview" === mm ? Am : "aiHelperOverview" === mm ? Dm : am ? xm[am] : []
     }
 
-    function yw(ww) {
-      return ("worldCodeButton" !== ww || !Iw().worldCodeIntroShown) && !Mw.has(ww)
+    function Qm(mm) {
+      return ("worldCodeButton" !== mm || !pm().worldCodeIntroShown) && !Im.has(mm)
     }
 
-    function Ew(ww) {
-      var dw;
-      return (null === (dw = tw) || void 0 === dw ? void 0 : dw.name) === ww ? tw.stepsDone : Dw
+    function qm(mm) {
+      var Hm;
+      return (null === (Hm = lm) || void 0 === Hm ? void 0 : Hm.name) === mm ? lm.stepsDone : km
     }
 
-    function fw(ww, dw) {
-      if (! function(ww) {
-          return tw ? tw.name === ww : "welcome" === ww
-        }(ww) || !yw(dw) || Ew(ww).has(dw)) return !1;
-      if (tw) return !0;
-      const xw = Cw[dw];
-      return xw ? !Iw()[xw] || Yw.has(dw) : !Iw()[Hw[ww]]
+    function cm(mm, Hm) {
+      if (! function(mm) {
+          return lm ? lm.name === mm : "welcome" === mm
+        }(mm) || !Qm(Hm) || qm(mm).has(Hm)) return !1;
+      if (lm) return !0;
+      const Um = Fm[Hm];
+      return Um ? !pm()[Um] || Rm.has(Hm) : !pm()[hm[mm]]
     }
 
-    function Jw(ww) {
-      var dw;
-      return null !== (dw = Pw(ww).find((dw => fw(ww, dw)))) && void 0 !== dw ? dw : null
+    function Xm(mm) {
+      var Hm;
+      return null !== (Hm = Km(mm).find((Hm => cm(mm, Hm)))) && void 0 !== Hm ? Hm : null
     }
 
-    function pw(ww) {
-      var dw;
-      Nw(Hw[ww]), (null === (dw = tw) || void 0 === dw ? void 0 : dw.name) === ww && (tw = null)
+    function tm(mm) {
+      var Hm;
+      Mm(hm[mm]), (null === (Hm = lm) || void 0 === Hm ? void 0 : Hm.name) === mm && (lm = null)
     }
 
-    function Tw(ww) {
-      const dw = (tw ? [tw.name] : ["welcome", "docsOverview"]).find((dw => Jw(dw) === ww));
-      if (!dw) return;
-      Ew(dw).add(ww);
-      const xw = Cw[ww];
-      xw && (Nw(xw), tw || Yw.add(ww)), null === Jw(dw) && pw(dw), Vw()
+    function jm(mm) {
+      const Hm = (lm ? [lm.name] : ["welcome", "docsOverview"]).find((Hm => Xm(Hm) === mm));
+      if (!Hm) return;
+      qm(Hm).add(mm);
+      const Um = Fm[mm];
+      Um && (Mm(Um), lm || Rm.add(mm)), null === Xm(Hm) && tm(Hm), sm()
     }
 
-    function Uw(ww, dw) {
-      const xw = Pw(ww),
-        sw = Ew(ww);
-      for (let Kw = xw.indexOf(dw) - 1; Kw >= 0; Kw--)
-        if (sw.has(xw[Kw]) && yw(xw[Kw])) return xw[Kw];
+    function Zm(mm, Hm) {
+      const Um = Km(mm),
+        dm = qm(mm);
+      for (let xm = Um.indexOf(Hm) - 1; xm >= 0; xm--)
+        if (dm.has(Um[xm]) && Qm(Um[xm])) return Um[xm];
       return null
     }
 
-    function iw(ww, dw) {
-      return null !== Uw(ww, dw)
+    function Cm(mm, Hm) {
+      return null !== Zm(mm, Hm)
     }
 
-    function aw(ww, dw) {
-      const xw = Uw(ww, dw);
-      xw && (Ew(ww).delete(xw), Vw())
+    function nm(mm, Hm) {
+      const Um = Zm(mm, Hm);
+      Um && (qm(mm).delete(Um), sm())
     }
 
-    function Aw(ww) {
-      pw(ww), "welcome" === ww && Pw("welcome").forEach((ww => {
-        const dw = Cw[ww];
-        dw && Nw(dw)
-      })), Vw()
+    function om(mm) {
+      tm(mm), "welcome" === mm && Km("welcome").forEach((mm => {
+        const Hm = Fm[mm];
+        Hm && Mm(Hm)
+      })), sm()
     }
 
-    function jw(ww) {
-      tw = {
-        name: ww,
+    function zm(mm) {
+      lm = {
+        name: mm,
         stepsDone: new Set
-      }, Vw()
+      }, sm()
     }
 
-    function hw() {
-      (tw || 0 !== Dw.size || 0 !== Yw.size) && (tw = null, Dw.clear(), Yw.clear(), Vw())
+    function Jm() {
+      (lm || 0 !== km.size || 0 !== Rm.size) && (lm = null, km.clear(), Rm.clear(), sm())
     }
 
-    function qw(ww, dw) {
-      const xw = dw ? ww : mw === ww ? null : mw;
-      xw !== mw && (mw = xw, Vw())
+    function um(mm, Hm) {
+      const Um = Hm ? mm : am === mm ? null : am;
+      Um !== am && (am = Um, sm())
     }
 
-    function uw(ww, dw) {
-      Mw.has(ww) === dw && (dw ? Mw.delete(ww) : Mw.add(ww), Vw())
+    function Tm(mm, Hm) {
+      Im.has(mm) === Hm && (Hm ? Im.delete(mm) : Im.add(mm), sm())
     }
 
-    function rw(ww) {
-      return nw.add(ww), () => {
-        nw.delete(ww)
+    function em(mm) {
+      return Nm.add(mm), () => {
+        Nm.delete(mm)
       }
     }
   },
-  10616: () => {}
+  10705: () => {}
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

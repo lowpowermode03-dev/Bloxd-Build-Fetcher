@@ -1,72 +1,72 @@
 export const id = 351;
 export const ids = [351];
 export const modules = {
-  44905: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      iconPackKib: () => bw,
-      loadIconPack: () => Ww,
-      packedBlockTexture: () => Cw,
-      packedItemSprite: () => Hw
+  45182: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      iconPackKib: () => bm,
+      loadIconPack: () => Pm,
+      packedBlockTexture: () => Fm,
+      packedItemSprite: () => hm
     });
-    let sw = null,
-      Kw = null,
-      ow = null;
-    const vw = new Map,
-      Ow = new Set;
+    let dm = null,
+      xm = null,
+      Am = null;
+    const Dm = new Map,
+      Bm = new Set;
 
-    function Ww() {
-      const ww = "static/media/iconpack.edc28d1e9c454a49.bin";
-      return ow ??= (async () => {
-        const dw = await fetch(`${xw.p}${ww}`, {
+    function Pm() {
+      const mm = "static/media/iconpack.edc28d1e9c454a49.bin";
+      return Am ??= (async () => {
+        const Hm = await fetch(`${Um.p}${mm}`, {
           priority: "low"
         });
-        if (!dw.ok) throw new Error(`HTTP ${dw.status}`);
-        const ow = await dw.blob(),
-          vw = new DataView(await ow.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          Ow = JSON.parse(await ow.slice(4, 4 + vw).text());
-        let Ww = 4 + vw;
-        const Sw = ww => {
-            const dw = new Map;
-            for (const [xw, sw] of ww) dw.set(xw, {
-              start: Ww,
-              end: Ww + sw
-            }), Ww += sw;
-            return dw
+        if (!Hm.ok) throw new Error(`HTTP ${Hm.status}`);
+        const Am = await Hm.blob(),
+          Dm = new DataView(await Am.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          Bm = JSON.parse(await Am.slice(4, 4 + Dm).text());
+        let Pm = 4 + Dm;
+        const Lm = mm => {
+            const Hm = new Map;
+            for (const [Um, dm] of mm) Hm.set(Um, {
+              start: Pm,
+              end: Pm + dm
+            }), Pm += dm;
+            return Hm
           },
-          Cw = Sw(Ow.blocks),
-          Hw = Sw(Ow.items);
-        if (Ww !== ow.size) throw new Error(`its header lists ${Ww} bytes of its ${ow.size}`);
-        return sw = ow, Kw = {
-          blocks: Cw,
-          items: Hw
+          Fm = Lm(Bm.blocks),
+          hm = Lm(Bm.items);
+        if (Pm !== Am.size) throw new Error(`its header lists ${Pm} bytes of its ${Am.size}`);
+        return dm = Am, xm = {
+          blocks: Fm,
+          items: hm
         }, !0
-      })().catch((ww => (ow = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", ww), !1))), ow
+      })().catch((mm => (Am = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", mm), !1))), Am
     }
 
-    function Sw(ww, dw, xw) {
-      if (null === xw) return null;
-      const ow = `${ww}/${dw}`;
-      if (null === sw || null === Kw) return Ow.add(ow), xw;
-      const Ww = vw.get(ow);
-      if (void 0 !== Ww) return Ww;
-      const Sw = Kw[ww].get(dw);
-      if (void 0 === Sw || Ow.has(ow)) return xw;
-      const Cw = URL.createObjectURL(sw.slice(Sw.start, Sw.end, "image/png"));
-      return vw.set(ow, Cw), Cw
+    function Lm(mm, Hm, Um) {
+      if (null === Um) return null;
+      const Am = `${mm}/${Hm}`;
+      if (null === dm || null === xm) return Bm.add(Am), Um;
+      const Pm = Dm.get(Am);
+      if (void 0 !== Pm) return Pm;
+      const Lm = xm[mm].get(Hm);
+      if (void 0 === Lm || Bm.has(Am)) return Um;
+      const Fm = URL.createObjectURL(dm.slice(Lm.start, Lm.end, "image/png"));
+      return Dm.set(Am, Fm), Fm
     }
 
-    function Cw(ww, dw) {
-      return Sw("blocks", ww, dw)
+    function Fm(mm, Hm) {
+      return Lm("blocks", mm, Hm)
     }
 
-    function Hw(ww, dw) {
-      return Sw("items", ww, dw)
+    function hm(mm, Hm) {
+      return Lm("items", mm, Hm)
     }
 
-    function bw() {
-      return null === sw ? 0 : Math.round(sw.size / 1024)
+    function bm() {
+      return null === dm ? 0 : Math.round(dm.size / 1024)
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

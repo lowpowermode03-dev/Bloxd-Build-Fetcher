@@ -1,582 +1,582 @@
 export const id = 382;
 export const ids = [382];
 export const modules = {
-  55624: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      ReadExrDataAsync: () => bd,
-      _ExrTextureLoader: () => Hd
+  55852: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      ReadExrDataAsync: () => bH,
+      _ExrTextureLoader: () => hH
     });
-    var sw = xw(43799),
-      Kw = xw(43944),
-      ow = xw(44035);
-    const vw = 4,
-      Ow = 4,
-      Ww = 1,
-      Sw = 2,
-      Cw = 8,
-      Hw = 65536,
-      bw = Hw >> 3,
-      mw = 14,
-      Dw = 65537,
-      Yw = 1 << mw,
-      tw = Yw - 1,
-      Mw = 59,
-      nw = 63,
-      Vw = 2 + nw - Mw;
-    var Iw, Nw;
+    var dm = Um(44114),
+      xm = Um(44246),
+      Am = Um(44311);
+    const Dm = 4,
+      Bm = 4,
+      Pm = 1,
+      Lm = 2,
+      Fm = 8,
+      hm = 65536,
+      bm = hm >> 3,
+      am = 14,
+      km = 65537,
+      Rm = 1 << am,
+      lm = Rm - 1,
+      Im = 59,
+      Nm = 63,
+      sm = 2 + Nm - Im;
+    var pm, Mm;
 
-    function Pw(ww, dw) {
-      const xw = new Uint8Array(ww);
-      let sw = 0;
-      for (; 0 != xw[dw.value + sw];) sw += 1;
-      const Kw = (new TextDecoder).decode(xw.slice(dw.value, dw.value + sw));
-      return dw.value = dw.value + sw + 1, Kw
+    function Km(mm, Hm) {
+      const Um = new Uint8Array(mm);
+      let dm = 0;
+      for (; 0 != Um[Hm.value + dm];) dm += 1;
+      const xm = (new TextDecoder).decode(Um.slice(Hm.value, Hm.value + dm));
+      return Hm.value = Hm.value + dm + 1, xm
     }
 
-    function yw(ww, dw) {
-      const xw = ww.getInt32(dw.value, !0);
-      return dw.value += vw, xw
+    function Qm(mm, Hm) {
+      const Um = mm.getInt32(Hm.value, !0);
+      return Hm.value += Dm, Um
     }
 
-    function Ew(ww, dw) {
-      const xw = ww.getUint32(dw.value, !0);
-      return dw.value += vw, xw
+    function qm(mm, Hm) {
+      const Um = mm.getUint32(Hm.value, !0);
+      return Hm.value += Dm, Um
     }
 
-    function fw(ww, dw) {
-      const xw = ww.getUint8(dw.value);
-      return dw.value += Ww, xw
+    function cm(mm, Hm) {
+      const Um = mm.getUint8(Hm.value);
+      return Hm.value += Pm, Um
     }
 
-    function Jw(ww, dw) {
-      const xw = ww.getUint16(dw.value, !0);
-      return dw.value += Sw, xw
+    function Xm(mm, Hm) {
+      const Um = mm.getUint16(Hm.value, !0);
+      return Hm.value += Lm, Um
     }
 
-    function pw(ww, dw) {
-      const xw = ww[dw.value];
-      return dw.value += Ww, xw
+    function tm(mm, Hm) {
+      const Um = mm[Hm.value];
+      return Hm.value += Pm, Um
     }
 
-    function Tw(ww, dw) {
-      let xw;
-      return xw = "getBigInt64" in DataView.prototype ? Number(ww.getBigInt64(dw.value, !0)) : ww.getUint32(dw.value + 4, !0) + Number(ww.getUint32(dw.value, !0) << 32), dw.value += Cw, xw
+    function jm(mm, Hm) {
+      let Um;
+      return Um = "getBigInt64" in DataView.prototype ? Number(mm.getBigInt64(Hm.value, !0)) : mm.getUint32(Hm.value + 4, !0) + Number(mm.getUint32(Hm.value, !0) << 32), Hm.value += Fm, Um
     }
 
-    function Uw(ww, dw) {
-      const xw = ww.getFloat32(dw.value, !0);
-      return dw.value += Ow, xw
+    function Zm(mm, Hm) {
+      const Um = mm.getFloat32(Hm.value, !0);
+      return Hm.value += Bm, Um
     }
 
-    function iw(ww, dw) {
-      return (0, ow.d)(Jw(ww, dw))
+    function Cm(mm, Hm) {
+      return (0, Am.d)(Xm(mm, Hm))
     }
 
-    function aw(ww, dw) {
-      return (0, ow.h)((0, Kw.e)(Uw(ww, dw), -ow.f, ow.f))
+    function nm(mm, Hm) {
+      return (0, Am.g)((0, xm.c)(Zm(mm, Hm), -Am.f, Am.f))
     }
 
-    function Aw(ww, dw, xw, sw) {
-      switch (xw) {
+    function om(mm, Hm, Um, dm) {
+      switch (Um) {
         case "string":
         case "stringvector":
         case "iccProfile":
-          return function(ww, dw, xw) {
-            const sw = (new TextDecoder).decode(new Uint8Array(ww).slice(dw.value, dw.value + xw));
-            return dw.value = dw.value + xw, sw
-          }(ww.buffer, dw, sw);
+          return function(mm, Hm, Um) {
+            const dm = (new TextDecoder).decode(new Uint8Array(mm).slice(Hm.value, Hm.value + Um));
+            return Hm.value = Hm.value + Um, dm
+          }(mm.buffer, Hm, dm);
         case "chlist":
-          return function(ww, dw, xw) {
-            const sw = dw.value,
-              Kw = [];
-            for (; dw.value < sw + xw - 1;) {
-              const xw = Pw(ww.buffer, dw),
-                sw = yw(ww, dw),
-                ow = fw(ww, dw);
-              dw.value += 3;
-              const vw = yw(ww, dw),
-                Ow = yw(ww, dw);
-              Kw.push({
-                name: xw,
-                pixelType: sw,
-                pLinear: ow,
-                xSampling: vw,
-                ySampling: Ow
+          return function(mm, Hm, Um) {
+            const dm = Hm.value,
+              xm = [];
+            for (; Hm.value < dm + Um - 1;) {
+              const Um = Km(mm.buffer, Hm),
+                dm = Qm(mm, Hm),
+                Am = cm(mm, Hm);
+              Hm.value += 3;
+              const Dm = Qm(mm, Hm),
+                Bm = Qm(mm, Hm);
+              xm.push({
+                name: Um,
+                pixelType: dm,
+                pLinear: Am,
+                xSampling: Dm,
+                ySampling: Bm
               })
             }
-            return dw.value += 1, Kw
-          }(ww, dw, sw);
+            return Hm.value += 1, xm
+          }(mm, Hm, dm);
         case "chromaticities":
-          return function(ww, dw) {
+          return function(mm, Hm) {
             return {
-              redX: Uw(ww, dw),
-              redY: Uw(ww, dw),
-              greenX: Uw(ww, dw),
-              greenY: Uw(ww, dw),
-              blueX: Uw(ww, dw),
-              blueY: Uw(ww, dw),
-              whiteX: Uw(ww, dw),
-              whiteY: Uw(ww, dw)
+              redX: Zm(mm, Hm),
+              redY: Zm(mm, Hm),
+              greenX: Zm(mm, Hm),
+              greenY: Zm(mm, Hm),
+              blueX: Zm(mm, Hm),
+              blueY: Zm(mm, Hm),
+              whiteX: Zm(mm, Hm),
+              whiteY: Zm(mm, Hm)
             }
-          }(ww, dw);
+          }(mm, Hm);
         case "compression":
-          return function(ww, dw) {
-            return fw(ww, dw)
-          }(ww, dw);
+          return function(mm, Hm) {
+            return cm(mm, Hm)
+          }(mm, Hm);
         case "box2i":
-          return function(ww, dw) {
+          return function(mm, Hm) {
             return {
-              xMin: yw(ww, dw),
-              yMin: yw(ww, dw),
-              xMax: yw(ww, dw),
-              yMax: yw(ww, dw)
+              xMin: Qm(mm, Hm),
+              yMin: Qm(mm, Hm),
+              xMax: Qm(mm, Hm),
+              yMax: Qm(mm, Hm)
             }
-          }(ww, dw);
+          }(mm, Hm);
         case "lineOrder":
-          return function(ww, dw) {
-            const xw = fw(ww, dw);
-            return Nw[xw]
-          }(ww, dw);
+          return function(mm, Hm) {
+            const Um = cm(mm, Hm);
+            return Mm[Um]
+          }(mm, Hm);
         case "float":
-          return Uw(ww, dw);
+          return Zm(mm, Hm);
         case "v2f":
-          return function(ww, dw) {
-            return [Uw(ww, dw), Uw(ww, dw)]
-          }(ww, dw);
+          return function(mm, Hm) {
+            return [Zm(mm, Hm), Zm(mm, Hm)]
+          }(mm, Hm);
         case "v3f":
-          return function(ww, dw) {
-            return [Uw(ww, dw), Uw(ww, dw), Uw(ww, dw)]
-          }(ww, dw);
+          return function(mm, Hm) {
+            return [Zm(mm, Hm), Zm(mm, Hm), Zm(mm, Hm)]
+          }(mm, Hm);
         case "int":
-          return yw(ww, dw);
+          return Qm(mm, Hm);
         case "rational":
-          return function(ww, dw) {
-            return [yw(ww, dw), Ew(ww, dw)]
-          }(ww, dw);
+          return function(mm, Hm) {
+            return [Qm(mm, Hm), qm(mm, Hm)]
+          }(mm, Hm);
         case "timecode":
-          return function(ww, dw) {
-            return [Ew(ww, dw), Ew(ww, dw)]
-          }(ww, dw);
+          return function(mm, Hm) {
+            return [qm(mm, Hm), qm(mm, Hm)]
+          }(mm, Hm);
         case "preview":
-          return dw.value += sw, "skipped";
+          return Hm.value += dm, "skipped";
         default:
-          return void(dw.value += sw)
+          return void(Hm.value += dm)
       }
     }
 
-    function jw(ww) {
-      for (let dw = 1; dw < ww.length; dw++) {
-        const xw = ww[dw - 1] + ww[dw] - 128;
-        ww[dw] = xw
+    function zm(mm) {
+      for (let Hm = 1; Hm < mm.length; Hm++) {
+        const Um = mm[Hm - 1] + mm[Hm] - 128;
+        mm[Hm] = Um
       }
     }
 
-    function hw(ww, dw) {
-      let xw = 0,
-        sw = Math.floor((ww.length + 1) / 2),
-        Kw = 0;
-      const ow = ww.length - 1;
-      for (; !(Kw > ow) && (dw[Kw++] = ww[xw++], !(Kw > ow));) dw[Kw++] = ww[sw++]
-    }! function(ww) {
-      ww[ww.NO_COMPRESSION = 0] = "NO_COMPRESSION", ww[ww.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", ww[ww.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", ww[ww.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", ww[ww.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", ww[ww.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
-    }(Iw || (Iw = {})),
-    function(ww) {
-      ww[ww.INCREASING_Y = 0] = "INCREASING_Y", ww[ww.DECREASING_Y = 1] = "DECREASING_Y"
-    }(Nw || (Nw = {}));
-    const qw = 20000630;
+    function Jm(mm, Hm) {
+      let Um = 0,
+        dm = Math.floor((mm.length + 1) / 2),
+        xm = 0;
+      const Am = mm.length - 1;
+      for (; !(xm > Am) && (Hm[xm++] = mm[Um++], !(xm > Am));) Hm[xm++] = mm[dm++]
+    }! function(mm) {
+      mm[mm.NO_COMPRESSION = 0] = "NO_COMPRESSION", mm[mm.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", mm[mm.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", mm[mm.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", mm[mm.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", mm[mm.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
+    }(pm || (pm = {})),
+    function(mm) {
+      mm[mm.INCREASING_Y = 0] = "INCREASING_Y", mm[mm.DECREASING_Y = 1] = "DECREASING_Y"
+    }(Mm || (Mm = {}));
+    const um = 20000630;
 
-    function uw(ww, dw) {
-      if (ww.getUint32(0, !0) != qw) throw new Error("Incorrect OpenEXR format");
-      const xw = ww.getUint8(4),
-        Kw = ww.getUint8(5),
-        ow = {
-          singleTile: !!(2 & Kw),
-          longName: !!(4 & Kw),
-          deepFormat: !!(8 & Kw),
-          multiPart: !!(16 & Kw)
+    function Tm(mm, Hm) {
+      if (mm.getUint32(0, !0) != um) throw new Error("Incorrect OpenEXR format");
+      const Um = mm.getUint8(4),
+        xm = mm.getUint8(5),
+        Am = {
+          singleTile: !!(2 & xm),
+          longName: !!(4 & xm),
+          deepFormat: !!(8 & xm),
+          multiPart: !!(16 & xm)
         };
-      dw.value = 8;
-      const vw = {};
-      let Ow = !0;
-      for (; Ow;) {
-        const xw = Pw(ww.buffer, dw);
-        if (xw) {
-          const Kw = Pw(ww.buffer, dw),
-            ow = Aw(ww, dw, Kw, Ew(ww, dw));
-          void 0 === ow ? sw.d.Warn(`Unknown header attribute type ${Kw}'.`) : vw[xw] = ow
-        } else Ow = !1
+      Hm.value = 8;
+      const Dm = {};
+      let Bm = !0;
+      for (; Bm;) {
+        const Um = Km(mm.buffer, Hm);
+        if (Um) {
+          const xm = Km(mm.buffer, Hm),
+            Am = om(mm, Hm, xm, qm(mm, Hm));
+          void 0 === Am ? dm.c.Warn(`Unknown header attribute type ${xm}'.`) : Dm[Um] = Am
+        } else Bm = !1
       }
-      if (0 != (-5 & Kw)) throw new Error("Unsupported file format");
+      if (0 != (-5 & xm)) throw new Error("Unsupported file format");
       return {
-        version: xw,
-        spec: ow,
-        ...vw
-      }
-    }
-    const rw = 32768,
-      lw = 65535;
-
-    function kw(ww, dw, xw, sw, Kw) {
-      for (; xw < ww;) dw = dw << 8 | pw(sw, Kw), xw += 8;
-      return {
-        l: dw >> (xw -= ww) & (1 << ww) - 1,
-        c: dw,
-        lc: xw
+        version: Um,
+        spec: Am,
+        ...Dm
       }
     }
+    const em = 32768,
+      Sm = 65535;
 
-    function Qw(ww, dw, xw, sw) {
+    function rm(mm, Hm, Um, dm, xm) {
+      for (; Um < mm;) Hm = Hm << 8 | tm(dm, xm), Um += 8;
       return {
-        c: ww = ww << 8 | pw(xw, sw),
-        lc: dw += 8
+        l: Hm >> (Um -= mm) & (1 << mm) - 1,
+        c: Hm,
+        lc: Um
       }
     }
 
-    function Rw(ww, dw, xw, sw, Kw, ow, vw, Ow, Ww) {
-      if (ww == dw) {
-        if (sw < 8) {
-          const ww = Qw(xw, sw, Kw, ow);
-          xw = ww.c, sw = ww.lc
+    function gm(mm, Hm, Um, dm) {
+      return {
+        c: mm = mm << 8 | tm(Um, dm),
+        lc: Hm += 8
+      }
+    }
+
+    function ym(mm, Hm, Um, dm, xm, Am, Dm, Bm, Pm) {
+      if (mm == Hm) {
+        if (dm < 8) {
+          const mm = gm(Um, dm, xm, Am);
+          Um = mm.c, dm = mm.lc
         }
-        let ww = xw >> (sw -= 8);
-        if (ww = new Uint8Array([ww])[0], Ow.value + ww > Ww) return null;
-        const dw = vw[Ow.value - 1];
-        for (; ww-- > 0;) vw[Ow.value++] = dw
+        let mm = Um >> (dm -= 8);
+        if (mm = new Uint8Array([mm])[0], Bm.value + mm > Pm) return null;
+        const Hm = Dm[Bm.value - 1];
+        for (; mm-- > 0;) Dm[Bm.value++] = Hm
       } else {
-        if (!(Ow.value < Ww)) return null;
-        vw[Ow.value++] = ww
+        if (!(Bm.value < Pm)) return null;
+        Dm[Bm.value++] = mm
       }
       return {
-        c: xw,
-        lc: sw
+        c: Um,
+        lc: dm
       }
     }
-    const zw = new Array(59);
+    const Em = new Array(59);
 
-    function ew(ww, dw, xw, sw, Kw, ow) {
-      const vw = dw;
-      let Ow = 0,
-        Ww = 0;
-      for (; sw <= Kw; sw++) {
-        if (vw.value - dw.value > xw) return;
-        let Sw = kw(6, Ow, Ww, ww, vw);
-        const Cw = Sw.l;
-        if (Ow = Sw.c, Ww = Sw.lc, ow[sw] = Cw, Cw == nw) {
-          if (vw.value - dw.value > xw) throw new Error("Error in HufUnpackEncTable");
-          Sw = kw(8, Ow, Ww, ww, vw);
-          let Cw = Sw.l + Vw;
-          if (Ow = Sw.c, Ww = Sw.lc, sw + Cw > Kw + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; Cw--;) ow[sw++] = 0;
-          sw--
-        } else if (Cw >= Mw) {
-          let ww = Cw - Mw + 2;
-          if (sw + ww > Kw + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; ww--;) ow[sw++] = 0;
-          sw--
+    function Vm(mm, Hm, Um, dm, xm, Am) {
+      const Dm = Hm;
+      let Bm = 0,
+        Pm = 0;
+      for (; dm <= xm; dm++) {
+        if (Dm.value - Hm.value > Um) return;
+        let Lm = rm(6, Bm, Pm, mm, Dm);
+        const Fm = Lm.l;
+        if (Bm = Lm.c, Pm = Lm.lc, Am[dm] = Fm, Fm == Nm) {
+          if (Dm.value - Hm.value > Um) throw new Error("Error in HufUnpackEncTable");
+          Lm = rm(8, Bm, Pm, mm, Dm);
+          let Fm = Lm.l + sm;
+          if (Bm = Lm.c, Pm = Lm.lc, dm + Fm > xm + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; Fm--;) Am[dm++] = 0;
+          dm--
+        } else if (Fm >= Im) {
+          let mm = Fm - Im + 2;
+          if (dm + mm > xm + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; mm--;) Am[dm++] = 0;
+          dm--
         }
-      }! function(ww) {
-        for (let xw = 0; xw <= 58; ++xw) zw[xw] = 0;
-        for (let xw = 0; xw < Dw; ++xw) zw[ww[xw]] += 1;
-        let dw = 0;
-        for (let xw = 58; xw > 0; --xw) {
-          const ww = dw + zw[xw] >> 1;
-          zw[xw] = dw, dw = ww
+      }! function(mm) {
+        for (let Um = 0; Um <= 58; ++Um) Em[Um] = 0;
+        for (let Um = 0; Um < km; ++Um) Em[mm[Um]] += 1;
+        let Hm = 0;
+        for (let Um = 58; Um > 0; --Um) {
+          const mm = Hm + Em[Um] >> 1;
+          Em[Um] = Hm, Hm = mm
         }
-        for (let xw = 0; xw < Dw; ++xw) {
-          const dw = ww[xw];
-          dw > 0 && (ww[xw] = dw | zw[dw]++ << 6)
+        for (let Um = 0; Um < km; ++Um) {
+          const Hm = mm[Um];
+          Hm > 0 && (mm[Um] = Hm | Em[Hm]++ << 6)
         }
-      }(ow)
+      }(Am)
     }
 
-    function Gw(ww) {
-      return 63 & ww
+    function Wm(mm) {
+      return 63 & mm
     }
 
-    function Fw(ww) {
-      return ww >> 6
+    function Om(mm) {
+      return mm >> 6
     }
 
-    function Zw(ww, dw, xw, sw, Kw, ow) {
-      const vw = xw.value,
-        Ow = Ew(dw, xw),
-        Ww = Ew(dw, xw);
-      xw.value += 4;
-      const Sw = Ew(dw, xw);
-      if (xw.value += 4, Ow < 0 || Ow >= Dw || Ww < 0 || Ww >= Dw) throw new Error("Wrong HUF_ENCSIZE");
-      const Cw = new Array(Dw),
-        Hw = new Array(Yw);
-      ! function(ww) {
-        for (let dw = 0; dw < Yw; dw++) ww[dw] = {}, ww[dw].len = 0, ww[dw].lit = 0, ww[dw].p = null
-      }(Hw);
-      if (ew(ww, xw, sw - (xw.value - vw), Ow, Ww, Cw), Sw > 8 * (sw - (xw.value - vw))) throw new Error("Wrong hufUncompress");
-      ! function(ww, dw, xw, sw) {
-        for (; dw <= xw; dw++) {
-          const xw = Fw(ww[dw]),
-            Kw = Gw(ww[dw]);
-          if (xw >> Kw) throw new Error("Invalid table entry");
-          if (Kw > mw) {
-            const ww = sw[xw >> Kw - mw];
-            if (ww.len) throw new Error("Invalid table entry");
-            if (ww.lit++, ww.p) {
-              const dw = ww.p;
-              ww.p = new Array(ww.lit);
-              for (let xw = 0; xw < ww.lit - 1; ++xw) ww.p[xw] = dw[xw]
-            } else ww.p = new Array(1);
-            ww.p[ww.lit - 1] = dw
-          } else if (Kw) {
-            let ww = 0;
-            for (let ow = 1 << mw - Kw; ow > 0; ow--) {
-              const ow = sw[(xw << mw - Kw) + ww];
-              if (ow.len || ow.p) throw new Error("Invalid table entry");
-              ow.len = Kw, ow.lit = dw, ww++
+    function fm(mm, Hm, Um, dm, xm, Am) {
+      const Dm = Um.value,
+        Bm = qm(Hm, Um),
+        Pm = qm(Hm, Um);
+      Um.value += 4;
+      const Lm = qm(Hm, Um);
+      if (Um.value += 4, Bm < 0 || Bm >= km || Pm < 0 || Pm >= km) throw new Error("Wrong HUF_ENCSIZE");
+      const Fm = new Array(km),
+        hm = new Array(Rm);
+      ! function(mm) {
+        for (let Hm = 0; Hm < Rm; Hm++) mm[Hm] = {}, mm[Hm].len = 0, mm[Hm].lit = 0, mm[Hm].p = null
+      }(hm);
+      if (Vm(mm, Um, dm - (Um.value - Dm), Bm, Pm, Fm), Lm > 8 * (dm - (Um.value - Dm))) throw new Error("Wrong hufUncompress");
+      ! function(mm, Hm, Um, dm) {
+        for (; Hm <= Um; Hm++) {
+          const Um = Om(mm[Hm]),
+            xm = Wm(mm[Hm]);
+          if (Um >> xm) throw new Error("Invalid table entry");
+          if (xm > am) {
+            const mm = dm[Um >> xm - am];
+            if (mm.len) throw new Error("Invalid table entry");
+            if (mm.lit++, mm.p) {
+              const Hm = mm.p;
+              mm.p = new Array(mm.lit);
+              for (let Um = 0; Um < mm.lit - 1; ++Um) mm.p[Um] = Hm[Um]
+            } else mm.p = new Array(1);
+            mm.p[mm.lit - 1] = Hm
+          } else if (xm) {
+            let mm = 0;
+            for (let Am = 1 << am - xm; Am > 0; Am--) {
+              const Am = dm[(Um << am - xm) + mm];
+              if (Am.len || Am.p) throw new Error("Invalid table entry");
+              Am.len = xm, Am.lit = Hm, mm++
             }
           }
         }
-      }(Cw, Ow, Ww, Hw),
-      function(ww, dw, xw, sw, Kw, ow, vw, Ow, Ww) {
-        let Sw = 0,
-          Cw = 0;
-        const Hw = vw,
-          bw = Math.trunc(sw.value + (Kw + 7) / 8);
-        for (; sw.value < bw;) {
-          let Kw = Qw(Sw, Cw, xw, sw);
-          for (Sw = Kw.c, Cw = Kw.lc; Cw >= mw;) {
-            const vw = dw[Sw >> Cw - mw & tw];
-            if (vw.len) {
-              Cw -= vw.len;
-              const ww = Rw(vw.lit, ow, Sw, Cw, xw, sw, Ow, Ww, Hw);
-              ww && (Sw = ww.c, Cw = ww.lc)
+      }(Fm, Bm, Pm, hm),
+      function(mm, Hm, Um, dm, xm, Am, Dm, Bm, Pm) {
+        let Lm = 0,
+          Fm = 0;
+        const hm = Dm,
+          bm = Math.trunc(dm.value + (xm + 7) / 8);
+        for (; dm.value < bm;) {
+          let xm = gm(Lm, Fm, Um, dm);
+          for (Lm = xm.c, Fm = xm.lc; Fm >= am;) {
+            const Dm = Hm[Lm >> Fm - am & lm];
+            if (Dm.len) {
+              Fm -= Dm.len;
+              const mm = ym(Dm.lit, Am, Lm, Fm, Um, dm, Bm, Pm, hm);
+              mm && (Lm = mm.c, Fm = mm.lc)
             } else {
-              if (!vw.p) throw new Error("hufDecode issues");
-              let dw;
-              for (dw = 0; dw < vw.lit; dw++) {
-                const mw = Gw(ww[vw.p[dw]]);
-                for (; Cw < mw && sw.value < bw;) Kw = Qw(Sw, Cw, xw, sw), Sw = Kw.c, Cw = Kw.lc;
-                if (Cw >= mw && Fw(ww[vw.p[dw]]) == (Sw >> Cw - mw & (1 << mw) - 1)) {
-                  Cw -= mw;
-                  const ww = Rw(vw.p[dw], ow, Sw, Cw, xw, sw, Ow, Ww, Hw);
-                  ww && (Sw = ww.c, Cw = ww.lc);
+              if (!Dm.p) throw new Error("hufDecode issues");
+              let Hm;
+              for (Hm = 0; Hm < Dm.lit; Hm++) {
+                const am = Wm(mm[Dm.p[Hm]]);
+                for (; Fm < am && dm.value < bm;) xm = gm(Lm, Fm, Um, dm), Lm = xm.c, Fm = xm.lc;
+                if (Fm >= am && Om(mm[Dm.p[Hm]]) == (Lm >> Fm - am & (1 << am) - 1)) {
+                  Fm -= am;
+                  const mm = ym(Dm.p[Hm], Am, Lm, Fm, Um, dm, Bm, Pm, hm);
+                  mm && (Lm = mm.c, Fm = mm.lc);
                   break
                 }
               }
-              if (dw == vw.lit) throw new Error("HufDecode issues")
+              if (Hm == Dm.lit) throw new Error("HufDecode issues")
             }
           }
         }
-        const Dw = 8 - Kw & 7;
-        for (Sw >>= Dw, Cw -= Dw; Cw > 0;) {
-          const ww = dw[Sw << mw - Cw & tw];
-          if (!ww.len) throw new Error("HufDecode issues");
+        const km = 8 - xm & 7;
+        for (Lm >>= km, Fm -= km; Fm > 0;) {
+          const mm = Hm[Lm << am - Fm & lm];
+          if (!mm.len) throw new Error("HufDecode issues");
           {
-            Cw -= ww.len;
-            const dw = Rw(ww.lit, ow, Sw, Cw, xw, sw, Ow, Ww, Hw);
-            dw && (Sw = dw.c, Cw = dw.lc)
+            Fm -= mm.len;
+            const Hm = ym(mm.lit, Am, Lm, Fm, Um, dm, Bm, Pm, hm);
+            Hm && (Lm = Hm.c, Fm = Hm.lc)
           }
         }
-      }(Cw, Hw, ww, xw, Sw, Ww, ow, Kw, {
+      }(Fm, hm, mm, Um, Lm, Pm, Am, xm, {
         value: 0
       })
     }
 
-    function Xw(ww) {
-      return 65535 & ww
+    function Gm(mm) {
+      return 65535 & mm
     }
 
-    function Bw(ww) {
-      const dw = Xw(ww);
-      return dw > 32767 ? dw - 65536 : dw
+    function wm(mm) {
+      const Hm = Gm(mm);
+      return Hm > 32767 ? Hm - 65536 : Hm
     }
 
-    function Lw(ww, dw) {
-      const xw = Bw(ww),
-        sw = Bw(dw),
-        Kw = xw + (1 & sw) + (sw >> 1);
+    function Ym(mm, Hm) {
+      const Um = wm(mm),
+        dm = wm(Hm),
+        xm = Um + (1 & dm) + (dm >> 1);
       return {
-        a: Kw,
-        b: Kw - sw
+        a: xm,
+        b: xm - dm
       }
     }
 
-    function gw(ww, dw) {
-      const xw = Xw(ww),
-        sw = Xw(dw),
-        Kw = xw - (sw >> 1) & lw;
+    function im(mm, Hm) {
+      const Um = Gm(mm),
+        dm = Gm(Hm),
+        xm = Um - (dm >> 1) & Sm;
       return {
-        a: sw + Kw - rw & lw,
-        b: Kw
+        a: dm + xm - em & Sm,
+        b: xm
       }
     }
 
-    function wd(ww, dw, xw, sw, Kw, ow, vw) {
-      const Ow = vw < 16384,
-        Ww = xw > Kw ? Kw : xw;
-      let Sw, Cw, Hw = 1;
-      for (; Hw <= Ww;) Hw <<= 1;
-      for (Hw >>= 1, Sw = Hw, Hw >>= 1; Hw >= 1;) {
-        Cw = 0;
-        const vw = Cw + ow * (Kw - Sw),
-          Ww = ow * Hw,
-          bw = ow * Sw,
-          mw = sw * Hw,
-          Dw = sw * Sw;
-        let Yw, tw, Mw, nw;
-        for (; Cw <= vw; Cw += bw) {
-          let Kw = Cw;
-          const ow = Cw + sw * (xw - Sw);
-          for (; Kw <= ow; Kw += Dw) {
-            const xw = Kw + mw,
-              sw = Kw + Ww,
-              ow = sw + mw;
-            if (Ow) {
-              let vw = Lw(ww[Kw + dw], ww[sw + dw]);
-              Yw = vw.a, Mw = vw.b, vw = Lw(ww[xw + dw], ww[ow + dw]), tw = vw.a, nw = vw.b, vw = Lw(Yw, tw), ww[Kw + dw] = vw.a, ww[xw + dw] = vw.b, vw = Lw(Mw, nw), ww[sw + dw] = vw.a, ww[ow + dw] = vw.b
+    function mH(mm, Hm, Um, dm, xm, Am, Dm) {
+      const Bm = Dm < 16384,
+        Pm = Um > xm ? xm : Um;
+      let Lm, Fm, hm = 1;
+      for (; hm <= Pm;) hm <<= 1;
+      for (hm >>= 1, Lm = hm, hm >>= 1; hm >= 1;) {
+        Fm = 0;
+        const Dm = Fm + Am * (xm - Lm),
+          Pm = Am * hm,
+          bm = Am * Lm,
+          am = dm * hm,
+          km = dm * Lm;
+        let Rm, lm, Im, Nm;
+        for (; Fm <= Dm; Fm += bm) {
+          let xm = Fm;
+          const Am = Fm + dm * (Um - Lm);
+          for (; xm <= Am; xm += km) {
+            const Um = xm + am,
+              dm = xm + Pm,
+              Am = dm + am;
+            if (Bm) {
+              let Dm = Ym(mm[xm + Hm], mm[dm + Hm]);
+              Rm = Dm.a, Im = Dm.b, Dm = Ym(mm[Um + Hm], mm[Am + Hm]), lm = Dm.a, Nm = Dm.b, Dm = Ym(Rm, lm), mm[xm + Hm] = Dm.a, mm[Um + Hm] = Dm.b, Dm = Ym(Im, Nm), mm[dm + Hm] = Dm.a, mm[Am + Hm] = Dm.b
             } else {
-              let vw = gw(ww[Kw + dw], ww[sw + dw]);
-              Yw = vw.a, Mw = vw.b, vw = gw(ww[xw + dw], ww[ow + dw]), tw = vw.a, nw = vw.b, vw = gw(Yw, tw), ww[Kw + dw] = vw.a, ww[xw + dw] = vw.b, vw = gw(Mw, nw), ww[sw + dw] = vw.a, ww[ow + dw] = vw.b
+              let Dm = im(mm[xm + Hm], mm[dm + Hm]);
+              Rm = Dm.a, Im = Dm.b, Dm = im(mm[Um + Hm], mm[Am + Hm]), lm = Dm.a, Nm = Dm.b, Dm = im(Rm, lm), mm[xm + Hm] = Dm.a, mm[Um + Hm] = Dm.b, Dm = im(Im, Nm), mm[dm + Hm] = Dm.a, mm[Am + Hm] = Dm.b
             }
           }
-          if (xw & Hw) {
-            const xw = Kw + Ww;
-            let sw;
-            sw = Ow ? Lw(ww[Kw + dw], ww[xw + dw]) : gw(ww[Kw + dw], ww[xw + dw]), Yw = sw.a, ww[xw + dw] = sw.b, ww[Kw + dw] = Yw
+          if (Um & hm) {
+            const Um = xm + Pm;
+            let dm;
+            dm = Bm ? Ym(mm[xm + Hm], mm[Um + Hm]) : im(mm[xm + Hm], mm[Um + Hm]), Rm = dm.a, mm[Um + Hm] = dm.b, mm[xm + Hm] = Rm
           }
         }
-        if (Kw & Hw) {
-          let Kw = Cw;
-          const ow = Cw + sw * (xw - Sw);
-          for (; Kw <= ow; Kw += Dw) {
-            const xw = Kw + mw;
-            let sw;
-            sw = Ow ? Lw(ww[Kw + dw], ww[xw + dw]) : gw(ww[Kw + dw], ww[xw + dw]), Yw = sw.a, ww[xw + dw] = sw.b, ww[Kw + dw] = Yw
+        if (xm & hm) {
+          let xm = Fm;
+          const Am = Fm + dm * (Um - Lm);
+          for (; xm <= Am; xm += km) {
+            const Um = xm + am;
+            let dm;
+            dm = Bm ? Ym(mm[xm + Hm], mm[Um + Hm]) : im(mm[xm + Hm], mm[Um + Hm]), Rm = dm.a, mm[Um + Hm] = dm.b, mm[xm + Hm] = Rm
           }
         }
-        Sw = Hw, Hw >>= 1
+        Lm = hm, hm >>= 1
       }
-      return Cw
+      return Fm
     }
 
-    function dd(ww) {
-      return new DataView(ww.array.buffer, ww.offset.value, ww.size)
+    function HH(mm) {
+      return new DataView(mm.array.buffer, mm.offset.value, mm.size)
     }
 
-    function xd(ww) {
-      const dw = ww.viewer.buffer.slice(ww.offset.value, ww.offset.value + ww.size),
-        xw = new Uint8Array(function(ww) {
-          let dw = ww.byteLength;
-          const xw = [];
-          let sw = 0;
-          const Kw = new DataView(ww);
-          for (; dw > 0;) {
-            const ww = Kw.getInt8(sw++);
-            if (ww < 0) {
-              const ow = -ww;
-              dw -= ow + 1;
-              for (let ww = 0; ww < ow; ww++) xw.push(Kw.getUint8(sw++))
+    function UH(mm) {
+      const Hm = mm.viewer.buffer.slice(mm.offset.value, mm.offset.value + mm.size),
+        Um = new Uint8Array(function(mm) {
+          let Hm = mm.byteLength;
+          const Um = [];
+          let dm = 0;
+          const xm = new DataView(mm);
+          for (; Hm > 0;) {
+            const mm = xm.getInt8(dm++);
+            if (mm < 0) {
+              const Am = -mm;
+              Hm -= Am + 1;
+              for (let mm = 0; mm < Am; mm++) Um.push(xm.getUint8(dm++))
             } else {
-              const ow = ww;
-              dw -= 2;
-              const vw = Kw.getUint8(sw++);
-              for (let ww = 0; ww < ow + 1; ww++) xw.push(vw)
+              const Am = mm;
+              Hm -= 2;
+              const Dm = xm.getUint8(dm++);
+              for (let mm = 0; mm < Am + 1; mm++) Um.push(Dm)
             }
           }
-          return xw
-        }(dw)),
-        sw = new Uint8Array(xw.length);
-      return jw(xw), hw(xw, sw), new DataView(sw.buffer)
+          return Um
+        }(Hm)),
+        dm = new Uint8Array(Um.length);
+      return zm(Um), Jm(Um, dm), new DataView(dm.buffer)
     }
 
-    function sd(ww) {
-      const dw = ww.array.slice(ww.offset.value, ww.offset.value + ww.size),
-        xw = fflate.unzlibSync(dw),
-        sw = new Uint8Array(xw.length);
-      return jw(xw), hw(xw, sw), new DataView(sw.buffer)
+    function dH(mm) {
+      const Hm = mm.array.slice(mm.offset.value, mm.offset.value + mm.size),
+        Um = fflate.unzlibSync(Hm),
+        dm = new Uint8Array(Um.length);
+      return zm(Um), Jm(Um, dm), new DataView(dm.buffer)
     }
 
-    function Kd(ww) {
-      const dw = ww.array.slice(ww.offset.value, ww.offset.value + ww.size),
-        xw = fflate.unzlibSync(dw),
-        sw = ww.lines * ww.channels * ww.width,
-        Kw = 1 == ww.type ? new Uint16Array(sw) : new Uint32Array(sw);
-      let ow = 0,
-        vw = 0;
-      const Ow = new Array(4);
-      for (let Ww = 0; Ww < ww.lines; Ww++)
-        for (let dw = 0; dw < ww.channels; dw++) {
-          let dw = 0;
-          switch (ww.type) {
+    function xH(mm) {
+      const Hm = mm.array.slice(mm.offset.value, mm.offset.value + mm.size),
+        Um = fflate.unzlibSync(Hm),
+        dm = mm.lines * mm.channels * mm.width,
+        xm = 1 == mm.type ? new Uint16Array(dm) : new Uint32Array(dm);
+      let Am = 0,
+        Dm = 0;
+      const Bm = new Array(4);
+      for (let Pm = 0; Pm < mm.lines; Pm++)
+        for (let Hm = 0; Hm < mm.channels; Hm++) {
+          let Hm = 0;
+          switch (mm.type) {
             case 1:
-              Ow[0] = ow, Ow[1] = Ow[0] + ww.width, ow = Ow[1] + ww.width;
-              for (let sw = 0; sw < ww.width; ++sw) {
-                dw += xw[Ow[0]++] << 8 | xw[Ow[1]++], Kw[vw] = dw, vw++
+              Bm[0] = Am, Bm[1] = Bm[0] + mm.width, Am = Bm[1] + mm.width;
+              for (let dm = 0; dm < mm.width; ++dm) {
+                Hm += Um[Bm[0]++] << 8 | Um[Bm[1]++], xm[Dm] = Hm, Dm++
               }
               break;
             case 2:
-              Ow[0] = ow, Ow[1] = Ow[0] + ww.width, Ow[2] = Ow[1] + ww.width, ow = Ow[2] + ww.width;
-              for (let sw = 0; sw < ww.width; ++sw) {
-                dw += xw[Ow[0]++] << 24 | xw[Ow[1]++] << 16 | xw[Ow[2]++] << 8, Kw[vw] = dw, vw++
+              Bm[0] = Am, Bm[1] = Bm[0] + mm.width, Bm[2] = Bm[1] + mm.width, Am = Bm[2] + mm.width;
+              for (let dm = 0; dm < mm.width; ++dm) {
+                Hm += Um[Bm[0]++] << 24 | Um[Bm[1]++] << 16 | Um[Bm[2]++] << 8, xm[Dm] = Hm, Dm++
               }
           }
         }
-      return new DataView(Kw.buffer)
+      return new DataView(xm.buffer)
     }
 
-    function od(ww) {
-      const dw = ww.viewer,
-        xw = {
-          value: ww.offset.value
+    function AH(mm) {
+      const Hm = mm.viewer,
+        Um = {
+          value: mm.offset.value
         },
-        sw = new Uint16Array(ww.width * ww.scanlineBlockSize * (ww.channels * ww.type)),
-        Kw = new Uint8Array(bw);
-      let ow = 0;
-      const vw = new Array(ww.channels);
-      for (let Sw = 0; Sw < ww.channels; Sw++) vw[Sw] = {}, vw[Sw].start = ow, vw[Sw].end = vw[Sw].start, vw[Sw].nx = ww.width, vw[Sw].ny = ww.lines, vw[Sw].size = ww.type, ow += vw[Sw].nx * vw[Sw].ny * vw[Sw].size;
-      const Ow = Jw(dw, xw),
-        Ww = Jw(dw, xw);
-      if (Ww >= bw) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
-      if (Ow <= Ww)
-        for (let Sw = 0; Sw < Ww - Ow + 1; Sw++) Kw[Sw + Ow] = fw(dw, xw);
-      const Cw = new Uint16Array(Hw),
-        mw = function(ww, dw) {
-          let xw = 0;
-          for (let Kw = 0; Kw < Hw; ++Kw)(0 == Kw || ww[Kw >> 3] & 1 << (7 & Kw)) && (dw[xw++] = Kw);
-          const sw = xw - 1;
-          for (; xw < Hw;) dw[xw++] = 0;
-          return sw
-        }(Kw, Cw),
-        Dw = Ew(dw, xw);
-      Zw(ww.array, dw, xw, Dw, sw, ow);
-      for (let Sw = 0; Sw < ww.channels; ++Sw) {
-        const ww = vw[Sw];
-        for (let dw = 0; dw < vw[Sw].size; ++dw) wd(sw, ww.start + dw, ww.nx, ww.size, ww.ny, ww.nx * ww.size, mw)
-      }! function(ww, dw, xw) {
-        for (let sw = 0; sw < xw; ++sw) dw[sw] = ww[dw[sw]]
-      }(Cw, sw, ow);
-      let Yw = 0;
-      const tw = new Uint8Array(sw.buffer.byteLength);
-      for (let Hw = 0; Hw < ww.lines; Hw++)
-        for (let dw = 0; dw < ww.channels; dw++) {
-          const ww = vw[dw],
-            xw = ww.nx * ww.size,
-            Kw = new Uint8Array(sw.buffer, ww.end * Sw, xw * Sw);
-          tw.set(Kw, Yw), Yw += xw * Sw, ww.end += xw
+        dm = new Uint16Array(mm.width * mm.scanlineBlockSize * (mm.channels * mm.type)),
+        xm = new Uint8Array(bm);
+      let Am = 0;
+      const Dm = new Array(mm.channels);
+      for (let Lm = 0; Lm < mm.channels; Lm++) Dm[Lm] = {}, Dm[Lm].start = Am, Dm[Lm].end = Dm[Lm].start, Dm[Lm].nx = mm.width, Dm[Lm].ny = mm.lines, Dm[Lm].size = mm.type, Am += Dm[Lm].nx * Dm[Lm].ny * Dm[Lm].size;
+      const Bm = Xm(Hm, Um),
+        Pm = Xm(Hm, Um);
+      if (Pm >= bm) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
+      if (Bm <= Pm)
+        for (let Lm = 0; Lm < Pm - Bm + 1; Lm++) xm[Lm + Bm] = cm(Hm, Um);
+      const Fm = new Uint16Array(hm),
+        am = function(mm, Hm) {
+          let Um = 0;
+          for (let xm = 0; xm < hm; ++xm)(0 == xm || mm[xm >> 3] & 1 << (7 & xm)) && (Hm[Um++] = xm);
+          const dm = Um - 1;
+          for (; Um < hm;) Hm[Um++] = 0;
+          return dm
+        }(xm, Fm),
+        km = qm(Hm, Um);
+      fm(mm.array, Hm, Um, km, dm, Am);
+      for (let Lm = 0; Lm < mm.channels; ++Lm) {
+        const mm = Dm[Lm];
+        for (let Hm = 0; Hm < Dm[Lm].size; ++Hm) mH(dm, mm.start + Hm, mm.nx, mm.size, mm.ny, mm.nx * mm.size, am)
+      }! function(mm, Hm, Um) {
+        for (let dm = 0; dm < Um; ++dm) Hm[dm] = mm[Hm[dm]]
+      }(Fm, dm, Am);
+      let Rm = 0;
+      const lm = new Uint8Array(dm.buffer.byteLength);
+      for (let hm = 0; hm < mm.lines; hm++)
+        for (let Hm = 0; Hm < mm.channels; Hm++) {
+          const mm = Dm[Hm],
+            Um = mm.nx * mm.size,
+            xm = new Uint8Array(dm.buffer, mm.end * Lm, Um * Lm);
+          lm.set(xm, Rm), Rm += Um * Lm, mm.end += Um
         }
-      return new DataView(tw.buffer)
+      return new DataView(lm.buffer)
     }
-    var vd, Od = xw(44048);
-    ! function(ww) {
-      ww[ww.Float = 0] = "Float", ww[ww.HalfFloat = 1] = "HalfFloat"
-    }(vd || (vd = {}));
-    class Wd {}
-    async function Sd(ww, dw, xw, sw) {
-      const Kw = {
+    var DH, BH = Um(44330);
+    ! function(mm) {
+      mm[mm.Float = 0] = "Float", mm[mm.HalfFloat = 1] = "HalfFloat"
+    }(DH || (DH = {}));
+    class PH {}
+    async function LH(mm, Hm, Um, dm) {
+      const xm = {
         size: 0,
-        viewer: dw,
-        array: new Uint8Array(dw.buffer),
-        offset: xw,
-        width: ww.dataWindow.xMax - ww.dataWindow.xMin + 1,
-        height: ww.dataWindow.yMax - ww.dataWindow.yMin + 1,
-        channels: ww.channels.length,
+        viewer: Hm,
+        array: new Uint8Array(Hm.buffer),
+        offset: Um,
+        width: mm.dataWindow.xMax - mm.dataWindow.xMin + 1,
+        height: mm.dataWindow.yMax - mm.dataWindow.yMin + 1,
+        channels: mm.channels.length,
         channelLineOffsets: {},
         scanOrder: () => 0,
         bytesPerLine: 0,
@@ -595,174 +595,174 @@ export const modules = {
         linearSpace: !1,
         textureType: 0
       };
-      switch (ww.compression) {
-        case Iw.NO_COMPRESSION:
-          Kw.lines = 1, Kw.uncompress = dd;
+      switch (mm.compression) {
+        case pm.NO_COMPRESSION:
+          xm.lines = 1, xm.uncompress = HH;
           break;
-        case Iw.RLE_COMPRESSION:
-          Kw.lines = 1, Kw.uncompress = xd;
+        case pm.RLE_COMPRESSION:
+          xm.lines = 1, xm.uncompress = UH;
           break;
-        case Iw.ZIPS_COMPRESSION:
-          Kw.lines = 1, Kw.uncompress = sd, await Od.d.LoadScriptAsync(Wd.FFLATEUrl);
+        case pm.ZIPS_COMPRESSION:
+          xm.lines = 1, xm.uncompress = dH, await BH.g.LoadScriptAsync(PH.FFLATEUrl);
           break;
-        case Iw.ZIP_COMPRESSION:
-          Kw.lines = 16, Kw.uncompress = sd, await Od.d.LoadScriptAsync(Wd.FFLATEUrl);
+        case pm.ZIP_COMPRESSION:
+          xm.lines = 16, xm.uncompress = dH, await BH.g.LoadScriptAsync(PH.FFLATEUrl);
           break;
-        case Iw.PIZ_COMPRESSION:
-          Kw.lines = 32, Kw.uncompress = od;
+        case pm.PIZ_COMPRESSION:
+          xm.lines = 32, xm.uncompress = AH;
           break;
-        case Iw.PXR24_COMPRESSION:
-          Kw.lines = 16, Kw.uncompress = Kd, await Od.d.LoadScriptAsync(Wd.FFLATEUrl);
+        case pm.PXR24_COMPRESSION:
+          xm.lines = 16, xm.uncompress = xH, await BH.g.LoadScriptAsync(PH.FFLATEUrl);
           break;
         default:
-          throw new Error(Iw[ww.compression] + " is unsupported")
+          throw new Error(pm[mm.compression] + " is unsupported")
       }
-      Kw.scanlineBlockSize = Kw.lines;
-      const ow = {};
-      for (const Ow of ww.channels) switch (Ow.name) {
+      xm.scanlineBlockSize = xm.lines;
+      const Am = {};
+      for (const Bm of mm.channels) switch (Bm.name) {
         case "R":
         case "G":
         case "B":
         case "A":
         case "Y":
-          ow[Ow.name] = !0, Kw.type = Ow.pixelType
+          Am[Bm.name] = !0, xm.type = Bm.pixelType
       }
-      let vw = !1;
-      if (ow.R && ow.G && ow.B && ow.A) Kw.outputChannels = 4, Kw.decodeChannels = {
+      let Dm = !1;
+      if (Am.R && Am.G && Am.B && Am.A) xm.outputChannels = 4, xm.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (ow.R && ow.G && ow.B) vw = !0, Kw.outputChannels = 4, Kw.decodeChannels = {
+      else if (Am.R && Am.G && Am.B) Dm = !0, xm.outputChannels = 4, xm.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (ow.R && ow.G) Kw.outputChannels = 2, Kw.decodeChannels = {
+      else if (Am.R && Am.G) xm.outputChannels = 2, xm.decodeChannels = {
         R: 0,
         G: 1
       };
-      else if (ow.R) Kw.outputChannels = 1, Kw.decodeChannels = {
+      else if (Am.R) xm.outputChannels = 1, xm.decodeChannels = {
         R: 0
       };
       else {
-        if (!ow.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
-        Kw.outputChannels = 1, Kw.decodeChannels = {
+        if (!Am.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
+        xm.outputChannels = 1, xm.decodeChannels = {
           Y: 0
         }
       }
-      if (1 === Kw.type) switch (sw) {
-        case vd.Float:
-          Kw.getter = iw, Kw.inputSize = Sw;
+      if (1 === xm.type) switch (dm) {
+        case DH.Float:
+          xm.getter = Cm, xm.inputSize = Lm;
           break;
-        case vd.HalfFloat:
-          Kw.getter = Jw, Kw.inputSize = Sw
+        case DH.HalfFloat:
+          xm.getter = Xm, xm.inputSize = Lm
       } else {
-        if (2 !== Kw.type) throw new Error("Unsupported pixelType " + Kw.type + " for " + ww.compression);
-        switch (sw) {
-          case vd.Float:
-            Kw.getter = Uw, Kw.inputSize = Ow;
+        if (2 !== xm.type) throw new Error("Unsupported pixelType " + xm.type + " for " + mm.compression);
+        switch (dm) {
+          case DH.Float:
+            xm.getter = Zm, xm.inputSize = Bm;
             break;
-          case vd.HalfFloat:
-            Kw.getter = aw, Kw.inputSize = Ow
+          case DH.HalfFloat:
+            xm.getter = nm, xm.inputSize = Bm
         }
       }
-      Kw.blockCount = Kw.height / Kw.scanlineBlockSize;
-      for (let Ow = 0; Ow < Kw.blockCount; Ow++) Tw(dw, xw);
-      const Ww = Kw.width * Kw.height * Kw.outputChannels;
-      switch (sw) {
-        case vd.Float:
-          Kw.byteArray = new Float32Array(Ww), Kw.textureType = 1, vw && Kw.byteArray.fill(1, 0, Ww);
+      xm.blockCount = xm.height / xm.scanlineBlockSize;
+      for (let Bm = 0; Bm < xm.blockCount; Bm++) jm(Hm, Um);
+      const Pm = xm.width * xm.height * xm.outputChannels;
+      switch (dm) {
+        case DH.Float:
+          xm.byteArray = new Float32Array(Pm), xm.textureType = 1, Dm && xm.byteArray.fill(1, 0, Pm);
           break;
-        case vd.HalfFloat:
-          Kw.byteArray = new Uint16Array(Ww), Kw.textureType = 2, vw && Kw.byteArray.fill(15360, 0, Ww);
+        case DH.HalfFloat:
+          xm.byteArray = new Uint16Array(Pm), xm.textureType = 2, Dm && xm.byteArray.fill(15360, 0, Pm);
           break;
         default:
-          throw new Error("Unsupported type: " + sw)
+          throw new Error("Unsupported type: " + dm)
       }
-      let Cw = 0;
-      for (const Ow of ww.channels) void 0 !== Kw.decodeChannels[Ow.name] && (Kw.channelLineOffsets[Ow.name] = Cw * Kw.width), Cw += 2 * Ow.pixelType;
-      return Kw.bytesPerLine = Kw.width * Cw, Kw.outLineWidth = Kw.width * Kw.outputChannels, "INCREASING_Y" === ww.lineOrder ? Kw.scanOrder = ww => ww : Kw.scanOrder = ww => Kw.height - 1 - ww, 4 == Kw.outputChannels ? (Kw.format = 5, Kw.linearSpace = !0) : (Kw.format = 6, Kw.linearSpace = !1), Kw
+      let Fm = 0;
+      for (const Bm of mm.channels) void 0 !== xm.decodeChannels[Bm.name] && (xm.channelLineOffsets[Bm.name] = Fm * xm.width), Fm += 2 * Bm.pixelType;
+      return xm.bytesPerLine = xm.width * Fm, xm.outLineWidth = xm.width * xm.outputChannels, "INCREASING_Y" === mm.lineOrder ? xm.scanOrder = mm => mm : xm.scanOrder = mm => xm.height - 1 - mm, 4 == xm.outputChannels ? (xm.format = 5, xm.linearSpace = !0) : (xm.format = 6, xm.linearSpace = !1), xm
     }
 
-    function Cd(ww, dw, xw, sw) {
-      const Kw = {
+    function FH(mm, Hm, Um, dm) {
+      const xm = {
         value: 0
       };
-      for (let ow = 0; ow < ww.height / ww.scanlineBlockSize; ow++) {
-        const vw = yw(xw, sw) - dw.dataWindow.yMin;
-        ww.size = Ew(xw, sw), ww.lines = vw + ww.scanlineBlockSize > ww.height ? ww.height - vw : ww.scanlineBlockSize;
-        const Ow = ww.size < ww.lines * ww.bytesPerLine && ww.uncompress ? ww.uncompress(ww) : dd(ww);
-        sw.value += ww.size;
-        for (let xw = 0; xw < ww.scanlineBlockSize; xw++) {
-          const sw = ow * ww.scanlineBlockSize,
-            vw = xw + ww.scanOrder(sw);
-          if (vw >= ww.height) continue;
-          const Ww = xw * ww.bytesPerLine,
-            Sw = (ww.height - 1 - vw) * ww.outLineWidth;
-          for (let xw = 0; xw < ww.channels; xw++) {
-            const sw = dw.channels[xw].name,
-              ow = ww.channelLineOffsets[sw],
-              vw = ww.decodeChannels[sw];
-            if (void 0 !== vw) {
-              Kw.value = Ww + ow;
-              for (let dw = 0; dw < ww.width; dw++) {
-                const xw = Sw + dw * ww.outputChannels + vw;
-                ww.byteArray && (ww.byteArray[xw] = ww.getter(Ow, Kw))
+      for (let Am = 0; Am < mm.height / mm.scanlineBlockSize; Am++) {
+        const Dm = Qm(Um, dm) - Hm.dataWindow.yMin;
+        mm.size = qm(Um, dm), mm.lines = Dm + mm.scanlineBlockSize > mm.height ? mm.height - Dm : mm.scanlineBlockSize;
+        const Bm = mm.size < mm.lines * mm.bytesPerLine && mm.uncompress ? mm.uncompress(mm) : HH(mm);
+        dm.value += mm.size;
+        for (let Um = 0; Um < mm.scanlineBlockSize; Um++) {
+          const dm = Am * mm.scanlineBlockSize,
+            Dm = Um + mm.scanOrder(dm);
+          if (Dm >= mm.height) continue;
+          const Pm = Um * mm.bytesPerLine,
+            Lm = (mm.height - 1 - Dm) * mm.outLineWidth;
+          for (let Um = 0; Um < mm.channels; Um++) {
+            const dm = Hm.channels[Um].name,
+              Am = mm.channelLineOffsets[dm],
+              Dm = mm.decodeChannels[dm];
+            if (void 0 !== Dm) {
+              xm.value = Pm + Am;
+              for (let Hm = 0; Hm < mm.width; Hm++) {
+                const Um = Lm + Hm * mm.outputChannels + Dm;
+                mm.byteArray && (mm.byteArray[Um] = mm.getter(Bm, xm))
               }
             }
           }
         }
       }
     }
-    Wd.DefaultOutputType = vd.HalfFloat, Wd.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
-    class Hd {
+    PH.DefaultOutputType = DH.HalfFloat, PH.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
+    class hH {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(ww, dw, xw, sw, Kw) {
+      loadCubeData(mm, Hm, Um, dm, xm) {
         throw ".exr not supported in Cube."
       }
-      loadData(ww, dw, xw) {
-        const Kw = new DataView(ww.buffer),
-          ow = {
+      loadData(mm, Hm, Um) {
+        const xm = new DataView(mm.buffer),
+          Am = {
             value: 0
           },
-          vw = uw(Kw, ow);
-        Sd(vw, Kw, ow, Wd.DefaultOutputType).then((ww => {
-          Cd(ww, vw, Kw, ow);
-          const sw = vw.dataWindow.xMax - vw.dataWindow.xMin + 1,
-            Ow = vw.dataWindow.yMax - vw.dataWindow.yMin + 1;
-          xw(sw, Ow, dw.generateMipMaps, !1, (() => {
-            const xw = dw.RY();
-            dw.format = vw.format, dw.type = ww.textureType, dw.invertY = !1, dw._gammaSpace = !vw.linearSpace, ww.byteArray && xw._uploadDataToTextureDirectly(dw, ww.byteArray, 0, 0, void 0, !0)
+          Dm = Tm(xm, Am);
+        LH(Dm, xm, Am, PH.DefaultOutputType).then((mm => {
+          FH(mm, Dm, xm, Am);
+          const dm = Dm.dataWindow.xMax - Dm.dataWindow.xMin + 1,
+            Bm = Dm.dataWindow.yMax - Dm.dataWindow.yMin + 1;
+          Um(dm, Bm, Hm.generateMipMaps, !1, (() => {
+            const Um = Hm.JR();
+            Hm.format = Dm.format, Hm.type = mm.textureType, Hm.invertY = !1, Hm._gammaSpace = !Dm.linearSpace, mm.byteArray && Um._uploadDataToTextureDirectly(Hm, mm.byteArray, 0, 0, void 0, !0)
           }))
-        })).catch((ww => {
-          sw.d.Error("Failed to load EXR texture: ", ww)
+        })).catch((mm => {
+          dm.c.Error("Failed to load EXR texture: ", mm)
         }))
       }
     }
-    async function bd(ww) {
-      const dw = new DataView(ww),
-        xw = {
+    async function bH(mm) {
+      const Hm = new DataView(mm),
+        Um = {
           value: 0
         },
-        Kw = uw(dw, xw);
+        xm = Tm(Hm, Um);
       try {
-        const ww = await Sd(Kw, dw, xw, vd.Float);
-        return Cd(ww, Kw, dw, xw), ww.byteArray ? {
-          width: Kw.dataWindow.xMax - Kw.dataWindow.xMin + 1,
-          height: Kw.dataWindow.yMax - Kw.dataWindow.yMin + 1,
-          data: new Float32Array(ww.byteArray)
-        } : (sw.d.Error("Failed to decode EXR data: No byte array available."), {
+        const mm = await LH(xm, Hm, Um, DH.Float);
+        return FH(mm, xm, Hm, Um), mm.byteArray ? {
+          width: xm.dataWindow.xMax - xm.dataWindow.xMin + 1,
+          height: xm.dataWindow.yMax - xm.dataWindow.yMin + 1,
+          data: new Float32Array(mm.byteArray)
+        } : (dm.c.Error("Failed to decode EXR data: No byte array available."), {
           width: 0,
           height: 0,
           data: null
         })
-      } catch (ow) {
-        sw.d.Error("Failed to load EXR data: ", ow)
+      } catch (Am) {
+        dm.c.Error("Failed to load EXR data: ", Am)
       }
       return {
         width: 0,
@@ -773,4 +773,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

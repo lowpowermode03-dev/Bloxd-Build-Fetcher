@@ -1,11 +1,11 @@
 export const id = 24;
 export const ids = [24];
 export const modules = {
-  66131: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      default: () => sd
+  66540: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      default: () => dH
     });
-    const sw = {
+    const dm = {
       trader: {
         name: "Lucky Trader",
         shopTab: "Lucky Blocks"
@@ -15,280 +15,280 @@ export const modules = {
         shopTab: "Team Upgrades"
       }
     };
-    var Kw = xw(66),
-      ow = xw(65670),
-      vw = xw(161);
-    const Ow = ["Basic", "Rare", "Super"];
+    var xm = Um(50),
+      Am = Um(66106),
+      Dm = Um(151);
+    const Bm = ["Basic", "Rare", "Super"];
 
-    function Ww(ww, dw) {
-      return `${"Basic"===dw?"":`${dw} `}${"Simple"===ww?"":`${ww} `}Lucky Block`
+    function Pm(mm, Hm) {
+      return `${"Basic"===Hm?"":`${Hm} `}${"Simple"===mm?"":`${mm} `}Lucky Block`
     }
-    const Sw = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((ww => Ow.map((dw => [Ww(ww, dw), {
-      category: ww,
-      rarity: dw
+    const Lm = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((mm => Bm.map((Hm => [Pm(mm, Hm), {
+      category: mm,
+      rarity: Hm
     }])))));
-    Sw.keys();
+    Lm.keys();
 
-    function Cw(ww) {
-      return Sw.get(ww)
+    function Fm(mm) {
+      return Lm.get(mm)
     }
-    const Hw = "Obsidian",
-      bw = ["Cobweb"],
-      mw = [...["Red", "Blue", "Green", "Yellow"].map((ww => `${(0,vw.L)(ww)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", Hw, ...bw];
+    const hm = "Obsidian",
+      bm = ["Cobweb"],
+      am = [...["Red", "Blue", "Green", "Yellow"].map((mm => `${(0,Dm.A)(mm)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", hm, ...bm];
 
-    function Dw(ww) {
-      return mw.includes(ww)
+    function km(mm) {
+      return am.includes(mm)
     }
-    var Yw = xw(476);
+    var Rm = Um(469);
 
-    function tw(ww, dw) {
-      const xw = Cw(ww);
-      if (xw) {
-        const ww = Cw(dw);
-        if (!ww) return;
-        const sw = Ow.length - 1 - Ow.indexOf(ww.rarity);
-        return (ww.category === xw.category ? 0 : 1) * Ow.length + sw
+    function lm(mm, Hm) {
+      const Um = Fm(mm);
+      if (Um) {
+        const mm = Fm(Hm);
+        if (!mm) return;
+        const dm = Bm.length - 1 - Bm.indexOf(mm.rarity);
+        return (mm.category === Um.category ? 0 : 1) * Bm.length + dm
       }
-      if (!Dw(ww)) return;
-      if (dw === ww) return 0;
-      const sw = ww => Dw(ww) && !bw.includes(ww) && ww !== Hw;
-      return sw(ww) && sw(dw) ? 1 : void 0
+      if (!km(mm)) return;
+      if (Hm === mm) return 0;
+      const dm = mm => km(mm) && !bm.includes(mm) && mm !== hm;
+      return dm(mm) && dm(Hm) ? 1 : void 0
     }
-    const Mw = [...Array.from({
-      length: Yw.o - Yw.m
-    }, ((ww, dw) => Yw.m + dw)), ...Array.from({
-      length: Yw.m
-    }, ((ww, dw) => dw))];
-    class nw {
-      constructor(ww) {
-        this.inventory = ww, this.pending = new Map
+    const Im = [...Array.from({
+      length: Rm.q - Rm.m
+    }, ((mm, Hm) => Rm.m + Hm)), ...Array.from({
+      length: Rm.m
+    }, ((mm, Hm) => Hm))];
+    class Nm {
+      constructor(mm) {
+        this.inventory = mm, this.pending = new Map
       }
-      onPlace(ww) {
-        var dw;
-        const xw = this.inventory.selectedSlot(),
-          sw = this.inventory.itemAt(xw);
-        (null === sw || void 0 === sw ? void 0 : sw.name) === ww && (null !== (dw = sw.amount) && void 0 !== dw ? dw : 1) <= 1 && Vw(ww) && this.pending.set(xw, ww)
+      onPlace(mm) {
+        var Hm;
+        const Um = this.inventory.selectedSlot(),
+          dm = this.inventory.itemAt(Um);
+        (null === dm || void 0 === dm ? void 0 : dm.name) === mm && (null !== (Hm = dm.amount) && void 0 !== Hm ? Hm : 1) <= 1 && sm(mm) && this.pending.set(Um, mm)
       }
-      onDrop(ww, dw) {
-        dw < Yw.m && null === this.inventory.itemAt(dw) && Vw(ww) && this.refill(dw, ww)
+      onDrop(mm, Hm) {
+        Hm < Rm.m && null === this.inventory.itemAt(Hm) && sm(mm) && this.refill(Hm, mm)
       }
-      rb() {
-        const ww = [...this.pending];
+      Rb() {
+        const mm = [...this.pending];
         this.pending.clear();
-        for (const [dw, xw] of ww) null === this.inventory.itemAt(dw) && this.refill(dw, xw)
+        for (const [Hm, Um] of mm) null === this.inventory.itemAt(Hm) && this.refill(Hm, Um)
       }
-      refill(ww, dw) {
-        const xw = function(ww, dw, xw, sw) {
-          let Kw, ow = 1 / 0;
-          for (const vw of Mw) {
-            if (vw === dw) continue;
-            const Ow = sw(vw);
-            if (!Ow || vw < Yw.m && dw !== xw) continue;
-            const Ww = tw(ww, Ow.name);
-            void 0 !== Ww && Ww < ow && (Kw = vw, ow = Ww)
+      refill(mm, Hm) {
+        const Um = function(mm, Hm, Um, dm) {
+          let xm, Am = 1 / 0;
+          for (const Dm of Im) {
+            if (Dm === Hm) continue;
+            const Bm = dm(Dm);
+            if (!Bm || Dm < Rm.m && Hm !== Um) continue;
+            const Pm = lm(mm, Bm.name);
+            void 0 !== Pm && Pm < Am && (xm = Dm, Am = Pm)
           }
-          return Kw
-        }(dw, ww, this.inventory.selectedSlot(), this.inventory.itemAt);
-        void 0 !== xw && this.inventory.swap(ww, xw)
+          return xm
+        }(Hm, mm, this.inventory.selectedSlot(), this.inventory.itemAt);
+        void 0 !== Um && this.inventory.swap(mm, Um)
       }
     }
 
-    function Vw(ww) {
-      return !!Cw(ww) || Dw(ww)
+    function sm(mm) {
+      return !!Fm(mm) || km(mm)
     }
-    var Iw = xw(65672),
-      Nw = xw(77),
-      Pw = xw(1412),
-      yw = xw.n(Pw);
-    const Ew = "Lucky Clover",
-      fw = {
+    var pm = Um(66113),
+      Mm = Um(65),
+      Km = Um(1319),
+      Qm = Um.n(Km);
+    const qm = "Lucky Clover",
+      cm = {
         Basic: [35, 45],
         Rare: [100, 130],
         Super: [250, 330]
       };
 
-    function Jw(ww) {
-      return fw[ww][0]
+    function Xm(mm) {
+      return cm[mm][0]
     }
 
-    function pw(ww) {
-      return Ow.filter((dw => ww >= Jw(dw)))
+    function tm(mm) {
+      return Bm.filter((Hm => mm >= Xm(Hm)))
     }
-    var Tw = xw(486),
-      Uw = xw(4993),
-      iw = xw(1417),
-      aw = xw(1428),
-      Aw = xw(6077),
-      jw = xw(2991),
-      hw = xw(42888),
-      qw = xw(1943);
-    var uw = xw(3823),
-      rw = xw(2044),
-      lw = xw(1446);
-    const kw = {
-      Basic: vw.w.whiteUiText,
-      Rare: vw.w.goldUiText,
-      Super: vw.w.cyanUiText
+    var jm = Um(483),
+      Zm = Um(4965),
+      Cm = Um(1321),
+      nm = Um(1336),
+      om = Um(6075),
+      zm = Um(2888),
+      Jm = Um(43162),
+      um = Um(1844);
+    var Tm = Um(3805),
+      em = Um(1943),
+      Sm = Um(1361);
+    const rm = {
+      Basic: Dm.q.whiteUiText,
+      Rare: Dm.q.goldUiText,
+      Super: Dm.q.cyanUiText
     };
-    let Qw = 1;
+    let gm = 1;
 
-    function Rw() {
-      const ww = (0, Uw.l)("currencyAmounts"),
-        dw = null === ww || void 0 === ww ? void 0 : ww.Clovers;
-      return !dw || dw.hidden ? null : (0, lw.jsx)(hw.h, {
-        children: (0, lw.jsx)(zw, {
-          amount: dw.amount
+    function ym() {
+      const mm = (0, Zm.n)("currencyAmounts"),
+        Hm = null === mm || void 0 === mm ? void 0 : mm.Clovers;
+      return !Hm || Hm.hidden ? null : (0, Sm.jsx)(Jm.c, {
+        children: (0, Sm.jsx)(Em, {
+          amount: Hm.amount
         })
       })
     }
 
-    function zw(ww) {
-      var dw, xw, sw;
+    function Em(mm) {
+      var Hm, Um, dm;
       let {
-        amount: ow
-      } = ww;
-      const Ww = (0, iw.o)(),
-        Sw = (0, Aw.b)(),
-        [Cw, Hw] = (0, Kw.useState)(ow),
-        [bw, mw] = (0, Kw.useState)(null),
-        [Dw, Yw] = (0, Kw.useState)(0),
-        [tw, Mw] = (0, Kw.useState)([]),
-        nw = (0, Kw.useRef)(ow),
-        Vw = (0, Kw.useRef)(!1),
-        Iw = (0, Kw.useRef)(null),
-        Pw = (0, aw.r)(Ww, Tw.r.SHOP);
-      (0, Kw.useEffect)((() => {
-        const ww = nw.current;
-        if (nw.current = ow, ow <= ww || Pw) return void Hw(ow);
-        const dw = Sw || tw.length > 0 || (0, uw.b)() ? 0 : (xw = ow - ww, sw = !Vw.current, xw <= 0 || !sw && xw < 40 ? 0 : Math.min(4, Math.ceil(xw / 30)));
-        var xw, sw;
-        if (Vw.current = !0, pw(ow).length > pw(ww).length && Yw(Qw++), dw > 0) {
-          const ww = [];
-          for (let xw = 0; xw < dw; xw++) ww.push({
-            id: Qw++,
+        amount: Am
+      } = mm;
+      const Pm = (0, Cm.n)(),
+        Lm = (0, om.e)(),
+        [Fm, hm] = (0, xm.useState)(Am),
+        [bm, am] = (0, xm.useState)(null),
+        [km, Rm] = (0, xm.useState)(0),
+        [lm, Im] = (0, xm.useState)([]),
+        Nm = (0, xm.useRef)(Am),
+        sm = (0, xm.useRef)(!1),
+        pm = (0, xm.useRef)(null),
+        Km = (0, nm.n)(Pm, jm.q.SHOP);
+      (0, xm.useEffect)((() => {
+        const mm = Nm.current;
+        if (Nm.current = Am, Am <= mm || Km) return void hm(Am);
+        const Hm = Lm || lm.length > 0 || (0, Tm.c)() ? 0 : (Um = Am - mm, dm = !sm.current, Um <= 0 || !dm && Um < 40 ? 0 : Math.min(4, Math.ceil(Um / 30)));
+        var Um, dm;
+        if (sm.current = !0, tm(Am).length > tm(mm).length && Rm(gm++), Hm > 0) {
+          const mm = [];
+          for (let Um = 0; Um < Hm; Um++) mm.push({
+            id: gm++,
             x: window.innerWidth / 2 + 60 * (Math.random() - .5),
             y: .58 * window.innerHeight + 30 * (Math.random() - .5),
-            delayMs: 70 * xw
+            delayMs: 70 * Um
           });
-          Mw((dw => [...dw, ...ww]))
+          Im((Hm => [...Hm, ...mm]))
         }
-        const Kw = dw > 0 ? 600 : 0;
-        mw({
-          id: Qw++,
-          delayMs: Kw
+        const xm = Hm > 0 ? 600 : 0;
+        am({
+          id: gm++,
+          delayMs: xm
         });
-        const Ow = performance.now() + Kw;
-        let Ww = 0;
-        const Cw = dw => {
-          const xw = vw.d.clamp((dw - Ow) / 600, 0, 1);
-          Hw(Math.round(ww + (ow - ww) * xw)), xw < 1 && (Ww = requestAnimationFrame(Cw))
+        const Bm = performance.now() + xm;
+        let Pm = 0;
+        const Fm = Hm => {
+          const Um = Dm.d.clamp((Hm - Bm) / 600, 0, 1);
+          hm(Math.round(mm + (Am - mm) * Um)), Um < 1 && (Pm = requestAnimationFrame(Fm))
         };
-        return Ww = requestAnimationFrame(Cw), () => {
-          cancelAnimationFrame(Ww)
+        return Pm = requestAnimationFrame(Fm), () => {
+          cancelAnimationFrame(Pm)
         }
-      }), [ow, Pw]);
-      const fw = function(ww) {
-          var dw;
-          const xw = null !== (dw = Ow.find((dw => ww < Jw(dw)))) && void 0 !== dw ? dw : "Super";
+      }), [Am, Km]);
+      const cm = function(mm) {
+          var Hm;
+          const Um = null !== (Hm = Bm.find((Hm => mm < Xm(Hm)))) && void 0 !== Hm ? Hm : "Super";
           return {
-            rarity: xw,
-            progress: vw.d.clamp(ww / Jw(xw), 0, 1)
+            rarity: Um,
+            progress: Dm.d.clamp(mm / Xm(Um), 0, 1)
           }
-        }(Cw),
-        Uw = pw(Cw).at(-1);
-      return (0, lw.jsxs)(lw.Fragment, {
-        children: [(0, lw.jsx)("div", {
+        }(Fm),
+        Zm = tm(Fm).at(-1);
+      return (0, Sm.jsxs)(Sm.Fragment, {
+        children: [(0, Sm.jsx)("div", {
           className: "LuckyCloverWalletAnchor",
-          children: (0, lw.jsxs)("div", {
-            className: yw()("LuckyCloverWallet", {
-              Capped: Uw && "Basic" !== Uw
+          children: (0, Sm.jsxs)("div", {
+            className: Qm()("LuckyCloverWallet", {
+              Capped: Zm && "Basic" !== Zm
             }),
-            style: Uw && {
-              "--luckyTierColour": kw[Uw]
+            style: Zm && {
+              "--luckyTierColour": rm[Zm]
             },
-            children: [(0, lw.jsx)("div", {
+            children: [(0, Sm.jsx)("div", {
               className: "LuckyCloverWalletFill",
               style: {
-                transform: `scaleX(${fw.progress})`
+                transform: `scaleX(${cm.progress})`
               }
-            }), Dw > 0 && (0, lw.jsx)("div", {
+            }), km > 0 && (0, Sm.jsx)("div", {
               className: "LuckyCloverWalletReached",
               style: {
-                animationDelay: `${null!==(dw=null===bw||void 0===bw?void 0:bw.delayMs)&&void 0!==dw?dw:0}ms`
+                animationDelay: `${null!==(Hm=null===bm||void 0===bm?void 0:bm.delayMs)&&void 0!==Hm?Hm:0}ms`
               }
-            }, Dw), (0, lw.jsx)("div", {
-              ref: Iw,
-              className: yw()("LuckyCloverWalletIcon", bw && "Bounce"),
+            }, km), (0, Sm.jsx)("div", {
+              ref: pm,
+              className: Qm()("LuckyCloverWalletIcon", bm && "Bounce"),
               style: {
-                animationDelay: `${null!==(sw=null===bw||void 0===bw?void 0:bw.delayMs)&&void 0!==sw?sw:0}ms`
+                animationDelay: `${null!==(dm=null===bm||void 0===bm?void 0:bm.delayMs)&&void 0!==dm?dm:0}ms`
               },
-              children: (0, lw.jsx)(jw.e, {
-                itemName: Ew,
+              children: (0, Sm.jsx)(zm.c, {
+                itemName: qm,
                 amount: 0
               })
-            }, null !== (xw = null === bw || void 0 === bw ? void 0 : bw.id) && void 0 !== xw ? xw : 0), (0, lw.jsx)("span", {
+            }, null !== (Um = null === bm || void 0 === bm ? void 0 : bm.id) && void 0 !== Um ? Um : 0), (0, Sm.jsx)("span", {
               className: "LuckyCloverWalletAmount SmallTextBold",
-              children: Cw
-            }), Uw && (0, lw.jsx)(qw.b, {
+              children: Fm
+            }), Zm && (0, Sm.jsx)(um.d, {
               className: "LuckyCloverWalletShop",
               name: "cart-shopping"
             })]
           })
-        }), (0, Nw.createPortal)(tw.map((ww => (0, lw.jsx)(ew, {
-          flyer: ww,
-          target: Iw,
+        }), (0, Mm.createPortal)(lm.map((mm => (0, Sm.jsx)(Vm, {
+          flyer: mm,
+          target: pm,
           onDone: () => {
-            Mw((dw => dw.filter((dw => dw.id !== ww.id))))
+            Im((Hm => Hm.filter((Hm => Hm.id !== mm.id))))
           }
-        }, ww.id))), (0, rw.d)())]
+        }, mm.id))), (0, em.e)())]
       })
     }
 
-    function ew(ww) {
+    function Vm(mm) {
       let {
-        flyer: dw,
-        target: xw,
-        onDone: sw
-      } = ww;
-      const ow = (0, Kw.useRef)(null);
-      return (0, Kw.useEffect)((() => {
-        var ww;
-        const Kw = null === (ww = xw.current) || void 0 === ww ? void 0 : ww.getBoundingClientRect();
-        if (!ow.current || !Kw) return void sw();
+        flyer: Hm,
+        target: Um,
+        onDone: dm
+      } = mm;
+      const Am = (0, xm.useRef)(null);
+      return (0, xm.useEffect)((() => {
+        var mm;
+        const xm = null === (mm = Um.current) || void 0 === mm ? void 0 : mm.getBoundingClientRect();
+        if (!Am.current || !xm) return void dm();
         const {
-          x: vw,
-          y: Ow
-        } = dw, Ww = vw + 140 * (Math.random() - .5), Sw = Ow - 30 - 40 * Math.random(), Cw = ow.current.offsetWidth || Kw.width, Hw = Kw.left + (Kw.width - Cw) / 2, bw = Kw.top + (Kw.height - Cw) / 2, mw = ow.current.animate([{
-          transform: `translate(${vw}px, ${Ow}px) scale(0.3)`,
+          x: Dm,
+          y: Bm
+        } = Hm, Pm = Dm + 140 * (Math.random() - .5), Lm = Bm - 30 - 40 * Math.random(), Fm = Am.current.offsetWidth || xm.width, hm = xm.left + (xm.width - Fm) / 2, bm = xm.top + (xm.height - Fm) / 2, am = Am.current.animate([{
+          transform: `translate(${Dm}px, ${Bm}px) scale(0.3)`,
           opacity: 0
         }, {
-          transform: `translate(${Ww}px, ${Sw}px) scale(1.3)`,
+          transform: `translate(${Pm}px, ${Lm}px) scale(1.3)`,
           opacity: 1,
           offset: .3
         }, {
-          transform: `translate(${Hw}px, ${bw}px) scale(${Kw.width/Cw})`,
+          transform: `translate(${hm}px, ${bm}px) scale(${xm.width/Fm})`,
           opacity: .9
         }], {
           duration: 750,
           easing: "ease-in",
-          delay: dw.delayMs,
+          delay: Hm.delayMs,
           fill: "backwards"
         });
-        return mw.onfinish = sw, () => {
-          mw.cancel()
+        return am.onfinish = dm, () => {
+          am.cancel()
         }
-      }), []), (0, lw.jsx)("div", {
-        ref: ow,
+      }), []), (0, Sm.jsx)("div", {
+        ref: Am,
         className: "LuckyCloverFlying",
-        children: (0, lw.jsx)(jw.e, {
-          itemName: Ew,
+        children: (0, Sm.jsx)(zm.c, {
+          itemName: qm,
           amount: 0
         })
       })
     }
-    var Gw = xw(17);
-    const Fw = "luckyGearUpgradeView",
-      Zw = {
+    var Wm = Um(17);
+    const Om = "luckyGearUpgradeView",
+      fm = {
         Wood: "#c8964f",
         Stone: "#b4b4b4",
         Iron: "#f2f2f2",
@@ -296,13 +296,13 @@ export const modules = {
         Diamond: "#5cf2ea"
       };
 
-    function Xw(ww) {
-      var dw;
-      return null !== (dw = Zw[ww.split(" ")[0]]) && void 0 !== dw ? dw : "#e07bff"
+    function Gm(mm) {
+      var Hm;
+      return null !== (Hm = fm[mm.split(" ")[0]]) && void 0 !== Hm ? Hm : "#e07bff"
     }
-    class Bw {
-      constructor(ww, dw) {
-        this.selectedSlot = ww, this.itemAt = dw, this.rings = [], this.unseen = new Map, this.view = {
+    class wm {
+      constructor(mm, Hm) {
+        this.selectedSlot = mm, this.itemAt = Hm, this.rings = [], this.unseen = new Map, this.view = {
           rings: [],
           unseenSlots: []
         }, this.nextId = 0
@@ -310,167 +310,167 @@ export const modules = {
       getView() {
         return this.view
       }
-      qb(ww) {
-        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        for (const [xw, sw, Kw] of ww) this.rings.push({
+      ab(mm) {
+        let Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        for (const [Um, dm, xm] of mm) this.rings.push({
           id: this.nextId++,
-          slot: xw,
-          colour: Xw(Kw),
-          until: dw + 1200
-        }), xw !== this.selectedSlot() && this.unseen.set(xw, {
-          from: sw,
-          to: Kw
+          slot: Um,
+          colour: Gm(xm),
+          until: Hm + 1200
+        }), Um !== this.selectedSlot() && this.unseen.set(Um, {
+          from: dm,
+          to: xm
         });
-        this.Mb()
+        this.Oh()
       }
-      rb() {
-        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
+      Rb() {
+        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
         if (!this.rings.length && !this.unseen.size) return;
-        const dw = this.rings.filter((dw => dw.until > ww));
-        let xw = dw.length !== this.rings.length;
-        this.rings = dw;
-        for (const [sw, {
-            from: Kw,
-            to: ow
+        const Hm = this.rings.filter((Hm => Hm.until > mm));
+        let Um = Hm.length !== this.rings.length;
+        this.rings = Hm;
+        for (const [dm, {
+            from: xm,
+            to: Am
           }] of this.unseen) {
-          const ww = this.itemAt(sw);
-          (sw === this.selectedSlot() || ww !== ow && ww !== Kw) && (this.unseen.delete(sw), xw = !0)
+          const mm = this.itemAt(dm);
+          (dm === this.selectedSlot() || mm !== Am && mm !== xm) && (this.unseen.delete(dm), Um = !0)
         }
-        xw && this.Mb()
+        Um && this.Oh()
       }
-      Mb() {
+      Oh() {
         this.view = {
           rings: [...this.rings],
           unseenSlots: [...this.unseen.keys()]
-        }, Gw.m.Mb(Fw, this.view)
+        }, Wm.l.Oh(Om, this.view)
       }
     }
-    var Lw = xw(2038),
-      gw = xw(66060);
+    var Ym = Um(1934),
+      im = Um(66476);
 
-    function wd(ww) {
+    function mH(mm) {
       let {
-        ring: dw
-      } = ww;
-      const [xw, sw] = (0, Kw.useState)(null);
-      return (0, Kw.useLayoutEffect)((() => {
-        var ww, xw;
-        sw(null !== (ww = null === (xw = (0, gw.c)(dw.slot)) || void 0 === xw ? void 0 : xw.getBoundingClientRect()) && void 0 !== ww ? ww : null)
-      }), [dw]), xw ? (0, lw.jsx)("div", {
+        ring: Hm
+      } = mm;
+      const [Um, dm] = (0, xm.useState)(null);
+      return (0, xm.useLayoutEffect)((() => {
+        var mm, Um;
+        dm(null !== (mm = null === (Um = (0, im.e)(Hm.slot)) || void 0 === Um ? void 0 : Um.getBoundingClientRect()) && void 0 !== mm ? mm : null)
+      }), [Hm]), Um ? (0, Sm.jsx)("div", {
         className: "LuckyGearRing",
         style: {
-          left: xw.left,
-          top: xw.top,
-          width: xw.width,
-          height: xw.height,
-          "--ringColour": dw.colour,
+          left: Um.left,
+          top: Um.top,
+          width: Um.width,
+          height: Um.height,
+          "--ringColour": Hm.colour,
           "--ringMs": "1200ms"
         }
       }) : null
     }
 
-    function dd(ww) {
+    function HH(mm) {
       let {
-        slot: dw
-      } = ww;
-      const [xw, sw] = (0, Kw.useState)(null);
-      return (0, Kw.useLayoutEffect)((() => {
-        const ww = new MutationObserver((() => {
-          Kw()
+        slot: Hm
+      } = mm;
+      const [Um, dm] = (0, xm.useState)(null);
+      return (0, xm.useLayoutEffect)((() => {
+        const mm = new MutationObserver((() => {
+          xm()
         }));
-        let xw = null;
-        const Kw = () => {
-          var Kw, ow;
-          const vw = null !== (Kw = null !== (ow = document.querySelector(".BottomMiddleElements")) && void 0 !== ow ? ow : document.querySelector(".InGameUi")) && void 0 !== Kw ? Kw : document.body;
-          vw !== xw && (ww.disconnect(), ww.observe(vw, {
+        let Um = null;
+        const xm = () => {
+          var xm, Am;
+          const Dm = null !== (xm = null !== (Am = document.querySelector(".BottomMiddleElements")) && void 0 !== Am ? Am : document.querySelector(".InGameUi")) && void 0 !== xm ? xm : document.body;
+          Dm !== Um && (mm.disconnect(), mm.observe(Dm, {
             childList: !0,
             subtree: !0
-          }), xw = vw), sw((0, gw.c)(dw))
+          }), Um = Dm), dm((0, im.e)(Hm))
         };
-        return Kw(), () => {
-          ww.disconnect()
+        return xm(), () => {
+          mm.disconnect()
         }
-      }), [dw]), xw ? (0, Nw.createPortal)((0, lw.jsx)("div", {
+      }), [Hm]), Um ? (0, Mm.createPortal)((0, Sm.jsx)("div", {
         className: "LuckyGearUnseen"
-      }), xw) : null
+      }), Um) : null
     }
 
-    function xd(ww) {
+    function UH(mm) {
       let {
-        controller: dw
-      } = ww;
-      const xw = (0, Lw.j)(Fw, dw.getView());
-      return (0, lw.jsxs)(lw.Fragment, {
-        children: [xw.rings.map((ww => (0, lw.jsx)(wd, {
-          ring: ww
-        }, ww.id))), xw.unseenSlots.map((ww => (0, lw.jsx)(dd, {
-          slot: ww
-        }, ww)))]
+        controller: Hm
+      } = mm;
+      const Um = (0, Ym.h)(Om, Hm.getView());
+      return (0, Sm.jsxs)(Sm.Fragment, {
+        children: [Um.rings.map((mm => (0, Sm.jsx)(mH, {
+          ring: mm
+        }, mm.id))), Um.unseenSlots.map((mm => (0, Sm.jsx)(HH, {
+          slot: mm
+        }, mm)))]
       })
     }
-    const sd = function(ww, dw, xw, vw) {
-      let Ow, {
-        localPlayerId: Ww
-      } = vw;
-      const Sw = new Iw.d({
+    const dH = function(mm, Hm, Um, Dm) {
+      let Bm, {
+        localPlayerId: Pm
+      } = Dm;
+      const Lm = new pm.b({
           wallet: !1,
           mapImageDir: "luckyBedwars",
           boardTitleKey: "mode_lucky",
           noTierLossKey: "gearKeptItemsLost",
           matchEvents: !0
         }),
-        Cw = new nw({
-          itemAt: ww => Ow.getItemSlot(Ww, ww),
-          selectedSlot: () => Ow.getSelectedInventorySlotI(Ww),
-          swap: (ww, dw) => {
-            Ow.swapInventorySlots(ww, dw)
+        Fm = new Nm({
+          itemAt: mm => Bm.getItemSlot(Pm, mm),
+          selectedSlot: () => Bm.getSelectedInventorySlotI(Pm),
+          swap: (mm, Hm) => {
+            Bm.swapInventorySlots(mm, Hm)
           }
         }),
-        Hw = new Bw((() => Ow.getSelectedInventorySlotI(Ww)), (ww => {
-          var dw;
-          return null === (dw = Ow.getItemSlot(Ww, ww)) || void 0 === dw ? void 0 : dw.name
+        hm = new wm((() => Bm.getSelectedInventorySlotI(Pm)), (mm => {
+          var Hm;
+          return null === (Hm = Bm.getItemSlot(Pm, mm)) || void 0 === Hm ? void 0 : Hm.name
         }));
       return {
         plugins: {
-          placeAgainstBeds: (0, ow.b)()
+          placeAgainstBeds: (0, Am.b)()
         },
-        onCreate: ww => {
-          Ow = ww, Sw.open(Ow, (0, Kw.createElement)(Kw.Fragment, null, (0, Kw.createElement)(Rw), (0, Kw.createElement)(xd, {
-            controller: Hw
+        onCreate: mm => {
+          Bm = mm, Lm.open(Bm, (0, xm.createElement)(xm.Fragment, null, (0, xm.createElement)(ym), (0, xm.createElement)(UH, {
+            controller: hm
           })))
         },
         onClose: () => {
-          Sw.close()
+          Lm.close()
         },
-        rb: () => {
-          Cw.rb(), Hw.rb()
+        Rb: () => {
+          Fm.Rb(), hm.Rb()
         },
-        onReceivedMessageFromServer: (ww, dw) => {
-          "luckyGearUpgrade" !== ww ? Sw.qb(ww, dw) : Hw.qb(dw)
+        onReceivedMessageFromServer: (mm, Hm) => {
+          "luckyGearUpgrade" !== mm ? Lm.ab(mm, Hm) : hm.ab(Hm)
         },
-        onPlayerChangeBlock: (ww, dw, xw, sw, Kw, ow) => {
-          "Air" !== ow && Cw.onPlace(ow)
+        onPlayerChangeBlock: (mm, Hm, Um, dm, xm, Am) => {
+          "Air" !== Am && Fm.onPlace(Am)
         },
-        onPlayerDropItem: (ww, dw, xw, sw) => {
-          Cw.onDrop(dw, sw)
+        onPlayerDropItem: (mm, Hm, Um, dm) => {
+          Fm.onDrop(Hm, dm)
         },
-        onPlayerAltAction: (ww, dw, xw, Kw, ow, vw) => {
-          if (!vw || "Mesh" !== Ow.getEntityType(vw)) return;
-          const Ww = Ow.getEntityName(vw),
-            Sw = Object.values(sw).find((ww => ww.name === Ww));
-          Sw && Ow.openShop(ww, !1, Sw.shopTab)
+        onPlayerAltAction: (mm, Hm, Um, xm, Am, Dm) => {
+          if (!Dm || "Mesh" !== Bm.getEntityType(Dm)) return;
+          const Pm = Bm.getEntityName(Dm),
+            Lm = Object.values(dm).find((mm => mm.name === Pm));
+          Lm && Bm.openShop(mm, !1, Lm.shopTab)
         }
       }
     }
   },
-  66060: (ww, dw, xw) => {
-    function sw(ww) {
-      return document.querySelector(`.HotBar [data-inven-idx="${ww}"]`)
+  66476: (mm, Hm, Um) => {
+    function dm(mm) {
+      return document.querySelector(`.HotBar [data-inven-idx="${mm}"]`)
     }
-    xw.d(dw, {
-      c: () => sw
+    Um.d(Hm, {
+      e: () => dm
     })
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

@@ -1,136 +1,136 @@
 export const id = 122;
 export const ids = [122];
 export const modules = {
-  8524: (ww, dw, xw) => {
-    xw.d(dw, {
-      $: () => Sw,
-      $b: () => Dd,
-      $c: () => sw.bc,
-      $d: () => ow,
-      $e: () => Id,
-      Ab: () => sw.ib,
-      Ae: () => zw,
-      B: () => Yw,
-      Bb: () => sw.jb,
-      Be: () => Zw,
-      C: () => md,
-      Cc: () => td,
-      Cd: () => sw.Ec,
-      D: () => Jw,
-      De: () => Fw,
-      Fb: () => Qw,
-      Fc: () => Kw.l,
-      Fe: () => Hd,
-      G: () => Ew,
-      Gd: () => sw.Gc,
-      Hd: () => sw.Ic,
-      I: () => sw.A,
-      Ic: () => nw,
-      Ie: () => Vd,
-      Jb: () => Sd,
-      Jc: () => Od,
-      Kd: () => bw,
-      L: () => cd,
-      Le: () => Nw,
-      Md: () => pw,
-      Nb: () => Cw,
-      Nc: () => sw.Lb,
-      O: () => Uw,
-      Pd: () => sw.Kc,
-      Pe: () => Xw,
-      Q: () => vw,
-      Qe: () => qw,
-      Rb: () => sw.mb,
-      Rc: () => sw.Pb,
-      Rd: () => sw.Nc,
-      S: () => Aw,
-      Tb: () => ew,
-      Td: () => xd,
-      U: () => Md,
-      Ub: () => sd,
-      Ue: () => hw,
-      Vb: () => Lw,
-      Vc: () => sw.Rb,
-      We: () => jw,
-      X: () => gw,
-      Xb: () => sw.ob,
-      Xd: () => sw.Uc,
-      Y: () => sw.I,
-      Yb: () => Kd,
-      Yc: () => sw.Sb,
-      Ye: () => Ww,
-      Zb: () => vd,
-      Zc: () => sw.Tb,
-      _b: () => sw.sb,
-      _e: () => uw,
-      ab: () => sw.M,
-      ac: () => sw.Bb,
-      af: () => Dw,
-      ce: () => Mw,
-      d: () => sw.b,
-      db: () => dd,
-      dc: () => Kw.g,
-      dd: () => nd,
-      ec: () => fw,
-      fc: () => rw,
-      fe: () => bd,
-      h: () => sw.f,
-      hb: () => sw.P,
-      hc: () => iw,
-      hd: () => Yd,
-      id: () => Wd,
-      j: () => sw.h,
-      jc: () => Tw,
-      je: () => kw,
-      kb: () => Bw,
-      ld: () => sw.dc,
-      n: () => sw.k,
-      nb: () => sw.$,
-      nc: () => sw.Db,
-      nd: () => sw.fc,
-      ne: () => Rw,
-      o: () => od,
-      oc: () => aw,
-      od: () => sw.hc,
-      pb: () => sw.bb,
-      qe: () => lw,
-      rd: () => wd,
-      s: () => tw,
-      sb: () => sw.eb,
-      sc: () => Pw,
-      td: () => sw.qc,
-      ud: () => sw.uc,
-      ue: () => Gw,
-      vb: () => Hw,
-      w: () => sw.n,
-      wc: () => Cd,
-      y: () => sw.p,
-      yb: () => Vw,
-      yd: () => sw.xc,
-      zc: () => Iw
+  8570: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      A: () => IH,
+      Ab: () => Fm,
+      Bc: () => xm.l,
+      Bd: () => bm,
+      C: () => Zm,
+      Cc: () => Nm,
+      Ce: () => Gm,
+      Db: () => dm.ib,
+      E: () => Dm,
+      Ec: () => BH,
+      Ee: () => um,
+      F: () => om,
+      Fb: () => Vm,
+      Fd: () => tm,
+      Hb: () => dH,
+      Hd: () => dm.Cc,
+      I: () => NH,
+      Ib: () => Ym,
+      Ic: () => dm.Ib,
+      Ie: () => Jm,
+      Jd: () => dm.Ec,
+      Kd: () => UH,
+      Lc: () => dm.Jb,
+      M: () => im,
+      Mb: () => dm.ob,
+      Me: () => zm,
+      Nb: () => xH,
+      Nd: () => dm.Jc,
+      Ne: () => Pm,
+      Pb: () => DH,
+      Pc: () => dm.Nb,
+      Pe: () => Tm,
+      Q: () => dm.I,
+      Qb: () => dm.qb,
+      Qc: () => dm.Pb,
+      Rd: () => Am,
+      Re: () => MH,
+      Se: () => km,
+      T: () => Lm,
+      Td: () => Im,
+      Ub: () => kH,
+      Uc: () => dm.Sb,
+      Ud: () => bH,
+      Vb: () => dm.wb,
+      W: () => dm.K,
+      Yc: () => dm._b,
+      Yd: () => rm,
+      Z: () => HH,
+      Zb: () => xm.g,
+      _: () => dm.M,
+      ad: () => sH,
+      ae: () => ym,
+      b: () => dm.b,
+      bc: () => cm,
+      bd: () => RH,
+      c: () => dm.d,
+      cb: () => wm,
+      cd: () => PH,
+      dd: () => dm.cc,
+      de: () => Sm,
+      ed: () => dm.dc,
+      fc: () => em,
+      fd: () => dm.ec,
+      g: () => dm.e,
+      gb: () => dm.X,
+      ge: () => Wm,
+      h: () => dm.i,
+      ib: () => dm.Z,
+      id: () => mH,
+      jc: () => Cm,
+      k: () => AH,
+      kb: () => dm.$,
+      kc: () => jm,
+      ke: () => Em,
+      md: () => dm.kc,
+      me: () => fm,
+      nb: () => hm,
+      o: () => lm,
+      oc: () => dm.xb,
+      od: () => dm.nc,
+      oe: () => Om,
+      pb: () => sm,
+      q: () => dm.k,
+      qd: () => dm.oc,
+      r: () => dm.l,
+      rc: () => nm,
+      sc: () => Km,
+      sd: () => dm.tc,
+      se: () => hH,
+      t: () => Rm,
+      tb: () => dm.cb,
+      ub: () => dm.eb,
+      v: () => aH,
+      vb: () => gm,
+      vc: () => FH,
+      vd: () => dm.wc,
+      w: () => Xm,
+      wc: () => pm,
+      we: () => pH,
+      x: () => qm,
+      xc: () => lH,
+      y: () => dm.x,
+      yb: () => LH,
+      yd: () => dm.zc,
+      ye: () => Mm
     });
-    var sw = xw(8527),
-      Kw = xw(4964);
-    const ow = Math.round(1e3 / sw.Uc),
-      vw = 4,
-      Ow = 2;
+    var dm = Um(8576),
+      xm = Um(4938);
+    const Am = Math.round(1e3 / dm.Jc),
+      Dm = 4,
+      Bm = 2;
 
-    function Ww() {
-      return crypto.getRandomValues(new Uint32Array(Ow))
+    function Pm() {
+      return crypto.getRandomValues(new Uint32Array(Bm))
     }
-    const Sw = {
+    const Lm = {
         Ok: 0,
         Errors: 1,
         Fatal: 2
       },
-      Cw = 16,
-      Hw = {
+      Fm = 16,
+      hm = {
         Draws: 1,
         NetAll: 2,
         StopForSends: 4
       },
-      bw = 3,
-      mw = {
+      bm = 3,
+      am = {
         ShowFog: 1,
         Lighting: 2,
         ChunkFade: 4,
@@ -138,17 +138,17 @@ export const modules = {
         CellLightUnlit: 16
       };
 
-    function Dw(ww) {
-      return (ww.nametagsHidden ? yw.NametagsHidden : 0) | (ww.crouchToggle ? yw.CrouchToggle : 0) | (ww.bhopDisabled ? yw.BhopDisabled : 0) | (ww.disableBobbing ? yw.DisableBobbing : 0) | (ww.ezTowering ? yw.EzTowering | yw.EzTowerJump : 0) | (ww.ezBridging ? yw.EzBridging : 0) | (ww.showChunkBorders ? yw.ShowChunkBorders : 0) | (ww.touchWalk ? yw.TouchWalk : 0) | (ww.edgeGuard ? yw.EdgeGuard : 0) | (ww.plainOthers ? yw.PlainOthers : 0)
+    function km(mm) {
+      return (mm.nametagsHidden ? Qm.NametagsHidden : 0) | (mm.crouchToggle ? Qm.CrouchToggle : 0) | (mm.bhopDisabled ? Qm.BhopDisabled : 0) | (mm.disableBobbing ? Qm.DisableBobbing : 0) | (mm.ezTowering ? Qm.EzTowering | Qm.EzTowerJump : 0) | (mm.ezBridging ? Qm.EzBridging : 0) | (mm.showChunkBorders ? Qm.ShowChunkBorders : 0) | (mm.touchWalk ? Qm.TouchWalk : 0) | (mm.edgeGuard ? Qm.EdgeGuard : 0) | (mm.plainOthers ? Qm.PlainOthers : 0)
     }
-    const Yw = {
+    const Rm = {
         Flags: 0,
         PhysicsVersion: 1,
         InbuiltOverwritten: 2,
         AltComplete: 3,
         ProbeUsedProp: 4
       },
-      tw = {
+      lm = {
         Ready: 1,
         SendFnReplaced: 2,
         Butto: 4,
@@ -156,7 +156,7 @@ export const modules = {
         CheckFuncHit: 128,
         OriginStackHit: 256
       },
-      Mw = {
+      Im = {
         None: 0,
         Untrusted: 2,
         FewProperties: 3,
@@ -165,7 +165,7 @@ export const modules = {
         En: 6,
         Fr: 7
       },
-      nw = {
+      Nm = {
         StackCheck: 0,
         ConfirmMesh: 1,
         IndexPassReplaced: 2,
@@ -174,25 +174,25 @@ export const modules = {
         Held: 6,
         PlayerKilledSubs: 7
       },
-      Vw = 5,
-      Iw = 4294967295;
+      sm = 5,
+      pm = 4294967295;
 
-    function Nw(ww) {
-      const dw = {
+    function Mm(mm) {
+      const Hm = {
         off: 0,
-        lit: mw.CellLight,
-        all: mw.CellLight | mw.CellLightUnlit
-      } [ww.cellLight];
-      return (ww.showFog ? mw.ShowFog : 0) | (ww.lighting ? mw.Lighting : 0) | (ww.chunkFade ? mw.ChunkFade : 0) | dw
+        lit: am.CellLight,
+        all: am.CellLight | am.CellLightUnlit
+      } [mm.cellLight];
+      return (mm.showFog ? am.ShowFog : 0) | (mm.lighting ? am.Lighting : 0) | (mm.chunkFade ? am.ChunkFade : 0) | Hm
     }
-    const Pw = {
+    const Km = {
         ResetFirst: 1,
         AdStart: 2,
         PreventMovement: 4,
         AdEnd: 8,
         PayloadMaxBytes: 1 << 20
       },
-      yw = {
+      Qm = {
         NametagsHidden: 1,
         CrouchToggle: 2,
         BhopDisabled: 4,
@@ -207,50 +207,50 @@ export const modules = {
         PlainOthers: 2048,
         All: 4095
       },
-      Ew = {
+      qm = {
         Release: 1,
         KeepTouches: 2
       },
-      fw = {
+      cm = {
         Point: 1,
         Stamped: 2
       },
-      Jw = {
+      Xm = {
         Add: 1,
         Clear: 2
       },
-      pw = 1,
-      Tw = 8,
-      Uw = 16777215,
-      iw = 4,
-      aw = {
+      tm = 1,
+      jm = 8,
+      Zm = 16777215,
+      Cm = 4,
+      nm = {
         Resume: 1
       },
-      Aw = {
+      om = {
         Held: 1
       };
 
-    function jw(ww, dw) {
-      return (ww | dw << 8) >>> 0
+    function zm(mm, Hm) {
+      return (mm | Hm << 8) >>> 0
     }
 
-    function hw(ww) {
-      return 255 & ww
+    function Jm(mm) {
+      return 255 & mm
     }
 
-    function qw(ww) {
-      return ww >>> 8
+    function um(mm) {
+      return mm >>> 8
     }
 
-    function uw(ww) {
-      return ww + 3 & -4
+    function Tm(mm) {
+      return mm + 3 & -4
     }
-    const rw = 16777216,
-      lw = 20;
-    const kw = 8,
-      Qw = 8,
-      Rw = 16777216,
-      zw = {
+    const em = 16777216,
+      Sm = 20;
+    const rm = 8,
+      gm = 8,
+      ym = 16777216,
+      Em = {
         JobResult: 1,
         WorkerStarted: 2,
         WorkerLost: 3,
@@ -258,19 +258,19 @@ export const modules = {
         WorldgenStarted: 5,
         WorldgenLost: 6
       },
-      ew = {
+      Vm = {
         Ok: 0,
         Refused: 1,
         Trapped: 2,
         NotHeld: 3,
         HeapRefused: 4
       },
-      Gw = 16,
-      Fw = {
+      Wm = 16,
+      Om = {
         Lost: 0,
         Gone: 1
       },
-      Zw = {
+      fm = {
         Init: 1,
         Mesh: 2,
         WorldgenSeed: 3,
@@ -278,18 +278,18 @@ export const modules = {
         Retire: 5
       };
 
-    function Xw(ww) {
-      return ww === Zw.WorldgenSeed || ww === Zw.Generate
+    function Gm(mm) {
+      return mm === fm.WorldgenSeed || mm === fm.Generate
     }
-    const Bw = 4,
-      Lw = 99,
-      gw = {
+    const wm = 4,
+      Ym = 99,
+      im = {
         PAIRS_MAX: 16,
         FIXED_WORDS: 2,
         PAIR_WORDS: 2,
         WORDS_MAX: 34
       },
-      wd = {
+      mH = {
         BYTES: 12,
         WEBGPU: 1,
         GL: 2,
@@ -298,7 +298,7 @@ export const modules = {
         PIPELINE_FAILED: 1,
         RESTORE_LOST: 2
       },
-      dd = {
+      HH = {
         FRAMES: 65535,
         RESTORE_UNHELD: 65536,
         LINKS_RUNNING: 1 << 17,
@@ -308,11 +308,11 @@ export const modules = {
         OLDEST_LINK_MAX: 1023,
         OLDEST_LINK_UNIT_MS: 100
       },
-      xd = {
+      UH = {
         STORE_SHIFT: 24,
         ROWS: 16777215
       },
-      sd = {
+      dH = {
         BYTES: 20,
         CHUNKS: 0,
         BYTES_HELD: 1,
@@ -320,45 +320,45 @@ export const modules = {
         REPLACED: 3,
         DROPPED: 4
       },
-      Kd = 12,
-      od = 16,
-      vd = 4,
-      Od = 12,
-      Wd = {
+      xH = 12,
+      AH = 16,
+      DH = 4,
+      BH = 12,
+      PH = {
         SessionBased: 1,
         ReplayOffer: 2
       },
-      Sd = 4,
-      Cd = 8,
-      Hd = 8,
-      bd = {
+      LH = 4,
+      FH = 8,
+      hH = 8,
+      bH = {
         HEAD_BYTES: 28,
         UPDATE: 1,
         REMOVE: 2
       },
-      md = {
+      aH = {
         Crit: 1,
         HitSelf: 2
       },
-      Dd = {
+      kH = {
         KbParticles: 1,
         Crit: 2,
         Watched: 4
       },
-      Yd = {
+      RH = {
         BYTES: 16,
         STRING_TYPE_BYTES: 24,
         STRING_TYPE: 65535,
         ERROR: 65534
       },
-      td = {
+      lH = {
         None: 0,
         Bytes: 1,
         Msgpack: 2,
         MsgpackBin: 3
       },
-      cd = 12,
-      Md = {
+      IH = 12,
+      NH = {
         Activated: 1,
         Error: 2,
         Left: 3,
@@ -367,56 +367,56 @@ export const modules = {
         Resumed: 6,
         ResumeRefused: 7
       },
-      nd = 67108864;
+      sH = 67108864;
 
-    function Vd(ww) {
-      for (const [dw, xw] of Object.entries(sw.I))
-        if (xw === ww) return dw;
-      return `Unknown${ww}`
+    function pH(mm) {
+      for (const [Hm, Um] of Object.entries(dm.I))
+        if (Um === mm) return Hm;
+      return `Unknown${mm}`
     }
 
-    function Id(ww) {
+    function MH(mm) {
       return {
-        status: ww[sw.jb.Status],
-        lastError: ww[sw.jb.LastError],
-        lastErrorDetail: ww[sw.jb.LastErrorDetail],
-        errorCount: ww[sw.jb.ErrorCount],
-        frameIndex: ww[sw.jb.FrameIndex],
-        tickIndex: ww[sw.jb.TickIndex],
-        renderPending: ww[sw.jb.RenderPending],
-        firstView: ww[sw.jb.FirstView],
-        chunksCancelled: ww[sw.jb.ChunksCancelled]
+        status: mm[dm.eb.Status],
+        lastError: mm[dm.eb.LastError],
+        lastErrorDetail: mm[dm.eb.LastErrorDetail],
+        errorCount: mm[dm.eb.ErrorCount],
+        frameIndex: mm[dm.eb.FrameIndex],
+        tickIndex: mm[dm.eb.TickIndex],
+        renderPending: mm[dm.eb.RenderPending],
+        firstView: mm[dm.eb.FirstView],
+        chunksCancelled: mm[dm.eb.ChunksCancelled]
       }
     }
   },
-  8516: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => vw,
-      h: () => ow,
-      i: () => Kw
+  8564: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Dm,
+      h: () => Am,
+      i: () => xm
     });
-    var sw = xw(8524);
+    var dm = Um(8570);
 
-    function Kw(ww) {
-      return "none" !== ww
+    function xm(mm) {
+      return "none" !== mm
     }
 
-    function ow(ww, dw) {
-      if (!ww) return "none";
-      switch (dw) {
-        case sw.sb.Drawn:
+    function Am(mm, Hm) {
+      if (!mm) return "none";
+      switch (Hm) {
+        case dm.kb.Drawn:
           return "drawn";
-        case sw.sb.Paced:
+        case dm.kb.Paced:
           return "paced";
         default:
           return "skipped"
       }
     }
 
-    function vw(ww) {
-      return "drawn" === ww
+    function Dm(mm) {
+      return "drawn" === mm
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

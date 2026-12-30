@@ -1,54 +1,54 @@
 export const id = 313;
 export const ids = [313];
 export const modules = {
-  42146: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      rasterNametag: () => vw
+  42384: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      rasterNametag: () => Dm
     });
-    var sw = xw(42149),
-      Kw = xw(42158),
-      ow = xw(42249);
-    async function vw(ww) {
-      var dw;
-      await ow.j.load();
-      const xw = {
-          name: ww.name,
+    var dm = Um(42386),
+      xm = Um(42394),
+      Am = Um(42476);
+    async function Dm(mm) {
+      var Hm;
+      await Am.l.load();
+      const Um = {
+          name: mm.name,
           info: null,
-          colour: null !== (dw = ww.nameColour) && void 0 !== dw ? dw : "default",
-          ranks: ww.ranks,
+          colour: null !== (Hm = mm.nameColour) && void 0 !== Hm ? Hm : "default",
+          ranks: mm.ranks,
           effects: [],
           health: null,
-          OW: null,
+          EB: null,
           hideNameSeed: null,
-          player: !ww.isYou && void 0 === ww.relation
+          player: !mm.isYou && void 0 === mm.relation
         },
-        vw = document.createElement("canvas");
-      vw.getContext("2d", {
+        Dm = document.createElement("canvas");
+      Dm.getContext("2d", {
         willReadFrequently: !0
       });
-      const [Ow, Ww] = (0, Kw.b)((0, Kw.f)(sw.e.Nametag, xw), vw, !0);
-      return 0 === Ow || 0 === Ww ? null : {
-        src: vw.toDataURL("image/png"),
-        width: Ow,
-        height: Ww
+      const [Bm, Pm] = (0, xm.b)((0, xm.f)(dm.c.Nametag, Um), Dm, !0);
+      return 0 === Bm || 0 === Pm ? null : {
+        src: Dm.toDataURL("image/png"),
+        width: Bm,
+        height: Pm
       }
     }
   },
-  42165: (ww, dw, xw) => {
-    function sw(ww, dw, xw) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(ww, dw).getContext("2d", xw);
-      const sw = document.createElement("canvas");
-      return sw.width = ww, sw.height = dw, sw.getContext("2d", xw)
+  42403: (mm, Hm, Um) => {
+    function dm(mm, Hm, Um) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(mm, Hm).getContext("2d", Um);
+      const dm = document.createElement("canvas");
+      return dm.width = mm, dm.height = Hm, dm.getContext("2d", Um)
     }
 
-    function Kw(ww, dw) {
-      return ww.getContext("2d", dw)
+    function xm(mm, Hm) {
+      return mm.getContext("2d", Hm)
     }
-    xw.d(dw, {
-      d: () => Kw,
-      h: () => sw
+    Um.d(Hm, {
+      e: () => xm,
+      h: () => dm
     })
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

@@ -1,121 +1,121 @@
 export const id = 348;
 export const ids = [348];
 export const modules = {
-  44471: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => Ww,
-      d: () => Ow,
-      f: () => vw
+  44758: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Pm,
+      i: () => Bm,
+      m: () => Dm
     });
-    var sw = xw(44478),
-      Kw = xw(8524),
-      ow = xw(44480);
+    var dm = Um(44766),
+      xm = Um(8570),
+      Am = Um(44771);
 
-    function vw(ww) {
-      return ww.payloadKind === Kw.Cc.Msgpack ? (0, sw.c)(ww.payload) : void 0
+    function Dm(mm) {
+      return mm.payloadKind === xm.xc.Msgpack ? (0, dm.d)(mm.payload) : void 0
     }
 
-    function Ow(ww, dw) {
-      if (dw.payloadKind === Kw.Cc.Bytes || dw.payloadKind === Kw.Cc.MsgpackBin) return (0, ow.d)(ww, dw.payload)
+    function Bm(mm, Hm) {
+      if (Hm.payloadKind === xm.xc.Bytes || Hm.payloadKind === xm.xc.MsgpackBin) return (0, Am.e)(mm, Hm.payload)
     }
 
-    function Ww(ww) {
-      return null !== ww && "object" === typeof ww
+    function Pm(mm) {
+      return null !== mm && "object" === typeof mm
     }
   },
-  44487: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => Hw,
-      h: () => bw,
-      j: () => mw,
-      l: () => Cw,
-      o: () => tw
+  44779: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => hm,
+      e: () => bm,
+      g: () => am,
+      h: () => Fm,
+      j: () => lm
     });
-    var sw = xw(8524),
-      Kw = xw(42417);
-    const ow = new Map,
-      vw = new Set,
-      Ow = new Set;
-    let Ww = 0,
-      Sw = 0;
+    var dm = Um(8570),
+      xm = Um(42680);
+    const Am = new Map,
+      Dm = new Set,
+      Bm = new Set;
+    let Pm = 0,
+      Lm = 0;
 
-    function Cw(ww, dw) {
-      let xw = ow.get(ww);
-      return xw || (xw = new Set, ow.set(ww, xw)), xw.add(dw), () => {
-        xw.delete(dw)
+    function Fm(mm, Hm) {
+      let Um = Am.get(mm);
+      return Um || (Um = new Set, Am.set(mm, Um)), Um.add(Hm), () => {
+        Um.delete(Hm)
       }
     }
 
-    function Hw() {
-      return 0 !== Ww
+    function hm() {
+      return 0 !== Pm
     }
 
-    function bw(ww) {
-      return vw.add(ww), () => {
-        vw.delete(ww)
+    function bm(mm) {
+      return Dm.add(mm), () => {
+        Dm.delete(mm)
       }
     }
 
-    function mw(ww) {
-      return Ow.add(ww), () => {
-        Ow.delete(ww)
+    function am(mm) {
+      return Bm.add(mm), () => {
+        Bm.delete(mm)
       }
     }
-    const Dw = "A raw message listener threw";
+    const km = "A raw message listener threw";
 
-    function Yw(ww) {
-      let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : vw;
-      for (const sw of dw) try {
-        sw()
-      } catch (xw) {
-        ww ? (0, Kw.q)(xw, Dw) : console.error(Dw, xw)
+    function Rm(mm) {
+      let Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Dm;
+      for (const dm of Hm) try {
+        dm()
+      } catch (Um) {
+        mm ? (0, xm.l)(Um, km) : console.error(km, Um)
       }
     }
-    const tw = {
-      fire: function(ww) {
-        if ("connection" === ww.type) {
-          const dw = ww.phase === sw.U.Activated && ww.conn !== Ww && ww.conn > Sw,
-            xw = (ww.phase === sw.U.Left || ww.phase === sw.U.Closed) && ww.conn === Ww;
-          return void(dw || xw ? (Ww = dw ? ww.conn : 0, Yw(!0)) : ww.phase === sw.U.Resumed && 0 !== Ww && ww.conn > Sw && (Ww = ww.conn, Yw(!0, Ow)))
+    const lm = {
+      fire: function(mm) {
+        if ("connection" === mm.type) {
+          const Hm = mm.phase === dm.I.Activated && mm.conn !== Pm && mm.conn > Lm,
+            Um = (mm.phase === dm.I.Left || mm.phase === dm.I.Closed) && mm.conn === Pm;
+          return void(Hm || Um ? (Pm = Hm ? mm.conn : 0, Rm(!0)) : mm.phase === dm.I.Resumed && 0 !== Pm && mm.conn > Lm && (Pm = mm.conn, Rm(!0, Bm)))
         }
-        const dw = ow.get(ww.yO);
-        if (dw && ww.conn === Ww && 0 !== Ww)
-          for (const sw of dw) try {
-            sw(ww)
-          } catch (xw) {
-            (0, Kw.q)(xw, Dw)
+        const Hm = Am.get(mm.BB);
+        if (Hm && mm.conn === Pm && 0 !== Pm)
+          for (const dm of Hm) try {
+            dm(mm)
+          } catch (Um) {
+            (0, xm.l)(Um, km)
           }
       },
-      close: function(ww) {
-        Sw = Math.max(Sw, ww, Ww), 0 !== Ww && (Ww = 0, Yw(!1))
+      close: function(mm) {
+        Lm = Math.max(Lm, mm, Pm), 0 !== Pm && (Pm = 0, Rm(!1))
       }
     }
   },
-  44478: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => Kw,
-      g: () => Cw
+  44766: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => xm,
+      e: () => Fm
     });
-    const sw = new TextDecoder;
+    const dm = new TextDecoder;
 
-    function Kw(ww) {
-      const dw = new ow(ww),
-        xw = dw.value();
-      if (dw.at !== ww.length) throw new Error(`msgpack: ${ww.length-dw.at} bytes after the value`);
-      return xw
+    function xm(mm) {
+      const Hm = new Am(mm),
+        Um = Hm.value();
+      if (Hm.at !== mm.length) throw new Error(`msgpack: ${mm.length-Hm.at} bytes after the value`);
+      return Um
     }
-    class ow {
-      constructor(ww) {
-        this.bytes = ww, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(ww.buffer, ww.byteOffset, ww.byteLength)
+    class Am {
+      constructor(mm) {
+        this.bytes = mm, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(mm.buffer, mm.byteOffset, mm.byteLength)
       }
       value() {
-        const ww = this.u8();
-        if (ww <= 127) return ww;
-        if (ww >= 224) return ww - 256;
-        if (ww >= 128 && ww <= 143) return this.map(15 & ww);
-        if (ww >= 144 && ww <= 159) return this.array(15 & ww);
-        if (ww >= 160 && ww <= 191) return this.str(31 & ww);
-        switch (ww) {
+        const mm = this.u8();
+        if (mm <= 127) return mm;
+        if (mm >= 224) return mm - 256;
+        if (mm >= 128 && mm <= 143) return this.map(15 & mm);
+        if (mm >= 144 && mm <= 159) return this.array(15 & mm);
+        if (mm >= 160 && mm <= 191) return this.str(31 & mm);
+        switch (mm) {
           case 192:
             return null;
           case 194:
@@ -179,13 +179,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${ww.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${mm.toString(16)} at ${this.at-1}`)
         }
       }
-      take(ww) {
-        const dw = this.at;
-        if (dw + ww > this.bytes.length) throw new Error(`msgpack: ${ww} bytes past the end at ${dw}`);
-        return this.at = dw + ww, dw
+      take(mm) {
+        const Hm = this.at;
+        if (Hm + mm > this.bytes.length) throw new Error(`msgpack: ${mm} bytes past the end at ${Hm}`);
+        return this.at = Hm + mm, Hm
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -196,946 +196,946 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(ww) {
-        const dw = this.take(8);
-        return ww ? this.view.getBigInt64(dw, !1) : this.view.getBigUint64(dw, !1)
+      int64(mm) {
+        const Hm = this.take(8);
+        return mm ? this.view.getBigInt64(Hm, !1) : this.view.getBigUint64(Hm, !1)
       }
-      str(ww) {
-        const dw = this.take(ww),
-          xw = this.bytes;
-        if (ww < 16) {
-          let Kw = "";
-          for (let ow = dw; ow < dw + ww; ow++) {
-            const vw = xw[ow];
-            if (vw >= 128) return sw.decode(xw.subarray(dw, dw + ww));
-            Kw += String.fromCharCode(vw)
+      str(mm) {
+        const Hm = this.take(mm),
+          Um = this.bytes;
+        if (mm < 16) {
+          let xm = "";
+          for (let Am = Hm; Am < Hm + mm; Am++) {
+            const Dm = Um[Am];
+            if (Dm >= 128) return dm.decode(Um.subarray(Hm, Hm + mm));
+            xm += String.fromCharCode(Dm)
           }
-          return Kw
+          return xm
         }
-        return sw.decode(xw.subarray(dw, dw + ww))
+        return dm.decode(Um.subarray(Hm, Hm + mm))
       }
-      bin(ww) {
-        const dw = this.take(ww);
-        return this.bytes.subarray(dw, dw + ww)
+      bin(mm) {
+        const Hm = this.take(mm);
+        return this.bytes.subarray(Hm, Hm + mm)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(ww) {
+      array(mm) {
         this.enter();
-        const dw = [];
-        for (let xw = 0; xw < ww; xw++) dw.push(this.value());
-        return this.depth--, dw
+        const Hm = [];
+        for (let Um = 0; Um < mm; Um++) Hm.push(this.value());
+        return this.depth--, Hm
       }
-      map(ww) {
+      map(mm) {
         this.enter();
-        const dw = {};
-        for (let xw = 0; xw < ww; xw++) {
-          const ww = this.value(),
-            xw = this.value();
-          dw["__proto__" === ww ? "__proto_" : String(ww)] = xw
+        const Hm = {};
+        for (let Um = 0; Um < mm; Um++) {
+          const mm = this.value(),
+            Um = this.value();
+          Hm["__proto__" === mm ? "__proto_" : String(mm)] = Um
         }
-        return this.depth--, dw
+        return this.depth--, Hm
       }
-      ext(ww) {
-        const dw = this.view.getInt8(this.take(1)),
-          xw = this.take(ww);
-        if (0 !== dw) {
-          if (-1 === dw) {
-            if (1 === ww) return new Date(NaN);
-            if (4 === ww) return new Date(1e3 * this.view.getUint32(xw, !1));
-            if (8 === ww) {
-              const ww = this.view.getUint32(xw, !1),
-                dw = ww >>> 2,
-                sw = 4294967296 * (3 & ww) + this.view.getUint32(xw + 4, !1);
-              return new Date(1e3 * sw + dw / 1e6)
+      ext(mm) {
+        const Hm = this.view.getInt8(this.take(1)),
+          Um = this.take(mm);
+        if (0 !== Hm) {
+          if (-1 === Hm) {
+            if (1 === mm) return new Date(NaN);
+            if (4 === mm) return new Date(1e3 * this.view.getUint32(Um, !1));
+            if (8 === mm) {
+              const mm = this.view.getUint32(Um, !1),
+                Hm = mm >>> 2,
+                dm = 4294967296 * (3 & mm) + this.view.getUint32(Um + 4, !1);
+              return new Date(1e3 * dm + Hm / 1e6)
             }
-            if (12 === ww) {
-              const ww = this.view.getUint32(xw, !1),
-                dw = 4294967296 * this.view.getInt32(xw + 4, !1) + this.view.getUint32(xw + 8, !1);
-              return new Date(1e3 * dw + ww / 1e6)
+            if (12 === mm) {
+              const mm = this.view.getUint32(Um, !1),
+                Hm = 4294967296 * this.view.getInt32(Um + 4, !1) + this.view.getUint32(Um + 8, !1);
+              return new Date(1e3 * Hm + mm / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${dw} of ${ww} bytes`)
+          throw new Error(`msgpack: ext type ${Hm} of ${mm} bytes`)
         }
       }
     }
-    const vw = new TextEncoder,
-      Ow = -(2n ** 63n),
-      Ww = 2n ** 63n - 1n,
-      Sw = 2n ** 64n - 1n;
+    const Dm = new TextEncoder,
+      Bm = -(2n ** 63n),
+      Pm = 2n ** 63n - 1n,
+      Lm = 2n ** 64n - 1n;
 
-    function Cw(ww) {
-      const dw = new Hw;
-      return dw.value(ww, 0), dw.bytes()
+    function Fm(mm) {
+      const Hm = new hm;
+      return Hm.value(mm, 0), Hm.bytes()
     }
-    class Hw {
+    class hm {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(ww, dw) {
-        if (dw > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof ww) {
+      value(mm, Hm) {
+        if (Hm > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof mm) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(ww ? 195 : 194);
+            return void this.u8(mm ? 195 : 194);
           case "number":
-            return void this.number(ww);
+            return void this.number(mm);
           case "bigint":
-            return void this.bigint(ww);
+            return void this.bigint(mm);
           case "string":
-            return void this.string(ww);
+            return void this.string(mm);
           case "object":
-            if (null === ww) this.u8(192);
-            else if (ww instanceof Uint8Array) this.head(ww.length, 196, -1, 197, 198), this.room(ww.length), this.buf.set(ww, this.at), this.at += ww.length;
-            else if (Array.isArray(ww)) {
-              this.head(ww.length, 220, 144, 220, 221);
-              for (const xw of ww) this.value(xw, dw + 1)
+            if (null === mm) this.u8(192);
+            else if (mm instanceof Uint8Array) this.head(mm.length, 196, -1, 197, 198), this.room(mm.length), this.buf.set(mm, this.at), this.at += mm.length;
+            else if (Array.isArray(mm)) {
+              this.head(mm.length, 220, 144, 220, 221);
+              for (const Um of mm) this.value(Um, Hm + 1)
             } else {
-              var xw, sw;
-              if (Object.getPrototypeOf(ww) !== Object.prototype && null !== Object.getPrototypeOf(ww)) throw new Error(`msgpack: can't encode a ${null!==(xw=null===(sw=ww.constructor)||void 0===sw?void 0:sw.name)&&void 0!==xw?xw:"object"}`);
+              var Um, dm;
+              if (Object.getPrototypeOf(mm) !== Object.prototype && null !== Object.getPrototypeOf(mm)) throw new Error(`msgpack: can't encode a ${null!==(Um=null===(dm=mm.constructor)||void 0===dm?void 0:dm.name)&&void 0!==Um?Um:"object"}`);
               {
-                const xw = Object.keys(ww);
-                this.head(xw.length, 222, 128, 222, 223);
-                for (const sw of xw) this.string(sw), this.value(ww[sw], dw + 1)
+                const Um = Object.keys(mm);
+                this.head(Um.length, 222, 128, 222, 223);
+                for (const dm of Um) this.string(dm), this.value(mm[dm], Hm + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof ww)
+            throw new Error("msgpack: can't encode a " + typeof mm)
         }
       }
-      number(ww) {
-        Number.isInteger(ww) && ww >= -2147483648 && ww <= 4294967295 ? ww >= 0 ? ww < 128 ? this.u8(ww) : ww < 256 ? (this.u8(204), this.u8(ww)) : ww < 65536 ? (this.u8(205), this.u16(ww)) : (this.u8(206), this.u32(ww)) : ww >= -32 ? this.u8(ww + 256) : ww >= -128 ? (this.u8(208), this.u8(ww + 256)) : ww >= -32768 ? (this.u8(209), this.u16(ww + 65536)) : (this.u8(210), this.u32(ww >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, ww, !1), this.at += 8)
+      number(mm) {
+        Number.isInteger(mm) && mm >= -2147483648 && mm <= 4294967295 ? mm >= 0 ? mm < 128 ? this.u8(mm) : mm < 256 ? (this.u8(204), this.u8(mm)) : mm < 65536 ? (this.u8(205), this.u16(mm)) : (this.u8(206), this.u32(mm)) : mm >= -32 ? this.u8(mm + 256) : mm >= -128 ? (this.u8(208), this.u8(mm + 256)) : mm >= -32768 ? (this.u8(209), this.u16(mm + 65536)) : (this.u8(210), this.u32(mm >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, mm, !1), this.at += 8)
       }
-      bigint(ww) {
-        const dw = ww >= Ow && ww <= Ww;
-        if (!dw && (ww < 0n || ww > Sw)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(dw ? 211 : 207), this.room(8), dw ? this.view.setBigInt64(this.at, ww, !1) : this.view.setBigUint64(this.at, ww, !1), this.at += 8
+      bigint(mm) {
+        const Hm = mm >= Bm && mm <= Pm;
+        if (!Hm && (mm < 0n || mm > Lm)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(Hm ? 211 : 207), this.room(8), Hm ? this.view.setBigInt64(this.at, mm, !1) : this.view.setBigUint64(this.at, mm, !1), this.at += 8
       }
-      string(ww) {
-        const dw = vw.encode(ww);
-        this.head(dw.length, 217, 160, 218, 219), this.room(dw.length), this.buf.set(dw, this.at), this.at += dw.length
+      string(mm) {
+        const Hm = Dm.encode(mm);
+        this.head(Hm.length, 217, 160, 218, 219), this.room(Hm.length), this.buf.set(Hm, this.at), this.at += Hm.length
       }
-      head(ww, dw, xw, sw, Kw) {
-        xw >= 0 && ww < (160 === xw ? 32 : 16) ? this.u8(xw | ww) : dw !== sw && ww < 256 ? (this.u8(dw), this.u8(ww)) : ww < 65536 ? (this.u8(sw), this.u16(ww)) : (this.u8(Kw), this.u32(ww))
+      head(mm, Hm, Um, dm, xm) {
+        Um >= 0 && mm < (160 === Um ? 32 : 16) ? this.u8(Um | mm) : Hm !== dm && mm < 256 ? (this.u8(Hm), this.u8(mm)) : mm < 65536 ? (this.u8(dm), this.u16(mm)) : (this.u8(xm), this.u32(mm))
       }
-      room(ww) {
-        if (this.at + ww <= this.buf.length) return;
-        let dw = 2 * this.buf.length;
-        for (; dw < this.at + ww;) dw *= 2;
-        const xw = new Uint8Array(dw);
-        xw.set(this.buf.subarray(0, this.at)), this.buf = xw, this.view = new DataView(xw.buffer)
+      room(mm) {
+        if (this.at + mm <= this.buf.length) return;
+        let Hm = 2 * this.buf.length;
+        for (; Hm < this.at + mm;) Hm *= 2;
+        const Um = new Uint8Array(Hm);
+        Um.set(this.buf.subarray(0, this.at)), this.buf = Um, this.view = new DataView(Um.buffer)
       }
-      u8(ww) {
-        this.room(1), this.buf[this.at++] = ww
+      u8(mm) {
+        this.room(1), this.buf[this.at++] = mm
       }
-      u16(ww) {
-        this.room(2), this.view.setUint16(this.at, ww, !1), this.at += 2
+      u16(mm) {
+        this.room(2), this.view.setUint16(this.at, mm, !1), this.at += 2
       }
-      u32(ww) {
-        this.room(4), this.view.setUint32(this.at, ww, !1), this.at += 4
+      u32(mm) {
+        this.room(4), this.view.setUint32(this.at, mm, !1), this.at += 4
       }
     }
   },
-  44480: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => vw
+  44771: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Dm
     });
-    var sw = xw(44466);
-    const Kw = new TextDecoder("utf-8", {
+    var dm = Um(44753);
+    const xm = new TextDecoder("utf-8", {
       ignoreBOM: !0
     });
-    class ow {
-      constructor(ww) {
-        this.buf = ww, this.at = 0, this.view = null
+    class Am {
+      constructor(mm) {
+        this.buf = mm, this.at = 0, this.view = null
       }
       bool() {
         return 0 !== this.u8()
       }
       long() {
-        let ww = this.u8(),
-          dw = 127 & ww,
-          xw = 128;
-        for (; 128 & ww;) {
-          if (xw > 2 ** 63) throw new RangeError("avro: varint too long");
-          ww = this.u8(), dw += (127 & ww) * xw, xw *= 128
+        let mm = this.u8(),
+          Hm = 127 & mm,
+          Um = 128;
+        for (; 128 & mm;) {
+          if (Um > 2 ** 63) throw new RangeError("avro: varint too long");
+          mm = this.u8(), Hm += (127 & mm) * Um, Um *= 128
         }
-        return dw % 2 === 1 ? -(dw + 1) / 2 : dw / 2
+        return Hm % 2 === 1 ? -(Hm + 1) / 2 : Hm / 2
       }
       float() {
-        const ww = this.take(4);
-        return this.floats().getFloat32(ww, !0)
+        const mm = this.take(4);
+        return this.floats().getFloat32(mm, !0)
       }
       double() {
-        const ww = this.take(8);
-        return this.floats().getFloat64(ww, !0)
+        const mm = this.take(8);
+        return this.floats().getFloat64(mm, !0)
       }
       str() {
-        const ww = this.size(),
-          dw = this.take(ww),
-          xw = dw + ww;
-        if (ww <= 32) {
-          let ww = "";
-          for (let sw = dw; sw < xw; sw++) {
-            const ow = this.buf[sw];
-            if (ow >= 128) return Kw.decode(this.buf.subarray(dw, xw));
-            ww += String.fromCharCode(ow)
+        const mm = this.size(),
+          Hm = this.take(mm),
+          Um = Hm + mm;
+        if (mm <= 32) {
+          let mm = "";
+          for (let dm = Hm; dm < Um; dm++) {
+            const Am = this.buf[dm];
+            if (Am >= 128) return xm.decode(this.buf.subarray(Hm, Um));
+            mm += String.fromCharCode(Am)
           }
-          return ww
+          return mm
         }
-        return Kw.decode(this.buf.subarray(dw, xw))
+        return xm.decode(this.buf.subarray(Hm, Um))
       }
       bytes() {
         return this.fixed(this.size())
       }
-      fixed(ww) {
-        const dw = this.take(ww);
-        return this.buf.slice(dw, dw + ww)
+      fixed(mm) {
+        const Hm = this.take(mm);
+        return this.buf.slice(Hm, Hm + mm)
       }
-      index(ww) {
-        const dw = this.long();
-        if (!(dw >= 0 && dw < ww)) throw new RangeError(`avro: index ${dw} of ${ww}`);
-        return dw
+      index(mm) {
+        const Hm = this.long();
+        if (!(Hm >= 0 && Hm < mm)) throw new RangeError(`avro: index ${Hm} of ${mm}`);
+        return Hm
       }
-      Pb(ww) {
-        const dw = [];
-        for (let xw = this.long(); 0 !== xw; xw = this.long()) {
-          xw = this.block(xw);
-          for (let sw = 0; sw < xw; sw++) dw.push(ww(this))
+      ih(mm) {
+        const Hm = [];
+        for (let Um = this.long(); 0 !== Um; Um = this.long()) {
+          Um = this.block(Um);
+          for (let dm = 0; dm < Um; dm++) Hm.push(mm(this))
         }
-        return dw
+        return Hm
       }
-      map(ww) {
-        const dw = {};
-        for (let xw = this.long(); 0 !== xw; xw = this.long()) {
-          xw = this.block(xw);
-          for (let sw = 0; sw < xw; sw++) {
-            dw[this.str()] = ww(this)
+      map(mm) {
+        const Hm = {};
+        for (let Um = this.long(); 0 !== Um; Um = this.long()) {
+          Um = this.block(Um);
+          for (let dm = 0; dm < Um; dm++) {
+            Hm[this.str()] = mm(this)
           }
         }
-        return dw
+        return Hm
       }
       end() {
         if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
       }
-      block(ww) {
-        let dw = ww;
-        if (dw < 0 && (dw = -dw, this.long()), dw > this.buf.length - this.at) throw new RangeError(`avro: block of ${dw} items in ${this.buf.length-this.at} bytes`);
-        return dw
+      block(mm) {
+        let Hm = mm;
+        if (Hm < 0 && (Hm = -Hm, this.long()), Hm > this.buf.length - this.at) throw new RangeError(`avro: block of ${Hm} items in ${this.buf.length-this.at} bytes`);
+        return Hm
       }
       floats() {
         return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
       }
       size() {
-        const ww = this.long();
-        if (ww < 0) throw new RangeError(`avro: length ${ww}`);
-        return ww
+        const mm = this.long();
+        if (mm < 0) throw new RangeError(`avro: length ${mm}`);
+        return mm
       }
       u8() {
-        const ww = this.buf[this.at];
-        if (void 0 === ww) throw new RangeError("avro: truncated");
-        return this.at++, ww
+        const mm = this.buf[this.at];
+        if (void 0 === mm) throw new RangeError("avro: truncated");
+        return this.at++, mm
       }
-      take(ww) {
-        const dw = this.at;
-        if (ww > this.buf.length - dw) throw new RangeError("avro: truncated");
-        return this.at = dw + ww, dw
+      take(mm) {
+        const Hm = this.at;
+        if (mm > this.buf.length - Hm) throw new RangeError("avro: truncated");
+        return this.at = Hm + mm, Hm
       }
     }
 
-    function vw(ww, dw) {
-      const xw = new ow(dw),
-        Kw = (0, sw.kb)(ww, xw);
-      return xw.end(), Kw
+    function Dm(mm, Hm) {
+      const Um = new Am(Hm),
+        xm = (0, dm.mb)(mm, Um);
+      return Um.end(), xm
     }
   },
-  44466: (ww, dw, xw) => {
-    xw.d(dw, {
-      A: () => pw,
-      E: () => Kw,
-      H: () => Ow,
-      I: () => mw,
-      K: () => fw,
-      M: () => Ew,
-      Q: () => Pw,
-      S: () => Cw,
-      V: () => Hw,
-      Z: () => Jw,
-      ab: () => Dw,
-      b: () => Nw,
-      bb: () => Vw,
-      d: () => tw,
-      db: () => Yw,
-      e: () => Mw,
-      f: () => nw,
-      hb: () => Ww,
-      i: () => yw,
-      kb: () => Tw,
-      m: () => sw,
-      o: () => ow,
-      s: () => Iw,
-      t: () => bw,
-      x: () => Sw,
-      y: () => vw
+  44753: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      A: () => Lm,
+      B: () => Dm,
+      F: () => tm,
+      G: () => xm,
+      H: () => Bm,
+      L: () => am,
+      P: () => cm,
+      R: () => qm,
+      T: () => Km,
+      U: () => Fm,
+      X: () => hm,
+      Z: () => Xm,
+      _: () => km,
+      cb: () => sm,
+      d: () => Mm,
+      g: () => lm,
+      gb: () => Rm,
+      jb: () => Pm,
+      k: () => Im,
+      l: () => Nm,
+      m: () => Qm,
+      mb: () => jm,
+      p: () => dm,
+      t: () => Am,
+      x: () => pm,
+      z: () => bm
     });
-    const sw = 2,
-      Kw = 12,
-      ow = 27,
-      vw = 40,
-      Ow = 52,
-      Ww = 59,
-      Sw = 63,
-      Cw = 83,
-      Hw = 84,
-      bw = 89,
-      mw = 91,
-      Dw = 93,
-      Yw = 94,
-      tw = 95,
-      Mw = 97,
-      nw = 101,
-      Vw = 102,
-      Iw = 73,
-      Nw = 16,
-      Pw = 86,
-      yw = 60,
-      Ew = 17,
-      fw = 56,
-      Jw = 100,
-      pw = 81;
+    const dm = 2,
+      xm = 12,
+      Am = 27,
+      Dm = 40,
+      Bm = 52,
+      Pm = 59,
+      Lm = 63,
+      Fm = 83,
+      hm = 84,
+      bm = 89,
+      am = 91,
+      km = 93,
+      Rm = 94,
+      lm = 95,
+      Im = 97,
+      Nm = 101,
+      sm = 102,
+      pm = 73,
+      Mm = 16,
+      Km = 86,
+      Qm = 60,
+      qm = 17,
+      cm = 56,
+      Xm = 100,
+      tm = 81;
 
-    function Tw(ww, dw) {
-      switch (ww) {
-        case sw:
-          return function(ww) {
+    function jm(mm, Hm) {
+      switch (mm) {
+        case dm:
+          return function(mm) {
             return {
-              Ss: Xw(ww),
-              bs: ww.float(),
-              Ds: ww.long()
+              wU: Gm(mm),
+              Hd: mm.float(),
+              Ud: mm.long()
             }
-          }(dw);
-        case Kw:
-          return function(ww) {
+          }(Hm);
+        case xm:
+          return function(mm) {
             return {
-              JK: jw(ww),
-              pK: jw(ww)
+              hx: zm(mm),
+              bx: zm(mm)
             }
-          }(dw);
-        case ow:
-          return function(ww) {
+          }(Hm);
+        case Am:
+          return function(mm) {
             return {
-              Hw: ww.bool(),
-              bw: jw(ww)
+              Fm: mm.bool(),
+              hm: zm(mm)
             }
-          }(dw);
-        case vw:
-          return dw.str();
-        case Ow:
-          return function(ww) {
+          }(Hm);
+        case Dm:
+          return Hm.str();
+        case Bm:
+          return function(mm) {
             return {
-              id: ww.long(),
-              hK: Od(ww)
+              id: mm.long(),
+              Kx: BH(mm)
             }
-          }(dw);
-        case Ww:
-          return function(ww) {
+          }(Hm);
+        case Pm:
+          return function(mm) {
             return {
-              YK: jw(ww),
-              tK: Sd(ww)
+              Gd: zm(mm),
+              wd: LH(mm)
             }
-          }(dw);
-        case Sw:
-          return dw.str();
-        case Cw:
-        case Hw:
-          return dw.long();
-        case bw:
-          return function(ww) {
+          }(Hm);
+        case Lm:
+          return Hm.str();
+        case Fm:
+        case hm:
+          return Hm.long();
+        case bm:
+          return function(mm) {
             return {
-              Bv: ww.long(),
-              Lv: ww.bool(),
-              gv: ww.float()
+              oD: mm.long(),
+              zD: mm.bool(),
+              JD: mm.float()
             }
-          }(dw);
-        case mw:
-          return dw.long();
-        case Dw:
-          return function(ww) {
+          }(Hm);
+        case am:
+          return Hm.long();
+        case km:
+          return function(mm) {
             return {
-              Ov: ww.bool(),
-              Wv: bd(ww)
+              SA: mm.bool(),
+              rA: bH(mm)
             }
-          }(dw);
-        case Yw:
-          return function(ww) {
+          }(Hm);
+        case Rm:
+          return function(mm) {
             return {
-              id: ww.str(),
-              position: Hd(ww),
-              aK: md(ww),
-              style: kw(ww),
-              jK: ww.bool()
+              id: mm.str(),
+              position: hH(mm),
+              Ix: aH(mm),
+              style: rm(mm),
+              Mx: mm.bool()
             }
-          }(dw);
-        case tw:
-          return function(ww) {
+          }(Hm);
+        case lm:
+          return function(mm) {
             return {
-              id: jw(ww)
+              id: zm(mm)
             }
-          }(dw);
-        case Mw:
-          return function(ww) {
+          }(Hm);
+        case Im:
+          return function(mm) {
             return {
-              Ms: ww.long(),
-              Vs: ww.str(),
-              Is: od(ww),
-              Ns: od(ww),
-              Ps: jw(ww),
-              ys: jw(ww),
-              Es: jw(ww),
-              ps: jw(ww),
-              Ts: jw(ww),
-              Us: od(ww),
-              hs: od(ww),
-              qs: jw(ww),
-              rs: jw(ww),
-              ls: jw(ww)
+              Ad: mm.long(),
+              Dd: mm.str(),
+              Bd: AH(mm),
+              Pd: AH(mm),
+              Ld: zm(mm),
+              Fd: zm(mm),
+              hd: zm(mm),
+              bd: zm(mm),
+              kd: zm(mm),
+              Rd: AH(mm),
+              ld: AH(mm),
+              Id: zm(mm),
+              Nd: zm(mm),
+              sd: zm(mm)
             }
-          }(dw);
-        case nw:
-          return dw.str();
-        case Vw:
-          return dw.long();
-        case Iw:
-          return function(ww) {
+          }(Hm);
+        case Nm:
+          return Hm.str();
+        case sm:
+          return Hm.long();
+        case pm:
+          return function(mm) {
             return {
-              Ev: ww.long(),
-              fv: ww.str(),
-              Jv: ww.float()
+              BD: mm.long(),
+              PD: mm.str(),
+              LD: mm.float()
             }
-          }(dw);
-        case Nw:
-          return function(ww) {
+          }(Hm);
+        case Mm:
+          return function(mm) {
             return {
-              Sv: ww.bool(),
-              Cv: jw(ww),
-              Hv: ww.str(),
-              bv: Yd(ww),
-              mv: Yd(ww),
-              Dv: ww.bool(),
-              Yv: ww.long(),
-              tv: td(ww)
+              gA: mm.bool(),
+              yA: zm(mm),
+              EA: mm.str(),
+              VA: RH(mm),
+              WA: RH(mm),
+              OA: mm.bool(),
+              GA: mm.long(),
+              wA: lH(mm)
             }
-          }(dw);
-        case Pw:
-          return function(ww) {
+          }(Hm);
+        case Km:
+          return function(mm) {
             return {
-              Cw: jw(ww)
+              Lm: zm(mm)
             }
-          }(dw);
-        case yw:
-          return function(ww) {
+          }(Hm);
+        case Qm:
+          return function(mm) {
             return {
-              Mx: ww.str(),
-              nx: ww.str(),
-              Vx: cd(ww),
-              Ix: ww.str(),
-              Nx: gw(ww),
-              Px: ww.float()
+              hU: mm.str(),
+              bU: mm.str(),
+              aU: IH(mm),
+              kU: mm.str(),
+              RU: im(mm),
+              lU: mm.float()
             }
-          }(dw);
-        case Ew:
-          return function(ww) {
+          }(Hm);
+        case qm:
+          return function(mm) {
             return {
-              Mx: ww.str(),
-              nx: ww.str(),
-              Vx: cd(ww)
+              hU: mm.str(),
+              bU: mm.str(),
+              aU: IH(mm)
             }
-          }(dw);
-        case fw:
-          return function(ww) {
-            return ww.Pb(Md)
-          }(dw);
-        case Jw:
-          return function(ww) {
+          }(Hm);
+        case cm:
+          return function(mm) {
+            return mm.ih(NH)
+          }(Hm);
+        case Xm:
+          return function(mm) {
             return {
-              av: Vd(ww),
-              uv: zw(ww)
+              RD: pH(mm),
+              MD: Em(mm)
             }
-          }(dw);
-        case pw:
-          return function(ww) {
+          }(Hm);
+        case tm:
+          return function(mm) {
             return {
-              od: ww.bool(),
-              vd: jw(ww),
-              Od: Nd(ww),
-              Sd: Qd(ww),
-              ox: ww.bool()
+              DH: mm.bool(),
+              BH: zm(mm),
+              PH: KH(mm),
+              hH: SH(mm),
+              mU: mm.bool()
             }
-          }(dw);
+          }(Hm);
         default:
-          throw new Error(`no reader for to-client message ${ww}`)
+          throw new Error(`no reader for to-client message ${mm}`)
       }
     }
 
-    function Uw(ww) {
+    function Zm(mm) {
       return {
-        entityName: ww.str()
+        entityName: mm.str()
       }
     }
 
-    function iw(ww) {
-      const dw = ww.index(4);
-      return 0 === dw ? ww.str() : 1 === dw ? ww.long() : 2 === dw ? ww.bool() : Uw(ww)
+    function Cm(mm) {
+      const Hm = mm.index(4);
+      return 0 === Hm ? mm.str() : 1 === Hm ? mm.long() : 2 === Hm ? mm.bool() : Zm(mm)
     }
 
-    function aw(ww) {
-      return 0 === ww.index(2) ? null : function(ww) {
-        return ww.map(iw)
-      }(ww)
+    function nm(mm) {
+      return 0 === mm.index(2) ? null : function(mm) {
+        return mm.map(Cm)
+      }(mm)
     }
 
-    function Aw(ww) {
+    function om(mm) {
       return {
-        translationKey: ww.str(),
-        params: aw(ww)
+        translationKey: mm.str(),
+        params: nm(mm)
       }
     }
 
-    function jw(ww) {
-      return 0 === ww.index(2) ? null : ww.str()
+    function zm(mm) {
+      return 0 === mm.index(2) ? null : mm.str()
     }
 
-    function hw(ww) {
-      return 0 === ww.index(2) ? null : function(ww) {
+    function Jm(mm) {
+      return 0 === mm.index(2) ? null : function(mm) {
         return {
-          color: jw(ww),
-          colour: jw(ww),
-          fontSize: jw(ww)
+          color: zm(mm),
+          colour: zm(mm),
+          fontSize: zm(mm)
         }
-      }(ww)
+      }(mm)
     }
 
-    function qw(ww) {
+    function um(mm) {
       return {
-        icon: ww.str(),
-        style: hw(ww)
+        icon: mm.str(),
+        style: Jm(mm)
       }
     }
 
-    function uw(ww) {
-      const dw = ww.index(3);
-      return 0 === dw ? {
-        string: ww.str()
-      } : 1 === dw ? {
-        styledEntityName: Uw(ww)
+    function Tm(mm) {
+      const Hm = mm.index(3);
+      return 0 === Hm ? {
+        string: mm.str()
+      } : 1 === Hm ? {
+        styledEntityName: Zm(mm)
       } : {
-        styledTranslatedText: Aw(ww)
+        styledTranslatedText: om(mm)
       }
     }
 
-    function rw(ww) {
-      const dw = ww.index(3);
-      return 0 === dw ? null : 1 === dw ? ww.str() : ww.long()
+    function em(mm) {
+      const Hm = mm.index(3);
+      return 0 === Hm ? null : 1 === Hm ? mm.str() : mm.long()
     }
 
-    function lw(ww) {
-      return 0 === ww.index(2) ? null : ww.float()
+    function Sm(mm) {
+      return 0 === mm.index(2) ? null : mm.float()
     }
 
-    function kw(ww) {
-      return 0 === ww.index(2) ? null : function(ww) {
+    function rm(mm) {
+      return 0 === mm.index(2) ? null : function(mm) {
         return {
-          color: jw(ww),
-          colour: jw(ww),
-          fontWeight: rw(ww),
-          fontStyle: jw(ww),
-          fontSize: jw(ww),
-          opacity: lw(ww)
+          color: zm(mm),
+          colour: zm(mm),
+          fontWeight: em(mm),
+          fontStyle: zm(mm),
+          fontSize: zm(mm),
+          opacity: Sm(mm)
         }
-      }(ww)
+      }(mm)
     }
 
-    function Qw(ww) {
+    function gm(mm) {
       return {
-        str: uw(ww),
-        style: kw(ww),
-        clickableUrl: jw(ww)
+        str: Tm(mm),
+        style: rm(mm),
+        clickableUrl: zm(mm)
       }
     }
 
-    function Rw(ww) {
-      return ww.str()
+    function ym(mm) {
+      return mm.str()
     }
 
-    function zw(ww) {
-      return ww.Pb(Rw)
+    function Em(mm) {
+      return mm.ih(ym)
     }
 
-    function ew(ww) {
-      return 0 === ww.index(2) ? null : zw(ww)
+    function Vm(mm) {
+      return 0 === mm.index(2) ? null : Em(mm)
     }
 
-    function Gw(ww) {
+    function Wm(mm) {
       return {
-        type: ww.str(),
-        progress: ww.float(),
-        width: jw(ww),
-        height: jw(ww),
-        colours: ew(ww),
-        backgroundColour: jw(ww)
+        type: mm.str(),
+        progress: mm.float(),
+        width: zm(mm),
+        height: zm(mm),
+        colours: Vm(mm),
+        backgroundColour: zm(mm)
       }
     }
 
-    function Fw(ww) {
+    function Om(mm) {
       return {
-        type: ww.str(),
-        action: ww.str(),
-        style: kw(ww)
+        type: mm.str(),
+        action: mm.str(),
+        style: rm(mm)
       }
     }
 
-    function Zw(ww) {
-      const dw = ww.index(7);
-      return 0 === dw ? {
-        string: ww.str()
-      } : 1 === dw ? {
-        entityName: Uw(ww)
-      } : 2 === dw ? {
-        translatedText: Aw(ww)
-      } : 3 === dw ? {
-        styledIcon: qw(ww)
-      } : 4 === dw ? {
-        Cs: Qw(ww)
-      } : 5 === dw ? {
-        styledProgressBar: Gw(ww)
+    function fm(mm) {
+      const Hm = mm.index(7);
+      return 0 === Hm ? {
+        string: mm.str()
+      } : 1 === Hm ? {
+        entityName: Zm(mm)
+      } : 2 === Hm ? {
+        translatedText: om(mm)
+      } : 3 === Hm ? {
+        styledIcon: um(mm)
+      } : 4 === Hm ? {
+        YU: gm(mm)
+      } : 5 === Hm ? {
+        styledProgressBar: Wm(mm)
       } : {
-        styledKeyBinding: Fw(ww)
+        styledKeyBinding: Om(mm)
       }
     }
 
-    function Xw(ww) {
-      return ww.Pb(Zw)
+    function Gm(mm) {
+      return mm.ih(fm)
     }
-    const Bw = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
+    const wm = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
 
-    function Lw(ww) {
-      return Bw[ww.index(5)]
-    }
-
-    function gw(ww) {
-      return 0 === ww.index(2) ? null : ww.double()
+    function Ym(mm) {
+      return wm[mm.index(5)]
     }
 
-    function wd(ww) {
-      return 0 === ww.index(2) ? null : function(ww) {
+    function im(mm) {
+      return 0 === mm.index(2) ? null : mm.double()
+    }
+
+    function mH(mm) {
+      return 0 === mm.index(2) ? null : function(mm) {
         return {
-          lK: gw(ww),
-          kK: ww.double(),
-          QK: ww.double(),
-          RK: ww.bool(),
-          description: Xw(ww),
-          zK: ww.str(),
-          scale: gw(ww),
-          rotation: gw(ww)
+          Xx: im(mm),
+          jx: mm.double(),
+          Zx: mm.double(),
+          Cx: mm.bool(),
+          description: Gm(mm),
+          nx: mm.str(),
+          scale: im(mm),
+          rotation: im(mm)
         }
-      }(ww)
+      }(mm)
     }
 
-    function dd(ww) {
-      return 0 === ww.index(2) ? null : ww.bool()
+    function HH(mm) {
+      return 0 === mm.index(2) ? null : mm.bool()
     }
 
-    function xd(ww) {
-      return 0 === ww.index(2) ? null : function(ww) {
+    function UH(mm) {
+      return 0 === mm.index(2) ? null : function(mm) {
         return {
-          GK: ww.double(),
-          icon: ww.str(),
-          label: Xw(ww),
-          FK: ww.bool(),
-          scale: gw(ww),
-          rotation: gw(ww),
-          ZK: dd(ww)
+          zx: mm.double(),
+          icon: mm.str(),
+          label: Gm(mm),
+          Jx: mm.bool(),
+          scale: im(mm),
+          rotation: im(mm),
+          ux: HH(mm)
         }
-      }(ww)
+      }(mm)
     }
 
-    function sd(ww) {
-      return 0 === ww.index(2) ? null : function(ww) {
+    function dH(mm) {
+      return 0 === mm.index(2) ? null : function(mm) {
         return {
-          lK: gw(ww),
-          BK: ww.double(),
-          LK: ww.double(),
-          gK: ww.double(),
-          gravity: ww.double(),
-          wo: ww.double(),
-          xo: ww.double(),
-          Ko: ww.double(),
-          RK: ww.bool(),
-          description: Xw(ww),
-          icon: jw(ww)
+          Xx: im(mm),
+          Sx: mm.double(),
+          gx: mm.double(),
+          yx: mm.double(),
+          gravity: mm.double(),
+          Ex: mm.double(),
+          Vx: mm.double(),
+          Wx: mm.double(),
+          Cx: mm.bool(),
+          description: Gm(mm),
+          icon: zm(mm)
         }
-      }(ww)
+      }(mm)
     }
 
-    function Kd(ww) {
-      return 0 === ww.index(2) ? null : function(ww) {
+    function xH(mm) {
+      return 0 === mm.index(2) ? null : function(mm) {
         return {
-          speed: ww.double(),
-          vo: ww.double(),
-          label: Xw(ww),
-          icon: jw(ww),
-          scale: gw(ww),
-          rotation: gw(ww)
+          speed: mm.double(),
+          Gx: mm.double(),
+          label: Gm(mm),
+          icon: zm(mm),
+          scale: im(mm),
+          rotation: im(mm)
         }
-      }(ww)
+      }(mm)
     }
 
-    function od(ww) {
-      return 0 === ww.index(2) ? null : ww.long()
+    function AH(mm) {
+      return 0 === mm.index(2) ? null : mm.long()
     }
 
-    function vd(ww) {
-      return 0 === ww.index(2) ? null : function(ww) {
+    function DH(mm) {
+      return 0 === mm.index(2) ? null : function(mm) {
         return {
-          Wo: ww.long(),
-          Co: ww.double(),
-          Ho: ww.double(),
-          bo: od(ww),
-          label: Xw(ww),
-          icon: jw(ww)
+          Yx: mm.long(),
+          ix: mm.double(),
+          mA: mm.double(),
+          HA: AH(mm),
+          label: Gm(mm),
+          icon: zm(mm)
         }
-      }(ww)
+      }(mm)
     }
 
-    function Od(ww) {
+    function BH(mm) {
       return {
-        type: Lw(ww),
-        progressBar: wd(ww),
-        timedClick: xd(ww),
-        gravityBar: sd(ww),
-        precisionBar: Kd(ww),
-        rhythmClick: vd(ww)
+        type: Ym(mm),
+        progressBar: mH(mm),
+        timedClick: UH(mm),
+        gravityBar: dH(mm),
+        precisionBar: xH(mm),
+        rhythmClick: DH(mm)
       }
     }
-    const Wd = ["playerGone", "rateLimited"];
+    const PH = ["playerGone", "rateLimited"];
 
-    function Sd(ww) {
-      return 0 === ww.index(2) ? null : function(ww) {
-        return Wd[ww.index(2)]
-      }(ww)
+    function LH(mm) {
+      return 0 === mm.index(2) ? null : function(mm) {
+        return PH[mm.index(2)]
+      }(mm)
     }
 
-    function Cd(ww) {
-      return ww.float()
+    function FH(mm) {
+      return mm.float()
     }
 
-    function Hd(ww) {
-      return ww.Pb(Cd)
+    function hH(mm) {
+      return mm.ih(FH)
     }
 
-    function bd(ww) {
-      return 0 === ww.index(2) ? null : Hd(ww)
+    function bH(mm) {
+      return 0 === mm.index(2) ? null : hH(mm)
     }
 
-    function md(ww) {
-      return 0 === ww.index(2) ? null : Xw(ww)
+    function aH(mm) {
+      return 0 === mm.index(2) ? null : Gm(mm)
     }
 
-    function Dd(ww) {
-      return ww.long()
+    function kH(mm) {
+      return mm.long()
     }
 
-    function Yd(ww) {
-      return 0 === ww.index(2) ? null : function(ww) {
-        return ww.Pb(Dd)
-      }(ww)
+    function RH(mm) {
+      return 0 === mm.index(2) ? null : function(mm) {
+        return mm.ih(kH)
+      }(mm)
     }
 
-    function td(ww) {
-      return 0 === ww.index(2) ? null : function(ww) {
+    function lH(mm) {
+      return 0 === mm.index(2) ? null : function(mm) {
         return {
-          Ox: ww.str(),
-          mx: ww.long()
+          UU: mm.str(),
+          PU: mm.long()
         }
-      }(ww)
+      }(mm)
     }
 
-    function cd(ww) {
-      const dw = ww.index(3);
-      return 0 === dw ? null : 1 === dw ? ww.str() : Aw(ww)
+    function IH(mm) {
+      const Hm = mm.index(3);
+      return 0 === Hm ? null : 1 === Hm ? mm.str() : om(mm)
     }
 
-    function Md(ww) {
+    function NH(mm) {
       return {
-        MK: ww.str(),
-        nK: ww.str(),
-        VK: ww.str()
+        mx: mm.str(),
+        Hx: mm.str(),
+        Ux: mm.str()
       }
     }
 
-    function nd(ww) {
+    function sH(mm) {
       return {
-        Av: ww.str(),
-        jv: jw(ww),
-        hv: jw(ww),
-        qv: zw(ww)
+        lD: mm.str(),
+        ND: zm(mm),
+        sD: zm(mm),
+        pD: Em(mm)
       }
     }
 
-    function Vd(ww) {
-      return ww.Pb(nd)
+    function pH(mm) {
+      return mm.ih(sH)
     }
 
-    function Id(ww) {
+    function MH(mm) {
       return {
-        Wd: ww.str(),
-        x: ww.long(),
-        y: ww.long(),
-        z: ww.long()
+        FH: mm.str(),
+        x: mm.long(),
+        y: mm.long(),
+        z: mm.long()
       }
     }
 
-    function Nd(ww) {
-      return ww.Pb(Id)
+    function KH(mm) {
+      return mm.ih(MH)
     }
 
-    function Pd(ww) {
-      return 0 === ww.index(2) ? null : function(ww) {
+    function QH(mm) {
+      return 0 === mm.index(2) ? null : function(mm) {
         return {
-          jd: ww.float(),
-          hd: ww.long(),
-          qd: ww.long()
+          nH: mm.float(),
+          oH: mm.long(),
+          zH: mm.long()
         }
-      }(ww)
+      }(mm)
     }
 
-    function yd(ww) {
+    function qH(mm) {
       return {
-        blockName: ww.str(),
-        yd: ww.bool(),
-        Ed: ww.bool(),
-        fd: ww.bool(),
-        Jd: ww.float(),
-        pd: ww.float(),
-        Td: ww.long(),
-        Ud: Pd(ww)
+        blockName: mm.str(),
+        qH: mm.bool(),
+        cH: mm.bool(),
+        vH: mm.bool(),
+        XH: mm.float(),
+        tH: mm.float(),
+        jH: mm.long(),
+        ZH: QH(mm)
       }
     }
 
-    function Ed(ww) {
-      return 0 === ww.index(2) ? null : function(ww) {
-        return ww.Pb(yd)
-      }(ww)
+    function cH(mm) {
+      return 0 === mm.index(2) ? null : function(mm) {
+        return mm.ih(qH)
+      }(mm)
     }
 
-    function fd(ww) {
+    function vH(mm) {
       return {
-        Id: ww.str(),
-        Nd: Ed(ww)
+        pH: mm.str(),
+        KH: cH(mm)
       }
     }
 
-    function Jd(ww) {
+    function XH(mm) {
       return {
-        blockName: ww.str(),
-        frequency: ww.float()
+        blockName: mm.str(),
+        frequency: mm.float()
       }
     }
 
-    function pd(ww) {
-      return ww.Pb(Jd)
+    function tH(mm) {
+      return mm.ih(XH)
     }
 
-    function Td(ww) {
+    function jH(mm) {
       return {
-        ld: ww.str(),
-        kd: ww.str(),
-        frequency: ww.float(),
-        Qd: pd(ww)
+        TH: mm.str(),
+        eH: mm.str(),
+        frequency: mm.float(),
+        SH: tH(mm)
       }
     }
 
-    function Ud(ww) {
-      return ww.Pb(Td)
+    function ZH(mm) {
+      return mm.ih(jH)
     }
 
-    function Ad(ww) {
+    function CH(mm) {
       return {
-        blockName: ww.str(),
-        radius: ww.long(),
-        Gd: ww.long(),
-        bd: ww.long(),
-        Dd: ww.long(),
-        Fd: ww.float()
+        blockName: mm.str(),
+        radius: mm.long(),
+        EH: mm.long(),
+        kH: mm.long(),
+        RH: mm.long(),
+        VH: mm.float()
       }
     }
 
-    function jd(ww) {
-      return ww.Pb(Ad)
+    function nH(mm) {
+      return mm.ih(CH)
     }
 
-    function hd(ww) {
+    function oH(mm) {
       return {
-        bd: ww.long(),
-        Dd: ww.long(),
-        Yd: ww.long(),
-        Md: ww.bool(),
-        nd: fd(ww),
-        ud: Ud(ww),
-        zd: jd(ww)
+        kH: mm.long(),
+        RH: mm.long(),
+        lH: mm.long(),
+        IH: mm.bool(),
+        NH: vH(mm),
+        JH: ZH(mm),
+        gH: nH(mm)
       }
     }
 
-    function qd(ww) {
-      return ww.Pb(hd)
+    function zH(mm) {
+      return mm.ih(oH)
     }
 
-    function ud(ww) {
-      return 0 === ww.index(2) ? null : function(ww) {
+    function JH(mm) {
+      return 0 === mm.index(2) ? null : function(mm) {
         return {
-          name: ww.str(),
-          Ld: jw(ww)
+          name: mm.str(),
+          GH: zm(mm)
         }
-      }(ww)
+      }(mm)
     }
 
-    function rd(ww) {
-      return 0 === ww.index(2) ? null : function(ww) {
+    function uH(mm) {
+      return 0 === mm.index(2) ? null : function(mm) {
         return {
-          terrain: ud(ww),
-          gd: jd(ww)
+          terrain: JH(mm),
+          wH: nH(mm)
         }
-      }(ww)
+      }(mm)
     }
 
-    function ld(ww) {
+    function TH(mm) {
       return {
-        x: ww.long(),
-        z: ww.long()
+        x: mm.long(),
+        z: mm.long()
       }
     }
 
-    function kd(ww) {
-      return 0 === ww.index(2) ? null : function(ww) {
-        return ww.Pb(ld)
-      }(ww)
+    function eH(mm) {
+      return 0 === mm.index(2) ? null : function(mm) {
+        return mm.ih(TH)
+      }(mm)
     }
 
-    function Qd(ww) {
-      return 0 === ww.index(2) ? null : function(ww) {
+    function SH(mm) {
+      return 0 === mm.index(2) ? null : function(mm) {
         return {
-          layers: qd(ww),
-          Zd: rd(ww),
-          wx: kd(ww)
+          layers: zH(mm),
+          WH: uH(mm),
+          YH: eH(mm)
         }
-      }(ww)
+      }(mm)
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

@@ -1,224 +1,224 @@
 export const id = 201;
 export const ids = [201];
 export const modules = {
-  55079: (ww, dw, xw) => {
-    xw.d(dw, {
-      startHarnessShaderPack: () => Hw
+  55313: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      startHarnessShaderPack: () => hm
     });
-    var sw = xw(10936),
-      Kw = xw(8748),
-      ow = xw(6436),
-      vw = xw(10986),
-      Ow = xw(8742),
-      Ww = xw(42738),
-      Sw = xw(11e3),
-      Cw = xw(11009);
-    async function Hw(ww, dw) {
+    var dm = Um(11013),
+      xm = Um(8818),
+      Am = Um(6449),
+      Dm = Um(11061),
+      Bm = Um(8811),
+      Pm = Um(43023),
+      Lm = Um(11078),
+      Fm = Um(11093);
+    async function hm(mm, Hm) {
       const {
-        stored: xw,
-        info: Hw
-      } = await async function(ww, dw) {
-        const xw = await async function(ww) {
-          const dw = await fetch(ww);
-          if (!dw.ok) throw new Error(`Couldn't fetch the shader pack at ${ww}: HTTP ${dw.status}`);
-          const xw = await dw.json();
-          if (!(0, sw.i)(xw)) throw new Error(`The shader pack at ${ww} isn't a shader pack listing source`);
-          return xw
-        }(ww);
-        if (!(0, Ow.l)(xw.apiVersion)) throw new Error(`The pack is for shader pack API version ${xw.apiVersion}; this build runs version ${Ow.e}`);
-        const Ww = {
+        stored: Um,
+        info: hm
+      } = await async function(mm, Hm) {
+        const Um = await async function(mm) {
+          const Hm = await fetch(mm);
+          if (!Hm.ok) throw new Error(`Couldn't fetch the shader pack at ${mm}: HTTP ${Hm.status}`);
+          const Um = await Hm.json();
+          if (!(0, dm.k)(Um)) throw new Error(`The shader pack at ${mm} isn't a shader pack listing source`);
+          return Um
+        }(mm);
+        if (!(0, Bm.i)(Um.apiVersion)) throw new Error(`The pack is for shader pack API version ${Um.apiVersion}; this build runs version ${Bm.d}`);
+        const Pm = {
             manifest: {
-              apiVersion: xw.apiVersion,
-              name: xw.name,
-              author: xw.author,
+              apiVersion: Um.apiVersion,
+              name: Um.name,
+              author: Um.author,
               description: null,
-              keepCircleShadows: !0 === xw.keepCircleShadows
+              keepCircleShadows: !0 === Um.keepCircleShadows
             },
-            files: xw.files,
+            files: Um.files,
             validation: null
           },
-          Hw = {
-            url: ww,
-            name: xw.name,
+          hm = {
+            url: mm,
+            name: Um.name,
             features: [],
             errors: [],
             runsInMode: !1,
             programsInMode: []
           },
-          bw = (0, Kw.u)(xw.files);
-        if ("string" === typeof bw) return Hw.errors = [{
+          bm = (0, xm.y)(Um.files);
+        if ("string" === typeof bm) return hm.errors = [{
           file: null,
           line: 0,
-          message: bw
+          message: bm
         }], {
-          stored: Ww,
-          info: Hw
+          stored: Pm,
+          info: hm
         };
-        const mw = await (0, vw.loadPageShaderPackCompiler)();
-        if (!mw) throw new Error("The shader pack compiler couldn't load");
-        const Dw = await (0, Cw.j)(mw, bw);
-        if (!Dw) throw new Error("No WebGPU device could validate the shader pack");
-        if (Hw.errors = [...Dw.errors], Dw.ok) {
-          const ww = mw.mG(bw, (0, Sw.shaderPackTextures)());
-          Hw.features = (0, Kw.s)(ww), Hw.runsInMode = (0, ow.m)(ww.variants, dw), Hw.programsInMode = ow.d.filter((xw => (0, ow.m)(ww.variants.filter((ww => ww.key.program === xw)), dw)))
+        const am = await (0, Dm.loadPageShaderPackCompiler)();
+        if (!am) throw new Error("The shader pack compiler couldn't load");
+        const km = await (0, Fm.i)(am, bm);
+        if (!km) throw new Error("No WebGPU device could validate the shader pack");
+        if (hm.errors = [...km.errors], km.ok) {
+          const mm = am.GV(bm, (0, Lm.shaderPackTextures)());
+          hm.features = (0, xm.w)(mm), hm.runsInMode = (0, Am.t)(mm.variants, Hm), hm.programsInMode = Am.b.filter((Um => (0, Am.t)(mm.variants.filter((mm => mm.key.program === Um)), Hm)))
         }
         return {
           stored: {
-            ...Ww,
-            validation: Dw
+            ...Pm,
+            validation: km
           },
-          info: Hw
+          info: hm
         }
-      }(ww, dw), [bw] = Hw.errors;
-      if (bw) {
-        const ww = null === bw.file ? "" : `${bw.file}:${bw.line}: `,
-          dw = Hw.errors.length > 1 ? ` (${Hw.errors.length-1} more)` : "";
+      }(mm, Hm), [bm] = hm.errors;
+      if (bm) {
+        const mm = null === bm.file ? "" : `${bm.file}:${bm.line}: `,
+          Hm = hm.errors.length > 1 ? ` (${hm.errors.length-1} more)` : "";
         return {
-          info: Hw,
-          problem: `The shader pack doesn't compile: ${ww}${bw.message}${dw}`
+          info: hm,
+          problem: `The shader pack doesn't compile: ${mm}${bm.message}${Hm}`
         }
       }
-      return Hw.runsInMode ? ((0, Ww.setHarnessUrlShaderPack)(xw, dw), {
-        info: Hw,
+      return hm.runsInMode ? ((0, Pm.setHarnessUrlShaderPack)(Um, Hm), {
+        info: hm,
         problem: null
       }) : {
-        info: Hw,
-        problem: `The shader pack runs nothing in ${dw} mode`
+        info: hm,
+        problem: `The shader pack runs nothing in ${Hm} mode`
       }
     }
   },
-  11009: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => Cw,
-      f: () => mw,
-      j: () => Hw
+  11093: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => Fm,
+      f: () => am,
+      i: () => hm
     });
-    var sw = xw(6421),
-      Kw = xw(11018),
-      ow = xw(11021),
-      vw = xw(11e3),
-      Ow = xw(842);
-    const Ww = 100,
-      Sw = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    var dm = Um(6435),
+      xm = Um(11102),
+      Am = Um(11107),
+      Dm = Um(11078),
+      Bm = Um(807);
+    const Pm = 100,
+      Lm = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function Cw(ww) {
-      var dw;
-      const xw = null !== (dw = ww.warnings) && void 0 !== dw ? dw : [],
-        sw = ww.errors.length > 0 && 0 === ww.moreErrors && ww.errors.every((ww => null !== ww.file && Sw.some((dw => ww.message.includes(dw))) && xw.some((dw => dw.file === ww.file && dw.line === ww.line))));
-      return sw ? {
-        forWarnings: sw,
-        errors: xw,
+    function Fm(mm) {
+      var Hm;
+      const Um = null !== (Hm = mm.warnings) && void 0 !== Hm ? Hm : [],
+        dm = mm.errors.length > 0 && 0 === mm.moreErrors && mm.errors.every((mm => null !== mm.file && Lm.some((Hm => mm.message.includes(Hm))) && Um.some((Hm => Hm.file === mm.file && Hm.line === mm.line))));
+      return dm ? {
+        forWarnings: dm,
+        errors: Um,
         warnings: []
       } : {
-        forWarnings: sw,
-        errors: ww.errors,
-        warnings: xw
+        forWarnings: dm,
+        errors: mm.errors,
+        warnings: Um
       }
     }
 
-    function Hw(ww, dw, xw) {
-      let sw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Ow.t)();
-      return bw(ww, ww.mG(dw, (0, vw.shaderPackTextures)()), xw, sw)
+    function hm(mm, Hm, Um) {
+      let dm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Bm.y)();
+      return bm(mm, mm.GV(Hm, (0, Dm.shaderPackTextures)()), Um, dm)
     }
-    async function bw(ww, dw, xw, Kw) {
-      if (dw.errors.length > 0) return Dw(ww, dw.errors, dw);
-      const ow = await
-      function(ww) {
-        return (0, Ow.b)(ww, "validate the shader pack")
-      }(Kw);
-      if (!ow) return null;
-      if (void 0 !== xw && (0, sw.v)(xw)) return Dw(ww, [], dw);
-      const vw = await async function(ww) {
+    async function bm(mm, Hm, Um, xm) {
+      if (Hm.errors.length > 0) return km(mm, Hm.errors, Hm);
+      const Am = await
+      function(mm) {
+        return (0, Bm.b)(mm, "validate the shader pack")
+      }(xm);
+      if (!Am) return null;
+      if (void 0 !== Um && (0, dm.s)(Um)) return km(mm, [], Hm);
+      const Dm = await async function(mm) {
         try {
-          return await ww.requestDevice()
-        } catch (dw) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", dw), null
+          return await mm.requestDevice()
+        } catch (Hm) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Hm), null
         }
-      }(ow);
-      if (!vw) return null;
-      let Ww = !1;
-      vw.lost.then((() => {
-        Ww = !0
+      }(Am);
+      if (!Dm) return null;
+      let Pm = !1;
+      Dm.lost.then((() => {
+        Pm = !0
       }));
       try {
-        const xw = await Promise.all(dw.validationModules.map((dw => async function(ww, dw, xw) {
-          dw.pushErrorScope("validation");
-          const sw = dw.createShaderModule({
-              code: xw.code
+        const Um = await Promise.all(Hm.validationModules.map((Hm => async function(mm, Hm, Um) {
+          Hm.pushErrorScope("validation");
+          const dm = Hm.createShaderModule({
+              code: Um.code
             }),
-            Kw = dw.popErrorScope(),
+            xm = Hm.popErrorScope(),
             {
-              messages: ow
-            } = await sw.getCompilationInfo(),
-            vw = ow.filter((ww => "error" === ww.type)).map((dw => ww.mapValidationMessage(xw, dw))),
-            Ow = await Kw;
-          Ow && 0 === vw.length && vw.push({
+              messages: Am
+            } = await dm.getCompilationInfo(),
+            Dm = Am.filter((mm => "error" === mm.type)).map((Hm => mm.mapValidationMessage(Um, Hm))),
+            Bm = await xm;
+          Bm && 0 === Dm.length && Dm.push({
             file: null,
             line: 0,
-            message: Ow.message,
-            variants: [xw.key]
+            message: Bm.message,
+            variants: [Um.key]
           });
-          return vw
-        }(ww, vw, dw))));
-        return Ww ? null : Dw(ww, ww.YG(xw.flat()), dw)
-      } catch (Sw) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", Sw), null
+          return Dm
+        }(mm, Dm, Hm))));
+        return Pm ? null : km(mm, mm.YV(Um.flat()), Hm)
+      } catch (Lm) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", Lm), null
       } finally {
-        vw.destroy()
+        Dm.destroy()
       }
     }
-    async function mw(ww, dw) {
-      var xw, sw;
-      let Ww = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => dw.mG((0, ow.storedShaderPackFiles)(ww), (0, vw.shaderPackTextures)());
-      if (!(0, ow.shaderPackNeedsCheck)(ww, dw) || (0, ow.isOtherApiVersion)(ww) || null !== (xw = ww.validation) && void 0 !== xw && xw.failedInGame) return ww;
-      const Sw = await bw(dw, Ww(), (0, Kw.shippedPresetOf)(ww), (0, Ow.t)());
-      if (!Sw) return ww;
-      const Cw = !1 === (null === (sw = ww.validation) || void 0 === sw ? void 0 : sw.ok) && !ww.validation.fromRecheck,
-        Hw = {
-          ...ww,
-          validation: Cw ? Sw : {
-            ...Sw,
+    async function am(mm, Hm) {
+      var Um, dm;
+      let Pm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => Hm.GV((0, Am.storedShaderPackFiles)(mm), (0, Dm.shaderPackTextures)());
+      if (!(0, Am.shaderPackNeedsCheck)(mm, Hm) || (0, Am.isOtherApiVersion)(mm) || null !== (Um = mm.validation) && void 0 !== Um && Um.failedInGame) return mm;
+      const Lm = await bm(Hm, Pm(), (0, xm.shippedPresetOf)(mm), (0, Bm.y)());
+      if (!Lm) return mm;
+      const Fm = !1 === (null === (dm = mm.validation) || void 0 === dm ? void 0 : dm.ok) && !mm.validation.fromRecheck,
+        hm = {
+          ...mm,
+          validation: Fm ? Lm : {
+            ...Lm,
             fromRecheck: !0
           }
         };
-      return await (0, ow.replaceShaderPack)(ww, Hw, dw) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), Hw
+      return await (0, Am.replaceShaderPack)(mm, hm, Hm) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), hm
     }
 
-    function Dw(ww, dw, xw) {
+    function km(mm, Hm, Um) {
       return {
-        headerVersion: (0, ow.pageShaderPackValidationVersion)(ww),
-        ok: 0 === dw.length,
-        errors: dw.slice(0, Ww),
-        moreErrors: Math.max(0, dw.length - Ww),
-        offInStrict: xw.offInStrict,
-        warnings: xw.warnings
+        headerVersion: (0, Am.pageShaderPackValidationVersion)(mm),
+        ok: 0 === Hm.length,
+        errors: Hm.slice(0, Pm),
+        moreErrors: Math.max(0, Hm.length - Pm),
+        offInStrict: Um.offInStrict,
+        warnings: Um.warnings
       }
     }
   },
-  10936: (ww, dw, xw) => {
-    xw.d(dw, {
-      D: () => Ow,
-      F: () => vw,
-      G: () => sw,
-      I: () => bw,
-      M: () => Cw,
-      P: () => Nw,
-      T: () => Hw,
-      W: () => Sw,
-      d: () => Yw,
-      e: () => Mw,
-      h: () => tw,
-      i: () => mw,
-      j: () => Iw,
-      l: () => Dw,
-      o: () => yw,
-      s: () => Ww,
-      v: () => Kw,
-      y: () => Pw,
-      z: () => ow
+  11013: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      B: () => xm,
+      C: () => Km,
+      E: () => Am,
+      G: () => Bm,
+      H: () => Dm,
+      K: () => dm,
+      L: () => bm,
+      M: () => Fm,
+      Q: () => Mm,
+      R: () => hm,
+      U: () => Lm,
+      e: () => Rm,
+      f: () => Im,
+      i: () => lm,
+      k: () => am,
+      o: () => pm,
+      q: () => km,
+      u: () => Qm,
+      x: () => Pm
     });
-    const sw = ["forest", "desert", "water", "night", "cave"];
-    const Kw = {
+    const dm = ["forest", "desert", "water", "night", "cave"];
+    const xm = {
         full: {
           width: 3840,
           height: 2160
@@ -232,59 +232,59 @@ export const modules = {
           height: 360
         }
       },
-      ow = ["popular", "updated", "newest"],
-      vw = 3,
-      Ow = 32,
-      Ww = 300;
+      Am = ["popular", "updated", "newest"],
+      Dm = 3,
+      Bm = 32,
+      Pm = 300;
 
-    function Sw(ww, dw) {
-      return ww.slice(0, dw).replace(/[\uD800-\uDBFF]$/, "")
+    function Lm(mm, Hm) {
+      return mm.slice(0, Hm).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const Cw = 64,
-      Hw = 512,
-      bw = 18e5;
+    const Fm = 64,
+      hm = 512,
+      bm = 18e5;
 
-    function mw(ww) {
-      const dw = ww,
-        xw = null === dw || void 0 === dw ? void 0 : dw.files;
-      return "number" === typeof(null === dw || void 0 === dw ? void 0 : dw.apiVersion) && "string" === typeof dw.name && (null === dw.author || "string" === typeof dw.author) && (void 0 === dw.keepCircleShadows || "boolean" === typeof dw.keepCircleShadows) && "object" === typeof xw && null !== xw && Object.values(xw).every((ww => "string" === typeof ww))
+    function am(mm) {
+      const Hm = mm,
+        Um = null === Hm || void 0 === Hm ? void 0 : Hm.files;
+      return "number" === typeof(null === Hm || void 0 === Hm ? void 0 : Hm.apiVersion) && "string" === typeof Hm.name && (null === Hm.author || "string" === typeof Hm.author) && (void 0 === Hm.keepCircleShadows || "boolean" === typeof Hm.keepCircleShadows) && "object" === typeof Um && null !== Um && Object.values(Um).every((mm => "string" === typeof mm))
     }
 
-    function Dw(ww, dw) {
+    function km(mm, Hm) {
       return {
-        apiVersion: dw.apiVersion,
-        name: ww.name,
-        author: ww.ownerName,
-        description: ww.description || null,
-        keepCircleShadows: !0 === dw.keepCircleShadows
+        apiVersion: Hm.apiVersion,
+        name: mm.name,
+        author: mm.ownerName,
+        description: mm.description || null,
+        keepCircleShadows: !0 === Hm.keepCircleShadows
       }
     }
-    const Yw = "Bloxdhub",
-      tw = "https://bloxdhub.com/shaders";
+    const Rm = "Bloxdhub",
+      lm = "https://bloxdhub.com/shaders";
 
-    function Mw(ww) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(ww)}`
+    function Im(mm) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(mm)}`
     }
-    const nw = "Screenshot generation failed.",
-      Vw = "Its screenshots couldn't be generated:";
+    const Nm = "Screenshot generation failed.",
+      sm = "Its screenshots couldn't be generated:";
 
-    function Iw(ww) {
-      var dw;
-      return ww === nw || null !== (dw = null === ww || void 0 === ww ? void 0 : ww.startsWith(Vw)) && void 0 !== dw && dw
-    }
-
-    function Nw(ww, dw) {
-      return `shaderPacks/${ww}/${dw}.json`
+    function pm(mm) {
+      var Hm;
+      return mm === Nm || null !== (Hm = null === mm || void 0 === mm ? void 0 : mm.startsWith(sm)) && void 0 !== Hm && Hm
     }
 
-    function Pw(ww, dw, xw, sw) {
-      return null === dw.renderId ? yw(ww, dw.baselineVersion, xw, sw) : `${ww}/${function(ww,dw,xw,sw){return`shaderPacks/${ww}/${dw}/${xw}-${sw}.webp`}(dw.packId,dw.renderId,xw,sw)}`
+    function Mm(mm, Hm) {
+      return `shaderPacks/${mm}/${Hm}.json`
     }
 
-    function yw(ww, dw, xw, sw) {
-      return `${ww}/${function(ww,dw,xw){return`shaderPacks/baseline/${ww}/${dw}-${xw}.webp`}(dw,xw,sw)}`
+    function Km(mm, Hm, Um, dm) {
+      return null === Hm.renderId ? Qm(mm, Hm.baselineVersion, Um, dm) : `${mm}/${function(mm,Hm,Um,dm){return`shaderPacks/${mm}/${Hm}/${Um}-${dm}.webp`}(Hm.packId,Hm.renderId,Um,dm)}`
+    }
+
+    function Qm(mm, Hm, Um, dm) {
+      return `${mm}/${function(mm,Hm,Um){return`shaderPacks/baseline/${mm}/${Hm}-${Um}.webp`}(Hm,Um,dm)}`
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

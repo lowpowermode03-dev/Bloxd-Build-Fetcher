@@ -1,80 +1,80 @@
 export const id = 132;
 export const ids = [132];
 export const modules = {
-  10769: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Hw,
-      e: () => tw,
-      f: () => bw,
-      g: () => Ow,
-      k: () => Sw,
-      m: () => Cw,
-      n: () => mw,
-      q: () => Mw,
-      s: () => Yw,
-      t: () => vw
+  10854: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => hm,
+      e: () => lm,
+      h: () => bm,
+      j: () => Bm,
+      n: () => Lm,
+      p: () => Fm,
+      r: () => am,
+      u: () => Im,
+      v: () => Rm,
+      y: () => Dm
     });
-    var sw = xw(161),
-      Kw = xw(7809);
-    const ow = 4;
+    var dm = Um(151),
+      xm = Um(7828);
+    const Am = 4;
 
-    function vw(ww) {
-      return Math.min(ww.winners.length, ow)
+    function Dm(mm) {
+      return Math.min(mm.winners.length, Am)
     }
 
-    function Ow(ww, dw) {
-      var xw;
-      let Kw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const ow = new Set(ww.winnerIndices),
-        vw = new Set(ww.svpIndices),
-        Ow = ww.players.map(((xw, Ow) => {
-          var Ww;
+    function Bm(mm, Hm) {
+      var Um;
+      let xm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Am = new Set(mm.winnerIndices),
+        Dm = new Set(mm.svpIndices),
+        Bm = mm.players.map(((Um, Bm) => {
+          var Pm;
           return {
-            ...xw,
-            index: Ow,
-            isLocal: null !== dw && xw.id === dw,
-            isViewer: null !== Kw && Kw !== dw && xw.id === Kw,
-            won: ow.has(Ow),
-            isMvp: ww.mvpIndex === Ow,
-            isSvp: vw.has(Ow),
-            colour: ww.teams && null !== xw.team && null !== (Ww = (0, sw.gb)(xw.team)) && void 0 !== Ww ? Ww : null
+            ...Um,
+            index: Bm,
+            isLocal: null !== Hm && Um.id === Hm,
+            isViewer: null !== xm && xm !== Hm && Um.id === xm,
+            won: Am.has(Bm),
+            isMvp: mm.mvpIndex === Bm,
+            isSvp: Dm.has(Bm),
+            colour: mm.teams && null !== Um.team && null !== (Pm = (0, dm.$)(Um.team)) && void 0 !== Pm ? Pm : null
           }
         })),
-        Sw = null !== (xw = Ow.find((ww => ww.isLocal))) && void 0 !== xw ? xw : null,
-        Cw = ww.teams ? function(ww) {
-          const dw = new Map;
-          for (const sw of ww) {
-            var xw;
-            const ww = null !== (xw = sw.team) && void 0 !== xw ? xw : "";
-            let Kw = dw.get(ww);
-            void 0 === Kw && (Kw = {
-              team: ww,
-              colour: sw.colour,
+        Lm = null !== (Um = Bm.find((mm => mm.isLocal))) && void 0 !== Um ? Um : null,
+        Fm = mm.teams ? function(mm) {
+          const Hm = new Map;
+          for (const dm of mm) {
+            var Um;
+            const mm = null !== (Um = dm.team) && void 0 !== Um ? Um : "";
+            let xm = Hm.get(mm);
+            void 0 === xm && (xm = {
+              team: mm,
+              colour: dm.colour,
               won: !1,
               rows: []
-            }, dw.set(ww, Kw)), Kw.won ||= sw.won, Kw.rows.push(sw)
+            }, Hm.set(mm, xm)), xm.won ||= dm.won, xm.rows.push(dm)
           }
-          return [...dw.values()]
-        }(Ow) : [{
+          return [...Hm.values()]
+        }(Bm) : [{
           team: "",
           colour: null,
           won: !1,
-          rows: Ow
+          rows: Bm
         }];
       return {
-        report: ww,
-        result: Ww(ww, Sw),
-        rows: Ow,
-        local: Sw,
-        groups: Cw,
-        winners: Ow.filter((ww => ww.won && !0 !== ww.left)),
-        winningGroup: ww.teams ? Cw.find((ww => ww.won)) : void 0,
-        advanced: Dw(ww, Ow)
+        report: mm,
+        result: Pm(mm, Lm),
+        rows: Bm,
+        local: Lm,
+        groups: Fm,
+        winners: Bm.filter((mm => mm.won && !0 !== mm.left)),
+        winningGroup: mm.teams ? Fm.find((mm => mm.won)) : void 0,
+        advanced: km(mm, Bm)
       }
     }
 
-    function Ww(ww, dw) {
-      switch (ww.outcome) {
+    function Pm(mm, Hm) {
+      switch (mm.outcome) {
         case "coop":
           return "coop";
         case "draw":
@@ -82,514 +82,514 @@ export const modules = {
         case "noWinner":
           return "over";
         case "teamWin":
-          return null === dw ? "over" : dw.won ? "victory" : "defeat"
+          return null === Hm ? "over" : Hm.won ? "victory" : "defeat"
       }
     }
 
-    function Sw(ww) {
-      return ww.players.some((ww => null !== ww.place))
+    function Lm(mm) {
+      return mm.players.some((mm => null !== mm.place))
     }
 
-    function Cw(ww) {
-      var dw;
-      return !0 === ww.left ? ww.index + 1 : null !== (dw = ww.place) && void 0 !== dw ? dw : ww.index + 1
+    function Fm(mm) {
+      var Hm;
+      return !0 === mm.left ? mm.index + 1 : null !== (Hm = mm.place) && void 0 !== Hm ? Hm : mm.index + 1
     }
-    const Hw = {
+    const hm = {
       ids: [],
       byId: {},
       localId: null
     };
 
-    function bw(ww, dw) {
-      var xw, sw;
-      const ow = null === (xw = dw[ww.id]) || void 0 === xw ? void 0 : xw.cosmetics;
-      return ow ? Object.entries((0, Kw.q)(ow)) : null !== (sw = ww.cosmetics) && void 0 !== sw ? sw : []
+    function bm(mm, Hm) {
+      var Um, dm;
+      const Am = null === (Um = Hm[mm.id]) || void 0 === Um ? void 0 : Um.cosmetics;
+      return Am ? Object.entries((0, xm.j)(Am)) : null !== (dm = mm.cosmetics) && void 0 !== dm ? dm : []
     }
 
-    function mw(ww, dw) {
-      var xw;
-      const sw = null === (xw = dw[ww.id]) || void 0 === xw ? void 0 : xw.cosmetics;
-      return sw || (void 0 !== ww.cosmetics ? Object.fromEntries(ww.cosmetics) : void 0)
+    function am(mm, Hm) {
+      var Um;
+      const dm = null === (Um = Hm[mm.id]) || void 0 === Um ? void 0 : Um.cosmetics;
+      return dm || (void 0 !== mm.cosmetics ? Object.fromEntries(mm.cosmetics) : void 0)
     }
 
-    function Dw(ww, dw) {
-      return ww.advanced.map((ww => ({
-        ...ww,
-        columns: ww.columns.filter((ww => dw.some((dw => {
-          var xw;
-          return 0 !== (null !== (xw = dw.stats[ww.key]) && void 0 !== xw ? xw : 0)
+    function km(mm, Hm) {
+      return mm.advanced.map((mm => ({
+        ...mm,
+        columns: mm.columns.filter((mm => Hm.some((Hm => {
+          var Um;
+          return 0 !== (null !== (Um = Hm.stats[mm.key]) && void 0 !== Um ? Um : 0)
         }))))
-      }))).filter((ww => ww.columns.length > 0))
+      }))).filter((mm => mm.columns.length > 0))
     }
 
-    function Yw(ww) {
-      var dw;
-      const xw = null === (dw = ww.winningGroup) || void 0 === dw ? void 0 : dw.rows;
-      return ww.groups.every((ww => 1 === ww.rows.length)) && 1 === (null === xw || void 0 === xw ? void 0 : xw.length) && !0 !== xw[0].left ? xw[0] : void 0
+    function Rm(mm) {
+      var Hm;
+      const Um = null === (Hm = mm.winningGroup) || void 0 === Hm ? void 0 : Hm.rows;
+      return mm.groups.every((mm => 1 === mm.rows.length)) && 1 === (null === Um || void 0 === Um ? void 0 : Um.length) && !0 !== Um[0].left ? Um[0] : void 0
     }
-    const tw = 3e3;
+    const lm = 3e3;
 
-    function Mw(ww) {
-      return "coop" !== ww.outcome
+    function Im(mm) {
+      return "coop" !== mm.outcome
     }
   },
-  10784: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Ww,
-      h: () => Sw
+  10866: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => Pm,
+      e: () => Lm
     });
-    var sw = xw(8553);
-    const Kw = "#35436e",
-      ow = 3,
-      vw = "#35436e",
-      Ow = 4.5;
+    var dm = Um(8607);
+    const xm = "#35436e",
+      Am = 3,
+      Dm = "#35436e",
+      Bm = 4.5;
 
-    function Ww(ww) {
-      return Cw(ww, Kw, ow)
+    function Pm(mm) {
+      return Fm(mm, xm, Am)
     }
 
-    function Sw(ww) {
-      return Cw(ww, vw, Ow)
+    function Lm(mm) {
+      return Fm(mm, Dm, Bm)
     }
 
-    function Cw(ww, dw, xw) {
-      const Kw = Hw((0, sw.e)(dw)),
-        ow = ww => {
-          return dw = Hw(ww), sw = Kw, (Math.max(dw, sw) + .05) / (Math.min(dw, sw) + .05) >= xw;
-          var dw, sw
+    function Fm(mm, Hm, Um) {
+      const xm = hm((0, dm.d)(Hm)),
+        Am = mm => {
+          return Hm = hm(mm), dm = xm, (Math.max(Hm, dm) + .05) / (Math.min(Hm, dm) + .05) >= Um;
+          var Hm, dm
         },
-        vw = (0, sw.e)(ww);
-      if (ow(vw)) return ww;
-      for (let Ow = 5; Ow < 100; Ow += 5) {
-        const ww = (0, sw.e)((0, sw.i)(vw.map((ww => ww + (255 - ww) * Ow / 100))));
-        if (ow(ww)) return (0, sw.i)(ww)
+        Dm = (0, dm.d)(mm);
+      if (Am(Dm)) return mm;
+      for (let Bm = 5; Bm < 100; Bm += 5) {
+        const mm = (0, dm.d)((0, dm.h)(Dm.map((mm => mm + (255 - mm) * Bm / 100))));
+        if (Am(mm)) return (0, dm.h)(mm)
       }
       return "#ffffff"
     }
 
-    function Hw(ww) {
-      const [dw, xw, sw] = ww.map((ww => {
-        const dw = ww / 255;
-        return dw <= .03928 ? dw / 12.92 : ((dw + .055) / 1.055) ** 2.4
+    function hm(mm) {
+      const [Hm, Um, dm] = mm.map((mm => {
+        const Hm = mm / 255;
+        return Hm <= .03928 ? Hm / 12.92 : ((Hm + .055) / 1.055) ** 2.4
       }));
-      return .2126 * dw + .7152 * xw + .0722 * sw
+      return .2126 * Hm + .7152 * Um + .0722 * dm
     }
   },
-  10874: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Hw,
-      b: () => bw
+  10970: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      h: () => hm,
+      d: () => bm
     });
-    var sw = xw(1412),
-      Kw = xw.n(sw),
-      ow = xw(7883),
-      vw = xw(7886),
-      Ow = xw(1567),
-      Ww = xw(2053),
-      Sw = xw(7656),
-      Cw = xw(1446);
+    var dm = Um(1319),
+      xm = Um.n(dm),
+      Am = Um(7897),
+      Dm = Um(7903),
+      Bm = Um(1471),
+      Pm = Um(1946),
+      Lm = Um(7679),
+      Fm = Um(1361);
 
-    function Hw(ww) {
+    function hm(mm) {
       let {
-        title: dw,
-        owner: xw,
-        goBack: sw,
-        children: Hw
-      } = ww;
+        title: Hm,
+        owner: Um,
+        goBack: dm,
+        children: hm
+      } = mm;
       const {
-        t: bw
-      } = (0, Ow.I)();
-      return (0, Sw.e)(sw), (0, Cw.jsxs)("div", {
-        className: Kw()("MatchListPage", (0, ow.j)()),
-        children: [(0, Cw.jsx)("div", {
+        t: bm
+      } = (0, Bm.I)();
+      return (0, Lm.c)(dm), (0, Fm.jsxs)("div", {
+        className: xm()("MatchListPage", (0, Am.k)()),
+        children: [(0, Fm.jsx)("div", {
           className: "MatchListPageBackground",
-          children: (0, Cw.jsx)("div", {
+          children: (0, Fm.jsx)("div", {
             className: "MatchListPageBackgroundTexture",
             style: {
-              backgroundImage: `url(${vw})`
+              backgroundImage: `url(${Dm})`
             }
           })
-        }), (0, Cw.jsx)("div", {
+        }), (0, Fm.jsx)("div", {
           className: "MatchListPageHeader",
-          children: (0, Cw.jsx)(Ww.c, {
-            onClick: sw,
-            children: bw("general:back")
+          children: (0, Fm.jsx)(Pm.b, {
+            onClick: dm,
+            children: bm("general:back")
           })
-        }), (0, Cw.jsxs)("div", {
+        }), (0, Fm.jsxs)("div", {
           className: "MatchListPageBody",
-          children: [(0, Cw.jsxs)("h1", {
+          children: [(0, Fm.jsxs)("h1", {
             className: "MatchListPageTitle FullyFancyText",
-            children: [dw, null !== xw && (0, Cw.jsx)("span", {
+            children: [Hm, null !== Um && (0, Fm.jsx)("span", {
               className: "MatchListPageOwner SmallTextLight",
-              children: xw
+              children: Um
             })]
-          }), Hw]
+          }), hm]
         })]
       })
     }
 
-    function bw(ww) {
+    function bm(mm) {
       let {
-        children: dw
-      } = ww;
-      return (0, Cw.jsx)("div", {
+        children: Hm
+      } = mm;
+      return (0, Fm.jsx)("div", {
         className: "MatchListPageMessage",
-        children: dw
+        children: Hm
       })
     }
   },
-  10891: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => mw,
-      i: () => Yw,
-      k: () => Dw
+  10981: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => am,
+      c: () => Rm,
+      d: () => km
     });
-    xw(10751);
-    var sw = xw(66),
-      Kw = xw(10865),
-      ow = xw(1567),
-      vw = xw(1897),
-      Ow = xw(2073),
-      Ww = xw(2053),
-      Sw = xw(1943),
-      Cw = xw(10853),
-      Hw = xw(10845),
-      bw = xw(1446);
+    Um(10838);
+    var dm = Um(50),
+      xm = Um(10961),
+      Am = Um(1471),
+      Dm = Um(1814),
+      Bm = Um(1972),
+      Pm = Um(1946),
+      Lm = Um(1844),
+      Fm = Um(10938),
+      hm = Um(10934),
+      bm = Um(1361);
 
-    function mw(ww) {
+    function am(mm) {
       let {
-        clips: dw,
-        saver: xw,
-        goTo: vw,
-        openFullList: Ww
-      } = ww;
+        clips: Hm,
+        saver: Um,
+        goTo: Dm,
+        openFullList: Pm
+      } = mm;
       const {
-        t: Sw
-      } = (0, ow.I)(), [Cw, Hw] = (0, sw.useState)(!1), mw = Dw(dw);
-      if (0 === mw.length) return null;
-      const tw = mw.length > Kw.h && !Cw;
-      return (0, bw.jsxs)("div", {
+        t: Lm
+      } = (0, Am.I)(), [Fm, hm] = (0, dm.useState)(!1), am = km(Hm);
+      if (0 === am.length) return null;
+      const lm = am.length > xm.f && !Fm;
+      return (0, bm.jsxs)("div", {
         className: "ProfileMatchList PlayerProfileSavedMatches",
-        children: [(0, bw.jsx)("div", {
+        children: [(0, bm.jsx)("div", {
           className: "ProfileMatchListTitle SmallTextBold",
-          children: Sw("matchHistory:savedMatches")
-        }), (0, bw.jsx)(Yw, {
-          clips: tw ? mw.slice(0, Kw.h) : mw,
-          saver: xw,
-          goTo: vw
-        }), tw && (0, bw.jsx)("button", {
+          children: Lm("matchHistory:savedMatches")
+        }), (0, bm.jsx)(Rm, {
+          clips: lm ? am.slice(0, xm.f) : am,
+          saver: Um,
+          goTo: Dm
+        }), lm && (0, bm.jsx)("button", {
           type: "button",
           className: "ProfileMatchListSeeMore SmallTextBold",
           onClick: () => {
-            null === Ww ? Hw(!0) : Ww()
+            null === Pm ? hm(!0) : Pm()
           },
-          ...(0, Ow.getAnalyticsClickAttributes)({
+          ...(0, Bm.getAnalyticsClickAttributes)({
             id: "profile.saved_matches_see_more"
           }),
-          children: Sw("matchHistory:seeMore")
+          children: Lm("matchHistory:seeMore")
         })]
       })
     }
 
-    function Dw(ww) {
+    function km(mm) {
       const {
-        removed: dw
-      } = (0, Cw.o)();
-      return ww.filter((ww => !dw.has(ww.key)))
+        removed: Hm
+      } = (0, Fm.p)();
+      return mm.filter((mm => !Hm.has(mm.key)))
     }
 
-    function Yw(ww) {
+    function Rm(mm) {
       let {
-        clips: dw,
-        saver: xw,
-        goTo: Kw
-      } = ww;
+        clips: Hm,
+        saver: Um,
+        goTo: xm
+      } = mm;
       const {
-        t: mw,
-        selectedLanguage: Dw
-      } = (0, ow.I)(), [Yw, tw] = (0, sw.useState)(new Set), [Mw] = (0, sw.useState)(Date.now), nw = (0, ow.t)(Dw.code, "homePage:profileTimeAgo");
-      return (0, bw.jsx)("div", {
+        t: am,
+        selectedLanguage: km
+      } = (0, Am.I)(), [Rm, lm] = (0, dm.useState)(new Set), [Im] = (0, dm.useState)(Date.now), Nm = (0, Am.s)(km.code, "homePage:profileTimeAgo");
+      return (0, bm.jsx)("div", {
         className: "MatchHistoryRows",
-        children: dw.map((ww => {
-          const dw = (0, Hw.u)(ww.game);
-          return (0, bw.jsxs)("div", {
+        children: Hm.map((mm => {
+          const Hm = (0, hm.s)(mm.game);
+          return (0, bm.jsxs)("div", {
             className: "SavedMatchRow",
-            children: [(0, bw.jsxs)("button", {
+            children: [(0, bm.jsxs)("button", {
               type: "button",
               className: "MatchHistoryRow Result-none",
               onClick: () => {
-                Kw((0, Hw.H)(ww.key, ww.game))
+                xm((0, hm.z)(mm.key, mm.game))
               },
-              ...(0, Ow.getAnalyticsClickAttributes)({
+              ...(0, Bm.getAnalyticsClickAttributes)({
                 id: "profile.watch_saved_match",
-                value: ww.game
+                value: mm.game
               }),
-              children: [(0, bw.jsx)(Sw.b, {
+              children: [(0, bm.jsx)(Lm.d, {
                 name: "play",
                 className: "SavedMatchRowPlay"
-              }), (0, bw.jsxs)("span", {
+              }), (0, bm.jsxs)("span", {
                 className: "MatchHistoryRowMain",
-                children: [(0, bw.jsx)("span", {
+                children: [(0, bm.jsx)("span", {
                   className: "MatchHistoryRowTop",
-                  children: null === dw ? ww.game : mw(dw)
-                }), (0, bw.jsx)("span", {
+                  children: null === Hm ? mm.game : am(Hm)
+                }), (0, bm.jsx)("span", {
                   className: "MatchHistoryRowInfo SmallTextLight",
-                  children: mw("homePage:profileTimeAgo", {
-                    time: (0, Hw.L)(nw, ww.at, Mw)
+                  children: am("homePage:profileTimeAgo", {
+                    time: (0, hm.A)(Nm, mm.at, Im)
                   })
                 })]
-              }), (0, bw.jsx)("span", {
+              }), (0, bm.jsx)("span", {
                 className: "VisuallyHidden",
-                children: mw("matchHistory:watch")
+                children: am("matchHistory:watch")
               })]
-            }), null !== xw && (0, bw.jsx)(Ww.P, {
+            }), null !== Um && (0, bm.jsx)(Pm.N, {
               className: "SavedMatchRowRemove",
-              ariaLabel: mw("matchHistory:removeSaved"),
-              title: mw("matchHistory:removeSaved"),
+              ariaLabel: am("matchHistory:removeSaved"),
+              title: am("matchHistory:removeSaved"),
               padDestructive: !0,
-              loading: Yw.has(ww.clipId),
+              loading: Rm.has(mm.clipId),
               onClick: () => {
-                !async function(ww, dw) {
+                !async function(mm, Hm) {
                   const {
-                    clipId: xw
-                  } = dw;
-                  if (!0 !== await vw.NotificationProvider.showPromptPopup({
+                    clipId: Um
+                  } = Hm;
+                  if (!0 !== await Dm.NotificationProvider.showPromptPopup({
                       title: "matchHistory:removeSavedConfirm",
                       confirmText: "matchHistory:removeSaved",
                       cancelText: "general:cancel",
                       tone: "destructive"
                     }).getResult()) return;
-                  tw((ww => new Set([...ww, xw])));
-                  const sw = await ww.remove(xw);
-                  tw((ww => {
-                    const dw = new Set(ww);
-                    return dw.delete(xw), dw
-                  })), sw ? (0, Cw.e)(dw.key) : vw.NotificationProvider.showAlertPopup({
+                  lm((mm => new Set([...mm, Um])));
+                  const dm = await mm.remove(Um);
+                  lm((mm => {
+                    const Hm = new Set(mm);
+                    return Hm.delete(Um), Hm
+                  })), dm ? (0, Fm.h)(Hm.key) : Dm.NotificationProvider.showAlertPopup({
                     title: "matchHistory:removeSavedFailed",
                     confirmText: "general:ok"
                   })
-                }(xw, ww)
+                }(Um, mm)
               },
               analyticsClick: {
                 id: "profile.remove_saved_match",
-                value: ww.game
+                value: mm.game
               },
-              children: (0, bw.jsx)(Sw.b, {
+              children: (0, bm.jsx)(Lm.d, {
                 name: "trash-can"
               })
             })]
-          }, ww.clipId)
+          }, mm.clipId)
         }))
       })
     }
   },
-  10882: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      default: () => Pw
+  10974: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      default: () => Km
     });
-    xw(10751);
-    var sw = xw(66),
-      Kw = xw(2138),
-      ow = xw(10853),
-      vw = xw(2826),
-      Ow = xw(1417),
-      Ww = xw(1567),
-      Sw = xw(1943),
-      Cw = xw(2059),
-      Hw = xw(2125),
-      bw = xw(2053),
-      mw = xw(7950),
-      Dw = xw(1473),
-      Yw = xw(3835),
-      tw = xw(10874),
-      Mw = xw(7943),
-      nw = xw(10877),
-      Vw = xw(10845),
-      Iw = xw(10891),
-      Nw = xw(1446);
+    Um(10838);
+    var dm = Um(50),
+      xm = Um(2008),
+      Am = Um(10938),
+      Dm = Um(2704),
+      Bm = Um(1321),
+      Pm = Um(1471),
+      Lm = Um(1844),
+      Fm = Um(1957),
+      hm = Um(1997),
+      bm = Um(1946),
+      am = Um(7958),
+      km = Um(1376),
+      Rm = Um(3815),
+      lm = Um(10970),
+      Im = Um(7953),
+      Nm = Um(10972),
+      sm = Um(10934),
+      pm = Um(10981),
+      Mm = Um(1361);
 
-    function Pw() {
-      var ww;
+    function Km() {
+      var mm;
       const {
-        t: dw
-      } = (0, Ww.I)(), xw = (0, Hw.useNavigatePreserveSearch)(), Pw = (0, Kw.s)(), {
-        urlId: yw = ""
-      } = (0, Kw.C)(), {
-        userContext: Ew,
-        isUserContextUpdating: fw
-      } = (0, Dw.b)(), [Jw, pw] = (0, sw.useState)({
+        t: Hm
+      } = (0, Pm.I)(), Um = (0, hm.useNavigatePreserveSearch)(), Km = (0, xm.q)(), {
+        urlId: Qm = ""
+      } = (0, xm.A)(), {
+        userContext: qm,
+        isUserContextUpdating: cm
+      } = (0, km.e)(), [Xm, tm] = (0, dm.useState)({
         status: "loading"
-      }), [Tw, Uw] = (0, sw.useState)(0), iw = (0, ow.o)().version, aw = (0, sw.useRef)(null);
-      (0, sw.useEffect)((() => {
-        vw.gameBridge.send("leaveGame", {
+      }), [jm, Zm] = (0, dm.useState)(0), Cm = (0, Am.p)().version, nm = (0, dm.useRef)(null);
+      (0, dm.useEffect)((() => {
+        Dm.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), Ow.f.close({
+        }), Bm.d.close({
           gameState: "landingPage"
         })
-      }), [Pw.key]), (0, sw.useEffect)((() => {
-        if (fw) return void(aw.current = null);
-        let ww = !1;
-        const dw = aw.current,
-          xw = null !== dw && dw.urlId === yw && dw.userContext === Ew && dw.attempt === Tw;
-        return aw.current = {
-          urlId: yw,
-          userContext: Ew,
-          attempt: Tw
-        }, pw((ww => xw && "loaded" === ww.status ? ww : {
+      }), [Km.key]), (0, dm.useEffect)((() => {
+        if (cm) return void(nm.current = null);
+        let mm = !1;
+        const Hm = nm.current,
+          Um = null !== Hm && Hm.urlId === Qm && Hm.userContext === qm && Hm.attempt === jm;
+        return nm.current = {
+          urlId: Qm,
+          userContext: qm,
+          attempt: jm
+        }, tm((mm => Um && "loaded" === mm.status ? mm : {
           status: "loading"
-        })), iw > 0 && Yw.b.invalidate({
-          urlId: yw
-        }), Yw.b.get(Ew, {
-          urlId: yw
-        }).then((dw => {
-          ww || pw({
+        })), Cm > 0 && Rm.e.invalidate({
+          urlId: Qm
+        }), Rm.e.get(qm, {
+          urlId: Qm
+        }).then((Hm => {
+          mm || tm({
             status: "loaded",
-            profile: dw
+            profile: Hm
           })
-        }), (dw => {
-          console.warn("Failed to load the profile of a Saved matches page", dw), ww || pw((ww => xw && "loaded" === ww.status ? ww : {
+        }), (Hm => {
+          console.warn("Failed to load the profile of a Saved matches page", Hm), mm || tm((mm => Um && "loaded" === mm.status ? mm : {
             status: "failed"
           }))
         })), () => {
-          ww = !0
+          mm = !0
         }
-      }), [yw, Ew, fw, Tw, iw]);
-      const Aw = "loaded" !== Jw.status || fw ? null : Jw.profile,
-        jw = null !== (ww = null === Aw || void 0 === Aw ? void 0 : Aw.player.name) && void 0 !== ww ? ww : null,
-        hw = null !== jw && Ew.getPlayerName().toLowerCase() === jw.toLowerCase(),
+      }), [Qm, qm, cm, jm, Cm]);
+      const om = "loaded" !== Xm.status || cm ? null : Xm.profile,
+        zm = null !== (mm = null === om || void 0 === om ? void 0 : om.player.name) && void 0 !== mm ? mm : null,
+        Jm = null !== zm && qm.getPlayerName().toLowerCase() === zm.toLowerCase(),
         {
-          clips: qw,
-          saver: uw,
-          sample: rw
-        } = (0, nw.g)(hw, null === Aw ? null : (0, Vw.X)(Aw)),
-        lw = (0, Iw.k)(null !== qw && void 0 !== qw ? qw : []),
-        kw = (0, Mw.e)(Pw.pathname),
-        Qw = (0, mw.p)(kw);
-      return (0, Nw.jsxs)(tw.d, {
-        title: dw("matchHistory:savedMatches"),
-        owner: null === jw || hw ? null : jw,
-        goBack: Qw,
-        children: ["failed" === Jw.status && (0, Nw.jsxs)(tw.b, {
-          children: [(0, Nw.jsx)(Sw.b, {
+          clips: um,
+          saver: Tm,
+          sample: em
+        } = (0, Nm.g)(Jm, null === om ? null : (0, sm.K)(om)),
+        Sm = (0, pm.d)(null !== um && void 0 !== um ? um : []),
+        rm = (0, Im.j)(Km.pathname),
+        gm = (0, am.m)(rm);
+      return (0, Mm.jsxs)(lm.h, {
+        title: Hm("matchHistory:savedMatches"),
+        owner: null === zm || Jm ? null : zm,
+        goBack: gm,
+        children: ["failed" === Xm.status && (0, Mm.jsxs)(lm.d, {
+          children: [(0, Mm.jsx)(Lm.d, {
             name: "face-dizzy"
-          }), (0, Nw.jsx)("div", {
-            children: dw("matchHistory:loadFailed")
-          }), (0, Nw.jsx)(bw.f, {
+          }), (0, Mm.jsx)("div", {
+            children: Hm("matchHistory:loadFailed")
+          }), (0, Mm.jsx)(bm.d, {
             onClick: () => {
-              Uw(Tw + 1)
+              Zm(jm + 1)
             },
-            children: dw("general:tryAgain")
+            children: Hm("general:tryAgain")
           })]
-        }), "failed" !== Jw.status && null === Aw && (0, Nw.jsx)(tw.b, {
-          children: (0, Nw.jsx)(Cw.b, {})
-        }), null !== Aw && !rw && !0 === Aw.savedMatchesHidden && (0, Nw.jsx)("div", {
+        }), "failed" !== Xm.status && null === om && (0, Mm.jsx)(lm.d, {
+          children: (0, Mm.jsx)(Fm.e, {})
+        }), null !== om && !em && !0 === om.savedMatchesHidden && (0, Mm.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: dw("matchHistory:hidden", {
-            name: Aw.player.name
+          children: Hm("matchHistory:hidden", {
+            name: om.player.name
           })
-        }), null !== Aw && (rw ? null !== qw : !0 !== Aw.savedMatchesHidden) && 0 === lw.length && (0, Nw.jsx)("div", {
+        }), null !== om && (em ? null !== um : !0 !== om.savedMatchesHidden) && 0 === Sm.length && (0, Mm.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: dw("matchHistory:savedEmpty")
-        }), lw.length > 0 && (0, Nw.jsx)(Iw.i, {
-          clips: lw,
-          saver: uw,
-          goTo: xw
-        }, `${yw}:${String(hw)}:${String(rw)}`)]
+          children: Hm("matchHistory:savedEmpty")
+        }), Sm.length > 0 && (0, Mm.jsx)(pm.c, {
+          clips: Sm,
+          saver: Tm,
+          goTo: Um
+        }, `${Qm}:${String(Jm)}:${String(em)}`)]
       })
     }
   },
-  10790: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => Yw,
-      c: () => Dw,
-      g: () => mw,
-      i: () => Hw,
-      m: () => bw
+  10877: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => Rm,
+      e: () => km,
+      i: () => am,
+      m: () => hm,
+      q: () => bm
     });
-    var sw = xw(10802),
-      Kw = xw(456),
-      ow = xw(2100),
-      vw = xw(113),
-      Ow = xw(1481),
-      Ww = xw(10795);
-    const Sw = "~potg",
-      Cw = "~start";
+    var dm = Um(10888),
+      xm = Um(454),
+      Am = Um(1988),
+      Dm = Um(106),
+      Bm = Um(1385),
+      Pm = Um(10885);
+    const Lm = "~potg",
+      Fm = "~start";
 
-    function Hw(ww, dw) {
+    function hm(mm, Hm) {
       const {
-        from: xw,
-        followEntityId: Kw
-      } = dw, ow = null !== Kw && sw.b.test(Kw) ? `~${Kw}` : "";
-      return "start" === xw ? "" === ow ? ww : `${ww}${Cw}${ow}` : `${ww}${Sw}${ow}`
+        from: Um,
+        followEntityId: xm
+      } = Hm, Am = null !== xm && dm.d.test(xm) ? `~${xm}` : "";
+      return "start" === Um ? "" === Am ? mm : `${mm}${Fm}${Am}` : `${mm}${Lm}${Am}`
     }
 
-    function bw() {
-      const ww = vw.currentUrl.getSearchParam(vw.MATCH_REPLAY_PARAM);
-      return null === ww ? null : (vw.currentUrl.removeSearchParam(vw.MATCH_REPLAY_PARAM), function(ww) {
-        const dw = ww.includes(Cw),
-          xw = dw ? Cw : Sw,
-          Kw = ww.indexOf(xw),
-          ow = Kw < 0 ? ww : ww.slice(0, Kw);
-        if (!(0, sw.m)(ow)) return null;
-        if (Kw < 0) return {
-          key: ow,
+    function bm() {
+      const mm = Dm.currentUrl.getSearchParam(Dm.MATCH_REPLAY_PARAM);
+      return null === mm ? null : (Dm.currentUrl.removeSearchParam(Dm.MATCH_REPLAY_PARAM), function(mm) {
+        const Hm = mm.includes(Fm),
+          Um = Hm ? Fm : Lm,
+          xm = mm.indexOf(Um),
+          Am = xm < 0 ? mm : mm.slice(0, xm);
+        if (!(0, dm.m)(Am)) return null;
+        if (xm < 0) return {
+          key: Am,
           start: {
             from: "start",
             followEntityId: null
           }
         };
-        const vw = ww.slice(Kw + xw.length);
-        return "" === vw || vw.startsWith("~") ? {
-          key: ow,
+        const Dm = mm.slice(xm + Um.length);
+        return "" === Dm || Dm.startsWith("~") ? {
+          key: Am,
           start: {
-            from: dw ? "start" : "playOfTheGame",
-            followEntityId: sw.b.test(vw.slice(1)) ? vw.slice(1) : null
+            from: Hm ? "start" : "playOfTheGame",
+            followEntityId: dm.d.test(Dm.slice(1)) ? Dm.slice(1) : null
           }
         } : null
-      }(ww))
+      }(mm))
     }
 
-    function mw() {
-      return vw.currentUrl.getSearchParam(vw.MATCH_REPLAY_PARAM)
+    function am() {
+      return Dm.currentUrl.getSearchParam(Dm.MATCH_REPLAY_PARAM)
     }
 
-    function Dw(ww) {
-      let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mw();
-      if (null === dw) return ww;
-      const xw = new URL(ww, window.location.origin);
-      return xw.searchParams.set(vw.MATCH_REPLAY_PARAM, dw), xw.pathname + xw.search + xw.hash
+    function km(mm) {
+      let Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : am();
+      if (null === Hm) return mm;
+      const Um = new URL(mm, window.location.origin);
+      return Um.searchParams.set(Dm.MATCH_REPLAY_PARAM, Hm), Um.pathname + Um.search + Um.hash
     }
-    async function Yw(ww) {
-      (0, Ww.e)(Ww.c.matchDownloading);
+    async function Rm(mm) {
+      (0, Pm.j)(Pm.c.matchDownloading);
       try {
         return {
-          bytes: await ow.d.getMatchReplay(await Ow.userContextManager.getCurrentUserContext(), ww),
+          bytes: await Am.d.getMatchReplay(await Bm.userContextManager.getCurrentUserContext(), mm),
           source: {
-            fileName: ww.slice(ww.lastIndexOf("/") + 1),
-            matchKey: ww
+            fileName: mm.slice(mm.lastIndexOf("/") + 1),
+            matchKey: mm
           }
         }
-      } catch (dw) {
-        const ww = dw instanceof Kw.d && 435 === dw.httpCode && (0, sw.i)(dw.responseBody) ? Ww.c.matchNotKept : Ww.c.matchDownloadFailed;
-        throw new Error(ww.text, {
-          cause: dw
+      } catch (Hm) {
+        const mm = Hm instanceof xm.b && 435 === Hm.httpCode && (0, dm.i)(Hm.responseBody) ? Pm.c.matchNotKept : Pm.c.matchDownloadFailed;
+        throw new Error(mm.text, {
+          cause: Hm
         })
       } finally {
-        (0, Ww.d)(Ww.c.matchDownloading)
+        (0, Pm.g)(Pm.c.matchDownloading)
       }
     }
   },
-  10795: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => vw,
-      d: () => Sw,
-      e: () => Cw,
-      g: () => Ww
+  10885: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => Dm,
+      g: () => Lm,
+      j: () => Fm,
+      l: () => Pm
     });
-    var sw = xw(17);
-    const Kw = 1500,
-      ow = 1e3,
-      vw = {
+    var dm = Um(17);
+    const xm = 1500,
+      Am = 1e3,
+      Dm = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -698,71 +698,71 @@ export const modules = {
           type: "Error"
         }
       },
-      Ow = new Set(Object.values(vw).filter((ww => "Error" === ww.type)).map((ww => ww.text)));
+      Bm = new Set(Object.values(Dm).filter((mm => "Error" === mm.type)).map((mm => mm.text)));
 
-    function Ww(ww) {
-      return ww instanceof Error && Ow.has(ww.message) ? ww.message : void 0
+    function Pm(mm) {
+      return mm instanceof Error && Bm.has(mm.message) ? mm.message : void 0
     }
 
-    function Sw(ww) {
-      sw.m.Mb("hideBottomMessage", ww.text)
+    function Lm(mm) {
+      dm.l.Oh("hideBottomMessage", mm.text)
     }
 
-    function Cw(ww) {
-      var dw;
-      const xw = null !== (dw = ww.timeoutMs) && void 0 !== dw ? dw : "Error" === ww.type ? Kw : ow;
-      sw.m.Mb("showBottomMessage", {
-        message: ww.text,
-        timeoutLength: xw,
-        type: ww.type
+    function Fm(mm) {
+      var Hm;
+      const Um = null !== (Hm = mm.timeoutMs) && void 0 !== Hm ? Hm : "Error" === mm.type ? xm : Am;
+      dm.l.Oh("showBottomMessage", {
+        message: mm.text,
+        timeoutLength: Um,
+        type: mm.type
       })
     }
   },
-  8553: (ww, dw, xw) => {
-    function sw(ww) {
-      return `#${[0,1,2].map((dw=>Math.round(Math.min(255,Math.max(0,ww[dw]))).toString(16).padStart(2,"0"))).join("")}`
+  8607: (mm, Hm, Um) => {
+    function dm(mm) {
+      return `#${[0,1,2].map((Hm=>Math.round(Math.min(255,Math.max(0,mm[Hm]))).toString(16).padStart(2,"0"))).join("")}`
     }
 
-    function Kw(ww) {
-      return [parseInt(ww.slice(1, 3), 16), parseInt(ww.slice(3, 5), 16), parseInt(ww.slice(5, 7), 16)]
+    function xm(mm) {
+      return [parseInt(mm.slice(1, 3), 16), parseInt(mm.slice(3, 5), 16), parseInt(mm.slice(5, 7), 16)]
     }
-    xw.d(dw, {
-      e: () => Kw,
-      i: () => sw
+    Um.d(Hm, {
+      d: () => xm,
+      h: () => dm
     })
   },
-  10802: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => Cw,
-      f: () => vw,
-      i: () => Kw,
-      m: () => bw
+  10888: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Fm,
+      h: () => Dm,
+      i: () => xm,
+      m: () => bm
     });
-    const sw = {
+    const dm = {
       reason: "matchNotKept"
     };
 
-    function Kw(ww) {
-      return "object" === typeof ww && null !== ww && ww.reason === sw.reason
+    function xm(mm) {
+      return "object" === typeof mm && null !== mm && mm.reason === dm.reason
     }
-    const ow = "replays/m/",
-      vw = 7776e6,
-      Ow = "A-Za-z0-9_",
-      Ww = new RegExp(`^${ow.replace(/\//g,"\\/")}\\d{8}\\/[${Ow}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    const Am = "replays/m/",
+      Dm = 7776e6,
+      Bm = "A-Za-z0-9_",
+      Pm = new RegExp(`^${Am.replace(/\//g,"\\/")}\\d{8}\\/[${Bm}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
 
-    function Sw(ww) {
-      return "string" === typeof ww && Ww.test(ww)
+    function Lm(mm) {
+      return "string" === typeof mm && Pm.test(mm)
     }
-    const Cw = /^[0-9A-Za-z_-]{1,24}$/;
-    const Hw = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
-    new RegExp(`(${Ww.source})|(${Hw.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
+    const Fm = /^[0-9A-Za-z_-]{1,24}$/;
+    const hm = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
+    new RegExp(`(${Pm.source})|(${hm.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
 
-    function bw(ww) {
-      return Sw(ww) || function(ww) {
-        return "string" === typeof ww && Hw.test(ww)
-      }(ww)
+    function bm(mm) {
+      return Lm(mm) || function(mm) {
+        return "string" === typeof mm && hm.test(mm)
+      }(mm)
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

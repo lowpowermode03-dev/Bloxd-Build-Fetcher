@@ -1,45 +1,45 @@
 export const id = 161;
 export const ids = [161];
 export const modules = {
-  8724: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => vw,
-      f: () => ow
+  8799: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Dm,
+      h: () => Am
     });
-    var sw = xw(1584),
-      Kw = xw(2100);
-    async function ow(ww, dw) {
+    var dm = Um(1478),
+      xm = Um(1988);
+    async function Am(mm, Hm) {
       try {
-        return await Kw.d.getGame(ww, dw, !0)
-      } catch (xw) {
-        if ((0, Kw.g)(xw)) throw xw;
-        return console.error("Failed to get game, asking again", xw), await Kw.d.getGame(ww, dw, !0)
+        return await xm.d.getGame(mm, Hm, !0)
+      } catch (Um) {
+        if ((0, xm.g)(Um)) throw Um;
+        return console.error("Failed to get game, asking again", Um), await xm.d.getGame(mm, Hm, !0)
       }
     }
-    async function vw(ww) {
-      const dw = await fetch(`${sw.clientSideServerUrls.s3Url}/${ww}`, {
+    async function Dm(mm) {
+      const Hm = await fetch(`${dm.clientSideServerUrls.s3Url}/${mm}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === dw.status || 403 === dw.status) return null;
-      if (!dw.ok) throw new Error(`Failed to download the texture pack (${dw.status})`);
-      return await dw.json()
+      if (404 === Hm.status || 403 === Hm.status) return null;
+      if (!Hm.ok) throw new Error(`Failed to download the texture pack (${Hm.status})`);
+      return await Hm.json()
     }
   },
-  44920: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      gamePackSource: () => Kw
+  45191: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      gamePackSource: () => xm
     });
-    var sw = xw(8724);
+    var dm = Um(8799);
 
-    function Kw(ww) {
+    function xm(mm) {
       return {
-        packKey: async dw => (await (0, sw.f)(ww, dw)).customTexturePackKey,
-        fetchPack: sw.e
+        packKey: async Hm => (await (0, dm.h)(mm, Hm)).customTexturePackKey,
+        fetchPack: dm.e
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

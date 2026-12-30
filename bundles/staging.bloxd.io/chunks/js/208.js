@@ -1,178 +1,178 @@
 export const id = 208;
 export const ids = [208];
 export const modules = {
-  11002: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => Tw,
-      f: () => Uw,
-      j: () => fw,
-      l: () => Ew
+  11086: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => jm,
+      e: () => Zm,
+      h: () => cm,
+      i: () => qm
     });
-    var sw = xw(6436);
-    const Kw = 8,
-      ow = 3,
-      vw = 1,
-      Ow = 2,
-      Ww = 4,
-      Sw = 8,
-      Cw = 16,
-      Hw = 32,
-      bw = 64,
-      mw = 128,
-      Dw = 256,
-      Yw = 512,
-      tw = 1024,
-      Mw = 2048,
-      nw = 4096,
-      Vw = 16384,
-      Iw = 32768,
-      Nw = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", sw.k, sw.i];
+    var dm = Um(6449);
+    const xm = 8,
+      Am = 3,
+      Dm = 1,
+      Bm = 2,
+      Pm = 4,
+      Lm = 8,
+      Fm = 16,
+      hm = 32,
+      bm = 64,
+      am = 128,
+      km = 256,
+      Rm = 512,
+      lm = 1024,
+      Im = 2048,
+      Nm = 4096,
+      sm = 16384,
+      pm = 32768,
+      Mm = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", dm.l, dm.i];
 
-    function Pw(ww) {
-      if (!ww) return 0;
-      const dw = Nw.indexOf(ww);
-      if (dw <= 0) throw new Error(`"${ww}" is not a shader pack hook function`);
-      return dw
+    function Km(mm) {
+      if (!mm) return 0;
+      const Hm = Mm.indexOf(mm);
+      if (Hm <= 0) throw new Error(`"${mm}" is not a shader pack hook function`);
+      return Hm
     }
 
-    function yw(ww) {
-      if (0 === ww) return null;
-      const dw = Nw[ww];
-      if (void 0 === dw) throw new Error(`${ww} is not a shader pack hook function id`);
-      return dw
+    function Qm(mm) {
+      if (0 === mm) return null;
+      const Hm = Mm[mm];
+      if (void 0 === Hm) throw new Error(`${mm} is not a shader pack hook function id`);
+      return Hm
     }
 
-    function Ew(ww) {
-      const dw = sw.d.length;
+    function qm(mm) {
+      const Hm = dm.b.length;
       return {
-        strict: ww >= dw,
-        program: sw.d[ww % dw]
+        strict: mm >= Hm,
+        program: dm.b[mm % Hm]
       }
     }
 
-    function fw(ww) {
-      return Number(ww.strict) * sw.d.length + sw.d.indexOf(ww.program)
+    function cm(mm) {
+      return Number(mm.strict) * dm.b.length + dm.b.indexOf(mm.program)
     }
 
-    function Jw(ww) {
-      return "" === ww ? [] : ww.split(" ")
+    function Xm(mm) {
+      return "" === mm ? [] : mm.split(" ")
     }
 
-    function pw(ww) {
-      if (null === ww) return 0;
-      if (ww === sw.k) return Dw;
-      if (ww === sw.i) return Yw;
-      throw new Error(`"${ww}" is not what bloxdSky calls`)
+    function tm(mm) {
+      if (null === mm) return 0;
+      if (mm === dm.l) return km;
+      if (mm === dm.i) return Rm;
+      throw new Error(`"${mm}" is not what bloxdSky calls`)
     }
 
-    function Tw(ww) {
-      const dw = {
-        variantFlags: new Uint16Array(Kw),
-        hooks: new Uint8Array(Kw * ow),
-        moduleCodes: Array(Kw).fill(""),
-        reads: Array(2 * Kw).fill("")
+    function jm(mm) {
+      const Hm = {
+        variantFlags: new Uint16Array(xm),
+        hooks: new Uint8Array(xm * Am),
+        moduleCodes: Array(xm).fill(""),
+        reads: Array(2 * xm).fill("")
       };
-      for (const xw of ww) {
-        const ww = fw(xw.key),
-          sw = (ww, dw) => null === xw.hooks.surface || xw.reads.fragment.includes(ww) ? 0 : dw;
-        dw.variantFlags[ww] = (xw.sceneDepth ? vw : 0) | (xw.movesVertices ? Ow : 0) | (xw.sunShadow ? Ww : 0) | (xw.airShadow ? Sw : 0) | (xw.discards ? Cw : 0) | sw("localPosition", Hw) | sw("enchantSpeed", bw) | sw("enchantTier", mw) | pw(xw.sky) | (xw.noise ? tw : 0) | (xw.stars ? Mw : 0) | (xw.fogsLast ? nw : 0) | (xw.texel ? Vw : 0) | (xw.skyCells ? Iw : 0), dw.hooks[ww * ow] = Pw(xw.hooks.vertex), dw.hooks[ww * ow + 1] = Pw(xw.hooks.surface), dw.hooks[ww * ow + 2] = Pw(xw.hooks.light), dw.moduleCodes[ww] = xw.moduleCode, dw.reads[2 * ww] = xw.reads.vertex.join(" "), dw.reads[2 * ww + 1] = xw.reads.fragment.join(" ")
+      for (const Um of mm) {
+        const mm = cm(Um.key),
+          dm = (mm, Hm) => null === Um.hooks.surface || Um.reads.fragment.includes(mm) ? 0 : Hm;
+        Hm.variantFlags[mm] = (Um.sceneDepth ? Dm : 0) | (Um.movesVertices ? Bm : 0) | (Um.sunShadow ? Pm : 0) | (Um.airShadow ? Lm : 0) | (Um.discards ? Fm : 0) | dm("localPosition", hm) | dm("enchantSpeed", bm) | dm("enchantTier", am) | tm(Um.sky) | (Um.noise ? lm : 0) | (Um.stars ? Im : 0) | (Um.fogsLast ? Nm : 0) | (Um.texel ? sm : 0) | (Um.skyCells ? pm : 0), Hm.hooks[mm * Am] = Km(Um.hooks.vertex), Hm.hooks[mm * Am + 1] = Km(Um.hooks.surface), Hm.hooks[mm * Am + 2] = Km(Um.hooks.light), Hm.moduleCodes[mm] = Um.moduleCode, Hm.reads[2 * mm] = Um.reads.vertex.join(" "), Hm.reads[2 * mm + 1] = Um.reads.fragment.join(" ")
       }
-      if (ww.some((ww => void 0 !== ww.retryModuleCode))) {
-        const xw = Array(Kw).fill("");
-        for (const dw of ww) xw[fw(dw.key)] = dw.retryModuleCode ?? "";
-        dw.moduleCodes.push(...xw)
+      if (mm.some((mm => void 0 !== mm.retryModuleCode))) {
+        const Um = Array(xm).fill("");
+        for (const Hm of mm) Um[cm(Hm.key)] = Hm.retryModuleCode ?? "";
+        Hm.moduleCodes.push(...Um)
       }
-      return dw
+      return Hm
     }
 
-    function Uw(ww) {
+    function Zm(mm) {
       const {
-        hooks: dw,
-        moduleCodes: xw,
-        reads: Hw
-      } = ww;
-      return Array.from(ww.variantFlags, ((ww, bw) => {
-        const mw = bw * ow,
-          Nw = xw[Kw + bw];
+        hooks: Hm,
+        moduleCodes: Um,
+        reads: hm
+      } = mm;
+      return Array.from(mm.variantFlags, ((mm, bm) => {
+        const am = bm * Am,
+          Mm = Um[xm + bm];
         return {
-          key: Ew(bw),
+          key: qm(bm),
           hooks: {
-            vertex: yw(dw[mw]),
-            surface: yw(dw[mw + 1]),
-            light: yw(dw[mw + 2])
+            vertex: Qm(Hm[am]),
+            surface: Qm(Hm[am + 1]),
+            light: Qm(Hm[am + 2])
           },
-          moduleCode: xw[bw],
-          sceneDepth: 0 !== (ww & vw),
-          sunShadow: 0 !== (ww & Ww),
-          airShadow: 0 !== (ww & Sw),
-          movesVertices: 0 !== (ww & Ow),
-          discards: 0 !== (ww & Cw),
-          sky: 0 !== (ww & Dw) ? sw.k : 0 !== (ww & Yw) ? sw.i : null,
-          noise: 0 !== (ww & tw),
-          stars: 0 !== (ww & Mw),
-          fogsLast: 0 !== (ww & nw),
-          texel: 0 !== (ww & Vw),
-          skyCells: 0 !== (ww & Iw),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(xw[bw]),
+          moduleCode: Um[bm],
+          sceneDepth: 0 !== (mm & Dm),
+          sunShadow: 0 !== (mm & Pm),
+          airShadow: 0 !== (mm & Lm),
+          movesVertices: 0 !== (mm & Bm),
+          discards: 0 !== (mm & Fm),
+          sky: 0 !== (mm & km) ? dm.l : 0 !== (mm & Rm) ? dm.i : null,
+          noise: 0 !== (mm & lm),
+          stars: 0 !== (mm & Im),
+          fogsLast: 0 !== (mm & Nm),
+          texel: 0 !== (mm & sm),
+          skyCells: 0 !== (mm & pm),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(Um[bm]),
           reads: {
-            vertex: Jw(Hw[2 * bw]),
-            fragment: Jw(Hw[2 * bw + 1])
+            vertex: Xm(hm[2 * bm]),
+            fragment: Xm(hm[2 * bm + 1])
           },
-          ...Nw ? {
-            retryModuleCode: Nw
+          ...Mm ? {
+            retryModuleCode: Mm
           } : {}
         }
       }))
     }
   },
-  42504: (ww, dw, xw) => {
-    xw.d(dw, {
-      B: () => Ww,
-      F: () => vw,
-      H: () => Vw,
-      J: () => tw,
-      K: () => Mw,
-      M: () => nw,
-      d: () => Kw,
-      f: () => sw,
-      g: () => Yw,
-      k: () => mw,
-      m: () => Iw,
-      p: () => Cw,
-      q: () => Hw,
-      s: () => ow,
-      v: () => Sw,
-      x: () => Ow
+  42758: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      A: () => Lm,
+      E: () => Bm,
+      I: () => Pm,
+      K: () => Dm,
+      L: () => sm,
+      N: () => lm,
+      Q: () => Im,
+      R: () => Nm,
+      d: () => xm,
+      h: () => dm,
+      j: () => Rm,
+      k: () => am,
+      o: () => pm,
+      r: () => Fm,
+      v: () => hm,
+      y: () => Am
     });
-    const sw = 3,
-      Kw = 0,
-      ow = 1,
-      vw = 2,
-      Ow = {
+    const dm = 3,
+      xm = 0,
+      Am = 1,
+      Dm = 2,
+      Bm = {
         uniform: 3,
-        oD: 4,
+        Ea: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      Ww = 10,
-      Sw = {
+      Pm = 10,
+      Lm = {
         uniform: 11,
         cube: 12,
         sampler: 13,
         lookup: 22,
         lookupSampler: 23
       },
-      Cw = {
+      Fm = {
         texture: 14,
         sampler: 15
       },
-      Hw = 256,
-      bw = "BloxdPackInputs",
-      mw = "bloxdPackInputs",
-      Dw = [{
+      hm = 256,
+      bm = "BloxdPackInputs",
+      am = "bloxdPackInputs",
+      km = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -197,93 +197,93 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      Yw = 80;
+      Rm = 80;
 
-    function tw() {
-      const ww = Dw.map((ww => {
+    function lm() {
+      const mm = km.map((mm => {
           let {
-            name: dw,
-            type: xw
-          } = ww;
-          return `    ${dw}: ${xw},\n`
+            name: Hm,
+            type: Um
+          } = mm;
+          return `    ${Hm}: ${Um},\n`
         })).join(""),
-        dw = `@group(${sw})`,
-        xw = Cw;
-      return `struct ${bw} {\n${ww}}\n${dw} @binding(${Kw}) var<uniform> ${mw}: ${bw};\n${dw} @binding(${xw.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${dw} @binding(${xw.sampler}) var bloxdNoiseSampler: sampler;\n`
+        Hm = `@group(${dm})`,
+        Um = Fm;
+      return `struct ${bm} {\n${mm}}\n${Hm} @binding(${xm}) var<uniform> ${am}: ${bm};\n${Hm} @binding(${Um.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${Hm} @binding(${Um.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function Mw() {
-      const ww = new Uint8Array(Hw * Hw * 4);
-      for (let dw = 0; dw < ww.length; dw++) {
-        let xw = dw ^ dw >>> 16;
-        xw = Math.imul(xw, 2146121005), xw ^= xw >>> 15, xw = Math.imul(xw, 2221713035), ww[dw] = (xw ^ xw >>> 16) >>> 24
+    function Im() {
+      const mm = new Uint8Array(hm * hm * 4);
+      for (let Hm = 0; Hm < mm.length; Hm++) {
+        let Um = Hm ^ Hm >>> 16;
+        Um = Math.imul(Um, 2146121005), Um ^= Um >>> 15, Um = Math.imul(Um, 2221713035), mm[Hm] = (Um ^ Um >>> 16) >>> 24
       }
-      return ww
+      return mm
     }
 
-    function nw(ww, dw) {
-      const xw = new DataView(ww, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Yw),
-        [sw, Kw, ow, vw, Ow, Ww] = Dw;
-      xw.setFloat32(sw.offset, dw.seconds, !0), xw.setUint32(Kw.offset, dw.lit ? 1 : 0, !0);
-      for (let Sw = 0; Sw < 3; Sw++) xw.setInt32(ow.offset + 4 * Sw, dw.renderOffset[Sw], !0), xw.setFloat32(vw.offset + 4 * Sw, dw.sunDirection[Sw], !0), xw.setFloat32(Ow.offset + 4 * Sw, dw.eyePosition[Sw], !0), xw.setFloat32(Ww.offset + 4 * Sw, dw.shadowDirection[Sw], !0)
+    function Nm(mm, Hm) {
+      const Um = new DataView(mm, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Rm),
+        [dm, xm, Am, Dm, Bm, Pm] = km;
+      Um.setFloat32(dm.offset, Hm.seconds, !0), Um.setUint32(xm.offset, Hm.lit ? 1 : 0, !0);
+      for (let Lm = 0; Lm < 3; Lm++) Um.setInt32(Am.offset + 4 * Lm, Hm.renderOffset[Lm], !0), Um.setFloat32(Dm.offset + 4 * Lm, Hm.sunDirection[Lm], !0), Um.setFloat32(Bm.offset + 4 * Lm, Hm.eyePosition[Lm], !0), Um.setFloat32(Pm.offset + 4 * Lm, Hm.shadowDirection[Lm], !0)
     }
 
-    function Vw(ww) {
-      const dw = new Uint32Array(Math.max(1, ww.length));
-      return ww.forEach(((ww, xw) => {
+    function sm(mm) {
+      const Hm = new Uint32Array(Math.max(1, mm.length));
+      return mm.forEach(((mm, Um) => {
         let {
-          id: sw,
-          rotation: Kw
-        } = ww;
-        dw[xw] = 65535 & sw | (3 & Kw) << 16
-      })), dw
+          id: dm,
+          rotation: xm
+        } = mm;
+        Hm[Um] = 65535 & dm | (3 & xm) << 16
+      })), Hm
     }
-    const Iw = {
+    const pm = {
       off: 0,
       strict: 1,
       allow: 2
     }
   },
-  55041: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      SHADER_PACK_BUILT_IN_PRESETS: () => Kw.d,
-      SHADER_PACK_INPUTS_BINDING: () => vw.d,
-      SHADER_PACK_INPUTS_GROUP: () => vw.f,
-      SHADER_PACK_INPUTS_SIZE: () => vw.g,
-      SHADER_PACK_INPUTS_VAR: () => vw.k,
-      SHADER_PACK_MODES: () => vw.m,
-      SHADER_PACK_NOISE_BINDINGS: () => vw.p,
-      SHADER_PACK_NOISE_SIZE: () => vw.q,
-      SHADER_PACK_PROGRAMS: () => sw.d,
-      SHADER_PACK_SCENE_DEPTH_BINDING: () => vw.s,
-      SHADER_PACK_SKY_BINDINGS: () => vw.v,
-      SHADER_PACK_SUN_SHADOW_BINDINGS: () => vw.x,
-      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => vw.B,
-      SHADER_PACK_TEXTURES_BINDING: () => vw.F,
-      SKY_ACCESSOR: () => sw.f,
-      SKY_DEFAULT_ACCESSOR: () => sw.i,
-      SKY_HOOK: () => sw.k,
-      builtInPresetId: () => Kw.e,
-      builtInPresetLevers: () => Kw.g,
-      builtInPresetRunsIn: () => Kw.i,
-      encodeTextureLayers: () => vw.H,
-      flattenVariants: () => ow.b,
-      hasPlantlessTwin: () => Kw.m,
-      isBuiltInPreset: () => Kw.q,
-      isVariantOff: () => sw.l,
-      packRunsIn: () => sw.m,
-      pagePackRunsIn: () => Kw.s,
-      shaderPackInputsWgsl: () => vw.J,
-      shaderPackNoiseTexels: () => vw.K,
-      shaderPackVariantKeys: () => sw.o,
-      variantKeyId: () => sw.q,
-      writeShaderPackInputs: () => vw.M
+  55276: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      SHADER_PACK_BUILT_IN_PRESETS: () => xm.d,
+      SHADER_PACK_INPUTS_BINDING: () => Dm.d,
+      SHADER_PACK_INPUTS_GROUP: () => Dm.h,
+      SHADER_PACK_INPUTS_SIZE: () => Dm.j,
+      SHADER_PACK_INPUTS_VAR: () => Dm.k,
+      SHADER_PACK_MODES: () => Dm.o,
+      SHADER_PACK_NOISE_BINDINGS: () => Dm.r,
+      SHADER_PACK_NOISE_SIZE: () => Dm.v,
+      SHADER_PACK_PROGRAMS: () => dm.b,
+      SHADER_PACK_SCENE_DEPTH_BINDING: () => Dm.y,
+      SHADER_PACK_SKY_BINDINGS: () => Dm.A,
+      SHADER_PACK_SUN_SHADOW_BINDINGS: () => Dm.E,
+      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => Dm.I,
+      SHADER_PACK_TEXTURES_BINDING: () => Dm.K,
+      SKY_ACCESSOR: () => dm.f,
+      SKY_DEFAULT_ACCESSOR: () => dm.i,
+      SKY_HOOK: () => dm.l,
+      builtInPresetId: () => xm.f,
+      builtInPresetLevers: () => xm.g,
+      builtInPresetRunsIn: () => xm.i,
+      encodeTextureLayers: () => Dm.L,
+      flattenVariants: () => Am.b,
+      hasPlantlessTwin: () => xm.l,
+      isBuiltInPreset: () => xm.o,
+      isVariantOff: () => dm.p,
+      packRunsIn: () => dm.t,
+      pagePackRunsIn: () => xm.q,
+      shaderPackInputsWgsl: () => Dm.N,
+      shaderPackNoiseTexels: () => Dm.Q,
+      shaderPackVariantKeys: () => dm.x,
+      variantKeyId: () => dm.A,
+      writeShaderPackInputs: () => Dm.R
     });
-    var sw = xw(6436),
-      Kw = xw(6430),
-      ow = xw(11002),
-      vw = xw(42504)
+    var dm = Um(6449),
+      xm = Um(6447),
+      Am = Um(11086),
+      Dm = Um(42758)
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

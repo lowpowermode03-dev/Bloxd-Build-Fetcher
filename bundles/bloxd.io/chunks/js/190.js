@@ -1,42 +1,42 @@
 export const id = 190;
 export const ids = [190];
 export const modules = {
-  10845: (ww, dw, xw) => {
-    xw.d(dw, {
-      A: () => Uw,
-      D: () => Tw,
-      H: () => iw,
-      L: () => Vw,
-      P: () => Pw,
-      T: () => yw,
-      X: () => aw,
-      Y: () => Ew,
-      c: () => nw,
-      e: () => Dw,
-      g: () => fw,
-      i: () => Yw,
-      l: () => Nw,
-      o: () => Mw,
-      r: () => tw,
-      t: () => pw,
-      u: () => Iw,
-      w: () => Jw
+  10934: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      A: () => sm,
+      E: () => Km,
+      I: () => Qm,
+      K: () => nm,
+      O: () => qm,
+      c: () => Nm,
+      d: () => km,
+      g: () => cm,
+      i: () => Rm,
+      k: () => Mm,
+      l: () => Im,
+      p: () => lm,
+      r: () => tm,
+      s: () => pm,
+      v: () => Xm,
+      w: () => Zm,
+      y: () => jm,
+      z: () => Cm
     });
-    var sw = xw(161),
-      Kw = xw(149),
-      ow = xw(456),
-      vw = xw(10802),
-      Ow = xw(122),
-      Ww = xw(125),
-      Sw = xw(10790),
-      Cw = xw(10769),
-      Hw = xw(10784);
-    const bw = {
+    var dm = Um(151),
+      xm = Um(135),
+      Am = Um(454),
+      Dm = Um(10888),
+      Bm = Um(115),
+      Pm = Um(121),
+      Lm = Um(10877),
+      Fm = Um(10854),
+      hm = Um(10866);
+    const bm = {
         win: "matchHistory:win",
         loss: "matchHistory:loss",
         draw: "matchHistory:draw"
       },
-      mw = {
+      am = {
         finalKills: {
           icon: "skull",
           labelKey: "postMatch:finalKills",
@@ -49,233 +49,233 @@ export const modules = {
         }
       };
 
-    function Dw(ww) {
-      const dw = null === ww.team ? void 0 : (0, sw.gb)(ww.team),
-        xw = void 0 === dw ? null : (0, Hw.d)(dw);
+    function km(mm) {
+      const Hm = null === mm.team ? void 0 : (0, dm.$)(mm.team),
+        Um = void 0 === Hm ? null : (0, hm.b)(Hm);
       return {
-        result: ww.result,
-        resultKey: null === ww.result ? null : bw[ww.result],
-        teamColour: xw,
-        teamName: null === xw ? null : ww.team,
-        place: ww.left ? null : ww.place,
-        kd: (ow = ww.kills, vw = ww.deaths, null === ow || null === vw ? null : {
-          kills: ow,
-          deaths: vw,
-          ratio: 0 === vw ? 0 === ow ? "0.00" : null : (ow / vw).toFixed(2)
+        result: mm.result,
+        resultKey: null === mm.result ? null : bm[mm.result],
+        teamColour: Um,
+        teamName: null === Um ? null : mm.team,
+        place: mm.left ? null : mm.place,
+        kd: (Am = mm.kills, Dm = mm.deaths, null === Am || null === Dm ? null : {
+          kills: Am,
+          deaths: Dm,
+          ratio: 0 === Dm ? 0 === Am ? "0.00" : null : (Am / Dm).toFixed(2)
         }),
-        stats: ww.stats.flatMap((ww => {
-          const dw = (0, Kw.e)(mw, ww.key);
-          return void 0 === dw ? [] : [{
-            key: ww.key,
-            value: ww.value,
-            ...dw
+        stats: mm.stats.flatMap((mm => {
+          const Hm = (0, xm.c)(am, mm.key);
+          return void 0 === Hm ? [] : [{
+            key: mm.key,
+            value: mm.value,
+            ...Hm
           }]
         })),
-        award: ww.award,
-        potg: null !== ww.potgEntityId,
-        saved: ww.saved,
-        left: ww.left
+        award: mm.award,
+        potg: null !== mm.potgEntityId,
+        saved: mm.saved,
+        left: mm.left
       };
-      var ow, vw
+      var Am, Dm
     }
 
-    function Yw(ww) {
-      return Array.isArray(null === ww || void 0 === ww ? void 0 : ww.entries)
+    function Rm(mm) {
+      return Array.isArray(null === mm || void 0 === mm ? void 0 : mm.entries)
     }
 
-    function tw(ww) {
-      const dw = ww,
-        xw = null === dw || void 0 === dw ? void 0 : dw.report;
-      return void 0 !== (null === dw || void 0 === dw ? void 0 : dw.potg) && [null === xw || void 0 === xw ? void 0 : xw.players, null === xw || void 0 === xw ? void 0 : xw.winnerIndices, null === xw || void 0 === xw ? void 0 : xw.svpIndices, null === xw || void 0 === xw ? void 0 : xw.columns, null === xw || void 0 === xw ? void 0 : xw.advanced].every((ww => Array.isArray(ww)))
+    function lm(mm) {
+      const Hm = mm,
+        Um = null === Hm || void 0 === Hm ? void 0 : Hm.report;
+      return void 0 !== (null === Hm || void 0 === Hm ? void 0 : Hm.potg) && [null === Um || void 0 === Um ? void 0 : Um.players, null === Um || void 0 === Um ? void 0 : Um.winnerIndices, null === Um || void 0 === Um ? void 0 : Um.svpIndices, null === Um || void 0 === Um ? void 0 : Um.columns, null === Um || void 0 === Um ? void 0 : Um.advanced].every((mm => Array.isArray(mm)))
     }
 
-    function Mw(ww) {
-      return ww instanceof ow.d && 435 === ww.httpCode && (0, vw.i)(ww.responseBody)
+    function Im(mm) {
+      return mm instanceof Am.b && 435 === mm.httpCode && (0, Dm.i)(mm.responseBody)
     }
 
-    function nw(ww) {
-      const dw = Math.max(0, Math.round(ww / 1e3)),
-        xw = Math.floor(dw / 3600),
-        sw = Math.floor(dw % 3600 / 60),
-        Kw = String(dw % 60).padStart(2, "0");
-      return xw > 0 ? `${xw}:${String(sw).padStart(2,"0")}:${Kw}` : `${sw}:${Kw}`
+    function Nm(mm) {
+      const Hm = Math.max(0, Math.round(mm / 1e3)),
+        Um = Math.floor(Hm / 3600),
+        dm = Math.floor(Hm % 3600 / 60),
+        xm = String(Hm % 60).padStart(2, "0");
+      return Um > 0 ? `${Um}:${String(dm).padStart(2,"0")}:${xm}` : `${dm}:${xm}`
     }
 
-    function Vw(ww, dw, xw) {
-      return (0, sw.X)(ww, dw, xw)
+    function sm(mm, Hm, Um) {
+      return (0, dm.O)(mm, Hm, Um)
     }
 
-    function Iw(ww) {
-      var dw, xw;
-      const sw = Ww.c,
-        ow = null !== (dw = (0, Kw.e)(sw, ww)) && void 0 !== dw ? dw : (0, Kw.e)(sw, ww.split("_")[0]);
-      return null !== (xw = null === ow || void 0 === ow ? void 0 : ow.title) && void 0 !== xw ? xw : null
+    function pm(mm) {
+      var Hm, Um;
+      const dm = Pm.b,
+        Am = null !== (Hm = (0, xm.c)(dm, mm)) && void 0 !== Hm ? Hm : (0, xm.c)(dm, mm.split("_")[0]);
+      return null !== (Um = null === Am || void 0 === Am ? void 0 : Am.title) && void 0 !== Um ? Um : null
     }
 
-    function Nw(ww, dw, xw) {
-      return !dw && ww + vw.f < xw
+    function Mm(mm, Hm, Um) {
+      return !Hm && mm + Dm.h < Um
     }
 
-    function Pw(ww, dw) {
-      return null !== dw && void 0 !== dw ? dw : ww
+    function Km(mm, Hm) {
+      return null !== Hm && void 0 !== Hm ? Hm : mm
     }
 
-    function yw(ww, dw, xw) {
-      var sw;
-      const Kw = null !== (sw = xw.saved.get(ww)) && void 0 !== sw ? sw : dw;
-      return null !== Kw && xw.removed.has(Kw) ? null : Kw
+    function Qm(mm, Hm, Um) {
+      var dm;
+      const xm = null !== (dm = Um.saved.get(mm)) && void 0 !== dm ? dm : Hm;
+      return null !== xm && Um.removed.has(xm) ? null : xm
     }
 
-    function Ew(ww, dw) {
-      const xw = yw(ww.key, ww.savedKey, dw),
-        sw = null !== xw;
-      return sw === ww.saved && xw === ww.savedKey ? ww : {
-        ...ww,
-        saved: sw,
-        savedKey: xw
+    function qm(mm, Hm) {
+      const Um = Qm(mm.key, mm.savedKey, Hm),
+        dm = null !== Um;
+      return dm === mm.saved && Um === mm.savedKey ? mm : {
+        ...mm,
+        saved: dm,
+        savedKey: Um
       }
     }
 
-    function fw(ww) {
-      var dw;
-      const xw = null === ww.viewerIndex || ww.viewerIndex === ww.ownerIndex ? void 0 : ww.report.players[ww.viewerIndex];
-      return (0, Cw.g)(ww.report, Jw(ww), null !== (dw = null === xw || void 0 === xw ? void 0 : xw.id) && void 0 !== dw ? dw : null)
+    function cm(mm) {
+      var Hm;
+      const Um = null === mm.viewerIndex || mm.viewerIndex === mm.ownerIndex ? void 0 : mm.report.players[mm.viewerIndex];
+      return (0, Fm.j)(mm.report, Xm(mm), null !== (Hm = null === Um || void 0 === Um ? void 0 : Um.id) && void 0 !== Hm ? Hm : null)
     }
 
-    function Jw(ww) {
-      var dw, xw;
-      return null === ww.ownerIndex ? null : null !== (dw = null === (xw = ww.report.players[ww.ownerIndex]) || void 0 === xw ? void 0 : xw.id) && void 0 !== dw ? dw : null
+    function Xm(mm) {
+      var Hm, Um;
+      return null === mm.ownerIndex ? null : null !== (Hm = null === (Um = mm.report.players[mm.ownerIndex]) || void 0 === Um ? void 0 : Um.id) && void 0 !== Hm ? Hm : null
     }
 
-    function pw(ww) {
-      return null !== ww.potg && null !== ww.potg.playerIndex && ww.potg.playerIndex === ww.viewerIndex
+    function tm(mm) {
+      return null !== mm.potg && null !== mm.potg.playerIndex && mm.potg.playerIndex === mm.viewerIndex
     }
 
-    function Tw(ww) {
-      var dw, xw, sw, Kw;
-      const ow = null !== (dw = null === (xw = ww.potg) || void 0 === xw ? void 0 : xw.playerIndex) && void 0 !== dw ? dw : null;
-      return null === ow ? null : null !== (sw = null === (Kw = ww.report.players[ow]) || void 0 === Kw ? void 0 : Kw.name) && void 0 !== sw ? sw : null
+    function jm(mm) {
+      var Hm, Um, dm, xm;
+      const Am = null !== (Hm = null === (Um = mm.potg) || void 0 === Um ? void 0 : Um.playerIndex) && void 0 !== Hm ? Hm : null;
+      return null === Am ? null : null !== (dm = null === (xm = mm.report.players[Am]) || void 0 === xm ? void 0 : xm.name) && void 0 !== dm ? dm : null
     }
 
-    function Uw(ww) {
-      var dw;
-      return null === ww.potg ? null : null !== (dw = Reflect.get(ww.potg, "entityId")) && void 0 !== dw ? dw : null
+    function Zm(mm) {
+      var Hm;
+      return null === mm.potg ? null : null !== (Hm = Reflect.get(mm.potg, "entityId")) && void 0 !== Hm ? Hm : null
     }
 
-    function iw(ww, dw) {
-      let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {
+    function Cm(mm, Hm) {
+      let Um = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {
         from: "start",
         followEntityId: null
       };
-      return (0, Sw.c)((0, Ow.c)(dw), (0, Sw.i)(ww, xw))
+      return (0, Lm.e)((0, Bm.c)(Hm), (0, Lm.m)(mm, Um))
     }
 
-    function aw(ww) {
-      return void 0 === ww.highlights || !0 === ww.savedMatchesHidden ? null : ww.highlights
+    function nm(mm) {
+      return void 0 === mm.highlights || !0 === mm.savedMatchesHidden ? null : mm.highlights
     }
   },
-  10877: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Yw,
-      g: () => tw
+  10972: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Rm,
+      g: () => lm
     });
-    var sw = xw(66),
-      Kw = xw(3943),
-      ow = xw(10853),
-      vw = xw(2100),
-      Ow = xw(10845),
-      Ww = xw(10856);
-    const Sw = {
-      save: ow.l,
-      remove: ow.i
+    var dm = Um(50),
+      xm = Um(3926),
+      Am = Um(10938),
+      Dm = Um(1988),
+      Bm = Um(10934),
+      Pm = Um(10944);
+    const Lm = {
+      save: Am.n,
+      remove: Am.l
     };
 
-    function Cw(ww) {
-      const dw = new Error(`Social answered with no ${ww}`);
-      return console.error(dw), dw
+    function Fm(mm) {
+      const Hm = new Error(`Social answered with no ${mm}`);
+      return console.error(Hm), Hm
     }
 
-    function Hw() {
+    function hm() {
       return Promise.reject(new Error("No sample data in player builds"))
     }
-    const bw = [];
+    const bm = [];
 
-    function mw(ww) {
-      return "ok" in ww && ww.ok && bw.unshift(ww.clip), ww
+    function am(mm) {
+      return "ok" in mm && mm.ok && bm.unshift(mm.clip), mm
     }
-    const Dw = {
-      save: ww => Hw().then((dw => dw.labMatchSaver().save(ww))).then(mw),
-      remove: ww => Hw().then((dw => dw.labMatchSaver().remove(ww))).then((dw => {
-        const xw = bw.findIndex((dw => dw.clipId === ww));
-        return dw && xw >= 0 && bw.splice(xw, 1), dw
+    const km = {
+      save: mm => hm().then((Hm => Hm.labMatchSaver().save(mm))).then(am),
+      remove: mm => hm().then((Hm => Hm.labMatchSaver().remove(mm))).then((Hm => {
+        const Um = bm.findIndex((Hm => Hm.clipId === mm));
+        return Hm && Um >= 0 && bm.splice(Um, 1), Hm
       }))
     };
 
-    function Yw(ww, dw, xw, sw) {
-      return xw && sw ? function() {
-        const ww = Date.now();
-        let dw = null;
-        const xw = () => (dw ??= Hw().then((dw => dw.labMatchHistorySource("matches", ww))), dw);
+    function Rm(mm, Hm, Um, dm) {
+      return Um && dm ? function() {
+        const mm = Date.now();
+        let Hm = null;
+        const Um = () => (Hm ??= hm().then((Hm => Hm.labMatchHistorySource("matches", mm))), Hm);
         return {
-          getPage: (ww, dw) => xw().then((xw => xw.getPage(ww, dw))),
-          getReport: ww => xw().then((dw => dw.getReport(ww))),
-          saver: Dw
+          getPage: (mm, Hm) => Um().then((Um => Um.getPage(mm, Hm))),
+          getReport: mm => Um().then((Hm => Hm.getReport(mm))),
+          saver: km
         }
-      }() : function(ww, dw, xw) {
+      }() : function(mm, Hm, Um) {
         return {
-          async getPage(xw, sw) {
-            const Kw = await vw.d.getMatchHistory(ww, dw, xw, sw);
-            if (!(0, Ow.i)(Kw)) throw Cw("match history page");
-            return Kw
+          async getPage(Um, dm) {
+            const xm = await Dm.d.getMatchHistory(mm, Hm, Um, dm);
+            if (!(0, Bm.i)(xm)) throw Fm("match history page");
+            return xm
           },
-          async getReport(sw) {
-            const Kw = await vw.d.getMatchReport(ww, sw, xw ? null : dw);
-            if (!(0, Ow.r)(Kw)) throw Cw("match report");
-            return Kw
+          async getReport(dm) {
+            const xm = await Dm.d.getMatchReport(mm, dm, Um ? null : Hm);
+            if (!(0, Bm.p)(xm)) throw Fm("match report");
+            return xm
           },
-          saver: xw && (0, Ww.b)(ww.type) ? Sw : null
+          saver: Um && (0, Pm.e)(mm.type) ? Lm : null
         }
-      }(ww, dw, xw)
+      }(mm, Hm, Um)
     }
 
-    function tw(ww, dw) {
-      const xw = (0, Kw.d)("matchHistory") && ww,
-        [vw, Ow] = (0, sw.useState)(null),
-        Ww = (0, ow.o)().version;
-      return (0, sw.useEffect)((() => {
-        if (!xw) return;
-        let ww = !1;
-        return Hw().then((dw => {
-          ww || Ow([...bw, ...dw.labSavedClips(Date.now())])
-        }), (ww => {
-          console.warn("Failed to load sample saved matches", ww)
+    function lm(mm, Hm) {
+      const Um = (0, xm.f)("matchHistory") && mm,
+        [Dm, Bm] = (0, dm.useState)(null),
+        Pm = (0, Am.p)().version;
+      return (0, dm.useEffect)((() => {
+        if (!Um) return;
+        let mm = !1;
+        return hm().then((Hm => {
+          mm || Bm([...bm, ...Hm.labSavedClips(Date.now())])
+        }), (mm => {
+          console.warn("Failed to load sample saved matches", mm)
         })), () => {
-          ww = !0
+          mm = !0
         }
-      }), [xw, Ww]), xw ? {
-        clips: vw,
-        saver: Dw,
-        sample: xw
+      }), [Um, Pm]), Um ? {
+        clips: Dm,
+        saver: km,
+        sample: Um
       } : {
-        clips: dw,
-        saver: ww ? Sw : null,
-        sample: xw
+        clips: Hm,
+        saver: mm ? Lm : null,
+        sample: Um
       }
     }
   },
-  10856: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => Kw,
-      c: () => ow
+  10944: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => xm,
+      g: () => Am
     });
-    var sw = xw(1232);
+    var dm = Um(1176);
 
-    function Kw(ww) {
-      return null !== ww && ww !== sw.d.ANONYMOUS
+    function xm(mm) {
+      return null !== mm && mm !== dm.b.ANONYMOUS
     }
 
-    function ow(ww) {
-      switch (ww) {
+    function Am(mm) {
+      switch (mm) {
         case "saved":
           return {
             saved: !0, disabled: !0, loading: !1, note: null
@@ -315,48 +315,48 @@ export const modules = {
       }
     }
   },
-  10853: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Cw,
-      e: () => Hw,
-      i: () => Ww,
-      l: () => Ow,
-      o: () => bw
+  10938: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Fm,
+      h: () => hm,
+      l: () => Pm,
+      n: () => Bm,
+      p: () => bm
     });
-    var sw = xw(2100),
-      Kw = xw(1481),
-      ow = xw(66),
-      vw = xw(1691);
-    async function Ow(ww) {
+    var dm = Um(1988),
+      xm = Um(1385),
+      Am = Um(50),
+      Dm = Um(1597);
+    async function Bm(mm) {
       try {
-        return await sw.d.saveMatchHighlight(await Kw.userContextManager.getCurrentUserContext(), ww)
-      } catch (dw) {
-        return console.warn("Couldn't save the match", dw), {
+        return await dm.d.saveMatchHighlight(await xm.userContextManager.getCurrentUserContext(), mm)
+      } catch (Hm) {
+        return console.warn("Couldn't save the match", Hm), {
           error: "failed"
         }
       }
     }
-    async function Ww(ww) {
+    async function Pm(mm) {
       try {
-        return await sw.d.removeMatchHighlight(await Kw.userContextManager.getCurrentUserContext(), ww), !0
-      } catch (dw) {
-        return console.warn("Couldn't remove the saved match", dw), !1
+        return await dm.d.removeMatchHighlight(await xm.userContextManager.getCurrentUserContext(), mm), !0
+      } catch (Hm) {
+        return console.warn("Couldn't remove the saved match", Hm), !1
       }
     }
-    const Sw = new class {
-      constructor(ww) {
-        this.value = ww, this.listeners = new vw.e
+    const Lm = new class {
+      constructor(mm) {
+        this.value = mm, this.listeners = new Dm.d
       }
       get() {
         return this.value
       }
-      set(ww) {
-        this.value = ww, this.listeners.forEach((ww => {
-          ww()
+      set(mm) {
+        this.value = mm, this.listeners.forEach((mm => {
+          mm()
         }))
       }
-      subscribe(ww) {
-        return this.listeners.add(ww)
+      subscribe(mm) {
+        return this.listeners.add(mm)
       }
     }({
       saved: new Map,
@@ -364,53 +364,53 @@ export const modules = {
       version: 0
     });
 
-    function Cw(ww, dw) {
+    function Fm(mm, Hm) {
       const {
-        saved: xw,
-        removed: sw,
-        version: Kw
-      } = Sw.get(), ow = new Set(sw);
-      ow.delete(dw), Sw.set({
-        saved: new Map(xw).set(ww, dw),
-        removed: ow,
-        version: Kw + 1
+        saved: Um,
+        removed: dm,
+        version: xm
+      } = Lm.get(), Am = new Set(dm);
+      Am.delete(Hm), Lm.set({
+        saved: new Map(Um).set(mm, Hm),
+        removed: Am,
+        version: xm + 1
       })
     }
 
-    function Hw(ww) {
+    function hm(mm) {
       const {
-        saved: dw,
-        removed: xw,
-        version: sw
-      } = Sw.get();
-      Sw.set({
-        saved: dw,
-        removed: new Set(xw).add(ww),
-        version: sw + 1
+        saved: Hm,
+        removed: Um,
+        version: dm
+      } = Lm.get();
+      Lm.set({
+        saved: Hm,
+        removed: new Set(Um).add(mm),
+        version: dm + 1
       })
     }
 
-    function bw() {
-      return function(ww) {
-        const [dw, xw] = (0, ow.useState)((() => ww.get()));
-        return (0, ow.useEffect)((() => {
-          const dw = () => {
-            xw((() => ww.get()))
+    function bm() {
+      return function(mm) {
+        const [Hm, Um] = (0, Am.useState)((() => mm.get()));
+        return (0, Am.useEffect)((() => {
+          const Hm = () => {
+            Um((() => mm.get()))
           };
-          return dw(), ww.subscribe(dw)
-        }), [ww]), dw
-      }(Sw)
+          return Hm(), mm.subscribe(Hm)
+        }), [mm]), Hm
+      }(Lm)
     }
   },
-  10865: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => Kw,
-      h: () => sw
+  10961: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => xm,
+      f: () => dm
     });
-    const sw = 3,
-      Kw = 20
+    const dm = 3,
+      xm = 20
   },
-  10751: () => {}
+  10838: () => {}
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

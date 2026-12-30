@@ -1,51 +1,51 @@
 export const id = 323;
 export const ids = [323];
 export const modules = {
-  42662: (ww, dw, xw) => {
-    xw.d(dw, {
-      showInterestPopup: () => Ww
+  42927: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      showInterestPopup: () => Pm
     });
-    xw(7720);
-    var sw = xw(66),
-      Kw = xw(1897),
-      ow = xw(7726),
-      vw = xw(7347),
-      Ow = xw(1446);
+    Um(7753);
+    var dm = Um(50),
+      xm = Um(1814),
+      Am = Um(7755),
+      Dm = Um(7351),
+      Bm = Um(1361);
 
-    function Ww() {
-      const ww = {
+    function Pm() {
+      const mm = {
         saved: !1
       };
-      return Kw.NotificationProvider.showCustomPopup({
-        body: dw => (0, Ow.jsx)(Sw, {
-          onSave: xw => {
-            ww.saved = !0, (0, vw.j)(xw), dw()
+      return xm.NotificationProvider.showCustomPopup({
+        body: Hm => (0, Bm.jsx)(Lm, {
+          onSave: Um => {
+            mm.saved = !0, (0, Dm.r)(Um), Hm()
           },
-          onSkip: dw
+          onSkip: Hm
         }),
         middleScreenPopupClassName: "InterestPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         onClose: () => {
-          ww.saved || (0, vw.m)("popup")
+          mm.saved || (0, Dm.v)("popup")
         }
       })
     }
 
-    function Sw(ww) {
+    function Lm(mm) {
       let {
-        onSave: dw,
-        onSkip: xw
-      } = ww;
-      return (0, sw.useEffect)((() => {
-        (0, vw.g)()
-      }), []), (0, Ow.jsx)(ow.b, {
-        onSave: dw,
-        onSkip: xw,
+        onSave: Hm,
+        onSkip: Um
+      } = mm;
+      return (0, dm.useEffect)((() => {
+        (0, Dm.n)()
+      }), []), (0, Bm.jsx)(Am.d, {
+        onSave: Hm,
+        onSkip: Um,
         padDefaultFocus: !0
       })
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

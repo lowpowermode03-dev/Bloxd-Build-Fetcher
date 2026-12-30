@@ -1,349 +1,349 @@
 export const id = 153;
 export const ids = [150, 153];
 export const modules = {
-  45116: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      LobbyManageView: () => Nd
+  45402: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      LobbyManageView: () => KH
     });
-    var sw = xw(66),
-      Kw = xw(2073),
-      ow = xw(43196),
-      vw = xw(5014),
-      Ow = xw(5020),
-      Ww = xw(43042),
-      Sw = xw(1412),
-      Cw = xw.n(Sw),
-      Hw = xw(1567),
-      bw = xw(39945),
-      mw = xw(1943),
-      Dw = xw(2059),
-      Yw = xw(1195);
-    var tw = xw(2877),
-      Mw = xw(4019),
-      nw = xw(2053),
-      Vw = xw(42844),
-      Iw = xw(4008),
-      Nw = xw(3957),
-      Pw = xw(2875),
-      yw = xw(42952),
-      Ew = xw(2314),
-      fw = xw(5981),
-      Jw = xw(43189),
-      pw = xw(2797),
-      Tw = xw(2456),
-      Uw = xw(1446);
+    var dm = Um(50),
+      xm = Um(1972),
+      Am = Um(43486),
+      Dm = Um(4989),
+      Bm = Um(4996),
+      Pm = Um(43335),
+      Lm = Um(1319),
+      Fm = Um.n(Lm),
+      hm = Um(1471),
+      bm = Um(40085),
+      am = Um(1844),
+      km = Um(1957),
+      Rm = Um(1147);
+    var lm = Um(2755),
+      Im = Um(3994),
+      Nm = Um(1946),
+      sm = Um(43117),
+      pm = Um(3979),
+      Mm = Um(3935),
+      Km = Um(2746),
+      Qm = Um(43227),
+      qm = Um(2191),
+      cm = Um(5958),
+      Xm = Um(43481),
+      tm = Um(2660),
+      jm = Um(2317),
+      Zm = Um(1361);
 
-    function iw(ww) {
+    function Cm(mm) {
       let {
-        status: dw
-      } = ww;
-      return (0, Uw.jsx)("span", {
-        className: Cw()("LobbyManageStatus", {
-          LobbyManageStatusRefused: !dw.ok
+        status: Hm
+      } = mm;
+      return (0, Zm.jsx)("span", {
+        className: Fm()("LobbyManageStatus", {
+          LobbyManageStatusRefused: !Hm.ok
         }),
-        children: (0, Uw.jsx)(pw.c, {
-          text: dw.text
+        children: (0, Zm.jsx)(tm.d, {
+          text: Hm.text
         })
       })
     }
 
-    function aw(ww) {
+    function nm(mm) {
       let {
-        names: dw,
-        cap: xw,
-        filterFrom: Kw,
-        moreLabel: ow,
-        reveal: vw = null,
-        renderRow: Ow
-      } = ww;
+        names: Hm,
+        cap: Um,
+        filterFrom: xm,
+        moreLabel: Am,
+        reveal: Dm = null,
+        renderRow: Bm
+      } = mm;
       const {
-        t: Ww
-      } = (0, Hw.I)(), [Sw, Cw] = (0, sw.useState)(!1), [bw, Dw] = (0, sw.useState)(""), Yw = Sw || null !== vw && dw.indexOf(vw) >= xw, tw = (Yw || dw.length <= xw) && null !== Kw && dw.length > Kw, nw = bw.trim().toLowerCase();
-      let Vw = Yw ? dw : dw.slice(0, xw);
-      return tw && "" !== nw && (Vw = Vw.filter((ww => ww.toLowerCase().includes(nw)))), (0, Uw.jsxs)(Uw.Fragment, {
-        children: [tw && (0, Uw.jsx)(Tw.b, {
+        t: Pm
+      } = (0, hm.I)(), [Lm, Fm] = (0, dm.useState)(!1), [bm, km] = (0, dm.useState)(""), Rm = Lm || null !== Dm && Hm.indexOf(Dm) >= Um, lm = (Rm || Hm.length <= Um) && null !== xm && Hm.length > xm, Nm = bm.trim().toLowerCase();
+      let sm = Rm ? Hm : Hm.slice(0, Um);
+      return lm && "" !== Nm && (sm = sm.filter((mm => mm.toLowerCase().includes(Nm)))), (0, Zm.jsxs)(Zm.Fragment, {
+        children: [lm && (0, Zm.jsx)(jm.b, {
           className: "LobbyManageFilter",
-          placeholderText: Ww("lobbyManage:findName"),
-          ariaLabel: Ww("lobbyManage:findName"),
-          onValueChange: ww => {
-            Dw(ww)
+          placeholderText: Pm("lobbyManage:findName"),
+          ariaLabel: Pm("lobbyManage:findName"),
+          onValueChange: mm => {
+            km(mm)
           }
-        }), Vw.length > 0 && (0, Uw.jsx)("div", {
+        }), sm.length > 0 && (0, Zm.jsx)("div", {
           className: "PlayerRows",
-          children: Vw.map(((ww, dw) => Ow(ww, Vw.length - dw)))
-        }), !Yw && dw.length > xw && (0, Uw.jsx)("div", {
+          children: sm.map(((mm, Hm) => Bm(mm, sm.length - Hm)))
+        }), !Rm && Hm.length > Um && (0, Zm.jsx)("div", {
           className: "LobbyManageMore",
-          children: (0, Uw.jsx)(Mw.d, {
-            label: (0, Uw.jsxs)(Uw.Fragment, {
-              children: [ow, " ", (0, Uw.jsx)(mw.b, {
+          children: (0, Zm.jsx)(Im.f, {
+            label: (0, Zm.jsxs)(Zm.Fragment, {
+              children: [Am, " ", (0, Zm.jsx)(am.d, {
                 name: "angle-down"
               })]
             }),
             onClick: () => {
-              Cw(!0)
+              Fm(!0)
             }
           })
         })]
       })
     }
 
-    function Aw(ww) {
+    function om(mm) {
       let {
-        value: dw,
-        placeholder: xw,
-        ariaLabel: Kw,
-        maxLength: ow,
-        wide: vw = !1,
-        onSave: Ow
-      } = ww;
-      const Ww = (0, sw.useRef)(null),
-        [Sw, Hw] = (0, sw.useState)(0),
-        bw = (0, sw.useRef)(!0),
-        mw = (0, sw.useRef)(null),
-        Dw = (0, sw.useRef)({
-          value: dw,
-          onSave: Ow
+        value: Hm,
+        placeholder: Um,
+        ariaLabel: xm,
+        maxLength: Am,
+        wide: Dm = !1,
+        onSave: Bm
+      } = mm;
+      const Pm = (0, dm.useRef)(null),
+        [Lm, hm] = (0, dm.useState)(0),
+        bm = (0, dm.useRef)(!0),
+        am = (0, dm.useRef)(null),
+        km = (0, dm.useRef)({
+          value: Hm,
+          onSave: Bm
         });
-      Dw.current = {
-        value: dw,
-        onSave: Ow
+      km.current = {
+        value: Hm,
+        onSave: Bm
       };
-      const Yw = () => {
-        const ww = mw.current;
-        mw.current = null, null !== ww && ww !== Dw.current.value && Dw.current.onSave(ww).then((() => {
-          bw.current && Hw((ww => ww + 1))
+      const Rm = () => {
+        const mm = am.current;
+        am.current = null, null !== mm && mm !== km.current.value && km.current.onSave(mm).then((() => {
+          bm.current && hm((mm => mm + 1))
         }))
       };
-      return (0, sw.useEffect)((() => {
-        null === mw.current && Ww.current && (Ww.current.value = dw)
-      }), [dw, Sw]), (0, sw.useEffect)((() => () => {
-        bw.current = !1, Yw()
-      }), []), (0, Uw.jsx)("div", {
-        className: Cw()("LobbyManageRuleInput", {
-          LobbyManageRuleInputWide: vw
+      return (0, dm.useEffect)((() => {
+        null === am.current && Pm.current && (Pm.current.value = Hm)
+      }), [Hm, Lm]), (0, dm.useEffect)((() => () => {
+        bm.current = !1, Rm()
+      }), []), (0, Zm.jsx)("div", {
+        className: Fm()("LobbyManageRuleInput", {
+          LobbyManageRuleInputWide: Dm
         }),
-        onBlur: Yw,
-        children: (0, Uw.jsx)(Tw.b, {
-          domRef: Ww,
-          defaultValue: dw,
-          placeholderText: xw,
-          ariaLabel: Kw,
-          maxLength: ow,
-          onValueChange: ww => {
-            mw.current = ww
+        onBlur: Rm,
+        children: (0, Zm.jsx)(jm.b, {
+          domRef: Pm,
+          defaultValue: Hm,
+          placeholderText: Um,
+          ariaLabel: xm,
+          maxLength: Am,
+          onValueChange: mm => {
+            am.current = mm
           },
-          onEnter: Yw
+          onEnter: Rm
         })
       })
     }
-    const jw = ["mod", "coOwner"],
-      hw = {
+    const zm = ["mod", "coOwner"],
+      Jm = {
         coOwner: "lobbyManage:roleCanCoOwner",
         mod: "lobbyManage:roleCanMod",
         coder: "lobbyManage:roleCanCoder",
         builder: "lobbyManage:roleCanBuilder"
       };
 
-    function qw(ww) {
-      var dw, xw, ow, vw;
+    function um(mm) {
+      var Hm, Um, Am, Dm;
       let {
-        name: Ow,
-        place: Sw,
-        openedIn: Cw,
-        isYou: bw,
-        manage: Dw,
-        hiddenNames: Yw,
-        zIndex: tw
-      } = ww;
+        name: Bm,
+        place: Lm,
+        openedIn: Fm,
+        isYou: bm,
+        manage: km,
+        hiddenNames: Rm,
+        zIndex: lm
+      } = mm;
       const {
-        t: Mw,
-        selectedLanguage: pw
-      } = (0, Hw.I)(), [Tw, aw] = (0, sw.useState)(null), {
-        state: Aw
-      } = Dw, qw = `player:${Ow}`, uw = (0, Vw.l)(Sw, null !== Aw.gamemodes), rw = Dw.statusOf(qw), lw = Dw.isPending(qw), kw = (0, Ww.d)(), Qw = Date.now(), Rw = ww => {
-        var dw, xw;
-        return null !== (dw = null === (xw = (ww => Aw.roles.find((dw => dw.role === ww)))(ww)) || void 0 === xw ? void 0 : xw.label) && void 0 !== dw ? dw : ww
-      }, zw = ww => {
-        const dw = hw[ww];
-        return void 0 === dw ? void 0 : Mw(dw)
-      }, ew = "here" === Sw.section || "away" === Sw.section ? Sw.player : null, Gw = null !== (dw = kw.get("role")) && void 0 !== dw ? dw : null === ew || void 0 === ew ? void 0 : ew.role, Fw = "here" === Sw.section ? Sw.player.id : null, Zw = (0, Pw.e)(Ow), Xw = null === Fw ? null !== (xw = (0, Nw.d)(Ow)) && void 0 !== xw ? xw : (0, yw.e)(Ow, null) : (0, Nw.k)(Fw, Ow).playerSocialPreview, Bw = function() {
-        Dw.send(...arguments)
-      }, Lw = (ww, dw) => {
-        kw.hold("role", ww, Dw.send({
+        t: Im,
+        selectedLanguage: tm
+      } = (0, hm.I)(), [jm, nm] = (0, dm.useState)(null), {
+        state: om
+      } = km, um = `player:${Bm}`, Tm = (0, sm.j)(Lm, null !== om.gamemodes), em = km.statusOf(um), Sm = km.isPending(um), rm = (0, Pm.e)(), gm = Date.now(), ym = mm => {
+        var Hm, Um;
+        return null !== (Hm = null === (Um = (mm => om.roles.find((Hm => Hm.role === mm)))(mm)) || void 0 === Um ? void 0 : Um.label) && void 0 !== Hm ? Hm : mm
+      }, Em = mm => {
+        const Hm = Jm[mm];
+        return void 0 === Hm ? void 0 : Im(Hm)
+      }, Vm = "here" === Lm.section || "away" === Lm.section ? Lm.player : null, Wm = null !== (Hm = rm.get("role")) && void 0 !== Hm ? Hm : null === Vm || void 0 === Vm ? void 0 : Vm.role, Om = "here" === Lm.section ? Lm.player.id : null, fm = (0, Km.e)(Bm), Gm = null === Om ? null !== (Um = (0, Mm.e)(Bm)) && void 0 !== Um ? Um : (0, Qm.f)(Bm, null) : (0, Mm.l)(Om, Bm).playerSocialPreview, wm = function() {
+        km.send(...arguments)
+      }, Ym = (mm, Hm) => {
+        rm.hold("role", mm, km.send({
           type: "setRole",
-          name: Ow,
-          role: ww
-        }, qw, dw))
+          name: Bm,
+          role: mm
+        }, um, Hm))
       };
-      let gw = null;
-      if ("ban" === (null === Tw || void 0 === Tw ? void 0 : Tw.kind)) gw = Mw("lobbyManageEntry:banConfirm", {
-        playerName: Ow
+      let im = null;
+      if ("ban" === (null === jm || void 0 === jm ? void 0 : jm.kind)) im = Im("lobbyManageEntry:banConfirm", {
+        playerName: Bm
       });
-      else if ("role" === (null === Tw || void 0 === Tw ? void 0 : Tw.kind)) {
-        var wd;
-        gw = `${Mw("lobbyManage:roleConfirm",{playerName:Ow,role:Rw(Tw.role)})} ${null!==(wd=zw(Tw.role))&&void 0!==wd?wd:""}`
-      } else if (rw) gw = (0, Uw.jsx)(iw, {
-        status: rw
+      else if ("role" === (null === jm || void 0 === jm ? void 0 : jm.kind)) {
+        var mH;
+        im = `${Im("lobbyManage:roleConfirm",{playerName:Bm,role:ym(jm.role)})} ${null!==(mH=Em(jm.role))&&void 0!==mH?mH:""}`
+      } else if (em) im = (0, Zm.jsx)(Cm, {
+        status: em
       });
-      else if (bw) gw = Mw("lobbyManage:you");
-      else if ("here" === Sw.section) "none" === Sw.player.role && Qw - Sw.player.at < 6e5 && (gw = (0, Jw.e)(Mw, pw.code, "lobbyManage:joinedAgo", Sw.player.at, Qw));
-      else if ("away" === Sw.section) {
-        if (Sw.player.at > 0) {
-          const ww = "kicked" === Sw.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
-          gw = (0, Jw.e)(Mw, pw.code, ww, Sw.player.at, Qw)
+      else if (bm) im = Im("lobbyManage:you");
+      else if ("here" === Lm.section) "none" === Lm.player.role && gm - Lm.player.at < 6e5 && (im = (0, Xm.f)(Im, tm.code, "lobbyManage:joinedAgo", Lm.player.at, gm));
+      else if ("away" === Lm.section) {
+        if (Lm.player.at > 0) {
+          const mm = "kicked" === Lm.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
+          im = (0, Xm.f)(Im, tm.code, mm, Lm.player.at, gm)
         }
-      } else "banned" === Sw.section ? null !== Sw.bannedAt && (gw = (0, Jw.e)(Mw, pw.code, "lobbyManage:bannedAgo", Sw.bannedAt, Qw)) : "banned" === Cw && (gw = Mw("lobbyManageEntry:unbanned"));
-      return (0, Uw.jsx)("div", {
+      } else "banned" === Lm.section ? null !== Lm.bannedAt && (im = (0, Xm.f)(Im, tm.code, "lobbyManage:bannedAgo", Lm.bannedAt, gm)) : "banned" === Fm && (im = Im("lobbyManageEntry:unbanned"));
+      return (0, Zm.jsx)("div", {
         className: "LobbyManagePlayerRow",
-        "data-lobby-manage-row": Ow,
-        children: (0, Uw.jsxs)(Iw.h, {
-          playerSocialPreview: Xw,
-          isFriend: Zw,
-          onFriendRemoved: ww => {
-            Ew.c.removeFriendFromState(ww)
+        "data-lobby-manage-row": Bm,
+        children: (0, Zm.jsxs)(pm.f, {
+          playerSocialPreview: Gm,
+          isFriend: fm,
+          onFriendRemoved: mm => {
+            qm.d.removeFriendFromState(mm)
           },
-          status: gw,
-          opensProfileCard: !bw && (0, Nw.l)(!0, Ow, Yw),
-          zIndex: tw,
-          children: [null !== Tw && (0, Uw.jsxs)("div", {
+          status: im,
+          opensProfileCard: !bm && (0, Mm.m)(!0, Bm, Rm),
+          zIndex: lm,
+          children: [null !== jm && (0, Zm.jsxs)("div", {
             className: "LobbyManageButtons",
-            children: ["ban" === Tw.kind && (0, Uw.jsxs)(nw.P, {
+            children: ["ban" === jm.kind && (0, Zm.jsxs)(Nm.N, {
               className: "LobbyManageIconButton SmallTextLight",
               analyticsClick: {
                 id: "lobby_manage.ban",
                 value: "row"
               },
               onClick: () => {
-                aw(null), Bw({
+                nm(null), wm({
                   type: "ban",
-                  name: Ow
-                }, qw)
+                  name: Bm
+                }, um)
               },
-              children: [(0, Uw.jsx)(mw.b, {
+              children: [(0, Zm.jsx)(am.d, {
                 name: "gavel"
-              }), (0, Uw.jsx)("span", {
+              }), (0, Zm.jsx)("span", {
                 className: "LobbyManageButtonLabel",
-                children: Mw("lobbyManageEntry:ban")
+                children: Im("lobbyManageEntry:ban")
               })]
-            }), "role" === Tw.kind && (0, Uw.jsx)(nw.f, {
+            }), "role" === jm.kind && (0, Zm.jsx)(Nm.d, {
               className: "LobbyManageIconButton SmallTextLight",
               analyticsClick: {
                 id: "lobby_manage.set_role",
-                value: Tw.role
+                value: jm.role
               },
               onClick: () => {
-                aw(null), Lw(Tw.role)
+                nm(null), Ym(jm.role)
               },
-              children: Mw("lobbyManage:makeRole", {
-                role: Rw(Tw.role)
+              children: Im("lobbyManage:makeRole", {
+                role: ym(jm.role)
               })
-            }), (0, Uw.jsx)(nw.h, {
+            }), (0, Zm.jsx)(Nm.e, {
               className: "LobbyManageIconButton SmallTextLight",
               onClick: () => {
-                aw(null)
+                nm(null)
               },
-              children: Mw("general:cancel")
+              children: Im("general:cancel")
             })]
-          }), null === Tw && (0, Uw.jsxs)(Uw.Fragment, {
-            children: [(0, Uw.jsxs)("div", {
+          }), null === jm && (0, Zm.jsxs)(Zm.Fragment, {
+            children: [(0, Zm.jsxs)("div", {
               className: "LobbyManageChoices",
-              children: [uw.gamemode && null !== ew && (0, Uw.jsx)(fw.c, {
-                options: (null !== (ow = Aw.gamemodes) && void 0 !== ow ? ow : []).map((ww => ({
-                  value: ww.value,
-                  label: (0, Jw.d)(Mw, ww.label, Yw)
+              children: [Tm.gamemode && null !== Vm && (0, Zm.jsx)(cm.d, {
+                options: (null !== (Am = om.gamemodes) && void 0 !== Am ? Am : []).map((mm => ({
+                  value: mm.value,
+                  label: (0, Xm.c)(Im, mm.label, Rm)
                 }))),
-                value: null !== (vw = kw.get("gamemode")) && void 0 !== vw ? vw : ew.gamemode,
-                disabled: lw,
+                value: null !== (Dm = rm.get("gamemode")) && void 0 !== Dm ? Dm : Vm.gamemode,
+                disabled: Sm,
                 revealOnOpen: !0,
-                onChange: ww => {
-                  (0, Kw.reportAnalyticsClick)({
+                onChange: mm => {
+                  (0, xm.reportAnalyticsClick)({
                     id: "lobby_manage.set_gamemode",
-                    value: ww.value
-                  }), kw.hold("gamemode", ww.value, Dw.send({
+                    value: mm.value
+                  }), rm.hold("gamemode", mm.value, km.send({
                     type: "setGamemode",
-                    name: Ow,
-                    gamemode: ww.value
-                  }, qw))
+                    name: Bm,
+                    gamemode: mm.value
+                  }, um))
                 }
-              }), uw.roles.length > 0 && null !== ew && (0, Uw.jsx)(fw.c, {
-                options: [...Aw.roles].reverse().filter((ww => uw.roles.includes(ww.role))).map((ww => ({
-                  value: ww.role,
-                  label: ww.label
+              }), Tm.roles.length > 0 && null !== Vm && (0, Zm.jsx)(cm.d, {
+                options: [...om.roles].reverse().filter((mm => Tm.roles.includes(mm.role))).map((mm => ({
+                  value: mm.role,
+                  label: mm.label
                 }))),
-                value: "none" === Gw ? void 0 : Gw,
-                placeholder: Mw("lobbyManageEntry:giveRole"),
-                disabled: lw,
+                value: "none" === Wm ? void 0 : Wm,
+                placeholder: Im("lobbyManageEntry:giveRole"),
+                disabled: Sm,
                 revealOnOpen: !0,
-                onChange: ww => {
-                  var dw;
-                  (dw = ww.value) !== (null === ew || void 0 === ew ? void 0 : ew.role) && (jw.includes(dw) ? aw({
+                onChange: mm => {
+                  var Hm;
+                  (Hm = mm.value) !== (null === Vm || void 0 === Vm ? void 0 : Vm.role) && (zm.includes(Hm) ? nm({
                     kind: "role",
-                    role: dw
-                  }) : ((0, Kw.reportAnalyticsClick)({
+                    role: Hm
+                  }) : ((0, xm.reportAnalyticsClick)({
                     id: "lobby_manage.set_role",
-                    value: dw
-                  }), Lw(dw, zw(dw))))
+                    value: Hm
+                  }), Ym(Hm, Em(Hm))))
                 }
-              }), null !== uw.fixedRole && (0, Uw.jsx)("div", {
+              }), null !== Tm.fixedRole && (0, Zm.jsx)("div", {
                 className: "LobbyManageChoiceFixed",
-                children: Rw(uw.fixedRole)
+                children: ym(Tm.fixedRole)
               })]
-            }), (0, Uw.jsxs)("div", {
+            }), (0, Zm.jsxs)("div", {
               className: "LobbyManageButtons",
-              children: [uw.kick && (0, Uw.jsxs)(nw.h, {
+              children: [Tm.kick && (0, Zm.jsxs)(Nm.e, {
                 className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${Mw("lobbyManageEntry:kick")} ${Ow}`,
-                disabled: lw,
+                ariaLabel: `${Im("lobbyManageEntry:kick")} ${Bm}`,
+                disabled: Sm,
                 analyticsClick: {
                   id: "lobby_manage.kick",
                   value: "row"
                 },
                 onClick: () => {
-                  Bw({
+                  wm({
                     type: "kick",
-                    name: Ow
-                  }, qw)
+                    name: Bm
+                  }, um)
                 },
-                children: [(0, Uw.jsx)(mw.b, {
+                children: [(0, Zm.jsx)(am.d, {
                   name: "person-falling-burst"
-                }), (0, Uw.jsx)("span", {
+                }), (0, Zm.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: Mw("lobbyManageEntry:kick")
+                  children: Im("lobbyManageEntry:kick")
                 })]
-              }), uw.ban && (0, Uw.jsxs)(nw.S, {
+              }), Tm.ban && (0, Zm.jsxs)(Nm.Q, {
                 className: "LobbyManageOutlineButton SmallTextLight",
-                ariaLabel: `${Mw("lobbyManageEntry:ban")} ${Ow}`,
-                disabled: lw,
+                ariaLabel: `${Im("lobbyManageEntry:ban")} ${Bm}`,
+                disabled: Sm,
                 padDestructive: !0,
                 onClick: () => {
-                  aw({
+                  nm({
                     kind: "ban"
                   })
                 },
-                children: [(0, Uw.jsx)(mw.b, {
+                children: [(0, Zm.jsx)(am.d, {
                   name: "gavel"
-                }), (0, Uw.jsx)("span", {
+                }), (0, Zm.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: Mw("lobbyManageEntry:ban")
+                  children: Im("lobbyManageEntry:ban")
                 })]
-              }), uw.unban && (0, Uw.jsxs)(nw.h, {
+              }), Tm.unban && (0, Zm.jsxs)(Nm.e, {
                 className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${Mw("lobbyManageEntry:unban")} ${Ow}`,
-                disabled: lw,
+                ariaLabel: `${Im("lobbyManageEntry:unban")} ${Bm}`,
+                disabled: Sm,
                 analyticsClick: {
                   id: "lobby_manage.unban"
                 },
                 onClick: () => {
-                  Bw({
+                  wm({
                     type: "unban",
-                    name: Ow
-                  }, qw)
+                    name: Bm
+                  }, um)
                 },
-                children: [(0, Uw.jsx)(mw.b, {
+                children: [(0, Zm.jsx)(am.d, {
                   name: "user-unlock"
-                }), (0, Uw.jsx)("span", {
+                }), (0, Zm.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: Mw("lobbyManageEntry:unban")
+                  children: Im("lobbyManageEntry:unban")
                 })]
               })]
             })]
@@ -351,773 +351,773 @@ export const modules = {
         })
       })
     }
-    var uw = xw(4031);
+    var Tm = Um(4007);
 
-    function rw(ww) {
-      var dw, xw, Kw, ow;
+    function em(mm) {
+      var Hm, Um, xm, Am;
       let {
-        manage: vw,
-        focusRequest: Ow,
-        onFocused: Ww
-      } = ww;
+        manage: Dm,
+        focusRequest: Bm,
+        onFocused: Pm
+      } = mm;
       const {
-        t: Sw
-      } = (0, Hw.I)(), Cw = (0, tw.k)("players"), bw = (0, tw.k)("hiddenPlayerNames"), Dw = (0, sw.useRef)(null), {
-        state: Yw
-      } = vw, Iw = null === Cw.localId ? null : null !== (dw = null === (xw = Cw.byId[Cw.localId]) || void 0 === xw ? void 0 : xw.name) && void 0 !== dw ? dw : null, [Nw] = (0, sw.useState)((() => (0, Vw.u)(Yw, Iw))), Pw = (0, Vw.p)(Nw, Yw, Iw), [yw, Ew] = (0, sw.useState)(!1), fw = (0, Vw.h)(Yw, Iw), Jw = vw.statusOf("kickAll");
-      (0, sw.useEffect)((() => {
-        var ww, dw;
-        if (null === Ow) return;
-        const xw = null === (ww = Dw.current) || void 0 === ww ? void 0 : ww.querySelector(`[data-lobby-manage-row="${CSS.escape(Ow.name)}"]`);
-        null === xw || void 0 === xw || xw.scrollIntoView({
+        t: Lm
+      } = (0, hm.I)(), Fm = (0, lm.h)("players"), bm = (0, lm.h)("hiddenPlayerNames"), km = (0, dm.useRef)(null), {
+        state: Rm
+      } = Dm, pm = null === Fm.localId ? null : null !== (Hm = null === (Um = Fm.byId[Fm.localId]) || void 0 === Um ? void 0 : Um.name) && void 0 !== Hm ? Hm : null, [Mm] = (0, dm.useState)((() => (0, sm.u)(Rm, pm))), Km = (0, sm.q)(Mm, Rm, pm), [Qm, qm] = (0, dm.useState)(!1), cm = (0, sm.g)(Rm, pm), Xm = Dm.statusOf("kickAll");
+      (0, dm.useEffect)((() => {
+        var mm, Hm;
+        if (null === Bm) return;
+        const Um = null === (mm = km.current) || void 0 === mm ? void 0 : mm.querySelector(`[data-lobby-manage-row="${CSS.escape(Bm.name)}"]`);
+        null === Um || void 0 === Um || Um.scrollIntoView({
           block: "center"
-        }), null === xw || void 0 === xw || null === (dw = xw.querySelector(".ProfilePreview")) || void 0 === dw || dw.focus({
+        }), null === Um || void 0 === Um || null === (Hm = Um.querySelector(".ProfilePreview")) || void 0 === Hm || Hm.focus({
           preventScroll: !0
-        }), Ww(Ow.seq)
-      }), [null === Ow || void 0 === Ow ? void 0 : Ow.seq]);
-      const pw = ww => (dw, xw) => (0, Uw.jsx)(qw, {
-        name: dw,
-        place: (0, Vw.d)(Yw, dw),
-        openedIn: ww,
-        isYou: dw === Iw,
-        manage: vw,
-        hiddenNames: bw,
-        zIndex: xw
-      }, dw);
-      return (0, Uw.jsxs)("div", {
-        ref: Dw,
+        }), Pm(Bm.seq)
+      }), [null === Bm || void 0 === Bm ? void 0 : Bm.seq]);
+      const tm = mm => (Hm, Um) => (0, Zm.jsx)(um, {
+        name: Hm,
+        place: (0, sm.d)(Rm, Hm),
+        openedIn: mm,
+        isYou: Hm === pm,
+        manage: Dm,
+        hiddenNames: bm,
+        zIndex: Um
+      }, Hm);
+      return (0, Zm.jsxs)("div", {
+        ref: km,
         className: "LobbyManagePage LobbyManagePlayers",
-        children: [Pw.here.length > 0 && (0, Uw.jsxs)(uw.b, {
+        children: [Km.here.length > 0 && (0, Zm.jsxs)(Tm.c, {
           className: "LobbyManageBox",
-          children: [(0, Uw.jsxs)("div", {
+          children: [(0, Zm.jsxs)("div", {
             className: "LobbyManageBoxHeading",
-            children: [(0, Uw.jsx)(Mw.d, {
-              label: Sw("lobbyManage:here"),
-              meta: Yw.here.length
-            }), fw >= Vw.r && !yw && (0, Uw.jsxs)(nw.S, {
+            children: [(0, Zm.jsx)(Im.f, {
+              label: Lm("lobbyManage:here"),
+              meta: Rm.here.length
+            }), cm >= sm.r && !Qm && (0, Zm.jsxs)(Nm.Q, {
               className: "LobbyManageTitleAction SmallTextLight",
               padDestructive: !0,
-              disabled: vw.isPending("kickAll"),
+              disabled: Dm.isPending("kickAll"),
               onClick: () => {
-                Ew(!0)
+                qm(!0)
               },
-              children: [(0, Uw.jsx)(mw.b, {
+              children: [(0, Zm.jsx)(am.d, {
                 name: "person-falling-burst"
-              }), " ", Sw("lobbyManage:kickAll")]
+              }), " ", Lm("lobbyManage:kickAll")]
             })]
-          }), yw && fw >= Vw.r && (0, Uw.jsxs)("div", {
+          }), Qm && cm >= sm.r && (0, Zm.jsxs)("div", {
             className: "LobbyManageConfirm",
-            children: [(0, Uw.jsx)("span", {
+            children: [(0, Zm.jsx)("span", {
               className: "LobbyManageConfirmText",
-              children: Sw("lobbyManage:kickAllConfirm", {
-                count: fw
+              children: Lm("lobbyManage:kickAllConfirm", {
+                count: cm
               })
-            }), (0, Uw.jsxs)("div", {
+            }), (0, Zm.jsxs)("div", {
               className: "LobbyManageButtons",
-              children: [(0, Uw.jsx)(nw.P, {
+              children: [(0, Zm.jsx)(Nm.N, {
                 className: "LobbyManageIconButton SmallTextLight",
                 analyticsClick: {
                   id: "lobby_manage.kick_all"
                 },
                 onClick: () => {
-                  Ew(!1), vw.send({
+                  qm(!1), Dm.send({
                     type: "kickAll"
                   }, "kickAll")
                 },
-                children: Sw("lobbyManage:kickAll")
-              }), (0, Uw.jsx)(nw.h, {
+                children: Lm("lobbyManage:kickAll")
+              }), (0, Zm.jsx)(Nm.e, {
                 className: "LobbyManageIconButton SmallTextLight",
                 onClick: () => {
-                  Ew(!1)
+                  qm(!1)
                 },
-                children: Sw("general:cancel")
+                children: Lm("general:cancel")
               })]
             })]
-          }), Jw && (0, Uw.jsx)("div", {
+          }), Xm && (0, Zm.jsx)("div", {
             className: "LobbyManageBoxStatus",
-            children: (0, Uw.jsx)(iw, {
-              status: Jw
+            children: (0, Zm.jsx)(Cm, {
+              status: Xm
             })
-          }), (0, Uw.jsx)(aw, {
-            names: Pw.here,
-            cap: Pw.here.length,
+          }), (0, Zm.jsx)(nm, {
+            names: Km.here,
+            cap: Km.here.length,
             filterFrom: 20,
             moreLabel: "",
-            renderRow: pw("here")
+            renderRow: tm("here")
           })]
-        }), Pw.away.length > 0 && (0, Uw.jsxs)(uw.b, {
+        }), Km.away.length > 0 && (0, Zm.jsxs)(Tm.c, {
           className: "LobbyManageBox",
-          children: [(0, Uw.jsx)(Mw.d, {
-            label: Sw("lobbyManage:notHere"),
-            meta: Pw.away.length
-          }), (0, Uw.jsx)(aw, {
-            names: Pw.away,
+          children: [(0, Zm.jsx)(Im.f, {
+            label: Lm("lobbyManage:notHere"),
+            meta: Km.away.length
+          }), (0, Zm.jsx)(nm, {
+            names: Km.away,
             cap: 5,
             filterFrom: null,
-            moreLabel: Sw("lobbyManage:allCount", {
-              count: Pw.away.length
+            moreLabel: Lm("lobbyManage:allCount", {
+              count: Km.away.length
             }),
-            reveal: null !== (Kw = null === Ow || void 0 === Ow ? void 0 : Ow.name) && void 0 !== Kw ? Kw : null,
-            renderRow: pw("away")
+            reveal: null !== (xm = null === Bm || void 0 === Bm ? void 0 : Bm.name) && void 0 !== xm ? xm : null,
+            renderRow: tm("away")
           })]
-        }), Pw.banned.length > 0 && (0, Uw.jsxs)(uw.b, {
+        }), Km.banned.length > 0 && (0, Zm.jsxs)(Tm.c, {
           className: "LobbyManageBox",
-          children: [(0, Uw.jsx)(Mw.d, {
-            label: Sw("lobbyManage:banned"),
-            meta: Pw.banned.length
-          }), (0, Uw.jsx)(aw, {
-            names: Pw.banned,
+          children: [(0, Zm.jsx)(Im.f, {
+            label: Lm("lobbyManage:banned"),
+            meta: Km.banned.length
+          }), (0, Zm.jsx)(nm, {
+            names: Km.banned,
             cap: 5,
             filterFrom: 20,
-            moreLabel: Sw("lobbyManage:allCount", {
-              count: Pw.banned.length
+            moreLabel: Lm("lobbyManage:allCount", {
+              count: Km.banned.length
             }),
-            reveal: null !== (ow = null === Ow || void 0 === Ow ? void 0 : Ow.name) && void 0 !== ow ? ow : null,
-            renderRow: pw("banned")
+            reveal: null !== (Am = null === Bm || void 0 === Bm ? void 0 : Bm.name) && void 0 !== Am ? Am : null,
+            renderRow: tm("banned")
           })]
         })]
       })
     }
-    var lw = xw(8669),
-      kw = xw(42940),
-      Qw = xw(42948),
-      Rw = xw(42946),
-      zw = xw(42942),
-      ew = xw(3281),
-      Gw = xw(42955),
-      Fw = xw(42964);
+    var Sm = Um(8729),
+      rm = Um(43211),
+      gm = Um(43222),
+      ym = Um(43220),
+      Em = Um(43216),
+      Vm = Um(3224),
+      Wm = Um(43233),
+      Om = Um(43240);
 
-    function Zw(ww) {
-      const dw = new Set;
-      for (const xw of ww) dw.add(xw.toLowerCase());
-      return dw
+    function fm(mm) {
+      const Hm = new Set;
+      for (const Um of mm) Hm.add(Um.toLowerCase());
+      return Hm
     }
 
-    function Xw(ww) {
-      var dw, xw;
+    function Gm(mm) {
+      var Hm, Um;
       let {
-        state: Kw,
-        lobbyName: ow,
-        listed: vw,
-        isListed: Ow,
-        vI: Ww,
-        gJ: Sw,
-        statusOf: Cw
-      } = ww;
+        state: xm,
+        lobbyName: Am,
+        listed: Dm,
+        isListed: Bm,
+        qN: Pm,
+        ZC: Lm,
+        statusOf: Fm
+      } = mm;
       const {
-        t: bw,
-        selectedLanguage: mw
-      } = (0, Hw.I)(), Dw = (0, Ew.i)(), Yw = (0, tw.k)("players"), nw = null === Yw.localId ? null : null !== (dw = null === (xw = Yw.byId[Yw.localId]) || void 0 === xw ? void 0 : xw.name) && void 0 !== dw ? dw : null, Vw = (0, sw.useMemo)((() => (0, zw.i)(Dw.friends, ow, Kw.here.map((ww => ww.name)))), [Dw.friends, ow, Kw.here]), Iw = new Map(Vw.map((ww => [ww.friend.name.toLowerCase(), ww]))), Pw = function(ww) {
+        t: bm,
+        selectedLanguage: am
+      } = (0, hm.I)(), km = (0, qm.l)(), Rm = (0, lm.h)("players"), Nm = null === Rm.localId ? null : null !== (Hm = null === (Um = Rm.byId[Rm.localId]) || void 0 === Um ? void 0 : Um.name) && void 0 !== Hm ? Hm : null, sm = (0, dm.useMemo)((() => (0, Em.j)(km.friends, Am, xm.here.map((mm => mm.name)))), [km.friends, Am, xm.here]), pm = new Map(sm.map((mm => [mm.friend.name.toLowerCase(), mm]))), Km = function(mm) {
         let {
-          refused: dw,
-          listed: xw,
-          here: sw,
-          friends: Kw,
-          excluded: ow
-        } = ww;
-        const vw = Zw(ow),
-          Ow = ww => ww.filter((ww => {
-            const dw = ww.toLowerCase();
-            return !vw.has(dw) && (vw.add(dw), !0)
+          refused: Hm,
+          listed: Um,
+          here: dm,
+          friends: xm,
+          excluded: Am
+        } = mm;
+        const Dm = fm(Am),
+          Bm = mm => mm.filter((mm => {
+            const Hm = mm.toLowerCase();
+            return !Dm.has(Hm) && (Dm.add(Hm), !0)
           }));
         return {
           added: [],
-          refused: Ow(dw),
-          listed: Ow(xw),
-          suggested: Ow([...sw, ...Kw])
+          refused: Bm(Hm),
+          listed: Bm(Um),
+          suggested: Bm([...dm, ...xm])
         }
       }({
-        refused: Kw.refused.map((ww => ww.name)),
-        listed: vw,
-        here: Kw.here.map((ww => ww.name)),
-        friends: Vw.flatMap((ww => "here" === ww.place ? [] : [ww.friend.name])),
-        excluded: [...null === nw ? [] : [nw], ...[...Kw.here, ...Kw.away].flatMap((ww => "none" === ww.role || (0, zw.l)(vw, ww.name) ? [] : [ww.name]))]
-      }), [fw] = (0, sw.useState)(Pw), [pw, Tw] = (0, sw.useState)([]), Aw = function(ww, dw, xw) {
-        const sw = Zw(xw),
-          Kw = Zw([...xw, ...ww.refused, ...ww.listed, ...ww.suggested]),
-          ow = xw => [...ww[xw].filter((ww => !sw.has(ww.toLowerCase()))), ...dw[xw].filter((ww => {
-            const dw = ww.toLowerCase();
-            return !Kw.has(dw) && (Kw.add(dw), !0)
+        refused: xm.refused.map((mm => mm.name)),
+        listed: Dm,
+        here: xm.here.map((mm => mm.name)),
+        friends: sm.flatMap((mm => "here" === mm.place ? [] : [mm.friend.name])),
+        excluded: [...null === Nm ? [] : [Nm], ...[...xm.here, ...xm.away].flatMap((mm => "none" === mm.role || (0, Em.k)(Dm, mm.name) ? [] : [mm.name]))]
+      }), [cm] = (0, dm.useState)(Km), [tm, jm] = (0, dm.useState)([]), om = function(mm, Hm, Um) {
+        const dm = fm(Um),
+          xm = fm([...Um, ...mm.refused, ...mm.listed, ...mm.suggested]),
+          Am = Um => [...mm[Um].filter((mm => !dm.has(mm.toLowerCase()))), ...Hm[Um].filter((mm => {
+            const Hm = mm.toLowerCase();
+            return !xm.has(Hm) && (xm.add(Hm), !0)
           }))];
         return {
-          added: [...xw],
-          refused: ow("refused"),
-          listed: ow("listed"),
-          suggested: ow("suggested")
+          added: [...Um],
+          refused: Am("refused"),
+          listed: Am("listed"),
+          suggested: Am("suggested")
         }
-      }(fw, Pw, pw), jw = (ww, dw) => {
-        var xw, sw;
-        const ow = ww.toLowerCase(),
-          vw = Iw.get(ow),
-          Sw = Kw.here.find((ww => ww.name.toLowerCase() === ow)),
-          Hw = Kw.refused.find((ww => ww.name.toLowerCase() === ow)),
-          Dw = null !== (xw = null === Cw || void 0 === Cw ? void 0 : Cw(ww)) && void 0 !== xw ? xw : null;
-        let Yw = null;
-        Dw ? Yw = (0, Uw.jsx)(iw, {
-          status: Dw
-        }) : Hw ? Yw = (0, Jw.e)(bw, mw.code, "lobbyManage:triedToJoinAgo", Hw.at, Date.now()) : vw && Sw ? Yw = bw("lobbyManage:friendHere") : vw ? Yw = "online" === vw.place ? bw("lobbyManage:friendOnline") : bw("lobbyManage:friend") : Sw && (Yw = bw("lobbyManage:hereStatus"));
-        let tw = null !== (sw = null === vw || void 0 === vw ? void 0 : vw.friend) && void 0 !== sw ? sw : (0, yw.e)(ww, null);
-        return !vw && null !== Sw && void 0 !== Sw && Sw.id && (tw = (0, Nw.k)(Sw.id, Sw.name).playerSocialPreview), (0, Uw.jsx)(Gw.d, {
-          playerSocialPreview: tw,
-          isFriend: void 0 !== vw,
+      }(cm, Km, tm), zm = (mm, Hm) => {
+        var Um, dm;
+        const Am = mm.toLowerCase(),
+          Dm = pm.get(Am),
+          Lm = xm.here.find((mm => mm.name.toLowerCase() === Am)),
+          hm = xm.refused.find((mm => mm.name.toLowerCase() === Am)),
+          km = null !== (Um = null === Fm || void 0 === Fm ? void 0 : Fm(mm)) && void 0 !== Um ? Um : null;
+        let Rm = null;
+        km ? Rm = (0, Zm.jsx)(Cm, {
+          status: km
+        }) : hm ? Rm = (0, Xm.f)(bm, am.code, "lobbyManage:triedToJoinAgo", hm.at, Date.now()) : Dm && Lm ? Rm = bm("lobbyManage:friendHere") : Dm ? Rm = "online" === Dm.place ? bm("lobbyManage:friendOnline") : bm("lobbyManage:friend") : Lm && (Rm = bm("lobbyManage:hereStatus"));
+        let lm = null !== (dm = null === Dm || void 0 === Dm ? void 0 : Dm.friend) && void 0 !== dm ? dm : (0, Qm.f)(mm, null);
+        return !Dm && null !== Lm && void 0 !== Lm && Lm.id && (lm = (0, Mm.l)(Lm.id, Lm.name).playerSocialPreview), (0, Zm.jsx)(Wm.e, {
+          playerSocialPreview: lm,
+          isFriend: void 0 !== Dm,
           hideFriendBadge: !0,
-          status: Yw,
-          zIndex: dw,
-          rb: {
-            on: Ow(ww),
-            onChange: dw => {
-              Ww(ww, dw)
+          status: Rm,
+          zIndex: Hm,
+          Rb: {
+            on: Bm(mm),
+            onChange: Hm => {
+              Pm(mm, Hm)
             }
           }
-        }, ow)
-      }, hw = [...Aw.added, ...Aw.refused];
-      return (0, Uw.jsxs)(uw.b, {
+        }, Am)
+      }, Jm = [...om.added, ...om.refused];
+      return (0, Zm.jsxs)(Tm.c, {
         className: "LobbyManageBox",
-        children: [(0, Uw.jsx)(Mw.d, {
-          label: bw("worldSocial:whitelist"),
-          meta: vw.length
-        }), (0, Uw.jsx)(Fw.b, {
-          label: bw("lobbyManage:add"),
+        children: [(0, Zm.jsx)(Im.f, {
+          label: bm("worldSocial:whitelist"),
+          meta: Dm.length
+        }), (0, Zm.jsx)(Om.b, {
+          label: bm("lobbyManage:add"),
           icon: "user-check",
-          placeholder: bw("socialBar:enterPlayerName"),
-          onSubmit: async ww => {
-            const dw = await Sw(ww);
-            return dw.ok && Tw((dw => [ww, ...dw])), dw
+          placeholder: bm("socialBar:enterPlayerName"),
+          onSubmit: async mm => {
+            const Hm = await Lm(mm);
+            return Hm.ok && jm((Hm => [mm, ...Hm])), Hm
           }
-        }), hw.length > 0 && (0, Uw.jsx)("div", {
+        }), Jm.length > 0 && (0, Zm.jsx)("div", {
           className: "PlayerRows",
-          children: hw.map(((ww, dw) => jw(ww, hw.length - dw)))
-        }), (0, Uw.jsx)(aw, {
-          names: Aw.listed,
+          children: Jm.map(((mm, Hm) => zm(mm, Jm.length - Hm)))
+        }), (0, Zm.jsx)(nm, {
+          names: om.listed,
           cap: 8,
           filterFrom: 8,
-          moreLabel: bw("lobbyManage:allOnWhitelist", {
-            count: Aw.listed.length
+          moreLabel: bm("lobbyManage:allOnWhitelist", {
+            count: om.listed.length
           }),
-          renderRow: jw
-        }), (0, Uw.jsx)(aw, {
-          names: Aw.suggested,
+          renderRow: zm
+        }), (0, Zm.jsx)(nm, {
+          names: om.suggested,
           cap: 8,
           filterFrom: null,
-          moreLabel: bw("lobbyManage:allCount", {
-            count: Aw.suggested.length
+          moreLabel: bm("lobbyManage:allCount", {
+            count: om.suggested.length
           }),
-          renderRow: jw
+          renderRow: zm
         })]
       })
     }
 
-    function Bw(ww) {
+    function wm(mm) {
       let {
-        manage: dw,
-        listing: xw
-      } = ww;
+        manage: Hm,
+        listing: Um
+      } = mm;
       const {
-        t: sw
-      } = (0, Hw.I)(), ow = (ww, xw) => ((0, Kw.reportAnalyticsClick)({
+        t: dm
+      } = (0, hm.I)(), Am = (mm, Um) => ((0, xm.reportAnalyticsClick)({
         id: "lobby_manage.set_listing",
-        value: ww
-      }), dw.send({
+        value: mm
+      }), Hm.send({
         type: "setListing",
-        field: ww,
-        value: xw
-      }, `listing:${ww}`)), vw = ww => {
-        const xw = dw.statusOf(`listing:${ww}`);
-        return xw && !xw.ok && (0, Uw.jsx)("div", {
+        field: mm,
+        value: Um
+      }, `listing:${mm}`)), Dm = mm => {
+        const Um = Hm.statusOf(`listing:${mm}`);
+        return Um && !Um.ok && (0, Zm.jsx)("div", {
           className: "LobbyManageFieldError",
-          children: (0, Uw.jsx)(iw, {
-            status: xw
+          children: (0, Zm.jsx)(Cm, {
+            status: Um
           })
         })
       };
-      return (0, Uw.jsxs)(uw.b, {
+      return (0, Zm.jsxs)(Tm.c, {
         className: "LobbyManageBox LobbyManageListing",
-        children: [(0, Uw.jsx)(Mw.d, {
-          label: sw("lobbyManage:inWorldsList")
-        }), (0, Uw.jsxs)("div", {
+        children: [(0, Zm.jsx)(Im.f, {
+          label: dm("lobbyManage:inWorldsList")
+        }), (0, Zm.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, Uw.jsx)("div", {
+          children: [(0, Zm.jsx)("div", {
             className: "SliderText",
-            children: sw("lobbyManage:description")
-          }), (0, Uw.jsx)(Aw, {
-            value: xw.description,
-            ariaLabel: sw("lobbyManage:description"),
+            children: dm("lobbyManage:description")
+          }), (0, Zm.jsx)(om, {
+            value: Um.description,
+            ariaLabel: dm("lobbyManage:description"),
             wide: !0,
-            onSave: ww => ow("description", ww)
+            onSave: mm => Am("description", mm)
           })]
-        }), vw("description"), (0, Uw.jsxs)("div", {
+        }), Dm("description"), (0, Zm.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, Uw.jsx)("div", {
+          children: [(0, Zm.jsx)("div", {
             className: "SliderText",
-            children: sw("lobbyManage:emojis")
-          }), (0, Uw.jsx)(Aw, {
-            value: xw.emojis,
-            ariaLabel: sw("lobbyManage:emojis"),
-            onSave: ww => ow("emojis", ww)
+            children: dm("lobbyManage:emojis")
+          }), (0, Zm.jsx)(om, {
+            value: Um.emojis,
+            ariaLabel: dm("lobbyManage:emojis"),
+            onSave: mm => Am("emojis", mm)
           })]
-        }), vw("emojis"), (0, Uw.jsxs)("div", {
+        }), Dm("emojis"), (0, Zm.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, Uw.jsx)("div", {
+          children: [(0, Zm.jsx)("div", {
             className: "SliderText",
-            children: sw("lobbyManage:colour")
-          }), (0, Uw.jsx)(Lw, {
-            value: xw.colour,
-            ariaLabel: sw("lobbyManage:colour"),
-            onSave: ww => {
-              ow("colour", ww)
+            children: dm("lobbyManage:colour")
+          }), (0, Zm.jsx)(Ym, {
+            value: Um.colour,
+            ariaLabel: dm("lobbyManage:colour"),
+            onSave: mm => {
+              Am("colour", mm)
             }
           })]
-        }), vw("colour")]
+        }), Dm("colour")]
       })
     }
 
-    function Lw(ww) {
+    function Ym(mm) {
       let {
-        value: dw,
-        ariaLabel: xw,
-        onSave: Kw
-      } = ww;
-      const ow = (0, sw.useRef)(null),
-        vw = (0, sw.useRef)({
-          value: dw,
-          onSave: Kw
+        value: Hm,
+        ariaLabel: Um,
+        onSave: xm
+      } = mm;
+      const Am = (0, dm.useRef)(null),
+        Dm = (0, dm.useRef)({
+          value: Hm,
+          onSave: xm
         });
-      vw.current = {
-        value: dw,
-        onSave: Kw
+      Dm.current = {
+        value: Hm,
+        onSave: xm
       };
-      const Ow = (0, sw.useRef)(null),
-        Ww = (0, sw.useRef)(!1),
-        Sw = ww => {
-          Ww.current && ww.value !== vw.current.value && ww.value !== Ow.current && (Ow.current = ww.value, vw.current.onSave(ww.value))
+      const Bm = (0, dm.useRef)(null),
+        Pm = (0, dm.useRef)(!1),
+        Lm = mm => {
+          Pm.current && mm.value !== Dm.current.value && mm.value !== Bm.current && (Bm.current = mm.value, Dm.current.onSave(mm.value))
         };
-      return (0, sw.useEffect)((() => {
-        ow.current && document.activeElement !== ow.current && (ow.current.value = dw)
-      }), [dw]), (0, sw.useEffect)((() => {
-        const ww = ow.current,
-          dw = () => {
-            Sw(ww)
+      return (0, dm.useEffect)((() => {
+        Am.current && document.activeElement !== Am.current && (Am.current.value = Hm)
+      }), [Hm]), (0, dm.useEffect)((() => {
+        const mm = Am.current,
+          Hm = () => {
+            Lm(mm)
           };
-        return ww.addEventListener("change", dw), () => {
-          ww.removeEventListener("change", dw), Sw(ww)
+        return mm.addEventListener("change", Hm), () => {
+          mm.removeEventListener("change", Hm), Lm(mm)
         }
-      }), []), (0, Uw.jsx)("input", {
-        ref: ow,
+      }), []), (0, Zm.jsx)("input", {
+        ref: Am,
         type: "color",
         className: "LobbyManageColour",
-        defaultValue: dw,
-        "aria-label": xw,
+        defaultValue: Hm,
+        "aria-label": Um,
         onInput: () => {
-          Ww.current = !0
+          Pm.current = !0
         },
-        onBlur: ww => {
-          Sw(ww.currentTarget)
+        onBlur: mm => {
+          Lm(mm.currentTarget)
         }
       })
     }
 
-    function gw(ww) {
+    function im(mm) {
       let {
-        manage: dw
-      } = ww;
+        manage: Hm
+      } = mm;
       const {
-        lobbyName: xw,
-        shownLobbyName: sw
-      } = (0, tw.k)("connectedGame");
-      return dw.state.you.canSetVisibility && null !== xw ? (0, Uw.jsx)(dd, {
-        manage: dw,
-        lobbyName: xw,
-        worldCode: null !== sw && void 0 !== sw ? sw : xw
-      }, xw) : (0, Uw.jsx)(xd, {
-        manage: dw,
-        lobbyName: null !== xw && void 0 !== xw ? xw : ""
+        lobbyName: Um,
+        shownLobbyName: dm
+      } = (0, lm.h)("connectedGame");
+      return Hm.state.you.canSetVisibility && null !== Um ? (0, Zm.jsx)(HH, {
+        manage: Hm,
+        lobbyName: Um,
+        worldCode: null !== dm && void 0 !== dm ? dm : Um
+      }, Um) : (0, Zm.jsx)(UH, {
+        manage: Hm,
+        lobbyName: null !== Um && void 0 !== Um ? Um : ""
       })
     }
 
-    function wd(ww) {
-      return ww.map((ww => ww.toLowerCase())).sort().join(",")
+    function mH(mm) {
+      return mm.map((mm => mm.toLowerCase())).sort().join(",")
     }
 
-    function dd(ww) {
-      var dw;
+    function HH(mm) {
+      var Hm;
       let {
-        manage: xw,
-        lobbyName: ow,
-        worldCode: vw
-      } = ww;
+        manage: Um,
+        lobbyName: Am,
+        worldCode: Dm
+      } = mm;
       const {
-        t: Ow
-      } = (0, Hw.I)(), {
-        settings: Ww,
-        loading: Sw,
-        change: Cw,
-        retry: bw,
-        refresh: mw
-      } = (0, kw.j)(ow), Yw = (0, Ew.i)(), {
-        state: tw
-      } = xw, Vw = (0, sw.useRef)(Ww);
-      Vw.current = Ww;
-      const Iw = wd(null !== (dw = tw.whitelist) && void 0 !== dw ? dw : []),
-        Nw = null !== tw.whitelist;
-      (0, sw.useEffect)((() => {
-        const ww = Vw.current;
-        null !== ww && (ww.visibility !== tw.visibility || Nw && wd(ww.whitelist) !== Iw) && mw()
-      }), [tw.visibility, Iw, Nw, mw]);
-      const Pw = async (ww, dw) => {
-        let xw = null;
-        return await Cw(ww, dw, {
+        t: Bm
+      } = (0, hm.I)(), {
+        settings: Pm,
+        loading: Lm,
+        change: Fm,
+        retry: bm,
+        refresh: am
+      } = (0, rm.i)(Am), Rm = (0, qm.l)(), {
+        state: lm
+      } = Um, sm = (0, dm.useRef)(Pm);
+      sm.current = Pm;
+      const pm = mH(null !== (Hm = lm.whitelist) && void 0 !== Hm ? Hm : []),
+        Mm = null !== lm.whitelist;
+      (0, dm.useEffect)((() => {
+        const mm = sm.current;
+        null !== mm && (mm.visibility !== lm.visibility || Mm && mH(mm.whitelist) !== pm) && am()
+      }), [lm.visibility, pm, Mm, am]);
+      const Km = async (mm, Hm) => {
+        let Um = null;
+        return await Fm(mm, Hm, {
           quiet: !0,
-          onAnswer: ww => {
-            xw = ww
+          onAnswer: mm => {
+            Um = mm
           }
-        }), xw
-      }, yw = (ww, dw) => {
-        null !== dw && "error" in dw && xw.showStatus(ww, {
+        }), Um
+      }, Qm = (mm, Hm) => {
+        null !== Hm && "error" in Hm && Um.showStatus(mm, {
           ok: !1,
-          text: [Ow(dw.error)]
+          text: [Bm(Hm.error)]
         })
-      }, fw = async ww => {
-        if (null === Ww || ww === Ww.visibility) return;
-        (0, Kw.reportAnalyticsClick)({
+      }, cm = async mm => {
+        if (null === Pm || mm === Pm.visibility) return;
+        (0, xm.reportAnalyticsClick)({
           id: "lobby_manage.set_mode",
-          value: ww
+          value: mm
         });
-        const dw = "whitelist" === ww ? (0, zw.f)((0, zw.i)(Yw.friends, ow, tw.here.map((ww => ww.name))), ew.f.getRecentlyInvited(ow), Ww.whitelist) : [],
-          xw = await Pw({
-            setVisibility: ww
-          }, (dw => ({
-            ...dw,
-            visibility: ww
+        const Hm = "whitelist" === mm ? (0, Em.i)((0, Em.j)(Rm.friends, Am, lm.here.map((mm => mm.name))), Vm.f.getRecentlyInvited(Am), Pm.whitelist) : [],
+          Um = await Km({
+            setVisibility: mm
+          }, (Hm => ({
+            ...Hm,
+            visibility: mm
           })));
-        yw("mode", xw), null === xw || "error" in xw || await (async ww => {
-          for (const dw of (0, zw.n)(ww, lw.B))
-            if (!await Cw({
-                whitelistAdd: dw
-              }, (ww => (0, zw.r)(ww, dw, !0)))) return !1;
+        Qm("mode", Um), null === Um || "error" in Um || await (async mm => {
+          for (const Hm of (0, Em.n)(mm, Sm.C))
+            if (!await Fm({
+                whitelistAdd: Hm
+              }, (mm => (0, Em.t)(mm, Hm, !0)))) return !1;
           return !0
-        })(dw)
-      }, Jw = (0, sw.useMemo)((() => {
-        var ww;
-        if (null === Ww) return [];
-        const dw = null !== (ww = tw.whitelist) && void 0 !== ww ? ww : [];
-        return [...dw.filter((ww => (0, zw.l)(Ww.whitelist, ww))), ...Ww.whitelist.filter((ww => !(0, zw.l)(dw, ww)))]
-      }), [Ww, tw.whitelist]), pw = xw.statusOf("mode");
-      return (0, Uw.jsxs)("div", {
+        })(Hm)
+      }, Xm = (0, dm.useMemo)((() => {
+        var mm;
+        if (null === Pm) return [];
+        const Hm = null !== (mm = lm.whitelist) && void 0 !== mm ? mm : [];
+        return [...Hm.filter((mm => (0, Em.k)(Pm.whitelist, mm))), ...Pm.whitelist.filter((mm => !(0, Em.k)(Hm, mm)))]
+      }), [Pm, lm.whitelist]), tm = Um.statusOf("mode");
+      return (0, Zm.jsxs)("div", {
         className: "LobbyManagePage",
-        children: [(0, Uw.jsxs)(uw.b, {
+        children: [(0, Zm.jsxs)(Tm.c, {
           className: "LobbyManageBox",
-          children: [(0, Uw.jsx)(Mw.d, {
-            label: Ow("worldSocial:whoCanJoin")
-          }), null === Ww && Sw && (0, Uw.jsx)("div", {
+          children: [(0, Zm.jsx)(Im.f, {
+            label: Bm("worldSocial:whoCanJoin")
+          }), null === Pm && Lm && (0, Zm.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, Uw.jsx)(Dw.b, {})
-          }), null === Ww && !Sw && (0, Uw.jsx)(nw.h, {
+            children: (0, Zm.jsx)(km.e, {})
+          }), null === Pm && !Lm && (0, Zm.jsx)(Nm.e, {
             className: "SmallTextLight",
-            onClick: bw,
-            children: Ow("worldSocial:loadFailed")
-          }), null !== Ww && (0, Uw.jsx)(Qw.e, {
-            visibility: Ww.visibility,
-            onPick: ww => {
-              fw(ww)
+            onClick: bm,
+            children: Bm("worldSocial:loadFailed")
+          }), null !== Pm && (0, Zm.jsx)(gm.d, {
+            visibility: Pm.visibility,
+            onPick: mm => {
+              cm(mm)
             }
-          }), pw && (0, Uw.jsx)("div", {
+          }), tm && (0, Zm.jsx)("div", {
             className: "LobbyManageFieldError",
-            children: (0, Uw.jsx)(iw, {
-              status: pw
+            children: (0, Zm.jsx)(Cm, {
+              status: tm
             })
-          }), null !== Ww && "private" !== Ww.visibility && (0, Uw.jsx)(Rw.c, {
-            worldCode: vw,
+          }), null !== Pm && "private" !== Pm.visibility && (0, Zm.jsx)(ym.c, {
+            worldCode: Dm,
             message: null,
             discordInvite: !1,
             pending: !1
           })]
-        }), "whitelist" === (null === Ww || void 0 === Ww ? void 0 : Ww.visibility) && (0, Uw.jsx)(Xw, {
-          state: tw,
-          lobbyName: ow,
-          listed: Jw,
-          isListed: ww => (0, zw.l)(Ww.whitelist, ww),
-          vI: (ww, dw) => {
-            (0, Kw.reportAnalyticsClick)(dw ? {
+        }), "whitelist" === (null === Pm || void 0 === Pm ? void 0 : Pm.visibility) && (0, Zm.jsx)(Gm, {
+          state: lm,
+          lobbyName: Am,
+          listed: Xm,
+          isListed: mm => (0, Em.k)(Pm.whitelist, mm),
+          qN: (mm, Hm) => {
+            (0, xm.reportAnalyticsClick)(Hm ? {
               id: "lobby_manage.whitelist_add",
-              value: "rb"
+              value: "Rb"
             } : {
               id: "lobby_manage.whitelist_remove"
-            }), Pw(dw ? {
-              whitelistAdd: [ww]
+            }), Km(Hm ? {
+              whitelistAdd: [mm]
             } : {
-              whitelistRemove: ww
-            }, (xw => (0, zw.r)(xw, [ww], dw))).then((dw => {
-              yw(`whitelist:${ww.toLowerCase()}`, dw)
+              whitelistRemove: mm
+            }, (Um => (0, Em.t)(Um, [mm], Hm))).then((Hm => {
+              Qm(`whitelist:${mm.toLowerCase()}`, Hm)
             }))
           },
-          gJ: async ww => {
-            (0, Kw.reportAnalyticsClick)({
+          ZC: async mm => {
+            (0, xm.reportAnalyticsClick)({
               id: "lobby_manage.whitelist_add",
               value: "field"
             });
-            const dw = await Pw({
-              whitelistAdd: [ww]
-            }, (dw => (0, zw.r)(dw, [ww], !0)));
-            return null === dw ? {
+            const Hm = await Km({
+              whitelistAdd: [mm]
+            }, (Hm => (0, Em.t)(Hm, [mm], !0)));
+            return null === Hm ? {
               ok: !1,
-              error: Ow("worldSocial:changeFailed")
-            } : "error" in dw ? {
+              error: Bm("worldSocial:changeFailed")
+            } : "error" in Hm ? {
               ok: !1,
-              error: Ow(dw.error)
-            } : (0, zw.l)(dw.notFound, ww) ? {
+              error: Bm(Hm.error)
+            } : (0, Em.k)(Hm.notFound, mm) ? {
               ok: !1,
-              error: Ow("lobbyManage:noPlayerCalled", {
-                playerName: ww
+              error: Bm("lobbyManage:noPlayerCalled", {
+                playerName: mm
               })
             } : {
               ok: !0
             }
           },
-          statusOf: ww => xw.statusOf(`whitelist:${ww.toLowerCase()}`)
-        }), "public" === (null === Ww || void 0 === Ww ? void 0 : Ww.visibility) && null !== tw.listing && (0, Uw.jsx)(Bw, {
-          manage: xw,
-          listing: tw.listing
+          statusOf: mm => Um.statusOf(`whitelist:${mm.toLowerCase()}`)
+        }), "public" === (null === Pm || void 0 === Pm ? void 0 : Pm.visibility) && null !== lm.listing && (0, Zm.jsx)(wm, {
+          manage: Um,
+          listing: lm.listing
         })]
       })
     }
 
-    function xd(ww) {
-      var dw;
+    function UH(mm) {
+      var Hm;
       let {
-        manage: xw,
-        lobbyName: sw
-      } = ww;
+        manage: Um,
+        lobbyName: dm
+      } = mm;
       const {
-        t: ow
-      } = (0, Hw.I)(), {
-        state: vw
-      } = xw, Ow = (0, Ww.d)(), Sw = null !== (dw = vw.whitelist) && void 0 !== dw ? dw : [];
-      return (0, Uw.jsxs)("div", {
+        t: Am
+      } = (0, hm.I)(), {
+        state: Dm
+      } = Um, Bm = (0, Pm.e)(), Lm = null !== (Hm = Dm.whitelist) && void 0 !== Hm ? Hm : [];
+      return (0, Zm.jsxs)("div", {
         className: "LobbyManagePage",
-        children: [(0, Uw.jsxs)(uw.b, {
+        children: [(0, Zm.jsxs)(Tm.c, {
           className: "LobbyManageBox",
-          children: [(0, Uw.jsx)(Mw.d, {
-            label: ow("worldSocial:whoCanJoin")
-          }), (0, Uw.jsx)("div", {
+          children: [(0, Zm.jsx)(Im.f, {
+            label: Am("worldSocial:whoCanJoin")
+          }), (0, Zm.jsx)("div", {
             className: "LobbyManageModeText",
-            children: ow(`worldSocial:${vw.visibility}`)
+            children: Am(`worldSocial:${Dm.visibility}`)
           })]
-        }), "whitelist" === vw.visibility && vw.you.canEditWhitelist && (0, Uw.jsx)(Xw, {
-          state: vw,
-          lobbyName: sw,
-          listed: Sw,
-          isListed: ww => {
-            var dw;
-            return null !== (dw = Ow.get(ww.toLowerCase())) && void 0 !== dw ? dw : (0, zw.l)(Sw, ww)
+        }), "whitelist" === Dm.visibility && Dm.you.canEditWhitelist && (0, Zm.jsx)(Gm, {
+          state: Dm,
+          lobbyName: dm,
+          listed: Lm,
+          isListed: mm => {
+            var Hm;
+            return null !== (Hm = Bm.get(mm.toLowerCase())) && void 0 !== Hm ? Hm : (0, Em.k)(Lm, mm)
           },
-          vI: (ww, dw) => {
-            (0, Kw.reportAnalyticsClick)(dw ? {
+          qN: (mm, Hm) => {
+            (0, xm.reportAnalyticsClick)(Hm ? {
               id: "lobby_manage.whitelist_add",
-              value: "rb"
+              value: "Rb"
             } : {
               id: "lobby_manage.whitelist_remove"
             });
-            const sw = ww.toLowerCase();
-            Ow.hold(sw, dw, xw.send(dw ? {
+            const dm = mm.toLowerCase();
+            Bm.hold(dm, Hm, Um.send(Hm ? {
               type: "whitelistAdd",
-              names: [ww]
+              names: [mm]
             } : {
               type: "whitelistRemove",
-              name: ww
-            }, `whitelist:${sw}`))
+              name: mm
+            }, `whitelist:${dm}`))
           },
-          gJ: async ww => {
-            (0, Kw.reportAnalyticsClick)({
+          ZC: async mm => {
+            (0, xm.reportAnalyticsClick)({
               id: "lobby_manage.whitelist_add",
               value: "field"
             });
-            const dw = await xw.send({
+            const Hm = await Um.send({
               type: "whitelistAdd",
-              names: [ww]
+              names: [mm]
             }, "whitelist-field");
-            return dw.ok ? {
+            return Hm.ok ? {
               ok: !0
             } : {
               ok: !1,
-              error: (0, Uw.jsx)(pw.c, {
-                text: dw.message
+              error: (0, Zm.jsx)(tm.d, {
+                text: Hm.message
               })
             }
           },
-          statusOf: ww => xw.statusOf(`whitelist:${ww.toLowerCase()}`)
-        }), "public" === vw.visibility && null !== vw.listing && (0, Uw.jsx)(Bw, {
-          manage: xw,
-          listing: vw.listing
+          statusOf: mm => Um.statusOf(`whitelist:${mm.toLowerCase()}`)
+        }), "public" === Dm.visibility && null !== Dm.listing && (0, Zm.jsx)(wm, {
+          manage: Um,
+          listing: Dm.listing
         })]
       })
     }
-    var sd = xw(11044),
-      Kd = xw(1912);
-    const od = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
-    const vd = (0, sw.memo)((function(ww) {
-      var dw;
+    var dH = Um(11135),
+      xH = Um(1822);
+    const AH = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
+    const DH = (0, dm.memo)((function(mm) {
+      var Hm;
       let {
-        rule: xw,
-        value: sw,
-        status: Kw,
-        pending: ow,
-        hiddenNames: vw,
-        jF: Ow,
-        onAction: Ww
-      } = ww;
+        rule: Um,
+        value: dm,
+        status: xm,
+        pending: Am,
+        hiddenNames: Dm,
+        hG: Bm,
+        onAction: Pm
+      } = mm;
       const {
-        t: Sw
-      } = (0, Hw.I)(), Cw = ww => Ow(xw, ww), bw = (ww, dw) => {
-        Ww(xw, ww, dw)
-      }, mw = (0, Jw.d)(Sw, xw.label, vw), Dw = xw.info ? (0, Jw.d)(Sw, xw.info, vw) : void 0, Yw = xw.placeholder ? (0, Jw.d)(Sw, xw.placeholder, vw) : void 0, tw = (null !== (dw = xw.options) && void 0 !== dw ? dw : []).map((ww => ({
-        value: ww.value,
-        label: (0, Jw.d)(Sw, ww.label, vw)
-      }))), Mw = Math.max(0, ...tw.map((ww => function(ww) {
-        let dw = 0;
-        for (const xw of ww) dw += od.test(xw) ? 2 : 1;
-        return dw
-      }(ww.label)))), Vw = Kw && (0, Uw.jsx)("div", {
+        t: Lm
+      } = (0, hm.I)(), Fm = mm => Bm(Um, mm), bm = (mm, Hm) => {
+        Pm(Um, mm, Hm)
+      }, am = (0, Xm.c)(Lm, Um.label, Dm), km = Um.info ? (0, Xm.c)(Lm, Um.info, Dm) : void 0, Rm = Um.placeholder ? (0, Xm.c)(Lm, Um.placeholder, Dm) : void 0, lm = (null !== (Hm = Um.options) && void 0 !== Hm ? Hm : []).map((mm => ({
+        value: mm.value,
+        label: (0, Xm.c)(Lm, mm.label, Dm)
+      }))), Im = Math.max(0, ...lm.map((mm => function(mm) {
+        let Hm = 0;
+        for (const Um of mm) Hm += AH.test(Um) ? 2 : 1;
+        return Hm
+      }(mm.label)))), sm = xm && (0, Zm.jsx)("div", {
         className: "LobbyManageRuleStatus",
-        children: (0, Uw.jsx)(iw, {
-          status: Kw
+        children: (0, Zm.jsx)(Cm, {
+          status: xm
         })
-      }), Iw = (0, Uw.jsxs)("div", {
+      }), pm = (0, Zm.jsxs)("div", {
         className: "SliderText",
-        children: [mw, void 0 !== Dw && (0, Uw.jsx)(Kd.e, {
+        children: [am, void 0 !== km && (0, Zm.jsx)(xH.c, {
           className: "SettingsTextInputCircleInfo",
-          hoverInfo: Dw
+          hoverInfo: km
         })]
       });
-      return "toggle" === xw.kind ? (0, Uw.jsxs)(Uw.Fragment, {
-        children: [(0, Uw.jsx)(sd.d, {
-          label: mw,
-          checked: !0 === sw,
-          circleInfoText: Dw,
-          disabled: ow,
-          onClick: Cw
-        }), Vw]
-      }) : "choice" === xw.kind && tw.length <= 3 ? (0, Uw.jsxs)(Uw.Fragment, {
-        children: [(0, Uw.jsx)(sd.g, {
-          label: mw,
-          options: tw,
-          value: String(sw),
-          circleInfoText: Dw,
-          onChange: Cw
-        }), Vw]
-      }) : (0, Uw.jsxs)("div", {
+      return "toggle" === Um.kind ? (0, Zm.jsxs)(Zm.Fragment, {
+        children: [(0, Zm.jsx)(dH.c, {
+          label: am,
+          checked: !0 === dm,
+          circleInfoText: km,
+          disabled: Am,
+          onClick: Fm
+        }), sm]
+      }) : "choice" === Um.kind && lm.length <= 3 ? (0, Zm.jsxs)(Zm.Fragment, {
+        children: [(0, Zm.jsx)(dH.d, {
+          label: am,
+          options: lm,
+          value: String(dm),
+          circleInfoText: km,
+          onChange: Fm
+        }), sm]
+      }) : (0, Zm.jsxs)("div", {
         className: "SettingBox LobbyManageRuleRow",
-        children: [Iw, "choice" === xw.kind && (0, Uw.jsx)("span", {
+        children: [pm, "choice" === Um.kind && (0, Zm.jsx)("span", {
           className: "LobbyManageRuleChoice",
           style: {
-            "--lobby-choice-chars": Mw
+            "--lobby-choice-chars": Im
           },
-          children: (0, Uw.jsx)(fw.c, {
-            options: tw,
-            value: String(sw),
-            disabled: ow,
+          children: (0, Zm.jsx)(cm.d, {
+            options: lm,
+            value: String(dm),
+            disabled: Am,
             revealOnOpen: !0,
-            onChange: ww => {
-              Cw(ww.value)
+            onChange: mm => {
+              Fm(mm.value)
             }
           })
-        }), ("number" === xw.kind || "text" === xw.kind) && (0, Uw.jsx)(Aw, {
-          value: null === sw ? "" : String(sw),
-          placeholder: Yw,
-          ariaLabel: mw,
-          onSave: ww => {
-            const dw = ww.trim(),
-              sw = Number(dw);
-            return Cw("number" === xw.kind && "" !== dw && Number.isFinite(sw) ? sw : dw)
+        }), ("number" === Um.kind || "text" === Um.kind) && (0, Zm.jsx)(om, {
+          value: null === dm ? "" : String(dm),
+          placeholder: Rm,
+          ariaLabel: am,
+          onSave: mm => {
+            const Hm = mm.trim(),
+              dm = Number(Hm);
+            return Fm("number" === Um.kind && "" !== Hm && Number.isFinite(dm) ? dm : Hm)
           }
-        }), "action" === xw.kind && (0, Uw.jsxs)("div", {
+        }), "action" === Um.kind && (0, Zm.jsxs)("div", {
           className: "LobbyManageRuleInput",
-          children: [tw.length > 3 && (0, Uw.jsx)(fw.c, {
-            options: tw,
+          children: [lm.length > 3 && (0, Zm.jsx)(cm.d, {
+            options: lm,
             value: {
               value: "",
-              label: null !== Yw && void 0 !== Yw ? Yw : mw
+              label: null !== Rm && void 0 !== Rm ? Rm : am
             },
-            disabled: ow,
+            disabled: Am,
             revealOnOpen: !0,
-            onChange: ww => {
-              bw(ww.value)
+            onChange: mm => {
+              bm(mm.value)
             }
-          }), tw.length > 0 && tw.length <= 3 && tw.map((ww => (0, Uw.jsx)(nw.h, {
+          }), lm.length > 0 && lm.length <= 3 && lm.map((mm => (0, Zm.jsx)(Nm.e, {
             className: "SmallTextLight",
-            disabled: ow,
+            disabled: Am,
             onClick: () => {
-              bw(ww.value)
+              bm(mm.value)
             },
-            children: ww.label
-          }, ww.value))), 0 === tw.length && (0, Uw.jsx)(nw.h, {
+            children: mm.label
+          }, mm.value))), 0 === lm.length && (0, Zm.jsx)(Nm.e, {
             className: "SmallTextLight",
-            disabled: ow,
+            disabled: Am,
             onClick: () => {
-              bw()
+              bm()
             },
-            children: null !== Yw && void 0 !== Yw ? Yw : mw
+            children: null !== Rm && void 0 !== Rm ? Rm : am
           })]
-        }), "names" === xw.kind && (0, Uw.jsx)(Od, {
-          names: Array.isArray(sw) ? sw : [],
-          pending: ow,
-          onAction: bw
-        }), Vw]
+        }), "names" === Um.kind && (0, Zm.jsx)(BH, {
+          names: Array.isArray(dm) ? dm : [],
+          pending: Am,
+          onAction: bm
+        }), sm]
       })
     }));
 
-    function Od(ww) {
+    function BH(mm) {
       let {
-        names: dw,
-        pending: xw,
-        onAction: Kw
-      } = ww;
+        names: Hm,
+        pending: Um,
+        onAction: xm
+      } = mm;
       const {
-        t: ow
-      } = (0, Hw.I)(), vw = (0, sw.useRef)(null), [Ow, Ww] = (0, sw.useState)(""), Sw = () => {
-        const ww = Ow.trim();
-        "" !== ww && (Kw(ww, "add"), vw.current && (vw.current.value = ""), Ww(""))
+        t: Am
+      } = (0, hm.I)(), Dm = (0, dm.useRef)(null), [Bm, Pm] = (0, dm.useState)(""), Lm = () => {
+        const mm = Bm.trim();
+        "" !== mm && (xm(mm, "add"), Dm.current && (Dm.current.value = ""), Pm(""))
       };
-      return (0, Uw.jsxs)("div", {
+      return (0, Zm.jsxs)("div", {
         className: "LobbyManageNames",
-        children: [dw.map((ww => (0, Uw.jsxs)("div", {
+        children: [Hm.map((mm => (0, Zm.jsxs)("div", {
           className: "LobbyManageName",
-          children: [(0, Uw.jsx)("span", {
+          children: [(0, Zm.jsx)("span", {
             className: "LobbyManageNameText",
-            children: ww
-          }), (0, Uw.jsx)(nw.h, {
+            children: mm
+          }), (0, Zm.jsx)(Nm.e, {
             className: "LobbyManageIconButton SmallTextLight",
-            ariaLabel: ow("lobbyManage:removeName", {
-              name: ww
+            ariaLabel: Am("lobbyManage:removeName", {
+              name: mm
             }),
-            disabled: xw,
+            disabled: Um,
             onClick: () => {
-              Kw(ww, "remove")
+              xm(mm, "remove")
             },
-            children: (0, Uw.jsx)(mw.b, {
+            children: (0, Zm.jsx)(am.d, {
               name: "xmark"
             })
           })]
-        }, ww))), (0, Uw.jsxs)("div", {
+        }, mm))), (0, Zm.jsxs)("div", {
           className: "LobbyManageRuleInput",
-          children: [(0, Uw.jsx)(Tw.b, {
-            domRef: vw,
-            placeholderText: ow("lobbyManage:namePlaceholder"),
-            ariaLabel: ow("lobbyManage:namePlaceholder"),
+          children: [(0, Zm.jsx)(jm.b, {
+            domRef: Dm,
+            placeholderText: Am("lobbyManage:namePlaceholder"),
+            ariaLabel: Am("lobbyManage:namePlaceholder"),
             maxLength: 32,
-            onValueChange: ww => {
-              Ww(ww)
+            onValueChange: mm => {
+              Pm(mm)
             },
-            onEnter: Sw
-          }), (0, Uw.jsx)(nw.h, {
+            onEnter: Lm
+          }), (0, Zm.jsx)(Nm.e, {
             className: "SmallTextLight",
-            disabled: xw || "" === Ow.trim(),
-            onClick: Sw,
-            children: ow("lobbyManage:addHere")
+            disabled: Um || "" === Bm.trim(),
+            onClick: Lm,
+            children: Am("lobbyManage:addHere")
           })]
         })]
       })
     }
-    const Wd = [{
+    const PH = [{
       group: "gameplay",
       title: "lobbyManage:gameplay"
     }, {
@@ -1125,150 +1125,150 @@ export const modules = {
       title: "lobbyManage:world"
     }];
 
-    function Sd(ww, dw) {
-      return Wd.map((xw => {
+    function LH(mm, Hm) {
+      return PH.map((Um => {
         let {
-          group: sw,
-          title: Kw
-        } = xw;
-        const ow = ww.filter((ww => ww.group === sw && void 0 === ww.parent)).map((xw => {
-          const sw = !0 === dw(xw) ? ww.filter((ww => ww.parent === xw.key)) : [];
+          group: dm,
+          title: xm
+        } = Um;
+        const Am = mm.filter((mm => mm.group === dm && void 0 === mm.parent)).map((Um => {
+          const dm = !0 === Hm(Um) ? mm.filter((mm => mm.parent === Um.key)) : [];
           return {
-            rule: xw,
-            children: sw
+            rule: Um,
+            children: dm
           }
         }));
         return {
-          group: sw,
-          title: Kw,
-          items: ow
+          group: dm,
+          title: xm,
+          items: Am
         }
       }))
     }
 
-    function Cd(ww) {
-      return ww.flatMap((ww => {
+    function FH(mm) {
+      return mm.flatMap((mm => {
         let {
-          items: dw
-        } = ww;
-        return dw.flatMap((ww => {
+          items: Hm
+        } = mm;
+        return Hm.flatMap((mm => {
           let {
-            rule: dw,
-            children: xw
-          } = ww;
-          return [dw, ...xw]
+            rule: Hm,
+            children: Um
+          } = mm;
+          return [Hm, ...Um]
         }))
       }))
     }
 
-    function Hd(ww) {
+    function hH(mm) {
       let {
-        manage: dw,
-        rowsShown: xw
-      } = ww;
+        manage: Hm,
+        rowsShown: Um
+      } = mm;
       const {
-        t: ow
-      } = (0, Hw.I)(), vw = (0, tw.k)("hiddenPlayerNames"), {
-        rules: Ow
-      } = dw.state, Sw = (0, Ww.d)(), Cw = ww => {
-        const dw = Sw.get(ww.key);
-        return void 0 === dw ? ww.value : dw
-      }, bw = Sd(Ow, Cw), [mw] = (0, sw.useState)((() => Cd(bw).map((ww => ww.key)))), Dw = xw === 1 / 0 ? null : new Set(mw.slice(0, xw)), Yw = ww => null === Dw || Dw.has(ww.key), {
-        hold: nw
-      } = Sw, Vw = (0, sw.useCallback)(((ww, xw) => {
-        (0, Kw.reportAnalyticsClick)({
+        t: Am
+      } = (0, hm.I)(), Dm = (0, lm.h)("hiddenPlayerNames"), {
+        rules: Bm
+      } = Hm.state, Lm = (0, Pm.e)(), Fm = mm => {
+        const Hm = Lm.get(mm.key);
+        return void 0 === Hm ? mm.value : Hm
+      }, bm = LH(Bm, Fm), [am] = (0, dm.useState)((() => FH(bm).map((mm => mm.key)))), km = Um === 1 / 0 ? null : new Set(am.slice(0, Um)), Rm = mm => null === km || km.has(mm.key), {
+        hold: Nm
+      } = Lm, sm = (0, dm.useCallback)(((mm, Um) => {
+        (0, xm.reportAnalyticsClick)({
           id: "lobby_manage.set_rule",
-          value: ww.key
+          value: mm.key
         });
-        const sw = dw.send({
+        const dm = Hm.send({
           type: "setRule",
-          key: ww.key,
-          value: xw
-        }, `rule:${ww.key}`);
-        return nw(ww.key, xw, sw), sw
-      }), [dw, nw]), Iw = (0, sw.useCallback)(((ww, xw, sw) => {
-        (0, Kw.reportAnalyticsClick)({
+          key: mm.key,
+          value: Um
+        }, `rule:${mm.key}`);
+        return Nm(mm.key, Um, dm), dm
+      }), [Hm, Nm]), pm = (0, dm.useCallback)(((mm, Um, dm) => {
+        (0, xm.reportAnalyticsClick)({
           id: "lobby_manage.set_rule",
-          value: ww.key
-        }), dw.send({
+          value: mm.key
+        }), Hm.send({
           type: "ruleAction",
-          key: ww.key,
-          ...void 0 === xw ? {} : {
-            arg: xw
+          key: mm.key,
+          ...void 0 === Um ? {} : {
+            arg: Um
           },
-          ...void 0 === sw ? {} : {
-            op: sw
+          ...void 0 === dm ? {} : {
+            op: dm
           }
-        }, `rule:${ww.key}`, void 0 === sw ? ow("lobbyManage:setJustNow") : void 0)
-      }), [dw, ow]), Nw = ww => {
-        const xw = `rule:${ww.key}`;
-        return (0, Uw.jsx)(vd, {
-          rule: ww,
-          value: Cw(ww),
-          status: dw.statusOf(xw),
-          pending: dw.isPending(xw),
-          hiddenNames: vw,
-          jF: Vw,
-          onAction: Iw
-        }, ww.key)
+        }, `rule:${mm.key}`, void 0 === dm ? Am("lobbyManage:setJustNow") : void 0)
+      }), [Hm, Am]), Mm = mm => {
+        const Um = `rule:${mm.key}`;
+        return (0, Zm.jsx)(DH, {
+          rule: mm,
+          value: Fm(mm),
+          status: Hm.statusOf(Um),
+          pending: Hm.isPending(Um),
+          hiddenNames: Dm,
+          hG: sm,
+          onAction: pm
+        }, mm.key)
       };
-      return (0, Uw.jsx)("div", {
+      return (0, Zm.jsx)("div", {
         className: "LobbyManagePage LobbyManageRules",
-        children: bw.map((ww => {
+        children: bm.map((mm => {
           let {
-            group: dw,
-            title: xw,
-            items: Kw
-          } = ww;
-          const vw = Kw.filter((ww => {
+            group: Hm,
+            title: Um,
+            items: xm
+          } = mm;
+          const Dm = xm.filter((mm => {
             let {
-              rule: dw
-            } = ww;
-            return Yw(dw)
+              rule: Hm
+            } = mm;
+            return Rm(Hm)
           }));
-          return 0 === vw.length ? null : (0, Uw.jsxs)(sw.Fragment, {
-            children: [(0, Uw.jsx)(Mw.d, {
-              label: ow(xw)
-            }), vw.map((ww => {
+          return 0 === Dm.length ? null : (0, Zm.jsxs)(dm.Fragment, {
+            children: [(0, Zm.jsx)(Im.f, {
+              label: Am(Um)
+            }), Dm.map((mm => {
               let {
-                rule: dw,
-                children: xw
-              } = ww;
-              return 0 === xw.length ? Nw(dw) : (0, Uw.jsxs)("div", {
+                rule: Hm,
+                children: Um
+              } = mm;
+              return 0 === Um.length ? Mm(Hm) : (0, Zm.jsxs)("div", {
                 className: "SettingBoxGroup",
-                children: [Nw(dw), xw.filter(Yw).map(Nw)]
-              }, dw.key)
+                children: [Mm(Hm), Um.filter(Rm).map(Mm)]
+              }, Hm.key)
             }))]
-          }, dw)
+          }, Hm)
         }))
       })
     }
-    var bd = xw(39674),
-      md = xw(39671);
+    var bH = Um(39830),
+      aH = Um(39828);
 
-    function Dd(ww) {
+    function kH(mm) {
       let {
-        sectionRef: dw,
-        held: xw,
-        heading: sw,
-        children: Kw
-      } = ww;
-      return (0, Uw.jsxs)("section", {
-        ref: dw,
+        sectionRef: Hm,
+        held: Um,
+        heading: dm,
+        children: xm
+      } = mm;
+      return (0, Zm.jsxs)("section", {
+        ref: Hm,
         className: "ScrollSection",
-        "data-pad-initial-area": xw || void 0,
-        children: [sw && (0, Uw.jsx)("div", {
+        "data-pad-initial-area": Um || void 0,
+        children: [dm && (0, Zm.jsx)("div", {
           className: "ScrollSectionHeading",
-          "data-pad-focusable": xw || void 0,
-          "data-pad-unavailable": xw || void 0,
-          children: (0, Uw.jsx)(Mw.d, {
-            label: sw
+          "data-pad-focusable": Um || void 0,
+          "data-pad-unavailable": Um || void 0,
+          children: (0, Zm.jsx)(Im.f, {
+            label: dm
           })
-        }), Kw]
+        }), xm]
       })
     }
-    var Yd = xw(45065);
-    const td = {
+    var RH = Um(45354);
+    const lH = {
         players: {
           icon: "user-group",
           title: "lobbyManage:players"
@@ -1286,358 +1286,358 @@ export const modules = {
           title: "lobbyManage:leaderboard"
         }
       },
-      cd = 5,
-      Md = (0, sw.memo)((function(ww) {
+      IH = 5,
+      NH = (0, dm.memo)((function(mm) {
         let {
-          page: dw,
-          manage: xw,
-          leaderboard: Kw,
-          focusRequest: ow,
-          onFocused: vw,
-          ruleRowsShown: Ow
-        } = ww;
-        return "leaderboard" === dw ? (0, Uw.jsx)(sw.Suspense, {
-          fallback: (0, Uw.jsx)("div", {
+          page: Hm,
+          manage: Um,
+          leaderboard: xm,
+          focusRequest: Am,
+          onFocused: Dm,
+          ruleRowsShown: Bm
+        } = mm;
+        return "leaderboard" === Hm ? (0, Zm.jsx)(dm.Suspense, {
+          fallback: (0, Zm.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, Uw.jsx)(Dw.b, {})
+            children: (0, Zm.jsx)(km.e, {})
           }),
-          children: Kw
-        }) : "joining" === dw ? (0, Uw.jsx)(gw, {
-          manage: xw
-        }) : "rules" === dw ? (0, Uw.jsx)(Hd, {
-          manage: xw,
-          rowsShown: Ow
-        }) : (0, Uw.jsx)(rw, {
-          manage: xw,
-          focusRequest: ow,
-          onFocused: vw
+          children: xm
+        }) : "joining" === Hm ? (0, Zm.jsx)(im, {
+          manage: Um
+        }) : "rules" === Hm ? (0, Zm.jsx)(hH, {
+          manage: Um,
+          rowsShown: Bm
+        }) : (0, Zm.jsx)(em, {
+          manage: Um,
+          focusRequest: Am,
+          onFocused: Dm
         })
       }));
 
-    function nd(ww) {
+    function sH(mm) {
       let {
-        page: dw
-      } = ww;
+        page: Hm
+      } = mm;
       const {
-        t: xw
-      } = (0, Hw.I)(), sw = td[dw];
-      return (0, Uw.jsxs)(Uw.Fragment, {
-        children: [(0, Uw.jsx)(mw.b, {
-          name: sw.icon
-        }), " ", xw(sw.title)]
+        t: Um
+      } = (0, hm.I)(), dm = lH[Hm];
+      return (0, Zm.jsxs)(Zm.Fragment, {
+        children: [(0, Zm.jsx)(am.d, {
+          name: dm.icon
+        }), " ", Um(dm.title)]
       })
     }
 
-    function Vd(ww) {
-      var dw;
+    function pH(mm) {
+      var Hm;
       const {
-        t: xw
-      } = (0, Hw.I)(), {
-        pages: ow,
-        landing: vw
-      } = ww, Ow = (0, sw.useRef)(null), Ww = (0, sw.useRef)(null), Sw = (0, sw.useRef)(null), [mw] = (0, sw.useState)(null !== (dw = null === vw || void 0 === vw ? void 0 : vw.page) && void 0 !== dw ? dw : null), Dw = null !== mw && ow.includes(mw) ? [mw, ...ow.filter((ww => ww !== mw))] : ow, [tw] = (0, sw.useState)((() => {
-        const dw = Cd(Sd(ww.manage.state.rules, (ww => ww.value)));
-        return Math.max(1, Math.ceil(dw.length / cd))
-      })), Mw = Dw.flatMap((ww => "rules" === ww ? Array(tw).fill(ww) : [ww])), nw = function(ww, dw) {
-        const [xw, Kw] = (0, sw.useState)(ww), ow = xw >= dw;
-        return ow && xw !== 1 / 0 && Kw(1 / 0), (0, sw.useLayoutEffect)((() => {
-          if (ow) return;
-          let ww = !0;
-          return (0, Yw.f)().then((() => {
-            ww && Kw((ww => ww + 1))
+        t: Um
+      } = (0, hm.I)(), {
+        pages: Am,
+        landing: Dm
+      } = mm, Bm = (0, dm.useRef)(null), Pm = (0, dm.useRef)(null), Lm = (0, dm.useRef)(null), [am] = (0, dm.useState)(null !== (Hm = null === Dm || void 0 === Dm ? void 0 : Dm.page) && void 0 !== Hm ? Hm : null), km = null !== am && Am.includes(am) ? [am, ...Am.filter((mm => mm !== am))] : Am, [lm] = (0, dm.useState)((() => {
+        const Hm = FH(LH(mm.manage.state.rules, (mm => mm.value)));
+        return Math.max(1, Math.ceil(Hm.length / IH))
+      })), Im = km.flatMap((mm => "rules" === mm ? Array(lm).fill(mm) : [mm])), Nm = function(mm, Hm) {
+        const [Um, xm] = (0, dm.useState)(mm), Am = Um >= Hm;
+        return Am && Um !== 1 / 0 && xm(1 / 0), (0, dm.useLayoutEffect)((() => {
+          if (Am) return;
+          let mm = !0;
+          return (0, Rm.g)().then((() => {
+            mm && xm((mm => mm + 1))
           })), () => {
-            ww = !1
+            mm = !1
           }
-        }), [xw, ow]), ow ? 1 / 0 : xw
-      }(1, Mw.length), Vw = Mw.slice(0, nw), Iw = new Set(Vw), Nw = nw < Mw.length, Pw = Nw ? Vw.filter((ww => "rules" === ww)).length * cd : 1 / 0, yw = (0, sw.useRef)(ww.focusRequest);
-      yw.current = ww.focusRequest;
-      const Ew = (0, Yd.d)({
-          pages: ow,
-          bodyRef: Ow,
-          innerRef: Ww,
-          tabsRef: Sw,
-          mountedCount: nw,
-          lastMounted: Nw ? Mw[nw - 1] : null,
-          placeFocused: ww => {
-            const dw = document.activeElement,
-              xw = yw.current,
-              sw = null === xw ? null : ww.querySelector(`[data-lobby-manage-row="${CSS.escape(xw.name)}"]`);
-            return !!(dw instanceof HTMLElement && null !== sw && void 0 !== sw && sw.contains(dw)) && (dw.scrollIntoView({
+        }), [Um, Am]), Am ? 1 / 0 : Um
+      }(1, Im.length), sm = Im.slice(0, Nm), pm = new Set(sm), Mm = Nm < Im.length, Km = Mm ? sm.filter((mm => "rules" === mm)).length * IH : 1 / 0, Qm = (0, dm.useRef)(mm.focusRequest);
+      Qm.current = mm.focusRequest;
+      const qm = (0, RH.b)({
+          pages: Am,
+          bodyRef: Bm,
+          innerRef: Pm,
+          tabsRef: Lm,
+          mountedCount: Nm,
+          lastMounted: Mm ? Im[Nm - 1] : null,
+          placeFocused: mm => {
+            const Hm = document.activeElement,
+              Um = Qm.current,
+              dm = null === Um ? null : mm.querySelector(`[data-lobby-manage-row="${CSS.escape(Um.name)}"]`);
+            return !!(Hm instanceof HTMLElement && null !== dm && void 0 !== dm && dm.contains(Hm)) && (Hm.scrollIntoView({
               block: "center"
             }), !0)
           }
         }),
-        fw = ww => {
-          (0, Kw.reportAnalyticsClick)({
+        cm = mm => {
+          (0, xm.reportAnalyticsClick)({
             id: "lobby_manage.page",
-            value: ww
-          }), Ew.jumpTo(ww)
+            value: mm
+          }), qm.jumpTo(mm)
         };
-      (0, sw.useLayoutEffect)((() => {
-        null !== vw && ow.includes(vw.page) && fw(vw.page)
-      }), [null === vw || void 0 === vw ? void 0 : vw.seq]);
+      (0, dm.useLayoutEffect)((() => {
+        null !== Dm && Am.includes(Dm.page) && cm(Dm.page)
+      }), [null === Dm || void 0 === Dm ? void 0 : Dm.seq]);
       const {
-        onFocused: Jw
-      } = ww, {
-        placeHeld: pw
-      } = Ew, Tw = (0, sw.useCallback)((ww => {
-        pw(), Jw(ww)
-      }), [Jw]);
-      return (0, Uw.jsx)(md.c, {
-        children: (0, Uw.jsxs)("div", {
-          ref: Ow,
+        onFocused: Xm
+      } = mm, {
+        placeHeld: tm
+      } = qm, jm = (0, dm.useCallback)((mm => {
+        tm(), Xm(mm)
+      }), [Xm]);
+      return (0, Zm.jsx)(aH.d, {
+        children: (0, Zm.jsxs)("div", {
+          ref: Bm,
           className: "LobbyManage",
-          ...Ew.scrollerProps,
-          children: [ow.length > 1 && (0, Uw.jsx)(bd.d, {
-            tabs: ow.map((ww => ({
-              value: ww,
-              icon: td[ww].icon,
-              label: xw(td[ww].title)
+          ...qm.scrollerProps,
+          children: [Am.length > 1 && (0, Zm.jsx)(bH.c, {
+            tabs: Am.map((mm => ({
+              value: mm,
+              icon: lH[mm].icon,
+              label: Um(lH[mm].title)
             }))),
-            value: Ew.lit,
-            ariaLabel: xw("lobbyManageEntry:manageLobby"),
+            value: qm.lit,
+            ariaLabel: Um("lobbyManageEntry:manageLobby"),
             reselectable: !0,
-            onChange: fw,
-            rowRef: Sw
-          }), (0, Uw.jsx)(bw.e, {}), (0, Uw.jsx)("div", {
-            ref: Ww,
-            className: Cw()("ScrollSections", {
-              Staging: Nw
+            onChange: cm,
+            rowRef: Lm
+          }), (0, Zm.jsx)(bm.e, {}), (0, Zm.jsx)("div", {
+            ref: Pm,
+            className: Fm()("ScrollSections", {
+              Staging: Mm
             }),
-            children: ow.filter((ww => Iw.has(ww))).map((dw => (0, Uw.jsx)(Dd, {
-              sectionRef: Ew.sectionRef(dw),
-              held: dw === Ew.held,
-              heading: ow.length > 1 && (0, Uw.jsx)(nd, {
-                page: dw
+            children: Am.filter((mm => pm.has(mm))).map((Hm => (0, Zm.jsx)(kH, {
+              sectionRef: qm.sectionRef(Hm),
+              held: Hm === qm.held,
+              heading: Am.length > 1 && (0, Zm.jsx)(sH, {
+                page: Hm
               }),
-              children: (0, Uw.jsx)(Md, {
-                page: dw,
-                manage: ww.manage,
-                leaderboard: ww.leaderboard,
-                focusRequest: ww.focusRequest,
-                onFocused: Tw,
-                ruleRowsShown: "rules" === dw ? Pw : 1 / 0
+              children: (0, Zm.jsx)(NH, {
+                page: Hm,
+                manage: mm.manage,
+                leaderboard: mm.leaderboard,
+                focusRequest: mm.focusRequest,
+                onFocused: jm,
+                ruleRowsShown: "rules" === Hm ? Km : 1 / 0
               })
-            }, dw)))
+            }, Hm)))
           })]
         })
       })
     }
 
-    function Id(ww) {
-      return void 0 === (null === ww || void 0 === ww ? void 0 : ww.page) ? null : {
-        page: ww.page,
-        seq: ww.seq
+    function MH(mm) {
+      return void 0 === (null === mm || void 0 === mm ? void 0 : mm.page) ? null : {
+        page: mm.page,
+        seq: mm.seq
       }
     }
 
-    function Nd(ww) {
+    function KH(mm) {
       let {
-        leaderboard: dw
-      } = ww;
-      const xw = (0, Ww.c)(),
-        Sw = (0, Ow.i)((0, ow.c)()),
-        Cw = (0, vw.l)(),
-        [Hw, bw] = (0, sw.useState)((() => Id(Cw))),
-        [mw, Dw] = (0, sw.useState)(null);
-      return (0, sw.useEffect)((() => {
-        null === Cw && (0, Kw.reportAnalyticsClick)({
+        leaderboard: Hm
+      } = mm;
+      const Um = (0, Pm.b)(),
+        Lm = (0, Bm.j)((0, Am.e)()),
+        Fm = (0, Dm.j)(),
+        [hm, bm] = (0, dm.useState)((() => MH(Fm))),
+        [am, km] = (0, dm.useState)(null);
+      return (0, dm.useEffect)((() => {
+        null === Fm && (0, xm.reportAnalyticsClick)({
           id: "lobby_manage.open",
           value: "menu_tab"
         })
-      }), []), (0, sw.useEffect)((() => {
-        null !== Cw && (bw((ww => (null === ww || void 0 === ww ? void 0 : ww.seq) === Cw.seq ? ww : Id(Cw))), void 0 !== Cw.focusName && "players" === Cw.page ? Dw({
-          name: Cw.focusName,
-          seq: Cw.seq
-        }) : (0, vw.i)(Cw.seq))
-      }), [null === Cw || void 0 === Cw ? void 0 : Cw.seq]), null === xw ? null : (0, Uw.jsx)(Vd, {
-        pages: (0, Ow.e)(xw.state, Sw),
-        manage: xw,
-        leaderboard: dw,
-        focusRequest: mw,
-        onFocused: vw.i,
-        landing: Hw
+      }), []), (0, dm.useEffect)((() => {
+        null !== Fm && (bm((mm => (null === mm || void 0 === mm ? void 0 : mm.seq) === Fm.seq ? mm : MH(Fm))), void 0 !== Fm.focusName && "players" === Fm.page ? km({
+          name: Fm.focusName,
+          seq: Fm.seq
+        }) : (0, Dm.h)(Fm.seq))
+      }), [null === Fm || void 0 === Fm ? void 0 : Fm.seq]), null === Um ? null : (0, Zm.jsx)(pH, {
+        pages: (0, Bm.f)(Um.state, Lm),
+        manage: Um,
+        leaderboard: Hm,
+        focusRequest: am,
+        onFocused: Dm.h,
+        landing: hm
       })
     }
   },
-  42835: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => Cw,
-      h: () => Ww
+  43111: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Fm,
+      h: () => Pm
     });
-    var sw = xw(2073),
-      Kw = xw(2849),
-      ow = xw(2826);
-    const vw = 1e4;
-    let Ow = 0;
+    var dm = Um(1972),
+      xm = Um(2727),
+      Am = Um(2704);
+    const Dm = 1e4;
+    let Bm = 0;
 
-    function Ww(ww) {
-      const dw = ++Ow;
-      return new Promise((xw => {
-        const Ow = dw => {
-            Ww(), clearTimeout(Sw), !1 === (null === dw || void 0 === dw ? void 0 : dw.ok) && (0, sw.reportAnalyticsClick)({
+    function Pm(mm) {
+      const Hm = ++Bm;
+      return new Promise((Um => {
+        const Bm = Hm => {
+            Pm(), clearTimeout(Lm), !1 === (null === Hm || void 0 === Hm ? void 0 : Hm.ok) && (0, dm.reportAnalyticsClick)({
               id: "lobby_manage.refused",
-              value: ww.type
-            }), xw(dw)
+              value: mm.type
+            }), Um(Hm)
           },
-          Ww = Kw.c.subscribe("lobbyManage", (ww => {
-            const xw = function(ww, dw) {
-              var xw;
-              return null !== (xw = null === ww || void 0 === ww ? void 0 : ww.results.find((ww => ww.requestId === dw))) && void 0 !== xw ? xw : null
-            }(ww, dw);
-            null !== xw && Ow(xw)
+          Pm = xm.c.subscribe("lobbyManage", (mm => {
+            const Um = function(mm, Hm) {
+              var Um;
+              return null !== (Um = null === mm || void 0 === mm ? void 0 : mm.results.find((mm => mm.requestId === Hm))) && void 0 !== Um ? Um : null
+            }(mm, Hm);
+            null !== Um && Bm(Um)
           })),
-          Sw = setTimeout((() => {
-            Ow(null)
-          }), vw);
-        ow.gameBridge.send("lobbyManage", {
-          ...ww,
-          requestId: dw
+          Lm = setTimeout((() => {
+            Bm(null)
+          }), Dm);
+        Am.gameBridge.send("lobbyManage", {
+          ...mm,
+          requestId: Hm
         })
       }))
     }
-    const Sw = [{
+    const Lm = [{
       translationKey: "lobbyManageEntry:noAnswer"
     }];
-    class Cw {
-      constructor(ww) {
-        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ww;
-        this.onChange = ww, this.sendAction = dw, this.pending = new Map, this.statuses = new Map
+    class Fm {
+      constructor(mm) {
+        let Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Pm;
+        this.onChange = mm, this.sendAction = Hm, this.pending = new Map, this.statuses = new Map
       }
-      send(ww, dw, xw) {
-        var sw;
-        return this.statuses.delete(dw), this.pending.set(dw, (null !== (sw = this.pending.get(dw)) && void 0 !== sw ? sw : 0) + 1), this.sendAction(ww).then((ww => {
-          var sw;
-          const Kw = null !== ww && void 0 !== ww ? ww : {
+      send(mm, Hm, Um) {
+        var dm;
+        return this.statuses.delete(Hm), this.pending.set(Hm, (null !== (dm = this.pending.get(Hm)) && void 0 !== dm ? dm : 0) + 1), this.sendAction(mm).then((mm => {
+          var dm;
+          const xm = null !== mm && void 0 !== mm ? mm : {
               requestId: -1,
               ok: !1,
-              message: Sw
+              message: Lm
             },
-            ow = (null !== (sw = this.pending.get(dw)) && void 0 !== sw ? sw : 1) - 1;
-          ow > 0 ? this.pending.set(dw, ow) : this.pending.delete(dw);
-          const vw = !Kw.ok || Kw.message.length > 0 ? Kw.message : null === xw ? null : [xw];
-          return null !== vw && this.statuses.set(dw, {
-            ok: Kw.ok,
-            text: vw,
+            Am = (null !== (dm = this.pending.get(Hm)) && void 0 !== dm ? dm : 1) - 1;
+          Am > 0 ? this.pending.set(Hm, Am) : this.pending.delete(Hm);
+          const Dm = !xm.ok || xm.message.length > 0 ? xm.message : null === Um ? null : [Um];
+          return null !== Dm && this.statuses.set(Hm, {
+            ok: xm.ok,
+            text: Dm,
             until: Date.now() + 4e3
-          }), this.onChange(), Kw
+          }), this.onChange(), xm
         }))
       }
-      show(ww, dw) {
-        this.statuses.set(ww, {
-          ...dw,
+      show(mm, Hm) {
+        this.statuses.set(mm, {
+          ...Hm,
           until: Date.now() + 4e3
         }), this.onChange()
       }
-      expire(ww) {
-        for (const [dw, xw] of this.statuses) xw.until <= ww && this.statuses.delete(dw)
+      expire(mm) {
+        for (const [Hm, Um] of this.statuses) Um.until <= mm && this.statuses.delete(Hm)
       }
       nextDeadline() {
-        let ww = null;
-        for (const xw of this.statuses.values()) {
-          var dw;
-          ww = Math.min(null !== (dw = ww) && void 0 !== dw ? dw : 1 / 0, xw.until)
+        let mm = null;
+        for (const Um of this.statuses.values()) {
+          var Hm;
+          mm = Math.min(null !== (Hm = mm) && void 0 !== Hm ? Hm : 1 / 0, Um.until)
         }
-        return ww
+        return mm
       }
-      statusOf(ww, dw) {
-        const xw = this.statuses.get(ww);
-        return !xw || xw.until <= dw ? null : {
-          ok: xw.ok,
-          text: xw.text
+      statusOf(mm, Hm) {
+        const Um = this.statuses.get(mm);
+        return !Um || Um.until <= Hm ? null : {
+          ok: Um.ok,
+          text: Um.text
         }
       }
-      isPending(ww) {
-        return this.pending.has(ww)
+      isPending(mm) {
+        return this.pending.has(mm)
       }
     }
   },
-  43189: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => ow,
-      e: () => vw
+  43481: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => Am,
+      f: () => Dm
     });
-    var sw = xw(161),
-      Kw = xw(1567);
+    var dm = Um(151),
+      xm = Um(1471);
 
-    function ow(ww, dw, xw) {
-      return dw.map((dw => {
-        if ("string" === typeof dw) return dw;
-        const sw = "str" in dw ? dw.str : dw;
-        return "string" === typeof sw ? sw : "entityName" in sw ? sw.entityName : "translationKey" in sw ? ww(sw.translationKey, (0, Kw.x)(sw.params, xw)) : ""
+    function Am(mm, Hm, Um) {
+      return Hm.map((Hm => {
+        if ("string" === typeof Hm) return Hm;
+        const dm = "str" in Hm ? Hm.str : Hm;
+        return "string" === typeof dm ? dm : "entityName" in dm ? dm.entityName : "translationKey" in dm ? mm(dm.translationKey, (0, xm.v)(dm.params, Um)) : ""
       })).join("")
     }
 
-    function vw(ww, dw, xw, ow, vw) {
-      return vw - ow < 6e4 ? ww(`${xw}JustNow`) : ww(xw, {
-        time: (0, sw.X)((0, Kw.t)(dw, xw), ow, vw)
+    function Dm(mm, Hm, Um, Am, Dm) {
+      return Dm - Am < 6e4 ? mm(`${Um}JustNow`) : mm(Um, {
+        time: (0, dm.O)((0, xm.s)(Hm, Um), Am, Dm)
       })
     }
   },
-  42844: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Ow,
-      h: () => Hw,
-      l: () => Cw,
-      m: () => Sw,
-      p: () => vw,
-      r: () => sw,
-      u: () => ow
+  43117: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Bm,
+      g: () => hm,
+      j: () => Fm,
+      m: () => Lm,
+      q: () => Dm,
+      r: () => dm,
+      u: () => Am
     });
-    const sw = 2;
+    const dm = 2;
 
-    function Kw(ww, dw, xw) {
-      const sw = ww.filter((ww => ww.name !== dw)),
-        Kw = sw.filter((ww => "none" === ww.role)).sort(((ww, dw) => dw.at - ww.at)),
-        ow = sw.filter((ww => "none" !== ww.role)).sort(((ww, dw) => xw.indexOf(ww.role) - xw.indexOf(dw.role) || dw.at - ww.at));
-      return [...ww.some((ww => ww.name === dw)) && null !== dw ? [dw] : [], ...[...Kw, ...ow].map((ww => ww.name))]
+    function xm(mm, Hm, Um) {
+      const dm = mm.filter((mm => mm.name !== Hm)),
+        xm = dm.filter((mm => "none" === mm.role)).sort(((mm, Hm) => Hm.at - mm.at)),
+        Am = dm.filter((mm => "none" !== mm.role)).sort(((mm, Hm) => Um.indexOf(mm.role) - Um.indexOf(Hm.role) || Hm.at - mm.at));
+      return [...mm.some((mm => mm.name === Hm)) && null !== Hm ? [Hm] : [], ...[...xm, ...Am].map((mm => mm.name))]
     }
 
-    function ow(ww, dw) {
-      const xw = ww.banned.map((ww => ww.name)),
-        sw = new Set(xw);
+    function Am(mm, Hm) {
+      const Um = mm.banned.map((mm => mm.name)),
+        dm = new Set(Um);
       return {
-        here: Kw(ww.here, dw, ww.roles.map((ww => ww.role))),
-        away: ww.away.filter((ww => !sw.has(ww.name))).map((ww => ww.name)),
-        banned: xw
+        here: xm(mm.here, Hm, mm.roles.map((mm => mm.role))),
+        away: mm.away.filter((mm => !dm.has(mm.name))).map((mm => mm.name)),
+        banned: Um
       }
     }
 
-    function vw(ww, dw, xw) {
-      const sw = new Set([...ww.here, ...ww.away, ...ww.banned]),
-        Kw = ow(dw, xw),
-        vw = dw => {
-          const xw = Kw[dw].filter((ww => !sw.has(ww)));
-          for (const ww of xw) sw.add(ww);
-          return [...ww[dw], ...xw]
+    function Dm(mm, Hm, Um) {
+      const dm = new Set([...mm.here, ...mm.away, ...mm.banned]),
+        xm = Am(Hm, Um),
+        Dm = Hm => {
+          const Um = xm[Hm].filter((mm => !dm.has(mm)));
+          for (const mm of Um) dm.add(mm);
+          return [...mm[Hm], ...Um]
         };
       return {
-        here: vw("here"),
-        away: vw("away"),
-        banned: vw("banned")
+        here: Dm("here"),
+        away: Dm("away"),
+        banned: Dm("banned")
       }
     }
 
-    function Ow(ww, dw) {
-      const xw = ww.here.find((ww => ww.name === dw));
-      if (xw) return {
+    function Bm(mm, Hm) {
+      const Um = mm.here.find((mm => mm.name === Hm));
+      if (Um) return {
         section: "here",
-        player: xw
+        player: Um
       };
-      const sw = ww.banned.find((ww => ww.name === dw));
-      if (sw) return {
+      const dm = mm.banned.find((mm => mm.name === Hm));
+      if (dm) return {
         section: "banned",
-        bannedAt: sw.at
+        bannedAt: dm.at
       };
-      const Kw = ww.away.find((ww => ww.name === dw));
-      return Kw ? {
+      const xm = mm.away.find((mm => mm.name === Hm));
+      return xm ? {
         section: "away",
-        player: Kw
+        player: xm
       } : {
         section: "gone"
       }
     }
-    const Ww = {
+    const Pm = {
       gamemode: !1,
       roles: [],
       fixedRole: null,
@@ -1646,371 +1646,371 @@ export const modules = {
       unban: !1
     };
 
-    function Sw(ww) {
-      const dw = ww.can.roles.filter((dw => "none" !== dw || "none" !== ww.role));
-      return dw.some((dw => dw !== ww.role)) ? dw : []
+    function Lm(mm) {
+      const Hm = mm.can.roles.filter((Hm => "none" !== Hm || "none" !== mm.role));
+      return Hm.some((Hm => Hm !== mm.role)) ? Hm : []
     }
 
-    function Cw(ww, dw) {
-      if ("banned" === ww.section) return {
-        ...Ww,
+    function Fm(mm, Hm) {
+      if ("banned" === mm.section) return {
+        ...Pm,
         unban: !0
       };
-      if ("gone" === ww.section) return Ww;
+      if ("gone" === mm.section) return Pm;
       const {
-        player: xw
-      } = ww, sw = "here" === ww.section, Kw = Sw(xw), ow = sw && dw && null !== xw.gamemode && xw.can.gamemode;
+        player: Um
+      } = mm, dm = "here" === mm.section, xm = Lm(Um), Am = dm && Hm && null !== Um.gamemode && Um.can.gamemode;
       return {
-        gamemode: ow,
-        roles: Kw,
-        fixedRole: 0 !== Kw.length || "none" === xw.role && !ow ? null : xw.role,
-        kick: sw && xw.can.kick,
-        ban: xw.can.ban,
+        gamemode: Am,
+        roles: xm,
+        fixedRole: 0 !== xm.length || "none" === Um.role && !Am ? null : Um.role,
+        kick: dm && Um.can.kick,
+        ban: Um.can.ban,
         unban: !1
       }
     }
 
-    function Hw(ww, dw) {
-      return ww.here.filter((ww => ww.name !== dw && "none" === ww.role && ww.can.kick)).length
+    function hm(mm, Hm) {
+      return mm.here.filter((mm => mm.name !== Hm && "none" === mm.role && mm.can.kick)).length
     }
   },
-  43042: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => vw,
-      d: () => Ow
+  43335: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => Dm,
+      e: () => Bm
     });
-    var sw = xw(66),
-      Kw = xw(4993),
-      ow = xw(42835);
+    var dm = Um(50),
+      xm = Um(4965),
+      Am = Um(43111);
 
-    function vw() {
-      const ww = (0, Kw.l)("lobbyManage"),
-        [dw, xw] = (0, sw.useReducer)((ww => ww + 1), 0),
-        [vw] = (0, sw.useState)((() => new ow.e(xw)));
-      return (0, sw.useEffect)((() => {
-        const ww = vw.nextDeadline();
-        if (null === ww) return;
-        const dw = setTimeout((() => {
-          vw.expire(Date.now()), xw()
-        }), Math.max(0, ww - Date.now()));
+    function Dm() {
+      const mm = (0, xm.n)("lobbyManage"),
+        [Hm, Um] = (0, dm.useReducer)((mm => mm + 1), 0),
+        [Dm] = (0, dm.useState)((() => new Am.e(Um)));
+      return (0, dm.useEffect)((() => {
+        const mm = Dm.nextDeadline();
+        if (null === mm) return;
+        const Hm = setTimeout((() => {
+          Dm.expire(Date.now()), Um()
+        }), Math.max(0, mm - Date.now()));
         return () => {
-          clearTimeout(dw)
+          clearTimeout(Hm)
         }
-      })), (0, sw.useMemo)((() => null === ww ? null : {
-        state: ww,
-        send: (ww, dw, sw) => {
-          const Kw = vw.send(ww, dw, null !== sw && void 0 !== sw ? sw : null);
-          return xw(), Kw
+      })), (0, dm.useMemo)((() => null === mm ? null : {
+        state: mm,
+        send: (mm, Hm, dm) => {
+          const xm = Dm.send(mm, Hm, null !== dm && void 0 !== dm ? dm : null);
+          return Um(), xm
         },
-        statusOf: ww => vw.statusOf(ww, Date.now()),
-        showStatus: (ww, dw) => {
-          vw.show(ww, dw)
+        statusOf: mm => Dm.statusOf(mm, Date.now()),
+        showStatus: (mm, Hm) => {
+          Dm.show(mm, Hm)
         },
-        isPending: ww => vw.isPending(ww)
-      }), [ww, dw, vw])
+        isPending: mm => Dm.isPending(mm)
+      }), [mm, Hm, Dm])
     }
 
-    function Ow() {
-      const [ww, dw] = (0, sw.useState)(new Map);
+    function Bm() {
+      const [mm, Hm] = (0, dm.useState)(new Map);
       return {
-        get: dw => ww.get(dw),
-        hold: (0, sw.useCallback)(((ww, xw, sw) => {
-          dw((dw => new Map(dw).set(ww, xw))), sw.then((() => {
-            dw((dw => {
-              const xw = new Map(dw);
-              return xw.delete(ww), xw
+        get: Hm => mm.get(Hm),
+        hold: (0, dm.useCallback)(((mm, Um, dm) => {
+          Hm((Hm => new Map(Hm).set(mm, Um))), dm.then((() => {
+            Hm((Hm => {
+              const Um = new Map(Hm);
+              return Um.delete(mm), Um
             }))
           }))
         }), [])
       }
     }
   },
-  45065: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Kw
+  45354: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => xm
     });
-    var sw = xw(66);
+    var dm = Um(50);
 
-    function Kw(ww) {
+    function xm(mm) {
       let {
-        pages: dw,
-        bodyRef: xw,
-        innerRef: Kw,
-        tabsRef: ow,
-        mountedCount: vw,
-        lastMounted: Ow,
-        placeFocused: Ww
-      } = ww;
-      const Sw = (0, sw.useRef)(new Map),
-        [Cw, Hw] = (0, sw.useState)(null),
-        bw = (0, sw.useRef)(Cw),
-        mw = (0, sw.useRef)(0),
-        [Dw, Yw] = (0, sw.useState)(dw[0]),
-        tw = null !== Cw && void 0 !== Cw ? Cw : dw.includes(Dw) ? Dw : dw[0],
-        Mw = (0, sw.useRef)(Ww);
-      Mw.current = Ww;
-      const nw = ww => {
-          bw.current = ww, Hw(ww)
+        pages: Hm,
+        bodyRef: Um,
+        innerRef: xm,
+        tabsRef: Am,
+        mountedCount: Dm,
+        lastMounted: Bm,
+        placeFocused: Pm
+      } = mm;
+      const Lm = (0, dm.useRef)(new Map),
+        [Fm, hm] = (0, dm.useState)(null),
+        bm = (0, dm.useRef)(Fm),
+        am = (0, dm.useRef)(0),
+        [km, Rm] = (0, dm.useState)(Hm[0]),
+        lm = null !== Fm && void 0 !== Fm ? Fm : Hm.includes(km) ? km : Hm[0],
+        Im = (0, dm.useRef)(Pm);
+      Im.current = Pm;
+      const Nm = mm => {
+          bm.current = mm, hm(mm)
         },
-        Vw = ww => {
-          var dw;
-          const sw = xw.current,
-            Kw = Sw.current.get(ww);
-          void 0 !== Kw && (!0 !== (null === (dw = Mw.current) || void 0 === dw ? void 0 : dw.call(Mw, Kw)) && (null === Kw.previousElementSibling ? sw.scrollTop = 0 : Kw.scrollIntoView({
+        sm = mm => {
+          var Hm;
+          const dm = Um.current,
+            xm = Lm.current.get(mm);
+          void 0 !== xm && (!0 !== (null === (Hm = Im.current) || void 0 === Hm ? void 0 : Hm.call(Im, xm)) && (null === xm.previousElementSibling ? dm.scrollTop = 0 : xm.scrollIntoView({
             block: "start"
-          })), mw.current = sw.scrollTop)
+          })), am.current = dm.scrollTop)
         },
-        Iw = () => {
-          null !== bw.current && Vw(bw.current)
+        pm = () => {
+          null !== bm.current && sm(bm.current)
         },
-        Nw = () => {
-          const ww = xw.current,
-            sw = ww.getBoundingClientRect().top,
-            Kw = dw.map((ww => {
-              var dw, xw;
-              return (null !== (dw = null === (xw = Sw.current.get(ww)) || void 0 === xw ? void 0 : xw.getBoundingClientRect().top) && void 0 !== dw ? dw : 1 / 0) - sw
+        Mm = () => {
+          const mm = Um.current,
+            dm = mm.getBoundingClientRect().top,
+            xm = Hm.map((mm => {
+              var Hm, Um;
+              return (null !== (Hm = null === (Um = Lm.current.get(mm)) || void 0 === Um ? void 0 : Um.getBoundingClientRect().top) && void 0 !== Hm ? Hm : 1 / 0) - dm
             })),
-            ow = null === Ow && ww.scrollTop + ww.clientHeight >= ww.scrollHeight - 1;
-          Yw(dw[function(ww, dw) {
-            if (dw) return ww.length - 1;
-            const xw = ww.findLastIndex((ww => ww <= 1));
-            return Math.max(0, xw)
-          }(Kw, ow)])
+            Am = null === Bm && mm.scrollTop + mm.clientHeight >= mm.scrollHeight - 1;
+          Rm(Hm[function(mm, Hm) {
+            if (Hm) return mm.length - 1;
+            const Um = mm.findLastIndex((mm => mm <= 1));
+            return Math.max(0, Um)
+          }(xm, Am)])
         },
-        Pw = () => {
-          null !== bw.current && (nw(null), Nw())
+        Km = () => {
+          null !== bm.current && (Nm(null), Mm())
         };
-      (0, sw.useLayoutEffect)((() => {
-        null === bw.current || dw.includes(bw.current) || Pw()
-      })), (0, sw.useLayoutEffect)((() => {
-        const ww = bw.current;
-        null !== ww && (null === Ow || dw.indexOf(Ow) < dw.indexOf(ww)) && Vw(ww)
-      }), [vw]), (0, sw.useEffect)((() => {
-        const ww = new ResizeObserver(Iw);
-        return ww.observe(xw.current), ww.observe(Kw.current), () => {
-          ww.disconnect()
+      (0, dm.useLayoutEffect)((() => {
+        null === bm.current || Hm.includes(bm.current) || Km()
+      })), (0, dm.useLayoutEffect)((() => {
+        const mm = bm.current;
+        null !== mm && (null === Bm || Hm.indexOf(Bm) < Hm.indexOf(mm)) && sm(mm)
+      }), [Dm]), (0, dm.useEffect)((() => {
+        const mm = new ResizeObserver(pm);
+        return mm.observe(Um.current), mm.observe(xm.current), () => {
+          mm.disconnect()
         }
       }), []);
-      const yw = (0, sw.useRef)(new Map);
+      const Qm = (0, dm.useRef)(new Map);
       return {
-        lit: tw,
-        held: Cw,
-        jumpTo: ww => {
-          nw(ww), Vw(ww)
+        lit: lm,
+        held: Fm,
+        jumpTo: mm => {
+          Nm(mm), sm(mm)
         },
-        placeHeld: Iw,
-        sectionRef: ww => {
-          let dw = yw.current.get(ww);
-          return void 0 === dw && (dw = dw => {
-            dw ? Sw.current.set(ww, dw) : Sw.current.delete(ww)
-          }, yw.current.set(ww, dw)), dw
+        placeHeld: pm,
+        sectionRef: mm => {
+          let Hm = Qm.current.get(mm);
+          return void 0 === Hm && (Hm = Hm => {
+            Hm ? Lm.current.set(mm, Hm) : Lm.current.delete(mm)
+          }, Qm.current.set(mm, Hm)), Hm
         },
         scrollerProps: {
           onScroll: () => {
-            null === bw.current ? Nw() : Math.abs(xw.current.scrollTop - mw.current) > 1 && Pw()
+            null === bm.current ? Mm() : Math.abs(Um.current.scrollTop - am.current) > 1 && Km()
           },
-          onClick: ww => {
-            var dw;
-            null !== (dw = ow.current) && void 0 !== dw && dw.contains(ww.target) || Pw()
+          onClick: mm => {
+            var Hm;
+            null !== (Hm = Am.current) && void 0 !== Hm && Hm.contains(mm.target) || Km()
           },
-          onFocus: ww => {
-            var dw;
-            const xw = null === bw.current ? null : Sw.current.get(bw.current);
-            !xw || xw.contains(ww.target) || null !== (dw = ow.current) && void 0 !== dw && dw.contains(ww.target) || Pw()
+          onFocus: mm => {
+            var Hm;
+            const Um = null === bm.current ? null : Lm.current.get(bm.current);
+            !Um || Um.contains(mm.target) || null !== (Hm = Am.current) && void 0 !== Hm && Hm.contains(mm.target) || Km()
           }
         }
       }
     }
   },
-  42964: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => Hw
+  43240: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => hm
     });
-    var sw = xw(66),
-      Kw = xw(1412),
-      ow = xw.n(Kw),
-      vw = xw(2456),
-      Ow = xw(2053),
-      Ww = xw(2059),
-      Sw = xw(1943),
-      Cw = xw(1446);
+    var dm = Um(50),
+      xm = Um(1319),
+      Am = Um.n(xm),
+      Dm = Um(2317),
+      Bm = Um(1946),
+      Pm = Um(1957),
+      Lm = Um(1844),
+      Fm = Um(1361);
 
-    function Hw(ww) {
+    function hm(mm) {
       let {
-        label: dw,
-        icon: xw,
-        placeholder: Kw,
-        onSubmit: Hw
-      } = ww;
-      const bw = (0, sw.useRef)(null),
-        [mw, Dw] = (0, sw.useState)(""),
-        [Yw, tw] = (0, sw.useState)("Enter"),
-        [Mw, nw] = (0, sw.useState)(null);
-      (0, sw.useEffect)((() => {
-        if ("Success" !== Yw && "Error" !== Yw) return;
-        const ww = setTimeout((() => {
-          "Success" === Yw && bw.current && (bw.current.value = "", Dw("")), tw("Enter")
-        }), "Success" === Yw ? 1e3 : 4e3);
+        label: Hm,
+        icon: Um,
+        placeholder: xm,
+        onSubmit: hm
+      } = mm;
+      const bm = (0, dm.useRef)(null),
+        [am, km] = (0, dm.useState)(""),
+        [Rm, lm] = (0, dm.useState)("Enter"),
+        [Im, Nm] = (0, dm.useState)(null);
+      (0, dm.useEffect)((() => {
+        if ("Success" !== Rm && "Error" !== Rm) return;
+        const mm = setTimeout((() => {
+          "Success" === Rm && bm.current && (bm.current.value = "", km("")), lm("Enter")
+        }), "Success" === Rm ? 1e3 : 4e3);
         return () => {
-          clearTimeout(ww)
+          clearTimeout(mm)
         }
-      }), [Yw]);
-      const Vw = () => {
-        const ww = mw.trim();
-        "" !== ww && "Enter" === Yw && (tw("Loading"), Hw(ww).then((ww => {
-          bw.current && ("error" in ww ? null === ww.error ? tw("Enter") : (nw(ww.error), tw("Error")) : tw("Success"))
+      }), [Rm]);
+      const sm = () => {
+        const mm = am.trim();
+        "" !== mm && "Enter" === Rm && (lm("Loading"), hm(mm).then((mm => {
+          bm.current && ("error" in mm ? null === mm.error ? lm("Enter") : (Nm(mm.error), lm("Error")) : lm("Success"))
         })))
       };
-      return (0, Cw.jsxs)("div", {
+      return (0, Fm.jsxs)("div", {
         className: "PlayerNameField",
-        onKeyDown: ww => {
-          ww.target === bw.current && "Escape" !== ww.key && ww.stopPropagation()
+        onKeyDown: mm => {
+          mm.target === bm.current && "Escape" !== mm.key && mm.stopPropagation()
         },
-        children: [(0, Cw.jsxs)("div", {
-          className: ow()("AddFriendBodyOverlay", `AddFriendBodyOverlay${Yw}`),
-          children: ["Loading" === Yw && (0, Cw.jsx)(Ww.b, {}), "Success" === Yw && (0, Cw.jsx)(Sw.b, {
+        children: [(0, Fm.jsxs)("div", {
+          className: Am()("AddFriendBodyOverlay", `AddFriendBodyOverlay${Rm}`),
+          children: ["Loading" === Rm && (0, Fm.jsx)(Pm.e, {}), "Success" === Rm && (0, Fm.jsx)(Lm.d, {
             name: "check"
-          }), "Error" === Yw && Mw]
-        }), (0, Cw.jsxs)("div", {
+          }), "Error" === Rm && Im]
+        }), (0, Fm.jsxs)("div", {
           className: "PlayerSearch",
-          children: [(0, Cw.jsx)(vw.b, {
+          children: [(0, Fm.jsx)(Dm.b, {
             className: "PlayerSearchInput",
-            domRef: bw,
+            domRef: bm,
             maxLength: 32,
-            placeholderText: Kw,
-            ariaLabel: Kw,
+            placeholderText: xm,
+            ariaLabel: xm,
             stopPropagation: !1,
-            onValueChange: ww => {
-              Dw(ww)
+            onValueChange: mm => {
+              km(mm)
             },
-            onEnter: Vw
-          }), (0, Cw.jsxs)(Ow.f, {
+            onEnter: sm
+          }), (0, Fm.jsxs)(Bm.d, {
             className: "PlayerSearchInputButton SmallTextLight",
-            disabled: "Enter" !== Yw || "" === mw.trim(),
-            onClick: Vw,
-            children: [(0, Cw.jsx)(Sw.b, {
-              name: xw
-            }), " ", dw]
+            disabled: "Enter" !== Rm || "" === am.trim(),
+            onClick: sm,
+            children: [(0, Fm.jsx)(Lm.d, {
+              name: Um
+            }), " ", Hm]
           })]
         })]
       })
     }
   },
-  42948: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => Hw
+  43222: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => hm
     });
-    var sw = xw(66),
-      Kw = xw(1412),
-      ow = xw.n(Kw),
-      vw = xw(1567),
-      Ow = xw(1943),
-      Ww = xw(1446);
-    const Sw = {
+    var dm = Um(50),
+      xm = Um(1319),
+      Am = Um.n(xm),
+      Dm = Um(1471),
+      Bm = Um(1844),
+      Pm = Um(1361);
+    const Lm = {
         unlisted: "link",
         public: "globe",
         whitelist: "user-check",
         private: "lock"
       },
-      Cw = ["unlisted", "public", "whitelist", "private"];
+      Fm = ["unlisted", "public", "whitelist", "private"];
 
-    function Hw(ww) {
+    function hm(mm) {
       let {
-        visibility: dw,
-        onPick: xw
-      } = ww;
+        visibility: Hm,
+        onPick: Um
+      } = mm;
       const {
-        t: Kw
-      } = (0, vw.I)(), Hw = (0, sw.useRef)([]);
-      return (0, Ww.jsx)("div", {
+        t: xm
+      } = (0, Dm.I)(), hm = (0, dm.useRef)([]);
+      return (0, Pm.jsx)("div", {
         className: "WorldSocialTiles",
         role: "group",
-        "aria-label": Kw("worldSocial:whoCanJoin"),
-        children: Cw.map(((ww, sw) => {
-          const vw = ww === dw;
-          return (0, Ww.jsxs)("button", {
-            ref: ww => {
-              Hw.current[sw] = ww
+        "aria-label": xm("worldSocial:whoCanJoin"),
+        children: Fm.map(((mm, dm) => {
+          const Dm = mm === Hm;
+          return (0, Pm.jsxs)("button", {
+            ref: mm => {
+              hm.current[dm] = mm
             },
             type: "button",
-            className: ow()("WorldSocialTile", {
-              WorldSocialTileSelected: vw
+            className: Am()("WorldSocialTile", {
+              WorldSocialTileSelected: Dm
             }),
-            "aria-pressed": vw,
-            tabIndex: vw ? 0 : -1,
-            onKeyDown: ww => {
-              ((ww, dw) => {
-                const xw = "ArrowRight" === ww.key || "ArrowDown" === ww.key ? 1 : "ArrowLeft" === ww.key || "ArrowUp" === ww.key ? -1 : 0;
-                var sw;
-                0 !== xw && (ww.preventDefault(), null === (sw = Hw.current[(dw + xw + Cw.length) % Cw.length]) || void 0 === sw || sw.focus())
-              })(ww, sw)
+            "aria-pressed": Dm,
+            tabIndex: Dm ? 0 : -1,
+            onKeyDown: mm => {
+              ((mm, Hm) => {
+                const Um = "ArrowRight" === mm.key || "ArrowDown" === mm.key ? 1 : "ArrowLeft" === mm.key || "ArrowUp" === mm.key ? -1 : 0;
+                var dm;
+                0 !== Um && (mm.preventDefault(), null === (dm = hm.current[(Hm + Um + Fm.length) % Fm.length]) || void 0 === dm || dm.focus())
+              })(mm, dm)
             },
             onClick: () => {
-              xw(ww)
+              Um(mm)
             },
-            children: [(0, Ww.jsx)("span", {
+            children: [(0, Pm.jsx)("span", {
               className: "WorldSocialTileIcon",
-              children: (0, Ww.jsx)(Ow.b, {
-                name: Sw[ww]
+              children: (0, Pm.jsx)(Bm.d, {
+                name: Lm[mm]
               })
-            }), (0, Ww.jsxs)("span", {
+            }), (0, Pm.jsxs)("span", {
               className: "WorldSocialTileText",
-              children: [(0, Ww.jsx)("span", {
+              children: [(0, Pm.jsx)("span", {
                 className: "WorldSocialTileTitle",
-                children: Kw(`worldSocial:${ww}`)
-              }), (0, Ww.jsx)("span", {
+                children: xm(`worldSocial:${mm}`)
+              }), (0, Pm.jsx)("span", {
                 className: "WorldSocialTileDescription",
-                children: Kw(`worldSocial:${ww}Description`)
+                children: xm(`worldSocial:${mm}Description`)
               })]
             })]
-          }, ww)
+          }, mm)
         }))
       })
     }
   },
-  42955: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Ow
+  43233: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Bm
     });
-    var sw = xw(1567),
-      Kw = xw(4008),
-      ow = xw(7419),
-      vw = xw(1446);
+    var dm = Um(1471),
+      xm = Um(3979),
+      Am = Um(7428),
+      Dm = Um(1361);
 
-    function Ow(ww) {
+    function Bm(mm) {
       let {
-        rb: dw,
-        children: xw,
-        ...Ow
-      } = ww;
+        Rb: Hm,
+        children: Um,
+        ...Bm
+      } = mm;
       const {
-        t: Ww
-      } = (0, sw.I)();
-      return (0, vw.jsx)("div", {
+        t: Pm
+      } = (0, dm.I)();
+      return (0, Dm.jsx)("div", {
         className: "WhitelistTickRow",
         "data-click-sound": "on",
         onClick: () => {
-          dw.onChange(!dw.on)
+          Hm.onChange(!Hm.on)
         },
-        children: (0, vw.jsx)(Kw.h, {
-          ...Ow,
+        children: (0, Dm.jsx)(xm.f, {
+          ...Bm,
           opensProfileCard: !1,
-          children: (0, vw.jsxs)("div", {
+          children: (0, Dm.jsxs)("div", {
             className: "WhitelistTickRowActions",
             "data-click-sound": "off",
-            onClick: ww => {
-              ww.stopPropagation()
+            onClick: mm => {
+              mm.stopPropagation()
             },
-            children: [xw, (0, vw.jsx)("label", {
+            children: [Um, (0, Dm.jsx)("label", {
               className: "WhitelistTickRowTick",
-              children: (0, vw.jsx)(ow.e, {
-                checked: dw.on,
+              children: (0, Dm.jsx)(Am.b, {
+                checked: Hm.on,
                 disabled: !1,
-                ariaLabel: Ww("worldSocial:letJoin", {
-                  playerName: Ow.playerSocialPreview.name
+                ariaLabel: Pm("worldSocial:letJoin", {
+                  playerName: Bm.playerSocialPreview.name
                 }),
-                onChange: ww => {
-                  dw.onChange(ww.target.checked)
+                onChange: mm => {
+                  Hm.onChange(mm.target.checked)
                 }
               })
             })]
@@ -2019,484 +2019,484 @@ export const modules = {
       })
     }
   },
-  42946: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => nw
+  43220: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => Nm
     });
-    var sw = xw(66),
-      Kw = xw(1412),
-      ow = xw.n(Kw),
-      vw = xw(1567),
-      Ow = xw(2337),
-      Ww = xw(106),
-      Sw = xw(14),
-      Cw = xw(2073),
-      Hw = xw(6129),
-      bw = xw(7336),
-      mw = xw(39744),
-      Dw = xw(2053),
-      Yw = xw(1943),
-      tw = xw(1649),
-      Mw = xw(1446);
+    var dm = Um(50),
+      xm = Um(1319),
+      Am = Um.n(xm),
+      Dm = Um(1471),
+      Bm = Um(2202),
+      Pm = Um(92),
+      Lm = Um(14),
+      Fm = Um(1972),
+      hm = Um(6127),
+      bm = Um(7343),
+      am = Um(39895),
+      km = Um(1946),
+      Rm = Um(1844),
+      lm = Um(1544),
+      Im = Um(1361);
 
-    function nw(ww) {
+    function Nm(mm) {
       let {
-        worldCode: dw,
-        message: xw,
-        discordInvite: Kw,
-        pending: nw
-      } = ww;
+        worldCode: Hm,
+        message: Um,
+        discordInvite: xm,
+        pending: Nm
+      } = mm;
       const {
-        t: Vw
-      } = (0, vw.I)(), {
-        isTouchScreen: Iw
-      } = (0, Sw.o)(["isTouchScreen"]), [Nw] = (0, sw.useState)(Iw), Pw = Ww.featureFlags.canUseInviteLinks || (0, Hw.b)(), yw = (0, mw.l)(Pw && null === xw), [Ew, fw] = (0, Hw.k)(), Jw = (0, sw.useRef)(null);
-      if (null !== xw) return (0, Mw.jsxs)("div", {
+        t: sm
+      } = (0, Dm.I)(), {
+        isTouchScreen: pm
+      } = (0, Lm.l)(["isTouchScreen"]), [Mm] = (0, dm.useState)(pm), Km = Pm.featureFlags.canUseInviteLinks || (0, hm.d)(), Qm = (0, am.j)(Km && null === Um), [qm, cm] = (0, hm.k)(), Xm = (0, dm.useRef)(null);
+      if (null !== Um) return (0, Im.jsxs)("div", {
         className: "WorldSocialLinkRow WorldSocialLinkRowMessage",
-        children: [(0, Mw.jsx)(Yw.b, {
+        children: [(0, Im.jsx)(Rm.d, {
           name: "lock"
-        }), (0, Mw.jsx)("span", {
-          children: xw
+        }), (0, Im.jsx)("span", {
+          children: Um
         })]
       });
-      const pw = Pw ? yw : dw,
-        Tw = Nw && Pw && (0, Hw.f)(),
-        Uw = ww => {
-          null !== pw && (0, Hw.j)(pw, {
-            useShareSheet: ww,
-            shareText: Vw("socialBar:worldLinkShareText"),
-            onOutcome: ww => {
-              if ((0, Cw.reportAnalyticsClick)({
+      const tm = Km ? Qm : Hm,
+        jm = Mm && Km && (0, hm.e)(),
+        Zm = mm => {
+          null !== tm && (0, hm.g)(tm, {
+            useShareSheet: mm,
+            shareText: sm("socialBar:worldLinkShareText"),
+            onOutcome: mm => {
+              if ((0, Fm.reportAnalyticsClick)({
                   id: "world_social.copy_link",
-                  value: "copied" !== ww || Pw ? ww : "code"
-                }), "copied" === ww) fw();
-              else if ("failed" === ww) {
-                var dw;
-                null === (dw = Jw.current) || void 0 === dw || dw.focus(), Ow.f.showMessage({
+                  value: "copied" !== mm || Km ? mm : "code"
+                }), "copied" === mm) cm();
+              else if ("failed" === mm) {
+                var Hm;
+                null === (Hm = Xm.current) || void 0 === Hm || Hm.focus(), Bm.h.showMessage({
                   translationKey: "partyBar:copyFailed"
                 })
               }
             }
           })
         };
-      return (0, Mw.jsxs)("div", {
-        className: ow()("WorldSocialLinkRow", {
-          WorldSocialLinkRowShares: Tw
+      return (0, Im.jsxs)("div", {
+        className: Am()("WorldSocialLinkRow", {
+          WorldSocialLinkRowShares: jm
         }),
-        children: [!Pw && (0, Mw.jsx)("span", {
+        children: [!Km && (0, Im.jsx)("span", {
           className: "WorldSocialCodeLabel",
-          children: Vw("worldSocial:worldCode")
-        }), (0, Mw.jsx)(tw.e, {
+          children: sm("worldSocial:worldCode")
+        }), (0, Im.jsx)(lm.d, {
           as: "input",
           level: 2,
           surface: "input",
-          ref: Jw,
+          ref: Xm,
           className: "WorldSocialLink",
           readOnly: !0,
-          value: null !== pw && void 0 !== pw ? pw : "",
-          "aria-label": Vw(Pw ? "worldSocial:worldLink" : "worldSocial:worldCode"),
-          onFocus: ww => {
-            ww.currentTarget.select()
+          value: null !== tm && void 0 !== tm ? tm : "",
+          "aria-label": sm(Km ? "worldSocial:worldLink" : "worldSocial:worldCode"),
+          onFocus: mm => {
+            mm.currentTarget.select()
           }
-        }), (0, Mw.jsxs)(Dw.f, {
+        }), (0, Im.jsxs)(km.d, {
           className: "WorldSocialCopy",
-          disabled: nw || null === pw,
+          disabled: Nm || null === tm,
           onClick: () => {
-            Uw(!1)
+            Zm(!1)
           },
-          children: [(0, Mw.jsx)(Yw.b, {
-            name: Ew ? "check" : "copy"
-          }), " ", Vw(Ew ? "general:copied" : "general:copy")]
-        }), Kw && (0, Mw.jsxs)(Dw.f, {
+          children: [(0, Im.jsx)(Rm.d, {
+            name: qm ? "check" : "copy"
+          }), " ", sm(qm ? "general:copied" : "general:copy")]
+        }), xm && (0, Im.jsxs)(km.d, {
           className: "WorldSocialCopy",
-          disabled: nw,
-          onClick: bw.openDiscordInvite,
-          children: [(0, Mw.jsx)(Yw.b, {
+          disabled: Nm,
+          onClick: bm.openDiscordInvite,
+          children: [(0, Im.jsx)(Rm.d, {
             name: "user-plus"
-          }), " ", Vw("general:invite")]
-        }), Tw && (0, Mw.jsxs)(Dw.f, {
+          }), " ", sm("general:invite")]
+        }), jm && (0, Im.jsxs)(km.d, {
           className: "WorldSocialShare",
-          disabled: nw || null === pw,
+          disabled: Nm || null === tm,
           onClick: () => {
-            Uw(!0)
+            Zm(!0)
           },
-          children: [(0, Mw.jsx)(Yw.b, {
+          children: [(0, Im.jsx)(Rm.d, {
             name: "up-from-bracket"
-          }), " ", Vw("worldSocial:share")]
+          }), " ", sm("worldSocial:share")]
         })]
       })
     }
   },
-  42952: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => mw,
-      d: () => bw,
-      e: () => Hw
+  43227: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => am,
+      c: () => bm,
+      f: () => hm
     });
-    var sw = xw(448),
-      Kw = xw(1567),
-      ow = xw(2314),
-      vw = xw(4008),
-      Ow = xw(3440),
-      Ww = xw(2053),
-      Sw = xw(42955),
-      Cw = xw(1446);
+    var dm = Um(451),
+      xm = Um(1471),
+      Am = Um(2191),
+      Dm = Um(3979),
+      Bm = Um(3420),
+      Pm = Um(1946),
+      Lm = Um(43233),
+      Fm = Um(1361);
 
-    function Hw(ww, dw) {
-      var xw;
+    function hm(mm, Hm) {
+      var Um;
       return {
         isError: !1,
-        name: ww,
+        name: mm,
         ranks: [...arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : []],
-        cosmetics: null !== dw && void 0 !== dw ? dw : {},
-        nameColour: null !== (xw = null === dw || void 0 === dw ? void 0 : dw.nameColour) && void 0 !== xw ? xw : sw.b,
+        cosmetics: null !== Hm && void 0 !== Hm ? Hm : {},
+        nameColour: null !== (Um = null === Hm || void 0 === Hm ? void 0 : Hm.nameColour) && void 0 !== Um ? Um : dm.e,
         location: {
           status: "offline"
         }
       }
     }
 
-    function bw(ww) {
+    function bm(mm) {
       let {
-        player: dw,
-        isFriend: xw = !1,
-        status: sw,
-        showLocation: Ww = void 0 === sw,
-        rb: Hw,
-        onSendFriendRequest: bw,
-        actions: mw,
-        zIndex: Dw
-      } = ww;
+        player: Hm,
+        isFriend: Um = !1,
+        status: dm,
+        showLocation: Pm = void 0 === dm,
+        Rb: hm,
+        onSendFriendRequest: bm,
+        actions: am,
+        zIndex: km
+      } = mm;
       const {
-        t: Yw
-      } = (0, Kw.I)();
-      let tw = sw;
-      null !== Hw && void 0 !== Hw && Hw.on && (tw = (0, Cw.jsxs)(Cw.Fragment, {
-        children: [null !== sw && void 0 !== sw ? sw : (0, Cw.jsx)(Ow.c, {
-          socialPreview: dw
-        }), (0, Cw.jsxs)("span", {
+        t: Rm
+      } = (0, xm.I)();
+      let lm = dm;
+      null !== hm && void 0 !== hm && hm.on && (lm = (0, Fm.jsxs)(Fm.Fragment, {
+        children: [null !== dm && void 0 !== dm ? dm : (0, Fm.jsx)(Bm.c, {
+          socialPreview: Hm
+        }), (0, Fm.jsxs)("span", {
           className: "WorldSocialCanJoin",
-          children: [" \xb7 ", Yw("worldSocial:canJoin")]
+          children: [" \xb7 ", Rm("worldSocial:canJoin")]
         })]
       }));
-      const Mw = {
-        playerSocialPreview: dw,
-        isFriend: xw,
+      const Im = {
+        playerSocialPreview: Hm,
+        isFriend: Um,
         hideFriendBadge: !0,
-        onFriendRemoved: xw ? ww => {
-          ow.c.removeFriendFromState(ww)
+        onFriendRemoved: Um ? mm => {
+          Am.d.removeFriendFromState(mm)
         } : void 0,
-        status: tw,
-        showLocation: Ww,
-        onSendFriendRequest: bw,
-        zIndex: Dw
+        status: lm,
+        showLocation: Pm,
+        onSendFriendRequest: bm,
+        zIndex: km
       };
-      return Hw ? (0, Cw.jsx)(Sw.d, {
-        ...Mw,
-        rb: Hw,
-        children: mw
-      }) : (0, Cw.jsx)(vw.h, {
-        ...Mw,
+      return hm ? (0, Fm.jsx)(Lm.e, {
+        ...Im,
+        Rb: hm,
+        children: am
+      }) : (0, Fm.jsx)(Dm.f, {
+        ...Im,
         opensProfileCard: !1,
-        children: mw || void 0
+        children: am || void 0
       })
     }
 
-    function mw(ww) {
+    function am(mm) {
       let {
-        row: dw,
-        rb: xw,
-        canInvite: sw,
-        pending: ow,
-        invited: vw,
-        onInvite: Ow,
-        zIndex: Sw
-      } = ww;
+        row: Hm,
+        Rb: Um,
+        canInvite: dm,
+        pending: Am,
+        invited: Dm,
+        onInvite: Bm,
+        zIndex: Lm
+      } = mm;
       const {
-        t: Hw
-      } = (0, Kw.I)(), mw = "online" === dw.place ? Ww.f : Ww.h;
-      return (0, Cw.jsx)(bw, {
-        player: dw.friend,
+        t: hm
+      } = (0, xm.I)(), am = "online" === Hm.place ? Pm.d : Pm.e;
+      return (0, Fm.jsx)(bm, {
+        player: Hm.friend,
         isFriend: !0,
-        status: "here" === dw.place ? Hw("worldSocial:inThisWorld") : void 0,
+        status: "here" === Hm.place ? hm("worldSocial:inThisWorld") : void 0,
         showLocation: !0,
-        rb: xw,
-        zIndex: Sw,
-        actions: sw && (0, Cw.jsx)(mw, {
+        Rb: Um,
+        zIndex: Lm,
+        actions: dm && (0, Fm.jsx)(am, {
           className: "WorldSocialInvite SmallTextLight",
-          disabled: ow || vw,
-          onClick: Ow,
-          ariaLabel: `${Hw("worldSocial:invite")} ${dw.friend.name}`,
-          children: Hw(vw ? "worldSocial:invited" : "worldSocial:invite")
+          disabled: Am || Dm,
+          onClick: Bm,
+          ariaLabel: `${hm("worldSocial:invite")} ${Hm.friend.name}`,
+          children: hm(Dm ? "worldSocial:invited" : "worldSocial:invite")
         })
       })
     }
   },
-  42940: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Cw,
-      g: () => Ww,
-      j: () => mw
+  43211: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => Fm,
+      f: () => Pm,
+      i: () => am
     });
-    var sw = xw(66),
-      Kw = xw(3292),
-      ow = xw(2849),
-      vw = xw(1481),
-      Ow = xw(2337);
+    var dm = Um(50),
+      xm = Um(3240),
+      Am = Um(2727),
+      Dm = Um(1385),
+      Bm = Um(2202);
 
-    function Ww(ww) {
-      const dw = {
-        lobbyName: ww,
+    function Pm(mm) {
+      const Hm = {
+        lobbyName: mm,
         answer: null,
-        response: Kw.c.getSocialSettings(ww)
+        response: xm.c.getSocialSettings(mm)
       };
-      return dw.response.then((ww => {
-        dw.answer = ww
-      })), dw
+      return Hm.response.then((mm => {
+        Hm.answer = mm
+      })), Hm
     }
-    const Sw = new Map;
+    const Lm = new Map;
 
-    function Cw(ww) {
-      Sw.set(ww.lobbyName, ww)
+    function Fm(mm) {
+      Lm.set(mm.lobbyName, mm)
     }
-    const Hw = new Map;
+    const hm = new Map;
 
-    function bw() {
-      var ww, dw;
-      return null !== (ww = null === (dw = vw.userContextManager.peekCurrentUserContextOwner()) || void 0 === dw ? void 0 : dw.whamm) && void 0 !== ww ? ww : null
+    function bm() {
+      var mm, Hm;
+      return null !== (mm = null === (Hm = Dm.userContextManager.peekCurrentUserContextOwner()) || void 0 === Hm ? void 0 : Hm.whamm) && void 0 !== mm ? mm : null
     }
 
-    function mw(ww) {
-      const [dw] = (0, sw.useState)((() => function(ww) {
-        var dw;
-        const xw = null !== (dw = Sw.get(ww)) && void 0 !== dw ? dw : null;
-        return null !== xw && void 0 !== xw && xw.answer && "error" in xw.answer ? null : xw
-      }(ww))), [xw] = (0, sw.useState)((() => function(ww, dw) {
-        if (null !== dw && void 0 !== dw && dw.answer && "settings" in dw.answer) return {
-          settings: dw.answer.settings,
+    function am(mm) {
+      const [Hm] = (0, dm.useState)((() => function(mm) {
+        var Hm;
+        const Um = null !== (Hm = Lm.get(mm)) && void 0 !== Hm ? Hm : null;
+        return null !== Um && void 0 !== Um && Um.answer && "error" in Um.answer ? null : Um
+      }(mm))), [Um] = (0, dm.useState)((() => function(mm, Hm) {
+        if (null !== Hm && void 0 !== Hm && Hm.answer && "settings" in Hm.answer) return {
+          settings: Hm.answer.settings,
           cached: !1
         };
-        const xw = function(ww) {
-          var dw;
-          if (!ww) return null;
-          const xw = "owner" === ww.you.role || "coOwner" === ww.you.role;
+        const Um = function(mm) {
+          var Hm;
+          if (!mm) return null;
+          const Um = "owner" === mm.you.role || "coOwner" === mm.you.role;
           return {
-            visibility: ww.visibility,
-            canManage: xw,
-            whitelist: xw ? [...null !== (dw = ww.whitelist) && void 0 !== dw ? dw : []] : []
+            visibility: mm.visibility,
+            canManage: Um,
+            whitelist: Um ? [...null !== (Hm = mm.whitelist) && void 0 !== Hm ? Hm : []] : []
           }
-        }(ow.c.get("lobbyManage"));
-        if (xw) return {
-          settings: xw,
+        }(Am.c.get("lobbyManage"));
+        if (Um) return {
+          settings: Um,
           cached: !1
         };
-        const sw = Hw.get(ww),
-          Kw = bw(),
-          vw = sw && null !== Kw && sw.account === Kw && !sw.settings.canManage ? sw.settings : null;
+        const dm = hm.get(mm),
+          xm = bm(),
+          Dm = dm && null !== xm && dm.account === xm && !dm.settings.canManage ? dm.settings : null;
         return {
-          settings: vw,
-          cached: null !== vw
+          settings: Dm,
+          cached: null !== Dm
         }
-      }(ww, dw))), [vw, Ww] = (0, sw.useState)(xw.settings), [Cw, mw] = (0, sw.useState)(null === xw.settings || xw.cached), [Dw, Yw] = (0, sw.useState)(!0), tw = (0, sw.useRef)(vw);
-      tw.current = vw;
-      const Mw = (0, sw.useRef)(xw.cached),
-        nw = (0, sw.useRef)(0),
-        Vw = (0, sw.useRef)(0),
-        Iw = (0, sw.useRef)(!1),
-        Nw = (0, sw.useRef)(!0),
-        Pw = (0, sw.useCallback)(((dw, xw) => {
-          Mw.current = !1, null !== xw && xw === bw() && Hw.set(ww, {
-            account: xw,
-            settings: dw
+      }(mm, Hm))), [Dm, Pm] = (0, dm.useState)(Um.settings), [Fm, am] = (0, dm.useState)(null === Um.settings || Um.cached), [km, Rm] = (0, dm.useState)(!0), lm = (0, dm.useRef)(Dm);
+      lm.current = Dm;
+      const Im = (0, dm.useRef)(Um.cached),
+        Nm = (0, dm.useRef)(0),
+        sm = (0, dm.useRef)(0),
+        pm = (0, dm.useRef)(!1),
+        Mm = (0, dm.useRef)(!0),
+        Km = (0, dm.useCallback)(((Hm, Um) => {
+          Im.current = !1, null !== Um && Um === bm() && hm.set(mm, {
+            account: Um,
+            settings: Hm
           })
-        }), [ww]),
-        yw = (0, sw.useCallback)((async dw => {
-          const xw = ++nw.current,
-            sw = bw(),
-            ow = await (null !== dw && void 0 !== dw ? dw : Kw.c.getSocialSettings(ww));
-          Nw.current && xw === nw.current && (Yw(!1), mw(!1), "error" in ow ? Mw.current && (Mw.current = !1, Hw.delete(ww), tw.current = null, Ww(null)) : (Pw(ow.settings, sw), Ww(ow.settings)))
-        }), [ww, Pw]),
-        Ew = (0, sw.useCallback)((() => {
-          Yw(!0), yw()
-        }), [yw]),
-        fw = (0, sw.useCallback)((() => {
-          Vw.current > 0 ? Iw.current = !0 : yw()
-        }), [yw]);
-      (0, sw.useEffect)((() => (Nw.current = !0, Sw.delete(ww), Yw(!0), yw(null === dw || void 0 === dw ? void 0 : dw.response), () => {
-        Nw.current = !1
-      })), [yw, ww, dw]);
-      const Jw = ww => {
-        nw.current++, Mw.current = !1, Yw(!1), mw(!1), tw.current = ww, Ww(ww)
+        }), [mm]),
+        Qm = (0, dm.useCallback)((async Hm => {
+          const Um = ++Nm.current,
+            dm = bm(),
+            Am = await (null !== Hm && void 0 !== Hm ? Hm : xm.c.getSocialSettings(mm));
+          Mm.current && Um === Nm.current && (Rm(!1), am(!1), "error" in Am ? Im.current && (Im.current = !1, hm.delete(mm), lm.current = null, Pm(null)) : (Km(Am.settings, dm), Pm(Am.settings)))
+        }), [mm, Km]),
+        qm = (0, dm.useCallback)((() => {
+          Rm(!0), Qm()
+        }), [Qm]),
+        cm = (0, dm.useCallback)((() => {
+          sm.current > 0 ? pm.current = !0 : Qm()
+        }), [Qm]);
+      (0, dm.useEffect)((() => (Mm.current = !0, Lm.delete(mm), Rm(!0), Qm(null === Hm || void 0 === Hm ? void 0 : Hm.response), () => {
+        Mm.current = !1
+      })), [Qm, mm, Hm]);
+      const Xm = mm => {
+        Nm.current++, Im.current = !1, Rm(!1), am(!1), lm.current = mm, Pm(mm)
       };
       return {
-        settings: vw,
-        unconfirmed: Cw,
-        loading: Dw,
-        retry: Ew,
-        refresh: fw,
-        change: async function(dw, xw) {
+        settings: Dm,
+        unconfirmed: Fm,
+        loading: km,
+        retry: qm,
+        refresh: cm,
+        change: async function(Hm, Um) {
           let {
-            quiet: sw = !1,
-            onAnswer: ow
+            quiet: dm = !1,
+            onAnswer: Am
           } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-          const vw = tw.current;
-          if (null === vw) return !1;
-          const Ww = bw();
-          Jw(xw(vw)), Vw.current > 0 && (Iw.current = !0), Vw.current++;
-          const Sw = await Kw.c.setSocialSettings(ww, dw);
-          Vw.current--;
-          const Cw = !("error" in Sw);
-          if (!Nw.current) return Cw;
-          if (null === ow || void 0 === ow || ow(Sw), sw);
-          else if ("error" in Sw) Ow.f.showMessage({
-            translationKey: Sw.error
+          const Dm = lm.current;
+          if (null === Dm) return !1;
+          const Pm = bm();
+          Xm(Um(Dm)), sm.current > 0 && (pm.current = !0), sm.current++;
+          const Lm = await xm.c.setSocialSettings(mm, Hm);
+          sm.current--;
+          const Fm = !("error" in Lm);
+          if (!Mm.current) return Fm;
+          if (null === Am || void 0 === Am || Am(Lm), dm);
+          else if ("error" in Lm) Bm.h.showMessage({
+            translationKey: Lm.error
           });
           else
-            for (const ww of Sw.notFound) Ow.f.showMessage({
+            for (const mm of Lm.notFound) Bm.h.showMessage({
               translationKey: "worldSocial:notFound",
               params: {
-                playerName: ww
+                playerName: mm
               }
             });
-          if (Vw.current > 0) return Cw;
-          const Hw = Iw.current;
-          return Iw.current = !1, !Hw && "settings" in Sw ? (Pw(Sw.settings, Ww), Jw(Sw.settings)) : (Hw || Jw(vw), yw()), Cw
+          if (sm.current > 0) return Fm;
+          const hm = pm.current;
+          return pm.current = !1, !hm && "settings" in Lm ? (Km(Lm.settings, Pm), Xm(Lm.settings)) : (hm || Xm(Dm), Qm()), Fm
         }
       }
     }
   },
-  42942: (ww, dw, xw) => {
-    function sw(ww, dw) {
-      const xw = dw.toLowerCase();
-      for (const sw of ww)
-        if (sw.toLowerCase() === xw) return !0;
+  43216: (mm, Hm, Um) => {
+    function dm(mm, Hm) {
+      const Um = Hm.toLowerCase();
+      for (const dm of mm)
+        if (dm.toLowerCase() === Um) return !0;
       return !1
     }
 
-    function Kw(ww, dw, xw) {
-      const Kw = [],
-        ow = [],
-        vw = [];
-      for (const Ow of ww) !Ow.isError && Ow.name && ("inGame" === Ow.location.status && Ow.location.inLobbyName === dw || sw(xw, Ow.name) ? ow.push({
-        friend: Ow,
+    function xm(mm, Hm, Um) {
+      const xm = [],
+        Am = [],
+        Dm = [];
+      for (const Bm of mm) !Bm.isError && Bm.name && ("inGame" === Bm.location.status && Bm.location.inLobbyName === Hm || dm(Um, Bm.name) ? Am.push({
+        friend: Bm,
         place: "here"
-      }) : "offline" === Ow.location.status ? vw.push({
-        friend: Ow,
+      }) : "offline" === Bm.location.status ? Dm.push({
+        friend: Bm,
         place: "offline"
-      }) : Kw.push({
-        friend: Ow,
+      }) : xm.push({
+        friend: Bm,
         place: "online"
       }));
-      return [...Kw, ...ow, ...vw]
+      return [...xm, ...Am, ...Dm]
     }
 
-    function ow(ww, dw, xw) {
-      const Kw = [],
-        ow = ww.flatMap((ww => "here" === ww.place ? [ww.friend.name] : []));
-      for (const vw of [...ow, ...dw]) sw(Kw, vw) || sw(xw, vw) || Kw.push(vw);
-      return Kw
+    function Am(mm, Hm, Um) {
+      const xm = [],
+        Am = mm.flatMap((mm => "here" === mm.place ? [mm.friend.name] : []));
+      for (const Dm of [...Am, ...Hm]) dm(xm, Dm) || dm(Um, Dm) || xm.push(Dm);
+      return xm
     }
 
-    function vw(ww, dw) {
-      return null === ww || void 0 === ww || !ww.canManage || sw(ww.whitelist, dw) ? "none" : "whitelist" === ww.visibility ? "required" : "quiet"
+    function Dm(mm, Hm) {
+      return null === mm || void 0 === mm || !mm.canManage || dm(mm.whitelist, Hm) ? "none" : "whitelist" === mm.visibility ? "required" : "quiet"
     }
 
-    function Ow(ww) {
-      if (null === ww) return !0;
+    function Bm(mm) {
+      if (null === mm) return !0;
       const {
-        visibility: dw
-      } = ww;
-      return "public" === dw || "unlisted" === dw || "whitelist" === dw && ww.canManage
+        visibility: Hm
+      } = mm;
+      return "public" === Hm || "unlisted" === Hm || "whitelist" === Hm && mm.canManage
     }
 
-    function Ww(ww, dw, xw) {
-      if (xw) {
-        const xw = dw.filter((dw => !sw(ww.whitelist, dw)));
+    function Pm(mm, Hm, Um) {
+      if (Um) {
+        const Um = Hm.filter((Hm => !dm(mm.whitelist, Hm)));
         return {
-          ...ww,
-          whitelist: [...ww.whitelist, ...xw]
+          ...mm,
+          whitelist: [...mm.whitelist, ...Um]
         }
       }
       return {
-        ...ww,
-        whitelist: ww.whitelist.filter((ww => !sw(dw, ww)))
+        ...mm,
+        whitelist: mm.whitelist.filter((mm => !dm(Hm, mm)))
       }
     }
 
-    function Sw(ww, dw) {
-      const xw = [];
-      for (let sw = 0; sw < ww.length; sw += dw) xw.push(ww.slice(sw, sw + dw));
-      return xw
+    function Lm(mm, Hm) {
+      const Um = [];
+      for (let dm = 0; dm < mm.length; dm += Hm) Um.push(mm.slice(dm, dm + Hm));
+      return Um
     }
-    xw.d(dw, {
-      b: () => Ow,
-      f: () => ow,
-      i: () => Kw,
-      l: () => sw,
-      n: () => Sw,
-      p: () => vw,
-      r: () => Ww
+    Um.d(Hm, {
+      e: () => Bm,
+      i: () => Am,
+      j: () => xm,
+      k: () => dm,
+      n: () => Lm,
+      p: () => Dm,
+      t: () => Pm
     })
   },
-  43196: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => ow
+  43486: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Am
     });
-    var sw = xw(66),
-      Kw = xw(4993);
+    var dm = Um(50),
+      xm = Um(4965);
 
-    function ow() {
-      const ww = (0, Kw.l)("lobbyLeaderboardInfo");
-      return (0, sw.useMemo)((() => function(ww) {
-        if (null === ww) return null;
-        const dw = Object.entries(ww),
-          xw = dw.filter((ww => {
-            let [, dw] = ww;
-            return void 0 !== dw
+    function Am() {
+      const mm = (0, xm.n)("lobbyLeaderboardInfo");
+      return (0, dm.useMemo)((() => function(mm) {
+        if (null === mm) return null;
+        const Hm = Object.entries(mm),
+          Um = Hm.filter((mm => {
+            let [, Hm] = mm;
+            return void 0 !== Hm
           }));
-        if (xw.length === dw.length) return ww;
-        const sw = Object.fromEntries(xw),
-          Kw = Object.keys(ww).filter((ww => !Object.hasOwn(sw, ww)));
-        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${Kw.join(", ")}`), sw
-      }(ww)), [ww])
+        if (Um.length === Hm.length) return mm;
+        const dm = Object.fromEntries(Um),
+          xm = Object.keys(mm).filter((mm => !Object.hasOwn(dm, mm)));
+        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${xm.join(", ")}`), dm
+      }(mm)), [mm])
     }
   },
-  8669: (ww, dw, xw) => {
-    xw.d(dw, {
-      B: () => ow,
-      E: () => Ow,
-      H: () => Sw,
-      b: () => vw,
-      f: () => Kw,
-      j: () => Hw,
-      l: () => bw,
-      m: () => tw,
-      q: () => Ww,
-      r: () => sw,
-      t: () => mw,
-      x: () => Dw,
-      z: () => Yw
+  8729: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      A: () => Rm,
+      C: () => Am,
+      D: () => Bm,
+      G: () => Lm,
+      d: () => Dm,
+      e: () => xm,
+      i: () => hm,
+      k: () => bm,
+      m: () => lm,
+      q: () => Pm,
+      s: () => dm,
+      v: () => am,
+      x: () => km
     });
-    const sw = ["public", "unlisted", "private"],
-      Kw = {
+    const dm = ["public", "unlisted", "private"],
+      xm = {
         public: "Public",
         unlisted: "Unlisted",
         private: "Private"
       },
-      ow = 20,
-      vw = {
+      Am = 20,
+      Dm = {
         adminLocked: "Lobby was locked by a Bloxd admin.",
         banned: "Banned from lobby.",
         private: "Lobby was locked by owner.",
         notWhitelisted: "Only players on this world's whitelist can join."
       },
-      Ow = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
-      Ww = ["default", "customSchematic"],
-      Sw = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
-      Cw = ["survival", "peaceful", "creative"],
-      Hw = ["default", "flat", "twoDimensions", "skyGrid"],
-      bw = ["dayNight", "fallDamage", "survivalGuns"],
-      mw = {
+      Bm = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
+      Pm = ["default", "customSchematic"],
+      Lm = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
+      Fm = ["survival", "peaceful", "creative"],
+      hm = ["default", "flat", "twoDimensions", "skyGrid"],
+      bm = ["dayNight", "fallDamage", "survivalGuns"],
+      am = {
         defaultGamemode: "survival",
         mapType: "default",
         plugins: {
@@ -2506,15 +2506,15 @@ export const modules = {
         }
       };
 
-    function Dw(ww) {
-      return Cw.includes(ww)
+    function km(mm) {
+      return Fm.includes(mm)
     }
 
-    function Yw(ww) {
-      return Hw.includes(ww)
+    function Rm(mm) {
+      return hm.includes(mm)
     }
-    const tw = ["global", "perLobby", "none"]
+    const lm = ["global", "perLobby", "none"]
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

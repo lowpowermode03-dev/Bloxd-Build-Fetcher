@@ -1,206 +1,206 @@
 export const id = 85;
 export const ids = [85, 361];
 export const modules = {
-  55106: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => ow,
-      c: () => vw
+  55350: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => Am,
+      f: () => Dm
     });
-    var sw = xw(4770);
+    var dm = Um(4714);
 
-    function Kw(ww) {
-      return void 0 === ww ? void 0 : [ww[0], ww[1], ww[2]]
+    function xm(mm) {
+      return void 0 === mm ? void 0 : [mm[0], mm[1], mm[2]]
     }
 
-    function ow(ww) {
-      const dw = ww.particles;
+    function Am(mm) {
+      const Hm = mm.particles;
       return {
         opts: {
-          texture: dw.texture,
-          capacity: dw.capacity,
-          minLifeTime: dw.minLifeTime,
-          maxLifeTime: dw.maxLifeTime,
-          minSize: dw.minSize,
-          maxSize: dw.maxSize,
-          minEmitPower: dw.minEmitPower,
-          maxEmitPower: dw.maxEmitPower,
-          emitRate: dw.emitRate,
-          gravity: Kw(dw.gravity),
-          dir1: Kw(dw.dir1),
-          dir2: Kw(dw.dir2),
-          colorGradients: dw.colorGradients,
-          blendMode: dw.blendMode
+          texture: Hm.texture,
+          capacity: Hm.capacity,
+          minLifeTime: Hm.minLifeTime,
+          maxLifeTime: Hm.maxLifeTime,
+          minSize: Hm.minSize,
+          maxSize: Hm.maxSize,
+          minEmitPower: Hm.minEmitPower,
+          maxEmitPower: Hm.maxEmitPower,
+          emitRate: Hm.emitRate,
+          gravity: xm(Hm.gravity),
+          dir1: xm(Hm.dir1),
+          dir2: xm(Hm.dir2),
+          colorGradients: Hm.colorGradients,
+          blendMode: Hm.blendMode
         },
-        half: [dw.width / 2, dw.height / 2, dw.depth / 2]
+        half: [Hm.width / 2, Hm.height / 2, Hm.depth / 2]
       }
     }
 
-    function vw(ww, dw) {
-      const xw = xw => {
-        switch (ww.blendMode) {
-          case sw.b.OneOne:
-            return [xw[0] * dw, xw[1] * dw, xw[2] * dw, xw[3]];
-          case sw.b.Multiply:
-            return [255 - (255 - xw[0]) * dw, 255 - (255 - xw[1]) * dw, 255 - (255 - xw[2]) * dw, xw[3]];
+    function Dm(mm, Hm) {
+      const Um = Um => {
+        switch (mm.blendMode) {
+          case dm.d.OneOne:
+            return [Um[0] * Hm, Um[1] * Hm, Um[2] * Hm, Um[3]];
+          case dm.d.Multiply:
+            return [255 - (255 - Um[0]) * Hm, 255 - (255 - Um[1]) * Hm, 255 - (255 - Um[2]) * Hm, Um[3]];
           default:
-            return [xw[0], xw[1], xw[2], xw[3] * dw]
+            return [Um[0], Um[1], Um[2], Um[3] * Hm]
         }
       };
       return {
-        ...ww,
-        colorGradients: ww.colorGradients.map((ww => ({
-          ...ww,
-          minColor: xw(ww.minColor),
-          ...ww.maxColor && {
-            maxColor: xw(ww.maxColor)
+        ...mm,
+        colorGradients: mm.colorGradients.map((mm => ({
+          ...mm,
+          minColor: Um(mm.minColor),
+          ...mm.maxColor && {
+            maxColor: Um(mm.maxColor)
           }
         })))
       }
     }
   },
-  39954: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Sw,
-      h: () => Ww,
-      i: () => Ow
+  40100: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Lm,
+      g: () => Pm,
+      k: () => Bm
     });
-    var sw = xw(149);
-    const Kw = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
-    let ow = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      vw = Kw;
+    var dm = Um(135);
+    const xm = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
+    let Am = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      Dm = xm;
     new Map, new Map, new Map;
 
-    function Ow(ww) {
-      var dw;
-      return null !== (dw = (0, sw.e)(ow, ww)) && void 0 !== dw ? dw : null
+    function Bm(mm) {
+      var Hm;
+      return null !== (Hm = (0, dm.c)(Am, mm)) && void 0 !== Hm ? Hm : null
     }
 
-    function Ww(ww) {
-      var dw;
-      return null !== (dw = (0, sw.e)(vw, ww)) && void 0 !== dw ? dw : null
+    function Pm(mm) {
+      var Hm;
+      return null !== (Hm = (0, dm.c)(Dm, mm)) && void 0 !== Hm ? Hm : null
     }
 
-    function Sw(ww, dw) {
-      const xw = ww[dw];
-      return void 0 === xw || null === ("pet" === dw ? Ow(xw) : Ww(xw)) ? null : xw
-    }
-  },
-  42702: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => Kw,
-      f: () => ow
-    });
-    const sw = new WeakMap;
-
-    function Kw(ww, dw) {
-      return sw.set(ww, dw), ww
-    }
-
-    function ow(ww) {
-      var dw;
-      return null !== (dw = sw.get(ww)) && void 0 !== dw ? dw : null
+    function Lm(mm, Hm) {
+      const Um = mm[Hm];
+      return void 0 === Um || null === ("pet" === Hm ? Bm(Um) : Pm(Um)) ? null : Um
     }
   },
-  42123: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => sw,
-      h: () => Kw,
-      j: () => vw
+  42975: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => xm,
+      g: () => Am
     });
-    const sw = 4e5,
-      Kw = 16e5,
-      ow = 2;
+    const dm = new WeakMap;
 
-    function vw(ww, dw, xw) {
-      let [Kw, vw] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ww, dw], Ow = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : sw, Ww = Math.min(Number.isFinite(xw) && xw > 0 ? xw : 1, ow);
-      const Sw = Math.max(0, Kw, ww) * Math.max(0, vw, dw) * Ww * Ww;
-      return Sw > Ow && (Ww *= Math.sqrt(Ow / Sw)), [Math.max(1, Math.floor(Math.max(0, ww) * Ww)), Math.max(1, Math.floor(Math.max(0, dw) * Ww))]
+    function xm(mm, Hm) {
+      return dm.set(mm, Hm), mm
+    }
+
+    function Am(mm) {
+      var Hm;
+      return null !== (Hm = dm.get(mm)) && void 0 !== Hm ? Hm : null
     }
   },
-  55093: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      fetchAndDecode: () => Ow,
-      gunzipped: () => vw,
-      moduleBuild: () => ow,
-      reportDataLoadFailureLater: () => Ww
+  42364: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => dm,
+      e: () => xm,
+      i: () => Dm
     });
-    var sw = xw(483);
-    const Kw = "[bloxd-wasm-client]";
+    const dm = 4e5,
+      xm = 16e5,
+      Am = 2;
 
-    function ow(ww) {
-      const dw = {
+    function Dm(mm, Hm, Um) {
+      let [xm, Dm] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [mm, Hm], Bm = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : dm, Pm = Math.min(Number.isFinite(Um) && Um > 0 ? Um : 1, Am);
+      const Lm = Math.max(0, xm, mm) * Math.max(0, Dm, Hm) * Pm * Pm;
+      return Lm > Bm && (Pm *= Math.sqrt(Bm / Lm)), [Math.max(1, Math.floor(Math.max(0, mm) * Pm)), Math.max(1, Math.floor(Math.max(0, Hm) * Pm))]
+    }
+  },
+  55333: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      fetchAndDecode: () => Bm,
+      gunzipped: () => Dm,
+      moduleBuild: () => Am,
+      reportDataLoadFailureLater: () => Pm
+    });
+    var dm = Um(478);
+    const xm = "[bloxd-wasm-client]";
+
+    function Am(mm) {
+      const Hm = {
         wasm: "unknown",
-        client: String(sw.e)
+        client: String(dm.d)
       };
       try {
-        var xw;
-        dw.wasm = null !== (xw = null === ww || void 0 === ww ? void 0 : ww.bm()) && void 0 !== xw ? xw : dw.wasm
+        var Um;
+        Hm.wasm = null !== (Um = null === mm || void 0 === mm ? void 0 : mm.Ha()) && void 0 !== Um ? Um : Hm.wasm
       } catch {}
-      return dw
+      return Hm
     }
-    async function vw(ww) {
-      if (ww.length < 2 || 31 !== ww[0] || 139 !== ww[1]) return ww;
+    async function Dm(mm) {
+      if (mm.length < 2 || 31 !== mm[0] || 139 !== mm[1]) return mm;
       if ("undefined" === typeof DecompressionStream) {
         const {
-          ungzip: dw
-        } = await xw.e(332).then((() => xw(43151)));
-        return dw(ww)
+          ungzip: Hm
+        } = await Um.e(332).then((() => Um(43448)));
+        return Hm(mm)
       }
-      const dw = new Blob([ww]).stream().pipeThrough(new DecompressionStream("gzip"));
-      return new Uint8Array(await new Response(dw).arrayBuffer())
+      const Hm = new Blob([mm]).stream().pipeThrough(new DecompressionStream("gzip"));
+      return new Uint8Array(await new Response(Hm).arrayBuffer())
     }
-    async function Ow(ww, dw) {
-      let xw;
+    async function Bm(mm, Hm) {
+      let Um;
       try {
-        xw = await ww()
-      } catch (sw) {
+        Um = await mm()
+      } catch (dm) {
         return {
           stage: "fetch",
-          error: sw
+          error: dm
         }
       }
       try {
-        return dw(xw) ? null : {
+        return Hm(Um) ? null : {
           stage: "decode",
           error: null
         }
-      } catch (sw) {
+      } catch (dm) {
         return {
           stage: "decode",
-          error: sw
+          error: dm
         }
       }
     }
 
-    function Ww(ww, dw, sw, ow) {
-      Promise.all([xw.e(106), xw.e(308), xw.e(152), xw.e(172)]).then((() => xw(42380))).then((xw => {
+    function Pm(mm, Hm, dm, Am) {
+      Promise.all([Um.e(106), Um.e(308), Um.e(152), Um.e(172)]).then((() => Um(42636))).then((Um => {
         let {
-          reportDataLoadFailure: Kw
-        } = xw;
-        Kw(ww, dw, sw, ow)
-      }), (dw => {
-        console.warn(`${Kw} ${ww} didn't load, and the report couldn't be sent`, sw.error, dw)
+          reportDataLoadFailure: xm
+        } = Um;
+        xm(mm, Hm, dm, Am)
+      }), (Hm => {
+        console.warn(`${xm} ${mm} didn't load, and the report couldn't be sent`, dm.error, Hm)
       }))
     }
   },
-  55089: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      WasmPreviewHost: () => Kx,
-      pageBuiltInAnimationPack: () => Ww,
-      pagePreviews: () => Vd,
-      previewModule: () => Cd
+  55324: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      WasmPreviewHost: () => UU,
+      pageBuiltInAnimationPack: () => Pm,
+      pagePreviews: () => pH,
+      previewModule: () => FH
     });
-    var sw = xw(4181),
-      Kw = xw(55093);
-    const ow = [3e4, 12e4, 3e5];
-    class vw {
-      constructor(ww) {
-        this.deps = ww, this.loading = null, this.reported = !1, this.retries = 0, this.setBytes = null, this.instance = 0, this.resolveSet = () => {}, this.set = new Promise((ww => {
-          this.resolveSet = ww
+    var dm = Um(4164),
+      xm = Um(55333);
+    const Am = [3e4, 12e4, 3e5];
+    class Dm {
+      constructor(mm) {
+        this.deps = mm, this.loading = null, this.reported = !1, this.retries = 0, this.setBytes = null, this.instance = 0, this.resolveSet = () => {}, this.set = new Promise((mm => {
+          this.resolveSet = mm
         }))
       }
-      provide(ww) {
-        return this.loading ??= this.load(ww), this.loading
+      provide(mm) {
+        return this.loading ??= this.load(mm), this.loading
       }
       forgetInstance() {
         this.instance++, this.loading = null, this.retries = 0
@@ -208,291 +208,291 @@ export const modules = {
       whenSet() {
         return this.set
       }
-      async load(ww) {
+      async load(mm) {
         if (null !== this.setBytes) {
-          if (ww.CB(this.setBytes)) return void this.resolveSet(this.setBytes);
+          if (mm.YG(this.setBytes)) return void this.resolveSet(this.setBytes);
           console.warn("[bloxd-wasm-client] the recycled core refused the built-in animation pack it took before: fetching it again"), this.setBytes = null
         }
-        const dw = this.instance,
-          xw = (0, Kw.moduleBuild)(ww),
-          sw = await (0, Kw.fetchAndDecode)((() => this.deps.fetch()), (xw => {
-            if (dw !== this.instance) return this.setBytes = xw, !0;
-            const sw = ww.CB(xw);
-            return sw && (this.setBytes = xw, this.resolveSet(xw)), sw
+        const Hm = this.instance,
+          Um = (0, xm.moduleBuild)(mm),
+          dm = await (0, xm.fetchAndDecode)((() => this.deps.fetch()), (Um => {
+            if (Hm !== this.instance) return this.setBytes = Um, !0;
+            const dm = mm.YG(Um);
+            return dm && (this.setBytes = Um, this.resolveSet(Um)), dm
           }));
-        if (null !== sw && dw === this.instance) {
-          if ("fetch" === sw.stage) {
+        if (null !== dm && Hm === this.instance) {
+          if ("fetch" === dm.stage) {
             this.loading = null;
-            const xw = ow[this.retries++];
-            void 0 !== xw && this.deps.later((() => {
-              dw === this.instance && this.provide(ww)
-            }), xw)
+            const Um = Am[this.retries++];
+            void 0 !== Um && this.deps.later((() => {
+              Hm === this.instance && this.provide(mm)
+            }), Um)
           }
-          this.reported || (this.reported = !0, this.deps.onFailed(sw, xw))
+          this.reported || (this.reported = !0, this.deps.onFailed(dm, Um))
         }
       }
     }
-    let Ow = null;
+    let Bm = null;
 
-    function Ww() {
-      return Ow ??= new vw({
-        fetch: async () => (0, Kw.gunzipped)(await (0, sw.C)(Sw(), {
+    function Pm() {
+      return Bm ??= new Dm({
+        fetch: async () => (0, xm.gunzipped)(await (0, dm.J)(Lm(), {
           priority: "low"
         })),
-        onFailed: (ww, dw) => {
-          (0, Kw.reportDataLoadFailureLater)("builtInAnimations", Sw(), ww, dw)
+        onFailed: (mm, Hm) => {
+          (0, xm.reportDataLoadFailureLater)("builtInAnimations", Lm(), mm, Hm)
         },
-        later: (ww, dw) => {
-          setTimeout(ww, dw)
+        later: (mm, Hm) => {
+          setTimeout(mm, Hm)
         }
-      }), Ow
+      }), Bm
     }
 
-    function Sw() {
-      return xw(55095)
+    function Lm() {
+      return Um(55340)
     }
-    var Cw = xw(4179),
-      Hw = xw(1584),
-      bw = xw(2482),
-      mw = xw(7586);
-    const Dw = "taken";
+    var Fm = Um(4159),
+      hm = Um(1478),
+      bm = Um(2342),
+      am = Um(7604);
+    const km = "taken";
 
-    function Yw(ww) {
-      return `previewDraws${ww}`
+    function Rm(mm) {
+      return `previewDraws${mm}`
     }
-    const tw = ", frame not whole";
-    class Mw {
-      constructor(ww, dw) {
-        this.id = ww, this.openedAt = dw, this.shownAt = null, this.heldAt = null, this.timer = null, this.done = !1
+    const lm = ", frame not whole";
+    class Im {
+      constructor(mm, Hm) {
+        this.id = mm, this.openedAt = Hm, this.shownAt = null, this.heldAt = null, this.timer = null, this.done = !1
       }
-      shown(ww) {
-        this.look(ww, "shown")
+      shown(mm) {
+        this.look(mm, "shown")
       }
-      held(ww) {
-        this.look(ww, "held")
+      held(mm) {
+        this.look(mm, "held")
       }
       note() {
-        var ww;
-        const dw = null === (ww = window.bloxdRenderDebug) || void 0 === ww ? void 0 : ww[Yw(this.id)];
-        return void 0 === dw || dw === Dw ? null : dw
+        var mm;
+        const Hm = null === (mm = window.bloxdRenderDebug) || void 0 === mm ? void 0 : mm[Rm(this.id)];
+        return void 0 === Hm || Hm === km ? null : Hm
       }
-      look(ww, dw) {
+      look(mm, Hm) {
         if (this.done) return;
-        "shown" === dw ? this.shownAt ??= ww : this.heldAt ??= ww;
-        const xw = this.note();
-        null === xw || xw.endsWith(tw) ? this.timer ??= setTimeout((() => {
+        "shown" === Hm ? this.shownAt ??= mm : this.heldAt ??= mm;
+        const Um = this.note();
+        null === Um || Um.endsWith(lm) ? this.timer ??= setTimeout((() => {
           this.timedOut()
-        }), 5e3) : this.log("shown", ww, xw)
+        }), 5e3) : this.log("shown", mm, Um)
       }
       timedOut() {
-        var ww;
-        const dw = this.note(),
-          xw = !(null !== dw && !dw.endsWith(tw)) && null !== this.heldAt,
-          sw = xw ? this.heldAt : null !== (ww = this.shownAt) && void 0 !== ww ? ww : this.heldAt;
-        this.log(xw ? "held" : "shown", null !== sw && void 0 !== sw ? sw : this.openedAt, null !== dw && void 0 !== dw ? dw : "no renderer note in 5 s")
+        var mm;
+        const Hm = this.note(),
+          Um = !(null !== Hm && !Hm.endsWith(lm)) && null !== this.heldAt,
+          dm = Um ? this.heldAt : null !== (mm = this.shownAt) && void 0 !== mm ? mm : this.heldAt;
+        this.log(Um ? "held" : "shown", null !== dm && void 0 !== dm ? dm : this.openedAt, null !== Hm && void 0 !== Hm ? Hm : "no renderer note in 5 s")
       }
-      log(ww, dw, xw) {
+      log(mm, Hm, Um) {
         this.stop();
-        const sw = window.bloxdRenderDebug;
-        void 0 !== sw && (sw[Yw(this.id)] = Dw), (0, bw.h)("preview", `${ww} ${this.id} after ${Math.round(dw-this.openedAt)} ms: ${xw}`)
+        const dm = window.bloxdRenderDebug;
+        void 0 !== dm && (dm[Rm(this.id)] = km), (0, bm.j)("preview", `${mm} ${this.id} after ${Math.round(Hm-this.openedAt)} ms: ${Um}`)
       }
       stop() {
         this.done = !0, null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
       close() {
-        var ww;
-        this.stop(), null === (ww = window.bloxdRenderDebug) || void 0 === ww || delete ww[Yw(this.id)]
+        var mm;
+        this.stop(), null === (mm = window.bloxdRenderDebug) || void 0 === mm || delete mm[Rm(this.id)]
       }
     }
-    var nw = xw(1065),
-      Vw = xw(7331),
-      Iw = xw(5502),
-      Nw = xw(1061),
-      Pw = xw(2675),
-      yw = xw(8524),
-      Ew = xw(42294),
-      fw = xw(42334),
-      Jw = xw(44711),
-      pw = xw(44812),
-      Tw = (xw(42423), xw(42121));
-    var Uw = xw(42515),
-      iw = xw(42528),
-      aw = xw(42537),
-      Aw = xw(42305),
-      jw = xw(44794),
-      hw = xw(44796),
-      qw = xw(42291),
-      uw = xw(44581),
-      rw = xw(44632),
-      lw = xw(42569),
-      kw = xw(44648),
-      Qw = xw(44651),
-      Rw = xw(44646),
-      zw = xw(44721),
-      ew = xw(42158),
-      Gw = xw(42097),
-      Fw = xw(4177),
-      Zw = xw(42123),
-      Xw = xw(6838);
-    const Bw = "[bloxd-previews]",
-      Lw = "their module trapped elsewhere",
-      gw = "it has no renderer build",
-      wd = 0,
-      dd = 1,
-      xd = 2,
-      sd = 3,
-      Kd = 1,
-      od = 2,
-      vd = 3,
-      Od = 0,
-      Wd = 1,
-      Sd = 2;
+    var Nm = Um(986),
+      sm = Um(7338),
+      pm = Um(5455),
+      Mm = Um(977),
+      Km = Um(2544),
+      Qm = Um(8570),
+      qm = Um(42528),
+      cm = Um(42572),
+      Xm = Um(45007),
+      tm = Um(45100),
+      jm = (Um(42682), Um(42356));
+    var Zm = Um(42773),
+      Cm = Um(42783),
+      nm = Um(42787),
+      om = Um(42539),
+      zm = Um(45078),
+      Jm = Um(45085),
+      um = Um(42521),
+      Tm = Um(44866),
+      em = Um(44901),
+      Sm = Um(42829),
+      rm = Um(44928),
+      gm = Um(44935),
+      ym = Um(44921),
+      Em = Um(45013),
+      Vm = Um(42394),
+      Wm = Um(42338),
+      Om = Um(4157),
+      fm = Um(42364),
+      Gm = Um(6878);
+    const wm = "[bloxd-previews]",
+      Ym = "their module trapped elsewhere",
+      im = "it has no renderer build",
+      mH = 0,
+      HH = 1,
+      UH = 2,
+      dH = 3,
+      xH = 1,
+      AH = 2,
+      DH = 3,
+      BH = 0,
+      PH = 1,
+      LH = 2;
 
-    function Cd(ww) {
-      const dw = ww,
-        xw = (0, Ew.bb)(ww),
-        sw = (0, Ew.q)(ww);
-      return null !== xw && null !== sw && "function" === typeof dw.HZ && "function" === typeof dw.VZ && "function" === typeof dw.BX && "function" === typeof dw.nB ? dw : null
+    function FH(mm) {
+      const Hm = mm,
+        Um = (0, qm.ob)(mm),
+        dm = (0, qm.C)(mm);
+      return null !== Um && null !== dm && "function" === typeof Hm.pG && "function" === typeof Hm.uG && "function" === typeof Hm.wG && "function" === typeof Hm.iG ? Hm : null
     }
 
-    function Hd() {
-      return xw(55099)
+    function hH() {
+      return Um(55343)
     }
-    async function bd(ww, dw, sw) {
-      var ow;
-      let vw = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      "lost" === ww && (0, qw.C)();
-      const Ow = hw.c.inGame(),
-        Ww = await (0, qw.db)();
-      if (null === Ww || (0, Ew.s)(Ww) || (0, qw.f)()) return;
-      const Sw = "webgpu" === Ww.backend;
-      if (!Sw && "lost" !== ww) return;
-      const Hw = Sw && (0, Nw.m)(Ww.adapter, null !== sw && void 0 !== sw ? sw : null, "lost" === ww, vw),
-        bw = null !== (ow = "lost" === ww ? (0, fw.h)((0, Cw.I)() ? (0, Ew.bb)((0, Cw.w)()) : null) : void 0) && void 0 !== ow ? ow : dw,
-        mw = Sw ? (0, Ew.wb)(ww, void 0, (0, fw.b)(bw)) : (0, Pw.h)() ? null : Pw.f;
-      if (null === mw) {
-        (0, qw.s)(), Ow && (0, Vw.h)();
+    async function bH(mm, Hm, dm) {
+      var Am;
+      let Dm = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      "lost" === mm && (0, um.H)();
+      const Bm = Jm.e.inGame(),
+        Pm = await (0, um.hb)();
+      if (null === Pm || (0, qm.D)(Pm) || (0, um.g)()) return;
+      const Lm = "webgpu" === Pm.backend;
+      if (!Lm && "lost" !== mm) return;
+      const hm = Lm && (0, Mm.m)(Pm.adapter, null !== dm && void 0 !== dm ? dm : null, "lost" === mm, Dm),
+        bm = null !== (Am = "lost" === mm ? (0, cm.j)((0, Fm.V)() ? (0, qm.ob)((0, Fm.D)()) : null) : void 0) && void 0 !== Am ? Am : Hm,
+        am = Lm ? (0, qm.Jb)(mm, void 0, (0, cm.b)(bm)) : (0, Km.k)() ? null : Km.d;
+      if (null === am) {
+        (0, um.A)(), Bm && (0, sm.f)();
         try {
-          await async function(ww, dw, sw, ow, vw) {
+          await async function(mm, Hm, dm, Am, Dm) {
             let {
-              from: Ow,
-              restoreLost: Ww,
-              adapterRemembered: Sw
-            } = vw;
-            const Hw = (0, Cw.I)(),
+              from: Bm,
+              restoreLost: Pm,
+              adapterRemembered: Lm
+            } = Dm;
+            const hm = (0, Fm.V)(),
               {
-                flushCrashReports: bw,
-                reportRenderReload: mw
-              } = await Promise.resolve().then((() => xw(42380)));
-            mw(ww.backend, ow, (0, Kw.moduleBuild)(Hw ? (0, Cw.w)() : null), {
-              from: Ow,
-              cause: dw,
-              restoreLost: Ww,
-              adapterRemembered: Sw,
-              hiddenRestores: Rw.d.restored,
-              ...md(ww, dw, sw)
-            }), await bw(rw.b)
-          }(Ww, ww, bw, null !== sw && void 0 !== sw ? sw : "start_failed" === ww ? 0 : 1, {
-            from: Ow ? "game" : "home",
-            restoreLost: vw,
-            adapterRemembered: Hw
+                flushCrashReports: bm,
+                reportRenderReload: am
+              } = await Promise.resolve().then((() => Um(42636)));
+            am(mm.backend, Am, (0, xm.moduleBuild)(hm ? (0, Fm.D)() : null), {
+              from: Bm,
+              cause: Hm,
+              restoreLost: Pm,
+              adapterRemembered: Lm,
+              hiddenRestores: ym.c.restored,
+              ...aH(mm, Hm, dm)
+            }), await bm(em.e)
+          }(Pm, mm, bm, null !== dm && void 0 !== dm ? dm : "start_failed" === mm ? 0 : 1, {
+            from: Bm ? "game" : "home",
+            restoreLost: Dm,
+            adapterRemembered: hm
           })
-        } catch (Yw) {
-          console.warn(`${Bw} ${Ww.backend} failed at home (${ww}), and its report couldn't be sent`, Yw)
+        } catch (Rm) {
+          console.warn(`${wm} ${Pm.backend} failed at home (${mm}), and its report couldn't be sent`, Rm)
         }
-        await (0, Iw.f)(), (0, rw.j)()
+        await (0, pm.f)(), (0, em.j)()
       } else {
-        var Dw;
-        const dw = md(Ww, ww, bw),
-          sw = `${Sw?"WebGPU":"WebGL"} failed at home (${ww}${void 0===dw.error?"":`: ${dw.error instanceof Error?dw.error.message:(0,Gw.l)(dw.error)}`}) and ${mw}`;
-        console.warn(`${Bw} ${sw}: the previews stop`, null !== (Dw = dw.error) && void 0 !== Dw ? Dw : ""), (0, qw.u)({
-          why: sw,
-          webgpu: Sw
+        var km;
+        const Hm = aH(Pm, mm, bm),
+          dm = `${Lm?"WebGPU":"WebGL"} failed at home (${mm}${void 0===Hm.error?"":`: ${Hm.error instanceof Error?Hm.error.message:(0,Wm.g)(Hm.error)}`}) and ${am}`;
+        console.warn(`${wm} ${dm}: the previews stop`, null !== (km = Hm.error) && void 0 !== km ? km : ""), (0, um.C)({
+          why: dm,
+          webgpu: Lm
         });
         try {
           const {
-            countRenderLost: sw
-          } = await Promise.resolve().then((() => xw(42380)));
-          sw(ww, dw.error, dw.context)
-        } catch (tw) {
-          console.warn(`${Bw} ${Ww.backend} failed at home (${ww}), and its count couldn't be sent`, tw)
+            countRenderLost: dm
+          } = await Promise.resolve().then((() => Um(42636)));
+          dm(mm, Hm.error, Hm.context)
+        } catch (lm) {
+          console.warn(`${wm} ${Pm.backend} failed at home (${mm}), and its count couldn't be sent`, lm)
         }
       }
     }
 
-    function md(ww, dw, xw) {
+    function aH(mm, Hm, Um) {
       let {
-        adapter: sw
-      } = ww;
+        adapter: dm
+      } = mm;
       return {
-        error: xw,
+        error: Um,
         context: {
-          adapter: sw,
-          boundAtMs: "start_failed" === dw ? null : (0, qw.X)(),
-          indirectHangs: (0, qw.G)(),
-          restoresSkipped: (0, qw.bb)()
+          adapter: dm,
+          boundAtMs: "start_failed" === Hm ? null : (0, um.Z)(),
+          indirectHangs: (0, um.J)(),
+          restoresSkipped: (0, um.db)()
         }
       }
     }
-    let Dd = gw;
-    async function Yd(ww) {
-      if (!(0, Cw.I)()) {
-        await (null === ww || void 0 === ww ? void 0 : ww("renderer pick", {
+    let kH = im;
+    async function RH(mm) {
+      if (!(0, Fm.V)()) {
+        await (null === mm || void 0 === mm ? void 0 : mm("renderer pick", {
           longStep: !0
         }));
-        const dw = await (0, qw.db)();
-        if (null === dw) return Dd = gw, null;
-        if ((0, Ew.s)(dw)) return Dd = function(ww) {
-          return (0, Ew.v)(ww) ? "it has no WebGL context" : `it has no WebGPU or WebGL2, and WebGL1 lacks ${ww.missing.join(", ")}`
-        }(dw), null;
-        const xw = await dw.load();
-        if (await (null === ww || void 0 === ww ? void 0 : ww("renderer instantiation", {
+        const Hm = await (0, um.hb)();
+        if (null === Hm) return kH = im, null;
+        if ((0, qm.D)(Hm)) return kH = function(mm) {
+          return (0, qm.G)(mm) ? "it has no WebGL context" : `it has no WebGPU or WebGL2, and WebGL1 lacks ${mm.missing.join(", ")}`
+        }(Hm), null;
+        const Um = await Hm.load();
+        if (await (null === mm || void 0 === mm ? void 0 : mm("renderer instantiation", {
             longStep: !0
-          })), await (0, uw.c)(xw), !(0, Cw.I)()) return Dd = `its ${dw.backend} renderer build didn't load`, null
+          })), await (0, Tm.e)(Um), !(0, Fm.V)()) return kH = `its ${Hm.backend} renderer build didn't load`, null
       }
-      const dw = Cd((0, Cw.w)());
-      return null === dw && (Dd = "its module has no previews"), dw
+      const Hm = FH((0, Fm.D)());
+      return null === Hm && (kH = "its module has no previews"), Hm
     }
-    class td {
-      constructor(ww, dw, xw, sw, Kw, ow) {
-        this.page = ww, this.host = dw, this.id = xw, this.canvas = sw, this.size = Kw, this.models = void 0, this.images = void 0, this.write = void 0, this.outcomes = [], this.closed = !1, this.quiet = 0, this.parked = !1, this.still = !1, this.shownWhole = !1, this.loadUnseen = !1, this.unshownMs = 0, this.collectedAt = null, this.restaging = !1, this.changedSinceFrame = !1, this.restageStart = 0, this.restageHold = null, this.settled = [], this.shownWaits = [], this.shownAt = null, this.drawScale = null, this.debugWatch = null;
-        const vw = {
-            ...ow.images,
-            glbUrl: ww => {
-              var dw;
-              return null !== (dw = this.models.drawnUrl(ww)) && void 0 !== dw ? dw : ow.images.glbUrl(ww)
+    class lH {
+      constructor(mm, Hm, Um, dm, xm, Am) {
+        this.page = mm, this.host = Hm, this.id = Um, this.canvas = dm, this.size = xm, this.models = void 0, this.images = void 0, this.write = void 0, this.outcomes = [], this.closed = !1, this.quiet = 0, this.parked = !1, this.still = !1, this.shownWhole = !1, this.loadUnseen = !1, this.unshownMs = 0, this.collectedAt = null, this.restaging = !1, this.changedSinceFrame = !1, this.restageStart = 0, this.restageHold = null, this.settled = [], this.shownWaits = [], this.shownAt = null, this.drawScale = null, this.debugWatch = null;
+        const Dm = {
+            ...Am.images,
+            glbUrl: mm => {
+              var Hm;
+              return null !== (Hm = this.models.drawnUrl(mm)) && void 0 !== Hm ? Hm : Am.images.glbUrl(mm)
             }
           },
-          Ow = dw => ww.modelFile(dw);
-        this.images = new Jw.c(vw, (ww => {
-          console.warn(`${Bw} image ${ww.key.kind}:${ww.key.index}:${ww.key.word} failed`, ww.error)
+          Bm = Hm => mm.modelFile(Hm);
+        this.images = new Xm.h(Dm, (mm => {
+          console.warn(`${wm} image ${mm.key.kind}:${mm.key.index}:${mm.key.word} failed`, mm.error)
         }), {
-          fetchFile: Ow,
-          fetchImage: dw => ww.imageFile(dw),
+          fetchFile: Bm,
+          fetchImage: Hm => mm.imageFile(Hm),
           onLateAnswer: () => {
             this.loadUnseen = !0, this.changed()
           }
-        }), ww.startModels(), this.models = new Uw.i(ow.files, ((dw, xw) => ww.buildModel(dw, xw)), (ww => {
-          console.warn(`${Bw} model file ${ww.file} (${ww.url}) failed`, ww.error)
+        }), mm.startModels(), this.models = new Zm.i(Am.files, ((Hm, Um) => mm.buildModel(Hm, Um)), (mm => {
+          console.warn(`${wm} model file ${mm.file} (${mm.url}) failed`, mm.error)
         }), {
-          fetchFile: Ow,
-          onWritten: (ww, dw) => {
-            this.images.glbWritten(ww, dw)
+          fetchFile: Bm,
+          onWritten: (mm, Hm) => {
+            this.images.glbWritten(mm, Hm)
           },
-          onTaken: (ww, dw) => {
-            this.images.glbTaken(ww, dw)
+          onTaken: (mm, Hm) => {
+            this.images.glbTaken(mm, Hm)
           }
-        }), this.write = (ww, dw, xw) => {
+        }), this.write = (mm, Hm, Um) => {
           if (this.closed) return !0;
-          if (ww === Uw.d) {
-            const ww = new DataView(xw.buffer, xw.byteOffset, aw.d),
-              sw = ww.getUint32(0, !0),
-              Kw = ww.getUint32(aw.f, !0),
-              ow = this.page.hostCall(Sd, (() => this.host.eww(this.id, sw, dw, xw.subarray(aw.d))));
-            return this.outcomes.push([Kw, ow]), !0
+          if (mm === Zm.d) {
+            const mm = new DataView(Um.buffer, Um.byteOffset, nm.d),
+              dm = mm.getUint32(0, !0),
+              xm = mm.getUint32(nm.g, !0),
+              Am = this.page.hostCall(LH, (() => this.host.Smm(this.id, dm, Hm, Um.subarray(nm.d))));
+            return this.outcomes.push([xm, Am]), !0
           }
-          return ww === Jw.b && (this.page.hostCall(void 0, (() => {
-            this.host.Fww(this.id, xw)
+          return mm === Xm.e && (this.page.hostCall(void 0, (() => {
+            this.host.gmm(this.id, Um)
           })), !0)
         }
       }
@@ -508,83 +508,83 @@ export const modules = {
       get whyStopped() {
         return this.page.whyStopped
       }
-      resize(ww, dw, xw, sw) {
+      resize(mm, Hm, Um, dm) {
         if (this.closed) return;
-        this.shownAt = [ww, dw, xw, sw];
-        const Kw = this.drawScale,
-          [ow, vw] = null === Kw ? (0, Zw.j)(ww, dw, this.page.dpr(), xw, sw) : [Math.max(1, Math.floor(ww * Kw)), Math.max(1, Math.floor(dw * Kw))];
-        ow === this.size[0] && vw === this.size[1] || (this.size = [ow, vw], this.page.hostCall(void 0, (() => {
-          this.host.resize(this.id, ow, vw)
+        this.shownAt = [mm, Hm, Um, dm];
+        const xm = this.drawScale,
+          [Am, Dm] = null === xm ? (0, fm.i)(mm, Hm, this.page.dpr(), Um, dm) : [Math.max(1, Math.floor(mm * xm)), Math.max(1, Math.floor(Hm * xm))];
+        Am === this.size[0] && Dm === this.size[1] || (this.size = [Am, Dm], this.page.hostCall(void 0, (() => {
+          this.host.resize(this.id, Am, Dm)
         })), this.changed())
       }
-      drawAt(ww) {
-        this.drawScale = ww, null !== this.shownAt && this.resize(...this.shownAt)
+      drawAt(mm) {
+        this.drawScale = mm, null !== this.shownAt && this.resize(...this.shownAt)
       }
-      setMob(ww, dw, xw, sw) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.wdw(this.id, ww, dw, xw, sw))))
+      setMob(mm, Hm, Um, dm) {
+        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.fmm(this.id, mm, Hm, Um, dm))))
       }
-      setPet(ww, dw, xw, sw) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.Kdw(this.id, ww, dw, xw, sw))))
+      setPet(mm, Hm, Um, dm) {
+        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.Ymm(this.id, mm, Hm, Um, dm))))
       }
-      setPlayer(ww, dw, xw) {
-        return this.changedSinceFrame = !0, this.changed(), this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.Bww(this.id, ww, dw, xw))))
+      setPlayer(mm, Hm, Um) {
+        return this.changedSinceFrame = !0, this.changed(), this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.Vmm(this.id, mm, Hm, Um))))
       }
-      setCompanions(ww) {
-        var dw;
+      setCompanions(mm) {
+        var Hm;
         let {
-          pet: xw,
-          aura: sw
-        } = ww;
+          pet: Um,
+          aura: dm
+        } = mm;
         if (this.closed) return;
-        const Kw = null !== (dw = null === xw || void 0 === xw ? void 0 : xw.model) && void 0 !== dw ? dw : -1,
-          ow = new Float64Array(xw ? [xw.scale, ...xw.offset, xw.yawOffset, xw.bobAmplitude, xw.bobHz] : []),
-          vw = new Float64Array(sw ? [...sw.offset, ...sw.half] : []);
+        const xm = null !== (Hm = null === Um || void 0 === Um ? void 0 : Um.model) && void 0 !== Hm ? Hm : -1,
+          Am = new Float64Array(Um ? [Um.scale, ...Um.offset, Um.yawOffset, Um.bobAmplitude, Um.bobHz] : []),
+          Dm = new Float64Array(dm ? [...dm.offset, ...dm.half] : []);
         this.changed(), this.page.hostCall(void 0, (() => {
-          var ww, dw;
-          this.host.Xww(this.id, Kw, ow, null !== (ww = null === xw || void 0 === xw ? void 0 : xw.flyClip) && void 0 !== ww ? ww : "", null !== (dw = null === sw || void 0 === sw ? void 0 : sw.opts) && void 0 !== dw ? dw : "", vw)
+          var mm, Hm;
+          this.host.Emm(this.id, xm, Am, null !== (mm = null === Um || void 0 === Um ? void 0 : Um.flyClip) && void 0 !== mm ? mm : "", null !== (Hm = null === dm || void 0 === dm ? void 0 : dm.opts) && void 0 !== Hm ? Hm : "", Dm)
         }))
       }
-      setScene(ww) {
+      setScene(mm) {
         if (this.closed) return;
-        const dw = new Float64Array(ww ? [ww.scale, ...ww.offset, ww.yawOffset] : []);
+        const Hm = new Float64Array(mm ? [mm.scale, ...mm.offset, mm.yawOffset] : []);
         this.changed(), this.page.hostCall(void 0, (() => {
-          var xw;
-          this.host.odw(this.id, null !== (xw = null === ww || void 0 === ww ? void 0 : ww.model) && void 0 !== xw ? xw : -1, dw)
+          var Um;
+          this.host.imm(this.id, null !== (Um = null === mm || void 0 === mm ? void 0 : mm.model) && void 0 !== Um ? Um : -1, Hm)
         }))
       }
-      turn(ww) {
+      turn(mm) {
         this.closed || (this.changed(), this.page.hostCall(void 0, (() => {
-          this.host.turn(this.id, ww)
+          this.host.turn(this.id, mm)
         })))
       }
-      setNametag(ww, dw, xw) {
+      setNametag(mm, Hm, Um) {
         this.closed || (this.changed(), this.page.hostCall(void 0, (() => {
-          this.host.xdw(this.id, ww, dw, xw)
+          this.host.Gmm(this.id, mm, Hm, Um)
         })))
       }
-      setFigure(ww, dw, xw, sw) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.Lww(this.id, ww, dw, xw, sw))))
+      setFigure(mm, Hm, Um, dm) {
+        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.Wmm(this.id, mm, Hm, Um, dm))))
       }
       replay() {
         return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.replay(this.id))))
       }
       get orbit() {
         if (this.closed) return null;
-        const ww = this.page.hostCall(null, (() => this.host.orbit(this.id)));
-        return null === ww || ww.length < 3 ? null : {
-          alpha: ww[0],
-          beta: ww[1],
-          radius: ww[2]
+        const mm = this.page.hostCall(null, (() => this.host.orbit(this.id)));
+        return null === mm || mm.length < 3 ? null : {
+          alpha: mm[0],
+          beta: mm[1],
+          radius: mm[2]
         }
       }
-      setOrbit(ww) {
+      setOrbit(mm) {
         let {
-          alpha: dw,
-          beta: xw,
-          radius: sw
-        } = ww;
+          alpha: Hm,
+          beta: Um,
+          radius: dm
+        } = mm;
         this.closed || (this.changed(), this.page.hostCall(void 0, (() => {
-          this.host.sdw(this.id, dw, xw, sw)
+          this.host.wmm(this.id, Hm, Um, dm)
         })))
       }
       get skipsFrames() {
@@ -602,29 +602,29 @@ export const modules = {
       get loading() {
         return (this.page.modelsUnavailable ? 0 : this.models.asking + this.models.unanswered) > 0 || this.images.waiting > 0 || this.images.inFlight > 0
       }
-      setParked(ww) {
-        this.closed || ww === this.parked || (this.parked = ww, ww ? (this.resolveShown(), this.isSettled || this.startRestage()) : (this.endRestage(), this.stirIfStill(), this.page.wake()))
+      setParked(mm) {
+        this.closed || mm === this.parked || (this.parked = mm, mm ? (this.resolveShown(), this.isSettled || this.startRestage()) : (this.endRestage(), this.stirIfStill(), this.page.wake()))
       }
-      setStill(ww) {
-        this.closed || ww === this.still || (this.still = ww, ww || this.page.wake())
+      setStill(mm) {
+        this.closed || mm === this.still || (this.still = mm, mm || this.page.wake())
       }
       stirIfStill() {
         this.still && !this.closed && (this.quiet = 0, this.shownWhole = !1, this.unshownMs = 0, this.page.wake())
       }
       untilSettled() {
-        return this.closed || this.page.isStopped ? Promise.resolve() : (this.stirIfStill(), this.quiet = 0, new Promise((ww => {
-          this.settled.push(ww)
+        return this.closed || this.page.isStopped ? Promise.resolve() : (this.stirIfStill(), this.quiet = 0, new Promise((mm => {
+          this.settled.push(mm)
         })))
       }
       untilShown() {
-        return this.closed || this.page.isStopped || this.parked || this.holdsPicture ? Promise.resolve() : new Promise((ww => {
-          this.shownWaits.push(ww), this.page.wake()
+        return this.closed || this.page.isStopped || this.parked || this.holdsPicture ? Promise.resolve() : new Promise((mm => {
+          this.shownWaits.push(mm), this.page.wake()
         }))
       }
       get lastShown() {
         if (!this.holdsPicture) return null;
-        const ww = this.models.lacksModel || this.page.modelsUnavailable && this.models.asking > 0;
-        return !this.shownWhole || this.images.lacksImage || ww ? "capped" : "whole"
+        const mm = this.models.lacksModel || this.page.modelsUnavailable && this.models.asking > 0;
+        return !this.shownWhole || this.images.lacksImage || mm ? "capped" : "whole"
       }
       drawWaitState() {
         return {
@@ -647,7 +647,7 @@ export const modules = {
         }
       }
       packChanged() {
-        this.changed(), this.quiet = 0, this.models.refresh(), (0, jw.g)(this.images)
+        this.changed(), this.quiet = 0, this.models.refresh(), (0, zm.i)(this.images)
       }
       changed() {
         this.shownWhole = !1, this.unshownMs = 0, this.restageIfParked(), this.stirIfStill()
@@ -656,42 +656,42 @@ export const modules = {
         this.parked && !this.closed && (this.quiet = 0, this.startRestage())
       }
       startRestage() {
-        this.restaging = !0, this.restageStart = performance.now(), this.restageHold ??= (0, Tw.n)(), this.page.wake()
+        this.restaging = !0, this.restageStart = performance.now(), this.restageHold ??= (0, jm.y)(), this.page.wake()
       }
       endRestage() {
-        var ww;
-        this.restaging = !1, null === (ww = this.restageHold) || void 0 === ww || ww.call(this), this.restageHold = null
+        var mm;
+        this.restaging = !1, null === (mm = this.restageHold) || void 0 === mm || mm.call(this), this.restageHold = null
       }
       feed() {
         this.models.drain(this.write);
-        for (const [ww, dw] of this.outcomes) {
-          const xw = dw === Od ? [] : [dw === Wd ? ww : (ww | Uw.e) >>> 0];
-          this.models.taken(ww, xw)
+        for (const [mm, Hm] of this.outcomes) {
+          const Um = Hm === BH ? [] : [Hm === PH ? mm : (mm | Zm.g) >>> 0];
+          this.models.taken(mm, Um)
         }
         this.outcomes.length = 0, this.images.drain(this.write)
       }
-      collect(ww) {
-        let dw = !1;
-        if (ww) {
-          const ww = this.host.Sdw(this.id);
-          for (const dw of ww) this.models.request(dw);
-          const xw = this.host.Odw(this.id);
-          xw.length > 0 && this.images.onEvent(xw), dw = ww.length > 0 || xw.length > 0
+      collect(mm) {
+        let Hm = !1;
+        if (mm) {
+          const mm = this.host.UHm(this.id);
+          for (const Hm of mm) this.models.request(Hm);
+          const Um = this.host.HHm(this.id);
+          Um.length > 0 && this.images.onEvent(Um), Hm = mm.length > 0 || Um.length > 0
         }
         this.changedSinceFrame = !1;
-        const xw = dw || this.loading;
-        this.quiet = xw ? 0 : this.quiet + 1;
-        const sw = performance.now(),
-          Kw = null === this.collectedAt ? 0 : Math.min(Math.max(sw - this.collectedAt, 0), 100);
-        if (this.collectedAt = sw, xw) this.shownWhole = !1, this.unshownMs = 0, this.loadUnseen = !0;
+        const Um = Hm || this.loading;
+        this.quiet = Um ? 0 : this.quiet + 1;
+        const dm = performance.now(),
+          xm = null === this.collectedAt ? 0 : Math.min(Math.max(dm - this.collectedAt, 0), 100);
+        if (this.collectedAt = dm, Um) this.shownWhole = !1, this.unshownMs = 0, this.loadUnseen = !0;
         else if (this.page.lastFrameShown && this.loadUnseen) this.loadUnseen = !1;
         else if (this.page.lastFrameShown) {
-          var ow;
-          this.shownWhole = !0, this.unshownMs = 0, null === (ow = this.debugWatch) || void 0 === ow || ow.shown(sw)
+          var Am;
+          this.shownWhole = !0, this.unshownMs = 0, null === (Am = this.debugWatch) || void 0 === Am || Am.shown(dm)
         } else {
-          var vw;
+          var Dm;
           if (this.shownWhole = !1, this.page.lastFrameDrew)
-            if (this.unshownMs += Kw, this.unshownMs >= 1e4) null === (vw = this.debugWatch) || void 0 === vw || vw.held(sw)
+            if (this.unshownMs += xm, this.unshownMs >= 1e4) null === (Dm = this.debugWatch) || void 0 === Dm || Dm.held(dm)
         }
         this.quiet >= 3 ? (this.endRestage(), this.resolveSettled(), this.holdsPicture && this.resolveShown()) : this.restaging && performance.now() - this.restageStart > 1e4 && this.endRestage()
       }
@@ -701,560 +701,560 @@ export const modules = {
       abandon() {
         this.endRestage(), this.resolveSettled(), this.resolveShown()
       }
-      dispose(ww) {
-        var dw;
+      dispose(mm) {
+        var Hm;
         this.page.hostCall(void 0, (() => {
-          const dw = this.host.close(this.id);
-          dw.length > 0 && this.images.onEvent(dw), this.page.isBroken || ww.BX(this.id)
-        })), this.images.dispose(), this.canvas.remove(), null === (dw = this.debugWatch) || void 0 === dw || dw.close()
+          const Hm = this.host.close(this.id);
+          Hm.length > 0 && this.images.onEvent(Hm), this.page.isBroken || mm.wG(this.id)
+        })), this.images.dispose(), this.canvas.remove(), null === (Hm = this.debugWatch) || void 0 === Hm || Hm.close()
       }
       resolveSettled() {
-        this.settled = cd(this.settled)
+        this.settled = IH(this.settled)
       }
       resolveShown() {
-        this.shownWaits = cd(this.shownWaits)
+        this.shownWaits = IH(this.shownWaits)
       }
     }
 
-    function cd(ww) {
-      for (const dw of ww) dw();
+    function IH(mm) {
+      for (const Hm of mm) Hm();
       return []
     }
-    class Md {
-      constructor(ww) {
-        this.deps = ww, this.module = null, this.host = null, this.opening = null, this.pageCanvas = null, this.samples = 1, this.binding = null, this.sessionEnds = 0, this.lastEndReturned = !0, this.previews = new Map, this.lastFrameDrew = !0, this.lastFrameShown = !0, this.nextId = 1, this.frameId = null, this.expireTimer = null, this.stopped = !1, this.refused = !1, this.stopCause = null, this.noHostWhy = gw, this.loggedErrors = new Set, this.modelsListener = {
-          onUnavailable: ww => {
-            this.modelsFailed(ww)
+    class NH {
+      constructor(mm) {
+        this.deps = mm, this.module = null, this.host = null, this.opening = null, this.pageCanvas = null, this.samples = 1, this.binding = null, this.sessionEnds = 0, this.lastEndReturned = !0, this.previews = new Map, this.lastFrameDrew = !0, this.lastFrameShown = !0, this.nextId = 1, this.frameId = null, this.expireTimer = null, this.stopped = !1, this.refused = !1, this.stopCause = null, this.noHostWhy = im, this.loggedErrors = new Set, this.modelsListener = {
+          onUnavailable: mm => {
+            this.modelsFailed(mm)
           },
-          onWorkerLost: ww => {
-            this.loggedErrors.has("modelWorker") || (this.loggedErrors.add("modelWorker"), console.warn(`${Bw} a model worker was lost: ${ww}`))
+          onWorkerLost: mm => {
+            this.loggedErrors.has("modelWorker") || (this.loggedErrors.add("modelWorker"), console.warn(`${wm} a model worker was lost: ${mm}`))
           },
           onModuleRetry: () => {}
-        }, this.modelsRestarted = !1, this.costs = [], this.models = null, this.unavailable = !1, this.animations = null, this.animationTable = null, this.moduleLoad = null, this.prefetched = !1, this.prefetchedFiles = new Map, this.shaderPackCall = null, this.idleListeners = new Set, this.KD = {
-          setShaderPack: (ww, dw, xw, sw, Kw) => this.takeShaderPack((ow => ow.Pww(ww, dw, xw, sw, Kw))),
-          setShaderPackPreset: (ww, dw) => this.takeShaderPack((xw => xw.Dp(ww, dw)))
-        }, this.frame = ww => {
+        }, this.modelsRestarted = !1, this.costs = [], this.models = null, this.unavailable = !1, this.animations = null, this.animationTable = null, this.moduleLoad = null, this.prefetched = !1, this.prefetchedFiles = new Map, this.shaderPackCall = null, this.idleListeners = new Set, this.ya = {
+          setShaderPack: (mm, Hm, Um, dm, xm) => this.takeShaderPack((Am => Am.lmm(mm, Hm, Um, dm, xm))),
+          setShaderPackPreset: (mm, Hm) => this.takeShaderPack((Um => Um.JC(mm, Hm)))
+        }, this.frame = mm => {
           this.frameId = null;
-          const dw = this.host;
-          if (!(null === dw || 0 === this.previews.size || this.settleIfBroken() || this.stopped || this.allSkipFrames))
-            if (this.deps.frameDue(ww)) try {
-              this.drawFrame(dw, ww)
-            } catch (xw) {
-              this.stopIfBroken(xw) || this.stop(`their frame threw: ${(0,Gw.l)(xw)}`), console.warn(`${Bw} the previews stopped: their frame threw`, xw)
+          const Hm = this.host;
+          if (!(null === Hm || 0 === this.previews.size || this.settleIfBroken() || this.stopped || this.allSkipFrames))
+            if (this.deps.frameDue(mm)) try {
+              this.drawFrame(Hm, mm)
+            } catch (Um) {
+              this.stopIfBroken(Um) || this.stop(`their frame threw: ${(0,Wm.g)(Um)}`), console.warn(`${wm} the previews stopped: their frame threw`, Um)
             } else this.startFrames()
-        }, ww.pack.onChange((() => {
+        }, mm.pack.onChange((() => {
           this.packChanged()
-        })), ww.game.onGameChange((() => {
+        })), mm.game.onGameChange((() => {
           this.tellInGame(), this.stirStill()
         })), "undefined" !== typeof document && document.addEventListener("visibilitychange", (() => {
           "visible" === document.visibilityState && this.stirStill()
         }))
       }
       stirStill() {
-        for (const ww of this.previews.values()) ww.stirIfStill()
+        for (const mm of this.previews.values()) mm.stirIfStill()
       }
       packChanged() {
         if (!this.stopped)
-          for (const ww of this.previews.values()) ww.packChanged()
+          for (const mm of this.previews.values()) mm.packChanged()
       }
       dpr() {
         return this.deps.dpr()
       }
       get sessionBound() {
-        var ww, dw;
-        return null !== (ww = null === (dw = this.host) || void 0 === dw ? void 0 : dw.attached()) && void 0 !== ww && ww
+        var mm, Hm;
+        return null !== (mm = null === (Hm = this.host) || void 0 === Hm ? void 0 : Hm.attached()) && void 0 !== mm && mm
       }
       get open() {
         return this.previews.size
       }
       get frameCostMs() {
-        return 0 === this.costs.length ? 0 : this.costs.reduce(((ww, dw) => ww + dw), 0) / this.costs.length
+        return 0 === this.costs.length ? 0 : this.costs.reduce(((mm, Hm) => mm + Hm), 0) / this.costs.length
       }
-      async bindSession(ww, dw, xw) {
-        const sw = this.binding,
-          Kw = this.sessionEnds;
+      async bindSession(mm, Hm, Um) {
+        const dm = this.binding,
+          xm = this.sessionEnds;
         try {
-          const ow = this.hostOf(ww);
-          if (!ow.Gww()) {
-            const dw = (0, Qw.f)().sampleCount,
-              vw = await xw(dw);
-            if (this.sessionEnds !== Kw) return this.keepRendererOfEndedSession(ww, ow, vw, dw, sw), dw;
-            if (!ow.Iww(vw)) throw new Error("the page has a renderer already");
-            (0, qw.y)(performance.now()), this.samples = dw, (0, Xw.e)(dw), (0, zw.j)((0, Ew.q)(ww))
+          const Am = this.hostOf(mm);
+          if (!Am.rmm()) {
+            const Hm = (0, gm.f)().sampleCount,
+              Dm = await Um(Hm);
+            if (this.sessionEnds !== xm) return this.keepRendererOfEndedSession(mm, Am, Dm, Hm, dm), Hm;
+            if (!Am.kmm(Dm)) throw new Error("the page has a renderer already");
+            (0, um.G)(performance.now()), this.samples = Hm, (0, Gm.e)(Hm), (0, Em.i)((0, qm.C)(mm))
           }
-          if (!ow.attach(dw)) throw new Error("the page's renderer is lent to another session");
+          if (!Am.attach(Hm)) throw new Error("the page's renderer is lent to another session");
           return this.samples
         } finally {
-          this.binding === sw && this.endBinding()
+          this.binding === dm && this.endBinding()
         }
       }
-      keepRendererOfEndedSession(ww, dw, xw, sw, Kw) {
-        if (!this.lastEndReturned || null !== this.binding && this.binding !== Kw) try {
-          xw.free()
-        } catch (ow) {
-          console.warn(`${Bw} an ended session's renderer didn't free`, ow)
-        } else dw.Iww(xw) && ((0, qw.y)(performance.now()), this.samples = sw, (0, Xw.e)(sw), (0, zw.j)(this.registryOf(ww)))
+      keepRendererOfEndedSession(mm, Hm, Um, dm, xm) {
+        if (!this.lastEndReturned || null !== this.binding && this.binding !== xm) try {
+          Um.free()
+        } catch (Am) {
+          console.warn(`${wm} an ended session's renderer didn't free`, Am)
+        } else Hm.kmm(Um) && ((0, um.G)(performance.now()), this.samples = dm, (0, Gm.e)(dm), (0, Em.i)(this.registryOf(mm)))
       }
       async beginSession() {
-        var ww;
-        let dw = () => {};
-        const xw = new Promise((ww => {
-          dw = ww
+        var mm;
+        let Hm = () => {};
+        const Um = new Promise((mm => {
+          Hm = mm
         }));
         this.binding = {
-          done: xw,
-          release: dw
-        }, await (null === (ww = this.opening) || void 0 === ww ? void 0 : ww.catch((() => null)));
-        const sw = this.pageCanvas;
-        return this.pageCanvas = null, sw
+          done: Um,
+          release: Hm
+        }, await (null === (mm = this.opening) || void 0 === mm ? void 0 : mm.catch((() => null)));
+        const dm = this.pageCanvas;
+        return this.pageCanvas = null, dm
       }
-      endSession(ww) {
-        var dw, xw;
-        if (this.stirStill(), this.sessionEnds++, this.lastEndReturned = ww, this.endBinding(), ww) {
+      endSession(mm) {
+        var Hm, Um;
+        if (this.stirStill(), this.sessionEnds++, this.lastEndReturned = mm, this.endBinding(), mm) {
           try {
-            var sw;
-            null === (sw = this.host) || void 0 === sw || sw.detach()
-          } catch (Kw) {
-            return void console.warn(`${Bw} the session's core kept the page's renderer`, Kw)
-          }!0 === (null === (dw = this.host) || void 0 === dw ? void 0 : dw.attached()) && console.warn(`${Bw} the session's core kept the page's renderer: it ended inside its frame`), null !== this.module && !0 === (null === (xw = this.host) || void 0 === xw ? void 0 : xw.Gww()) && (0, zw.j)(this.registryOf(this.module))
+            var dm;
+            null === (dm = this.host) || void 0 === dm || dm.detach()
+          } catch (xm) {
+            return void console.warn(`${wm} the session's core kept the page's renderer`, xm)
+          }!0 === (null === (Hm = this.host) || void 0 === Hm ? void 0 : Hm.attached()) && console.warn(`${wm} the session's core kept the page's renderer: it ended inside its frame`), null !== this.module && !0 === (null === (Um = this.host) || void 0 === Um ? void 0 : Um.rmm()) && (0, Em.i)(this.registryOf(this.module))
         }
       }
       canDropInstance() {
         return 0 === this.previews.size && null === this.binding && null === this.opening && !this.stopped
       }
-      onIdle(ww) {
-        return this.idleListeners.add(ww), this.noteIdle(), () => {
-          this.idleListeners.delete(ww)
+      onIdle(mm) {
+        return this.idleListeners.add(mm), this.noteIdle(), () => {
+          this.idleListeners.delete(mm)
         }
       }
       noteIdle() {
         if (0 === this.idleListeners.size || !this.canDropInstance() && !this.isStopped) return;
-        const ww = [...this.idleListeners];
+        const mm = [...this.idleListeners];
         this.idleListeners.clear();
-        for (const xw of ww) try {
-          xw()
-        } catch (dw) {
-          console.warn(`${Bw} a wait for the previews to close threw`, dw)
+        for (const Um of mm) try {
+          Um()
+        } catch (Hm) {
+          console.warn(`${wm} a wait for the previews to close threw`, Hm)
         }
       }
       dropInstance() {
         if (!this.canDropInstance() || this.sessionBound) return !1;
-        const ww = this.host;
-        this.host = null, this.module = null, this.moduleLoad = null, this.animations = null, this.pageCanvas = null, null !== this.frameId && (this.deps.cancelFrame(this.frameId), this.frameId = null), (0, zw.j)(null);
+        const mm = this.host;
+        this.host = null, this.module = null, this.moduleLoad = null, this.animations = null, this.pageCanvas = null, null !== this.frameId && (this.deps.cancelFrame(this.frameId), this.frameId = null), (0, Em.i)(null);
         try {
-          null === ww || void 0 === ww || ww.free()
-        } catch (dw) {
-          console.warn(`${Bw} the previews' host didn't free as the core recycled`, dw)
+          null === mm || void 0 === mm || mm.free()
+        } catch (Hm) {
+          console.warn(`${wm} the previews' host didn't free as the core recycled`, Hm)
         }
         return !0
       }
       endBinding() {
-        var ww;
-        null === (ww = this.binding) || void 0 === ww || ww.release(), this.binding = null, this.noteIdle()
+        var mm;
+        null === (mm = this.binding) || void 0 === mm || mm.release(), this.binding = null, this.noteIdle()
       }
-      async openPreview(ww, dw, xw, sw) {
-        const Kw = await this.renderingHost(),
-          ow = this.module;
-        if (null === Kw || null === ow) throw new Error(`this page can't draw previews: ${this.noHostWhy}`);
-        if (this.animations ??= this.loadAnimations(Kw), this.deps.pack.wanted(), this.isStopped) throw new Error(`the previews stopped: ${this.whyStopped}`);
+      async openPreview(mm, Hm, Um, dm) {
+        const xm = await this.renderingHost(),
+          Am = this.module;
+        if (null === xm || null === Am) throw new Error(`this page can't draw previews: ${this.noHostWhy}`);
+        if (this.animations ??= this.loadAnimations(xm), this.deps.pack.wanted(), this.isStopped) throw new Error(`the previews stopped: ${this.whyStopped}`);
         this.guarded((() => {
-          this.deps.provideBuiltInAnimationPack(ow)
+          this.deps.provideBuiltInAnimationPack(Am)
         }));
-        const vw = this.nextId++,
-          Ow = this.deps.createCanvas(),
-          [Ww, Sw] = (0, Zw.j)(dw, xw, this.deps.dpr(), sw);
-        Ow.width = Ww, Ow.height = Sw;
-        const Cw = !!(0, bw.m)("preview") && ((0, mw.f)().previewNotes = "1", !0);
-        if (!this.guarded((() => (ow.VZ(vw, Ow), Kw.open(vw, Ww, Sw, ww))))) throw this.hostCall(void 0, (() => {
-          ow.BX(vw)
+        const Dm = this.nextId++,
+          Bm = this.deps.createCanvas(),
+          [Pm, Lm] = (0, fm.i)(Hm, Um, this.deps.dpr(), dm);
+        Bm.width = Pm, Bm.height = Lm;
+        const Fm = !!(0, bm.q)("preview") && ((0, am.c)().previewNotes = "1", !0);
+        if (!this.guarded((() => (Am.uG(Dm, Bm), xm.open(Dm, Pm, Lm, mm))))) throw this.hostCall(void 0, (() => {
+          Am.wG(Dm)
         })), new Error("the page's renderer is lent to a session that is running");
         this.restartModelsIfFailed();
-        const Hw = new td(this, Kw, vw, Ow, [Ww, Sw], this.deps);
-        return Cw && (Hw.debugWatch = function(ww, dw, xw, sw, Kw) {
-          return Kw.catch((() => null)).then((Kw => {
-            (0, bw.h)("preview", function(ww, dw, xw, sw, Kw) {
-              const ow = null === Kw ? "unknown" : function(ww) {
-                  return !0 === ww ? "on" : !1 === ww ? "off" : "default"
-                }(Kw.lifeformFold),
-                vw = null === Kw ? "unknown" : !0 === Kw.iosWebKit15 ? "yes" : "no";
-              return `open ${ww} framing ${dw} ${xw[0]}x${xw[1]} backend ${null!==sw&&void 0!==sw?sw:"none"} lifeformFold ${ow} iosWebKit15 ${vw}`
-            }(ww, dw, xw, sw, Kw))
-          })), new Mw(ww, performance.now())
-        }(vw, ww, [Ww, Sw], (0, qw.P)(), this.deps.openExtras())), this.previews.set(vw, Hw), this.startFrames(), Hw
+        const hm = new lH(this, xm, Dm, Bm, [Pm, Lm], this.deps);
+        return Fm && (hm.debugWatch = function(mm, Hm, Um, dm, xm) {
+          return xm.catch((() => null)).then((xm => {
+            (0, bm.j)("preview", function(mm, Hm, Um, dm, xm) {
+              const Am = null === xm ? "unknown" : function(mm) {
+                  return !0 === mm ? "on" : !1 === mm ? "off" : "default"
+                }(xm.lifeformFold),
+                Dm = null === xm ? "unknown" : !0 === xm.iosWebKit15 ? "yes" : "no";
+              return `open ${mm} framing ${Hm} ${Um[0]}x${Um[1]} backend ${null!==dm&&void 0!==dm?dm:"none"} lifeformFold ${Am} iosWebKit15 ${Dm}`
+            }(mm, Hm, Um, dm, xm))
+          })), new Im(mm, performance.now())
+        }(Dm, mm, [Pm, Lm], (0, um.T)(), this.deps.openExtras())), this.previews.set(Dm, hm), this.startFrames(), hm
       }
-      prefetch(ww) {
+      prefetch(mm) {
         if (this.prefetched || !this.mayPrefetch) return;
         this.prefetched = !0;
-        (null === this.module ? this.loadModule(ww) : Promise.resolve(this.module)).then((async dw => {
-          null !== dw && (await (null === ww || void 0 === ww ? void 0 : ww("preview workers and files")), this.mayPrefetch && (this.startModels(), this.fetchAnimationTable().catch((() => {})), this.prefetchPlayerFiles()))
+        (null === this.module ? this.loadModule(mm) : Promise.resolve(this.module)).then((async Hm => {
+          null !== Hm && (await (null === mm || void 0 === mm ? void 0 : mm("preview workers and files")), this.mayPrefetch && (this.startModels(), this.fetchAnimationTable().catch((() => {})), this.prefetchPlayerFiles()))
         }), (() => {}))
       }
-      modelFile(ww) {
-        return this.prefetchedOr(ww, this.deps.fetchModel)
+      modelFile(mm) {
+        return this.prefetchedOr(mm, this.deps.fetchModel)
       }
-      imageFile(ww) {
-        return this.prefetchedOr(ww, sw.C)
+      imageFile(mm) {
+        return this.prefetchedOr(mm, dm.J)
       }
-      prefetchedOr(ww, dw) {
-        const xw = this.prefetchedFiles.get(ww);
-        return void 0 === xw ? dw(ww) : xw.catch((() => dw(ww)))
+      prefetchedOr(mm, Hm) {
+        const Um = this.prefetchedFiles.get(mm);
+        return void 0 === Um ? Hm(mm) : Um.catch((() => Hm(mm)))
       }
       async prefetchPlayerFiles() {
-        const ww = this.deps.playerFile().then((ww => this.deps.files.url(ww))),
-          dw = await Promise.all([ww, this.deps.images.lifeformAtlasUrl(jw.b)]).catch((() => null));
-        if (null === dw) return;
-        const [xw, sw] = dw, Kw = (ww, dw) => {
-          if (null === ww) return;
-          const xw = dw(ww);
-          this.prefetchedFiles.set(ww, xw), xw.catch((() => {
-            this.prefetchedFiles.delete(ww)
+        const mm = this.deps.playerFile().then((mm => this.deps.files.url(mm))),
+          Hm = await Promise.all([mm, this.deps.images.lifeformAtlasUrl(zm.d)]).catch((() => null));
+        if (null === Hm) return;
+        const [Um, dm] = Hm, xm = (mm, Hm) => {
+          if (null === mm) return;
+          const Um = Hm(mm);
+          this.prefetchedFiles.set(mm, Um), Um.catch((() => {
+            this.prefetchedFiles.delete(mm)
           }))
         };
-        Kw(xw, (ww => this.modelFile(ww))), Kw(sw, (ww => this.imageFile(ww)))
+        xm(Um, (mm => this.modelFile(mm))), xm(dm, (mm => this.imageFile(mm)))
       }
-      loadModule(ww) {
-        return this.moduleLoad ??= this.deps.loadModule(ww).then((ww => (null === ww && (this.moduleLoad = null), ww)), (ww => {
-          throw this.moduleLoad = null, ww
+      loadModule(mm) {
+        return this.moduleLoad ??= this.deps.loadModule(mm).then((mm => (null === mm && (this.moduleLoad = null), mm)), (mm => {
+          throw this.moduleLoad = null, mm
         })), this.moduleLoad
       }
       fetchAnimationTable() {
-        return this.animationTable ??= this.deps.fetchAnimations().catch((ww => {
-          throw this.animationTable = null, ww
+        return this.animationTable ??= this.deps.fetchAnimations().catch((mm => {
+          throw this.animationTable = null, mm
         })), this.animationTable
       }
       get modelsUnavailable() {
         return this.unavailable
       }
       startModels() {
-        this.models ??= this.deps.startModels(this.modelsListener).catch((ww => (this.modelsFailed(ww), () => new Promise((() => {})))))
+        this.models ??= this.deps.startModels(this.modelsListener).catch((mm => (this.modelsFailed(mm), () => new Promise((() => {})))))
       }
-      buildModel(ww, dw) {
-        return this.startModels(), this.models.then((xw => xw(ww, dw))).then((ww => this.unavailable ? new Promise((() => {})) : ww))
+      buildModel(mm, Hm) {
+        return this.startModels(), this.models.then((Um => Um(mm, Hm))).then((mm => this.unavailable ? new Promise((() => {})) : mm))
       }
       restartModelsIfFailed() {
-        const ww = [...this.previews.values()].some((ww => !ww.idleParked));
-        !this.unavailable || this.modelsRestarted || ww || (this.modelsRestarted = !0, this.models = null, this.unavailable = !1, this.startModels())
+        const mm = [...this.previews.values()].some((mm => !mm.idleParked));
+        !this.unavailable || this.modelsRestarted || mm || (this.modelsRestarted = !0, this.models = null, this.unavailable = !1, this.startModels())
       }
-      modelsFailed(ww) {
-        this.unavailable = !0, this.loggedErrors.has("models") || (this.loggedErrors.add("models"), console.warn(`${Bw} the model workers didn't start: models won't draw in the previews`, ww))
+      modelsFailed(mm) {
+        this.unavailable = !0, this.loggedErrors.has("models") || (this.loggedErrors.add("models"), console.warn(`${wm} the model workers didn't start: models won't draw in the previews`, mm))
       }
-      called(ww) {
-        return 0 !== ww && this.logError(ww, 0), ww
+      called(mm) {
+        return 0 !== mm && this.logError(mm, 0), mm
       }
-      closePreview(ww) {
-        this.previews.delete(ww.id), null !== this.module && ww.dispose(this.module), 0 === this.previews.size && null !== this.frameId && (this.deps.cancelFrame(this.frameId), this.frameId = null), this.expireClosedLater(), this.noteIdle()
+      closePreview(mm) {
+        this.previews.delete(mm.id), null !== this.module && mm.dispose(this.module), 0 === this.previews.size && null !== this.frameId && (this.deps.cancelFrame(this.frameId), this.frameId = null), this.expireClosedLater(), this.noteIdle()
       }
       expireClosedLater() {
         null !== this.expireTimer && (clearTimeout(this.expireTimer), this.expireTimer = null);
-        const ww = this.host;
-        if (null === ww || this.stopped) return;
-        let dw;
+        const mm = this.host;
+        if (null === mm || this.stopped) return;
+        let Hm;
         try {
-          dw = this.guarded((() => ww.lww(this.deps.now())))
+          Hm = this.guarded((() => mm.zmm(this.deps.now())))
         } catch {
           return
         }
-        dw >= 0 && (this.expireTimer = setTimeout((() => {
+        Hm >= 0 && (this.expireTimer = setTimeout((() => {
           this.expireTimer = null, this.expireClosedLater()
-        }), Math.ceil(dw) + 1))
+        }), Math.ceil(Hm) + 1))
       }
-      hostOf(ww) {
-        if (null !== this.module && this.module !== ww) throw new Error("a second renderer module on one page");
-        return this.module = ww, null === this.host && (this.host = this.guarded((() => new ww.HZ)), this.tellInGame(), this.handOverShaderPack()), this.host
+      hostOf(mm) {
+        if (null !== this.module && this.module !== mm) throw new Error("a second renderer module on one page");
+        return this.module = mm, null === this.host && (this.host = this.guarded((() => new mm.pG)), this.tellInGame(), this.handOverShaderPack()), this.host
       }
       tellInGame() {
         const {
-          host: ww
+          host: mm
         } = this;
-        null !== ww && this.outsideCall("the game's start or end", (() => {
-          ww.gww(this.deps.game.inGame())
+        null !== mm && this.outsideCall("the game's start or end", (() => {
+          mm.Omm(this.deps.game.inGame())
         }))
       }
-      takeShaderPack(ww) {
-        return this.shaderPackCall = ww, this.handOverShaderPack(), !0
+      takeShaderPack(mm) {
+        return this.shaderPackCall = mm, this.handOverShaderPack(), !0
       }
       handOverShaderPack() {
         const {
-          host: ww,
-          shaderPackCall: dw
+          host: mm,
+          shaderPackCall: Hm
         } = this;
-        null !== ww && null !== dw && (this.outsideCall("the shader pack's hand-over", (() => {
-          dw(ww) || console.warn(`${Bw} the host refused the shader pack: previews draw without it at home`)
+        null !== mm && null !== Hm && (this.outsideCall("the shader pack's hand-over", (() => {
+          Hm(mm) || console.warn(`${wm} the host refused the shader pack: previews draw without it at home`)
         })), this.stirStill())
       }
-      outsideCall(ww, dw) {
+      outsideCall(mm, Hm) {
         try {
-          this.hostCall(void 0, dw)
-        } catch (xw) {
-          this.stop(`${ww} threw: ${(0,Gw.l)(xw)}`), console.warn(`${Bw} the previews stopped: ${ww} threw`, xw)
+          this.hostCall(void 0, Hm)
+        } catch (Um) {
+          this.stop(`${mm} threw: ${(0,Wm.g)(Um)}`), console.warn(`${wm} the previews stopped: ${mm} threw`, Um)
         }
       }
-      async loadAnimations(ww) {
-        const dw = (0, Kw.moduleBuild)(null),
-          xw = this.module;
+      async loadAnimations(mm) {
+        const Hm = (0, xm.moduleBuild)(null),
+          Um = this.module;
         try {
-          dw.wasm = null === xw ? dw.wasm : this.hostCall(dw.wasm, (() => xw.bm()))
+          Hm.wasm = null === Um ? Hm.wasm : this.hostCall(Hm.wasm, (() => Um.Ha()))
         } catch {}
-        let sw, ow;
+        let dm, Am;
         try {
-          sw = await this.fetchAnimationTable()
-        } catch (vw) {
+          dm = await this.fetchAnimationTable()
+        } catch (Dm) {
           return void this.deps.onAnimationsFailed({
             stage: "fetch",
-            error: vw
-          }, dw)
+            error: Dm
+          }, Hm)
         }
         if (!this.settleIfBroken()) {
           try {
-            ow = ww.Zww(sw)
-          } catch (vw) {
-            if (this.stopIfBroken(vw)) return;
+            Am = mm.ymm(dm)
+          } catch (Dm) {
+            if (this.stopIfBroken(Dm)) return;
             return void this.deps.onAnimationsFailed({
               stage: "decode",
-              error: vw
-            }, dw)
+              error: Dm
+            }, Hm)
           }
-          ow || this.deps.onAnimationsFailed({
+          Am || this.deps.onAnimationsFailed({
             stage: "decode",
             error: null
-          }, dw)
+          }, Hm)
         }
       }
       async renderingHost() {
-        var ww;
-        if (null !== this.binding && await this.binding.done, this.settleIfBroken()) return this.noHostWhy = null !== (ww = this.whyStopped) && void 0 !== ww ? ww : Lw, null;
-        const dw = this.host;
-        return null !== dw && this.guarded((() => dw.Gww())) ? dw : (this.opening ??= this.openAtHome().finally((() => {
+        var mm;
+        if (null !== this.binding && await this.binding.done, this.settleIfBroken()) return this.noHostWhy = null !== (mm = this.whyStopped) && void 0 !== mm ? mm : Ym, null;
+        const Hm = this.host;
+        return null !== Hm && this.guarded((() => Hm.rmm())) ? Hm : (this.opening ??= this.openAtHome().finally((() => {
           this.opening = null, this.noteIdle()
         })), this.opening)
       }
       async openAtHome() {
-        var ww;
-        const dw = null !== (ww = this.module) && void 0 !== ww ? ww : await this.loadModule();
-        if (null === dw) return this.noHostWhy = Dd, null;
-        const xw = this.hostOf(dw),
-          sw = () => this.guarded((() => xw.Gww()));
-        if (sw()) return xw;
-        const Kw = (0, qw.T)();
-        if (null !== Kw || (0, qw.f)()) return this.noHostWhy = null !== Kw ? `its renderer was lost at home: ${Kw.why}` : "it is reloading", null;
-        const ow = this.deps.createCanvas();
-        ow.width = 1, ow.height = 1, this.deps.onPageCanvas(ow);
-        const vw = await this.deps.openExtras();
-        var Ow;
-        if (this.settleIfBroken()) return this.noHostWhy = null !== (Ow = this.whyStopped) && void 0 !== Ow ? Ow : Lw, null;
-        const Ww = (0, Qw.f)().sampleCount;
-        let Sw;
+        var mm;
+        const Hm = null !== (mm = this.module) && void 0 !== mm ? mm : await this.loadModule();
+        if (null === Hm) return this.noHostWhy = kH, null;
+        const Um = this.hostOf(Hm),
+          dm = () => this.guarded((() => Um.rmm()));
+        if (dm()) return Um;
+        const xm = (0, um.V)();
+        if (null !== xm || (0, um.g)()) return this.noHostWhy = null !== xm ? `its renderer was lost at home: ${xm.why}` : "it is reloading", null;
+        const Am = this.deps.createCanvas();
+        Am.width = 1, Am.height = 1, this.deps.onPageCanvas(Am);
+        const Dm = await this.deps.openExtras();
+        var Bm;
+        if (this.settleIfBroken()) return this.noHostWhy = null !== (Bm = this.whyStopped) && void 0 !== Bm ? Bm : Ym, null;
+        const Pm = (0, gm.f)().sampleCount;
+        let Lm;
         try {
-          Sw = await (0, Ew.A)(dw, "previewRenderer", ow, Ww, ew.b, vw)
-        } catch (Cw) {
-          throw (0, Ew.y)(Cw) ? await this.deps.onRenderFailed("start_failed", Cw) : Cw instanceof Aw.e && this.stopForTrap(Cw), Cw
+          Lm = await (0, qm.Q)(Hm, "previewRenderer", Am, Pm, Vm.b, Dm)
+        } catch (Fm) {
+          throw (0, qm.M)(Fm) ? await this.deps.onRenderFailed("start_failed", Fm) : Fm instanceof om.d && this.stopForTrap(Fm), Fm
         }
-        return this.guarded((() => xw.Iww(Sw))) ? ((0, qw.y)(performance.now()), this.samples = Ww, (0, Xw.e)(Ww), this.pageCanvas = ow, (0, zw.j)(this.registryOf(dw)), xw) : sw() ? xw : (this.noHostWhy = "its host refused the renderer it opened", null)
+        return this.guarded((() => Um.kmm(Lm))) ? ((0, um.G)(performance.now()), this.samples = Pm, (0, Gm.e)(Pm), this.pageCanvas = Am, (0, Em.i)(this.registryOf(Hm)), Um) : dm() ? Um : (this.noHostWhy = "its host refused the renderer it opened", null)
       }
       wake() {
         this.startFrames()
       }
       get allSkipFrames() {
-        for (const ww of this.previews.values())
-          if (!ww.skipsFrames) return !1;
+        for (const mm of this.previews.values())
+          if (!mm.skipsFrames) return !1;
         return !0
       }
       startFrames() {
         null !== this.frameId || this.isStopped || (this.frameId = this.deps.requestFrame(this.frame))
       }
-      drawFrame(ww, dw) {
-        for (const Ow of this.previews.values()) Ow.feed();
+      drawFrame(mm, Hm) {
+        for (const Bm of this.previews.values()) Bm.feed();
         if (this.stopped) return;
-        this.module.nB(this.deps.heldLow()), Rw.d.beforeFrame(this.module, dw, "home");
-        const xw = this.deps.now(),
-          sw = ww.frame(dw);
-        (0, pw.c)(this.module);
-        const Kw = this.deps.now() - xw + ww.rww();
-        this.costs.push(Kw), this.costs.length > 120 && this.costs.shift();
-        const ow = 0 !== (256 & sw),
-          vw = 255 & sw;
-        this.lastFrameDrew = 0 !== (512 & sw), this.lastFrameShown = this.lastFrameDrew && 0 === (1024 & sw);
-        for (const Ow of this.previews.values()) {
+        this.module.iG(this.deps.heldLow()), ym.c.beforeFrame(this.module, Hm, "home");
+        const Um = this.deps.now(),
+          dm = mm.frame(Hm);
+        (0, tm.b)(this.module);
+        const xm = this.deps.now() - Um + mm.omm();
+        this.costs.push(xm), this.costs.length > 120 && this.costs.shift();
+        const Am = 0 !== (256 & dm),
+          Dm = 255 & dm;
+        this.lastFrameDrew = 0 !== (512 & dm), this.lastFrameShown = this.lastFrameDrew && 0 === (1024 & dm);
+        for (const Bm of this.previews.values()) {
           if (this.stopped) return;
-          Ow.collect(ow)
+          Bm.collect(Am)
         }
         if (!this.stopped) {
-          if (0 !== (512 & sw) && this.deps.onDrew(Kw), ow) {
-            const dw = ww.vdw();
-            for (let ww = 0; ww + 1 < dw.length; ww += 2) dw[ww] === yw.Y.RenderDeviceLost && (this.deps.onDeviceLost(), this.stirStill()), this.logError(dw[ww], dw[ww + 1])
+          if (0 !== (512 & dm) && this.deps.onDrew(xm), Am) {
+            const Hm = mm.mHm();
+            for (let mm = 0; mm + 1 < Hm.length; mm += 2) Hm[mm] === Qm.Q.RenderDeviceLost && (this.deps.onDeviceLost(), this.stirStill()), this.logError(Hm[mm], Hm[mm + 1])
           }
-          if (vw === Kd) {
-            const dw = ww.Rww(),
-              xw = dw[2] === yw.rd.PIPELINE_FAILED ? "pipeline_failed" : "lost";
-            return this.stop(`the renderer asked for a reload (${xw})`), void this.deps.onRenderFailed(xw, void 0, dw[1], dw[2] === yw.rd.RESTORE_LOST)
+          if (Dm === xH) {
+            const Hm = mm.emm(),
+              Um = Hm[2] === Qm.id.PIPELINE_FAILED ? "pipeline_failed" : "lost";
+            return this.stop(`the renderer asked for a reload (${Um})`), void this.deps.onRenderFailed(Um, void 0, Hm[1], Hm[2] === Qm.id.RESTORE_LOST)
           }
-          if (vw === od) return this.stop(`renderer error ${ww.kww()} (detail ${ww.Qww()})`), void this.deps.onFatal(ww.kww(), ww.Qww());
-          if (vw === vd) return this.stop("the page's renderer went with its session"), void console.warn(`${Bw} the previews stopped: the page's renderer went with its session`);
-          (0, nw.e)(dw), this.startFrames()
+          if (Dm === AH) return this.stop(`renderer error ${mm.Jmm()} (detail ${mm.Tmm()})`), void this.deps.onFatal(mm.Jmm(), mm.Tmm());
+          if (Dm === DH) return this.stop("the page's renderer went with its session"), void console.warn(`${wm} the previews stopped: the page's renderer went with its session`);
+          (0, Nm.e)(Hm), this.startFrames()
         }
       }
       get isStopped() {
         return this.stopped || this.isTrapped
       }
       get whyStopped() {
-        return null !== this.stopCause ? this.stopCause : this.isTrapped ? Lw : null
+        return null !== this.stopCause ? this.stopCause : this.isTrapped ? Ym : null
       }
       get mayPrefetch() {
-        return !this.isStopped && !(0, qw.f)() && null === (0, qw.T)()
+        return !this.isStopped && !(0, um.g)() && null === (0, um.V)()
       }
       get isTrapped() {
-        return null !== this.module && ((0, Aw.k)(this.module) || "failed" === (0, Cw.v)())
+        return null !== this.module && ((0, om.i)(this.module) || "failed" === (0, Fm.z)())
       }
       get isBroken() {
         return this.refused || this.isTrapped
       }
-      hostCall(ww, dw) {
-        if (this.settleIfBroken()) return ww;
+      hostCall(mm, Hm) {
+        if (this.settleIfBroken()) return mm;
         try {
-          return dw()
-        } catch (xw) {
-          if (this.stopIfBroken(xw)) return ww;
-          throw xw
+          return Hm()
+        } catch (Um) {
+          if (this.stopIfBroken(Um)) return mm;
+          throw Um
         }
       }
-      guarded(ww) {
+      guarded(mm) {
         if (this.settleIfBroken()) throw new Error(`the previews stopped: ${this.whyStopped}`);
         try {
-          return ww()
-        } catch (dw) {
-          throw this.stopIfBroken(dw), dw
+          return mm()
+        } catch (Hm) {
+          throw this.stopIfBroken(Hm), Hm
         }
       }
-      registryOf(ww) {
+      registryOf(mm) {
         return {
-          nZ: (dw, xw) => {
+          vG: (Hm, Um) => {
             this.hostCall(void 0, (() => {
-              ww.nZ(dw, xw)
+              mm.vG(Hm, Um)
             }))
           },
-          FX: dw => {
+          WG: Hm => {
             this.hostCall(void 0, (() => {
-              ww.FX(dw)
+              mm.WG(Hm)
             }))
           },
-          ...void 0 === ww.uZ ? {} : {
-            uZ: (dw, xw) => {
+          ...void 0 === mm.rG ? {} : {
+            rG: (Hm, Um) => {
               this.hostCall(void 0, (() => {
-                var sw;
-                null === (sw = ww.uZ) || void 0 === sw || sw.call(ww, dw, xw)
+                var dm;
+                null === (dm = mm.rG) || void 0 === dm || dm.call(mm, Hm, Um)
               }))
             }
           },
-          ...void 0 === ww.bZ ? {} : {
-            bZ: dw => {
+          ...void 0 === mm.QG ? {} : {
+            QG: Hm => {
               this.hostCall(void 0, (() => {
-                var xw;
-                null === (xw = ww.bZ) || void 0 === xw || xw.call(ww, dw)
+                var Um;
+                null === (Um = mm.QG) || void 0 === Um || Um.call(mm, Hm)
               }))
             }
           },
-          ...void 0 === ww.Ddw ? {} : {
-            Ddw: (dw, xw, sw, Kw) => {
+          ...void 0 === mm.DHm ? {} : {
+            DHm: (Hm, Um, dm, xm) => {
               this.hostCall(void 0, (() => {
-                var ow;
-                null === (ow = ww.Ddw) || void 0 === ow || ow.call(ww, dw, xw, sw, Kw)
+                var Am;
+                null === (Am = mm.DHm) || void 0 === Am || Am.call(mm, Hm, Um, dm, xm)
               }))
             }
           },
-          ...void 0 === ww.mdw ? {} : {
-            mdw: (dw, xw, sw, Kw) => {
+          ...void 0 === mm.AHm ? {} : {
+            AHm: (Hm, Um, dm, xm) => {
               this.hostCall(void 0, (() => {
-                var ow;
-                null === (ow = ww.mdw) || void 0 === ow || ow.call(ww, dw, xw, sw, Kw)
+                var Am;
+                null === (Am = mm.AHm) || void 0 === Am || Am.call(mm, Hm, Um, dm, xm)
               }))
             }
           }
         }
       }
       settleIfBroken() {
-        return !!this.isBroken && (this.stopped || (this.stop(Lw), (0, zw.j)(null)), !0)
+        return !!this.isBroken && (this.stopped || (this.stop(Ym), (0, Em.i)(null)), !0)
       }
-      stopIfBroken(ww) {
-        return (0, Ew.x)(ww) ? (this.refused = !0, this.stop(`WebKit refused their WebGPU call: ${(0,Gw.l)(ww)}`), (0, zw.j)(null), this.deps.onRenderFailed("frames_refused", ww), !0) : !(null === this.module || !(0, Aw.n)(this.module, ww)) && (this.stopForTrap(ww), !0)
+      stopIfBroken(mm) {
+        return (0, qm.I)(mm) ? (this.refused = !0, this.stop(`WebKit refused their WebGPU call: ${(0,Wm.g)(mm)}`), (0, Em.i)(null), this.deps.onRenderFailed("frames_refused", mm), !0) : !(null === this.module || !(0, om.j)(this.module, mm)) && (this.stopForTrap(mm), !0)
       }
-      stopForTrap(ww) {
-        this.stop(`their module trapped: ${(0,Gw.l)(ww)}`), (0, zw.j)(null), (0, Fw.b)("previews", ww)
+      stopForTrap(mm) {
+        this.stop(`their module trapped: ${(0,Wm.g)(mm)}`), (0, Em.i)(null), (0, Om.b)("previews", mm)
       }
-      stop(ww) {
-        this.stopped = !0, this.stopCause ??= ww;
-        for (const dw of this.previews.values()) dw.abandon();
+      stop(mm) {
+        this.stopped = !0, this.stopCause ??= mm;
+        for (const Hm of this.previews.values()) Hm.abandon();
         this.noteIdle()
       }
-      logError(ww, dw) {
-        const xw = `${ww}:${dw}`;
-        this.loggedErrors.has(xw) || (this.loggedErrors.add(xw), console.warn(`${Bw} error ${ww} (detail ${dw})`))
+      logError(mm, Hm) {
+        const Um = `${mm}:${Hm}`;
+        this.loggedErrors.has(Um) || (this.loggedErrors.add(Um), console.warn(`${wm} error ${mm} (detail ${Hm})`))
       }
     }
-    let nd = null;
+    let sH = null;
 
-    function Vd() {
-      return nd ??= new Md(function() {
-        const ww = (0, iw.q)(Hw.clientSideServerUrls.staticUrl, {
-          packUrl: ww => {
-            var dw, xw;
-            return null !== (dw = null === (xw = jw.c.current) || void 0 === xw ? void 0 : xw.modelUrl(ww)) && void 0 !== dw ? dw : null
+    function pH() {
+      return sH ??= new NH(function() {
+        const mm = (0, Cm.q)(hm.clientSideServerUrls.staticUrl, {
+          packUrl: mm => {
+            var Hm, Um;
+            return null !== (Hm = null === (Um = zm.h.current) || void 0 === Um ? void 0 : Um.modelUrl(mm)) && void 0 !== Hm ? Hm : null
           }
         });
         return {
-          loadModule: Yd,
-          startModels: async ww => {
+          loadModule: RH,
+          startModels: async mm => {
             const {
-              pageModelPool: dw
-            } = await xw.e(61).then((() => xw(55987))), {
-              pool: sw
-            } = dw(ww);
-            return (ww, dw) => sw.build(ww, dw)
+              pageModelPool: Hm
+            } = await Um.e(61).then((() => Um(56220))), {
+              pool: dm
+            } = Hm(mm);
+            return (mm, Hm) => dm.build(mm, Hm)
           },
-          fetchAnimations: async () => (0, Kw.gunzipped)(await (0, sw.C)(Hd())),
-          playerFile: async () => (await (0, iw.o)()).PLAYER_FILE,
-          onAnimationsFailed: (ww, dw) => {
-            (0, Kw.reportDataLoadFailureLater)("previewAnimations", Hd(), ww, dw)
+          fetchAnimations: async () => (0, xm.gunzipped)(await (0, dm.J)(hH())),
+          playerFile: async () => (await (0, Cm.o)()).PLAYER_FILE,
+          onAnimationsFailed: (mm, Hm) => {
+            (0, xm.reportDataLoadFailureLater)("previewAnimations", hH(), mm, Hm)
           },
-          provideBuiltInAnimationPack: ww => {
-            Ww().provide(ww)
+          provideBuiltInAnimationPack: mm => {
+            Pm().provide(mm)
           },
-          openExtras: qw.M,
-          files: ww,
-          images: (0, jw.k)((0, Jw.j)(ww.url), (() => jw.c.current)),
-          pack: jw.c,
-          game: hw.c,
-          fetchModel: ww => (0, iw.j)(ww),
+          openExtras: um.R,
+          files: mm,
+          images: (0, zm.m)((0, Xm.p)(mm.url), (() => zm.h.current)),
+          pack: zm.h,
+          game: Jm.e,
+          fetchModel: mm => (0, Cm.j)(mm),
           createCanvas: () => document.createElement("canvas"),
           dpr: () => window.devicePixelRatio,
           now: () => performance.now(),
-          requestFrame: ww => requestAnimationFrame(ww),
-          cancelFrame: ww => {
-            cancelAnimationFrame(ww)
+          requestFrame: mm => requestAnimationFrame(mm),
+          cancelFrame: mm => {
+            cancelAnimationFrame(mm)
           },
-          onRenderFailed: bd,
-          onFatal: (ww, dw) => {
-            console.error(`${Bw} the previews stopped: renderer error ${ww} (detail ${dw})`)
+          onRenderFailed: bH,
+          onFatal: (mm, Hm) => {
+            console.error(`${wm} the previews stopped: renderer error ${mm} (detail ${Hm})`)
           },
-          onPageCanvas: ww => {
-            kw.b.watch(ww, qw.P)
+          onPageCanvas: mm => {
+            rm.d.watch(mm, um.T)
           },
           onDeviceLost: () => {
-            if ((0, qw.P)() === lw.c.webgpu) {
-              const ww = (0, fw.e)((0, Cw.I)() ? (0, Ew.bb)((0, Cw.w)()) : null);
-              kw.b.lost(lw.c.webgpu, null === ww || void 0 === ww ? void 0 : ww.message, null === ww || void 0 === ww ? void 0 : ww.reason), Nw.E.lost(), Rw.d.lost((0, Cw.I)() ? (0, Cw.w)() : null)
+            if ((0, um.T)() === Sm.c.webgpu) {
+              const mm = (0, cm.f)((0, Fm.V)() ? (0, qm.ob)((0, Fm.D)()) : null);
+              rm.d.lost(Sm.c.webgpu, null === mm || void 0 === mm ? void 0 : mm.message, null === mm || void 0 === mm ? void 0 : mm.reason), Mm.G.lost(), ym.c.lost((0, Fm.V)() ? (0, Fm.D)() : null)
             }
           },
-          onDrew: ww => {
-            Nw.E.drew(), kw.b.drew(), (0, Tw.q)(ww)
+          onDrew: mm => {
+            Mm.G.drew(), rm.d.drew(), (0, jm.C)(mm)
           },
-          frameDue: Tw.x,
-          heldLow: Tw.t
+          frameDue: jm.H,
+          heldLow: jm.D
         }
-      }()), nd
+      }()), sH
     }
-    var Id = xw(460),
-      Nd = xw(42702);
-    const Pd = {
+    var MH = Um(456),
+      KH = Um(42975);
+    const QH = {
         wave: 0,
         clap: 1,
         point: 2,
@@ -1274,345 +1274,345 @@ export const modules = {
         gunReady: 16,
         gunAimed: 17
       },
-      yd = "[bloxd-previews]";
+      qH = "[bloxd-previews]";
 
-    function Ed(ww, dw) {
+    function cH(mm, Hm) {
       const {
-        canvas: xw
-      } = dw;
-      xw.style.width = "100%", xw.style.height = "100%", xw.style.display = "block", ww.appendChild(xw)
+        canvas: Um
+      } = Hm;
+      Um.style.width = "100%", Um.style.height = "100%", Um.style.display = "block", mm.appendChild(Um)
     }
 
-    function fd(ww) {
-      const dw = ww.getBoundingClientRect();
-      return [dw.width, dw.height]
+    function vH(mm) {
+      const Hm = mm.getBoundingClientRect();
+      return [Hm.width, Hm.height]
     }
-    const Jd = new WeakSet;
+    const XH = new WeakSet;
 
-    function pd(ww) {
-      const dw = (0, Nd.f)(ww),
-        xw = null === dw ? -1 : Ud(dw);
-      return -1 !== xw ? xw : (Jd.has(ww) || (Jd.add(ww), console.warn(`${yd} an animation the previews' table lacks: the mob idles instead`)), -1)
-    }
-
-    function Td(ww) {
-      return null === ww ? -1 : Ud(ww)
+    function tH(mm) {
+      const Hm = (0, KH.g)(mm),
+        Um = null === Hm ? -1 : ZH(Hm);
+      return -1 !== Um ? Um : (XH.has(mm) || (XH.add(mm), console.warn(`${qH} an animation the previews' table lacks: the mob idles instead`)), -1)
     }
 
-    function Ud(ww) {
-      var dw;
-      return null !== (dw = Pd[ww]) && void 0 !== dw ? dw : -1
+    function jH(mm) {
+      return null === mm ? -1 : ZH(mm)
     }
-    var Ad = xw(55106),
-      jd = xw(39954),
-      hd = xw(45845);
-    const qd = function(ww, dw) {
-        const xw = hd.COSMETIC_MODEL_KEYS.get(ww);
-        if (void 0 === xw) return console.warn(`[bloxd-previews] scene model ${ww} isn't a Player attachment model`), null;
+
+    function ZH(mm) {
+      var Hm;
+      return null !== (Hm = QH[mm]) && void 0 !== Hm ? Hm : -1
+    }
+    var CH = Um(55350),
+      nH = Um(40100),
+      oH = Um(46135);
+    const zH = function(mm, Hm) {
+        const Um = oH.COSMETIC_MODEL_KEYS.get(mm);
+        if (void 0 === Um) return console.warn(`[bloxd-previews] scene model ${mm} isn't a Player attachment model`), null;
         return {
-          model: xw,
+          model: Um,
           scale: 1,
           offset: [0, 0, 0],
-          yawOffset: dw
+          yawOffset: Hm
         }
       }("preview_scene", -.35),
-      ud = {
+      JH = {
         alpha: .61 * Math.PI - .4 - -.35,
         beta: 1.27,
         radius: 44
       },
-      rd = {
+      uH = {
         min: 32,
-        max: ud.radius
+        max: JH.radius
       };
-    class ld {
+    class TH {
       constructor() {
         this.pet = null, this.aura = null, this.companions = {
           pet: null,
           aura: null
         }
       }
-      of(ww, dw) {
-        const xw = void 0 === ww ? null : (0, jd.i)(ww),
-          sw = void 0 === dw ? null : (0, jd.h)(dw);
-        return xw === this.pet && sw === this.aura || (this.pet = xw, this.aura = sw, this.companions = {
-          pet: xw && kd(xw),
-          aura: sw && Qd(sw)
+      of(mm, Hm) {
+        const Um = void 0 === mm ? null : (0, nH.k)(mm),
+          dm = void 0 === Hm ? null : (0, nH.g)(Hm);
+        return Um === this.pet && dm === this.aura || (this.pet = Um, this.aura = dm, this.companions = {
+          pet: Um && eH(Um),
+          aura: dm && SH(dm)
         }), this.companions
       }
     }
 
-    function kd(ww) {
-      var dw;
-      const xw = hd.COSMETIC_MODEL_KEYS.get(ww.model);
-      if (void 0 === xw) return console.warn(`[bloxd-previews] pet model ${ww.model} isn't a Player attachment model`), null;
+    function eH(mm) {
+      var Hm;
+      const Um = oH.COSMETIC_MODEL_KEYS.get(mm.model);
+      if (void 0 === Um) return console.warn(`[bloxd-previews] pet model ${mm.model} isn't a Player attachment model`), null;
       const {
-        scale: sw,
-        followOffset: Kw,
-        yawOffset: ow,
-        bobAmplitude: vw,
-        bobHz: Ow,
-        clips: Ww
-      } = ww;
+        scale: dm,
+        followOffset: xm,
+        yawOffset: Am,
+        bobAmplitude: Dm,
+        bobHz: Bm,
+        clips: Pm
+      } = mm;
       return {
-        model: xw,
-        scale: sw,
-        offset: Kw,
-        yawOffset: ow,
-        bobAmplitude: vw,
-        bobHz: Ow,
-        flyClip: null !== (dw = null === Ww || void 0 === Ww ? void 0 : Ww.fly) && void 0 !== dw ? dw : null
+        model: Um,
+        scale: dm,
+        offset: xm,
+        yawOffset: Am,
+        bobAmplitude: Dm,
+        bobHz: Bm,
+        flyClip: null !== (Hm = null === Pm || void 0 === Pm ? void 0 : Pm.fly) && void 0 !== Hm ? Hm : null
       }
     }
 
-    function Qd(ww) {
+    function SH(mm) {
       const {
-        opts: dw,
-        half: xw
-      } = (0, Ad.b)(ww);
+        opts: Hm,
+        half: Um
+      } = (0, CH.c)(mm);
       return {
-        opts: JSON.stringify(dw),
-        offset: ww.offset,
-        half: xw
+        opts: JSON.stringify(Hm),
+        offset: mm.offset,
+        half: Um
       }
     }
-    var Rd = xw(6257),
-      zd = xw(42249);
+    var rH = Um(6256),
+      gH = Um(42476);
 
-    function ed(ww, dw, xw) {
-      return new Promise((sw => {
-        const Kw = setTimeout((() => {
-            ow(), sw(null)
-          }), xw),
-          ow = dw((() => {
-            clearTimeout(Kw);
-            const dw = ww();
-            sw(null === dw ? null : function(ww) {
-              if (0 === ww.width || 0 === ww.height) return null;
-              const dw = document.createElement("canvas");
-              dw.width = ww.width, dw.height = ww.height;
-              const xw = dw.getContext("2d");
-              return xw ? (xw.drawImage(ww, 0, 0), dw) : null
-            }(dw))
+    function yH(mm, Hm, Um) {
+      return new Promise((dm => {
+        const xm = setTimeout((() => {
+            Am(), dm(null)
+          }), Um),
+          Am = Hm((() => {
+            clearTimeout(xm);
+            const Hm = mm();
+            dm(null === Hm ? null : function(mm) {
+              if (0 === mm.width || 0 === mm.height) return null;
+              const Hm = document.createElement("canvas");
+              Hm.width = mm.width, Hm.height = mm.height;
+              const Um = Hm.getContext("2d");
+              return Um ? (Um.drawImage(mm, 0, 0), Hm) : null
+            }(Hm))
           }))
       }))
     }
-    var Gd = xw(6864);
-    const Fd = {
+    var EH = Um(6897);
+    const VH = {
       aimed: .533 / 1.15 * 1.1,
       ready: .16 / .85 * 1.1
     };
-    class Zd {
-      constructor(ww, dw, xw, sw, Kw) {
-        this.onDrawn = Kw, this.preview = null, this.closed = !1, this.figure = null, this.emote = null, this.shown = !1, this.order = "", this.span = {
+    class WH {
+      constructor(mm, Hm, Um, dm, xm) {
+        this.onDrawn = xm, this.preview = null, this.closed = !1, this.figure = null, this.emote = null, this.shown = !1, this.order = "", this.span = {
           left: 0,
           width: 0
-        }, this.lineup = [0, 0], this.given = null, this.givenEmote = null, this.loaded = !1, ww(xw.width, sw[1], sw).then((ww => {
-          if (this.closed) return void ww.close();
-          Ed(dw, ww);
+        }, this.lineup = [0, 0], this.given = null, this.givenEmote = null, this.loaded = !1, mm(Um.width, dm[1], dm).then((mm => {
+          if (this.closed) return void mm.close();
+          cH(Hm, mm);
           const {
-            style: xw
-          } = ww.canvas;
-          xw.position = "absolute", xw.top = "0", xw.visibility = "hidden", this.preview = ww, this.apply()
-        })).catch((ww => {
-          console.error(`${yd} couldn't open a lineup figure`, ww)
+            style: Um
+          } = mm.canvas;
+          Um.position = "absolute", Um.top = "0", Um.visibility = "hidden", this.preview = mm, this.apply()
+        })).catch((mm => {
+          console.error(`${qH} couldn't open a lineup figure`, mm)
         }))
       }
-      isDrawn(ww) {
-        return this.loaded && this.given === ww
+      isDrawn(mm) {
+        return this.loaded && this.given === mm
       }
-      update(ww, dw, xw, sw, Kw, ow) {
-        this.figure = ww, this.emote = dw, this.shown = xw, this.order = sw, this.span = Kw, this.lineup = ow, this.apply()
+      update(mm, Hm, Um, dm, xm, Am) {
+        this.figure = mm, this.emote = Hm, this.shown = Um, this.order = dm, this.span = xm, this.lineup = Am, this.apply()
       }
       close() {
-        var ww;
-        this.closed = !0, null === (ww = this.preview) || void 0 === ww || ww.close(), this.preview = null
+        var mm;
+        this.closed = !0, null === (mm = this.preview) || void 0 === mm || mm.close(), this.preview = null
       }
       apply() {
-        var ww;
+        var mm;
         const {
-          preview: dw,
-          figure: xw,
-          lineup: sw
+          preview: Hm,
+          figure: Um,
+          lineup: dm
         } = this;
-        if (null === dw || null === xw) return;
-        this.given !== xw ? (this.given = xw, this.loaded = !1, this.setFigure(dw, xw), dw.untilSettled().then((() => {
-          this.given !== xw || this.closed || dw.isStopped || (this.loaded = !0, this.apply(), this.onDrawn())
-        }))) : this.givenEmote !== this.emote && this.setFigure(dw, xw);
+        if (null === Hm || null === Um) return;
+        this.given !== Um ? (this.given = Um, this.loaded = !1, this.setFigure(Hm, Um), Hm.untilSettled().then((() => {
+          this.given !== Um || this.closed || Hm.isStopped || (this.loaded = !0, this.apply(), this.onDrawn())
+        }))) : this.givenEmote !== this.emote && this.setFigure(Hm, Um);
         const {
-          left: Kw,
-          width: ow
+          left: xm,
+          width: Am
         } = this.span;
-        dw.resize(ow, sw[1], sw);
+        Hm.resize(Am, dm[1], dm);
         const {
-          style: vw
-        } = dw.canvas;
-        vw.top = -(null !== (ww = xw.lift) && void 0 !== ww ? ww : 0) * sw[1] + "px", vw.left = `${Kw}px`, vw.width = `${ow}px`, vw.zIndex = this.order, vw.visibility = this.shown && this.loaded ? "visible" : "hidden"
+          style: Dm
+        } = Hm.canvas;
+        Dm.top = -(null !== (mm = Um.lift) && void 0 !== mm ? mm : 0) * dm[1] + "px", Dm.left = `${xm}px`, Dm.width = `${Am}px`, Dm.zIndex = this.order, Dm.visibility = this.shown && this.loaded ? "visible" : "hidden"
       }
-      setFigure(ww, dw) {
-        var xw;
+      setFigure(mm, Hm) {
+        var Um;
         this.givenEmote = this.emote;
-        const sw = null === dw.HJ ? 0 : null !== (xw = (0, Gd.d)(dw.HJ)) && void 0 !== xw ? xw : 0,
-          Kw = null === this.emote ? pd(dw.animation) : Td(this.emote);
-        ww.setFigure(function(ww) {
-          return JSON.stringify(Object.fromEntries(ww.cosmetics))
-        }(dw), sw, Kw, dw.size)
+        const dm = null === Hm.nZ ? 0 : null !== (Um = (0, EH.e)(Hm.nZ)) && void 0 !== Um ? Um : 0,
+          xm = null === this.emote ? tH(Hm.animation) : jH(this.emote);
+        mm.setFigure(function(mm) {
+          return JSON.stringify(Object.fromEntries(mm.cosmetics))
+        }(Hm), dm, xm, Hm.size)
       }
     }
-    class Xd {
-      constructor(ww, dw) {
-        this.open = dw, this.layer = void 0, this.figures = [], this.view = {
+    class OH {
+      constructor(mm, Hm) {
+        this.open = Hm, this.layer = void 0, this.figures = [], this.view = {
           figures: [],
           shown: []
-        }, this.drawnView = null, this.size = void 0, this.size = fd(ww), this.layer = document.createElement("div");
+        }, this.drawnView = null, this.size = void 0, this.size = vH(mm), this.layer = document.createElement("div");
         const {
-          style: xw
+          style: Um
         } = this.layer;
-        xw.position = "relative", xw.isolation = "isolate", xw.overflow = "hidden", xw.width = "100%", xw.height = "100%", xw.pointerEvents = "none", ww.appendChild(this.layer)
+        Um.position = "relative", Um.isolation = "isolate", Um.overflow = "hidden", Um.width = "100%", Um.height = "100%", Um.pointerEvents = "none", mm.appendChild(this.layer)
       }
-      show(ww) {
-        this.view = ww, this.place()
+      show(mm) {
+        this.view = mm, this.place()
       }
-      resize(ww, dw) {
-        this.size = [ww, dw], this.place()
+      resize(mm, Hm) {
+        this.size = [mm, Hm], this.place()
       }
       close() {
-        for (const ww of this.figures) ww.close();
+        for (const mm of this.figures) mm.close();
         this.figures = [], this.layer.remove()
       }
       place() {
         const {
-          figures: ww,
-          shown: dw,
-          emotes: xw
+          figures: mm,
+          shown: Hm,
+          emotes: Um
         } = this.view;
-        for (const Kw of this.figures.splice(ww.length)) Kw.close();
+        for (const xm of this.figures.splice(mm.length)) xm.close();
         const {
-          size: sw
+          size: dm
         } = this;
-        ww.forEach(((Kw, ow) => {
-          var vw, Ow;
-          const Ww = function(ww, dw, xw, sw) {
-            let [Kw, ow] = sw;
-            const vw = (ww + .5) * Kw / dw,
-              Ow = Math.min(Math.max(Kw / dw, 2 * xw * ow), 2 * Math.max(vw, Kw - vw));
+        mm.forEach(((xm, Am) => {
+          var Dm, Bm;
+          const Pm = function(mm, Hm, Um, dm) {
+            let [xm, Am] = dm;
+            const Dm = (mm + .5) * xm / Hm,
+              Bm = Math.min(Math.max(xm / Hm, 2 * Um * Am), 2 * Math.max(Dm, xm - Dm));
             return {
-              left: vw - Ow / 2,
-              width: Ow
+              left: Dm - Bm / 2,
+              width: Bm
             }
-          }(ow, ww.length, function(ww) {
+          }(Am, mm.length, function(mm) {
             let {
-              animation: dw,
-              size: xw
-            } = ww;
+              animation: Hm,
+              size: Um
+            } = mm;
             const {
-              aimed: sw,
-              ready: Kw
-            } = Fd;
-            return (pd(dw) === Pd.gunAimed ? sw : Kw) * xw
-          }(Kw), sw);
-          this.figures[ow] ??= new Zd(this.open, this.layer, Ww, sw, (() => {
+              aimed: dm,
+              ready: xm
+            } = VH;
+            return (tH(Hm) === QH.gunAimed ? dm : xm) * Um
+          }(xm), dm);
+          this.figures[Am] ??= new WH(this.open, this.layer, Pm, dm, (() => {
             this.checkDrawn()
-          })), this.figures[ow].update(Kw, null !== (vw = null === xw || void 0 === xw ? void 0 : xw[ow]) && void 0 !== vw ? vw : null, null !== (Ow = dw[ow]) && void 0 !== Ow && Ow, function(ww, dw) {
-            return String(Math.round(1e3 * ww) + dw)
-          }(Kw.size, ow), Ww, sw)
+          })), this.figures[Am].update(xm, null !== (Dm = null === Um || void 0 === Um ? void 0 : Um[Am]) && void 0 !== Dm ? Dm : null, null !== (Bm = Hm[Am]) && void 0 !== Bm && Bm, function(mm, Hm) {
+            return String(Math.round(1e3 * mm) + Hm)
+          }(xm.size, Am), Pm, dm)
         })), this.checkDrawn()
       }
       checkDrawn() {
         const {
-          view: ww
+          view: mm
         } = this;
-        var dw;
-        ww.figures.every(((dw, xw) => !ww.shown[xw] || this.figures[xw].isDrawn(dw))) && this.drawnView !== ww && (this.drawnView = ww, null === (dw = ww.onDrawn) || void 0 === dw || dw.call(ww))
+        var Hm;
+        mm.figures.every(((Hm, Um) => !mm.shown[Um] || this.figures[Um].isDrawn(Hm))) && this.drawnView !== mm && (this.drawnView = mm, null === (Hm = mm.onDrawn) || void 0 === Hm || Hm.call(mm))
       }
     }
-    const Bd = new Uint32Array(5);
+    const fH = new Uint32Array(5);
 
-    function Ld(ww) {
-      return Id.i.indexOf(ww)
+    function GH(mm) {
+      return MH.j.indexOf(mm)
     }
-    class gd {
-      constructor(ww, dw) {
-        this.preview = ww, this.showView = dw
+    class wH {
+      constructor(mm, Hm) {
+        this.preview = mm, this.showView = Hm
       }
-      show(ww) {
-        this.showView(this.preview, ww)
+      show(mm) {
+        this.showView(this.preview, mm)
       }
-      resize(ww, dw) {
-        this.preview.resize(ww, dw)
+      resize(mm, Hm) {
+        this.preview.resize(mm, Hm)
       }
       close() {
         this.preview.close()
       }
     }
-    class wx {
-      constructor(ww) {
-        this.preview = ww, this.ready = void 0, this.dev = void 0, this.built = !1, this.cosmetics = {}, this.emote = null, this.armour = Bd, this.tunings = new ld, this.companions = null, this.nametag = null, this.stopRasteringNametag = null, this.detachControls = void 0, this.zoom = null, this.sceneShown = !1, this.detachControls = (0, Rd.f)(ww, (() => {
-          var ww;
-          return this.sceneShown ? rd : null !== (ww = this.zoom) && void 0 !== ww ? ww : Rd.c
+    class YH {
+      constructor(mm) {
+        this.preview = mm, this.ready = void 0, this.dev = void 0, this.built = !1, this.cosmetics = {}, this.emote = null, this.armour = fH, this.tunings = new TH, this.companions = null, this.nametag = null, this.stopRasteringNametag = null, this.detachControls = void 0, this.zoom = null, this.sceneShown = !1, this.detachControls = (0, rH.g)(mm, (() => {
+          var mm;
+          return this.sceneShown ? uH : null !== (mm = this.zoom) && void 0 !== mm ? mm : rH.e
         }), (() => this.sceneShown)), this.dev = {
-          canvas: () => ww.canvas,
-          captureFrame: dw => ed((() => ww.isClosed ? null : ww.canvas), Tw.d, dw),
+          canvas: () => mm.canvas,
+          captureFrame: Hm => yH((() => mm.isClosed ? null : mm.canvas), jm.e, Hm),
           isolateHead: () => {
-            console.warn(`${yd} isolateHead: noa's character preview only`)
+            console.warn(`${qH} isolateHead: noa's character preview only`)
           },
           isolatePet: () => {
-            console.warn(`${yd} isolatePet: noa's character preview only`)
+            console.warn(`${qH} isolatePet: noa's character preview only`)
           },
           fitOutfit: () => {
-            console.warn(`${yd} fitOutfit: noa's character preview only`)
+            console.warn(`${qH} fitOutfit: noa's character preview only`)
           },
-          drawAt: dw => {
-            ww.drawAt(dw)
+          drawAt: Hm => {
+            mm.drawAt(Hm)
           }
-        }, this.apply(), this.ready = ww.untilSettled().then((() => {
-          if (ww.isStopped) throw new Error(`${yd} the previews stopped before the character drew: ${ww.whyStopped}`);
+        }, this.apply(), this.ready = mm.untilSettled().then((() => {
+          if (mm.isStopped) throw new Error(`${qH} the previews stopped before the character drew: ${mm.whyStopped}`);
           this.built = !0
         }))
       }
       isReady() {
         return this.built && !this.preview.isClosed
       }
-      setCosmetic(ww, dw) {
-        this.cosmetics[ww] = dw, this.apply()
+      setCosmetic(mm, Hm) {
+        this.cosmetics[mm] = Hm, this.apply()
       }
-      setArmour(ww) {
-        ww.length === this.armour.length && ww.every(((ww, dw) => ww === this.armour[dw])) || (this.armour = ww, this.apply())
+      setArmour(mm) {
+        mm.length === this.armour.length && mm.every(((mm, Hm) => mm === this.armour[Hm])) || (this.armour = mm, this.apply())
       }
-      showScene(ww) {
-        if (ww !== this.sceneShown && (this.sceneShown = ww, this.preview.setScene(ww ? qd : null), ww)) {
+      showScene(mm) {
+        if (mm !== this.sceneShown && (this.sceneShown = mm, this.preview.setScene(mm ? zH : null), mm)) {
           const {
-            alpha: ww,
-            beta: dw,
-            radius: xw
-          } = ud;
+            alpha: mm,
+            beta: Hm,
+            radius: Um
+          } = JH;
           this.preview.setOrbit({
-            alpha: ww,
-            beta: dw,
-            radius: xw
+            alpha: mm,
+            beta: Hm,
+            radius: Um
           })
         }
       }
-      setParked(ww) {
-        this.preview.setParked(ww)
+      setParked(mm) {
+        this.preview.setParked(mm)
       }
-      setStill(ww) {
-        this.preview.setStill(ww)
+      setStill(mm) {
+        this.preview.setStill(mm)
       }
-      setNametag(ww) {
-        var dw;
-        if (this.nametag = ww, null === (dw = this.stopRasteringNametag) || void 0 === dw || dw.call(this), this.stopRasteringNametag = null, null === ww || void 0 === ww || !ww.name) return void this.preview.setNametag("", "null", "null");
-        const xw = () => {
-          this.preview.setNametag(ww.name, JSON.stringify(ww.nameColour), JSON.stringify(ww.ranks))
+      setNametag(mm) {
+        var Hm;
+        if (this.nametag = mm, null === (Hm = this.stopRasteringNametag) || void 0 === Hm || Hm.call(this), this.stopRasteringNametag = null, null === mm || void 0 === mm || !mm.name) return void this.preview.setNametag("", "null", "null");
+        const Um = () => {
+          this.preview.setNametag(mm.name, JSON.stringify(mm.nameColour), JSON.stringify(mm.ranks))
         };
-        zd.j.untilLoadedFor(ww.name).then((() => {
-          this.nametag !== ww || this.preview.isClosed || (xw(), this.stopRasteringNametag = (0, zd.g)(xw))
+        gH.l.untilLoadedFor(mm.name).then((() => {
+          this.nametag !== mm || this.preview.isClosed || (Um(), this.stopRasteringNametag = (0, gH.j)(Um))
         }))
       }
-      playEmote(ww) {
-        null === ww || ww !== this.emote ? (this.emote = ww, this.apply()) : this.preview.replay()
+      playEmote(mm) {
+        null === mm || mm !== this.emote ? (this.emote = mm, this.apply()) : this.preview.replay()
       }
-      untilDrawn(ww) {
+      untilDrawn(mm) {
         return this.preview.untilSettled()
       }
       untilShown() {
@@ -1627,95 +1627,95 @@ export const modules = {
       cantDraw() {
         return this.preview.cantDraw
       }
-      setOrbit(ww) {
+      setOrbit(mm) {
         let {
-          yaw: dw,
-          pitch: xw,
-          radius: sw
-        } = ww;
-        const Kw = this.preview.orbit;
-        null !== Kw && this.preview.setOrbit({
-          alpha: dw,
-          beta: xw,
-          radius: null !== sw && void 0 !== sw ? sw : Kw.radius
+          yaw: Hm,
+          pitch: Um,
+          radius: dm
+        } = mm;
+        const xm = this.preview.orbit;
+        null !== xm && this.preview.setOrbit({
+          alpha: Hm,
+          beta: Um,
+          radius: null !== dm && void 0 !== dm ? dm : xm.radius
         })
       }
       resetCamera() {
         this.zoom = null
       }
-      setZoom(ww) {
-        this.zoom = ww;
-        const dw = this.preview.orbit;
-        null !== ww && null !== dw && this.preview.setOrbit({
-          ...dw,
-          radius: ww.radius
+      setZoom(mm) {
+        this.zoom = mm;
+        const Hm = this.preview.orbit;
+        null !== mm && null !== Hm && this.preview.setOrbit({
+          ...Hm,
+          radius: mm.radius
         })
       }
-      resize(ww, dw, xw) {
-        this.preview.resize(ww, dw, void 0, xw)
+      resize(mm, Hm, Um) {
+        this.preview.resize(mm, Hm, void 0, Um)
       }
       close() {
-        var ww;
-        null === (ww = this.stopRasteringNametag) || void 0 === ww || ww.call(this), this.detachControls(), this.preview.close()
+        var mm;
+        null === (mm = this.stopRasteringNametag) || void 0 === mm || mm.call(this), this.detachControls(), this.preview.close()
       }
       apply() {
-        this.preview.setPlayer(JSON.stringify(this.cosmetics), this.armour, Td(this.emote));
-        const ww = this.tunings.of(this.cosmetics.pet, this.cosmetics.aura);
-        ww !== this.companions && (this.companions = ww, this.preview.setCompanions(ww))
+        this.preview.setPlayer(JSON.stringify(this.cosmetics), this.armour, jH(this.emote));
+        const mm = this.tunings.of(this.cosmetics.pet, this.cosmetics.aura);
+        mm !== this.companions && (this.companions = mm, this.preview.setCompanions(mm))
       }
     }
 
-    function dx(ww, dw) {
+    function iH(mm, Hm) {
       let {
-        mobType: xw,
-        variation: sw,
-        animation: Kw
-      } = dw;
-      ww.setMob(Ld(xw), null !== sw && void 0 !== sw ? sw : "", 1, pd(Kw))
+        mobType: Um,
+        variation: dm,
+        animation: xm
+      } = Hm;
+      mm.setMob(GH(Um), null !== dm && void 0 !== dm ? dm : "", 1, tH(xm))
     }
 
-    function xx(ww, dw) {
+    function mU(mm, Hm) {
       let {
-        mobType: xw,
-        variation: sw,
-        metaInfo: Kw,
-        tamed: ow
-      } = dw;
-      ww.setPet(Ld(xw), sw, Kw, ow)
+        mobType: Um,
+        variation: dm,
+        metaInfo: xm,
+        tamed: Am
+      } = Hm;
+      mm.setPet(GH(Um), dm, xm, Am)
     }
-    const sx = {
-      player: dd,
-      store: xd,
-      showcase: sd
+    const HU = {
+      player: HH,
+      store: UH,
+      showcase: dH
     };
-    class Kx {
-      constructor(ww) {
-        this.page = ww, this.client = "wasm"
+    class UU {
+      constructor(mm) {
+        this.page = mm, this.client = "wasm"
       }
-      async openMob(ww) {
-        return new gd(await this.open(ww, wd), dx)
+      async openMob(mm) {
+        return new wH(await this.open(mm, mH), iH)
       }
-      async openPet(ww) {
-        return new gd(await this.open(ww, wd), xx)
+      async openPet(mm) {
+        return new wH(await this.open(mm, mH), mU)
       }
-      openMobLineup(ww) {
-        return new Xd(ww, ((ww, dw, xw) => this.page.openPreview(wd, ww, dw, xw)))
+      openMobLineup(mm) {
+        return new OH(mm, ((mm, Hm, Um) => this.page.openPreview(mH, mm, Hm, Um)))
       }
-      async openCharacter(ww, dw) {
-        return new wx(await this.open(ww, sx[dw]))
+      async openCharacter(mm, Hm) {
+        return new YH(await this.open(mm, HU[Hm]))
       }
-      async open(ww, dw) {
-        const [xw, sw] = fd(ww), Kw = await this.page.openPreview(dw, xw, sw);
-        return Ed(ww, Kw), Kw
+      async open(mm, Hm) {
+        const [Um, dm] = vH(mm), xm = await this.page.openPreview(Hm, Um, dm);
+        return cH(mm, xm), xm
       }
     }
   },
-  55095: (ww, dw, xw) => {
-    ww.exports = xw.p + "static/media/builtInAnimations.anim.0cd473c5d1ff60dcd3fd.gz"
+  55340: (mm, Hm, Um) => {
+    mm.exports = Um.p + "static/media/builtInAnimations.anim.0cd473c5d1ff60dcd3fd.gz"
   },
-  55099: (ww, dw, xw) => {
-    ww.exports = xw.p + "static/media/previewAnimations.dat.15a718fb487b3f25a295.gz"
+  55343: (mm, Hm, Um) => {
+    mm.exports = Um.p + "static/media/previewAnimations.dat.15a718fb487b3f25a295.gz"
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

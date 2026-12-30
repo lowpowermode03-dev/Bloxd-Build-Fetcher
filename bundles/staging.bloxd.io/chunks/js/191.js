@@ -1,747 +1,747 @@
 export const id = 191;
 export const ids = [191];
 export const modules = {
-  10829: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => Kw
+  10916: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => xm
     });
-    var sw = xw(10837);
+    var dm = Um(10924);
 
-    function Kw() {
-      return (0, sw.e)("Leave current game and play recording?")
+    function xm() {
+      return (0, dm.g)("Leave current game and play recording?")
     }
   },
-  10827: (ww, dw, xw) => {
-    xw.d(dw, {
-      C: () => mw,
-      E: () => Ww,
-      I: () => tw,
-      L: () => Hw,
-      N: () => Ow,
-      c: () => Kw,
-      f: () => sw,
-      i: () => ow,
-      k: () => vw,
-      l: () => Sw,
-      p: () => Cw,
-      t: () => bw,
-      x: () => Dw,
-      z: () => Yw
+  10911: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      D: () => Bm,
+      b: () => xm,
+      e: () => dm,
+      h: () => Am,
+      k: () => Dm,
+      l: () => Lm,
+      m: () => Fm,
+      o: () => bm,
+      s: () => km,
+      u: () => Rm,
+      v: () => am,
+      w: () => Pm,
+      y: () => lm,
+      z: () => hm
     });
-    const sw = [1, 2, 4, 8, 16, 32, 64],
-      Kw = 5;
+    const dm = [1, 2, 4, 8, 16, 32, 64],
+      xm = 5;
 
-    function ow(ww, dw) {
-      return Math.max(0, Math.min(ww, dw))
+    function Am(mm, Hm) {
+      return Math.max(0, Math.min(mm, Hm))
     }
 
-    function vw(ww) {
-      const dw = ww.maxTick + 1,
-        xw = Math.max(1, Math.ceil(dw / ww.zoomLevel)),
-        sw = Math.floor(xw / 2);
-      let Kw = ww.centerTick - sw;
-      Kw = Math.max(0, Math.min(Kw, ww.maxTick - xw + 1));
+    function Dm(mm) {
+      const Hm = mm.maxTick + 1,
+        Um = Math.max(1, Math.ceil(Hm / mm.zoomLevel)),
+        dm = Math.floor(Um / 2);
+      let xm = mm.centerTick - dm;
+      xm = Math.max(0, Math.min(xm, mm.maxTick - Um + 1));
       return {
-        viewStart: Kw,
-        viewEnd: Math.min(ww.maxTick, Kw + xw - 1)
+        viewStart: xm,
+        viewEnd: Math.min(mm.maxTick, xm + Um - 1)
       }
     }
 
-    function Ow(ww, dw, xw) {
-      return xw <= dw ? 0 : (ww - dw) / (xw - dw) * 100
+    function Bm(mm, Hm, Um) {
+      return Um <= Hm ? 0 : (mm - Hm) / (Um - Hm) * 100
     }
 
-    function Ww(ww, dw, xw) {
-      const sw = xw - dw;
-      return Math.round(dw + ww / 100 * sw)
+    function Pm(mm, Hm, Um) {
+      const dm = Um - Hm;
+      return Math.round(Hm + mm / 100 * dm)
     }
 
-    function Sw(ww, dw) {
-      const xw = Math.floor(ww / dw / 60),
-        sw = Math.floor(ww / dw % 60),
-        Kw = ww % dw;
-      return `${xw.toString().padStart(2,"0")}:${sw.toString().padStart(2,"0")}:${Kw.toString().padStart(2,"0")}`
+    function Lm(mm, Hm) {
+      const Um = Math.floor(mm / Hm / 60),
+        dm = Math.floor(mm / Hm % 60),
+        xm = mm % Hm;
+      return `${Um.toString().padStart(2,"0")}:${dm.toString().padStart(2,"0")}:${xm.toString().padStart(2,"0")}`
     }
 
-    function Cw(ww) {
-      return Number.isInteger(ww) || sw.includes(ww) ? `${Math.round(ww)}\xd7` : `${ww.toFixed(1)}\xd7`
+    function Fm(mm) {
+      return Number.isInteger(mm) || dm.includes(mm) ? `${Math.round(mm)}\xd7` : `${mm.toFixed(1)}\xd7`
     }
 
-    function Hw(ww, dw) {
-      const xw = sw.indexOf(ww);
-      if (-1 !== xw) return "in" === dw ? sw[Math.min(xw + 1, sw.length - 1)] : sw[Math.max(xw - 1, 0)];
-      if ("in" === dw) {
-        for (const dw of sw)
-          if (dw >= ww) return dw;
-        return ww
+    function hm(mm, Hm) {
+      const Um = dm.indexOf(mm);
+      if (-1 !== Um) return "in" === Hm ? dm[Math.min(Um + 1, dm.length - 1)] : dm[Math.max(Um - 1, 0)];
+      if ("in" === Hm) {
+        for (const Hm of dm)
+          if (Hm >= mm) return Hm;
+        return mm
       }
-      for (let Kw = sw.length - 1; Kw >= 0; Kw--)
-        if (sw[Kw] <= ww) return sw[Kw];
-      return sw[0]
+      for (let xm = dm.length - 1; xm >= 0; xm--)
+        if (dm[xm] <= mm) return dm[xm];
+      return dm[0]
     }
 
-    function bw(ww, dw) {
-      const xw = dw.getBoundingClientRect();
-      if (xw.width <= 0) return 0;
-      const sw = (ww - xw.left) / xw.width * 100;
-      return Math.max(0, Math.min(100, sw))
+    function bm(mm, Hm) {
+      const Um = Hm.getBoundingClientRect();
+      if (Um.width <= 0) return 0;
+      const dm = (mm - Um.left) / Um.width * 100;
+      return Math.max(0, Math.min(100, dm))
     }
 
-    function mw(ww, dw) {
-      return dw <= 0 ? 0 : ww / dw * 100
+    function am(mm, Hm) {
+      return Hm <= 0 ? 0 : mm / Hm * 100
     }
 
-    function Dw(ww, dw, xw) {
-      const sw = [];
-      let Kw = Math.ceil(ww / xw) * xw;
-      for (; Kw <= dw;) sw.push(Kw), Kw += xw;
-      return sw
+    function km(mm, Hm, Um) {
+      const dm = [];
+      let xm = Math.ceil(mm / Um) * Um;
+      for (; xm <= Hm;) dm.push(xm), xm += Um;
+      return dm
     }
 
-    function Yw(ww, dw) {
-      return null !== ww && null !== dw && ww.inTick === dw.inTick && ww.outTick === dw.outTick
+    function Rm(mm, Hm) {
+      return null !== mm && null !== Hm && mm.inTick === Hm.inTick && mm.outTick === Hm.outTick
     }
 
-    function tw(ww, dw, xw, sw) {
-      const Kw = null !== xw && (ww < xw.inTick || ww > xw.outTick),
-        ow = Yw(xw, sw);
+    function lm(mm, Hm, Um, dm) {
+      const xm = null !== Um && (mm < Um.inTick || mm > Um.outTick),
+        Am = Rm(Um, dm);
       return {
-        rb: Math.max(0, ww - 3 * dw),
-        clearMark: Kw && ow,
-        pastMark: Kw && !ow
+        Rb: Math.max(0, mm - 3 * Hm),
+        clearMark: xm && Am,
+        pastMark: xm && !Am
       }
     }
   },
-  10806: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Dw,
-      h: () => tw,
-      i: () => Yw,
-      m: () => Mw
+  10896: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => km,
+      d: () => lm,
+      e: () => Rm,
+      f: () => Im
     });
-    var sw = xw(66),
-      Kw = xw(2826),
-      ow = xw(10813),
-      vw = xw(10818),
-      Ow = xw(161);
-    const Ww = "Someone";
-    class Sw {
-      constructor(ww, dw) {
-        this.found = ww, this.scope = dw, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = ww.me, this.myTeam = null === ww.me ? void 0 : ww.teams.get(ww.me), this.subject = ww.ownRecording || "me" === dw ? ww.me : null
+    var dm = Um(50),
+      xm = Um(2704),
+      Am = Um(10905),
+      Dm = Um(10909),
+      Bm = Um(151);
+    const Pm = "Someone";
+    class Lm {
+      constructor(mm, Hm) {
+        this.found = mm, this.scope = Hm, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = mm.me, this.myTeam = null === mm.me ? void 0 : mm.teams.get(mm.me), this.subject = mm.ownRecording || "me" === Hm ? mm.me : null
       }
-      shows(ww) {
+      shows(mm) {
         const {
-          me: dw,
-          myTeam: xw
-        } = this, sw = "me" === this.scope;
-        switch (ww.kind) {
+          me: Hm,
+          myTeam: Um
+        } = this, dm = "me" === this.scope;
+        switch (mm.kind) {
           case "kill":
-            return !sw || ww.killer === dw || ww.victim === dw;
+            return !dm || mm.killer === Hm || mm.victim === Hm;
           case "death":
-            return !sw || ww.victim === dw;
+            return !dm || mm.victim === Hm;
           case "bed":
-            return !sw || ww.breaker === dw || ww.team === xw;
+            return !dm || mm.breaker === Hm || mm.team === Um;
           case "feed":
-            return !sw || ww.actor === dw || ww.targetId === dw;
+            return !dm || mm.actor === Hm || mm.targetId === Hm;
           case "armour":
-            return !sw && !this.found.ownRecording || ww.player === dw;
+            return !dm && !this.found.ownRecording || mm.player === Hm;
           case "upgrade":
-            return !sw && !this.found.ownRecording || ww.team === xw
+            return !dm && !this.found.ownRecording || mm.team === Um
         }
       }
-      marker(ww) {
+      marker(mm) {
         const {
-          subject: dw
-        } = this, xw = null === dw ? void 0 : this.myTeam;
-        switch (ww.kind) {
+          subject: Hm
+        } = this, Um = null === Hm ? void 0 : this.myTeam;
+        switch (mm.kind) {
           case "kill": {
-            const xw = ww.streak > 0 ? ` \xb7 ${ww.streak} kill streak` : "",
-              sw = `${ww.finalKill?"Final kill: ":""}${this.name(ww.killer)} eliminated ${this.name(ww.victim,"you")}${xw}`;
-            if (ww.victim === dw) return {
-              rb: ww.rb,
+            const Um = mm.streak > 0 ? ` \xb7 ${mm.streak} kill streak` : "",
+              dm = `${mm.finalKill?"Final kill: ":""}${this.name(mm.killer)} eliminated ${this.name(mm.victim,"you")}${Um}`;
+            if (mm.victim === Hm) return {
+              Rb: mm.Rb,
               icon: "skull",
               tone: "bad",
-              label: sw
+              label: dm
             };
-            const Kw = ww.finalKill ? "star" : ww.streak > 0 ? "fire" : "swords";
+            const xm = mm.finalKill ? "star" : mm.streak > 0 ? "fire" : "swords";
             return {
-              rb: ww.rb,
-              icon: Kw,
-              tone: ww.killer === dw ? "good" : "neutral",
-              label: sw
+              Rb: mm.Rb,
+              icon: xm,
+              tone: mm.killer === Hm ? "good" : "neutral",
+              label: dm
             }
           }
           case "death":
             return {
-              rb: ww.rb, icon: "skull", tone: ww.victim === dw ? "bad" : "neutral", label: `${this.name(ww.victim)} died`
+              Rb: mm.Rb, icon: "skull", tone: mm.victim === Hm ? "bad" : "neutral", label: `${this.name(mm.victim)} died`
             };
           case "bed": {
-            var sw;
-            const Kw = null === ww.breaker ? null !== (sw = ww.breakerName) && void 0 !== sw ? sw : "Something" : this.name(ww.breaker),
-              ow = ww.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,Ow.B)(ww.team)} bed`,
-              vw = ww.team === xw ? "bad" : ww.breaker === dw && null !== dw ? "good" : "neutral";
+            var dm;
+            const xm = null === mm.breaker ? null !== (dm = mm.breakerName) && void 0 !== dm ? dm : "Something" : this.name(mm.breaker),
+              Am = mm.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,Bm.w)(mm.team)} bed`,
+              Dm = mm.team === Um ? "bad" : mm.breaker === Hm && null !== Hm ? "good" : "neutral";
             return {
-              rb: ww.rb,
+              Rb: mm.Rb,
               icon: "hammer",
-              tone: vw,
-              label: `${Kw} broke ${ow}`
+              tone: Dm,
+              label: `${xm} broke ${Am}`
             }
           }
           case "feed": {
-            const dw = null === ww.targetId ? ww.targetName : this.name(ww.targetId, "you"),
-              xw = null === dw ? "" : ` \u2192 ${dw}`,
-              sw = "" === ww.withItem ? "" : ` (${ww.withItem})`;
+            const Hm = null === mm.targetId ? mm.targetName : this.name(mm.targetId, "you"),
+              Um = null === Hm ? "" : ` \u2192 ${Hm}`,
+              dm = "" === mm.withItem ? "" : ` (${mm.withItem})`;
             return {
-              rb: ww.rb,
+              Rb: mm.Rb,
               icon: "flag",
               tone: "neutral",
-              label: `${this.name(ww.actor)}${xw}${sw}`
+              label: `${this.name(mm.actor)}${Um}${dm}`
             }
           }
           case "armour":
             return {
-              rb: ww.rb, icon: "shield", tone: ww.player === dw ? "good" : "neutral", label: `${this.name(ww.player)} got ${ww.material} armour`
+              Rb: mm.Rb, icon: "shield", tone: mm.player === Hm ? "good" : "neutral", label: `${this.name(mm.player)} got ${mm.material} armour`
             };
           case "upgrade": {
-            const dw = ww.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,Ow.B)(ww.team)} team`;
+            const Hm = mm.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,Bm.w)(mm.team)} team`;
             return {
-              rb: ww.rb,
+              Rb: mm.Rb,
               icon: "angles-up",
-              tone: ww.team === xw ? "good" : "neutral",
-              label: `${dw} upgraded armour to ${ww.tier}`
+              tone: mm.team === Um ? "good" : "neutral",
+              label: `${Hm} upgraded armour to ${mm.tier}`
             }
           }
         }
       }
-      name(ww) {
-        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
-        return ww === this.me && this.found.ownRecording ? dw : this.found.names.get(ww) || Ww
+      name(mm) {
+        let Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
+        return mm === this.me && this.found.ownRecording ? Hm : this.found.names.get(mm) || Pm
       }
     }
-    var Cw = xw(1691);
-    var Hw = xw(10827);
-    const bw = new class {
-      constructor(ww, dw, xw) {
-        this.scan = ww, this.replayId = dw, this.playbackMark = xw, this.listeners = new Cw.e, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
+    var Fm = Um(1597);
+    var hm = Um(10911);
+    const bm = new class {
+      constructor(mm, Hm, Um) {
+        this.scan = mm, this.replayId = Hm, this.playbackMark = Um, this.listeners = new Fm.d, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
       }
-      async open(ww, dw) {
-        var xw, sw;
-        let Kw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        const ow = ++this.opens;
-        this.opening.add(ow), this.crop = null;
-        const vw = this.startScan(ww, ow, Kw);
+      async open(mm, Hm) {
+        var Um, dm;
+        let xm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        const Am = ++this.opens;
+        this.opening.add(Am), this.crop = null;
+        const Dm = this.startScan(mm, Am, xm);
         try {
-          await dw()
-        } catch (Cw) {
-          var Ow;
-          throw this.opening.delete(ow), null === (Ow = this.scanning.get(ow)) || void 0 === Ow || Ow.abort(), this.showSettled(), Cw
+          await Hm()
+        } catch (Fm) {
+          var Bm;
+          throw this.opening.delete(Am), null === (Bm = this.scanning.get(Am)) || void 0 === Bm || Bm.abort(), this.showSettled(), Fm
         }
-        this.opening.delete(ow);
-        const Ww = this.replayId(),
-          Sw = this.playbackMark();
-        null !== Ww && ow > (null !== (xw = null === (sw = this.settled) || void 0 === sw ? void 0 : sw.open) && void 0 !== xw ? xw : this.shownOpen) && (this.settled = {
-          open: ow,
-          replayId: Ww,
-          scan: vw,
-          openedMark: Sw
+        this.opening.delete(Am);
+        const Pm = this.replayId(),
+          Lm = this.playbackMark();
+        null !== Pm && Am > (null !== (Um = null === (dm = this.settled) || void 0 === dm ? void 0 : dm.open) && void 0 !== Um ? Um : this.shownOpen) && (this.settled = {
+          open: Am,
+          replayId: Pm,
+          scan: Dm,
+          openedMark: Lm
         }), this.showSettled()
       }
-      noteCrop(ww, dw, xw) {
-        var sw;
-        const Kw = (null === (sw = this.shown) || void 0 === sw ? void 0 : sw.replayId) === ww ? this.shown : null;
-        this.crop = Kw && {
-          fromId: ww,
-          scan: Kw.scan,
-          crops: [...Kw.crops, {
-            start: dw,
-            end: xw
+      noteCrop(mm, Hm, Um) {
+        var dm;
+        const xm = (null === (dm = this.shown) || void 0 === dm ? void 0 : dm.replayId) === mm ? this.shown : null;
+        this.crop = xm && {
+          fromId: mm,
+          scan: xm.scan,
+          crops: [...xm.crops, {
+            start: Hm,
+            end: Um
           }]
         }, this.noteReplayId(this.replayId())
       }
-      noteReplayId(ww) {
+      noteReplayId(mm) {
         const {
-          crop: dw
+          crop: Hm
         } = this;
-        null !== dw && null !== ww && ww !== dw.fromId && (this.crop = null, this.show(ww, dw.scan, dw.crops, null))
+        null !== Hm && null !== mm && mm !== Hm.fromId && (this.crop = null, this.show(mm, Hm.scan, Hm.crops, null))
       }
-      momentsFor(ww) {
-        return null !== this.shown && this.shown.replayId === ww ? this.shown.moments : null
+      momentsFor(mm) {
+        return null !== this.shown && this.shown.replayId === mm ? this.shown.moments : null
       }
-      scopeFor(ww) {
-        return null !== this.shown && this.shown.replayId === ww ? this.shown.scan.scope : null
+      scopeFor(mm) {
+        return null !== this.shown && this.shown.replayId === mm ? this.shown.scan.scope : null
       }
-      openedMarkFor(ww) {
-        return null !== this.shown && this.shown.replayId === ww ? this.shown.openedMark : null
+      openedMarkFor(mm) {
+        return null !== this.shown && this.shown.replayId === mm ? this.shown.openedMark : null
       }
-      followedFor(ww) {
-        var dw;
-        if (null === this.shown || this.shown.replayId !== ww) return null;
+      followedFor(mm) {
+        var Hm;
+        if (null === this.shown || this.shown.replayId !== mm) return null;
         const {
-          crops: xw,
-          scan: sw
+          crops: Um,
+          scan: dm
         } = this.shown;
-        return 0 === xw.length || !0 === (null === (dw = sw.followed) || void 0 === dw ? void 0 : dw.whole) ? sw.followed : null
+        return 0 === Um.length || !0 === (null === (Hm = dm.followed) || void 0 === Hm ? void 0 : Hm.whole) ? dm.followed : null
       }
-      chooseScope(ww, dw) {
-        var xw;
-        (null === (xw = this.shown) || void 0 === xw ? void 0 : xw.replayId) === ww && (this.shown.scan.scope = dw, this.changed())
+      chooseScope(mm, Hm) {
+        var Um;
+        (null === (Um = this.shown) || void 0 === Um ? void 0 : Um.replayId) === mm && (this.shown.scan.scope = Hm, this.changed())
       }
-      subscribe(ww) {
-        return this.listeners.add(ww)
+      subscribe(mm) {
+        return this.listeners.add(mm)
       }
-      startScan(ww, dw, xw) {
-        const sw = {
+      startScan(mm, Hm, Um) {
+        const dm = {
             found: null,
             scope: null,
-            followed: xw
+            followed: Um
           },
-          Kw = new AbortController;
-        return this.scanning.set(dw, Kw), this.scan(ww, Kw.signal).then((ww => {
-          var dw;
-          sw.found = ww, (null === (dw = this.shown) || void 0 === dw ? void 0 : dw.scan) === sw && this.show(this.shown.replayId, sw, this.shown.crops, this.shown.openedMark)
-        }), (ww => {
-          console.error(ww)
+          xm = new AbortController;
+        return this.scanning.set(Hm, xm), this.scan(mm, xm.signal).then((mm => {
+          var Hm;
+          dm.found = mm, (null === (Hm = this.shown) || void 0 === Hm ? void 0 : Hm.scan) === dm && this.show(this.shown.replayId, dm, this.shown.crops, this.shown.openedMark)
+        }), (mm => {
+          console.error(mm)
         })).finally((() => {
-          this.scanning.delete(dw)
-        })), sw
+          this.scanning.delete(Hm)
+        })), dm
       }
       showSettled() {
         const {
-          settled: ww
+          settled: mm
         } = this;
-        if (null !== ww && ![...this.opening].some((dw => dw > ww.open)) && (this.settled = null, this.replayId() === ww.replayId)) {
-          for (const [dw, xw] of this.scanning) dw < ww.open && xw.abort();
-          this.shownOpen = ww.open, this.show(ww.replayId, ww.scan, [], ww.openedMark)
+        if (null !== mm && ![...this.opening].some((Hm => Hm > mm.open)) && (this.settled = null, this.replayId() === mm.replayId)) {
+          for (const [Hm, Um] of this.scanning) Hm < mm.open && Um.abort();
+          this.shownOpen = mm.open, this.show(mm.replayId, mm.scan, [], mm.openedMark)
         }
       }
-      show(ww, dw, xw, sw) {
-        const Kw = dw.found && xw.reduce(((ww, dw) => function(ww, dw, xw) {
-          const sw = ww.moments.filter((ww => ww.rb >= dw && ww.rb <= xw)).map((ww => ({
-            ...ww,
-            rb: ww.rb - dw
+      show(mm, Hm, Um, dm) {
+        const xm = Hm.found && Um.reduce(((mm, Hm) => function(mm, Hm, Um) {
+          const dm = mm.moments.filter((mm => mm.Rb >= Hm && mm.Rb <= Um)).map((mm => ({
+            ...mm,
+            Rb: mm.Rb - Hm
           })));
           return {
-            ...ww,
-            moments: sw
+            ...mm,
+            moments: dm
           }
-        }(ww, dw.start, dw.end)), dw.found);
+        }(mm, Hm.start, Hm.end)), Hm.found);
         this.shown = {
-          replayId: ww,
-          scan: dw,
-          crops: xw,
-          moments: Kw,
-          openedMark: sw
+          replayId: mm,
+          scan: Hm,
+          crops: Um,
+          moments: xm,
+          openedMark: dm
         }, this.changed()
       }
       changed() {
-        this.listeners.forEach((ww => {
-          ww()
+        this.listeners.forEach((mm => {
+          mm()
         }))
       }
-    }((async function(ww, dw) {
-      var sw;
-      if (ww.byteLength > (null !== (sw = (0, ow.d)().maxBytes) && void 0 !== sw ? sw : 1 / 0)) return null;
-      const Kw = ww.slice(),
-        vw = await xw.e(303).then((() => xw(44366)));
-      if (dw.aborted) return null;
-      const Ow = new vw.default;
-      return new Promise(((ww, xw) => {
-        dw.addEventListener("abort", (() => {
-          Ow.terminate(), ww(null)
-        })), Ow.onmessage = dw => {
-          Ow.terminate(), ww(dw.data)
-        }, Ow.onerror = ww => {
-          Ow.terminate(), xw(new Error(`Reading the replay's moments failed: ${ww.message}`))
-        }, Ow.postMessage(Kw, [Kw.buffer])
+    }((async function(mm, Hm) {
+      var dm;
+      if (mm.byteLength > (null !== (dm = (0, Am.b)().maxBytes) && void 0 !== dm ? dm : 1 / 0)) return null;
+      const xm = mm.slice(),
+        Dm = await Um.e(303).then((() => Um(44658)));
+      if (Hm.aborted) return null;
+      const Bm = new Dm.default;
+      return new Promise(((mm, Um) => {
+        Hm.addEventListener("abort", (() => {
+          Bm.terminate(), mm(null)
+        })), Bm.onmessage = Hm => {
+          Bm.terminate(), mm(Hm.data)
+        }, Bm.onerror = mm => {
+          Bm.terminate(), Um(new Error(`Reading the replay's moments failed: ${mm.message}`))
+        }, Bm.postMessage(xm, [xm.buffer])
       }))
     }), (() => {
-      var ww, dw;
-      return null !== (ww = null === (dw = Kw.gameBridge.latest("replay")) || void 0 === dw ? void 0 : dw.id) && void 0 !== ww ? ww : null
+      var mm, Hm;
+      return null !== (mm = null === (Hm = xm.gameBridge.latest("replay")) || void 0 === Hm ? void 0 : Hm.id) && void 0 !== mm ? mm : null
     }), (() => {
-      var ww, dw;
-      return null !== (ww = null === (dw = Kw.gameBridge.latest("replayEdits")) || void 0 === dw ? void 0 : dw.playbackMark) && void 0 !== ww ? ww : null
+      var mm, Hm;
+      return null !== (mm = null === (Hm = xm.gameBridge.latest("replayEdits")) || void 0 === Hm ? void 0 : Hm.playbackMark) && void 0 !== mm ? mm : null
     }));
-    let mw = !1;
+    let am = !1;
 
-    function Dw() {
-      return mw
+    function km() {
+      return am
     }
-    async function Yw(ww, dw) {
-      const xw = mw;
-      mw = void 0 !== dw.matchKey;
+    async function Rm(mm, Hm) {
+      const Um = am;
+      am = void 0 !== Hm.matchKey;
       try {
-        await bw.open(ww, (() => (0, ow.d)().open(ww, dw)), (0, vw.c)(ww, dw))
-      } catch (sw) {
-        throw mw = xw, sw
+        await bm.open(mm, (() => (0, Am.b)().open(mm, Hm)), (0, Dm.d)(mm, Hm))
+      } catch (dm) {
+        throw am = Um, dm
       }
     }
 
-    function tw(ww, dw, xw) {
-      bw.noteCrop(ww, dw, xw)
+    function lm(mm, Hm, Um) {
+      bm.noteCrop(mm, Hm, Um)
     }
 
-    function Mw(ww, dw) {
-      const [, xw] = (0, sw.useReducer)((ww => ww + 1), 0);
-      (0, sw.useEffect)((() => (xw(), bw.subscribe(xw))), []), (0, sw.useEffect)((() => {
-        bw.noteReplayId(ww)
-      }), [ww]);
-      const Kw = bw.momentsFor(ww),
-        ow = bw.openedMarkFor(ww),
-        vw = bw.followedFor(ww),
-        Ow = (0, sw.useMemo)((() => null === Kw ? null : function(ww, dw, xw, sw) {
-          return null !== dw && ww.names.has(dw.Rs) && (dw.whole || null === sw || (0, Hw.z)(xw, sw)) ? {
-            ...ww,
-            me: dw.Rs
-          } : ww
-        }(Kw, vw, dw, ow)), [Kw, vw, dw, ow]),
-        Cw = bw.scopeFor(ww),
-        mw = null === Ow || null === Ow.me ? "all" : null !== Cw && void 0 !== Cw ? Cw : Ow.ownRecording ? "me" : "all",
-        Dw = (0, sw.useMemo)((() => null === Ow ? [] : function(ww, dw) {
-          const xw = new Sw(ww, null === ww.me ? "all" : dw);
-          return ww.moments.filter((ww => xw.shows(ww))).map((ww => xw.marker(ww)))
-        }(Ow, mw)), [Ow, mw]),
-        Yw = (0, sw.useCallback)((dw => {
-          null !== ww && bw.chooseScope(ww, dw)
-        }), [ww]);
-      return (0, sw.useMemo)((() => {
-        if (null === Ow || 0 === Ow.moments.length) return null;
-        const ww = null === Ow.me ? null : Ow.ownRecording ? "Me" : Ow.names.get(Ow.me) || Ww,
-          dw = Ow.ownRecording ? null : ow;
+    function Im(mm, Hm) {
+      const [, Um] = (0, dm.useReducer)((mm => mm + 1), 0);
+      (0, dm.useEffect)((() => (Um(), bm.subscribe(Um))), []), (0, dm.useEffect)((() => {
+        bm.noteReplayId(mm)
+      }), [mm]);
+      const xm = bm.momentsFor(mm),
+        Am = bm.openedMarkFor(mm),
+        Dm = bm.followedFor(mm),
+        Bm = (0, dm.useMemo)((() => null === xm ? null : function(mm, Hm, Um, dm) {
+          return null !== Hm && mm.names.has(Hm.Kd) && (Hm.whole || null === dm || (0, hm.u)(Um, dm)) ? {
+            ...mm,
+            me: Hm.Kd
+          } : mm
+        }(xm, Dm, Hm, Am)), [xm, Dm, Hm, Am]),
+        Fm = bm.scopeFor(mm),
+        am = null === Bm || null === Bm.me ? "all" : null !== Fm && void 0 !== Fm ? Fm : Bm.ownRecording ? "me" : "all",
+        km = (0, dm.useMemo)((() => null === Bm ? [] : function(mm, Hm) {
+          const Um = new Lm(mm, null === mm.me ? "all" : Hm);
+          return mm.moments.filter((mm => Um.shows(mm))).map((mm => Um.marker(mm)))
+        }(Bm, am)), [Bm, am]),
+        Rm = (0, dm.useCallback)((Hm => {
+          null !== mm && bm.chooseScope(mm, Hm)
+        }), [mm]);
+      return (0, dm.useMemo)((() => {
+        if (null === Bm || 0 === Bm.moments.length) return null;
+        const mm = null === Bm.me ? null : Bm.ownRecording ? "Me" : Bm.names.get(Bm.me) || Pm,
+          Hm = Bm.ownRecording ? null : Am;
         return {
-          markers: Dw,
-          followed: ww,
-          scope: mw,
-          onScopeChange: Yw,
-          gameMark: dw
+          markers: km,
+          followed: mm,
+          scope: am,
+          onScopeChange: Rm,
+          gameMark: Hm
         }
-      }), [Ow, Dw, Yw, ow, mw])
+      }), [Bm, km, Rm, Am, am])
     }
   },
-  10788: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => Iw,
-      f: () => Dw,
-      i: () => Yw,
-      m: () => tw
+  10872: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => pm,
+      f: () => km,
+      h: () => Rm,
+      i: () => lm
     });
-    var sw = xw(2826),
-      Kw = xw(2849),
-      ow = xw(10790),
-      vw = xw(10795),
-      Ow = xw(7196),
-      Ww = xw(10806),
-      Sw = xw(10829),
-      Cw = xw(10839),
-      Hw = xw(2303);
-    let bw = !1;
-    const mw = new Set;
+    var dm = Um(2704),
+      xm = Um(2727),
+      Am = Um(10877),
+      Dm = Um(10885),
+      Bm = Um(7214),
+      Pm = Um(10896),
+      Lm = Um(10916),
+      Fm = Um(10930),
+      hm = Um(2179);
+    let bm = !1;
+    const am = new Set;
 
-    function Dw(ww) {
-      return mw.has(ww)
+    function km(mm) {
+      return am.has(mm)
     }
-    async function Yw(ww, dw) {
-      const xw = await (0, ow.b)(ww).catch((dw => {
-          throw dw instanceof Error && dw.message === vw.c.matchNotKept.text && mw.add(ww), dw
+    async function Rm(mm, Hm) {
+      const Um = await (0, Am.c)(mm).catch((Hm => {
+          throw Hm instanceof Error && Hm.message === Dm.c.matchNotKept.text && am.add(mm), Hm
         })),
         {
-          followEntityId: sw
-        } = dw;
-      await Vw(null === sw ? xw : {
-        bytes: xw.bytes,
+          followEntityId: dm
+        } = Hm;
+      await sm(null === dm ? Um : {
+        bytes: Um.bytes,
         source: {
-          ...xw.source,
-          followEntityId: sw
+          ...Um.source,
+          followEntityId: dm
         }
       }, {
-        fromStart: "start" === dw.from
+        fromStart: "start" === Hm.from
       })
     }
-    async function tw(ww, dw) {
-      if (!bw && Mw(ww)) {
-        bw = !0;
+    async function lm(mm, Hm) {
+      if (!bm && Im(mm)) {
+        bm = !0;
         try {
-          if (!await (0, Sw.e)() || !Mw(ww)) return;
-          const sw = await (0, ow.b)(ww).catch((dw => {
-            var xw;
-            dw instanceof Error && dw.message === vw.c.matchNotKept.text && (mw.add(ww), (null === (xw = Kw.c.values.matchReplay) || void 0 === xw ? void 0 : xw.key) === ww && Kw.c.apply({
+          if (!await (0, Lm.c)() || !Im(mm)) return;
+          const dm = await (0, Am.c)(mm).catch((Hm => {
+            var Um;
+            Hm instanceof Error && Hm.message === Dm.c.matchNotKept.text && (am.add(mm), (null === (Um = xm.c.values.matchReplay) || void 0 === Um ? void 0 : Um.key) === mm && xm.c.apply({
               matchReplay: null
             }));
-            throw dw
+            throw Hm
           }));
-          if (!Mw(ww)) return;
-          (0, Hw.i)();
+          if (!Im(mm)) return;
+          (0, hm.d)();
           const {
-            pathname: Ow,
-            search: Ww
+            pathname: Bm,
+            search: Pm
           } = window.location;
-          Ow.startsWith("/play/") && (0, Cw.g)(Ow + Ww);
+          Bm.startsWith("/play/") && (0, Fm.l)(Bm + Pm);
           try {
-            await Vw({
-              bytes: sw.bytes,
+            await sm({
+              bytes: dm.bytes,
               source: {
-                ...sw.source,
-                followEntityId: dw
+                ...dm.source,
+                followEntityId: Hm
               }
             }, {
               fromStart: !1
             })
-          } catch (xw) {
-            throw nw() && (0, Cw.g)("/"), xw
+          } catch (Um) {
+            throw Nm() && (0, Fm.l)("/"), Um
           }
         } finally {
-          bw = !1
+          bm = !1
         }
       }
     }
 
-    function Mw(ww) {
-      var dw;
-      return (null === (dw = Kw.c.values.matchReplay) || void 0 === dw ? void 0 : dw.key) === ww && nw() && !(0, Ow.g)()
+    function Im(mm) {
+      var Hm;
+      return (null === (Hm = xm.c.values.matchReplay) || void 0 === Hm ? void 0 : Hm.key) === mm && Nm() && !(0, Bm.f)()
     }
 
-    function nw() {
+    function Nm() {
       const {
-        websocketUrl: ww,
-        replay: dw
-      } = sw.gameBridge.latest("connectedGame");
-      return null !== ww && !dw
+        websocketUrl: mm,
+        replay: Hm
+      } = dm.gameBridge.latest("connectedGame");
+      return null !== mm && !Hm
     }
-    async function Vw(ww, dw) {
+    async function sm(mm, Hm) {
       let {
-        fromStart: xw
-      } = dw;
-      await Nw({
-        bytes: ww.bytes,
-        source: xw ? {
-          ...ww.source,
-          fromStart: xw
-        } : ww.source
-      }), sw.gameBridge.send("setReplayPlaying", !0)
+        fromStart: Um
+      } = Hm;
+      await Mm({
+        bytes: mm.bytes,
+        source: Um ? {
+          ...mm.source,
+          fromStart: Um
+        } : mm.source
+      }), dm.gameBridge.send("setReplayPlaying", !0)
     }
-    async function Iw(ww) {
-      await Nw(ww);
+    async function pm(mm) {
+      await Mm(mm);
       const {
-        fromStart: dw,
-        followEntityId: xw,
-        matchKey: Kw
-      } = ww.source;
-      !0 !== dw && null === (null !== xw && void 0 !== xw ? xw : null) && void 0 === Kw || sw.gameBridge.send("setReplayPlaying", !0)
+        fromStart: Hm,
+        followEntityId: Um,
+        matchKey: xm
+      } = mm.source;
+      !0 !== Hm && null === (null !== Um && void 0 !== Um ? Um : null) && void 0 === xm || dm.gameBridge.send("setReplayPlaying", !0)
     }
-    async function Nw(ww) {
+    async function Mm(mm) {
       let {
-        bytes: dw,
-        source: xw
-      } = ww;
-      (0, Ow.i)(!0), await (0, Ww.i)(dw, xw), !0 === xw.fromStart && sw.gameBridge.send("playReplayFromStart", null)
+        bytes: Hm,
+        source: Um
+      } = mm;
+      (0, Bm.h)(!0), await (0, Pm.e)(Hm, Um), !0 === Um.fromStart && dm.gameBridge.send("playReplayFromStart", null)
     }
   },
-  10790: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => Yw,
-      c: () => Dw,
-      g: () => mw,
-      i: () => Hw,
-      m: () => bw
+  10877: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => Rm,
+      e: () => km,
+      i: () => am,
+      m: () => hm,
+      q: () => bm
     });
-    var sw = xw(10802),
-      Kw = xw(456),
-      ow = xw(2100),
-      vw = xw(113),
-      Ow = xw(1481),
-      Ww = xw(10795);
-    const Sw = "~potg",
-      Cw = "~start";
+    var dm = Um(10888),
+      xm = Um(454),
+      Am = Um(1988),
+      Dm = Um(106),
+      Bm = Um(1385),
+      Pm = Um(10885);
+    const Lm = "~potg",
+      Fm = "~start";
 
-    function Hw(ww, dw) {
+    function hm(mm, Hm) {
       const {
-        from: xw,
-        followEntityId: Kw
-      } = dw, ow = null !== Kw && sw.b.test(Kw) ? `~${Kw}` : "";
-      return "start" === xw ? "" === ow ? ww : `${ww}${Cw}${ow}` : `${ww}${Sw}${ow}`
+        from: Um,
+        followEntityId: xm
+      } = Hm, Am = null !== xm && dm.d.test(xm) ? `~${xm}` : "";
+      return "start" === Um ? "" === Am ? mm : `${mm}${Fm}${Am}` : `${mm}${Lm}${Am}`
     }
 
-    function bw() {
-      const ww = vw.currentUrl.getSearchParam(vw.MATCH_REPLAY_PARAM);
-      return null === ww ? null : (vw.currentUrl.removeSearchParam(vw.MATCH_REPLAY_PARAM), function(ww) {
-        const dw = ww.includes(Cw),
-          xw = dw ? Cw : Sw,
-          Kw = ww.indexOf(xw),
-          ow = Kw < 0 ? ww : ww.slice(0, Kw);
-        if (!(0, sw.m)(ow)) return null;
-        if (Kw < 0) return {
-          key: ow,
+    function bm() {
+      const mm = Dm.currentUrl.getSearchParam(Dm.MATCH_REPLAY_PARAM);
+      return null === mm ? null : (Dm.currentUrl.removeSearchParam(Dm.MATCH_REPLAY_PARAM), function(mm) {
+        const Hm = mm.includes(Fm),
+          Um = Hm ? Fm : Lm,
+          xm = mm.indexOf(Um),
+          Am = xm < 0 ? mm : mm.slice(0, xm);
+        if (!(0, dm.m)(Am)) return null;
+        if (xm < 0) return {
+          key: Am,
           start: {
             from: "start",
             followEntityId: null
           }
         };
-        const vw = ww.slice(Kw + xw.length);
-        return "" === vw || vw.startsWith("~") ? {
-          key: ow,
+        const Dm = mm.slice(xm + Um.length);
+        return "" === Dm || Dm.startsWith("~") ? {
+          key: Am,
           start: {
-            from: dw ? "start" : "playOfTheGame",
-            followEntityId: sw.b.test(vw.slice(1)) ? vw.slice(1) : null
+            from: Hm ? "start" : "playOfTheGame",
+            followEntityId: dm.d.test(Dm.slice(1)) ? Dm.slice(1) : null
           }
         } : null
-      }(ww))
+      }(mm))
     }
 
-    function mw() {
-      return vw.currentUrl.getSearchParam(vw.MATCH_REPLAY_PARAM)
+    function am() {
+      return Dm.currentUrl.getSearchParam(Dm.MATCH_REPLAY_PARAM)
     }
 
-    function Dw(ww) {
-      let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mw();
-      if (null === dw) return ww;
-      const xw = new URL(ww, window.location.origin);
-      return xw.searchParams.set(vw.MATCH_REPLAY_PARAM, dw), xw.pathname + xw.search + xw.hash
+    function km(mm) {
+      let Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : am();
+      if (null === Hm) return mm;
+      const Um = new URL(mm, window.location.origin);
+      return Um.searchParams.set(Dm.MATCH_REPLAY_PARAM, Hm), Um.pathname + Um.search + Um.hash
     }
-    async function Yw(ww) {
-      (0, Ww.e)(Ww.c.matchDownloading);
+    async function Rm(mm) {
+      (0, Pm.j)(Pm.c.matchDownloading);
       try {
         return {
-          bytes: await ow.d.getMatchReplay(await Ow.userContextManager.getCurrentUserContext(), ww),
+          bytes: await Am.d.getMatchReplay(await Bm.userContextManager.getCurrentUserContext(), mm),
           source: {
-            fileName: ww.slice(ww.lastIndexOf("/") + 1),
-            matchKey: ww
+            fileName: mm.slice(mm.lastIndexOf("/") + 1),
+            matchKey: mm
           }
         }
-      } catch (dw) {
-        const ww = dw instanceof Kw.d && 435 === dw.httpCode && (0, sw.i)(dw.responseBody) ? Ww.c.matchNotKept : Ww.c.matchDownloadFailed;
-        throw new Error(ww.text, {
-          cause: dw
+      } catch (Hm) {
+        const mm = Hm instanceof xm.b && 435 === Hm.httpCode && (0, dm.i)(Hm.responseBody) ? Pm.c.matchNotKept : Pm.c.matchDownloadFailed;
+        throw new Error(mm.text, {
+          cause: Hm
         })
       } finally {
-        (0, Ww.d)(Ww.c.matchDownloading)
+        (0, Pm.g)(Pm.c.matchDownloading)
       }
     }
   },
-  10818: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => Ww,
-      d: () => Ow
+  10909: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Pm,
+      e: () => Bm
     });
-    var sw = xw(10802);
-    const Kw = (new TextEncoder).encode("BLXFOLLO"),
-      ow = "w",
-      vw = "m";
+    var dm = Um(10888);
+    const xm = (new TextEncoder).encode("BLXFOLLO"),
+      Am = "w",
+      Dm = "m";
 
-    function Ow(ww, dw) {
-      if (null === dw || !sw.b.test(dw.Rs)) return ww;
-      const xw = (new TextEncoder).encode(`${dw.whole?ow:vw}${dw.Rs}`),
-        Ow = new Uint8Array(ww.length + xw.length + 1 + Kw.length);
-      return Ow.set(ww), Ow.set(xw, ww.length), Ow[ww.length + xw.length] = xw.length, Ow.set(Kw, ww.length + xw.length + 1), Ow
+    function Bm(mm, Hm) {
+      if (null === Hm || !dm.d.test(Hm.Kd)) return mm;
+      const Um = (new TextEncoder).encode(`${Hm.whole?Am:Dm}${Hm.Kd}`),
+        Bm = new Uint8Array(mm.length + Um.length + 1 + xm.length);
+      return Bm.set(mm), Bm.set(Um, mm.length), Bm[mm.length + Um.length] = Um.length, Bm.set(xm, mm.length + Um.length + 1), Bm
     }
 
-    function Ww(ww, dw) {
-      var xw;
-      const Ow = null !== (xw = dw.followEntityId) && void 0 !== xw ? xw : null;
-      return null !== Ow ? {
-        Rs: Ow,
-        whole: !0 === dw.fromStart
-      } : void 0 === dw.matchKey ? function(ww) {
-        const dw = ww.length - Kw.length - 1,
-          xw = Kw.every(((xw, sw) => ww[dw + 1 + sw] === xw));
-        if (dw < 0 || !xw || ww[dw] > dw) return null;
-        const Ow = (new TextDecoder).decode(ww.subarray(dw - ww[dw], dw)),
-          Ww = Ow.slice(1);
-        return Ow[0] !== ow && Ow[0] !== vw || !sw.b.test(Ww) ? null : {
-          Rs: Ww,
-          whole: Ow[0] === ow
+    function Pm(mm, Hm) {
+      var Um;
+      const Bm = null !== (Um = Hm.followEntityId) && void 0 !== Um ? Um : null;
+      return null !== Bm ? {
+        Kd: Bm,
+        whole: !0 === Hm.fromStart
+      } : void 0 === Hm.matchKey ? function(mm) {
+        const Hm = mm.length - xm.length - 1,
+          Um = xm.every(((Um, dm) => mm[Hm + 1 + dm] === Um));
+        if (Hm < 0 || !Um || mm[Hm] > Hm) return null;
+        const Bm = (new TextDecoder).decode(mm.subarray(Hm - mm[Hm], Hm)),
+          Pm = Bm.slice(1);
+        return Bm[0] !== Am && Bm[0] !== Dm || !dm.d.test(Pm) ? null : {
+          Kd: Pm,
+          whole: Bm[0] === Am
         }
-      }(ww) : null
+      }(mm) : null
     }
   },
-  10839: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => Ow,
-      f: () => ow,
-      g: () => Kw
+  10930: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      e: () => Bm,
+      i: () => Am,
+      l: () => xm
     });
-    let sw = "/";
+    let dm = "/";
 
-    function Kw(ww) {
-      sw = ww
+    function xm(mm) {
+      dm = mm
     }
 
-    function ow() {
-      return sw
+    function Am() {
+      return dm
     }
-    let vw = !1;
-    async function Ow(ww, dw) {
-      if (!vw) {
-        vw = !0;
+    let Dm = !1;
+    async function Bm(mm, Hm) {
+      if (!Dm) {
+        Dm = !0;
         try {
           const [{
-            reloadBloxd: sw
+            reloadBloxd: dm
           }, {
-            NotificationProvider: Kw
-          }] = await Promise.all([Promise.resolve().then((() => xw(2579))), Promise.resolve().then((() => xw(1897)))]);
-          if (!ww || !0 === await Kw.showPromptPopup({
+            NotificationProvider: xm
+          }] = await Promise.all([Promise.resolve().then((() => Um(2438))), Promise.resolve().then((() => Um(1814)))]);
+          if (!mm || !0 === await xm.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               tone: "destructive",
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void sw(dw)
-        } catch (sw) {
-          console.error("Leaving the replay failed", sw)
+            }).getResult()) return void dm(Hm)
+        } catch (dm) {
+          console.error("Leaving the replay failed", dm)
         }
-        vw = !1
+        Dm = !1
       }
     }
   },
-  10837: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => ow,
-      e: () => vw
+  10924: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => Am,
+      g: () => Dm
     });
-    var sw = xw(2826),
-      Kw = xw(1897);
-    async function ow(ww) {
-      return !0 === await Kw.NotificationProvider.showPromptPopup({
-        title: ww,
+    var dm = Um(2704),
+      xm = Um(1814);
+    async function Am(mm) {
+      return !0 === await xm.NotificationProvider.showPromptPopup({
+        title: mm,
         confirmText: "general:yes",
         cancelText: "general:no"
       }).getResult()
     }
-    async function vw(ww) {
-      return null === sw.gameBridge.latest("connectedGame").websocketUrl || ow(ww)
+    async function Dm(mm) {
+      return null === dm.gameBridge.latest("connectedGame").websocketUrl || Am(mm)
     }
   },
-  10802: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => Cw,
-      f: () => vw,
-      i: () => Kw,
-      m: () => bw
+  10888: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Fm,
+      h: () => Dm,
+      i: () => xm,
+      m: () => bm
     });
-    const sw = {
+    const dm = {
       reason: "matchNotKept"
     };
 
-    function Kw(ww) {
-      return "object" === typeof ww && null !== ww && ww.reason === sw.reason
+    function xm(mm) {
+      return "object" === typeof mm && null !== mm && mm.reason === dm.reason
     }
-    const ow = "replays/m/",
-      vw = 7776e6,
-      Ow = "A-Za-z0-9_",
-      Ww = new RegExp(`^${ow.replace(/\//g,"\\/")}\\d{8}\\/[${Ow}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    const Am = "replays/m/",
+      Dm = 7776e6,
+      Bm = "A-Za-z0-9_",
+      Pm = new RegExp(`^${Am.replace(/\//g,"\\/")}\\d{8}\\/[${Bm}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
 
-    function Sw(ww) {
-      return "string" === typeof ww && Ww.test(ww)
+    function Lm(mm) {
+      return "string" === typeof mm && Pm.test(mm)
     }
-    const Cw = /^[0-9A-Za-z_-]{1,24}$/;
-    const Hw = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
-    new RegExp(`(${Ww.source})|(${Hw.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
+    const Fm = /^[0-9A-Za-z_-]{1,24}$/;
+    const hm = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
+    new RegExp(`(${Pm.source})|(${hm.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
 
-    function bw(ww) {
-      return Sw(ww) || function(ww) {
-        return "string" === typeof ww && Hw.test(ww)
-      }(ww)
+    function bm(mm) {
+      return Lm(mm) || function(mm) {
+        return "string" === typeof mm && hm.test(mm)
+      }(mm)
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

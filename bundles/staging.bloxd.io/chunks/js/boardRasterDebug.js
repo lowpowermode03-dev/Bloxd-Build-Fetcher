@@ -1,25 +1,25 @@
 export const id = 8;
 export const ids = [8];
 export const modules = {
-  8387: (ww, dw, xw) => {
-    xw.d(dw, {
-      c: () => Ow,
-      d: () => Ww,
-      f: () => bw,
-      h: () => vw,
-      l: () => mw,
-      o: () => Dw
+  8430: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => Bm,
+      e: () => Pm,
+      h: () => bm,
+      l: () => Dm,
+      o: () => am,
+      s: () => km
     });
-    var sw = xw(1847),
-      Kw = xw(8394);
-    const ow = "skyblock_hub";
+    var dm = Um(1762),
+      xm = Um(8435);
+    const Am = "skyblock_hub";
 
-    function vw() {
-      var ww;
-      const dw = (0, sw.e)();
-      return dw.gameNameWithVariation !== ow || null === dw.websocketUrl ? null : `${dw.websocketUrl} ${null!==(ww=dw.lobbyName)&&void 0!==ww?ww:""}`
+    function Dm() {
+      var mm;
+      const Hm = (0, dm.b)();
+      return Hm.gameNameWithVariation !== Am || null === Hm.websocketUrl ? null : `${Hm.websocketUrl} ${null!==(mm=Hm.lobbyName)&&void 0!==mm?mm:""}`
     }
-    const Ow = new Map([
+    const Bm = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      Ww = "other",
-      Sw = new Map;
-    let Cw = null,
-      Hw = new Map;
+      Pm = "other",
+      Lm = new Map;
+    let Fm = null,
+      hm = new Map;
 
-    function bw() {
-      Sw.clear(), Cw = null
+    function bm() {
+      Lm.clear(), Fm = null
     }
 
-    function mw(ww, dw, xw, sw) {
-      var ow, bw;
-      const mw = vw();
-      if (null === mw) return;
-      mw !== Cw && (Sw.clear(), Cw = mw);
-      const Dw = (0, Kw.h)(ww, {}),
-        Yw = "string" === typeof Dw.opts ? Dw.opts : null,
-        tw = "string" === typeof Dw.top ? Dw.top : null,
-        Mw = JSON.stringify(null !== (ow = Dw.around) && void 0 !== ow ? ow : null),
-        nw = function(ww) {
-          var dw;
-          const xw = null === (dw = (0, Kw.h)(ww, null)) || void 0 === dw ? void 0 : dw.leaderboard;
-          return "string" === typeof xw ? xw : ""
-        }(Yw),
-        Vw = null !== (bw = Ow.get(nw)) && void 0 !== bw ? bw : Ww;
-      let Iw = Hw.get(Vw);
-      void 0 === Iw && (Iw = {
+    function am(mm, Hm, Um, dm) {
+      var Am, bm;
+      const am = Dm();
+      if (null === am) return;
+      am !== Fm && (Lm.clear(), Fm = am);
+      const km = (0, xm.l)(mm, {}),
+        Rm = "string" === typeof km.opts ? km.opts : null,
+        lm = "string" === typeof km.top ? km.top : null,
+        Im = JSON.stringify(null !== (Am = km.around) && void 0 !== Am ? Am : null),
+        Nm = function(mm) {
+          var Hm;
+          const Um = null === (Hm = (0, xm.l)(mm, null)) || void 0 === Hm ? void 0 : Hm.leaderboard;
+          return "string" === typeof Um ? Um : ""
+        }(Rm),
+        sm = null !== (bm = Bm.get(Nm)) && void 0 !== bm ? bm : Pm;
+      let pm = hm.get(sm);
+      void 0 === pm && (pm = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,258 +61,258 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, Hw.set(Vw, Iw)), Iw.rasters++, Iw.pixels += dw * xw, Iw.ms += sw;
-      const Nw = Sw.get(nw);
-      void 0 === Nw ? Iw.first++ : Nw.text === ww ? Iw.same++ : Nw.top !== tw ? Iw.top++ : Nw.around !== Mw ? Iw.around++ : Iw.opts++, Sw.set(nw, {
-        text: ww,
-        top: tw,
-        around: Mw
+      }, hm.set(sm, pm)), pm.rasters++, pm.pixels += Hm * Um, pm.ms += dm;
+      const Mm = Lm.get(Nm);
+      void 0 === Mm ? pm.first++ : Mm.text === mm ? pm.same++ : Mm.top !== lm ? pm.top++ : Mm.around !== Im ? pm.around++ : pm.opts++, Lm.set(Nm, {
+        text: mm,
+        top: lm,
+        around: Im
       })
     }
 
-    function Dw() {
-      const ww = Hw;
-      return Hw = new Map, ww
+    function km() {
+      const mm = hm;
+      return hm = new Map, mm
     }
   },
-  8383: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      startBoardRasterDebug: () => Yw
+  8428: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      startBoardRasterDebug: () => Rm
     });
-    var sw = xw(8387);
-    const Kw = 6e4,
-      ow = 5,
-      vw = [...sw.c.values(), sw.d];
-    var Ow = xw(2482);
-    const Ww = 1e3,
-      Sw = [];
-    let Cw = 0,
-      Hw = 0,
-      bw = 0,
-      mw = 0,
-      Dw = !1;
+    var dm = Um(8430);
+    const xm = 6e4,
+      Am = 5,
+      Dm = [...dm.b.values(), dm.e];
+    var Bm = Um(2342);
+    const Pm = 1e3,
+      Lm = [];
+    let Fm = 0,
+      hm = 0,
+      bm = 0,
+      am = 0,
+      km = !1;
 
-    function Yw() {
-      (0, Ow.p)() && (0, Ow.z)((() => {
-        Mw(), nw()
-      })), mw = Date.now(), document.addEventListener("visibilitychange", (() => {
-        Dw ||= document.hidden
-      })), setInterval(tw, Ww)
+    function Rm() {
+      (0, Bm.s)() && (0, Bm.C)((() => {
+        Im(), Nm()
+      })), am = Date.now(), document.addEventListener("visibilitychange", (() => {
+        km ||= document.hidden
+      })), setInterval(lm, Pm)
     }
 
-    function tw() {
-      const ww = Date.now(),
-        dw = Math.max(0, ww - mw);
-      mw = ww;
-      const xw = Dw || document.hidden;
-      if (Dw = document.hidden, null === (0, sw.h)()) return Mw(), void(0, sw.f)();
-      Hw += dw, xw && (bw += dw), Hw >= Kw && Mw()
+    function lm() {
+      const mm = Date.now(),
+        Hm = Math.max(0, mm - am);
+      am = mm;
+      const Um = km || document.hidden;
+      if (km = document.hidden, null === (0, dm.l)()) return Im(), void(0, dm.h)();
+      hm += Hm, Um && (bm += Hm), hm >= xm && Im()
     }
 
-    function Mw() {
-      const ww = (0, sw.o)();
-      if (0 === ww.size && (0 === Hw || bw >= Hw)) return Hw = 0, void(bw = 0);
-      const dw = function(ww) {
+    function Im() {
+      const mm = (0, dm.s)();
+      if (0 === mm.size && (0 === hm || bm >= hm)) return hm = 0, void(bm = 0);
+      const Hm = function(mm) {
         let {
-          minute: dw,
-          hubMs: xw,
-          hiddenMs: sw,
-          counts: Kw
-        } = ww;
-        const ow = [`boards v1 min=${dw} hubS=${Math.round(xw/1e3)} hidS=${Math.round(sw/1e3)}`];
-        for (const Ow of vw) {
-          const ww = Kw.get(Ow);
-          if (void 0 === ww || 0 === ww.rasters) continue;
-          const dw = (ww.pixels / 1e6).toFixed(1);
-          ow.push(`${Ow}=${ww.rasters}/${ww.first}/${ww.same}/${ww.top}/${ww.around}/${ww.opts}/${dw}/${Math.round(ww.ms)}`)
+          minute: Hm,
+          hubMs: Um,
+          hiddenMs: dm,
+          counts: xm
+        } = mm;
+        const Am = [`boards v1 min=${Hm} hubS=${Math.round(Um/1e3)} hidS=${Math.round(dm/1e3)}`];
+        for (const Bm of Dm) {
+          const mm = xm.get(Bm);
+          if (void 0 === mm || 0 === mm.rasters) continue;
+          const Hm = (mm.pixels / 1e6).toFixed(1);
+          Am.push(`${Bm}=${mm.rasters}/${mm.first}/${mm.same}/${mm.top}/${mm.around}/${mm.opts}/${Hm}/${Math.round(mm.ms)}`)
         }
-        return 1 === ow.length && ow.push("none"), ow.join(" ")
+        return 1 === Am.length && Am.push("none"), Am.join(" ")
       }({
-        minute: Cw,
-        hubMs: Hw,
-        hiddenMs: bw,
-        counts: ww
+        minute: Fm,
+        hubMs: hm,
+        hiddenMs: bm,
+        counts: mm
       });
-      Cw++, Hw = 0, bw = 0, (0, Ow.p)() ? (Sw.push(dw), Sw.length >= ow && nw()) : (0, Ow.h)("boards", dw)
+      Fm++, hm = 0, bm = 0, (0, Bm.s)() ? (Lm.push(Hm), Lm.length >= Am && Nm()) : (0, Bm.j)("boards", Hm)
     }
 
-    function nw() {
-      for (const ww of Sw.splice(0))(0, Ow.h)("boards", ww)
+    function Nm() {
+      for (const mm of Lm.splice(0))(0, Bm.j)("boards", mm)
     }
   },
-  8394: (ww, dw, xw) => {
-    xw.d(dw, {
-      b: () => Yw,
-      c: () => Dw,
-      g: () => bw,
-      h: () => Cw,
-      k: () => Hw
+  8435: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => Rm,
+      f: () => km,
+      h: () => bm,
+      l: () => Fm,
+      o: () => hm
     });
-    var sw = xw(4770),
-      Kw = xw(161);
-    const ow = 1024,
-      vw = 1536,
-      Ow = 2 * sw.f + 1,
-      Ww = new Intl.NumberFormat("en", {
+    var dm = Um(4714),
+      xm = Um(151);
+    const Am = 1024,
+      Dm = 1536,
+      Bm = 2 * dm.f + 1,
+      Pm = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      Sw = 1.5;
+      Lm = 1.5;
 
-    function Cw(ww, dw, xw) {
-      if ("string" !== typeof ww) return dw;
+    function Fm(mm, Hm, Um) {
+      if ("string" !== typeof mm) return Hm;
       try {
-        const xw = JSON.parse(ww);
-        return xw && "object" === typeof xw ? xw : dw
-      } catch (sw) {
-        return void 0 !== xw && console.error(`Couldn't parse ${xw}`, sw), dw
+        const Um = JSON.parse(mm);
+        return Um && "object" === typeof Um ? Um : Hm
+      } catch (dm) {
+        return void 0 !== Um && console.error(`Couldn't parse ${Um}`, dm), Hm
       }
     }
 
-    function Hw(ww) {
-      return Cw(ww, null, "a leaderboard's rows")
+    function hm(mm) {
+      return Fm(mm, null, "a leaderboard's rows")
     }
 
-    function bw(ww, dw) {
-      var xw, sw;
-      return null !== dw && void 0 !== dw ? dw : {
-        status: null !== (xw = ww.status) && void 0 !== xw ? xw : "loading",
-        entries: null !== (sw = ww.entries) && void 0 !== sw ? sw : []
+    function bm(mm, Hm) {
+      var Um, dm;
+      return null !== Hm && void 0 !== Hm ? Hm : {
+        status: null !== (Um = mm.status) && void 0 !== Um ? Um : "loading",
+        entries: null !== (dm = mm.entries) && void 0 !== dm ? dm : []
       }
     }
 
-    function mw(ww, dw) {
-      return "number" === typeof ww && Number.isFinite(ww) && ww > 0 ? ww : dw
+    function am(mm, Hm) {
+      return "number" === typeof mm && Number.isFinite(mm) && mm > 0 ? mm : Hm
     }
 
-    function Dw(ww, dw) {
-      const xw = mw(ww.size, 1);
-      let sw = mw(ww.width, mw(2.5 * xw, 2.5)),
-        Kw = mw(ww.height, mw(3.75 * xw, 3.75));
-      Number.isFinite(ow * Kw / sw) && Number.isFinite(vw * sw / Kw) || (sw = 2.5, Kw = 3.75);
-      const Ow = Kw / sw,
-        Ww = Math.max(1, Math.min(ow, dw / Ow));
+    function km(mm, Hm) {
+      const Um = am(mm.size, 1);
+      let dm = am(mm.width, am(2.5 * Um, 2.5)),
+        xm = am(mm.height, am(3.75 * Um, 3.75));
+      Number.isFinite(Am * xm / dm) && Number.isFinite(Dm * dm / xm) || (dm = 2.5, xm = 3.75);
+      const Bm = xm / dm,
+        Pm = Math.max(1, Math.min(Am, Hm / Bm));
       return {
-        width: sw,
-        height: Kw,
-        layoutWidth: Math.max(ow, vw / Ow),
-        layoutHeight: Math.max(vw, ow * Ow),
-        pixelWidth: Math.round(Ww),
-        pixelHeight: Math.round(Math.max(1, Math.min(dw, Ww * Ow)))
+        width: dm,
+        height: xm,
+        layoutWidth: Math.max(Am, Dm / Bm),
+        layoutHeight: Math.max(Dm, Am * Bm),
+        pixelWidth: Math.round(Pm),
+        pixelHeight: Math.round(Math.max(1, Math.min(Hm, Pm * Bm)))
       }
     }
 
-    function Yw(ww, dw, xw, vw, Cw, Hw) {
-      ww.setTransform(1, 0, 0, 1, 0, 0), ww.fillStyle = Kw.w.defaultNameTagBackground, ww.fillRect(0, 0, dw, xw), ww.scale(dw / vw.layoutWidth, xw / vw.layoutHeight), ww.translate((vw.layoutWidth - ow) / 2, 0),
-        function(ww, dw, xw, ow) {
-          var vw, Cw, Hw, bw;
+    function Rm(mm, Hm, Um, Dm, Fm, hm) {
+      mm.setTransform(1, 0, 0, 1, 0, 0), mm.fillStyle = xm.q.defaultNameTagBackground, mm.fillRect(0, 0, Hm, Um), mm.scale(Hm / Dm.layoutWidth, Um / Dm.layoutHeight), mm.translate((Dm.layoutWidth - Am) / 2, 0),
+        function(mm, Hm, Um, Am) {
+          var Dm, Fm, hm, bm;
           const {
-            top: mw,
-            around: Dw,
-            showPlayerText: Yw,
-            localPlayerDbId: nw
-          } = xw, {
-            whiteUiText: Vw,
-            grayUiText: Iw,
-            yellowUiText: Nw
-          } = Kw.w;
-          ww.textBaseline = "middle";
-          const Pw = function(dw, xw, sw, Kw, ow, vw) {
-              let Ow = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              ww.font = `bold ${Kw}px 'Jetbrains Mono', monospace`, ww.fillStyle = ow, ww.textAlign = Ow;
-              let Ww = dw.replace(/[\r\n\t]/g, " ");
-              if (ww.measureText(Ww).width > vw) {
-                for (; Ww.length > 0 && ww.measureText(`${Ww}\u2026`).width > vw;) Ww = Ww.slice(0, -1);
-                Ww += "\u2026"
+            top: am,
+            around: km,
+            showPlayerText: Rm,
+            localPlayerDbId: Nm
+          } = Um, {
+            whiteUiText: sm,
+            grayUiText: pm,
+            yellowUiText: Mm
+          } = xm.q;
+          mm.textBaseline = "middle";
+          const Km = function(Hm, Um, dm, xm, Am, Dm) {
+              let Bm = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              mm.font = `bold ${xm}px 'Jetbrains Mono', monospace`, mm.fillStyle = Am, mm.textAlign = Bm;
+              let Pm = Hm.replace(/[\r\n\t]/g, " ");
+              if (mm.measureText(Pm).width > Dm) {
+                for (; Pm.length > 0 && mm.measureText(`${Pm}\u2026`).width > Dm;) Pm = Pm.slice(0, -1);
+                Pm += "\u2026"
               }
-              ww.fillText(Ww, xw, sw)
+              mm.fillText(Pm, Um, dm)
             },
-            yw = dw => {
-              ww.fillStyle = Vw, ww.globalAlpha = .15, ww.fillRect(24, dw, 976, 2), ww.globalAlpha = 1
+            Qm = Hm => {
+              mm.fillStyle = sm, mm.globalAlpha = .15, mm.fillRect(24, Hm, 976, 2), mm.globalAlpha = 1
             },
-            Ew = null === nw ? null : (0, Kw.Xb)(nw),
-            fw = ww => null !== Ew && ww.playerHash === Ew,
-            Jw = tw(mw.entries, sw.g),
-            pw = "ready" === mw.status && Jw.length > 0,
-            Tw = null === Dw ? [] : tw(Dw.entries, Ow),
-            Uw = Jw.some(fw),
-            iw = null === Dw ? null : function(ww) {
-              const dw = ww;
-              if (!dw || !Number.isFinite(dw.rank) || !Number.isFinite(dw.tied) || !Number.isFinite(dw.total)) return null;
-              return dw
-            }(Dw.standing),
-            aw = Tw.find(fw),
-            Aw = Jw.find(fw),
-            jw = null === iw || void 0 === aw ? null : {
-              value: aw.value,
-              rank: iw.rank
+            qm = null === Nm ? null : (0, xm.ac)(Nm),
+            cm = mm => null !== qm && mm.playerHash === qm,
+            Xm = lm(am.entries, dm.h),
+            tm = "ready" === am.status && Xm.length > 0,
+            jm = null === km ? [] : lm(km.entries, Bm),
+            Zm = Xm.some(cm),
+            Cm = null === km ? null : function(mm) {
+              const Hm = mm;
+              if (!Hm || !Number.isFinite(Hm.rank) || !Number.isFinite(Hm.tied) || !Number.isFinite(Hm.total)) return null;
+              return Hm
+            }(km.standing),
+            nm = jm.find(cm),
+            om = Xm.find(cm),
+            zm = null === Cm || void 0 === nm ? null : {
+              value: nm.value,
+              rank: Cm.rank
             },
-            hw = Mw(Jw, void 0 === Aw || Aw.value === (null === jw || void 0 === jw ? void 0 : jw.value) ? jw : null),
-            qw = Mw(Tw, jw),
-            uw = (ww, dw) => {
-              const xw = ww.findIndex(fw);
-              return xw >= 0 ? dw[xw] : null
+            Jm = Im(Xm, void 0 === om || om.value === (null === zm || void 0 === zm ? void 0 : zm.value) ? zm : null),
+            um = Im(jm, zm),
+            Tm = (mm, Hm) => {
+              const Um = mm.findIndex(cm);
+              return Um >= 0 ? Hm[Um] : null
             },
-            rw = null !== (vw = null !== (Cw = null === iw || void 0 === iw ? void 0 : iw.rank) && void 0 !== Cw ? Cw : uw(Tw, qw)) && void 0 !== vw ? vw : uw(Jw, hw);
-          ww.font = "bold 34px 'Jetbrains Mono', monospace";
-          const lw = [...pw ? hw : [], ...Uw ? [] : qw],
-            kw = Math.min(280, Math.max(0, ...lw.map((dw => ww.measureText(Ww.format(dw)).width)))),
-            Qw = kw <= 80,
-            Rw = Qw ? 80 : 32 + kw,
-            zw = Qw ? 148 : Rw + 28,
-            ew = 660 - zw;
-          Pw(`TOP ${sw.g}  /  ALL TIME`, 24, 52, 28, Iw, 976), Pw(Yw ? String(null !== (Hw = dw.title) && void 0 !== Hw ? Hw : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, Vw, 976), Pw("RANK", 32, 174, 28, Iw, zw - 40), Pw("PLAYER", zw, 174, 28, Iw, ew), Pw(Yw ? String(null !== (bw = dw.scoreLabel) && void 0 !== bw ? bw : "Score").slice(0, 24) : "Score", 992, 174, 28, Iw, 304, "right"), yw(202);
-          const Gw = (ow - 232) / (sw.g + Sw + Ow),
-            Fw = 208 + sw.g * Gw,
-            Zw = Fw + Sw * Gw,
-            Xw = (dw, xw, sw, Kw) => {
-              const ow = fw(dw);
-              ww.fillStyle = ow ? Nw : Vw, ww.globalAlpha = ow ? .15 : Kw ? .035 : 0, ww.fillRect(24, sw - Gw / 2 + 1, 976, Gw - 2), ww.globalAlpha = 1;
-              const vw = ow ? Nw : Vw;
-              Pw(Ww.format(xw), Rw, sw, 34, vw, Qw ? 80 : kw, Qw ? "center" : "right"), Pw(Yw ? String(dw.name).slice(0, 64) : "Player", zw, sw, 34, vw, ew);
-              const Ow = Ww.format(dw.value);
-              Pw(ww.measureText(Ow).width > 304 ? dw.value.toExponential(6) : Ow, 992, sw, 34, vw, 304, "right")
+            em = null !== (Dm = null !== (Fm = null === Cm || void 0 === Cm ? void 0 : Cm.rank) && void 0 !== Fm ? Fm : Tm(jm, um)) && void 0 !== Dm ? Dm : Tm(Xm, Jm);
+          mm.font = "bold 34px 'Jetbrains Mono', monospace";
+          const Sm = [...tm ? Jm : [], ...Zm ? [] : um],
+            rm = Math.min(280, Math.max(0, ...Sm.map((Hm => mm.measureText(Pm.format(Hm)).width)))),
+            gm = rm <= 80,
+            ym = gm ? 80 : 32 + rm,
+            Em = gm ? 148 : ym + 28,
+            Vm = 660 - Em;
+          Km(`TOP ${dm.h}  /  ALL TIME`, 24, 52, 28, pm, 976), Km(Rm ? String(null !== (hm = Hm.title) && void 0 !== hm ? hm : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, sm, 976), Km("RANK", 32, 174, 28, pm, Em - 40), Km("PLAYER", Em, 174, 28, pm, Vm), Km(Rm ? String(null !== (bm = Hm.scoreLabel) && void 0 !== bm ? bm : "Score").slice(0, 24) : "Score", 992, 174, 28, pm, 304, "right"), Qm(202);
+          const Wm = (Am - 232) / (dm.h + Lm + Bm),
+            Om = 208 + dm.h * Wm,
+            fm = Om + Lm * Wm,
+            Gm = (Hm, Um, dm, xm) => {
+              const Am = cm(Hm);
+              mm.fillStyle = Am ? Mm : sm, mm.globalAlpha = Am ? .15 : xm ? .035 : 0, mm.fillRect(24, dm - Wm / 2 + 1, 976, Wm - 2), mm.globalAlpha = 1;
+              const Dm = Am ? Mm : sm;
+              Km(Pm.format(Um), ym, dm, 34, Dm, gm ? 80 : rm, gm ? "center" : "right"), Km(Rm ? String(Hm.name).slice(0, 64) : "Player", Em, dm, 34, Dm, Vm);
+              const Bm = Pm.format(Hm.value);
+              Km(mm.measureText(Bm).width > 304 ? Hm.value.toExponential(6) : Bm, 992, dm, 34, Dm, 304, "right")
             };
-          if (pw)
-            for (const [sw, Kw] of Jw.entries()) Xw(Kw, hw[sw], 208 + (sw + .5) * Gw, sw % 2 === 0);
+          if (tm)
+            for (const [dm, xm] of Xm.entries()) Gm(xm, Jm[dm], 208 + (dm + .5) * Wm, dm % 2 === 0);
           else {
-            const ww = "error" === mw.status,
-              dw = ww ? "Couldn't load leaderboard" : "ready" === mw.status ? "No scores yet" : "Loading leaderboard\u2026",
-              xw = ww ? "Trying again shortly" : "ready" === mw.status ? "Be the first on the board!" : "Fetching the top players",
-              sw = (208 + Fw) / 2;
-            Pw(dw, 512, sw - 28, 40, ww ? Kw.w.redUiText : Vw, 960, "center"), Pw(xw, 512, sw + 27, 30, Iw, 960, "center")
+            const mm = "error" === am.status,
+              Hm = mm ? "Couldn't load leaderboard" : "ready" === am.status ? "No scores yet" : "Loading leaderboard\u2026",
+              Um = mm ? "Trying again shortly" : "ready" === am.status ? "Be the first on the board!" : "Fetching the top players",
+              dm = (208 + Om) / 2;
+            Km(Hm, 512, dm - 28, 40, mm ? xm.q.redUiText : sm, 960, "center"), Km(Um, 512, dm + 27, 30, pm, 960, "center")
           }
-          const Bw = Fw + Sw * Gw / 2;
-          if (null === rw) yw(Bw);
+          const wm = Om + Lm * Wm / 2;
+          if (null === em) Qm(wm);
           else {
-            const dw = null === iw ? 0 : iw.tied - 1,
-              xw = `YOUR RANK #${Ww.format(rw)}${null===iw?"":` of ${Ww.format(iw.total)}`}`;
-            ww.font = "bold 36px 'Jetbrains Mono', monospace";
-            const sw = Math.max(20, Math.min(36, Math.floor(34560 / ww.measureText(xw).width)));
-            Pw(xw, 512, Bw - (dw > 0 ? 15 : 0), sw, Nw, 960, "center"), dw > 0 && Pw(`Tied with ${Ww.format(dw)} other${1===dw?"":"s"}`, 512, Bw + 24, 24, Iw, 960, "center")
+            const Hm = null === Cm ? 0 : Cm.tied - 1,
+              Um = `YOUR RANK #${Pm.format(em)}${null===Cm?"":` of ${Pm.format(Cm.total)}`}`;
+            mm.font = "bold 36px 'Jetbrains Mono', monospace";
+            const dm = Math.max(20, Math.min(36, Math.floor(34560 / mm.measureText(Um).width)));
+            Km(Um, 512, wm - (Hm > 0 ? 15 : 0), dm, Mm, 960, "center"), Hm > 0 && Km(`Tied with ${Pm.format(Hm)} other${1===Hm?"":"s"}`, 512, wm + 24, 24, pm, 960, "center")
           }
-          if (null === Dw) return;
-          const Lw = Zw + Ow * Gw / 2;
-          if (Uw) Pw(`You're in the top ${sw.g}!`, 512, Lw, 40, Nw, 960, "center");
-          else if (0 === Tw.length) Pw("You're not on this board yet", 512, Lw, 34, Iw, 960, "center");
+          if (null === km) return;
+          const Ym = fm + Bm * Wm / 2;
+          if (Zm) Km(`You're in the top ${dm.h}!`, 512, Ym, 40, Mm, 960, "center");
+          else if (0 === jm.length) Km("You're not on this board yet", 512, Ym, 34, pm, 960, "center");
           else
-            for (const [sw, Kw] of Tw.entries()) Xw(Kw, qw[sw], Zw + (sw + .5) * Gw, sw % 2 === 0)
-        }(ww, Cw, Hw, vw.layoutHeight)
+            for (const [dm, xm] of jm.entries()) Gm(xm, um[dm], fm + (dm + .5) * Wm, dm % 2 === 0)
+        }(mm, Fm, hm, Dm.layoutHeight)
     }
 
-    function tw(ww, dw) {
-      return Array.isArray(ww) ? ww.slice(0, dw).filter((ww => ww && Number.isFinite(ww.rank) && Number.isFinite(ww.value))) : []
+    function lm(mm, Hm) {
+      return Array.isArray(mm) ? mm.slice(0, Hm).filter((mm => mm && Number.isFinite(mm.rank) && Number.isFinite(mm.value))) : []
     }
 
-    function Mw(ww, dw) {
-      const xw = [];
-      let sw = !1;
-      return ww.forEach(((Kw, ow) => {
-        if (null !== dw && Kw.value === dw.value) return void xw.push(dw.rank);
-        const vw = ow > 0 && Kw.value === ww[ow - 1].value;
-        vw || (sw = 0 === ow && 1 !== Kw.rank), xw.push(vw && !sw ? xw[ow - 1] : Kw.rank)
-      })), xw
+    function Im(mm, Hm) {
+      const Um = [];
+      let dm = !1;
+      return mm.forEach(((xm, Am) => {
+        if (null !== Hm && xm.value === Hm.value) return void Um.push(Hm.rank);
+        const Dm = Am > 0 && xm.value === mm[Am - 1].value;
+        Dm || (dm = 0 === Am && 1 !== xm.rank), Um.push(Dm && !dm ? Um[Am - 1] : xm.rank)
+      })), Um
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

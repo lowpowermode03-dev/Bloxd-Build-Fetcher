@@ -1,338 +1,338 @@
 export const id = 1;
 export const ids = [1];
 export const modules = {
-  45021: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      drawBlockIcon: () => Pw,
-      drawBlockIconUrl: () => yw,
-      getDrawnBlockIcon: () => Nw,
-      resetBlockIconDrawingForTests: () => nw
+  45298: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      drawBlockIcon: () => Km,
+      drawBlockIconUrl: () => Qm,
+      getDrawnBlockIcon: () => Mm,
+      resetBlockIconDrawingForTests: () => Nm
     });
-    var sw = xw(45023);
-    const Kw = {
+    var dm = Um(45305);
+    const xm = {
         boxes: [
           [0, 0, 0, 1, 1, 1]
         ],
         cropFaces: !1
       },
-      ow = {
+      Am = {
         boxes: [
           [0, 0, 0, 1, .5, 1]
         ],
         cropFaces: !1
       },
-      vw = {
+      Dm = {
         boxes: [
           [0, 0, 0, 1, .5, 1],
           [0, .5, 0, .5, 1, 1]
         ],
         cropFaces: !0
       },
-      Ow = {
+      Bm = {
         boxes: [
           [0, 0, 7 / 16, 1, 1, 9 / 16]
         ],
         cropFaces: !0,
         frameEdges: !0
       },
-      Ww = 1 / 32;
-    const Sw = 1e-6;
+      Pm = 1 / 32;
+    const Lm = 1e-6;
 
-    function Cw(ww, dw, xw, sw) {
+    function Fm(mm, Hm, Um, dm) {
       let {
-        origin: Kw,
-        across: ow,
-        down: vw,
-        texture: Ow,
-        rect: [Ww, Cw, Hw, bw],
-        shade: mw
-      } = sw;
-      const Dw = ow.x * vw.y - ow.y * vw.x;
-      if (Math.abs(Dw) < 1e-9) return;
-      const Yw = [Kw.x, Kw.x + ow.x, Kw.x + vw.x, Kw.x + ow.x + vw.x],
-        tw = [Kw.y, Kw.y + ow.y, Kw.y + vw.y, Kw.y + ow.y + vw.y],
-        Mw = Math.max(0, Math.floor(Math.min(...Yw))),
-        nw = Math.min(xw - 1, Math.ceil(Math.max(...Yw))),
-        Vw = Math.max(0, Math.floor(Math.min(...tw))),
-        Iw = Math.min(xw - 1, Math.ceil(Math.max(...tw)));
-      for (let Nw = Vw; Nw <= Iw; Nw++)
-        for (let sw = Mw; sw <= nw; sw++) {
-          const Yw = sw + .5 - Kw.x,
-            tw = Nw + .5 - Kw.y,
-            Mw = (Yw * vw.y - tw * vw.x) / Dw,
-            nw = (ow.x * tw - ow.y * Yw) / Dw;
-          if (Mw < -Sw || Mw > 1 + Sw || nw < -Sw || nw > 1 + Sw) continue;
-          const Vw = Nw * xw + sw;
-          dw[Vw] = 1;
-          const Iw = Ww + Math.min(Math.max(Mw, 0), 1) * (Hw - Ww),
-            Pw = Cw + Math.min(Math.max(nw, 0), 1) * (bw - Cw),
-            yw = Math.min(Ow.width - 1, Math.floor(Iw * Ow.width)),
-            Ew = 4 * (Math.min(Ow.height - 1, Math.floor(Pw * Ow.height)) * Ow.width + yw),
-            fw = Ow.pixels[Ew + 3] / 255;
-          if (0 === fw) continue;
-          const Jw = 4 * Vw,
-            pw = ww[Jw + 3] / 255 * (1 - fw),
-            Tw = fw + pw;
-          for (let dw = 0; dw < 3; dw++) ww[Jw + dw] = (Ow.pixels[Ew + dw] * mw * fw + ww[Jw + dw] * pw) / Tw;
-          ww[Jw + 3] = 255 * Tw
+        origin: xm,
+        across: Am,
+        down: Dm,
+        texture: Bm,
+        rect: [Pm, Fm, hm, bm],
+        shade: am
+      } = dm;
+      const km = Am.x * Dm.y - Am.y * Dm.x;
+      if (Math.abs(km) < 1e-9) return;
+      const Rm = [xm.x, xm.x + Am.x, xm.x + Dm.x, xm.x + Am.x + Dm.x],
+        lm = [xm.y, xm.y + Am.y, xm.y + Dm.y, xm.y + Am.y + Dm.y],
+        Im = Math.max(0, Math.floor(Math.min(...Rm))),
+        Nm = Math.min(Um - 1, Math.ceil(Math.max(...Rm))),
+        sm = Math.max(0, Math.floor(Math.min(...lm))),
+        pm = Math.min(Um - 1, Math.ceil(Math.max(...lm)));
+      for (let Mm = sm; Mm <= pm; Mm++)
+        for (let dm = Im; dm <= Nm; dm++) {
+          const Rm = dm + .5 - xm.x,
+            lm = Mm + .5 - xm.y,
+            Im = (Rm * Dm.y - lm * Dm.x) / km,
+            Nm = (Am.x * lm - Am.y * Rm) / km;
+          if (Im < -Lm || Im > 1 + Lm || Nm < -Lm || Nm > 1 + Lm) continue;
+          const sm = Mm * Um + dm;
+          Hm[sm] = 1;
+          const pm = Pm + Math.min(Math.max(Im, 0), 1) * (hm - Pm),
+            Km = Fm + Math.min(Math.max(Nm, 0), 1) * (bm - Fm),
+            Qm = Math.min(Bm.width - 1, Math.floor(pm * Bm.width)),
+            qm = 4 * (Math.min(Bm.height - 1, Math.floor(Km * Bm.height)) * Bm.width + Qm),
+            cm = Bm.pixels[qm + 3] / 255;
+          if (0 === cm) continue;
+          const Xm = 4 * sm,
+            tm = mm[Xm + 3] / 255 * (1 - cm),
+            jm = cm + tm;
+          for (let Hm = 0; Hm < 3; Hm++) mm[Xm + Hm] = (Bm.pixels[qm + Hm] * am * cm + mm[Xm + Hm] * tm) / jm;
+          mm[Xm + 3] = 255 * jm
         }
     }
-    var Hw = xw(44749),
-      bw = xw(44728),
-      mw = xw(44752);
-    const Dw = new Map,
-      Yw = new Map,
-      tw = new Map,
-      Mw = new Map;
+    var hm = Um(45036),
+      bm = Um(45022),
+      am = Um(45042);
+    const km = new Map,
+      Rm = new Map,
+      lm = new Map,
+      Im = new Map;
 
-    function nw() {
-      Dw.clear(), Yw.clear(), tw.clear(), Mw.clear()
+    function Nm() {
+      km.clear(), Rm.clear(), lm.clear(), Im.clear()
     }
 
-    function Vw(ww, dw, xw) {
-      return `${dw}|${xw}|${ww}`
+    function sm(mm, Hm, Um) {
+      return `${Hm}|${Um}|${mm}`
     }
 
-    function Iw(ww, dw, xw) {
-      let sw = ww.get(dw);
-      return void 0 === sw && (sw = xw().catch((xw => {
-        throw ww.delete(dw), xw
-      })), ww.set(dw, sw)), sw
+    function pm(mm, Hm, Um) {
+      let dm = mm.get(Hm);
+      return void 0 === dm && (dm = Um().catch((Um => {
+        throw mm.delete(Hm), Um
+      })), mm.set(Hm, dm)), dm
     }
 
-    function Nw(ww, dw) {
-      let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return Yw.get(Vw(ww, dw, xw))
+    function Mm(mm, Hm) {
+      let Um = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return Rm.get(sm(mm, Hm, Um))
     }
 
-    function Pw(ww, dw, xw, sw) {
-      const Kw = Vw(ww, dw, xw);
-      return Iw(Dw, Kw, (async () => {
-        const ow = await Ew(sw(ww), dw, xw);
-        return Yw.set(Kw, ow), ow
+    function Km(mm, Hm, Um, dm) {
+      const xm = sm(mm, Hm, Um);
+      return pm(km, xm, (async () => {
+        const Am = await qm(dm(mm), Hm, Um);
+        return Rm.set(xm, Am), Am
       }))
     }
 
-    function yw(ww, dw, xw, sw) {
-      return Iw(tw, Vw(ww, dw, xw), (async () => {
-        const Kw = sw(ww),
-          ow = await (0, bw.b)(Kw, dw, xw);
-        if (null !== ow) return ow;
-        const vw = await Ew(Kw, dw, xw);
-        return (0, mw.t)("encodeMs", (() => vw.toDataURL()))
+    function Qm(mm, Hm, Um, dm) {
+      return pm(lm, sm(mm, Hm, Um), (async () => {
+        const xm = dm(mm),
+          Am = await (0, bm.c)(xm, Hm, Um);
+        if (null !== Am) return Am;
+        const Dm = await qm(xm, Hm, Um);
+        return (0, am.n)("encodeMs", (() => Dm.toDataURL()))
       }))
     }
-    async function Ew(ww, dw, xw) {
+    async function qm(mm, Hm, Um) {
       let {
-        top: Sw,
-        left: Hw,
-        right: bw,
-        itemType: Dw
-      } = ww;
-      const [Yw, tw, Mw] = await Promise.all([fw(Sw), fw(Hw), fw(bw)]);
-      return (0, mw.q)(!1), (0, mw.t)("rasterMs", (() => {
-        const ww = function(ww, dw, xw, Kw) {
-            const ow = (0, sw.i)(xw, Kw),
-              vw = ow * sw.d.across,
-              Ow = ow * sw.d.down,
-              Sw = ow * sw.d.up,
-              Hw = Math.max(...dw.boxes.map((ww => ww[4]))),
-              bw = xw / 2,
-              mw = Ow + (xw - Ow - Ow - Hw * Sw) / 2,
-              Dw = (ww, dw, xw) => ({
-                x: bw + (ww - xw) * vw,
-                y: mw - Ow + (ww + xw) * Ow + (Hw - dw) * Sw
+        top: Lm,
+        left: hm,
+        right: bm,
+        itemType: km
+      } = mm;
+      const [Rm, lm, Im] = await Promise.all([cm(Lm), cm(hm), cm(bm)]);
+      return (0, am.l)(!1), (0, am.n)("rasterMs", (() => {
+        const mm = function(mm, Hm, Um, xm) {
+            const Am = (0, dm.h)(Um, xm),
+              Dm = Am * dm.c.across,
+              Bm = Am * dm.c.down,
+              Lm = Am * dm.c.up,
+              hm = Math.max(...Hm.boxes.map((mm => mm[4]))),
+              bm = Um / 2,
+              am = Bm + (Um - Bm - Bm - hm * Lm) / 2,
+              km = (mm, Hm, Um) => ({
+                x: bm + (mm - Um) * Dm,
+                y: am - Bm + (mm + Um) * Bm + (hm - Hm) * Lm
               }),
-              Yw = (ww, xw, sw, Kw, ow, vw) => ({
-                origin: ww,
+              Rm = (mm, Um, dm, xm, Am, Dm) => ({
+                origin: mm,
                 across: {
-                  x: xw.x - ww.x,
-                  y: xw.y - ww.y
+                  x: Um.x - mm.x,
+                  y: Um.y - mm.y
                 },
                 down: {
-                  x: sw.x - ww.x,
-                  y: sw.y - ww.y
+                  x: dm.x - mm.x,
+                  y: dm.y - mm.y
                 },
-                texture: Kw,
-                rect: dw.cropFaces ? ow : [0, 0, 1, 1],
-                shade: vw
+                texture: xm,
+                rect: Hm.cropFaces ? Am : [0, 0, 1, 1],
+                shade: Dm
               }),
-              tw = new Uint8ClampedArray(xw * xw * 4),
-              Mw = new Uint8Array(xw * xw),
-              nw = sw.f;
-            for (const [sw, Vw, Iw, Nw, Pw, yw] of dw.boxes) {
-              const Kw = Yw(Dw(Nw, Pw, yw), Dw(Nw, Pw, Iw), Dw(Nw, Vw, yw), ww.right, dw.frameEdges ? [0, 1 - Pw, Ww, 1 - Vw] : [1 - yw, 1 - Pw, 1 - Iw, 1 - Vw], nw.right),
-                ow = Yw(Dw(sw, Pw, yw), Dw(Nw, Pw, yw), Dw(sw, Vw, yw), ww.left, [sw, 1 - Pw, Nw, 1 - Vw], nw.left),
-                vw = Yw(Dw(sw, Pw, Iw), Dw(Nw, Pw, Iw), Dw(sw, Pw, yw), ww.top, dw.frameEdges ? [sw, 1 - Ww, Nw, 1] : [sw, Iw, Nw, yw], nw.top);
-              for (const ww of [Kw, ow, vw]) Cw(tw, Mw, xw, ww)
+              lm = new Uint8ClampedArray(Um * Um * 4),
+              Im = new Uint8Array(Um * Um),
+              Nm = dm.f;
+            for (const [dm, sm, pm, Mm, Km, Qm] of Hm.boxes) {
+              const xm = Rm(km(Mm, Km, Qm), km(Mm, Km, pm), km(Mm, sm, Qm), mm.right, Hm.frameEdges ? [0, 1 - Km, Pm, 1 - sm] : [1 - Qm, 1 - Km, 1 - pm, 1 - sm], Nm.right),
+                Am = Rm(km(dm, Km, Qm), km(Mm, Km, Qm), km(dm, sm, Qm), mm.left, [dm, 1 - Km, Mm, 1 - sm], Nm.left),
+                Dm = Rm(km(dm, Km, pm), km(Mm, Km, pm), km(dm, Km, Qm), mm.top, Hm.frameEdges ? [dm, 1 - Pm, Mm, 1] : [dm, pm, Mm, Qm], Nm.top);
+              for (const mm of [xm, Am, Dm]) Fm(lm, Im, Um, mm)
             }
-            return (0, sw.m)(tw, xw, Kw, (ww => 1 === Mw[ww])), tw
+            return (0, dm.k)(lm, Um, xm, (mm => 1 === Im[mm])), lm
           }({
-            top: Yw,
-            left: tw,
-            right: Mw
-          }, function(ww) {
-            return "SlabBlock" === ww ? ow : "PaneBlock" === ww ? Ow : "StairsBlock" === ww ? vw : Kw
-          }(Dw), dw, xw),
-          Sw = document.createElement("canvas");
-        Sw.width = dw, Sw.height = dw;
-        const Hw = Sw.getContext("2d", {
+            top: Rm,
+            left: lm,
+            right: Im
+          }, function(mm) {
+            return "SlabBlock" === mm ? Am : "PaneBlock" === mm ? Bm : "StairsBlock" === mm ? Dm : xm
+          }(km), Hm, Um),
+          Lm = document.createElement("canvas");
+        Lm.width = Hm, Lm.height = Hm;
+        const hm = Lm.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!Hw) throw new Error("Failed to get 2D context");
-        return Hw.putImageData(new ImageData(ww, dw, dw), 0, 0), Sw
+        if (!hm) throw new Error("Failed to get 2D context");
+        return hm.putImageData(new ImageData(mm, Hm, Hm), 0, 0), Lm
       }))
     }
 
-    function fw(ww) {
-      return Iw(Mw, (0, Hw.g)(ww), (async () => {
-        if ("string" === typeof ww) return Jw(ww);
+    function cm(mm) {
+      return pm(Im, (0, hm.e)(mm), (async () => {
+        if ("string" === typeof mm) return Xm(mm);
         const {
-          sheetUrl: dw,
-          top: xw,
-          size: sw,
-          fileUrl: Kw
-        } = ww;
+          sheetUrl: Hm,
+          top: Um,
+          size: dm,
+          fileUrl: xm
+        } = mm;
         try {
-          return pw(await (0, bw.l)(dw), xw, sw, sw)
+          return tm(await (0, bm.r)(Hm), Um, dm, dm)
         } catch {
-          return Jw(Kw)
+          return Xm(xm)
         }
       }))
     }
-    async function Jw(ww) {
-      const dw = await (0, bw.j)(ww);
-      return pw(dw, 0, dw.width, dw.height)
+    async function Xm(mm) {
+      const Hm = await (0, bm.p)(mm);
+      return tm(Hm, 0, Hm.width, Hm.height)
     }
 
-    function pw(ww, dw, xw, sw) {
-      return (0, mw.t)("textureMs", (() => {
-        const Kw = document.createElement("canvas");
-        Kw.width = xw, Kw.height = sw;
-        const ow = Kw.getContext("2d", {
+    function tm(mm, Hm, Um, dm) {
+      return (0, am.n)("textureMs", (() => {
+        const xm = document.createElement("canvas");
+        xm.width = Um, xm.height = dm;
+        const Am = xm.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!ow) throw new Error("Failed to get 2D context");
-        return ow.drawImage(ww, 0, dw, xw, sw, 0, 0, xw, sw), {
-          width: xw,
-          height: sw,
-          pixels: ow.getImageData(0, 0, xw, sw).data
+        if (!Am) throw new Error("Failed to get 2D context");
+        return Am.drawImage(mm, 0, Hm, Um, dm, 0, 0, Um, dm), {
+          width: Um,
+          height: dm,
+          pixels: Am.getImageData(0, 0, Um, dm).data
         }
       }))
     }
   },
-  45023: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => sw,
-      f: () => Ww,
-      i: () => vw,
-      m: () => bw,
-      p: () => Sw
+  45305: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      c: () => dm,
+      f: () => Pm,
+      h: () => Dm,
+      k: () => bm,
+      l: () => Lm
     });
-    const sw = {
+    const dm = {
         across: Math.SQRT1_2,
         down: Math.SQRT1_2 / 2,
         up: Math.sqrt(3) / 2
       },
-      Kw = .6,
-      ow = {
-        width: 2 * sw.across,
-        height: 2 * sw.down + sw.up
+      xm = .6,
+      Am = {
+        width: 2 * dm.across,
+        height: 2 * dm.down + dm.up
       };
 
-    function vw(ww, dw) {
-      const xw = dw > 0 ? dw + 1 : 0,
-        vw = ww * Kw - dw / sw.across;
-      return Math.max(0, Math.min(vw, (ww - 2 * xw) / ow.height))
+    function Dm(mm, Hm) {
+      const Um = Hm > 0 ? Hm + 1 : 0,
+        Dm = mm * xm - Hm / dm.across;
+      return Math.max(0, Math.min(Dm, (mm - 2 * Um) / Am.height))
     }
-    const Ow = [15, 15, 15],
-      Ww = {
+    const Bm = [15, 15, 15],
+      Pm = {
         top: 1,
         left: .85,
         right: .7
       };
 
-    function Sw(ww, dw, xw, sw) {
+    function Lm(mm, Hm, Um, dm) {
       const {
-        vertices: Kw,
-        uvs: Ow,
-        indices: Ww,
-        shades: Sw
-      } = ww, Cw = function(ww, dw) {
-        const xw = vw(ww, dw),
-          sw = ow.width * xw,
-          Kw = ow.height * xw;
+        vertices: xm,
+        uvs: Bm,
+        indices: Pm,
+        shades: Lm
+      } = mm, Fm = function(mm, Hm) {
+        const Um = Dm(mm, Hm),
+          dm = Am.width * Um,
+          xm = Am.height * Um;
         return {
-          left: (ww - sw) / 2,
-          top: (ww - Kw) / 2,
-          width: sw,
-          height: Kw
+          left: (mm - dm) / 2,
+          top: (mm - xm) / 2,
+          width: dm,
+          height: xm
         }
-      }(xw, sw), Hw = new Float32Array(Kw.length);
-      for (let ow = 0; ow < Kw.length; ow += 3) Hw[ow] = Cw.left + Kw[ow] * Cw.width, Hw[ow + 1] = Cw.top + Kw[ow + 1] * Cw.height, Hw[ow + 2] = Kw[ow + 2];
-      const mw = new Float32Array(xw * xw).fill(-1 / 0),
-        Dw = new Uint8ClampedArray(xw * xw * 4),
-        Yw = 255 * ww.alphaCutoff;
-      for (let ow = 0; ow < Ww.length; ow += 3) {
-        const [ww, sw, Kw] = [Ww[ow], Ww[ow + 1], Ww[ow + 2]], [vw, Cw, bw] = [3 * ww, 3 * sw, 3 * Kw], [tw, Mw, nw, Vw, Iw, Nw] = [Hw[vw], Hw[vw + 1], Hw[Cw], Hw[Cw + 1], Hw[bw], Hw[bw + 1]], Pw = (nw - tw) * (Nw - Mw) - (Iw - tw) * (Vw - Mw);
-        if (Math.abs(Pw) < 1e-9) continue;
-        const yw = Sw[ow / 3],
-          [Ew, fw, Jw, pw, Tw, Uw] = [Ow[2 * ww], Ow[2 * ww + 1], Ow[2 * sw], Ow[2 * sw + 1], Ow[2 * Kw], Ow[2 * Kw + 1]],
-          iw = Math.max(0, Math.floor(Math.min(tw, nw, Iw))),
-          aw = Math.min(xw - 1, Math.ceil(Math.max(tw, nw, Iw))),
-          Aw = Math.max(0, Math.floor(Math.min(Mw, Vw, Nw))),
-          jw = Math.min(xw - 1, Math.ceil(Math.max(Mw, Vw, Nw)));
-        for (let ow = Aw; ow <= jw; ow++)
-          for (let ww = iw; ww <= aw; ww++) {
-            const [sw, Kw] = [ww + .5, ow + .5], Ow = ((sw - tw) * (Nw - Mw) - (Iw - tw) * (Kw - Mw)) / Pw, Ww = ((nw - tw) * (Kw - Mw) - (sw - tw) * (Vw - Mw)) / Pw, Sw = 1 - Ow - Ww;
-            if (Sw < 0 || Ow < 0 || Ww < 0) continue;
-            const iw = Sw * Hw[vw + 2] + Ow * Hw[Cw + 2] + Ww * Hw[bw + 2],
-              aw = ow * xw + ww;
-            if (iw <= mw[aw]) continue;
-            const Aw = Math.max(0, Math.min(dw.width - 1, Math.floor((Sw * Ew + Ow * Jw + Ww * Tw) * dw.width))),
-              jw = 4 * (Math.max(0, Math.min(dw.height - 1, Math.floor((Sw * fw + Ow * pw + Ww * Uw) * dw.height))) * dw.width + Aw);
-            dw.pixels[jw + 3] < Yw || (mw[aw] = iw, Dw[4 * aw] = dw.pixels[jw] * yw, Dw[4 * aw + 1] = dw.pixels[jw + 1] * yw, Dw[4 * aw + 2] = dw.pixels[jw + 2] * yw, Dw[4 * aw + 3] = 255)
+      }(Um, dm), hm = new Float32Array(xm.length);
+      for (let Am = 0; Am < xm.length; Am += 3) hm[Am] = Fm.left + xm[Am] * Fm.width, hm[Am + 1] = Fm.top + xm[Am + 1] * Fm.height, hm[Am + 2] = xm[Am + 2];
+      const am = new Float32Array(Um * Um).fill(-1 / 0),
+        km = new Uint8ClampedArray(Um * Um * 4),
+        Rm = 255 * mm.alphaCutoff;
+      for (let Am = 0; Am < Pm.length; Am += 3) {
+        const [mm, dm, xm] = [Pm[Am], Pm[Am + 1], Pm[Am + 2]], [Dm, Fm, bm] = [3 * mm, 3 * dm, 3 * xm], [lm, Im, Nm, sm, pm, Mm] = [hm[Dm], hm[Dm + 1], hm[Fm], hm[Fm + 1], hm[bm], hm[bm + 1]], Km = (Nm - lm) * (Mm - Im) - (pm - lm) * (sm - Im);
+        if (Math.abs(Km) < 1e-9) continue;
+        const Qm = Lm[Am / 3],
+          [qm, cm, Xm, tm, jm, Zm] = [Bm[2 * mm], Bm[2 * mm + 1], Bm[2 * dm], Bm[2 * dm + 1], Bm[2 * xm], Bm[2 * xm + 1]],
+          Cm = Math.max(0, Math.floor(Math.min(lm, Nm, pm))),
+          nm = Math.min(Um - 1, Math.ceil(Math.max(lm, Nm, pm))),
+          om = Math.max(0, Math.floor(Math.min(Im, sm, Mm))),
+          zm = Math.min(Um - 1, Math.ceil(Math.max(Im, sm, Mm)));
+        for (let Am = om; Am <= zm; Am++)
+          for (let mm = Cm; mm <= nm; mm++) {
+            const [dm, xm] = [mm + .5, Am + .5], Bm = ((dm - lm) * (Mm - Im) - (pm - lm) * (xm - Im)) / Km, Pm = ((Nm - lm) * (xm - Im) - (dm - lm) * (sm - Im)) / Km, Lm = 1 - Bm - Pm;
+            if (Lm < 0 || Bm < 0 || Pm < 0) continue;
+            const Cm = Lm * hm[Dm + 2] + Bm * hm[Fm + 2] + Pm * hm[bm + 2],
+              nm = Am * Um + mm;
+            if (Cm <= am[nm]) continue;
+            const om = Math.max(0, Math.min(Hm.width - 1, Math.floor((Lm * qm + Bm * Xm + Pm * jm) * Hm.width))),
+              zm = 4 * (Math.max(0, Math.min(Hm.height - 1, Math.floor((Lm * cm + Bm * tm + Pm * Zm) * Hm.height))) * Hm.width + om);
+            Hm.pixels[zm + 3] < Rm || (am[nm] = Cm, km[4 * nm] = Hm.pixels[zm] * Qm, km[4 * nm + 1] = Hm.pixels[zm + 1] * Qm, km[4 * nm + 2] = Hm.pixels[zm + 2] * Qm, km[4 * nm + 3] = 255)
           }
       }
-      return bw(Dw, xw, sw), Dw
+      return bm(km, Um, dm), km
     }
-    let Cw = NaN,
-      Hw = new Int32Array(0);
+    let Fm = NaN,
+      hm = new Int32Array(0);
 
-    function bw(ww, dw, xw) {
-      let sw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : dw => 0 !== ww[4 * dw + 3];
-      const Kw = new Uint8Array(dw * dw);
-      for (let Ow = 0; Ow < dw * dw; Ow++) Kw[Ow] = sw(Ow) ? 1 : 0;
-      const ow = (ww, xw) => ww >= 0 && xw >= 0 && ww < dw && xw < dw && 0 === Kw[xw * dw + ww],
-        vw = new Float32Array(dw * dw).fill(1 / 0),
-        Ww = function(ww) {
-          if (ww !== Cw) {
-            const dw = Math.ceil(ww + 1),
-              xw = [];
-            for (let sw = -dw; sw <= dw; sw++)
-              for (let Kw = -dw; Kw <= dw; Kw++) {
-                const dw = Kw * Kw + sw * sw;
-                dw > 0 && dw < (ww + 1) ** 2 && xw.push(Kw, sw, dw)
+    function bm(mm, Hm, Um) {
+      let dm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Hm => 0 !== mm[4 * Hm + 3];
+      const xm = new Uint8Array(Hm * Hm);
+      for (let Bm = 0; Bm < Hm * Hm; Bm++) xm[Bm] = dm(Bm) ? 1 : 0;
+      const Am = (mm, Um) => mm >= 0 && Um >= 0 && mm < Hm && Um < Hm && 0 === xm[Um * Hm + mm],
+        Dm = new Float32Array(Hm * Hm).fill(1 / 0),
+        Pm = function(mm) {
+          if (mm !== Fm) {
+            const Hm = Math.ceil(mm + 1),
+              Um = [];
+            for (let dm = -Hm; dm <= Hm; dm++)
+              for (let xm = -Hm; xm <= Hm; xm++) {
+                const Hm = xm * xm + dm * dm;
+                Hm > 0 && Hm < (mm + 1) ** 2 && Um.push(xm, dm, Hm)
               }
-            Cw = ww, Hw = Int32Array.from(xw)
+            Fm = mm, hm = Int32Array.from(Um)
           }
-          return Hw
-        }(xw);
-      for (let Ow = 0; Ow < dw; Ow++)
-        for (let ww = 0; ww < dw; ww++) {
-          if (1 === Kw[Ow * dw + ww] && (ow(ww - 1, Ow) || ow(ww + 1, Ow) || ow(ww, Ow - 1) || ow(ww, Ow + 1)))
-            for (let xw = 0; xw < Ww.length; xw += 3) {
-              const sw = ww + Ww[xw],
-                Kw = Ow + Ww[xw + 1];
-              if (sw >= 0 && Kw >= 0 && sw < dw && Kw < dw) {
-                const ww = Kw * dw + sw;
-                vw[ww] = Math.min(vw[ww], Ww[xw + 2])
+          return hm
+        }(Um);
+      for (let Bm = 0; Bm < Hm; Bm++)
+        for (let mm = 0; mm < Hm; mm++) {
+          if (1 === xm[Bm * Hm + mm] && (Am(mm - 1, Bm) || Am(mm + 1, Bm) || Am(mm, Bm - 1) || Am(mm, Bm + 1)))
+            for (let Um = 0; Um < Pm.length; Um += 3) {
+              const dm = mm + Pm[Um],
+                xm = Bm + Pm[Um + 1];
+              if (dm >= 0 && xm >= 0 && dm < Hm && xm < Hm) {
+                const mm = xm * Hm + dm;
+                Dm[mm] = Math.min(Dm[mm], Pm[Um + 2])
               }
             }
         }
-      for (let Sw = 0; Sw < dw * dw; Sw++) 1 !== Kw[Sw] && vw[Sw] !== 1 / 0 && (ww.set(Ow, 4 * Sw), ww[4 * Sw + 3] = Math.round(255 * Math.min(1, xw + 1 - Math.sqrt(vw[Sw]))))
+      for (let Lm = 0; Lm < Hm * Hm; Lm++) 1 !== xm[Lm] && Dm[Lm] !== 1 / 0 && (mm.set(Bm, 4 * Lm), mm[4 * Lm + 3] = Math.round(255 * Math.min(1, Um + 1 - Math.sqrt(Dm[Lm]))))
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

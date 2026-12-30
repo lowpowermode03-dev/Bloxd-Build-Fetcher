@@ -1,40 +1,40 @@
 export const id = 360;
 export const ids = [360];
 export const modules = {
-  55072: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      checkShaderPackPreset: () => Kw,
-      parseShaderPack: () => ow
+  55305: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      checkShaderPackPreset: () => xm,
+      parseShaderPack: () => Am
     });
-    var sw = xw(6402);
+    var dm = Um(6413);
 
-    function Kw(ww) {
-      if (!ww.has("shaderPackPreset")) return;
-      if (null === (0, sw.s)(ww)) throw new Error(`Unknown shaderPackPreset "${ww.get("shaderPackPreset")}" - use ${sw.e.join(", ")}`);
-      const dw = (0, sw.k)(ww);
-      if (void 0 !== dw) throw new Error(`shaderPackPreset= runs its own pack: drop ${dw}`)
+    function xm(mm) {
+      if (!mm.has("shaderPackPreset")) return;
+      if (null === (0, dm.w)(mm)) throw new Error(`Unknown shaderPackPreset "${mm.get("shaderPackPreset")}" - use ${dm.e.join(", ")}`);
+      const Hm = (0, dm.m)(mm);
+      if (void 0 !== Hm) throw new Error(`shaderPackPreset= runs its own pack: drop ${Hm}`)
     }
 
-    function ow(ww) {
-      var dw;
-      const xw = ww.get("shaderPackUrl"),
-        Kw = null !== (dw = ww.get("shaderPackMode")) && void 0 !== dw ? dw : "strict";
-      if (null === xw) {
-        if (ww.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
+    function Am(mm) {
+      var Hm;
+      const Um = mm.get("shaderPackUrl"),
+        xm = null !== (Hm = mm.get("shaderPackMode")) && void 0 !== Hm ? Hm : "strict";
+      if (null === Um) {
+        if (mm.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
         return null
       }
-      if ("lite" !== ww.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on WebGPU only");
-      if (! function(ww) {
-          return "strict" === ww || "allow" === ww
-        }(Kw)) throw new Error(`Unknown shaderPackMode "${Kw}" - use strict or allow`);
-      const ow = (0, sw.n)(ww);
-      if (void 0 !== ow) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${ow.trim()}`);
+      if ("lite" !== mm.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on WebGPU only");
+      if (! function(mm) {
+          return "strict" === mm || "allow" === mm
+        }(xm)) throw new Error(`Unknown shaderPackMode "${xm}" - use strict or allow`);
+      const Am = (0, dm.q)(mm);
+      if (void 0 !== Am) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${Am.trim()}`);
       return {
-        url: xw,
-        mode: Kw
+        url: Um,
+        mode: xm
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

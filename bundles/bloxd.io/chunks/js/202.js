@@ -1,396 +1,396 @@
 export const id = 202;
 export const ids = [202, 210];
 export const modules = {
-  11018: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      SHADER_PACK_PRESETS: () => Ww,
-      isShaderPackPreset: () => Sw,
-      loadShaderPackPreset: () => Hw,
-      shippedPresetOf: () => Cw,
-      toStoredPreset: () => bw,
-      turnOffFailedPreset: () => Dw,
-      withCurrentPreset: () => mw
+  11102: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      SHADER_PACK_PRESETS: () => Pm,
+      isShaderPackPreset: () => Lm,
+      loadShaderPackPreset: () => hm,
+      shippedPresetOf: () => Fm,
+      toStoredPreset: () => bm,
+      turnOffFailedPreset: () => km,
+      withCurrentPreset: () => am
     });
-    var sw = xw(10977),
-      Kw = xw(11021),
-      ow = xw(11024),
-      vw = xw(1279),
-      Ow = xw(6421);
-    const Ww = ["low", "high", "ultra"];
+    var dm = Um(11052),
+      xm = Um(11107),
+      Am = Um(11114),
+      Dm = Um(1207),
+      Bm = Um(6435);
+    const Pm = ["low", "high", "ultra"];
 
-    function Sw(ww) {
-      return Ww.includes(ww)
+    function Lm(mm) {
+      return Pm.includes(mm)
     }
 
-    function Cw(ww) {
-      return Sw(ww.preset) ? ww.preset : void 0
+    function Fm(mm) {
+      return Lm(mm.preset) ? mm.preset : void 0
     }
-    async function Hw(ww) {
+    async function hm(mm) {
       const {
-        PRESET_SOURCES: dw
-      } = await xw.e(341).then((() => xw(44376)));
-      return (0, sw.f)(dw[ww])
+        PRESET_SOURCES: Hm
+      } = await Um.e(341).then((() => Um(44667)));
+      return (0, dm.f)(Hm[mm])
     }
 
-    function bw(ww, dw, xw) {
+    function bm(mm, Hm, Um) {
       return {
-        ...(0, Kw.toStoredShaderPack)(ww, dw),
-        preset: xw
+        ...(0, xm.toStoredShaderPack)(mm, Hm),
+        preset: Um
       }
     }
-    async function mw(ww, dw) {
-      if (!Sw(ww.preset)) return ww;
-      const xw = await Yw(ww.preset);
-      return null === xw || tw(ww, xw) && !(0, Ow.r)(ww.validation) ? ww : await (0, Kw.replaceShaderPack)(ww, xw, dw) ? xw : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), ww)
+    async function am(mm, Hm) {
+      if (!Lm(mm.preset)) return mm;
+      const Um = await Rm(mm.preset);
+      return null === Um || lm(mm, Um) && !(0, Bm.o)(mm.validation) ? mm : await (0, xm.replaceShaderPack)(mm, Um, Hm) ? Um : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), mm)
     }
-    async function Dw(ww) {
-      var dw, xw;
-      if (!Sw(ww.preset)) return;
-      const sw = null !== (0, Ow.l)(ww),
-        Ww = sw ? await Yw(ww.preset) : null,
-        Cw = await (0, ow.e)(!0);
-      if ((null === Cw || void 0 === Cw ? void 0 : Cw.preset) !== ww.preset) return;
-      if (!sw && (!0 !== (null === (dw = Cw.validation) || void 0 === dw ? void 0 : dw.ok) || !tw(Cw, ww))) return;
-      const Hw = null !== Ww && void 0 !== Ww ? Ww : Cw,
-        bw = {
-          clientBuild: (0, vw.g)()
+    async function km(mm) {
+      var Hm, Um;
+      if (!Lm(mm.preset)) return;
+      const dm = null !== (0, Bm.i)(mm),
+        Pm = dm ? await Rm(mm.preset) : null,
+        Fm = await (0, Am.f)(!0);
+      if ((null === Fm || void 0 === Fm ? void 0 : Fm.preset) !== mm.preset) return;
+      if (!dm && (!0 !== (null === (Hm = Fm.validation) || void 0 === Hm ? void 0 : Hm.ok) || !lm(Fm, mm))) return;
+      const hm = null !== Pm && void 0 !== Pm ? Pm : Fm,
+        bm = {
+          clientBuild: (0, Dm.f)()
         };
-      await (0, Kw.replaceShaderPack)(Cw, {
-        ...Hw,
+      await (0, xm.replaceShaderPack)(Fm, {
+        ...hm,
         validation: {
-          ...null !== (xw = Cw.validation) && void 0 !== xw ? xw : Ow.c,
+          ...null !== (Um = Fm.validation) && void 0 !== Um ? Um : Bm.b,
           ok: !1,
-          failedInGame: bw
+          failedInGame: bm
         }
       }, null)
     }
-    async function Yw(ww) {
+    async function Rm(mm) {
       try {
-        return bw(await Hw(ww), null, ww)
-      } catch (dw) {
-        return console.error(`Failed to load shader pack preset ${ww}`, dw), null
+        return bm(await hm(mm), null, mm)
+      } catch (Hm) {
+        return console.error(`Failed to load shader pack preset ${mm}`, Hm), null
       }
     }
 
-    function tw(ww, dw) {
-      const xw = Object.keys(ww.files);
-      return JSON.stringify(ww.manifest) === JSON.stringify(dw.manifest) && xw.length === Object.keys(dw.files).length && xw.every((xw => Object.hasOwn(dw.files, xw) && ww.files[xw] === dw.files[xw]))
+    function lm(mm, Hm) {
+      const Um = Object.keys(mm.files);
+      return JSON.stringify(mm.manifest) === JSON.stringify(Hm.manifest) && Um.length === Object.keys(Hm.files).length && Um.every((Um => Object.hasOwn(Hm.files, Um) && mm.files[Um] === Hm.files[Um]))
     }
   },
-  10977: (ww, dw, xw) => {
-    xw.d(dw, {
-      d: () => Sw,
-      f: () => Cw
+  11052: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      d: () => Lm,
+      f: () => Fm
     });
-    var sw = xw(8748),
-      Kw = xw(8742),
-      ow = xw(6713);
-    const vw = 33554432,
-      Ow = 1024,
-      Ww = 65536;
-    async function Sw(ww) {
-      const dw = (0, ow.o)(ww);
-      if (dw) {
-        if (dw.size > vw) throw new ow.d("shaderPack:loadZipTooBig", {
-          megabytes: String(vw / 1048576)
+    var dm = Um(8818),
+      xm = Um(8811),
+      Am = Um(6756);
+    const Dm = 33554432,
+      Bm = 1024,
+      Pm = 65536;
+    async function Lm(mm) {
+      const Hm = (0, Am.n)(mm);
+      if (Hm) {
+        if (Hm.size > Dm) throw new Am.b("shaderPack:loadZipTooBig", {
+          megabytes: String(Dm / 1048576)
         });
-        return async function(ww) {
-          return Hw((0, ow.j)(ww, Ow).map((dw => ({
-            path: dw.path,
-            read: xw => (0, ow.n)(ww, dw, xw)
+        return async function(mm) {
+          return hm((0, Am.g)(mm, Bm).map((Hm => ({
+            path: Hm.path,
+            read: Um => (0, Am.k)(mm, Hm, Um)
           }))))
-        }(new Uint8Array(await dw.arrayBuffer()))
+        }(new Uint8Array(await Hm.arrayBuffer()))
       }
-      return Hw(ww.map((ww => ({
-        path: (0, ow.l)(ww),
-        read: dw => async function(ww, dw) {
-          return ww.size > dw ? null : new Uint8Array(await ww.arrayBuffer())
-        }(ww, dw)
+      return hm(mm.map((mm => ({
+        path: (0, Am.i)(mm),
+        read: Hm => async function(mm, Hm) {
+          return mm.size > Hm ? null : new Uint8Array(await mm.arrayBuffer())
+        }(mm, Hm)
       }))))
     }
-    async function Cw(ww) {
-      return Hw(Object.keys(ww).map((dw => {
-        const xw = (new TextEncoder).encode(ww[dw]);
+    async function Fm(mm) {
+      return hm(Object.keys(mm).map((Hm => {
+        const Um = (new TextEncoder).encode(mm[Hm]);
         return {
-          path: dw,
-          read: async ww => xw.byteLength > ww ? null : xw
+          path: Hm,
+          read: async mm => Um.byteLength > mm ? null : Um
         }
       })))
     }
-    async function Hw(ww) {
-      const dw = function(ww) {
-          const dw = ww.length > 0 ? ww[0].path.indexOf("/") : -1;
-          if (-1 === dw) return ww;
-          const xw = ww[0].path.slice(0, dw + 1);
-          if (!ww.every((ww => ww.path.startsWith(xw)))) return ww;
-          return ww.map((ww => ({
-            ...ww,
-            path: ww.path.slice(xw.length)
+    async function hm(mm) {
+      const Hm = function(mm) {
+          const Hm = mm.length > 0 ? mm[0].path.indexOf("/") : -1;
+          if (-1 === Hm) return mm;
+          const Um = mm[0].path.slice(0, Hm + 1);
+          if (!mm.every((mm => mm.path.startsWith(Um)))) return mm;
+          return mm.map((mm => ({
+            ...mm,
+            path: mm.path.slice(Um.length)
           })))
-        }(ww.filter((ww => !(0, ow.h)(ww.path)))),
-        xw = dw.filter((ww => "pack.json" === ww.path.toLowerCase()));
-      if (0 === xw.length) throw new ow.d("shaderPack:loadNoManifest");
-      if (xw.length > 1) throw new ow.d("shaderPack:loadDuplicateManifest");
-      const vw = xw[0],
-        Ow = await vw.read(Ww);
-      if (null === Ow) throw new ow.d("shaderPack:loadManifestTooBig", {
-        kilobytes: String(Ww / 1024)
+        }(mm.filter((mm => !(0, Am.f)(mm.path)))),
+        Um = Hm.filter((mm => "pack.json" === mm.path.toLowerCase()));
+      if (0 === Um.length) throw new Am.b("shaderPack:loadNoManifest");
+      if (Um.length > 1) throw new Am.b("shaderPack:loadDuplicateManifest");
+      const Dm = Um[0],
+        Bm = await Dm.read(Pm);
+      if (null === Bm) throw new Am.b("shaderPack:loadManifestTooBig", {
+        kilobytes: String(Pm / 1024)
       });
-      const Sw = function(ww) {
-          let dw;
+      const Lm = function(mm) {
+          let Hm;
           try {
-            dw = JSON.parse(ww)
-          } catch (Sw) {
-            throw new ow.d("shaderPack:loadManifestNotJson", {
-              error: Sw.message
+            Hm = JSON.parse(mm)
+          } catch (Lm) {
+            throw new Am.b("shaderPack:loadManifestNotJson", {
+              error: Lm.message
             }, {
-              cause: Sw
+              cause: Lm
             })
           }
-          if ("object" !== typeof dw || null === dw || Array.isArray(dw)) throw new ow.d("shaderPack:loadManifestNotObject");
+          if ("object" !== typeof Hm || null === Hm || Array.isArray(Hm)) throw new Am.b("shaderPack:loadManifestNotObject");
           const {
-            apiVersion: xw,
-            name: sw,
-            author: vw,
-            description: Ow,
-            keepCircleShadows: Ww
-          } = dw;
-          if (void 0 === xw) throw new ow.d("shaderPack:loadNoApiVersion", {
-            version: String(Kw.e)
+            apiVersion: Um,
+            name: dm,
+            author: Dm,
+            description: Bm,
+            keepCircleShadows: Pm
+          } = Hm;
+          if (void 0 === Um) throw new Am.b("shaderPack:loadNoApiVersion", {
+            version: String(xm.d)
           });
-          if (!(0, Kw.l)(xw)) throw new ow.d("shaderPack:loadWrongApiVersion", {
-            packVersion: JSON.stringify(xw),
-            version: String(Kw.e)
+          if (!(0, xm.i)(Um)) throw new Am.b("shaderPack:loadWrongApiVersion", {
+            packVersion: JSON.stringify(Um),
+            version: String(xm.d)
           });
-          if ("string" !== typeof sw || "" === sw.trim()) throw new ow.d("shaderPack:loadNoName");
-          if (void 0 !== vw && null !== vw && "string" !== typeof vw) throw new ow.d("shaderPack:loadAuthorNotString");
-          if (void 0 !== Ow && null !== Ow && "string" !== typeof Ow) throw new ow.d("shaderPack:loadDescriptionNotString");
-          if (void 0 !== Ww && "boolean" !== typeof Ww) throw new ow.d("shaderPack:loadKeepCircleShadowsNotBoolean");
+          if ("string" !== typeof dm || "" === dm.trim()) throw new Am.b("shaderPack:loadNoName");
+          if (void 0 !== Dm && null !== Dm && "string" !== typeof Dm) throw new Am.b("shaderPack:loadAuthorNotString");
+          if (void 0 !== Bm && null !== Bm && "string" !== typeof Bm) throw new Am.b("shaderPack:loadDescriptionNotString");
+          if (void 0 !== Pm && "boolean" !== typeof Pm) throw new Am.b("shaderPack:loadKeepCircleShadowsNotBoolean");
           return {
-            apiVersion: xw,
-            name: sw,
-            author: "string" === typeof vw ? vw : null,
-            description: "string" === typeof Ow && "" !== Ow.trim() ? Ow : null,
-            keepCircleShadows: !0 === Ww
+            apiVersion: Um,
+            name: dm,
+            author: "string" === typeof Dm ? Dm : null,
+            description: "string" === typeof Bm && "" !== Bm.trim() ? Bm : null,
+            keepCircleShadows: !0 === Pm
           }
-        }(bw(Ow, vw.path)),
-        Cw = dw.filter((ww => ww.path.toLowerCase().endsWith(".wgsl"))).sort(((ww, dw) => (0, sw.m)(ww.path, dw.path)));
-      if (0 === Cw.length) throw new ow.d("shaderPack:loadNoWgsl");
-      if (Cw.length > sw.b) throw new ow.d("shaderPack:loadTooManyWgsl", {
-        count: String(sw.b)
+        }(bm(Bm, Dm.path)),
+        Fm = Hm.filter((mm => mm.path.toLowerCase().endsWith(".wgsl"))).sort(((mm, Hm) => (0, dm.r)(mm.path, Hm.path)));
+      if (0 === Fm.length) throw new Am.b("shaderPack:loadNoWgsl");
+      if (Fm.length > dm.c) throw new Am.b("shaderPack:loadTooManyWgsl", {
+        count: String(dm.c)
       });
-      const Hw = Cw.find(((ww, dw) => dw > 0 && ww.path === Cw[dw - 1].path));
-      if (Hw) throw new ow.d("shaderPack:loadDuplicatePath", {
-        path: Hw.path
+      const hm = Fm.find(((mm, Hm) => Hm > 0 && mm.path === Fm[Hm - 1].path));
+      if (hm) throw new Am.b("shaderPack:loadDuplicatePath", {
+        path: hm.path
       });
-      const mw = [];
-      let Dw = sw.f;
-      for (const Kw of Cw) {
-        const ww = await Kw.read(Dw);
-        if (null === ww) throw new ow.d("shaderPack:loadSourceTooBig", {
-          kilobytes: String(sw.f / 1024)
+      const am = [];
+      let km = dm.g;
+      for (const xm of Fm) {
+        const mm = await xm.read(km);
+        if (null === mm) throw new Am.b("shaderPack:loadSourceTooBig", {
+          kilobytes: String(dm.g / 1024)
         });
-        Dw -= ww.byteLength, mw.push({
-          path: Kw.path,
-          source: bw(ww, Kw.path)
+        km -= mm.byteLength, am.push({
+          path: xm.path,
+          source: bm(mm, xm.path)
         })
       }
       return {
-        manifest: Sw,
-        files: mw
+        manifest: Lm,
+        files: am
       }
     }
 
-    function bw(ww, dw) {
+    function bm(mm, Hm) {
       try {
         return new TextDecoder("utf-8", {
           fatal: !0
-        }).decode(ww)
-      } catch (xw) {
-        throw new ow.d("shaderPack:loadNotUtf8", {
-          path: dw
+        }).decode(mm)
+      } catch (Um) {
+        throw new Am.b("shaderPack:loadNotUtf8", {
+          path: Hm
         }, {
-          cause: xw
+          cause: Um
         })
       }
     }
   },
-  11021: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      forgetOwnShaderPack: () => Nw,
-      forgetShaderPackActiveHint: () => jw,
-      isOtherApiVersion: () => Uw,
-      isShaderPackActive: () => pw,
-      loadOwnShaderPack: () => Iw,
-      pageShaderPackValidationVersion: () => iw,
-      reconcileStoredShaderPackHint: () => Aw,
-      removeShaderPack: () => fw,
-      removeShaderPackIf: () => Jw,
-      replaceShaderPack: () => Pw,
-      restoreOwnShaderPack: () => Vw,
-      saveShaderPack: () => Mw,
-      shaderPackNeedsCheck: () => aw,
-      storedPackOutcome: () => Tw,
-      storedShaderPackFiles: () => Dw,
-      switchShaderPack: () => nw,
-      toStoredShaderPack: () => mw
+  11107: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      forgetOwnShaderPack: () => Mm,
+      forgetShaderPackActiveHint: () => zm,
+      isOtherApiVersion: () => Zm,
+      isShaderPackActive: () => tm,
+      loadOwnShaderPack: () => pm,
+      pageShaderPackValidationVersion: () => Cm,
+      reconcileStoredShaderPackHint: () => om,
+      removeShaderPack: () => cm,
+      removeShaderPackIf: () => Xm,
+      replaceShaderPack: () => Km,
+      restoreOwnShaderPack: () => sm,
+      saveShaderPack: () => Im,
+      shaderPackNeedsCheck: () => nm,
+      storedPackOutcome: () => jm,
+      storedShaderPackFiles: () => km,
+      switchShaderPack: () => Nm,
+      toStoredShaderPack: () => am
     });
-    var sw = xw(8748),
-      Kw = xw(8742),
-      ow = xw(30),
-      vw = xw(6421),
-      Ow = xw(1133),
-      Ww = xw(6384),
-      Sw = xw(11024),
-      Cw = xw(11e3);
-    const Hw = "shaderPackOwn";
-    let bw = null;
+    var dm = Um(8818),
+      xm = Um(8811),
+      Am = Um(25),
+      Dm = Um(6435),
+      Bm = Um(1072),
+      Pm = Um(6392),
+      Lm = Um(11114),
+      Fm = Um(11078);
+    const hm = "shaderPackOwn";
+    let bm = null;
 
-    function mw(ww, dw, xw) {
+    function am(mm, Hm, Um) {
       return {
-        manifest: ww.manifest,
-        files: (0, sw.w)(ww.files),
-        validation: dw,
-        ...xw && {
-          listing: xw
+        manifest: mm.manifest,
+        files: (0, dm.A)(mm.files),
+        validation: Hm,
+        ...Um && {
+          listing: Um
         }
       }
     }
 
-    function Dw(ww) {
-      return Object.keys(ww.files).map((dw => ({
-        path: dw,
-        source: ww.files[dw]
+    function km(mm) {
+      return Object.keys(mm.files).map((Hm => ({
+        path: Hm,
+        source: mm.files[Hm]
       })))
     }
-    let Yw = Promise.resolve();
+    let Rm = Promise.resolve();
 
-    function tw(ww) {
-      const dw = Yw.then(ww);
-      return Yw = dw.catch((() => {})), dw
+    function lm(mm) {
+      const Hm = Rm.then(mm);
+      return Rm = Hm.catch((() => {})), Hm
     }
 
-    function Mw(ww, dw) {
-      return tw((async () => {
-        const xw = await yw(ww, dw);
-        return xw && void 0 === ww.preset && await ow.h.removeItem(Hw), xw
+    function Im(mm, Hm) {
+      return lm((async () => {
+        const Um = await Qm(mm, Hm);
+        return Um && void 0 === mm.preset && await Am.e.removeItem(hm), Um
       }))
     }
 
-    function nw(ww, dw) {
-      return tw((async () => {
-        const xw = await (0, Sw.e)(!0);
-        return !(null !== xw && void 0 === xw.preset && !await ow.h.setItem(Hw, xw)) && (null === ww ? (await Ew(), !0) : yw(ww, dw))
+    function Nm(mm, Hm) {
+      return lm((async () => {
+        const Um = await (0, Lm.f)(!0);
+        return !(null !== Um && void 0 === Um.preset && !await Am.e.setItem(hm, Um)) && (null === mm ? (await qm(), !0) : Qm(mm, Hm))
       }))
     }
 
-    function Vw(ww) {
-      return tw((async () => {
-        var dw;
-        const xw = null !== (dw = await ow.h.getItem(Hw)) && void 0 !== dw ? dw : null;
-        return null !== xw && await yw(xw, ww) ? (await ow.h.removeItem(Hw), xw) : null
+    function sm(mm) {
+      return lm((async () => {
+        var Hm;
+        const Um = null !== (Hm = await Am.e.getItem(hm)) && void 0 !== Hm ? Hm : null;
+        return null !== Um && await Qm(Um, mm) ? (await Am.e.removeItem(hm), Um) : null
       }))
     }
-    async function Iw() {
-      var ww;
-      return null !== (ww = await ow.h.getItem(Hw)) && void 0 !== ww ? ww : null
+    async function pm() {
+      var mm;
+      return null !== (mm = await Am.e.getItem(hm)) && void 0 !== mm ? mm : null
     }
 
-    function Nw() {
-      return tw((async () => {
-        await ow.h.removeItem(Hw)
-      }))
-    }
-
-    function Pw(ww, dw, xw) {
-      return tw((async () => JSON.stringify(await (0, Sw.e)()) === JSON.stringify(ww) && (null === dw ? (await Ew(), !0) : yw(dw, xw))))
-    }
-    async function yw(ww, dw) {
-      const xw = await ow.h.setItem(Sw.c, ww);
-      return xw && hw(ww, dw), xw
-    }
-    async function Ew() {
-      await ow.h.removeItem(Sw.c), (0, Ow.i)(null)
-    }
-
-    function fw() {
-      return tw(Ew)
-    }
-
-    function Jw(ww) {
-      return tw((async () => {
-        const dw = await (0, Sw.e)(!0);
-        return !(null === dw || !ww(dw)) && (await Ew(), !0)
+    function Mm() {
+      return lm((async () => {
+        await Am.e.removeItem(hm)
       }))
     }
 
-    function pw(ww, dw) {
-      return "active" === Tw(ww, dw).kind
+    function Km(mm, Hm, Um) {
+      return lm((async () => JSON.stringify(await (0, Lm.f)()) === JSON.stringify(mm) && (null === Hm ? (await qm(), !0) : Qm(Hm, Um))))
+    }
+    async function Qm(mm, Hm) {
+      const Um = await Am.e.setItem(Lm.e, mm);
+      return Um && Jm(mm, Hm), Um
+    }
+    async function qm() {
+      await Am.e.removeItem(Lm.e), (0, Bm.h)(null)
     }
 
-    function Tw(ww, dw) {
-      var xw;
-      if (null === ww) return {
+    function cm() {
+      return lm(qm)
+    }
+
+    function Xm(mm) {
+      return lm((async () => {
+        const Hm = await (0, Lm.f)(!0);
+        return !(null === Hm || !mm(Hm)) && (await qm(), !0)
+      }))
+    }
+
+    function tm(mm, Hm) {
+      return "active" === jm(mm, Hm).kind
+    }
+
+    function jm(mm, Hm) {
+      var Um;
+      if (null === mm) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if ((0, vw.k)(ww)) return {
+      if ((0, Dm.e)(mm)) return {
         kind: "active"
       };
-      if (Uw(ww)) return {
+      if (Zm(mm)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (xw = ww.validation) || void 0 === xw ? void 0 : xw.ok) && (ww.validation.failedInGame || !ww.validation.fromRecheck)) return {
+      if (!1 === (null === (Um = mm.validation) || void 0 === Um ? void 0 : Um.ok) && (mm.validation.failedInGame || !mm.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === dw) return {
+      if (null === Hm) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const sw = aw(ww, dw);
-      return !sw && ww.validation.ok ? {
+      const dm = nm(mm, Hm);
+      return !dm && mm.validation.ok ? {
         kind: "active"
-      } : void 0 !== ww.preset ? {
+      } : void 0 !== mm.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: sw ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: dm ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function Uw(ww) {
-      return !(0, Kw.l)(ww.manifest.apiVersion)
+    function Zm(mm) {
+      return !(0, xm.i)(mm.manifest.apiVersion)
     }
 
-    function iw(ww) {
-      return bw ??= ww.Mq((0, Cw.shaderPackTextures)()), bw
+    function Cm(mm) {
+      return bm ??= mm.jT((0, Fm.shaderPackTextures)()), bm
     }
 
-    function aw(ww, dw) {
-      var xw;
-      return (null === (xw = ww.validation) || void 0 === xw ? void 0 : xw.headerVersion) !== iw(dw)
+    function nm(mm, Hm) {
+      var Um;
+      return (null === (Um = mm.validation) || void 0 === Um ? void 0 : Um.headerVersion) !== Cm(Hm)
     }
 
-    function Aw(ww) {
-      return tw((async () => {
-        const dw = await (0, Sw.e)(!0);
-        (null !== ww || null !== dw && null !== (0, vw.l)(dw)) && hw(dw, ww)
+    function om(mm) {
+      return lm((async () => {
+        const Hm = await (0, Lm.f)(!0);
+        (null !== mm || null !== Hm && null !== (0, Dm.i)(Hm)) && Jm(Hm, mm)
       }))
     }
 
-    function jw() {
-      return tw((async () => {
-        (0, Ow.i)(null)
+    function zm() {
+      return lm((async () => {
+        (0, Bm.h)(null)
       }))
     }
 
-    function hw(ww, dw) {
-      null !== ww && pw(ww, dw) && !(0, Ww.shaderPackPresetTestStopsForcing)(ww) ? (0, Ow.i)(null !== (0, vw.l)(ww) ? "builtIn" : "active") : (0, Ow.i)(null)
+    function Jm(mm, Hm) {
+      null !== mm && tm(mm, Hm) && !(0, Pm.shaderPackPresetTestStopsForcing)(mm) ? (0, Bm.h)(null !== (0, Dm.i)(mm) ? "builtIn" : "active") : (0, Bm.h)(null)
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

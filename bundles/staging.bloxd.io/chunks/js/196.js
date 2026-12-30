@@ -1,36 +1,36 @@
 export const id = 196;
 export const ids = [196];
 export const modules = {
-  10922: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      default: () => Sw
+  11002: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      default: () => Lm
     });
-    var sw = xw(2059),
-      Kw = xw(66),
-      ow = xw(113),
-      vw = xw(2138),
-      Ow = xw(2689),
-      Ww = xw(1446);
+    var dm = Um(1957),
+      xm = Um(50),
+      Am = Um(106),
+      Dm = Um(2008),
+      Bm = Um(2565),
+      Pm = Um(1361);
 
-    function Sw() {
-      const ww = (0, vw.C)();
-      return (0, Kw.useEffect)((() => {
-        const dw = ow.currentUrl.getSearchParam("code");
-        ow.currentUrl.removeSearchParam("code"), null === dw && (console.error("No authorization code found in the URL"), window.close());
-        const xw = {
-          type: `oauth_authentication_${ww.providerName}`,
-          code: dw
+    function Lm() {
+      const mm = (0, Dm.A)();
+      return (0, xm.useEffect)((() => {
+        const Hm = Am.currentUrl.getSearchParam("code");
+        Am.currentUrl.removeSearchParam("code"), null === Hm && (console.error("No authorization code found in the URL"), window.close());
+        const Um = {
+          type: `oauth_authentication_${mm.providerName}`,
+          code: Hm
         };
-        for (const ww of (0, Ow.g)(window.location.origin)) {
-          var sw;
-          null === (sw = window.opener) || void 0 === sw || sw.postMessage(xw, ww)
+        for (const mm of (0, Bm.f)(window.location.origin)) {
+          var dm;
+          null === (dm = window.opener) || void 0 === dm || dm.postMessage(Um, mm)
         }
         setTimeout((() => {
           window.close()
         }), 1e3)
-      }), [ww.providerName]), (0, Ww.jsx)("div", {
+      }), [mm.providerName]), (0, Pm.jsx)("div", {
         className: "AuthCallback",
-        children: (0, Ww.jsx)(sw.b, {
+        children: (0, Pm.jsx)(dm.e, {
           showFace: !0,
           loading: !0
         })
@@ -39,4 +39,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

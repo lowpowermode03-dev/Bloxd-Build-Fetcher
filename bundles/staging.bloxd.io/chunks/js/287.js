@@ -1,20 +1,20 @@
 export const id = 287;
 export const ids = [286, 287];
 export const modules = {
-  39716: (ww, dw, xw) => {
-    xw.d(dw, {
-      e: () => sw
+  39866: (mm, Hm, Um) => {
+    Um.d(Hm, {
+      b: () => dm
     });
-    const sw = new Set(["chunkBorders"])
+    const dm = new Set(["chunkBorders"])
   },
-  39709: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      coreDevTools: () => Kw,
-      devTools: () => ow
+  39861: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      coreDevTools: () => xm,
+      devTools: () => Am
     });
-    var sw = xw(1693);
-    const Kw = {
-      tools: xw(39716).e,
+    var dm = Um(1603);
+    const xm = {
+      tools: Um(39866).b,
       downloadScene: async () => {
         throw new Error("This client can't download the scene")
       },
@@ -28,33 +28,33 @@ export const modules = {
         throw new Error("No game is drawing yet")
       }
     };
-    const ow = new class {
+    const Am = new class {
       constructor() {
-        this.host = Kw
+        this.host = xm
       }
-      setHost(ww) {
-        this.host = null !== ww && void 0 !== ww ? ww : Kw
+      setHost(mm) {
+        this.host = null !== mm && void 0 !== mm ? mm : xm
       }
-      supports(ww) {
-        return this.host.tools.has(ww)
+      supports(mm) {
+        return this.host.tools.has(mm)
       }
-      downloadScene(ww, dw) {
-        return this.host.downloadScene(ww, dw)
+      downloadScene(mm, Hm) {
+        return this.host.downloadScene(mm, Hm)
       }
-      setAmbientLightIntensity(ww) {
-        return this.host.setAmbientLightIntensity(ww)
+      setAmbientLightIntensity(mm) {
+        return this.host.setAmbientLightIntensity(mm)
       }
-      capturePhoto(ww, dw, xw) {
-        return this.host.capturePhoto(ww, dw, xw)
+      capturePhoto(mm, Hm, Um) {
+        return this.host.capturePhoto(mm, Hm, Um)
       }
       snapshotNextFrame() {
         return this.host.snapshotNextFrame()
       }
     };
-    (0, sw.rb)((() => {
-      ow.setHost(Kw)
+    (0, dm.nb)((() => {
+      Am.setHost(xm)
     }))
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);

@@ -1,44 +1,44 @@
 export const id = 271;
 export const ids = [271, 272];
 export const modules = {
-  39534: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      logProfilePictureLayerFailure: () => ow
+  39701: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      logProfilePictureLayerFailure: () => Am
     });
-    var sw = xw(1696),
-      Kw = xw(39540);
+    var dm = Um(1607),
+      xm = Um(39706);
 
-    function ow(ww, dw, xw, ow) {
-      (0, sw.logClientLineFromEveryPage)("profile picture layer failed to load", {
+    function Am(mm, Hm, Um, Am) {
+      (0, dm.logClientLineFromEveryPage)("profile picture layer failed to load", {
         site: "profilePicture",
-        layer: ww,
-        src: dw,
-        outcome: xw,
-        failures: String(ow),
-        ...(0, Kw.deviceLogFields)()
+        layer: mm,
+        src: Hm,
+        outcome: Um,
+        failures: String(Am),
+        ...(0, xm.deviceLogFields)()
       })
     }
   },
-  39540: (ww, dw, xw) => {
-    xw.r(dw), xw.d(dw, {
-      deviceLogFields: () => vw
+  39706: (mm, Hm, Um) => {
+    Um.r(Hm), Um.d(Hm, {
+      deviceLogFields: () => Dm
     });
-    var sw = xw(3322),
-      Kw = xw(1005);
+    var dm = Um(3280),
+      xm = Um(936);
 
-    function ow(ww) {
-      return "number" === typeof ww && Number.isFinite(ww) && ww > 0 ? String(ww) : "unknown"
+    function Am(mm) {
+      return "number" === typeof mm && Number.isFinite(mm) && mm > 0 ? String(mm) : "unknown"
     }
 
-    function vw() {
-      var ww;
+    function Dm() {
+      var mm;
       return {
-        gpu: null !== (ww = (0, Kw.B)()) && void 0 !== ww ? ww : "unknown",
-        deviceMemory: ow((0, sw.t)()),
-        cores: ow(navigator.hardwareConcurrency)
+        gpu: null !== (mm = (0, xm.A)()) && void 0 !== mm ? mm : "unknown",
+        deviceMemory: Am((0, dm.t)()),
+        cores: Am(navigator.hardwareConcurrency)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const mm in modules) Object.freeze(modules[mm]);
